@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/360"
 title: "Ordinanza del 13 settembre 2000 sull'integrazione degli stranieri (OIntS)"
 short: "OIntS"
 lang: "it"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/360/20001001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-360-20001001-it-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/360/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-360-20060201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,71 +16,77 @@ sull’integrazione degli stranieri
 142.205
 
 (OIntS)
-del 13 settembre 2000 (Stato 26 settembre 2000)
+del 13 settembre 2000 (Stato 25 ottobre 2005)
 
 Il Consiglio federale svizzero,
-visti gli articoli 25 capoverso 1 lettera i e 25a della legge federale del 26 marzo
-19311 concernente la dimora e il domicilio degli stranieri (LDDS),
+visti gli articoli 25 capoverso 1 e 25a della legge federale del 26 marzo 19311
+concernente la dimora e il domicilio degli stranieri (LDDS),2
 ordina:
 
-Sezione 1:
-
-Disposizioni generali
-
+Sezione 1: Disposizioni generali
 Art. 1
 
 Oggetto
 
 La presente ordinanza:
+a.3 definisce i principi e gli obiettivi dell’integrazione degli stranieri;
+b.4 disciplina i compiti e la struttura della Commissione federale degli stranieri
+(commissione), i compiti dell’Ufficio federale della migrazione (ufficio) e i
+rapporti tra la commissione e l’ufficio;
+c.
+Art. 2
+
+disciplina l’attribuzione dei sussidi federali previsti all’articolo 25a LDDS.
+Campo d’applicazione
+
+1 La presente ordinanza si applica agli stranieri:
+
 a.
 
-definisce gli obiettivi dell’integrazione degli stranieri;
+titolari di un permesso di dimora durevole o di domicilio;
 
 b.
 
-disciplina i compiti e la struttura della Commissione federale degli stranieri
-(commissione) nonché le sue relazioni con l’Ufficio federale degli stranieri
-(ufficio);
+che hanno beneficiato dell’ammissione provvisoria giusta l’articolo 14a
+capoverso 3, 4 o 4bis LDDS.5
 
-c.
-
-disciplina l’attribuzione dei sussidi federali previsti all’articolo 25a LDDS.
-
-Art. 2
-
-Campo d’applicazione
-
-1 La presente ordinanza si applica agli stranieri titolari di un permesso di dimora du-
-
-revole o di domicilio.
 2 I sussidi volti a favorire l’integrazione dei rifugiati e delle persone bisognose di
 
 protezione aventi diritto a un permesso di dimora sono disciplinati dall’articolo 91
-capoverso 4 della legge federale del 26 giugno 19982 sull’asilo e dall’articolo 45
-dell’ordinanza 2 sull’asilo dell’11 agosto 19993 relativa alle questioni finanziarie.
-Art. 3
-
-Obiettivi
-
-1 L’integrazione è un compito pluridisciplinare che va svolto dalla società e dalle
-
-autorità federali, cantonali, comunali o locali con il sostegno delle associazioni degli
-stranieri.
-2 Per integrazione s’intendono tutti gli sforzi destinati a:
 
 RU 2000 2281
 1
 RS 142.20
 2
-RS 142.31
+Nuovo testo giusta il n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006
+(RU 2005 4769).
 3
-RS 142.312
+Nuovo testo giusta il n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006
+(RU 2005 4769).
+4
+Nuovo testo giusta il n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006
+(RU 2005 4769).
+5
+Nuovo testo giusta il n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006
+(RU 2005 4769).
 
 1
 
 142.205
 
 Cittadinanza. Domicilio. Dimora
+
+capoverso 4 della legge federale del 26 giugno 19986 sull’asilo e dall’articolo 45
+dell’ordinanza 2 sull’asilo dell’11 agosto 19997 relativa alle questioni finanziarie.
+Art. 3
+
+Principi e obiettivi8
+
+1 L’integrazione è un compito pluridisciplinare che va svolto dalla società e dalle
+
+autorità federali, cantonali, comunali o locali con il sostegno delle associazioni degli
+stranieri.
+2 Per integrazione s’intendono tutti gli sforzi destinati a:
 
 a.
 
@@ -95,18 +101,91 @@ c.
 familiarizzare gli stranieri con l’organizzazione dello Stato, con la società e
 con il modo di vita in Svizzera;
 
-d.
-
-creare condizioni propizie alla parità di opportunità e alla partecipazione degli stranieri alla vita sociale.
-
+d.9 creare condizioni propizie in termini di pari opportunità, corresponsabilità e
+partecipazione degli stranieri alla vita sociale.
 3 L’integrazione presuppone, da un canto, che gli stranieri siano disposti a integrarsi
+
 nella società e, d’altro canto, che la popolazione svizzera dia prova di apertura nei
 loro confronti.
+Art. 3a10
 
-Sezione 2:
+Contributo degli stranieri all’integrazione
 
-Compiti e struttura della commissione
+1 Gli stranieri contribuiscono alla loro integrazione:
 
+a.
+
+rispettando i principi dello Stato di diritto e i principi democratici;
+
+b.
+
+apprendendo una lingua nazionale;
+
+c.
+
+manifestando la volontà di partecipare alla vita economica e di acquisire una
+formazione.
+
+2 Gli stranieri sono informati delle offerte esistenti volte a promuovere l’ integrazio-
+
+ne, compresa la consulenza professionale e relativa alla carriera.
+Art. 3b11
+
+Considerazione del grado d’integrazione
+
+1 Nelle
+
+decisioni prese liberamente dalle autorità, segnatamente nell’ambito del
+rilascio del permesso di domicilio o di misure di allontanamento e di respingimento
+nonché di divieti d’entrata, è preso in considerazione il grado d’integrazione degli
+stranieri.
+
+6
+7
+8
+9
+10
+11
+
+2
+
+RS 142.31
+RS 142.312
+Nuovo testo giusta il n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006
+(RU 2005 4769).
+Nuovo testo giusta il n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006
+(RU 2005 4769).
+Introdotto dal n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006 (RU 2005 4769).
+Introdotto dal n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006 (RU 2005 4769).
+
+Integrazione degli stranieri
+
+142.205
+
+2 Se la competente autorità cantonale è disposta a rilasciare anticipatamente il per-
+
+messo di domicilio, l’ufficio può decidere la liberazione dal controllo federale
+(art. 19 cpv. 3 dell’OE del 1° mar. 194912 della LF concernente la dimora e il domicilio degli stranieri), se:
+a.
+
+è data un’integrazione riuscita ai sensi dell’articolo 3a capoverso 1 e
+
+b.
+
+lo straniero possiede un permesso di dimora annuale da cinque anni ininterrotti.
+
+Art. 3c13
+
+Frequentazione di un corso linguistico o integrativo
+
+1 Il rilascio di un permesso di dimora a persone incaricate dell’assistenza religiosa o
+
+dell’insegnamento della lingua o della cultura del Paese d’origine, può essere vincolato alla condizione di dover seguire un corso linguistico o integrativo.
+2 La competente autorità cantonale segnala allo straniero la pertinente offerta di
+
+corsi.
+
+Sezione 2: Compiti e struttura della commissione
 Art. 4
 
 Campo d’attività
@@ -116,7 +195,8 @@ Campo d’attività
 demografico e giuridico sollevate dalla presenza degli stranieri in Svizzera, segnatamente in vista di facilitare la coesistenza tra la popolazione svizzera e quella straniera.
 2 Essa collabora con i competenti servizi federali, cantonali e comunali, i servizi di
 
-aiuto agli stranieri e le commissioni per gli stranieri attivi sul piano cantonale e comunale nonché con le associazioni degli stranieri e le organizzazioni non governative attive nel settore dell’integrazione. Partecipa agli scambi di vedute e di esperienze a livello internazionale.
+aiuto agli stranieri e le commissioni per gli stranieri attivi sul piano cantonale e
+comunale nonché con le associazioni degli stranieri e le organizzazioni non governative attive nel settore dell’integrazione. Partecipa agli scambi di vedute e di esperienze a livello internazionale.
 3 Essa coordina le proprie attività con quelle della Commissione federale dei rifu-
 
 giati e della Commissione federale contro il razzismo.
@@ -124,13 +204,25 @@ Art. 5
 
 Informazione
 
-1 La commissione contribuisce a informare gli stranieri sulle condizioni di vita e la-
+1 La commissione contribuisce a informare gli stranieri sulle condizioni di vita e
 
-vorative in Svizzera e a favorire le loro relazioni con la popolazione svizzera.
+lavorative in Svizzera e a favorire le loro relazioni con la popolazione svizzera.
 2 Essa informa la popolazione svizzera sui motivi dell’immigrazione in Svizzera e
 
 sulla situazione particolare degli stranieri.
+
+12
+13
+
+RS 142.201
+Introdotto dal n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006 (RU 2005 4769).
+
+3
+
+142.205
 Art. 6
+
+Cittadinanza. Domicilio. Dimora
 
 Formazione
 
@@ -142,14 +234,7 @@ Mediazione
 
 La commissione può fungere da mediatore tra le organizzazioni attive nell’ambito
 dell’integrazione degli stranieri e le autorità federali.
-
-2
-
-Integrazione degli stranieri
-
 Art. 8
-
-142.205
 
 Parere e raccomandazioni
 
@@ -160,8 +245,8 @@ questioni generali relative agli stranieri.
 
 zioni in merito a questioni particolari. Essi decidono della loro diffusione.
 3 La commissione è consultata nel contesto di procedure legislative nel settore della
-migrazione.
 
+migrazione.
 Art. 9
 
 Rapporto d’attività
@@ -172,7 +257,8 @@ Art. 10
 Incontri
 
 La commissione organizza regolarmente incontri per scambi di vedute, segnatamente con i rappresentanti delle commissioni per gli stranieri e dei servizi cantonali
-e comunali di aiuto agli stranieri, nonché con i rappresentanti delle associazioni degli stranieri.
+e comunali di aiuto agli stranieri, nonché con i rappresentanti delle associazioni
+degli stranieri.
 Art. 11
 
 Sussidi
@@ -181,14 +267,21 @@ Sussidi
 
 tale competenza a un organo nominato in suo seno.
 2 Essa è abilitata a proporre il versamento di sussidi per progetti o per l’attribuzione
-di mandati.
 
+di mandati.
 Art. 12
 
 Osservanza del segreto
 
 I membri della commissione sono tenuti a osservare il segreto sulle loro deliberazioni.
+
+4
+
+Integrazione degli stranieri
+
 Art. 13
+
+142.205
 
 Struttura
 
@@ -207,20 +300,21 @@ Relazioni con l’ufficio
 
 Confederazione competono all’ufficio. Esso consulta dapprima la commissione e in
 seguito l’informa dei risultati.
-
-3
-
-142.205
-
-Cittadinanza. Domicilio. Dimora
-
 2 L’ufficio partecipa alle sedute della commissione con voto consultivo.
 3 Esso mette a disposizione della commissione una segreteria indipendente.
 
-Sezione 3:
+Sezione 2a:14 Compiti dell’ufficio
+Art. 14a
+1 L’ufficio coordina i provvedimenti dei servizi federali per l’integrazione degli
 
-Sussidi
+stranieri, segnatamente nei settori dell’assicurazione contro la disoccupazione, della
+formazione professionale e della sanità pubblica.
+2 Assicura lo scambio di informazioni ed esperienze con i Cantoni. A tal fine, i
 
+Cantoni indicano all’ufficio un servizio che funge da interlocutore nelle questioni
+relative all’integrazione. I Comuni sono coinvolti in maniera adeguata.
+
+Sezione 3: Sussidi
 Art. 15
 
 Versamento di sussidi
@@ -231,6 +325,9 @@ Art. 16
 Ambiti
 
 Possono essere accordati sussidi in particolare per:
+
+14
+
 a.
 
 migliorare il livello di formazione generale degli stranieri e favorire la loro
@@ -239,6 +336,14 @@ conoscenza delle lingue nazionali;
 b.
 
 incoraggiare i progetti volti all’integrazione nel mondo del lavoro;
+
+Introdotta dal n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006 (RU 2005 4769).
+
+5
+
+142.205
+
+Cittadinanza. Domicilio. Dimora
 
 c.
 
@@ -280,8 +385,9 @@ creare servizi di aiuto agli stranieri incaricati segnatamente del coordinamento
 
 l.
 
-sostenere le ricerche scientifiche nel settore dell’integrazione.
+sostenere le ricerche scientifiche nel settore dell’integrazione;
 
+m.15 promuovere progetti volti a prevenire la violenza e le attività criminali.
 Art. 17
 
 Ordine di priorità
@@ -289,23 +395,34 @@ Ordine di priorità
 Se le domande presentate o previste eccedono le risorse disponibili, il Dipartimento
 federale di giustizia e polizia (dipartimento) determina, su proposta della commissione e previa consultazione della Commissione federale dei rifugiati, l’ordine di
 priorità dell’esame delle domande.
-
-4
-
-Integrazione degli stranieri
-
-Art. 18
-
-142.205
+Art. 1816
 
 Deposito delle domande
 
-1 Le domande di sussidi vanno presentate alla commissione.
-2 Esse devono contenere:
+1 Le domande di sussidi vanno presentate alla commissione. È fatto salvo il capo-
+
+verso 2.
+2 L’ufficio può, d’intesa con le autorità cantonali e giusta l’articolo 14a capoverso 2,
+
+autorizzare un servizio che funge da interlocutore per le questioni relative
+all’integrazione a ricevere le domande di sussidi e a trasmetterle alla commissione
+con una pertinente raccomandazione.
+3 Le domande devono contenere:
 
 a.
 
+15
+16
+
+6
+
 una descrizione precisa del progetto;
+
+Introdotta dal n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006 (RU 2005 4769).
+Nuovo testo giusta il n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006
+(RU 2005 4769).
+
+Integrazione degli stranieri
 
 b.
 
@@ -313,27 +430,22 @@ un preventivo;
 
 c.
 
-un piano di finanziamento;
+la prova di una partecipazione finanziaria adeguata da parte di terzi.
 
-d.
+142.205
 
-un parere circa la domanda di sussidi nonché, di regola, un impegno finanziario del Cantone, del Comune o di terzi interessati.
+4 L’ufficio emana, d’intesa con la commissione, istruzioni relative al deposito delle
 
-3 L’ufficio emana, d’intesa con la commissione, istruzioni relative al deposito delle
 domande.
-
 Art. 19
 
 Esame delle domande
 
-1 La commissione esamina se la domanda di sussidi adempie le esigenze formali. Se
+1 La commissione esamina se la domanda di sussidi adempie le esigenze formali.17
+2 Essa esprime il proprio parere in merito alla domanda in funzione della sua finalità,
 
-la ritiene incompleta indica al richiedente la possibilità di completarla.
-2 Essa esprime il proprio parere in merito alla domanda in funzione della sua fina-
-
-lità, degli obiettivi del promovimento dell’integrazione e dell’ordine di priorità prestabilito.
-3 Essa trasmette la domanda corredata del proprio parere all’ufficio, il quale, se
-competente, decide oppure la trasmette al dipartimento per decisione.
+degli obiettivi del promovimento dell’integrazione e dell’ordine di priorità prestabilito.
+3 Trasmette la domanda corredata del proprio parere all’ufficio.18
 
 Art. 20
 
@@ -353,17 +465,22 @@ il dipartimento per gli importi superiori.
 2 Le decisioni che derogano al parere della commissione devono essere motivate.
 3 L’ufficio emana istruzioni sulle modalità di versamento dei sussidi.
 
-Sezione 4:
-
-Entrata in vigore
-
+Sezione 4: Entrata in vigore
 Art. 21
 La presente ordinanza entra in vigore il 1° ottobre 2000.
 
-5
+17
+18
+
+Nuovo testo giusta il n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006
+(RU 2005 4769).
+Nuovo testo giusta il n. I dell'O del 7 set. 2005, in vigore dal 1° feb. 2006
+(RU 2005 4769).
+
+7
 
 142.205
 
-6
+8
 
 Cittadinanza. Domicilio. Dimora
