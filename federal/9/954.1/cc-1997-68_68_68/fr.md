@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs mobilières (Loi sur les bourses, LBVM)"
 short: "LBVM"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20060101-fr-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20060201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur les bourses et le commerce des valeurs mobilières
 954.1
 
 (Loi sur les bourses, LBVM)
-du 24 mars 1995 (Etat le 6 décembre 2005)
+du 24 mars 1995 (Etat le 31 janvier 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 31bis, 31quater, 64 et 64bis de la constitution1;
+vu les art. 31bis, 31quater, 64 et 64bis de la constitution1,
 vu le message du Conseil fédéral du 24 février 19932,
 arrête:
 
@@ -51,13 +51,11 @@ l’échange simultané d’offres entre plusieurs négociants ainsi que la conc
 
 c.
 
-cotation: admission au négoce sur le marché principal ou sur le marché
-annexe;
+cotation: admission au négoce sur le marché principal ou sur le marché annexe;
 
 d.
 
-négociant en valeurs mobilières (négociant): toute personne physique ou
-morale ou société de personnes qui, pour son compte, en vue d’une revente à
+négociant en valeurs mobilières (négociant): toute personne physique ou morale ou société de personnes qui, pour son compte, en vue d’une revente à
 court terme, ou pour le compte de tiers, achète et vend à titre professionnel
 des valeurs mobilières sur le marché secondaire, qui les offre au public sur le
 marché primaire ou qui crée elle-même et offre au public des dérivés;
@@ -76,8 +74,7 @@ Crédit
 
 e.
 
-offre publique d’acquisition: toute offre d’achat ou d’échange présentée
-publiquement aux détenteurs d’actions, de bons de participation, de bons de
+offre publique d’acquisition: toute offre d’achat ou d’échange présentée publiquement aux détenteurs d’actions, de bons de participation, de bons de
 jouissance ou d’autres titres de participation (titres) de sociétés suisses dont
 une partie au moins des titres sont cotés auprès d’une bourse en Suisse.
 
@@ -251,7 +248,21 @@ titulaires d’une autorisation de l’autorité de surveillance attestant leur 
 négociants en valeurs mobilières peuvent faire figurer l’expression de «négociant en
 valeurs mobilières» dans leur raison sociale ou dans la désignation de leur but social
 ou s’en servir à des fins publicitaires.
+
+3
+4
+
+4
+
+RS 952.0
+Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
+des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
+
+Loi sur les bourses
+
 Art. 10bis5
+
+954.1
 
 Systèmes de paiement et systèmes de règlement des opérations
 sur titres
@@ -260,22 +271,6 @@ sur titres
 
 tèmes visés à l’art. 19 de la loi du 3 octobre 2003 sur la Banque nationale6 et leur
 délivrer une autorisation d’agir en tant que négociants en valeurs mobilières.
-3
-4
-5
-
-4
-
-RS 952.0
-Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
-des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
-Introduit par le ch. II 6 de l’annexe à la loi du 3 oct. 2003 sur la Banque nationale,
-en vigueur depuis le 1er mai 2004 (RS 951.11).
-
-Loi sur les bourses
-
-954.1
-
 2 Elle ne délivre une autorisation d’agir en tant que négociant en valeurs mobilières
 
 que si les conditions d’autorisation définies dans la présente loi, l’obligation de
@@ -326,28 +321,26 @@ Répartition des risques
 
 pres supplémentaires nécessaires à la couverture des risques et détermine dans quelle
 mesure ceux-là sont applicables aux banques.
+
+5
+6
+
+Introduit par le ch. II 6 de l’annexe à la loi du 3 oct. 2003 sur la Banque nationale,
+en vigueur depuis le 1er mai 2004 (RS 951.11).
+RS 951.11
+
+5
+
+954.1
 Art. 147
+
+Crédit
 
 Consolidation
 
 Les dispositions de la loi sur les banques8 en matière de groupes financiers et de
 conglomérats financiers s’appliquent par analogie.
-
-6
-7
-8
-
-RS 951.11
-Nouvelle teneur selon le ch. II 7de l’annexe à la loi du 17 déc. 2004 sur la surveillance
-des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
-RS 952.0
-
-5
-
-954.1
 Art. 15
-
-Crédit
 
 Obligations de tenir un journal et de déclarer
 
@@ -395,7 +388,22 @@ Celui-ci effectue un contrôle annuel ainsi que des révisions intermédiaires �
 la bonne exécution du contrôle.
 3 Il supporte les frais de la révision.
 
+7
+8
+9
+
+6
+
+Nouvelle teneur selon le ch. II 7de l’annexe à la loi du 17 déc. 2004 sur la surveillance
+des assurances, en vigueur depuis le 1er janv. 2006 (RS 961.01).
+RS 952.0
+RS 952.0
+
+Loi sur les bourses
+
 Art. 18
+
+954.1
 
 Réviseur
 
@@ -404,19 +412,6 @@ Réviseur
 sociétés fiduciaires reconnues comme réviseurs pour les négociants par l’autorité de
 surveillance. L’ordonnance10 définit les conditions de la reconnaissance.
 2 Les réviseurs reconnus ne peuvent être eux-mêmes des négociants.
-
-9
-10
-
-6
-
-RS 952.0
-RS 954.11
-
-Loi sur les bourses
-
-954.1
-
 3 Le réviseur doit être indépendant de la direction et de l’administration du négociant
 
 faisant l’objet de la révision.
@@ -473,6 +468,17 @@ doit informer la société et les bourses où les titres sont cotés.
 2 La conversion de bons de participation ou de bons de jouissance en actions et
 
 l’exercice des droits d’échange ou d’acquisition sont assimilés à une acquisition.
+
+10
+
+RS 954.11
+
+7
+
+954.1
+
+Crédit
+
 3 Les groupes organisés sur la base d’une convention ou d’une autre manière sont
 
 soumis à l’obligation de déclarer, en tant que groupe, conformément à l’al. 1 et
@@ -492,11 +498,6 @@ le type de concertation;
 d.
 
 les représentants du groupe.
-7
-
-954.1
-
-Crédit
 
 4 Si la société ou les bourses ont des raisons de penser qu’un actionnaire n’a pas res-
 
@@ -536,7 +537,18 @@ présenter une offre publique d’acquisition conformément aux art. 32 et 52.
 
 dant à l’al. 2, pour autant qu’il n’en résulte pas pour les actionnaires un préjudice au
 sens de l’art. 706 du code des obligations11.
+
+11
+
+8
+
+RS 220
+
+Loi sur les bourses
+
 Art. 23
+
+954.1
 
 Commission des offres publiques d’acquisition
 
@@ -552,16 +564,6 @@ l’autorité de surveillance.
 
 d’acquisition. Elle peut demander aux offrants et aux sociétés visées tous les renseignements et les documents dont elle a besoin. Elle édicte des recommandations à
 l’adresse des personnes concernées et peut les publier.
-11
-
-8
-
-RS 220
-
-Loi sur les bourses
-
-954.1
-
 4 En cas de rejet ou d’inobservation de ses recommandations, elle en informe l’au-
 
 torité de surveillance. Celle-ci peut rendre une décision.
@@ -605,7 +607,12 @@ Publication du résultat de l’offre et prolongation du délai
 2 Si les conditions de l’offre sont réunies, l’offrant doit prolonger le délai de l’offre
 pour les propriétaires de titres qui ne l’ont pas encore acceptée.
 
+9
+
+954.1
 Art. 28
+
+Crédit
 
 Dispositions additionnelles
 
@@ -636,12 +643,7 @@ f.
 
 l’action de concert avec des tiers.
 
-9
-
-954.1
 Art. 29
-
-Crédit
 
 Obligations de la société visée
 
@@ -678,6 +680,13 @@ tiers, détient une participation d’au moins 5 % des droits de vote, pouvant �
 sont offerts en échange, doit déclarer à la commission et aux bourses où les titres
 sont cotés, dès la publication de l’offre et jusqu’à son expiration, toute acquisition ou
 vente de titres de cette société.
+
+10
+
+Loi sur les bourses
+
+954.1
+
 2 Les groupes organisés sur la base d’une convention ou d’une autre manière sont
 
 soumis à l’obligation de déclarer conformément à l’al. 2 uniquement en tant que
@@ -690,14 +699,7 @@ n’a pas respecté son obligation de déclarer, elles en informent la commissio
 5 La commission édicte des dispositions sur la forme et le délai de la déclaration et
 
 sur le pourcentage déterminant pour l’application de l’al. 3.
-
-10
-
-Loi sur les bourses
-
 Art. 32
-
-954.1
 
 Obligation de présenter une offre
 
@@ -748,6 +750,13 @@ pour ces différentes catégories doit être raisonnable.
 6 L’autorité de surveillance édicte des dispositions sur l’obligation de présenter une
 
 offre. La commission est habilitée à présenter des propositions.
+
+11
+
+954.1
+
+Crédit
+
 7 A la demande de l’autorité de surveillance, de la société visée ou de l’un de ses
 
 actionnaires, le juge peut, par des mesures provisoires, suspendre l’exercice du droit
@@ -765,12 +774,6 @@ autres actionnaires peuvent participer à la procédure.
 
 montant de l’offre ou exécution de l’offre d’échange, en faveur des propriétaires des
 titres annulés.
-
-11
-
-954.1
-
-Crédit
 
 Section 6
 
@@ -807,6 +810,20 @@ de ses dispositions d’exécution et veille au respect des prescriptions légal
 
 l’autorité de surveillance tous les renseignements et les documents qu’elle exige afin
 d’accomplir sa tâche. Cette obligation incombe également:
+
+12
+13
+
+12
+
+RS 952.0
+Introduit par le ch. II 6 de l’annexe à la loi du 3 oct. 2003 sur la Banque nationale,
+en vigueur depuis le 1er mai 2004 (RS 951.11).
+
+Loi sur les bourses
+
+954.1
+
 a.
 
 aux personnes qui détiennent une participation prépondérante dans le capital
@@ -835,29 +852,15 @@ l’ordre légal et à la suppression des irrégularités. Elle prend les décis
 à cet effet. Elle peut:
 a.
 
-12
-13
-
-12
-
 interdire pour une courte durée tous les actes juridiques et les paiements d’un
 négociant ou les versements qui lui sont faits s’il y a danger imminent pour
 ses créanciers;
 
-RS 952.0
-Introduit par le ch. II 6 de l’annexe à la loi du 3 oct. 2003 sur la Banque nationale,
-en vigueur depuis le 1er mai 2004 (RS 951.11).
-
-Loi sur les bourses
-
 b.
 
-954.1
-
 interdire, provisoirement ou pour une durée indéterminée, de pratiquer le
-commerce des valeurs mobilières aux collaborateurs responsables d’un
-négociant qui ont violé gravement la présente loi, les dispositions
-d’exécution ou les prescriptions internes de l’entreprise.
+commerce des valeurs mobilières aux collaborateurs responsables d’un négociant qui ont violé gravement la présente loi, les dispositions d’exécution
+ou les prescriptions internes de l’entreprise.
 
 4 Si, en dépit d’une mise en demeure, une personne ou une société au sens de l’al. 2
 
@@ -886,6 +889,16 @@ commerce des raisons individuelles. L’autorité de surveillance désigne le li
 et surveille son activité. L’autorité de surveillance peut renoncer à prononcer la dissolution des négociants qui sont également soumis à la loi sur les banques14 pour
 autant que l’autorisation de pratiquer une activité bancaire ne doive pas également
 leur être retirée.
+14
+
+RS 952.0
+
+13
+
+954.1
+
+Crédit
+
 Art. 36a15
 
 Application des dispositions relatives à l’insolvabilité bancaire
@@ -904,55 +917,67 @@ Admission des bourses et des négociants étrangers
 L’autorisation peut être refusée à une bourse étrangère ou à une bourse dominée par
 des ressortissants étrangers si l’Etat où se trouve le siège de la bourse ou le domicile
 des personnes qui dominent la bourse ne garantit pas aux bourses suisses un véritable accès au marché ni les mêmes conditions de concurrence qu’aux bourses nationales. L’octroi d’autorisations à des négociants est soumis aux mêmes conditions.
-14
-15
-16
-
-RS 952.0
-Introduit par le ch. II 2 de la LF du 3 oct. 2003, en vigueur depuis le
-1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
-RS 952.0
-
-13
-
-954.1
-
-Crédit
-
-Art. 38
+Art. 3817
 
 Assistance administrative
 
 1 L’autorité de surveillance peut demander aux autorités étrangères de surveillance
 
-des bourses et du commerce des valeurs mobilières de lui transmettre les informations et les documents nécessaires à l’application de la présente loi.
-2 Elle peut transmettre aux autorités étrangères de surveillance des bourses et du
+des marchés financiers de lui transmettre les informations et les documents nécessaires à la mise en œuvre de la présente loi.
+2 Elle
 
-commerce des valeurs mobilières des informations et des documents liés à l’affaire,
-non accessibles au public seulement si ces autorités:
+ne peut transmettre aux autorités étrangères de surveillance des marchés
+financiers des informations et des documents liés à l’affaire non accessibles au
+public que si:
 a.
 
-utilisent ces informations exclusivement à des fins de surveillance directe
-des bourses et du commerce des valeurs mobilières;
+ces informations sont utilisées exclusivement pour la mise en œuvre de la
+réglementation sur les bourses, le commerce des valeurs mobilières et les
+négociants en valeurs mobilières, ou sont retransmises à cet effet à d’autres
+autorités, tribunaux ou organes;
 
 b.
 
-sont liées par le secret de fonction ou le secret professionnel et
+les autorités requérantes sont liées par le secret de fonction ou le secret professionnel, les dispositions applicables à la publicité des procédures et à
+l’information du public sur de telles procédures étant réservées.
 
-c.
+3 Lorsque les informations que doit transmettre l’autorité de surveillance concernent
 
-ne transmettent ces informations à des autorités compétentes et à des organismes ayant des fonctions de surveillance dictées par l’intérêt public
-qu’avec l’assentiment préalable de l’autorité de surveillance suisse ou en
-vertu d’une autorisation générale contenue dans un traité international. Lorsque l’entraide judiciaire en matière pénale est exclue, aucune information ne
-peut être transmise à des autorités pénales. L’autorité de surveillance décide
-en accord avec l’Office fédéral de la justice17.
+des clients de négociants, la loi fédérale du 20 décembre 1968 sur la procédure
+administrative18 est applicable, sous réserve des al. 4 et 5.
+4 La procédure d’assistance administrative est menée avec diligence. L’autorité de
+surveillance respecte le principe de la proportionnalité. La transmission d’informations concernant des personnes qui, manifestement, ne sont pas impliquées dans
+l’affaire faisant l’objet d’une enquête est exclue.
 
-3 La loi fédérale du 20 décembre 1968 sur la procédure administrative18 est applica-
+15
+16
+17
+18
 
-ble lorsque les informations à transmettre par l’autorité de surveillance concernent
-des clients de négociants. La transmission d’informations sur des personnes qui, de
-manière évidente, ne sont pas impliquées dans une affaire nécessitant l’ouverture
-d’une enquête est interdite.
+14
+
+Introduit par le ch. II 2 de la LF du 3 oct. 2003, en vigueur depuis le
+1er juillet 2004 (RO 2004 2767 2776; FF 2002 7476).
+RS 952.0
+Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er fév. 2006
+(RO 2006 197 198; FF 2004 6341).
+RS 172.021
+
+954.1
+
+Loi sur les bourses
+
+5 La décision de l’autorité de surveillance de transmettre des informations à l’auto-
+
+rité étrangère de surveillance des marchés financiers peut, dans un délai de dix jours,
+faire l’objet d’un recours de droit administratif. Les dispositions légales en matière
+de suspension des délais ne sont pas applicables à ce délai.
+6 L’autorité de surveillance peut autoriser, en accord avec l’Office fédéral de la
+
+justice, la retransmission des informations à des autorités pénales à d’autres fins que
+celles mentionnées à l’al. 2, let. a, à condition que l’entraide judiciaire en matière
+pénale ne soit pas exclue. La loi fédérale du 20 décembre 1968 sur la procédure
+administrative est applicable.
 Art. 38a19
 
 Contrôles transfrontaliers
@@ -965,13 +990,6 @@ céder elle-même ou faire procéder par un réviseur à des contrôles directs 
 
 ciants à procéder à des contrôles directs des établissements suisses de bourses ou de
 négociants étrangers si ces autorités:
-
-17
-18
-19
-
-14
-
 a.
 
 assument la surveillance consolidée incombant au pays d’origine sur les
@@ -989,26 +1007,18 @@ sont liées par le secret professionnel ou le secret de fonction;
 d.
 
 ne transmettent les informations obtenues à des autorités compétentes et à
-des organismes ayant des fonctions de surveillance dictées par l’intérêt
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-RS 172.021
-Introduit par l’annexe à la LF du 22 avril 1999, en vigueur depuis le 1er oct. 1999
-(RO 1999 2405 2408; FF 1998 3349).
-
-Loi sur les bourses
-
-954.1
-
-public qu’avec l’assentiment de l’autorité de surveillance suisse. Lorsque
+des organismes ayant des fonctions de surveillance dictées par l’intérêt public qu’avec l’assentiment de l’autorité de surveillance suisse. Lorsque
 l’entraide internationale en matière pénale est exclue, aucune information ne
 peut être transmise à des autorités pénales. L’autorité de surveillance décide
 en accord avec l’autorité compétente.
+
 3 Seules les informations nécessaires à la surveillance consolidée des bourses ou des
 
 négociants peuvent être obtenues par des contrôles directs transfrontaliers. Il s’agit
 en particulier d’informations permettant d’établir à l’échelle du groupe si un négociant:
+
+19
+
 a.
 
 est organisé de manière appropriée;
@@ -1022,6 +1032,15 @@ c.
 
 est dirigé par des personnes et emploie des collaborateurs responsables qui
 présentent toutes garanties d’une activité irréprochable;
+
+Introduit par l’annexe à la LF du 22 avril 1999, en vigueur depuis le 1er oct. 1999
+(RO 1999 2405 2408; FF 1998 3349).
+
+15
+
+954.1
+
+Crédit
 
 d.
 
@@ -1053,8 +1072,7 @@ les filiales, succursales et représentations de bourses et de négociants;
 b.
 
 d’autres entreprises lorsque leur activité est intégrée dans la surveillance
-consolidée effectuée par une autorité de surveillance des bourses ou des
-négociants.
+consolidée effectuée par une autorité de surveillance des bourses ou des négociants.
 
 7 Les établissements organisés selon le droit suisse doivent fournir aux autorités
 
@@ -1062,16 +1080,6 @@ négociants.
 des banques toutes les informations nécessaires aux contrôles directs et à l’entraide
 administrative accordée par la Commission des banques et leur accorder le droit de
 consulter leurs livres.
-
-20
-
-RS 172.021
-
-15
-
-954.1
-
-Crédit
 
 Section 8
 
@@ -1081,6 +1089,14 @@ Art. 39
 Les décisions de l’autorité de surveillance peuvent faire directement l’objet d’un
 recours de droit administratif devant le Tribunal fédéral.
 
+20
+
+16
+
+RS 172.021
+
+Loi sur les bourses
+
 Section 9
 
 Dispositions pénales
@@ -1088,6 +1104,8 @@ Dispositions pénales
 Art. 40
 
 Exercice d’une activité sans autorisation
+
+954.1
 
 Sera puni de l’amende jusqu’à concurrence de 200 000 francs, quiconque, intentionnellement:
 a.
@@ -1127,9 +1145,6 @@ Art. 42
 Violation des obligations de la société visée
 
 Sera puni de l’amende jusqu’à concurrence de 200 000 francs, quiconque, intentionnellement:
-
-16
-
 a.
 
 omet de présenter aux propriétaires de titres une prise de position sur l’offre
@@ -1139,15 +1154,13 @@ b.
 
 donne dans cet avis des indications fausses ou incomplètes (art. 29, al. 1).
 
-Loi sur les bourses
-
 Art. 43
-
-954.1
 
 Violation du secret professionnel
 
 1 Sera puni de l’emprisonnement ou de l’amende, quiconque:
+
+21
 
 a.
 
@@ -1157,6 +1170,14 @@ connaissance dans le cadre de ses fonctions;21
 b.
 
 aura incité autrui à violer le secret de fonction.
+
+Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
+
+17
+
+954.1
+
+Crédit
 
 2 La révélation du secret demeure punissable alors même que les fonctions ont pris
 
@@ -1201,22 +1222,7 @@ Modification de la loi sur les banques
 La loi sur les banques24 est modifiée comme suit:
 Art. 23, al. 1, 2, 4 et 5
 ...
-21
-22
-23
-24
-
-Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
-RS 313.0
-RS 311.0. La modification mentionnée ci-dessous est insérée dans ledit code.
-RS 952.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-17
-
-954.1
 Art. 48
-
-Crédit
 
 Lois cantonales
 
@@ -1227,6 +1233,21 @@ abrogées dès l’entrée en vigueur de la présente loi.
 
 sont plus applicables aux bourses et aux négociants qui ont obtenu l’autorisation
 prévue par la présente loi.
+
+22
+23
+24
+
+18
+
+RS 313.0
+RS 311.0. La modification mentionnée ci-dessous est insérée dans ledit code.
+RS 952.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
+
+Loi sur les bourses
+
+954.1
+
 3 Les dispositions de droit cantonal relatives aux bourses sont abrogées un an, celles
 
 relatives aux négociants sont abrogées trois ans après l’entrée en vigueur de la présente loi.
@@ -1273,13 +1294,6 @@ indirectement ou de concert avec des tiers, des titres qui lui confèrent plus d
 33 1/3 %, mais moins de 50 % des droits de vote d’une société visée, doit, si cette
 personne acquiert des titres lui faisant dépasser le seuil de 50 % des droits de vote,
 présenter une offre portant sur tous les titres cotés de cette société.
-
-18
-
-954.1
-
-Loi sur les bourses
-
 Art. 53
 
 Obligation de présenter une offre pour les sociétés déjà cotées
@@ -1287,7 +1301,13 @@ Obligation de présenter une offre pour les sociétés déjà cotées
 Les sociétés cotées peuvent, dans l’intervalle de deux ans à compter de l’entrée en
 vigueur de la présente loi, inscrire dans leurs statuts une disposition correspondant à
 l’art. 22, al. 2. L’art. 22, al. 3, ne s’applique pas en l’occurrence.
+
+19
+
+954.1
 Art. 54
+
+Crédit
 
 Annulation des titres restants
 
@@ -1314,16 +1334,10 @@ let. d et e, 41, al. 1, let. a et b et 2, 42 et 51 à 54:
 25
 26
 
-1er février 199725
-1er janvier 199826
+20
 
 ACF du 2 déc. 1996 (RO 1997 84)
 Art. 1 de l’O du 13 août 1997 (RO 1997 2044)
 
-19
-
-954.1
-
-20
-
-Crédit
+1er février 199725
+1er janvier 199826
