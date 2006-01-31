@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/360"
 title: "Verordnung vom 13. September 2000 über die Integration von Ausländerinnen und Ausländern (VIntA)"
 short: "VIntA"
 lang: "de"
-version: "2000-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/360/20001001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-360-20001001-de-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/360/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-360-20060201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Verordnung
 über die Integration von Ausländerinnen und Ausländern
 (VIntA)
-vom 13. September 2000 (Stand am 26. September 2000)
+vom 13. September 2000 (Stand am 25. Oktober 2005)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 25 Absatz 1 Buchstabe i und 25a des Bundesgesetzes vom
-26. März 19311 über Aufenthalt und Niederlassung der Ausländer (ANAG),
+gestützt auf die Artikel 25 Absatz 1 und 25a des Bundesgesetzes vom
+26. März 19311 über Aufenthalt und Niederlassung der Ausländer (ANAG),2
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -27,45 +27,46 @@ Art. 1
 Gegenstand
 
 Diese Verordnung:
+a.3 legt die Grundsätze und Ziele der Integration der Ausländerinnen und Ausländer fest;
+b.4 regelt die Aufgaben und die Organisation der Eidgenössischen Ausländerkommission (Kommission), die Aufgaben des Bundesamtes für Migration
+(Bundesamt) und das Verhältnis zwischen Kommission und Bundesamt;
+c.
+Art. 2
+
+regelt die Gewährung von Finanzhilfen nach Artikel 25a ANAG.
+Geltungsbereich
+
+1 Diese Verordnung gilt für Ausländerinnen und Ausländer:
+
 a.
 
-legt die Ziele der Integration der Ausländerinnen und Ausländer fest;
+mit einer dauerhaften Aufenthaltsbewilligung oder einer Niederlassungsbewilligung;
 
 b.
 
-regelt die Aufgaben und die Organisation der Eidgenössischen Ausländerkommission (Kommission) sowie ihr Verhältnis zum Bundesamt für Ausländerfragen (Bundesamt);
+die nach Artikel 14a Absatz 3, 4 oder 4bis ANAG eine vorläufige Aufnahme
+erhalten haben.5
 
-c.
+2 Die
 
-regelt die Gewährung von Finanzhilfen nach Artikel 25a ANAG.
-
-Art. 2
-
-Geltungsbereich
-
-1 Diese Verordnung gilt für Ausländerinnen und Ausländer mit einer dauerhaften
-
-Aufenthaltsbewilligung oder einer Niederlassungsbewilligung.
-2 Die Finanzhilfen zur Integration von Flüchtlingen und Schutzbedürftigen, die Anspruch auf eine Aufenthaltsbewilligung haben, richten sich nach Artikel 91 Absatz 4
-des Asylgesetzes vom 26. Juni 19982 und Artikel 45 der Asylverordnung 2 vom
-11. August 19993 über Finanzierungsfragen.
-
-Art. 3
-
-Ziele
-
-1 Die Integration ist eine Querschnittaufgabe, welche von der Gesellschaft und den
-
-eidgenössischen, kantonalen, kommunalen und lokalen Behörden zusammen mit den
-Ausländerorganisationen wahrzunehmen ist.
+Finanzhilfen zur Integration von Flüchtlingen und Schutzbedürftigen, die
+Anspruch auf eine Aufenthaltsbewilligung haben, richten sich nach Artikel 91
 
 AS 2000 2281
 1
 SR 142.20
 2
-SR 142.31
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
 3
-SR 142.312
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+4
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+5
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
 
 1
 
@@ -73,7 +74,17 @@ SR 142.312
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-2 Sie umfasst alle Bestrebungen, die :
+Absatz 4 des Asylgesetzes vom 26. Juni 19986 und Artikel 45 der Asylverordnung 2
+vom 11. August 19997 über Finanzierungsfragen.
+Art. 3
+
+Grundsätze und Ziele8
+
+1 Die Integration ist eine Querschnittaufgabe, welche von der Gesellschaft und den
+
+eidgenössischen, kantonalen, kommunalen und lokalen Behörden zusammen mit den
+Ausländerorganisationen wahrzunehmen ist.
+2 Sie umfasst alle Bestrebungen, die:
 
 a.
 
@@ -88,15 +99,90 @@ c.
 Ausländerinnen und Ausländer mit dem Aufbau des Staates, den gesellschaftlichen Verhältnissen sowie den Lebensbedingungen in der Schweiz
 vertraut machen;
 
-d.
-
-günstige Rahmenbedingungen für die Chancengleichheit und die Teilnahme
-der ausländischen Bevölkerung am gesellschaftlichen Leben schaffen.
-
+d.9 günstige Rahmenbedingungen für die Chancengleichheit, die Mitverantwortung und die Teilnahme der ausländischen Bevölkerung am gesellschaftlichen Leben schaffen.
 3 Sie setzt sowohl die Bereitschaft der Ausländerinnen und Ausländer zur Eingliede-
 
 rung in die Gesellschaft als auch die Offenheit der schweizerischen Bevölkerung
 voraus.
+Art. 3a10
+
+Beitrag der Ausländerinnen und Ausländer zur Integration
+
+1 Ausländerinnen und Ausländer tragen zu ihrer Integration bei, indem sie nament-
+
+lich:
+a.
+
+die rechtsstaatliche Ordnung und die demokratischen Prinzipien respektieren;
+
+b.
+
+eine Landessprache erlernen;
+
+c.
+
+den Willen zur Teilnahme am Wirtschaftsleben und zum Erwerb von Bildung bekunden.
+
+2 Ausländerinnen
+
+und Ausländer werden auf bestehende integrationsfördernde
+Angebote einschliesslich der Berufs- und Laufbahnberatung hingewiesen.
+
+6
+7
+8
+9
+10
+
+2
+
+SR 142.31
+SR 142.312
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+Eingefügt durch Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+
+Integration von Ausländerinnen und Ausländern
+
+Art. 3b11
+
+142.205
+
+Berücksichtigung des Integrationsgrades
+
+1 Bei der Ausübung des Ermessens durch die Behörden, insbesondere bei der Ertei-
+
+lung der Niederlassungsbewilligung und bei der Anordnung von Weg- und Ausweisungen sowie Einreiseverboten, wird der Integrationsgrad der Ausländerinnen und
+Ausländer berücksichtigt.
+2 Ist die zuständige kantonale Behörde bereit, die Niederlassungsbewilligung vorzei-
+
+tig zu erteilen, so kann das Bundesamt die Entlassung aus der eidgenössischen
+Kontrolle verfügen (Art. 19 Abs. 3 der VV vom 1. März 194912 zum Bundesgesetz
+über Aufenthalt und Niederlassung der Ausländer), wenn:
+a.
+
+eine erfolgreiche Integration im Sinne von Artikel 3a Absatz 1 vorliegt; und
+
+b.
+
+die Ausländerin oder der Ausländer seit fünf Jahren ununterbrochen eine
+Aufenthaltsbewilligung besitzt.
+
+Art. 3c13
+
+Besuch eines Sprach- und Integrationskurses
+
+1 Die Erteilung einer Aufenthaltsbewilligung an Personen, zu deren Aufgaben die
+
+religiöse Betreuung oder die Vermittlung von Herkunftssprache und -kultur gehören,
+kann mit der Bedingung verbunden werden, einen Sprach- und Integrationskurs zu
+besuchen.
+2 Die zuständige kantonale Behörde weist die Ausländerin oder den Ausländer auf
+
+entsprechende Kursangebote hin.
 
 2. Abschnitt: Aufgaben und Organisation der Kommission
 Art. 4
@@ -106,13 +192,35 @@ Tätigkeitsbereich
 1 Die Kommission befasst sich mit sozialen, wirtschaftlichen, kulturellen, politi-
 
 schen, demographischen und rechtlichen Fragen, die sich aus der Anwesenheit von
-Ausländerinnen und Ausländern in der Schweiz ergeben, namentlich um das Zusammenleben der schweizerischen und ausländischen Bevölkerung zu erleichtern.
-2 Sie arbeitet mit den zuständigen Behörden des Bundes, der Kantone und der Ge-
+Ausländerinnen und Ausländern in der Schweiz ergeben, namentlich um das
+Zusammenleben der schweizerischen und ausländischen Bevölkerung zu erleichtern.
+2 Sie
 
-meinden, den kantonalen und kommunalen Ausländerdiensten und Ausländerkommissionen sowie mit den Ausländerorganisationen und den im Bereich der Integration tätigen Nichtregierungsorganisationen zusammen. Sie beteiligt sich am internationalen Meinungs- und Erfahrungsaustausch.
-3 Sie koordiniert ihre Tätigkeit mit der Eidgenössischen Kommission für Flüchtlingsfragen und der Eidgenössischen Kommission gegen Rassismus.
+arbeitet mit den zuständigen Behörden des Bundes, der Kantone und der
+Gemeinden, den kantonalen und kommunalen Ausländerdiensten und Ausländerkommissionen sowie mit den Ausländerorganisationen und den im Bereich der
+Integration tätigen Nichtregierungsorganisationen zusammen. Sie beteiligt sich am
+inter-nationalen Meinungs- und Erfahrungsaustausch.
 
+3 Sie koordiniert ihre Tätigkeit mit der Eidgenössischen Kommission für Flücht-
+
+lingsfragen und der Eidgenössischen Kommission gegen Rassismus.
+
+11
+12
+13
+
+Eingefügt durch Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+SR 142.201
+Eingefügt durch Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+
+3
+
+142.205
 Art. 5
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Information
 
@@ -127,14 +235,9 @@ Art. 6
 Ausbildung
 
 Die Kommission unterstützt in Zusammenarbeit mit den zuständigen kantonalen
-Behörden die Schaffung von schulischen und beruflichen Aus- und Weiterbildungsmöglichkeiten für Ausländerinnen und Ausländer sowie die Anerkennung dieser Ausbildungen.
-2
-
-Integration von Ausländerinnen und Ausländern
-
+Behörden die Schaffung von schulischen und beruflichen Aus- und Weiterbildungsmöglichkeiten für Ausländerinnen und Ausländer sowie die Anerkennung
+dieser Ausbildungen.
 Art. 7
-
-142.205
 
 Vermittlung
 
@@ -151,9 +254,10 @@ tionsfragen veröffentlichen.
 
 und Empfehlungen zu bestimmten Fragen einholen. Sie entscheiden über deren
 Veröffentlichung.
-3 Die Kommission wird bei Gesetzgebungsverfahren im Bereich der Migration an-
+3 Die
 
-gehört.
+Kommission wird bei Gesetzgebungsverfahren im Bereich der Migration
+angehört.
 Art. 9
 
 Tätigkeitsbericht
@@ -163,7 +267,8 @@ Art. 10
 
 Zusammenkünfte
 
-Die Kommission organisiert regelmässig Zusammenkünfte, die dem Meinungsaustausch dienen, insbesondere mit Vertreterinnen und Vertretern der Ausländerorganisationen sowie der kantonalen und kommunalen Ausländerkommissionen und Ausländerdienste.
+Die Kommission organisiert regelmässig Zusammenkünfte, die dem Meinungsaustausch dienen, insbesondere mit Vertreterinnen und Vertretern der Ausländerorganisationen sowie der kantonalen und kommunalen Ausländerkommissionen und
+Ausländerdienste.
 Art. 11
 
 Finanzhilfen
@@ -174,7 +279,14 @@ diese Kompetenz an einen Ausschuss aus Kommissionsmitgliedern delegieren.
 2 Sie kann die Ausrichtung von Finanzhilfen für Projekte oder die Erteilung von
 
 Leistungsaufträgen beantragen.
+
+4
+
+Integration von Ausländerinnen und Ausländern
+
 Art. 12
+
+142.205
 
 Geheimhaltungspflicht
 
@@ -185,17 +297,13 @@ Organisation
 
 1 Die Mitglieder sowie die Präsidentin oder der Präsident und die zwei Vizepräsi-
 
-dentinnen oder Vizepräsidenten der Kommission werden durch den Bundesrat gewählt. Mindestens die Hälfte der Mitglieder und eine Vizepräsidentin oder ein Vizepräsident sind Ausländerinnen oder Ausländer.
+dentinnen oder Vizepräsidenten der Kommission werden durch den Bundesrat
+gewählt. Mindestens die Hälfte der Mitglieder und eine Vizepräsidentin oder ein
+Vizepräsident sind Ausländerinnen oder Ausländer.
 2 Die Kommission ist administrativ dem Bundesamt zugeordnet.
-3 Im übrigen organisiert sich die Kommission selbst.
-
-3
-
-142.205
+3 Im Übrigen organisiert sich die Kommission selbst.
 
 Art. 14
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Verhältnis zum Bundesamt
 
@@ -206,20 +314,37 @@ und informiert sie über die Ergebnisse.
 2 Es nimmt mit beratender Stimme an den Sitzungen der Kommission teil.
 3 Es stellt der Kommission ein unabhängiges Sekretariat zur Verfügung.
 
+2a. Abschnitt:14 Aufgaben des Bundesamtes
+Art. 14a
+1 Das Bundesamt koordiniert die Massnahmen der Bundesstellen zur Integration der
+
+Ausländerinnen und Ausländer, insbesondere in den Bereichen der Arbeitslosenversicherung, der Berufsbildung und des Gesundheitswesens.
+2 Es stellt den Informations- und Erfahrungsaustausch mit den Kantonen sicher.
+
+Dazu bezeichnen die Kantone dem Bundesamt eine Ansprechstelle für Integrationsfragen. Die Gemeinden werden in geeigneter Weise miteinbezogen.
+
 3. Abschnitt: Finanzhilfen
 Art. 15
 
 Gewährung von Finanzhilfen
 
 Die Finanzhilfen nach Artikel 25a ANAG werden im Rahmen der bewilligten Kredite für Projekte und den Aufbau von Strukturen ausgerichtet.
+
+14
+
+Eingefügt durch Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+
+5
+
+142.205
 Art. 16
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Förderungsbereiche
 
-Finanzhilfen können insbesondere gewährt werden, um :
-
-4
-
+Finanzhilfen können insbesondere gewährt werden, um:
 a.
 
 die Allgemeinbildung der Ausländerinnen und Ausländer und ihre Kenntnis
@@ -235,8 +360,7 @@ Initiativen und Projekte zu fördern, die der besonderen Situation der Migrantin
 
 d.
 
-die Beziehung der Ausländerinnen und Ausländer zu ihrer Sprache und
-Kultur aufrechtzuerhalten;
+die Beziehung der Ausländerinnen und Ausländer zu ihrer Sprache und Kultur aufrechtzuerhalten;
 
 e.
 
@@ -271,13 +395,10 @@ stellen;
 
 l.
 
-wissenschaftliche Studien im Bereich der Integration zu unterstützen.
+wissenschaftliche Studien im Bereich der Integration zu unterstützen;
 
-Integration von Ausländerinnen und Ausländern
-
+m.15 Projekte zu fördern, die der Gewalt und der Straffälligkeit vorbeugen.
 Art. 17
-
-142.205
 
 Prioritätenordnung
 
@@ -285,12 +406,33 @@ Prioritätenordnung
 so erstellt das Eidgenössische Justiz- und Polizeidepartement (Departement) auf
 Antrag der Kommission und nach Anhörung der Eidgenössischen Kommission für
 Flüchtlingsfragen eine Prioritätenordnung, nach der die Gesuche beurteilt werden.
-Art. 18
+Art. 1816
 
 Einreichung der Gesuche
 
-1 Gesuche um Finanzhilfen sind bei der Kommission einzureichen.
-2 Sie müssen folgende Unterlagen enthalten:
+1 Gesuche
+
+um Finanzhilfen sind bei der Kommission einzureichen. Vorbehalten
+bleibt Absatz 2.
+
+15
+16
+
+6
+
+Eingefügt durch Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+
+Integration von Ausländerinnen und Ausländern
+
+142.205
+
+2 Das Bundesamt kann in Absprache mit den kantonalen Behörden eine Ansprech-
+
+stelle für Integrationsfragen nach Artikel 14a Absatz 2 ermächtigen, Gesuche entgegenzunehmen und mit einer Empfehlung an die Kommission weiterzuleiten.
+3 Die Gesuche müssen folgende Unterlagen enthalten:
 
 a.
 
@@ -302,30 +444,25 @@ ein Budget;
 
 c.
 
-einen Finanzierungsplan;
+den Nachweis über die angemessene finanzielle Beteiligung eines Dritten.
 
-d.
+4 Das Bundesamt erlässt im Einvernehmen mit der Kommission Weisungen über die
 
-eine Stellungnahme und in der Regel eine finanzielle Verpflichtung eines
-Kantons, einer Gemeinde oder eines beteiligten Dritten.
-
-3 Das Bundesamt erlässt im Einvernehmen mit der Kommission Weisungen über die
 Gesuchseinreichung.
-
 Art. 19
 
 Prüfung der Gesuche
 
-1 Die Kommission kontrolliert, ob das Gesuch die formellen Voraussetzungen er-
+1 Die
 
-füllt. Erachtet sie das Gesuch als ungenügend, so weist sie die Gesuchstellerin oder
-den Gesuchsteller auf die Möglichkeit einer Ergänzung hin.
+Kommission kontrolliert, ob das Gesuch die formellen Voraussetzungen
+erfüllt.17
+
 2 Sie nimmt zum Gesuch Stellung und berücksichtigt dabei den Zweck des Gesuchs,
 
 die Ziele der Integrationsförderung und die Prioritätenordnung.
-3 Sie überweist das Gesuch mit ihrer Stellungnahme an das Bundesamt, welches im
+3 Sie überweist das Gesuch mit ihrer Stellungnahme an das Bundesamt.18
 
-Rahmen seiner Zuständigkeit selber entscheidet oder das Gesuch an das Departement zum Entscheid weiterleitet.
 Art. 20
 
 Entscheid und Modalitäten der Auszahlung
@@ -341,17 +478,27 @@ b.
 
 das Departement für höhere Beträge.
 
-2 Von der Stellungnahme der Kommission abweichende Entscheide sind zu begründen.
+2 Von der Stellungnahme der Kommission abweichende Entscheide sind zu begrün-
+
+den.
 3 Das Bundesamt erlässt Weisungen über die Modalitäten der Auszahlung.
-
-5
-
-142.205
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 4. Abschnitt: Inkrafttreten
 Art. 21
 Diese Verordnung tritt am 1. Oktober 2000 in Kraft.
 
-6
+17
+18
+
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+Fassung gemäss Ziff. I der V vom 7. Sept. 2005, in Kraft seit 1. Febr. 2006
+(AS 2005 4769).
+
+7
+
+142.205
+
+8
+
+Bürgerrecht. Niederlassung. Aufenthalt
