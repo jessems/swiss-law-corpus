@@ -1,0 +1,336 @@
+---
+jurisdiction: "SH"
+number: "172.101"
+title: "Verordnung über die Organisation der kantonalen Verwaltung"
+lang: "de"
+version: "2006-02-01"
+source: "https://www.lexfind.ch/tolv/71457/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/14143"
+format: "pdf"
+---
+
+Verordnung
+über die Organisation der kantonalen Verwaltung
+(Organisationsverordnung)
+vom 6. Mai 1986
+
+Der Regierungsrat des Kantons Schaffhausen,
+gestützt auf Art. 68 der Kantonsverfassung 1) sowie Art. 31 und 33 des Gesetzes über die Organisation der Regierungs- und Verwaltungstätigkeit
+(Organisationsgesetz) vom 18. Februar 1985 2),
+verordnet:
+
+I.
+
+Aufgabenbereich der Departemente
+
+§ 1 3)
+Departement des Innern
+1 Der Aufgabenbereich des Departementes des Innern umfasst:
+
+a) Allg. Gesundheitswesen (inkl. Prävention)
+b) Spitäler 11)
+c) Alters- und Pflegeheime
+d) ... 15)
+e) Krankenversicherung
+f) Lebensmittelkontrolle
+g) Veterinärwesen
+h) Umweltschutz (inkl. Gewässerschutz)
+i) Sozialhilfe
+j) Sozialversicherungen
+k) Ausländerwesen (inkl. Integration)
+l) Gastgewerbe und Spielautomaten
+m) Warenhandel und Hausierwesen
+n) Jagd und Fischerei
+o) Opferhilfe 8)
+2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+
+Sekretariat (mit Gesundheitsamt und Koordinationsstelle für Umweltschutz)
+Ausländeramt
+Amt für Lebensmittelkontrolle und Umweltschutz
+... 17)
+... 17)
+... 12)
+Sozialamt
+Sozialversicherungsamt
+
+3 Ausserdem werden dem Departement des Innern die selbständigen Anstalten der Sozialversicherungen und die Spitäler Schaffhausen
+zugeordnet. 18)
+
+§ 2 11)
+1 Der Aufgabenbereich des Erziehungsdepartementes umfasst:
+
+a) Kindergarten
+b) Volksschule
+c) Sonderschulen
+d) Kantonsschule
+e) Hochschulen
+f) Fachhochschulen und höhere Fachschulen
+g) Berufsberatung
+h) Berufliches Bildungswesen
+i) Ausbildungen für Berufe im Gesundheitswesen
+j) Schulärztliche und schulzahnärztliche Aufgaben
+k) Schulpsychologie / Erziehungsberatung
+l) Jugendhilfe
+m) Jugend und Sport
+
+n) Sport-Toto
+o) Eltern- und Erwachsenenbildung
+p) Stipendien
+q) Kultur
+r) Kirchenwesen
+s) Informatik und Datenverarbeitung
+2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
+a) Sekretariat
+aa) Rechtsdienst
+bb) Stipendienstelle
+cc) Schulpsychologischer Dienst / Erziehungsberatungsstelle
+dd) Schulischer Sozialdienst
+ee) Schulzahnklinik
+ff)
+Fachstelle Sonderpädagogik 19)
+gg) Kulturförderung
+b) Schulamt (mit Sprachheildienst)
+c) Sportamt
+d) Berufsbildungsamt (mit Berufs- und Studienberatung)
+e) Berufsbidlungszentrum (mit Schule für Pflegeberufe) 16)
+f) Physiotherapieschule 16)
+g) Kantonsschule
+h) Pädagogische Hochschule
+i) Informatik-Strategiestelle
+3 Ausserdem werden dem Erziehungsdepartement die KSD (Kanton und Stadt Schaffhausen Datenverarbeitung) und die Schaffhauser
+
+Sonderschulen zugeordnet.
+§ 3 3)
+Baudepartement
+1 Der Aufgabenbereich des Baudepartementes umfasst:
+
+a) Hochbau
+b) Tiefbau (inkl. Nationalstrassen)
+c) Strassenverkehr und Schifffahrt
+d) Öffentlicher Verkehr
+e) Baubewilligungen
+f) Grundstückverwaltung
+g) Raumplanung
+h) Natur- und Heimatschutz
+i) Forstwirtschaft
+j) Wasserwirtschaft
+k) Denkmalpflege und Archäologie
+l) Energie
+m) Aussenbeziehungen, soweit nicht andere Departemente zuständig sind
+2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen gebildet:
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+
+Sekretariat
+Rechtsdienst
+Bauinspektorat
+Planungs- und Naturschutzamt (mit Denkmalpflege)
+Tiefbauamt
+Strassenverkehrs- und Schifffahrtsamt
+Hochbauamt (mit Energiefachstelle und Kantonsarchäologie)
+Kantonsforstamt
+Koordinationsstelle öffentlicher Verkehr 7)
+
+3 Dem Baudepartement werden zugeordnet: 7)
+
+a) Elektrizitätswerk des Kantons Schaffhausen AG
+b) Regionale Verkehrsbetriebe Schaffhausen RVSH
+§ 4 3)
+Volkswirtschaftsdepartement
+1 Der Aufgabenbereich des Volkswirtschaftsdepartementes umfasst:
+
+a)
+b)
+c)
+d)
+e)
+
+Industrie, Gewerbe und Arbeit
+Wirtschaftsförderung
+Landwirtschaft
+Tourismus
+Rechtssetzung und Rechtsfragen, soweit nicht andere Departemente zuständig sind
+
+f) Justizverwaltung (inkl. Staatsanwaltschaft)
+g) Strafvollzug 5)
+h) Gefängnis 5)
+i) Zivilstand, Bürgerrecht, Adoptionen, Namensänderungen, Vormundschaft, Erbschaft und Ehevermittlung
+j) Gemeindewesen, soweit nicht andere Departemente zuständig sind
+k) Finanzausgleich
+l) Grundbuch
+m) Grundstückschätzung
+n) Bodenrecht
+o) Vermessung
+p) Meliorationswesen
+q) Handelsregister
+r) Aufsicht über die berufliche Vorsorge und Stiftungen
+s) Statistik
+t) Datenschutz
+2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+
+Sekretariat
+Wirtschaftsamt
+Arbeitsamt
+Landwirtschaftsamt
+Amt für Justiz und Gemeinden
+Staatsanwaltschaft
+Gefängnisverwaltung 5)
+Grundbuchamt
+Amt für Grundstückschätzungen
+Vermessungsamt
+Handelsregisteramt
+
+3 Dem Volkswirtschaftsdepartement werden zugeordnet:
+
+a)
+b)
+c)
+d)
+e)
+
+Schaffhauser Kantonalbank
+Kaufmännisches Direktorium
+Bauernkreditkasse
+Aufsichtsstelle über den Datenschutz
+Wirtschaftsförderungsstelle
+
+§ 5 3)
+Finanzdepartement
+1 Der Aufgabenbereich des Finanzdepartementes umfasst:
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+
+Finanzverwaltung
+Finanzkontrolle
+Steuern
+Personal
+Polizeiwesen (inkl. Feuerpolizei) 13)
+Verkehrsstrafsachen
+Katastrophenbewältigung
+Zivilschutz (inkl. Kulturgüterschutz)
+Militärisches Kontrollwesen
+Zeughausverwaltung
+Gebäudeversicherung und Feuerwehr
+
+2 Zur Erfüllung dieser Aufgaben werden folgende Dienststellen und Anstalten gebildet:
+
+a) Sekretariat
+b) Personalamt
+c) ... 9)
+d) Finanzverwaltung
+e) Steuerverwaltung
+f) Polizei
+g) Verkehrsstrafamt
+h) Amt für Militär und Zivilschutz
+i) Feuerpolizei 14)
+3 Dem Finanzdepartement werden zugeordnet:
+a) Kantonale Pensionskasse Schaffhausen
+b) Gebäudeversicherung
+c) Finanzkontrolle 10)
+
+II.
+
+Ergänzende Bestimmungen
+
+§ 5a 6)
+Staatskanzlei
+
+Die Staatskanzlei (inkl. Staatsarchiv) ist dem Departement des jeweiligen Regierungspräsidenten zugeordnet.
+§ 6
+Umweltschutz
+
+Die Aufgaben des Umweltschutzes werden entsprechend der vom Regierungsrat festgelegten Umweltschutzorganisation wahrgenommen.
+§ 7
+Zuteilung neuer Sachgebiete
+
+Vorstehend nicht genannte Sachgebiete teilt der Regierungsrat einem Departement zu.
+§ 8
+Unterteilung der Dienststellen
+1 Die Departemente können ihre Dienststellen weiter unterteilen.
+2 Mit der Unterteilung ist auch die Unterschriftenberechtigung zu regeln.
+
+§ 9
+Pflichtenheft
+
+Für jede Stelle ist ein Pflichtenheft zu erlassen, das Aufgabenbereich, Kompetenzen und Verantwortung festlegt.
+§ 10
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1987 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 4) und in die kantonale Gesetzessammlung
+aufzunehmen.
+
+Fussnoten:
+Amtsblatt 1986, S. 435
+1) SHR 101.000.
+2) SHR 172.100.
+3) Fassung gemäss RRB vom 3. Januar 2001, in Kraft getreten am 1. Januar
+2001 (Amtsblatt 2001, S. 63).
+4) Amtsblatt 1986, S. 435.
+5) Fassung gemäss RRB vom 3. Januar 2001, in Kraft getreten am 1. Juni 2001
+(Amtsblatt 2001, S. 63).
+6) Eingefügt durch RRB vom 3. Januar 2001, in Kraft getreten am 1. Januar
+2001 (Amtsblatt 2001, S. 63).
+7) Fassung gemäss RRB vom 29. Mai 2001, in Kraft getreten am 1. Juni 2001
+(Amtsblatt 2001, S. 855).
+8) Eingefügt durch RRB vom 26. März 2002, in Kraft getreten am 1. April 2002
+(Amtsblatt 2002, S. 463).
+9) Aufgehoben gemäss RRB vom 25. Juni 2002, in Kraft getreten am 1. Juli
+2002 (Amtsblatt 2002, S. 981).
+10) Eingefügt durch RRB vom 25. Juni 2002, in Kraft getreten am 1. Juli 2002
+(Amtsblatt 2002, S. 981).
+11) Fassung gemäss RRB vom 18. Januar 2005, in Kraft getreten am 1. Januar
+2005 (Amtsblatt 2005, S. 115).
+12) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am 1. Januar
+2005 (Amtsblatt 2005, S. 115).
+13) Fassung gemäss RRB vom 14. Dezember 2004, in Kraft getreten am 1. Januar
+2005 (Amtsblatt 2004, S. 1919).
+14) Eingefügt durch RRB vom 14. Dezember 2004, in Kraft getreten am 1. Januar
+2005 (Amtsblatt 2004, S. 1919).
+15) Aufgehoben durch RRB vom 18. Januar 2005, in Kraft getreten am 1. Januar
+2005 (Amtsblatt 2005, S. 619).
+16) Fassung gemäss RRB vom 29. November 2005, in Kraft getreten am 1. Januar
+2006 (Amtsblatt 2005, S. 1647).
+17) Aufgehoben durch RRB vom 20. Dezember 2005, in Kraft getreten am 1.
+Januar 2006 (Amtsblatt 2005, S. 1785).
+18) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft getreten am 1. Januar
+2006 (Amtsblatt 2005, S. 1785).
+19) Fassung gemäss RRB vom 17. Januar 2006, in Kraft getreten am 1. Februar
+2006 (Amtsblatt 2006, S. 86).
