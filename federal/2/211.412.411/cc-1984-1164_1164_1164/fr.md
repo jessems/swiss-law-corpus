@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordonnance du 1<sup>er</sup> octobre 1984 sur l'acquisition d'immeubles par des personnes à l'étranger (OAIE)"
 short: "OAIE"
 lang: "fr"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20050401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20050401-fr-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20060201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par des personnes à l’étranger
 211.412.411
 
 (OAIE)
-du 1er octobre 1984 (Etat le 22 mars 2005)
+du 1er octobre 1984 (Etat le 31 janvier 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 36, al. 1, de la loi fédérale du 16 décembre 1983 sur l’acquisition
@@ -37,7 +37,7 @@ Acquisition d’immeubles
 a.2 la participation à la constitution ou, si par ceci l’acquéreur renforce sa position, à l’augmentation du capital de personnes morales dont le but réel est
 l’acquisition d’immeubles (art. 4, al. 1, let. e, LFAIE) qui n’est pas soustraite
 au régime de l’autorisation au sens de l’art. 2, al. 2, let. a, LFAIE;
-b.3 l’acquisition d’un immeuble qui n’est pas soustraite au régime de l’autorisation au sens de l’art. 2, al. 2, let. a, LFAIE, lors d’une reprise d’un patrimoine ou d’une entreprise (art. 181 du code des obligations - CO4) ou lors
+b.3 l’acquisition d’un immeuble qui n’est pas soustraite au régime de l’autorisation au sens de l’art. 2, al. 2, let. a, LFAIE, lors d’une reprise d’un patrimoine ou d’une entreprise (art. 181 du code des obligations, CO4) ou lors
 d’une fusion, d’une scission, d’une transformation ou d’un transfert de patrimoine au sens de la loi du 3 octobre 2003 sur la fusion (LFus)5 si de ce fait
 les droits de l’acquéreur sur cet immeuble s’accroissent;
 c.
@@ -73,10 +73,8 @@ Dispositions complémentaires et d'exécution du CC
 
 b.
 
-le financement de l’achat d’un immeuble ou de sa construction, si les
-accords intervenus, le montant des crédits octroyés ou la situation financière
-du débiteur placent l’acquéreur ou le maître d’ouvrage dans un rapport de
-dépendance particulière à l’égard du créancier;
+le financement de l’achat d’un immeuble ou de sa construction, si les accords intervenus, le montant des crédits octroyés ou la situation financière du
+débiteur placent l’acquéreur ou le maître d’ouvrage dans un rapport de dépendance particulière à l’égard du créancier;
 
 c.
 
@@ -167,9 +165,7 @@ soit un autre droit.
 3 Lorsque les conditions du domicile sont remplies, sont réputées au bénéfice d’un
 
 autre droit les personnes au service:
-a.14 de missions diplomatiques, de postes consulaires, d’organisations internationales ayant leur siège en Suisse et missions permanentes auprès de ces
-organisations (carte de légitimation du Département fédéral des affaires
-étrangères);
+a.14 de missions diplomatiques, de postes consulaires, d’organisations internationales ayant leur siège en Suisse et missions permanentes auprès de ces organisations (carte de légitimation du Département fédéral des affaires étrangères);
 b.
 
 Art. 6
@@ -212,8 +208,8 @@ Apparthôtels
 2 L’exploitation durable en la forme hôtelière (art. 10, let. b, LFAIE) est assurée si
 
 l’acte de constitution de la propriété par étages et le règlement d’administration et
-d’utilisation (art. 712d et s. CC16) obligent les copropriétaires à mettre leur logement
-à la disposition de l’hôtelier; les autorisations doivent être assorties des charges prévues à cet effet (art. 11, al. 2, let. g).
+d’utilisation (art. 712d ss CC16) obligent les copropriétaires à mettre leur logement à
+la disposition de l’hôtelier; les autorisations doivent être assorties des charges prévues à cet effet (art. 11, al. 2, let. g).
 3 Les autorisations exigées par le droit cantonal pour l’exploitation d’un hôtel sont
 
 réservées.
@@ -309,7 +305,7 @@ Conditions et charges
 
 1 Si une personne à l’étranger, son conjoint ou ses enfants de moins de 18 ans sont
 
-déja propriétaires d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, LFAIE,
+déjà propriétaires d’une résidence secondaire au sens de l’art. 9, al. 1, let. c, LFAIE,
 d’un logement de vacances ou d’un appartement dans un apparthôtel, elle ne peut
 acquérir un autre immeuble de ce genre qu’à la condition d’aliéner d’abord le premier (art. 12, let. d, LFAIE).26
 2 En règle générale, les autorisations doivent au moins être assorties des charges sui-
@@ -357,8 +353,7 @@ de prévoyance en faveur du personnel ou servant de logements à caractère
 social, interdiction de les aliéner pendant dix ans à partir de l’acquisition;
 d.
 
-en cas d’immeubles destinés à la construction de logements à caractère
-social ou comprenant de tels logements, interdiction pour l’acquéreur de les
+en cas d’immeubles destinés à la construction de logements à caractère social ou comprenant de tels logements, interdiction pour l’acquéreur de les
 utiliser pour lui-même;
 
 e.28 lorsqu’il s’agit d’une résidence secondaire au sens de l’art. 9, al. 1, let. c,
@@ -578,8 +573,7 @@ al. 1, OLCP38);
 
 b.
 
-l’acquéreur déclare par écrit qu’il acquiert l’immeuble comme résidence
-secondaire;
+l’acquéreur déclare par écrit qu’il acquiert l’immeuble comme résidence secondaire;
 
 c.
 
@@ -609,8 +603,7 @@ a.
 
 du secrétariat de la Commission fédérale des banques, lorsqu’il s’agit de
 l’assujettissement au régime de l’autorisation pour l’acquisition de parts
-d’un fonds de placement immobilier qui ne fait pas l’objet d’un marché
-régulier ou de parts d’un patrimoine analogue (art. 4, al. 1, let. c, LFAIE);
+d’un fonds de placement immobilier qui ne fait pas l’objet d’un marché régulier ou de parts d’un patrimoine analogue (art. 4, al. 1, let. c, LFAIE);
 
 b.
 
@@ -765,17 +758,17 @@ Contingents d’autorisation
 1 Le nombre maximum, prévu pour l’ensemble du pays, des autorisations portant sur
 
 l’acquisition de logements de vacances et d’appartements dans des apparthôtels est
-fixé à 1400 par année.
+fixé à 1420 par année.
 2 Les contingents cantonaux et annuels d’autorisations sont fixés comme suit:
-
 Berne
 Lucerne
 Uri
 Schwyz
-Unterwald-le-Haut
-Unterwald-le-Bas
+Obwald
+Nidwald
 Glaris
 Fribourg
+Schaffhouse
 
 54
 
@@ -789,8 +782,9 @@ Fribourg
 20
 20
 50
+20
 
-Schaffhouse
+Appenzell Rhodes-Extérieures
 Saint-Gall
 Grisons
 Tessin
@@ -798,6 +792,8 @@ Vaud
 Valais
 Neuchâtel
 Jura
+
+Nouvelle teneur selon le ch. I de l’O du 11 janv. 2006 (RO 2006 93).
 
 20
 45
@@ -807,9 +803,6 @@ Jura
 310
 35
 20
-
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er sept. 2002
-(RO 2002 2469).
 
 Acquisition d'immeubles par des personnes domiciliées à l'étranger – O
 
@@ -921,7 +914,7 @@ Régime de l’autorisation
 
 Dispositions complémentaires et d'exécution du CC
 
-(art. 4 à 7 LFAIE, art. 1er et 2 OAIE)
+(art. 4 à 7 LFAIE, art. 1 et 2 OAIE)
 
 6
 

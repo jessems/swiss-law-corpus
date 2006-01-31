@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164"
 title: "Ordinanza del 1<sup>o</sup> ottobre 1984 sull'acquisto di fondi da parte di persone all'estero (OAFE)"
 short: "OAFE"
 lang: "it"
-version: "2005-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20050401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20050401-it-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1164_1164_1164/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-1164_1164_1164-20060201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di persone all’estero
 211.412.411
 
 (OAFE)
-del 1° ottobre 1984 (Stato 22 marzo 2005)
+del 1° ottobre 1984 (Stato 31 gennaio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 36 capoverso 1 della legge federale del 16 dicembre 19831
@@ -741,8 +741,8 @@ Contingenti d’autorizzazioni
 1 Il
 
 numero massimo, previsto per l’insieme del Paese, delle autorizzazioni per
-l’acquisto di abitazioni di vacanza e di unità d’abitazione in apparthotel è stabilito a
-1400 l’anno.
+l’acquisto di abitazioni di vacanza e di unità d’abitazione in apparthotel è stabilito
+a 1420 l’anno.
 
 2 I contingenti d’autorizzazioni cantonali annui sono stabiliti come segue:
 
@@ -754,6 +754,7 @@ Obvaldo
 Nidvaldo
 Glarona
 Friburgo
+Sciaffusa
 
 55
 
@@ -767,8 +768,9 @@ Friburgo
 20
 20
 50
+20
 
-Sciaffusa
+Appenzello Esterno
 San Gallo
 Grigioni
 Ticino
@@ -776,6 +778,8 @@ Vaud
 Vallese
 Neuchâtel
 Giura
+
+Nuovo testo giusta il n. I dell’O dell'11 gen. 2006 (RU 2006 93).
 
 20
 45
@@ -785,9 +789,6 @@ Giura
 310
 35
 20
-
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° sett. 2002
-(RU 2002 2469).
 
 Acquisto di fondi da parte di persone all’estero – O
 
