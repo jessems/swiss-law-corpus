@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060101-de-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 24. Januar 2006)
+vom 20. September 1999 (Stand am 7. Februar 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -162,8 +162,8 @@ Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 20
 (AS 2005 2125), Ziff. II der V des EFD vom 21. Juni 2005 (AS 2005 2509), Ziff. I der V
 des EFD vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567), vom
 28. Sept. 2005 (AS 2005 4729), vom 31. Okt. 2005 (AS 2005 4955), vom 30. Nov. 2005
-(AS 2005 5733), vom 30. Nov. 2005 (AS 2005 5731) und vom 30. Dez. 2005
-(AS 2006 75) .
+(AS 2005 5733), vom 30. Nov. 2005 (AS 2005 5731), vom 30. Dez. 2005 (AS 2006 75)
+und vom 16. Jan. 2006 (AS 2006 217).
 SR 632.10 Anhang
 
 631.146.31
@@ -323,7 +323,7 @@ Spirituosen
 zur Herstellung von
 Spirituosen
 
-6.70
+3.40
 
 zur industriellen
 Weiterverarbeitung
@@ -846,7 +846,7 @@ Futtermittelanfall
 23 90 – – Maisgrütze, d. h. grob gebrochene
 zur Herstellung von
 (geschrotete) Maiskörner, entkeimt Cornflakes
-und geschliffen
+und geschält
 23 90 – – Maiskörner geschrotet
 zu technischen Zwecken
 – – von anderem Getreide
@@ -1552,7 +1552,35 @@ Tarifnummer
 
 Warenbezeichnung
 
+Verwendung
+
 1513.
+
+zu technischen
+Zwecken
+
+1513.
+
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Herstellung von
+Speiseölen und -fetten
 
 Kokosöl (Kopraöl), Palmkernöl oder
 11 90 Babassuöl und ihre Fraktionen, auch
@@ -1571,49 +1599,23 @@ Kokosöl (Kopraöl), Palmkernöl oder
 29 98 raffiniert, aber nicht chemisch
 modifiziert
 
-1513
+1513.
 
-1513
+Fraktionen von Palmkernöl oder
+29 18 Babassuöl, auch raffiniert, nicht
+29 19 chemisch modifiziert, mit einem
+Schmelzpunkt, der über demjenigen des
+Palmkern- oder Babassuöls liegt
 
-Fraktionen von Babassuöl, auch
-29 18 raffiniert, nicht chemisch modifiziert,
+Fraktionen von Palmkernöl oder
+29 18 Babassuöl, nicht chemisch modifiziert,
 29 19 mit einem Schmelzpunkt, der über
-demjenigen des Babassuöls liegt
-
-Verwendung
-
-zu technischen
-Zwecken
-
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren)
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren)
-zur Herstellung von
-Speiseölen und -fetten
-
-Fraktionen von Babassuöl, nicht
-29 18 chemisch modifiziert, mit einem
-29 19 Schmelzpunkt, der über demjenigen
-des Babassuöls liegt, raffiniert
+demjenigen des Palmkern- oder
+Babassuöls liegt, raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt,
 wenn die Fraktionen durch Vermischen
-mit andern Rohstoffen und Materialien
+mit anderen Rohstoffen und Materialien
 einen Fabrikationsprozess durchmachen.
 Das blosse Umschmelzen in kleinere
 Behältnisse oder in bestimmte Formen
@@ -1637,9 +1639,9 @@ brutto
 
 157.70
 
-142.70
+157.70
 
-148.—
+163.––
 
 1.—
 
@@ -1819,6 +1821,10 @@ Nicht geniessbare Mischungen
 1518.
 Nichtgeniessbare Mischungen
 00 97 von tierischen Fetten
+1602.
+Rindfleisch, gekocht und gefroren, in
+50 99 Würfeln mit einer Kantenlänge von
+ungefähr 2 cm
 1701.
 Kristallzucker, fest, unbearbeitet, ohne
 11 00 Zusatz von Aroma- oder Farbstoffen
@@ -1855,11 +1861,14 @@ Zwecken
 zu technischen
 Zwecken
 zur Herstellung von
+Gulaschsuppe
+
+1.—
+
+zur Herstellung von
 Mannit, Sorbit, deren
 Ester und Gluconsäure
 
-1.—
-1.––
 31.58
 
 zur Raffinierung
@@ -1869,6 +1878,9 @@ zur Raffinierung
 zu technischen Zwecken
 
 7.—
+
+1.––
+–.10
 
 17
 
@@ -1954,7 +1966,16 @@ Weiterverarbeitung
 80 00
 99 11
 99 96
-
+2008.
+Pulpen
+zur Herstellung von
+40 10
+Produkten der
+50 10
+Tarifnummer 2007
+50 90
+99 19
+99 97
 8
 
 18
@@ -1978,6 +1999,8 @@ frei
 3.—
 –.10
 
+–.10
+
 631.146.31
 
 Zollbegünstigungsverordnung
@@ -1989,14 +2012,6 @@ Warenbezeichnung
 Verwendung
 
 2008.
-
-Pulpen
-
-zur Herstellung von
-Produkten der
-Tarifnummer 2007
-
-–.10
 
 Aloe Vera
 
@@ -2011,16 +2026,8 @@ anderen Fruchtsäften
 zur industriellen
 Weiterverarbeitung
 
-10.––
-
-2008.
 2009.
 
-40 10
-50 10
-50 90
-99 19
-99 97
 99 99
 
 Traubensaft, nicht eingedickt, nicht
@@ -2044,10 +2051,7 @@ Hefesuspensionen «Metiozim»
 2103.
 
 2106.
-
 2204.
-
-2207.
 
 Gärkellerhefen mit einem
 10 99 Trockenstoffgehalt bis 20 %
@@ -2056,7 +2060,6 @@ Gärkellerhefen mit einem
 90 00
 
 90 30
-
 29 41
 29 42
 
@@ -2064,70 +2067,13 @@ Sojasauce
 Gewürzsaucen
 
 Eiweisshydrolysate und Hefeautolysate
-
 Verarbeitungsweine, weisse oder rote
+
+2207.
 
 Ethylalkohol, nicht denaturiert, mit
 10 00 einem Alkoholgehalt von 80 % Vol
 oder mehr
-
-zur Herstellung von
-Produkten der
-Tarifnummer 2007
-zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
-zur Weiterverarbeitung
-zu Extrakten, Pulver
-und Flocken für die
-Lebensmittelindustrie
-zur Weiterverarbeitung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-15.—
-
-–.10
-–.10
-1.—
-
-1.—
-
-10.—
-
-zur Herstellung von
-Produkten der
-Tarifnummer
-2103.9000
-zur Weiterverarbeitung
-(Herstellung von
-Suppenwürzen usw.)
-
-10.—
-
-zur Weiterverarbeitung,
-andere als Herstellung
-von alkoholhaltigen
-Getränken
-direkt an alcosuisse
-Profitcenter der Eidg.
-Alkoholverwaltung eingehend, für Pflichtlager
-
-4.—
-
-20.—
-
-18.—
-
-19
-
-631.146.31
-
-Tarifnummer
-
-Zollordnung im allgemeinen
-
-Warenbezeichnung
 
 2207.
 
@@ -2141,65 +2087,76 @@ Ethylalkohol, nicht denaturiert, mit
 90 10 einem Alkoholgehalt von weniger
 als 80 % Vol
 
-2302.
-2302.
-
-30 10
-30 10
-
-Weizenkleie
-Weizenmalzkleie, aromatisiert
-
-2309.
-
-Tierfutterzubereitungen ohne Futterwert
-90 81 Bemerkung:
-90 82
-90 89 In der Einfuhrdeklaration ist der
-Produktename gemäss Bewilligung der
-Eidg. Forschungsanstalt für Nutztiere
-und Milchwirtschaft9 anzugeben.
-
-2903.
-
-Chloroform (Trichlormethan),
-13 00 technisches
-
-3823.
-
-3824.
-
-11 90
-
-Stearinsäure
-
-Zubereitungen auf der Basis von Kaolin
-90 98 (Slurry)
-3906.
-Acrylnitril-Methacrylat90 90 Pfropfcopolymer auf Butadien/Acrylnitril-Elastomer
-3920.
-Fasermasse aus Polyethylenfibrillen,
-10 00 in Form von rechteckigen, mit Wasser
-getränkten Platten
-3920.
-Andere Platten, Blätter und Folien aus
-10 00/ kompakten Kunststoffen, andere als aus
-71 90 Vulkanfiber, weder verstärkt,
-73 00/ geschichtet noch auf ähnliche Weise
-99 00 mit anderen Stoffen vereinigt, ohne
-Unterlage
-
-9
-
-20
-
-Verwendung
-
+zur Herstellung von
+Produkten der
+Tarifnummer 2007
+zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
+zur Weiterverarbeitung
+zu Extrakten, Pulver
+und Flocken für die
+Lebensmittelindustrie
+zur Weiterverarbeitung
+zur Herstellung von
+Produkten der
+Tarifnummer
+2103.9000
+zur Weiterverarbeitung
+(Herstellung von
+Suppenwürzen usw.)
+zur Weiterverarbeitung,
+andere als Herstellung
+von alkoholhaltigen
+Getränken
+direkt an alcosuisse
+Profitcenter der Eidg.
+Alkoholverwaltung eingehend, für Pflichtlager
 zur Denaturierung
 durch alcosuisse, Profitcenter der Eidg. Alkoholverwaltung
 direkt an alcosuisse
 Profitcenter der Eidg.
 Alkoholverwaltung eingehend, für Pflichtlager
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+10.––
+15.—
+
+–.10
+–.10
+1.—
+
+1.—
+
+10.—
+10.—
+
+20.—
+4.—
+
+18.—
+
+—.70
+
+15.—
+
+19
+
+631.146.31
+
+Zollordnung im allgemeinen
+
+Tarifnummer
+
+Warenbezeichnung
+
+Verwendung
+
+2302.
+
+Weizenkleie
+
 zu diätetischen Zwecken für die menschliche Ernährung
 zur Verwendung als
 Brotbackhilfsmittel
@@ -2221,13 +2178,66 @@ zum Beschichten von
 Durchschreibepapier
 zur Weiterverarbeitung
 
+2302.
+
+30 10
+30 10
+
+Weizenmalzkleie, aromatisiert
+
+2309.
+
+Tierfutterzubereitungen ohne Futterwert
+90 81 Bemerkung:
+90 82
+90 89 In der Einfuhrdeklaration ist der
+Produktename gemäss Bewilligung der
+Eidg. Forschungsanstalt für Nutztiere
+und Milchwirtschaft9 anzugeben.
+
+2903.
+
+Chloroform (Trichlormethan),
+13 00 technisches
+
+3823.
+
+11 90
+
+Stearinsäure
+
+3824.
+
+Zubereitungen auf der Basis von Kaolin
+90 98 (Slurry)
+3906.
+Acrylnitril-Methacrylat90 90 Pfropfcopolymer auf Butadien/Acrylnitril-Elastomer
+3920.
+Fasermasse aus Polyethylenfibrillen,
+10 00 in Form von rechteckigen, mit Wasser
+getränkten Platten
+3920.
+Andere Platten, Blätter und Folien aus
+10 00/ kompakten Kunststoffen, andere als aus
+71 90 Vulkanfiber, weder verstärkt,
+73 00/ geschichtet noch auf ähnliche Weise
+99 00 mit anderen Stoffen vereinigt, ohne
+Unterlage
+
+4104.
+4105.
+
+9
+
+20
+
+Nasse an- oder vorgegerbte Leder, mit
+11 00 mehr als 50 Gewichtsprozent Wasser
+19 00
+
 Zollansatz
 Fr. je 100 kg
 brutto
-
-—.70
-
-15.—
 
 70.—
 70.—
@@ -2257,8 +2267,13 @@ Herstellung von antistatisierten oder
 beschichteten Folien
 zum Bedrucken oder
 Beschriften
+zum Gerben
 
 10.—
+
+—.30
+
+10 00
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
@@ -2269,24 +2284,12 @@ Zollbegünstigungsverordnung
 
 Tarifnummer
 
-4104.
-4105.
 4106.
 
 Warenbezeichnung
 
-Nasse an- oder vorgegerbte Leder, mit
-11 00 mehr als 50 Gewichtsprozent Wasser
-19 00
-
 Verwendung
 
-zum Gerben
-
-21 00
-31 00
-40 00
-91 00
 Sulfat-Holzzellstoff, anderer als solcher
 zum Auflösen
 
@@ -2294,6 +2297,12 @@ zur Herstellung von
 Papier und Pappe oder
 Windeln und dgl.
 
+21 00
+31 00
+40 00
+91 00
+
+4703.
 11 00
 19 00
 29 00
@@ -2310,17 +2319,10 @@ Thermo-Mecanical Pulp)
 Karton aus Zellulose, in Rollen,
 13 10 mit einem Quadratmetergewicht
 von mehr als 150 g
+4810.
 
 4810.
 5007.
-
-—.30
-
-10 00
-
-4703.
-
-4810.
 
 Zollansatz
 Fr. je 100 kg
@@ -2349,6 +2351,14 @@ Streichgarngewebe aus Wolle oder aus
 11 00 feinen Tierhaaren
 19 00
 90 00
+5112.
+Kammgarngewebe aus Wolle oder aus
+11 10 feinen Tierhaaren
+11 90
+19 10
+19 90
+90 10
+90 90
 
 zur Herstellung von
 Papier und Pappe oder
@@ -2388,93 +2398,55 @@ Stickerei
 
 25.—
 
+Ausbrennstoff für die
+Stickerei
+
+25.—
+
 21
 
 631.146.31
 
 Tarifnummer
 
+5208.
+
+5210.
+5212.
+5208
+
+5210.
+5212.
+5208.
+5209.
+5210.
+5211.
+5212.
+5402.
+
 Zollordnung im allgemeinen
 
 Warenbezeichnung
 
-5112.
-
-Kammgarngewebe aus Wolle oder aus
-11 10 feinen Tierhaaren
-11 90
-19 10
-19 90
-90 10
-90 90
-5208.
-Batist-, Calicot-, Cambric-, Mousseline-,
-11 00/ Nansooc-, Percal- und Voilegewebe aus
+Batist-, Calicot-, Cambric-, Mousseline-, gewerbsmässige
+11 00/ Nansooc-, Percal- und Voilegewebe aus Stickerei
 19 00 Baumwolle, roh, mit einem Quadratmetergewicht von nicht mehr als 60 g
-5210.
-11 00/
-19 00
-5212.
-11 00
-5208
-Batist-, Calicot-, Cambric-, Mousseline-,
-11 00/ Nansooc-, Percal- und Voilegewebe aus
-19 00 Baumwolle, roh, mit einem Quadratmetergewicht von mehr als 60 g, jedoch
-nicht mehr als 120 g
-5210.
-11 00/
-19 00
-5212.
-11 00
-5208.
-Gewebe aus Baumwolle, roh oder
-12 00/ rohcremiert, mit einem Quadratmeter19 00 gewicht von mehr als 120 g
-5209.
-11 00/
-19 00
-5210.
-11 00/
-19 00
-5211.
-11 00/
-19 00
-5212.
-11 00
-21 00
-5402.
-Multifilament-Garne aus Polyamid, im
-10 00 Titerbereich von 220 bis 5500 Dezitex
-5402.
-
-22
-
-Synthetische Filamentgarne (andere als
-10 00 Nähgarne) aus Polyamid, roh, gebleicht
-41 00 oder weiss mattiert, nicht texturiert,
-51 00 ungezwirnt, von 16,7 Dezitex oder
-weniger, nicht in Aufmachung für den
-Einzelverkauf
-
-Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-Ausbrennstoff für die
-Stickerei
-
-25.—
-
-gewerbsmässige
-Stickerei
 
 50.—
 
-gewerbsmässige
-Stickerei
+11 00
+Batist-, Calicot-, Cambric-, Mousseline-, gewerbsmässige
+11 00/ Nansooc-, Percal- und Voilegewebe aus Stickerei
+19 00 Baumwolle, roh, mit einem Quadratmetergewicht von mehr als 60 g, jedoch
+nicht mehr als 120 g
 
 10.—
+
+11 00/
+19 00
+11 00
+Gewebe aus Baumwolle, roh oder
+12 00/ rohcremiert, mit einem Quadratmeter19 00 gewicht von mehr als 120 g
 
 gewerbsmässige
 Stickerei
@@ -2488,7 +2460,57 @@ zum Umspinnen oder
 Umzwirnen
 
 –.50
+
+11 00/
+19 00
+11 00/
+19 00
+11 00/
+19 00
+11 00
+21 00
+Multifilament-Garne aus Polyamid, im
+10 00 Titerbereich von 220 bis 5500 Dezitex
+
+Synthetische Filamentgarne (andere als
+10 00 Nähgarne) aus Polyamid, roh, gebleicht
+41 00 oder weiss mattiert, nicht texturiert,
+51 00 ungezwirnt, von 16,7 Dezitex oder
+weniger, nicht in Aufmachung für den
+Einzelverkauf
+5402.
+Multifilament-Garne aus Polyester, im
+20 00 Titerbereich von 220 bis 5500 Dezitex
+
+22
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+11 00/
+19 00
+
+5402.
+
+5402.
+
+Verwendung
+
+Cordura, texturierte Garne aus
+31 00 Polyamid, mit einem Titer von
+180 bis 370 dtex
+
+zur Herstellung von
+Seilen, Kordeln,
+Bänder und Gurten
+zum Zwirnen oder
+Weben
+
 10.—
+
+–.50
+55.—
 
 631.146.31
 
@@ -2496,19 +2518,10 @@ Zollbegünstigungsverordnung
 
 Tarifnummer
 
-5402.
-
 Warenbezeichnung
 
-Multifilament-Garne aus Polyester, im
-20 00 Titerbereich von 220 bis 5500 Dezitex
-
 5402.
 
-Cordura, texturierte Garne aus
-31 00 Polyamid, mit einem Titer von
-180 bis 370 dtex
-5402.
 Cordura, texturierte Garne aus Polya32 00 mid, mit einem Titer von 560 dtex
 5402.
 Synthetische Filamentgarne (Elastomer49 00 fäden) aus Polyurethan, roh, gebleicht
@@ -2544,18 +2557,9 @@ Gewebe aus synthetischen
 
 Verwendung
 
-zur Herstellung von
-Seilen, Kordeln,
-Bänder und Gurten
-zum Zwirnen oder
-Weben
-
 Zollansatz
 Fr. je 100 kg
 brutto
-
-–.50
-55.—
 
 zum Zwirnen oder
 Weben

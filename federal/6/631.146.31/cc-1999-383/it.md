@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060101-it-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 24 gennaio 2006)
+del 20 settembre 1999 (Stato 7 febbraio 2006)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -163,8 +163,8 @@ del 6 apr. 2005 (RU 2005 1827), del 29 apr. 2005 (RU 2005 2125), dal n. II dell�
 DFF del 21 giu. 2005 (RU 2005 2509), dai n. I delle O del DFF del 18 ago. 2005
 (RU 2005 4237), del 31 ago. 2005 (RU 2005 4567), del 28 set. 2005 (RU 2005 4729), del
 31 ott. 2005 (RU 2005 4955), del 30 nov. 2005 (RU 2005 5733) del 30 nov. 2005 (RU
-2005 5731) e del 30 dic. 2005 (RU 2006 75).
-RS 632.10, Allegato
+2005 5731), del 30 dic. 2005 (RU 2006 75) e del 16 gen. 2006 (RU 2006 217).
+RS 632.10 allegato
 
 631.146.31
 
@@ -312,11 +312,11 @@ Ciliegie
 20 10
 20 11
 0809.
-Prugne (comprese le pugne)
+Prugne
 40 12
 40 13
 0809.
-Prugne (comprese le pugne)
+Prugne
 40 92
 40 93
 Frutta, anche cotte in acqua o al vapore,
@@ -384,7 +384,7 @@ liquori
 per la fabbricazione di
 liquori
 
-6.70
+3.40
 
 per l’ulteriore lavorazione industriale
 
@@ -849,10 +849,10 @@ perlati, tagliati o spezzati)
 contenente ancora circa
 10 per cento di grani non mondati
 23 90 – – di granoturco
-23 90 – – cosiddetto tritello di granoturco,
+23 90 cosiddetto tritello di granoturco,
 cioè chicchi di granoturco spezzati
 grossolanamente, degerminati
-ed imbianchiti
+e mondati
 23 90 – – di granoturco spezzati
 – – di altri cereali
 29 19 – – – spelta decorticata (perlata)
@@ -902,8 +902,8 @@ umana
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la fabbricazione
-di corn flakes
+per la fabbricazione di
+corn-flakes
 
 10.00
 
@@ -1651,15 +1651,17 @@ Fondamenti per la riscossione del dazio
 
 Designazione della merce
 
-Frazioni dell’olio di babassù, anche
-29 18 raffinati, non modificate chimicamente,
-29 19 aventi un punto di fusione più elevato di
-quello dell’olio di babassù
+Frazioni dell’olio di palmisti o di
+29 18 babassù, anche raffinati, non modificate
+29 19 chimicamente, aventi un punto di fusione
+più elevato di quello dell’olio di palmisti
+o di babassù
 
-Frazioni dell’olio di babassù, non
-29 18 modificate chimicamente, aventi un
-29 19 punto di fusione più elevato di quello
-dell’olio di babassù, raffinati
+Frazioni dell’olio di palmisti o di
+29 18 babassù, non modificate chimicamente,
+29 19 aventi un punto di fusione più elevato di
+quello dell’olio di palmisti o di babassù,
+raffinati
 Osservazione:
 L’agevolazione doganale è accordata
 solo se le frazioni subiscono un
@@ -1687,16 +1689,15 @@ Oli di colza, di ravizzone o di senape,
 Impiego
 
 per raffinazione successiva e poi fabbricazione
-di grassi ed oli
-commestibili
-(La raffinazione successiva comprende una
-o più delle seguenti fasi
+di grassi e oli commestibili
+(La raffinazione successiva comprende una o
+più delle seguenti fasi
 della raffinazione:
 desacidificazione,
 decolorazione,
 deodorizzazione)
-per la fabbricazione
-di grassi o di oli
+per la fabbricazione di
+grassi o di oli
 commestibili
 
 per usi technici
@@ -1716,9 +1717,9 @@ favore
 Fr. / 100 kg
 peso lordo
 
-142.70
+157.70
 
-148.—
+163.––
 
 1.—
 
@@ -1866,6 +1867,10 @@ Miscele non alimentari di oli
 1518.
 Miscele non alimentari di grassi animali
 00 97
+1602.
+Carne di manzo, cotta e congelata, in
+50 99 cubi di una lunghezza laterale di circa 2
+cm
 1701.
 Zucchero cristallizzato, allo stato
 11 00 solido, non lavorato, senza aggiunta
@@ -1890,12 +1895,7 @@ l’ordinanza del 25 giugno 19957 sulle
 aliquote di dazio per le merci nel traffico
 con gli Stati con cui esistono accordi di
 libero scambio: fr. 4.80.
-2001.
-Cipolle argentate, in recipienti
-10 10 eccedenti 50 kg
-2001.
-Cetriolini, in recipienti
-90 91 eccedenti 50 kg
+
 7
 
 18
@@ -1933,6 +1933,11 @@ per usi tecnici
 1.––
 
 per la fabbricazione di
+minestra gulasch
+
+––.10
+
+per la fabbricazione di
 mannite, sorbite,
 dei loro esteri e di acido
 gluconico
@@ -1950,16 +1955,7 @@ simili
 
 6.—
 
-per l’ulteriore
-lavorazione industriale
-per l’ulteriore
-lavorazione industriale
-
-3.—
-
 44.88
-
-3.—
 
 631.146.31
 
@@ -1971,6 +1967,12 @@ Designazione della merce
 
 2001.
 
+Cipolle argentate, in recipienti
+10 10 eccedenti 50 kg
+2001.
+Cetriolini, in recipienti
+90 91 eccedenti 50 kg
+2001.
 Peperoncini (capsicum annuum L.),
 90 98 in recipienti eccedenti 50 kg
 2002.
@@ -2016,21 +2018,21 @@ Aloe vera
 99 99
 2009.
 
-2009.
-
 Succhi d’uva, non concentrati, non
 61 11 fermentati, senza aggiunta di alcole,
 in recipienti di capacità eccedente 3 l
 
+2009.
+
 Succhi di frutta tropicali, senza aggiunta
 80 81 di zuccheri o di altri dolcificanti
-2009.
-Altri succhi di frutta diversa dalla
-80 89 frutta tropicale, senza aggiunta di
-zuccheri o di altri dolcificanti
 
 Impiego
 
+per l’ulteriore
+lavorazione industriale
+per l’ulteriore
+lavorazione industriale
 per l’ulteriore
 lavorazione industriale
 per l’ulteriore lavorazione e condizionamento in recipienti
@@ -2056,6 +2058,8 @@ Fr. / 100 kg
 peso lordo
 
 3.—
+3.—
+3.—
 esenti
 
 esenti
@@ -2080,77 +2084,38 @@ analcoliche di succo
 d’uva con altri succhi
 di frutta
 per l’ulteriore lavorazione industriale
-per la fabbricazione di
-prodotti della voce di
-tariffa 2007
 
 10.––
 15.—
 
-–.10
 –.10
 
 19
 
 631.146.31
 
-Fondamenti per la riscossione del dazio
-
 Voce di tariffa
+
+2009.
+
+2102.
+
+2102.
+
+2103.
+2103.
+
+Fondamenti per la riscossione del dazio
 
 Designazione della merce
 
-Impiego
-
-2102.
-
-Sospensioni di lievito «Metiozim»
-
-per l’estrazione della
-materia farmaceutica
-di base «S-adenosil-Lmetionina (SAMe)»
-per l’ulteriore lavorazione per l’ottenimento
-diestratti, polvere e
-fiocchi per l’industria
-delle derrate alimentari
-per l’ulteriore
-lavorazione
-per la fabbricazione di
-prodotti della voce di
-tariffa 2103.9000
-per l’ulteriore
-lavorazione
-(preparazione di
-condimenti
-per minestrone ecc.)
-per l’ulteriore
-lavorazione, diversi
-dalla fabbricazione di
-bevande alcoliche
-inviato direttamente
-all’alcosuisse, centro
-di profitti della Regia
-federale degli alcool,
-per scorte obbligatorie
-per la denaturazione da
-parte dell’alcosuisse, centro di profitto della Regia
-federale degli alcool
-all’alcosuisse, centro
-di profitti della Regia
-federale degli alcool,
-per scorte obbligatorie
-per usi dietetici per
-l’alimentazione umana
-per usi come prodotto
-ausiliario per la
-preparazione del pane
-
-2102.
-
-2103.
-2103.
+Altri succhi di frutta diversa dalla
+80 89 frutta tropicale, senza aggiunta di
+zuccheri o di altri dolcificanti
 
 10 99
+
+Sospensioni di lievito «Metiozim»
 
 Lieviti della cantina di fermentazione,
 10 99 con un tenore in estratto secco
@@ -2203,10 +2168,57 @@ Crusche di frumento
 Crusche di malto di frumento
 30 10 aromatizzate
 
+Impiego
+
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
+
+per la fabbricazione di
+prodotti della voce di
+tariffa 2007
+
+–.10
+
+per l’estrazione della
+materia farmaceutica
+di base «S-adenosil-Lmetionina (SAMe)»
+per l’ulteriore lavorazione per l’ottenimento
+diestratti, polvere e
+fiocchi per l’industria
+delle derrate alimentari
+per l’ulteriore
+lavorazione
+per la fabbricazione di
+prodotti della voce di
+tariffa 2103.9000
+per l’ulteriore
+lavorazione
+(preparazione di
+condimenti
+per minestrone ecc.)
+per l’ulteriore
+lavorazione, diversi
+dalla fabbricazione di
+bevande alcoliche
+inviato direttamente
+all’alcosuisse, centro
+di profitti della Regia
+federale degli alcool,
+per scorte obbligatorie
+per la denaturazione da
+parte dell’alcosuisse, centro di profitto della Regia
+federale degli alcool
+all’alcosuisse, centro
+di profitti della Regia
+federale degli alcool,
+per scorte obbligatorie
+per usi dietetici per
+l’alimentazione umana
+per usi come prodotto
+ausiliario per la
+preparazione del pane
 
 1.—
 
@@ -2491,7 +2503,6 @@ Voce di tariffa
 5208.
 5210.
 5212.
-
 5208.
 5209.
 5210.
