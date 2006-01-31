@@ -4,8 +4,8 @@ sr: "415.052.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/495"
 title: "Verordnung des VBS vom 31. Oktober 2001 über Dopingmittel und -methoden (Dopingmittelverordnung)"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20050201-de-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/495/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-495-20060201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des VBS
 415.052.1
 
 (Dopingmittelverordnung)
-vom 31. Oktober 2001 (Stand am 25. Januar 2005)
+vom 31. Oktober 2001 (Stand am 31. Januar 2006)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 11c des Bundesgesetzes vom 17. März 19721 über die
@@ -71,13 +71,6 @@ Narkotika.2
 
 2 Die einzelnen verbotenen Mittel sind im Anhang aufgeführt.
 
-Art. 4
-
-Verbotene Methoden
-
-1 Im reglementierten Wettkampfsport ist die Anwendung folgender Methoden ver-
-
-boten:
 AS 2001 3319
 1
 SR 415.0
@@ -87,9 +80,15 @@ Fassung gemäss Ziff. I der V des VBS vom 11. Jan. 2005 (AS 2005 259).
 1
 
 415.052.1
+Art. 4
 
 Turnen und Sport
 
+Verbotene Methoden
+
+1 Im reglementierten Wettkampfsport ist die Anwendung folgender Methoden ver-
+
+boten:
 a.3 Erhöhung der Transportkapazität für Sauerstoff;
 b.4 chemische und physikalische Manipulation;
 c.5 Gendoping.
@@ -113,10 +112,9 @@ Fassung gemäss Ziff. I der V des VBS vom 11. Jan. 2005 (AS 2005 259).
 Eingefügt durch Ziff. I der V des VBS vom 13. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4033).
 
-415.052.1
-
 Dopingmittelverordnung
 
+415.052.1
 Anhang6
 (Art. 3 und 4)
 
@@ -125,50 +123,85 @@ I. Liste der in allen Sportarten verbotenen Mittel
 1. Anabolika
 a. Anabol androgene Steroide
 aa. Exogene anabol androgene Steroide
-18α-homo-17β-hydoxyestr-4en-3-on
-Bolasteron
-Boldenon
-Boldion
-Calusteron
-Clostebol
-Danazol
-Dehydrochlormethyltestosteron
-Delta1-androsten-3,17-dion
-Delta1-androstendiol
-Delta1-dihydro-testosteron
-Drostanolon
-Ethylestrenol
-Fluoxymesteron
-Formebolon
-
-Furazabol
-Gestrinon
-4-Hydroxytestosteron
-4-Hydroxy-19nortestosteron
 Mestanolon
+1-Androstendiol
+(5α-androst-1-en-3β,17β-diol)
 Mesterolon
+1-Androstendion
 Metenolon
+(5α-androst-1-en-3,17-dion)
 Methandienon
+Bolandiol
+(17β-hydroxy-17α-methylandrosta-1,4(19-norandrostendiol)
+dien-3-on)
+Bolasteron
 Methandriol
+Boldenon
+Methasteron
+(2α,17α-dimethyl-5α-androstan-3-on-17βBoldion
+ol)
+(androsta-1,4-dien-3,17-dion)
 Methyldienolon
+Calusteron
+(17β-hydroxy-17α-methylestra-4,9-dienClostebol
+3-on)
+Danazol
+Methyl-1-testosteron
+(17α-ethynyl-17β-hydroxyandrost-4(17β-hydroxy-17α-methyl-5α-androst-1eno[2,3-d]isoxazol)
+en-3-on)
+Dehydrochlormethyltestosteron
+Methylnortestosteron
+(4-chloro-17β-hydroxy-17α(17β-hydroxy-17α-methylestr-4-en-3-on)
+methylandrosta-1,4-dien-3-on)
 Methyltrienolon
+Desoxymethyltestosteron
+(17β-hydroxy-17α-methylestra-4,9,11(17α-methyl-5α-androst-2-en-17β-ol)
+trien-3-on)
+Drostanolon
 Methyltestosteron
+Ethylestrenol
 Miboleron
+(19-nor-17α-pregn-4-en-17-ol)
 Nandrolon
-19-Norandrostendiol
-
+Fluoxymesteron
 19-Norandrostendion
-Norbolethon
+Formebolon
+(estr-4-en-3,17-dion)
+Furazabol
+(17β-hydroxy-17α-methyl-5α-androstano Norboleton
+[2,3-c]-furazan)
 Norclostebol
+Gestrinon
 Norethandrolon
+6
+
+Fassung gemäss Ziff. I der V des VBS vom 21. Dez. 2005, in Kraft seit 1. Febr. 2006
+(AS 2006 69 199).
+
+3
+
+415.052.1
+
+Turnen und Sport
+
+4-Hydroxytestosteron
+(4,17β-dihydroxyandrost-4-en-3-on)
+
 Oxabolon
 Oxandrolon
+
 Oxymesteron
 Oxymetholon
+Prostanozol
+([3,2-c]pyrazol-5α-etioallocholan-17βtetrahydropyranol)
 Quinbolon
 Stanozolol
+
 Stenbolon
+1-Testosteron
+(17β-hydroxy-5α-androst-1-en-3-on)
 Tetrahydrogestrinon
+(18a-homo-pregna-4,9,11-trien-17β-ol-3on)
 Trenbolon
 
 ab. Endogene anabol androgene Steroide
@@ -177,20 +210,13 @@ Androstendiol
 Androstendion
 (androst-4-en-3,17-dion)
 
-6
-
-Dehydroepiandrosteron (DHEA) Testosteron
 Dihydrotestosteron
+Testosteron
+(17β-hydroxy-5α-androstan-3-on)
+Prasteron
+(Dehydroepiandrosteron, DHEA)
 
-Fassung gemäss Ziff. II der V des VBS vom 11. Jan. 2005 (AS 2005 259).
-
-3
-
-415.052.1
-
-Turnen und Sport
-
-ac. Folgende Metaboliten oder Isomere
+ac. Folgende Metaboliten und Isomere
 5α-Androstan-3α,17α-diol
 5α-Androstan-3α,17β-diol
 5α-Androstan-3β,17α-diol
@@ -202,64 +228,68 @@ Androst-5-en-3α,17α-diol
 Androst-5-en-3α,17β-diol
 
 Androst-5-en-3β,17α-diol
-4-Androstendiol (androst-4-en-3β,17β-diol)
-5-Androstendion (androst-5-en-3,17-dion)
+4-Androstendiol
+(androst-4-en-3β,17β-diol)
+5-Androstendion
+(androst-5-en-3,17-dion)
 Epi-dihydrotestosteron
 3α-Hydroxy-5α-androstan-17-on
 3β-Hydroxy-5α-androstan-17-on
 19-Norandrosteron
 19-Noretiocholanolon
 
-Exogene Substanz: Substanz, die nicht natürlich im Körper produziert werden kann.
+Exogene Substanz: Substanz, die normalerweise nicht natürlich im Körper
+produziert werden kann.
 Endogene Substanz: Substanz, die natürlich im Körper produziert werden kann.
 b. Andere anabol wirkende Substanzen
 Clenbuterol
 
+4
+
+Tibolon
+
 Zeranol
 
 Zilpaterol
+
+415.052.1
+
+Dopingmittelverordnung
 
 2. Hormone und verwandte Substanzen
 Die folgenden Substanzen, eingeschlossen andere Substanzen mit ähnlicher chemischer Struktur oder ähnlicher biologischer Wirkung sowie ihre Releasingfaktoren
 sind verboten:
 Erythropoietin (EPO)
 Wachstumshormon (HGH)
-Insulinähnliche Wachstumsfaktoren (IGF-1)
+Insulinähnliche Wachstumsfaktoren (z.B. IGF-1)
 Mechano-Wachstumsfaktoren (MFG)
 
-Gonadotropine (LH, HCG)
+Gonadotropine (LH, HCG),
+nur für Männer verboten
 Insulin
 Corticotropine
 
 3. Beta-2-Agonisten
-Alle Beta-2-Agonisten, einschliesslich ihrer optischen D- und L-Isomere, sind
-verboten. Einzig Formoterol, Salbutamol, Salmeterol und Terbutalin sind für die
-Vorbeugung und Behandlung von Asthma, Anstrengungsasthma und bronchialer
-Hyperreagibilität zur Inhalation erlaubt.
+Alle Beta-2-Agonisten, einschliesslich ihrer optischen D- und L-Isomere, sind verboten. Einzig Formoterol, Salbutamol, Salmeterol und Terbutalin sind zur Inhalation
+erlaubt.
 4. Antiöstrogen wirkende Substanzen
 Die folgenden Klassen antiöstrogen wirkender Substanzen sind verboten:
 a. Aromatasehemmer
-Aminogluthemid
+Aminoglutethimid
 Anastrozol
 
 Exemestan
 Formestan
 
 Letrozol
-Testolakton
+Testolacton
 
 b. Selektive Modulatoren der Östrogen-Rezeptoren
 Raloxifen
 
-4
-
 Tamoxifen
 
 Toremifen
-
-415.052.1
-
-Dopingmittelverordnung
 
 c. Andere antiöstrogen wirkende Substanzen
 Clomifen
@@ -308,66 +338,90 @@ Metolazon
 Spironolacton
 Triamteren
 
-6. Stimulanzien
-Die verbotenen Substanzen beinhalten jeweils ihre optischen D- und L-Isomere.
-Adrafinil
-Famprofazon
-Methylendioxymethamphetamin
-Amfepramon
-Fencamfamin
-Methylephedrin**
-Amiphenazol
-Fencamin
-Methylphenidat
-Amphetamin
-Fenetyllin
-Modafinil
-Amphetaminil
-Fenfluramin
-Nikethamid
-Benzphetamin
-Fenproporex
-Norfenfluramin
-Bromantan
-Furfenorex
-Parahydroxyamphetamin
-Carphedon
-Kokain
-Pemolin
-Cathin*
-Mefenorex
-Phendimetrazin
-Clobenzorex
-Mephentermin
-Phenmetrazin
-Dimethylamphetamin Mesocarb
-Phentermin
-Ephedrin**
-Methamphetamin
-Prolintan
-Etilamphetamin
-Methylamphetamin
-Selegilin
-Etilefrin
-Methylendioxyamphetamin Strychnin
-*
-**
-
-Cathin ist verboten, wenn seine Konzentration im Urin 5 µg/ml übersteigt.
-Ephedrin und Methylephedrin sind verboten, wenn ihre jeweilige Konzentration im Urin
-10 µg/ml übersteigt.
-
 5
 
 415.052.1
 
 Turnen und Sport
 
+6. Stimulanzien
+Die verbotenen Substanzen beinhalten jeweils ihre optischen D- und L-Isomere.
+Adrafinil
+Adrenalin*
+Amfepramon
+Amiphenazol
+Amphetamin
+Amphetaminil
+Benzphetamin
+Bromantan
+Carphedon
+Cathin**
+Clobenzorex
+Cropropamid
+Crotetamid
+Cyclazodon
+Dimethylamphetamin
+Ephedrin***
+Etamivan
+Etilamphetamin
+Etilefrin
+Famprofazon
+
+Fenbutrazat
+Methylphenidat
+Fencamfamin
+Modafinil
+Fencamin
+Nicethamid
+Fenetyllin
+Norfenefrin
+Fenfluramin
+Norfenfluramin
+Fenproporex
+Octopamin
+Furfenorex
+Ortetamin
+Heptaminol
+Oxilofrin
+Isomethepten
+Parahydroxyamphetamin
+Kokain
+Pemolin
+Levmetamfetamin
+Pentetrazol
+Meclofenoxat
+Phendimetrazin
+Mefenorex
+Phenmetrazin
+Mephentermin
+Phenpromethamin
+Mesocarb
+Phentermin
+Metamphetamin (D-)
+Prolintan
+Methylendioxyamphetamin
+Propylhexedrin
+Methylendioxymetamphetamin Selegilin
+p-Methylamphetamin
+Sibutramin
+Methylephedrin***
+Strychnin
+
+*
+
+Adrenalin, angewendet zusammen mit Lokalanästhetika oder in lokalen Präparaten
+(z.B. für Nase oder Auge), ist nicht verboten.
+** Cathin ist verboten, wenn seine Konzentration im Urin 5 μg/ml übersteigt.
+*** Ephedrin und Methylephedrin sind verboten, wenn ihre jeweilige Konzentration im Urin
+10 μg/ml übersteigt.
+
 7. Narkotika
 Buprenorphin
 Dextromoramid
 Diamorphin (Heroin)
 Fentanyl und seine Derivate
+
+6
 
 Hydromorphon
 Methadon
@@ -378,14 +432,17 @@ Oxymorphon
 Pentazocin
 Pethidin
 
+415.052.1
+
+Dopingmittelverordnung
+
 II. Liste der in allen Sportarten verbotenen Methoden
 1. Erhöhung der Transportkapazität für Sauerstoff
 a.
 
 Blutdoping, einschliesslich der Verwendung von autologem, homologem
 oder heterologem Blut oder Produkten auf der Basis von roten Blutzellen,
-unabhängig von deren Herkunft, wenn der Gebrauch aus einem anderen
-Grund als für eine medizinisch Behandlung erfolgt.
+unabhängig von deren Herkunft.
 
 b.
 
@@ -395,9 +452,16 @@ und modifizierte Hämoglobinpräparate (z.B. auf Hämoglobin basierende
 Blut-Ersatzstoffe, mikrokapsulierte Hämoglobinprodukte).
 
 2. Chemische und physikalische Manipulation
-Verfälschung oder versuchte Verfälschung mit dem Ziel, die Integrität und Gültigkeit einer während einer Dopingkontrolle genommenen Probe zu verändern. Es sind
-dies namentlich: intravenöse Infusionen, mit Ausnahme von legitimen akuten medizinischen Behandlungen, die Katheterisierung, der Austausch und die Veränderung
-der Urinprobe.
+a.
+
+Verfälschung oder versuchte Verfälschung mit dem Ziel, die Integrität und
+Gültigkeit einer während einer Dopingkontrolle genommenen Probe zu verändern. Es sind dies namentlich: die Katheterisierung, der Austausch und die
+Veränderung der Urinprobe.
+
+b.
+
+Intravenöse Infusionen, mit Ausnahme von gerechtfertigten akuten medizinischen Behandlungen.
+
 3. Gendoping
 Nicht medizinisch indizierte Verwendung von Zellen, Genen, Bestandteilen von
 Genen oder der Modulation der Genexpression, die potenziell die sportliche Leistung erhöhen können.
@@ -405,17 +469,13 @@ Genen oder der Modulation der Genexpression, die potenziell die sportliche Leist
 III. Liste der in bestimmten Sportarten verbotenen Mittel
 In den folgenden Sportarten, bei denen Konzentration und innere Ruhe eine Rolle
 spielen, sind Betablocker im Wettkampf verboten: Aerosport (FAI), Automobilsport
-(FIA), Bogenschiessen (FITA) [auch ausserhalb des Wettkampfes verboten], Billard
-(WCBS), Bob (FIBT), Boules (CMSB), Bridge (FMB), Curling (WCF), Gymnastik
-(FIG), Kegeln (FIQ), Moderner Fünfkampf (UIPM) [für Schiessdisziplinen], Motorradsport (FIM), Ringen (FILA), Schach (FIDE), Segeln (ISAF) [nur für Steuerleute],
-Schiessen (ISSF) [auch ausserhalb des Wettkampfes verboten], Ski (FIS) [Skisprung, Free Style Snowboard], Schwimmen (FINA) [im Tauchen und Synchronschwimmen].
-
-6
-
-415.052.1
-
-Dopingmittelverordnung
-
+(FIA), Billard (WCBS), Bob (FIBT), Bogenschiessen (FITA, IPC) [auch ausserhalb
+des Wettkampfes verboten], Boules (CMSB, IPC Boules), Bridge (FMB), Curling
+(WCF), Gymnastik (FIG), Kegeln (FIQ), Moderner Fünfkampf (UIPM) [für
+Schiessdisziplinen], Motorradsport (FIM), Ringen (FILA), Schach (FIDE), Segeln
+(ISAF) [für Steuerleute nur im Match Race], Schiessen (ISSF, IPC) [auch ausserhalb
+des Wettkampfes verboten], Ski/Snowboard (FIS) [Skisprung, Free Style Sprung/
+Halfpipe und Snowboard Halfpipe/Big Air].
 Betablocker sind:
 Acebutolol
 Alprenolol
