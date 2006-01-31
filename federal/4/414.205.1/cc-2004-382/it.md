@@ -4,8 +4,8 @@ sr: "414.205.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/382"
 title: "Direttive della Conferenza universitaria svizzera del 4 dicembre 2003 per il rinnovamento coordinato dell'insegnamento nelle università svizzere nell'ambito del processo di Bologna (Direttive di Bologna)"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/382/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-382-20040101-it-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/382/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-382-20060201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del processo di Bologna
 414.205.1
 
 (Direttive di Bologna)
-del 4 dicembre 2003 (Stato 29 giugno 2004)
+del 4 dicembre 2003 (Stato 4 aprile 2006)
 
 Preambolo
 La Conferenza universitaria svizzera (CUS),
@@ -54,7 +54,6 @@ il livello del dottorato, la cui entità e struttura è fissata autonomamente da
 ogni università.
 
 2 Lo studio di bachelor e lo studio di master insieme sostituiscono l’attuale studio di
-
 diploma o di licenza. Per quanto concerne la durata del finanziamento degli studenti,
 degli aiuti all’istruzione come pure le tasse d’iscrizione valgono come due livelli
 della stessa formazione.
@@ -85,8 +84,8 @@ Ammissione ai cicli di studio di master
 1 L’ammissione ai cicli di studio di master presuppone in linea di principio il diplo-
 
 ma di bachelor di una scuola universitaria o un altro titolo di studi superiori equivalente.
-
 2 I titolari di un diploma di bachelor di una università svizzera sono ammessi senza
+
 altre condizioni ai cicli di studi di master nel ramo di studi corrispondente.
 3 Le università possono richiedere per l’ammissione ai cicli di studio di master
 
@@ -112,15 +111,15 @@ Esecuzione
 
 la nuova strutturazione dei cicli di studio nonché i piani di attuazione dettagliati per
 rami di studio
-
 2 Sempre entro la fine del 2005 sarà convenuta la regolamentazione comune per la
+
 denominazione dei diplomi di cui all’art. 4.
 3 L’applicazione delle nuove strutture in tutti i cicli di studio di tutte le università
+
 sarà conclusa entro la fine del 2010.
 4 L’esecuzione nei cicli di studio di medicina segue il calendario della revisione
 
 della legislazione federale relativa alle professioni mediche universitarie.
-
 5 La CRUS è responsabile del coordinamento dell’esecuzione delle presenti direttive
 
 nella misura in cui rientra nella competenza dei suoi membri. Coordina in particolare
@@ -138,11 +137,26 @@ Art. 6
 Vigilanza
 
 La CUS esercita la vigilanza sull’attuazione delle presenti direttive.
+Art. 6a2
+
+Disposizione transitoria
+sull’equivalenza della licenza e del diploma di master
+
+1 Le licenze e i diplomi sono equivalenti a un diploma di master. L’equivalenza
+
+viene attestata su richiesta dall’università che ha rilasciato la licenza o il diploma.
+2 I titolari di una licenza o di un diploma sono autorizzati a portare il titolo di master
+
+al posto del vecchio titolo.
 Art. 7
 
 Entrata in vigore
 
 Le presenti direttive entrano in vigore il 1° gennaio 2004.
+
+2
+
+Introdotto dal n. I dalle direttive della CUS del 1° feb. 2006 (RU 2006 1071).
 
 3
 
