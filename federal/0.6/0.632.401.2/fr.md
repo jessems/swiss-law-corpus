@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2005-03-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20050330/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20050330-fr-pdf-a.pdf"
+version: "2006-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20060201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20060201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 3 octobre 19722
 Ratification suisse communiquée le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 11 juillet 2006)
+(Etat le 11 avril 2006)
 
 Art. 1
 
@@ -427,7 +427,7 @@ ex .20
 6
 
 Mis à jour selon l’art. 1 de la D n° 2/2006 du Comité mixte du 31 janv. 2006
-(RO 2006 1163 2797).
+(RO 2006 1163).
 
 Protocole n° 2
 
@@ -637,9 +637,9 @@ Désignation des marchandises
 Levures (vivantes ou mortes); autres micro-organismes monocellulaires morts
 (à l’exception des vaccins du no 3002); poudres à lever préparées:
 – Levures vivantes (autres que la levure de panification et autres que destinées
-à l’alimentation des animaux)
+à l’alimentation)
 – Levures mortes; autres micro-organismes monocellulaires morts (autres que
-destinés à l’alimentation des animaux)
+destinés à l’alimentation)
 – Poudres à lever préparées
 Préparations pour sauces et sauces préparées; condiments et assaisonnements,
 composés; farine de moutarde et moutarde préparée:
