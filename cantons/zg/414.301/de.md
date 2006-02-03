@@ -1,0 +1,48 @@
+---
+jurisdiction: "ZG"
+number: "414.301"
+title: "Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Fachhochschulvereinbarung"
+lang: "de"
+version: "2006-02-04"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.301/versions/2843/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/19849"
+format: "lexwork"
+---
+
+414.301
+
+Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Fachhochschulvereinbarung
+
+Vom 24. November 2005 (Stand 4. Februar 2006)
+
+Der Kantonsrat des Kantons Zug,
+
+gestützt auf § 41 Bst. i der Kantonsverfassung[^1],
+
+beschliesst:
+
+###### § 1
+
+<sup>1</sup> Der Kanton Zug tritt der Interkantonalen Fachhochschulvereinbarung vom 12. Juni 2003 bei[^2].
+
+###### § 2
+
+<sup>1</sup> Dieser Beschluss tritt nach unbenützter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^3].
+
+GS 28, 621
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 24.11.2005 | 04.02.2006 | Erlass | Erstfassung | GS 28, 621 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.11.2005 | 04.02.2006 | Erstfassung | GS 28, 621 |
+
+[^1]: BGS 111.1
+[^2]: BGS 414.302
+[^3]: Inkrafttreten am 4. Februar 2006
