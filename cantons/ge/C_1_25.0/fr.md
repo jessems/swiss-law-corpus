@@ -1,49 +1,37 @@
 ---
 jurisdiction: "GE"
 number: "C 1 25.0"
-title: "Loi d'approbation du concordat concernant l'Ecole suisse d'ingénieurs en agriculture"
+title: "Loi d'approbation du concordat concernant la Haute école suisse d'agronomie"
 lang: "fr"
-version: "1992-12-12"
-source: "https://www.lexfind.ch/tolv/177824/fr"
+version: "2006-02-07"
+source: "https://www.lexfind.ch/tolv/177827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31643"
 format: "pdf"
 ---
 
-Loi d'approbation du concordat concernant
-l'Ecole suisse d'ingénieurs en agriculture
+Loi d'approbation du concordat concernant la
+Haute école suisse d'agronomie
+(L-CHEA)
 
 C 1 25.0
 
 Tableau historique
-
-Loi approuvant le concordat intercantonal sur le technicum agricole
-du 26 mars 1965 (0)
-(Entrée en vigueur : 7 mai 1965)
+du 2 décembre 2005
+(Entrée en vigueur : 7 février 2006)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
-Article unique
-Le concordat intercantonal sur le technicum agricole, ratifié par la conférence des chefs des départements de l'agriculture, le 30 juin 1964, est approuvé.
-
-Loi approuvant les modifications apportées au concordat intercantonal sur le technicum agricole
-du 20 septembre 1974 (1)
-(Entrée en vigueur : 2 novembre 1974)
-
-Le GRAND CONSEIL de la République et canton de Genève
-décrète ce qui suit :
-Article unique
-Les modifications apportées au concordat intercantonal sur le technicum agricole, du 30 juin 1964, décidées à l'unanimité par le Conseil de concordat en date du 14 décembre 1973,
-sont approuvées.
-
-Loi portant adhésion à la révision partielle du concordat concernant l'Ecole suisse d'ingénieurs en
-agriculture
-du 15 octobre 1992 (2)
-(Entrée en vigueur : 12 décembre 1992)
-
-Le GRAND CONSEIL de la République et canton de Genève
-décrète ce qui suit :
-Article unique
-La République et canton de Genève adhère à la révision partielle du concordat du 30 juin 1964 concernant l'Ecole suisse d'ingénieurs en agriculture.
+Art. 1 Adhésion
+Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, à la révision partielle du concordat concernant l'Ecole suisse d'ingénieurs en agriculture,
+adoptée par le Conseil de concordat, le 22 juin 2001, dont le texte est joint à la présente loi.
+Art. 2 Exécution et autorisation
+1 Le Conseil d'Etat et, sur délégation, le département de l'instruction publique sont chargés de l'exécution du concordat.
+2 Le département de l'instruction publique est autorisé à transmettre aux instances compétentes, sous la forme prescrite, les données nécessaires à l'exécution du concordat.
+3 Le Grand Conseil est saisi chaque année par le Conseil d'Etat d'un rapport portant sur l'application du concordat, inclus dans le rapport annuel HES.
+Art. 3 Clause abrogatoire
+La loi d'approbation du concordat concernant l'Ecole suisse d'ingénieurs en agriculture, du 30 juin 1964, est abrogée.
+Art. 4 Entrée en vigueur
+La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
 
 RSG
 
@@ -51,30 +39,12 @@ Intitulé
 
 C 1 25.0
 
-L d'approbation du concordat concernant l'Ecole suisse d'ingénieurs en agriculture
+L d’approbation du concordat concernant la Haute école suisse d’agronomie
+
+Modification : néant
 
 Date d'adoption
+02.12.2005
 
 Entrée en vigueur
-
--
-
--
-
-0. L approuvant le concordat intercantonal sur le technicum agricole
-Modifications :
-
-26.03.1965
-
-07.05.1965
-
-1. L approuvant les modifications apportées au concordat intercantonal sur le technicum agricole
-2. L portant adhésion à la révision partielle du concordat concernant l'Ecole suisse d'ingénieurs en agriculture
-
-20.09.1974
-15.10.1992
-
-02.11.1974
-12.12.1992
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+07.02.2006
