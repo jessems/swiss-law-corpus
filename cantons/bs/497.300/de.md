@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.300"
 title: "Denkmalverzeichnis"
 lang: "de"
-version: "2005-07-17"
-source: "https://www.lexfind.ch/tolv/13124/de"
+version: "2006-02-12"
+source: "https://www.lexfind.ch/tolv/13125/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3216"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ Profanbauten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 18
 
 3. Bettingen
-Kirchen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Kirchen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 Profanbauten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 19
@@ -46,7 +46,7 @@ Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 20
 
 1
-1. 10. 2005 71
+1. 1. 2006 72
 
 leere Seite
 
@@ -118,7 +118,7 @@ RRB vom 10. 6. 1987 (wirksam seit 18. 6. 1987).
 2)
 
 3
-1. 10. 2005 71
+1. 1. 2006 72
 
 497.300
 
@@ -263,7 +263,7 @@ Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdep
 (wirksam seit 1. 7. 2005).
 
 5
-1. 10. 2005 71
+1. 1. 2006 72
 
 497.300
 Augustinergasse 1
@@ -397,7 +397,7 @@ Kleiner Kirschgarten
 
 Hauptpost (Aussenbau, Schalterhalle, historische Bauteile in der
 Durchfahrt, insbesondere gotisches Portal)
-Füglistaller (Fassade und Dach)
+Geschäftshaus Füglistaller
 Schlüsselzunft
 Zum Steblin
 Schilthof
@@ -418,14 +418,13 @@ stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
 28)
 RRB vom 27. 8. 2002 (wirksam seit 6. 10. 2002).
 28a)
-RRB vom 15. 7. 2003. Gegen den Entscheid des Regierungsrates ist beim Verwaltungsgericht Rekurs erhoben worden mit dem Antrag auf umfassende Unterschutzstellung. Mit Verwaltungsgerichtsurteil vom 22. 10. 2004 ist der Rekurs gutgeheissen und somit die umfassende Unterschutzstellung beschlossen
-worden. Dagegen ist Rekurs ans Bundesgericht erhoben worden.
+RRB vom 6. 12. 2005 (wirksam seit 12. 2. 2006).
 29)
 RRB vom 13. 7. 1999 (wirksam seit 18. 7. 1999).
 26)
 
 7
-1. 10. 2005 71
+1. 1. 2006 72
 
 497.300
 
@@ -631,7 +630,7 @@ RRB vom 23. 8. 1988 (rechtskräftig mit Appellationsgerichtsurteil vom 14. 4.
 42)
 
 9
-1. 10. 2005 71
+1. 1. 2006 72
 
 497.300
 
@@ -829,7 +828,7 @@ Die Adresse Peterskirchplatz 14 redaktionell ergänzt.
 54)
 
 11
-1. 10. 2005 71
+1. 1. 2006 72
 
 497.300
 Petersgraben 22
@@ -956,6 +955,9 @@ Rheinweg Ob. 95/
 Theodorskirchplatz 7
 Rheinweg Unt. 24/26/
 Klingental 17a/19
+64a)
+Riehenstrasse
+5764a)
 Riehenstrasse 154
 
 Riehentorstrasse 14
@@ -972,8 +974,6 @@ Rittergasse 19/19A67)
 Rittergasse 20
 Rittergasse 21
 Rittergasse 22/24
-Rittergasse 27
-Rittergasse 29
 
 Zum kleinen Sündenfall
 Zum roten Schneck
@@ -994,6 +994,7 @@ Zum kleinen Sündenfall
 Zum roten Schneck
 Kartause
 Kleines Klingental
+Zum Riehenteich
 Zur Sandgrube (Haupthaus mit
 Dependenzen, soweit sie auf
 die Riehenstrasse orientiert
@@ -1009,8 +1010,6 @@ Hohenfirstenhof
 Ritterhof
 Zur hohen Sonne
 Vorderer Ramsteinerhof
-Olsbergerhof
-Deutschordenskapelle
 
 61)
 
@@ -1020,6 +1019,8 @@ Siehe Fussnote 59.
 Siehe Fussnote 59.
 64)
 Siehe Fussnote 59.
+64a)
+RRB vom 6. 9. 2005 (wirksam seit 2. 10. 2005).
 65)
 RRB vom 23. 8. 1983 (wirksam seit 28. 8. 1983).
 66)
@@ -1031,9 +1032,11 @@ die Adressen Rittergasse 19 und 19A.
 62)
 
 13
-1. 10. 2005 71
+1. 1. 2006 72
 
 497.300
+Rittergasse 27
+Rittergasse 29
 Rosentalstrasse 10
 Sandreuterweg 4467a)
 
@@ -1056,6 +1059,8 @@ Schützenmattstrasse 56
 
 Denkmalschutz / Archäologische Forschung
 
+Olsbergerhof
+Deutschordenskapelle
 Abdankungskapelle des ehemaligen Theodorsgottesackers
 (Schutz des Äusseren und des
 Inneren mit der Massgabe, dass
@@ -1086,8 +1091,10 @@ Feuerschützenhaus
 
 67a)
 
-RRB vom 12. 7. 2005 (wirksam seit 17. 7. 2005).
+RRB vom 12. 7. 2005. Gegen den Entscheid des Regierungsrates ist beim Verwaltungsgericht Rekurs erhoben worden.
+68)
 RRB vom 6. 11. 2001 (wirksam seit 18. 11. 2001).
+69)
 RRB vom 6. 11. 2001 (wirksam seit 18. 11. 2001).
 70)
 Siehe Fussnote 57.
@@ -1099,8 +1106,6 @@ RRB vom 5. 6. 2001 (wirksam seit 24. 6. 2001).
 RRB vom 5. 6. 2001 (wirksam seit 24. 6. 2001).
 74)
 RRB vom 5. 6. 2001 (wirksam seit 24. 6. 2001).
-68)
-69)
 
 14
 
@@ -1188,7 +1193,7 @@ RRB vom 13. 8. 1991 (wirksam seit 18. 8. 1991).
 Siehe Fussnote 27.
 
 15
-1. 10. 2005 71
+1. 1. 2006 72
 
 497.300
 
@@ -1316,7 +1321,7 @@ Weberbrunnen
 Caritasbrunnen Waisenhaus
 
 17
-1. 10. 2005 71
+1. 1. 2006 72
 
 497.300
 
@@ -1409,6 +1414,8 @@ Oberdorfstrasse 10
 Oberdorfstrasse 20/22
 (heute auch: Schützengasse 51)
 Obere Wenkenhofstrasse 2994)
+94a)
+Rössligasse 794a)
 Rössligasse 1995)
 
 Diakonissenanstalt, Stamm- und
@@ -1416,7 +1423,7 @@ Mutterhaus
 (Vorder-, Hinter-, Seitenfassaden,
 Dach)
 
-93)94)95)96)97)
+95)96)97)
 
 Rössligasse 2096)
 Rössligasse 67
@@ -1458,6 +1465,9 @@ Eben-Ezer-Halle
 
 RRB vom 23. 8. 1983 (wirksam seit 28. 8. 1983).
 RRB vom 28. 11. 1989 (wirksam seit 3. 12. 1989).
+94a)
+RRB vom 18. 10 2005 (wirksam seit 27. 10. 2005).
+95)
 RRB vom 20. 3. 1990 (wirksam seit 25. 3. 1990).
 96)
 RRB vom 21. 10. 1986 (wirksam seit 26. 10. 1986).
@@ -1481,10 +1491,9 @@ Siehe Fussnote 100.
 104)
 Siehe Fussnote 101.
 94)
-95)
 
 19
-1. 10. 2005 71
+1. 1. 2006 72
 
 497.300
 
