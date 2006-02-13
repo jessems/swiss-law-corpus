@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordonnance du 22 juin 2005 instituant des mesures à l'encontre de la République démocratique du Congo"
 lang: "fr"
-version: "2005-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20051122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20051122-fr-pdf-a.pdf"
+version: "2006-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20060214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20060214-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de la République
 démocratique du Congo
-du 22 juin 2005 (Etat le 22 novembre 2005)
+du 22 juin 2005 (Etat le 14 février 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -219,7 +219,8 @@ LUBANGA
 
 Jérôme Kakwavu
 
-Frank Kakorere Bwambale
+Frank Kakorere
+Bwambale
 
 Frank Kakorere
 
@@ -230,7 +231,7 @@ Ituri
 DATE OF BIRTH/
 PLACE OF BIRTH
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 10 nov. 2005 (RO 2005 5041).
+Nouvelle teneur selon le ch. I de l’O du DFE du 24 janv. 2006 (RO 2006 389).
 
 FIRST NAME
 
@@ -275,7 +276,7 @@ FRPI chief. Appointed
 General in the FARDC in
 December 2004.
 
-DESIGNATION/ JUSTIFICATION
+DESIGNATION/JUSTIFICATION
 
 Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues aux art. 2 et 4
 
@@ -285,15 +286,13 @@ Commerce extérieur
 
 FIRST NAME
 
-Khawa Panga
+Kahwa Panga
 
 Douglas
 
 Sylvestre
 
 Dr Ignace
-
-Jules
 
 LAST NAME
 
@@ -303,21 +302,17 @@ MPANO
 
 MUDACUMURA
 
-MURWANASHYAKA
-
-MUTEBUTSI
+MURWANASHAYAKA
 
 Mesures à l'encontre du Congo
-
-Jules Mutebuzi
-
-Jules Mutebusi
 
 Ignace
 
 Yves Andoul Karim
 
-South Kivu
+Butera
+(Rwanda)
+14 May 1963
 
 20.08.1973
 
@@ -333,12 +328,15 @@ Kawa Panga
 
 ALIAS
 
-Known as:
-«Colonel Mutebutsi»
-
-Currently detained in Rwanda.
-
-Congolese ( South Kivu)
+International travel documents
+issued by German authorities in
+Mannheim, Germany:
+– No. A 0089711 (issued
+27 Nov. 2001 and valid until
+26 Nov. 2007)
+– No. A 0131463 (issued
+12 June 2003 and valid until
+26 Nov. 2007)
 
 Resident in Germany
 
@@ -363,12 +361,6 @@ Congolese
 PASSPORT/IDENTIFYING
 INFORMATION
 
-Former FARDC Deputy
-Military Regional
-Commander. Joined forces
-with other elements of former
-RCD-G.
-
 President of FDLR, one of
 the armed groups and militias
 referred to in paragraph 20 of
@@ -392,13 +384,15 @@ paragraph 20 of Res. 1493
 (2003). In prison in Bunia
 since 04/05.
 
-DESIGNATION/ JUSTIFICATION
+DESIGNATION/JUSTIFICATION
 
 946.231.12
 
 6
 
 FIRST NAME
+
+Jules
 
 Matthieu, Cui
 
@@ -408,11 +402,9 @@ Laurent
 
 James
 
-Dieudonné
-
-Bosco
-
 LAST NAME
+
+MUTEBUTSI
 
 NGUDJOLO
 
@@ -422,35 +414,15 @@ NKUNDA
 
 NYAKUNI
 
-OZIA MAZIO
-
-TAGANDA
-
 Commerce extérieur
-
-Bosco Ntagenda
-
-Bosco Ntaganda
-
-Ozia Mazio
 
 Laurent Nkunda Mahoro
 Batware
 
 Laurent Nkundabatware
 
-Known as:
-«Omari»
-«Mr Omari»
-Congolese
-
-06.06.1949
-
-Known as:
-«Terminator»
-«Major»
-
-Congolese
+North Kivu/
+Rutshuru
 
 Known as:
 «General Nkunda»
@@ -459,23 +431,26 @@ Ugandan
 Currently unlocated. Sightings
 in Rwanda and Goma.
 
-Ariwara, DRC
-
-North Kivu/
-Rutshuru
-
 Congolese
 
 Floribert Ngabu Ndjabu
 Laurent Nkunda Bwatare
 
+Known as:
+«Colonel Mutebutsi»
 «Colonel» or «General»
+
+Currently detained in Rwanda.
+
+Congolese ( South Kivu)
 
 PASSPORT/IDENTIFYING
 INFORMATION
 
 Floribert Ndjabu
 06.02.1967
+
+South Kivu
 
 DATE OF BIRTH/
 PLACE OF BIRTH
@@ -488,18 +463,14 @@ Floribert Njabu
 
 Cui Ngudjolo
 
+Jules Mutebuzi
+
+Jules Mutebusi
+
 ALIAS
 
-UPC/L military commander.
-The UPC/L is one of the
-armed groups and militias
-referred to in paragraph 20 of
-Res. 1493 (2003).
-
 Trade partnership with
-Commandant Jerome.
-President of FEC in
-Aru territory.
+Commandant Jérôme.
 
 Former RCD-G General.
 Joined forces with other
@@ -517,37 +488,81 @@ armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
 
-DESIGNATION/ JUSTIFICATION
+Former FARDC Deputy
+Military Regional
+Commander. Joined forces
+with other elements of former
+RCD-G.
+
+DESIGNATION/JUSTIFICATION
 
 946.231.12
 
 7
+
+Dieudonné
+
+Bosco
+
+OZIA MAZIO
+
+TAGANDA
 
 TOUS POUR LA
 PAIX ET LE
 DEVELOPPEMENT
 (NGO)
 
-LAST NAME
-
 FIRST NAME
+
+LAST NAME
 
 Mesures à l'encontre du Congo
 
 TPD
+
+Bosco Ntagenda
+
+Bosco Ntaganda
+
+Ozia Mazio
 
 ALIAS
 
 Goma, North
 Kivu
 
-DATE OF BIRTH/
-PLACE OF BIRTH
+Known as:
+«Omari»
+«Mr Omari»
+Congolese
+
+06.06.1949
+
+Known as:
+«Terminator»
+«Major»
+
+Congolese
 
 PASSPORT/IDENTIFYING
 INFORMATION
 
-DESIGNATION/ JUSTIFICATION
+Ariwara, DRC
+
+DATE OF BIRTH/
+PLACE OF BIRTH
+
+UPC/L military commander.
+The UPC/L is one of the
+armed groups and militias
+referred to in paragraph 20 of
+Res. 1493 (2003).
+
+President of FEC in
+Aru territory.
+
+DESIGNATION/JUSTIFICATION
 
 946.231.12
 

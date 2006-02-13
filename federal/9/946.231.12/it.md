@@ -4,8 +4,8 @@ sr: "946.231.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/442"
 title: "Ordinanza del 22 giugno 2005 che istituisce provvedimenti nei confronti della Repubblica democratica del Congo"
 lang: "it"
-version: "2005-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20051122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20051122-it-pdf-a.pdf"
+version: "2006-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/442/20060214/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-442-20060214-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Repubblica democratica del Congo
 
 946.231.12
 
-del 22 giugno 2005 (Stato 22 novembre 2005)
+del 22 giugno 2005 (Stato 14 febbraio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sugli embarghi (LEmb),
@@ -237,7 +237,7 @@ Ituri
 DATE OF BIRTH/
 PLACE OF BIRTH
 
-Nuovo testo giusta il n. I dell'O del DFE del 10 nov. 2005 (RU 2005 5041).
+Nuovo testo giusta il n. I dell’O del DFE del 24 gen. 2006 (RU 2006 389).
 
 FIRST NAME
 
@@ -282,7 +282,7 @@ FRPI chief. Appointed
 General in the FARDC in
 December 2004.
 
-DESIGNATION/ JUSTIFICATION
+DESIGNATION/JUSTIFICATION
 
 5
 
@@ -295,15 +295,13 @@ Allegato5
 
 FIRST NAME
 
-Khawa Panga
+Kahwa Panga
 
 Douglas
 
 Sylvestre
 
 Dr Ignace
-
-Jules
 
 LAST NAME
 
@@ -313,21 +311,16 @@ MPANO
 
 MUDACUMURA
 
-MURWANASHY-AKA
-
-MUTEBUTSI
+MURWANASHA-YAKA
 
 946.231.12
-
-Jules Mutebuzi
-
-Jules Mutebusi
 
 Ignace
 
 Yves Andoul Karim
 
-South Kivu
+Butera (Rwanda)
+14 May 1963
 
 20.08.1973
 
@@ -343,12 +336,15 @@ Kawa Panga
 
 ALIAS
 
-Known as:
-«Colonel Mutebutsi»
-
-Currently detained in Rwanda.
-
-Congolese ( South Kivu)
+International travel documents
+issued by German authorities in
+Mannheim, Germany:
+– No. A 0089711 (issued
+27 Nov. 2001 and valid until
+26 Nov. 2007)
+– No. A 0131463 (issued
+12 June 2003 and valid until
+26 Nov. 2007)
 
 Resident in Germany
 
@@ -373,27 +369,20 @@ Congolese
 PASSPORT/IDENTIFYING
 INFORMATION
 
-Former FARDC Deputy
-Military Regional
-Commander. Joined forces
-with other elements of former
-RCD-G.
-
 President of FDLR, one of
 the armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
 
+Manager of the Compagnie
+Aérienne des Grands Lacs and
+of Great Lakes Business
+Company.
 FDLR Commander on the
 ground. The FDLR is one of
 the armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
-
-Manager of the Compagnie
-Aérienne des Grands Lacs
-and of Great Lakes Business
-Company.
 
 Ex-President of PUSIC, one
 of the armed groups and
@@ -402,25 +391,26 @@ paragraph 20 of Res. 1493
 (2003). In prison in Bunia
 since 04/05.
 
-DESIGNATION/ JUSTIFICATION
+DESIGNATION/JUSTIFICATION
 
 Commercio con l'estero
 
 FIRST NAME
 
+Jules
+
 Matthieu, Cui
 
-Floribert Ngabu
+Floribert
+Ngabu
 
 Laurent
 
 James
 
-Dieudonné
-
-Bosco
-
 LAST NAME
+
+MUTEBUTSI
 
 NGUDJOLO
 
@@ -430,11 +420,114 @@ NKUNDA
 
 NYAKUNI
 
+Provvedimenti nei confronti del Congo
+
+Laurent Nkunda Mahoro
+Batware
+
+Laurent Nkundabatware
+
+North Kivu/
+Rutshuru
+
+Known as:
+«General Nkunda»
+Ugandan
+
+Currently unlocated. Sightings
+in Rwanda and Goma.
+
+Congolese
+
+Floribert Ngabu Ndjabu
+Laurent Nkunda Bwatare
+
+Known as:
+«Colonel Mutebutsi»
+«Colonel» or «General»
+
+Currently detained in Rwanda.
+
+Congolese ( South Kivu)
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Floribert Ndjabu
+06.02.1967
+
+South Kivu
+
+DATE OF BIRTH/
+PLACE OF BIRTH
+
+Arrested and placed under
+house arrest in Kinshasa since
+March 2005.
+
+Floribert Njabu
+
+Cui Ngudjolo
+
+Jules Mutebuzi
+
+Jules Mutebusi
+
+ALIAS
+
+Trade partnership with
+Commandant Jérôme.
+
+Former RCD-G General.
+Joined forces with other
+elements of former RCD-G.
+
+FNI Chief of Staff and former
+Chief of Staff of the FRPI, one
+of the armed groups and
+militias referred to in
+paragraph 20 of Res. 1493
+(2003). Arrested by MONUC
+in Bunia in October 2003.
+President of FNI, one of the
+armed groups and militias
+referred to in paragraph 20 of
+Res. 1493 (2003).
+
+Former FARDC Deputy
+Military Regional
+Commander. Joined forces
+with other elements of former
+RCD-G.
+
+DESIGNATION/JUSTIFICATION
+
+7
+
+946.231.12
+
+8
+
+Dieudonné
+
+Bosco
+
 OZIA MAZIO
 
 TAGANDA
 
-Provvedimenti nei confronti del Congo
+TOUS POUR LA PAIX
+ET LE
+DEVELOPPEMENT
+(NGO)
+
+FIRST NAME
+
+LAST NAME
+
+946.231.12
+
+TPD
 
 Bosco Ntagenda
 
@@ -442,10 +535,10 @@ Bosco Ntaganda
 
 Ozia Mazio
 
-Laurent Nkunda Mahoro
-Batware
+ALIAS
 
-Laurent Nkundabatware
+Goma, North
+Kivu
 
 Known as:
 «Omari»
@@ -460,43 +553,13 @@ Known as:
 
 Congolese
 
-Known as:
-«General Nkunda»
-Ugandan
-
-Currently unlocated. Sightings
-in Rwanda and Goma.
-
-Ariwara, DRC
-
-North Kivu/
-Rutshuru
-
-Congolese
-
-Floribert Ngabu Ndjabu
-Laurent Nkunda Bwatare
-
-«Colonel» or «General»
-
 PASSPORT/IDENTIFYING
 INFORMATION
 
-Floribert Ndjabu
-06.02.1967
+Ariwara, DRC
 
 DATE OF BIRTH/
 PLACE OF BIRTH
-
-Arrested and placed under house
-arrest in Kinshasa since
-March 2005.
-
-Floribert Njabu
-
-Cui Ngudjolo
-
-ALIAS
 
 UPC/L military commander.
 The UPC/L is one of the
@@ -504,59 +567,9 @@ armed groups and militias
 referred to in paragraph 20 of
 Res. 1493 (2003).
 
-Trade partnership with
-Commandant Jerome.
 President of FEC in
 Aru territory.
 
-Former RCD-G General.
-Joined forces with other
-elements of former RCD-G.
-
-FNI Chief of Staff and former
-Chief of Staff of the FRPI,
-one of the armed groups and
-militias referred to in
-paragraph 20 of Res. 1493
-(2003). Arrested by MONUC
-in Bunia in October 2003.
-President of FNI, one of the
-armed groups and militias
-referred to in paragraph 20 of
-Res. 1493 (2003).
-
-DESIGNATION/ JUSTIFICATION
-
-7
-
-946.231.12
-
-8
-
-TOUS POUR LA PAIX
-ET LE
-DEVELOPPEMENT
-(NGO)
-
-LAST NAME
-
-946.231.12
-
-FIRST NAME
-
-TPD
-
-ALIAS
-
-Goma, North
-Kivu
-
-DATE OF BIRTH/
-PLACE OF BIRTH
-
-PASSPORT/IDENTIFYING
-INFORMATION
-
-DESIGNATION/ JUSTIFICATION
+DESIGNATION/JUSTIFICATION
 
 Commercio con l'estero
