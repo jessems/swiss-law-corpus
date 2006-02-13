@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2006-01-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20060131/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20060131-de-pdf-a.pdf"
+version: "2006-02-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20060214/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20060214-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 31. Januar 2006)
+vom 2. Oktober 2000 (Stand am 14. Februar 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -289,7 +289,8 @@ ebenfalls in alphabetischer Reihenfolge aufgeführt. Alle Ortsangaben werden una
 
 6
 
-Fassung gemäss Ziff. I der V des EVD vom 16. Jan. 2006 (AS 2006 119).
+Fassung gemäss Ziff. I der V des EVD vom 16. Jan. 2006 (AS 2006 119). Siehe auch die
+Änd. in AS 2006 375. Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht.
 Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende Änd. sind beim Staatssekretariat für Wirtschaft (seco), Ressort Exportkontrollpolitik und Sanktionen, Effingerstrasse 27, 3003 Bern, erhältlich. Anhang 2 und seine
 Änd. sind auch im Internet über folgende Adresse abrufbar: http://www.seco.admin.ch,
 Zugriff via: Aussenwirtschaft, Sanktionen/Embargos, Sanktionsmassnahmen. Verbindlich
