@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "H 1 05.04"
 title: "Règlement relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l'air"
 lang: "fr"
-version: "2004-04-29"
-source: "https://www.lexfind.ch/tolv/173715/fr"
+version: "2006-02-16"
+source: "https://www.lexfind.ch/tolv/173718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31269"
 format: "pdf"
 ---
 
 Règlement relatif à la restriction temporaire de la
 circulation motorisée en cas de pollution de l'air
+(RRTCM)
 
 H 1 05.04
 
@@ -24,10 +25,12 @@ atmosphériques;
 vu que le Conseil fédéral a déterminé, pour le dioxyde d'azote, une valeur limite d'immission, qui ne doit en aucun cas être dépassée plus d'une fois par année dès le 1 er mars 1994,
 fixée à une concentration moyenne, sur 24 heures, de 80 microgrammes par mètre cube et pour l'ozone une concentration moyenne horaire de 120 microgrammes par mètre cube
 (annexe 7 de l'ordonnance fédérale sur la protection de l'air; RS 814.318.142.1, ci-après : ordonnance);(2)
+vu que le Conseil fédéral a déterminé, pour les poussières en suspension (PM10), une valeur limite d'immission, en moyenne journalière, qui ne doit en aucun cas être dépassée plus
+d'une fois par année dès le 1er mars 1998, fixée à une concentration moyenne, sur 24 heures, de 50 microgrammes par mètre cube (annexe 7 de l'ordonnance); (3)
 vu que ces immissions sont essentiellement dues à la circulation motorisée;
 vu l'article 33 de l'ordonnance, qui charge notamment les cantons de prendre des mesures tendant à restreindre ou à canaliser le trafic lorsque la limitation préventive des émissions
 polluantes pour les véhicules et pour les infrastructures destinées aux transports ne suffit pas à éliminer les immissions excessives;
-vu que les compétences et la procédure pour arrêter les mesures applicables au trafic se fondent sur les dispositions fédérales et cantonales en la matière (art. 33, al. 2 de
+vu que les compétences et la procédure pour arrêter les mesures applicables au trafic se fondent sur les dispositions fédérales et cantonales en la matière (art. 33, al. 2, de
 l'ordonnance);
 vu l'article 3 de la loi fédérale sur la circulation routière, du 19 décembre 1958 (RS 741.01), dont l'alinéa 4 instaure la compétence des cantons pour édicter les limitations de circulation
 ou les prescriptions nécessaires pour protéger les habitants ou d'autres personnes touchées de manière comparable contre la pollution de l'air notamment, et dont l'alinéa 6 réserve les
@@ -42,7 +45,10 @@ a) la concentration de dioxyde d'azote excède 120 microgrammes par mètre cube,
 pollution de l'air du service cantonal de protection de l'air situées dans l'agglomération urbaine;
 b) ou la concentration d'ozone excède 240 microgrammes par mètre cube en moyenne horaire à l'une ou l'autre des stations de mesures de la pollution de l'air du service
 cantonal de protection de l'air (sauf la station de Jussy) pendant 3 heures consécutives;
-c) et lorsque les conditions météorologiques et de circulation sont de nature à entraîner la persistance de cette situation. (2)
+c) ou la concentration de poussières fines en suspension dont le diamètre aérodynamique est inférieur à 10 micromètres (PM10) excède 150 microgrammes par mètre cube, en
+moyenne par 24 heures, depuis 1 jour, à l'une ou l'autre des stations de mesure de la pollution de l'air du service cantonal de protection de l'air située dans l'agglomération
+urbaine;(3)
+d) et lorsque les conditions météorologiques et de circulation sont de nature à entraîner la persistance de cette situation. (2)
 2 Cette réglementation ne peut rester en vigueur plus de six jours consécutifs.
 Art. 2 Restriction de circulation
 1 Sur tout le territoire du canton, de 6 h à 21 h, la circulation est interdite les jours pairs pour les véhicules à moteur (voitures automobiles, motocycles et cyclomoteurs) dont le numéro
@@ -83,7 +89,7 @@ Intitulé
 
 H 1 05.04
 
-R relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l'air
+R relatif à la restriction temporaire de la circulation motorisée en cas de pollution de l’air
 
 Date d'adoption
 
@@ -95,12 +101,17 @@ Entrée en vigueur
 
 01.11.1989
 21.04.2004
+08.02.2006
 
 15.11.1989
 29.04.2004
+16.02.2006
 
 Modifications :
 1. n. : 2/1 phr. 3; n.t. : 3/b, 3/d, 3/f, 6/2
 2. n. : 3j; n.t. : 2°cons., 1/1, 3a, 3d
+3. n. : (d. : 3°-8°cons.
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4°-9°cons.) 3°cons., (d. : 1/1c
+
+1/1d) 1/1c
