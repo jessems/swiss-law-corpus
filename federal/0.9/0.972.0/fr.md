@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accord du 13 juin 1976 portant création du Fonds international de développement agricole (avec annexes)"
 lang: "fr"
-version: "2004-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20041012/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20041012-fr-xml-5.xml"
+version: "2006-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20060216/fr/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20060216-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>portant création du Fonds international<br>de développement agricole
 
 Conclu à Rome le 13 juin 1976<br>Approuvé par l’Assemblée fédérale le 24 juin 1977[^1]<br>Instrument de ratification déposé par la Suisse le 21 octobre 1977<br>Entré en vigueur pour la Suisse le 30 novembre 1977
 
-(État le 12 octobre 2004)
+(État le 16 février 2006)
 
 *Préambule*
 
@@ -249,7 +249,7 @@ Le Fonds publie un rapport annuel contenant un état vérifié de ses comptes et
 - d) Le Conseil d’administration prend les décisions relatives à la sélection et à l’approbation des projets et programmes sur la base des politiques générales, critères et règlements adoptés par le Conseil des gouverneurs.
 - e) En ce qui concerne l’examen des projets et programmes qui lui sont soumis aux fins de financement, le Fonds fait appel en règle générale aux services d’institutions internationales et peut, le cas échéant, recourir aux services d’autres organismes compétents spécialisés. Ces institutions et organismes sont choisis par le Conseil d’administration après consultation avec le bénéficiaire et relèvent directement du Fonds dans leur mission d’examen.
 - f) L’accord est conclu, pour chaque prêt, entre le Fonds et le bénéficiaire, ce dernier étant responsable de l’exécution du projet ou programme convenu.
-- g) Le Fonds confie l’administration des prêts à des institutions internationales compétentes afin que celles‑ci procèdent au déboursement des fonds provenant de chaque prêt ainsi qu’à la surveillance de l’exécution du projet ou programme convenu. Ces institutions, à caractère mondial ou régional, sont sélectionnées dans chaque cas avec l’approbation du bénéficiaire. Avant de soumettre un prêt à l’approbation du Conseil d’administration, le Fonds s’assure que l’institution à laquelle cette surveillance est confiée souscrit aux résultats de l’examen dudit projet ou programme. Les dispositions nécessaires à cet effet sont prises par accord entre le Fonds et l’institution ou l’organisme chargé de l’examen, d’une part, et l’institution à laquelle sera confiée la surveillance, d’autre part.
+- g)[^18] À moins que le Conseil d’administration n’en décide autrement, le Fonds confie l’administration des prêts à des institutions ou entités nationales, régionales, internationales ou autres compétentes afin que celles-ci procèdent au déboursement des fonds provenant de chaque prêt ainsi qu’à la surveillance de l’exécution du projet ou programme convenu. Ces institutions ou entités, à caractère mondial, régional ou national, sont sélectionnées dans chaque cas avec l’approbation du bénéficiaire. Avant de soumettre un prêt à l’approbation du Conseil d’administration, le Fonds s’assure que l’institution ou l’entité à laquelle cette surveillance est confiée souscrit aux résultats de l’examen dudit projet ou programme. Les dispositions nécessaires à cet effet sont prises par accord entre le Fonds et l’institution ou l’organisme chargé de l’examen, d’une part, et l’institution ou l’entité à laquelle sera confiée la surveillance, d’autre part.
 - h) Aux fins des par. f) et g), toute référence à un «prêt» s’applique également à un «don».
 - i) Le Fonds peut ouvrir à un organisme national de développement une ligne de crédit lui permettant de consentir et d’administrer des prêts subsidiaires en vue de financer des projets et programmes conformément aux stipulations du prêt et aux modalités établies par le Fonds. Avant que le Conseil d’administration approuve l’ouverture d’une telle ligne de crédit, l’organisme national de développement et son programme sont examinés en conformité des dispositions du par. e). L’exécution dudit programme est soumise à la surveillance des institutions choisies conformément aux dispositions du par. g).
 - j) En ce qui concerne l’achat de biens et services à financer à l’aide des ressources du Fonds, le Conseil d’administration adopte des règlements appropriés qui, en règle générale, sont conformes aux principes des appels d’offres internationaux et donnent la préférence appropriée aux experts, techniciens et fournitures de pays en développement.
@@ -262,7 +262,7 @@ Outre les opérations spécifiées dans d’autres parties du présent Accord, l
 
 ## Section 1 – Relations avec l’Organisation des Nations Unies
 
-Le Fonds entamera des négociations avec l’Organisation des Nations Unies en vue de conclure un accord le reliant à l’Organisation des Nations Unies comme l’une des institutions spécialisées visées à l’Art. 57 de la Charte des Nations Unies[^18]. Tout accord conclu conformément à l’Art. 63 de la Charte doit être approuvé par le Conseil des gouverneurs, à la majorité des deux tiers du nombre total des voix, sur la recommandation du Conseil d’administration.
+Le Fonds entamera des négociations avec l’Organisation des Nations Unies en vue de conclure un accord le reliant à l’Organisation des Nations Unies comme l’une des institutions spécialisées visées à l’Art. 57 de la Charte des Nations Unies[^19]. Tout accord conclu conformément à l’Art. 63 de la Charte doit être approuvé par le Conseil des gouverneurs, à la majorité des deux tiers du nombre total des voix, sur la recommandation du Conseil d’administration.
 
 ## Section 2 – Relations avec d’autres organisations, institutions et organismes
 
@@ -318,7 +318,7 @@ Les différends survenant entre le Fonds et un État qui a cessé d’être Memb
 
 ###### Art. 12 Amendements
 
-- a)[^19]
+- a)[^20]
   À l’exception de ce qui a trait à l’annexe II:
   - i) toute proposition d’amendement au présent Accord formulée par un Membre ou par le Conseil d’administration est communiquée au Président, qui en avise tous les Membres. Le Président transmet au Conseil d’administration les propositions d’amendement au présent Accord formulées par un Membre; le Conseil d’administration soumet ses recommandations les concernant au Conseil des gouverneurs;
   - ii)
@@ -351,10 +351,10 @@ c) Le Président notifie immédiatement à tous les Membres et au Dépositaire l
 
 ## Section 3 – Entrée en vigueur
 
-- a)[^20] Le présent Accord entrera en vigueur dès que le Dépositaire aura reçu des instruments de ratification, d’acceptation, d’approbation ou d’adhésion déposés par au moins six États de la catégorie I, six États de la catégorie II et 24 États de la catégorie III, à condition que de tels instruments aient été déposés par des États des catégories I et II dont les contributions initiales, telles qu’elles sont stipulées dans lesdits instruments, représentent au total et au minimum l’équivalent de 750 millions de dollars des États-Unis (valeur en vigueur au 10 juin 1976), et pour autant que les conditions stipulées ci‑dessus aient été remplies dans les 18 mois suivant la date à laquelle le présent Accord sera ouvert à la signature ou à toute date ultérieure que les États ayant déposé de tels instruments dans ce délai pourront avoir fixée, à la majorité des deux tiers des Membres de chaque catégorie, et notifiée au Dépositaire.
+- a)[^21] Le présent Accord entrera en vigueur dès que le Dépositaire aura reçu des instruments de ratification, d’acceptation, d’approbation ou d’adhésion déposés par au moins six États de la catégorie I, six États de la catégorie II et 24 États de la catégorie III, à condition que de tels instruments aient été déposés par des États des catégories I et II dont les contributions initiales, telles qu’elles sont stipulées dans lesdits instruments, représentent au total et au minimum l’équivalent de 750 millions de dollars des États-Unis (valeur en vigueur au 10 juin 1976), et pour autant que les conditions stipulées ci‑dessus aient été remplies dans les 18 mois suivant la date à laquelle le présent Accord sera ouvert à la signature ou à toute date ultérieure que les États ayant déposé de tels instruments dans ce délai pourront avoir fixée, à la majorité des deux tiers des Membres de chaque catégorie, et notifiée au Dépositaire.
 - b) Pour les États qui déposeront un instrument de ratification, d’acceptation, d’approbation ou d’adhésion après l’entrée en vigueur du présent Accord, celui‑ci entrera en vigueur à la date dudit dépôt.
-- c)[^21] Les obligations acceptées par les Membres originaires et non originaires dans le cadre du présent Accord avant le 26 janvier 1995 resteront inchangées et continueront de lier chaque Membre du Fonds.
-- d)[^22] Dans toutes les parties du présent Accord où il est fait mention de catégories ou des catégories I, II et III, la mention se réfère aux catégories de Membres qui existaient avant le 26 janvier 1995, telles qu’indiquées dans l’annexe III[^23] ci-après qui fait partie du présent Accord.
+- c)[^22] Les obligations acceptées par les Membres originaires et non originaires dans le cadre du présent Accord avant le 26 janvier 1995 resteront inchangées et continueront de lier chaque Membre du Fonds.
+- d)[^23] Dans toutes les parties du présent Accord où il est fait mention de catégories ou des catégories I, II et III, la mention se réfère aux catégories de Membres qui existaient avant le 26 janvier 1995, telles qu’indiquées dans l’annexe III[^24] ci-après qui fait partie du présent Accord.
 
 ## Section 4 – Réserves
 
@@ -374,7 +374,7 @@ Annexe I
 
 | Catégorie I | Catégorie II | Catégorie III |
 |---|---|---|
-| Allemagne Australie Autriche Belgique Canada Danemark Espagne États-Unis d’Amérique Finlande France Irlande Italie Japon Luxembourg Norvège Nouvelle-Zélande Pays-Bas Royaume-Uni [tab]de Grande-Bretagne et[tab]d’Irlande du Nord Suède Suisse | Algérie Arabie Saoudite Émirats arabes unis Gabon Indonésie Irak Iran Koweït Nigéria Qatar Libye Venezuela | Argentine Bangladesh Bolivie Botswana Brésil Cameroun Cap-Vert Chili Colombie Congo (Brazzaville) Congo (Kinshasa) Corée (Sud) Costa Rica Cuba Égypte El Salvador Équateur Éthiopie Ghana Grèce Guatemala Guinée Haïti Honduras Inde Israël[^24] Jamaïque Kenya Liberia Mali Malte Maroc Mexique Nicaragua Ouganda Pakistan Panama Papouasie-Nouvelle- [tab]Guinée Pérou Philippines Portugal République Dominicaine Roumanie Rwanda Sénégal Serbie Sierra Leone Somalie Souaziland Soudan Sri Lanka Syrie Tanzanie Tchad Thaïlande Tunisie Turquie Uruguay Zambie |
+| Allemagne Australie Autriche Belgique Canada Danemark Espagne États-Unis d’Amérique Finlande France Irlande Italie Japon Luxembourg Norvège Nouvelle-Zélande Pays-Bas Royaume-Uni [tab]de Grande-Bretagne et[tab]d’Irlande du Nord Suède Suisse | Algérie Arabie Saoudite Émirats arabes unis Gabon Indonésie Irak Iran Koweït Nigéria Qatar Libye Venezuela | Argentine Bangladesh Bolivie Botswana Brésil Cameroun Cap-Vert Chili Colombie Congo (Brazzaville) Congo (Kinshasa) Corée (Sud) Costa Rica Cuba Égypte El Salvador Équateur Éthiopie Ghana Grèce Guatemala Guinée Haïti Honduras Inde Israël[^25] Jamaïque Kenya Liberia Mali Malte Maroc Mexique Nicaragua Ouganda Pakistan Panama Papouasie-Nouvelle- [tab]Guinée Pérou Philippines Portugal République Dominicaine Roumanie Rwanda Sénégal Serbie Sierra Leone Somalie Souaziland Soudan Sri Lanka Syrie Tanzanie Tchad Thaïlande Tunisie Turquie Uruguay Zambie |
 
 # Deuxième partie – Annonces de contributions initiales<sup>a</sup>
 
@@ -740,10 +740,11 @@ Champ d’application le 12 octobre 2004
 [^15]: Nouvelle teneur adoptée le 11 déc. 1986, en vigueur depuis le 11 mars 1987 (RO 1987 782).
 [^16]: Nouvelle teneur adoptée le 11 déc. 1986, en vigueur depuis le 11 mars 1987 (RO 1987 782).
 [^17]: Nouvelle teneur selon la Rés. 124/XXIV du Conseil des gouverneurs du 21 fév. 2001, en vigueur depuis le 21 fév. 2001 (RO 2025 63).
-[^18]: RS 0.120
-[^19]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^18]: Nouvelle teneur selon la Rés. 143/XXIX du Conseil des gouverneurs du 16 fév. 2006, en vigueur depuis le 16 fév. 2006 (RO 2025 64).
+[^19]: RS 0.120
 [^20]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
-[^21]: Introduite par la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^21]: Nouvelle teneur selon la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
 [^22]: Introduite par la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
-[^23]: Cette annexe n’est pas publiée au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’organisation de la FIDA: http://www.ifad.org/pub/basic/index.htm
-[^24]: En ce qui concerne l’art. 7, sect. 1b) traitant de l’utilisation des ressources du Fonds en faveur des «pays en développement», ce pays ne sera pas visé par les dispositions de cette section, et ne sollicitera ni ne recevra de moyens financiers du Fonds.
+[^23]: Introduite par la Rés. 86/XVIII du Conseil des gouverneurs du 26 janv. 1995, en vigueur depuis le 20 fév. 1997 (RO 2008 3765).
+[^24]: Cette annexe n’est pas publiée au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’organisation de la FIDA: http://www.ifad.org/pub/basic/index.htm
+[^25]: En ce qui concerne l’art. 7, sect. 1b) traitant de l’utilisation des ressources du Fonds en faveur des «pays en développement», ce pays ne sera pas visé par les dispositions de cette section, et ne sollicitera ni ne recevra de moyens financiers du Fonds.

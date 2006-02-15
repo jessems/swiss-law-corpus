@@ -4,8 +4,8 @@ sr: "0.972.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/840_840_840"
 title: "Accordo del 13 giugno 1976 per l'istituzione di un Fondo internazionale di sviluppo agricolo (con All.)"
 lang: "it"
-version: "2004-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20041012/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20041012-it-xml-5.xml"
+version: "2006-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/840_840_840/20060216/it/xml/fedlex-data-admin-ch-eli-cc-1978-840_840_840-20060216-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>per l’istituzione di un Fondo internazionale<br>di sviluppo agricol
 
 Conchiuso a Roma il 13 giugno 1976<br>Approvato dall’Assemblea federale il 24 giugno 1977[^1]<br>Ratificato con strumento depositato dalla Svizzera il 21 ottobre 1977<br>Entrato in vigore per la Svizzera il 30 novembre 1977
 
-(Stato 12 ottobre 2004)
+(Stato 16 febbraio 2006)
 
 *Preambolo*
 
@@ -249,7 +249,7 @@ Il Fondo pubblica una relazione annuale contenente il proprio bilancio di chiusu
 - d) Il Consiglio di amministrazione adotta le decisioni relative alla selezione ed all’approvazione dei progetti e programmi in base alle politiche generali, ai criteri e regolamenti adottati dal Consiglio dei Governatori.
 - e) Per quanto riguarda l’esame dei progetti e programmi che gli vengono sottoposti ai fini del finanziamento, il Fondo ricorre, come regola generale, ai servizi di istituzioni internazionali e può, se del caso, rivolgersi ai servizi di altri enti specializzati competenti. Tali istituzioni ed enti sono scelti dal Consiglio d’amministrazione previa consultazione del beneficiario, e fanno direttamente capo al Fondo durante la loro «missione di esame».
 - f) Per ogni prestito, un accordo avviene tra il Fondo ed il beneficiario, quest’ultimo essendo responsabile dell’attuazione del progetto o del programma concordato.
-- g) Il Fondo affida la gestione dei prestiti ad istituzioni internazionali competenti, affinché esse procedano all’esborso dei fondi provenienti da ciascun prestito e vigilino sull’esecuzione del progetto o programma concordato. Tali istituzioni, a carattere mondiale o regionale, vengono selezionate caso per caso, con l’approvazione del beneficiario. Prima di sottoporre un prestito all’approvazione del Consiglio di amministrazione, il Fondo si accerta che l’istituzione a cui detta vigilanza verrà affidata approvi i risultati dell’esame relativo al progetto o programma. Le necessarie disposizioni a tal fine vengono adottate mediante un accordo tra il Fondo e l’istituzione o ente incaricato dell’esame, da un lato, e l’istituzione a cui verrà affidata la sorveglianza, dall’altro.
+- g)[^17] Salvo che il Consiglio di amministrazione decida altrimenti, il Fondo affida la gestione dei prestiti ad istituzioni o entità nazionali, regionali, internazionali o di altro tipo competenti, affinché esse procedano all’esborso dei fondi provenienti da ciascun prestito e vigilino sull’esecuzione del progetto o programma concordato. Tali istituzioni o entità, a carattere mondiale, regionale o nazionale, vengono selezionate caso per caso, con l’approvazione del beneficiario. Prima di sottoporre un prestito all’approvazione del Consiglio di amministrazione, il Fondo si accerta che l’istituzione o l’entità a cui detta vigilanza verrà affidata approvi i risultati dell’esame relativo al progetto o programma. Le necessarie disposizioni a tal fine vengono adottate mediante un accordo tra il Fondo e l’istituzione o ente incaricato dell’esame, da un lato, e l’istituzione o l’entità a cui verrà affidata la sorveglianza, dall’altro.
 - h) Ai fini dei paragrafi f) e g), tutto quanto si riferisce ai «prestiti» si applica anche ai «doni».
 - i) Il Fondo può aprire ad un ente nazionale di sviluppo una «linea di credito» che gli consenta di concedere e di gestire prestiti sussidiari, per finanziare progetti e programmi conformemente alle clausole contrattuali inerenti al prestito ed alle modalità fissate dal Fondo. Prima che il Consiglio di amministrazione approvi tale decisione, l’ente nazionale di sviluppo ed il suo programma vengono esaminati, conformemente alle disposizioni del paragrafo e). L’attuazione del programma è sottoposta alla vigilanza delle istituzioni scelte secondo le disposizioni del paragrafo g).
 - j) Per quanto riguarda l’acquisto di beni e servizi da finanziare con le risorse del Fondo, il Consiglio di amministrazione emana opportuni regolamenti, i quali sono generalmente conformi ai principi delle licitazioni internazionali, e concedono la giusta preferenza agli esperti, tecnici, e forniture di Paesi in sviluppo.
@@ -262,7 +262,7 @@ Oltre alle operazioni specificate in altre parti del presente Accordo, il Fondo 
 
 ## Sezione 1 – Relazioni con l’Organizzazione delle Nazioni Unite
 
-Il Fondo intraprenderà negoziati con l’Organizzazione delle Nazioni Unite in vista di un accordo che lo colleghi alla Organizzazione stessa, quale sua istituzione specializzata, come dall’articolo 57 della Carta delle Nazioni Unite[^17]. Ogni accordo concluso conformemente all’articolo 63 della Carta deve essere approvato dal Consiglio dei Governatori, con una maggioranza dei due terzi sul totale dei voti, dietro raccomandazione del Consiglio di amministrazione.
+Il Fondo intraprenderà negoziati con l’Organizzazione delle Nazioni Unite in vista di un accordo che lo colleghi alla Organizzazione stessa, quale sua istituzione specializzata, come dall’articolo 57 della Carta delle Nazioni Unite[^18]. Ogni accordo concluso conformemente all’articolo 63 della Carta deve essere approvato dal Consiglio dei Governatori, con una maggioranza dei due terzi sul totale dei voti, dietro raccomandazione del Consiglio di amministrazione.
 
 ## Sezione 2 – Relazioni con altre organizzazioni o istituzioni e con altri enti
 
@@ -318,7 +318,7 @@ Le controversie sorte tra il Fondo ed uno Stato il quale abbia cessato di essere
 
 ###### Art. 12 Emendamenti
 
-- a)[^18]
+- a)[^19]
   Fatto salvo tutto quanto si riferisce all’Allegato II:
   - i) ogni proposta di emendamento al presente Accordo formulata da un Membro o dal Consiglio di amministrazione viene comunicata al Presidente, il quale ne dà avviso a tutti i Membri. Il Presidente trasmette al Consiglio di amministrazione le proposte di emendamento al presente Accordo formulate da un Membro; il Consiglio di amministrazione sottopone le proprie raccomandazioni al riguardo al Consiglio dei Governatori;
   - ii)
@@ -349,10 +349,10 @@ Le controversie sorte tra il Fondo ed uno Stato il quale abbia cessato di essere
 
 ## Sezione 3 – Entrata in vigore
 
-- a)[^19] Il presente Accordo entrerà in vigore non appena il Depositario avrà ricevuto strumenti di ratifica, accettazione, approvazione o adesione depositati da almeno sei Stati appartenenti alla categoria I, sei della categoria II e 24 della categoria III, a condizione che tali strumenti siano stati depositati da Stati delle categorie I e II i cui contributi iniziali, quali sono stati stabiliti in detti strumenti, rappresentino in totale almeno l’equivalente di 750 milioni di dollari USA (valore al 10 giugno 1976), e purché le condizioni di cui sopra siano osservate entro 18 mesi dalla data in cui il presente Accordo verrà aperto alla firma, o da qualsiasi data ulteriore eventualmente fissata dagli Stati che hanno effettuato il deposito di tali strumenti entro il suddetto termine, con maggioranza di due terzi dei Membri di ciascuna categoria, e notificata al Depositario.
+- a)[^20] Il presente Accordo entrerà in vigore non appena il Depositario avrà ricevuto strumenti di ratifica, accettazione, approvazione o adesione depositati da almeno sei Stati appartenenti alla categoria I, sei della categoria II e 24 della categoria III, a condizione che tali strumenti siano stati depositati da Stati delle categorie I e II i cui contributi iniziali, quali sono stati stabiliti in detti strumenti, rappresentino in totale almeno l’equivalente di 750 milioni di dollari USA (valore al 10 giugno 1976), e purché le condizioni di cui sopra siano osservate entro 18 mesi dalla data in cui il presente Accordo verrà aperto alla firma, o da qualsiasi data ulteriore eventualmente fissata dagli Stati che hanno effettuato il deposito di tali strumenti entro il suddetto termine, con maggioranza di due terzi dei Membri di ciascuna categoria, e notificata al Depositario.
 - b) Per gli Stati che depositeranno uno strumento di ratifica, accettazione, approvazione o adesione dopo l’entrata in vigore del presente Accordo, l’Accordo stesso entrerà in vigore alla data stessa del deposito.
-- c)[^20] Gli obblighi che i Membri originari e non originari si sono assunti anteriormente al 26 gennaio 1995 nel quadro del presente Accordo rimarranno intatti e continueranno a essere vincolanti per tutti i Membri del Fondo.
-- d)[^21] In tutte le parti del presente Accordo in cui si parla di categorie o delle categorie I, II e III, si fa riferimento alle categorie in cui i Membri erano suddivisi anteriormente al 26 gennaio 1995, quali sono indicate nell’Allegato III[^22] in appresso, il quale è parte integrante del presente Accordo.
+- c)[^21] Gli obblighi che i Membri originari e non originari si sono assunti anteriormente al 26 gennaio 1995 nel quadro del presente Accordo rimarranno intatti e continueranno a essere vincolanti per tutti i Membri del Fondo.
+- d)[^22] In tutte le parti del presente Accordo in cui si parla di categorie o delle categorie I, II e III, si fa riferimento alle categorie in cui i Membri erano suddivisi anteriormente al 26 gennaio 1995, quali sono indicate nell’Allegato III[^23] in appresso, il quale è parte integrante del presente Accordo.
 
 ## Sezione 4 – Riserve
 
@@ -372,7 +372,7 @@ Allegato I
 
 | Categoria I | Categoria II | Categoria III |
 |---|---|---|
-| Australia Austria Belgio Canada Danimarca Finlandia Francia Germania Giappone Irlanda Italia Lussemburgo Norvegia Nuova Zelanda Paesi Bassi Regno Unito di [tab]Gran Bretagna e[tab]d’Irlanda del Nord Spagna Stati Uniti d’America Svezia Svizzera | Algeria Arabia Saudita Emirati arabi uniti Gabon Indonesia Irak Iran Kuwait Libia Nigeria Qatar Venezuela | Argentina Bangladesh Bolivia Botswana Brasile Camerun Capo Verde Ciad Cile Colombia Congo (Brazzaville) Congo (Kinshasa) Corea (Sud) Costarica Cuba Ecuador Egitto El Salvador Etiopia Filippine Ghana Giamaica Grecia Guatemala Guinea Haiti Honduras India Israele[^23] Kenya Liberia Mali Malta Marocco Messico Nicaragua Pakistan Panama Papuasia-Nuova Guinea Perù Portogallo Repubblica Dominicana Romania Rwanda Senegal Serbia Sierra Leone Siria Somalia Sri Lanka Sudan Swaziland Tanzania<br>Thailandia Tunisia Turchia Uganda Uruguay Zambia |
+| Australia Austria Belgio Canada Danimarca Finlandia Francia Germania Giappone Irlanda Italia Lussemburgo Norvegia Nuova Zelanda Paesi Bassi Regno Unito di [tab]Gran Bretagna e[tab]d’Irlanda del Nord Spagna Stati Uniti d’America Svezia Svizzera | Algeria Arabia Saudita Emirati arabi uniti Gabon Indonesia Irak Iran Kuwait Libia Nigeria Qatar Venezuela | Argentina Bangladesh Bolivia Botswana Brasile Camerun Capo Verde Ciad Cile Colombia Congo (Brazzaville) Congo (Kinshasa) Corea (Sud) Costarica Cuba Ecuador Egitto El Salvador Etiopia Filippine Ghana Giamaica Grecia Guatemala Guinea Haiti Honduras India Israele[^24] Kenya Liberia Mali Malta Marocco Messico Nicaragua Pakistan Panama Papuasia-Nuova Guinea Perù Portogallo Repubblica Dominicana Romania Rwanda Senegal Serbia Sierra Leone Siria Somalia Sri Lanka Sudan Swaziland Tanzania<br>Thailandia Tunisia Turchia Uganda Uruguay Zambia |
 
 # Parte seconda – Annunci di contributi iniziali<sup>a</sup>
 
@@ -739,10 +739,11 @@ Campo d’applicazione dell’Accordo il 12 ottobre 2004
 [^14]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
 [^15]: Nuovo testo giusta il decreto dell’11 dic. 1986, in vigore dall’11 mar. 1987 (RU 1987 782).
 [^16]: Nuovo testo giusta la Risoluzione 124/XXIV del Consiglio dei Governatori del 21 feb. 2001, in vigore dal 21 feb. 2001 (RU 2025 63).
-[^17]: RS 0.120
-[^18]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
+[^17]: Nuovo testo giusta la Risoluzione 143/XXIX del Consiglio dei Governatori del 16 feb. 2006, in vigore dal 16 feb. 2006 (RU 2025 64).
+[^18]: RS 0.120
 [^19]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
-[^20]: Introdotto dalla Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
+[^20]: Nuovo testo giusta la Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
 [^21]: Introdotto dalla Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
-[^22]: Il presente allegato non è pubblicato nella RU. I testi nelle lingue francese e inglese possono essere consultati sul sito Internet dell’organizzazione della FISA: http://www.ifad.org/pub/basic/index.htm
-[^23]: Per quanto si riferisce all’art. 7 sez. 1b), sull’impiego delle risorse del Fondo in favore dei 4 «Paesi in sviluppo», il disposto di tale sezione non si applica a questo Paese, che non chiederà né riceverà mezzi finanziari dal Fondo.
+[^22]: Introdotto dalla Risoluzione 86/XVIII del Consiglio dei Governatori del 26 gen. 1995, in vigore dal 20 feb. 1997 (RU 2008 3765).
+[^23]: Il presente allegato non è pubblicato nella RU. I testi nelle lingue francese e inglese possono essere consultati sul sito Internet dell’organizzazione della FISA: http://www.ifad.org/pub/basic/index.htm
+[^24]: Per quanto si riferisce all’art. 7 sez. 1b), sull’impiego delle risorse del Fondo in favore dei 4 «Paesi in sviluppo», il disposto di tale sezione non si applica a questo Paese, che non chiederà né riceverà mezzi finanziari dal Fondo.
