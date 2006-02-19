@@ -4,8 +4,8 @@ sr: "916.443.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/665"
 title: "Verordnung des BVET (2/05) vom 31. Oktober 2005 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Klassischen Geflügelpest"
 lang: "de"
-version: "2005-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/665/20051031/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-665-20051031-de-pdf-a.pdf"
+version: "2006-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/665/20060220/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-665-20060220-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des BVET (2/05)
 über vorübergehende Massnahmen an der Grenze
 zur Bekämpfung der Klassischen Geflügelpest
-vom 31. Oktober 2005 (Stand am 8. November 2005)
+vom 31. Oktober 2005 (Stand am 28. Februar 2006)
 
 Das Bundesamt für Veterinärwesen,
 gestützt auf Artikel 24 Absatz 2 des Tierseuchengesetzes vom 1. Juli 19661
@@ -45,9 +45,9 @@ d.
 Heimtierfutter und anderes unbehandeltes Futter von Wildgeflügel.
 
 2 Für Liechtenstein und Norwegen gilt die Regelung für die EU-Staaten.
-3 Zusätzlich zu Absatz 1 ist aus Kroatien die Ein- und Durchfuhr folgender Tiere
-und Tierprodukte verboten:
+3 Zusätzlich zu Absatz 1 ist aus Kroatien und Bulgarien die Ein- und Durchfuhr
 
+folgender Tiere und Tierprodukte verboten:3
 a.
 
 Nutzgeflügel;
@@ -77,6 +77,8 @@ AS 2005 4931
 SR 916.40
 2
 SR 916.443.11
+3
+Fassung gemäss Ziff. I der V des BVET vom 15. Febr. 2006 (AS 2006 745).
 
 1
 
@@ -109,6 +111,13 @@ e.
 tierische Nebenprodukte wie unbearbeitete Federn und Vogeltrophäen, Kot
 oder Tierfutter.
 
+Art. 2a4
+
+Ein- und Durchfuhr im Reisendenverkehr
+
+Im Reisendenverkehr sind, zusätzlich zu den unter Anhang 1 erwähnten Ländern,
+die Ein- und Durchfuhr der in Artikel 2 erwähnten Produkte aus allen Ländern
+Asiens und Afrikas verboten.
 Art. 3
 
 Ausnahmen
@@ -121,48 +130,82 @@ Art. 4
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des BVET (1/05) vom 20. April 20053 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Klassischen Geflügelpest wird aufgehoben.
+Die Verordnung des BVET (1/05) vom 20. April 20055 über vorübergehende Massnahmen an der Grenze zur Bekämpfung der Klassischen Geflügelpest wird aufgehoben.
 Art. 5
 
 Inkrafttreten
 
 Diese Verordnung tritt am 31. Oktober 2005 um 17.00 Uhr in Kraft.
 
-3
+4
+5
 
 2
 
+Eingefügt durch Ziff. I der V des BVET vom 15. Febr. 2006 (AS 2006 745).
 [AS 2005 1833 4781]
+
+916.443.40
 
 Vorübergehende Massnahmen an der Grenze zur Bekämpfung
 der Klassischen Geflügelpest
 
-916.443.40
-
-Anhang
+Anhang6
 (Art. 1 Abs. 4)
 
-Länder, aus denen die Ein- und Durchfuhr aller Tieren der
-zoologischen Klasse Vögel und deren Tierprodukte verboten ist
-Demokratischen Volksrepublik Korea
+Länder, aus denen die Ein- und Durchfuhr aller Tieren
+der zoologischen Klasse Vögel und deren Tierprodukte
+verboten ist:
+Armenien
+Aserbaidschan
+Benin
+Burkina Faso
+Côte d’Ivoire
+Demokratische Volksrepublik Korea
+Gambia
+Georgien
+Ghana
+Guinea
+Guinea-Bissau
 Indonesien
+Irak
+Iran
 Kambodscha
+Kap Verde
 Kasachstan
 Laos
+Liberia
 Malaysia
+Mali
+Moldau
 Mongolei
-Pakistan
-Rumänien
-Russland
-Thailand
-Türkei
-Vietnam
-Volksrepublik China, einschliesslich der Sonderverwaltungsregion von Hong Kong
+Niger
+Nigeria
+Der nördliche Inselteil von Zypern, in welchem die Regierung der Republik Zypern
+keine effektive Kontrolle ausübt
+6
+
+Fassung gemäss Ziff. I der V des BVET vom 15. Febr. 2006 (AS 2006 745).
 
 3
 
 916.443.40
 
-4
-
 Landwirtschaft
+
+Pakistan
+Rumänien
+Russland
+Senegal
+Sierra Leone
+Syrien
+Thailand
+Togo
+Türkei
+Turkmenistan
+Ukraine
+Usbekistan
+Vietnam
+Volksrepublik China, einschliesslich der Sonderverwaltungsregion Hong Kong
+
+4
