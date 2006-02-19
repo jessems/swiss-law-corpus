@@ -1,0 +1,716 @@
+---
+jurisdiction: "NE"
+number: "832.101"
+title: "Règlement d'exécution de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton"
+lang: "fr"
+version: "2006-02-20"
+source: "https://www.lexfind.ch/tolv/61073/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11553"
+format: "pdf"
+---
+
+832.101
+29
+mars
+1989
+
+Règlement d'exécution
+de la loi sur l'aide financière
+aux établissements spécialisés
+pour enfants et adolescents du canton
+
+Etat au
+20 février 2006
+
+Le Conseil d'Etat de la République et Canton de Neuchâtel,
+vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
+adolescents du canton, du 22 novembre 19671), et ses modifications des 13
+octobre 19752) et 22 juin 19873);
+vu le préavis de la commission cantonale des établissements spécialisés pour
+enfants et adolescents et de la commission cantonale de lutte contre la
+drogue;
+sur la proposition du conseiller d'Etat, chef du département de Justice,
+arrête:
+
+TITRE PREMIER
+Généralités
+Principe
+
+Article premier Seuls peuvent être subventionnés, en vertu de la loi, les
+établissements spécialisés pour enfants et adolescents, les services d'action
+éducative en milieu ouvert, les centres de traitement et d'information pour
+toxicomanes, du canton, qui:
+a) sont reconnus d'utilisé publique;
+b) ne poursuivent aucun but lucratif;
+c) ont une activité ne faisant manifestement pas double emploi avec celle
+d'une autre institution ou service;
+d) sont dotés d'un personnel, d'un équipement éducatif, pédagogique et
+thérapeutique, ainsi que d'une organisation adaptés à leur importance et à
+leur mission;
+e) remplissent les autres conditions prévues par le présent règlement.
+
+Reconnaissance
+
+Art. 24) La décision de reconnaissance est rendue par le Conseil d'Etat, sur
+requête de l'établissement ou service, après enquête du service des mineurs
+et des tutelles (ci-après: le service) et préavis:
+– de la commission cantonale des établissements spécialisés pour enfants et
+adolescents, pour les établissements spécialisés pour enfants et
+adolescents et les services d'action éducative en milieu ouvert;
+
+RLN XIV 113
+1)
+RSN 832.10
+2)
+RLN VI 265
+3)
+RLN XIII 35
+4)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+
+1
+
+832.101
+– de la commission cantonale de lutte contre la drogue, pour les centres de
+traitement et d'information pour toxicomanes.
+Aide financière
+
+Art. 35) L'aide financière aux établissements spécialisés pour enfants et
+adolescents, aux services d'action éducative en milieu ouvert et aux centres de
+traitement et d'information pour toxicomanes est fixée:
+a) conformément à la loi et au présent règlement, s'il s'agit de frais de
+construction, d'agrandissement ou de rénovation;
+b) conformément à la loi, au présent règlement et aux directives du
+département des finances et des affaires sociales (ci-après: département)
+et du service, s'il s'agit de frais d'exploitation.
+
+TITRE II
+Personnel
+A. Des établissements spécialisés pour enfants et adolescents et des
+services d'action éducative en milieu ouvert
+Directeur
+
+Art. 46) 1Le directeur doit posséder la formation, l'expérience et les aptitudes
+nécessaires à la bonne marche de l'établissement.
+2
+
+Il doit être muni:
+
+a) du titre requis par la législation cantonale en matière d'enseignement public,
+si l'établissement dispense à ses pensionnaires un enseignement assimilé à
+celui qu'ils recevraient dans une école publique;
+b) du diplôme d'éducateur spécialisé ou du brevet
+l'établissement ne dispense pas ledit enseignement.
+
+d'instituteur,
+
+si
+
+3
+
+En cas de nécessité, le service des mineurs et des tutelles peut déroger
+exceptionnellement aux dispositions du présent article; il peut subordonner sa
+décision à l'accomplissement de certaines conditions, notamment à la
+fréquentation de cours.
+Enseignants
+
+Art. 5 Si l'établissement dispense à ses pensionnaires un enseignement
+assimilé à celui qu'ils recevraient dans une école publique, seules peuvent en
+être chargées des personnes remplissant les conditions requises par la
+législation cantonale en matière d'enseignement public.
+
+Educateurs
+
+Art. 67) 1Les personnes chargées de l'éducation des enfants ou des
+adolescents doivent avoir la formation et les aptitudes nécessaires.
+2
+
+Sont considérés comme possédant la formation nécessaire:
+
+a) les porteurs d'un diplôme d'éducateur spécialisé;
+b) les porteurs d'un diplôme ou d'un certificat de pédagogie délivré par une
+école non spécialisée;
+c) les personnes dotées d'une formation d'éducateur spécialisé, de maître
+socioprofessionnel ou d'une formation reconnue équivalente par le service
+5)
+6)
+7)
+
+2
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+
+832.101
+des mineurs et des tutelles, après consultation des organes paritaires
+compétents.
+Engagement
+a) personnel
+
+Art. 78)
+
+b) stagiaires
+
+Art. 89)
+
+B. Des centres de traitement et d'information pour toxicomanes
+Personnel
+
+Art. 910) 1Le personnel médical, éducatif et social doit posséder la formation,
+l'expérience et les aptitudes nécessaires à la bonne marche de tels centres.
+2
+
+Sont notamment considérés comme possédant la formation nécessaire:
+
+a) les
+porteurs
+de
+titres
+psychothérapeutes, etc.);
+
+médicaux
+
+(médecins,
+
+psychologues,
+
+b) les porteurs d'un diplôme d'éducateur spécialisé ou d'assistant social;
+c) les porteurs d'une formation reconnue équivalente par le service des
+mineurs et des tutelles.
+
+C. Dispositions communes
+Secret de fonction
+
+Art. 10 1Il est interdit aux personnes travaillant, à quelque titre que ce soit,
+dans un établissement ou service de divulguer des faits dont elles ont eu
+connaissance dans l'exercice de leurs fonctions et qui doivent rester secrets
+en raison de leur nature, des circonstances ou d'instructions spéciales.
+2
+
+Il est également interdit, dans les mêmes limites, de communiquer à un tiers
+ou de conserver des documents de service en original ou en copie.
+3
+
+Il ne peut être dérogé aux dispositions du présent article qu'en faveur de tiers
+justifiant d'une intérêt légitime et moyennant une autorisation réglementaire de
+l'établissement, au sens de la loi cantonale sur la protection de la personnalité
+(LCPP).
+4
+
+Ces obligations subsistent après la cessation des fonctions.
+
+TITRE III
+Pensionnaires ou personnes suivies
+Dossier
+
+Art. 11 1Les établissements et services doivent constituer, pour chacun de
+leurs pensionnaires ou personnes suivies, un dossier contenant les
+informations nécessaires sur la situation personnelle et familiale, et l'évolution
+de l'intéressé.
+2
+
+Il peut être dérogé à cette disposition pour les centres d'information pour
+toxicomanes.
+3
+
+Les demandes d'admission de pensionnaires ou de jeunes dans les
+établissements spécialisés pour enfants et adolescents qui n'émanent pas d'un
+service officiel de placement (autorité tutélaire, office cantonal des mineurs et
+8)
+
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+10)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 20 février 2006 (FO 2006 N°
+15)
+9)
+
+3
+
+832.101
+des tutelles, office médico-pédagogique) doivent préalablement être soumises
+à l'office cantonal des mineurs et des tutelles.
+
+TITRE IV
+Gestion
+Documents
+
+Art. 1211)
+
+1
+
+Les établissements et services doivent établir chaque année:
+
+a) un budget, lequel fait l'objet d'un examen par le service des mineurs et des
+tutelles et est dûment approuvé par le département des finances et des
+affaires sociales;
+b) des comptes, selon le plan comptable élaboré par le Conseil d'Etat pour les
+établissements spécialisés pour enfants et adolescents, et s'en inspirant
+largement pour les services d'action éducative en milieu ouvert et les
+centres de traitement et d'information pour toxicomanes;
+c) pour les établissements spécialisés pour enfants et adolescents et centres
+de traitement pour toxicomanes, la liste des enfants, adolescents et adultes
+qui ne sont pas des cas ambulatoires, mentionnant expressément les noms,
+prénoms, date de naissance, commune de domicile légal, période de
+placement et nombre de journées passées par chacun d'eux dans
+l'institution;
+d) pour les services d'action éducative en milieu ouvert, la liste des enfants et
+adolescents suivis, mentionnant les noms, prénoms, date de naissance,
+commune de domicile légal et période;
+e) un rapport d'activité.
+2
+
+Un exemplaire de ces documents doit être adressé au service des mineurs et
+des tutelles.
+3
+
+La comptabilité doit être tenue régulièrement à jour et adaptée à la nature et à
+l'importance de l'établissement ou service.
+Obligation de
+renseigner
+
+Art. 1312) 1Les établissements ou services sont tenus de fournir en tout temps
+au service des mineurs et des tutelles tous renseignements et tous documents
+sur leur activité, leur personnel et leurs pensionnaires.
+2
+
+Ils doivent informer le service des mineurs et des tutelles de tout changement
+apporté à leurs statuts, à leur organisation ou à leur activité.
+
+TITRE V
+Participation aux frais d'exploitation
+A. Pour les établissements spécialisés pour enfants et adolescents
+Montant
+
+Art. 1413) 1Les frais d'exploitation pris en charge par l'Etat et les communes
+représentent la différence entre:
+– la part du prix de pension facturée aux parents, subsidiairement à
+l'assistance publique ou à d'autres répondants, fixée selon les directives du
+département des finances et des affaires sociales,
+11)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+13)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+12)
+
+4
+
+832.101
+et
+– l'excédent de dépenses calculé conformément aux articles 16 à 20 du
+présent règlement.
+2
+
+Si une personne morale ou une corporation de droit public exploite plusieurs
+établissements, la participation de l'Etat et des communes fait l'objet d'un
+calcul spécial pour chacun d'eux.
+Aide au-delà de
+l'âge de 20 ans
+
+Art. 1514) Le subside d'exploitation est versé pour chaque pensionnaire en
+principe jusqu'à l'âge de 20 ans révolus. Sur demande dûment motivée,
+renouvelable annuellement, le service des mineurs et des tutelles peut déroger
+à ce principe pour autant que le pensionnaire poursuive notamment un
+apprentissage ou des études.
+
+Charges prises en
+considération
+
+Art. 1615) 1Sont prises en considération les charges réelles occasionnées par
+une gestion judicieuse et économique et dûment comptabilisée, qu'elles soient
+couvertes par l'établissement lui-même ou par un fonds qui en dépend.
+2
+
+Sont notamment pris en considération:
+
+a) les salaires versés au personnel:
+– en totalité, s'ils sont fixés par l'Etat ou en fonction d'une convention
+collective de travail dûment approuvée par lui;
+– jusqu'à concurrence de la rétribution accordée par l'Etat, à qualifications
+égales, à son personnel pour les mêmes fonctions, dans les autres cas;
+b) les prestations ordinaires versées à des institutions d'assurance ou de
+prévoyance en faveur du personnel, mais au maximum jusqu'à concurrence
+de 20% des salaires pris en considération; exceptionnellement, le service
+des mineurs et des tutelles peut élever ce taux lorsque les salaires sont
+particulièrement bas;
+c) les prestations extraordinaires versées à des institutions d'assurance ou de
+prévoyance en faveur du personnel sous la forme de contribution d'entrée
+ou de rappels de cotisations, dans la mesure où ces prestations ont été
+préalablement admises par le service des mineurs et des tutelles;
+d) les rentes et allocations versées à d'anciens employés;
+e) la valeur des denrées fournies par une exploitation agricole annexe, mais
+au maximum jusqu'à concurrence des prix du marché;
+f) les frais d'acquisition du linge de maison et des vêtements professionnels, à
+l'exclusion des frais de linge et de vêtements personnels des pensionnaires;
+g) les frais de surveillance médicale et d'hygiène;
+h) l'amortissement des immeubles:
+– jusqu'à concurrence de 2% au maximum de leur valeur d'acquisition,
+diminuée des subventions fédérales et cantonales, pour les institutions
+dont les immeubles ne sont pas ou plus hypothéqués;
+– jusqu'à concurrence de l'amortissement effectif des hypothèques, dans
+les autres cas. Toutefois, est alors également compris dans ce montant
+l'amortissement des biens mobiliers autres que les véhicules à moteur;
+14)
+15)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 3 septembre 1997 ( FO 1997
+N° 68)
+
+5
+
+832.101
+– jusqu'à concurrence du montant annuel convenu avec le service des
+mineurs et des tutelles en s'inspirant des normes précitées pour les
+établissements dépendant de collectivités publiques;
+i) les frais d'entretien des bâtiments nécessaires au bon maintien des
+immeubles, mais jusqu'à concurrence de 2% de la valeur d'assurance
+incendie, y compris le supplément d'un avenant éventuel.
+Les frais occasionnés par des travaux de réparation et d'entretien
+extraordinaire dépassant les normes admises peuvent, moyennant entente
+préalable avec le service des mineurs et des tutelles, être amortis sur un
+nombre d'exercices limité (5 ans par exemple), ou être activés au bilan dans
+la mesure où ils entraînent une plus-value des bâtiments;
+j) les frais d'aménagement extérieurs des bâtiments, dans la mesure où ils
+n'ont pas un caractère luxueux.
+k) l'amortissement des véhicules à moteur jusqu'à concurrence de 20% de leur
+prix d'acquisition, déduction faite des subventions fédérales ou cantonales
+éventuelles, des dons et du montant de reprise des anciens véhicules;
+Demeurent réservés les cas spéciaux qui sont négociés avec le service des
+mineurs et des tutelles;
+l) l'amortissement des biens mobiliers autres que les véhicules à moteur
+jusqu'à concurrence de 10% de la valeur résiduelle au bilan, sous réserve
+des dispositions prévues à la lettre h, deuxième tiret;
+m) les frais d'acquisition de biens mobiliers autres que les véhicules à moteur,
+dans la mesure où ils n'ont pas entraîné une augmentation de la valeur au
+bilan;
+n) les frais effectifs d'entretien et de réparation des biens mobiliers;
+o) les intérêts versés effectivement à des tiers.
+p) le solde des frais de l'aumônerie spécialisée organisée dans certaines
+institutions, après versement de la contribution des églises.
+Charges non
+prises en
+considération
+
+Art. 17 Ne sont pas pris en considération:
+a) les dépenses occasionnées par la participation de la direction et du
+personnel à des congrès professionnels en Suisse ou à l'étranger, ainsi
+qu'à des manifestations similaires;
+b) les sommes versées aux pensionnaires à titre d'argent de poche;
+c) la valeur des cadeaux faits au personnel, aux stagiaires ou à des
+pensionnaires;
+d) les frais de contribution à l'entretien d'anciens pensionnaires;
+e) les montants dont est débité le compte d'exploitation en contrepartie de
+denrées alimentaires ou d'autres bien reçus en cadeaux;
+f) les montants grevant le compte d'exploitation à titre de rendement du
+capital investi, sous réserve de l'article 16, lettre o;
+g) les pertes sur débiteurs;
+h) les pertes subies lors de la vente de titres;
+i) l'amortissement des immeubles non bâtis;
+
+6
+
+832.101
+j) les sommes dont est débité le compte d'exploitation pour la constitution de
+fonds de réserve, en dehors des cas prévus à l'article 19 du présent
+règlement.
+Recettes prises en Art. 18
+considération
+
+1
+
+En principe, toutes les recettes sont prises en considération, qu'elles
+soient réalisées par l'établissement lui-même ou par un fonds qui en dépend.
+
+2
+
+Sont notamment pris en considération:
+
+a) les contributions aux frais de pension versées par les parents des
+pensionnaires, subsidiairement par l'assistance publique ou par d'autres
+répondants;
+b) les sommes versées par le canton et les communes à titre de participation
+aux frais d'instruction publique;
+c) le rendement de la fortune;
+d) le produit de la vente commerciale d'objets fabriqués dans l'établissement;
+e) les remboursements effectués par ou pour le personnel en contrepartie de
+prestations en nature ou sous la forme d'indemnités pour perte de salaire
+en cas d'accident, de maladie ou de service militaire.
+3
+
+Demeure réservé l'article 19.
+
+Recettes non
+prises en
+considération
+
+Art. 19 Ne sont pas pris en considération:
+a) les bénéfices réalisés lors de la vente de titres;
+b) le capital et le revenu des fonds spéciaux constitués par les libéralités de
+tiers et affectés à des buts déterminés;
+c) le produit des collectes et autres recettes de même nature;
+d) les dons et legs.
+
+Disposition
+commune
+
+Art. 20 Les charges et les recettes des exploitations agricoles annexes ne
+sont prises en considération, dans la mesure prévue aux articles 16 à 19, que
+si ces exploitations servent principalement à l'approvisionnement de
+l'établissement ou si elles revêtent une grande importance pour l'application de
+mesures éducatives ou pédagogiques.
+
+Participation
+mensuelle
+
+B. Pour les services d'action éducative en milieu ouvert et les Maisons
+des Jeunes
+
+a) Services
+éducatifs en
+milieu ouvert
+
+Art. 2116) 1Les frais d'exploitation pris en charge par l'Etat et les communes
+sont basés sur une participation mensuelle. Celle-ci se calcule en divisant les
+charges d'exploitation moins les recettes éventuelles par le nombre de mois
+d'intervention.
+2
+
+Aucune participation financière n'est demandée aux parents ou répondants.
+
+b) Maisons des
+Jeunes
+
+Art. 21a17) 1La subvention aux frais d'exploitation est calculée annuellement
+sur la base des comptes approuvés par le Conseil d'Etat.
+16)
+17)
+
+Teneur selon A du 11 novembre 1992 (RLN XVI 584)
+Teneur selon A du 11 novembre 1992 (RLN XVI 584)
+
+7
+
+832.101
+2
+
+Aucune participation financière autre que celle représentée par le paiement
+de la pension mensuelle selon le tarif officiel de la Fondation, n'est exigée des
+parents ou des répondants.
+3
+
+Pour les pensionnaires domiciliés légalement dans un autre canton, le déficit
+d'exploitation ne fait pas l'objet d'une facturation au sens de la Convention
+intercantonale relative à la couverture des frais entraînés par l'accueil dans les
+institutions spécialisées d'enfants, d'adolescents et d'adultes placés hors de
+leur canton de domicile.
+Durée
+
+Art. 2218) 1Le forfait est versé pour une durée limitée dont le maximum est fixé
+d'entente avec le service des mineurs et des tutelles, et en principe jusqu'à
+l'âge de 20 ans révolus.
+2
+
+Sur demande dûment motivée, renouvelable selon les modalités définies par
+le service des mineurs et des tutelles, celui-ci peut accorder des prolongations.
+Charges et
+recettes prises en
+considération
+
+Art. 23 Les articles 16 à 19 du présent règlement sont applicables par
+analogie.
+
+C. Pour les centres de traitement et d'information pour toxicomanes
+Montant
+
+Art. 2419)
+
+1
+
+La participation de l'Etat représente:
+
+a) pour les centres d'information: l'excédent de charges d'exploitation annuel;
+b) pour les centres de traitement: la différence entre la part du prix de pension
+facturée aux toxicomanes ou répondants et l'excédent de charges
+d'exploitation annuel.
+2
+
+Le département des finances et des affaires sociales est compétent pour
+déterminer la participation des toxicomanes à leur frais de pension.
+3
+
+Si une personne morale ou une corporation de droit public exploite plusieurs
+centres de traitement, la participation de l'Etat fait l'objet d'un calcul spécial
+pour chacun d'eux.
+Charges et
+recettes
+d'exploitation
+prises en
+considération
+
+Art. 25 Les articles 16 à 20 du présent règlement sont applicables par
+analogie.
+
+Demande
+a) ordinaire
+
+Art. 2620) 1Les établissements, services d'action éducative en milieu ouvert et
+centres de traitement ou d'information pour toxicomanes ne peuvent prétendre
+à une participation aux frais d'exploitation enregistrés pendant un exercice
+déterminé que s'ils adressent à cet effet une requête au service des mineurs et
+des tutelles dans les six mois qui suivent la clôture de cet exercice.
+
+TITRE VI
+Procédure
+
+2
+
+La demande de participation doit être rédigée sur une formule spéciale
+délivrée par le service des mineurs et des tutelles et être accompagnées de
+toutes les pièces justificatives exigées.
+18)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+20)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+19)
+
+8
+
+832.101
+b) extraordinaire
+
+Art. 2721) Si un établissement, service d'action éducative en milieu ouvert,
+centre de traitement ou d'information pour toxicomanes, éprouve des difficultés
+de trésorerie et qu'il est à même de l'établir, il peut obtenir du service des
+mineurs et des tutelles un ou des acomptes provisoires.
+
+Recours
+
+Art. 2822) Les décisions du service des mineurs et des tutelles peuvent faire
+l'objet d'un recours au département des finances et des affaires sociales, puis
+au Tribunal administratif, conformément à la loi sur l'organisation du Conseil
+d'Etat et de l'administration cantonale, du 22 mars 198323), et à la loi sur la
+procédure et la juridiction administratives, du 27 juin 197924).
+
+TITRE VII
+Octroi de subsides en cas de placement dans des établissements
+ou prise en charge par des services extérieurs au canton
+Art. 2925) 1En cas de placement dans un établissement ou prise en charge
+par un service extérieur au canton, les dispositions des articles 14, 15, 21, 22
+et 24 sont applicables.
+2
+
+La demande de garantie financière doit, conformément la convention
+intercantonale, parvenir au service des mineurs et des tutelles par
+l'intermédiaire de l'office de liaison compétent du canton dans lequel se trouve
+l'établissement.
+
+TITRE VIII
+Frais de construction
+Frais considérés
+
+Art. 30 1Sont considérés comme frais de construction reconnus au sens de la
+loi, et pour autant qu'ils concernent des immeubles nécessaires au
+fonctionnement de l'institution, les dépenses pour:
+a) la construction, l'agrandissement ou la transformation de bâtiments, y
+compris les logements du personnel qui sont indispensables à
+l'établissement;
+b) l'acquisition et l'équipement d'immeubles;
+c) les travaux préparatoires et les aménagements extérieurs;
+d) les installations sportives et de loisirs;
+e) l'acquisition initiale des équipements d'exploitation et de l'ameublement.
+2
+
+Sont en outre applicables, par analogie et lorsque les projets sont également
+subventionnés par la Confédération, les directives de l'Office des constructions
+fédérales concernant le calcul de la part du coût de construction à considérer
+dans l'octroi des subventions fédérales.
+
+21)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+23)
+RSN 152.100
+24)
+RSN 152.130
+25)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+22)
+
+9
+
+832.101
+Procédure
+
+Art. 3126) 1Les demandes de subventions à la construction doivent parvenir
+au service des mineurs et des tutelles avant d'engager les dépenses.
+
+Documents
+accompagnant la
+demande
+
+2
+
+L'institution doit, dans ce but, constituer un dossier complet comprenant:
+
+a) un rapport à l'appui des motifs justifiant la nécessité du projet;
+b) un descriptif détaillé du projet architectural et pédagogique;
+c) un plan de situation (1:500 ou 1:1000) avec indication des constructions et
+des limites du terrain;
+d) un jeu de plans (avec indication de l'affectation des locaux, des surfaces et
+de l'ameublement), coupes et façades, accompagné de la sanction
+préalable des autorités communales;
+e) le calcul du volume selon les normes SIA;
+f) un devis détaillé selon le code fédéral des frais de construction (CFC);
+g) en cas d'acquisition d'immeuble: année de construction, valeur d'assurance
+incendie et valeur de rendement, prix du mètre carré usuel dans la région,
+extrait du registre foncier;
+h) en cas de droit de superficie, la copie du contrat;
+i) en cas de location, la copie du contrat.
+
+Octroi
+
+Art. 32 Les décisions de subventions sont rendues conformément à la loi et
+au présent règlement.
+Art. 33 1Les subventions doivent être restituées si l'institution s'écarte du but
+qui a justifié leur octroi ou interrompt son exploitation.
+2
+
+Le montant à restituer est toutefois diminué d'un vingtième par année
+d'exploitation à compter du moment de leur octroi.
+
+TITRE IX
+Dispositions transitoires et finales
+Entrée en vigueur
+
+Art. 34 1Le présent règlement entre en vigueur le 1er janvier 1989 et est
+applicable aux demandes de subventions relatives à l'exercice 1988.
+2
+
+Il abroge le règlement d'exécution de la loi sur l'aide financière aux
+établissements spécialisés pour enfants et adolescents du canton, du 1er
+novembre 196827).
+Exécution
+
+Art. 3528) 1Le département des finances et des affaires sociales est chargé de
+veiller à l'exécution du présent règlement.
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+26)
+
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+RLN IV 108
+28)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88)
+27)
+
+10
