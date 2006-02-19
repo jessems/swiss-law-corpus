@@ -4,8 +4,8 @@ sr: "916.443.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/665"
 title: "Ordinanza dell'UFV (2/05) del 31 ottobre 2005 concernente misure provvisorie al confine per la lotta contro la peste aviaria"
 lang: "it"
-version: "2005-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/665/20051031/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-665-20051031-it-pdf-a.pdf"
+version: "2006-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/665/20060220/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-665-20060220-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per la lotta contro la peste aviaria
 
 916.443.40
 
-del 31 ottobre 2005 (Stato 8 novembre 2005)
+del 31 ottobre 2005 (Stato 28 febbraio 2006)
 
 L’Ufficio federale di veterinaria,
 visto l’articolo 24 capoverso 2 della legge del 1° luglio 19661 sulle epizoozie;
@@ -50,9 +50,9 @@ non trattati, provenienti dalla selvaggina di piuma.
 2 La disposizione applicabile ai Paesi dell’UE vale anche per il Liechtenstein e la
 
 Norvegia.
-3 Per quanto riguarda la Croazia, l’importazione e il transito degli animali e dei
+3 Per quanto riguarda la Croazia e la Bulgaria, l’importazione e il transito degli
 
-prodotti animali seguenti sono vietati oltre a quelli di cui al capoverso 1:
+animali e dei prodotti animali seguenti sono vietati oltre a quelli di cui al capoverso 1:3
 a.
 
 pollame da reddito;
@@ -80,6 +80,8 @@ RU 2005 4931
 RS 916.40
 2
 RS 916.443.11
+3
+Nuovo testo giusta il n. I dell'O dell'UFV del 15 feb. 2006 (RU 2006 745).
 
 1
 
@@ -116,6 +118,13 @@ e.
 
 i sottoprodotti di origine animale quali le piume e i trofei di uccelli non trasformati, gli escrementi e gli alimenti per animali.
 
+Art. 2a4
+
+Importazione e transito nel traffico viaggiatori
+
+Sono vietati l’importazione e il transito, nel traffico viaggiatori, dei prodotti di cui
+all’articolo 2 provenienti da tutti i Paesi asiatici e africani in aggiunta ai Paesi che
+figurano nell’allegato.
 Art. 3
 
 Deroghe
@@ -128,7 +137,7 @@ Art. 4
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’UFV (1/05) del 20 aprile 20053 concernente misure provvisorie al
+L’ordinanza dell’UFV (1/05) del 20 aprile 20055 concernente misure provvisorie al
 confine per la lotta contro la peste aviaria è abrogata.
 Art. 5
 
@@ -136,41 +145,75 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 31 ottobre 2005 alle ore 17.00.
 
-3
+4
+5
 
 2
 
+Introdotto dal n. I dell'O dell'UFV del 15 feb. 2006 (RU 2006 745).
 [RU 2005 1833 4781]
 
 Misure provvisorie al confine per la lotta contro la peste aviaria
 
 916.443.40
-Allegato
+Allegato6
 (art. 1 cpv. 4)
 
 Paesi in provenienza dai quali l’importazione e il transito di tutti
 gli animali della classe zoologica degli uccelli e dei prodotti
-animali derivati sono vietati
+animali derivati sono vietati:
+Armenia
+Azerbaigian
+Benin
+Burkina Faso
 Cambogia
+Capo Verde
+Costa d’Avorio
+Gambia
+Georgia
+Ghana
+Guinea
+Guinea-Bissau
 Indonesia
+Iran
+Iraq
 Kazakistan
 Laos
+Liberia
 Malesia
+Mali
+Moldavia
 Mongolia
+Niger
+Nigeria
 Pakistan
-Repubblica democratica di Corea
-Repubblica popolare cinese, compresa la regione amministrativa speciale di Hong
-Kong
-Romania
-Russia
-Thailandia
-Turchia
-Vietnam
+Parte settentrionale dell’isola di Cipro nella quale il governo della Repubblica di
+Cipro non esercita nessun controllo effettivo
+
+6
+
+Nuovo testo giusta il n. I dell'O dell'UFV del 15 feb. 2006 (RU 2006 745).
 
 3
 
 916.443.40
 
-4
-
 Agricoltura
+
+Repubblica democratica di Corea
+Repubblica popolare cinese, compresa la regione amministrativa speciale di Hong
+Kong
+Romania
+Russia
+Senegal
+Sierra Leone
+Siria
+Thailandia
+Togo
+Turchia
+Turkmenistan
+Ucraina
+Uzbekistan
+Vietnam
+
+4
