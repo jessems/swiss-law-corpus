@@ -4,8 +4,8 @@ sr: "0.142.397.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/420"
 title: "Echange de notes des 10/11 janvier 1994 entre la Confédération suisse et la République socialiste démocratique du Sri Lanka relatif au retour des ressortissants du Sri Lanka dont la demande d'asile a été rejetée"
 lang: "fr"
-version: "2004-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20040227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20040227-fr-pdf-a.pdf"
+version: "2006-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20060227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20060227-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ du Sri Lanka relatif au retour des ressortissants du Sri Lanka dont
 la demande d’asile a été rejetée
 Entré en vigueur le 11 janvier 1994
 
-(Etat le 13 juillet 2004)
+(Etat le 9 mai 2006)
 
 Traduction1
 Ministère des affaires étrangères
@@ -44,8 +44,8 @@ Les Parties contractantes reconnaissent que le retour au pays des ressortissants
 Le gouvernement du Sri Lanka admet les personnes que les autorités suisses
 ont décidé de renvoyer, à condition qu’une preuve suffisante soit apportée
 que ces personnes sont réellement ressortissants du Sri Lanka.
-Les autorités suisses garantissent que le questionnaire relatif à chaque personne renvoyée sera rempli d’une manière complète de telle sorte que les
-autorités du Sri Lanka soient en mesure de clarifier au préalable la nationalité de chacune des personnes renvoyées.
+Les autorités suisses garantissent que le questionnaire relatif à chaque personne renvoyée sera rempli d’une manière complète de telle sorte que les autorités du Sri Lanka soient en mesure de clarifier au préalable la nationalité
+de chacune des personnes renvoyées.
 
 3.
 
@@ -95,8 +95,7 @@ Lanka lui délivreront aussi rapidement que possible le ou les documents requis 
 Les personnes renvoyées ne sont pas tenues de se rendre contre leur volonté
 dans des régions qui ne sont pas sûres. Les autorités compétentes du Sri
 Lanka prêteront l’attention voulue à la nécessité d’entretenir convenablement les personnes renvoyées dans des centres de séjour temporaire jusqu’à
-ce que les circonstances leur permettent de s’établir à nouveau à leur lieu
-initial. Ces centres pourraient être gérés par la Croix Rouge du Sri Lanka en
+ce que les circonstances leur permettent de s’établir à nouveau à leur lieu initial. Ces centres pourraient être gérés par la Croix Rouge du Sri Lanka en
 collaboration avec les autorités compétentes du Sri Lanka.
 
 9.
@@ -104,24 +103,22 @@ collaboration avec les autorités compétentes du Sri Lanka.
 Les parties au présent Accord chercheront les possibilités d’apporter le soutien aux personnes renvoyées ainsi que les possibilités d’assistance du HCR
 et du gouvernement suisse.
 
-10. Le présent Accord devrait être en vigueur pour une période effective de
-deux ans, à compter de la date du présent Echange de notes2. Les Parties
-contractantes pourront ensuite se consulter dans le but de réexaminer les
-mesures susmentionnées et de prolonger leur validité, sous réserve de toute
-modification qui pourrait s’avérer nécessaire. Une telle prolongation devrait
-être décidée par un échange de notes diplomatiques.
+10. Le présent Accord devrait être en vigueur pour une période effective de deux
+ans, à compter de la date du présent Echange de notes2. Les Parties contractantes pourront ensuite se consulter dans le but de réexaminer les mesures
+susmentionnées et de prolonger leur validité, sous réserve de toute modification qui pourrait s’avérer nécessaire. Une telle prolongation devrait être
+décidée par un échange de notes diplomatiques.
 Si la proposition qui précède peut être agréée par le gouvernement de la République
 socialiste démocratique du Sri Lanka, l’Ambassade a l’honneur de proposer que la
 présente Note ainsi que la réponse du Ministère constituent un accord entre les deux
 gouvernements.
-
 2
 
 2
 
 Cet accord a été prorogé chaque fois pour une nouvelle période de deux ans par échange
-de notes des 20 déc. 1995/2 avril 1996, 22 janv./27 fév. 1998, 24/25 mai 2000, 26 fév.
-2002 et 16/20 fév. 2004 (RO 2004 3405).
+de notes des 20 déc. 1995/2 avril 1996, 22 janv./27 fév. 1998, 24/25 mai 2000,
+26 fév. 2002, 16/20 fév. 2004 (RO 2004 3405) et 5 déc. 2005/25 janv. 2006, à partir
+du 27 fév. 2006 (RO 2006 1765).
 
 Retour des ressortissants dont la demande d'asile a été rejetée Echange de notes avec le Sri Lanka
 
