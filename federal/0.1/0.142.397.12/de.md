@@ -4,8 +4,8 @@ sr: "0.142.397.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/420"
 title: "Notenaustausch vom 10./11. Januar 1994 zwischen der Schweizerischen Eidgenossenschaft und der Demokratischen Sozialistischen Republik Sri Lanka betreffend die koordinierte Rückführung von abgewiesenen Asylsuchenden nach Sri Lanka"
 lang: "de"
-version: "2004-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20040227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20040227-de-pdf-a.pdf"
+version: "2006-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20060227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20060227-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ die koordinierte Rückführung von abgewiesenen Asylsuchenden
 nach Sri Lanka
 In Kraft getreten am 11. Januar 1994
 
-(Stand am 13. Juli 2004)
+(Stand am 9. Mai 2006)
 
 Übersetzung1
 Aussenministerium der
@@ -51,7 +51,7 @@ des hinreichenden Beweises, dass diese Personen auch tatsächlich Staatsbürger 
 Die Schweizer Behörden stellen sicher, dass der zugehörige Fragebogen für
 jeden Rückkehrer vollständig wird, so dass die Behörden von Sri Lanka in
 der Lage sind, die Staatsangehörigkeit eines jeden dieser Rückkehrer im
-voraus abzuklären.
+Voraus abzuklären.
 
 3.
 
@@ -111,21 +111,24 @@ Unterstützung, die sie den Rückkehrern angedeihen lassen könnten, einschliess
 Kraft sein, vom Datum des vorliegenden Notenaustausches an gerechnet2.
 Danach können die Vertragsparteien zum Zweck der Überprüfung der vorerwähnten Massnahmen und der Ausweitung ihrer Anwendbarkeit Konsultationen führen, dies vorbehaltlich jeder Änderung, die erforderlich werden
 könnte. Eine derartige Ausweitung sollte mittels eines Austausches diplomatischer Noten erfolgen.
-Wenn der vorangegangene Vorschlag für die Regierung der Demokratischen Sozialistischen Republik von Sri Lanka annehmbar ist, beehrt sich die Botschaft vorzuschlagen, dass die vorliegende Note, zusammen mit der Antwort des Ministeriums,
-ein Abkommen zwischen den beiden Regierungen bilden soll.
+Wenn der vorangegangene Vorschlag für die Regierung der Demokratischen Sozialistischen Republik von Sri Lanka annehmbar ist, beehrt sich die Botschaft vorzu-
+
 2
 
 2
 
 Das Abk. wurde mit Notenaustausch vom 20. Dez. 1995/2. April 1996, 22. Jan./27. Febr.
-1998, 24./25. Mai 2000, 26. Febr. 2002 und 16./20. Febr. 2004 (AS 2004 3405) jeweils
-für zwei Jahre verlängert.
+1998, 24./25. Mai 2000, 26. Febr. 2002, 16./20. Febr. 2004 (AS 2004 3405) und 5. Dez.
+2005/25. Jan. 2006 mit Wirkung ab 27. Febr. 2006 (AS 2006 1765) jeweils für zwei Jahre
+verlängert.
 
 Koordinierte Rückführung von abgewiesenen Asylsuchenden
 - Notenaustausch mit Sri Lanka
 
 0.142.397.12
 
+schlagen, dass die vorliegende Note, zusammen mit der Antwort des Ministeriums,
+ein Abkommen zwischen den beiden Regierungen bilden soll.
 Die Schweizer Botschaft Ihrerseits benützt auch diesen Anlass, um das Aussenministerium der Demokratischen Sozialistischen Republik von Sri Lanka ihrer
 ausgezeichneten Hochachtung zu versichern».
 Das Aussenministerium freut sich zu bestätigen, dass die Erklärungen der Botschafternote vom 10. Januar 1994 für die Regierung der Demokratischen Sozialistischen
