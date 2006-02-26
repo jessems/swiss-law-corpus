@@ -4,8 +4,8 @@ sr: "0.142.397.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/420"
 title: "Scambio di note del 10/11 gennaio 1994 tra la Confederazione Svizzera e la Repubblica socialista democratica dello Sri Lanka relativo al rimpatrio di cittadini dello Sri Lanka la cui richiesta d'asilo è stata respinta"
 lang: "it"
-version: "2004-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20040227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20040227-it-pdf-a.pdf"
+version: "2006-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/420/20060227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-420-20060227-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,14 +17,13 @@ cittadini dello Sri Lanka la cui richiesta d’asilo
 è stata respinta
 Entrato in vigore l’11 gennaio 1994
 
-(Stato 13 luglio 2004)
+(Stato 9 maggio 2006)
 
+Traduzione1
 Ministero degli affari esteri
 della Repubblica socialista democratica
 dello Sri Lanka
 Colombo
-
-Traduzione1
 
 Colombo, 11 gennaio 1994
 Ambasciata di Svizzera
@@ -58,7 +57,7 @@ validi, vale a dire di un passaporto o di un altro documento comprovante la
 
 RU 2002 2842
 1
-Dal testo originale inglese.
+Traduzione dal testo originale inglese.
 
 1
 
@@ -117,20 +116,22 @@ Parti contraenti possono tenere consultazioni, salva qualsiasi modifica che
 potesse rendersi necessaria. Un ampliamento di siffatto genere deve avvenire
 mediante scambio di note diplomatiche.
 Se la proposta che precede è accettabile per il Governo della Repubblica socialista democratica dello Sri Lanka, l’Ambasciata di Svizzera si onora di
-proporre che la presente nota, unitamente alla risposta del Ministero, costituisca un Accordo fra i due Governi.
-2
 
 2
 
-Questo Acc. è stato prorogato di volta in volta di due anni mediante scambi di note del
-20 dic. 1995/2 apr.1996, 22 gen./27 feb. 1998, 24/25 mag. 2000, 26 feb. 2002 e 16/20 feb.
-2004 (RU 2004 3405).
+2
+
+Questo Acc. è stato prorogato, di volta in volta di due anni, mediante scambi di note del
+20 dic. 1995/2 apr. 1996, 22 gen./27 feb. 1998, 24/25 mag. 2000, 26 feb. 2002, 16/20 feb.
+2004 (RU 2004 3405) e 5 dic. 2005/25 gen. 2006, a decorrere dal 27 feb. 2006 (RU 2006
+1765).
 
 Rimpatrio di cittadini dello Sri Lanka la cui richiesta d’asilo
 è stata respinta - Scambio di note con il Sri Lanka
 
 0.142.397.12
 
+proporre che la presente nota, unitamente alla risposta del Ministero, costituisca un Accordo fra i due Governi.
 L’Ambasciata di Svizzera coglie l’occasione per rinnovare al Ministero degli
 affari esteri della Repubblica socialista democratica dello Sri Lanka l’assicurazione della sua alta considerazione».
 Il Ministero degli affari esteri si onora di confermare che le dichiarazioni della nota
