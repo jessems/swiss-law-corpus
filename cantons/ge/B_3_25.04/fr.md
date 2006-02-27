@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "B 3 25.04"
 title: "Règlement sur les cartes de légitimation attestant un pouvoir d'autorité"
 lang: "fr"
-version: "1998-04-15"
-source: "https://www.lexfind.ch/tolv/176909/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/176912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31552"
 format: "pdf"
 ---
 
 Règlement sur les cartes de légitimation attestant
 un pouvoir d'autorité
+(RCLég)
 
 B 3 25.04
 
@@ -74,8 +75,8 @@ Art. 6 Utilisation des cartes de légitimation
 2 Ils doivent la présenter sur simple réquisition et au besoin même spontanément à toute personne à laquelle ils s'adressent dans l'exercice de leurs fonctions.
 Art. 7 Autorités compétentes
 1 Les cartes de légitimation ordinaires régies par le présent règlement sont délivrées par la chancellerie d'Etat, en collaboration avec les départements ou autorités dont dépendent
-leurs titulaires. Les cartes de police le sont par le département des institutions.
-2 La chancellerie d'Etat et le département des institutions tiennent à jour un registre central des cartes de légitimation qu'ils délivrent.
+leurs titulaires. Les cartes de police le sont par le département des institutions.(1)
+2 La chancellerie d'Etat et le département des institutions (1) tiennent à jour un registre central des cartes de légitimation qu'ils délivrent.
 3 La chancellerie d'Etat est chargée de veiller à l'application du présent règlement, en collaboration avec les départements et les autorités concernées. Ces derniers désignent à cette
 fin un interlocuteur chargé d'assurer cette collaboration.
 Art. 8 Entrée en vigueur
@@ -89,12 +90,19 @@ Intitulé
 
 B 3 25.04
 
-R sur les cartes de légitimation attestant un pouvoir d'autorité
-
-Modification : néant
+R sur les cartes de légitimation attestant un pouvoir d’autorité
 
 Date d'adoption
-25.03.1998
 
 Entrée en vigueur
+
+25.03.1998
+
 15.04.1998
+
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (7)
