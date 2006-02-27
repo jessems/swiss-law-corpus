@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.04"
 title: "Règlement sur la conservation de la végétation arborée"
 lang: "fr"
-version: "1999-11-04"
-source: "https://www.lexfind.ch/tolv/170952/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/170953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ présentant un intérêt biologique ou paysager.
 2 Les arbres et les lisières de la forêt sont soumis aux lois fédérale et cantonale en la matière.
 3 La suppression d'arbres n'est pas soumise à autorisation dans les pépinières et les vergers de culture intensive (basses tiges).
 Art. 3 Autorisation
-Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département de l'intérieur, de l'agriculture et de
-l'environnement (ci-après : département).
+Aucun arbre ne peut être abattu ou élagué, ni aucune haie vive ou aucun boqueteau coupé ou défriché, sans autorisation préalable du département du territoire (1) (ci-après :
+département).
 
 Chapitre II Procédure
 Art. 4 Requête en abattage ou en défrichage
@@ -56,8 +56,8 @@ Art. 5 Publication
 Art. 6 Observations
 Pendant un délai de 30 jours à compter de la publication de la requête, les tiers intéressés, la commune du lieu de situation et les associations d'importance cantonale ou actives
 depuis plus de 3 ans, qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude de questions relatives à l'aménagement du territoire, à la protection de l'environnement ou à la
-protection des monuments, de la nature ou des sites, peuvent consulter le dossier au service des forêts, de la protection de la nature et du paysage (ci-après : le service) et lui
-transmettre leurs observations par une déclaration écrite.
+protection des monuments, de la nature ou des sites, peuvent consulter le dossier au domaine de la nature et du paysage(1) (ci-après : le service) et lui transmettre leurs observations
+par une déclaration écrite.
 Art. 7 Autorisations
 1 Toutes les autorisations d'abattage et de défrichage, sauf celles délivrées en vertu des articles 10 et 11, sont publiées dans la Feuille d'avis officielle et comportent l'indication des
 délais et voies de recours.
@@ -69,11 +69,11 @@ arbres dont la conservation n'est pas prévue expressément, et celui des planta
 et l'aménagement des quartiers ou localités, du 9 mars 1929 et 3, alinéa 1, lettre e, de la loi générale sur les zones de développement, du 29 juin 1957.
 2 Les arbres à conserver doivent être relevés avec précision, avant d'être reportés sur les plans localisés de quartier.
 3 Les abattages nécessaires à la réalisation des constructions elles-mêmes sont, pour le surplus, soumis à la procédure des articles 4 à 7 du présent règlement.
-4 Lorsqu'une modification d'un plan localisé de quartier intervient, le département de l'aménagement, de l'équipement et du logement en informe le service, de manière à ce que ce
+4 Lorsqu'une modification d'un plan localisé de quartier intervient, le département des constructions et des technologies de l'information (1) en informe le service, de manière à ce que ce
 dernier puisse se prononcer.
 Art. 9 Coordination avec les autorisations de construire
 1 Les autorisations d'abattage ou de défrichage liées à un projet de construction sont publiées simultanément aux autorisations définitives de construire, de la compétence du
-département de l'aménagement, de l'équipement et du logement.
+département des constructions et des technologies de l'information.(1)
 2 Elles ne sont exécutoires qu'après l'entrée en force des autorisations de construire, soit après l'expiration des délais de recours, soit après l'épuisement des voies de recours, y
 compris devant une juridiction fédérale.
 Art. 10 Cas de peu d'importance
@@ -95,8 +95,8 @@ d) l'adresse des travaux à effectuer (nom de la commune, nom et numéro de l'ar
 e) la localisation, sur un plan, des arbres à élaguer, permettant leur identification formelle;
 f) les motifs de l'élagage.
 2 Les travaux d'élagage doivent être exécutés selon les directives édictées par le département.
-3 Pour des élagages nécessitant un soin tout particulier, le département peut recommander des entreprises agréées.
 
+3 Pour des élagages nécessitant un soin tout particulier, le département peut recommander des entreprises agréées.
 4 La taille d'entretien régulière des arbres urbains, telle que précisée dans les directives, n'est pas soumise à requête.
 Art. 13 Caducité
 1 L'autorisation devient caduque si les abattages, coupes, défrichages ou élagages ne sont pas entrepris dans le délai de deux ans dès son entrée en force; l'article 4, alinéa 6, de la loi
@@ -197,12 +197,17 @@ L 4 05.04
 
 R sur la conservation de la végétation arborée
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-27.10.1999
 
 Entrée en vigueur
+
+27.10.1999
+
 04.11.1999
+
+28.02.2006
+
+28.02.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 8, 9)
