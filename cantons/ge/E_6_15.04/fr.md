@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 6 15.04"
 title: "Règlement sur l'exercice de la profession d'huissier judiciaire"
 lang: "fr"
-version: "2002-03-14"
-source: "https://www.lexfind.ch/tolv/175373/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/175376/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31416"
 format: "pdf"
 ---
 
 Règlement sur l'exercice de la profession
 d'huissier judiciaire
+(RHJ)
 
 E 6 15.04
 
@@ -29,12 +30,12 @@ Art. 2 Vacance
 En cas de vacance, une inscription est ouverte, pendant 15 jours au moins, à la chancellerie d'Etat; elle est annoncée par la voie de la Feuille d'avis officielle.
 Art. 3 Inscription
 1 Sont admises à s'inscrire les personnes qui remplissent les conditions de l'article 145 de la loi ainsi que celles qui, sans avoir réussi l'examen prévu à la lettre d, ont présenté une
-demande au département des institutions pour le subir.
+demande au département des institutions(7) pour le subir.
 2 A la demande d'inscription sont joints :
 a) un certificat de bonne vie et mœurs;
 b) les certificats attestant l'accomplissement du stage prévu à l'article 145, lettre c, de la loi;
 c) le cas échéant, le certificat constatant la réussite de l'examen d'admission.
-3 A la clôture de l'inscription, le département des institutions organise, le cas échéant, une session pour les candidats qui ont demandé à subir l'examen.
+3 A la clôture de l'inscription, le département des institutions (7) organise, le cas échéant, une session pour les candidats qui ont demandé à subir l'examen.
 Art. 4 Nomination
 Le Conseil d'Etat nomme, parmi les candidats qui ont réussi l'examen, celui ou ceux qui lui paraissent les plus aptes à assumer les fonctions d'huissier judiciaire.
 
@@ -64,11 +65,11 @@ En cas d'échec, le candidat peut recourir contre le résultat de l'examen aupr�
 arbitraire d'un fait étant assimilé à une violation du droit.
 Art. 10 Commission d'examen
 1 Une commission d'examen est nommée tous les 4 ans par le Conseil d'Etat. Elle se compose de 7 à 9 membres, dont 2 huissiers judiciaires, et de 2 suppléants.
-2 La commission est présidée par le conseiller d'Etat chargé du département des institutions ou par un des membres de la commission désigné par lui. Elle siège selon les besoins.
+2 La commission est présidée par le conseiller d'Etat chargé du département des institutions (7) ou par un des membres de la commission désigné par lui. Elle siège selon les besoins.
 3 La commission apprécie la valeur des diplômes, certificats et titres produits par le candidat. Elle peut, si celui-ci justifie de connaissances juridiques et pratiques reconnues suffisantes,
 le dispenser de tout ou partie de l'examen. (5)
 Art. 11 Emolument
-Un émolument de 250 F (2) doit être versé au département des institutions préalablement à tout examen.
+Un émolument de 250 F (2) doit être versé au département des institutions (7) préalablement à tout examen.
 
 Chapitre III Obligations des huissiers judiciaires et service auprès des tribunaux
 Art. 12 Devoirs du ministère
@@ -88,6 +89,7 @@ Art. 16 Garantie
 1 La garantie prévue à l'article 147, alinéa 2, de la loi consiste soit en un dépôt d'argent ou de valeurs acceptées par le Conseil d'Etat, soit en une hypothèque sur biens suffisants, soit
 en une assurance individuelle ou collective contractée auprès d'une compagnie reconnue en Suisse.
 2 Si la garantie consiste en une assurance, l'huissier doit justifier périodiquement du paiement de la prime.
+
 Art. 17(6) Service auprès des tribunaux
 Tableau
 
@@ -101,11 +103,11 @@ Remplacement
 Chapitre IV Commission de surveillance
 Art. 19 Procédure
 1 La commission de surveillance des huissiers judiciaires est présidée par le procureur général.
-2 Elle se réunit, sur convocation du département des institutions, à la demande de l'un de ses membres ou d'une autorité judiciaire. Elle peut désigner un ou plusieurs de ses membres
-pour procéder à une enquête préparatoire sur les faits qui lui sont déférés.
+2 Elle se réunit, sur convocation du département des institutions, (7) à la demande de l'un de ses membres ou d'une autorité judiciaire. Elle peut désigner un ou plusieurs de ses
+membres pour procéder à une enquête préparatoire sur les faits qui lui sont déférés.
 3 Aucune sanction ne peut être prononcée contre un huissier qu'après l'avoir entendu ou dûment appelé et par une décision motivée.
 
-Chapitre V Dispositions finales
+Chapitre V Dispositions finales et transitoires
 Art. 20 Clause abrogatoire
 Le règlement sur le service et les obligations des huissiers judiciaires, du 26 décembre 1981, est abrogé dès l'entrée en vigueur du présent règlement.
 Art. 21 Entrée en vigueur
@@ -117,7 +119,7 @@ Intitulé
 
 E 6 15.04
 
-R sur l'exercice de la profession d'huissier judiciaire
+R sur l’exercice de la profession d’huissier judiciaire
 
 Date d'adoption
 
@@ -133,6 +135,7 @@ Entrée en vigueur
 22.12.1993
 15.03.2000
 06.03.2002
+28.02.2006
 
 09.12.1969
 21.03.1970
@@ -140,6 +143,7 @@ Entrée en vigueur
 01.01.1994
 23.03.2000
 14.03.2002
+28.02.2006
 
 Modifications :
 1. n.t. : 1
@@ -148,3 +152,4 @@ Modifications :
 4. n.t. : dénomination du département (3/1, 3/3, 10/2, 11, 19/2)
 5. n. : 9A, 10/3
 6. n.t. : 17
+7. n.t. : rectification selon 7C/1, B 2 05 (3, 10, 11, 19)
