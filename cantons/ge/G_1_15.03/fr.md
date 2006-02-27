@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "G 1 15.03"
 title: "Règlement instituant une commission consultative militaire"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/177735/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31634"
 format: "pdf"
 ---
 
 Règlement instituant une commission
 consultative militaire
+(RComMil)
 
 G 1 15.03
 
@@ -26,7 +27,7 @@ notamment dans la représentation et la défense des intérêts légitimes de Ge
 2 Cette commission peut également être appelée à collaborer à la définition des besoins généraux du canton dans le domaine militaire.
 Art. 2 (2) Composition
 1 La commission comprend au maximum 11 membres, à savoir :
-a) le conseiller d'Etat chargé du département du territoire;
+a) le conseiller d'Etat chargé du département du territoire; (8)
 b) le délégué aux questions de politique de sécurité;
 c) le directeur des affaires militaires;
 d) le chef de l'Etat-major de liaison territorial cantonal GE;
@@ -65,6 +66,7 @@ Entrée en vigueur
 08.12.1997
 10.02.1999
 06.12.2004
+28.02.2006
 
 28.09.1989
 22.02.1990
@@ -73,6 +75,7 @@ Entrée en vigueur
 18.12.1997
 01.01.1999
 01.01.2005
+28.02.2006
 
 Modifications :
 1. n.t. : 2/1
@@ -82,3 +85,4 @@ Modifications :
 5. n.t. : 1/1, 2/1, 3
 6. n.t. : 2/1, 2/4
 7. n.t. : 2/1, 2/4
+8. n.t. : rectification selon 7C/1, B 2 05 (2)
