@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l'organisation et le personnel de la prison"
 lang: "fr"
-version: "2002-03-01"
-source: "https://www.lexfind.ch/tolv/171057/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/171058/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ b) ainsi que le nombre nécessaire de fonctionnaires chargés de tâches adminis
 2 Lorsque les circonstances le justifient, le Conseil d'Etat est habilité à augmenter l'effectif des fonctionnaires de la prison d'un dixième au plus.
 3 Le nombre des personnes gradées est fixé par le département, compte tenu des besoins. Il ne peut dépasser le tiers de l'effectif total des fonctionnaires de la prison.
 Art. 4 Attributions du directeur
-1 Le directeur est chargé de l'administration et de la direction de la prison, conformément à la présente loi et aux instructions du département des institutions (ci-après : le
+1 Le directeur est chargé de l'administration et de la direction de la prison, conformément à la présente loi et aux instructions du département des institutions (12) (ci-après : le
 département).(11)
 2 Il décide de l'affectation du personnel selon les aptitudes et les besoins.
 Art. 5 Conseil de direction
@@ -188,15 +188,14 @@ gardien sous-chef et surveillante-chef
 
 gardien principal et surveillante principale
 
-3°
-
-gardien principal adjoint et
-
 classe 17
 (pos. 8 à 11)
 classe 16
 (pos. 8 à 12)
 
+3°
+
+gardien principal adjoint et
 surveillante principale adjointe
 
 classe 15
@@ -287,8 +286,6 @@ Entrée en vigueur
 12.12.1996
 04.12.1997
 11.06.1999
-05.10.2001
-02.11.2001
 
 21.01.1989
 19.08.1989
@@ -299,8 +296,16 @@ Entrée en vigueur
 08.02.1997
 01.03.1998
 01.01.2000
+
+05.10.2001
+02.11.2001
+
 01.03.2002
 22.12.2001
+
+28.02.2006
+
+28.02.2006
 
 Modifications :
 1. n.t. : 1/2
@@ -311,6 +316,13 @@ Modifications :
 6. n.t. : dénomination du département (2)
 7. n. : 8A; n.t. : 2, 6, 12
 8. n.t. : 1/2
-9. n. : (d. : 20/3-420/4-5) 20/3; n.t. : 1/3
+9. n. : (d. : 20/3-4
 10. n.t. : 9
-11. n. : (d. : 8A8B) 8A; n.t. : 2, 4/1, 8/1
+
+20/4-5) 20/3; n.t. : 1/3
+
+11. n. : (d. : 8A
+8B) 8A; n.t. : 2, 4/1, 8/1
+12. n.t. : rectification selon 7C/1, B 2 05 (4)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
