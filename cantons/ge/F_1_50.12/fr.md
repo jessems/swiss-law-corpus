@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.12"
 title: "Règlement de la maison d'arrêt de Favra"
 lang: "fr"
-version: "1996-01-18"
-source: "https://www.lexfind.ch/tolv/171911/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/171912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31084"
 format: "pdf"
 ---
@@ -147,8 +147,8 @@ matière pénitentiaire instituée par le concordat.
 
 Chapitre VII Discipline et sanctions
 Art. 34(1) Devoir général
-Les personnes détenues ont l'obligation de respecter les dispositions du présent règlement, les instructions du département des institutions (ci-après : le département) et du service de
-l'application des peines et mesures, ainsi que les ordres du chef de service, de son adjoint et du personnel.
+Les personnes détenues ont l'obligation de respecter les dispositions du présent règlement, les instructions du département des institutions (2) (ci-après : le département) et du service
+de l'application des peines et mesures, ainsi que les ordres du chef de service, de son adjoint et du personnel.
 Art. 35 Attitude de la personne détenue
 La personne détenue doit observer une attitude correcte à l'égard du personnel, des autres détenus et des tiers.
 Art. 36 Actes prohibés
@@ -238,7 +238,7 @@ Intitulé
 
 F 1 50.12
 
-R de la maison d'arrêt de Favra
+R de la maison d’arrêt de Favra
 
 15.10.1986
 
@@ -249,13 +249,21 @@ Date d'adoption
 Entrée en vigueur
 
 1. n. : 5/2, 12A, 25/1e-f,
-(d. : 38/4b38/4c) 38/4b,
+(d. : 38/4b
+38/4c) 38/4b,
 chap. VIII (38A-38E), 41/1c;
 n.t. : 1°-5°cons., 1-2, 16, 21/1, 26-27, 34, 38/3b-c, 41/1a-b;
 a. : 28/2, 29-33, 38/5
+2. n.t. : rectification selon 7C/1, B 2 05 (34)
 
 10.01.1996
 
 18.01.1996
 
+28.02.2006
+
+28.02.2006
+
 Modifications :
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
