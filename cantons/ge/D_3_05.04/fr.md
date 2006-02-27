@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.04"
 title: "Règlement d'application de diverses dispositions de la loi générale sur les contributions publiques"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/177250/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31586"
 format: "pdf"
 ---
@@ -1271,19 +1271,19 @@ e) autre rappel recommandé
 2. Emoluments
 a) photocopie :
 1° de la déclaration (année courante ou antérieure) :
-- formule de déclaration principale (A)
+– formule de déclaration principale (A)
 
 10 F
 
-- annexe B
+– annexe B
 
 5F
 
-- annexe C
+– annexe C
 
 5F
 
-- état des titres (D)
+– état des titres (D)
 
 10 F
 
@@ -1296,7 +1296,7 @@ a) photocopie :
 2F
 
 b) photocopie certifiée conforme :
-- en sus des tarifs de base
+– en sus des tarifs de base
 
 5F
 
@@ -1426,8 +1426,8 @@ la délivrance du signe distinctif.
 
 Chapitre III(2) Impôt sur les véhicules à moteur et sur leurs remorques
 Art. 30(193) Délégation de compétence
-Le département des institutions, soit pour lui le service des automobiles et de la navigation, est compétent pour calculer, notifier et percevoir l'impôt sur les véhicules à moteur et sur
-leurs remorques.
+Le département des institutions, (208) soit pour lui le service des automobiles et de la navigation, est compétent pour calculer, notifier et percevoir l'impôt sur les véhicules à moteur et
+sur leurs remorques.
 Art. 31(193) Coefficient de conversion
 1 Lorsque la puissance effective du véhicule n'est pas connue, le coefficient de conversion suivant est applicable :
 a) pour les voitures de tourisme (art. 415 LCP) : 0,045 kW/cm 3
@@ -1435,23 +1435,22 @@ b) pour les motocycles, tricycles et quadricycles (art. 418 LCP) : 0,055 kW/cm 3
 2 Ce coefficient est multiplié par la cylindrée exprimée en cm 3 et permet ainsi d'obtenir les kW fiscalement imposables.
 Art. 32(193) Exonération
 1 Les véhicules spécialement aménagés et utilisés exclusivement pour le transport d'une personne gravement infirme sont exonérés de l'impôt sur les véhicules à moteur lorsque leur
-détenteur est régulièrement assisté par une institution d'aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département des institutions.
+détenteur est régulièrement assisté par une institution d'aide aux infirmes et que son revenu imposable ne dépasse pas le seuil fixé par le département des institutions.(208)
 2 Le détenteur, titulaire d'une carte de forain délivrée dans le canton, bénéficie de 50% d'exonération sur les véhicules destinés au transport de choses (au sens des art. 416 et 422 al.1
 LCP), s'ils sont utilisés exclusivement pour l'activité foraine.
 3 Dans le but d'inciter à l'acquisition de véhicules de faible consommation ou peu polluants, le Conseil d'Etat détermine chaque année, par voie d'arrêté, les modèles mis au bénéfice
 d'une exonération s'appliquant depuis la date de première mise en circulation du véhicule jusqu'à la fin de l'année en cours ainsi que les deux années suivantes. Le département des
-institutions est chargé d'établir un récapitulatif annuel des actions engagées et de l'intégrer au rapport annuel de gestion de l'Etat de Genève.
+institutions(208) est chargé d'établir un récapitulatif annuel des actions engagées et de l'intégrer au rapport annuel de gestion de l'Etat de Genève.
 4 Sont réputés de faible consommation les véhicules dont le quotient consommation/poids est inférieur à la valeur fixée par arrêté du Conseil d'Etat.
 5 Sont réputés peu polluants les véhicules qui respectent la norme ou le label fixé par arrêté du Conseil d'Etat.
 6 Pour les modèles qui devraient être ajoutés à la liste du Conseil d'Etat, la demande d'exonération doit être formulée par l'importateur, en fournissant les données nécessaires.
-7 Sous l'égide du département des institutions, il est institué un groupe de travail chargé d'étudier la préparation de l'arrêté annuel du Conseil d'Etat. Il est composé comme suit :
+7 Sous l'égide du département des institutions, (208) il est institué un groupe de travail chargé d'étudier la préparation de l'arrêté annuel du Conseil d'Etat. Il est composé comme suit :
 a) d'un représentant du service des automobiles et de la navigation;
 b) d'un représentant du service cantonal de l'énergie;
 c) d'un représentant du service cantonal de protection de l'air.
 Art. 33(193) Frais de rappel
 Le supplément pour frais de rappel d'impôt s'élève à 10 F par bordereau.
-Art. 34(193)
-Art. 35(193)
+[Art. 34, 35] (193)
 Art. 36(2) Ambulances
 1 Les ambulances sont des voitures automobiles spécialement aménagées et utilisées exclusivement pour le transport de personnes malades ou blessées, étendues sur un lit portatif.
 2 Pour bénéficier du tarif prévu à l'article 421 de la LCP, les détenteurs d'ambulances doivent fournir chaque année au service des automobiles une attestation signée du médecin
@@ -1473,15 +1472,14 @@ e) 50 F pour les remorques et semi-remorques.
 3 Les articles 413, 423, 424, 425, 429, 430 et 430A LCP sont applicables aux impôts prévus par le présent article.
 Art. 38(46)
 Art. 39(2) Barème applicable
-
 Lorsqu'un véhicule peut être taxé selon plusieurs barèmes différents, le barème applicable est celui qui, dans le cas particulier, permet la perception de l'impôt annuel le plus élevé.
 
 Chapitre IIIA(90) Impôt sur les bateaux
 Art. 40(90) Immatriculation
-Sont imposables tous les bateaux pourvus des signes distinctifs attribués par le département des institutions, en application de l'article 16 de l'ordonnance sur la navigation dans les
-eaux suisses, du 8 novembre 1978 (ci-après : l'ordonnance).
+Sont imposables tous les bateaux pourvus des signes distinctifs attribués par le département des institutions, (208) en application de l'article 16 de l'ordonnance sur la navigation dans
+les eaux suisses, du 8 novembre 1978 (ci-après : l'ordonnance).
 Art. 41(90) Taxation, perception et paiement de l'impôt
-1 Le département des institutions est compétent pour fixer l'impôt dû pour chaque bateau.
+1 Le département des institutions (208) est compétent pour fixer l'impôt dû pour chaque bateau.
 2 Il est chargé de sa perception.
 3 L'impôt est prélevé chaque année pour la période du 1 er avril au 31 mars de l'année suivante. Il doit être payé avant le 31 mars ou lors de la délivrance du permis de navigation et de
 l'attribution des signes distinctifs.
@@ -1499,12 +1497,13 @@ Art. 43(193) Non-paiement de l'impôt
 1 Le supplément pour frais de rappel d'impôt s'élève à 10 F par bordereau.
 2 Le signe distinctif du bateau est annulé en cas de non-paiement de l'impôt.
 Art. 44(90) Changement de domicile
-Les détenteurs de bateaux ont l'obligation d'annoncer au département des institutions dans un délai de 15 jours, tout changement de domicile ou de lieu de stationnement du bateau.
+Les détenteurs de bateaux ont l'obligation d'annoncer au département des institutions (208) dans un délai de 15 jours, tout changement de domicile ou de lieu de stationnement du
+bateau.
 Art. 45(90) Modification du bateau
-Tout changement apporté à un bateau de nature à entraîner une modification de l'impôt doit être signalé, sans délai, au département des institutions.
+Tout changement apporté à un bateau de nature à entraîner une modification de l'impôt doit être signalé, sans délai, au département des institutions. (208)
 Art. 45A(193) Délégation de compétence
-Toutes les opérations qui incombent au département des institutions en vertu des articles 432 à 437C LCP ainsi qu'en vertu des articles 40 à 45 du présent règlement sont effectuées
-par le service des automobiles et de la navigation.
+Toutes les opérations qui incombent au département des institutions (208) en vertu des articles 432 à 437C LCP ainsi qu'en vertu des articles 40 à 45 du présent règlement sont
+effectuées par le service des automobiles et de la navigation.
 
 Chapitre IV(125)
 [Art. 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57] (125)
@@ -1624,6 +1623,8 @@ a. : 12A/13
 49. n. : chap. IIA de la première partie, 5A
 50. n.t. : 12A/1 (n° : 3, 8, 12, 17, 34, 50, 53-54, 62, 73, 77, 91-94, 106, 113-115, 117, 120, 122-125, 129, 131, 137, 141-142, 147, 152-155, 158, 161, 163, 165166, 168-169)
 51. n. : 6A
+52. n.t. : 11B-11C
+53. n.t. : 12A/1 (n° : 74, 86, 89, 134)
 
 03.05.1960
 23.12.1960
@@ -1738,11 +1739,13 @@ a. : 12A/13
 01.01.1975
 
 02.06.1975
+15.09.1975
+29.09.1975
 
 12.06.1975
+01.01.1976
+01.01.1976
 
-52. n.t. : 11B-11C
-53. n.t. : 12A/1 (n° : 74, 86, 89, 134)
 54. n.t. : 1/3, 2/1, 3/1
 55. n.t. : 14/1
 56. n.t. : 5A
@@ -1770,8 +1773,6 @@ a. : chap. IIA de la première partie
 71. a. : chap. V de la première partie, 11
 72. n.t. : 11B-11C
 
-15.09.1975
-29.09.1975
 29.10.1975
 01.12.1975
 22.12.1975
@@ -1784,8 +1785,6 @@ a. : chap. IIA de la première partie
 23.11.1977
 31.05.1978
 
-01.01.1976
-01.01.1976
 06.11.1975
 01.01.1976
 01.01.1976
@@ -1841,33 +1840,6 @@ Modifications :
 (40-45, 45A-45B)
 91. n.t. : 2/2, 2A/4
 92. n.t. : 5A
-93. n. : (d. : 11B11C) 11B;
-n.t. : 11C, 12
-94. n.t. : 12A/1 (n° : 66, 98, 132)
-95. n. : chap. IIA de la quatrième partie, 29A
-96. n.t. : 11C, 12
-97. n.t. : 2/2
-98. n.t. : 1/2c, 2/1
-99. n.t. : 11
-100. n.t. : 5A
-101. n.t. : 12A/1 (n° : 29, 64, 86, 92, 95,
-101-102, 106, 110-111, 114, 118,
-124-125, 132, 134, 138, 162, 163)
-102. n.t. : 2/5
-103. n.t. : 11C, 12
-104. n. : chap. IIIA de la première partie
-(9B-9D)
-105. n.t. : 5A
-106. n.t. : 2/2
-107. n. : 13A;
-n.t. : 12A/1 (n° : 3, 5, 7-8, 12-13, 17-19, 21-25, 27, 30, 37-38, 40, 44-45, 50, 52, 58, 62, 63a-b, 64, 67-68, 70-71, 76,
-78-79, 81, 85-86, 127), 12A/2-5, 13;
-a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60, 63c, 74-75, 77, 97, 106, 118, 141, 161, 166), 12A/6-12, 12B-12C
-108. n.t. : 12A/1 (n° : 163)
-109. a. : 11
-110. n. : 5C
-111. n.t. : 5A
-112. n. : 9E; n.t. : 9D
 
 21.11.1979
 03.12.1979
@@ -1962,76 +1934,39 @@ a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60, 63c, 74-75, 77, 97, 106, 118, 141, 1
 13.11.1986
 
 113. n.t. : 2/2
+05.11.1986
 114. n. : 12A/1 (n° : 49, 97);
+08.12.1986
 n.t. : 12A/1 (n° : 44, 63, 89-91, 93-94, 96, 98-100, 103-104, 109, 112-113, 115, 117, 119-120, 122-123, 126, 129-132, 135, 139, 145-147, 151, 153, 155-156, 165,
 168-169);
 a. : 12A/1 (n° : 57, 88, 116, 121, 137, 142, 152, 154, 167)
-115. n. : (d. : 9B/4-79B/5-8) 9B/4
+14.01.1987
+115. n. : (d. : 9B/4-7
+9B/5-8) 9B/4
+
+01.01.1987
+01.01.1987
+
 116. n.t. : 1, 2/1, 2/3-4, 3, 4A-4B; a. : 2/5
 117. n. : 11
 118. n.t. : 11C, 12
-119. n. : (d. : 13-13A12B-12C) 13-13A
-120. n.t. : 28/3, 29
-121. n.t. : 11A, 11C, 12
-122. n.t. : 9B/2, 9B/3b
-123. n.t. : 5A
-124. n. : 12A/1 (n° : 47);
-n.t. : 12A/1 (n° : 1, 9, 11, 15-16, 20, 28, 31-32, 34, 42-43, 46, 51, 53, 55, 61, 63, 65, 72-73, 80, 83, 99, 134, 155-156);
-a. : 12A/1 (n° : 26, 41, 56, 157-158)
-125. a. : chap. IV de la quatrième partie
-(46-57)
-126. a. : 11
-127. n. : (d. : 9B/6-89B/7-9) 9B/6;
-n.t. : 9B/2, 9B/5
-128. n. : (d. : 9D/2-49D/3-5) 9D/2
-129. n.t. : 11A, 11C, 12
-130. n. : 5C/3; n.t. : 5C/2
-131. n.t. : 2/2
-132. n.t. : 5A
-133. n.t. : 12A/1 (n° : 6, 11, 15, 86a-b, 87, 105, 108, 128, 136, 143-144, 149, 156,
-159-160, 164);
-a. : 12A/1 (n° : 1c-d, 84, 133, 134c)
-134. n.t. : 14/3e, 14/3g, 14/3i
-135. n.t. : 42/1
-136. n.t. : 42/1
-137. n.t. : 9C-9D
-138. n.t. : 11A, 11C, 12
-139. n.t. : 5A
-140. n.t. : 2/2
-141. n. : 11;
-n.t. : chap. V de la première partie
-142. n. : 12A/1 (n° : 77);
-n.t. : 12A/1 (n° : 3-9, 12-14, 22-25, 27, 29-30, 37-38, 40, 44, 49, 52, 58-59,
-62-63, 66, 70-71, 76, 78-79, 85);
-a. : 12A/1 (n° : 19, 21)
-143. n.t. : 11C, 12
-144. n.t. : 11
-145. n.t. : 2/2
-146. n.t. : 5A
-147. n.t. : 12A/1 (n° : 89-100, 102-104, 110-111, 114-115, 117, 119-120, 122-127, 129-131, 134, 138-140, 146-147, 151, 153, 163, 165, 168)
 
-05.11.1986
-08.12.1986
-
-01.01.1987
-01.01.1987
-
-14.01.1987
 04.02.1987
 04.02.1987
 11.02.1987
 11.02.1987
+
+01.01.1987
+01.01.1987
+01.01.1987
+19.02.1987
+
 11.02.1987
 09.09.1987
 28.09.1987
 25.11.1987
 07.12.1987
 
-22.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
-19.02.1987
 01.03.1987
 01.01.1988
 08.10.1987
@@ -2049,13 +1984,15 @@ a. : 12A/1 (n° : 19, 21)
 24.03.1988
 
 06.07.1988
+
+21.07.1988
+
 07.09.1988
 26.09.1988
 26.10.1988
 12.12.1988
 12.12.1988
 
-21.07.1988
 01.01.1989
 01.01.1989
 01.01.1989
@@ -2088,14 +2025,88 @@ a. : 12A/1 (n° : 19, 21)
 31.10.1990
 31.10.1990
 21.11.1990
-03.12.1990
 
 01.01.1991
 01.01.1991
 01.01.1991
 01.01.1991
-01.01.1991
 
+93. n. : (d. : 11B
+11C) 11B;
+n.t. : 11C, 12
+94. n.t. : 12A/1 (n° : 66, 98, 132)
+95. n. : chap. IIA de la quatrième partie, 29A
+96. n.t. : 11C, 12
+97. n.t. : 2/2
+98. n.t. : 1/2c, 2/1
+99. n.t. : 11
+100. n.t. : 5A
+101. n.t. : 12A/1 (n° : 29, 64, 86, 92, 95,
+101-102, 106, 110-111, 114, 118,
+124-125, 132, 134, 138, 162, 163)
+102. n.t. : 2/5
+103. n.t. : 11C, 12
+104. n. : chap. IIIA de la première partie
+(9B-9D)
+105. n.t. : 5A
+106. n.t. : 2/2
+107. n. : 13A;
+n.t. : 12A/1 (n° : 3, 5, 7-8, 12-13, 17-19, 21-25, 27, 30, 37-38, 40, 44-45, 50, 52, 58, 62, 63a-b, 64, 67-68, 70-71, 76,
+78-79, 81, 85-86, 127), 12A/2-5, 13;
+a. : 12A/1 (n° : 33, 35-36, 47-49, 54, 60, 63c, 74-75, 77, 97, 106, 118, 141, 161, 166), 12A/6-12, 12B-12C
+108. n.t. : 12A/1 (n° : 163)
+109. a. : 11
+110. n. : 5C
+111. n.t. : 5A
+112. n. : 9E; n.t. : 9D
+
+119. n. : (d. : 13-13A
+12B-12C) 13-13A
+120. n.t. : 28/3, 29
+121. n.t. : 11A, 11C, 12
+122. n.t. : 9B/2, 9B/3b
+123. n.t. : 5A
+124. n. : 12A/1 (n° : 47);
+n.t. : 12A/1 (n° : 1, 9, 11, 15-16, 20, 28, 31-32, 34, 42-43, 46, 51, 53, 55, 61, 63, 65, 72-73, 80, 83, 99, 134, 155-156);
+a. : 12A/1 (n° : 26, 41, 56, 157-158)
+125. a. : chap. IV de la quatrième partie
+(46-57)
+126. a. : 11
+127. n. : (d. : 9B/6-8
+n.t. : 9B/2, 9B/5
+
+9B/7-9) 9B/6;
+
+128. n. : (d. : 9D/2-4
+9D/3-5) 9D/2
+129. n.t. : 11A, 11C, 12
+130. n. : 5C/3; n.t. : 5C/2
+131. n.t. : 2/2
+132. n.t. : 5A
+133. n.t. : 12A/1 (n° : 6, 11, 15, 86a-b, 87, 105, 108, 128, 136, 143-144, 149, 156,
+159-160, 164);
+a. : 12A/1 (n° : 1c-d, 84, 133, 134c)
+134. n.t. : 14/3e, 14/3g, 14/3i
+135. n.t. : 42/1
+136. n.t. : 42/1
+137. n.t. : 9C-9D
+138. n.t. : 11A, 11C, 12
+139. n.t. : 5A
+140. n.t. : 2/2
+141. n. : 11;
+n.t. : chap. V de la première partie
+142. n. : 12A/1 (n° : 77);
+n.t. : 12A/1 (n° : 3-9, 12-14, 22-25, 27, 29-30, 37-38, 40, 44, 49, 52, 58-59,
+62-63, 66, 70-71, 76, 78-79, 85);
+a. : 12A/1 (n° : 19, 21)
+143. n.t. : 11C, 12
+144. n.t. : 11
+145. n.t. : 2/2
+146. n.t. : 5A
+
+22.01.1987
+
+147. n.t. : 12A/1 (n° : 89-100, 102-104, 110-111, 114-115, 117, 119-120, 122-127, 129-131, 134, 138-140, 146-147, 151, 153, 163, 165, 168)
 148. n. : 41/4; n.t. : 36A
 149. n.t. : 11C, 12
 150. n.t. : 5A
@@ -2111,8 +2122,8 @@ a. : 12A/1 (n° : 149)
 158. n.t. : 14 phr. 1, 14 (note), 14/3e, 14/3i
 159. n.t. : 5C/2b
 160. n.t. : 2/2
-161. n.t. : chap. IIIA de la première partie, 9B/6
 
+03.12.1990
 10.12.1990
 16.09.1991
 16.10.1991
@@ -2120,6 +2131,7 @@ a. : 12A/1 (n° : 149)
 02.12.1991
 18.12.1991
 
+01.01.1991
 01.01.1991
 01.01.1992
 01.01.1992
@@ -2138,15 +2150,14 @@ a. : 12A/1 (n° : 149)
 07.12.1992
 23.12.1992
 03.02.1993
-07.04.1993
 
 01.01.1993
 01.01.1993
 01.01.1993
 01.01.1993
 01.01.1993
-15.04.1993
 
+161. n.t. : chap. IIIA de la première partie, 9B/6
 162. n.t. : 11C, 12
 163. n.t. : 5A
 164. n. : 12A/6;
@@ -2205,11 +2216,14 @@ a. : 34-35, 36A, 45B
 205. n.t. : 12A/1 (n° 90, 92, 97, 103, 109, 110, 128, 132, 136, 148, 159, 160, 162, 163)
 206. n.t. : 11C, 12
 207. n.t. : 12A/1 (n° 11, 12, 15, 23-25, 27, 29, 37, 40, 49, 51, 52, 58, 62, 66, 70, 71, 76)
+208. n.t. : rectification selon 7C/1, B 2 05 (30, 32, 40, 41, 44, 45, 45A)
 
+07.04.1993
 15.09.1993
 04.10.1993
 20.10.1993
 
+15.04.1993
 01.01.1994
 01.01.1994
 01.01.1994
@@ -2302,6 +2316,7 @@ a. : 34-35, 36A, 45B
 22.12.2004
 28.11.2005
 21.12.2005
+28.02.2006
 
 06.12.2001
 29.12.2001
@@ -2317,3 +2332,6 @@ a. : 34-35, 36A, 45B
 01.01.2005
 01.01.2006
 01.01.2006
+28.02.2006
+
+LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
