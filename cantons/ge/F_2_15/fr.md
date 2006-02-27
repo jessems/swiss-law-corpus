@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 15"
 title: "Loi d'application de la loi fédérale sur l'asile"
 lang: "fr"
-version: "1994-06-25"
-source: "https://www.lexfind.ch/tolv/172048/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/172050/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31102"
 format: "pdf"
 ---
@@ -37,13 +37,13 @@ Art. 3 Hospice général
 Art. 4 Commission de préavis
 1 Il est institué une commission de préavis en matière de requérants d'asile.
 2 Elle est chargée de préaviser les recours contre des décisions fédérales de renvoi prononcées par le délégué aux réfugiés, ainsi que les demandes de révision déclarées recevables
-par le département fédéral de justice et police.
+par le Département fédéral de justice et police.
 3 Les membres de la commission sont nommés par le Conseil d'Etat pour une période de 4 ans.
 4 Le Conseil d'Etat est fondé à lui attribuer d'autres tâches.
 Art. 5 Commission consultative
 1 Il est institué une commission consultative des problèmes des réfugiés, formée :
 a) de la délégation du Conseil d'Etat aux réfugiés;
-b) d'un représentant du département de la solidarité et de l'emploi;
+b) d'un représentant du département de la solidarité et de l'emploi; (4)
 c) du secrétaire de la délégation du Conseil d'Etat au logement;
 d) du directeur de l'office cantonal de la population; (2)
 e) du directeur de l'office cantonal de l'emploi;
@@ -74,7 +74,7 @@ autant que possible les prestations en nature.
 particulière.
 5 La fixation, l'octroi et le remboursement des prestations d'assistance, de même que la procédure de réclamation, sont régis par la loi sur l'assistance publique.
 
-Chapitre III Dispositions finales
+Chapitre III Dispositions finales et transitoires
 Art. 9 Circonstances exceptionnelles
 Le Conseil d'Etat édicte les dispositions dérogatoires à la présente loi, lorsqu'il est tenu de le faire en application des mesures arrêtées par le Conseil fédéral et fondées sur l'article 9 de
 la loi fédérale sur l'asile, du 5 octobre 1979.
@@ -93,7 +93,7 @@ Intitulé
 
 F 2 15
 
-L d'application de la loi fédérale sur l'asile
+L d’application de la loi fédérale sur l’asile
 
 Date d'adoption
 
@@ -106,12 +106,15 @@ Entrée en vigueur
 16.06.1988
 24.02.1993
 28.04.1994
+28.02.2006
 
 15.08.1988
 25.05.1993
 25.06.1994
+28.02.2006
 
 Modifications :
 1. n.t. : 10
 2. n.t. : 1 (note), 1/1, 3/3, 5/1d
 3. n.t. : dénomination du département (5/1b)
+4. n.t. : rectification selon 7C/1, B 2 05 (5)
