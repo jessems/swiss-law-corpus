@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.14"
 title: "Règlement fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal"
 lang: "fr"
-version: "1994-04-09"
-source: "https://www.lexfind.ch/tolv/170532/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/170533/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30956"
 format: "pdf"
 ---
@@ -313,10 +313,10 @@ rapport d'impact
 
 Art. 2 Etudes et expertises
 Les études, expertises et tous les travaux de laboratoire ne figurant pas dans le tarif fixé par le présent règlement sont facturés au prix convenu entre le requérant et le département du
-territoire.
+territoire.(1)
 Art. 3 Remboursement des frais
-Le département du territoire peut exiger des personnes ou des propriétaires d'immeubles ou d'installations, responsables de l'état de fait ayant rendu nécessaire l'intervention du service
-de l'écotoxicologue cantonal, le remboursement de tout ou partie des frais encourus.
+Le département du territoire (1) peut exiger des personnes ou des propriétaires d'immeubles ou d'installations, responsables de l'état de fait ayant rendu nécessaire l'intervention du
+service de l'écotoxicologue cantonal, le remboursement de tout ou partie des frais encourus.
 
 RSG
 
@@ -326,10 +326,19 @@ K 1 70.14
 
 R fixant le tarif applicable aux analyses effectuées par le service de l'écotoxicologue cantonal
 
-Modification : néant
-
 Date d'adoption
-30.03.1994
 
 Entrée en vigueur
+
+30.03.1994
+
 09.04.1994
+
+28.02.2006
+
+28.02.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2, 3)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
