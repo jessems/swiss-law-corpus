@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.02"
 title: "Règlement d'application de la loi fédérale sur la protection des animaux"
 lang: "fr"
-version: "2002-10-17"
-source: "https://www.lexfind.ch/tolv/176051/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/176052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31474"
 format: "pdf"
 ---
@@ -28,10 +28,10 @@ Art. 1 Haute surveillance
 L'application de la loi fédérale sur la protection des animaux, du 9 mars 1978 (ci-après : loi fédérale), et de l'ordonnance d'application, du 27 mai 1981 (ci-après : ordonnance), est
 placée sous la haute surveillance du Conseil d'Etat.
 Art. 2 Autorité de surveillance des organes d'exécution
-1 Le Conseil d'Etat délègue au département de l'intérieur, de l'agriculture et de l'environnement (ci-après : le département) la surveillance des organes d'exécution.
+1 Le Conseil d'Etat délègue au département du territoire (10) (ci-après : le département) la surveillance des organes d'exécution.
 2 Les organes d'exécution compétents sont les suivants :
 a) l'office vétérinaire cantonal;
-b) le service de la protection de la nature et des paysages; (8)
+b) le domaine de la nature et du paysage; (10)
 c) le service de l'agriculture; (8)
 d) la commission cantonale consultative pour la protection des animaux.
 Art. 3 Compétences de l'office vétérinaire cantonal
@@ -41,7 +41,7 @@ fédérales et cantonales, notamment sur la faune et sur l'agriculture.
 Art. 4 Commission cantonale consultative pour la protection des animaux
 1 Il est créé une commission cantonale consultative pour la protection des animaux (ci-après : commission cantonale).
 2 En font partie de droit :
-a) le directeur du service de la protection de la nature et des paysages; (8)
+a) le directeur du domaine de la nature et du paysage; (10)
 b) le directeur du service de l'agriculture; (8)
 c) 1 représentant du secrétariat général du département.
 3 Le Conseil d'Etat désigne, en outre, 18 membres : (9)
@@ -213,8 +213,8 @@ Art. 25(1) Emoluments
 L'office vétérinaire cantonal perçoit, à raison de ses décisions et contrôles, frais en sus, des émoluments conformément au règlement sur les émoluments et les honoraires de l'office
 vétérinaire cantonal, du 19 décembre l984.
 Art. 26(8) Assistance des agents publics
-Dans l'exécution de sa tâche, l'office vétérinaire cantonal peut se faire assister de la police et des agents du service de la protection de la nature et des paysages, ainsi que des
-contrôleurs des viandes non vétérinaires et du gardien de la fourrière cantonale.
+Dans l'exécution de sa tâche, l'office vétérinaire cantonal peut se faire assister de la police et des agents du domaine de la nature et du paysage, (10) ainsi que des contrôleurs des
+viandes non vétérinaires et du gardien de la fourrière cantonale.
 Art. 27 Recours
 Les décisions prises en application de la législation sur la protection des animaux sont susceptibles de recours au Tribunal administratif, dans un délai de 30 jours.
 
@@ -262,10 +262,12 @@ Entrée en vigueur
 22.12.1993
 13.09.1995
 09.10.2002
+28.02.2006
 
 01.01.1994
 21.09.1995
 17.10.2002
+28.02.2006
 
 Modifications :
 1. n.t. : intitulé du règlement, 25
@@ -278,5 +280,4 @@ n.t. : 5/1d, 14, 15/1, 15/3, 15/5, 16/1-3, 19/1
 7. n.t. : dénomination du département (2/1)
 8. n.t. : 2/2b-c, 4/2a-b, 26
 9. n.t. : 4/3 phr. 1 b, 4/3 phr. 1 d, 6/1c
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+10. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2b, 4/2a, 26)
