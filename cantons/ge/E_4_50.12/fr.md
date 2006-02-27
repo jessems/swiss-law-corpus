@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 4 50.12"
 title: "Règlement sur la libération, la réintégration et le patronage des condamnés et des internés"
 lang: "fr"
-version: "1998-01-31"
-source: "https://www.lexfind.ch/tolv/173051/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/173055/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31200"
 format: "pdf"
 ---
 
 Règlement sur la libération, la réintégration et le
 patronage des condamnés et des internés
+(RLPCI)
 
 E 4 50.12
 
@@ -19,13 +20,13 @@ du 10 mars 1942
 (Entrée en vigueur : 15 mars 1942)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 14 de la loi sur l'exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941;
+vu l'article 14 de la loi sur l'exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941,
 arrête :
 
 Chapitre I Libération conditionnelle(9)
-Art. 1 (9) Décisions du chef du département des institutions
-1 La décision par laquelle le chef du département des institutions (ci-après : le département) saisit la commission de libération conditionnelle lorsqu'il estime qu'un détenu présente un
-risque accru n'est pas motivée et n'est pas susceptible de recours.
+Art. 1 (9) Décisions du chef du département des institutions (11)
+1 La décision par laquelle le chef du département des institutions (11) (ci‑après : le département) saisit la commission de libération conditionnelle lorsqu'il estime qu'un détenu présente
+un risque accru n'est pas motivée et n'est pas susceptible de recours.
 2 Lorsque le chef du département statue sur la libération conditionnelle et ses modalités ou sur une demande de réintégration, sa décision est sommairement motivée et peut faire
 l'objet d'un recours auprès de la commission de libération conditionnelle dans les 30 jours à compter de sa notification.
 Art. 2 (9) Organisation de la commission de libération conditionnelle
@@ -83,8 +84,8 @@ Art. 15 Avertissement (9)
 3 L'audition se fait sans l'assistance d'un mandataire.
 Art. 16 Réintégration et révocation du sursis(9)
 Si l'autorité de surveillance estime qu'une mesure de réintégration ou de révocation de sursis s'impose, elle adresse son dossier avec son préavis au procureur général.
-Art. 17 Associations de patronage (9)
 
+Art. 17 Associations de patronage (9)
 1 Les associations désignées par le Conseil d'Etat pour s'occuper du patronage des détenus libérés ou des condamnés avec sursis ont l'obligation de soumettre à son approbation leurs
 statuts et toutes leurs modifications.
 2 Ces associations doivent adresser un rapport d'exercice et un compte rendu financier annuels à l'autorité de surveillance.
@@ -134,9 +135,11 @@ Art. 35(9) Rémunération des commissaires
 1 Les indemnités des membres siégeant dans les différentes commissions sont fixées par le Conseil d'Etat.
 2 L'application de la loi concernant les membres des commissions officielles, du 24 septembre 1965, demeure réservée.
 Art. 36(9)
-Art. 37
-Sont abrogés le règlement du 12 mars 1912 sur la libération conditionnelle, celui du 31 janvier 1928 sur le patronage des alcooliques et celui du 18 janvier 1936 sur le comité de
-patronage des condamnés mis au bénéfice du sursis.
+Art. 37 Clause abrogatoire
+Sont abrogés :
+a) le règlement sur la libération conditionnelle, du 12 mars 1912;
+b) le règlement sur le patronage des alcooliques, du 31 janvier 1928;
+c) le règlement sur le comité de patronage des condamnés mis au bénéfice du sursis, du 18 janvier 1936.
 
 RSG
 
@@ -178,6 +181,10 @@ Entrée en vigueur
 
 31.01.1998
 
+28.02.2006
+
+28.02.2006
+
 Modifications :
 1. n.t. : 35/2
 2. n.t. : 26
@@ -192,3 +199,4 @@ n.t. : chap. I, 1-3, 5, 6/1-3, 7-9, 35;
 a. : 4, 10, 32-33, 36
 10. n.t. : chap. III, 18/1, 20, 21/1-2, 22, 23/1-2, 24;
 a. : 19, chap. V, 31
+11. n.t. : rectification selon 7C/1, B 2 05 (1)
