@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 1 05.24"
 title: "Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/170522/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/170525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30955"
 format: "pdf"
 ---
 
 Règlement relatif aux soins médicaux des
 fonctionnaires de police et de la prison
+(RSMPP)
 
 F 1 05.24
 
@@ -43,7 +44,7 @@ survenue de la maladie et l'activité professionnelle peut être légitimement r
 2 L'Etat prend également à sa charge la part qui ne serait pas couverte par l'assurance prévue dans la loi fédérale sur l'assurance-accidents (LAA) suite à la survenue d'un accident
 professionnel ou d'une maladie professionnelle reconnue au sens de la LAA.
 3 Un mois avant la cessation de l'activité, le médecin traitant du fonctionnaire concerné remet au médecin-conseil la liste des affections pouvant entrer dans la définition de l'alinéa 1, à
-charge pour ce dernier de rédiger à l'attention du département des institutions un certificat médical indiquant de manière précise les affections médicales pour lesquelles l'Etat
+charge pour ce dernier de rédiger à l'attention du département des institutions(1) un certificat médical indiquant de manière précise les affections médicales pour lesquelles l'Etat
 continuera de prendre en charge la franchise et la participation légale aux frais médicaux et pharmaceutiques.
 Art. 5 Accidents
 Les accidents professionnels et non professionnels sont pris en charge par le service des assurances de l'Etat, conformément à la LAA.
@@ -60,10 +61,17 @@ F 1 05.24
 
 R relatif aux soins médicaux des fonctionnaires de police et de la prison
 
-Modification : néant
-
 Date d'adoption
-06.12.1993
 
 Entrée en vigueur
+
+06.12.1993
+
 01.01.1994
+
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (4)
