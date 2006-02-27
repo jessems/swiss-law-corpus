@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "M 1 05.01"
 title: "Règlement d'application de la loi sur les améliorations foncières"
 lang: "fr"
-version: "1995-01-07"
-source: "https://www.lexfind.ch/tolv/178438/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178441/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31706"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur les
 améliorations foncières
+(RAmF)
 
 M 1 05.01
 
@@ -23,7 +24,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département du territoire (ci-après : le département) est chargé de l'application de la loi sur les améliorations foncières (ci-après : loi) et du présent règlement (ci-après :
+1 Le département du territoire (3) (ci-après : le département) est chargé de l'application de la loi sur les améliorations foncières (ci-après : loi) et du présent règlement (ci-après :
 règlement).(2)
 Autorité de surveillance
 
@@ -97,8 +98,8 @@ de l'Etat
 du syndicat
 
 2 Le syndicat surveille les travaux en tant que maître de l'ouvrage.
-Art. 17 Travaux sur des ouvrages
 
+Art. 17 Travaux sur des ouvrages
 Toutes fouilles ou autres travaux sur des ouvrages d'améliorations foncières effectués par un particulier ou une commune doivent être préalablement soumis au service.
 Art. 18 Raccordement
 1 Tout propriétaire désirant raccorder des drains ou collecteurs à un drainage déjà existant doit en aviser préalablement le service qui décide, s'il y a lieu, des mesures à prendre.
@@ -178,8 +179,8 @@ Art. 32 Procès-verbal
 
 Section 2 Comité
 Art. 33 Président
-Sauf disposition contraire des statuts, le président du syndicat préside également le comité.
 
+Sauf disposition contraire des statuts, le président du syndicat préside également le comité.
 Art. 34 Compétences
 1 Le comité assume toutes les tâches conformément au but du syndicat et propres à garantir son fonctionnement pour autant qu'elles ne soient pas expressément confiées à un autre
 organe.
@@ -262,9 +263,9 @@ Procédure
 l'enquête publique.
 2 Si une décision doit être légalement publiée, la publication a lieu simultanément à l'enquête publique.
 Art. 52 Décision communale
+
 1 Si les autorités exécutives des communes consultées expriment un avis favorable, le service prie l'autorité de soumettre le projet au conseil municipal, après qu'il ait obtenu
 l'approbation des services de l'Etat, dans la mesure du possible, avant la mise à l'enquête publique.
-
 Participation communale
 
 2 La délibération précise le coût total des travaux et le taux de la subvention communale.
@@ -346,9 +347,9 @@ Le département est autorisé à percevoir un émolument de 220 F, pour statuer 
 
 Chapitre VIII Procédure de recours
 Section 1 Commission de classification
+
 Art. 68 Contenu de la réclamation
 1 Les réclamations sont formées par lettre recommandée et sont adressées au président de la commission.
-
 2 Elles contiennent un exposé succinct des faits, des motifs invoqués, ainsi que les conclusions. Les moyens de preuve sont, en règle générale, annexés ou mentionnés.
 3 Si la réclamation n'est pas conforme aux conditions posées par l'alinéa 1, la commission invite le réclamant à la corriger dans un délai qu'elle fixe, à défaut de quoi la réclamation est
 irrecevable.
@@ -406,7 +407,7 @@ Intitulé
 
 M 1 05.01
 
-R d'application de la loi sur les améliorations foncières
+R d’application de la loi sur les améliorations foncières
 
 Date d'adoption
 
@@ -418,10 +419,13 @@ Entrée en vigueur
 
 20.12.1989
 21.12.1994
+28.02.2006
 
 30.12.1989
 07.01.1995
+28.02.2006
 
 Modifications :
 1. n.t. : dénomination du département (1/1)
 2. n. : section 5 du chap. VII, 67A; n.t. : 1/1
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
