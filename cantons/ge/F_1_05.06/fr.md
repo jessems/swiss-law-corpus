@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 1 05.06"
 title: "Règlement concernant les uniformes de la gendarmerie"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/178226/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178230/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31685"
 format: "pdf"
 ---
 
 Règlement concernant les uniformes de la
 gendarmerie
+(RUG)
 
 F 1 05.06
 
@@ -38,7 +39,7 @@ L'indemnité d'habillement est fixée par le Conseil d'Etat, compte tenu du coû
 Art. 5 (2) Remplacement d'effets aux frais de l'Etat
 Le remplacement et la remise en état des effets d'habillement usés, devenus impropres au service ou perdus, ne peuvent être mis à la charge de l'Etat que s'ils résultent d'événements
 survenus en service et sans qu'il y ait faute du personnel, notamment en cas d'accidents, de bagarres, manifestations de rues ou d'arrestations avec rébellion. Le département des
-institutions statue après enquête et sur préavis du commandant de la gendarmerie.
+institutions(5) statue après enquête et sur préavis du commandant de la gendarmerie.
 Art. 6 (2) Achat d'uniformes
 1 Les uniformes ou effets d'habillement, de même que les réparations, sont commandés par l'Etat après mise au concours, s'il y a lieu.
 2 Le coût de l'habillement est avancé par l'Etat, chaque compte individuel étant débité jusqu'à due concurrence. Les comptes sont arrêtés chaque année. Le personnel est informé de la
@@ -62,51 +63,35 @@ b) grande tenue (hommes) :
 2 Les nettoyages et réparations des effets d'habillement ci-dessus figurent dans les comptes d'habillement personnels. Il en est tenu compte à raison de 10% de la valeur des effets cidessus, pour le calcul de l'indemnité.
 Art. 9 (2) Durée des uniformes
 La durée des effets d'habillement du personnel est fixée comme suit :
-a)
-
-la chemise, le chemisier et la cravate/lavallière
+a) la chemise, le chemisier et la cravate/lavallière
 
 3 mois
 
-b)
-
-les gants blancs
+b) les gants blancs
 
 6 mois
 
-c)
-
-le pantalon, le pantalon d'été, la jupe, la casquette, le borsalino bleu, les épaulettes
+c) le pantalon, le pantalon d'été, la jupe, la casquette, le borsalino bleu, les épaulettes
 
 1 an
 
-d)
-
-le gilet de circulation et les bottines
+d) le gilet de circulation et les bottines
 
 2 ans
 
-e)
-
-la veste de police (anorak), le caban avec doublure, l'écharpe, les bottes fourrées mi-hautes, le pull-over, la tunique, le blouson et les gants de cuir
+e) la veste de police (anorak), le caban avec doublure, l'écharpe, les bottes fourrées mi-hautes, le pull-over, la tunique, le blouson et les gants de cuir
 
 3 ans
 
-f)
-
-le bonnet de police et le bonnet finlandais, 1 tenue SO, 1 gilet Police
+f) le bonnet de police et le bonnet finlandais, 1 tenue SO, 1 gilet Police
 
 5 ans
 
-g)
-
-les aiguillettes et les épaulettes de la grande tenue
+g) les aiguillettes et les épaulettes de la grande tenue
 
 10 ans
 
-h)
-
-la grande tenue (tunique, pantalon, bicorne)
+h) la grande tenue (tunique, pantalon, bicorne)
 
 15 ans
 
@@ -128,12 +113,12 @@ c) brigadier et brigadière : 1 chevron, 1 écusson; (grande tenue de brigadier 
 d) maréchal : 2 chevrons, 1 écusson; (grande tenue : 2 chevrons);
 e) adjudant : 2 chevrons, 1 écusson, 1 chevron supérieur; (grande tenue : 2 chevrons);
 f) adjudant-chef : 3 chevrons, 1 écusson, 1 chevron supérieur; (grande tenue : 3 chevrons);
-
 g) lieutenant : 1 étoile au miroir, 1 galon à la casquette;
 h) premier-lieutenant : 2 étoiles au miroir, 2 galons à la casquette;
 i) capitaine : 3 étoiles au miroir, 3 galons à la casquette;
 j) major : 1 grande étoile au miroir avec liseré, 1 large galon à la casquette;
 k) lieutenant-colonel : 2 grandes étoiles au miroir avec liseré, 2 larges galons à la casquette.
+
 Art. 11 Inspections
 L'état-major de la gendarmerie procède périodiquement, selon ordres du commandant, à des inspections en vue de contrôler l'état et l'entretien de tous les effets d'habillement. Il
 ordonne le remplacement ou la remise en état des effets usés, impropres au service ou perdus, en interprétant les règles fixées dans le présent règlement, notamment aux articles 1 et
@@ -166,14 +151,17 @@ Entrée en vigueur
 19.05.1993
 22.12.1993
 05.10.1998
+28.02.2006
 
 07.07.1988
 01.05.1993
 01.01.1994
 01.01.1999
+28.02.2006
 
 Modifications :
 1. n.t. : 3, 7/1, 8-10
 2. n. : 10/1d; n.t. : 1/1, 4-6, 8/1a, 9
 3. n.t. : dénomination du département (5)
 4. n.t. : 7/1
+5. n.t. : rectification selon 7C/1, B 2 05 (5)
