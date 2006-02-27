@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 5 10.03"
 title: "Règlement concernant le service d'inspection et de consultation en matière d'économie laitière"
 lang: "fr"
-version: "1996-07-11"
-source: "https://www.lexfind.ch/tolv/172531/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/172535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31151"
 format: "pdf"
 ---
 
 Règlement concernant le service d'inspection et
 de consultation en matière d'économie laitière
+(RSIEL)
 
 K 5 10.03
 
@@ -25,7 +26,7 @@ vu l'ordonnance concernant l'assurance de la qualité dans l'économie laitière
 vu l'ordonnance concernant le paiement du lait commercialisé selon sa qualité, du 24 janvier 1996 (OPQ),
 arrête :
 Art. 1 Délégation de compétence
-Le Conseil d'Etat, soit pour lui le département du territoire (ci-après : le département), délègue aux organisations et entreprises de l'industrie laitière la compétence de gérer et
+Le Conseil d'Etat, soit pour lui le département du territoire (1) (ci-après : le département), délègue aux organisations et entreprises de l'industrie laitière la compétence de gérer et
 d'exploiter le service d'inspection et de consultation en matière d'économie laitière (ci-après : SICL) aux conditions du présent règlement.
 Art. 2 Champ d'application
 Le présent règlement s'applique à tous les producteurs de lait du canton de même qu'aux producteurs domiciliés dans la zone frontalière qui livrent leur lait aux Laiteries Réunies de
@@ -70,10 +71,11 @@ Le canton participe aux dépenses d'exploitation du SICL, respectivement du SRIC
 Art. 10 Autorités de recours
 Les décisions du chef du SRICL statuant sur opposition en application des articles 20 et 21 de l'Or-AQL, peuvent faire l'objet d'un recours dans les 30 jours au Tribunal administratif.
 Art. 11 Clauses abrogatoires
-a) Le règlement concernant le service d'inspection et de consultation en matière d'économie laitière, du 17 octobre 1973, est abrogé.
-b) Le règlement sur le service sanitaire laitier dans les cantons de Vaud et de Genève, du 11 novembre 1987, est abrogé.
-c) La convention entre la République et le canton de Genève, d'une part, et l'Etat de Vaud, d'autre part, concernant le service d'inspection et de consultation en matière
-d'économie laitière, du 31 janvier 1975, est abrogée.
+Sont abrogés :
+a) le règlement concernant le service d'inspection et de consultation en matière d'économie laitière, du 17 octobre 1973;
+b) le règlement sur le service sanitaire laitier dans les cantons de Vaud et de Genève, du 11 novembre 1987;
+c) la convention entre la République et le canton de Genève, d'une part, et l'Etat de Vaud, d'autre part, concernant le service d'inspection et de consultation en matière
+d'économie laitière, du 31 janvier 1975.
 
 RSG
 
@@ -81,12 +83,19 @@ Intitulé
 
 K 5 10.03
 
-R concernant le service d'inspection et de consultation en matière d'économie laitière
-
-Modification : néant
+R concernant le service d’inspection et de consultation en matière d’économie laitière
 
 Date d'adoption
-03.07.1996
 
 Entrée en vigueur
+
+03.07.1996
+
 11.07.1996
+
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
