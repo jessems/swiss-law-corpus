@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "L 3 05.01"
 title: "Règlement d'application de la loi sur les mines"
 lang: "fr"
-version: "1998-12-29"
-source: "https://www.lexfind.ch/tolv/170994/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/170997/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30999"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur les mines
+(RMines)
 
 L 3 05.01
 
@@ -32,7 +33,7 @@ Pour la prospection, l'exploration et l'exploitation, les gisements pouvant fair
 a) hydrocarbures (hydrocarbures gazeux, liquides, pâteux ou solides, asphaltes, schistes bitumeux);
 b) toutes les autres substances minérales soumises à la loi.
 Art. 3
-1 Les demandes de permis de prospection et d'exploration ou de concession d'exploitation doivent être adressées au département du territoire, autorité chargée de recevoir et
+1 Les demandes de permis de prospection et d'exploration ou de concession d'exploitation doivent être adressées au département du territoire, (8) autorité chargée de recevoir et
 d'examiner les requêtes, ci-après intitulé « le département ».(4)
 2 Les permis de prospection et d'exploration sont délivrés par le département.
 3 Les concessions d'exploitation sont octroyées par le Conseil d'Etat.
@@ -89,8 +90,8 @@ Art. 16
 Art. 17
 1 Le département fixe, dans l'autorisation, la caution à fournir par le bénéficiaire pour garantir les tiers contre les dommages pouvant leur être causés par les travaux d'exploration.
 2 Ces travaux ne peuvent être entrepris avant le versement de cette caution.
-3 Outre cette caution, le bénéficiaire doit effectuer un dépôt, dont le montant est fixé par le département, pour garantir l'exécution des travaux d'exploration. Ce dépôt peut être
 
+3 Outre cette caution, le bénéficiaire doit effectuer un dépôt, dont le montant est fixé par le département, pour garantir l'exécution des travaux d'exploration. Ce dépôt peut être
 remboursé par tranches au fur et à mesure de l'avancement des travaux et proportionnellement au minimum de travaux exigé dans l'autorisation. La première tranche ne peut être
 exigible avant l'expiration d'un délai de trois mois dès le début des travaux de recherche proprement dits, à l'exclusion des travaux d'installation.
 Art. 18
@@ -172,9 +173,9 @@ perte de valeur de l'entreprise ou une cause d'interruption de l'exploitation do
 
 Titre II Dispositions spéciales concernant les gîtes d'hydrocarbures
 Chapitre I Permis d'exploration
+
 Art. 34
 Outre les dispositions qui précèdent, la délivrance du permis exclusif d'exploration par sondages pour la recherche de tous hydrocarbures (bitumes) est soumise aux dispositions
-
 complémentaires suivantes.
 Art. 35
 1 La surface maximum de la région d'un permis d'exploration est de 500 hectares.
@@ -253,8 +254,8 @@ Art. 55
 Le bénéficiaire du permis d'exploitation où un gisement est reconnu exploitable en application de l'article précédent a un droit de priorité pour l'obtention d'une concession. La demande
 doit être adressée au département dans les trente jours de la signification par le Conseil d'Etat de la décision déclarant le gisement exploitable. A défaut, le droit à la concession
 appartient à l'Etat qui peut le mettre aux enchères publiques.
-Art. 56
 
+Art. 56
 1 La première sonde déclarée exploitable devient le centre d'une concession. Celle-ci a une superficie maximum de 50 hectares, cette superficie ne pouvant cependant dépasser les
 limites du territoire du permis d'exploration, origine de la concession.
 2 La concession est limitée par les lignes nord-sud et est-ouest formant un quadrilatère dont le plus petit côté ne peut être inférieur à 200 m.
@@ -310,7 +311,7 @@ Intitulé
 
 L 3 05.01
 
-R d'application de la loi sur les mines
+R d’application de la loi sur les mines
 
 Date d'adoption
 
@@ -327,6 +328,7 @@ Entrée en vigueur
 20.12.1989
 22.12.1993
 21.12.1998
+28.02.2006
 
 29.04.1969
 21.06.1971
@@ -335,6 +337,7 @@ Entrée en vigueur
 30.12.1989
 01.01.1994
 29.12.1998
+28.02.2006
 
 Modifications :
 1. a. : 64 in fine
@@ -344,3 +347,4 @@ Modifications :
 5. n.t. : dénomination du département (3/1)
 6. n.t. : dénomination du département (3/1)
 7. n.t. : 18/1e phr. 1
+8. n.t. : rectification selon 7C/1, B 2 05 (3)
