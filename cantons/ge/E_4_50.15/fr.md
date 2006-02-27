@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "E 4 50.15"
 title: "Règlement du service du patronage"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/177340/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31593"
 format: "pdf"
 ---
 
 Règlement du service du patronage
+(RSP)
 
 E 4 50.15
 
@@ -41,7 +42,7 @@ Art. 5 Personnel
 1 Le service du patronage est composé d'un chef de service, d'un adjoint, d'assistants sociaux et de secrétaires, en nombre suffisant.
 2 Ces fonctionnaires sont nommés par le Conseil d'Etat.
 Art. 6 Autorité administrative
-1 Le service du patronage dépend administrativement du département des institutions.
+1 Le service du patronage dépend administrativement du département des institutions. (2)
 Autorité de surveillance
 
 2 L'activité du service du patronage est contrôlée par l'autorité de surveillance du patronage, qui lui donne les instructions qu'elle estime opportunes.
@@ -53,7 +54,8 @@ collaboration lui paraît utile. Il demeure toutefois seul responsable de la bon
 Art. 8 Société genevoise de patronage
 1 La Société genevoise de patronage est une association privée, destinée à venir en aide aux condamnés avec sursis, aux détenus libérés, et à favoriser leur réadaptation à une vie
 normale.
-2 Ses statuts sont approuvés par le Conseil d'Etat. Le conseiller d'Etat chargé du département des institutions, ou son délégué, fait partie de droit de son comité, avec voix délibérative.
+2 Ses statuts sont approuvés par le Conseil d'Etat. Le conseiller d'Etat chargé du département des institutions, (2) ou son délégué, fait partie de droit de son comité, avec voix
+délibérative.
 Art. 9 Comportement du patronné
 Un rapport sur le comportement général du patronné est adressé à l'autorité de surveillance du patronage, toutes les fois qu'elle le demande et en tout cas une fois par an. Il doit être
 adressé sans délai quand le patronné se soustrait au patronage, n'observe pas les règles de conduite imposées ou trompe de toute autre manière la confiance mise en lui.
@@ -68,8 +70,8 @@ aide aux patronnés et aux détenus libérés.
 2 Sur ces fonds, il est remis annuellement 480 F au chef du service du patronage, et la même somme à chacun des aumôniers, protestant et catholique, de la prison, en couverture des
 dépenses qu'entraîne l'exercice de leur ministère ou fonction.
 Art. 13 Administration des fonds
-1 Les fonds du patronage sont administrés par le service de la comptabilité du département des institutions, qui les détient. Il verse directement aux bénéficiaires les subsides alloués
-au vu de bons signés par le chef du service, l'adjoint ou les assistants sociaux du patronage.
+1 Les fonds du patronage sont administrés par le service de la comptabilité du département des institutions, (2) qui les détient. Il verse directement aux bénéficiaires les subsides
+alloués au vu de bons signés par le chef du service, l'adjoint ou les assistants sociaux du patronage.
 2 Les comptes sont vérifiés par le service du contrôle financier cantonal.
 Art. 14 Clause abrogatoire
 Le règlement du patronage, du 12 juin 1954, est abrogé.
@@ -90,9 +92,12 @@ Date d'adoption
 Entrée en vigueur
 
 1. n.t. : dénomination du département (6/1, 8/2, 13/1)
+2. n.t. : rectification selon 7C/1, B 2 05 (6, 8, 13)
 
 22.12.1993
+28.02.2006
 
 01.01.1994
+28.02.2006
 
 Modifications :
