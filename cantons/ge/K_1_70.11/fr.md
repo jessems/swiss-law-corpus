@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 1 70.11"
 title: "Règlement instituant une commission cantonale de protection contre le bruit"
 lang: "fr"
-version: "2002-08-29"
-source: "https://www.lexfind.ch/tolv/174257/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/174260/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31314"
 format: "pdf"
 ---
 
 Règlement instituant une commission cantonale
 de protection contre le bruit
+(RCPB)
 
 K 1 70.11
 
@@ -21,7 +22,7 @@ du 20 août 2002
 Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
 Art. 1 Institution
-Il est institué une commission cantonale de protection contre le bruit (ci-après: la commission). Elle est rattachée au département du territoire (ci-après : le département).
+Il est institué une commission cantonale de protection contre le bruit (ci‑après: la commission). Elle est rattachée au département du territoire (1) (ci-après : le département).
 Art. 2 Compétences
 1 La commission est chargée :
 a) de formuler des propositions sur les questions importantes dans le domaine du bruit;
@@ -45,7 +46,7 @@ d) d'un représentant de la Chambre genevoise immobilière.
 commission.
 4 Le secrétariat de la commission est assuré par le département.
 Art. 4 Nomination et durée du mandat
-1 Les membres de la commission sont nommés par le Conseil d'Etat, sur pro-position des associations et organisations mentionnées à l'article 3, alinéa 1.
+1 Les membres de la commission sont nommés par le Conseil d'Etat, sur proposition des associations et organisations mentionnées à l'article 3, alinéa 1.
 2 La durée de leurs fonctions correspond à la législature du Grand Conseil.
 3 En cas de démission ou de vacance, il est procédé à leur remplacement conformément à la procédure prévue à l'alinéa 1.
 4 Les mandats sont renouvelables.
@@ -67,10 +68,17 @@ K 1 70.11
 
 R instituant une commission cantonale de protection contre le bruit
 
-Modification : néant
-
 Date d'adoption
-20.08.2002
 
 Entrée en vigueur
+
+20.08.2002
+
 29.08.2002
+
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
