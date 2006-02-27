@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 4 50.03"
 title: "Règlement sur le service du logement et l'annonce obligatoire des locaux vacants"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/171953/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/171956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31090"
 format: "pdf"
 ---
 
 Règlement sur le service du logement et
 l'annonce obligatoire des locaux vacants(3)
+(RSL)
 
 I 4 50.03
 
@@ -22,7 +23,7 @@ Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'article 37, chiffre 49, de la loi pénale genevoise du 20 septembre 1941,
 arrête :
 Art. 1
-Le service du logement est rattaché au département des constructions et des technologies de l'information.
+Le service du logement est rattaché au département des constructions et des technologies de l'information. (7)
 Art. 2
 Les propriétaires, usufruitiers et locataires de locaux figurant dans la liste ci-après, qu'ils n'occupent pas eux-mêmes et pour leur propre usage, sont tenus d'annoncer la vacance ainsi
 que l'occupation desdits locaux :
@@ -30,7 +31,7 @@ locaux de tous genres pouvant servir à l'habitation, impliquant ou non une pres
 ou artisanal ou terrain, à l'exception cependant des hôtels et pensions.
 Art. 3
 Doivent également être annoncés, dans les mêmes conditions, les locaux d'immeubles non encore construits, dès que l'autorisation de construire a été donnée par le département des
-constructions et des technologies de l'information.
+constructions et des technologies de l'information.(7)
 Art. 4
 Doivent aussi être annoncés, dans les mêmes conditions, les projets tendant à modifier la destination de locaux affectés jusque-là à l'habitation.
 Art. 5
@@ -55,7 +56,7 @@ Intitulé
 
 I 4 50.03
 
-R sur le service du logement et l'annonce obligatoire des locaux vacants
+R sur le service du logement et l’annonce obligatoire des locaux vacants
 
 Date d'adoption
 
@@ -74,12 +75,14 @@ Entrée en vigueur
 20.12.1989
 24.02.1993
 22.12.1993
+28.02.2006
 
 07.03.1974
 07.12.1976
 30.12.1989
 25.05.1993
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : intitulé du règlement
@@ -89,3 +92,4 @@ Création du RSG
 4. n.t. : dénomination du département (1)
 5. n.t. : 6/1
 6. n.t. : dénomination du département (1, 3)
+7. n.t. : rectification selon 7C/1, B 2 05 (1, 3)
