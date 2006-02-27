@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 1 46.03"
 title: "Règlement sur la direction cantonale de la mensuration officielle"
 lang: "fr"
-version: "2000-04-27"
-source: "https://www.lexfind.ch/tolv/171918/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/171921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31087"
 format: "pdf"
 ---
 
 Règlement sur la direction cantonale de la
 mensuration officielle
+(RDCMO)
 
 E 1 46.03
 
@@ -29,7 +30,7 @@ arrête :
 
 Chapitre I Organisation
 Art. 1 Structures
-1 La direction cantonale de la mensuration officielle (ci-après : la direction de la mensuration) est rattachée au département du territoire.
+1 La direction cantonale de la mensuration officielle (ci-après : la direction de la mensuration) est rattachée au département du territoire. (3)
 Direction
 
 2 Elle a à sa tête un directeur administratif chargé notamment de gérer le personnel, l'administration et le budget du service.
@@ -93,7 +94,6 @@ Art. 17 Directives
 Les directives de la direction de la mensuration consistent en des normes techniques destinées à assurer l'établissement et le maintien de la qualité de la mensuration officielle.
 
 Chapitre III Mensuration officielle
-
 Art. 18 Mensuration
 1 La direction de la mensuration conçoit, planifie, attribue, surveille et vérifie les travaux de mensuration officielle (au sens des art. 3 et 42, al. 2, de l'ordonnance fédérale) sous la haute
 surveillance de la direction fédérale des mensurations cadastrales.
@@ -171,9 +171,9 @@ mensuration, ou de l'adjudicataire des travaux, de l'état d'avancement de ceux-
 Art. 36 Division-réunion
 1 Lorsqu'un immeuble est divisé, son numéro est radié. Chaque nouvel immeuble prend un nouveau numéro. Les anciens numéros ne sont pas réutilisés.
 2 Il en va de même lorsque plusieurs immeubles sont réunis, leurs numéros respectifs sont radiés et le nouvel immeuble créé par la réunion reçoit un nouveau numéro.
+
 3 A la demande expresse du registre foncier, un nouvel immeuble peut exceptionnellement conserver le numéro de celui dont il est issu.
 Art. 37 Erreurs cadastrales
-
 1 Les erreurs de la mensuration ou de sa mise à jour sont corrigées en appliquant par analogie les articles 98 et 99 de l'ordonnance fédérale sur le registre foncier, du 22 février 1910.
 2 La correction des erreurs fait l'objet d'un dossier technique, dont la forme est définie dans les directives de la direction de la mensuration.
 Art. 38 Abornement
@@ -251,10 +251,13 @@ Entrée en vigueur
 
 21.12.1998
 19.04.2000
+28.02.2006
 
 29.12.1998
 27.04.2000
+28.02.2006
 
 Modifications :
 1. n.t. : 43/1
 2. n.t. : 19, 21, 40; a. : 20, 22
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
