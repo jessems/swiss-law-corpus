@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "H 1 05.08"
 title: "Règlement sur les émoluments du service des automobiles et de la navigation"
 lang: "fr"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/176674/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/176679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31534"
 format: "pdf"
 ---
 
 Règlement sur les émoluments du service des
 automobiles et de la navigation(1)
+(REmSAN)
 
 H 1 05.08
 
@@ -25,7 +26,7 @@ arrête :
 
 Titre I Principes
 Art. 1 (1) Disposition générale
-Le département des institutions (ci-après : le département), soit pour lui, le service des automobiles et de la navigation perçoit, à raison des prestations offertes au public et de ses
+Le département des institutions (21) (ci-après : le département), soit pour lui, le service des automobiles et de la navigation perçoit, à raison des prestations offertes au public et de ses
 décisions, en sus des frais, des émoluments conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de l'administration cantonale, du 15
 septembre 1975, et au tarif ci-dessous.
 
@@ -36,27 +37,25 @@ Emoluments pour permis d'élève conducteur et permis de conduire :
 a)
 
 forfait pour examen théorique de base, comprenant les frais de dossier pour l'enregistrement de la demande, l'examen théorique, ainsi qu'un maximum de 2
-répétitions en cas d'échec, valable 12 mois dès son paiement (20)
+répétitions en cas d'échec, valable 12 mois dès son paiement(20)
 
 70 F
 
 b)
 
-forfait pour examen théorique complémentaire pour les catégories professionnelles, comprenant les frais de dossier, l'ordonnance sur la durée du travail et
-de repos des conducteurs professionnels (OTR), l'examen complémentaire, ainsi qu'un maximum de 2 répétitions en cas d'échec, valable 12 mois dès son
-paiement
+forfait pour examen théorique complémentaire pour les catégories professionnelles, comprenant les frais de dossier, l'ordonnance sur la durée du travail et de
+repos des conducteurs professionnels (OTR), l'examen complémentaire, ainsi qu'un maximum de 2 répétitions en cas d'échec, valable 12 mois dès son paiement
 
 70 F
 
 c)
 
-forfait de délivrance de permis, comprenant la délivrance du permis d'élève conducteur et des attestations de cours, l'éventuelle prolongation du permis
-d'élève conducteur, la délivrance du permis de conduire, les changements d'état civil ou d'origine
+forfait de délivrance de permis, comprenant la délivrance du permis d'élève conducteur et des attestations de cours, l'éventuelle prolongation du permis d'élève
+conducteur, la délivrance du permis de conduire, les changements d'état civil ou d'origine
 
 100 F
 
-Ces prestations ne sont accordées que si le permis de conduire est obtenu dans les limites de la validité du permis d'élève conducteur et de ses
-prolongations.
+Ces prestations ne sont accordées que si le permis de conduire est obtenu dans les limites de la validité du permis d'élève conducteur et de ses prolongations.
 d)
 
 e)
@@ -72,28 +71,23 @@ il est perçu, en sus, pour chaque examen pratique, l'émolument suivant :
 
 3° pour la catégorie B
 
-120
-F
+120 F
 
 4° pour la catégorie B1
 
-120
-F
+120 F
 
 5° pour la catégorie C
 
-170
-F
+170 F
 
 6° pour la catégorie C1
 
-120
-F
+120 F
 
 7° pour la catégorie D
 
-220
-F
+220 F
 
 8° pour la catégorie D1
 
@@ -102,41 +96,34 @@ F(18)
 
 9° pour la catégorie BE
 
-120
-F
+120 F
 
 10° pour la catégorie CE
 
-170
-F
+170 F
 
 11° pour la catégorie C1E
 
-120
-F
+120 F
 
 12° pour la catégorie DE
 
-120
-F
+120 F
 
 13° pour la catégorie D1E
 
-120
-F
+120 F
 
 14° pour la catégorie F
 
-120
-F
+120 F
 
 forfait pour la délivrance du permis de la catégorie G ou M, par catégorie
 
-100
-F
+100 F
 
-Ce forfait inclut les frais de dossier pour l'enregistrement de la demande, l'examen théorique, ainsi qu'un maximum de 2 répétitions en cas d'échec, la
-délivrance du permis de conduire et les changements d'état civil ou d'origine et est valable 12 mois dès son paiement. (20)
+Ce forfait inclut les frais de dossier pour l'enregistrement de la demande, l'examen théorique, ainsi qu'un maximum de 2 répétitions en cas d'échec, la délivrance
+du permis de conduire et les changements d'état civil ou d'origine et est valable 12 mois dès son paiement.(20)
 f)
 
 examen théorique, suite à un troisième échec, dans le cadre de validité des forfaits cités sous article 2, lettre a, b ou e,
@@ -202,8 +189,7 @@ h)
 
 i)
 
-délivrance ou renouvellement d'une autorisation,
-valable 6 ans au maximum, de former des élèves conducteurs de camions
+délivrance ou renouvellement d'une autorisation, valable 6 ans au maximum, de former des élèves conducteurs de camions
 
 50 F
 
@@ -462,8 +448,6 @@ d)
 
 remorques lourdes
 
-60 F(18)
-
 e)
 
 motocycles, motocycles légers, cyclomoteurs et véhicules
@@ -477,22 +461,30 @@ tracteurs et autres véhicules agricoles
 
 25 F
 
+60 F(18)
+
 3 Contrôle technique ou contrôle périodique de véhicules immatriculés au nom des TPG et effectués dans leurs locaux :
-a) véhicules lourds
+a)
+
+véhicules lourds
 
 140 F
 
-b) véhicules légers
+b)
+
+véhicules légers
 
 70 F
 
-c) contrôle partiel véhicules lourds
+c)
+
+contrôle partiel véhicules lourds
 
 70 F
 
-d) contrôle partiel véhicules légers
+d)
 
-35 F (20)
+contrôle partiel véhicules légers 35 F(20)
 
 Art. 10 Expertise spéciale et contrôle technique sur demande
 1 Contrôle précédant l'immatriculation d'un véhicule muni d'un certificat de conformité de l'UE ou dont le détenteur bénéficie de privilèges et d'immunités diplomatiques :
@@ -504,9 +496,7 @@ véhicules légers
 
 b)
 
-véhicules lourds (12)
-
-200 F
+véhicules lourds (12) 200 F
 
 2 Expertise spéciale et contrôle technique effectués sur demande :
 a) véhicules automobiles légers :
@@ -518,21 +508,18 @@ non homologués
 
 2°
 
-sans bordereau type
-
-200 F (18)
+sans bordereau type 200 F (18)
 
 b) véhicules automobiles lourds :
 1°
 
 non homologués
 
-500 F (18)
-
 2°
 
 sans bordereau type
 
+500 F (18)
 500 F
 
 c) motocycles, motocycles légers, cyclomoteurs et véhicules à 3 roues de la catégorie des motocycles :
@@ -540,12 +527,11 @@ c) motocycles, motocycles légers, cyclomoteurs et véhicules à 3 roues de la c
 
 non homologués
 
-200 F (18)
-
 2°
 
 sans bordereau type
 
+200 F (18)
 200 F
 
 d) tracteurs et autres véhicules agricoles :
@@ -553,12 +539,11 @@ d) tracteurs et autres véhicules agricoles :
 
 non homologués
 
-400 F (18)
-
 2°
 
 sans bordereau type
 
+400 F (18)
 400 F
 
 e) remorques légères :
@@ -571,12 +556,11 @@ supérieures à 750 kg :
 
 non homologuées
 
-200 F (18)
-
 2°
 
 sans bordereau type
 
+200 F (18)
 200 F
 
 f) remorques lourdes :
@@ -588,9 +572,7 @@ non homologuées
 
 2°
 
-sans bordereau type
-
-500 F (18)
+sans bordereau type 500 F (18)
 
 g) remorques pour motocycles :
 1°
@@ -616,13 +598,19 @@ contrôle du bruit à l'arrêt des véhicules d'importation directe (12)
 
 3 Ces émoluments sont perçus en sus des émoluments d'immatriculation. (12)
 4 Lorsqu'un contrôle technique officiel est effectué à la demande d'un détenteur, les émoluments prévus à l'article 9, alinéa 1, sont perçus. (12)
-5 Les expertises techniques sur mandat spécial, judiciaire ou non, sont facturées au tarif par heure de : 160 F (18)
+5 Les expertises techniques sur mandat spécial, judiciaire ou non, sont facturées au tarif par heure de 160 F (18)
+
 Art. 11(9) Immatriculation
-1 Délivrance des plaques de contrôle, avec changement de numéro de plaques, transfert de celles-ci d'un véhicule sur un autre, changement de détenteur ou immatriculation d'un
-véhicule 35 F
+1 Délivrance des plaques de contrôle, avec changement de numéro de plaques, transfert de celles-ci d'un véhicule sur un autre, changement de détenteur ou immatriculation
+
+35
+F
+
+d'un véhicule
 2 Emolument d'instruction d'une demande principale ou supplémentaire de délivrance d'un permis de circulation collectif et de plaques professionnelles
 
-80 F
+80
+F
 
 Art. 12(8) Plaques de contrôle
 Plaques ordinaires
@@ -643,7 +631,7 @@ motocycles, motocycles légers, véhicules à 3 roues de cette catégorie, véhi
 c)
 
 véhicules automobiles des bénéficiaires de privilèges et immunités diplomatiques ou consulaires (confection spéciale), selon tarif fixé d'entente avec le Département
-fédéral des affaires étrangères.
+fédéral des affaires étrangères
 Echange de plaques avec attribution du même numéro
 
 2 Ces émoluments sont perçus lors de la délivrance ou l'échange d'un jeu de plaques de contrôle. Toutefois, lorsqu'en cas d'échange, un détenteur entend recevoir des plaques portant
@@ -671,10 +659,10 @@ plaque pour motocycles, motocycles légers, véhicules
 Vente aux enchères de plaques
 
 3 Les plaques de contrôle à numéros à 4 chiffres ainsi que celles comportant des numéros particuliers à 5 ou 6 chiffres (par exemple tous les chiffres identiques ou un numéro se
-terminant par quatre ou cinq zéros) seront vendues aux enchères. (20)
+terminant par quatre ou cinq zéros) seront vendues aux enchères.(20)
 4 Le détenteur pourra demander la délivrance de plaques de contrôle à 5 chiffres ou à 6 chiffres avec combinaison particulière pour autant que ces numéros ne soient pas déjà attribués
 et qu'ils ne soient pas prévus pour une vente aux enchères. Des émoluments spéciaux, en plus de celui prévu pour l'usage des plaques de contrôle, seront perçus, soit : 300 F à 500
-F(13)
+F.(13)
 5 Les émoluments perçus ne seront pas remboursés en cas de perte ou de vol des plaques. (13)
 Art. 13 Plaques correspondant à un permis à court terme ou à un permis collectif de durée limitée
 
@@ -730,7 +718,7 @@ Examen de plan de construction ou de transformation de véhicule, par heure (18)
 Art. 17(12) Supplément pour déplacement et intervention sur place
 a)
 
-contrôle technique officiel ou expertise effectués en dehors des locaux du service des automobiles, par déplacement
+contrôle technique officiel ou expertise effectués en dehors des locaux du service des automobiles et de la navigation, par déplacement
 
 85 F
 
@@ -757,14 +745,15 @@ Art. 18(8) Confirmation de validité de signature
 Confirmation de la validité d'une signature apposée sur un rapport d'expertise (formule 13.20A) et destinée à être utilisée dans un autre canton, pour la première mise en
 circulation d'un véhicule
 
-20
-F
-
 Art. 19(8) Pesée
 Pesée effectuée au moyen de la bascule 20 F
 
 Chapitre III Exonérations
 Art. 20(2)
+
+20
+F
+
 Art. 21(15)
 
 Chapitre IV Mesures administratives
@@ -795,9 +784,9 @@ e)
 
 refus de délivrance d'un permis de conduire ou autre décision
 
-80 à 300 F
-
 f)
+
+80 à 300 F
 
 avertissement prononcé à l'encontre d'un conducteur d'un véhicule pour lequel un permis de conduire n'est pas nécessaire (17)
 
@@ -867,13 +856,13 @@ frais de garde, par jour, dès le 4 e jour à compter de la date de mise en four
 
 e)
 
-abandon d'un véhicule en mains de l'autorité, outre les frais effectifs payés au déconstructeur, (16)
+abandon d'un véhicule en mains de l'autorité, outre les frais effectifs payés au déconstructeur (16)
 
 50 F
 
 f)
 
-démontage, vérifications, abandon d'un cyclomoteur non conforme, en fonction du temps consacré (12) 50 à 100 F
+démontage, vérifications, abandon d'un cyclomoteur non-conforme, en fonction du temps consacré (12) 50 à 100 F
 
 2 L'Etat ne répond des dommages survenus à des véhicules stationnés dans les locaux de la fourrière que dans les limites de la loi sur la responsabilité de l'Etat et des communes, du
 24 février 1989.(3)
@@ -905,9 +894,18 @@ cyclomoteurs et cycles (8)
 Titre III(1) Navigation
 Chapitre I Conducteurs
 Art. 25(2) Permis de conduire
-a) forfait pour l'obtention d'un permis de conduire comprenant les frais de dossier pour l'enregistrement de la demande, le manuel « Naviguer dans les eaux suisses », l'examen
-théorique, un maximum de 2 répétitions en cas d'échec, la délivrance du permis de conduire ainsi que les changements d'état civil et d'adresse 145 F (20)
-b) il est perçu, en sus, pour chaque examen pratique, l'émolument suivant :
+a)
+
+forfait pour l'obtention d'un permis de conduire comprenant les frais de dossier pour l'enregistrement de la demande, le manuel « Naviguer dans les eaux
+suisses », l'examen théorique, un maximum de 2 répétitions en cas d'échec, la délivrance du permis de conduire ainsi que les changements d'état civil et
+d'adresse
+
+b)
+
+il est perçu, en sus, pour chaque examen pratique, l'émolument suivant :
+
+145 F (20)
+
 1°
 
 pour les bateaux de la catégorie A
@@ -944,11 +942,21 @@ pour les bateaux de la catégorie E
 
 170 F (20)
 
-c) les prestations citées sous lettres a et b ne sont accordées que si l'examen théorique est passé dans le délai de 12 mois à compter du paiement de l'émolument et si l'examen
-pratique est passé dans le délai prescrit par l'ordonnance fédérale sur la navigation dans les eaux suisses, du 8 novembre 1978;(7)
-d) examen théorique, dès la 4 ème inscription, par examen 20 F (20)
+c)
+
+les prestations citées sous lettres a et b ne sont accordées que si l'examen théorique est passé dans le délai de 12 mois à compter du paiement de
+l'émolument et si l'examen pratique est passé dans le délai prescrit par l'ordonnance fédérale sur la navigation dans les eaux suisses, du 8 novembre
+1978;(7)
+
+d)
+
+examen théorique, dès la 4 ème inscription, par examen
+
 Art. 26(12) Cas spéciaux
 Emoluments par cas spéciaux :
+
+20 F(20)
+
 a)
 
 duplicata d'un permis de conduire
@@ -969,8 +977,7 @@ c)
 
 d)
 
-délivrance d'un permis de conduire suisse au vu d'un permis de conduire étranger, y compris la remise du manuel « Naviguer dans les eaux
-suisses »
+délivrance d'un permis de conduire suisse au vu d'un permis de conduire étranger, y compris la remise du manuel « Naviguer dans les eaux suisses »
 
 110 F
 
@@ -990,21 +997,17 @@ les candidats au bénéfice d'une autorisation de leur canton de domicile de sub
 2° examen pratique :
 2.1° pour les bateaux des catégories A, D et D1, par catégorie et par examen
 
-150 F
-(20)
+150 F (20)
 
 2.2° pour les bateaux des catégories B, C et E, par catégorie et par examen
 
-200 F
-(20)
+200 F (20)
 
 Chapitre II Bateaux
 Art. 27(8) Permis de navigation et autres autorisations
 a)
 
-forfait comprenant la délivrance d'un permis de navigation, les changements d'adresse, d'état civil et d'assurance-responsabilité civile
-
-95 F (20)
+forfait comprenant la délivrance d'un permis de navigation, les changements d'adresse, d'état civil et d'assurance-responsabilité civile 95 F(20)
 
 b)
 
@@ -1078,9 +1081,6 @@ Art. 30(2)
 Art. 31(8) Plaques
 a)
 
-b)
-c)
-
 remise ou échange de plaques de contrôle autocollantes :
 1° la paire
 
@@ -1090,13 +1090,15 @@ remise ou échange de plaques de contrôle autocollantes :
 
 40 F
 
+b)
+
 émolument d'usage des plaques de contrôle professionnelles
 
 150 F
 
-supplément pour l'attribution d'un numéro de signe distinctif choisi par le détenteur, pour autant que le numéro ne soit pas déjà attribué
+c)
 
-(17)
+supplément pour l'attribution d'un numéro de signe distinctif choisi par le détenteur, pour autant que le numéro ne soit pas déjà attribué (17)
 
 300 F
 
@@ -1128,7 +1130,7 @@ autres autorisations
 
 e)
 
-expertise-type, selon tarif de l'Association des chefs de services cantonaux de la navigation.
+expertise-type, selon tarif de l'Association des chefs de services cantonaux de la navigation
 
 Chapitre IV Interventions de la police de la navigation
 Art. 33 Frais et émoluments de la police de la navigation
@@ -1207,8 +1209,7 @@ bateaux d'une longueur supérieure à 8 m
 Titre IV Dispositions communes
 Art. 37 Perception globale
 Lorsque la même opération donne lieu à plusieurs émoluments, ceux-ci sont additionnés et perçus en une seule fois.
-
-Art. 38 (20)
+Art. 38(20)
 Art. 39(8) Duplicata
 a)
 
@@ -1223,7 +1224,7 @@ duplicata d'une convocation
 15 F
 
 Art. 40(8) Examen hors du canton
-Délivrance de l'autorisation de passer un examen dans un autre canton : 30 F
+Délivrance de l'autorisation de passer un examen dans un autre canton 30 F
 Art. 41(8) Examen individuel
 Examen théorique individuel 100 F
 
@@ -1237,7 +1238,7 @@ a)
 
 b)
 
-à l'examen pratique : tarif selon les montants prévus par catégorie aux articles 2, lettres d et e, et 25, lettre b, du présent règlement. (17)
+à l'examen pratique : tarif selon les montants prévus par catégorie aux articles 2, lettres d et e, et 25, lettre b, du présent règlement (17)
 
 2 Lorsque sans excuse valable, parvenue à l'autorité au moins 2 jours ouvrables (48 heures) à l'avance, un candidat régulièrement inscrit à un examen théorique individuel, un test
 d'aptitude, un examen théorique ou pratique ou une course de contrôle ne se présente pas ou qu'il se présente avec un véhicule inadapté à l'examen ou avec un retard tel que l'examen
@@ -1270,7 +1271,10 @@ Les frais de transport entraînés par la mise en fourrière ou un séquestre so
 Art. 51(8) Ordre de saisie et notification par la police
 a)
 
-ordre de saisir un permis de conduire, un permis de circulation ou de navigation, des plaques et demande de notifications par la police :
+ordre de saisir un permis de conduire, un permis de circulation ou de navigation, des plaques et demande de notifications par la police
+Frais de poursuite
+
+65 F
 
 b)
 
@@ -1284,10 +1288,6 @@ frais de dossier pour ouverture de poursuites
 
 65 F
 
-65 F
-
-Frais de poursuite
-
 Les frais de poursuites sont perçus en sus. (12)
 Art. 52(8) Prestations diverses
 a)
@@ -1295,7 +1295,7 @@ a)
 renseignements relatifs aux véhicules et aux bateaux et à leurs détenteurs :
 le renseignement
 
-10 F (20)
+10 F(20)
 
 L'émolument pour renseignement nécessitant des recherches est calculé selon l'article 52, lettre e.
 b)
@@ -1324,18 +1324,18 @@ e)
 
 recherches, interventions et prestations non énumérées ci-dessus, par heure
 
+80 F
+
 f)
 
 authentification d'un document
+
+30 F
 
 g)
 
 abonnement forfaitaire annuel pour la fourniture de renseignements téléphoniques aux compagnies d'assurances, professionnels de la branche, institutions bancaires,
 permanences juridiques et agents de renseignements, selon contrat et tranches :
-
-80 F
-30 F
-
 1° jusqu'à 100 renseignements
 
 75 F
@@ -1421,7 +1421,8 @@ n.t. : 7/1, 9/g
 01.03.1983
 01.04.1987
 
-2. n. : 7/1c, ( d. : 52/h52/i) 52h;
+2. n. : 7/1c, ( d. : 52/h
+52/i) 52h;
 n.t. : 3/d, 11, 25-29, 31, 32/b, 34/b, 46, 51, 52/g, 54/2;
 a. : 20, 30;
 n. : 53A
@@ -1438,34 +1439,6 @@ n.t. : 3/e, 3/m, 9, 15, 23/a, 35, 39, 51/c;
 a. : 32/a, 32/c
 6. n. : 3/p;
 n.t. : 2/a, 2/b 3°-4°, 2/b 6°, 3/k, 3/l 2°-3°, 3/m, 12/1a-b, 12/2a-c, 13/1a-b, 13/3a-b, 14/1, 21, 26/e, 27/b, 27/e, 40, 51/c
-7. n. : 2/b in fine, 3/q, ( d. : 25/c25/d) 25c;
-n.t. : 21 phr. 2, 31/a 2°, 42/1;
-a. : 25/a phr. 2
-8. n. : 24/3-4;
-n.t. : 2/a-c, 3, 5, 7/1, 8/1, 9, 10/1, 11-12, 13/1, 13/3, 14/1, 15-19, 22-23, 24/1,
-25/a-b, 26-29, 31-32, 34-36, 39-42, 44,
-51-52, 54;
-a. : 45/2;
-n.t. : 6
-9. n. : 52/j; n.t. : 5/b, 11, 17/c-d, 23, 24/4
-10. n.t. : dénomination du département (1)
-11. n. : 53B
-12. n. : 5/f, (d. : 10/1-410/2-5) 10/1, 24/1f, 36/1c;
-n.t. : 2, 3/m, 6/c, 9/2c, 10/2, 15, 17, 25/b, 25/d, 26, 27/a, 28/a, 29, 32/a, 42/2, 44, 51/c, 53A/1;
-a. : 46/1
-13. n. : 12/3-5
-14. n.t. : 3/j, 46/2
-15. n.t. : 3/a, 3/k, 3/m 2.1°, 8, 29/b, 42/1b;
-a. : 2/b 11°, 21, 29/f
-16. n.t. : 24/1e, 28/a, 29
-17. n. : 31/c;
-n.t. : 2, 3/a-c, 3/f 1°, 3/g, 3/m 2°, 3/n, 22/a, 22/f, 39/a, 42/1b, 52/c;
-a. : 3/h, 3/o
-18. n.t. : 2d 8°, 2f, 3e, 3m 2.2°-2.3°, 9/1c-d, 9/2d, 10/2a 1°-2°, 10/2b 1°, 10/2c 1°, 10/2d 1°, 10/2e 1°, 10/2f 1°-2°, 10/2g 1°, 10/2h, 10/5, 16
-19. a. : 3/k
-20. n. : 9/3;
-n.t. : 2/a, 2/e, 3/e, 6/b, 12/3, 25/a, 25/b, 25/d, 26/f 2°, 27/a, 52/a, 53B;
-a. : 26/g, 38
 
 18.09.1989
 11.10.1989
@@ -1479,6 +1452,20 @@ a. : 26/g, 38
 10.06.1991
 
 20.06.1991
+
+7. n. : 2/b in fine, 3/q, ( d. : 25/c
+25/d) 25c;
+n.t. : 21 phr. 2, 31/a 2°, 42/1;
+a. : 25/a phr. 2
+8. n. : 24/3-4;
+n.t. : 2/a-c, 3, 5, 7/1, 8/1, 9, 10/1, 11-12, 13/1, 13/3, 14/1, 15-19, 22-23, 24/1,
+25/a-b, 26-29, 31-32, 34-36, 39-42, 44,
+51-52, 54;
+a. : 45/2;
+n.t. : 6
+9. n. : 52/j; n.t. : 5/b, 11, 17/c-d, 23, 24/4
+10. n.t. : dénomination du département (1)
+11. n. : 53B
 
 18.12.1991
 
@@ -1521,4 +1508,27 @@ a. : 26/g, 38
 15.05.2005
 01.02.2006
 
+28.02.2006
+
+28.02.2006
+
 Modifications et commentaires :
+
+12. n. : 5/f, (d. : 10/1-4
+10/2-5) 10/1, 24/1f, 36/1c;
+n.t. : 2, 3/m, 6/c, 9/2c, 10/2, 15, 17, 25/b, 25/d, 26, 27/a, 28/a, 29, 32/a, 42/2, 44, 51/c, 53A/1;
+a. : 46/1
+13. n. : 12/3-5
+14. n.t. : 3/j, 46/2
+15. n.t. : 3/a, 3/k, 3/m 2.1°, 8, 29/b, 42/1b;
+a. : 2/b 11°, 21, 29/f
+16. n.t. : 24/1e, 28/a, 29
+17. n. : 31/c;
+n.t. : 2, 3/a-c, 3/f 1°, 3/g, 3/m 2°, 3/n, 22/a, 22/f, 39/a, 42/1b, 52/c;
+a. : 3/h, 3/o
+18. n.t. : 2d 8°, 2f, 3e, 3m 2.2°-2.3°, 9/1c-d, 9/2d, 10/2a 1°-2°, 10/2b 1°, 10/2c 1°, 10/2d 1°, 10/2e 1°, 10/2f 1°-2°, 10/2g 1°, 10/2h, 10/5, 16
+19. a. : 3/k
+20. n. : 9/3;
+n.t. : 2/a, 2/e, 3/e, 6/b, 12/3, 25/a, 25/b, 25/d, 26/f 2°, 27/a, 52/a, 53B;
+a. : 26/g, 38
+21. n.t. : rectification selon 7C/1, B 2 05 (1)
