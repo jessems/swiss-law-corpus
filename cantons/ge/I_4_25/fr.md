@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 4 25"
 title: "Loi destinée à assurer la construction de logements salubres et économiques"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/175467/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/175470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31428"
 format: "pdf"
 ---
 
 Loi(4) destinée à assurer la construction de
 logements salubres et économiques(3)
+(LCLSE)
 
 I 4 25
 
@@ -56,7 +57,7 @@ Art. 7
 crise consécutive à la guerre et des dispositions des ordonnances et arrêtés d'exécution fédéraux et cantonaux, il est accordé aux administrations publiques intéressées une
 hypothèque légale, en garantie du remboursement des subventions officielles versées par elles.
 2 Dès que le montant des subventions a été arrêté, cette hypothèque légale doit être inscrite au registre foncier sur l'immeuble qui bénéficie des subventions, sur la seule réquisition du
-département des constructions et des technologies de l'information.
+département des constructions et des technologies de l'information.(10)
 3 Elle est prise au profit de l'Etat de Genève seul, pour la totalité des subventions versées par les pouvoirs publics.
 4 La créance éventuelle des administrations publiques n'est pas productive d'intérêts tant que les conditions entraînant l'obligation de rembourser ne sont pas réalisées.
 5 Dès que ces conditions sont considérées comme réalisées, la créance garantie devient exigible et porte intérêt au taux de 5%.
@@ -89,18 +90,24 @@ Entrée en vigueur
 01.04.1959
 
 25.03.1960
+
+06.05.1960
+
 05.10.1962
 26.09.1969
+
+16.11.1962
+08.11.1969
+
 07.05.1981
 28.04.1994
 22.09.2000
+28.02.2006
 
-06.05.1960
-16.11.1962
-08.11.1969
 01.01.1982
 25.06.1994
 01.01.2001
+28.02.2006
 
 Modifications :
 1. n. : 6/2; n.t. : 3/1
@@ -109,9 +116,14 @@ Modifications :
 n.t. : intitulé de la loi, préambule;
 a. : 1-2, 6
 Création du RSG
-4. n.t. : «arrêté législatif»«loi»
+4. n.t. : «arrêté législatif»
 5. n. : 5/2, 6
-6. n. : (d. : 3/4-53/6-7) 3/4-5
+
+«loi»
+
+6. n. : (d. : 3/4-5
+3/6-7) 3/4-5
 7. n.t. : 6/2
 8. n.t. : dénomination du département (7/2)
 9. n.t. : 4/1
+10. n.t. : rectification selon 7C/1, B 2 05 (7)
