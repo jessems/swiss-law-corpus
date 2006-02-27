@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 2 30.08"
 title: "Règlement de la commission consultative sur les questions énergétiques"
 lang: "fr"
-version: "2002-06-20"
-source: "https://www.lexfind.ch/tolv/178185/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178188/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31680"
 format: "pdf"
 ---
 
 Règlement de la commission consultative sur les
 questions énergétiques
+(RCCQE)
 
 L 2 30.08
 
@@ -24,13 +25,13 @@ vu la loi sur l'énergie, du 18 septembre 1986;
 vu le règlement d'application de la loi sur l'énergie, du 31 août 1988,
 arrête :
 Art. 1 (2) Institution
-Il est constitué une commission consultative sur les questions énergétiques, rattachée au département du territoire (ci-après : la commission).
+Il est constitué une commission consultative sur les questions énergétiques, rattachée au département du territoire (5) (ci-après : la commission).
 Art. 2 Compétences
 En vue de favoriser la concertation entre les milieux intéressés, la commission est chargée d'émettre des avis ou de formuler des propositions à l'intention du Conseil d'Etat sur les
 questions relatives à la politique cantonale de l'énergie. Elle est en partie chargée d'examiner le projet de conception cantonale en matière d'énergie.
 Art. 3 (1) Composition
 La commission se compose :
-a) du conseiller d'Etat chargé du département du territoire; (2)
+a) du conseiller d'Etat chargé du département du territoire; (5)
 b) d'un membre de chaque parti politique représenté au Grand Conseil et désigné par ce dernier; (2)
 c) du président des Services industriels de Genève; (2)
 d) de 2 représentants d'exécutifs communaux proposés par l'Association des communes genevoises; (2)
@@ -43,7 +44,7 @@ associations et organisations professionnelles intéressés.(4)
 2 La durée de leurs fonctions correspond à la législature du Grand Conseil.
 3 En cas de démission ou de vacances, il est procédé à leur remplacement conformément à la procédure prévue à l'alinéa 1.
 Art. 5 Présidence et secrétariat
-1 La commission est présidée par le conseiller d'Etat chargé du département du territoire; (2)
+1 La commission est présidée par le conseiller d'Etat chargé du département du territoire. (5)
 2 Elle désigne un vice-président, choisi parmi ses membres.
 3 Le délégué à l'énergie assiste aux séances avec voix consultative.
 4 Le service cantonal de l'énergie assure le secrétariat de la commission. (3)
@@ -73,16 +74,23 @@ Entrée en vigueur
 
 22.12.1993
 29.04.1998
-14.02.2001
-12.06.2002
 
 06.01.1994
 07.05.1998
+
+14.02.2001
+12.06.2002
+28.02.2006
+
 01.07.2001
 20.06.2002
+28.02.2006
 
 Modifications :
 1. n.t. : 1, 3, 5/1, 5/4
-2. n.t. : 1, 5/1; a. : 3/b-d (d. : 3/e-i3/b-f)
+2. n.t. : 1, 5/1; a. : 3/b-d (d. : 3/e-i
 3. n.t. : 5/4
 4. n. : 3/g; n.t. : 4/1
+5. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 5)
+
+3/b-f)
