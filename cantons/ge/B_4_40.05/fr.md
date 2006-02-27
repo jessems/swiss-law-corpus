@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "B 4 40.05"
 title: "Règlement sur les émoluments requis pour les prestations de l'office cantonal de la statistique"
 lang: "fr"
-version: "1993-07-01"
-source: "https://www.lexfind.ch/tolv/177852/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177854/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31647"
 format: "pdf"
 ---
 
 Règlement sur les émoluments requis pour les
 prestations de l'office cantonal de la statistique(1)
+(REmStat)
 
 B 4 40.05
 
@@ -50,7 +51,7 @@ Si le montant estimé des prestations dépasse 200 F, un devis écrit peut être
 Art. 5 (1) Avance
 L'office peut, pour de justes motifs, notamment lorsque l'assujetti est domicilié hors de Suisse ou en cas d'arriéré, exiger de l'assujetti une avance appropriée.
 Art. 6 Recours
-1 La décision d'émolument peut être déférée par l'assujetti dans les 30 jours au département des finances.
+1 La décision d'émolument peut être déférée par l'assujetti dans les 30 jours au département des finances. (2)
 2 Les dispositions de la loi sur la procédure administrative cantonale, du 12 septembre 1985, sont applicables.
 Art. 7 Echéance
 1 L'émolument est échu :
@@ -103,7 +104,7 @@ d'Etat, par l'administration cantonale, celle de la Ville de Genève ou une rég
 b) si le destinataire a fourni volontairement un travail, sans être rémunéré, lors d'un relevé statistique;
 c) s'il existe un accord de réciprocité.
 
-Chapitre IV Disposition finale
+Chapitre IV Dispositions finales et transitoires
 Art. 20 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1992.
 
@@ -113,7 +114,7 @@ Intitulé
 
 B 4 40.05
 
-R sur les émoluments requis pour les prestations de l'office cantonal de la statistique
+R sur les émoluments requis pour les prestations de l’office cantonal de la statistique
 
 Date d'adoption
 
@@ -127,6 +128,11 @@ Entrée en vigueur
 
 01.07.1993
 
+28.02.2006
+
+28.02.2006
+
 Modifications :
 1. n. : 2°cons.;
 n.t. : référence du règlement (anc. F 2 12,5), intitulé du règlement, 1/1, 1/3a, 3, 5, 8, 9 phr. 1, 10/2, 16/c, 18, 19 phr. 1
+2. n.t. : rectification selon 7C/1, B 2 05 (6)
