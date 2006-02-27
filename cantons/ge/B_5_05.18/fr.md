@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.18"
 title: "Règlement fixant le statut des membres du personnel exerçant des fonctions manuelles aux départements des constructions et des technologies de l'information et du territoire"
 lang: "fr"
-version: "1998-11-12"
-source: "https://www.lexfind.ch/tolv/172859/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/172864/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31182"
 format: "pdf"
 ---
@@ -12,7 +12,8 @@ format: "pdf"
 Règlement fixant le statut des membres du
 personnel exerçant des fonctions manuelles aux
 départements des constructions et des
-technologies de l'information et du territoire
+technologies de l'information et du territoire(10)
+(RStFM)
 
 B 5 05.18
 
@@ -21,13 +22,13 @@ du 21 juin 1976
 (Entrée en vigueur : 1 er juillet 1976)
 
 Le CONSEIL D'ETAT de la République et canton de Genève
-arrête : :
+arrête :
 
 Chapitre I Généralités
 Art. 1 (9) Champ d'application
 1 Les membres du personnel exerçant des fonctions manuelles (groupe VI du catalogue des définitions de fonctions) - au service voirie et nettoiement canton du département des
-constructions et des technologies de l'information - aux services du traitement des eaux, du fonds cantonal d'assainissement des eaux et à l'usine des Cheneviers du département du
-territoire, ci-après : les membres du personnel, sont soumis aux dispositions de la loi générale relative au personnel de l'administration cantonale et des établissements publics
+constructions et des technologies de l'information (10) - aux services du traitement des eaux, du fonds cantonal d'assainissement des eaux et à l'usine des Cheneviers du département
+du territoire(10) (ci-après : les membres du personnel) sont soumis aux dispositions de la loi générale relative au personnel de l'administration cantonale et des établissements publics
 médicaux, du 4 décembre 1997, et à titre de dispositions spéciales au présent règlement.
 2 Les membres du personnel dont la fonction est située au-dessus de la classe 13 de l'échelle des traitements ne sont pas soumis aux dispositions du chapitre III du présent règlement.
 
@@ -131,7 +132,7 @@ et jours fériés
 Le panier (nuit
 et week-end)
 
-= 2,4 unités.(6)
+= 2,4 unités. (6)
 
 Chapitre IV Dispositions particulières
 Art. 5 Horaires
@@ -148,6 +149,7 @@ Art. 7 Vêtements de travail et uniforme
 2 Il peut prescrire le port d'un uniforme, d'une pièce d'uniforme ou d'un insigne qu'il fournit.
 3 Les membres du personnel sont tenus de porter pendant leur travail les vêtements fournis par le département compétent.
 Art. 8 Vestiaires
+
 1 Les membres du personnel disposent de vestiaires et de locaux aménagés de façon à leur permettre la préparation de leurs repas.
 2 Ces locaux sont entretenus par les membres du personnel, pendant les heures de travail.
 
@@ -160,8 +162,8 @@ fonctions manuelles dans les départements intéressés. A cet effet, elle propo
 Art. 11(9) Composition
 1 La commission paritaire est composée d'un président et de 12 membres titulaires, soit 6 représentants du Conseil d'Etat et 6 représentants des membres du personnel.
 2 Chaque membre titulaire a un suppléant qui ne peut siéger qu'en l'absence du titulaire.
-3 La commission paritaire est présidée par un fonctionnaire rattaché à un autre département que le département des constructions et des technologies de l'information ou le
-département du territoire; le président et son suppléant sont désignés par le Conseil d'Etat.
+3 La commission paritaire est présidée par un fonctionnaire rattaché à un autre département que le département des constructions et des technologies de l'information (10) ou le
+département du territoire;(10) le président et son suppléant sont désignés par le Conseil d'Etat.
 4 Les membres de la commission paritaire sont choisis au sein de l'administration.
 5 Le secrétariat de la commission est assuré par l'office du personnel.
 Art. 12 Congé
@@ -173,7 +175,7 @@ Art. 13 Durée - Désignation - Election
 groupements.
 4 La commission paritaire se réunit, au moins une fois par semestre, sur convocation du président ou, en tout temps, sur demande de la moitié de ses membres.
 
-Chapitre VI Dispositions finales
+Chapitre VI Dispositions finales et transitoires
 Art. 14 Clause abrogatoire
 Sont abrogés :
 a) le règlement fixant le statut du personnel ouvrier du département des travaux publics, du 28 décembre 1956;
@@ -181,7 +183,7 @@ b) le règlement fixant le statut des fonctionnaires de l'aéroport de Genève-C
 Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er juillet 1976, à l'exception du chapitre III qui entre en vigueur à titre d'essai pendant un an et avec effet rétroactif au 1 er janvier 1976.
 Art. 16 Dispositions transitoires
-Personnel du département des constructions et des technologies de l'information
+Personnel du département des constructions et des technologies de l'information (10)
 
 1 Pour les membres du personnel en fonction avant le 1 er juillet 1976, la limite d'âge est fixée à 62 ans révolus. Toutefois, par décision prise par le département concerné dans chaque
 cas particulier, cette limite d'âge peut être abaissée à 60 ans révolus pour les membres du personnel pouvant bénéficier d'une pension de retraite.(9)
@@ -199,7 +201,7 @@ Intitulé
 B 5 05.18
 
 R fixant le statut des membres du personnel exerçant des fonctions manuelles aux départements des
-constructions et des technologies de l'information et du territoire
+constructions et des technologies de l’information et du territoire
 
 Date
 d'adoption
@@ -220,6 +222,7 @@ vigueur
 22.12.1993
 17.09.1997
 04.11.1998
+28.02.2006
 
 29.05.1980
 27.11.1980
@@ -230,6 +233,7 @@ vigueur
 01.01.1994
 02.10.1997
 12.11.1998
+28.02.2006
 
 Modifications :
 1. n.t. : 16/2
@@ -241,3 +245,4 @@ Modifications :
 7. n.t. : dénomination du département (intitulé du règlement, 1/1, 16 sous-note, 16/1)
 8. n.t. : 2/2
 9. n.t. : intitulé du règlement, 1, 11, 16/1-2
+10. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1, 11, 16)
