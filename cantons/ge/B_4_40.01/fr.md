@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "B 4 40.01"
 title: "Règlement d'exécution de la loi sur la statistique publique cantonale"
 lang: "fr"
-version: "2002-03-01"
-source: "https://www.lexfind.ch/tolv/178477/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31708"
 format: "pdf"
 ---
 
 Règlement d'exécution de la loi sur la statistique
 publique cantonale
+(RStat)
 
 B 4 40.01
 
@@ -25,7 +26,7 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 Définitions
 1 Au sens de la loi, on entend par :
-a) activités statistiques : l'ensemble des étapes de la production de l'information statistique ainsi que les mesures d'accompagnement et les prestations qui lui sont liées, à savoir,
+a) activités statistiques : l'ensemble des étapes de la production de l'information statistique ainsi que les mesures d'accompagnement et les prestations qui lui sont liées, à savoir
 les travaux de conception, d'organisation, de collecte, de contrôle, de traitement, de documentation, d'analyse, de diffusion et d'archivage de l'information statistique publique
 cantonale; ces travaux sont notamment :
 1° l'exploitation à des fins statistiques de données administratives,
@@ -72,7 +73,7 @@ b) l'élaboration de données comptables;
 c) la conduite d'enquêtes destinées à connaître l'opinion, les besoins ou les intentions d'usagers ou de bénéficiaires de prestations ou d'équipements publics.
 Art. 2 Autorité compétente
 1 L'office cantonal de la statistique (ci-après : office) est l'autorité compétente chargée de l'application de la loi et du présent règlement.
-2 L'office est rattaché au département des finances.
+2 L'office est rattaché au département des finances. (2)
 Art. 3 Activités confiées à des tiers
 Lorsque des activités statistiques sont confiées à des tiers, le mandataire doit respecter les dispositions prévues par le présent règlement.
 Art. 4 Activités réalisées pour la Confédération ou des organisations internationales
@@ -100,7 +101,9 @@ leur participation leur est indiqué.
 secret statistique.
 3 Des personnes de confiance peuvent être appelées à répondre aux questions à la place d'une personne sélectionnée se trouvant dans l'incapacité de répondre. Les noms et adresses
 de ces personnes-là sont éliminés des documents d'enquête.
-4 L'interrogation des personnes qui vivent dans des ménages collectifs (homes, internats, hôpitaux, pensions, hôtels ou autres institutions analogues) et qui ne peuvent répondre ellesmêmes se fera selon une procédure choisie en accord avec la direction.
+4 L'interrogation des personnes qui vivent dans des ménages collectifs (homes, internats, hôpitaux, pensions, hôtels ou autres institutions analogues) et qui ne peuvent répondre elles-
+
+mêmes se fera selon une procédure choisie en accord avec la direction.
 5 Dans la règle, pour les ménages collectifs, les questionnaires ne portent pas les noms et prénoms des personnes interrogées.
 
 Chapitre III Organisation de la statistique cantonale
@@ -182,7 +185,7 @@ Art. 15 Institution
 1 Il est institué un conseil de la statistique cantonale (ci-après : conseil de la statistique), à caractère consultatif, comprenant au maximum 30 membres. Le conseil de la statistique est
 chargé de traiter des questions de principe et de politique générale concernant la statistique publique cantonale et d'assurer une concertation permanente entre ses divers
 partenaires. (1)
-2 Rattaché au département des finances dont dépend l'office, le conseil réunit des représentants des principaux partenaires de la statistique publique cantonale, à savoir notamment
+2 Rattaché au département des finances (2) dont dépend l'office, le conseil réunit des représentants des principaux partenaires de la statistique publique cantonale, à savoir notamment
 les départements intéressés, les communes, l'université et la recherche, les milieux économiques, les partenaires sociaux et les consommateurs.
 Art. 16 Mission
 1 Le conseil de la statistique a notamment pour mission de :
@@ -190,10 +193,10 @@ a) participer à la formulation des besoins généraux à satisfaire en matière
 b) donner des avis sur l'état de la statistique cantonale et contribuer à la réflexion prospective dans le domaine de l'information statistique;
 c) proposer des lignes directrices et aider à fixer les principales orientations pour la préparation du programme pluriannuel de développement de la statistique cantonale;
 d) émettre des recommandations pour la réalisation de projets et d'activités statistiques;
+
 e) donner des avis concernant des projets de relevés statistiques qui pourraient porter sur des faits relevant de la sphère intime;
 f) proposer des recommandations relatives à la diffusion de résultats statistiques;
 g) faire toute autre proposition en vue du développement et de l'amélioration de la statistique cantonale.
-
 Art. 17 Composition
 1 Le conseil de la statistique comprend :
 a) 2 représentants de l'office, dont son directeur;
@@ -259,7 +262,7 @@ Intitulé
 
 B 4 40.01
 
-R d'exécution de la loi sur la statistique publique cantonale
+R d’exécution de la loi sur la statistique publique cantonale
 
 Date d'adoption
 
@@ -270,8 +273,11 @@ Entrée en vigueur
 01.07.1993
 
 19.12.2001
+28.02.2006
 
 01.03.2002
+28.02.2006
 
 Modifications :
 1. n.t. : 15/1, 17/1
+2. n.t. : rectification selon 7C/1, B 2 05 (2, 15)
