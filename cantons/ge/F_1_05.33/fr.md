@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 1 05.33"
 title: "Convention relative aux attributions de police des agents municipaux de la Ville de Genève"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/173674/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/173677/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31264"
 format: "pdf"
 ---
 
 Convention relative aux attributions de police des
 agents municipaux de la Ville de Genève
+(CAPAMV)
 
 F 1 05.33
 
@@ -46,9 +47,9 @@ passée entre l'Etat de Genève et les communes de Bernex, Confignon, Genève, L
 Art. 2 Subordination, uniforme
 1 Pour leur travail, les agents municipaux restent placés sous les ordres de leurs chefs et sous la surveillance du Conseil administratif.
 2 Ils exercent leurs fonctions sans arme et, sauf cas exceptionnel, en uniforme. Le modèle de celui-ci est choisi par l'autorité communale en accord avec le département des
-institutions.
+institutions.(3)
 Art. 3 Instructions
-Les instructions des départements des institutions, des constructions et des technologies de l'information, des finances et du territoire, ainsi que du chef de la police, concernant
+Les instructions des départements des institutions, (3) des constructions et des technologies de l'information, (3) des finances et du territoire,(3) ainsi que du chef de la police, concernant
 l'application des dispositions visées aux articles 4 à 7, de même que les prescriptions applicables aux contraventions, doivent être observées par les agents municipaux.
 Art. 4 Compétence matérielle
 Droit cantonal
@@ -77,8 +78,8 @@ a) articles 27, alinéa 1, 32, alinéa 1, 43, alinéas 1 et 2, 46, alinéa 4, et
 b) article 19, alinéa 2, lettre g (pour cette disposition y compris devant les accès aux marchés, à la halle de Rive, aux emplacements de stationnement du centre sportif des
 Vernets et des stades de la Ville de Genève, y compris le centre sportif de Vessy, ainsi que devant les entrées des promenades, jardins et parcs publics, des cimetières, des
 centres de protection civile, des locaux du service du feu et des préaux des écoles de la Ville de Genève), et alinéa 4, ainsi que les articles 20, alinéa 1 (pour les cycles et
-cyclomoteurs exclusivement), 33, lettres d et g, 41, alinéa 1, lettre b, 50, alinéas 1 et 2, 59 et 71, alinéa 1, de l'ordonnance sur les règles de la circulation routière (OCR), du 13
-novembre 1962 (RS 741.11);
+cyclomoteurs exclusivement), 33, lettres d et g, 41, alinéa 1, lettre b, 50, alinéas 1 et 2, 59 et 71, alinéa 1, de l'ordonnance sur les règles de la circulation routière (OCR), du
+13 novembre 1962 (RS 741.11);
 c) articles 18, alinéas 1, 3 et 4, 19, alinéas 1 et 3, 30, alinéas 1 et 2, 48, alinéas 1 et 6 à 8, 63, alinéa 3, 66, alinéas 1 à 3, 67, alinéa 1, lettre a, et 79, alinéas 1 et 4 à 6, de
 l'ordonnance sur la signalisation routière (OSR), du 5 septembre 1979 (RS 741.21).
 Art. 7 Amendes d'ordre
@@ -86,11 +87,11 @@ Pour poursuivre les infractions réprimées par des amendes d'ordre aux disposit
 d'exécution énumérées aux articles 5 et 6, les agents municipaux sont compétents pour percevoir lesdites amendes, conformément à la loi fédérale sur les amendes d'ordre infligées
 aux usagers de la route (LAO), du 24 juin 1970 (RS 741.03), et à l'ordonnance sur les amendes d'ordre infligées aux usagers de la route (OAO), du 22 mars 1972 (RS 741.031).
 Art. 8 Différend
-Le département des institutions règle d'un commun accord avec le conseiller administratif délégué tout différend relatif à l'application de la présente convention.
+Le département des institutions (3) règle d'un commun accord avec le conseiller administratif délégué tout différend relatif à l'application de la présente convention.
 Art. 9 Clause abrogatoire
 La présente convention abroge la convention signée le 19 décembre 1953.
 Art. 10 Entrée en vigueur
-1 La date d'entrée en vigueur de la présente convention est fixée d'un commun accord entre le département des institutions et le conseiller administratif délégué.
+1 La date d'entrée en vigueur de la présente convention est fixée d'un commun accord entre le département des institutions (3) et le conseiller administratif délégué.
 2 La présente convention est valable une année à compter de son entrée en vigueur et se renouvelle annuellement par tacite reconduction si l'une des parties ne la dénonce pas 3
 mois avant son échéance.
 
@@ -112,10 +113,13 @@ Entrée en vigueur
 
 20.12.1989
 22.12.1993
+28.02.2006
 
 30.12.1989
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : dénomination du département (3)
 2. n.t. : dénomination du département (2/2, 3, 8, 10/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (2, 3, 8, 10)
