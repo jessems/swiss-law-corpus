@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "M 2 60.06"
 title: "Règlement concernant l'emploi de produits toxiques pour la protection des végétaux"
 lang: "fr"
-version: "1994-10-27"
-source: "https://www.lexfind.ch/tolv/170386/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/170389/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30937"
 format: "pdf"
 ---
 
 Règlement concernant l'emploi de produits
 toxiques pour la protection des végétaux
+(RPTV)
 
 M 2 60.06
 
@@ -41,7 +42,7 @@ e) les quantités de bouillies doivent être préparées de façon qu'il en rest
 éliminés loin de tout point d'eau et loin de tout drainage; leur rejet ne doit pas former de flaques sur le terrain;
 f) les restes de fongicides et d'insecticides doivent être répandus sur les terrains de cultures et les restes d'herbicides sur les bordures ou les chemins;
 g) les appareils doivent être lavés et rincés minutieusement après leur emploi; les emballages doivent être livrés pour leur destruction à la direction de l'assainissement dépendant
-du département du territoire.(4)
+du département du territoire.(5)
 Art. 4 Fournisseurs
 Le fournisseur est tenu, sur demande, de reprendre gratuitement les restes de produits toxiques qu'il a vendus dans le commerce de détail et que le possesseur ne veut plus détenir ou
 qu'il ne peut plus détenir.
@@ -58,7 +59,7 @@ parasitaires dangereux.
 Art. 7 Sanctions
 Tout contrevenant aux dispositions du présent règlement est passible des peines prévues à l'articles 41 de l'ordonnance fédérale sur la protection des végétaux, du 5 mars 1962.
 Art. 8 Autorité
-Le département du territoire est chargé de l'exécution du présent règlement.
+Le département du territoire (5) est chargé de l'exécution du présent règlement.
 Art. 9 Clause abrogatoire
 Le règlement concernant l'emploi de produits toxiques dans la production végétale, du 13 décembre 1972, est abrogé.
 
@@ -68,7 +69,7 @@ Intitulé
 
 M 2 60.06
 
-R concernant l'emploi de produits toxiques pour la protection des végétaux
+R concernant l’emploi de produits toxiques pour la protection des végétaux
 
 Date d'adoption
 
@@ -82,14 +83,17 @@ Entrée en vigueur
 20.12.1989
 22.12.1993
 19.10.1994
+28.02.2006
 
 20.12.1983
 30.12.1989
 01.01.1994
 27.10.1994
+28.02.2006
 
 Modifications :
 1. n.t. : 2°cons.
 2. n.t. : dénomination du département (8)
 3. n.t. : dénomination du département (8)
 4. n.t. : 3/g
+5. n.t. : rectification selon 7C/1, B 2 05 (3, 8)
