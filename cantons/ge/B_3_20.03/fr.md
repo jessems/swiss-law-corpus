@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 20.03"
 title: "Règlement relatif à la signature des actes authentiques et autres actes concernant le domaine immobilier"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/174832/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/174834/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31363"
 format: "pdf"
 ---
@@ -27,8 +27,8 @@ auxquels l'Etat de Genève est partie.
 Art. 2 Plans
 Le chancelier d'Etat, son secrétaire général ou un juriste de la chancellerie d'Etat est habilité à certifier conformes les plans déposés en annexe aux actes du Conseil d'Etat.
 Art. 3 Actes divers
-Le conseiller d'Etat chargé du département de l'aménagement, de l'équipement et du logement, son secrétaire général, des secrétaires adjoints ou des juristes de ce département sont
-délégués pour, au nom de l'Etat de Genève, signer tous les actes portant :(1)
+Le conseiller d'Etat chargé du département des constructions et des technologies de l'information, (3) son secrétaire général, des secrétaires adjoints ou des juristes de ce département
+sont délégués pour, au nom de l'Etat de Genève, signer tous les actes portant : (1)
 a) acquisition et affectation de parcelles au domaine public cantonal;
 b) désaffectation et cession d'emprises du domaine public cantonal, dans les limites de l'article 10 de la loi sur les routes, du 28 avril 1967;
 c) cession de parcelles de l'Etat de Genève au domaine public communal;
@@ -67,9 +67,14 @@ Entrée en vigueur
 18.07.1985
 01.01.1994
 
+28.02.2006
+
+28.02.2006
+
 Modifications :
 1. n.t. : 3 phr. 1
 2. n.t. : dénomination du département
 (3 phr. 1)
+3. n.t. : rectification selon 7C/1, B 2 05 (3)
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
