@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 lang: "fr"
-version: "2006-02-14"
-source: "https://www.lexfind.ch/tolv/177390/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177391/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31598"
 format: "pdf"
 ---
@@ -211,7 +211,7 @@ le mandat n'est pas renouvelable.
 4 Les membres de la commission ne peuvent être simultanément membres des conseils d'administration. (19)
 5 Un magistrat ou ancien magistrat du pouvoir judiciaire préside la commission. (20)
 Art. 17B(4) Secrétariat
-Le secrétariat est assuré par un juriste du département de l'action sociale et de la santé. (18)
+Le secrétariat est assuré par un juriste du département de l'économie et de la santé. (29)
 Art. 17C(4) Compétences
 1 La commission examine, en vue de formuler des préavis, des affaires se rapportant aux activités médicales se déroulant à l'intérieur des établissements. (24)
 2 Elle est chargée d'examiner les réclamations relatives à la nature et à la qualité des activités médicales, à l'exclusion de tout problème administratif, financier ou, d'une manière
@@ -253,7 +253,7 @@ Art. 19(19) Organisation
 règle, aux départements de la section clinique de la faculté de médecine. Ils sont énumérés dans le règlement mentionné à l'alinéa 1.
 Art. 20(14) Composition
 1 L'établissement est géré par un conseil d'administration composé de :
-a) le conseiller d'Etat chargé du département compétent, qui le préside;
+a) le conseiller d'Etat chargé du département compétent; (28)
 b) 1 membre par parti politique représenté au Grand Conseil, désigné par celui-ci;
 c) 6 membres désignés par le Conseil d'Etat;
 d) 2 membres désignés par le Conseil d'Etat, sur proposition :
@@ -262,15 +262,17 @@ d) 2 membres désignés par le Conseil d'Etat, sur proposition :
 e) le président de l'Association des médecins du canton de Genève;
 f) le président de la Fédération genevoise des caisses-maladie;
 g) 3 membres élus par le personnel. (19)
-2 Les administrateurs visés à l'alinéa 1, lettres a, b et c, doivent être de nationalité suisse. (19)
-3 Les administrateurs désignés par le personnel ne sont pas soumis à l'obligation d'être suisses. Ils doivent être choisis au sein du personnel ayant droit de vote, conformément à
-l'alinéa 5.
+2 Le conseil d'Etat désigne le président du conseil d'administration; il le choisit pour la durée de quatre ans parmi les membres de ce conseil. Il peut le reconduire deux fois. Un
+conseiller d'Etat ne peut occuper ce poste. (28)
 
-4 Ils sont élus au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le Conseil national, à l'exception de la disposition
-concernant le cumul.
-5 Ont le droit de vote pour élire ces 3 administrateurs, les membres du personnel nommés ou qui ont, au 31 décembre de l'année qui précède l'élection, accompli sans discontinuer leur
-période probatoire, et qui doivent au moins la moitié de leur temps à leur fonction.
-6 Les délégués du personnel et les médecins-chefs de services perdent leur qualité d'administrateur s'ils cessent leur activité dans les services de l'hôpital.
+3 Les administrateurs visés à l'alinéa 1, lettres a, b et c, doivent être de nationalité suisse. (28)
+4 Les administrateurs désignés par le personnel ne sont pas soumis à l'obligation d'être suisses. Ils doivent être choisis au sein du personnel ayant droit de vote, conformément à
+l'alinéa 5.(28)
+5 Ils sont élus au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le Conseil national, à l'exception de la disposition
+concernant le cumul.(28)
+6 Ont le droit de vote pour élire ces 3 administrateurs, les membres du personnel nommés ou qui ont, au 31 décembre de l'année qui précède l'élection, accompli sans discontinuer leur
+période probatoire, et qui doivent au moins la moitié de leur temps à leur fonction.(28)
+7 Les délégués du personnel et les médecins-chefs de services perdent leur qualité d'administrateur s'ils cessent leur activité dans les services de l'hôpital. (28)
 Art. 20A(19) Comité de direction
 1 Les Hôpitaux universitaires de Genève sont dirigés par un comité de direction, de 9 membres au maximum, comprenant les membres de la direction générale, de la direction
 médicale, de la direction des soins et le doyen de la faculté de médecine.
@@ -343,10 +345,10 @@ période probatoire, et qui doivent au moins la moitié de leur temps à leur fo
 6 Les délégués du personnel perdent leur qualité d'administrateur s'ils cessent leur activité dans les services des cliniques de Joli-Mont et de Montana.
 Art. 35(6) Direction
 1 Les directeurs des cliniques sont responsables de la bonne marche de l'établissement, à l'exception des questions médicales dont la responsabilité incombe aux médecins-chefs.
+
 2 Ils assistent avec voix consultative aux séances du conseil d'administration. (19)
 Art. 35A(6) Gestion des biens de la fondation dissoute du sanatorium genevois de Montana
 1 La gestion des biens propres de la fondation du sanatorium genevois de Montana, dissoute sans liquidation par reprise des biens par l'Etat, est confiée aux cliniques genevoises de
-
 Joli-Mont et de Montana, dès le 1 er janvier 1985.
 2 Cet établissement reçoit ces biens à leur valeur, selon bilan au 31 décembre 1984, après vérification des comptes par le contrôle financier cantonal.
 
