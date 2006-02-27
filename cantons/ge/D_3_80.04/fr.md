@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "D 3 80.04"
 title: "Règlement d'application de diverses dispositions fiscales fédérales"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/172772/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/172775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31175"
 format: "pdf"
 ---
 
 Règlement d'application de diverses dispositions
 fiscales fédérales
+(RDDFF)
 
 D 3 80.04
 
@@ -93,19 +94,19 @@ Contestation d'une décision
 2 En cas de contestation d'une décision de l'office cantonal de l'impôt anticipé sur le droit au remboursement, la décision sur réclamation est du ressort du directeur général de
 l'administration fiscale cantonale.(18)
 Art. 13(4) Règlement de comptes avec la Confédération
-En application de l'article 57, alinéa 1, LIA, le département des finances (20) adresse à la Confédération le relevé des montants d'impôt anticipé qui ont été remboursés par l'office
 
+En application de l'article 57, alinéa 1, LIA, le département des finances (20) adresse à la Confédération le relevé des montants d'impôt anticipé qui ont été remboursés par l'office
 cantonal de l'impôt anticipé.
 Art. 14(4) Paiement aux contribuables
 La caisse de l'Etat effectue les remboursements en espèces sur l'ordre de l'office cantonal de l'impôt anticipé.
 Art. 15(4) Commission de recours
-La commission cantonale de recours en matière d'impôts cantonaux et communaux instituée par les articles 353 à 357 de la loi générale sur les contributions publiques fonctionne
-comme commission cantonale de recours, au sens de l'article 35, alinéa 2, LIA.
+La commission cantonale de recours en matière d'impôts cantonaux et communaux instituée par les articles 353 à 357 de la loi générale sur les contributions publiques, du 9 novembre
+1887, fonctionne comme commission cantonale de recours, au sens de l'article 35, alinéa 2, LIA.
 Art. 16(4) Imputation sur les impôts cantonaux et communaux
 1 L'imputation de l'impôt anticipé est effectuée :
 a) sur les impôts cantonaux suivants, centimes additionnels compris :
-1° sur le revenu et la fortune des personnes physiques;
-2° sur l'impôt immobilier complémentaire des personnes physiques;
+1° sur le revenu et la fortune des personnes physiques,
+2° sur l'impôt immobilier complémentaire des personnes physiques,
 3° sur la taxe personnelle;
 b) sur les impôts communaux perçus sur le revenu et la fortune des personnes physiques.
 2 L'imputation est effectuée sur le total du bordereau et répartie par l'office cantonal de l'impôt anticipé proportionnellement au montant des impôts cantonaux et communaux visés cidessus.
@@ -117,7 +118,7 @@ Section 1(23) Redevance pour le trafic des poids lourds
 (Loi fédérale concernant une redevance sur le trafic des poids lourds liée aux prestations, du 19 décembre 1997, ci-après : LRPL, et ordonnance fédérale concernant une redevance sur
 le trafic des poids lourds liée aux prestations, du 6 mars 2000, ci-après : ORPL)
 Art. 17A(23) Autorité compétente
-Le département des institutions (ci-après : département) est chargé de l'exécution de la LRPL et de l'ORPL, dans la mesure où celle-ci incombe au canton.
+Le département des institutions (24) (ci-après : département) est chargé de l'exécution de la LRPL et de l'ORPL, dans la mesure où celle-ci incombe au canton.
 Art. 17B(23) Paiement et remboursement de la redevance
 1 Le département perçoit la redevance forfaitaire pour les véhicules qui stationnent sur le territoire du canton, conformément aux articles 30 et 31, ORPL.
 2 Dans les cas visés aux articles 32 et 33, ORPL, le département est compétent pour rembourser la redevance.
@@ -151,7 +152,7 @@ forfaitaire d'impôt, du 22 août 1967.
 Art. 20(6) Compensation avec les impôts cantonaux et communaux des personnes morales
 1 L'imputation forfaitaire d'impôt est également effectuée :
 a) sur les impôts cantonaux suivants, centimes additionnels compris :
-1° sur le bénéfice net et le capital des personnes morales;
+1° sur le bénéfice net et le capital des personnes morales,
 2° sur l'impôt immobilier complémentaire des personnes morales;
 b) sur les impôts communaux perçus sur le bénéfice net et le capital des personnes morales.
 2 L'imputation forfaitaire d'impôt est effectuée sur le total du bordereau et répartie par l'office cantonal de l'impôt anticipé proportionnellement au montant des impôts cantonaux et
@@ -159,7 +160,7 @@ communaux visés ci-dessus.
 [Art. 21, 22] (4)
 Art. 23(2)
 
-Chapitre IV Dispositions finales
+Chapitre IV Dispositions finales et transitoires
 Art. 24 Clause abrogatoire
 Sont abrogés les arrêtés suivants, dont le texte est incorporé dans le présent règlement :
 a) ordonnance cantonale d'application de l'arrêté du Conseil fédéral concernant la perception d'un impôt pour la défense nationale, du 28 février 1941;
@@ -173,7 +174,7 @@ Intitulé
 
 D 3 80.04
 
-R d'application de diverses dispositions fiscales fédérales
+R d’application de diverses dispositions fiscales fédérales
 
 Date d'adoption
 
@@ -233,6 +234,10 @@ Entrée en vigueur
 22.10.1998
 01.01.2001
 
+28.02.2006
+
+28.02.2006
+
 a. approuvé par le département fédéral des finances et des douanes le 24.09.1959
 Modifications :
 1. n.t. : 5/1-2, 5/4, 6 phr.1, 10/a
@@ -261,3 +266,4 @@ a. : 19-22
 22. n.t. : 18
 23. n. : section 1-2 du chap. IIA, 17E;
 n.t. : chap. IIA, 17A-17D
+24. n.t. : rectification selon 7C/1, B 2 05 (17A)
