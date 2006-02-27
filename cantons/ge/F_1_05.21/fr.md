@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.21"
 title: "Règlement relatif à la police de la sécurité internationale"
 lang: "fr"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/171716/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/171717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31062"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ h) des agents.
 Art. 7 Uniforme et armement
 1 Les agents de la police de la sécurité internationale portent un uniforme et sont armés pour leur service.
 2 L'uniforme et l'armement sont fournis aux frais de l'Etat.
-3 Le département des institutions fixe les modalités d'exécution.
+3 Le département des institutions (1) fixe les modalités d'exécution.
 4 Ils peuvent être appelés à effectuer des missions en civil.
 Art. 8 Horaire
 1 L'horaire est fixé par le chef de la police de la sécurité internationale.
@@ -115,10 +115,19 @@ F 1 05.21
 
 R relatif à la police de la sécurité internationale
 
-Modification : néant
-
 Date d'adoption
-16.02.2005
 
 Entrée en vigueur
+
+16.02.2005
+
 01.02.2005
+
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (7)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
