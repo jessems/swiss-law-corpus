@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "H 1 15.03"
 title: "Règlement concernant les garages publics souterrains de l'Etat de Genève"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/171420/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/171424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31034"
 format: "pdf"
 ---
 
 Règlement concernant les garages publics
 souterrains de l'Etat de Genève
+(RGPS)
 
 H 1 15.03
 
@@ -31,13 +32,13 @@ Art. 2 Taxes de stationnement
 Art. 3 Parcomètres
 1 Le contrôle des durées de parcage ainsi que la perception des taxes y relatives sont assurés par des parcomètres (individuels ou collectifs). (2)
 2 Les véhicules doivent être garés conformément aux prescriptions figurant sur les parcomètres.
-3 Le signal « Parcage contre paiement » (N° 4.20 de l'ordonnance sur la signalisation routière [OSR] du 5 septembre 1979), assorti le cas échéant d'une plaque complémentaire portant
-la mention « Parcomètres collectifs », est placé à cet effet.(2)
+3 Le signal « Parcage contre paiement » (N° 4.20 de l'ordonnance sur la signalisation routière [OSR], du 5 septembre 1979), assorti le cas échéant d'une plaque complémentaire
+portant la mention « Parcomètres collectifs », est placé à cet effet. (2)
 Art. 4 Tarifs
 1 Les taxes de stationnement sont, par case de :
 a) tarif normal, du lundi au vendredi de 7 h à 19 h : 1 F par heure;
 b) tarif réduit, du lundi au vendredi de 19 h à 7 h et du vendredi à 19 h au lundi à 7 h, ainsi que pendant les jours fériés : 1 F par tranche de 4 heures;
-c) les tarifs adoptés par le Conseil d'Etat pour les abonnements consentis par le département de l'aménagement, de l'équipement et du logement aux fonctionnaires.
+c) les tarifs adoptés par le Conseil d'Etat pour les abonnements consentis par le département des constructions et des technologies de l'information (5) aux fonctionnaires.
 2 Dès qu'il occupe une case de stationnement, le conducteur doit faire fonctionner le parcomètre en introduisant la monnaie, conformément aux indications figurant sur l'appareil, ou,
 dans le cas d'un parcomètre collectif, placer de façon bien visible, derrière le pare-brise de son véhicule, le ticket délivré par l'appareil contre paiement de la somme correspondant à la
 durée de parcage envisagée.(2)
@@ -53,10 +54,10 @@ réparation de véhicules, cas d'urgence réservés.
 2 En cas d'incendie dans les garages, les usagers doivent se conformer rigoureusement aux indications affichées ainsi qu'aux instructions du personnel. Il faut notamment quitter les
 garages par les escaliers de secours et ne pas sortir les véhicules. L'accès aux garages peut être interdit.
 Art. 6 Compétence
-1 Le département de l'aménagement, de l'équipement et du logement est chargé de l'exploitation et de l'entretien des garages.
-2 Le département de l'intérieur, de l'agriculture et de l'environnement est chargé :
-a) de contrôler le respect des durées de parcage autorisées et la perception des taxes de stationnement et de relever le produit des taxes pour le compte du département de
-l'aménagement, de l'équipement et du logement;
+1 Le département des constructions et des technologies de l'information (5) est chargé de l'exploitation et de l'entretien des garages.
+2 Le département du territoire (5) est chargé :
+a) de contrôler le respect des durées de parcage autorisées et la perception des taxes de stationnement et de relever le produit des taxes pour le compte du département des
+constructions et des technologies de l'information;(5)
 b) de mettre en place la signalisation routière découlant du présent règlement ou, en outre, celle jugée nécessaire au sens de l'article 2 de la loi d'application de la législation
 fédérale sur la circulation routière, du 18 décembre 1987, notamment pour assurer la sécurité, faciliter ou régler la circulation dans les garages (voies d'accès y comprises), ou
 satisfaire à d'autres exigences imposées par les conditions locales.(3)
@@ -74,7 +75,7 @@ Intitulé
 
 H 1 15.03
 
-R concernant les garages publics souterrains de l'Etat de Genève
+R concernant les garages publics souterrains de l’Etat de Genève
 
 Date d'adoption
 
@@ -88,16 +89,17 @@ Entrée en vigueur
 25.07.1984
 31.05.1989
 22.12.1993
+28.02.2006
 
 16.06.1983
 02.08.1984
 08.06.1989
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : 1
 2. n.t. : 3/1, 3/3, 4/2-3, 6/2a
 3. n.t. : 6/2b
 4. n.t. : dénomination du département (4/1c, 6/1, 6/2 phr. 1, 6/2a)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+5. n.t. : rectification selon 7C/1, B 2 05 (4, 6)
