@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 35.01"
 title: "Règlement d'application de la loi sur la coordination, le contrôle et l'octroi de subventions aux institutions genevoises d'éducation spécialisée pour mineurs et jeunes adultes"
 lang: "fr"
-version: "1994-11-10"
-source: "https://www.lexfind.ch/tolv/177477/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31609"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ coordination, le contrôle et l'octroi de
 subventions aux institutions genevoises
 d'éducation spécialisée pour mineurs et jeunes
 adultes
+(RCSIES)
 
 J 6 35.01
 
@@ -84,25 +85,25 @@ Toute demande de subvention doit être formulée avant l'achat ou le début des 
 Art. 9 Subvention à l'acquisition d'un immeuble
 1 L'institution qui sollicite une subvention en vue de l'acquisition d'un immeuble doit, avant l'achat :
 a) requérir le préavis du département;
-b) soumettre au département et au département des constructions et des technologies de l'information la proposition d'achat, les plans détaillés de l'immeuble, ainsi que le plan
-de financement et les budgets d'équipement et d'exploitation.
+b) soumettre au département et au département des constructions et des technologies de l'information (1) la proposition d'achat, les plans détaillés de l'immeuble, ainsi que le
+plan de financement et les budgets d'équipement et d'exploitation.
 2 Sur rapport des départements visés à l'alinéa 1, le Conseil d'Etat décide s'il entend présenter au Grand Conseil un projet de loi portant sur une demande de crédit.
-3 En cas de décision favorable du Conseil d'Etat, le département des constructions et des technologies de l'information prépare, d'entente avec le département, le projet de loi à
+3 En cas de décision favorable du Conseil d'Etat, le département des constructions et des technologies de l'information (1) prépare, d'entente avec le département, le projet de loi à
 l'intention du Conseil d'Etat en vue de son dépôt devant le Grand Conseil.
 Art. 10 Demande de subvention à la construction
 1 A l'appui d'une demande de subvention à la construction, à l'agrandissement ou à la transformation d'un bâtiment, l'institution doit, avant le début des travaux :
 a) requérir le préavis du département;
-b) adresser le programme des travaux envisagés au département et au département des constructions et des technologies de l'information;
+b) adresser le programme des travaux envisagés au département et au département des constructions et des technologies de l'information; (1)
 c) être propriétaire du terrain sur lequel le projet est envisagé ou être au bénéfice soit d'un droit de superficie, soit d'un bail de longue durée ;
+
 d) s'engager à ne pas céder et à ne pas distraire de leur destination les locaux subventionnés.
 2 Sur rapport des départements visés à l'alinéa 1, le Conseil d'Etat décide s'il entend présenter au Grand Conseil un projet de loi portant sur une demande de crédit.
-
-3 En cas de décision favorable du Conseil d'Etat, l'institution soumet au département des constructions et des technologies de l'information les plans détaillés du projet, avec un devis
-estimatif du coût des travaux et le plan de financement y compris l'équipement et l'exploitation. Le département des constructions et des technologies de l'information prépare, d'entente
-avec le département, le projet de loi à l'intention du Conseil d'Etat en vue de son dépôt devant le Grand Conseil.
+3 En cas de décision favorable du Conseil d'Etat, l'institution soumet au département des constructions et des technologies de l'information (1) les plans détaillés du projet, avec un
+devis estimatif du coût des travaux et le plan de financement y compris l'équipement et l'exploitation. Le département des constructions et des technologies de l'information(1) prépare,
+d'entente avec le département, le projet de loi à l'intention du Conseil d'Etat en vue de son dépôt devant le Grand Conseil.
 4 Une fois le crédit voté par le Grand Conseil, la mise au point des plans et l'exécution des travaux se font en collaboration avec le département des constructions et des technologies
-de l'information. La soumission et l'adjudication des travaux ont lieu conformément au règlement concernant la mise en soumission et l'adjudication des travaux publics, des travaux en
-bâtiment et des fournitures qui s'y rapportent par l'Etat de Genève et les corporations et établissements publics cantonaux, du 9 janvier 1985.
+de l'information.(1) La soumission et l'adjudication des travaux ont lieu conformément au règlement concernant la mise en soumission et l'adjudication des travaux publics, des travaux
+en bâtiment et des fournitures qui s'y rapportent par l'Etat de Genève et les corporations et établissements publics cantonaux, du 9 janvier 1985.
 5 L'octroi de l'autorisation de construire est réservé.
 Art. 11 Versement des subventions
 1 La subvention à la construction, à l'agrandissement ou à la transformation d'un bâtiment est versée, une fois votée par le Grand Conseil, au fur et à mesure de l'avancement des
@@ -163,7 +164,7 @@ subventionnées ou non.
 5 Elle préavise l'ouverture, la fermeture ou la modification des institutions en fonction des besoins recensés par le secrétariat.
 6 Elle propose toute investigation ou recherche d'information qui lui paraît utile.
 
-Chapitre IV Disposition finale
+Chapitre IV Dispositions finales et transitoires
 Art. 22 Clause abrogatoire
 Le règlement d'application de la loi sur la coordination, le contrôle et le subventionnement des institutions genevoises d'éducation spécialisée pour mineurs et jeunes adultes, du 11
 septembre 1985, est abrogé.
@@ -174,15 +175,22 @@ Intitulé
 
 J 6 35.01
 
-R d'application de la loi sur la coordination, le contrôle et l'octroi de subventions aux institutions
-genevoises d'éducation spécialisée pour mineurs et jeunes adultes
-
-Modification : néant
+R d’application de la loi sur la coordination, le contrôle et l’octroi de subventions aux institutions
+genevoises d’éducation spécialisée pour mineurs et jeunes adultes
 
 Date
 d'adoption
-02.11.1994
 
 Entrée en
 vigueur
+
+02.11.1994
+
 10.11.1994
+
+28.02.2006
+
+28.02.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (9, 10)
