@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 40.01"
 title: "Règlement d'application de la loi instituant deux fonds pour le développement des énergies renouvelables et les économies d'énergie"
 lang: "fr"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/170259/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/170261/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30925"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'application de la loi instituant deux
 fonds pour le développement des énergies
 renouvelables et les économies d'énergie
+(RFDER)
 
 L 2 40.01
 
@@ -25,7 +26,7 @@ arrête :
 Chapitre I Dispositions communes
 Art. 1 Champ d'application
 1 Le présent règlement fixe la procédure applicable aux objets susceptibles d'être financés par les fonds prévus par la loi instituant deux fonds pour le développement des énergies
-renouvelables et les économies d'énergie (ci-après : la loi), du 20 novembre 1998, ainsi que les modalités de fonctionnement de ceux-ci.
+renouvelables et les économies d'énergie (ci‑après : la loi), du 20 novembre 1998, ainsi que les modalités de fonctionnement de ceux-ci.
 2 Le fonds énergie des collectivités publiques est destiné à des objets présentés par l'Etat, la Ville de Genève ou d'autres communes genevoises.
 3 Le fonds pour le développement des énergies renouvelables et les économies d'énergie est destiné à des objets présentés par des personnes physiques ou morales autres que celles
 mentionnées à l'alinéa précédent, pour autant que leur domicile soit à Genève.
@@ -41,7 +42,7 @@ f) d'encourager la création et le développement d'entreprises œuvrant dans le
 g) d'encourager le savoir-faire, la formation et le perfectionnement professionnel dans le domaine des énergies renouvelables et des économies d'énergie;
 h) de maintenir et de créer des emplois dans le domaine des énergies renouvelables et des économies d'énergie.
 Art. 3 Centre intercollectivités pour la maîtrise de l'énergie
-Sous le nom de centre intercollectivités pour la maîtrise de l'énergie (ci-après : le centre) il est institué un organisme technique constitué de la mise en commun de prestations du
+Sous le nom de centre intercollectivités pour la maîtrise de l'énergie (ci‑après : le centre) il est institué un organisme technique constitué de la mise en commun de prestations du
 service cantonal de l'énergie(1) (ci-après : le service), de la direction cantonale des bâtiments, du service de l'énergie de la Ville de Genève, des services d'autres communes
 genevoises ainsi que de l'Association des communes genevoises.
 Art. 4 Commissions d'attribution
@@ -56,13 +57,13 @@ désignées par l'Association des communes genevoises.
 2 La fonction de membre de la commission est incompatible avec la participation aux activités du centre.
 3 Chaque commission désigne chaque année son président parmi ses membres.
 Art. 5 Organisation
-1 Le département du territoire (ci-après : le département) assure le secrétariat et la comptabilité de chaque fonds, qui est placé sous la responsabilité générale de la commission.
+1 Le département du territoire (2) (ci-après : le département) assure le secrétariat et la comptabilité de chaque fonds, qui est placé sous la responsabilité générale de la commission.
 2 Les comptes du fonds pour le développement des énergies renouvelables et les économies d'énergie sont publiés en annexe du compte d'Etat.
 3 Le budget, respectivement les comptes, du fonds énergie des collectivités publiques figurent chaque année dans le budget et le compte d'Etat.
 
 Chapitre II Fonds pour le développement des énergies renouvelables et les économies d'énergie
 Art. 6 Nature du fonds
-1 Le fonds pour le développement des énergies renouvelables et les économies d'énergie dispose de sa dotation initiale de 20 000'000 F (soit 5 000 000 F en 1999, 5 000 000 F en
+1 Le fonds pour le développement des énergies renouvelables et les économies d'énergie dispose de sa dotation initiale de 20 000 000 F (soit 5 000 000 F en 1999, 5 000 000 F en
 2000 et 10 000 000 F en 2001) pour des prêts avec ou sans intérêts ou des garanties d'emprunts.
 2 Les revenus des activités du fonds peuvent être attribués à des subventions.
 Art. 7 Objet
@@ -93,12 +94,12 @@ Art. 10 Forme et contenu de la demande
 2° un descriptif du projet;
 3° un plan financier;
 4° les bilans prévisionnels économique et énergétique d'exploitation;
-5° la durée des travaux et délais de mise en oeuvre;
+5° la durée des travaux et délais de mise en œuvre;
 6° les noms et qualités des mandataires;
 7° les autres contributions, notamment fédérales ou cantonales, intervenant dans le projet;
 8° la prestation sollicitée du fonds (garantie d'emprunt, prêt avec ou sans intérêt ou subvention).
-Art. 11 Instruction
 
+Art. 11 Instruction
 1 Le service (1) s'assure que la requête est complète et la transmet au centre pour analyse et évaluation.
 2 La requête et le rapport du centre sont transmis à la commission pour que celle-ci se prononce.
 Art. 12 Critères d'attribution
@@ -183,7 +184,7 @@ installations subventionnées.
 Art. 24 Versement de la subvention
 Le département verse la subvention après l'achèvement des travaux ou d'une étape de ceux-ci sur préavis positif du centre.
 
-Chapitre IV Disposition finale
+Chapitre IV Dispositions finales et transitoires
 Art. 25 Evaluation
 Dans le courant du premier semestre 2003, le Conseil d'Etat confie à un organisme externe le mandat d'évaluer le fonctionnement de la loi.
 
@@ -195,16 +196,19 @@ Date d'adoption Entrée en vigueur
 
 L 2 40.01
 
-R d'application de la loi instituant deux fonds pour le développement des énergies renouvelables et
-les économies d'énergie
+R d’application de la loi instituant deux fonds pour le développement des énergies renouvelables et
+les économies d’énergie
 
 15.12.1999
 
 23.12.1999
 
 14.02.2001
+28.02.2006
 
 01.07.2001
+28.02.2006
 
 Modifications :
 1. n.t. : 3, 10/1, 11/1, 19/1, 20/1
+2. n.t. : rectification selon 7C/1, B 2 05 (5)
