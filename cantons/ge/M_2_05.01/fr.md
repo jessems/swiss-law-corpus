@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "M 2 05.01"
 title: "Règlement d'application de la loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/178233/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31686"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur la promotion
 de l'agriculture
+(RPromAgr)
 
 M 2 05.01
 
@@ -19,14 +20,14 @@ du 6 décembre 2004
 (Entrée en vigueur : 1 er janvier 2005)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi sur la promotion de l'agriculture, du 21 octobre 2004 (ci-après la loi),
+vu la loi sur la promotion de l'agriculture, du 21 octobre 2004 (ci-après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-Le service de l'agriculture du département du territoire (ci-après le service) est chargé de l'exécution de la loi et du présent règlement.
+Le service de l'agriculture du département du territoire (1) (ci-après : le service) est chargé de l'exécution de la loi et du présent règlement.
 Art. 2 Commission d'attribution du fonds de promotion agricole
-1 La commission d'attribution du fonds de promotion agricole (ci-après la commission de promotion) est composée de 9 membres, nommés par le Conseil d'Etat pour une période de 4
+1 La commission d'attribution du fonds de promotion agricole (ci-après : la commission de promotion) est composée de 9 membres, nommés par le Conseil d'Etat pour une période de 4
 ans, avant le 30 juin de l'année suivant le début de la législature et comprend :
 a) un représentant d'AgriGenève;
 b) un représentant de la grande culture,
@@ -42,7 +43,7 @@ i) un représentant de la vente directe.
 4 Elle désigne un vice-président, choisi parmi ses membres, qui supplée le président en l'absence de ce dernier.
 5 Elle tient un procès-verbal de ses séances et son secrétariat est assuré par le service.
 Art. 3 Commission d'attribution du fonds de compensation agricole
-1 La commission d'attribution du fonds de compensation agricole (ci-après la commission de compensation) est composée de 7 membres, nommés par le Conseil d'Etat pour une
+1 La commission d'attribution du fonds de compensation agricole (ci-après : la commission de compensation) est composée de 7 membres, nommés par le Conseil d'Etat pour une
 période de 4 ans, avant le 30 juin de l'année suivant le début de la législature et comprend :
 a) un représentant du service, qui la préside;
 b) un représentant de la grande culture;
@@ -59,7 +60,7 @@ g) un représentant de l'horticulture.
 Chapitre II Production
 Art. 4 Soutien du canton
 1 Durant la phase de mise en œuvre de modes de production particulièrement respectueux de l'environnement et des espèces animales, dont l'agriculture biologique, le service apporte
-un soutien approprié, notamment en fonction des unités de main d'œuvre standard (ci-après UMOS) de l'exploitation.
+un soutien approprié, notamment en fonction des unités de main d'œuvre standard (ci-après : UMOS) de l'exploitation.
 2 L'aide n'est versée que si l'exploitation exige le travail d'au moins 0,25 UMOS.
 3 Elle est octroyée durant les deux années suivant le début de la mise en œuvre de ces modes de production.
 4 Le service peut faire appel à des experts, afin de déterminer si les modes de production concernés sont particulièrement respectueux de l'environnement et des espèces animales.
@@ -94,8 +95,8 @@ Art. 10 Commercialisation
 1 Le service entretient des relations avec les grands distributeurs, afin, notamment, que la marque « Genève Région - Terre Avenir » soit présente dans leurs surfaces.
 2 Il soutient les projets dont le but consiste à développer une agriculture basée sur des contrats entre la production, la distribution et la consommation, et en particulier ceux favorisant
 les relations entre producteurs et consommateurs.
-3 En collaboration avec les filières agricoles, il publie une liste périodique des produits à disposition et diffuse cette dernière auprès des responsables de l'approvisionnement des
 
+3 En collaboration avec les filières agricoles, il publie une liste périodique des produits à disposition et diffuse cette dernière auprès des responsables de l'approvisionnement des
 restaurants des collectivités publiques.
 4 Les départements compétents doivent veiller à ce que les restaurants dépendant de leur autorité s'approvisionnent en priorité auprès des producteurs locaux. Il en va de même pour
 les manifestations que ces autorités soutiennent financièrement.
@@ -242,8 +243,8 @@ b) 3 F/m2 dans tous les autres cas.
 est fixée forfaitairement et figure au budget de l'Etat des entités concernées.
 4 La compensation est exigible dès l'ouverture du chantier.
 5 Le service perçoit les compensations financières auprès de la Confédération et des communes sur la base des déclarations d'ouverture de chantier qui lui sont communiquées par le
-département des constructions et des technologies de l'information. Les entités du canton qui doivent s'acquitter d'une compensation financière la versent spontanément au service dès
-qu'elle est exigible.
+département des constructions et des technologies de l'information.(1) Les entités du canton qui doivent s'acquitter d'une compensation financière la versent spontanément au service
+dès qu'elle est exigible.
 
 Section 2 Protection des végétaux
 Art. 36 Protection des cultures
@@ -369,12 +370,19 @@ Intitulé
 
 M 2 05.01
 
-R d'application de la loi sur la promotion de l'agriculture
-
-Modification : néant
+R d’application de la loi sur la promotion de l’agriculture
 
 Date d'adoption
-06.12.2004
 
 Entrée en vigueur
+
+06.12.2004
+
 01.01.2005
+
+28.02.2006
+
+28.02.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1, 35)
