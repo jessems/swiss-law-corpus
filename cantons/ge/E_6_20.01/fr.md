@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 6 20.01"
 title: "Règlement sur l'exercice de la profession d'agent d'affaires"
 lang: "fr"
-version: "2000-03-23"
-source: "https://www.lexfind.ch/tolv/176594/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/176597/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
 
 Règlement sur l'exercice de la profession d'agent
 d'affaires
+(RPAA)
 
 E 6 20.01
 
@@ -37,7 +38,7 @@ préposé à l'office des poursuites(4) et d'un agent d'affaires. Ce dernier est
 2 En cas d'empêchement ou de récusation, le président du tribunal est remplacé par un juge de ce tribunal désigné par lui, le préposé à l'office des poursuites par le substitut de l'office
 des poursuites, (4) et l'agent d'affaires par son suppléant.
 3 La commission juge en dernier ressort après avoir entendu les parties.
-4 Les fonctions sont gratuites. Un procès-verbal d'audience est soumis régulièrement au département des institutions.
+4 Les fonctions sont gratuites. Un procès-verbal d'audience est soumis régulièrement au département des institutions. (12)
 
 Chapitre II Exercice de la profession d'agent d'affaires Conditions d'admission
 Art. 4
@@ -83,12 +84,14 @@ Art. 11
 1 Une commission d'examen est nommée tous les quatre (8) ans par le Conseil d'Etat. Elle se compose de sept à neuf membres et de deux suppléants, pris parmi les magistrats de
 l'ordre judiciaire, les professeurs ou chargés de cours à la faculté de droit, les avocats inscrits au tableau et de deux agents d'affaires au moins. (2) Les préposés aux offices des
 poursuites et des faillites en font partie de droit.(4)
-2 La commission est présidée par le conseiller d'Etat chargé du département des institutions ou par un des membres de la commission désigné par lui. Elle siège selon les besoins. (7)
+2 La commission est présidée par le conseiller d'Etat chargé du département des institutions (12) ou par un des membres de la commission désigné par lui. Elle siège selon les
+besoins.(7)
 Art. 12
-1 Le département des institutions convoque la commission et fixe la date de l'examen. Les candidats sont avisés, par lettre, au moins huit jours d'avance, du jour de l'examen. (7)
-2 Un émolument de 250 F doit être versé au département des institutions préalablement à tout examen. (9)
+1 Le département des institutions (12) convoque la commission et fixe la date de l'examen. Les candidats sont avisés, par lettre, au moins huit jours d'avance, du jour de l'examen. (7)
+2 Un émolument de 250 F doit être versé au département des institutions (12) préalablement à tout examen. (9)
 Art. 13
 La commission apprécie la valeur des diplômes, certificats et titres produits par le candidat. Elle peut, si celui-ci justifie de connaissances juridiques et pratiques reconnues suffisantes,
+
 le dispenser de tout ou partie de l'examen.
 
 Chapitre IV Devoirs des agents d'affaires
@@ -119,8 +122,8 @@ Art. 21
 La commission siège au moins au nombre de cinq. En cas d'empêchement ou de récusation, le procureur général est remplacé par le plus ancien de ses substituts, les présidents de la
 Cour de justice et du Tribunal de première instance par le juge le plus ancien de ces tribunaux, et les autres membres de la commission par leurs suppléants.
 Art. 22
-La commission de surveillance peut être convoquée par le département des institutions toutes les fois qu'il le juge nécessaire ou que la demande lui en est faite par un membre de la
-commission ou par une autorité judiciaire. Ces demandes doivent être motivées.
+La commission de surveillance peut être convoquée par le département des institutions (12) toutes les fois qu'il le juge nécessaire ou que la demande lui en est faite par un membre de
+la commission ou par une autorité judiciaire. Ces demandes doivent être motivées.
 Art. 23
 1 La commission peut, suivant la gravité du cas, prononcer un avertissement, la censure, la suspension pour six mois au plus (retrait temporaire de l'autorisation) ou la destitution
 (retrait définitif de l'autorisation). Aucune de ces peines ne peut être prononcée contre l'agent d'affaires qu'après l'avoir entendu ou dûment appelé et par une décision motivée.
@@ -132,7 +135,7 @@ Intitulé
 
 E 6 20.01
 
-R sur l'exercice de la profession d'agent d'affaires
+R sur l’exercice de la profession d’agent d’affaires
 
 Date d'adoption
 
@@ -166,6 +169,10 @@ Entrée en vigueur
 01.01.1994
 23.03.2000
 
+28.02.2006
+
+28.02.2006
+
 Modifications :
 1. n.t. : 11/1 phr. 2
 2. n. : 3/3, 10bis; n.t. : 11/1 phr. 2, 11/3, 12/1
@@ -177,4 +184,6 @@ Modifications :
 8. n.t. : 3/1 phr. 2, 11/1 phr. 1, 19/1 phr. 1
 9. n.t. : 12/2
 10. n.t. : dénomination du département (3/4, 11/2, 12/1-2, 22)
-11. n. : 10B; n.t. : 10bis10A
+11. n. : 10B; n.t. : 10bis
+10A
+12. n.t. : rectification selon 7C/1, B 2 05 (3, 11, 12, 22)
