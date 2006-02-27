@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 4 10.08"
 title: "Règlement désignant les autorités compétentes en matière d'application du code pénal"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/173057/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/173060/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31201"
 format: "pdf"
 ---
 
 Règlement désignant les autorités compétentes
 en matière d'application du code pénal
+(RACP)
 
 E 4 10.08
 
@@ -24,19 +25,19 @@ vu la loi sur l'organisation judiciaire, du 22 novembre 1941;
 vu la loi sur l'exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941,
 arrête :
 Art. 1
-Le département des institutions est l'autorité compétente pour exercer la surveillance sur les établissements publics et privés servant à l'exécution des peines et mesures de sûreté
+Le département des institutions (5) est l'autorité compétente pour exercer la surveillance sur les établissements publics et privés servant à l'exécution des peines et mesures de sûreté
 prononcées tant à l'égard des majeurs que des mineurs.
 Art. 2
-Le département de l'économie et de la santé est l'autorité compétente pour exercer la surveillance sur les établissements servant à l'internement, au traitement et à l'hospitalisation des
-délinquants irresponsables ou à responsabilité restreinte.
+Le département de l'économie et de la santé (5) est l'autorité compétente pour exercer la surveillance sur les établissements servant à l'internement, au traitement et à l'hospitalisation
+des délinquants irresponsables ou à responsabilité restreinte.
 Art. 3
-Le département des institutions est l'autorité compétente pour exécuter la décision du juge tendant à l'internement, au traitement ou à l'hospitalisation des délinquants irresponsables ou
-à responsabilité restreinte.
+Le département des institutions (5) est l'autorité compétente pour exécuter la décision du juge tendant à l'internement, au traitement ou à l'hospitalisation des délinquants irresponsables
+ou à responsabilité restreinte.
 Art. 4 (2)
 Art. 5
-Le département des institutions est l'autorité compétente pour autoriser un acte de procédure à faire dans le canton par l'autorité ou un tribunal d'un autre canton.
+Le département des institutions (5) est l'autorité compétente pour autoriser un acte de procédure à faire dans le canton par l'autorité ou un tribunal d'un autre canton.
 Art. 6
-Le département des institutions est l'autorité compétente pour accorder ou demander une extradition et pour tout ce qui concerne l'entraide judiciaire.
+Le département des institutions (5) est l'autorité compétente pour accorder ou demander une extradition et pour tout ce qui concerne l'entraide judiciaire.
 
 RSG
 
@@ -44,7 +45,7 @@ Intitulé
 
 E 4 10.08
 
-R désignant les autorités compétentes en matière d'application du code pénal
+R désignant les autorités compétentes en matière d’application du code pénal
 
 Date d'adoption
 
@@ -64,9 +65,14 @@ Entrée en vigueur
 02.09.1976
 01.01.1994
 
+28.02.2006
+
+28.02.2006
+
 Modifications :
 1. a. : 2°cons., 7
 2. n.t. : 1°cons.; a. : 4
 3. n.t. : 1°cons.
 4. n.t. : dénomination du département (1-3,
 5-6)
+5. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 3, 5, 6)
