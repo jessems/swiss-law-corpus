@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 20.03"
 title: "Règlement sur la vente et la livraison des combustibles au poids"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/174098/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/174099/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31302"
 format: "pdf"
 ---
@@ -18,26 +18,26 @@ Tableau historique
 du 22 avril 1892
 (Entrée en vigueur : 1 er juin 1892)
 
-Le CONSEIL D'ETAT (2) de la République et canton de Genève,
-vu l'article 37, chiffres 13 et 31, de la loi pénale genevoise, du 20 septembre 1941,
+Le CONSEIL D’ETAT (2) de la République et canton de Genève,
+vu l’article 37, chiffres 13 et 31, de la loi pénale genevoise, du 20 septembre 1941,
 arrête :
 Art. 1 (2)
 Toutes les personnes livrant, dans le canton, des combustibles au poids doivent se conformer aux prescriptions suivantes.
 
 Chapitre I Chargements de détail
 Art. 2 (2)
-1 Tout véhicule quelconque, employé au transport de la marchandise, doit être muni d'une bascule ou romaine et doit porter, en gros caractères, dans un endroit bien visible, le nom de
+1 Tout véhicule quelconque, employé au transport de la marchandise, doit être muni d’une bascule ou romaine et doit porter, en gros caractères, dans un endroit bien visible, le nom de
 la maison et la mention « Détail ».
-2 Tous les sacs ou paillats doivent être pesés séparément et contenir 25, 50 ou 75 kg nets, à l'exclusion de toute autre quantité. Le conducteur est porteur d'un bordereau destiné à
+2 Tous les sacs ou paillats doivent être pesés séparément et contenir 25, 50 ou 75 kg nets, à l’exclusion de toute autre quantité. Le conducteur est porteur d’un bordereau destiné à
 chaque client, indiquant la maison expéditrice, la nature de la marchandise, le poids net et le nombre de sacs.
-3 Toutefois, en ce qui concerne le sapin d'allumage, les sacs doivent contenir au minimum 20 kg nets.
+3 Toutefois, en ce qui concerne le sapin d’allumage, les sacs doivent contenir au minimum 20 kg nets.
 Art. 3 (2)
-1 Un ou plusieurs agents, désignés à cet effet par le département des institutions, sont chargés de contrôler le poids des marchandises livrées et de dresser des contraventions, s'il y a
-lieu.
-2 Ils peuvent en tout temps exiger des conducteurs des chars affectés à ce service le pesage, sous leurs yeux, d'un ou de plusieurs sacs de leurs chargements, autant que possible
+1 Un ou plusieurs agents, désignés à cet effet par le département des institutions, (4) sont chargés de contrôler le poids des marchandises livrées et de dresser des contraventions, s’il y
+a lieu.
+2 Ils peuvent en tout temps exiger des conducteurs des chars affectés à ce service le pesage, sous leurs yeux, d’un ou de plusieurs sacs de leurs chargements, autant que possible
 devant le domicile du destinataire.
-3 Si les marchands ou leurs employés en sont requis par l'acheteur ou son représentant, ils doivent en opérer gratuitement le pesage au moment de la livraison.
-4 Lorsque la livraison de la marchandise vendue a lieu au domicile ou dépôt du marchand, le pesage, s'il est réclamé, doit être opéré gratuitement, en présence de l'acheteur ou de son
+3 Si les marchands ou leurs employés en sont requis par l’acheteur ou son représentant, ils doivent en opérer gratuitement le pesage au moment de la livraison.
+4 Lorsque la livraison de la marchandise vendue a lieu au domicile ou dépôt du marchand, le pesage, s’il est réclamé, doit être opéré gratuitement, en présence de l’acheteur ou de son
 représentant.
 5 Toutefois, afin de faciliter le contrôle, le poids des sacs vides, à leur état normal, peut être accepté comme tare à raison de :
 3 kg pour les sacs à coke et à bois;
@@ -46,18 +46,18 @@ représentant.
 
 Chapitre II Chargements complets
 Art. 4 (2)
-1 Tout char doit porter, outre le nom de la maison, la mention « complet » et l'indication de la tare du véhicule, à moins que cette indication ne soit contenue dans le bulletin.
-2 Le conducteur doit être muni d'un bordereau indiquant le poids net de la marchandise, ainsi que le nombre de sacs.
+1 Tout char doit porter, outre le nom de la maison, la mention « complet » et l’indication de la tare du véhicule, à moins que cette indication ne soit contenue dans le bulletin.
+2 Le conducteur doit être muni d’un bordereau indiquant le poids net de la marchandise, ainsi que le nombre de sacs.
 3 Le char ne doit contenir que des marchandises vendues au poids et à un seul destinataire. Tout déchargement partiel de la marchandise est interdit.
 Art. 5 (2)
-1 L'agent peut exiger le pesage des chars sur un poids public, en évitant autant que possible de leur faire faire un long parcours.
+1 L’agent peut exiger le pesage des chars sur un poids public, en évitant autant que possible de leur faire faire un long parcours.
 2 La vérification de la tare peut être faite en tout temps.
 Art. 6 (2)
-Le département des institutions indique des localités convenables où le poids desdites marchandises peut être vérifié.
+Le département des institutions (4) indique des localités convenables où le poids desdites marchandises peut être vérifié.
 Art. 7 (2)
 Sont exceptés du présent règlement :
-a) les combustibles transportés directement de la gare dans les chantiers, ou d'un chantier dans un autre;
-b) les chargements par wagon complet conduits directement de la gare chez le client; dans ce cas, le conducteur doit être porteur d'une pièce constatant que le destinataire
+a) les combustibles transportés directement de la gare dans les chantiers, ou d’un chantier dans un autre;
+b) les chargements par wagon complet conduits directement de la gare chez le client; dans ce cas, le conducteur doit être porteur d’une pièce constatant que le destinataire
 renonce au contrôle.
 Art. 8
 Les contrevenants au présent règlement sont passibles des peines de police, sans préjudice de peines plus graves en cas de délit.
@@ -89,13 +89,17 @@ Entrée en vigueur
 01.04.1959
 
 22.12.1993
+28.02.2006
 
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n. : 1/3; n.t. : 2 in fine
 2. a. : 7;
-n. : (d. : 1-62-7) 1;
+n. : (d. : 1-6
+2-7) 1;
 n.t. : intitulé du règlement, préambule
 Création du RSG
 3. n.t. : dénomination du département (3/1, 6)
+4. n.t. : rectification selon 7C/1, B 2 05 (3, 6)
