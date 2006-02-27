@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2005-05-19"
-source: "https://www.lexfind.ch/tolv/172134/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/172135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ b) préciser les tâches et les compétences de la caisse cantonale genevoise de
 c) définir les dispositions d'exécution en matière de prestations complémentaires cantonales de chômage;
 d) préciser les tâches et les compétences des autorités cantonales de recours instituées par l'article 49 de la loi cantonale. (9)
 Art. 2 Département compétent
-Le département de la solidarité et de l'emploi (ci-après : le département) est le département compétent chargé de l'application de la loi cantonale et du présent règlement.
+Le département de la solidarité et de l'emploi (15) (ci-après : le département) est le département compétent chargé de l'application de la loi cantonale et du présent règlement.
 Art. 3 (7) Autorité cantonale compétente et office régional de placement
 1 L'office cantonal de l'emploi (ci-après : l'office) est l'autorité cantonale compétente au sens de la loi fédérale et de la loi cantonale. Il est désigné en qualité d'office régional de
 placement au sens de l'article 85b de la loi fédérale.
@@ -461,8 +461,7 @@ R d'exécution de la loi en matière de chômage
 06.12.1993
 7. n. : 3A-3B, 45A-45B, 50A;
 03.07.1996
-n.t. : 1/b, 1/d, 3, section 1 du chap. I du
-titre II, 4, section 2 du chap. I du titre II, 5, section 3 du chap. I du titre II, 6,
+n.t. : 1/b, 1/d, 3, section 1 du chap. I du titre II, 4, section 2 du chap. I du titre II, 5, section 3 du chap. I du titre II, 6,
 section 2 du chap. II du titre II, 8,
 section 3 du chap. II du titre II, 9 phr. 1, titre III, 10, 11 phr. 1, 12-13, 14/1, 16/1-2, 17, 18/1, 23/1, 24/1a, 28/2, 29, 30/1 phr. 1, 30/3, 36-42, 49/2, 52-53, 54/1, 54/3;
 a. : 21, 43
@@ -471,7 +470,8 @@ a. : 21, 43
 9. Restructuration partielle du règlement;
 30.07.1997
 n. : 5/2g, 6/2f, 6/4,
-(d. : 39-5753-73) 39-52, chap. IV du titre IV;
+(d. : 39-57
+53-73) 39-52, chap. IV du titre IV;
 n.t. : 1/a-b, 1/d, 3/3, 5/2d, 6/1 phr. 1, 6/2e, 7, 9;
 a. : 65/3
 10. n. : 41A; n.t. : 39/e, 45/2
@@ -487,6 +487,8 @@ n.t. : section 2 du chap. II du titre II, 8, 15, 16-20
 03.12.2003
 14. n.t. : 39
 11.05.2005
+15. n.t. : rectification selon 7C/1, B 2 05 (2)
+28.02.2006
 
 09.10.1986
 24.03.1988
@@ -507,3 +509,4 @@ Modifications :
 01.02.2003
 01.01.2004
 19.05.2005
+28.02.2006
