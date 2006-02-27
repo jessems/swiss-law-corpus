@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "B 6 15"
 title: "Loi sur l'encouragement aux sports"
 lang: "fr"
-version: "1985-01-26"
-source: "https://www.lexfind.ch/tolv/178272/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178275/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31688"
 format: "pdf"
 ---
 
 Loi sur l'encouragement aux sports
+(LESports)
 
 B 6 15
 
@@ -38,7 +39,7 @@ b) le directeur du service des loisirs du département de l'instruction publique
 c) le maître des sports pour l'enseignement universitaire;
 d) l'inspecteur de gymnastique pour l'enseignement secondaire;
 e) l'inspecteur d'éducation physique pour l'enseignement primaire;
-f) 1 représentant du département des constructions et des technologies de l'information;
+f) 1 représentant du département du territoire;(1)
 g) 1 représentant du service des sports de la Ville de Genève;
 h) 3 représentants des communes;
 i) 5 représentants des milieux sportifs.
@@ -77,12 +78,19 @@ Intitulé
 
 B 6 15
 
-L sur l'encouragement aux sports
-
-Modification : néant
+L sur l’encouragement aux sports
 
 Date d'adoption
-13.09.1984
 
 Entrée en vigueur
+
+13.09.1984
+
 26.01.1985
+
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (3)
