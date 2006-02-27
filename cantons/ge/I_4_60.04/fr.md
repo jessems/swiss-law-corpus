@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 4 60.04"
 title: "Règlement de la commission consultative pour le logement des travailleurs saisonniers"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/174621/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/174624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31347"
 format: "pdf"
 ---
 
 Règlement de la commission consultative pour le
 logement des travailleurs saisonniers
+(RRCLTS)
 
 I 4 60.04
 
@@ -38,9 +39,9 @@ c) d'un représentant de l'Armée du salut;
 d) d'un représentant de Caritas-Genève;
 e) d'un représentant du Groupement des jeunes dirigeants d'entreprises; (1)
 f) de trois représentants de la section de Genève de la Société suisse des entrepreneurs;
-g) de deux représentants du département du territoire (ci-après : département);
-h) de deux représentants du département des constructions et des technologies de l'information;
-i) d'un représentant du département de l'économie et de la santé.
+g) de deux représentants du département du territoire (6) (ci-après : département);
+h) de deux représentants du département des constructions et des technologies de l'information; (6)
+i) d'un représentant du département de l'économie et de la santé. (6)
 2 Les membres indiqués sous lettres a à f sont désignés sur propositions des organismes et associations intéressés.
 Art. 4 Nomination et durée du mandat
 1 Les membres sont nommés par le Conseil d'Etat pour une période de 4 ans; leur mandat est renouvelable.
@@ -92,6 +93,10 @@ Entrée en vigueur
 30.12.1989
 01.01.1994
 
+28.02.2006
+
+28.02.2006
+
 Modifications :
 1. n.t. : 3/1e
 2. n.t. : dénomination du département (3/1g)
@@ -99,3 +104,4 @@ Modifications :
 4. n.t. : dénomination du département (3/1g)
 5. n.t. : dénomination du département
 (3/1g-h)
+6. n.t. : rectification selon 7C/1, B 2 05 (3)
