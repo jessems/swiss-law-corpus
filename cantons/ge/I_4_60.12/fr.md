@@ -1,17 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "I 4 60.12"
-title: "Règlement concernant l'émolument annuel des employeurs recourant à la main-d'oeuvre étrangère saisonnière"
+title: "Règlement concernant l'émolument annuel des employeurs recourant à la main-d'œuvre étrangère saisonnière"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/171053/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/171055/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31003"
 format: "pdf"
 ---
 
 Règlement concernant l'émolument annuel des
-employeurs recourant à la main-d'oeuvre
+employeurs recourant à la main-d'œuvre
 étrangère saisonnière(2)
+(REAEMS)
 
 I 4 60.12
 
@@ -22,7 +23,7 @@ du 23 janvier 1970
 Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
 Art. 1 Emolument
-1 L'employeur qui recourt au service de la main-d'oeuvre étrangère saisonnière est tenu de payer un émolument annuel de 100 F par salarié étranger qu'il occupe, résidant dans le
+1 L'employeur qui recourt au service de la main-d'œuvre étrangère saisonnière est tenu de payer un émolument annuel de 100 F par salarié étranger qu'il occupe, résidant dans le
 canton sous permis de séjour A avec autorisation de travail.(6)
 2 Cet émolument est une contribution à la solution du problème du logement.
 Art. 2 Perception
@@ -32,9 +33,9 @@ Art. 2 Perception
 Art. 3 (1) Remboursement
 1 L'employeur a droit à un remboursement annuel de 80 F par lit dans les locaux occupés par ses salariés étrangers, à condition qu'il soit propriétaire desdits locaux et qu'il les ait
 aménagés et meublés à cet effet. (6)
-2 L'employeur peut obtenir, sur décision du département des constructions et des technologies de l'information (ci-après : département), si des circonstances particulières le justifient,
-le remboursement annuel de 80 F par lit occupé par des salariés étrangers, dans des locaux entièrement nouveaux, à la construction desquels il a participé financièrement d'une
-manière suffisante.(6)
+2 L'employeur peut obtenir, sur décision du département des constructions et des technologies de l'information (9) (ci-après : département), si des circonstances particulières le
+justifient, le remboursement annuel de 80 F par lit occupé par des salariés étrangers, dans des locaux entièrement nouveaux, à la construction desquels il a participé financièrement
+d'une manière suffisante.(6)
 3 L'employeur peut obtenir, sur décision du département, un remboursement annuel de 40 F par lit occupé par ses salariés étrangers, dans des locaux dont il est locataire et où il a
 fourni un effort d'aménagement particulier, en vue de leur utilisation comme logement. (6)
 4 Les demandes de remboursement doivent être présentées par l'employeur au département, avec :
@@ -42,7 +43,7 @@ a) l'indication du nombre et du lieu des lits mis à disposition;
 b) le nom et l'adresse des salariés étrangers logés;
 c) la preuve de la propriété des locaux. (5)
 5 Le remboursement intervient après vérification éventuelle.
-6 La transformation d'un immeuble locatif en vue d'une exploitation commerciale du logement de la main-d'oeuvre étrangère ne donne pas droit au remboursement. Il en est de même
+6 La transformation d'un immeuble locatif en vue d'une exploitation commerciale du logement de la main-d'œuvre étrangère ne donne pas droit au remboursement. Il en est de même
 pour les logements ne répondant pas aux normes de salubrité et d'hygiène.
 7 Lorsque l'émolument a été perçu pour une année, l'employeur a droit au remboursement si le salarié étranger a travaillé dans son entreprise pendant moins d'un mois durant l'année
 civile.
@@ -58,7 +59,7 @@ Intitulé
 
 I 4 60.12
 
-R concernant l'émolument annuel des employeurs recourant à la main-d'oeuvre étrangère
+R concernant l’émolument annuel des employeurs recourant à la main-d’oeuvre étrangère
 saisonnière
 
 Date d'adoption
@@ -77,6 +78,7 @@ Entrée en vigueur
 21.12.1988
 20.12.1989
 22.12.1993
+28.02.2006
 
 01.07.1970
 14.12.1971
@@ -86,6 +88,7 @@ Entrée en vigueur
 29.12.1988
 30.12.1989
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : 1/1, 3, 4/1
@@ -96,3 +99,4 @@ Modifications :
 6. n.t. : 1/1, 3/1-3
 7. n.t. : dénomination du département (3/2)
 8. n.t. : dénomination du département (3/2)
+9. n.t. : rectification selon 7C/1, B 2 05 (3)
