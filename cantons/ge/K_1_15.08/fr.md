@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "K 1 15.08"
 title: "Règlement concernant les vaccinations obligatoires et facultatives"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/178147/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178150/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31677"
 format: "pdf"
 ---
 
 Règlement concernant les vaccinations
 obligatoires et facultatives
+(RVOF)
 
 K 1 15.08
 
@@ -22,7 +23,7 @@ Le CONSEIL D'ETAT de la République et canton de Genève,
 vu la loi d'application de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme, du 14 décembre 1978, et son règlement d'exécution, du 28 février 1979,
 arrête :
 Art. 1 Département et service compétents
-1 Le département de l'économie et de la santé charge le service médical et prophylactique de l'institut d'hygiène (médecin cantonal) de l'organisation dans le canton des vaccinations
+1 Le département de l'économie et de la santé (4) charge le service médical et prophylactique de l'institut d'hygiène (médecin cantonal) de l'organisation dans le canton des vaccinations
 obligatoires et des vaccinations facultatives, conformément aux dispositions de l'article 23 de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les
 épidémies), du 18 décembre 1970.
 Fourniture des vaccins
@@ -32,14 +33,14 @@ Art. 2 Vaccinations obligatoires des enfants
 1 La vaccination des enfants contre la diphtérie est obligatoire.
 2 L'obligation de faire vacciner l'enfant incombe au détenteur de la puissance paternelle.
 3 La vaccination contre la diphtérie doit être pratiquée en règle générale avant l'âge de 12 mois révolus, mais au plus tard à l'âge de 24 mois révolus.
-4 Si les circonstances l'exigent, le département de l'économie et de la santé, soit pour lui le médecin cantonal, peut étendre au-delà du 24 e mois révolu et sans limite d'âge l'obligation
-d'être vacciné contre la diphtérie.(1)
+4 Si les circonstances l'exigent, le département de l'économie et de la santé, (4) soit pour lui le médecin cantonal, peut étendre au-delà du 24 e mois révolu et sans limite d'âge
+l'obligation d'être vacciné contre la diphtérie. (1)
 Art. 3 Dispenses
 1 Les dispenses de vaccinations pour des raisons médicales sont délivrées par le médecin cantonal ou son remplaçant.
 2 La demande motivée de dispense est présentée par le détenteur de la puissance paternelle, avec certificat médical à l'appui.
 Art. 4 Vaccinations gratuites
 Les détenteurs de la puissance paternelle ont la faculté de faire vacciner gratuitement leurs enfants à la policlinique de pédiatrie et par les organisations sanitaires reconnues par le
-département de l'économie et de la santé.
+département de l'économie et de la santé.(4)
 Art. 5 Carnet de vaccinations et notice
 Les officiers de l'état civil délivrent, lors de chaque déclaration de naissance, un carnet de vaccinations et une notice contenant des « conseils aux parents ». Ce carnet et cette notice
 sont fournis gratuitement aux officiers de l'état civil par les soins du service médical et prophylactique de l'institut d'hygiène.
@@ -97,12 +98,15 @@ Entrée en vigueur
 18.03.1981
 09.11.1983
 22.12.1993
+28.02.2006
 
 26.03.1981
 01.01.1984
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n. : 2/4
 2. n.t. : 10/2, 14
 3. n.t. : dénomination du département (1/1, 2/4, 4)
+4. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 4)
