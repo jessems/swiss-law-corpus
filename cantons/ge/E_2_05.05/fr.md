@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.05"
 title: "Règlement relatif à la formation spécifique des juges assesseurs du Tribunal cantonal des assurances sociales"
 lang: "fr"
-version: "2005-02-03"
-source: "https://www.lexfind.ch/tolv/175645/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/175648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31442"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement relatif à la formation spécifique des
 juges assesseurs du Tribunal cantonal des
 assurances sociales
+(RFTCAS)
 
 E 2 05.05
 
@@ -27,7 +28,7 @@ Art. 1 Formation spécifique
 a) une licence en droit suisse ou une formation jugée équivalente, ou
 b) un brevet fédéral d'assurances sociales, ou
 c) une expérience professionnelle jugée équivalente dans le domaine des assurances sociales ou le domaine médical.
-2 Lorsqu'une formation ou une expérience professionnelle équivalentes au sens des lettres a, b et c sont invoquées, le département des institutions émet un préavis à l'intention du
+2 Lorsqu'une formation ou une expérience professionnelle équivalentes au sens des lettres a, b et c sont invoquées, le département des institutions (1) émet un préavis à l'intention du
 Conseil d'Etat ou, s'il s'agit de repourvoir un poste devenu vacant, du Grand Conseil.
 Art. 2 Clause abrogatoire
 Le règlement relatif à la formation spécifique des juges assesseurs du Tribunal cantonal des assurances sociales, du 30 avril 2003, est abrogé.
@@ -43,10 +44,17 @@ E 2 05.05
 R relatif à la formation spécifique des juges assesseurs du Tribunal cantonal des assurances
 sociales
 
-Modification : néant
-
 Date d'adoption
-26.01.200547
 
 Entrée en vigueur
+
+26.01.200547
+
 03.02.2005
+
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
