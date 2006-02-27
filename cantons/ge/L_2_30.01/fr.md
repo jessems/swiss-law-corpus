@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d'application de la loi sur l'énergie"
 lang: "fr"
-version: "2003-02-01"
-source: "https://www.lexfind.ch/tolv/178019/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178021/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur l'énergie
+(REn)
 
 L 2 30.01
 
@@ -24,9 +25,9 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (10) Autorité compétente
-1 Sauf disposition contraire du présent règlement, le département du territoire (ci-après : le département) est l'autorité compétente chargée de l'application de la loi.
-2 Conformément à l'article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, le service cantonal de l'énergie (ci-après : le service) peut exercer les
-attributions du département pour celui-ci.
+1 Sauf disposition contraire du présent règlement, le département du territoire (11) (ci-après : le département) est l'autorité compétente chargée de l'application de la loi.
+2 Conformément à l'article 12, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985, le service cantonal de l'énergie (ci‑après : le service) peut exercer les
+attributions du département pour celui‑ci.
 Art. 2 Collaboration
 1 Conformément à sa mission, la commission consultative sur les questions énergétiques (ci-après : commission), instituée par le règlement du Conseil d'Etat, du 26 avril 1989,
 collabore avec l'autorité compétente chargée de l'application de la loi et du présent règlement.(7)
@@ -53,8 +54,8 @@ Art. 5 Modalités
 Chapitre III Organisation et planification énergétiques
 Section 1 Statistique d'énergie du canton
 Art. 6 Notion
-1 En collaboration notamment avec les services des administrations cantonale et communales, l'université, les Services industriels, tout autre fournisseur ou distributeur d'énergie, ainsi
-que les milieux ou les groupements qui les représentent, le département rassemble les données et établit la statistique de l'énergie du canton.
+1 En collaboration notamment avec les services des administrations cantonale et communales, l'université, les Services industriels de Genève, tout autre fournisseur ou distributeur
+d'énergie, ainsi que les milieux ou les groupements qui les représentent, le département rassemble les données et établit la statistique de l'énergie du canton.
 2 La statistique de l'énergie du canton a pour objet l'ensemble des agents énergétiques. Elle doit permettre d'estimer, au moyen de données chiffrées réparties en catégories
 significatives (notamment, importation, production indigène, stockage, distribution, consommation d'énergie) l'évolution à terme des besoins en énergie, ainsi que leur couverture par les
 divers agents énergétiques, compte tenu des objectifs de la loi.
@@ -69,8 +70,8 @@ objectifs de la loi.
 Section 2 Conception cantonale de l'énergie
 Art. 10 Généralités
 1 Le Conseil d'Etat établit un projet de conception générale en matière d'énergie, dont l'élaboration est confiée au département. Celui-ci sollicite le préavis de la commission. (3)
-2 Les services des administrations cantonale et communales, les Services industriels, l'université, ainsi que les autres milieux intéressés publics ou privés collaborent avec le
-département.
+2 Les services des administrations cantonale et communales, les Services industriels de Genève, l'université, ainsi que les autres milieux intéressés publics ou privés collaborent avec
+le département.
 3 La conception générale de l'énergie est adoptée, puis réexaminée périodiquement, conformément à l'article 10, alinéas 3 à 5, de la loi. Au besoin, notamment sur proposition de la
 commission, la conception générale de l'énergie est adaptée en fonction de l'évolution de la technique, des données économiques ou de tout autre facteur d'influence important.(10)
 Art. 11 Objectifs
@@ -91,8 +92,8 @@ c) délais de réalisation.
 
 Chapitre IV Economies d'énergie
 Section 1(10) Concept énergétique
-Art. 13(10) Principe
 
+Art. 13(10) Principe
 1 Dans les cas définis par la loi et le présent règlement, un concept énergétique est obligatoire.
 2 Par concept énergétique, on entend le produit d'une démarche systématique du maître de l'ouvrage, incluant une approche exergétique et l'élaboration de variantes, visant à limiter les
 besoins en énergie d'une construction et de ses installations et à minimiser le recours aux énergies non renouvelables.
@@ -142,8 +143,8 @@ demande est transmise pour enregistrement, instruction et décision.
 3 Le département peut exiger un concept énergétique lorsque la demande concerne un bâtiment visé par l'article 13B du présent règlement.
 Art. 13E (10) Installations fixes de chauffage électrique
 1 Les installations fixes de chauffage électrique sont sujettes à autorisation du département conformément à l'article 15A de la loi.
-2 Le département transmet la demande aux Services industriels pour préavis portant sur les limites et contraintes du réseau en regard du projet, les possibilités d'avoir recours à un
-autre agent énergétique ainsi que la conformité du projet aux prescriptions techniques en vigueur.
+2 Le département transmet la demande aux Services industriels de Genève pour préavis portant sur les limites et contraintes du réseau en regard du projet, les possibilités d'avoir
+recours à un autre agent énergétique ainsi que la conformité du projet aux prescriptions techniques en vigueur.
 3 L'autorisation peut être accordée si l'installation ou la construction dont elle fait partie a un caractère temporaire (inférieur à 3 ans) et si la durée d'utilisation du chauffage est faible
 (inférieure à 500 heures par an), pour autant que la puissance spécifique installée du bâtiment soit inférieure à 30W par mètre carré de surface de référence énergétique; si l'une de ces
 deux conditions seulement est remplie, l'autorisation est refusée.
@@ -179,6 +180,7 @@ a) la réfrigération, si la puissance froid totale nécessaire à cet effet est
 b) la réfrigération, si la puissance électrique spécifique pour la production de froid et le transport d'air des fluides caloporteurs ensemble ne dépassent pas 5 W/m 2 de surface
 utile refroidie;
 c) l'humidification, si la puissance de chauffage totale à cet effet est inférieure à 20 kW;
+
 d) si les bâtiments et installations répondent aux conditions du standard Minergie.
 
 Section 3(10) Indice de dépense de chaleur et décompte individuel des frais de chauffage et d'eau chaude
@@ -378,28 +380,28 @@ Art. 24 Prestations particulières
 2 Durant la période de chauffage, sur requête du propriétaire et avec sa collaboration, le centre d'information détermine la signature énergétique du bâtiment.
 3 Sur requête du propriétaire et avec sa collaboration, le centre d'information analyse la qualité thermique du bâtiment par la mesure du rayonnement infrarouge.
 Art. 25 Campagnes d'information
-1 En collaboration avec les services des administrations cantonale et communales, les établissements et fondations de droit public, notamment les Services industriels, les
-établissements d'enseignement, ainsi qu'avec les entreprises du secteur privé, le département organise périodiquement des campagnes d'information.
+1 En collaboration avec les services des administrations cantonale et communales, les établissements et fondations de droit public, notamment les Services industriels de Genève, les
 
+établissements d'enseignement, ainsi qu'avec les entreprises du secteur privé, le département organise périodiquement des campagnes d'information.
 2 Les campagnes d'information ont notamment pour objectifs :
 a) de sensibiliser le public à la gestion économe et rationnelle des ressources;
 b) d'informer le public des facilités administratives dont il peut disposer;
 c) de promouvoir les mesures techniques adaptées aux objectifs de la loi.
 Art. 26 Formation et perfectionnement
-En collaboration avec les services des administrations cantonale et communales, les établissements et fondations de droit public, notamment les Services industriels, les établissements
-d'enseignement, ainsi qu'avec les entreprises du secteur privé, le département organise périodiquement des cours de formation ou de perfectionnement ouverts à toute personne
-intéressée par les techniques de production, de distribution et de gestion de l'énergie.
+En collaboration avec les services des administrations cantonale et communales, les établissements et fondations de droit public, notamment les Services industriels de Genève, les
+établissements d'enseignement, ainsi qu'avec les entreprises du secteur privé, le département organise périodiquement des cours de formation ou de perfectionnement ouverts à toute
+personne intéressée par les techniques de production, de distribution et de gestion de l'énergie.
 
 Chapitre V(10) Producteurs indépendants
 Art. 27(10) Principe
-1 Lorsque les conditions techniques ou de gestion du réseau le permettent, les Services industriels ont l'obligation de reprendre l'énergie de réseau produite par les producteurs
-indépendants.
+1 Lorsque les conditions techniques ou de gestion du réseau le permettent, les Services industriels de Genève ont l'obligation de reprendre l'énergie de réseau produite par les
+producteurs indépendants.
 2 La taxe de puissance facturée par les Services industriels aux producteurs indépendants est celle qui découle de l'électricité consommée exclusivement.
 Art. 28(10) Tarif
 Formule
 
-1 Les Services industriels rachètent l'électricité produite sur la base de la déclaration des coûts de production publiée par la commission fédérale pour les questions concernant les
-conditions de raccordement des producteurs indépendants.
+1 Les Services industriels de Genève rachètent l'électricité produite sur la base de la déclaration des coûts de production publiée par la commission fédérale pour les questions
+concernant les conditions de raccordement des producteurs indépendants.
 Energies renouvelables
 
 2 Pour les installations produisant de l'électricité à partir d'énergies renouvelables, le tarif est égal aux coûts de production spécifiques, y compris dépenses extraordinaires, mais :
@@ -411,14 +413,14 @@ Centrales hydrauliques
 marché recommandé par la commission mentionnée à l'alinéa 1.
 Energies non renouvelables
 
-4 Dans les conditions prévues par le droit fédéral, les Services industriels rachètent l'électricité produite par des producteurs indépendants à partir d'énergies non renouvelables qui
-n'est pas utilisée directement au prix d'une énergie équivalente pratiqué sur le marché. Dans le cas d'une installation conforme à un plan énergétique de zone et si les coûts de
-production spécifiques le justifient, ce prix est élevé jusqu'à concurrence du prix applicable à l'énergie équivalente fournie par les nouvelles installations sises en Suisse.
+4 Dans les conditions prévues par le droit fédéral, les Services industriels de Genève rachètent l'électricité produite par des producteurs indépendants à partir d'énergies non
+renouvelables qui n'est pas utilisée directement au prix d'une énergie équivalente pratiqué sur le marché. Dans le cas d'une installation conforme à un plan énergétique de zone et si les
+coûts de production spécifiques le justifient, ce prix est élevé jusqu'à concurrence du prix applicable à l'énergie équivalente fournie par les nouvelles installations sises en Suisse.
 Art. 28A(10) Procédure
 1 Les conditions de reprise de l'électricité sont fixées par contrat entre les parties.
 2 A défaut d'accord, le producteur indépendant peut saisir le département. Celui-ci rend alors une décision, qui est susceptible de recours.
 Art. 28B(10) Suivi
-Les déclarations des coûts de production, les contrats entre les Services industriels et les producteurs indépendants et toutes autres informations sur le fonctionnement des
+Les déclarations des coûts de production, les contrats entre les Services industriels de Genève et les producteurs indépendants et toutes autres informations sur le fonctionnement des
 installations sont communiqués au service et, lorsque le droit fédéral le prévoit, à l'autorité qu'il désigne.
 
 Chapitre VI Emoluments
@@ -479,7 +481,7 @@ Intitulé
 
 L 2 30.01
 
-R d'application de la loi sur l'énergie
+R d’application de la loi sur l’énergie
 
 Date d'adoption
 
@@ -515,9 +517,14 @@ Entrée en vigueur
 01.07.2001
 01.02.2003
 
+28.02.2006
+
+28.02.2006
+
 Modifications :
 1. n. : 13A-13C; n.t. : 13
-2. n. : (d. : 16/1a-c16/1b-d) 16/1a, 16A, 20/2;
+2. n. : (d. : 16/1a-c
+16/1b-d) 16/1a, 16A, 20/2;
 n.t. : 16/2, 19/1, 21
 3. n. : 14A, chap. V (27-28), chap. VI, 29;
 n.t. : 10/1, 10/3, 14, 23/3
@@ -528,5 +535,6 @@ n.t. : 10/1, 10/3, 14, 23/3
 8. n.t. : 16A, 20/2
 9. n.t. : 14A/3, 29 phr. 1
 10. n. : 13D-13H, 14B-14F, section 4 du chap. IV, sous-sections 1-3, 14G, 28A-28B, 29A-29B;
-n.t. : 1, 10/3 phrase 2, 11 phrase 1, 12/1, sections 1-3 du chap. IV, 13, 13A-13C, 14, 14A, chap.V, 27-28, 29;
+n.t. : 1, 10/3 phr. 2, 11 phr. 1, 12/1, sections 1-3 du chap. IV, 13, 13A-13C, 14, 14A, chap.V, 27-28, 29;
 a. : 8
+11. n.t. : rectification selon 7C/1, B 2 05 (1)
