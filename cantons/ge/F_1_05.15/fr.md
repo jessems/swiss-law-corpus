@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.15"
 title: "Règlement sur les émoluments et frais des services de police"
 lang: "fr"
-version: "2002-06-27"
-source: "https://www.lexfind.ch/tolv/177516/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177517/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31613"
 format: "pdf"
 ---
@@ -21,17 +21,19 @@ du 15 décembre 1982
 Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
 Art. 1 Dispositions générales
-1 Le département des institutions (ci-après : le département), soit pour lui, le service financier ou les services intéressés perçoivent, à raison des prestations particulières de la police,
-frais en sus, des taxes et émoluments, conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de l'administration cantonale, du 15 septembre
-1975, et au tarif ci-dessous.
+1 Le département des institutions (15) (ci-après : le département), soit pour lui, le service financier ou les services intéressés perçoivent, à raison des prestations particulières de la
+police, frais en sus, des taxes et émoluments, conformément aux principes énoncés par les articles 1 à 6 du règlement sur les émoluments de l'administration cantonale, du 15
+septembre 1975, et au tarif ci-dessous.
 2 Sur requête de la personne dépourvue de ressources suffisantes, les émoluments peuvent être remis partiellement ou totalement.
 Art. 2
 1 Les frais engagés lors d'accidents, de sinistres ou d'interventions, nécessités par un intérêt général ou privé, sont à la charge de ceux qui ont provoqué l'intervention, des intéressés
 ou de leurs ayants droit.
 2 Le département est chargé de recouvrer, auprès des personnes désignées ci-dessus, le remboursement et le paiement des frais et émoluments.
 Art. 3 (9) Interventions de police
-a) services spéciaux, notamment en cas de manifestation commerciale, sportive ou culturelle, noce, réception, accompagnement de véhicules ou de transports spéciaux,
-surveillance et accompagnement :
+a)
+
+services spéciaux, notamment en cas de manifestation commerciale, sportive ou culturelle, noce, réception, accompagnement de véhicules
+ou de transports spéciaux, surveillance et accompagnement :
 1°
 
 émolument de base
@@ -50,15 +52,15 @@ pour l'usage d'un véhicule ou d'un bateau (forfait heure)
 
 4°
 
-- automobile
+– automobile
 
 50 F
 
-- motocyclette
+– motocyclette
 
 20 F
 
-- bateau
+– bateau
 
 50 F
 
@@ -106,12 +108,18 @@ apposition, gardiature ou levée de scellés
 75 F
 
 Art. 4 (9) Dispositifs d'alarme et fausses alertes
-a) dispositifs d'alarme silencieuse raccordés aux tableaux de signalisation de la police :
-1° taxe unique de branchement
+a)
+
+dispositifs d'alarme silencieuse raccordés aux tableaux de signalisation de la police :
+1°
+
+taxe unique de branchement
 
 800 F
 
-2° taxe annuelle pour le système de transmission d'alarme « Infranet »
+2°
+
+taxe annuelle pour le système de transmission d'alarme « Infranet »
 
 1 200 F
 
@@ -128,7 +136,10 @@ pour chaque intervention de la police provoquée par une fausse alerte en rappor
 350 F
 
 Art. 5 (9) Autorisations et attestations
-a) (13)
+a)
+
+(13)
+
 b)
 
 établissement d'un livret de travail
@@ -139,12 +150,18 @@ dispense de l'obligation de tenir le livret de travail
 
 50 F
 
-- renouvellement
+– renouvellement
 
 50 F
 
-c) (11)
-d) (11)
+c)
+
+(11)
+
+d)
+
+(11)
+
 e)
 
 certificat de bonne vie et mœurs ou attestation spéciale
@@ -187,16 +204,16 @@ macaron pour médecin, huissier, etc.
 
 100 F
 
-- renouvellement
+– renouvellement
 l)
-
-30 F
 
 autres autorisations
 
+Art. 5A (9) Vente aux enchères des armes confisquées
+
+30 F
 100 à 500 F
 
-Art. 5A (9) Vente aux enchères des armes confisquées
 a)
 
 constitution du dossier
@@ -376,11 +393,12 @@ i)
 
 recherches, interventions et prestations non énumérées ci-dessus, par heure
 
+75 F
+
 j)
 
 autres prestations
 
-75 F
 10 à 100 F
 
 Art. 11(12) Vente d'imprimés et de fournitures
@@ -432,13 +450,6 @@ Entrée en vigueur
 31.10.1990
 08.04.1992
 18.08.1993
-22.12.1993
-03.05.1995
-29.11.1995
-05.04.2000
-22.08.2000
-27.06.2001
-19.06.2002
 
 17.10.1985
 13.02.1986
@@ -447,6 +458,16 @@ Entrée en vigueur
 08.11.1990
 16.04.1992
 26.08.1993
+
+22.12.1993
+03.05.1995
+29.11.1995
+05.04.2000
+22.08.2000
+27.06.2001
+19.06.2002
+28.02.2006
+
 01.01.1994
 01.02.1995
 07.12.1995
@@ -454,6 +475,7 @@ Entrée en vigueur
 31.08.2000
 18.06.2001
 27.06.2002
+28.02.2006
 
 Modifications :
 1. a. : 3/e
@@ -462,7 +484,8 @@ Modifications :
 4. n.t. : 5/c
 5. n.t. : 3/c, 5/h
 6. n. : 5A
-7. n. : (d. : 7/b-f7/c-g) 7/b
+7. n. : (d. : 7/b-f
+7/c-g) 7/b
 8. n.t. : dénomination du département (1/1)
 9. n.t. : 3-5, 5A, 6-8, 10-12; a. : 9
 10. n.t. : 6/a-c
@@ -470,3 +493,6 @@ Modifications :
 12. n.t. : 11
 13. a. : 5/a
 14. a. : 11/c
+15. n.t. : rectification selon 7C/1, B 2 05 (1)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
