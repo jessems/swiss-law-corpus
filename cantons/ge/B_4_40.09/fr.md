@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 40.09"
 title: "Règlement instituant une commission consultative de statistique socio-sanitaire"
 lang: "fr"
-version: "2005-05-26"
-source: "https://www.lexfind.ch/tolv/173928/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/173929/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31286"
 format: "pdf"
 ---
@@ -22,8 +22,7 @@ Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
 Art. 1 Institution
 1 Sous la dénomination de « commission consultative de statistique socio-sanitaire » (ci-après : la commission), il est institué une commission technique.
-2 Rattachée au département des finances dont dépend l'office cantonal de la statistique, la commission réunit des représentants des principaux partenaires du système socio-sanitaire,
-fournisseurs ou utilisateurs de données statistiques.
+2 Rattachée au département des finances (6) dont dépend l'office cantonal de la statistique, la commission réunit des représentants des principaux partenaires du système sociosanitaire, fournisseurs ou utilisateurs de données statistiques.
 Art. 2 Compétences
 La commission a pour mission :
 a) de formuler les besoins d'information statistique dans le domaine socio-sanitaire et d'en définir les champs d'investigation, ainsi que de contribuer à la détermination des
@@ -75,8 +74,8 @@ de ses membres.
 à cette dernière de l'avancement des travaux et des conclusions de l'étude.
 4 Dans la règle, la commission présente au Conseil d'Etat un rapport annuel sur son activité.
 Art. 6 (3) Comité
-1 Les membres de la commission désignés aux lettres a à h, représentant les départements de la solidarité et de l'emploi, de l'économie et de la santé, de l'instruction publique, ainsi
-que des finances, constituent le comité de la commission.
+1 Les membres de la commission désignés aux lettres a à h, représentant les départements de la solidarité et de l'emploi, (6) de l'économie et de la santé, (6) de l'instruction publique,
+ainsi que des finances, (6) constituent le comité de la commission.
 2 Le comité veille à la coordination entre les départements dans le domaine de la statistique socio-sanitaire, notamment pour la préparation et la mise en œuvre de son développement
 et des instruments de suivi liés à la planification sanitaire du canton.
 
@@ -106,14 +105,20 @@ Entrée en vigueur
 
 29.05.2002
 18.05.2005
+28.02.2006
 
 06.06.2002
 26.05.2005
+28.02.2006
 
 Modifications :
 1. n.t. : dénomination du département (6/1)
 2. n.t. : 3/1
-3. n. : (d. : 2/c-e2/e-g) 2/c-d;
+3. n. : (d. : 2/c-e
+2/e-g) 2/c-d;
 n.t. : 2/a, 3/1b, 3/1d, 3/1h, 3/1q-t, 4/1, 6
 4. n.t. : 3/1q; a. : 3/1a
 5. n.t. : 3/1m
+6. n.t. : rectification selon 7C/1, B 2 05 (1, 6)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
