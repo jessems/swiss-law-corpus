@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d'habitation (mesures de soutien en faveur des locataires et de l'emploi)"
 lang: "fr"
-version: "2003-11-29"
-source: "https://www.lexfind.ch/tolv/177009/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177012/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31561"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ c) l'aliénation d'appartements loués, en application de l'article 39.
 4 Il n'y a pas de changement d'affectation lorsque des locaux à usage commercial, administratif, artisanal ou industriel ont été temporairement affectés à l'habitation et qu'ils retrouvent
 leur destination commerciale, administrative, artisanale ou industrielle antérieure, pour autant qu'ils n'aient jamais été précédemment affectés au logement.(2)
 Art. 4 Compétence
-Le département des constructions et des technologies de l'information est l'autorité compétente pour l'application de la présente loi.
+Le département des constructions et des technologies de l'information (9) (ci-après : le département) est l'autorité compétente pour l'application de la présente loi.
 
 Chapitre II Démolitions
 Art. 5 Principe
@@ -367,7 +367,6 @@ ne peut les revendre que sous la même forme, sous réserve de l'obtention d'une
 Relogement du locataire
 
 5 Au cas où l'autorisation est délivrée, celle-ci peut être soumise à certaines conditions concernant le relogement du locataire.
-6 (6)
 
 Chapitre VIII Dispositions générales
 Art. 40 Procédure d'autorisation
@@ -386,8 +385,8 @@ des dispositions des alinéas 4 et 5 du présent article.
 individuellement les locataires des dispositions des alinéas 4 et 5 du présent article.
 4 L'ouverture du chantier est subordonnée au relogement des locataires touchés par l'autorisation définitive.
 5 Lorsque le revenu des locataires est modeste, l'office du logement social assiste le propriétaire, afin que les locataires soient relogés à des conditions économiques et sociales
-
 satisfaisantes.
+
 Art. 42A(2) Travaux ordonnés par le département
 En cas de défaut d'entretien mettant en péril une structure ou l'habitabilité d'un immeuble, le département, notamment sur demande d'un locataire, peut ordonner l'exécution des travaux
 nécessaires, le cas échéant les faire exécuter aux frais du propriétaire selon la procédure des travaux d'office prévus aux articles 133 et suivants et 140 et suivants de la loi sur les
@@ -461,17 +460,19 @@ Date d'adoption Entrée en vigueur
 
 L 5 20
 
-L sur les démolitions, transformations et rénovations de maisons d'habitation (mesures de soutien en
-faveur des locataires et de l'emploi)
+L sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en
+faveur des locataires et de l’emploi)
 
 25.01.1996
 
 23.03.1996
 
 07.11.1997
-25.03.1999
 
 10.01.1998
+
+25.03.1999
+
 16.10.1999
 
 11.06.1999
@@ -483,15 +484,19 @@ faveur des locataires et de l'emploi)
 19.06.2002
 02.05.2003
 01.10.2003
+28.02.2006
 
 13.01.2001
 02.06.2001
 19.06.2002
 28.06.2003
 29.11.2003
+28.02.2006
 
 Modifications :
-1. n. : (d. : 17/5-717/6-8) 17/5
+
+1. n. : (d. : 17/5-7
+17/6-8) 17/5
 2. n. : 6/3, 8/2 phr. 3, 11/2-3, 15/6, 42A-43A, 50/3;
 n.t. : 3/1d, 3/2, 3/4, 6/2 phr. 1, 8/2 phr. 2, 9/1 phr. 1, 11/1 phr. 1, 12, 16/a, 25/3, 39/3, (ATF du 01.09.2000)
 3. n.t. : 24/2, 45 (note), 45/1-2, 46;
@@ -501,3 +506,4 @@ a. : 24/3, 47
 6. a. : 39/6 (ATF 128 I 206)
 7. n. : 9/3-5, 11/1 phr. 1
 8. n.t. : 17/6-7
+9. n.t. : rectification selon 7C/1, B 2 05 (4)
