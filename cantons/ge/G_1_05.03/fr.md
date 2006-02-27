@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 05.03"
 title: "Règlement concernant l'application des prescriptions fédérales et cantonales sur la taxe d'exemption de l'obligation de servir"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/175398/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/175401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31419"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement concernant l'application des
 prescriptions fédérales et cantonales sur la taxe
 d'exemption de l'obligation de servir
+(RaTE)
 
 G 1 05.03
 
@@ -23,11 +24,11 @@ Le CONSEIL D'ETAT de la République et canton de Genève,
 vu la loi d'application des dispositions fédérales sur la taxe d'exemption de l'obligation de servir (LTEO), du 14 janvier 1961,
 arrête :
 Art. 1 Autorité de taxation et de perception
-1 Le service de la taxe d'exemption de l'obligation de servir, relevant du département des finances, est chargé de l'application des dispositions de la loi fédérale sur la taxe d'exemption
-de l'obligation de servir, du 12 juin 1959 (ci-après : LTEO), conformément au règlement d'exécution du Conseil fédéral du 30 août 1995 (ci-après : OTEO).
+1 Le service de la taxe d'exemption de l'obligation de servir, relevant du département des finances, (1) est chargé de l'application des dispositions de la loi fédérale sur la taxe
+d'exemption de l'obligation de servir, du 12 juin 1959 (ci-après : LTEO), conformément au règlement d'exécution du Conseil fédéral, du 30 août 1995 (ci-après : OTEO).
 2 Le service de la taxe d'exemption de l'obligation de servir est désigné comme autorité de taxation et de recouvrement.
 Art. 2 Secret de fonction
-Le chef du département des finances est l'autorité compétente pour délier du secret de fonction au sens de l'article 16, alinéa 2, OTEO.
+Le chef du département des finances (1) est l'autorité compétente pour délier du secret de fonction au sens de l'article 16, alinéa 2, OTEO.
 Art. 3 Registre des assujettis
 Le service de la taxe d'exemption de l'obligation de servir établit et tient à jour le registre des assujettis à la taxe d'exemption de l'obligation de servir.
 Art. 4 Conservation des données
@@ -71,11 +72,16 @@ Entrée en vigueur
 
 G 1 05.03
 
-R concernant l'application des prescriptions fédérales et cantonales sur la taxe d'exemption de
-l'obligation de servir
+R concernant l’application des prescriptions fédérales et cantonales sur la taxe d’exemption de
+l’obligation de servir
 
 18.12.1996
 
 01.01.1997
 
-Modification : néant
+28.02.2006
+
+28.02.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1, 2)
