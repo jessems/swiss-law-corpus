@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 60.03"
 title: "Règlement d'application de la loi sur la répression des fraudes dans le commerce des engrais et autres produits employés en agriculture"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/174402/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/174405/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31328"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement d'application de la loi sur la
 répression des fraudes dans le commerce des
 engrais et autres produits employés en
 agriculture
+(RRFCE)
 
 M 2 60.03
 
@@ -96,7 +97,7 @@ c) le degré de pureté de la matière.
 
 Chapitre III Dispositions générales
 Art. 6 Autorité d'application
-L'application du présent règlement est confiée au département du territoire.
+L'application du présent règlement est confiée au département du territoire.(4)
 Art. 7 Sanctions pénales
 Les contrevenants aux dispositions du présent règlement sont passibles des peines de police.
 
@@ -108,7 +109,7 @@ Date d'adoption Entrée en vigueur
 
 M 2 60.03
 
-R d'application de la loi sur la répression des fraudes dans le commerce des engrais et autres produits
+R d’application de la loi sur la répression des fraudes dans le commerce des engrais et autres produits
 employés en agriculture
 
 13.06.1903
@@ -121,12 +122,15 @@ employés en agriculture
 
 20.12.1989
 22.12.1993
+28.02.2006
 
 30.12.1989
 01.01.1994
+28.02.2006
 
 Modifications :
 1. Refonte du règlement
 Création du RSG
 2. n.t. : dénomination du département (6)
 3. n.t. : dénomination du département (6)
+4. n.t. : rectification selon 7C/1, B 2 05 (6)
