@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.08"
 title: "Règlement relatif aux établissements d'exécution de peines de courte durée, de fin de peine et de semi-détention"
 lang: "fr"
-version: "1996-06-06"
-source: "https://www.lexfind.ch/tolv/172354/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/172355/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31138"
 format: "pdf"
 ---
@@ -218,8 +218,8 @@ tout temps, d'un contrôle par le directeur, respectivement par le chef de servi
 
 Chapitre VIII Discipline et sanctions
 Art. 38 Devoir général
-Les personnes détenues ont l'obligation de respecter les dispositions du présent règlement, les instructions du département des institutions (ci-après : le département) et du service de
-l'application des peines et mesures, ainsi que les ordres du directeur, de son remplaçant, respectivement du chef de service, de son adjoint, et du personnel.
+Les personnes détenues ont l'obligation de respecter les dispositions du présent règlement, les instructions du département des institutions (1) (ci-après : le département) et du service
+de l'application des peines et mesures, ainsi que les ordres du directeur, de son remplaçant, respectivement du chef de service, de son adjoint, et du personnel.
 Art. 39 Attitude de la personne détenue
 La personne détenue doit observer une attitude correcte à l'égard du personnel, des autres personnes détenues et des tiers.
 Art. 40 Actes prohibés
@@ -284,7 +284,7 @@ compétente. A cet effet, un fonctionnaire du service de l'application des peine
 l'examen du cas.
 3 Le directeur, respectivement le chef de service, signale à l'autorité de placement tout cas qui ne serait pas examiné dans le délai prescrit par le code pénal.
 
-Titre V Dispositions finales
+Titre V Dispositions finales et transitoires
 Art. 48 Instructions complémentaires et ordres de service
 1 Le département, la fondation et le service de l'application des peines et mesures édictent, sur la base du présent règlement, les instructions complémentaires nécessaires.
 2 Les ordres de service du directeur, respectivement du chef de service, de l'établissement sont soumis à l'approbation du service de l'application des peines et mesures.
@@ -301,12 +301,21 @@ Intitulé
 
 F 1 50.08
 
-R relatif aux établissements d'exécution de peines de courte durée, de fin de peine et de semidétention
-
-Modification : néant
+R relatif aux établissements d’exécution de peines de courte durée, de fin de peine et de semidétention
 
 Date d'adoption
-29.05.1996
 
 Entrée en vigueur
+
+29.05.1996
+
 06.06.1996
+
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (38)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
