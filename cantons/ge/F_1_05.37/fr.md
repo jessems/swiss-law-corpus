@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.37"
 title: "Règlement sur les agents de sécurité municipaux"
 lang: "fr"
-version: "2004-12-14"
-source: "https://www.lexfind.ch/tolv/174848/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/174849/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31364"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ Art. 2 Rattachement organique, nomination
 1 Les agents de sécurité municipaux sont engagés par les communes et sont à leur charge y compris l'habillement et l'équipement.
 2 Les agents de sécurité municipaux sont soumis à l'autorité du maire ou du conseil administratif de la commune. Ils prêtent serment devant eux.
 3 Sous réserve de l'article 3, alinéa 2, les agents de sécurité municipaux agissent sous la responsabilité du maire ou du conseil administratif à l'égard des tiers.
-4 La nomination des agents de sécurité municipaux doit être approuvée par le département des institutions (ci-après : département).
+4 La nomination des agents de sécurité municipaux doit être approuvée par le département des institutions (6) (ci-après : département).
 Art. 3 Rattachement fonctionnel
 1 Le département fixe, en accord avec chaque commune concernée , les modalités de collaboration entre les services de police et le maire ou le conseil administratif, sous réserve des
 articles 6 et 7 de la loi.
@@ -116,7 +116,7 @@ Art. 15 Contrôle du stationnement
 3 Les agents municipaux exercent leur activité sous la responsabilité exclusive du maire ou du conseil administratif de la commune. Ils prêtent serment devant eux.
 4 Préalablement à leur engagement, la police procède à une enquête de moralité.
 
-Chapitre VIII Dispositions finales
+Chapitre VIII Dispositions finales et transitoires
 Art. 16 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er juin 1999.
 Art. 17 Dispositions transitoires
@@ -145,19 +145,28 @@ Entrée en vigueur
 
 28.07.1999
 11.10.2000
-17.01.2001
-25.08.2004
-06.12.2004
 
 05.08.1999
 20.10.2000
+
+17.01.2001
+25.08.2004
+06.12.2004
+28.02.2006
+
 25.01.2001
 02.09.2004
 14.12.2004
+28.02.2006
 
 Modifications :
 1. n. : 6/lettre l
-2. n.t. : 6/d; a. : 6/i ( d. : 6/j-k6/i-k)
+2. n.t. : 6/d; a. : 6/i ( d. : 6/j-k
 3. n. : 7/3 n° 316-319; n.t. : 4/1
 4. n.t. : 6/j, 7
 5. n. : 6/lettre l
+6. n.t. : rectification selon 7C/1, B 2 05 (2)
+
+6/i-k)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
