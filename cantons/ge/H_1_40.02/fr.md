@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 40.02"
 title: "Règlement d'application de l'ordonnance fédérale sur les concessions pour le transport des voyageurs"
 lang: "fr"
-version: "2001-10-01"
-source: "https://www.lexfind.ch/tolv/171325/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/171326/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31025"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ Chapitre I Dispositions générales
 Art. 1 Autorité compétente
 Autorisations cantonales
 
-1 Les décisions relatives aux autorisations visées aux articles 6, alinéa 2, et 32 à 36 de l'ordonnance fédérale sont de la compétence du département du territoire (ci-après :
+1 Les décisions relatives aux autorisations visées aux articles 6, alinéa 2, et 32 à 36 de l'ordonnance fédérale sont de la compétence du département du territoire (1) (ci-après :
 département).
 Surveillance
 
@@ -147,10 +147,19 @@ H 1 40.02
 
 R d'application de l'ordonnance fédérale sur les concessions pour le transport des voyageurs
 
-Modification : néant
-
 Date d'adoption
-12.09.2001
 
 Entrée en vigueur
+
+12.09.2001
+
 01.10.2001
+
+28.02.2006
+
+28.02.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
