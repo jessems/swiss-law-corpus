@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 35.06"
 title: "Règlement fixant le montant des indemnités des vétérinaires et des inspecteurs des ruchers pour leurs vacations officielles"
 lang: "fr"
-version: "2002-12-19"
-source: "https://www.lexfind.ch/tolv/174717/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/174718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31351"
 format: "pdf"
 ---
@@ -126,8 +126,8 @@ Art. 6 Rapports d'inspections et notes d'honoraires
 
 Section 3 Dispositions générales
 Art. 7 Adaptation des tarifs
-Le Conseil d'Etat, sur proposition du département du territoire, peut adapter partiellement ou totalement les indemnités fixées dans le présent règlement, tous les 5 ans, en fonction de
-l'indice genevois des prix à la consommation.
+Le Conseil d'Etat, sur proposition du département du territoire, (1) peut adapter partiellement ou totalement les indemnités fixées dans le présent règlement, tous les 5 ans, en fonction
+de l'indice genevois des prix à la consommation.
 Art. 8 Clause abrogatoire
 Le règlement fixant le montant des indemnités des vétérinaires pour leurs vacations officielles, du 19 décembre 1984, est abrogé.
 Art. 9 Entrée en vigueur
@@ -150,4 +150,11 @@ vacations officielles
 
 19.12.2002
 
-Modification : néant
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (7)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
