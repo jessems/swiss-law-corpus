@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 1 10.04"
 title: "Règlement portant sur l'organisation du réseau routier"
 lang: "fr"
-version: "2004-10-23"
-source: "https://www.lexfind.ch/tolv/170200/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/170203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30921"
 format: "pdf"
 ---
 
 Règlement portant sur l'organisation du réseau
 routier
+(RORR)
 
 L 1 10.04
 
@@ -27,8 +28,8 @@ Art. 1 Objet
 Le présent règlement, dans le respect du droit fédéral, détermine l'établissement du plan directeur du réseau routier, sa hiérarchie et les plans d'organisation spécifique à chaque mode
 de déplacement, à savoir les transports privés motorisés, les transports collectifs, les transports professionnels, les deux-roues légers et les déplacements à pied.
 Art. 2 Autorité compétente
-Le département du territoire (ci-après : le département), en tant qu'autorité organisatrice des transports, dirige l'organisation du réseau routier et assure la coordination avec les autres
-départements concernés.
+Le département du territoire (1) (ci-après : le département), en tant qu'autorité organisatrice des transports, dirige l'organisation du réseau routier et assure la coordination avec les
+autres départements concernés.
 Art. 3 Concertation - consultation
 Le département associe le Conseil des déplacements à l'élaboration et à la mise en œuvre du plan directeur du réseau routier et de son organisation. Il s'assure que les communes
 concernées ont été consultées.
@@ -92,7 +93,6 @@ Art. 16 Plan d'organisation
 consultation des milieux intéressés.
 
 Section 5 Deux-roues légers
-
 Art. 17 Définition
 Les deux-roues légers comprennent les cyclomoteurs et les bicyclettes au sens des articles 18 et 24 de l'ordonnance fédérale concernant les exigences techniques requises pour les
 véhicules routiers, du 19 juin 1995 et les engins assimilés à des véhicules mentionnés à l'article 1, alinéa 10, de l'ordonnance fédérale sur les règles de la circulation routière, du 13
@@ -133,10 +133,17 @@ L 1 10.04
 
 R portant sur l'organisation du réseau routier
 
-Modification : néant
-
 Date d'adoption
-27.09.2004
 
 Entrée en vigueur
+
+27.09.2004
+
 23.10.2004
+
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (2)
