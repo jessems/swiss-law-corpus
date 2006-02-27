@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.24"
 title: "Règlement relatif à l'installation et à l'utilisation d'appareils employant comme dissolvant des hydrocarbures chlorés"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/172749/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/172752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31173"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement relatif à l'installation et à l'utilisation
 d'appareils employant comme dissolvant des
 hydrocarbures chlorés
+(RAHC)
 
 L 5 05.24
 
@@ -27,7 +28,7 @@ arrête :
 Art. 1 (1)
 Quiconque a l'intention d'installer ou d'utiliser, dans une entreprise non soumise à la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, (3) des appareils pour le
 nettoyage des vêtements employant comme dissolvant des hydrocarbures chlorés, tels que trichloréthylène ou d'autres substances toxiques, doit au préalable en demander
-l'autorisation au département de l'économie et de la santé.
+l'autorisation au département de l'économie et de la santé.(6)
 Art. 2
 Les appareils spécifiés sous article 1 ci-dessus ne peuvent être installés que dans des locaux utilisés exclusivement pour l'exercice d'un métier ou d'une industrie, donc en aucun cas
 dans des locaux servant d'habitation ou de débit.
@@ -50,7 +51,7 @@ Date d'adoption
 
 L 5 05.24
 
-R relatif à l'installation et à l'utilisation d'appareils employant comme dissolvant des hydrocarbures
+R relatif à l’installation et à l’utilisation d’appareils employant comme dissolvant des hydrocarbures
 chlorés
 
 29.03.1934
@@ -67,11 +68,13 @@ Entrée en vigueur
 17.01.1967
 20.06.1988
 22.12.1993
+28.02.2006
 
 07.05.1961
 24.01.1967
 30.06.1988
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : 1, 6
@@ -80,3 +83,4 @@ Création du RSG
 3. n.t. : 1
 4. n.t. : 2°cons., 6
 5. n.t. : dénomination du département (1)
+6. n.t. : rectification selon 7C/1, B 2 05 (1)
