@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 36.01"
 title: "Règlement d'application de la loi sur l'intégration des personnes handicapées"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/176661/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/176662/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31533"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ d) les conditions relatives au projet institutionnel et à l'aménagement des lo
 e) la procédure d'octroi de subventions d'exploitation;
 f) la procédure d'octroi de subventions d'investissements.
 Art. 2 Autorité compétente
-Le département de la solidarité et de l'emploi (ci-après : département), soit pour lui la direction générale de l'action sociale est chargé de l'exécution de la loi, sous réserve des
+Le département de la solidarité et de l'emploi (1) (ci-après : département), soit pour lui la direction générale de l'action sociale est chargé de l'exécution de la loi, sous réserve des
 compétences que la loi ou le présent règlement attribue à une autre instance.
 
 Chapitre II Financement des mesures d'intégration
@@ -95,8 +95,8 @@ le dépôt de la demande complète.
 2 L'autorisation d'exploitation mentionne :
 a) le nom et/ou la raison sociale du titulaire de l'autorisation;
 b) le nom et/ou la raison sociale de l'établissement;
-c) le nom du directeur de l'établissement;
 
+c) le nom du directeur de l'établissement;
 d) le nombre de places d'accueil et leur classification;
 e) les différents types d'accueil, durables ou temporaires, possibles.
 3 Il est perçu :
@@ -148,7 +148,7 @@ Art. 23 Versement
 2 Les mensualités sont des avances calculées notamment en fonction du nombre de places d'accueil et du taux budgété d'occupation, tels que ces éléments ressortent des budgets
 présentés par le titulaire de l'autorisation d'exploitation et approuvés par l'office cantonal des personnes âgées.
 3 En fin d'année, les subventions sont réévaluées en fonction des taux d'occupation effectifs.
-Art. 24 Comptabilité et statistiques - obligations des titulaires d'autorisation d'exploitation
+Art. 24 Comptabilité et statistiques – obligations des titulaires d'autorisation d'exploitation
 1 Le titulaire d'une autorisation d'exploitation, doit, pour chaque établissement faisant l'objet d'une autorisation, tenir une comptabilité et des statistiques complètes et distinctes.
 2 Sur proposition de la direction générale de l'action sociale, le département fixe annuellement les directives comptables et statistiques prévues à l'article 21, lettre f de la loi, ainsi que
 le calendrier de remise de ces documents.
@@ -165,22 +165,22 @@ d) du devis général détaillé;
 e) du plan de financement des travaux envisagés, avec la répercussion sur les budgets annuels d'exploitation;
 f) du calendrier de réalisation des travaux.
 Art. 26 Examen et décision pour des demandes de construction, de rénovation ou d'aménagement
-1 La demande est examinée conjointement par le département de la solidarité et de l'emploi et par le département des constructions et des technologies de l'information, en particulier
-sous l'angle de la qualité et du coût de la construction.
+1 La demande est examinée conjointement par le département de la solidarité et de l'emploi (1) et par le département des constructions et des technologies de l'information, (1) en
+particulier sous l'angle de la qualité et du coût de la construction.
 2 Sur la base de leur rapport conjoint, le Conseil d'Etat peut proposer au Grand Conseil d'accorder, par une loi, une subvention d'investissement, le cas échéant sur la base d'un créditcadre.
 Art. 27 Examen et décision pour des demandes d'équipement
-1 La demande est examinée par le département de la solidarité et de l'emploi, en particulier sous l'angle de la qualité et du coût de l'équipement prévu.
+1 La demande est examinée par le département de la solidarité et de l'emploi, (1) en particulier sous l'angle de la qualité et du coût de l'équipement prévu.
 2 Sur la base de son rapport, le Conseil d'Etat peut proposer au Grand Conseil d'accorder, par une loi, une subvention d'investissement, le cas échéant sur la base d'un crédit-cadre.
 Art. 28 Versement
 1 Lorsque le Grand Conseil a approuvé le montant de la subvention d'investissement, la subvention est versée au titulaire de l'autorisation à l'achèvement des travaux.
 2 Pour les subventions destinés à la construction, la rénovation ou l'aménagement, les pièces suivantes sont présentés à cet effet :
 a) déclarations formelles et sans réserves des artisans et entrepreneurs reconnaissant avoir été payés et n'avoir pas lieu de requérir l'inscription d'une hypothèque légale, au sens
 de l'article 837, alinéa 1, chiffre 3, du code civil;
-b) permis d'occuper et d'habiter délivrés par le département des constructions et des technologies de l'information;
+b) permis d'occuper et d'habiter délivrés par le département des constructions et des technologies de l'information; (1)
 c) attestation prouvant le paiement des taxes d'équipement, d'épuration des eaux usées et d'écoulement des eaux.
 3 L'Etat peut consentir des versements par acomptes, échelonnés au gré de l'avancement des travaux.
-4 Durant les travaux, les agents et les mandataires de l'Etat ont libre-accès aux chantiers et aux installations. Ils vérifient, en particulier, que les travaux exécutés sont conformes aux
 
+4 Durant les travaux, les agents et les mandataires de l'Etat ont libre-accès aux chantiers et aux installations. Ils vérifient, en particulier, que les travaux exécutés sont conformes aux
 plans agréés.
 5 Sur demande, le titulaire de l'autorisation d'exploitation est tenu de remettre aux agents et aux mandataires de l'Etat les originaux de tous les devis, factures et comptes, y compris les
 comptes bancaires.
@@ -199,10 +199,19 @@ K 1 36.01
 
 R d'application de la loi sur l'intégration des personnes handicapées
 
-Modification : néant
-
 Date d'adoption
-26.11.2003
 
 Entrée en vigueur
+
+26.11.2003
+
 01.01.2004
+
+28.02.2006
+
+28.02.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2, 26, 27, 28)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
