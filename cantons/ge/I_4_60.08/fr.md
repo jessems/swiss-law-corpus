@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 4 60.08"
 title: "Règlement relatif au logement des travailleurs saisonniers"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/171873/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/171876/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31081"
 format: "pdf"
 ---
 
 Règlement relatif au logement des travailleurs
 saisonniers
+(RLTS)
 
 I 4 60.08
 
@@ -91,8 +92,8 @@ dispositif assurant toute sécurité. Un chauffe-eau suffisamment important doit
 convenablement pendant la saison froide ou dans l'entre-saison.
 4 L'accès aux WC et douches doit être possible depuis le ou les logements sans que les usagers soient obligés de sortir du ou des bâtiments où ils sont logés.
 5 Des lave-mains en suffisance doivent être installés à proximité immédiate des WC lorsque ceux-ci ne sont pas aménagés dans le même local que les douches et lavabos.
-Art. 15 Buanderie et séchoir
 
+Art. 15 Buanderie et séchoir
 A défaut de buanderie générale, il doit être aménagé un local à destination de chambre à lessive et de séchoir pour les effets personnels. Ce local doit comporter un étendage
 approprié.
 Art. 16 Cuisine et dépôt de vivres
@@ -110,9 +111,9 @@ Art. 19 Femmes
 Lorsque des personnes de sexe féminin sont occupées au réfectoire, à la cuisine ou dans les pavillons pour les travaux d'entretien, elles doivent disposer de logements et
 d'installations sanitaires séparés.
 
-Chapitre III Dispositions finales
+Chapitre III Dispositions finales et transitoires
 Art. 20 Application
-1 Le département des constructions et des technologies de l'information est chargé de l'application du présent règlement.
+1 Le département des constructions et des technologies de l'information (3) est chargé de l'application du présent règlement.
 2 Il concerne strictement les travailleurs saisonniers au bénéfice d'un permis de séjour « A ».
 Art. 21 Obligation
 Les entreprises ont l'obligation de communiquer ou d'annoncer au service compétent, au plus tard le 31 janvier de chaque année, l'adresse des logements qu'ils peuvent mettre à
@@ -141,10 +142,13 @@ Entrée en vigueur
 
 20.12.1989
 22.12.1993
+28.02.2006
 
 30.12.1989
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : dénomination du département (20/1)
 2. n.t. : dénomination du département (20/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (20)
