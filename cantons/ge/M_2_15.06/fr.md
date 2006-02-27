@@ -3,23 +3,24 @@ jurisdiction: "GE"
 number: "M 2 15.06"
 title: "Règlement sur la lutte contre le feu bactérien"
 lang: "fr"
-version: "2002-10-10"
-source: "https://www.lexfind.ch/tolv/176249/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/176252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31497"
 format: "pdf"
 ---
 
 Règlement sur la lutte contre le feu bactérien
+(RLFB)
 
 M 2 15.06
 
 Tableau historique
 du 2 octobre 2002
-(Entrée en vigueur :10 octobre 2002)
+(Entrée en vigueur : 10 octobre 2002)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu les articles 148 et suivants, et 173 de loi fédérale sur l'agriculture, du 29 avril 1998 (ci-après la loi fédérale);
-vu l'ordonnance fédérale sur la protection des végétaux, du 28 février 2001 (ci-après l'ordonnance);
+vu les articles 148 et suivants, et 173 de loi fédérale sur l'agriculture, du 29 avril 1998 (ci-après : la loi fédérale);
+vu l'ordonnance fédérale sur la protection des végétaux, du 28 février 2001 (ci-après : l'ordonnance);
 vu l'ordonnance du département fédéral de l'économie, du 15 avril 2002, relative aux végétaux interdits;
 vu l'article 55, alinéa 2, de la loi fédérale sur la procédure administrative, du 20 décembre 1968;
 vu l'article 66, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985,
@@ -31,7 +32,7 @@ Le présent règlement a pour but de fournir au canton les bases nécessaires à
 maladie particulièrement dangereuse et contagieuse qui noircit et déforme jusqu'à la mort les arbres fruitiers à pépins et les arbres et arbustes indigènes et ornementaux à pépins de la
 famille des rosacées.
 Art. 2 Autorité compétente
-1 Le département du territoire, soit pour lui, le service de l'agriculture (ci-après le service) est l'autorité compétente pour l'application du présent règlement.
+1 Le département du territoire, (1) soit pour lui, le service de l'agriculture (ci‑après : le service) est l'autorité compétente pour l'application du présent règlement.
 2 Il travaille selon les directives de l'office fédéral de l'agriculture et des stations fédérales de recherches agronomiques.
 Art. 3 Champ d'application
 1 Les dispositions du présent règlement s'appliquent aux plantes hôtes du feu bactérien.
@@ -93,8 +94,8 @@ dans la limite des taux de dédommagement fixés par la Confédération et le ca
 Chapitre IV Procédure et sanctions
 Art. 12 Mesures de lutte
 1 Le service avertit les intéressés des travaux à réaliser.
-2 Il fixe un délai d'élimination ou de destruction.
 
+2 Il fixe un délai d'élimination ou de destruction.
 3 En cas de non-exécution de ce travail dans le délai prescrit, l'éradication des plantes concernées est réalisée aux frais des contrevenants.
 4 Les recours contre les décisions du service n'ont pas d'effet suspensif.
 Art. 13 Contrôleurs
@@ -170,10 +171,17 @@ M 2 15.06
 
 R sur la lutte contre le feu bactérien
 
-Modification : néant
-
 Date d'adoption
-02.10.2002
 
 Entrée en vigueur
+
+02.10.2002
+
 10.10.2002
+
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (2)
