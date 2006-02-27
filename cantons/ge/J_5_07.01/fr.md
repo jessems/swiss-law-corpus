@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 5 07.01"
 title: "Règlement d'application de la loi instituant une assurance en cas de maternité et d'adoption"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/178253/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31687"
 format: "pdf"
 ---
 
 Règlement d'application de la loi instituant une
 assurance en cas de maternité et d'adoption
+(RAMat)
 
 J 5 07.01
 
@@ -90,10 +91,9 @@ Art. 12 Paiement des prestations
 paiement par les soins de la caisse de compensation.
 Art. 13 Dénonciation
 Les caisses de compensation autorisées à pratiquer l'assurance cantonale en cas de maternité et d'adoption et le fonds de compensation de l'assurance-maternité ont le devoir de
-dénoncer les infractions dont ils ont connaissance au département de la solidarité et de l'emploi.
+dénoncer les infractions dont ils ont connaissance au département de la solidarité et de l'emploi.(2)
 
 Chapitre VI Voies de droit
-
 Art. 14 Procédure d'opposition
 1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel à la caisse qui a rendu la décision.
 2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, la caisse consigne l'opposition dans un procès-verbal signé par l'opposant
@@ -130,7 +130,7 @@ Intitulé
 
 J 5 07.01
 
-R d'application de la loi instituant une assurance en cas de maternité et d'adoption
+R d'application de la loi instituant une assurance en cas de maternité et d’adoption
 
 Date d'adoption
 
@@ -141,8 +141,11 @@ Entrée en vigueur
 01.07.2005
 
 09.11.2005
+28.02.2006
 
 01.01.2006
+28.02.2006
 
 Modifications :
 1. n.t. : 2/2, 7/3
+2. n.t. : rectification selon 7C/1, B 2 05 (13)
