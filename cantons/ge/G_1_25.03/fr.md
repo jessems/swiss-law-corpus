@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "G 1 25.03"
 title: "Règlement fixant le statut des corps de musique d'Elite et de Landwehr"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/175656/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/175660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31443"
 format: "pdf"
 ---
 
 Règlement fixant le statut des corps de musique
 d'Elite et de Landwehr
+(RStCMEL)
 
 G 1 25.03
 
@@ -22,16 +23,16 @@ Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
 Art. 1 (1) Subordination, but et composition
 1 Les corps de musique d'Elite et de Landwehr, respectivement fanfare et harmonie officielles de l'Etat de Genève (ci-après : corps de musique), sont des corps militaires cantonaux,
-placés sous l'autorité du département du territoire (ci-après : département).
+placés sous l'autorité du département du territoire(4) (ci-après : département).
 2 Leur but est de développer l'art musical dans le respect des traditions des anciens corps de musique militaire de la République et canton et prendre part aux services officiels
 mentionnés à l'article 2, alinéa 1.
-3 La composition respective et le nombre des registres de chacun des corps sont semblables à ceux qui sont arrêtés dans l'ordonnance du département militaire fédéral pour les
+3 La composition respective et le nombre des registres de chacun des corps sont semblables à ceux qui sont arrêtés dans l'ordonnance du Département militaire fédéral pour les
 fanfares de l'armée suisse.
 Art. 2 Services officiels
 1 Les corps de musique sont commandés par le département à différents services officiels, tels que :
 a) les cérémonies de prestation de serment du Conseil d'Etat, des membres du pouvoir judiciaire, ainsi que des conseillers administratifs, maires et adjoints;
 b) les obsèques d'un magistrat;
-c) les commémorations de la Restauration genevoise et du 1 er Juin;
+c) les commémorations de la Restauration genevoise et du 1 er juin;
 d) les cérémonies à la mémoire des soldats de Genève morts au service de la Patrie et des promotions civiques;
 e) les fêtes des écoles de la Ville de Genève;
 f) les cérémonies de promotion ainsi que de prise et de remise des emblèmes militaires des écoles et cours se déroulant dans le canton. (1)
@@ -90,8 +91,8 @@ Art. 13(1) Exclusions
 corps de musique, absences réitérées aux répétitions, incapacité musicale, sont prononcées par le commandant.
 2 La décision d'exclusion peut faire l'objet d'un recours au département, dans un délai de 10 jours à compter du lendemain de celui de sa notification.
 Art. 14 Mutations
-1 Les propositions d'admission, de réintégration et de promotion sont soumises au département préalablement à tout avis aux intéressés.
 
+1 Les propositions d'admission, de réintégration et de promotion sont soumises au département préalablement à tout avis aux intéressés.
 2 Les propositions d'admission de jeunes gens de moins de 18 ans révolus doivent porter la mention de l'accord obtenu du détenteur de l'autorité parentale, conformément à l'article 10,
 alinéa 2. (1)
 3 Les avis de démission, d'exclusion et de décès sont transmis sans délai au département.
@@ -122,7 +123,7 @@ Intitulé
 
 G 1 25.03
 
-R fixant le statut des corps de musique d'Elite et de Landwehr
+R fixant le statut des corps de musique d’Elite et de Landwehr
 
 Date d'adoption
 
@@ -138,12 +139,15 @@ Entrée en vigueur
 
 02.09.1992
 06.12.2004
+28.02.2006
 
 01.12.1992
 01.01.2005
+28.02.2006
 
 Modifications :
-1. n. : 4/3, ( d. : 16/216/3) 16/2
+1. n. : 4/3, ( d. : 16/2 >> 16/3) 16/2
 n.t. : 1, 2/1, 3, 6/3, 10, 13, 14/2, 19
 2. n. : 2/3 phr. 2, 16/3 phr. 3
 3. n.t. : 16/2
+4. n.t. : rectification selon 7C/1, B 2 05 (1)
