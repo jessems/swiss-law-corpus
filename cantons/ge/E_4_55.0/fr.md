@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 55.0"
 title: "Loi relative au concordat sur l'exécution des peines et mesures concernant les adultes et les jeunes adultes dans les cantons romands et du Tessin"
 lang: "fr"
-version: "1994-06-25"
-source: "https://www.lexfind.ch/tolv/169999/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/170000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30900"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Art. 1
 Le Conseil d'Etat est autorisé à adhérer, au nom de la République et canton de Genève, au concordat sur l'exécution des peines et mesures concernant les adultes et les jeunes
 adultes dans les cantons romands et du Tessin, du 22 octobre 1984, approuvé par le Conseil fédéral le 3 juin 1985.
 Art. 2
-Le département des institutions est chargé des relations avec les cantons concordataires.
+Le département des institutions (2) est chargé des relations avec les cantons concordataires.
 
 RSG
 
@@ -35,7 +35,7 @@ Intitulé
 
 E 4 55.0
 
-L relative au concordat sur l'exécution des peines et mesures concernant les adultes et les jeunes
+L relative au concordat sur l’exécution des peines et mesures concernant les adultes et les jeunes
 adultes dans les cantons romands et du Tessin
 
 Date
@@ -49,8 +49,13 @@ vigueur
 24.01.1987
 
 28.04.1994
+28.02.2006
 
 25.06.1994
+28.02.2006
 
-Modification :
+Modifications :
 1. n.t. : dénomination du département (2)
+2. n.t. : rectification selon 7C/1, B 2 05 (2)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
