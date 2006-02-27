@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 4 53.01"
 title: "Règlement d'application de la loi sur l'aide à la propriété individuelle"
 lang: "fr"
-version: "1997-11-01"
-source: "https://www.lexfind.ch/tolv/176859/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/176862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31548"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur l'aide à la
 propriété individuelle
+(RAPI)
 
 I 4 53.01
 
@@ -89,6 +90,7 @@ montant total maximum du cautionnement et les clauses obligatoires des conventio
 Section 4 Prêts fournis par l'Etat
 Art. 15 Prêts fournis par l'Etat
 Lorsqu'un resserrement du marché des capitaux rend le financement difficile, l'Etat peut aussi accorder lui-même des prêts aux conditions définies au chapitre V du règlement
+
 d'exécution de la loi générale sur le logement et la protection des locataires, du 24 août 1992.
 
 Chapitre IV Revente et restriction de droit public
@@ -117,7 +119,7 @@ sollicitées doivent être indiquées dans les conclusions de la demande.
 a) tous les documents utiles concernant l'identité du requérant, son domicile légal et le nombre de personnes composant le groupe familial;
 b) tous les documents utiles établissant le revenu et la fortune du groupe familial; il est tenu compte des éléments de revenu et de fortune tels qu'ils interviennent dans le calcul
 de l'impôt de l'année en cours ou à défaut, ceux de l'année en cours.
-c) les plans du logement tels qu'autorisés par le département des constructions et des technologies de l'information, le cas échéant, une copie de l'autorisation de construire;
+c) les plans du logement tels qu'autorisés par le département des constructions et des technologies de l'information, (1) le cas échéant, une copie de l'autorisation de construire;
 d) pour les logements en propriété par étage, le cahier de répartition des locaux établi par le géomètre;
 e) le projet d'acte d'achat;
 f) pour les maisons individuelles à construire, le projet d'acte d'achat du terrain avec devis et description détaillés des travaux;
@@ -141,7 +143,7 @@ c) le cahier définitif de répartition des locaux établi par le géomètre;
 d) pour les logements qui n'étaient pas construits lors de la demande préliminaire, une expertise fixant la valeur de gage du logement;
 e) une copie des accords de consolidation des prêts hypothécaires;
 f) s'il y a lieu, un plan financier définitif complet, daté et signé, sur formulaire établi par l'autorité compétente;
-g) pour les maisons individuelles, le permis d'occuper délivré par le département des constructions et des technologies de l'information;
+g) pour les maisons individuelles, le permis d'occuper délivré par le département des constructions et des technologies de l'information; (1)
 h) une attestation certifiée conforme du registre foncier concernant l'état de propriété et l'état des gages immobiliers;
 i) en cas de modification survenue depuis la demande préliminaire, tous les documents utiles concernant l'identité du propriétaire, son domicile légal, le nombre de personnes
 composant le groupe familial, le revenu brut et la fortune nette;
@@ -177,12 +179,19 @@ Intitulé
 
 I 4 53.01
 
-R d'application de la loi sur l'aide à la propriété individuelle
-
-Modification : néant
+R d’application de la loi sur l’aide à la propriété individuelle
 
 Date d'adoption
-22.10.1997
 
 Entrée en vigueur
+
+22.10.1997
+
 01.11.1997
+
+28.02.2006
+
+28.02.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (21, 25)
