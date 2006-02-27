@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 1 50.20"
 title: "Règlement du centre de sociothérapie « La Pâquerette »"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/176453/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/176456/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31513"
 format: "pdf"
 ---
 
 Règlement du centre de sociothérapie « La
 Pâquerette »
+(RPâquerette)
 
 F 1 50.20
 
@@ -30,7 +31,7 @@ Chapitre I Dispositions générales
 Art. 1 Affectation
 1 Le centre de sociothérapie « La Pâquerette » (ci-après : centre) est un établissement destiné à l'exécution des peines; il peut recevoir, le cas échéant, des personnes détenues
 préventivement.
-2 Le centre est géré par l'institut universitaire de médecine légale (ci-après : institut). Sa surveillance est assurée par le département des institutions (ci-après : département).
+2 Le centre est géré par l'institut universitaire de médecine légale (ci-après : institut). Sa surveillance est assurée par le département des institutions (2) (ci‑après : département).
 Art. 2 But
 1 Le centre reçoit des détenus atteints de désordres graves de la personnalité et qui demandent à y être traités.
 2 Il a pour but d'améliorer leur condition personnelle et de préparer leur retour à la vie libre, conformément à l'article 37, chiffre 1, alinéa 1, du code pénal suisse.
@@ -67,7 +68,7 @@ visites et les conduites à l'extérieur, répondent aux exigences du but théra
 3 Des services religieux peuvent être organisés dans le centre.
 4 Pour le surplus, les dispositions du règlement sur le régime intérieur de la prison et le statut des personnes incarcérées, du 30 septembre 1985, sont applicables.
 
-Chapitre IV Dispositions finales
+Chapitre IV Dispositions finales et transitoires
 Art. 9 Instructions complémentaires et ordres de service
 1 Le chef du département et le directeur du centre édictent, sur la base du présent règlement, les instructions complémentaires nécessaires.
 2 Les ordres de service du directeur du centre sont transmis au chef du département, ainsi qu'à la prison.
@@ -91,8 +92,11 @@ Entrée en vigueur
 01.08.1988
 
 22.12.1993
+28.02.2006
 
 01.01.1994
+28.02.2006
 
-Modification :
+Modifications :
 1. n.t. : dénomination du département (1/2)
+2. n.t. : rectification selon 7C/1, B 2 05 (1)
