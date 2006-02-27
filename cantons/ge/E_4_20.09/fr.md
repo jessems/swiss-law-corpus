@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 4 20.09"
 title: "Règlement sur le sort des pièces à conviction de peu de valeur"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/176814/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/176817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31543"
 format: "pdf"
 ---
 
 Règlement sur le sort des pièces à conviction de
 peu de valeur
+(RPCPV)
 
 E 4 20.09
 
@@ -28,7 +29,7 @@ Art. 2 Autorité compétente
 Le procureur général est l'autorité compétente pour ordonner la vente, le don ou la destruction de ces objets conformément aux dispositions des articles 3 à 5.
 Art. 3 Vente
 1 Les objets peuvent être vendus de gré à gré ou aux enchères.
-2 Ils ne peuvent être vendus de gré à gré à un magistrat ou à un membre du département des institutions.
+2 Ils ne peuvent être vendus de gré à gré à un magistrat ou à un membre du département des institutions. (2)
 Art. 4 Don
 Les vêtements peuvent être donnés à des oeuvres de bienfaisance.
 Art. 5 Destruction
@@ -52,8 +53,11 @@ Entrée en vigueur
 03.05.1990
 
 22.12.1993
+28.02.2006
 
 01.01.1994
+28.02.2006
 
-Modification :
+Modifications :
 1. n.t. : dénomination du département (3/2)
+2. n.t. : rectification selon 7C/1, B 2 05 (3)
