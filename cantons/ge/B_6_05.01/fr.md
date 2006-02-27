@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d'application de la loi sur l'administration des communes"
 lang: "fr"
-version: "2003-03-06"
-source: "https://www.lexfind.ch/tolv/173963/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/173964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département du territoire (ci-après : le département) est chargé de l'application de la loi sur l'administration des communes, du 13 avril 1984 (ci-après : loi), et du présent
+1 Le département du territoire (11) (ci-après : le département) est chargé de l'application de la loi sur l'administration des communes, du 13 avril 1984 (ci-après : loi), et du présent
 règlement.
 2 Il assure les relations entre le Conseil d'Etat et les autorités municipales par l'intermédiaire du conseil administratif ou du maire.
 
@@ -365,7 +365,7 @@ Intitulé
 
 B 6 05.01
 
-R d'application de la loi sur l'administration des communes
+R d’application de la loi sur l’administration des communes
 
 Date
 d'adoption
@@ -401,15 +401,18 @@ vigueur
 
 03.12.2001
 26.02.2003
+28.02.2006
 
 03.12.2001
 06.03.2003
+28.02.2006
 
 Modifications :
 1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
 2. n. : section 1 du chap. IV, section 2 du chap. IV, 22, 25-26, 29, section 3 du chap. IV, section 4 du chap. IV (37-38), section 5 du chap. IV (39-51), section 6 du
 chap. IV (52-53),
-(d. : chap. V (34-35)chap. VI (66-67) ) chap. V (section 1-4, 54-65);
+(d. : chap. V (34-35)
+chap. VI (66-67) ) chap. V (section 1-4, 54-65);
 n.t. : 18-21, 23-24, 27-28, 30-36
 3. n.t. : dénomination du département (1/1)
 4. n. : 34/7-8, 52/2-3, 53/2;
@@ -421,3 +424,6 @@ n.t. : 24/5, 34/6, 43/f
 n.t. : 34/1-3, 34/6, 34/7b
 9. n. : 1/3-5
 10. n. : 23/3; n.t. : 23 (note); a. : 1/3-5
+11. n.t. : rectification selon 7C/1, B 2 05 (1)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
