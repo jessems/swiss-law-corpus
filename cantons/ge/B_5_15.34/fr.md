@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.34"
 title: "Règlement instituant une commission paritaire chargée d'examiner l'amélioration générale des prestations offertes aux usagers des établissements publics médicaux"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/177284/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31587"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement instituant une commission paritaire
 chargée d'examiner l'amélioration générale des
 prestations offertes aux usagers des
 établissements publics médicaux
+(RComPrest)
 
 B 5 15.34
 
@@ -29,11 +30,11 @@ la satisfaction des besoins des usagers tout en veillant à la meilleure répart
 Art. 2 Composition
 1 La commission est composée d'un président et de 12 membres, soit :
 a) 5 représentants désignés par les 5 commissions administratives des établissements publics médicaux;
-b) 1 représentant désigné par le département de l'économie et de la santé;
+b) 1 représentant désigné par le département de l'économie et de la santé; (2)
 c) 6 représentants désignés par les organisations syndicales, dont 5 au moins travaillent dans les établissements publics médicaux. Le sixième peut être choisi à l'extérieur des
 établissements publics médicaux en fonction de ses connaissances spécifiques des problèmes de la santé.
-2 Elle est présidée par le conseiller d'Etat chargé du département de l'économie et de la santé.
-3 Le secrétariat de la commission est assuré par la direction des hôpitaux du département de l'économie et de la santé;
+2 Elle est présidée par le conseiller d'Etat chargé du département de l'économie et de la santé. (2)
+3 Le secrétariat de la commission est assuré par la direction des hôpitaux du département de l'économie et de la santé; (2)
 Art. 3 Désignation
 1 Le Conseil d'Etat nomme par arrêté les 12 membres de la commission.
 2 La nomination des 6 représentants syndicaux est faite sur proposition des organisations syndicales qui veillent à un représentation équitable des divers groupements.
@@ -48,7 +49,7 @@ Intitulé
 
 B 5 15.34
 
-R instituant une commission paritaire chargée d'examiner l'amélioration générale des prestations offertes
+R instituant une commission paritaire chargée d’examiner l’amélioration générale des prestations offertes
 aux usagers des établissements publics médicaux
 
 Date
@@ -62,8 +63,11 @@ vigueur
 17.10.1991
 
 22.12.1993
+28.02.2006
 
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : dénomination du département (2/1b, 2/2-3)
+2. n.t. : rectification selon 7C/1, B 2 05 (2)
