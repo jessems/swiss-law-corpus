@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 2 05.27"
 title: "Règlement relatif à la renaturation des cours d'eau et des rives"
 lang: "fr"
-version: "2005-04-14"
-source: "https://www.lexfind.ch/tolv/178059/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178062/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31670"
 format: "pdf"
 ---
 
 Règlement relatif à la renaturation des cours
 d'eau et des rives
+(RRCER)
 
 L 2 05.27
 
@@ -23,7 +24,7 @@ vu les articles 43 à 48 de la loi sur les eaux, du 5 juillet 1961, (1)
 arrête :
 Art. 1 Principe
 1 Il est constitué, sous la désignation de « fonds cantonal de renaturation », un fonds spécial qui contribue au financement du programme de renaturation.
-2 Ce fonds est géré par le département du territoire.
+2 Ce fonds est géré par le département du territoire. (2)
 Art. 2 But
 1 Ce fonds assure :
 a) les charges de fonctionnement du service de la renaturation des cours d'eau et des rives (ci-après : le service);
@@ -77,8 +78,11 @@ Entrée en vigueur
 01.01.2002
 
 06.04.2005
+28.02.2006
 
 14.04.2005
+28.02.2006
 
 Modifications :
 1. n. : 2/1m; n.t. : 1°cons.
+2. n.t. : rectification selon 7C/1, B 2 05 (1)
