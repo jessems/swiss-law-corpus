@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "M 3 10.03"
 title: "Règlement relatif à l'élevage et aux concours de bétail"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/175366/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/175369/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31415"
 format: "pdf"
 ---
 
 Règlement relatif à l'élevage et aux concours de
 bétail
+(RECB)
 
 M 3 10.03
 
@@ -20,14 +21,14 @@ du 27 mars 1974
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'ordonnance fédérale concernant l'élevage du bétail bovin et du menu bétail, du 29 août 1958 (ci-après : OF);
-vu l'ordonnance fédérale sur l'élevage chevalin, du 12 novembre 1980 (ci-après : ordonnance fédérale), (3)
+vu l'ordonnance fédérale sur l'élevage chevalin, du 12 novembre 1980 (ci‑après : ordonnance fédérale), (3)
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 But
 Le présent règlement a pour but d'encourager et d'améliorer l'élevage d'animaux de l'espèce bovine, du menu bétail et de l'espèce chevaline.
 Art. 2 Exécution
-Le département du territoire (ci-après : département), est chargé de l'exécution du présent règlement.
+Le département du territoire (7) (ci-après : département), est chargé de l'exécution du présent règlement.
 
 Chapitre II Espèce bovine
 Section 1 Généralités
@@ -95,9 +96,9 @@ Art. 13 Annotation
 2 Elle est valable jusqu'à l'approbation de l'automne suivant, conformément à l'article 29, OF.
 Art. 14 Engraissement
 Les taureaux destinés à l'engraissement doivent être annoncés comme tels et ne peuvent en aucun cas servir à la monte publique et privée.
+
 Art. 15 Inspecteurs du bétail
 1 Les inspecteurs du bétail sont chargés par le département :
-
 a) de signaler les infractions concernant l'emploi pour la monte de reproducteurs non approuvés, en concours avec les secrétaires des syndicats agréés;
 b) de dresser chaque année pour le 1 er octobre, la liste des taureaux âgés de plus de 10 mois, en précisant l'âge exact et le numéro de la plaque métallique de chaque animal.
 2 Ils peuvent exiger des propriétaires de taureaux qu'ils fournissent toutes les pièces nécessaires au contrôle des animaux.
@@ -191,7 +192,6 @@ Alpage des poulains
 
 Chapitre V Dispositions générales
 Art. 33 Organisation des concours
-
 L'organisation des concours incombe :
 a) pour l'espèce bovine :
 1° à la Fédération des syndicats d'élevage pour la race tachetée rouge;
@@ -243,7 +243,7 @@ Intitulé
 
 M 3 10.03
 
-R relatif à l'élevage et aux concours de bétail
+R relatif à l’élevage et aux concours de bétail
 
 Date d'adoption
 
@@ -259,6 +259,7 @@ Entrée en vigueur
 10.09.1986
 20.12.1989
 22.12.1993
+28.02.2006
 
 23.05.1974
 10.02.1977
@@ -266,6 +267,7 @@ Entrée en vigueur
 18.09.1986
 30.12.1989
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : 42/4, 43/1
@@ -274,3 +276,4 @@ Modifications :
 4. n.t. : 17, 23, 32/2, 41; a. : 43/2
 5. n.t. : dénomination du département (2)
 6. n.t. : dénomination du département (2)
+7. n.t. : rectification selon 7C/1, B 2 05 (2)
