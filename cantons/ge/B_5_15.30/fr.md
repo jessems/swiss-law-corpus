@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "B 5 15.30"
 title: "Règlement instituant des commissions du personnel au sein de l'administration cantonale"
 lang: "fr"
-version: "1996-06-20"
-source: "https://www.lexfind.ch/tolv/177657/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177661/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31623"
 format: "pdf"
 ---
 
 Règlement instituant des commissions du
 personnel au sein de l'administration cantonale
+(RComPers)
 
 B 5 15.30
 
@@ -23,7 +24,7 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Institution de commissions du personnel
-1 Une commission départementale du personnel est instituée à la chancellerie ainsi que dans tous les départements sauf celui de l'instruction publique et celui des institutions. Le cas
+1 Une commission départementale du personnel est instituée à la chancellerie ainsi que dans tous les départements sauf celui de l'instruction publique et celui des institutions. (1) Le cas
 échéant, des commissions peuvent également être instituées dans ces deux départements pour le personnel administratif et technique, avec l'accord du personnel concerné.
 2 Des commissions du personnel peuvent en outre être constituées par le conseiller d'Etat responsable du département, au sein d'unités administratives du département sur demande
 des directions intéressées ou du personnel concerné.
@@ -98,7 +99,8 @@ Art. 14 Mode d'élection
 2 Le département forme un seul collège électoral.
 3 Les membres des commissions au sein d'unités administratives du département sont élus au système majoritaire.
 Art. 15 Renvoi
-Sous réserve des dispositions ci-dessous, la loi sur les droits politiques et son règlement s'appliquent par analogie aux élections des commissions du personnel.
+Sous réserve des dispositions ci-dessous, la loi sur l'exercice des droits politiques, du 15 octobre 1982, et son règlement d'application, du 12 décembre 1994, s'appliquent par analogie
+aux élections des commissions du personnel.
 Art. 16 Droit de vote et d'éligibilité
 1 N'ont le droit de voter dans leur collège respectif que les membres du personnel exerçant une activité permanente au service de l'Etat d'au moins 50% et depuis plus de 6 mois.
 2 Les électeurs sont inscrits sur les rôles électoraux du personnel tenus à jour par le département.
@@ -106,13 +108,13 @@ Art. 16 Droit de vote et d'éligibilité
 4 Les cadres supérieurs sont électeurs mais pas éligibles.
 5 Les élus de la législature précédente sont immédiatement rééligibles.
 Art. 17 Date de l'élection
-1 Le Conseil d'Etat fixe la date de l'élection des commissions départementales du personnel, celle du dépôt des listes des candidats et celle du dépouillement.
+Le Conseil d'Etat fixe la date de l'élection des commissions départementales du personnel, celle du dépôt des listes des candidats et celle du dépouillement.
 Art. 18 Compétences de l'office du personnel
 Sous réserve des dispositions du présent règlement l'office du personnel de l'Etat détermine les modalités particulières des élections des commissions du personnel au sein d'unités
 administratives du département.
 Art. 19 Organisation des élections
-1 L'élection des commissions départementales du personnel est organisée par le département intéressé, sous la responsabilité du secrétariat général, avec la collaboration de la
-chancellerie d'Etat, soit pour elle le service des votations et élections.
+1 L'élection des commissions départementales du personnel est organisée par le département intéressé, sous la responsabilité du secrétariat général, avec la collaboration du service
+des votations et élections(1).
 2 Les élections des commissions au sein d'unités administratives du département sont organisées par la direction concernée sous la surveillance du département.
 Art. 20 Présentation des listes
 1 Les listes des candidats aux commissions départementales du personnel doivent être déposées au secrétariat général du département dans les délais impartis.
@@ -147,7 +149,7 @@ Art. 24 Vote
 Art. 25 Dépouillement
 1 Le mandataire de chaque liste et son remplaçant assistés d'un représentant du département concerné procèdent au dépouillement des bulletins.
 2 Le service des votations et élections procède à la répartition des sièges et à l'établissement des résultats de chaque candidat conformément aux dispositions de la loi sur l'exercice
-des droits politiques.
+des droits politiques, du 15 octobre 1982.
 3 Un procès-verbal est dressé, signé du mandataire de chaque liste et transmis à l'autorité compétente avec consignation des réclamations éventuelles.
 Art. 26 Ordre de remplacement
 En cas de vacance, le candidat qui a obtenu le plus de suffrages après le dernier élu de la liste où la vacance s'est produite est élu en remplacement.
@@ -164,12 +166,19 @@ Intitulé
 
 B 5 15.30
 
-R instituant des commissions du personnel au sein de l'administration cantonale
-
-Modification : néant
+R instituant des commissions du personnel au sein de l’administration cantonale
 
 Date d'adoption
-10.06.1996
 
 Entrée en vigueur
+
+10.06.1996
+
 20.06.1996
+
+28.02.2006
+
+28.02.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1, 19/1)
