@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.06"
 title: "Règlement concernant les mesures en faveur des personnes handicapées dans le domaine de la construction"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/176484/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/176487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31518"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement concernant les mesures en faveur des
 personnes handicapées dans le domaine de la
 construction
+(RMPHC)
 
 L 5 05.06
 
@@ -33,7 +34,7 @@ c) des nouveaux bâtiments administratifs et commerciaux, ainsi que des nouveaux
 d) des nouveaux immeubles de logements subventionnés ou non subventionnés.
 2 L'alinéa 1 s'applique aux bâtiments faisant l'objet de transformations importantes de même qu'aux constructions provisoires, ceci dans les limites fixées par la loi et le présent
 règlement.
-3 En outre, le département des constructions et des technologies de l'information (ci-après : département) peut ordonner l'adaptation de bâtiments ou d'installations existants aux
+3 En outre, le département des constructions et des technologies de l'information (2) (ci-après : département) peut ordonner l'adaptation de bâtiments ou d'installations existants aux
 exigences du présent règlement, plus particulièrement ceux accessibles au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût ainsi que leur
 utilité et pour autant qu'elles n'altèrent pas la qualité des espaces bâtis.
 Art. 2 Principe
@@ -45,8 +46,8 @@ c) sont incompatibles avec des impératifs liés à la protection du patrimoine 
 Dans ce dernier cas, le département statue sur préavis de la commission d'architecture ou, pour les objets qui sont de son ressort, de la commission des monuments, de la
 nature et des sites.
 3 Pour les constructions devant répondre à des exigences accrues (établissements hospitaliers, homes pour personnes âgées et foyers pour handicapés par exemple), les mesures à
-prendre sont déterminées de cas en cas, après consultation des départements de la solidarité et de l'emploide la solidarité et de l'emploi et de l'économie et de la santé, des offices
-spécialisés et des milieux intéressés.
+prendre sont déterminées de cas en cas, après consultation des départements de la solidarité et de l'emploi (2) et de l'économie et de la santé, (2) des offices spécialisés et des milieux
+intéressés.
 
 Chapitre II Normes applicables aux nouveaux bâtiments publics, aux nouveaux bâtiments ouverts au
 public, aux nouveaux bâtiments industriels et aux nouveaux immeubles de logements
@@ -94,8 +95,8 @@ fauteuil roulant.
 2 Les issues de secours doivent être aménagées de telle sorte que tous les occupants, y compris ceux circulant en fauteuil roulant, puissent être évacués rapidement en cas d'incendie.
 3 Dans la mesure du possible, les salles de spectacles et de conférences doivent être dotées d'une installation d'écoute permettant le réglage individuel du son, du moins pour un
 certain nombre de places.
-4 Pour le surplus, les articles 3 à 6 du présent règlement sont applicables.
 
+4 Pour le surplus, les articles 3 à 6 du présent règlement sont applicables.
 Art. 11 Garages collectifs et places de parcage
 1 Dans les parkings et garages collectifs de moins de 100 places, une case au moins doit être réservée aux conducteurs handicapés (une place sur 100 dans les ensembles plus
 importants).
@@ -129,7 +130,7 @@ s'adapter aux besoins du locataire handicapé, en permettant notamment la créat
 3 Les installations électriques doivent être disposées selon les recommandations de la norme SN 521.500 du Centre suisse pour la rationalisation du bâtiment. Le tableau électrique,
 en particulier, ne doit pas être placé à plus de 1,40 m du sol.
 
-Chapitre IV Dispositions finales
+Chapitre IV Dispositions finales et transitoires
 Art. 15 Clause abrogatoire
 Le règlement concernant les mesures en faveur des handicapés dans le domaine de la construction, du 4 juillet 1974, est abrogé.
 Art. 16 Dispositions transitoires
@@ -154,8 +155,11 @@ Entrée en vigueur
 17.12.1992
 
 22.12.1993
+28.02.2006
 
 01.01.1994
+28.02.2006
 
-Modification :
+Modifications :
 1. n.t. : dénomination du département (1/3, 2/3)
+2. n.t. : rectification selon 7C/1, B 2 05 (1, 2)
