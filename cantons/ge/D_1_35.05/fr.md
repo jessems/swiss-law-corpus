@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "D 1 35.05"
 title: "Règlement relatif à la répartition du produit des amendes"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/175345/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/175348/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31412"
 format: "pdf"
 ---
 
 Règlement relatif à la répartition du produit des
 amendes(1)
+(RRPA)
 
 D 1 35.05
 
@@ -27,8 +28,8 @@ est opéré par la police revient à l'Etat; (8)
 b) l'Etat et les communes versent au fonds piscicole un tiers du produit des amendes pour infractions aux lois et règlements sur la pêche et sur la chasse; (8)
 c) le produit des amendes relatives aux infractions aux lois et règlements cantonaux et fédéraux concernant la police des forêts est versé au fonds forestier cantonal;
 d) le produit des amendes infligées par l'office vétérinaire cantonal pour infractions à l'ordonnance fédérale sur le contrôle des viandes, du 11 octobre 1957, et au règlement sur le
-contrôle des viandes, du 6 février 1991, perçu par le département du territoire ou le département des institutions, est versé au fonds cantonal créé par la loi sur le fonds cantonal
-des épizooties, du 18 juin 1938.(7)
+contrôle des viandes, du 6 février 1991, perçu par le département du territoire(10) ou le département des institutions, (10) est versé au fonds cantonal créé par la loi sur le fonds
+cantonal des épizooties, du 18 juin 1938.(7)
 
 RSG
 
@@ -67,8 +68,10 @@ Entrée en vigueur
 01.01.1993
 
 22.12.1993
+28.02.2006
 
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : intitulé du règlement
@@ -82,3 +85,4 @@ Création du RSG
 8. n.t. : article unique phr. 1,
 article unique/a-b
 9. n.t. : dénomination du département (article unique/d)
+10. n.t. : rectification selon 7C/1, B 2 05 (article unique)
