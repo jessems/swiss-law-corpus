@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 2 15.03"
 title: "Règlement sur la manoeuvre de l'ouvrage de régularisation du niveau du lac Léman à Genève"
 lang: "fr"
-version: "1997-07-01"
-source: "https://www.lexfind.ch/tolv/173283/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/173286/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31226"
 format: "pdf"
 ---
 
 Règlement sur la manoeuvre de l'ouvrage de
 régularisation du niveau du lac Léman à Genève
+(RMORN)
 
 L 2 15.03
 
@@ -67,7 +68,7 @@ Art. 5 Crues de l'Arve
 Lorsque par suite de crues de l'Arve entravant le débit du Rhône la chute disponible à l'ouvrage devient inférieure à 1,0 m, le concessionnaire peut manoeuvrer de façon à maintenir la
 chute à 1,0 m en respectant toutefois les niveaux du lac prescrits aux articles 1 à 3 du présent règlement.
 Art. 6 Instructions de l'Etat
-Si des circonstances particulières le justifient, le département du territoire peut en tout temps donner des instructions concernant les volumes et débits à évacuer par l'ouvrage dit du
+Si des circonstances particulières le justifient, le département du territoire (1) peut en tout temps donner des instructions concernant les volumes et débits à évacuer par l'ouvrage dit du
 Seujet.
 Art. 7 Précautions
 1 Le concessionnaire doit prendre toutes mesures utiles pour que les manoeuvres des vannes et des organes d'obturation ne provoque ni ondes dangereuses (intumescences) vers
@@ -77,7 +78,7 @@ conséquence.
 Art. 8 Faune piscicole
 1 Une échelle à poissons est aménagée dans l'une des piles du barrage. Ses vannes d'entrée doivent être manoeuvrées de manière à ce qu'elle puisse être alimentée en permanence,
 quels que soient les niveaux du plan d'eau en amont et en aval de l'ouvrage.
-2 Les vantelles équipant la passe écluse pour permettre la migration de la faune piscicole doivent être manoeuvrées conformément aux instructions du département du territoire.
+2 Les vantelles équipant la passe écluse pour permettre la migration de la faune piscicole doivent être manoeuvrées conformément aux instructions du département du territoire. (1)
 Art. 9 Ecluse
 1 Le concessionnaire de la chute exploite l'écluse. Il doit veiller à ce que l'exploitation de l'ouvrage (usine et barrage) permette l'utilisation convenable de l'écluse selon l'horaire de
 navigation entre le quai Turrettini et le barrage de Verbois. Toute modification de cet horaire ou du matériel navigant doit lui être soumis préalablement.
@@ -96,7 +97,7 @@ Un exhaussement prévisible du niveau du lac Léman susceptible de produire un d
 abaissement anticipé du plan d'eau, sous réserve de l'article 11 du présent règlement.
 Art. 13 Enregistrement des données
 Le concessionnaire enregistre chaque jour l'état d'ouverture des vannes mobiles et des organes d'obturation des machines de l'usine, des débits et des niveaux à l'amont et à l'aval de
-l'ouvrage. Il communique ces indications au département du territoire.
+l'ouvrage. Il communique ces indications au département du territoire.(1)
 Art. 14 Révision
 Conformément à l'article 5, alinéa 4 de l'acte intercantonal, le présent règlement est soumis à révision tous le cinq ans si la demande en est faite par l'une des parties contractantes.
 Art. 15 Clause abrogatoire
@@ -110,12 +111,19 @@ Intitulé
 
 L 2 15.03
 
-R sur la manoeuvre de l'ouvrage de régularisation du niveau du lac Léman à Genève
-
-Modification : néant
+R sur la manoeuvre de l’ouvrage de régularisation du niveau du lac Léman à Genève
 
 Date d'adoption
-17.09.1997
 
 Entrée en vigueur
+
+17.09.1997
+
 01.07.1997
+
+28.02.2006
+
+28.02.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (6, 8, 13)
