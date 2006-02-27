@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "D 3 05.20"
 title: "Règlement concernant le calcul de la capacité financière des communes"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/172180/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/172183/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31119"
 format: "pdf"
 ---
 
 Règlement concernant le calcul de la capacité
 financière des communes
+(RCFC)
 
 D 3 05.20
 
@@ -83,7 +84,7 @@ Art. 10 Classement
 2 Ce classement ainsi que les renseignements nécessaires sont communiqués aux communes au plus tard le 30 juin.
 3 Les communes disposent d'un délai de 30 jours pour faire valoir leurs observations éventuelles.
 Art. 11(7) Compétences
-1 Le département des finances détermine, en liaison avec le département du territoire, la capacité financière des communes.
+1 Le département des finances détermine, en liaison avec le département du territoire, (8) la capacité financière des communes.
 2 Les communes doivent collaborer avec les départements et en particulier fournir toutes les informations nécessaires aux calculs prévus dans le présent règlement.
 3 Les services cantonaux disposant de données statistiques, nécessaires aux calculs prévus dans le présent règlement, sont tenus de les fournir.
 4 La liste des biens-fonds inscrits comme appartenant au domaine public communal est établie sur la base des données fournies par la direction cantonale de la mensuration officielle
@@ -91,6 +92,7 @@ Art. 11(7) Compétences
 5 Les communes doivent fournir la liste des autres biens-fonds qu'elles considèrent entrer dans la définition de l'article 6, alinéa 3, avec, le cas échéant, les éléments de preuve,
 notamment les numéros des parcelles, leur appartenance au patrimoine administratif et pour les servitudes, les plans et les dimensions de l'assiette de ces dernières.
 Art. 12 Entrée en vigueur
+
 Le présent règlement entre en vigueur avec effet rétroactif au 1 er janvier 1973.
 
 RSG
@@ -116,6 +118,7 @@ Entrée en vigueur
 22.12.1993
 09.04.2003
 07.03.2005
+28.02.2006
 
 28.10.1976
 03.03.1977
@@ -124,6 +127,7 @@ Entrée en vigueur
 01.01.1994
 17.04.2003
 01.01.2005
+28.02.2006
 
 Modifications :
 1. n.t. : 3/1f
@@ -133,3 +137,4 @@ Modifications :
 5. n.t. : dénomination du département (11/1)
 6. n.t. : 6, 11
 7. n. : 3/2c; n.t. : 2, 3/1e, 6/1, 11
+8. n.t. : rectification selon 7C/1, B 2 05 (11)
