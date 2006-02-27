@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 1 05.30"
 title: "Règlement de la commission de recours des fonctionnaires de police et de la prison"
 lang: "fr"
-version: "2001-07-15"
-source: "https://www.lexfind.ch/tolv/178299/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31690"
 format: "pdf"
 ---
 
 Règlement de la commission de recours des
 fonctionnaires de police et de la prison
+(RCRPP)
 
 F 1 05.30
 
@@ -52,7 +53,7 @@ Art. 9
 Art. 10 Greffe
 Le greffe de la commission de recours est rattaché au greffe du Tribunal administratif. (9)
 Art. 11(5)
-La commission doit toujours entendre le recourant ainsi que le chef du département des institutions ou les fonctionnaires délégués par lui.
+La commission doit toujours entendre le recourant ainsi que le chef du département des institutions (10) ou les fonctionnaires délégués par lui.
 
 RSG
 
@@ -85,12 +86,14 @@ Entrée en vigueur
 22.12.1993
 30.01.1995
 27.06.2001
+28.02.2006
 
 29.04.1969
 21.06.1971
 01.01.1994
 09.02.1995
 15.07.2001
+28.02.2006
 
 Modifications :
 1. n.t. : 1, 4-5
@@ -103,3 +106,4 @@ Création du RSG
 7. n.t. : dénomination du département (11)
 8. n.t. : 1/1c, 1/2-3
 9. n.t. : 10
+10. n.t. : rectification selon 7C/1, B 2 05 (11)
