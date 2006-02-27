@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics en matière de construction"
 lang: "fr"
-version: "2004-05-20"
-source: "https://www.lexfind.ch/tolv/173380/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/173381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -102,8 +102,8 @@ b) lorsqu'aucune liste n'est tenue, répondent aux conditions pour être admis �
 et entretien, doivent être indiqués dans l'appel d'offres. Une concurrence réelle doit cependant être garantie.
 Art. 17 Procédure de gré à gré
 1 Lorsque la valeur présumée d'un marché ne dépasse pas :
-- 300 000 F pour les marchés de construction (gros oeuvre et génie civil),
-- 100 000 F pour les autres marchés,
+– 300 000 F pour les marchés de construction (gros oeuvre et génie civil),
+– 100 000 F pour les autres marchés,
 celui-ci peut être adjugé de gré à gré.
 2 Au dessus de ces seuils, un marché ne peut être passé de gré-à-gré que dans les cas suivants :
 a) aucune offre n'est présentée dans le cadre d'un appel d'offres ou aucun soumissionnaire ne remplit les critères de qualification;
@@ -114,8 +114,8 @@ d) en raison d'événements imprévisibles, l'urgence du marché est telle qu'il
 e) des événements imprévisibles font que des prestations supplémentaires sont nécessaires pour exécuter ou compléter un marché de construction adjugé sous le régime de la
 libre concurrence, le fait de séparer ces prestations du marché initial causerait des difficultés importantes à l'autorité adjudicatrice pour des raisons techniques ou économiques.
 La valeur des prestations supplémentaires ne doit pas dépasser la moitié de la valeur du marché initial;
-f) les prestations destinées à remplacer, à compléter ou à accroître des prestations déjà fournies doivent êtreacquises auprès du soumissionnaire initial étant donné que
-l'interchangeabilitéavec du matériel ou des servicesexistants ne peut être garantie que de cette façon;
+f) les prestations destinées à remplacer, à compléter ou à accroître des prestations déjà fournies doivent être acquises auprès du soumissionnaire initial étant donné que
+l'interchangeabilité avec du matériel ou des services existants ne peut être garantie que de cette façon;
 g) l'autorité adjudicatrice achète des biens nouveaux (prototypes) ou des services d'un nouveau genre qui ont été produits ou mis ou point à sa demande dans le cadre d'un
 marché de recherche, d'expérimentation, d'étude ou de développement original;
 h) l'autorité adjudicatrice adjuge un nouveau marché de construction lié à un marché de base similaire. Elle mentionne dans l'appel d'offres relatif au projet de base qu'il est
@@ -170,8 +170,8 @@ a) définies en fonction des propriétés d'emploi du produit plutôt que de sa 
 b) fondées sur des normes internationales et à défaut, sur des normes suisses.
 2 Il ne devra pas être mentionné de marques de fabrique ou de commerce, de brevets, de modèles ou de types particuliers, ni d'origine ou de producteurs de produits ou de services
 déterminés, sauf si :
-- aucun autre moyen de description suffisamment précis ou intelligible n'existe, et
-- les termes tels que « ou équivalent » figurent dans la documentation relative à l'appel d'offre.
+– aucun autre moyen de description suffisamment précis ou intelligible n'existe, et
+– les termes tels que « ou équivalent » figurent dans la documentation relative à l'appel d'offre.
 3 Si un soumissionnaire s'écarte de ces normes, il doit démontrer l'équivalence des spécifications techniques.
 Art. 23 Renseignements
 1 Les autorités adjudicatrices répondent dans les plus brefs délais aux questions ayant trait aux documents concernant l'appel d'offre.
@@ -307,7 +307,7 @@ b) en raison de modifications des conditions cadres ou marginales, des offres pl
 c) une modification importante du projet a été nécessaire.
 3 L'interruption, la répétition ou le renouvellement de la procédure sont immédiatement communiqués par écrit ou par publication aux soumissionnaires.
 
-Titre III Dispositions applicables auxmarchéssoumisàl'accord intercantonal
+Titre III Dispositions applicables aux marchés soumis à l'accord intercantonal
 Art. 44 Prestataires admis à soumissionner
 Sont admis à soumissionner les prestataires qui remplissent les conditions des articles 25 à 29 et qui ont leur domicile ou leur siège :
 a) sur le territoire suisse;
@@ -345,14 +345,14 @@ Les décisions rendues dans le cadre de l'adjudication d'un marché non soumis �
 
 Titre V Dispositions finales
 Art. 51 Exécution
-1 Le département des constructions et des technologies de l'information (ci-après : le département) est compétent pour la tenue des listes permanentes au sens de l'article 27 et pour
-l'organisation des commissions consultatives au sens de l'article 52. Il est chargé de l'exécution du présent règlement pour les marchés dont il est l'autorité adjudicatrice.
-2 Les autorités adjudicatrices, mentionnées à l'annexe 2, adaptent leur procédure de passation des marchés publics, en collaboration avec le département, afin d'assurer le respect du
-présent règlement.
+1 Le département des constructions et des technologies de l'information (3) est compétent pour la tenue des listes permanentes au sens de l'article 27 et pour l'organisation des
+commissions consultatives au sens de l'article 52. Il est chargé de l'exécution du présent règlement pour les marchés dont il est l'autorité adjudicatrice.
+2 Les autorités adjudicatrices, mentionnées à l'annexe 2, adaptent leur procédure de passation des marchés publics, en collaboration avec le département des constructions et des
+technologies de l'information,(3) afin d'assurer le respect du présent règlement.
 Art. 52 Commissions consultatives
 1 Les questions de principe que pose l'application du présent règlement sont soumises à des commissions consultatives ad hoc composées de représentants des autorités
 adjudicatrices et des associations professionnelles reconnues.
-2 Pour les marchés de construction, la commission consultative est présidée par le chef du département des constructions et des technologies de l'information et composée de
+2 Pour les marchés de construction, la commission consultative est présidée par le chef du département des constructions et des technologies de l'information (3) et composée de
 représentants des associations d'entrepreneurs et des syndicats de travailleurs. Lorsqu'un cas les concerne, les autorités adjudicatrices mentionnées à l'annexe 2 sont représentées au
 
 sein de cette commission.
@@ -469,6 +469,12 @@ Entrée en vigueur
 23.03.2000
 20.05.2004
 
+28.02.2006
+
+28.02.2006
+
 Modifications :
 1. n.t. : 25, 28/1 phr. 1, 28/3, 33/2, 48/2
-2. n. : (d. : 3/23/3) 3/2
+2. n. : (d. : 3/2
+3/3) 3/2
+3. n.t. : rectification selon 7C/1, B 2 05 (51, 52)
