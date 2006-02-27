@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 30.02"
 title: "Règlement d'application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs"
 lang: "fr"
-version: "2002-01-17"
-source: "https://www.lexfind.ch/tolv/175554/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/175557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31436"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'application des ordonnances
 fédérales sur les paiements directs et les
 contributions à la culture des champs(3)
+(RaOPD)
 
 M 2 30.02
 
@@ -23,12 +24,13 @@ Le CONSEIL D'ETAT de la République et canton de Genève,
 vu les articles 70 à 77 et 177 et 178 de la loi fédérale sur l'agriculture, du 29 avril 1998; (3)
 vu l'ordonnance sur les paiements directs, du 7 décembre 1998; (3)
 vu l'ordonnance sur les contributions à la culture des champs, du 7 décembre 1998; (3)
-(ci-après les ordonnances fédérales),
+(ci-après : les ordonnances fédérales),
 arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 Service de l'agriculture
-1 Le département du territoire (ci-après : le département), soit pour lui le service de l'agriculture (ci-après : le service), est l'autorité compétente au sens des ordonnances fédérales. (3)
+1 Le département du territoire (4) (ci-après : le département), soit pour lui le service de l'agriculture (ci-après : le service), est l'autorité compétente au sens des ordonnances
+fédérales.(3)
 2 Le service assume la fonction d'office de la culture des champs.
 3 Pour accomplir ses tâches, le service s'assure la collaboration :
 a) d'experts cantonaux à la culture des champs;
@@ -51,8 +53,7 @@ Art. 5 Préposés communaux à la culture des champs (3)
 3 Les préposés et leurs suppléants sont chargés d'exécuter les tâches qui leur sont confiées par le service; ils doivent, en particulier, contrôler les données fournies par l'exploitant en
 matière de production végétale et vérifier le respect des conditions et charges précisées dans les ordonnances fédérales.(3)
 4 Ils doivent retourner au service les formules officielles dûment contrôlées, dans les délais prescrits par ce dernier et lui communiquer tous les renseignements utiles. (3)
-Art. 6 (3)
-Art. 7 (3)
+[Art. 6, 7] (3)
 Art. 8 Durée du mandat
 1 Les experts cantonaux, les préposés communaux et leurs suppléants sont nommés pour une durée indéterminée.
 2 Ils sont considérés comme démissionnaires dès qu'ils atteignent l'âge de 70 ans révolus.
@@ -87,8 +88,8 @@ Lorsque le traitement d'une demande de contributions d'un exploitant nécessite 
 inexactes dans les formules ad hoc ou de retard dans le dépôt de celles-ci, le service peut percevoir un émolument de 50 F à 500 F au maximum destiné à couvrir les frais
 administratifs supplémentaires.
 Art. 15(3) Prises de position de l'expert, du préposé ou de l'organisation professionnelle
-1 Lorsque les experts, les préposés et leurs suppléants ou les organisations professionnelles constatent notamment que les données fournies par l'exploitant sont inexactes, que les
 
+1 Lorsque les experts, les préposés et leurs suppléants ou les organisations professionnelles constatent notamment que les données fournies par l'exploitant sont inexactes, que les
 conditions et charges précisées dans les ordonnances fédérales ou que les règles admises par les autorités fédérales ne sont pas respectées, ils en informent immédiatement
 l'exploitant, par écrit.
 2 Par sa signature sur une formule ad hoc, l'exploitant atteste qu'il a pris connaissance de la prise de position de l'expert, du préposé ou de l'organisation professionnelle.
@@ -122,7 +123,7 @@ Entrée en vigueur
 
 M 2 30.02
 
-R d'application des ordonnances fédérales sur les paiements directs et les contributions à la culture
+R d’application des ordonnances fédérales sur les paiements directs et les contributions à la culture
 des champs
 
 20.04.1994
@@ -137,9 +138,14 @@ des champs
 10.07.1997
 17.01.2002
 
+28.02.2006
+
+28.02.2006
+
 Modifications :
 1. n. : 14A
 2. n.t. : 2/1
 3. n. : 1/3, 5/3-4;
 n.t. : intitulé du règlement, 1°-3°cons., 1/1, 2, 3, 5 (note), 10/2, 12, 15-16, 18, 20;
 a. : 6-7, 11
+4. n.t. : rectification selon 7C/1, B 2 05 (1)
