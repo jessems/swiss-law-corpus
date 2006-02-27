@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 10.03"
 title: "Règlement concernant l'installation et l'exploitation des générateurs de vapeur et des récipients de vapeur et autres récipients sous pression"
 lang: "fr"
-version: "2005-03-03"
-source: "https://www.lexfind.ch/tolv/172161/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/172163/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31114"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement concernant l'installation et
 l'exploitation des générateurs de vapeur et des
 récipients de vapeur et autres récipients sous
 pression(2)
+(RIGV)
 
 L 5 10.03
 
@@ -60,8 +61,8 @@ Le chef d'entreprise peut, par voie de recours, soumettre la décision de l'insp
 Art. 10(7) Compte rendu
 L'Association suisse de contrôle des installations sous pression rend compte de son activité au Conseil d'Etat et lui adresse tout rapport désiré.
 Art. 11(7) Explosions
-1 En cas d'explosion, le chef d'entreprise est tenu d'avertir immédiatement et en même temps le département des institutions et l'inspection des chaudières, à savoir l'Association suisse
-de contrôle des installations sous pression.
+1 En cas d'explosion, le chef d'entreprise est tenu d'avertir immédiatement et en même temps le département des institutions (11) et l'inspection des chaudières, à savoir l'Association
+suisse de contrôle des installations sous pression.
 2 L'inspection donne connaissance au Conseil d'Etat du résultat de l'enquête.
 Art. 12 Frais
 1 Les frais des inspections auxquelles il est procédé en exécution du présent règlement sont à la charge du propriétaire de l'entreprise.
@@ -82,7 +83,7 @@ Date d'adoption Entrée en vigueur
 
 L 5 10.03
 
-R concernant l'installation et l'exploitation des générateurs de vapeur et des récipients de vapeur et
+R concernant l’installation et l’exploitation des générateurs de vapeur et des récipients de vapeur et
 autres récipients sous pression
 
 24.07.1925
@@ -103,6 +104,7 @@ autres récipients sous pression
 22.12.1993
 03.03.1997
 23.02.2005
+28.02.2006
 
 24.01.1967
 29.04.1969
@@ -112,6 +114,7 @@ autres récipients sous pression
 01.01.1994
 13.03.1997
 03.03.2005
+28.02.2006
 
 Modifications :
 1. n.t. : 3
@@ -125,3 +128,4 @@ Création du RSG
 8. n.t. : dénomination du département (11/1)
 9. n.t. : 1
 10. n. : 8/3; n.t. : 2, 4
+11. n.t. : rectification selon 7C/1, B 2 05 (11)
