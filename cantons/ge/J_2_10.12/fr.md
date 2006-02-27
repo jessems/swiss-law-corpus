@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 10.12"
 title: "Règlement d'application de l'arrêté du Conseil fédéral concernant la déclaration du départ des étrangers"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/177215/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31581"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'application de l'arrêté du Conseil
 fédéral concernant la déclaration du départ des
 étrangers
+(RaADDE)
 
 J 2 10.12
 
@@ -24,7 +25,7 @@ vu la loi fédérale sur le séjour et l'établissement des étrangers, du 26 ma
 vu l'arrêté du Conseil fédéral, du 20 janvier 1971, concernant la déclaration du départ des étrangers (ci-après : ACF),
 arrête :
 Art. 1 Autorités compétentes
-1 Le département des institutions est chargé de l'application de l'ACF.
+1 Le département des institutions (3) est chargé de l'application de l'ACF.
 2 L'office cantonal de la population (1) reçoit les déclarations de départ des étrangers.
 Art. 2 Obligation de l'employeur
 1 Tout employeur est tenu de déclarer à l'office cantonal de la population (1) la fin des rapports de service lorsqu'un étranger au bénéfice d'une autorisation de séjour saisonnière ou à
@@ -45,7 +46,7 @@ Intitulé
 
 J 2 10.12
 
-R d'application de l'arrêté du Conseil fédéral concernant la déclaration du départ des étrangers
+R d’application de l’arrêté du Conseil fédéral concernant la déclaration du départ des étrangers
 
 Date d'adoption
 
@@ -57,10 +58,13 @@ Entrée en vigueur
 
 24.02.1993
 22.12.1993
+28.02.2006
 
 25.05.1993
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : 1/2, 2/1
 2. n.t. : dénomination du département (1/1)
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
