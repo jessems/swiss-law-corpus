@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "M 3 15.03"
 title: "Règlement concernant l'allocation d'une subvention pour l'alpage du jeune bétail"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/173887/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/173890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31282"
 format: "pdf"
 ---
 
 Règlement concernant l'allocation d'une
 subvention pour l'alpage du jeune bétail(1)
+(RSAJB)
 
 M 3 15.03
 
@@ -26,7 +27,7 @@ bétail (génisses, taurillons, poulains et pouliches), aux conditions ci-après
 Art. 2
 1 Les alpages doivent être achetés, loués ou exceptionnellement (en cas d'urgence) reconnus et admis soit par la Fédération genevoise des syndicats d'élevage bovin, soit par le
 Syndicat chevalin genevois, qui en assument la surveillance.
-2 Le règlement intérieur d'alpage de chacun de ces deux groupements doit être approuvé par le département du territoire (ci-après : département).
+2 Le règlement intérieur d'alpage de chacun de ces deux groupements doit être approuvé par le département du territoire (4) (ci-après : département).
 Art. 3
 1 Les alpages doivent être à une altitude moyenne minimum de 900 m environ. Ils ne doivent pas recevoir plus de têtes que normalement ils ne peuvent en nourrir. L'eau doit être
 assurée en suffisance en tout temps. Une réserve de foin doit être faite pour chaque saison d'estivage. Le chalet doit offrir un abri convenable pour tout le bétail estivé.
@@ -69,7 +70,7 @@ Intitulé
 
 M 3 15.03
 
-R concernant l'allocation d'une subvention pour l'alpage du jeune bétail
+R concernant l’allocation d’une subvention pour l’alpage du jeune bétail
 
 Date d'adoption
 
@@ -85,12 +86,15 @@ Entrée en vigueur
 
 20.12.1989
 22.12.1993
+28.02.2006
 
 30.12.1989
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : intitulé du règlement
 Création du RSG
 2. n.t. : dénomination du département (2/2)
 3. n.t. : dénomination du département (2/2)
+4. n.t. : rectification selon 7C/1, B 2 05 (2)
