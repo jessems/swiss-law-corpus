@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 10.07"
 title: "Règlement concernant l'élection de 6 administrateurs du fonds d'équipement communal par les conseillers administratifs, maires et adjoints des communes du canton"
 lang: "fr"
-version: "1996-12-19"
-source: "https://www.lexfind.ch/tolv/177915/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31655"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement concernant l'élection de 6
 administrateurs du fonds d'équipement
 communal par les conseillers administratifs,
 maires et adjoints des communes du canton
+(REAFEC)
 
 B 6 10.07
 
@@ -26,8 +27,7 @@ arrête :
 Art. 1 (3) Mode et date
 L'élection de 6 administrateurs du fonds d'équipement communal a lieu au scrutin de liste, tous les 4 ans, dans le courant de juin.
 Art. 2 Inscription des candidats
-1 Les candidats, même s'il s'agit de membres rééligibles, doivent s'inscrire au service des votations et élections de la chancellerie d'Etat (ci-après : service), au plus tard 15 jours avant
-la date de l'élection.(3)
+1 Les candidats, même s'il s'agit de membres rééligibles, doivent s'inscrire au service des votations et élections (4) (ci-après : service), au plus tard 15 jours avant la date de l'élection. (3)
 2 Nul ne peut être candidat s'il n'est pas domicilié dans l'une des communes de la circonscription pour laquelle il se présente.
 Art. 3 (3) Envoi des plis
 1 Le service envoie à chaque intéressé, au moins 10 jours avant la date de l'élection, un bulletin de vote imprimé, muni de son sceau et portant la date, l'objet et le nombre des
@@ -65,7 +65,7 @@ Intitulé
 
 B 6 10.07
 
-R concernant l'élection de 6 administrateurs du fonds d'équipement communal par les conseillers
+R concernant l’élection de 6 administrateurs du fonds d’équipement communal par les conseillers
 administratifs, maires et adjoints des communes du canton
 
 Date
@@ -81,14 +81,15 @@ vigueur
 01.06.1971
 20.12.1989
 09.12.1996
+28.02.2006
 
 21.06.1971
 30.12.1989
 19.12.1996
+28.02.2006
 
 Modifications :
 1. n.t. : 11
 2. n.t. : dénomination du département (2/1)
 3. n.t. : 1, 2/1, 3, 6, 7/a, 10/1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : rectification selon 7C/1, B 2 05 (2/1)
