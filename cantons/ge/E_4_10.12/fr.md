@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "E 4 10.12"
 title: "Règlement de l'office cantonal du casier judiciaire"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/171537/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/171540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31047"
 format: "pdf"
 ---
 
 Règlement de l'office cantonal du casier judiciaire
+(ROCCJ)
 
 E 4 10.12
 
@@ -24,14 +25,14 @@ vu l'article 8 de la loi pénale genevoise, du 20 septembre 1941; (5)
 vu l'article 13, lettre i, de la loi d'application du code pénal et de la loi fédérale sur le droit pénal administratif, du 14 mars 1975, (5)
 arrête :
 Art. 1
-L'office cantonal du casier judiciaire, placé sous la direction du département des institutions, est rattaché au greffe de la Cour de justice.
+L'office cantonal du casier judiciaire, placé sous la direction du département des institutions, (9) est rattaché au greffe de la Cour de justice.
 Art. 2
 1 Tous les jugements rendus dans le canton, contradictoirement ou par défaut, non frappés d'opposition et soumis à l'inscription à teneur des articles 62, 360 et 361 du code pénal, 9 à
 12 de l'ordonnance du Conseil fédéral, du 21 décembre 1973, et 8 de la loi pénale genevoise, du 20 septembre 1941, sont communiqués immédiatement à l'office cantonal du casier
 judiciaire par l'autorité qui a prononcé.(4)
 2 Il en est de même des décisions qui entraînent une modification des inscriptions ou concernent l'exécution des peines ou mesures de sûreté.
 Art. 3 (4)
-1 L'office inscrit au casier judiciaire les faits donnant lieu à inscription. Il procède à la radiation des condamnations prononcées avec sursis (art. 41, ch. 4, 49, ch. 4, al. 2 du code pénal).
+1 L'office inscrit au casier judiciaire les faits donnant lieu à inscription. Il procède à la radiation des condamnations prononcées avec sursis (art. 41, ch. 4, 49, ch. 4, al. 2, du code pénal).
 Les communications sont transmises dans le délai d'un mois au bureau central suisse de police.
 2 Conformément à l'article 22 de l'ordonnance fédérale, les condamnations prononcées en vertu de la loi pénale genevoise font l'objet d'un contrôle spécial. Elles sont inscrites sur des
 fiches séparées. Ces condamnations sont éventuellement communiquées au bureau central suisse de police en vue de leur transmission au casier judiciaire du canton d'origine des
@@ -77,7 +78,7 @@ Art. 9
 Art. 10(4)
 Les extraits délivrés aux autorités le sont gratuitement, sous la réserve prévue à l'article 18, chiffre 2, de l'ordonnance fédérale.
 Art. 11
-1 L'office signale immédiatement au département des institutions les cas où il y a doute au sujet de la mention à insérer dans les extraits délivrés ou sur le droit du requérant à
+1 L'office signale immédiatement au département des institutions (9) les cas où il y a doute au sujet de la mention à insérer dans les extraits délivrés ou sur le droit du requérant à
 demander la délivrance d'un extrait.
 2 Le département statue, sous réserve de recours au Tribunal administratif. (2)
 Art. 12
@@ -91,7 +92,7 @@ Intitulé
 
 E 4 10.12
 
-R de l'office cantonal du casier judiciaire
+R de l’office cantonal du casier judiciaire
 
 Date d'adoption
 
@@ -109,6 +110,7 @@ Entrée en vigueur
 01.12.1982
 24.02.1993
 22.12.1993
+28.02.2006
 
 18.08.1966
 21.06.1971
@@ -118,6 +120,7 @@ Entrée en vigueur
 09.12.1982
 25.05.1993
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : 9/1
@@ -128,3 +131,4 @@ Modifications :
 6. n.t. : 9/1
 7. n.t. : 4/a, 6
 8. n.t. : dénomination du département (1, 11)
+9. n.t. : rectification selon 7C/1, B 2 05 (1, 11)
