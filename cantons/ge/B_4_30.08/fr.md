@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 30.08"
 title: "Règlement concernant la protection de la santé et la sécurité du travail au sein de l'administration cantonale"
 lang: "fr"
-version: "1999-08-05"
-source: "https://www.lexfind.ch/tolv/174299/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/174302/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31319"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement concernant la protection de la santé et
 la sécurité du travail au sein de l'administration
 cantonale
+(RPST)
 
 B 4 30.08
 
@@ -70,8 +71,8 @@ l'étendue de la contribution qui leur est demandée, ainsi que leurs tâches et
 des données statistiques relatives aux accidents et maladies professionnels, ainsi que des connaissances nécessaires pour garantir la santé et la sécurité au travail.
 4 Ils conseillent et informent les chefs de départements, les chefs de services, le personnel, les élèves et étudiants, sur tous les aspects relatifs à l'hygiène, à la santé et à la sécurité
 au travail.
-5 Ils consultent le service de l'inspection des chantiers du département des constructions et des technologies de l'information ou le service de santé de la jeunesse pour les questions
-relevant de leurs compétences respectives.
+5 Ils consultent le service de l'inspection des chantiers du département des constructions et des technologies de l'information (1) ou le service de santé de la jeunesse pour les
+questions relevant de leurs compétences respectives.
 6 Les services spécialisés collaborent étroitement entre eux.
 Art. 8 Tâches et statut des spécialistes
 1 Les spécialistes conseillent l'employeur et l'aident dans les tâches définies à l'article 5. En particulier, ils procèdent aux évaluations ou analyses de risques nécessaires et proposent
@@ -79,7 +80,7 @@ les mesures à prendre.
 2 L'employeur doit assurer aux spécialistes les conditions nécessaires à l'accomplissement de leurs tâches. Les spécialistes doivent renseigner l'employeur sur leurs activités et le tenir
 au courant de leurs contacts avec l'autorité d'exécution.
 3 Les spécialistes doivent bénéficier de l'autonomie qui leur est nécessaire pour s'acquitter de leur tâche. L'accomplissement de leur tâche ne doit entraîner pour eux aucun préjudice.
-4 Les spécialistes doivent pouvoir entrer directement en contact avec les travailleurs, élèves et étudiants et avoir libre accès aux postes de travail ; ils doivent en outre pouvoir consulter
+4 Les spécialistes doivent pouvoir entrer directement en contact avec les travailleurs, élèves et étudiants et avoir libre accès aux postes de travail; ils doivent en outre pouvoir consulter
 les dossiers dont ils ont besoin pour exercer leur activité. L'employeur doit faire appel à eux - le cas échéant via les services spécialisés - avant de prendre des décisions ayant trait à
 l'hygiène, à la santé et à la sécurité au travail, notamment avant de prendre des décisions concernant la planification.
 5 Les spécialistes doivent, à sa demande, renseigner l'autorité d'exécution sur leur activité et tenir leur document à sa disposition.
@@ -95,7 +96,6 @@ avec et sans responsabilités hiérarchiques.
 l'alinéa 1.
 
 Chapitre IV Coordination
-
 Art. 10 Commission de coordination
 1 Le Conseil d'Etat crée une commission de coordination pour la prévention des risques professionnels au sein de l'Etat (ci-après : commission), dont il nomme le président. Cette
 commission comprend des représentants de chaque département et des services spécialisés, ainsi que des représentants du personnel.
@@ -118,7 +118,7 @@ par voie hiérarchique au chef du service intéressé, en l'invitant à respecte
 3 Lorsque des infractions sont constatées et si l'employeur refuse de prendre les mesures qui s'imposent, les services spécialisés ou les spécialistes doivent informer l'autorité
 d'exécution.
 
-Chapitre VI Disposition finale
+Chapitre VI Dispositions finales et transitoires
 Art. 12 Clause abrogatoire
 Le règlement concernant la protection de la santé et la sécurité du travail au sein de l'administration cantonale, du 10 octobre 1973, est abrogé.
 
@@ -128,13 +128,20 @@ Intitulé
 
 B 4 30.08
 
-R concernant la protection de la santé et la sécurité du travail au sein de l'administration
+R concernant la protection de la santé et la sécurité du travail au sein de l’administration
 cantonale
 
-Modification : néant
-
 Date d'adoption
-28.07.1999
 
 Entrée en vigueur
+
+28.07.1999
+
 05.08.1999
+
+28.02.2006
+
+28.02.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (7)
