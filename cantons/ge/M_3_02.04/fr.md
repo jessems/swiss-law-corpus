@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 02.04"
 title: "Règlement relatif au commerce du bétail"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/169643/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/169644/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30872"
 format: "pdf"
 ---
@@ -54,19 +54,13 @@ b) une taxe proportionnelle, dite de transaction, pour tout animal ayant fait l'
 
 par cheval, mulet, âne, âgé de plus d'un an
 
-20 F
-
 2°
 
 par poulain, jusqu'à l'âge d'un an
 
-10 F
-
 3°
 
 par tête de bétail bovin âgé de plus de 3 mois
-
-2,50 F
 
 4°
 
@@ -84,6 +78,11 @@ par porcelet
 c)
 
 une taxe cantonale de chancellerie de
+
+20 F
+10 F
+
+2,50 F
 
 20 F(3)
 
@@ -103,7 +102,7 @@ Les contrevenants sont passibles des dispositions pénales des articles 26, 27 e
 Art. 11
 Sont abrogées toutes dispositions contraires au présent règlement, notamment l'arrêté du Conseil d'Etat du 26 février 1930.
 Art. 12
-Les départements du territoire et des institutions sont chargés de l'application du présent règlement qui entre en vigueur dès le 1 er janvier 1944.
+Les départements du territoire (10) et des institutions(10) sont chargés de l'application du présent règlement qui entre en vigueur dès le 1 er janvier 1944.
 
 RSG
 
@@ -133,6 +132,7 @@ Entrée en vigueur
 21.01.1976
 20.12.1989
 22.12.1993
+28.02.2006
 
 10.05.1963
 29.08.1967
@@ -142,6 +142,7 @@ Entrée en vigueur
 29.01.1976
 30.12.1989
 01.01.1994
+28.02.2006
 
 Modifications :
 1. n.t. : 3°cons., 5/1d; a. : 5°cons.
@@ -154,3 +155,6 @@ Création du RSG
 7. n.t. : 5/1d
 8. n.t. : dénomination du département (12)
 9. n.t. : dénomination du département (12)
+10. n.t. : rectification selon 7C/1, B 2 05 (12)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
