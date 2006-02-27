@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 35.01"
 title: "Règlement d'exécution de la loi sur les informations traitées automatiquement par ordinateur"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/172882/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/172885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31185"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'exécution de la loi sur les
 informations traitées automatiquement par
 ordinateur
+(RITAO)
 
 B 4 35.01
 
@@ -23,20 +24,20 @@ Le CONSEIL D'ETAT de la République et canton de Genève
 arrête :
 Art. 1 Définitions
 Aux fins du présent règlement :
-a) données personnelles, signifie : toutes les informations se rapportant à une personne physique, à une personne morale ou à un groupe de personnes (personne concernée),
+a) données personnelles signifie : toutes les informations se rapportant à une personne physique, à une personne morale ou à un groupe de personnes (personne concernée),
 pour autant que celle-ci soit ou puisse être déterminée;
-b) banque (base) de données, signifie : ensemble exhaustif et structuré de données fiables et cohérentes, organisées indépendamment de leurs applications, accessibles en
+b) banque (base) de données signifie : ensemble exhaustif et structuré de données fiables et cohérentes, organisées indépendamment de leurs applications, accessibles en
 temps utile et satisfaisant à des normes de confidentialité;
-c) fichier, signifie : toute collection de données classées par personne concernée;
-d) traitement, signifie : toute manipulation de données telle que le fait de se les procurer, de les conserver, de les utiliser, de les modifier, de les communiquer ou de les détruire;
-e) système d'information, signifie : ensemble de données, d'organisation et de moyens mis en oeuvre pour assurer l'information d'un organisme. Un tel système peut être pris en
+c) fichier signifie : toute collection de données classées par personne concernée;
+d) traitement signifie : toute manipulation de données telle que le fait de se les procurer, de les conserver, de les utiliser, de les modifier, de les communiquer ou de les détruire;
+e) système d'information signifie : ensemble de données, d'organisation et de moyens mis en oeuvre pour assurer l'information d'un organisme. Un tel système peut être pris en
 charge par un ou plusieurs systèmes informatiques;
-f) système informatique, signifie : combinaison de tous les moyens de saisie, de traitement et de transport de l'information d'applications utilisant un ou plusieurs ordinateurs ou
+f) système informatique signifie : combinaison de tous les moyens de saisie, de traitement et de transport de l'information d'applications utilisant un ou plusieurs ordinateurs ou
 équipements informatiques connectés ou non;
-g) sous-système, signifie : éléments d'information regroupés en un ensemble cohérent logique, pouvant constituer une partie d'un système d'information;
-h) descripteur générique, signifie : sous-ensemble d'informations se rapportant à une notion générale;
-i) accès, signifie : toute action qui permet d'introduire des données, d'en avoir connaissance ou de les modifier;
-j) responsable du fichier, désigne, au sein d'un office ou d'un service, qui dans l'accomplissement de ses tâches légales est compétent pour traiter des données personnelles, la
+g) sous-système signifie : éléments d'information regroupés en un ensemble cohérent logique, pouvant constituer une partie d'un système d'information;
+h) descripteur générique signifie : sous-ensemble d'informations se rapportant à une notion générale;
+i) accès signifie : toute action qui permet d'introduire des données, d'en avoir connaissance ou de les modifier;
+j) responsable du fichier désigne, au sein d'un office ou d'un service, qui dans l'accomplissement de ses tâches légales est compétent pour traiter des données personnelles, la
 personne dont l'autorité hiérarchique est suffisante pour assumer une fonction de contrôle et de gestion.
 Art. 2 Création de fichiers
 Toute demande de création et de traitement de banques de données, de systèmes d'informations et de fichiers doit être soumise au Conseil d'Etat en indiquant notamment :
@@ -70,7 +71,7 @@ d) le nom de chaque sous-système, en donnant pour chacun les rubriques suivante
 5° dans les cas où des données historiques sont conservées, une mention spéciale leur est faite;
 e) les services auxquels tout ou partie des informations peuvent être transmises.
 3 Il contient également le glossaire des descripteurs utilisés pour décrire les fichiers.
-4 Le catalogue peut être consulté au département des institutions.
+4 Le catalogue peut être consulté au département des institutions. (2)
 Art. 5 Retrait
 Les données qui ont cessé d'être pertinentes par rapport au but du fichier depuis plus de 5 ans doivent être épurées, sauf décision expresse du Conseil d'Etat.
 Art. 6 Demande de consultation
@@ -99,8 +100,8 @@ Art. 11 Commission de contrôle
 La commission de contrôle de l'informatique de l'Etat organise elle-même son activité, qu'elle agisse d'office ou sur plainte. A cet effet, elle établit des directives qu'elle soumet à
 l'approbation du Conseil d'Etat.
 Art. 12 Clause abrogatoire
-Le règlement d'application de la loi sur la protection des informations traitées automatiquement par ordinateur, du 26 janvier 1977, est abrogé.
 
+Le règlement d'application de la loi sur la protection des informations traitées automatiquement par ordinateur, du 26 janvier 1977, est abrogé.
 Art. 13 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er février 1983.
 Art. 14 Dispositions transitoires
@@ -114,7 +115,7 @@ Intitulé
 
 B 4 35.01
 
-R d'exécution de la loi sur les informations traitées automatiquement par ordinateur
+R d’exécution de la loi sur les informations traitées automatiquement par ordinateur
 
 Date d'adoption
 
@@ -125,8 +126,11 @@ Entrée en vigueur
 01.02.1983
 
 22.12.1993
+28.02.2006
 
 01.01.1994
+28.02.2006
 
-Modification :
+Modifications :
 1. n.t. : dénomination du département (4/4)
+2. n.t. : rectification selon 7C/1, B 2 05 (4)
