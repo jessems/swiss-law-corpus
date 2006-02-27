@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 1 47"
 title: "Loi sur les frais d'abornement en cas de révision cadastrale officielle"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/178330/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/178333/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31694"
 format: "pdf"
 ---
 
 Loi sur les frais d'abornement en cas de révision
 cadastrale officielle
+(LFARCO)
 
 E 1 47
 
@@ -54,7 +55,7 @@ Art. 7 Remaniement parcellaire
 suivant les dispositions prévues par la loi sur les améliorations foncières, du 5 juin 1987.(2)
 2 Elles sont cependant applicables au territoire complémentaire des remaniements parcellaires.
 Art. 8 Bordereaux
-1 Les bordereaux des frais d'abornement sont établis et notifiés aux personnes intéressées par le département du territoire (ci-après : département).
+1 Les bordereaux des frais d'abornement sont établis et notifiés aux personnes intéressées par le département du territoire (7) (ci-après : département).
 2 La créance de l'Etat est productive d'intérêts aux taux de 5% dès le 31 e jour après la notification du bordereau. (6)
 
 Chapitre II Recouvrement des frais
@@ -75,7 +76,7 @@ sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 Chapitre III(6)
 Art. 11(6)
 
-Chapitre IV Dispositions finales
+Chapitre IV Dispositions finales et transitoires
 Art. 12 Clause abrogatoire
 La loi sur les frais de bornage en cas de révision cadastrale officielle, du 26 septembre 1925, est abrogée.
 Art. 13 Entrée en vigueur
@@ -87,7 +88,7 @@ Intitulé
 
 E 1 47
 
-L sur les frais d'abornement en cas de révision cadastrale officielle
+L sur les frais d’abornement en cas de révision cadastrale officielle
 
 Date d'adoption
 
@@ -111,10 +112,16 @@ Entrée en vigueur
 25.06.1994
 01.01.2000
 
+28.02.2006
+
+28.02.2006
+
 Modifications :
 1. n.t. : 10
 2. n.t. : 7/1
 3. n.t. : dénomination du département (8/1)
 4. n.t. : 2°cons.
 5. n.t. : dénomination du département (8/1)
-6. a. : 8/2 (d. : 8/38/2), chap. III, 11
+6. a. : 8/2 (d. : 8/3
+8/2), chap. III, 11
+7. n.t. : rectification selon 7C/1, B 2 05 (8)
