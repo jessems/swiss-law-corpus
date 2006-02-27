@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "F 1 05.36"
 title: "Convention-type relative aux attributions de police des agents municipaux des communes"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/172744/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/172747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31172"
 format: "pdf"
 ---
 
 Convention-type relative aux attributions de
 police des agents municipaux des communes
+(CTAPAM)
 
 F 1 05.36
 
@@ -40,12 +41,12 @@ passée entre l'Etat de Genève et les communes de Bernex, Confignon, Genève, L
 b) limitées au site du centre sportif Sous-Moulin, selon la convention du 1 er juin 1986 passée entre les communes de Chêne-Bougeries, Chêne-Bourg et Thônex concernant
 l'intervention de leurs agents municipaux respectifs sur ledit centre, à l'effet de veiller à l'application des dispositions énumérées aux articles 4 et 5.
 Art. 2 Nomination - Subordination - Uniforme
-1 La nomination des agents municipaux doit être approuvée par le département des institutions.
+1 La nomination des agents municipaux doit être approuvée par le département des institutions. (4)
 2 Pour leur travail, les agents municipaux restent placés sous les ordres de leurs chefs et sous la surveillance du Conseil administratif ou du maire, devant qui ils prêtent serment.
 3 Ils exercent leurs fonctions sans arme et, sauf cas exceptionnel, en uniforme. Le modèle de celui-ci est choisi par l'autorité communale en accord avec le département des
-institutions.
+institutions.(4)
 Art. 3 Instructions
-Les instructions des départements des institutions, des constructions et des technologies de l'information, des finances et du territoire, ainsi que du chef de la police, concernant
+Les instructions des départements des institutions, (4) des constructions et des technologies de l'information, (4) des finances et du territoire,(4) ainsi que du chef de la police, concernant
 l'application des dispositions visées aux articles 4 et 5 notamment, de même que les prescriptions applicables aux contraventions, doivent être observées par les agents municipaux.
 Art. 4 Compétence matérielle
 Dans la limite fixée à l'article 1, lettre a, les agents municipaux sont chargés, indépendamment de la gendarmerie et des autres services cantonaux dont les compétences demeurent
@@ -86,7 +87,7 @@ Pour poursuivre les infractions réprimées par des amendes d'ordre aux disposit
 d'exécution énumérées aux articles 4 et 5, les agents municipaux sont compétents pour percevoir lesdites amendes, conformément à la loi fédérale sur les amendes d'ordre infligées
 aux usagers de la route (LAO), du 24 juin 1970, et à l'ordonnance sur les amendes d'ordre infligées aux usagers de la route (OAO), du 22 mars 1972.
 Art. 10 Différend
-Le département des institutions règle d'un commun accord avec le maire ou le conseiller administratif délégué tout différend relatif à l'application de la présente convention.
+Le département des institutions (4) règle d'un commun accord avec le maire ou le conseiller administratif délégué tout différend relatif à l'application de la présente convention.
 Art. 11 Clause abrogatoire
 La présente convention abroge la convention signée le (...)
 Art. 12 Entrée en vigueur
@@ -115,9 +116,11 @@ Entrée en vigueur
 
 20.12.1989
 22.12.1993
+28.02.2006
 
 30.12.1989
 01.01.1994
+28.02.2006
 
 a. remplace la convention-type du 22.01.1965
 Modifications :
@@ -125,3 +128,4 @@ Modifications :
 (ACE)
 2. n.t. : dénomination du département (3)
 3. n.t. : dénomination du département (2/1, 2/3, 3, 10)
+4. n.t. : rectification selon 7C/1, B 2 05 (2, 3, 10)
