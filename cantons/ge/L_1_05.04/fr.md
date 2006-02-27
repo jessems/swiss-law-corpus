@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 05.04"
 title: "Règlement sur les autorisations « à bien plaire » sur le lac"
 lang: "fr"
-version: "1998-12-29"
-source: "https://www.lexfind.ch/tolv/177371/fr"
+version: "2006-02-28"
+source: "https://www.lexfind.ch/tolv/177372/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31595"
 format: "pdf"
 ---
@@ -171,9 +171,11 @@ Entrée en vigueur
 
 22.12.1993
 21.12.1998
+28.02.2006
 
 01.01.1994
 29.12.1998
+28.02.2006
 
 Modifications :
 1. n. : 5/2
@@ -181,3 +183,6 @@ Modifications :
 a. : 6, 7/6-7, 10-13, 18
 3. n.t. : dénomination du département (2/1)
 4. n.t. : 4
+5. n.t. : rectification selon 7C/1, B 2 05 (2)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
