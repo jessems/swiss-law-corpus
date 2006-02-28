@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2205"
 title: "REGLEMENT über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2004-04-01"
-source: "https://www.lexfind.ch/tolv/89521/de"
+version: "2006-03-01"
+source: "https://www.lexfind.ch/tolv/89523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18074"
 format: "pdf"
 ---
@@ -188,7 +188,7 @@ anrechenbaren Einkommen und den stipendienrechtlichen Abzügen.
 4
 
 10. 2205
-(Mai 2004)
+(Mai 2006)
 
 Artikel 12 Anrechenbares Einkommen und anrechenbares Vermögen
 1 Das anrechenbare Einkommen setzt sich zusammen aus:
@@ -198,17 +198,17 @@ um die Abzüge nach Artikel 30 bis 35 und Artikel 39 Buchstabe a und c
 (StG)1).
 b) zuzüglich 6 Prozent des anrechenbaren Vermögens.
 2 Als anrechenbares Vermögen gilt das Reinvermögen nach Artikel 63 StG1).
-Artikel 13 Stipendienrechtliche Abzüge
+Artikel 132) Stipendienrechtliche Abzüge
 Die stipendienrechtlichen Abzüge betragen:
-a) 50 000 Franken für die in rechtlich und tatsächlich ungetrennter Ehe
-Lebende;
-b) 40 000 Franken für Alleinerziehende;
+a) 52 000 Franken für die in rechtlich und tatsächlich ungetrennter Ehe
+Lebenden;
+b) 42 000 Franken für Alleinerziehende;
 c) 6 000 Franken für jedes minderjährige oder in Ausbildung stehende Kind,
-für dessen Unterhalt die Eltern oder der alleinerziehende Elternteil sorgt;
+für dessen Unterhalt die Eltern oder der allein erziehende Elternteil sorgt;
 d) die Staats-, Gemeinde-, Kirchen- und Bundessteuern der massgebenden
 Steuerveranlagung.
 Artikel 14 Teilweise Eltern unabhängige Berechnung
-Bei der teilweisen Eltern unabhängigen Berechnung nach Artikel 13 Absatz 3 der Stipendienverordnung2) wird als Fremdleistung nur jener Teil des
+Bei der teilweisen Eltern unabhängigen Berechnung nach Artikel 13 Absatz 3 der Stipendienverordnung3) wird als Fremdleistung nur jener Teil des
 Elternbeitrages angerechnet, der nach Abzug allfälliger Beiträge an die weiteren sich in Ausbildung befindenden Kinder 40 000 Franken übersteigt.
 3. Kapitel:
 
@@ -225,12 +225,15 @@ e) zusätzlich 3 000 Franken für jedes Kind, zu dessen Unterhalt die gesuchstel
 2 Stipendien von weniger als 300 Franken und Darlehen von weniger als
 500 Franken werden nicht ausbezahlt.
 1) RB 3.2211
-2) RB 10.2201
+2) Fassung gemäss RRB vom 7. März 2006, in Kraft gesetzt auf den 1. März 2006
+
+(AB vom 17. März 2006).
+3) RB 10.2201
 
 5
 
 10. 2205
-(Mai 2004)
+(Mai 2006)
 
 Artikel 16 Verhältnis zwischen Stipendien und Darlehen
 1 Für die erste Ausbildung auf der Tertiärstufe werden Stipendien und
@@ -287,7 +290,7 @@ Direktionssekretariat der Bildungs- und Kulturdirektion einzureichen.
 6
 
 10. 2205
-(Mai 2004)
+(Mai 2006)
 2 Es
 
 muss die auf dem Formular für Ausbildungsbeiträge verlangten
