@@ -1,0 +1,31 @@
+---
+jurisdiction: "ZH"
+number: "712.444"
+title: "Verordnung über die Zuständigkeit beim Verkehr mit Abfällen"
+lang: "de"
+version: "2006-03-01"
+source: "https://www.lexfind.ch/tolv/128669/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22923"
+format: "pdf"
+---
+
+712.444
+Verordnung
+über die Zuständigkeit beim Verkehr mit Abfällen
+(vom 11. Januar 2006)1
+Der Regierungsrat beschliesst:
+§ 1. Als zuständige kantonale Behörde gemäss der Verordnung
+über den Verkehr mit Abfällen vom 22. Juni 20052 wird das Amt für
+Abfall, Wasser, Energie und Luft bezeichnet.
+§ 2. Diese Verordnung tritt auf den 1. März 2006 in Kraft. Die
+Verordnung über den Verkehr mit Sonderabfällen (Zuständigkeitsregelung) vom 11. März 1987 wird auf diesen Zeitpunkt aufgehoben.
+
+1
+2
+
+OS 61, 12; Begründung siehe ABl 2006, 58.
+SR 814.610.
+
+1. 4. 06 - 52
+
+1
