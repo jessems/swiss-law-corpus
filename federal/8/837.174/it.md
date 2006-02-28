@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordinanza del 3 marzo 1997 sulla previdenza professionale obbligatoria dei disoccupati"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20060101-it-pdf-a.pdf"
+version: "2006-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20060301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20060301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei disoccupati
 
 837.174
 
-del 3 marzo 1997 (Stato 30 agosto 2005)
+del 3 marzo 1997 (Stato 28 febbraio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 22a capoverso 3 della legge del 25 giugno 19821 sull’assicurazione
@@ -45,9 +45,9 @@ Art. 2
 
 Copertura assicurativa
 
-1 L’assicurazione comincia al termine dei periodi di attesa secondo gli articoli 18
+1 L’assicurazione comincia al termine dei periodi di attesa secondo l’articolo 18
 
-capoverso 1, 11 capoverso 2 e 14 capoverso 4 LADI.
+LADI.3
 2 Le persone per le quali il diritto all’indennità è sospeso sono assicurate (art. 30
 
 LADI).
@@ -58,7 +58,7 @@ Principi per determinare il salario coordinato
 1 Gli importi limite secondo gli articoli 2, 7 e 8 LPP sono divisi per 260,4 (importi
 
 limite giornalieri). Per le persone parzialmente invalide ai sensi della legge federale
-del 19 giugno 19593 sull’assicurazione per l’invalidità, gli importi limite fissati negli
+del 19 giugno 19594 sull’assicurazione per l’invalidità, gli importi limite fissati negli
 articoli 2, 7 e 8 capoverso 1 LPP sono ridotti come segue:
 
 RU 1997 1101
@@ -67,6 +67,8 @@ RS 837.0
 2
 RS 831.40
 3
+Nuovo testo giusta il n. I dell’O del 22 feb. 2006 (RU 2006 739).
+4
 RS 831.20
 
 1
@@ -84,13 +86,13 @@ rendita intera
 
 ¼
 ½
-¾.4
+¾.5
 
 2 I salari provenienti da guadagni intermedi (art. 24 LADI) e da un’occupazione a
 
 tempo parziale (art. 10 cpv. 2 lett. b LADI) percepiti durante un periodo di controllo
 sono divisi per il numero di giorni controllati corrispondenti a un periodo di controllo
-(salario giornaliero).5
+(salario giornaliero).6
 Art. 4
 
 Salario giornaliero coordinato
@@ -105,23 +107,23 @@ base giornaliera ai sensi dell’articolo 3 capoverso 1.
 verso 2 LPP, il salario giornaliero coordinato deve essere arrotondato a questa somma.
 4 Il
 
-salario minimo assicurato secondo il capoverso 3 si applica anche all’assicurazione obbligatoria delle persone per cui gli importi limite sono ridotti conformemente all’articolo 3 capoverso 1.6
+salario minimo assicurato secondo il capoverso 3 si applica anche all’assicurazione obbligatoria delle persone per cui gli importi limite sono ridotti conformemente all’articolo 3 capoverso 1.7
 
 Art. 5
 
 Salario giornaliero coordinato in caso di guadagno intermedio,
-e di lavoro a tempo parziale7
+e di lavoro a tempo parziale8
 
 1 Il salario giornaliero coordinato equivale alla differenza positiva tra:
 
-a.8 il salario giornaliero proveniente da un’attività intermedia o da un’attività a
+a.9 il salario giornaliero proveniente da un’attività intermedia o da un’attività a
 tempo parziale e
 
-4
 5
 6
 7
 8
+9
 
 2
 
@@ -152,7 +154,7 @@ Previdenza professionale obbligatoria dei disoccupati
 2 Se il salario giornaliero proveniente da un’attività intermedia o da un’attività a
 
 tempo parziale ai sensi dell’articolo 2 capoverso 1 LPP è assicurato, dal salario
-giornaliero coordinato ai sensi del capoverso 1 è dedotto il salario giornaliero coordinato proveniente da un guadagno intermedio o da un’attività a tempo parziale.9
+giornaliero coordinato ai sensi del capoverso 1 è dedotto il salario giornaliero coordinato proveniente da un guadagno intermedio o da un’attività a tempo parziale.10
 Art. 6
 
 Salario coordinato per il calcolo delle prestazioni per i superstiti
@@ -169,7 +171,7 @@ precedente e sino al verificarsi dell’evento in questione.
 delle rendite è calcolato in base all’avere di vecchiaia acquisito
 dall’assicurato prima dell’inizio dell’assicurazione e alla somma degli accrediti di
 vecchiaia per gli anni mancanti dall’inizio dell’assicurazione sino all’età che dà diritto
-al pensionamento, senza interessi.10
+al pensionamento, senza interessi.11
 
 Art. 7
 
@@ -190,24 +192,24 @@ Art. 8
 
 Determinazione dell’aliquota di contribuzione
 
-1 Per i rischi di morte e di invalidità, l’aliquota di contribuzione degli assicurati è del
+1 Per i rischi di morte e di invalidità, l’aliquota di contribuzione degli assicurati è
 
-2,20 per cento del salario giornaliero coordinato.11
+dell’1,1 per cento del salario giornaliero coordinato.12
 2 L’istituto collettore controlla regolarmente se l’aliquota di contribuzione copra le
 
 spese e ne riferisce all’ufficio di compensazione dell’assicurazione contro la disoccupazione almeno una volta all’anno. Se è necessario adeguare l’aliquota di contribuzione in funzione dell’evoluzione del rischio, l’istituto collettore sottopone una
 proposta di adeguamento all’ufficio di compensazione dell’assicurazione contro la
-disoccupazione, a destinazione del Consiglio federale.12
+disoccupazione, a destinazione del Consiglio federale.13
 
-9
 10
 11
 12
+13
 
 Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2551).
 Nuovo testo giusta il n. I dell’O del 19 dic. 2001 (RU 2002 202).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2001 (RU 2002 202).
+Nuovo testo giusta il n. I dell’O del 22 feb. 2006 (RU 2006 739).
 Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2551).
 
@@ -220,7 +222,7 @@ Assicurazione contro la disoccupazione
 3 La domanda di modifica dell’aliquota di contribuzione è presentata all’ufficio di
 
 compensazione dell’assicurazione contro la disoccupazione al più tardi tre mesi prima
-della data effettiva dell’adeguamento.13
+della data effettiva dell’adeguamento.14
 4 L’istituto collettore tiene una statistica sui rischi morte e invalidità dei disoccupati.
 
 Art. 9
@@ -246,7 +248,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1997.
 
-13
+14
 
 4
 

@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Verordnung vom 3. März 1997 über die obligatorische berufliche Vorsorge von arbeitslosen Personen"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20060101-de-pdf-a.pdf"
+version: "2006-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20060301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20060301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ von arbeitslosen Personen
 
 837.174
 
-vom 3. März 1997 (Stand am 30. August 2005)
+vom 3. März 1997 (Stand am 28. Februar 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22a Absatz 3 des Arbeitslosenversicherungsgesetzes1 (AVIG)
@@ -47,11 +47,7 @@ Art. 2
 
 Versicherungsschutz
 
-1 Die
-
-Versicherung beginnt nach Ablauf der Wartezeiten nach den Artikeln 18
-Absatz 1, 11 Absatz 2 und 14 Absatz 4 AVIG.
-
+1 Die Versicherung beginnt nach Ablauf der Wartezeiten nach Artikel 18 AVIG.3
 2 Personen,
 
 deren Anspruchsberechtigung eingestellt ist, sind versichert (Art. 30
@@ -64,7 +60,7 @@ Grundlage zur Bestimmung des koordinierten Lohnes
 1 Die Grenzbeträge nach den Artikeln 2, 7 und 8 BVG werden durch 260,4 geteilt
 
 (Tagesgrenzbeträge). Für Personen, die im Sinne des Bundesgesetzes vom 19. Juni
-19593 über die Invalidenversicherung teilweise invalid sind, werden die Grenzbeträge nach den Artikeln 2, 7 und 8 Absatz 1 BVG folgendermassen gekürzt:
+19594 über die Invalidenversicherung teilweise invalid sind, werden die Grenzbeträge nach den Artikeln 2, 7 und 8 Absatz 1 BVG folgendermassen gekürzt:
 
 AS 1997 1101
 1
@@ -72,6 +68,8 @@ SR 837.0
 2
 SR 831.40
 3
+Fassung gemäss Ziff. I der V vom 22. Febr. 2006 (AS 2006 739).
+4
 SR 831.20
 
 1
@@ -91,12 +89,12 @@ Kürzung der Grenzbeträge
 
 ¼
 ½
-¾.4
+¾.5
 
 2 Die Löhne aus Zwischenverdiensttätigkeit (Art. 24 AVIG) und Teilzeitbeschäfti-
 
 gung (Art. 10 Abs. 2 Bst. b AVIG) innerhalb einer Kontrollperiode werden durch die
-Zahl der in die Kontrollperiode fallenden kontrollierten Tage geteilt (Tageslohn).5
+Zahl der in die Kontrollperiode fallenden kontrollierten Tage geteilt (Tageslohn).6
 Art. 4
 
 Koordinierter Tageslohn
@@ -111,22 +109,22 @@ Betrag nach Artikel 8 Absatz 2 BVG, so muss er auf diesen Betrag aufgerundet wer
 4 Der versicherte Mindestlohn nach Absatz 3 gilt auch für die obligatorische Versi-
 
 cherung von Personen, bei denen die Grenzbeträge nach Artikel 3 Absatz 1 gekürzt
-werden.6
+werden.7
 Art. 5
 
 Koordinierter Tageslohn bei Zwischenverdienst und
-Teilzeitbeschäftigung7
+Teilzeitbeschäftigung8
 
 1 Der koordinierte Tageslohn ist die positive Differenz aus:
 
-a.8 dem Tageslohn aus Zwischenverdiensttätigkeit oder Teilzeitbeschäftigung
+a.9 dem Tageslohn aus Zwischenverdiensttätigkeit oder Teilzeitbeschäftigung
 und
 
-4
 5
 6
 7
 8
+9
 
 2
 
@@ -156,7 +154,7 @@ Obligatorische berufliche Vorsorge von arbeitslosen Personen
 2 Ist der Tageslohn aus Zwischenverdiensttätigkeit oder Teilzeitbeschäftigung nach
 
 Artikel 2 Absatz 1 BVG versichert, so wird vom koordinierten Tageslohn nach
-Absatz 1 der koordinierte Tageslohn aus Zwischenverdiensttätigkeit oder Teilzeitbeschäftigung abgezogen.9
+Absatz 1 der koordinierte Tageslohn aus Zwischenverdiensttätigkeit oder Teilzeitbeschäftigung abgezogen.10
 Art. 6
 
 Koordinierter Lohn für die Berechnung der Hinterlassenen- und
@@ -170,7 +168,7 @@ Kontrollpflicht nicht ordnungsgemäss erfüllen, so gelten die Tage jener Kontro
 2 Die Höhe der Renten berechnet sich aus dem vor dem Beginn der Versicherung
 
 angesammelten Altersguthaben sowie der Summe der Altersgutschriften für die vom
-Beginn der Versicherung bis zum Rentenalter fehlenden Jahre, ohne Zins.10
+Beginn der Versicherung bis zum Rentenalter fehlenden Jahre, ohne Zins.11
 Art. 7
 
 Ausscheiden der arbeitslosen Personen aus der obligatorischen
@@ -195,24 +193,24 @@ Festsetzung des Beitragssatzes
 1 Der
 
 Beitragssatz für die Risiken Tod und Invalidität beträgt für Versicherte
-2,2 Prozent des koordinierten Taglohnes.11
+1,1 Prozent des koordinierten Taglohnes.12
 
 2 Die Auffangeinrichtung prüft regelmässig, ob der Beitragssatz kostendeckend ist
 
 und erstattet der Ausgleichsstelle der Arbeitslosenversicherung mindestens einmal
 jährlich Bericht. Ist auf Grund des Risikoverlaufs der Beitragssatz anzupassen, stellt
 die Auffangeinrichtung der Ausgleichsstelle der Arbeitslosenversicherung zuhanden
-des Bundesrates Antrag auf Anpassung.12
+des Bundesrates Antrag auf Anpassung.13
 
-9
 10
 11
 12
+13
 
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 2551).
 Fassung gemäss Ziff. I der V vom 19. Dez. 2001 (AS 2002 202).
-Fassung gemäss Ziff. I der V vom 19. Dez. 2001 (AS 2002 202).
+Fassung gemäss Ziff. I der V vom 22. Febr. 2006 (AS 2006 739).
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 2551).
 
@@ -225,7 +223,7 @@ Arbeitslosenversicherung
 3 Der Antrag auf Änderung des Beitragssatzes ist der Ausgleichsstelle der Arbeits-
 
 losenversicherung spätestens drei Monate vor dem Zeitpunkt einzureichen, auf den
-die Anpassung wirksam werden soll.13
+die Anpassung wirksam werden soll.14
 4 Die Auffangeinrichtung führt eine Statistik über die Risiken Tod und Invalidität
 
 der arbeitslosen Personen.
@@ -252,7 +250,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
-13
+14
 
 4
 
