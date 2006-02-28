@@ -4,8 +4,8 @@ sr: "512.272"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/87"
 title: "Ordonnance du 26 janvier 2005 sur la commission de surveillance de la formation aéronautique des candidats pilotes militaires, pilotes professionnels, moniteurs de vol et éclaireurs parachutistes"
 lang: "fr"
-version: "2005-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/87/20050215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-87-20050215-fr-pdf-a.pdf"
+version: "2006-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/87/20060301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-87-20060301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance
 sur la commission de surveillance de la formation aéronautique
 des candidats pilotes militaires, pilotes professionnels,
 moniteurs de vol et éclaireurs parachutistes
-du 26 janvier 2005 (Etat le 8 février 2005)
+du 26 janvier 2005 (Etat le 14 février 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 103a, al. 4, de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)1,
@@ -33,10 +33,8 @@ candidats pilotes militaires, pilotes professionnels, moniteurs de vol et éclai
 parachutistes est constituée.
 2 Elle se compose:
 
-a.
-
-du chef de l’instruction des Forces aériennes;
-
+a.3 du commandant de la Formation d’application d’aviation 31 des Forces
+aériennes;
 b.
 
 de cinq membres désignés par le Conseil fédéral, qui représentent:
@@ -46,7 +44,9 @@ de cinq membres désignés par le Conseil fédéral, qui représentent:
 4. les écoles suisses d’aviation,
 5. l’Aéro-Club de Suisse.
 
-3 Le chef de l’instruction exerce la fonction de président.
+3 Le commandant de la Formation d’application d’aviation 31 des Forces aériennes
+
+exerce la fonction de président.4
 4 Le secrétariat est confié aux Forces aériennes.
 
 Art. 2
@@ -54,12 +54,17 @@ Art. 2
 Durée du mandat
 
 La durée du mandat des membres de la commission coïncide avec la période législative des Chambres fédérales. Elle commence le 1er janvier et s’achève le 31 décembre.
-
 RO 2005 723
 1
 RS 748.0
 2
 RS 510.10
+3
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 2006, en vigueur depuis le 1er mars 2006
+(RO 2006 369).
+4
+Nouvelle teneur selon le ch. I de l’O du 25 janv. 2006, en vigueur depuis le 1er mars 2006
+(RO 2006 369).
 
 1
 
@@ -84,7 +89,7 @@ administratif, formées par la Confédération ou contre elle en relation avec l
 devant la Commission de recours DDPS.
 5 La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
 
-administrative3.
+administrative5.
 Art. 4
 
 Délibération
@@ -115,15 +120,15 @@ Indemnités
 Les indemnités journalières pour les séances de la commission, le remboursement
 des frais de déplacement et les autres indemnités ainsi que le remboursement des
 frais d’expertise sont fixés dans l’ordonnance du 3 juin 1996 sur les commissions
-extraparlementaires, les organes de direction et les représentants de la Confédération4.
+extraparlementaires, les organes de direction et les représentants de la Confédération6.
 Art. 7
 
 Rapport
 
 A la fin de chaque année, la commission rédige un rapport d’activité succinct à
 l’intention du département.
-3
-4
+5
+6
 
 2
 
@@ -149,21 +154,21 @@ fonction sur les faits confidentiels portés à leur connaissance au cours de le
 activités au service de la commission.
 2 La commission fait office d’autorité supérieure compétente pour libérer du secret
 
-de fonction en vertu de l’art. 320, ch. 2, du code pénal5.
+de fonction en vertu de l’art. 320, ch. 2, du code pénal7.
 Art. 10
 
 Abrogation du droit en vigueur
 
 Le règlement du 8 décembre 1980 sur la commission de surveillance de l’instruction
-aéronautique préparatoire6 est abrogé.
+aéronautique préparatoire8 est abrogé.
 Art. 11
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 février 2005.
 
-5
-6
+7
+8
 
 RS 311.0
 Non publié au RO.
