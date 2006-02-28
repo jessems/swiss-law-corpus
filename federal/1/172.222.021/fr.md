@@ -4,8 +4,8 @@ sr: "172.222.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/669"
 title: "Ordonnance du 19 septembre 2002 relative à l'assurance des employés du domaine des EPF dans la Caisse fédérale de pensions PUBLICA (OAEP domaine des EPF)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/669/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-669-20060101-fr-pdf-a.pdf"
+version: "2006-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/669/20060301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-669-20060301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 relative à l’assurance des employés du domaine des EPF
 dans la Caisse fédérale de pensions PUBLICA
 (OAEP domaine des EPF)
-du 19 septembre 2002 (Etat le 1er novembre 2005)
+du 19 septembre 2002 (Etat le 28 février 2006)
 
 Le Conseil des EPF,
 vu l’art. 4, al. 2, de la loi fédérale du 23 juin 2000 régissant la Caisse fédérale de
@@ -37,11 +37,12 @@ Salaire annuel déterminant
 
 Les prestations de l’employeur prévues au chap. 4 de l’ordonnance du 15 mars 2001
 sur le personnel du domaine des écoles polytechniques fédérales (ordonnance sur le
-personnel du domaine des EPF)5 et prévues aux art. 16 à 19 de l’ordonnance du
+personnel du domaine des EPF)5 et aux art. 16 à 19 de l’ordonnance du
 18 septembre 2003 sur le corps professoral des écoles polytechniques fédérales
-(ordonnance sur le corps professoral des EPF)6 et les allocations versées conformément à l’ordonnance du 24 mars 2005 concernant le versement d’une allocation
-unique en 2005 au personnel du domaine des EPF7 qui ne sont pas mentionnées dans
-la présente ordonnance ne sont pas assurées dans le cadre des plans de prévoyance.
+(ordonnance sur le corps professoral des EPF)6 de même que les allocations versées
+conformément à l’ordonnance du 13 décembre 2005 concernant le versement d’une
+allocation unique en 2006 au personnel du domaine des EPF7 qui ne sont pas mentionnées dans la présente ordonnance ne sont pas assurées dans le cadre des plans de
+prévoyance.
 
 RO 2002 4153
 1
@@ -51,9 +52,9 @@ RS 172.222.034.1
 3
 RS 172.222.034.2
 4
-Nouvelle teneur selon l’art. 6 de l’O du Conseil des EPF du 24 mars 2005 concernant le
-versement d’une allocation unique en 2005 au personnel des EPF, approuvée par le CF le
-4 mai 2005 et en vigueur du 1er mai 2005 au 31 déc. 2005 (RS 172.220.113.44).
+Nouvelle teneur selon l’art. 6 de l’O du Conseil des EPF du 13 déc. 2005 concernant le
+versement d’une allocation unique en 2006 au personnel des EPF, approuvée par le CF le
+1er fév. 2006 et en vigueur du 1er mars 2006 au 31 déc. 2006 (RS 172.220.113.44).
 5
 RS 172.220.113
 6
@@ -144,8 +145,7 @@ OCFP 1).
 
 Mise à jour selon l’art. 6 de l’O du Conseil des EPF du 24 mars 2005 concernant le
 versement d’une allocation unique en 2005 au personnel des EPF, approuvée par le CF le
-4 mai 2005 (RS 172.220.113.44) et le ch. II de l’O du Conseil des EPF du 29 juin 2005,
-adoptée par le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006
+4 mai 2005 [RO 2005 2163] et le ch. II de l’O du Conseil des EPF du 29 juin 2005, adoptée par le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006
 (RO 2005 4795).
 RS 172.220.113
 RS 172.220.113.40
@@ -187,7 +187,7 @@ al. 1, de la loi fédérale du 25 juin 1982
 sur la prévoyance professionnelle
 vieillesse, survivants et invalidité (LPP)15,
 augmenté du montant de coordination
-au sens de l’art. 12, al. 1, OCFP 2
+au sens de l’art. 12, al. 1, OCFP 2.
 
 c.
 
@@ -206,7 +206,7 @@ L’indemnité de fonction et l’allocation
 Pas de montant de coordination
 temporaire liée au marché de l’emploi
 selon les art. 29 et 31 de l’ordonnance sur
-le personnel du domaine des EPF
+le personnel du domaine des EPF.
 
 e.
 
@@ -240,15 +240,15 @@ Employés assurés dans le plan complémentaire
 
 a.
 
-Les assistants
+Les assistants.
 
 b.
 
-Les premiers assistants
+Les premiers assistants.
 
 c.
 
-Les assistants-auxiliaires
+Les assistants-auxiliaires.
 
 d.
 
