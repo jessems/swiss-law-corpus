@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.110"
 title: "Strassenverordnung des Kantons Graubünden"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/41741/de"
+version: "2006-03-01"
+source: "https://www.lexfind.ch/tolv/41747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7940"
 format: "pdf"
 ---
@@ -1052,7 +1052,7 @@ Art.
 
 c) für gesteigerten Gemeingebrauch
 
-1 Für den Gemeingebrauch übersteigende Inanspruchnahmen von Kanntonsstrassen werden folgende Gebühren
+1 Für den Gemeingebrauch übersteigende Inanspruchnahmen von Kantonsstrassen werden folgende Gebühren
 
 erhoben:
 Fr.
