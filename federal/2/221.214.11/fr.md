@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Ordonnance du 6 novembre 2002 relative à la loi fédérale sur le crédit à la consommation (OLCC)"
 short: "OLCC"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20030101-fr-pdf-a.pdf"
+version: "2006-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20060301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20060301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,19 +14,19 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur le crédit à la consommation
 (OLCC)
-du 6 novembre 2002 (Etat le 10 décembre 2002)
+du 6 novembre 2002 (Etat le 31 janvier 2006)
 
 Le Conseil fédéral,
 vu les art. 14, 23, al. 3, et 40, al. 3, de la loi fédérale du 23 mars 2001 sur le crédit
-à la consommation (loi)1,
+à la consommation (LCC)1,
 arrête:
 
 Section 1
 
 Taux d’intérêt maximum
 
-Art. 1
-Le taux d’intérêt prévu à l’art. 9, al. 2, let. b, de la loi s’élève à 15 % au maximum.
+Art. 12
+Le taux d’intérêt prévu à l’art. 9, al. 2, let. b, LCC s’élève à 15 % au maximum.
 
 Section 2
 
@@ -38,9 +38,9 @@ Organisation
 
 1 Le centre de renseignements sur le crédit à la consommation au sens de l’art. 23,
 
-al. 1, de la loi (centre de renseignements) peut faire appel à des tiers pour collaborer
-à l’exécution de ses tâches dans la mesure où leur aide reste de nature technique, en
-vue notamment de mettre en place l’infrastructure nécessaire.
+al. 1, LCC (centre de renseignements) peut faire appel à des tiers pour collaborer à
+l’exécution de ses tâches dans la mesure où leur aide reste de nature technique, en
+vue notamment de mettre en place l’infrastructure nécessaire.3
 2 Il répond du comportement des tiers auxquels il a fait appel.
 
 Art. 3
@@ -53,15 +53,18 @@ sommation. L’annexe énumère les données personnelles contenues dans le syst
 d’information et les catégories de personnes autorisées à y accéder et fixe l’étendue
 de l’accès et le droit de traiter les données.
 2 Le centre de renseignements peut également permettre aux donneurs de crédit
+
 d’accéder, par une procédure d’appel, aux données personnelles qu’il a traitées.
-3 Seules les données personnelles nécessaires au donneur de crédit pour l’examen de
-la capacité de contracter un crédit selon les art. 28 à 30 de la loi peuvent être mises à
-disposition dans le système d’information. Les données personnelles ne peuvent être
-traitées que dans ce but.
 
 RO 2002 3864
 1
 RS 221.214.1
+2
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
+(RO 2006 95).
+3
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
+(RO 2006 95).
 
 1
 
@@ -69,9 +72,15 @@ RS 221.214.1
 
 Dispositions complémentaires et d'exécution du CO
 
+3 Seules les données personnelles nécessaires au donneur de crédit pour l’examen de
+
+la capacité de contracter un crédit selon les art. 28 à 30 LCC peuvent être mises à
+disposition dans le système d’information. Les données personnelles ne peuvent être
+traitées que dans ce but.4
 4 Le centre de renseignements est responsable du système d’information. Il tient une
 
-liste des donneurs de crédit autorisés à accéder à la procédure d’appel et la met régulièrement à jour. La liste est accessible à tous.
+liste des donneurs de crédit autorisés à accéder à la procédure d’appel et la met
+régulièrement à jour. La liste est accessible à tous.
 
 Section 3
 Conditions de l’autorisation d’exercer l’activité d’octroi de crédits
@@ -83,9 +92,12 @@ Conditions d’ordre personnel
 1 Le requérant doit jouir d’une bonne réputation et présenter toutes garanties d’une
 
 activité irréprochable.
-2 Il ne doit pas avoir subi, durant les cinq années qui précèdent la demande
+2 Il
+
+ne doit pas avoir subi, durant les cinq années qui précèdent la demande
 d’autorisation, de condamnation pénale présentant un lien avec l’activité soumise à
 autorisation.
+
 3 Il ne doit pas exister d’acte de défaut de biens à son encontre.
 
 Art. 5
@@ -96,56 +108,129 @@ Conditions d’ordre économique
 
 de 8 % des crédits non encore remboursés, mais de 250 000 francs au moins.
 2 Lorsque le requérant est une personne physique, sa fortune nette remplace les
-fonds propres.
 
-Art. 6
+fonds propres.
+Art. 65
 
 Conditions d’ordre professionnel
 
-Le requérant dispose des connaissances et de la technique professionnelles exigées
-par l’art. 40, al. 1, let. b, de la loi s’il a réussi:
+1 Quiconque veut exercer l’activité de prêteur:
+
 a.
 
-un examen professionnel, un examen professionnel supérieur ou toute autre
-formation équivalente dans le domaine des services financiers, ou
+doit disposer d’une formation commerciale de base conformément à la loi
+fédérale du 13 décembre 2002 sur la formation professionnelle6 ou d’une
+formation équivalente, et
 
 b.
 
-un examen organisé par l’autorité cantonale compétente pour accorder
-l’autorisation et portant sur l’octroi de crédits et le courtage en crédits à la
-consommation.
+doit justifier d’une expérience professionnelle de trois années au moins dans
+le domaine des services financiers.
 
-Art. 7
+2 Quiconque veut exercer l’activité de courtier en crédit doit justifier d’une expé-
 
-Assurance responsabilité civile professionnelle
-
-1 L’assurance responsabilité civile professionnelle au sens de l’art. 40, al. 1, let. c,
-
-de la loi est suffisante lorsque la couverture:
-a.
-
-s’élève à 500 000 francs au moins par sinistre;
-
-b.
-
-comprend également les dommages purement patrimoniaux.
-
-2 Lorsque des circonstances particulières le justifient, l’autorité compétente pour
-
-l’octroi de l’autorisation peut renoncer à exiger la production d’un justificatif
-d’assurance responsabilité civile professionnelle.
+rience professionnelle de trois années au moins dans le domaine des services financiers ou dans un domaine comparable.
+4
+5
+6
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
+(RO 2006 95).
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
+(RO 2006 95).
+RS 412.10
+
 Crédit à la consommation - O
+
+Art. 77
 
 221.214.11
 
-3 Elle peut notamment dispenser un courtier en crédits de la production d’un tel jus-
+Assurance responsabilité civile professionnelle
+et sûretés équivalentes
 
-tificatif lorsqu’un donneur de crédit s’est engagé à répondre des dommages que ce
-courtier cause.
+1 Quiconque veut exercer les activités d’octroi de crédits ou de courtage en crédit
+
+doit justifier, pour la durée de l’autorisation, d’une assurance responsabilité civile
+professionnelle suffisante ou d’une sûreté équivalente.
+2 Les sûretés suivantes sont assimilées à une assurance responsabilité civile profes-
+
+sionnelle:
+a.
+
+la caution ou la déclaration de garantie émanant d’une banque ou une sûreté
+équivalente;
+
+b.
+
+un compte bloqué auprès d’une banque.
+
+3 La banque ou l’établissement d’assurance doit être admis par l’autorité de surveil-
+
+lance compétente en Suisse.
+Art. 7a8
+
+Etendue de la sûreté
+
+1 Dans le cas d’une assurance, la somme couvrant les événements dommageables
+
+dus à une violation de la LCC s’élève pour une année à:
+a.
+
+500 000 francs pour l’octroi de crédits;
+
+b.
+
+10 000 francs pour le courtage en crédit.
+
+2 La caution et le garant doivent s’obliger pour les mêmes montants.
+3 Le montant déposé sur un compte bloqué s’élève à:
+
+a.
+
+500 000 francs pour l’octroi de crédits;
+
+b.
+
+10 000 francs pour le courtage en crédit.
+
+Art. 7b9
+
+Libération du compte bloqué
+
+1 La banque libère les montants bloqués sur le compte:
+
+a.
+
+si l’autorité compétente atteste que l’autorisation est échue depuis cinq ans,
+et
+
+b.
+
+si aucune décision judiciaire n’interdit à la banque de libérer le compte bloqué.
+
+2 En cas de faillite du donneur de crédits ou du courtier en crédit, les montants à disposition sur le compte bloqué tombent dans la masse de la faillite. Ils servent en
+premier lieu à rembourser les créances découlant de la LCC.
+
+7
+8
+9
+
+Nouvelle teneur selon le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
+(RO 2006 95).
+Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
+(RO 2006 95).
+Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
+(RO 2006 95).
+
+3
+
+221.214.11
 Art. 8
+
+Dispositions complémentaires et d'exécution du CO
 
 Durée et retrait de l’autorisation
 
@@ -159,6 +244,14 @@ elle a été octroyée sur la base de fausses indications;
 b.
 
 les conditions d’octroi ne sont plus remplies.
+
+Art. 8a10
+
+Requêtes de personnes morales
+
+Si l’autorisation d’exercer l’octroi de crédits ou le courtage en crédit à titre professionnel est à accorder à une personne morale, les personnes responsables de l’octroi
+de crédits ou du courtage en crédit doivent justifier des conditions requises sur les
+plans personnel et professionnel.
 
 Section 4
 
@@ -174,8 +267,8 @@ Art. 10
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 avril 19752 concernant le versement initial minimum et la durée
-maximum du contrat en matière de vente par acomptes est abrogée.
+L’ordonnance du 23 avril 197511 concernant le versement initial minimum et la
+durée maximum du contrat en matière de vente par acomptes est abrogée.
 Art. 11
 
 Entrée en vigueur
@@ -183,15 +276,18 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2003 sous réserve de l’al. 2.
 2 Les art. 4 à 9 entrent en vigueur le 1er janvier 2004.
 
-2
+10
+11
 
+4
+
+Introduit par le ch. I de l’O du 23 nov. 2005, en vigueur depuis le 1er mars 2006
+(RO 2006 95).
 [RO 1975 711]
-
-3
 
 221.214.11
 
-Dispositions complémentaires et d'exécution du CO
+Crédit à la consommation - O
 
 Annexe
 (art. 3, al. 1)
@@ -223,7 +319,8 @@ Donneur de crédit qui octroie ou a octroyé un crédit
 D2
 
 Donneur de crédit qui demande des informations sur les crédits existants
-contractés par un consommateur, en vue d’examiner sa capacité de contracter un crédit
+contractés par un consommateur, en vue d’examiner sa capacité de
+contracter un crédit
 
 Personnes autorisées à accéder
 Données personnelles
@@ -245,6 +342,45 @@ b
 a
 a
 
+b
+b
+b
+
+b
+b
+b
+
+a
+a
+a
+
+b
+b
+
+b
+b
+
+a
+a
+
+b
+b
+b
+b
+b
+
+b
+b
+b
+b
+b
+
+a
+a
+a
+a
+a
+
 Crédits au comptant, contrats de paiements partiels et
 facilités de paiements similaires
 
@@ -254,31 +390,10 @@ facilités de paiements similaires
 partiels, facilités de paiement similaires
 – Début du contrat
 – Nombre de versements
-– Montant brut du crédit, ci-inclus les intérêts et coûts convenus dans le contrat
+– Montant brut du crédit, ci-inclus les intérêts et coûts
+convenus dans le contrat
 – Fin du contrat (si elle est convenue dans le contrat)
 – Montant des versements (s’il est prévu dans le contrat)
-
-b
-b
-b
-
-b
-b
-b
-
-a
-a
-a
-
-b
-b
-
-b
-b
-
-a
-a
-
 2. en cas de demeure:
 – Données de base sur le consommateur
 – Début du contrat
@@ -286,29 +401,11 @@ a
 – Avis de demeure
 – Date de l’avis de demeure
 
-b
-b
-b
-b
-b
-
-b
-b
-b
-b
-b
-
-a
-a
-a
-a
-a
-
-4
+5
 
 221.214.11
 
-Crédit à la consommation - O
+Dispositions complémentaires et d'exécution du CO
 
 Personnes autorisées à accéder
 Données personnelles
@@ -468,10 +565,4 @@ IV. Crédit par découvert sur compte courant
 – Montant non remboursé (solde)
 – Date (jour préfixé) de la demande ultérieure
 
-5
-
-221.214.11
-
 6
-
-Dispositions complémentaires et d'exécution du CO

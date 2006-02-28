@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Ordinanza del 6 novembre 2002 concernente la legge sul credito al consumo (OLCC)"
 short: "OLCC"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20030101-it-pdf-a.pdf"
+version: "2006-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20060301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20060301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la legge sul credito al consumo
 221.214.11
 
 (OLCC)
-del 6 novembre 2002 (Stato 10 dicembre 2002)
+del 6 novembre 2002 (Stato 31 gennaio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14, 23 capoverso 3 e 40 capoverso 3 della legge federale del
@@ -24,39 +24,45 @@ visti gli articoli 14, 23 capoverso 3 e 40 capoverso 3 della legge federale del
 ordina:
 
 Sezione 1: Tasso d’interesse massimo
-Art. 1
-Il tasso d’interesse di cui all’articolo 9 capoverso 2 lettera b della legge è pari al
-massimo al 15 per cento.
+Art. 12
+Il tasso d’interesse di cui all’articolo 9 capoverso 2 lettera b LCC è pari al massimo
+al 15 per cento.
 
 Sezione 2: Centrale d’informazione per il credito al consumo
 Art. 2
 
 Organizzazione
 
-1 La Centrale d’informazione per il credito al consumo prevista nell’articolo 23 ca-
+1 La Centrale d’informazione per il credito al consumo prevista nell’articolo 23
 
-poverso 1 della legge (Centrale d’informazione) può avvalersi di terzi per adempiere
-i propri compiti, purché si tratti di un’assistenza di natura tecnica, in particolare dell’approntamento delle infrastrutture necessarie.
+capoverso 1 LCC (Centrale d’informazione) può avvalersi di terzi per adempiere i
+propri compiti, purché si tratti di un’assistenza di natura tecnica, in particolare
+dell’approntamento delle infrastrutture necessarie.3
 2 Essa è responsabile del comportamento dei terzi di cui si è avvalsa.
 
 Art. 3
 
 Sistema d’informazione sui crediti al consumo
 
-1 La Centrale d’informazione gestisce un sistema d’informazione sui crediti al con-
+1 La
 
-sumo. Nell’allegato sono elencati i dati personali contenuti nel sistema d’informazione e le categorie di persone legittimate ad accedervi nonché sono fissati l’estensione dell’accesso e il diritto al trattamento dei dati.
+Centrale d’informazione gestisce un sistema d’informazione sui crediti al
+consumo. Nell’allegato sono elencati i dati personali contenuti nel sistema d’informazione e le categorie di persone legittimate ad accedervi nonché sono fissati
+l’estensione dell’accesso e il diritto al trattamento dei dati.
+
 2 La Centrale d’informazione può parimenti mettere a disposizione dei creditori
 
 mediante una procedura di richiamo online i dati personali da essa trattati.
-3 Nel sistema d’informazione possono essere messi a disposizione soltanto i dati
 
-personali di cui il creditore necessita per l’esame della capacità creditizia ai sensi
-degli articoli 28–30 della legge. I dati personali possono essere trattati soltanto a tal
-fine.
 RU 2002 3864
 1
 RS 221.214.1
+2
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
+(RU 2006 95).
+3
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
+(RU 2006 95).
 
 1
 
@@ -64,7 +70,12 @@ RS 221.214.1
 
 Disposizioni di complemento e di applicazione del CO
 
+3 Nel sistema d’informazione possono essere messi a disposizione soltanto i dati
+
+personali di cui il creditore necessita per l’esame della capacità creditizia ai sensi
+degli articoli 28–30 LCC. I dati personali possono essere trattati soltanto a tal fine.4
 4 La Centrale d’informazione è responsabile del sistema d’informazione. Essa tiene
+
 un elenco dei creditori legittimati ad avvalersi della procedura di richiamo e
 l’aggiorna costantemente. L’elenco è a disposizione del pubblico.
 
@@ -75,11 +86,11 @@ Art. 4
 
 Condizioni personali
 
-1 Il
+1 Il richiedente deve godere di una buona reputazione e offrire garanzie per un’atti-
 
-richiedente deve godere di una buona reputazione e offrire garanzie per
-un’attività ineccepibile.
+vità ineccepibile.
 2 Egli non deve aver subito condanne nel corso degli ultimi cinque anni per reati che
+
 hanno un nesso con l’attività soggetta ad autorizzazione.
 3 Il richiedente non deve essere gravato da attestati di carenza di beni.
 
@@ -87,58 +98,131 @@ Art. 5
 
 Condizioni economiche
 
-1 Il richiedente che intende concedere crediti al consumo deve disporre di un capi-
+1 Il richiedente che intende concedere crediti al consumo deve disporre di un capitale
 
-tale proprio corrispondente all’8 per cento dei crediti non ancora rimborsati, ma pari
-ad almeno 250 000 franchi.
+proprio corrispondente all’8 per cento dei crediti non ancora rimborsati, ma pari ad
+almeno 250 000 franchi.
 2 Se il richiedente è una persona fisica, il suo patrimonio netto sostituisce il capitale
+
 proprio.
+Art. 65
 
-Art. 6
+Requisiti professionali
 
-Condizioni tecniche
+1 Chi intende esercitare l’attività di creditore deve disporre:
 
-Il richiedente dispone delle necessarie conoscenze e attitudini tecniche di cui
-all’articolo 40 capoverso 1 lettera b della legge se ha superato:
-a.
-
-un esame professionale, un esame professionale superiore o un’altra formazione equivalente, riconosciuti dalla Confederazione, nell’ambito dei servizi
-finanziari; o
-
-b.
-
-un esame relativo alla concessione e alla mediazione di crediti al consumo
-organizzato dall’autorità cantonale di rilascio dell’autorizzazione.
-
-Art. 7
-
-Assicurazione di responsabilità civile professionale
-
-1 L’assicurazione di responsabilità civile professionale ai sensi dell’articolo 40 ca-
-
-poverso 1 lettera c della legge è reputata adeguata se:
-a.
-
-la copertura ammonta ad almeno 500 000 franchi per sinistro;
-
-b.
-
-copre parimenti i danni puramente patrimoniali.
-
-2 Se circostanze particolari lo giustificano, l’autorità di rilascio dell’autorizzazione
-
-può rinunciare a esigere la prova dell’esistenza di un’assicurazione di responsabilità
-civile professionale.
+4
+5
+6
 
 2
 
-Credito al consumo - O
+a.
+
+di una formazione commerciale di base ai sensi della legge federale del
+13 dicembre 20026 sulla formazione professionale o una formazione equivalente; e
+
+b.
+
+di almeno tre anni di esperienza professionale nel campo dei servizi finanziari.
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
+(RU 2006 95).
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
+(RU 2006 95).
+RS 412.10
+
+Credito al consumo – O
 
 221.214.11
 
-3 L’autorità di rilascio dell’autorizzazione può segnatamente dispensare un inter-
+2 Chi intende esercitare l’attività d’intermediario di credito deve disporre di almeno
 
-mediario di crediti al consumo dal provare l’esistenza di un’assicurazione di responsabilità civile professionale se un creditore s’impegna a rispondere dei danni cagionati dal suo intermediario.
+tre anni di esperienza professionale nel campo dei servizi finanziari o in un altro
+campo paragonabile.
+Assicurazione di responsabilità civile professionale e altre garanzie
+equiparate
+
+Art. 77
+
+1 Chi intende concedere crediti od operare quale intermediario di crediti al consumo
+
+deve comprovare di disporre di un’assicurazione di responsabilità civile professionale adeguata per la durata dell’autorizzazione o di una garanzia equiparata.
+2 Le seguenti garanzie sono equiparate a un’assicurazione di responsabilità civile
+
+professionale:
+a.
+
+la fideiussione o la dichiarazione di garanzia di un istituto bancario o una
+copertura assicurativa equivalente;
+
+b.
+
+un conto bloccato presso una banca.
+
+3 La banca o l’istituto assicurativo deve disporre della necessaria autorizzazione
+
+rilasciata dalla competente autorità svizzera di vigilanza.
+Art. 7a8
+
+Ammontare della garanzia
+
+1 L’assicurazione del capitale assicurato relativo a tutti i sinistri di un anno, ricondu-
+
+cibili a una violazione della LCC, deve ammontare a:
+a.
+
+500 000 franchi per la concessione di crediti al consumo;
+
+b.
+
+10 000 franchi per la mediazione di crediti al consumo.
+
+2 Nella stessa misura deve impegnarsi anche il fideiussore o il garante.
+3 L’importo depositato sul conto bancario bloccato deve ammontare a:
+
+a.
+
+500 000 franchi per la concessione di credito al consumo;
+
+b.
+
+10 000 franchi per la mediazione di crediti al consumo.
+
+Art. 7b9
+
+Chiusura del conto bloccato
+
+1 La banca concede l’accesso al conto bloccato soltanto se:
+
+7
+8
+9
+
+a.
+
+l’autorità di autorizzazione conferma che l’autorizzazione è scaduta da cinque anni; e
+
+b.
+
+non è pendente alcuna decisione giudiziaria che vieta alla banca la chiusura
+del conto bloccato.
+
+Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006
+(RU 2006 95).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
+
+3
+
+221.214.11
+
+Disposizioni di complemento e di applicazione del CO
+
+2 In caso di fallimento di chi intende concedere o intermediare credito al consumo il
+
+conto bloccato è devoluto nella massa del fallimento. Sono prima soddisfatti i crediti
+relativi alla LCC.
 Art. 8
 
 Durata e revoca dell’autorizzazione
@@ -154,6 +238,14 @@ b.
 
 le condizioni di rilascio non sono più soddisfatte.
 
+Art. 8a10
+
+Domande di persone giuridiche
+
+Se l’autorizzazione a esercitare l’attività di creditore o di intermediario di crediti al
+consumo è rilasciata a una persona giuridica, le persone responsabili della concessione o della mediazione del credito devono disporre dei necessari requisiti personali
+e professionali.
+
 Sezione 4: Disposizioni finali
 Art. 9
 
@@ -166,7 +258,7 @@ Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 aprile 19752 concernente il pagamento iniziale e la durata del
+L’ordinanza del 23 aprile 197511 concernente il pagamento iniziale e la durata del
 contratto nella vendita a pagamento rateale è abrogata.
 Art. 11
 
@@ -175,15 +267,17 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2003.
 2 Gli articoli 4–9 entrano in vigore il 1° gennaio 2004.
 
-2
+10
+11
 
+4
+
+Introdotto dal n. I dell’O del 23 nov. 2005, in vigore dal 1° mar. 2006 (RU 2006 95).
 [RU 1975 711]
-
-3
 
 221.214.11
 
-Disposizioni di complemento e di applicazione del CO
+Credito al consumo – O
 
 Allegato
 (art. 3 cpv. 1)
@@ -231,9 +325,32 @@ C2
 b
 b
 
+a
+a
+
+b
 b
 b
 
+a
+a
+a
+
+b
+b
+
+a
+a
+
+b
+b
+b
+b
+b
+
+a
+a
+a
 a
 a
 
@@ -242,35 +359,20 @@ facilitazioni finanziarie analoghe
 
 1. Dopo la conclusione del contratto:
 – Dati essenziali del consumatore
-– Forma di credito: crediti in contanti, contratti di pagamento rateale, facilitazioni finanziarie analoghe
+b
+– Forma di credito: crediti in contanti, contratti di pagamento b
+rateale, facilitazioni finanziarie analoghe
 – Inizio del contratto
+b
 – Numero di rate
+b
 – Importo lordo del credito, compresi gli interessi e le
+b
 spese pattuite contrattualmente
 – Scadenza del contratto (se pattuita contrattualmente)
+b
 – Ammontare delle rate (se pattuito contrattualmente)
-
 b
-b
-b
-
-b
-b
-b
-
-a
-a
-a
-
-b
-b
-
-b
-b
-
-a
-a
-
 2. In caso di mora:
 – Dati essenziali del consumatore
 – Inizio del contratto
@@ -284,23 +386,11 @@ b
 b
 b
 
-b
-b
-b
-b
-b
-
-a
-a
-a
-a
-a
-
-4
+5
 
 221.214.11
 
-Credito al consumo - O
+Disposizioni di complemento e di applicazione del CO
 
 Persone autorizzate ad accedere
 Dati personali
@@ -349,45 +439,6 @@ a
 a
 a
 
-b
-b
-b
-b
-
-b
-b
-b
-b
-
-a
-a
-a
-a
-
-b
-
-b
-
-a
-
-b
-b
-
-b
-b
-
-a
-a
-
-b
-b
-
-b
-b
-
-a
-a
-
 Contratti di leasing
 
 1. Dopo la conclusione del contratto:
@@ -420,9 +471,65 @@ con opzione di credito
 – Data dell’obbligo di notifica per importi non rimborsati
 (giorno determinante del saldo)
 – Importo non rimborsato (saldo)
+
+b
+b
+b
+b
+
+b
+b
+b
+b
+
+a
+a
+a
+a
+
+b
+
+b
+
+a
+
 2. Notifica ulteriore:
 – Importo non rimborsato (saldo)
 – Data (giorno determinante) della notifica ulteriore
+
+b
+b
+
+b
+b
+
+a
+a
+
+b
+b
+
+b
+b
+
+a
+a
+
+b
+b
+
+b
+b
+
+a
+a
+
+b
+
+b
+
+a
+
 IV. Crediti sotto forma di anticipo su conto corrente
 1. Prima notifica:
 – Dati essenziali del consumatore
@@ -433,25 +540,25 @@ corrente
 (giorno determinante del saldo)
 – Importo non rimborsato (saldo)
 
-b
-b
+6
 
-b
-b
+221.214.11
 
-a
-a
+Credito al consumo – O
 
-b
-
-b
-
-a
+Persone autorizzate ad accedere
+Dati personali
 
 2. Notifica ulteriore:
 – Importo non rimborsato (saldo)
 – Data (giorno determinante) della notifica ulteriore
 
+IKO
+
+C1
+
+C2
+
 b
 b
 
@@ -460,10 +567,11 @@ b
 
 a
 a
-5
+
+7
 
 221.214.11
 
-6
+8
 
 Disposizioni di complemento e di applicazione del CO

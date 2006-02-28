@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/594"
 title: "Verordnung vom 6. November 2002 zum Konsumkreditgesetz (VKKG)"
 short: "VKKG"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20030101-de-pdf-a.pdf"
+version: "2006-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/594/20060301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-594-20060301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Konsumkreditgesetz
 221.214.11
 
 (VKKG)
-vom 6. November 2002 (Stand am 10. Dezember 2002)
+vom 6. November 2002 (Stand am 31. Januar 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 14, 23 Absatz 3 und 40 Absatz 3 des Bundesgesetzes vom
@@ -24,38 +24,45 @@ gestützt auf die Artikel 14, 23 Absatz 3 und 40 Absatz 3 des Bundesgesetzes vom
 verordnet:
 
 1. Abschnitt: Höchstzinssatz
-Art. 1
-Der Zinssatz nach Artikel 9 Absatz 2 Buchstabe b des Gesetzes darf höchstens
-15 Prozent betragen.
+Art. 12
+Der Zinssatz nach Artikel 9 Absatz 2 Buchstabe b KKG darf höchstens 15 Prozent
+betragen.
 
 2. Abschnitt: Informationsstelle für Konsumkredit
 Art. 2
 
 Organisation
 
-1 Die Informationsstelle für Konsumkredit nach Artikel 23 Absatz 1 des Gesetzes
+1 Die Informationsstelle für Konsumkredit nach Artikel 23 Absatz 1 KKG (Informa-
 
-(Informationsstelle) darf Dritte zur Erfüllung ihrer Aufgaben beiziehen, soweit es
-sich dabei um technische Unterstützung, namentlich um die Bereitstellung der nötigen Infrastruktur, handelt.
+tionsstelle) darf Dritte zur Erfüllung ihrer Aufgaben beiziehen, soweit es sich dabei
+um technische Unterstützung, namentlich um die Bereitstellung der nötigen Infrastruktur, handelt.3
 2 Sie bleibt für das Verhalten der beigezogenen Dritten verantwortlich.
 
 Art. 3
 
 Informationssystem über Konsumkredite
 
-1 Die Informationsstelle führt ein Informationssystem über Konsumkredite. Im An-
+1 Die
 
-hang werden die im Informationssystem enthaltenen Personendaten und die Kategorien der Berechtigung aufgeführt sowie der Umfang des Zugriffs und die Berechtigung zur Datenbearbeitung festgelegt.
+Informationsstelle führt ein Informationssystem über Konsumkredite. Im
+Anhang werden die im Informationssystem enthaltenen Personendaten und die
+Kategorien der Berechtigung aufgeführt sowie der Umfang des Zugriffs und die
+Berechtigung zur Datenbearbeitung festgelegt.
+
 2 Die Informationsstelle kann die von ihr bearbeiteten Personendaten den Kredit-
 
 geberinnen auch in einem Abrufverfahren zugänglich machen.
-3 Im Informationssystem dürfen nur Personendaten zur Verfügung gestellt werden,
 
-die die Kreditgeberin für die Kreditfähigkeitsprüfung nach den Artikeln 28–30 des
-Gesetzes benötigt. Die Personendaten dürfen nur für diesen Zweck bearbeitet werden.
 AS 2002 3864
 1
 SR 221.214.1
+2
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+3
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
 
 1
 
@@ -63,6 +70,10 @@ SR 221.214.1
 
 Ergänzungs- und Ausführungserlasse zum OR
 
+3 Im Informationssystem dürfen nur Personendaten zur Verfügung gestellt werden,
+
+die die Kreditgeberin für die Kreditfähigkeitsprüfung nach den Artikeln 28–30 KKG
+benötigt. Die Personendaten dürfen nur für diesen Zweck bearbeitet werden.4
 4 Die Informationsstelle ist verantwortlich für das Informationssystem. Sie führt eine
 
 Liste der zum Abrufverfahren zugelassenen Kreditgeberinnen und hält sie auf dem
@@ -93,50 +104,126 @@ von 8 Prozent der ausstehenden Konsumkredite, mindestens aber von 250 000 Franke
 2 Handelt es sich bei der Gesuchstellerin um eine natürliche Person, so tritt an die
 
 Stelle des Eigenkapitals ihr Nettovermögen.
-Art. 6
+Art. 65
 
 Fachliche Voraussetzungen
 
-Die Gesuchstellerin verfügt über die nötigen fachlichen Kenntnisse und Fertigkeiten
-nach Artikel 40 Absatz 1 Buchstabe b des Gesetzes, wenn sie:
+1 Wer als Kreditgeberin tätig sein will, muss:
+
 a.
 
-eine vom Bund anerkannte Berufsprüfung, höhere Fachprüfung oder gleichwertige Ausbildung im Bereich Finanzdienstleistungen hat; oder
+über eine kaufmännische Grundbildung nach dem Berufsbildungsgesetz vom
+13. Dezember 20026 oder eine gleichwertige Ausbildung verfügen; und
 
 b.
 
-eine von der kantonalen Bewilligungsbehörde durchgeführte Prüfung zu
-Fragen der Gewährung und Vermittlung von Konsumkrediten bestanden hat.
+sich über eine mindestens dreijährige Berufspraxis im Bereich Finanzdienstleistungen ausweisen.
 
-Art. 7
+2 Wer als Kreditvermittlerin tätig sein will, muss sich über eine mindestens dreijäh-
 
-Berufshaftpflichtversicherung
+rige Berufspraxis im Bereich Finanzdienstleistungen oder in einem vergleichbaren
+Bereich ausweisen.
 
-1 Die Berufshaftpflichtversicherung nach Artikel 40 Absatz 1 Buchstabe c des Ge-
-
-setzes gilt als ausreichend, wenn:
-a.
-
-die Deckungszusage mindestens 500 000 Franken pro Schadensfall beträgt;
-
-b.
-
-sie auch reine Vermögensschäden erfasst.
-
-2 Liegen besondere Umstände vor, so kann die Bewilligungsbehörde vom Nachweis
-
-einer Berufshaftpflichtversicherung absehen.
+4
+5
+6
 
 2
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+SR 412.10
 
 221.214.11
 
 Konsumkredit. V
 
-3 Bei einer Kreditvermittlerin kann die Bewilligungsbehörde namentlich dann auf
-den Nachweis einer Berufshaftpflichtversicherung verzichten, wenn eine Kreditgeberin erklärt, für die Schäden aufzukommen, die diese Kreditvermittlerin verursacht.
+Art. 77
 
+Berufshaftpflichtversicherung und gleichgestellte Sicherheiten
+
+1 Wer Konsumkredite gewähren oder vermitteln will, muss den Nachweis dafür
+
+erbringen, dass er oder sie für die Dauer der Bewilligung über eine ausreichende
+Berufshaftpflichtversicherung oder eine gleichgestellte Sicherheit verfügt.
+2 Folgende Sicherheiten sind der Berufshaftpflichtversicherung gleichgestellt:
+
+a.
+
+die Bürgschaft oder Garantieerklärung einer Bank oder eine gleichwertige
+Versicherungsdeckung;
+
+b.
+
+ein Sperrkonto bei einer Bank.
+
+3 Die Bank oder das Versicherungsunternehmen muss über die nötige Zulassung der
+
+zuständigen schweizerischen Aufsichtsbehörde verfügen.
+Art. 7a8
+
+Umfang der Sicherheit
+
+1 Bei einer Versicherung muss die Versicherungssumme für alle Schadenfälle eines
+
+Jahres, die auf eine Verletzung des KKG zurückgehen, betragen:
+a.
+
+500 000 Franken für die Gewährung von Konsumkrediten;
+
+b.
+
+10 000 Franken für die Vermittlung von Konsumkrediten.
+
+2 Im gleichen Umfang muss sich auch der Bürge oder Garant verpflichten.
+3 Der auf einem Sperrkonto liegende Betrag muss folgende Höhe erreichen:
+
+a.
+
+500 000 Franken für die Gewährung von Konsumkrediten;
+
+b.
+
+10 000 Franken für die Vermittlung von Konsumkrediten.
+
+Art. 7b9
+
+Auflösung des Sperrkontos
+
+1 Die Bank gibt das Sperrkonto frei, wenn:
+
+a.
+
+die Bewilligungsbehörde bestätigt, dass die Bewilligung seit fünf Jahren
+abgelaufen ist; und
+
+b.
+
+kein richterlicher Entscheid vorliegt, der der Bank die Freigabe des Sperrkontos verbietet.
+
+2 Im Konkurs der Kreditgeberin oder der Kreditvermittlerin fällt das Sperrkonto in
+
+die Konkursmasse. Es werden daraus zuerst die Forderungen aus dem KKG befriedigt.
+
+7
+8
+9
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
+
+3
+
+221.214.11
 Art. 8
+
+Ergänzungs- und Ausführungserlasse zum OR
 
 Befristung und Entzug der Bewilligung
 
@@ -151,6 +238,12 @@ b.
 
 die Bewilligungsvoraussetzungen nicht mehr erfüllt werden.
 
+Art. 8a10
+
+Gesuche juristischer Personen
+
+Soll die Bewilligung, Konsumkredite gewerbsmässig zu vermitteln oder zu gewähren, einer juristischen Person erteilt werden, so müssen sich die für die Kreditgewährung oder Kreditvermittlung verantwortlichen Personen über die nötigen persönlichen und fachlichen Voraussetzungen ausweisen.
+
 4. Abschnitt: Schlussbestimmungen
 Art. 9
 
@@ -162,7 +255,7 @@ Art. 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. April 19752 über die Mindestanzahlung und die Höchstdauer beim Abzahlungsvertrag wird aufgehoben.
+Die Verordnung vom 23. April 197511 über die Mindestanzahlung und die Höchstdauer beim Abzahlungsvertrag wird aufgehoben.
 Art. 11
 
 Inkrafttreten
@@ -170,15 +263,18 @@ Inkrafttreten
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2003 in Kraft.
 2 Die Artikel 4–9 treten am 1. Januar 2004 in Kraft.
 
-2
+10
+11
 
+4
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. März 2006
+(AS 2006 95).
 [AS 1975 711]
-
-3
 
 221.214.11
 
-Ergänzungs- und Ausführungserlasse zum OR
+Konsumkredit. V
 
 Anhang
 (Art. 3 Abs. 1)
@@ -218,6 +314,8 @@ Personendaten
 
 I.
 
+IKO
+
 K1
 
 K2
@@ -228,45 +326,6 @@ b
 b
 b
 
-a
-a
-
-b
-b
-b
-
-b
-b
-b
-
-a
-a
-a
-
-b
-b
-
-b
-b
-
-a
-a
-
-b
-b
-b
-b
-b
-
-b
-b
-b
-b
-b
-
-a
-a
-a
 a
 a
 
@@ -283,6 +342,28 @@ Finanzierungshilfe
 Zinsen und Kosten
 – Vertragsende (soweit vertraglich vereinbart)
 – Höhe der Tilgungsraten (soweit vertraglich vereinbart)
+
+b
+b
+b
+
+b
+b
+b
+
+a
+a
+a
+
+b
+b
+
+b
+b
+
+a
+a
+
 2. bei Verzug:
 – Grunddaten der Konsumentin oder des Konsumenten
 – Vertragsbeginn
@@ -290,13 +371,28 @@ Zinsen und Kosten
 – Verzugsmeldung
 – Datum der Verzugsmeldung
 
-4
+b
+b
+b
+b
+b
 
-IKO
+b
+b
+b
+b
+b
+
+a
+a
+a
+a
+a
+5
 
 221.214.11
 
-Konsumkredit. V
+Ergänzungs- und Ausführungserlasse zum OR
 
 Zugriffsberechtigte
 Personendaten
@@ -354,6 +450,66 @@ a
 a
 a
 
+b
+b
+b
+b
+
+b
+b
+b
+b
+
+a
+a
+a
+a
+
+b
+
+b
+
+a
+
+b
+b
+
+b
+b
+
+a
+a
+
+b
+b
+b
+b
+
+b
+b
+b
+b
+
+a
+a
+a
+a
+
+b
+
+b
+
+a
+
+b
+b
+
+b
+b
+
+a
+a
+
 Bei Leasingverträgen
 
 1. nach Vertragsabschluss:
@@ -378,91 +534,20 @@ Kreditoption verbunden sind
 – Grunddaten der Konsumentin oder des Konsumenten
 – Kreditart: Kartenengagement
 – Vertragsbeginn
-– Datum Meldepflicht für ausstehenden Kreditbetrag
-(Stichtag Saldo)
+– Datum Meldepflicht für ausstehenden Kreditbetrag (Stichtag Saldo)
 – Ausstehender Kreditbetrag (Saldo)
-
-b
-b
-b
-b
-
-b
-b
-b
-b
-
-a
-a
-a
-a
-
-b
-
-b
-
-a
-
 2. Nachmeldung:
 – Ausstehender Kreditbetrag (Saldo)
 – Datum (Stichtag) Nachmeldung
-
-b
-b
-
-b
-b
-
-a
-a
-
 IV. Bei Überziehungskrediten auf laufendem Konto
 1. Erstmeldung:
 – Grunddaten der Konsumentin oder des Konsumenten
 – Kreditart: Überziehungskredit
 – Referenzdatum des Kredits
-– Datum Meldepflicht für ausstehenden Kreditbetrag
-(Stichtag Saldo)
+– Datum Meldepflicht für ausstehenden Kreditbetrag (Stichtag Saldo)
 – Ausstehender Kreditbetrag (Saldo)
-
-b
-b
-b
-b
-
-b
-b
-b
-b
-
-a
-a
-a
-a
-
-b
-
-b
-
-a
-
 2. Nachmeldung:
 – Ausstehender Kreditbetrag (Saldo)
 – Datum (Stichtag) Nachmeldung
 
-b
-b
-
-b
-b
-
-a
-a
-
-5
-
-221.214.11
-
 6
-
-Ergänzungs- und Ausführungserlasse zum OR
