@@ -4,8 +4,8 @@ sr: "172.222.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/669"
 title: "Ordinanza del 19 settembre 2002 sull'assicurazione del personale del settore dei politecnici federali nella Cassa pensioni della Confederazione PUBLICA (OAIP settore dei PF)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/669/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-669-20060101-it-pdf-a.pdf"
+version: "2006-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/669/20060301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-669-20060301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sull’assicurazione del personale del settore dei politecnici
 federali nella Cassa pensioni della Confederazione
 PUBLICA1
 (OAIP settore dei PF)
-del 19 settembre 2002 (Stato 1° novembre 2005)
+del 19 settembre 2002 (Stato 28 febbraio 2006)
 
 Il Consiglio dei PF,
 visto l’articolo 4 capoverso 2 della legge federale del 23 giugno 20002
@@ -41,9 +41,9 @@ Stipendio annuo determinante
 Le prestazioni del datore di lavoro previste nel capitolo 4 dell’ordinanza del 15 marzo
 20016 sul personale del settore dei politecnici federali (OPers PF) e negli articoli 16 a
 19 dell’ordinanza del 18 settembre 2003 7 sul corpo professorale dei politecnici
-federali (ordinanza sul corpo professorale dei PF), come pure le indennità previste
-dall’ordinanza del Consiglio dei PF del 24 marzo 20058 concernente il versamento di
-un’indennità unica al personale del settore dei PF nel 2005 non menzionate nella
+federali (O sul corpo professorale dei PF), come pure le indennità previste
+dall’ordinanza del Consiglio dei PF del 13 dicembre 20058 concernente il versamento
+di un’indennità unica al personale del settore dei PF nel 2006 non menzionate nella
 presente ordinanza non sono assicurate nel quadro dei piani di previdenza.
 
 RU 2002 4153
@@ -56,9 +56,9 @@ RS 172.222.034.1
 4
 RS 172.222.034.2
 5
-Nuovo testo giusta l’art. 6 dell’O del Consiglio dei PF del 24 mar. 2005 concernente il
-versamento di un’indennità unica al personale del settore dei PF nel 2005, approvata
-dall’AF il 4 mag. 2005 ed in vigore dal 1° mag. 2005 al 31 dic. 2005 (RS 172.220.113.44).
+Nuovo testo giusta l’art. 6 dell’O del Consiglio dei PF del 13 dic. 2005 concernente il
+versamento di un’indennità unica al personale del settore dei PF nel 2006, approvata
+dal CF il 1° feb. 2006 ed in vigore dal 1° mar. 2006 al 31 dic. 2006 (RS 172.220.113.44).
 6
 RS 172.220.113
 7
@@ -120,7 +120,7 @@ Stipendi e supplementi di stipendio assicurati nel piano di base
 a.
 
 Stipendio secondo gli articoli 26 capoversi 1 e 3 lettera b e 27 capoversi 1–3
-dell’ordinanza sul personale del settore dei PF11
+dell’ordinanza sul personale del settore dei PF11.
 
 b. e c. ...
 
@@ -133,19 +133,19 @@ b. e c. ...
 d.
 
 Stipendio secondo gli articoli 16 e 17 dell’ordinanza del 18 settembre 200312
-sul corpo professorale dei PF
+sul corpo professorale dei PF.
 
 e.
 
 Stipendio annuale determinante coordinato secondo l’articola 23 capoverso 1
 lettera c degli statuti della CPC del 24 agosto 199413 delle persone impiegate
-che, al momento dell’entrata in vigore della presente ordinanza, hanno raggiunto l’età di 55 anni compiuti (art. 71 cpv. 1 OCPC 1)
+che, al momento dell’entrata in vigore della presente ordinanza, hanno raggiunto l’età di 55 anni compiuti (art. 71 cpv. 1 OCPC 1).
 
 Aggiornato dal n. I de ll’O del Consiglio dei PF del 16 dic. 2004 (RU 2005 11) e dall’art. 6
 dell’O del Consiglio dei PF del 24 mar. 2005 concernente il versamento di un’indennità
 unica al personale del settore dei PF nel 2005, approvata dal CF il 4 mag. 2005
-(RS 172.220.113.44) e dal n. II dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal
-CF il 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
+[RU 2005 2163] e dal n. II dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
+23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
 RS 172.220.113
 RS 172.220.113.40
 [RU 1995 533 3705, 1999 2451. RU 2004 301 art.1]
@@ -180,7 +180,7 @@ b.
 
 Nessun importo di
 Lo stipendio determinante che superi il
-coordinamento
+coordinamento.
 doppio dell’importo limite superiore
 dell’articolo 8 capoverso 1 della legge
 federale del 25 giugno 198216 sulla
@@ -226,7 +226,7 @@ Il 30 % dello stipendio annuo
 determinante, al massimo però
 l’importo di coordinamento
 secondo l’articolo 12
-capoverso 1 OCPC 2
+capoverso 1 OCPC 2.
 
 Aggiornato dal n. II dell’O del Consiglio dei PF del 29 giu. 2005, approvata dal CF il
 23 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4795).
@@ -248,15 +248,15 @@ complementare
 
 a.
 
-Assistenti
+Assistenti.
 
 b.
 
-Assistenti in capo
+Assistenti in capo.
 
 c.
 
-Assistenti ausiliari
+Assistenti ausiliari.
 
 d.
 
