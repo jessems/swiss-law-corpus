@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "807.110"
 title: "Strassenverordnung des Kantons Graubünden"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/41741/it"
+version: "2006-03-01"
+source: "https://www.lexfind.ch/tolv/41747/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7940"
 format: "pdf"
 ---
@@ -573,10 +573,8 @@ a) per marciapiedi
 
 pedonali e cavalcavia pedonali, nonché di isole pedonali, realizzati dai comuni lungo strade cantonali in base ad un
 progetto approvato dal Dipartimento, il Cantone può versare i seguenti sussidi:
-Gruppo di capacità
+Gruppo di capacità 1
 finanziaria
-
-1
 
 2
 
@@ -586,9 +584,7 @@ finanziaria
 
 5
 
-–
-
-strade principali
+- strade principali
 
 40 %
 
@@ -600,9 +596,7 @@ strade principali
 
 60 %
 
-–
-
-strade di
+- strade di
 collegamento
 
 20 %
@@ -692,10 +686,8 @@ d) per aree di fermata
 
 realizzate dai comuni lungo strade cantonali in base ad un progetto approvato dal Dipartimento, il Cantone può versare i
 seguenti sussidi:
-Gruppo di capacità
+Gruppo di capacità 1
 finanziaria
-
-1
 
 2
 
@@ -705,9 +697,7 @@ finanziaria
 
 5
 
-–
-
-strade principali
+- strade principali
 
 40 %
 
@@ -719,9 +709,7 @@ strade principali
 
 60 %
 
-–
-
-strade di
+- strade di
 collegamento
 
 20 %
@@ -755,10 +743,8 @@ Contributi dei comuni alla pavimentazione all'interno dell'abitato
 1 Alle spese per la realizzazione e la manutenzione della pavimentazione delle strade cantonali all'interno dell'abitato i
 
 comuni devono versare i seguenti contributi:
-Gruppo di capacità
+Gruppo di capacità 1
 finanziaria
-
-1
 
 2
 
@@ -768,9 +754,7 @@ finanziaria
 
 5
 
-–
-
-strade principali
+- strade principali
 
 60 %
 
@@ -782,9 +766,7 @@ strade principali
 
 40 %
 
-–
-
-strade di
+- strade di
 collegamento
 
 70 %
@@ -814,16 +796,12 @@ a) per l'utilizzo della strada
 
 a)
 
-condutture sotterranee
-–
-
-–
-
 tassa base
 
 al m'
 
-al pezzo
+al
+pezzo
 
 fr.
 
@@ -831,131 +809,126 @@ fr.
 
 fr.
 
-condutture con scavo nella
-strada
-–
-
-fino a 30 cm Ø
+- fino a 30 cm Ø
 
 300.–
 
 3.–
 
-–
-
-fino a 50 cm Ø
+- fino a 50 cm Ø
 
 500.–
 
 5.–
 
-–
-
-oltre 50 cm Ø
+- oltre 50 cm Ø
 
 800.–
 
 10.–
+
+- fino a 50 cm Ø
 
 250.–
 
 2.50
 
-condutture fatte passare nel
-corpo stradale
-–
-
-fino a 50 cm Ø
-
-–
-–
-
-b)
-
-oltre 50 cm Ø
-
-blocco cavi
-–
-
-fino a 4 tubi
-
-–
-
-oltre 4 tubi
-
-–
-
-pozzi e simili
-
-–
-
-ancoraggi e chiodature armate
+- oltre 50 cm Ø
 
 400.–
 
 5.–
 
+blocco cavi
+
 500.–
+
+condutture sotterranee
+-
+
+-
+
+-
+
+condutture con scavo
+nella strada
+
+condutture fatte
+passare nel corpo
+stradale
+
+- fino a 4 tubi
+- oltre 4 tubi
+
+b)
+
 5.–
 800.–
 
+-
+
+pozzi e simili
+
+-
+
+ancoraggi e chiodature 500.–
+armate
+
 10.–
 100.–
-
-500.–
-
 10.–
+
+condutture elettriche in
+superficie
+-
+
+condutture su pali in
+legno
 
 300.–
 
 3.–
 
-condutture elettriche in superficie
-–
+-
 
-condutture su pali in legno
-
-–
-
-condutture su piloni in cemento
-armato, in metallo e su tralicci
-–
-
-fino a 25 kV
+condutture su piloni in
+cemento armato, in
+metallo e su tralicci
+- fino a 25 kV
 
 400.–
 
 5.–
 
-–
-
-da 25 kV fino a 132 kV
+- da 25 kV fino a 132
+kV
 
 500.–
 
 10.–
 
+-
+
+tralicci, oltre 132 kV
+
 600.–
 
 15.–
 
-–
-
-tralicci, oltre 132 kV
-
-–
+-
 
 pali in legno
 
 100.–
 
-–
+-
 
-piloni in cemento e metallo
+piloni in cemento e
+metallo
 
 500.–
 
-–
+-
 
 piloni a traliccio
 
@@ -979,7 +952,8 @@ binari
 
 e)
 
-recinzioni sulla sede stradale
+recinzioni sulla sede
+stradale
 
 300.–
 
@@ -991,17 +965,15 @@ impalcature
 
 100.–
 
-–
 g)
 
 montanti o traversine
 
-sottopassaggi e cavalcavia (strade,
-binari, piste da sci e simili)
+sottopassaggi e cavalcavia 500.–
+(strade, binari, piste da sci
+e simili)
 
 10.–
-500.–
-
 100.–
 
 2 Per tutti gli altri casi di utilizzo delle sedi stradali devono essere riscosse tasse a copertura delle spese.
@@ -1020,57 +992,61 @@ a)
 
 b)
 
-c)
-
 accessi carrabili e pedonali
-–
+-
 
 nuovi impianti
 
 da 300.– a
-
 400.–
 
-–
+-
 
-adeguamento di impianti esistenti
+adeguamento di impianti
+esistenti
 
 da 200.– a
-
 300.–
 
 stazioni di benzina
-–
+-
 
 nuovi impianti
 
-da 800.– a 1'000.–
+da 800.– a
+1'000.–
 
-–
+-
 
-adeguamento di impianti esistenti
+c)
 
-da 300.– a
-
-500.–
-
-costruzioni all'interno delle linee di arretramento o delle
-distanze dalla strada (costruzioni a distanza ridotta)
-–
-
-nuove costruzioni ed impianti
-
-da 300.– a 1'500.–
-
-–
-
-adeguamento di costruzioni ed impianti
+adeguamento di impianti
 esistenti
 
-da 200.– a 1'000.–
+da 300.– a
+500.–
+
+costruzioni all'interno delle linee di
+arretramento o delle distanze
+dalla strada (costruzioni a
+distanza ridotta)
+-
+
+nuove costruzioni ed
+impianti
+
+da 300.– a
+1'500.–
+
+-
+
+adeguamento di costruzioni
+ed impianti esistenti
+
+da 200.– a
+1'000.–
 
 2 Per tutte le altre costruzioni e impianti lungo strade cantonali devono essere riscosse tasse a copertura delle spese.
-
 3 Per l'autorizzazione di pubblicità stradale lungo le strade cantonali viene riscossa per ogni pubblicità una tassa da 50
 
 fino a 5'000 franchi. L'importo della tassa dipende dal tipo e dalla grandezza, nonché dallo scopo e dalla durata della
@@ -1086,37 +1062,44 @@ c) per uso pubblico accresciuto
 fr.
 a)
 
-utilizzo di strade dei passi durante la chiusura invernale
-–
+utilizzo di strade dei passi durante la
+chiusura invernale
+-
 
 tassa base al giorno
 
 200.–
 
-–
+-
 
-quota per km e giorno durante l'effettivo
+quota per km e giorno
+durante l'effettivo
 utilizzo
 
-da 100.– a 200.–
+da 100.– a
+200.–
 
 b)
 
 mercati e manifestazioni sportive
 
-da 100.– a 1'000.–
+da 100.– a
+1'000.–
 
 c)
 
-allacciamenti alla rete di drenaggio stradale
+allacciamenti alla rete di drenaggio
+stradale
 
 300.–
 
 d)
 
-condotti per cavi senza attraversamento della strada
+condotti per cavi senza
+attraversamento della strada
 
-da 300.– a 500.–
+da 300.– a
+500.–
 
 2 Per tutti gli altri utilizzi di strade cantonali che eccedono l'uso pubblico devono essere riscosse tasse a copertura delle
 
