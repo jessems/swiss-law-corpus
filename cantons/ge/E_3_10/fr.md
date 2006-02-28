@@ -1,16 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "E 3 10"
-title: "Loi sur la juridiction des prud'hommes (juridiction du travail)"
+title: "Loi sur la juridiction des prud'hommes(juridiction du travail)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/174901/fr"
+version: "2006-03-01"
+source: "https://www.lexfind.ch/tolv/174906/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31369"
 format: "pdf"
 ---
 
 Loi sur la juridiction des prud'hommes
 (juridiction du travail)
+(LJP)
 
 E 3 10
 
@@ -19,7 +20,7 @@ du 25 février 1999
 (Entrée en vigueur : 1 er mars 2000)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu les articles 139 à 143 de la constitution genevoise,
+vu les articles 139 à 143 de la constitution de la République et canton de Genève, du 24 mai 1847,
 décrète ce qui suit :
 
 1re partie Dispositions générales
@@ -99,13 +100,12 @@ Art. 5 (1) Désignation des membres de la Chambre des relations collectives de t
 2 Chacune des assemblées désigne en son sein, parmi les juges prud'hommes éligibles à la Cour d'appel, et à la majorité relative, 2 titulaires et 8 suppléants qui siègent à la Chambre
 des relations collectives de travail.
 Art. 6 Réunion constitutive
-1 Après la prestation de serment et au plus tard dans la semaine qui suit, chaque groupe tient, sur convocation du chef du département de justice, police et sécurité, une réunion
-constitutive.
+1 Après la prestation de serment et au plus tard dans la semaine qui suit, chaque groupe tient, sur convocation du chef du département des institutions, (8) une réunion constitutive.
 Election du président et du vice-président du groupe
 
 2 Un président et un vice-président sont élus au scrutin secret pour une année dans chaque groupe. Si le président est employeur, le vice-président doit être salarié et réciproquement.
-Est élu celui qui obtient un nombre de suffrages égal aux deux tiers du total des bulletins valables. Si cette majorité n'est pas atteinte lors des 2 premiers tours de scrutin, le 3e tour a
 
+Est élu celui qui obtient un nombre de suffrages égal aux deux tiers du total des bulletins valables. Si cette majorité n'est pas atteinte lors des 2 premiers tours de scrutin, le 3e tour a
 lieu à la majorité absolue et le tour suivant à la majorité relative.
 Election des présidents suppléants du tribunal
 
@@ -121,6 +121,8 @@ Répartition des fonctions
 Remplacement
 
 6 Les prud'hommes qui n'ont pas une des fonctions déterminées aux articles 5 et 6 siègent en lieu et place de ceux qui en sont empêchés.
+7 Un président d'un groupe professionnel peut assurer, à titre exceptionnel, la présidence du tribunal d'un autre groupe professionnel lorsque celui-ci vient à manquer de présidents
+répondant aux exigences de l'alinéa 4.(7)
 Art. 7 Nouvelle élection du président et du vice-président de groupe et des présidents suppléants
 1 A l'expiration de son mandat annuel, le président convoque les prud'hommes de son groupe en séance plénière, leur présente un rapport sur l'exercice écoulé et les invite à élire le
 nouveau président et le nouveau vice-président, ainsi que les présidents suppléants, selon le mode prévu à l'article 6.
@@ -186,10 +188,10 @@ Art. 20 Pièces et comptes
 1 Les parties doivent produire toutes les pièces et présenter tous les comptes nécessaires afin que le litige puisse être examiné en connaissance de cause.
 2 Le conciliateur peut décider de la reconvocation de l'affaire et ordonner l'apport des pièces et comptes manquants. Il peut infliger une amende de 500 F au maximum à la partie qui ne
 donne pas suite à son ordonnance.
+
 Art. 21 Défaut du demandeur
 1 Si le demandeur ne se présente pas sans avoir justifié au préalable au greffe d'un empêchement valable, le conciliateur lui inflige une amende de 500 F au maximum et raye la cause
 du rôle. Le greffe en avise le demandeur par écrit. (2)
-
 Opposition
 
 2 Dans les 10 jours qui suivent cet avis, le demandeur peut faire opposition à cette décision par simple déclaration écrite, déposée au greffe ou adressée à celui-ci par lettre
@@ -267,11 +269,11 @@ Art. 37 Opposition à défaut
 1 Tout jugement rendu par défaut peut être frappé d'opposition dans les 15 jours dès sa notification.
 2 Si le défaillant est absent ou domicilié hors du canton, le tribunal peut fixer, dans le jugement par défaut, un délai plus long pour l'opposition.
 3 Malgré l'expiration des délais ci-dessus, l'opposition peut être admise si le défaillant justifie qu'à raison d'absence du canton, de maladie grave ou d'autre empêchement reconnu
+
 valable, il n'a pu connaître l'instance ni le jugement, ou former opposition dans le délai fixé. L'exécution du jugement n'est suspendue que si le tribunal l'ordonne. L'opposition cesse
 d'être recevable un an après l'entrée en force du jugement.
 4 L'opposition est formée par une écriture motivée déposée au greffe en autant de copies qu'il y a de parties. Si tel n'est pas le cas, les copies manquantes sont dressées aux frais de
 l'opposant. L'écriture contient la justification du défaut, les arguments et conclusions au fond ainsi que l'indication des moyens de droit. Elle est accompagnée de toutes les pièces utiles.
-
 5 A réception de l'opposition, le greffe en communique copie à la partie adverse.
 6 L'opposition est portée en principe devant les mêmes juges.
 7 En principe, le tribunal met à la charge de l'opposant qui ne justifie pas d'un motif d'absence valable tout ou partie des frais d'audience causés par son défaut, même s'il obtient gain
@@ -350,10 +352,10 @@ fond.
 litige devant la Cour d'appel de son groupe.
 Art. 51 Délibération
 Les juges délibèrent en secret.
+
 Art. 52 Jugement
 1 Sauf circonstances particulières, le tribunal délibère et statue séance tenante.
 2 Il n'est procédé à la lecture publique du jugement que sur demande expresse d'une partie lors de l'audience.
-
 3 La rédaction du jugement peut intervenir ultérieurement.
 Art. 53 Contenu du jugement
 Tout jugement doit contenir :
@@ -430,10 +432,10 @@ Art. 68 Publicité, horaire et police des audiences
 3 Le président a la police de l'audience.
 Art. 69 Interprète
 1 Si l'une des parties, un témoin ou un expert ne peut s'exprimer en français, le conciliateur ou le président du tribunal ou de la Cour d'appel désigne un interprète. Ce dernier prête
+
 serment de traduire fidèlement les déclarations, questions et réponses.
 2 Il n'est toutefois pas appelé d'interprète si le conciliateur, le président ou l'un des juges peut interroger la partie intéressée, le témoin ou l'expert dans la langue qui convient.
 3 L'interprète est indemnisé par l'Etat.
-
 Art. 70 Récusation
 1 Tout juge est récusable :
 a) s'il a un intérêt personnel dans la contestation;
@@ -494,10 +496,10 @@ La copie de toute pièce de procédure demandée par les parties peut être soum
 Art. 81 Encaissement
 Les sommes perçues par le greffe sont versées à la caisse de l'Etat.
 
-4e partie Dispositions finales
+4e partie Dispositions finales et transitoires
 Art. 82 Clause abrogatoire
 La loi sur la juridiction des prud'hommes, du 21 juin 1990 est abrogée.
-Art. 83 Disposition transitoire
+Art. 83 Dispositions transitoires
 1 Les prud'hommes élus lors des élections générales des 27 et 28 avril 1993 ainsi que lors d'élections complémentaires postérieures exercent leur charge jusqu'à l'entrée en fonction
 des nouveaux juges élus en vertu de l'article 120, alinéa 1, de la loi sur l'exercice des droits politiques.
 2 Les causes pendantes devant les anciens groupes professionnels sont alors chacune attribuées au nouveau groupe compétent.
@@ -526,6 +528,8 @@ Entrée en vigueur
 30.11.2001
 22.03.2002
 28.10.2004
+20.05.2005
+28.02.2006
 
 01.03.2000
 10.02.2001
@@ -533,6 +537,8 @@ Entrée en vigueur
 26.01.2002
 18.05.2002
 01.01.2005
+01.03.2006
+28.02.2006
 
 Modifications :
 1. n.t. : 5; a. : 1/1e
@@ -541,5 +547,5 @@ Modifications :
 4. n.t. : 27/1, 60/1
 5. n.t. : 4
 6. n. : 11/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. n. : 6/7
+8. n.t. : rectification selon 7C/1, B 2 05 (6)
