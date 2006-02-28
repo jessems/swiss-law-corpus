@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30.03"
 title: "Règlement d'application de l'article 8A de la loi sur les droits d'enregistrement"
 lang: "fr"
-version: "2005-03-01"
-source: "https://www.lexfind.ch/tolv/170104/fr"
+version: "2006-03-01"
+source: "https://www.lexfind.ch/tolv/170105/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30912"
 format: "pdf"
 ---
@@ -34,12 +34,12 @@ Adaptation périodique et publication
 3 L'adaptation est calculée au mois de janvier de chaque année, la première fois en 2005.
 4 Les montants indexés, arrondis au franc, sont publiés dans le présent règlement; ils sont applicables pour les actes instrumentés et les opérations effectuées dès le 1 er mars de
 chaque année.
-Adaptation au 1er mars 2005
+Adaptation au 1er mars 2006
 
-5 Pour l'adaptation en 2005, le niveau de l'indice s'élève à 102,9 points. (1)
+5 Pour l'adaptation en 2006, le niveau de l'indice s'élève à 103,5 points. (2)
 6 Les montants indexés s'élèvent à :
-a) valeur maximale des opérations : 1 023 881 F;
-b) réduction du droit de vente : 15 358 F. (1)
+valeur maximale des opérations : 1 029 851 F;
+réduction du droit de vente : 15 448 F. (2)
 
 Chapitre II Réduction des droits
 Art. 2 Actes et opérations visés par la loi
@@ -103,7 +103,7 @@ Intitulé
 
 D 3 30.03
 
-R d’application de l'article 8A de la loi sur les droits d'enregistrement
+R d'application de l'article 8A de la loi sur les droits d'enregistrement
 
 Date d'adoption
 
@@ -114,10 +114,11 @@ Entrée en vigueur
 04.03.2004
 
 16.02.2005
+15.02.2006
 
 01.03.2005
+01.03.2006
 
 Modifications :
 1. n. : 1/5-6
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : 1/5-6
