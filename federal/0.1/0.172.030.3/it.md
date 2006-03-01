@@ -4,14 +4,15 @@ sr: "0.172.030.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207"
 title: "Convenzione europea del 7 giugno 1968 sulla soppressione della legalizzazione di atti compilati dagli agenti diplomatici o consolari"
 lang: "it"
-version: "2001-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20010212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20010212-it-pdf-a.pdf"
+version: "2006-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20060302/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20060302-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
 0.172.030.3
+
 Convenzione europea
 sulla soppressione della legalizzazione di atti compilati
 dagli agenti diplomatici o consolari
@@ -20,17 +21,17 @@ Approvata dall’Assemblea federale il 18 marzo 19702
 Istrumento di ratificazione depositato dalla Svizzera il 19 agosto 1970
 Entrata in vigore per la Svizzera il 20 novembre 1970
 
-(Stato 27 febbraio 2001)
+(Stato 30 maggio 2006)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
-considerando che il Consiglio d’Europa persegue lo scopo di consolidare i vincoli
-tra i suoi Membri;
-considerando che le relazioni tra gli Stati membri, come anche tra i loro agenti diplomatici. o consolari, sono vieppiù fondati sulla reciproca fiducia;
+considerando che il Consiglio d’Europa persegue lo scopo di consolidare i vincoli tra
+i suoi Membri;
+considerando che le relazioni tra gli Stati membri, come anche tra i loro agenti
+diplomatici. o consolari, sono vieppiù fondati sulla reciproca fiducia;
 considerando che la soppressione della legalizzazione tende a corroborare i vincoli
 tra gli Stati membri, consentendo l’utilizzazione di documenti esteri alla stessa stregua di quelli emananti dalle autorità nazionali;
 convinti della necessità di sopprimere l’esigenza della legalizzazione degli atti compilati dai loro agenti diplomatici o consolari;
 hanno convenuto quanto segue:
-
 Art. 1
 La legalizzazione, giusta la presente Convenzione, copre soltanto la formalità intesa
 ad attestare la veridicità della firma apposta ad un atto, la qualità in cui ha agito il
@@ -42,7 +43,6 @@ dagli agenti diplomatici o consolari di una Parte Contraente, esercitanti le lor
 (a) sul territorio di una Parte Contraente;
 (b) davanti agli agenti diplomatici o consolari di un’altra Parte Contraente, esercitanti le loro funzioni sul territorio di uno Stato non partecipe della presente
 Convenzione.
-
 RU 1970 1207; FF 1969 II 207
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc.
@@ -56,18 +56,21 @@ Art. 1 cpv. 1 del DF del 18 mar. 1970 (RU 1970 1205).
 
 Legalizzazioni
 
-2. Essa si applica parimente alle dichiarazioni ufficiali, come menzioni di registrazioni, visti per una data e certificati di firma, apposti dagli agenti diplomatici e consolari su atti diversi da quelli di cui al paragrafo precedente.
+2. Essa si applica parimente alle dichiarazioni ufficiali, come menzioni di registrazioni, visti per una data e certificati di firma, apposti dagli agenti diplomatici e
+consolari su atti diversi da quelli di cui al paragrafo precedente.
 Art. 3
 Ciascuna Parte Contraente esenta dalla legalizzazione gli atti cui si applica la presente Convenzione.
 Art. 4
 1. Ciascuna Parte Contraente prende ogni utile provvedimento per evitare che le sue
 autorità non provvedano alla legalizzazione nei casi in cui la presente Convenzione
 ne prescrive la soppressione.
-2. Essa verifica, ove occorra, l’origine degli atti cui si applica la presente Convenzione. La verificazione non dev’essere vincolata al pagamento di tasse o spese e deve essere svolta nel modo possibilmente più rapido.
+2. Essa verifica, ove occorra, l’origine degli atti cui si applica la presente Convenzione. La verificazione non dev’essere vincolata al pagamento di tasse o spese e
+deve essere svolta nel modo possibilmente più rapido.
 Art. 5
-La presente Convenzione è poziore, nelle relazioni tra gli Stati Contraenti, sugli accordi che sottopongono o sottoporranno alla legalizzazione la veridicità della firma
-degli agenti diplomatici o consolari, la qualità in cui ha agito il firmatario di un atto
-e, ove occorra, l’identità del sigillo o del timbro del quale l’atto è munito.
+La presente Convenzione è poziore, nelle relazioni tra gli Stati Contraenti, sugli
+accordi che sottopongono o sottoporranno alla legalizzazione la veridicità della
+firma degli agenti diplomatici o consolari, la qualità in cui ha agito il firmatario di un
+atto e, ove occorra, l’identità del sigillo o del timbro del quale l’atto è munito.
 Art. 6
 1. La presente Convenzione è aperta alla firma degli Stati membri dei Consiglio
 d’Europa e sarà ratificata o accettata. Gli strumenti di ratificazione o di accettazione
@@ -106,13 +109,13 @@ Art. 9
 2. Qualsiasi Parte Contraente può, per quanto la concerne, disdire la presente Convenzione, inviando una notificazione al Segretario Generale del Consiglio d’Europa.
 3. La disdetta avrà effetto sei mesi dopo il giorno in cui la notificazione è stata ricevuta dal Segretario Generale.
 Art. 10
-Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del Consiglio e a qualsiasi Stato che ha aderito alla presente Convenzione:
+Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del
+Consiglio e a qualsiasi Stato che ha aderito alla presente Convenzione:
 (a) ogni firma;
 (b) il deposito di qualsiasi strumento di ratificazione, d’accettazione o di adesione;
 (c) qualsiasi data d’entrata in vigore della presente Convenzione;
 (d) qualsiasi dichiarazione ricevuta in applicazione delle disposizioni dell’articolo 8;
 (e) qualsiasi notificazione ricevuta in applicazione delle disposizioni dell’articolo 9 e la data in cui avrà effetto la disdetta.
-In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 
 3
 
@@ -120,17 +123,23 @@ In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presen
 
 Legalizzazioni
 
+In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto a Londra, il 7 giugno 1968, nelle lingue francese e inglese, i due testi facendo
 ugualmente fede, in un solo esemplare che sarà depositato negli archivi del Consiglio d’Europa. Il Segretario Generale del Consiglio d’Europa ne comunicherà una
 copia certificata conforme a ciascuno degli Stati che hanno firmato la presente Convenzione o vi hanno aderito.
 (Seguono le firme)
 
-Campo d’applicazione della convenzione il 12 febbraio 2001
+4
+
+0.172.030.3
+
+Abolizione per gli atti di agenti diplomatici o consolari
+
+Campo d’applicazione il 2 marzo 20063
 Stati partecipanti
 
 Ratifica
-Accettazione (A)
-Adesione (a)
+Adesione (A)
 
 Austria
 Cipro
@@ -141,16 +150,17 @@ Irlanda
 Italia
 Liechtenstein
 Lussemburgo
+Moldova
 Norvegia
 Paesi Bassi
-Antilles néerlandaises
+Antille olandesi
 Aruba
 Suriname
 Polonia
 Portogallo
 Regno Unito
 Guernesey
-Ile de Man
+Isola di Man
 Jersey
 Repubblica Ceca
 Spagna
@@ -167,6 +177,7 @@ Turchia
 18 ottobre
 6 novembre
 30 marzo
+30 maggio
 19 giugno
 9 luglio
 9 luglio
@@ -175,18 +186,6 @@ Turchia
 11 gennaio
 13 dicembre
 24 settembre
-9 settembre
-24 settembre
-9 settembre
-24 giugno
-10 giugno
-27 settembre
-19 agosto
-22 giugno
-
-4
-
-Entrata in vigore
 
 1973
 1969
@@ -195,24 +194,37 @@ Entrata in vigore
 1979
 1998
 1971
-1972 a
+1972 A
 1979
+2002
 1981
 1970
-1970
+1970 A
 1985
 1970
 1995
 1982
 1969
-1971
-1969
-1971
+
+24 settembre
+
+1969 A
+
+24 giugno
+10 giugno
+27 settembre
+19 agosto
+22 giugno
+
 1998
 1982
 1973
 1970
 1987
+
+3
+
+Entrata in vigore
 
 10 luglio
 14 agosto
@@ -223,6 +235,7 @@ Entrata in vigore
 19 gennaio
 7 febbraio
 30 giugno
+31 agosto
 20 settembre
 10 ottobre
 10 ottobre
@@ -249,6 +262,7 @@ Entrata in vigore
 1972
 1973
 1979
+2002
 1981
 1970
 1970
@@ -265,3 +279,14 @@ Entrata in vigore
 1973
 1970
 1987
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv/index_t.html).
+
+5
+
+0.172.030.3
+
+6
+
+Legalizzazioni
