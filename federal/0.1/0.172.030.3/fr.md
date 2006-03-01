@@ -4,8 +4,8 @@ sr: "0.172.030.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207"
 title: "Convention européenne du 7 juin 1968 relative à la suppression de la légalisation des actes établis par les agents diplomatiques ou consulaires"
 lang: "fr"
-version: "2001-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20010212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20010212-fr-pdf-a.pdf"
+version: "2006-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1211_1207_1207/20060302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1211_1207_1207-20060302-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 18 mars 19701
 Instrument de ratification déposé par la Suisse le 19 août 1970
 Entrée en vigueur pour la Suisse le 20 novembre 1970
 
-(Etat le 27 février 2001)
+(Etat le 30 mai 2006)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
@@ -33,7 +33,6 @@ Etats membres en permettant l’utilisation de documents étrangers au même tit
 ceux qui émanent des autorités nationales;
 Convaincus de la nécessité de supprimer l’exigence de la légalisation des actes établis par leurs agents diplomatiques ou consulaires,
 Sont convenus de ce qui suit:
-
 Art. 1
 La légalisation, au sens de la présente Convention, ne recouvre que la formalité destinée à attester la véracité de la signature apposée sur un acte, la qualité en laquelle
 le signataire de l’acte a agi et, le cas échéant, l’identité du sceau ou timbre dont cet
@@ -96,14 +95,15 @@ Suppression pour les actes des agents diplomatiques ou consulaires
 0.172.030.3
 
 Art. 8
-1. Toute Partie Contractante peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation ou d’adhésion, désigner le ou les
-territoires auxquels s’appliquera la présente Convention.
+1. Toute Partie Contractante peut, au moment de la signature ou au moment du
+dépôt de son instrument de ratification, d’acceptation ou d’adhésion, désigner le ou
+les territoires auxquels s’appliquera la présente Convention.
 2. Toute Partie Contractante peut, au moment du dépôt de son instrument de ratification, d’acceptation ou d’adhésion, ou à tout autre moment par la suite, étendre
 l’application de la présente Convention, par déclaration adressée au Secrétaire Général du Conseil de l’Europe, à tout autre territoire désigné dans la déclaration et dont
 Elle assure les relations internationales ou pour lequel Elle est habilitée à stipuler.
 3. Toute déclaration faite en vertu du paragraphe précédent pourra être retirée, en ce
 qui concerne tout territoire désigné dans cette déclaration, aux conditions prévues
-par l’article 9 de la présente Convention.
+par l’art. 9 de la présente Convention.
 Art. 9
 1. La présente Convention demeurera en vigueur sans limitation de durée.
 2. Toute Partie Contractante pourra, en ce qui la concerne, dénoncer la présente
@@ -115,9 +115,9 @@ Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
 (a) toute signature;
 (b) le dépôt de tout instrument de ratification, d’acceptation ou d’adhésion;
 (c) toute date d’entrée en vigueur de la présente Convention;
-(d) toute déclaration reçue en application des dispositions de l’article 8;
-(e) toute notification reçue en application des dispositions de l’article 9 et la
-date à laquelle la dénonciation prendra effet.
+(d) toute déclaration reçue en application des dispositions de l’art. 8;
+(e) toute notification reçue en application des dispositions de l’art. 9 et la date à
+laquelle la dénonciation prendra effet.
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
 Fait à Londres, le 7 juin 1968, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de
@@ -130,7 +130,7 @@ certifiée conforme à chacun des Etats signataires et adhérents.
 
 Légalisation. Computation des délais. Responsabilité de l'Etat
 
-Champ d’application de la convention le 12 février 2001
+Champ d’application le 2 mars 20062
 Etats parties
 
 Ratification
@@ -142,14 +142,12 @@ Autriche
 Chypre
 Espagne
 France
-Grande-Bretagne
-Guernesey, Jersey
-Ile de Man
 Grèce
 Irlande
 Italie
 Liechtenstein
 Luxembourg
+Moldova
 Norvège
 Pays-Bas
 Antilles néerl., Suriname,
@@ -157,6 +155,9 @@ Aruba
 Pologne
 Portugal
 République tchèque
+Royaume-Uni
+Guernesey, Jersey
+Ile de Man
 Suède
 Suisse
 Turquie
@@ -166,14 +167,12 @@ Turquie
 16 avril
 10 juin
 13 mai
-24 septembre
-9 septembre
-24 septembre
 22 février
 8 décembre
 18 octobre
 6 novembre
 30 mars
+30 mai
 19 juin
 9 juillet
 9 juillet
@@ -181,9 +180,14 @@ Turquie
 11 janvier
 13 décembre
 24 juin
+24 septembre
+9 septembre
+24 septembre
 27 septembre
 19 août
 22 juin
+
+2
 
 4
 
@@ -194,14 +198,12 @@ Entrée en vigueur
 1969
 1982
 1970 A
-1969
-1971
-1969
 1979
 1998
 1971
 1972 a
 1979
+2002
 1981
 1970
 1970
@@ -209,6 +211,9 @@ Entrée en vigueur
 1995
 1982
 1998
+1969
+1971
+1969
 1973
 1970
 1987
@@ -218,14 +223,12 @@ Entrée en vigueur
 14 août
 11 septembre
 14 août
-14 août
-9 septembre
-14 août
 23 mai
 9 mars
 19 janvier
 7 février
 30 juin
+31 août
 20 septembre
 10 octobre
 10 octobre
@@ -233,6 +236,9 @@ Entrée en vigueur
 12 avril
 14 mars
 25 septembre
+14 août
+9 septembre
+14 août
 28 décembre
 20 novembre
 23 septembre
@@ -242,14 +248,12 @@ Entrée en vigueur
 1970
 1982
 1970
-1970
-1971
-1970
 1979
 1999
 1972
 1973
 1979
+2002
 1981
 1970
 1970
@@ -257,6 +261,12 @@ Entrée en vigueur
 1995
 1983
 1998
+1970
+1971
+1970
 1973
 1970
 1987
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv/index_t.html.)
