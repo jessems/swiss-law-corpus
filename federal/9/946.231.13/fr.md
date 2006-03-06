@@ -4,15 +4,15 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre de la Côte d'Ivoire"
 lang: "fr"
-version: "2005-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20050120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20050120-fr-pdf-a.pdf"
+version: "2006-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060307-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.13
 Ordonnance
 instituant des mesures à l’encontre de la Côte d’Ivoire
-du 19 janvier 2005 (Etat le 1er février 2005)
+du 19 janvier 2005 (Etat le 7 mars 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -196,18 +196,69 @@ La présente ordonnance entre en vigueur le 20 janvier 2005.
 
 3
 
-946.231.13
+Eugène
+Ngoran
+Kouadio
 
-Commerce extérieur
+Martin
+Kouakou
 
-Annexe5
-(art. 2, al. 1, et 4, al. 1)
+DJUÉ
 
-Personnes physiques, entreprises et entités soumises
-aux mesures de coercition selon les art. 2 et 4
-
-5
+FOFIE
 
 4
 
-Cette annexe n'est pas encore publiée au RO.
+ALIAS
+
+01.01.1968
+Ivorian
+
+20.12.1969 or
+01.01.1966
+Ivorian
+
+01.01.1972
+Ivorian
+
+DATE OF BIRTH/PLACE
+OF BIRTH/NATIONALITY
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 28 fév. 2006 (RO 2006 805).
+
+Charles
+
+BLÉ GOUDÉ
+
+5
+
+FIRST NAME
+
+LAST NAME
+
+No passport or I.D.
+in possession
+
+No passport or I.D.
+in possession
+
+PD. AE/088 DH 12
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+946.231.13
+Annexe5
+(art. 2, al. 1, et 4, al. 1)
+
+Chief Corporal New Force
+Commandant, Korhogo Sector
+
+Leader of COJEP
+(«Young Patriots»)
+
+DESIGNATION/JUSTIFICATION
+
+Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues aux art. 2 et 4
+
+Commerce extérieur
