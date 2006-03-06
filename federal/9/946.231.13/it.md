@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio"
 lang: "it"
-version: "2005-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20050120/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20050120-it-pdf-a.pdf"
+version: "2006-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060307-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Costa d’Avorio
 
 946.231.13
 
-del 19 gennaio 2005 (Stato 1° febbraio 2005)
+del 19 gennaio 2005 (Stato 7 marzo 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -99,8 +99,8 @@ a.
 
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
-diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento
-di finanziamento delle esportazioni;
+diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
+accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
 
 b.
 
@@ -190,18 +190,70 @@ La presente ordinanza entra in vigore il 20 gennaio 2005.
 
 3
 
-946.231.13
+Eugène
+Ngoran
+Kouadio
 
-Commercio con l'estero
+Martin
+Kouakou
 
-Allegato
-(art. 2 cpv. 1 e 4 cpv. 1)
+DJUÉ
 
-Elenco delle persone fisiche, delle imprese e delle organizzazioni
-interessate dai provvedimenti di cui agli articoli 2 e 45
-
-5
+FOFIE
 
 4
 
-L'elenco sarà pubblicato nella RU prossimamente.
+ALIAS
+
+01.01.1968
+Ivorian
+
+20.12.1969 or
+01.01.1966
+Ivorian
+
+01.01.1972
+Ivorian
+
+DATE OF BIRTH/PLACE
+OF BIRTH/NATIONALITY
+
+Nuovo testo giusta il n. I dell'O del DFE del 28 feb. 2006 (RU 2006 805).
+
+Charles
+
+BLÉ GOUDÉ
+
+5
+
+FIRST NAME
+
+LAST NAME
+
+No passport or I.D.
+in possession
+
+No passport or I.D.
+in possession
+
+PD. AE/088 DH 12
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Allegato5
+(art. 2 cpv. 1 e 4 cpv. 1)
+
+946.231.13
+
+Chief Corporal New Force
+Commandant, Korhogo Sector
+
+Leader of COJEP
+(«Young Patriots»)
+
+DESIGNATION/JUSTIFICATION
+
+Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
+
+Commercio con l'estero
