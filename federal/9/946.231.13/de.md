@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire"
 lang: "de"
-version: "2005-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20050120/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20050120-de-pdf-a.pdf"
+version: "2006-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060307-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.13
 
-vom 19. Januar 2005 (Stand am 1. Februar 2005)
+vom 19. Januar 2005 (Stand am 7. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -184,18 +184,71 @@ Diese Verordnung tritt am 20. Januar 2005 in Kraft.
 
 3
 
-946.231.13
+Eugène
+Ngoran
+Kouadio
+
+Martin
+Kouakou
+
+DJUÉ
+
+FOFIE
+
+4
+
+ALIAS
+
+01.01.1968
+Ivorian
+
+20.12.1969 or
+01.01.1966
+Ivorian
+
+01.01.1972
+Ivorian
+
+DATE OF BIRTH/PLACE
+OF BIRTH/NATIONALITY
+
+Fassung gemäss Ziff. I der V des EVD vom 28. Febr. 2006 (AS 2006 805).
+
+Charles
+
+BLÉ GOUDÉ
+
+5
+
+FIRST NAME
+
+LAST NAME
+
+Natürliche Personen, Unternehmen und Organisationen,
+gegen die sich die Massnahmen nach den Artikeln 2 und 4 richten
 
 Aussenhandel
+
+No passport or I.D.
+in possession
+
+No passport or I.D.
+in possession
+
+PD. AE/088 DH 12
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Chief Corporal New Force
+Commandant, Korhogo Sector
+
+Leader of COJEP
+(«Young Patriots»)
+
+DESIGNATION/JUSTIFICATION
 
 Anhang5
 (Art. 2 Abs. 1 und 4 Abs. 1)
 
-Natürliche Personen, Unternehmen und Organisationen, gegen
-die sich die Massnahmen nach den Artikeln 2 und 4 richten
-
-5
-
-4
-
-Die Publikation der UNO-Liste in der AS wird folgen.
+946.231.13
