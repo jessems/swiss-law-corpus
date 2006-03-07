@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060101-it-pdf-a.pdf"
+version: "2006-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060308/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060308-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 10 gennaio 2006)
+del 7 dicembre 1998 (Stato 7 marzo 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -689,31 +689,33 @@ dalla tariffa generale
 sperma di bovini
 Voce di tariffa
 
-36
-
-12
-
-Aliquota di dazio per capo
-[1]
-(Fr.)
-
 0102. 1091
 1099
 0103. 1090
 9110
 9210
+0104. 1010
+2010
+
+Aliquota di dazio per capo
+[1]
+(Fr.)
+
+Testo complementare
 
 2500.00
 1500.00
 1000.00
 33.00
 10.00
-
-0104. 1010
-
 5.00
+3.00
 
-Testo complementare
+[1] In corsivo e grassetto le aliquote di dazio
+che divergono dalla tariffa generale
+36
+
+12
 
 Nouvo testo giusta il n. II dell’O del 17 nov. 1999 (RU 1999 3628). Aggiornato dal n. I
 dell’O del 13 dic. 1999 (RU 1999 3622), dal n. II, cpv. 1, dell’O del 1° nov. 2000
@@ -729,18 +731,11 @@ i prodotti agricoli trasformati (RU 2005 503), dal n. I dell’O del 10 giu. 200
 (RU 2005 2533), dal n. 2 dell’all. all’O del 23 nov. 2005 che modifica la tariffa doganale
 allegata alla legge sulla tariffa delle dogane e altri atti normativi in relazione allo zucchero
 candito (RU 2005 5447), dal n. II cpv. 1 dell’O del 23 nov. 2005 (RU 2005 5539) e dal
-n. I dell'O dell'UFAG del 21 dic. 2005 (RU 2006 7).
-
-916.01
+n. I dell’O dell’UFAG del 21 dic. 2005 (RU 2006 7).
 
 Importazione di prodotti agricoli
 
-2010
-
-3.00
-
-[1] In corsivo e grassetto le aliquote di dazio
-che divergono dalla tariffa generale
+916.01
 
 3. Disciplinamento del mercato: animali da macello, carni di animali
 delle specie bovina, equina, ovina, caprina e suina come pure volatili
@@ -812,6 +807,11 @@ per 100 kg lordi:
 1199
 1291
 1299
+1981
+1991
+1999
+2191
+2199
 
 94.00
 758.00
@@ -841,6 +841,11 @@ per 100 kg lordi:
 347.00
 50.00
 508.00
+50.00
+2304.00
+396.00
+43.00
+355.00
 
 13
 
@@ -857,11 +862,6 @@ lordi
 [1]
 (Fr.)
 
-1981
-1991
-1999
-2191
-2199
 2291
 2299
 2981
@@ -909,14 +909,14 @@ lordi
 8090
 9010
 9090
+0207. 1110
+1210
+1311
+1321
+1481
 
 14
 
-50.00
-2304.00
-396.00
-43.00
-355.00
 50.00
 474.00
 50.00
@@ -964,6 +964,11 @@ lordi
 68.00
 50.00
 68.00
+30.00
+30.00
+30.00
+30.00
+30.00
 
 Testo complementare
 
@@ -983,11 +988,6 @@ Testo complementare
 
 (Fr.)
 
-0207. 1110
-1210
-1311
-1321
-1481
 1491
 2410
 2510
@@ -1035,12 +1035,12 @@ Testo complementare
 3210
 3910
 4111
+4119
+4191
+4199
+4210
+4290
 
-30.00
-30.00
-30.00
-30.00
-30.00
 30.00
 30.00
 30.00
@@ -1088,6 +1088,11 @@ Testo complementare
 50.00
 50.00
 115.00
+850.00
+100.00
+850.00
+100.00
+850.00
 
 15
 
@@ -1107,11 +1112,6 @@ Testo complementare
 
 (Fr.)
 
-4119
-4191
-4199
-4210
-4290
 4910
 4990
 5011
@@ -1121,11 +1121,6 @@ Testo complementare
 9011
 9019
 
-850.00
-100.00
-850.00
-100.00
-850.00
 100.00
 850.00
 130.00
@@ -1183,12 +1178,6 @@ importati nell’ambito del contingente speciale
 [2] Il dazio doganale è fissato nell’ordinanza del DFF concernente gli elementi mobili
 applicabili all’importazione di prodotti agricoli trasformati (RS 632.111.722.1)
 
-16
-
-Importazione di prodotti agricoli
-
-916.01
-
 5. Disciplinamento del mercato: uova e prodotti di uova
 Voce di tariffa
 
@@ -1196,9 +1185,33 @@ Aliquota
 di dazio per
 100 kg
 lordi
+(Fr.)
 
 0407. 0010
 0090
+
+16
+
+50.00
+371.00
+
+Testo complementare
+
+Importazione di prodotti agricoli
+
+Voce di tariffa
+
+Aliquota
+di dazio per
+100 kg
+lordi
+
+916.01
+
+Testo complementare
+
+(Fr.)
+
 0408. 1110
 1190
 1910
@@ -1212,8 +1225,6 @@ lordi
 1910
 1990
 
-50.00
-371.00
 255.00
 500.00
 79.00
@@ -1227,10 +1238,6 @@ lordi
 79.00
 420.00
 
-Testo complementare
-
-(Fr.)
-
 6. Piante vive
 Voce di tariffa
 
@@ -1239,10 +1246,6 @@ di dazio per
 100 kg
 lordi
 [1]
-
-Testo complementare
-
-(Fr.)
 
 0601. 1010
 2010
@@ -1271,6 +1274,10 @@ Testo complementare
 0.00
 0.00
 0.00
+
+Testo complementare
+
+(Fr.)
 
 PGI non necessario
 PGI non necessario
@@ -5274,8 +5281,8 @@ n. 14 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), il n. II cpv. 1 dell�
 26 giu. 2002 (RU 2002 1789), del 16 ott. 2002 (RU 2002 3486), il n. II cpv. 1 dell’O del
 26 nov. 2003 (RU 2003 5397), il n. 5 dell’all. all’O del 22 dic. 2004 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti agricoli
 trasformati (RU 2005 503), il n. I dell’O del 10 giu. 2005 (RU 2005 2533), i n. I dell’O
-del UFAG del 27 set. 2005 (RU 2005 4697), del DFE del 2 nov. 2005 (RU 2005 4987) e
-dal n. II cpv. 1 dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006 (RU 2005 5539).
+del UFAG del 27 set. 2005 (RU 2005 4697), dal n. II cpv. 1 dell’O del 23 nov. 2005
+(RU 2005 5539) e dal n. I dell’O del DFE del 1° mar. 2006 (RU 2006 803)..
 
 916.01
 
@@ -5844,10 +5851,6 @@ Latticini diversi
 9041
 9051
 9091
-
-0404.
-0405.
-
 9081
 2010
 
@@ -5855,9 +5858,15 @@ Latticini diversi
 [3]
 (tonnellate)
 
+0404.
+0405.
+07.4
+
 [4]
 200
 [5]
+
+Burro
 
 45
 
@@ -5879,10 +5888,8 @@ tariffa
 
 [1]
 
-07.4
 07.41
 
-Burro
 Fresco, non salato
 0405.
 Altro
@@ -5979,6 +5986,8 @@ Altri latticini
 4081
 4089
 9011
+9019
+9021
 
 [8]
 
@@ -6005,8 +6014,6 @@ doganale
 (tonnellate)
 [1]
 
-9019
-9021
 9031
 9039
 9051
@@ -6084,13 +6091,14 @@ Altri prodotti di uova
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 
+6. Disciplinamento del mercato: fiori recisi
+
 47
 
 916.01
 
 Agricoltura
 
-6. Disciplinamento del mercato: fiori recisi
 Numero del
 contingente
 doganale
@@ -6148,7 +6156,7 @@ Patate, comprese patate da semina
 
 0701. 1010
 9010
-0701. 1010
+0701. 9010
 
 18 250
 
@@ -6158,8 +6166,10 @@ Patate, comprese patate da semina
 1105. 1011
 2011
 2001. 9031
-2004. 1011
-1091
+2004. 1012
+1013
+1092
+1093
 9028
 9051
 2005. 2021
@@ -6176,24 +6186,25 @@ Patate, comprese patate da semina
 14.2
 
 Aumento temporaneo del contingente doganale
-per il 200540
+per il 200640
 Prodotti a base di patate
 
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
+
+8. Disciplinamento del mercato: ortaggi e legumi
 
 40
 
 48
 
-Valido dal 14 nov. 2005.
+Valido dall’8 mar. 2006.
 
-600
+5 000
 
 916.01
 
 Importazione di prodotti agricoli
 
-8. Disciplinamento del mercato: ortaggi e legumi
 Numero del
 contingente
 doganale
@@ -6217,6 +6228,8 @@ Ortaggi o legumi
 0703.
 
 0704.
+
+0705.
 
 Contingente
 doganale
@@ -6276,6 +6289,8 @@ doganale
 9071
 9080
 9081
+1111
+1118
 
 166.076
 [2]
@@ -6292,15 +6307,17 @@ doganale
 Agricoltura
 
 Prodotto
-[1]
 
 Voce/i
 di tariffa
+
 [1]
 
-0705.
+[1]
 
 0706.
+
+0707.
 
 50
 
@@ -6309,8 +6326,6 @@ doganale
 (tonnellate)
 [1]
 
-1111
-1118
 1120
 1121
 1191
@@ -6362,6 +6377,8 @@ doganale
 9060
 9061
 9090
+0010
+0011
 
 916.01
 
@@ -6381,8 +6398,6 @@ di tariffa
 
 [1]
 
-0707.
-
 0708.
 
 0709.
@@ -6392,8 +6407,6 @@ doganale
 (tonnellate)
 [1]
 
-0010
-0011
 0020
 0021
 0030
@@ -6447,6 +6460,8 @@ doganale
 9051
 9060
 9061
+9070
+9071
 
 51
 
@@ -6473,8 +6488,6 @@ doganale
 (tonnellate)
 [1]
 
-9070
-9071
 9080
 9099
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
@@ -6559,12 +6572,20 @@ Albicocche, ciliege, prugne e prugnole, fresche
 4093
 4095
 
+19
+
+Altre frutta fresche
+
 52
 
 Contingente
 doganale
 (tonnellate)
 [1]
+
+ex 0810. 1010 13 360
+ex
+1011 [2]
 
 916.01
 
@@ -6584,12 +6605,6 @@ di tariffa
 
 [1]
 
-19
-
-Altre frutta fresche
-
-ex 0810.
-ex
 ex
 ex
 ex
@@ -6604,8 +6619,6 @@ doganale
 (tonnellate)
 [1]
 
-1010 13 360
-1011 [2]
 2010 [3]
 2011
 2020
@@ -6688,6 +6701,8 @@ contingente doganale autonomo
 9031
 9041
 9051
+9071
+9081
 
 ex
 
@@ -6716,8 +6731,6 @@ doganale
 (tonnellate)
 [1]
 
-9071
-9081
 2202. 9021
 9051
 9071
@@ -6806,7 +6819,13 @@ Succo d’uva
 2009.
 2202.
 
+23, 24 e 25
+
 54
+
+Vino
+
+2204.
 
 Contingente
 doganale
@@ -6821,6 +6840,11 @@ doganale
 9041
 
 [2]
+
+2121
+2131
+
+1 700 000
 
 70.000.00
 [2]
@@ -6838,27 +6862,16 @@ Prodotto
 Voce/i di
 tariffa
 
-23, 24 e 25
-
-Vino
-
-2204.
-
 Contingente
 doganale
 (hl)
 [1]
 
-2121
-2131
 2141
 2921
 2922
 2931
 2932
-
-1 700 000
-
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
 [2] È possibile superare il quantitativo previsto dal contingente doganale
 
