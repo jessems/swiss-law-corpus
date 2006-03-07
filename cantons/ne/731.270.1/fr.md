@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270.1"
 title: "Arrêté d'application de la loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2004-10-27"
-source: "https://www.lexfind.ch/tolv/54671/fr"
+version: "2006-03-08"
+source: "https://www.lexfind.ch/tolv/54674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10281"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ octobre
 Arrêté d'application
 de la loi sur l'approvisionnement en énergie électrique
 (ALAEE)
+
+Etat au
+8 mars 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'approvisionnement en énergie électrique (LAEE), du
@@ -32,12 +35,12 @@ Article premier 1Le Département de la gestion du territoire (ci-après: le
 département) est chargé de l'application de la LAEE et du présent arrêté.
 2
 
-Le service cantonal de l'énergie (ci-après: le service) est l'organe
-d'exécution du département.
+Le service cantonal de l'énergie (ci-après: le service) est l'organe d'exécution
+du département.
 Aires de desserte:
 a) Répartition
 
-Art. 2 En accord avec les communes concernées, les entreprises
+Art. 22) En accord avec les communes concernées, les entreprises
 d'approvisionnement opérant sur le territoire cantonal se voient attribuer les
 aires de desserte comme suit:
 Entreprises:
@@ -48,35 +51,34 @@ Béroche Energie SA
 
 Saint-Aubin-Sauges
 
-ENSA
+Groupe E SA
 
 Bevaix, Boveresse, Brot-Plamboz,
-Buttes, Cernier, Chézard-SaintMartin, Coffrane, Colombier,
-Corcelles-Cormondrèche,
-Dombresson, Enges, Engollon,
-Fenin-Vilars-Saules, Fontainemelon,
+Buttes, Cernier, Chézard-Saint-Martin,
+Coffrane, Colombier, CorcellesCormondrèche, Cressier,
+Dombresson, Enges, Engollon, FeninVilars-Saules, Fontainemelon,
 Fontaines, Fresens, Gorgier, La
-Brévine, La Chaux-du-Milieu, La
-Côte-aux-Fées, La Sagne, Le
-Cerneux-Péquignot, Le Pâquier, Les
-Bayards, Les Geneveys-surCoffrane, Les Hauts-Geneveys, Les
-o
+Brévine, La Chaux-du-Milieu, La Côteaux-Fées, La Sagne, Le CerneuxPéquignot, Le Pâquier, Les Bayards,
+Les Geneveys-sur-Coffrane, Les
+Hauts-Geneveys, Les Ponts-deMartel, Les Verrières, Marin-Epagnier,
+Montalchez, Montmollin, Môtiers,
+Rochefort, Saint-Sulpice, Savagnier,
+Thielle-Wavre, Valangin, Vaumarcus,
+Villiers
 
-FO 2004 N 85
-1)
-RSN 731.270
-
-1
-
-731.270.1
-Ponts-de-Martel, Les Verrières,
-Marin-Epagnier, Montalchez,
-Montmollin, Môtiers, Rochefort,
-Saint-Sulpice, Savagnier, ThielleWavre, Valangin, Vaumarcus, Villiers
 La Goule St-Imier
 
 Les Brenets
 
+FO 2004 No 85
+1)
+RSN 731.270
+2)
+Teneur selon A du 8 mars 2006 (FO 2006 N° 19)
+
+1
+
+731.270.1
 Service Electrique
 du Val-de-Travers SA
 
@@ -106,10 +108,6 @@ Cornaux
 Service technique Cortaillod
 
 Cortaillod
-
-SI Cressier
-
-Cressier
 
 SI La Neuveville
 
@@ -142,8 +140,8 @@ Hauterive, Neuchâtel
 
 b) Répertoire
 
-Art. 3 Le service répertorie les aires de desserte sous forme de cartes et
-les tient à jour.
+Art. 3 Le service répertorie les aires de desserte sous forme de cartes et les
+tient à jour.
 
 c) Mandat de
 prestations
@@ -154,10 +152,6 @@ forme de convention, fixant les prestations incombant à l'entreprise.
 
 La convention est signée par le service et l'entreprise d'approvisionnement,
 puis ratifiée par le département.
-
-2
-
-731.270.1
 3
 
 Le service conserve l'original et en remet un exemplaire à l'entreprise
@@ -181,14 +175,13 @@ Entrée en vigueur
 et publication
 
 Art. 7
+2
 
 1
 
 Le présent arrêté entre en vigueur le 27 octobre 2004.
 
-2
-
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3
+2
