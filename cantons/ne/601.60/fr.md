@@ -1,200 +1,205 @@
 ---
 jurisdiction: "NE"
 number: "601.60"
-title: "Arrêté concernant les demandes de location et d'ameublement des services de l'administration cantonale"
+title: "Arrêté concernant les relocalisations et l'aménagement des locaux des unités de l'administration cantonale"
 lang: "fr"
-version: "2000-06-28"
-source: "https://www.lexfind.ch/tolv/58996/fr"
+version: "2006-03-08"
+source: "https://www.lexfind.ch/tolv/59000/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11173"
 format: "pdf"
 ---
 
 601.60
-28
-juin
-2000
+8
+mars
+2006
 
 Arrêté
-concernant les demandes de location et d'ameublement des
-services de l'administration cantonale
+concernant les relocalisations et l'aménagement
+des locaux des unités de l'administration cantonale
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation du Conseil d'Etat, du 22 mars 19831);
+vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
+(LCE), du 22 mars 19931);
 vu la loi sur les finances, du 21 octobre 19802);
-vu l'arrêté du Conseil d'Etat, du 24 janvier 19903), fixant la procédure
-destinée à planifier et à contrôler les dépenses en matière de locaux ainsi
-qu'à localiser les services de l'administration;
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
+sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
+sécurité et des finances,
 arrête:
 
 CHAPITRE PREMIER
 But et champ d'application
 But
 
-Article premier Le présent arrêté a pour but de fixer la procédure
-destinée à:
-a) planifier et contrôler les dépenses concernant les locaux occupés par
-l'administration cantonale et leur aménagement intérieur;
-b) localiser tout service de l'administration cantonale ou l'une de ses
-parties, lors d'un projet de déménagement, de transformation,
-d'agrandissement ou de création. Les possibilités qui se présentent
-dans l'ensemble du canton seront systématiquement envisagées.
+Article premier 1Le présent arrêté a pour objectif d'assurer les conditions de
+logement nécessaires au fonctionnement de l'administration cantonale. Il traite
+en particulier les compétences financières, techniques et de planification des
+instances chargées de la coordination des besoins.
+2
 
+Par logement, il faut entendre ce qui se rapporte à la localisation, à
+l'aménagement et à l'équipement de base des unités de l'administration
+cantonale.
 Champ
 d'application
 
-Art. 2 Le présent arrêté s'applique également:
-
-FO 2000 No 50
-1)
-RSN 152.100
-2)
-RSN 601
-3)
-RLN XIV 421
+Art. 2
 
 1
 
-601.60
-a) aux établissements de l'Etat qui ne sont pas dotés d'une propre
-personnalité juridique;
-b) aux établissements cantonaux
-émargent au budget de l'Etat.
+Le présent arrêté s'applique:
 
-d'enseignement
+a) aux unités administratives de l'Etat;
+b) au pouvoir judiciaire.
+2
 
-public,
-
-lorsqu'ils
+A la demande des départements, cet arrêté peut s'appliquer à d'autres entités.
 
 CHAPITRE 2
 Organisation
-Art. 3 1Une commission du logement de l'administration (ci-après la
-commission), présidée par le chef du Département des finances et des
-affaires sociales, est nommée par le Conseil d'Etat.
+Art. 3 1Il est créé une commission du logement de l'administration (ci-après:
+la commission).
 2
+
+La commission est présidée par la ou le chef-fe du Département de la justice,
+de la sécurité et des finances.
+3
 
 Elle est composée:
 
-– du chef de l'office d'organisation;
-– du chef du service de l'intendance des bâtiments et d'un de ses
-collaborateurs;
-– du chef du service technique de la gérance des immeubles de l'Etat;
-– du responsable des télécommunications (administrateur-système) du
-service du traitement de l'information.
-Tâches
+– de la ou du chef-fe de l'office d'organisation;
 
-Art. 4 La commission exerce un rôle technique. Elle a aussi pour mission
-de trouver des solutions pour optimiser les besoins de l'administration et
-les synergies possibles. Elle constitue parmi ses membres un groupe de
-travail qui, sous la direction du chef de l'office d'organisation, reçoit ses
-missions du président de la commission.
-
-CHAPITRE 3
-Procédure
-Demande
-
-2
+FO 2006 No 19
+1)
+RSN 151.10
+2)
+RSN 601
 
 1
-
-Art. 5 Toute demande de déménagement, de locaux supplémentaires,
-de transformations, accompagnée des motifs de la demande et d'une
-requête éventuelle de mobilier, doit préalablement être soumise au chef du
-département concerné qui l'adresse au chef de l'office d'organisation. Pour
-les projets conséquents, la commission auditionne le chef de service
-concerné et le secrétaire général du département dont émane une
-demande de relocalisation.
 
 601.60
+– de la ou du chef-fe du service des bâtiments et d'un-e de ses
+collaborateurs-trices;
+– de la ou du chef-fe du service technique de la gérance des immeubles de
+l'Etat;
+– de la ou du responsable des télécommunications (administrateur système)
+du service du traitement de l'information.
+4
+
+L'office d'organisation assume le secrétariat de la commission ainsi que la
+préparation et le suivi des décisions prises par la commission.
+Compétences
+
+Art. 4 1La commission assure la planification et la coordination d'ensemble
+des besoins de l'administration cantonale en matière de logement, au double
+plan technique et financier.
 2
 
-Le groupe de travail est alors chargé de procéder à une étude de
-localisation et d'appréciation sommaire de la dépense.
+A cet effet, elle examine les demandes des entités énumérées à l'article 2, les
+répartit selon un ordre de priorités et décide des suites qu'elle entend leur
+donner en fonction des délais, des contraintes techniques et des moyens à
+disposition. Il est tenu compte également du financement de l'unité
+administrative demanderesse. La commission communique son préavis ou ses
+décisions aux secrétariats généraux des départements.
 3
 
-Cette étude est ensuite remise, par l'intermédiaire de son secrétaire
-général, au chef du département intéressé qui la soumet au Conseil d'Etat.
-Décision de
-principe
+Les procédures de préparation, de traitement et de suivi des dossiers sont
+réglées par voie de directives.
 
-1
+CHAPITRE 3
+Relations avec les départements
+Rôle des
+secrétariats
+généraux
 
-Art. 6 Le Conseil d'Etat se prononce sur le principe de la demande. Il
-peut décider de ne pas y donner suite.
+Art. 5 1Les secrétariats généraux coordonnent les demandes à l'intérieur de
+leur département, selon les directives de la commission. Ils veillent à ce que
+chaque demande de délocalisation découle d'une réorganisation ou d'une
+restructuration de l'unité (ou des unités) concernée(s). Ils transmettent ces
+demandes à la commission avec un préavis et un ordre de priorités, si possible
+au plus tard lors de l'établissement du budget.
 2
 
-Si la demande est admise, le dossier est transmis au président de la
-commission pour l'établissement d'un rapport final fixant le coût exact de la
-dépense.
-Décision définitive Art. 7
+La commission sollicite les secrétaires généraux-ales des départements et de
+la chancellerie pour l'établissement et l'actualisation de la planification
+générale, ainsi que la préparation des directives administratives et techniques
+en relation avec l'exécution du présent arrêté.
+3
 
-Le rapport et le dossier sont ensuite adressés au chef du
-département concerné qui les présente au Conseil d'Etat pour qu'il prenne
-une décision définitive.
-
-Surfaces louées
-
-1
-
-Art. 8 Toute demande de locaux supplémentaires dans des immeubles
-loués à des tiers, ainsi que les projets de baux à loyer seront soumis pour
-contrôle à la commission.
-2
-
-Les baux à loyer sont signés par le chef du Département des finances et
-des affaires sociales.
-Communication
-
-Art. 9 La commission fait un point de situation général deux fois par
-année avec l'ensemble des secrétaires généraux.
+La commission rencontre régulièrement les secrétaires généraux-ales des
+départements et de la chancellerie.
 
 CHAPITRE 4
 Financement et travaux
 Inscription
 budgétaire
 
-Art. 10 1Aucune dépense ne peut être faite si elle n'est pas inscrite au
-budget de l'Etat.
+Art. 6
+
+1
+
+Les dépenses ordinaires sont prévues au budget de l'Etat.
+
 2
 
-Sont réservées les dépenses imprévisibles qui, avant d'être engagées,
-doivent être autorisées conformément à la loi sur les finances, du 21
-octobre 1980.
+Les dépenses imprévisibles font l'objet de demandes de crédits
+complémentaires ou supplémentaires et sont présentées par les chef-fes de
+départements concernés.
 Comptabilisation
 
-Art. 11 Les dépenses sont engagées par le service de l'intendance des
-bâtiments ou la gérance des immeubles et inscrites dans le compte de
-fonctionnement du service de l'intendance des bâtiments à la rubrique
-"aménagement de locaux". Un décompte final des travaux engagés sera
-3
+2
+
+Art. 7 Les dépenses sont engagées par le service des bâtiments ou la
+gérance des immeubles et inscrites dans le compte de fonctionnement du
+service des bâtiments à la rubrique "aménagement de locaux". Les demandes
 
 601.60
-remis après exécution, pour information, au service financier, à l'entité
-administrative concernée par l'intermédiaire de son secrétaire général.
+générant des coûts supérieurs à 100.000 francs sont inscrites au compte des
+investissements.
 Travaux
 
-Art. 12 Les travaux sont exécutés sous la direction et la surveillance du
-service de l'intendance des bâtiments de l'Etat ou de la gérance des
-immeubles de l'Etat en collaboration avec le service concerné.
+Art. 8 Les travaux sont exécutés sous la direction et la surveillance du
+service des bâtiments de l'Etat, de la gérance des immeubles de l'Etat ou du
+service du traitement de l'information en collaboration avec le service
+concerné.
+
+Surfaces louées
+
+Art. 9 1Toute demande de location de surfaces supplémentaires dans des
+immeubles loués à des tiers est gérée par la commission.
+2
+
+Les locaux de l'Etat ne peuvent pas être loués à des tiers sans l'avis de la
+commission.
+3
+
+Les baux à loyer sont signés par le chef du Département de la justice, de la
+sécurité et des finances.
 
 CHAPITRE 5
 Dispositions finales
 Abrogation
 
-Art. 13 Le présent arrêté abroge et remplace l'arrêté, du 24 janvier
-19904).
+Art. 10 Le présent arrêté abroge l'arrêté concernant les demandes de
+location et d'ameublement des services de l'administration cantonale, du
+28 juin 20003).
 
-Entrée en vigueur
+Exécution, entrée
+en vigueur et
+publication
 
-Art. 14 Le Département des finances et des affaires sociales est chargé
-de l'application du présent arrêté, qui entre immédiatement en vigueur; il
-sera publié dans la Feuille officielle et inséré au Recueil de la législation
+Art. 11 1Le Département de la justice, de la sécurité et des finances est
+chargé de l'application du présent arrêté.
+2
+
+Le présent arrêté entre immédiatement en vigueur.
+
+3
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
+3)
 
-4
+FO 2000 N° 50
 
-RLN XIV 421
+3
