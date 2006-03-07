@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060101-fr-pdf-a.pdf"
+version: "2006-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060308-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 10 janvier 2006)
+du 7 décembre 1998 (Etat le 7 mars 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
@@ -747,7 +747,7 @@ sur les produits agricoles transformés (RO 2005 503), le ch. I de l’O du 10 j
 (RO 2005 2533), le ch. 2 de l’annexe à l’O du 23 nov. 2005 sur la modification du tarif
 des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes législatifs
 traitant du sucre candi (RO 2005 5447), le ch. II al. 1 de l’O du 23 nov. 2005
-(RO 2005 5539) et le ch. I de l'O de l'OFAG du 21 déc. 2005 (RO 2006 7).
+(RO 2005 5539) et le ch. I de l’O de l’OFAG du 21 déc. 2005 (RO 2006 7).
 
 916.01
 
@@ -5391,9 +5391,8 @@ le ch. 5 de l’annexe à l’O du 22 déc. 2004 sur la modification du tarif de
 à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en relation avec l’accord
 du 26 octobre 2004 entre la Suisse et la CE sur les produits agricoles transformés
 (RO 2005 503), le ch. I de l’O du 10 juin 2005 (RO 2005 2533), le ch. I de l’O de
-l’OFAG du 27 sept. 2005 (RO 2005 4697), le ch. I de l’O du DFE du 2 nov. 2005
-(RO 2005 4987) et le ch. II al. 1 de l’O du 23 nov. 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 5539).
+l’OFAG du 27 sept. 2005 (RO 2005 4697), le ch. II al. 1 de l’O du 23 nov. 2005
+(RO 2005 5539) et le ch. I de l'O du DFE du 1er mars 2006 (RO 2006 803).
 
 41
 
@@ -5421,15 +5420,21 @@ Contingent tarifaire
 [1]
 
 04
+
+Le contingent tarifaire No 04 est subdivisé
+
 04.1
 04.2
 
-Le contingent tarifaire No 04 est subdivisé
 comme suit:
 Animaux de l’espèce ovine
-0104.1010
 Animaux de l’espèce caprine
+
+0104.1010
 .2010
+
+500
+100
 
 12
 
@@ -5437,8 +5442,6 @@ Semences de taureaux
 
 0511.1010
 
-500
-100
 (doses)
 800 000
 
@@ -5471,8 +5474,8 @@ Animaux de boucherie, viande des
 animaux des espèces bovine, chevaline,
 ovine et caprine, nourris principalement
 à base de fourrages grossiers:
-Viande séchée à l’air
 0210. 2010
+Viande séchée à l’air
 Compris dans le contingent préférentiel
 o
 n 102 de 200 t selon l’O du 8 mars 2002
@@ -5609,6 +5612,7 @@ Autres
 1091
 2011
 2091
+3011
 
 300
 
@@ -5639,7 +5643,6 @@ Contingent tarifaire
 
 [1]
 
-3011
 3091
 0204. 1010
 2110
@@ -5830,6 +5833,7 @@ en conserves et abats de volaille
 3311
 3391
 3511
+3591
 
 50 698
 42 200
@@ -5858,7 +5862,6 @@ Contingent tarifaire
 
 [1]
 
-3591
 3691
 0210. 9931
 9941
@@ -5945,6 +5948,7 @@ Divers produits laitiers
 0403. 1091
 9041
 9051
+9091
 
 200
 [5]
@@ -5981,7 +5985,6 @@ contingent
 tarifaire (t)
 [1]
 
-9091
 0404. 9081
 0405. 2010
 07.4
@@ -6056,6 +6059,7 @@ ex
 4089
 9011
 9019
+9021
 
 [6]
 1 100
@@ -6095,7 +6099,6 @@ contingent
 tarifaire (t)
 [1]
 
-9021
 9031
 9039
 9051
@@ -6248,26 +6251,28 @@ terre et produits à base de pommes de terre, dont:
 Pommes de terre, y compris plants de pommes de
 terre
 Augmentation temporaire du contingent tarifaire
-pour 200540
+pour 200640
 Produits à base de pommes de terre
 
-0701.1010
+0701. 1010
 9010
-0701.1010
+0701. 9010
 
 18 250
 
-0710.1010
+0710. 1010
 9021
-0712.9021
-1105.1011
+0712. 9021
+1105. 1011
 2011
-2001.9031
-2004.1011
-1091
+2001. 9031
+2004. 1012
+1013
+1092
+1093
 9028
 9051
-2005.2021
+2005. 2021
 2022
 2092
 2093
@@ -6280,14 +6285,14 @@ Produits à base de pommes de terre
 14.1.1
 14.2
 
-600
+5 000
 
 [1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
 gras
 
 40
 
-Valable à partir du 14 nov. 2005
+valable à partir du 8 mars 2006
 
 49
 
@@ -6445,6 +6450,8 @@ tarifaire
 9051
 9060
 9061
+ex
+9090
 
 51
 
@@ -6462,11 +6469,6 @@ Numéro(s)
 du tarif
 [1]
 
-ex
-
-52
-
-9090
 0707. 0010
 0011
 0020
@@ -6520,6 +6522,9 @@ ex
 9041
 9050
 9051
+9060
+
+52
 
 Contingent
 tarifaire
@@ -6545,7 +6550,6 @@ tarifaire
 (en tonnes)
 [1]
 
-9060
 9061
 9070
 9071

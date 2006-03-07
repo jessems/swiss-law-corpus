@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060101-de-pdf-a.pdf"
+version: "2006-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060308/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060308-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 10. Januar 2006)
+vom 7. Dezember 1998 (Stand am 7. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -5221,9 +5221,9 @@ Anhang Ziff. 5 der V vom 22. Dez. 2004 über die Änderung des Zolltarifs im Anh
 zum Zolltarifgesetz und weitere Erlasse im Zusammenhang mit Abkommen vom
 26. Oktober 2004 zwischen der Schweiz und der EG über landwirtschaftliche
 Verarbeitungserzeugnisse (AS 2005 503), Ziff. I der V vom 10. Juni 2005
-(AS 2005 2533), Ziff. I der V des BLW vom 27. Sept. 2005 (AS 2005 4697), Ziff. I der V
-des EVD vom 2. Nov. 2005 (AS 2005 4987) sowie Ziff. II Abs. 1 der V vom
-23. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5539).
+(AS 2005 2533), Ziff. I der V des BLW vom 27. Sept. 2005 (AS 2005 4697),
+Ziff. II Abs. 1 der V vom 23. Nov. 2005 (AS 2005 5539) sowie Ziff. I der V des EVD
+vom 1. März 2006 (AS 2006 803).
 
 916.01
 
@@ -6086,7 +6086,7 @@ Kartoffeln, inklusive Saatkartoffeln
 
 0701. 1010
 9010
-0701. 1010
+0701. 9010
 
 18 250
 
@@ -6096,8 +6096,10 @@ Kartoffeln, inklusive Saatkartoffeln
 1105. 1011
 2011
 2001. 9031
-2004. 1011
-1091
+2004. 1012
+1013
+1092
+1093
 9028
 9051
 
@@ -6111,12 +6113,12 @@ Kartoffeln, inklusive Saatkartoffeln
 
 48
 
-Vorübergehende Erhöhung des Zollkontingentes für 200540
+Vorübergehende Erhöhung des Zollkontingentes für 200640
 Kartoffelprodukte
 
-gültig ab 14. Nov. 2005
+gültig ab 8. März 2006
 
-600
+5 000
 
 916.01
 
@@ -6153,9 +6155,9 @@ Zollkontingentes
 Nummer des
 Zollkontingentes
 
-15
-
 Erzeugnis
+
+15
 
 Gemüse
 
@@ -6521,6 +6523,12 @@ ex
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 [3] Ohne Produkte zur industriellen Weiterverarbeitung
 
+53
+
+916.01
+
+Landwirtschaft
+
 11. Marktordnung Mostobst und Obstprodukte
 Nummer des
 Zollkontingentes
@@ -6560,34 +6568,6 @@ ex
 2009. 7111
 7121
 7910
-
-244
-
-53
-
-916.01
-
-Landwirtschaft
-
-Nummer des
-Zollkontingentes
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-
-[1]
-
-[1]
-
-[1]
-
-[1]
-
 8028
 8031
 8041
@@ -6597,6 +6577,9 @@ Zollkontingentes
 9051
 9071
 9081
+
+244
+
 2202. 9021
 9051
 9071
@@ -6624,9 +6607,15 @@ autonomes Zollkontingent
 9071
 2206. 0011
 
+[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
+
+54
+
 3100
 
-[1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
+916.01
+
+Agrareinfuhrverordnung
 
 12. Marktordnungen Hartweizen, Brot- und Grobgetreide
 Nummer des
@@ -6663,26 +6652,9 @@ Brotgetreide
 70 000.00
 [2]
 
-54
-
-916.01
-
-Agrareinfuhrverordnung
-
-Nummer des
-Zollkontingentes
-
-Erzeugnis
-
-Tarifnummer(n)
-
-Umfang des
-Zollkontingentes
-(Tonnen)
-[1]
-
 9021
 9051
+
 28
 
 Grobgetreide zur menschlichen
@@ -6741,6 +6713,12 @@ Wein
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 
+55
+
+916.01
+
+Landwirtschaft
+
 14. Zubereitungen der für die Tierfütterung verwendeten Art
 Nummer des
 Zollkontingentes
@@ -6773,12 +6751,6 @@ Ursprungserzeugnisse der EG
 6000
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
-
-55
-
-916.01
-
-Landwirtschaft
 
 15. Marktordnung Kasein
 Nummer des
@@ -7058,15 +7030,3 @@ Warenbezeichnung
 – – Hühner, mit einem Gewicht von nicht mehr als 2000 g
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 23. Juni 2004 (AS 2004 3055).
-
-Agrareinfuhrverordnung
-
-916.01
-
-61
-
-916.01
-
-62
-
-Landwirtschaft
