@@ -3,37 +3,37 @@ jurisdiction: "NE"
 number: "152.100.03"
 title: "Règlement d'organisation du Département de la gestion du territoire"
 lang: "fr"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/55548/fr"
+version: "2006-03-08"
+source: "https://www.lexfind.ch/tolv/55550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10470"
 format: "pdf"
 ---
 
 152.100.03
-5
-juillet
-1993
+8
+mars
+2006
 
-Règlement d'organisation
-du Département de la gestion du territoire
+Règlement
+d'organisation du Département de la gestion du territoire
 
-Tiré à part
-de janvier 1995
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation du Conseil d'Etat, du 22 mars 19831);
-vu l'arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie, du 5 mai 19932);
-sur la proposition du conseiller d'Etat, chef du Département de la gestion
-du territoire,
+vu la loi sur l’organisation du Conseil d’Etat et de l'administration cantonale
+(LCE), du 22 mars 19831);
+vu l’arrêté fixant les attributions et l’organisation des départements et de la
+chancellerie d’Etat, du 25 mai 20052);
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du
+territoire,
 arrête:
 
 Tâches
 
 Article premier Le Département de la gestion du territoire (ci-après: le
-département) assume les tâches dévolues à l'Etat dans le domaine des
-travaux publics, des transports et des communications, de l'énergie, de la
-protection de l'environnement, de la nature et de l'aménagement du
-territoire.
+département) assume les tâches dévolues à l’Etat dans les domaines des
+transports et communications, des travaux publics, de l’énergie, de
+l’aménagement du territoire, de la protection de l’environnement, de la nature,
+des forêts, de la faune, ainsi que dans ceux relatifs au cadastre, au registre
+foncier, aux automobiles, à la navigation, aux bâtiments et au logement.
 
 Organisation
 
@@ -45,22 +45,27 @@ Le département comprend les services suivants:
 
 a) le secrétariat général;
 b) le service des ponts et chaussées;
-c) le service de la protection de l'environnement;
-d) le service de l'énergie;
-e) le service de l'aménagement du territoire;
-f) le service des mensurations cadastrales;
+c) le service de la protection de l’environnement;
+d) le service de l’énergie;
+e) le service de l’aménagement du territoire;
+f) le service du cadastre et de la géomatique;
 g) le service des forêts;
-h) le service de la pêche et de la chasse.
+h) le service de la faune;
+i) le service des bâtiments;
+j) le service des automobiles et de la navigation;
+k) le service du registre foncier.
 2
 
 Les chefs des services se réunissent régulièrement sous la présidence du
 chef du département pour régler les affaires générales du département.
 3
 
-Ils sont en outre convoqués individuellement et régulièrement par le chef
-du département pour régler les affaires spécifiques à chaque service. Le
+Ils sont en outre convoqués individuellement et régulièrement par le chef du
+département pour régler les affaires spécifiques à chaque service. Le
+secrétaire général du département assure la liaison entre le chef du
+département et les services; il participe à ces réunions.
 
-FO 1993 No 53
+FO 2006 No 19
 1)
 RSN 152.100
 2)
@@ -69,274 +74,347 @@ RSN 152.100.0
 1
 
 152.100.03
-secrétaire général du département assure la liaison entre le chef du
-département et les services; il participe à ces réunions.
-Rattachement
+Etablissement
+cantonal
+d’assurance et de
+prévention
 
-Art. 3 Est en outre rattaché au département l'Etablissement cantonal
-d'assurance immobilière.
+Art. 3 Le département procède à l’examen de la gestion de l’établissement
+cantonal d’assurance et de prévention sur la base du budget, des comptes et
+du rapport de gestion que l’établissement adresse chaque année au Conseil
+d’Etat.
 
 Structures et
 compétences
 
 Art. 4 1Les structures et les compétences des services sont fixées par le
-présent arrêté.
+présent règlement.
 2
 
-L'attribution de tâches ou de mandats spéciaux est réservée.
+L’attribution de tâches ou de mandats spéciaux est réservée.
 
-Secrétariat
-général
+Secrétariat général Art. 5
 
-Art. 5 1Le secrétariat général a pour champ d'activité la coordination, la
-gestion, l'information, le contrôle et la supervision de l'ensemble des
-services rattachés au département.
+1
+
+Le secrétariat général a pour champ d’activité la coordination, la
+gestion, l’information, le contrôle et la supervision de l’ensemble des services
+rattachés au département.
+
 2
 
-Il assure le secrétariat du chef du département et gère les dossiers du
-personnel.
-3
-
-Il comprend l'office des transports qui est chargé de la promotion des
-transports publics, de la coordination des différentes entreprises de
-transports concessionnaires (ETC) et qui gère en outre la couverture des
-déficits de ces mêmes entreprises.
-Service des ponts
-et chaussées
+Il assure le secrétariat du chef du département. Il coordonne et contrôle les
+procédures financières et assume les tâches lui incombant pour le
+département en matière de gestion du personnel.
+Office des
+transports
 
 Art. 6
 
 1
 
-Le service des ponts et chaussées a pour tâches:
+L’office des transports est rattaché au secrétariat général.
 
-a) l'étude et la direction de tous les travaux de construction des routes et
-des ponts et autres travaux d'art;
-b) l'entretien ordinaire des routes, ponts et travaux d'art;
-c) l'étude et la direction des travaux d'endiguement, de correction,
-d'entretien des berges et de curage des cours d'eau, les constructions
-et les concessions hydrauliques;
-d) la haute surveillance des routes, des cours d'eau et des rives des lacs;
-e) le contrôle et l'inspection des mines et des carrières exploitées en
-galeries.
+2
+
+Il est chargé de la promotion des transports publics et de la coordination des
+prestations des entreprises de transports.
+3
+
+Il gère en outre l'indemnisation de ces entreprises.
+
+Office du logement Art. 7
+
+1
+
+L’office du logement est rattaché au secrétariat général.
+
+2
+
+Il est chargé du contrôle des loyers des immeubles subventionnés, de l’aide
+fédérale pour l’encouragement à la construction des logements et à l’accès à
+la propriété, des mesures cantonales en matière d’aide au logement et de lutte
+contre la pénurie de logements et de la coordination des procédures
+nécessaires à la construction de logements.
+Service des ponts
+et chaussées
+
+Art. 8
+
+1
+
+Le service des ponts et chaussées a pour tâche:
+
+a) l’étude et la direction de tous les travaux de construction des routes et des
+ponts et autres travaux d’art du réseau routier cantonal;
+b) l’entretien ordinaire des routes, ponts et travaux d’art et leur exploitation;
+c) l’étude et la direction des travaux d’endiguement, de correction, d’entretien
+des berges et de curage des cours d’eau, les constructions et les
+concessions hydrauliques;
+d) la haute surveillance des routes, des cours d’eau et des rives des lacs;
+e) le contrôle et l’inspection des mines et des carrières exploitées en galeries.
 2
 
 Il comprend:
 
-1. la section des affaires générales (informatique, géologie, comptabilité,
-planification);
-2. l'office des routes cantonales;
+a) les services généraux – affaires administratives et techniques (circulation,
+trafic, bruit, signalisation, informatique, géologie, planification, permis de
+construire);
+b) l’office des routes cantonales;
+c) l’office de construction de la route nationale;
+d) l'office de l'entretien avec ses quatre divisions d'entretien et le garage de
+l'Etat;
+
 2
 
 152.100.03
-
-3. l'office de construction de la route nationale;
-4. le bureau de l'économie des eaux;
-5. le bureau des affaires juridiques et des acquisitions de terrains;
-6. le garage de l'Etat.
-3
-
-Le statut du personnel d'entretien et du garage de l'Etat fait l'objet d'un
-règlement spécial.
+e) la section électromécanique;
+f) le bureau de l’économie des eaux;
+g) le bureau des affaires juridiques et des acquisitions de terrains.
 Service de la
 protection de
-l'environnement
+l’environnement
 
-Art. 7 1Le service de la protection de l'environnement est chargé de
-l'application de la législation destinée à protéger l'homme et son milieu
-naturel contre les atteintes nuisibles ou incommodantes.
+Art. 9 1Le service de la protection de l’environnement est chargé de
+l’application de la législation destinée à protéger l’homme et son milieu naturel
+contre les atteintes nuisibles et incommodantes.
 2
 
 Il accomplit, notamment, les tâches suivantes:
 
-a) il étudie et propose les mesures à prendre pour réduire, à titre préventif,
-les atteintes nuisibles ou incommodantes ou pour empêcher celles-ci;
-b) il prend toutes les mesures que la législation fédérale et cantonale place
-dans sa compétence en vue de la protection de l'environnement;
-c) il est habilité à procéder, en tout temps et en tout lieu, à des
-prélèvements et à des analyses d'air, de gaz, de fumée, de bruit, d'eaux
-ou de déchets pouvant causer directement, ou indirectement, des
-pollutions;
-d) il contrôle l'évolution de la qualité des eaux superficielles et
-souterraines, ainsi que celle de l'air et du sol;
-e) il peut requérir le concours des communes pour des tâches de
-surveillance ou d'exécution qui lui incombent, en vertu de la législation
-ou d'une décision de l'autorité fédérale ou cantonale;
-f) il veille à ce que les mesures prises par d'autres services de l'Etat, en
-vertu d'autres lois, soient conformes au but visé par les législations sur
-la protection de l'environnement;
-g) il assure l'information au public en matière de protection de
+a) élaborer, adapter la législation cantonale en matière de protection de l'air,
+des eaux et du sol;
+b) acquérir des informations pertinentes sur l'état du milieu environnemental
+(air, eaux et sol);
+c) veiller à une utilisation du territoire (zones à bâtir), à une utilisation des
+ressources (hydroélectricité, pompage dans nappes, extraction de
+matériaux et de chaleur) et à une réalisation des nouvelles constructions
+respectueuses de la protection de l'environnement;
+d) limiter au mieux les émissions existantes de toutes sortes (notamment
+émissions dans l'air, rejets d'eaux usées, déchets, rayonnement nonionisant, bruit, etc.) et de toutes provenances (en particulier habitat,
+agriculture, industrie, installations fixes, trafic, sites pollués, etc.) pouvant
+porter atteinte à la santé de l'homme et à l'environnement;
+e) prévenir les événements accidentels qui peuvent conduire à des pollutions
+aiguës de l'air, des eaux et du sol; assurer une permanence en vue
+d'assister le chef d'intervention en cas d'événements avec pollution ou
+risque de pollution;
+f) veiller à la mise en place et à l'exploitation de systèmes efficaces pour
+l'adduction, l'évacuation et le traitement des eaux ainsi que pour la gestion
+des déchets;
+g) développer et appliquer des mesures encourageant l'adoption, sur une base
+volontaire, de décisions et d'actions favorables à la protection de
 l'environnement.
-3
+Service de
+l’énergie
 
-Il remplit la fonction de service technique, au sens de l'article 49 de la loi
-3)
-fédérale sur la protection des eaux, du 24 janvier 1991 , ainsi qu'au sens
+Art. 10 1Le service de l’énergie accomplit les tâches que lui confèrent les lois
+sur l’énergie et sur l'approvisionnement en énergie électrique.
+2
 
-3)
+Il a pour champ d’activité:
 
-RSN 814.20
+a) la planification des besoins et de l'offre en énergie;
+b) le contrôle des installations productrices et distributrices d’énergies et des
+gros consommateurs d'énergie;
+c) le contrôle de l'utilisation rationnelle de l'énergie dans le bâtiment et le suivi
+des communes ayant reçu cette délégation de compétence;
+d) la promotion des énergies renouvelables et de l'efficacité énergétique en
+général;
+e) la gestion des éventuels programmes de subventions;
+f) l’information en matière d’énergie.
 
 3
 
 152.100.03
-de l'article 42 de la loi fédérale sur la protection de l'environnement, du 7
-4)
-octobre 1983 .
-Service de
-l'énergie
-
-Art. 8 1Le service de l'énergie accomplit les tâches que lui confère la loi
-sur l'énergie, du 22 octobre 19805).
-2
-
-Il a pour champ d'activité:
-
-a) la planification des besoins en énergie;
-b) le contrôle des installations productrices d'énergie;
-c) la coordination en matière d'utilisation ou d'économie d'énergie;
-d) l'isolation thermique des bâtiments;
-e) l'information en matière d'énergie.
 3
 
-Il est en outre l'autorité chargée de fixer, en cas de litige, les conditions de
-raccordement offertes aux producteurs pour leurs propres besoins, au
-sens des articles 7, alinéa 5, de l'arrêté fédéral sur l'énergie (AE), du 14
-décembre 19906), et 16, alinéa 2, de l'ordonnance sur l'énergie (OEn), du
-22 janvier 19927).
+Il remplit en outre la fonction d'office cantonal de certification, selon le contrat
+de licence pour l'utilisation du label de qualité MINERGIE, conclu avec
+l'association MINERGIE.
+4
+
+Il est l’autorité chargée, en cas de litige, de fixer les conditions de
+raccordement des producteurs indépendants, dans le cadre de la législation
+fédérale sur l’énergie.
 Service de
-Art. 9
-l'aménagement du
+l’aménagement du
 territoire
+
+Art. 11
 
 1
 
-Le service de l'aménagement du territoire a pour champ d'activité:
+Le service de l’aménagement du territoire a pour champ d’activité:
 
-a) l'élaboration, la gestion et la révision des plans directeurs cantonaux;
-b) l'application de la législation en matière d'aménagement du territoire et
-l'information;
-c) la direction de la communauté de travail pour l'aménagement du
-territoire (CTAT).
+a) l’élaboration, la gestion et la révision des plans directeurs cantonaux;
+b) l’application de la législation en matière d’aménagement du territoire et
+l’information;
+c) la direction de la communauté de travail pour l’aménagement du territoire
+(CTAT).
 2
 
-Il comprend le bureau des permis de construire qui a pour champ
-d'activité:
+Il comprend le bureau des permis de construire qui a pour champ d’activité:
+
 a) la mise en circulation des dossiers de permis de construire dans les
 services concernés;
-b) la synthèse et la communication de ces préavis dans la procédure
-d'octroi des permis de construction.
-Service des
-mensurations
-cadastrales
+b) la synthèse et la communication de ces préavis dans la procédure d’octroi
+des permis de construire.
+Service du
+cadastre et de la
+géomatique
 
-Art. 10 Le service des mensurations cadastrales est chargé de:
+Art. 12 Le service du cadastre et de la géomatique est chargé de:
+a) gérer et vérifier les éléments de la mensuration officielle et d’en assurer la
+mise à jour;
+b) veiller à leur amélioration et à leur renouvellement, conformément aux
+prescriptions fédérales;
+c) établir un programme de nouvelles mensurations et de renouvellement et
+d’en surveiller l’exécution;
+d) définir les options cantonales sur le contenu de la mensuration officielle;
+e) assurer la coordination entre la mensuration officielle et les autres projets
+de mensuration du canton;
+f) conseiller les services de l’administration cantonale ainsi que les communes
+lors de l’acquisition d’informations sur le territoire;
+g) contribuer à la constitution du Système d’Information du territoire
+neuchâtelois (SITN) en mettant en œuvre l’infrastructure organisationnelle
+et technique.
 
-4)
-5)
-6)
-7)
+Service des forêts
+
+Art.13
+
+1
+
+Le service des forêts a pour champ d’activité:
+
+a) l’examen des questions liées à la forêt et à l’utilisation du bois indigène;
+b) la protection de la forêt;
+c) le traitement sylvicultural;
+d) l’aménagement et la gestion des forêts publiques;
+e) la formation, la vulgarisation et l’information forestières;
+f) l’appui aux propriétaires publics et privés ainsi que l’économie forestière;
+g) la gestion des forêts de l’Etat;
+h) les tâches de protection de la nature.
+2
+
+Sont subordonnés au service des forêts, les arrondissements forestiers.
 
 4
 
-RSN 814.01
-RLN VII 904; actuellement L du 18 juin 2001 (RSN 740.1)
-RS 730.0
-RS 730.01
-
 152.100.03
-a) gérer et vérifier les éléments de la mensuration officielle et d'en
-assumer la mise à jour;
-b) veiller à leur amélioration et à leur renouvellement, conformément aux
-prescriptions fédérales;
-c) établir un programme de nouvelles mensurations et de renouvellement
-et d'en surveiller l'exécution;
-d) définir les options cantonales sur le contenu de la mensuration officielle;
-e) assurer la coordination entre la mensuration officielle et les autres
-projets de mensuration du canton;
-f) conseiller les services de l'administration cantonale ainsi que les
-communes lors de l'acquisition d'informations sur le territoire.
-Service des forêts
+3
 
-Art. 118)
+Est rattaché au service des forêts, l’office de la conservation de la nature, qui
+est l’organe cantonal d’exécution institué par la loi sur la protection de la
+nature, du 22 juin 19943), et qui a notamment pour champ d’activité:
+a) l’examen des questions liées à la protection de la nature;
+b) la surveillance et la gestion des milieux naturels d’importance nationale et
+régionale;
+c) la liaison avec les autorités communales pour les objets d’importance
+locale;
+d) la liaison avec les organisations privées intéressées à la protection de la
+nature;
+e) la formation et l’information;
+f) la gestion des conventions d’occupation du domaine de l’Etat sur les rives
+des lacs et des cours d’eau.
+Service de la
+faune
+
+Art. 14 Le service de la faune a pour champ d’activité:
+a) la gestion de la faune aquatique et terrestre;
+b) l’organisation de la pêche et de la chasse;
+c) l’exploitation des piscicultures de l’Etat;
+d) des tâches particulières dans le domaine de la protection de la nature et de
+l’environnement;
+e) la surveillance des réserves naturelles;
+f) la gestion des zones protégées au niveau fédéral: districts francs et
+réserves d’oiseaux et de migrateurs d’importance internationale et
+nationale.
+
+Service des
+bâtiments
+
+Art. 15
 
 1
 
-Le service des forêts a pour champ d'activité:
+Le service des bâtiments a pour tâche:
 
-a) la conservation de la forêt;
-b) le traitement sylvicole;
-c) l'aménagement forestier;
-d) les travaux d'améliorations foncières de nature forestière;
-e) la gestion des forêts de l'Etat;
-f) la direction de la section du bois de l'office de l'approvisionnement
-économique;
-g) des tâches particulières dans le domaine de la protection de la nature et
-de l'environnement.
+a) la construction, l’entretien et la réparation des bâtiments appartenant à
+l’Etat;
+b) l’organisation et l’aménagement des locaux destinés à l’administration
+cantonale ainsi que l’achat et l’entretien du mobilier;
+c) la direction des services et du personnel de conciergerie.
 2
 
-Est rattaché au service des forêts l'office de la conservation de la nature,
-qui est l'organe cantonal d'exécution institué par la loi sur la protection de
-la nature, du 22 juin 1994, et qui a notamment pour champ d'activité:
-a) l'examen des questions liées à la protection de la nature;
-b) la surveillance et la gestion des réserves naturelles, des biotopes et des
-rives sauvages;
-c) la liaison avec les organisations privées intéressées à la protection de la
-nature.
-8)
+Il tient le registre neuchâtelois des architectes et ingénieurs.
 
-o
+Service des
+automobiles et de
+la navigation
 
-Teneur selon R du 21 décembre 1994 (FO 1994 N 100)
+Art. 16 Le service des automobiles et de la navigation accomplit les tâches
+qui lui sont attribuées:
+a) par la loi d’introduction des prescriptions fédérales sur la circulation routière,
+du 1er octobre 19684);
+b) par la loi d’introduction de la législation fédérale en matière de navigation
+intérieure, du 14 octobre 19865).
+
+3)
+4)
+5)
+
+RSN 461.10
+RSN 761.10
+RSN 766.10
 
 5
 
 152.100.03
+Service du registre Art. 17
+foncier
+
+1
+
+Le service du registre foncier veille à la bonne gestion des droits du
+registre foncier, à la conservation des pièces justificatives, conformément aux
+prescriptions légales et exerce la surveillance des offices du registre foncier.
+
+2
+
+Il dirige l’introduction du registre foncier fédéral.
 
 3
 
-L'office de la conservation de la nature est en outre chargé de l'application
-du décret concernant la protection des biotopes, du 19 novembre 19699).
-Service de la
-pêche et de la
-chasse
+Il exécute, dans les syndicats d’améliorations foncières, les tâches en relation
+avec le registre foncier, à l’exclusion de toute autre tâche, notamment
+comptable.
+4
 
-Art. 12 Le service de la pêche et de la chasse a pour champ d'activité:
-a) la gestion de la faune aquatique et terrestre;
-b) l'organisation de la pêche et de la chasse;
-c) l'exploitation des piscicultures de l'Etat;
-d) des tâches particulières dans le domaine de la protection de la nature et
-de l'environnement.
+Il est chargé du report des servitudes et mentions en cas de mutations
+cadastrales.
+5
 
+Il assume le secrétariat de la commission cantonale pour la sanction
+d’acquisitions immobilières par des personnes à l’étranger (COMACQ) et de la
+commission pour la mise en vente d’appartements loués (CVAL).
 Abrogation
 
-Art. 13 Sont abrogés:
-a) le règlement concernant les attributions et le fonctionnement du
-Département des travaux publics, du 28 juin 198210);
-b) l'arrêté désignant l'autorité compétente en vertu des articles 7, alinéa 5,
-de l'arrêté fédéral sur l'énergie (AE) et 16, alinéa 2, de l'ordonnance sur
-11)
-l'énergie (OEn), du 16 septembre 1992 ;
-c) l'arrêté concernant la protection des biotopes, du 3 décembre 197112).
+Art. 18 Le règlement d’organisation du Département de la gestion du
+territoire, du 5 juillet 19936), est abrogé.
 
 Dispositions
 finales
 
-Art. 14 1Le département est chargé de l'application du présent arrêté qui
-entre immédiatement en vigueur.
+Art.19 1Le département est chargé de l’application du présent règlement qui
+entre en vigueur immédiatement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
-
-RSN 461.21
-RLN VIII 326
-11)
-RLN XVI 518
-12)
-RLN IV 709
-10)
+6)
 
 6
+
+FO 1993 N° 53
