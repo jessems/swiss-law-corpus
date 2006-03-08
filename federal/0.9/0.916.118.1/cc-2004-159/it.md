@@ -4,8 +4,8 @@ sr: "0.916.118.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/159"
 title: "Accordo internazionale del 2001 sul cacao del 2 marzo 2001 (con allegati)"
 lang: "it"
-version: "2005-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20051102/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20051102-it-pdf-a.pdf"
+version: "2006-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/159/20060309/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-159-20060309-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,8 +18,9 @@ Concluso a Ginevra il 2 marzo 2001
 Approvato dall’Assemblea federale il 19 marzo 20032
 Ratificato dalla Svizzera con strumento depositato il 3 giugno 2003
 Entrato in vigore per la Svizzera a titolo provvisorio il 1° ottobre 2003
+Entrato in vigore per la Svizzera a titolo definitivo il 2 novembre 20053
 
-(Stato 9 marzo 2004)
+(Stato 6 giugno 2006)
 
 Capitolo I
 Obiettivi
@@ -63,6 +64,8 @@ Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. fr
 presente Raccolta.
 2
 RU 2004 1309
+3
+RU 2006 2169
 
 1
 
@@ -127,8 +130,7 @@ cacao che entra nel territorio doganale di un Paese, rimanendo inteso che, ai
 sensi di queste definizioni, qualora un membro comprenda più di un territorio doganale, per territorio doganale devono intendersi tutti i territori doganali di detto membro;
 
 10. per cacao fine («fine» o «flavour») s’intende il cacao il cui sapore e colore
-sono ritenuti eccezionali, prodotto nei Paesi elencati nell’allegato C del
-presente Accordo;
+sono ritenuti eccezionali, prodotto nei Paesi elencati nell’allegato C del presente Accordo;
 11. per Paese importatore o membro importatore si intendono, rispettivamente,
 un Paese o un membro le cui importazioni di cacao, convertite in equivalente
 cacao in grani, superano le esportazioni;
@@ -144,10 +146,8 @@ Cacao - Acc. del 2001
 cui all’articolo 5;
 14. per settore privato si intendono tutti gli operatori del settore privato le cui
 principali attività rientrano nel settore del cacao, compresi gli agricoltori, i
-commercianti, i trasformatori, i fabbricanti e gli istituti di ricerca. Nel
-quadro del presente Accordo, il settore privato comprende anche le aziende,
-gli organismi e gli istituti pubblici che, in alcuni Paesi, esercitano funzioni
-abitualmente svolte da operatori privati in altri Paesi;
+commercianti, i trasformatori, i fabbricanti e gli istituti di ricerca. Nel quadro del presente Accordo, il settore privato comprende anche le aziende, gli
+organismi e gli istituti pubblici che, in alcuni Paesi, esercitano funzioni abitualmente svolte da operatori privati in altri Paesi;
 15. per Paese produttore s’intende un Paese che produce cacao in quantitativi
 commercialmente rilevanti;
 16. per maggioranza semplice ripartita s’intende la maggioranza dei voti dei
@@ -215,10 +215,10 @@ Istituzione, sede e struttura dell’Organizzazione internazionale
 del cacao
 
 1. L’Organizzazione internazionale del cacao, istituita dall’Accordo internazionale
-sul cacao del 19723, continua a esistere. Essa provvede all’attuazione delle disposizioni del presente Accordo e ne controlla l’applicazione.
+sul cacao del 19724, continua a esistere. Essa provvede all’attuazione delle disposizioni del presente Accordo e ne controlla l’applicazione.
 2. L’Organizzazione esplica le sue funzioni attraverso:
 
-3
+4
 
 4
 
@@ -243,9 +243,7 @@ Composizione del Consiglio internazionale del cacao
 
 1. L’autorità suprema dell’Organizzazione è il Consiglio internazionale del cacao,
 composto da tutti i membri dell’Organizzazione.
-2. Ogni membro è rappresentato nel Consiglio da un rappresentante e, se lo desidera,
-da uno o più supplenti. Ogni membro, inoltre, può far assistere il suo rappresentante
-o i suoi supplenti da uno o più consiglieri.
+2. Ogni membro è rappresentato nel Consiglio da un rappresentante e, se lo desidera, da uno o più supplenti. Ogni membro, inoltre, può far assistere il suo rappresentante o i suoi supplenti da uno o più consiglieri.
 Art. 7
 
 Poteri e funzioni del Consiglio
@@ -270,8 +268,7 @@ approvazione del bilancio amministrativo e fissazione dei contributi conformemen
 
 c)
 
-revisione dell’elenco dei produttori di cacao fine («fine» o «flavour»)
-conformemente all’articolo 46;
+revisione dell’elenco dei produttori di cacao fine («fine» o «flavour») conformemente all’articolo 46;
 
 d)
 
@@ -327,9 +324,8 @@ secondo Vicepresidente che non sono retribuiti dall’Organizzazione.
 membri esportatori o tra i rappresentanti dei membri importatori, mentre il secondo
 Vicepresidente viene eletto tra i rappresentanti dell’altra categoria. Le due categorie
 si alternano ogni anno cacao.
-3. In caso di assenza temporanea e simultanea del Presidente e dei due Vicepresidenti, o in caso di assenza permanente di uno o più di essi, il Consiglio può eleggere, tra
-i rappresentanti dei membri esportatori o tra i rappresentanti dei membri importatori,
-nuovi titolari di queste funzioni, temporanei o permanenti a seconda dei casi.
+3. In caso di assenza temporanea e simultanea del Presidente e dei due Vicepresidenti, o in caso di assenza permanente di uno o più di essi, il Consiglio può eleggere,
+tra i rappresentanti dei membri esportatori o tra i rappresentanti dei membri importatori, nuovi titolari di queste funzioni, temporanei o permanenti a seconda dei casi.
 4. Né il Presidente né gli altri membri dell’Ufficio che presiedono una riunione del
 Consiglio prendono parte alla votazione. I supplenti possono esercitare il diritto di
 voto dei membri che rappresentano.
@@ -356,8 +352,7 @@ d)
 
 dal Direttore esecutivo, ai fini degli articoli 23 e 60.
 
-3. Le sessioni del Consiglio vengono annunciate con un anticipo di almeno 30 giorni
-civili, salvo nei casi urgenti.
+3. Le sessioni del Consiglio vengono annunciate con un anticipo di almeno 30 giorni civili, salvo nei casi urgenti.
 4. Le sessioni si svolgono presso la sede dell’Organizzazione, a meno che il Consiglio non decida diversamente con votazione speciale. Se il Consiglio si riunisce, su
 invito di un membro, in un luogo diverso dalla sede dell’Organizzazione, le spese
 supplementari che ne derivano sono a carico del membro suddetto.
@@ -389,8 +384,8 @@ Paesi importatori. A tal fine, le importazioni vengono calcolate sommando alle
 importazioni nette di cacao in grani le importazioni lorde di prodotti derivati dal
 cacao, convertite in equivalente cacao in grani per mezzo dei coefficienti di conversione di cui all’articolo 41.
 4. Se, per un motivo qualunque, sorgono difficoltà nella determinazione o nell’aggiornamento della base statistica per il calcolo dei voti conformemente alle disposizioni dei paragrafi 2 e 3 del presente articolo, il Consiglio può decidere, con votazione speciale, di adottare un’altra base statistica per il calcolo dei voti.
-5. Nessun membro può detenere più di 400 voti. I voti superiori a questa cifra risultanti dai calcoli di cui ai paragrafi 2, 3 e 4 del presente articolo vengono ridistribuiti
-tra gli altri membri secondo le disposizioni dei suddetti paragrafi.
+5. Nessun membro può detenere più di 400 voti. I voti superiori a questa cifra
+risultanti dai calcoli di cui ai paragrafi 2, 3 e 4 del presente articolo vengono ridistribuiti tra gli altri membri secondo le disposizioni dei suddetti paragrafi.
 6. Quando viene modificata la composizione dell’Organizzazione o quando il diritto
 di voto di un membro è sospeso o ripristinato in applicazione di una disposizione del
 presente Accordo, il Consiglio procede ad una nuova ripartizione dei voti conformemente al presente articolo.
@@ -454,12 +449,12 @@ Art. 13
 
 Cooperazione con altre organizzazioni
 
-1. Il Consiglio prende tutte le disposizioni necessarie per procedere a consultazioni o
-cooperare con l’Organizzazione delle Nazioni Unite e con i suoi organi, segnatamente la Conferenza delle Nazioni Unite per il commercio e lo sviluppo,
+1. Il Consiglio prende tutte le disposizioni necessarie per procedere a consultazioni
+o cooperare con l’Organizzazione delle Nazioni Unite e con i suoi organi, segnatamente la Conferenza delle Nazioni Unite per il commercio e lo sviluppo,
 l’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura e le altre
 istituzioni specializzate delle Nazioni Unite nonché con le organizzazioni intergovernative appropriate.
-2. Considerato il ruolo particolare assegnato alla Conferenza delle Nazioni Unite per
-il commercio e lo sviluppo nel commercio internazionale dei prodotti di base, il
+2. Considerato il ruolo particolare assegnato alla Conferenza delle Nazioni Unite
+per il commercio e lo sviluppo nel commercio internazionale dei prodotti di base, il
 Consiglio tiene questa organizzazione sufficientemente informata delle sue attività e
 dei suoi programmi di lavoro.
 
@@ -524,8 +519,8 @@ Art. 17
 
 Procedura di votazione e decisioni del Comitato esecutivo
 
-1. Ciascun membro del Comitato esecutivo è autorizzato a disporre, per la votazione,
-del numero di voti assegnatogli a norma dell’articolo 16; nessun membro del Comitato esecutivo può dividere i suoi voti.
+1. Ciascun membro del Comitato esecutivo è autorizzato a disporre, per la votazione, del numero di voti assegnatogli a norma dell’articolo 16; nessun membro del
+Comitato esecutivo può dividere i suoi voti.
 2. Fatte salve le disposizioni del paragrafo 1 del presente articolo, previa notifica
 scritta al Presidente, ciascun membro esportatore o importatore che non sia membro
 del Comitato esecutivo e che non abbia dato i suoi voti, conformemente all’articolo 16 paragrafo 2, ad uno qualsiasi dei membri eletti può autorizzare un altro
@@ -534,12 +529,10 @@ rappresentare i suoi interessi e a utilizzare i suoi voti nel Comitato esecutivo
 3. In qualsiasi anno cacao un membro può, previa consultazione con il membro del
 Comitato esecutivo per il quale ha votato conformemente all’articolo 16, ritirare i
 suoi voti a quest’ultimo. I voti ritirati possono essere dati a un altro membro esportatore o importatore del Comitato esecutivo, ma non possono venirgli tolti per il resto
-dell’anno cacao. Il membro del Comitato esecutivo a cui sono stati tolti i voti
-conserva tuttavia il seggio nel Comitato esecutivo per il resto dell’anno cacao. Tutte
-le decisioni prese in applicazione delle disposizioni del presente paragrafo diventano
+dell’anno cacao. Il membro del Comitato esecutivo a cui sono stati tolti i voti conserva tuttavia il seggio nel Comitato esecutivo per il resto dell’anno cacao. Tutte le
+decisioni prese in applicazione delle disposizioni del presente paragrafo diventano
 effettive dopo che il Presidente ne è stato informato per scritto.
-4. La maggioranza richiesta per le decisioni del Comitato esecutivo è quella richiesta
-per le decisioni del Consiglio.
+4. La maggioranza richiesta per le decisioni del Comitato esecutivo è quella richiesta per le decisioni del Consiglio.
 5. Ogni membro ha il diritto di adire il Consiglio per qualsiasi decisione del Comitato esecutivo. Il Consiglio stabilisce nel suo regolamento interno le condizioni alle
 quali è possibile questo ricorso.
 Art. 18
@@ -572,8 +565,7 @@ Cacao - Acc. del 2001
 
 d)
 
-segue l’esecuzione del bilancio e analizza, in particolare, le entrate e le
-spese;
+segue l’esecuzione del bilancio e analizza, in particolare, le entrate e le spese;
 
 e)
 
@@ -581,8 +573,7 @@ assiste il Consiglio per la nomina del Direttore esecutivo e degli alti funziona
 
 f)
 
-approva i progetti destinati a essere finanziati dal Fondo comune per i
-prodotti di base e da altri organismi donatori tra le sessioni del Consiglio.
+approva i progetti destinati a essere finanziati dal Fondo comune per i prodotti di base e da altri organismi donatori tra le sessioni del Consiglio.
 
 Art. 19
 
@@ -616,10 +607,8 @@ stabilisce le regole di selezione dei candidati e le condizioni di assunzione de
 2. Il Direttore esecutivo è il più alto funzionario dell’Organizzazione; egli è responsabile dinanzi al Consiglio della gestione e del funzionamento del presente Accordo
 conformemente alle decisioni del Consiglio stesso.
 3. Il personale dell’Organizzazione è responsabile dinanzi al Direttore esecutivo.
-4. Il Direttore esecutivo nomina il personale conformemente al regolamento adottato
-dal Consiglio in base ai regolamenti che si applicano al personale di organizzazioni
-intergovernative analoghe. Nei limiti del possibile, i funzionari vengono scelti tra i
-cittadini dei membri esportatori e importatori.
+4. Il Direttore esecutivo nomina il personale conformemente al regolamento adottato dal Consiglio in base ai regolamenti che si applicano al personale di organizzazioni intergovernative analoghe. Nei limiti del possibile, i funzionari vengono scelti
+tra i cittadini dei membri esportatori e importatori.
 
 11
 
@@ -648,8 +637,7 @@ dall’Organizzazione nel corso del nuovo anno cacao. Esso è attuato dal Dirett
 esecutivo.
 2. Nel corso della sua ultima riunione prima della fine di ciascun anno cacao, il
 Comitato esecutivo valuta l’applicazione del programma di lavoro dell’anno in
-corso, basandosi su un rapporto del Direttore esecutivo. Il Comitato esecutivo
-presenta le proprie conclusioni al Consiglio.
+corso, basandosi su un rapporto del Direttore esecutivo. Il Comitato esecutivo presenta le proprie conclusioni al Consiglio.
 3. In occasione della sua prima riunione in applicazione del presente Accordo, il
 Consiglio, su raccomandazione del Comitato esecutivo, adotta un elenco di priorità
 per la durata dell’Accordo, tenuto conto degli obiettivi dello stesso. Tale elenco
@@ -678,9 +666,8 @@ Cacao - Acc. del 2001
 sede concluso il 26 marzo 1975 a Londra tra il Governo del Regno Unito di Gran
 Bretagna e d’Irlanda del Nord (di seguito denominato «Governo ospitante») e
 l’Organizzazione internazionale del cacao, con le modifiche eventualmente necessarie per il buon funzionamento del presente Accordo.
-3. Se la sede dell’Organizzazione viene trasferita in un altro Paese, il nuovo Governo
-ospitante conclude quanto prima con l’Organizzazione un accordo relativo alla sede,
-che deve essere approvato dal Consiglio.
+3. Se la sede dell’Organizzazione viene trasferita in un altro Paese, il nuovo Governo ospitante conclude quanto prima con l’Organizzazione un accordo relativo alla
+sede, che deve essere approvato dal Consiglio.
 4. L’Accordo relativo alla sede di cui al paragrafo 2 del presente articolo è indipendente dal presente Accordo. Esso cessa tuttavia di applicarsi:
 a)
 
@@ -695,8 +682,8 @@ c)
 
 se l’Organizzazione cessa di esistere.
 
-5. L’Organizzazione può concludere con uno o più altri membri accordi riguardanti i
-privilegi e le immunità eventualmente necessari per il buon funzionamento del
+5. L’Organizzazione può concludere con uno o più altri membri accordi riguardanti
+i privilegi e le immunità eventualmente necessari per il buon funzionamento del
 presente Accordo; tali accordi devono essere approvati dal Consiglio.
 
 Capitolo VI
@@ -748,8 +735,9 @@ dell’eventuale sospensione dei diritti di voto di un membro né della nuova ri
 3. Il Consiglio fissa il contributo iniziale di ogni membro che aderisce all’Organizzazione dopo l’entrata in vigore del presente Accordo in base al numero di voti
 assegnatogli e alla frazione non utilizzata dell’esercizio in corso; i contributi fissati
 per gli altri membri per l’esercizio in corso rimangono invariati.
-4. Se il presente Accordo entra in vigore prima dell’inizio del primo esercizio intero,
-il Consiglio adotta, nella sua prima sessione, un bilancio amministrativo per il periodo che va fino all’inizio di questo primo esercizio intero.
+4. Se il presente Accordo entra in vigore prima dell’inizio del primo esercizio
+intero, il Consiglio adotta, nella sua prima sessione, un bilancio amministrativo per il
+periodo che va fino all’inizio di questo primo esercizio intero.
 Art. 26
 
 Versamento dei contributi al bilancio amministrativo
@@ -766,8 +754,7 @@ di effettuare al più presto il pagamento. Se, trascorsi due mesi dalla data del
 dal diritto di voto al Consiglio e al Comitato esecutivo fino al versamento integrale
 del contributo, a meno che il Consiglio non decida altrimenti.
 4. Un membro i cui diritti di voto siano stati sospesi conformemente al paragrafo 3
-del presente articolo non può essere privato di altri diritti né dispensato dagli obblighi che gli impone il presente Accordo, a meno che il Consiglio non decida
-altrimenti con votazione speciale. Il membro è comunque tenuto a versare il suo
+del presente articolo non può essere privato di altri diritti né dispensato dagli obblighi che gli impone il presente Accordo, a meno che il Consiglio non decida altrimenti con votazione speciale. Il membro è comunque tenuto a versare il suo contri-
 
 14
 
@@ -775,8 +762,7 @@ Cacao - Acc. del 2001
 
 0.916.118.1
 
-contributo e ad adempiere a tutti gli altri obblighi finanziari derivanti dal presente
-Accordo.
+buto e ad adempiere a tutti gli altri obblighi finanziari derivanti dal presente Accordo.
 5. Il Consiglio riconsidera la questione della partecipazione di qualsiasi membro in
 ritardo di due anni nel pagamento dei contributi e può decidere, con votazione
 speciale, di revocargli i diritti conferiti dalla qualità di membro e/o di non prenderlo
@@ -789,15 +775,16 @@ Art. 27
 
 Verifica e pubblicazione dei conti
 
-1. Prima possibile, e comunque entro sei mesi dalla chiusura di ogni esercizio finanziario, si procede alla verifica dell’estratto conto dell’Organizzazione per tale esercizio e del bilancio di chiusura a titolo dei conti di cui all’articolo 23. La verifica viene
-effettuata da un revisore dei conti indipendente di provata competenza, in collaborazione con due revisori qualificati dei governi membri, che rappresentano rispettivamente i membri esportatori e i membri importatori e sono eletti dal Consiglio per
-ogni esercizio. I revisori dei governi membri non sono retribuiti dall’Organizzazione
-per le loro prestazioni professionali. L’Organizzazione può tuttavia rimborsare,
-secondo le modalità e le condizioni previste dal Consiglio, le spese di viaggio e di
-trasferta.
+1. Prima possibile, e comunque entro sei mesi dalla chiusura di ogni esercizio
+finanziario, si procede alla verifica dell’estratto conto dell’Organizzazione per tale
+esercizio e del bilancio di chiusura a titolo dei conti di cui all’articolo 23. La verifica
+viene effettuata da un revisore dei conti indipendente di provata competenza, in
+collaborazione con due revisori qualificati dei governi membri, che rappresentano
+rispettivamente i membri esportatori e i membri importatori e sono eletti dal Consiglio per ogni esercizio. I revisori dei governi membri non sono retribuiti dall’Organizzazione per le loro prestazioni professionali. L’Organizzazione può tuttavia
+rimborsare, secondo le modalità e le condizioni previste dal Consiglio, le spese di
+viaggio e di trasferta.
 2. Le condizioni di assunzione del revisore indipendente di provata competenza
-nonché le intenzioni e gli obiettivi della verifica sono definiti nel regolamento finanziario dell’Organizzazione. L’estratto conto e il bilancio consuntivo verificati
-vengono sottoposti al Consiglio per approvazione nella sessione ordinaria successiva.
+nonché le intenzioni e gli obiettivi della verifica sono definiti nel regolamento finanziario dell’Organizzazione. L’estratto conto e il bilancio consuntivo verificati vengono sottoposti al Consiglio per approvazione nella sessione ordinaria successiva.
 3. Viene pubblicata una sintesi dei conti e del bilancio verificati.
 Art. 28
 
@@ -810,10 +797,12 @@ prodotti di base al fine di contribuire alla preparazione e al finanziamento dei
 nonché con istituti di finanziamento multilaterali e bilaterali al fine di ottenere il
 finanziamento dei programmi e dei progetti che rivestono interesse per l’economia
 del cacao, a seconda delle necessità.
-3. In nessun caso, l’Organizzazione assume obblighi finanziari legati ai progetti, né a
-nome proprio né a nome dei suoi membri. Nessun membro dell’Organizzazione può
-essere considerato responsabile, in virtù della sua appartenenza alla stessa, di debiti
-contratti o prestiti concessi da un altro membro o da qualsiasi altro organo in relazione a tali progetti.
+3. In nessun caso, l’Organizzazione assume obblighi finanziari legati ai progetti, né
+a nome proprio né a nome dei suoi membri. Nessun membro dell’Organizzazione
+può essere considerato responsabile, in virtù della sua appartenenza alla stessa, di
+debiti contratti o prestiti concessi da un altro membro o da qualsiasi altro organo in
+relazione a tali progetti.
+
 15
 
 0.916.118.1
@@ -888,8 +877,7 @@ attività.
 6. Il Presidente della Commissione viene scelto tra i membri della Commissione. La
 presidenza viene assunta alternativamente, per una durata corrispondente a due anni
 cacao, dai Paesi esportatori e dai Paesi importatori.
-7. Una volta costituita, la Commissione consultiva elabora norme proprie e le
-raccomanda al Consiglio affinché le adotti.
+7. Una volta costituita, la Commissione consultiva elabora norme proprie e le raccomanda al Consiglio affinché le adotti.
 Art. 32
 
 Mandato della Commissione consultiva sull’economia mondiale
@@ -923,7 +911,9 @@ Art. 33
 Riunioni della Commissione consultiva sull’economia mondiale
 del cacao
 
-1. Di norma, la Commissione si riunisce due volte all’anno presso la sede dell’Organizzazione, contemporaneamente alle sessioni ordinarie del Consiglio. Può organizzare riunioni supplementari, previa approvazione del Consiglio.
+1. Di norma, la Commissione si riunisce due volte all’anno presso la sede
+dell’Organizzazione, contemporaneamente alle sessioni ordinarie del Consiglio. Può
+organizzare riunioni supplementari, previa approvazione del Consiglio.
 2. Quando il Consiglio accetta un invito rivoltogli da un membro di svolgere una
 riunione sul suo territorio, la Commissione può riunirsi in un luogo diverso dalla
 sede dell’Organizzazione, nel qual caso i costi aggiuntivi sono a carico del membro
@@ -993,8 +983,7 @@ cacao nonché le scorte dei membri. A tal fine, i membri si adoperano per comuni
 particolareggiate ed esatte.
 2. Se un membro non fornisce o ha difficoltà a fornire entro termini ragionevoli i
 dati statistici richiesti dal Consiglio per assicurare il buon funzionamento dell’Organizzazione, il Consiglio può chiedergliene la ragione. Qualora risulti necessaria
-un’assistenza in questo settore, il Consiglio può offrire il debito sostegno per
-sormontare le difficoltà incontrate.
+un’assistenza in questo settore, il Consiglio può offrire il debito sostegno per sormontare le difficoltà incontrate.
 3. Il Consiglio prende le misure supplementari che ritiene necessarie in caso di
 inosservanza delle disposizioni del presente articolo.
 4. Il Consiglio prende le debite disposizioni affinché siano raccolte periodicamente
@@ -1014,9 +1003,11 @@ precise sulle scorte detenute nei rispettivi Paesi alla fine dell’anno cacao p
 statistiche che il Consiglio chiede affinché l’Organizzazione possa funzionare efficacemente, il Consiglio può chiedergliene la ragione. Se risulta necessario fornire
 assistenza tecnica per porvi rimedio, il Consiglio può proporre le misure di sostegno
 richieste.
-3. Il Direttore esecutivo prende le misure necessarie affinché il settore privato collabori attivamente a tali lavori, garantendo nel contempo la confidenzialità commerciale delle informazioni fornite.
+3. Il Direttore esecutivo prende le misure necessarie affinché il settore privato
+collabori attivamente a tali lavori, garantendo nel contempo la confidenzialità commerciale delle informazioni fornite.
 4. Dette informazioni riguardano le scorte di cacao in grani.
-5. In base a tali informazioni, il Direttore esecutivo sottopone al Comitato del mercato una relazione annuale sulla situazione delle scorte mondiali di cacao.
+5. In base a tali informazioni, il Direttore esecutivo sottopone al Comitato del
+mercato una relazione annuale sulla situazione delle scorte mondiali di cacao.
 Art. 37
 
 Promozione
@@ -1044,10 +1035,10 @@ possono essere fornite da membri, da non membri, da altri organismi e dal settor
 privato. Anche i partecipanti o gli istituti del settore privato possono contribuire ai
 programmi di promozione in base alle modalità stabilite dal Comitato.
 7. Tutte le decisioni del Comitato riguardanti le campagne e le attività di promozione sono prese dai membri che contribuiscono al Fondo.
-8. Il Comitato ottiene l’approvazione di un Paese prima di svolgere una campagna di
-promozione sul suo territorio.
-9. Il Comitato elabora le sue norme e i suoi regolamenti e riferisce periodicamente al
-Consiglio.
+8. Il Comitato ottiene l’approvazione di un Paese prima di svolgere una campagna
+di promozione sul suo territorio.
+9. Il Comitato elabora le sue norme e i suoi regolamenti e riferisce periodicamente
+al Consiglio.
 10. Il Direttore esecutivo coadiuva, all’occorrenza, il Comitato.
 Art. 38
 
@@ -1115,8 +1106,7 @@ applicano i seguenti coefficienti di conversione: 1,33 per il burro di cacao; 1,
 panelli e la polvere di cacao; 1,25 per la pasta e il liquore di cacao e per le mandorle
 decorticate. Il Consiglio può decidere, all’occorrenza, che altri prodotti contenenti
 cacao debbano considerarsi prodotti derivati dal cacao. I coefficienti di conversione
-applicabili ai prodotti derivati dal cacao, diversi da quelli i cui coefficienti di
-conversione sono indicati nel presente articolo, vengono fissati dal Consiglio.
+applicabili ai prodotti derivati dal cacao, diversi da quelli i cui coefficienti di conversione sono indicati nel presente articolo, vengono fissati dal Consiglio.
 2. Il Consiglio può, con votazione speciale, rivedere i coefficienti di conversione di
 cui al paragrafo 1 del presente articolo.
 
@@ -1147,8 +1137,7 @@ sul consumo del cacao;
 
 c)
 
-di informazioni sulle politiche governative, sulle imposte nonché sulle
-norme e le leggi e i regolamenti nazionali applicabili al cacao.
+di informazioni sulle politiche governative, sulle imposte nonché sulle norme e le leggi e i regolamenti nazionali applicabili al cacao.
 
 2. Alle date opportune, e comunque almeno due volte l’anno cacao, il Consiglio
 pubblica stime sulla produzione di cacao in grani e sulle frantumazioni per l’anno
@@ -1214,7 +1203,7 @@ Art. 47
 Esonero dagli obblighi in circostanze eccezionali
 
 1. Il Consiglio può esonerare, con votazione speciale, un membro da un obbligo a
-motivo di circostanze eccezionali o critiche, di un caso di forza maggiore o di obblighi internazionali previsti dalla Carta delle Nazioni Unite4 nei confronti dei territori
+motivo di circostanze eccezionali o critiche, di un caso di forza maggiore o di obblighi internazionali previsti dalla Carta delle Nazioni Unite5 nei confronti dei territori
 in amministrazione fiduciaria.
 2. Nel concedere un esonero a un membro a norma del paragrafo 1 del presente
 articolo, il Consiglio specifica espressamente secondo quali modalità, a quali condizioni e per quanto tempo il membro è dispensato dal suddetto obbligo, nonché i
@@ -1222,12 +1211,9 @@ motivi dell’esonero.
 3. Fatte salve le precedenti disposizioni del presente articolo, il Consiglio non
 dispensa i membri dagli obblighi, previsti nell’articolo 26, di versare i contributi o
 dalle conseguenze del mancato versamento.
-4. Il calcolo della ripartizione dei voti dei membri esportatori, per i quali il Consiglio
-ha riconosciuto un caso di forza maggiore, deve essere basato sul volume effettivo
-delle esportazioni dell’anno nel corso del quale si verifica il caso di forza maggiore e
-dei tre anni successivi.
+4. Il calcolo della ripartizione dei voti dei membri esportatori, per i quali il Consiglio ha riconosciuto un caso di forza maggiore, deve essere basato sul volume effettivo delle esportazioni dell’anno nel corso del quale si verifica il caso di forza maggiore e dei tre anni successivi.
 
-4
+5
 
 RS 0.120
 
@@ -1282,8 +1268,7 @@ un giurista qualificato di provata esperienza;
 ii) due persone, designate dai membri importatori, una delle quali possiede
 una grande esperienza di problemi analoghi a quelli in causa e l’altra è
 un giurista qualificato di provata esperienza;
-iii) un Presidente scelto all’unanimità dalle quattro persone designate
-conformemente ai punti i) e ii) o, in caso di disaccordo fra di esse, dal
+iii) un Presidente scelto all’unanimità dalle quattro persone designate conformemente ai punti i) e ii) o, in caso di disaccordo fra di esse, dal
 Presidente del Consiglio.
 I cittadini dei membri possono far parte del gruppo consultivo ad hoc.
 
@@ -1300,8 +1285,8 @@ d)
 
 Le spese del gruppo consultivo ad hoc sono a carico dell’Organizzazione.
 
-4. Il parere motivato del gruppo consultivo ad hoc viene sottoposto al Consiglio, che
-compone la vertenza dopo aver esaminato tutti i dati pertinenti.
+4. Il parere motivato del gruppo consultivo ad hoc viene sottoposto al Consiglio,
+che compone la vertenza dopo aver esaminato tutti i dati pertinenti.
 Art. 51
 
 Azione del Consiglio in caso di denuncia
@@ -1360,7 +1345,7 @@ Firma
 
 Dal 1° maggio 2001 al 31 dicembre 2002 compreso, il presente Accordo sarà aperto,
 presso la sede dell’Organizzazione delle Nazioni Unite, alla firma delle parti
-dell’Accordo internazionale del 19935 sul cacao e dei governi invitati alla Conferenza delle Nazioni Unite sul cacao. Tuttavia, il Consiglio istituito a norma
+dell’Accordo internazionale del 19936 sul cacao e dei governi invitati alla Conferenza delle Nazioni Unite sul cacao. Tuttavia, il Consiglio istituito a norma
 dell’Accordo internazionale del 1993 sul cacao o il Consiglio istituito a norma del
 presente Accordo possono prorogare il termine per la firma del presente Accordo,
 dandone immediata notifica al depositario.
@@ -1372,7 +1357,7 @@ Ratifica, accettazione e approvazione
 governi firmatari conformemente alla loro procedura costituzionale.
 2. Gli strumenti di ratifica, di accettazione o di approvazione saranno depositati
 presso il depositario entro il 31 dicembre 2003. Tuttavia, il Consiglio istituito a
-norma dell’Accordo internazionale del 19936 sul cacao, o il Consiglio istituito a
+norma dell’Accordo internazionale del 19937 sul cacao, o il Consiglio istituito a
 norma del presente Accordo, potranno concedere proroghe ai governi firmatari che
 non avranno potuto depositare il loro strumento a tale data.
 3. Al momento del deposito dello strumento di ratifica, di accettazione o di approvazione, ogni governo indica se è membro esportatore o importatore.
@@ -1392,8 +1377,8 @@ Notificazione di applicazione a titolo provvisorio
 1. Un governo firmatario che intende ratificare, accettare o approvare il presente
 Accordo o un governo che ha l’intenzione di aderirvi, ma che non ha ancora potuto
 depositare il suo strumento, può notificare in qualsiasi momento al depositario che,
-5
 6
+7
 
 26
 
@@ -1409,9 +1394,10 @@ nazionali, applicherà il presente Accordo a titolo provvisorio quando quest’u
 entrerà in vigore conformemente all’articolo 62 oppure, se è già in vigore, a una data
 specificata. Tutti i governi che effettuano questa notificazione dichiarano, al
 momento della stessa, se sono membri esportatori o importatori.
-2. Un governo che abbia notificato, in conformità del paragrafo 1 del presente articolo, che applicherà il presente Accordo quando entrerà in vigore oppure a una data
-specificata, è membro a titolo provvisorio, e lo rimane fino alla data di deposito del
-suo strumento di ratificazione, di accettazione, di approvazione o di adesione.
+2. Un governo che abbia notificato, in conformità del paragrafo 1 del presente
+articolo, che applicherà il presente Accordo quando entrerà in vigore oppure a una
+data specificata, è membro a titolo provvisorio, e lo rimane fino alla data di deposito
+del suo strumento di ratificazione, di accettazione, di approvazione o di adesione.
 Art. 58
 
 Entrata in vigore
@@ -1508,11 +1494,10 @@ Cacao - Acc. del 2001
 4. Il Consiglio può decidere in qualsiasi momento, con votazione speciale, di metter
 fine al presente Accordo, che cessa di applicarsi alla data stabilita dal Consiglio.
 Rimane inteso che gli obblighi assunti dai membri a norma dell’articolo 26 sussistono fintantoché non sono stati adempiuti gli impegni finanziari relativi al funzionamento del presente Accordo. Il Consiglio notifica la decisione al depositario.
-5. Fatta salva la cessazione del presente Accordo, indipendentemente dalle modalità,
-il Consiglio continua a esistere per il tempo necessario a liquidare l’Organizzazione
-e i suoi conti e ripartirne gli averi. Durante questo periodo, esso ha i poteri necessari
-per portare a termine tutte le questioni amministrative e finanziarie.
-6. Fatte salve le disposizioni dell’articolo 60 paragrafo 2, un membro che non desideri partecipare al presente Accordo nella forma in cui è prorogato in virtù del
+5. Fatta salva la cessazione del presente Accordo, indipendentemente dalle modalità, il Consiglio continua a esistere per il tempo necessario a liquidare l’Organizzazione e i suoi conti e ripartirne gli averi. Durante questo periodo, esso ha i poteri
+necessari per portare a termine tutte le questioni amministrative e finanziarie.
+6. Fatte salve le disposizioni dell’articolo 60 paragrafo 2, un membro che non
+desideri partecipare al presente Accordo nella forma in cui è prorogato in virtù del
 presente articolo ne informa il depositario e il Consiglio. Esso cessa di far parte del
 presente Accordo a decorrere dall’inizio del periodo di proroga.
 Art. 64
@@ -1525,14 +1510,14 @@ depositario ha ricevuto le notifiche di accettazione di Parti contraenti che rap
 cento dei voti dei membri esportatori e di Parti contraenti che rappresentano almeno
 il 75 per cento dei membri importatori che detengono almeno l’85 per cento dei voti
 dei membri importatori, oppure ad una data successiva fissata dal Consiglio con
-votazione speciale. Il Consiglio può stabilire un termine entro il quale le Parti
-contraenti devono notificare al depositario l’accettazione della modifica; se, allo
-scadere del termine, la modifica non è entrata in vigore, essa si considera revocata.
-2. I membri a nome dei quali non è stata presentata alcuna notifica di accettazione di
-una modifica alla data di entrata in vigore della suddetta cessano, alla stessa data, di
-partecipare al presente Accordo, a meno che il Consiglio non decida di prorogare il
-termine fissato per ricevere l’accettazione dei membri suddetti, affinché questi ultimi
-possano espletare le loro procedure interne. I membri in questione non sono vincolati dalla modifica fintantoché non ne hanno notificato l’accettazione.
+votazione speciale. Il Consiglio può stabilire un termine entro il quale le Parti contraenti devono notificare al depositario l’accettazione della modifica; se, allo scadere
+del termine, la modifica non è entrata in vigore, essa si considera revocata.
+2. I membri a nome dei quali non è stata presentata alcuna notifica di accettazione
+di una modifica alla data di entrata in vigore della suddetta cessano, alla stessa data,
+di partecipare al presente Accordo, a meno che il Consiglio non decida di prorogare
+il termine fissato per ricevere l’accettazione dei membri suddetti, affinché questi
+ultimi possano espletare le loro procedure interne. I membri in questione non sono
+vincolati dalla modifica fintantoché non ne hanno notificato l’accettazione.
 3. Sin dall’adozione di una raccomandazione di modifica, il Consiglio trasmette
 copia della modifica al depositario, a cui fornisce anche le informazioni necessarie
 per stabilire se il numero delle notifiche di accettazione ricevute è sufficiente per
@@ -1552,9 +1537,9 @@ alle spese di liquidazione dell’Organizzazione eventualmente necessarie. Il Co
 
 Agricoltura
 
-2. L’importo del Fondo di riserva speciale, fissato dal Consiglio ai sensi dell’Accordo internazionale del 19937 sul cacao, sarà trasferito al presente Accordo in virtù
+2. L’importo del Fondo di riserva speciale, fissato dal Consiglio ai sensi dell’Accordo internazionale del 19938 sul cacao, sarà trasferito al presente Accordo in virtù
 del paragrafo 1.
-3. I membri che non hanno aderito all’Accordo internazionale del 19938 sul cacao e
+3. I membri che non hanno aderito all’Accordo internazionale del 19939 sul cacao e
 che aderiscono al presente Accordo devono fornire un contributo al Fondo di riserva
 speciale. Il contributo di tali membri è fissato dal Consiglio in funzione del numero
 di voti che essi detengono.
@@ -1562,8 +1547,8 @@ Art. 66
 
 Altre disposizioni supplementari e transitorie
 
-1. Il presente Accordo è considerato sostitutivo dell’Accordo internazionale del 1993
-sul cacao.
+1. Il presente Accordo è considerato sostitutivo dell’Accordo internazionale del
+1993 sul cacao.
 2. Tutte le disposizioni adottate in virtù dell’Accordo internazionale del 1993 sul
 cacao dall’Organizzazione o da uno dei suoi organi o a loro nome, che sono in
 vigore alla data di entrata in vigore del presente Accordo e per le quali non sia
@@ -1571,8 +1556,8 @@ precisato che scadono a tale data, rimarranno applicabili a meno che non vengano
 modificate dalle disposizioni del presente Accordo.
 (Seguono le firme)
 
-7
 8
+9
 
 30
 
@@ -1641,24 +1626,37 @@ Quota
 in %
 
 m 1 080 296
-m 323 906
+m
+323 906
 321 431
-m 145 670
-m 115 373
-m 89 201
-m 07 965
-m 59 770
-m 43 712
-m 28 220
-m 10 162
-m 9 000
+m
+145 670
+m
+115 373
+m
+89 201
+m
+107 965
+m
+59 770
+m
+43 712
+m
+28 220
+m
+10 162
+m
+9 000
 6 260
-m 6 865
+m
+6 865
 3 630
-m 2 850
+m
+2 850
 3 729
 4 070
-m 4 100
+m
+4 100
 3 200
 
 1 162 008
@@ -1847,7 +1845,7 @@ Benin
 Figi
 Saint Lucia
 Samoa
-Totale c
+Totalec
 
 m
 
@@ -1928,13 +1926,13 @@ Elenco limitato ai Paesi che hanno esportato singolarmente cacao nel corso del p
 c
 Dato che le cifre sono arrotondate, il loro totale non corrisponde sempre alla somma
 esatta degli elementi.
-m Membro dell’Accordo internazionale del 19939 sul cacao, al 31 gennaio 2001.
+m Membro dell’Accordo internazionale del 199310 sul cacao, al 31 gennaio 2001.
 –
 Quantità nulla, trascurabile o inferiore all’unità utilizzata.
 Fonte: Organizzazione internazionale del cacao, Bollettino trimestrale delle statistiche
 del cacao, vol. XXVII, n. 1, anno cacao 2000/2001.
 
-9
+10
 
 32
 
@@ -2241,7 +2239,7 @@ Bielorussia
 Repubblica Araba Siriana
 Iran
 Hong Kong
-India c
+Indiac
 Marocco
 Lettonia
 Tunisia
@@ -2258,10 +2256,10 @@ Kenia
 Vietnam
 Pakistan
 Repubblica di Moldavia
-Panama c
+Panamac
 Cipro
 Bolivia
-Sri Lanka c
+Sri Lankac
 Uzbekistan
 Zimbabwe
 Jamahiriya Araba Libica
@@ -2488,11 +2486,8 @@ Media su tre anni
 
 (mia di ton)
 
-Quota
-in %
-
 Albania
-Guatemala c
+Guatemalac
 Bosnia-Erzegovina
 Georgia
 Malta
@@ -2500,6 +2495,10 @@ El Salvador
 Zambia
 Saint Vincent e Grenadine
 Barbados
+Totaled
+
+Quota
+in %
 
 83
 –29
@@ -2551,8 +2550,6 @@ Barbados
 –
 –
 
-Totale d
-
 3 366 573
 
 3 368 717
@@ -2577,13 +2574,13 @@ Paese che può essere considerato un Paese esportatore.
 d
 Dato che le cifre sono arrotondate, il loro totale non corrisponde sempre alla somma
 esatta degli elementi.
-m Membro dell’Accordo internazionale del 199310 sul cacao, al 31 gennaio 2001.
+m Membro dell’Accordo internazionale del 199311 sul cacao, al 31 gennaio 2001.
 –
 Quantità nulla, trascurabile o inferiore all’unità utilizzata.
 Fonte: Organizzazione internazionale del cacao, Bollettino trimestrale delle statistiche
 del cacao, vol. XXVII, n. 1, anno cacao 2000/2001.
 
-10
+11
 
 [RU 1996 61, 1999 1697, 2002 2594]
 
@@ -2622,39 +2619,263 @@ Venezuela
 
 Cacao - Acc. del 2001
 
-Campo d’applicazione dell’accordo il 24 ottobre 200311
-In occasione di una riunione convocata il 4 giugno 2003 a Londra dal Consiglio
-internazionale del cacao, l’Organizzazione intergovernativa e i Governi seguenti
-hanno deciso, conformemente al par. 3 dell’articolo 58, di mettere in vigore
-l’accordo a titolo provvisorio tra loro e globalmente, a partire dal 1° ottobre 2003:
-Brasile
-Camerun
-Comunità europea
-Costa d’Avorio
-Equador 12
-Gabon
-Ghana
-Malaysia
+Campo d’applicazione il 9 marzo 200612
+Stati partecipanti
 
-11
+Ratifica
+Adesione (A)
+Applicazione a titolo
+provvisorio (ap)
+
+Austriaa b
+Belgioa b
+Brasilec
+Camerunc
+Cipro
+Comunità europea
+(CE/UE/CEE)a
+Côte d’Ivoirec
+Danimarcaa b
+Equadorc
+Estoniaa b
+Finlandiaa b
+Franciaa b
+Gabonc
+Germaniaa b
+Ghanac
+Greciaa b
+Irlandaa b
+Italiaa b
+Lettoniaa b
+Lituaniaa b
+Lussemburgoa b
+Malaysiac d
+Maltaa b
+Nigeriac
+Paesi Bassia b
+Papua Nuova Guineac
+Poloniaa b
+Portogalloa b
+Regno Unitoa b
+Repubblica Cecaa b
+Repubblica Dominicanac
+Russiaa
+Slovacchiaa b
+Sloveniaa b
+Spagnaa b
+Sveziaa b
+Svizzeraa
+
+12 dicembre
+12 dicembre
+24 settembre
+30 giugno
+12 dicembre
+
+2002
+2002
+2004
+2003
+2002
+
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+
+2005
+2005
+2005
+2005
+2005
+
+12 dicembre
+14 novembre
+12 dicembre
+13 ottobre
+12 dicembre
+12 dicembre
+12 dicembre
+25 febbraio
+12 dicembre
+21 febbraio
+12 dicembre
+12 dicembre
+12 dicembre
+12 dicembre
+12 dicembre
+12 dicembre
+16 maggio
+12 dicembre
+11 marzo
+12 dicembre
+27 settembre
+12 dicembre
+12 dicembre
+12 dicembre
+12 dicembre
+2 novembre
+24 dicembre
+28 marzo
+12 dicembre
+12 dicembre
+12 dicembre
+3 giugno
+
+2002
+2002
+2002
+2003 A
+2002
+2002
+2002
+2003 A
+2002
+2003
+2002
+2002
+2002
+2002
+2002
+2002
+2002 ap
+2002
+2003 A
+2002
+2004
+2002
+2002
+2002
+2002
+2005
+2002 A
+2003
+2002
+2002
+2002
+2003
+
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+2 novembre
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+
 12
 
-Nigeria
-Papuasia–Nuova Guinea
-Repubblica dominicana
-Russia
-Slovacchia
-Svizzera
-Togo
+Entrata in vigore
 
-Il campo d’applicazione dettagliato sarà pubblicato al momento dell’entrata in vigore
-definitiva dell’accordo.
-Entrato in vigore a titolo provvisorio il 13 ott. 2003.
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 37
 
 0.916.118.1
 
+Agricoltura
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Applicazione a titolo
+provvisorio (ap)
+
+Togoc d
+Trinidad e Tobago
+Ungheriaa b
+Venezuelac
+
+26 ottobre
+17 febbraio
+12 dicembre
+20 aprile
+
+a
+b
+c
+d
+
 38
 
-Agricoltura
+Entrata in vigore
+
+2001 ap
+2004 A
+2002
+2005 A
+
+2 novembre
+2 novembre
+2 novembre
+
+In qualità di membro importatore.
+Unione Europea con i nuovi Stati facendone parte dal 1° mag. 2004.
+In qualità di membro esportatore.
+Questo Stato Parte applica l’Acc. a titolo provvisorio a partire dal 1° ott. 2003
+(RU 2004 1348).
+
+2005
+2005
+2005
