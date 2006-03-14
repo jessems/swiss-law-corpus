@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordinanza del 29 gennaio 1997 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20050601-it-pdf-a.pdf"
+version: "2006-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20060315/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20060315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,12 @@ a favore dei Paesi in sviluppo
 632.911
 
 (Ordinanza sulle preferenze tariffali)
-del 29 gennaio 1997 (Stato 7 giugno 2005)
+del 29 gennaio 1997 (Stato 7 marzo 2006)
 
 Il Consiglio federale svizzero,
-visto il decreto del 9 ottobre 1981 sulle preferenze tariffali1,
+visto l’articolo 142 capoverso 2 della legge federale del 1° ottobre 19251
+sulle dogane;
+visto il decreto federale del 9 ottobre 19812 sulle preferenze tariffali,3
 ordina:
 Art. 1
 
@@ -32,10 +34,10 @@ applicate le aliquote di dazio preferenziali giusta l’allegato 1.
 
 te 2 (LDC, Least Developed Countries), si applicano le aliquote di dazio preferenziali di cui nell’allegato 3. Se per determinate voci di tariffa le aliquote dell’allegato 1
 sono superiori a quelle dell’allegato 3, per la corrispondente voce di tariffa sussiste
-l’attuale preferenza fissata nell’allegato 1.2
-3 ...3
+l’attuale preferenza fissata nell’allegato 1.4
+3 ...5
 
-Art. 24
+Art. 26
 Art. 3
 
 Contingenti doganali
@@ -47,14 +49,19 @@ esente dai dazi doganali:
 
 RU 1997 466
 1
-RS 632.91
+RS 631.0
 2
+RS 632.91
+3
+Nuovo testo giusta il n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 2006
+(RU 2006 797).
+4
 Introdotto dal n. I dell’O del 27 giu. 2001 (RU 2001 2387). Nuovo testo giusta il n. I
 dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005 (RU 2005 581).
-3
+5
 Introdotto dal n. I dell’O del 27 giu. 2001 (RU 2001 2387). Abrogato dal n. I
 dell’O del 5 mar. 2004 (RU 2004 1427).
-4
+6
 Abrogato dal n. I dell’O del 5 mar. 2004 (RU 2004 1427)
 
 1
@@ -63,7 +70,7 @@ Abrogato dal n. I dell’O del 5 mar. 2004 (RU 2004 1427)
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Voce di tariffa5
+Voce di tariffa7
 
 Designazione della merce
 
@@ -100,25 +107,25 @@ olio a uso commestibile in imballaggi di vendita singoli fino a 5 litri
 fino a 5 litri solo dai LDC (allegato
 2, parte 2); solo a uso commestibile
 in imballaggi di vendita singoli fino
-a 5 litri. 6
+a 5 litri. 8
 
 2 Se la situazione di mercato lo esige e dopo aver sentito il Dipartimento federale
 
-delle finanze, il Dipartimento federale dell’economia7 può modificare i contingenti
+delle finanze, il Dipartimento federale dell’economia9 può modificare i contingenti
 per merci delle voci 1201, 1202, 1203 e 1206 nonché ex 1507, ex 1508, ex 1512 ed
 ex 1513; i contingenti non possono superare complessivamente le 5000 tonnellate.
 Art. 4
 
 Assegnazione delle quote di contingenti doganali
 
-1 Entro un termine stabilito dal Dipartimento federale dell’economia, gli importatori
+1 Le
 
-devono inoltrare alla Direzione generale delle dogane una richiesta di assegnazione
-di una quota di contingente. L’assegnazione avviene sotto forma di autorizzazione di
-importazione generale. D’intesa con il Dipartimento federale delle finanze, il Dipartimento federale dell’economia stabilisce le quantità massime per importatore.
-2 Se le quantità chieste dagli importatori superano la quantità annua di un contin-
+importazioni effettuate nei limiti dei contingenti tariffari conformemente
+all’articolo 3 capoverso 1 sono ammesse in franchigia di dazio nell’ordine di accettazione delle dichiarazioni, fino ad esaurimento del rispettivo contingente.10
+L’Amministrazione federale delle dogane pubblica periodicamente, per via elettronica, lo stato d’utilizzazione dei contingenti tariffali.11
 
-gente, le richieste vengono considerate proporzionalmente.
+2
+
 3 Se una quantità annua non è stata utilizzata completamente e se un importatore
 
 dimostra che ha esaurito la sua quota di contingente, questi può inoltrare un’ulteriore
@@ -129,32 +136,42 @@ Art. 5
 
 Sdoganamento all’importazione
 
-Per lo sdoganamento all’importazione valgono le disposizioni procedurali della
+1 Per lo sdoganamento all’importazione valgono le disposizioni procedurali della
+
 legislazione doganale.
 
-5
-6
 7
+8
+9
+10
+11
 
 2
 
-RS 632.10 Allegato
+RS 632.10, Allegato
 Nuovo testo giusta il n. I dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005
 (RU 2005 581).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
 modificazione è stato tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 2006
+(RU 2006 797).
+Nuovo testo giusta il n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 2006
+(RU 2006 797).
 
 Ordinanza sulle preferenze tariffali
 
-Art. 5a8
-
 632.911
+
+2 La proposta di sdoganamento di merci che fanno parte di contingenti tariffari
+
+conformemente all’articolo 3 capoverso 1 deve essere effettuata per via elettronica.12
+Art. 5a13
 
 Delega del ricorso alla clausola preferenziale
 
 1 Il Dipartimento federale dell’economia può prendere, per tre mesi al massimo, le
 
-misure previste dall’articolo 2 capoverso 2 del decreto federale del 9 ottobre 19819
+misure previste dall’articolo 2 capoverso 2 del decreto federale del 9 ottobre 198114
 sulla concessione di preferenze tariffali a favore dei Paesi in sviluppo per quanto
 concerne i prodotti dei capitoli 1, 2, 4–8, 10–12 e 15–17 della tariffa delle dogane. A
 tale scopo pondera i bisogni dell’agricoltura svizzera e gli interessi della politica
@@ -167,7 +184,7 @@ dell’agricoltura e il Segretariato di Stato dell’economia stabiliscono crite
 3 Se le preferenze tariffali sono sospese in virtù del capoverso 1, l’aliquota preferen-
 
 ziale applicabile ai Paesi in sviluppo menzionati nell’allegato 2 si applica per la
-durata della sospensione a tutti i LDC10 per quanto concerne le linee tariffali interessate.
+durata della sospensione a tutti i LDC15 per quanto concerne le linee tariffali interessate.
 4 Nell’ambito del suo rapporto sulle misure tariffali il Consiglio federale presenta
 
 all’Assemblea federale un rendiconto delle misure prese in virtù del capoverso 1.
@@ -178,30 +195,30 @@ amministrativa
 
 1 Per le regole d’origine, l’assistenza amministrativa e la cooperazione amministra-
 
-tiva vale l’ordinanza del 17 aprile 199611 sulle regole d’origine.
+tiva vale l’ordinanza del 17 aprile 199616 sulle regole d’origine.
 2 Il Dipartimento federale dell’economia può sospendere tutte le preferenze tariffali
 
 concesse a un Paese beneficiario se tale Paese non fornisce la collaborazione amministrativa in materia di controllo delle prove dell’origine e di lotta contro le pratiche
-fraudolente prevista dall’ordinanza del 17 aprile 1996 sulle regole d’origine.12
+fraudolente prevista dall’ordinanza del 17 aprile 1996 sulle regole d’origine.17
 Art. 7
 
 Abrogazione e modifica del diritto vigente
 
-1. L’ordinanza del 26 maggio 198213 concernente le aliquote di dazio preferenziali a
+1. L’ordinanza del 26 maggio 198218 concernente le aliquote di dazio preferenziali a
 favore dei Paesi in sviluppo è abrogata.
-2. L’ordinanza del 18 ottobre 199514 concernente i contributi all’esportazione di
+2. L’ordinanza del 18 ottobre 199519 concernente i contributi all’esportazione di
 prodotti agricoli trasformati è modificata come segue:
-Art. 1 cpv. 2
-...
 
-8
-9
-10
-11
 12
 13
 14
+15
+16
+17
+18
+19
 
+Introdotto dal n. I dell’O del 1° feb. 2006, in vigore dal 15 mar. 2006 (RU 2006 797).
 Introdotto dal n. I dell’O del 27 giu. 2001, in vigore dal 1° gen. 2002 (RU 2001 2387).
 RS 632.91
 Nuova espr. giusta il n. I dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005
@@ -215,17 +232,20 @@ Introdotto dal n. I dell’O del 27 giu. 2001, in vigore dal 1° gen. 2002 (RU 2
 3
 
 632.911
-Art. 8
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Entrata in vigore15
+Art. 1 cpv. 2
+...
+Art. 8
+
+Entrata in vigore20
 
 1 La presente ordinanza entra in vigore il 1° marzo 1997.
-2 ...16
+2 ...21
 
-15
-16
+20
+21
 
 4
 
@@ -237,7 +257,7 @@ Abrogato dal n. I dell’O del 31 gen. 2001 (RU 2001 720).
 
 Ordinanza sulle preferenze tariffali
 
-Allegato 117
+Allegato 122
 
 Elenco delle preferenze per merci provenienti da Paesi
 in sviluppo
@@ -268,7 +288,7 @@ Fr./pezzo
 Fr./pezzo
 
 esente
-LDC18: esente
+LDC23: esente
 LDC: esente
 esente
 LDC: esente
@@ -299,8 +319,10 @@ Fr./100 kg peso lordo
 2910
 2981
 0204. 1010, 2110
-17
-18
+2210, 2310
+3010, 4110
+22
+23
 
 10.00
 10.00
@@ -333,6 +355,8 @@ esente
 10.00
 10.00
 10.00
+10.00
+10.00
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005
 (RU 2005 581).
@@ -349,8 +373,6 @@ Ordinamento tariffale a favore dei Paesi in sviluppo
 Aliquota di dazio preferenziale
 applicabile
 
-2210, 2310
-3010, 4110
 4210, 4310
 5010
 0205. 0010
@@ -427,8 +449,6 @@ esente
 Aliquota normale
 meno
 
-10.00
-10.00
 10.00
 9.00
 9.00
@@ -513,11 +533,11 @@ applicabile
 9091
 9099
 
-19
-20
-21
-22
-23
+24
+25
+26
+27
+28
 
 Aliquota normale
 meno
@@ -528,13 +548,12 @@ esente
 esente
 esente
 esente
-19
-20
-20
+24
+25
 
 25.00
 5.00
-esente + em21
+esente + em26
 esente + em
 esente + em
 esente + em
@@ -554,7 +573,7 @@ altri: 3.00
 altri: 16.00
 altri: 8.00
 
-22
+27
 
 esente
 esente
@@ -567,7 +586,7 @@ esente
 LDC: esente
 LDC: esente
 LDC: esente
-LDC: esente / altri:23
+LDC: esente / altri:28
 LDC: esente
 
 altri: 17.00
@@ -891,8 +910,8 @@ applicabile
 3190, 3290
 9010/9090
 
-24
-25
+29
+30
 
 10
 
@@ -909,28 +928,24 @@ LDC: esente
 LDC: esente
 LDC: esente
 LDC: esente
-24
-
-24
+29
 
 LDC: esente
-LDC: esente / altri: 25
+LDC: esente / altri: 30
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
 
 altri: 10.00
-altri:25
+altri:
 LDC: 0.90
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
 LDC: 4.50
 LDC: 4.50
 LDC: 4.50
@@ -1012,10 +1027,10 @@ applicabile
 5012
 5019
 5021
-26
-27
-28
-29
+31
+32
+33
+34
 
 LDC: esente
 esente
@@ -1067,14 +1082,14 @@ altri: 22.50
 altri: 8.00
 altri: 22.50
 
-altri: 26
+altri: 31
 altri: 50%
-LDC: 12.00 / altri:27
-LDC: 40.00 / altri:28
-altri:28
-LDC: 6.00 / altri:29
-altri:29
-LDC: 12.00 / altri:30
+LDC: 12.00 / altri:32
+LDC: 40.00 / altri:33
+altri:
+LDC: 6.00 / altri:34
+altri:
+LDC: 12.00 / altri:35
 
 0812.9080 fragole = aliquota normale meno Fr. 2.00; altri = aliquota normale meno
 Fr. 5.00
@@ -1132,9 +1147,9 @@ Voce di tariffa
 2090
 1201. 0099
 1202. 1099, 2099
-30
-31
-32
+35
+36
+37
 
 12
 
@@ -1155,7 +1170,7 @@ esente
 esente
 esente
 
-altri:30
+altri:
 
 esente
 esente
@@ -1167,7 +1182,7 @@ esente
 3.00
 3.00
 
-31
+36
 
 esente
 esente
@@ -1180,7 +1195,7 @@ esente
 
 1.00
 
-32
+37
 
 esente
 esente
@@ -1253,9 +1268,9 @@ applicabile
 9018/9019
 9098/9099
 
-33
+38
 
-34
+39
 
 esente
 esente
@@ -1287,22 +1302,14 @@ LDC: 0.50
 0.50
 
 esente
-33
-33
-33
-33
-33
-33
+38
 
 esente
 
 1.00
 10.00
 
-34
-33
-33
-33
+39
 
 ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
 3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
@@ -1377,52 +1384,18 @@ applicabile
 Aliquota normale
 meno
 
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-
 esente + em
 esente + em
 esente + em
 esente + em
 esente + em
-33
-
+2.00
 esente
 esente
 esente
 esente
 LDC: esente
 
-2.00
 5.00
 40.00
 
@@ -1484,7 +1457,7 @@ applicabile
 9020
 9090
 
-35
+40
 
 esente
 LDC: esente
@@ -1510,7 +1483,7 @@ LDC: 50.00
 
 22.00
 
-35
+40
 
 LDC: esente
 LDC: esente
@@ -1593,11 +1566,11 @@ applicabile
 9110/9120
 9911
 9919
-36
-37
+41
+42
 
-38
-39
+43
+44
 
 16
 
@@ -1610,7 +1583,7 @@ LDC: esente
 esente + em
 LDC: esente
 LDC: esente
-LDC: esente / altri:36
+LDC: esente / altri:41
 LDC: esente
 LDC: esente
 LDC: esente
@@ -1636,8 +1609,8 @@ LDC: esente
 LDC: esente
 esente
 LDC: esente
-LDC: esente / altri:38
-LDC: esente / altri:39
+LDC: esente / altri:43
+LDC: esente / altri:44
 LDC: esente
 esente
 LDC: esente
@@ -1645,7 +1618,7 @@ LDC: esente
 Aliquota normale
 meno
 
-37
+42
 
 30 %
 
@@ -1716,13 +1689,13 @@ applicabile
 1211
 1219
 1291
-40
-41
-42
-43
+45
+46
+47
+48
 
 esente
-LDC: esente / altri:38
+LDC: esente / altri:
 esente
 LDC: esente
 esente
@@ -1731,7 +1704,7 @@ LDC: esente
 esente
 LDC: esente
 esente
-LDC: esente / altri:40
+LDC: esente / altri:45
 LDC: esente
 esente
 LDC: esente
@@ -1740,9 +1713,9 @@ LDC: esente
 LDC: esente
 LDC: esente
 LDC: esente
-LDC: esente / altri:41
+LDC: esente / altri:46
 LDC: esente
-LDC: esente / altri:41
+LDC: esente / altri:
 LDC: esente
 esente
 LDC: esente
@@ -1753,17 +1726,17 @@ LDC: esente
 LDC: esente
 LDC: esente
 esente
-LDC: esente / altri:42
+LDC: esente / altri:47
 esente
-LDC: esente / altri:42
+LDC: esente / altri:
 LDC: esente
 LDC: esente
-LDC: esente
-esente
-LDC: esente / altri:43
 LDC: esente
 esente
-LDC: esente / altri:43
+LDC: esente / altri:48
+LDC: esente
+esente
+LDC: esente / altri:
 LDC: esente / altri: 127.50
 esente + em
 LDC: esente / altri 127.50
@@ -1778,8 +1751,8 @@ altri: 12.50
 altri: 14.00
 altri: 14.00
 
-altri:43
-altri:43
+altri:
+altri:
 
 ex 2008.9919: banane = esente
 ex 2009.3119, 3919: succo di limone, chiarificato, per usi tecnici = esente
@@ -1844,8 +1817,8 @@ applicabile
 4010/4020
 5019
 6010/9010
-44
-45
+49
+50
 
 18
 
@@ -1873,8 +1846,8 @@ esente
 10.00
 5.00
 
-44
-45
+49
+50
 
 esente
 esente + em
@@ -1958,7 +1931,7 @@ applicabile
 3504. 0000
 3505. 1010, 2010
 
-46
+51
 
 esente
 
@@ -1972,7 +1945,7 @@ meno
 LDC: esente
 LDC: esente
 LDC: esente
-LDC: esente / altri:46
+LDC: esente / altri:51
 LDC: esente
 LDC: esente
 esente
@@ -2057,7 +2030,7 @@ applicabile
 5305. 9090/
 5311. 0000
 
-47
+52
 
 20
 
@@ -2070,9 +2043,7 @@ meno
 6.00
 
 esente
-47
-
-47
+52
 
 esente
 4.50
@@ -2148,9 +2119,9 @@ Voce di tariffa
 6602. 0000/
 9706. 0000
 
-48
-49
-50
+53
+54
+55
 
 Aliquota di dazio preferenziale
 applicabile
@@ -2170,7 +2141,7 @@ LDC: esente
 LDC: esente
 
 altri: 50 %
-altri:48
+altri:53
 
 LDC: esente
 esente
@@ -2181,7 +2152,7 @@ LDC: esente
 LDC: esente
 
 altri: 50 %
-altri:49
+altri:54
 
 LDC: esente
 esente
@@ -2193,9 +2164,7 @@ LDC: esente
 altri: 50 %
 
 esente
-50
-
-50
+55
 
 esente
 
@@ -2211,7 +2180,7 @@ meno 50%
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Allegato 251
+Allegato 256
 
 Parte 1: Elenco dei Paesi e territori in sviluppo cui sono accordate
 le aliquote di dazio preferenziali
@@ -2258,7 +2227,7 @@ Gabon
 Gambia
 Ghana
 Gibuti
-51
+56
 
 22
 
@@ -2291,7 +2260,7 @@ Aggiornato giusta i n. I dell’O del 28 set. 1998 (RU 1998 2679), del 14 giu. 1
 (RU 2001 720), il n. I dell’O del 21 nov. 2001 (RU 2001 3380), il n. III 2 dell’O del
 15 giugno 2001 (RU 2002 740), il n. II dell’O del 5 mar. 2004 (2004 1427), il n. I dell’O
 del 28 apr. 2004 (RU 2004 4707), il n. II dell’O del 22 dic. 2004 (RU 2005 581) ed il n. I
-dell’O dell'11 mag. 2005 (RU 2005 2291).
+dell’O dell’11 mag. 2005 (RU 2005 2291).
 
 632.911
 
@@ -2317,7 +2286,7 @@ Bahrein
 Bangladesh
 Bhutan
 Cambogia
-Cinaa)52
+Cinaa)57
 Corea (Nord)b)
 Filippine
 India
@@ -2363,7 +2332,7 @@ Georgia del Sud e Isole Sandwich
 Giamaica
 Grenada
 Guatemala
-52
+57
 
 Guyana
 Haiti
@@ -2491,10 +2460,10 @@ c)
 
 d)
 
-53
+58
 
 Le aliquote di dazio preferenziali dei cap. da 50 a 64 della tariffa delle dogane
-svizzere53 (materie tessili, lavori di dette materie e calzature) e 9405.9912 (paralumi) non
+svizzere58 (materie tessili, lavori di dette materie e calzature) e 9405.9912 (paralumi) non
 sono applicabili ai prodotti provenienti da questo Paese, eccettuate le merci delle voci
 5001.0000, 5002.0000, ex 5007.2010 (pongées, hubutai, honan, shantung, corah e
 tessuti simili dell’Estremo Oriente, di seta pura non mista con borra di seta, con cascami
@@ -2508,14 +2477,14 @@ Le aliquote di dazio preferenziali dei cap. da 50 a 63 e delle voci 6401 a 6404 
 provenienti da questo Paese.
 Le aliquote di dazio preferenziali dei cap. da 50 a 64 (materie tessili, lavori di dette materie e calzature) e della voce 9405.9912 (paralumi) della tariffa delle dogane svizzere
 non sono applicabili ai prodotti provenienti da questo Paese.
-Le aliquote di dazio preferenziali delle voci 0901.1200/2200 (caffè) della tariffa delle
+Le aliquote di dazio preferenziali delle voci 0901.1200/2200 (caffé) della tariffa delle
 dogane svizzere non sono applicabili ai prodotti provenienti da questo Paese.
 L’aliquota di dazio preferenziale della voce 2101.1100/1210 (estratti, essenze e
-concentrati di caffè e preparazioni a base di questi estratti, essenze e concentrati) della
+concentrati di caffé e preparazioni a base di questi estratti, essenze e concentrati) della
 tariffa delle dogane svizzere, ammonta a fr. 144.50 per 100 kg peso lordo per i prodotti
 provenienti da questo paese.
 
-RS 632.10 Allegato
+RS 632.10, Allegato
 
 25
 
@@ -2523,7 +2492,7 @@ RS 632.10 Allegato
 
 Ordinamento tariffale a favore dei Paesi in sviluppo
 
-Allegato 354
+Allegato 359
 (art. 1 cpv. 2)
 
 Preferenze supplementari in materia agricola concesse ai LDC
@@ -2531,7 +2500,7 @@ a partire dal 1° aprile 2004
 Designazione della merce
 
 Capitolo o voce della Concessioni accordate ai LDC a partire dal
-tariffa doganale55
+tariffa doganale60
 1.4.2004 (rispetto all’aliquota normale)**
 
 Animali vivi e prodotti del regno
@@ -2568,6 +2537,33 @@ mangerecci
 06
 07
 
+Frutta commestibile, scorze di agrumi
+o di meloni
+
+08
+
+(Caffé, tè, mate e spezie)
+Cereali
+
+09
+10
+
+Prodotti della macinazione; malto;
+amidi e fecole; inulina; glutine di
+frumento
+Semi e frutti oleosi; semi, sementi e
+frutti diversi; piante industriali o
+medicinali
+
+11
+
+59
+60
+
+26
+
+12
+
 55 % di riduzione rispetto
 all’aliquota normale
 55 % di riduzione rispetto
@@ -2585,44 +2581,14 @@ all’aliquota normale
 75 % di riduzione rispetto all’aliquota normale*; tranne foraggi
 giusta l’ordinanza sulle importazioni agricole (OIAgr; RS 916.01),
 allegato I, n. 13: 55 % di riduzione
-
-Frutta commestibile, scorze di agrumi
-o di meloni
-
-08
-
 75 % di riduzione rispetto all’aliquota normale *; tranne foraggi
 giusta l’ordinanza sulle importazioni agricole (OIAgr; RS 916.01),
 allegato I, n. 13: 55 % di riduzione
-
-(Caffè, tè, mate e spezie)
-Cereali
-
-09
-10
-
-Prodotti della macinazione; malto;
-amidi e fecole; inulina; glutine di
-frumento
-Semi e frutti oleosi; semi, sementi e
-frutti diversi; piante industriali o
-medicinali
-
-11
-
 esenti da dazio doganale
 55 % di riduzione rispetto
 all’aliquota normale
 55 % di riduzione rispetto
 all’aliquota normale
-
-54
-55
-
-26
-
-12
-
 55 % di riduzione rispetto
 all’aliquota normale
 
@@ -2699,6 +2665,11 @@ Bevande, liquidi alcolici e aceti
 
 22
 
+Residui e cascami delle industrie
+alimentari
+
+23
+
 75 % di riduzione rispetto all’aliquota normale; tranne foraggi
 giusta l’ordinanza sulle importazioni agricole (OIAgr; RS 916.01),
 allegato I, n. 13: 55 % di riduzione
@@ -2714,6 +2685,9 @@ allegato I, n. 13: 55 % di riduzione
 75 % di riduzione rispetto
 all’aliquota normale (più imposta
 sull’alcol)
+75 % di riduzione rispetto all’aliquota normale; tranne foraggi
+giusta l’ordinanza sulle importazioni agricole (OIAgr; RS 916.01),
+allegato I, n. 13: 55 % di riduzione
 
 27
 
@@ -2727,20 +2701,12 @@ Capitolo o voce della Concessioni accordate ai LDC a partire dal
 tariffa doganale
 1.4.2004 (rispetto all’aliquota normale)**
 
-Residui e cascami delle industrie
-alimentari
-
-23
-
 Tabacchi
 
 24
 
 *
 
-75 % di riduzione rispetto all’aliquota normale; tranne foraggi
-giusta l’ordinanza sulle importazioni agricole (OIAgr; RS 916.01),
-allegato I, n. 13: 55 % di riduzione
 75 % di riduzione rispetto all’aliquota normale (più imposta sul
 tabacco)
 

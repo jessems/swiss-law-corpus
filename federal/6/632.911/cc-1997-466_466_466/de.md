@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Verordnung vom 29. Januar 1997 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20050601-de-pdf-a.pdf"
+version: "2006-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20060315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20060315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,11 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 29. Januar 1997 (Stand am 7. Juni 2005)
+vom 29. Januar 1997 (Stand am 7. März 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf den Zollpräferenzenbeschluss vom 9. Oktober 19811,
+gestützt auf Artikel 142 Absatz 2 des Zollgesetzes vom 1. Oktober 19251
+und auf den Zollpräferenzenbeschluss vom 9. Oktober 19812,3
 verordnet:
 Art. 1
 
@@ -33,10 +34,10 @@ ferenz-Zollansätze nach Anhang 1.
 Teil 2 (LDC, Least Developed Countries) werden die in Anhang 3 aufgeführten
 Zollpräferenzen gewährt. Sind die in Anhang 1 aufgeführten Zollpräferenzen für
 eine bestimmte Tarifnummer höher als die in Anhang 3 aufgeführten, so bleibt für
-die betreffende Tarifnummer die bisherige Präferenz gemäss Anhang 1 bestehen.2
-3 ...3
+die betreffende Tarifnummer die bisherige Präferenz gemäss Anhang 1 bestehen.4
+3 ...5
 
-Art. 24
+Art. 26
 Art. 3
 
 Zollkontingente
@@ -47,14 +48,19 @@ Rahmen der nachstehend aufgeführten Zollkontingente und Bedingungen zollfrei:
 
 AS 1997 466
 1
-SR 632.91
+SR 631.0
 2
+SR 632.91
+3
+Fassung gemäss Ziff. I der V vom 1. Febr. 2006, in Kraft seit 15. März 2006
+(AS 2006 797).
+4
 Eingefügt durch Ziff. I der V vom 27. Juni 2001 (AS 2001 2387). Fassung gemäss Ziff. I
 der V vom 22. Dez. 2004, in Kraft seit 1. Febr. 2005 (AS 2005 581).
-3
+5
 Eingefügt durch Ziff. I der V vom 27. Juni 2001 (AS 2001 2387). Aufgehoben durch
 Ziff. I der V vom 5. März 2004 (AS 2004 1427).
-4
+6
 Aufgehoben durch Ziff. I der V vom 5. März 2004 (AS 2004 1427).
 
 1
@@ -63,7 +69,7 @@ Aufgehoben durch Ziff. I der V vom 5. März 2004 (AS 2004 1427).
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Zolltarifnummer5
+Zolltarifnummer7
 
 Bezeichnung der Ware
 
@@ -105,7 +111,7 @@ Bearbeitung für den Detailverkauf
 bestimmt; bei Verarbeitung nur zur
 Herstellung von Öl zu Speisezwecken in Einzelverkaufspackungen bis 5 Liter
 nur aus LDC (Anhang 2 Teil 2); nur
-zu Speisezwecken in Einzelverkaufspackungen bis 5 Liter.6
+zu Speisezwecken in Einzelverkaufspackungen bis 5 Liter.8
 
 2 Wenn die Marktverhältnisse es erfordern, kann das Eidgenössische Volkswirt-
 
@@ -117,15 +123,13 @@ Art. 4
 
 Zuteilung der Zollkontingentsanteile
 
-1 Die Importeure müssen innerhalb einer vom Eidgenössischen Volkswirtschafts-
+1 Einfuhren im Rahmen der Zollkontingente nach Artikel 3 Absatz 1 werden in der
 
-departement festgesetzten Frist bei der Oberzolldirektion ein Gesuch um Zuteilung
-eines Zollkontingentsanteils einreichen. Die Zuteilung erfolgt in Form einer Generaleinfuhrbewilligung. Das Eidgenössische Volkswirtschaftsdepartement setzt im
-Einvernehmen mit dem Eidgenössischen Finanzdepartement die Höchstmengen pro
-Importeur fest.
-2 Übersteigen die von den Importeuren beantragten Mengen die Jahresmenge eines
+Reihenfolge der Annahme der Einfuhrdeklarationen zollfrei zugelassen, bis das
+entsprechende Kontingent ausgeschöpft ist.9
+2 Die Eidgenössische Zollverwaltung veröffentlicht den Stand der Ausschöpfung der
 
-Kontingents, so werden die Gesuche anteilsmässig berücksichtigt.
+Zollkontingente periodisch auf elektronischem Weg.10
 3 Ist eine Jahresmenge nicht vollständig beansprucht worden und weist ein Impor-
 
 teur nach, dass er seinen Kontingentsanteil ausgeschöpft hat, so kann er ein weiteres
@@ -136,29 +140,40 @@ Art. 5
 
 Einfuhrabfertigung
 
-Für die Einfuhrabfertigung gelten die Verfahrensbestimmungen der Zollgesetzgebung.
+1 Für die Einfuhrabfertigung gelten die Verfahrensbestimmungen der Zollgesetz-
 
-5
-6
+gebung.
+
+7
+8
+9
+10
 
 2
 
 SR 632.10 Anhang
 Fassung gemäss Ziff. I der V vom 22. Dez. 2004, in Kraft seit 1. Febr. 2005
 (AS 2005 581).
+Fassung gemäss Ziff. I der V vom 1. Febr. 2006, in Kraft seit 15. März 2006
+(AS 2006 797).
+Fassung gemäss Ziff. I der V vom 1. Febr. 2006, in Kraft seit 15. März 2006
+(AS 2006 797).
 
 Zollpräferenzenverordnung
 
-Art. 5a7
-
 632.911
+
+2 Die Zollanmeldung von Waren im Rahmen der Zollkontingente nach Artikel 3
+
+Absatz 1 hat mittels elektronischer Datenverarbeitung zu erfolgen.11
+Art. 5a12
 
 Delegation der Anrufung der Schutzklausel
 
 1 Das Eidgenössische Volkswirtschaftsdepartement kann für die Agrarprodukte der
 
 Zolltarifkapitel 1, 2, 4–8, 10–12 und 15–17 während höchstens drei Monaten die in
-Artikel 2 Absatz 2 des Zollpräferenzenbeschlusses vom 9. Oktober 19818 vorgesehenen Massnahmen treffen. Es wägt dabei die Bedürfnisse der schweizerischen
+Artikel 2 Absatz 2 des Zollpräferenzenbeschlusses vom 9. Oktober 198113 vorgesehenen Massnahmen treffen. Es wägt dabei die Bedürfnisse der schweizerischen
 Landwirtschaft und die aussenwirtschaftspolitischen Interessen gegeneinander ab.
 2 Für
 
@@ -168,7 +183,7 @@ gemeinsam Kriterien fest.
 
 3 Werden die Zollpräferenzen nach Absatz 1 ausgesetzt, so gilt für die Dauer der
 
-Aussetzung in den betreffenden Tariflinien für alle LDC9 der Zollansatz, der für die
+Aussetzung in den betreffenden Tariflinien für alle LDC14 der Zollansatz, der für die
 in Anhang 2 Teil 1 aufgeführten Entwicklungsländer gilt.
 4 Der
 
@@ -180,30 +195,30 @@ Ursprungsregeln, Amtshilfe und Verwaltungszusammenarbeit
 
 1 Für die Ursprungsregeln, die Amtshilfe und die Verwaltungszusammenarbeit gilt
 
-die Ursprungsregelnverordnung vom 17. April 199610.
+die Ursprungsregelnverordnung vom 17. April 199615.
 2 Das Eidgenössische Volkswirtschaftsdepartement kann für ein begünstigtes Land,
 
 welches die in der Ursprungsregelnverordnung vom 17. April 1996 vorgesehene
 Verwaltungszusammenarbeit bei der Kontrolle der Ursprungszeugnisse oder bei der
 Bekämpfung betrügerischer Praktiken nicht gewährt, sämtliche Zollpräferenzen
-aussetzen.11
+aussetzen.16
 Art. 7
 
 Aufhebung und Änderung bisherigen Rechts
 
-1. Die Verordnung vom 26. Mai 198212 über die Präferenz-Zollansätze zugunsten
+1. Die Verordnung vom 26. Mai 198217 über die Präferenz-Zollansätze zugunsten
 der Entwicklungsländer wird aufgehoben.
-2. Die Verordnung vom 18. Oktober 199513 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten wird wie folgt geändert:
-Art. 1 Abs. 2
-...
-7
-8
-9
-10
+
 11
 12
 13
+14
+15
+16
+17
 
+Eingefügt durch Ziff. I der V vom 1. Febr. 2006, in Kraft seit 15. März 2006
+(AS 2006 797).
 Eingefügt durch Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2387).
 SR 632.91
@@ -214,25 +229,30 @@ Eingefügt durch Ziff. I der V vom 27. Juni 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2387).
 [AS 1982 1050, 1992 1594, 1993 18 Art. 5 Ziff. 2 1482 Art. 5 Ziff. 2 2272 Art. 5 Ziff. 2,
 1995 2742 4932 Art. 3 Ziff. 11 5457]
-[AS 1995 4817, 1996 963, 1998 1566 2305, 1999 1517 1655 3579. AS 2005 533 Art. 21].
 
 3
 
 632.911
-Art. 8
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Inkrafttreten14
+2. Die Verordnung vom 18. Oktober 199518 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten wird wie folgt geändert:
+Art. 1 Abs. 2
+...
+Art. 8
+
+Inkrafttreten19
 
 1 Diese Verordnung tritt am 1. März 1997 in Kraft.
-2 ...15
+2 ...20
 
-14
-15
+18
+19
+20
 
 4
 
+[AS 1995 4817, 1996 963, 1998 1566 2305, 1999 1517 1655 3579. AS 2005 533 Art. 21]
 Fassung gemäss Ziff. I der V vom 31. Jan. 2001, in Kraft seit 1. April 2001
 (AS 2001 720).
 Aufgehoben durch Ziff. I der V vom 31. Jan. 2001 (AS 2001 720).
@@ -241,11 +261,11 @@ Aufgehoben durch Ziff. I der V vom 31. Jan. 2001 (AS 2001 720).
 
 Zollpräferenzenverordnung
 
-Anhang 116
+Anhang 121
 (Art. 1)
 
 Liste der Präferenzen für Waren aus Entwicklungsländern
-Tarif-Nr.17
+Tarif-Nr.22
 
 0101. 1011
 1021
@@ -271,7 +291,7 @@ Fr./Stück
 Fr./Stück
 
 frei
-LDC18: frei
+LDC23: frei
 LDC: frei
 frei
 LDC: frei
@@ -302,9 +322,9 @@ Fr./100 kg brutto
 2910
 2981
 
-16
-17
-18
+21
+22
+23
 
 10.00
 10.00
@@ -519,11 +539,11 @@ anwendbar
 9091
 9099
 
-19
-20
-21
-22
-23
+24
+25
+26
+27
+28
 
 Normalansatz minus
 
@@ -533,13 +553,12 @@ frei
 frei
 frei
 frei
-19
-20
-20
+24
+25
 
 25.00
 5.00
-frei + bT21
+frei + bT26
 frei + bT
 frei + bT
 frei + bT
@@ -559,7 +578,7 @@ andere: 3.00
 andere: 16.00
 andere: 8.00
 
-22
+27
 
 frei
 frei
@@ -572,7 +591,7 @@ frei
 LDC: frei
 LDC: frei
 LDC: frei
-LDC: frei / andere:23
+LDC: frei / andere:28
 LDC: frei
 
 andere: 17.00
@@ -895,8 +914,8 @@ anwendbar
 0803. 0000
 0804. 1000
 2020/5000
-24
-25
+29
+30
 
 10
 
@@ -912,28 +931,24 @@ LDC: frei
 LDC: frei
 LDC: frei
 LDC: frei
-24
-
-24
+29
 
 LDC: frei
-LDC: frei / andere:25
+LDC: frei / andere:30
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
+frei
 
 andere: 10.00
-andere:25
+andere:
 LDC: 0.90
-
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-frei
-
 LDC: 4.50
 LDC: 4.50
 LDC: 4.50
@@ -1014,11 +1029,11 @@ Tarif-Nr.
 5029
 5089, 5099
 
-26
-27
-28
-29
-30
+31
+32
+33
+34
+35
 
 Präferenz-Zollansatz
 anwendbar
@@ -1072,15 +1087,15 @@ andere: 22.50
 andere: 8.00
 andere: 22.50
 
-andere: 26
+andere: 31
 andere: 50 %
-LDC: 12.00 / andere:27
-LDC: 40.00 / andere:28
-andere:28
-LDC: 6.00 / andere:29
-andere:29
-LDC: 12.00 / andere:30
-andere:30
+LDC: 12.00 / andere:32
+LDC: 40.00 / andere:33
+andere:
+LDC: 6.00 / andere:34
+andere:
+LDC: 12.00 / andere:35
+andere:
 
 0812.9080 Erdbeeren = Normal-Ansatz minus Fr. 2.00; andere = Normal-Ansatz minus
 Fr. 5.00
@@ -1145,8 +1160,8 @@ anwendbar
 1203. 0090
 1204. 0099
 
-31
-32
+36
+37
 
 12
 
@@ -1168,7 +1183,7 @@ frei
 3.00
 3.00
 
-31
+36
 
 frei
 frei
@@ -1181,7 +1196,7 @@ frei
 
 1.00
 
-32
+37
 
 frei
 frei
@@ -1255,9 +1270,9 @@ anwendbar
 1509. 1091/1099
 9091/9099
 1510. 0091/0099
-33
+38
 
-34
+39
 
 frei
 frei
@@ -1286,25 +1301,14 @@ LDC: 0.50
 0.50
 
 frei
-33
-33
-33
-33
-33
-33
+38
 
 frei
 
 1.00
 10.00
 
-34
-33
-33
-33
-33
-33
-33
+39
 
 ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
 3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
@@ -1383,51 +1387,20 @@ anwendbar
 
 Normalansatz minus
 
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-33
-
 frei + bT
 frei + bT
 frei + bT
 frei + bT
 frei + bT
-33
-
-frei
-frei
-frei
-frei
-LDC: frei
-frei
-LDC: frei
-
 2.00
+frei
+frei
+frei
+frei
+LDC: frei
+frei
+LDC: frei
+
 5.00
 40.00
 
@@ -1494,9 +1467,8 @@ anwendbar
 9019
 9020
 9031, 9091
-9092
 
-35
+40
 
 LDC: frei
 frei
@@ -1513,7 +1485,7 @@ LDC: 50.00
 
 22.00
 
-35
+40
 
 LDC: frei
 LDC: frei
@@ -1548,7 +1520,6 @@ frei
 LDC: frei
 frei + bT
 LDC: frei
-LDC: frei
 
 ex 1701.9999: Kristallzucker, unbearbeitet = Normalansatz minus Fr. 22.00
 
@@ -1563,6 +1534,7 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
+9092
 9098
 2002. 1010/1020
 9010
@@ -1605,16 +1577,16 @@ anwendbar
 3090/8000
 9100/9211
 9299
-9911
-36
-37
+41
+42
 
-38
-39
+43
+44
 
 16
 
-LDC: frei / andere:36
+LDC: frei
+LDC: frei / andere:41
 LDC: frei
 LDC: frei
 LDC: frei
@@ -1640,13 +1612,13 @@ LDC: frei
 LDC: frei
 frei
 LDC: frei
-LDC: frei / andere:38
-LDC: frei / andere:39
+LDC: frei / andere:43
+LDC: frei / andere:44
 LDC: frei
 frei
 LDC: frei
 frei
-LDC: frei / andere:38
+LDC: frei / andere:
 frei
 LDC: frei
 frei
@@ -1654,11 +1626,10 @@ LDC: frei
 LDC: frei
 frei
 LDC: frei
-frei
 
 Normalansatz minus
 
-37
+42
 
 30 %
 
@@ -1683,6 +1654,7 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
+9911
 9919
 9991
 9996
@@ -1729,14 +1701,14 @@ anwendbar
 1099
 2011
 2019
-2021
-2029/3000
-40
-41
-42
-43
 
-LDC: frei / andere:40
+45
+46
+47
+48
+
+frei
+LDC: frei / andere:45
 LDC: frei
 frei
 LDC: frei
@@ -1745,9 +1717,9 @@ LDC: frei
 LDC: frei
 LDC: frei
 LDC: frei
-LDC: frei / andere:41
+LDC: frei / andere:46
 LDC: frei
-LDC: frei / andere:41
+LDC: frei / andere:
 LDC: frei
 frei
 LDC: frei
@@ -1758,17 +1730,17 @@ LDC: frei
 LDC: frei
 LDC: frei
 frei
-LDC: frei / andere:42
+LDC: frei / andere:47
 frei
-LDC: frei / andere:42
+LDC: frei / andere:
 LDC: frei
 LDC: frei
-LDC: frei
-frei
-LDC: frei / andere:43
 LDC: frei
 frei
-LDC: frei / andere:43
+LDC: frei / andere:48
+LDC: frei
+frei
+LDC: frei / andere:
 LDC: frei / andere: 127.50
 frei + bT
 LDC: frei / andere 127.50
@@ -1780,17 +1752,15 @@ frei + bT
 frei
 frei
 frei
-frei
 
 Normalansatz minus
 
 andere: 14.00
 andere: 14.00
 
-andere:43
-andere:43
+andere:
+andere:
 
-10.00
 10.00
 10.00
 
@@ -1811,6 +1781,8 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
+2021
+2029/3000
 2103. 1000/2000
 3011
 3018/9000
@@ -1852,16 +1824,13 @@ anwendbar
 2309. 1021/1029
 2401. 1090, 2090
 3090
-2402. 1000
-2010/2020
-9000
 
-44
-45
-46
+49
+50
 
 18
 
+frei
 frei
 frei
 frei
@@ -1872,10 +1841,11 @@ frei
 
 Normalansatz minus
 
+10.00
 5.00
 
-44
-45
+49
+50
 
 frei
 frei + bT
@@ -1911,13 +1881,9 @@ frei
 
 LDC: frei
 LDC: frei
-LDC: frei
-LDC: frei / andere: 46
-LDC: frei
 
 ex 2106.9021/9023: andere als solche auf der Grundlage von Kernobst = frei + bT
 ex 2106.9024: andere als solche auf der Grundlage von Kernobst = frei
-ex 2402.2010/2020: «Beedies» = frei
 
 632.911
 
@@ -1928,6 +1894,9 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
+2402. 1000
+2010/2020
+9000
 2403. 1000
 9100/9930
 2501. 0010/
@@ -1967,13 +1936,14 @@ anwendbar
 3507. 1010/
 3603. 0000
 3604. 1000/9000
-3605. 0000/
-3808. 9000
-3809. 1010
-47
+51
+52
 
 Normalansatz minus
 
+LDC: frei
+LDC: frei / andere: 51
+LDC: frei
 LDC: frei
 frei
 frei
@@ -2002,17 +1972,15 @@ frei
 LDC: 6.00 / andere: 1.80
 frei
 frei
-frei
-47
 
 6.00
 
-47
-
 frei
-4.50
+52
 
-3604.1000/9000: aus China = Normalansatz minus 30%; aus den übrigen Entwicklungsländern = frei
+ex 2402.2010/2020: «Beedies» = frei
+3604.1000/9000: aus China = Normalansatz minus 30%; aus den übrigen
+Entwicklungsländern = frei
 
 19
 
@@ -2025,6 +1993,9 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
+3605. 0000/
+3808. 9000
+3809. 1010
 3809. 1090/
 3811. 2900
 3811. 9090/
@@ -2066,16 +2037,14 @@ anwendbar
 5607. 9090/
 5608. 1900
 5608 .9000
-5609. 0000/
-5702. 1000
-5702. 2000
-
-48
+53
 
 20
 
 Normalansatz minus
 
+frei
+4.50
 frei
 frei
 frei
@@ -2124,12 +2093,7 @@ LDC: frei
 LDC: frei
 
 andere: 50 %
-andere:48
-
-LDC: frei
-frei
-
-andere: 50 %
+andere:53
 
 andere: 50 %
 
@@ -2141,6 +2105,9 @@ Zollpräferenzenverordnung
 
 Tarif-Nr.
 
+5609. 0000/
+5702. 1000
+5702. 2000
 5702 .3100/
 5704. 9000
 5705. 0000
@@ -2155,8 +2122,8 @@ Tarif-Nr.
 6602. 0000/
 9706. 0000
 
-49
-50
+54
+55
 
 Präferenz-Zollansatz
 anwendbar
@@ -2164,10 +2131,15 @@ anwendbar
 Normalansatz minus
 
 LDC: frei
+frei
+
+andere: 50 %
+
+LDC: frei
 LDC: frei
 
 andere: 50 %
-andere:49
+andere:54
 
 LDC: frei
 frei
@@ -2179,9 +2151,7 @@ LDC: frei
 andere: 50 %
 
 frei
-50
-
-50
+55
 
 frei
 
@@ -2195,7 +2165,7 @@ frei
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Anhang 251
+Anhang 256
 
 Teil 1: Liste der Entwicklungsländer und -gebiete, denen
 Zollpräferenzen gewährt werden
@@ -2241,7 +2211,7 @@ Ghana
 Guinea
 Guinea-Bissau
 Kamerun
-51
+56
 
 22
 
@@ -2300,7 +2270,7 @@ Afghanistan
 Bahrain
 Bangladesch
 Bhutan
-Chinaa) 52
+Chinaa) 57
 Indien
 Indonesien
 Irak
@@ -2344,7 +2314,7 @@ Ecuador
 El Salvador
 Grenada
 Guatemala
-52
+57
 
 Jungfern-Inseln, Amerikanische
 Jungfern-Inseln, Britische
@@ -2471,7 +2441,7 @@ Vanuatu
 
 Fussnoten
 a)
-Die Präferenzansätze der Kapitel 50–64 des schweizerischen Zolltarifs53
+Die Präferenzansätze der Kapitel 50–64 des schweizerischen Zolltarifs58
 (Spinnstoffe, Waren daraus und Schuhe) sowie der Nr. 9405.9912 (Lampenschirme) sind
 auf Waren mit Ursprung in diesem Land nicht anwendbar, ausgenommen: Waren der
 Nrn. 5001.0000, 5002.0000, ex 5007.2010 (Pongée-, Habutai-, Honan-, Shantung- oder
@@ -2497,7 +2467,7 @@ Kaffee und Zubereitungen auf der Grundlage dieser Auszüge, Essenzen oder
 Konzentrate) des schweizerischen Zolltarifs beträgt für Waren mit Ursprung in diesem
 Land FR. 144.50 je 100 kg brutto.
 
-53
+58
 
 SR 632.10 Anhang
 
@@ -2507,7 +2477,7 @@ SR 632.10 Anhang
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Anhang 354
+Anhang 359
 (Art. 1 Abs. 2)
 
 Präferenzen für LDC im Agrarbereich ab 1. April 2004
@@ -2515,7 +2485,7 @@ Produkt
 
 Konzession für LDC ab 1.4.2004
 Kapitel oder
-Nummer des Tarifs55 (im Verhältnis zum Normaltarif)**
+Nummer des Tarifs60 (im Verhältnis zum Normaltarif)**
 
 Fleisch und geniessbare Schlachtnebenprodukte
 (Fische, Krebstiere, Weichtiere und
@@ -2567,8 +2537,8 @@ Pflanzensäfte und -auszüge)
 
 11
 
-54
-55
+59
+60
 
 26
 
