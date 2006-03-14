@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "631.015"
-title: "Arrêté portant application provisoire de l'article 11, alinéa 1, de la loi fédérale sur l'harmonisation des impôts directs des cantons et des communes"
+title: "Arrêté portant application provisoire de l'article 11, alinéa 1, de la loi fédérale sur l'harmonisation des impôts directs des cantons et des communes (LHID)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/62907/fr"
+version: "2006-03-15"
+source: "https://www.lexfind.ch/tolv/62908/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11953"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ mars
 Arrêté
 portant application provisoire de l'article 11, alinéa 1,
 de la loi fédérale sur l'harmonisation des impôts directs
-des cantons et des communes
+des cantons et des communes (LHID)
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les arrêts du Tribunal fédéral, du 26 octobre 2005;
