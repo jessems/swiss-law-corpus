@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l'exercice des droits politiques"
 lang: "fr"
-version: "2003-12-30"
-source: "https://www.lexfind.ch/tolv/169845/fr"
+version: "2006-03-25"
+source: "https://www.lexfind.ch/tolv/169847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -34,10 +34,9 @@ a) les citoyens et citoyennes suisses, âgés de 18 ans révolus, domiciliés da
 b) dans les limites fixées par le droit fédéral, les Suisses et Suissesses de l'étranger, âgés de 18 ans révolus, jouissant de leurs droits politiques et qui en font la demande par
 l'intermédiaire de la représentation suisse auprès de laquelle ils sont immatriculés.
 Art. 2 (9)
-Art. 3 (9) En matière communale
-1 Sont électeurs et électrices en matière communale les citoyens et citoyennes jouissant de leurs droits politiques qui sont domiciliés dans la commune depuis 3 mois au moins; ce délai
-d'attente ne s'applique pas aux ressortissants de la commune.
-2 Le délai court du jour de l'enregistrement à l'office cantonal de la population (ci-après : office).
+Art. 3 (32) En matière communale
+Sont électeurs et électrices en matière communale les citoyens et citoyennes suisses ainsi que les ressortissants étrangers, domiciliés dans la commune et jouissant de leurs droits
+politiques.
 Art. 4 (9)
 Art. 5 Rôles électoraux
 1 Les électeurs et électrices, à l'exception des Suisses et Suissesses de l'étranger, sont inscrits d'office sur les rôles électoraux, tenus à jour par l'office. (9)
@@ -85,7 +84,6 @@ Art. 17(9) Lieu où s'exerce le droit de vote
 Etablissements hospitaliers ou de retraite
 
 3 L'électeur ou l'électrice séjournant durablement dans un établissement hospitalier ou de retraite a la faculté d'exercer son droit de vote dans l'arrondissement électoral où se trouvait
-
 son dernier domicile politique dans le canton avant son entrée dans l'établissement, à condition qu'il en fasse la demande.
 
 Chapitre III Arrondissements électoraux et locaux de vote
@@ -171,9 +169,9 @@ Art. 28(9) Publicité des signatures
 Les listes des signatures peuvent être consultées au service des votations et élections jusqu'à la clôture du scrutin.
 Art. 29(9) Vérification
 La chancellerie d'Etat vérifie si les prises de position et les listes de candidats remplissent les conditions légales.
-
 Art. 29A(19) Transparence
 1 Tout parti politique, association ou groupement qui dépose des listes de candidats pour des élections fédérales, cantonales ou municipales soumet chaque année ses comptes
+
 annuels à l'inspection cantonale des finances, avec la liste de ses donateurs.
 2 Les dons anonymes ou sous pseudonyme sont interdits.
 3 De même, tout groupement qui dépose une prise de position lors d'une votation fédérale, cantonale ou municipale dépose dans les 60 jours les comptes relatifs à l'opération de vote
@@ -253,9 +251,9 @@ c) enregistrer les réclamations des électeurs et, sauf dispositions contraires
 d) organiser le dépouillement des bulletins et la récapitulation des votes.
 2 Les décisions de la présidence sont prises à la majorité des membres présents. En cas d'égalité de voix, celle du président est prépondérante.
 Art. 42(9) Fonction des jurés
-
 1 Les jurés sont chargés du contrôle de l'identité des électeurs et de la surveillance de l'urne.
 2 Ils effectuent le dépouillement des bulletins et la récapitulation des votes.
+
 Art. 43(9) Aménagement
 1 La mairie doit aménager les locaux de vote de manière à assurer l'indépendance de l'électeur, la facilité et le secret du vote. Des isoloirs sont disposés à cet effet.
 2 Elle met à disposition des emplacements pour l'affichage.
@@ -263,7 +261,7 @@ Art. 44(9)
 Art. 45 Police du local
 1 La police du local et de ses abords appartient à la présidence qui peut requérir l'aide de la force publique.
 2 Toute manifestation est interdite à l'intérieur du local de vote, ainsi qu'à ses abords.
-3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de justice, police et sécurité. (9)
+3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département des institutions. (9)
 [Art. 46, 47] (9)
 Art. 48(9) Matériel
 La chancellerie d'Etat fournit à tous les locaux de vote le matériel nécessaire au scrutin.
@@ -299,9 +297,9 @@ les explications y relatives.
 Art. 53(20) Votations cantonales et communales
 1 Les électeurs reçoivent de l'Etat pour les votations cantonales et des communes pour les votations communales, au plus tôt quinze jours avant le jour de la votation mais au plus tard
 dix jours avant cette date :
-- le bulletin de vote;
-- les textes soumis à la votation;
-- des explications qui comportent, s'il y a lieu, un commentaire des autorités d'une part et des auteurs du référendum ou de l'initiative d'autre part.
+– le bulletin de vote;
+– les textes soumis à la votation;
+– des explications qui comportent, s'il y a lieu, un commentaire des autorités d'une part et des auteurs du référendum ou de l'initiative d'autre part.
 2 Les délais d'expédition fixés par la loi fédérale sur les droits politiques et figurant à l'article 52 s'appliquent également aux votations cantonales et communales organisées
 simultanément à un scrutin fédéral.
 3 Les électeurs inscrits sur le rôle électoral des Suisses de l'étranger reçoivent de l'Etat pour les votations cantonales, au plus tôt quatre semaines avant le jour de la votation, les
@@ -336,8 +334,8 @@ Art. 57(22) Manière d'exprimer sa volonté
 posées.
 2 Lors d'un vote sur une initiative et un contre-projet, l'électeur doit au surplus exprimer sa volonté en cochant, sur le bulletin de vote, la case « initiative » ou la case « contre-projet »
 pour répondre à la question subsidiaire posée.
-
 Art. 58 Choix des candidats
+
 1 L'électeur ne peut porter son choix que sur les candidats dont les noms figurent sur une liste régulièrement déposée.
 Absence de liste
 
@@ -415,9 +413,9 @@ Feuille d'avis officielle. Cette publication comporte également les résultats 
 3 La publication mentionne qu'un recours est ouvert contre les résultats de l'opération électorale.
 
 Chapitre XIII Validation des opérations électorales
-
 Art. 77 Validation
 1 Le Conseil d'Etat valide par voie d'arrêté les opérations électorales à l'expiration du délai de recours et, le cas échéant, après la liquidation des recours, à l'exception de l'élection au
+
 Grand Conseil et au Conseil national.
 2 La validation de l'élection du Grand Conseil a lieu conformément à la loi portant règlement du Grand Conseil de la République et canton de Genève et celle du Conseil national,
 conformément aux dispositions de la loi fédérale sur les droits politiques.
@@ -503,8 +501,8 @@ b) pour un référendum municipal, dans les délais fixés par la constitution;
 c) pour une initiative cantonale, dans les 4 mois à dater de la publication de son texte dans la Feuille d'avis officielle;
 d) pour une initiative municipale, dans les 2 mois à dater de l'approbation donnée conformément à l'article 86, alinéa 1, lettre c.
 2 Si le délai expire un samedi, un dimanche ou un jour férié, l'échéance est reportée au prochain jour ouvrable.
-
 Art. 90 Nullité
+
 L'inobservation de l'une des formalités prévues aux articles 86, 87 et 89 entraîne la nullité du référendum ou de l'initiative.
 Art. 91 Contrôle des signatures
 1 Après le dépôt au service des votations et élections des référendums et initiatives, celui-ci fait vérifier sans frais la qualité d'électeur des signataires, dans le plus bref délai. (16)
@@ -586,7 +584,6 @@ Art. 106 Incompatibilité pour cause de parenté
 1 Ne peuvent être élus simultanément dans une même commune aux fonctions de conseiller administratif, de maire et d'adjoint : des conjoints, des parents en ligne directe, des frères
 et des soeurs, ainsi que des alliés au premier degré.
 2 En cas d'incompatibilité, le candidat ayant obtenu le plus de suffrages est élu.
-
 3 En cas d'égalité des voix, le candidat le plus âgé est élu.
 4 En cas d'égalité de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins de la chancellerie d'Etat.
 
@@ -665,9 +662,9 @@ Art. 122 (17) Mode d'élection
 4 Au premier tour de scrutin, sont élus les candidats qui ont obtenu les deux tiers des suffrages exprimés. En cas d'égalité de suffrages, le candidat le plus âgé est élu. S'il y a égalité
 de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins d'un scrutateur désigné conformément à la loi portant règlement du Grand Conseil.
 5 Les postes non pourvus au premier tour font l'objet d'un second tour de scrutin, selon les conditions du premier tour et au plus tard 6 semaines après celui-ci.
-
 6 Les postes non pourvus après le deuxième tour de scrutin font l'objet d'une élection complémentaire par les employeurs et les salariés de chaque groupe professionnel, qui élisent
 séparément leurs prud'hommes, l'élection se faisant au scrutin de liste à la majorité relative.
+
 Art. 123 (17) Liste de candidats
 1 Les organisations professionnelles qui désirent participer à l'élection, déposent en chancellerie d'Etat leur liste de candidats.
 2 Les listes de candidats doivent être signées par 20 employeurs ou salariés éligibles, appartenant au même groupe professionnel et déposées le lundi avant midi 5 semaines au moins
@@ -741,7 +738,6 @@ Art. 137 (17) Dépouillement
 4 Un procès-verbal des opérations de dépouillement est établi et doit être signé par les membres des bureaux de dépouillement.
 Art. 138 (17) Publication des résultats
 Le Conseil d'Etat publie dans la Feuille d'avis officielle les résultats de l'élection.
-
 Election complémentaire en cours de législature et fin de la fonction de prud'hommes (17)
 
 Art. 139 (17) Election complémentaire en cours de législature
@@ -754,10 +750,22 @@ a) lorsque le titulaire employeur ou salarié :
 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l'honneur;
 2° est tombé en faillite ou a été l'objet d'un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l'honneur;
 b) lorsque le titulaire employeur devient salarié ou inversement.
-2 Tout prud'homme qui tombe sous le coup des dispositions de l'alinéa 1 est tenu d'en aviser immédiatement le département de justice, police et sécurité.
-3 Le greffier des tribunaux de prud'hommes signale d'office et sans délai au département de justice, police et sécurité les cas de fin de fonction dont il a connaissance.
+2 Tout prud'homme qui tombe sous le coup des dispositions de l'alinéa 1 est tenu d'en aviser immédiatement le département des institutions.
+3 Le greffier des tribunaux de prud'hommes signale d'office et sans délai au département des institutions les cas de fin de fonction dont il a connaissance.
 4 Ce département informe aussitôt l'intéressé que sa fonction prend fin immédiatement.
-[Art. 141, 142, 143, 144, 145, 146, 147, 148] (17)
+
+§ 7(31) Cour des comptes
+Art. 141 (31) Mode et date
+L'élection des membres de la Cour des comptes a lieu conformément à l'article 141 de la constitution genevoise, au cours de la période allant du 15 avril au 31 mai.
+Art. 142 (31) Conditions
+1 Les candidats qui se présentent pour la première fois à l'une des fonctions proposées doivent justifier qu'ils remplissent les conditions prévues par la loi sur la Cour des comptes.
+L'article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction
+de magistrat à la Cour des comptes.
+2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d'Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le
+siège vacant.
+Art. 143 (31) Acceptation
+Les magistrats élus doivent faire connaître au Conseil d'Etat, dans les 8 jours qui suivent la publication des résultats de l'élection, s'ils acceptent les fonctions qui leur sont confiées.
+[Art. 144, 145, 146, 147, 148] (17)
 
 Chapitre III Elections proportionnelles
 Section 1 Système proportionnel applicable aux élections cantonales et municipales
@@ -809,6 +817,7 @@ Art. 163 Elus
 1 Lorsque le nombre de sièges auquel chaque liste a droit est connu, les candidats de cette liste qui ont réuni le plus grand nombre de suffrages sont proclamés élus.
 2 En cas d'égalité de suffrages entre candidats d'une même liste, le candidat le plus âgé est élu.
 3 En cas d'égalité de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins de la chancellerie d'Etat.
+
 Art. 164 (9) Sièges non pourvus lors d'élections générales
 1 Si une liste obtient plus de sièges qu'elle n'a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de
 candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale.
@@ -822,7 +831,6 @@ Election complémentaire
 Art. 165 Ordre de remplacement
 En cas de vacance, le candidat qui a obtenu le plus de suffrages après le dernier élu de la liste où la vacance s'est produite est élu en remplacement.
 Art. 166 (9) Liste épuisée en cours de législature
-
 Si la liste est épuisée, avant les 3 mois qui précèdent la date de l'élection générale, la procédure prévue à l'article 164 s'applique.
 
 Section 2 Types d'élections proportionnelles
@@ -886,6 +894,7 @@ Art. 183 Dispositions générales
 Est passible des peines de police, s'il n'y a pas lieu à application des articles 279 à 283 du code pénal, quiconque :
 a) concernant l'exercice du droit de vote :
 1° se présente sous une fausse identité ou atteste faussement de l'identité d'un autre électeur;
+
 2° biffe frauduleusement le nom d'un électeur sur les registres électoraux; (9)
 3° obtient ou tente d'obtenir l'inscription d'un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l'allégation de faits dont il
 connaît la fausseté;
@@ -900,7 +909,6 @@ c) concernant le bulletin :
 4° distribue des bulletins de vote dans les locaux de vote;
 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
 d) concernant diverses opérations :
-
 1° renverse ou détruit intentionnellement une urne;
 2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, registres ou pièces destinés à établir le résultat du vote;
 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d'initiative;
@@ -951,7 +959,7 @@ vigueur
 
 A 5 05
 
-L sur l’exercice des droits politiques
+L sur l'exercice des droits politiques
 
 15.10.1982
 
@@ -1057,6 +1065,12 @@ a. : 2, 4, 7, 16, 35, 44, 46-47, 49/2, 59/3, 60, 61/2-3, 68-70, 71/3, 97, 157, 1
 
 30.12.2003
 
+10.06.2005
+27.01.2006
+
+26.01.2006
+25.03.2006
+
 a. approuvée par le Conseil fédéral
 le 17.03.1993
 Modifications :
@@ -1080,17 +1094,21 @@ a. : 141-148
 n.t. : 24/4, 54/4, 116
 24. n. : titre V, 192, n.t. : 62/1
 25. n.t. : 72
+
+24/8) 24/5-7;
+
 26. n. : (d. : 30/2-3
 27. n.t. : 117/1
 28. n.t. : 103/2
 29. n.t. : 4°cons., 119/1;
 a. : chap. IV du titre II, 178
-30. n. : 119/3 (d. : 119/3
-
-24/8) 24/5-7;
 
 30/5-6) 30/2-4; n.t. : 30/1
 
-119/4)
+30. n. : (d. : 119/3
+31. n. : § 7, 141, 142, 143
+32. n.t. : 3
+
+119/4) 119/3
 
 LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
