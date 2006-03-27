@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protokoll vom 1. März 1973 über Strassenmarkierungen zum Europäischen Zusatzübereinkommen zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2004-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20040615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20040615-de-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20060328/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20060328-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19782
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 31. August 2004)
+(Stand am 28. März 2006)
 
 Die Vertragsparteien
 die auch Vertragsparteien des am 8. November 19683 in Wien zur Unterzeichnung
@@ -88,7 +88,7 @@ Im Verhältnis unter den Vertragsparteien hebt dieses Protokoll bei seinem Inkra
 
 2
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -179,7 +179,7 @@ für die Abgabe des in Absatz 7 vorgesehenen Einverständnisses.
 
 4
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -209,8 +209,7 @@ Absatz 1 bestellten Schiedsrichter ist für die streitenden Vertragsparteien bin
 Art. 10
 Dieses Protokoll ist nicht so auszulegen, als hindere es eine Vertragspartei, Massnahmen zu ergreifen, die sie für ihre innere oder äussere Sicherheit als notwendig
 erachtet und die mit der Charta der Vereinten Nationen5 vereinbar und auf die Erfordernisse der Lage beschränkt sind.
-Art. 11
-1. Jeder Staat kann bei der Unterzeichnung dieses Protokolls oder bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde erklären, dass er sich durch Artikel
+
 5
 
 SR 0.120
@@ -221,6 +220,8 @@ SR 0.120
 
 Strassenverkehr
 
+Art. 11
+1. Jeder Staat kann bei der Unterzeichnung dieses Protokolls oder bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde erklären, dass er sich durch Artikel
 9 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind gegenüber einer
 Vertragspartei, die eine solche Erklärung abgegeben hat, durch Artikel 9 nicht
 gebunden.
@@ -272,6 +273,8 @@ d)
 den Zeitpunkt des Inkrafttretens von Änderungen zu diesem Protokoll nach
 Artikel 6 Absätze 2, 5 und 7;
 
+Prot. über Strassenmarkierungen
+
 e)
 
 die Kündigungen nach Artikel 7;
@@ -280,14 +283,12 @@ f)
 
 das Ausserkrafttreten dieses Protokolls nach Artikel 8.
 
-Strassenverkehrszeichen – Prot.
-
 0.741.201.2
 
 Art. 13
 Nach dem 1. März 1974 wird die Urschrift dieses Protokolls beim Generalsekretär
 der Vereinten Nationen hinterlegt, der allen in Artikel 2 bezeichneten Staaten beglaubigte Abschriften übersendet.
-Zu Urkund dessen haben die von ihren Regierungen gehörig befugten Unterzeichneten diese Protokoll unterschrieben.
+Zu Urkund dessen haben die von ihren Regierungen gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 Geschehen zu Genf am ersten März neunzehnhundertdreiundsiebzig in einer einzigen Urschrift in englischer, französischer und russischer Sprache, wobei jeder
 Wortlaut gleichermassen verbindlich ist.
 
@@ -329,7 +330,7 @@ Jedoch
 –
 
 können die Markierungen zur Kennzeichnung der Flächen, auf denen das
-Parken erlaubt oder beschränkt ist, blau sein;
+Parken bestimmten Bedingungen oder Beschränkungen unterliegt, blau sein;
 
 –
 
@@ -340,22 +341,19 @@ Parken verboten ist, gelb sein;
 
 muss die am Rand des Gehwegs oder der Fahrbahn angebrachte ununterbrochene oder unterbrochene Linie, die anzeigt, dass das Halten oder das
 Parken verboten oder beschränkt sind, gelb sein;»
-Bereinigt gemäss der am 27. Nov. 1995 in Kraft getretenen Änd. (AS 1996 502).
+Bereinigt gemäss der am 27. Nov. 1995 in Kraft getretenen Änd. (AS 1996 502) und der
+am 28. März 2006 in Kraft getretenen Änd. (AS 2007 3713).
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
 Zusätzliche Absätze, die unmittelbar nach Absatz 2 einzufügen sind:
-Diese Absätze lauten: «Wenn eine gelbe Linie benutzt wird, um auf Verbote oder
-Beschränkungen des Haltens oder Parkens hinzuweisen und bereits eine weisse
-Linie zur Kennzeichnung des Fahrbahnrands vorhanden ist, muss die gelbe Linie auf
-der äusseren Seite neben der weissen angebracht werden.
-Wenn es notwendig ist, die durch Dauermarkierungen festgelegte Verkehrsregelung
-vorübergehend aufzuheben und wenn hierzu die Dauermarkierungen durch andere
-Markierungen ersetzt werden, müssen alle vorübergehend angebrachten Markierungen von anderer Farbe sein als die normalerweise für die Verkehrslenkung oder für
-Verbote oder Beschränkungen des Haltens oder des Parkens verwendete Farbe. Um
-die vorübergehenden Strassenmarkierungen besser sichtbar zu machen, sind vorzugsweise Nägel zu verwenden.»
+Dieser Absatz lautet:
+Wenn eine gelbe Linie benutzt wird, um auf Verbote oder Beschränkungen des
+Haltens oder Parkens hinzuweisen und bereits eine weisse Linie zur Kennzeichnung
+des Fahrbahnrands vorhanden ist, muss die gelbe Linie auf der äusseren Seite neben
+der weissen angebracht werden.
 7. Zu Anhang 8 des Übereinkommens (Strassenmarkierungen)
 Kapitel II (Längsmarkierungen) (Zeichnung A-1)
 A. Abmessungen
@@ -381,6 +379,11 @@ Die Unterscheidung zwischen i «Ausserhalb von Ortschaften» und ii «In Ortscha
 Nummer 8 erster Satz lautet:
 «Auf Strassen mit Gegenverkehr und zwei Fahrstreifen soll die Mitte der Fahrbahn
 durch eine Längsmarkierung angezeigt werden (Zeichnung A-2).»
+Nummer 9
+Diese Nummer lautet: «Auf Strassen mit Gegenverkehr und drei Fahrstreifen sollen
+die Fahrstreifen in der Regel durch unterbrochene Linien (Zeichnung A-3) angezeigt
+werden. Eine oder zwei ununterbrochene Linien oder eine unterbrochene Linie
+neben einer ununterbrochenen Linie sollen nur in besonderen Fällen verwendet
 
 9
 
@@ -388,11 +391,6 @@ durch eine Längsmarkierung angezeigt werden (Zeichnung A-2).»
 
 Strassenverkehr
 
-Nummer 9
-Diese Nummer lautet: «Auf Strassen mit Gegenverkehr und drei Fahrstreifen sollen
-die Fahrstreifen in der Regel durch unterbrochene Linien (Zeichnung A-3) angezeigt
-werden. Eine oder zwei ununterbrochene Linien oder eine unterbrochene Linie
-neben einer ununterbrochenen Linie sollen nur in besonderen Fällen verwendet
 werden. Zwei ununterbrochene Linien können vor Kuppen, Kreuzungen oder Bahnübergängen sowie an Stellen mit beschränkter Sichtweite verwendet werden.»
 Nummer 10
 Diese Nummer lautet: «Auf Strassen mit Gegenverkehr und mehr als drei Fahrstreifen sollen die beiden Verkehrsrichtungen durch eine ununterbrochene Linie getrennt
@@ -419,18 +417,23 @@ Nummer 15
 Diese Nummer lautet: «Man bezeichnet als ‹Sichtweite› den Abstand, in dem ein auf
 der Fahrbahnoberfläche befindlicher Gegenstand einer bestimmten Höhe von einem
 Beobachter gesehen werden kann, dessen Auge sich auf gleicher Höhe oder unter
-
-10
-
-Strassenverkehrszeichen – Prot.
-
-0.741.201.2
-
 der des Gegenstandes befindet7. Wird es für erforderlich erachtet, die Benutzung des
 dem Gegenverkehr vorbehaltenen Fahrbahnteiles an bestimmten Kreuzungen oder
 an Stellen mit beschränkter Sichtweite (Kuppen, Kurven und so weiter) oder auf
 Abschnitten mit enger Fahrbahn oder einer anderen Besonderheit zu verbieten, so
 sollen Beschränkungen auf’ Strecken, wo die Sichtweite unter einem bestimmten
+7
+
+10
+
+Unter Berücksichtigung der gegenwärtigen Konstruktionsmerkmale der Kraftfahrzeuge
+wird empfohlen, 1 m (3 Fuss 4 Zoll) für die Augenhöhe und 1,20 m (4 Fuss) für die Höhe
+des Gegenstandes anzunehmen.
+
+Prot. über Strassenmarkierungen
+
+0.741.201.2
+
 Mindestmass M liegt, durch ununterbrochene Linien nach den Zeichnungen A-12
 bis A-19 angeordnet werden. Lassen die örtlichen Verhältnisse eine Anbringung
 ununterbrochener Linien nicht zu, sollen Warnlinien nach Artikel 26 Absatz 2 Buchstabe a Ziffer 11 des Übereinkommens angebracht werden.»
@@ -446,9 +449,6 @@ Bedingungen (Kurve oder Krümmung des Vertikalprofils, Vorhandensein oder
 Fehlen eines Mittelbereichs, bei dem die Sichtweite M in beiden Richtungen überschreitet).»
 Nummer 18
 Diese Nummer lautet: «Auf Strassen mit drei Fahrstreifen sind zwei Markierungsarten möglich:
-
-7
-
 a)
 
 Die Fahrbahn kann in zwei breitere Fahrstreifen eingeteilt werden, eine
@@ -466,10 +466,10 @@ Die Zeichnung A-14 zeigt die Markierung einer Strasse mit einem konvexen
 Abschnitt in der Steigung. Die Markierung ist die gleiche, ob sich AB und
 CD überschneiden oder nicht. In Kurven mit starkem Gefälle können die
 gleichen Grundsätze angewendet werden. In ebenen Kurven können den
-
-Unter Berücksichtigung der gegenwärtigen Konstruktionsmerkmale der Kraftfahrzeuge
-wird empfohlen, 1 m (3 Fuss 4 Zoll) für die Augenhöhe und 1,20 m (4 Fuss) für die Höhe
-des Gegenstandes anzunehmen.
+Fahrzeugen an der Aussenseite der Kurve zwei Fahrstreifen zugewiesen
+werden, da diese Fahrzeuge eine bessere Sicht beim Überholen haben. Die
+Zeichnung A-19 gibt ein Beispiel für diese Markierung, welche gleich bleibt,
+ob sich AB und CD überschneiden oder nicht.»
 
 11
 
@@ -477,10 +477,6 @@ des Gegenstandes anzunehmen.
 
 Strassenverkehr
 
-Fahrzeugen an der Aussenseite der Kurve zwei Fahrstreifen zugewiesen
-werden, da diese Fahrzeuge eine bessere Sicht beim Überholen haben. Die
-Zeichnung A-19 gibt ein Beispiel für diese Markierung, welche gleich bleibt,
-ob sich AB und CD überschneiden oder nicht.»
 Nummern 19 bis 21
 Die Bestimmungen dieser Nummern werden nicht angewendet.
 Nummer 22 erster Satz
@@ -514,15 +510,15 @@ Diese Nummer lautet: «Falls es nützlich ist, an bestimmten Kreuzungen den Füh
 anzuzeigen, wie sie nach links in Ländern mit Rechtsverkehr, wie sie nach rechts in
 Ländern mit Linksverkehr abzubiegen haben, können Leitlinien oder Pfeile verwendet werden. Die empfohlene Länge der Striche und der Abstände beträgt 0,50 m
 (1 Fuss 8 Zoll) (Zeichnungen A-28 und A-29). Die Leitlinien in Zeichnung A-29 a
+können durch Pfeile ergänzt werden. Die Pfeile in der Zeichnung A-29 b können
+durch Leitlinien ergänzt werden.»
 
 12
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
-können durch Pfeile ergänzt werden. Die Pfeile in der Zeichnung A-29 b können
-durch Leitlinien ergänzt werden.»
 8. Zu Anhang 8 des Übereinkommens (Strassenmarkierungen) –
 Kapitel III (Quermarkierungen)
 B. Haltlinien
@@ -554,18 +550,17 @@ Fuss 8 Zoll) liegen. Die für Fussgängerüberwege empfohlene Mindestbreite betr
 auf Strassen, wo die Geschwindigkeit auf 60 km/h (37 mph) oder darunter beschränkt ist, 2,50 m (8 Fuss) (Zeichnung A-36). Auf anderen Strassen beträgt die
 Mindestbreite der Fussgängerüberwege 4 m (13 Fuss). Aus Sicherheitsgründen
 sollen die auf diesen Strassen gelegenen Fussgängerüberwege zusätzlich mit Lichtzeichenanlagen versehen sein.»
-
+E. Radfahrüberwege
+Nummer 38
+Diese Nummer lautet: «Radfahrüberwege sollen durch zwei unterbrochene Linien
+gekennzeichnet werden. Diese Linien sollen vorzugsweise aus Quadraten mit einer
+Seitenlänge von 0,40 m bis 0,60 m (16 bis 24 Zoll) bestehen, die durch Abstände
 13
 
 0.741.201.2
 
 Strassenverkehr
 
-E. Radfahrüberwege
-Nummer 38
-Diese Nummer lautet: «Radfahrüberwege sollen durch zwei unterbrochene Linien
-gekennzeichnet werden. Diese Linien sollen vorzugsweise aus Quadraten mit einer
-Seitenlänge von 0,40 m bis 0,60 m (16 bis 24 Zoll) bestehen, die durch Abstände
 voneinander getrennt sind, deren Länge der Seitenlänge der Quadrate entspricht. Der
 Überweg soll wenigstens 1,80 m (6 Fuss) bei Radwegen für eine Verkehrsrichtung
 und 3 m (9 Fuss 9 Zoll) bei Radwegen für beide Verkehrsrichtungen breit sein. Bei
@@ -599,15 +594,16 @@ Diese Nummer lautet: «Die Buchstaben und Ziffern sollen wegen des kleinen Winke
 verlängert sein. Wenn die Annäherungsgeschwindigkeiten nicht mehr als 60 km/h
 (38 mph) betragen, sollen die Buchstaben und Ziffern mindestens 1,60 m (5 Fuss
 4 Zoll) (Zeichnungen A-43 bis A-48) lang sein. Wenn die Annäherungsgeschwindigkeiten mehr als 60 km/h (38 mph) betragen, sollen die Buchstaben und Ziffern
-14
-
-Strassenverkehrszeichen – Prot.
-
-0.741.201.2
-
 mindestens 2,50 m (8 Fuss) lang sein. Die Zeichnungen A-49 bis A-54 zeigen Buchstaben und Ziffern mit einer Länge von 4 m.»
 Nummer 43
 Die Bestimmung dieser Ziffer wird nicht angewendet.
+
+14
+
+Prot. über Strassenmarkierungen
+
+0.741.201.2
+
 E. Markierungen auf der Fahrbahn und auf angrenzenden Anlagen der Strasse
 i) Markierung zur Kennzeichnung von Parkbeschränkungen
 Nummer 45
@@ -629,7 +625,7 @@ Längsmarkierungen
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -647,7 +643,7 @@ Markierung von Fahrbahnen mit Gegenverkehr und drei Fahrstreifen
 
 18
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -667,7 +663,7 @@ darunter einen Umkehrfahrstreifen
 
 20
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -683,7 +679,7 @@ Markierung von Einbahnstrassen
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -698,7 +694,7 @@ Markierung einer Fahrbahn der Autobahn
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -710,7 +706,7 @@ Strassenverkehrszeichen – Prot.
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -730,7 +726,7 @@ mit beschränkter Sichtweite
 
 28
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -750,7 +746,7 @@ mit beschränkter Sichtweite
 
 30
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -764,7 +760,7 @@ Zeichnung A-18
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -776,7 +772,7 @@ Strassenverkehrszeichen – Prot.
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -791,7 +787,7 @@ Vorankündigungspfeil
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -803,7 +799,7 @@ Strassenverkehrszeichen – Prot.
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -820,7 +816,7 @@ Markierung mit Leitlinien an Kreuzungen
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -837,7 +833,7 @@ Markierung mit Leitlinien und Pfeilen an Kreuzungen
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -854,7 +850,7 @@ Einordnungsfahrstreifen vor Kreuzungen
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -870,7 +866,7 @@ Zeichnung A-33
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -888,7 +884,7 @@ Warndreieck zur Warnung vor einer Kreuzung mit einer Vorfahrtstrasse
 
 48
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -900,7 +896,7 @@ Strassenverkehrszeichen – Prot.
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -917,7 +913,7 @@ Einordnungspfeile
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -936,7 +932,7 @@ Kreuzungen, wo ein Einordnen vor der ersten Kreuzung erforderlich ist
 
 54
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -951,7 +947,7 @@ Geschwindigkeitsbegrenzung von 60 km/h oder weniger
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -969,7 +965,7 @@ Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -988,7 +984,7 @@ Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbegrenzung v
 
 60
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -1007,7 +1003,7 @@ Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -1026,7 +1022,7 @@ Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -1046,7 +1042,7 @@ von 60 km/h oder weniger
 
 66
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -1066,7 +1062,7 @@ Geschwindigkeitsbeschränkung
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -1087,7 +1083,7 @@ Geschwindigkeitsbeschränkung
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -1108,7 +1104,7 @@ Geschwindigkeitsbeschränkung
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -1129,7 +1125,7 @@ Geschwindigkeitsbeschränkung
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -1146,7 +1142,7 @@ Markierung eines Parkverbots
 
 Strassenverkehr
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
@@ -1297,7 +1293,7 @@ Radfahrwegen).
 
 78
 
-Strassenverkehrszeichen – Prot.
+Prot. über Strassenmarkierungen
 
 0.741.201.2
 
