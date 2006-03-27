@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Übereinkommen vom 8. November 1968 über den Strassenverkehr (mit Anhängen)"
 lang: "de"
-version: "2004-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20040621/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20040621-de-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20060328/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20060328-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19783
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 7. September 2004)
+(Stand am 16. Mai 2006)
 
 Vorbemerkung
 Die deutsche Übersetzung der nachfolgenden fünf Übereinkommen (französischer
@@ -265,12 +265,12 @@ Hilfe von Pedalen oder Handkurbeln, angetrieben wird;
 m) «Motorfahrräder» sind zwei- oder dreirädrige Fahrzeuge mit einem Verbrennungsmotor, dessen Zylinderinhalt 50 cm3 (3,05 Kubikzoll) und dessen
 durch die Bauart bestimmte Höchstgeschwindigkeit 50 km (30 Meilen) in
 der Stunde nicht übersteigt. Die Vertragsparteien haben jedoch das Recht, in
-ihren innerstaatlichen Rechtsvorschriften solche Fahrzeuge nicht als
-Motorfahrräder anzusehen, die nicht hinsichtlich ihrer Verwendungsmöglichkeiten die Merkmale von Fahrrädern haben – insbesondere das Merkmal,
-durch Pedale angetrieben werden zu können – oder deren durch die Bauart
-bestimmte Höchstgeschwindigkeit, deren Masse4 oder gewisse Merkmale
-des Motors gegebene Grenzen übersteigen. Nichts in dieser Begriffsbestimmung ist so auszulegen, als hindere es die Vertragsparteien, hinsichtlich der
-Anwendung ihrer innerstaatlichen Rechtsvorschriften für den Strassenverkehr, die Motorfahrräder völlig den Fahrrädern gleichzustellen;
+ihren innerstaatlichen Rechtsvorschriften solche Fahrzeuge nicht als Motorfahrräder anzusehen, die nicht hinsichtlich ihrer Verwendungsmöglichkeiten
+die Merkmale von Fahrrädern haben – insbesondere das Merkmal, durch Pedale angetrieben werden zu können – oder deren durch die Bauart bestimmte
+Höchstgeschwindigkeit, deren Masse4 oder gewisse Merkmale des Motors
+gegebene Grenzen übersteigen. Nichts in dieser Begriffsbestimmung ist so
+auszulegen, als hindere es die Vertragsparteien, hinsichtlich der Anwendung
+ihrer innerstaatlichen Rechtsvorschriften für den Strassenverkehr, die Motorfahrräder völlig den Fahrrädern gleichzustellen;
 
 4
 5
@@ -1018,12 +1018,7 @@ Verkehr in der Richtung freigegeben wird, in die er sich zu begeben wünscht, we
 dadurch die Bewegung anderer Verkehrsteilnehmer in Richtung des freigegebenen
 Verkehrs nicht behindert wird.
 7. . . .19 Die Führer nicht schienengebundener Fahrzeuge müssen den Schienenfahrzeugen die Vorfahrt gewähren.
-Art. 19
 
-Bahnübergänge
-
-Jeder Verkehrsteilnehmer muss bei der Annäherung an einen Bahnübergang und bei
-dessen Überquerung besondere Vorsicht walten lassen. Insbesondere
 19
 
 18
@@ -1034,6 +1029,12 @@ Worte gestrichen durch die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 34
 
 Übereink.
 
+Art. 19
+
+Bahnübergänge
+
+Jeder Verkehrsteilnehmer muss bei der Annäherung an einen Bahnübergang und bei
+dessen Überquerung besondere Vorsicht walten lassen. Insbesondere
 a)
 
 muss jeder Fahrzeugführer mit mässiger Geschwindigkeit fahren;
@@ -1082,9 +1083,7 @@ solche fehlen, dürfen die Fussgänger auf der Fahrbahn gehen; wenn ein Radweg
 vorhanden ist und die Verkehrsdichte es ihnen erlaubt, dürfen sie auf dem Radweg
 gehen, aber ohne den Verkehr der Radfahrer und der Führer von Motorfahrrädern zu
 behindern.
-4. Wenn Fussgänger entsprechend den Absätzen 2 und 3 die Fahrbahn benutzen,
-müssen sie sich so dicht wie möglich an den Fahrbahnrand halten.
-5. Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften folgendes vorzusehen: wenn Fussgänger die Fahrbahn benutzen, müssen sie, ausser wenn dies ihre
+
 20
 21
 
@@ -1097,6 +1096,9 @@ Ursprünglich Bst. d.
 
 Strassenverkehr
 
+4. Wenn Fussgänger entsprechend den Absätzen 2 und 3 die Fahrbahn benutzen,
+müssen sie sich so dicht wie möglich an den Fahrbahnrand halten.
+5. Es wird empfohlen, in den innerstaatlichen Rechtsvorschriften folgendes vorzusehen: wenn Fussgänger die Fahrbahn benutzen, müssen sie, ausser wenn dies ihre
 Sicherheit gefährden würde, auf der der Verkehrsrichtung entgegengesetzten Seite
 gehen. Jedoch müssen Personen, die ein Fahrrad, ein Motorfahrrad oder ein Kraftrad
 schieben, sowie Fussgängergruppen, die von einer Aufsichtsperson geführt werden
@@ -1144,9 +1146,6 @@ Verhalten der Führer gegenüber Fussgängern
 
 1. Jeder Fahrzeugführer muss Verhaltensweisen vermeiden, durch die Fussgänger in
 Gefahr gebracht werden könnten.
-2. Unbeschadet des Artikels 7 Absatz 1, des Artikels 11 Absatz 9 und des Artikels 13 Absatz 1, wenn ein als solcher gekennzeichneter oder durch Markierungen
-auf der Fahrbahn begrenzter Fussgängerüberweg vorhanden ist,
-
 22
 
 20
@@ -1157,6 +1156,8 @@ Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
 
 Übereink.
 
+2. Unbeschadet des Artikels 7 Absatz 1, des Artikels 11 Absatz 9 und des Artikels 13 Absatz 1, wenn ein als solcher gekennzeichneter oder durch Markierungen
+auf der Fahrbahn begrenzter Fussgängerüberweg vorhanden ist,
 a)
 
 müssen die Fahrzeugführer, wenn der Fahrzeugverkehr an diesem Fussgängerüberweg durch Verkehrslichtzeichen oder durch einen Verkehrspolizisten
@@ -1991,7 +1992,7 @@ für die der Führerschein gilt, vorausgesetzt, dass der Führerschein noch gül
 und von einer anderen Vertragspartei oder einem ihrer Teilgebiete oder von einem
 Verband ausgestellt worden ist, der dazu von dieser anderen Vertragspartei oder
 einem ihrer Teilgebiete ermächtigt wurde. Dieser Absatz gilt nicht für Lernführerscheine.
-3. Ungeachtet des vorstehenden Absatzes:
+
 39
 40
 41
@@ -2006,6 +2007,7 @@ Bereinigt gemäss der am 3. Sept. 1993 in Kraft getretenen Änd. (AS 1993 3402).
 
 Strassenverkehr
 
+3. Ungeachtet des vorstehenden Absatzes:
 a)
 
 wenn die Geltung des Führerscheins durch einen besonderen Vermerk davon
@@ -2061,13 +2063,12 @@ b)
 
 die vorgenannten Führerscheine anzuerkennen, die für Personen ausgestellt
 worden sind, die zur Zeit der Ausstellung ihren ordentlichen Wohnsitz nicht
-im Hoheitsgebiet hatten, in dem der Führerschein ausgestellt wurde oder de-
 
 0.741.10
 
 Übereink.
 
-ren Wohnsitz seit dieser Ausstellung in ein anderes Hoheitsgebiet verlegt
+im Hoheitsgebiet hatten, in dem der Führerschein ausgestellt wurde oder deren Wohnsitz seit dieser Ausstellung in ein anderes Hoheitsgebiet verlegt
 worden ist.
 Art. 42
 
@@ -2329,7 +2330,7 @@ gerichtete schriftliche Notifikation kündigen. Die Kündigung wird ein Jahr nac
 Eingang der Notifikation beim Generalsekretär wirksam.
 Art. 51
 Dieses Übereinkommen tritt ausser Kraft, wenn zu irgendeinem Zeitpunkt die Zahl
-der Vertragsparteien während zwölf aufeinanderfolgender Monate weniger als fünf
+der Vertragsparteien während zwölf aufeinander folgender Monate weniger als fünf
 beträgt.
 Art. 52
 Jede Streitigkeit zwischen zwei oder mehreren Vertragsstaaten über die Auslegung
@@ -3683,7 +3684,7 @@ Belgien*
 Bosnien und Herzegowina
 Brasilien*
 Bulgarien*
-Côte d'Ivoire*
+Côte d’Ivoire*
 Dänemark*
 Deutschland*
 Estland*
@@ -4342,13 +4343,10 @@ SR 0.741.101
 an denen es beteiligt ist, einem Schiedsverfahren unterworfen werden.
 Schweiz
 Vorbehalte
-Zu Artikel 11 Absatz 1 Buchstabe a
-Die Schweiz behält sich das Recht vor, durch nationales Recht zu verordnen, dass
-Rad- und Motorfahrradfahrer eine Motorfahrzeugkolonne immer rechts überholen
-dürfen.
+...52
 Zu Artikel 18 Absatz 3
 Artikel 18 Absatz 3 wird von der Schweiz in Übereinstimmung mit der Fassung von
-Ziffer 15 des Anhangs zum Europäischen Zusatzübereinkommen vom 1. Mai 197152
+Ziffer 15 des Anhangs zum Europäischen Zusatzübereinkommen vom 1. Mai 197153
 zu diesem Übereinkommen angewendet.
 Erklärungen
 Zu Artikel 3 Absatz 3
@@ -4369,9 +4367,16 @@ Simbabwe
 Gleiche Erklärung wie Monaco.
 Südafrika
 Gleicher Vorbehalt wie Belarus.
-
+Tschechische Republik
+Gleiche Erklärung wie Monaco.
 52
 
+53
+
+Die Schweiz hat am 12. Dez. 2005 dem Generalsekretär der Vereinten Nationen
+notifiziert, dass sie den bei der Hinterlegung der Ratifikationsurkunde des Übereink.
+abgegebenen Vorbehalt hinsichtlich Art. 11 Abs. 1 Bst. a zurückziehe, mit Wirkung seit
+28. März 2006 (AS 2006 1881).
 SR 0.741.101
 
 77
@@ -4380,17 +4385,15 @@ SR 0.741.101
 
 Strassenverkehr
 
-Tschechische Republik
-Gleiche Erklärung wie Monaco.
 Ukraine
 Gleicher Vorbehalt wie Belarus.
 Ungarn
-Ungarn betrachtet sich durch Artikel 18 Absatz 3 des Übereinkommens in der Fassung des Europäischen Zusatzübereinkommens53 zu jenem Übereinkommen als
+Ungarn betrachtet sich durch Artikel 18 Absatz 3 des Übereinkommens in der Fassung des Europäischen Zusatzübereinkommens54 zu jenem Übereinkommen als
 gebunden.
 Uruguay
 Gleiche Erklärung wie Monaco.
 
-Mitteilungen der Vertragsparteien 54
+Mitteilungen der Vertragsparteien 55
 Dänemark
 Die dänische Regierung kann die vorgeschlagenen Änderungen der nachstehenden
 Bestimmungen nicht annehmen:
@@ -4428,25 +4431,26 @@ Vorbehalt betreffend Artikel 19 Buchstabe d des Übereinkommens
 Die Bundesrepublik Deutschland betrachtet sich durch die Änderungen des
 Artikels 19 Buchstabe d des Übereinkommens nicht als gebunden.
 
-53
+3.
+
 54
+55
 
 78
 
+Vorbehalt betreffend Artikel 23 Absatz 3 Buchstaben b iv und c des Übereinkommens
+
 SR 0.741.101
-AS 1993 3423. Diese Mitteilungen beziehen sich auf die am 3. Sept. 1993 in Kraft getretene Änd. (AS 1993 3402).
+AS 1993 3423. Diese Mitteilungen beziehen sich auf die am 3. Sept. 1993 in Kraft
+getretene Änd. (AS 1993 3402).
 
 Übereink.
 
-3.
-
 0.741.10
 
-Vorbehalt betreffend Artikel 23 Absatz 3 Buchstaben b iv und c des Übereinkommens
 Die Bundesrepublik Deutschland betrachtet sich durch die Änderungen des
 Artikels 23 Absatz 3 Buchstaben b iv und c des Übereinkommens nicht als
 gebunden.
-
 4.
 
 Vorbehalt betreffend Artikel 32 Absätze 8, 10 Buchstabe c und 15 des Übereinkommens
@@ -4497,6 +4501,7 @@ Absatz 2 des Übereinkommens nicht als gebunden.
 3.
 
 Finnland betrachtet sich durch den ersten Satz der vorgeschlagenen Änderung des Artikels 32 Absatz 6 des Übereinkommens nicht als gebunden.
+
 79
 
 0.741.10

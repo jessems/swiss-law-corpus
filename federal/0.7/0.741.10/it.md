@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convenzione dell'8 novembre 1968 sulla circolazione stradale (con All.)"
 lang: "it"
-version: "2004-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20040621/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20040621-it-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20060328/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20060328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 15 dicembre 19782
 Istrumento di ratificazione depositato dalla Svizzera l’11 dicembre 1991
 Entrata in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 7 settembre 2004)
+(Stato 16 maggio 2006)
 
 Le Parti contraenti,
 nell’intento di facilitare la circolazione stradale internazionale e di accrescere la
@@ -2322,7 +2322,7 @@ Conv.
 Allegato 1
 
 Allegati
-Deroghe all'obbligo di ammettere in circolazione internazionale gli
+Deroghe all’obbligo di ammettere in circolazione internazionale gli
 autoveicoli ed i rimorchi
 1. Le Parti contraenti possono rifiutare di ammettere in circolazione internazionale
 sul loro territorio gli autoveicoli, i rimorchi e i complessi di veicoli le cui masse,
@@ -2471,7 +2471,7 @@ Conv.
 
 Allegato 4
 
-Marchi d'identificazione degli autoveicoli e dei rimorchi in circolazione
+Marchi d’identificazione degli autoveicoli e dei rimorchi in circolazione
 internazionale
 1. I marchi di identificazione comprendono:
 a)
@@ -2814,10 +2814,9 @@ b)
 
 Ogni rimorchio deve essere provvisto sulla parte posteriore di un numero
 pari di luci di posizione posteriori rosse visibili di notte con tempo chiaro
-senza abbagliare né disturbare indebitamente gli altri utenti della strada.
-Tuttavia, i rimorchi la cui larghezza non supera 0,80 m possono essere
-provvisti di una sola di tali luci se sono agganciati ad un motociclo a due
-ruote senza carrozzetta.
+senza abbagliare né disturbare indebitamente gli altri utenti della strada. Tuttavia, i rimorchi la cui larghezza non supera 0,80 m possono essere provvisti
+di una sola di tali luci se sono agganciati ad un motociclo a due ruote senza
+carrozzetta.
 
 25. Ogni autoveicolo o rimorchio che reca sulla parte posteriore un numero di
 immatricolazione deve essere munito di un dispositivo di illuminazione tale che il
@@ -3202,7 +3201,7 @@ Conv.
 
 Appendice
 
-Definizione dei filtri colorati per l'ottenimento
+Definizione dei filtri colorati per l’ottenimento
 dei colori previsti dal presente allegato (coordinate tricromatiche)
 Rosso
 
@@ -3611,7 +3610,7 @@ tutti utilizzati, le esclusioni supplementari potranno essere scritte sul retro.
 
 Conv.
 
-Campo di applicazione della convenzione il 21 giugno 2004
+Campo d'applicazione il 21 giugno 2004
 Stati partecipanti
 
 Ratifica
@@ -3632,13 +3631,13 @@ Bulgaria*
 Congo (Kinshasa)*
 Croazia
 Cuba*
-Côte d'Ivoire*
+Côte d’Ivoire*
 Danimarca*
 Estonia*
 Filippine
 Finlandia*
 Francia
-Territori d'oltre mare
+Territori d’oltre mare
 Georgia
 Germania*
 Grecia
@@ -3976,7 +3975,7 @@ Bielorussia
 Belgio
 Brasile
 Bulgaria
-Côte d'Ivoire
+Côte d’Ivoire
 Danimarca
 Estonia
 Filippine
@@ -4150,7 +4149,7 @@ In Bulgaria i ciclomotori sono assimilati ai motocicli ai fini dell’applicazio
 presente Convenzione (articolo 54, paragrafo 2).
 Congo (Kinshasa)
 IL Congo (Kinshasa) sceglie di non assimilare i ciclomotori ai motocicli.
-Côte d'Ivoire
+Côte d’Ivoire
 Vale la stessa riserva espressa dal Belarus.
 Cuba
 Valgono la stessa riserva e la stessa dichiarazione espresse dalla Bulgaria.
@@ -4299,11 +4298,11 @@ che le controversie in cui è Parte siano sottoposte ad arbitraggio.
 
 Svizzera
 Riserve
-In merito all’articolo 11 paragrafo 1 lettera a: la Svizzera si riserva il diritto di statuire nella sua legislazione nazionale una regolamentazione che consenta ai ciclisti e ai
-ciclomotoristi di sorpassare una fila di veicoli a motore sulla destra;
-in merito all’articolo 18 paragrafo 3: la Svizzera applica l’articolo 18 paragrafo 3,
+...
+47in merito all’articolo 18 paragrafo 3: la Svizzera applica l’articolo 18 paragrafo 3,
 conformemente alla versione del numero 15 dell’allegato all’Accordo europeo dei 1°
 maggio 1971 completante la Convenzione sulla circolazione stradale.
+
 Dichiarazioni
 In merito all’articolo 3 paragrafo 3: la Svizzera riconosce in circolazione internazionale tutti i certificati di immatricolazione rilasciati dalle Parti contraenti secondo il
 capitolo III della Convenzione, sempre che tali certificati non escludano
@@ -4317,8 +4316,12 @@ dell’allegato 1, paragrafo 1, l’applicazione di questo paragrafo da una Part
 e i complessi di veicoli i cui pesi, totali o per asse, o le cui dimensioni non superino i
 limiti fissati dalla sua legislazione nazionale; in tal caso, la Svizzera si riserva il
 diritto di prendere tutti i provvedimenti utili per difendere i suoi interessi.
+47
 
 76
+
+Riserva formulata al momento della ratifica riguardo all’art. 11 par. 1 lett. a, ritirata con
+effetto dal 28 mar. 2006 (RU 2006 1881).
 
 0.741.10
 
@@ -4334,7 +4337,7 @@ Vale la stessa dichiarazione espressa da Monaco.
 Zimbabwe
 Vale la stessa dichiarazione espressa da Monaco.
 
-Comunicazioni delle Parti contraenti47
+Comunicazioni delle Parti contraenti48
 Danimarca
 Il Governo danese non può accettare gli emendamenti proposti alle seguenti disposizioni:
 –
@@ -4365,7 +4368,7 @@ dell’articolo 54 della Convenzione:
 3. La Finlandia non si considera vincolata dal primo periodo dell’emendamento
 proposto nel paragrafo 6 dell’articolo 32 della Convenzione.
 
-47
+48
 
 RU 1993 3424. Queste comunicazioni si riferiscono alle modificazioni degli emendamenti
 entrati in vigore il 3 set. 1993 (RU 1993 3402).
