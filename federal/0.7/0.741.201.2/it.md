@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protocollo del 1<sup>o</sup> marzo 1973 sulla segnaletica sul piano stradale aggiuntivo all'Accordo europeo completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.)"
 lang: "it"
-version: "2004-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20040615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20040615-it-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20060328/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20060328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 15 dicembre 19782
 Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991
 Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 31 agosto 2004)
+(Stato 28 marzo 2006)
 
 Le Parti contraenti,
 Parti alla Convenzione sulla segnaletica stradale aperta alla firma a Vienna
@@ -385,7 +385,8 @@ indicati».
 
 8
 
-Aggiornato giusta gli emendamenti in vigore dal 27 nov. 1995 (RU 1996 502).
+Aggiornato dagli emendamenti in vigore dal 27 nov. 1995 (RU 1996 502) e dal
+18 mar. 2007 (RU 2007 3713).
 
 Segnaletica stradale – Prot. aggiuntivo
 
@@ -398,8 +399,7 @@ Questo paragrafo è redatto come segue:
 tonalità argento o grigio chiaro. Tuttavia:
 –
 
-i segni sulla carreggiata indicanti gli spazi dove la sosta è consentita o limitata
-potranno essere di colore blu;
+i segni sulla carreggiata indicanti gli spazi dove la sosta è soggetta a determinate condizioni o restrizioni potranno essere di colore blu;
 
 –
 
@@ -414,15 +414,10 @@ sosta sarà di colore giallo».
 
 Paragrafi addizionali da inserire immediatamente dopo il paragrafo 2 del presente
 articolo
-Questi paragrafi sono redatti come segue:
+Questo paragrafo è redatto come segue:
 «Se si impiega una striscia gialla per indicare un divieto o dei limiti di fermata o di
-sosta, e se esiste già una striscia indicante il bordo della carreggiata, la striscia gialla
-dovrà essere affiancata alla striscia bianca, dalla parte esterna di quest’ultima.
-Qualora sia necessario abrogare temporaneamente, per una breve durata, una norma di
-circolazione materializzata da segni sulla carreggiata permanenti e se i segni permanenti sono sostituiti nel frattempo con altri segni, tutti i segni temporanei dovranno
-essere di colore diverso da quello solitamente utilizzato per guidare il traffico o per
-vietare o limitare la fermata o la sosta. Per migliorare la visibilità dei segni temporanei
-sulla carreggiata, saranno utilizzati di preferenza chiodi».
+sosta, e se esiste già una striscia bianca indicante il bordo della carreggiata, la striscia
+gialla dovrà essere affiancata alla striscia bianca, dalla parte esterna di quest’ultima.»
 7. Ad Annesso 8 alla Convenzione (Segnaletica orizzontale) – Capitolo II (Segni
 longitudinali) (Figura A-l)
 A. Dimensioni
@@ -436,12 +431,6 @@ Paragrafo 5
 Questo paragrafo è redatto come segue:
 «a) Una striscia discontinua utilizzata per guidare il traffico in conformità con
 l’alinea a) i) del paragrafo 2 dell’articolo 26 della Convenzione è costituita da
-9
-
-0.741.201.2
-
-Circolazione stradale
-
 tratti di lunghezza uguale almeno a 1 m (3 piedi 4 pollici). La lunghezza degli
 intervalli dovrebbe essere normalmente da 2 a 4 volte la lunghezza dei tratti, e
 non essere comunque superiore a 12 m (40 piedi).
@@ -449,6 +438,11 @@ b)
 
 La lunghezza dei tratti di una striscia discontinua di preavviso utilizzata in
 conformità dell’alinea a) ii) del paragrafo 2 dell’articolo 26 della Convenzione dovrebbe essere da 2 a 4 volte la lunghezza degli intervalli».
+9
+
+0.741.201.2
+
+Circolazione stradale
 
 Paragrafo 6
 Tale paragrafo è redatto come segue:
@@ -479,7 +473,12 @@ Paragrafo 11
 Tale paragrafo è redatto come segue:
 «Qualora venga applicato l’alinea addizionale inserito dopo l’alinea b) del paragrafo 2
 dell’articolo 26 della Convenzione, ogni lato della o delle corsie a senso reversibile
-può essere dermarcato con due strisce discontinue affiancate di avvertimento, utiliz-
+può essere dermarcato con due strisce discontinue affiancate di avvertimento, utilizzate in conformità dell’alinea a) ii) del paragrafo 2 dell’articolo 26 della Convenzione
+(figure A-5 ed A-6).
+Paragrafo addizionale, da inserire immediatamente dopo il paragrafo 11
+Tale paragrafo è redatto come segue:
+«La figura A-7 illustra il segnalamento orizzontale di una strada a senso unico. La
+figura A-8 quello di una carreggiata autostradale».
 
 10
 
@@ -487,12 +486,6 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-zate in conformità dell’alinea a) ii) del paragrafo 2 dell’articolo 26 della Convenzione
-(figure A-5 ed A-6).
-Paragrafo addizionale, da inserire immediatamente dopo il paragrafo 11
-Tale paragrafo è redatto come segue:
-«La figura A-7 illustra il segnalamento orizzontale di una strada a senso unico. La
-figura A-8 quello di una carreggiata autostradale».
 Paragrafo 13
 Leggere «figura A-31» invece di «figure 2 e 3».
 Paragrafo addizionale, da inserire immediatamente dopo il paragrafo 13
@@ -520,7 +513,14 @@ Paragrafo 16
 Tale paragrafo è redatto come segue:
 Al valore da assegnare ad M varia a seconda delle caratteristiche della strada e delle
 condizioni di circolazione. Nelle figure da A-12 ad A-19, A (oppure D) è il punto dove
-
+la distanza di visibilità diventa inferiore ad M, mentre C (oppure B) è il punto dove la
+distanza di visibilità diviene di nuovo superiore a M».
+Paragrafo 17
+Tale paragrafo è redatto come segue:
+«Le figure A-12 (a), A-12 (b), A-13 (a), A-15 ed A-16 illustrano il segnalamento
+orizzontale delle strade a due corsie, in diverse condizioni (curve orizzontali e curve
+verticali, esistenza o assenza di una zona centrale dove la distanza di visibilità supera
+M nelle due direzioni)».
 7
 
 Tenuto conto delle caratteristiche attuali della costruzione degli autoveicoli, si consiglia di
@@ -533,14 +533,6 @@ della pavimentazione.
 
 Circolazione stradale
 
-la distanza di visibilità diventa inferiore ad M, mentre C (oppure B) è il punto dove la
-distanza di visibilità diviene di nuovo superiore a M».
-Paragrafo 17
-Tale paragrafo è redatto come segue:
-«Le figure A-12 (a), A-12 (b), A-13 (a), A-15 ed A-16 illustrano il segnalamento
-orizzontale delle strade a due corsie, in diverse condizioni (curve orizzontali e curve
-verticali, esistenza o assenza di una zona centrale dove la distanza di visibilità supera
-M nelle due direzioni)».
 Paragrafo 18
 Tale paragrafo è redatto come segue:
 Sulle strade a tre corsie, sono possibili i due metodi seguenti:
@@ -578,13 +570,6 @@ centrale richiedente una deviazione della (o delle) striscia (o strisce) continu
 continue) la obliquità di tale striscia (o di tali strisce) dovrebbe essere preferibilmente
 di almeno 1:50 sulle strade a traffico veloce, e di almeno 1:20 sulle strade nelle quali
 la velocità predominante non supera i 60 km/h (37 miglia».
-
-12
-
-Segnaletica stradale – Prot. aggiuntivo
-
-0.741.201.2
-
 Paragrafo 23
 Questo paragrafo è redatto come segue:
 «Ogni striscia continua dovrà essere preceduta da una striscia di preavviso conformemente con l’alinea a) ii) del paragrafo 2 dell’articolo 26 della Convenzione, per una
@@ -592,6 +577,13 @@ lunghezza di almeno 100 m (333 piedi) sulle strade che consentono velocità elev
 di almeno 50 m (166 piedi) sulle strade dove la velocità non è superiore a 60 km/h.
 Questa striscia di preavviso può essere completata o sostituita da frecce di rientro. Le
 figure A-23 ed A-24 mostrano esempi di tali frecce. Quando siano utilizzate più di due
+
+12
+
+Segnaletica stradale – Prot. aggiuntivo
+
+0.741.201.2
+
 frecce, la distanza tra le frecce consecutive dovrebbe diminuire mano a mano che il
 punto pericoloso si avvicina (figure A-25 ed A-26).
 D. Strisce di margine che indicano i limiti della carreggiata
@@ -619,13 +611,6 @@ trasversali)
 B. Strisce di arresto
 Paragrafo 30
 Un rinvio alla figura A-30 è inserito alla fine di questo paragrafo.
-
-13
-
-0.741.201.2
-
-Circolazione stradale
-
 Paragrafo 32
 «Le strisce di arresto possono essere integrate da strisce longitudinali (figura A-31).
 Esse possono anche essere integrate dalla parola «STOP» tracciata sulla carreggiata
@@ -633,6 +618,13 @@ Esse possono anche essere integrate dalla parola «STOP» tracciata sulla carreg
 C. Strisce che indicano il punto dove i conducenti devono dare la precedenza
 Paragrafo 33
 Questo paragrafo è redatto come segue:
+
+13
+
+0.741.201.2
+
+Circolazione stradale
+
 «La larghezza minima delle strisce dovrebbe essere di 20 cm (8 pollici) e la larghezza
 massima di 60 cm (24 pollici) (figura A-34 (a». La lunghezza dei tratti dovrebbe
 essere almeno il doppio della loro larghezza. La striscia può essere sostituita da una
@@ -664,12 +656,6 @@ costituite preferibilmente da quadrati di formato (0,40-0,60) × (0,40-0,60) m [
 dell’attraversamento ciclabile non dovrebbe essere inferiore a m 1,80 (6 piedi) per le
 piste ciclabili a senso unico e a m 3,00 (9 piedi, 9 pollici) per quelle a doppio senso.
 Negli attraversamenti obliqui i quadrati potrebbero essere sostituiti da parallelogrammi i cui lati sarebbero rispettivamente paralleli all’asse stradale ed all’asse
-14
-
-Segnaletica stradale – Prot. aggiuntivo
-
-0.741.201.2
-
 dell’attraversamento (diagramma A-37). Non si dovrebbero impiegare né inserti né
 chiodi. Il diagramma A-38 illustra un esempio di intersezione dove la pista ciclabile fa
 parte di una strada con precedenza».
@@ -677,6 +663,12 @@ parte di una strada con precedenza».
 A. Frecce di preselezione
 Paragrafo 39
 Tale paragrafo è redatto come segue:
+14
+
+Segnaletica stradale – Prot. aggiuntivo
+
+0.741.201.2
+
 «Sulle strade con un numero sufficiente di corsie per consentire una preselezione dei
 veicoli in prossimità di un’intersezione, le corsie da impiegare possono essere
 contrassegnate a mezzo dì frecce di preselezione demarcate sulla pavimentazione
@@ -705,13 +697,6 @@ miglia) l’ora, le lettere e le cifre dovrebbero avere una lunghezza minima di 
 piedi 4 pollici) (figure da A-43 a A-48). Quando detta velocità supera 60 km/h, le
 lettere e le cifre dovrebbero avere una lunghezza minima di 2,50 m (8 piedi). Le figure
 da A-49 ad A-54 forniscono modelli di lettere e di cifre di 4 metri di lunghezza».
-
-15
-
-0.741.201.2
-
-Circolazione stradale
-
 Paragrafo 43
 Non sarà applicata la disposizione di questo paragrafo.
 E. Segni sulla carreggiata e sulle opere di pertinenza della strada
@@ -729,8 +714,18 @@ Segni su ostacoli
 
 Paragrafo 46
 Tale paragrafo è redatto come segue:
+15
+
+0.741.201.2
+
+Circolazione stradale
+
 «La figura A-57 fornisce un esempio di segnalazione sugli ostacoli. Per la realizzazione di tali segni devono essere tracciate strisce alternate nere e bianche oppure nere
 e gialle».
+
+Figure
+Figura A-1
+Strisce longitudinali*
 
 16
 
@@ -738,25 +733,25 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figure
-Figura A-1
-Strisce longitudinali*
+Figura A-2
+Segnalamento orizzontale delle carreggiate a doppio senso di circolazione
+ed a 2 corsie
 
 17
 
 0.741.201.2
 
-Circolazione stradale
-
-Figura A-2
-Segnalamento orizzontale delle carreggiate a doppio senso di circolazione
-ed a 2 corsie
-
 18
+
+Circolazione stradale
 
 Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
+
+Figura A-3
+Segnalamento orizzontale delle carreggiate a doppio senso di circolazione
+ed a 3 corsie
 
 19
 
@@ -764,9 +759,9 @@ Segnaletica stradale – Prot. aggiuntivo
 
 Circolazione stradale
 
-Figura A-3
+Figura A-4
 Segnalamento orizzontale delle carreggiate a doppio senso di circolazione
-ed a 3 corsie
+ed a 4 corsie o più
 
 20
 
@@ -774,9 +769,9 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-4
+Figura A-5
 Segnalamento orizzontale delle carreggiate a doppio senso di circolazione
-ed a 4 corsie o più
+ed a 3 corsie di cui una a senso reversibile
 
 21
 
@@ -784,9 +779,9 @@ ed a 4 corsie o più
 
 Circolazione stradale
 
-Figura A-5
-Segnalamento orizzontale delle carreggiate a doppio senso di circolazione
-ed a 3 corsie di cui una a senso reversibile
+Figura A-6
+
+F
 
 22
 
@@ -794,15 +789,14 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-6
-
-F
+Figura A-7
+Segnalamento orizzontale (SO) su carreggiate a senso unico
 
 23
 
 0.741.201.2
-Figura A-7
-Segnalamento orizzontale (SO) su carreggiate a senso unico
+Figura A-8
+Segnalamento di una carreggiata d’autostrada
 
 24
 
@@ -811,9 +805,6 @@ Circolazione stradale
 Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
-
-Figura A-8
-Segnalamento di una carreggiata d’autostrada
 
 25
 
@@ -831,17 +822,21 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-28
-
 Circolazione stradale
+
+Figura A-12
+Segnalamento orizzontale (SO) di strada a doppio senso di circolazione
+in curve verticali dove la distanza di visibilità e limitata
+
+28
 
 Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-12
-Segnalamento orizzontale (SO) di strada a doppio senso di circolazione
-in curve verticali dove la distanza di visibilità e limitata
+Figura A-12 (seguito)
+Marcatura delle carreggiate a doppio senso di circolazione nelle curve verticali
+dove la distanza di visibilità è limitata
 
 29
 
@@ -849,7 +844,7 @@ in curve verticali dove la distanza di visibilità e limitata
 
 Circolazione stradale
 
-Figura A-12 (seguito)
+Figura A-14
 Marcatura delle carreggiate a doppio senso di circolazione nelle curve verticali
 dove la distanza di visibilità è limitata
 
@@ -859,26 +854,21 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-14
-Marcatura delle carreggiate a doppio senso di circolazione nelle curve verticali
-dove la distanza di visibilità è limitata
+Figura A-16
+Marcatura delle carreggiate a doppio senso di circolazione nelle curve orizzontali dove la distanza di visibilità è limitata
 
 31
 
 0.741.201.2
-
-Circolazione stradale
-
-Figura A-16
-Marcatura delle carreggiate a doppio senso di circolazione nelle curve orizzontali dove la distanza di visibilità è limitata
+Figura A-18
 
 32
+
+Circolazione stradale
 
 Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
-
-Figura A-18
 
 33
 
@@ -896,6 +886,9 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
+Figura A-23
+Freccia di rientro
+
 36
 
 Circolazione stradale
@@ -903,9 +896,6 @@ Circolazione stradale
 Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
-
-Figura A-23
-Freccia di rientro
 
 37
 
@@ -923,16 +913,20 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-40
-
 Circolazione stradale
+
+Figura A-27
+Segnalamento orizzontale (SO) in prossimità di ostacolo sulla carreggiata
+
+40
 
 Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-27
-Segnalamento orizzontale (SO) in prossimità di ostacolo sulla carreggiata
+Figura A-28
+Segnalamento orizzontale (SO) con strisce di guida e frecce di preselezione
+nelle intersezioni
 
 41
 
@@ -940,7 +934,7 @@ Segnalamento orizzontale (SO) in prossimità di ostacolo sulla carreggiata
 
 Circolazione stradale
 
-Figura A-28
+Figura A-29 a
 Segnalamento orizzontale (SO) con strisce di guida e frecce di preselezione
 nelle intersezioni
 
@@ -950,72 +944,69 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-29 a
+Figura A-29 b
 Segnalamento orizzontale (SO) con strisce di guida e frecce di preselezione
 nelle intersezioni
 
 43
 
 0.741.201.2
-
-Circolazione stradale
-
-Figura A-29 b
-Segnalamento orizzontale (SO) con strisce di guida e frecce di preselezione
-nelle intersezioni
+Figura A-30
+Striscia di arresto
 
 44
+
+Circolazione stradale
 
 Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-30
-Striscia di arresto
+Figura A-31
+Zone di preselezione
 
 45
 
 0.741.201.2
-Figura A-31
-Zone di preselezione
-
-46
 
 Circolazione stradale
-
-Segnaletica stradale – Prot. aggiuntivo
-
-0.741.201.2
 
 Figura A-32
 Intersezione a «T» con una strada a precedenza e striscia di arresto
 
-47
-
-0.741.201.2
-Figura A-33
-
-48
-
-Circolazione stradale
+46
 
 Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
+Figura A-33
+
+47
+
+0.741.201.2
+
+Circolazione stradale
+
 Figura A-34
 Intersezione con una strada a precedenza e striscia di precedenza
+
+48
+
+Segnaletica stradale – Prot. aggiuntivo
+
+0.741.201.2
+
+Figura A-35
+Triangolo orizzontale in prossimità di una strada a precedenza
 
 49
 
 0.741.201.2
 
-Circolazione stradale
-
-Figura A-35
-Triangolo orizzontale in prossimità di una strada a precedenza
-
 50
+
+Circolazione stradale
 
 Segnaletica stradale – Prot. aggiuntivo
 
@@ -1024,6 +1015,8 @@ Segnaletica stradale – Prot. aggiuntivo
 51
 
 0.741.201.2
+Figura A-38
+Intersezione a «T» con pista ciclabile anche essa prioritaria
 
 52
 
@@ -1033,13 +1026,13 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-38
-Intersezione a «T» con pista ciclabile anche essa prioritaria
+Figura A-39
+Frecce di preselezione
 
 53
 
 0.741.201.2
-Figura A-39
+Figura A-40
 Frecce di preselezione
 
 54
@@ -1050,24 +1043,24 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-40
-Frecce di preselezione
+Figura A-41
+Frecce di presegnalazione in zona di preselezione comune a due intersezioni
+molto ravvicinate
 
 55
 
 0.741.201.2
 
-Circolazione stradale
-
-Figura A-41
-Frecce di presegnalazione in zona di preselezione comune a due intersezioni
-molto ravvicinate
-
 56
+
+Circolazione stradale
 
 Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
+
+Figura A-43 a
+Alfabeto per le scritte sulle strade dove la velocità è limitata a 60 km/h o meno
 
 57
 
@@ -1075,7 +1068,7 @@ Segnaletica stradale – Prot. aggiuntivo
 
 Circolazione stradale
 
-Figura A-43 a
+Figura A-43 b
 Alfabeto per le scritte sulle strade dove la velocità è limitata a 60 km/h o meno
 
 58
@@ -1084,7 +1077,7 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-43 b
+Figura A-43 c
 Alfabeto per le scritte sulle strade dove la velocità è limitata a 60 km/h o meno
 
 59
@@ -1093,8 +1086,8 @@ Alfabeto per le scritte sulle strade dove la velocità è limitata a 60 km/h o m
 
 Circolazione stradale
 
-Figura A-43 c
-Alfabeto per le scritte sulle strade dove la velocità è limitata a 60 km/h o meno
+Figura A-43 d
+Alfabeto per iscrizioni sulle strade dove la velocità è limitata a 60 km/h o meno
 
 60
 
@@ -1102,7 +1095,7 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-43 d
+Figura A-44 a
 Alfabeto per iscrizioni sulle strade dove la velocità è limitata a 60 km/h o meno
 
 61
@@ -1111,7 +1104,7 @@ Alfabeto per iscrizioni sulle strade dove la velocità è limitata a 60 km/h o m
 
 Circolazione stradale
 
-Figura A-44 a
+Figura A-44 b
 Alfabeto per iscrizioni sulle strade dove la velocità è limitata a 60 km/h o meno
 
 62
@@ -1120,8 +1113,8 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-44 b
-Alfabeto per iscrizioni sulle strade dove la velocità è limitata a 60 km/h o meno
+Figura A-45
+Esempio di iscrizione su strade dove la velocità è limitata a 60 km/h o meno
 
 63
 
@@ -1129,7 +1122,7 @@ Alfabeto per iscrizioni sulle strade dove la velocità è limitata a 60 km/h o m
 
 Circolazione stradale
 
-Figura A-45
+Figura A-46
 Esempio di iscrizione su strade dove la velocità è limitata a 60 km/h o meno
 
 64
@@ -1138,8 +1131,9 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-46
-Esempio di iscrizione su strade dove la velocità è limitata a 60 km/h o meno
+Figura A-47 a
+Cifre per le iscrizioni sulla carreggiata di strada dove la velocità
+è limitata a 60 km/h o meno
 
 65
 
@@ -1147,7 +1141,7 @@ Esempio di iscrizione su strade dove la velocità è limitata a 60 km/h o meno
 
 Circolazione stradale
 
-Figura A-47 a
+Figura A-47 b
 Cifre per le iscrizioni sulla carreggiata di strada dove la velocità
 è limitata a 60 km/h o meno
 
@@ -1157,28 +1151,27 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-47 b
-Cifre per le iscrizioni sulla carreggiata di strada dove la velocità
-è limitata a 60 km/h o meno
+Figura A-74 c
+Cifre per le iscrizioni su strada dove la velocità è limitata a 60 km/h o meno
 
 67
 
 0.741.201.2
-
-Circolazione stradale
-
-Figura A-74 c
-Cifre per le iscrizioni su strada dove la velocità è limitata a 60 km/h o meno
+Figura A-48
+Esempio di iscrizione con cifre su strada dove la velocità
+è limitata a 60 km/h o meno
 
 68
+
+Circolazione stradale
 
 Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-48
-Esempio di iscrizione con cifre su strada dove la velocità
-è limitata a 60 km/h o meno
+Figura A-49 a
+Alfabeto per le iscrizioni sulla carreggiata di strade dove la velocità è limitata
+oltre i 60 km/h o non è limitata
 
 69
 
@@ -1186,7 +1179,7 @@ Esempio di iscrizione con cifre su strada dove la velocità
 
 Circolazione stradale
 
-Figura A-49 a
+Figura A-49 b
 Alfabeto per le iscrizioni sulla carreggiata di strade dove la velocità è limitata
 oltre i 60 km/h o non è limitata
 
@@ -1196,7 +1189,7 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-49 b
+Figura A-50
 Alfabeto per le iscrizioni sulla carreggiata di strade dove la velocità è limitata
 oltre i 60 km/h o non è limitata
 
@@ -1206,9 +1199,9 @@ oltre i 60 km/h o non è limitata
 
 Circolazione stradale
 
-Figura A-50
-Alfabeto per le iscrizioni sulla carreggiata di strade dove la velocità è limitata
-oltre i 60 km/h o non è limitata
+Figura A-51
+Esempio di iscrizioni su strade con limite di velocità superiore a 60 km/h,
+o senza limite
 
 72
 
@@ -1216,7 +1209,7 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-51
+Figura A-52
 Esempio di iscrizioni su strade con limite di velocità superiore a 60 km/h,
 o senza limite
 
@@ -1226,7 +1219,7 @@ o senza limite
 
 Circolazione stradale
 
-Figura A-52
+Figura A-53
 Esempio di iscrizioni su strade con limite di velocità superiore a 60 km/h,
 o senza limite
 
@@ -1236,16 +1229,15 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-53
-Esempio di iscrizioni su strade con limite di velocità superiore a 60 km/h,
-o senza limite
+Figura A-54
+Esempio di iscrizioni con cifre su strade con limite di velocità
+superiore a 60 km/h, o senza limite
 
 75
 
 0.741.201.2
-Figura A-54
-Esempio di iscrizioni con cifre su strade con limite di velocità
-superiore a 60 km/h, o senza limite
+Figura A-55
+Segni sul piano stradale di divieto di sosta
 
 76
 
@@ -1255,33 +1247,24 @@ Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
 
-Figura A-55
-Segni sul piano stradale di divieto di sosta
+Figura A-56
+Segni indicanti divieto di sosta
 
 77
 
 0.741.201.2
-Figura A-56
-Segni indicanti divieto di sosta
+Figura A-57
+Segnalamento di un ostacolo
 
 78
 
 Circolazione stradale
 
+0.741.201.2
+
 Segnaletica stradale – Prot. aggiuntivo
 
-0.741.201.2
-
-Figura A-57
-Segnalamento di un ostacolo
-
-79
-
-0.741.201.2
-
-Circolazione stradale
-
-Campo d'applicazione del protocollo il 15 giugno 2004
+Campo d’applicazione del Protocollo il 15 giugno 2004
 Stati partecipanti
 
 Ratifica
@@ -1408,7 +1391,7 @@ Entrata in vigore
 1985
 1985
 
-Riserve e dichiarazioni, vedi qui appresso
+Riserve e dichiarazioni, vedi qui appresso.
 
 Riserve e dichiarazioni
 Austria
@@ -1420,11 +1403,11 @@ bianchi.
 Belarus
 Il Belarus non si considera vincolata alle disposizioni dell’articolo 9 del protocollo.
 
-80
-
-Segnaletica stradale – Prot. aggiuntivo
+79
 
 0.741.201.2
+
+Circolazione stradale
 
 Danimarca
 Le riserve espresse dalla Danimarca nei confronti della Convenzione e dell’Accordo
@@ -1458,11 +1441,11 @@ Svezia
 Le riserve espresse dalla Svezia nei confronti della Convenzione e dell’Accordo si
 applicano ugualmente al presente protocollo.
 
-81
+80
+
+Segnaletica stradale – Prot. aggiuntivo
 
 0.741.201.2
-
-Circolazione stradale
 
 Svizzera
 Riserve
@@ -1477,4 +1460,10 @@ Riserva identica a quella espressa dal Belarus.
 Ungheria
 Riserva identica a quella della Bielorussia.
 
+81
+
+0.741.201.2
+
 82
+
+Circolazione stradale

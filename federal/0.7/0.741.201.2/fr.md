@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protocole du 1<sup>er</sup> mars 1973 sur les marques routières, additionnel à l'Accord européen complétant la Convention sur la signalisation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe)"
 lang: "fr"
-version: "2004-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20040615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20040615-fr-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20060328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20060328-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 19781
 Instrument de ratification déposé par la Suisse le 11 décembre 1991
 Entré en vigueur pour la Suisse le Il décembre 1992
 
-(Etat le 31 août 2004)
+(Etat le 28 mars 2006)
 
 Les Parties contractantes,
 Parties à la Convention sur la signalisation routière ouverte à la signature à Vienne le
@@ -330,12 +330,12 @@ article
 Ces paragraphes se liront comme suit:
 «Une ligne continue sur la bordure du trottoir ou sur le bord de la chaussée signifie
 que, sur toute la longueur de cette ligne et du côté de la chaussée où elle est apposée,
-
 5
 
 8
 
-Mise à jour par les amendements, en vigueur depuis le 27 nov. 1995 (RO 1996 502).
+Mise à jour par les Amendements entrés en vigueur le 27 nov. 1995 (RO 1996 502) et
+l'Amendement entré en vigueur le 28 mars 2006 (RO 2007 3713).
 
 Signalisation routière – prot. add.
 
@@ -356,8 +356,8 @@ Ce paragraphe se lira comme suit:
 «Les marques routières devront être blanches. Le terme «blanche» couvre les nuances argent ou gris clair. Toutefois:
 –
 
-les marques indiquant les emplacements où le stationnement est permis ou
-limité pourront être de couleur bleue;
+les marques indiquant les emplacements où le stationnement est soumis à
+certaines conditions ou restrictions pourront être de couleur bleue;
 
 –
 
@@ -369,24 +369,12 @@ la ligne continue ou discontinue apposée sur la bordure du trottoir ou sur le
 bord de la chaussée pour indiquer une interdiction ou des restrictions à
 l’arrêt ou au stationnement sera de couleur jaune.»
 
-Paragraphes additionnels à insérer immédiatement après le paragraphe 2 de cet
-article
-Ces paragraphes se liront comme suit:
-«Si l’on emploie une ligne jaune pour indiquer une interdiction ou des restrictions à
+Paragraphe additionnel à insérer immédiatement après le par. 2 de cet article
+Ce paragraphe se lira comme suit:
+Si l’on emploie une ligne jaune pour indiquer une interdiction ou des restrictions à
 l’arrêt ou au stationnement, et s’il existe déjà une ligne blanche indiquant le bord de
 la chaussée, la ligne jaune devra être accolée à la ligne blanche, du côté extérieur de
 celle-ci.
-S’il y a lieu d’abroger temporairement, pendant une courte durée, la règle de circulation matérialisée par des marques permanentes et si, pour ce faire, on remplace les
-marques permanentes par d’autres marques, toutes les marques temporaires devront
-être d’une couleur autre que celle normalement utilisée pour orienter la circulation
-ou pour interdire ou restreindre l’arrêt ou le stationnement. Pour rendre mieux visibles les marques routières temporaires, on utilisera de préférence des plots.»
-
-9
-
-0.741.201.2
-
-Circulation routière
-
 7. Ad Annexe 8 à la Convention (Marques routières) – Chapitre II (Marques longitudinales) (diagramme A-1)
 A. Dimensions
 Paragraphe 2
@@ -396,6 +384,13 @@ Ce paragraphe se lira comme suit:
 marquer la séparation entre une voie de circulation normale et une voie d’accélération, une voie de décélération ou la combinaison d’une voie d’accélération et d’une
 voie de décélération, devrait être au moins le double de celle d’une ligne discontinue
 normale.»
+
+9
+
+0.741.201.2
+
+Circulation routière
+
 Paragraphe 5
 Ce paragraphe se lira comme suit:
 «a) Une ligne discontinue utilisée pour guider la circulation conformément à
@@ -424,13 +419,6 @@ continues, ou une ligne discontinue accolée à une ligne continue, ne devraient
 utilisées que dans des cas particuliers. Deux lignes continues pourront être utilisées à
 l’approche d’un sommet de côte, d’une intersection et d’un passage à niveau, ainsi
 qu’aux endroits où la visibilité est réduite.»
-
-10
-
-Signalisation routière – prot. add.
-
-0.741.201.2
-
 Paragraphe 10
 Ce paragraphe se lira comme suit:
 «Sur les routes à deux sens comportant plus de trois voies, les deux sens de la circulation devraient être séparés par une ligne continue. Toutefois, deux lignes continues
@@ -441,6 +429,12 @@ Paragraphe 11
 Ce paragraphe se lira comme suit:
 «S’il est fait application de l’alinéa additionnel inséré après l’alinéa b) du paragraphe
 2 de l’Article 26 de la Convention, chacun des bords de la ou des voies où le sens de
+10
+
+Signalisation routière – prot. add.
+
+0.741.201.2
+
 la circulation peut être inversé pourra être marqué par une double ligne discontinue
 d’avertissement, utilisée conformément à l’alinéa a) ii) du paragraphe 2 de l’Article
 26 de la Convention (diagrammes A-5 et A-6).»
@@ -463,6 +457,15 @@ Ce paragraphe se lira comme suit:
 «On appelle «distance de visibilité» la distance à laquelle un objet d’une certaine
 hauteur placé sur la chaussée peut être vu par un observateur se tenant sur la chaussée et dont l’œil est à une hauteur égale ou inférieure à celle de l’objet6. Lorsqu’il y
 a lieu d’interdire l’utilisation de la partie de la chaussée réservée à la circulation en
+sens inverse à certaines intersections, ou en des endroits où la distance de visibilité
+est réduite (sommets de côtes, virages, etc.) ou sur des sections où la chaussée devient étroite ou présente quelque autre particularité, les restrictions devraient être
+imposées sur les sections où la distance de visibilité est inférieure à un certain minimum M, au moyen de lignes continues placées conformément aux diagrammes A-12
+à A-19. Lorsque des circonstances locales rendent impossible l’apposition de lignes
+continues, il devrait être employé des lignes d’avertissement conformément à
+l’alinéa a) ii) du paragraphe 2 de l’Article 26 de la Convention.»
+Paragraphe 16
+Ce paragraphe se lira comme suit:
+«La valeur à adopter pour M varie avec les caractéristiques de la route et les conditions de circulation. Sur les diagrammes A-12 à A-19, A (ou D) est le point où la
 6
 
 Compte tenu des caractéristiques actuelles de la construction automobile, il est conseillé
@@ -475,15 +478,6 @@ comme la hauteur de l’objet.
 
 Circulation routière
 
-sens inverse à certaines intersections, ou en des endroits où la distance de visibilité
-est réduite (sommets de côtes, virages, etc.) ou sur des sections où la chaussée devient étroite ou présente quelque autre particularité, les restrictions devraient être
-imposées sur les sections où la distance de visibilité est inférieure à un certain minimum M, au moyen de lignes continues placées conformément aux diagrammes A-12
-à A-19. Lorsque des circonstances locales rendent impossible l’apposition de lignes
-continues, il devrait être employé des lignes d’avertissement conformément à
-l’alinéa a) ii) du paragraphe 2 de l’Article 26 de la Convention.»
-Paragraphe 16
-Ce paragraphe se lira comme suit:
-«La valeur à adopter pour M varie avec les caractéristiques de la route et les conditions de circulation. Sur les diagrammes A-12 à A-19, A (ou D) est le point où la
 distance de visibilité devient inférieure à M, tandis que C (ou B) est le point où la
 distance de visibilité devient de nouveau supérieure à M.»
 Paragraphe 17
@@ -495,9 +489,6 @@ M dans les deux directions).»
 Paragraphe 18
 Ce paragraphe se lira comme suit:
 «Sur les routes à trois voies, deux méthodes sont possibles:
-
-12
-
 a)
 
 La chaussée peut être ramenée à deux voies plus larges, ce qui peut être jugé
@@ -515,14 +506,9 @@ AB et CD ne se chevauchent pas. Si elles se chevauchent, ce type de marquage emp
 le marquage du diagramme A-13 (c). Le diagramme A-14 illustre le marquage d’une route à profil vertical convexe. Le marquage est le même, que
 AB et CD se chevauchent ou non. Dans les virages associés à une pente assez importante, les mêmes principes peuvent être adoptés. Dans les virages
 en plat, deux voies peuvent être affectées aux véhicules circulant à
-l’extérieur de la courbe, qui ont une meilleure visibilité lors des dépasse-
-
-Signalisation routière – prot. add.
-
-0.741.201.2
-
-ments. Le diagramme A-19 donne un exemple de ce marquage qui reste le
+l’extérieur de la courbe, qui ont une meilleure visibilité lors des dépassements. Le diagramme A-19 donne un exemple de ce marquage qui reste le
 même, que AB et CD se chevauchent ou non.»
+
 Paragraphes 19 à 21
 Les dispositions de ces paragraphes ne seront pas appliquées.
 Paragraphe 22, première phrase
@@ -531,6 +517,13 @@ les lignes à utiliser pour indiquer un changement de la largeur disponible de l
 chaussée, ainsi que dans le diagramme A-22, qui indique un obstacle ou le début
 d’une zone réservée centrale nécessitant une déviation de la (des) ligne(s) continue(s), cette inclinaison de la ligne (des lignes) devrait être de préférence de 1/50 ou
 moins sur les routes à grandes vitesses et de 1/20 ou moins sur les routes où la vitesse n’est pas supérieure à 60 km/h (37 miles).»
+
+12
+
+Signalisation routière – prot. add.
+
+0.741.201.2
+
 Paragraphe 23
 Ce paragraphe se lira comme suit:
 «Toute ligne continue devrait être précédée d’une ligne d’avertissement conformément à l’alinéa a) ii) du paragraphe 2 de l’Article 26 de la Convention, sur une distance d’au moins 100 m (333 pieds) sur les routes à grandes vitesses, et d’au moins
@@ -553,12 +546,6 @@ Paragraphe 28
 Ce paragraphe se lira comme suit:
 «S’il est souhaitable, à certaines intersections, d’indiquer aux conducteurs comment
 traverser l’intersection, tourner à gauche, dans les pays de circulation à droite, ou
-13
-
-0.741.201.2
-
-Circulation routière
-
 comment tourner à droite, dans les pays de circulation à gauche, des lignes de guidage ou des flèches peuvent être employées. La longueur recommandée pour les
 traits et les intervalles est 0,50 m (1 pied 8 pouces) (diagrammes A-28 et A-29). Les
 lignes de guidage figurant sur le diagramme A-29 (a) peuvent être complétées par
@@ -568,6 +555,13 @@ par des lignes de guidage.»
 B. Lignes d’arrêt
 Paragraphe 30
 Un renvoi au diagramme A-30 est inséré à la fin de ce paragraphe.
+
+13
+
+0.741.201.2
+
+Circulation routière
+
 Paragraphe 32
 Ce paragraphe se lira comme suit:
 «Les lignes d’arrêt peuvent être complétées par des lignes longitudinales (diagramme A-31). Elles peuvent aussi être complétées par le mot «STOP» dessiné sur
@@ -592,15 +586,7 @@ Ce paragraphe se lira comme suit:
 «L’espacement entre les bandes qui marquent les passages pour piétons devrait être
 au moins égal à la largeur de ces bandes et ne pas être supérieur au double de cette
 largeur: la largeur totale d’un espacement et d’une bande devrait être comprise entre
-0,80 m (2 pieds 8 pouces) et 1,40 m (4 pieds 8 pouces). La largeur minimale re-
-
-14
-
-Signalisation routière – prot. add.
-
-0.741.201.2
-
-commandée pour les passages pour piétons est de 2,50 m (8 pieds) sur les routes où
+0,80 m (2 pieds 8 pouces) et 1,40 m (4 pieds 8 pouces). La largeur minimale recommandée pour les passages pour piétons est de 2,50 m (8 pieds) sur les routes où
 la vitesse est limitée à 60 km (37 miles) par heure ou moins (diagramme A-36). Sur
 les autres routes, la largeur minimale des passages pour piétons est de 4 m (13
 pieds). Pour des raisons de sécurité, les passages pour piétons situés sur ces routes
@@ -612,6 +598,12 @@ Ce paragraphe se lira comme suit:
 Ces lignes discontinues seraient constituées de préférence par des carrés (0,400,60) x
 (0,40-0,60) m [(16-24) x (16-24) pouces] séparés par des intervalles égaux à leur
 côté. La largeur du passage ne devrait pas être inférieure à 1,80 m (6 pieds) pour les
+14
+
+Signalisation routière – prot. add.
+
+0.741.201.2
+
 pistes cyclables à sens unique et à 3 m (9 pieds 9 pouces) pour les pistes cyclables à
 circulation dans les deux sens. Aux passages obliques, les carrés pourraient être
 remplacés par des parallélogrammes dont les côtés seraient respectivement parallèles
@@ -636,12 +628,6 @@ façon à écarter la circulation du point dangereux, peuvent être utilisées a
 divergence et de convergence (diagramme A-42). Le diagramme A-42 (a) donne un
 exemple de zone dans laquelle les véhicules circulant du côté de la ligne continue ne
 doivent pas entrer et dans laquelle les véhicules circulant du côté de la ligne discontinue ne peuvent pénétrer qu’avec prudence. Le diagramme A-21 indique le marquage de zones dont l’entrée est absolument interdite.»
-15
-
-0.741.201.2
-
-Circulation routière
-
 C. Inscriptions
 Paragraphe 42
 Ce paragraphe se lira comme suit:
@@ -653,6 +639,13 @@ miles) par heure, les lettres et les chiffres devraient avoir une longueur minim
 d’approche dépassent 60 km/h, les lettres et les chiffres devraient avoir une longueur
 minimale de 2,50 m. (8 pieds). Les diagrammes A-49 à A-54 donnent des exemples
 de lettres et de chiffres de 4 m. de longueur.»
+
+15
+
+0.741.201.2
+
+Circulation routière
+
 Paragrahe 43
 La disposition de ce paragraphe ne sera pas appliquée.
 E. Marques sur la chaussée et sur les ouvrages annexes de la route
