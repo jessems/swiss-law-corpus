@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2004-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20040615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20040615-de-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20060328/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20060328-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ format: "pdf"
 
 Europäisches Zusatzübereinkommen
 zum Übereinkommen über Strassenverkehrszeichen,
-das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde
+das in Wien am 8. November 1968 zur Unterzeichnung
+aufgelegt wurde
 Abgeschlossen in Genf am 1. Mai 1971
 Von der Bundesversammlung genehmigt am 15. Dezember 19782
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 31. August 2004)
+(Stand am 28. März 2006)
 
 Die Vertragsparteien,
 die auch Vertragsparteien des am 8. November 19683 in Wien zur Unterzeichnung
@@ -64,16 +65,19 @@ Strassenverkehr
 zum Beitritt offen, der Vertragspartei des am 8. November 1968 in Wien zur Unterzeichnung aufgelegten Übereinkommens über Strassenverkehrszeichen ist. Die
 Beitrittsurkunden sind beim Generalsekretär zu hinterlegen.
 Art. 3
-1. Jeder Staat kann bei der Unterzeichnung der Ratifikation, dem Beitritt oder jederzeit danach durch eine an den Generalsekretär gerichtete Notifikation erklären,
+1. Jeder Staat kann bei der Unterzeichnung der Ratifikation, dem Beitritt oder
+jederzeit danach durch eine an den Generalsekretär gerichtete Notifikation erklären,
 dass dieses Zusatzübereinkommen auf alle oder einzelne Hoheitsgebiete anwendbar
 ist, deren internationale Beziehungen er wahrnimmt. Das Zusatzübereinkommen
 wird in den in der Notifikation genannten Gebieten dreissig Tage nach Eingang der
 Notifikation beim Generalsekretär anwendbar oder am Tage des Inkrafttretens des
 Zusatzübereinkommens für den notifizierenden Staat, wenn dieser Tag später ist.
-2. Jeder Staat, der nach Absatz 1 eine Erklärung abgegeben hat, kann jederzeit danach durch eine an den Generalsekretär gerichtete Notifikation erklären, dass dieses
-Zusatzübereinkommen auf das in der Notifikation genannte Hoheitsgebiet keine
-Anwendung mehr finden soll, und das Zusatzübereinkommen tritt sodann ein Jahr
-nach dem Eingang dieser Notifikation beim Generalsekretär für das betreffende Hoheitsgebiet ausser Kraft.
+2. Jeder Staat, der nach Absatz 1 eine Erklärung abgegeben hat, kann jederzeit
+danach durch eine an den Generalsekretär gerichtete Notifikation erklären, dass
+dieses Zusatzübereinkommen auf das in der Notifikation genannte Hoheitsgebiet
+keine Anwendung mehr finden soll, und das Zusatzübereinkommen tritt sodann ein
+Jahr nach dem Eingang dieser Notifikation beim Generalsekretär für das betreffende
+Hoheitsgebiet ausser Kraft.
 Art. 4
 1. Dieses Zusatzübereinkommen tritt zwölf Monate nach der Hinterlegung der
 zehnten Ratifikations- oder Beitrittsurkunde in Kraft.
@@ -85,8 +89,10 @@ dem sich aus der Anwendung des Artikels 39 des am 8. November 1968 in Wien zur
 Unterzeichnung aufgelegten Übereinkommens über Strassenverkehrszeichen ergebenden Tag, so tritt dieses Zusatzübereinkommen nach Absatz 1 zu dem letztgenannten Zeitpunkt in Kraft.
 Art. 5
 Im Verhältnis unter den Vertragsparteien hebt dieses Zusatzübereinkommen bei
-seinem Inkrafttreten die Bestimmungen hinsichtlich des Protokolls über Strassenverkehrszeichen der am 16. September 1950 in Genf unterzeichneten Europäischen Zusatzvereinbarung zum Abkommen über den Strassenverkehr und zum Protokoll über
-Strassenverkehrszeichen des Jahres 1949, das in Genf am 16. Dezember 1955 unterzeichnete Übereinkommen über die Kennzeichnung der Baustellen und das am
+seinem Inkrafttreten die Bestimmungen hinsichtlich des Protokolls über Strassenverkehrszeichen der am 16. September 1950 in Genf unterzeichneten Europäischen
+Zusatzvereinbarung zum Abkommen über den Strassenverkehr und zum Protokoll
+über Strassenverkehrszeichen des Jahres 1949, das in Genf am 16. Dezember 1955
+unterzeichnete Übereinkommen über die Kennzeichnung der Baustellen und das am
 13. Dezember 1957 unterzeichnete Europäische Übereinkommen über Strassenmarkierungen auf und ersetzt sie.
 
 2
@@ -121,14 +127,22 @@ angenommen, wenn während der vorerwähnten Zwölfmonatsfrist weniger
 als ein Drittel der Vertragsparteien dem Generalsekretär mitteilt, dass sie
 entweder die Änderung ablehnen oder die Einberufung einer Konferenz zur
 Prüfung dieser Änderung wünschen. Der Generalsekretär notifiziert allen
-Vertragsparteien alle Annahmen und Ablehnungen der vorgeschlagenen Änderung und alle Wünsche nach Einberufung einer Konferenz. Wenn die Gesamtzahl der innerhalb der genannten Zwölfmonatsfrist eingegangenen Ablehnungen oder Wünsche nach Einberufung einer Konferenz weniger als ein
-Drittel aller Vertragsparteien beträgt, notifiziert der Generalsekretär allen
-Vertragsparteien, dass die Änderung sechs Monate nach Ablauf der im Absatz 1 festgesetzten Zwölfmonatsfrist für alle Vertragsparteien in Kraft tritt,
-ausgenommen für jene, die binnen der festgesetzten Frist die Änderung abgelehnt oder die Einberufung einer Konferenz zur Prüfung gewünscht haben.
+Vertragsparteien alle Annahmen und Ablehnungen der vorgeschlagenen
+Änderung und alle Wünsche nach Einberufung einer Konferenz. Wenn die
+Gesamtzahl der innerhalb der genannten Zwölfmonatsfrist eingegangenen
+Ablehnungen oder Wünsche nach Einberufung einer Konferenz weniger als
+ein Drittel aller Vertragsparteien beträgt, notifiziert der Generalsekretär allen
+Vertragsparteien, dass die Änderung sechs Monate nach Ablauf der im
+Absatz 1 festgesetzten Zwölfmonatsfrist für alle Vertragsparteien in Kraft
+tritt, ausgenommen für jene, die binnen der festgesetzten Frist die Änderung
+abgelehnt oder die Einberufung einer Konferenz zur Prüfung gewünscht
+haben.
 
 b)
 
-Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist einen Änderungsvorschlag abgelehnt oder die Einberufung einer Konferenz zur Prüfung gewünscht hat, kann jederzeit nach Ablauf dieser Frist dem Generalsekretär notifizieren, dass sie die Änderung annimmt; der Generalsekretär
+Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist einen
+Änderungsvorschlag abgelehnt oder die Einberufung einer Konferenz zur
+Prüfung gewünscht hat, kann jederzeit nach Ablauf dieser Frist dem Generalsekretär notifizieren, dass sie die Änderung annimmt; der Generalsekretär
 übermittelt diese Notifikation allen anderen Vertragsparteien. Die Änderung
 tritt für die Vertragspartei, die ihre Annahme notifiziert hat, sechs Monate
 nach Eingang ihrer Notifikation beim Generalsekretär in Kraft.
@@ -140,15 +154,17 @@ Vorschlag ablehnen, und wenn wenigstens ein Drittel der Gesamtzahl der Vertragsp
 prüfen, beruft der Generalsekretär eine Konferenz zur Prüfung der vorgeschlagenen
 Änderung oder jedes anderen Vorschlags ein, der ihm gegebenenfalls auf Grund von
 Absatz 4 vorgelegt wird.
-4. Wenn nach Absatz 3 eine Konferenz einberufen wird, lädt der Generalsekretär
-alle Vertragsparteien und die in Artikel 2 bezeichneten anderen Staaten dazu ein. Er
+
 3
 
 0.741.201
 
 Strassenverkehr
 
-bittet alle zur Konferenz eingeladenen Staaten, ihm spätestens sechs Monate vor deren Eröffnung alle Vorschläge zu unterbreiten, die sie ausser der vorgeschlagenen
+4. Wenn nach Absatz 3 eine Konferenz einberufen wird, lädt der Generalsekretär
+alle Vertragsparteien und die in Artikel 2 bezeichneten anderen Staaten dazu ein. Er
+bittet alle zur Konferenz eingeladenen Staaten, ihm spätestens sechs Monate vor
+deren Eröffnung alle Vorschläge zu unterbreiten, die sie ausser der vorgeschlagenen
 Änderung auf der Konferenz geprüft zu sehen wünschen und übermittelt diese Vorschläge mindestens drei Monate vor der Eröffnung der Konferenz allen zur Konferenz eingeladenen Staaten.
 5. a)
 
@@ -160,9 +176,11 @@ tritt für alle Vertragsparteien zwölf Monate nach dem Zeitpunkt dieser Notifiz
 
 b)
 
-Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist eine Änderung abgelehnt hat, kann jederzeit dem Generalsekretär notifizieren, dass
-sie die Änderung annimmt, und der Generalsekretär übermittelt diese Notifikation allen anderen Vertragsparteien. Die Änderung tritt für die Vertragspartei, die ihre Annahme notifiziert hat, sechs Monate nach Eingang der Notifikation beim Generalsekretär oder nach Ablauf der genannten
-Zwölfmonatsfrist. wenn dieser Zeitpunkt später ist, in Kraft.
+Jede Vertragspartei, die während der erwähnten Zwölfmonatsfrist eine
+Änderung abgelehnt hat, kann jederzeit dem Generalsekretär notifizieren,
+dass sie die Änderung annimmt, und der Generalsekretär übermittelt diese
+Notifikation allen anderen Vertragsparteien. Die Änderung tritt für die Vertragspartei, die ihre Annahme notifiziert hat, sechs Monate nach Eingang der
+Notifikation beim Generalsekretär oder nach Ablauf der genannten Zwölfmonatsfrist. wenn dieser Zeitpunkt später ist, in Kraft.
 
 6. Gilt der Änderungsvorschlag nach Absatz 2 als nicht angenommen und sind die
 in Absatz 3 vorgeschriebenen Bedingungen für die Einberufung einer Konferenz
@@ -173,20 +191,21 @@ zuständigen Verwaltungen aller Vertragsparteien abgeändert werden. Wenn die
 Verwaltung einer Vertragspartei erklärt hat, dass sie ihr Einverständnis auf Grund
 ihrer innerstaatlichen Rechtsvorschriften von der Erwirkung einer Sondergenehmigung oder von der Zustimmung eines gesetzgebenden Organs abhängig machen
 muss, so gilt die Zustimmung der zuständigen Verwaltung der betreffenden Vertragspartei zu der Änderung des Anhangs erst von dem Zeitpunkt ab als gegeben, an
-dem diese Verwaltung dem Generalsekretär erklärt, dass die erforderlichen Genehmigungen oder Zustimmungen erwirkt wurden. Dieses Übereinkommen zwischen den zuständigen Verwaltungen kann eine Bestimmung vorsehen, nach der die
-früheren Bestimmungen des Anhangs während einer Übergangsfrist ganz oder teilweise mit den neuen Bestimmungen in Kraft bleiben. Der Generalsekretär setzt den
-Zeitpunkt des Inkrafttretens der neuen Bestimmungen fest.
+dem diese Verwaltung dem Generalsekretär erklärt, dass die erforderlichen Genehmigungen oder Zustimmungen erwirkt wurden. Dieses Übereinkommen zwischen
+den zuständigen Verwaltungen kann eine Bestimmung vorsehen, nach der die früheren Bestimmungen des Anhangs während einer Übergangsfrist ganz oder teilweise
+mit den neuen Bestimmungen in Kraft bleiben. Der Generalsekretär setzt den Zeitpunkt des Inkrafttretens der neuen Bestimmungen fest.
 8. Jeder Staat notifiziert dem Generalsekretär bei der Unterzeichnung der Ratifikation oder dem Beitritt die Bezeichnung und Anschrift seiner zuständigen Verwaltung
 für die Abgabe des in Absatz 7 vorgesehenen Einverständnisses.
-Art. 7
-Jede Vertragspartei kann dieses Zusatzübereinkommen durch eine an den Generalsekretär gerichtete schriftliche Notifikation kündigen. Die Kündigung wird ein Jahr
-nach Eingang der Notifikation beim Generalsekretär wirksam. Jede Vertragspartei,
+
 4
 
 Strassenverkehrszeichen - Europäisches Zusatzübereinkommen
 
 0.741.201
 
+Art. 7
+Jede Vertragspartei kann dieses Zusatzübereinkommen durch eine an den Generalsekretär gerichtete schriftliche Notifikation kündigen. Die Kündigung wird ein Jahr
+nach Eingang der Notifikation beim Generalsekretär wirksam. Jede Vertragspartei,
 die nicht mehr Vertragspartei des am 8. November 1968 in Wien zur Unterzeichnung aufgelegten Übereinkommens über Strassenverkehrszeichen ist, ist von dem
 gleichen Zeitpunkt ab auch nicht mehr Vertragspartei dieses Zusatzübereinkommens.
 Art. 8
@@ -213,10 +232,8 @@ Art. 11
 1. Jeder Staat kann bei der Unterzeichnung dieses Zusatzübereinkommens oder bei
 der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde erklären, dass er sich
 durch Artikel 9 nicht als gebunden betrachtet. Die anderen Vertragsparteien sind
-gegenüber einer Vertragspartei, die eine solche Erklärung abgegeben hat, durch Artikel 9 nicht gebunden.
-2. Andere Vorbehalte zu diesem Zusatzübereinkommen als die nach Absatz 1 sind
-zulässig, wenn sie schriftlich erklärt und, wenn sie vor der Hinterlegung der Ratifikations- oder Beitrittsurkunde erklärt wurden, in dieser Urkunde bestätigt werden.
-
+gegenüber einer Vertragspartei, die eine solche Erklärung abgegeben hat, durch
+Artikel 9 nicht gebunden.
 4
 
 SR 0.120
@@ -227,6 +244,8 @@ SR 0.120
 
 Strassenverkehr
 
+2. Andere Vorbehalte zu diesem Zusatzübereinkommen als die nach Absatz 1 sind
+zulässig, wenn sie schriftlich erklärt und, wenn sie vor der Hinterlegung der Ratifikations- oder Beitrittsurkunde erklärt wurden, in dieser Urkunde bestätigt werden.
 3. Jeder Staat teilt bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde
 dem Generalsekretär schriftlich mit, inwieweit die von ihm zu dem am 8. November
 1968 in Wien zur Unterzeichnung aufgelegten Übereinkommen über Strassenverkehrszeichen auf dieses Zusatzübereinkommen Anwendung finden. Jene dieser
@@ -275,8 +294,8 @@ das Ausserkrafttreten dieses Zusatzübereinkommens nach Artikel 8.
 
 Art. 13
 Nach dem 31. Dezember 1972 wird die Urschrift dieses Zusatzübereinkommens
-beim Generalsekretär der Vereinten Nationen hinterlegt, der allen in Artikel 2 bezeichneten Staaten beglaubigte Abschriften übersendet.
-
+beim Generalsekretär der Vereinten Nationen hinterlegt, der allen in Artikel 2
+bezeichneten Staaten beglaubigte Abschriften übersendet.
 6
 
 Strassenverkehrszeichen - Europäisches Zusatzübereinkommen
@@ -298,10 +317,11 @@ Strassenverkehr
 Anhang5
 1. Im Sinne dieses Anhangs ist «Übereinkommen» das am 8. November 1968 in
 Wien zur Unterzeichnung aufgelegte Übereinkommen über Strassenverkehrszeichen.
-2. Dieser Anhang enthält nur Zusätze und Änderungen zu den entsprechenden Bestimmungen des Übereinkommens.
+2. Dieser Anhang enthält nur Zusätze und Änderungen zu den entsprechenden
+Bestimmungen des Übereinkommens.
 3. Zu Art. 1 des Übereinkommens (Begriffsbestimmungen)
 Buchstabe b
-Dieser Buchstabe lautet: «!!!;Ortschaft!!!: ist ein Gebiet, das bebaute Grundstücke
+Dieser Buchstabe lautet: «!!!; Ortschaft!!!: ist ein Gebiet, das bebaute Grundstücke
 umfasst und dessen Ein- und Ausfahrten als solche gekennzeichnet sind;»
 Zusätzlicher Buchstabe, der unmittelbar nach Buchstabe b) einzufügen ist
 Dieser Buchstabe lautet:
@@ -309,8 +329,8 @@ Dieser Buchstabe lautet:
 Verkehrsregeln gelten und das an seinen Ein- und Ausfahrten als solches besonders
 gekennzeichnet ist.»
 Buchstabe l
-Dreirädrige Fahrzeuge mit einem Leergewicht von nicht mehr als 400 kg (900
-Pfund) sind den Krafträdern gleichgestellt.
+Dreirädrige Fahrzeuge mit einem Leergewicht von nicht mehr als 400 kg
+(900 Pfund) sind den Krafträdern gleichgestellt.
 Zusätzlicher Buchstabe, der am Ende dieses Artikels anzufügen ist:
 Dieser Buchstabe lautet: «Den Fussgängern gleichgestellt sind Personen, die einen
 Kinderwagen, einen Krankenfahrstuhl oder ein anderes Kleinfahrzeug ohne Motor
@@ -327,7 +347,8 @@ neben den im Übereinkommen oder im Zusatzübereinkommen vorgesehenen beibehalte
 
 8
 
-Bereinigt gemäss der am 27. Nov. 1995 in Kraft getretenen Änd. (AS 1997 1368).
+Bereinigt gemäss der am 27. Nov. 1995 in Kraft getretenen Änd. (AS 1997 1368) und der
+am 28. März 2006 in Kraft getretenen Änd. (AS 2007 3711).
 
 Strassenverkehrszeichen - Europäisches Zusatzübereinkommen
 
@@ -364,11 +385,11 @@ rechteckiges Schild mit dem Symbol «Stop» und einer Zahl ergänzt wird, die di
 Entfernung vom Zeichen B 2a anzeigt.
 9bis. Zu Art. 13bis des Übereinkommens (Besondere Vorschriftzeichen)
 Absatz 2
-Dieser Absatz lautet: «Die Zeichen E 7a, E 7b oder E 7c und E 8a, E 8b oder
-E 8c zeigen den Verkehrsteilnehmern die allgemeine Verkehrsregelung an, die im
-Hoheitsgebiet des Staates in den Ortschaften von den Zeichen E 7a, E 7b oder
-E 7c bis zu den Zeichen E 8a, E 8b oder E 8c gilt, soweit nicht durch andere Zeichen
-auf bestimmten Strassenabschnitten der Ortschaft eine andere Regelung angezeigt
+Dieser Absatz lautet: «Die Zeichen E 7a, E 7b oder E 7c und E 8a, E 8b oder E 8c
+zeigen den Verkehrsteilnehmern die allgemeine Verkehrsregelung an, die im
+Hoheitsgebiet des Staates in den Ortschaften von den Zeichen E 7a, E 7b oder E 7c
+bis zu den Zeichen E 8a, E 8b oder E 8c gilt, soweit nicht durch andere Zeichen auf
+bestimmten Strassenabschnitten der Ortschaft eine andere Regelung angezeigt
 
 9
 
@@ -428,8 +449,7 @@ b)
 weiss oder hellgelb zur Kennzeichnung des der Verkehrsrichtung gegenüberliegenden Fahrbahnrandes und rot oder dunkelgelb zur Kennzeichnung des
 der Verkehrsrichtung entsprechenden Fahrbahnrandes sein.
 
-3. Jede Vertragspartei des Zusatzübereinkommens hat für ihr gesamtes Hoheitsgebiet dieselbe Farbe oder dasselbe Farbensystem für die in diesem Artikel genannten
-Lichter oder Rückstrahlvorrichtungen anzunehmen.»
+3. Jede Vertragspartei des Zusatzübereinkommens hat für ihr gesamtes Hoheitsgebiet dieselbe Farbe oder dasselbe Farbensystem für die in diesem Artikel genannten Lichter oder Rückstrahlvorrichtungen anzunehmen.»
 15. Zu Art. 33 des Übereinkommens (Bahnübergänge)
 Absatz 1 Buchstabe a
 Dieser Buchstabe lautet: «Wenn an einem Bahnübergang eine Warnanlage angebracht ist, um die Annäherung der Züge oder das unmittelbar bevorstehende Schliessen der Schranken oder Halbschranken anzuzeigen, muss sie aus einem roten Blinklicht oder aus abwechselnd blinkenden roten Lichtern bestehen, wie es in Artikel 23
@@ -443,7 +463,8 @@ grün) oder durch ein solches Zeichen, in dem das grüne Licht fehlt, ergänzt
 oder ersetzt werden, wenn sich an der Strasse kurz vor dem Bahnübergang
 andere Drei-Farben-Lichtzeichen befinden oder wenn der Bahnübergang mit
 Schranken versehen ist. An Bahnübergängen mit Halbschranken dürfen die
-roten Blinklichter nicht auf die im vorangehenden Satz beschriebene Art ersetzt werden; sie dürfen jedoch so ergänzt werden, wenn sich andere DreiFarben-Lichtzeichen an der Strasse kurz vor dem Bahnübergang befinden;
+roten Blinklichter nicht auf die im vorangehenden Satz beschriebene Art
+ersetzt werden; sie dürfen jedoch so ergänzt werden, wenn sich andere DreiFarben-Lichtzeichen an der Strasse kurz vor dem Bahnübergang befinden;
 
 ii)
 
@@ -471,7 +492,8 @@ Diese Nummer lautet:
 b)
 
 Der linke Teil des Symbols A 2a füllt die linke Ecke des Schildes aus; seine
-Grundlinie erstreckt sich über die gesamte Breite des Schildes; die Zahl bezeichnet das Gefälle in Prozenten.»
+Grundlinie erstreckt sich über die gesamte Breite des Schildes; die Zahl
+bezeichnet das Gefälle in Prozenten.»
 
 Nummer 3 (Starke Steigung)
 Diese Nummer lautet:
@@ -496,15 +518,15 @@ Symbol A 18a zu verwenden.»
 Nummer 20 (Kreuzung mit einer Strasse, deren Benutzer Vorfahrt haben)
 Diese Nummer lautet: «In diesem Fall sind die Zeichen B 1 oder B 2a nach Nummer 9 dieses Anhangs zum Zusatzübereinkommen zu verwenden.»
 Nummer 22 (Kreuzung, an der der Verkehr durch Lichtzeichen geregelt wird)
-Diese Nummer lautet: «Falls der Verkehr an der Kreuzung durch Lichtzeichen geregelt wird, kann ergänzend oder an der Stelle der in den Nummern 18 bis 21 beschriebenen Zeichen ein Zeichen Aa mit dem in Nummer 17 beschriebenen Symbol
-A 17 aufgestellt werden.»
+Diese Nummer lautet: «Falls der Verkehr an der Kreuzung durch Lichtzeichen
+geregelt wird, kann ergänzend oder an der Stelle der in den Nummern 18 bis 21
+beschriebenen Zeichen ein Zeichen Aa mit dem in Nummer 17 beschriebenen Symbol A 17 aufgestellt werden.»
 Nummer 26 (andere Bahnübergänge)
 Buchstabe b)
 Dieser Buchstabe lautet: «Um andere Bahnübergänge anzuzeigen, ist je nach Fall
 das Symbol A 26a oder das Symbol A 27 zu verwenden.»
 Nummer 28 (Zeichen in unmittelbarer Nähe der Bahnübergänge)
 Das Muster A 28c des Zeichens A 28 wird nicht verwendet.
-
 12
 
 Strassenverkehrszeichen - Europäisches Zusatzübereinkommen
@@ -559,13 +581,12 @@ Symbole weiss oder von heller Farbe.»
 21. Zu Anhang 1 Abschnitt D Unterabschnitt II des Übereinkommens
 Nummer 1 (Vorgeschriebene Fahrtrichtung)
 Das Zeichen D 1b wird nicht verwendet.
-Nummer 3 (Kreisverkehr)
-Diese Nummer lautet: «Das Zeichen D 3 «Kreisverkehr» hat keine andere Bedeutung als jene, die Richtung anzuzeigen, die der Verkehr im Kreis einzuhalten hat.»
 22. Zu Anhang 1 Abschnitt E Unterabschnitt II des Übereinkommens
 Nummer 3 (Zeichen «Einbahnstrasse»), Buchstabe a) Ziffer ii)
 Der Pfeil des Zeichens E 3b darf nur dann eine Aufschrift enthalten, wenn seine
 Wirksamkeit dadurch nicht beeinträchtigt wird.
-Nummer 5 (Zeichen, die die Zufahrt zu oder die Ausfahrt aus einer Autobahn anzeigen)
+Nummer 5 (Zeichen, die die Zufahrt zu oder die Ausfahrt aus einer Autobahn
+anzeigen)
 Zusätzlicher Absatz, der unmittelbar nach dem Buchstaben a) einzufügen ist
 Dieser Absatz lautet: «Das Zeichen E 5a kann verwendet und wiederholt werden, um
 die Annäherung an eine Autobahn anzukündigen; jedes so verwendete Zeichen muss
@@ -579,22 +600,23 @@ die Annäherung an eine Strasse anzukündigen, wo die Verkehrsvorschriften die
 gleichen sind wie auf einer Autobahn; jedes so verwendete Zeichen muss entweder
 in seinem unteren Teil die Entfernung zwischen seinem Aufstellungspunkt und dem
 Beginn der Strasse anzeigen, wo die Verkehrsvorschriften die gleichen sind wie auf
-einer Autobahn, oder mit einem Zusatzschild des Musters H 1 nach Anhang 1 Abschnitt H des Übereinkommens versehen sein.»
+einer Autobahn, oder mit einem Zusatzschild des Musters H 1 nach Anhang 1
+Abschnitt H des Übereinkommens versehen sein.»
 Nummer 7 (Zeichen, das den Beginn und das Ende einer Ortschaft anzeigt)
 Diese Nummer lautet:
 «a) Das Zeichen, das den Beginn einer Ortschaft anzeigt, trägt den Namen der
-Ortschaft oder das Symbol mit der Silhouette einer Ortschaft oder beides zusammen.
-
+Ortschaft oder das Symbol mit der Silhouette einer Ortschaft oder beides
+zusammen.
+Die Zeichen enthalten Aufschriften in dunkler Farbe auf weissem oder hellem Grund sowie einen dunklen Rand.
+Die Zeichen E 7a, E 7b und E 7c sind Beispiele für Zeichen, die den Beginn
+einer Ortschaft anzeigen.
 14
 
 Strassenverkehrszeichen - Europäisches Zusatzübereinkommen
 
-0.741.201
-
-Die Zeichen enthalten Aufschriften in dunkler Farbe auf weissem oder hellem Grund sowie einen dunklen Rand.
-Die Zeichen E 7a, E 7b und E 7c sind Beispiele für Zeichen, die den Beginn
-einer Ortschaft anzeigen.
 b)
+
+0.741.201
 
 Das Zeichen, das das Ende einer Ortschaft anzeigt, ist identisch, ausser dass
 es einen roten Schrägbalken oder parallele rote Linien aufweist, die von der
@@ -629,6 +651,9 @@ Nummer 2 (Verschiedene Symbole)
 Am Ende des Textes ist einzufügen:
 Zusätzliche Symbole, die am Ende dieses Absatzes einzufügen sind
 F 14 «Rundfunkstationen, die Verkehrsinformationen senden»
+Aufschrift auf weissem Quadrat: Unter dem Wort «Radio» kann, erforderlichenfalls
+in abgekürzter Form, auf den Namen oder das Kürzel des Senders und die Nummer
+des Programms hingewiesen werden. Das Wort «Radio» kann auch in der Landessprache wiederholt werden.
 
 15
 
@@ -636,9 +661,6 @@ F 14 «Rundfunkstationen, die Verkehrsinformationen senden»
 
 Strassenverkehr
 
-Aufschrift auf weissem Quadrat: Unter dem Wort «Radio» kann, erforderlichenfalls
-in abgekürzter Form, auf den Namen oder das Kürzel des Senders und die Nummer
-des Programms hingewiesen werden. Das Wort «Radio» kann auch in der Landessprache wiederholt werden.
 Aufschrift auf blauem Grund: Angabe der Frequenz und, wenn erforderlich, der
 Wellenlänge des lokalen Rundfunksenders.
 Es bleibt den Ländern überlassen, ob sie im Fall von UKW-Stationen den Hinweis
@@ -698,6 +720,7 @@ F 16
 Strassenverkehr
 
 Farblegende
+
 = rot
 = blau
 = orange
@@ -738,7 +761,7 @@ Schweden*
 Schweiz*
 Serbien und Montenegro
 Slowakei*
-Russland *
+Russland*
 Tschechische Republik*
 Ukraine*
 Ungarn*
