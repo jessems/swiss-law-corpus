@@ -4,8 +4,8 @@ sr: "0.741.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/498_498_498"
 title: "Convenzione dell'8 novembre 1968 sulla segnaletica stradale (con All.)"
 lang: "it"
-version: "2004-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20040621/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20040621-it-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20060328/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20060328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 15 dicembre 19783
 Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991
 Entrata in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 7 settembre 2004)
+(Stato 28 marzo 2006)
 
 Le Parti contraenti,
 riconoscendo che l’uniformità internazionale dei segnali e dei simboli stradali e della
@@ -65,7 +65,7 @@ RU 1993 498; FF 1978 I 1356
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta
 2
-Vedi anche l’acc. europeo del 1° mag. 1971 (RS 0.741.201) ed il Prot. del 1° mag. 1973
+Vedi anche l’Acc. europeo del 1° mag. 1971 (RS 0.741.201) ed il Prot. del 1° mag. 1973
 (RS 0.741.201.2).
 3
 Approvata dall’ art. 1 cpv. 1 lett. b del DF del 15 dic. 1978 (RU 1993 400)
@@ -78,6 +78,13 @@ Approvata dall’ art. 1 cpv. 1 lett. b del DF del 15 dic. 1978 (RU 1993 400)
 Circolazione stradale
 
 ciente per consentire lo scorrimento di una fila di veicoli diversi dai motocicli, nelle quali può essere suddivisa la carreggiata;
+ebis)4 il termine «corsia per velocipedi» indica la parte di carreggiata riservata ai
+velocipedi. Una corsia per velocipedi è delimitata dalla restante carreggiata
+da segnaletica stradale orizzontale;
+eter)5 il termine «pista per velocipedi» indica una strada indipendente o la parte di
+strada riservata ai ciclisti e contrassegnata da appositi segnali stradali. Una
+pista per velocipedi è delimitata dalle altre strade o dalle altre parti della
+medesima strada da dotazioni infrastrutturali;
 f)
 
 il termine «intersezione» indica ogni incrocio a livello, confluenza o biforcazione di strade, comprese le piazze formate da tali incroci, confluenze o biforcazioni;
@@ -111,7 +118,19 @@ dell’immobilizzazione non supera il limite di tempo fissato dalla legislazione
 nazionale e potranno considerare come «in sosta» i veicoli immobilizzati
 nelle condizioni previste al punto i) sopraindicato se la durata dell’immobilizzazione supera il limite di tempo fissato dalla legislazione nazionale;
 
+4
+5
+
 2
+
+Introdotta dalla lett. A degli emendamenti entrati in vigore il 28 mar. 2007
+(RU 2007 3705).
+Introdotta dalla lett. A degli emendamenti entrati in vigore il 28 mar. 2007
+(RU 2007 3705).
+
+Segnaletica stradale – Conv.
+
+0.741.20
 
 j)
 
@@ -127,16 +146,12 @@ pollici cubici) ed il cui limite di velocità, per costruzione, non superi i 50 
 (30 miglia) orari. Le Parti contraenti possono, tuttavia, non considerare come
 ciclomotori, nei confronti della propria legislazione nazionale, i veicoli che
 non hanno le caratteristiche dei velocipedi per quanto riguarda le loro possibilità di impiego, in particolare la caratteristica di poter essere azionati a
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
-mezzo di pedali, o la cui velocità massima, per costruzione, la massa4 oppure
+mezzo di pedali, o la cui velocità massima, per costruzione, la massa6 oppure
 alcune caratteristiche del motore superino certi limiti prescritti. Nulla nella
 presente definizione potrà essere interpretato come impedimento per le Parti
 contraenti di assimilare completamente i ciclomotori ai velocipedi per
 l’applicazione delle prescrizioni della loro legislazione nazionale sulla circolazione stradale;
+
 l)
 
 il termine «motociclo» indica ogni veicolo a due ruote, con o senza carrozzetta, provvisto di un motore di propulsione. Le Parti contraenti possono,
@@ -148,15 +163,15 @@ dell’articolo 46 della presente Convenzione, assimilare i ciclomotori ai motoc
 m) il termine «veicolo a motore» indica ogni veicolo provvisto di un motore di
 propulsione che circoli su strada con mezzi propri ad eccezione dei ciclomotori sul territorio delle Parti contraenti che non li hanno assimilati ai motocicli e ad eccezione dei veicoli che si muovono su rotaie;
 
-4
+6
 
 n)
 
 il termine «autoveicolo» indica i veicoli a motore destinati normalmente al
-trasporto su strada di persone o di cose oppure alla trazione su strada di veicoli adibiti al trasporto di persone o di cose. Questo termine comprende i filoveicoli, cioè i veicoli collegati ad una linea elettrica e non circolanti su rotaie. Esso non comprende i veicoli, come i trattori agricoli, la cui
-utilizzazione per il trasporto su strada di persone o di cose oppure la trazione
-su strada di veicoli adibiti al trasporto di persone o di cose, è soltanto
-accessoria;
+trasporto su strada di persone o di cose oppure alla trazione su strada di veicoli adibiti al trasporto di persone o di cose. Questo termine comprende i
+filoveicoli, cioè i veicoli collegati ad una linea elettrica e non circolanti su
+rotaie. Esso non comprende i veicoli, come i trattori agricoli, la cui utilizzazione per il trasporto su strada di persone o di cose oppure la trazione su
+strada di veicoli adibiti al trasporto di persone o di cose, è soltanto accessoria;
 
 o)
 
@@ -168,6 +183,15 @@ p)
 il termine «semirimorchio» indica ogni rimorchio destinato ad essere accoppiato ad un autoveicolo in modo tale che una parte di esso poggi su
 quest’ultimo e che una parte considerevole della sua massa e della massa del
 suo carico sia sopportato dal detto autoveicolo;
+
+Nuova espressione giusta in n. I 1. dell’emendamento del 30 nov. 1995 (RU 1997 1321).
+Di detta modificazione è stato tenuto conto in tutto il presente testo.
+
+3
+
+0.741.20
+
+Circolazione stradale
 
 q)
 
@@ -183,15 +207,6 @@ s)
 
 il termine «massa a pieno carico» indica la massa effettiva del veicolo quando è caricato, con l’equipaggio e passeggeri a bordo;
 
-Nuova espressione giusta in n. I 1. dell’emendamento del 30 nov. 1995 (RU 1997 1321).
-Di detta modificazione è stato tenuto conto in tutto il presente testo.
-
-3
-
-0.741.20
-
-Circolazione stradale
-
 t)
 
 i termini «senso di circolazione» e «corrispondente al senso di circolazione»
@@ -203,9 +218,10 @@ u)
 
 l’obbligo per il conducente di un veicolo di «dare la precedenza» ad altri veicoli significa che detto conducente non deve continuare la marcia o la manovra oppure riprenderla se ciò può costringere i conducenti di altri veicoli a
 modificare bruscamente la direzione o la velocità dei loro veicoli
-Allegati alla Convenzione
 
-Art. 25
+Art. 27
+
+Allegati alla Convenzione
 
 Gli allegati alla presente Convenzione, cioè:
 Allegato 1:
@@ -226,7 +242,7 @@ Segnali di obbligo;
 Segnali di prescrizioni particolari;
 Segnali d’informazione, di impianti o di servizio;
 Segnali di direzione, di picchettazione o d’indicazione;
-annelli aggiuntivi;
+Anelli aggiuntivi;
 
 Allegato 2: Segnaletica orizzontale;
 Allegato 3: Riproduzione a colori di segnali, simboli e pannelli trattati nell’allegato 1; sono
@@ -234,7 +250,7 @@ parte integrante della presente Convenzione.
 Art. 3
 1. a)
 
-5
+7
 
 4
 
@@ -244,21 +260,24 @@ il più presto possibile. A tal fine:
 i) quando la presente Convenzione definisce un segnale, un simbolo od un
 segno orizzontale per indicare una prescrizione o dare un’informazione
 agli utenti della strada, le Parti contraenti, con riserva di proroghe previste ai paragrafi 2 e 3 del presente articolo, s’impegnano a non usare
-un altro segnale, un altro simbolo od un altro segno orizzontale per indicare detta prescrizione o dare detta informazione;
-ii) quando la presente Convenzione non prevede dei segnali, dei simboli o
-dei segni per indicare una prescrizione o dare un’informazione agli utenti della strada, le Parti contraenti possono usare per detti fini il segnale, il simbolo od il segno orizzontale che desiderano, con la riserva
-che detto segnale, detto simbolo o detto segno non sia già previsto nella
-Convenzione con un altro significato e che esso rientri nel sistema che
-essa definisce;
 
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
 Segnaletica stradale – Conv.
 
+ii)
+
 b)
 
 0.741.20
+
+un altro segnale, un altro simbolo od un altro segno orizzontale per indicare detta prescrizione o dare detta informazione;
+quando la presente Convenzione non prevede dei segnali, dei simboli o
+dei segni per indicare una prescrizione o dare un’informazione agli utenti della strada, le Parti contraenti possono usare per detti fini il segnale, il simbolo od il segno orizzontale che desiderano, con la riserva
+che detto segnale, detto simbolo o detto segno non sia già previsto nella
+Convenzione con un altro significato e che esso rientri nel sistema che
+essa definisce;
 
 al fine di permettere il miglioramento delle tecniche di controllo della circolazione e tenuto conto dell’utilità di effettuare esperienze prima di proporre
 degli emendamenti alla presente Convenzione, le Parti contraenti
@@ -289,18 +308,17 @@ contraenti o le loro Parti costitutive autorizzano un’associazione senza scopo
 lucrativo a collocare dei segnali di indicazione, esse possono consentire che
 l’emblema di detta associazione figuri sul segnale o sul suo supporto, a condizione che la comprensione del segnale non ne sia pregiudicata;
 
+5
+
+0.741.20
 b)
+
+Circolazione stradale
 
 collocare dei pannelli, affissioni, segni o installazioni che possano sia essere
 confusi con dei segnali od altre installazioni che servono a regolare la circolazione, sia ridurne la visibilità o l’efficacia, sia abbagliare gli utenti della
 strada o distrarre la loro attenzione in maniera pericolosa per la sicurezza
 della circolazione.
-
-5
-
-0.741.20
-
-Circolazione stradale
 
 Capitolo II
 Segnali stradali
@@ -318,9 +336,9 @@ della strada gli obblighi, le limitazioni o divieti speciali che devono osservar
 i) segnali di precedenza,
 ii) segnali di divieto o di restrizione,
 iii) segnali di obbligo,
-iv)6 Segnali di prescrizioni particolari;
+iv)8 segnali di prescrizioni particolari;
 
-c)7 Segnali d’indicazione: questi segnali hanno il compito di guidare gli utenti
+c)9 Segnali d’indicazione: questi segnali hanno il compito di guidare gli utenti
 della strada durante i loro spostamenti o di fornire loro altre indicazioni che
 possono essere utili; essi si suddividono in:
 i) Segnali d’informazione, di impianto o di servizio;
@@ -334,16 +352,24 @@ Segnali di indicazione;
 iii) Pannelli aggiuntivi.
 2. Nel caso in cui la presente Convenzione consenta la scelta tra più segnali o più
 simboli:
-
-6
-7
-
-6
-
 a)
+
+8
+9
+
+6
 
 le Parti contraenti si impegnano ad adottarne uno per tutta l’estensione del
 proprio territorio;
+
+Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+
+Segnaletica stradale – Conv.
+
+0.741.20
 
 b)
 
@@ -353,15 +379,6 @@ c)
 
 le disposizioni del paragrafo 3 dell’articolo 3 della presente Convenzione
 sono applicabili ai segnali ed ai simboli dei tipi non adottati.
-
-Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-
-Segnaletica stradale – Conv.
-
-0.741.20
 
 Art. 6
 1. I segnali saranno posti in maniera da essere riconosciuti facilmente e tempestivamente dai conducenti ai quali sono destinati. Normalmente, saranno posti sul lato
@@ -386,15 +403,14 @@ c)
 
 i segnali E, 1 o E, 2 descritti nell’allegato 1 sezione E sottosezione II paragrafi 1 e 2 della presente Convenzione o i segnali G, 11 e G, 12 descritti
 nell’allegato 1 sezione G sottosezione V paragrafi 1 e 2 posti al bordo della
-carreggiata.8
+carreggiata.10
 
 3. Quando, secondo il parere delle autorità competenti, un segnale posto sulla banchina di una strada a carreggiate separate è inefficace, esso potrà essere posto sullo
 spartitraffico senza dover essere ripetuto sulla banchina.
 4. Si raccomanda che le legislazioni nazionali prevedano che:
-
-8
-
 a)
+
+10
 
 i segnali siano posti in maniera da non intralciare la circolazione dei veicoli
 sulla carreggiata e, per quelli che sono posti sulle banchine, da disturbare i
@@ -402,15 +418,7 @@ pedoni il meno possibile. La differenza di livello tra la carreggiata dal lato
 del segnale, ed il bordo inferiore del segnale sarà per quanto possibile, per i
 segnali della stessa categoria, sensibilmente uniforme su uno stesso itinerario;
 
-b)
-
-le dimensioni dei cartelli stradali siano tali che il segnale sia facilmente visibile da lontano e facilmente comprensibile quando ci si avvicina; sotto riserva delle disposizioni del capoverso c) del presente paragrafo, dette dimensioni terranno conto della velocità abituale dei veicoli;
-
-c)
-
-le dimensione dei segnali di pericolo generico e quelle dei segnali di prescrizione (ad eccezione dei segnali di prescrizione particolari) siano normalizza-
-
-Per. introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Per. introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
 7
@@ -419,61 +427,71 @@ Per. introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 199
 
 Circolazione stradale
 
-te sul territorio di ogni Parte contraente.9 In linea generale, vi saranno quattro categorie di dimensioni per ciascun tipo di segnale: ridotte, normali,
+b)
+
+le dimensioni dei cartelli stradali siano tali che il segnale sia facilmente visibile da lontano e facilmente comprensibile quando ci si avvicina; sotto riserva delle disposizioni del capoverso c) del presente paragrafo, dette dimensioni terranno conto della velocità abituale dei veicoli;
+
+c)
+
+le dimensione dei segnali di pericolo generico e quelle dei segnali di prescrizione (ad eccezione dei segnali di prescrizione particolari) siano normalizzate sul territorio di ogni Parte contraente.11 In linea generale, vi saranno quattro categorie di dimensioni per ciascun tipo di segnale: ridotte, normali,
 grandi e grandissime. I segnali di dimensioni ridotte saranno impiegati
 quando le condizioni non permettono l’impiego di segnali di dimensioni
 normali o quando la circolazione non può svolgersi che a lenta andatura; essi
 potranno essere usati anche per ripetere un segnale precedente. I segnali di
 grandi dimensioni saranno impiegati sulle strade di ampia larghezza con circolazione veloce. I segnali di grandissime dimensioni saranno impiegati sulle strade a circolazione molto veloce, segnatamente nelle autostrade.
-Art. 7
-1. Si raccomanda che le legislazioni nazionali prevedano che, al fine di rendere più
-visibili e più leggibili la notte i segnali stradali, soprattutto i segnali di pericolo ed i
-segnali di prescrizione, ad eccezione di quelli che regolano la fermata e la sosta nelle
-strade illuminate dei centri abitati, questi siano illuminati o muniti di materiali o
-dispositivi riflettenti, ma senza che ciò comporti un abbagliamento degli utenti della
-strada. I simboli in differenti colori, scuri o chiari, impiegati sui segnali possono
-essere delimitati da bande strette contrastanti, chiare o scure, secondo il caso.10
-2. Nulla nella presente Convenzione vieta di impiegare, per dare delle informazioni,
-degli avvertimenti o delle norme applicabili soltanto in determinate ore o in determinati giorni dei segnali le cui indicazioni siano visibili soltanto quando le informazioni che essi forniscono sono pertinenti.
+
+Art. 712
+1. Si raccomanda che le legislazioni nazionali prevedano che, al fine di renderli più
+visibili e più leggibili la notte, i segnali stradali, soprattutto i segnali di pericolo, i
+segnali di prescrizione e i segnali di direzione siano illuminati o catarifrangenti, ma
+senza che ciò comporti un abbagliamento degli utenti della strada.
+2. Le Parti contraenti possono anche permettere l’utilizzo di materiali fluorescenti;
+in tal caso devono stabilire quali segnali possono essere muniti di tali materiali.
+3. Le legislazioni nazionali dovrebbero definire delle norme di utilizzo dei segnali
+illuminati, dei segnali catarifrangenti e fluorescenti. Dovrebbero inoltre precisare le
+situazioni in cui vanno utilizzate le diverse classi di materiale catarifrangente.
+4. I simboli in differenti colori, scuri o chiari, impiegati sui segnali possono essere
+delimitati da bande strette contrastanti, chiare o scure, secondo il caso.
+5. Nulla nella presente Convenzione vieta di impiegare, per trasmettere delle informazioni, degli avvertimenti o delle norme applicabili soltanto in determinate ore o in
+determinati giorni, dei segnali le cui indicazioni sono visibili soltanto quando le
+informazioni che essi forniscono sono pertinenti.
 Art. 8
 1. Per facilitare la comprensione internazionale dei segnali, il sistema di segnaletica
 definito nella presente Convenzione è basato su delle forme e dei colori caratteristici
 di ciascuna categoria di segnali, così come, ogni qualvolta sia possibile,
 sull’utilizzazione di simboli espressivi invece di iscrizioni. Nel caso in cui le Parti
-contraenti ritengano necessario apportare modifiche ai simboli previsti, dette modifiche non dovranno cambiarne le caratteristiche essenziali.
-1bis. Nel caso in cui vengano utilizzati segnali a messaggio variabile, le iscrizioni e i
-simboli riprodotti devono parimenti essere conformi al sistema di segnaletica prescritto nella presente Convenzione. Tuttavia, per un determinato sistema di segnaletica, se giustificato da necessità tecniche, segnatamente per consentire una visibilità
-soddisfacente, e a condizione che non sia possibile alcun errore interpretativo, i
-segnali o i simboli di colore scuro possono apparire in tinta chiara e conseguentemente i fondi chiari sono sostituiti da fondi scuri. Il colore rosso del simbolo di un
-segnale e del suo bordo non sarà modificato.11
 
-9
-10
 11
+12
 
 8
 
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Per. introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
+Nuovo testo giusta la lett. A degli emendamenti entrati in vigore il 28 mar. 2007
+(RU 2007 3705).
 
 Segnaletica stradale – Conv.
 
 0.741.20
 
+contraenti ritengano necessario apportare modifiche ai simboli previsti, dette modifiche non dovranno cambiarne le caratteristiche essenziali.
+1bis. Nel caso in cui vengano utilizzati segnali a messaggio variabile, le iscrizioni e i
+simboli riprodotti devono parimenti essere conformi al sistema di segnaletica prescritto nella presente Convenzione. Tuttavia, per un determinato sistema di segnaletica, se giustificato da necessità tecniche, segnatamente per consentire una visibilità
+soddisfacente, e a condizione che non sia possibile alcun errore interpretativo, i
+segnali o i simboli di colore scuro possono apparire in tinta chiara e conseguentemente i fondi chiari sono sostituiti da fondi scuri. Il colore rosso del simbolo di un
+segnale e del suo bordo non sarà modificato.13
 2. Le Parti contraenti che desiderano adottare, conformemente alle disposizioni del
 capoverso a), ii) del paragrafo 1 dell’articolo 3 della presente Convenzione, un segnale o un simbolo non previsto dalla Convenzione dovranno sforzarsi di raggiungere un accordo regionale per questo nuovo segnale o simbolo.
-3. Nulla nella presente Convenzione vieta di aggiungere, per facilitare l’interpretazione dei segnali, un’iscrizione in un pannello rettangolare posto sotto i segnali oppure all’interno di un pannello rettangolare che inglobi il segnale; una tale iscrizione
-può essere posta ugualmente sul segnale stesso se la comprensione di quest’ultimo
-non venga ostacolata per i conducenti incapaci di comprendere l’iscrizione.
+3. Nulla nella presente Convenzione vieta di aggiungere, principalmente per facilitare l’interpretazione dei segnali, un’iscrizione in un pannello rettangolare posto
+sotto i segnali oppure all’interno di un pannello rettangolare che inglobi il segnale;
+una tale iscrizione può essere posta ugualmente sul segnale stesso se la comprensione di quest’ultimo non viene ostacolata per i conducenti incapaci di comprendere
+l’iscrizione.14
 4. Nel caso in cui le autorità competenti ritengano utile precisare il significato di un
 segnale o di un simbolo oppure, per i segnali di prescrizione, di limitarne la portata a
 determinati periodi, le indicazioni necessarie possono essere date da iscrizioni apposte sul segnale nelle condizioni definite nell’allegato 1 della presente Convenzione,
 oppure su un pannello aggiuntivo. Se i segnali di prescrizione devono essere riservati a talune categorie di utenti della strada oppure se taluni utenti devono essere
-esonerati da questa prescrizione, ciò è indicato da pannelli aggiuntivi conformemente al paragrafo 4 della sezione H dell’allegato 1 (pannello H, 5a; H, 5b e H, 6).12
+esonerati da questa prescrizione, ciò è indicato da pannelli aggiuntivi conformemente al paragrafo 4 della sezione H dell’allegato 1 (pannello H, 5a; H, 5b e H, 6).15
 5. Le iscrizioni previste ai paragrafi 3 e 4 del presente articolo saranno fatte in lingua nazionale, oppure in una o più lingue nazionali e, inoltre, se la Parte contraente
 in questione lo ritiene opportuno, in altre lingue, soprattutto nelle lingue ufficiali
 delle Nazioni Unite.
@@ -482,23 +500,15 @@ Segnali di pericolo
 Art. 9
 1. L’allegato 1 della presente Convenzione riporta, nella sezione A sottosezione I, i
 modelli dei segnali di pericolo e nella sezione A sottosezione II i simboli da porre su
-detti segnali nonché talune prescrizioni per l’impiego dei segnali stessi. In conformità del paragrafo 2 dell’articolo 46 della presente Convenzione, ogni Stato dovrà
-comunicare al Segretario generale la scelta del modello Aa o Ab come segnale di
-pericolo generico.13
-2. I segnali di pericolo non saranno aumentati senza necessità, ma ne sarà posto uno
-per segnalare i tratti pericolosi della strada che, per un conducente che osservi la
-dovuta prudenza, sarebbe difficile percepire tempestivamente.
-3. I segnali di pericolo saranno posti ad una distanza tale dal punto pericoloso che la
-loro efficacia sia la migliore, di giorno come di notte, tenuto conto delle condizioni
-della strada e della circolazione, soprattutto della velocità abituale dei veicoli e della
-distanza alla quale è visibile il segnale.
-
-12
 13
+14
+15
 
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta la lett. A degli emendamenti entrati in vigore il 28 mar. 2007
+(RU 2007 3705).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
 9
@@ -507,16 +517,26 @@ Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1
 
 Circolazione stradale
 
+detti segnali nonché talune prescrizioni per l’impiego dei segnali stessi. In conformità del paragrafo 2 dell’articolo 46 della presente Convenzione, ogni Stato dovrà
+comunicare al Segretario generale la scelta del modello Aa o Ab come segnale di
+pericolo generico.16
+2. I segnali di pericolo non saranno aumentati senza necessità, ma ne sarà posto uno
+per segnalare i tratti pericolosi della strada che, per un conducente che osservi la
+dovuta prudenza, sarebbe difficile percepire tempestivamente.
+3. I segnali di pericolo saranno posti ad una distanza tale dal punto pericoloso che la
+loro efficacia sia la migliore, di giorno come di notte, tenuto conto delle condizioni
+della strada e della circolazione, soprattutto della velocità abituale dei veicoli e della
+distanza alla quale è visibile il segnale.
 4. La distanza tra il segnale e l’inizio del punto pericoloso può essere indicata in un
 pannello aggiuntivo H, 1 dell’allegato 1 sezione H della presente Convenzione e
-posto in conformità delle disposizioni di suddetta sezione;14 questa indicazione deve
+posto in conformità delle disposizioni di suddetta sezione;17 questa indicazione deve
 essere data quando la distanza tra il segnale e l’inizio del punto pericoloso non può
 essere valutata dai conducenti e non sia quella che essi potrebbero aspettarsi normalmente.
 5. I segnali di pericolo possono essere ripetuti, soprattutto sulle autostrade e strade
 assimilate alle autostrade. Nel caso in cui sono ripetuti, la distanza tra il segnale ed il
 punto pericoloso sarà indicata in conformità delle disposizioni del paragrafo 4 del
 presente articolo. Tuttavia, per i segnali di pericolo da porre prima dei ponti mobili e
-dei passaggi a livello, le Parti contraenti possono applicare le seguenti disposizioni:15
+dei passaggi a livello, le Parti contraenti possono applicare le seguenti disposizioni:18
 Sotto tutti i segnali di pericolo che rechino uno dei simboli A, 5; A, 25; A, 26 o A,
 27 descritti nell’allegato 1 sezione A sottosezione II paragrafi 5, 25, 26 e 27 della
 presente Convenzione, può essere posto un pannello rettangolare con un lungo lato
@@ -524,14 +544,34 @@ verticale avente tre barre rosse oblique su fondo bianco o giallo; in tal caso, 
 rispettivamente una o due barre rosse oblique su fondo bianco o giallo. Detti segnali
 possono essere ripetuti sul lato opposto della carreggiata. L’allegato 1 sezione A
 sottosezione II paragrafo 29 della Convenzione descrive con precisione i pannelli
-menzionati nel presente paragrafo.16
+menzionati nel presente paragrafo.19
 6. Se un segnale di pericolo è impiegato per indicare un pericolo su un tratto di
 strada di una certa lunghezza (p. es., serie di curve pericolose, parte della carreggiata
 in cattive condizioni) e se è ritenuto necessario indicare la lunghezza di detto tratto,
 l’indicazione sarà data su un pannello aggiuntivo H, 2 dell’allegato 1 sezione H della
-presente Convenzione e posto in conformità delle disposizioni della suddetta sezione.17
+16
+17
+18
+19
 
-Segnali di prescrizione 18
+10
+
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Par. introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
+presente Convenzione e posto in conformità delle disposizioni della suddetta sezione.20
+
+Segnali di prescrizione21
 Art. 10
 
 Segnali di precedenza
@@ -539,31 +579,8 @@ Segnali di precedenza
 1. I segnali destinati a indicare oppure a portare a conoscenza degli utenti della
 strada le particolari norme di precedenza nelle intersezioni sono i segnali B, 1; B, 2;
 B, 3 e B, 4. I segnali destinati a portare a conoscenza degli utenti della strada una
-14
-15
-16
-17
-18
-
-10
-
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 novembre
-1995 (RU 1997 1321).
-Paragrafo introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 novembre
-1995 (RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
 norma di precedenza nelle strettoie sono i segnali B, 5 e B, 6. Questi segnali sono
-descritti nell’allegato 1 sezione B della presente Convenzione.19
+descritti nell’allegato 1 sezione B della presente Convenzione.22
 2. Il segnale B 1 «dare la precedenza» sarà impiegato per indicare che i conducenti
 debbono, nell’intersezione in cui è posto il segnale, dare la precedenza ai veicoli che
 circolano sulla strada a cui si avvicinano.
@@ -572,37 +589,32 @@ debbono, nell’intersezione in cui è posto il segnale, arrestarsi prima di imp
 l’area dell’incrocio e dare la precedenza ai veicoli che circolano sulla strada a cui si
 avvicinano. In conformità al paragrafo 2 dell’articolo 46 della presente Convenzione, ogni Stato dovrà comunicare al Segretario generale se ha scelto il modello B 2a
 oppure B 2b per il segnale di «arresto».
-4. Il segnale B, 1 o il segnale B, 2 può essere posto anche quando le autorità competenti lo giudichino necessario.20
+4. Il segnale B, 1 o il segnale B, 2 può essere posto anche quando le autorità competenti lo giudichino necessario.23
 5. I segnali B 1 e B 2 saranno posti nell’immediata prossimità dell’intersezione, per
 quanto possibile in corrispondenza del punto in cui i veicoli debbono arrestarsi o
 che, per dare la precedenza, non debbono oltrepassare.
 6. Il preavviso del segnale B, 1 è fatto con l’ausilio del medesimo segnale completato da un pannello aggiuntivo H, 1 descritto nell’allegato 1 sezione H della Convenzione.
 Il preavviso del segnale B, 2 è fatto con l’ausilio del segnale B, 1 completato da un
 pannello rettangolare che reca il simbolo ’STOP’ e un numero indicante a quale
-distanza è posto il segnale B, 2.21
+distanza è posto il segnale B, 2.24
 7. Il segnale B 3 «strada con diritto di precedenza» sarà impiegato per indicare agli
 utenti di una strada che alle intersezioni della stessa con altre strade, i conducenti dei
-veicoli che circolano, o che vengono da dette altre strade, hanno l’obbligo di dare la
-precedenza ai veicoli che circolano sulla strada in questione. Questo segnale potrà
-essere posto all’inizio della strada e ripetuto dopo ogni intersezione; esso può, inoltre, essere posto prima dell’intersezione oppure all’intersezione. Se il segnale B 3 è
-stato posto su una strada, il segnale B 4 «fine di strada con diritto di precedenza»
-sarà posto in prossimità del punto dove la strada cessa di beneficiare della precedenza rispetto alle altre strade. Il segnale B 4 potrà essere ripetuto una o più volte
-prima del punto in cui cessa la precedenza; il o i segnali posti prima di detto punto
-recheranno allora un pannello aggiuntivo H, 1 dell’allegato 1 sezione H.22
-
-19
 20
 21
 22
+23
+24
 
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 novembre
-1995 (RU 1997 1321).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
 
 11
 
@@ -610,8 +622,15 @@ Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 n
 
 Circolazione stradale
 
+veicoli che circolano, o che vengono da dette altre strade, hanno l’obbligo di dare la
+precedenza ai veicoli che circolano sulla strada in questione. Questo segnale potrà
+essere posto all’inizio della strada e ripetuto dopo ogni intersezione; esso può, inoltre, essere posto prima dell’intersezione oppure all’intersezione. Se il segnale B 3 è
+stato posto su una strada, il segnale B 4 «fine di strada con diritto di precedenza»
+sarà posto in prossimità del punto dove la strada cessa di beneficiare della precedenza rispetto alle altre strade. Il segnale B 4 potrà essere ripetuto una o più volte
+prima del punto in cui cessa la precedenza; il o i segnali posti prima di detto punto
+recheranno allora un pannello aggiuntivo H, 1 dell’allegato 1 sezione H.25
 8. Se, su una strada, l’approssimarsi di un’intersezione è indicato da un segnale di
-pericolo recante uno dei simboli A, 19,23 oppure se la strada è, all’intersezione, una
+pericolo recante uno dei simboli A, 19,26 oppure se la strada è, all’intersezione, una
 strada con diritto di precedenza che è stata segnalata come tale con dei segnali tipo B
 3 in conformità alle disposizioni del paragrafo 7 del presente articolo, dovrà essere
 posto su tutte le altre strade all’intersezione un segnale B 1 oppure un segnale B 2;
@@ -620,14 +639,14 @@ sentieri o strade di campagna, dove i conducenti che vi circolano devono, anche 
 assenza di questi segnali, dare la precedenza all’intersezione. Un segnale B 2 dovrà
 essere posto soltanto quando le autorità competenti ritengano utile obbligare i conducenti ad arrestarsi, segnatamente quando per questi conducenti hanno scarsa visibilità sui tratti di strada verso cui si approssimano, situati da un lato o dall’altro
 dell’intersezione.
-Art. 1124
+Art. 1127
 
 Segnali di divieto e di restrizione
 
 La sezione C dell’allegato 1 della presente Convenzione descrive i segnali di divieto
 o di restrizione e ne spiega il significato. Questa sezione descrive anche i segnali che
 indicano la fine dei divieti e delle restrizioni o di alcuni di essi.
-Art. 1225
+Art. 1228
 
 Segnali di obbligo
 
@@ -635,49 +654,48 @@ La sezione D dell’allegato 1 della presente Convenzione descrive i segnali di 
 Art. 13
 
 Prescrizioni comuni ai segnali descritti nell’allegato 4
-della presente Convenzione26
+della presente Convenzione29
 
 1. I segnali di divieto o di restrizione ed i segnali di obbligo saranno posti nelle
-immediate vicinanze del luogo in cui inizia l’obbligo, la restrizione o il divieto e potranno essere ripetuti se le autorità competenti lo ritengano necessario. Tuttavia,
-quando le autorità competenti lo riterranno utile per ragioni di visibilità o per avvertire gli utenti in anticipo, essi potranno essere posti ad una distanza appropriata
-prima del luogo in cui inizia l’obbligo, la restrizione o il divieto. Sotto i segnali posti
-prima del luogo dove s’impone l’obbligo, la restrizione o il divieto, sarà posto un
-pannello aggiuntivo H dell’allegato 1 sezione H.27
-2. I segnali di prescrizione posti perpendicolarmente al segnale che indica il nome
-del centro abitato, o poco dopo tale segnale, indicano che la prescrizione si applica
-
-23
-24
-25
+immediate vicinanze del luogo in cui inizia l’obbligo, la restrizione o il divieto e po25
 26
 27
+28
+29
 
 12
 
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 novembre
-1995 (RU 1997 1321).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
 
 Segnaletica stradale – Conv.
 
 0.741.20
 
-in tutto il centro abitato, salvo il caso in cui un’altra prescrizione sia resa nota da
-altri segnali su alcuni tratti di strada nel centro abitato.
+tranno essere ripetuti se le autorità competenti lo ritengano necessario. Tuttavia,
+quando le autorità competenti lo riterranno utile per ragioni di visibilità o per avvertire gli utenti in anticipo, essi potranno essere posti ad una distanza appropriata
+prima del luogo in cui inizia l’obbligo, la restrizione o il divieto. Sotto i segnali posti
+prima del luogo dove s’impone l’obbligo, la restrizione o il divieto, sarà posto un
+pannello aggiuntivo H dell’allegato 1 sezione H.30
+2. I segnali di prescrizione posti perpendicolarmente al segnale che indica l’inizio
+del centro abitato, o poco dopo tale segnale, indicano che la prescrizione si applica
+in tutto il centro abitato, salvo il caso in cui un’altra prescrizione è resa nota da altri
+segnali su alcuni tratti di strada nel centro abitato.31
 3. I segnali di divieto o di restrizione si applicano dal luogo in cui sono posti fino al
 luogo in cui è posta una segnaletica contraria, altrimenti fino alla prossima intersezione. Se il divieto o la restrizione deve applicarsi oltre l’intersezione, il segnale è
-ripetuto secondo le disposizioni della legislazione nazionale.28
+ripetuto secondo le disposizioni della legislazione nazionale.32
 4. Se si applica a tutte le strade situate in una data zona (validità per zona), un
-segnale di prescrizione è rappresentato nel modo indicato nel paragrafo 8 a) sottosezione II sezione E dell’allegato 1 della presente Convenzione.29
-5. La fine delle zone di cui al paragrafo 4 qui sopra è rappresentato nel modo indicato nel paragrafo 8 b) sottosezione II sezione E dell’allegato 1 della presente Convenzione.30
-Art. 13bis31
+segnale di prescrizione è rappresentato nel modo indicato nel paragrafo 8 a) sottosezione II sezione E dell’allegato 1 della presente Convenzione.33
+5. La fine delle zone di cui al paragrafo 4 qui sopra è rappresentato nel modo indicato nel paragrafo 8 b) sottosezione II sezione E dell’allegato 1 della presente Convenzione.34
+Art. 13bis35
 
 Segnali di prescrizioni particolari
 
@@ -690,25 +708,25 @@ fino ai segnali E, 8a; E, 8b; E, 8c o E, 8d, salvo il caso in cui un’altra pre
 resa nota da altri segnali su alcuni tratti di strada nel centro abitato. Tuttavia il segnale B, 4 dovrà sempre essere posto, purché la precedenza cessi all’attraversamento del
 centro abitato, sulle strade con diritto di precedenza segnalate con segnale B, 3. Le
 disposizioni dei paragrafi 2, 3 e 4 dell’articolo 14 si applicano a detti segnali.
-3. I segnali E, 12a; E, 12b o E, 12c sono posti ai passaggi pedonali se le autorità
-competenti lo ritengono utile.
-4. I segnali di prescrizioni particolari sono posti, tenuto conto delle prescrizioni del
-paragrafo 1 dell’articolo 6, soltanto dove le autorità competenti lo ritengano necessario. I segnali possono essere ripetuti; un pannello aggiuntivo posto sotto il segnale
-può indicare la distanza tra il segnale e il luogo segnalato; questa distanza può essere
-ugualmente riportata in basso al segnale stesso.
 
-28
-29
 30
 31
+32
+33
+34
+35
 
-Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta la lett. A degli emendamenti entrati in vigore il 28 mar. 2007
+(RU 2007 3705).
+Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
 13
@@ -717,14 +735,26 @@ Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
 
 Circolazione stradale
 
-Segnali di indicazione32
+2bis. Il segnale E, 11a deve essere utilizzato per le gallerie di 1000 m e più e nei casi
+previsti dalla legislazione nazionale. Per le gallerie di 1000 m e più, la lunghezza
+deve essere scritta o nella parte inferiore del segnale o su un pannello aggiuntivo H,
+2 come descritto nell’allegato 1, sezione H. Il nome della galleria può essere indicato
+conformemente al paragrafo 3 dell’articolo 8 della presente Convenzione.36
+3. I segnali E, 12a; E, 12b o E, 12c sono posti ai passaggi pedonali se le autorità
+competenti lo ritengono utile.
+4. I segnali di prescrizioni particolari sono posti, tenuto conto delle prescrizioni del
+paragrafo 1 dell’articolo 6, soltanto dove le autorità competenti lo ritengano necessario. I segnali possono essere ripetuti; un pannello aggiuntivo posto sotto il segnale
+può indicare la distanza tra il segnale e il luogo segnalato; questa distanza può essere
+ugualmente riportata in basso al segnale stesso.
+
+Segnali di indicazione37
 Art. 14
 1. Le sezioni F e G dell’allegato 1 della presente Convenzione descrivono i segnali
 che danno le indicazioni utili agli utenti della strada oppure ne riportano esempi;
-esse indicano anche talune prescrizioni per il loro impiego.33
+esse indicano anche talune prescrizioni per il loro impiego.38
 2. Nei Paesi in cui non viene utilizzato l’alfabeto latino, le parole che figurano nei
 segnali di indicazione elencati nei punti ii) del paragrafo 1 c) dell’articolo 5 saranno
-date34 in lingua nazionale ed in una traslitterazione in caratteri latini che riprodurrà
+date39 in lingua nazionale ed in una traslitterazione in caratteri latini che riprodurrà
 per quanto possibile la pronuncia in lingua nazionale.
 3. Nei Paesi in cui viene utilizzato l’alfabeto latino, le parole in caratteri latini possono figurare sia sullo stesso segnale avente le parole in lingua nazionale sia sul segnale di ripetizione.
 4. Nessun segnale recherà iscrizioni in più di due lingue.
@@ -738,6 +768,26 @@ strada e della circolazione, soprattutto della velocità abituale dei veicoli e 
 distanza alla quale è visibile il segnale; detta distanza può non essere superiore ad
 una cinquantina di metri (55 yards) nei centri abitati, ma deve essere di almeno 500
 metri (550 yards) sulle autostrade e sulle strade a circolazione veloce. I segnali possono essere ripetuti. Un pannello integrativo posto sotto il segnale può indicare la
+36
+37
+38
+39
+
+14
+
+Introdotto dalla lett. A degli emendamenti entrati in vigore il 28 mar. 2007
+(RU 2007 3705).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
 distanza tra il segnale e l’intersezione, l’iscrizione di questa distanza può essere
 ugualmente riportata in basso al segnale stesso.
 Art. 16
@@ -752,25 +802,7 @@ salvo se la località in questione sia la più importante.
 stessa altezza del nome della località. Sui segnali di direzione che hanno la forma di
 una freccia, le cifre saranno poste tra il nome della località e la punta della freccia;
 sui segnali di forma rettangolare, saranno posti dopo il nome della località.
-
-32
-33
-34
-
-14
-
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 novembre
-1995 (RU 1997 1321).
-
-Segnaletica stradale – Conv.
-
 Art. 17
-
-0.741.20
 
 Segnali di identificazione di strade
 
@@ -778,7 +810,7 @@ I segnali destinati ad identificare le strade sia dal loro numero, composto di c
 lettere o da una combinazione di cifre e di lettere, sia dal loro nome, saranno costituite da detto numero o da detto nome inquadrato in un rettangolo o in uno stemma.
 Le Parti contraenti che hanno un sistema di classificazione delle strade possono,
 tuttavia, sostituire il rettangolo con un simbolo di classificazione.
-Art. 1835
+Art. 1840
 
 Segnali di località
 
@@ -794,27 +826,17 @@ I segnali di conferma sono destinati a confermare, quando le autorità competent
 ritengano necessario, per esempio all’uscita di centri abitati importanti, la direzione
 della strada. Essi recano i nomi di una o più località nelle condizioni fissate dal paragrafo 1 dell’articolo 16 della presente Convenzione. Quando sono menzionate le
 distanze, le cifre che le indicano sono riportate dopo il nome della località.
-Art. 2036
+Art. 2041
 Art. 21
 
 Prescrizioni comuni ai diversi segnali di indicazione
 
-1. I segnali di indicazione previsti agli articoli da 15 a 19 della presente Convenzione sono posti dove le autorità competenti lo ritengano utile.37 Gli altri segnali di
-indicazione sono posti soltanto dove le autorità competenti lo ritengano indispensabile, tenuto conto delle prescrizioni del paragrafo 1 dell’articolo 6; in particolare, i segnali da F 2 a F 7 sono posti soltanto sulle strade in cui le possibilità di riparazione di un veicolo, di rifornimento di carburante, di alloggio e di ristoro sono rare.
-2. I segnali di indicazione possono essere ripetuti. Un pannello integrativo posto
-sotto il segnale può indicare la distanza tra il segnale ed il luogo così segnalato; detta
-distanza può egualmente figurare in basso sul segnale stesso.
-...38
+1. I segnali di indicazione previsti agli articoli da 15 a 19 della presente Convenzione sono posti dove le autorità competenti lo ritengano utile.42 Gli altri segnali di
 
-35
-36
-37
-38
+40
+41
 
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-Abrogato (RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 Abrogato (RU 1997 1321).
 
@@ -824,24 +846,30 @@ Abrogato (RU 1997 1321).
 
 Circolazione stradale
 
-Art. 2239
+indicazione sono posti soltanto dove le autorità competenti lo ritengano indispensabile, tenuto conto delle prescrizioni del paragrafo 1 dell’articolo 6; in particolare, i segnali da F 2 a F 7 sono posti soltanto sulle strade in cui le possibilità di riparazione di un veicolo, di rifornimento di carburante, di alloggio e di ristoro sono rare.
+2. I segnali di indicazione possono essere ripetuti. Un pannello integrativo posto
+sotto il segnale può indicare la distanza tra il segnale ed il luogo così segnalato; detta
+distanza può egualmente figurare in basso sul segnale stesso.
+...43
+Art. 2244
 
 Capitolo III
 Segnali luminosi di circolazione
 Art. 23
 
-Segnali destinati a regolare la circolazione dei veicoli40
+Segnali destinati a regolare la circolazione dei veicoli45
 
 1. Sotto riserva delle disposizioni del paragrafo 12 del presente articolo, le sole luci
 che possono essere impiegate come segnali luminosi che regolano il traffico
 dei veicoli, diverse da quelle che sono destinate esclusivamente ai veicoli per trasporto pubblico, sono le seguenti ed hanno il significato indicato di seguito:
+a)
 
-39
-40
+42
+43
+44
+45
 
 16
-
-a)
 
 Luci non lampeggianti:
 i) la luce verde significa autorizzazione a procedere; tuttavia, una luce
@@ -854,32 +882,32 @@ intersezione stessa:
 iii) la luce gialla, che deve apparire sola o nello stesso tempo della luce rossa; quando essa appare, significa che nessun veicolo deve superare la
 striscia di arresto o la perpendicolare del segnale, a meno che esso non
 si trovi così prossimo al segnale, quando la luce si accende, da non potersi più arrestare in condizioni di sicurezza sufficienti prima di aver
+
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Abrogato (RU 1997 1321).
+Abrogato (RU 1997 1321).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
 superato la striscia di arresto o la perpendicolare del segnale. Se il segnale è posto al centro o dall’altra parte della intersezione, la luce gialla
 significa che nessun veicolo deve immettersi nell’intersezione o sul
 passaggio pedonale posto nell’intersezione, almeno che esso non si trovi così prossimo, quando la luce si accende, da non potersi più arrestare
 in condizioni di sicurezza sufficienti prima di immettersi nell’intersezione o sul passaggio pedonale. Quando essa è accesa contemporaneamente alla luce rossa, significa che il segnale è sul punto di cambiare,
 ma esso non modifica il divieto di procedere indicato dalla luce rossa.
-
 b)
 
 Luci lampeggianti:
 i) una luce rossa lampeggiante, o due luci rosse, che lampeggiano alternativamente, di cui una appare quando l’altra si spegne, montate sullo
 stesso supporto alla stessa altezza ed orientate nella medesima direzione
-
-Abrogato (RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-
-Segnaletica stradale – Conv.
-
-ii)
-
-0.741.20
-
 indicano che i veicoli non debbono superare la striscia di arresto oppure, se non c’è la striscia di arresto, la perpendicolare al segnale; dette
 luci possono essere impiegate soltanto nei passaggi a livello e negli accessi di ponti mobili o dei pontili d’imbarco dei ferry-boats, oltre che
 per indicare il divieto di procedere a causa dei veicoli dei vigili del fuoco che sboccano sulla strada oppure dell’approssimarsi di un aeromobile la cui traiettoria incrocia a bassa quota la direzione della strada;
-una luce gialla lampeggiante o due luci gialle che lampeggiano alternativamente indicano che i conducenti possono procedere ma con particolare prudenza.
+ii) una luce gialla lampeggiante o due luci gialle che lampeggiano alternativamente indicano che i conducenti possono procedere ma con particolare prudenza.
 
 2. I segnali del sistema tricolore si compongono di tre luci, rispettivamente rossa,
 gialla e verde, non lampeggianti; la luce verde deve essere accesa solo quando le luci
@@ -887,7 +915,10 @@ rossa e gialla sono spente.
 3. I segnali del sistema bicolore si compongono di una luce rossa e di una verde,
 non lampeggianti. La luce rossa e la luce verde non debbono accendersi simultaneamente. I segnali del sistema bicolore saranno utilizzati soltanto nelle installazioni
 provvisorie, fatta riserva del termine previsto al paragrafo 3 dell’articolo 3 della presente Convenzione, per la sostituzione delle installazioni esistenti.
-3.bis 41
+3.bis 46
+
+46
+
 a)
 
 Le disposizioni dei paragrafi 1, 2 e 3 dell’articolo 6 della Convenzione, relative ai segnali stradali, sono applicabili ai segnali stradali luminosi, eccettuati quelli impiegati ai passaggi a livello.
@@ -900,21 +931,8 @@ c)
 
 Inoltre, si raccomanda che le legislazioni nazionali prevedano che i segnali
 stradali luminosi siano:
-i) posti in modo da non intralciare la circolazione dei veicoli sulla carreggiata e, per quelli impiantati sulle banchine, da intralciare il meno possibile i pedoni;
-ii) facilmente visibili da lontano e facilmente comprensibili durante
-l’avvicinamento;
-iii) normalizzati sul territorio di ciascuna Parte contraente, tenuto conto
-delle categorie delle strade.
 
-4. Le luci dei sistemi tricolore e bicolore menzionati ai paragrafi 2 e 3 del presente
-articolo possono essere poste sia verticalmente, sia orizzontalmente.
-5. Quando le luci sono poste verticalmente, la luce rossa deve essere in alto; quando
-esse sono poste orizzontalmente, la luce rossa deve essere posta dalla parte opposta a
-quella corrispondente al senso di circolazione.
-6. Per il sistema tricolore, la luce gialla deve essere posta al centro.
-41
-
-Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
 17
@@ -923,6 +941,19 @@ Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
 
 Circolazione stradale
 
+i)
+
+posti in modo da non intralciare la circolazione dei veicoli sulla carreggiata e, per quelli impiantati sulle banchine, da intralciare il meno possibile i pedoni;
+ii) facilmente visibili da lontano e facilmente comprensibili durante
+l’avvicinamento;
+iii) normalizzati sul territorio di ciascuna Parte contraente, tenuto conto
+delle categorie delle strade.
+4. Le luci dei sistemi tricolore e bicolore menzionati ai paragrafi 2 e 3 del presente
+articolo possono essere poste sia verticalmente, sia orizzontalmente.
+5. Quando le luci sono poste verticalmente, la luce rossa deve essere in alto; quando
+esse sono poste orizzontalmente, la luce rossa deve essere posta dalla parte opposta a
+quella corrispondente al senso di circolazione.
+6. Per il sistema tricolore, la luce gialla deve essere posta al centro.
 7. Nei segnali dei sistemi tricolore e bicolore menzionati ai paragrafi 2 e 3 del presente articolo, tutte le luci debbono essere circolari. Le luci lampeggianti rosse
 menzionate al paragrafo 1 del presente articolo devono egualmente essere circolari.
 8. Una luce gialla lampeggiante può essere installata sola; una luce del genere può
@@ -933,7 +964,7 @@ frecce hanno il medesimo significato della luce, ma il divieto o l’autorizzazi
 procedere sono limitati alla direzione o alle direzioni indicate dalla o dalle frecce. Le
 frecce che significano autorizzazione o divieto a procedere diritto avranno la punta
 rivolta verso l’alto. È autorizzato l’impiego delle frecce nere su fondo rosso, giallo o
-verde. Queste frecce hanno il medesimo significato delle frecce summenzionate.42
+verde. Queste frecce hanno il medesimo significato delle frecce summenzionate.47
 10. Quando un segnale del sistema tricolore comporta una o più luci verdi supplementari che presentano una o più frecce, l’accensione di detta o di dette frecce supplementari indica, qualunque sia in quel momento la fase in atto del sistema tricolore, che i veicoli sono autorizzati a proseguire la marcia nella direzione o nelle direzioni indicate dalla o dalle frecce; essa indica anche che, quando i veicoli si trovano su una corsia riservata alla circolazione nella direzione che è indicata dalla freccia o la direzione che detta circolazione deve prendere, i conducenti devono, con la
 riserva di lasciar passare i veicoli della corrente di circolazione nella quale si immettono e con la riserva di non mettere in pericolo i pedoni, procedere nella direzione
 indicata in quanto la loro immobilità bloccherebbe la circolazione dei veicoli che si
@@ -942,6 +973,17 @@ trovano dietro di essi sulla stessa corsia. Dette luci verdi supplementari debbo
 a più di due corsie sono poste delle luci verdi o rosse, la luce rossa indica il
 divieto di immettersi nella corsia sopra la quale è posta e la luce verde indica
 l’autorizzazione a percorrerla. La luce rossa così posta deve avere la forma
+47
+
+18
+
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
 di due barre incrociate e la luce verde la forma di una freccia la cui punta è
 orientata verso il basso.
 b)
@@ -949,23 +991,10 @@ b)
 Se le autorità competenti ritengono necessario di introdurre un segnale «intermedio» o di «transizione» per i segnali luminosi, questo segnale deve avere la forma di una freccia di colore giallo –auto o bianco la cui punta sia diretta diagonalmente verso il basso, verso sinistra o verso destra, oppure di
 due frecce simili inclinate rispettivamente in un senso e nell’altro; queste
 frecce possono essere lampeggianti. Le frecce di colore giallo – auto o bianco significano che la corsia diverrà a un certo punto chiusa alla circolazione
-e che gli utenti dovranno spostarsi sulla corsia indicata dalla freccia.43
+e che gli utenti dovranno spostarsi sulla corsia indicata dalla freccia.48
 
-12. La legislazione nazionale potrà prevedere l’installazione in alcuni passaggi a livello di una luce bianco-lunare lampeggiante a lenta cadenza che indichi l’autorizzazione a procedere.
-42
-43
-
-18
-
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
+12. La legislazione nazionale potrà prevedere l’installazione in alcuni passaggi a
+livello di una luce bianco-lunare lampeggiante a lenta cadenza che indichi l’autorizzazione a procedere.
 13. Quando i segnali luminosi di circolazione sono destinati soltanto ai ciclisti, la
 restrizione sarà segnalata, se viene ritenuto necessario per evitare confusione, dalla
 sagoma di un velocipede raffigurato nel segnale stesso oppure da un segnale di dimensioni ridotte completato da una targa rettangolare in cui figurerà un velocipede.
@@ -1000,20 +1029,9 @@ oppure di pedoni che camminano.
 4. I segnali luminosi per pedoni devono essere concepiti e posti in modo tale da
 escludere ogni possibilità di essere interpretati dai conducenti come segnali luminosi
 destinati a regolare la circolazione dei veicoli.
-5. I segnali luminosi per pedoni possono essere completati con segnali sonori o
-tattili ai passaggi pedonali al fine di agevolare ai non vedenti l’attraversamento della
-carreggiata.44
+48
 
-Capitolo IV
-Segnaletica orizzontale
-Art .25
-I segni sulla carreggiata (segnaletica orizzontale) sono impiegati, quando l’autorità
-competente lo ritiene necessario, per regolare la circolazione, avvisare o guidare gli
-utenti della strada. Essi possono essere impiegati sia separatamente sia con altri
-mezzi di segnalazione che li rinforzano oppure ne precisano le indicazioni.
-44
-
-Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
 19
@@ -1022,6 +1040,17 @@ Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
 
 Circolazione stradale
 
+5. I segnali luminosi per pedoni possono essere completati con segnali sonori o
+tattili ai passaggi pedonali al fine di agevolare ai non vedenti l’attraversamento della
+carreggiata.49
+
+Capitolo IV
+Segnaletica orizzontale
+Art. 25
+I segni sulla carreggiata (segnaletica orizzontale) sono impiegati, quando l’autorità
+competente lo ritiene necessario, per regolare la circolazione, avvisare o guidare gli
+utenti della strada. Essi possono essere impiegati sia separatamente sia con altri
+mezzi di segnalazione che li rinforzano oppure ne precisano le indicazioni.
 Art. 26
 1. Un segno longitudinale consistente in una striscia continua posta sulla superficie
 della carreggiata indica che è vietato a tutti i veicoli di oltrepassarla o di marciare a
@@ -1039,48 +1068,46 @@ segmento sarà sostanzialmente minore nelle strisce discontinue, che sono
 utilizzate per gli scopi previsti al punto a) ii) del presente paragrafo, che in
 quelle che sono utilizzate per gli scopi previsti al punto a) i) del suddetto paragrafo.
 
-c)45 Possono essere utilizzate strisce discontinue doppie per delimitare una o più
+c)50 Possono essere utilizzate strisce discontinue doppie per delimitare una o più
 corsie su cui può essere invertito il senso della circolazione, conformemente
 al paragrafo 11 dell’articolo 23 della presente Convenzione.
 3. Quando un segno longitudinale consiste in una striscia continua affiancata ad una
 striscia discontinua sulla superficie della carreggiata, i conducenti devono tenere
 conto soltanto della striscia che è situata dal loro lato. Questa disposizione non
-impedisce ai conducenti che hanno effettuato un sorpasso consentito di riprendere la
-loro posizione normale sulla carreggiata.
-4. Ai sensi del presente articolo, non si considerano segni longitudinali le strisce
-longitudinali che delimitano, per renderli più visibili, i bordi della carreggiata o che,
-connesse a strisce trasversali, delimitano sulla superficie della carreggiata delle zone
-di parcheggio oppure indicano un divieto o limitazioni relativi alla fermata o alla
-sosta.46
-Art. 26bis47
-1. La demarcazione delle corsie riservate a talune categorie di veicoli è realizzata
-mediante strisce che si distinguono chiaramente dalle altre strisce continue o discontinue poste sulla carreggiata, segnatamente per la loro maggiore larghezza e per gli
-intervalli più ridotti dei segmenti;.
 
-45
-46
-47
+49
+50
 
 20
 
-Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-Introdotto dal n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
 Segnaletica stradale – Conv.
 
 0.741.20
 
+impedisce ai conducenti che hanno effettuato un sorpasso consentito di riprendere la
+loro posizione normale sulla carreggiata.
+4. Ai sensi del presente articolo, non si considerano segni longitudinali le strisce
+longitudinali che delimitano, per renderli più visibili, i bordi della carreggiata o che,
+connesse a strisce trasversali, delimitano sulla superficie della carreggiata delle zone
+di parcheggio oppure indicano un divieto o limitazioni relativi alla fermata o alla
+sosta.51
+Art. 26bis52
+1. La demarcazione delle corsie riservate a talune categorie di veicoli, comprese le
+corsie per velocipedi, è realizzata mediante strisce che si distinguono chiaramente
+dalle altre strisce continue o discontinue poste sulla carreggiata, segnatamente per la
+loro maggiore larghezza e per gli intervalli più ridotti dei segmenti.53
 2. Se una corsia è riservata ai veicoli dei servizi regolari di trasporto in comune,
 l’iscrizione è la parola ’BUS’ o la lettera ’A’. Il segnale previsto è di tipo rettangolare secondo l’allegato 1 sezione E oppure di tipo rotondo secondo l’allegato 1 sezione
 D della presente Convenzione e mostra la sagoma bianca di un autobus su fondo blu.
 I diagrammi A, 58a e 58b (vedi allegato 2 della presente Convenzione) sono illustrazioni della demarcazione della corsia riservata ai veicoli dei servizi regolari di trasporto in comune.
 3. La legislazione nazionale deve precisare le condizioni per cui altri veicoli possono utilizzare la corsia di cui al paragrafo 1.
 Art. 27
-1. Un segno trasversale consistente in una striscia continua apposta lungo la larghezza di una o più corsie48 indica la striscia di arresto imposta dal segnale B 2
+1. Un segno trasversale consistente in una striscia continua apposta lungo la larghezza di una o più corsie54 indica la striscia di arresto imposta dal segnale B 2
 «arresto» previsto al paragrafo 3 dell’articolo 10 della presente Convenzione. Un
 tale segno può essere anche impiegato per indicare la striscia di arresto eventualmente imposta da un segnale luminoso, da un segnale dato dall’agente che dirige il
 traffico o prima di un passaggio a livello. Davanti ai segni che accompagnano il
@@ -1088,8 +1115,29 @@ segnale B 2 può essere apposta sulla carreggiata la scritta «STOP».
 2. A meno che non sia tecnicamente impossibile, il segno trasversale descritto al
 paragrafo 1 del presente articolo sarà apposto ogni volta che viene posto il segnale B
 2.
+
+51
+52
+53
+54
+
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Introdotto dal n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Nuovo testo giusta la lett. A degli emendamenti entrati in vigore il 28 mar. 2007
+(RU 2007 3705).
+Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+
+21
+
+0.741.20
+
+Circolazione stradale
+
 3. Un segno trasversale consistente in una striscia discontinua, apposta lungo la
-larghezza di una o più corsie,49 indica la striscia che i veicoli non devono normalmente oltrepassare quando debbono dare la precedenza in virtù del segnale B 1
+larghezza di una o più corsie,55 indica la striscia che i veicoli non devono normalmente oltrepassare quando debbono dare la precedenza in virtù del segnale B 1
 «Dare la precedenza» previsto al paragrafo 2 dell’articolo 10 della presente Convenzione. Prima di detto segno, può essere disegnato sulla carreggiata, per simboleggiare il segnale B 1, un triangolo con largo bordo, di cui un lato è parallelo al segno ed
 il cui vertice opposto è orientato verso i veicoli che si avvicinano.
 4. Per segnalare i passaggi previsti per l’attraversamento della carreggiata da parte
@@ -1100,21 +1148,7 @@ dei ciclisti, saranno apposte sia delle strisce trasversali, sia altri segni che
 Art. 28
 1. Altri segni sulla carreggiata, quali frecce, strisce parallele ed oblique o iscrizioni,
 possono essere impiegati per ripetere le indicazioni dei segnali o per dare agli utenti
-della strada delle indicazioni che non possono essere loro fornite in modo appro48
-49
-
-Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 novembre
-1995 (RU 1997 1321).
-Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 novembre
-1995 (RU 1997 1321).
-
-21
-
-0.741.20
-
-Circolazione stradale
-
-priato con i segnali. Tali segni saranno specialmente utilizzati per indicare i limiti
+della strada delle indicazioni che non possono essere loro fornite in modo appropriato con i segnali. Tali segni saranno specialmente utilizzati per indicare i limiti
 delle zone o fasce di parcheggio, le fermate degli autobus o dei filobus dove è vietata
 la sosta, come anche la preselezione prima delle intersezioni. Tuttavia, quando una
 freccia è apposta su una carreggiata divisa in corsie per mezzo di segni longitudinali,
@@ -1130,37 +1164,72 @@ carreggiata.
 3. Una striscia a zig-zag posta sul lato della carreggiata indica che è vietata la sosta
 sul lato in questione su tutta la lunghezza di detta striscia. Una striscia a zig-zag,
 eventualmente completata dall’iscrizione ’BUS’ o dalla lettera ’A’, può essere
-utilizzata per segnalare una fermata di autobus o di filobus.50
-Art. 29
-1. I segni sulla carreggiata menzionati negli articoli da 26 a 28 della presente Convenzione possono essere dipinti sulla carreggiata o apposti in ogni altro modo,
-purché siano altrettanto efficaci.
-2. Se i segni sulla carreggiata sono dipinti, essi saranno di colore giallo o bianco;
-tuttavia, il colore blu può essere impiegato per i segni che indicano le aree in cui la
-sosta è permessa o limitata. Quando, sul territorio di una Parte contraente, vengono
-utilizzati i due colori giallo e bianco, i segni della stessa categoria devono essere
-dello stesso colore. Per l’applicazione del presente paragrafo, il termine «bianco»
-comprende le tonalità argento o grigio chiaro.
-3. Nel tracciare iscrizioni, simboli e frecce che la segnaletica orizzontale comporta,
-sarà tenuto conto della necessità di allungare considerevolmente le dimensioni nella
-direzione della circolazione in rapporto alla piccola angolazione con la quale dette
-iscrizioni, detti simboli e dette frecce sono visti dai conducenti.
-4. Si raccomanda che i segni orizzontali destinati ai veicoli in movimento siano
-catarifrangenti, se la densità del traffico lo esige e se l’illuminazione è cattiva o inesistente.
+utilizzata per segnalare una fermata di autobus o di filobus.56
 
-50
+55
+56
 
 22
 
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo del per. giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
 Segnaletica stradale – Conv.
 
 0.741.20
 
-Art. 3051
+Art. 29
+1. I segni sulla carreggiata menzionati negli articoli da 26 a 28 della presente Convenzione possono essere dipinti sulla carreggiata o apposti in ogni altro modo,
+purché siano altrettanto efficaci.
+2. Se i segni sulla carreggiata sono dipinti, essi saranno di colore giallo o bianco;
+tuttavia, il colore blu può essere impiegato per i segni che indicano le aree in cui la
+sosta è permessa, ma soggetta a determinate condizioni o restrizioni (durata limitata,
+pagamento, categoria di utenti ecc.).57 Quando, sul territorio di una Parte contraente,
+vengono utilizzati i due colori giallo e bianco, i segni della stessa categoria devono
+essere dello stesso colore. Per l’applicazione del presente paragrafo, il termine
+«bianco» comprende le tonalità argento o grigio chiaro.
+3. Nel tracciare iscrizioni, simboli e frecce che la segnaletica orizzontale comporta,
+sarà tenuto conto della necessità di allungare considerevolmente le dimensioni nella
+direzione della circolazione in rapporto alla piccola angolazione con la quale dette
+iscrizioni, detti simboli e dette frecce sono visti dai conducenti.
+4. I segni orizzontali destinati ai veicoli in movimento devono essere riconoscibili
+facilmente e per tempo dai conducenti. Devono essere visibili sia di giorno che di
+notte.
+Si raccomanda che questi segni, soprattutto nelle zone dove l’illuminazione è insufficiente, siano catarifrangenti.58
+Art. 29bis59
+1. Quando segni orizzontali permanenti devono essere modificati per un determinato
+periodo di tempo, segnatamente in ragione di cantieri o di deviazioni, si devono
+apporre segni temporanei di colore diverso da quelli utilizzati per la segnaletica
+permanente.
+2. I segni temporanei prevalgono sui segni permanenti e gli utenti della strada sono
+tenuti a rispettarli. Quando la presenza simultanea di segnaletica permanente e di
+segnaletica temporanea può generare confusione, si devono coprire o cancellare i
+segni permanenti.
+3. I segni temporanei sono preferibilmente catarifrangenti e possono essere completati da luci, chiodi o catadiottri per migliorare la guida del traffico.
+Art. 3060
 L’allegato 2 della presente Convenzione costituisce un insieme di raccomandazioni
 relative agli schemi e ai disegni della segnaletica orizzontale.
+57
+58
+59
+60
+
+Nuovo testo giusta la lett. A degli emendamenti entrati in vigore il 28 mar. 2007
+(RU 2007 3705).
+Nuovo testo giusta la lett. A degli emendamenti entrati in vigore il 28 mar. 2007
+(RU 2007 3705).
+Introdotto dalla lett. A degli emendamenti entrati in vigore il 28 mar. 2007
+(RU 2007 3705).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321).
+
+23
+
+0.741.20
+
+Circolazione stradale
 
 Capitolo V
 Disposizioni varie
@@ -1196,35 +1265,27 @@ Passaggi a livello
 Art. 33
 1. a)
 
-51
-
 Se una segnalazione è installata in corrispondenza di un passaggio a livello
 per avvertire l’approssimarsi dei treni oppure della imminente chiusura delle
 barriere o delle semibarriere, essa sarà costituita da una luce rossa lampeggiante o da luci rosse che lampeggiano alternativamente, come previsto al
 paragrafo 1 b) dell’articolo 23 della presente Convenzione. Tuttavia:
 i) le luci rosse lampeggianti possono essere completate o sostituite da un
-segnale luminoso del sistema tricolore rosso-giallo-verde, descritto al
+segnale luminoso del sistema tricolore rosso–giallo–verde, descritto al
 paragrafo 2 dell’articolo 23 della presente Convenzione oppure da un
 segnale analogo nel quale manchi la luce verde, qualora altri segnali
 luminosi tricolori si trovino sulla strada poco prima del passaggio a livello oppure se il passaggio a livello è munito di barriere;
-
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-
-23
-
-0.741.20
-
-Circolazione stradale
-
-ii)
-
-sulle strade di campagna dove la circolazione è molto ridotta e sui sentieri pedonali, può essere impiegato soltanto un segnale acustico.
+ii) sulle strade di campagna dove la circolazione è molto ridotta e sui sentieri pedonali, può essere impiegato soltanto un segnale acustico.
 
 b)
 
 In ogni caso, la segnalazione luminosa può essere completata da un segnale
 acustico.
+
+24
+
+Segnaletica stradale – Conv.
+
+0.741.20
 
 2. I segnali luminosi saranno installati sul bordo della carreggiata corrispondente al
 senso di marcia; quando le circostanze lo esigano, per esempio le condizioni di visibilità dei segnali o l’intensità del traffico, i segnali saranno ripetuti dall’altro lato
@@ -1260,15 +1321,16 @@ di essere munite al centro di un grande disco rosso.
 2. A tutti i passaggi a livello senza barriere né semibarriere è posto nelle immediate
 vicinanze della linea ferroviaria, il segnale A, 28, descritto nella sezione A
 dell’allegato 1. Se esiste una segnalazione luminosa per avvertire l’approssimarsi dei
-24
+treni oppure il segnale B, 2 «Arresto all’incrocio», il segnale A, 28 è posto sullo
 
-Segnaletica stradale – Conv.
+25
 
 0.741.20
 
-treni oppure il segnale B, 2 «Arresto all’incrocio», il segnale A, 28 è posto sullo
+Circolazione stradale
+
 stesso supporto di detta segnalazione oppure del segnale B, 2. L’installazione del
-segnale A, 28 non è obbligatoria: 52
+segnale A, 28 non è obbligatoria:61
 a)
 
 negli incroci di strade con linee ferroviarie dove la circolazione ferroviaria è
@@ -1280,20 +1342,22 @@ b)
 negli incroci di linee ferroviarie con strade di campagna dove la circolazione
 è scarsa oppure con sentieri pedonali.
 
-3. ...53
+3. ...62
 Art. 36
 1. Tenuto conto del particolare pericolo dei passaggi a livello, le Parti contraenti
 s’impegnano:
 
-52
-53
-54
+61
+62
+63
+
+26
 
 a)
 
 a fare installare prima di tutti i passaggi a livello uno dei segnali di pericolo
 che rechi uno dei simboli A, 25; A, 26 oppure A, 27; tuttavia, nessun segnale
-può essere posto:54
+può essere posto:63
 i) nei casi speciali che possono presentarsi nei centri abitati;
 ii) sulle strade di campagna e sui sentieri dove la circolazione di veicoli a
 motore è eccezionale;
@@ -1320,21 +1384,19 @@ d)
 
 a far installare una delle segnalazioni che avvertono dell’approssimarsi dei
 treni, previste al paragrafo 1 dell’articolo 33 della presente Convenzione, a
+tutti i passaggi a livello muniti di barriere o di semibarriere la cui manovra è
+comandata automaticamente dall’approssimarsi dei treni;
 
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 Abrogato (RU 1997 1321).
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
 (RU 1997 1321).
 
-25
+Segnaletica stradale – Conv.
 
 0.741.20
 
-Circolazione stradale
-
-tutti i passaggi a livello muniti di barriere o di semibarriere la cui manovra è
-comandata automaticamente dall’approssimarsi dei treni;
 e)
 
 per migliorare la visibilità delle barriere e delle semibarriere, a far installare
@@ -1359,7 +1421,7 @@ Art. 37
 1. La presente Convenzione sarà aperta presso la sede dell’Organizzazione delle
 Nazioni Unite a New York sino al 31 dicembre 1969 alla firma di tutti gli Stati
 Membri dell’Organizzazione delle Nazioni Unite o membri di una delle sue istituzioni specializzate o dell’Agenzia internazionale dell’Energia Atomica o Parti dello
-Statuto della Corte Internazionale di Giustizia55, e di ogni altro Stato invitato
+Statuto della Corte Internazionale di Giustizia64, e di ogni altro Stato invitato
 dall’Assemblea Generale dell’Organizzazione delle Nazioni Unite a divenire Parti
 della Convenzione.
 2. La presente Convenzione è soggetta a ratifica. Gli strumenti di ratifica saranno
@@ -1372,18 +1434,19 @@ Art. 38
 oppure vi aderirà, oppure ad ogni momento successivo, dichiarare, con notifica
 diretta al Segretario generale, che la Convenzione diviene applicabile in tutti i territori oppure in uno qualsiasi tra loro di cui esso stesso assicura le relazioni internazionali. La Convenzione diverrà applicabile nel territorio o nei territori designati
 nella notifica dopo trenta giorni dalla data alla quale il Segretario generale avrà
-55
+ricevuto detta notifica oppure alla data di entrata in vigore della Convenzione per lo
+Stato che invia la notifica, se tale data è posteriore alla precedente.
 
-26
+64
 
 RS 0.193.501
 
-Segnaletica stradale – Conv.
+27
 
 0.741.20
 
-ricevuto detta notifica oppure alla data di entrata in vigore della Convenzione per lo
-Stato che invia la notifica, se tale data è posteriore alla precedente.
+Circolazione stradale
+
 2. Ogni Stato che fa la notifica prevista al paragrafo 1 del presente articolo dovrà, a
 nome dei territori per i quali la fa, inviare una notifica contenente le dichiarazioni
 previste al paragrafo 2 dell’articolo 46 della presente Convenzione.
@@ -1401,7 +1464,7 @@ deposito del quindicesimo strumento di ratifica o di adesione, la Convenzione en
 strumento di ratifica o di adesione.
 Art. 40
 Alla sua entrata in vigore, la presente Convenzione abrogherà e sostituirà nelle relazioni tra le Parti contraenti la Convenzione sulla unificazione della segnaletica
-stradale aperta alla firma a Ginevra il 30 marzo 193156, oppure il Protocollo relativo
+stradale aperta alla firma a Ginevra il 30 marzo 193165, oppure il Protocollo relativo
 alla segnalazione stradale aperto alla firma a Ginevra il 19 settembre 1949.
 Art. 41
 1. Dopo un periodo di un anno dalla data di entrata in vigore della presente Convenzione, ogni Parte contraente potrà proporre uno o più emendamenti alla Convenzione.
@@ -1422,22 +1485,22 @@ se desiderano che sia convocata una conferenza per esaminarlo.
 
 Il Segretario generale trasmetterà egualmente il testo dell’emendamento proposto a
 tutti gli altri Stati previsti al paragrafo 1 dell’articolo 45 della presente Convenzione.
-
-56
-
-RS 0.741.21
-
-27
-
-0.741.20
-
-Circolazione stradale
-
 2. a)
+
+65
+
+28
 
 Ogni proposta di emendamento che sarà stata comunicata conformemente
 alle disposizioni del paragrafo precedente sarà considerata accettata se, nel
 termine di dodici mesi sopraindicato, meno del terzo delle Parti contraenti
+
+RS 0.741.21
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
 informano il Segretario generale sia che esse respingono l’emendamento, sia
 che desiderano che sia convocata una conferenza per esaminarlo. Il Segretario generale notificherà a tutte le Parti contraenti ogni accettazione ed ogni
 rifiuto dell’emendamento proposto ed ogni richiesta di convocazione di una
@@ -1448,7 +1511,6 @@ che l’emendamento entrerà in vigore sei mesi dopo lo scadere del termine di
 dodici mesi specificato nel paragrafo precedente per tutte le Parti contraenti,
 ad eccezione di quelle che, durante il termine specificato, hanno respinto
 l’emendamento o richiesto la convocazione di una conferenza per esaminarlo.
-
 b)
 
 Ogni Parte contraente che, durante il detto termine di dodici mesi, avrà respinto una proposta di emendamento o richiesto la convocazione di una conferenza per esaminarlo, potrà, ad ogni momento dopo lo scadere di tale termine, notificare al Segretario generale che accetta l’emendamento ed il
@@ -1470,20 +1532,18 @@ oltre all’emendamento proposto, e comunicherà queste proposte, almeno tre mes
 prima della data di apertura della Conferenza, a tutti gli Stati invitati alla Conferenza.
 5. a)
 
-28
-
 Ogni emendamento alla presente Convenzione sarà ritenuto accettato dalla
 maggioranza dei due terzi degli Stati rappresentanti alla Conferenza, purché
 tale maggioranza raggruppi almeno i due terzi delle Parti contraenti rappresentate alla Conferenza. Il Segretario generale notificherà a tutte le Parti contraenti l’adozione dell’emendamento e questo entrerà in vigore dodici mesi
-dopo tale notifica per tutte le Parti contraenti, ad eccezione di quelle che, du-
+dopo tale notifica per tutte le Parti contraenti, ad eccezione di quelle che, durante tale periodo, avranno notificato al Segretario generale che respingono
+l’emendamento.
 
-Segnaletica stradale – Conv.
+29
 
 0.741.20
-
-rante tale periodo, avranno notificato al Segretario generale che respingono
-l’emendamento.
 b)
+
+Circolazione stradale
 
 Ogni Parte contraente che avrà respinto un emendamento durante il detto periodo di dodici mesi potrà, in ogni momento, notificare al Segretario generale che essa lo accetta, ed il Segretario generale comunicherà tale notifica a
 tutte le altre Parti contraenti. L’emendamento entrerà in vigore per la Parte
@@ -1505,25 +1565,26 @@ qualunque delle Parti contraenti interessate, davanti alla Corte Internazionale 
 Giustizia per essere decisa da questa.
 Art. 45
 Nessuna disposizione della presente Convenzione sarà interpretata come impedimento ad una Parte contraente di adottare le misure compatibili con le misure della
-Carta delle Nazioni Unite57 e limitate alle esigenze della situazione che essa ritiene
+Carta delle Nazioni Unite66 e limitate alle esigenze della situazione che essa ritiene
 necessarie per la propria sicurezza esterna o interna.
 Art. 46
 1. Ogni Stato potrà, al momento in cui firmerà la presente Convenzione o depositerà
 il suo strumento di ratifica o di adesione, dichiarare che non si considera legato
 dall’articolo 44 della presente Convenzione. Le Parti contraenti non saranno legate
-57
+dall’articolo 44 nei confronti di una qualsiasi delle Parti contraenti che avrà fatto tale
+dichiarazione.
+
+66
+
+30
 
 RS 0.120
 
-29
+Segnaletica stradale – Conv.
+
+2. a)
 
 0.741.20
-
-Circolazione stradale
-
-dall’articolo 44 nei confronti di una qualsiasi delle Parti contraenti che avrà fatto tale
-dichiarazione.
-2. a)
 
 Al momento in cui depositerà il suo strumento di ratifica o di adesione, ogni
 Stato può dichiarare, con notifica diretta al Segretario generale, ai fini
@@ -1558,9 +1619,6 @@ comunicherà le suddette riserve a tutti gli Stati previsti al paragrafo 1 dell�
 virtù dei paragrafi 1 e 4 del presente articolo, potrà, in ogni momento, ritirarla con
 notifica al Segretario generale.
 6. Ogni riserva fatta conformemente al paragrafo 4 del presente articolo:
-
-30
-
 a)
 
 modifica, per la Parte contraente che ha formulato detta riserva, le disposizioni della Convenzione alle quali la riserva si riferisce nei limiti di
@@ -1571,10 +1629,6 @@ b)
 modifica tali disposizioni negli stessi limiti per le altre Parti contraenti per
 quanto concerne i loro rapporti con la Parte contraente che ha notificato la riserva.
 
-Segnaletica stradale – Conv.
-
-0.741.20
-
 Art. 47
 Oltre le dichiarazioni, notifiche e comunicazioni previste agli articoli 41 e 46 della
 presente Convenzione, il Segretario generale notificherà a tutti gli Stati previsti al
@@ -1582,6 +1636,11 @@ paragrafo 1 dell’articolo 37:
 a)
 
 le firme, ratifiche e adesioni ai sensi dell’articolo 37;
+31
+
+0.741.20
+
+Circolazione stradale
 
 b)
 
@@ -1616,13 +1675,13 @@ Governi, hanno firmato la presente Convenzione.
 Fatta a Vienna l’8 novembre dell’anno millenovecentosessantotto.
 (Seguono le firme)
 
-31
+32
 
 0.741.20
 
-Circolazione stradale
+Segnaletica stradale – Conv.
 
-Allegato 158 59
+Allegato 167 68
 
 Segnali stradali
 Sezione A
@@ -1667,20 +1726,22 @@ segnale e la sua base abbraccia tutta la larghezza del pannello. Nei simboli A, 
 2b, la cifra indica la pendenza in percentuale; questa indicazione può essere sostituita
 con quella di un rapporto (1:10). Tuttavia le Parti contraenti possono scegliere,
 invece dei simboli A, 2a oppure A, 2b – tenendo conto, per quanto possibile, delle
-disposizioni del paragrafo 2 b) dell’articolo 5 della Convenzione –se hanno adottato
-58
-59
+67
 
-32
+68
 
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
-Sostituisce il testo degli originari allegati 1 a 7.
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321). Aggiornato dalla lett. B degli emendamenti entrati in vigore il
+28 mar. 2007 (RU 2007 3705).
+Sostituisce il testo degli originari all. 1 a 7.
 
-Segnaletica stradale – Conv.
+33
 
 0.741.20
 
+Circolazione stradale
+
+disposizioni del paragrafo 2 b) dell’articolo 5 della Convenzione –se hanno adottato
 il modello del segnale Aa, il simbolo A, 2c e, se hanno adottato il modello Ab, il
 simbolo A, 2d.
 3. Salita a forte pendenza
@@ -1717,11 +1778,11 @@ c) Per segnalare una cunetta, il simbolo A, 7a può essere sostituito con il sim
 a) Per segnalare un tratto di strada in cui le banchine sono particolarmente pericolose è impiegato il simbolo A, 8.
 b) Il simbolo può essere invertito.
 
-33
+34
+
+Segnaletica stradale – Conv.
 
 0.741.20
-
-Circolazione stradale
 
 9. Carreggiata sdrucciolevole
 Per segnalare un tratto di strada dove la carreggiata potrebbe essere particolarmente
@@ -1748,17 +1809,19 @@ b) Il simbolo può essere invertito.
 a) Per segnalare un luogo dal quale spesso ciclisti sboccano sulla strada o la traversano, è impiegato il simbolo A 14.
 b) Il simbolo può essere invertito.
 15. Passaggio di bestiame e di altri animali
-Per segnalare un tratto di strada dove esiste un pericolo particolare di attraversamento della strada da parte di animali, è impiegato il simbolo che rappresenti la sagoma di un animale della specie, domestico o selvatico, che si può maggiormente incontrare, quale: il simbolo A, 15a per animali domestici ed il simbolo A,
-15b per animali selvatici.
+Per segnalare un tratto di strada dove esiste un pericolo particolare di attraversamento della strada da parte di animali, è impiegato il simbolo che rappresenti la sagoma
+di un animale della specie, domestico o selvatico, che si può maggiormente incontrare, quale: il simbolo A, 15a per animali domestici ed il simbolo A, 15b per animali
+selvatici.
 b) Il simbolo può essere invertito.
 16. Lavori in corso
 Per segnalare un tratto di strada nel quale sono in corso lavori è impiegato il simbolo
 A, 16.
-34
 
-Segnaletica stradale – Conv.
+35
 
 0.741.20
+
+Circolazione stradale
 
 17. Segnalazione luminosa
 a) Se viene ritenuto indispensabile segnalare un passaggio dove la circolazione è
@@ -1793,11 +1856,11 @@ Convenzione.
 21. Intersezione a senso rotatorio
 Per segnalare un’intersezione a senso rotatorio è impiegato il simbolo A, 22.
 
-35
+36
+
+Segnaletica stradale – Conv.
 
 0.741.20
-
-Circolazione stradale
 
 22. Intersezione in cui la circolazione è regolata da semafori
 Nel caso in cui la circolazione all’intersezione è regolata da semafori, in sostituzione
@@ -1836,11 +1899,11 @@ almeno due binari; nel modello A, 28c il pannello aggiuntivo deve essere apposto
 soltanto se la linea comporta almeno due binari, nel qual caso indica il numero dei
 binari.
 
-36
-
-Segnaletica stradale – Conv.
+37
 
 0.741.20
+
+Circolazione stradale
 
 c) La lunghezza normale dei bracci della croce è di almeno 1,20 m. In mancanza di
 spazio sufficiente, il segnale può essere presentato con le punte orientate verso l’alto
@@ -1875,11 +1938,11 @@ comporti una curva dopo l’incrocio, sotto i segnali di pericolo che indicano
 l’intersezione o sotto i segnali che regolano la precedenza, posti o meno all’intersezione, può essere aggiunto un pannello aggiuntivo H, 8 che riporti su uno schema
 dell’intersezione il tracciato della strada con diritto di precedenza.
 
-37
+38
+
+Segnaletica stradale – Conv.
 
 0.741.20
-
-Circolazione stradale
 
 1. Segnale «Dare la precedenza»
 a) Il segnale «Dare la precedenza» è il segnale B, 1. Esso ha la forma di un triangolo
@@ -1923,11 +1986,11 @@ consiste nell’attribuire la precedenza ad un senso di circolazione senza
 l’installazione di semafori, è posto di fronte al senso di circolazione dal lato della
 strettoia dove si deve dare la precedenza il segnale B, 5 «Precedenza alla circolazione che procede in senso inverso». Questo segnale indica il divieto di entrare nella
 
-38
-
-Segnaletica stradale – Conv.
+39
 
 0.741.20
+
+Circolazione stradale
 
 strettoia prima che sia possibile attraversarla senza obbligare i veicoli provenienti in
 senso inverso ad arrestarsi.
@@ -1966,13 +2029,13 @@ la circolazione è vietata. I segnali C, 3a; C, 3b; C, 3c; C, 3d; C, 3e; C, 3f; 
 C, 3i; C, 3j; C, 3k; C, 3l hanno i seguenti significati:
 C, 3a «Divieto di transito a tutti i veicoli a motore eccetto i motoveicoli a due ruote
 senza side-car»
-39
+C, 3b «Divieto di transito ai motoveicoli»
+40
+
+Segnaletica stradale – Conv.
 
 0.741.20
 
-Circolazione stradale
-
-C, 3b «Divieto di transito ai motoveicoli»
 C, 3c «Divieto di transito ai velocipedi»
 C, 3d «Divieto di transito ai ciclomotori»
 C, 3e «Divieto di transito ai veicoli adibiti al trasporto di merci»
@@ -2010,13 +2073,13 @@ simbolo, di non interrompere la barra a destra di quest’ultimo.
 d) Per indicare il divieto di accesso a più categorie di veicoli o di utenti, possono
 essere impiegati segnali di divieto in cui vi siano le categorie escluse, oppure un
 segnale di divieto recante le diverse sagome dei veicoli o degli utenti ai quali è
-40
-
-Segnaletica stradale – Conv.
+vietato il transito. I segnali C, 4a «Divieto di transito ai motoveicoli» e C, 4b «Divie41
 
 0.741.20
 
-vietato il transito. I segnali C, 4a «Divieto di transito ai motoveicoli» e C, 4b «Divieto di transito ai motoveicoli e i veicoli a trazione animale» sono esempi di un segnale del genere.
+Circolazione stradale
+
+to di transito ai motoveicoli e i veicoli a trazione animale» sono esempi di un segnale del genere.
 Non può essere apposto un segnale che comporti più di due sagome fuori dei centri
 abitati e più di tre nei centri abitati.
 e) Per indicare il divieto di accesso ai veicoli la cui massa o le dimensioni superino
@@ -2049,11 +2112,12 @@ b) Per indicare che il divieto di sorpasso si applica soltanto ai veicoli adibit
 trasporto di merci la cui massa massima autorizzata supera le 3,5 tonnellate è impiegato il segnale C, 13b «Divieto di sorpasso per veicoli adibiti al trasporto di merci».
 Di questo segnale esistono due modelli: C, 13ba e C, 13bb.
 Una scritta su un pannello aggiuntivo posto sotto il segnale in conformità del paragrafo 4 dell’articolo 8 della Convenzione può modificare il peso massimo autorizzato del veicolo al di sopra del quale si applica il divieto.
-41
+
+42
+
+Segnaletica stradale – Conv.
 
 0.741.20
-
-Circolazione stradale
 
 5. Limitazione di velocità
 a) Per indicare una limitazione di velocità, dovrà essere impiegato il segnale C, 14
@@ -2095,11 +2159,11 @@ movimento mediante un segnale di divieto o di restrizione cessa di essere valido
 deve essere impiegato il segnale C, 17b «Fine della limitazione di velocità» o il
 segnale C, 17c «Fine del divieto di sorpasso» o il segnale C, 17d «Fine del divieto di
 sorpasso per i veicoli adibiti al trasporto di merci». Questi segnali sono analoghi al
-42
-
-Segnaletica stradale – Conv.
+43
 
 0.741.20
+
+Circolazione stradale
 
 segnale C, 17a, ma mostrano inoltre in grigio chiaro il simbolo del divieto o della
 restrizione alla quale si pone il termine.
@@ -2140,7 +2204,7 @@ ii)
 Il divieto di sosta si applica dal lato del segnale C, 2Oa nei giorni dispari e,
 sul lato del segnale C, 20b, nei giorni pari; l’ora del cambiamento di lato viene fissata dalla legislazione nazionale, senza essere necessariamente la mezzanotte. La legislazione nazionale può inoltre fissare una periodicità non
 quotidiana di alternanza della sosta; le cifre I e II vengono allora sostituite
-sui segnali dai periodi di alternanza, per esempio 1-15 e 16-31 per
+sui segnali dai periodi di alternanza, per esempio 1–15 e 16–31 per
 un’alternanza il 1° e il 16 di ciascun mese.
 
 iii) Il segnale C, 18 può essere impiegato dagli Stati che non adottano i segnali
@@ -2154,13 +2218,13 @@ ii)
 
 Tutti i divieti e le restrizioni di sosta si applicano soltanto al lato della carreggiata sul quale sono posti i segnali.
 
-iii) Salvo indicazioni contrarie che possono essere date:
-43
+44
+
+Segnaletica stradale – Conv.
 
 0.741.20
 
-Circolazione stradale
-
+iii) Salvo indicazioni contrarie che possono essere date:
 mediante un pannello aggiuntivo H 2 della sezione H del presente allegato e
 indicante la lunghezza sulla quale si applica il divieto, oppure
 in conformità delle prescrizioni di cui alla lettera c) v) qui sotto, i divieti si
@@ -2186,8 +2250,6 @@ un pannello aggiuntivo del modello H, 3.
 vi) Nelle aree munite di parchimetri, la presenza di questi ultimi indica che la
 sosta è a pagamento e che la sua durata è limitata al tempo indicato
 dall’apparecchio.
-vii) Nelle zone dove la durata della sosta è limitata ma non a pagamento, la limitazione può, invece di essere indicata dai segnali C, 18 completati da pannelli aggiuntivi, essere indicata da una banda di colore blu posta, ad una altezza
-di circa 2 m, sui supporti per l’illuminazione, sugli alberi ecc., che fiancheggiano la carreggiata, o mediante linee sul bordo della carreggiata.
 
 Sezione D
 Segnali di obbligo
@@ -2199,11 +2261,12 @@ abitati. Tuttavia, segnali di diametro non inferiore a 0,30 m possono essere acc
 2. Salvo disposizioni contrarie i segnali sono blu ed i simboli sono bianchi o di
 colore chiaro oppure i segnali sono bianchi con un bordo rosso ed i simboli sono
 neri.
-44
 
-Segnaletica stradale – Conv.
+45
 
 0.741.20
+
+Circolazione stradale
 
 II. Descrizione
 1. Direzione obbligatoria
@@ -2218,8 +2281,10 @@ Il segnale D, 2 «Direzione obbligatoria» posto, in deroga al paragrafo 1 dell�
 indica che i veicoli hanno l’obbligo di passare dal lato del salvagente o dell’ostacolo
 indicato dalla freccia.
 3. Rotatoria
-Il segnale D, 3 «Rotatoria» indica ai conducenti l’obbligo di attenersi alle regole
-concernenti le intersezioni a senso rotatorio.
+Il segnale D, 3 «ROTATORIA» indica ai conducenti l’obbligo di seguire le direzioni
+indicate dalle frecce nel senso rotatorio. Se il senso rotatorio è segnalato dal segnale
+D, 3 e dal segnale B, 1 o B, 2, il conducente che si trova già nella rotatoria ha la
+precedenza sugli altri.
 4. Pista ciclabile obbligatoria
 Il segnale D, 4 «Pista ciclabile obbligatoria» indica ai ciclisti che il passaggio
 all’inizio del quale esso è posto è loro riservato ed ai conducenti di altri veicoli che
@@ -2236,17 +2301,17 @@ sulla pista all’inizio della quale esso è posto e agli altri utenti della str
 non hanno il diritto di servirsene. I cavallerizzi hanno l’obbligo di utilizzare questa
 pista se è adiacente a una carreggiata, a una pista ciclabile o a un viale pedonale con
 circolazione nel medesimo senso.
+
+46
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
 7. Limite minimo di velocità
 Il segnale D, 7 «Limite minimo di velocità» indica che i veicoli che circolano sulla
 strada all’inizio della quale esso è posto sono obbligati a circolare ad una velocità
 non inferiore a quella indicata; la cifra riportata sul segnale indica detta velocità
-
-45
-
-0.741.20
-
-Circolazione stradale
-
 nell’unità di misura più correntemente usata nel Paese per indicare la velocità dei
 veicoli. A lato della cifra della velocità può essere aggiunto, per esempio, «km»
 (chilometri) oppure «m» (miglia).
@@ -2276,19 +2341,18 @@ dei simboli è facoltativo. Incombe alle legislazioni nazionali determinare gli 
 corsie.
 I segnali D, 11a e D, 11b sono esempi di combinazioni dei segnali D, 4 e D, 5.
 
+47
+
+0.741.20
+
+Circolazione stradale
+
 Sezione E
 Segnali di prescrizioni particolari
 I. Caratteristiche generali e simboli
 I segnali di prescrizioni particolari sono generalmente quadrati o circolari, a fondo
 blu con un simbolo o un’iscrizione di colore chiaro, o a fondo chiaro con un simbolo
 o un’iscrizione di colore scuro.
-
-46
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
 II. Descrizione
 1. Segnali che indicano una prescrizione o un pericolo per una o più corsie
 di circolazione
@@ -2332,18 +2396,17 @@ dell’inizio della strada di segnali di divieto o di obbligo.
 4. Segnale di preselezione
 Esempio di segnale per la preselezione delle intersezioni sulle strade a più corsie: E,
 4.
+48
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
 5. Segnali che indicano l’entrata o l’uscita di un’autostrada
 a) Il segnale E, 5a «Autostrada» è posto nel luogo a partire dal quale si applicano le
 norme speciali di circolazione sulle autostrade.
 b) Il segnale E, 5b «Fine autostrada» è posto nel luogo in cui dette norme cessano di
 essere applicate.
-
-47
-
-0.741.20
-
-Circolazione stradale
-
 c) Il segnale E, 5b può ugualmente essere impiegato e ripetuto per indicare
 l’approssimarsi della fine di un’autostrada; ciascun segnale così installato porta
 indicata sulla parte inferiore la distanza tra il punto di installazione e la fine
@@ -2376,16 +2439,16 @@ a) Inizio di zona
 i)
 
 Per indicare che un segnale si applica a tutte le strade situate in una determinata zona (validità per zona), il segnale è rappresentato su un pannello rettangolare a fondo chiaro. La parola «Zona» o il termine equivalente nella
-lingua del Paese interessato potrà figurare su un pannello sopra o sotto il segnale. Informazioni precise su limitazioni, divieti od obblighi indicati dal segnale potranno figurare sul pannello, sotto il segnale, o su un pannello aggiuntivo.
-I segnali che si applicano a tutte le strade situate in una determinata zona
-(validità per zona) sono installati su tutte le strade d’accesso alla zona in
 
-48
-
-Segnaletica stradale – Conv.
+49
 
 0.741.20
 
+Circolazione stradale
+
+lingua del Paese interessato potrà figurare su un pannello sopra o sotto il segnale. Informazioni precise su limitazioni, divieti od obblighi indicati dal segnale potranno figurare sul pannello, sotto il segnale, o su un pannello aggiuntivo.
+I segnali che si applicano a tutte le strade situate in una determinata zona
+(validità per zona) sono installati su tutte le strade d’accesso alla zona in
 questione. La zona dovrà preferibilmente non comprendere strade presentanti caratteristiche omogenee.
 ii)
 
@@ -2417,24 +2480,33 @@ E, 10d – Fine della zona con limite di velocità.
 
 9. Segnali che indicano l’entrata o l’uscita da una galleria in cui si applicano
 norme speciali
-a) Il segnale E, 11a «Galleria» può essere impiegato e ripetuto per indicare
-l’approssimarsi di una galleria; ciascun segnale così posto indica, nella parte inferiore, la distanza tra il punto in cui è posto e l’inizio della galleria in cui si applicano le
-norme particolari, oppure un pannello aggiuntivo H, 1 descritto alla sezione H del
-presente allegato.
-Il nome e la lunghezza della galleria possono eventualmente essere scritti su un
-pannello.
-b) Un segnale E, 11b «Fine della galleria» può essere posto nel luogo a partire da cui
-non si applicano più le norme speciali.
-10. Segnale «Passaggio pedonale»
-a) Il segnale E, 12a «Passaggio pedonale» è impiegato per indicare ai pedoni ed ai
-conducenti la posizione di un passaggio pedonale. Il fondo del pannello è di colore
 
-49
+50
+
+a)
+
+Il segnale E, 11a «Galleria» indica un tratto di strada che passa in una galleria e al quale si applicano norme speciali. Il segnale è posto nel punto a partire dal quale si applicano le suddette norme.
+
+b)
+
+Per preavvisare gli utenti, il segnale E, 11a può inoltre essere posto a una
+distanza adeguata dal punto dove si applicano le norme speciali; tale segnale
+deve indicare, o nella parte inferiore o su un pannello aggiuntivo H, 1 come
+descritto alla sezione H del presente allegato, la distanza tra il punto in cui è
+
+Segnaletica stradale – Conv.
 
 0.741.20
 
-Circolazione stradale
+collocato e il punto a partire dal quale si applicano le suddette norme speciali.
+c)
 
+Un segnale E, 11b «Fine della galleria» può essere posto nel luogo a partire
+dal quale non si applicano più le norme speciali.
+
+10. Segnale «Passaggio pedonale»
+a) Il segnale E, 12a «Passaggio pedonale» è impiegato per indicare ai pedoni ed ai
+conducenti la posizione di un passaggio pedonale. Il fondo del pannello è di colore
 blu o nero, il triangolo è bianco o giallo e il simbolo è nero o blu scuro; il simbolo è
 l’A, 12.
 b) Tuttavia, può essere impiegato anche il segnale E, 12b a forma di pentagono
@@ -2454,13 +2526,25 @@ per indicare «Parcheggio». Questo segnale è su fondo blu.
 b) La direzione dell’area del parcheggio o le categorie dei veicoli per le quali l’area
 è adibita possono essere indicate su un pannello aggiuntivo posto sotto il segnale
 stesso o su un pannello aggiuntivo posto sotto il segnale. Iscrizioni analoghe possono egualmente limitare la durata del parcheggio autorizzato oppure precisare che un
-trasporto in comune è accessibile dal parcheggio con l’ausilio di un segno «+» seguito dall’indicazione del mezzo di trasporto specificato,
-oppure con l’ausilio di un’iscrizione letterale o di un simbolo.
+trasporto in comune è accessibile dal parcheggio con l’ausilio di un segno «+»
+seguito dall’indicazione del mezzo di trasporto specificato, oppure con l’ausilio di
+un’iscrizione letterale o di un simbolo.
 I segnali E, 14b e E, 14c sono esempi per la segnalazione di un parcheggio destinato
 più particolarmente ai veicoli i cui conducenti desiderano utilizzare un mezzo di
 trasporto in comune.
 13. Segnali che indicano una fermata di autobus o di tram
 E, 15 «Fermata di autobus» e E, 16 «Fermata di tram».
+14. Segnali che indicano un posto di fermata in caso di emergenza o di pericolo
+Il segnale E, 17 «Posto di fermata in caso di emergenza» indica un’area che può
+essere utilizzata dai conducenti per fermarsi o sostare esclusivamente in caso di
+emergenza o di pericolo. Se tale posto di fermata è dotato di un telefono di emergenza e/o di un estintore, il segnale riporta i simboli F, 14 e/o F, 15 o nella parte inferio51
+
+0.741.20
+
+Circolazione stradale
+
+re o su un pannello rettangolare posto sotto il segnale. Di detto segnale esistono due
+modelli: l’E, 17a e l’E, 17b.
 
 Sezione F
 Segnali d’informazione, di impianto o di servizio
@@ -2472,14 +2556,9 @@ distanza dalla quale si trova l’impianto indicato o l’imbocco della strada c
 conduce; sul segnale nel quale è riportato il simbolo F, 5 può essere riportata allo
 stesso modo la scritta «Hotel» o «Motel». I segnali possono essere posti all’imbocco
 della strada che conduce all’impianto ed hanno in tal caso sulla parte blu o verde sita
-50
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
 alla loro base una freccia direzionale in bianco. Il simbolo è nero o blu scuro, ad
-eccezione dei simboli F, 1a, F, 1b e F, 1c che sono rossi.
+eccezione dei simboli F, 1a; F, 1b; F, 1c e F, 15 che sono rossi. Il simbolo F, 14 può
+essere rosso.
 II. Descrizione
 1. Simboli «Pronto soccorso»
 Sono impiegati i simboli che rappresentano i posti di pronto soccorso negli Stati
@@ -2497,6 +2576,10 @@ F, 10
 F, 11
 F, 12
 F, 13
+F, 14
+F, 15
+
+52
 
 «Assistenza meccanica»
 «Telefono»
@@ -2510,6 +2593,12 @@ F, 13
 «Terreno per rimorchi abitabili»
 «Campeggio e rimorchi abitabili»
 «Ostello della gioventù»
+«Telefono di emergenza»
+«Estintore»
+
+Segnaletica stradale – Conv.
+
+0.741.20
 
 Sezione G
 Segnali di direzione, di picchettazione o di indicazione
@@ -2529,13 +2618,6 @@ possono avere un fondo arancione o giallo e recare simboli o scritte in nero.
 5. Si raccomanda di indicare, sui segnali G, 1; G, 4; G, 5; G, 6 e G, 10 il nome della
 località indicata nella lingua del Paese o della suddivisione del Paese in cui si trova
 la località.
-
-51
-
-0.741.20
-
-Circolazione stradale
-
 II. Segnali di preavviso
 1. Caso generale
 Esempi di segnali di preavviso di direzione: G, 1a; G, 1b e G, 1c.
@@ -2553,6 +2635,13 @@ G, 5.
 3. Il segnale G 7 indica la direzione di un campeggio.
 4. Il segnale G, 8 indica la direzione di un ostello per la gioventù.
 5. Esempi di segnali che indicano la direzione di un parcheggio destinato più particolarmente ai veicoli i cui conducenti desiderano utilizzare un trasporto in comune:
+
+53
+
+0.741.20
+
+Circolazione stradale
+
 G, 9a e G, 9b. Le caratteristiche di quest’ultimo possono essere indicate con l’ausilio
 di un’iscrizione letterale o di un simbolo.
 Nota: –È possibile aggiungere sui segnali di indicazione di direzione G, 4; G, 5 e G,
@@ -2568,13 +2657,6 @@ I segnali quali G, 11a; G, 11b e G, 11c sono impiegati per indicare ai conducent
 numero e il senso delle corsie di circolazione. Devono recare un numero di frecce
 uguale al numero delle corsie destinate alla circolazione nello stesso senso di marcia;
 possono anche indicare le corsie destinate alla circolazione in senso inverso.
-
-52
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
 2. Segnali che indicano la chiusura di una corsia di circolazione
 I segnali quali G, 12a e G, 12b indicano ai conducenti la chiusura di una corsia di
 circolazione.
@@ -2595,6 +2677,12 @@ sono neri, il simbolo riprodotto nella casella centrale reca una barra obliqua r
 a) Il segnale G, 15 «Praticabilità della strada» è impiegato per indicare se una strada
 di montagna, soprattutto al transito di un passo, è aperta o chiusa; esso è posto
 all’imbocco della strada o delle strade che conducono al passo in questione.
+54
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
 Il nome del passo è scritto in bianco. Nel segnale è riportato, a titolo d’esempio, il
 toponimo «Furka».
 I pannelli 1, 2 e 3 sono mobili.
@@ -2612,12 +2700,6 @@ sia il simbolo G, 16, sia il segnale D, 9.
 Il segnale G, 17 «Velocità consigliata» è impiegato per indicare una velocità alla
 quale è consigliato circolare se le circostanze lo permettono e se l’utente non è
 tenuto a rispettare una velocità inferiore specifica alla categoria del veicolo che
-53
-
-0.741.20
-
-Circolazione stradale
-
 guida. La cifra o la serie di cifre apposte sul segnale indica la velocità nell’unità di
 misura utilizzata più correntemente nel Paese per designare la velocità dei veicoli.
 Quest’unità di misura può essere precisata sul segnale.
@@ -2637,12 +2719,25 @@ a) Il segnale G, 20 è impiegato per indicare ai pedoni una passerella o un sott
 b) Il segnale G, 21 è impiegato per indicare un passerella o un sottopassaggio senza
 gradini. Su questo segnale può essere impiegato il simbolo corrispondente alle
 persone disabili.
+
+55
+
+0.741.20
+
+Circolazione stradale
+
 10. Segnali che indicano un’uscita di autostrada
 I segnali G, 22a; G, 22b e G, 22c sono esempi di segnali di preavviso che indicano
 un’uscita di autostrada. Questi segnali recano l’indicazione della distanza fino
 all’uscita dell’autostrada, conformemente alla legislazione nazionale; segnali che
 recano una o due barre oblique sono posti rispettivamente a un terzo e a due terzi
 della distanza tra il segnale che reca le tre barre oblique e l’uscita dell’autostrada.
+11. Segnali che indicano le uscite di emergenza
+a) I segnali G, 23a e G, 23b indicano il punto dove si trovano le uscite di emergenza.
+b) I segnali G, 24a, G, 24b e G, 24c sono esempi per indicare la direzione e la distanza rispetto alle uscite di emergenza più vicine. Nelle gallerie i segnali non devono essere distanti più di 50 m gli uni dagli altri e devono essere posti sulle pareti a
+un’altezza compresa tra 1 m e 1,5 m.
+c) I segnali G, 23 e G, 24 hanno un fondo di colore verde e i simboli, le frecce e le
+indicazioni delle distanze sono bianchi o di colore chiaro.
 
 Sezione H
 Pannelli aggiuntivi
@@ -2654,16 +2749,10 @@ distanza o la lunghezza o il simbolo sono in tal caso scritti in bianco o in gia
 pericoloso oppure della zona nella quale si applica la regolamentazione.
 b)
 
-54
-
 I pannelli aggiuntivi H, 2 indicano la lunghezza del tratto pericoloso o della
 zona nella quale si applica la prescrizione.
 
-Segnaletica stradale – Conv.
-
 c)
-
-0.741.20
 
 I pannelli aggiuntivi sono posti sotto i segnali. Tuttavia, per i segnali di pericolo del modello Ab, le indicazioni previste per i pannelli aggiuntivi possono
 essere riportate sulla parte inferiore del segnale.
@@ -2680,6 +2769,13 @@ dal messaggio verbale ’tranne’ nella lingua nazionale rispettiva. Per esempi
 Il simbolo può essere sostituito all’occorrenza da un’iscrizione in detta lingua.
 5. Per indicare i luoghi di sosta riservati ai disabili è utilizzato il pannello H, 7 con i
 segnali C, 18 o E, 14.
+
+56
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
 6. Il pannello aggiuntivo H, 8 presenta un diagramma dell’intersezione in cui le
 bande larghe rappresentano le strade con precedenza e le bande fini le strade su cui
 sono posti i segnali B, 1 o B, 2.
@@ -2688,13 +2784,13 @@ neve, è impiegato il pannello aggiuntivo H, 9.
 Nota concernente tutto l’allegato 1: Nei Paesi in cui si circola a sinistra, i segnali e/o
 i simboli sono invertiti.»
 
-55
+57
 
 0.741.20
 
 Circolazione stradale
 
-Allegato 260 61
+Allegato 269 70
 
 Segnaletica orizzontale
 Capitolo I
@@ -2726,11 +2822,11 @@ stesse di quelle usate fuori dei centri abitati.
 B. Strisce di corsia
 7. La demarcazione delle strisce di corsia può essere realizzata sia con linee discontinue, sia con linee continue, sia con altri segni appropriati.
 i) Fuori dei centri abitati
+8. L’asse della carreggiata dovrà essere indicato mediante un segno longitudinale
+sulle strade a doppio senso di circolazione aventi due corsie. Detto segno è normal69
+70
 
-60
-61
-
-56
+58
 
 Originario all. 8.
 Aggiornato dal n. I dell’emendamento entrato in vigore il 30 nov. 1995 (RU 1997 1321).
@@ -2739,8 +2835,7 @@ Segnaletica stradale – Conv.
 
 0.741.20
 
-8. L’asse della carreggiata dovrà essere indicato mediante un segno longitudinale
-sulle strade a doppio senso di circolazione aventi due corsie. Detto segno è normalmente una striscia discontinua. Soltanto in casi particolari dovranno essere impiegate, a questo scopo, delle strisce continue.
+mente una striscia discontinua. Soltanto in casi particolari dovranno essere impiegate, a questo scopo, delle strisce continue.
 9. Sulle strade a tre corsie, le corsie stesse dovranno, in linea generale, essere indicate mediante strisce discontinue nei tratti con visibilità normale. In taluni casi particolari, per accrescere la sicurezza della circolazione, possono essere impiegate
 delle strisce continue, o delle strisce discontinue affiancate a strisce continue.
 10. Sulle carreggiate aventi più di tre corsie, la linea che separa i sensi di circolazione dovrà essere rappresentata da una striscia continua o da due strisce eccetto il
@@ -2763,27 +2858,27 @@ striscia continua (figg. 5 e 6).
 alla circolazione in senso inverso nei luoghi dove la distanza di visibilità è ridotta
 (dossi, curve, ecc.) o nei tratti dove la carreggiata si restringe o presenta qualche altra particolarità, le restrizioni dovranno essere imposte, sui tratti dove la distanza di
 visibilità è inferiore ad un certo minimo M, mediante una striscia continua posta
-conformemente alle figure da 7a a 1662. Nei Paesi dove la progettazione degli autoveicoli lo giustifica, l’altezza oculare di 1 m prevista nelle figure da 7a a 10a può essere aumentata a 1,20 metri.
+conformemente alle figure da 7a a 1671. Nei Paesi dove la progettazione degli autoveicoli lo giustifica, l’altezza oculare di 1 m prevista nelle figure da 7a a 10a può
+essere aumentata a 1,20 metri.
 16. Il valore da adottare per M varia con le caratteristiche della strada. Le figure 7a,
 7b, 8a, 8b, 8c e 8d indicano, rispettivamente per delle strade a due e tre corsie, il
-62
+tracciato delle linee in un dosso dove la distanza di visibilità è ridotta. Queste figure
+corrispondono alla sezione longitudinale rappresentata in alto nella pagina dove sono
+71
 
-La definizione della distanza di visibilità prevista dal presente paragrafo è la distanza alla
-quale un oggetto posto sulla carreggiata ad 1 metro (3 piedi e 4 pollici) sopra la superficie
-della carreggiata può essere visto da un osservatore posto sulla strada ed il cui occhio è
-ugualmente situato ad 1 metro (3 piedi e 4 pollici) sopra la carreggiata.
+La definizione della distanza di visibilità prevista dal presente par. è la distanza alla quale
+un oggetto posto sulla carreggiata ad 1 metro (3 piedi e 4 pollici) sopra la superficie della
+carreggiata può essere visto da un osservatore posto sulla strada ed il cui occhio è ugualmente situato ad 1 metro (3 piedi e 4 pollici) sopra la carreggiata.
 
-57
+59
 
 0.741.20
 
 Circolazione stradale
 
-tracciato delle linee in un dosso dove la distanza di visibilità è ridotta. Queste figure
-corrispondono alla sezione longitudinale rappresentata in alto nella pagina dove sono
 riprodotte ad una distanza M determinata come indicato al seguente paragrafo 24: A
 (oppure D) è il punto in cui la distanza di visibilità diventa inferiore a M, mentre C
-(oppure B) è il punto in cui la distanza di visibilità diventa di nuovo superiore a M63.
+(oppure B) è il punto in cui la distanza di visibilità diventa di nuovo superiore a M72.
 17. Quando le sezioni AB e CD si sovrappongono, cioè quando la visibilità nelle
 due direzioni è superiore al valore M prima che sia raggiunta la sommità del dosso,
 le strisce dovranno essere tracciate nella stessa disposizione, le strisce continue affiancate a una striscia discontinua senza sovrapporsi. Ciò è indicato nelle figure 9,
@@ -2811,9 +2906,10 @@ marcia adottata.
 tratto normale di strada, la striscia continua dovrà essere preceduta da una linea di
 avvicinamento, costituita da una striscia discontinua su una distanza di almeno 50 m,
 a seconda della velocità abituale dei veicoli. Quando le corsie sono demarcate da
-63
+strisce discontinue su un tratto normale di strada, la striscia continua dovrà egualmente essere preceduta da una linea di avvicinamento di almeno 50 m, a seconda
+72
 
-58
+60
 
 I segni sulla carreggiata indicati nelle figure 7a e 7b possono essere sostituiti nel tratto tra
 A e D da una sola striscia di mezzeria continua, senza striscia discontinua affiancata, e
@@ -2827,7 +2923,6 @@ itinerario nella medesima regione, nel timore di creare una certa confusione.
 
 Segnaletica stradale – Conv.
 
-strisce discontinue su un tratto normale di strada, la striscia continua dovrà egualmente essere preceduta da una linea di avvicinamento di almeno 50 m, a seconda
 della velocità abituale dei veicoli. Il segno può essere completato da una o più frecce
 che indichino ai conducenti la corsia da seguire.
 ii) Condizioni di impiego delle strisce continue
@@ -2835,7 +2930,7 @@ ii) Condizioni di impiego delle strisce continue
 cui una striscia continua sia o no necessaria, come anche la scelta della lunghezza da
 dare a detta striscia, sono necessariamente il risultato di un compromesso. La tabella
 seguente riporta il valore raccomandato per M corrispondente a diverse velocità di
-avvicinamento64:
+avvicinamento73:
 Velocità di avvicinamento
 
 Lista dei valori di M
@@ -2867,12 +2962,13 @@ intervalli tra i tratti. Per quanto concerne le corsie riservate soprattutto ai 
 servizio regolari di trasporto in comune, il termine «Bus» o la lettera «A» vengono
 dipinti sulla corsia ogni volta che sia necessario e segnatamente all’inizio della
 corsia e dopo le intersezioni. I diagrammi A, 58a e A, 58b sono esempi di demarcazioni di una corsia riservata ai veicoli dei servizi regolari di trasporti in comune.
-64
+
+73
 
 La velocità di avvicinamento usata in questo calcolo è la velocità che non è superata
 dall’85% dei veicoli oppure la velocità di base se essa è superiore.
 
-59
+61
 
 0.741.20
 
@@ -2913,7 +3009,7 @@ D. Passaggi pedonali
 almeno uguale alla larghezza di dette strisce e non essere superiore al doppio della
 larghezza stessa; la larghezza totale di uno spazio e di una striscia deve essere compresa tra 1 m (3 piedi e 4 pollici) e 1,40 m (4 piedi e 2 pollici). La larghezza minima
 
-60
+62
 
 Segnaletica stradale – Conv.
 
@@ -2954,14 +3050,14 @@ bordo o sul limite della carreggiata. I limiti di spazio per la sosta possono es
 E. Segni sulla carreggiata e sulle strutture relative alla strada
 i) Segni che indicano restrizioni alla sosta
 
-61
+63
 
 0.741.20
 45. La figura 26 da un esempio di linea a zig-zag.
 ii) Segnalazioni sugli ostacoli
 46. La figura 27 dà un esempio di segnalazione su di un ostacolo.
 
-62
+64
 
 Circolazione stradale
 
@@ -2969,7 +3065,7 @@ Circolazione stradale
 
 Segnaletica stradale – Conv.
 
-Allegato 365 66
+Allegato 374 75
 
 Riproduzione a colori dei segnali, simboli e pannelli
 di cui all’Allegato 1
@@ -2978,8 +3074,8 @@ Aa
 
 A 1a
 
-65
-66
+74
+75
 
 Ab
 
@@ -3014,14 +3110,15 @@ A5
 A6
 
 Originario all. 9.
-Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 novembre 1995
-(RU 1997 1321).
+Nuovo testo giusta il n. I dell’emendamento entrato in vigore il 30 nov. 1995
+(RU 1997 1321). Aggiornato dalla lett. B degli emendamenti entrati in vigore il
+28 mar. 2007 (RU 2007 3705).
 
-63
+65
 
 0.741.20
 
-64
+66
 
 Circolazione stradale
 
@@ -3125,7 +3222,7 @@ A 32
 
 A 29c
 
-65
+67
 
 0.741.20
 
@@ -3145,7 +3242,7 @@ B5
 
 B6
 
-66
+68
 
 C 1a
 
@@ -3193,11 +3290,11 @@ C7
 
 C8
 
-67
+69
 
 0.741.20
 
-68
+70
 
 Circolazione stradale
 
@@ -3261,7 +3358,7 @@ D3
 
 D4
 
-69
+71
 
 0.741.20
 
@@ -3281,7 +3378,7 @@ D 10b
 
 D 11a
 
-70
+72
 
 D7
 
@@ -3313,7 +3410,7 @@ E4
 
 E 5b
 
-71
+73
 
 0.741.20
 
@@ -3335,7 +3432,7 @@ E 8b
 
 E 8c
 
-72
+74
 
 E 6b
 
@@ -3365,11 +3462,11 @@ E 11a
 
 E 11b
 
-73
+75
 
 0.741.20
 
-74
+76
 
 Circolazione stradale
 
@@ -3389,9 +3486,17 @@ E 14b
 
 E 14c
 
+E 17a
+
+E 17b
+
 E 15
 
 E 16
+
+0.741.20
+
+Segnaletica stradale – Conv.
 
 F
 
@@ -3400,10 +3505,6 @@ F 1a
 F 1b
 
 F 1c
-
-0.741.20
-
-Segnaletica stradale – Conv.
 
 F2
 
@@ -3429,6 +3530,16 @@ F 12
 
 F 13
 
+F 14
+
+F 15
+
+77
+
+0.741.20
+
+Circolazione stradale
+
 Lömal 17
 Duln 42
 Kronland 4
@@ -3438,17 +3549,13 @@ G 1b
 
 G 1c
 
-75
-
-0.741.20
-
-Circolazione stradale
-
 G 2a
 
 G 2b
 
 G3
+
+78
 
 G 4a
 
@@ -3457,6 +3564,10 @@ G 4b
 G 4c
 
 G5
+
+0.741.20
+
+Segnaletica stradale – Conv.
 
 G 6a
 
@@ -3468,17 +3579,11 @@ G7
 
 G8
 
+G 9b
+
 G 9a
 
 G 10
-
-76
-
-G 9b
-
-0.741.20
-
-Segnaletica stradale – Conv.
 
 G 11a
 
@@ -3498,35 +3603,53 @@ G 15
 
 G 16
 
-G 17
-
-G 18
-
-G 19
-
-77
+79
 
 0.741.20
 
 Circolazione stradale
 
+G 17
+
+G 18
+
 G 20
 
 G 21
 
+G 23a
+
+G 23b
+
+G 24a
+
+G 24b
+
 G 22a
 
-H1
+80
+
+G 22b
 
 G 22c
 
-H2
+G 24c
+
+H1
 
 H 3a
+
+G 19
+
+H2
 
 H 3b
 
 H 3c
+
+0.741.20
+
+Segnaletica stradale – Conv.
 
 H 4a
 
@@ -3548,14 +3671,6 @@ H7
 
 Legenda dei colori
 
-78
-
-G 22b
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
 = blu
 
 = giallo
@@ -3563,6 +3678,12 @@ Segnaletica stradale – Conv.
 = grigio
 
 = verde
+
+81
+
+0.741.20
+
+Circolazione stradale
 
 = arancio
 
@@ -3572,27 +3693,22 @@ Segnaletica stradale – Conv.
 
 = viola
 
-79
-
-0.741.20
-
-Circolazione stradale
-
 Diagrammi dell’allegato 2
 Diagramme 1 a
 
 Diagramme 1 b
 
-80
+Diagramme 2
+
+82
 
 Segnaletica stradale – Conv.
 
 0.741.20
-Diagramme 2
 
 Diagramme 3
 
-81
+83
 
 0.741.20
 
@@ -3604,27 +3720,12 @@ Diagramme 5
 
 Diagramme 6
 
-82
-
-Segnaletica stradale – Conv.
-
-0.741.20
-Diagrammes 7a – 8 d
-
-83
-
-0.741.20
-
-Circolazione stradale
-
-Diagrammes 9 – 10 b
-
 84
 
 Segnaletica stradale – Conv.
 
 0.741.20
-Diagrammes 11 a – 11 c
+Diagrammes 7a – 8 d
 
 85
 
@@ -3632,14 +3733,14 @@ Diagrammes 11 a – 11 c
 
 Circolazione stradale
 
-Diagrammes 12 – 15
+Diagrammes 9 – 10 b
 
 86
 
 Segnaletica stradale – Conv.
 
 0.741.20
-Diagrammes 16 – 18
+Diagrammes 11 a – 11 c
 
 87
 
@@ -3647,14 +3748,14 @@ Diagrammes 16 – 18
 
 Circolazione stradale
 
-Diagramme 19
+Diagrammes 12 – 15
 
 88
 
 Segnaletica stradale – Conv.
 
 0.741.20
-Diagramme 20
+Diagrammes 16 – 18
 
 89
 
@@ -3662,14 +3763,14 @@ Diagramme 20
 
 Circolazione stradale
 
-Diagramme 21
+Diagramme 19
 
 90
 
 Segnaletica stradale – Conv.
 
 0.741.20
-Diagramme 22
+Diagramme 20
 
 91
 
@@ -3677,14 +3778,14 @@ Diagramme 22
 
 Circolazione stradale
 
-Diagramme 23
+Diagramme 21
 
 92
 
 Segnaletica stradale – Conv.
 
 0.741.20
-Diagramme 24
+Diagramme 22
 
 93
 
@@ -3692,8 +3793,23 @@ Diagramme 24
 
 Circolazione stradale
 
-Diagramme 25
+Diagramme 23
+
 94
+
+Segnaletica stradale – Conv.
+
+0.741.20
+Diagramme 24
+
+95
+
+0.741.20
+
+Circolazione stradale
+
+Diagramme 25
+96
 
 Segnaletica stradale – Conv.
 
@@ -3702,7 +3818,7 @@ Diagramme 26
 
 Diagramme 27
 
-95
+97
 
 0.741.20
 
@@ -3710,20 +3826,20 @@ Circolazione stradale
 
 Diagramme A 58a
 
-96
+98
 
 Segnaletica stradale – Conv.
 
 0.741.20
 Diagramme A 58b
 
-97
+99
 
 0.741.20
 
 Circolazione stradale
 
-Campo di applicazione della convenzione il 21 giugno 2004
+Campo d'applicazione della Convenzione il 21 giugno 2004
 Stati partecipanti
 
 Ratifica
@@ -3742,7 +3858,7 @@ Cile
 Congo (Kinshasa)*
 Croazia
 Cuba*
-Côte d'Ivoire*
+Côte d’Ivoire*
 Danimarca*
 Estonia*
 Filippine
@@ -3815,7 +3931,7 @@ Seicelle*
 20 luglio
 11 aprile
 
-98
+100
 
 Entrata in vigore
 
@@ -4020,12 +4136,18 @@ Entrata in vigore
 1978
 1996
 
-Riserve e dichiarazioni vedi qui appresso
+Riserve e dichiarazioni, vedi qui appresso.
 Le riserve e dichiarazioni della Georgia, della Mongolia e della Tunisia non sono pubblicate
 nella RU.
 
+101
+
+0.741.20
+
+Circolazione stradale
+
 Designazioni in applicazione dell’articolo 46 paragrafo 2
-della Convenzione67
+della Convenzione76
 Stati parte
 
 Modello di segnale di pericolo
@@ -4052,65 +4174,6 @@ Italia
 Iugoslavia
 Kuwait
 Lettonia
-
-Aa
-Aa
-Aa
-Aa
-Ab
-Aa
-Aa
-Aa
-Aa
-Aa
-Aa
-(v. riserva)
-Aa
-Aa
-Aa
-Aa
-Aa
-Aa
-Aa
-Aa
-
-B 2a
-B 2b
-B 2a
-B 2a
-B 2a
-B 2a
-B 2b
-B 2b
-B 2a
-B 2a
-B 2a
-(v. riserva)
-B 2a
-B 2a
-B 2a
-B 2a
-B, 2a
-B 2a
-B 2a
-B, 2a
-
-67
-
-Stato della pubblicazione RU 1997 1321.
-
-99
-
-0.741.20
-
-Circolazione stradale
-
-Stati parte
-
-Modello di segnale di pericolo
-
-Modello di segnale di fermata
-
 Lituania
 Lussemburgo
 Marocco
@@ -4136,6 +4199,26 @@ Aa
 Aa
 Aa
 Aa
+Ab
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+(v. riserva)
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
+Aa
 Aa
 Aa
 Aa
@@ -4153,6 +4236,26 @@ Aa
 Aa
 Aa
 
+B 2a
+B 2b
+B 2a
+B 2a
+B 2a
+B 2a
+B 2b
+B 2b
+B 2a
+B 2a
+B 2a
+(v. riserva)
+B 2a
+B 2a
+B 2a
+B 2a
+B, 2a
+B 2a
+B 2a
+B, 2a
 B 2a
 B 2a
 B 2a
@@ -4174,6 +4277,16 @@ B 2a
 B 2a
 B 2a
 
+76
+
+102
+
+Stato della pubblicazione RU 1997 1321.
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
 Riserve e dichiarazioni
 Austria
 1. L’articolo 10 paragrafo 6 della Convenzione si applicherà, sempre che il segnale
@@ -4188,13 +4301,6 @@ sarà applicato.
 L’Austria dichiara di non applicare i paragrafi 4 e 6 della sottosezione V della sezione G dell’allegato 1 della Convenzione.
 Belarus
 Il Belarus non si considera vincolata dalle disposizioni dell’articolo 44 della Convenzione
-
-100
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
 Belgio
 Riserve nei confronti dell’articolo 10 paragrafo 6; dell’articolo 23 paragrafo 7 e
 dell’allegato 5 sezione F paragrafo 6.
@@ -4205,12 +4311,19 @@ In Bulgaria i ciclomotori sono assimilati ai motocicli ai fini dell’applicazio
 Convenzione (art. 46 par. 2 lett. b).
 Congo (Kinshasa)
 Vale la stessa riserva espressa dalla Grecia.
-Côte d'Ivoire
+Côte d’Ivoire
 Vale la stessa riserva espressa dal Belarus.
 Cuba
 Cuba non si considera vincolata dalle disposizioni dell’articolo 44 della Convenzione.
 Cuba dichiara che assimilerà i ciclomotori ai motocicli conformemente all’articolo
 46, paragrafo 2, lettera b della Convenzione.
+
+103
+
+0.741.20
+
+Circolazione stradale
+
 Danimarca
 Riserva nei confronti dell’articolo 27 paragrafo 3 secondo cui «Dare la precedenza»
 sarà segnalato contemporaneamente da un segno trasversale e da un pannello.
@@ -4227,12 +4340,6 @@ segnali E 9a o E 9b agli accessi dei centri abitati e i segnali E 9c o E 9d alle
 degli stessi. Invece di detti segnali saranno collocati simboli. Un segnale con significato diverso dal segnale E 9b è usato in sostituzione di quest’ultimo per indicare il
 nome.
 3....
-101
-
-0.741.20
-
-Circolazione stradale
-
 4. Allegato 5 sezione F paragrafo 6 (segnali che indicano una fermata di autobus o
 di tram) la Finlandia si riserva il diritto di utilizzare segnali di forma e colore diversi
 da quelli dei segnali E 19 e E 20.
@@ -4250,8 +4357,19 @@ Riserve
 1.1 Riserva riguardante il paragrafo 6 dell’articolo 10
 Il paragrafo 6 dell’articolo 10 è applicato nella Repubblica federale di Germania con
 riserva delle disposizioni del paragrafo 9 dell’annesso all’Accordo europeo del 1°
-maggio 197168 completante detta Convenzione.
+maggio 197177 completante detta Convenzione.
 1.2 Riserva riguardante il paragrafo 7 dell’articolo 23
+
+77
+
+104
+
+RS 0.741.201
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
 La Repubblica federale di Germania non si considera vincolata dal paragrafo 7
 dell’articolo 23.
 1.3 Riserva riguardante l’allegato 1 sezione C sottosezione II n. 1: Divieto e restrizione d’accesso
@@ -4268,17 +4386,6 @@ segnali E 15 «Fermata di autobus» e E, 16 «Fermata di tram».
 1.6 Riserva riguardante l’allegato 1 sezione E sottosezione II n. 8: Segnali di validità per zona
 La Repubblica federale di Germania si riserva il diritto di impiegare un pannello
 quadrato per rappresentare i segnali che hanno validità per zona.
-
-68
-
-102
-
-RS 0.741.201
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
 1.7 Riserva riguardante l’allegato 1 sezione G sottosezione I n. 1: Caratteristiche
 generali e simboli
 La Repubblica federale di Germania si riserva il diritto di impiegare una forma
@@ -4304,6 +4411,11 @@ Aa come modello dei segnali di pericolo,
 b)
 
 B, 2a come modello del segnale «Stop».
+105
+
+0.741.20
+
+Circolazione stradale
 
 Grecia
 Il Governo greco non intende assimilare i ciclomotori ai motocicli.
@@ -4319,12 +4431,6 @@ Articolo 23 paragrafo 7
 Si utilizzeranno frecce rosse o gialle su sfondo circolare nero.
 Marocco
 Valgono la stessa riserva e la stessa dichiarazione espresse da Cuba.
-103
-
-0.741.20
-
-Circolazione stradale
-
 Norvegia
 La Norvegia ha dichiarato che, per il momento, la Convenzione non si applica ai
 territori di Svalbard e di Jan Mayen.
@@ -4340,9 +4446,16 @@ Vale la stessa riserva espressa dal Belarus.
 Seychelles
 Conformemente all’articolo 46 paragrafo 2 della presente Convenzione, il Governo
 della Repubblica delle Seychelles dichiara che assimila i ciclomotori ai motocicli.
+
+106
+
+Segnaletica stradale – Conv.
+
+0.741.20
+
 Svezia
 1. Invece dell’articolo 10 paragrafo 6 della Convenzione, la Svezia applicherà le
-disposizioni del paragrafo 9 dell’allegato all’Accordo europeo completante la Convenzione sulla segnaletica stradale69.
+disposizioni del paragrafo 9 dell’allegato all’Accordo europeo completante la Convenzione sulla segnaletica stradale78.
 2. Per quanto concerne l’allegato 5 sezione F paragrafo 4 della Convenzione, i
 segnali E 15 -- E 18 presentano lo sfondo verde.
 3. Per quanto concerne l’articolo 44 della Convenzione, la Svezia si oppone
@@ -4358,16 +4471,6 @@ periodo, né dall’articolo 26bis paragrafo 1 né dall’allegato 2 capitolo II
 Ad allegato 1 sezione C sottosezione II paragrafo 4 lettera a)
 La Svizzera si riserva il diritto di emanare, nell’ambito della legislazione nazionale,
 un disciplinamento precisante che i segnali C, 13aa e C, 13ab non impediscono ai
-69
-
-104
-
-RS 0.741.201
-
-Segnaletica stradale – Conv.
-
-0.741.20
-
 conducenti di superare anche autoveicoli la cui velocità massima è limitata a 30
 km/h.
 Ad articolo 10 paragrafo 6 2° periodo
@@ -4378,16 +4481,18 @@ Vale la stessa riserva espressa dal Belarus.
 Ungheria
 L’Ungheria non si considera vincolata dalla disposizione dell’articolo 10 paragrafo 6
 della Convenzione relativa ai pannelli di presegnalazione annuncianti il segnale B 2
-secondo il tenore previsto nell’Accordo europeo completante la presente Convenzione70 .
+secondo il tenore previsto nell’Accordo europeo completante la presente Convenzione79.
 
-70
+78
+79
 
 RS 0.741.201
+RS 0.741.201
 
-105
+107
 
 0.741.20
 
-106
+108
 
 Circolazione stradale
