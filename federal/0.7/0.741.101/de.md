@@ -4,8 +4,8 @@ sr: "0.741.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/478_478_478"
 title: "Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über den Strassenverkehr, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2004-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20040625/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20040625-de-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20060328/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20060328-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 15. Dezember 19782
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 8. März 2005)
+(Stand am 28. März 2006)
 
 Die Vertragsparteien,
 die auch Vertragsparteien des am 8. November 19683 in Wien zur Unterzeichnung
@@ -353,7 +353,8 @@ sind, sind verbindlich.
 
 8
 
-Bereinigt gemäss der am 28. Aug. 1993 in Kraft getretenen Änd. (AS 1993 3426).
+Bereinigt gemäss der Änd., die am 28. Aug. 1993 (AS 1993 3426) und am 28. März 2006
+(AS 2007 3617) in Kraft getreten sind.
 
 Europäisches Zusatzübereinkommen
 
@@ -380,9 +381,9 @@ bewusst sein, die sein Fahrverhalten beeinflussen können.»
 Zusätzlicher Absatz, der am Ende von Absatz 5 einzufügen ist:
 «Es sind in den innerstaatlichen Rechtsvorschriften besondere Bestimmungen für
 das Fahren unter dem Einfluss von Alkohol vorzusehen und ein gesetzlich vorgeschriebener Alkoholgehalt im Blut und gegebenenfalls in der Atemluft festzulegen,
-der mit dem Führen eines Fahrzeugs nicht mehr vereinbar ist. Der in den innerstaatlichen Rechtsvorschriften festgelegte Alkoholgehalt darf auf keinen Fall 0,80 g je
-Liter reinen Alkohol im Blut oder 0,40 mg je Liter in der Atemluft überschreiten.»
-8 Zu Artikel 9 des Übereinkommens (Herden)
+der mit dem Führen eines Fahrzeugs nicht mehr vereinbar ist. Der in den innerstaatlichen Rechtsvorschriften festgelegte Alkoholgehalt darf auf keinen Fall 0,50 g je
+Liter reinen Alkohol im Blut oder 0,25 mg je Liter in der Atemluft überschreiten.»
+8. Zu Artikel 9 des Übereinkommens (Herden)
 Die Bestimmung dieses Artikels, die in dem Übereinkommen eine Empfehlung ist,
 ist verbindlich.
 9. Zu Artikel 10 des Übereinkommens (Platz auf der Fahrbahn)
@@ -390,15 +391,17 @@ Der Titel lautet: «Platz auf der Strasse».
 Zusätzlicher Absatz, der unmittelbar nach Absatz 1 einzufügen ist:
 «a) Abgesehen von äussersten Notfällen muss jeder Führer die für Verkehrsteilnehmer seiner Art vorhandenen und bestimmten Fahrbahnen, Fahrstreifen
 und sonstigen Wege benutzen;
-b)
 
-Führer von Motorfahrrädern, Radfahrer und Führer von motorlosen Fahrzeugen dürfen, wenn kein besonderer Fahrstreifen oder Weg für sie bestimmt ist, jeden ihrer Verkehrsrichtung entsprechenden befahrbaren Seiten9
+9
 
 0.741.101
+b)
 
 Strassenverkehr
 
-streifen benutzen, wenn dies ohne Behinderung der anderen Verkehrsteilnehmer möglich ist.»
+Führer von Motorfahrrädern, Radfahrer und Führer von motorlosen Fahrzeugen dürfen, wenn kein besonderer Fahrstreifen oder Weg für sie bestimmt ist, jeden ihrer Verkehrsrichtung entsprechenden befahrbaren Seitenstreifen benutzen, wenn dies ohne Behinderung der anderen
+Verkehrsteilnehmer möglich ist.»
+
 10. Zu Artikel 11 des Übereinkommens (Überholen und Fahren in Reihen)
 Absatz 5 Buchstabe b
 Diese Bestimmung wird nicht angewendet.
@@ -433,9 +436,6 @@ bergauffahrende Fahrzeug vorbeifahren zu lassen, ausser da, wo längs der Fahrba
 Ausweichstellen, die es den Fahrzeugen ermöglichen, zur Seite zu fahren, so angeordnet sind, dass unter Berücksichtigung der Geschwindigkeit und des Standorts der
 Fahrzeuge dem bergauffahrenden Fahrzeug eine vor ihm liegende Ausweichstelle
 zur Verfügung steht und eines der Fahrzeuge rückwärts fahren müsste, wenn das
-bergauffahrende Fahrzeug jene Ausweichstelle nicht benutzte. Wenn eines der
-beiden Fahrzeuge, die einander ausweichen wollen, zu diesem Zweck rückwärts
-fahren muss, haben miteinander verbundene Fahrzeuge Vorrang vor Einzelfahrzeu-
 
 10
 
@@ -443,7 +443,9 @@ Europäisches Zusatzübereinkommen
 
 0.741.101
 
-gen, schwere Fahrzeuge vor leichten und Kraftomnibusse vor Lastkraftwagen; bei
+bergauffahrende Fahrzeug jene Ausweichstelle nicht benutzte. Wenn eines der
+beiden Fahrzeuge, die einander ausweichen wollen, zu diesem Zweck rückwärts
+fahren muss, haben miteinander verbundene Fahrzeuge Vorrang vor Einzelfahrzeugen, schwere Fahrzeuge vor leichten und Kraftomnibusse vor Lastkraftwagen; bei
 Fahrzeugen derselben Art muss der Führer des bergabfahrenden Fahrzeugs rückwärts fahren, es sei denn, dass dies für den bergauffahrenden Führer einfacher ist,
 insbesondere wenn eine Ausweichstelle in seiner Nähe ist.»
 12. Zu Artikel 13 des Übereinkommens (Geschwindigkeit und Abstand zwischen
@@ -454,7 +456,7 @@ ständig die Umstände berücksichtigen, insbesondere die örtlichen Verhältnis
 Strassenzustand, den Zustand und die Beladung seines Fahrzeugs, die Witterungsverhältnisse und die Dichte des Verkehrs, um innerhalb der nach vorne übersehbaren
 Strecke und vor jedem vorhersehbaren Hindernis sein Fahrzeug anhalten zu können.
 Er muss langsamer fahren und, wenn nötig, anhalten, sobald die Umstände es verlangen, namentlich wenn die Sicht nicht gut ist.»
-Absatz 4
+Absatz 6
 Dieser Absatz einschliesslich seiner Buchstaben a und b lautet: «Um das Überholen
 zu erleichtern, müssen ausserhalb von Ortschaften auf Strassen mit nur einem Fahrstreifen für die betreffende Verkehrsrichtung die Führer von Fahrzeugen, die einer
 besonderen Geschwindigkeitsbeschränkung unterliegen, oder von Einzelfahrzeugen
@@ -550,9 +552,6 @@ Dieser Absatz lautet: «Fahrzeuge ausser zweirädrigen Fahrrädern, zweirädrige
 Motorfahrrädern oder zweirädrigen Krafträdern ohne Beiwagen dürfen auf der
 Fahrbahn nicht in doppelter Reihe parken. Haltende oder parkende Fahrzeuge müssen, ausser wo die örtlichen Verhältnisse etwas anderes erlauben, parallel zum
 Fahrbahnrand aufgestellt werden.»
-Absatz 3 Buchstabe a
-Dieser Buchstabe lautet «Jedes Halten und Parken eines Fahrzeugs auf der Fahrbahn
-ist verboten
 
 13
 
@@ -560,9 +559,13 @@ ist verboten
 
 Strassenverkehr
 
+Absatz 3 Buchstabe a
+Dieser Buchstabe lautet «Jedes Halten und Parken eines Fahrzeugs auf der Fahrbahn
+ist verboten
 i)
 
-in einer Entfernung von weniger als 5 m (161/2 Fuss) vor Fussgängerüberwegen, auf Fussgängerüberwegen, auf Radfahrüberwegen und auf Bahnübergängen;
+in einer Entfernung von weniger als 5 m vor Fussgängerüberwegen und Radfahrüberwegen, auf Fussgängerüberwegen, auf Radfahrüberwegen und auf
+Bahnübergängen;
 
 ii)
 
@@ -589,6 +592,9 @@ i) wenn ein Führer gezwungen war, sein Fahrzeug an einer Stelle anzuhalten, wo 
 Artikels des Übereinkommens verboten ist,
 ii) wenn die Verhältnisse so sind, dass die herankommenden Führer das
 durch das Fahrzeug gebildete Hindernis nicht oder nur schwer rechtzeitig erkennen können.
+
+14
+
 b)
 
 Buchstabe a kann in den Ortschaften angewendet werden.
@@ -598,23 +604,21 @@ c)
 Für die Anwendung dieser Bestimmungen wird empfohlen, in den innerstaatlichen Rechtsvorschriften die Benutzung einer der in Anhang 5 Absatz
 56 des Übereinkommens genannten Vorrichtungen vorzusehen.»
 
+Europäisches Zusatzübereinkommen
+
+0.741.101
+
 Zusätzlicher Absatz, der unmittelbar am Ende dieses Artikels einzufügen ist:
 «a) Die innerstaatlichen Rechtsvorschriften können behinderten Personen gestatten, ihr Fahrzeug auf öffentlichen Strassen, wo ansonsten ein Parkverbot gilt,
 oder an Stellen mit eingeschränkter Parkdauer über die festgelegte Zeit hinaus, zu parken.
 b)
 
-14
-
 Die Staaten können behinderten Personen mit verringerter Mobilität einen
 Ausweis ausstellen, der zumindest mit dem internationalen Behindertensymbol und dem Namen des Inhabers versehen sein muss. Dieser Ausweis ist in
-
-Europäisches Zusatzübereinkommen
-
-0.741.101
-
 geeigneter Weise auszulegen, wenn der Behinderte die unter Buchstabe a
 genannten Vergünstigungen in Anspruch nimmt. Die Vertragsparteien erkennen die Gültigkeit von Ausweisen, die von anderen Vertragsparteien
 ausgestellt wurden, an und gestatten den Ausweisinhabern, die unter a) aufgeführten Vergünstigungen in Anspruch zu nehmen.»
+
 19. Zu Artikel 25 des Übereinkommens (Autobahnen und ähnliche Strassen)
 Absatz 1
 Dieser Absatz lautet: «Auf den Autobahnen und auf den besonderen Zu- und Abfahrtsstrassen der Autobahnen
@@ -643,18 +647,18 @@ Werbezwecken, sportliche Veranstaltungen sowie Testfahrten zur Erprobung
 von Fahrgestell- und Kraftfahrzeugprototypen unter Vorbehalt möglicher
 Regelungen im Rahmen der innerstaatlichen Rechtsvorschriften verboten.»
 
-Zusätzlicher Absatz, der unmittelbar nach Absatz 1 einzufügen ist:
-Dieser Absatz lautet: «Bei einer Autobahn mit drei oder mehr Fahrstreifen in einer
-Verkehrsrichtung ist es den Führern von Lastkraftwagen mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 t (7700 Pfund) oder von miteinander verbundenen Fahrzeugen von mehr als 7 m Länge (23 Fuss) verboten, andere Fahrstreifen
-zu benutzen als jene beiden, die entsprechend der Verkehrsrichtung dem Fahrbahnrand am nächsten liegen.»
-Zusätzlicher Absatz, der unmittelbar nach Absatz 3 einzufügen ist:
-«Vorbehaltlich der in den innerstaatlichen Rechtsvorschriften vorgesehenen besonderen Abweichungen, ist behelfsmässig abgeschleppten Fahrzeugen die Zufahrt auf
 15
 
 0.741.101
 
 Strassenverkehr
 
+Zusätzlicher Absatz, der unmittelbar nach Absatz 1 einzufügen ist:
+Dieser Absatz lautet: «Bei einer Autobahn mit drei oder mehr Fahrstreifen in einer
+Verkehrsrichtung ist es den Führern von Lastkraftwagen mit einem höchsten zulässigen Gesamtgewicht von mehr als 3,5 t (7700 Pfund) oder von miteinander verbundenen Fahrzeugen von mehr als 7 m Länge (23 Fuss) verboten, andere Fahrstreifen
+zu benutzen als jene beiden, die entsprechend der Verkehrsrichtung dem Fahrbahnrand am nächsten liegen.»
+Zusätzlicher Absatz, der unmittelbar nach Absatz 3 einzufügen ist:
+«Vorbehaltlich der in den innerstaatlichen Rechtsvorschriften vorgesehenen besonderen Abweichungen, ist behelfsmässig abgeschleppten Fahrzeugen die Zufahrt auf
 Autobahnen verboten. Beim Abschleppen eines auf der Autobahn liegengebliebenen
 Fahrzeugs ist die Autobahn bei der nächsten Ausfahrt zu verlassen. Als behelfsmässige Abschleppvorrichtungen gelten insbesondere Seile, Kabel und dergleichen.»
 Absatz 4
@@ -671,10 +675,20 @@ Fahren behindern oder die andere Verkehrsteilnehmer gefährden. Dieselben Bestim
 müssen aber die Lenkstange mit beiden Händen halten, ausser um ein nach dem
 Übereinkommen vorgeschriebenes Zeichen zu geben.»
 Absatz 4
-Dieser Absatz lautet: «Den Führern von Motorfahrrädern kann erlaubt werden, den
-Radweg zu benutzen, und, wenn es für zweckmässig gehalten wird, verboten werden, den übrigen Teil der Fahrbahn zu benutzen.»
+Dieser Absatz lautet:
+«Den Führern von Motorfahrrädern kann erlaubt werden, den Radstreifen oder den
+Radweg zu benutzen, und nötigenfalls verboten werden, den übrigen Teil der Fahrbahn zu benutzen. In innerstaatlichen Rechtsvorschriften wird geregelt, unter welchen Umständen andere Verkehrsteilnehmer den Radstreifen oder den Radweg
+benutzen oder queren dürfen, wobei zu keiner Zeit die Sicherheit der Radfahrer
+beeinträchtigt werden darf.»
 Zusätzlicher Absatz, der am Ende dieses Artikels einzufügen ist:
 «Die Führer von Motorfahrrädern und Krafträdern und ihre Beifahrer müssen während der Fahrt amtlich genehmigte Schutzhelme tragen, es sei denn, dass die innerstaatlichen Rechtsvorschriften Ausnahmen vorsehen.»
+
+16
+
+Europäisches Zusatzübereinkommen
+
+0.741.101
+
 Nach Absatz 20 des Anhangs zum Europäischen Zusatzübereinkommen wird folgender neuer Absatz angefügt:
 20bis. Zusätzliche Artikel, die unmittelbar nach Artikel 27 des Übereinkommens
 einzufügen sind:
@@ -682,9 +696,6 @@ Diese Artikel lauten:
 «Artikel 27bis Besondere Regeln für verkehrsberuhigte Wohnbereiche, die als
 solche gekennzeichnet sind
 In einem als solchen gekennzeichneten verkehrsberuhigten Wohnbereich
-
-16
-
 a)
 
 dürfen die Fussgänger die ganze Strassenbreite benutzen. Spiele auf der
@@ -695,10 +706,6 @@ b)
 dürfen die Fahrzeugführer nur mit sehr geringer Geschwindigkeit fahren, die
 in den innerstaatlichen Rechtsvorschriften festgelegt ist und in keinem Fall
 mehr als 20 km/h (12 Meilen) betragen darf;
-
-Europäisches Zusatzübereinkommen
-
-0.741.101
 
 c)
 
@@ -737,6 +744,13 @@ Dieser Absatz lautet: «Hinsichtlich des Verkehrs von Schienenfahrzeugen auf der
 Strasse können besondere Vorschriften erlassen werden, die von denen des Kapitels
 II des Übereinkommens abweichen. Diese Vorschriften dürfen jedoch den in Artikel
 18 Absatz 7 enthaltenen Vorschriften nicht zuwiderlaufen.»
+
+17
+
+0.741.101
+
+Strassenverkehr
+
 Zusätzlicher Absatz, der am Ende dieses Artikels anzufügen ist:
 Dieser Absatz lautet: «Das Überholen von haltenden oder fahrenden Schienenfahrzeugen, deren Schienen sich auf der Fahrbahn befinden, muss auf der der Verkehrsrichtung entsprechenden Seite erfolgen. Kann das Vorbeifahren und das Überholen
 wegen Platzmangels nicht auf der der Verkehrsrichtung entsprechenden Seite erfolgen, so können diese Fahrbewegungen auf der der Verkehrsrichtung entgegengesetzten Seite erfolgen, wenn dadurch die aus der anderen Richtung kommenden Verkehrsteilnehmer weder behindert noch gefährdet werden. Auf Einbahnstrassen kann
@@ -746,12 +760,6 @@ dies auf Grund der Verkehrslage gerechtfertigt ist.»
 «Absatz 4
 Die nach vorn, nach hinten oder seitlich über das Fahrzeug hinausragenden Ladungen müssen in allen Fällen, wo ihre Umrisse von den Führern anderer Fahrzeuge
 nicht bemerkt werden könnten, gut sichtbar gekennzeichnet sein; zwischen dem
-17
-
-0.741.101
-
-Strassenverkehr
-
 Einbruch der Nacht und dem Tagesanbruch sowie zu anderen Zeiten, wenn die Sicht
 ungenügend ist, muss diese Kennzeichnung vorn durch ein weisses Licht und eine
 weisse Rückstrahlvorrichtung und hinten durch ein rotes Licht und eine rote Rückstrahlvorrichtung erfolgen. Insbesondere müssen auf Kraftfahrzeugen und ihren
@@ -779,19 +787,6 @@ c)
 Für Gelegenheitsverkehre über kurze Entfernungen können die innerstaatlichen Rechtsvorschriften eine einfachere Kennzeichnung vorsehen.»
 
 23. …
-24. Zu Artikel 31 des Übereinkommens (Verhalten bei Unfällen)
-Absatz 1
-Zusätzlicher Buchstabe, der am Ende dieses Absatzes anzufügen ist:
-Dieser Buchstabe lautet: «wenn durch den Unfall nur Sachschaden entstanden und
-kein Geschädigter anwesend ist, müssen die am Unfall Beteiligten nach Möglichkeit
-an Ort und Stelle Namen und Anschrift hinterlassen und auf alle Fälle diese Angaben auf dem direkten Wege oder in Ermangelung dessen über die Polizei dem Geschädigten schnellstens mitteilen.»
-25 …
-26. Zu Artikel 34 des Übereinkommens (Ausnahmen)
-Absatz 2 lautet:
-«Die Führer von bevorrechtigten Fahrzeugen brauchen alle oder einen Teil der
-gegebenenfalls durch dieses Zusatzübereinkommen geänderten Bestimmungen des
-Kapitels 11 des Übereinkommens, ausser denen in Artikel 6 Absatz 2 nicht zu beachten, wenn sie ihre Fahrt mit den besonderen Warnvorrichtungen des Fahrzeugs
-ankündigen, und unter der Voraussetzung, dass sie die anderen Verkehrsteilnehmer
 
 18
 
@@ -799,6 +794,19 @@ Europäisches Zusatzübereinkommen
 
 0.741.101
 
+24. Zu Artikel 31 des Übereinkommens (Verhalten bei Unfällen)
+Absatz 1
+Zusätzlicher Buchstabe, der am Ende dieses Absatzes anzufügen ist:
+Dieser Buchstabe lautet: «wenn durch den Unfall nur Sachschaden entstanden und
+kein Geschädigter anwesend ist, müssen die am Unfall Beteiligten nach Möglichkeit
+an Ort und Stelle Namen und Anschrift hinterlassen und auf alle Fälle diese Angaben auf dem direkten Wege oder in Ermangelung dessen über die Polizei dem Geschädigten schnellstens mitteilen.»
+25. …
+26. Zu Artikel 34 des Übereinkommens (Ausnahmen)
+Absatz 2 lautet:
+«Die Führer von bevorrechtigten Fahrzeugen brauchen alle oder einen Teil der
+gegebenenfalls durch dieses Zusatzübereinkommen geänderten Bestimmungen des
+Kapitels 11 des Übereinkommens, ausser denen in Artikel 6 Absatz 2 nicht zu beachten, wenn sie ihre Fahrt mit den besonderen Warnvorrichtungen des Fahrzeugs
+ankündigen, und unter der Voraussetzung, dass sie die anderen Verkehrsteilnehmer
 nicht gefährden. Die Führer solcher Fahrzeuge dürfen diese Warnvorrichtungen nur
 benutzen, wenn die Dringlichkeit ihres Einsatzes dies rechtfertigt.»
 27. Zu Artikel 44 des Übereinkommens (Bedingungen für die Zulassungen der
@@ -819,14 +827,15 @@ Zusätzlicher Absatz, der unmittelbar nach Absatz 7 dieses Artikels einzufügen 
 Dieser Absatz lautet:
 «7bis) die Vertragsparteien können die Zulassung von Kraftfahrzeugen, deren höchste zulässige Gesamtmasse 3500 kg übersteigt, zum internationalen Verkehr in ihrem
 Hoheitsgebiet davon abhängig machen, dass diese Fahrzeuge Schneeketten oder
-andere gleichermassen wirksame Vorrichtungen bei winterlichen Verhältnissen mit
-sich führen.»
 
 19
 
 0.741.101
 
 Strassenverkehr
+
+andere gleichermassen wirksame Vorrichtungen bei winterlichen Verhältnissen mit
+sich führen.»
 
 Geltungsbereich des Zusatzübereinkommens am 25. Juni 2004
 Vertragsstaaten
@@ -858,7 +867,7 @@ Rumänien*
 Russland*
 Schweden*
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Tschechische Republik
