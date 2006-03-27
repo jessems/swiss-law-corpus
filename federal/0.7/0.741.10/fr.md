@@ -4,8 +4,8 @@ sr: "0.741.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/402_402_402"
 title: "Convention du 8 novembre 1968 sur la circulation routière (avec annexes)"
 lang: "fr"
-version: "2004-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20040621/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20040621-fr-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/402_402_402/20060328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-402_402_402-20060328-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 15 décembre 19782
 Instrument de ratification déposé par la Suisse le 11 décembre 1991
 Entrée en vigueur pour la Suisse le 11 décembre 1992
 
-(Etat le 7 septembre 2004)
+(Etat le 16 mai 2006)
 
 Les Parties contractantes,
 Désireuses de faciliter la circulation routière internationale et d’accroître la sécurité
@@ -58,7 +58,7 @@ RO 1993 402; FF 1978 I 1440
 1
 Voir aussi l’ac. européen du 1er mai 1971 (RS 0.741.101).
 2
-Art. 1er, al. 1, let. a, de l’AF du 15 déc. 1978 (RO 1993 400).
+Art. 1 al. 1 let. a de l’AF du 15 déc. 1978 (RO 1993 400).
 
 1
 
@@ -3521,7 +3521,7 @@ Au cas où les espaces prévus sur la présente page pour les exclusions seraien
 
 Convention
 
-Champ d’application de la convention le 21 juin 2004
+Champ d’application le 21 juin 2004
 Etats parties
 
 Ratification
@@ -3542,14 +3542,14 @@ Bosnie et Herzégovine
 Brésil*
 Bulgarie*
 Congo (Kinshasa)*
-Côte d'Ivoire*
+Côte d’Ivoire*
 Croatie
 Cuba*
 Danemark*
 Estonie*
 Finlande*
 France
-Territoires d'outre-mer
+Territoires d’outre-mer
 Géorgie
 Grèce
 Guyana
@@ -3869,7 +3869,7 @@ Entrée en vigueur
 1982
 1982
 
-Réserves et déclarations, voir ci-après (à l'exception de celles du Koweït, de la République
+Réserves et déclarations, voir ci-après (à l’exception de celles du Koweït, de la République
 tchèque, de la Tunisie et du Turkménistan, non publiées au RO).
 Les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les
 Etats parties concernant le signe distinctif des véhicules en circulation internationale, selon
@@ -4197,29 +4197,31 @@ permettre aux autres usagers de la route de voir le véhicule sont utilisés mê
 différends auxquels elle est partie soient soumis à l’arbitrage.
 Suisse
 Réserves
-Ad article 11, paragraphe 1, lettre a
-La Suisse se réserve le droit d’édicter dans sa législation nationale une réglementation précisant que les cyclistes et les cyclomotoristes peuvent toujours devancer une
-file de véhicules à moteur par la droite.
+...50
 Ad article 18, paragraphe 3
 La Suisse applique l’article 18, paragraphe 3, conformément à la version du chiffre
-15 de l’annexe à l’Accord européen du 1er mai 197150 complétant la Convention sur
+15 de l’annexe à l’Accord européen du 1er mai 197151 complétant la Convention sur
 la circulation routière.
-
+Déclarations
+Ad article 3, paragraphe 3
+La Suisse reconnaît en circulation internationale tous les certificats d’immatriculation délivrés par les Parties contractantes selon le chapitre III de la convention,
 49
 50
+
+51
 
 76
 
 RS 0.741.101
+Le 12 déc. 2005, la Suisse a notifié au Secrétaire général de l’Organisation des Nations
+Unies sa décision de retirer la réserve formulée lors de sa ratification à l’égard de l’art. 11,
+par. 1, let. a, avec effet au 28 mars 2006.
 RS 0.741.101
 
 Convention
 
 0.741.10
 
-Déclarations
-Ad article 3, paragraphe 3
-La Suisse reconnaît en circulation internationale tous les certificats d’immatriculation délivrés par les Parties contractantes selon le chapitre III de la convention,
 lorsque ces certificats n’excluent pas l’admission des véhicules sur le territoire de
 l’Etat qui les a délivrés.
 Ad annexe 1, paragraphe 1
@@ -4240,7 +4242,7 @@ Même déclaration que Monaco.
 Zimbabwe
 Même déclaration que Monaco.
 
-Communications des Parties contractantes51
+Communications des Parties contractantes52
 Allemagne
 La République fédérale d’Allemagne est en mesure d’approuver les amendements
 proposés par la Pologne, avec les réserves ci-après:
@@ -4249,17 +4251,7 @@ proposés par la Pologne, avec les réserves ci-après:
 Réserve relative à l’article 13, alinéa 2, de la convention
 La République fédérale d’Allemagne, dans sa législation nationale, se réserve le droit de ne pas fixer des limitations de vitesse maximale pour certaines catégories de routes.
 
-51
-
-RO 1993 3424. Ces communications concernent les amendements en vigueur depuis
-le 3 sept. 1993.
-
-77
-
-0.741.10
 2.
-
-Circulation routière
 
 Réserve relative à l’article 19, lettre d, de la convention
 La République fédérale d’Allemagne ne se considère pas liée par les amendements apportés à l’article 19, lettre d, de la convention.
@@ -4269,7 +4261,17 @@ La République fédérale d’Allemagne ne se considère pas liée par les amend
 Réserve relative à l’article 23, alinéa 3, lettres b iv) et c, de la convention
 La République fédérale d’Allemagne ne se considère pas liée par les amendements apportés à l’article 23, alinéa 3, lettres b iv) et c, de la convention.
 
+52
+
+RO 1993 3424. Ces communications concernent les amendements en vigueur depuis
+le 3 sept. 1993.
+
+77
+
+0.741.10
 4.
+
+Circulation routière
 
 Réserve relative à l’article 32, chiffres 8 et 10, lettre c, et 15, de la convention
 La République fédérale d’Allemagne ne se considère pas liée par l’article 32,
@@ -4301,9 +4303,6 @@ La République fédérale d’Allemagne ne se considère pas liée par la numér
 
 Danemark
 Le Gouvernement danois ne saurait accepter les amendements proposés, qu’il convient de rejeter, aux dispositions ci-après:
-
-78
-
 –
 
 Paragraphe 2 de l’article 25, stipulant que les conducteurs débouchant sur
@@ -4318,11 +4317,7 @@ Paragraphe 4 de l’article 32, concernant les feux de brouillard;
 
 Paragraphe 7 de l’article 32, concernant l’utilisation de feux de conduite;
 
-Convention
-
 –
-
-0.741.10
 
 Paragraphe 4 de l’Annexe 6 sur la numérotation des permis de conduire, et,
 en conséquence, le paragraphe 2 de l’article 43 dans la mesure où il se réfère
@@ -4333,8 +4328,14 @@ La Finlande a formulé les réserves suivantes, conformément au paragraphe 5 de
 l’article 54 de la convention:
 1.
 
+78
+
 La Finlande ne se considère pas comme tenue par l’amendement proposé au
 paragraphe 7 de l’article 18 de la convention.
+
+Convention
+
+0.741.10
 
 2.
 
