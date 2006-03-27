@@ -4,8 +4,8 @@ sr: "0.741.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/478_478_478"
 title: "Accord européen du 1<sup>er</sup> mai 1971 complétant la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe)"
 lang: "fr"
-version: "2004-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20040625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20040625-fr-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20060328/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20060328-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 15 décembre 19781
 Instrument de ratification déposé par la Suisse le 11 décembre 1991
 Entré en vigueur pour la Suisse le Il décembre 1992
 
-(Etat le 8 mars 2005)
+(Etat le 28 mars 2006)
 
 Les Parties contractantes,
 Parties à la Convention sur la circulation routière ouverte à la signature à Vienne le 8
@@ -362,7 +362,8 @@ de l’article 39 de la Convention, ni rendre facultative la disposition qu’il
 
 8
 
-Mise à jour par les amendements entrés en vigueur le 28 août 1993 (RO 1993 3426).
+Mise à jour par les amendements entrés en vigueur le 28 août 1993 (RO 1993 3426) et le
+28 mars 2006 (RO 2007 3617).
 
 Accord européen
 
@@ -396,7 +397,7 @@ après le paragraphe 5 de cet article
 Ce paragraphe se lira comme suit:
 «Les législations nationales doivent prévoir des dispositions spécifiques concernant
 la conduite sous l’empire de l’alcool et déterminer un taux légal d’alcool dans le
-sang et, le cas échéant, dans l’air expiré, incompatible avec la conduite d’un véhicule. En tout état de cause, le taux d’alcoolémie maximale ne pourra, dans la législation nationale, excéder 0,80 g par litre d’alcool pur dans le sang ou 0,40 mg par litre
+sang et, le cas échéant, dans l’air expiré, incompatible avec la conduite d’un véhicule. En tout état de cause, le taux d’alcoolémie maximale ne pourra, dans la législation nationale, excéder 0,50 g par litre d’alcool pur dans le sang ou 0,25 mg par litre
 dans l’air expiré.»
 
 9
@@ -483,7 +484,7 @@ de la route, de l’état et du chargement de son véhicule, des conditions atmo
 dans les limites de son champ de visibilité vers l’avant ainsi que devant tout obstacle
 prévisible. Il doit ralentir et, au besoin, s’arrêter toutes les fois que les circonstances
 l’exigent, notamment lorsque la visibilité n’est pas bonne.»
-Paragraphe 4
+Paragraphe 6
 Ce paragraphe, y compris ses alinéas a et b, se lira comme suit:
 «En dehors des agglomérations, sur les routes où une seule voie est affectée à la
 circulation dans le sens en cause, en vue de faciliter les dépassements, les conducteurs de véhicules soumis à une restriction spéciale de vitesse et de véhicules ou
@@ -614,22 +615,23 @@ parallèlement au bord de la chaussée.»
 Paragraphe 3, alinéa a)
 Cet alinéa se lira comme suit:
 «Tout arrêt et tout stationnement d’un véhicule sont interdits sur la chaussée:
+i)
 
 14
 
-i)
+A moins de 5 m des passages pour piétons et des passages pour cyclistes, sur
+les passages pour piétons, sur les passages pour cyclistes et sur les passages
+à niveau.
 
-A moins de 5 m (16½ pieds) avant les passages pour piétons, sur les passages pour piétons, sur les passages pour cyclistes et sur les passages à niveau;
+Accord européen
 
 ii)
+
+0.741.101
 
 sur les voies de tramways ou de trains sur route ou près de ces voies, lorsque
 la circulation de ces tramways ou de ces trains pourrait de ce fait se trouver
 entravée;»
-
-Accord européen
-
-0.741.101
 
 Texte additionnel à insérer immédiatement après le point ii) de cet alinéa
 Ce texte se lira comme suit:
@@ -672,15 +674,14 @@ b)
 Les Etats peuvent délivrer aux handicapés n’ayant qu’une mobilité restreinte
 un document portant au moins le symbole international des handicapés et le
 nom du titulaire. Ce document sera montré, selon qu’il conviendra, lorsque
-le handicapé fait usage des facilités visées à l’alinéa a) ci-dessus. Les Parties
-contractantes reconnaîtront la validité de tels documents délivrés par d’autres
-
 15
 
 0.741.101
 
 Circulation routière
 
+le handicapé fait usage des facilités visées à l’alinéa a) ci-dessus. Les Parties
+contractantes reconnaîtront la validité de tels documents délivrés par d’autres
 Parties contractantes et autoriseront les titulaires de ces documents à utiliser
 les facilités visées à l’alinéa a) ci-dessus.»
 19. Ad article 25 de la Convention (Autoroutes et routes de caractère similaire)
@@ -747,8 +748,10 @@ de plus, ceux-ci doivent tenir le guidon des deux mains, sauf éventuellement po
 donner une indication prescrite conformément à la Convention.»
 Paragraphe 4
 Ce paragraphe se lira comme suit:
-«Les cyclomotoristes peuvent être autorisés à circuler sur la piste cyclable et, si cela
-est utile, il peut leur être interdit de circuler sur le reste de la chaussée.»
+«Les cyclomotoristes peuvent être autorisés à circuler sur les voies cyclables ou les
+pistes cyclables et, au besoin, il peut leur être interdit de circuler sur le reste de la
+chaussée. La législation nationale doit préciser dans quelles conditions d’autres
+usagers de la route peuvent utiliser la voie cyclable ou la piste cyclable ou les traverser, de telle manière que la sécurité des cyclistes soit tout le temps assurée.»
 Paragraphe additionnel à insérer à la fin de cet article
 Ce paragraphe se lira comme suit:
 «Le port de casques de protection homologués est obligatoire pour les conducteurs et

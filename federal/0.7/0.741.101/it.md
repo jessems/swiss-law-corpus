@@ -4,8 +4,8 @@ sr: "0.741.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/478_478_478"
 title: "Accordo europeo del 1<sup>o</sup> maggio 1971 completante la Convenzione sulla circolazione stradale aperta alla firma a Vienna l'8 novembre 1968 (con. All.)"
 lang: "it"
-version: "2004-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20040625/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20040625-it-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20060328/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20060328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 15 dicembre 19782
 Istrumento di ratificazione depositato dalla Svizzera l’11 dicembre 1991
 Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 8 marzo 2005)
+(Stato 28 marzo 2006)
 
 Le Parti contraenti,
 Parti alla Convenzione sulla circolazione stradale aperta alla firma a Vienna
@@ -145,7 +145,7 @@ Ogni Parte contraente la quale, durante il termine surriferito di dodici mesi,
 abbia respinto una proposta di emendamento o domandato la convocazione
 di una conferenza per esaminarlo, potrà, in ogni tempo dopo la scadenza di
 detto termine, notificare al Segretario generale che accetta l’emendamento
-ed il segretario generale comunicherà tale notifica a tutte le altre Parti contraenti. L’emendamento entrerà in vigore per la Parte contraente che avrà no-
+ed il segretario generale comunicherà tale notifica a tutte le altre Parti
 
 3
 
@@ -153,7 +153,9 @@ ed il segretario generale comunicherà tale notifica a tutte le altre Parti cont
 
 Circolazione stradale
 
-tificato la sua accettazione, sei mesi dopo la data alla quale il Segretario generale avrà ricevuto la notifica.
+contraenti. L’emendamento entrerà in vigore per la Parte contraente che avrà
+notificato la sua accettazione, sei mesi dopo la data alla quale il Segretario
+generale avrà ricevuto la notifica.
 3. Se un emendamento proposto non è stato accettato in conformità con il paragrafo
 2 del presente articolo e se, entro il termine di dodici mesi specificato al paragrafo 1
 del presente articolo, meno della metà del numero totale delle Parti contraenti informano il Segretario generale che esse respingono l’emendamento proposto e se un
@@ -194,13 +196,13 @@ accordo tra le Amministrazioni competenti di tutte le Parti contraenti. Se
 l’Amministrazione di una Parte contraente ha dichiarato che la sua legislazione
 nazionale la obbliga a subordinare il suo accordo all’ottenimento di una autorizzazione speciale a tal fine o all’approvazione di un organo legislativo il consenso
 dell’Amministrazione competente della Parte contraente in oggetto alla modifica
-dell’annesso sarà considerato come dato quando tale Amministrazione avrà dichiara4
+4
 
 Acc. europeo
 
 0.741.101
 
-to al Segretario generale che le autorizzazioni o le approvazioni richieste sono state
+dell’annesso sarà considerato come dato quando tale Amministrazione avrà dichiarato al Segretario generale che le autorizzazioni o le approvazioni richieste sono state
 ottenute. L’accordo tra le Amministrazioni pertinenti potrà prevedere che le antiche
 disposizioni dell’annesso rimangano in vigore in tutto o in parte, per un periodo
 transitorio, contemporaneamente alle nuove. Il Segretario generale stabilirà la data di
@@ -232,11 +234,6 @@ del presente articolo sarà obbligatoria per le Parti contraenti alla controvers
 Art. 10
 Nessuna disposizione del presente Accordo sarà interpretata nel senso di vietare ad
 una Parte contraente di prendere i provvedimenti compatibili con le norme dello
-Statuto delle Nazioni Unite4 e limitati alle esigenze dettate dalle circostanze, che
-essa ritenga necessarie per la sua sicurezza esterna o interna.
-4
-
-RS 0.120
 
 5
 
@@ -244,6 +241,8 @@ RS 0.120
 
 Circolazione stradale
 
+Statuto delle Nazioni Unite4 e limitati alle esigenze dettate dalle circostanze, che
+essa ritenga necessarie per la sua sicurezza esterna o interna.
 Art. 11
 1. Ogni Stato potrà, all’atto della firma del presente Accordo o del deposito del suo
 strumento di ratifica o di adesione, dichiarare che non si considera vincolato
@@ -280,6 +279,8 @@ Oltre alle dichiarazioni, notifiche e comunicazioni previste agli articoli 6 e 1
 presente Accordo, il Segretario generale notificherà alle Parti contraenti ed agli altri
 Stati di cui all’articolo 2:
 
+4
+
 6
 
 a)
@@ -290,6 +291,12 @@ b)
 
 le notifiche e dichiarazioni di cui all’articolo 3;
 
+RS 0.120
+
+Acc. europeo
+
+0.741.101
+
 c)
 
 le date di entrata in vigore del presente Accordo in virtù dell’articolo 4;
@@ -298,8 +305,6 @@ d)
 
 la data di entrata in vigore degli emendamenti al presente Accordo in conformità con i paragrafi 2, 5 e 7 dell’articolo 6;
 
-Acc. europeo
-
 e)
 
 le denunce di cui all’articolo 7;
@@ -307,8 +312,6 @@ le denunce di cui all’articolo 7;
 f)
 
 l’abrogazione del presente Accordo di cui all’articolo 8.
-
-0.741.101
 
 Art. 13
 Dopo il 31 dicembre 1972, l’originale del presente Accordo sarà depositato presso il
@@ -346,7 +349,7 @@ Alinea addizionale, da inserire alla fine di detto articolo
 Tale alinea sarà redatto come segue: «Sono assimilate ai pedoni le persone che
 spingono o trainano una carrozzella per bambini, malati o infermi, o ogni altro
 veicolo di piccole dimensioni e senza motore, nonché le persone che conducono a
-mano, mentre camminano, un ciclo o un ciclomotore, nonché gli infermi che viaggiano in una sedia a rotelle da essi stessi azionata o che circola ad andatura di passo».
+mano, mentre camminano, un ciclo o un ciclomotore, nonché gli infermi che viaggiano in una sedia a rotelle da essi stessi azionata o che circola ad andatura di passo.»
 4. Ad articolo 3 della Convenzione (Obblighi delle Parti contraenti)
 Paragrafo 4
 Le misure che sono oggetto del presente paragrafo non potranno né modificare la
@@ -357,8 +360,8 @@ esso contenuta.
 
 8
 
-Aggiornato giusta gli emendamenti entrati in vigore per la Svizzera il 28 agosto 1993
-(RU 1993 3426).
+Aggiornato dagli emendamenti entrati in vigore il 28 ago. 1993 (RU 1993 3426) ed il
+28 mar. 2006 (RU 2007 3617).
 
 Acc. europeo
 
@@ -390,7 +393,7 @@ Detto paragrafo andrà letto come segue:
 tale da potersi conformare in qualsiasi circostanza alle esigenze della prudenza. Egli
 deve essere informato delle prescrizioni relative alla circolazione stradale e alla
 sicurezza ed essere consapevole dei fattori che possono influenzare il suo comportamento quali la stanchezza, l’assunzione di medicinali e la guida sotto l’influsso di
-alcol e di droghe».
+alcol e di droghe.»
 Paragrafo supplementare, da inserire immediatamente dopo il paragrafo 5 del
 presente articolo
 Detto paragrafo andrà letto come segue:
@@ -398,7 +401,7 @@ Detto paragrafo andrà letto come segue:
 guida in stato di ebrietà e determinare un tasso legale di alcol nel sangue e,
 all’occorrenza, nell’aria espirata, incompatibile con la guida di un veicolo. Ad ogni
 modo, nella legislazione nazionale il tasso di alcolemia massima non può superare
-0,80 g per litro di alcol puro nel sangue o 0,40 mg per litro nell’aria espirata.»
+0,50 g per litro di alcol puro nel sangue o 0,25 mg per litro nell’aria espirata.»
 
 9
 
@@ -410,7 +413,7 @@ Circolazione stradale
 La norma del presente articolo, che è una raccomandazione nella Convenzione, sarà
 obbligatoria.
 9. Ad articolo 10 della Convenzione (Posizione sulla carreggiata)
-Il titolo andrà letto come segue: «Posizione sulla strada».
+Il titolo andrà letto come segue: «Posizione sulla strada.»
 Paragrafo integrativo da inserire subito dopo il paragrafo 1 di questo articolo
 Detto paragrafo sarà redatto come segue:
 «a) Ogni conducente deve, salvo casi di forza maggiore, servirsi esclusivamente
@@ -432,7 +435,7 @@ applicata.
 Paragrafo 8, alinea b)
 Tale alinea sarà redatto come segue: «Immediatamente prima e su i passaggi a
 livello non provvisti di barriere o di semi-barriere, salvo che la circolazione vi sia
-regolata da segnali semaforici del tipo utilizzato alle intersezioni stradali».
+regolata da segnali semaforici del tipo utilizzato alle intersezioni stradali.»
 Paragrafo 11
 Detto paragrafo andrà letto come segue:
 «a) Negli agglomerati, sulle carreggiate in cui almeno due corsie delimitate da
@@ -471,7 +474,7 @@ con rimorchio hanno la priorità sugli altri, gli autocarri pesanti su quelli le
 autobus sugli autocarri. Se si tratta di veicoli della stessa categoria è il conducente
 del veicolo che scende che deve fare retromarcia salvo se questa manovra si presenta
 chiaramente più facile per il conducente del veicolo che sale, in particolare se esso si
-trova nelle vicinanze di una piazzola».
+trova nelle vicinanze di una piazzola.»
 12. Ad articolo 13 della Convenzione (Velocità e distanza tra i veicoli)
 Paragrafo 1
 Detto paragrafo andrà letto come segue:
@@ -482,7 +485,7 @@ atmosferiche e dell’intensità della circolazione, in modo da poter fermare il
 veicolo nei limiti del proprio campo di visibilità verso l’avanti, nonché dinanzi ad
 ogni ostacolo prevedibile. Deve rallentare e, se necessario, fermarsi ogni volta che le
 circostanze lo esigano, in particolare quando la visibilità non è buona.»
-Paragrafo 4
+Paragrafo 6
 Tale paragrafo, compresi i suoi alinea a) e b) sarà redatto come segue:
 «Fuori dai centri abitati, sulle strade dove una sola corsia è adibita alla circolazione
 nel senso in questione, allo scopo di agevolare i sorpassi, i conducenti di veicoli
@@ -506,7 +509,7 @@ sinistra sulla carreggiata in particolare per cambiare corsia, svoltare a destra
 sinistra per percorrere un’altra strada o per entrare in una proprietà fiancheggiante la
 strada, deve cominciare ad eseguire tale manovra soltanto dopo essersi assicurato
 che può farlo senza rischiare di costituire un pericolo per gli altri utenti della strada
-che lo seguono, lo precedono o stanno per incrociarlo, tenuto conto della loro posizione, della loro direzione e della loro velocità».
+che lo seguono, lo precedono o stanno per incrociarlo, tenuto conto della loro posizione, della loro direzione e della loro velocità.»
 14. Ad articolo 15 della Convenzione (Prescrizioni particolari relative ai veicoli dei
 servizi regolari di trasporto pubblico)
 La disposizione di questo articolo, che è una raccomandazione nella Convenzione,
@@ -515,7 +518,7 @@ sarà obbligatoria.
 Paragrafo 3
 Tale paragrafo sarà redatto come segue:
 «Ogni conducente che si immetta da una proprietà fiancheggiante la strada su di una
-strada, è tenuto a cedere il passaggio agli utenti che circolano su detta strada».
+strada, è tenuto a cedere il passaggio agli utenti che circolano su detta strada.»
 Paragrafo 4, alinea b)
 Tale alinea sarà redatto come segue:
 «Negli Stati in cui il senso di circolazione è a sinistra, la precedenza alle intersezioni
@@ -543,13 +546,13 @@ Acc. europeo
 
 «Nonostante le disposizioni del paragrafo 2 di detto articolo della Convenzione, gli
 infermi che viaggiano in una sedia scorrevole, possono in tutti i casi circolare sulla
-carreggiata».
+carreggiata.»
 Paragrafo 4
 Tale paragrafo sarà redatto come segue:
 «Quando i pedoni circolano sulla carreggiata in applicazione del paragrafo 2, del
 paragrafo addizionale da leggere immediatamente dopo questo paragrafo 2, e del
 paragrafo 3 del presente articolo, essi debbono tenersi il più possibile accostati al
-bordo della carreggiata».
+bordo della carreggiata.»
 Paragrafo 5
 Tale paragrafo sarà letto come segue:
 «a) Al di fuori dei centri abitati, quando i pedoni circolano sulla carreggiata, essi
@@ -567,7 +570,7 @@ Paragrafo 6, alinea c)
 Tale alinea sarà redatto come segue:
 «Per attraversare al di fuori di un passaggio pedonale segnalato come tale o delimitato da segnaletica sulla carreggiata, i pedoni non debbono immettersi sulla carreggiata
 prima di essersi assicurati che possono farlo senza intralciare
-la circolazione dei veicoli; i pedoni debbono attraversare la carreggiata perpendicolarmente al suo asse».
+la circolazione dei veicoli; i pedoni debbono attraversare la carreggiata perpendicolarmente al suo asse.»
 17. Ad articolo 21 della Convenzione (Comportamento dei conducenti nei confronti
 dei pedoni)
 Paragrafo 3
@@ -610,8 +613,8 @@ Tale alinea sarà redatto come segue:
 «La fermata e la sosta di un veicolo sono vietati sulla carreggiata:
 i)
 
-a meno di 5 metri (16,5 piedi) prima degli attraversamenti pedonali, sugli
-attraversamenti e passaggi pedonali, su quelli ciclabili e sui passaggi a livello;
+a meno di 5 m dagli attraversamenti pedonali e dai passaggi ciclabili, sugli
+attraversamenti pedonali, sui passaggi ciclabili e sui passaggi a livello;
 
 ii)
 
@@ -627,6 +630,7 @@ Tale disposizione sarà redatta come segue:
 «In prossimità dei passaggi a livello, per la distanza che sarà stabilita dalla legislazione nazionale ed a meno di m 15 (50 piedi) da una parte e dall’altra delle fermate
 di autobus, filobus e trams, salvo che la legislazione nazionale non preveda distanze
 minori.»
+
 14
 
 Acc. europeo
@@ -743,9 +747,12 @@ si applicano ai ciclomotoristi e ai motociclisti ma, in più, questi debbono ten
 manubrio con le due mani, salvo eventualmente per dare una segnalazione prescritta
 conformemente alla Convenzione.»
 Paragrafo 4
-Tale paragrafo andrà redatto come segue:
-«I ciclomotoristi possono essere autorizzati a circolare sulle piste ciclabili e, qualora
-fosse utile, può anche esser loro vietato di circolare sulla restante carreggiata.»
+Tale paragrafo sarà redatto come segue:
+« I ciclomotoristi possono essere autorizzati a circolare sulle corsie per velocipedi o
+sulle piste per velocipedi e, all’occorrenza, può anche esser loro vietato di circolare
+sulla restante carreggiata. La legislazione nazionale deve precisare in quali circostanze altri utenti della strada possono utilizzare la corsia per velocipedi o la pista
+per velocipedi o attraversarle, in maniera tale che la sicurezza dei ciclisti sia sempre
+garantita.»
 Paragrafo supplementare, da inserire alla fine del presente articolo
 Detto paragrafo andrà letto come segue:
 «I conducenti e i passeggeri di motoveicoli e di ciclomotori devono portare il casco
@@ -777,16 +784,15 @@ e)
 
 La sosta è vietata salvo nelle aeree in cui la segnaletica lo consente;
 
-f)
-
-Alle intersezioni, gli utenti della strada provenienti da una «zona residenziale» devono cedere il passaggio agli altri utenti, salvo disposizioni contrarie
-previste nella legislazione nazionale.
-
 17
 
 0.741.101
+f)
 
 Circolazione stradale
+
+Alle intersezioni, gli utenti della strada provenienti da una «zona residenziale» devono cedere il passaggio agli altri utenti, salvo disposizioni contrarie
+previste nella legislazione nazionale.
 
 Articolo 27ter Zone pedonali
 Le legislazioni nazionali possono prevedere zone pedonali che comprendono una o
@@ -811,7 +817,7 @@ ed il sorpasso non possono effettuarsi da questa parte, a causa dell’esiguità
 tali manovre possono effettuarsi dalla parte opposta a quella corrispondente al senso
 di circolazione, a condizione di non intralciare né mettere in pericolo gli utenti
 circolanti in senso inverso. Sulle carreggiate a senso unico il sorpasso si può effettuare dalla parte opposta a quella del senso di circolazione, quando le esigenze della
-circolazione lo giustificano».
+circolazione lo giustificano.»
 22.
 
 Ad articolo 30 della Convenzione (Carico dei veicoli)
@@ -824,8 +830,11 @@ rischino di non essere notati dai conducenti degli altri veicoli; fra il tramont
 l’alba, come pure negli altri momenti in cui la visibilità è insufficiente, questa segnalazione deve essere fatta in avanti con una luce bianca e un dispositivo rifrangente
 bianco e dietro con una luce rossa e un dispositivo rifrangente rosso. In particolare,
 sui veicoli a motore e i loro rimorchi:
-
 18
+
+Acc. europeo
+
+0.741.101
 
 a)
 
@@ -835,13 +844,7 @@ verso l’avanti debbono sempre essere segnalati.
 b)
 
 I carichi sporgenti più di un metro dall’estremità del veicolo verso il dietro
-debbono essere segnalati mediante un pannello quadrato o triangolare di al-
-
-0.741.101
-
-Acc. europeo
-
-meno 0,40 m di lato, fissato all’estremità del carico in modo da essere costantemente in un piano verticale perpendicolare al piano longitudinale mediano del veicolo, o mediante un dispositivo tridimensionale (piramidale,
+debbono essere segnalati mediante un pannello quadrato o triangolare di almeno 0,40 m di lato, fissato all’estremità del carico in modo da essere costantemente in un piano verticale perpendicolare al piano longitudinale mediano del veicolo, o mediante un dispositivo tridimensionale (piramidale,
 prismatico o cilindrico) sospeso all’estremità del carico e provvisto di una
 superficie di proiezione sufficiente. Il pannello deve essere dipinto a strisce
 alternate rosse e bianche e il dispositivo tridimensionale deve avere strisce
@@ -849,6 +852,7 @@ alternate rosse e bianche o un fondo di colore chiaro. Le parti dì colore rosso
 e bianco devono essere provviste di catadiottri o di un rivestimento rinfrangente. Il punto più elevato della superficie luminosa o rinfrangente dei mezzi
 succitati non può superare 1,60 m dal livello del suolo. Il punto più basso
 non può essere inferiore a 0,40 m dal livello del suolo.
+
 c)
 
 Per i trasporti occasionali, su brevi distanze, la legislazione nazionale può
@@ -873,7 +877,14 @@ gli altri utenti della strada, non sono tenuti ad osservare in tutto o in parte 
 del Capitolo Il della Convenzione, comprese le modifiche apportatevi dal presente
 Accordo, eccettuate quelle del paragrafo 2 del suo Articolo 6. I conducenti di questi
 veicoli possono azionare tali dispositivi speciali di segnalazione solo nei casi giustificati dall’urgenza della loro missione.»
+
+19
+
+0.741.101
+
 27. Ad articolo 44 della Convenzione
+
+Circolazione stradale
 
 (Condizioni per l’ammissione
 dei velocipedi e dei ciclomotori
@@ -882,12 +893,6 @@ alla circolazione internazionale)
 Paragrafo 1
 Comma supplementare, da inserire alla fine del presente paragrafo
 Detto comma andrà letto come segue:
-19
-
-0.741.101
-
-Circolazione stradale
-
 «Sui lati, essere muniti di catadiottri arancioni fissati ai raggi delle ruote o di dispositivi rinfrangenti che formano un cerchio continuo.»
 Paragrafo 2, comma d)
 Detto comma andrà letto come segue:
@@ -915,7 +920,7 @@ efficaci per la guida d’inverno.»
 
 Acc. europeo
 
-Campo d'applicazione dell'accordo del 25 giugno 2004
+Campo d’applicazione dell’accordo del 25 giugno 2004
 Stati partecipanti
 
 Ratifica
@@ -928,6 +933,7 @@ Belarus*
 Belgio
 Bosnia e Erzegovina
 Bulgaria*
+Ceca, Repubblica
 Croazia
 Danimarca*
 Estonia*
@@ -942,7 +948,6 @@ Lussemburgo
 Macedonia
 Monaco
 Polonia
-Repubblica Ceca
 Romania*
 Russia*
 Serbia e Montenegro
@@ -958,6 +963,7 @@ Ungheria*
 16 novembre
 1° settembre
 28 dicembre
+2 giugno
 23 novembre
 3 novembre
 14 marzo
@@ -972,7 +978,6 @@ Ungheria*
 20 dicembre
 6 giugno
 23 agosto
-2 giugno
 9 dicembre
 27 settembre
 12 marzo
@@ -992,6 +997,7 @@ Entrata in vigore
 1988
 1993 S
 1978 A
+1993 S
 1992 S
 1986
 2003 A
@@ -1006,7 +1012,6 @@ Entrata in vigore
 1999 S
 1978 A
 1984 A
-1993 S
 1980
 1974 A
 2001 S
@@ -1022,6 +1027,7 @@ Entrata in vigore
 16 novembre
 6 marzo
 28 dicembre
+1° gennaio
 8 ottobre
 3 novembre
 14 marzo
@@ -1036,7 +1042,6 @@ Entrata in vigore
 17 novembre
 7 giugno
 23 agosto
-1° gennaio
 9 dicembre
 7 giugno
 27 aprile
@@ -1052,6 +1057,7 @@ Entrata in vigore
 1989
 1992
 1979
+1993
 1991
 1987
 2004
@@ -1066,7 +1072,6 @@ Entrata in vigore
 1991
 1979
 1985
-1993
 1981
 1979
 1992
@@ -1119,8 +1124,7 @@ dell’articolo 11 dell’Accordo:
 La Finlandia non si considera vincolata dal primo periodo del comma a) dell’emendamento proposto nel paragrafo 10 dell’allegato all’Accordo europeo (concernente
 l’articolo 11 della Convenzione).
 La Finlandia non si considera vincolata dal comma f) del nuovo paragrafo 20bis
-proposto nell’allegato all’Accordo europeo (concernente l’articolo 27bis della
-Convenzione).
+proposto nell’allegato all’Accordo europeo (concernente l’articolo 27bis della Convenzione).
 
 6
 
