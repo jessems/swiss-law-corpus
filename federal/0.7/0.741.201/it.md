@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Accordo europeo del 1<sup>o</sup> maggio 1971 completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.)"
 lang: "it"
-version: "2004-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20040615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20040615-it-pdf-a.pdf"
+version: "2006-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20060328/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20060328-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 15 dicembre 19782
 Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991
 Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 31 agosto 2004)
+(Stato 28 marzo 2006)
 
 Le Parti contraenti,
 Parti alla Convenzione sulla segnaletica stradale aperta alla firma a Vienna
@@ -35,11 +35,11 @@ a Vienna l’8 novembre 1968, prenderanno adeguate misure affinché il sistema d
 segnaletica stradale e di segnaletica orizzontale applicato sul loro territorio sia
 conforme con le disposizioni dell’annesso al presente Accordo.
 Art. 2
-1. Il presente Accordo sarà aperto fino al 31 dicembre 1972 alla firma degli Stati che
-sono firmatari della Convenzione sulla segnaletica stradale aperta alla firma a Vienna l’8 novembre 1968, o che vi hanno aderito e che sono membri della Commissione
-economica per l’Europa delle Nazioni Unite, oppure ammessi a partecipare alla
-Commissione a titolo consultivo in conformità con il paragrafo 8 del mandato di tale
-Commissione.
+1. Il presente Accordo sarà aperto fino al 31 dicembre 1972 alla firma degli Stati
+che sono firmatari della Convenzione sulla segnaletica stradale aperta alla firma a
+Vienna l’8 novembre 1968, o che vi hanno aderito e che sono membri della Commissione economica per l’Europa delle Nazioni Unite, oppure ammessi a partecipare
+alla Commissione a titolo consultivo in conformità con il paragrafo 8 del mandato di
+tale Commissione.
 2. Il presente Accordo è soggetto a ratifica, dopo che lo Stato avrà ratificato la
 Convenzione sulla segnaletica stradale aperta alla firma a Vienna l’8 novembre 1968
 o vi avrà aderito. Gli strumenti di ratifica saranno depositati presso il Segretario
@@ -79,8 +79,7 @@ un anno dopo la data del ricevimento di detta notifica da parte del Segretario g
 Art. 4
 1. Il presente Accordo entrerà in vigore dodici mesi dopo la data del deposito del
 decimo strumento di ratifica o di adesione.
-2. Per ogni Stato che ratificherà il presente Accordo oppure vi aderirà dopo il
-deposito del decimo strumento di ratifica o di adesione, l’Accordo entrerà in vigore
+2. Per ogni Stato che ratificherà il presente Accordo oppure vi aderirà dopo il deposito del decimo strumento di ratifica o di adesione, l’Accordo entrerà in vigore
 dodici mesi dopo la data del deposito da parte di questo Stato, del proprio strumento
 di ratifica o di adesione.
 3. Se la data di entrata in vigore risultante dall’applicazione dei paragrafi 1 e 2 del
@@ -103,11 +102,12 @@ Segnaletica stradale - Acc. europeo
 0.741.201
 
 Art. 6
-1. Dopo un periodo di dodici mesi dalla data di entrata in vigore del presente Accordo, ogni Parte contraente potrà proporre uno o più emendamenti all’Accordo. Il testo
-di ogni proposta di emendamento, accompagnato da un esposto dei motivi, sarà
-inviato al Segretario generale che lo comunicherà a tutte le Parti contraenti. Le Parti
-contraenti avranno la possibilità di fargli sapere nel termine di dodici mesi dopo la
-data di tale comunicazione:
+1. Dopo un periodo di dodici mesi dalla data di entrata in vigore del presente
+Accordo, ogni Parte contraente potrà proporre uno o più emendamenti all’Accordo.
+Il testo di ogni proposta di emendamento, accompagnato da un esposto dei motivi,
+sarà inviato al Segretario generale che lo comunicherà a tutte le Parti contraenti. Le
+Parti contraenti avranno la possibilità di fargli sapere nel termine di dodici mesi
+dopo la data di tale comunicazione:
 a)
 
 se accettano l’emendamento, o
@@ -135,14 +135,15 @@ convocazione di una conferenza. Se il numero totale dei rifiuti e delle
 domande ricevute durante il termine specificato di dodici mesi è inferiore al
 terzo del numero totale delle Parti contraenti, il Segretario generale notificherà a tutte le Parti contraenti che l’emendamento entrerà in vigore sei mesi
 dopo lo scadere del termine di dodici mesi specificato nel paragrafo 1 del
-presente articolo per tutte le Parti contraenti, ad eccezione di quelle che, durante il termine specificato hanno respinto l’emendamento o hanno domandato la convocazione di una conferenza per esaminarlo.
+presente articolo per tutte le Parti contraenti, ad eccezione di quelle che,
+durante il termine specificato hanno respinto l’emendamento o hanno
+domandato la convocazione di una conferenza per esaminarlo.
 
 b)
 
 Ogni Parte contraente la quale durante detto termine di dodici mesi, avrà
 respinto una proposta di emendamento o richiesto la convocazione di una
-conferenza per esaminarlo, potrà in ogni tempo dopo lo scadere di detto
-termine, notificare al Segretario generale che accetta l’emendamento, ed il
+conferenza per esaminarlo, potrà in ogni tempo dopo lo scadere di detto termine, notificare al Segretario generale che accetta l’emendamento, ed il
 Segretario generale comunicherà detta notifica a tutte le altre Parti contraenti. L’emendamento entrerà in vigore per la Parte contraente che avrà notificato la sua accettazione, sei mesi dopo la data alla quale il Segretario generale avrà ricevuto la notifica.
 
 3. Se un emendamento proposto non è stato accettato in conformità con il paragrafo
@@ -168,11 +169,10 @@ della data di apertura della conferenza a tutti gli Stati invitati alla conferen
 5. a)
 
 Ogni emendamento al presente Accordo sarà ritenuto accettato se è stato
-adottato dalla maggioranza dei due terzi degli Stati rappresentati alla conferenza purché tale maggioranza raggruppi almeno i due terzi delle Parti
-contraenti rappresentate alla conferenza. Il Segretario generale notificherà a
-tutte le Parti contraenti l’adozione dell’emendamento e questo entrerà in
-vigore dodici mesi dopo la data di tale notifica per tutte le Parti contraenti ad
-eccezione di quelle che, durante detto periodo, avranno notificato al Segretario generale che esse respingono l’emendamento.
+adottato dalla maggioranza dei due terzi degli Stati rappresentati alla conferenza purché tale maggioranza raggruppi almeno i due terzi delle Parti contraenti rappresentate alla conferenza. Il Segretario generale notificherà a tutte
+le Parti contraenti l’adozione dell’emendamento e questo entrerà in vigore
+dodici mesi dopo la data di tale notifica per tutte le Parti contraenti ad eccezione di quelle che, durante detto periodo, avranno notificato al Segretario
+generale che esse respingono l’emendamento.
 
 b)
 
@@ -191,15 +191,17 @@ di emendamento sarà considerata respinta.
 del presente articolo, l’annesso al presente Accordo può essere modificato per mezzo
 di accordo tra le amministrazioni competenti di tutte le Parti contraenti. Se
 l’amministrazione di una Parte contraente ha dichiarato che la sua legislazione
-nazionale la obbliga a subordinare il suo accordo all’ottenimento di
-un’autorizzazione speciale a tal fine, o all’approvazione di un organo legislativo, il
-consenso dell’amministrazione competente della Parte contraente in questione alla
-modifica dell’Annesso sarà considerato come dato solo quando questa Amministrazione avrà dichiarato al Segretario generale che le autorizzazioni o le approvazioni
-richieste sono state ottenute. L’accordo tra le Amministrazioni competenti potrà
-prevedere che, durante un periodo transitorio, le precedenti disposizioni dell’annesso
-rimangono in vigore, in tutto o in parte, contemporaneamente alle nuove disposizioni. Il Segretario generale fisserà la data di entrata in vigore delle nuove disposizioni.
-8. Ciascun Stato, all’atto della firma o della ratifica del presente Accordo, o della sua
-adesione, notificherà al Segretario generale il nome ed indirizzo della sua Amministrazione competente a dare l’Accordo previsto al paragrafo 7 del presente articolo.
+nazionale la obbliga a subordinare il suo accordo all’ottenimento di un’autorizzazione speciale a tal fine, o all’approvazione di un organo legislativo, il consenso
+dell’amministrazione competente della Parte contraente in questione alla modifica
+dell’Annesso sarà considerato come dato solo quando questa Amministrazione avrà
+dichiarato al Segretario generale che le autorizzazioni o le approvazioni richieste
+sono state ottenute. L’accordo tra le Amministrazioni competenti potrà prevedere
+che, durante un periodo transitorio, le precedenti disposizioni dell’annesso rimangono in vigore, in tutto o in parte, contemporaneamente alle nuove disposizioni. Il
+Segretario generale fisserà la data di entrata in vigore delle nuove disposizioni.
+8. Ciascun Stato, all’atto della firma o della ratifica del presente Accordo, o della
+sua adesione, notificherà al Segretario generale il nome ed indirizzo della sua
+Amministrazione competente a dare l’Accordo previsto al paragrafo 7 del presente
+articolo.
 
 4
 
@@ -252,7 +254,8 @@ sono state formulate prima del deposito dello strumento di ratifica o di adesion
 siano confermate in detto strumento.
 3. Ogni Stato al momento di depositare il proprio strumento di ratifica del presente
 Accordo o di adesione a quest’ultimo, notificherà per iscritto al Segretario generale
-in che misura le riserve da esso eventualmente formulate alla Convenzione sulla segnaletica stradale aperta alla firma a Vienna l’8 novembre 1968 si applicano al
+in che misura le riserve da esso eventualmente formulate alla Convenzione sulla
+segnaletica stradale aperta alla firma a Vienna l’8 novembre 1968 si applicano al
 presente Accordo. Si riterrà che le riserve che non sono state incluse nella notifica
 effettuata al momento del deposito dello strumento di ratifica del presente Accordo o
 di adesione a quest’ultimo non si applicano al presente Accordo.
@@ -331,10 +334,10 @@ Alinea b)
 Tale alinea sarà redatto come segue: «Il termine «centro abitato» indica un’area che
 comprende degli edifici e le cui vie di accesso e di uscita sono specificatamente
 indicate come tali».
-Alinea supplementare, da inserire immediatamente dopo l’alinea b) del presente
-articolo
-Tale alinea è redatto come segue:
-«Il termine zona residenziale’ indica una zona speciale in cui si applicano norme
+Alinea supplementare, da inserire immediatamente dopo l’alinea b)
+del presente articolo
+Tale alinea è redatto come segue
+«Il termine zona residenziale indica una zona speciale in cui si applicano norme
 della circolazione speciali e in cui le entrate e le uscite sono segnalate come tali.»
 Alinea l)
 I veicoli a tre ruote il cui peso a vuoto non ecceda 400 kg (900 libbre) saranno
@@ -346,7 +349,8 @@ bicicletta o un ciclomotore, nonché gli infermi che si spostano su di una sedia
 ruote, mossa da essi stessi o circolante a passo d’uomo».
 4. Ad articolo 3 della Convenzione (Obblighi delle Parti contraenti)
 Paragrafo 3
-Tale paragrafo sarà redatto come segue: «Tutti i segnali, simboli, installazioni o segni orizzontali non conformi al sistema definito nella Convenzione e nel presente
+Tale paragrafo sarà redatto come segue: «Tutti i segnali, simboli, installazioni o
+segni orizzontali non conformi al sistema definito nella Convenzione e nel presente
 Accordo dovranno essere sostituiti entro dieci anni a partire dall’entrata in vigore
 dell’Accordo. Durante questo periodo, ed al fine di abituare gli utenti della strada al
 sistema definito nella Convenzione e nel presente Accordo, i segnali, simboli ed
@@ -356,7 +360,8 @@ iscrizioni precedenti potranno essere mantenuti accanto a quelli previsti dalla 
 
 8
 
-Aggiornato giusta gli emendamenti entrati in vigore il 27 nov. 1995 (RU 1997 1368).
+Aggiornato dagli emendamenti entrati in vigore il 27 nov. 1995 (RU 1997 1368) ed il
+28 mar. 2006 (RU 2007 3711).
 
 Segnaletica stradale - Acc. europeo
 
@@ -386,34 +391,29 @@ Ciascun Stato sceglierà il modello Aa come segnale di pericolo.
 Paragrafo 3
 Ciascun Stato sceglierà il modello B, 2a per il segnale «Fermarsi e dare precedenza».
 Paragrafo 6
-Il presegnalamento del segnale B, 1 avverrà a mezzo dello stesso segnale completato
-da un pannello integrativo del modello H, 1 indicato nella sezione H dell’annesso 1
-della Convenzione.
-La presegnalazione del segnale B, 2a avverrà a mezzo del segnale B, 1 completato
-da un pannello rettangolare recante il simbolo «Stop» ed una cifra indicante a quale
-distanza si trova il segnale B, 2a .
+La presegnalazione del segnale B, 2a avverrà a mezzo del segnale B, 1 completato da
+un pannello rettangolare recante il simbolo «Stop» ed una cifra indicante a quale
+distanza si trova il segnale B, 2a.
 9bis. Ad articolo 13bis della Convenzione (Segnali di prescrizioni particolari)
 Paragrafo 2
-Tale paragrafo è redatto come segue:
-«I segnali E 7a; E, 7b o E, 7c e E, 8a, E, 8b o E, 8c indicano agli utenti della strada che
-la regolamentazione generale in vigore nei centri abitati situati sul territorio dello
+Tale paragrafo è redatto come segue: «I segnali E 7a; E, 7b o E, 7c e E, 8a, E, 8b o E,
+8c indicano agli utenti della strada che la regolamentazione generale in vigore nei
+centri abitati situati sul territorio dello Stato è applicabile a partire dai segnali E, 7a;
+E, 7b o E, 7c fino ai segnali E, 8a; E, 8b o E, 8c, salvo il caso in cui un’altra prescrizione sia resa nota da altri segnali su alcuni tratti di strade nel centro abitato. Tali
+segnali sono a fondo bianco o di colore chiaro con iscrizioni di colore scuro e sono
+
 9
 
 0.741.201
 
 Circolazione stradale
 
-Stato è applicabile a partire dai segnali E, 7a; E, 7b o E, 7c fino ai segnali E, 8a; E, 8b
-o E, 8c, salvo il caso in cui un’altra prescrizione sia resa nota da altri segnali su
-alcuni tratti di strade nel centro abitato. Tali segnali sono a fondo bianco o di colore
-chiaro con iscrizioni di colore scuro e sono installati rispettivamente alle entrate e
-alle uscite dei centri abitati. Tuttavia il segnale B, 4 dovrà essere posto, purché la
-precedenza cessi all’attraversamento del centro abitato, sulle strade con diritto di
-precedenza segnalate con segnale B, 3.»
+installati rispettivamente alle entrate e alle uscite dei centri abitati. Tuttavia il segnale B, 4 dovrà essere posto, purché la precedenza cessi all’attraversamento del centro
+abitato, sulle strade con diritto di precedenza segnalate con segnale B, 3.»
 10. Ad articolo 18 della Convenzione (Segnali di località)
 I segnali di località sono a fondo scuro con iscrizioni bianche o di colore chiaro.
-11. Ad articolo 23 della Convenzione (Segnali destinati a regolare la circolazione dei
-veicoli)
+11. Ad articolo 23 della Convenzione (Segnali destinati a regolare la circolazione
+dei veicoli)
 Paragrafo addizionale, da inserire immediatamente dopo il paragrafo 11 di questo
 articolo
 Tale paragrafo sarà redatto come segue: «In casi speciali, quando non è necessario
@@ -438,7 +438,8 @@ nere e gialle.
 14. Ad articolo 32 della Convenzione (Segnalazioni luminose o rifrangenti)
 Questo articolo sarà redatto come segue:
 «1. Si raccomanda di segnalare la presenza sulla carreggiata di dispositivi del traffico o di isole per mezzo di luci o di dispositivi rifrangenti bianchi o gialli.
-2. Quando i bordi della carreggiata sono evidenziati per mezzo di luci o di dispositivi rifrangenti, questi saranno:
+2. Quando i bordi della carreggiata sono evidenziati per mezzo di luci o di dispositivi rifrangenti, questi saranno
+
 10
 
 Segnaletica stradale - Acc. europeo
@@ -470,7 +471,8 @@ i)
 le luci rosse lampeggianti possono essere completate o sostituite da un
 segnale luminoso del sistema tricolore rosso-giallo-verde, descritto al paragrafo 2 dell’articolo 23 della Convenzione, oppure da un segnale analogo nel
 quale manchi la luce verde, qualora altri segnali luminosi tricolori si trovino
-sulla strada poco prima del passaggio a livello oppure se il passaggio a livello è munito di barriere. Le luci rosse lampeggianti nei passaggi a livello muniti di semi-barriere non potranno essere sostituite nella maniera indicata
+sulla strada poco prima del passaggio a livello oppure se il passaggio a livello è munito di barriere. Le luci rosse lampeggianti nei passaggi a livello
+muniti di semi-barriere non potranno essere sostituite nella maniera indicata
 nella frase precedente; esse potranno tuttavia essere così completate a condizione che altri segnali tricolori si trovino sulla strada poco prima del passaggio a livello;
 
 ii)
@@ -488,17 +490,15 @@ carreggiata, oppure sopra idonee isole di traffico».
 Paragrafo 1
 Le barriere e le semi-barriere dei passaggi a livello non saranno contrassegnate con
 strisce alternate di colore nero e bianco, oppure nero e giallo.
-17. Ad allegato 1 –Sezione A –Sottosezione II –della Convenzione
 
 11
 
 0.741.201
-Paragrafo 2
 
 Circolazione stradale
 
-(Discesa pericolosa)
-
+17. Ad allegato 1 –Sezione A –Sottosezione II –della Convenzione
+Paragrafo 2 (Discesa pericolosa)
 Questo paragrafo è redatto come segue:
 «a) Per indicare una discesa con forte pendenza è impiegato il simbolo A, 2a.
 b)
@@ -507,20 +507,16 @@ La parte sinistra del simbolo A, 2a occupa l’angolo sinistro del pannello del
 segnale e la sua base abbraccia tutta la larghezza del pannello; la cifra indica
 la pendenza in percentuale.»
 
-Paragrafo 3
-
-(Salita a forte pendenza)
-
+Paragrafo 3 (Salita a forte pendenza)
 Questo paragrafo sarà redatto come segue:
 «a) Per segnalare una salita con forte pendenza è impiegato il simbolo A, 3a.
 b)
 
-La parte destra del simbolo A, 3a occupa l’angolo destro del pannello del segnale e la sua base abbraccia tutta la larghezza di detto pannello; la cifra indica la pendenza in percentuale.»
+La parte destra del simbolo A, 3a occupa l’angolo destro del pannello del
+segnale e la sua base abbraccia tutta la larghezza di detto pannello; la cifra
+indica la pendenza in percentuale.»
 
-Paragrafo 12
-
-(Passaggio pedonale)
-
+Paragrafo 12 (Passaggio pedonale)
 Questo paragrafo sarà redatto come segue:
 «a) Per segnalare un passaggio pedonale è utilizzato il simbolo A 12a.
 b)
@@ -529,17 +525,22 @@ Il simbolo può essere invertito.»
 
 Paragrafo 18 (Intersezione in cui la precedenza è quella stabilita dalla regola
 generale di precedenza)
-Questo paragrafo sarà redatto come segue:
-«Per segnalare un’intersezione in cui la precedenza è quella stabilita dalla regola
-generale di precedenza in vigore nel Paese è utilizzato il simbolo A, 18a.»
-Paragrafo 20 (Intersezione con una strada ai cui utenti deve essere data la precedenza)
-Questo paragrafo sarà redatto come segue:
-«I segnali B, 1 o B, 2a sono utilizzati conformemente alle disposizioni del punto 9
-del presente allegato.»
+Questo paragrafo sarà redatto come segue: «Per segnalare un’intersezione in cui la
+precedenza è quella stabilita dalla regola generale di precedenza in vigore nel Paese
+è utilizzato il simbolo A, 18a.»
+Paragrafo 20 (Intersezione con una strada ai cui utenti deve essere data
+la precedenza)
+Questo paragrafo sarà redatto come segue: «I segnali B, 1 o B, 2a sono utilizzati
+conformemente alle disposizioni del punto 9 del presente allegato.»
 Paragrafo 22 (Intersezione in cui la circolazione è regolata da semafori)
-Questo paragrafo sarà redatto come segue:
-«Nel caso in cui la circolazione all’intersezione è regolata da semafori, in sostituzione o in più dei segnali descritti ai paragrafi da 18 a 21 più sopra, può essere posto un
-segnale Aa recante il simbolo A, 17 descritto nel paragrafo 17 più sopra.»
+Questo paragrafo sarà redatto come segue: «Nel caso in cui la circolazione
+all’intersezione è regolata da semafori, in sostituzione o in più dei segnali descritti ai
+paragrafi da 18 a 21 più sopra, può essere posto un segnale Aa recante il simbolo A,
+17 descritto nel paragrafo 17 più sopra.»
+Paragrafo 26 (Altri passaggi a livello)
+Alinea b)
+Quest’alinea sarà redatto come segue: «Per segnalare gli altri passaggi a livello, è
+impiegato il simbolo A, 26a o, all’occorrenza, il simbolo A, 27.»
 
 12
 
@@ -547,11 +548,6 @@ Segnaletica stradale - Acc. europeo
 
 0.741.201
 
-Paragrafo 26 (Altri passaggi a livello)
-Alinea b)
-Quest’alinea sarà redatto come segue:
-«Per segnalare gli altri passaggi a livello, è impiegato il simbolo A, 26a o,
-all’occorrenza, il simbolo A, 27.»
 Paragrafo 28 (Segnali da porre nelle immediate vicinanze dei passaggi a livello)
 Non è utilizzato il modello A, 28c del segnale A, 28.
 I modelli A, 28a e A, 28b potranno comprendere barre rosse, a condizione che non ne
@@ -559,21 +555,15 @@ risentano l’aspetto generale e l’efficacia dei segnali.
 18. Ad allegato 1 –Sezione B –della Convenzione
 Paragrafo 1 (Segnale «Dare la precedenza»)
 Il segnale B, 1 non riporta alcun simbolo o iscrizione.
-Paragrafo 2
-
-(Segnale di «Arresto all’incrocio»)
-
-Questo paragrafo sarà redatto come segue:
-«Il segnale Arresto all’incrocio’ è il segnale B, 2, modello B, 2a. Il segnale B, 2,
-modello B, 2a è ottagonale a fondo rosso con uno stretto bordo bianco o giallo chiaro
-e reca il simbolo «Stop» in bianco o giallo chiaro; l’altezza del simbolo è uguale
-almeno ad un terzo dell’altezza del pannello. L’altezza del segnale B, 2a di dimensioni normali è all’incirca 0,90 m; quella dei segnali di dimensioni ridotte non deve
-essere inferiore a 0,60 m.»
+Paragrafo 2 (Segnale di «Arresto all’incrocio»)
+Questo paragrafo sarà redatto come segue: «Il segnale Arresto all’incrocio è il
+segnale B, 2, modello B, 2a. Il segnale B, 2, modello B, 2a è ottagonale a fondo rosso
+con uno stretto bordo bianco o giallo chiaro e reca il simbolo «Stop» in bianco o
+giallo chiaro; l’altezza del simbolo è uguale almeno ad un terzo dell’altezza del
+pannello. L’altezza del segnale B, 2a di dimensioni normali è all’incirca 0,90 m;
+quella dei segnali di dimensioni ridotte non deve essere inferiore a 0,60 m.»
 19. Ad allegato 1 –Sezione C –Sottosezione II –della Convenzione
-Paragrafo 1
-
-(Divieto e restrizione d’accesso)
-
+Paragrafo 1 (Divieto e restrizione d’accesso)
 Non è utilizzato il modello C, 1b del segnale C, 1.
 Possono essere utilizzati i due segnali C, 3m e C, 3n riprodotti in appendice del
 presente allegato che hanno il seguente significato:
@@ -581,19 +571,10 @@ C, 3m: «Divieto di transito ai veicoli che trasportano più di una certa quanti
 prodotti esplosivi o facilmente infiammabili»
 C, 3n: «Divieto di transito ai veicoli che trasportano più di una certa quantità di
 prodotti suscettibili di inquinare le acque».
-La nota alla fine dell’alinea c) sarà redatta come segue:
-«I segnali C, 3a a C, 3l come anche i segnali C, 3m e C, 3n menzionati al presente
-punto non presentano la barra obliqua rossa.»
-
-13
-
-0.741.201
-Paragrafo 4
-
-Circolazione stradale
-
-(Divieto di sorpasso)
-
+La nota alla fine dell’alinea c) sarà redatta come segue:«I segnali C, 3a a C, 3l come
+anche i segnali C, 3m e C, 3n menzionati al presente punto non presentano la barra
+obliqua rossa.»
+Paragrafo 4 (Divieto di sorpasso)
 Non sono utilizzati i modelli C, 13ab e C, 13bb dei segnali C, 13a e C, 13b.
 Paragrafo 9, alinea a) ii)
 Questa norma non è applicata.
@@ -603,77 +584,61 @@ Paragrafo 9, alinea c) v)
 Se il divieto si riferisce soltanto ad un breve tratto, non è utilizzata la facoltà di porre
 soltanto un segnale recante, nel cerchio rosso, l’indicazione della lunghezza alla
 quale il divieto si applica.
-20. Ad allegato 1 –Sezione D –Sottosezione I –della Convenzione
-Paragrafo 2
-Questo paragrafo sarà redatto come segue:
-«Salvo disposizioni contrarie, i segnali sono a fondo blu e i simboli bianchi o di
-colore chiaro».
-21. Ad allegato 1 –Sezione D –Sottosezione II –della Convenzione
-Paragrafo 1
 
-(Direzione obbligatoria)
-
-Il segnale D, 1b non è utilizzato.
-Paragrafo
-
-(Rotatoria)
-
-Questo paragrafo sarà redatto come segue:
-«Il segnale D, 3 Rotatoria’ non ha altro significato che quello di indicare la direzione
-del movimento rotatorio che i veicoli hanno l’obbligo di seguire.»
-22. Ad allegato 1 –Sezione E –Sottosezione II –della Convenzione
-Paragrafo
-
-(Segnale «Strada a senso unico»), alinea a) ii)
-
-La freccia del segnale E, 3b potrà recare iscrizioni soltanto se l’efficacia del segnale
-non ne venga diminuita.
-Paragrafo 5
-
-(Segnali che indicano l’entrata o l’uscita di un’autostrada)
-
-Alinea supplementare da inserire immediatamente dopo l’alinea a) del presente
-paragrafo.
-Questo alinea sarà redatto come segue:
-
-14
-
-Segnaletica stradale - Acc. europeo
+13
 
 0.741.201
 
-«Il segnale E, 5a può essere impiegato e ripetuto per indicare l’approssimarsi
-dell’inizio di un’autostrada. Ogni segnale così installato porta indicata la distanza tra
-il suo punto di installazione e il principio dell’autostrada, o sulla parte inferiore
-oppure in un pannello aggiuntivo H, 1 descritto nella sezione H dell’allegato 1 della
-Convenzione.»
-Paragrafo 6
+Circolazione stradale
 
-(Segnali che indicano l’entrata o l’uscita di una strada dove le norme
-di circolazione sono le stesse di quelle di un’autostrada)
-
+20. Ad allegato 1 –Sezione D –Sottosezione I –della Convenzione
+Paragrafo 2
+Questo paragrafo sarà redatto come segue: «Salvo disposizioni contrarie, i segnali
+sono a fondo blu e i simboli bianchi o di colore chiaro».
+21. Ad allegato 1 –Sezione D –Sottosezione II –della Convenzione
+Paragrafo 1 (Direzione obbligatoria)
+Il segnale D, 1b non è utilizzato.
+22. Ad allegato 1 –Sezione E –Sottosezione II –della Convenzione
+Paragrafo (Segnale «Strada a senso unico»), alinea a) ii)
+La freccia del segnale E, 3b potrà recare iscrizioni soltanto se l’efficacia del segnale
+non ne venga diminuita.
+Paragrafo 5 (Segnali che indicano l’entrata o l’uscita di un’autostrada)
+Alinea supplementare da inserire immediatamente dopo l’alinea a) del presente
+paragrafo.
+Questo alinea sarà redatto come segue: «Il segnale E, 5a può essere impiegato e
+ripetuto per indicare l’approssimarsi dell’inizio di un’autostrada. Ogni segnale così
+installato porta indicata la distanza tra il suo punto di installazione e il principio
+dell’autostrada, o sulla parte inferiore oppure in un pannello aggiuntivo H, 1 descritto nella sezione H dell’allegato 1 della Convenzione.»
+Paragrafo 6 (Segnali che indicano l’entrata o l’uscita di una strada dove le norme di
+circolazione sono le stesse di quelle di un’autostrada)
 Alinea supplementare da inserire immediatamente dopo l’alinea a) del presente
 paragrafo
-Questo alinea sarà redatto come segue:
-«Il segnale E, 6a può essere impiegato e ripetuto per indicare l’approssimarsi
-dell’inizio di una strada dove le norme della circolazione sono le stesse di quelle di
-un’autostrada. Ogni segnale così installato porta indicata la distanza tra il suo punto
-d’installazione e il principio della strada dove le norme di circolazione sono le stesse
-di quelle di un’autostrada, o sulla parte inferiore oppure in un pannello aggiuntivo H,
-1 descritto nella sezione H dell’allegato 1 della Convenzione.»
-Paragrafo 7
-
-(Segnali che indicano l’entrata o l’uscita da un centro abitato)
-
+Questo alinea sarà redatto come segue: «Il segnale E, 6a può essere impiegato e
+ripetuto per indicare l’approssimarsi dell’inizio di una strada dove le norme della
+circolazione sono le stesse di quelle di un’autostrada. Ogni segnale così installato
+porta indicata la distanza tra il suo punto d’installazione e il principio della strada
+dove le norme di circolazione sono le stesse di quelle di un’autostrada, o sulla parte
+inferiore oppure in un pannello aggiuntivo H, 1 descritto nella sezione H
+dell’allegato 1 della Convenzione.»
+Paragrafo 7 (Segnali che indicano l’entrata o l’uscita da un centro abitato)
 Questo paragrafo sarà redatto come segue:
-«a) Il segnale che indica l’entrata di un centro abitato reca il nome del centro abitato o il simbolo che rappresenta la sagoma di un centro abitato oppure
+«a) Il segnale che indica l’entrata di un centro abitato reca il nome del centro
+abitato o il simbolo che rappresenta la sagoma di un centro abitato oppure
 nome e simbolo.
 Le iscrizioni sono di colore scuro su fondo bianco o di colore chiaro e il bordo del segnale è di colore scuro.
 I segnali E, 7a , E, 7b e E, 7c sono esempi di segnali che indicano l’entrata di
 un centro abitato.
+14
+
+Segnaletica stradale - Acc. europeo
+
 b)
 
-Il segnale che indica l’uscita da un centro abitato è identico, tranne che è attraversato da una barra obliqua rossa oppure costituito da linee parallele rosse che vanno dall’angolo superiore destro all’angolo inferiore sinistro.
+0.741.201
+
+Il segnale che indica l’uscita da un centro abitato è identico, tranne che è
+attraversato da una barra obliqua rossa oppure costituito da linee parallele
+rosse che vanno dall’angolo superiore destro all’angolo inferiore sinistro.
 I segnali E, 8a, E, 8b e E, 8c sono esempi di segnali che indicano l’uscita da
 un centro abitato.
 In deroga alle disposizioni del paragrafo 1 dell’articolo 6 della Convenzione,
@@ -686,13 +651,6 @@ disposizioni del paragrafo 2 dell’articolo 13bis della Convenzione.»
 
 Paragrafo 10 (Passaggio pedonale)
 Il segnale E, 12b non è utilizzato
-
-15
-
-0.741.201
-
-Circolazione stradale
-
 Paragrafo 12 (Segnale «Parcheggio»)
 Il pannello quadrato menzionato al primo alinea di questo paragrafo recherà la
 lettera «P».
@@ -701,21 +659,15 @@ Alla fine del testo inserire:
 Questo paragrafo sarà redatto come segue:
 «Segnali che indicano l’entrata o l’uscita da una zona residenziale dove si applicano
 norme speciali della circolazione
-Il segnale E, 17a Zona residenziale’ sarà posto dove iniziano ad essere applicate le
+Il segnale E, 17a Zona residenziale sarà posto dove iniziano ad essere applicate le
 norme speciali, che devono essere osservate in una zona residenziale, indicate
 nell’articolo 27bis della Convenzione sulla circolazione stradale, completata
-dall’Accordo europeo. Il segnale E, 17b Fine della zona residenziale’ sarà posto dove
+dall’Accordo europeo. Il segnale E, 17b Fine della zona residenziale sarà posto dove
 cessano di essere applicate dette norme.»
 23. Ad allegato 1 –Sezione F –Sottosezione II –della Convenzione
-Paragrafo
-
-(Simbolo «Pronto soccorso»)
-
+Paragrafo (Simbolo «Pronto soccorso»)
 I simboli F, 1b e F, 1c non sono utilizzati.
-Paragrafo 2
-
-(Simboli vari)
-
+Paragrafo 2 (Simboli vari)
 Aggiungere alla fine del testo:
 «Simboli da aggiungere alla fine del presente paragrafo
 F, 14 Stazione di radiodiffusione di informazioni sulla circolazione stradale
@@ -723,20 +675,21 @@ Iscrizione su riquadro bianco: Sotto il messaggio Radio, la menzione del nome o
 dell’indicativo della stazione come anche il numero di programma possono essere
 abbreviati. Il termine Radio può anche essere ripetuto nella lingua nazionale.
 Iscrizione su fondo blu: Indicazione della frequenza e, all’occorrenza, della lunghezza d’onda dell’emittente locale.
+
+15
+
+0.741.201
+
+Circolazione stradale
+
 L’indicazione della sigla MHz o kHz oppure, per le emittenti in onde metriche, il
-codice regionale kc/s’ è lasciata all’apprezzamento delle autorità nazionali.
+codice regionale kc/s è lasciata all’apprezzamento delle autorità nazionali.
 La lunghezza d’onda può essere espressa in cifre seguite dalla lettera m (per esempio, 1500 m).
 F, 15 Gabinetti pubblici
 F, 16 Spiaggia o piscina»
 24. Ad allegato 1 –Sezione G –Sottosezione II –della Convenzione
 Paragrafo 2 (Casi particolari), alinea a)
 La barra rossa dei segnali G, 2a e G, 2b è circondata da un filetto bianco.
-16
-
-Segnaletica stradale - Acc. europeo
-
-0.741.201
-
 25. Ad allegato 1 –Sezione G –Sottosezione III –della Convenzione
 Paragrafo 1
 Il segnale G, 4c non è utilizzato.
@@ -750,17 +703,17 @@ Paragrafo 3
 La barra rossa del segnale G, 13 è circondata da un filetto bianco.
 27. Ad allegato 1 –Sezione H –della Convenzione
 «Paragrafo integrativo da inserire immediatamente dopo il paragrafo 1
-Questo paragrafo sarà redatto come segue:
-Il fondo dei pannelli aggiuntivi deve preferibilmente corrispondere al fondo dei
-singoli gruppi di segnali insieme ai quali sono utilizzati.’»
+Questo paragrafo sarà redatto come segue: Il fondo dei pannelli aggiuntivi deve
+preferibilmente corrispondere al fondo dei singoli gruppi di segnali insieme ai quali
+sono utilizzati.»
 
-17
+16
 
 0.741.201
 
-Circolazione stradale
+Segnaletica stradale - Acc. europeo
 
-Annesso -- Appendice5
+Annesso – Appendice5
 C, 3m
 
 Divieto di transito ai veicoli che trasportano più di una certa quantità di prodotti
@@ -772,36 +725,36 @@ natura tale da inquinare le acque
 
 E, 17a
 
+F 14
 5
 
-18
-
 E, 17b
-
-Aggiornato giusta gli emendamenti entrati in vigore il 27 nov. 1995 (RU 1997 1368).
-
-0.741.201
-
-Segnaletica stradale - Acc. europeo
-
-F 14
 
 F 15
 
 F 16
 
-Legenda dei colori
-= rosso
-= blu
-= arancione
+Aggiornato giusta gli emendamenti entrati in vigore il 27 nov. 1995 (RU 1997 1368).
 
-19
+17
 
 0.741.201
 
 Circolazione stradale
 
-Campo d'applicazione dell'accordo il 15 giugno 2004
+Legenda dei colori
+
+= rosso
+= blu
+= arancione
+
+18
+
+0.741.201
+
+Segnaletica stradale - Acc. europeo
+
+Campo d’applicazione dell’Accordo il 15 giugno 2004
 Stati partecipanti
 
 Ratifica
@@ -864,6 +817,8 @@ Ungheria*
 11 dicembre
 30 dicembre
 16 marzo
+
+*
 
 Entrata in vigore
 
@@ -951,16 +906,18 @@ Entrata in vigore
 1979
 1979
 
-* Riserve e dichiarazioni, vedi qui appresso
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francesi e inglesi si possono consultare sul Sito Internet dell’Organizzazione
-delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
+nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet
+dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ od ottenere presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
+3003 Berna.
 
-20
-
-Segnaletica stradale - Acc. europeo
+19
 
 0.741.201
+
+Circolazione stradale
 
 Riserve e dichiarazioni
 Svizzera
@@ -976,10 +933,4 @@ La Svizzera si riserva il diritto di prevedere, nell’ambito della legislazione
 il sistema tricolore per i segnali luminosi destinati ai pedoni, conformemente
 all’articolo 24 paragrafo 2 della convenzione.
 
-21
-
-0.741.201
-
-22
-
-Circolazione stradale
+20
