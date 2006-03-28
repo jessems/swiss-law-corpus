@@ -4,26 +4,25 @@ sr: "0.975.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/982_1022_938"
 title: "Convenzione del 18 marzo 1965 per la composizione delle controversie relative agli investimenti fra Stati e cittadini d'altri Stati"
 lang: "it"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20030827/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20030827-it-pdf-a.pdf"
+version: "2006-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/982_1022_938/20060329/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-982_1022_938-20060329-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
+0.975.2
+
 Convenzione
 per la composizione delle controversie relative
 agli investimenti fra Stati e cittadini d’altri Stati
-
-0.975.2
-
 Conchiusa a Washington il 18 marzo 1965
 Firmata dalla Svizzera il 22 settembre 1967
 Approvata dall’Assemblea federale il 12 marzo 19682
 Deposito dell’istrumento di ratificazione da parte della Svizzera: 15 maggio 1968
 Data dell’entrata in vigore per la Svizzera: 14 giugno 1968
 
-(Stato 16 settembre 2003)
+(Stato 11 luglio 2006)
 
 Preambolo
 Gli Stati contraenti
@@ -42,11 +41,11 @@ quanto abbia ratificato, accettato od approvata la presente Convenzione, è cons
 hanno convenuto le seguenti disposizioni:
 
 RU 1968 938; FF 1967 II 1085
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’edizione francese della
 presente Raccolta.
 2
 RU 1968 937
-1
 
 1
 
@@ -60,8 +59,7 @@ relative agli investimenti
 Sezione 1
 Istituzione e organizzazione
 Art. 1
-1) Giusta la presente Convenzione, è istituito un Ufficio internazionale per la
-composizione delle controversie relative agli investimenti (appresso Ufficio).
+1) Giusta la presente Convenzione, è istituito un Ufficio internazionale per la composizione delle controversie relative agli investimenti (appresso Ufficio).
 2) L’Ufficio ha lo scopo d’elargire, conformemente alle disposizioni della presente
 Convenzione, i mezzi di conciliazione e d’arbitrato necessari alla composizione
 delle controversie relative agli investimenti, che oppongono gli Stati contraenti a
@@ -78,12 +76,10 @@ compila un elenco dei conciliatori ed uno degli arbitri.
 Sezione 2
 Del Consiglio amministrativo
 Art. 4
-1) Il Consiglio amministrativo comprende un rappresentante di ogni Stato
-contraente. Un supplente può fungere da rappresentante se quest’ultimo è assente da
-una riunione o è impedito.
+1) Il Consiglio amministrativo comprende un rappresentante di ogni Stato contraente. Un supplente può fungere da rappresentante se quest’ultimo è assente da una
+riunione o è impedito.
 2) Salvo diversa disposizione, il governatore e il governatore supplente della Banca,
-designati da uno Stato contraente, assumono d’ufficio le rispettive funzioni di
-rappresentante e di supplente.
+designati da uno Stato contraente, assumono d’ufficio le rispettive funzioni di rappresentante e di supplente.
 Art. 5
 Il Presidente della Banca è, d’ufficio, Presidente del Consiglio amministrativo
 (appresso Presidente) senza tuttavia avere diritto di voto. Se assente od impedito
@@ -98,16 +94,14 @@ e cittadini d’altri Stati
 0.975.2
 
 Art. 6
-1) Senza pregiudicare competenze attribuitele giusta le altre disposizioni della
-presente Convenzione, il Consiglio amministrativo:
+1) Senza pregiudicare competenze attribuitele giusta le altre disposizioni della presente Convenzione, il Consiglio amministrativo:
 a.
 
 adotta il regolamento amministrativo e quello finanziario dell’Ufficio;
 
 b.
 
-adotta l’ordinamento procedurale relativo all’introduzione di istanze di
-conciliazione e d’arbitrato;
+adotta l’ordinamento procedurale relativo all’introduzione di istanze di conciliazione e d’arbitrato;
 
 c.
 
@@ -139,8 +133,8 @@ esso reputi necessaria.
 3) Il Consiglio amministrativo esercita pure ogni altra funzione che esso giudichi
 necessaria per l’esecuzione della presente Convenzione.
 Art. 7
-1) Il Consiglio amministrativo tiene una sessione annuale e altre se, decise dal
-Consiglio stesso, oppure convocate dal Presidente o dal Segretario generale su richiesta d’almeno cinque membri del Consiglio.
+1) Il Consiglio amministrativo tiene una sessione annuale e altre se, decise dal Consiglio stesso, oppure convocate dal Presidente o dal Segretario generale su richiesta
+d’almeno cinque membri del Consiglio.
 2) Ogni membro del Consiglio amministrativo dispone di un voto e, salvo disposizioni contrarie della presente Convenzione, il Consiglio decide alla maggioranza dei
 voti emessi.
 3) In ogni sessione del Consiglio amministrativo il quorum è rappresentato dalla
@@ -151,7 +145,6 @@ corrispondenza. Detto voto è valido se la maggioranza dei membri del Consiglio 
 ha preso parte nei termini fissati dalla sopraccitata procedura.
 Art. 8
 Le funzioni di membro del Consiglio amministrativo e di Presidente non sono rimunerate dall’Ufficio.
-
 3
 
 0.975.2
@@ -164,9 +157,11 @@ Art. 9
 Il Segretariato è composto di un Segretario generale, di uno o più Segretari generali
 aggiunti e del personale.
 Art. 10
-1) Il Segretario generale ed i Segretari generali aggiunti sono eletti, su presentazione del Presidente, dal Consiglio amministrativo, alla maggioranza dei due terzi
-dei membri, per un periodo non superiore ai sei anni e sono rieleggibili. Il Presidente, dopo aver consultato i membri del Consiglio amministrativo, presenta uno o
-più candidati per ogni funzione.
+1) Il Segretario generale ed i Segretari generali aggiunti sono eletti, su presentazione
+del Presidente, dal Consiglio amministrativo, alla maggioranza dei due terzi dei
+membri, per un periodo non superiore ai sei anni e sono rieleggibili. Il Presidente,
+dopo aver consultato i membri del Consiglio amministrativo, presenta uno o più
+candidati per ogni funzione.
 2) Le funzioni di Segretario generale e di Segretario generale aggiunto sono incompatibili con l’esercizio di qualsiasi funzione politica. Salvo deroga concessa dal
 Consiglio amministrativo, il Segretario generale ed i Segretari generali aggiunti non
 possono esercitare altri impieghi o svolgere altre attività professionali.
@@ -175,8 +170,7 @@ vacante, il Segretario generale aggiunto ne assume le funzioni. Per più Segreta
 generali aggiunti, il Consiglio amministrativo determina a priori l’ordine di supplenza o successione.
 Art. 11
 Il Segretario generale è il rappresentante legale dell’Ufficio, lo dirige, risponde
-dell’amministrazione e dell’assunzione del personale conformemente alle disposizioni della presente Convenzione ed ai regolamenti adottati dal Consiglio amministrativo. Esso svolge la funzione di cancelliere ed autentica le sentenze arbitrali
-giusta la presente Convenzione certificandone le copie.
+dell’amministrazione e dell’assunzione del personale conformemente alle disposizioni della presente Convenzione ed ai regolamenti adottati dal Consiglio amministrativo. Esso svolge la funzione di cancelliere ed autentica le sentenze arbitrali giusta la presente Convenzione certificandone le copie.
 
 Sezione 4
 Degli elenchi
@@ -185,8 +179,7 @@ L’elenco dei conciliatori e quello degli arbitri sono composti di persone qual
 designate come sotto, che hanno accettato di figurare su detti elenchi.
 Art. 13
 1) Ogni Stato contraente può designare, per ogni elenco, quattro persone non necessariamente suoi cittadini.
-2) Il Presidente ha la facoltà di designare, per ogni elenco, dieci persone. Tra le
-persone di un medesimo elenco non devono essercene di ugual cittadinanza.
+2) Il Presidente ha la facoltà di designare, per ogni elenco, dieci persone. Tra le persone di un medesimo elenco non devono essercene di ugual cittadinanza.
 4
 
 Composizione delle controversie relative agli investimenti fra Stati
@@ -208,10 +201,9 @@ mandato.
 3) Le persone menzionate negli elenchi sono cancellate solo all’atto della designazione del rispettivo successore.
 Art. 16
 1) Una persona può figurare contemporaneamente sui due elenchi.
-2) Se una persona è designata, per figurare sullo stesso elenco, da diversi Stati
-contraenti, o da uno di essi e dal Presidente, essa è considerata designata
-dall’autorità che l’ha presentata per prima; tuttavia se tale persona è cittadino di uno
-Stato che ha concorso alla sua designazione essa è reputata nominata da detto Stato.
+2) Se una persona è designata, per figurare sullo stesso elenco, da diversi Stati contraenti, o da uno di essi e dal Presidente, essa è considerata designata dall’autorità
+che l’ha presentata per prima; tuttavia se tale persona è cittadino di uno Stato che ha
+concorso alla sua designazione essa è reputata nominata da detto Stato.
 3) Ogni designazione dev’essere notificata al Segretario generale e entra in vigore
 alla data di ricezione della notifica.
 
@@ -247,14 +239,14 @@ c.
 comparire in giudizio.
 
 Art. 19
-L’Ufficio, per poter compiere le sue funzioni, gode, sul territorio di ogni Stato
-contraente, delle immunità e dei privilegi definiti nella presente Sezione.
+L’Ufficio, per poter compiere le sue funzioni, gode, sul territorio di ogni Stato contraente, delle immunità e dei privilegi definiti nella presente Sezione.
 Art. 20
 L’Ufficio, nonché i suoi averi e beni, non possono essere oggetto di alcuna azione
 giudiziaria, tranne se esso rinuncia all’immunità.
 Art. 21
-Il Presente, i membri del Consiglio amministrativo, le persone che operano in
-qualità di conciliatori, arbitri o membri del Comitato previsto all’articolo 52, capoverso 3), come pure i funzionari e gli impiegati del Segretariato:
+Il Presente, i membri del Consiglio amministrativo, le persone che operano in qualità
+di conciliatori, arbitri o membri del Comitato previsto all’articolo 52, capoverso 3),
+come pure i funzionari e gli impiegati del Segretariato:
 a.
 
 non possono essere perseguiti per atti da essi compiuti nell’esercizio delle
@@ -263,17 +255,14 @@ loro funzioni tranne se l’Ufficio tolga loro l’immunità;
 b.
 
 beneficiano, allorquando non sono cittadini dello Stato ove esercitano le loro
-funzioni, delle stesse immunità e facilitazioni che gli Stati contraenti accordano ai rappresentanti, funzionari e impiegati di pari rango di altri Stati
-contraenti, segnatamente, per quanto riguarda l’immigrazione, la notifica
-degli stranieri, gli obblighi militari o analoghe prestazioni come pure le
-mutazioni e i trasferimenti.
+funzioni, delle stesse immunità e facilitazioni che gli Stati contraenti accordano ai rappresentanti, funzionari e impiegati di pari rango di altri Stati contraenti, segnatamente, per quanto riguarda l’immigrazione, la notifica degli
+stranieri, gli obblighi militari o analoghe prestazioni come pure le mutazioni
+e i trasferimenti.
 
 Art. 22
 Le disposizioni dell’articolo 21 sono applicabili alle persone che partecipano alle
 istanze oggetto della presente Convenzione in qualità di Parti in causa, d’agenti, di
-consiglieri, d’avvocati, di testimoni o di periti; tuttavia la lettera b è applicabile
-soltanto ai trasferimenti ed al soggiorno di dette persone nel Paese ove ha luogo la
-procedura.
+consiglieri, d’avvocati, di testimoni o di periti; tuttavia la lettera b è applicabile soltanto ai trasferimenti ed al soggiorno di dette persone nel Paese ove ha luogo la procedura.
 
 6
 
@@ -302,42 +291,42 @@ indennità.
 Capitolo II
 Della competenza dell’Ufficio
 Art. 25
-1) Nell’ambito delle competenze dell’Ufficio rientrano le controversie d’ordine
-giuridico fra uno Stato contraente (od una collettività pubblica od un ente da esso
+1) Nell’ambito delle competenze dell’Ufficio rientrano le controversie d’ordine giuridico fra uno Stato contraente (od una collettività pubblica od un ente da esso
 dipendente e all’uopo designato) ed un cittadino di un altro Stato contraente in relazione diretta con un investimento, sottoposte all’Ufficio col consenso scritto delle
 Parti. Il consenso di cui sopra non può essere ritirato unilateralmente.
 2) «Cittadino d’un altro Stato contraente» indica:
 a.
 
-Tutte le persone fisiche che possiedono la nazionalità di uno Stato
-contraente che non sia Parte nella controversia alla data in cui le Parti hanno
-convenuto di sottoporre la controversia alla procedura di conciliazione o
-d’arbitrato oppure alla data in cui la richiesta è stata registrata conformemente all’articolo 28, capoverso 3) o 36, capoverso 3, eccettuate quelle
-persone che, in una qualsiasi di tali date, sono ugualmente in possesso della
+Tutte le persone fisiche che possiedono la nazionalità di uno Stato contraente
+che non sia Parte nella controversia alla data in cui le Parti hanno convenuto
+di sottoporre la controversia alla procedura di conciliazione o d’arbitrato
+oppure alla data in cui la richiesta è stata registrata conformemente
+all’articolo 28, capoverso 3) o 36, capoverso 3, eccettuate quelle persone
+che, in una qualsiasi di tali date, sono ugualmente in possesso della
 nazionalità dello Stato contraente Parte nella controversia;
 
 b.
 
-Tutte le persone giuridiche che possiedono la nazionalità di uno Stato
-contraente, che non sia Parte nella controversia, alla data in cui le Parti
-hanno convenuto di sottoporre la controversia alla procedura di conciliazio7
+Tutte le persone giuridiche che possiedono la nazionalità di uno Stato contraente, che non sia Parte nella controversia, alla data in cui le Parti hanno
+convenuto di sottoporre la controversia alla procedura di conciliazione o
+7
 
 0.975.2
 
 Cooperazione economica e tecnica
 
-ne o d’arbitrato, come pure tutte le persone giuridiche aventi la nazionalità
-dello Stato contraente, Parte nella controversia alla data di cui sopra, ma che
-le Parti hanno convenuto, ai sensi della presente Convenzione, di considerare nazionali d’un altro Stato contraente, in ragione del controllo esercitato su
-di essi da interessi esteri.
-3) Il consenso dato da una collettività pubblica o da un ente dipendente da uno
-Stato contraente è subordinato all’approvazione di detto Stato, salvo se quest’ultimo
+d’arbitrato, come pure tutte le persone giuridiche aventi la nazionalità dello
+Stato contraente, Parte nella controversia alla data di cui sopra, ma che le
+Parti hanno convenuto, ai sensi della presente Convenzione, di considerare
+nazionali d’un altro Stato contraente, in ragione del controllo esercitato su di
+essi da interessi esteri.
+3) Il consenso dato da una collettività pubblica o da un ente dipendente da uno Stato
+contraente è subordinato all’approvazione di detto Stato, salvo se quest’ultimo
 comunichi all’Ufficio che l’approvazione di cui sopra non è necessaria.
 4) Ogni Stato contraente ha la facoltà, al momento della ratifica, dell’accettazione o
 dell’approvazione della Convenzione oppure ad una data ulteriore, di portare a
 conoscenza dell’Ufficio la o le categorie di controversie da esso giudicate sottoponibili alla competenza dell’Ufficio. Il Segretario generale ne dà immediata notizia a
-tutti gli altri Stati contraenti. Detta notifica non costituisce il consenso di cui al
-capoverso 1).
+tutti gli altri Stati contraenti. Detta notifica non costituisce il consenso di cui al capoverso 1).
 Art. 26
 Il consenso delle Parti alla procedura d’arbitrato, giusta la presente Convenzione, è,
 salvo contraria indicazione, presunzione di rinuncia ad ogni altra forma di ricorso.
@@ -369,8 +358,7 @@ e cittadini d’altri Stati
 0.975.2
 
 2) La richiesta deve contenere informazioni circa l’oggetto della controversia,
-l’identità delle Parti e il rispettivo consenso a procedere conformemente all’ordinamento procedurale attinente all’introduzione delle istanze di conciliazione e
-d’arbitrato.
+l’identità delle Parti e il rispettivo consenso a procedere conformemente all’ordinamento procedurale attinente all’introduzione delle istanze di conciliazione e d’arbitrato.
 3) Il Segretario generale deve registrare la richiesta salvo che, giusta le informazioni
 contenute nella domanda, giudichi l’Ufficio manifestamente incompetente a regolare
 la vertenza. Egli deve immediatamente notificare alle Parti il rifiuto o l’avvenuta
@@ -395,9 +383,9 @@ eletto di comune accordo fra le Parti.
 
 Art. 30
 Se entro 90 giorni dalla notifica della registrazione della richiesta, conformemente
-all’articolo 28, capoverso 3), da parte del Segretario generale oppure entro un
-qualsiasi altro termine stabilito dalle Parti, la Commissione non è costituita, il Presidente, a richiesta della Parte più diligente, e, se possibile, dopo aver consultato le
-Parti, nomina il conciliatore od i conciliatori non ancora designati.
+all’articolo 28, capoverso 3), da parte del Segretario generale oppure entro un qualsiasi altro termine stabilito dalle Parti, la Commissione non è costituita, il Presidente,
+a richiesta della Parte più diligente, e, se possibile, dopo aver consultato le Parti,
+nomina il conciliatore od i conciliatori non ancora designati.
 Art. 31
 1) I conciliatori possono essere scelti fuori dall’elenco dei conciliatori, salvo nel
 caso di nomina da parte del Presidente giusta l’articolo 30.
@@ -416,13 +404,12 @@ Art. 32
 1) La Commissione risolve circa la propria competenza.
 2) Qualsiasi contestazione, sollevata da una Parte e fondata sulla motivazione che la
 controversia non compete all’Ufficio oppure, per altre ragioni, alla Commissione,
-deve essere esaminata da quest’ultima che decide se la contestazione va trattata
-preliminarmente o assieme alla questione principale.
+deve essere esaminata da quest’ultima che decide se la contestazione va trattata preliminarmente o assieme alla questione principale.
 Art. 33
 Ogni procedura di conciliazione è condotta conformemente alle disposizioni della
 presente Sezione e, salvo avviso contrario delle Parti, al Regolamento di conciliazione in vigore alla data in cui esse hanno consentito di ricorrere a tale procedura.
-Nel caso si verifichi un problema procedurale non contemplato dalla presente
-Sezione o dal Regolamento di conciliazione o da qualsiasi altro ordinamento adottato dalle Parti, esso è giudicato dalla Commissione.
+Nel caso si verifichi un problema procedurale non contemplato dalla presente Sezione o dal Regolamento di conciliazione o da qualsiasi altro ordinamento adottato
+dalle Parti, esso è giudicato dalla Commissione.
 Art. 34
 1) La Commissione ha lo scopo di chiarire i punti litigiosi fra le Parti e deve procedere in modo tale da renderli mutualmente accettabili. A questo fine, la Commissione può, in un qualsiasi stadio della procedura ed a più riprese, raccomandare alle
 Parti un certo modo di comporre la vertenza. Quest’ultime devono collaborare in
@@ -431,13 +418,14 @@ devono tener altamente conto delle sue raccomandazioni.
 2) Se le Parti giungono ad un accordo, la Commissione redige un processo verbale
 menzionando i punti litigiosi e prendendo atto dell’avvenuto accordo fra le Parti. Se
 in un qualsiasi stadio della procedura, la Commissione è dell’avviso che non esiste
-alcuna possibilità d’accordo fra le Parti, essa chiude la procedura e redige un
-processo verbale dove è constatato che la controversia è stata sottoposta alla procedura di conciliazione e che le Parti non sono riuscite ad accordarsi. Se una delle
-Parti è assente dalla procedura o si astiene, la Commissione chiude il procedimento
-e redige un processo verbale.
+alcuna possibilità d’accordo fra le Parti, essa chiude la procedura e redige un processo verbale dove è constatato che la controversia è stata sottoposta alla procedura
+di conciliazione e che le Parti non sono riuscite ad accordarsi. Se una delle Parti è
+assente dalla procedura o si astiene, la Commissione chiude il procedimento e redige
+un processo verbale.
 Art. 35
-Salvo contraria disposizione fra le Parti, nessuna di esse può, in occasione di
-un’altra procedura arbitrale, giudiziaria o d’altro genere, invocare le opinioni espresse, le dichiarazioni o le offerte di composizione che abbia ricevuto dalla controparte
+Salvo contraria disposizione fra le Parti, nessuna di esse può, in occasione di un’altra
+procedura arbitrale, giudiziaria o d’altro genere, invocare le opinioni espresse, le
+dichiarazioni o le offerte di composizione che abbia ricevuto dalla controparte
 durante lo svolgimento della procedura come pure il processo verbale e le raccomandazioni della Commissione.
 
 10
@@ -495,8 +483,9 @@ Cooperazione economica e tecnica
 
 Art. 39
 Gli arbitri, componenti della maggioranza, devono essere cittadini di Stati diversi da
-quello contraente che è Parte nella controversia e da quello contraente il cui cittadino è Parte della controversia; tuttavia questa disposizione non si applica se le
-Parti, di comune intesa designano l’arbitro unico o ciascuno dei membri del Tribunale.
+quello contraente che è Parte nella controversia e da quello contraente il cui cittadino
+è Parte della controversia; tuttavia questa disposizione non si applica se le Parti, di
+comune intesa designano l’arbitro unico o ciascuno dei membri del Tribunale.
 Art. 40
 1) Gli arbitri, se non sono nominati dal Presidente giusta l’articolo 38, possono
 essere scelti fuori dall’elenco degli arbitri.
@@ -542,12 +531,10 @@ in qualsiasi altro regolamento adottato dalle Parti, il Tribunale la risolve.
 Art. 45
 1) Se una delle Parti non compare in giudizio o non fa valere i propri diritti ciò non
 significa ch’essa approvi le pretese dell’altra Parte.
-2) Se una delle Parti, in un qualsiasi momento della procedura non compare in
-giudizio o non fa valere i propri diritti, l’altra Parte può chiedere al Tribunale di
-trattare le conclusioni sottopostegli e di pronunciare la sentenza. Il Tribunale, nel
-notificare la richiesta alla Parte in mora, deve concederle un congruo termine prima
-di pronunciare la sentenza a meno che esso sia convinto che la Parte in questione
-non ha l’intenzione di comparire o di far valere i propri diritti.
+2) Se una delle Parti, in un qualsiasi momento della procedura non compare in giudizio o non fa valere i propri diritti, l’altra Parte può chiedere al Tribunale di trattare
+le conclusioni sottopostegli e di pronunciare la sentenza. Il Tribunale, nel notificare
+la richiesta alla Parte in mora, deve concederle un congruo termine prima di pronunciare la sentenza a meno che esso sia convinto che la Parte in questione non ha
+l’intenzione di comparire o di far valere i propri diritti.
 Art. 46
 Salvo altro accordo fra le Parti, il Tribunale deve, a richiesta di una di esse, statuire
 su tutte le domande incidentali, addizionali o riconvenzionali riferentesi direttamente all’oggetto della controversia, alla condizione che il consenso delle Parti si
@@ -565,9 +552,6 @@ Art. 48
 l’hanno votata.
 3) La sentenza deve essere motivata e deve trattare tutte le conclusioni sottoposte al
 Tribunale.
-4) Ogni membro del Tribunale può allegare alla sentenza sia il parere personale –
-rispondente o meno a quello della maggioranza – sia la menzione della propria
-disapprovazione.
 
 13
 
@@ -575,11 +559,14 @@ disapprovazione.
 
 Cooperazione economica e tecnica
 
+4) Ogni membro del Tribunale può allegare alla sentenza sia il parere personale –
+rispondente o meno a quello della maggioranza – sia la menzione della propria
+disapprovazione.
 5) L’Ufficio non pubblica nessuna sentenza senza il consenso delle Parti.
 Art. 49
 1) Il Segretario generale invia senz’indugio alle Parti copie certificate conformi
-della sentenza. Quest’ultima è da ritenersi pronunciata il giorno in cui sono inviate
-le copie in questione.
+della sentenza. Quest’ultima è da ritenersi pronunciata il giorno in cui sono inviate le
+copie in questione.
 2) Il Tribunale, su richiesta di una delle Parti, presentata nel termine di 45 giorni
 dalla sentenza, può, dopo averlo notificato all’altra Parte, statuire su qualsiasi
 questione in cui avesse omesso di pronunciarsi e correggere eventuali errori
@@ -608,11 +595,7 @@ nuovo e, in ogni caso, entro tre anni dalla data della sentenza.
 3) Ove sia possibile, la domanda è sottoposta al Tribunale che ha pronunciato la
 sentenza; altrimenti va costituito un nuovo Tribunale conformemente alla Sezione 2
 del presente capitolo.
-4) Il Tribunale, qualora ritenga che le circostanze lo esigono, può decidere di
-sospendere l’esecuzione della sentenza fin che esso si sia pronunciato sulla domanda
-di revisione. Se la Parte ricorrente chiede anche la sospensione dell’esecuzione,
-quest’ultima è temporaneamente concessa fin che il Tribunale si sia pronunciato su
-tale richiesta.
+
 14
 
 Composizione delle controversie relative agli investimenti fra Stati
@@ -620,6 +603,11 @@ e cittadini d’altri Stati
 
 0.975.2
 
+4) Il Tribunale, qualora ritenga che le circostanze lo esigono, può decidere di
+sospendere l’esecuzione della sentenza fin che esso si sia pronunciato sulla domanda
+di revisione. Se la Parte ricorrente chiede anche la sospensione dell’esecuzione,
+quest’ultima è temporaneamente concessa fin che il Tribunale si sia pronunciato su
+tale richiesta.
 Art. 52
 1) Ciascuna Parte può chiedere, per scritto, al Segretario generale l’annullamento
 della sentenza per uno qualsiasi dei motivi seguenti:
@@ -643,34 +631,22 @@ e.
 
 infondatezza.
 
-2) La richiesta deve essere formulata nei 120 giorni successivi alla data della
-sentenza a meno che non si tratti d’un annullamento per causa di corruzione nel qual
-caso la domanda va presentata nei 120 giorni successivi alla data in cui è stata
-scoperta la corruzione e, in ogni caso, entro tre anni a contare dalla data della
-sentenza.
+2) La richiesta deve essere formulata nei 120 giorni successivi alla data della sentenza a meno che non si tratti d’un annullamento per causa di corruzione nel qual
+caso la domanda va presentata nei 120 giorni successivi alla data in cui è stata scoperta la corruzione e, in ogni caso, entro tre anni a contare dalla data della sentenza.
 3) Ricevuta la domanda, il Presidente nomina immediatamente un Comitato ad hoc
-di tre membri scegliendoli nell’elenco degli arbitri. I membri del comitato non
-possono essere scelti fra quelli del Tribunale che ha pronunciato la sentenza né
-possedere la medesima cittadinanza di uno di questi ultimi né quella d’uno Stato
-Parte della controversia o dello Stato il cui cittadino è parte della controversia e
-tantomeno essere stati designati nell’elenco degli arbitri da uno degli Stati in
-questione o aver svolto le funzioni di conciliatore nell’affare in questione. Il Comitato ha la facoltà d’annullare la sentenza completamente o parzialmente per uno dei
-motivi menzionati nel capoverso 1).
+di tre membri scegliendoli nell’elenco degli arbitri. I membri del comitato non possono essere scelti fra quelli del Tribunale che ha pronunciato la sentenza né possedere la medesima cittadinanza di uno di questi ultimi né quella d’uno Stato Parte
+della controversia o dello Stato il cui cittadino è parte della controversia e tantomeno
+essere stati designati nell’elenco degli arbitri da uno degli Stati in questione o aver
+svolto le funzioni di conciliatore nell’affare in questione. Il Comitato ha la facoltà
+d’annullare la sentenza completamente o parzialmente per uno dei motivi menzionati
+nel capoverso 1).
 4) Le disposizioni degli articoli da 41 a 45, 48, 49, 53 e 54 come anche dei capitoli
 VI e VII s’applicano mutatis mutandis alla procedura davanti al Comitato.
-5) Il Comitato, qualora ritenga che circostanze lo esigano, può decidere di sospendere l’esecuzione della sentenza finché si sia pronunciato sulla domanda
-d’annullamento. Se la parte ricorrente chiede anche la sospensione dell’esecuzione,
+5) Il Comitato, qualora ritenga che circostanze lo esigano, può decidere di sospendere l’esecuzione della sentenza finché si sia pronunciato sulla domanda d’annullamento. Se la parte ricorrente chiede anche la sospensione dell’esecuzione,
 quest’ultima è temporaneamente concessa fin che il Comitato si sia pronunciato su
 tale richiesta.
 6) Se la sentenza è annullata, la controversia è sottoposta, su domanda della Parte
-più diligente, a un nuovo Tribunale costituito conformemente alla Sezione 2 del
-presente capitolo.
-
-Sezione 6
-Del riconoscimento e dell’esecuzione della sentenza
-Art. 53
-1) La sentenza è vincolante per le Parti e non può essere oggetto di ricorso o
-reclamo salvo quelli previsti nella presente Convenzione. Ciascuna Parte deve dare
+più diligente, a un nuovo Tribunale costituito conformemente alla Sezione 2 del presente capitolo.
 
 15
 
@@ -678,20 +654,28 @@ reclamo salvo quelli previsti nella presente Convenzione. Ciascuna Parte deve da
 
 Cooperazione economica e tecnica
 
+Sezione 6
+Del riconoscimento e dell’esecuzione della sentenza
+Art. 53
+1) La sentenza è vincolante per le Parti e non può essere oggetto di ricorso o
+reclamo salvo quelli previsti nella presente Convenzione. Ciascuna Parte deve dare
 effetto alla sentenza nei termini stabiliti a meno che l’esecuzione non sia stata sospesa in virtù di disposizioni della presente Convenzione.
 2) Giusta la presente Sezione, una «sentenza» include ogni decisione concernente
 l’interpretazione, la revisione o l’annullamento della sentenza pronunciata secondo
 gli articoli 50, 51 o 52.
 Art. 54
 1) Ciascuno Stato contraente riconosce vincolanti le sentenze pronunciate secondo
-la presente Convenzione e assicura, sul proprio territorio, l’esecuzione degli obblighi pecuniari imposti nella sentenza come se si trattasse d’un giudizio definitivo
-d’un tribunale dello Stato in questione. Uno Stato contraente che abbia una Costituzione federale può affidare l’esecuzione della sentenza ai Tribunali federali e prevedere che quest’ultimi la considerino come una sentenza definitiva dei Tribunali
-d’uno degli Stati confederati.
+la presente Convenzione e assicura, sul proprio territorio, l’esecuzione degli obblighi
+pecuniari imposti nella sentenza come se si trattasse d’un giudizio definitivo d’un
+tribunale dello Stato in questione. Uno Stato contraente che abbia una Costituzione
+federale può affidare l’esecuzione della sentenza ai Tribunali federali e prevedere
+che quest’ultimi la considerino come una sentenza definitiva dei Tribunali d’uno
+degli Stati confederati.
 2) Per ottenere il riconoscimento e l’esecuzione d’una sentenza sul territorio d’uno
 Stato contraente, la Parte interessata deve presentarne copia, certificata conforme dal
-Segretario generale, al Tribunale competente o ad altra autorità che lo Stato
-contraente in questione ha designato in proposito. Ciascuno Stato contraente comunica al Segretario generale il Tribunale competente o l’autorità che esso ha designato
-per tale scopo e lo aggiorna su eventuali mutazioni.
+Segretario generale, al Tribunale competente o ad altra autorità che lo Stato contraente in questione ha designato in proposito. Ciascuno Stato contraente comunica
+al Segretario generale il Tribunale competente o l’autorità che esso ha designato per
+tale scopo e lo aggiorna su eventuali mutazioni.
 3) Negli Stati sul cui territorio si cerca di procedere, l’esecuzione è disciplinata
 dalla legislazione, ivi in vigore, concernente l’esecuzione delle sentenze.
 Art. 55
@@ -705,12 +689,6 @@ Art. 56
 1) Una volta costituiti Commissione o Tribunale e avviate le procedure, la loro
 composizione non può più essere modificata. Tuttavia, in caso di decesso, incapacità
 o dimissione d’un conciliatore o d’un arbitro, è provveduto alla vacanza conformemente alle disposizioni del capitolo III, Sezione 2 o del capitolo IV, Sezione 2.
-2) Ogni membro d’una Commissione o d’un Tribunale deve portare a termine il
-mandato anche se il suo nome non è più contenuto nell’elenco.
-3) Se un conciliatore o un arbitro designato da una Parte dimissiona senza il
-consenso della Commissione, rispettivamente del Tribunale, il Presidente provvede
-alla vacanza designando un sostituto dall’elenco pertinente.
-
 16
 
 Composizione delle controversie relative agli investimenti fra Stati
@@ -718,6 +696,10 @@ e cittadini d’altri Stati
 
 0.975.2
 
+2) Ogni membro d’una Commissione o d’un Tribunale deve portare a termine il
+mandato anche se il suo nome non è più contenuto nell’elenco.
+3) Se un conciliatore o un arbitro designato da una Parte dimissiona senza il consenso della Commissione, rispettivamente del Tribunale, il Presidente provvede alla
+vacanza designando un sostituto dall’elenco pertinente.
 Art. 57
 Una Parte può chiedere alla Commissione o al Tribunale la ricusazione di uno dei
 membri per qualsiasi motivo comportante la manifesta menomazione delle qualità di
@@ -725,11 +707,8 @@ cui nell’articolo 14, capoverso 1). Inoltre, in una procedura arbitrale, una P
 chiedere la ricusazione d’un arbitro se quest’ultimo non adempie alle condizioni
 stabilite nella Sezione 2 del capitolo IV per la nomina in un Tribunale arbitrale.
 Art. 58
-Gli altri membri della Commissione o, rispettivamente, del Tribunale, si pronunciano in merito alle domande di ricusazione. In caso di parità di voti o se la
-domanda concerne un arbitro o un conciliatore unico oppure la maggioranza della
-Commissione o del Tribunale, la decisione è presa dal Presidente. Se è riconosciuta
-la fondatezza della domanda, il membro ricusato è sostituito conformemente alle
-disposizioni del capitolo III, Sezione 2 o del capitolo IV Sezione 2.
+Gli altri membri della Commissione o, rispettivamente, del Tribunale, si pronunciano in merito alle domande di ricusazione. In caso di parità di voti o se la domanda
+concerne un arbitro o un conciliatore unico oppure la maggioranza della Commissione o del Tribunale, la decisione è presa dal Presidente. Se è riconosciuta la fondatezza della domanda, il membro ricusato è sostituito conformemente alle disposizioni del capitolo III, Sezione 2 o del capitolo IV Sezione 2.
 
 Capitolo VI
 Delle spese procedurali
@@ -744,17 +723,17 @@ consultato il Segretario generale.
 Art. 61
 1) Nella procedura di conciliazione, gli onorari e le spese dei membri della Commissione e le tasse per i servizi dell’Ufficio sono ripartite ugualmente fra le Parti.
 Ciascuna Parte sopporta le altre proprie spese nate per bisogni della procedura.
-2) Nella procedura arbitrale il Tribunale stabilisce, salvo altro accordo fra le Parti,
-l’ammontare delle spese di esse nate per i bisogni della procedura, e decide le
-modalità di ripartizione e di pagamento di queste spese, degli onorari, delle spese dei
-membri del Tribunale e delle tasse per i servizi dell’Ufficio. Questa decisione è parte
-integrante della sentenza.
 
 17
 
 0.975.2
 
 Cooperazione economica e tecnica
+
+2) Nella procedura arbitrale il Tribunale stabilisce, salvo altro accordo fra le Parti,
+l’ammontare delle spese di esse nate per i bisogni della procedura, e decide le modalità di ripartizione e di pagamento di queste spese, degli onorari, delle spese dei
+membri del Tribunale e delle tasse per i servizi dell’Ufficio. Questa decisione è parte
+integrante della sentenza.
 
 Capitolo VII
 Del luogo di procedura
@@ -790,11 +769,6 @@ tenore d’ogni emendamento deve essere comunicato al Segretario generale almeno
 90 giorni prima della riunione del Consiglio amministrativo durante la quale deve
 essere esaminato l’emendamento in questione. Il Segretario generale lo trasmette a
 tutti i membri del Consiglio amministrativo.
-Art. 66
-1) Se il Consiglio amministrativo decide alla maggioranza dei due terzi del plenum,
-l’emendamento proposto è distribuito a tutti gli Stati contraenti per essere ratificato,
-accettato o approvato. L’emendamento entra in vigore 30 giorni dopo che il deposi-
-
 18
 
 Composizione delle controversie relative agli investimenti fra Stati
@@ -802,10 +776,13 @@ e cittadini d’altri Stati
 
 0.975.2
 
-tario della presente Convenzione abbia notificato agli Stati contraenti la ratificazione, accettazione o approvazione.
-2) Nessun emendamento può pregiudicare i diritti e gli obblighi d’uno Stato
-contraente, d’una collettività pubblica o d’un ente dipendente da esso o da uno dei
-suoi cittadini, fondati sulla presente Convenzione e nati dal consenso alla competenza dell’Ufficio prima dell’entrata in vigore dell’emendamento.
+Art. 66
+1) Se il Consiglio amministrativo decide alla maggioranza dei due terzi del plenum,
+l’emendamento proposto è distribuito a tutti gli Stati contraenti per essere ratificato,
+accettato o approvato. L’emendamento entra in vigore 30 giorni dopo che il depositario della presente Convenzione abbia notificato agli Stati contraenti la ratificazione, accettazione o approvazione.
+2) Nessun emendamento può pregiudicare i diritti e gli obblighi d’uno Stato contraente, d’una collettività pubblica o d’un ente dipendente da esso o da uno dei suoi
+cittadini, fondati sulla presente Convenzione e nati dal consenso alla competenza
+dell’Ufficio prima dell’entrata in vigore dell’emendamento.
 
 Capitolo X
 Disposizioni finali
@@ -822,10 +799,7 @@ Art. 69
 Ciascun Stato contraente deve prendere le misure legislative o altre che fossero
 necessarie per dare effetto, sul proprio territorio, alle disposizioni della Convenzione.
 Art. 70
-La presente Convenzione si applica a tutti i territori rappresentati sul piano internazionale da uno Stato contraente, tranne quelli che esso ha escluso mediante notificazione indirizzata al depositario della presente Convenzione nel momento della
-ratificazione, accettazione o approvazione o successivamente.
-Art. 71
-Ciascun Stato contraente può disdire la presente Convenzione mediante notificazione indirizzata al depositario. La disdetta prende effetto dopo 6 mesi dal ricevimento della notificazione.
+La presente Convenzione si applica a tutti i territori rappresentati sul piano internazionale da uno Stato contraente, tranne quelli che esso ha escluso mediante notificazione indirizzata al depositario della presente Convenzione nel momento della ratificazione, accettazione o approvazione o successivamente.
 
 19
 
@@ -833,23 +807,27 @@ Ciascun Stato contraente può disdire la presente Convenzione mediante notificaz
 
 Cooperazione economica e tecnica
 
+Art. 71
+Ciascun Stato contraente può disdire la presente Convenzione mediante notificazione indirizzata al depositario. La disdetta prende effetto dopo 6 mesi dal ricevimento della notificazione.
 Art. 72
 La notificazione giusta gli articoli 70 e 71 non può pregiudicare i diritti e gli obblighi dello Stato notificante, d’una collettività pubblica o d’un ente dipendenti da esso
-e nemmeno di un suo cittadino, fondati sulla presente Convenzione e nati dal
-consenso alla competenza dell’Ufficio dato da uno di essi prima del ricevimento
-della notificazione da parte del depositario.
+e nemmeno di un suo cittadino, fondati sulla presente Convenzione e nati dal consenso alla competenza dell’Ufficio dato da uno di essi prima del ricevimento della
+notificazione da parte del depositario.
 Art. 73
-Gli istrumenti di ratificazione, d’accettazione o d’approvazione della presente
-Convenzione nonché degli emendamenti devono essere depositati presso la Banca
-che funge da depositario della presente Convenzione. Il depositario ne trasmette
-copie certificate conformi agli Stati membri della Banca e a ogni altro Stato invitato
-a firmare la Convenzione.
+Gli istrumenti di ratificazione, d’accettazione o d’approvazione della presente Convenzione nonché degli emendamenti devono essere depositati presso la Banca che
+funge da depositario della presente Convenzione. Il depositario ne trasmette copie
+certificate conformi agli Stati membri della Banca e a ogni altro Stato invitato a firmare la Convenzione.
 Art. 74
 Il depositario registra la presente Convenzione presso il Segretariato delle Nazioni
-Unite conformemente all’articolo 102 della Carta delle Nazioni Unite e ai pertinenti
+Unite conformemente all’articolo 102 della Carta delle Nazioni Unite3 e ai pertinenti
 Regolamenti adottati dall’Assemblea generale.
 Art. 75
 Il depositario notifica a tutti gli Stati firmatari le informazioni concernenti:
+
+3
+
+20
+
 a.
 
 le firme conformemente all’articolo 67;
@@ -861,8 +839,7 @@ conformemente all’articolo 73;
 
 c.
 
-la data d’entrata in vigore della presente Convenzione conformemente
-all’articolo 68;
+la data d’entrata in vigore della presente Convenzione conformemente all’articolo 68;
 
 d.
 
@@ -876,23 +853,38 @@ f.
 
 le disdette conformemente all’articolo 71.
 
-Fatto a Washington nelle lingue inglese, spagnola e francese, i tre testi facenti parimenti fede, in un solo esemplare depositato negli archivi della Banca Internazionale
-per la Ricostruzione e lo Sviluppo che ha significato mediante firma d’accettare le
-funzioni assegnatele in virtù della presente Convenzione.
-18 marzo 1965
-(Si omettono le firme)
-
-20
-
-0.975.2
+RS 0.120
 
 Composizione delle controversie relative agli investimenti fra Stati
 e cittadini d’altri Stati
 
-Campo di applicazione della convenzione il 27 agosto 2003
+0.975.2
+
+Fatto a Washington nelle lingue inglese, spagnola e francese, i tre testi facenti parimenti fede, in un solo esemplare depositato negli archivi della Banca Internazionale
+per la Ricostruzione e lo Sviluppo che ha significato mediante firma d’accettare le
+funzioni assegnatele in virtù della presente Convenzione.
+
+Per la Banca Internazionale per la Ricostruzione e il Promovimento economico:
+(firmato) George D. Woods
+Presidente
+
+(firmato) A. Broches
+Consigliere giuridico
+
+18 marzo 1965
+
+21
+
+0.975.2
+
+Cooperazione economica e tecnica
+
+Campo d'applicazione il 29 marzo 20064
 Stati partecipanti
 
 Ratifica
+
+Entrata in vigore
 
 Afghanistan
 Albania
@@ -913,9 +905,11 @@ Benin
 Bolivia
 Bosnia e Erzegovina
 Botswana
+Brunei
 Bulgaria
 Burkina Faso
 Burundi
+Cambogia
 Camerun
 Ciad
 Cile
@@ -928,105 +922,84 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Croazia
 Côte d'Ivoire
+Croazia
 Danimarca*
 Isole Faeröer
 Ecuador
-Egitto
-El Salvador
-Emirati Arabi Uniti
-Estonia
 
 25 giugno
+1968
 15 ottobre
+1991
 21 febbraio
+1996
 8 maggio
-19 ottobre
-16 settembre
-2 maggio
-25 maggio
-18 settembre
-19 ottobre
-14 febbraio
-27 marzo
-1° novembre
-10 luglio
-27 agosto
-6 settembre
-23 giugno
-14 maggio
-15 gennaio
-13 aprile
-29 agosto
-5 novembre
-3 gennaio
-29 agosto
-24 settembre
-7 gennaio
-4 giugno
-25 novembre
-15 luglio
-7 novembre
-23 giugno
-29 aprile
-21 febbraio
-27 aprile
-22 settembre
-16 febbraio
-24 aprile
-30 ottobre
-15 gennaio
-3 maggio
-6 marzo
-23 dicembre
-23 giugno
-
-Entrata in vigore
-
-1968
-1991
-1996
 1980
+19 ottobre
 1994
-1992
+16 settembre 1992
+2 maggio
 1991
+25 maggio
 1971
-1992
+18 settembre 1992
+19 ottobre
 1995
+14 febbraio
 1996
+27 marzo
 1980
-1983
+1° novembre 1983
+10 luglio
 1992
+27 agosto
 1970
-1966
+6 settembre 1966
+23 giugno
 1995
+14 maggio
 1997
+15 gennaio
 1970
+16 febbraio
+2002
+13 aprile
 2001
+29 agosto
 1966
-1969
+5 novembre 1969
+20 dicembre 2004
+3 gennaio
 1967
+29 agosto
 1966
-1991
+24 settembre 1991
+7 gennaio
 1993
+4 giugno
 1997
-1966
+25 novembre 1966
+15 luglio
 1997
-1978
+7 novembre 1978
+23 giugno
 1966
+29 aprile
 1970
+21 febbraio
 1967
+27 aprile
 1993
-1998
+16 febbraio
 1966
+22 settembre 1998
+24 aprile
 1968
+30 ottobre
 1968
+15 gennaio
 1986
-1972
-1984
-1981
-1992
 
 25 luglio
 14 novembre
@@ -1047,9 +1020,11 @@ Entrata in vigore
 23 luglio
 13 giugno
 14 febbraio
+16 ottobre
 13 maggio
 14 ottobre
 5 dicembre
+19 gennaio
 2 febbraio
 14 ottobre
 24 ottobre
@@ -1062,15 +1037,15 @@ Entrata in vigore
 29 maggio
 23 marzo
 27 maggio
-22 ottobre
 14 ottobre
+22 ottobre
 24 maggio
 30 ottobre
 14 febbraio
-2 giugno
-5 aprile
-22 gennaio
-23 luglio
+
+4
+
+22
 
 1968
 1991
@@ -1091,9 +1066,11 @@ Entrata in vigore
 1995
 1997
 1970
+2002
 2001
 1966
 1969
+2005
 1967
 1966
 1991
@@ -1106,25 +1083,28 @@ Entrata in vigore
 1970
 1967
 1993
-1998
 1966
+1998
 1968
 1968
 1986
-1972
-1984
-1982
-1992
-21
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.975.2
 
-Cooperazione economica e tecnica
+Composizione delle controversie relative agli investimenti fra Stati
+e cittadini d’altri Stati
 
 Stati partecipanti
 
 Ratifica
 
+Egitto
+El Salvador
+Emirati Arabi Uniti
+Estonia
 Figi
 Filippine
 Finlandia
@@ -1132,13 +1112,14 @@ Francia
 Gabon
 Gambia
 Georgia
-Germania*
+Germania
 Ghana
 Giamaica
 Giappone
 Giordania
 Grecia
 Grenada
+Guatemala
 Guinea
 Guyana
 Honduras
@@ -1160,18 +1141,16 @@ Madagascar
 Malawi
 Malaysia
 Mali
+Malta
 Marocco
 Mauritania
 Maurizio
 Micronesia
-Mongolia
-Mozambico
-Nepal
-Nicaragua
-Niger
-Nigeria
-Norvegia
 
+3 maggio
+6 marzo
+23 dicembre
+23 giugno
 11 agosto
 17 novembre
 9 gennaio
@@ -1186,6 +1165,7 @@ Norvegia
 30 ottobre
 21 aprile
 24 maggio
+21 gennaio
 4 novembre
 11 luglio
 14 febbraio
@@ -1207,22 +1187,18 @@ Norvegia
 23 agosto
 8 agosto
 3 gennaio
+3 novembre
 11 maggio
 11 gennaio
 2 giugno
 24 giugno
-14 giugno
-7 giugno
-7 gennaio
-20 marzo
-14 novembre
-23 agosto
-16 agosto
-
-22
 
 Entrata in vigore
 
+1972
+1984
+1981
+1992
 1977
 1978
 1969
@@ -1237,6 +1213,7 @@ Entrata in vigore
 1972
 1969
 1991
+2003
 1968
 1969
 1989
@@ -1258,18 +1235,16 @@ Entrata in vigore
 1966
 1966
 1978
+2003
 1967
 1966
 1969
 1993
-1991
-1995
-1969
-1995
-1966
-1965
-1967
 
+2 giugno
+5 aprile
+22 gennaio
+23 luglio
 10 settembre
 17 dicembre
 8 febbraio
@@ -1284,6 +1259,7 @@ Entrata in vigore
 29 novembre
 21 maggio
 23 giugno
+20 febbraio
 4 dicembre
 10 agosto
 16 marzo
@@ -1305,18 +1281,16 @@ Entrata in vigore
 14 ottobre
 14 ottobre
 2 febbraio
+3 dicembre
 10 giugno
 14 ottobre
 2 luglio
 24 luglio
-14 luglio
-7 luglio
-6 febbraio
-19 aprile
-14 dicembre
-14 ottobre
-15 settembre
 
+1972
+1984
+1982
+1992
 1977
 1978
 1969
@@ -1331,6 +1305,7 @@ Entrata in vigore
 1972
 1969
 1991
+2003
 1968
 1969
 1989
@@ -1352,29 +1327,28 @@ Entrata in vigore
 1966
 1966
 1978
+2003
 1967
 1966
 1969
 1993
-1991
-1995
-1969
-1995
-1966
-1966
-1967
+23
 
 0.975.2
 
-Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
+Cooperazione economica e tecnica
 
 Stati partecipanti
 
 Ratifica
 
-Entrata in vigore
-
+Mongolia
+Mozambico
+Nepal
+Nicaragua
+Niger
+Nigeria
+Norvegia
 Nuova Zelanda*
 Oman
 Paesi Bassi*
@@ -1399,9 +1373,9 @@ Salomone, Isole
 Samoa
 Seicelle
 Senegal
-Serbia e Montenegro
 Sierra Leone
 Singapore
+Siria
 Slovacchia
 Slovenia
 Somalia
@@ -1413,14 +1387,14 @@ Svezia
 Svizzera
 Swaziland
 Tanzania
-Timor orientale
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
 
+14 giugno
+7 giugno
+7 gennaio
+20 marzo
+14 novembre
+23 agosto
+16 agosto
 2 aprile
 24 luglio
 14 settembre
@@ -1433,6 +1407,13 @@ Turkmenistan
 2 luglio
 19 dicembre
 
+1991
+1995
+1969
+1995
+1966
+1965
+1967
 1980
 1995
 1966
@@ -1455,9 +1436,9 @@ Turkmenistan
 25 aprile
 20 marzo
 21 aprile
-21 marzo
 2 agosto
 14 ottobre
+25 gennaio
 27 maggio
 7 marzo
 29 febbraio
@@ -1469,6 +1450,142 @@ Turkmenistan
 15 maggio
 14 giugno
 18 maggio
+
+1966
+1993
+1975
+1979
+1995
+1984
+1981
+1978
+1978
+1967
+1966
+1968
+2006
+1994
+1994
+1968
+1994
+1967
+1966
+1973
+1966
+1968
+1971
+1992
+
+24
+
+Entrata in vigore
+
+14 luglio
+1991
+7 luglio
+1995
+6 febbraio
+1969
+19 aprile
+1995
+14 dicembre 1966
+14 ottobre
+1966
+15 settembre 1967
+2 maggio
+1980
+23 agosto
+1995
+14 ottobre
+1966
+14 ottobre
+1966
+15 ottobre
+1966
+8 maggio
+1996
+19 novembre 1978
+6 febbraio
+1983
+8 settembre 1993
+1° agosto
+1984
+18 gennaio
+1967
+10 dicembre 1968
+1° novembre 1983
+1° luglio
+1979
+14 ottobre
+1966
+22 aprile
+1993
+12 ottobre
+1975
+14 novembre 1979
+3 settembre 1995
+4 luglio
+1984
+8 ottobre
+1981
+25 maggio
+1978
+19 aprile
+1978
+21 maggio
+1967
+14 ottobre
+1966
+13 novembre 1968
+24 febbraio
+2006
+26 giugno
+1994
+6 aprile
+1994
+30 marzo
+1968
+17 settembre 1994
+11 novembre 1967
+14 ottobre
+1966
+9 maggio
+1973
+28 gennaio
+1967
+14 giugno
+1968
+14 luglio
+1971
+17 giugno
+1992
+
+0.975.2
+
+Composizione delle controversie relative agli investimenti fra Stati
+e cittadini d’altri Stati
+
+Stati partecipanti
+
+Ratifica
+
+Timor-Leste
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Venezuela
+Yemen
+Zambia
+Zimbabwe
+
 23 luglio
 11 agosto
 21 marzo
@@ -1476,155 +1593,13 @@ Turkmenistan
 22 giugno
 3 marzo
 26 settembre
-
-1966
-1993
-1975
-1979
-1995
-1984
-1981
-1978
-1978
-1967
-1967
-1966
-1968
-1994
-1994
-1968
-1994
-1967
-1966
-1973
-1966
-1968
-1971
-1992
-2002
-1967
-1990
-1967
-1966
-1989
-1992
-
-2 maggio
-23 agosto
-14 ottobre
-14 ottobre
-15 ottobre
-8 maggio
-19 novembre
-6 febbraio
-8 settembre
-1° agosto
-18 gennaio
-10 dicembre
-1° novembre
-1° luglio
-14 ottobre
-22 aprile
-12 ottobre
-14 novembre
-3 settembre
-4 luglio
-8 ottobre
-25 maggio
-19 aprile
-21 maggio
-20 aprile
-14 ottobre
-13 novembre
-26 giugno
-6 aprile
-30 marzo
-17 settembre
-11 novembre
-14 ottobre
-9 maggio
-28 gennaio
-14 giugno
-14 luglio
-17 giugno
-22 agosto
-10 settembre
-20 aprile
-2 febbraio
-14 ottobre
-2 aprile
-26 ottobre
-
-1980
-1995
-1966
-1966
-1966
-1996
-1978
-1983
-1993
-1984
-1967
-1968
-1983
-1979
-1966
-1993
-1975
-1979
-1995
-1984
-1981
-1978
-1978
-1967
-1967
-1966
-1968
-1994
-1994
-1968
-1994
-1967
-1966
-1973
-1967
-1968
-1971
-1992
-2002
-1967
-1990
-1967
-1966
-1989
-1992
-23
-
-0.975.2
-
-Cooperazione economica e tecnica
-
-Stati partecipanti
-
-Ratifica
-
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Venezuela
-Zambia
-Zimbabwe
-
 7 giugno
 7 giugno
 4 febbraio
 9 agosto
 26 luglio
 2 maggio
+21 ottobre
 17 giugno
 20 maggio
 
@@ -1632,76 +1607,95 @@ Zimbabwe
 
 Entrata in vigore
 
+2002
+1967
+1990
+1967
+1966
+1989
+1992
 2000
 1966
 1987
 2000
 1995
 1995
+2004
 1970
 1994
 
+22 agosto
+10 settembre
+20 aprile
+2 febbraio
+14 ottobre
+2 aprile
+26 ottobre
 7 luglio
 14 ottobre
 6 marzo
 8 settembre
 25 agosto
 1° giugno
+20 novembre
 17 luglio
 19 giugno
 
+2002
+1967
+1990
+1967
+1966
+1989
+1992
 2000
 1966
 1987
 2000
 1995
 1995
+2004
 1970
 1994
 
-Riserve e dichiarazioni vedi qui appresso
+Riserve e dichiarazioni, vedi qui appresso.
 
 Riserve e dichiarazione
 Cina
 Conformemente all’articolo 25 par. 4 della convenzione, il Governo della Repubblica popolare di Cina dichiara che non sottoporrà i contenziosi relativi all’espropriazione o alla nazionalizzazione alla competenza del Centro.
 Danimarca
-Con notifica del 15 maggio 1968, la Danimarca ha escluso le Isole Feroé; con
-notifica del 30 ottobre 1968, la Danimarca ha esteso l’applicazione della convenzione alle Isole Feroé a contare dal 1° gennaio 1969.
+Con notifica del 15 maggio 1968, la Danimarca ha escluso le Isole Feroé; con notifica del 30 ottobre 1968, la Danimarca ha esteso l’applicazione della convenzione
+alle Isole Feroé a contare dal 1° gennaio 1969.
+Nuova Zelanda
+La convenzione non s’applica alle Isole Cook, al Niué e Tokelau.
 Paesi Bassi
 Con notificazione ricevuta il 24 maggio 1976, i Paesi Bassi hanno limitato l’applicazione della convenzione al Regno in Europa e alle Antille olandesi, dacché il
 Surinam è divenuto indipendente il 25 novembre 1975.
-
 Regno Unito
 Giusta l’articolo 70 della convenzione, il Regno Unito ha escluso, al momento della
 ratificazione e sino a contraria notificazione scritta, i Territori seguenti, dei quali
+25
+
+0.975.2
+
+Cooperazione economica e tecnica
+
 risponde quanto alle relazioni internazionali: Isole Anglonormanne, Isola di Man,
 Rodesia de Sud, Brunei, Aden, Protettorato d’Arabia del Sud, Kamaran, Isole Kuria
 Muria, Perim. Il Regno Unito ha cessato d’essere responsabile per Kamaran e il
 Protettorato d’Arabia del Sud, il 28 novembre 1967, e per Aden, Kuria Muria e
 Perim, il 30 novembre 1967. Con notificazione ricevuta il 10 novembre 1968, il
-Regno Unito ha tolto dall’elenco dei territori esclusi il Baliaggio di Guernesey che
-fa parte delle Isole Anglonormanne.
+Regno Unito ha tolto dall’elenco dei territori esclusi il Baliaggio di Guernesey che fa
+parte delle Isole Anglonormanne.
 Fino all’indipendenza delle Figi, il 10 ottobre 1970, di Mauritius, il 12 marzo 1968,
 e dello Swaziland, il 6 settembre 1968, la ratificazione del Regno Unito s’applicava
 a ciascuno dei detti Paesi. Il 4 giugno 1970, il Regno Unito ha abbandonato ogni
 responsabilità per le relazioni internazionali del Regno dei Tonga.
-24
-
-Composizione delle controversie relative agli investimenti fra Stati
-e cittadini d’altri Stati
-
-0.975.2
-
-Il 19 giugno 1973, la Gran Bretagna ha dichiarato che i territori qui appresso elencati sono esclusi dall’applicazione della convenzione: Territori britannici dell’Oceano Indiano, Isole Pitcairn, Antartico britannico, Zone sotto sovranità britannica in Cipro e Nuove Ebridi.
+Il 19 giugno 1973, la Gran Bretagna ha dichiarato che i territori qui appresso elencati
+sono esclusi dall’applicazione della convenzione: Territori britannici dell’Oceano
+Indiano, Isole Pitcairn, Antartico britannico, Zone sotto sovranità britannica in Cipro
+e Nuove Ebridi.
 La convenzione s’applica parimenti a Jersey.
 La convenzione s’applica all’isola di Man.
-Nuova Zelanda
-La convenzione non s’applica alle Isole Cook, al Niué e Tokelau.
-
-25
-
-0.975.2
 
 26
-
-Cooperazione economica e tecnica
