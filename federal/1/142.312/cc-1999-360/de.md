@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Asylverordnung 2 vom 11. August 1999 über Finanzierungsfragen (Asylverordnung 2, AsylV 2)"
 short: "AsylV 2"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20050101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 2
 142.312
 
 (Asylverordnung 2, AsylV 2)
-vom 11. August 1999 (Stand am 21. Dezember 2004)
+vom 11. August 1999 (Stand am 28. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (Gesetz),
@@ -127,7 +127,8 @@ aufgenommen wird; oder
 c.
 
 als Schutzbedürftige anerkannt wird.
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 SR 142.20
 
 Asylverordnung 2
@@ -1641,8 +1642,8 @@ Arbeitslosenversicherungsleistungen usw.). Die Prüfung erfolgt summarisch, sofe
 keine konkreten Anhaltspunkte vorliegen.
 2 Die ausländische Person muss mit ihren verfügbaren Mitteln die Ausreisekosten
 
-selbst bezahlen. In jedem Fall wird ihr ein Betrag in der Höhe des Zehrgeldes nach
-Artikel 59 Absatz 1 Buchstabe b belassen.
+selbst bezahlen. In jedem Fall wird ihr ein Betrag in der Höhe des Reisegeldes nach
+Artikel 59 Absatz 1 Buchstabe b belassen.37
 Art. 56
 
 Umfang
@@ -1657,7 +1658,7 @@ die vorgängige Zustimmung des Bundesamtes vorbehalten.
 3 In allen Fällen ist die kostengünstigste Variante zu wählen, sofern sie den Umstän-
 
 den (Gesundheitszustand, anwendbare Bestimmungen für den Transit durch Drittländer und für die Aufnahme im Bestimmungsland) angemessen ist.
-Art. 57
+Art. 5738
 
 Beschaffung von Reisepapieren
 
@@ -1665,63 +1666,123 @@ Der Bund vergütet:
 a.
 
 die Kosten für die Ausstellung der erforderlichen Reisepapiere durch die
-ausländischen konsularischen Vertretungen; vergütet wird das Reisepapier,
-das am schnellsten erhältlich ist;
+ausländischen konsularischen Vertretungen und die Kosten für die Ausstellung weiterer Dokumente, die für den Erhalt der Reisepapiere notwendig
+sind; vergütet wird das Reisepapier, das am schnellsten erhältlich ist;
 
 b.
 
 die Transportkosten (Reise mit öffentlichen Verkehrsmitteln in der zweiten
-Klasse) für eine einzige unbegleitete Fahrt der ausländischen Person von
-ihrem Wohnort zur nächstgelegenen zuständigen konsularischen Vertretung
-des entsprechenden Staates auf schweizerischem Hoheitsgebiet, sofern das
-persönliche Erscheinen vorausgesetzt wird.
+Klasse) für die notwendigen Fahrten der ausländischen Person von ihrem
+Wohnort zur nächstgelegenen zuständigen konsularischen Vertretung des
+entsprechenden Staates, sofern das persönliche Erscheinen vorausgesetzt
+wird.
 
-Art. 58
+Art. 5839
+1 Der
 
-Zuführung zu den konsularischen Vertretungen
+Kosten für die Begleitung
 
-1 Der Bund vergütet für jede von der Fachabteilung Vollzugsunterstützung im Ein-
+Bund vergütet eine Begleitpauschale von 200 Franken pro Begleitperson,
 
-zelfall oder auf Grund genereller Anweisungen veranlasste:
+wenn:
 a.
 
-Zuführung der ausländischen Person von ihrem Wohnort zu der nächstgelegenen zuständigen konsularischen Vertretung auf Schweizerischem Hoheitsgebiet einen Pauschalbetrag von 200 Franken zur Deckung der Kosten für
-Reise, Mahlzeiten und andere Aufwendungen; dieser Betrag wird auf
-50 Franken reduziert, wenn die Zuführung im gleichen Kanton erfolgt. Finden am gleichen Tag mehrere Zuführungen statt, wird die Pauschale nur
-einmal ausgerichtet;
+37
+38
+39
 
-b.
+eine ausländische Person von ihrem Wohnort zu der nächstgelegenen
+zuständigen konsularischen Vertretung polizeilich begleitet werden muss;
+oder
 
-Einsatz von Dolmetscherinnen und Dolmetschern oder von Expertinnen und
-Experten; der zu verrechnende Betrag entspricht den geltenden Tarifen für
-diese Leistungen im Rahmen des Asylverfahrens.
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
 
 25
 
 142.312
+b.
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-2 Die Kosten im Zusammenhang mit Transporten zwischen Kantonen oder innerhalb
+es sich bei den ausländischen Personen um Familien mit Kindern oder allein
+reisende Minderjährige handelt und diese für den Weg vom Wohnort zum
+Flughafen eine soziale Begleitung durch die kantonale Behörde benötigen.
+
+2 Für Personen, die auf der gesamten Rückreise polizeilich begleitet werden müssen,
+
+vergütet der Bund den Kantonen eine Begleitpauschale von:
+a.
+
+200 Franken pro Begleitperson für die polizeiliche Begleitung bis zum Flughafen; und
+
+b.
+
+300 Franken pro Tag und Begleitperson für die Begleitung vom Flughafen in
+den Heimat-, Herkunfts- oder Drittstaat als Beitrag an die Kosten für Mahlzeiten, Unterkunft und weitere Aufwendungen; die Löhne für die Begleitpersonen sowie allfällige Gebühren oder Entschädigungen für die Begleitung werden nicht vergütet.
+
+3 Stimmt das Bundesamt einer medizinischen Begleitung zu, so vergütet es einen
+
+Pauschalbetrag von 600 Franken pro Tag und Begleitperson als Entschädigung.
+4 Befindet sich der Zielort im gleichen Kanton, in welchem sich die ausländische
+
+Person aufhält, so beträgt die Begleitpauschale nach den Absätzen 1 und 2 Buchstabe a 50 Franken.
+5 Will ein Kanton eine andere Gruppe als diejenige nach Absatz 1 Buchstabe b
+
+sozial begleiten lassen und dafür eine Begleitpauschale beanspruchen, so muss er
+vorgängig die Einwilligung des Bundesamtes einholen.
+6 Die Kosten im Zusammenhang mit Transporten zwischen Kantonen oder innerhalb
 
 eines Kantons, insbesondere wegen richterlicher Vorladung, Verschiebung in eine
 andere Unterkunft oder Vorladung durch eine kantonale Amtsstelle, werden nicht
 vergütet.
-Art. 59
+Art. 58a40
 
-Vergütbare Ausreisekosten
+Kosten für die Identitätsabklärung
+
+1 Die Kosten für Dolmetscherinnen oder Dolmetscher, die zur Abklärung der Identi-
+
+tät erforderlich sind, werden vom Bund übernommen, sofern das Bundesamt dazu
+vorgängig die Einwilligung erteilt hat. Es gelten die Tarife für die Leistungen im
+Rahmen des Asylverfahrens.
+2 Der Bund vergütet dem für den Vollzug der Wegweisung zuständigen Kanton eine
+
+Pauschale von 300 Franken, wenn die ausreisepflichtige Person am Ort der Identitätsabklärung übernachten muss. In dieser Pauschale ist die Haftpauschale nach
+Artikel 15 Absatz 1 der Verordnung vom 11. August 199941 über den Vollzug der
+Weg- und Ausweisung von ausländischen Personen bereits enthalten.
+
+40
+41
+
+26
+
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
+SR 142.281
+
+Asylverordnung 2
+
+Art. 5942
+
+142.312
+
+Vergütbare Kosten
 
 1 Der Bund vergütet die Kosten für:
 
 a.
 
-eine kostengünstige und zweckdienliche Verbindung zwischen dem schweizerischen Wohnort und einem internationalen Flughafen im Heimat- oder Herkunftsstaat bzw. einem internationalen Hafen oder einem Hauptbahnhof im
-Heimat- oder Herkunftsstaat. Bei Nichterscheinen zum Ausreisetermin vergütet das Bundesamt keine Transportkosten. Die Kosten für den Transfer im
-Bestimmungsland werden vom Bundesamt in der Regel nicht übernommen;
+eine kostengünstige und zweckdienliche Verbindung zwischen dem schweizerischen Wohnort und einem internationalen Flughafen im Heimat- oder
+Herkunftsstaat bzw. einem internationalen Hafen oder einem Hauptbahnhof
+im Heimat- oder Herkunftsstaat;
 
 b.
 
-das Zehrgeld bis zum Betrag von 200 Franken pro erwachsene Person und
+das Reisegeld bis zum Betrag von 200 Franken pro erwachsene Person und
 von 50 Franken pro Kind, höchstens jedoch bis zu einem Betrag von
 750 Franken pro Familie;
 
@@ -1729,23 +1790,50 @@ c.
 
 die Beförderung des Gepäcks, sofern keine Rückkehrhilfe gewährt wurde,
 bis zum Betrag von 200 Franken pro erwachsene Person und von 50 Franken
-pro Kind, höchstens jedoch bis zu einem Betrag von 500 Franken pro Familie.
+pro Kind, höchstens jedoch bis zu einem Betrag von 500 Franken pro Familie;
 
-2 Das Bundesamt regelt die Modalitäten der Bestellung von Reisebilletten und der
+d.
+
+jede notwendige Übernachtung in der Übernachtungsstation eines Flughafengefängnisses mit einer Pauschale von 300 Franken; in dieser Pauschale
+ist die Haftpauschale nach Artikel 15 Absatz 1 der Verordnung vom
+11. August 199943 über den Vollzug der Weg- und Ausweisung von ausländischen Personen enthalten;
+
+e.
+
+die unterstützende kantonale Flughafenbehörde mit einer Pauschale von
+250 Franken für jede Person, welche polizeilich an den Flughafen begleitet
+werden muss.
+
+2 Nicht vergütet werden in der Regel die Kosten für den Transfer im Bestimmungs-
+
+land.
+3 Erscheint eine ausreisepflichtige Person nicht zum Ausreisetermin, so stellt das
+
+Bundesamt dem Kanton die Flugannullierungskosten in Rechnung, falls der Kanton
+die Annullierung hätte verhindern können.
+4 Das Bundesamt kann das Reisegeld bis zum Betrag von 500 Franken pro volljähri-
+
+ge Person, höchstens jedoch bis zu einem Betrag von 1000 Franken pro Familie
+erhöhen, wenn damit aus besonderen länderspezifischen Gründen die selbstständige
+Ausreise gefördert werden kann.
+5 Das Bundesamt regelt die Modalitäten der Bestellung von Reisebilletten und der
 
 Routenwahl.
-Art. 60
 
-Polizeiliche und medizinische Begleitung ins Ausland
+42
+43
 
-1 Ist eine polizeiliche Begleitung erforderlich, so vergütet das Bundesamt einen Pau-
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
+SR 142.281
 
-schalbetrag von 300 Franken pro Tag und Begleitperson als Beitrag an die Kosten
-für Mahlzeiten, Unterkunft und weitere Aufwendungen. Die Löhne sowie allfällige
-Gebühren oder Entschädigungen für die Begleitung werden nicht vergütet.
-2 Stimmt das Bundesamt einer medizinischen Begleitung zu, so vergütet es einen
+27
 
-Pauschalbetrag von 600 Franken pro Tag und Begleitperson als Entschädigung.
+142.312
+
+Bürgerrecht. Niederlassung und Aufenthalt
+
+Art. 6044
 Art. 61
 
 Kontrolle
@@ -1757,12 +1845,6 @@ liche Angaben oder Belege anfordern.
 
 den Vorschriften verweigert das Bundesamt eine vollumfängliche oder teilweise
 Vergütung.
-
-26
-
-Asylverordnung 2
-
-142.312
 
 6. Kapitel: Rückkehrhilfe und Wiedereingliederung
 (Art. 93)
@@ -1786,50 +1868,52 @@ Art. 63
 Begünstigte
 
 Begünstigte von Rückkehrhilfeleistungen sind Personen, deren Anwesenheitsverhältnis nach dem Gesetz oder nach den Bestimmungen der vorläufigen Aufnahme
-des ANAG37 geregelt ist.
+des ANAG45 geregelt ist.
 Art. 64
 
 Einschränkungen
 
-1 Von jeder Form der Rückkehrhilfe ausgeschlossen sind Personen:
+1 Von finanzieller Rückkehrhilfe ausgeschlossen sind Personen:46
 
-a.
-
-deren Verfahren mit einem Nichteintretensentscheid nach den Artikeln 32–
-34 des Gesetzes abgeschlossen wurde;
-
+a.47 mit rechtskräftigem Nichteintretens- und Wegweisungsentscheid;
 b.
+
+44
+45
+46
+47
+
+28
 
 die ein Verbrechen oder wiederholte Vergehen begangen haben;
 
+Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
+(AS 2006 933).
+SR 142.20
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
+
+Asylverordnung 2
+
 c.
+
+142.312
 
 die sich offensichtlich missbräuchlich verhalten haben, insbesondere wenn
 sie:
 1. die Mitwirkungspflicht nach Artikel 8 des Gesetzes grob verletzt haben,
 2. sich weigern, der zuständigen Stelle über ihre wirtschaftlichen Verhältnisse Auskunft zu erteilen, oder sie nicht ermächtigen, Auskünfte einzuholen,
 3. eine zumutbare Arbeit nicht annehmen,
-4. die Fürsorgeleistungen missbräuchlich verwenden.
+4. die Fürsorgeleistungen missbräuchlich verwenden;
 
-2 Leistungen der Rückkehrhilfe können nur an Personen erbracht werden, deren vom
-
-Bund angesetzte Ausreisefrist nicht abgelaufen ist.
+d.48 die offensichtlich über genügend finanzielle Mittel oder umfangreiche Vermögenswerte verfügen.
+2 ...49
 3 Der Bezug von Leistungen der Rückkehrhilfe darf keine Verzögerung der Ausreise
 
 bewirken.
-4 Personen, die offensichtlich über genügend finanzielle Mittel oder umfangreiche
-
-Vermögenswerte verfügen, erhalten keine individuelle Rückkehrhilfe.
-
-37
-
-SR 142.20
-
-27
-
-142.312
-
-Bürgerrecht. Niederlassung und Aufenthalt
+4 ...50
 
 2. Abschnitt: Rückkehrorientierte Projekte in der Schweiz
 (Art. 93 Abs. 1 Bst. a)
@@ -1860,7 +1944,24 @@ Heimat- oder Herkunftsstaat ausgerichtet.
 
 orientierte Rückkehrprojekte sind spezifisch auf die Ausbildungsbedürfnisse von Personen ausgerichtet, die nach ihrer Rückkehr eine selbständige Erwerbstätigkeit im Rahmen eines Gewerbebetriebs ausüben und Arbeitsplätze
 schaffen wollen.
+
+48
+49
+50
+
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 933).
+Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
+(AS 2006 933).
+Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
+(AS 2006 933).
+
+29
+
+142.312
 Art. 67
+
+Bürgerrecht. Niederlassung und Aufenthalt
 
 Zuständigkeiten
 
@@ -1885,18 +1986,8 @@ Bundesbeiträge
 
 kel 66 Absatz 1 im Rahmen des jährlich vom Parlament bewilligten Kredites in
 Form einer Pauschale aus. Für die Berechnung der Pauschale ist grundsätzlich der
-Verteilschlüssel nach Artikel 21 der Asylverordnung 1 vom 11. August 199938
+Verteilschlüssel nach Artikel 21 der Asylverordnung 1 vom 11. August 199951
 massgebend. Den Kantonen mit einer Verteilquote von bis und mit 1,6 Prozent wird
-38
-
-28
-
-SR 142.311
-
-Asylverordnung 2
-
-142.312
-
 ein Mindestpauschalbetrag ausgerichtet, der den Betrieb einer minimalen Rückkehrberatungsstelle ermöglichen soll.
 2 Das Bundesamt kann den kantonalen Koordinationsstellen für rückkehrorientierte
 
@@ -1923,7 +2014,17 @@ Auflagen und Bedingungen verbunden werden.
 3 Die Verfügungen über die Zusicherung von Bundesbeiträgen werden der zuständi-
 
 gen kantonalen Behörde eröffnet.
+51
+
+30
+
+SR 142.311
+
+Asylverordnung 2
+
 Art. 70
+
+142.312
 
 Auszahlung
 
@@ -1950,13 +2051,6 @@ Allgemeines
 bestimmter Personengruppen im Heimat-, Herkunfts- oder in einem Drittstaat und
 sind zeitlich befristet. Einzelne Teile solcher Projekte können auch vor der Ausreise
 der betreffenden Personen stattfinden.
-
-29
-
-142.312
-
-Bürgerrecht. Niederlassung und Aufenthalt
-
 2 Projekte im Ausland können insbesondere eine oder mehrere der folgenden Mass-
 
 nahmen zu Gunsten der Rückkehrenden umfassen:
@@ -1984,6 +2078,12 @@ der Projekte im Sinne von Artikel 71.
 
 tementes für auswärtige Angelegenheiten plant die Projekte im Ausland und setzt sie
 um. Dabei handelt sie im Einvernehmen mit dem Bundesamt.
+
+31
+
+142.312
+
+Bürgerrecht. Niederlassung und Aufenthalt
 
 4. Abschnitt: Individuelle Rückkehrhilfe
 (Art. 93 Abs. 1 Bst. c)
@@ -2014,13 +2114,6 @@ Medizinische Behandlung
 das Bundesamt für eine Behandlungsdauer von maximal sechs Monaten besondere
 Hilfen ausrichten. Für medizinisch unerlässliche Behandlungen, insbesondere wenn
 eine endgültige Heilung erreicht werden kann, kann die Behandlungsdauer verlängert werden. Hilfeleistungen auf unbestimmte Zeit sind jedoch ausgeschlossen.
-
-30
-
-Asylverordnung 2
-
-142.312
-
 2 Individuelle Rückkehrhilfe kann auch in Form von Medikamenten oder der Aus-
 
 richtung einer Pauschale für medizinische Leistungen ausgerichtet werden.
@@ -2049,7 +2142,13 @@ Auszahlung
 
 1 Wird das Gesuch gutgeheissen, so kann von diesem Zeitpunkt an höchstens ein
 
-Drittel des Pauschalbetrages der Rückkehrhilfe ausbezahlt werden, um die Vorbereitung der Ausreise, insbesondere den Versand des Gepäcks oder Materialeinkäufe, zu erleichtern. Der Restbetrag wird erst ausbezahlt, wenn die Ausreise pflichtgemäss und kontrolliert erfolgt ist.
+Drittel des Pauschalbetrages der Rückkehrhilfe ausbezahlt werden, um die Vor32
+
+Asylverordnung 2
+
+142.312
+
+bereitung der Ausreise, insbesondere den Versand des Gepäcks oder Materialeinkäufe, zu erleichtern. Der Restbetrag wird erst ausbezahlt, wenn die Ausreise pflichtgemäss und kontrolliert erfolgt ist.
 2 Das Bundesamt kann individuelle Rückkehrhilfebeträge auf den internationalen
 
 Flughäfen Zürich-Kloten und Genf-Cointrin oder im Bestimmungsland auszahlen
@@ -2070,18 +2169,7 @@ Aufgaben der Hilfswerke
 1 Die Schweizerische Flüchtlingshilfe (SFH) ist zuständig für die Koordination und
 
 Sicherstellung der Aufgaben, die den zugelassenen Flüchtlingshilfsorganisationen
-(Hilfswerke) nach Artikel 24 der Asylverordnung 1 vom 11. August 199939 übertragen sind.
-
-39
-
-SR 142.311
-
-31
-
-142.312
-
-Bürgerrecht. Niederlassung und Aufenthalt
-
+(Hilfswerke) nach Artikel 24 der Asylverordnung 1 vom 11. August 199952 übertragen sind.
 2 Die Hilfswerke sind zuständig für die Rekrutierung, die Instruktion und die Kon-
 
 trolle ihrer Vertretungen.
@@ -2101,6 +2189,16 @@ Franken entschädigt. Diese Pauschale wird mit dem gleichen Index wie beim Bunde
 talsweise in Rechnung gestellt. Dieses überprüft die Abrechnung und veranlasst die
 Auszahlung.
 
+52
+
+SR 142.311
+
+33
+
+142.312
+
+Bürgerrecht. Niederlassung und Aufenthalt
+
 4. Titel: Schlussbestimmungen
 (Art. 121)
 
@@ -2108,7 +2206,7 @@ Art. 81
 
 Aufhebung bisherigen Rechts
 
-Die Asylverordnung 2 vom 22. Mai 199140 wird aufgehoben.
+Die Asylverordnung 2 vom 22. Mai 199153 wird aufgehoben.
 Art. 82
 
 Übergangsbestimmungen
@@ -2131,16 +2229,6 @@ Absatz 1 werden erstmals auf den 1. Januar 2001 angepasst.
 
 enthaltsbewilligung nach Artikel 24 Absatz 1 Buchstabe a beträgt bis zum 31. Dezember 2000 12.05 Franken pro Tag und vom 1. Januar 2001 bis 31. Dezember 2001
 11.85 Franken pro Tag.
-40
-
-32
-
-[AS 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
-
-Asylverordnung 2
-
-142.312
-
 6 Die Mietpreispauschale nach Artikel 24 Absatz 2 Buchstabe a beträgt für Asyl-
 
 suchende und Schutzbedürftige ohne Aufenthaltsbewilligung bei einem Hypothekarzinssatz für Althypotheken im ersten Rang der Berner Kantonalbank von 3¾ Prozent
@@ -2158,6 +2246,16 @@ Absatz 2 Buchstabe b.
 
 lingsbetreuung nach Artikel 31 wird bis zum Zuständigkeitswechsel dem jeweiligen
 Hilfswerk, anschliessend dem jeweiligen Kanton pro rata ausgerichtet. Die Bundesbeiträge werden den Hilfswerken bis zum Zuständigkeitswechsel nach altem Recht
+53
+
+34
+
+[AS 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
+
+Asylverordnung 2
+
+142.312
+
 ausgerichtet, sofern sie nicht bis zum 31. Dezember 1999 beim Bundesamt schriftlich die Abgeltung nach neuem Recht beantragen.
 9 Für Personen, für deren Betreuungs- und Fürsorgekosten der Bund im Zeitpunkt
 
@@ -2183,32 +2281,32 @@ Inkrafttreten
 Kraft.
 2 Die Artikel 41–43 treten am 1. Januar 2001 in Kraft.
 
-33
+35
 
 142.312
 
 Bürgerrecht. Niederlassung und Aufenthalt
 
-Schlussbestimmungen zur Änderung vom 24. März 200441
+Schlussbestimmungen zur Änderung vom 24. März 200454
 Für Personen, deren Nichteintretensentscheid nach den Artikeln 32–34 und deren
 Wegweisungsentscheid nach Artikel 44 des Gesetzes vor Inkrafttreten dieser Verordnungsänderung rechtskräftig wurde, richtet der Bund den Kantonen die Pauschalen für Sozialhilfekosten nach Artikel 88 Absatz 1 Buchstabe a des Gesetzes bis
 längstens zum Ablauf der Ausreisefrist aus. Hat der Bund den Kantonen im Rahmen
-der Vollzugsunterstützung nach Artikel 22a ANAG42 die weitere Abgeltung der
+der Vollzugsunterstützung nach Artikel 22a ANAG55 die weitere Abgeltung der
 Sozialhilfekosten zugesichert, so richtet er ihnen die Pauschalen nach Artikel 88
 Absatz 1 Buchstabe a des Gesetzes bis längstens neun Monate nach Inkrafttreten
 dieser Verordnungsänderung aus. Voraussetzung dazu ist, dass die Kantone das
 Gesuch um Vollzugsunterstützung inklusive Kostenübernahme bis spätestens Ende
 des Monats, in dem diese Verordnung in Kraft tritt, eingereicht haben.
 
-Schlussbestimmung zur Änderung vom 3. Dezember 200443
+Schlussbestimmung zur Änderung vom 3. Dezember 200456
 Die Pauschale nach Artikel 30 Absatz 3 wird für das Jahr 2005 der Teuerung nach
 dem Stand des Landesindexes der Konsumentenpreise vom 31. Oktober 2004 angepasst.
 
-41
-42
-43
+54
+55
+56
 
-34
+36
 
 AS 2004 1657
 SR 142.20
