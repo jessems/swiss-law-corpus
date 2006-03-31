@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordonnance du 4 novembre 1987 sur la tare"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20060101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la tare
 
 632.13
 
-du 4 novembre 1987 (Etat le 13 décembre 2005)
+du 4 novembre 1987 (Etat le 21 mars 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 2, al. 2, de la loi du 9 octobre 1986 sur le tarif des douanes1,
@@ -106,8 +106,7 @@ Dédouanement des emballages et des supports
 Les emballages et les supports sont dédouanés séparément:
 a.
 
-s’ils sont grevés de droits d’entrée sensiblement plus élevés que la marchandise même et que, eu égard à leur nature, leur réutilisation ultérieure ne
-paraisse pas exclue ou
+s’ils sont grevés de droits d’entrée sensiblement plus élevés que la marchandise même et que, eu égard à leur nature, leur réutilisation ultérieure ne paraisse pas exclue ou
 
 b.
 
@@ -180,10 +179,12 @@ Nouvelle teneur selon le ch. II de l’O du 17 oct. 2001 (RO 2001 2981). Mise à
 le ch. 2 de l’annexe à l’O du 26 fév. 2003 (RO 2003 529), le ch. 4 de l’annexe à l’O du
 22 déc. 2004 sur la modification du tarif des douanes annexé à la loi sur le tarif des
 douanes ainsi que d’autres actes législatifs en relation avec l’accord du 26 oct. 2004 entre
-la Suisse et la CE sur les produits agricoles transformés (RO 2005 503) et le ch. 1 de
+la Suisse et la CE sur les produits agricoles transformés (RO 2005 503), le ch. 1 de
 l’annexe à l’O du 23 nov. 2005 sur la modification du tarif des douanes annexé à la loi sur
-le tarif des douanes ainsi que d’autres actes législatifs traitant du sucre candi, en vigueur
-depuis le 1er janv. 2006 (RO 2005 5447).
+le tarif des douanes ainsi que d’autres actes législatifs traitant du sucre candi
+(RO 2005 5447) et le ch. 8 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la
+loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression de la
+dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
 
 632.13
 
@@ -315,19 +316,19 @@ de tare
 0910.1000/3000
 0910.4000
 0910.5000/9900
-1001.1011/1101.0019
-1101.0029
-1101.0031/0039
-1102.1011/1029
-1102.1031/1039
-1102.2011/2019
-1102.2021/2029
-1102.3011/3019
-1102.3021/3029
-1102.9010
-1102.9012/9019
-1102.9021/9029
-1102.9031/1103.1119
+1001.1011/1101.0041
+1101.0049
+1101.0051/0090
+1102.1041/1051
+1102.1059/1090
+1102.2010
+1102.2020/2090
+1102.3010
+1102.3020/3090
+1102.9011
+1102.9013/9018
+1102.9041
+1102.9042/1103.1119
 1103.1191/1199
 1103.1310/1390
 1103.1911/1919
@@ -1987,6 +1988,7 @@ Numéro du tarif
 19
 20
 21
+22
 
 10
 
@@ -2175,6 +2177,7 @@ Soufre précipité ou soufre à l’état colloïdal = 10 %, autres 0 %
 Chlorure d’hydrogène liquéfié ou sous forme de gaz = 100 %;
 acide chlorhydrique (acide chlorosulfurique) = 10 %
 Gaz comprimés, liquéfiés ou dissous sous pression = 100 %; autres 10 %
+Air liquide ou comprimé = 100 %; autres = 10 %
 
 Taux
 de tare
@@ -2220,7 +2223,6 @@ de tare
 
 Ordonnance sur la tare
 
-22
 23
 24
 25
@@ -2241,7 +2243,6 @@ Ordonnance sur la tare
 
 632.13
 
-Air liquide ou comprimé = 100 %; autres = 10 %
 En poudre = 1 %; autres = 10 %
 Conditionnés pour la vente au détail = 15 %; autres = 10 %
 Ecrus = 0 %; blanchis = 5 %
