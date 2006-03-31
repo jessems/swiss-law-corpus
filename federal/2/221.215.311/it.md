@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658"
 title: "Legge federale del 28 settembre 1956 concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro (LOCCL)"
 short: "LOCCL"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20040601-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ al contratto collettivo di lavoro
 
 221.215.311
 
-del 28 settembre 1956 (Stato 3 giugno 2003)
+del 28 settembre 1956 (Stato 28 marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34ter della Costituzione federale1; 2,
@@ -57,10 +57,10 @@ Svizzera, in vigore dal 1° giu. 2004 (RS 823.20).
 Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in
 Svizzera, in vigore dal 1° giu. 2004 (RS 823.20).
 4
-RS 220. All’art. cit., nel testo in vigore alla data della presente legge (RU 1956 1658
+RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658
 art. 19), corrispondono ora gli art. 357 e 341 cpv. 1, nel testo del 25 giu. 1971.
 5
-RS 220. All’art. cit., nel testo in vigore alla data della presente legge (RU 1956 1658
+RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658
 art. 19), corrisponde ora l’art. 357b, nel testo del 25 giu. 1971.
 
 1
@@ -107,11 +107,9 @@ quando ad esso fosse conferita l’obbligatorietà generale. I
 datori di lavoro vincolati devono inoltre impiegare la maggioranza di tutti i lavoratori. Se circostanze particolari lo giustificano, si può eccezionalmente derogare all’esigenza che i
 lavoratori già vincolati abbiano a formare la maggioranza;
 
-3.bis In caso di istanza di conferimento dell’obbligatorietà generale
-ai sensi dell’articolo 1a i datori di lavoro vincolati dal contratto collettivo devono formare almeno il 30 per cento dei datori
-di lavoro che sarebbero vincolati dal contratto quando ad esso
-fosse conferita l’obbligatorietà generale e devono inoltre
-impiegare almeno il 30 per cento di tutti i lavoratori;8
+3.bis in caso di istanza di conferimento dell’obbligatorietà generale
+ai sensi dell’articolo 1a i datori di lavoro vincolati dal contratto collettivo devono impiegare almeno il 50 per cento di tutti i
+lavoratori;8
 
 6
 7
@@ -122,8 +120,12 @@ impiegare almeno il 30 per cento di tutti i lavoratori;8
 Introdotto dal n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in
 vigore dal 1° giu. 2004 (RS 823.20).
 RS 220
-Introdotto dal n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in
-vigore dal 1° giu. 2004 (RS 823.20).
+Introdotto dal n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera,
+in vigore dal 1° giu. 2004 (RS 823.20). Nuovo testo giusta l'art. 2 n. 3 del DF del
+17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure
+collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione
+dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore
+dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203 5863).
 
 Contratto collettivo di lavoro – Carattere obbligatorio generale
 
@@ -132,7 +134,7 @@ Contratto collettivo di lavoro – Carattere obbligatorio generale
 4.
 
 il contratto collettivo non deve violare l’eguaglianza davanti
-alla legge nè essere contrario alle disposizioni imperative del
+alla legge né essere contrario alle disposizioni imperative del
 diritto federale o cantonale, riservato l’articolo 323quater del
 Codice delle obbligazioni9;
 
@@ -187,9 +189,9 @@ di controllo e le eccedenze sono impiegate in modo adeguato e
 innanzitutto per gli scopi generali del ramo economico o della
 professione.
 
-RS 220. All’art. cit., nel testo in vigore alla data della presente legge (RU 1956 1658
+RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658
 art. 19), corrisponde ora l’art. 358, nel testo del 25 giu. 1971.
-RS 220. Alla disp. cit., nel testo in vigore alla data della presente legge (RU 1956 1658
+RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658
 art. 19), corrisponde ora l’art. 357b cpv. 1 lett. b, nel testo del 25 giu. 1971.
 
 3
@@ -262,11 +264,11 @@ rifiutato di sottoporsi a un controllo dell’organo paritetico.
 
 4
 
-RS 220. All’art. cit., nel testo in vigore alla data della presente legge (RU 1956 1658
+RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658
 art. 19), corrispondono ora gli art. 357 e 341 cpv. 1, nel testo del 25 giu. 1971.
-RS 220. Alla disp. cit., nel testo in vigore alla data della presente legge (RU 1956 1658
+RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658
 art. 19), corrisponde ora l’art. 357b cpv. 1, nel testo del 25 giu. 1971.
-RS 220. Alla disp. cit., nel testo in vigore alla data della presente legge (RU 1956 1658
+RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658
 art. 19), corrisponde ora l’art 357b, cpv. 1 lett. b, nel testo del 25 giu. 1971.
 Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in
 Svizzera, in vigore dal 1° giu. 2004 (RS 823.20).
@@ -466,7 +468,7 @@ Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazio
 legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
 (RU 1991 362 369; FF 1988 II 1149).
 Nuovo testo del per. 2 giusta l’art. 17 n. 2 della LF del 21 mar. 1986 sulle pubblicazioni
-ufficiali, in vigore dal 15 mag. 1987 (RS 170.512).
+ufficiali, in vigore dal 15 mag. 1987 [RU 1987 600].
 RS 281.1
 
 7
@@ -520,8 +522,6 @@ correttamente.
 
 III. Disposizioni finali
 Art. 1920
-Modificazione
-del CO
 
 20
 
