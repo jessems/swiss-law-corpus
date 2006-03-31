@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/720"
 title: "Ordonnance du 26 novembre 2003 sur les mesures d'accompagnement social dans l'agriculture (OMAS)"
 short: "OMAS"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20040101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans l’agriculture
 914.11
 
 (OMAS)
-du 26 novembre 2003 (Etat le 22 décembre 2003)
+du 26 novembre 2003 (Etat le 21 mars 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 79, al. 2, 80, al. 2 et 3, 81, al. 1, 86a, al. 2, et 177, al. 1,
@@ -90,7 +90,8 @@ Besoin en travail exigé dans les régions menacées
 
 1 Dans les régions de la région de montagne et des collines où l’exploitation agricole
 
-du sol ou l’occupation suffisante du territoire sont menacées, le besoin en travail minimum est fixé à 0,75 UMOS.
+du sol ou l’occupation suffisante du territoire sont menacées, le besoin en travail
+minimum est fixé à 0,75 UMOS.
 2 L’office fixe les critères permettant de décider si une exploitation est située dans
 une région menacée.
 
@@ -104,20 +105,55 @@ respecte les dispositions générales du titre 1 de l’ordonnance du 7 décembr
 sur les paiements directs versés dans l’agriculture3.
 2 L’octroi d’un prêt au titre de l’aide aux exploitations conformément à l’art. 1, al. 1,
 
-let. b, présuppose que le requérant a suivi une formation professionnelle initiale
-d’agriculteur sanctionnée par un certificat fédéral de capacité au sens de l’art. 38 de
-la loi du 13 décembre 2002 sur la formation professionnelle4, ou une formation équivalente.
+let. b présuppose en outre que le requérant dispose d’une des qualifications suivantes:
+a.
+
+une formation professionnelle initiale d’agriculteur sanctionnée par un certificat fédéral de capacité au sens de l’art. 38 de la loi du 13 décembre 2002
+sur la formation professionnelle (LFPr)4;
+
+b.
+
+une formation de paysanne sanctionnée par un brevet au sens de l’art. 42
+LFPr, ou
+
+c.
+
+une formation équivalente dans une profession agricole spécialisée.5
+
 3 S’agissant des requérants mariés, il suffit qu’un des conjoints remplisse les condi-
 
 tions mentionnées à l’al. 2.
-4 La gestion performante d’une exploitation pendant au moins trois ans, preuve à
+4 La gestion d’une exploitation avec succès pendant au moins trois ans, preuve à
 
-l’appui, est assimilée à la formation initiale.
+l’appui, est assimilée aux qualifications visées à l’al. 2.6
 5 S’agissant des exploitants d’une exploitation située dans une région visée à l’art. 3,
 
-al. 1, une formation initiale complète dans une autre profession est assimilée à la
-formation initiale d’agriculteur.
+al. 1, une formation professionnelle initiale dans une autre profession sanctionnée
+par une attestation fédérale de formation professionnelle selon l’art. 37 LFPr ou par
+un certificat fédéral de capacité selon l’art. 38 LFPr est assimilée à la formation
+initiale mentionnée à l’al. 2, let. a.7
+3
+4
+5
+6
+7
+
+2
+
+RS 910.13
+RS 412.10
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 887).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 887).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 887).
+
+Mesures d’accompagnement social
+
 Art. 5
+
+914.11
 
 Revenu et fortune
 
@@ -128,22 +164,9 @@ de prêt au titre de l’aide aux exploitations.
 
 l’aide aux exploitations en vertu de l’art. 1, al. 1, let. b, est réduit de 10 % par tranche supplémentaire de 5000 francs. Lorsque le montant résultant de cette réduction
 est inférieur à 20 % du prêt avant déduction, il n’est pas versé.
-
-3
-4
-
-2
-
-RS 910.13
-RS 412.10
-
-Mesures d’accompagnement social
-
-914.11
-
 3 Est considéré comme revenu déterminant le revenu imposable calculé selon la loi
 
-fédérale du 14 décembre 1990 sur l’impôt fédéral direct5, déduction faite de 40 000
+fédérale du 14 décembre 1990 sur l’impôt fédéral direct8, déduction faite de 40 000
 francs pour les requérants mariés.
 4 Si la fortune épurée du requérant dépasse 600 000 francs avant l’octroi du prêt, il
 
@@ -191,6 +214,8 @@ Charge supportable
 sorte que la charge soit supportable.
 2 La charge est considérée comme supportable si le requérant est à même:
 
+8
+
 a.
 
 de couvrir les dépenses courantes de l’exploitation et de sa famille;
@@ -198,6 +223,14 @@ de couvrir les dépenses courantes de l’exploitation et de sa famille;
 b.
 
 d’assurer le service des intérêts;
+
+RS 642.11
+
+3
+
+914.11
+
+Agriculture
 
 c.
 
@@ -214,16 +247,6 @@ de rester solvable.
 3 Par exploitation, la somme des prêts et des crédits, additionnée au solde des crédits
 
 d’investissements et des prêts au titre de l’aide aux exploitations accordés antérieurement, ne doit pas dépasser les montants suivants:
-5
-
-RS 642.11
-
-3
-
-914.11
-
-Agriculture
-
 francs
 
 a.
@@ -280,18 +303,18 @@ Obligation de tenir une comptabilité
 1 Pendant la durée du prêt, la comptabilité d’exploitation doit être remise au canton à
 
 sa demande.
-2 Exceptionnellement,
-
-pour des prêts inférieurs au montant limite mentionné à
-l’art. 10, al. 2, des notes spécifiques à l’exploitation peuvent être remises.
 
 4
 
 Mesures d’accompagnement social
 
-Art. 12
-
 914.11
+
+2 Exceptionnellement,
+
+pour des prêts inférieurs au montant limite mentionné à
+l’art. 10, al. 2, des notes spécifiques à l’exploitation peuvent être remises.
+Art. 12
 
 Garanties
 
@@ -316,7 +339,7 @@ la construction de bâtiments ou l’utilisation du sol à des fins non agricole
 c.
 
 la cessation de l’exploitation à titre personnel selon l’art. 9 de la loi fédérale
-du 4 octobre 1991 sur le droit foncier rural6, sauf s’il s’agit de l’affermage à
+du 4 octobre 1991 sur le droit foncier rural9, sauf s’il s’agit de l’affermage à
 un descendant;
 
 d.
@@ -349,9 +372,9 @@ Art. 14
 
 Remboursement
 
-1 L’autorité qui rend la décision fixe le délai pour le remboursement du prêt. Ce dé-
+1 L’autorité qui rend la décision fixe le délai pour le remboursement du prêt. Ce
 
-lai ne doit pas dépasser 20 ans.
+délai ne doit pas dépasser 20 ans.
 2 Le délai de remboursement des prêts doit être fixé en fonction des possibilités éco-
 
 nomiques de l’emprunteur.
@@ -362,11 +385,7 @@ au plus le remboursement des prêts visés à l’art. 1, al. 1, let. a.
 
 tions économiques de l’emprunteur se détériorent pour des raisons qui ne lui sont
 pas imputables.
-5 Si la situation financière de l’emprunteur s’améliore nettement, le canton peut
-
-augmenter de manière appropriée les tranches d’amortissement pendant la durée du
-contrat ou exiger le remboursement anticipé du solde du prêt.
-6
+9
 
 RS 211.412.11
 
@@ -376,22 +395,25 @@ RS 211.412.11
 
 Agriculture
 
+5 Si la situation financière de l’emprunteur s’améliore nettement, le canton peut
+
+augmenter de manière appropriée les tranches d’amortissement pendant la durée du
+contrat ou exiger le remboursement anticipé du solde du prêt.
 Art. 15
 
 Aliénation avec profit
 
-1 L’aliénation avec profit avant l’échéance du délai de remboursement convenu en-
+1 L’aliénation avec profit avant l’échéance du délai de remboursement convenu
 
-traîne l’obligation de restituer les prêts au titre de l’aide aux exploitations et de payer
-rétroactivement un intérêt de 5 %. En cas de remboursement anticipé, l’obligation du
-versement rétroactif des intérêts échoit cinq ans après le remboursement, mais au
-plus tard au terme du délai de remboursement convenu.
+entraîne l’obligation de restituer les prêts au titre de l’aide aux exploitations et de
+payer rétroactivement un intérêt de 5 %. En cas de remboursement anticipé,
+l’obligation du versement rétroactif des intérêts échoit cinq ans après le remboursement, mais au plus tard au terme du délai de remboursement convenu.
 2 Le profit est calculé selon les art. 31, al. 1, 32 et 33 de la loi fédérale du 4 octobre
-1991 sur le droit foncier rural7. L’office fixe les valeurs d’imputation.
+1991 sur le droit foncier rural10. L’office fixe les valeurs d’imputation.
 3 Additionné au montant de la contribution à rembourser, l’intérêt ne doit pas dépas-
 
 ser le profit.
-Art. 168
+Art. 1611
 
 Financement
 
@@ -421,6 +443,11 @@ Aides à la reconversion professionnelle
 
 1 Les aides à la reconversion professionnelle comprennent:
 
+10
+11
+
+6
+
 a.
 
 des contributions aux frais de reconversion professionnelle;
@@ -429,24 +456,18 @@ b.
 
 des contributions aux coûts de la vie.
 
-2 Par
-
-exploitation, une seule personne peut demander l’octroi d’une aide à la
-reconversion professionnelle.
-
-7
-8
-
-6
-
 RS 211.412.11
 Voir toutefois l’art. 7 al. 1 de l’O du 5 nov. 2003 sur la sécheresse (RS 914.12).
 
 Mesures d’accompagnement social
 
-Art. 20
-
 914.11
+
+2 Par
+
+exploitation, une seule personne peut demander l’octroi d’une aide à la
+reconversion professionnelle.
+Art. 20
 
 Conditions
 
@@ -484,9 +505,10 @@ Art. 21
 Reconversions professionnelles donnant droit au soutien
 
 1 La reconversion à une profession non agricole doit durer au moins six mois.
-2 Elle doit répondre aux critères d’une procédure de qualification reconnue selon les
+2 Elle doit répondre aux critères de la procédure de qualification prévue par une
 
-art. 38 à 44 de la loi du 13 décembre 2002 sur la formation professionnelle9.
+ordonnance sur la formation visée à l’art. 19 LFPr12 ou comprendre une formation
+tertiaire.13
 Art. 22
 
 Contributions
@@ -505,20 +527,23 @@ Frais de reconversion professionnelle imputables
 
 Sont imputés aux frais de reconversion professionnelle les frais de scolarité ou de
 cours, ainsi que l’indemnité de déplacement, calculée selon la loi fédérale du
-14 décembre 1990 sur l’impôt fédéral direct10.
-
-9
-10
+14 décembre 1990 sur l’impôt fédéral direct14.
+12
+13
+14
 
 RS 412.10
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 887).
 RS 642.11
 
 7
 
 914.11
-Art. 24
 
 Agriculture
+
+Art. 24
 
 Echelonnement des contributions aux coûts de la vie
 
@@ -583,8 +608,12 @@ Art. 26
 
 Demandes, examen des demandes et décision
 
-1 Les demandes d’aides doivent être adressées au canton.
+1 Les demandes d’aides doivent être adressées au canton avant la cessation d’exploi-
+
+tation.15
 2 Le dossier de demande doit notamment comprendre les pièces suivantes:
+
+15
 
 8
 
@@ -604,6 +633,11 @@ d.
 
 données sur l’exploitation gérée jusqu’au dépôt de la demande;
 
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 887).
+
+Mesures d’accompagnement social
+
 e.
 
 date probable de la cessation d’exploitation;
@@ -615,8 +649,6 @@ nom et adresse de la personne qui reprend les terres;
 g.
 
 situation en matière de revenu et de fortune.
-
-Mesures d’accompagnement social
 
 914.11
 
@@ -644,7 +676,7 @@ Mention au registre foncier
 
 droit public est inscrite comme mention au registre foncier, interdisant que la surface
 restant au requérant et le bâtiment fassent partie d’une exploitation au sens de
-l’ordonnance du 7 décembre 1998 sur la terminologie agricole11.
+l’ordonnance du 7 décembre 1998 sur la terminologie agricole16.
 2 Cette mention est valable pour une durée de 20 ans à compter de la cessation
 
 d’exploitation. Les coûts sont à la charge du requérant. Pendant le délai précité, la
@@ -660,17 +692,14 @@ francs.
 2 Lorsqu’une reconversion professionnelle est interrompue, les aides allouées doi-
 
 vent être remboursées si le bénéficiaire continue à exploiter son entreprise. A ce
-remboursement s’ajoutent des frais administratifs de 1000 francs. L’office peut renoncer partiellement ou entièrement au remboursement en cas de difficultés financières dont le requérant n’est pas responsable.
+remboursement s’ajoutent des frais administratifs de 1000 francs. L’office peut
+renoncer partiellement ou entièrement au remboursement en cas de difficultés financières dont le requérant n’est pas responsable.
 3 Quiconque reprend, après l’octroi d’aides à la reconversion professionnelle et après
 
 la cessation d’exploitation, une exploitation dans un délai de 20 ans à compter du
 dernier versement et touche des paiements directs conformément à l’ordonnance du
-7 décembre 1998 sur les paiements directs12, doit rembourser les aides à la reconversion professionnelle. Les délais impartis pour le remboursement, le paiement des
-intérêts et l’acquittement des frais administratifs sont régis par l’al. 1. Le montant à
-verser est déduit des paiements directs.
-
-11
-12
+7 décembre 1998 sur les paiements directs17, doit rembourser les aides à la reconver16
+17
 
 RS 910.91
 RS 910.13
@@ -678,9 +707,13 @@ RS 910.13
 9
 
 914.11
-Art. 30
 
 Agriculture
+
+sion professionnelle. Les délais impartis pour le remboursement, le paiement des
+intérêts et l’acquittement des frais administratifs sont régis par l’al. 1. Le montant à
+verser est déduit des paiements directs.
+Art. 30
 
 Haute surveillance
 
@@ -695,12 +728,12 @@ Art. 31
 Abrogation du droit en vigueur
 
 L’ordonnance du 7 décembre 1998 sur l’aide aux exploitations accordée à titre de
-mesure d’accompagnement social13 est abrogée.
+mesure d’accompagnement social18 est abrogée.
 Art. 32
 
 Modification du droit en vigueur
 
-L’ordonnance du 5 novembre 2003 sur la sécheresse14 est modifiée comme suit:
+L’ordonnance du 5 novembre 2003 sur la sécheresse19 est modifiée comme suit:
 Art. 7, al. 1
 ...
 Art. 8
@@ -713,8 +746,8 @@ Entrée en vigueur
 2 La section 2 (art. 19 à 30) entre en vigueur le 1er janvier 2004 et reste applicable
 jusqu’au 31 décembre 2011.
 
-13
-14
+18
+19
 
 10
 
