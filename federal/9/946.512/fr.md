@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904"
 title: "Ordonnance du 17 juin 1996 sur le système suisse d'accréditation et la désignation de laboratoires d'essais et d'organismes d'évaluation de la conformité, d'enregistrement et d'homologation (Ordonnance sur l'accréditation et la désignation, OAccD)"
 short: "OAccD"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20040101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1904_1904_1904/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1904_1904_1904-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le système suisse d’accréditation et la désignation
 de laboratoires d’essais et d’organismes d’évaluation
 de la conformité, d’enregistrement et d’homologation
 (Ordonnance sur l’accréditation et la désignation, OAccD)
-du 17 juin 1996 (Etat le 9 décembre 2003)
+du 17 juin 1996 (Etat le 4 avril 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 10, 15 et 16 de la loi fédérale du 6 octobre 1995 sur les entraves
@@ -110,9 +110,9 @@ b.
 
 les laboratoires d’essais et les organismes d’évaluation de la conformité publics suisses.
 
-2 Peuvent également être accrédités, après consultation du Secrétariat d’Etat à l’éco-
+2 Peuvent également être accrédités, compte tenu des intérêts de l’économie natio-
 
-nomie (seco)7 et en prenant en compte les intérêts de l’économie nationale et les relations économiques extérieures de la Suisse:
+nale et des relations économiques extérieures de la Suisse:
 a.
 
 les laboratoires d’essais et les organismes d’évaluation de la conformité qui
@@ -122,20 +122,20 @@ Suisse;
 b.
 
 les laboratoires d’essais et les organismes d’évaluation de la conformité
-étrangers.
+étrangers.7
 
-3 Après consultation du seco et en prenant en compte les intérêts de l’économie na-
+3 Compte tenu des intérêts de l’économie nationale et des relations économiques ex-
 
-tionale et les relations économiques extérieures de la Suisse, les organismes étrangers d’accréditation peuvent être autorisés à procéder à des accréditations en Suisse.
-L’article 38 est réservé.
+térieures de la Suisse, les organismes étrangers d’accréditation peuvent être autorisés
+à procéder à des accréditations en Suisse. L’art. 38 est réservé.8
 
 7
+8
 
 2
 
-Nouvelle dénomination selon l’art. 21 ch. 22 de l’O du 17 nov. 1999, en vigueur depuis le
-1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans tout le
-présent texte.
+Nouvelle teneur selon le ch. I de l'O du 10 mars 2006 (RO 2006 1089).
+Nouvelle teneur selon le ch. I de l'O du 10 mars 2006 (RO 2006 1089).
 
 Accréditation et désignation
 
@@ -145,27 +145,26 @@ Section 2
 
 Service d’accréditation suisse
 
-Art. 5
-1 L’Office fédéral de métrologie et d’accréditation (metas)8 gère le Service
-d’accréditation suisse (SAS).
+Art. 59
+1 Le Secrétariat d’Etat à l’économie (seco) gère le Service d’accréditation suisse
+
+(SAS).
 2 Le SAS doit répondre aux critères internationaux pertinents, tels qu’ils sont no-
 
-tamment définis dans les normes et principes figurant dans l’annexe 1.
+tamment définis dans les normes figurant dans l’annexe 1.
 
 Section 3
 
 Commission d’accréditation
 
 Art. 6
-1 Le Département fédéral de justice et police (DFJP), en accord avec le Département
+1 Le Département fédéral de l’économie (DFE) nomme une Commission d’accré-
 
-fédéral de l’économie (DFE), nomme une Commission d’accréditation. Celle-ci est
-composée de onze membres au maximum et doit être représentative des différents
-milieux intéressés.9
+ditation. Celle-ci est composée de onze membres au maximum et doit être représentative des différents milieux intéressés.10
 2 La Commission d’accréditation conseille les autorités qui traitent d’accréditation
 
 pour toutes les questions en la matière.
-3 Le DFJP règle l’organisation et les tâches de la Commission d’accréditation.
+3 Le DFE règle l’organisation et les tâches de la Commission d’accréditation.11
 
 Section 4
 
@@ -186,15 +185,14 @@ Demande d’accréditation
 
 Art. 8
 Les demandes d’accréditation sont à adresser au SAS avec la documentation nécessaire.
-8
 
 9
+10
+11
 
-La désignation de l’unité administrative et de son abréviation a été adaptée selon l’art. 4a
-de l’O du 15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l'O du 10 mars 2006 (RO 2006 1089).
+Nouvelle teneur selon le ch. I de l'O du 10 mars 2006 (RO 2006 1089).
+Nouvelle teneur selon le ch. I de l'O du 10 mars 2006 (RO 2006 1089).
 
 3
 
@@ -206,13 +204,12 @@ Section 6
 
 Evaluation de la demande d’accréditation
 
-Art. 910
+Art. 912
 
 Critères pour l’évaluation
 
-L’évaluation de la demande d’accréditation répondra aux critères internationaux
-pertinents, tels qu’ils sont notamment définis dans les normes et principes figurant
-dans l’annexe 1.
+L’évaluation de la demande d’accréditation répondra aux critères internationaux pertinents, tels qu’ils sont notamment définis dans les normes et principes figurant dans
+l’annexe 1.
 Art. 10
 
 Auditeurs
@@ -224,7 +221,7 @@ sent au nom du SAS.
 3 Dans des cas fondés, le requérant peut demander dans les dix jours à compter de la
 
 communication la désignation d’autres auditeurs. S’il y a contestation, le chef du
-SAS est appelé à trancher.11
+SAS est appelé à trancher.13
 Art. 11
 
 Recours à d’autres organismes
@@ -252,14 +249,14 @@ Droit d’accès et devoir de renseignement
 Le requérant doit garantir aux auditeurs l’accès à ses locaux et installations et fournir
 tous les renseignements utiles à l’évaluation de sa demande.
 
-10
-11
+12
+13
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4323).
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4323).
 
 Accréditation et désignation
@@ -276,8 +273,8 @@ sibilité de s’exprimer.
 2 Sur cette base, le responsable d’audit propose soit d’octroyer l’accréditation sans
 
 réserve, soit de l’assortir de charges ou de conditions, soit de la refuser. Le SAS
-transmet cette proposition pour avis à la Commission d’accréditation.12
-3 La proposition et l’avis de la Commission d’accréditation sont transmis pour décision au chef du SAS.13
+transmet cette proposition pour avis à la Commission d’accréditation.14
+3 La proposition et l’avis de la Commission d’accréditation sont transmis pour décision au chef du SAS.15
 
 Section 7
 
@@ -286,8 +283,8 @@ Octroi de l’accréditation
 Art. 14
 1 Sur la base de la proposition et de l’avis de la Commission d’accréditation, le chef
 
-du SAS délivre ou refuse l’accréditation.14
-2 Le DFJP décide de l’accréditation pour les domaines d’activité relevant du metas.
+du SAS délivre ou refuse l’accréditation.16
+2 ... 17
 3 L’octroi de l’accréditation peut être assorti de charges ou de conditions.
 4 A titre de confirmation, le requérant reçoit un document d’accréditation qui con-
 
@@ -307,30 +304,32 @@ Durée de l’accréditation
 L’accréditation est octroyée pour une durée limitée qui n’excède pas cinq ans. Sur
 demande, et après réévaluation, elle peut être prolongée pour une durée maximum de
 cinq ans.
+
+14
+15
+16
+17
+
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Abrogé par le ch. I de l'O du 10 mars 2006 (RO 2006 1089).
+
+5
+
+946.512
 Art. 16
+
+Commerce extérieur
 
 Droits des organismes accrédités
 
 Les organismes accrédités peuvent, dans leurs relations commerciales, utiliser les
 sigles correspondant à leur domaine d’activité tels qu’ils figurent dans l’annexe 4.
-
-12
-13
-14
-
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-
-5
-
-946.512
 Art. 17
-
-Commerce extérieur
 
 Obligations des organismes accrédités
 
@@ -357,7 +356,7 @@ assument, dans tous les cas, la responsabilité des travaux exécutés en soustr
 
 b.
 
-doivent être en mesure de prouver que l’organisme sous-traitant est compétent au sens du 1er alinéa.
+doivent être en mesure de prouver que l’organisme sous-traitant est compétent au sens de l’al. 1.
 
 Section 9
 Contrôles, adaptation, suspension et retrait de l’accréditation
@@ -369,35 +368,32 @@ Contrôles
 
 nisme accrédité ne satisfait plus aux conditions d’accréditation, le SAS peut en tout
 temps procéder à des examens.
-2 Les articles 11 et 12 s’appliquent par analogie.
+2 Les art. 11 et 12 s’appliquent par analogie.
 
-Art. 2015
+Art. 2018
 
 Adaptation des documents d’accréditation
 
 Si le statut juridique ou la situation d’un organisme accrédité subissent une modification sans influence sur le personnel, les installations ou l’organisation, le chef du
 SAS peut adapter les documents d’accréditation sur demande.
-Art. 21
 
-Suspension et révocation de l’accréditation
-
-Lorsque les conditions d’accréditation ne sont plus remplies, le chef du SAS peut,
-après avoir entendu la Commission d’accréditation, suspendre ou révoquer l’accréditation avec effet immédiat.16 Dans les cas de peu de gravité, le SAS peut imposer
-
-15
-16
+18
 
 6
 
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4323).
 
 Accréditation et désignation
 
+Art. 21
+
 946.512
 
+Suspension et révocation de l’accréditation
+
+Lorsque les conditions d’accréditation ne sont plus remplies, le chef du SAS peut,
+après avoir entendu la Commission d’accréditation, suspendre ou révoquer l’accréditation avec effet immédiat.19 Dans les cas de peu de gravité, le SAS peut imposer
 des charges ou des conditions supplémentaires jusqu’à ce que l’organisme concerné
 remédie aux manquements constatés.
 
@@ -435,6 +431,17 @@ conclu des arrangements.
 sont indiqués le nom, l’adresse et les personnes responsables ainsi que la durée et le
 domaine de l’accréditation.
 
+19
+
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+
+7
+
+946.512
+
+Commerce extérieur
+
 Chapitre 3
 Désignation d’organismes d’essais, d’évaluation de la conformité,
 d’enregistrement et d’homologation
@@ -444,23 +451,12 @@ Art. 24
 1 La désignation et ses effets sont régis par l’accord international applicable.
 2 Pour autant que l’accord international n’en dispose pas autrement:
 
-a.17 les art. 29, 31, al. 2, 33, al. 1 et 3, et 34 à 36 et 38 s’appliquent aux organismes qui, en vertu d’autres règlements, sont habilités à exercer des fonctions
+a.20 les art. 29, 31, al. 2, 33, al. 1 et 3, et 34 à 36 et 38 s’appliquent aux organismes qui, en vertu d’autres règlements, sont habilités à exercer des fonctions
 publiques d’essai, d’évaluation de la conformité, d’enregistrement ou
 d’homologation;
-
-17
-
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-
-7
-
-946.512
 b.
 
-Commerce extérieur
-
-les articles 25 à 38 s’appliquent à tous les autres organismes.
+les art. 25 à 38 s’appliquent à tous les autres organismes.
 
 Section 2
 
@@ -475,8 +471,8 @@ concerné, aux conditions exigées en vertu de l’accord international.
 fère à l’accréditation, une accréditation fondée sur la présente ordonnance constitue
 une présomption de conformité aux conditions de désignation dans le domaine d’activité concerné.
 3 Faute de réglementation dans l’accord concernant les conditions de désignation, le
-requérant doit satisfaire aux conditions de l’annexe 5.18
-4 Il n’existe pas de droit à la désignation.19
+requérant doit satisfaire aux conditions de l’annexe 5.21
+4 Il n’existe pas de droit à la désignation.22
 
 Section 3
 
@@ -490,13 +486,28 @@ le domaine concerné (autorité de désignation).
 
 concertent et désignent l’autorité principalement responsable de la demande.
 
+20
+21
+22
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2002 (RO 2002 2140).
+Introduit par le ch. I de l’O du 29 mai 2002 (RO 2002 2140).
+
+Accréditation et désignation
+
 Section 4
 
 Traitement de la demande
 
 Art. 27
 
-Communication au seco
+Communication au seco23
+
+946.512
 
 L’autorité de désignation donne connaissance de toute demande de désignation au
 seco.
@@ -509,23 +520,8 @@ Examen de la demande
 dans l’accord international.
 2 Lors du traitement de la demande, elle collabore avec le SAS si, pour l’évaluation
 
-de la compétence de l’organisme, il est fait référence à l’accréditation.20
-18
-19
-20
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 29 mai 2002 (RO 2002 2140).
-Introduit par le ch. I de l’O du 29 mai 2002 (RO 2002 2140).
-Introduit par le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-
-Accréditation et désignation
-
-Art. 2921
-
-946.512
+de la compétence de l’organisme, il est fait référence à l’accréditation.24
+Art. 2925
 
 Transmission de la demande
 
@@ -536,13 +532,13 @@ désigner auprès de l’instance compétente en vertu de l’accord internation
 
 des procédures de décision supplémentaires, le seco informe les autorités concernées
 du résultat de ces procédures.
-Art. 3022
+Art. 3026
 
 Rejet de la demande
 
 Si le requérant ne remplit pas les conditions visée à l’art. 25, l’autorité de désignation prononce le rejet de la demande, après avoir consulté le seco.
 
-Section 523
+Section 527
 
 Décision
 
@@ -553,6 +549,31 @@ naissance, l’autorité de désignation rend une décision d’octroi de la dé
 désignation peut être assortie de charges ou de conditions; elle est communiquée
 immédiatement au requérant et accompagnée d’une liste des droits et des obligations
 découlant de la désignation.
+23
+
+24
+25
+26
+27
+
+Nouvelle dénomination selon l’art. 21 ch. 22 de l’O du 17 nov. 1999, en vigueur depuis le
+1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Introduit par le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+
+9
+
+946.512
+
+Commerce extérieur
+
 2 En même temps que la décision d’octroi de la désignation, l’autorité de désignation
 
 transmet au requérant l’information sur la reconnaissance selon l’accord international, ainsi que tout autre information pertinente, notamment au sujet de l’attribution
@@ -576,28 +597,11 @@ réfère à l’accréditation.
 2 Les organismes désignés annoncent spontanément et sans délai à l’autorité de dési-
 
 gnation toute modification concernant les conditions de désignation.
-21
-22
-23
-
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-
-9
-
-946.512
-
-Commerce extérieur
-
 3 L’autorité de désignation a le droit de procéder en tout temps à des contrôles si des
 
 indices portent à croire qu’un organisme désigné ne satisfait plus aux conditions de
 désignation.
-4 L’article 12 est applicable.
+4 L’art. 12 est applicable.
 
 Art. 33
 
@@ -622,6 +626,8 @@ Information
 Art. 34
 1 Sur demande, l’autorité de désignation fournit des renseignements sur:
 
+10
+
 a.
 
 les principes, les conditions à remplir, la procédure, les émoluments et les effets de la désignation;
@@ -629,6 +635,10 @@ les principes, les conditions à remplir, la procédure, les émoluments et les 
 b.
 
 les organismes désignés en Suisse relevant de son domaine de compétence.
+
+Accréditation et désignation
+
+946.512
 
 2 Le seco tient à jour un registre des organismes désignés et reconnus par la Suisse
 
@@ -653,13 +663,6 @@ Utilisation de documents et de sigles
 
 d’aucune manière qui puisse prêter à confusion quant à la légitimité, au domaine ou
 à la durée de l’accréditation.
-
-10
-
-Accréditation et désignation
-
-946.512
-
 2 Il en va de même des organismes désignés quant à leur désignation.
 
 Art. 37
@@ -668,7 +671,7 @@ Emoluments
 
 L’organisme supporte les coûts qu’il engendre dans le cadre des procédures prévues
 dans la présente ordonnance. Les émoluments perçus à cet effet sont fixés sur la base
-des prescriptions applicables par les autorités compétentes dans le cadre des procédures correspondantes.24
+des prescriptions applicables par les autorités compétentes dans le cadre des procédures correspondantes.28
 Art. 38
 
 Evaluation par des organismes étrangers en Suisse
@@ -676,21 +679,40 @@ Evaluation par des organismes étrangers en Suisse
 1 Le seco, en accord avec le chef du SAS, peut délivrer aux organismes étrangers
 
 d’accréditation ou aux organismes effectuant des activités analogues l’autorisation,
-au sens de l’art. 271, al. 1, du code pénal25, d’évaluer le SAS ou des organismes
-suisses accrédités ou susceptibles de l’être.26
+au sens de l’art. 271, al. 1, du code pénal29, d’évaluer le SAS ou des organismes
+suisses accrédités ou susceptibles de l’être.30
 2 Le seco, en accord avec l’autorité de désignation, peut délivrer aux organismes
 
 étrangers compétents l’autorisation, au sens de l’art. 271, al. 1, du code pénal,
-d’évaluer l’autorité de désignation ou des organismes suisses désignés ou susceptibles de l’être.27
+d’évaluer l’autorité de désignation ou des organismes suisses désignés ou susceptibles de l’être.31
 3 L’autorisation peut être assortie de charges et de conditions et elle est en tout temps
 
 révocable.
+
+28
+29
+30
+31
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4323).
+RS 311.0
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+Nouvelle teneur selon le ch. I de l’O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4323).
+
+11
+
+946.512
+
+Commerce extérieur
 
 Chapitre 5
 
 Dispositions finales
 
-Art. 3928
+Art. 3932
 
 Accords internationaux relatif à la reconnaissance mutuelle
 en matière d’évaluation de la conformité
@@ -698,13 +720,6 @@ en matière d’évaluation de la conformité
 1 Le seco désigne et conduit la délégation suisse auprès des organes des accords sui-
 
 vants:
-
-24
-25
-26
-27
-28
-
 a.
 
 Accord du 3 décembre 1998 entre la Confédération suisse et le Canada sur la
@@ -719,21 +734,6 @@ c.
 
 Annexe I de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier
 1960 instituant l’Association européenne de libre-échange (AELE).
-
-Nouvelle teneur de la phrase selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4323).
-RS 311.0
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Nouvelle teneur selon le ch. I de l’O du 29 mai 2002 (RO 2002 2140).
-
-11
-
-946.512
-
-Commerce extérieur
 
 2 En accord avec les autorités concernées, le seco peut consentir aux décisions prises
 
@@ -753,26 +753,43 @@ les modifications de portée mineure de ces accords.
 3 Faute d’entente entre les autorités concernées, la décision incombe au Conseil fé-
 
 déral.
-Art. 4029
+Art. 4033
 
 Modification des annexes
 
-En accord avec les autres départements concernés, le DFJP peut adapter à
-l’évolution internationale les annexes 1 à 4 et le DFE, l’annexe 5.
+En accord avec les autres départements concernés, le DFE peut adapter les annexes à
+l’évolution internationale.
 Art. 41
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 30 octobre 199130 sur le système suisse d’accréditation est abrogée.
+L’ordonnance du 30 octobre 199134 sur le système suisse d’accréditation est abrogée.
 Art. 42
 
 Dispositions transitoires
 
-1 Les accréditations octroyées en vertu de l’ordonnance du 30 octobre 199131
+1 Les accréditations octroyées en vertu de l’ordonnance du 30 octobre 199135
 
 sur le
 système suisse d’accréditation, demeurent valables conformément aux dispositions
-de cette ordonnance. Les articles 18 à 21 de la présente ordonnance sont réservés.
+de cette ordonnance. Les art. 18 à 21 de la présente ordonnance sont réservés.
+
+32
+33
+34
+35
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 29 mai 2002 (RO 2002 2140).
+Nouvelle teneur selon le ch. I de l'O du 10 mars 2006 (RO 2006 1089).
+[RO 1991 2317]
+[RO 1991 2317]
+
+Accréditation et désignation
+
+946.512
+
 2 Les nouvelles accréditations et les prolongations des accréditations existantes sont
 
 régies par la présente ordonnance. Les demandes qui ont été déposées d’ici à l’entrée
@@ -785,103 +802,88 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1996.
 
-29
-30
-31
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 29 mai 2002 (RO 2002 2140).
-[RO 1991 2317]
-[RO 1991 2317]
-
-946.512
-
-Accréditation et désignation
-
-Annexe 132
-(art. 5, al. 2, et art. 9)33
-
-Critères internationaux pertinents auxquels doit répondre
-le Service d’accréditation suisse34
-
-32
-33
-34
-
-a.
-
-Systèmes d’accréditation de laboratoires d’essais et d’étalonnage – prescriptions générales pour la gestion et la reconnaissance: EN 45 003;
-
-b.
-
-Exigences générales pour l’évaluation et l’accréditation d’organismes de certification/d’enregistrement: EN 45 010 ou ISO/CEI Guide 61;
-
-c.
-
-Exigences générales relatives aux organismes procédant à l’accréditation
-d’organismes d’inspection: ISO/CEI TR 17 010.
-
-Nouvelle teneur selon le ch. II al. 1 de l’O du 29 mai 2002 (RO 2002 2140).
-Nouvelle teneur selon le ch. II 1 de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Les normes mentionnées peuvent être obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour.
-
 13
 
 946.512
 
 Commerce extérieur
 
-Annexe 235
-(art. 7, al. 1)
+Annexe 136
+(art. 5, al. 2, et art. 9)
 
-Critères internationaux applicables aux laboratoires d’essais
-et aux organismes d’évaluation de la conformité36
-
-35
+Critères internationaux pertinents auxquels doit répondre
+le Service d’accréditation suisse37
+Evaluation de la conformité – Exigences générales pour les organes d’accréditation
+procédant à l’accréditation des organes d’évaluation de la conformité: ISO/CEI
+17011.
 
 36
+37
 
 14
 
-a.
+Nouvelle teneur selon le ch. II de l'O du 10 mars 2006 (RO 2006 1089).
+Les normes mentionnées peuvent être obtenues auprès de l’Association suisse de
+normalisation (SNV), Bürglistrasse 29, 8400 Winterthur.
 
-Prescriptions générales concernant la compétence des laboratoires d’étalonnages et d’essais: ISO/CEI 17 025;
-
-b.
-
-Critères généraux pour le fonctionnement de différents types d’organismes
-procédant à l’inspection: EN 45 004, ou ISO/CEI 17020;
-
-c.
-
-Exigences générales relatives aux organismes procédant à la certification de
-produits: EN 45 011 ou ISO/CEI Guide 65;
-
-d.
-
-Exigences générales relatives aux organismes gérant l’évaluation et la certification/enregistrement des systèmes qualité: EN 45 012 ou ISO/IEC Guide
-62;
-
-e.
-
-Critères généraux concernant les organismes de certification procédant à la
-certification du personnel: ISO/CEI 17 024.
-
-Nouvelle teneur selon le ch. II al. 1 de l’O du 29 mai 2002 (RO 2002 2140). Mise à jour
-selon le ch. II 2 de l'O du 5 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4323).
-Les normes mentionnées peuvent être obtenues auprès de l’Association suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthour.
+946.512
 
 Accréditation et désignation
 
-946.512
-Annexe 337
+Annexe 238
+(art. 7, al. 1)
 
-37
+Critères internationaux applicables aux laboratoires d’essais
+et aux organismes d’évaluation de la conformité39
 
-Abrogée par le ch. II al. 2 de l’O du 29 mai 2002 (RO 2002 2140).
+38
+39
+
+a.
+
+Prescriptions générales concernant la compétence des laboratoires d’étalonnages et d’essais: ISO/CEI 17025;
+
+b.
+
+Laboratoires d’analyse de biologie médicale – exigences particulières concernant la qualité et la compétence: ISO 15189;
+
+c.
+
+Exigences générales pour la compétence des producteurs de matériaux de référence (disponible en anglais seulement) Guide ISO 34 en complément à
+ISO/CEI 17025;
+
+d.
+
+Exigences de compétence pour les organisateurs d’essais d’aptitude (PT providers): ILAC G 13 combiné avec ISO/CEI 17020 ou ISO/CEI 17025;
+
+e.
+
+Critères généraux pour le fonctionnement de différents types d’organismes
+procédant à l’inspection: ISO/CEI 17020;
+
+f.
+
+Exigences générales relatives aux organismes procédant à la certification de
+produits: EN 45011 ou ISO/CEI Guide 65;
+
+g.
+
+Exigences générales relatives aux organismes gérant l’évaluation et la certification/l’enregistrement des systèmes qualité de management: EN 45012
+ou ISO/CEI Guide 62;
+
+h.
+
+Exigences générales relatives aux organismes gérant l’évaluation et la certification/l’enregistrement des systèmes de management environnemental
+(SME): ISO/CEI Guide 66;
+
+i.
+
+Critères généraux concernant les organismes de certification procédant à la
+certification du personnel: ISO/CEI 17024.
+
+Nouvelle teneur selon le ch. II de l'O du 10 mars 2006 (RO 2006 1089).
+Les normes mentionnées peuvent être obtenues auprès de l’Association suisse de
+normalisation (SNV), Bürglistrasse 29, 8400 Winterthur.
 
 15
 
@@ -889,16 +891,27 @@ Abrogée par le ch. II al. 2 de l’O du 29 mai 2002 (RO 2002 2140).
 
 Commerce extérieur
 
-Annexe 4
-(art. 16)
+Annexe 340
+
+40
 
 16
 
-946.512
+Abrogée par le ch. II al. 2 de l’O du 29 mai 2002 (RO 2002 2140).
 
 Accréditation et désignation
 
-Annexe 538
+946.512
+Annexe 4
+(art. 16)
+
+17
+
+946.512
+
+Commerce extérieur
+
+Annexe 541
 (art. 25, al. 3)
 
 Conditions pour la désignation d’organismes d’évaluation
@@ -940,17 +953,19 @@ L’organisme désigné doit:
 – pouvoir assurer l’ensemble des tâches assignées par la législation sectorielle relative à un tel organisme et pour lesquelles il a été désigné, que
 ces tâches soient effectuées par l’organisme même ou sous sa responsabilité;
 
-38
+41
+
+18
 
 Introduite par le ch. II al. 3 de l’O du 29 mai 2002 (RO 2002 2140).
 
-17
-
-946.512
-
-Commerce extérieur
+Accréditation et désignation
 
 –
+
+–
+
+946.512
 
 notamment disposer du personnel et posséder les moyens nécessaires
 pour accomplir de façon adéquate les tâches techniques et administratives liées à l’exécution des évaluations et vérifications. Cela suppose
@@ -961,7 +976,6 @@ lui ont été désigné par rapport aux exigences de la législation sectorielle
 relative aux produits concernés, et
 également avoir accès au matériel nécessaire pour les vérifications requises, notamment pour les vérifications exceptionnelles.
 
-–
 4
 
 Le personnel chargé de contrôles doit:
@@ -988,4 +1002,10 @@ Le personnel de l’organisme désigné chargé des contrôles est lié par le s
 professionnel pour tout ce qu’il apprend dans l’exercice de ses fonctions
 (sauf à l’égard des organes de contrôle compétents) dans le cadre des activités comme organisme désigné.
 
-18
+19
+
+946.512
+
+20
+
+Commerce extérieur
