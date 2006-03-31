@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "212.1"
 title: "Kindergartengesetz"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/77522/de"
+version: "2006-04-01"
+source: "https://www.lexfind.ch/tolv/77523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15556"
 format: "pdf"
 ---
@@ -196,16 +196,16 @@ Volksschulgesetzes vom 13. Januar 198330 über das Dienstverhältnis der
 Lehrer sachgemäss angewendet, soweit dieses Gesetz keine besonderen
 Vorschriften enthält.
 Volles Pensum
-Art. 28ter. 31
+Art. 28ter.31
 1
 Die Kindergärtnerin mit vollem Pensum:
-a) erteilt 22 Lektionen Unterricht je Woche;
+a) erteilt 22 Lektionen Unterricht je Woche, in der Berufseinführung 21
+Lektionen;
 b) erfüllt die weiteren Aufgaben, die mit der Vor- und Nachbereitung des
 Unterrichts sowie der Beratung und Betreuung der von ihr unterrichteten
 Kinder zusammenhängen, einschliesslich Mitwirkung an
 Schulveranstaltungen und Zusammenarbeit mit den Eltern.
-2
-Sie ist überdies verpflichtet, im Umfang von zwei Lektionen Unterricht je
+2 Sie ist überdies verpflichtet, im Umfang von zwei Lektionen Unterricht je
 Woche an Veranstaltungen teilzunehmen, deren Besuch der Schulrat oder die
 zuständige Stelle des Staates anordnen.
 3
@@ -213,9 +213,10 @@ Art. 88 Abs. 3 und Art. 108 Abs. 3 des Volksschulgesetzes vom 13. Januar
 198332 bleiben vorbehalten.
 Teilpensum
 Art. 28quater.33
-1
-Für die Kindergärtnerin mit einem Teilpensum wird Art. 77bis des
 
+1
+
+Für die Kindergärtnerin mit einem Teilpensum wird Art. 77bis des
 Volksschulgesetzes vom 13. Januar 198334 sachgemäss angewendet.
 
 V. Aus- und Fortbildung der Kindergärtnerin
@@ -223,8 +224,7 @@ Ausbildung
 Art. 29.
 1
 Dem Staat obliegt die Ausbildung der Kindergärtnerinnen.
-2
-Er kann sich an Seminaren für Kindergärtnerinnen beteiligen und eigene
+2 Er kann sich an Seminaren für Kindergärtnerinnen beteiligen und eigene
 Seminare führen.
 Wahlfähigkeit
 Art. 30.
@@ -249,8 +249,7 @@ Fortbildungskursen verpflichten.
 Vbis. Besoldung der Kindergärtnerin40
 Besoldung
 Art. 31bis.41
-1
-Die Besoldung der Kindergärtnerinnen richtet sich nach dem Gesetz über
+1 Die Besoldung der Kindergärtnerinnen richtet sich nach dem Gesetz über
 die Besoldung der Volksschullehrer42.
 
 VI. Schlussbestimmungen
@@ -281,15 +280,14 @@ Kindergärtnerinnen, die keine Berufsausbildung an einem vom
 Erziehungsrat anerkannten Seminar abgeschlossen haben und bei
 Vollzugsbeginn dieses Gesetzes im Kanton St.Gallen ihren Beruf ausüben,
 sind dazu weiter zugelassen.
-2
-Sie können jedoch vom zuständigen Departement 49 zum Besuch besonderer
+2 Sie können jedoch vom zuständigen Departement 49 zum Besuch besonderer
 Fortbildungskurse verpflichtet werden.
 Vollzugsbeginn
 Art. 36.
-1
-Dieses Gesetz tritt am 1. Januar 1975 in Vollzug.
 
-Finanzreferendum<
+1 Dieses Gesetz tritt am 1. Januar 1975 in Vollzug.
+
+Finanzreferendum
 Art. 37.
 1 Dieses Gesetz untersteht gemäss Art. 6 des Gesetzes über Referendum und
 Initiative vom 27. November 196750 dem obligatorischen Finanzreferendum.
@@ -302,7 +300,9 @@ nGS 20-66 (sGS 813.1); Abschnitt II Ziff. 1 des VI. NG zum LBG vom 8.
 November 1990, nGS 25-71 (sGS 213.51); Abschnitt II des II. NG zum VSG
 vom 22. Juni 1995, nGS 30-71 (sGS 213.1); Abschnitt III des III. NG zum
 VSG vom 18. Juni 1998, nGS 33-57 (sGS 213.1); Abschnitt II Ziff. 2 des
-VII. Nachtrags zum VSG vom 8. Januar 2004, nGS 39-53 (sGS 213.1).
+VII. Nachtrags zum VSG vom 8. Januar 2004, nGS 39-53 (sGS 213.1);
+Art. 30 des G über die Pädagogische Hochschule des Kantons St.Gallen vom
+19. April 2006, nGS 41-39 (sGS 216.0).
 2 ABl 1973, 57.
 3 Geändert durch III. NG zum VSG.
 4 Fassung gemäss Art. 29 FAG.
@@ -333,7 +333,8 @@ Sonderschulen, sGS 213.95.
 28 Eingefügt durch III. NG zum VSG.
 29 Eingefügt durch III. NG zum VSG.
 30 sGS 213.1.
-31 Eingefügt durch III. NG zum VSG.
+31 Geändert durch G über die Pädagogische Hochschule des Kantons
+St.Gallen.
 32 sGS 213.1.
 33 Eingefügt durch III. NG zum VSG.
 34 sGS 213.1.
