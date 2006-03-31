@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Verordnung vom 29. Januar 1997 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2006-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20060315/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20060315-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zugunsten der Entwicklungsländer
 632.911
 
 (Zollpräferenzenverordnung)
-vom 29. Januar 1997 (Stand am 7. März 2006)
+vom 29. Januar 1997 (Stand am 21. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 142 Absatz 2 des Zollgesetzes vom 1. Oktober 19251
@@ -323,6 +323,7 @@ Fr./100 kg brutto
 2981
 
 21
+
 22
 23
 
@@ -357,8 +358,10 @@ frei
 10.00
 10.00
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 22. Dez. 2004, in Kraft seit 1. Febr. 2005
-(AS 2005 581).
+Fassung gemäss Ziff. II Abs. 1 der V vom 22. Dez. 2004 (AS 2005 581). Bereinigt
+gemäss Anhang Ziff. 4 der V vom 1. März 2006 über die Änderung der Anhänge zum
+Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit dem Wegfall der
+Denaturierung von Brotgetreide, in Kraft seit 1. April 2006 (AS 2006 867).
 SR 632.10 Anhang
 LDC = Least Developed Countries (in der Entwicklung am wenigsten fortgeschrittene
 Länder)
@@ -1123,7 +1126,7 @@ anwendbar
 3090
 0909. 1000/
 0910.9900
-1001. 1090
+1001. 1080
 1006. 1010/1020
 2010/2020
 3010/3020
@@ -1132,7 +1135,7 @@ anwendbar
 4020
 4090
 1007. 0090
-1102. 3029
+1102. 3090
 1103. 1931/1932
 1104. 3099
 1105. 1011
@@ -1159,9 +1162,8 @@ anwendbar
 1202. 1099, 2099
 1203. 0090
 1204. 0099
-
+1205. 1031/1039
 36
-37
 
 12
 
@@ -1177,17 +1179,16 @@ frei
 frei
 
 frei
+frei
+frei
+frei
 
 0.60
 0.60
 3.00
 3.00
+3.00
 
-36
-
-frei
-frei
-frei
 0.50
 frei
 LDC: frei
@@ -1196,8 +1197,9 @@ frei
 
 1.00
 
-37
+36
 
+frei
 frei
 frei
 frei
@@ -1219,7 +1221,6 @@ LDC: 6.00 / andere: 3.00
 LDC: 10.00 / andere: 5.00
 LDC: 10.00 / andere: 5.00
 
-ex 1006.4020: nicht denaturiert = Normalansatz minus Fr. 3.00
 ex 1106.3010: Bananenmehl = Normalansatz minus Fr. 4.50
 
 632.911
@@ -1231,7 +1232,6 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-1205. 1031/1039
 1061/1069
 9031/9039
 9061/9069
@@ -1270,11 +1270,11 @@ anwendbar
 1509. 1091/1099
 9091/9099
 1510. 0091/0099
+1511. 1090
+37
+
 38
 
-39
-
-frei
 frei
 frei
 frei
@@ -1301,14 +1301,14 @@ LDC: 0.50
 0.50
 
 frei
-38
+37
 
 frei
 
 1.00
 10.00
 
-39
+38
 
 ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
 3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
@@ -1331,7 +1331,6 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
-1511. 1090
 9018/9019
 9098/9099
 1512. 1190
@@ -1382,6 +1381,7 @@ anwendbar
 3110, 3210
 3910
 4111
+4191, 4210
 
 14
 
@@ -1412,6 +1412,7 @@ LDC: 120.00
 LDC: 50.00 / andere: 25.00
 LDC: 50.00 / andere: 25.00
 LDC: 65.00 / andere: 52.00
+LDC: 50.00
 
 632.911
 
@@ -1422,7 +1423,6 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-4191, 4210
 4910
 5011
 5091, 9011
@@ -1467,7 +1467,9 @@ anwendbar
 9019
 9020
 9031, 9091
-
+9092
+9098
+39
 40
 
 LDC: frei
@@ -1479,13 +1481,12 @@ frei
 Normalansatz minus
 
 LDC: 50.00
-LDC: 50.00
 LDC: 40.00
 LDC: 50.00
 
 22.00
 
-40
+39
 
 LDC: frei
 LDC: frei
@@ -1520,8 +1521,11 @@ frei
 LDC: frei
 frei + bT
 LDC: frei
+LDC: frei
+LDC: frei / andere:40
 
 ex 1701.9999: Kristallzucker, unbearbeitet = Normalansatz minus Fr. 22.00
+ex 2001.9098: Kapern, in Behältnissen von nicht mehr als 5 kg = frei
 
 15
 
@@ -1534,8 +1538,6 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
-9092
-9098
 2002. 1010/1020
 9010
 9029
@@ -1577,16 +1579,16 @@ anwendbar
 3090/8000
 9100/9211
 9299
+9911
+9919
 41
-42
 
+42
 43
 44
 
 16
 
-LDC: frei
-LDC: frei / andere:41
 LDC: frei
 LDC: frei
 LDC: frei
@@ -1612,8 +1614,8 @@ LDC: frei
 LDC: frei
 frei
 LDC: frei
+LDC: frei / andere:42
 LDC: frei / andere:43
-LDC: frei / andere:44
 LDC: frei
 frei
 LDC: frei
@@ -1626,10 +1628,12 @@ LDC: frei
 LDC: frei
 frei
 LDC: frei
+frei
+LDC: frei / andere:44
 
 Normalansatz minus
 
-42
+41
 
 30 %
 
@@ -1638,12 +1642,12 @@ andere: 30%
 andere: 7.50
 andere: 12.50
 
-ex 2001.9098: Kapern, in Behältnissen von nicht mehr als 5 kg = frei
 ex 2002.9010: Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in luftdicht
 verschlossenen Behältnissen, mit einem Gehalt an Trockensubstanz von 25 Gewichtsprozent oder mehr, aus Tomaten und Wasser bestehend, auch mit Salz oder anderen
 Konservierungs- oder Würzzusätzen; Tomatenpulpe, Tomatenpüree und Tomatenkonzentrat, in nicht luftdicht verschlossenen Behältnissen = Normalansatz minus 30 %
 ex 2006.0080; ex 2007.9929: Ananas = frei
 ex 2007.1000: Ananas und tropische Früchte = frei
+ex 2008.9919: Bananen = frei
 
 632.911
 
@@ -1654,8 +1658,6 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-9911
-9919
 9991
 9996
 9997
@@ -1701,14 +1703,13 @@ anwendbar
 1099
 2011
 2019
+2021
+2029/3000
 
 45
 46
 47
-48
 
-frei
-LDC: frei / andere:45
 LDC: frei
 frei
 LDC: frei
@@ -1717,7 +1718,7 @@ LDC: frei
 LDC: frei
 LDC: frei
 LDC: frei
-LDC: frei / andere:46
+LDC: frei / andere:45
 LDC: frei
 LDC: frei / andere:
 LDC: frei
@@ -1730,14 +1731,14 @@ LDC: frei
 LDC: frei
 LDC: frei
 frei
-LDC: frei / andere:47
+LDC: frei / andere:46
 frei
 LDC: frei / andere:
 LDC: frei
 LDC: frei
 LDC: frei
 frei
-LDC: frei / andere:48
+LDC: frei / andere:47
 LDC: frei
 frei
 LDC: frei / andere:
@@ -1752,6 +1753,7 @@ frei + bT
 frei
 frei
 frei
+frei
 
 Normalansatz minus
 
@@ -1763,8 +1765,8 @@ andere:
 
 10.00
 10.00
+10.00
 
-ex 2008.9919: Bananen = frei
 ex 2009.3119, 3919: Zitronensaft, gereinigt, zu technischen Zwecken = frei
 ex 2009.8089, 8099: Dattelsaft = frei
 ex 2009.9069, 9099: auf der Grundlage von Ananas = Normalansatz minus 40 %,
@@ -1781,8 +1783,6 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
-2021
-2029/3000
 2103. 1000/2000
 3011
 3018/9000
@@ -1824,13 +1824,16 @@ anwendbar
 2309. 1021/1029
 2401. 1090, 2090
 3090
-
+2402. 1000
+2010/2020
+9000
+2403. 1000
+48
 49
 50
 
 18
 
-frei
 frei
 frei
 frei
@@ -1841,11 +1844,10 @@ frei
 
 Normalansatz minus
 
-10.00
 5.00
 
+48
 49
-50
 
 frei
 frei + bT
@@ -1881,9 +1883,14 @@ frei
 
 LDC: frei
 LDC: frei
+LDC: frei
+LDC: frei / andere:50
+LDC: frei
+LDC: frei
 
 ex 2106.9021/9023: andere als solche auf der Grundlage von Kernobst = frei + bT
 ex 2106.9024: andere als solche auf der Grundlage von Kernobst = frei
+ex 2402.2010/2020: «Beedies» = frei
 
 632.911
 
@@ -1894,10 +1901,6 @@ Tarif-Nr.
 Präferenz-Zollansatz
 anwendbar
 
-2402. 1000
-2010/2020
-9000
-2403. 1000
 9100/9930
 2501. 0010/
 2706. 0000
@@ -1936,15 +1939,14 @@ anwendbar
 3507. 1010/
 3603. 0000
 3604. 1000/9000
+3605. 0000/
+3808. 9000
+3809. 1010
+3809. 1090/
 51
-52
 
 Normalansatz minus
 
-LDC: frei
-LDC: frei / andere: 51
-LDC: frei
-LDC: frei
 frei
 frei
 frei
@@ -1976,9 +1978,11 @@ frei
 6.00
 
 frei
-52
+51
 
-ex 2402.2010/2020: «Beedies» = frei
+frei
+4.50
+
 3604.1000/9000: aus China = Normalansatz minus 30%; aus den übrigen
 Entwicklungsländern = frei
 
@@ -1993,10 +1997,6 @@ Zollbehandlung zugunsten der Entwicklungsländer
 Präferenz-Zollansatz
 anwendbar
 
-3605. 0000/
-3808. 9000
-3809. 1010
-3809. 1090/
 3811. 2900
 3811. 9090/
 3813. 0000
@@ -2037,14 +2037,17 @@ anwendbar
 5607. 9090/
 5608. 1900
 5608 .9000
-53
+5609. 0000/
+5702. 1000
+5702. 2000
+5702 .3100/
+
+52
 
 20
 
 Normalansatz minus
 
-frei
-4.50
 frei
 frei
 frei
@@ -2093,7 +2096,12 @@ LDC: frei
 LDC: frei
 
 andere: 50 %
-andere:53
+andere:52
+
+LDC: frei
+frei
+
+andere: 50 %
 
 andere: 50 %
 
@@ -2105,10 +2113,6 @@ Zollpräferenzenverordnung
 
 Tarif-Nr.
 
-5609. 0000/
-5702. 1000
-5702. 2000
-5702 .3100/
 5704. 9000
 5705. 0000
 5801. 1000/
@@ -2122,8 +2126,8 @@ Tarif-Nr.
 6602. 0000/
 9706. 0000
 
+53
 54
-55
 
 Präferenz-Zollansatz
 anwendbar
@@ -2131,15 +2135,10 @@ anwendbar
 Normalansatz minus
 
 LDC: frei
-frei
-
-andere: 50 %
-
-LDC: frei
 LDC: frei
 
 andere: 50 %
-andere:54
+andere:53
 
 LDC: frei
 frei
@@ -2151,13 +2150,14 @@ LDC: frei
 andere: 50 %
 
 frei
-55
+54
 
 frei
 
 5705.0000: aus Kokosfasern = Normalansatz minus 75 %; andere = Normalansatz minus
 50 %
-6601.1000/9900: aus Macao = Normalansatz minus 30 %; aus den übrigen Entwicklungsländern = frei
+6601.1000/9900: aus Macao = Normalansatz minus 30 %; aus den übrigen
+Entwicklungsländern = frei
 
 21
 
@@ -2165,7 +2165,7 @@ frei
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Anhang 256
+Anhang 255
 
 Teil 1: Liste der Entwicklungsländer und -gebiete, denen
 Zollpräferenzen gewährt werden
@@ -2211,7 +2211,7 @@ Ghana
 Guinea
 Guinea-Bissau
 Kamerun
-56
+55
 
 22
 
@@ -2270,7 +2270,7 @@ Afghanistan
 Bahrain
 Bangladesch
 Bhutan
-Chinaa) 57
+Chinaa)56
 Indien
 Indonesien
 Irak
@@ -2314,7 +2314,7 @@ Ecuador
 El Salvador
 Grenada
 Guatemala
-57
+56
 
 Jungfern-Inseln, Amerikanische
 Jungfern-Inseln, Britische
@@ -2441,7 +2441,7 @@ Vanuatu
 
 Fussnoten
 a)
-Die Präferenzansätze der Kapitel 50–64 des schweizerischen Zolltarifs58
+Die Präferenzansätze der Kapitel 50–64 des schweizerischen Zolltarifs57
 (Spinnstoffe, Waren daraus und Schuhe) sowie der Nr. 9405.9912 (Lampenschirme) sind
 auf Waren mit Ursprung in diesem Land nicht anwendbar, ausgenommen: Waren der
 Nrn. 5001.0000, 5002.0000, ex 5007.2010 (Pongée-, Habutai-, Honan-, Shantung- oder
@@ -2467,7 +2467,7 @@ Kaffee und Zubereitungen auf der Grundlage dieser Auszüge, Essenzen oder
 Konzentrate) des schweizerischen Zolltarifs beträgt für Waren mit Ursprung in diesem
 Land FR. 144.50 je 100 kg brutto.
 
-58
+57
 
 SR 632.10 Anhang
 
@@ -2477,7 +2477,7 @@ SR 632.10 Anhang
 
 Zollbehandlung zugunsten der Entwicklungsländer
 
-Anhang 359
+Anhang 358
 (Art. 1 Abs. 2)
 
 Präferenzen für LDC im Agrarbereich ab 1. April 2004
@@ -2485,7 +2485,7 @@ Produkt
 
 Konzession für LDC ab 1.4.2004
 Kapitel oder
-Nummer des Tarifs60 (im Verhältnis zum Normaltarif)**
+Nummer des Tarifs59 (im Verhältnis zum Normaltarif)**
 
 Fleisch und geniessbare Schlachtnebenprodukte
 (Fische, Krebstiere, Weichtiere und
@@ -2537,8 +2537,8 @@ Pflanzensäfte und -auszüge)
 
 11
 
+58
 59
-60
 
 26
 

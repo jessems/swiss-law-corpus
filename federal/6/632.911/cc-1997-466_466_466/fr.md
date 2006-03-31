@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/466_466_466"
 title: "Ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2006-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20060315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20060315-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/466_466_466/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-466_466_466-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ en faveur des pays en développement
 632.911
 
 (Ordonnance sur les préférences tarifaires)
-du 29 janvier 1997 (Etat le 7 mars 2006)
+du 29 janvier 1997 (Etat le 21 mars 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 142, al. 2, de la loi fédérale du 1er octobre 1925 sur les douanes1,
@@ -29,12 +29,10 @@ Objet et champ d’application
 1 Aux produits originaires de pays en développement mentionnés dans l’annexe 2
 
 s’appliquent les droits de douane préférentiels mentionnés dans l’annexe 1.
-2 Aux
+2 Aux produits des pays en développement les moins avancés mentionnés dans
 
-produits des pays en développement les moins avancés mentionnés dans
 l’annexe 2, partie 2 (PMA), s’appliquent les droits de douane préférentiels mentionnés dans l’annexe 3. Si les droits mentionnés dans l’annexe 1 sont, pour un certain
 numéro du tarif, plus élevés que ceux qui figurent dans l’annexe 3, le taux préférentiel actuel fixé dans l’annexe 1 demeure pour le numéro du tarif en question.4
-
 3 ...5
 
 Art. 26
@@ -53,7 +51,7 @@ RS 631.0
 2
 RS 632.91
 3
-Nouvelle teneur selon le ch. I de l'O du 1er fév. 2006, en vigueur depuis le 15 mars 2006
+Nouvelle teneur selon le ch. I de l’O du 1er fév. 2006, en vigueur depuis le 15 mars 2006
 (RO 2006 797).
 4
 Introduit par le ch. I de l’O du 27 juin 2001 (RO 2001 2387). Nouvelle teneur selon le
@@ -125,11 +123,11 @@ coco
 1000
 
 2 Si l’état du marché l’exige, le Département fédéral de l’économie9 peut, après
+
 avoir consulté le Département fédéral des finances, modifier les contingents pour les
 marchandises des numéros du tarif 1201, 1202, 1203 et 1206 ainsi que ex 1507,
 ex 1508, ex 1512 et ex 1513; les contingents ne doivent globalement pas dépasser
 5000 tonnes.
-
 Art. 4
 
 Attribution des parts de contingents
@@ -141,6 +139,7 @@ jusqu’à l’épuisement du contingent correspondant.10
 2 L’Administration fédérale des douanes publie périodiquement l’état d’épuisement
 
 des contingents tarifaires par voie électronique.11
+
 7
 8
 9
@@ -154,9 +153,9 @@ Nouvelle teneur selon le ch. I de l’O du 22 déc. 2004, en vigueur depuis le 1
 (RO 2005 581).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
 cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l'O du 1er fév. 2006, en vigueur depuis le 15 mars 2006
+Nouvelle teneur selon le ch. I de l’O du 1er fév. 2006, en vigueur depuis le 15 mars 2006
 (RO 2006 797).
-Nouvelle teneur selon le ch. I de l'O du 1er fév. 2006, en vigueur depuis le 15 mars 2006
+Nouvelle teneur selon le ch. I de l’O du 1er fév. 2006, en vigueur depuis le 15 mars 2006
 (RO 2006 797).
 
 Préférences tarifaires
@@ -168,9 +167,8 @@ Préférences tarifaires
 démontre que son contingent l’est, cet importateur a la possibilité de soumettre une
 nouvelle demande. Les quantités autorisées doivent être importées avant la fin de
 l’année.
-4 Les parts de contingents non utilisés ne peuvent pas être reportées sur l’année sui-
+4 Les parts de contingents non utilisés ne peuvent pas être reportées sur l’année suivante.
 
-vante.
 Art. 5
 
 Dédouanement à l’importation
@@ -211,13 +209,15 @@ administrative
 
 régies par les dispositions de l’ordonnance du 17 avril 199615 relatives aux règles
 d’origine.
+2 Le Département fédéral de l’économie peut suspendre toutes les préférences tari-
 
+faires octroyées à un pays bénéficiaire, si celui-ci n’accorde pas l’entraide administrative en matière de contrôle des preuves de l’origine et de lutte contre les pratiques
 12
 13
 14
 15
 
-Introduit par le ch. I de l'O du 1er fév. 2006, en vigueur depuis le 15 mars 2006
+Introduit par le ch. I de l’O du 1er fév. 2006, en vigueur depuis le 15 mars 2006
 (RO 2006 797).
 Introduit par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er janv. 2002
 (RO 2001 2387).
@@ -230,9 +230,7 @@ RS 946.39
 
 Régime tarifaire en faveur des pays en voie de développement
 
-2 Le Département fédéral de l’économie peut suspendre toutes les préférences tarifaires octroyées à un pays bénéficiaire, si celui-ci n’accorde pas l’entraide administrative en matière de contrôle des preuves de l’origine et de lutte contre les pratiques
 frauduleuses que prévoit l’ordonnance du 17 avril 1996 relative aux règles d’origine.16
-
 Art. 7
 
 Abrogation et modification du droit en vigueur
@@ -333,6 +331,7 @@ Fr./100 kg brut
 2981
 
 21
+
 22
 23
 
@@ -367,8 +366,8 @@ exempt
 10.00
 10.00
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du 22 déc. 2004, en vigueur depuis le
-1er fév. 2005 (RO 2005 581).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 22 déc. 2004 (RO 2005 581). Mise à jour
+selon le ch. 4 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression de la dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
 RS 632.10 annexe.
 PMA = Pays les moins avancés
 
@@ -433,6 +432,8 @@ applicable
 9951, 9961
 9971, 9981
 9990
+0301. 1000
+9200/9910
 
 6
 
@@ -454,6 +455,8 @@ PMA: exempt
 PMA: exempt
 
 PMA: exempt
+exempt
+exempt
 
 Taux normal moins
 
@@ -504,8 +507,6 @@ N° du tarif
 Taux préférentiel
 applicable
 
-0301. 1000
-9200/9910
 0302. 1900, 6600
 6910, 7000
 0303. 2900, 7600
@@ -542,16 +543,19 @@ applicable
 0602. 1000
 2011/4010
 4091/4099
-
+9011/9019
+9091
+9099
+0603. 1031, 1041
+1051/1059
 24
 25
 26
 27
+28
 
 Taux normal moins
 
-exempt
-exempt
 exempt
 exempt
 exempt
@@ -591,20 +595,26 @@ exempt
 10.00
 exempt
 PMA: exempt
-exempt
-exempt
-PMA: exempt
-PMA: exempt
-
 autres: 17.00
-
+exempt
+exempt
+PMA: exempt
+PMA: exempt
 autres: 20.00
+PMA: exempt
+28
+PMA: exempt / autres:
+PMA: exempt
+autres: 15.00
+exempt
+PMA: exempt / autres: 20.00
 
 ex 0305.2000: de poissons de mer, anguilles et saumons = exempt
 ex 0305.3010, 4910, 5910, 6910: d’anguilles et de saumons = exempt
 élément mobile
 0409.0000: miel d’acacias = taux normal moins fr. 30.00; autres, en pots de céramique
 jusqu’à 1 kg = fr. 19.00; autres = fr. 38.00
+0602.9091: plantes d’ornement = fr. 2.00; autres = fr. 15.00
 
 7
 
@@ -617,11 +627,6 @@ Régime tarifaire en faveur des pays en voie de développement
 Taux préférentiel
 applicable
 
-9011/9019
-9091
-9099
-0603. 1031, 1041
-1051/1059
 1071
 1091/1099
 9090
@@ -663,19 +668,23 @@ applicable
 9080/9081
 9090
 0705. 1111/1118
-
-28
+1120/1121
+1191/1198
+1910/1911
+1920/1921
+1930/1931
+1940/1941
+1950/1951
+1990/1991
+2110/2111
+2910/2911
+2920/2921
+2930/2931
 
 8
 
 Taux normal moins
 
-PMA: exempt
-PMA: exempt / autres:28
-PMA: exempt
-autres: 15.00
-exempt
-PMA: exempt / autres: 20.00
 PMA: exempt
 PMA: exempt
 exempt
@@ -719,8 +728,18 @@ PMA: exempt / autres: 5.00
 PMA: exempt / autres: 5.00
 PMA: exempt / autres: 5.00
 PMA: exempt / autres: 3.50
-
-0602.9091: plantes d’ornement = fr. 2.00; autres = fr. 15.00
+PMA: exempt / autres: 3.50
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 3.50
+PMA: exempt
+PMA: exempt
+PMA: exempt
 
 632.911
 
@@ -731,18 +750,6 @@ N° du tarif
 Taux préférentiel
 applicable
 
-1120/1121
-1191/1198
-1910/1911
-1920/1921
-1930/1931
-1940/1941
-1950/1951
-1990/1991
-2110/2111
-2910/2911
-2920/2921
-2930/2931
 2940/2941
 2950/2951
 2960/2961
@@ -785,21 +792,21 @@ applicable
 6012
 7010/7011
 7090
+9011/9018
+9020/9021
+9030/9031
+9040/9041
+9050/9051
+9060/9061
+9070/9071
+9080, 9099
+0710. 1010, 2110
+2210/2291
+2900/3011
+3090
 
 Taux normal moins
 
-PMA: exempt / autres: 3.50
-PMA: exempt / autres: 5.00
-PMA: exempt / autres: 5.00
-PMA: exempt / autres: 5.00
-PMA: exempt / autres: 5.00
-PMA: exempt / autres: 5.00
-PMA: exempt / autres: 5.00
-PMA: exempt / autres: 5.00
-PMA: exempt / autres: 3.50
-PMA: exempt
-PMA: exempt
-PMA: exempt
 PMA: exempt
 PMA: exempt
 PMA: exempt
@@ -845,6 +852,19 @@ PMA: exempt
 PMA: exempt / autres: 5.00
 PMA: exempt
 autres: 5.00
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt / autres: 5.00
+PMA: exempt / autres: 5.00
+PMA: exempt
+PMA: exempt
+PMA: exempt
+autres: 5.00
+PMA: exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
 
 9
 
@@ -857,31 +877,6 @@ Régime tarifaire en faveur des pays en voie de développement
 Taux préférentiel
 applicable
 
-9011/9018
-9020/9021
-9030/9031
-
-PMA: exempt
-PMA: exempt
-PMA: exempt
-
-9040/9041
-9050/9051
-9060/9061
-9070/9071
-9080, 9099
-
-PMA: exempt / autres: 5.00
-PMA: exempt / autres: 5.00
-PMA: exempt
-PMA: exempt
-PMA: exempt
-autres: 5.00
-
-0710. 1010, 2110
-2210/2291
-2900/3011
-3090
 4000
 8011, 8090
 9011, 9021
@@ -912,6 +907,21 @@ autres: 5.00
 4091/4092
 5091/5092
 5099
+9091/9092
+9099
+0714. 1010/9090
+0801. 1100/1900
+0802. 2110/2120
+2190
+2210/2220
+2290
+3190, 3290
+9010/9090
+0803. 0000
+0804. 1000
+2020/5000
+0805. 1000/2000
+4000, 9000
 
 29
 30
@@ -920,10 +930,6 @@ autres: 5.00
 
 Taux normal moins
 
-PMA: exempt
-PMA: exempt
-PMA: exempt
-PMA: exempt
 exempt + em
 PMA: exempt
 PMA: exempt
@@ -934,6 +940,7 @@ PMA: exempt
 
 PMA: exempt
 PMA: exempt / autres:30
+exempt
 exempt
 exempt
 exempt
@@ -958,6 +965,24 @@ PMA: 0.90
 PMA: 4.50
 PMA: 4.50
 PMA: 4.50
+PMA: 4.50
+0.75
+
+exempt
+PMA: exempt
+PMA: exempt
+exempt
+exempt
+PMA: exempt
+exempt
+exempt
+PMA: exempt
+exempt
+
+PMA: 12.00
+PMA: 12.00
+
+autres: 5.00
 
 0712.2000: de Chine = taux normal moins 50 %; des autres pays en développement =
 exempt
@@ -973,38 +998,6 @@ N° du tarif
 Taux préférentiel
 applicable
 
-9091/9092
-9099
-0714. 1010/9090
-0801. 1100/1900
-0802. 2110/2120
-2190
-2210/2220
-
-exempt
-
-Taux normal moins
-
-PMA: 4.50
-0.75
-
-exempt
-PMA: exempt
-
-2290
-3190, 3290
-9010/9090
-0803. 0000
-
-PMA: exempt
-exempt
-exempt
-PMA: exempt
-
-0804. 1000
-2020/5000
-0805. 1000/2000
-4000, 9000
 0806. 1011/1012
 1021
 0807. 1100/1900
@@ -1033,60 +1026,6 @@ PMA: exempt
 9010
 9029/9090
 0812. 1000
-
-exempt
-exempt
-PMA: exempt
-exempt
-PMA: exempt
-PMA: exempt
-exempt
-exempt
-exempt
-PMA: exempt / autres: 2.50
-exempt
-exempt
-PMA: exempt / autres: 2.50
-exempt
-exempt
-exempt
-PMA: exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-PMA: exempt
-PMA: exempt
-PMA: exempt
-exempt
-exempt
-PMA: exempt
-
-PMA: 12.00
-PMA: 12.00
-
-autres: 5.00
-
-autres: 22.50
-autres: 8.00
-autres: 22.50
-
-11
-
-632.911
-
-N° du tarif
-
-Régime tarifaire en faveur des pays en voie de développement
-
-Taux préférentiel
-applicable
-
 9010
 9080
 0813. 1000
@@ -1103,39 +1042,41 @@ applicable
 0901. 1200/2200
 9020
 0904. 1200, 2090
-0906. 2000
-0908. 1090, 2090
-3090
-0909. 1000/
-0910. 9900
-1001. 1090
-1006. 1010/1020
-2010/2020
-3010/3020
-3090
-4010
-4020
-4090
-1007. 0090
-1102. 3029
-1103. 1931/1932
-1104. 3099
-1105. 1011
-2011
-1106. 1090
-2010
-3010
 
 31
 32
 33
 34
 35
-36
-37
 
-12
-
+PMA: exempt
+PMA: exempt
+exempt
+exempt
+exempt
+PMA: exempt / autres: 2.50
+exempt
+exempt
+PMA: exempt / autres: 2.50
+exempt
+exempt
+exempt
+PMA: exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+PMA: exempt
+PMA: exempt
+PMA: exempt
+exempt
+exempt
+PMA: exempt
 exempt
 PMA: exempt
 PMA: exempt
@@ -1148,11 +1089,12 @@ PMA: exempt
 46.75
 15.40
 exempt
-exempt
-exempt
-exempt
 
 Taux normal moins
+
+autres: 22.50
+autres: 8.00
+autres: 22.50
 
 autres:31
 autres: 50 %
@@ -1164,48 +1106,45 @@ autres:
 PMA: 12.00 / autres: 35
 autres:
 
-exempt
-exempt
-
-exempt
-
-0.60
-0.60
-3.00
-3.00
-
-36
-
-exempt
-exempt
-exempt
-0.50
-exempt
-PMA: exempt
-PMA: exempt
-exempt
-
-1.00
-
-37
-
 0812.9080 fraises = taux normal moins fr. 2.00; autres = taux normal moins fr. 5.00
 ex 0813.4081: fruits tropicaux = taux normal moins fr. 2.00
 ex 0813.4092/4099: fruits tropicaux = taux normal moins fr. 8.00
 ex 0813.5012/5019: fruits tropicaux = taux normal moins fr. 1.00
 ex 0813.5021/5029: fruits tropicaux = taux normal moins fr. 2.00
-ex 1006.4020: non dénaturé = taux normal moins fr. 3.00
-ex 1106.3010: farine de bananes = taux normal moins fr. 4.50
+
+11
 
 632.911
 
-Préférences tarifaires
-
 N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
 
 Taux préférentiel
 applicable
 
+0906. 2000
+0908. 1090, 2090
+3090
+0909. 1000/
+0910. 9900
+1001. 1080
+1006. 1010/1020
+2010/2020
+3010/3020
+3090
+4010
+4020
+4090
+1007. 0090
+1102. 3090
+1103. 1931/1932
+1104. 3099
+1105. 1011
+2011
+1106. 1090
+2010
+3010
 1107. 1019, 2019
 1108. 1110/1120
 1190
@@ -1229,6 +1168,76 @@ applicable
 1061/1069
 9031/9039
 9061/9069
+
+36
+
+12
+
+Taux normal moins
+
+exempt
+exempt
+exempt
+exempt
+exempt
+
+exempt
+exempt
+exempt
+exempt
+
+0.60
+0.60
+3.00
+3.00
+3.00
+
+0.50
+exempt
+PMA: exempt
+PMA: exempt
+exempt
+
+1.00
+
+36
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+
+PMA: 10.00 / autres: 5.00
+PMA: 10.00 / autres: 5.00
+PMA: 6.00 / autres: 3.00
+PMA: 10.00 / autres: 6.00
+PMA: 6.00 / autres: 3.00
+PMA: 10.00 / autres: 5.00
+PMA: 10.00 / autres: 5.00
+
+ex 1106.3010: farine de bananes = taux normal moins fr. 4.50
+
+632.911
+
+Préférences tarifaires
+
+N° du tarif
+
+Taux préférentiel
+applicable
+
 1206. 0031/0039
 0061/0069
 1207. 1091/1099
@@ -1248,66 +1257,6 @@ applicable
 9911/9919
 1212. 2010
 1404. 2090
-
-Taux normal moins
-
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-exempt
-PMA: exempt
-
-PMA: 10.00 / autres: 5.00
-PMA: 10.00 / autres: 5.00
-PMA: 6.00 / autres: 3.00
-PMA: 10.00 / autres: 6.00
-PMA: 6.00 / autres: 3.00
-PMA: 10.00 / autres: 5.00
-PMA: 10.00 / autres: 5.00
-
-0.50
-PMA: 0.50
-PMA: 0.50
-0.50
-
-exempt
-
-13
-
-632.911
-
-N° du tarif
-
-Régime tarifaire en faveur des pays en voie de développement
-
-Taux préférentiel
-applicable
-
 1501. 0018/0019
 0028/0029
 1502. 0091/0099
@@ -1327,6 +1276,64 @@ applicable
 1511. 1090
 9018/9019
 9098/9099
+
+37
+
+38
+
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+exempt
+PMA: exempt
+
+Taux normal moins
+
+0.50
+PMA: 0.50
+PMA: 0.50
+0.50
+
+exempt
+37
+
+exempt
+
+1.00
+10.00
+
+38
+
+ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
+3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
+ex 1510.0091/0099; ex 1511.1090, 9018/9019, 9098/9099; ex 1512.1190, 1918/1919,
+1998/1999, 2190, 2991/2999; ex 1513.1190, 1918/1919, 1998/1999, 2190, 2918/2919,
+2998/2999; ex 1514.1190, 1991, 1999, 9190, 9991, 9999; ex 1515.2190, 2991/2999,
+3091/3099, 4091/4099, 5019, 5091/5099, 9013/9019, 9028/9029, 9098/9099;
+ex 1516.1091/1099, 2092/2098; ex 1518.0019: pour usages techniques = exempt
+ex 1506.0091/0099: huile de pied de boeuf, graisse d’os et huile d’os, pour usages
+techniques = exempt
+
+13
+
+632.911
+
+N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
+
+Taux préférentiel
+applicable
+
 1512. 1190
 1918/1919
 1998/1999
@@ -1344,43 +1351,6 @@ applicable
 1515. 2190
 2991/2999
 3091/3099
-
-38
-
-39
-
-14
-
-Taux normal moins
-
-38
-
-exempt
-
-1.00
-10.00
-
-39
-
-ex 1501.0018/0019, 0028/0029; ex 1502.0091/0099; ex 1504.1098/1099; 2091/2099,
-3091/3099; ex 1508.1090, 9018/9019, 9098/9099; ex 1509.1091/1099, 9091/9099;
-ex 1510.0091/0099; ex 1511.1090, 9018/9019, 9098/9099; ex 1512.1190, 1918/1919,
-1998/1999, 2190, 2991/2999; ex 1513.1190, 1918/1919, 1998/1999, 2190, 2918/2919,
-2998/2999; ex 1514.1190, 1991, 1999, 9190, 9991, 9999; ex 1515.2190, 2991/2999,
-3091/3099, 4091/4099, 5019, 5091/5099, 9013/9019, 9028/9029, 9098/9099;
-ex 1516.1091/1099, 2092/2098; ex 1518.0019: pour usages techniques = exempt
-ex 1506.0091/0099: huile de pied de boeuf, graisse d’os et huile d’os, pour usages
-techniques = exempt
-
-632.911
-
-Préférences tarifaires
-
-N° du tarif
-
-Taux préférentiel
-applicable
-
 4091/4099
 5019
 5091/5099
@@ -1415,19 +1385,8 @@ applicable
 4191, 4210
 4910
 5011
-5091, 9011
-9089
-1604. 1290, 1390
-1490, 1590
-1690, 1999
-2090
-1701. 1100/1200
-9999
-1702. .1100/2010
-3029/3032
-3038/3048
 
-40
+14
 
 Taux normal moins
 
@@ -1445,12 +1404,6 @@ PMA: exempt
 exempt
 PMA: exempt
 
-PMA: exempt
-exempt
-exempt
-exempt
-exempt
-
 5.00
 40.00
 
@@ -1465,29 +1418,27 @@ PMA: 65.00 / autres: 52.00
 PMA: 50.00
 PMA: 50.00
 PMA: 40.00
-PMA: 50.00
-
-22.00
-
-40
-
-PMA: exempt
-PMA: exempt
-PMA: exempt
-
-ex 1701.9999: sucre cristallisé, non travaillé = taux normal moins fr. 22.00
-
-15
 
 632.911
 
-N° du tarif
+Préférences tarifaires
 
-Régime tarifaire en faveur des pays en voie de développement
+N° du tarif
 
 Taux préférentiel
 applicable
 
+5091, 9011
+9089
+1604. 1290, 1390
+1490, 1590
+1690, 1999
+2090
+1701. 1100/1200
+9999
+1702. .1100/2010
+3029/3032
+3038/3048
 4019/4029
 5000
 6010/6021
@@ -1521,18 +1472,27 @@ applicable
 9031, 9091
 9092
 9098
-2002. 1010/1020
-9010
-9029
-2003. 1000, 9000
 
-41
-42
+39
+40
 
-16
+PMA: exempt
+exempt
+exempt
+exempt
+exempt
 
 Taux normal moins
 
+PMA: 50.00
+
+22.00
+
+39
+
+PMA: exempt
+PMA: exempt
+PMA: exempt
 PMA: exempt
 exempt
 PMA: exempt
@@ -1564,30 +1524,26 @@ PMA: exempt
 exempt + em
 PMA: exempt
 PMA: exempt
-PMA: exempt / autres:41
-PMA: exempt
+PMA: exempt / autres:40
 
-42
-
-PMA: exempt
-PMA: exempt
-
+ex 1701.9999: sucre cristallisé, non travaillé = taux normal moins fr. 22.00
 ex 2001.9098: câpres, en récipients n’excédant pas 5 kg = exempt
-ex 2002.9010: pulpes, purées et concentrés de tomates, en récipients hermétiquement
-fermés, d’une teneur en extrait sec de 25 % en poids ou plus, composés de tomates et
-d’eau, même additionnés de sel ou d’autres matières de conservation ou
-d’assaisonnement; pulpes, purées et concentrés de tomates, en récipients non
-hermétiquement fermés = taux normal moins 30 %
+
+15
 
 632.911
 
-Préférences tarifaires
-
 N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
 
 Taux préférentiel
 applicable
 
+2002. 1010/1020
+9010
+9029
+2003. 1000, 9000
 2004. 1012
 1013
 1014, 1092
@@ -1627,17 +1583,17 @@ applicable
 9299
 9911
 9919
-9991
-9996
-9997
-9998
-9999
-2009. 1110/1940
+41
 
+42
 43
 44
-45
 
+16
+
+PMA: exempt
+PMA: exempt
+PMA: exempt
 exempt + em
 PMA: exempt
 exempt + em
@@ -1660,8 +1616,8 @@ PMA: exempt
 PMA: exempt
 exempt
 PMA: exempt
+PMA: exempt / autres:42
 PMA: exempt / autres:43
-PMA: exempt / autres:44
 PMA: exempt
 exempt
 PMA: exempt
@@ -1675,15 +1631,11 @@ PMA: exempt
 exempt
 PMA: exempt
 exempt
-PMA: exempt / autres: 45
-PMA: exempt
-exempt
-PMA: exempt
-exempt + em
-PMA: exempt
-PMA: exempt
+PMA: exempt / autres: 44
 
 Taux normal moins
+
+41
 
 30 %
 
@@ -1692,23 +1644,30 @@ autres: 30 %
 autres: 7.50
 autres: 12.50
 
-autres: 14.00
-
+ex 2002.9010: pulpes, purées et concentrés de tomates, en récipients hermétiquement
+fermés, d’une teneur en extrait sec de 25 % en poids ou plus, composés de tomates et
+d’eau, même additionnés de sel ou d’autres matières de conservation ou
+d’assaisonnement; pulpes, purées et concentrés de tomates, en récipients non
+hermétiquement fermés = taux normal moins 30 %
 ex 2006.0080; ex 2007.9929: ananas = exempt
 ex 2007.1000: ananas et fruits tropicaux = exempt
 ex 2008.9919: bananes = exempt
 
-17
-
 632.911
 
-N° du tarif
+Préférences tarifaires
 
-Régime tarifaire en faveur des pays en voie de développement
+N° du tarif
 
 Taux préférentiel
 applicable
 
+9991
+9996
+9997
+9998
+9999
+2009. 1110/1940
 2110
 2120, 2920
 3119
@@ -1750,22 +1709,24 @@ applicable
 2019
 2021
 2029/3000
-2103. 1000/2000
-3011
-3018/9000
 
+45
 46
 47
-48
-
-18
 
 Taux normal moins
 
 PMA: exempt
+exempt
+PMA: exempt
+exempt + em
+PMA: exempt
 PMA: exempt
 autres: 14.00
-PMA: exempt / autres:46
+PMA: exempt
+PMA: exempt
+autres: 14.00
+PMA: exempt / autres:45
 PMA: exempt
 PMA: exempt / autres:
 PMA: exempt
@@ -1778,7 +1739,7 @@ PMA: exempt
 PMA: exempt
 PMA: exempt
 exempt
-PMA: exempt / autres:47
+PMA: exempt / autres:46
 exempt
 PMA: exempt / autres:
 PMA: exempt
@@ -1786,7 +1747,7 @@ PMA: exempt
 PMA: exempt
 exempt
 autres:
-PMA: exempt / autres:48
+PMA: exempt / autres:47
 PMA: exempt
 exempt
 PMA: exempt / autres:
@@ -1807,24 +1768,26 @@ exempt
 exempt
 10.00
 exempt
-exempt
-5.00
-exempt
 
 ex 2009.3119, 3919: jus de citron clarifié, pour usages techniques = exempt
 ex 2009.8089, 8099: jus de dattes = exempt
 ex 2009.9069, 9099: à base d’ananas = taux normal moins 40 %, à base de dattes =
 exempt
 
+17
+
 632.911
 
-Préférences tarifaires
-
 N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
 
 Taux préférentiel
 applicable
 
+2103. 1000/2000
+3011
+3018/9000
 2104. 1000
 2000
 2105. 0010/0053
@@ -1867,19 +1830,26 @@ applicable
 2010/2020
 9000
 
+48
 49
 50
-51
+
+18
+
+exempt
+exempt
+exempt
+exempt + em
+exempt + em
+exempt + em
+exempt
 
 Taux normal moins
 
-exempt
-exempt + em
-exempt + em
-exempt + em
-exempt
+5.00
+
+48
 49
-50
 
 exempt
 exempt + em
@@ -1916,20 +1886,18 @@ exempt
 PMA: exempt
 PMA: exempt
 PMA: exempt
-PMA: exempt / autres: 51
+PMA: exempt / autres: 50
 PMA: exempt
 
 ex 2106.9021/9023: autres que ceux à base de fruits à pépins = exempt + em
 ex 2106.9024: autres que ceux à base de fruits à pépins = exempt
 ex 2402.2010/2020: «Beedies» = exempt
 
-19
-
 632.911
 
-N° du tarif
+Préférences tarifaires
 
-Régime tarifaire en faveur des pays en voie de développement
+N° du tarif
 
 Taux préférentiel
 applicable
@@ -1975,10 +1943,11 @@ applicable
 3604. 1000/9000
 3605. 0000/
 3808. 9000
+3809. 1010
+3809. 1090/
+3811. 2900
 
-52
-
-20
+51
 
 Taux normal moins
 
@@ -2014,25 +1983,26 @@ exempt
 6.00
 
 exempt
-52
+51
 
+exempt
+4.50
 exempt
 
 3604.1000/9000: de Chine = taux normal moins 30 %; des autres pays en
 développement = exempt
 
+19
+
 632.911
 
-Préférences tarifaires
-
 N° du tarif
+
+Régime tarifaire en faveur des pays en voie de développement
 
 Taux préférentiel
 applicable
 
-3809. 1010
-3809. 1090/
-3811. 2900
 3811. 9090/
 3813. 0000
 3814. 0090/
@@ -2071,11 +2041,19 @@ applicable
 9010
 5607. 9090/
 5608. 1900
+5608. 9000
+5609. 0000/
+5702. 1000
+5702. 2000
+5702. 3100/
+5704. 9000
+
+52
+
+20
 
 Taux normal moins
 
-4.50
-exempt
 exempt
 exempt
 exempt
@@ -2120,23 +2098,30 @@ exempt
 autres: 50 %
 
 PMA: exempt
+PMA: exempt
+
+autres: 50 %
+autres:52
+
+PMA: exempt
+exempt
+
+autres: 50 %
+
+PMA: exempt
 
 autres: 50 %
 
 autres: 50 %
 
-21
+5608.9000: de jute = taux normal moins 75 %; autres = taux normal moins 50 %
 
 632.911
 
+Préférences tarifaires
+
 N° du tarif
 
-5608. 9000
-5609. 0000/
-5702. 1000
-5702. 2000
-5702. 3100/
-5704. 9000
 5705. 0000
 5801. 1000/
 6304. 9990
@@ -2151,11 +2136,6 @@ N° du tarif
 
 53
 54
-55
-
-22
-
-Régime tarifaire en faveur des pays en voie de développement
 
 Taux préférentiel
 applicable
@@ -2172,36 +2152,26 @@ exempt
 autres: 50 %
 
 PMA: exempt
-PMA: exempt
-
-autres: 50 %
-autres:54
-
-PMA: exempt
-exempt
-
-autres: 50 %
-
-PMA: exempt
 
 autres: 50 %
 
 exempt
-55
+54
 
 exempt
 
-5608.9000: de jute = taux normal moins 75 %; autres = taux normal moins 50 %
 5705.0000: de fibres de coco = taux normal moins 75 %; autres = taux normal
 moins 50 %
 6601.1000/9900: de Macao = taux normal moins 30 %; des autres pays en
 développement = exempt
 
+21
+
 632.911
 
-Préférences tarifaires
+Régime tarifaire en faveur des pays en voie de développement
 
-Annexe 256
+Annexe 255
 
 Partie 1: Répertoire des pays et territoires en développement
 Europe
@@ -2246,8 +2216,12 @@ Ethiopie
 Gabon
 Gambie
 Ghana
+Guinée
+Guinée équatoriale
+Soudan
+55
 
-56
+22
 
 Guinée-Bissau
 Kenya
@@ -2271,6 +2245,9 @@ Sainte-Hélène
 Sao Tomé et Principe
 Sénégal
 Seychelles
+Sierra Leone
+Somalie
+Tanzanie
 
 Mise à jour selon le ch. I des O du 28 sept. 1998 (RO 1998 2679), du 14 juin 1999
 (RO 1999 1694), du 5 oct. 1998 (RO 1999 3584), le ch. II de l’O du 31 janv. 2001
@@ -2278,23 +2255,15 @@ Mise à jour selon le ch. I des O du 28 sept. 1998 (RO 1998 2679), du 14 juin 19
 15 juin 2001 (RO 2002 740), le ch. II al. 1 de l’O du 5 mars 2004 (RO 2004 1427),
 le ch. I des O du 28 avril 2004 (RO 2004 4707) et du 11 mai 2005 (RO 2005 2291).
 
-23
-
 632.911
 
-Guinée
-Guinée équatoriale
-Soudan
+Préférences tarifaires
+
 Swaziland
 Tchad
 Terres australes françaises
 Togo
 
-Régime tarifaire en faveur des pays en voie de développement
-
-Sierra Leone
-Somalie
-Tanzanie
 Zaïre
 Zambie
 Zimbabwe
@@ -2306,7 +2275,7 @@ Bahreïn
 Bangladesh
 Bhoutan
 Cambodge
-Chinea)57
+Chinea)56
 Corée (Nord)b)
 Inde
 Indonésie
@@ -2348,10 +2317,12 @@ Dominicaine, République
 Dominique
 El Salvador
 Equateur
+Géorgie du Sud et Iles Sandwich du Sud
+Grenade
+Guatemala
+Guyane
 
-57
-
-24
+56
 
 Haïti
 Honduras
@@ -2369,21 +2340,17 @@ Suriname
 Trinité-et-Tobago
 Turks et Caïques, Iles
 Uruguay
-
-Notes de bas de page: voir à la fin de la partie 3.
-
-632.911
-
-Préférences tarifaires
-
-Géorgie du Sud et Iles Sandwich du Sud
-Grenade
-Guatemala
-Guyane
-
 Venezuela
 Vierges américaines, Iles
 Vierges britanniques, Iles
+
+Notes de bas de page: voir à la fin de la partie 3.
+
+23
+
+632.911
+
+Régime tarifaire en faveur des pays en voie de développement
 
 Australie et Océanie
 Cook, Iles
@@ -2452,20 +2419,19 @@ Bangladesh
 Bhoutan
 Cambodge
 Laos
+Amérique
+Haïti
+
+24
 
 Maldives
 Myanmar (Birma)
 Népal
 Yémen
 
-25
-
 632.911
 
-Régime tarifaire en faveur des pays en voie de développement
-
-Amérique
-Haïti
+Préférences tarifaires
 
 Australie et Océanie
 Kiribati
@@ -2504,13 +2470,13 @@ Le droit de douane préférentiel du numéro 2101.1100/1210 du tarif des douanes
 essences ou concentrés) applicable aux marchandises originaires de ce pays ou territoire
 est de 144.50 francs par 100 kg brut.
 
-26
+25
 
 632.911
 
-Préférences tarifaires
+Régime tarifaire en faveur des pays en voie de développement
 
-Annexe 358
+Annexe 357
 (art. 1, al. 2)
 
 Préférences en matière agricole accordées aux PMA à partir
@@ -2518,7 +2484,7 @@ du 1er avril 2004
 Produit
 
 Chapitre ou
-no du tarif59
+no du tarif
 
 Concession pour les PMA à partir du
 1er avril 2004 (par rapport au tarif
@@ -2580,8 +2546,14 @@ de froment
 
 11
 
-58
-59
+Produit
+
+Chapitre ou
+no du tarif
+
+57
+
+26
 
 65 % de réduction par rapport au
 taux normal
@@ -2609,16 +2581,16 @@ Exempts de droit de douane
 taux normal
 55 % de réduction par rapport au
 taux normal
+Concession pour les PMA à partir du
+1er avril 2004 (par rapport au tarif
+normal)**
 
 Introduite par le ch. II de l’O du 27 juin 2001 (RO 2001 2387). Nouvelle teneur selon
 le ch. II al. 2 de l’O du 5 mars 2004 (RO 2004 1427).
-RS 632.10
-
-27
 
 632.911
 
-Régime tarifaire en faveur des pays en voie de développement
+Préférences tarifaires
 
 Produit
 
@@ -2698,8 +2670,6 @@ vinaigres
 
 22
 
-28
-
 75 % de réduction par rapport au
 tarif normal; excepté fourrage selon
 l’ordonnance sur les importations
@@ -2723,9 +2693,11 @@ annexe I, ch. 13: 55 % de réduction
 taux normal (plus impôt sur
 l’alcool)
 
+27
+
 632.911
 
-Préférences tarifaires
+Régime tarifaire en faveur des pays en voie de développement
 
 Produit
 
@@ -2761,10 +2733,4 @@ référence, le taux du droit hors contingent selon le tarif général.
 ** Les concessions plus importantes accordées jusqu’à présent dans certaines lignes tarifaires
 demeurent inchangées.
 
-29
-
-632.911
-
-30
-
-Régime tarifaire en faveur des pays en voie de développement
+28
