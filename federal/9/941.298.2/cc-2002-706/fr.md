@@ -5,41 +5,38 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/706"
 title: "Ordonnance du 6 novembre 2002 sur les émoluments de l'Office fédéral de métrologie (Oem-METAS)"
 short: "Oem-METAS"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/706/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-706-20030101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/706/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-706-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.298.2
 Ordonnance
 sur les émoluments de l’Office fédéral de métrologie
-et d’accréditation
-(Oem-metas)
-du 6 novembre 2002 (Etat le 24 décembre 2002)
+(Oem-METAS)1
+du 6 novembre 2002 (Etat le 4 avril 2006)
 
 Le Conseil fédéral suisse,
-vu l’art. 20 de la loi fédérale du 9 juin 1977 sur la métrologie1,
-vu l’art. 16 de la loi fédérale du 6 octobre 1995 sur les entraves techniques
-au commerce2,
+vu l’art. 20 de la loi fédérale du 9 juin 1977 sur la métrologie2,3
 arrête:
 
 Section 1
 
 Dispositions générales
 
-Art. 1
+Art. 14
 
 Champ d’application
 
 La présente ordonnance régit les émoluments pour les décisions et les prestations de
-services de l’Office fédéral de métrologie et d’accréditation (office fédéral).
+services de l’Office fédéral de métrologie (office fédéral).
 Art. 2
 
 Régime des émoluments
 
-1 Est tenu d’acquitter un émolument celui qui sollicite une décision ou une presta-
+1 Est tenu d’acquitter un émolument celui qui sollicite une décision ou une prestation
 
-tion de services.
+de services.
 2 Si l’émolument requis pour une décision ou une prestation de services est à la
 
 charge de plusieurs personnes, celles-ci en répondent solidairement.
@@ -50,40 +47,44 @@ Exemptions d’émoluments
 1 Les unités administratives de l’administration fédérale centrale selon l’art. 6, al. 1,
 
 let. a à d de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement
-et de l’administration3, sont exonérées de tout émolument lorsqu’elles ne peuvent
+et de l’administration5, sont exonérées de tout émolument lorsqu’elles ne peuvent
 pas facturer à un tiers les coûts des activités de l’office fédéral.
-2 Les autorités et institutions des cantons et communes sont exonérées de tout émolument lorsqu’elles sollicitent les activités de l’office fédéral en leur propre faveur
+2 Les autorités et institutions des cantons et communes sont exonérées de tout émo-
+
+lument lorsqu’elles sollicitent les activités de l’office fédéral en leur propre faveur
 dans le cadre de l’exécution de la loi et qu’elles ne peuvent pas les facturer à un
 tiers.
+Art. 4
 
+Tarifs des émoluments
+
+Les émoluments sont calculés sur la base des tarifs de la section 2.
 RO 2002 4342
 1
-RS 941.20
+Nouvelle teneur selon le ch. III 5 de l'O du 10 mars 2006 (RO 2006 1089).
 2
-RS 946.51
+RS 941.20
 3
+Nouvelle teneur selon le ch. III 5 de l'O du 10 mars 2006 (RO 2006 1089).
+4
+Nouvelle teneur selon le ch. III 5 de l'O du 10 mars 2006 (RO 2006 1089).
+5
 RS 172.010.1
 
 1
 
 941.298.2
-
-Art. 4
+Art. 5
 
 Commerce
-
-Tarifs des émoluments
-
-Les émoluments sont calculés sur la base des tarifs de la section 2.
-Art. 5
 
 Supplément d’émolument
 
 L’office fédéral peut percevoir les suppléments d’émolument suivants:
 a.
 
-jusqu’à 50 % pour des activités qui, sur demande, sont fournies d’urgence
-ou en dehors des heures normales de travail; et
+jusqu’à 50 % pour des activités qui, sur demande, sont fournies d’urgence ou
+en dehors des heures normales de travail; et
 
 b.
 
@@ -116,6 +117,7 @@ Débours
 
 débours sont calculés séparément, mais perçus en même temps que
 l’émolument.
+
 2 Sont considérés comme débours les frais supplémentaires qui découlent d’une ac-
 
 tivité donnant lieu au paiement d’un émolument, notamment:
@@ -157,7 +159,7 @@ d’émolument.
 
 941.298.2
 
-Office fédéral de métrologie et d’accréditation. Emoluments
+Emoluments de l'Office fédéral de métrologie
 
 Art. 10
 
@@ -190,16 +192,18 @@ Factures partielles
 
 une durée relativement longue.
 2 Si l’activité donnant lieu au paiement d’un émolument est interrompue ou arrêtée
+
 par la faute de l’assujetti, les émoluments déjà dus seront facturés.
 3 Un retard de paiement peut interrompre l’activité donnant lieu au paiement d’un
-émolument.
 
+émolument.
 Art. 13
 
 Prescription
 
 1 La créance d’émolument se prescrit par cinq ans.
 2 La prescription est interrompue par tout acte administratif invoquant la créance
+
 auprès de l’assujetti.
 
 Section 2
@@ -211,30 +215,31 @@ Art. 14
 Emoluments facturés à l’heure
 
 Le tarif horaire se monte à:
-Francs
+
+6
 
 a.
 
 pour le personnel du secteur administratif
 
-120.–
-
 b.
 
-pour les responsables d’audit du secteur accréditation
-
-190.–
+... 6
 
 c.
 
 pour le personnel du secteur métrologie
 
+Francs
+
+120.–
 205.–
+
+Abrogée par le ch. III 5 de l'O du 10 mars 2006 (RO 2006 1089).
 
 3
 
 941.298.2
-
 Art. 15
 
 Commerce
@@ -247,101 +252,7 @@ par l’office fédéral pour chaque installation.
 2 Il tient compte des coûts d’amortissement de l’installation concernée et des coûts
 
 de mise à disposition des valeurs de référence associées.
-Art. 16
-
-Finance d’inscription pour l’accréditation
-
-1 Avec la demande d’accréditation, une finance d’inscription de 1800 francs pour les
-
-travaux y relatifs (ouverture du dossier, informations, documentation, entretiens)
-doit être payée par le mandant. Pour toute demande supplémentaire du même mandant, la finance d’inscription est réduite à 900 francs.
-2 Le montant est dû lors du dépôt de la demande d’accréditation.
-3 En cas d’arrêt de la procédure d’accréditation, la totalité de la finance d’inscription
-reste due.
-
-Art. 17
-
-Prime annuelle d’accréditation
-
-1 Pour les travaux administratifs effectués chaque année en faveur des organismes
-
-accrédités, l’office fédéral perçoit une prime annuelle notamment pour:
-a.
-
-la mise à jour et le maintien des dossiers des organismes accrédités;
-
-b.
-
-la représentation et la défense des intérêts des organismes accrédités, en
-Suisse et à l’étranger;
-
-c.
-
-le soutien et l’information des organismes accrédités.
-
-2 Montant de la prime annuelle pour les:
-Francs
-
-a.
-
-organismes d’inspection et de certification pour les produits et
-le personnel
-
-3500.–
-
-b.
-
-laboratoires d’étalonnage et d’essais type A
-
-1800.–
-
-c.
-
-laboratoires d’essais type B
-
-2200.–
-
-d.
-
-laboratoires d’essais type C
-
-2800.–
-
-e.
-
-organismes de certification des systèmes de management
-et pour chaque certificat valide supplémentaire
-
-1800.–
-20.–
-
-3 Les organisations avec plusieurs organismes accrédités selon let. a à d, bénéficient
-
-des rabais suivants:
-
-4
-
-a.
-
-organisations avec deux organismes
-
-25 % des primes annuelles
-
-b.
-
-avec trois organismes ou plus
-
-40 % des primes annuelles.
-
-Office fédéral de métrologie et d’accréditation. Emoluments
-
-941.298.2
-
-4 Les primes annuelles d’une même organisation sont limitées à 30 000 francs.
-5 Les primes annuelles sont perçues au début de l’année suivante.
-6 En cas de renonciation d’un organisme à son accréditation ou de retrait de
-l’accréditation, les primes pour l’année courante doivent être acquittées dans les
-60 jours, pro rata temporis.
+Art. 16 et 177
 
 Section 3
 
@@ -351,31 +262,28 @@ Art. 18
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 30 octobre 1985 fixant les émoluments de l’office fédéral de métrologie et d’accréditation4 est abrogée.
+L’ordonnance du 30 octobre 1985 fixant les émoluments de l’office fédéral de métrologie et d’accréditation8 est abrogée.
 Art. 19
 
 Dispositions transitoires
 
 1 La réglementation concernant les émoluments utilisée jusqu’ici reste valable pour
 
-les activités donnant lieu au paiement d’un émolument qui ne sont pas terminées
-lors de l’entrée en vigueur de la présente ordonnance.
-2 Les prescriptions de la présente ordonnance sont valables pour les prestations partielles qui seraient commencées après l’entrée en vigueur de cette ordonnance.
+les activités donnant lieu au paiement d’un émolument qui ne sont pas terminées lors
+de l’entrée en vigueur de la présente ordonnance.
+2 Les prescriptions de la présente ordonnance sont valables pour les prestations par-
 
+tielles qui seraient commencées après l’entrée en vigueur de cette ordonnance.
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
+7
+8
+
 4
 
+Abrogés par le ch. III 5 de l'O du 10 mars 2006 (RO 2006 1089).
 [RO 1985 1758, 1993 151, 1997 737]
-
-5
-
-941.298.2
-
-6
-
-Commerce
