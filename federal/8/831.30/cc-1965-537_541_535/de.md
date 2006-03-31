@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1965/537_541_535"
 title: "Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)"
 short: "ELG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/537_541_535/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-537_541_535-20040101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/537_541_535/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1965-537_541_535-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenversicherung
 831.30
 
 (ELG)1
-vom 19. März 1965 (Stand am 4. November 2003)
+vom 19. März 1965 (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34quater Absatz 7 der Bundesverfassung
@@ -158,14 +158,20 @@ die eine Altersrente der AHV beziehen;
 
 b.
 
-welche die Mindestbeitragsdauer gemäss Artikel 29 Absatz 1 AHVG18 nicht
-erfüllen und das Rentenalter erreicht haben.
+welche die Mindestbeitragsdauer gemäss Artikel 29 Absatz 1 des Bundesgesetzes vom 20. Dezember 194618 über die Alters- und Hinterlassenenversicherung (AHVG) nicht erfüllen und das Rentenalter erreicht haben.
 
 Art. 2b19
 
 Hinterlassene
 
 Anspruchsberechtigt im Sinne von Artikel 2 sind Hinterlassene:
+
+16
+17
+18
+19
+20
+
 a.
 
 die Anspruch auf eine Witwen-, Witwer- oder Waisenrente der AHV haben;
@@ -176,20 +182,6 @@ die Anspruch auf eine Witwen-, Witwer- oder Waisenrente der AHV hätten,
 wenn die verstorbene Person die Mindestbeitragsdauer gemäss Artikel 29
 Absatz 1 AHVG20 erfüllt hätte.
 
-Art. 2c21
-
-Invalide
-
-Anspruchsberechtigt im Sinne von Artikel 2 sind Invalide:22
-
-16
-17
-18
-19
-20
-21
-22
-
 Fassung gemäss Anhang Ziff. 9 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Eingefügt durch Anhang Ziff. 4 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
@@ -198,10 +190,6 @@ SR 831.10
 Eingefügt durch Anhang Ziff. 4 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
 seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
 SR 831.10
-Eingefügt durch Anhang Ziff. 4 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
-seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
-Fassung gemäss Anhang Ziff. 4 des BG vom 21. März 2003 (4. IV-Revision), in Kraft
-seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 
 3
 
@@ -209,10 +197,16 @@ seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 
 Ergänzungsleistungen zur AHV und IV
 
+Art. 2c21
+
+Invalide
+
+Anspruchsberechtigt im Sinne von Artikel 2 sind Invalide:22
 a.23 die Anspruch auf eine IV-Rente haben;
 b.
 
-denen eine Rente nach Buchstabe a zustehen würde, wenn sie die Mindestbeitragsdauer gemäss Artikel 29 Absatz 1 AHVG24 und die versicherungsmässigen Voraussetzungen gemäss Artikel 6 Absatz 1 IVG25 erfüllten;
+denen eine Rente nach Buchstabe a zustehen würde, wenn sie die Mindestbeitragsdauer gemäss Artikel 29 Absatz 1 AHVG24 und die versicherungsmässigen Voraussetzungen gemäss Artikel 6 Absatz 1 des Bundesgesetzes
+vom 19. Juni 195925 über die Invalidenversicherung (IVG) erfüllten;
 
 c.26 die Anspruch auf eine Hilflosenentschädigung der IV und das 18. Altersjahr
 vollendet haben;
@@ -241,16 +235,9 @@ der Vergütung von Krankheits- und Behinderungskosten.
 
 (Art. 15 ATSG30). Bei Vergütungen nach Absatz 1 Buchstabe b handelt es sich um
 Sachleistungen (Art. 14 ATSG).31
-Art. 3a32
 
-Berechnung und Höhe der jährlichen Ergänzungsleistung
-
-1 Die jährliche Ergänzungsleistung hat dem Betrag zu entsprechen, um den die aner-
-
-kannten Ausgaben die anrechenbaren Einnahmen übersteigen.
-2 Der Jahresbetrag der jährlichen Ergänzungsleistung darf im Kalenderjahr das Vier-
-
-fache des jährlichen Mindestbetrages der einfachen Altersrente nach Artikel 34
+21
+22
 23
 24
 25
@@ -260,10 +247,13 @@ fache des jährlichen Mindestbetrages der einfachen Altersrente nach Artikel 34
 29
 30
 31
-32
 
 4
 
+Eingefügt durch Anhang Ziff. 4 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
+seit 1. Jan. 1997 (AS 1996 2466 2488; BBl 1990 II 1).
+Fassung gemäss Anhang Ziff. 4 des BG vom 21. März 2003 (4. IV-Revision), in Kraft
+seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 Fassung gemäss Anhang Ziff. 4 des BG vom 21. März 2003 (4. IV-Revision), in Kraft
 seit 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 SR 831.10
@@ -279,14 +269,21 @@ Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Jan. 1998
 SR 830.1
 Eingefügt durch Anhang Ziff. 9 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-Eingefügt durch Ziff. II 2 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391;
-BBl 1976 III 1). Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit
-1. Jan. 1998 (AS 1997 2952 2960; BBl 1997 I 1197).
-
-Bundesgesetz
 
 831.30
 
+Bundesgesetz
+
+Art. 3a32
+
+Berechnung und Höhe der jährlichen Ergänzungsleistung
+
+1 Die jährliche Ergänzungsleistung hat dem Betrag zu entsprechen, um den die aner-
+
+kannten Ausgaben die anrechenbaren Einnahmen übersteigen.
+2 Der Jahresbetrag der jährlichen Ergänzungsleistung darf im Kalenderjahr das Vier-
+
+fache des jährlichen Mindestbetrages der einfachen Altersrente nach Artikel 34
 Absatz 5 AHVG33 nicht übersteigen. Besteht der Anspruch auf Ergänzungsleistungen nicht während eines ganzen Jahres, so ist der Höchstbetrag nach Massgabe der
 Anspruchsdauer zu begrenzen.
 3 Für Personen, die dauernd oder für längere Zeit in einem Heim oder Spital leben,
@@ -306,6 +303,12 @@ Ehegatten zugerechnet. Der Bundesrat regelt die weiteren Einzelheiten.
 
 fallen für die Berechnung der jährlichen Ergänzungsleistungen ausser Betracht.
 7 Der Bundesrat regelt:
+
+32
+
+33
+34
+35
 
 a.
 
@@ -330,13 +333,24 @@ e.
 
 Beginn und Ende des Anspruchs;
 
-f. 34 die Nachzahlung von Leistungen, auch unter Abweichung von Artikel 24
+f.34
+
+die Nachzahlung von Leistungen, auch unter Abweichung von Artikel 24
 Absatz 1 ATSG35, sowie andere Einzelheiten der Anspruchsvoraussetzungen, soweit dieses Gesetz hierfür nicht die Kantone zuständig erklärt;
 
-33
-34
-35
-36
+Eingefügt durch Ziff. II 2 des BG vom 24. Juni 1977 (9. AHV-Revision) (AS 1978 391;
+BBl 1976 III 1). Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit
+1. Jan. 1998 (AS 1997 2952 2960; BBl 1997 I 1197).
+SR 831.10
+Fassung gemäss Anhang Ziff. 9 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+SR 830.1
+
+5
+
+831.30
+
+Ergänzungsleistungen zur AHV und IV
 
 g.
 
@@ -349,20 +363,8 @@ müssen;
 
 i.
 
-die Koordination mit der Prämienverbilligung nach dem Bundesgesetz über
-die Krankenversicherung36 (KVG).
-
-SR 831.10
-Fassung gemäss Anhang Ziff. 9 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
-SR 830.1
-SR 832.10
-
-5
-
-831.30
-
-Ergänzungsleistungen zur AHV und IV
+die Koordination mit der Prämienverbilligung nach dem Bundesgesetz vom
+18. März 199436 über die Krankenversicherung (KVG).
 
 Art. 3b37
 
@@ -379,7 +381,8 @@ oder IV begründen, mindestens 7745 und höchstens 8545 Franken.
 Dabei gilt für die ersten zwei Kinder der volle Betrag, für zwei weitere
 Kinder je zwei Drittel und für die übrigen Kinder je ein Drittel dieses
 Betrages;
-b.39 der Mietzins einer Wohnung und die damit zusammenhängenden Nebenkosten. Wird eine Schlussabrechnung für die Nebenkosten erstellt, so ist bei
+39
+b. der Mietzins einer Wohnung und die damit zusammenhängenden Nebenkosten. Wird eine Schlussabrechnung für die Nebenkosten erstellt, so ist bei
 den Ergänzungsleistungen weder eine Nach- noch eine Rückzahlung zu
 berücksichtigen.
 2 Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital leben (in
@@ -397,6 +400,7 @@ der Betrag für persönliche Auslagen.
 
 anzuerkennen:
 
+36
 37
 38
 
@@ -417,6 +421,19 @@ c.
 Beiträge an die Sozialversicherungen des Bundes unter Ausschluss der
 Krankenversicherung;
 
+SR 832.10
+Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2952 2960; BBl 1997 I 1197).
+Siehe auch die SchlB Änd. 20.6.1997 am Ende dieses Textes. Heute sind die Beträge
+mindestens 16 040 und höchstens 17 640 Franken für Ziff. 1, mindestens 24 060 und
+höchstens 26 460 Franken für Ziff. 2, mindestens 8425 und höchstens 9225 Franken für
+Ziff. 3 (Art. 1 der V 05 vom 24. Sept. 2004 – SR 831.309).
+Siehe auch die SchlB Änd. 20.6.1997 am Ende dieses Textes.
+
+831.30
+
+Bundesgesetz
+
 d.
 
 ein jährlicher Pauschalbetrag für die obligatorische Krankenpflegeversicherung. Der Pauschalbetrag hat der kantonalen Durchschnittsprämie für die
@@ -425,18 +442,6 @@ obligatorische Krankenpflegeversicherung (inkl. Unfalldeckung) zu entsprechen;
 e.
 
 geleistete familienrechtliche Unterhaltsbeiträge.
-
-Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2952 2960; BBl 1997 I 1197).
-Siehe auch die SchlB Änd. 20.6.1997 am Ende dieses Textes. Heute sind die Beträge
-mindestens 15 700 und höchstens 17 300 Franken für Ziff. 1, mindestens 23 550 und
-höchstens 25 950 Franken für Ziff. 2, mindestens 8260 und höchstens 9060 Franken für
-Ziff. 3 (Art. 1 der V 03 vom 20. Sept. 2002 – SR 831.308).
-Siehe auch die SchlB Änd. 20.6.1997 am Ende dieses Textes.
-
-831.30
-
-Bundesgesetz
 
 Art. 3c40
 
@@ -511,22 +516,13 @@ Stipendien und andere Ausbildungsbeihilfen.
 
 Bundesrat bestimmt die Fälle, in denen die Hilflosenentschädigungen der
 AHV oder IV als Einnahmen anzurechnen sind.
-Art. 3d42
 
-Vergütung von Krankheits- und Behinderungskosten
-
-1 Bezügern einer jährlichen Ergänzungsleistung ist ein Anspruch einzuräumen auf
-
-die Vergütung von ausgewiesenen, im laufenden Jahr entstandenen Kosten für:
 40
 41
-42
 
 Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2952 2960; BBl 1997 I 1197).
 SR 210
-Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2952 2960; BBl 1997 I 1197).
 
 7
 
@@ -534,6 +530,13 @@ Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Jan. 1998
 
 Ergänzungsleistungen zur AHV und IV
 
+Art. 3d42
+
+Vergütung von Krankheits- und Behinderungskosten
+
+1 Bezügern einer jährlichen Ergänzungsleistung ist ein Anspruch einzuräumen auf
+
+die Vergütung von ausgewiesenen, im laufenden Jahr entstandenen Kosten für:
 a.
 
 Zahnarzt;
@@ -591,28 +594,27 @@ jährlichen Ergänzungsleistung höchstens 6000 Franken vergütet werden.
 
 Er kann die Vergütung von Krankheits- und Behinderungskosten bei Personen
 regeln, bei denen die zu vergütenden Kosten höher sind als der Überschuss der anrechenbaren Einnahmen über die anerkannten Ausgaben. Ferner kann er regeln, welche Franchise bei der Kostenbeteiligung berücksichtigt wird.
-5 Artikel 20 ATSG46 ist sinngemäss anwendbar.47
 
+42
 43
 44
 45
-46
-47
 
 8
 
+Eingefügt durch Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2952 2960; BBl 1997 I 1197).
 SR 832.10
 Eingefügt durch Anhang Ziff. 4 des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
 Eingefügt durch Anhang Ziff. 4 des BG vom 21. März 2003 (4. IV-Revision), in Kraft seit
 1. Jan. 2004 (AS 2003 3837 3853; BBl 2001 3205).
-SR 830.1
-Eingefügt durch Anhang Ziff. 9 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
-Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
 831.30
 
 Bundesgesetz
+
+5 Artikel 20 ATSG46 ist sinngemäss anwendbar.47
 
 Art. 448
 
@@ -640,6 +642,8 @@ c. den Betrag, der den in Heimen wohnenden Personen für persönliche Auslagen �
 den Kantonen festgelegte Höchstbetrag für Mietzinsausgaben um 3600 Franken.
 3 Die Kantone können:
 
+46
+47
 48
 49
 50
@@ -664,6 +668,9 @@ d.
 statt den Freibetrag für das selbstbewohnte Wohneigentum gemäss Artikel 3c Absatz 1 Buchstabe c anzuwenden, die Ergänzungsleistungen im
 Rahmen eines hypothekarisch gesicherten Darlehens zu Lasten des selbstbewohnten Wohneigentums vorschiessen.
 
+SR 830.1
+Eingefügt durch Anhang Ziff. 9 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 Fassung gemäss Ziff. I des BG vom 20. Juni 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2952 2960; BBl 1997 I 1197).
 SR 831.10
@@ -713,9 +720,7 @@ nach Artikel 111 AHVG59 entnommen werden können.60
 
 destens 10 und höchstens 35 Prozent der Aufwendungen der einzelnen Kantone für
 die Ergänzungsleistungen.61
-3 Der Bundesrat setzt die Höhe der Beiträge fest und ordnet das Verfahren der Aus-
 
-richtung.
 52
 53
 54
@@ -757,6 +762,9 @@ vorliegenden BG.
 
 Bundesgesetz
 
+3 Der Bundesrat setzt die Höhe der Beiträge fest und ordnet das Verfahren der Aus-
+
+richtung.
 4 ...62
 
 Art. 9a63
@@ -779,10 +787,6 @@ b.69 ein Beitrag bis zu 8 Millionen Franken70 an die Schweizerische Vereinigung
 Pro Infirmis;
 c.
 
-ein Beitrag bis zu 2 Millionen Franken71 an die Schweizerische Stiftung Pro
-Juventute. 72
-
-1bis Der Bundesrat bestimmt das Ausmass der Erhöhung dieser Beiträge bei der Neufestsetzung der Renten gemäss Artikel 33ter AHVG73.74
 62
 63
 
@@ -798,8 +802,9 @@ Juventute. 72
 70
 71
 72
-73
-74
+
+ein Beitrag bis zu 2 Millionen Franken71 an die Schweizerische Stiftung Pro
+Juventute.72
 
 Aufgehoben durch Ziff. I des BG vom 5. Okt. 1984 (AS 1985 2017; BBl 1981 III 737).
 Eingefügt durch Ziff. I des BG vom 20. Juni 1997 (AS 1997 2952; BBl 1997 I 1197).
@@ -825,10 +830,6 @@ Der Beitrag ist heute auf 2,7 Millionen Franken festgesetzt (Art. 3 Bst. c der V
 20. Sept. 2002 – SR 831.308).
 Fassung gemäss Ziff. II 2 des BG vom 24. Juni 1977 (9. AHV-Revision), in Kraft seit
 1. Jan. 1979 (AS 1978 391 419: BBl 1976 III 1).
-SR 831.10
-Eingefügt durch Ziff. II 2 des BG vom 24. Juni 1977 (9. AHV-Revision)
-(AS 1978 391 419; BBl 1976 III 1). Fassung gemäss Ziff. I des BG vom 4. Okt. 1985,
-in Kraft seit 1. Jan. 1987 (AS 1986 699 702; BBl 1985 I 98).
 
 11
 
@@ -836,13 +837,14 @@ in Kraft seit 1. Jan. 1987 (AS 1986 699 702; BBl 1985 I 98).
 
 Ergänzungsleistungen zur AHV und IV
 
+1bis Der Bundesrat bestimmt das Ausmass der Erhöhung dieser Beiträge bei der Neufestsetzung der Renten gemäss Artikel 33ter AHVG73.74
 2 Die Beiträge an die Stiftungen Pro Senectute und Pro Juventute werden aus Mitteln
 
 der Alters- und Hinterlassenenversicherung, jene an die Vereinigung Pro Infirmis
 aus Mitteln der Invalidenversicherung geleistet.75
 3 Der Bundesrat setzt die Höhe der jährlichen Beiträge fest. Er erlässt Bestimmungen
 
-über die Verteilung der Beiträge zwischen den zentralen und den kantonalen der
+über die Verteilung der Beiträge zwischen den zentralen und den kantonalen oder
 regionalen Organen der gemeinnützigen Institutionen.
 Art. 11
 
@@ -871,6 +873,9 @@ träge aufzustellen.
 erlassen, eine Sonderregelung in Härtefällen für bedürftige Invalide, die eine Leistung der Invalidenversicherung bezogen haben oder voraussichtlich beziehen werden, vorsehen und die Tätigkeitsbereiche der einzelnen Institutionen voneinander
 abgrenzen.79
 
+73
+74
+
 75
 76
 77
@@ -879,6 +884,10 @@ abgrenzen.79
 
 12
 
+SR 831.10
+Eingefügt durch Ziff. II 2 des BG vom 24. Juni 1977 (9. AHV-Revision)
+(AS 1978 391 419; BBl 1976 III 1). Fassung gemäss Ziff. I des BG vom 4. Okt. 1985,
+in Kraft seit 1. Jan. 1987 (AS 1986 699 702; BBl 1985 I 98).
 Fassung gemäss Ziff. II des BG vom 28. Juni 1974, in Kraft seit 1. Jan. 1975
 (AS 1974 1589; BBl 1974 I 33).
 Fassung gemäss Anhang Ziff. 4 des BG vom 7. Okt. 1994 (10. AHV-Revision), in Kraft
@@ -926,6 +935,13 @@ sie für die Beaufsichtigung bedürfen. Sie haben ferner dem Bundesrat jeweils J
 
 gabe der Bestimmungen dieses Gesetzes oder der Vollzugsbestimmungen verwendet
 werden.
+Art. 15
+
+Genehmigung der Vorschriften
+
+1 Kantone, welche auf Grund dieses Gesetzes Beiträge an Ergänzungsleistungen
+
+beanspruchen, haben die einschlägigen Bestimmungen dem Bund87 zur Genehmi-
 
 80
 81
@@ -935,6 +951,7 @@ werden.
 84
 85
 86
+87
 
 Fassung gemäss Anhang Ziff. 9 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
@@ -948,19 +965,17 @@ SR 830.1
 SR 830.1
 Fassung gemäss Anhang Ziff. 9 des BG vom 6. Okt. 2000 über den Allgemeinen Teil des
 Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
+Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
+Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
+Diese Änderung ist im ganzen Erlass berücksichtigt.
 
 13
 
 831.30
-Art. 15
 
 Ergänzungsleistungen zur AHV und IV
 
-Genehmigung der Vorschriften
-
-1 Kantone, welche auf Grund dieses Gesetzes Beiträge an Ergänzungsleistungen
-
-beanspruchen, haben die einschlägigen Bestimmungen dem Bund87 zur Genehmigung zu unterbreiten. Der Bund kann die Ausrichtung von Beiträgen von der Änderung oder Nichtanwendung einzelner Bestimmungen abhängig machen.
+gung zu unterbreiten. Der Bund kann die Ausrichtung von Beiträgen von der Änderung oder Nichtanwendung einzelner Bestimmungen abhängig machen.
 2 Die Leitsätze der gemeinnützigen Institutionen bedürfen der Genehmigung des
 
 Bundesamtes für Sozialversicherung und sind für die Organe der Institutionen verbindlich.
@@ -992,8 +1007,6 @@ wird, falls nicht ein Tatbestand gemäss Absatz 1 vorliegt, mit Busse bis zu 500
 Franken bestraft.92
 3 Artikel 90 AHVG93 findet Anwendung.
 
-87
-
 88
 89
 90
@@ -1003,9 +1016,6 @@ Franken bestraft.92
 
 14
 
-Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
-Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369;
-BBl 1988 II 1333). Diese Änderung ist im ganzen Erlass berücksichtigt.
 Eingefügt durch Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3453 3471; BBl 2002 803).
 SR 830.1
@@ -1021,22 +1031,28 @@ Bundesgesetz
 831.30
 
 4. Abschnitt:94 Verhältnis zum europäischen Recht
-Art 16a 95
-Für die in Artikel 2 der Verordnung Nr. 1408/7196 bezeichneten Personen und in
+Art 16a95
+1 Für die in Artikel 2 der Verordnung Nr. 1408/7196 bezeichneten Personen und in
+
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 a.
 
-das Abkommen vom 21. Juni 199997 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren
-Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die
-Verordnungen Nr. 1408/71 und Nr. 574/7298 in ihrer angepassten Fassung99;
+das Abkommen vom 21. Juni 199997 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen)
+in der Fassung des Protokolls vom 26. Oktober 200498 über die Ausdehnung
+des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, sein
+Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/7299 in ihrer
+angepassten Fassung;
 
-b.
+b.100 das Übereinkommen vom 4. Januar 1960101 zur Errichtung der Europäischen
+Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
+zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
+Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
+angepassten Fassung.
+2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
 
-das Abkommen vom 21. Juni 2001100 zur Änderung des Übereinkommens
-zur Errichtung der Europäischen Freihandelsassoziation, sein Anhang O und
-Anlage 2 zu Anhang O sowie die Verordnungen Nr. 1408/71 und Nr. 574/72
-in ihrer angepassten Fassung101.
+päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
+das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 
 94
 
@@ -1045,33 +1061,27 @@ Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaa
 andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
 BBl 1999 6128).
 95
-Fassung gemäss Ziff. I 5 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
-die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
-in Kraft seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
+Fassung gemäss Art. 2 Ziff. 8 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
 96
-Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der
-Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der
-Gemeinschaft zu- und abwandern (ABl Nr. L 149 vom 5. Juli 1971, S. 2) (kodifiziert
-durch Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996, ABl Nr. L 28 vom
-30. Jan. 1997, S. 1); zuletzt geändert durch die Verordnung (EG) Nr. 307/1999 des Rates
-vom 8. Febr. 1999 (ABl Nr. L 38 vom 12. Febr. 1999, S. 1).
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren
+Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
+gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des revidierten EFTA-Übereinkommens.
 97
 SR 0.142.112.681
 98
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
-kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996,
-ABl Nr. L 28 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG)
-Nr. 307/1999 des Rates vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
+AS 2006 995
 99
-SR 0.831.109.268.1/.11
-Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG)
-Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates
-Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherung,
-3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG
-publizierte Fassung.
-100 SR 0.632.31
-101 SR 0.831.106.1/.11
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
+Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
+100 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+101 SR 0.632.31
 
 15
 
@@ -1145,8 +1155,6 @@ Absatz 1 Buchstabe b ab dem genannten Inkrafttreten als Ausgaben anzuerkennen.
 2 Die Kantone können bestimmen, dass Artikel 3b Absatz 1 Buchstabe b für die
 
 Berechnung der anerkannten Mietkosten von einem späteren Zeitpunkt an, spätestens aber ein Jahr nach Inkrafttreten dieser Gesetzesänderung angewendet wird.
-3 Bis zur Berechnung der Mietkosten nach Artikel 3b Absatz 1 Buchstabe b durch
-den Kanton sind als Ausgaben für die Mietkosten anzuerkennen:
 
 106
 107
@@ -1161,6 +1169,9 @@ AS 1997 2952; BBl 1997 I 1197
 831.30
 
 Ergänzungsleistungen zur AHV und IV
+
+3 Bis zur Berechnung der Mietkosten nach Artikel 3b Absatz 1 Buchstabe b durch
+den Kanton sind als Ausgaben für die Mietkosten anzuerkennen:
 
 a.
 
