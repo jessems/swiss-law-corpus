@@ -4,8 +4,8 @@ sr: "120.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/480"
 title: "Verordnung vom 30. November 2001 über das Staatsschutz-Informations-System (ISIS-Verordnung)"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/480/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-480-20050101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/480/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-480-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 120.3
 
 (ISIS-Verordnung)
-vom 30. November 2001 (Stand am 7. Dezember 2004)
+vom 30. November 2001 (Stand am 28. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absätze 3 und 5 und 30 des Bundesgesetzes vom
@@ -302,8 +302,8 @@ b.
 
 Mitarbeiterinnen und Mitarbeiter des Bundessicherheitsdienstes (BSD), der
 Bundeskriminalpolizei (BKP) und der für die Personensicherheitsprüfung
-beim Bund zuständigen Stelle (Fachstelle PSP, IOS); sie können mittels
-Abrufverfahren Kurzabfragen vornehmen.
+beim Bund zuständigen Stelle (Fachstelle PSP, Abteilung Informations- und
+Objektsicherheit); sie können mittels Abrufverfahren Kurzabfragen vornehmen.
 
 2 Die Benutzerinnen und Benutzer von ISIS haben auf die Daten Zugriff, die sie zur
 
@@ -599,21 +599,21 @@ kann;
 
 t.28 ausländische Sicherheitsbehörden im Rahmen von Clearing-Anfragen
 (Unbedenklichkeitsanfragen); Daten, die nicht im Interesse der betroffenen
-Person sind, können nur mit deren ausdrücklichen Zustimmung weitergegeben werden.
-2 Für die Weitergabe an das Ausland gilt Artikel 17 Absätze 3–5 und 7 BWIS.
-3 Die Weitergabe von Daten ist nicht zulässig, wenn ihr überwiegende öffentliche
-
-oder private Interessen entgegenstehen.
+Person sind, können nur mit deren ausdrücklichen Zustimmung weitergegeben werden;
 
 25
 26
+
 27
 28
 
 8
 
 SR 514.51
-SR 732.0
+[AS 1960 541, 1983 1886 Art. 36 Ziff. 2, 1987 544, 1993 901 Anhang Ziff. 9, 1994 1933
+Art. 48 Ziff. 1, 1995 4954, 2002 3673 Art. 17 Ziff. 3, 2004 3503 Anhang Ziff. 4.
+AS 2004 4719 Anhang Ziff. I 1]. Siehe heute das Kernenergiegesetz vom 21. März 2003
+(SR 732.1).
 Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Sept. 2004
 (AS 2004 3495).
 Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Sept. 2004
@@ -623,13 +623,19 @@ Eingefügt durch Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Sept. 2004
 
 ISIS-Verordnung
 
+u.29 das Europäische Polizeiamt (Europol) zum Zweck der im Abkommen zwischen der Schweiz und dem Europäischen Polizeiamt vom 24. September
+200430 vorgesehenen Zusammenarbeit.
+2 Für die Weitergabe an das Ausland gilt Artikel 17 Absätze 3–5 und 7 BWIS.
+3 Die Weitergabe von Daten ist nicht zulässig, wenn ihr überwiegende öffentliche
+
+oder private Interessen entgegenstehen.
 4 Bei jeder Weitergabe ist der Empfänger über die Bewertung und die Aktualität der
 
 Daten (Art. 10) in Kenntnis zu setzen. Er darf die Daten nur für den Zweck verwenden, für den sie ihm weitergegeben werden. Er ist auf die Verwendungsbeschränkung und darauf hinzuweisen, dass sich die weitergebende Behörde vorbehält, Auskunft über die vorgenommene Verwendung zu verlangen.
 5 Die Weitergabe sowie ihr Adressat, Gegenstand und Grund sind zu registrieren.
 6 Die Weitergabe von Daten der Datenbanken DEWA und DEBBWA richtet sich
 
-nach Artikel 43 der Waffenverordnung vom 21. September 199829.
+nach Artikel 43 der Waffenverordnung vom 21. September 199831.
 Art. 14
 
 Kopieren von Daten in Datensammlungen
@@ -649,7 +655,7 @@ Auskunftsrecht von betroffenen Personen
 1 Das Auskunftsrecht richtet sich nach Artikel 18 BWIS.
 2 Das Auskunftsrecht betreffend Daten der Datenbanken DEWA und DEBBWA
 
-richtet sich nach den Artikeln 8 und 9 des Bundesgesetzes vom 19. Juni 199230 über
+richtet sich nach den Artikeln 8 und 9 des Bundesgesetzes vom 19. Juni 199232 über
 den Datenschutz.
 Art. 16
 
@@ -658,25 +664,21 @@ Periodische Gesamtbeurteilung der Daten in der Datenbank ST
 1 Die Qualitätssicherung des DAP führt spätestens fünf Jahre nach der Erfassung der
 
 ersten Meldung eines Datensatzes und drei Jahre nach der letzten Gesamtbeurteilung
-eine neue Gesamtbeurteilung des betreffenden Datensatzes durch.31
+eine neue Gesamtbeurteilung des betreffenden Datensatzes durch.33
 2 Sie beurteilt unter Berücksichtigung der aktuellen Gefahren und Risiken, ob die in
 
 einem Datensatz erfassten Meldungen und Objekte bezüglich des Risikos für die
-innere Sicherheit einen erhöhten Plausibilitätsgrad aufweisen und die Daten für die
-weitere Staatsschutztätigkeit benötigt werden.32
-3 Meldungen und Relationen, die seit über drei Jahren als ungesichert gespeichert
-
-sind («u»-Code), können als solche bis zur nächsten Gesamtbeurteilung nur weiterbearbeitet werden, wenn sie für die Erfüllung der gesetzlichen Aufgaben notwendig
 
 29
 30
 31
 32
+33
 
+Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 921).
+SR 0.360.268.2
 SR 514.541
 SR 235.1
-Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Sept. 2004
-(AS 2004 3495).
 Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Sept. 2004
 (AS 2004 3495).
 
@@ -686,11 +688,16 @@ Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Sept. 2004
 
 Sicherheit der Eidgenossenschaft
 
+innere Sicherheit einen erhöhten Plausibilitätsgrad aufweisen und die Daten für die
+weitere Staatsschutztätigkeit benötigt werden.34
+3 Meldungen und Relationen, die seit über drei Jahren als ungesichert gespeichert
+
+sind («u»-Code), können als solche bis zur nächsten Gesamtbeurteilung nur weiterbearbeitet werden, wenn sie für die Erfüllung der gesetzlichen Aufgaben notwendig
 sind und die Chefin oder der Chef des DAP oder deren oder dessen Stellvertreterin
-oder Stellvertreter diese Bearbeitung bewilligt hat.33
+oder Stellvertreter diese Bearbeitung bewilligt hat.35
 4 Objekte, die seit über drei Jahren als Daten über Drittpersonen gekennzeichnet
 
-sind, werden anlässlich der Gesamtbeurteilung gelöscht.34
+sind, werden anlässlich der Gesamtbeurteilung gelöscht.36
 5 Die Qualitätssicherung löscht die nicht mehr benötigten Daten. Bei der Weiterver-
 
 wendung noch benötigter Daten ist die Gesamtbeurteilung zu vermerken.
@@ -722,10 +729,10 @@ zehn Jahre.
 
 3 Die Daten der Datenbank DO, BARBARA, IPOS, NEWS, IPIS, Infopress und
 
-ISIS-Info können zeitlich unbeschränkt aufbewahrt werden.35
+ISIS-Info können zeitlich unbeschränkt aufbewahrt werden.37
 4 Die Aufbewahrung der Daten in den Datenbanken DEWA und DEBBWA richtet
 
-sich nach Artikel 45 der Waffenverordnung vom 21. September 199836.
+sich nach Artikel 45 der Waffenverordnung vom 21. September 199838.
 Art. 18
 
 Löschung der Daten
@@ -734,19 +741,18 @@ Löschung der Daten
 
 gelöscht, es sei denn die Daten seien unter Beurteilung der aktuellen Risiken und
 Gefahren für die Erfüllung der gesetzlichen Aufgaben nach dem Entscheid der
-Chefin oder des Chefs des DAP oder von deren Stellvertreterin oder dessen Stellvertreter unentbehrlich.37
-2 In den Fällen nach Absatz 1 beträgt die weitere Aufbewahrungsdauer drei Jahre.
-
-Die Verlängerung kann nur einmal erfolgen.
-
-33
+Chefin oder des Chefs des DAP oder von deren Stellvertreterin oder dessen Stellvertreter unentbehrlich.39
 34
 35
 36
 37
+38
+39
 
 10
 
+Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Sept. 2004
+(AS 2004 3495).
 Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Sept. 2004
 (AS 2004 3495).
 Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Sept. 2004
@@ -761,15 +767,18 @@ Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Sept. 2004
 
 ISIS-Verordnung
 
+2 In den Fällen nach Absatz 1 beträgt die weitere Aufbewahrungsdauer drei Jahre.
+
+Die Verlängerung kann nur einmal erfolgen.
 3 Mit der Löschung der letzten Meldung (inklusive der dazugehörigen Relationen,
 
-Bilddaten und Aufträge) werden der gesamte Datensatz sowie ein allfällig vorhandenes Factsheet gelöscht.38
+Bilddaten und Aufträge) werden der gesamte Datensatz sowie ein allfällig vorhandenes Factsheet gelöscht.40
 4 Zur
 
 Löschung vorgesehene Daten werden mit Ausnahme der in Artikel 20
-Absatz 2 genannten Informationen ins Archivierungsmodul übertragen.39
+Absatz 2 genannten Informationen ins Archivierungsmodul übertragen.41
 
-Art. 1940
+Art. 1942
 
 Daten und Akten der kantonalen Staatsschutzdienste
 
@@ -786,27 +795,27 @@ Anbietepflicht von Akten
 
 1 Nicht mehr benötigte oder zur Löschung oder Vernichtung bestimmte Daten und
 
-Akten werden dem Bundesarchiv zur Archivierung angeboten.41
+Akten werden dem Bundesarchiv zur Archivierung angeboten.43
 2 Die aus dem direkten Verkehr mit ausländischen Sicherheitsdiensten und aus der
 
 operativen Beschaffung stammenden klassifizierten Unterlagen (Daten und Akten)
-werden nicht angeboten, sondern in Absprache mit dem Bundesarchiv intern aufbewahrt.42
+werden nicht angeboten, sondern in Absprache mit dem Bundesarchiv intern aufbewahrt.44
 3 Die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten werden aus dem
 
 Archivierungsmodul gelöscht. Die nicht als archivwürdig bezeichneten Akten werden vernichtet. Vorbehalten bleiben weitere gesetzliche Bestimmungen über die
-Datenvernichtung.43
+Datenvernichtung.45
 4 Der DAP trägt vor der Aktenabgabe der persönlichen Dossiers an das Bundes-
 
 archiv das Ablieferungsdatum, die Registraturnummer sowie die Personalien der
 betroffenen Person in die Datenbank Verwaltung ein, wo sie zehn Jahre aufbewahrt
 und alsdann gelöscht werden.
 
-38
-39
 40
 41
 42
 43
+44
+45
 
 Fassung gemäss Ziff. I der V vom 30. Juni 2004, in Kraft seit 1. Sept. 2004
 (AS 2004 3495).
@@ -834,8 +843,8 @@ Datensicherheit und Protokollierung
 
 1 Für die Gewährleistung der Datensicherheit gelten Artikel 20 der Verordnung vom
 
-14. Juni 199344 zum Bundesgesetz über den Datenschutz, die Verordnung vom
-26. September 200345 über die Informatik und Telekommunikation in der Bundesverwaltung sowie die vom Departement nach Artikel 8 festzulegenden Voraussetzungen für den Anschluss der kantonalen Organe zur Wahrung der inneren Sicherheit.46
+14. Juni 199346 zum Bundesgesetz über den Datenschutz, die Verordnung vom
+26. September 200347 über die Informatik und Telekommunikation in der Bundesverwaltung sowie die vom Departement nach Artikel 8 festzulegenden Voraussetzungen für den Anschluss der kantonalen Organe zur Wahrung der inneren Sicherheit.48
 2 Der DAP regelt in einem Bearbeitungsreglement die organisatorischen und technischen Massnahmen gegen unbefugtes Bearbeiten der Daten sowie die automatische
 Protokollierung der eingegebenen Daten.
 3 ISIS-Daten dürfen während des gesamten Übertragungsvorganges nur in chiffrier-
@@ -848,7 +857,7 @@ Verantwortlichkeiten und Zuständigkeiten
 1 Der DAP trägt die Verantwortung für ISIS. Er erlässt das Bearbeitungsreglement.
 2 Die Qualitätssicherung DAP ist zuständig für die Ausbildung und Betreuung der
 
-Benutzerinnen- und Benutzer und sorgt für die Durchsetzung des Bearbeitungsreglementes.47
+Benutzerinnen- und Benutzer und sorgt für die Durchsetzung des Bearbeitungsreglementes.49
 3 Das Informatik Service Center (ISC) des Departements sorgt für den Betrieb und
 die Sicherheit von ISIS.
 4 Der Datenschutzberater des fedpol kann einzelfallweise die Bearbeitung von ISIS-
@@ -863,10 +872,10 @@ Finanzierung
 Kantonen.
 2 Die Kantone übernehmen:
 
-44
-45
 46
 47
+48
+49
 
 12
 
@@ -903,17 +912,17 @@ Art. 25
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 199948 über das Staatsschutz-Informationssystem
+Die Verordnung vom 1. Dezember 199950 über das Staatsschutz-Informationssystem
 wird aufgehoben.
-Art. 2649
+Art. 2651
 Art. 27
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-48
-49
+50
+51
 
 [AS 1999 3461, 2000 1227 Anhang Ziff. II 1 2027]
 Aufgehoben durch Ziff. I der V vom 30. Juni 2004, mit Wirkung seit 1. Sept. 2004
