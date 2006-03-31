@@ -4,8 +4,8 @@ sr: "531.215.17"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/208"
 title: "Ordonnance du 25 avril 2001 sur le stockage obligatoire de céréales, de céréales spéciales, ainsi que d'aliments riches en énergie et en protéines à l'affouragement (Ordonnance sur le stockage obligatoire de céréales)"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20050201-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/208/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-208-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le stockage obligatoire de céréales,
 de céréales spéciales, ainsi que d’aliments riches
 en énergie et en protéines destinés à l’affouragement
 (Ordonnance sur le stockage obligatoire de céréales)
-du 25 avril 2001 (Etat le 1er février 2005)
+du 25 avril 2001 (Etat le 21 mars 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 52, 53, 55 et 57 de la loi du 8 octobre 1982
@@ -271,24 +271,25 @@ douanier10
 
 1001.
 
-1031
-9031
+1032
+9032
 
-1002. 0031
+1002. 0032
 1007. 0021
 1008.
 
 1021
 2021
-9021
+9022
 9051
 
 Froment (blé) et méteil:
-– froment (blé) dur, non dénaturé, importé dans les limites du contingent
-tarifaire (c. no 26)11
-– autres, non dénaturé, importé dans les limites du contingent tarifaire
-(c. no 27)12
-Seigle, non dénaturé, importé dans les limites du contingent tarifaire (c. no 27)12
+– froment (blé) dur, pour l’alimentation humaine, importé dans les limites du
+contingent tarifaire (c. no 26)11
+– autres, pour l’alimentation humaine, importé dans les limites du contingent
+tarifaire (c. no 27)12
+Seigle, pour l’alimentation humaine, importé dans les limites du contingent
+tarifaire (c. no 27)12
 Sorgho à grains, pour l’alimentation humaine, importé dans les limites
 du contingent tarifaire (c. no 27)12
 Sarrasin, millet, triticale et autres céréales:
@@ -296,40 +297,30 @@ Sarrasin, millet, triticale et autres céréales:
 du contingent tarifaire (c. no 27)12
 – Millet, pour l’alimentation humaine, importé dans les limites du contingent
 tarifaire (c. no 27)12
-– Triticale, non dénaturée, importée dans les limites du contingent tarifaire
-(c. no 27)12
+– Triticale, pour l’alimentation humaine, importée dans les limites du
+contingent tarifaire (c. no 27)12
 – Autres céréales, pour l’alimentation humaine, importées dans les limites du
 contingent tarifaire (c. no 27)12
 
 2. ...
-3. Aliments riches en énergie et en protéines
-Numéro du tarif Description de la marchandise
-douanier13
-
-0505. 9011
-0508. 0091
 
 9
 
 10
 11
 12
-13
-
-Poudres et déchets de plumes ou de parties de plumes, pour l’alimentation des
-animaux
-Carapaces de crevettes, même moulues, pour l’alimentation des animaux
 
 Mise à jour selon le ch. 4 de l’annexe à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I
-des O du DFE du 21 janv. 2004 (RO 2004 639), du 5 juillet 2004 (RO 2004 3865) et le
-ch. 3 de l'annexe à l'O du 22 déc. 2004 sur la modification du tarif des douanes annexé
+des O du DFE du 21 janv. 2004 (RO 2004 639), du 5 juillet 2004 (RO 2004 3865),
+le ch. 3 de l’annexe à l’O du 22 déc. 2004 sur la modification du tarif des douanes annexé
 à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en relation avec l’accord
 du 26 octobre 2004 entre la Suisse et la CE sur les produits agricoles transformés,
-en vigueur depuis le 1er fév. 2005 (RO 2005 503).
+(RO 2005 503) et le ch. 7 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la
+loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression de la
+dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
 RS 632.10 annexe
 C. no 26 contingent pour froment (blé) dur 110 000 t max./année
 C. no 27 contingent pour froment (blé) tendre 70 000 t max./année
-RS 632.10 annexe
 
 5
 
@@ -337,9 +328,12 @@ RS 632.10 annexe
 
 Défense économique
 
+3. Aliments riches en énergie et en protéines
 Numéro du tarif Description de la marchandise
 douanier
 
+0505. 9011
+0508. 0091
 0511.
 
 9110
@@ -368,16 +362,12 @@ douanier
 5091
 9011
 9091
-0714.
-
-1010
-2010
-9010
-0802.
-2110
 
 6
 
+Poudres et déchets de plumes ou de parties de plumes, pour l’alimentation des
+animaux
+Carapaces de crevettes, même moulues, pour l’alimentation des animaux
 Produits d’origine animale, non dénommés ni compris ailleurs; animaux morts
 des chap. 1 ou 3, impropres à l’alimentation humaine:
 – Produits de poissons ou de crustacés, mollusques ou autres invertébrés
@@ -421,6 +411,47 @@ Vicia faba var. minor):
 – autres:
 – – en grains entiers, non travaillés, pour l’alimentation des animaux
 – – autres pour l’alimentation des animaux
+
+Stockage obligatoire de céréales
+
+531.215.17
+
+Numéro du tarif Description de la marchandise
+douanier
+
+0714.
+
+1010
+2010
+9010
+0802.
+2110
+2120
+2210
+2220
+3110
+3120
+3210
+3220
+0813.
+4081
+4092
+
+5012
+5021
+5081
+
+5092
+0901. 9011
+1001. 1060
+9060
+1002. 0060
+1003.
+0030
+0070
+1004. 0040
+1005. 9030
+
 Racines de manioc, d’arrow-root ou de salep, topinambours, patates douces et
 racines et tubercules similaires à haute teneur en fécule ou en inuline, frais,
 réfrigérés, congelés ou séchés, même débités en morceaux ou agglomérés sous
@@ -432,98 +463,47 @@ Autres fruits à coques, frais ou secs, même sans leurs coques ou décortiqués
 – noisettes (Corylus spp.):
 – – en coques:
 – – – pour l’alimentation des animaux
-
-Stockage obligatoire de céréales
-
-531.215.17
-
-Numéro du tarif Description de la marchandise
-douanier
-
-2120
-
 – – – pour la fabrication d’huile
 – – sans coques:
-2210
 – – – pour l’alimentation des animaux
-2220
 – – – pour la fabrication d’huile
 – noix communes:
 – – en coques:
-3110
 – – – pour l’alimentation des animaux
-3120
 – – – pour la fabrication d’huile
 – – sans coques:
-3210
 – – – pour l’alimentation des animaux
-3220
 – – – pour la fabrication d’huile
-0813.
 Fruits séchés autres que ceux des nos 0801 à 0806; mélanges de fruits séchés ou
 de fruits à coques du présent chapitre:
-4081
 – de fruits à coques, autres, en grains entiers, pour l’alimentation des animaux
-4092
 – autres, pour l’alimentation des animaux
 – mélanges de fruits séchés ou de fruits à coques du présent chapitre:
 – – de fruits à coques des nos 0801 ou 0802:
 – – – d’une teneur en poids d’amandes et/ou de noix communes excédant
 50 %:
-5012
 – – – – contenant des noisettes et/ou noix communes, pour l’alimentation
 des animaux
 – – – autres:
-5021
 – – – – contenant des noisettes et/ou noix communes, pour l’alimentation
 des animaux
 – – autres:
-5081
 – – – d’une teneur en poids de pruneaux excédant 40 % et d’une teneur
 en poids n’excédant pas, en totalité, 20 % d’abricots et/ou de fruits
 à pépins, pour l’alimentation des animaux:
 – – – autres:
-5092
 – – – – contenant des fruits des nos 0813.4081 au 0813.4099,
 pour l’alimentation des animaux
-0901. 9011
 Coques et pellicules de café, pour l’alimentation des animaux
-1001.
-Froment (blé) et méteil:
-ex 1039 – froment (blé) dur, non dénaturé, pour l’alimentation des animaux dans
-des exploitations biologiques
-1040
-– froment (blé) dur, dénaturé, pour l’alimentation des animaux
-ex 9039 – froment (blé) tendre et méteil, non dénaturé, pour l’alimentation des
-animaux dans des exploitations biologiques
-9040
-– autres, dénaturés, pour l’alimentation des animaux
-1002. ex 0039 Seigle, non dénaturé, pour l’alimentation des animaux dans des exploitations
-biologiques
-.
-0040
-Seigle, dénaturé, pour l’alimentation des animaux
-1003.
-Orge:
-0030
-– prémaltée ou pour la fabrication d’orge prémaltée
-0070
-– autre, pour l’alimentation des animaux
-1004. 0040
-Avoine, pour l’alimentation des animaux
-1005. 9030
-Maïs, pour l’alimentation des animaux
-1006.
-Riz:
-1020
-– riz en paille (riz paddy), pour l’alimentation des animaux
-2020
-– riz décortiqué (riz cargo ou riz brun), pour l’alimentation des animaux
-3020
-– riz semi-blanchi ou blanchi, même poli ou glacé, pour l’alimentation
+– froment (blé) dur, pour l’alimentation des animaux
+– froment (blé) tendre (y compris l’épeautre) et méteil, pour l’alimentation
 des animaux
-4020
-– riz en brisures, pour l’alimentation des animaux
+– Seigle, pour l’alimentation des animaux
+Orge:
+– prémaltée ou pour la fabrication d’orge prémaltée
+– autre, pour l’alimentation des animaux
+Avoine, pour l’alimentation des animaux
+Maïs, pour l’alimentation des animaux
 
 7
 
@@ -534,95 +514,106 @@ Défense économique
 Numéro du tarif Description de la marchandise
 douanier
 
+1006.
+
+1020
+2020
+3020
+
+4020
 1007. 0030
 1008.
 1030
 2030
 3030
+9033
+9061
+1101.
 
+0051
+0059
+
+1102.
+1051
+1059
+2020
+3020
+9013
+9042
+1103.
+1112
+1192
+1320
+1912
+1922
+1932
+1993
+2012
+2022
+2092
+1104.
+
+1220
+1912
+1922
+1993
+
+8
+
+Riz:
+– riz en paille (riz paddy), pour l’alimentation des animaux
+– riz décortiqué (riz cargo ou riz brun), pour l’alimentation des animaux
+– riz semi-blanchi ou blanchi, même poli ou glacé, pour l’alimentation
+des animaux
+– riz en brisures, pour l’alimentation des animaux
 Sorgho à grains, pour l’alimentation des animaux
 Sarrasin, millet et alpiste; autres céréales:
 – sarrasin, pour l’alimentation des animaux
 – millet, pour l’alimentation des animaux
 – alpiste, pour l’alimentation des animaux
 – autres céréales:
-ex 9029 – – triticale, non dénaturé, pour l’alimentation des animaux dans des
-exploitations biologiques
-9031
-– – triticale, dénaturées, pour l’alimentation des animaux
-9061
+– – triticale, pour l’alimentation des animaux
 – – autres, pour l’alimentation des animaux
-1101.
 Farines de froment (blé) ou de méteil:
-0012
-– non dénaturées, farines de gonflement, pour l’alimentation des animaux
-ex 0029 – non dénaturées, pour l’alimentation des animaux dans des exploitations
-biologiques
-0031
-– dénaturées, pour l’alimentation des animaux
-1102.
+– farines de gonflement, pour l’alimentation des animaux
+– autres farines, pour l’alimentation des animaux
 Farines de céréales autres que de froment (blé) ou de méteil:
 – farine de seigle:
-1011
-– – non dénaturée, farine de gonflement, pour l’alimentation des animaux
-ex 1029 – – non dénaturée, pour l’alimentation des animaux dans des exploitations
-biologiques
-1031
-– – dénaturée, pour l’alimentation des animaux
+– – farine de gonflement, pour l’alimentation des animaux
+– – autres, pour l’alimentation des animaux
 – farine de maïs:
-2012
-– – non dénaturée, pour l’alimentation des animaux
-2021
-– – dénaturée, pour l’alimentation des animaux
-farine de riz:
-3012
-– – non dénaturée, pour l’alimentation des animaux
-3021
-– – dénaturée, pour l’alimentation des animaux
+– pour l’alimentation des animaux
+– farine de riz:
+– – pour l’alimentation des animaux
 – autres:
-ex 9010 – – de triticale, non dénaturée, pour l’alimentation des animaux dans des
-exploitations biologiques
-9012
-– – de triticale, dénaturée, pour l’alimentation des animaux
-– – autres:
-9021
-– – – non dénaturées, pour l’alimentation des animaux
-9031
-– – – dénaturées, pour l’alimentation des animaux
-1103.
+– – de triticale, pour l’alimentation des animaux
+– – autres, pour l’alimentation des animaux
 Gruaux, semoules et agglomérés sous forme de pellets, de céréales:
 – gruaux et semoules:
 – – de froment (blé):
-1112
 – – – semoule de blé dur, en récipient de plus de 5 kg, pour l’alimentation
 des animaux
-1192
 – – – autres, pour l’alimentation des animaux
-1320
 – – de maïs, pour l’alimentation des animaux
 – – d’autres céréales:
-1912
 – – – de seigle, de méteil ou de triticale, pour l’alimentation des animaux
-1922
 – – – d’avoine, pour l’alimentation des animaux
-1932
 – – – de riz, pour l’alimentation des animaux
-1993
 – – – d’autres céréales, pour l’alimentation des animaux
 – agglomérés sous forme de pellets:
-2012
 – – de froment (blé), pour l’alimentation des animaux
-2022
 – – de seigle, de méteil ou de triticale, pour l’alimentation des animaux
-2092
 – – d’autres céréales, pour l’alimentation des animaux
-1104.
 Grains de céréales autrement travaillés (mondés, aplatis, en flocons, perlés,
 tranchés ou concassés, p. ex.), à l’exception du riz du no 1006; germes de
 céréales, entiers, aplatis, en flocons ou moulus:
 – grains aplatis ou en flocons:
-
-8
+– – d’avoine, pour l’alimentation des animaux
+– – d’autres céréales:
+– – – de froment (blé), de seigle, de méteil ou de triticale, pour l’alimentation
+des animaux
+– – – d’orge, pour l’alimentation des animaux
+– – – d’autres céréales, pour l’alimentation des animaux
 
 Stockage obligatoire de céréales
 
@@ -631,10 +622,6 @@ Stockage obligatoire de céréales
 Numéro du tarif Description de la marchandise
 douanier
 
-1220
-1912
-1922
-1993
 2230
 2320
 2912
@@ -669,13 +656,9 @@ douanier
 1320
 1420
 1912
+1992
+2020
 
-– – d’avoine, pour l’alimentation des animaux
-– – d’autres céréales:
-– – – de froment (blé), de seigle, de méteil ou de triticale, pour l’alimentation
-des animaux
-– – – d’orge, pour l’alimentation des animaux
-– – – d’autres céréales, pour l’alimentation des animaux
 – autres grains travaillés (mondés, perlés, tranchés ou concassés, p. ex.):
 – – d’avoine, pour l’alimentation des animaux
 – – de maïs, pour l’alimentation des animaux
@@ -694,7 +677,8 @@ pour usages techniques:
 – – – germes de froment (blé)
 – – – autres
 – – pour la fabrication de graisses ou huiles pour l’alimentation des animaux
-– – de céréales panifiables, pour l’alimentation des animaux
+– – provenant du froment (blé) (y compris l’épeautre), du seigle, du méteil
+ou du triticale, pour l’alimentation des animaux
 – – autres, pour l’alimentation des animaux
 Farine, semoule, poudre, flocons, granulés et agglomérés sous forme de pellets,
 de pommes de terre:
@@ -725,6 +709,8 @@ Amidons et fécules; inuline:
 – – fécule de pommes de terre, pour l’alimentation des animaux
 – – fécule de manioc (cassave), pour l’alimentation des animaux
 – – amidon du riz, pour l’alimentation des animaux
+– – autres, pour l’alimentation des animaux
+– inuline, pour l’alimentation des animaux
 
 9
 
@@ -735,8 +721,6 @@ Défense économique
 Numéro du tarif Description de la marchandise
 douanier
 
-1992
-2020
 1201.
 
 0010
@@ -779,8 +763,6 @@ douanier
 
 10
 
-– – autres, pour l’alimentation des animaux
-– inuline, pour l’alimentation des animaux
 Fèves de soja, même concassées:
 – pour l’alimentation des animaux, à des fins autres que la fabrication d’huile
 – pour la fabrication d’huile:
@@ -1187,7 +1169,7 @@ produits végétaux (y compris les racines de chicorée non torréfiées de la v
 Cichorium intybus sativum) servant principalement à l’alimentation humaine,
 non dénommés ni compris ailleurs:
 – caroubes (à l’exception des graines entières), même en forme de poudre
-(y compris la farine de graines), pour l’alimentation des animaux
+y compris la farine de graines), pour l’alimentation des animaux
 – algues, farines pour l’alimentation des animaux
 – autres:
 – – betteraves à sucre, pour l’alimentation des animaux
@@ -1302,7 +1284,8 @@ Autres huiles et leurs fractions, obtenues exclusivement à partir d’olives,
 même raffinées, mais non chimiquement modifiées et mélanges de ces huiles ou
 fractions avec des huiles ou fractions du no 1509, pour l’alimentation des
 animaux
-Huile de palme et ses fractions, même raffinées, mais non chimiquement modifiées:
+Huile de palme et ses fractions, même raffinées, mais non chimiquement
+modifiées:
 – huile brute, pour l’alimentation des animaux
 – autres:
 – – fractions ayant un point de fusion situé au-dessus de celui de l’huile
@@ -1372,7 +1355,7 @@ même raffinées, mais non chimiquement modifiées:
 – – autres:
 – – – fractions ayant un point de fusion situé au-dessus de celui de l’huile
 de coco (coprah), pour l’alimentation des animaux
-– – – autres, pour l’alimentation des animaux
+– – autres, pour l’alimentation des animaux
 – huiles de palmiste ou de babassu et leurs fractions:
 – – huiles brutes, pour l’alimentation des animaux
 – – autres:
@@ -1501,8 +1484,6 @@ moutarde préparée, pour l’alimentation des animaux
 Farines, poudres et agglomérés sous forme de pellets, de viandes, d’abats,
 de poissons ou de crustacés, de mollusques ou d’autres invertébrés aquatiques,
 impropres à l’alimentation humaine; cretons:
-– farines, poudres et agglomérés sous forme de pellets, de viandes ou d’abats,
-pour l’alimentation des animaux:
 
 17
 
@@ -1520,10 +1501,8 @@ douanier
 1010
 2011
 2019
-3021
-3022
-4021
-4022
+3020
+4020
 5010
 2303.
 
@@ -1546,8 +1525,13 @@ douanier
 9010
 2308.
 
+0020
+0030
+
 18
 
+– farines, poudres et agglomérés sous forme de pellets, de viandes ou d’abats,
+pour l’alimentation des animaux:
 – – cretons
 – – autres
 – farines, poudres et agglomérés sous forme de pellets, de poissons ou
@@ -1561,11 +1545,7 @@ des légumineuses:
 – – résidus du blanchiment ou du polissage
 – – autres
 – de froment, pour l’alimentation des animaux
-– – dénaturés
-– – non dénaturés
 – d’autres céréales, pour l’alimentation des animaux
-– – dénaturés
-– – non dénaturés
 – de légumineuses, pour l’alimentation des animaux
 Résidus d’amidonnerie et résidus similaires, pulpes de betteraves, bagasses de
 cannes à sucre et autres déchets de sucrerie, drêches et déchets de brasserie ou
@@ -1602,6 +1582,8 @@ Matières végétales et déchets végétaux, résidus et sous-produits végéta
 même agglomérés sous forme de pellets, des types utilisés pour l’alimentation
 des animaux, non dénommés ni compris ailleurs:
 – pour l’alimentation des animaux:
+– – glands de chêne et marrons d’Inde
+– – marcs de raisins, de pommes et de poires
 
 Stockage obligatoire de céréales
 
@@ -1610,8 +1592,6 @@ Stockage obligatoire de céréales
 Numéro du tarif Description de la marchandise
 douanier
 
-0020
-0030
 0040
 0050
 0060
@@ -1632,8 +1612,6 @@ douanier
 1210
 1910
 
-– – glands de chêne et marrons d’Inde
-– – marcs de raisins, de pommes et de poires
 – – résidus de l’extraction de café ou de camomille
 – – de plantes de maïs
 – – autres
@@ -1676,7 +1654,7 @@ pour l’alimentation des animaux
 
 Défense économique
 
-Annexe 214
+Annexe 213
 (art. 7)
 
 Quantités permettant une libération de l’obligation de
@@ -1690,15 +1668,14 @@ importe moins de 1000 t de céréales en qualité d’importateur selon l’anne
 
 –
 
-met moins de 400 t de marchandises sur le marché en qualité de meunier
-selon l’art. 5, al. 1.
+met moins de 400 t de marchandises sur le marché en qualité de meunier selon l’art. 5, al. 1.
 
 2. ...
 3. Aliments riches en énergie et en protéines
 Est libérée de l’obligation de conclure un contrat de stockage obligatoire toute personne qui, en qualité d’importateur et par année civile, importe moins de 2000 t
 d’aliments riches en énergie et en protéines selon l’annexe 1, ch. 3.
 
-14
+13
 
 20
 
