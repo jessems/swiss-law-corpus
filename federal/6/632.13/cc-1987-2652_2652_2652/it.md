@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Ordinanza del 4 novembre 1987 sulla tara"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20060101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza
 sulla tara
-del 4 novembre 1987 (Stato 13 dicembre 2005)
+del 4 novembre 1987 (Stato 21 marzo 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 capoverso 2 della legge del 9 ottobre 19861
@@ -132,7 +132,8 @@ Aliquote di tara
 nell’allegato.
 2 Il Dipartimento federale delle finanze può modificare le aliquote di tara o comple-
 
-tare l’allegato qualora si rivelasse necessario in seguito a cambiamenti nel modo dell’imballaggio delle merci oppure per evitare abusi e ingiustizie.
+tare l’allegato qualora si rivelasse necessario in seguito a cambiamenti nel modo
+dell’imballaggio delle merci oppure per evitare abusi e ingiustizie.
 
 5
 6
@@ -174,12 +175,15 @@ Allegato8
 4
 
 Nuovo testo giusta il n. II dell’O del 17 ott. 2001 (RU 2001 2981). Aggiornato dal n. 2
-dell’all. all’O del 26 feb. 2003 (RU 2003 529) dal n. 4 dell’all. dell’O del 22 dic. 2004
+dell’all. all’O del 26 feb. 2003 (RU 2003 529), dal n. 4 dell’all. dell’O del 22 dic. 2004
 concernente la modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e
 altri decreti in correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti
-i prodotti agricoli trasformati (RU 2005 503) ed il n. 1 dell'all. all'O del 23 nov. 2005 che
+i prodotti agricoli trasformati (RU 2005 503), dal n. 1 dell’all. all’O del 23 nov. 2005 che
 modifica la tariffa doganale allegata alla legge sulla tariffa delle dogane e altri atti
-normativi in relazione allo zucchero candito, in vigore dal 1° gen. 2006 (RU 2005 5447).
+normativi in relazione allo zucchero candito (RU 2005 5447) e dal n. 8 dell’all. all’O del
+1° mar. 2006 concernente la modifica degli allegati alla legge sulla tariffa delle dogane e
+di altri atti legislativi nell’ambito della soppressione della denaturazione di cereali
+panificabili, in vigore dal 1° apr. 2006 (RU 2006 867).
 
 632.13
 
@@ -312,19 +316,19 @@ di tara
 0910.1000/3000
 0910.4000
 0910.5000/9900
-1001.1011/1101.0019
-1101.0029
-1101.0031/0039
-1102.1011/1029
-1102.1031/1039
-1102.2011/2019
-1102.2021/2029
-1102.3011/3019
-1102.3021/3029
-1102.9010
-1102.9012/9019
-1102.9021/9029
-1102.9031/1103.1119
+1001.1011/1101.0041
+1101.0049
+1101.0051/0090
+1102.1041/1051
+1102.1059/1090
+1102.2010
+1102.2020/2090
+1102.3010
+1102.3020/3090
+1102.9011
+1102.9013/9018
+1102.9041
+1102.9042/1103.1119
 1103.1191/1199
 1103.1310/1390
 1103.1911/1919
