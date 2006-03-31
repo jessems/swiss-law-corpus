@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordonnance du 16 janvier 1991 sur le service de l'emploi et la location de services (Ordonnance sur le service de l'emploi, OSE)"
 short: "OSE"
 lang: "fr"
-version: "2006-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060115-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur le service de l’emploi et la location de services
 823.111
 
 (Ordonnance sur le service de l’emploi, OSE)
-du 16 janvier 1991 (Etat le 10 janvier 2006)
+du 16 janvier 1991 (Etat le 28 mars 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 1, de la loi fédérale du 6 octobre 1989 sur le service de l’emploi
-et la location de services (LSE) 1,
+et la location de services (LSE)1,
 arrête:
 
 Chapitre 1
@@ -305,9 +305,8 @@ le dossier de sa propre demande d’autorisation.
 
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
-Nouvelle dénomination selon l’art. 22 al. 1 ch. 13 de l’O du 17 nov. 1999, en vigueur
-depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
-tout le présent texte.
+Nouvelle dénomination selon l’art. 22 al. 1 ch. 13 de l’O du 17 nov. 1999, en vigueur depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans tout
+le présent texte.
 
 Service de l'emploi – O
 
@@ -503,9 +502,8 @@ la totalité de l’indemnité fixée pour des prestations de services spéciale
 
 2 Dans des cas particuliers, le demandeur d’emploi peut s’engager, par un accord
 
-écrit, à payer plus de la moitié des dépenses et des frais effectifs du placeur. Le
-montant facturé à ce titre au demandeur d’emploi ne peut cependant dépasser celui
-de la commission de placement autorisée.
+écrit, à payer plus de la moitié des dépenses et des frais effectifs du placeur. Le montant facturé à ce titre au demandeur d’emploi ne peut cependant dépasser celui de la
+commission de placement autorisée.
 
 Section 5
 Prescriptions concernant le placement de personnes pour
@@ -1129,9 +1127,114 @@ RS 220
 15
 
 823.111
-Art. 49
+Art. 48b17
 
 Marché du travail et possibilités de travail
+
+Contributions aux frais de formation continue et aux frais
+d’exécution
+(art. 20, al. 1, 2e phrase, LSE)
+
+1 Si une convention collective de travail déclarée de force obligatoire prévoit une
+
+obligation de verser des contributions aux frais de formation continue et aux frais
+d’exécution, cette obligation naît le jour où un travailleur entre dans le champ
+d’application de cette convention collective.
+2 Les contributions sont payées et affectées selon les règles fixées par la convention
+
+collective.
+3 Le travailleur dont les services sont loués a accès au même titre que les travailleurs
+
+de la branche:
+a.
+
+à la formation continue financée à l’aide des contributions aux frais de formation continue;
+
+b.
+
+aux autres prestations financées à l’aide des contributions aux frais
+d’exécution.
+
+Art. 48c18
+
+Retraite anticipée
+(art. 20, al. 3, LSE)
+
+1 Si une convention collective de travail déclarée de force obligatoire prévoit une
+
+obligation de verser une contribution de retraite anticipée, cette obligation naît le
+jour où un travailleur entre dans le champ d’application de cette convention collective.
+2 Sont exemptés de l’obligation de verser la contribution les travailleurs:
+
+a.
+
+de moins de 28 ans;
+
+b.
+
+qui suivent une formation pour une profession qui n’entre pas dans le champ
+d’application de la convention collective de travail, et
+
+c.
+
+dont la mission est limitée à trois mois.
+
+3 Les contributions sont payées et affectées selon les règles fixées par la convention
+
+collective.
+Art. 48d19
+
+Frais de contrôle et peines conventionnelles; contrôles
+(art. 20, al. 2, LSE)
+
+1 Les peines conventionnelles et les frais de contrôle facturés au bailleur de services
+
+sont payés et affectés selon les règles fixées par la convention collective.
+
+17
+18
+19
+
+16
+
+Introduit par le ch. 1 de l'annexe à l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+Introduit par le ch. 1 de l'annexe à l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+Introduit par le ch. 1 de l'annexe à l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+
+Service de l'emploi – O
+
+823.111
+
+2 Les organes paritaires traitent le bailleur de services, lors des contrôles, comme les
+
+autres employeurs de la branche. Ils lui annoncent les contrôles dans un délai raisonnable.
+3 Les organes paritaires responsables des contrôles ou les services de contrôle man-
+
+datés par eux sont soumis à l’obligation de garder le secret imposée à l’art. 34 LSE.
+En cas d’infraction grave, ils sont tenus d’en informer l’office cantonal du travail.
+4 Le bailleur de services peut demander en tout temps à l’autorité cantonale chargée
+de la déclaration d’extension que le contrôle soit effectué par un organe de contrôle
+indépendant des parties contractantes. L’art. 6 de la loi fédérale du 28 septembre
+1956 permettant d’étendre le champ d’application de la convention collective de travail20 est applicable par analogie.
+
+Art. 48e21
+
+Obligation de rendre compte et de présenter un rapport
+(art. 20 LSE)
+
+1 Les organes paritaires sont tenus d’informer en tout temps l’autorité de surveil-
+
+lance, soit le seco, de la situation en matière de formation continue des travailleurs
+dont les services sont loués, d’application des régimes de retraite anticipée à ces travailleurs et des peines conventionnelles et frais de contrôle imposés aux bailleurs de
+services fautifs. Ils établissent chaque année un rapport à l’intention de l’autorité de
+surveillance.
+2 Les associations du secteur intérimaire concernées par ces règlements sont autori-
+
+sées à consulter ces rapports.
+Art. 49
 
 Délais de congé
 (art. 19, al. 4, LSE)
@@ -1145,6 +1248,19 @@ Contrat de location de services
 
 Le contrat de location de services doit en principe être conclu avant l’entrée en fonctions, à moins que l’urgence de la situation ne permette plus la conclusion d’un contrat écrit. Dans de tels cas, le contrat devra être rédigé par écrit dans les plus brefs
 délais.
+
+20
+21
+
+RS 221.215.311
+Introduit par le ch. 1 de l'annexe à l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+
+17
+
+823.111
+
+Marché du travail et possibilités de travail
 
 Chapitre 3
 
@@ -1169,7 +1285,7 @@ Art. 52
 Orientation des demandeurs d’emploi
 (art. 24, LSE)
 
-Les autorités compétentes veillent à ce qu’il soit procédé si nécessaire:17
+Les autorités compétentes veillent à ce qu’il soit procédé si nécessaire:22
 a.
 
 à une clarification des dispositions et des goûts des demandeurs d’emploi;
@@ -1187,25 +1303,20 @@ les fermetures d’entreprises
 1 L’employeur a l’obligation de déclarer les licenciements et les fermetures d’entre-
 
 prises touchant au moins dix travailleurs.
-
-17
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-
-Service de l'emploi – O
-
-823.111
-
 2 Là où la dimension et les structures du marché du travail local le requièrent, les
 
 cantons peuvent abaisser à six le nombre des travailleurs déterminant l’obligation de
-déclarer les licenciements et les fermetures d’entreprises.18
+déclarer les licenciements et les fermetures d’entreprises.23
 3 L’employeur soumis à cette obligation doit communiquer à l’autorité compétente
 
 les indications suivantes:
+
+22
+23
+24
+
+18
+
 a.
 
 nombre, sexe et nationalité (suisse ou étrangère) des travailleurs touchés;
@@ -1220,10 +1331,20 @@ la branche à laquelle appartient l’entreprise qui licencie des employés;
 
 d.
 
-le moment à partir duquel le congé prend effet (mois de référence ou date
-ultérieure).19
+le moment à partir duquel le congé prend effet (mois de référence ou date ultérieure).24
+
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+
+Service de l'emploi – O
 
 Art. 54
+
+823.111
 
 Formation
 (art. 31, al. 4, LSE)
@@ -1236,7 +1357,7 @@ de services.
 2 Le seco peut financer tout ou partie de ces cours. Les frais de projet y relatifs sont
 
 également imputables comme frais de cours.
-Art. 5520
+Art. 5525
 
 Collaboration des autorités dont relève le marché du travail avec les
 placeurs privés et les bailleurs de services
@@ -1252,42 +1373,41 @@ d’autres services publics
 
 1 Tous les services publics actifs dans le domaine coordonnent leurs activités avec
 
-celles des autorités dont relève le marché du travail. Ils s’efforcent notamment d’inscrire auprès de l’autorité compétente comme demandeurs d’emploi tous les chômeurs aptes au placement et désirant être placés.21
-
-18
-19
-20
-21
-
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2903).
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-
-17
-
-823.111
-
-Marché du travail et possibilités de travail
-
+celles des autorités dont relève le marché du travail. Ils s’efforcent notamment d’inscrire auprès de l’autorité compétente comme demandeurs d’emploi tous les chômeurs aptes au placement et désirant être placés.26
 2 L’autorité compétente détermine, en collaboration avec les autres services publics
 
-concernés, si le chômeur est apte au placement. Les conflits portant sur la compétence des autorités dont relève le marché du travail ou des organes de l’assuranceinvalidité sont soumis aux offices fédéraux compétents, qui statuent.22
+concernés, si le chômeur est apte au placement. Les conflits portant sur la compétence des autorités dont relève le marché du travail ou des organes de l’assuranceinvalidité sont soumis aux offices fédéraux compétents, qui statuent.27
 3 Les services publics cantonaux s’occupant de placement organisent leur collabora-
 
 tion d’entente avec les offices fédéraux compétents.
-Art. 5723
+Art. 5728
 
 Communication de données
 (art. 34a, LSE)
 
 Les autorités dont relève le marché du travail peuvent communiquer aux demandeurs d’emploi les emplois vacants annoncés par les employeurs, même sans
 l’assentiment exprès de ces derniers.
-Art. 57a24
+
+25
+26
+27
+28
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2903).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
+(RO 1999 2711).
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2903).
+
+19
+
+823.111
+Art. 57a29
+
+Marché du travail et possibilités de travail
 
 Frais de communication et de publication de données
 (art. 34a LSE)
@@ -1297,7 +1417,7 @@ Frais de communication et de publication de données
 munication de données nécessite de nombreuses copies ou autres reproductions ou
 des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
-procédure administrative25.
+procédure administrative30.
 2 Un
 
 émolument couvrant les frais est perçu pour les publications au sens de
@@ -1306,7 +1426,7 @@ l’art. 34a, al. 3, LSE.
 3 L’émolument peut être réduit ou remis si la personne assujettie est dans la gêne ou
 
 pour d’autres justes motifs.
-Art. 5826
+Art. 5831
 
 Droit de la personne concernée à être renseignée
 (art. 34a, 34b et 35 LSE)
@@ -1314,15 +1434,6 @@ Droit de la personne concernée à être renseignée
 1 Les demandeurs d’emploi et les employeurs qui s’annoncent aux autorités dont
 
 relève le marché du travail sont informés:
-
-22
-23
-24
-25
-26
-
-18
-
 a.
 
 du but des systèmes d’information;
@@ -1334,20 +1445,6 @@ des données traitées et de leurs destinataires réguliers;
 c.
 
 de leurs droits.
-
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2903).
-Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2903).
-RS 172.041.0
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2903).
-
-Service de l'emploi – O
-
-823.111
 
 2 La personne concernée peut exiger des services qui traitent les données qu’ils:
 
@@ -1384,7 +1481,23 @@ art. 18 et 46 et dressent la statistique prescrite à l’art. 53.
 2 Les offices du travail transmettent au seco les résultats obtenus. Celui-ci veille à ce
 
 que cette opération se fasse selon un mode uniforme et publie les résultats.
-Art. 59a27
+29
+30
+31
+
+20
+
+Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2903).
+RS 172.041.0
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2903).
+
+Service de l'emploi – O
+
+Art. 59a32
+
+823.111
 
 Fichier des entreprises de placement et de location
 de services autorisées
@@ -1409,27 +1522,12 @@ chaque année, sur le placement privé et la location de services.
 
 2 Le seco édicte des directives concernant la présentation de ces rapports.
 
-Art. 6128
-
-27
-28
-
-Introduit par le ch. I de l’O du 20 oct. 1999 (RO 1999 2711). Nouvelle teneur selon le
-ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2903).
-Abrogé par le ch. I de l'O du 9 déc. 2005, avec effet au 15 janv. 2006 (RO 2006 5).
-
-19
-
-823.111
-
-Marché du travail et possibilités de travail
+Art. 6133
 
 Chapitre 4
-
-Dispositions finales
-
 Art. 62
 
+Dispositions finales
 Organe de contrôle
 (art. 31 et 40, LSE)
 
@@ -1442,16 +1540,16 @@ Abrogation du droit en vigueur
 Sont abrogés:
 a.
 
-le règlement d’exécution I du 21 décembre 1951 de la loi fédérale sur le service de l’emploi29;
+le règlement d’exécution I du 21 décembre 1951 de la loi fédérale sur le service de l’emploi34;
 
 b.
 
-le règlement d’exécution II du 6 novembre 1959 de la loi fédérale sur le service de l’emploi30;
+le règlement d’exécution II du 6 novembre 1959 de la loi fédérale sur le service de l’emploi35;
 
 c.
 
 le règlement d’exécution du 10 juillet 1888 pour la loi fédérale du 22 mars
-1888 concernant les opérations des agences d’émigration31.
+1888 concernant les opérations des agences d’émigration36.
 
 Art. 64
 
@@ -1459,12 +1557,23 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1991.
 
-29
-30
-31
+32
+33
+34
+35
+36
 
-20
-
+Introduit par le ch. I de l’O du 20 oct. 1999 (RO 1999 2711). Nouvelle teneur selon le
+ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2903).
+Abrogé par le ch. I de l’O du 9 déc. 2005, avec effet au 15 janv. 2006 (RO 2006 5).
 [RO 1951 1225]
 [RO 1959 1021]
 [RS 10 234]
+
+21
+
+823.111
+
+22
+
+Marché du travail et possibilités de travail

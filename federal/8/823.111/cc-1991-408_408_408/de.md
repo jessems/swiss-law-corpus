@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Verordnung vom 16. Januar 1991 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsverordnung, AVV)"
 short: "AVV"
 lang: "de"
-version: "2006-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060115-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und den Personalverleih
 823.111
 
 (Arbeitsvermittlungsverordnung, AVV)
-vom 16. Januar 1991 (Stand am 10. Januar 2006)
+vom 16. Januar 1991 (Stand am 28. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 Absatz 1 des Bundesgesetzes vom 6. Oktober 19891
@@ -1110,7 +1110,126 @@ g.
 
 die Reise- und Wartezeiten.
 
+Art. 48b16
+
+Weiterbildungs- und Vollzugskostenbeiträge
+(Art. 20 Abs. 1 Satz 2 AVG)
+
+1 Sieht
+
+ein allgemeinverbindlich erklärter Gesamtarbeitsvertrag einen Beitrag an
+Weiterbildungs- und Vollzugskosten vor, so entsteht die Beitragspflicht am ersten
+Arbeitstag für die Zeit, in der ein Arbeitnehmer im Geltungsbereich des Gesamtarbeitsvertrages zum Einsatz kommt.
+
+2 Die
+
+Beiträge werden entsprechend der im Gesamtarbeitsvertrag vorgesehenen
+Regelung einbezahlt und verwendet.
+
+3 Der
+
+verliehene Arbeitnehmer hat gleich wie ein Arbeitnehmer der Branche
+Anspruch darauf:
+a.
+
+Weiterbildungsveranstaltungen besuchen zu können, die mit Hilfe der Weiterbildungskostenbeiträge angeboten werden;
+
+b.
+
+zu weiteren Leistungen Zugang zu erhalten, die mit Hilfe der Vollzugskostenbeiträge angeboten werden.
+
+Art. 48c17
+
+Flexibler Altersrücktritt
+(Art. 20 Abs. 3 AVG)
+
+1 Sieht ein allgemeinverbindlich erklärter Gesamtarbeitsvertrag eine Beitragspflicht
+
+für die Regelung des flexiblen Altersrücktritts vor, so entsteht die Beitragspflicht ab
+
+15
+16
+17
+
+16
+
+SR 220
+Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+
+Arbeitsvermittlungsverordnung
+
+823.111
+
+dem ersten Arbeitstag für die Zeit, in der ein Arbeitnehmer im Geltungsbereich des
+Gesamtarbeitsvertrages zum Einsatz kommt.
+2 Von der Beitragspflicht ausgenommen sind Arbeitnehmer:
+
+a.
+
+die das 28. Lebensjahr noch nicht vollendet haben;
+
+b.
+
+die sich in einer Ausbildung befinden, die nicht zu einem Beruf im Geltungsbereich des entsprechenden Gesamtarbeitsvertrags führt; und
+
+c.
+
+deren Einsatzvertrag auf drei Monate befristet ist.
+
+3 Die Beiträge werden entsprechend der im Gesamtarbeitsvertrag vorgesehen Rege-
+
+lung einbezahlt und verwendet.
+Art. 48d18
+
+Kontrollkosten und Konventionalstrafen; Kontrollen
+(Art. 20 Abs. 2 AVG)
+
+1 Die den Verleihern auferlegten Kontrollkosten und Konventionalstrafen werden
+
+entsprechend der im Gesamtarbeitsvertrag vorgesehenen Regelung einbezahlt und
+verwendet.
+2 Die paritätischen Organe müssen bei Kontrollen die Verleiher gleich wie bran-
+
+cheninterne Arbeitgeber behandeln. Die Kontrollen sind dem Verleiher in angemessener Frist anzukündigen.
+3 Das für die Kontrolle zuständige paritätische Organ oder die von ihm beauftragte
+
+Stelle unterstehen der Schweigepflicht nach Artikel 34 AVG. Bei nicht geringfügigen Verstössen müssen sie dem kantonalen Arbeitsamt Meldung erstatten.
+4 Der
+
+Verleiher kann jederzeit bei der für die Allgemeinverbindlicherklärung
+zuständigen kantonalen Behörde die Kontrolle durch ein besonderes, von den Vertragsparteien unabhängiges Kontrollorgan verlangen. Artikel 6 des Bundesgesetzes
+vom 28. September 195619 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen gilt sinngemäss.
+Art. 48e20
+
+Rechenschafts- und Berichtspflicht
+(Art. 20 AVG)
+
+1 Die paritätischen Organe sind gegenüber dem seco als Aufsichtsbehörde hinsichtlich der Weiterbildung von verliehenen Arbeitnehmern, der Anwendung von Vorruhestandsregelungen auf verliehene Arbeitnehmer sowie der Verhängung von
+Kontrollkosten und Konventionalstrafen gegenüber fehlbaren Verleihern jederzeit
+rechenschaftspflichtig. Sie haben dem seco jährlich Bericht zu erstatten.
+2 Den von diesen Regelungen betroffenen Verbänden der Verleihbranche sind diese
+
+Berichte offen zu legen.
+
+18
+19
+20
+
+Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+SR 221.215.311
+Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+
+17
+
+823.111
 Art. 49
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Kündigungsfristen
 (Art. 19 Abs. 4 AVG)
@@ -1136,17 +1255,6 @@ gemeldeten offenen Stellen nach einheitlichen Kriterien.
 2 Das seco legt die Kriterien im Einvernehmen mit den zuständigen kantonalen
 
 Behörden fest.
-
-15
-
-16
-
-SR 220
-
-Arbeitsvermittlungsverordnung
-
-823.111
-
 3 Die
 
 Arbeitsmarktbehörden schreiben offene Stellen für Angehörige beider
@@ -1158,7 +1266,7 @@ Art. 52
 Beratung von Stellensuchenden
 (Art. 24 AVG)
 
-Die zuständigen Amtsstellen stellen sicher, dass bei Bedarf:16
+Die zuständigen Amtsstellen stellen sicher, dass bei Bedarf:21
 a.
 
 Eignungen und Neigungen eines Stellensuchenden abgeklärt werden;
@@ -1177,10 +1285,22 @@ Betriebsschliessungen
 1 Der Arbeitgeber ist meldepflichtig, wenn die Entlassungen oder eine Betriebs-
 
 schliessung mindestens zehn Arbeitnehmer betreffen.
+
+21
+
+18
+
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+
+Arbeitsvermittlungsverordnung
+
+823.111
+
 2 Wo die Grösse oder die Strukturen des regionalen Arbeitsmarktes es verlangen,
 
 können die Kantone die Meldepflicht auf Entlassungen oder Betriebsschliessungen
-ausdehnen, die mindestens sechs Arbeitnehmer betreffen.17
+ausdehnen, die mindestens sechs Arbeitnehmer betreffen.22
 3 Der meldepflichtige Arbeitgeber muss der zuständigen Amtsstelle folgende Anga-
 
 ben mitteilen:
@@ -1200,7 +1320,7 @@ bei Entlassungen den Arbeitsbereich der betroffenen Arbeitnehmer;
 d.
 
 den Zeitpunkt der Wirksamkeit der ausgesprochenen Kündigungen (im
-Berichtsmonat oder auf einen späteren Zeitpunkt).18
+Berichtsmonat oder auf einen späteren Zeitpunkt).23
 
 Art. 54
 
@@ -1213,23 +1333,7 @@ nals der Arbeitsmarktbehörden stehen nach Möglichkeit auch privaten Arbeitsver
 2 Das seco kann entsprechende Kurse ganz oder teilweise finanzieren. Als Kurs-
 
 kosten gelten auch Auslagen für die Projektierung der Kurse.
-16
-17
-18
-
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-
-17
-
-823.111
-Art. 5519
-
-Arbeitsmarkt und Arbeitsbeschaffung
+Art. 5524
 
 Zusammenarbeit mit privaten Arbeitsvermittlern
 (Art. 35a Abs. 2 AVG)
@@ -1245,61 +1349,57 @@ Zusammenarbeit der Arbeitsmarktbehörden mit anderen Amtsstellen
 
 Tätigkeit mit den Arbeitsmarktbehörden. Insbesondere wirken sie darauf hin, dass
 sich auf dem Arbeitsmarkt vermittlungsfähige und vermittlungswillige Arbeitslose
-auch bei der dafür zuständigen Amtsstelle melden.20
+auch bei der dafür zuständigen Amtsstelle melden.25
 2 Die zuständige Amtsstelle entscheidet über die Vermittlungsfähigkeit in Zusam-
 
 menwirkung mit den andern Amtsstellen. Konflikte betreffend die Zuständigkeit der
+
+22
+23
+24
+25
+
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+
+19
+
+823.111
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
 Arbeitsmarktbehörden oder der Organe der Invalidenversicherung werden den
-zuständigen Bundesämtern zum Entscheid unterbreitet.21
+zuständigen Bundesämtern zum Entscheid unterbreitet.26
 3 Die kantonalen Amtsstellen, welche in der Arbeitsvermittlung tätig sind, organisieren ihre Zusammenarbeit im Einvernehmen mit den entsprechenden Bundesämtern.
 
-Art. 5722
+Art. 5727
 
 Datenbekanntgabe
 (Art. 34a AVG)
 
 Die Arbeitsmarktbehörden dürfen Stellensuchenden von Arbeitgebern gemeldete
 offene Stellen auch ohne deren ausdrückliche Einwilligung bekanntgeben.
-Art. 57a23
+Art. 57a28
 
 Kosten der Bekanntgabe und Publikation von Daten
 (Art. 34a AVG)
 
 1 In den Fällen nach Artikel 34a Absatz 4 AVG wird eine Gebühr erhoben, wenn die
 
-Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 196924 über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
+Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 196929 über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für Publikationen nach Artikel 34a Absatz 3 AVG wird eine kostendeckende
 
 Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 anderen wichtigen Gründen ermässigt oder erlassen werden.
-19
-20
-21
-22
-23
-24
-
-18
-
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-SR 172.041.0
-
-Arbeitsvermittlungsverordnung
-
-Art. 5825
-
-823.111
+Art. 5830
 
 Auskunftsrecht der betroffenen Person
 (Art. 34a, 34b und 35 AVG)
@@ -1324,8 +1424,28 @@ ihre Rechte.
 gen, dass sie:
 a.
 
+26
+27
+28
+29
+30
+
+20
+
 ihr über die sie betreffenden Daten kostenlos, schriftlich und in allgemein
 verständlicher Form Auskunft geben;
+
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+SR 172.041.0
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+
+Arbeitsvermittlungsverordnung
 
 b.
 
@@ -1334,6 +1454,8 @@ unrichtige oder unvollständige Daten berichtigen oder ergänzen;
 c.
 
 nicht mehr benötigte Daten vernichten.
+
+823.111
 
 3 Kann weder die Richtigkeit noch die Unrichtigkeit von Daten bewiesen werden, so
 
@@ -1353,29 +1475,15 @@ und 46 und erfassen die Angaben nach Artikel 53.
 2 Die kantonalen Arbeitsämter leiten die Resultate an das seco weiter. Dieses stellt
 
 ein einheitliches Vorgehen sicher und publiziert die Resultate.
-Art. 59a26
+Art. 59a31
 
 Verzeichnis der bewilligten, privaten Vermittlungs- und
 Verleihbetriebe
 (Art. 35b AVG)
 
 Mit Ausnahme der Daten nach Artikel 35b Absatz 2 AVG kann das Verzeichnis der
-Öffentlichkeit über Internet oder als Druckerzeugnis bekanntgegeben werden.
-
-25
-26
-
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I
-der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-
-19
-
-823.111
+Öffentlichkeit über Internet oder als Druckerzeugnis bekannt gegeben werden.
 Art. 60
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 Arbeitsmarktpolitische Berichterstattung der Kantone
 (Art. 36 Abs. 2 AVG)
@@ -1392,7 +1500,7 @@ jährlich über die private Arbeitsvermittlung und den Personalverleih.
 
 2 Das seco erlässt Richtlinien über die Berichterstattung.
 
-Art. 6127
+Art. 6132
 
 4. Kapitel: Schlussbestimmungen
 Art. 62
@@ -1401,7 +1509,21 @@ Aufsicht
 (Art. 31 und 40 AVG)
 
 Das seco beaufsichtigt den Vollzug dieser Verordnung.
+
+31
+32
+
+Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I
+der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006
+(AS 2006 5).
+
+21
+
+823.111
 Art. 63
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Aufhebung bisherigen Rechts
 (Art. 42 AVG)
@@ -1409,17 +1531,17 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung I vom 21. Dezember 195128 zum Bundesgesetz über die
+die Verordnung I vom 21. Dezember 195133 zum Bundesgesetz über die
 Arbeitsvermittlung;
 
 b.
 
-die Verordnung II vom 6. November 195929 zum Bundesgesetz über die
+die Verordnung II vom 6. November 195934 zum Bundesgesetz über die
 Arbeitsvermittlung;
 
 c.
 
-die Vollziehungsverordnung vom 10. Juli 188830 zum Bundesgesetz vom
+die Vollziehungsverordnung vom 10. Juli 188835 zum Bundesgesetz vom
 22. März 1888 betreffend den Geschäftsbetrieb von Auswanderungsagenturen.
 
 Art. 64
@@ -1428,15 +1550,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1991 in Kraft.
 
-27
-28
-29
-30
+33
+34
+35
 
-20
+22
 
-Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006
-(AS 2006 5).
 [AS 1951 1218 1370]
 [AS 1959 986]
 [BS 10 241]
