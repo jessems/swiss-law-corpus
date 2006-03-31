@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordonnance 2 du 11 août 1999 sur l'asile relative au financement (Ordonnance 2 sur l'asile, OA 2)"
 short: "OA 2"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20050101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au financement
 142.312
 
 (Ordonnance 2 sur l’asile, OA 2)
-du 11 août 1999 (Etat le 21 décembre 2004)
+du 11 août 1999 (Etat le 28 mars 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (loi)
@@ -59,7 +59,7 @@ RO 1999 2318
 1
 RS 142.31
 2
-Les indications figurant après les titres médians renvoient aux art. de la loi.
+Les indications figurant après les titres médians renvoient aux articles de la loi.
 3
 RS 851.1
 
@@ -132,8 +132,8 @@ b.
 admis à titre provisoire en vertu de l’art. 14a, al. 3, 4 ou 4bis, de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers (LSEE)5
 ou
 
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 RS 142.20
 
 142.312
@@ -222,8 +222,7 @@ d.
 
 un forfait pour les autres frais d’assistance de 40 francs par jour et par personne.
 Toute personne est présumée avoir bénéficié intégralement des prestations
-d’assistance durant 210 jours. En revanche, pour les conjoints et leurs
-enfants qui ne disposent pas d’un compte sûretés, cette durée ne doit pas excéder 630 jours en tout. L’office fédéral vérifie ces présomptions lorsque
+d’assistance durant 210 jours. En revanche, pour les conjoints et leurs enfants qui ne disposent pas d’un compte sûretés, cette durée ne doit pas excéder 630 jours en tout. L’office fédéral vérifie ces présomptions lorsque
 1. les titulaires du compte prouvent, dans le cas de personnes seules,
 qu’elles ont recouru à l’assistance pendant moins de 210 jours ou, dans
 le cas de conjoints et de leurs enfants, moins de 630 jours en tout ou
@@ -407,7 +406,7 @@ du titulaire du compte.
 2 L’autorité chargée d’opérer la retenue des valeurs patrimoniales doit la créditer, en
 
 francs suisses, sur le compte sûretés.
-3 Aux termes de l’art. 86, al. 4, let. b, de la loi, le montant s’élève à 1’000.– francs.
+3 Aux termes de l’art. 86, al. 4, let. b, de la loi, le montant s’élève à 1’000 francs.
 
 Section 4
 Art. 15
@@ -420,7 +419,8 @@ Exemption de l’obligation de fournir des sûretés
 
 fournir des sûretés, lorsque le montant figurant sur le compte sûretés dépasse les
 frais vraisemblables au sens de l’art. 9.
-2 Les sûretés pour les frais vraisemblables doivent se monter au moins à 12 000.–
+2 Les sûretés pour les frais vraisemblables doivent se monter au moins à 12 000
+
 francs. Elles augmentent au fonction du nombre de personnes mentionnées à l’art. 9,
 al. 2, mais l’augmentation ne peut excéder deux fois ce montant. Les sûretés déjà
 fournies par ces personnes sont prises en compte dans le calcul.
@@ -445,8 +445,7 @@ Un éventuel solde créditeur est destiné à couvrir les frais occasionnés pen
 
 qui, en vertu de l’art. 74, al. 2, de la loi, auraient droit à une telle autorisation. Un
 éventuel solde créditeur est destiné à couvrir les frais à rembourser en vertu de
-l’art. 9, al. 3. Le forfait prévu à l’art. 9, al. 3, let. d, est réduit de moitié. Si le
-décompte intermédiaire n’atteste aucun solde créditeur, celui-ci est considéré comme
+l’art. 9, al. 3. Le forfait prévu à l’art. 9, al. 3, let. d, est réduit de moitié. Si le décompte intermédiaire n’atteste aucun solde créditeur, celui-ci est considéré comme
 un décompte final aux termes de l’art. 17, al. 2.
 7
 
@@ -471,8 +470,7 @@ l’intégralité du décompte et communiquer toute inexactitude à l’office f
 LSEE13, ont obtenu une autorisation de séjour, reçoivent un décompte visant à comparer le solde du compte sûretés avec les frais à rembourser. Le décompte intermédiaire considéré comme décompte définitif demeure réservé.
 3 L’office fédéral fait procéder à l’établissement du décompte au plus tôt six mois
 
-après la survenance de l’événement qui en est la cause. Il peut faire établir un
-décompte commun pour les personnes indiquées à l’art. 9, al. 2.
+après la survenance de l’événement qui en est la cause. Il peut faire établir un décompte commun pour les personnes indiquées à l’art. 9, al. 2.
 Art. 18
 
 Départ
@@ -566,14 +564,12 @@ jusqu’au jour où le renvoi devient exécutoire;
 
 b.
 
-jusqu’à ce que l’intéressé puisse prétendre à une autorisation de séjour,
-notamment en cas de mariage, ou
+jusqu’à ce que l’intéressé puisse prétendre à une autorisation de séjour, notamment en cas de mariage, ou
 
 c.
 
-pendant dix jours après l’entrée en force de la décision de non-entrée en
-matière et de la décision de renvoi frappant les personnes visées à l’art. 44a
-de la loi qui ont été attribuées à un canton.14
+pendant dix jours après l’entrée en force de la décision de non-entrée en matière et de la décision de renvoi frappant les personnes visées à l’art. 44a de
+la loi qui ont été attribuées à un canton.14
 
 2 La Confédération rembourse la moitié des frais occasionnés par les personnes à
 
@@ -738,24 +734,21 @@ Droit de cité. Etablissement. Séjour
 a.16 le forfait relatif au loyer se monte à 8 fr. 40 pour les requérants d’asile et les
 personnes à protéger sans autorisation de séjour et à 11 fr. 25 pour les réfugiés et les personnes à protéger bénéficiant d’une telle autorisation, le taux
 hypothécaire s’élevant à 33/4 % et l’indice suisse des prix à la consommation
-étant de 104.4 points (état au 31 mai 1999). L’ajustement est fonction du
-niveau, atteint à la fin octobre de l’année en cours, par la limite inférieure de
-la fourchette des taux d’intérêts dans le cadre d’une hypothèque à taux
-variable de premier rang, majoré de 1/4 %, et par l’indice suisse des prix à la
-consommation. Si la Banque cantonale bernoise a annoncé, avant la fin du
-mois d’octobre, que l’ajustement de cette fourchette se ferait à une date ultérieure, cette fourchette adaptée sera reprise. Lors de l’ajustement des forfaits
-relatifs au loyer, les variations de cette fourchette seront prises en compte à
-raison de 50 %, les variations de l’indice suisse des prix à la consommation à
-raison de 40 %.
+étant de 104.4 points (état au 31 mai 1999). L’ajustement est fonction du niveau, atteint à la fin octobre de l’année en cours, par la limite inférieure de la
+fourchette des taux d’intérêts dans le cadre d’une hypothèque à taux variable
+de premier rang, majoré de 1/4 %, et par l’indice suisse des prix à la consommation. Si la Banque cantonale bernoise a annoncé, avant la fin du mois
+d’octobre, que l’ajustement de cette fourchette se ferait à une date ultérieure,
+cette fourchette adaptée sera reprise. Lors de l’ajustement des forfaits relatifs
+au loyer, les variations de cette fourchette seront prises en compte à raison
+de 50 %, les variations de l’indice suisse des prix à la consommation à raison
+de 40 %.
 b.
 
 Le forfait relatif aux autres frais se monte à 3.20 francs pour les requérants
 d’asile et les personnes à protéger ne possédant pas d’autorisation de séjour
 et à 1.55 francs pour les réfugiés et les personnes à protéger bénéficiant
 d’une telle autorisation, l’indice suisse des prix à la consommation étant de
-104.4 points (état au 31 mai 1999). L’ajustement est fonction du niveau
-atteint à la fin octobre de l’année en cours par l’indice suisse des prix à la
-consommation. La variation de l’indice sera prise en compte dans son intégralité.
+104.4 points (état au 31 mai 1999). L’ajustement est fonction du niveau atteint à la fin octobre de l’année en cours par l’indice suisse des prix à la consommation. La variation de l’indice sera prise en compte dans son intégralité.
 
 c.
 
@@ -816,7 +809,7 @@ Valais
 Zoug
 Zurich
 
-Nouvelle teneur selon le ch. I de l'O du 3 déc. 2004 (RO 2004 5007).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5007).
 
 108.2
 91.5
@@ -864,16 +857,14 @@ l’établissement; ou
 
 b.
 
-des réfugiés ou des personnes à protéger titulaires d’une autorisation de
-séjour dépendent continuellement de l’aide de tiers du fait de leur âge avancé;
+des réfugiés ou des personnes à protéger titulaires d’une autorisation de séjour dépendent continuellement de l’aide de tiers du fait de leur âge avancé;
 
 c.
 
 la situation particulière de ces personnes requiert un hébergement spécialisé
 engendrant des frais qui ne peuvent être couverts conformément aux art. 21
 et 24, notamment lorsque l’encadrement et l’hébergement de ces personnes
-ne peuvent être confiés à de proches parents ou que personne ne peut en
-assurer les soins.
+ne peuvent être confiés à de proches parents ou que personne ne peut en assurer les soins.
 
 Section 4
 
@@ -957,7 +948,7 @@ Confédération rembourse aux cantons, sous réserve des al. 2 à 5, les dépens
 
 14
 
-Nouvelle teneur selon le ch. I de l'O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5007).
 RS 832.10
 Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2001 113).
@@ -1029,9 +1020,9 @@ matière de décompte se fonde sur les directives de l’office fédéral.
 25
 26
 
-Nouvelle teneur selon le ch. I de l'O du 3 déc. 2004 (RO 2004 5007).
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004 (RO 2004 5007).
 RS 831.20
-Nouvelle teneur selon le ch. I de l'O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5007).
 RS 832.10
 RS 818.101
@@ -1211,7 +1202,7 @@ recensés le dernier jour du trimestre en cours.
 
 Nouvelle teneur selon le ch. I de l’O du 16 fév. 2000 (RO 2000 662).
 Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1657).
-Nouvelle teneur selon le ch. I de l'O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
+Nouvelle teneur selon le ch. I de l’O du 3 déc. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 5007). Voir aussi la disp. fin. de cette modification, à la fin du présent texte.
 Nouvelle teneur selon le ch. I de l’O du 6 nov. 2002 (RO 2002 4131).
 
@@ -1498,13 +1489,12 @@ Intégration
 (art. 91, al. 4)
 
 Art. 45
-1 L’office
+1 L’office fédéral participe aux frais de projets visant à favoriser l’intégration so-
 
-fédéral participe aux frais de projets visant à favoriser l’intégration
-sociale, professionnelle et culturelle des réfugiés et des personnes à protéger disposant d’une autorisation de séjour, si leur situation particulière exige la création de
-tels projets et si la Confédération est tenue, aux termes de l’art. 88, al. 2 et 3, de la
-loi, de verser des subventions pour ces personnes. Il n’existe aucun droit à l’octroi de
-subventions fédérales.
+ciale, professionnelle et culturelle des réfugiés et des personnes à protéger disposant
+d’une autorisation de séjour, si leur situation particulière exige la création de tels
+projets et si la Confédération est tenue, aux termes de l’art. 88, al. 2 et 3, de la loi, de
+verser des subventions pour ces personnes. Il n’existe aucun droit à l’octroi de subventions fédérales.
 2 L’office fédéral fait périodiquement évaluer les besoins d’intégration des person-
 
 nes énoncées à l’al. 1 et détermine l’ordre des priorités pour le versement des subventions fédérales après avoir entendu la Commission fédérale des réfugiés (CFR) et
@@ -1567,8 +1557,7 @@ Frais
 aux cantons:
 a.
 
-les frais engendrés par les employés soumis au régime cantonal des rémunérations proportionnellement à la part de travail qu’ils consacrent à la préparation de décision sur l’asile; elle ne prend pas en charge les éventuels
-rachats des années d’assurance dans le cadre de la prévoyance professionnelle;
+les frais engendrés par les employés soumis au régime cantonal des rémunérations proportionnellement à la part de travail qu’ils consacrent à la préparation de décision sur l’asile; elle ne prend pas en charge les éventuels rachats des années d’assurance dans le cadre de la prévoyance professionnelle;
 
 b.
 
@@ -1598,8 +1587,7 @@ le projet;
 
 b.
 
-les indications concernant le nombre d’employés appelés à préparer des
-décisions en matière d’asile, leur taux d’occupation et le pourcentage de leur
+les indications concernant le nombre d’employés appelés à préparer des décisions en matière d’asile, leur taux d’occupation et le pourcentage de leur
 temps de travail qu’ils devraient consacrer à cette préparation;
 
 c.
@@ -1683,12 +1671,10 @@ Frais d’entrée
 (art. 92)
 
 Art. 53
-La Confédération peut prendre à sa charge les frais d’entrée directe en Suisse,
-notamment pour les personnes suivantes:
+La Confédération peut prendre à sa charge les frais d’entrée directe en Suisse, notamment pour les personnes suivantes:
 a.
 
-groupes de réfugiés auxquels l’asile est octroyé par décision du Conseil
-fédéral ou du département au sens de l’art. 56 de la loi;
+groupes de réfugiés auxquels l’asile est octroyé par décision du Conseil fédéral ou du département au sens de l’art. 56 de la loi;
 
 b.
 
@@ -1717,16 +1703,12 @@ Art. 55
 
 Examen de l’indigence
 
-1 Le
+1 Le canton examine si l’étranger est indigent au moment de l’organisation du dé-
 
-canton examine si l’étranger est indigent au moment de l’organisation du
-départ. Il doit notamment tenir compte du revenu professionnel, du patrimoine
-disponible (comptes bancaires, caisse de pension, garantie de loyer, indemnités de
-chômage, etc.). Toutefois, cet examen sera succinct s’il n’y a pas de source d’information tangible.
-
+part. Il doit notamment tenir compte du revenu professionnel, du patrimoine disponible (comptes bancaires, caisse de pension, garantie de loyer, indemnités de chômage, etc.). Toutefois, cet examen sera succinct s’il n’y a pas de source d’information tangible.
 2 L’étranger doit régler lui-même ses frais de départ avec les moyens dont il dispose.
 
-Quelle que soit sa situation financière, il recevra un montant correspondant au viatique prévu à l’art. 59, al. 1, let. b.
+Quelle que soit sa situation financière, il recevra un montant correspondant à l’indemnité de voyage prévue à l’art. 59, al. 1, let. b.37
 Art. 56
 
 Etendue
@@ -1735,9 +1717,11 @@ Etendue
 
 60 de la présente ordonnance sont remboursés par la Confédération. Si aucun forfait
 n’est prévu, seuls les frais effectifs sont remboursés.
-2 Toute prise en charge qui ne s’inscrit pas dans les limites prévues aux art. 57 à 60
 
-de la présente ordonnance est exclue. Une dérogation à cette règle dans des circonstances exceptionnelles requiert l’accord préalable de l’office fédéral.
+37
+
+Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 933).
 
 25
 
@@ -1745,101 +1729,170 @@ de la présente ordonnance est exclue. Une dérogation à cette règle dans des 
 
 Droit de cité. Etablissement. Séjour
 
+2 Toute prise en charge qui ne s’inscrit pas dans les limites prévues aux art. 57 à 60
+
+de la présente ordonnance est exclue. Une dérogation à cette règle dans des circonstances exceptionnelles requiert l’accord préalable de l’office fédéral.
 3 Dans tous les cas, il y a lieu de retenir la solution la plus avantageuse financière-
 
 ment, pour autant qu’elle soit adaptée aux circonstances (état de santé, prescriptions
 applicables pour le transit dans des pays tiers et pour l’admission dans le pays de
 destination).
-Art. 57
+Art. 5738
 
 Obtention de documents de voyage
 
-La Confédération prend en charge:
+La Confédération prend à sa charge:
 a.
 
-les frais d’établissement par les autorités consulaires étrangères des documents de voyage nécessaires; seul le type de document le plus rapidement
-disponible est remboursé;
+les frais d’établissement par les autorités consulaires étrangères des documents de voyage nécessaires, ainsi que les frais d’établissement d’autres documents nécessaires à l’obtention des documents de voyage; seul le type de
+document le plus rapidement disponible est remboursé;
 
 b.
 
-les frais nécessaires pour permettre à l’étranger de se rendre une seule fois et
-non accompagné de son lieu des domicile à la plus proche représentation
-consulaire de l’Etat concerné située sur territoire suisse (transports publics
-en 2e classe), si celle-ci exige que l’étranger se présente personnellement.
+les frais de déplacement de l’étranger pour se rendre de son lieu de domicile
+à la représentation consulaire la plus proche de l’Etat concerné située sur territoire suisse (transports publics en 2e classe), si celle-ci exige que l’étranger
+se présente personnellement.
 
-Art. 58
+Art. 5839
 
-Présentation aux représentations consulaires
+Frais d’accompagnement
 
-1 La Confédération rembourse, à la suite d’une décision de la Division spécialisée
+1 La Confédération accorde un forfait de 200 francs par accompagnant, lorsque:
 
-Rapatriements, qu’il s’agisse d’un cas particulier ou sur la base de directives générales:
 a.
 
-lors de la présentation de l’étranger qui doit se rendre de son lieu de domicile
-à la plus proche représentation consulaire située sur territoire suisse, un forfait global de 200 francs à titre de couverture des frais de déplacement, de
-repas et autres; ce montant est réduit à 50 francs lorsque la présentation a
-lieu dans le même canton. Si plusieurs présentations ont lieu le même jour,
-le forfait n’est versé qu’une seule fois;
+une escorte policière est nécessaire pour accompagner un étranger de son
+domicile à la représentation consulaire compétente la plus proche sur territoire suisse, ou
 
 b.
 
-le recours à un interprète ou à un expert; le montant à facturer est déterminé
-par les tarifs en vigueur pour de telles prestations au cours de la procédure
-d’asile.
+des familles avec enfants ou des mineurs voyagent seuls et que l’accompagnement par l’autorité cantonale est nécessaire pour le déplacement du
+leur domicile à l’aéroport.
 
-2 Les frais liés à des transports d’un canton à l’autre ou à l’intérieur du même canton,
+2 Lorsqu’une escorte policière se révèle nécessaire pour tout le voyage de retour, la
 
-notamment lors de la comparution devant le juge, le transfert dans un autre établissement, la convocation par un service cantonal, etc., ne sont pas remboursés.
-Art. 59
-
-Frais de départ remboursables
-
-1 La Confédération prend en charge:
-
+Confédération accorde aux cantons un forfait d’accompagnement se montant à:
 a.
+
+200 francs par accompagnant pour l’escorte policière jusqu’à l’aéroport; et
+
+b.
+
+300 francs par jour et par accompagnant pour l’accompagnement de l’aéroport au pays d’origine, de provenance ou dans un Etat tiers, à titre de contribution aux frais de repas, de logement et autres dépenses; les salaires du personnel d’accompagnement et les éventuels émoluments ou indemnités ne
+sont pas remboursés.
+
+3 Lorsqu’un accompagnement par un médecin est approuvé par l’office fédéral,
+
+celui-ci accorde un forfait global de 600 francs par jour et par accompagnant à titre
+d’indemnisation.
+38
+39
 
 26
 
-le trajet par la voie la plus économique et la plus rationnelle entre le domicile
-de l’intéressé en Suisse et un aéroport international de son Etat d’origine ou
-de provenance, ou un port international ou une gare principale de son Etat
-d’origine ou de provenance. Si la personne concernée ne se présente pas au
-jour prévu de son départ, l’office fédéral ne rembourse aucun frais de
-voyage. L’office fédéral ne prend pas à sa charge, en règle générale, les frais
-de transfert dans le pays de destination;
+Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 933).
+Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 933).
 
 142.312
 
 O 2 sur l'asile
 
+4 Lorsque le lieu de destination se trouve dans le canton de séjour de l’étranger, le
+
+forfait d’accompagnement au sens des al. 1 et 2, let. a est réduit à 50 francs.
+5 Si un canton veut faire accompagner une autre catégorie de personnes que celles
+
+mentionnées à l’al. 1, let. b, et sollicite à cet effet un forfait d’accompagnement, il
+doit demander au préalable l’accord de l’office fédéral.
+6 Les frais de transport d’un canton à l’autre ou à l’intérieur du même canton, no-
+
+tamment lors d’une comparution devant le juge, d’un transfert dans un autre établissement ou d’une convocation par un service cantonal ne sont pas remboursés.
+Art. 58a40
+
+Frais d’établissement de l’identité
+
+1 Les
+
+frais de rémunération des interprètes indispensables à l’établissement de
+l’identité sont à la charge de la Confédération, dans la mesure où l’office fédéral a
+donné son accord au préalable. Il y a lieu d’appliquer les tarifs en vigueur pour de
+telles prestations au cours durant la procédure d’asile.
+
+2 La Confédération accorde un forfait de 300 francs au canton chargé d’exécuter le
+
+renvoi lorsque la personne contrainte au départ doit passer la nuit sur le lieu où est
+effectuée la vérification de l’identité. Ce forfait comprend les frais de détention,
+conformément à l’art. 15. al. 1, de l’ordonnance du 11 août 1999 sur l’exécution du
+renvoi et de l’expulsion d’étrangers41.
+Art. 5942
+
+Frais remboursables
+
+1 La Confédération prend à sa charge:
+
+40
+41
+42
+43
+
+a.
+
+le trajet par la voie la plus économique et la plus rationnelle entre le domicile
+de l’intéressé en Suisse et un aéroport international de son Etat d’origine ou
+de provenance, ou un port international ou une gare principale de son Etat
+d’origine ou de provenance;
+
 b.
 
-un viatique jusqu’à concurrence de 200 francs par adulte et de 50 francs par
-enfant, mais au maximum de 750 francs par famille;
+une indemnité de voyage jusqu’à concurrence de 200 francs par adulte et de
+50 francs par enfant, mais au maximum de 750 francs par famille;
 
 c.
 
-l’expédition des bagages, pour autant qu’aucune aide au retour n’ait été
-octroyée, jusqu’à concurrence de 200 francs par adulte et de 50 francs par
-enfant, mais au maximum de 500 francs par famille.
+l’expédition des bagages, pour autant qu’aucune aide au retour n’ait été octroyée, jusqu’à concurrence de 200 francs par adulte et de 50 francs par enfant, mais au maximum de 500 francs par famille;
 
-2 L’office fédéral règle les modalités de commande des billets de voyage et du choix
+d.
 
-du trajet.
-Art. 60
+un forfait de 300 francs pour chaque nuitée nécessaire dans le centre
+d’hébergement de la prison d’un aéroport; ce montant comprend les frais de
+détention, conformément à l’art. 15, al. 1, de l’ordonnance du 11 août 1999
+sur l’exécution du renvoi et de l’expulsion d’étrangers43;
 
-Accompagnement à l’étranger par la police ou par un médecin
+Introduit par le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 933).
+RS 142.281
+Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 933).
+RS 142.281
 
-1 Lorsqu’une escorte policière est jugée nécessaire, l’office fédéral accorde un forfait
+27
 
-global de 300 francs par jour et par accompagnant, en couverture des frais de repas,
-de logement et autres. Les salaires du personnel d’accompagnement et les éventuels
-émoluments ou indemnités ne sont pas remboursés.
-2 Lorsqu’un accompagnement par un médecin est approuvé par l’office fédéral, ce-
+142.312
+e.
 
-lui-ci accorde un forfait global de 600 francs par jour et par accompagnant à titre
-d’indemnisation.
+Droit de cité. Etablissement. Séjour
+
+l’intervention des autorités aéroportuaires cantonales par un forfait de
+250 francs par personne lorsqu’une escorte policière jusqu’à l’aéroport se
+révèle nécessaire.
+
+2 L’office fédéral ne prend pas à sa charge, en règle générale, les frais de transfert
+
+dans le pays de destination.
+3 Si une personne contrainte au départ ne se présente pas à la date prévue, l’office
+
+fédéral facture les frais d’annulation du vol au canton, lorsque celui-ci aurait pu
+éviter l’annulation.
+4 L’office fédéral peut majorer l’indemnité de voyage à 500 francs par adulte, mais
+
+au maximum à 1000 francs par famille, si, pour des raisons spécifiques au pays de
+destination, cela permet d’encourager le départ autonome.
+5 L’office fédéral règle les modalités de commande des billets de voyage et du choix
+
+de l’itinéraire.
+Art. 6044
 Art. 61
 
 Contrôle
@@ -1874,29 +1927,31 @@ le processus de réintégration des rapatriés.
 
 Suisse ou y reviennent, ils doivent rembourser les montants perçus.
 
-27
+44
+
+28
+
+Abrogé par le ch. I de l'O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 933).
 
 142.312
-Art. 63
 
-Droit de cité. Etablissement. Séjour
+O 2 sur l'asile
+
+Art. 63
 
 Bénéficiaires
 
 Les bénéficiaires des prestations fournies à titre d’aide au retour sont des personnes
 dont les conditions de séjour sont réglées par la loi ou par les dispositions de la
-LSEE37 sur l’admission provisoire.
+LSEE45 sur l’admission provisoire.
 Art. 64
 
 Limitations
 
-1 Sont exclues de toute forme d’aide au retour les personnes:
+1 Sont exclues de l’aide au retour financière les personnes:46
 
-a.
-
-dont la procédure s’est achevée par une décision de non-entrée en matière en
-vertu des art. 32 à 34 de la loi;
-
+a.47 frappées d’une décision de non-entrée en matière et d’une décision de renvoi
+passée en force;
 b.
 
 qui ont commis un crime ou qui ont commis des délits à plusieurs reprises;
@@ -1908,16 +1963,12 @@ qui ont commis un abus manifeste, notamment si elles:
 de la loi;
 2. refusent de renseigner l’organe compétent sur leur situation économique ou ne l’autorisent pas à accéder à ces renseignements;
 3. refusent un travail acceptable;
-4. font un usage abusif des prestations d’assistance.
+4. font un usage abusif des prestations d’assistance;
 
-2 Les prestations fournies à titre d’aide au retour ne peuvent être accordées qu’à des
-
-personnes dont le délai de départ imparti par la Confédération n’est pas expiré.
+d.48 qui disposent manifestement de moyens financiers suffisants ou d’importantes valeurs patrimoniales.
+2 ...49
 3 L’obtention de prestations d’aide au retour ne doit pas retarder le départ.
-4 Les
-
-personnes disposant manifestement de moyens financiers suffisants ou
-d’importantes valeurs patrimoniales ne reçoivent pas d’aide au retour individuelle.
+4 ...50
 
 Section 2
 
@@ -1931,7 +1982,29 @@ But
 Les projets réalisés en Suisse encouragent les intéressés à rentrer chez eux de leur
 gré, dans les délais impartis, renforcent l’intégration professionnelle dans l’Etat
 d’origine ou de provenance et maintiennent l’aptitude au retour.
+
+45
+46
+47
+48
+49
+50
+
+RS 142.20
+Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 933).
+Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 933).
+Introduite par le ch. I de l'O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 933).
+Abrogé par le ch. I de l'O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 933).
+Abrogé par le ch. I de l'O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 933).
+
+29
+
+142.312
 Art. 66
+
+Droit de cité. Etablissement. Séjour
 
 Bureaux de conseil et projets en vue du retour
 
@@ -1940,17 +2013,6 @@ Bureaux de conseil et projets en vue du retour
 tant sur le retour et l’aide à ce dernier à l’intention des autorités cantonales et des
 institutions privées intéressées; ils fournissent également aux intéressés des conseils
 en vue de leur retour.
-
-37
-
-28
-
-RS 142.20
-
-142.312
-
-O 2 sur l'asile
-
 2 Les projets de retour visant à la
 
 formation améliorent l’intégration sociale et les
@@ -1987,7 +2049,7 @@ Subventions fédérales
 
 al. 1, des subventions fédérales sous forme forfaitaire, dans le cadre du crédit annuel
 approuvé par le Parlement. Le forfait est calculé en principe sur la base de la clé de
-répartition figurant à l’art. 21 de l’ordonnance 1 du 11 août 1999 sur l’asile38. Les
+répartition figurant à l’art. 21 de l’ordonnance 1 du 11 août 1999 sur l’asile51. Les
 cantons dont le quota est de 1,6 % ou moins reçoivent un montant forfaitaire minimal qui permet l’exploitation d’un bureau de conseil en vue du retour.
 2 L’office fédéral peut, sur demande, verser aux bureaux cantonaux de coordination
 
@@ -1997,20 +2059,21 @@ conformément à l’art. 66, al. 2 et 3.
 
 et 3, le bureau cantonal de coordination requiert, avant le dépôt de la demande,
 l’autorisation des autorités compétentes sur le marché du travail.
-4 Pour des projets d’encouragement au retour et à la création d’entreprises, l’office
 
-fédéral peut, sur demande, prendre à sa charge les frais de formation excédant le forfait. Il définit la nature et le montant des frais à rembourser en sus.
+51
 
-38
+30
 
 RS 142.311
 
-29
-
 142.312
-Art. 69
 
-Droit de cité. Etablissement. Séjour
+O 2 sur l'asile
+
+4 Pour des projets d’encouragement au retour et à la création d’entreprises, l’office
+
+fédéral peut, sur demande, prendre à sa charge les frais de formation excédant le forfait. Il définit la nature et le montant des frais à rembourser en sus.
+Art. 69
 
 Procédure
 
@@ -2067,19 +2130,19 @@ le soutien à la réintégration scolaire, professionnelle et sociale.
 3 Les projets à l’étranger peuvent aussi comporter des mesures en faveur des autori-
 
 tés ou de la population de l’Etat d’origine sous forme d’aides destinées à l’amélioration des infrastructures.
+
+31
+
+142.312
 Art. 72
+
+Droit de cité. Etablissement. Séjour
 
 Compétence et collaboration
 
 1 L’office fédéral détermine les catégories de bénéficiaires et définit les objectifs que
 
 devront atteindre les projets au sens de l’art. 71.
-30
-
-142.312
-
-O 2 sur l'asile
-
 2 La Direction de la coopération et du développement du Département fédéral des
 
 affaires étrangères planifie les projets à l’étranger et les met en œuvre, d’entente
@@ -2135,17 +2198,18 @@ Compétence
 1 Sur demande, les services cantonaux compétents décident eux-mêmes de l’octroi
 
 d’une aide au retour individuelle, dans les limites de la présente ordonnance.
+
+32
+
+142.312
+
+O 2 sur l'asile
+
 2 Les services cantonaux compétents examinent si les conditions d’obtention sont
 
 remplies et vérifient qu’il n’existe aucun motif d’exclusion avant d’accorder une
 aide au retour individuelle. L’office fédéral peut statuer sur d’éventuelles exceptions.
-
-31
-
-142.312
 Art. 78
-
-Droit de cité. Etablissement. Séjour
 
 Versement
 
@@ -2175,7 +2239,7 @@ Missions des œuvres d’entraide
 
 l’exécution des missions qui ont été déléguées aux organisations d’aide aux réfugiés
 autorisées (œuvres d’entraide) en vertu de l’art. 24 de l’ordonnance 1 du 11 août
-1999 sur l’asile39.
+1999 sur l’asile52.
 2 Les œuvres d’entraide sont responsables du recrutement, de la formation et du
 
 suivi de leurs représentants.
@@ -2194,18 +2258,17 @@ celui accordé au personnel de la Confédération.
 3 L’OSAR facture tous les trimestres à l’office fédéral les indemnités forfaitaires
 
 visées à l’al. 2. L’office fédéral vérifie le décompte et ordonne le versement du forfait.
-
-39
-
-32
+52
 
 RS 142.311
 
+33
+
 142.312
 
-O 2 sur l'asile
-
 Titre 4
+
+Droit de cité. Etablissement. Séjour
 
 Dispositions finales
 (art. 121)
@@ -2214,7 +2277,7 @@ Art. 81
 
 Abrogation du droit actuel
 
-L’ordonnance 2 du 22 mai 1991 sur l’asile40 est abrogée.
+L’ordonnance 2 du 22 mai 1991 sur l’asile53 est abrogée.
 Art. 82
 
 Dispositions transitoires
@@ -2231,8 +2294,7 @@ d’exercer une activité lucrative sont déduits du montant visé à l’art. 9
 somme remboursée est supérieure à ce montant, la différence n’est pas restituée.
 3 L’ancien droit s’applique jusqu’à l’entrée en vigueur des art. 41 à 43. Conformé-
 
-ment aux art. 41 à 43, l’office fédéral peut conclure avec certains cantons des
-accords à titre de projet pilote.
+ment aux art. 41 à 43, l’office fédéral peut conclure avec certains cantons des accords à titre de projet pilote.
 4 Les forfaits prévus aux art. 21, al. 2, 29, al. 4, 30, al. 3, et 31, al. 1, seront adaptés
 pour la première fois le 1er janvier 2001.
 5 Le forfait journalier d’hébergement accordé aux requérants d’asile et aux person-
@@ -2258,15 +2320,15 @@ d’encadrement et d’administration pour les réfugiés visé à l’art. 31 e
 prorata à l’œuvre d’entraide concernée, puis au canton concerné. Jusqu’au changement de compétences, l’octroi des subventions fédérales aux œuvres d’entraide est
 régi par l’ancien droit, à moins que ces dernières ne fassent parvenir, jusqu’au
 
-40
+53
+
+34
 
 [RO 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253]
 
-33
-
 142.312
 
-Droit de cité. Etablissement. Séjour
+O 2 sur l'asile
 
 31 décembre 1999, une demande écrite à l’office fédéral requérant un remboursement en vertu du nouveau droit.
 9 La Confédération continue de prendre à sa charge les frais prévus à l’art. 2 pour les
@@ -2299,44 +2361,38 @@ Entrée en vigueur
 art. 41 à 43.
 2 Les art. 41 à 43 entrent en vigueur le 1er janvier 2001
 
-Dispositions finales de la modification du 24 mars 200441
+Dispositions finales de la modification du 24 mars 200454
 Pour les personnes frappées d’une décision de non-entrée en matière en application
 des art. 32 à 34 de la loi et dont la décision de renvoi, prise en vertu de l’art. 44 de la
 loi, est passée en force avant l’entrée en vigueur de la présente modification, la
 Confédération verse aux cantons un forfait pour les frais d’assistance conformément
 à l’art. 88, al. 1, let. a, de la loi au plus tard jusqu’à l’échéance du délai de départ. Si
 elle s’est engagée à continuer à rembourser les frais d’assistance dans le cadre du
-soutien à l’exécution du renvoi au sens de l’art. 22a LSEE42, la Confédération verse
+soutien à l’exécution du renvoi au sens de l’art. 22a LSEE55, la Confédération verse
 aux cantons les forfaits définis à l’art. 88, al. 1, let. a, de la loi, à condition que les
-41
-42
-
-34
+54
+55
 
 RO 2004 1657
 RS 142.20
-
-O 2 sur l'asile
-
-142.312
-
-cantons aient présenté leur demande de soutien à l’exécution du renvoi et de prise en
-charge des frais avant la fin du mois au cours duquel la présente ordonnance est entrée en vigueur; le versement a lieu pendant neuf mois au maximum à compter de
-l’entrée en vigueur de la présente modification.
-
-Dispositions finales de la modification du 3 décembre 200443
-Le forfait selon l’art. 30, al. 3, est adapté pour l’année 2005 au renchérissement du
-coût de la vie en fonction de l’état de l’indice suisse des prix à la consommation du
-31 octobre 2004.
-
-43
-
-RO 2004 5007
 
 35
 
 142.312
 
+Droit de cité. Etablissement. Séjour
+
+cantons aient présenté leur demande de soutien à l’exécution du renvoi et de prise en
+charge des frais avant la fin du mois au cours duquel la présente ordonnance est entrée en vigueur; le versement a lieu pendant neuf mois au maximum à compter de
+l’entrée en vigueur de la présente modification.
+
+Dispositions finales de la modification du 3 décembre 200456
+Le forfait selon l’art. 30, al. 3, est adapté pour l’année 2005 au renchérissement du
+coût de la vie en fonction de l’état de l’indice suisse des prix à la consommation du
+31 octobre 2004.
+
+56
+
 36
 
-Droit de cité. Etablissement. Séjour
+RO 2004 5007
