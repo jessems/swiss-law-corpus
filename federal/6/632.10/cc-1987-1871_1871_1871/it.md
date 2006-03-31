@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Legge del 9 ottobre 1986 sulla tariffa delle dogane (LTD)"
 short: "LTD"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20060101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulla tariffa delle dogane
 632.10
 
 (LTD)
-del 9 ottobre 1986 (Stato 13 dicembre 2005)
+del 9 ottobre 1986 (Stato 21 marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 28 e 29 della Costituzione federale1;
@@ -405,21 +405,19 @@ Tariffa Doganale31
 
 31
 
-La tariffa non è più pubblicata nella RS (art. 15 cpv. 1 dell’O del 17 nov. 2004 sulle
-pubblicazioni ufficiali – RS 170.512.1). Per lo stato attuale, vedi RU 1987 1876 2311,
-1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232 art. 1,
-1993 955 all. 2004 art. 1, 1994 1430 art. 1 1634 n. I 9 2785 art. 1, 1995 1829 art. 1 4932
-art. 1 e 2 5366 art. 1, 1996 3310 art. 1, 1997 2236 2632 art. 1 2633 art. 1 2831 art. 1,
-1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091 art. 1 2409
-art. 1 cpv. 2, 2002 3643, 2003 529 art. 1, 2005 503 5447 art. 1; RS 641.51 all. n. 1,
-641.61 all. 2 n. 3.
+Giusta l’art. 5 cpv. 1 della L sulle pubblicazioni ufficiali del 18 giu. 2004 (RS 170.512),
+la tariffa generale e le sue modifiche non sono pubblicate nella RU (vedi RU 1987 1876
+2311, 1988 1067, 1989 139 art. 1 1124 art. 1 2389 art. 1, 1991 1599 art. 1, 1992 1232
+art. 1, 1993 955 all. 2004 art. 1, 1994 1430 art. 1 1634 n. I 9 2785 art. 1, 1995 1829
+art. 1 4932 art. 1 e 2 5366 art. 1, 1996 3310 art. 1, 1997 2236 2632 art. 1 2633 art. 1 2831
+art. 1, 1998 1592 art. 1, 1999 314 art. 1 1514 art. 1 1709 art. 1 1727 art. 1, 2001 2091
+art. 1 2409 art. 1 cpv. 2, 2002 3643, 2003 529 art. 1, 2005 503 art. 1 e 2 5447 art. 1,
+2006 867; RS 641.51 all. n. 1, 641.61 all. 2 n. 3).
 Il testo di queste modifiche può essere consultato presso la Direzione generale delle
-dogane, 3003 Berna. Inoltre queste modifiche sono riprese nella tariffa generale
-pubblicata su Internet sotto www.dogana.admin.ch.
-Le modifiche saranno parimenti inserite nella tariffa d’uso delle dogane (documento D 3)
-pubblicata in virtù dell’art. 15 cpv. 2 del presente testo. La nuova tariffa d’uso verrà
-pubblicata dalla Direzione generale delle dogane, 3003 Berna, dove potrà essere pure
-consultata e ordinata.
+dogane, 3003 Berna. Inoltre, tali modifiche, saranno rilevate nella tariffa generale
+pubblicata su internet all’indirizzo www.ezv.admin.ch.
+Le modifiche saranno pure riprese nella tariffa doganale giusta l’art. 15 cpv. 2 del
+presente testo, consultabile su Internet all’indirizzo www.tares.ch.
 
 7
 
