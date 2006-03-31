@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Verordnung des WBF vom 7. Dezember 1998 über Zollbegünstigungen, Ausbeuteziffern und Standardrezepturen"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20050601-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ und Ölsaaten
 
 916.112.231
 
-vom 7. Dezember 1998 (Stand am 17. Mai 2005)
+vom 7. Dezember 1998 (Stand am 11. April 2006)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf Artikel 20 Absatz 6 des Landwirtschaftsgesetzes vom 29. April 19981,
@@ -133,14 +133,14 @@ Andere Schalenfrüchte, frisch, getrocknet, auch ohne
 Schalen oder enthäutet:
 Haselnüsse:
 in der Schale:
-zur Ölgewinnnung
+zur Ölgewinnung
 ohne Schale:
-zur Ölgewinnnung
+zur Ölgewinnung
 Walnüsse:
 in der Schale:
-zur Ölgewinnnung
+zur Ölgewinnung
 ohne Schale:
-zur Ölgewinnnung
+zur Ölgewinnung
 Getreidekeime, ganz, gequetscht, in Flocken oder
 gemahlen: zur Herstellung von Ölen oder Fetten zu
 Speisezwecken oder zu technischen Zwecken:
@@ -745,24 +745,16 @@ Zolltarifnummer7
 
 Warenbezeichnung
 
-Belastung
-Mindestabsatz Unterschreitung
-beim Import
-kg/100 kg zu mit Ansatz von
-in Prozenten
-anderen als
-Zolltarif-Nr. ...
-des Zollanzu Futterbelasten
-satzes zu
-zwecken (AusFutterzwecken beuteziffer)
-
 0713.
 
 Hülsenfrüchte, ganz, unbearbeitet:
-1012, 1019 Zu technischen Zwecken
+Zu technischen Zwecken
 10
-2012, 2019 Zur Herstellung von Nahrungs5
+Zur Herstellung von Nahrungs5
 mitteln
+
+1012, 1019
+2012, 2019
 3112, 3119
 3212, 3219
 3312, 3319
@@ -770,15 +762,13 @@ mitteln
 4012, 4019
 5013, 5019
 9012, 9019
+
 1001.
-Weizen und Mengkorn,
-denaturiert:
-1050, 9050 Zu technischen Zwecken
-10
+1070, 9070
 1002.
 1003.
 
-0050
+0070
 0030
 0040
 0061
@@ -797,6 +787,9 @@ denaturiert:
 0031
 0050
 
+Weizen und Mengkorn,
+denaturiert:
+Zu technischen Zwecken
 Roggen, denaturiert:
 Zu technischen Zwecken
 Gerste:
@@ -808,6 +801,17 @@ Zu technischen Zwecken
 Hafer:
 Zur menschlichen Ernährung
 Zu technischen Zwecken
+
+Belastung
+Mindestabsatz Unterschreitung
+beim Import
+kg/100 kg zu mit Ansatz von
+in Prozenten
+anderen als
+Zolltarif-Nr. ...
+des Zollanzu Futterbelasten
+satzes zu
+zwecken (AusFutterzwecken beuteziffer)
 
 75
 80
@@ -822,16 +826,18 @@ Zu technischen Zwecken
 0713.5012
 0713.9011
 
+10
+
 80
 
-1001.1040,
-9040
+1001.1060,
+9060
 
 10
 
 80
 
-1002.0040
+1002.0060
 
 50
 
@@ -849,7 +855,6 @@ Zu technischen Zwecken
 15
 
 628
-
 75
 
 1003.0070
@@ -864,7 +869,8 @@ Zu technischen Zwecken
 1004.0040
 1004.0040
 
-Bereinigt durch Ziff. II der V des EVD vom 18. Dez. 2002 (AS 2003 131).
+Bereinigt durch Ziff. II der V des EVD vom 18. Dez. 2002 (AS 2003 131) und I der V des
+EVD vom 17. März 2006 (AS 2006 1137).
 SR 632.10 Anhang
 Bei einem Mindestabsatz unter 15 Prozent ist für die fehlende Menge gemäss Artikel 4
 Absatz 1bis der Einfuhrverordnung Getreide und Futtermittel vom 7. Dez. 1998
@@ -881,80 +887,81 @@ Zollbegünstigung für Futtermittel und Ölsaaten
 
 Zolltarifnummer
 
-1005.
-
 Warenbezeichnung
+
+1005.
 
 Mais:
 Zur menschlichen Ernährung
 Zu technischen Zwecken
-1006.
 Reis:
-1090
 Reis in Strohhülse (Paddy-Reis)
 zur industriellen Verarbeitung zu
 Fertigreis für die menschliche
 Ernährung
-2090
 Reis, geschält (Cargo-Reis oder
 Braunreis) zur industriellen Verarbeitung zu Fertigreis für die
 menschliche Ernährung
-1007.
 Körnersorghum:
-0029
 Zur menschlichen Ernährung
-0040
 Zu technischen Zwecken
-1008.
 Buchweizen:
-1029
 Zur menschlichen Ernährung
-1040
 Zu technischen Zwecken
 Hirse:
-2029
 Zur menschlichen Ernährung
-2040
 Zu technischen Zwecken
 Kanariensaat:
-3020
 Zur menschlichen Ernährung
-3040
 Zu technischen Zwecken
 Anderes Getreide:
 – Triticale:
-9029
 Zur menschlichen Ernährung
-9032
 Zu technischen Zwecken
 – anderes:
-9059
 Zur menschlichen Ernährung
-9071
 Zu technischen Zwecken
-1104.
 Getreidekörner, geschält, zur
 menschlichen Ernährung:
-2120
 Von Gerste:
-2220
 Von Hafer:
-2922
 Von Hirse:
-1107.
 Malz, auch geröstet:
-1012, 2012 Zur menschlichen Ernährung
-1201.
+Zur menschlichen Ernährung
 
-10
+1006.
 
 9021
 9040
+1090
 
-0091
+2090
 
-Sojabohnen, auch geschrotet:
-Zur Herstellung von Nahrungsmitteln
+1007.
+1008.
+
+0029
+0040
+1029
+1040
+2029
+2040
+3020
+3040
+9028
+9034
+9059
+9071
+
+1104.
+2120
+2220
+2922
+1107.
+
+10
+
+1012, 2012
 
 Belastung
 Mindestabsatz Unterschreitung
@@ -1023,8 +1030,8 @@ zwecken (AusFutterzwecken beuteziffer)
 20
 80
 
-1008.9031
-1008.9031
+1008.9033
+1008.9033
 
 50
 3
@@ -1054,12 +1061,6 @@ zwecken (AusFutterzwecken beuteziffer)
 1107.1013,
 2013
 
-10
-
-75
-
-1201.0010
-
 25
 10
 
@@ -1078,13 +1079,18 @@ Zolltarifnummer
 
 Warenbezeichnung
 
-1209.
+1201.
 
+Sojabohnen, auch geschrotet:
+Zur Herstellung von Nahrungsmitteln
 Samen, Früchte und Sporen, zu
 technischen Zwecken:
 Von Wicken und Lupinen
 Tamarindenkerne
 
+0091
+
+1209.
 2912
 9912
 
@@ -1100,6 +1106,12 @@ Zolltarif-Nr. ...
 des Zollanzu Futterbelasten
 satzes zu
 zwecken (AusFutterzwecken beuteziffer)
+
+10
+
+75
+
+1201.0010
 
 10
 10

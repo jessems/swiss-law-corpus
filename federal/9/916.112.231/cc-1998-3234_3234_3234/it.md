@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordinanza del DEFR del 7 dicembre 1998 concernente le agevolazioni doganali, i valori di resa e le ricette standard"
 lang: "it"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20050601-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ agli alimenti per animali e ai semi oleosi
 
 916.112.231
 
-del 7 dicembre 1998 (Stato 17 maggio 2005)
+del 7 dicembre 1998 (Stato 11 aprile 2006)
 
 Il Dipartimento federale dell’economia,
 visto l’articolo 20 capoverso 6 della legge del 29 aprile 19981 sull’agricoltura,
@@ -206,7 +206,7 @@ oleosi/estrazione
 55
 50
 
-Aggiornato dal n. I dell'O del DFE del 2 mag. 2005 (RU 2005 2153).
+Aggiornato dal n. I dell’O del DFE del 2 mag. 2005 (RU 2005 2153).
 
 3
 
@@ -754,11 +754,11 @@ di derrate alimentari
 5013, 5019
 9012, 9019
 1001.
-1050, 9050
+1070, 9070
 1002.
 1003.
 
-0050
+0070
 0030
 0040
 0061
@@ -835,12 +835,12 @@ per usi tecnici
 
 80
 
-1001.1040,
-9040
+1001.1060,
+9060
 
 80
 
-1002.0040
+1002.0060
 
 33
 
@@ -862,7 +862,8 @@ per usi tecnici
 1004.0040
 1004.0040
 
-Aggiornato dal n. II dell’O del DFE del 18 dic. 2002 (RU 2003 131).
+Aggiornato dal n. II dell’O del DFE del 18 dic. 2002 (RU 2003 131) e n. I dell’O del DFE
+del 17 mar. 2006 (RU 2006 1137).
 RS 632.10 Allegato
 In caso di uno smercio minimo inferiore al 15 per cento, per la quantità mancante giusta
 l’art. 4 cpv. 1bis dell’O del 7 dic. 1998 sull’importazione di cereali e di alimenti per
@@ -925,9 +926,8 @@ per scopi tecnici
 3
 Altri cereali:
 – Triticale:
-per l’alimentazione
+per l’alimentazione umana
 50
-umana
 per scopi tecnici
 10
 – altro:
@@ -966,8 +966,8 @@ di miglio:
 2040
 3020
 3040
-9029
-9032
+9028
+9034
 9059
 9071
 
@@ -975,6 +975,7 @@ di miglio:
 2120
 2220
 2922
+
 9
 
 Onere
@@ -1041,12 +1042,10 @@ degli animali
 1008.3030
 
 20
-
-1008.9031
-
 80
 
-1008.9031
+1008.9033
+1008.9033
 
 20
 

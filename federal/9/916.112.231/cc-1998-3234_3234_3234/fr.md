@@ -4,8 +4,8 @@ sr: "916.112.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234"
 title: "Ordonnance du DEFR du 7 décembre 1998 sur les régimes douaniers préférentiels, les valeurs de rendement et les recettes standard"
 lang: "fr"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20050601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20050601-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3234_3234_3234/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3234_3234_3234-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ aux aliments pour animaux et aux oléagineux
 
 916.112.231
 
-du 7 décembre 1998 (Etat le 17 mai 2005)
+du 7 décembre 1998 (Etat le 11 avril 2006)
 
 Le Département fédéral de l’économie,
 vu l’art. 20, al. 6, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -759,9 +759,8 @@ denrées alimentaires
 5013, 5019
 9012, 9019
 1001.
-Froment (blé) et méteil,
-dénaturés:
-1050, 9050 pour usages techniques
+Froment (blé) et méteil:
+1070, 9070 pour usages techniques
 
 Charges lors de
 l’importation en
@@ -796,7 +795,7 @@ rendement)
 1002.
 1003.
 
-0050
+0070
 0030
 0040
 0061
@@ -826,7 +825,7 @@ rendement)
 
 10
 
-Seigle, dénaturé:
+Seigle:
 pour usages techniques
 10
 Orge:
@@ -846,12 +845,12 @@ pour usages techniques
 
 80
 
-1001.1040,
-9040
+1001.1060,
+9060
 
 80
 
-1002.0040
+1002.0060
 
 33
 
@@ -873,7 +872,8 @@ pour usages techniques
 1004.0040
 1004.0040
 
-Mise à jour selon le ch. II de l’O du DFE du 18 déc. 2002 (RO 2003 131).
+Mise à jour selon le ch. II de l’O du DFE du 18 déc. 2002 (RO 2003 131) et le ch. I de l'O
+du DFE du 17 mars 2006 (RO 2006 1137).
 Si la quantité minimale selon l’art. 4, al. 1bis, de l’O du 7 déc. 1998 sur l’importation de
 céréales et de matières fourragères (RS 916.112.211) est inférieure à 15 %, le taux hors
 contingent prévu pour l’orge au no 1003.0069 du tarif douanier devra être versé
@@ -969,8 +969,8 @@ de millet:
 2040
 3020
 3040
-9029
-9032
+9028
+9034
 9059
 9071
 
@@ -1044,8 +1044,8 @@ rendement)
 20
 80
 
-1008.9031
-1008.9031
+1008.9033
+1008.9033
 
 20
 80
