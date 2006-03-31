@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903"
 title: "Ordonnance du 6 octobre 1997 sur la radio et la télévision (ORTV)"
 short: "ORTV"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2903_2903_2903-20050101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2903_2903_2903/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2903_2903_2903-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la radio et la télévision
 784.401
 
 (ORTV)
-du 6 octobre 1997 (Etat le 9 novembre 2004)
+du 6 octobre 1997 (Etat le 28 mars 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 74, al. 1, de la loi fédérale du 21 juin 1991 sur la radio et la télévision1 (loi),
@@ -571,7 +571,7 @@ diffuser. Il veille à ce que tous les diffuseurs soient avertis à temps et inf
 manière exhaustive.
 
 Chapitre 4
-Contrats d’exclusivité, extraits, œuvres cinématographiques
+Contrats d’exclusivité, extraits, encouragement du cinéma9
 Art. 20
 
 Contrats d’exclusivité et extraits
@@ -592,7 +592,7 @@ dépasse 24 heures, ce droit vaut pour chaque jour.
 
 dans ses programmes peut exiger des autres diffuseurs une indemnité d’un montant
 équivalent aux coûts supplémentaires résultant de la fourniture des extraits choisis.
-Art. 20a9
+Art. 20a10
 
 Evénements d’une importance majeure pour la société
 
@@ -601,9 +601,11 @@ Evénements d’une importance majeure pour la société
 pour diffuser un événement d’une importance majeure pour la société et qui, ce faisant, privent une partie substantielle du public de la possibilité de suivre l’événement
 intégralement ou partiellement en direct ou, si l’intérêt public l’exige et si cela est
 approprié, intégralement ou partiellement en différé sur une télévision à accès libre,
-doivent remettre à un ou plusieurs diffuseurs le signal de transmission à des conditions adéquates afin qu’ils rendent l’événement accessible au public dans les conditions susmentionnées.
-9
+doivent remettre à un ou plusieurs diffuseurs le signal de transmission à des condi9
+10
 
+Nouvelle teneur selon le ch. I de l'O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 959).
 Introduit par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
 (RO 1999 1845).
 
@@ -613,6 +615,7 @@ Introduit par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 
 
 Télécommunications
 
+tions adéquates afin qu’ils rendent l’événement accessible au public dans les conditions susmentionnées.
 2 En annexe à la présente ordonnance, le département tient une liste des événements
 
 nationaux et internationaux d’une importance majeure pour la société. Cette liste est
@@ -621,18 +624,65 @@ l’Europe sur la télévision transfrontière.
 3 Pour établir la liste ou la modifier, l’office consulte les milieux intéressés.
 4 Les listes tenues par les Etats signataires de la Convention européenne du 5 mai
 
-1989 sur la télévision transfrontière10 sont obligatoires pour les diffuseurs suisses en
+1989 sur la télévision transfrontière11 sont obligatoires pour les diffuseurs suisses en
 ce qui concerne la réception du signal dans l’Etat où l’événement se déroule. Elles
 sont disponibles auprès de l’office.
-Art. 20b11
+Art. 20b12
 
 Encouragement du cinéma
 
 Lorsqu’une concession astreint un diffuseur, en vertu de l’art. 31, al. 2, let. e, de la
 loi, au paiement d’une taxe visant à promouvoir le cinéma, celle-ci doit être versée à
 l’Office fédéral de la culture. L’affectation du produit de la taxe est régie par
-l’art. 15, al. 2 et 3, de la loi du 14 décembre 2001 sur le cinéma12.
-Art. 2113
+l’art. 15, al. 2 et 3, de la loi du 14 décembre 2001 sur le cinéma13.
+Art. 20c14
+
+Proportion minimale d’œuvres européennes et de productions
+indépendantes
+
+1 Les diffuseurs de programmes internationaux, nationaux et régionaux–linguistiques
+
+veillent, chaque fois que cela est réalisable et par des moyens appropriés, à ce que:
+a.
+
+au moins 50 % du temps de diffusion déterminant soient réservés à des œuvres suisses ou européennes;
+
+b.
+
+dans leurs programmes au moins 10 % de leur temps de diffusion déterminant ou au moins 10 % des coûts des programmes soient réservés à des
+œuvres suisses ou européennes émanant de sociétés indépendantes des diffuseurs. Une place appropriée doit être accordée aux œuvres produites au cours
+des cinq dernières années.
+
+2 Le temps consacré aux informations, aux reportages sportifs, aux jeux, à la publici-
+
+té, au télétexte et au télé-achat ne fait pas partie du temps de diffusion déterminant
+visé à l’al. 1.
+3 Les diffuseurs rendent compte à l’office fédéral, au plus tard à la fin du mois
+d’avril, de la mesure dans laquelle cette proportion a été atteinte, ou des progrès qui
+ont été réalisés par rapport à l’année précédente, en indiquant, le cas échéant pourquoi cette proportion n’a pas été atteinte et quelles mesures ont été prises, ou sont
+prévues, pour qu’elle le soit.
+11
+12
+13
+14
+
+10
+
+RS 0.784.405
+Introduit par l’art. 20 de l’O du 3 juillet 2002 sur le cinéma, en vigueur depuis le
+1er août 2002 (RS 443.11).
+RS 443.1
+Introduit par le ch. I de l'O du 2 nov. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 959).
+
+Radio et télévision - O
+
+784.401
+
+4 Si les informations ou les mesures prises pour atteindre la proportion requise se
+
+révèlent insuffisantes, le département peut imposer des charges.
+Art. 2115
 
 Titre 2
 Chapitre 1
@@ -648,35 +698,15 @@ Demande de concession et compétence
 2 Quiconque désire obtenir une concession doit en faire la demande par écrit à l’of-
 
 fice, en fournissant toutes les indications nécessaires à l’examen de la demande.
-Art. 2314
-
-10
-11
-12
-13
-14
-
-10
-
-RS 0.784.405
-Introduit par l’art. 20 de l’O du 3 juillet 2002 sur le cinéma, en vigueur depuis le
-1er août 2002 (RS 443.11).
-RS 443.1
-Abrogé par le ch. I de l’O du 23 juin 1999 (RO 1999 1845).
-Abrogé par le ch. I de l’O du 23 juin 1999 (RO 1999 1845).
-
-Radio et télévision - O
-
+Art. 2316
 Art. 24
 
-784.401
-
 Obligation de diffusion et de rediffusion, substitution temporaire
-de programmes et limitation de la rediffusion15
+de programmes et limitation de la rediffusion17
 
 L’office rend les décisions concernant l’obligation de diffuser et la substitution temporaire de programmes au sens de l’art. 47 de la loi ainsi que celles concernant les
 exceptions à l’obligation de rediffusion au sens de l’art. 42, al. 3, de la loi. Il prend
-les mesures au sens de l’art. 48, al. 2, de la loi.16
+les mesures au sens de l’art. 48, al. 2, de la loi.18
 
 Chapitre 2
 
@@ -697,9 +727,26 @@ mesures, lieux, heures) et qu’il ne perçoive aucune rémunération pour ce se
 
 a.
 
+15
+16
+17
+18
+
 les communications, signaux et mires techniques nécessaires à l’exploitation;
 
+Abrogé par le ch. I de l’O du 23 juin 1999 (RO 1999 1845).
+Abrogé par le ch. I de l’O du 23 juin 1999 (RO 1999 1845).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+Phrase introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+
+11
+
+784.401
 b.
+
+Télécommunications
 
 l’indication de l’heure et les valeurs de mesure liées à l’observation de l’environnement;
 
@@ -727,29 +774,12 @@ les horaires des transports publics.
 
 réception, il doit rediffuser les programmes au sens de l’art. 42, al. 2, de la loi parmi
 les vingt premiers canaux recevant les programmes. Il doit rediffuser les programmes régionaux-linguistiques de la SSR sur les premiers canaux.
-Art. 25a17
+Art. 25a19
 
 Durée de la concession
 
 En règle générale, la concession est octroyée pour une durée de quinze ans.
-
-15
-16
-17
-
-Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-Phrase introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-Introduit par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-
-11
-
-784.401
 Art. 26
-
-Télécommunications
 
 Raccordements
 
@@ -772,7 +802,7 @@ que sur les places de camping.
 
 Art. 27
 
-Offre de base en matière de programmes18
+Offre de base en matière de programmes20
 
 1 Dans la mesure où l’art. 42, al. 2, de la loi concerne la rediffusion de programmes
 
@@ -781,9 +811,26 @@ sur des fréquences OUC.
 2 L’obligation de rediffuser au sens de l’art. 42, al. 2, de la loi ne concerne pas les
 
 programmes composés principalement de parties d’autres programmes soumis à la
-même obligation.19
+même obligation.21
+
+19
+20
+21
+
+12
+
+Introduit par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+Introduit par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+
+Radio et télévision - O
 
 Chapitre 3
+
+784.401
 
 Rediffusion terrestre par voie hertzienne
 
@@ -798,14 +845,7 @@ b.
 
 la hauteur du centre de gravité de l’antenne par rapport au sol;
 
-c.20 les fréquences nominales ou les canaux d’émission;
-
-18
-19
-20
-
-12
-
+c.22 les fréquences nominales ou les canaux d’émission;
 d.
 
 la puissance de sortie de l’émetteur;
@@ -827,18 +867,7 @@ h.
 
 les autres contraintes d’exploitation.
 
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-Introduit par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-
-Radio et télévision - O
-
-Art. 28a21
-
-784.401
+Art. 28a23
 
 Durée de la concession
 
@@ -860,8 +889,20 @@ département.
 tuitement à l’office les indications nécessaires à l’établissement et à la tenue du
 cadastre, de même que les informations et documents suivants:
 a.
+22
+23
 
 le nom, le statut juridique et le domicile ou le siège du concessionnaire;
+Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+Introduit par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+
+13
+
+784.401
+
+Télécommunications
 
 b.
 
@@ -904,29 +945,38 @@ l.
 
 la liste des programmes de radio et de télévision rediffusés en mode numérique, en indiquant les débits de transmission respectifs;
 
-m.22 concernant tous les programmes: leur source;
-
-21
-
-Introduit par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-
-13
-
-784.401
-
-Télécommunications
-
-n.23 concernant les programmes acheminés au moyen de lignes interrégionales:
+m.24 concernant tous les programmes: leur source;
+n.25 concernant les programmes acheminés au moyen de lignes interrégionales:
 l’exploitant de la ligne, le fournisseur du signal et les emplacements où les
 signaux sont captés;
-o.24 la largeur de bande réservée pour la rétrodiffusion;
-p.25 les modalités d’accès aux programmes cryptés;
-q.26 les dispositions à même d’influencer l’emplacement des programmes
+o.26 la largeur de bande réservée pour la rétrodiffusion;
+p.27 les modalités d’accès aux programmes cryptés;
+q.28 les dispositions à même d’influencer l’emplacement des programmes
 (art. 42, al. 6, de la loi) ou le choix des programmes (art. 42, al. 7, de la loi).
 5 Le département peut ordonner l’inscription d’autres informations dans le cadastre
 
 si l’évolution technique l’exige.
+
+24
+25
+26
+27
+28
+
+14
+
+Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+
+Radio et télévision - O
 
 Chapitre 2
 
@@ -935,6 +985,8 @@ Redevances de concession
 Art. 30
 
 Diffuseurs
+
+784.401
 
 1 Le montant de la redevance s’élève à 0,5 % des recettes publicitaires brutes dépas-
 
@@ -959,30 +1011,7 @@ ceux qui portent sur la quantité et que le diffuseur accorde aux clients selon 
 publicitaire.
 6 L’office fixe le montant de la redevance.
 
-22
-23
-24
-25
-26
-
-14
-
-Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-
-Radio et télévision - O
-
 Art. 31
-
-784.401
 
 Titulaires d’une concession de rediffusion sur des lignes
 
@@ -1009,6 +1038,13 @@ de l’année civile précédente au titre de la rediffusion.
 
 sur la base des recettes inscrites au budget au titre de la rediffusion. Si le montant
 perçu se révèle trop haut ou trop bas, on procède à un remboursement ou au recouvrement de la somme due.
+
+15
+
+784.401
+
+Télécommunications
+
 4 Lorsque la concession s’éteint, la redevance due pour l’année où l’exploitation a
 cessé et pour l’année précédente est calculée sur la base des recettes encaissées pendant ces deux années au titre de la rediffusion. Si le montant perçu pour la période
 courant jusqu’à l’arrêt de la rediffusion se révèle trop élevé ou trop bas, on procède à
@@ -1044,13 +1080,6 @@ Compétence; affectation de la redevance de concession
 1 L’office fixe le montant des redevances et décide de l’affectation de leur produit.
 
 Ce faisant, il tient compte des intérêts des diverses régions linguistiques.
-
-15
-
-784.401
-
-Télécommunications
-
 2 L’office peut consulter les livres comptables du concessionnaire afin de vérifier
 
 l’exactitude des bases de calcul déterminantes.
@@ -1093,7 +1122,14 @@ de 200 à 5 000
 2 Pour fixer le montant des émoluments, l’autorité tient compte de l’importance du
 
 dossier et du travail que nécessite son traitement.
-Art. 3627
+
+16
+
+Radio et télévision - O
+
+Art. 3629
+
+784.401
 
 Emoluments pour des actes administratifs en relation
 avec la rediffusion sur des lignes
@@ -1123,16 +1159,6 @@ le support de données fourni.
 recherches dans les documents et les banques de données de l’office s’élèvent à
 35 francs par demi-heure ou par demi-heure entamée.
 
-27
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 4789).
-
-Radio et télévision - O
-
-784.401
-
 Chapitre 4
 Dispositions communes sur les redevances de concession et les taxes
 administratives
@@ -1161,6 +1187,16 @@ Prescription
 
 ans. Le délai court à compter de l’exigibilité de la redevance ou de la naissance du
 droit au remboursement.
+29
+
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 4789).
+
+17
+
+784.401
+
+Télécommunications
+
 2 La prescription est interrompue par toute action administrative tendant à faire
 
 valoir les créances auprès de la personne qui en est redevable.
@@ -1181,7 +1217,7 @@ mes de radio ou de télévision doit en informer l’organe d’encaissement. So
 informations présentées de manière similaire.
 2 Les modifications des éléments déterminant l’obligation de déclarer doivent être
 
-annoncées par écrit.28
+annoncées par écrit.30
 Art. 42
 
 Réception à titre privé et à titre professionnel
@@ -1190,17 +1226,6 @@ Réception à titre privé et à titre professionnel
 
 qui a déclaré le récepteur et celles qui vivent en ménage commun avec elle ainsi que
 ses hôtes.
-28
-
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-
-17
-
-784.401
-
-Télécommunications
-
 2 La réception est dite à titre professionnel lorsque les programmes sont reçus par la
 
 personne qui a déclaré le récepteur, son personnel et sa clientèle à des fins d’information et de divertissement, de démonstration ou de vente. Chaque succursale doit
@@ -1209,23 +1234,45 @@ Art. 43
 
 Exemption de l’obligation de déclarer
 
-Sont exemptés de l’obligation de déclarer:29
+Sont exemptés de l’obligation de déclarer:31
 a.
 
 les personnes domiciliées à l’étranger et qui séjournent en Suisse pendant
 trois mois au plus;
 
-b.30 les résidents des établissements médico-sociaux qui requièrent des soins correspondant aux niveaux trois et quatre des niveaux de soins au sens des
-art. 9, al. 4, et 9a, al. 2, de l’ordonnance du 29 septembre 1995 sur les prestations dans l’assurance obligatoire des soins en cas de maladie31;
-c. et d. ... 32
+b.32 les résidents des établissements médico-sociaux qui requièrent des soins correspondant aux niveaux trois et quatre des niveaux de soins au sens des
+art. 9, al. 4, et 9a, al. 2, de l’ordonnance du 29 septembre 1995 sur les prestations dans l’assurance obligatoire des soins en cas de maladie33;
+c. et d. ... 34
+30
+31
+32
+33
+34
+
+18
+
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+RS 832.112.31
+Abrogées par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+
+784.401
+
+Radio et télévision - O
+
 e.
 
 les autorités fédérales pour la réception des programmes de radio et de télévision, dans leurs locaux de travail et de rencontre;
 
-f.33 les représentations diplomatiques, les missions permanentes et les postes
+f.35 les représentations diplomatiques, les missions permanentes et les postes
 consulaires ainsi que les organisations internationales ayant conclu un
 accord de siège avec la Confédération;
-g.34 le personnel diplomatique, administratif et technique des représentations
+g.36 le personnel diplomatique, administratif et technique des représentations
 diplomatiques, des missions permanentes et des postes consulaires qui ne
 possède pas la nationalité suisse.
 
@@ -1240,32 +1287,6 @@ Redevances de réception
 1 La redevance mensuelle de réception, la taxe sur la valeur ajoutée non comprise,
 
 s’élève à:
-
-29
-30
-31
-32
-33
-34
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-RS 832.112.31
-Abrogées par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-
-784.401
-
-Radio et télévision - O
-
 Francs
 
 a.
@@ -1290,12 +1311,12 @@ d.
 
 pour la réception de télévision à titre professionnel
 
-30.35.35
+30.35.37
 
 2 L’obligation de verser la redevance commence le premier jour du mois qui suit la
 préparation ou la mise en service du récepteur. Elle se termine à la fin du mois au
 cours duquel la cessation de l’exploitation a été communiquée.
-3 ...36
+3 ...38
 4 L’organe d’encaissement peut percevoir des indemnités supplémentaires:
 Francs
 
@@ -1309,12 +1330,38 @@ b.
 
 pour une poursuite intentée à juste titre
 
-20.–.37
+20.–.39
 
 5 Il en informe préalablement par écrit les personnes concernées de la perception
 
-d’indemnités selon l’al. 4.38
+d’indemnités selon l’al. 4.40
+
+35
+36
+37
+38
+39
+40
+
+Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+Introduite par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3482).
+Abrogé par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4531).
+Introduit par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4531).
+
+19
+
+784.401
 Art. 45
+
+Télécommunications
 
 Exonération de la redevance de réception
 
@@ -1324,46 +1371,14 @@ de la redevance de réception.
 2 Sur demande écrite, sont exonérées de la redevance les personnes ayant droit aux
 
 prestations AVS ou AI conformément à la loi fédérale du 19 mars 1965 sur les
-prestations complémentaires à l’assurance-vieillesse, survivants et invalidité39.40
+prestations complémentaires à l’assurance-vieillesse, survivants et invalidité41.42
 3 Si la demande est approuvée, l’obligation de payer la redevance prend fin le der-
 
-nier jour du mois au cours duquel la demande d’exonération a été déposée.41
+nier jour du mois au cours duquel la demande d’exonération a été déposée.43
 4 Le requérant doit fournir à l’organe d’encaissement une décision ayant force de
 
-chose jugée concernant son droit aux prestations complémentaires.42
-
-35
-36
-37
-38
-39
-40
-41
-42
-
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3482).
-Abrogé par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-Nouvelle teneur selon le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4531).
-Introduit par le ch. I de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4531).
-RS 831.30
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-Introduit par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-Introduit par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-
-19
-
-784.401
-
-Télécommunications
-
-Art. 4643
+chose jugée concernant son droit aux prestations complémentaires.44
+Art. 4645
 Art. 47
 
 Recouvrement, remboursement et prescription
@@ -1372,10 +1387,10 @@ Recouvrement, remboursement et prescription
 
 ture indûment ou commet une erreur de calcul, il procède au remboursement ou au
 recouvrement de la somme due.
-2 ...44
+2 ...46
 3 Le délai de prescription des redevances est de cinq ans; il court à compter de
 
-l’exigibilité de la redevance.45
+l’exigibilité de la redevance.47
 
 Chapitre 3
 
@@ -1392,16 +1407,44 @@ porte la désignation officielle «Organe suisse d’encaissement des redevances
 réception des programmes de radio et de télévision».
 2 L’organe d’encaissement a les tâches suivantes:
 
+41
+42
+43
+44
+45
+46
+47
+
+20
+
+RS 831.30
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+Introduit par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+Introduit par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+Abrogé par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+Abrogé par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+Introduit par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+
+Radio et télévision - O
+
 a.
+
+784.401
 
 traiter les déclarations;
 
-b.46 informer l’office concernant les infractions éventuelles à l’obligation de déclarer;
+b.48 informer l’office concernant les infractions éventuelles à l’obligation de déclarer;
 c.
 
 prononcer les décisions relatives à la perception des redevances;
 
-d.47
+d.49
 
 poursuivre les personnes ayant violé l’obligation de déclarer ou de payer les
 redevances;
@@ -1414,33 +1457,7 @@ verser le revenu des redevances à la SSR et à l’office.
 
 divers aspects du mandat de prestations et la rémunération de l’organe
 d’encaissement sont réglés par un contrat que le département conclut avec l’organe
-d’encaissement.48
-
-43
-44
-45
-46
-47
-48
-
-20
-
-Abrogé par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-Abrogé par le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-Introduit par le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
-(RO 2001 1680).
-
-Radio et télévision - O
-
-784.401
+d’encaissement.50
 
 4 L’organe d’encaissement est habilité à percevoir les indemnités dues au titre des
 droits d’auteur à la demande des sociétés de gestion reconnues. Les modalités sont
@@ -1453,12 +1470,12 @@ Accès aux informations
 1 Le traitement des informations par l’organe d’encaissement et la surveillance exer-
 
 cée sur lui sont régis par les dispositions de la loi fédérale du 19 juin 1992 sur la
-protection des données49 applicables aux organes fédéraux.
+protection des données51 applicables aux organes fédéraux.
 2 Sur demande, les autorités communales et cantonales fournissent à l’office ou à
 
 l’organe d’encaissement des renseignements sur le nom et le domicile ou le siège
 des personnes enregistrées auprès d’elles, pour qu’il puisse contrôler ponctuellement
-si ces personnes respectent l’obligation de déclarer.50
+si ces personnes respectent l’obligation de déclarer.52
 3 L’organe d’encaissement peut communiquer aux sociétés de gestion reconnues les
 
 informations qu’il traite dans le cadre de ses activités selon l’art. 48, al. 2, en vue de
@@ -1474,18 +1491,18 @@ Comptes et surveillance
 
 réception et des frais résultant du traitement des déclarations et de la perception des
 redevances.
-2 L’office exerce la surveillance sur l’organe d’encaissement. Dans le cadre de la
-
-surveillance, l’organe d’encaissement est tenu de permettre à l’office de consulter
-tous les documents adéquats, en particulier la comptabilité de la facturation, et de
-présenter pour approbation le décompte annuel du produit de la redevance de réception.
-3 L’office examine les recours déposés contre les décisions de l’organe d’encaisse-
-
-ment.
-
+48
 49
 50
+51
+52
 
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2001, en vigueur depuis le 1er août 2001
+(RO 2001 1680).
 RS 235.1
 Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
 (RO 1999 1845).
@@ -1495,6 +1512,15 @@ Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1e
 784.401
 
 Télécommunications
+
+2 L’office exerce la surveillance sur l’organe d’encaissement. Dans le cadre de la
+
+surveillance, l’organe d’encaissement est tenu de permettre à l’office de consulter
+tous les documents adéquats, en particulier la comptabilité de la facturation, et de
+présenter pour approbation le décompte annuel du produit de la redevance de réception.
+3 L’office examine les recours déposés contre les décisions de l’organe d’encaisse-
+
+ment.
 
 Titre 5
 Chapitre 1
@@ -1532,6 +1558,11 @@ Collecte et publication d’informations
 1 Le département peut collecter des informations sur un requérant, un candidat ou un
 
 concessionnaire. Celles-ci comprennent les données nécessaires à l’octroi d’une concession ou à la surveillance, à savoir:
+
+53
+
+22
+
 a.
 
 l’identité des actionnaires et d’autres associés, leur part de capital, leur droit
@@ -1554,7 +1585,7 @@ e.
 
 la collaboration avec des tiers;
 
-f.51
+f.53
 
 le rapport annuel, le compte de résultats et le bilan;
 
@@ -1566,7 +1597,13 @@ h.
 
 le montant de l’aide financière versée par la Confédération;
 
+Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 4789).
+
+Radio et télévision - O
+
 i.
+
+784.401
 
 le contenu du programme.
 
@@ -1576,21 +1613,8 @@ blic les informations en sa possession. A cette même condition, il peut donner 
 renseignements sur les décisions importantes concernant les aspects juridiques d’une
 concession, tels que la naissance, la modification, la restriction, la suspension, la
 révocation ou le retrait, et l’autorité de surveillance peut en donner sur ses propres
-décisions.52
-51
-52
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 5 déc. 2003 (RO 2003 4789).
-Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-
-Radio et télévision - O
-
-784.401
-
-3 Le département peut déléguer à l’office la collecte et la publication des informations mentionnées à l’al. 1.53
+décisions.54
+3 Le département peut déléguer à l’office la collecte et la publication des informations mentionnées à l’al. 1.55
 
 Chapitre 2
 Surveillance des programmes; autorité indépendante d’examen
@@ -1607,7 +1631,7 @@ Indemnités versées aux membres
 
 Les membres de l’autorité d’examen des plaintes sont indemnisés conformément aux
 dispositions de l’ordonnance du 12 décembre 1996 sur les indemnités journalières et
-sur les autres indemnités versées aux membres des commissions extraparlementaires54.
+sur les autres indemnités versées aux membres des commissions extraparlementaires56.
 Art. 55
 
 Indemnités versées aux tiers
@@ -1615,7 +1639,25 @@ Indemnités versées aux tiers
 La Confédération indemnise les tiers entendus dans le cadre d’une procédure engagée devant l’autorité d’examen des plaintes ou mandatés pour la réalisation d’une
 expertise. Le président ou le membre de l’autorité d’examen des plaintes chargé de
 l’instruction détermine le montant de l’indemnité par analogie avec l’art. 147 de
-l’organisation judiciaire du 16 décembre 194355.
+l’organisation judiciaire du 16 décembre 194357.
+
+54
+55
+56
+57
+
+Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
+(RO 1999 1845).
+RS 172.311
+RS 173.110
+
+23
+
+784.401
+
+Télécommunications
 
 Titre 6
 
@@ -1635,31 +1677,15 @@ Art. 57
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 16 mars 1992 sur la radio et la télévision56 est abrogée.
-53
-54
-55
-56
-
-Nouvelle teneur selon le ch. I de l’O du 23 juin 1999, en vigueur depuis le 1er août 1999
-(RO 1999 1845).
-RS 172.311
-RS 173.110
-[RO 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 ch. I 67, 1997 152]
-
-23
-
-784.401
+L’ordonnance du 16 mars 1992 sur la radio et la télévision58 est abrogée.
 Art. 58
-
-Télécommunications
 
 Dispositions transitoires
 
 1 Dès
 
 l’entrée en vigueur de la présente ordonnance, tout concessionnaire d’un
-réseau câblé au sens de l’art. 39 de la loi dans sa version du 21 juin 199157 est soumis au régime s’appliquant aux titulaires d’une concession de rediffusion sur des
+réseau câblé au sens de l’art. 39 de la loi dans sa version du 21 juin 199159 est soumis au régime s’appliquant aux titulaires d’une concession de rediffusion sur des
 lignes.
 2 Dès l’entrée en vigueur de la présente ordonnance, tout titulaire d’une concession
 
@@ -1667,26 +1693,28 @@ de retransmission au moyen d’un réémetteur au sens de l’art. 43 de la loi 
 version du 21 juin 1991 est soumis au régime s’appliquant aux titulaires d’une concession de rediffusion terrestre par voie hertzienne.
 3 Tout titulaire d’une autorisation de réception au sens des art. 79 ss de l’ordonnance
 
-du 16 mars 1992 sur la radio et la télévision58 est considéré comme étant déclaré au
+du 16 mars 1992 sur la radio et la télévision60 est considéré comme étant déclaré au
 sens de l’art. 41 de la présente ordonnance dès l’entrée en vigueur de cette dernière.
 4 L’organe d’encaissement au sens de l’art. 48 est géré jusqu’au 31 décembre 2002
 
 au plus tard par Swisscom ou par l’une de ses filiales.
 5 Les créances découlant de l’activité d’encaissement exercée jusqu’à présent par
 
-Télécom PTT59 sont transférées à l’organe d’encaissement.
+Télécom PTT61 sont transférées à l’organe d’encaissement.
 Art. 59
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-57
 58
 59
+60
+61
 
 24
 
+[RO 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 ch. I 67, 1997 152]
 RO 1992 601
 [RO 1992 680 2516, 1993 3357, 1994 3083, 1995 1406, 1996 2243 ch. I 67, 1997 152]
 Actuellement «Swisscom».
