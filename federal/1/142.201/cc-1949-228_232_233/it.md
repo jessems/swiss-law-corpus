@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1949/228_232_233"
 title: "Ordinanza d'esecuzione del 1° marzo 1949 della legge federale concernente la dimora e il domicilio degli stranieri (ODDS)"
 short: "ODDS"
 lang: "it"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/228_232_233/20040601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1949-228_232_233-20040601-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1949/228_232_233/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1949-228_232_233-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ il domicilio degli stranieri (ODDS)1
 
 142.201
 
-del 1° marzo 1949 (Stato 30 marzo 2004)
+del 1° marzo 1949 (Stato 28 marzo 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 della legge federale del 26 marzo 19312 concernente la dimora
@@ -66,7 +66,8 @@ attribuzione delle competenze decisionali nell’Amministrazione federale, in vi
 RS 142.20
 3
 Termine soppresso dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli
-stranieri (RS 823.21). Di tale modificazione è tenuto conto in tutto il presente testo.
+stranieri, nel testo del 18 ott. 1989 (RS 823.21). Di tale modificazione è tenuto conto in
+tutto il presente testo.
 
 1
 
@@ -97,43 +98,52 @@ loro arrivo.
 
 mesi e che, nel corso di questi tre mesi, esercitano un’attività lucrativa
 che comporta la notificazione entro otto giorni sono tenuti a dichiarare
-il loro arrivo dal momento in cui la loro attività ha durato più di otto
+il loro arrivo dal momento in cui la loro attività è durata più di otto
 giorni per anno civile. Gli stranieri attivi nei settori dell’edilizia, ivi
 compresi il genio civile e i rami accessori dell’edilizia, della ristorazione, dei lavori di pulizia in aziende o a domicilio, del servizio di
-sorveglianza e di sicurezza sono tenuti in ogni caso a notificarsi prima
-di iniziare l’attività lucrativa. Dietro richiesta dello straniero, l’autorità
-è tenuta a confermare l’avvenuta notifica.4
+sorveglianza e di sicurezza nonché del commercio ambulante secondo
+l’articolo 2 capoverso 1 lettere a e b della legge federale del 23 marzo
+20014 sul commercio ambulante sono tenuti in ogni caso a notificarsi
+prima di iniziare l’attività lucrativa. La notificazione è effettuata in
+ogni caso al più tardi otto giorni prima dell’inizio del lavoro. Dietro
+richiesta dello straniero, l’autorità è tenuta a confermare l’avvenuta
+notificazione. Per quanto riguarda il contenuto dell’obbligo di notifica,
+l’articolo 6 dell’ordinanza del 21 maggio 20035 sui lavoratori distaccati in Svizzera è applicabile per analogia.6
 7 Qualora gli stranieri soggetti al termine di notificazione di tre mesi
 
 vengano più volte nella Svizzera per soggiorni inferiori a tre mesi,
 devono in ogni caso notificarsi non appena la durata complessiva dei
 loro soggiorni in un periodo di dodici mesi supera sei mesi.
-8 Per i viaggiatori di commercio di ditte stabilite all’estero il termine di
+8I
 
-notificazione è di otto giorni. Però, i viaggiatori di commercio in
-grosso di tali ditte (art. 3 cpv. 1 della LF del 4 ott. 19305 sui viaggiatori di commercio) alloggiati esclusivamente in alberghi o pensioni e che
-non sono venuti nella Svizzera con l’intenzione di stabilirvisi, sono
+viaggiatori grossisti di cui all’articolo 30 capoverso 2
+dell’ordinanza del 4 settembre 20027 sul commercio ambulante di ditte
+stabilite all’estero, alloggiati esclusivamente in alberghi o pensioni e
+che non sono giunti in Svizzera con l’intenzione di stabilirvisi, sono
+4
+5
+6
+7
+
+2
+
+RS 943.1
+RS 823.201
+Nuovo testo giusta il n. 2 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU
+2006 965).
+RS 943.11
+
+Dimora e domicilio degli stranieri – OE
+
+142.201
+
 soggetti al termine di notificazione di tre mesi, purché tra la Svizzera e
-il loro paese di attinenza sia stato conchiuso un trattato di commercio.
+il loro paese di attinenza sia stato concluso un trattato di commercio.8
 9 Gli
 
 stranieri sprovvisti di documenti di legittimazione nazionali
 riconosciuti e valevoli, sono sempre tenuti a notificarsi entro otto
 giorni.
-
-4
-5
-
-2
-
-Nuovo testo giusta il n. II 1 dell’O del 18 feb. 2004 sull’introduzione della libera
-circolazione delle persone, in vigore dal 1° giu. 2004 (RU 2004 1569).
-[RS 10 216; RU 2002 2355 all. n. 26. RU 2002 380 art. 20]. Vedi ora LF del
-23 marzo 2001 sul commercio ambulante (RS 943.1).
-
-Dimora e domicilio degli stranieri – OE
-
-142.201
 
 10 Lo straniero che avendo ottenuto un permesso in un Cantone trasferisce il domicilio o la dimora in un altro Cantone, deve notificare entro
 otto giorni il suo arrivo all’autorità del nuovo luogo di residenza (art. 8
@@ -153,43 +163,41 @@ particolarmente
 assunzione di
 impiego
 
-1 e 2 ...6
+1 e 2 ...9
 3 Lo straniero che esercita illecitamente un’attività lucrativa sarà, di
 
 regola, obbligato a lasciare la Svizzera (art. 17 cpv., 2 della presente
 ordinanza).
-4 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emi-
+4 L’Ufficio
 
-grazione7 può emanare istruzioni in merito ai casi in cui8 la prestazione d’opera per un tempo brevissimo, come, per esempio, per una
-rappresentazione artistica straordinaria, debba essere considerata come
-esercizio di attività lucrativa senza assunzione d’impiego.
-5 ...9
+federale della migrazione10 può emanare istruzioni in
+merito ai casi in cui11 la prestazione d’opera per un tempo brevissimo,
+come, per esempio, per una rappresentazione artistica straordinaria,
+debba essere considerata come esercizio di attività lucrativa senza
+assunzione d’impiego.
+5 ...12
 6 Lo straniero che vuol esercitare un’attività diversa da quella a cui è
 
 stato autorizzato, che, cioè, voglia, per esempio, fare il manovale
-invece che il muratore, il carpentiere invece che lo stipettaio (ebanista), la cameriera di sala invece che la domestica, l’imbianchino invece
-che il pittore decoratore ecc., deve procurarsi un nuovo permesso; ciò
-sarà necessario anche a chi, senza cambiare mestiere, voglia assumere
-con una certa regolarità una occupazione accessoria diversa, come
-quando, per esempio, una domestica aiuta a servire nell’esercizio, un
-falegname attende anche a lavori di pittura, un parrucchiere da signora
-lavora anche per uomini. Lo straniero che lavora alle dipendenze
-6
-7
-
-8
-
+invece che il muratore, il carpentiere invece che lo stipettaio (ebani8
 9
+10
 
+11
+
+12
+
+Nuovo testo giusta il n. 2 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU
+2006 965).
 Abrogati dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri, nel
 testo del 6 ott. 1986 (RU 1986 1791).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
+modificazione è stato tenuto conto in tutto il presente testo.
 Nuovo testo della prima parte del periodo giusta il n. I 31 dell’O del 26 giu. 1996 sulla
 nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore
 dal 1° ago. 1996 (RU 1996 2243).
-Abrogatidall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri, nel
+Abrogati dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri, nel
 testo del 6 ott. 1986 (RU 1986 1791).
 
 3
@@ -198,6 +206,13 @@ testo del 6 ott. 1986 (RU 1986 1791).
 
 Cittadinanza. Domicilio. Dimora
 
+sta), la cameriera di sala invece che la domestica, l’imbianchino invece
+che il pittore decoratore ecc., deve procurarsi un nuovo permesso; ciò
+sarà necessario anche a chi, senza cambiare mestiere, voglia assumere
+con una certa regolarità una occupazione accessoria diversa, come
+quando, per esempio, una domestica aiuta a servire nell’esercizio, un
+falegname attende anche a lavori di pittura, un parrucchiere da signora
+lavora anche per uomini. Lo straniero che lavora alle dipendenze
 d’altri è pure tenuto a procurarsi un nuovo permesso quando vuol darsi
 ad un’attività lucrativa indipendente, cioè lavorare per proprio conto.
 7 Il
@@ -241,13 +256,17 @@ l’espressa riserva che egli ottenga ulteriormente tale permesso.
 certificati di capacità professionale (certificati di fine tirocinio,
 diplomi di maestri artigiani, diplomi e lauree universitarie, ecc.) non
 bastano per autorizzare uno straniero all’esercizio della sua professione.
-Art. 5
 
+4
+
+Dimora e domicilio degli stranieri – OE
+
+142.201
+
+Art. 5
 Documenti di
 legittimazione
 nazionali
-
-4
 
 1 Sono riconosciuti come documenti di legittimazione nazionali:
 
@@ -259,13 +278,9 @@ b.
 
 I documenti di legittimazione rilasciati da uno Stato riconosciuto dalla Svizzera, che indicano chiaramente l’identità del
 titolare, stabiliscono che questi possiede la cittadinanza dello
-
-Dimora e domicilio degli stranieri – OE
-
-142.201
-
 Stato che ha rilasciato il documento e che può ritornarvi in
 qualsiasi tempo;
+
 c.
 
 gli altri documenti che garantiscono al loro titolare la facoltà di
@@ -311,25 +326,26 @@ messo di assumere un impiego ad uno straniero non ancora designato.
 4 Lo straniero per il quale è stata assicurata, conformemente al capo-
 
 verso 2 o 3 del presente articolo, la concessione del permesso per
-assumere un impiego, deve notificare il proprio arrivo prima di cominciare a lavorare. Salvo decisione contraria, l’assunzione dell’impiego
-potrà avvenire subito dopo la notificazione.
-5 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emi-
-
-grazione emana le istruzioni necessarie affinché:
-a.
-
-tutti gli stranieri siano obbligati a notificare in tempo il proprio
-arrivo e a regolare le condizioni di residenza;
-
-5
+assumere un impiego, deve notificare il proprio arrivo prima di comin5
 
 142.201
 
 Cittadinanza. Domicilio. Dimora
 
+ciare a lavorare. Salvo decisione contraria, l’assunzione dell’impiego
+potrà avvenire subito dopo la notificazione.
+5 L’Ufficio federale della migrazione emana le istruzioni necessarie
+
+affinché:
+a.
+
+tutti gli stranieri siano obbligati a notificare in tempo il proprio
+arrivo e a regolare le condizioni di residenza;
+
 b.
 
-siano accertate immediatamente le circostanze che hanno importanza per la successiva procedura, prendendosi atto per
+siano accertate immediatamente le circostanze che hanno
+importanza per la successiva procedura, prendendosi atto per
 iscritto delle dichiarazioni e spiegazioni del richiedente;
 
 c.
@@ -346,11 +362,12 @@ e.
 
 si consegua la necessaria collaborazione tra le diverse autorità.
 
-6 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emi-
+6 L’Ufficio
 
-grazione emana istruzioni intorno alla produzione dell’estratto del
-casellario giudiziale.
+federale della migrazione emana istruzioni intorno alla
+produzione dell’estratto del casellario giudiziale.
 Art. 7
+
 Cooperazione
 della polizia
 degli stranieri e
@@ -366,7 +383,7 @@ il permesso
 
 lavoro collaborano strettamente e sostengono reciprocamente i loro
 sforzi.
-2 a 7 ...10
+2 a 7 ...13
 
 Art. 8
 morali ed economici della Svizzera, della proporzione degli stranieri e
@@ -382,6 +399,18 @@ ordinanza).
 o l’ordine all’autorità di polizia degli stranieri di accordare, con riserva
 di revoca, permessi di dimora per i lavoranti e gl’impiegati di stagione
 è deferita al Dipartimento federale di giustizia e polizia.
+
+13
+
+6
+
+Abrogati dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri,
+nel testo del 6 ott. 1986 (RU 1986 1791).
+
+Dimora e domicilio degli stranieri – OE
+
+142.201
+
 4 Anche nei casi previsti dall’articolo 17 capoverso 2 della legge è
 
 necessario procurarsi un permesso (vedi l’art. 18 cpv. 8 della presente
@@ -389,20 +418,9 @@ ordinanza). Però il permesso non dev’essere rifiutato se sussiste per
 legge il diritto all’ammissione nella Svizzera. Non è dato questo diritto
 quando lo straniero abbia, nella procedura per la concessione del permesso, taciuto l’esistenza di un membro della famiglia. Non hanno
 diritto al permesso neppure i membri della famiglia espulsi o quelli
-10
-
-6
-
-Abrogati dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri, nel
-testo del 6 ott. 1986 (RU 1986 1791).
-
-Dimora e domicilio degli stranieri – OE
-
-142.201
-
 colpiti da un divieto d’entrata, come pure quelli per cui sono adempite
 le condizioni per uno di tali provvedimenti.
-5 La moglie11 e i figli di uno straniero che, giusta l’articolo 17 capoverso 2 della legge, vengono compresi nel suo permesso non hanno
+5 La moglie14 e i figli di uno straniero che, giusta l’articolo 17 capoverso 2 della legge, vengono compresi nel suo permesso non hanno
 diritto all’autorizzazione di esercitare un’attività lucrativa, fin tanto
 che lo straniero non possiede un permesso di domicilio.
 
@@ -441,15 +459,8 @@ contatti con il nostro paese. La donna già cittadina svizzera che resta
 nella Svizzera dopo il suo matrimonio con uno straniero, riceve un
 permesso di domicilio qualunque sia il genere d’autorizzazione di
 soggiorno del marito.
-2 Nello stabilire la durata del permesso, l’autorità terrà conto dello
 
-scopo della dimora e della situazione del mercato del lavoro, e inoltre,
-quando si tratta di prolungare il permesso, della condotta dello straniero. La durata del permesso non sarà superiore, di regola, a quella
-della validità del documento di legittimazione nazionale.
-3 Gl’impegni assunti dallo straniero nel corso della procedura d’auto-
-
-rizzazione e le dichiarazioni da lui fatte, segnatamente in merito allo
-11
+14
 
 Ora: il coniuge
 
@@ -459,11 +470,19 @@ Ora: il coniuge
 
 Cittadinanza. Domicilio. Dimora
 
+2 Nello stabilire la durata del permesso, l’autorità terrà conto dello
+
+scopo della dimora e della situazione del mercato del lavoro, e inoltre,
+quando si tratta di prolungare il permesso, della condotta dello straniero. La durata del permesso non sarà superiore, di regola, a quella
+della validità del documento di legittimazione nazionale.
+3 Gl’impegni assunti dallo straniero nel corso della procedura d’auto-
+
+rizzazione e le dichiarazioni da lui fatte, segnatamente in merito allo
 scopo della dimora, si considerano come condizioni impostegli
 dall’autorità.
 4 La dimora cessa di fatto (art. 9 cpv. 1 lett. c della legge) quando lo
 
-straniero ha trasferito il centro d’interessi all’estero.12
+straniero ha trasferito il centro d’interessi all’estero.15
 5 L’autorità fisserà la natura e l’importo della garanzia da prestarsi
 
 dallo straniero conformemente all’articolo 5 capoverso 3 della legge.
@@ -483,7 +502,7 @@ pretendere il domicilio, se non vi ha diritto in virtù di un accordo internazio
 3 Per motivi di controllo, il libretto per gli stranieri domiciliati è rila-
 
 sciato per un periodo di tre anni al massimo. per ottenere la proroga, il
-domiciliato deve presentare il libretto per stranieri all’autorità competente due settimane prima della scadenza.13
+domiciliato deve presentare il libretto per stranieri all’autorità competente due settimane prima della scadenza.16
 4 Lo straniero il cui permesso ha perso ogni validità conformemente
 
 all’articolo 9 capoverso 3 lettera o della legge, riceverà, in quanto
@@ -495,14 +514,9 @@ mancanza di documenti di legittimazione regolari non gli sia imputabile, senza c
 
 regola, il permesso di domicilio sarà concesso allo straniero
 sprovvisto di documenti di legittimazione nazionali riconosciuti e
-valevoli soltanto se dimora legalmente nella Svizzera da almeno dieci
-anni senza interruzione e si è nel frattempo comportato in modo da
-giustificarlo. Tale termine minimo di dieci anni potrà eccezionalmente
-essere ridotto, specialmente a favore dello straniero autorizzato, in
-qualità di antico profugo o di antico rifugiato, a soggiornare durevolmente nella Svizzera, conformemente all’articolo 1 del decreto del
 
-12
-13
+15
+16
 
 8
 
@@ -515,13 +529,18 @@ Dimora e domicilio degli stranieri – OE
 
 142.201
 
-Consiglio federale del 7 marzo 194714 che modifica le prescrizioni
+valevoli soltanto se dimora legalmente nella Svizzera da almeno dieci
+anni senza interruzione e si è nel frattempo comportato in modo da
+giustificarlo. Tale termine minimo di dieci anni potrà eccezionalmente
+essere ridotto, specialmente a favore dello straniero autorizzato, in
+qualità di antico profugo o di antico rifugiato, a soggiornare durevolmente nella Svizzera, conformemente all’articolo 1 del decreto del
+Consiglio federale del 7 marzo 194717 che modifica le prescrizioni
 sulla polizia degli stranieri (decreto abrogato).
 6 L’autorità fisserà la natura e l’importo della garanzia da fornirsi dallo
 
 straniero conformemente all’articolo 6 capoverso 2 della legge. Se si
 tratta di una cauzione in contanti, sarà data facoltà allo straniero, specialmente se poco abbiente, di versarla per acconti.
-Art. 1215
+Art. 1218
 Art. 13
 Libretto per
 stranieri
@@ -531,10 +550,10 @@ stranieri
 nieri (art. 25 cpv. 1 lett. b della legge) che ragguaglia esaurientemente
 intorno alla sua posizione giuridica di fronte alla polizia degli stranieri.
 I libretti per gli stranieri saranno di tipo diverso, a seconda che il titolare possiede il permesso ..., di dimora o di domicilio.
-2 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emi-
+2 L’Ufficio federale della migrazione emanerà le istruzioni necessarie,
 
-grazione emanerà le istruzioni necessarie, specialmente per quanto
-concerne la forma dei libretti e le iscrizioni da fare in essi e nei documenti di legittimazione degli stranieri.
+specialmente per quanto concerne la forma dei libretti e le iscrizioni da
+fare in essi e nei documenti di legittimazione degli stranieri.
 3 Ogni straniero è tenuto a presentare, a richiesta, il suo libretto alle
 
 autorità. Se omette di farlo, si presume, fino a prova del contrario, che
@@ -542,7 +561,7 @@ egli non possiede permesso alcuno.
 4 Lo straniero che si offre per un posto deve presentare il suo libretto
 
 ed il datore di lavoro deve accertarsi che egli è autorizzato ad assumere
-tale impiego.16
+tale impiego.19
 Art. 14
 Validità
 territo-riale dei
@@ -557,21 +576,16 @@ permesso di dimora o di domicilio ...
 
 ma si estende a tutto il territorio; sono riservate le singole disposizioni
 che potrebbero essere prese eccezionalmente in caso di dimora, ma
-non già in caso di domicilio. In circostanze speciali, il Dipartimento
-federale di giustizia e polizia può autorizzare i Cantoni ad escludere
-determinate parti del territorio cantonale dalla validità del permesso di
-dimora ..., intieramente o limitatamente a determinate professioni.
-
-14
-15
-16
+17
+18
+19
 
 [RU 63, 145. RU 1949 I 225 art. 3]
-Abrogato dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri
-(RS 823.11).
+Abrogato dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri, nel
+testo del 18 ott. 1989 (RS 823.11).
 Abrogato dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri, nel
 testo del 6 ott. 1986 (RU 1986 1791). Nuovo testo giusta l’art. 57 cpv. 2 dell’O del
-6 ott. 1986 che limita l’effettivo degli stranieri (RS 823.21).
+6 ott. 1986 che limita l’effettivo degli stranieri, nel testo del 18 ott. 1989 (RS 823.21).
 
 9
 
@@ -579,6 +593,10 @@ testo del 6 ott. 1986 (RU 1986 1791). Nuovo testo giusta l’art. 57 cpv. 2 dell
 
 Cittadinanza. Domicilio. Dimora
 
+non già in caso di domicilio. In circostanze speciali, il Dipartimento
+federale di giustizia e polizia può autorizzare i Cantoni ad escludere
+determinate parti del territorio cantonale dalla validità del permesso di
+dimora ..., intieramente o limitatamente a determinate professioni.
 3 Lo straniero che si trasferisca in un altro Cantone (trasferimento del
 
 centro della sua attività e dei suoi interessi), deve ottenere un nuovo
@@ -592,8 +610,8 @@ uno straniero che possiede il domicilio e un documento
 nazionale di legittimazione di uno Stato con il quale la Svizzera ha
 conchiuso un trattato di domicilio, si trasferisce in un altro Cantone, il
 nuovo permesso di domicilio può essergli rifiutato soltanto per i motivi
-menzionati nell’articolo 9 capoverso 3 o 4 della legge. L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione comunica
-ai Cantoni l’elenco degli Stati che entrano in considerazione.
+menzionati nell’articolo 9 capoverso 3 o 4 della legge. L’Ufficio federale della migrazione comunica ai Cantoni l’elenco degli Stati che
+entrano in considerazione.
 
 5 Lo straniero in possesso di un permesso di dimora ... che intende,
 
@@ -621,15 +639,15 @@ bilimento penitenziario, una casa d’internamento, una casa d’educazione al l
 casa di cura in territorio del Cantone che ha regolato le condizioni di
 residenza o di un altro Cantone, il permesso di cui era titolare è considerato senz’altra formalità come valevole, almeno fino al momento
 della sua liberazione. Il Cantone che ha regolato le condizioni di residenza deve vigilare a che sia chiesto in tempo il rinnovo dei documenti
-di legittimazione dello straniero. A questo Cantone compete parimente, dato il caso, di regolare nuovamente le condizioni di residenza
-dello straniero dopo la sua liberazione. Rimangono riservate le decisioni d’espulsione e di rimpatrio; esse diventano solo al momento della
-liberazione.
-10
+di legittimazione dello straniero. A questo Cantone compete pari10
 
 Dimora e domicilio degli stranieri – OE
 
 142.201
 
+mente, dato il caso, di regolare nuovamente le condizioni di residenza
+dello straniero dopo la sua liberazione. Rimangono riservate le decisioni d’espulsione e di rimpatrio; esse diventano solo al momento della
+liberazione.
 Art. 15
 Obbligo di
 denunzia alla
@@ -642,14 +660,14 @@ polizia cantonale degli stranieri i fatti che possono far considerare
 indesiderabile o contraria alle disposizioni vigenti la presenza nella
 Svizzera di uno straniero. La polizia cantonale degli stranieri trasmetterà, se occorre, queste comunicazioni alla polizia degli stranieri del
 Cantone competente a concedere la dimora. Questa ne dà conoscenza
-all’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione nel caso in cui l’approvazione di questa fosse stata o sia
-necessaria per la concessione del permesso.
-Art. 16
+all’Ufficio federale della migrazione nel caso in cui l’approvazione di
+questa fosse stata o sia necessaria per la concessione del permesso.
 
 Espulsione
 
 1 L’espulsione è di competenza del Cantone che ha regolato le condi-
 
+Art. 16
 zioni di residenza. Essa può essere decretata anche da un altro Cantone
 quando sul territorio di esso si sono verificati motivi d’espulsione. La
 competenza di un Cantone risultante dall’inizio della procedura
@@ -676,11 +694,7 @@ di decisione scritta e motivata che preciserà quanto le autorità si attendono 
 4 Gli stranieri autorizzati, nella loro qualità di antichi profughi o di
 
 antichi rifugiati, a soggiornare durevolmente nella Svizzera conformemente all’articolo 1 del decreto del Consiglio federale del 7 marzo
-194717 che modifica le prescrizioni sulla polizia degli stranieri (decreto abrogato) non possono essere espulsi in virtù dell’articolo 10 capoverso 1 lettera d della legge.
-5 L’espulsione può essere limitata al territorio di un Cantone (art. 10
-
-cpv. 3 della legge) solo quando un altro Cantone, dopo aver preso
-17
+194720 che modifica le prescrizioni sulla polizia degli stranieri (decre20
 
 [RU 63 145, RU 1949 I 225 art. 3]
 
@@ -690,12 +704,16 @@ cpv. 3 della legge) solo quando un altro Cantone, dopo aver preso
 
 Cittadinanza. Domicilio. Dimora
 
+to abrogato) non possono essere espulsi in virtù dell’articolo 10 capoverso 1 lettera d della legge.
+5 L’espulsione può essere limitata al territorio di un Cantone (art. 10
+
+cpv. 3 della legge) solo quando un altro Cantone, dopo aver preso
 conoscenza dei motivi dell’espulsione si dichiara d’accordo di lasciare
 lo straniero al beneficio del suo permesso o gliene rilascia uno.
 6 È considerato espulso soltanto colui che la decisione d’espulsione
 
 designa espressamente come tale, col suo nome, cognome e data di
-nascita (art. 11 cpv. 218 della legge). La decisione concernente i figli
+nascita (art. 11 cpv. 221 della legge). La decisione concernente i figli
 sotto i diciotto anni deve tener conto, per quanto è possibile, dei loro
 interessi personali. In tal modo, fatta riserva delle disposizioni o decisioni contrarie sulla patria potestà, i figli devono, di regola, restare con
 la madre. Quando questa lasci la Svizzera, anche i figli devono partire.
@@ -708,7 +726,7 @@ di prestare la sua assistenza ove occorra.
 adeguato alle circostanze per lasciare la Svizzera, a meno che, eccezionalmente, non s’imponga il suo allontanamento immediato.
 9 Una copia del decreto d’espulsione (e, dato il caso, della decisione di
 
-ricorso) sarà trasmessa all’Ufficio federale di polizia19 del Dipartimento federale di giustizia e polizia. Inoltre, il decreto d’espulsione
+ricorso) sarà trasmessa all’Ufficio federale di polizia22 del Dipartimento federale di giustizia e polizia. Inoltre, il decreto d’espulsione
 sarà comunicato al Bollettino svizzero di polizia, per la pubblicazione,
 non appena l’espulsione è stata eseguita o lo straniero ha lasciato il
 Cantone che l’ha pronunciata.
@@ -721,23 +739,19 @@ Altre misure di
 allontanamento.
 Internamento
 
+21
+22
+
+23
+
+12
+
 1 Lo straniero sprovvisto di permesso può essere obbligato in ogni
 
 tempo e senza procedura speciale a lasciare la Svizzera o, dato il caso,
 essere sfrattato (lo stesso dicasi per il caso previsto nell’art. 1 cpv. 1
 della presente ordinanza). Le autorità di polizia e gli organi di controllo al confine respingeranno, possibilmente al loro arrivo, gli stranieri che, per ragioni personali, non hanno evidentemente probabilità
-di ottenere un permesso qualsiasi ...20.
-2 Le autorità cantonali comunicheranno all’Ufficio federale dell’immi-
-
-grazione, dell’integrazione e dell’emigrazione tutte le decisioni con cui
-impartiscono un termine di partenza (rinvio) ad uno straniero al quale
-non avrebbero potuto rilasciare un permesso senza la sua approvazione; lo stesso dicasi per gl’indesiderabili o per gli stranieri che hanno
-18
-19
-
-20
-
-12
+di ottenere un permesso qualsiasi ...23.
 
 Questa disp. è abrogata.
 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
@@ -750,21 +764,28 @@ Dimora e domicilio degli stranieri – OE
 
 142.201
 
-contravvenuto alle prescrizioni legali o a decisioni delle autorità
-(art. 13 cpv. 1 della legge), o ancora quando sembri indicato di fissare
-allo straniero una restrizione d’entrata (art. 13 cpv. 2 della legge). I
-Cantoni possono parimente, se hanno dei motivi speciali per farlo,
-sottoporre all’Ufficio federale dell’immigrazione, dell’integrazione e
-dell’emigrazione altre decisioni di rinvio; in tal caso daranno conoscenza dei motivi che le hanno determinate. L’Ufficio federale
-dell’immigrazione, dell’integrazione e dell’emigrazione estenderà, di
-regola, a tutto il territorio della Svizzera, gli effetti del provvedimento
-cantonale sempreché, per ragioni speciali non si voglia dare allo straniero la possibilità di chiedere un permesso in un altro Cantone.
-3 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emi-
+2 Le
 
-grazione può, per i motivi previsti dall’articolo 9 capoverso 2 lettere a
-e b della legge, revocare la sua approvazione al rilascio del permesso
-cantonale, anche durante il periodo di prova previsto dall’articolo 17
-della legge.
+autorità cantonali comunicheranno all’Ufficio federale della
+migrazione tutte le decisioni con cui impartiscono un termine di partenza (rinvio) ad uno straniero al quale non avrebbero potuto rilasciare
+un permesso senza la sua approvazione; lo stesso dicasi per gl’indesiderabili o per gli stranieri che hanno contravvenuto alle prescrizioni
+legali o a decisioni delle autorità (art. 13 cpv. 1 della legge), o ancora
+quando sembri indicato di fissare allo straniero una restrizione d’entrata (art. 13 cpv. 2 della legge). I Cantoni possono parimente, se
+hanno dei motivi speciali per farlo, sottoporre all’Ufficio federale della
+migrazione altre decisioni di rinvio; in tal caso daranno conoscenza dei
+motivi che le hanno determinate. L’Ufficio federale della migrazione
+estenderà, di regola, a tutto il territorio della Svizzera, gli effetti del
+provvedimento cantonale sempreché, per ragioni speciali non si voglia
+dare allo straniero la possibilità di chiedere un permesso in un altro
+Cantone.
+
+3 L’Ufficio
+
+federale della migrazione può, per i motivi previsti
+dall’articolo 9 capoverso 2 lettere a e b della legge, revocare la sua
+approvazione al rilascio del permesso cantonale, anche durante il
+periodo di prova previsto dall’articolo 17 della legge.
+
 4 Per altre «disposizioni di legge» nel senso dell’articolo 13 capoverso
 
 1 della legge, s’intendono segnatamente le prescrizioni della polizia
@@ -773,7 +794,7 @@ pure quelle concernenti il regime dei pagamenti e delle compensazioni,
 le prescrizioni dell’economia di guerra, la repressione del contrabbando ecc. Per «decisioni dell’autorità» si intendono tutte le decisioni
 prese dall’autorità competente in base ad una disposizione di legge
 d’applicazione generale (prescrizioni esecutive) o in casi singoli (decisioni concernenti un determinato straniero).
-5 ...21
+5 ...24
 
 Art. 18
 Competenza
@@ -784,8 +805,8 @@ federali
 1 Già
 
 nell’esaminare la prima domanda dello straniero, l’autorità
-cantonale esamina se, date le circostanze e le intenzioni del richiedente, non sia tenuta a chiedere l’approvazione dell’Ufficio federale
-dell’immigrazione, dell’integrazione e dell’emigrazione.
+cantonale esamina se, date le circostanze e le intenzioni del richiedente, non sia tenuta a chiedere l’approvazione dell’Ufficio federale della
+migrazione.
 
 2 Si considerano come scolari o studenti solo gli stranieri che frequen-
 
@@ -796,10 +817,7 @@ iniziativa un permesso di dimora agli studenti solo per il tempo necessario ad u
 devono essere tenuti a lasciare il paese non appena raggiunto lo scopo
 del loro soggiorno. Soltanto per motivi speciali potrà essere loro
 accordato un permesso di soggiorno più lungo.
-4 Per donne di servizio nel senso dell’articolo 18 capoverso 2 lettera b
-della legge s’intendono unicamente le donne di servizio che accudi-
-
-21
+24
 
 Abrogato dall’art. 13 n. 2 dell’O del 25 nov. 1987 sull’internamento (RU 1987 1669).
 
@@ -809,7 +827,9 @@ Abrogato dall’art. 13 n. 2 dell’O del 25 nov. 1987 sull’internamento (RU 1
 
 Cittadinanza. Domicilio. Dimora
 
-scono alle faccende di casa presso una famiglia, in città o in campagna,
+4 Per donne di servizio nel senso dell’articolo 18 capoverso 2 lettera b
+
+della legge s’intendono unicamente le donne di servizio che accudiscono alle faccende di casa presso una famiglia, in città o in campagna,
 come cuoche, cameriere, bambinaie e donne a tutto fare. Non sono
 comprese in questa categoria le governanti che non sono sottoposte
 alla padrona di casa, le istitutrici private, le maestre d’asilo e, quando
@@ -817,18 +837,15 @@ hanno una formazione professionale, le bambinaie e le infermiere,
 come pure le impiegate d’albergo, di pensione o di ristorante. Sono
 considerati mano d’opera nell’agricoltura gli aiuti dell’uno o dell’altro
 sesso.
-5 e 6 ...22
-7 ...23
+5 e 6 ...25
+7 ...26
 8 Anche nei casi previsti dall’articolo 17 capoverso 2 della legge, sarà
 
-sempre necessaria l’approvazione dell’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione (art. 8 cpv. 4 della presente
-ordinanza).
-9 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emi-
+sempre necessaria l’approvazione dell’Ufficio federale della migrazione (art. 8 cpv. 4 della presente ordinanza).
+9 L’Ufficio federale della migrazione potrà assoggettare in istruzioni
 
-grazione potrà assoggettare in istruzioni altre categorie di stranieri24
-alle disposizioni dell’articolo 18 capoverso 2 lettere b e c della legge, e
-stabilire in quali altri casi si possa rinunciare all’approvazione
-dell’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione.
+altre categorie di stranieri27 alle disposizioni dell’articolo 18 capoverso
+2 lettere b e c della legge, e stabilire in quali altri casi si possa rinunciare all’approvazione dell’Ufficio federale della migrazione.
 10 Sono riservate le disposizioni derogative emanate dal Consiglio
 federale conformemente all’articolo 18 capoverso 4 della legge.
 
@@ -838,26 +855,28 @@ approvazione
 
 1 La domanda dello straniero dev’essere sottoposta all’Ufficio federale
 
-dell’immigrazione, dell’integrazione e dell’emigrazione insieme con la
-decisione cantonale, i documenti di legittimazione, eventualmente il
-libretto per stranieri, con tutti gli altri atti, compreso possibilmente
-anche l’estratto del casellario giudiziale; l’autorità federale può chiedere che gli atti siano completati.
-2 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emi-
+della migrazione insieme con la decisione cantonale, i documenti di
+legittimazione, eventualmente il libretto per stranieri, con tutti gli altri
+atti, compreso possibilmente anche l’estratto del casellario giudiziale;
+l’autorità federale può chiedere che gli atti siano completati.
+2 L’Ufficio federale della migrazione può rifiutare la sua approvazione,
 
-grazione può rifiutare la sua approvazione, restringere la portata della
-decisione cantonale o autorizzare il Cantone ad accordare un permesso
-diverso o più esteso. Salvo espressa decisione diversa di esso Ufficio
-federale, ogni Cantone può rilasciare permessi nei limiti dell’approvazione data da quest’ultimo; per sorpassare questi limiti è però ancora
-necessaria una nuova approvazione dell’Ufficio federale dell’immi22
-23
-24
+restringere la portata della decisione cantonale o autorizzare il Cantone
+ad accordare un permesso diverso o più esteso. Salvo espressa decisione diversa di esso Ufficio federale, ogni Cantone può rilasciare
+permessi nei limiti dell’approvazione data da quest’ultimo; per sorpassare questi limiti è però ancora necessaria una nuova approvazione
+dell’Ufficio federale della migrazione. L’approvazione non conferisce
+allo straniero il diritto di ottenere un permesso.
+
+25
+26
+27
 
 14
 
 Abrogati dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri,
 nel testo del 6 ott. 1986 (RU 1986 1791).
-Abrogato dall’art, 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri
-(RS 823.21).
+Abrogato dall’art, 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri, nel
+testo del 18 ott. 1989 (RS 823.21).
 Nuovo testo della prima parte del periodo giusta il n. I 31 dell’O del 26 giu. 1996 sulla
 nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore
 dal 1° ago. 1996 (RU 1996 2243).
@@ -866,24 +885,24 @@ Dimora e domicilio degli stranieri – OE
 
 142.201
 
-grazione, dell’integrazione e dell’emigrazione. L’approvazione non
-conferisce allo straniero il diritto di ottenere un permesso.
-3 Se l’Ufficio federale dell’immigrazione, dell’integrazione e dell’emi-
+3 Se l’Ufficio federale della migrazione consente alla dimora stabile
 
-grazione consente alla dimora stabile dello straniero, esso fissa nella
-sua decisione di approvazione il giorno fino al quale i Cantoni possono
-rilasciare solo permessi di durata limitata (periodo di prova) e a contare dal quale possono essere rilasciati altri permessi, anche quello di
-domicilio, senza dover domandare nuovamente l’approvazione di esso
-Ufficio federale (liberazione dal controllo federale).
-4 L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emi-
+dello straniero, esso fissa nella sua decisione di approvazione il giorno
+fino al quale i Cantoni possono rilasciare solo permessi di durata
+limitata (periodo di prova) e a contare dal quale possono essere rilasciati altri permessi, anche quello di domicilio, senza dover domandare
+nuovamente l’approvazione di esso Ufficio federale (liberazione dal
+controllo federale).
+4 L’Ufficio
 
-grazione può prolungare il periodo di prova quando sussistono ragioni
-gravi, ignorate da esso al momento della fissazione del periodo, che
-facciano ritenere prematura la concessione del domicilio.
+federale della migrazione può prolungare il periodo di
+prova quando sussistono ragioni gravi, ignorate da esso al momento
+della fissazione del periodo, che facciano ritenere prematura la concessione del domicilio.
+
 5 Il permesso cantonale non può essere rilasciato prima che l’Ufficio
 
-federale dell’immigrazione, dell’integrazione e dell’emigrazione abbia
-dato la sua approvazione. I permessi soggetti a quest’ultimo che fossero rilasciati senza di esso non hanno validità.
+federale della migrazione abbia dato la sua approvazione. I permessi
+soggetti a quest’ultimo che fossero rilasciati senza di esso non hanno
+validità.
 Art. 20
 Prescrizioni di
 forma
@@ -898,7 +917,7 @@ giustizia e polizia.
 3 Le decisioni delle autorità federali saranno stese nella lingua di cui si
 
 è servita l’autorità cantonale.
-Art. 2125
+Art. 2128
 Art. 22
 Calcolo dei
 termini
@@ -910,10 +929,13 @@ Però, il termine di cui all’articolo 2, della presente ordinanza si calcola
 comprendendovi ogni volta il giorno dell’entrata nella Svizzera.
 2 Se l’ultimo giorno del termine è una domenica o un’altra festa rico-
 
-nosciuta dallo Stato, il termine scade il giorno feriale seguente.26 Questa norma non si applica ai termini assegnati da un’autorità; di essi
+nosciuta dallo Stato, il termine scade il giorno feriale seguente.29 Questa norma non si applica ai termini assegnati da un’autorità; di essi
 s’indicherà, possibilmente, il giorno di scadenza.
-25
-26
+3 Le istanze scritte devono essere consegnate all’autorità o alla posta al
+
+più tardi l’ultimo giorno del termine.
+28
+29
 
 Abrogato dall’art. 16 dell’O del 12 nov. 1980 sull’asilo [RU 1980 1730].
 Vedi nondimeno, nella procedura federale, l’art. 20 cpv. 3 PA (RS 172.021) e, in quella
@@ -926,52 +948,52 @@ cantonale, la LF del 21 giu. 1963 sulla decorrenza dei termini nei giorni di sab
 
 Cittadinanza. Domicilio. Dimora
 
-3 Le istanze scritte devono essere consegnate all’autorità o alla posta al
-
-più tardi l’ultimo giorno del termine.
 Art. 23
 Vigilanza
 
 1 Il
 
 Dipartimento federale di giustizia e polizia vigila l’esecuzione
-della legge e della presente ordinanza.27
+della legge e della presente ordinanza.30
 
-1bis L’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione emana le necessarie istruzioni nonché quelle concernenti i
-dati statistici che i Cantoni devono fornire.28
-2 D’intesa col Dipartimento federale degli affari esteri29, il Dipartimento federale di giustizia e polizia stabilisce30 lo statuto da applicare
-in materia di polizia degli stranieri ai rappresentanti degli Stati esteri,
-agli altri funzionari stranieri che hanno il loro centro d’attività nella
-Svizzera, nonché ai membri degli organismi internazionali.
+1bis L’Ufficio federale della migrazione emana le necessarie istruzioni
+nonché quelle concernenti i dati statistici che i Cantoni devono fornire.31
+2 D’intesa col Dipartimento federale degli affari esteri, il Dipartimento
 
+federale di giustizia e polizia stabilisce32 lo statuto da applicare in
+materia di polizia degli stranieri ai rappresentanti degli Stati esteri, agli
+altri funzionari stranieri che hanno il loro centro d’attività nella Svizzera, nonché ai membri degli organismi internazionali.
 Art. 24
 Disposizioni
 transitorie
 
-1 e 2 ...31
+1 e 2 ...33
 3 Le domande in base all’articolo 1 del decreto del Consiglio federale
 
-del 7 marzo 194732 che modifica le prescrizioni sulla polizia degli
+del 7 marzo 194734 che modifica le prescrizioni sulla polizia degli
 stranieri (decreto abrogato), devono essere rivolte ad una autorità cantonale o federale al più tardi entro il 30 giugno 1949.
 4 Continuano ad essere valevoli e sono considerate come espulsioni
 
 pronunciate conformemente all’articolo 10 della legge riveduta, quelle
-decretate in virtù dell’articolo 10 dell’antica legge33 completato
-dall’articolo 5 del decreto del Consiglio federale del 17 ottobre 193934
-che modifica le prescrizioni sulla polizia degli stranieri e dell’articolo 7 del decreto del Consiglio federale del 7 marzo 194735 che modifica le prescrizioni sulla polizia degli stranieri.
+decretate in virtù dell’articolo 10 dell’antica legge35 completato
+dall’articolo 5 del decreto del Consiglio federale del 17 ottobre 193936
+che modifica le prescrizioni sulla polizia degli stranieri e dell’articolo 7 del decreto del Consiglio federale del 7 marzo 194737 che modifica le prescrizioni sulla polizia degli stranieri.
+5 La presente ordinanza abroga quella d’esecuzione della legge federa-
 
-27
-
-28
-29
+le del 5 maggio 193338 concernente la dimora e il domicilio degli stranieri, il decreto del Consiglio federale del 17 ottobre 194739 che completa detta ordinanza, il decreto del Consiglio federale del 7 aprile
 
 30
 
 31
 32
+
 33
 34
 35
+36
+37
+38
+39
 
 16
 
@@ -980,40 +1002,32 @@ nuova attribuzione delle competenze decisionali nell’Amministrazione federale,
 dal 1° ago. 1996 (RU 1996 2243).
 Introdotto dal n. I 31 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
 decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
-Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
-delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato).
 Nuovo testo della prima parte del periodo giusta il n. I 31 dell’O del 26 giu. 1996 sulla
 nuova attribuzione delle competenze decisionali nell’Amministrazione federale, in vigore
 dal 1° ago. 1996 (RU 1996 2243).
-Abrogati dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri
-(RS 823.21).
+Abrogati dall’art. 57 cpv. 2 dell’O del 6 ott. 1986 che limita l’effettivo degli stranieri, nel
+testo del 18 ott. 1989 (RS 823.21).
 [RU 63 145. RU 1949 I 225 art. 3]
 [CS 1 117]
 [RU 55 1122. RU 63 147 art. 11 cpv. 2 lett. a]
 [RU 63 145. RU 1949 I 225 art. 3]
+[RU 49 304, 631 127; CS 1 128 art. 14 cpv. 2 lett. a; RU 63 1127]
+[RU 63 1127]
 
 Dimora e domicilio degli stranieri – OE
 
 142.201
 
-5 La presente ordinanza abroga quella d’esecuzione della legge federa-
-
-le del 5 maggio 193336 concernente la dimora e il domicilio degli stranieri, il decreto del Consiglio federale del 17 ottobre 194737 che completa detta ordinanza, il decreto del Consiglio federale del 7 aprile
-198338 concernente il trattamento dei profughi politici e il decreto del
-Consiglio federale del 20 gennaio 194839 concernente la collaborazione delle autorità di polizia degli stranieri con gli uffici del lavoro.
+198340 concernente il trattamento dei profughi politici e il decreto del
+Consiglio federale del 20 gennaio 194841 concernente la collaborazione delle autorità di polizia degli stranieri con gli uffici del lavoro.
 6 La presente ordinanza entra in vigore il 21 marzo 1949, contempo-
 
 raneamente alla legge riveduta sulla dimora e il domicilio degli stranieri (legge federale dell’8 ottobre 1948 che modifica e completa la
 legge federale concernente la dimora e il domicilio degli stranieri).
 
-36
-37
-38
-39
+40
+41
 
-[RU 49 304, 631 127; CS 1 128 art. 14 cpv. 2 lett. a; RU 63 1127]
-[RU 63 1127]
 [RU 49 180]
 [RU 1948 35]
 
