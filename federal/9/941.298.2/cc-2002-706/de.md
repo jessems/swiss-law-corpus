@@ -5,31 +5,28 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/706"
 title: "Verordnung vom 6. November 2002 über die Gebühren des Bundesamtes für Metrologie (GebV-METAS)"
 short: "GebV-METAS"
 lang: "de"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/706/20030101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-706-20030101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/706/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-706-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.298.2
 Verordnung
 über die Gebühren des Bundesamtes für Metrologie
-und Akkreditierung
-(GebV-metas)
-vom 6. November 2002 (Stand am 24. Dezember 2002)
+(GebV-METAS)1
+vom 6. November 2002 (Stand am 4. April 2006)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 20 des Bundesgesetzes vom 9. Juni 19771 über das Messwesen
-und auf Artikel 16 des Bundesgesetzes vom 6. Oktober 19952 über die technischen
-Handelshemmnisse,
+gestützt auf Artikel 20 des Bundesgesetzes vom 9. Juni 19772 über das Messwesen,3
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+Art. 14
 
 Geltungsbereich
 
 Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen des
-Bundesamtes für Metrologie und Akkreditierung (Bundesamt).
+Bundesamtes für Metrologie (Bundesamt).
 Art. 2
 
 Gebührenpflicht
@@ -44,10 +41,11 @@ Art. 3
 
 Ausnahmen von der Gebührenpflicht
 
-1 Die Verwaltungseinheiten der zentralen Bundesverwaltung nach
+1 Die Verwaltungseinheiten der zentralen Bundesverwaltung nach Artikel 6 Absatz 1
 
-Artikel 6 Absatz 1 Buchstaben a–d der Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 19983 bezahlen keine Gebühr, wenn sie die Kosten der Tätigkeiten des Bundesamtes nicht weiterverrechnen können.
+Buchstaben a–d der Regierungs- und Verwaltungsorganisationsverordnung vom 25.
+November 19985 bezahlen keine Gebühr, wenn sie die Kosten der Tätigkeiten des
+Bundesamtes nicht weiterverrechnen können.
 2 Behörden und Institutionen der Kantone und Gemeinden sind von den Gebühren
 
 befreit, wenn sie die Tätigkeiten des Bundesamtes im Rahmen des Gesetzesvollzugs
@@ -57,18 +55,22 @@ Art. 4
 Gebührenbemessung
 
 Die Gebühren werden nach den Ansätzen des 2. Abschnitts bemessen.
+
 AS 2002 4342
 1
-SR 941.20
+Fassung gemäss Ziff. III 5 der V vom 10. März 2006 (AS 2006 1089).
 2
-SR 946.51
+SR 941.20
 3
+Fassung gemäss Ziff. III 5 der V vom 10. März 2006 (AS 2006 1089).
+4
+Fassung gemäss Ziff. III 5 der V vom 10. März 2006 (AS 2006 1089).
+5
 SR 172.010.1
 
 1
 
 941.298.2
-
 Art. 5
 
 Handel
@@ -83,7 +85,8 @@ ausserhalb der normalen Arbeitszeit verrichtet werden; und
 
 b.
 
-bis zu 100 Prozent für Tätigkeiten, zu deren Erledigung besondere Erfahrungen aus früheren Tätigkeiten genutzt werden, so dass die gebührenpflichtige Person ohne Gebührenzuschlag im Vergleich zu Vorgängern
+bis zu 100 Prozent für Tätigkeiten, zu deren Erledigung besondere Erfahrungen aus früheren Tätigkeiten genutzt werden, so dass die gebührenpflichtige
+Person ohne Gebührenzuschlag im Vergleich zu Vorgängern
 einen ungerechtfertigten Gebührenvorteil hätte.
 
 Art. 6
@@ -140,9 +143,9 @@ Rechnungstellung und Gebührenverfügung
 
 gebührenpflichtigen Tätigkeiten werden vom Bundesamt unmittelbar nach
 ihrer Ausführung in Rechnung gestellt.
-2 Bei
+2 Bei Streitigkeiten über die Rechnung erlässt das Bundesamt eine Gebührenverfü-
 
-Streitigkeiten über die Rechnung erlässt das Bundesamt eine Gebührenverfügung.
+gung.
 
 2
 
@@ -171,7 +174,8 @@ Art. 11
 
 Vorschuss
 
-Das Bundesamt kann von der gebührenpflichtigen Person in begründeten Fällen einen angemessenen Vorschuss verlangen, namentlich wenn diese mit Zahlungen im
+Das Bundesamt kann von der gebührenpflichtigen Person in begründeten Fällen
+einen angemessenen Vorschuss verlangen, namentlich wenn diese mit Zahlungen im
 Rückstand ist oder ihren Wohnsitz im Ausland hat.
 Art. 12
 
@@ -181,9 +185,9 @@ Teilrechnungen
 2 Im Falle eines durch die gebührenpflichtige Person verursachten Unterbruchs oder
 
 Abbruchs der gebührenpflichtigen Tätigkeit werden die bereits angefallenen Gebühren in Rechnung gestellt.
-3 Bei Zahlungsrückstand kann die Ausführung der gebührenpflichtigen Tätigkeit ab-
+3 Bei Zahlungsrückstand kann die Ausführung der gebührenpflichtigen Tätigkeit
 
-gebrochen werden.
+abgebrochen werden.
 Art. 13
 
 Verjährung
@@ -201,140 +205,48 @@ Gebühren nach Zeitaufwand
 Der Gebührenansatz für eine Arbeitsstunde beträgt
 Franken
 
+6
+
 a.
 
 für Mitarbeitende des Administrativbereichs
 
-120.–
-
 b.
 
-für leitende Begutachtende des Akkreditierungsbereichs
-
-190.–
+...6
 
 c.
 
 für Mitarbeitende der Metrologiebereiche
 
+120.–
 205.–
 
+Aufgehoben durch Ziff. III 5 der V vom 10. März 2006 (AS 2006 1089).
+
+3
+
+941.298.2
 Art. 15
+
+Handel
 
 Gebühren für den Einsatz von Mess- und Prüfanlagen
 
 1 Der Gebührenansatz pro Einsatzstunde einer Mess- oder Prüfanlage wird vom
 
 Bundesamt für jede Anlage festgesetzt.
-
-3
-
-941.298.2
-
-Handel
-
 2 Er richtet sich nach den Kosten für die Amortisation dieser Anlage und die Bereit-
 
 stellung der zugehörigen Referenzwerte.
-Art. 16
-
-Einschreibegebühr für die Akkreditierung
-
-1 Mit dem Akkreditierungsantrag haben die Antragstellenden für die anfallenden
-
-Arbeiten (Eröffnung des Dossiers, Information, Dokumentation, Gespräche) eine
-Einschreibegebühr von 1800 Franken zu bezahlen. Für jeden weiteren Antrag desselben Antragsstellers oder derselben Antragstellerin ermässigt sich dieser Ansatz
-auf 900 Franken.
-2 Die Gebühr wird mit dem Eingang der Anmeldung fällig.
-3 Bei Abbruch des Akkreditierungsverfahrens bleibt die volle Einschreibegebühr geschuldet.
-
-Art. 17
-
-Jahresgebühr der Akkreditierung
-
-1 Für jährlich wiederkehrende administrative Arbeiten zu Gunsten der akkreditierten
-
-Stellen erhebt das Bundesamt jährlich eine Gebühr, namentlich für:
-a.
-
-die Nachführung der Dossiers der akkreditierten Stellen;
-
-b.
-
-die Vertretung der Interessen der akkreditierten Stellen im In- und Ausland;
-
-c.
-
-die Unterstützung und Information der akkreditierten Stellen.
-
-2 Die Jahresgebühr beträgt für:
-Franken
-
-a.
-
-Inspektions- und Zertifizierungsstellen für Produkte und Personal
-
-3500.–
-
-b.
-
-Kalibrierstellen und Prüfstellen Typ A
-
-1800.–
-
-c.
-
-Prüfstellen Typ B
-
-2200.–
-
-d.
-
-Prüfstellen Typ C
-
-2800.–
-
-e.
-
-Zertifizierungsstellen für Managementsysteme
-und zusätzlich für jedes gültige Zertifikat der Stelle
-
-1800.–
-20.–
-
-3 Organisationen mit mehreren akkreditierten Stellen nach den Buchstaben a–d ge-
-
-niessen folgende Rabatte:
-a.
-
-Organisationen mit zwei Stellen
-
-25 Prozent der Jahresgebühren
-
-b.
-
-mit drei oder mehr Stellen
-
-40 Prozent der Jahresgebühren.
-
-4 Die Jahresgebühren dürfen pro Organisation 30 000 Franken nicht überschreiten.
-5 Diese Gebühren werden jeweils zu Beginn des folgenden Jahres fällig.
-6 Im Falle des Verzichts einer Stelle auf ihre Akkreditierung oder des Entzugs der
-Akkreditierung sind die Gebühren für das laufende Jahr pro rata temporis innerhalb
-von 60 Tagen zu entrichten.
-
-4
-
-Bundesamt für Metrologie und Akkreditierung. Gebühren
-
-941.298.2
+Art. 16 und 177
 
 3. Abschnitt: Schlussbestimmungen
 Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Gebührenverordnung vom 30. Oktober 19854 des Bundesamtes für Metrologie
+Die Gebührenverordnung vom 30. Oktober 19858 des Bundesamtes für Metrologie
 und Akkreditierung wird aufgehoben.
 Art. 19
 
@@ -352,14 +264,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
+7
+8
+
 4
 
+Aufgehoben durch Ziff. III 5 der V vom 10. März 2006 (AS 2006 1089).
 [AS 1985 1758, 1993 151, 1997 737]
-
-5
-
-941.298.2
-
-6
-
-Handel
