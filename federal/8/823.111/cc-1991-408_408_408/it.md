@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordinanza del 16 gennaio 1991 sul collocamento e il personale a prestito (Ordinanza sul collocamento, OC)"
 short: "OC"
 lang: "it"
-version: "2006-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060115-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul collocamento e il personale a prestito
 823.111
 
 (Ordinanza sul collocamento; OC)
-del 16 gennaio 1991 (Stato 10 gennaio 2006)
+del 16 gennaio 1991 (Stato 28 marzo 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 1 della legge federale del 6 ottobre 19891
@@ -1131,6 +1131,103 @@ g.
 
 i tempi di spostamento e di attesa.
 
+Art. 48b16
+
+Contributi alle spese di perfezionamento e d’esecuzione
+(art. 20 cpv. 1 secondo periodo LC)
+
+1 Se un contratto collettivo di lavoro di obbligatorietà generale prevede l’obbligo di
+
+versare contributi alle spese di perfezionamento e d’esecuzione, tale obbligo nasce il
+primo giorno e dura per tutto il tempo in cui il lavoratore sottostà al contratto collettivo.
+2 I contributi sono versati e impiegati secondo quanto stabilito dal contratto colletti-
+
+vo di lavoro.
+3 Il lavoratore fornito a prestito ha accesso, alla pari dei lavoratori del settore:
+
+a.
+
+ai corsi di perfezionamento finanziati mediante i contributi alle spese di perfezionamento;
+
+b.
+
+alle altre prestazioni finanziate mediante i contributi alle spese d’esecuzione.
+
+Art. 48c17
+
+Pensionamento flessibile
+(art. 20 cpv. 3 LC)
+
+1 Se un contratto collettivo di lavoro di obbligatorietà generale prevede l’obbligo di
+
+versare contributi per il pensionamento flessibile, tale obbligo nasce il primo giorno
+e dura per tutto il tempo in cui il lavoratore sottostà al contratto collettivo.
+2 Sono esentati dall’obbligo contributivo i lavoratori:
+
+a.
+
+di età inferiore a 28 anni;
+
+b.
+
+che seguono una formazione per una professione che non rientra nel campo
+di applicazione del contratto collettivo di lavoro; e
+
+c.
+
+il cui impiego è limitato a tre mesi.
+
+3 I contributi sono versati e impiegati secondo quanto stabilito dal contratto collet-
+
+tivo.
+Art. 48d18
+
+Spese di controllo e pene convenzionali; controlli
+(art. 20 cpv. 2 LC)
+
+1 Le pene convenzionali inflitte e le spese di controllo addossate ai prestatori sono
+
+versate e impiegate secondo quanto stabilito dal contratto collettivo.
+
+16
+17
+18
+
+16
+
+Introdotto dal n.1 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+Introdotto dal n.1 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+Introdotto dal n.1 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+
+Collocamento e personale a prestito – O
+
+823.111
+
+2 Durante i controlli, gli organi paritetici riservano al prestatore lo stesso trattamento
+applicato agli altri datori di lavoro del settore. I controlli sono annunciati al prestatore entro un termine adeguato.
+3 L’organo paritetico preposto ai controlli o i servizi di controllo da esso designati
+
+sono soggetti all’obbligo del segreto secondo l’articolo 34 LC. Se accertano infrazioni che non siano di lieve entità, devono darne comunicazione all’ufficio cantonale
+del lavoro.
+4 Il prestatore può chiedere in qualsiasi momento all’autorità cantonale responsabile
+
+della dichiarazione di obbligatorietà generale che il controllo sia effettuato da un
+organo di controllo indipendente dalle parti contraenti. L’articolo 6 della legge
+federale del 28 settembre 195619 concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro è applicabile per analogia.
+Art. 48e20
+
+Obbligo di rendere conto e di presentare un rapporto
+(art. 20 LC)
+
+1 Gli organi paritetici sono tenuti a informare in qualsiasi momento l’autorità di
+
+vigilanza, ossia il Seco, riguardo alla situazione in materia di perfezionamento dei
+lavoratori forniti a prestito, all’applicazione di un piano di pensionamento anticipato
+a tali lavoratori nonché alle pene convenzionali inflitte e alle spese di controllo
+addossate ai prestatori responsabili. Ogni anno presentano un rapporto al Seco.
+2 Le associazioni del settore interinale interessate da tali disciplinamenti sono auto-
+
+rizzate a consultare detti rapporti.
 Art. 49
 
 Periodo di disdetta
@@ -1145,6 +1242,18 @@ Contratto di fornitura di personale a prestito
 
 Il contratto di lavoro deve essere generalmente concluso prima dell’entrata in funzione, a meno che l’urgenza della situazione non permetta più di concludere un contratto scritto. In simili casi il contratto dovrà essere redatto per iscritto nel più breve
 tempo possibile.
+
+19
+20
+
+RS 221.215.311
+Introdotto dal n.1 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+
+17
+
+823.111
+
+Mercato del lavoro e occasioni di lavoro
 
 Capitolo 3: Servizio pubblico di collocamento
 Art. 51
@@ -1165,12 +1274,7 @@ Art. 52
 Consulenza delle persone in cerca d’impiego
 (art. 24 LC)
 
-I servizi pubblici competenti si assicurano che, in caso di necessità:16
-
-16
-
-16
-
+I servizi pubblici competenti si assicurano che, in caso di necessità:21
 a.
 
 si accertino le attitudini e le inclinazioni delle persone in cerca d’impiego;
@@ -1179,14 +1283,7 @@ b.
 
 si informino le persone in cerca d’impiego in merito alle possibilità di perfezionamento e di riqualificazione.
 
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-
-Collocamento e personale a prestito – O
-
 Art. 53
-
-823.111
 
 Obbligo dei datori di lavoro di annunciare i licenziamenti
 e le chiusure d’impresa
@@ -1198,10 +1295,17 @@ che riguardano almeno dieci lavoratori.
 2 Laddove la dimensione e le strutture del mercato del lavoro locale lo richiedano, i
 
 Cantoni possono diminuire a sei il numero dei lavoratori per cui è richiesto l’obbligo
-di annunciare i licenziamenti o le chiusure d’impresa.17
+di annunciare i licenziamenti o le chiusure d’impresa.22
 3 Il datore di lavoro sottoposto a tale obbligo deve comunicare al servizio pubblico
 
 competente le seguenti indicazioni:
+
+21
+22
+23
+
+18
+
 a.
 
 il numero, il sesso e l’origine (svizzera o estera) dei lavoratori interessati;
@@ -1217,20 +1321,32 @@ il settore al quale appartiene l’impresa che licenzia i lavoratori;
 d.
 
 il momento a partire dal quale entra in vigore la disdetta (mese di riferimento
-o data ulteriore).18
+o data ulteriore).23
+
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+
+Collocamento e personale a prestito – O
 
 Art. 54
+
+823.111
 
 Formazione
 (art. 31 capoverso 4 LC)
 
 1 I corsi di formazione e di perfezionamento sovvenzionati dal Seco e destinati al
+
 personale delle autorità preposte al mercato del lavoro, nei limiti del possibile, sono
 aperti anche ai collocatori privati e ai prestatori.
 2 Il Seco può finanziare in parte o interamente questi corsi. Le spese per i progetti
 
 sono pure computabili come spese di corso.
-Art. 5519
+Art. 5524
 
 Collaborazione con i collocatori privati
 (art. 35a cpv. 2 LC)
@@ -1246,12 +1362,29 @@ con altri servizi pubblici
 1 Tutti i servizi pubblici attivi nell’ambito del collocamento coordinano le loro atti-
 
 vità con quelle delle autorità preposte al mercato del lavoro. In particolare, essi
-fanno in modo di iscrivere anche presso il servizio pubblico competente, come per-
+fanno in modo di iscrivere anche presso il servizio pubblico competente, come persone in cerca d’impiego, tutti i disoccupati atti al collocamento e che desiderano
+essere collocati.25
+2 Il servizio pubblico competente stabilisce, in collaborazione con gli altri servizi
+pubblici interessati, se il disoccupato è collocabile. I conflitti relativi alla competenza delle autorità preposte al mercato del lavoro o degli organi dell’assicurazione
+invalidità sono sottoposti per decisione ai competenti uffici federali.26
+3 I servizi pubblici cantonali che si occupano di collocamento organizzano la propria
 
-17
-18
-19
+collaborazione d’intesa con i competenti uffici federali.
+Art. 5727
 
+Comunicazione di dati
+(art. 34a LC)
+
+Le autorità preposte al mercato del lavoro possono comunicare alle persone in cerca
+di lavoro i posti vacanti annunciati dai datori di lavoro anche senza l’espresso consenso di questi ultimi.
+
+24
+25
+26
+27
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2903).
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
 (RU 1999 2711).
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
@@ -1259,28 +1392,12 @@ Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 199
 Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2903).
 
-17
+19
 
 823.111
+Art. 57a28
 
 Mercato del lavoro e occasioni di lavoro
-
-sone in cerca d’impiego, tutti i disoccupati atti al collocamento e che desiderano
-essere collocati.20
-2 Il servizio pubblico competente stabilisce, in collaborazione con gli altri servizi
-pubblici interessati, se il disoccupato è collocabile. I conflitti relativi alla competenza delle autorità preposte al mercato del lavoro o degli organi dell’assicurazione
-invalidità sono sottoposti per decisione ai competenti uffici federali.21
-3 I servizi pubblici cantonali che si occupano di collocamento organizzano la propria
-
-collaborazione d’intesa con i competenti uffici federali.
-Art. 5722
-
-Comunicazione di dati
-(art. 34a LC)
-
-Le autorità preposte al mercato del lavoro possono comunicare alle persone in cerca
-di lavoro i posti vacanti annunciati dai datori di lavoro anche senza l’espresso consenso di questi ultimi.
-Art. 57a23
 
 Spese di comunicazione e di pubblicazione dei dati
 (art. 34a LC)
@@ -1288,7 +1405,7 @@ Spese di comunicazione e di pubblicazione dei dati
 1 Nei casi di cui all’articolo 34a capoverso 4 LC, è riscosso un emolumento se la
 
 comunicazione dei dati richiede numerose copie o altre riproduzioni o ricerche particolari. L’ammontare dell’emolumento corrisponde agli importi fissati negli articoli
-14 e 16 dell’ordinanza del 10 settembre 196924 sulle tasse e spese nella procedura
+14 e 16 dell’ordinanza del 10 settembre 196929 sulle tasse e spese nella procedura
 amministrativa.
 2 Per le pubblicazioni di cui all’articolo 34a capoverso 3 LC, è riscosso un emolu-
 
@@ -1296,7 +1413,7 @@ mento a copertura delle spese.
 3 L’emolumento può essere ridotto o condonato in caso di indigenza dell’assogget-
 
 tato o per altri gravi motivi.
-Art. 5825
+Art. 5830
 
 Diritto della persona interessata a essere informata
 (art. 34a, 34b e 35 LC)
@@ -1304,29 +1421,6 @@ Diritto della persona interessata a essere informata
 1 Le persone in cerca di lavoro e i datori di lavoro che si annunciano alle autorità
 
 preposte al mercato del lavoro sono informati su:
-
-20
-21
-22
-23
-24
-25
-
-18
-
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2903).
-Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
-RS 172.041.0
-Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2903).
-
-Collocamento e personale a prestito – O
-
 a.
 
 lo scopo dei sistemi d’informazione,
@@ -1338,8 +1432,6 @@ i dati trattati e i loro destinatari regolari,
 c.
 
 i loro diritti.
-
-823.111
 
 2 La persona interessata può esigere dai servizi che trattano i dati che:
 
@@ -1374,7 +1466,23 @@ allestiscono la statistica prevista nell’articolo 53.
 2 Gli uffici del lavoro trasmettono i risultati delle loro rilevazioni al Seco, il quale si
 
 assicura che tale operazione avvenga in modo uniforme e pubblica i risultati.
-Art. 59a26
+
+28
+29
+30
+
+20
+
+Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
+RS 172.041.0
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2903).
+
+Collocamento e personale a prestito – O
+
+Art. 59a31
+
+823.111
 
 Elenco delle imprese private di collocamento e di fornitura
 di personale a prestito autorizzate
@@ -1399,18 +1507,7 @@ ogni anno sul collocamento privato e sulla fornitura di personale a prestito.
 
 2 Il Seco pubblica direttive riguardanti la presentazione di questi rapporti.
 
-26
-
-Introdotto dal n. I dell’O del 20 ott. 1999 (RU 1999 2711). Nuovo testo giusta il n. I
-dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
-
-19
-
-823.111
-
-Mercato del lavoro e occasioni di lavoro
-
-Art. 6127
+Art. 6132
 
 Capitolo 4: Disposizioni finali
 Art. 62
@@ -1427,15 +1524,15 @@ Abrogazione del diritto previgente
 Sono abrogati:
 a.
 
-l’ordinanza d’esecuzione I del 21 dicembre 195128 della legge federale concernente il servizio di collocamento;
+l’ordinanza d’esecuzione I del 21 dicembre 195133 della legge federale concernente il servizio di collocamento;
 
 b.
 
-l’ordinanza d’esecuzione II del 6 novembre 195929 della legge federale concernente il servizio di collocamento;
+l’ordinanza d’esecuzione II del 6 novembre 195934 della legge federale concernente il servizio di collocamento;
 
 c.
 
-il regolamento d’esecuzione del 10 luglio 188830 per la legge federale sulle
+il regolamento d’esecuzione del 10 luglio 188835 per la legge federale sulle
 operazioni delle agenzie d’emigrazione.
 
 Art. 64
@@ -1443,15 +1540,23 @@ Art. 64
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1991.
+31
+32
+33
+34
+35
 
-27
-28
-29
-30
-
-20
-
-Abrogato dal n. I dell'O del 9 dic. 2005, con effetto dal 15 gen. 2006 (RU 2006 5).
+Introdotto dal n. I dell’O del 20 ott. 1999 (RU 1999 2711). Nuovo testo giusta il n. I
+dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
+Abrogato dal n. I dell’O del 9 dic. 2005, con effetto dal 15 gen. 2006 (RU 2006 5).
 [RU 1951 1257]
 [RU 1959 1013]
 [CS 10 237]
+
+21
+
+823.111
+
+22
+
+Mercato del lavoro e occasioni di lavoro
