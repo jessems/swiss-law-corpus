@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 13 décembre 2005)
+du 25 novembre 1998 (Etat le 4 avril 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43 et 47 de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -51,9 +51,9 @@ Planification des affaires
 1 La planification des affaires vise à assurer que les affaires sont traitées au Conseil
 
 fédéral en tenant compte de leur importance et de leur urgence.
-2 Le président de la Confédération détermine avec la Chancellerie fédérale et les
+2 Le président de la Confédération détermine avec la Chancellerie fédérale et les dé-
 
-départements les affaires les plus importantes et les priorités pour un trimestre ou un
+partements les affaires les plus importantes et les priorités pour un trimestre ou un
 semestre.
 
 RO 1999 1258
@@ -84,8 +84,7 @@ l’entremise de la Chancellerie fédérale ou du département ayant le lien le 
 avec l’affaire traitée.
 4 Le Conseil fédéral conduit des discussions approfondies, notamment sur les affai-
 
-res d’importance primordiale. S’il y a lieu, il prend des décisions préliminaires,
-détermine les éléments principaux de la solution et donne des instructions en vue du
+res d’importance primordiale. S’il y a lieu, il prend des décisions préliminaires, détermine les éléments principaux de la solution et donne des instructions en vue du
 traitement de l’affaire au département responsable ou à la Chancellerie fédérale.
 5 Les départements et la Chancellerie fédérale peuvent en tout temps et sans faire de
 
@@ -97,9 +96,8 @@ Consultation des offices
 
 1 Lors de la préparation de propositions, l’office responsable invite les unités admi-
 
-nistratives concernées à donner leur avis dans un délai approprié. Dans des cas
-exceptionnels, dûment motivés, il est possible de renoncer à consulter les offices ou
-de n’en consulter qu’un nombre restreint.
+nistratives concernées à donner leur avis dans un délai approprié. Dans des cas exceptionnels, dûment motivés, il est possible de renoncer à consulter les offices ou de
+n’en consulter qu’un nombre restreint.
 2 Les divergences doivent être éliminées dans la mesure du possible au cours de la
 
 consultation des offices; le département responsable fait rapport au Conseil fédéral à
@@ -178,9 +176,9 @@ les offices et leurs subdivisions;
 
 e.
 
-les commissions à pouvoir décisionnel (à l’exclusion des commissions de
-recours visées aux art. 71a à 71d de la LF du 20 déc. 1968 sur la procédure
-administrative4 et par l’O du 3 fév. 1993 concernant l’organisation et la procédure des commissions fédérales de recours et d’arbitrage5), ainsi que
+les commissions à pouvoir décisionnel (à l’exclusion des commissions de recours visées aux art. 71a à 71d de la LF du 20 déc. 1968 sur la procédure
+administrative, PA4 et par l’O du 3 fév. 1993 concernant l’organisation et la
+procédure des commissions fédérales de recours et d’arbitrage5), ainsi que
 d’autres unités rattachées administrativement;
 
 f.
@@ -273,8 +271,7 @@ Art. 11
 Principes régissant l’activité administrative
 (art. 3 LOGA)
 
-L’administration fédérale agit en se fondant sur le droit fédéral ainsi que sur les
-objectifs et les priorités fixés par le Conseil fédéral. Elle observe en particulier les
+L’administration fédérale agit en se fondant sur le droit fédéral ainsi que sur les objectifs et les priorités fixés par le Conseil fédéral. Elle observe en particulier les
 principes suivants:
 a.
 
@@ -303,8 +300,7 @@ elle négocie les objectifs et les résultats à atteindre;
 
 b.
 
-elle procède périodiquement à une appréciation des prestations des unités
-administratives et des collaborateurs;
+elle procède périodiquement à une appréciation des prestations des unités administratives et des collaborateurs;
 
 c.
 
@@ -363,9 +359,9 @@ Collaboration entre les unités administratives
 1 Les unités administratives sont tenues de collaborer. Elles s’entraident et s’in-
 
 forment mutuellement.
-2 Elles coordonnent leurs activités et s’assurent que celles-ci concordent avec la
+2 Elles coordonnent leurs activités et s’assurent que celles-ci concordent avec la po-
 
-politique générale du Conseil fédéral.
+litique générale du Conseil fédéral.
 3 Elles donnent aux autres unités administratives les renseignements nécessaires à
 
 l’exécution de leurs tâches légales.
@@ -383,8 +379,7 @@ bation. En règle générale, elles donnent leur avis par écrit.
 3 Si une approbation est nécessaire, les divergences doivent être éliminées par les
 
 unités administratives concernées. Exceptionnellement, celles-ci peuvent demander
-que les divergences soient tranchées par les unités administratives qui leur sont
-directement supérieures.
+que les divergences soient tranchées par les unités administratives qui leur sont directement supérieures.
 Art. 16
 
 Conférence des secrétaires généraux
@@ -520,8 +515,7 @@ Enregistrement de l’activité de l’administration
 
 1 Les unités administratives consignent leurs activités en assurant la gestion systé-
 
-matique des dossiers. A cet effet, elles prennent les mesures organisationnelles,
-administratives et techniques nécessaires à la constitution et à la gestion des documents.
+matique des dossiers. A cet effet, elles prennent les mesures organisationnelles, administratives et techniques nécessaires à la constitution et à la gestion des documents.
 2 Les Archives fédérales coordonnent et contrôlent la gestion des dossiers et assis-
 
 tent les unités administratives à cet effet.
@@ -614,9 +608,9 @@ b.
 
 à procéder à un examen périodique de secteurs déterminés.
 
-2 En règle générale, le contrôle d’une unité administrative est confié à un organe
+2 En règle générale, le contrôle d’une unité administrative est confié à un organe in-
 
-indépendant de celle-ci.
+dépendant de celle-ci.
 Art. 2615
 
 Contrôle exercé par le Conseil fédéral
@@ -713,12 +707,11 @@ qui ne mènent pas, en parallèle, dans la même affaire, une enquête disciplin
 
 Ces personnes agissent pour le compte de l’autorité qui a ordonné l’ouverture de
 l’enquête.
-3 L’organe chargé de l’enquête peut, dans les limites de son mandat, édicter des
+3 L’organe chargé de l’enquête peut, dans les limites de son mandat, édicter des di-
 
-directives; il ne peut pas édicter de décision.
-4 Les dispositions sur la récusation de l’art. 10 de la loi du 20 décembre 1968 sur la
+rectives; il ne peut pas édicter de décision.
+4 Les dispositions sur la récusation de l’art. 10 PA19 sont applicables par analogie.
 
-procédure administrative19 sont applicables par analogie.
 Art. 27e
 
 Mandat
@@ -752,6 +745,7 @@ les indemnités versées à l’organe chargé de l’enquête;
 f.
 
 les moyens auxiliaires mis à la disposition de l’organe chargé de l’enquête;
+
 RS 172.021
 
 11
@@ -791,8 +785,8 @@ Exécution de l’enquête
 
 1 Pour constater les faits, l’organe chargé de l’enquête procède à l’administration des
 
-preuves conformément à l’art. 12 de la loi fédérale du 20 décembre 1968 sur la procédure administrative20. L’audition de témoins n’est pas reconnue dans les enquêtes
-administratives.
+preuves conformément à l’art. 12 PA20. L’audition de témoins n’est pas reconnue
+dans les enquêtes administratives.
 2 Les autorités et les employés de la Confédération touchés par une enquête admi-
 
 nistrative sont tenus de collaborer à la constatation des faits.
@@ -802,11 +796,9 @@ fonction à d’autres départements ou à la Chancellerie fédérale, l’organ
 l’enquête requiert au préalable l’accord du chef du département concerné ou du
 chancelier de la Confédération. Dans les autres cas, l’art. 14 est applicable.
 4 Les autorités et les personnes touchées par une enquête administrative peuvent
-consulter toutes les pièces qui les concernent et s’exprimer (art. 26 à 28 de la loi sur
-la procédure administrative).
-5 Elles ont le droit d’être entendues (art. 29 à 33 de la loi sur la procédure adminis-
+consulter toutes les pièces qui les concernent et s’exprimer (art. 26 à 28 PA).
+5 Elles ont le droit d’être entendues (art. 29 à 33 PA).
 
-trative).
 Art. 27h
 
 Interrogatoires
@@ -925,11 +917,9 @@ d.22
 
 le recours des groupements et des offices à des consultants externes.
 
-2 Les
+2 Les départements responsables ou la Chancellerie fédérale peuvent arrêter un rè-
 
-départements responsables ou la Chancellerie fédérale peuvent arrêter un
-règlement d’organisation commun pour les tâches interdépartementales.
-
+glement d’organisation commun pour les tâches interdépartementales.
 3 Les règlements d’organisation sont publics, mais ils ne sont pas publiés dans le
 
 Recueil officiel du droit fédéral.
@@ -1019,8 +1009,7 @@ des tribunaux internationaux25
 Art. 31
 1 Dans leur domaine, les départements et la Chancellerie fédérale décident des auto-
 
-risations de procéder pour un Etat étranger à des actes qui relèvent des pouvoirs
-publics, prévues à l’art. 271, ch. 1, du code pénal26 (CP).
+risations de procéder pour un Etat étranger à des actes qui relèvent des pouvoirs publics, prévues à l’art. 271, ch. 1, du code pénal26 (CP).
 1bis Les autorisations selon l’art. 22 de l’arrêté fédéral du 21 décembre 1995 relatif à
 la coopération avec les tribunaux internationaux chargés de poursuivre les violations
 graves du droit international humanitaire27 sont octroyées par l’Office fédéral de la
@@ -1066,10 +1055,9 @@ Gestion par mandats de prestations et enveloppes budgétaires (GMEB)
 (art. 44 LOGA)
 
 Art. 33
-1 Les
+1 Les conditions-cadres minimales suivantes sont applicables aux unités GMEB vi-
 
-conditions-cadres minimales suivantes sont applicables aux unités GMEB
-visées à l’art. 7, al. 3:
+sées à l’art. 7, al. 3:
 a.
 
 se fondant sur le mandat de prestations du Conseil fédéral, le département
@@ -1176,7 +1164,8 @@ suisse des produits pharmaceutiques (RS 812.216), le ch. II des O du 10 avril 20
 à l’O du 19 nov. 2003 sur le domaine des EPF ( RS 414.110.3), le ch. II de l’O
 du 18 août 2004 (RO 2004 4123), le ch. 7 de l’annexe à l’O du 3 nov. 2004
 (RO 2004 4813), le ch. II 1 de l’O du 10 déc. 2004 (RO 2004 5257), le ch. 2 de l’annexe à
-l’O du 27 avril 2005 (RO 2005 2885) et le ch. II 1 de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 5441).
+l’O du 27 avril 2005 (RO 2005 2885), ch. II 1 de l’O du 26 oct. 2005 (RO 2005 5441) et
+le ch. III 1 de l'O du 10 mars 2006 (RO 2006 1089).
 
 Organisation du gouvernement et de l'administration - O
 
@@ -1342,10 +1331,10 @@ Office fédéral des migrations (ODM)
 Bundesamt für Migration (BFM)
 Ufficio federale della migrazione (UFM)
 Uffizi federal da migraziun (UFM)
-Office fédéral de métrologie et d’accréditation
-Bundesamt für Metrologie und Akkreditierung
-Ufficio federale di metrologia e di accreditamento
-Uffizi federal da metrologia e d’accreditaziun
+Office fédéral de métrologie (METAS)
+Bundesamt für Metrologie (METAS)
+Ufficio federale di metrologia (METAS)
+Uffizi federal da metrologia (METAS)
 2. Unités de l’administration fédérale décentralisée:
 En font notamment partie les unités suivantes:
 Institut suisse de droit comparé

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 13 dicembre 2005)
+del 25 novembre 1998 (Stato 4 aprile 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge del 21 marzo 19971 sull’organizzazione del
@@ -177,7 +177,7 @@ gli uffici, nonché le loro ulteriori suddivisioni;
 e.
 
 le commissioni di autorità (senza le commissioni di ricorso secondo gli articoli 71a a 71d della LF del 20 dic. 19684 sulla procedura amministrativa,
-rispettivamente l’O del 3 feb. 19935 concernente l’organizzazione e la
+PA, rispettivamente l’O del 3 feb. 19935 concernente l’organizzazione e la
 procedura delle commissioni federali di ricorso e d’arbitrato), nonché altre
 unità amministrativamente aggregate;
 
@@ -685,10 +685,9 @@ Queste agiscono in veste di mandatari dell’autorità che ordina l’inchiesta.
 3 L’organo d’inchiesta può, nei limiti del suo mandato, emanare le necessarie istru-
 
 zioni ma non decisioni formali.
-4 Le disposizioni concernenti la ricusazione di cui all’articolo 10 della legge federale
+4 Le disposizioni concernenti la ricusazione di cui all’articolo 10 PA20 sono applica-
 
-del 20 dicembre 196820 sulla procedura amministrativa (PA) sono applicabili per
-analogia.
+bili per analogia.
 Art. 27e
 
 Mandato d’inchiesta
@@ -741,7 +740,9 @@ Apertura
 1 L’autorità che ordina l’inchiesta ne notifica l’apertura nonché il motivo che l’ha
 
 originata, lo scopo e l’organo d’inchiesta alle unità amministrative interessate.
+2 Essa emana le necessarie istruzioni concernenti i diritti d’ispezione e di accesso
 
+degli organi d’inchiesta nonché l’obbligo di informare gli impiegati interessati.
 20
 
 RS 172.021
@@ -749,13 +750,9 @@ RS 172.021
 11
 
 172.010.1
+Art. 27g
 
 Organizzazione dell’Amministrazione federale
-
-2 Essa emana le necessarie istruzioni concernenti i diritti d’ispezione e di accesso
-
-degli organi d’inchiesta nonché l’obbligo di informare gli impiegati interessati.
-Art. 27g
 
 Esecuzione
 
@@ -812,6 +809,10 @@ proposte sul seguito del procedimento.
 3 L’autorità che ordina l’inchiesta informa del risultato le autorità e le persone coin-
 
 volte nell’inchiesta amministrativa.
+4 L’autorità che ordina l’inchiesta decide in merito alle conseguenze dell’inchiesta
+
+amministrativa.
+
 21
 22
 
@@ -824,9 +825,6 @@ Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
-4 L’autorità che ordina l’inchiesta decide in merito alle conseguenze dell’inchiesta
-
-amministrativa.
 5 I risultati di un’inchiesta amministrativa possono essere motivo per l’apertura di
 
 altri procedimenti, segnatamente di diritto del personale.
@@ -882,17 +880,7 @@ celleria federale possono emanare un regolamento interno comune.
 3 I regolamenti interni sono accessibili al pubblico; non sono però pubblicati nella
 
 Raccolta ufficiale delle leggi federali.
-
-23
-
-Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
-
-13
-
-172.010.1
 Art. 30
-
-Organizzazione dell’Amministrazione federale
 
 Istruzioni e documenti ausiliari
 
@@ -901,6 +889,15 @@ Istruzioni e documenti ausiliari
 timenti o la Cancelleria federale provvedono con istruzioni e documenti ausiliari al
 buon funzionamento dell’Amministrazione.
 2 Le istruzioni e i documenti ausiliari disciplinano segnatamente:
+23
+
+Introdotta dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 2827).
+
+13
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 a.
 
@@ -964,10 +961,16 @@ Art. 31
 
 autorizzazioni secondo l’articolo 271 numero 1 del Codice penale27 a compiere atti
 per conto di uno Stato estero.
+1bis L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai
+sensi dell’articolo 22 del Decreto federale del 21 dicembre 199528 concernente la
+cooperazione con i tribunali internazionali incaricati del perseguimento penale delle
+violazioni gravi del diritto internazionale umanitario.29
 24
 25
 26
 27
+28
+29
 
 14
 
@@ -977,15 +980,14 @@ sulla consultazione (RS 172.061.1).
 Nuovo testo giusta il n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
 RS 311.0
+RS 351.20
+Introdotto dal n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
+(RU 2004 433).
 
 Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
-1bis L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai
-sensi dell’articolo 22 del Decreto federale del 21 dicembre 199528 concernente la
-cooperazione con i tribunali internazionali incaricati del perseguimento penale delle
-violazioni gravi del diritto internazionale umanitario.29
 2 Casi di importanza fondamentale, politica o di altro genere vanno sottoposti al
 
 Consiglio federale.
@@ -1027,15 +1029,13 @@ favore di altre unità amministrative sono conteggiate pro forma o effettivament
 amministrative. Le controversie risultanti da questi accordi vengono appianate dal
 dipartimento responsabile della questione dopo aver sentito gli altri dipartimenti
 interessati. È fatta salva la decisione del Consiglio federale.
+4 Queste disposizioni vengono riesaminate al più tardi in base al rapporto di valuta-
 
-28
-29
+zione secondo l’articolo 65 LOGA.
+
 30
 31
 
-RS 351.20
-Introdotto dal n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
-(RU 2004 433).
 Nuovo testo giusta il n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
 Abrogato dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
@@ -1045,10 +1045,6 @@ Abrogato dal n. I dell’O del 21 ago. 2002 (RU 2002 2827).
 172.010.1
 
 Organizzazione dell’Amministrazione federale
-
-4 Queste disposizioni vengono riesaminate al più tardi in base al rapporto di valuta-
-
-zione secondo l’articolo 65 LOGA.
 
 Sezione 5: Diritto previgente: abrogazione
 Art. 34
@@ -1111,8 +1107,9 @@ sull’Organizzazione del DDPS (RS 172.214.1), dall’art. 2 dell’O del 19 dic
 (RU 2004 301), dal n. II 1 dell’all. all’O del 19 nov. 2003 sul settore dei PF
 (RS 414.110.3), dal n. II dell’O del 18 ago. 2004 (RU 2004 4123), dal n. 7 dell’all. all’O
 del 3 nov. 2004 (RU 2004 4813), dal n. II 1 dell’O del 10 dic. 2004 (RU 2004 5257), dal
-n. 2 dell’all. all’O del 27 apr. 2005 (RU 2005 2885) e dal n. II 1 dell’O del 26 ott. 2005,
-in vigore dal 1° gen. 2006 (RU 2005 5441).
+n. 2 dell’all. all’O del 27 apr. 2005 (RU 2005 2885), dal n. II 1 dell’O del 26 ott. 2005,
+in vigore dal 1° gen. 2006 (RU 2005 5441) e dal n. III 1 dell’O del 10 mar. 2006
+(RU 2006 1089).
 
 17
 
@@ -1279,10 +1276,10 @@ Ufficio federale della migrazione (UFM)
 Bundesamt für Migration (BFM)
 Office fédéral des migrations (ODM)
 Uffizi federal da migraziun (UFM)
-Ufficio federale di metrologia e di accreditamento
-Bundesamt für Metrologie und Akkreditierung
-Office fédéral de métrologie et d’accréditation
-Uffizi federal da metrologia e d’accreditaziun
+Ufficio federale di metrologia (METAS)
+Bundesamt für Metrologie (METAS)
+Office fédéral de métrologie (METAS)
+Uffizi federal da metrologia (METAS)
 2. Unità dell’Amministrazione federale decentralizzata:
 Ne fanno parte segnatamente:
 Ministero pubblico della Confederazione
