@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordonnance du 11 août 1999 sur l'exécution du renvoi et de l'expulsion d'étrangers (OERE)"
 short: "OERE"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20040401-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-357-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,53 +14,53 @@ format: "pdf"
 Ordonnance
 sur l’exécution du renvoi et de l’expulsion d’étrangers
 (OERE)
-du 11 août 1999 (Etat le 6 avril 2004)
+du 11 août 1999 (Etat le 28 mars 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 14f, 22a et 25, al. 1, de la loi fédérale du 26 mars 1931 sur le séjour
 et l’établissement des étrangers (LSEE)1,
-vu les art. 96 et 119 de la loi du 26 juin 1998 sur l’asile (LAsi)2,3
+vu les art. 96 et 119 de la loi du 26 juin 1998 sur l’asile (LAsi)2,
+vu l’art. 48a, al. 1, de la loi du 21 mars 1997 sur l’organisation
+du gouvernement et de l’administration (LOGA)3,4
 arrête:
 
-Section 1:
-Art. 1
+Section 1
+Art. 16
 
-Aide à l’exécution des renvois
+Aide à l’exécution des renvois5
+Disposition générale
+(art. 22a7)
 
-(art. 22a)4
+L’Office fédéral des migrations (office fédéral) assiste les cantons dans le domaine
+de l’exécution.
+Art. 28
 
-Division spécialisée chargée des rapatriements
-
-1 Le Département fédéral de justice et police institue une division spécialisée chargée
-
-des rapatriements (division). Elle est subordonnée à l’Office fédéral des réfugiés (office fédéral).
-2 Dans le cadre des relations avec les représentations diplomatiques ou consulaires
-
-des Etats d’origine ou de provenance des étrangers frappés d’une décision de renvoi
-ou d’expulsion, la division exécute en son nom les tâches légales qui lui sont dévolues.
-Art. 2
-
-Missions de la division
+Assistance en matière d’exécution
 (art. 22a, let. a)
 
-1 A la demande de la police cantonale des étrangers compétente, la division se
+1 A la demande de la police cantonale des étrangers compétente, l’office fédéral se
 
 charge d’obtenir des documents de voyage pour les étrangers frappés d’une décision
 de renvoi ou d’expulsion.
-2 Elle est l’interlocuteur des autorités des pays d’origine, en particulier des repré-
-
-sentations diplomatiques ou consulaires des Etats d’origine ou de provenance des
-étrangers frappés d’une décision de renvoi ou d’expulsion, pour autant que d’autres
-dispositions n’aient pas été prises dans le cadre d’un accord de réadmission ou
-d’entente avec les cantons.
 
 RO 1999 2254
 RS 142.20
 RS 142.31
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1649).
-Les références citées au-dessous des titres médians renvoient aux articles correspondants
-de la LSEE.
-
+RS 172.010
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+5
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+6
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+7
+Sauf mention contraire, les références figurant au-dessous des titres médians renvoient
+aux articles correspondants de la LSEE.
+8
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
 1
 2
 3
@@ -69,18 +69,25 @@ de la LSEE.
 1
 
 142.281
-Art. 3
 
 Droit de cité. Etablissement. Séjour
 
+2 Il est l’interlocuteur des autorités des pays d’origine, en particulier des représenta-
+
+tions diplomatiques ou consulaires des Etats d’origine ou de provenance des étrangers frappés d’une décision de renvoi ou d’expulsion, pour autant que d’autres
+dispositions n’aient pas été prises dans le cadre d’un accord de réadmission ou après
+entente avec les cantons.
+Art. 39
+
 Etablissement de l’identité et de la nationalité
 
-1 Dans le cadre de son intervention visant à obtenir des documents de voyage, la di-
+1 Dans le cadre de son intervention visant à obtenir des documents de voyage,
 
-vision vérifie l’identité et la nationalité des étrangers frappés d’une décision de renvoi ou d’expulsion.
-2 A cet effet, elle peut notamment procéder à des entretiens, présenter l’intéressé à la
+l’office fédéral vérifie l’identité et la nationalité des étrangers frappés d’une décision
+de renvoi ou d’expulsion.
+2 A cet effet, il peut notamment mener des entretiens, présenter l’intéressé à la
 
-représentation de son pays d’origine et effectuer des analyses linguistiques ou textuelles. Elle communique le résultat de ses investigations au canton.
+représentation de son pays d’origine et effectuer des analyses linguistiques ou textuelles. Il communique le résultat de ses investigations au canton.
 Art. 4
 
 Prise de contact avec les autorités de l’Etat d’origine
@@ -111,81 +118,116 @@ est accordée, d’autres prises de contact avec les autorités de l’Etat d’
 ou de provenance sont suspendues.
 
 2 Si une voie de droit extraordinaire ou un moyen de recours ont été utilisés en ce qui
+
 concerne la qualité de réfugié et que l’autorité compétente ne suspend pas
 l’exécution du renvoi, les contacts déjà engagés avec les autorités de l’Etat d’origine
 ou de provenance peuvent être poursuivis.
 
-Art. 5
+9
+
+2
+
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+
+Exécution du renvoi et de l'expulsion des étrangers
+
+Art. 4a10
+
+142.281
+
+Conventions avec des autorités étrangères
+(art. 48a LOGA)
+
+Jusqu’à la conclusion d’un accord de réadmission au sens de l’art. 25b, al. 1, LSEE,
+le Département fédéral de justice et police peut, en accord avec le Département
+fédéral des affaires étrangères (DFAE), conclure avec des autorités étrangères des
+conventions réglant les questions organisationnelles relatives au retour des étrangers
+dans leur pays d’origine, à l’aide au retour et à la réintégration.
+Art. 511
 
 Organisation des départs
 (art. 22a, let. b)
 
-1 Pour organiser les départs, la division peut collaborer avec le Service Voyages et
+1 Pour organiser les départs, l’office fédéral peut collaborer avec le Service Voyages
 
-transports du Département fédéral des affaires étrangères (DFAE), ainsi qu’avec des
-compagnies aériennes ou des agences de voyage privées.
-2 S’agissant des retours effectués par avion, la division peut se charger notamment
+et transports du DFAE, ainsi qu’avec des compagnies aériennes ou des agences de
+voyage privées.
+2 S’agissant des retours par avion, l’office fédéral peut se charger notamment de
 
-de réserver les billets et de fixer les itinéraires.
-3 La division peut organiser des vols spéciaux et, d’entente avec des Etats tiers, des
+réserver les billets et de fixer les itinéraires.
+3 L’office fédéral peut organiser des vols spéciaux et, en accord avec des Etats tiers,
 
-vols internationaux à destination des Etats d’origine ou de provenance des étrangers
-frappés d’une décision de renvoi ou d’expulsion. Elle assure, en même temps, la coordination entre les cantons concernés.
-
-2
-
-Exécution du renvoi et de l'expulsion des étrangers
-
-Art. 6
-
-142.281
+des vols internationaux à destination des Etats d’origine ou de provenance des étrangers frappés d’une décision de renvoi ou d’expulsion. Il assure, en même temps, la
+coordination entre les cantons concernés.
+Art. 612
 
 Collaboration avec le DFAE
 (art. 22a, let. c)
 
-1 La division entretient avec le DFAE et les organisations internationales un échange
+1 L’office fédéral entretient avec le DFAE et les organisations internationales un
 
-d’informations permanent sur:
+échange d’informations permanent sur:
 a.
 
 l’obtention des documents;
 
 b.
 
-l’organisation des départs ou des retours;
+l’organisation des départs et des retours;
 
 c.
 
 la sécurité des escortes officielles.
 
-2 La division peut demander au DFAE d’intervenir directement auprès des Etats
+2 L’office fédéral peut demander au DFAE d’intervenir directement auprès des Etats
 
 d’origine ou de provenance des étrangers frappés d’une décision de renvoi ou
-d’expulsion ou encore auprès des représentations diplomatiques ou consulaires.
-Art. 7
+d’expulsion, ou encore auprès des représentations diplomatiques ou consulaires.
+Art. 713
 
 Documentation sur l’exécution des renvois et perfectionnement
 
-1 La division établit et met à jour une documentation informatisée sur les principaux
+1 L’office fédéral établit et met à jour une documentation informatisée sur les princi-
 
-Etats d’origine ou de provenance. Cette documentation comprend toutes les informations requises pour l’exécution des renvois ou des expulsions, notamment des
-renseignements sur l’obtention des documents de voyage, l’organisation des voyages
-et la sécurité.
-2 La
+paux Etats d’origine ou de provenance. Cette documentation comprend toutes les
+informations requises pour l’exécution des renvois ou des expulsions, notamment
+10
+11
+12
+13
 
-division entretient avec les autorités cantonales compétentes un échange
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+
+3
+
+142.281
+
+Droit de cité. Etablissement. Séjour
+
+des renseignements sur l’obtention des documents de voyage, l’organisation des
+voyages et la sécurité.
+2 L’office fédéral entretient avec les autorités cantonales compétentes un échange
+
 d’informations permanent sur les questions relevant de l’exécution des renvois et des
 expulsions et organise notamment des cours de perfectionnement et des séances
 d’information.
-Art. 8
+Art. 814
 
 Entraide administrative des cantons
 
 Lorsqu’il s’agit notamment de présenter des étrangers frappés d’une décision de
 renvoi ou d’expulsion aux représentations diplomatiques ou consulaires des Etats
-d’origine ou de provenance, de procéder à des entretiens dans le but d’établir leur
-identité et leur nationalité ou de les conduire aux aéroports, les cantons garantissent
-à la division l’entraide administrative requise.
+d’origine ou de provenance, mener à des entretiens dans le but d’établir leur identité
+et leur nationalité ou de les conduire aux aéroports, les cantons garantissent à l’office
+fédéral l’entraide administrative requise.
 Art. 9
 
 Etablissement d’un document de voyage supplétif
@@ -200,34 +242,48 @@ Art. 10
 Suspension et fin de l’aide à l’exécution des renvois
 ou des expulsions
 
-1 La division suspend l’aide à l’exécution des renvois ou des expulsions aussi long-
+1 L’office fédéral suspend l’aide à l’exécution des renvois ou des expulsions aussi
 
-temps que:
+longtemps que:
 a.
 
 des raisons d’ordre technique empêchent l’exécution des renvois ou des expulsions;
-3
 
-142.281
 b.
-
-Droit de cité. Etablissement. Séjour
 
 les cantons ne fournissent pas l’entraide administrative requise;
 
-c.5 les autorités n’ont pas connaissance du séjour de l’étranger.
+c.
+
+les autorités n’ont pas connaissance du séjour de l’étranger.15
+
 2 Un renvoi ou une expulsion ne peuvent techniquement pas être exécutés, en parti-
 
 culier lorsqu’il n’est pas possible d’obtenir les documents de voyage ou d’organiser
 le départ, alors que la personne tenue de partir a collaboré conformément à ses obligations.
+
+14
+15
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+
+Exécution du renvoi et de l'expulsion des étrangers
+
 Art. 11
+
+142.281
 
 Service dans les aéroports
 
 1 L’office fédéral gère un service aéroportuaire auquel sont attribuées notamment les
 
-tâches suivantes:6
-a.7 la coordination de l’escorte de sécurité en cas d’exécution forcée d’une décision de renvoi ou d’expulsion par voie aérienne;
+tâches suivantes:16
+a.17 la coordination de l’escorte de sécurité en cas d’exécution forcée d’une décision de renvoi ou d’expulsion par voie aérienne;
 b.
 
 la réservation centrale des billets d’avion (ticketing) et l’établissement des
@@ -238,11 +294,12 @@ c.
 le versement de contributions à titre individuel et la remise de médicaments
 dans le cadre de l’aide au retour, ainsi que d’un viatique.
 
-2 L’office fédéral peut conclure des accords administratifs spéciaux avec les autorités
+2 L’office fédéral peut conclure des accords administratifs spéciaux avec les autori-
 
-de police compétentes des aéroports de Zurich-Kloten et de Genève-Cointrin. Les
-prestations de service dispensées par la police aéroportuaire sur mandat de la division font l’objet d’un décompte remis directement à celle-ci.
-Art. 128
+tés de police compétentes des aéroports de Zurich-Kloten et Genève-Cointrin. Les
+prestations de service dispensées par la police aéroportuaire sur mandat de l’office
+fédéral font l’objet d’un décompte remis directement à celui-ci.18
+Art. 1219
 
 Traitement des données
 
@@ -251,13 +308,6 @@ Traitement des données
 et des expulsions et d’établir des statistiques, l’office fédéral exploite un système
 informatique (AURORA).
 2 Sont traitées à cette fin, les données relatives:
-
-5
-6
-7
-8
-
-4
 
 a.
 
@@ -294,14 +344,6 @@ h.
 i.
 
 à la sécurité garantie lors du rapatriement;
-Introduite par le ch. I de l’O du 24 mars 2004 (RO 2004 1649).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
-
-Exécution du renvoi et de l'expulsion des étrangers
-
-142.281
 
 j.
 
@@ -319,7 +361,23 @@ au viatique et à l’aide au retour.
 3 Les collaborateurs de l’office fédéral chargés de l’exécution des renvois ou des
 
 expulsions ont accès à ces données.
+16
+17
+18
+19
+
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 927).
+Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1748).
+
+5
+
+142.281
 Art. 13
+
+Droit de cité. Etablissement. Séjour
 
 Remboursement des frais par les cantons
 
@@ -350,27 +408,27 @@ est versé à partir d’une durée de détention de douze heures.
 
 mois de la détention, pour autant que les soins soient absolument nécessaires et que
 les frais ne doivent pas être pris en charge par des tiers. Si, en vertu de l’art. 7, al. 5,
-de l’ordonnance du 27 juin 1995 sur l’assurance-maladie9, l’obligation de s’assurer a
-pris fin et si la détention dure plus de deux mois, le canton en charge de l’exécution
-du renvoi ou de l’expulsion doit requérir auprès d’une caisse-maladie une couverture
-conformément aux dispositions applicables aux requérants d’asile.
+de l’ordonnance du 27 juin 1995 sur l’assurance-maladie20, l’obligation de s’assurer
+a pris fin et si la détention dure plus de deux mois, le canton en charge de
+l’exécution du renvoi ou de l’expulsion doit requérir auprès d’une caisse-maladie
+une couverture conformément aux dispositions applicables aux requérants d’asile.
 3 L’al. 2 ne s’applique pas aux personnes dont la demande d’asile a fait l’objet d’une
 
-décision de non-entrée en matière en vertu des art. 32 à 34 LAsi.10
+décision de non-entrée en matière en vertu des art. 32 à 34 LAsi.21
 
-9
-10
+20
+21
+
+6
 
 RS 832.102
 Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1649).
 
-5
+Exécution du renvoi et de l'expulsion des étrangers
 
 142.281
 
-Droit de cité. Etablissement. Séjour
-
-Section 1a11
+Section 1a22
 Frais de départ et indemnités au titre de l’aide d’urgence et
 de l’exécution du renvoi
 Art. 15a
@@ -379,7 +437,7 @@ Frais de départ
 (art. 14f, al. 1)
 
 Conformément aux art. 54 à 61 de l’ordonnance 2 du 11 août 1999 sur l’asile
-(OA 2)12, les cantons sont remboursés des frais de départ des personnes frappées
+(OA 2)23, les cantons sont remboursés des frais de départ des personnes frappées
 d’une décision de non-entrée en matière et d’une décision de renvoi passées en
 force.
 Art. 15b
@@ -388,6 +446,7 @@ Indemnité au titre de l’aide d’urgence
 (art. 14f , al. 2)
 
 1 La Confédération verse aux cantons un forfait unique pour tout requérant dont la
+
 demande d’asile a fait l’objet, en vertu des art. 32 à 34 LAsi, d’une décision de nonentrée en matière et d’une décision de renvoi passées en force (indemnité au titre de
 l’aide d’urgence). En sont exclues les personnes admises à titre provisoire.
 2 L’indemnité au titre de l’aide d’urgence est versée au canton d’attribution désigné
@@ -403,8 +462,8 @@ de vue temporel et matériel, sont indispensables pour mener une existence confo
 à la dignité humaine.
 5 Pour
 
-un indice suisse des prix à la consommation de 102,9 points (état au
-31 octobre 2003), l’indemnité au titre de l’aide d’urgence s’élève à 600 francs. A la
+un indice suisse des prix à la consommation de 104,3 points (état au
+31 oct. 2004), l’indemnité au titre de l’aide d’urgence s’élève à 1800 francs.24 A la
 fin de chaque année, l’office fédéral en adapte le montant en fonction de cet indice
 pour l’année civile suivante.
 
@@ -414,47 +473,47 @@ ment sur la base du nombre des décisions de non-entrée en matière et des déc
 de renvoi passées en force et saisies dans les banques de données électroniques au
 cours de l’année précédente.
 
-11
-12
-
-6
+22
+23
+24
 
 Introduite par le ch. I de l’O du 24 mars 2004 (RO 2004 1649). Voir aussi les disp. fin. de
 cette modification, à la fin du présent texte.
 RS 142.312
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er janv. 2005
+(RO 2006 927). Voir aussi les disp. fin. de cette modification, à la fin du présen texte
 
-Exécution du renvoi et de l'expulsion des étrangers
-
-Art. 15c
+7
 
 142.281
+Art. 15c
+
+Droit de cité. Etablissement. Séjour
 
 Indemnité au titre de l’exécution du renvoi
 (art. 14f , al. 2)
 
 1 La Confédération verse aux cantons un forfait unique pour tout requérant dont la
-
 demande d’asile a fait l’objet, en vertu des art. 32 à 34 LAsi, d’une décision de nonentrée en matière et qui a été renvoyé sous accompagnement (indemnité au titre de
 l’exécution du renvoi).
 2 L’indemnité au titre de l’exécution du renvoi est versée au canton ayant assuré
 
 l’exécution du renvoi.
-3 Pour
+3 Pour un indice suisse des prix à la consommation de 102,9 points (état au 31 oct.
 
-un indice suisse des prix à la consommation de 102,9 points (état au
-31 oct. 2003), l’indemnité au titre de l’exécution du renvoi s’élève à 1000 francs. A
-la fin de chaque année, l’office fédéral en adapte le montant en fonction de cet indice
-pour l’année civile suivante.
+2003), l’indemnité au titre de l’exécution du renvoi s’élève à 1000 francs. A la fin de
+chaque année, l’office fédéral en adapte le montant en fonction de cet indice pour
+l’année civile suivante.
 Art. 15d
 
 Monitoring
 (art. 14f, al. 3)
 
-1 L’office fédéral met en place un système de monitoring destiné à mesurer, en coo-
+1 L’office fédéral met en place un système de monitoring destiné à mesurer, en
 
-pération avec les cantons notamment, les conséquences que l’exclusion des personnes frappées d’une décision de non-entrée en matière et d’une décision de renvoi
-passées en force a sur le système d’aide sociale réservé aux personnes relevant du
-domaine de l’asile.
+coopération avec les cantons notamment, les conséquences que l’exclusion des
+personnes frappées d’une décision de non-entrée en matière et d’une décision de
+renvoi passées en force a sur le système d’aide sociale réservé aux personnes relevant du domaine de l’asile.
 2 L’office fédéral détermine les indicateurs avec les cantons.
 3 Il définit avec les cantons les modalités et les responsabilités en matière de collecte
 
@@ -466,7 +525,10 @@ monitoring. Une fois ledit rapport rédigé, les données personnelles sont dét
 ci, l’office fédéral décide, après entente avec les cantons, de l’opportunité de son
 maintien.
 
-Section 2: Admission provisoire
+Section 2
+
+Admission provisoire
+
 Art. 16
 
 Compétence
@@ -474,12 +536,13 @@ Compétence
 L’office fédéral décide de l’admission provisoire; il exécute lui-même sa décision,
 pour autant que la LSEE n’en attribue pas la compétence aux cantons.
 
-7
+8
 
-142.281
+Exécution du renvoi et de l'expulsion des étrangers
+
 Art. 17
 
-Droit de cité. Etablissement. Séjour
+142.281
 
 Demande d’admission provisoire
 
@@ -487,7 +550,7 @@ Demande d’admission provisoire
 
 pétentes ne peuvent demander une admission provisoire que si l’exécution du renvoi
 est impossible. Demeure réservé l’art. 33, al. 7, de l’ordonnance 1 du 11 août 1999
-sur l’asile13.
+sur l’asile25.
 2 Un canton ne peut demander l’admission provisoire que s’il a entrepris, à temps,
 
 toutes les démarches nécessaires à l’exécution du renvoi. Si le manque de coopération de l’intéressé fait échec à l’exécution du renvoi, il n’est, en règle générale, pas
@@ -496,7 +559,7 @@ Art. 18
 
 Réfugié admis à titre provisoire
 
-Le statut juridique ’de réfugié admis à titre provisoire et l’assistance fournie à cette
+Le statut juridique de réfugié admis à titre provisoire et l’assistance fournie à cette
 catégorie de personnes sont régis par les art. 58, 59, 61, 80-83, 85 et 88, al. 3 et 4,
 ainsi que par l’art. 92 LAsi.
 Art. 19
@@ -509,9 +572,9 @@ Art. 20
 
 Pièces d’identité
 
-1 Les étrangers qui bénéficient d’une admission provisoire doivent déposer leurs do-
+1 Les étrangers qui bénéficient d’une admission provisoire doivent déposer leurs
 
-cuments de voyage auprès de l’office fédéral, de même que les pièces d’identité
+documents de voyage auprès de l’office fédéral, de même que les pièces d’identité
 étrangères qu’ils possèdent éventuellement.
 2 Les autorités cantonales délivrent à l’intéressé, conformément à la décision prise
 
@@ -523,48 +586,46 @@ d’identité à l’égard de toutes les autorités fédérales et cantonales. 
 d’exercer une activité lucrative. Les modifications de ces mentions sont effectuées
 par les autorités cantonales.
 4 Le livret F ne confère aucun droit de résidence, quelle que soit la durée de validité
-
 de ce document.
 5 Le livret F est confisqué lorsque l’étranger quitte le territoire suisse volontairement
 
 ou non ou lorsque ses conditions de résidence sont réglementées par la police des
 étrangers.
 
-13
-
-8
+25
 
 RS 142.311
 
-Exécution du renvoi et de l'expulsion des étrangers
-
-Art. 21
+9
 
 142.281
+Art. 21
+
+Droit de cité. Etablissement. Séjour
 
 Répartition entre les cantons
 
 Sont applicables, pour la répartition entre les cantons des personnes admises à titre
 provisoire et pour les changements de canton de cette catégorie de personnes, les
 dispositions prévues aux art. 21 et 22 de l’ordonnance 1 du 11 août 1999 sur
-l’asile14.
+l’asile26.
 Art. 22
 
 Obligation de fournir des sûretés et de rembourser les frais
 
-1 Les dispositions du tit. 2, chap. 2, OA 215, applicables aux requérants d’asile,
+1 Les dispositions du tit. 2, chap. 2, OA 227, applicables aux requérants d’asile,
 
 s’appliquent par analogie lorsque doit être remplie l’obligation de fournir des sûretés
-et de rembourser les frais conformément à l’art. 14c, al. 6, LSEE. L’art. 9, al. 3, let.
-d, OA 2 fait exception. Les dispositions spéciales de la présente ordonnance sur les
-frais devant être remboursés et la procédure d’exemption demeurent réservées.
-2 Le montant déterminant pour la procédure d’exemption aux termes de l’art. 15, al.
+et de rembourser les frais conformément à l’art. 14c, al. 6, LSEE. L’art. 9, al. 3,
+let. d, OA 2 fait exception. Les dispositions spéciales de la présente ordonnance sur
+les frais devant être remboursés et la procédure d’exemption demeurent réservées.
+2 Le montant déterminant pour la procédure d’exemption aux termes de l’art. 15,
 
-2, OA 2 est fixé à 20 000 francs pour les personnes admises à titre provisoire. Il
+al. 2, OA 2 est fixé à 20 000 francs pour les personnes admises à titre provisoire. Il
 augmente de 20 000 francs au plus conformément à l’art. 15, al. 2, OA 2. S’agissant
 de personnes ayant été exemptées de l’obligation de fournir des sûretés pendant la
-procédure d’asile, l’office fédéral examine, lors de l’établissement du décompte intermédiaire aux termes de l’art. 16 OA 2, si les conditions d’exemption sont toujours
-remplies.
+procédure d’asile, l’office fédéral examine, lors de l’établissement du décompte
+intermédiaire aux termes de l’art. 16 OA 2, si les conditions d’exemption sont toujours remplies.
 Art. 23
 
 Frais devant être remboursés
@@ -572,7 +633,7 @@ Frais devant être remboursés
 Les frais devant être remboursés comprennent:
 a.
 
-les frais restés non couverts lors de l’établissement du décompte intermédiaire aux termes de l’art. 16, al. 1, de l’OA 216; et
+les frais restés non couverts lors de l’établissement du décompte intermédiaire aux termes de l’art. 16, al. 1, de l’OA 228; et
 
 b.
 
@@ -587,24 +648,25 @@ Autorisation du regroupement familial
 
 Le regroupement familial peut être autorisé si la police cantonale des étrangers est
 disposée à délivrer à l’étranger une autorisation de séjour. Les conditions prévues
-aux art. 38 et 39 de l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers17 s’appliquent en l’espèce.
+aux art. 38 et 39 de l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers29 s’appliquent en l’espèce.
 
-14
-15
-16
-17
+26
+27
+28
+29
+
+10
 
 RS 142.311
 RS 142.312
 RS 142.312
 RS 823.21
 
-9
+Exécution du renvoi et de l'expulsion des étrangers
 
-142.281
 Art. 25
 
-Droit de cité. Etablissement. Séjour
+142.281
 
 Prolongation de l’admission provisoire
 
@@ -615,8 +677,8 @@ l’autorité cantonale compétente leur livret pour étrangers deux semaines av
 l’échéance de la validité du document en vue de faire prolonger leur admission provisoire.
 
 2 Lorsque l’autorité compétente du canton de séjour n’est pas disposée à prolonger
-l’admission provisoire, elle en demande la levée à l’office fédéral.
 
+l’admission provisoire, elle en demande la levée à l’office fédéral.
 Art. 26
 
 Levée de l’admission provisoire
@@ -624,18 +686,23 @@ Levée de l’admission provisoire
 1 L’office fédéral peut, en tout temps, lever l’admission provisoire. S’il ne rend pas
 
 sa décision suite à une requête de l’autorité ayant demandé l’admission provisoire, il
-consulte préalablement cette autorité. Il fixe un délai de départ approprié, pour autant que l’exécution immédiate du renvoi ou de l’expulsion ne soit pas ordonnée. La
-procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative18 et la loi fédérale d’organisation judiciaire du 16 décembre 194319.
+consulte préalablement cette autorité. Il fixe un délai de départ approprié, pour
+autant que l’exécution immédiate du renvoi ou de l’expulsion ne soit pas ordonnée.
+La procédure est régie par la loi fédérale du 20 décembre 1968 sur la procédure
+administrative30 et la loi fédérale d’organisation judiciaire du 16 décembre 194331.
 2 L’autorité compétente du canton de séjour signale, en tout temps, à l’office fédéral
 
 les éléments susceptibles d’entraîner la levée de l’admission provisoire.
 
-Section 3: Dispositions finales
+Section 3
+
+Dispositions finales
+
 Art. 27
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 25 novembre 1987 sur l’admission provisoire des étrangers20 est
+L’ordonnance du 25 novembre 1987 sur l’admission provisoire des étrangers32 est
 abrogée.
 Art. 28
 
@@ -652,21 +719,21 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
-18
-19
-20
-
-10
+30
+31
+32
 
 RS 172.021
 RS 173.110
 [RO 1987 1669, 1990 1579, 1991 1165, 1995 5041]
 
-Exécution du renvoi et de l'expulsion des étrangers
+11
 
 142.281
 
-Dispositions finales de la modification du 24 mars 200421
+Droit de cité. Etablissement. Séjour
+
+Dispositions finales de la modification du 24 mars 200433
 1 L’indemnité au titre de l’aide d’urgence (art. 15b) et l’indemnité au titre de l’exé-
 
 cution du renvoi (art. 15c) feront l’objet d’une première adaptation en 2005.
@@ -680,14 +747,22 @@ l’exécution du renvoi de personnes pour lesquelles la Confédération s’est
 dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22a LSEE, à rembourser aux cantons les frais d’assistance conformément à l’art. 88, al. 1, let. a,
 LAsi.
 
-21
+Dispositions finales de la modification du 1er mars 200634
+1 L’office fédéral verse aux cantons, rétroactivement pour 2005, la différence entre
 
-RO 2004 1649
+l’indemnité au titre de l’aide d’urgence au sens de l’art. 15b, al. 5, et l’indemnité au
+sens de l’art. 15b, al. 5, dans sa version du 24 mars 200435. Le versement aura lieu
+au cours du 2e trimestre 2006.
+2 L’indemnité au titre de l’aide d’urgence au sens de l’art. 15b, al. 5, sera adaptée au
 
-11
+renchérissement pour la première fois en 2007.
 
-142.281
+33
+34
+35
 
 12
 
-Droit de cité. Etablissement. Séjour
+RO 2004 1649
+RO 2006 927
+RO 2004 1649
