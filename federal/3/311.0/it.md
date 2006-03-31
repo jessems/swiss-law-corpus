@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Codice penale svizzero del 21 dicembre 1937"
 short: "CP"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20060101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Codice penale svizzero
 
 311.0
 
-del 21 dicembre 1937 (Stato 27 dicembre 2005)
+del 21 dicembre 1937 (Stato 28 marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 64bis della Costituzione federale1, 2
@@ -7333,18 +7333,24 @@ da confiscare.
 
 sono in relazione con uno stesso reato o uno stesso autore, l’autorità
 competente è quella del luogo in cui è stato aperto il primo procedimento di confisca.
-Art. 351273
-Contestazioni
-sul foro
 
-Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il Tribunale penale federale designa il Cantone cui spetta il
-diritto e il dovere di perseguire e di giudicare.274
+272
+
+Introdotto dal n. 1 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
 
 121
 
 Codice penale svizzero
 
 311.0
+
+Art. 351273
+Contestazioni
+sul foro
+
+Se esiste contestazione fra le autorità di più Cantoni sul foro competente, il Tribunale penale federale designa il Cantone cui spetta il
+diritto e il dovere di perseguire e di giudicare.274
 Art. 351bis 275
 
 1 La Confederazione gestisce, insieme ai Cantoni, un sistema di ricer2a. Assistenza
@@ -7392,14 +7398,11 @@ ricerca di veicoli e oggetti perduti o rubati.
 
 diffondere segnalazioni tramite il RIPOL:
 
-272
 273
 274
 275
 276
 277
-
-278
 
 122
 
@@ -7419,6 +7422,20 @@ d.
 
 Ufficio federale della migrazione;277
 
+Nuovo testo giusta il n. 8 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+Vedi altresì l’art. 264 PP (RS 312.0).
+Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1988 1992; FF 1990 III 1001).
+RS 142.20
+Nuovo testo giusta il n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle
+disposizioni legali in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal
+1° gen. 2005 (RU 2004 4655).
+
+311.0
+
+Codice penale svizzero
+
 e.
 
 ... 278
@@ -7430,25 +7447,6 @@ Direzione generale delle dogane;
 g.
 
 autorità della giustizia militare;
-
-Introdotto dal n. 1 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
-patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
-Nuovo testo giusta il n. 8 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-Vedi altresì l’art. 264 PP (RS 312.0).
-Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1988 1992; FF 1990 III 1001).
-RS 142.20
-Nuovo testo giusta il n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle
-disposizioni legali in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal
-1° gen. 2005 (RU 2004 4655).
-Abrogata dal n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle disposizioni
-legali in seguito alla fusione degli uffici federali IMES e UFR, con effetto dal 1° gen.
-2005 (RU 2004 4655).
-
-311.0
-
-Codice penale svizzero
 
 h.
 
@@ -7520,12 +7518,13 @@ polizia criminale (INTERPOL).
 2 Esso è competente a mediare scambi d’informazioni tra le autorità
 
 federali e cantonali preposte al perseguimento penale, da un canto, e
-gli uffici centrali nazionali di altri Stati e il Segretariato generale di
-INTERPOL.
 
-279
+278
 
-Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988
+Abrogata dal n. I 3 dell’O del 3 nov. 2004 concernente l’adeguamento delle disposizioni
+legali in seguito alla fusione degli uffici federali IMES e UFR, con effetto dal 1° gen.
+2005 (RU 2004 4655).
+279 Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 1993 1988
 1992; FF 1990 III 1001).
 280 Testo rettificato dalla Commissione di redazione dell’Assemblea federale
 [art. 33 LRC – RU 1974 1051].
@@ -7535,10 +7534,14 @@ Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993 (RU 199
 Codice penale svizzero
 
 311.0
+
+gli uffici centrali nazionali di altri Stati e il Segretariato generale di
+INTERPOL.
 Art. 351quater 281
 Compiti
 
 1 L’Ufficio federale di polizia282 trasmette le informazioni di polizia
+
 criminale destinate al perseguimento di reati e all’esecuzione di pene e
 di misure.
 2 Esso può trasmettere informazioni di polizia criminale se, sulla base
@@ -7569,9 +7572,6 @@ scomparse e all’identificazione di sconosciuti e per scopi amministrativi.
 mente agli uffici centrali nazionali di altri Stati, se lo Stato destinatario
 soggiace alle prescrizioni d’INTERPOL in materia di protezione dei
 dati.
-Art. 351sexies 288
-Aiuti finanziari
-e indennità
 
 281
 282
@@ -7580,12 +7580,8 @@ e indennità
 285
 286
 287
-288
 
 124
-
-La Confederazione può accordare a INTERPOL aiuti finanziari e
-indennità.
 
 Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
 (RU 1993 1988 1992; FF 1990 III 1001).
@@ -7599,14 +7595,19 @@ RS 351.1
 RS 235.1
 Testo rettificato dalla Commissione di redazione dell’Assemblea federale
 [art. 33 LRC – RU 1974 1051].
-Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1988 1992; FF 1990 III 1001).
 
 311.0
 
 Codice penale svizzero
 
+Art. 351sexies 288
+Aiuti finanziari
+e indennità
+
+La Confederazione può accordare a INTERPOL aiuti finanziari e
+indennità.
 Art. 351septies 289
+
 c. Collaborazione a scopo
 d’identificazione
 di persone
@@ -7662,6 +7663,23 @@ b.
 
 trattare dati concernenti gli affari dell’Ufficio federale di polizia;
 
+288
+
+Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1988 1992; FF 1990 III 1001).
+289 Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
+(RU 1993 1988 1992; FF 1990 III 1001).
+290 La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+291 Introdotto dal n. I della LF del 18 giu. 1999 (Sistema informatizzato di gestione e indice
+informatizzato delle persone e dei fascicoli in seno all’Ufficio federale di polizia),
+in vigore dal 1° lug. 2000 (RU 2000 1855 1857; FF 1997 IV 1029).
+
+125
+
+Codice penale svizzero
+
+311.0
 c.
 
 organizzare in modo razionale ed efficace lo svolgimento dei
@@ -7678,21 +7696,6 @@ allestire statistiche.
 2 Per adempiere gli scopi enunciati nel capoverso 1 lettere a, c e d, il
 
 sistema IPAS contiene:
-289
-
-Introdotto dal n. I del DF del 19 giu. 1992, in vigore dal 1° lug. 1993
-(RU 1993 1988 1992; FF 1990 III 1001).
-290 La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-291 Introdotto dal n. I della LF del 18 giu. 1999 (Sistema informatizzato di gestione e indice
-informatizzato delle persone e dei fascicoli in seno all’Ufficio federale di polizia),
-in vigore dal 1° lug. 2000 (RU 2000 1855 1857; FF 1997 IV 1029).
-
-125
-
-Codice penale svizzero
-
-311.0
 a.
 
 le generalità delle persone i cui dati sono trattati dall’Ufficio
@@ -7752,19 +7755,20 @@ d’identificazione.
 6 Le autorità seguenti possono accedere ai dati dell’IPAS ai sensi del
 
 capoverso 2 lettere a, b e c mediante procedura di richiamo:
+a.
 
 292
-293
 
 126
 
 RS 360
-RS 120
-
-a.
 
 il Ministero pubblico della Confederazione per l’attuazione di
 inchieste di polizia giudiziaria;
+
+311.0
+
+Codice penale svizzero
 
 b.
 
@@ -7777,10 +7781,6 @@ c.
 l’autorità federale che attua i controlli di sicurezza relativi alle
 persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997 sulle misure per la salvaguardia
 della sicurezza interna.
-
-311.0
-
-Codice penale svizzero
 
 7 Le autorità federali preposte a compiti doganali e di polizia di con-
 
@@ -7815,7 +7815,49 @@ distruzione dei dati.
 
 cazione dell’articolo 14 della legge federale del 7 ottobre 1994 sugli
 Uffici centrali di polizia giudiziaria della Confederazione.
-Art. 352
+Art. 351novies 295
+e. Cooperazione
+con Europol
+Scambio di dati
+
+1 L’Ufficio federale di polizia può trasmettere all’Ufficio europeo di
+
+polizia (Europol) dati personali, inclusi quelli degni di particolare
+protezione e profili della personalità.
+2 La trasmissione di questi dati sottostà segnatamente alle condizioni
+
+indicate negli articoli 3 e 10–13 dell’Accordo del 24 settembre
+2004296 tra la Confederazione Svizzera e l’Ufficio europeo di polizia.
+3 Contemporaneamente alla trasmissione dei dati, l’Ufficio federale di
+
+polizia informa Europol sullo scopo a cui i dati sono destinati, come
+293
+294
+295
+
+RS 120
+Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
+Introdotto dall'art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero
+l’Acc. tra la Confederazione Svizzera e l’Ufficio europeo di polizia, in vigore dal
+1° apr. 2006 (RU 2006 1017 1018; FF 2005 859).
+296 RS 0.360.268.2
+
+127
+
+Codice penale svizzero
+
+311.0
+
+pure su tutte le altre restrizioni concernenti il loro trattamento cui esso
+stesso sottostà in conformità della legislazione federale o cantonale.
+Art. 351decies 297
+Estensione del
+mandato
+
+Il Consiglio federale è autorizzato a convenire con Europol modifiche
+del campo d’applicazione del mandato nell’ambito dell’articolo 3
+paragrafo 3 dell’Accordo del 24 settembre 2004298 tra la Confederazione Svizzera e l’Ufficio europeo di polizia.
+
 3. Assistenza
 fra le autorità.
 Obbligo dei
@@ -7823,6 +7865,7 @@ Cantoni
 
 1 Nelle cause penali in cui è applicabile il presente Codice o altra
 
+Art. 352
 legge federale, la Confederazione e i Cantoni, come pure i Cantoni tra
 di loro, sono obbligati a prestarsi assistenza. In modo particolare, gli
 ordini d’arresto e di comparizione forzata devono, in queste cause,
@@ -7830,28 +7873,13 @@ essere eseguiti in tutta la Svizzera.
 2 Un Cantone può rifiutare a un altro Cantone la consegna di un impu-
 
 tato o di un condannato solo quando la causa si riferisca a un crimine
-o delitto politico o a un crimine o delitto commesso mediante pubblicazione in un mezzo di comunicazione sociale. Se ne rifiuta la consegna, il Cantone è obbligato ad assumere esso stesso il giudizio.295
+o delitto politico o a un crimine o delitto commesso mediante pubblicazione in un mezzo di comunicazione sociale. Se ne rifiuta la consegna, il Cantone è obbligato ad assumere esso stesso il giudizio.299
 3 La persona consegnata non può essere perseguita dal Cantone richie-
 
 dente né per un crimine o delitto politico o per un crimine o delitto
 commesso mediante pubblicazione in un mezzo di comunicazione
 sociale, né per una contravvenzione di diritto cantonale, salvo che la
-consegna sia stata concessa per uno di questi reati.296
-
-294
-295
-
-Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
-Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998
-(RU 1998 1 852 856; FF 1996 IV 449).
-296 Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998
-(RU 1998 1 852 856; FF 1996 IV 449).
-
-127
-
-Codice penale svizzero
-
-311.0
+consegna sia stata concessa per uno di questi reati.300
 Art. 353
 Procedura
 
@@ -7869,6 +7897,23 @@ senza richiesta preventiva.
 4 Prima della consegna al Cantone richiedente, un imputato o un con-
 
 dannato deve essere interrogato dall’autorità competente.
+297
+
+Introdotto dall'art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto svizzero
+l’Acc. tra la Confederazione Svizzera e l’Ufficio europeo di polizia, in vigore dal
+1° apr. 2006 (RU 2006 1017 1018; FF 2005 859).
+298 RS 0.360.268.2
+299 Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998
+(RU 1998 1 852 856; FF 1996 IV 449).
+300 Nuovo testo giusta il n. I della LF del 10 ott. 1997, in vigore dal 1° apr. 1998
+(RU 1998 1 852 856; FF 1996 IV 449).
+
+128
+
+Codice penale svizzero
+
+311.0
+
 Art. 354
 Gratuità
 
@@ -7878,7 +7923,7 @@ deve rimborsare le spese per perizie scientifiche o tecniche.
 2È
 
 riservato l’articolo 27 capoverso 1 della legge federale del
-15 giugno 1934297 sulla procedura penale.
+15 giugno 1934301 sulla procedura penale.
 
 3 La parte alla quale sono addossate le spese deve, nella stessa misura,
 
@@ -7906,20 +7951,10 @@ e sentenze come anche ordini e mandati penali possono
 essere notificati alle persone residenti in un altro Cantone conformemente alle prescrizioni in materia di atti giudiziali stabilite nella legislazione federale sul servizio delle poste, anche se una esplicita dichiarazione d’accettazione da parte dell’imputato è richiesta per chiudere
 il procedimento penale senza interrogatorio dell’imputato ovvero
 senza il giudizio di un tribunale. La sottoscrizione dell’attestazione di
-
-297
-
-128
-
-RS 312.0. Ora: art. 27bis.
-
-Codice penale svizzero
-
-311.0
-
 ricevuta da rimandare al mittente non equivale a dichiarazione
-d’accettazione da parte del destinatario.298
+d’accettazione da parte del destinatario.302
 Art. 356
+
 Inseguimento
 
 1 Gli agenti della polizia hanno diritto in casi urgenti di inseguire e di arre-
@@ -7930,13 +7965,26 @@ stare sul territorio di un altro Cantone un imputato od un condannato.
 più vicino funzionario competente a rilasciare un ordine di arresto nel
 Cantone dove avvenne l’inseguimento. Il funzionario interroga
 l’arrestato e prende tutte le misure necessarie.
-Art. 357299
+
+301
+302
+
+RS 312.0. Ora: art. 27bis.
+Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
+(RU 1971 777 808; FF 1965 I 474).
+
+129
+
+Codice penale svizzero
+
+311.0
+Art. 357303
 Contestazioni
 
 Le contestazioni tra la Confederazione e un Cantone ovvero tra Cantoni circa l’assistenza sono decise dal Tribunale penale federale.
 Finché la decisione non sia emanata, devono essere mantenute le
 misure di sicurezza ordinate.
-Art. 358300
+Art. 358304
 
 Avviso in caso di
 pornografia
@@ -7944,52 +7992,47 @@ pornografia
 L’autorità istruttoria, se accerta che oggetti pornografici (art. 197 n. 3)
 sono stati fabbricati all’estero o importati, ne informa immediatamente
 l’ufficio centrale per la repressione della pornografia, istituito presso
-l’Ufficio federale di polizia301.
+l’Ufficio federale di polizia305.
 
-Titolo quartobis:302
+Titolo quartobis:306
 Dell’avviso concernente i reati commessi contro minorenni
 Art. 358bis
 Obbligo d’avviso
-
-298
-299
-300
-301
-302
 
 Se nell’ambito di un procedimento inerente a un reato commesso
 contro un minorenne l’autorità competente accerta che sono necessari
 ulteriori provvedimenti, essa ne informa immediatamente le autorità di
 tutela.
-
-Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
-(RU 1971 777 808; FF 1965 I 474).
-Nuovo testo giusta il n. 8 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
-in vigore dal 1° apr. 2004 (RS 173.71).
-Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992
-(RU 1992 1670 1677; FF 1985 II 901).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
-Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990
-(RU 1989 2449 2456; FF 1985 II 901).
-
-129
-
-Codice penale svizzero
-
-311.0
 Art. 358ter
+
 Diritto d’avviso
+
+303
 
 Se è stato commesso un reato contro un minorenne, le persone tenute
 al segreto d’ufficio o professionale (art. 320 e 321) hanno il diritto,
 nell’interesse del minorenne, di avvisarne le autorità di tutela.
 
+Nuovo testo giusta il n. 8 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+in vigore dal 1° apr. 2004 (RS 173.71).
+304 Nuovo testo giusta il n. I del DAF del 21 giu. 1991, in vigore dal 1° ott. 1992
+(RU 1992 1670 1677; FF 1985 II 901).
+305 La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+306 Introdotto dal n. I della LF del 23 giu. 1989, in vigore dal 1° gen. 1990
+(RU 1989 2449 2456; FF 1985 II 901).
+
+130
+
+311.0
+
+Codice penale svizzero
+
 Titolo quinto: Del casellario giudiziale
-Art. 359303
+Art. 359307
 Scopo
 
-1 L’Ufficio federale di giustizia304 gestisce, insieme ad altre autorità
+1 L’Ufficio federale di giustizia308 gestisce, insieme ad altre autorità
 federali e ai Cantoni (art. 360bis cpv. 1), un casellario giudiziale informatizzato nel quale sono iscritte le condanne e le richieste di estratti
 del casellario giudiziale in relazione con procedimenti penali pendenti,
 contenente dati personali e profili della personalità degni di particolare
@@ -7998,9 +8041,6 @@ condanne e quelli relativi alle richieste di estratti del casellario giudiziale 
 2 Il casellario ha lo scopo di assistere le autorità federali e cantonali
 
 nell’adempimento dei compiti seguenti:
-
-303
-
 a.
 
 attuazione di procedimenti penali;
@@ -8021,38 +8061,39 @@ controlli di sicurezza civili e militari;
 e.
 
 pronuncia e revoca delle misure d’allontanamento nei confronti di stranieri ai sensi della legge federale del 26 marzo
-1931305 concernente la dimora e il domicilio degli stranieri
+1931309 concernente la dimora e il domicilio degli stranieri
 nonché delle altre misure d’espulsione e d’allontanamento dal
 territorio svizzero;
 
 f.
 
 esame della dignità ad ottenere asilo ai sensi della legge del
-5 ottobre 1979306 sull’asilo;
+5 ottobre 1979310 sull’asilo;
 
 g.
 
 procedura di naturalizzazione;
 
+307
+
 Nuovo testo giusta il n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000
 (RU 1999 3505 3508; FF 1997 IV 1029).
-304 La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
+308 La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O del
 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
 tenuto conto in tutto il presente testo.
-305 RS 142.20
-306 [RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv. 1, 1994 1634 n. I 8.1
+309 RS 142.20
+310 [RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv. 1, 1994 1634 n. I 8.1
 2876, 1995 146 n. II 1126 n. II 1 4356, 1997 2372 2394, 1998 1582. RU 1999 2262
 art. 120 lett. a]. Vedi ora la L del 26 giu. 1998 (RS 142.31).
 
-130
-
-311.0
+131
 
 Codice penale svizzero
 
+311.0
 h.
 
-rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dicembre 1958307
+rilascio e revoca di licenze di condurre o per allievo conducente ai sensi della legge federale del 19 dicembre 1958311
 sulla circolazione stradale;
 
 i.
@@ -8062,14 +8103,14 @@ esecuzione della protezione consolare;
 j.
 
 trattamento di dati statistici ai sensi della legge del 9 ottobre
-1992308 sulla statistica federale;
+1992312 sulla statistica federale;
 
 k.
 
 pronuncia o revoca di misure tutorie o di misure di privazione
 della libertà a fini assistenziali.
 
-Art. 360309
+Art. 360313
 Contenuto
 
 1 Nel casellario sono registrate soltanto le persone condannate nel ter-
@@ -8105,9 +8146,13 @@ durante due anni, le richieste di estratti del casellario giudiziale depositate 
 con procedimenti penali pendenti in Svizzera per crimini o
 delitti.
 
-Art. 360bis 310
+Art. 360bis 314
 Trattamento dei
 dati e accesso
+
+311
+312
+313
 
 1 Le autorità seguenti trattano nel casellario dati personali concernenti
 
@@ -8128,22 +8173,19 @@ d.
 
 autorità preposte all’esecuzione penale;
 
-307
-308
-309
-
 RS 741.01
 RS 431.01
 Nuovo testo giusta il n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000
 (RU 1999 3505 3508; FF 1997 IV 1029).
-310 Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000
+314 Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000
 (RU 1999 3505 3508; FF 1997 IV 1029).
 
-131
+132
+
+311.0
 
 Codice penale svizzero
 
-311.0
 e.
 
 servizi di coordinamento cantonali.
@@ -8161,7 +8203,7 @@ Ministero pubblico della Confederazione;
 
 c.
 
-Ufficio federale di polizia311 nell’ambito di indagini della polizia
+Ufficio federale di polizia315 nell’ambito di indagini della polizia
 giudiziaria;
 
 d.
@@ -8170,11 +8212,11 @@ Gruppo del personale dell’esercito;
 
 e.
 
-Ufficio federale della migrazione;312
+Ufficio federale della migrazione;316
 
 f.
 
-...313
+...317
 
 g.
 
@@ -8187,10 +8229,10 @@ autorità cantonali competenti in materia di circolazione stradale;
 i.
 
 autorità federali competenti per l’esecuzione dei controlli di
-sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997314
+sicurezza relativi alle persone ai sensi dell’articolo 2 capoverso 4 lettera c della legge federale del 21 marzo 1997318
 sulle misure per la salvaguardia della sicurezza interna;
 
-j.315 organo d’esecuzione del servizio civile.
+j.319 organo d’esecuzione del servizio civile.
 3 Qualora il numero delle domande d’informazione lo giustifichi e
 
 previa consultazione dell’Incaricato federale della protezione dei dati,
@@ -8205,15 +8247,13 @@ trattati soltanto dalle autorità di cui al capoverso 2 lettere a–e.
 mento dei dati nel casellario.
 6 Il Consiglio federale fissa le modalità, segnatamente:
 
-311
-312
-
-313
-
-314
 315
+316
 
-132
+317
+
+318
+319
 
 a.
 
@@ -8235,10 +8275,11 @@ RS 120
 Introdotta dal n. II della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4843 4854; FF 2001 5451).
 
-311.0
+133
 
 Codice penale svizzero
 
+311.0
 c.
 
 la collaborazione con le autorità interessate;
@@ -8266,15 +8307,15 @@ h.
 
 la trasmissione elettronica dei dati all’Ufficio federale di statistica.
 
-Art. 361316
+Art. 361320
 Misure e pene
 per adolescenti
 
 Nel casellario giudiziale devono pure essere iscritte le misure ordinate
 e le pene pronunciate contro adolescenti che hanno commesso un crimine o un delitto, eccettuati l’ammonimento e la multa. Le iscrizioni
 relative a un delitto sono da trattare a priori come già cancellate.
-Art. 362317
-Art. 363318
+Art. 362321
+Art. 363322
 
 Estratti del
 casellario
@@ -8282,13 +8323,13 @@ casellario
 1 L’autorità
 
 federale competente può comunicare le iscrizioni nel
-casellario allo Stato di origine del condannato.319
+casellario allo Stato di origine del condannato.323
 
 2 A persone private non possono essere rilasciati estratti del casellario.
 
 Ognuno ha però il diritto di farsi rilasciare estratti che concernono se
 stesso. Tali estratti non contengono indicazioni sulle iscrizioni radiate,
-né su richieste di estratti del casellario giudiziale in relazione con procedimenti penali pendenti.320
+né su richieste di estratti del casellario giudiziale in relazione con procedimenti penali pendenti.324
 3 Per il rilascio di estratti destinati a scopi speciali il Consiglio federale
 
 può emanare disposizioni restrittive.
@@ -8296,11 +8337,13 @@ può emanare disposizioni restrittive.
 
 rità istruttorie, ai tribunali penali, alle autorità incaricate dell’esecuzione delle pene e ai tribunali competenti per la riabilitazione e la
 cancellazione, con la menzione della cancellazione e solo se la
-316
-317
-318
-319
 320
+321
+322
+323
+324
+
+134
 
 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 777 808; FF 1965 I 474).
@@ -8312,16 +8355,14 @@ Nuovo testo giusta il n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 200
 Per. introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2000
 (RU 1999 3505 3508; FF 1997 IV 1029).
 
-133
+311.0
 
 Codice penale svizzero
 
-311.0
-
 persona, sulla quale si domanda l’informazione, è imputata nel processo o deve subire una pena o se una procedura di riabilitazione o di
 cancellazione è in corso. Un’iscrizione cancellata va parimente comunicata alle autorità amministrative competenti per il rilascio e la revoca della licenza di condurre conformemente agli articoli 14 e 16 della
-legge federale del 19 dicembre 1958321 sulla circolazione stradale.322
-Art. 364323
+legge federale del 19 dicembre 1958325 sulla circolazione stradale.326
+Art. 364327
 
 Titolo sesto: Della procedura
 Art. 365
@@ -8332,29 +8373,27 @@ cantonali
 1 La procedura davanti alle autorità cantonali è fissata dai Cantoni.
 2 Sono riservate le disposizioni del presente Codice e quelle della
 
-legge federale del 15 giugno 1934324 sulla procedura penale concernenti la procedura dei tribunali cantonali e il ricorso per cassazione
+legge federale del 15 giugno 1934328 sulla procedura penale concernenti la procedura dei tribunali cantonali e il ricorso per cassazione
 contro sentenze pronunciate dai tribunali cantonali in applicazione di
 leggi penali federali.
 Art. 366
 1 Rimangono in vigore le disposizioni della legge federale del 9 dicemImmunità
 parlamentare.
-bre 1850325 sulla responsabilità delle autorità e dei funzionari della
+bre 1850329 sulla responsabilità delle autorità e dei funzionari della
 Procedimento
 penale contro
 Confederazione
-e quelle della legge federale del 26 marzo 1934326 sulle
+e quelle della legge federale del 26 marzo 1934330 sulle
 membri delle
 autorità superiori garanzie politiche e di polizia in favore della Confederazione.
 2 I Cantoni conservano il diritto di emanare disposizioni:
 
-321
-322
-323
-324
 325
 326
-
-134
+327
+328
+329
+330
 
 a.
 
@@ -8380,24 +8419,24 @@ sulla responsabilità (RS 170.32).
 [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I
 414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1].
 
+135
+
 Codice penale svizzero
 
 311.0
-
 Art. 367
 Procedura per le
 contravvenzioni
 
 Le contravvenzioni previste nel presente Codice od in altre leggi federali, se soggiacciono alla giurisdizione cantonale, sono perseguite e
 giudicate secondo la procedura istituita dal Cantone per le contravvenzioni.
-Art. 368327
-
-Spese
-
+Art. 368331
 I Cantoni determinano, con riserva dei doveri di assistenza tra i parenti
-(art. 328 CC328), chi deve sopportare le spese di esecuzione delle pene
+(art. 328 CC332), chi deve sopportare le spese di esecuzione delle pene
 e delle misure, quando né il condannato, né, se è minorenne, i suoi
 genitori possono pagarle.
+
+Spese
 
 Titolo settimo:
 Della procedura concernente i fanciulli e gli adolescenti
@@ -8405,7 +8444,7 @@ Art. 369
 Autorità
 
 I Cantoni designano le autorità competenti per il trattamento dei fanciulli e degli adolescenti.
-Art. 370329
+Art. 370333
 
 Cooperazione
 privata
@@ -8420,26 +8459,32 @@ Procedura
 1 La procedura da seguire in confronto dei fanciulli e degli adolescenti
 
 è fissata dai Cantoni.
-2 ...330
+2 ...334
 
-Art. 372331
+Art. 372335
 Competenza
 per luogo
+
+331
+332
+333
+334
+335
+
+136
 
 1. Per il procedimento contro fanciulli ed adolescenti sono competenti
 le autorità del domicilio o, se il fanciullo o l’adolescente risiede
 
-327 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
+Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 777 808; FF 1965 I 474).
-328 RS 210
-329 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974
+RS 210
+Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974
 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
-330 Abrogato dal n. I della LF del 18 mar. 1971 (RU 1971 777 808, 1973 1840;
+Abrogato dal n. I della LF del 18 mar. 1971 (RU 1971 777 808, 1973 1840;
 FF 1965 I 474).
-331 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974
+Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974
 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
-
-135
 
 Codice penale svizzero
 
@@ -8450,7 +8495,7 @@ contravvenzioni sono perseguite nel luogo dove sono state commesse.
 In difetto di un domicilio o di una dimora permanente, si applicano le
 disposizioni generali concernenti il foro.
 In caso di conflitto di competenza tra Cantoni, la decisione spetta al
-Tribunale penale federale.332
+Tribunale penale federale.336
 2. Se il prevenuto non dimora permanentemente in Svizzera, l’autorità svizzera può prescindere dal procedimento penale, se l’autorità
 competente dello Stato in cui l’agente dimora permanentemente ha già
 avviato un procedimento per questo reato o si dichiara disposta ad
@@ -8460,13 +8505,13 @@ dell’autorità straniera, assumere parimente il giudizio di fanciulli e
 adolescenti che hanno commesso un reato all’estero, sempreché siano
 svizzeri o domiciliati in Svizzera o dimorino permanentemente in
 Svizzera. L’autorità svizzera applica esclusivamente il diritto svizzero.
-Art. 373333
+Art. 373337
 Spese
 
 Riservati gli obblighi di assistenza tra i parenti, i Cantoni determinano
 chi deve sopportare le spese per le misure e le pene pronunciate contro
 fanciulli e adolescenti in quanto eccedano i mezzi di cui dispongono il
-figlio o i suoi genitori (art. 284 CC334).
+figlio o i suoi genitori (art. 284 CC338).
 
 Titolo ottavo: Dell’esecuzione delle pene. Del patronato
 Art. 374
@@ -8485,34 +8530,34 @@ della Confederazione.
 
 autorità di polizia o di altre autorità competenti ed i decreti delle
 autorità di accusa.
-Art. 375
-Computo del
-carcere
-preventivo
-332
 
-1 Nella pena privativa della libertà personale deve essere computato
-
-per intero il carcere che il condannato scontò dal momento in cui fu
+336
 
 Nuovo testo del comma giusta il n. 8 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale
 federale, in vigore dal 1° apr. 2004 (RS 173.71).
-333 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974
+337 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974
 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
-334 RS 210. Ora: art. 293.
+338 RS 210. Ora: art. 293.
 
-136
+137
 
 Codice penale svizzero
 
 311.0
+Art. 375
+Computo del
+carcere
+preventivo
 
+1 Nella pena privativa della libertà personale deve essere computato
+
+per intero il carcere che il condannato scontò dal momento in cui fu
 pronunciata la sentenza definitiva al momento in cui fu iniziata
 l’esecuzione della pena.
 2 Se il condannato ha interposto ricorso temerario, il carcere scontato
 
-in questo frattempo non è computato.335
-Art. 376336
+in questo frattempo non è computato.339
+Art. 376340
 2. Peculio.
 Norma
 
@@ -8545,31 +8590,29 @@ all’autorità tutoria o all’autorità d’assistenza pubblica perché sia ad
 possono essere né pignorate, né sequestrate, né comprese in una massa
 di fallimento. È nulla ogni cessione o costituzione in pegno del credito
 dipendente dal peculio.
-Art. 379337
+Art. 379341
 3. Patronato
+
+339
 
 1. I Cantoni devono organizzare il patronato per i casi previsti dalla
 legge. Essi possono incaricare del patronato anche associazioni private
 idonee.
-Per ciascuna persona sottoposta al patronato, è designato un patrono.338
-
-335
 
 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 777 808; FF 1965 I 474).
-336 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
+340 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 777 808; FF 1965 I 474).
-337 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
+341 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 777 808; FF 1965 I 474).
-338 Comma introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974
-(RU 1971 777 808, 1973 1840; FF 1965 I 474).
 
-137
+138
 
 Codice penale svizzero
 
 311.0
 
+Per ciascuna persona sottoposta al patronato, è designato un patrono.342
 2. Il patronato è esercitato dal Cantone che l’ha ordinato. Sono riservati la possibilità di cedere l’esecuzione della pena o il patronato a un
 altro Cantone come anche il disciplinamento dell’esecuzione nel caso
 di concorso di più pene e misure.
@@ -8608,27 +8651,29 @@ del ricavo
 devoluzioni allo Stato che sono pronunciate in applicazione del presente Codice.
 2 Nelle cause giudicate dalla Corte penale del Tribunale penale federa-
 
-le dispone invece la Confederazione.339
-3 Sono salve le disposizioni della legge federale del 19 marzo 2004340
+le dispone invece la Confederazione.343
+3 Sono salve le disposizioni della legge federale del 19 marzo 2004344
 
-sulla ripartizione dei valori patrimoniali confiscati. 341
+sulla ripartizione dei valori patrimoniali confiscati. 345
 
-339
+342
 
-Nuovo testo giusta il n. 8 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
+Comma introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974
+(RU 1971 777 808, 1973 1840; FF 1965 I 474).
+343 Nuovo testo giusta il n. 8 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RS 173.71).
-340 RS 312.4
-341 Introdotto dal n. 1 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
+344 RS 312.4
+345 Introdotto dal n. 1 dell’all. alla LF del 19 mar. 2004 sulla ripartizione dei valori
 patrimoniali confiscati, in vigore dal 1° ago. 2004 (RS 312.4).
 
-138
+139
 
 Codice penale svizzero
 
 311.0
 
 Titolo nono: Degli stabilimenti
-Art. 382342
+Art. 382346
 1. Stabilimenti.
 Obbligo dei
 Cantoni di
@@ -8653,7 +8698,7 @@ inoltre provvedere che gli adolescenti collocati in una casa d’educazione poss
 
 stabilimenti; possono anche assicurarsi il diritto di usare stabilimenti
 d’altri Cantoni.
-Art. 384343
+Art. 384347
 Stabilimenti
 privati
 
@@ -8664,32 +8709,33 @@ custodia, in stabilimenti aperti per internati, in case per l’affidamento
 transitorio dei detenuti liberati condizionalmente o prossimi alla liberazione, in case di educazione per fanciulli e per adolescenti, in centri
 di osservazione, in case di educazione per adolescenti particolarmente
 difficili e in case di educazione al lavoro per le donne.
-Art. 385344
+Art. 385348
 
 2. Locali e stabilimenti per la
 carcerazione di
 adolescenti
 
-I Cantoni devono provvedere affinché siano disponibili locali o stabilimenti adatti alla carcerazione degli adolescenti (art. 95).
+346
 
-342
+I Cantoni devono provvedere affinché siano disponibili locali o stabilimenti adatti alla carcerazione degli adolescenti (art. 95).
 
 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 777 808; FF 1965 I 474).
-343 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
+347 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 777 808; FF 1965 I 474).
-344 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974
+348 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° gen. 1974
 (RU 1971 777 808, 1973 1840; FF 1965 I 474).
 
-139
+140
+
+311.0
 
 Codice penale svizzero
 
-311.0
-Art. 386345 a 390346
+Art. 386349 a 390350
 3. e 4. ...
 
-Art. 391347
+Art. 391351
 5. Vigilanza
 cantonale
 
@@ -8703,8 +8749,8 @@ Art. 392
 superiore
 della Confederazione
 
-Il Consiglio federale vigila all’osservanza delle disposizioni del presente Codice, nonché delle leggi e dei regolamenti destinati ad assicurarne l’applicazione (art. 102 n. 2 Cost.348).
-Art. 393349
+Il Consiglio federale vigila all’osservanza delle disposizioni del presente Codice, nonché delle leggi e dei regolamenti destinati ad assicurarne l’applicazione (art. 102 n. 2 Cost.352).
+Art. 393353
 
 Titolo decimo: Della grazia. Della revisione
 Art. 394
@@ -8713,7 +8759,7 @@ Competenza
 
 Per le sentenze pronunciate in applicazione del presente Codice o di
 altre leggi federali, il diritto di grazia spetta:
-a.350 all’Assemblea federale, nelle cause giudicate dalla Corte penale del Tribunale penale federale o da un’autorità amministrativa della Confederazione;
+a.354 all’Assemblea federale, nelle cause giudicate dalla Corte penale del Tribunale penale federale o da un’autorità amministrativa della Confederazione;
 b.
 
 all’autorità competente dei Cantoni nelle cause giudicate dalle
@@ -8723,15 +8769,13 @@ Art. 395
 Domanda
 di grazia
 
-345
-
-346
-347
-348
 349
-350
 
-140
+350
+351
+352
+353
+354
 
 1 La domanda di grazia può essere presentata dal condannato, dal suo
 
@@ -8750,9 +8794,11 @@ Abrogato dal n. I della LF del 18 mar. 1971 (RU 1971 777; FF 1965 I 474).
 Nuovo testo giusta il n. 8 dell’all. alla LF del 4 ott. 2002 sul Tribunale penale federale,
 in vigore dal 1° apr. 2004 (RS 173.71).
 
-311.0
+141
 
 Codice penale svizzero
+
+311.0
 
 2 Per crimini o delitti politici e per reati connessi con un crimine o un
 
@@ -8777,14 +8823,16 @@ condannato contro sentenze pronunciate in applicazione del presente
 Codice o di altre leggi federali, quando esistano fatti o mezzi di prova
 rilevanti che non erano noti al tribunale nel primo processo.
 
-Titolo undecimo: Disposizioni completive e finali351
-Art. 397bis 352
+Titolo undecimo: Disposizioni completive e finali355
+Art. 397bis 356
 Competenza
 del Consiglio
 federale a
 emanare
 disposizioni
 completive
+
+355
 
 1 Il Consiglio federale, uditi i Cantoni, è autorizzato a emanare dispo-
 
@@ -8814,18 +8862,17 @@ e.
 
 l’esecuzione, in giorni separati, dell’arresto e della carcerazione non superiori a due settimane e l’esecuzione della carcerazione in campi speciali e istituti analoghi;
 
-351
-
 Nuovo testo giusta il n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 777 808; FF 1965 I 474).
-352 Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
+356 Introdotto dal n. I della LF del 18 mar. 1971, in vigore dal 1° lug. 1971
 (RU 1971 777 808; FF 1965 I 474).
 
-141
+142
+
+311.0
 
 Codice penale svizzero
 
-311.0
 f.
 
 l’esecuzione dell’arresto e della carcerazione in modo che il
@@ -8874,28 +8921,26 @@ diritto federale
 zioni delle leggi penali federali contrarie allo stesso.
 2 Sono in ispecie abrogati:
 
-353
-354
-355
-356
 357
 358
-
-142
+359
+360
+361
+362
 
 a.
 
-il Codice penale federale del 4 febbraio 1853353; la legge federale del 30 luglio 1859354 sugli arruolamenti e sull’entrata in
+il Codice penale federale del 4 febbraio 1853357; la legge federale del 30 luglio 1859358 sugli arruolamenti e sull’entrata in
 servizio militare estero; il decreto federale del 5 giugno
-1902355 concernente la revisione dell’articolo 67 del Codice
-penale federale; la legge federale del 30 marzo 1906356 che
+1902359 concernente la revisione dell’articolo 67 del Codice
+penale federale; la legge federale del 30 marzo 1906360 che
 completa il Codice penale federale in quanto riguarda i delitti
-anarchici; la legge dell’8 ottobre 1936357 per reprimere fatti
+anarchici; la legge dell’8 ottobre 1936361 per reprimere fatti
 diretti a menomare l’indipendenza della Confederazione;
 
 b.
 
-la legge federale del 24 luglio 1852358 sulla estradizione di
+la legge federale del 24 luglio 1852362 sulla estradizione di
 delinquenti od imputati; la legge federale del 2 febbraio
 
 [RU III 335, VI 284 art. 5, 19 250, 28 127 art. 227 cpv. 1 n. 6; CS 3 286 art. 342 cpv. 2 n.
@@ -8906,71 +8951,76 @@ delinquenti od imputati; la legge federale del 2 febbraio
 [RU 53 37]
 [RU III 161, IX 87]
 
+143
+
 Codice penale svizzero
 
 311.0
-1872359 in complemento della legge d’estradizione; il concordato dell’8 giugno 1809 e dell’8 luglio 1818 relativo ai connotati, processure, arresti ed estradizioni di delinquenti o accusati, alle spese che ne risultano, agli interrogatori ed alla
+
+1872363 in complemento della legge d’estradizione; il concordato dell’8 giugno 1809 e dell’8 luglio 1818 relativo ai connotati, processure, arresti ed estradizioni di delinquenti o accusati, alle spese che ne risultano, agli interrogatori ed alla
 avocazione di testimoni in affari criminali, ed alla restituzione
 degli effetti rubati;
 
-359
-360
-361
-362
 363
 364
 365
 366
 367
-
 368
+369
+370
+371
+
+372
+
+144
 
 c.
 
 l’articolo 25 numero 3 della legge federale dell’11 aprile
-1889360 sulla esecuzione e sul fallimento;
+1889364 sulla esecuzione e sul fallimento;
 
 d.
 
-la legge federale del 1° luglio 1922361 concernente la commutazione della multa in prigionia e tutte le disposizioni delle
+la legge federale del 1° luglio 1922365 concernente la commutazione della multa in prigionia e tutte le disposizioni delle
 altre leggi federali concernenti la commutazione delle multe;
 
 e.
 
-gli articoli 55 a 59 della legge federale del 24 giugno 1902362
+gli articoli 55 a 59 della legge federale del 24 giugno 1902366
 concernente gli impianti elettrici a corrente forte e a corrente
 debole;
 
 f.
 
 gli articoli 36, 37, 42, 43, 44, 47, 49 a 53 capoverso 2 della
-legge federale dell’8 dicembre 1905363 sul commercio delle
+legge federale dell’8 dicembre 1905367 sul commercio delle
 derrate alimentari e degli oggetti d’uso e consumo;
 
 g.
 
-gli articoli 30 a 32 della legge federale del 24 giugno 1909364
+gli articoli 30 a 32 della legge federale del 24 giugno 1909368
 sui pesi e sulle misure;
 
 h.
 
-gli articoli 66 a 71 della legge federale del 7 aprile 1921365
+gli articoli 66 a 71 della legge federale del 7 aprile 1921369
 sulla Banca Nazionale Svizzera;
 
 i.
 
 nell’articolo 38 capoverso 3 della legge federale del 14 ottobre
-1922366 sulla corrispondenza telegrafica e telefonica, le parole
+1922370 sulla corrispondenza telegrafica e telefonica, le parole
 «e dei Cantoni»;
 
 k.
 
-nella legge federale del 2 ottobre 1924367 sul servizio delle
+nella legge federale del 2 ottobre 1924371 sul servizio delle
 poste: l’articolo 56 capoverso 1; l’articolo 58 in quanto concerne i segni di valore postali; l’articolo 62 numero 1 capoverso 4; nell’articolo 63, le parole «e dei Cantoni»;
 
 l.
 
-la legge federale del 19 dicembre 1924368 concernente l’uso
+la legge federale del 19 dicembre 1924372 concernente l’uso
 delittuoso di materie esplosive e di gas velenosi;
 
 [RU X 672]
@@ -8990,29 +9040,27 @@ art. 30 e 32.
 RU 1997 2452 appendice n. 1]
 [RU 41 228]
 
-143
+311.0
 
 Codice penale svizzero
 
-311.0
-
-m. la legge federale del 30 settembre 1925369 concernente la
+m. la legge federale del 30 settembre 1925373 concernente la
 repressione della tratta delle donne e dei fanciulli e la repressione della circolazione e del traffico delle pubblicazioni
 oscene;
 n.
 
-gli articoli 13 a 18, 23 a 25, e 27 della legge federale del 3 giugno 1931370 sulle monete;
+gli articoli 13 a 18, 23 a 25, e 27 della legge federale del 3 giugno 1931374 sulle monete;
 
 o.
 
-gli articoli 9, 10 numeri 1 e 4, 19, 20, 21, 27 capoverso 2371,
+gli articoli 9, 10 numeri 1 e 4, 19, 20, 21, 27 capoverso 2375,
 71, 72, 260, 261, 262 capoversi 1 e 2, 263 capoversi 1, 2 e 4,
 327 a 330 e 335 a 338 della legge federale del 15 giugno
-1934372 sulla procedura penale;
+1934376 sulla procedura penale;
 
 p.
 
-gli articoli 1 a 7 del decreto federale del 21 giugno 1935373 per
+gli articoli 1 a 7 del decreto federale del 21 giugno 1935377 per
 garantire la sicurezza della Confederazione.
 
 Art. 399
@@ -9026,35 +9074,37 @@ della legislazione federale sono modificate come segue:
 a.
 
 l’articolo 3 numero 15 della legge federale del 22 gennaio
-1892374 sull’estradizione agli Stati stranieri sarà del tenore
+1892378 sull’estradizione agli Stati stranieri sarà del tenore
 seguente:
 ...
 
 b.
 
 negli articoli 39, 40 e 41 della legge federale dell’8 dicembre
-1905375 sul commercio delle derrate alimentari e degli oggetti
+1905379 sul commercio delle derrate alimentari e degli oggetti
 d’uso e consumo, la pena privativa della libertà sarà la pena
 dell’arresto;
 
 c.
 
-l’articolo 11 ultimo capoverso della legge federale del 2 ottobre 1924376 sui prodotti stupefacenti sarà del tenore seguente:
-...
+l’articolo 11 ultimo capoverso della legge federale del 2 ottobre 1924380 sui prodotti stupefacenti sarà del tenore seguente:
 
 d.
 
 l’articolo 262 capoverso 3 della legge federale del 15 giugno
-1934377 sulla procedura penale sarà del tenore seguente:
+1934381 sulla procedura penale sarà del tenore seguente:
+
 ...
 
-369
-370
-371
-372
+...
+
 373
 374
 375
+376
+377
+378
+379
 
 [RU 42 9]
 [CS 6 53. RU 1953 213 art. 19]
@@ -9064,19 +9114,18 @@ RS 312.0. Ora, gli art. 71 e 72 hanno un nuovo testo.
 [CS 3 481. CS 1982 846 art. 109 cpv. 1]
 [CS 4 463; RU 1979 1758, 1985 1992 n. I 1,1991 362 n. II 404. RU 1995 1469
 art. 58 lett. a]. Vedi ora la LF del 9 ott. 1992 sulle derrate alimentari (RS 817.0).
-376 [CS 4 439. RU 1952 245 art. 37 cpv. 2]
-377 RS 312.0. La modificazione qui appresso è inserita nella L menzionata.
+380 [CS 4 439. RU 1952 245 art. 37 cpv. 2]
+381 RS 312.0. La modificazione qui appresso è inserita nella L menzionata.
 
-144
-
-311.0
+145
 
 Codice penale svizzero
 
+311.0
 e.
 
 l’articolo 263 capoverso 3 della legge federale del 15 giugno
-1934378 sulla procedura penale sarà del tenore seguente:
+1934382 sulla procedura penale sarà del tenore seguente:
 ...
 
 Art. 400
@@ -9089,7 +9138,7 @@ dei Cantoni.
 2 Sono però riservate le disposizioni di diritto penale dei Cantoni sopra
 
 materie che il presente Codice ha espressamente riservate alla legislazione cantonale.
-Art. 400bis 379
+Art. 400bis 383
 Art. 401
 Attuazione del
 Codice
@@ -9100,45 +9149,45 @@ Codice
 vazione del Consiglio federale le necessarie leggi di applicazione. Se
 un Cantone lascia trascorrere invano questo termine, il Consiglio federale emana provvisoriamente, invece del Cantone i regolamenti necessari e ne informa l’Assemblea federale.
 
-Disposizioni finali della modificazione del 18 marzo 1971380
+Disposizioni finali della modificazione del 18 marzo 1971384
 II
-La riforma degli stabilimenti, resa necessaria dalla presente legge381,
+La riforma degli stabilimenti, resa necessaria dalla presente legge385,
 deve essere eseguita dai Cantoni il più presto possibile, e in ogni caso
 entro dieci anni dall’entrata in vigore delle disposizioni modificate.
 Per gli istituti di cui all’articolo 93ter CP, il termine è di dodici anni al
 massimo. Il Consiglio federale prenderà le disposizioni necessarie per
-il periodo transitorio.382
-378
-379
+il periodo transitorio.386
+382
+383
 
 La modificazione qui appresso è inserita nella L menzionata.
 Introdotto dal n. VII della LF del 23 mar. 1979 sulla protezione della sfera segreta
 personale (RU 1979 1170; FF 1976 I 479, II 1545). Abrogato dal n.1 dell’all. alla LF del
 6 ott. 2000 sulla sorveglianza della corrispondenza postale e del traffico delle
 telecomunicazioni (RS 780.1).
-380 LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474) e,
+384 LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474) e,
 per gli art. 49 n. 4 cma 2, 82 a 99, 370, 372, 373, 379 n. 1 cma 2, 385 e 391, dal
 1° gen. 1974 (RU 1973 1840).
-381 LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474) e,
+385 LF del 18 mar. 1971, in vigore dal 1° lug. 1971 (RU 1971 777 808; FF 1965 I 474) e,
 per gli art. 49 n. 4 cma 2, 82 a 99, 370, 372, 373, 379 n. 1 cma 2, 385 e 391, dal
 1° gen. 1974 (RU 1973 1840).
-382 Nuovo testo giusta il n. I del DF del 7 ott. 1983, in vigore fino al 31 dic. 1985
+386 Nuovo testo giusta il n. I del DF del 7 ott. 1983, in vigore fino al 31 dic. 1985
 (RU 1983 1346; FF 1983 III 309).
 
-145
+146
 
 Codice penale svizzero
 
 311.0
-III
 
+III
 1. Il rapporto tra le nuove disposizioni e il diritto vigente si determina
 secondo le norme sancite negli articoli 336 lettera e, 337 e 338.
 2. L’articolo 100bis numero 4 ha effetto soltanto fino all’istituzione di
 uno stabilimento chiuso d’educazione al lavoro.
 3. Gli effetti che la legislazione federale e cantonale connetteva finora
 alla privazione dei diritti civici non valgono in materia di ineleggibilità (art. 51).
-L’articolo 1 della legge federale del 29 aprile 1920383 sugli effetti di
+L’articolo 1 della legge federale del 29 aprile 1920387 sugli effetti di
 diritto pubblico del pignoramento infruttuoso e del fallimento è modificato come segue:
 ...
 Gli effetti delle privazioni dei diritti civici pronunciate in sentenze
@@ -9146,12 +9195,12 @@ anteriori cessano con l’entrata in vigore della presente legge in quanto
 non concernono l’eleggibilità a membro di un’autorità o a un pubblico
 ufficio.
 4. L’articolo 241 capoverso 1 della legge federale del 15 giugno
-1934384 sulla procedura penale è modificato come segue:
+1934388 sulla procedura penale è modificato come segue:
 ...
 
 Tenore del nuovo art. 386 giusta la modifica del
-13 dicembre 2002385
-Art. 386386
+13 dicembre 2002389
+Art. 386390
 1. Misure
 preventive
 
@@ -9166,17 +9215,17 @@ capoverso 1 oppure istituire e sostenere simili organizzazioni.
 
 delle misure preventive.
 
-383
-384
-385
-386
-
-146
+387
+388
+389
+390
 
 [CS 3 70, 1971 n. III 3, 1986 II 4. RU 1995 1227 all. n. 7]
 RS 312.0. La modificazione qui appresso è inserita nella L menzionata
 FF 2002 7351
-In vigore dal 1° gen. 2006 giusta l'O del 2 dic. 2005 (RU 2005 5723).
+In vigore dal 1° gen. 2006 giusta l’O del 2 dic. 2005 (RU 2005 5723).
+
+147
 
 Codice penale svizzero
 
@@ -9229,6 +9278,8 @@ Circostanze personali
 6. Punibilità dei mass media
 Tutela delle fonti
 
+148
+
 Art. 9
 Art. 10
 Art. 11
@@ -9247,11 +9298,8 @@ Art. 26
 Art. 27
 Art. 27bis
 
-147
-
 Codice penale svizzero
 
-311.0
 7. Querela della parte lesa.
 Diritto di querela
 Termine
@@ -9261,6 +9309,8 @@ Desistenza
 Legge, dovere d’ufficio o professionale
 Legittima difesa
 Stato di necessità
+
+311.0
 
 Art. 28
 Art. 29
@@ -9299,8 +9349,6 @@ Privazione della potestà dei genitori e della tutela
 Interdizione dell’esercizio di una professione, di un’industria
 o di un commercio
 
-148
-
 Art. 35
 Art. 36
 Art. 37
@@ -9323,8 +9371,11 @@ Art. 52
 Art. 53
 Art. 54
 
+149
+
 Codice penale svizzero
 
+311.0
 Espulsione
 Divieto di frequentare osterie
 6. Altre misure.
@@ -9336,7 +9387,6 @@ Assegnamenti alla parte lesa
 Pubblicazione della sentenza
 Casellario giudiziale
 
-311.0
 Art. 55
 Art. 56
 Art. 57
@@ -9380,6 +9430,8 @@ Decorrenza
 Sospensione e interruzione
 3. Imprescrittibilità
 
+150
+
 Art. 70
 Art. 71
 Art. 72
@@ -9387,8 +9439,6 @@ Art. 73
 Art. 74
 Art. 75
 Art. 75bis
-
-149
 
 Codice penale svizzero
 
@@ -9449,8 +9499,6 @@ Rinvio della decisione su pene o misure
 Rinuncia ad ogni misura o pena
 Cancellazione dell’iscrizione nel casellario giudiziale
 
-150
-
 Art. 89
 Art. 90
 Art. 91
@@ -9465,6 +9513,8 @@ Art. 96
 Art. 97
 Art. 98
 Art. 99
+
+151
 
 Codice penale svizzero
 
@@ -9527,6 +9577,8 @@ gravidanza
 Interruzione non punibile della gravidanza
 Contravvenzioni commesse dal medico
 
+152
+
 Art. 111
 Art. 112
 Art. 113
@@ -9538,11 +9590,11 @@ Art. 118
 Art. 119
 Art. 120
 Art. 121
-151
+
+311.0
 
 Codice penale svizzero
 
-311.0
 3. Lesioni personali.
 Lesioni gravi
 Lesioni semplici
@@ -9553,7 +9605,6 @@ Abbandono
 Omissione di soccorso
 Falso allarme
 Esposizione a pericolo della vita altrui
-
 Rissa
 Aggressione
 Rappresentazione di atti di cruda violenza
@@ -9597,7 +9648,6 @@ Frode dello scotto
 Conseguimento fraudolento di una prestazione
 Fabbricazione e immissione in commercio di dispositivi per
 l’illecita decodificazione di offerte in codice
-152
 
 Art. 137
 Art. 138
@@ -9617,6 +9667,9 @@ Art. 148
 Art. 149
 Art. 150
 Art. 150bis
+153
+
+311.0
 
 Codice penale svizzero
 
@@ -9649,7 +9702,6 @@ Persone giuridiche e società
 Cumulo di pena privativa della libertà e multa
 Reati di poca entità
 
-311.0
 Art. 151
 Art. 152
 Art. 153
@@ -9687,14 +9739,14 @@ Disposizione comune
 Ingiuria
 Prescrizione
 
+154
+
 Art. 173
 Art. 174
 Art. 175
 Art. 176
 Art. 177
 Art. 178
-
-153
 
 Codice penale svizzero
 
@@ -9756,8 +9808,6 @@ Promovimento della prostituzione
 Tratta di esseri umani
 4. Pornografia
 
-154
-
 Art. 187
 Art. 188
 Art. 189
@@ -9770,10 +9820,11 @@ Art. 195
 Art. 196
 Art. 197
 
-311.0
+155
 
 Codice penale svizzero
 
+311.0
 5. Contravvenzioni contro l’integrità sessuale.
 Molestie sessuali
 Esercizio illecito della prostituzione
@@ -9837,20 +9888,20 @@ Propagazione di malattie dell’uomo
 Propagazione di epizoozie
 Propagazione di parassiti pericolosi
 Inquinamento di acque potabili
+156
 
 Art. 230bis
 Art. 231
 Art. 232
 Art. 233
 Art. 234
-155
 
 Codice penale svizzero
 
-311.0
 Fabbricazione di foraggi nocivi
 Commercio di foraggi adulterati
 
+311.0
 Art. 235
 Art. 236
 
@@ -9917,7 +9968,6 @@ Sommossa
 Atti preparatori punibili
 Organizzazione criminale
 Messa in pericolo della sicurezza pubblica con armi
-156
 
 Art. 258
 Art. 259
@@ -9925,11 +9975,11 @@ Art. 260
 Art. 260bis
 Art. 260ter
 Art. 260quater
-
-311.0
+157
 
 Codice penale svizzero
 
+311.0
 Finanziamento del terrorismo
 Perturbamento della libertà di credenza e di culto
 Discriminazione razziale
@@ -9998,19 +10048,19 @@ Titolo quattordicesimo: Dei delitti contro la volontà
 popolare
 Perturbamento ed impedimento di elezioni e votazioni
 Attentati contro il diritto di voto
+158
 
 Art. 279
 Art. 280
-157
 
 Codice penale svizzero
 
-311.0
 Corruzione elettorale
 Frode elettorale
 Incetta di voti
 Violazione del segreto del voto
 
+311.0
 Art. 281
 Art. 282
 Art. 282bis
@@ -10070,7 +10120,6 @@ Carente diligenza in operazioni finanziarie e diritto di comunicazione
 Dichiarazione falsa di una parte in giudizio
 Falsa testimonianza, falsa perizia, falsa traduzione od
 interpretazione
-158
 
 Art. 303
 Art. 304
@@ -10079,8 +10128,11 @@ Art. 305bis
 Art. 305ter
 Art. 306
 Art. 307
+159
 
 Codice penale svizzero
+
+311.0
 
 Attenuazione di pene
 Cause amministrative e procedura davanti a tribunali
@@ -10088,7 +10140,6 @@ internazionali
 Liberazione di detenuti
 Ammutinamento di detenuti
 
-311.0
 Art. 308
 Art. 309
 Art. 310
@@ -10149,16 +10200,16 @@ Inosservanza delle norme legali sulla contabilità
 Infrazioni alle disposizioni sulla protezione dei conduttori di
 locali d’abitazione e commerciali
 
+160
+
 Art. 323
 Art. 324
 Art. 325
 Art. 325bis
 
-159
+311.0
 
 Codice penale svizzero
-
-311.0
 
 Persone giuridiche, società commerciali e ditte individuali
 1. Nel caso degli articoli 323–325
@@ -10220,13 +10271,12 @@ Indagini in caso di criminalità organizzata, finanziamento
 del terrorismo e criminalità economica
 2. Giurisdizione cantonale
 
-160
-
 Art. 340
 Art. 340bis
 Art. 341 e 342
 Art. 343
 Art. 344
+161
 
 Codice penale svizzero
 
@@ -10270,6 +10320,10 @@ d. Sistema informatizzato di gestione e indice informatizzato
 delle persone e dei fascicoli in seno all’Ufficio federale di
 polizia
 Art. 351octies
+e. Cooperazione con Europol. Scambio di dati
+Art. 351novies
+Estensione del mandato
+Art. 351decies
 3. Assistenza fra le autorità.
 Obbligo dei Cantoni
 Art. 352
@@ -10291,24 +10345,23 @@ contro minorenni
 Obbligo d’avviso
 Diritto d’avviso
 
+Titolo quinto: Del casellario giudiziale
+162
+
 Art. 358bis
 Art. 358ter
 
-Titolo quinto: Del casellario giudiziale
-Scopo
-Contenuto
-
-Art. 359
-Art. 360
-161
-
 Codice penale svizzero
 
-311.0
+Scopo
+Contenuto
 Trattamento dei dati e accesso
 Misure e pene per adolescenti
 Estratti del casellario
 
+311.0
+Art. 359
+Art. 360
 Art. 360bis
 Art. 361
 Art. 362
@@ -10369,22 +10422,23 @@ Titolo nono: Degli stabilimenti
 Obbligo dei Cantoni di istituirli
 Obblighi dei Cantoni per l’esercizio
 Stabilimenti privati
-2. Locali e stabilimenti per la carcerazione di adolescenti
-3. e 4. ...
-162
 
 Art. 382
 Art. 383
 Art. 384
-Art. 385
-Art. 386 a 390
+163
 
 Codice penale svizzero
 
+311.0
+
+2. Locali e stabilimenti per la carcerazione di adolescenti
+3. e 4. ...
 5. Vigilanza cantonale
 6. Vigilanza superiore della Confederazione
 
-311.0
+Art. 385
+Art. 386 a 390
 Art. 391
 Art. 392
 Art. 393
@@ -10421,12 +10475,6 @@ Tenore del nuovo art. 386 giusta la modifica del 13
 dicembre 2002
 1. Misure preventive
 
-Art. 386
-
-163
-
-311.0
-
 164
 
-Codice penale svizzero
+Art. 386

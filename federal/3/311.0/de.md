@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/54/757_781_799"
 title: "Schweizerisches Strafgesetzbuch vom 21. Dezember 1937"
 short: "StGB"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20060101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/54/757_781_799/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-54-757_781_799-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Schweizerisches Strafgesetzbuch
 
 311.0
 
-vom 21. Dezember 1937 (Stand am 27. Dezember 2005)
+vom 21. Dezember 1937 (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 64bis der Bundesverfassung1, 2,
@@ -7764,7 +7764,35 @@ SR 120
 
 Schweizerisches Strafgesetzbuch
 
+Art. 351novies 291
+e. Zusammenarbeit mit Europol
+Datenaustausch
+
+1 Das
+
+Bundesamt für Polizei kann dem Europäischen Polizeiamt
+(Europol) Personendaten, einschliesslich besonders schützenswerter
+Personendaten und Persönlichkeitsprofile, weitergeben.
+
+2 Für die Weitergabe dieser Daten gelten insbesondere die Voraus-
+
+setzungen nach den Artikeln 3 und 10–13 des Abkommens vom
+24. September 2004292 zwischen der Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt.
+3 Gleichzeitig mit der Weitergabe von Daten unterrichtet das Bundes-
+
+amt für Polizei Europol über die Zweckbestimmung der Daten sowie
+über alle Beschränkungen hinsichtlich ihrer Bearbeitung, die ihm
+selbst nach Massgabe der eidgenössischen oder der kantonalen
+Gesetzgebung auferlegt sind.
+Art. 351decies 293
+Mandatserweiterung
+
+Der Bundesrat wird ermächtigt, mit Europol im Rahmen von Artikel 3
+Absatz 3 des Abkommens vom 24. September 2004294 zwischen der
+Schweizerischen Eidgenossenschaft und dem Europäischen Polizeiamt
+Änderungen des Mandatsbereichs zu vereinbaren.
 Art. 352
+
 3. Rechtshilfe.
 Verpflichtung
 gegenüber dem
@@ -7781,13 +7809,38 @@ Schweiz zu vollziehen.
 
 digten oder Verurteilten nur bei politischen oder durch eine Veröffentlichung in einem Medium begangenen Verbrechen oder Vergehen
 verweigern. Im Falle der Verweigerung ist der Kanton verpflichtet, die
-Beurteilung des Beschuldigten selbst zu übernehmen.291
+Beurteilung des Beschuldigten selbst zu übernehmen.295
 3 Der Zugeführte darf vom ersuchenden Kanton weder wegen eines
 
 politischen noch wegen eines durch eine Veröffentlichung in einem
 Medium begangenen Verbrechens oder Vergehens, noch wegen einer
+291
+
+292
+293
+
+294
+295
+
+132
+
+Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die
+Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006
+(AS 2006 1017 1018; BBl 2005 983).
+SR 0.360.268.2
+Eingefügt durch Art. 2 des BB vom 7. Okt. 2005 über die Genehmigung und die
+Umsetzung des Abk. zwischen der Schweiz und dem Europol, in Kraft seit 1. April 2006
+(AS 2006 1017 1018; BBl 2005 983).
+SR 0.360.268.2
+Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
+(AS 1998 852 856; BBl 1996 IV 525).
+
+311.0
+
+Bundesgesetz
+
 Übertretung kantonalen Rechts verfolgt werden, es sei denn, dass die
-Zuführung wegen einer solchen Straftat bewilligt worden ist.292
+Zuführung wegen einer solchen Straftat bewilligt worden ist.296
 Art. 353
 Verfahren
 
@@ -7808,26 +7861,12 @@ Unentgeltlichkeit 1 Die Rechtshilfe wird unentgeltlich geleistet. Immerhin sind 
 
 für wissenschaftliche oder technische Gutachten durch die ersuchende
 Behörde zu ersetzen.
-2 Artikel 27 Absatz 1 des Bundesgesetzes vom 15. Juni 1934293 über
+2 Artikel 27 Absatz 1 des Bundesgesetzes vom 15. Juni 1934297 über
 die Bundesstrafrechtspflege bleibt vorbehalten.
 3 Werden einer Partei Kosten auferlegt, so sind ihr im gleichen Masse
 
 die bei Leistung der Rechtshilfe entstandenen Kosten zu überbinden,
 auch wenn die ersuchende Behörde zum Ersatz nicht verpflichtet ist.
-291
-
-Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
-(AS 1998 852 856; BBl 1996 IV 525).
-292 Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
-(AS 1998 852 856; BBl 1996 IV 525).
-293 SR 312.0. Heute: Art. 27bis Abs. 1.
-
-132
-
-311.0
-
-Bundesgesetz
-
 Art. 355
 Amtshandlungen
 in andern
@@ -7851,12 +7890,24 @@ Post vorgeladen werden. Zeugen dürfen einen angemessenen Vorschuss der Reisekos
 und Sachverständige sind verpflichtet, der Vorladung in
 einen andern Kanton Folge zu leisten.
 
+296
+
+Fassung gemäss Ziff. I des BG vom 10. Okt. 1997, in Kraft seit 1. April 1998
+(AS 1998 852 856; BBl 1996 IV 525).
+297 SR 312.0. Heute: Art. 27bis Abs. 1.
+
+133
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 5 An
 
 Personen, die in einem andern Kanton wohnen, können Entscheide und Urteile sowie Strafbefehle und Strafmandate nach den für
 Gerichtsurkunden aufgestellten Vorschriften des Postverkehrsgesetzes
-vom 2. Oktober 1924294 zugestellt werden, auch wenn eine ausdrückliche Annahmeerklärung des Angeschuldigten nötig ist, um das Strafverfahren ohne dessen Einvernahme oder ohne gerichtliche Beurteilung abzuschliessen. Die Unterzeichnung der an den Absender
-zurückgehenden Empfangsbestätigung gilt nicht als Annahmeerklärung des Angeschuldigten.295
+vom 2. Oktober 1924298 zugestellt werden, auch wenn eine ausdrückliche Annahmeerklärung des Angeschuldigten nötig ist, um das Strafverfahren ohne dessen Einvernahme oder ohne gerichtliche Beurteilung abzuschliessen. Die Unterzeichnung der an den Absender
+zurückgehenden Empfangsbestätigung gilt nicht als Annahmeerklärung des Angeschuldigten.299
 
 Art. 356
 Nacheile
@@ -7869,38 +7920,47 @@ Kantons zu verfolgen und dort festzunehmen.
 
 Haftbefehls ermächtigten Beamten des Kantons der Festnahme zuzuführen. Dieser hört den Festgenommenen zu Protokoll an und trifft die
 erforderlichen weitern Verfügungen.
-
-294
-
-[BS 7 754; AS 1949 827, 1967 1485, 1969 1117 Ziff. II 1232, 1972 2667, 1974 1857
-Anhang Ziff. 17, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI, 1987 1974 Art. 54
-Ziff. 4, 1993 901 Anhang Ziff. 17 3128 Art. 22, 1995 5489. AS 1997 2452 Anhang
-Ziff. 1]
-295 Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-
-133
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-Art. 357296
+Art. 357300
 Anstände
 zwischen
 Kantonen
 
 Anstände in der Rechtshilfe zwischen Bund und Kantonen oder zwischen Kantonen entscheidet das Bundesstrafgericht. Bis dieser Entscheid erfolgt, sind angeordnete Sicherheitsmassregeln aufrechtzuerhalten.
-Art. 358297
+Art. 358301
 
 Mitteilung bei
 Pornographie
 
+298
+
+299
+300
+301
+302
+
+134
+
 Stellt eine Untersuchungsbehörde fest, dass pornographische Gegenstände (Art. 197 Ziff. 3) in einem fremden Staat hergestellt oder von
 dort aus eingeführt worden sind, so informiert sie sofort die zur
-Bekämpfung der Pornographie eingesetzte Zentralstelle des Bundesamtes für Polizei298.
+Bekämpfung der Pornographie eingesetzte Zentralstelle des Bundesamtes für Polizei302.
 
-Vierter Titelbis:299
+[BS 7 754; AS 1949 827, 1967 1485, 1969 1117 Ziff. II 1232, 1972 2667, 1974 1857
+Anhang Ziff. 17, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI, 1987 1974 Art. 54
+Ziff. 4, 1993 901 Anhang Ziff. 17 3128 Art. 22, 1995 5489. AS 1997 2452 Anhang
+Ziff. 1]
+Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 777 807; BBl 1965 I 561).
+Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. April 2004 (SR 173.71).
+Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992
+(AS 1992 1670 1678; BBl 1985 II 1009).
+Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+311.0
+
+Bundesgesetz
+
+Vierter Titelbis:303
 Mitteilung bei strafbaren Handlungen gegenüber
 Unmündigen
 Art. 358bis
@@ -7911,32 +7971,16 @@ Art. 358ter
 
 Mitteilungsrecht
 
-296
-
 Ist an einem Unmündigen eine strafbare Handlung begangen worden,
 so sind die zur Wahrung des Amts- und Berufsgeheimnisses (Art. 320
 und 321) verpflichteten Personen berechtigt, dies in seinem Interesse
 den vormundschaftlichen Behörden zu melden.
 
-Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
-297 Fassung gemäss Ziff. 1 des BG vom 21. Juni 1991, in Kraft seit 1. Okt. 1992
-(AS 1992 1670 1678; BBl 1985 II 1009).
-298 Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-299 Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
-(AS 1989 2449 2456; BBl 1985 II 1009).
-
-134
-
-311.0
-
-Bundesgesetz
-
 Fünfter Titel: Strafregister
-Art. 359300
+Art. 359304
 Zweck
 
-1 Das Bundesamt für Justiz301 führt unter Mitwirkung anderer Bundes-
+1 Das Bundesamt für Justiz305 führt unter Mitwirkung anderer Bundes-
 
 behörden und der Kantone (Art. 360bis Abs. 1) ein automatisiertes
 Strafregister über Verurteilungen und Gesuche um Strafregisterauszug
@@ -7947,16 +7991,6 @@ Register getrennt bearbeitet.
 2 Das Register dient der Unterstützung von Behörden des Bundes und
 
 der Kantone bei der Erfüllung folgender Aufgaben:
-
-300
-301
-
-302
-303
-
-304
-305
-
 a.
 
 Durchführung von Strafverfahren;
@@ -7977,13 +8011,28 @@ e.
 
 Verhängung und Aufhebung von Fernhaltemassnahmen
 gegenüber Ausländern nach dem Bundesgesetz vom 26. März
-1931302 über Aufenthalt und Niederlassung der Ausländer
-sowie der übrigen Ausweisungen und Landesverweisungen;
 
+303
+
+Eingefügt durch Ziff. I des BG vom 23. Juni 1989, in Kraft seit 1. Jan. 1990
+(AS 1989 2449 2456; BBl 1985 II 1009).
+304 Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 3505 3508; BBl 1997 IV 1293).
+305 Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
+ganzen Text vorgenommen.
+
+135
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+1931306 über Aufenthalt und Niederlassung der Ausländer
+sowie der übrigen Ausweisungen und Landesverweisungen;
 f.
 
 Prüfung der Asylwürdigkeit nach dem Asylgesetz vom
-5. Oktober 1979303;
+5. Oktober 1979307;
 
 g.
 
@@ -7992,7 +8041,7 @@ Einbürgerungsverfahren;
 h.
 
 Erteilung und Entzug von Führer- oder Lernfahrausweisen
-nach dem Strassenverkehrsgesetz vom 19. Dezember 1958304;
+nach dem Strassenverkehrsgesetz vom 19. Dezember 1958308;
 
 i.
 
@@ -8001,31 +8050,13 @@ Durchführung des konsularischen Schutzes;
 j.
 
 statistische Bearbeitung nach dem Bundesstatistikgesetz vom
-9. Oktober 1992305;
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3505 3508; BBl 1997 IV 1293).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Text vorgenommen.
-SR 142.20
-[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1, 1994 1634 Ziff. I
-8.1 2876, 1995 146 Ziff. II 1126 Ziff. II 1 4356, 1997 2372 2394, 1998 1582.
-AS 1999 2262 Art. 120 Bst. a]. Siehe heute das Asylgesetz vom 26 Juni 1998
-(SR 142.31).
-SR 741.01
-SR 431.01
-
-135
-
-311.0
-
-Schweizerisches Strafgesetzbuch
+9. Oktober 1992309;
 
 k.
 
 Verhängung oder Aufhebung vormundschaftlicher Massnahmen oder von Massnahmen des fürsorgerischen Freiheitsentzuges.
 
-Art. 360306
+Art. 360310
 Inhalt
 
 1 Im Register sind nur Personen aufgeführt, die im Gebiete der Eidge-
@@ -8033,6 +8064,9 @@ Inhalt
 nossenschaft verurteilt worden sind, sowie im Ausland verurteilte
 Schweizer.
 2 Ins Register sind aufzunehmen:
+
+306
+307
 
 a.
 
@@ -8061,7 +8095,23 @@ während zwei Jahren Gesuche von Strafjustizbehörden um
 Strafregisterauszug im Rahmen eines in der Schweiz hängigen
 Strafverfahrens wegen Verbrechen und Vergehen.
 
-Art. 360bis 307
+SR 142.20
+[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3 Abs. 1, 1994 1634 Ziff. I
+8.1 2876, 1995 146 Ziff. II 1126 Ziff. II 1 4356, 1997 2372 2394, 1998 1582.
+AS 1999 2262 Art. 120 Bst. a]. Siehe heute das Asylgesetz vom 26 Juni 1998
+(SR 142.31).
+308 SR 741.01
+309 SR 431.01
+310 Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 3505 3508; BBl 1997 IV 1293).
+
+136
+
+311.0
+
+Bundesgesetz
+
+Art. 360bis 311
 Bearbeitung
 der Daten und
 Einsicht
@@ -8094,20 +8144,7 @@ die Koordinationsstellen der Kantone.
 Personendaten über Verurteilungen (Art. 360 Abs. 2) nehmen:
 a.
 
-306
-
 die Behörden nach Absatz 1;
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3505 3508; BBl 1997 IV 1293).
-307 Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3505 3508; BBl 1997 IV 1293).
-
-136
-
-311.0
-
-Bundesgesetz
 
 b.
 
@@ -8115,16 +8152,16 @@ die Bundesanwaltschaft;
 
 c.
 
-das Bundesamt für Polizei308 im Rahmen von gerichtspolizeilichen Ermittlungsverfahren;
+das Bundesamt für Polizei312 im Rahmen von gerichtspolizeilichen Ermittlungsverfahren;
 
 d.
 
 die Untergruppe Personelles der Armee;
 
-e.309 das Bundesamt für Migration;
+e.313 das Bundesamt für Migration;
 f.
 
-... 310;
+... 314;
 
 g.
 
@@ -8139,47 +8176,25 @@ i.
 die Bundesbehörden, die zuständig sind für die Durchführung
 von Personensicherheitsüberprüfungen im Sinne von Artikel 2
 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März
-1997311 über Massnahmen zur Wahrung der inneren Sicherheit;
+1997315 über Massnahmen zur Wahrung der inneren Sicherheit;
 
-j.312 die Vollzugsstelle für den Zivildienst.
+j.316 die Vollzugsstelle für den Zivildienst.
 3 Der
 
 Bundesrat kann, wenn es die Anzahl der Auskunftsersuchen
-rechtfertigt, nach Anhörung des Eidgenössischen Datenschutzbeauftragten bis zur Inkraftsetzung der Rechtsgrundlagen in einem formellen Gesetz die Einsichtsrechte nach Absatz 2 auf weitere Justiz- und
-Verwaltungsbehörden des Bundes und der Kantone ausdehnen.
-
-4 Personendaten aus den registrierten Gesuchen um Strafregisterauszug
-
-im Rahmen von hängigen Strafverfahren dürfen nur durch die Behörden nach Absatz 2 Buchstaben a–e bearbeitet werden.
-5 Jeder Kanton bestimmt für die Bearbeitung der Daten im Register
-
-eine Koordinationsstelle.
-6 Der Bundesrat legt die Einzelheiten fest, insbesondere:
-
-308
-309
-
-310
+rechtfertigt, nach Anhörung des Eidgenössischen Datenschutzbeauftragten bis zur Inkraftsetzung der Rechtsgrundlagen in einem formel-
 
 311
 312
+313
 
-a.
+314
 
-die Verantwortung für die Datenbearbeitung;
+315
+316
 
-b.
-
-die Kategorien der zu erfassenden Daten und deren Aufbewahrungsfristen;
-
-c.
-
-die Zusammenarbeit mit den betroffenen Behörden;
-
-d.
-
-die Aufgaben der Koordinationsstellen;
-
+Eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 3505 3508; BBl 1997 IV 1293).
 Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I 3 der V vom 3. Nov. 2004 über die Anpassung gesetzlicher
 Bestimmungen infolge der Zusammenlegung der Bundesämter IMES und BFF, in Kraft
@@ -8197,6 +8212,32 @@ Eingefügt durch Ziff. II des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
 
 Schweizerisches Strafgesetzbuch
 
+len Gesetz die Einsichtsrechte nach Absatz 2 auf weitere Justiz- und
+Verwaltungsbehörden des Bundes und der Kantone ausdehnen.
+4 Personendaten aus den registrierten Gesuchen um Strafregisterauszug
+
+im Rahmen von hängigen Strafverfahren dürfen nur durch die Behörden nach Absatz 2 Buchstaben a–e bearbeitet werden.
+5 Jeder Kanton bestimmt für die Bearbeitung der Daten im Register
+
+eine Koordinationsstelle.
+6 Der Bundesrat legt die Einzelheiten fest, insbesondere:
+
+a.
+
+die Verantwortung für die Datenbearbeitung;
+
+b.
+
+die Kategorien der zu erfassenden Daten und deren Aufbewahrungsfristen;
+
+c.
+
+die Zusammenarbeit mit den betroffenen Behörden;
+
+d.
+
+die Aufgaben der Koordinationsstellen;
+
 e.
 
 das Auskunftsrecht und die übrigen Verfahrensrechte zum
@@ -8212,7 +8253,7 @@ h.
 
 die elektronische Datenweitergabe an das Bundesamt für Statistik.
 
-Art. 361313
+Art. 361317
 Massnahmen
 und Strafen
 betreffend
@@ -8221,46 +8262,41 @@ Jugendliche
 In das Strafregister sind auch aufzunehmen die gegenüber Jugendlichen wegen eines Verbrechens oder Vergehens verhängten Massnahmen und Strafen, mit Ausnahme des Verweises und der Busse. Die
 wegen eines Vergehens erfolgten Eintragungen sind von vorneherein
 als gelöscht zu behandeln.
-Art. 362314
-Art. 363315
+Art. 362318
+Art. 363319
 
 Mitteilung der
 Eintragungen
 
-1 Die zuständige Bundesbehörde kann die Eintragungen im Register
-
-dem Heimatstaat des Verurteilten mitteilen.316
-2 An Privatpersonen dürfen keine Auszüge aus dem Strafregister abge-
-
-geben werden. Jedermann hat jedoch das Recht, Registerauszüge, die
-seine Person betreffen, zu verlangen. Diese Registerauszüge enthalten
-weder Angaben zu gelöschten Einträgen noch zu Gesuchen um Strafregisterauszug im Rahmen von hängigen Strafverfahren.317
-3 Der
-
-Bundesrat ist befugt, für Registerauszüge, die zu besondern
-Zwecken ausgestellt werden, einschränkende Bestimmungen aufzustellen.
-
-313
-314
-315
-316
 317
 
-138
+1 Die zuständige Bundesbehörde kann die Eintragungen im Register
+
+dem Heimatstaat des Verurteilten mitteilen.320
 
 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
 (AS 1971 777 807; BBl 1965 I 561).
-Aufgehoben durch Ziff. I des BG vom 18. Juni 1999 (AS 1999 3505; BBl 1997 IV 1293).
-Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
+318 Aufgehoben durch Ziff. I des BG vom 18. Juni 1999 (AS 1999 3505; BBl 1997 IV 1293).
+319 Fassung gemäss Ziff. I des BG vom 5. Okt. 1950, in Kraft seit 5. Jan. 1951
 (AS 1951 1 16; BBl 1949 1 1249).
-Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
+320 Fassung gemäss Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 3505 3508; BBl 1997 IV 1293).
-Dritter Satz eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 3505 3508; BBl 1997 IV 1293).
+
+138
 
 311.0
 
 Bundesgesetz
+
+2 An Privatpersonen dürfen keine Auszüge aus dem Strafregister abge-
+
+geben werden. Jedermann hat jedoch das Recht, Registerauszüge, die
+seine Person betreffen, zu verlangen. Diese Registerauszüge enthalten
+weder Angaben zu gelöschten Einträgen noch zu Gesuchen um Strafregisterauszug im Rahmen von hängigen Strafverfahren.321
+3 Der
+
+Bundesrat ist befugt, für Registerauszüge, die zu besondern
+Zwecken ausgestellt werden, einschränkende Bestimmungen aufzustellen.
 
 4 Ein gelöschter Eintrag darf nur Untersuchungsämtern, Strafgerichten,
 
@@ -8270,8 +8306,8 @@ die Löschung, und nur wenn die Person, über die Auskunft verlangt
 wird, in dem Strafverfahren Beschuldigter oder dem Strafvollzug
 Unterworfener ist oder wenn ein Verfahren zur Rehabilitation oder
 Löschung hängig ist. Ein gelöschter Eintrag ist auch den Verwaltungsbehörden bekannt zu geben, die für die Erteilung und den Entzug von
-Führerausweisen gemäss den Artikeln 14 und 16 des Strassenverkehrsgesetzes vom 19. Dezember 1958318 zuständig sind.319
-Art. 364320
+Führerausweisen gemäss den Artikeln 14 und 16 des Strassenverkehrsgesetzes vom 19. Dezember 1958322 zuständig sind.323
+Art. 364324
 
 Sechster Titel: Verfahren
 Art. 365
@@ -8284,13 +8320,34 @@ Strafbehörden
 den.
 2 Vorbehalten sind die Vorschriften dieses Gesetzes und die Bestim-
 
-mungen des Bundesgesetzes vom 15. Juni 1934321 über die Bundesstrafrechtspflege betreffend das kantonale gerichtliche Verfahren und
+mungen des Bundesgesetzes vom 15. Juni 1934325 über die Bundesstrafrechtspflege betreffend das kantonale gerichtliche Verfahren und
 die Nichtigkeitsbeschwerde bei Anwendung eidgenössischer Strafgesetze.
+
+321
+322
+323
+324
+325
+
+Dritter Satz eingefügt durch Ziff. I des BG vom 18. Juni 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 3505 3508; BBl 1997 IV 1293).
+SR 741.01
+Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 777 807; BBl 1965 I 561).
+Aufgehoben durch Ziff. I des BG vom 18. Juni 1999 (AS 1999 3505; BBl 1997 IV 1293).
+SR 312.0
+
+139
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 Art. 366
-Parlamentarische 1 Die Bestimmungen des Bundesgesetzes vom 9. Dezember 1850322
+Parlamentarische 1 Die Bestimmungen des Bundesgesetzes vom 9. Dezember 1850326
 Immunität.
 über die Verantwortlichkeit der eidgenössischen Behörden und BeamStrafverfolgung
-gegen Mitglieder ten und des Bundesgesetzes vom 26. März 1934323 über die politischen
+gegen Mitglieder ten und des Bundesgesetzes vom 26. März 1934327 über die politischen
 der obersten
 und polizeilichen Garantien zugunsten der Eidgenossenschaft bleiben
 Behörden
@@ -8301,29 +8358,7 @@ in Kraft.
 
 a.
 
-318
-319
-320
-321
-322
-323
-
 die strafrechtliche Verantwortlichkeit der Mitglieder ihrer gesetzgebenden Behörden wegen Äusserungen in den Verhandlungen dieser Behörden aufgehoben oder beschränkt wird;
-
-SR 741.01
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Aufgehoben durch Ziff. I des BG vom 18. Juni 1999 (AS 1999 3505; BBl 1997 IV 1293).
-SR 312.0
-[BS 1 462. SR 170.32 Art. 27 Bst. a.] Heute: die Bestimmungen des Verantwortlichkeitsgesetzes vom 14. März 1958 (SR 170.32).
-[BS I 152, AS 1962 773 Art. 60 Abs. 2, 1977 2249 I 121, 1987 226, 2000 273 Anhang
-Ziff. 1 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1]
-
-139
-
-311.0
-
-Schweizerisches Strafgesetzbuch
 
 b.
 
@@ -8337,12 +8372,12 @@ Verfahren bei
 Die in diesem oder in andern Bundesgesetzen vorgesehenen Übertretungen sind, soweit sie der kantonalen Gerichtsbarkeit unterliegen,
 nach dem Verfahren zu behandeln, das der Kanton für Übertretungen
 vorschreibt.
-Art. 368324
+Art. 368328
 
 Kostentragung
 
 Die Kantone bestimmen, unter Vorbehalt der Unterstützungspflicht der
-Verwandten (Art. 328 ZGB325), wer die Kosten des Vollzuges von
+Verwandten (Art. 328 ZGB329), wer die Kosten des Vollzuges von
 Strafen und Massnahmen zu tragen hat, wenn weder der Betroffene
 selbst noch, falls er unmündig ist, die Eltern die Kosten bestreiten
 können.
@@ -8353,10 +8388,25 @@ Art. 369
 Zuständige
 Behörden
 
+326
+
 Die Kantone bezeichnen die für die Behandlung der Kinder und der
 Jugendlichen zuständigen Behörden.
-Art. 370326
 
+[BS 1 462. SR 170.32 Art. 27 Bst. a.] Heute: die Bestimmungen des Verantwortlichkeitsgesetzes vom 14. März 1958 (SR 170.32).
+327 [BS I 152, AS 1962 773 Art. 60 Abs. 2, 1977 2249 I 121, 1987 226, 2000 273 Anhang
+Ziff. 1 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1]
+328 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 777 807; BBl 1965 I 561).
+329 SR 210
+
+140
+
+311.0
+
+Bundesgesetz
+
+Art. 370330
 Freiwillige
 Mitwirkung
 
@@ -8370,24 +8420,9 @@ Verfahren
 1 Die Kantone ordnen das Verfahren gegen Kinder und gegen Jugend-
 
 liche.
-2 ...327
-324
+2 ...331
 
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-325 SR 210
-326 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-327 Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777 807, 1973 1840;
-BBl 1965 I 561).
-
-140
-
-311.0
-
-Bundesgesetz
-
-Art. 372328
+Art. 372332
 Zuständigkeit
 der Behörden
 
@@ -8398,7 +8433,7 @@ In Ermangelung eines Wohnsitzes oder eines dauernden Aufenthaltes
 finden die allgemeinen Bestimmungen über den Gerichtsstand
 Anwendung.
 Bestehen zwischen Kantonen Anstände über die Zuständigkeit, so
-entscheidet das Bundesstrafgericht.329
+entscheidet das Bundesstrafgericht.333
 2. Die schweizerische Behörde kann von einer Strafverfolgung absehen, wenn die zuständige Behörde des Staates, in dem sich der Täter
 dauernd aufhält, ein Verfahren wegen dieser Tat eingeleitet hat oder
 einzuleiten sich bereit erklärt.
@@ -8407,14 +8442,31 @@ und Jugendlichen übernehmen, die eine strafbare Handlung im Ausland begangen ha
 Wohnsitz haben oder sich dauernd in der Schweiz aufhalten. Die
 schweizerische Behörde wendet ausschliesslich schweizerisches Recht
 an.
-Art. 373330
 
+330
+
+Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
+(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
+331 Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777 807, 1973 1840;
+BBl 1965 I 561).
+332 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
+(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
+333 Fassung des Lemma gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002,
+in Kraft seit 1. April 2004 (SR 173.71).
+
+141
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
+Art. 373334
 Kostentragung
 
 Die Kantone bestimmen, unter Vorbehalt der Unterstützungspflicht der
 Verwandten, wer die Kosten der gegen Kinder und Jugendliche angeordneten Massnahmen und Strafen zu tragen hat, wenn weder der
 Versorgte noch die Eltern die Kosten bestreiten können (Art. 284
-ZGB331).
+ZGB335).
 
 Achter Titel: Strafvollzug. Schutzaufsicht
 Art. 374
@@ -8426,23 +8478,6 @@ Strafvollzuge
 
 ses Gesetzes ausgefällten Urteile. Sie sind verpflichtet, die Urteile der
 Bundesstrafbehörden gegen Ersatz der Kosten zu vollziehen.
-
-328
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-329 Fassung des Lemma gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002,
-in Kraft seit 1. April 2004 (SR 173.71).
-330 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-331 SR 210. Heute: Art. 293.
-
-141
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
 2 Den Urteilen sind die von Polizeibehörden und andern zuständigen
 
 Behörden erlassenen Strafentscheide und die Beschlüsse der Einstellungsbehörden gleichgestellt.
@@ -8456,8 +8491,8 @@ rechnen, die der Verurteilte zwischen der Fällung des letzten Urteils
 und dem Beginne der Vollziehung der Freiheitsstrafe erlitten hat.
 2 Hat der Angeklagte trölerisch ein Rechtsmittel ergriffen, so wird die
 
-Dauer der dadurch verlängerten Sicherheitshaft nicht angerechnet.332
-Art. 376333
+Dauer der dadurch verlängerten Sicherheitshaft nicht angerechnet.336
+Art. 376337
 2. Verdienstanteil.
 Grundsatz
 
@@ -8468,11 +8503,33 @@ Art. 377
 
 Verwendung
 während des
-Freiheitsentzuges334
+Freiheitsentzuges338
+334
+335
+336
+337
+338
+
+142
 
 1 Der Verdienstanteil wird den Insassen der Anstalt während der Dauer
 
 der Freiheitsentziehung gutgeschrieben.
+
+Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
+(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
+SR 210. Heute: Art. 293.
+Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 777 807; BBl 1965 I 561).
+Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 777 807; BBl 1965 I 561).
+Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 777 807; BBl 1965 I 561).
+
+311.0
+
+Bundesgesetz
+
 2 Das Anstaltsreglement bestimmt darüber, ob und wie weit während
 
 der Dauer der Freiheitsentziehung aus diesem Verdienstanteil Ausgaben zugunsten des Insassen oder dessen Familie gemacht werden
@@ -8492,28 +8549,12 @@ Armenbehörde zu sachgemässer Verwendung für den Entlassenen auszubezahlen sei
 habens ausbezahlten Beträge dürfen weder gepfändet noch mit Arrest
 belegt noch in eine Konkursmasse einbezogen werden. Jede Abtretung
 oder Verpfändung des Guthabens aus Verdienstanteil ist nichtig.
-
-332
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-333 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-334 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-
-142
-
-311.0
-
-Bundesgesetz
-
-Art. 379335
+Art. 379339
 3. Schutzaufsicht
 
 1. Die Kantone haben die Schutzaufsicht für die gesetzlich vorgesehenen Fälle einzurichten. Sie können sie auch geeigneten freiwilligen
 Vereinigungen übertragen.
-Für jeden Schützling wird ein Fürsorger bezeichnet.336
+Für jeden Schützling wird ein Fürsorger bezeichnet.340
 2. Die Schutzaufsicht ist von dem Kanton auszuüben, der sie verfügt
 hat. Vorbehalten bleiben die Möglichkeit der Abtretung des Strafvollzuges oder der Schutzaufsicht an einen andern Kanton und die Regelung des Vollzuges bei Zusammentreffen mehrerer Strafen und Massnahmen.
 Übersiedelt der Schützling in einen andern Kanton, so hat dessen
@@ -8534,6 +8575,19 @@ Vollstreckung
 
 in der ganzen Schweiz vollstreckbar.
 
+339
+
+Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 777 807; BBl 1965 I 561).
+340 Abs. 2 eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
+(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
+
+143
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 2 Den Urteilen sind die von Polizeibehörden und andern zuständigen
 
 Behörden erlassenen Strafentscheide und die Beschlüsse der Einstellungsbehörden gleichgestellt.
@@ -8546,37 +8600,15 @@ gen und verfallen erklärten Geschenke und andern Zuwendungen verfügen die Kant
 2 In
 
 den von der Strafkammer des Bundesstrafgerichts beurteilten
-Fällen verfügt darüber der Bund.337
+Fällen verfügt darüber der Bund.341
 
 3 Vorbehalten
 
 sind die Bestimmungen des Bundesgesetzes vom
-19. März 2004338 über die Teilung eingezogener Vermögenswerte.339
-
-335
-336
-337
-338
-339
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-Abs. 2 eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
-Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
-SR 312.4
-Eingefügt durch Anhang Ziff. 1 des BG vom 19. März 2004 über die Teilung
-eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4).
-
-143
-
-311.0
-
-Schweizerisches Strafgesetzbuch
+19. März 2004342 über die Teilung eingezogener Vermögenswerte.343
 
 Neunter Titel: Anstalten
-Art. 382340
+Art. 382344
 1. Anstalten.
 Pflicht der
 Kantone zur
@@ -8604,44 +8636,51 @@ Berufslehre ermöglicht wird.
 
 Vereinbarungen treffen oder sich das Mitbenützungsrecht an Anstalten
 anderer Kantone sichern.
-Art. 384341
+Art. 384345
 Zulassung von
 Privatanstalten
 
-Die Kantone können mit Privatanstalten, die den Anforderungen dieses Gesetzes entsprechen, Vereinbarungen treffen über die Einweisung
-in Trinkerheilanstalten, andere Heilanstalten und Pflegeanstalten,
-offene Anstalten für Verwahrte, Heime für die zeitweilige Unterbringung bedingt Entlassener oder Entlassungsanwärter, Erziehungsheime
-für Kinder und Jugendliche, Beobachtungsanstalten, Erziehungsheime
-für besonders schwierige Jugendliche sowie Arbeitserziehungsanstalten für Frauen.
-Art. 385342
-
-2. Räume und
-Anstalten für die
-Einschliessung
-Jugendlicher
-
-340
-
-Die Kantone sorgen dafür, dass für die Einschliessung Jugendlicher
-(Art. 95) geeignete Räume oder Anstalten zur Verfügung stehen.
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-341 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-342 Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
-(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
+341
+342
+343
+344
+345
 
 144
+
+Die Kantone können mit Privatanstalten, die den Anforderungen dieses Gesetzes entsprechen, Vereinbarungen treffen über die Einweisung
+
+Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. April 2004 (SR 173.71).
+SR 312.4
+Eingefügt durch Anhang Ziff. 1 des BG vom 19. März 2004 über die Teilung
+eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (SR 312.4).
+Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 777 807; BBl 1965 I 561).
+Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 777 807; BBl 1965 I 561).
 
 311.0
 
 Bundesgesetz
 
-Art. 386–390343
+in Trinkerheilanstalten, andere Heilanstalten und Pflegeanstalten,
+offene Anstalten für Verwahrte, Heime für die zeitweilige Unterbringung bedingt Entlassener oder Entlassungsanwärter, Erziehungsheime
+für Kinder und Jugendliche, Beobachtungsanstalten, Erziehungsheime
+für besonders schwierige Jugendliche sowie Arbeitserziehungsanstalten für Frauen.
+Art. 385346
+2. Räume und
+Anstalten für die
+Einschliessung
+Jugendlicher
+
+Die Kantone sorgen dafür, dass für die Einschliessung Jugendlicher
+(Art. 95) geeignete Räume oder Anstalten zur Verfügung stehen.
+Art. 386–390347
+
 3.–4. ...
 
-Art. 391344
+Art. 391348
 5. Aufsicht der
 Kantone
 
@@ -8655,30 +8694,18 @@ des Bundes
 
 Der Bundesrat hat über die Beobachtung dieses Gesetzes und der dazu
 gehörigen Ausführungsbestimmungen zu wachen (Art. 102 Ziff. 2
-BV345).
-Art. 393346
+BV349).
+Art. 393350
 
-Zehnter Titel:
-Begnadigung. Wiederaufnahme des Verfahrens
-Art. 394
-1. Begnadigung.
-Zuständigkeit
-
-Das Recht der Begnadigung mit Bezug auf Urteile, die auf Grund dieses oder eines andern Bundesgesetzes ergangen sind, wird ausgeübt:
-a.347 in den Fällen, in denen die Strafkammer des Bundesstrafgerichts oder eine Verwaltungsbehörde des Bundes geurteilt
-hat, durch die Bundesversammlung;
-b.
-
-343
-
-344
-345
 346
 347
 
-in den Fällen, in denen eine kantonale Behörde geurteilt hat,
-durch die Begnadigungsbehörde des Kantons.
+348
+349
+350
 
+Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
+(AS 1971 777 807, 1973 1840; BBl 1965 I 561).
 Aufgehoben durch Art. 7 Abs. 2 des BG vom 6. Okt. 1966 über Bundesbeiträge an
 Strafvollzugs- und Erziehungsanstalten [AS 1967 29]. Siehe jedoch Art. 386 in der
 Fassung der Änd. vom 13. Dez. 2002 (Allg. Teil StGB) am Schluss dieses Textes. Diese
@@ -8689,14 +8716,26 @@ Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Jan. 1974
 [BS 1 3]. Den genannten Bestimmungen entsprechen heute die Art. 49 und 186 der BV
 vom 18. April 1999 (SR 101).
 Aufgehoben durch Ziff. I des BG vom 18. März 1971 (AS 1971 777; BBl 1965 I 561).
-Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. April 2004 (SR 173.71).
 
 145
 
 311.0
 
 Schweizerisches Strafgesetzbuch
+
+Zehnter Titel:
+Begnadigung. Wiederaufnahme des Verfahrens
+Art. 394
+1. Begnadigung.
+Zuständigkeit
+
+Das Recht der Begnadigung mit Bezug auf Urteile, die auf Grund dieses oder eines andern Bundesgesetzes ergangen sind, wird ausgeübt:
+a.351 in den Fällen, in denen die Strafkammer des Bundesstrafgerichts oder eine Verwaltungsbehörde des Bundes geurteilt
+hat, durch die Bundesversammlung;
+b.
+
+in den Fällen, in denen eine kantonale Behörde geurteilt hat,
+durch die Begnadigungsbehörde des Kantons.
 
 Art. 395
 Begnadigungsgesuch
@@ -8729,21 +8768,30 @@ Art. 397
 2. Wiederaufnahme des
 Verfahrens
 
+351
+
+146
+
 Die Kantone haben gegenüber Urteilen, die auf Grund dieses oder
 eines andern Bundesgesetzes ergangen sind, wegen erheblicher Tatsachen oder Beweismittel, die dem Gerichte zur Zeit des frühern
 Verfahrens nicht bekannt waren, die Wiederaufnahme des Verfahrens
 zugunsten des Verurteilten zu gestatten.
 
+Fassung gemäss Anhang Ziff. 8 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
+1. April 2004 (SR 173.71).
+
+311.0
+
+Bundesgesetz
+
 Elfter Titel:
-Ergänzende und Schlussbestimmungen348
-Art. 397bis 349
+Ergänzende und Schlussbestimmungen352
+Art. 397bis 353
 Befugnis des
 Bundesrates
 zum Erlass
 von ergänzenden
 Bestimmungen
-
-348
 
 1 Der Bundesrat ist befugt, nach Anhören der Kantone, ergänzende
 
@@ -8762,17 +8810,6 @@ c.
 
 die Beteiligung des Heimat- und Wohnkantons an den Kosten
 des Vollzuges von Strafen und Massnahmen,
-
-Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-349 Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
-(AS 1971 777 807; BBl 1965 I 561).
-
-146
-
-311.0
-
-Bundesgesetz
 
 d.
 
@@ -8824,6 +8861,19 @@ aufstellen.
 
 Tessin auf Antrag der zuständigen kantonalen Behörde besondere
 Bestimmungen aufstellen.
+352
+
+Fassung gemäss Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 777 807; BBl 1965 I 561).
+353 Eingefügt durch Ziff. I des BG vom 18. März 1971, in Kraft seit 1. Juli 1971
+(AS 1971 777 807; BBl 1965 I 561).
+
+147
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 4 Der Bundesrat ist befugt, zwecks Weiterentwicklung der Methoden
 
 des Straf- und Massnahmenvollzugs versuchsweise für beschränkte
@@ -8837,31 +8887,6 @@ Bundesrecht
 stehenden strafrechtlichen Bestimmungen des Bundes aufgehoben.
 2 Insbesondere sind aufgehoben:
 
-a.
-
-das Bundesgesetz vom 4. Februar 1853350 über das Bundesstrafrecht der schweizerischen Eidgenossenschaft; das Bundesgesetz vom 30. Juli 1859351 betreffend die Werbung und den
-Eintritt in den fremden Kriegsdienst; der Bundesbeschluss vom
-
-350
-
-[BS 3 303 Art. 342 Abs. 2 Ziff. 3, 4 766 Art. 61, 7 754 Art. 69 Ziff. 4 867 Art. 48;
-AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6]
-351 [AS VI 312]
-
-147
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
-5. Juni 1902352 betreffend Revision von Artikel 67 des Bundesgesetzes vom 4. Februar 1853 über das Bundesstrafrecht;
-das Bundesgesetz vom 30. März 1906353 betreffend Ergänzung
-des Bundesstrafrechts vom 4. Februar 1853 in bezug auf die
-anarchistischen Verbrechen; das Bundesgesetz vom 8. Oktober
-1936354 betreffend Angriffe auf die Unabhängigkeit der Eidgenossenschaft;
-
-352
-353
 354
 355
 356
@@ -8869,12 +8894,27 @@ anarchistischen Verbrechen; das Bundesgesetz vom 8. Oktober
 358
 359
 360
+361
+362
+363
+
+148
+
+a.
+
+das Bundesgesetz vom 4. Februar 1853354 über das Bundesstrafrecht der schweizerischen Eidgenossenschaft; das Bundesgesetz vom 30. Juli 1859355 betreffend die Werbung und den
+Eintritt in den fremden Kriegsdienst; der Bundesbeschluss vom
+5. Juni 1902356 betreffend Revision von Artikel 67 des Bundesgesetzes vom 4. Februar 1853 über das Bundesstrafrecht;
+das Bundesgesetz vom 30. März 1906357 betreffend Ergänzung
+des Bundesstrafrechts vom 4. Februar 1853 in bezug auf die
+anarchistischen Verbrechen; das Bundesgesetz vom 8. Oktober
+1936358 betreffend Angriffe auf die Unabhängigkeit der Eidgenossenschaft;
 
 b.
 
-das Bundesgesetz vom 24. Juli 1852355 über die Auslieferung
+das Bundesgesetz vom 24. Juli 1852359 über die Auslieferung
 von Verbrechern oder Angeschuldigten; das Bundesgesetz
-vom 2. Februar 1872356 betreffend Ergänzung des Auslieferungsgesetzes; das Konkordat vom 8. Juni 1809 und 8. Juli
+vom 2. Februar 1872360 betreffend Ergänzung des Auslieferungsgesetzes; das Konkordat vom 8. Juni 1809 und 8. Juli
 1818 betreffend die Ausschreibung, Verfolgung, Festsetzung
 und Auslieferung von Verbrechern oder Beschuldigten, die
 diesfälligen Kosten, die Verhöre und Evokation von Zeugen in
@@ -8882,40 +8922,22 @@ Kriminalfällen und die Restitution gestohlener Effekte
 
 c.
 
-Artikel 25 Ziffer 3 des Schuldbetreibungs- und Konkursgesetzes357;
+Artikel 25 Ziffer 3 des Schuldbetreibungs- und Konkursgesetzes361;
 
 d.
 
-das Bundesgesetz vom 1. Juli 1922358 betreffend Umwandlung
+das Bundesgesetz vom 1. Juli 1922362 betreffend Umwandlung
 der Geldbusse in Gefängnis und die in andern Bundesgesetzen
 enthaltenen Bestimmungen über die Umwandlung der Bussen;
 
 e.
 
-Artikel 55–59 des Bundesgesetzes vom 24. Juni 1902359
+Artikel 55–59 des Bundesgesetzes vom 24. Juni 1902363
 betreffend die elektrischen Schwach- und Starkstromanlagen;
 
-f.
-
-Artikel 36, 37, 42, 43, 44, 47, 49–52 und 53 Absatz 2 des
-Lebensmittelgesetzes360;
-
-g.
-
-Artikel 30 und 32 des Bundesgesetzes vom 24. Juni 1909361
-über Mass und Gewicht;
-
-h.
-
-Artikel 66–71 des Bundesgesetzes vom 7. April 1921362 über
-die Schweizerische Nationalbank;
-
-i.
-
-in Artikel 38 Absatz 3 des Bundesgesetzes vom 14. Oktober
-1922363 betreffend den Telegrafen- und Telefonverkehr, die
-Worte: «und der Kantone»;
-
+[BS 3 303 Art. 342 Abs. 2 Ziff. 3, 4 766 Art. 61, 7 754 Art. 69 Ziff. 4 867 Art. 48;
+AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 Abs. 1 Ziff. 6]
+[AS VI 312]
 [AS 19 253]
 [AS 22 418]
 [AS 53 37]
@@ -8924,78 +8946,83 @@ Worte: «und der Kantone»;
 SR 281.1
 [AS 38 523]
 SR 734.0. Die Art. 55–57 haben heute eine neue Fassung.
-[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404. AS 1995 1469
-Art. 58 Bst. a]
-361 [BS 10 3; AS 1949 II 1531, 1958 587. AS 1977 2394 Art. 28]
-362 [BS 6 74. AS 1954 599 Art. 70]
-363 [BS 7 867; AS 1970 706 Ziff. II 2, 1974 1857 Anhang Ziff. 18, 1979 1170 Ziff. V,
-1992 601 Art. 75 Ziff. 1 Bst. a und 2. AS 1992 581 Art. 62 Ziff. 1]
-
-148
 
 311.0
 
 Bundesgesetz
 
+f.
+
+Artikel 36, 37, 42, 43, 44, 47, 49–52 und 53 Absatz 2 des
+Lebensmittelgesetzes364;
+
+g.
+
+Artikel 30 und 32 des Bundesgesetzes vom 24. Juni 1909365
+über Mass und Gewicht;
+
+h.
+
+Artikel 66–71 des Bundesgesetzes vom 7. April 1921366 über
+die Schweizerische Nationalbank;
+
+i.
+
+in Artikel 38 Absatz 3 des Bundesgesetzes vom 14. Oktober
+1922367 betreffend den Telegrafen- und Telefonverkehr, die
+Worte: «und der Kantone»;
+
 k.
 
-vom Bundesgesetz vom 2. Oktober 1924364 betreffend den
+vom Bundesgesetz vom 2. Oktober 1924368 betreffend den
 Postverkehr, Artikel 56 Absatz 1; Artikel 58, soweit er Postwertzeichen betrifft; Artikel 62 Ziffer 1 Absatz 4; in Artikel 63
 die Worte: «und der Kantone»;
 
 l.
 
-das Bundesgesetz vom 19. Dezember 1924365 betreffend den
+das Bundesgesetz vom 19. Dezember 1924369 betreffend den
 verbrecherischen Gebrauch von Sprengstoffen und giftigen
 Gasen;
 
-m. das Bundesgesetz vom 30. September 1925366 betreffend
+m. das Bundesgesetz vom 30. September 1925370 betreffend
 Bestrafung des Frauen- und Kinderhandels sowie der Verbreitung und des Vertriebes von unzüchtigen Veröffentlichungen;
-n.
-
-Artikel 13–18, 23–25 und 27 des Bundesgesetzes vom 3. Juni
-1931367 über das Münzwesen;
-
-o.
-
-Artikel 9, 10 Ziffern 1 und 4, Artikel 19–21, 27 Absatz 2368,
-Artikel 71, 72, 260, 261, 262 Absätze 1 und 2, Artikel 263
-Absätze 1, 2 und 4, Artikel 327–330, 335–338 des Bundesstrafrechtspflegegesetzes369;
-
-p.
-
-Artikel 1–7 des Bundesbeschlusses vom 21. Juni 1935370
-betreffend den Schutz der Sicherheit der Eidgenossenschaft.
-
-Art. 399
-Abänderung von
-Bundesrecht
-
-Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden
-Bestimmungen des Bundesrechts wie folgt abgeändert:
-a.
-
-Artikel 3 Ziffer 15 des Bundesgesetzes vom 22. Januar 1892371
-betreffend die Auslieferung gegenüber dem Auslande erhält
-folgenden Wortlaut:
-...
-
-b.
 
 364
-
 365
 366
 367
 368
+
 369
 370
 371
 372
+373
+374
 
-in den Artikeln 39, 40 und 41 des Lebensmittelgesetzes372 ist
-die Freiheitsstrafe Haft;
+n.
 
+Artikel 13–18, 23–25 und 27 des Bundesgesetzes vom 3. Juni
+1931371 über das Münzwesen;
+
+o.
+
+Artikel 9, 10 Ziffern 1 und 4, Artikel 19–21, 27 Absatz 2372,
+Artikel 71, 72, 260, 261, 262 Absätze 1 und 2, Artikel 263
+Absätze 1, 2 und 4, Artikel 327–330, 335–338 des Bundesstrafrechtspflegegesetzes373;
+
+p.
+
+Artikel 1–7 des Bundesbeschlusses vom 21. Juni 1935374
+betreffend den Schutz der Sicherheit der Eidgenossenschaft.
+
+[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404. AS 1995 1469
+
+Art. 58 Bst. a]
+[BS 10 3; AS 1949 II 1531, 1958 587. AS 1977 2394 Art. 28]
+[BS 6 74. AS 1954 599 Art. 70]
+[BS 7 867; AS 1970 706 Ziff. II 2, 1974 1857 Anhang Ziff. 18, 1979 1170 Ziff. V,
+1992 601 Art. 75 Ziff. 1 Bst. a und 2. AS 1992 581 Art. 62 Ziff. 1]
 [BS 7 754; AS 1949 827, 1967 1485, 1969 1117 Ziff. II 1232, 1972 2667, 1974 1857
 Anhang Ziff. 17, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI, 1987 1974 Art. 54
 Ziff. 4, 1993 901 Anhang Ziff. 17 3128 Art. 22, 1995 5489. AS 1997 2452 Anhang
@@ -9006,9 +9033,6 @@ Ziff. 1]
 Heute: Art. 27bis Abs. 2.
 SR 312.0. Die Art. 71 und 72 haben heute eine neue Fassung.
 [AS 51 482. BS 3 531 Art. 169]
-[BS 3 509. AS 1982 846 Art. 109 Abs. 1]
-[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404. AS 1995 1469
-Art. 58 Bst. a]
 
 149
 
@@ -9016,15 +9040,33 @@ Art. 58 Bst. a]
 
 Schweizerisches Strafgesetzbuch
 
+Art. 399
+Abänderung von
+Bundesrecht
+
+Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden
+Bestimmungen des Bundesrechts wie folgt abgeändert:
+a.
+
+Artikel 3 Ziffer 15 des Bundesgesetzes vom 22. Januar 1892375
+betreffend die Auslieferung gegenüber dem Auslande erhält
+folgenden Wortlaut:
+...
+
+b.
+
+in den Artikeln 39, 40 und 41 des Lebensmittelgesetzes376 ist
+die Freiheitsstrafe Haft;
+
 c.
 
 Artikel 11 letzter Absatz des Bundesgesetzes vom 2. Oktober
-1924373 betreffend Betäubungsmittel erhält folgenden Wortlaut:
+1924377 betreffend Betäubungsmittel erhält folgenden Wortlaut:
 ...
 
 d.
 
-Artikel 262 Absatz 3 des Bundesgesetzes vom 15. Juni 1934374
+Artikel 262 Absatz 3 des Bundesgesetzes vom 15. Juni 1934378
 über die Bundesstrafrechtspflege erhält folgenden Wortlaut:
 ...
 
@@ -9032,7 +9074,7 @@ e.
 
 Artikel 263 Absatz 3 des Bundesgesetzes vom 15. Juni 1934
 über die Bundesstrafrechtspflege erhält folgenden Wortlaut:
-...375
+...379
 
 Art. 400
 Aufhebung
@@ -9048,25 +9090,25 @@ Bestimmungen der Kantone aufgehoben.
 
 über Gegenstände, die dieses Gesetz der kantonalen Gesetzgebung
 ausdrücklich überlassen hat.
-Art. 400bis 376
+Art. 400bis 380
 Art. 401
 Inkrafttreten
 dieses Gesetzes
 
-1 Dieses Gesetz tritt mit dem 1. Januar 1942 in Kraft.
-2 Die Kantone haben die nötigen Einführungsbestimmungen bis zum
-
-31. Dezember 1940 dem Bundesrat zur Genehmigung vorzulegen.
-Versäumt ein Kanton diese Frist, so erlässt der Bundesrat vorläufig,
-unter Anzeige an die Bundesversammlung, die erforderlichen Verordnungen an Stelle des Kantons.
-
-373
-374
 375
 376
+377
+378
+379
+380
 
 150
 
+1 Dieses Gesetz tritt mit dem 1. Januar 1942 in Kraft.
+
+[BS 3 509. AS 1982 846 Art. 109 Abs. 1]
+[BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404. AS 1995 1469
+Art. 58 Bst. a]
 [BS 4 434. AS 1952 241 Art. 37 Abs. 2]
 SR 312.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 Text siehe im genannten BG.
@@ -9079,9 +9121,15 @@ Fernmeldeverkehrs (SR 780.1).
 
 Bundesgesetz
 
-Schlussbestimmungen der Änderung vom 18. März 1971377
-II378
-Die nach diesem Gesetz erforderliche Anstaltsreform379 ist von den
+2 Die Kantone haben die nötigen Einführungsbestimmungen bis zum
+
+31. Dezember 1940 dem Bundesrat zur Genehmigung vorzulegen.
+Versäumt ein Kanton diese Frist, so erlässt der Bundesrat vorläufig,
+unter Anzeige an die Bundesversammlung, die erforderlichen Verordnungen an Stelle des Kantons.
+
+Schlussbestimmungen der Änderung vom 18. März 1971381
+II382
+Die nach diesem Gesetz erforderliche Anstaltsreform383 ist von den
 Kantonen so bald als möglich, spätestens jedoch innert zehn Jahren
 nach Inkrafttreten der revidierten Bestimmungen durchzuführen. Für
 Heime und Anstalten nach Artikel 93ter des Gesetzes beträgt diese
@@ -9095,35 +9143,24 @@ bestimmt sich nach den Regeln der Artikel 336 Buchstabe e, 337 und
 3. Die Folgen, welche die bisherige Gesetzgebung des Bundes und der
 Kantone an die Einstellung in der bürgerlichen Ehrenfähigkeit knüpfte,
 gelten nicht für die Amtsunfähigkeit (Art. 51).
-Artikel 1 des Bundesgesetzes vom 29. April 1920380 betreffend die
+Artikel 1 des Bundesgesetzes vom 29. April 1920384 betreffend die
 öffentlich-rechtlichen Folgen der fruchtlosen Pfändung und des Konkurses erhält folgenden Wortlaut:
 ...
 Die Folgen der in früheren Urteilen ausgesprochenen Einstellungen in
 der bürgerlichen Ehrenfähigkeit fallen mit dem Inkrafttreten dieses
 Gesetzes dahin, soweit sie nicht die Wählbarkeit in Behörden und
 öffentliche Ämter betreffen.
-4. Artikel 241 Absatz 1 des Bundesgesetzes vom 15. Juni 1934381
-über die Bundesstrafrechtspflege wird wie folgt geändert:
-...
-
-377
-
-378
-379
-
-380
 381
 
 BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561) und
 für die Art. 49 Ziff. 4 Abs. 2, 82–99, 370, 372, 373, 379 Ziff. 1 Abs. 2, 385 und 391 in
 Kraft seit 1. Jan. 1974 (AS 1973 1840).
-Fassung gemäss Ziff. I des BB vom 7. Okt. 1983, in Kraft bis 31. Dez. 1985
+382 Fassung gemäss Ziff. I des BB vom 7. Okt. 1983, in Kraft bis 31. Dez. 1985
 (AS 1983 1346; BBl 1983 III 405).
-BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561) und
+383 BG vom 18. März 1971, in Kraft seit 1. Juli 1971 (AS 1971 777 807; BBl 1965 I 561) und
 für die Art. 49 Ziff. 4 Abs. 2, 82-99, 370, 372, 373, 379 Ziff. 1 Abs. 2, 385 und 391 in
 Kraft seit 1. Jan. 1974 (AS 1973 1840).
-[BS 3 78; AS 1986 122 Ziff. II 4. AS 1995 1227 Anhang Ziff. 7]
-SR 312.0
+384 [BS 3 78; AS 1986 122 Ziff. II 4. AS 1995 1227 Anhang Ziff. 7]
 
 151
 
@@ -9131,9 +9168,13 @@ SR 312.0
 
 Schweizerisches Strafgesetzbuch
 
+4. Artikel 241 Absatz 1 des Bundesgesetzes vom 15. Juni 1934385
+über die Bundesstrafrechtspflege wird wie folgt geändert:
+...
+
 Artikel 386 in der Fassung der Änderung vom
-13. Dezember 2002382
-Art. 386383
+13. Dezember 2002386
+Art. 386387
 1. Präventionsmassnahmen
 
 1 Der Bund kann Aufklärungs-, Erziehungs- und weitere Massnahmen
@@ -9149,11 +9190,13 @@ Sinne von Absatz 1 durchführen, oder derartige Organisationen schaffen und unte
 
 Bundesrat regelt Inhalt, Ziele und Art der Präventionsmassnahmen.
 
-382
-383
+385
+386
+387
 
 152
 
+SR 312.0
 BBl 2002 8240
 In Kraft seit 1. Jan. 2006 gemäss V vom 2. Dez. 2005 (AS 2005 5723).
 
@@ -9373,13 +9416,15 @@ Art. 75
 Art. 75bis
 
 Vierter Abschnitt: Die Rehabilitation
+Aufgehoben
+
+Art. 76
 155
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-Aufgehoben
 Wiedereinsetzung in die Amtsfähigkeit
 Wiedereinsetzung in die elterliche Gewalt und in
 die Fähigkeit, Vormund zu sein
@@ -9388,7 +9433,6 @@ Handelsgeschäft auszuüben
 Löschung des Eintrags im Strafregister
 Gemeinsame Bestimmungen
 
-Art. 76
 Art. 77
 Art. 78
 Art. 79
@@ -9432,9 +9476,6 @@ Aufschub der Anordnung einer Strafe oder Massnahme
 Absehen von Massnahmen oder Strafen
 Löschung des Eintrags im Strafregister
 
-Fünfter Titel: Junge Erwachsene
-156
-
 Art. 89
 Art. 90
 Art. 91
@@ -9450,17 +9491,20 @@ Art. 97
 Art. 98
 Art. 99
 
-311.0
-
-Bundesgesetz
-
+Fünfter Titel: Junge Erwachsene
 Altersgrenzen. Erhebungen
 Einweisung in eine Arbeitserziehungsanstalt
 Bedingte Entlassung und Aufhebung der Massnahme
 
+156
+
 Art. 100
 Art. 100bis
 Art. 100ter
+
+311.0
+
+Bundesgesetz
 
 Sechster Titel: Verantwortlichkeit des Unternehmens
 Strafbarkeit
@@ -9511,6 +9555,9 @@ Aufgehoben
 3. Körperverletzung.
 Schwere Körperverletzung
 Einfache Körperverletzung
+Aufgehoben
+Fahrlässige Körperverletzung
+Tätlichkeiten
 
 Art. 111
 Art. 112
@@ -9525,15 +9572,16 @@ Art. 120
 Art. 121
 Art. 122
 Art. 123
+Art. 124
+Art. 125
+Art. 126
+
 157
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-Aufgehoben
-Fahrlässige Körperverletzung
-Tätlichkeiten
 4. Gefährdung des Lebens und der Gesundheit.
 Aussetzung
 Unterlassung der Nothilfe
@@ -9545,9 +9593,6 @@ Angriff
 Gewaltdarstellungen
 Verabreichen gesundheitsgefährdender Stoffe an Kinder
 
-Art. 124
-Art. 125
-Art. 126
 Art. 127
 Art. 128
 Art. 128bis
@@ -9582,6 +9627,9 @@ unbefugten Entschlüsselung codierter Angebote
 Arglistige Vermögensschädigung
 Unwahre Angaben über kaufmännische Gewerbe
 Unwahre Angaben gegenüber Handelsregisterbehörden
+Aufgehoben
+Warenfälschung
+Erpressung
 
 158
 
@@ -9606,12 +9654,12 @@ Art. 150bis
 Art. 151
 Art. 152
 Art. 153
+Art. 154
+Art. 155
+Art. 156
 
 Bundesgesetz
 
-Aufgehoben
-Warenfälschung
-Erpressung
 Wucher
 Ungetreue Geschäftsbesorgung
 Missbrauch von Lohnabzügen
@@ -9636,9 +9684,6 @@ Verbindung von Freiheitsstrafe mit Busse
 Geringfügige Vermögensdelikte
 
 311.0
-Art. 154
-Art. 155
-Art. 156
 Art. 157
 Art. 158
 Art. 159
@@ -9664,31 +9709,22 @@ Dritter Titel: Strafbare Handlungen gegen die Ehre und
 den Geheim- oder Privatbereich
 1. Ehrverletzungen.
 Üble Nachrede
+Art. 173
 Verleumdung
+Art. 174
 Üble Nachrede oder Verleumdung gegen einen Verstorbenen
 oder einen verschollen Erklärten
+Art. 175
 Gemeinsame Bestimmung
+Art. 176
 Beschimpfung
+Art. 177
 Verjährung
+Art. 178
 2. Strafbare Handlungen gegen den Geheim- oder
 Privatbereich.
 Verletzung des Schriftgeheimnisses
-
-Art. 173
-Art. 174
-Art. 175
-Art. 176
-Art. 177
-Art. 178
-
 Art. 179
-
-159
-
-311.0
-
-Schweizerisches Strafgesetzbuch
-
 Abhören und Aufnehmen fremder Gespräche
 Art. 179bis
 Unbefugtes Aufnehmen von Gesprächen
@@ -9696,6 +9732,12 @@ Art. 179ter
 Verletzung des Geheim- oder Privatbereichs durch
 Aufnahmegeräte
 Art. 179quater
+159
+
+311.0
+
+Schweizerisches Strafgesetzbuch
+
 Nicht strafbares Aufnehmen
 Art. 179quinquies
 Inverkehrbringen und Anpreisen von Abhör-, Ton- und Bildaufnahmegeräten
@@ -9728,50 +9770,50 @@ Fünfter Titel: Strafbare Handlungen gegen die sexuelle
 Integrität
 1. Gefährdung der Entwicklung von Unmündigen.
 Sexuelle Handlungen mit Kindern
+Art. 187
 Sexuelle Handlungen mit Abhängigen
+Art. 188
 2. Angriffe auf die sexuelle Freiheit und Ehre.
 Sexuelle Nötigung
+Art. 189
 Vergewaltigung
+Art. 190
 Schändung
+Art. 191
 Sexuelle Handlungen mit Anstaltspfleglingen, Gefangenen,
 Beschuldigten
+Art. 192
 Ausnützung der Notlage
+Art. 193
 Exhibitionismus
+Art. 194
 3. Ausnützung sexueller Handlungen.
 Förderung der Prostitution
+Art. 195
 Menschenhandel
+Art. 196
 4. Pornographie
+Art. 197
 5. Übertretungen gegen die sexuelle Integrität.
 Sexuelle Belästigungen
+Art. 198
 Unzulässige Ausübung der Prostitution
+Art. 199
+6. Gemeinsame Begehung
+Art. 200
+Aufgehoben
+Art. 201–212
+
+Sechster Titel: Verbrechen und Vergehen gegen die Familie
+Inzest
 160
 
-Art. 187
-Art. 188
-Art. 189
-Art. 190
-Art. 191
-Art. 192
-Art. 193
-Art. 194
-Art. 195
-Art. 196
-Art. 197
-Art. 198
-Art. 199
+Art. 213
 
 311.0
 
 Bundesgesetz
 
-6. Gemeinsame Begehung
-Aufgehoben
-
-Art. 200
-Art. 201–212
-
-Sechster Titel: Verbrechen und Vergehen gegen die Familie
-Inzest
 Aufgehoben
 Mehrfache Ehe
 Aufgehoben
@@ -9780,7 +9822,6 @@ Aufgehoben
 Verletzung der Fürsorge- oder Erziehungspflicht
 Entziehen von Unmündigen
 
-Art. 213
 Art. 214
 Art. 215
 Art. 216
@@ -9830,6 +9871,7 @@ Verbreiten von Tierseuchen
 Verbreiten von Schädlingen
 Verunreinigung von Trinkwasser
 Herstellen von gesundheitsschädlichem Futter
+Inverkehrbringen von gesundheitsschädlichem Futter
 
 Art. 230bis
 Art. 231
@@ -9837,23 +9879,22 @@ Art. 232
 Art. 233
 Art. 234
 Art. 235
+Art. 236
+
+Neunter Titel: Verbrechen und Vergehen gegen den
+öffentlichen Verkehr
+Störung des öffentlichen Verkehrs
+
+Art. 237
 161
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-Inverkehrbringen von gesundheitsschädlichem Futter
-
-Art. 236
-
-Neunter Titel: Verbrechen und Vergehen gegen den
-öffentlichen Verkehr
-Störung des öffentlichen Verkehrs
 Störung des Eisenbahnverkehrs
 Störung von Betrieben, die der Allgemeinheit dienen
 
-Art. 237
 Art. 238
 Art. 239
 
@@ -9916,19 +9957,21 @@ Gefährdung der öffentlichen Sicherheit mit Waffen
 Art. 260quater
 Finanzierung des Terrorismus
 Art. 260quinquies
+Störung der Glaubens- und Kultusfreiheit
+Art. 261
+Rassendiskriminierung
+Art. 261bis
+Störung des Totenfriedens
+Art. 262
+
 162
 
 Bundesgesetz
 
-Störung der Glaubens- und Kultusfreiheit
-Rassendiskriminierung
-Störung des Totenfriedens
 Verübung einer Tat in selbstverschuldeter Unzurechnungsfähigkeit
 
 311.0
-Art. 261
-Art. 261bis
-Art. 262
+
 Art. 263
 
 Zwölfter Titelbis: Straftaten gegen die Interessen der
@@ -9987,24 +10030,22 @@ Störung und Hinderung von Wahlen und Abstimmungen
 Eingriffe in das Stimm- und Wahlrecht
 Wahlbestechung
 Wahlfälschung
+Stimmenfang
+Verletzung des Abstimmungs- und Wahlgeheimnisses
+Aufgehoben
 
 Art. 279
 Art. 280
 Art. 281
 Art. 282
+Art. 282bis
+Art. 283
+Art. 284
 163
 
 311.0
 
 Schweizerisches Strafgesetzbuch
-
-Stimmenfang
-Verletzung des Abstimmungs- und Wahlgeheimnisses
-Aufgehoben
-
-Art. 282bis
-Art. 283
-Art. 284
 
 Fünfzehnter Titel: Strafbare Handlungen gegen die
 öffentliche Gewalt
@@ -10063,6 +10104,8 @@ Strafmilderungen
 Verwaltungssachen und Verfahren vor internationalen
 Gerichten
 Befreiung von Gefangenen
+Meuterei von Gefangenen
+
 164
 
 Art. 303
@@ -10075,13 +10118,11 @@ Art. 307
 Art. 308
 Art. 309
 Art. 310
+Art. 311
 
 Bundesgesetz
 
-Meuterei von Gefangenen
-
 311.0
-Art. 311
 
 Achtzehnter Titel: Strafbare Handlungen gegen die
 Amts- und Berufspflicht
@@ -10152,24 +10193,25 @@ Art. 326
 Art. 326bis
 Übertretung firmenrechtlicher Bestimmungen
 Art. 326ter
+Unwahre Auskunft durch eine Personalvorsorgeeinrichtung Art. 326quater
 165
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
-Unwahre Auskunft durch eine Personalvorsorgeeinrichtung Art. 326quater
 Aufgehoben
-Art. 327
 Nachmachen von Postwertzeichen ohne Fälschungsabsicht
-Art. 328
 Verletzung militärischer Geheimnisse
-Art. 329
 Handel mit militärisch beschlagnahmtem Material
-Art. 330
 Unbefugtes Tragen der militärischen Uniform
-Art. 331
 Nichtanzeigen eines Fundes
+
+Art. 327
+Art. 328
+Art. 329
+Art. 330
+Art. 331
 Art. 332
 
 Drittes Buch: Einführung und Anwendung des Gesetzes
@@ -10219,19 +10261,19 @@ und örtliche Zuständigkeit. Rechtshilfe
 Gerichtsstand des Ortes der Begehung
 Gerichtsstand bei Delikten durch Medien
 Gerichtsstand bei strafbaren Handlungen im Auslande
+Gerichtsstand der Teilnehmer
 166
 
 Art. 345
 Art. 346
 Art. 347
 Art. 348
+Art. 349
 
 Bundesgesetz
 
 311.0
 
-Gerichtsstand der Teilnehmer
-Art. 349
 Gerichtsstand bei Zusammentreffen mehrerer strafbarer
 Handlungen
 Art. 350
@@ -10256,6 +10298,11 @@ Art. 351septies
 d. Informatisiertes Personennachweis-, Aktennachweis- und
 Verwaltungssystem im Bundesamt für Polizei
 Art. 351octies
+e. Zusammenarbeit mit Europol
+Datensaustausch
+Art. 351novies
+Mandatserweiterung
+Art. 351decies
 3. Rechtshilfe.
 Verpflichtung gegenüber dem Bund und unter den Kantonen
 Art. 352
@@ -10297,22 +10344,20 @@ Art. 362
 Art. 363
 Art. 364
 
-Sechster Titel: Verfahren
-Verfahren der kantonalen Strafbehörden
-
-Art. 365
-
 167
 
 311.0
 
 Schweizerisches Strafgesetzbuch
 
+Sechster Titel: Verfahren
+Verfahren der kantonalen Strafbehörden
 Parlamentarische Immunität. Strafverfolgung gegen
 Mitglieder der obersten Behörden
 Verfahren bei Übertretungen
 Kostentragung
 
+Art. 365
 Art. 366
 Art. 367
 Art. 368
@@ -10374,21 +10419,21 @@ Art. 392
 Aufgehoben
 Art. 393
 
+168
+
+Bundesgesetz
+
+311.0
+
 Zehnter Titel: Begnadigung. Wiederaufnahme des
 Verfahrens
 1. Begnadigung.
 Zuständigkeit
-168
-
-Art. 394
-
-Bundesgesetz
-
 Begnadigungsgesuch
 Wirkungen
 2. Wiederaufnahme des Verfahrens
 
-311.0
+Art. 394
 Art. 395
 Art. 396
 Art. 397
