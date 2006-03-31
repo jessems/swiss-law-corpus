@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Legge federale del 25 settembre 1952 sulle indennità di perdita di guadagno (Legge sulle indennità di perdita di guadagno, LIPG)"
 short: "LIPG"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20050701-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ per chi presta servizio e in caso di maternità
 
 (Legge sulle indennità di perdita di guadagno)
 (LIPG)1
-del 25 settembre 1952 (Stato 22 marzo 2005)
+del 25 settembre 1952 (Stato 28 marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 59 capoverso 42, 61 capoverso 43, 116 capoversi 3 e 4, 1224 e 1235
@@ -953,10 +953,11 @@ vecchiaia e per i superstiti ed è impiegato nello stesso modo. È applicabile l
 110 della legge sull’AVS92.
 
 Capo quinto:93 Rapporto con il diritto europeo
-Art. 28a
-Alle persone menzionate nell’articolo 2 del Regolamento (CEE) n. 1408/7194 e in
-relazione alle prestazioni previste nell’articolo 4 del medesimo si applicano anche, se
-comprese nel campo d’applicazione della presente legge:
+Art. 28a94
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7195 e in relazione
+
+con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
+a.
 
 91
 92
@@ -964,105 +965,99 @@ comprese nel campo d’applicazione della presente legge:
 94
 
 95
-96
 
+96
 97
 98
-99
 
 14
 
-a.
-
-l’Accordo del 21 giugno 199995 tra la Confederazione Svizzera, da una parte,
-e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, il suo allegato II e i Regolamenti n. 1408/71 e n. 574/7296,
-nel loro testo aggiornato97;
-
-b.
-
-l’Accordo del 21 giugno 2001 98 che modifica la Convenzione istitutiva
-dell’Associazione europea di libero scambio, il suo allegato O e l’appendice 2
-di quest’ultimo, nonché i Regolamenti n. 1408/71 e n. 574/72 nel loro testo
-aggiornato99.
+l’Accordo del 21 giugno 199996 tra la Confederazione Svizzera, da una parte,
+e la Comunità europea ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200497
+relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7298 nella loro
+versione aggiornata;
 
 Nuovo testo giusta il n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976
 (RU 1976 57 62; FF 1975 I 1185).
 RS 831.10
 Introdotto dal il n. I della LF del 3 ott. 2003, in vigore dal 1° lug. 2005
 (RU 2005 1429 1437; FF 2002 6713, 2003 1014 2529).
-Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione
-dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori
-autonomi e ai loro familiari che si spostano all’interno della Comunità (GU L 149 del
-5 luglio 1971, pag. 2) (codificato dal Regolamento (CE) n. 118/97 del Consiglio, del
-2 dicembre 1996, GU L 28 del 30 gennaio 1997, pag. 1); modificato da ultimo dal
-Regolamento (CE) n. 307/1999 del Consiglio, dell’8 febbraio 1999 (GU L 38 del
-12 febbraio 1999, pag. 1).
+Nuovo testo giusta l'art. 2 n. 13 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
+5863).
+Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
+dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
+familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
+sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS
+riveduto.
 RS 0.142.112.681
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità
-di applicazione del regolamento (CEE) n. 1408/71, GU L 74 del 27 marzo 1972, pag. 1
-(parimenti codificato dal Regolamento (CE) n. 118/97 del Consiglio, del
-2 dicembre 1996, GU L 28 del 30 gennaio 1997, pag. 1; modificato da ultimo dal
-Regolamento (CE) n. 307/1999 del Consiglio, dell’8 febbraio 1999, GU L 38 del
-12 febbraio 1999, pag. 1.
-RS 0.831.109.268.1 e RS 0.831.109.268.11, non ancora pubblicato nella RU.
-RS 0.632.31
-RS 0.831.106.1/.11, non ancora pubblicati nella RU.
+RU 2006 995
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità di
+applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
+sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
+spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
+circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
 
 834.1
 
 LF
 
-Capo sesto: Disposizioni finali e transitorie100
-Art. 29101
+b.99 la Convenzione del 4 gennaio 1960100 istitutiva dell’Associazione europea di
+libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la
+Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti
+n. 1408/71 e n. 574/72 nella loro versione aggiornata.
+2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
+
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
+
+Capo sesto: Disposizioni finali e transitorie101
+Art. 29102
 
 Disposizioni applicabili
 
-Le disposizioni della legge sull’AVS102 concernenti il trattamento di dati personali,
+Le disposizioni della legge sull’AVS103 concernenti il trattamento di dati personali,
 l’effetto sospensivo, l’assunzione delle spese e le tasse postali sono applicabili per
 analogia.
-Art. 29a103
+Art. 29a104
 
 Comunicazione di dati
 
 1 Purché nessun interesse privato preponderante vi si opponga, in singoli casi e su
 
 richiesta scritta e motivata, i dati possono essere comunicati, in deroga all’articolo 33
-LPGA104, alle autorità incaricate di applicare la legge federale del 12 giugno 1959105
+LPGA105, alle autorità incaricate di applicare la legge federale del 12 giugno 1959106
 sulla tassa d’esenzione dall’obbligo militare, conformemente all’articolo 24 di tale
 legge.
-2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS106, incluse
+2 Per il resto è applicabile per analogia l’articolo 50a della legge sull’AVS107, incluse
 le deroghe alla LPGA.
 
-Art. 30107
+Art. 30108
 Art. 31
 
 Modificazione di altre leggi federali
 
-1 La legge federale dell’11 aprile 1889108 sulla esecuzione e sul fallimento è modifi-
+1 La legge federale dell’11 aprile 1889109 sulla esecuzione e sul fallimento è modifi-
 
 cata come segue:
-a.
 
-nell’articolo 93, la locuzione «le indennità agli obbligati al servizio per perdita
-di guadagno» è sostituita da «le indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile»;
-
-b.
-
-l’articolo 219 seconda classe lettera i è modificato come segue:
-... .109
-
+99
 100
 101
 102
 103
-
 104
+
 105
 106
 107
 108
 109
 
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl - RS 171.10).
+RS 0.632.31
 Originario Capo quinto.
 Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3453 3470; FF 2002 715).
@@ -1075,8 +1070,6 @@ RS 661
 RS 831.10
 Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
 RS 281.1. Gli art. menzionati qui di seguito hanno ora un nuovo testo.
-Nuovo testo giusta il n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976
-(RU 1976 57 62; FF 1975 I 1185).
 
 15
 
@@ -1084,13 +1077,23 @@ Nuovo testo giusta il n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976
 
 Indennità per perdita di guadagno
 
-2 L’articolo 15 dell’Organizzazione militare110, è abrogato.
-3 Nell’articolo 20 della legge sull’AVS111 e negli articoli 23 e 24 della legge federale
+a.
 
-del 19 giugno 1959112 su l’assicurazione per l’invalidità, l’espressione «legge federale
+nell’articolo 93, la locuzione «le indennità agli obbligati al servizio per perdita
+di guadagno» è sostituita da «le indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile»;
+
+b.
+
+l’articolo 219 seconda classe lettera i è modificato come segue:
+... .110
+
+2 L’articolo 15 dell’Organizzazione militare111, è abrogato.
+3 Nell’articolo 20 della legge sull’AVS112 e negli articoli 23 e 24 della legge federale
+
+del 19 giugno 1959113 su l’assicurazione per l’invalidità, l’espressione «legge federale
 del 25 settembre 1952 sulle indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile» è sostituita da «legge federale del 25 settembre
-1952 sull’ordinamento delle indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile».113
-Art. 32114
+1952 sull’ordinamento delle indennità di perdita di guadagno per gli obbligati al servizio militare e di protezione civile».114
+Art. 32115
 Art. 33
 
 Adattamento dei decreti cantonali e dei regolamenti delle casse
@@ -1102,29 +1105,24 @@ Art. 34
 Entrata in vigore ed esecuzione
 
 1 La presente legge entra in vigore il 1° gennaio 1953.
-2 ...115
+2 ...116
 3 Il Consiglio federale è incaricato di eseguire la presente legge ed emana le dispo-
 
 sizioni necessarie.
 
-Disposizione finale della modifica del 20 marzo 1981116
-Se la persona prestante servizio è tenuta per sentenza giudiziale o per convenzione
-extragiudiziale a contribuire alle spese di mantenimento di un figlio naturale a tenore
-del Codice civile svizzero117 nel testo vigente innanzi il 1° gennaio 1978, per la concessione degli assegni per i figli giusta l’articolo 6 LIPG tale figlio è considerato figlio
-della persona prestante servizio.
-
 110
-
 111
+
 112
 113
 114
 115
 116
-117
 
 16
 
+Nuovo testo giusta il n. I della LF del 3 ott. 1975, in vigore dal 1° gen. 1976
+(RU 1976 57 62; FF 1975 I 1185).
 [CS 5 3; RU 1948 365, 1949 1525 art. 1 a 3, 5 lett. a a d, 1952 339 346 art. 2, ,
 1959 2125 art. 48 cpv. 2 lett. d, 1961 241, 1968 74 n. I, III, 1970 46, 1972 1069 art. 15 n. 3,
 1979 114 art. 72 lett. e, 1975 11, 1984 1324, 1990 1882, 1991 857 all. n. 10 1412,
@@ -1137,14 +1135,18 @@ FF 1975 I 1185).
 Abrogato dal n. II art. 6 n. 8 della LF del 25 giu. 1971 sulla revisione dei titoli X e Xbis del
 CO (Contratto di lavoro) (RS 220 in fine, disp. fin. e trans. tit. X).
 Abrogato dal n. I della LF del 18 dic. 1968 (RU 1969 319; FF 1968 II 109).
-RS 832.20 all. n. 3.
-RS 210
 
 834.1
 
 LF
 
-Disposizioni finali della modifica del 3 ottobre 2003118
+Disposizione finale della modifica del 20 marzo 1981117
+Se la persona prestante servizio è tenuta per sentenza giudiziale o per convenzione
+extragiudiziale a contribuire alle spese di mantenimento di un figlio naturale a tenore
+del Codice civile svizzero118 nel testo vigente innanzi il 1° gennaio 1978, per la concessione degli assegni per i figli giusta l’articolo 6 LIPG tale figlio è considerato figlio
+della persona prestante servizio.
+
+Disposizioni finali della modifica del 3 ottobre 2003119
 1. Indennità per chi presta servizio
 1 Le nuove disposizioni si applicano a tutti i servizi prestati dopo l’entrata in vigore
 della presente modifica.
@@ -1165,8 +1167,12 @@ di maternità contemplato dalla presente legge. I premi pagati anticipatamente d
 tale momento vanno restituiti.
 2 Rimane salvo il diritto a indennità giornaliere inerenti a un parto avvenuto prima.
 
+117
 118
+119
 
+RS 832.20 all. n. 3.
+RS 210
 RU 2005 1429
 
 17

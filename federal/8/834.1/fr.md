@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20050701-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ en cas de service et de maternité
 834.1
 
 (Loi sur les allocations pour perte de gain, LAPG)1
-du 25 septembre 1952 (Etat le 22 mars 2005)
+du 25 septembre 1952 (Etat le 28 mars 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6;7
+vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6,7
 vu le message du Conseil fédéral du 23 octobre 19518,
 arrête:
 
@@ -35,15 +35,15 @@ RO 1952 1046
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
 1er juillet 2005 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
 2
-Cette disposition correspond à l’art. 34ter, al. 1, let. d, de la Constitution du 29 mai 1874
+Cette disposition correspond à l’art. 34ter, al. 1, let. d, de la constitution du 29 mai 1874
 (RS 1 3).
 3
-Cette disposition correspond à l’art. 22bis, al. 6, de la Constitution du 29 mai 1874
+Cette disposition correspond à l’art. 22bis, al. 6, de la constitution du 29 mai 1874
 (RS 1 3).
 4
-Cette disposition correspond à l’art. 64 de la Constitution du 29 mai 1874 (RS 1 3).
+Cette disposition correspond à l’art. 64 de la constitution du 29 mai 1874 (RS 1 3).
 5
-Cette disposition correspond à l’art. 64bis de la Constitution du 29 mai 1874 (RS 1 3).
+Cette disposition correspond à l’art. 64bis de la constitution du 29 mai 1874 (RS 1 3).
 6
 RS 101
 7
@@ -616,8 +616,7 @@ si l’ayant droit en décide ainsi, l’allocation peut être versée à ses pr
 
 b.
 
-si l’ayant droit ne remplit pas ses obligations d’entretien, les allocations
-accordées à ce titre sont, sur demande, versées aux intéressés, même s’ils ne
+si l’ayant droit ne remplit pas ses obligations d’entretien, les allocations accordées à ce titre sont, sur demande, versées aux intéressés, même s’ils ne
 dépendent pas de l’assistance publique ou privée, ou à leurs représentants légaux, en dérogation à l’art. 20, al. 1, LPGA54.
 
 2 L’allocation est payée par la caisse de compensation auprès de laquelle la demande
@@ -935,111 +934,116 @@ ressources et prestations prévues par la présente loi. Ce fonds ne doit pas, e
 générale, être inférieur à la moitié du montant des dépenses annuelles. Il est administré par les mêmes organes et géré de la même manière que le Fonds de compensation de l’assurance-vieillesse et survivants. L’art. 110 LAVS93 est applicable.
 
 Chapitre 594 Relation avec le droit européen
-Art. 28a
-Sont également applicables aux personnes visées à l’art. 2 du Règlement
-no 1408/7195 en ce qui concerne les prestations prévues à l’art. 4 de ce règlement,
-tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+Art. 28a95
+1 Sont
+
+également applicables aux personnes visées à l’art. 2 du Règlement
+no 1408/7196 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement tant
+qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+a.
 
 92
+93
+94
+95
 
-a.
+96
+
+97
+98
+99
+
+14
 
 l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
 d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes96, son annexe II et les Règlements nos 1408/71 et
-574/7297 dans leur version adaptée98;
-
-b.
-
-l’Accord du 21 juin 2001 amendant la Convention instituant l’Association
-européenne de libre-échange99, son annexe O, l’appendice 2 de l’annexe O et
-les Règlements nos 1408/71 et 574/72 dans leur version adaptée100.
+circulation des personnes (accord sur la libre circulation des personnes)97
+dans la version du protocole du 26 octobre 2004 relatif à l’extension de
+l’accord sur la libre circulation des personnes aux nouveaux Etats membres
+de la CE98, son annexe II et les règlements nos 1408/71 et 574/7299 dans leur
+version adaptée;
 
 Nouvelle teneur selon le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
 (RO 1976 57 62; FF 1975 I 1209).
-93
 RS 831.10
-94
 Introduit par le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le 1er juillet 2005
 (RO 2005 1429 1437; FF 2002 6998, 2003 1032 2595).
-95
-Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés et à leur famille qui se déplacent
-à l’intérieur de la Communauté (JO no L 149 du 5 juillet 1971), codifié par le Règlement
-(CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du 30 janv. 1997); modifié en
-dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999 (JO no L 38 du
-12 fév. 1999).
-96
+Nouvelle teneur selon l’art. 2 ch. 13 de l’AF du 17 déc. 2004 portant approbation et mise
+en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
+la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures
+d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
+1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
+membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
+version en vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.1) et la Convention AELE révisée.
 RS 0.142.112.681
-97
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
-Règlement (CEE) 1408/71 (JO no L 74 du 27 mars 1972), également codifié par le
-Règlement (CE) no 118/97 du Conseil du 2 déc. 1996 (JO no L 28 du 30 janv. 1997);
-modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
-(JO no L 38 du 12 fév. 1999).
-98
-RS 0.831.109.268.1 et RS 0.831.109.268.11, pas encore publié au RO.
-99
-RS 0.632.31
-100 RS 0.831.106.1/.11, pas encore publiés au RO.
-
-14
+RO 2006 995
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
+d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
+sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
+famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
+vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.11) et la Convention AELE révisée.
 
 834.1
 
 Loi fédérale
 
-Chapitre 6101 Dispositions finales et transitoires
-Art. 29102
+b.100 la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange101 dans la version de l’Accord du 21 juin 2001 amendant la
+Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements nos
+1408/71 et 574/72 dans leur version adaptée.
+2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
+
+de la Communauté européenne» figurent dans la présente loi, elles désignent les
+Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
+
+Chapitre 6102 Dispositions finales et transitoires
+Art. 29103
 
 Dispositions applicables
 
-Les dispositions de la LAVS103 concernant le traitement de données personnelles,
+Les dispositions de la LAVS104 concernant le traitement de données personnelles,
 l’effet suspensif et la prise en charge des frais et taxes postales sont applicables par
 analogie.
-Art. 29a104
+Art. 29a105
 
 Communication de données
 
 1 Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, des données
 
 peuvent être communiquées dans des cas d’espèce et sur demande écrite et motivée,
-en dérogation à l’art. 33 LPGA105, aux autorités chargées d’appliquer la loi fédérale
-du 12 juin 1959 sur l’exemption de l’obligation de servir106, conformément à
+en dérogation à l’art. 33 LPGA106, aux autorités chargées d’appliquer la loi fédérale
+du 12 juin 1959 sur l’exemption de l’obligation de servir107, conformément à
 l’art. 24 de ladite loi.
-2 Au surplus, l’art. 50a LAVS107, y compris ses dérogations à la LPGA, est applica-
+2 Au surplus, l’art. 50a LAVS108, y compris ses dérogations à la LPGA, est applica-
 
 ble par analogie.
-Art. 30108
+Art. 30109
 Art. 31
 
 Modification d’autres lois fédérales
 
-1 La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite109 est
+1 La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite110 est
 
 modifiée comme il suit:
-a.
 
-à l’art. 93, l’expression «les allocations aux militaires» est remplacée par
-«les allocations pour perte de gain en faveur des personnes astreintes au service militaire ou à la protection civile»;
-
-b.
-
-art. 219, 2e classe, let. i.
-... .110
-
+100
 101
 102
 103
 104
-
 105
+
 106
 107
 108
 109
 110
 
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
+RS 0.632.31
 Anciennement chap. 5
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis
 le 1er janv. 2003 (RO 2002 3453 3470; FF 2002 763).
@@ -1052,8 +1056,6 @@ RS 661. Actuellement «LF sur la taxe d’exemption de l’obligation de servir�
 RS 831.10
 Abrogé par le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
 RS 281.1. Les dispositions mentionnées ci-dessous ont actuellement une nouvelle teneur.
-Nouvelle teneur selon le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
-(RO 1976 57 62; FF 1975 I 1209).
 
 15
 
@@ -1061,15 +1063,24 @@ Nouvelle teneur selon le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er
 
 Allocations pour perte de gain
 
-2 L’art. 15 de l’Organisation militaire111, est abrogé.
-3 A l’art. 20 LAVS112 113 et aux art. 23 et 24 de la loi fédérale du 19 juin 1959 sur
-l’assurance-invalidité114, l’expression «loi fédérale du 25 septembre 1952 sur les
-allocations pour perte de gain en faveur des militaires et des personnes astreintes à la
-protection civile» est remplacée par «loi fédérale du 25 septembre 1952 sur le
-régime des allocations pour perte de gain en faveur des personnes astreintes au
-service militaire ou à la protection civile».115
+a.
 
-Art. 32116
+à l’art. 93, l’expression «les allocations aux militaires» est remplacée par
+«les allocations pour perte de gain en faveur des personnes astreintes au service militaire ou à la protection civile»;
+
+b.
+
+art. 219, 2e classe, let. i.
+... .111
+
+2 L’art. 15 de l’Organisation militaire112, est abrogé.
+3 A l’art. 20 LAVS113 114 et aux art. 23 et 24 de la loi fédérale du 19 juin 1959 sur
+l’assurance-invalidité115, l’expression «loi fédérale du 25 septembre 1952 sur les
+allocations pour perte de gain en faveur des militaires et des personnes astreintes à la
+protection civile» est remplacée par «loi fédérale du 25 septembre 1952 sur le régime des allocations pour perte de gain en faveur des personnes astreintes au service
+militaire ou à la protection civile».116
+
+Art. 32117
 Art. 33
 
 Adaptation des décrets cantonaux et des règlements des caisses
@@ -1081,29 +1092,23 @@ Art. 34
 Entrée en vigueur et exécution
 
 1 La présente loi entre en vigueur le 1er janvier 1953.
-2 ...117
+2 ...118
 3 Le Conseil fédéral est chargé de l’exécution de la présente loi; il édictera les dispositions nécessaires.
 
-Dispositions finales de la modification du 20 mars 1981118
-Si la personne qui fait du service a été condamnée par jugement ou s’est engagée par
-transaction extrajudiciaire à contribuer aux frais d’entretien d’un enfant naturel au
-sens du Code civil suisse119 dans sa teneur valable avant le 1er janvier 1978, pour
-l’octroi des allocations pour enfants au sens de l’art. 6 LAPG, cet enfant est réputé
-enfant de la personne qui fait du service.
-
 111
-
 112
+
 113
 114
 115
 116
 117
 118
-119
 
 16
 
+Nouvelle teneur selon le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1976
+(RO 1976 57 62; FF 1975 I 1209).
 [RS 5 3; RO 1948 417, 1949 1595 art. 1 à 3, 5 let. a à d, 1952 335 342 art. 2,
 1959 2097 art. 48 al. 2 let. d, 1961 237, 1968 73 ch. I, III, 1970 46, 1972 909 art. 15 ch. 3,
 1975 11, 1979 114 art. 72 let. e, 1984 1324, 1990 1882, 1991 1412 857 appendice ch. 10,
@@ -1117,14 +1122,19 @@ Introduit par le ch. I de la LF du 3 oct. 1975, en vigueur depuis le 1er janv. 1
 Abrogé par le ch. II art. 6 ch. 8 de la LF du 25 juin 1971 revisant les titres X et Xbis du
 CO (contrat de travail) (RS 220 in fine, disp. fin. et trans. tit. X).
 Abrogé par le ch. I de la LF du 18 déc. 1968 (RO 1969 318; FF 1968 II 81).
-RS 832.20 annexe ch. 3
-RS 210
 
 Loi fédérale
 
 834.1
 
-Dispositions finales de la modification du 3 octobre 2003120
+Dispositions finales de la modification du 20 mars 1981119
+Si la personne qui fait du service a été condamnée par jugement ou s’est engagée par
+transaction extrajudiciaire à contribuer aux frais d’entretien d’un enfant naturel au
+sens du Code civil suisse120 dans sa teneur valable avant le 1er janvier 1978, pour
+l’octroi des allocations pour enfants au sens de l’art. 6 LAPG, cet enfant est réputé
+enfant de la personne qui fait du service.
+
+Dispositions finales de la modification du 3 octobre 2003121
 1. Allocations aux personnes faisant du service
 1 Les nouvelles dispositions s’appliquent à tous les services accomplis après l’entrée
 
@@ -1149,8 +1159,12 @@ de cette date sont remboursées.
 
 est réservé.
 
+119
 120
+121
 
+RS 832.20 annexe ch. 3
+RS 210
 RO 2005 1429; FF 2002 6998, 2003 1032 2595
 
 17
