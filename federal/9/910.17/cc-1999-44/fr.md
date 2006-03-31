@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Ordonnance du 7 décembre 1998 sur les contributions à la surface et à la transformation dans la culture des champs (Ordonnance sur les contributions à la culture des champs, OCCCh)"
 short: "OCCC"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20050701-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et à la transformation dans la culture des champs
 910.17
 
 (Ordonnance sur les contributions à la culture des champs, OCCCh1)
-du 7 décembre 1998 (Etat le 28 décembre 2004)
+du 7 décembre 1998 (Etat le 21 mars 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1 et 180, al. 3, de la loi du 29 avril 1998 sur l’agriculture2,3
@@ -87,6 +87,15 @@ celle.
 4 Les taux de contributions applicables aux surfaces exploitées par tradition dans la
 
 zone limitrophe étrangère représentent 75 % de ceux qui sont appliqués en Suisse.
+5 Les paiements directs de l’UE octroyés en vertu du règlement (CE) no 1782/2003
+
+du Conseil du 29 septembre 2003 pour des surfaces exploitées par tradition dans la
+zone limitrophe étrangère sont soustraits des contributions à la culture, dans la
+mesure où ils ne sont pas déduits des paiements directs conformément à l’art. 67,
+al. 4, let. d, de l’ordonnance du 7 décembre 1998 sur les paiements directs10.11
+6 Les paiements directs de l’UE octroyés pour l’année précédente sont déterminants
+
+pour le calcul des déductions.12
 Art. 2
 
 Conditions et charges
@@ -95,28 +104,57 @@ Conditions et charges
 
 a.
 
-... 10
+... 13
 
 b.
 
 l’exploitant fournit les prestations écologiques requises, conformément au
-titre 1, chapitre 3, de l’ordonnance du 7 décembre 1998 sur les paiements
-directs versés à l’agriculture11;
+titre 1, chapitre 3, de l’ordonnance du 7 décembre 1998 sur les paiements directs versés à l’agriculture14;
 
-c.12 les besoins en travail de l’exploitation représentent au moins 0,25 unité de
+c.15 les besoins en travail de l’exploitation représentent au moins 0,25 unité de
 main-d’oeuvre standard;
-d.13 50 % au moins des travaux à effectuer dans l’exploitation sont accomplis par
+d.16 50 % au moins des travaux à effectuer dans l’exploitation sont accomplis par
 la main-d’œuvre de l’exploitation; le calcul se fonde sur le budget, édition
 1996, de la Station fédérale de recherches en économie et technologie agricoles de Tänikon.
 2 Seules des semences certifiées selon l’ordonnance du DFE du 7 décembre 1998 sur
 
-les semences et plants14 peuvent être utilisées pour la culture du chanvre. Pour prouver l’emploi de semences certifiées, il convient de présenter toutes les étiquettes des
-variétés utilisées ou autres justificatifs. 15
+les semences et plants17 peuvent être utilisées pour la culture du chanvre. Pour prouver l’emploi de semences certifiées, il convient de présenter toutes les étiquettes des
+variétés utilisées ou autres justificatifs.18
 Art. 3
 
 Exclusion du droit aux contributions
 
 Aucune contribution n’est versée pour:
+10
+11
+12
+13
+14
+15
+16
+17
+18
+
+2
+
+RS 910.13
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 885).
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 885).
+Abrogée par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5345).
+RS 910.13
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5345).
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
+RS 916.151.1
+Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5345).
+
+Contributions à la culture des champs
+
+910.17
+
 a.
 
 les terres situées en dehors de la surface agricole utile;
@@ -131,39 +169,14 @@ les parcelles ou parties de parcelles fortement envahies par des mauvaises
 herbes posant des problèmes, telles que le rumex, le chardon des champs, le
 chiendent ou la folle avoine;
 
-d.16 les surfaces affectées aux cultures prévues à l’art. 1, al. 1, let. a (sans le
-chanvre), et let. b , qui ne sont pas récoltées à maturité pour la graine;
-
-10
-11
-12
-13
-14
-15
-16
-
-2
-
-Abrogée par le ch. I de l’O du 26 nov. 2003, avec effet au 1er janv. 2004 (RO 2003 5345).
-RS 910.13
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5345).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
-RS 916.151.1
-Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5345).
-Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
-
-Contributions à la culture des champs
-
+d.19 les surfaces affectées aux cultures prévues à l’art. 1, al. 1, let. a (sans le
+chanvre), et let. b, qui ne sont pas récoltées à maturité pour la graine;
 e.
-
-910.17
 
 les surfaces affectées aux cultures prévues à l’art. 1, al. 1, let. c, qui ne sont
 pas récoltées à maturité;
 
-f.17 les surfaces affectées à la culture de courges à huile, qui ne sont pas battues
+f.20 les surfaces affectées à la culture de courges à huile, qui ne sont pas battues
 sur le champ.
 Art. 4
 
@@ -192,11 +205,36 @@ Demandes
 contributions à la culture ne sont octroyées que sur demande écrite. La
 demande doit être adressée à l’autorité désignée par le canton de domicile.
 
-2 Entre le 15 avril et le 15 mai et en complément aux données portant sur les structu-
+2 En complément aux données portant sur les structures des exploitations, prévues
 
-res des exploitations prévues dans l’ordonnance du 7 décembre 1998 sur les données
-agricoles18, l’exploitant indique à l’autorité désignée par son canton de domicile les
-parcelles affectées aux cultures donnant droit aux contributions à la culture.
+dans l’ordonnance du 7 décembre 1998 sur les données agricoles21, l’exploitant
+indique, entre le 15 avril et le 15 mai, à l’autorité désignée par son canton de domicile:
+
+19
+20
+21
+22
+
+a.
+
+les parcelles affectées aux cultures donnant droit aux contributions à la culture, et
+
+b.
+
+les paiements directs de l’UE perçus au titre des surfaces exploitées par tradition dans la zone limitrophe étrangère, pour l’année précédente.22
+
+Nouvelle teneur selon le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
+Introduite par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
+RS 919.117.71
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 885).
+
+3
+
+910.17
+
+Agriculture
+
 3 Le canton peut:
 
 a.
@@ -225,19 +263,6 @@ Contrôles
 
 l’exploitant; elle contrôle le mode d’exploitation et apprécie l’état des cultures avant
 la récolte.
-
-17
-18
-
-Introduite par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
-RS 919.117.71
-
-3
-
-910.17
-
-Agriculture
-
 2 Si les contrôles sont effectués par l’autorité compétente de la commune, celle-ci
 
 transmet les résultats au canton.
@@ -257,7 +282,24 @@ concerné qu’après ce deuxième contrôle.
 
 (office), un rapport annuel relatif à leur activité de contrôle et aux sanctions qu’ils
 ont infligées.
+7 A la demande du canton, les exploitants d’entreprises agricoles ayant des surfaces
+
+exploitées par tradition dans la zone limitrophe étrangère doivent produire une
+attestation du service officiel étranger chargé du versement, sur laquelle figure le
+montant des paiements directs octroyés par l’UE.23
+
+23
+
+4
+
+Introduit par le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 885).
+
+Contributions à la culture des champs
+
 Art. 8
+
+910.17
 
 Versement des contributions et décompte
 
@@ -291,19 +333,13 @@ la remise des données.
 
 sée.
 
-4
-
-Contributions à la culture des champs
-
 Chapitre 2
 
 Contributions à la transformation
 
-Art. 919
+Art. 924
 
 Transformation d’oléagineux
-
-910.17
 
 1 La
 
@@ -314,8 +350,8 @@ Confédération verse des contributions pour la transformation d’oléagineux
 
 années 2004 à 2007 pour les contributions visées à l’al. 1 et à l’art. 10, al. 4, de la
 présente ordonnance ainsi qu’à l’art. 18a de l’ordonnance du 7 décembre 1998 sur
-les semences20.21
-Art. 1022
+les semences25.26
+Art. 1027
 
 Transformation par les installations pilotes et les installations
 de démonstration
@@ -324,6 +360,26 @@ de démonstration
 
 mières renouvelables à condition que celles-ci puissent servir à des fins aussi bien
 alimentaires qu’industrielles. Ces contributions sont versées uniquement aux installations pilotes et aux installations de démonstration reconnues par l’office.
+
+24
+25
+26
+27
+
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
+RS 916.151
+Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 5345).
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
+
+5
+
+910.17
+
+Agriculture
+
 2 Sont reconnues comme installations pilotes et installations de démonstration les
 
 installations qui:
@@ -349,26 +405,6 @@ d’oléagineux.
 
 utile (sauf les oléagineux). Leur montant maximal est de 200 francs par hl d’éthanol
 pur en résultant, ou de 4 ct. par kWh d’énergie ainsi produite.
-
-19
-20
-21
-22
-
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2507).
-RS 916.151
-Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 5345).
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2507).
-
-5
-
-910.17
-
-Agriculture
-
 Art. 11
 
 Surfaces à l’étranger
@@ -376,7 +412,7 @@ Surfaces à l’étranger
 Des contributions à la transformation sont également allouées pour les récoltes des
 surfaces exploitées par tradition dans la zone limitrophe étrangère, pour celles des
 surfaces cultivées dans l’enclave de Büsingen et dans la principauté du Liechtenstein.
-Art. 11a23
+Art. 11a28
 
 Compensation de récolte
 
@@ -396,13 +432,26 @@ b.
 
 des quantités et des acquéreurs des produits transformés.
 
-Art. 12a24
+Art. 12a29
 
 Convention de prestations
 
 1 L’office charge une organisation (organisation mandatée) d’attribuer les contribu-
 
 tions visées aux art. 9, al. 1 et 10, al. 4.
+28
+29
+
+6
+
+Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
+Introduit par le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
+
+Contributions à la culture des champs
+
+910.17
+
 2 Le mandat lui est confié pour deux ans par contrat écrit. L’office vérifie annuelle-
 
 ment le respect des dispositions contractuelles et l’utilisation des fonds conformément à l’al. 3.
@@ -413,29 +462,13 @@ a.
 
 la contribution maximale est de 35 fr./100 kg d’oléagineux transformés;
 
-b.25 la contribution à la transformation de matières premières renouvelables dans
+b.30
+
+la contribution à la transformation de matières premières renouvelables dans
 des installations pilotes et des installations de démonstration, versée pour le
-colza importé au titre d’égalisation des récoltes26, doit être fixée de sorte que
+colza importé au titre d’égalisation des récoltes31, doit être fixée de sorte que
 le prix de revient de la marchandise importée ne soit, en règle générale, pas
 inférieur au prix de revient réduit du colza suisse;
-
-23
-24
-25
-26
-
-6
-
-Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 250).
-Introduit par le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2507).
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er juillet 2005
-(RO 2004 5471).
-Correspond à «compensation de récolte», expression utilisée à l’art. 11a.
-
-Contributions à la culture des champs
-
-910.17
 
 c.
 
@@ -448,7 +481,7 @@ d.
 l’organisation mandatée peut percevoir des émoluments équitables pour couvrir les frais occasionnés par l’exécution de la convention de prestations; ces
 émoluments doivent être approuvés par le Département fédéral de l’économie.
 
-Art. 1327
+Art. 1332
 
 Demandes
 
@@ -472,6 +505,21 @@ supplémentaire de trois jours ouvrables pour la rectifier.
 
 à l’office le jour ouvrable suivant. Le cachet de la poste fait foi, ou, en cas de remise
 personnelle, la date de réception.
+30
+31
+32
+
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er juillet 2005
+(RO 2004 5471).
+Correspond à «compensation de récolte», expression utilisée à l’art. 11a.
+Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2001 2507).
+
+7
+
+910.17
+
+Agriculture
 
 Chapitre 3
 
@@ -482,8 +530,6 @@ Art. 14
 Réduction et refus des contributions
 
 1 Les cantons réduisent ou refusent les contributions lorsque le requérant:
-
-27
 
 a.
 
@@ -502,15 +548,7 @@ d.
 ne respecte pas les conditions et les charges de la présente ordonnance ni
 d’autres qui lui ont été imposées;
 
-Nouvelle teneur selon le ch. I de l’O du 21 sept. 2001, en vigueur depuis le 1er janv. 2002
-(RO 2001 2507).
-
-7
-
-910.17
 e.
-
-Agriculture
 
 ne respecte pas les dispositions de la législation sur la protection des eaux,
 de l’environnement, de la nature et du paysage pertinentes pour l’agriculture,
@@ -520,7 +558,7 @@ exécutoire.
 2 En cas de violation intentionnelle ou répétée des prescriptions, les cantons peuvent
 
 refuser l’octroi de contributions pendant deux à cinq ans au maximum.
-Art. 1528
+Art. 1533
 
 Notification des décisions
 
@@ -534,7 +572,7 @@ Chapitre 4
 
 Dispositions finales
 
-Art. 1629
+Art. 1634
 
 Exécution
 
@@ -544,16 +582,16 @@ n’incombe pas aux cantons ou à l’organisation mandatée.
 2 Il surveille l’exécution de la présente ordonnance par les cantons et par l’organisa-
 
 tion mandatée.
-Art. 1730
+Art. 1735
 Art. 18
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
 
-28
-29
-30
+33
+34
+35
 
 8
 
