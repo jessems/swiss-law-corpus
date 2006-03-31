@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658"
 title: "Bundesgesetz vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen (AVEG)"
 short: "AVEG"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20040601-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Gesamtarbeitsverträgen
 
 221.215.311
 
-vom 28. September 1956 (Stand am 3. Juni 2003)
+vom 28. September 1956 (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34ter der Bundesverfassung1,
@@ -107,9 +107,7 @@ beschäftigen. Ausnahmsweise kann bei besondern Verhältnissen vom Erfordernis d
 
 3.bis 9 Im Fall eines Antrags auf Allgemeinverbindlicherklärung
 nach Artikel 1a müssen die beteiligten Arbeitgeber mindestens
-30 Prozent der Arbeitgeber ausmachen, die nach der Allgemeinverbindlicherklärung dem Gesamtarbeitsvertrag unterstehen sollen und mindestens 30 Prozent aller Arbeitnehmer
-beschäftigen.
-
+50 Prozent aller Arbeitnehmer beschäftigen.
 7
 8
 9
@@ -120,7 +118,13 @@ Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz
 entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
 SR 220
 Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
+entsandten Arbeitnehmerinnen und Arbeitnehmer (SR 823.20). Fassung gemäss Art. 2
+Ziff. 3 des BB vom 17. Dez. 2004 über die Genehmigung und Umsetzung des Prot. über
+die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten
+zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG und ihren
+Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der flankierenden
+Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006 (AS 2006 979 994;
+BBl 2004 5891 6565).
 
 Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 
@@ -419,7 +423,7 @@ Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kanton
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
 Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
 Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
-Fassung von Satz 2 gemäss Art. 17 Ziff. 2 des BG vom 21. März 1986 über die Gesetzessammlungen und das Bundesblatt, in Kraft seit 15. Mai 1987 (SR 170.512).
+Fassung von Satz 2 gemäss Art. 17 Ziff. 2 des BG vom 21. März 1986 über die Gesetzessammlungen und das Bundesblatt [AS 1987 600].
 SR 281.1
 
 7
