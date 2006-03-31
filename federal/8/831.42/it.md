@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Legge federale del 17 dicembre 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l'invalidità (Legge sul libero passaggio, LFLP)"
 short: "LFLP"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20050101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.42
 
 (Legge sul libero passaggio)
-del 17 dicembre 1993 (Stato 23 novembre 2004)
+del 17 dicembre 1993 (Stato 28 marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 34quater e 64 della Costituzione federale1;2
@@ -87,8 +87,7 @@ previdenza deve versare la prestazione d’uscita al nuovo istituto.
 
 stiti o prestazioni d’invalidità dopo aver trasferito la prestazione d’uscita al nuovo
 istituto di previdenza, quest’ultima prestazione dev’essergli restituita nella misura in
-cui la restituzione sia necessaria per accordare il pagamento delle prestazioni
-d’invalidità o per superstiti.
+cui la restituzione sia necessaria per accordare il pagamento delle prestazioni d’invalidità o per superstiti.
 3 Le prestazioni per superstiti o le prestazioni d’invalidità possono essere ridotte,
 sempre che non vi sia stata restituzione.
 
@@ -103,8 +102,7 @@ istituto di previdenza sotto quale forma ammissibile intende mantenere la previd
 
 compresi gli interessi, all’istituto collettore (art. 60 LPP7), non prima di sei mesi ma
 al più tardi due anni dopo l’insorgere del caso di libero passaggio.8
-2bis Se l’assicurato entra in un nuovo istituto di previdenza, gli istituti di libero
-passaggio devono versare al nuovo istituto di previdenza il capitale di previdenza per
+2bis Se l’assicurato entra in un nuovo istituto di previdenza, gli istituti di libero passaggio devono versare al nuovo istituto di previdenza il capitale di previdenza per
 tutelare la protezione previdenziale. L’assicurato deve comunicare:
 
 4
@@ -277,8 +275,7 @@ Diritto di consultazione e prestazione d’uscita
 prestazione d’uscita proveniente dal rapporto di previdenza anteriore.
 2 L’istituto di previdenza può reclamare per conto dell’assicurato la prestazione
 
-d’uscita proveniente dal rapporto previdenziale anteriore, nonché il capitale di
-previdenza proveniente da una forma di mantenimento della previdenza.15
+d’uscita proveniente dal rapporto previdenziale anteriore, nonché il capitale di previdenza proveniente da una forma di mantenimento della previdenza.15
 Art. 12
 
 Previdenza
@@ -457,12 +454,12 @@ delle prestazioni d’uscita. Gli altri istituti di previdenza possono dedurre t
 19
 20
 
-Nuovo testo giusta il n. 5 dell'all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. 5 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4635 4638; FF 2003 5557).
 RS 831.40
 Nuovo testo giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP),
 in vigore dal 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
-Nuovo testo giusta il n. 5 dell'all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. 5 dell’all. alla LF del 18 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4635 4638; FF 2003 5557).
 RS 831.40
 
@@ -505,8 +502,7 @@ divise conformemente agli articoli 122, 123, 141 e 142 del Codice civile22; gli 
 2 Per ciascun coniuge la prestazione d’uscita da dividere corrisponde alla differenza
 
 fra la prestazione d’uscita aumentata degli averi di libero passaggio esistenti al
-momento del divorzio e la prestazione d’uscita aumentata degli averi di libero
-passaggio esistenti al momento della celebrazione del matrimonio (cfr. art. 24). Per
+momento del divorzio e la prestazione d’uscita aumentata degli averi di libero passaggio esistenti al momento della celebrazione del matrimonio (cfr. art. 24). Per
 questo calcolo si aggiungono alla prestazione d’uscita e all’avere di libero passaggio
 esistenti al momento della celebrazione del matrimonio gli interessi dovuti al
 momento del divorzio. I pagamenti in contanti effettuati durante il matrimonio non
@@ -541,8 +537,7 @@ Libero passaggio - LF
 allestita dal Dipartimento federale dell’interno. Allorché un coniuge, fra la data del
 matrimonio e il 1° gennaio 1995, non abbia mai cambiato istituto di previdenza,
 l’importo accertato della sua prestazione d’uscita al momento della celebrazione del
-matrimonio, calcolato secondo il nuovo diritto, è nondimeno determinante per il
-calcolo previsto all’articolo 22 capoverso 2.
+matrimonio, calcolato secondo il nuovo diritto, è nondimeno determinante per il calcolo previsto all’articolo 22 capoverso 2.
 2 Per il calcolo, a mezzo della tabella, della prestazione d’uscita esistente al momen-
 
 to della celebrazione del matrimonio, sono considerati i seguenti valori:
@@ -666,9 +661,9 @@ Art. 24b36
 
 Obbligo d’annuncio degli istituti
 
-1 Gli istituti di previdenza e gli istituti che gestiscono conti o polizze di libero
+1 Gli istituti di previdenza e gli istituti che gestiscono conti o polizze di libero pas-
 
-passaggio sono tenuti a mantenere periodicamente i contatti con i loro assicurati.
+saggio sono tenuti a mantenere periodicamente i contatti con i loro assicurati.
 2 Se non possono stabilire detti contatti, sono tenuti ad informarne l’Ufficio centrale
 
 del 2° pilastro.
@@ -711,21 +706,15 @@ aventi diritto.
 3 Per quanto tali dati siano contenuti nei registri centrali o negli incarti elettronici,
 
 l’Ufficio centrale di compensazione dell’AVS fornisce:
+a.
 
 33
 34
 35
 36
 
-a.
-
 il nome della cassa di compensazione dell’AVS che versa la rendita per le
 persone domiciliate in Svizzera;
-
-b.
-
-gli indirizzi di persone all’estero.
-
 Introdotta dal n. I della LF del 18 dic. 1998, in vigore dal 1° maggio 1999
 (RU 1999 1384 1387; FF 1998 4409).
 Vedi anche le disp. fin. mod. 18.12.1998 alla fine della presente legge.
@@ -735,10 +724,14 @@ Vedi anche le disp. fin. mod. 18.12.1998 alla fine della presente L.
 11
 
 831.42
+b.
 
 Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
+gli indirizzi di persone all’estero.
+
 4 L’Ufficio centrale del 2° pilastro inoltra i dati ottenuti all’istituto competente.
+
 Riceve le domande di singoli assicurati concernenti i loro averi di previdenza e
 fornisce le informazioni necessarie agli assicurati per l’esercizio dei loro diritti.
 5 Gli istituti di previdenza e gli istituti che gestiscono conti e polizze di libero pas-
@@ -773,17 +766,9 @@ Art. 24g
 L’articolo 41 LPP39 è applicabile per analogia alla prescrizione dei diritti e alla
 conservazione di documenti.
 
-Sezione 7: Applicabilità della LPP40
-Art. 2541
-Le disposizioni della LPP42 concernenti il contenzioso, il trattamento e la comunicazione di dati personali, la consultazione degli atti, l’obbligo del segreto, nonché
-l’assistenza amministrativa si applicano per analogia.
-
 37
 38
 39
-40
-41
-42
 
 12
 
@@ -791,17 +776,16 @@ RS 831.40
 Introdotta dal n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
 RS 831.40
-Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2693; FF 2000 205).
-Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2693; FF 2000 205).
-RS 831.40
 
 Libero passaggio - LF
 
-Art. 25a43
-
 831.42
+
+Sezione 7: Applicabilità della LPP40
+Art. 2541
+Le disposizioni della LPP42 concernenti il contenzioso, il trattamento e la comunicazione di dati personali, la consultazione degli atti, l’obbligo del segreto, nonché
+l’assistenza amministrativa si applicano per analogia.
+Art. 25a43
 
 Procedura in caso di divorzio
 
@@ -822,29 +806,27 @@ Campo d’applicazione
 
 1 Per i salariati e gli indipendenti cittadini svizzeri o di uno Stato membro della
 
-Comunità europea (CE) ovvero apolidi o rifugiati residenti in Svizzera o nel territorio di uno Stato membro della CE, che sono o sono stati sottoposti alla legislazione
-in materia di sicurezza sociale della Svizzera o di uno o più Stati membri della CE,
-nonché per i loro familiari, in merito alle prestazioni comprese nel campo di applicazione della presente legge si applicano anche le disposizioni dell’Accordo del
-21 giugno 199947 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione) concernenti la coordinazione dei sistemi di sicurezza
-sociale.
-2 Per
+Comunità europea (CE) ovvero apolidi o rifugiati residenti in Svizzera o nel territorio di uno Stato membro della CE che sono o sono stati sottoposti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri della
+CE nonché per i loro familiari, in merito alle prestazioni comprese nel campo di
+applicazione della presente legge si applicano anche le disposizioni dell’Accordo del
+21 giugno 199947 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone
+(Accordo sulla libera circolazione), nella versione del Protocollo del 26 ottobre
 
-i salariati e gli indipendenti cittadini svizzeri, islandesi, liechtensteinesi o
-norvegesi ovvero apolidi o rifugiati residenti in Svizzera o nel territorio dell’Islanda,
-del Liechtenstein o della Norvegia, che sono o sono stati sottoposti alla legislazione
-in materia di sicurezza sociale della Svizzera, dell’Islanda, del Liechtenstein o della
-Norvegia, nonché per i loro familiari, in merito alle prestazioni comprese nel campo
-di applicazione della presente legge si applicano anche le disposizioni dell’Accordo
-del 21 giugno 200148 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (Accordo AELS emendato) concernenti la coordinazione dei sistemi di sicurezza sociale.
-
+40
+41
+42
 43
 44
 45
 46
 
 47
-48
 
+Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2693; FF 2000 205).
+Nuovo testo giusta il n. I della LF del 23 giu. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2693; FF 2000 205).
+RS 831.40
 Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
 (RU 1999 1118 1142; FF 1996 I 1).
 RS 210
@@ -855,7 +837,6 @@ delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092). Nuov
 giusta il n. 3 dell’all. alla LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
 RS 0.142.112.681
-RS 0.632.31
 
 13
 
@@ -863,6 +844,20 @@ RS 0.632.31
 
 Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
+200448 relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
+europea, concernenti il coordinamento dei sistemi di sicurezza sociale.49
+2 Per
+
+i salariati e gli indipendenti cittadini svizzeri, islandesi, liechtensteinesi o
+norvegesi ovvero apolidi o rifugiati residenti in Svizzera o nel territorio dell’Islanda,
+del Liechtenstein o della Norvegia, che sono o sono stati sottoposti alla legislazione
+in materia di sicurezza sociale della Svizzera, dell’Islanda, del Liechtenstein o della
+Norvegia, nonché per i loro familiari, in merito alle prestazioni comprese nel campo
+di applicazione della presente legge si applicano anche le disposizioni dell’Accordo
+del 21 giugno 200150 di emendamento della Convenzione del 4 gennaio 1960 istitutiva dell’Associazione europea di libero scambio (Accordo AELS emendato) concernenti la coordinazione dei sistemi di sicurezza sociale.
+3 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
+
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1.51
 Art. 25c
 
 Parità di trattamento
@@ -870,27 +865,58 @@ Parità di trattamento
 1 Le persone alle quali si applica l’articolo 25b capoverso 1, residenti in Svizzera o
 
 nel territorio di uno Stato membro della CE, hanno i medesimi diritti e doveri dei
-cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione49 non disponga altrimenti.
+cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione52 non disponga altrimenti.
 2 Le persone alle quali si applica l’articolo 25b capoverso 2, residenti in Svizzera o
 nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi
 diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo
-AELS emendato50 non disponga altrimenti.
+AELS emendato53 non disponga altrimenti.
 
 Art. 25d
 
 Divieto di clausole di residenza
 
-Il dirtto alle prestazioni in danaro pretese sul fondamento della presente legge non
+Il diritto alle prestazioni in danaro pretese sul fondamento della presente legge non
 può essere ridotto, modificato, sospeso, ritirato o requisito per il fatto che l’avente
 diritto risiede:
 a.
 
-nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione51 non disponga altrimenti;
+48
+49
+
+50
+51
+
+52
+53
+54
+
+14
+
+nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione54 non disponga altrimenti;
+RU 2006 995
+Nuovo testo giusta l'art. 2 n. 10 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
+5863).
+RS 0.632.31
+Introdotto dall'art. 2 n. 10 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
+5863).
+RS 0.142.112.681
+RS 0.632.31
+RS 0.142.112.681
+
+Libero passaggio - LF
 
 b.
 
+831.42
+
 nel territorio dell’Islanda, del Liechtenstein o della Norvegia, sempreché
-l’Accordo AELS emendato52 non disponga altrimenti.
+l’Accordo AELS emendato55 non disponga altrimenti.
 
 Art. 25e
 
@@ -905,7 +931,7 @@ della CE, in Islanda, nel Liechtenstein e in Norvegia
 1 L’assicurato non può esigere il pagamento in contanti, secondo l’articolo 5 capo-
 
 verso 1 lettera a, dell’avere di vecchiaia accumulato sino al momento dell’uscita
-dall’istituto di previdenza secondo l’articolo 15 LPP53 fintanto che:
+dall’istituto di previdenza secondo l’articolo 15 LPP56 fintanto che:
 a.
 
 è affiliato obbligatoriamente a un’assicurazione contro i rischi di vecchiaia,
@@ -921,33 +947,15 @@ c.
 
 risiede nel Liechtenstein.
 
-2 Il capoverso 1 lettera a entra in vigore cinque anni dopo l’entrata in vigore del-
+2 Il
 
-l’Accordo sulla libera circolazione54.
-49
-50
-51
-52
-53
-54
-
-14
-
-RS 0.142.112.681
-RS 0.632.31
-RS 0.142.112.681
-RS 0.632.31
-RS 831.40
-RS 0.142.112.681
-
-Libero passaggio - LF
-
-831.42
+capoverso 1 lettera a entra in vigore cinque anni dopo l’entrata in vigore
+dell’Accordo sulla libera circolazione57.
 
 3 Il capoverso 1 lettera b entra in vigore cinque anni dopo l’entrata in vigore
-dell’Accordo AELS emendato55.
+dell’Accordo AELS emendato58.
 
-Sezione 9:56 Disposizioni finali
+Sezione 9:59 Disposizioni finali
 Art. 26
 
 Esecuzione
@@ -961,8 +969,26 @@ cento nei limiti del quale dev’essere fissato il tasso d’interesse tecnico. 
 dev’essere determinato sulla scorta dei tassi d’interesse tecnico realmente applicati.
 3 Per il calcolo delle prestazioni d’uscita da dividere conformemente all’articolo 22,
 il Consiglio federale fissa il tasso d’interesse applicabile alle prestazioni d’uscita e di
-libero passaggio acquisite al momento della celebrazione del matrimonio e ai versamenti unici.57
 
+55
+56
+57
+58
+59
+
+RS 0.632.31
+RS 831.40
+RS 0.142.112.681
+RS 0.632.31
+Originaria sezione 8.
+
+15
+
+831.42
+
+Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
+
+libero passaggio acquisite al momento della celebrazione del matrimonio e ai versamenti unici.60
 Art. 27
 
 Disposizioni transitorie
@@ -983,47 +1009,35 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 199558
+Data dell’entrata in vigore: 1° gennaio 199561
 
-55
-56
-57
-58
-
-RS 0.632.31
-Originaria sezione 8.
-Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
-(RU 1999 1118 1142; FF 1996 I 1).
-DCF del 3 ott. 1994 (RU 1994 2394).
-
-15
-
-831.42
-
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
-
-Disposizione finale della modificazione del 18 dicembre 199859
-Gli articoli 24a e 24b della legge del 17 dicembre 199360 sul libero passaggio si
+Disposizione finale della modificazione del 18 dicembre 199862
+Gli articoli 24a e 24b della legge del 17 dicembre 199363 sul libero passaggio si
 applicano per analogia agli istituti di previdenza che gestiscono averi di previdenza o
 di libero passaggio costituiti prima dell’entrata in vigore della presente modifica.
 
-Disposizioni finali della modificazione del 14 dicembre 2001 61
+Disposizioni finali della modificazione del 14 dicembre 2001 64
 1 L’articolo 5a lettere a e b numero 1 entra in vigore 5 anni dopo l’entrata in vigore
-dell’Accordo del 21 giugno 199962 tra la Comunità europea e i suoi Stati membri, da
+dell’Accordo del 21 giugno 199965 tra la Comunità europea e i suoi Stati membri, da
 una parte, e la Confederazione Svizzera, dall’altra, sulla libera circolazione delle
 persone.
 2 L’articolo 5a lettere a e b numero 2 entra in vigore 5 anni dopo l’entrata in vigore
-dell’Accordo del 21 giugno 200163 di emendamento della Convenzione istitutiva
+dell’Accordo del 21 giugno 200166 di emendamento della Convenzione istitutiva
 dell’Associazione europea di libero scambio.
 
-59
 60
 61
 62
 63
+64
+65
+66
 
 16
 
+Introdotto dal n. 7 dell’all. della LF del 26 giu. 1998, in vigore dal 1° gen. 2000
+(RU 1999 1118 1142; FF 1996 I 1).
+DCF del 3 ott. 1994 (RU 1994 2394).
 RU 1999 1384
 RS 831.42
 RU 2002 685
@@ -1036,11 +1050,11 @@ Libero passaggio - LF
 Allegato
 
 Modificazione del diritto vigente
-1. Il Codice civile64 è modificato come segue:
-Art. 89bis cpv. 465
+1. Il Codice civile67 è modificato come segue:
+Art. 89bis cpv. 468
 ...
 
-2. Il Codice delle obbligazioni66 è modificato come segue:
+2. Il Codice delle obbligazioni69 è modificato come segue:
 Art. 331, marginale, cpv. 1, 3 e 4
 Non concerne il testo italiano.
 Art. 331a
@@ -1054,9 +1068,9 @@ Art. 361 cpv. 1
 Art. 362 cpv. 1
 ...
 
-64
-65
-66
+67
+68
+69
 
 RS 210
 Questo disp. è ora abrogata.
@@ -1068,9 +1082,9 @@ RS 220. Le modificazioni qui appresso sono inserite nel codice menzionato.
 
 Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
-3. La legge federale del 25 giugno 198267 sulla previdenza professionale
+3. La legge federale del 25 giugno 198270 sulla previdenza professionale
 per la vecchiaia, i superstiti e l’invalidità è modificata come segue:
-Art. 5 cpv. 2 secondo periodo68
+Art. 5 cpv. 2 secondo periodo71
 ...
 Art. 10 cpv. 3 primo periodo
 ...
@@ -1080,22 +1094,22 @@ Art. 27
 ...
 Art. 28–30
 Abrogati
-Art. 56 cpv. 1 lett. c e d69
+Art. 56 cpv. 1 lett. c e d72
 ...
-Art. 59 cpv. 270
+Art. 59 cpv. 273
 ...
 Art. 60 cpv. 5
 ...
 Art. 70 cpv. 3
 ...
-Art. 72 cpv. 371
+Art. 72 cpv. 374
 ...
 
-67
-68
-69
 70
 71
+72
+73
+74
 
 18
 
