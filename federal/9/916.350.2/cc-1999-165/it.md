@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordinanza del 7 dicembre 1998 concernente i supplementi e gli aiuti nel settore lattiero (Ordinanza sul sostegno del prezzo del latte, OSL)"
 short: "OSL"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050701-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nel settore lattiero1
 916.350.2
 
 (Ordinanza sul sostegno del prezzo del latte, OSL)
-del 7 dicembre 1998 (Stato 28 giugno 2005)
+del 7 dicembre 1998 (Stato 21 marzo 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 28 capoverso 2, 38 capoverso 2, 39 capoverso 2, 40 capoverso 2,
@@ -59,7 +59,7 @@ Abrogata dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004
 Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° mag. 2005
 (RU 2004 5481).
 6
-Nuovo testo giusta il n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002
+Nuovo testo giusta il n. I dell’O del 28 ago. 2002, in vigore dal 1° ott. 2002
 (RU 2002 3050).
 
 1
@@ -132,9 +132,9 @@ Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004
 (RU 2003 5491).
 Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1° mag. 2001 (RU 2001 842).
 RS 817.02
-Nuovo testo giusta il n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002
+Nuovo testo giusta il n. I dell’O del 28 ago. 2002, in vigore dal 1° ott. 2002
 (RU 2002 3050).
-Introdotto dal n. I dell’O del 28 ago 2002, in vigore dal 1° ott. 2002 (RU 2002 3050).
+Introdotto dal n. I dell’O del 28 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3050).
 
 Sostegno del prezzo del latte
 
@@ -250,9 +250,9 @@ propria azienda con latte indigeno.
 2 L’aiuto è stabilito per ogni chilogrammo netto di latte intero in polvere con un
 
 contenuto in grasso di latte del 26 per cento.
-3 Il latte condensato prodotto con latte indigeno è equiparato al latte intero in pol-
+3 Il latte condensato non zuccherato prodotto con latte indigeno è equiparato al latte
 
-vere.
+intero in polvere.15
 Art. 9
 
 Importo
@@ -271,10 +271,12 @@ servizio d’amministrazione.
 sentate al servizio d’amministrazione almeno una volta all’anno.
 
 14
+15
 
 4
 
 Introdotto dal n. I dell’O 7 nov. 2001, in vigore dal 1° mag. 2002 (RU 2002 213).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006 (RU 2006 893).
 
 Sostegno del prezzo del latte
 
@@ -299,7 +301,7 @@ Versamento
 a.
 
 formaggio delle voci di tariffa 0406.10, 0406.20, 0406.30, ex 0406.40 e
-0406.90 della legge del 9 ottobre 198615 sulla tariffa delle dogane, esportato
+0406.90 della legge del 9 ottobre 198616 sulla tariffa delle dogane, esportato
 in Paesi non aderenti all’UE;
 
 b.
@@ -344,9 +346,9 @@ federale calcola l’aiuto all’esportazione per ogni chilogrammo di
 prodotto e decide se il diritto all’aiuto è dato secondo gli articoli 12 capoverso 1
 lettera b e 3.
 
-15
+16
 
-RS 632.10 all.
+RS 632.10, Allegato
 
 5
 
@@ -357,7 +359,7 @@ Commercio
 4 Alla domanda devono essere allegate la decisione dell’Ufficio federale secondo il
 
 capoverso 3 e la dichiarazione d’esportazione delle autorità doganali svizzere.
-5 ...16
+5 ...17
 
 Art. 16
 
@@ -420,14 +422,14 @@ procedura, le condizioni e la retribuzione delle prestazioni richieste sono disc
 in un contratto.
 2 Il mandato di prestazioni è assegnato ai sensi della legge federale del 16 dicembre
 
-199417 sugli acquisti pubblici.
+199418 sugli acquisti pubblici.
 
-16
 17
+18
 
 6
 
-Abrogato dal n. I dell’O del 28 ago 2002 (RU 2002 3050).
+Abrogato dal n. I dell’O del 28 ago. 2002 (RU 2002 3050).
 RS 172.056.1
 
 Sostegno del prezzo del latte
@@ -488,12 +490,12 @@ vendute senza essere state trasformate;
 
 c.
 
-trasformate nell’azienda.18
+trasformate nell’azienda.19
 
 2bis Riguardo alla quantità di materie prime trasformate nell’azienda occorre indicare:
 
-18
 19
+20
 
 a.
 
@@ -505,7 +507,7 @@ il genere di prodotti fabbricati;
 
 c.
 
-la quantità di prodotti fabbricati.19
+la quantità di prodotti fabbricati.20
 
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5491).
@@ -520,11 +522,11 @@ Commercio
 
 2ter I dati devono essere notificati conformemente alla struttura data dal servizio
 
-d’amministrazione.20
+d’amministrazione.21
 3 Il valorizzatore è tenuto a conservare per almeno tre anni le registrazioni, i rapporti
 
-e le ricevute inerenti agli aiuti e ai supplementi, necessari ai controlli.21
-Art. 21a22
+e le ricevute inerenti agli aiuti e ai supplementi, necessari ai controlli.22
+Art. 21a23
 
 Nota sull’utilizzazione
 
@@ -546,8 +548,8 @@ Esecuzione
 1 L’Ufficio federale esegue la presente ordinanza.
 2 L’Ufficio federale esegue controlli a campione e apre un’inchiesta se vi è sospetto
 
-di infrazione.23
-3 Emana le misure amministrative ai sensi degli articoli 169–171 LAgr.24
+di infrazione.24
+3 Emana le misure amministrative ai sensi degli articoli 169–171 LAgr.25
 
 Art. 23
 
@@ -556,11 +558,11 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° maggio 1999.
 2 Essa rimane in vigore fino al 30 aprile 2009.
 
-20
 21
 22
 23
 24
+25
 
 8
 
@@ -576,7 +578,7 @@ Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2545).
 
 Sostegno del prezzo del latte
 
-Allegato 125
+Allegato 126
 (art. 7 cpv. 4)
 
 Requisiti di qualità per il latte scremato in polvere
@@ -592,7 +594,7 @@ pH
 Solubilità
 Controllo filtro
 
-25
+26
 
 Requisito
 
@@ -614,7 +616,7 @@ g/100g
 % acido lattico
 ml
 
-Originario Allegato.
+Originario, Allegato.
 
 9
 
@@ -622,7 +624,7 @@ Originario Allegato.
 
 Commercio
 
-Allegato 226
+Allegato 227
 (art. 2 cpv. 2)
 
 Coefficienti di conversione per i supplementi a favore del latte
@@ -668,8 +670,8 @@ Coefficiente
 1.003
 1.000
 
-26
+27
 
 10
 
-Introdotto dal n. II dell’O del 28 ago 2002, in vigore dal 1° ott. 2002 (RU 2002 3050).
+Introdotto dal n. II dell’O del 28 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3050).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Ordonnance du 7 décembre 1998 concernant les suppléments et les aides dans le domaine du lait (Ordonnance sur le soutien du prix du lait, OSL)"
 short: "OSL"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050701-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans le domaine du lait
 916.350.2
 
 (Ordonnance sur le soutien du prix du lait, OSL)1
-du 7 décembre 1998 (Etat le 28 juin 2005)
+du 7 décembre 1998 (Etat le 21 mars 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 28, al. 2, 38, al. 2, 39, al. 2, 40, al. 2, 41, al. 3, 43, al. 1, et 177 de la loi du
@@ -262,9 +262,9 @@ L’aide est aussi octroyée si la poudre de lait entier est fabriquée dans l�
 2 L’aide est fixée par kilo net de poudre de lait entier contenant 26 % de matière
 
 grasse du lait.
-3 Le lait concentré produit à base de lait du pays est assimilé à la poudre de lait
+3 Le lait concentré non sucré produit à base de lait du pays est assimilé à la poudre
 
-entier.
+de lait entier.15
 Art. 9
 
 Montant
@@ -282,11 +282,14 @@ vice administratif.
 adressées au service administratif au moins une fois par an.
 
 14
+15
 
 4
 
 Introduit par le ch. I de l’O du 7 nov. 2001, en vigueur depuis le 1er mai 2002
 (RO 2002 213).
+Nouvelle teneur selon le ch. I de l’O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 893).
 
 Soutien du prix du lait
 
@@ -314,8 +317,8 @@ Versement
 a.
 
 du fromage des numéros du tarif 0406.10, 0406.20, 0406.30, ex 0406.40 et
-0406.90 de la loi sur le tarif des douanes15, exporté vers les pays ne faisant
-pas partie de la CE;
+0406.90 de la loi du 9 octobre 1986 sur le tarif des douanes16, exporté vers
+les pays ne faisant pas partie de la CE;
 
 b.
 
@@ -360,7 +363,7 @@ du tarif.
 
 l’accorder pour autant que les conditions visées aux art. 12, al. 1, let. b, et 13 soient
 remplies.
-15
+16
 
 RS 632.10 annexe
 
@@ -373,7 +376,7 @@ Agriculture
 4 La demande doit être accompagnée de la décision de l’office visée à l’al. 3 et de la
 
 déclaration d’exportation des autorités douanières suisses.
-5 ...16
+5 ...17
 
 Art. 16
 
@@ -437,10 +440,10 @@ Mandat de prestations
 
 portée, la procédure, les conditions et la rétribution des prestations exigées font
 l’objet d’un contrat.
-2 Le mandat de prestations est adjugé conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics17.
+2 Le mandat de prestations est adjugé conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics18.
 
-16
 17
+18
 
 6
 
@@ -503,7 +506,7 @@ vendues sans transformation;
 
 c.
 
-transformées dans l’entreprise.18
+transformées dans l’entreprise.19
 
 2bis Quant à la quantité de matière première transformée dans l’entreprise, il convient
 
@@ -518,15 +521,15 @@ le type de produits fabriqué;
 
 c.
 
-la quantité de produits fabriquée.19
+la quantité de produits fabriquée.20
 
 2ter Les données sont communiquées conformément à la structure de saisie prédéfinie
 
-par le service administratif.20
+par le service administratif.21
 
-18
 19
 20
+21
 
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5491).
@@ -544,8 +547,8 @@ Agriculture
 3 L’utilisateur de lait est tenu de conserver pendant au moins trois ans les enregis-
 
 trements, rapports et justificatifs concernant les aides et les suppléments qui sont
-nécessaires aux contrôles.21
-Art. 21a22
+nécessaires aux contrôles.22
+Art. 21a23
 
 Mention d’utilisation
 
@@ -569,8 +572,8 @@ Exécution
 1 L’office est chargé de l’exécution de la présente ordonnance.
 2 L’office effectue des contrôles par sondage et ouvre une enquête s’il soupçonne
 
-des infractions.23
-3 Il ordonne des mesures administratives en vertu des art. 169 à 171 LAgr.24
+des infractions.24
+3 Il ordonne des mesures administratives en vertu des art. 169 à 171 LAgr.25
 
 Art. 23
 
@@ -579,24 +582,24 @@ Entrée en vigueur et durée de validité
 1 La présente ordonnance entre en vigueur le 1er mai 1999.
 2 Elle a effet jusqu’au 30 avril 2009.
 
-21
 22
 23
 24
+25
 
 8
 
 Introduit par le ch. I de l’O du 12 janv. 2000 (RO 2000 406).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5491).
-Introduit par le ch. I de l'O du 10 juin 2005 (RO 2005 2545).
-Introduit par le ch. I de l'O du 10 juin 2005 (RO 2005 2545).
+Introduit par le ch. I de l’O du 10 juin 2005 (RO 2005 2545).
+Introduit par le ch. I de l’O du 10 juin 2005 (RO 2005 2545).
 
 916.350.2
 
 Soutien du prix du lait
 
-Annexe 125
+Annexe 126
 (art. 7, al. 4)
 
 Exigences qualitatives pour la poudre de lait écrémé servant
@@ -612,7 +615,7 @@ pH
 Solubilité
 Epreuve de filtration
 
-25
+26
 
 Exigence
 
@@ -642,7 +645,7 @@ Anciennement Annexe.
 
 Agriculture
 
-Annexe 226
+Annexe 227
 (art. 2, al. 2)
 
 Facteurs de conversion servant au calcul des suppléments
@@ -688,7 +691,7 @@ Facteur
 1.003
 1.000
 
-26
+27
 
 10
 
