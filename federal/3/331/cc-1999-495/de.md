@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
 title: "Verordnung vom 1. Dezember 1999 über das automatisierte Strafregister"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/495/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-495-20050101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/495/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-495-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 331
 
-vom 1. Dezember 1999 (Stand am 7. Dezember 2004)
+vom 1. Dezember 1999 (Stand am 28. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 360bis Absatz 6 und 397bis Absatz 1 Buchstabe h
@@ -191,7 +191,8 @@ b.
 
 die Bundesanwaltschaft;
 
-c.10 das Bundesamt für Polizei im Rahmen von gerichtspolizeilichen Ermittlungsverfahren sowie zur Verhängung oder Aufhebung von Fernhaltemassnahmen;
+c.10 das Bundesamt für Polizei im Rahmen von gerichtspolizeilichen Ermittlungsverfahren und zur Verhängung oder Aufhebung von Fernhaltemassnahmen sowie zum Zwecke der Weiterleitung an das Europäische
+Polizeiamt (Europol), sofern diese Daten von Europol für ein gerichtspolizeiliches Ermittlungsverfahren benötigt werden;
 d.
 
 die Untergruppe Personelles der Armee für Aufgaben des Ausschluss-,
@@ -249,11 +250,8 @@ e.
 die für die Durchführung von Personensicherheitsprüfungen zuständigen
 kantonalen Behörden;
 
-f.
-
-die für die Begnadigung zuständigen Behörden des Bundes und der Kantone;
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964).
-Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2964).
+Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 939).
 Fassung gemäss Anhang Ziff. 9 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4813).
 Aufgehoben durch Anhang Ziff. 9 der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
@@ -267,6 +265,10 @@ Zulassung zum Zivildienst (SR 824.016).
 331
 
 Strafregister
+
+f.
+
+die für die Begnadigung zuständigen Behörden des Bundes und der Kantone;
 
 g.
 
@@ -327,8 +329,6 @@ bezüglich der Einhaltung dieser Verordnung und der gestützt darauf erlassenen 
 2 Die Kantone können ihrer Koordinationsstelle weitere Aufgaben übertragen, ins-
 
 besondere die Erfassung der Urteile und nachträglichen Entscheide weiterer oder
-aller kantonalen Behörden und das Erstellen der Auszüge aus dem Register für diese
-Behörden.
 
 15
 16
@@ -342,6 +342,8 @@ SR 321.0
 
 Automatisierte
 
+aller kantonalen Behörden und das Erstellen der Auszüge aus dem Register für diese
+Behörden.
 Art. 7
 
 Datensicherheit
@@ -402,10 +404,6 @@ die Tatsache, dass eine Verurteilung mit bedingtem Strafvollzug oder einer
 vorzeitig löschbaren Busse ausgesprochen worden ist (Art. 41, 49 und 96
 StGB sowie Art. 32 und 34 MStG19);
 
-f.
-
-die Tatsachen, die eine Änderung vorhandener Eintragungen herbeiführen:
-
 [AS 1991 1288, 1993 1962 Art. 36 Ziff. 2, 1999 704 Ziff. II 1. AS 2000 1227 Anhang
 Ziff. I 2]. Heute: die Bundesinformatikverordnung vom 26. Sept. 2003 (SR 172.010.58).
 SR 235.11
@@ -417,16 +415,15 @@ SR 321.0
 
 Strafregister
 
-1.
-2.
-3.
+f.
 
-die Löschung des Urteils (Art. 41, 49, 80, 94, 95, 96 und 99 StGB
+die Tatsachen, die eine Änderung vorhandener Eintragungen herbeiführen:
+1. die Löschung des Urteils (Art. 41, 49, 80, 94, 95, 96 und 99 StGB
 sowie Art. 32, 34 und 59 MStG); bei Urteilen im Sinne von Artikel 49
 Ziffer 4 StGB auch die allfällige Ablehnung der Löschung,
-der Widerruf oder Nichtwiderruf des bedingten Strafvollzuges, die Verwarnung und Verlängerung der Probezeit (Art. 41 und 96 StGB sowie
+2. der Widerruf oder Nichtwiderruf des bedingten Strafvollzuges, die Verwarnung und Verlängerung der Probezeit (Art. 41 und 96 StGB sowie
 Art. 32 MStG),
-die Wiedereinsetzung in die Amtsfähigkeit, in die elterliche Gewalt
+3. die Wiedereinsetzung in die Amtsfähigkeit, in die elterliche Gewalt
 oder in die Fähigkeit, Vormund zu sein, sowie die Aufhebung des Verbotes, einen Beruf, ein Gewerbe oder ein Handelsgeschäft auszuüben
 (Art. 77 bis 79 StGB sowie Art. 58 MStG);
 
