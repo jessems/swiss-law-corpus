@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG)"
 short: "EOG"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20050701-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und bei Mutterschaft
 834.1
 
 (Erwerbsersatzgesetz, EOG)1
-vom 25. September 1952 (Stand am 22. März 2005)
+vom 25. September 1952 (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Ausführung der Artikel 59 Absatz 42, 61 Absatz 43, 116 Absätze 3 und 4, 1224
@@ -961,50 +961,54 @@ Organe verwaltet und in gleicher Weise angelegt wie der Ausgleichsfonds der
 Alters- und Hinterlassenenversicherung. Artikel 110 des AHVG93 findet Anwendung.
 
 Fünfter Abschnitt:94 Verhältnis zum europäischen Recht
-Art. 28a
-Für die in Artikel 2 der Verordnung Nr. 1408/7195 bezeichneten Personen und in
+Art. 28a95
+1 Für die in Artikel 2 der Verordnung Nr. 1408/7196 bezeichneten Personen und in
+
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
+a.
+
+das Abkommen vom 21. Juni 199997 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen)
+in der Fassung des Protokolls vom 26. Oktober 200498 über die Ausdehnung
+des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, sein
+Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/7299 in ihrer
+angepassten Fassung;
+
+b.100 das Übereinkommen vom 4. Januar 1960101 zur Errichtung der Europäischen
+Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
+zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
+Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
+angepassten Fassung.
 
 93
 94
-
-a.
-
-das Abkommen vom 21. Juni 199996 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren
-Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die
-Verordnungen Nr. 1408/71 und Nr. 574/7297 in ihrer angepassten Fassung98;
-
-b.
-
-das Abkommen vom 21. Juni 200199 zur Änderung des Übereinkommens
-zur Errichtung der Europäischen Freihandelsassoziation, sein Anhang O und
-Anlage 2 zu Anhang O sowie die Verordnungen Nr. 1408/71 und Nr. 574/72
-in ihrer angepassten Fassung100.
 
 SR 831.10
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
 95
-Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der
-Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der
-Gemeinschaft zu- und abwandern (ABl Nr. L 149 vom 5. Juli 1971, S. 2) (kodifiziert
-durch Verordnung [EG] Nr. 118/97 des Rates vom 2. Dezember 1996, ABl Nr. L 28 vom
-30. Januar 1997, S. 1); zuletzt geändert durch die Verordnung (EG) Nr. 307/1999 des
-Rates vom 8. Februar 1999 (ABl Nr. L 38 vom 12. Februar 1999, S. 1).
+Fassung gemäss Art. 2 Ziff. 13 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
 96
-SR 0.142.112.681
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren
+Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
+gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des
+revidierten EFTA-Übereinkommens.
 97
-Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung
-der Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
-kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dezember 1996,
-ABl Nr. L 28 vom 30. Januar 1997, S. 1); zuletzt geändert durch Verordnung (EG)
-Nr. 307/1999 des Rates vom 8. Februar 1999, ABl Nr. L 38 vom 12. Februar 1999, S. 1.
+SR 0.142.112.681
 98
-SR 0.831.109.268.1/.11. SR 0.831.109.268.11 ist in der AS noch nicht veröffentlicht.
+AS 2006 995
 99
-SR 0.632.31
-100 SR 0.831.106.1/.11; in der AS noch nicht veröffentlicht.
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
+Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
+Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
+100 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+101 SR 0.632.31
 
 14
 
@@ -1012,56 +1016,55 @@ SR 0.632.31
 
 Bundesgesetz
 
-Sechster Abschnitt:101 Schluss- und Übergangsbestimmungen
-Art. 29102
+2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
+
+päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
+das in Absatz 1 Buchstabe a genannte Abkommen gilt.
+
+Sechster Abschnitt:102 Schluss- und Übergangsbestimmungen
+Art. 29103
 
 Anwendbare Bestimmungen
 
-Die Bestimmungen des AHVG103 betreffend das Bearbeiten von Personendaten, die
+Die Bestimmungen des AHVG104 betreffend das Bearbeiten von Personendaten, die
 aufschiebende Wirkung, die Kostenübernahme und die Posttaxen sind sinngemäss
 anwendbar.
-Art. 29a104
+Art. 29a105
 
 Datenbekanntgabe
 
 1 Sofern kein überwiegendes Privatinteresse entgegensteht, dürfen Daten im Einzel-
 
 fall und auf schriftliches und begründetes Gesuch hin in Abweichung von Artikel 33
-ATSG105 an die mit der Durchführung des Bundesgesetzes vom 12. Juni 1959106
+ATSG106 an die mit der Durchführung des Bundesgesetzes vom 12. Juni 1959107
 über den Wehrpflichtersatz betrauten Behörden nach Artikel 24 des genannten
 Gesetzes bekannt gegeben werden.
-2 Im Übrigen ist Artikel 50a des AHVG107 mit seinen Abweichungen vom ATSG
+2 Im Übrigen ist Artikel 50a des AHVG108 mit seinen Abweichungen vom ATSG
 
 sinngemäss anwendbar.
-Art. 30108
+Art. 30109
 Art. 31
 
 Abänderung anderer Bundesgesetze
 
-1 Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889109 wird wie folgt
+1 Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889110 wird wie folgt
 
 abgeändert:
 a.
 
-In Artikel 93 wird der Ausdruck «Erwerbsausfallentschädigungen an Dienstpflichtige» ersetzt durch «Erwerbsausfallentschädigungen an Wehr- und
-Zivilschutzpflichtige».
-
-b.
-
-Artikel 219, zweite Klasse, Buchstabe i:
-...110
-
-101
 102
 103
 104
-
 105
+
 106
 107
 108
 109
 110
+
+In Artikel 93 wird der Ausdruck «Erwerbsausfallentschädigungen an Dienstpflichtige» ersetzt durch «Erwerbsausfallentschädigungen an Wehr- und
+Zivilschutzpflichtige».
 
 Ursprünglich fünfter Abschn.
 Fassung gemäss Ziff. I der V der BVers vom 21. Juni 2002, in Kraft seit 1. Jan. 2003
@@ -1075,20 +1078,22 @@ SR 661. Heute: das BG über die Wehrpflichtersatzabgabe.
 SR 831.10
 Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968 (AS 1969 310; BBl 1968 II 85).
 SR 281.1. Diese unten stehenden Art. haben heute eine neue Fassung.
-Fassung gemäss Ziff. I des BG vom 3. Okt. 1975, in Kraft seit 1. Jan. 1976
-(AS 1976 57 62; BBl 1975 I 1193).
 
 15
 
 834.1
+b.
 
 Erwerbsersatz
 
-2 Artikel 15 der Militärorganisation111 wird aufgehoben.
-3 In Artikel 20 des AHVG112 sowie in den Artikeln 23 und 24 des Bundesgesetzes
+Artikel 219, zweite Klasse, Buchstabe i:
+...111
 
-vom 19. Juni 1959113 über die Invalidenversicherung wird der Ausdruck «Bundesgesetz vom 25. September 1952 über die Erwerbsausfallentschädigungen an Wehrund Zivilschutzpflichtige» ersetzt durch ...114.115
-Art. 32116
+2 Artikel 15 der Militärorganisation112 wird aufgehoben.
+3 In Artikel 20 des AHVG113 sowie in den Artikeln 23 und 24 des Bundesgesetzes
+
+vom 19. Juni 1959114 über die Invalidenversicherung wird der Ausdruck «Bundesgesetz vom 25. September 1952 über die Erwerbsausfallentschädigungen an Wehrund Zivilschutzpflichtige» ersetzt durch ...115.116
+Art. 32117
 Art. 33
 
 Anpassung der kantonalen Erlasse und der Kassenreglemente
@@ -1101,31 +1106,26 @@ Art. 34
 Inkrafttreten und Vollzug
 
 1 Dieses Gesetz tritt am 1. Januar 1953 in Kraft.
-2 ...117
+2 ...118
 3 Der Bundesrat ist mit dem Vollzug beauftragt und erlässt die hiefür erforderlichen
 
 Vorschriften.
 
-Schlussbestimmung der Änderung vom 20. März 1981118
-Ist der Dienstleistende durch Gerichtsurteil oder aussergerichtlichen Vergleich zur
-Zahlung von Unterhaltsbeiträgen an ein aussereheliches Kind im Sinne des Zivilgesetzbuches119 in der vor dem 1. Januar 1978 geltenden Fassung verpflichtet, so
-gilt dieses Kind für die Gewährung von Kinderzulagen nach Artikel 6 EOG als Kind
-des Dienstleistenden.
-
 111
-
 112
+
 113
 114
 115
 116
-
 117
+
 118
-119
 
 16
 
+Fassung gemäss Ziff. I des BG vom 3. Okt. 1975, in Kraft seit 1. Jan. 1976
+(AS 1976 57 62; BBl 1975 I 1193).
 [BS 5 3; AS 1948 425, 1949 1491 Art. 1-3, 5 Bst. a-d, 1952 331 338 Art. 2, 1959 2035
 Art. 48 Abs. 2 Bst. d, 1961 231, 1968 73 Ziff. I, III, 1970 43, 1972 897 Art. 15 Ziff. 3,
 1975 11, 1979 114 Art. 72 Bst. e, 1984 1324, 1990 1882, 1991 857 Anhang Ziff. 10 1412,
@@ -1140,14 +1140,18 @@ Aufgehoben durch Ziff. II Art. 6 Ziff. 8 des BG vom 25. Juni 1971 über die Revi
 Zehnten Titels und des Zehnten Titelsbis des Obligationenrechts (Der Arbeitsvertrag)
 (SR 220 am Schluss, Schl- und UeB zum X. Tit.).
 Aufgehoben durch Ziff. I des BG vom 18. Dez. 1968 (AS 1969 310; BBl 1968 II 85).
-SR 832.20 Anhang Ziff. 3
-SR 210
 
 Bundesgesetz
 
 834.1
 
-Schlussbestimmungen der Änderung vom 3. Oktober 2003120
+Schlussbestimmung der Änderung vom 20. März 1981119
+Ist der Dienstleistende durch Gerichtsurteil oder aussergerichtlichen Vergleich zur
+Zahlung von Unterhaltsbeiträgen an ein aussereheliches Kind im Sinne des Zivilgesetzbuches120 in der vor dem 1. Januar 1978 geltenden Fassung verpflichtet, so
+gilt dieses Kind für die Gewährung von Kinderzulagen nach Artikel 6 EOG als Kind
+des Dienstleistenden.
+
+Schlussbestimmungen der Änderung vom 3. Oktober 2003121
 1. Entschädigung für Dienstleistende
 1 Die neuen Bestimmungen gelten für alle Dienstleistungen, die nach dem Inkrafttre-
 
@@ -1171,8 +1175,12 @@ zurückerstattet.
 
 ten.
 
+119
 120
+121
 
+SR 832.20 Anhang Ziff. 3
+SR 210
 AS 2005 1429; BBl 2002 7522, 2003 1112 2923
 
 17
