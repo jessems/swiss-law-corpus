@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Bundesgesetz vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)"
 short: "BVG"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20060101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 831.40
 
 (BVG)
-vom 25. Juni 1982 (Stand am 6. Dezember 2005)
+vom 25. Juni 1982 (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34quater der Bundesverfassung1 und auf Artikel 11
@@ -1283,7 +1283,8 @@ Eingefügt durch Ziff. I des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4635 4638; BBl 2003 6399).
 Fassung gemäss Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677 1700; BBl 2000 2637).
-Art. 13a tritt mit der 11. AHV-Revision vom 3. Okt. 2003 in Kraft.
+Art. 13a war in der 11. AHV-Revision vom 3. Okt. 2003 vorgesehen, die in der
+Volksabstimmung vom 16. Mai 2004 abgelehnt wurde (siehe BBl 2004 3943).
 Fassung des zweiten Satzes gemäss Ziff. I des BG vom 17. Dez. 1993 über die Wohneigentumsförderung mit Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995
 (AS 1994 2372 2378; BBl 1992 VI 237).
 
@@ -2477,7 +2478,7 @@ einer angemessenen Frist zu beheben.
 
 Unterdeckung muss die Vorsorgeeinrichtung die Aufsichtsbehörde, den
 Arbeitgeber, die Versicherten sowie die Rentnerinnen und Rentner über das Ausmass und die Ursachen der Unterdeckung sowie über ergriffene Massnahmen informieren.
-Art. 65d 144
+Art. 65d144
 
 Massnahmen bei Unterdeckung
 
@@ -3169,7 +3170,7 @@ Rechts erforderlichen Daten;
 181
 182
 
-Ursprünglich: Zweiter Titel
+Ursprünglich: Zweiter Titel.
 Eingefügt durch Ziff. I des BG von 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2689; BBl 2000 255).
 183 Eingefügt durch Ziff. I des BG von 23. Juni 2000, in Kraft seit 1. Jan. 2001
@@ -3414,9 +3415,10 @@ Geltungsbereich
 
 der Schweiz oder eines oder mehrerer Mitgliedstaaten der Europäischen Gemeinschaft im Bereich der sozialen Sicherheit gelten oder galten, soweit sie Staatsangehörige der Schweiz oder eines Mitgliedstaates der Europäischen Gemeinschaft sind
 oder als Staatenlose oder Flüchtlinge in der Schweiz oder im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnen, sowie für deren Familienangehörige gelten in Bezug auf Leistungen im Anwendungsbereich dieses Gesetzes auch die
-Bestimmungen des Abkommens vom 21. Juni 1999194 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
-Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen)
-betreffend die Koordinierung der Systeme der Sozialen Sicherheit.
+die Koordinierung der Systeme der sozialen Sicherheit betreffenden Bestimmungen
+des Abkommens vom 21. Juni 1999194 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
+andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung des
+Protokolls vom 26. Oktober 2004195 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten.196
 2 Für Arbeitnehmer und Selbständigerwerbende, für welche die Rechtsvorschriften
 
 der Schweiz, Islands, Liechtensteins oder Norwegens im Bereich der sozialen
@@ -3424,30 +3426,21 @@ Sicherheit gelten oder galten, soweit sie Staatsangehörige der Schweiz oder Isl
 Liechtensteins oder Norwegens sind oder als Staatenlose oder Flüchtlinge in der
 Schweiz oder im Gebiet Islands, Liechtensteins oder Norwegens wohnen, sowie für
 deren Familienangehörige gelten in Bezug auf Leistungen im Anwendungsbereich
-dieses Gesetzes auch die Bestimmungen des Abkommens vom 21. Juni 2001195 zur
+dieses Gesetzes auch die Bestimmungen des Abkommens vom 21. Juni 2001197 zur
 Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (revidiertes EFTA-Abkommen) betreffend die
 Koordinierung der Systeme der Sozialen Sicherheit.
-Art. 89b
+3 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
 
-Gleichbehandlung
-
-1 Personen, die in der Schweiz oder im Gebiete eines Mitgliedstaates der Euro-
-
-päischen Gemeinschaft wohnen und für die Artikel 89a Absatz 1 gilt, haben, soweit
-das Freizügigkeitsabkommen196 nichts anderes vorsieht, die gleichen Rechte und
-Pflichten auf Grund dieses Gesetzes wie Schweizer Staatsangehörige.
-2 Personen, die in der Schweiz, Island, Liechtenstein oder Norwegen wohnen und
-
-für die Artikel 89a Absatz 2 gilt, haben, soweit das revidierte EFTA-Abkommen197
-nichts anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes
-wie Schweizer Staatsangehörige.
-
+päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
+das in Absatz 1 genannte Abkommen gilt.198
 193
 
 194
 195
 196
+
 197
+198
 
 Eingefügt durch Ziff. I 7 des BG vom 8. Okt. 1999 zum Abk. zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
@@ -3455,9 +3448,20 @@ andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gem�
 Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005
 (AS 2004 1677 1700; BBl 2000 2637).
 SR 0.142.112.681
+AS 2006 995
+Fassung gemäss Art. 2 Ziff. 9 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
 SR 0.632.31
-SR 0.142.112.681
-SR 0.632.31
+Eingefügt durch Art. 2 Ziff. 9 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
 
 51
 
@@ -3465,6 +3469,20 @@ SR 0.632.31
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
+Art. 89b
+
+Gleichbehandlung
+
+1 Personen, die in der Schweiz oder im Gebiete eines Mitgliedstaates der Euro-
+
+päischen Gemeinschaft wohnen und für die Artikel 89a Absatz 1 gilt, haben, soweit
+das Freizügigkeitsabkommen199 nichts anderes vorsieht, die gleichen Rechte und
+Pflichten auf Grund dieses Gesetzes wie Schweizer Staatsangehörige.
+2 Personen, die in der Schweiz, Island, Liechtenstein oder Norwegen wohnen und
+
+für die Artikel 89a Absatz 2 gilt, haben, soweit das revidierte EFTA-Abkommen200
+nichts anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes
+wie Schweizer Staatsangehörige.
 Art. 89c
 
 Verbot von Wohnortsklauseln
@@ -3472,13 +3490,13 @@ Verbot von Wohnortsklauseln
 Der Anspruch auf Geldleistungen, der nach diesem Gesetz besteht, darf:
 a.
 
-soweit das Freizügigkeitsabkommen198 nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt
+soweit das Freizügigkeitsabkommen201 nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt
 werden, weil die berechtigte Person im Gebiet eines Mitgliedstaates der
 Europäischen Gemeinschaft wohnt;
 
 b.
 
-soweit das revidierte EFTA-Abkommen199 nichts anderes vorsieht, nicht
+soweit das revidierte EFTA-Abkommen202 nichts anderes vorsieht, nicht
 deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt werden, weil die berechtigte Person im Gebiet von Island, Liechtenstein oder Norwegen wohnt.
 
 Art. 89d
@@ -3488,10 +3506,28 @@ Leistungsberechnung
 Leistungsansprüche im Anwendungsbereich dieses Gesetzes werden ausschliesslich
 auf Grund der Bestimmungen dieses Gesetzes festgestellt.
 
-Achter Teil:200 Schlussbestimmungen
+Achter Teil:203 Schlussbestimmungen
 Erster Titel: Änderung von Bundesgesetzen
 Art. 90
 Die Änderungen des geltenden Bundesrechtes stehen im Anhang; dieser ist Bestandteil des Gesetzes.
+
+199
+200
+201
+202
+203
+
+52
+
+SR 0.142.112.681
+SR 0.632.31
+SR 0.142.112.681
+SR 0.632.31
+Ursprünglich Siebenter Teil.
+
+831.40
+
+Bundesgesetz
 
 Zweiter Titel: Übergangsbestimmungen
 Art. 91
@@ -3506,21 +3542,6 @@ Bestehende Vorsorgestiftungen
 Auf Verlangen von mindestens der Hälfte der Mitglieder des Stiftungsrates nehmen
 die bei Inkrafttreten des Gesetzes bestehenden Vorsorgestiftungen an der Durchführung der obligatorischen Versicherung teil. Sie lassen sich zu diesem Zweck entweder in das Register für die berufliche Vorsorge eintragen, oder sie überführen ihr
 Vermögen in eine registrierte Vorsorgeeinrichtung.
-
-198
-199
-200
-
-52
-
-SR 0.142.112.681
-SR 0.632.31
-Ursprünglich Siebenter Teil
-
-831.40
-
-Bundesgesetz
-
 Art. 93
 
 Provisorische Registrierung der Vorsorgeeinrichtungen
@@ -3573,24 +3594,19 @@ Freiwillige Versicherung der Selbständigerwerbenden
 
 Der Vorbehalt nach Artikel 45 Absatz 1 ist unzulässig gegenüber einem Selbständigerwerbenden, der sich innert eines Jahres nach Inkrafttreten des Gesetzes freiwillig
 versichern lässt.
-Art. 96a201
+53
+
+831.40
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
+Art. 96a204
 
 Altrechtliche Renten
 
 Bei Alters-, Hinterlassenen- und Invalidenrenten, auf welche der Anspruch vor
 Inkrafttreten des Artikels 79a entstanden ist, finden diese Bestimmungen keine
 Anwendung.
-
-201
-
-Eingefügt durch Ziff. I 10 des BG vom 19. März 1999 über das Stabilisierungsprogramm
-1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374 2386; BBl 1999 4).
-
-53
-
-831.40
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Dritter Titel: Vollzug und Inkrafttreten
 Art. 97
@@ -3605,13 +3621,13 @@ zur Durchführung der beruflichen Vorsorge.
 die Veröffentlichung von Informationen, die der Kontrolle über die Anwendung
 sowie der Evaluation über die Wirkung dieses Gesetzes dienen. Dabei sind insbesondere die Organisation und die Finanzierung der Vorsorgeeinrichtungen, die
 Leistungen und deren Empfänger sowie der Beitrag der beruflichen Vorsorge an die
-Fortsetzung der gewohnten Lebenshaltung zu analysieren.202
+Fortsetzung der gewohnten Lebenshaltung zu analysieren.205
 2 Die Kantone erlassen die Ausführungsbestimmungen. Bis zu deren Erlass können
 
 die Kantonsregierungen eine provisorische Regelung treffen.
 3 Die Kantone bringen die Ausführungsvorschriften dem Eidgenössischen Departe-
 
-ment des Innern zur Kenntnis.203
+ment des Innern zur Kenntnis.206
 Art. 98
 
 Inkrafttreten
@@ -3626,6 +3642,9 @@ innerhalb dreier Jahre nach Inkrafttreten des Gesetzes in Kraft zu setzen.
 4 Artikel 83 findet keine Anwendung auf Renten und Kapitalabfindungen aus Vor-
 
 sorgeeinrichtungen und Vorsorgeformen im Sinne der Artikel 80 und 82, die:
+
+204
+
 a.
 
 vor Inkrafttreten von Artikel 83 zu laufen beginnen oder fällig werden oder
@@ -3636,20 +3655,13 @@ innerhalb von 15 Jahren seit Inkrafttreten von Artikel 83 zu laufen beginnen
 oder fällig werden und auf einem Vorsorgeverhältnis beruhen, das bei
 Inkrafttreten bereits besteht.
 
-Datum des Inkrafttretens:204 1. Januar 1985
-Art. 54, 55, 61, 63, 64 und 97: 1. Juli 1983
-Art. 48 und 93: 1. Januar 1984
-Art. 60: 1. Juli 1984
-Art. 81 Abs. 2 und 3. 82 und 83: 1. Januar 1987
-
-202
-
-Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+Eingefügt durch Ziff. I 10 des BG vom 19. März 1999 über das Stabilisierungsprogramm
+1998, in Kraft seit 1. Jan. 2001 (AS 1999 2374 2386; BBl 1999 4).
+205 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
 1. Jan. 2005 (AS 2004 1677 1700; BBl 2000 2637).
-203 Fassung gemäss Ziff. II 411 des BG vom 15. Dez. 1989 über die Genehmigung
+206 Fassung gemäss Ziff. II 411 des BG vom 15. Dez. 1989 über die Genehmigung
 kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369;
 BBl 1988 II 1333).
-204 Art. 1 der V vom 29. Juni 1983 (SR 831.401)
 
 54
 
@@ -3657,19 +3669,25 @@ Bundesgesetz
 
 831.40
 
-Übergangsbestimmungen der Änderung vom 21. Juni 1996205
+Datum des Inkrafttretens:207 1. Januar 1985
+Art. 54, 55, 61, 63, 64 und 97: 1. Juli 1983
+Art. 48 und 93: 1. Januar 1984
+Art. 60: 1. Juli 1984
+Art. 81 Abs. 2 und 3. 82 und 83: 1. Januar 1987
+
+Übergangsbestimmungen der Änderung vom 21. Juni 1996208
 1 Bei zahlungsunfähig gewordenen Vorsorgeeinrichtungen erbringt der Sicherheits-
 
 fonds die Leistungen nach Artikel 56 Absatz 1 Buchstabe c, sofern das Liquidationsverfahren im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung noch nicht
 rechtskräftig abgeschlossen ist. Er erbringt zudem die Leistungen nach Artikel 56
-Absatz 1 Buchstabe c in Verbindung mit Artikel 56 Absatz 3206, wenn die Insolvenz
+Absatz 1 Buchstabe c in Verbindung mit Artikel 56 Absatz 3209, wenn die Insolvenz
 auf ein Konkurs- oder ein ähnliches Verfahren gegen den Arbeitgeber zurückzuführen ist, das nach Inkrafttreten dieser Gesetzesänderung eröffnet worden ist.
 2 Der Sicherheitsfonds entschädigt die Auffangeinrichtung für die Kosten, die ihr
 
 aufgrund ihrer Tätigkeit nach Artikel 60 Absatz 2 seit dem 1. Januar 1995 entstanden und nicht anderweitig abgegolten worden sind.
 
 Übergangsbestimmungen der Änderung vom 3. Oktober 2003
-(1. BVG-Revision)207
+(1. BVG-Revision)210
 a. Laufende Alters-, Hinterlassenen- und Invalidenrenten
 1 Für Alters-, Hinterlassenen- und Invalidenrenten, die im Zeitpunkt des Inkrafttre-
 
@@ -3688,14 +3706,27 @@ b. Mindestumwandlungssatz
 1 Der Bundesrat legt den Mindestumwandlungssatz fest für die Versicherten der-
 
 jenigen Jahrgänge, die innerhalb von zehn Jahren nach Inkrafttreten dieser Gesetzesänderung das ordentliche Rentenalter erreichen. Er senkt ihn dabei ab, bis 6,8 Prozent erreicht sind.
+
+207
+208
+209
+210
+
+Art. 1 der V vom 29. Juni 1983 (SR 831.401)
+AS 1996 3067; BBl 1996 I 564 580
+Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051).
+AS 2004 1677; BBl 2000 2637
+
+55
+
+831.40
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
 2 Solange für Frau und Mann verschiedene ordentliche Rentenalter gelten, kann auch
 
 der Mindestumwandlungssatz pro Jahr verschieden sein.
 3 Der Bundesrat regelt für die Invalidenrenten:
-
-205
-206
-207
 
 a.
 
@@ -3707,18 +3738,8 @@ b.
 
 den anwendbaren Mindestumwandlungssatz.
 
-AS 1996 3067; BBl 1996 I 564 580
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051).
-AS 2004 1677; BBl 2000 2637
-
-55
-
-831.40
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
 c. Altersgutschriften
-Für die Berechnung der Altersgutschriften gilt der Ansatz von 18 Prozent für folgende Rentenalter der Frauen208:
+Für die Berechnung der Altersgutschriften gilt der Ansatz von 18 Prozent für folgende Rentenalter der Frauen211:
 Jahre nach Inkrafttreten
 
 Rentenalter der Frau
@@ -3733,7 +3754,7 @@ ab 6
 
 d. Deckungslücken
 Der Sicherheitsfonds schliesst innerhalb von fünf Jahren seit Inkrafttreten dieser
-Gesetzesänderung den Vorsorgeeinrichtungen nach Artikel 1 Absatz 2 FZG209 eine
+Gesetzesänderung den Vorsorgeeinrichtungen nach Artikel 1 Absatz 2 FZG212 eine
 Deckungslücke, die ihnen durch die Anwendung dieser Gesetzesänderung entstanden ist und die auf Grund der besonderen finanziellen Struktur der Vorsorgeeinrichtung nicht anderweitig gedeckt werden kann.
 e. Koordination mit der 11. AHV-Revision
 Der Bundesrat nimmt bei der Erhöhung des ordentlichen Rentenalters der Frauen
@@ -3749,22 +3770,14 @@ begonnen haben, unterstehen dem bisherigen Recht.
 2 Während zwei Jahren ab dem Inkrafttreten dieser Gesetzesänderung unterstehen
 
 die Invalidenrenten noch dem Recht, das nach Artikel 24 in der Fassung vom
-25. Juni 1982210 galt.
-3 Sinkt der Invaliditätsgrad bei der Revision einer laufenden Rente, so ist auf diese
-
-noch das bisherige Recht anwendbar.
-4 Die Dreiviertels-Invalidenrenten werden erst nach dem Inkrafttreten der 4. IVG-
-
-Revision vom 21. März 2003211 eingeführt.
-
-208
+25. Juni 1982213 galt.
+211
 
 Heute: 64. Altersjahr (Art. 62a Abs. 2 Bst. b der V vom 18. April 1984 über die
 berufliche Alters-, Hinterlassenen- und Invalidenvorsorge [BVV 2] in der Fassung der
 Änd. vom 18. Aug. 2004 – SR 831.441.1).
-209 SR 831.42
-210 AS 1983 797
-211 SR 831.20
+212 SR 831.42
+213 AS 1983 797
 
 56
 
@@ -3772,11 +3785,21 @@ Bundesgesetz
 
 831.40
 
+3 Sinkt der Invaliditätsgrad bei der Revision einer laufenden Rente, so ist auf diese
+
+noch das bisherige Recht anwendbar.
+4 Die Dreiviertels-Invalidenrenten werden erst nach dem Inkrafttreten der 4. IVG-
+
+Revision vom 21. März 2003214 eingeführt.
 5 Renten, die nach dem Ablauf von zwei Jahren nach Inkrafttreten dieser Gesetzes-
 
 änderung entstehen und die gestützt auf Absatz 4 noch als ganze Renten entstehen,
 werden bei Inkrafttreten der 4. IVG-Revision in dem Mass in Dreiviertelsrenten
 umgewandelt, als sie auch in der Invalidenversicherung zu Dreiviertelsrenten werden.
+
+214
+
+SR 831.20
 
 57
 
@@ -3787,32 +3810,32 @@ Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 Anhang
 
 Änderung von Bundeserlassen
-1. Zivilgesetzbuch212
-Art. 89bis Abs. 4213 und 6214
+1. Zivilgesetzbuch215
+Art. 89bis Abs. 4216 und 6217
 ...
 
-2. Obligationenrecht215
+2. Obligationenrecht218
 Art. 331 Abs. 3
 ...
-Art. 331a Abs. 3bis 216
+Art. 331a Abs. 3bis 219
 ...
-Art. 331b Abs. 3bis 217
+Art. 331b Abs. 3bis 220
 ...
-Art. 331c Abs. 1218
+Art. 331c Abs. 1221
 ...
 Art. 339d Abs. 1
 ..
-Art. 342 Abs. 1 Bst. a219
+Art. 342 Abs. 1 Bst. a222
 ...
 
-212
-213
-214
 215
 216
 217
 218
 219
+220
+221
+222
 
 58
 
@@ -3829,18 +3852,18 @@ Bundesgesetz
 
 831.40
 
-3. Bundesgesetz vom 2. April 1908220 über den Versicherungsvertrag
+3. Bundesgesetz vom 2. April 1908223 über den Versicherungsvertrag
 Art. 46 Abs. 1
 ...
 
-4. Bundesgesetz vom 11. April 1889221 über Schuldbetreibung- und
+4. Bundesgesetz vom 11. April 1889224 über Schuldbetreibung- und
 Konkurs
-Art. 92 Ziff. 13222
+Art. 92 Ziff. 13225
 ...
 
-5. Bundesgesetz vom 20. Dezember 1946223 über die Alters- und
+5. Bundesgesetz vom 20. Dezember 1946226 über die Alters- und
 Hinterlassenenversicherung
-Art. 43quinquies 224
+Art. 43quinquies 227
 Aufgehoben
 Art. 49
 Die Wörter «anerkannte Versicherungseinrichtungen» werden gestrichen.
@@ -3851,11 +3874,11 @@ Aufgehoben
 Art. 109 Abs. 1
 Das Wort «anerkannten» wird gestrichen.
 
-220
-221
-222
 223
 224
+225
+226
+227
 
 SR 221.229.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 281.1
@@ -3869,25 +3892,25 @@ Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051]
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-6. Bundesgesetz vom 19. Juni 1959225 über die Invalidenversicherung
-Art. 68 226
+6. Bundesgesetz vom 19. Juni 1959228 über die Invalidenversicherung
+Art. 68 229
 Aufgehoben
 
-7. Bundesgesetz vom 19. März 1965227 über Ergänzungsleistungen
+7. Bundesgesetz vom 19. März 1965230 über Ergänzungsleistungen
 zur Alters-, Hinterlassenen- und Invalidenversicherung
-Art. 3 Abs. 4 Bst. d 228
+Art. 3 Abs. 4 Bst. d 231
 ...
 
-8. Bundesgesetz vom 20. März 1981229 über die Unfallversicherung
-Art. 40 230
+8. Bundesgesetz vom 20. März 1981232 über die Unfallversicherung
+Art. 40 233
 ...
 
-225
-226
-227
 228
 229
 230
+231
+232
+233
 
 60
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/797_797_797"
 title: "Legge federale del 25 giugno 1982 sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP)"
 short: "LPP"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20060101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/797_797_797/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-797_797_797-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ i superstiti e l’invalidità
 831.40
 
 (LPP)
-del 25 giugno 1982 (Stato 6 dicembre 2005)
+del 25 giugno 1982 (Stato 28 marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti l’articolo 34quater della Costituzione federale1 e l’articolo 11 delle disposizioni
@@ -1249,7 +1249,6 @@ l’esigibilità. È fatto salvo l’articolo 30b.82
 
 ha ceduto all’istituto di previdenza soltanto se questi si riferiscono a contributi che
 non sono stati dedotti dal salario.
-3 I negozi giuridici che contraddicono alle presenti disposizioni sono nulli.
 
 79
 80
@@ -1262,7 +1261,8 @@ Introdotto dal n. I della LF del 18 giu. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4635 4638; FF 2003 5557).
 Nuovo testo giusta il n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
-L’art. 13a entra in vigore con l’11a revisione dell’AVS del 3 ott. 2003.
+L’art. 13a era previsto dall’11a revisione dell’AVS del 3 ott. 2003 che é stata respinta
+nella votazione popolare del 16 mag. 2004 (vedi FF 2004 3529).
 Nuovo testo del per. giusta il n. I della LF del 17 dic. 1993 sulla promozione della
 proprietà d’abitazioni mediante i fondi della previdenza professionale, in vigore dal
 1° gen. 1995 (RU 1994 2372 2378; FF 1992 VI 209)
@@ -1270,6 +1270,8 @@ proprietà d’abitazioni mediante i fondi della previdenza professionale, in vi
 831.40
 
 Legge federale
+
+3 I negozi giuridici che contraddicono alle presenti disposizioni sono nulli.
 
 Art. 4083
 Art. 4184
@@ -1314,7 +1316,6 @@ Assicurazione vecchiaia, morte e invalidità
 
 Se gli indipendenti sono obbligatoriamente assicurati per i rischi vecchiaia, morte e
 invalidità, sono applicabili per analogia le disposizioni sull’assicurazione obbligatoria dei salariati.
-
 83
 84
 85
@@ -2560,7 +2561,7 @@ questa decisione alla fondazione collettiva;
 
 147
 
-Abrogato dal n. II 3 dell'all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
+Abrogato dal n. II 3 dell’all. alla LF del 17 dic. 2004 sulla sorveglianza degli assicuratori,
 con effetto dal 1° gen. 2006 (RS 961.01).
 148 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
 1° apr. 2004 (RU 2004 1677 1699; FF 2000 2431).
@@ -3298,8 +3299,7 @@ Campo di applicazione
 
 1 Per i salariati e gli indipendenti cittadini svizzeri o di uno Stato membro della
 
-Comunità europea (CE) ovvero apolidi o rifugiati residenti in Svizzera o nel territorio di uno Stato membro della CE, che sono o sono stati sottoposti alla legislazione
-191
+Comunità europea (CE) ovvero apolidi o rifugiati residenti in Svizzera o nel territorio di uno Stato membro della CE che sono o sono stati sottoposti alla legi191
 192
 193
 194
@@ -3324,12 +3324,14 @@ FF 2000 2431).
 
 Legge federale
 
-in materia di sicurezza sociale della Svizzera o di uno o più Stati membri della CE,
-nonché per i loro familiari, in merito alle prestazioni comprese nel campo di applicazione della presente legge si applicano anche le disposizioni dell’Accordo del
-21 giugno 1999196 tra la Confederazione Svizzera, da una parte, e la Comunità
+slazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri
+della CE nonché per i loro familiari, in merito alle prestazioni comprese nel campo
+di applicazione della presente legge si applicano anche le disposizioni dell’Accordo
+del 21 giugno 1999196 tra la Confederazione Svizzera, da una parte, e la Comunità
 europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone
-(Accordo sulla libera circolazione) concernenti la coordinazione dei sistemi di
-sicurezza sociale.
+(Accordo sulla libera circolazione), nella versione del Protocollo del 26 ottobre
+2004197 relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
+europea, concernenti il coordinamento dei sistemi di sicurezza sociale.198
 2 Per
 
 i salariati e gli indipendenti cittadini svizzeri, islandesi, liechtensteinesi o
@@ -3338,9 +3340,13 @@ del Liechtenstein o della Norvegia, che sono o sono stati sottoposti alla legisl
 in materia di sicurezza sociale della Svizzera, dell’Islanda, del Liechtenstein o della
 Norvegia, nonché per i loro familiari, in merito alle prestazioni comprese nel campo
 di applicazione della presente legge si applicano anche le disposizioni dell’Accordo
-del 21 giugno 2001197 di emendamento della Convenzione del 4 gennaio 1960
+del 21 giugno 2001199 di emendamento della Convenzione del 4 gennaio 1960
 istitutiva dell’Associazione europea di libero scambio (Accordo AELS emendato)
 concernenti la coordinazione dei sistemi di sicurezza sociale.
+
+3 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
+
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1.200
 Art. 89b
 
 Parità di trattamento
@@ -3348,11 +3354,43 @@ Parità di trattamento
 1 Le persone alle quali si applica l’articolo 89a capoverso 1, residenti in Svizzera o
 
 nel territorio di uno Stato membro della CE, hanno i medesimi diritti e doveri dei
-cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione198 non disponga altrimenti.
+cittadini svizzeri secondo la presente legge, sempreché l’Accordo sulla libera circolazione201 non disponga altrimenti.
 2 Le persone alle quali si applica l’articolo 89a capoverso 2, residenti in Svizzera o
 nel territorio dell’Islanda, del Liechtenstein o della Norvegia, hanno i medesimi
 diritti e doveri dei cittadini svizzeri secondo la presente legge, sempreché l’Accordo
-AELS emendato199 non disponga altrimenti.
+AELS emendato202 non disponga altrimenti.
+
+196
+197
+198
+
+199
+200
+
+201
+202
+
+RS 0.142.112.681
+RU 2006 995
+Nuovo testo giusta l'art. 2 n. 9 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
+5863).
+RS 0.632.31
+Introdotto dall' art. 2 n. 9 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
+5863).
+RS 0.142.112.681
+RS 0.632.31
+
+49
+
+831.40
+
+Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
 Art. 89c
 
@@ -3361,42 +3399,22 @@ Divieto di clausole di residenza
 Il diritto alle prestazioni in danaro pretese sul fondamento della presente legge non
 può essere ridotto, modificato, sospeso, ritirato o requisito per il fatto che l’avente
 diritto risiede:
-
-196
-197
-198
-199
-200
-201
-
 a.
 
-nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione200 non disponga altrimenti;
+nel territorio di uno Stato membro della CE, sempreché l’Accordo sulla libera circolazione203 non disponga altrimenti;
 
 b.
 
 nel territorio dell’Islanda, del Liechtenstein o della Norvegia, sempreché
-l’Accordo AELS emendato201 non disponga altrimenti.
+l’Accordo AELS emendato204 non disponga altrimenti.
 
-RS 0.142.112.681
-RS 0.632.31
-RS 0.142.112.681
-RS 0.632.31
-RS 0.142.112.681
-RS 0.632.31
-
-49
-
-831.40
 Art. 89d
-
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
 Calcolo delle prestazioni
 
 Le prestazioni comprese nel campo d’applicazione della presente legge sono calcolate esclusivamente secondo le disposizioni della medesima.
 
-Parte ottava:202 Disposizioni finali
+Parte ottava:205 Disposizioni finali
 Titolo primo: Modificazione di leggi federali
 Art. 90
 Le modificazioni del diritto federale sinora in vigore sono date nell’allegato, parte
@@ -3417,6 +3435,21 @@ A richiesta di almeno la metà dei membri del consiglio di fondazione, le fondaz
 di previdenza esistenti all’entrata in vigore della legge partecipano all’attuazione
 dell’assicurazione obbligatoria. A tal fine, si fanno iscrivere nel registro della previdenza professionale o trasferiscono il loro patrimonio a un istituto di previdenza
 registrato.
+
+203
+204
+205
+
+50
+
+RS 0.142.112.681
+RS 0.632.31
+Originaria parte settima.
+
+831.40
+
+Legge federale
+
 Art. 93
 
 Registrazione provvisoria degli istituti di previdenza
@@ -3433,17 +3466,6 @@ Affiliazione provvisoria del datore di lavoro
 
 Durante il periodo d’introduzione, il datore di lavoro può affiliarsi provvisoriamente
 a un istituto di previdenza.
-
-202
-
-50
-
-Originaria parte settima.
-
-831.40
-
-Legge federale
-
 Art. 95
 
 Ordinamento transitorio per gli accrediti di vecchiaia
@@ -3480,12 +3502,23 @@ Assicurazione facoltativa degli indipendenti
 
 La riserva prevista nell’articolo 45 capoverso 1 è inammissibile nei confronti dell’indipendente, assicuratosi facoltativamente nell’anno successivo all’entrata in vigore
 della legge.
-Art. 96a203
+Art. 96a206
 
 Rendite secondo il diritto anteriore
 
 Le presenti disposizioni non si applicano alle rendite di vecchiaia, per superstiti e di
 invalidità il cui diritto è sorto prima dell’entrata in vigore dell’articolo 79a.
+
+206
+
+Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
+in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
+
+51
+
+831.40
+
+Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
 Titolo terzo: Attuazione ed entrata in vigore
 Art. 97
@@ -3499,27 +3532,13 @@ tuazione della previdenza professionale.
 
 blicazione di informazioni utili ai fini del controllo dell’applicazione e della valutazione degli effetti della presente legge. In particolare vanno analizzati l’organizzazione e il finanziamento degli istituti di previdenza, le prestazioni e i rispettivi
 beneficiari nonché il contributo della previdenza professionale al mantenimento del
-tenore di vita usuale.204
+tenore di vita usuale.207
 2 I Cantoni emanano le disposizioni esecutive. Sino alla loro emanazione, i governi
 
 cantonali possono prevedere un disciplinamento provvisorio.
-
-203
-
-Introdotto dal n. I 10 della LF del 19 mar. 1999 sul programma di stabilizzazione 1998,
-in vigore dal 1° gen. 2001 (RU 1999 2374 2385; FF 1999 3).
-204 Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
-1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
-
-51
-
-831.40
-
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
-
 3 I Cantoni comunicano le loro disposizioni esecutive al Dipartimento federale del-
 
-l’interno.205
+l’interno.208
 Art. 98
 
 Entrata in vigore
@@ -3545,13 +3564,28 @@ decorrono o divengono esigibili entro quindici anni dall’entrata in vigore
 dell’articolo 83 e poggiano su un rapporto di previdenza già esistente al
 momento dell’entrata in vigore.
 
-Data dell’entrata in vigore: 206 1° gennaio 1985
+Data dell’entrata in vigore: 209 1° gennaio 1985
 Art. 54, 55, 61, 63, 64, 97: 1° luglio 1983
 Art. 48, 93: 1° gennaio 1984
 Art. 60: 1° luglio 1984
 Art. 81 cpv. 2 e 3, 82, 83: 1° gennaio 1987
 
-Disposizioni transitorie della modifica del 21 giugno 1996207
+207
+
+Introdotto dal n. I della LF del 3 ott. 2003 (1a revisione della LPP), in vigore dal
+1° gen. 2005 (RU 2004 1677 1699; FF 2000 2431).
+208 Nuovo testo giusta il n. II 411 della LF del 15 dic. 1989 concernente l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
+(RU 1991 362 369; FF 1988 II 1149).
+209 Art. 1 dell’O del 29 giu. 1983 (RS 831.401).
+
+52
+
+Legge federale
+
+831.40
+
+Disposizioni transitorie della modifica del 21 giugno 1996210
 1 Il fondo di garanzia fornisce le prestazioni in base all’articolo 56 capoverso 1 lettera c nel caso di istituti di previdenza divenuti insolvibili, purché al momento dell’entrata in vigore della presente modifica legislativa la procedura di liquidazione
 non si sia già conclusa con decisione passata in giudicato. Esso fornisce inoltre le
 prestazioni in base all’articolo 56 capoverso 1 lettera c in relazione con l’articolo 56
@@ -3562,22 +3596,8 @@ della presente modifica legislativa.
 1° gennaio 1995 in seguito alla sua attività giusta l’articolo 60 capoverso 2 e che non
 gli sono state altrimenti rimborsate.
 
-205
-
-Nuovo testo giusta il n. II 411 della LF del 15 dic. 1989 concernente l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
-(RU 1991 362 369; FF 1988 II 1149).
-206 Art. 1 dell’O del 29 giu. 1983 (RS 831.401).
-207 RU 1996 3067; FF 1996 I 493 509
-
-52
-
-831.40
-
-Legge federale
-
 Disposizioni transitorie della modifica del 3 ottobre 2003
-(1a revisione della LPP)208
+(1a revisione della LPP)211
 a. Rendite di vecchiaia, per i superstiti e d’invalidità in corso
 1 Per quanto concerne l’aliquota di conversione delle rendite di vecchiaia, per i
 
@@ -3602,6 +3622,9 @@ riduce l’aliquota fino a raggiungere il 6,8 per cento.
 l’aliquota minima di conversione potrà essere diversa per classe di età.
 3 Per le rendite d’invalidità il Consiglio federale disciplina:
 
+210
+211
+
 a.
 
 il calcolo degli accrediti di vecchiaia e del salario coordinato per gli anni
@@ -3611,9 +3634,18 @@ b.
 
 l’aliquota minima di conversione.
 
+RU 1996 3067; FF 1996 I 493 509
+RU 2004 1677; FF 2000 2431
+
+53
+
+831.40
+
+Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
+
 c. Accrediti di vecchiaia
 Per il calcolo degli accrediti di vecchiaia, l’aliquota del 18 per cento è applicabile
-per le seguenti età di pensionamento delle donne209:
+per le seguenti età di pensionamento delle donne212:
 Anni dopo l’entrata in vigore
 
 Età di pensionamento della donna
@@ -3628,21 +3660,7 @@ da 6
 
 d. Lacune nella copertura
 Entro cinque anni dall’entrata in vigore della presente modifica, il fondo di garanzia
-colma, per gli istituti di previdenza di cui all’articolo 1 capoverso 2 LFLP210, la
-208
-209
-
-RU 2004 1677; FF 2000 2431
-Ora: 64 anni (art. 62a cpv. 2 lett. b dell’O del 18 apr. 1984 sulla previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità, nel testo del 18 ago. 2004 - RS 831.441.1).
-210 RS 831.42
-
-53
-
-831.40
-
-Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
-
+colma, per gli istituti di previdenza di cui all’articolo 1 capoverso 2 LFLP213, la
 lacuna di copertura che risulti dall’applicazione della presente modifica e che non
 possa essere colmata in altro modo a causa delle struttura finanziaria particolare dell’istituto di previdenza.
 e. Coordinamento con l’11a revisione dell’AVS
@@ -3657,26 +3675,27 @@ sono rette dal diritto anteriore.
 2 Per un periodo di due anni dall’entrata in vigore della presente modifica le rendite
 
 d’invalidità saranno fondate sul diritto che era in vigore secondo l’articolo 24 nel
-tenore del 25 giugno 1982211.
+tenore del 25 giugno 1982214.
 3 Se il grado d’invalidità diminuisce con la revisione di una rendita in corso, a
 
 quest’ultima è applicabile il diritto anteriore.
 4 I tre quarti di rendita d’invalidità saranno introdotti soltanto dopo l’entrata in
 
-vigore della 4a revisione della LAI del 21 marzo 2003212.
+vigore della 4a revisione della LAI del 21 marzo 2003215.
 5 Le rendite sorte dopo due anni dall’entrata in vigore della presente modifica e che
 
 sono ancora rendite intere sulla base del capoverso 4 saranno trasformate in tre
 quarti di rendita al momento dell’entrata in vigore della 4a revisione della LAI se vi
 sarà trasformazione in tre quarti di rendita anche nell’assicurazione invalidità.
-
-211
 212
 
-54
+Ora: 64 anni (art. 62a cpv. 2 lett. b dell’O del 18 apr. 1984 sulla previdenza professionale
+per la vecchiaia, i superstiti e l’invalidità, nel testo del 18 ago. 2004 - RS 831.441.1).
+213 RS 831.42
+214 RU 1983 797
+215 RS 831.20
 
-RU 1983 797
-RS 831.20
+54
 
 831.40
 
@@ -3685,31 +3704,31 @@ Legge federale
 Allegato
 
 Modificazione di leggi federali
-1. Codice civile svizzero213
-Art. 89bis cpv. 4 e 6214
+1. Codice civile svizzero216
+Art. 89bis cpv. 4 e 6217
 ...
 
-2. Codice delle obbligazioni215
+2. Codice delle obbligazioni218
 Art. 331 cpv. 3
 ...
-Art. 331a cpv. 3bis216
+Art. 331a cpv. 3bis219
 ...
-Art. 331b cpv. 3bis217
+Art. 331b cpv. 3bis220
 ...
-Art. 331c cpv. 1218
+Art. 331c cpv. 1221
 ...
 Art. 339d cpv. 1
 ...
-Art. 342 cpv. 1 lett. a219
+Art. 342 cpv. 1 lett. a222
 ...
 
-213
-214
-215
 216
 217
 218
 219
+220
+221
+222
 
 RS 210
 Il cpv. 4 è abrogato e il cpv. 6 ha ora un nuovo testo.
@@ -3725,17 +3744,17 @@ Questo art. ha ora un nuovo testo.
 
 Previdenza professionale per la vecchiaia, i superstiti e l'invalidità
 
-3. Legge federale del 2 aprile 1908220 sul contratto d’assicurazione
+3. Legge federale del 2 aprile 1908223 sul contratto d’assicurazione
 Art. 46 cpv. 1
 ...
 
-4. Legge federale dell’11 aprile 1889221 sulla esecuzione e sul fallimento
-Art. 92 n. 13222
+4. Legge federale dell’11 aprile 1889224 sulla esecuzione e sul fallimento
+Art. 92 n. 13225
 ...
 
-5. Legge federale del 20 dicembre 1946223 sull’assicurazione
+5. Legge federale del 20 dicembre 1946226 sull’assicurazione
 per la vecchiaia e per i superstiti
-Art. 43quinquies 224
+Art. 43quinquies 227
 Abrogato
 Art. 49
 La locuzione «dagli istituti di assicurazione riconosciuti» è soppressa.
@@ -3746,11 +3765,11 @@ Abrogati
 Art. 109 cpv. 1
 Il termine «riconosciuti» è soppresso.
 
-220
-221
-222
 223
 224
+225
+226
+227
 
 56
 
@@ -3764,26 +3783,26 @@ Legge federale
 
 831.40
 
-6. Legge federale del 19 giugno 1959225 sull’assicurazione
+6. Legge federale del 19 giugno 1959228 sull’assicurazione
 per l’invalidità
-Art. 68226
+Art. 68229
 Abrogato
 
-7. Legge federale del 19 marzo 1965227 su prestazioni complementari
+7. Legge federale del 19 marzo 1965230 su prestazioni complementari
 all’assicurazione per la vecchiaia, i superstiti e l’invalidità
-Art. 3 cpv. 4 lett. d228
+Art. 3 cpv. 4 lett. d231
 
-8. Legge federale del 20 marzo 1981229 sull’assicurazione contro gli
+8. Legge federale del 20 marzo 1981232 sull’assicurazione contro gli
 infortuni
-Art. 40230
+Art. 40233
 ...
 
-225
-226
-227
 228
 229
 230
+231
+232
+233
 
 RS 831.20
 Questo art. ha ora un nuovo testo.
