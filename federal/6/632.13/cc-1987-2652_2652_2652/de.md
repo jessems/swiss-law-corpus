@@ -4,8 +4,8 @@ sr: "632.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652"
 title: "Taraverordnung vom 4. November 1987"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20060101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2652_2652_2652/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2652_2652_2652-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ Taraverordnung
 
 632.13
 
-vom 4. November 1987 (Stand am 13. Dezember 2005)
+vom 4. November 1987 (Stand am 21. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 Absatz 2 des Zolltarifgesetzes vom 9. Oktober 19861,
@@ -176,10 +176,12 @@ Fassung gemäss Ziff. II der V vom 17. Okt. 2001 (AS 2001 2981). Bereinigt durch
 Anhang Ziff. 2 der V vom 26. Febr. 2003 (AS 2003 529), Anhang Ziff. 4 der V vom
 22. Dez. 2004 über die Änderung des Zolltarifs im Anhang zum Zolltarifgesetz und
 weitere Erlasse im Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der
-Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503)
-sowie Anhang Ziff. 1 der V vom 23. Nov. 2005 über die Änderung des Zolltarifs
-im Anhang zum Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit
-Kandiszucker, in Kraft seit 1. Jan. 2006 (AS 2005 5447).
+Schweiz und der EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503),
+Anhang Ziff. 1 der V vom 23. Nov. 2005 über die Änderung des Zolltarifs im Anhang
+zum Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit Kandiszucker
+(AS 2005 5447) sowie Anhang Ziff. 8 der V vom 1. März 2006 über die Änderung der
+Anhänge zum Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit dem Wegfall
+der Denaturierung von Brotgetreide, in Kraft seit 1. April 2006 (AS 2006 867).
 
 632.13
 
@@ -302,19 +304,19 @@ Tarifnummer
 0910.1000/3000
 0910.4000
 0910.5000/9900
-1001.1011/1101.0019
-1101.0029
-1101.0031/0039
-1102.1011/1029
-1102.1031/1039
-1102.2011/2019
-1102.2021/2029
-1102.3011/3019
-1102.3021/3029
-1102.9010
-1102.9012/9019
-1102.9021/9029
-1102.9031/1103.1119
+1001.1011/1101.0041
+1101.0049
+1101.0051/0090
+1102.1041/1051
+1102.1059/1090
+1102.2010
+1102.2020/2090
+1102.3010
+1102.3020/3090
+1102.9011
+1102.9013/9018
+1102.9041
+1102.9042/1103.1119
 1103.1191/1199
 1103.1310/1390
 1103.1911/1919
