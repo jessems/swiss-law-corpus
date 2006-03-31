@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Bundesgesetz vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte (Anwaltsgesetz, BGFA)"
 short: "BGFA"
 lang: "de"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20020801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20020801-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 935.61
 
 (Anwaltsgesetz, BGFA)
-vom 23. Juni 2000 (Stand am 30. Juli 2002)
+vom 23. Juni 2000 (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 95 der Bundesverfassung1,
@@ -42,17 +42,13 @@ Persönlicher Geltungsbereich
 Schweiz im Rahmen des Anwaltsmonopols Parteien vor Gerichtsbehörden vertreten.
 2 Es bestimmt die Modalitäten für die Vertretung von Parteien vor Gerichtsbehörden
 
-durch Anwältinnen und Anwälte, die Staatsangehörige von Mitgliedstaaten der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) sind.4
+durch Anwältinnen und Anwälte, die Staatsangehörige von Mitgliedstaaten der
+Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA)
+sind.4
 3 Diese Modalitäten gelten auch für Schweizerinnen und Schweizer, die berechtigt
+
 sind, den Anwaltsberuf unter einer der im Anhang aufgeführten Berufsbezeichnungen in einem Mitgliedstaat der EU oder der EFTA5 auszuüben.
 
-Art. 3
-
-Verhältnis zum kantonalen Recht
-
-1 Das Recht der Kantone, im Rahmen dieses Gesetzes die Anforderungen für den
-
-Erwerb des Anwaltspatentes festzulegen, bleibt gewahrt.
 AS 2002 863
 1
 SR 101
@@ -70,9 +66,15 @@ Ausdruck beigefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Au
 1
 
 935.61
+Art. 3
 
 Dienstleistungsgewerbe
 
+Verhältnis zum kantonalen Recht
+
+1 Das Recht der Kantone, im Rahmen dieses Gesetzes die Anforderungen für den
+
+Erwerb des Anwaltspatentes festzulegen, bleibt gewahrt.
 2 Das Gleiche gilt für das Recht der Kantone, Inhaberinnen und Inhaber ihres kanto-
 
 nalen Anwaltspatentes vor den eigenen Gerichtsbehörden Parteien vertreten zu
@@ -90,12 +92,10 @@ Art. 5
 
 Kantonales Anwaltsregister
 
-1 Jeder
+1 Jeder Kanton führt ein Register der Anwältinnen und Anwälte, die über eine Ge-
 
-Kanton führt ein Register der Anwältinnen und Anwälte, die über eine
-Geschäftsadresse auf dem Kantonsgebiet verfügen und die Voraussetzungen nach
-den Artikeln 7 und 8 erfüllen.
-
+schäftsadresse auf dem Kantonsgebiet verfügen und die Voraussetzungen nach den
+Artikeln 7 und 8 erfüllen.
 2 Das Register enthält folgende persönliche Daten:
 
 a.
@@ -109,8 +109,7 @@ eine Kopie des Anwaltspatents;
 
 c.
 
-die Bescheinigungen, welche belegen, dass die Voraussetzungen nach
-Artikel 8 erfüllt sind;
+die Bescheinigungen, welche belegen, dass die Voraussetzungen nach Artikel 8 erfüllt sind;
 
 d.
 
@@ -134,14 +133,9 @@ eintragen, in dem sie ihre Geschäftsadresse haben.
 2 Die Aufsichtsbehörde trägt sie ein, wenn sie festgestellt hat, dass die Vorausset-
 
 zungen nach den Artikeln 7 und 8 erfüllt sind.
-3 Sie veröffentlicht
+3 Sie
 
-die Eintragung in einem amtlichen kantonalen Publikations-
-
-organ.
-4 Gegen Eintragungen ins kantonale Register steht das Beschwerderecht auch dem
-
-Anwaltsverband des betroffenen Kantons zu.
+veröffentlicht die Eintragung in einem amtlichen kantonalen Publikationsorgan.
 
 2
 
@@ -149,6 +143,9 @@ Anwaltsverband des betroffenen Kantons zu.
 
 Anwaltsgesetz
 
+4 Gegen Eintragungen ins kantonale Register steht das Beschwerderecht auch dem
+
+Anwaltsverband des betroffenen Kantons zu.
 Art. 7
 
 Fachliche Voraussetzungen
@@ -159,9 +156,7 @@ patent verfügen, das auf Grund folgender Voraussetzungen erteilt wurde:
 a.
 
 ein juristisches Studium, das mit einem Lizentiat einer schweizerischen
-Hochschule oder einem gleichwertigen Hochschuldiplom eines Staates
-abgeschlossen wurde, der mit der Schweiz die gegenseitige Anerkennung
-vereinbart hat;
+Hochschule oder einem gleichwertigen Hochschuldiplom eines Staates abgeschlossen wurde, der mit der Schweiz die gegenseitige Anerkennung vereinbart hat;
 
 b.
 
@@ -195,10 +190,13 @@ es dürfen gegen sie keine Verlustscheine bestehen;
 d.
 
 sie müssen in der Lage sein, den Anwaltsberuf unabhängig auszuüben; sie
-können Angestellte nur von Personen sein, die ihrerseits in einem kantonalen Register eingetragen sind.
+können Angestellte nur von Personen sein, die ihrerseits in einem kantonalen
+Register eingetragen sind.
 
-2 Anwältinnen und Anwälte, die bei anerkannten gemeinnützigen Organisationen
-angestellt sind, können sich ins Register eintragen lassen, sofern die Voraussetzungen nach Absatz 1 Buchstaben a–c erfüllt sind und sich die Tätigkeit der Parteivertretung strikte auf Mandate im Rahmen des von der betroffenen Organisation verfolgten Zwecks beschränkt.
+2 Anwältinnen und Anwälte, die bei anerkannten gemeinnützigen Organisationen angestellt sind, können sich ins Register eintragen lassen, sofern die Voraussetzungen
+nach Absatz 1 Buchstaben a–c erfüllt sind und sich die Tätigkeit der Parteivertretung
+strikte auf Mandate im Rahmen des von der betroffenen Organisation verfolgten
+Zwecks beschränkt.
 
 Art. 9
 
@@ -206,7 +204,13 @@ Löschung des Registereintrags
 
 Anwältinnen und Anwälte, die eine der Voraussetzungen für den Registereintrag
 nicht mehr erfüllen, werden im Register gelöscht.
+
+3
+
+935.61
 Art. 10
+
+Dienstleistungsgewerbe
 
 Einsicht in das Register
 
@@ -216,12 +220,6 @@ a.
 
 die eidgenössischen und kantonalen Gerichts- und Verwaltungsbehörden,
 vor denen die Anwältinnen und Anwälte auftreten;
-
-3
-
-935.61
-
-Dienstleistungsgewerbe
 
 b.
 
@@ -280,14 +278,17 @@ dem Informationsbedürfnis der Öffentlichkeit entspricht.
 e.
 
 Sie dürfen vor Beendigung eines Rechtsstreits mit der Klientin oder dem
-Klienten keine Vereinbarung über die Beteiligung am Prozessgewinn als
-Ersatz für das Honorar abschliessen; sie dürfen sich auch nicht dazu verpflichten, im Falle eines ungünstigen Abschlusses des Verfahrens auf das
-Honorar zu verzichten.
+Klienten keine Vereinbarung über die Beteiligung am Prozessgewinn als Ersatz für das Honorar abschliessen; sie dürfen sich auch nicht dazu verpflichten, im Falle eines ungünstigen Abschlusses des Verfahrens auf das Honorar
+zu verzichten.
 
 f.
 
 Sie haben eine Berufshaftpflichtversicherung nach Massgabe der Art und
 des Umfangs der Risiken, die mit ihrer Tätigkeit verbunden sind, abzuschliessen.
+
+935.61
+
+Anwaltsgesetz
 
 g.
 
@@ -298,10 +299,6 @@ h.
 
 Sie bewahren die ihnen anvertrauten Vermögenswerte getrennt von ihrem
 eigenen Vermögen auf.
-
-935.61
-
-Anwaltsgesetz
 
 i.
 
@@ -349,9 +346,17 @@ Aufsichtsbehörde des Kantons, in dessen Register sie eingetragen sind.
 2 Beabsichtigt sie, eine Disziplinarmassnahme anzuordnen, so räumt sie der Auf-
 
 sichtsbehörde des Kantons, in dessen Register die Anwältin oder der Anwalt eingetragen ist, die Möglichkeit ein, zum Ergebnis der Untersuchung Stellung zu nehmen.
-3 Das Ergebnis des Disziplinarverfahrens ist der Aufsichtsbehörde des Kantons mit-
+3 Das
 
-zuteilen, in dessen Register die Anwältin oder der Anwalt eingetragen ist.
+Ergebnis des Disziplinarverfahrens ist der Aufsichtsbehörde des Kantons
+mitzuteilen, in dessen Register die Anwältin oder der Anwalt eingetragen ist.
+
+5
+
+935.61
+
+Dienstleistungsgewerbe
+
 Art. 17
 
 Disziplinarmassnahmen
@@ -366,12 +371,6 @@ eine Verwarnung;
 b.
 
 einen Verweis;
-
-5
-
-935.61
-
-Dienstleistungsgewerbe
 
 c.
 
@@ -422,6 +421,12 @@ Register gelöscht.
 
 Register gelöscht.
 
+6
+
+935.61
+
+Anwaltsgesetz
+
 4. Abschnitt:
 Ausübung des Anwaltsberufs im freien Dienstleistungsverkehr
 durch Anwältinnen und Anwälte aus Mitgliedstaaten der EU oder der
@@ -432,18 +437,12 @@ Grundsätze
 
 1 Angehörige von Mitgliedstaaten der EU oder der EFTA, die berechtigt sind, den
 
-Anwaltsberuf in ihrem Herkunftsstaat unter einer der im Anhang aufgeführten Berufsbezeichnungen auszuüben, können im freien Dienstleistungsverkehr in der
+Anwaltsberuf in ihrem Herkunftsstaat unter einer der im Anhang aufgeführten
+Berufsbezeichnungen auszuüben, können im freien Dienstleistungsverkehr in der
 Schweiz Parteien vor Gerichtsbehörden vertreten.
 2 Die dienstleistungserbringenden Anwältinnen und Anwälte werden nicht in die
 
 kantonalen Anwaltsregister eingetragen.
-
-6
-
-935.61
-
-Anwaltsgesetz
-
 Art. 22
 
 Nachweis der Anwaltsqualifikation
@@ -461,10 +460,8 @@ Art. 24
 
 Berufsbezeichnung
 
-Die dienstleistungserbringenden Anwältinnen und Anwälte verwenden ihre
-ursprüngliche Berufsbezeichnung in der Amtssprache ihres Herkunftsstaats unter
-Angabe der Berufsorganisation, deren Zuständigkeit sie unterliegen, oder des
-Gerichts, bei dem sie nach den Vorschriften dieses Staats zugelassen sind.
+Die dienstleistungserbringenden Anwältinnen und Anwälte verwenden ihre ursprüngliche Berufsbezeichnung in der Amtssprache ihres Herkunftsstaats unter
+Angabe der Berufsorganisation, deren Zuständigkeit sie unterliegen, oder des Gerichts, bei dem sie nach den Vorschriften dieses Staats zugelassen sind.
 Art. 25
 
 Berufsregeln
@@ -476,8 +473,14 @@ Art. 26
 
 Information über Disziplinarmassnahmen
 
-Die Aufsichtsbehörde informiert die zuständige Stelle des Herkunftsstaats über Disziplinarmassnahmen, die sie gegenüber dienstleistungserbringenden Anwältinnen
+Die Aufsichtsbehörde informiert die zuständige Stelle des Herkunftsstaats über
+Disziplinarmassnahmen, die sie gegenüber dienstleistungserbringenden Anwältinnen
 und Anwälten anordnet.
+7
+
+935.61
+
+Dienstleistungsgewerbe
 
 5. Abschnitt:
 Ständige Ausübung des Anwaltsberufs durch Anwältinnen und
@@ -489,15 +492,10 @@ Grundsätze
 
 1 Angehörige von Mitgliedstaaten der EU oder der EFTA, die berechtigt sind, den
 
-Anwaltsberuf in ihrem Herkunftsstaat unter einer der im Anhang aufgeführten Berufsbezeichnungen auszuüben, können in der Schweiz ständig Parteien vor Gerichtsbehörden vertreten, wenn sie bei einer kantonalen Aufsichtsbehörde über die
+Anwaltsberuf in ihrem Herkunftsstaat unter einer der im Anhang aufgeführten
+Berufsbezeichnungen auszuüben, können in der Schweiz ständig Parteien vor Gerichtsbehörden vertreten, wenn sie bei einer kantonalen Aufsichtsbehörde über die
 Anwältinnen und Anwälte eingetragen sind.
 2 Die Artikel 23–25 gelten für diese Anwältinnen und Anwälte ebenfalls.
-
-7
-
-935.61
-
-Dienstleistungsgewerbe
 
 Art. 28
 
@@ -507,6 +505,7 @@ Eintragung bei der Aufsichtsbehörde
 
 staaten der EU oder der EFTA, die in der Schweiz unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor Gerichtsbehörden vertreten dürfen.
 2 Die Anwältinnen und Anwälte tragen sich bei der Aufsichtsbehörde des Kantons
+
 ein, in dem sie eine Geschäftsadresse haben. Sie weisen ihre Anwaltsqualifikation
 mit einer Bescheinigung über ihre Eintragung bei der zuständigen Stelle des Herkunftsstaats nach; diese Bescheinigung darf nicht älter als drei Monate sein.
 3 Die Aufsichtsbehörde informiert die zuständige Stelle des Herkunftsstaats über die
@@ -520,10 +519,10 @@ Zusammenarbeit mit der zuständigen Stelle des Herkunftsstaats
 
 gliedstaaten der EU oder der EFTA einleitet, die in der Schweiz ständig Parteien vor
 Gerichtsbehörden vertreten, informiert sie die zuständige Stelle des Herkunftsstaats.
-2 Die Aufsichtsbehörde arbeitet mit der zuständigen Stelle des Herkunftsstaats wäh-
+2 Die
 
-rend des Disziplinarverfahrens zusammen und gibt ihr insbesondere die Möglichkeit
-zur Stellungnahme.
+Aufsichtsbehörde arbeitet mit der zuständigen Stelle des Herkunftsstaats
+während des Disziplinarverfahrens zusammen und gibt ihr insbesondere die Möglichkeit zur Stellungnahme.
 
 6. Abschnitt:
 Eintragung von Anwältinnen und Anwälten aus Mitgliedstaaten
@@ -536,8 +535,13 @@ Grundsätze
 
 die Voraussetzungen nach Artikel 7 Buchstabe b erfüllen, in ein kantonales Anwaltsregister eintragen lassen, wenn sie:
 a.
+8
 
 eine Eignungsprüfung bestanden haben (Art. 31); oder
+
+935.61
+
+Anwaltsgesetz
 
 b.
 
@@ -548,18 +552,9 @@ nachweisen, dass sie:
 tätig waren, oder
 2. im schweizerischen Recht während eines kürzeren Zeitraums tätig waren und sich in einem Gespräch über ihre beruflichen Fähigkeiten ausgewiesen haben (Art. 32).
 
-2 Sie haben
+2 Sie haben damit die gleichen Rechte und Pflichten wie die Anwältinnen und An-
 
-damit die gleichen Rechte und Pflichten wie die Anwältinnen und
-Anwälte, die über ein kantonales Anwaltspatent verfügen und in einem kantonalen
-Anwaltsregister eingetragen sind.
-
-8
-
-935.61
-
-Anwaltsgesetz
-
+wälte, die über ein kantonales Anwaltspatent verfügen und in einem kantonalen Anwaltsregister eingetragen sind.
 Art. 31
 
 Eignungsprüfung
@@ -569,8 +564,7 @@ Eignungsprüfung
 oder der EFTA, wenn sie:
 a.
 
-ein mindestens dreijähriges Studium an einer Hochschule absolviert und
-gegebenenfalls die über das Studium hinaus erforderliche berufliche Ausbildung abgeschlossen haben; und
+ein mindestens dreijähriges Studium an einer Hochschule absolviert und gegebenenfalls die über das Studium hinaus erforderliche berufliche Ausbildung abgeschlossen haben; und
 
 b.
 
@@ -581,12 +575,11 @@ Mitgliedstaat der EU oder der EFTA berechtigt.
 
 fungskommission des Kantons ablegen, in dessen Register sie sich eintragen lassen
 wollen.
-3 Die Eignungsprüfung erstreckt sich über Sachgebiete, die Gegenstand der kanto-
+3 Die Eignungsprüfung erstreckt sich über Sachgebiete, die Gegenstand der kantona-
 
-nalen Anwaltsprüfung sind und die sich wesentlich von denjenigen unterscheiden,
-die im Rahmen der Ausbildung in ihrem Herkunftsstaat bereits geprüft worden sind.
-Ihr Inhalt bestimmt sich auch nach der Berufserfahrung der Anwältinnen und
-Anwälte.
+len Anwaltsprüfung sind und die sich wesentlich von denjenigen unterscheiden, die
+im Rahmen der Ausbildung in ihrem Herkunftsstaat bereits geprüft worden sind. Ihr
+Inhalt bestimmt sich auch nach der Berufserfahrung der Anwältinnen und Anwälte.
 4 Die Eignungsprüfung kann zweimal wiederholt werden.
 
 Art. 32
@@ -604,12 +597,18 @@ Informationen und Unterlagen über die in der Schweiz ausgeübten Tätigkeiten.
 
 Anwalts im schweizerischen Recht, ferner die Teilnahme an Kursen und Seminaren
 über das schweizerische Recht.
+
+9
+
+935.61
 Art. 33
+
+Dienstleistungsgewerbe
 
 Berufsbezeichnung
 
-Die Anwältinnen und Anwälte können neben der Berufsbezeichnung des Kantons,
-in dessen Register sie eingetragen sind, auch ihre ursprüngliche Berufsbezeichnung
+Die Anwältinnen und Anwälte können neben der Berufsbezeichnung des Kantons, in
+dessen Register sie eingetragen sind, auch ihre ursprüngliche Berufsbezeichnung
 verwenden.
 
 7. Abschnitt: Verfahren
@@ -618,12 +617,6 @@ Art. 34
 2 Sie sehen für die Prüfung der Voraussetzungen für die Eintragung ins kantonale
 
 Anwaltsregister ein einfaches und rasches Verfahren vor.
-
-9
-
-935.61
-
-Dienstleistungsgewerbe
 
 8. Abschnitt: Schlussbestimmungen
 Art. 35
@@ -641,99 +634,126 @@ Art. 36
 
 Übergangsrecht
 
-Personen, die auf Grund bisherigen kantonalen Rechts über ein Anwaltspatent verfügen, sind ins kantonale Anwaltsregister einzutragen, sofern sie in den anderen
+Personen, die auf Grund bisherigen kantonalen Rechts über ein Anwaltspatent
+verfügen, sind ins kantonale Anwaltsregister einzutragen, sofern sie in den anderen
 Kantonen nach Artikel 196 Ziffer 5 der Bundesverfassung eine Berufsausübungsbewilligung erhalten hätten.
+
+6
+
+10
+
+SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+
+935.61
+
+Anwaltsgesetz
+
 Art. 37
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der
+2 Der Bundesrat bestimmt das Inkrafttreten. Artikel 2 Absätze 2 und 3 und Arti-
 
-Bundesrat bestimmt das Inkrafttreten. Artikel 2 Absätze 2 und 3 und
-Artikel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 treten nur im Falle
-des Inkrafttretens des Abkommens vom 21. Juni 19997 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren
-Mitgliedstaaten andererseits über die Freizügigkeit in Kraft.
-
+kel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 treten nur im Falle des
+Inkrafttretens des Abkommens vom 21. Juni 19997 zwischen der Schweizerischen
+Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft.
 3 Für die Angehörigen von Mitgliedstaaten der EFTA treten die Artikel 2 Absätze 2
-
 und 3 und Artikel 10 Absatz 1 Buchstabe b sowie die Abschnitte 4, 5 und 6 nur im
 Falle des Inkrafttretens des Bundesgesetzes vom 14. Dezember 20018 bezüglich der
 Bestimmungen über die Personenfreizügigkeit im Abkommen vom 21. Juni 2001
 zur Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) in Kraft.9
+
 Datum des Inkrafttretens: 1. Juni 200210
-6
+
 7
 8
 9
 10
 
-10
-
-SR 173.110. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 0.142.112.681
 AS 2002 685. Dieses BG ist am 1. Juni 2002 in Kraft getreten.
 Eingefügt durch Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002 (AS 2002
 2134 2135; BBl 2002 2637).
 BRB vom 24. April 2002 (AS 2002 872)
 
+11
+
 935.61
 
-Anwaltsgesetz
+Dienstleistungsgewerbe
 
 Anhang11
 (Art. 21 Abs. 1 und 27 Abs. 1)
 
 Liste der Berufsbezeichnungen in den Mitgliedstaaten der EU
-und der EFTA gemäss den Richtlinien 77/249/EWG und
-98/5/EG
+und der EFTA gemäss den Richtlinien 77/249/EWG und 98/5/EG
 Belgien:
 Dänemark:
 Deutschland:
-Griechenland:
-Spanien:
+Estland
+Finnland:
 Frankreich:
+Griechenland:
 Irland:
 Island:
 Italien:
+Lettland
 Liechtenstein:
+Litauen
 Luxemburg:
+Malta
 Niederlande:
 Norwegen:
 Österreich:
+Polen
 Portugal:
-Finnland:
 Schweden:
+Slowakische Republik
+Slowenien
+Spanien:
+Tschechische Republik
+Ungarn
 Vereinigtes Königreich:
+Zypern
 
 11
+
+12
 
 Avocat/Advocaat/Rechtsanwalt
 Advokat
 Rechtsanwalt
-∆ικηγορος
-Abogado/Advocat/Avogado/Abokatu
+Vandeadvokaat
+Asianajaja/Advokat
 Avocat
+Δικηγορος
 Barrister, Solicitor
 Lögmaur
 Avvocato
+Zvērināts advokāts
 Rechtsanwalt
+Advokatas
 Avocat
+Avukat/Prokuratur Legali
 Advocaat
 Advokat
 Rechtsanwalt
+Adwokat/Radca prawny
 Advogado
-Asianajaja/Advokat
 Advokat
+Advokát/Komerčný právnik
+Odvetnik/Odvetnica
+Abogado/Advocat/Avogado/Abokatu
+Advokát
+Ügyvéd
 Advocate/Barrister/Solicitor
+Δικηγόρος
 
-Bereinigt gemäss Ziff. I des BG vom 22. März 2002, in Kraft seit 1. Aug. 2002 (AS 2002
-2134 2135; BBl 2002 2637).
-
-11
-
-935.61
-
-12
-
-Dienstleistungsgewerbe
+Bereinigt gemäss Ziff. I des BG vom 22. März 2002 (AS 2002 2134 2135;
+BBl 2002 2637) sowie Art. 2 Ziff. 16 des BB vom 17. Dez. 2004 über die Genehmigung
+und Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die
+neuen EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits
+und der EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der
+Revision der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit
+1. April 2006 (AS 2006 979 994; BBl 2004 5891 6565).
