@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Legge federale del 20 marzo 1981 sull'assicurazione contro gli infortuni (LAINF)"
 short: "LAINF"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20060101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione contro gli infortuni
 832.20
 
 (LAINF)
-del 20 marzo 1981 (Stato 6 dicembre 2005)
+del 20 marzo 1981 (Stato 18 marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34bis della Costituzione federale1;2
@@ -2524,8 +2524,9 @@ Art. 114 e 115160
 
 Titolo decimo:161 Relazione con il diritto europeo
 Art. 115a162
-Per le persone designate nell’articolo 2 del regolamento n. 1408/71163 e in relazione
-con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/71163 e in relazio-
+
+ne con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
 comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 a.
 
@@ -2538,49 +2539,47 @@ a.
 
 164
 165
-
 166
 
-l’Accordo del 21 giugno 1999164 tra la Comunità europea ed i suoi Stati
-membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera
-circolazione delle persone, il suo allegato II e i regolamenti n. 1408/71 e
-n. 574/72165 nella loro versione aggiornata166;
+l’Accordo del 21 giugno 1999164 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 2004165
+relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/72166 nella loro
+versione aggiornata;
 
 Abrogati dal n. 12 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto delle
 assicurazioni sociali (RS 830.1).
 Introdotto dal n. I 10 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
-Nuovo testo giusta il n. I 9 della LF del 14 dic. 2001 relativa alle disposizioni concernenti
-la libera circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva
-dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685 700; FF 2001 4435).
+Nuovo testo giusta l'art. 2 n. 12 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
+5863).
 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
-dei regimi di sicurezza sociale ai lavoratori subordinati e ai loro familiari che si spostano
-all’interno della Comunità (GU L 149 del 5 lug. 1971) (consolidato dal regolamento (CE)
-n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997); modificato l’ultima
-volta dal regolamento (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del
-12 feb. 1999).
+dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
+familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
+sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS
+riveduto.
 RS 0.142.112.681
+RU 2006 995
 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
-di applicazione del regolamento (CEE) n. 1408/71 (GU L 74 del 27 mar. 1972)
-(consolidato dal regolamento (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del
-30 gen. 1997); modificato l’ultima volta dal regolamento (CE) n. 307/1999 del Consiglio,
-dell’8 feb. 1999, GU L 38 del 12 feb. 1999.
-RS 0.831.109.268.1/.11.
-La versione provvisoria e consolidata del testo dei regolamenti n. 1408/71 e n. 574/72,
-con le modifiche introdotte dal regolamento (CE) n. 307/1999 del Consiglio, è ottenibile
-presso l’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa tuttavia fede
-unicamente il testo pubblicato nella Gazzetta ufficiale delle CE.
+di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
+sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
+spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
+circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
 
 39
 
 832.20
-b.
 
 Assicurazione contro gli infortuni
 
-l’Accordo del 21 giugno 2001167 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio, il suo allegato O, l’appendice 2 dell’allegato O e i regolamenti n. 1408/71 e n. 574/72 nella loro
-versione aggiornata168.
+b.167 la Convenzione del 4 gennaio 1960168 istitutiva dell’Associazione europea
+di libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
+2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
+
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
 
 Titolo undicesimo:169 Disposizioni finali
 Capitolo 1: Abrogazione e modificazione di disposizioni legali
@@ -2611,23 +2610,13 @@ Modificazioni
 Le modificazioni del diritto federale sinora in vigore sono date nell’allegato, parte
 integrante della presente legge.
 
-Capitolo 2: Disposizioni transitorie e entrata in vigore
-Art. 118
-
-Disposizioni transitorie
-
-1 Le prestazioni assicurative per infortuni anteriori all’entrata in vigore della presen-
-
-te legge e per malattie professionali insorte prima di questa data sono effettuate
-secondo il diritto precedente.
-
 167
 168
 169
 170
 
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl - RS 171.10).
 RS 0.632.31
-RS 0.831.106.1/.11 non ancora pubblicato nella RU.
 Originario titolo decimo.
 [CS 8 273; CS 2 193 in fine n.. II art. 6 n.. 2 disp. fin. e trans. tit. X; RU 1959 876,
 1964 981, 1968 65, 1977 2249 n. I 611, 1982 196 2184 art. 114, 1990 1091,
@@ -2642,6 +2631,15 @@ n. 1]. Vedi ora la LF del 18 mar. 1994 sull’assicurazione malattie (RS 832.10)
 
 LF
 
+Capitolo 2: Disposizioni transitorie e entrata in vigore
+Art. 118
+
+Disposizioni transitorie
+
+1 Le prestazioni assicurative per infortuni anteriori all’entrata in vigore della presen-
+
+te legge e per malattie professionali insorte prima di questa data sono effettuate
+secondo il diritto precedente.
 2 Tuttavia,
 
 per i casi previsti al capoverso 1, sono applicabili agli assicurati
@@ -2692,15 +2690,6 @@ nuovo diritto se la pretesa insorge dopo l’entrata in vigore della modifica de
 5 Se la pretesa è insorta prima dell’entrata in vigore della modifica del 15 dicembre
 2000, la rendita d’invalidità è concessa secondo il diritto previgente.176
 
-Art. 119
-
-Contratti d’assicurazione
-
-I contratti in materia d’assicurazione contro gli infortuni dei lavoratori decadono, per
-quanto riguarda i rischi coperti dall’assicurazione obbligatoria contro gli infortuni,
-all’entrata in vigore della presente legge. I premi pagati anticipatamente oltre tale
-data devono essere restituiti. Sono riservati i diritti relativi a infortuni occorsi prima.
-
 173
 174
 175
@@ -2715,6 +2704,16 @@ Introdotto dal n. I del DF del 9 ott. 1998, in vigore dal 1° gen. 1999
 41
 
 832.20
+Art. 119
+
+Assicurazione contro gli infortuni
+
+Contratti d’assicurazione
+
+I contratti in materia d’assicurazione contro gli infortuni dei lavoratori decadono, per
+quanto riguarda i rischi coperti dall’assicurazione obbligatoria contro gli infortuni,
+all’entrata in vigore della presente legge. I premi pagati anticipatamente oltre tale
+data devono essere restituiti. Sono riservati i diritti relativi a infortuni occorsi prima.
 Art. 120
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
@@ -2740,8 +2739,6 @@ Art. 109 cpv.: 1° ottobre 1982
 42
 
 Art. 1 dell’O del 20 set. 1982 (RS 832.201).
-
-Assicurazione contro gli infortuni
 
 832.20
 

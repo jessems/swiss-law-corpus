@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA)"
 short: "LAA"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20060101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-accidents
 832.20
 
 (LAA)
-du 20 mars 1981 (Etat le 6 décembre 2005)
+du 20 mars 1981 (Etat le 28 mars 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 34bis de la constitution1;2
@@ -1296,8 +1296,7 @@ seize représentants des travailleurs assurés auprès de la CNA,
 
 –
 
-seize représentants des employeurs qui occupent des travailleurs assurés
-auprès de la CNA,
+seize représentants des employeurs qui occupent des travailleurs assurés auprès de la CNA,
 
 –
 
@@ -1456,8 +1455,7 @@ des maladies professionnelles (art. 9, al. 1);
 
 g.
 
-entreprises de communications et de transports et entreprises qui sont en
-relation directe avec l’industrie des transports;
+entreprises de communications et de transports et entreprises qui sont en relation directe avec l’industrie des transports;
 
 h.
 
@@ -1619,8 +1617,7 @@ dans la présente loi aux personnes assurées à titre obligatoire ou facultatif
 2 Les caisses-maladie peuvent pratiquer l’assurance du traitement médical, y compris
 
 les dommages matériels, les frais de voyage, de transport et de secours ainsi que
-l’assurance d’une indemnité journalière. Elles sont tenues de passer un accord
-réglant leur collaboration avec l’assureur qui alloue les autres prestations d’assurance.94
+l’assurance d’une indemnité journalière. Elles sont tenues de passer un accord réglant leur collaboration avec l’assureur qui alloue les autres prestations d’assurance.94
 Art. 7195
 
 Exemption d’impôts limitée
@@ -1785,10 +1782,9 @@ Tâches de la Confédération
 1 Les autorités de surveillance (art. 76 LPGA102) veillent à une application uniforme
 
 du droit. A cet effet, elles peuvent demander des renseignements aux assureurs. Elles
-prennent les mesures nécessaires pour remédier aux manquements et veillent
-notamment à ce que les statistiques soient établies de manière uniforme afin de
-pouvoir être utilisées en particulier pour l’établissement de bases actuarielles, pour le
-calcul des primes et pour la prévention des accidents et des maladies professionnelles. 103
+prennent les mesures nécessaires pour remédier aux manquements et veillent notamment à ce que les statistiques soient établies de manière uniforme afin de pouvoir
+être utilisées en particulier pour l’établissement de bases actuarielles, pour le calcul
+des primes et pour la prévention des accidents et des maladies professionnelles. 103
 2 Les assureurs désignés à l’art. 68 peuvent être privés du droit de pratiquer l’as-
 
 surance-accidents obligatoire s’ils ont gravement manqué aux prescriptions légales.
@@ -1796,6 +1792,7 @@ surance-accidents obligatoire s’ils ont gravement manqué aux prescriptions l�
 
 CC104).
 4 Les dispositions spéciales sur la surveillance des assureurs sont réservées.
+
 100
 101
 
@@ -2049,8 +2046,7 @@ système de répartition des capitaux de couverture en veillant à ce que les r�
 mathématiques suffisent à couvrir tous les droits à des rentes qui découleront d’accidents déjà survenus.
 3 Les allocations de renchérissement sont financées par les excédents d’intérêts et,
 
-dans la mesure où ceux-ci ne suffisent pas, selon le système de répartition des
-dépenses.
+dans la mesure où ceux-ci ne suffisent pas, selon le système de répartition des dépenses.
 4 Pour compenser les fluctuations des résultats d’exploitation, des réserves doivent
 
 être constituées. Le Conseil fédéral édicte des directives à cet effet.
@@ -2288,8 +2284,7 @@ al. 2, LPGA, l’obligation de les communiquer résulte d’une loi fédérale;
 c.
 
 aux autorités compétentes en matière d’impôt à la source, conformément aux
-art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral
-direct119 et aux dispositions cantonales correspondantes;
+art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct119 et aux dispositions cantonales correspondantes;
 
 d.
 
@@ -2325,8 +2320,7 @@ i.
 dans des cas d’espèce et sur demande écrite et motivée:
 1. aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur
 sont nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou prévenir des versements indus;
-2. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un
-litige relevant du droit de la famille ou des successions;
+2. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un litige relevant du droit de la famille ou des successions;
 3. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles
 leur sont nécessaires pour établir les faits en cas de crime ou de délit;
 
@@ -2559,8 +2553,7 @@ la compétence de la CNA d’assurer les travailleurs d’une entreprise;
 
 b.
 
-le classement des entreprises et des assurés dans les classes et degrés des
-tarifs de primes;
+le classement des entreprises et des assurés dans les classes et degrés des tarifs de primes;
 
 c.150 les mesures destinées à prévenir les accidents et maladies professionnels, en
 dérogation à l’art. 58, al. 1, LPGA151.
@@ -2668,10 +2661,28 @@ Titre 10157
 Relation avec le droit européen
 
 Art. 115a158
-Sont également applicables aux personnes visées à l’art. 2 du Règlement
+1 Sont
+
+également applicables aux personnes visées à l’art. 2 du règlement
 no 1408/71159 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement
 tant qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+a.
 
+l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+d’autre part, la Communauté européenne et ses Etats membres sur la libre
+circulation des personnes (accord sur la libre circulation des personnes)160
+dans la version du protocole du 26 octobre 2004 relatif à l’extension de
+l’accord sur la libre circulation des personnes aux nouveaux Etats membres
+de la CE161, son annexe II et les règlements nos 1408/71 et 574/72162 dans
+leur version adaptée;
+
+b.163 la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange164 dans la version de l’Accord du 21 juin 2001 amendant la
+Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements nos
+1408/71 et 574/72 dans leur version adaptée.
+2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
+
+de la Communauté européenne» figurent dans la présente loi, elles désignent les
+Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 156
 157
 
@@ -2681,7 +2692,6 @@ tant qu’elles sont comprises dans le champ d’application matériel de la pr�
 
 160
 161
-
 162
 
 163
@@ -2689,45 +2699,31 @@ tant qu’elles sont comprises dans le champ d’application matériel de la pr�
 
 40
 
-a.
-
-l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
-d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes160, son annexe II et les Règlements nos 1408/71 et
-574/72161 dans leur version adaptée162;
-
-b.
-
-l’Accord du 21 juin 2001 amendant la Convention instituant l’Association
-européenne de libre-échange163, son annexe O, l’appendice 2 de l’annexe O
-et les Règlements nos 1408/71 et 574/72 dans leur version adaptée164.
-
 Abrogés par le ch. 12 de l’annexe à la LF du 6 oct. 2000 sur la partie générale du droit des
 assurances sociales (RS 830.1).
 Introduit par le ch. I 10 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
 la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
 des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Nouvelle teneur selon le ch. I 9 de la LF du 14 déc. 2001 relative aux dispositions
-concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant
-l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685 700; FF 2001 4729).
-Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés et à leur famille qui se déplacent à
-l’intérieur de la Communauté (JO no L 149 du 5 juillet 1971) (codifié par le Règlement
-(CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du 30 janv. 1997);
-modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
-(JO no L 38 du 12 fév. 1999).
+Nouvelle teneur selon l’art. 2 ch. 12 de l’AF du 17 déc. 2004 portant approbation et mise
+en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
+la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures
+d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
+1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
+membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
+version en vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.1) et la Convention AELE révisée.
 RS 0.142.112.681
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
-Règlement (CEE) 1408/71 (JO no L 74 du 27 mars 1972) (également codifié par le
-Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du
-30 janv. 1997); modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil,
-du 8 fév. 1999 (JO no L 38 du 12 fév. 1999).
-RS 0.831.109.268.1/.11. Une version consolidée provisoire des Règlements (CEE)
-nos 1408/71 et 574/72, y compris les modifications introduites par le Règlement (CE)
-no 307/1999 du Conseil, peut être obtenue à l’Office fédéral desassurances sociales,
-3003 Berne. Seule fait foi la version publiée dans le Journal Officiel des CE.
+RO RO 2006 995
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
+d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
+sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
+famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
+vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.11) et la Convention AELE révisée.
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
 RS 0.632.31
-RS 0.831.106.1/.11 pas encore publiés au RO.
 
 832.20
 
