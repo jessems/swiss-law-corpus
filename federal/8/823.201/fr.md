@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/232"
 title: "Ordonnance du 21 mai 2003 sur les travailleurs détachés en Suisse (Odét)"
 short: "Odét"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20050101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/232/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-232-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les travailleurs détachés en Suisse
 823.201
 
 (Odét)
-du 21 mai 2003 (Etat le 7 décembre 2004)
+du 21 mai 2003 (Etat le 28 mars 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 2, 4, 6, 7, 9, 14 et 15 de la loi fédérale du 8 octobre 1999
@@ -152,8 +152,7 @@ Construction, génie civil et second oeuvre
 
 Par prestations de service relevant des secteurs de la construction et du génie civil,
 ainsi que du second œuvre, on entend toutes les activités qui visent la réalisation, la
-remise en état, l’entretien, la modification ou l’élimination de constructions, et
-notamment les travaux suivants:
+remise en état, l’entretien, la modification ou l’élimination de constructions, et notamment les travaux suivants:
 
 2
 
@@ -206,19 +205,19 @@ Section 2
 
 Procédure d’annonce
 
-Art. 6
+Art. 63
 
 Annonce
 
 1 La procédure d’annonce prévue à l’art. 6 de la loi est obligatoire pour tous les tra-
 
-vaux d’une durée supérieure à huit jours.
+vaux d’une durée supérieure à huit jours par année civile.
 2 Elle est également obligatoire pour tous les travaux, quelle qu’en soit la durée si
 
 ces travaux relèvent:
 a.
 
-de la construction, du génie civil et du second œuvre;
+de la construction, du génie civil et du second oeuvre;
 
 b.
 
@@ -230,16 +229,23 @@ du nettoyage industriel ou domestique;
 
 d.
 
-du secteur de la surveillance et de la sécurité.
+du secteur de la surveillance et de la sécurité;
 
-3 L’annonce visée doit être faite au moyen d’un formulaire officiel au plus tard une
+e.
 
-semaine avant le début prévu des travaux en Suisse.
-4 Exceptionnellement et dans les cas d’urgence tels que le dépannage, un accident,
+du commerce itinérant selon l’art. 2, al. 1, let. a et b, de la loi fédérale du
+23 mars 2001 sur le commerce itinérant4.
 
-une catastrophe naturelle ou un autre événement non prévisible, l’annonce pourra
-intervenir au plus tard le jour du début des travaux.
-5 L’annonce portera sur:
+3 Exceptionnellement et dans les cas d’urgence tels que le dépannage, un accident,
+
+une catastrophe naturelle ou un autre événement non prévisible, le travail pourra débuter avant l’expiration du délai de huit jours visé à l’art. 6, al. 3, de la loi, mais au
+plus tôt le jour de l’annonce.
+4 L’annonce doit être faite au moyen d’un formulaire officiel. Elle porte en particu-
+
+lier sur:
+
+3
+4
 
 a.
 
@@ -251,9 +257,20 @@ b.
 
 la date du début des travaux et leur durée prévisible;
 
+Nouvelle teneur selon le ch. I de l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+RS 943.1
+
+3
+
+823.201
+
+Marché du travail et possibilité de travail
+
 c.
 
-le genre des travaux à exécuter;
+le genre des travaux à exécuter, l’activité exercée en Suisse et la fonction des
+travailleurs;
 
 d.
 
@@ -264,24 +281,16 @@ e.
 les nom, prénoms et adresse en Suisse ou à l’étranger de la personne de
 contact qui doit être désignée par l’employeur.
 
-3
+5 Pour les travailleurs détachés non-ressortissants d’un pays de la Communauté eu-
 
-823.201
-
-Marché du travail et possibilité de travail
-
-6 Pour
-
-les travailleurs détachés non-ressortissants d’un pays de la Communauté
-européenne ou de l’AELE, l’annonce mentionnera également leur statut de séjour
-dans le pays de provenance.
-
-7 A la demande de l’employeur, l’autorité confirme la réception de l’annonce. La
+ropéenne ou de l’AELE, l’annonce mentionnera également leur statut de séjour dans
+le pays de provenance.
+6 A la demande de l’employeur, l’autorité confirme la réception de l’annonce. La
 
 confirmation est soumise à émolument.
-8 L’art. 19 de l’ordonnance du 23 novembre 1994 sur le Registre central des étran-
+7 L’art. 19 de l’ordonnance du 23 novembre 1994 sur le Registre central des étran-
 
-gers3 est applicable.
+gers5 est applicable.
 Art. 7
 
 Exceptions à l’annonce obligatoire
@@ -297,8 +306,12 @@ Section 3
 Preuve du versement des contributions sociales à l’étranger
 Art. 8
 Les organes de contrôle peuvent exiger de l’employeur étranger qu’il prouve par un
-document qu’il a effectivement versé des contributions sociales à l’étranger en
-faveur de ses travailleurs:
+document qu’il a effectivement versé des contributions sociales à l’étranger en faveur de ses travailleurs:
+
+5
+
+4
+
 a.
 
 si un contrôle au sens de l’art. 7 de la loi a établi que l’employeur n’a pas
@@ -314,28 +327,35 @@ c.
 si d’autres éléments amènent l’autorité à douter que l’employeur ait respecté
 la loi.
 
-Chapitre 2
-
-Financement des commissions paritaires
-
-Art. 9
-1 Les partenaires sociaux parties à une convention collective de travail (CCT) décla-
-
-rée de force obligatoire ont droit à l’indemnisation des frais qu’entraîne pour eux
-l’application de la loi en sus de l’exécution habituelle de la CCT.
-2 L’indemnité est prise en charge par la Confédération s’il s’agit d’une déclaration
-de force obligatoire prononcée par la Confédération et par le canton qui a rendu la
-décision s’il s’agit d’une déclaration de force obligatoire cantonale.
-3
-
-4
-
 RS 142.215
 
 Travailleurs détachés - O
 
+Chapitre 2
+
+Financement des commissions paritaires6
+
+Art. 8a7
+
+Contributions aux frais de contrôle et d’exécution
+
 823.201
 
+Les employeurs étrangers qui détachent des travailleurs en Suisse sont également
+redevables des contributions aux frais de contrôle et d’exécution imposées aux employeurs et aux travailleurs par les conventions collectives de travail déclarées de
+force obligatoire (CCT). Ils s’acquitteront envers les organes paritaires institués par
+la CCT de la totalité des contributions dues par les employeurs et par les travailleurs.
+Art. 9
+
+Indemnisation des partenaires sociaux8
+
+1 Les partenaires sociaux parties à une CCT déclarée de force obligatoire ont droit à
+
+l’indemnisation des frais qu’entraîne pour eux l’application de la loi en sus de
+l’exécution habituelle de la CCT.9
+2 L’indemnité est prise en charge par la Confédération s’il s’agit d’une déclaration
+de force obligatoire prononcée par la Confédération et par le canton qui a rendu la
+décision s’il s’agit d’une déclaration de force obligatoire cantonale.
 3 Le montant et les modalités du droit à l’indemnité sont fixés respectivement par la
 
 Direction du travail du Secrétariat d’Etat à l’économie ou par l’autorité désignée à
@@ -352,20 +372,37 @@ Art. 10
 Nomination
 
 La Confédération et les cantons désignent les représentants des partenaires sociaux
-au sein des commissions tripartites parmi les personnes proposées par les associations représentatives des employeurs et des travailleurs, pour autant que ces dernières aient fait usage de leur droit de faire des propositions (360b, al. 2, CO4).
+au sein des commissions tripartites parmi les personnes proposées par les associations représentatives des employeurs et des travailleurs, pour autant que ces dernières aient fait usage de leur droit de faire des propositions (360b, al. 2, CO10).
 Art. 11
 
 Tâches des commissions tripartites
 
 1 Les commissions tripartites doivent au moins:
 
-4
-5
-6
-
 a.
 
+6
+7
+8
+9
+10
+
 évaluer la documentation, les informations et les statistiques existantes relatives aux salaires et à la durée du travail;
+
+Anciennement avant l'art. 9.
+Introduit par le ch. I de l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+Introduit par le ch. I de l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+Nouvelle teneur selon le ch. I de l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+RS 220
+
+5
+
+823.201
+
+Marché du travail et possibilité de travail
 
 b.
 
@@ -377,8 +414,8 @@ canton;
 c.
 
 observer le marché du travail et constater les abus au sens des art. 360a,
-al. 1, et 360b, al. 3, CO5 et de l’art. 1a de la loi fédérale du 28 septembre
-1956 permettant d’étendre le champ d’application de la convention collective de travail6;
+al. 1, et 360b, al. 3, CO11 et de l’art. 1a de la loi fédérale du 28 septembre
+1956 permettant d’étendre le champ d’application de la convention collective de travail12;
 
 d.
 
@@ -403,16 +440,7 @@ h.
 
 dénoncer les infractions, conformément à l’art. 9, al. 1, de la loi;
 
-RS 220
-RS 220
-RS 221.215.311
-
-5
-
-823.201
 i.
-
-Marché du travail et possibilité de travail
 
 examiner les possibilités d’abus ou d’infraction, tels les faux indépendants,
 les séjours inférieurs à trois mois, etc.;
@@ -446,6 +474,18 @@ les informations et documents nécessaires à leur activité.
 2 La Confédération favorise ces échanges par des moyens appropriés, notamment en
 
 fournissant le matériel nécessaire et en créant les plates-formes d’échanges adéquates.
+11
+12
+
+6
+
+RS 220
+RS 221.215.311
+
+Travailleurs détachés - O
+
+823.201
+
 3 La Confédération assure la formation initiale et la formation continue des membres
 
 des commissions tripartites et des commissions paritaires concernées.
@@ -474,13 +514,9 @@ Commission tripartite fédérale
 1 La Confédération supporte les frais découlant du fonctionnement de la commission
 
 tripartite fédérale.
-2 La Confédération met à la disposition de la commission tripartite fédérale les
+2 La Confédération met à la disposition de la commission tripartite fédérale les lo-
 
-locaux, le personnel et le matériel nécessaires à son activité.
-
-6
-
-Travailleurs détachés - O
+caux, le personnel et le matériel nécessaires à son activité.
 
 Section 3
 
@@ -490,21 +526,169 @@ Art. 16
 
 Organisation
 
-823.201
-
 1 Le Conseil fédéral nomme au début de chaque période législative les membres de
 
 la commission tripartite fédérale.
-2 La commission tripartite fédérale se compose de 18 membres, à savoir de six
+2 La commission tripartite fédérale se compose de 18 membres, à savoir de six re-
 
-représentants des associations de travailleurs, de six représentants des associations
-d’employeurs ainsi que de quatre représentants de la Confédération et de deux
-représentants des cantons.
+présentants des associations de travailleurs, de six représentants des associations
+d’employeurs ainsi que de quatre représentants de la Confédération et de deux représentants des cantons.
 3 La commission tripartite fédérale est placée sous la présidence d’un membre de la
 
-Direction du travail du Secrétariat d’Etat à l’économie, laquelle assure aussi le
-secrétariat. Elle se constitue au surplus elle-même. Elle édicte un règlement qui fixe
-les détails de son organisation et notamment ses compétences, celles des sous-commissions, des membres et de la présidence. Elle soumet son règlement à l’approbation du Département de l’économie.
+Direction du travail du Secrétariat d’Etat à l’économie, laquelle assure aussi le secrétariat. Elle se constitue au surplus elle-même. Elle édicte un règlement qui fixe les
+détails de son organisation et notamment ses compétences, celles des sous-commissions, des membres et de la présidence. Elle soumet son règlement à l’approbation du Département de l’économie.
+
+7
+
+823.201
+
+Marché du travail et possibilité de travail
+
+Section 413
+
+Inspecteurs
+
+Art. 16a
+
+Volume de l’activité d’inspection
+
+Le volume de l’activité d’inspection visé à l’art. 7a de la loi est déterminé en fonction des éléments suivants:
+a.
+
+nombre de places de travail sur le marché du travail cantonal;
+
+b.
+
+part de main-d’œuvre étrangère présente sur ce marché;
+
+c.
+
+branches qui constituent le marché cantonal du travail et leur soumission
+éventuelle à une CCT déclarée de force obligatoire;
+
+d.
+
+dispersion géographique des entreprises;
+
+e.
+
+relations transfrontalières;
+
+f.
+
+collaboration mise en place entre le canton et les partenaires sociaux dans le
+but de procéder à l’exécution commune de la loi et à l’observation du marché du travail au sens de l’art. 360b, al. 3, CO14;
+
+g.
+
+collaboration mise en place au sein du canton entre différentes autorités.
+
+Art. 16b
+
+Accord de prestations
+
+1 L’accord
+
+de prestations est passé entre le Département fédéral de l’économie
+(DFE) et chaque canton en vertu de l’art. 7a, al. 3, de la loi.
+
+2 L’accord de prestations précise en particulier:
+
+a.
+
+le volume de l’activité de l’inspection;
+
+b.
+
+le financement par la Confédération;
+
+c.
+
+la mise en œuvre des objectifs de l’exécution de la loi;
+
+d.
+
+les conditions cadres applicables aux organes d’exécution;
+
+e.
+
+l’obligation de faire rapport;
+
+f.
+
+la durée de l’accord et les règles de dénonciation.
+
+3 Les accords de prestations peuvent par ailleurs définir des indicateurs de résultats
+
+pour l’évaluation de la performance et des résultats.
+Art. 16c
+
+Tâches de l’inspection
+
+Les activités de l’inspection portent sur les tâches suivantes:
+
+13
+14
+
+8
+
+a.
+
+vérification des annonces reçues;
+
+b.
+
+transmission des annonces;
+
+Introduite par le ch. I de l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+RS 220
+
+Travailleurs détachés - O
+
+823.201
+
+c.
+
+demande de documents nécessaires à l’activité de contrôle, analyse et traitement de ces documents;
+
+d.
+
+contrôle des conditions de travail sur les lieux de travail des employés ou
+dans les locaux administratifs de leurs employeurs;
+
+e.
+
+contrôle des livres de salaires;
+
+f.
+
+instruction des cas douteux, notamment:
+1. recherche de documents complémentaires,
+2. contacts avec les employeurs, avec les institutions suisses ou étrangères
+d’assurances sociales et avec d’autres autorités;
+
+g.
+
+évaluation des résultats des contrôles;
+
+h.
+
+préparation des décisions à l’intention des autorités compétentes.
+
+Art. 16d
+
+Financement de l’activité d’inspection
+
+1 La Confédération prend en charge 50 % de l’ensemble des charges salariales des
+
+activités d’inspection prévues par l’accord de prestations que supporte le canton
+pour l’accomplissement des tâches prévues à l’art. 16c, y compris la part patronale
+des contributions aux assurances sociales. Les frais d’équipement et d’infrastructure
+ne sont en revanche pas pris en compte.
+2 L’al. 1 s’applique également lorsqu’une collaboration entre les autorités cantonales
+
+et les partenaires sociaux a été fixée.
 
 Chapitre 4
 
@@ -516,39 +700,54 @@ Art. 17
 tion du travail du Secrétariat d’Etat à l’économie.
 2 L’autorité fédérale compétente pour connaître des litiges découlant de l’exécution
 
-de contrôles par la commission tripartite au sens de l’art. 360b, al. 5, CO7 est la
+de contrôles par la commission tripartite au sens de l’art. 360b, al. 5, CO15 est la
 Commission de recours du Département fédéral de l’économie.
+Art. 17a16
+
+Liste des employeurs sanctionnés
+
+1 Le Secrétariat d’Etat à l’économie tient à jour une liste, accessible par une procé-
+
+dure d’appel de données, des employeurs qui ont fait l’objet des sanctions suivantes:
+a.
+
+amendes;
+
+b.
+
+interdiction temporaire d’offrir leurs services en Suisse.
+
+2 Les sanctions sont biffées de la liste cinq ans après leur prononcé.
+15
+16
+
+RS 220
+Introduit par le ch. I de l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+(RO 2006 965).
+
+9
+
+823.201
 
 Chapitre 5
 Section 1
+
+Marché du travail et possibilité de travail
 
 Dispositions finales
 Modification du droit en vigueur
 
 Art. 18
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers8
+1. Ordonnance du 23 novembre 1994 sur le Registre central des étrangers17
 Art. 2, al. 1, let. e
 ...
-
-7
-8
-
-RS 220
-RS 142.215. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-
-7
-
-823.201
-
-Marché du travail et possibilité de travail
-
 Art. 4, al. 1, let. m
 ...
 Art. 7, al. 2, let. h
 ...
 2. Ordonnance du 20 mai 1987 sur les taxes perçues en application de la loi
-fédérale sur le séjour et l’établissement des étrangers (Tarif des taxes LSEE)9
+fédérale sur le séjour et l’établissement des étrangers (Tarif des taxes LSEE)18
 Art. 12, al. 1, let. n
 ...
 
@@ -560,16 +759,18 @@ Art. 19
 1 La présente ordonnance entre en vigueur, sous réserve de l’al. 2, le 1er juin 2003.
 2 Les art. 1 à 9, 17 et 18 entrent en vigueur le 1er juin 2004.
 
-9
+17
+18
 
-8
+10
 
+RS 142.215. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
 RS 142.241. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 
 Travailleurs détachés - O
 
 823.201
-Annexe10
+Annexe19
 (art. 3, al. 3)
 
 Liste des abréviations
@@ -609,8 +810,7 @@ contrôle à la frontière et de la procédure en matière d’octroi de visas
 Consulter. Traiter: limité aux personnes sanctionnées d’une mesure
 d’éloignement
 Consulter. Traiter: limité aux données personnelles nécessaires à
-l’impression des livrets pour les requérants d’asile, les étrangers
-admis provisoirement et les personnes à protéger ainsi qu’à la
+l’impression des livrets pour les requérants d’asile, les étrangers admis provisoirement et les personnes à protéger ainsi qu’à la
 procédure en matière d’octroi de visas relevant du droit d’asile
 Traiter: limité à la procédure en matière d’octroi de visas
 Pas d’accès
@@ -626,7 +826,7 @@ OCT:
 ODM:
 – I:
 – II:
-10
+19
 
 Centrale de compensation et caisse suisse de compensation
 (AVS/AI)
@@ -644,7 +844,7 @@ Collaborateurs spécialisés domaine des étrangers
 Nouvelle teneur selon le ch. 13 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4813).
 
-9
+11
 
 823.201
 – III:
@@ -660,7 +860,7 @@ RSE:
 SEN Berne:
 SR/DFJP:
 
-10
+12
 
 Marché du travail et possibilité de travail
 
@@ -682,7 +882,7 @@ Police cantonale de Berne, Service des étrangers et des
 naturalisations du canton de Berne
 Service des recours du DFJP
 
-11
+13
 
 *
 
@@ -886,8 +1086,7 @@ Nationalité
 *
 Pays de provenance
 Lieu de provenance
-Statut dans le pays de
-provenance
+Statut dans le pays de provenance
 Nationalité du conjoint
 *
 Lieu de naissance
@@ -1164,7 +1363,7 @@ COM
 
 823.201
 
-12
+14
 
 *
 
@@ -1537,7 +1736,7 @@ COM
 
 823.201
 
-13
+15
 
 *
 
@@ -1954,7 +2153,7 @@ COM
 
 823.201
 
-14
+16
 
 *
 
@@ -2346,7 +2545,7 @@ B
 *
 *
 
-15
+17
 
 *
 
@@ -2690,7 +2889,7 @@ COM
 
 823.201
 
-16
+18
 
 *
 
@@ -3047,7 +3246,7 @@ Prise et cessation d’emploi
 Pays de travail
 Activité lucrative secondaire
 
-17
+19
 
 A
 A
@@ -3288,7 +3487,7 @@ COM
 
 823.201
 
-18
+20
 
 9. Mesures de renvoi et
 d’éloignement
@@ -3618,7 +3817,7 @@ COM
 
 823.201
 
-19
+21
 
 *
 
@@ -3971,7 +4170,7 @@ COM
 
 823.201
 
-20
+22
 
 *
 
@@ -4321,7 +4520,7 @@ B
 B
 B
 
-21
+23
 
 *
 
@@ -4556,7 +4755,7 @@ COM
 
 823.201
 
-22
+24
 
 **
 
@@ -4739,8 +4938,7 @@ Numéro de référence de la
 commune
 Emplacement du dossier
 (lieu/date/du … au …)
-Collaborateur spécialisé
-chargé du dossier
+Collaborateur spécialisé chargé du dossier
 Catégorie du document
 **
 Désignation du dossier
@@ -4914,7 +5112,7 @@ COM
 
 823.201
 
-23
+25
 
 **
 
@@ -5064,6 +5262,6 @@ COM
 
 823.201
 
-24
+26
 
 Marché du travail et possibilité de travail
