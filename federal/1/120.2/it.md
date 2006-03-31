@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/284"
 title: "Ordinanza del 27 giugno 2001 sulle misure per la salvaguardia della sicurezza interna (OMSI)"
 short: "OMSI"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20060101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/284/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-284-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulle misure per la salvaguardia della sicurezza interna
 (OMSI)
-del 27 giugno 2001 (Stato 20 dicembre 2005)
+del 27 giugno 2001 (Stato 28 marzo 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 2, 11 capoverso 1, 17 capoverso 1, 26 capoverso 3 e 30
@@ -563,10 +563,12 @@ Scambio internazionale d’informazioni
 colo 17 capoverso 3 della legge.
 2 In singoli casi esso può scambiare direttamente dati personali con autorità estere
 
-mediante installazioni di trasmissione comuni.
+mediante installazioni di trasmissione comuni. Può in particolare trasmettere dati
+personali all’Ufficio europeo di polizia (Europol) ai fini della cooperazione prevista
+dall’Accordo del 24 settembre 20046 tra la Confederazione Svizzera e l’Ufficio
+europeo di polizia.7
 3 Per quanto concerne i rapporti con le autorità preposte al perseguimento penale,
-
-esso deve osservare i principi della legge federale del 20 marzo 19816 sull’assistenza
+esso deve osservare i principi della legge federale del 20 marzo 19818 sull’assistenza
 internazionale in materia penale. Per il resto il capoverso 2 si applica per analogia.
 4 In
 
@@ -578,7 +580,7 @@ sull’utilizzazione che ne è stata fatta.
 
 5 La comunicazione, il suo destinatario, l’oggetto e il motivo sono registrati.
 
-Art. 20a7
+Art. 20a9
 
 Protezione delle fonti
 
@@ -591,12 +593,13 @@ rilievo in materia di protezione dello Stato, gli organi di sicurezza con cui il
 collabora nonché l’esplorazione radio.
 3 La protezione delle fonti è adeguata alle esigenze in materia di protezione. Le fonti
 
-d’informazione particolarmente degne di protezione, quali le persone che trasmettono informazioni di rilievo in materia di protezione dello Stato, vanno protette integralmente per quanto riguarda l’identità, l’ubicazione, l’infrastruttura, gli accessi e
-gli incarichi.
-
-6
+d’informazione particolarmente degne di protezione, quali le persone che trasmettono informazioni di rilievo in materia di protezione dello Stato, vanno protette inte6
 7
+8
+9
 
+RS 0.360.268.2
+Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 919).
 RS 351.1
 Introdotto dal n. I dell’O del 2 dic. 2005 (RU 2005 5601).
 
@@ -606,6 +609,8 @@ Introdotto dal n. I dell’O del 2 dic. 2005 (RU 2005 5601).
 
 Sicurezza della Confederazione
 
+gralmente per quanto riguarda l’identità, l’ubicazione, l’infrastruttura, gli accessi e
+gli incarichi.
 4 Oltre alle fonti informative, vanno protetti la natura e l’intensità dei rapporti con le
 stesse, i mezzi di collegamento impiegati, i metodi, i mezzi e i risultati della raccolta
 di informazioni, nonché le persone di contatto.
@@ -654,7 +659,7 @@ La presente ordinanza entra in vigore il 1° agosto 2001.
 
 Misure per la salvaguardia della sicurezza interna - O
 
-Allegato 18
+Allegato 110
 (art. 8 cpv. 2 lett. c)
 
 Elenco dei fatti e delle constatazioni che le autorità federali
@@ -677,28 +682,28 @@ svizzeri all’estero nonché ad atti di violenza perpetrati sempreché presenti
 – istanze di accreditamento o di rilascio di diritti di presenza in Svizzera
 di cittadini di Stati esteri o di membri delle organizzazioni internazionali,
 – richieste del visto che devono essere sottoposte per parere al SAP conformemente all’articolo 25 capoverso 2 lettera a dell’ordinanza del
-14 gennaio 19989 concernente l’entrata e la notificazione degli stranieri.
+14 gennaio 199811 concernente l’entrata e la notificazione degli stranieri.
 
 3.
 
 Dipartimento federale dell’interno
 Ufficio federale della sanità pubblica
-– infrazioni contro la legge del 22 marzo 199110 sulla radioprotezione con
+– infrazioni contro la legge del 22 marzo 199112 sulla radioprotezione con
 un potenziale di messa in pericolo a livello nazionale.
 
 4.
 
-8
-9
 10
 11
+12
+13
 
 Dipartimento federale di giustizia e polizia
 a. Ufficio federale di giustizia
 – segnalazioni internazionali, arresti, estradizioni di presunti autori
 di crimini in stretto rapporto con la sicurezza.
 b. Ufficio federale della migrazione:
-– domande di naturalizzazione per parere conformemente all’articolo 14 lettera d della legge del 29 settembre 195211 sulla cittadinanza,
+– domande di naturalizzazione per parere conformemente all’articolo 14 lettera d della legge del 29 settembre 195213 sulla cittadinanza,
 
 Aggiornato giusta il n. 1 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4813).
@@ -719,27 +724,27 @@ c.
 d.
 5.
 
-12
-13
 14
 15
+16
+17
 
 12
 
 richieste da sottoporre per parere all’Ufficio federale di polizia
 conformemente all’articolo 25 capoverso 2 lettera b dell’ordinanza
-del 14 gennaio 199812 concernente l’entrata e la notificazione degli
+del 14 gennaio 199814 concernente l’entrata e la notificazione degli
 stranieri,
 – rapporti concernenti la migrazione e il fenomeno dei passatori,
 – informazioni su sviluppi che possono essere rilevanti per la sicurezza interna ed esterna della Svizzera,
 – rapporti concernenti Paesi e situazioni nonché valutazioni della
 situazione, e
 – domande d’asilo per parere giusta gli articoli 53 e 73 della legge
-del 26 giugno 199813 sull’asilo, limitato ai Paesi d’origine indicati
+del 26 giugno 199815 sull’asilo, limitato ai Paesi d’origine indicati
 dal SAP;
 Ministero pubblico della Confederazione
 – comunicazione di decisioni penali e di decreti d’abbandono concernenti cause penali il cui perseguimento e giudizio soggiace alla giurisdizione federale o che devono essergli comunicati in applicazione
-dell’ordinanza del 1° dicembre 199914 sulla comunicazione, nella
+dell’ordinanza del 1° dicembre 199916 sulla comunicazione, nella
 misura in cui siano inerenti ai compiti previsti dalla legge,
 – importazione ed esportazione nonché transito illegale di merci che
 soggiacciono alla legislazione sul materiale bellico, sull’energia
@@ -754,7 +759,7 @@ essere rilevanti per la sicurezza interna ed esterna della Svizzera,
 – informazioni e rapporti sulla situazione di minaccia,
 – misure prese nell’ambito della sicurezza AC,
 – informazioni acquisite nell’ambito dell’esecuzione dell’ordinanza
-del 20 gennaio 199915 sui controlli di sicurezza relativi alle persone
+del 20 gennaio 199917 sui controlli di sicurezza relativi alle persone
 e che possono essere rilevanti per la sicurezza interna ed esterna della Svizzera.
 b. Servizio informazioni strategico
 – informazioni stabilite nelle istruzioni comuni del Dipartimento e del
@@ -771,7 +776,7 @@ RS 142.31
 
 Misure per la salvaguardia della sicurezza interna - O
 
-16
+18
 
 120.2
 
@@ -818,7 +823,7 @@ b. Ufficio federale dell’energia
 possono essere rilevanti per la sicurezza interna ed esterna della
 Svizzera,
 – informazioni e rapporti sulla situazione di minaccia,
-– violazioni della legge del 22 marzo 199116 sulla radioprotezione
+– violazioni della legge del 22 marzo 199118 sulla radioprotezione
 nell’ambito degli impianti nucleari,
 – misure prese nell’ambito della sicurezza nucleare.
 
@@ -834,13 +839,13 @@ c.
 
 9.
 
-17
-18
+19
+20
 
 14
 
-Ufficio federale dell’ambiente17
-– incidenti giusta l’ordinanza del 27 febbraio 199118 sulla protezione
+Ufficio federale dell’ambiente19
+– incidenti giusta l’ordinanza del 27 febbraio 199120 sulla protezione
 contro gli incidenti rilevanti con un potenziale di messa in pericolo
 a livello nazionale.
 
@@ -861,7 +866,7 @@ RS 814.012
 
 Misure per la salvaguardia della sicurezza interna - O
 
-Allegato 219
+Allegato 221
 (art. 18 cpv. 1)
 
 Elenco delle autorità e degli uffici ai quali
@@ -869,7 +874,7 @@ possono essere comunicati dati personali
 A sostegno dei relativi scopi e tenendo conto delle pertinenti condizioni, possono
 essere comunicati dati personali alle autorità e agli uffici seguenti:
 
-19
+21
 
 1.
 
@@ -941,7 +946,7 @@ garantire la protezione dei membri del Consiglio federale, del cancelliere della
 12. Servizio informazioni strategico del Dipartimento federale della difesa, della
 protezione della popolazione e dello sport in relazione a informazioni rilevanti in materia di politica della sicurezza sull’estero e sulle fonti straniere.
 13. Centrale nazionale d’allarme in vista di ottenere, analizzare e diffondere le
-informazioni secondo l’ordinanza del 3 dicembre 199020 sulla Centrale
+informazioni secondo l’ordinanza del 3 dicembre 199022 sulla Centrale
 nazionale d’allarme.
 14. Divisione della protezione delle informazioni e delle opere del Dipartimento
 federale della difesa, della protezione della popolazione e dello sport per lo
@@ -952,8 +957,8 @@ un’indagine di polizia giudiziaria.
 – per accertare il soggiorno delle persone;
 – per operare controlli di polizia di frontiera, doganali ed effettuare procedure penali amministrative.
 17. Segretariato di Stato dell’economia (Seco):
-– per l’esecuzione della legge del 13 dicembre 199621 sul materiale bello
-della legge del 13 dicembre 199622 sul controllo dei beni a duplice
+– per l’esecuzione della legge del 13 dicembre 199623 sul materiale bello
+della legge del 13 dicembre 199624 sul controllo dei beni a duplice
 impiego;
 – per adottare misure nel settore del diritto riguardante l’economia esterna;
 – per preparare o attuare un’indagine di polizia giudiziaria.
@@ -961,9 +966,9 @@ impiego;
 19. Ufficio federale dell’agricoltura e Ufficio federale di veterinaria in relazione
 all’esecuzione della legislazione sulla radioprotezione e sulla protezione
 dell’ambiente.
-20
-21
 22
+23
+24
 
 16
 
@@ -989,7 +994,7 @@ sulla radioprotezione e sulla protezione dell’ambiente.
 24 Servizi interni dell’Ufficio:
 – per preparare o attuare indagini di polizia giudiziaria;
 – per il disbrigo di compiti in conformità della legge federale del
-7 ottobre 199423 sugli Uffici centrali di polizia giudiziaria della Confederazione;
+7 ottobre 199425 sugli Uffici centrali di polizia giudiziaria della Confederazione;
 – nel quadro di un affare penale internazionale (INTERPOL);
 – per trattare richieste d’assistenza giudiziaria in materia di polizia;
 – per iscrizioni nel sistema di ricerca informatizzata di polizia RIPOL;
@@ -1000,7 +1005,7 @@ la cui sicurezza potrebbe essere minacciata;
 – per l’attuazione di misure di protezione di oggetti, informazioni e valori
 in Svizzera e all’estero.
 
-23
+25
 
 RS 360
 
