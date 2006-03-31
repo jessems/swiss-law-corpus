@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 13. Dezember 2005)
+vom 25. November 1998 (Stand am 4. April 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -190,9 +190,8 @@ den Ämtern sowie deren weiteren Untergliederungen;
 
 e.
 
-den Behördenkommissionen (ohne die Rekurskommissionen nach den Artikeln 71a–71d des Verwaltungsverfahrensgesetzes vom 20. Dez. 19686 bzw.
-nach der V vom 3. Febr. 19937 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen) sowie anderen administrativ
-zugewiesenen Einheiten;
+den Behördenkommissionen (ohne die Rekurskommissionen nach den Art.
+71a–71d des BG vom 20. Dezember 19686 über das Verwaltungsverfahren VwVG bzw. nach der V vom 3. Febr. 19937 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen) sowie anderen administrativ zugewiesenen Einheiten;
 
 f.
 
@@ -265,7 +264,7 @@ Art. 9–1010
 
 4
 
-Ursprünglich Abs. 4
+Ursprünglich Abs. 4.
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
 Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
@@ -703,9 +702,9 @@ werden. Eine solche Person handelt als Beauftragte der anordnenden Stelle.
 3 Die Untersuchungsorgane können im Rahmen ihres Auftrages Weisungen, aber
 
 keine Verfügungen erlassen.
-4 Die Bestimmungen über den Ausstand nach Artikel 10 des Bundesgesetzes vom
+4 Die Bestimmungen über den Ausstand nach Artikel 10 VwVG21 gelten sinnge-
 
-20. Dezember 196821 über das Verwaltungsverfahren (VwVG) gelten sinngemäss.
+mäss.
 Art. 27e
 
 Untersuchungsauftrag
@@ -1137,8 +1136,8 @@ Schweizerische Heilmittelinstitut vom 28. Sept. 2001 (SR 812.216), Ziff. II der 
 Ziff. 1 der Verordnung ETH-Bereich vom 19. Nov. 2003 (SR 414.110.3), Ziff. II der
 V vom 18. Aug. 2004 (AS 2004 4123), Anhang Ziff. 7 der V vom 3. Nov. 2004
 (AS 2004 4813), Ziff. II 1 der V vom 10. Dez. 2004 (AS 2004 5257), Anhang Ziff. 2 der
-V vom 27. April 2005 (AS 2005 2885) sowie Ziff. II 1 der V vom 26. Okt. 2005, in Kraft
-seit 1. Jan. 2006 (AS 2005 5441).
+V vom 27. April 2005 (AS 2005 2885), Ziff. II 1 der V vom 26. Okt. 2005
+(AS 2005 5441) und Ziff. III 1 der V vom 10. März 2006 (AS 2006 1089).
 
 17
 
@@ -1304,10 +1303,10 @@ Bundesamt für Migration (BFM)
 Office fédéral des migrations (ODM)
 Ufficio federale della migrazione (UFM)
 Uffizi federal da migraziun (UFM)
-Bundesamt für Metrologie und Akkreditierung
-Office fédéral de métrologie et d’accréditation
-Ufficio federale di metrologia e di accreditamento
-Uffizi federal da metrologia e d’accreditaziun
+Bundesamt für Metrologie (METAS)
+Office fédéral de métrologie (METAS)
+Ufficio federale di metrologia (METAS)
+Uffizi federal da metrologia (METAS)
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
 Darunter fallen insbesondere:
 Bundesanwaltschaft
