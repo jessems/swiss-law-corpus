@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Bundesgesetz vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht)"
 short: "OR"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20060101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Schweizerischen Zivilgesetzbuches
 
 220
 
-vom 30. März 1911 (Stand am 6. Dezember 2005)
+vom 30. März 1911 (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 nach Einsicht in die Botschaften des Bundesrates vom 3. März 1905 und
@@ -7476,25 +7476,23 @@ langen, das sich über die Art und Dauer des Arbeitsverhältnisses sowie
 
 auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu
 beschränken.
-Art. 331
-D. Personalvorsorge
-I. Pflichten des
-Arbeitgebers102
+Art. 330b102
+3. Informationspflicht
 
-1 Macht
+1 Wurde das Arbeitsverhältnis auf unbestimmte Zeit oder für mehr als
 
-der Arbeitgeber Zuwendungen für die Personalvorsorge103
-oder leisten die Arbeitnehmer Beiträge daran, so hat der Arbeitgeber
-diese Zuwendungen und Beiträge auf eine Stiftung, eine Genossenschaft oder eine Einrichtung des öffentlichen Rechtes zu übertragen.
+einen Monat eingegangen, so muss der Arbeitgeber spätestens einen
 
 101
 
 Eingefügt durch Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
 (AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
-102 Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
-seit 1. Jan. 1995 (SR 831.42).
-103 Ausdruck gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
-seit 1. Jan. 1995 (SR 831.42).
+102 Eingefügt durch Art. 2 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf die
+neuen EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits
+und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits sowie über die
+Genehmigung der Revision der flankierenden Massnahmen zur Personenfreizügigkeit, in
+Kraft seit 1. April 2006 (AS 2006 979 994; BBl 2004 5891 6565).
 
 109
 
@@ -7502,6 +7500,43 @@ seit 1. Jan. 1995 (SR 831.42).
 
 Obligationenrecht
 
+Monat nach Beginn des Arbeitsverhältnisses den Arbeitnehmer schriftlich informieren über:
+a.
+
+die Namen der Vertragsparteien;
+
+b.
+
+das Datum des Beginns des Arbeitsverhältnisses;
+
+c.
+
+die Funktion des Arbeitnehmers;
+
+d.
+
+den Lohn und allfällige Lohnzuschläge;
+
+e.
+
+die wöchentliche Arbeitszeit.
+
+2 Werden
+
+Vertragselemente, die nach Absatz 1 mitteilungspflichtig
+sind, während des Arbeitsverhältnisses geändert, so sind die Änderungen dem Arbeitnehmer spätestens einen Monat nachdem sie wirksam
+geworden sind, schriftlich mitzuteilen.
+Art. 331
+
+D. Personalvorsorge
+I. Pflichten des
+Arbeitgebers103
+
+1 Macht
+
+der Arbeitgeber Zuwendungen für die Personalvorsorge104
+oder leisten die Arbeitnehmer Beiträge daran, so hat der Arbeitgeber
+diese Zuwendungen und Beiträge auf eine Stiftung, eine Genossenschaft oder eine Einrichtung des öffentlichen Rechtes zu übertragen.
 2 Werden die Zuwendungen des Arbeitgebers und allfällige Beiträge
 
 des Arbeitnehmers zu dessen Gunsten für eine Kranken-, Unfall-,
@@ -7516,15 +7551,30 @@ leisten, so ist der Arbeitgeber verpflichtet, zur gleichen Zeit mindestens gleic
 aus Beitragsreserven der Vorsorgeeinrichtung, die von ihm vorgängig
 hierfür geäufnet worden und gesondert ausgewiesen sind. Der Arbeitgeber muss den vom Lohn des Arbeitnehmers abgezogenen Beitragsanteil zusammen mit seinem Beitragsanteil spätestens am Ende des
 ersten Monats nach dem Kalender- oder Versicherungsjahr, für das die
-Beiträge geschuldet sind, an die Vorsorgeeinrichtung überweisen.104
+Beiträge geschuldet sind, an die Vorsorgeeinrichtung überweisen.105
+
+103
+
+Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
+seit 1. Jan. 1995 (SR 831.42).
+104 Ausdruck gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
+seit 1. Jan. 1995 (SR 831.42).
+105 Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
+1. Jan. 2005 (AS 2004 1677 1700; BBl 2000 2637).
+
+110
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
 
 4 Der Arbeitgeber hat dem Arbeitnehmer über die ihm gegen eine Vor-
 
-sorgeeinrichtung105 oder einen Versicherungsträger zustehenden Forderungsrechte den erforderlichen Aufschluss zu erteilen.
+sorgeeinrichtung106 oder einen Versicherungsträger zustehenden Forderungsrechte den erforderlichen Aufschluss zu erteilen.
 5 Auf Verlangen der Zentralstelle 2. Säule ist der Arbeitgeber ver-
 
-pflichtet, ihr die Angaben zu liefern, die ihm vorliegen und die geeignet sind, die Berechtigten vergessener Guthaben oder die Einrichtungen, welche solche Guthaben führen, zu finden.106
-Art. 331a 107
+pflichtet, ihr die Angaben zu liefern, die ihm vorliegen und die geeignet sind, die Berechtigten vergessener Guthaben oder die Einrichtungen, welche solche Guthaben führen, zu finden.107
+Art. 331a 108
 II. Beginn und
 Ende des Vorsorgeschutzes
 
@@ -7539,45 +7589,55 @@ längstens aber während eines Monats.
 3 Für den nach Beendigung des Vorsorgeverhältnisses gewährten Vor-
 
 sorgeschutz kann die Vorsorgeeinrichtung vom Arbeitnehmer Risikobeiträge verlangen.
-
-104
-
-Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit
-1. Jan. 2005 (AS 2004 1677 1700; BBl 2000 2637).
-105 Ausdruck gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
-seit 1. Jan. 1995 (SR 831.42).
-106 Eingefügt durch Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999
-(AS 1999 1384 1387; BBl 1998 5569).
-107 Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
-seit 1. Jan. 1995 (SR 831.42).
-
-110
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
-Art. 331b 108
+Art. 331b 109
 III. Abtretung
 und Verpfändung
 
 Die Forderung auf künftige Vorsorgeleistungen kann vor der Fälligkeit
 gültig weder abgetreten noch verpfändet werden.
-Art. 331c 109
+Art. 331c 110
 
 IV. Gesundheitliche Vorbehalte
 
 Vorsorgeeinrichtungen dürfen für die Risiken Tod und Invalidität
 einen Vorbehalt aus gesundheitlichen Gründen machen. Dieser darf
 höchstens fünf Jahre betragen.
+Art. 331d 111
 
 V. Wohneigentumsförderung
 1. Verpfändung
 
+106
+107
+108
+109
+110
+111
+
 1 Der Arbeitnehmer kann bis drei Jahre vor Entstehung des Anspruchs
 
-Art. 331d 110
 auf Altersleistungen seinen Anspruch auf Vorsorgeleistungen oder
+
+Ausdruck gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
+seit 1. Jan. 1995 (SR 831.42).
+Eingefügt durch Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999
+(AS 1999 1384 1387; BBl 1998 5569).
+Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
+seit 1. Jan. 1995 (SR 831.42).
+Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
+seit 1. Jan. 1995 (SR 831.42).
+Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
+seit 1. Jan. 1995 (SR 831.42).
+Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 über die Wohneigentumsförderung mit
+Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995 (AS 1994 2372 2378;
+BBl 1992 VI 237).
+
+111
+
+220
+
+Obligationenrecht
+
 einen Betrag bis zur Höhe seiner Freizügigkeitsleistung für Wohneigentum zum eigenen Bedarf verpfänden.
 2 Die Verpfändung ist auch zulässig für den Erwerb von Anteilschei-
 
@@ -7601,7 +7661,7 @@ anrufen.
 6 Wird das Pfand vor dem Vorsorgefall oder vor der Barauszahlung
 
 verwertet, so finden die Artikel 30d–30f und 83a des Bundesgesetzes
-vom 25. Juni 1982111 über die berufliche Alters-, Hinterlassenen- und
+vom 25. Juni 1982112 über die berufliche Alters-, Hinterlassenen- und
 Invalidenvorsorge Anwendung.
 7 Der Bundesrat bestimmt:
 
@@ -7609,28 +7669,11 @@ a.
 
 die zulässigen Verpfändungszwecke und den Begriff «Wohneigentum zum eigenen Bedarf»;
 
-108
-
-Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
-seit 1. Jan. 1995 (SR 831.42).
-109 Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
-seit 1. Jan. 1995 (SR 831.42).
-110 Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 über die Wohneigentumsförderung mit
-Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995 (AS 1994 2372 2378;
-BBl 1992 VI 237).
-111 SR 831.40
-
-111
-
-220
-
-Obligationenrecht
-
 b.
 
 welche Voraussetzungen bei der Verpfändung von Anteilscheinen einer Wohnbaugenossenschaft oder ähnlicher Beteiligungen zu erfüllen sind.
 
-Art. 331e 112
+Art. 331e 113
 2. Vorbezug
 
 1 Der Arbeitnehmer kann bis drei Jahre vor Entstehung des Anspruchs
@@ -7648,9 +7691,24 @@ Anspruch nehmen.
 3 Der
 
 Arbeitnehmer kann diesen Betrag auch für den Erwerb von
-Anteilscheinen einer Wohnbaugenossenschaft oder ähnlicher Beteiligungen verwenden, wenn er eine dadurch mitfinanzierte Wohnung
-selbst benutzt.
+Anteilscheinen einer Wohnbaugenossenschaft oder ähnlicher Beteili-
 
+112
+113
+
+112
+
+SR 831.40
+Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 über die Wohneigentumsförderung mit
+Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995 (AS 1994 2372 2378;
+BBl 1992 VI 237).
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
+gungen verwenden, wenn er eine dadurch mitfinanzierte Wohnung
+selbst benutzt.
 4 Mit dem Bezug wird gleichzeitig der Anspruch auf Vorsorgeleistun-
 
 gen entsprechend den jeweiligen Vorsorgereglementen und den technischen Grundlagen der Vorsorgeeinrichtung gekürzt. Um eine Einbusse des Vorsorgeschutzes durch eine Leistungskürzung bei Tod oder
@@ -7661,35 +7719,19 @@ sein Ehegatte schriftlich zustimmt. Kann er die Zustimmung nicht einholen oder w
 6
 
 Werden Ehegatten vor Eintritt eines Vorsorgefalls geschieden, so gilt
-der Vorbezug als Freizügigkeitsleistung und wird nach den Artikeln 122, 123 und 141 des Zivilgesetzbuches113 sowie Artikel 22 des
-Freizügigkeitsgesetzes vom 17. Dezember 1993114 geteilt.115
+der Vorbezug als Freizügigkeitsleistung und wird nach den Artikeln 122, 123 und 141 des Zivilgesetzbuches114 sowie Artikel 22 des
+Freizügigkeitsgesetzes vom 17. Dezember 1993115 geteilt.116
 
 7 Wird durch den Vorbezug oder die Verpfändung die Liquidität der
 
 Vorsorgeeinrichtung in Frage gestellt, so kann diese die Erledigung
 der entsprechenden Gesuche aufschieben. Sie legt in ihrem Reglement
 eine Prioritätenordnung für das Aufschieben dieser Vorbezüge beziehungsweise Verpfändungen fest. Der Bundesrat regelt die Einzelheiten.
-112
-
-Eingefügt durch Ziff. II des BG vom 17. Dez. 1993 über die Wohneigentumsförderung mit
-Mitteln der beruflichen Vorsorge, in Kraft seit 1. Jan. 1995 (AS 1994 2372 2378;
-BBl 1992 VI 237).
-113 SR 210
-114 SR 831.42
-115 Fassung gemäss Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-
-112
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 8 Im Übrigen gelten die Artikel 30d–30f und 83a des Bundesgesetzes
 
-vom 25. Juni 1982116 über die berufliche Alters-, Hinterlassenen- und
+vom 25. Juni 1982117 über die berufliche Alters-, Hinterlassenen- und
 Invalidenvorsorge.
-Art. 331f 117
+Art. 331f 118
 3. Einschränkungen
 während einer
 Unterdeckung
@@ -7703,7 +7745,26 @@ oder ganz verweigert werden können.
 
 schränkungen nach Absatz 1 zulässig sind, und bestimmt deren
 Umfang.
-Art. 332118
+
+114
+115
+116
+
+SR 210
+SR 831.42
+Fassung gemäss Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+(AS 1999 1118 1144; BBl 1996 I 1).
+117 SR 831.40
+118 Eingefügt durch Anhang Ziff. 2 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4635 4638; BBl 2003 6399).
+
+113
+
+220
+
+Obligationenrecht
+
+Art. 332119
 E. Rechte an
 Erfindungen und
 Designs
@@ -7734,38 +7795,44 @@ berücksichtigen, wie namentlich der wirtschaftliche Wert der Erfindung beziehun
 die Inanspruchnahme seiner Hilfspersonen und Betriebseinrichtungen,
 sowie die Aufwendungen des Arbeitnehmers und seine Stellung im
 Betrieb.
-
-116
-117
-
-SR 831.40
-Eingefügt durch Anhang Ziff. 2 des BG vom 18. Juni 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4635 4638; BBl 2003 6399).
-118 Fassung gemäss Anhang Ziff. II 1 des Designgesetzes vom 5. Okt. 2001, in Kraft seit
-1. Juli 2002 (SR 232.12).
-
-113
-
-220
-
-Obligationenrecht
-
-Art. 332a119
+Art. 332a120
 Art. 333
 F. Übergang
 des Arbeitsverhältnisses
-1. Wirkungen120
+1. Wirkungen121
 
 1 Überträgt der Arbeitgeber den Betrieb oder einen Betriebsteil auf
 
 einen Dritten, so geht das Arbeitsverhältnis mit allen Rechten und
 Pflichten mit dem Tage der Betriebsnachfolge auf den Erwerber über,
-sofern der Arbeitnehmer den Übergang nicht ablehnt.121
+sofern der Arbeitnehmer den Übergang nicht ablehnt.122
 1bis Ist auf das übertragene Arbeitsverhältnis ein Gesamtarbeitsvertrag
-anwendbar, so muss der Erwerber diesen während eines Jahres einhalten, sofern er nicht vorher abläuft oder infolge Kündigung endet.122
+anwendbar, so muss der Erwerber diesen während eines Jahres einhalten, sofern er nicht vorher abläuft oder infolge Kündigung endet.123
 2 Bei Ablehnung des Überganges wird das Arbeitsverhältnis auf den
 
 Ablauf der gesetzlichen Kündigungsfrist aufgelöst; der Erwerber des
+119
+120
+121
+122
+123
+
+114
+
+Fassung gemäss Anhang Ziff. II 1 des Designgesetzes vom 5. Okt. 2001, in Kraft seit
+1. Juli 2002 (SR 232.12).
+Aufgehoben durch Anhang Ziff. II 1 des Designgesetzes vom 5. Okt. 2001 (SR 232.12).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804 807; BBl 1993 I 805).
+Fassung gemäss Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804 807; BBl 1993 I 805).
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804 807; BBl 1993 I 805).
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Betriebes und der Arbeitnehmer sind bis dahin zur Erfüllung des Vertrages verpflichtet.
 3 Der bisherige Arbeitgeber und der Erwerber des Betriebes haften
 
@@ -7774,12 +7841,9 @@ werden, auf den das Arbeitsverhältnis ordentlicherweise beendigt werden könnte
 4 Im übrigen ist der Arbeitgeber nicht berechtigt, die Rechte aus dem
 
 Arbeitsverhältnis auf einen Dritten zu übertragen, sofern nichts anderes verabredet ist oder sich aus den Umständen ergibt.
-Art. 333a123
+Art. 333a124
 2. Konsultation
 der Arbeitnehmervertretung
-
-119
-120
 
 1 Überträgt ein Arbeitgeber den Betrieb oder einen Betriebsteil auf
 
@@ -7793,27 +7857,11 @@ b.
 
 die rechtlichen, wirtschaftlichen und sozialen Folgen des Übergangs für die Arbeitnehmer.
 
-Aufgehoben durch Anhang Ziff. II 1 des Designgesetzes vom 5. Okt. 2001 (SR 232.12).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804 807; BBl 1993 I 805).
-121 Fassung gemäss Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804 807; BBl 1993 I 805).
-122 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804 807; BBl 1993 I 805).
-123 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804 807; BBl 1993 I 805).
-
-114
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 2 Sind infolge des Übergangs Massnahmen beabsichtigt, welche die
 
 Arbeitnehmer betreffen, so ist die Arbeitnehmervertretung oder, falls
 es keine solche gibt, sind die Arbeitnehmer rechtzeitig vor dem Entscheid über diese Massnahmen zu konsultieren.
-Art. 334124
+Art. 334125
 1 Ein befristetes Arbeitsverhältnis endigt ohne Kündigung.
 G. Beendigung
 des Arbeitsverhältnisses
@@ -7828,7 +7876,21 @@ verhältnis.
 ere Dauer abgeschlossenes befristetes Arbeitsverhältnis jederzeit mit
 einer Kündigungsfrist von sechs Monaten auf das Ende eines Monats
 kündigen.
-Art. 335125
+
+124
+
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804 807; BBl 1993 I 805).
+125 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+
+115
+
+220
+
+Obligationenrecht
+
+Art. 335126
 II. Unbefristetes 1 Ein unbefristetes Arbeitsverhältnis kann von jeder Vertragspartei
 Arbeitsverhältnis
 gekündigt werden.
@@ -7837,7 +7899,7 @@ Allgemeinen
 2 Der Kündigende muss die Kündigung schriftlich begründen, wenn
 
 die andere Partei dies verlangt.
-Art. 335a126
+Art. 335a127
 2. Kündigungsfristen
 a. im
 Allgemeinen
@@ -7851,7 +7913,7 @@ für beide die längere Frist.
 den gekündigt oder eine entsprechende Absicht kundgetan, so dürfen
 jedoch durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag
 für den Arbeitnehmer kürzere Kündigungsfristen vereinbart werden.
-Art. 335b 127
+Art. 335b 128
 b. während
 der Probezeit
 
@@ -7859,24 +7921,6 @@ der Probezeit
 
 Kündigungsfrist von sieben Tagen gekündigt werden; als Probezeit gilt
 der erste Monat eines Arbeitsverhältnisses.
-
-124
-
-Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-125 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-126 Eingefügt durch Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-127 Eingefügt durch Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-
-115
-
-220
-
-Obligationenrecht
-
 2 Durch schriftliche Abrede, Normalarbeitsvertrag oder Gesamtarbeits-
 
 vertrag können abweichende Vereinbarungen getroffen werden; die
@@ -7885,7 +7929,7 @@ Probezeit darf jedoch auf höchstens drei Monate verlängert werden.
 
 einer effektiven Verkürzung der Probezeit infolge Krankheit,
 Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht erfolgt eine entsprechende Verlängerung der Probezeit.
-Art. 335c128
+Art. 335c129
 
 c. nach Ablauf
 der Probezeit
@@ -7897,9 +7941,28 @@ Dienstjahr mit einer Frist von zwei Monaten und nachher mit einer
 Frist von drei Monaten je auf das Ende eines Monats gekündigt werden.
 2 Diese Fristen dürfen durch schriftliche Abrede, Normalarbeitsvertrag
 
-oder Gesamtarbeitsvertrag abgeändert werden; unter einen Monat dürfen sie jedoch nur durch Gesamtarbeitsvertrag und nur für das erste
+oder Gesamtarbeitsvertrag abgeändert werden; unter einen Monat dür-
+
+126
+
+Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+127 Eingefügt durch Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+128 Eingefügt durch Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+129 Eingefügt durch Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+
+116
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
+fen sie jedoch nur durch Gesamtarbeitsvertrag und nur für das erste
 Dienstjahr herabgesetzt werden.
-Art. 335d129
+Art. 335d130
 IIbis. Massenentlassung
 1. Begriff
 
@@ -7923,7 +7986,7 @@ beschäftigen;
 mindestens 30 Arbeitnehmer in Betrieben, die in der Regel
 mindestens 300 Arbeitnehmer beschäftigen.
 
-Art. 335e130
+Art. 335e131
 2. Geltungsbereich
 
 1 Die Bestimmungen über die Massenentlassung gelten auch für befris-
@@ -7933,22 +7996,7 @@ enden.
 2 Sie gelten nicht für Betriebseinstellungen infolge gerichtlicher Ent-
 
 scheidungen.
-128
-
-Eingefügt durch Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-129 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804 807; BBl 1993 I 805).
-130 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804 807; BBl 1993 I 805).
-
-116
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
-Art. 335f 131
+Art. 335f 132
 3. Konsultation
 der Arbeitnehmervertretung
 
@@ -7972,6 +8020,21 @@ b.
 
 die Zahl der Arbeitnehmer, denen gekündigt werden soll;
 
+130
+
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804 807; BBl 1993 I 805).
+131 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804 807; BBl 1993 I 805).
+132 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804 807; BBl 1993 I 805).
+
+117
+
+220
+
+Obligationenrecht
+
 c.
 
 die Zahl der in der Regel beschäftigten Arbeitnehmer;
@@ -7984,7 +8047,7 @@ sollen.
 4 Er stellt dem kantonalen Arbeitsamt eine Kopie der Mitteilung nach
 
 Absatz 3 zu.
-Art. 335g132
+Art. 335g133
 4. Verfahren
 
 1 Der Arbeitgeber hat dem kantonalen Arbeitsamt jede beabsichtigte
@@ -8003,24 +8066,12 @@ welche die beabsichtigte Massenentlassung aufwirft. Die Arbeitnehmervertretung o
 digt worden, so endet es 30 Tage nach der Anzeige der beabsichtigten
 Massenentlassung an das kantonale Arbeitsamt, ausser wenn die Kündigung nach den vertraglichen oder gesetzlichen Bestimmungen auf
 einen späteren Termin wirksam wird.
-
-131
-
-Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804 807; BBl 1993 I 805).
-132 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804 807; BBl 1993 I 805).
-
-117
-
-220
-
-Obligationenrecht
-
-Art. 336133
+Art. 336134
 III. Kündigungsschutz
 1. Missbräuchliche Kündigung
 a. Grundsatz
+
+133
 
 1 Die Kündigung eines Arbeitsverhältnisses ist missbräuchlich, wenn
 
@@ -8040,12 +8091,23 @@ c.
 
 ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus dem Arbeitsverhältnis zu vereiteln;
 
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804 807; BBl 1993 I 805).
+134 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+
+118
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
 d.
+
+220
 
 weil die andere Partei nach Treu und Glauben Ansprüche aus
 dem Arbeitsverhältnis geltend macht;
 
-e.134 weil die andere Partei schweizerischen obligatorischen Militäroder Schutzdienst oder schweizerischen Zivildienst leistet oder
+e.135 weil die andere Partei schweizerischen obligatorischen Militäroder Schutzdienst oder schweizerischen Zivildienst leistet oder
 eine nicht freiwillig übernommene gesetzliche Pflicht erfüllt.
 2 Die Kündigung des Arbeitsverhältnisses durch den Arbeitgeber ist im
 
@@ -8061,30 +8123,13 @@ während der Arbeitnehmer gewählter Arbeitnehmervertreter in
 einer betrieblichen oder in einer dem Unternehmen angeschlossenen Einrichtung ist, und der Arbeitgeber nicht beweisen kann, dass er einen begründeten Anlass zur Kündigung
 hatte;
 
-c.135 im Rahmen einer Massenentlassung, ohne dass die Arbeitnehmervertretung oder, falls es keine solche gibt, die Arbeitnehmer, konsultiert worden sind (Art. 335f).
+c.136 im Rahmen einer Massenentlassung, ohne dass die Arbeitnehmervertretung oder, falls es keine solche gibt, die Arbeitnehmer, konsultiert worden sind (Art. 335f).
 3 Der Schutz eines Arbeitnehmervertreters nach Absatz 2 Buchstabe b,
 
 dessen Mandat infolge Übergangs des Arbeitsverhältnisses endet
 (Art. 333), besteht so lange weiter, als das Mandat gedauert hätte, falls
-das Arbeitsverhältnis nicht übertragen worden wäre.136
-133
-
-Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-134 Fassung gemäss Anhang Ziff. 3 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
-1. Okt. 1996 (SR 824.0).
-135 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804 807; BBl 1993 I 805).
-136 Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804 807; BBl 1993 I 805).
-
-118
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
-Art. 336a137
+das Arbeitsverhältnis nicht übertragen worden wäre.137
+Art. 336a138
 b. Sanktionen
 
 1 Die Partei, die das Arbeitsverhältnis missbräuchlich kündigt, hat der
@@ -8098,9 +8143,32 @@ Lohn des Arbeitnehmers für sechs Monate entspricht. Schadenersatzansprüche aus
 3 Ist
 
 die Kündigung nach Artikel 336 Absatz 2 Buchstabe c missbräuchlich, so darf die Entschädigung nicht mehr als den Lohn des
-Arbeitnehmers für zwei Monate betragen.138
+Arbeitnehmers für zwei Monate betragen.139
 
-Art. 336b139
+135
+136
+137
+138
+139
+
+Fassung gemäss Anhang Ziff. 3 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
+1. Okt. 1996 (SR 824.0).
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804 807; BBl 1993 I 805).
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804 807; BBl 1993 I 805).
+Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
+(AS 1994 804 807; BBl 1993 I 805).
+
+119
+
+220
+
+Obligationenrecht
+
+Art. 336b140
 c. Verfahren
 
 1 Wer gestützt auf Artikel 336 und 336a eine Entschädigung geltend
@@ -8111,7 +8179,7 @@ Kündigungsfrist beim Kündigenden schriftlich Einsprache erheben.
 über die Fortsetzung des Arbeitsverhältnisses, so kann die Partei, der
 gekündigt worden ist, ihren Anspruch auf Entschädigung geltend
 machen. Wird nicht innert 180 Tagen nach Beendigung des Arbeitsverhältnisses eine Klage anhängig gemacht, ist der Anspruch verwirkt.
-Art. 336c140
+Art. 336c141
 2. Kündigung
 zur Unzeit
 a. durch den
@@ -8120,44 +8188,19 @@ Arbeitgeber
 1 Nach Ablauf der Probezeit darf der Arbeitgeber das Arbeitsverhältnis
 
 nicht kündigen:
-a.141 während die andere Partei schweizerischen obligatorischen
+a.142 während die andere Partei schweizerischen obligatorischen
 Militär- oder Schutzdienst oder schweizerischen Zivildienst
-leistet, sowie, sofern die Dienstleistung mehr als elf142 Tage
+leistet, sowie, sofern die Dienstleistung mehr als elf143 Tage
 dauert, während vier Wochen vorher und nachher;
 b.
-
-137
-138
-139
-140
-141
-142
 
 während der Arbeitnehmer ohne eigenes Verschulden durch
 Krankheit oder durch Unfall ganz oder teilweise an der
 Arbeitsleistung verhindert ist, und zwar im ersten Dienstjahr
 während 30 Tagen, ab zweitem bis und mit fünftem Dienstjahr
-
-Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-Eingefügt durch Ziff. I des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804 807; BBl 1993 I 805).
-Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-Fassung gemäss Anhang Ziff. 3 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
-1. Okt. 1996 (SR 824.0).
-Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-
-119
-
-220
-
-Obligationenrecht
-
 während 90 Tagen und ab sechstem Dienstjahr während 180
 Tagen;
+
 c.
 
 während der Schwangerschaft und in den 16 Wochen nach der
@@ -8181,7 +8224,23 @@ nach Beendigung der Sperrfrist fortgesetzt.
 
 das Ende eines Monats oder einer Arbeitswoche, und fällt dieser nicht
 mit dem Ende der fortgesetzten Kündigungsfrist zusammen, so verlängert sich diese bis zum nächstfolgenden Endtermin.
-Art. 336d143
+140
+
+Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+141 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+142 Fassung gemäss Anhang Ziff. 3 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit
+1. Okt. 1996 (SR 824.0).
+143 Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+
+120
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
+Art. 336d144
 b. durch den
 Arbeitnehmer
 
@@ -8204,7 +8263,7 @@ Gründen
 
 jederzeit das Arbeitsverhältnis fristlos auflösen; er muss die fristlose
 Vertragsauflösung schriftlich begründen, wenn die andere Partei dies
-verlangt.144
+verlangt.145
 2 Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vor-
 
 handensein dem Kündigenden nach Treu und Glauben die Fortsetzung
@@ -8214,19 +8273,6 @@ des Arbeitsverhältnisses nicht mehr zugemutet werden darf.
 nach seinem Ermessen, darf aber in keinem Fall die unverschuldete
 Verhinderung des Arbeitnehmers an der Arbeitsleistung als wichtigen
 Grund anerkennen.
-143
-
-Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-144 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-
-120
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 337a
 b. wegen Lohngefährdung
 
@@ -8249,7 +8295,21 @@ dem Arbeitsverhältnis entstehenden Forderungen.
 
 Folgen der fristlosen Auflösung unter Würdigung aller Umstände nach
 seinem Ermessen.
-Art. 337c145
+
+144
+
+Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+145 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+
+121
+
+220
+
+Obligationenrecht
+
+Art. 337c146
 b. bei ungerechtfertigter
 Entlassung
 
@@ -8284,22 +8344,11 @@ dem Arbeitgeber kein Schaden oder ein geringerer Schaden
 erwachsen, als der Entschädigung gemäss dem vorstehenden Absatz
 entspricht, so kann sie der Richter nach seinem Ermessen herabsetzen.
 
-145
-
-Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-
-121
-
-220
-
-Obligationenrecht
-
 3 Erlischt der Anspruch auf Entschädigung nicht durch Verrechnung,
 
 so ist er durch Klage oder Betreibung innert 30 Tagen seit dem Nichtantritt oder Verlassen der Arbeitsstelle geltend zu machen; andernfalls
-ist der Anspruch verwirkt.146
-4 ...147
+ist der Anspruch verwirkt.147
+4 ...148
 
 Art. 338
 V. Tod des
@@ -8308,20 +8357,35 @@ oder des Arbeitgebers
 1. Tod des
 Arbeitnehmers
 
+146
+
 1 Mit dem Tod des Arbeitnehmers erlischt das Arbeitsverhältnis.
-
-2. Tod des
-Arbeitgebers
-
-1 Mit dem Tod des Arbeitgebers geht das Arbeitsverhältnis auf die
-
 2 Der Arbeitgeber hat jedoch den Lohn für einen weiteren Monat und
 
 nach fünfjähriger Dienstdauer für zwei weitere Monate, gerechnet vom
 Todestag an, zu entrichten, sofern der Arbeitnehmer den Ehegatten
 oder minderjährige Kinder oder bei Fehlen dieser Erben andere Personen hinterlässt, denen gegenüber er eine Unterstützungspflicht erfüllt
 hat.
+
+Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+147 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551). Im Gegensatz zum Entwurf des BR wurde von
+der BVers ein mit der ursprünglichen Fassung völlig identischer Text angenommen.
+148 Aufgehoben durch Ziff. I des BG vom 18. März 1988 (AS 1988 1472; BBl 1984 II 551).
+
+122
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 338a
+2. Tod des
+Arbeitgebers
+
+1 Mit dem Tod des Arbeitgebers geht das Arbeitsverhältnis auf die
+
 Erben über; die Vorschriften betreffend den Übergang des Arbeitsverhältnisses bei Betriebsnachfolge sind sinngemäss anwendbar.
 2 Ist das Arbeitsverhältnis wesentlich mit Rücksicht auf die Person des
 
@@ -8348,20 +8412,6 @@ sowie Geschäften, deren Durchführung mehr als ein halbes Jahr erfordert, nicht
 3 Die Forderung auf einen Anteil am Geschäftsergebnis wird fällig
 
 nach Massgabe von Artikel 323 Absatz 3.
-
-146
-
-Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551). Im Gegensatz zum Entwurf des BR wurde von
-der BVers ein mit der ursprünglichen Fassung völlig identischer Text angenommen.
-147 Aufgehoben durch Ziff. I des BG vom 18. März 1988 (AS 1988 1472; BBl 1984 II 551).
-
-122
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 339a
 2. Rückgabepflichten
 
@@ -8389,6 +8439,13 @@ eine Abgangsentschädigung auszurichten.
 Entschädigung dem überlebenden Ehegatten oder den minderjährigen
 Kindern oder bei Fehlen dieser Erben anderen Personen auszurichten,
 denen gegenüber er eine Unterstützungspflicht erfüllt hat.
+
+123
+
+220
+
+Obligationenrecht
+
 Art. 339c
 b. Höhe und
 Fälligkeit
@@ -8418,15 +8475,8 @@ c. Ersatzleistungen
 
 richtung, so können sie von der Abgangsentschädigung abgezogen
 werden, soweit diese Leistungen vom Arbeitgeber oder aufgrund
-
-123
-
-220
-
-Obligationenrecht
-
 seiner Zuwendungen von der Personalfürsorgeeinrichtung finanziert
-worden sind.148
+worden sind.149
 2 Der Arbeitgeber hat auch insoweit keine Entschädigung zu leisten,
 als er dem Arbeitnehmer künftige Vorsorgeleistungen verbindlich
 zusichert oder durch einen Dritten zusichern lässt.
@@ -8445,6 +8495,18 @@ tätig zu sein oder sich daran zu beteiligen.
 
 nis dem Arbeitnehmer Einblick in den Kundenkreis oder in Fabrikations- und Geschäftsgeheimnisse gewährt und die Verwendung dieser
 Kenntnisse den Arbeitgeber erheblich schädigen könnte.
+149
+
+124
+
+Fassung gemäss Ziff. 2 des Anhangs zum BG vom 25. Juni 1982 über die berufliche
+Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985
+(SR 831.40, 831.401 Art. 1 Abs. 1).
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 340a
 2. Beschränkungen
 
@@ -8474,19 +8536,6 @@ Schaden ersatzpflichtig.
 3 Ist es besonders schriftlich verabredet, so kann der Arbeitgeber neben
 
 der Konventionalstrafe und dem Ersatz weiteren Schadens die Beseitigung des vertragswidrigen Zustandes verlangen, sofern die verletzten
-
-148
-
-124
-
-Fassung gemäss Ziff. 2 des Anhangs zum BG vom 25. Juni 1982 über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985
-(SR 831.40, 831.401 Art. 1 Abs. 1).
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 oder bedrohten Interessen des Arbeitgebers und das Verhalten des
 Arbeitnehmers dies rechtfertigen.
 Art. 340c
@@ -8512,6 +8561,13 @@ Bestimmungen eines Gesamtarbeitsvertrages ergeben, nicht verzichten.
 2 Die allgemeinen Vorschriften über die Verjährung sind auf Forde-
 
 rungen aus dem Arbeitsverhältnis anwendbar.
+
+125
+
+220
+
+Obligationenrecht
+
 Art. 342
 I. Vorbehalt und
 zivilrechtliche
@@ -8521,7 +8577,7 @@ Rechts
 
 1 Vorbehalten bleiben:
 
-a.149 Vorschriften des Bundes, der Kantone und Gemeinden über
+a.150 Vorschriften des Bundes, der Kantone und Gemeinden über
 das öffentlich-rechtliche Dienstverhältnis, soweit sie nicht die
 Artikel 331 Absatz 5 und 331a–331e betreffen;
 b.
@@ -8535,26 +8591,15 @@ durch Vorschriften des Bundes oder der Kantone über die
 Arbeit und die Berufsbildung dem Arbeitgeber oder dem Arbeitnehmer eine öffentlich-rechtliche Verpflichtung auferlegt, so steht der
 andern Vertragspartei ein zivilrechtlicher Anspruch auf Erfüllung zu,
 wenn die Verpflichtung Inhalt des Einzelarbeitsvertrages sein könnte.
-
-149
-
-Fassung gemäss Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999
-(AS 1999 1384 1387; BBl 1998 5569).
-
-125
-
-220
-
-Obligationenrecht
-
 Art. 343
+
 K. Zivilrechtspflege
 
-1 ...150
+1 ...151
 2 Die Kantone haben für Streitigkeiten aus dem Arbeitsverhältnis bis
 
 zu einem Streitwert von 30 000 Franken ein einfaches und rasches
-Verfahren vorzusehen; der Streitwert bemisst sich nach der eingeklagten Forderung, ohne Rücksicht auf Widerklagebegehren.151
+Verfahren vorzusehen; der Streitwert bemisst sich nach der eingeklagten Forderung, ohne Rücksicht auf Widerklagebegehren.152
 3 Bei Streitigkeiten im Sinne des vorstehenden Absatzes dürfen den
 
 Parteien weder Gebühren noch Auslagen des Gerichts auferlegt werden; jedoch kann bei mutwilliger Prozessführung der Richter gegen
@@ -8562,10 +8607,27 @@ die fehlbare Partei Bussen aussprechen und ihr Gebühren und Auslagen des Gerich
 4 Bei
 
 diesen Streitigkeiten stellt der Richter den Sachverhalt von
-Amtes wegen fest und würdigt die Beweise nach freiem Ermessen.152
+Amtes wegen fest und würdigt die Beweise nach freiem Ermessen.153
+
+150
+
+Fassung gemäss Ziff. II 2 des BG vom 18. Dez. 1998, in Kraft seit 1. Mai 1999
+(AS 1999 1384 1387; BBl 1998 5569).
+151 Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
+152 Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Juni 2001
+(AS 2001 1048 1049; BBl 2000 3475 4859).
+153 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+
+126
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
 
 Zweiter Abschnitt: Besondere Einzelarbeitsverträge
-A.153 Der Lehrvertrag
+A.154 Der Lehrvertrag
 Art. 344
 I. Begriff und
 Entstehung
@@ -8591,24 +8653,6 @@ keine Probezeit festgelegt, so gilt eine Probezeit von drei Monaten.
 
 unter Zustimmung der kantonalen Behörde ausnahmsweise bis auf
 sechs Monate verlängert werden.
-
-150
-
-Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
-151 Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Juni 2001
-(AS 2001 1048 1049; BBl 2000 3475 4859).
-152 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-153 Fassung gemäss Anhang Ziff. II 3 des Berufsbildungsgesetzes vom 13. Dez. 2002, in Kraft
-seit 1. Jan. 2004 (SR 412.10).
-
-126
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 5 Der Vertrag kann weitere Bestimmungen enthalten, wie namentlich
 
 über die Beschaffung von Berufswerkzeugen, Beiträge an Unterkunft
@@ -8638,9 +8682,21 @@ Art. 345a
 Pflichten des
 Arbeitgebers
 
+154
+
 1 Der Arbeitgeber hat dafür zu sorgen, dass die Berufslehre unter der
 
 Verantwortung einer Fachkraft steht, welche die dafür nötigen beruflichen Fähigkeiten und persönlichen Eigenschaften besitzt.
+
+Fassung gemäss Anhang Ziff. II 3 des Berufsbildungsgesetzes vom 13. Dez. 2002, in Kraft
+seit 1. Jan. 2004 (SR 412.10).
+
+127
+
+220
+
+Obligationenrecht
+
 2 Er hat der lernenden Person ohne Lohnabzug die Zeit freizugeben,
 
 die für den Besuch der Berufsfachschule und der überbetrieblichen
@@ -8672,14 +8728,8 @@ b.
 
 die lernende Person nicht über die für die Bildung unentbehrlichen körperlichen oder geistigen Anlagen verfügt oder
 gesundheitlich oder sittlich gefährdet ist; die lernende Person
-
-127
-
-220
-
-Obligationenrecht
-
 und gegebenenfalls deren gesetzliche Vertretung sind vorgängig anzuhören;
+
 c.
 
 die Bildung nicht oder nur unter wesentlich veränderten Verhältnissen zu Ende geführt werden kann.
@@ -8702,10 +8752,17 @@ I. Begriff und
 Entstehung
 1. Begriff
 
+128
+
 1 Durch den Handelsreisendenvertrag verpflichtet sich der Handelsrei-
 
 sende, auf Rechnung des Inhabers eines Handels-, Fabrikations- oder
 andern nach kaufmännischer Art geführten Geschäftes gegen Lohn
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Geschäfte jeder Art ausserhalb der Geschäftsräume des Arbeitgebers
 zu vermitteln oder abzuschliessen.
 2 Nicht als Handelsreisender gilt der Arbeitnehmer, der nicht vorwie-
@@ -8739,13 +8796,6 @@ das anwendbare Recht und den Gerichtsstand, sofern eine Vertragspartei ihren Woh
 
 gelt ist, wird der im vorstehenden Absatz umschriebene Inhalt durch
 die gesetzlichen Vorschriften und durch die üblichen Arbeitsbedingungen bestimmt.
-
-128
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 3 Die mündliche Abrede gilt nur für die Festsetzung des Beginns der
 
 Arbeitsleistung, der Art und des Gebietes der Reisetätigkeit sowie für
@@ -8773,8 +8823,14 @@ Handelsreisende hat über seine Reisetätigkeit regelmässig
 Bericht zu erstatten, die erhaltenen Bestellungen dem Arbeitgeber
 sofort zu übermitteln und ihn von erheblichen Tatsachen, die seinen
 Kundenkreis betreffen, in Kenntnis zu setzen.
-Art. 348a
 
+129
+
+220
+
+Obligationenrecht
+
+Art. 348a
 2. Delcredere
 
 1 Abreden, dass der Handelsreisende für die Zahlung oder anderwei-
@@ -8804,15 +8860,9 @@ nur ermächtigt, Geschäfte zu vermitteln.
 
 so erstreckt sich seine Vollmacht auf alle Rechtshandlungen, welche
 die Ausführung dieser Geschäfte gewöhnlich mit sich bringt; jedoch
-129
-
-220
-
-Obligationenrecht
-
 darf er ohne besondere Ermächtigung Zahlungen von Kunden nicht
 entgegennehmen und keine Zahlungsfristen bewilligen.
-3 Artikel 34 des Bundesgesetzes vom 2. April 1908154 über den Versi-
+3 Artikel 34 des Bundesgesetzes vom 2. April 1908155 über den Versi-
 
 cherungsvertrag bleibt vorbehalten.
 Art. 349
@@ -8832,6 +8882,16 @@ Anlass eine Änderung vor Ablauf der Kündigungsfrist notwendig
 macht; jedoch bleiben diesfalls Entschädigungsansprüche und das
 Recht des Handelsreisenden zur Auflösung des Arbeitsverhältnisses
 aus wichtigem Grund vorbehalten.
+155
+
+130
+
+SR 221.229.1
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 349a
 2. Lohn
 a. im
@@ -8865,16 +8925,6 @@ bestimmter Kundenkreis nicht ausschliesslich zugewiesen, so ist ihm
 die Provision nur auf den von ihm vermittelten oder abgeschlossenen
 Geschäften auszurichten.
 
-154
-
-130
-
-SR 221.229.1
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 3 Ist im Zeitpunkt der Fälligkeit der Provision der Wert eines Geschäf-
 
 tes noch nicht genau bestimmbar, so ist die Provision zunächst auf
@@ -8903,6 +8953,12 @@ Art. 349d
 1 Ist der Handelsreisende für mehrere Arbeitgeber gleichzeitig tätig
 
 und ist die Verteilung des Auslagenersatzes nicht durch schriftliche
+131
+
+220
+
+Obligationenrecht
+
 Abrede geregelt, so hat jeder Arbeitgeber einen gleichen Kostenanteil
 zu vergüten.
 2 Abreden,
@@ -8931,11 +8987,6 @@ die Provision mindestens einen Fünftel des Lohnes und
 unterliegt sie erheblichen saisonmässigen Schwankungen, so darf der
 Arbeitgeber dem Handelsreisenden, der seit Abschluss der letzten Saison bei ihm gearbeitet hat, während der Saison nur auf das Ende des
 zweiten der Kündigung folgenden Monats kündigen.
-131
-
-220
-
-Obligationenrecht
 
 2 Unter den gleichen Voraussetzungen darf der Handelsreisende dem
 
@@ -8956,13 +9007,19 @@ ihrer Annahme und ihrer Ausführung.
 Handelsreisende die ihm für die Reisetätigkeit zur Verfügung gestellten Muster und Modelle, Preistarife, Kundenverzeichnisse und andern
 Unterlagen zurückzugeben; das Retentionsrecht bleibt vorbehalten.
 
+132
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 C. Der Heimarbeitsvertrag
 Art. 351
 I. Begriff und
 Entstehung
 1. Begriff
 
-Durch den Heimarbeitsvertrag verpflichtet sich der Heimarbeitnehmer155, in seiner Wohnung oder in einem andern, von ihm bestimmten
+Durch den Heimarbeitsvertrag verpflichtet sich der Heimarbeitnehmer156, in seiner Wohnung oder in einem andern, von ihm bestimmten
 Arbeitsraum allein oder mit Familienangehörigen Arbeiten im Lohn
 für den Arbeitgeber auszuführen.
 
@@ -8981,19 +9038,6 @@ dafür zu leistende Entschädigung sowie den Lohn anzugeben.
 das vom Heimarbeitnehmer zu beschaffende Material nicht vor der
 Ausgabe der Arbeit schriftlich bekannt gegeben, so gelten dafür die
 üblichen Arbeitsbedingungen.
-
-155
-
-132
-
-Ausdruck gemäss Art. 21 Ziff. 1 des Heimarbeitsgesetzes vom 20. März 1981, in Kraft seit
-1. April 1983 (SR 822.31). Diese Änderung ist in den Art. 351-354 und 362 Abs. 1
-berücksichtigt.
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 352
 II. Besondere
 Pflichten des
@@ -9022,6 +9066,18 @@ zurückzugeben.
 
 an dem übergebenen Material oder an den erhaltenen Geräten fest, so
 hat er den Arbeitgeber sofort zu benachrichtigen und dessen Weisungen abzuwarten, bevor er die Ausführung der Arbeit fortsetzt.
+156
+
+Ausdruck gemäss Art. 21 Ziff. 1 des Heimarbeitsgesetzes vom 20. März 1981, in Kraft seit
+1. April 1983 (SR 822.31). Diese Änderung ist in den Art. 351-354 und 362 Abs. 1
+berücksichtigt.
+
+133
+
+220
+
+Obligationenrecht
+
 3 Hat der Heimarbeitnehmer Material oder Geräte, die ihm übergeben
 
 wurden, schuldhaft verdorben, so haftet er dem Arbeitgeber höchstens
@@ -9053,13 +9109,6 @@ anderen Fällen jeweils bei Ablieferung des Arbeitserzeugnisses auszurichten.
 2 Bei jeder Lohnzahlung ist dem Heimarbeitnehmer eine schriftliche
 
 Abrechnung zu übergeben, in der für Lohnabzüge der Grund anzugeben ist.
-
-133
-
-220
-
-Obligationenrecht
-
 Art. 353b
 b. Lohn bei Verhinderung an der
 Arbeitsleistung
@@ -9086,6 +9135,12 @@ gebers, so gilt das Arbeitsverhältnis als auf unbestimmte Zeit, in den
 anderen Fällen als auf bestimmte Zeit eingegangen, sofern nichts
 anderes verabredet ist.
 
+134
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 D. Anwendbarkeit der allgemeinen Vorschriften
 Art. 355
 Auf den Lehrvertrag, den Handelsreisendenvertrag und den Heimarbeitsvertrag sind die allgemeinen Vorschriften über den Einzelarbeitsvertrag ergänzend anwendbar.
@@ -9108,13 +9163,6 @@ der beteiligten Arbeitgeber und Arbeitnehmer auf.
 
 ten, soweit sie das Verhältnis zwischen Arbeitgebern und Arbeitnehmern betreffen, oder sich auf die Aufstellung solcher Bestimmungen
 beschränken.
-
-134
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 3 Der Gesamtarbeitsvertrag kann ferner die Rechte und Pflichten der
 
 Vertragsparteien unter sich sowie die Kontrolle und Durchsetzung der
@@ -9141,7 +9189,13 @@ Beruf oder einer bestimmten Tätigkeit oder von einer hiefür erforderlichen Aus
 nichtig.
 3 Bestimmungen und Abreden im Sinne des vorstehenden Absatzes
 
-sind ausnahmsweise gültig, wenn sie durch überwiegende schutzwürdige Interessen, namentlich zum Schutz der Sicherheit und Gesundheit
+sind ausnahmsweise gültig, wenn sie durch überwiegende schutzwür135
+
+220
+
+Obligationenrecht
+
+dige Interessen, namentlich zum Schutz der Sicherheit und Gesundheit
 von Personen oder der Qualität der Arbeit gerechtfertigt sind; jedoch
 gilt nicht als schutzwürdig das Interesse, neue Berufsangehörige fernzuhalten.
 Art. 356b
@@ -9161,13 +9215,6 @@ oder auf das zulässige Mass beschränkt werden; jedoch sind Bestimmungen oder A
 den Vertragsparteien, durch die Mitglieder von Verbänden zum
 Anschluss gezwungen werden sollen, sind nichtig, wenn diesen Verbänden die Beteiligung am Gesamtarbeitsvertrag oder der Abschluss
 eines sinngemäss gleichen Vertrages nicht offensteht.
-
-135
-
-220
-
-Obligationenrecht
-
 Art. 356c
 4. Form
 und Dauer
@@ -9201,6 +9248,12 @@ sofern der Gesamtarbeitsvertrag nichts anderes bestimmt.
 2 Abreden zwischen beteiligten Arbeitgebern und Arbeitnehmern, die
 
 gegen die unabdingbaren Bestimmungen verstossen, sind nichtig und
+136
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 werden durch die Bestimmungen des Gesamtarbeitsvertrages ersetzt;
 jedoch können abweichende Abreden zugunsten der Arbeitnehmer
 getroffen werden.
@@ -9224,19 +9277,12 @@ Art. 357b
 3. gemeinsame
 Durchführung
 
-136
-
 1 In einem zwischen Verbänden abgeschlossenen Gesamtarbeitsvertrag
 
 können die Vertragsparteien vereinbaren, dass ihnen gemeinsam ein
 Anspruch auf Einhaltung des Vertrages gegenüber den beteiligten
 Arbeitgebern und Arbeitnehmern zusteht, soweit es sich um folgende
 Gegenstände handelt:
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 a.
 
 Abschluss, Inhalt und Beendigung des Arbeitsverhältnisses,
@@ -9271,6 +9317,12 @@ Das zwingende Recht des Bundes und der Kantone geht den Bestimmungen des Gesamta
 Arbeitnehmer abweichende Bestimmungen aufgestellt werden, wenn
 sich aus dem zwingenden Recht nichts anderes ergibt.
 
+137
+
+220
+
+Obligationenrecht
+
 B. Normalarbeitsvertrag
 Art. 359
 I. Begriff
@@ -9299,13 +9351,7 @@ andernfalls der Kanton zuständig.
 2 Vor dem Erlass ist der Normalarbeitsvertrag angemessen zu veröf-
 
 fentlichen und eine Frist anzusetzen, innert deren jedermann, der ein
-Interesse glaubhaft macht, schriftlich dazu Stellung nehmen kann; aus137
-
-220
-
-Obligationenrecht
-
-serdem sind Berufsverbände oder gemeinnützige Vereinigungen, die
+Interesse glaubhaft macht, schriftlich dazu Stellung nehmen kann; ausserdem sind Berufsverbände oder gemeinnützige Vereinigungen, die
 ein Interesse haben, anzuhören.
 3 Der Normalarbeitsvertrag tritt in Kraft, wenn er nach den für die
 
@@ -9327,7 +9373,14 @@ verabredet wird.
 
 zelnen seiner Bestimmungen abweichen, zu ihrer Gültigkeit der
 schriftlichen Form bedürfen.
-Art. 360a156
+
+138
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
+Art. 360a157
 IV. Mindestlöhne
 1. Voraussetzungen
 
@@ -9343,7 +9396,7 @@ von Missbräuchen auf Antrag der tripartiten Kommission nach Artikel
 
 noch die berechtigten Interessen anderer Branchen oder Bevölkerungskreise beeinträchtigen. Sie müssen den auf regionalen oder betrieblichen Verschiedenheiten beruhenden Minderheitsinteressen der
 betroffenen Branchen oder Berufe angemessen Rechnung tragen.
-Art. 360b157
+Art. 360b158
 2. Tripartite
 Kommissionen
 
@@ -9353,20 +9406,6 @@ die sich aus einer gleichen Zahl von Arbeitgeber- und Arbeitnehmervertretern sow
 2 Bezüglich der Wahl ihrer Vertreter nach Absatz 1 steht den Arbeit-
 
 geber- und Arbeitnehmerverbänden ein Vorschlagsrecht zu.
-
-156
-
-Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
-157 Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2003 (SR 823.20).
-
-138
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 3 Die Kommissionen beobachten den Arbeitsmarkt. Stellen sie Miss-
 
 bräuche im Sinne von Artikel 360a Absatz 1 fest, so suchen sie in der
@@ -9384,8 +9423,25 @@ tripartiten Kommissionen in den Betrieben das Recht auf Auskunft
 und Einsichtnahme in alle Dokumente, die für die Durchführung der
 Untersuchung notwendig sind. Im Streitfall entscheidet eine hierfür
 vom Bund beziehungsweise vom Kanton bezeichnete Behörde.
-Art. 360c158
 
+157
+
+Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
+158 Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2003 (SR 823.20).
+
+139
+
+220
+
+Obligationenrecht
+
+6 Die tripartiten Kommissionen können beim Bundesamt für Statistik auf
+Gesuch die für ihre Abklärungen notwendigen Personendaten beziehen,
+die in Firmen-Gesamtarbeitsverträgen enthalten sind.159
+
+Art. 360c160
 3. Amtsgeheimnis
 
 1 Die Mitglieder der tripartiten Kommissionen unterstehen dem Amts-
@@ -9395,7 +9451,7 @@ Verschwiegenheit gegenüber Drittpersonen verpflichtet.
 2 Die Pflicht zur Verschwiegenheit bleibt auch nach dem Ausscheiden
 
 aus der tripartiten Kommission bestehen.
-Art. 360d159
+Art. 360d161
 4. Wirkungen
 
 1 Der Normalarbeitsvertrag nach Artikel 360a gilt auch für Arbeit-
@@ -9406,33 +9462,48 @@ tätig sind, sowie für verliehene Arbeitnehmer.
 
 Abrede darf vom Normalarbeitsvertrag nach Artikel 360a
 nicht zu Ungunsten des Arbeitnehmers abgewichen werden.
-Art. 360e160
+Art. 360e162
 
 5. Klagerecht
 der Verbände
 
 Den Arbeitgeber- und den Arbeitnehmerverbänden steht ein Anspruch
 auf gerichtliche Feststellung zu, ob ein Arbeitgeber den Normalarbeitsvertrag nach Artikel 360a einhält.
+Art. 360f163
 
-158
-
-Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2003 (SR 823.20).
-159 Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
-160 Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
-
-139
-
-220
-
-Obligationenrecht
-
-Art. 360f161
 6. Meldung
 
-Erlässt ein Kanton in Anwendung von Artikel 360a einen Normalarbeitsvertrag, so stellt er dem zuständigen Bundesamt162 ein Exemplar zu.
+159
+
+160
+161
+162
+163
+164
+
+140
+
+Erlässt ein Kanton in Anwendung von Artikel 360a einen Normalarbeitsvertrag, so stellt er dem zuständigen Bundesamt164 ein Exemplar zu.
+
+Eingefügt durch Art. 2 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf die
+neuen EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits
+und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits sowie über die
+Genehmigung der Revision der flankierenden Massnahmen zur Personenfreizügigkeit, in
+Kraft seit 1. April 2006 (AS 2006 979 994; BBl 2004 5891 6565).
+Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2003 (SR 823.20).
+Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
+Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
+Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
+Gegenwärtig Staatssekretariat für Wirtschaft (seco)
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
 
 Vierter Abschnitt: Zwingende Vorschriften
 Art. 361
@@ -9441,9 +9512,7 @@ A. Unabänderlichkeit zuunvon den folgenden Vorschriften weder zuungunsten des A
 gunsten des
 Arbeitgebers und noch des Arbeitnehmers abgewichen werden:
 des Arbeitnehmers
-
 Artikel 321c:
-
 Absatz 1 (Überstundenarbeit)
 
 Artikel 323:
@@ -9473,12 +9542,10 @@ Absätze 1 und 2 (Zuwendungen für die Personalfürsorge)
 Artikel 331b:
 
 (Abtretung und Verpfändung von Forderungen auf
-Vorsorgeleistungen)163
+Vorsorgeleistungen)165
 
-...164
+...166
 Artikel 334:
-
-161
 
 Absatz 3 (Kündigung beim langjährigen Arbeitsverhältnis)
 
@@ -9502,21 +9569,7 @@ Artikel 336d:
 
 (Kündigung zur Unzeit durch den Arbeitnehmer)
 
-Eingefügt durch Anhang Ziff. 2 des BG vom 8. Okt. 1999 über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.20).
-162 Gegenwärtig Staatssekretariat für Wirtschaft (seco)
-163 Eingefügt durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
-seit 1. Jan. 1995 (SR 831.42).
-164 Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993
-(SR 831.42).
-
-140
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
 Artikel 337:
-
-220
 
 Absätze 1 und 2 (Fristlose Auflösung aus wichtigen
 Gründen)
@@ -9543,12 +9596,25 @@ Artikel 340b:
 Absätze 1 und 2 (Folgen der Übertretung des
 Konkurrenzverbotes)
 
+165
+
+Eingefügt durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
+seit 1. Jan. 1995 (SR 831.42).
+166 Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993
+(SR 831.42).
+
+141
+
+220
+
+Obligationenrecht
+
 Artikel 342:
 
 Absatz 2 (Zivilrechtliche Wirkungen des
 öffentlichen Rechts)
 
-...165
+...167
 Artikel 346:
 
 (Vorzeitige Auflösung des Lehrvertrages)
@@ -9563,7 +9629,7 @@ Artikel 350:
 
 Artikel 350a:
 
-Absatz 2 (Rückgabepflichten).166
+Absatz 2 (Rückgabepflichten).168
 
 2 Abreden
 
@@ -9576,10 +9642,12 @@ B. Unabänderlichkeit
 zuungunsten des
 Arbeitnehmers
 
+167
+
 1 Durch Abrede, Normalarbeitsvertrag oder Gesamtarbeitsvertrag darf
 
 von den folgenden Vorschriften zuungunsten der Arbeitnehmerin oder
-des Arbeitnehmers nicht abgewichen werden:167
+des Arbeitnehmers nicht abgewichen werden:169
 Artikel 321e:
 
 (Haftung des Arbeitnehmers)
@@ -9603,21 +9671,6 @@ Absatz 1 zweiter Satz (Lohnabrechnung)
 Artikel 324:
 
 (Lohn bei Annahmeverzug des Arbeitgebers)
-
-165
-
-Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
-166 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
-(AS 1988 1472 1479; BBl 1984 II 551).
-167 Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
-(AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
-
-141
-
-220
-
-Obligationenrecht
 
 Artikel 324a:
 
@@ -9648,7 +9701,20 @@ Artikel 327c:
 
 Absatz 2 (Vorschuss für Auslagen)
 
+Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
+168 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
+(AS 1988 1472 1479; BBl 1984 II 551).
+169 Fassung gemäss Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
+(AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
+
+142
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
 Artikel 328:
+
+220
 
 (Schutz der Persönlichkeit des Arbeitnehmers im
 Allgemeinen)
@@ -9660,7 +9726,7 @@ Artikel 328a:
 Artikel 328b
 
 (Schutz der Persönlichkeit bei der Bearbeitung von
-Personendaten)168
+Personendaten)170
 
 Artikel 329:
 
@@ -9684,11 +9750,11 @@ Absatz 1 (Ferienlohn)
 
 Artikel 329e:
 
-Absätze 1 und 3 (Jugendurlaub)169
+Absätze 1 und 3 (Jugendurlaub)171
 
 Artikel 329f:
 
-(Mutterschaftsurlaub)170
+(Mutterschaftsurlaub)172
 
 Artikel 330:
 
@@ -9704,34 +9770,19 @@ Absätze 3 und 4 (Beitragsleistung und Auskunftspflicht bei Personalfürsorge)
 
 Artikel 331a:
 
-(Beginn und Ende des Vorsorgeschutzes)171
+(Beginn und Ende des Vorsorgeschutzes)173
 
-...172
-Artikel 332:
+...174
 
-168
-169
 170
 171
 172
+173
+174
 
-142
+Artikel 332:
 
 Absatz 4 (Vergütung bei Erfindungen)
-
-Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft
-seit 1. Juli 1993 (SR 235.1).
-Eingefügt durch Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 (SR 446.1).
-Eingefügt durch Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
-(AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
-Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
-seit 1. Jan. 1995 (SR 831.42).
-Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993
-(SR 831.42).
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
 
 Artikel 333:
 
@@ -9762,6 +9813,22 @@ Artikel 338a:
 
 (Tod des Arbeitgebers)
 
+Eingefügt durch Anhang Ziff. 2 des BG vom 19. Juni 1992 über den Datenschutz, in Kraft
+seit 1. Juli 1993 (SR 235.1).
+Eingefügt durch Art. 13 des JFG vom 6. Okt. 1989, in Kraft seit 1. Jan. 1991 (SR 446.1).
+Eingefügt durch Anhang Ziff. 1 des BG vom 3. Okt. 2003, in Kraft seit 1. Juli 2005
+(AS 2005 1429 1437; BBl 2002 7522, 2003 1112 2923).
+Fassung gemäss Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993, in Kraft
+seit 1. Jan. 1995 (SR 831.42).
+Aufgehoben durch Anhang Ziff. 2 des Freizügigkeitsgesetzes vom 17. Dez. 1993
+(SR 831.42).
+
+143
+
+220
+
+Obligationenrecht
+
 Artikel 339b:
 
 (Voraussetzungen der Abgangsentschädigung)
@@ -9788,7 +9855,7 @@ Absatz 1 (Unverzichtbarkeit)
 
 Artikel 345a:
 
-(Pflichten des Lehrmeisters173)
+(Pflichten des Lehrmeisters175)
 
 Artikel 346a:
 
@@ -9828,33 +9895,33 @@ Artikel 353a:
 
 Artikel 353b:
 
-Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).174
+Absatz 1 (Lohn bei Verhinderung an der Arbeitsleistung).176
 
 2 Abreden
 
 sowie Bestimmungen von Normalarbeitsverträgen und
 Gesamtarbeitsverträgen, die von den vorstehend angeführten Vorschriften zuungunsten des Arbeitnehmers abweichen, sind nichtig.
 
-173
-174
+Elfter Titel: Der Werkvertrag
+Art. 363
+A. Begriff
+
+175
+176
+
+144
+
+Durch den Werkvertrag verpflichtet sich der Unternehmer zur Herstellung eines Werkes und der Besteller zur Leistung einer Vergütung.
 
 Heute: des Arbeitgebers.
 Fassung gemäss Ziff. I des BG vom 18. März 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 1472 1479; BBl 1984 II 551).
 
-143
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Obligationenrecht
-
-Elfter Titel: Der Werkvertrag
-Art. 363
-A. Begriff
-
-Durch den Werkvertrag verpflichtet sich der Unternehmer zur Herstellung eines Werkes und der Besteller zur Leistung einer Vergütung.
 Art. 364
-
 B. Wirkungen
 I. Pflichten des
 Unternehmers
@@ -9863,7 +9930,7 @@ Allgemeinen
 
 1 Der Unternehmer haftet im Allgemeinen für die gleiche Sorgfalt wie
 
-der Arbeitnehmer im Arbeitsverhältnis.175
+der Arbeitnehmer im Arbeitsverhältnis.177
 2 Er ist verpflichtet, das Werk persönlich auszuführen oder unter seiner
 
 persönlichen Leitung ausführen zu lassen, mit Ausnahme der Fälle, in
@@ -9903,21 +9970,22 @@ Vollendung nicht mehr vorauszusehen ist, so kann der Besteller, ohne
 den Lieferungstermin abzuwarten, vom Vertrage zurücktreten.
 2 Lässt sich während der Ausführung des Werkes eine mangelhafte
 
-oder sonst vertragswidrige Erstellung durch Verschulden des Unter175
+oder sonst vertragswidrige Erstellung durch Verschulden des Unternehmers bestimmt voraussehen, so kann ihm der Besteller eine angemessene Frist zur Abhilfe ansetzen oder ansetzen lassen mit der
+Androhung, dass im Unterlassungsfalle die Verbesserung oder die
+Fortführung des Werkes auf Gefahr und Kosten des Unternehmers
+einem Dritten übertragen werde.
 
-144
+177
 
 Fassung gemäss Ziff. II Art. 1 Ziff. 6 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972
 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+145
 
 220
 
-nehmers bestimmt voraussehen, so kann ihm der Besteller eine angemessene Frist zur Abhilfe ansetzen oder ansetzen lassen mit der
-Androhung, dass im Unterlassungsfalle die Verbesserung oder die
-Fortführung des Werkes auf Gefahr und Kosten des Unternehmers
-einem Dritten übertragen werde.
+Obligationenrecht
+
 Art. 367
 4. Haftung
 für Mängel
@@ -9971,18 +10039,19 @@ schweigend genehmigt, so ist der Unternehmer von seiner Haftpflicht
 befreit, soweit es sich nicht um Mängel handelt, die bei der Abnahme
 und ordnungsmässigen Prüfung nicht erkennbar waren oder vom
 Unternehmer absichtlich verschwiegen wurden.
-145
-
-220
-
-Obligationenrecht
-
 2 Stillschweigende Genehmigung wird angenommen, wenn der Bestel-
 
 ler die gesetzlich vorgesehene Prüfung und Anzeige unterlässt.
 3 Treten die Mängel erst später zu Tage, so muss die Anzeige sofort
 
 nach der Entdeckung erfolgen, widrigenfalls das Werk auch rücksichtlich dieser Mängel als genehmigt gilt.
+
+146
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 371
 e. Verjährung
 
@@ -10031,17 +10100,10 @@ b. Festsetzung
 nach dem Wert
 der Arbeit
 
-146
-
 Ist der Preis zum voraus entweder gar nicht oder nur ungefähr
 bestimmt worden, so wird er nach Massgabe des Wertes der Arbeit
 und der Aufwendungen des Unternehmers festgesetzt.
 
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
-Art. 375
 C. Beendigung
 I. Rücktritt
 wegen Überschreitung des
@@ -10049,9 +10111,17 @@ Kostenansatzes
 
 1 Wird ein mit dem Unternehmer verabredeter ungefährer Ansatz ohne
 
+Art. 375
 Zutun des Bestellers unverhältnismässig überschritten, so hat dieser
 sowohl während als nach der Ausführung des Werkes das Recht, vom
 Vertrag zurückzutreten.
+
+147
+
+220
+
+Obligationenrecht
+
 2 Bei Bauten, die auf Grund und Boden des Bestellers errichtet wer-
 
 den, kann dieser eine angemessene Herabsetzung des Lohnes verlangen oder, wenn die Baute noch nicht vollendet ist, gegen billigen
@@ -10105,16 +10175,16 @@ Unternehmers
 1 Stirbt der Unternehmer oder wird er ohne seine Schuld zur Vollen-
 
 dung des Werkes unfähig, so erlischt der Werkvertrag, wenn er mit
-147
-
-220
-
-Obligationenrecht
-
 Rücksicht auf die persönlichen Eigenschaften des Unternehmers eingegangen war.
 2 Der Besteller ist verpflichtet, den bereits ausgeführten Teil des Wer-
 
 kes, soweit dieser für ihn brauchbar ist, anzunehmen und zu bezahlen.
+
+148
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
 
 Zwölfter Titel: Der Verlagsvertrag
 Art. 380
@@ -10167,17 +10237,17 @@ Verleger nur zu einer Auflage berechtigt.
 2 Die Stärke der Auflage wird, wenn darüber nichts vereinbart wurde,
 
 vom Verleger festgesetzt, er hat aber auf Verlangen des Verlaggebers
-148
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 wenigstens so viele Exemplare drucken zu lassen, als zu einem gehörigen Umsatz erforderlich sind, und darf nach Vollendung des ersten
 Druckes keine neuen Abdrücke veranstalten.
 3 Wurde das Verlagsrecht für mehrere Auflagen oder für alle Auflagen
 
 übertragen und versäumt es der Verleger, eine neue Auflage zu veranstalten, nachdem die letzte vergriffen ist, so kann ihm der Verlaggeber
+149
+
+220
+
+Obligationenrecht
+
 gerichtlich eine Frist zur Herstellung einer neuen Auflage ansetzen
 lassen, nach deren fruchtlosem Ablauf der Verleger sein Recht verwirkt.
 Art. 384
@@ -10223,14 +10293,8 @@ VII. Übersetzungsrecht
 Das Recht, eine Übersetzung des Werkes zu veranstalten, bleibt, wenn
 nichts anderes mit dem Verleger vereinbart ist, ausschliesslich dem
 Verlaggeber vorbehalten.
-
-149
-
-220
-
-Obligationenrecht
-
 Art. 388
+
 1 Ein Honorar an den Verlaggeber gilt als vereinbart, wenn nach den
 VIII. Honorar
 des Verlaggebers
@@ -10238,6 +10302,13 @@ Umständen die Überlassung des Werkes nur gegen ein Honorar zu
 1. Höhe des
 Honorars
 erwarten war.
+
+150
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 2 Die Grösse desselben bestimmt der Richter auf das Gutachten von
 
 Sachverständigen.
@@ -10289,13 +10360,6 @@ dafür fordern kann.
 
 plare verpflichtet, wenn dies ohne unverhältnismässig hohe Kosten
 geschehen kann.
-
-150
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 392
 III. Endigungsgründe in der
 Person des
@@ -10306,6 +10370,12 @@ des Verlegers
 
 des Werkes stirbt oder unfähig oder ohne sein Verschulden verhindert
 wird, es zu vollenden.
+151
+
+220
+
+Obligationenrecht
+
 2 Ausnahmsweise kann der Richter, wenn die ganze oder teilweise
 
 Fortsetzung des Vertragsverhältnisses möglich und billig erscheint, sie
@@ -10358,19 +10428,18 @@ Auftrages
 
 Art. 396
 so bestimmt er sich nach der Natur des zu besorgenden Geschäftes.
-
-151
-
-220
-
-Obligationenrecht
-
 2 Insbesondere ist in dem Auftrage auch die Ermächtigung zu den
 
 Rechtshandlungen enthalten, die zu dessen Ausführung gehören.
 3 Einer besonderen Ermächtigung bedarf der Beauftragte, unter Vor-
 
 behalt der Bestimmungen des eidgenössischen oder kantonalen Prozessrechtes, wenn es sich darum handelt, einen Prozess anzuheben,
+152
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 einen Vergleich abzuschliessen, ein Schiedsgericht anzunehmen,
 wechselrechtliche Verbindlichkeiten einzugehen, Grundstücke zu veräussern oder zu belasten oder Schenkungen zu machen.
 Art. 397
@@ -10399,7 +10468,7 @@ Allgemeinen
 
 1 Der Beauftragte haftet im Allgemeinen für die gleiche Sorgfalt wie
 
-der Arbeitnehmer im Arbeitsverhältnis.176
+der Arbeitnehmer im Arbeitsverhältnis.178
 2 Er haftet dem Auftraggeber für getreue und sorgfältige Ausführung
 
 des ihm übertragenen Geschäftes.
@@ -10425,26 +10494,26 @@ bei der Wahl und Instruktion des Dritten.
 beiden Fällen kann der Auftraggeber die Ansprüche, die dem
 Beauftragten gegen den Dritten zustehen, unmittelbar gegen diesen
 geltend machen.
-
-176
-
-152
-
-Fassung gemäss Ziff. II Art. 1 Ziff. 7 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972
-(am Schluss des OR, Schl- und Ueb des X. Tit.).
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 400
+
 3. Rechenschaftsablegung
+
+178
 
 1 Der
 
 Beauftragte ist schuldig, auf Verlangen jederzeit über seine
 Geschäftsführung Rechenschaft abzulegen und alles, was ihm infolge
 derselben aus irgendeinem Grunde zugekommen ist, zu erstatten.
+
+Fassung gemäss Ziff. II Art. 1 Ziff. 7 des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972
+(am Schluss des OR, Schl- und Ueb des X. Tit.).
+
+153
+
+220
+
+Obligationenrecht
 
 2 Gelder mit deren Ablieferung er sich im Rückstande befindet, hat er
 
@@ -10506,21 +10575,20 @@ digt werden.
 2 Erfolgt dies jedoch zur Unzeit, so ist der zurücktretende Teil zum
 
 Ersatze des dem anderen verursachten Schadens verpflichtet.
-153
-
-220
-
-Obligationenrecht
-
 Art. 405
 1 Der Auftrag erlischt, sofern nicht das Gegenteil vereinbart ist oder
 2. Tod, Handlungsunfähigkeit,
 aus der Natur des Geschäftes gefolgert werden muss, durch den Tod,
 Konkurs
 
+154
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 durch eintretende Handlungsunfähigkeit und durch den Konkurs des
 Auftraggebers oder des Beauftragten.
-
 2 Falls jedoch das Erlöschen des Auftrages die Interessen des Auftrag-
 
 gebers gefährdet, so ist der Beauftragte, sein Erbe oder sein Vertreter
@@ -10534,7 +10602,7 @@ des Erlöschens
 Aus den Geschäften, die der Beauftragte führt, bevor er von dem Erlöschen des Auftrages Kenntnis erhalten hat, wird der Auftraggeber oder
 dessen Erbe verpflichtet, wie wenn der Auftrag noch bestanden hätte.
 
-Erster Abschnittbis:177
+Erster Abschnittbis:179
 Auftrag zur Ehe- oder zur Partnerschaftsvermittlung
 Art. 406a
 A. Begriff und
@@ -10569,25 +10637,25 @@ Rückreisekosten aufgekommen ist.
 3 Der Beauftragte kann vom Auftraggeber nur im Rahmen des im Ver-
 
 trag vorgesehenen Höchstbetrags Ersatz für die Rückreisekosten verlangen.
-
-177
-
-154
-
-Eingefügt durch Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 406c
 II. Bewilligungspflicht
+
+179
 
 1 Die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen
 
 oder an Personen aus dem Ausland bedarf der Bewilligung einer vom
 kantonalen Recht bezeichneten Stelle und untersteht deren Aufsicht.
+
+Eingefügt durch Anhang Ziff. 2 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+(AS 1999 1118 1144; BBl 1996 I 1).
+
+155
+
+220
+
+Obligationenrecht
+
 2 Der
 
 Bundesrat erlässt die Ausführungsvorschriften und regelt
@@ -10656,19 +10724,19 @@ eines beidseitig unterzeichneten Vertragsdoppels in Kraft. Innerhalb
 dieser Frist kann der Auftraggeber dem Beauftragten schriftlich seinen
 Rücktritt vom Vertrag erklären. Ein im Voraus erklärter Verzicht auf
 dieses Recht ist unverbindlich. Die Postaufgabe der Rücktrittserklärung am siebten Tag der Frist genügt.
-
-155
-
-220
-
-Obligationenrecht
-
 2 Vor Ablauf der Frist von sieben Tagen darf der Beauftragte vom
 
 Auftraggeber keine Zahlung entgegennehmen.
 3 Tritt der Auftraggeber vom Vertrag zurück, so kann von ihm keine
 
 Entschädigung verlangt werden.
+
+156
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 406f
 E. Rücktrittserklärung und
 Kündigung
@@ -10685,7 +10753,7 @@ zeichnung und während der Vertragsdauer über besondere Schwierigkeiten, die im
 2 Bei der Bearbeitung der Personendaten des Auftraggebers ist der
 
 Beauftragte zur Geheimhaltung verpflichtet; die Bestimmungen des
-Bundesgesetzes vom 19. Juni 1992178 über den Datenschutz bleiben
+Bundesgesetzes vom 19. Juni 1992180 über den Datenschutz bleiben
 vorbehalten.
 Art. 406h
 G. Herabsetzung
@@ -10713,30 +10781,29 @@ zum Empfange einer Weisung desselben die Zahlung zu verweigern.
 
 men, wenn die Annahme bezüglich eines bestimmten Betrages erklärt
 worden ist.
-
-178
-
-156
-
-SR 235.1
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 408
 B. Kreditauftrag
 I. Begriff und
 Form
+
+180
 
 1 Hat
 
 jemand den Auftrag erhalten und angenommen, in eigenem
 Namen und auf eigene Rechnung, jedoch unter Verantwortlichkeit des
 Auftraggebers, einem Dritten Kredit zu eröffnen oder zu erneuern, so
+
+SR 235.1
+
+157
+
+220
+
+Obligationenrecht
+
 haftet der Auftraggeber wie ein Bürge, sofern der Beauftragte die
 Grenzen des Kreditauftrages nicht überschritten hat.
-
 2 Für diese Verbindlichkeit bedarf es der schriftlichen Erklärung des
 
 Auftraggebers.
@@ -10783,17 +10850,17 @@ ist.
 
 so kann der Mäklerlohn erst verlangt werden, wenn die Bedingung
 eingetreten ist.
-
-157
-
-220
-
-Obligationenrecht
-
 3 Soweit dem Mäkler im Vertrage für Aufwendungen Ersatz zugesi-
 
 chert ist, kann er diesen auch dann verlangen, wenn das Geschäft nicht
 zustande kommt.
+
+158
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 414
 II. Festsetzung
 
@@ -10808,11 +10875,11 @@ Ist der Mäkler in einer Weise, die dem Vertrage widerspricht, für den
 andern tätig gewesen, oder hat er sich in einem Falle, wo es wider
 Treu und Glauben geht, auch von diesem Lohn versprechen lassen, so
 kann er von seinem Auftraggeber weder Lohn noch Ersatz für Aufwendungen beanspruchen.
-Art. 416179
+Art. 416181
 
 IV. ...
 
-Art. 417180
+Art. 417182
 V. Herabsetzung
 
 Ist für den Nachweis der Gelegenheit zum Abschluss oder für die
@@ -10826,22 +10893,9 @@ C. Vorbehalt
 kantonalen
 Rechtes
 
-179
-
 Es bleibt den Kantonen vorbehalten, über die Verrichtungen der Börsenmäkler, Sensale und Stellenvermittler besondere Vorschriften aufzustellen.
 
-Aufgehoben durch Anhang Ziff. 2 des BG vom 26. Juni 1998 (AS 1999 1118;
-BBl 1996 I 1).
-180 Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit
-1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
-
-158
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
-Vierter Abschnitt:181 Der Agenturvertrag
+Vierter Abschnitt:183 Der Agenturvertrag
 Art. 418a
 A. Allgemeines
 I. Begriff
@@ -10850,7 +10904,26 @@ I. Begriff
 
 mehrere Auftraggeber Geschäfte zu vermitteln oder in ihrem Namen
 und für ihre Rechnung abzuschliessen, ohne zu den Auftraggebern in
-einem Arbeitsverhältnis zu stehen.182
+einem Arbeitsverhältnis zu stehen.184
+
+181
+
+Aufgehoben durch Anhang Ziff. 2 des BG vom 26. Juni 1998 (AS 1999 1118;
+BBl 1996 I 1).
+182 Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit
+1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+183 Eingefügt durch Ziff. I des BG vom 4. Febr. 1949, in Kraft seit 1. Jan. 1950
+(AS 1949 I 802 808; BBl 1947 III 661). Siehe die SchlB zu diesem Abschn.
+(vierter Abschn. des XIII. Tit.) am Schluss des OR.
+184 Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit
+1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
+
+159
+
+220
+
+Obligationenrecht
+
 2 Auf Agenten, die als solche bloss im Nebenberuf tätig sind, finden
 
 die Vorschriften dieses Abschnittes insoweit Anwendung, als die Parteien nicht schriftlich etwas anderes vereinbart haben. Die Vorschriften
@@ -10865,7 +10938,7 @@ Recht
 
 lervertrag, auf den Abschlussagenten diejenigen über die Kommission
 ergänzend anwendbar.
-2 ...183
+2 ...185
 
 Art. 418c
 B. Pflichten
@@ -10892,22 +10965,6 @@ verbot
 sind, auch nach Beendigung des Vertrages nicht verwerten oder ande-
 
 ren mitteilen.
-181
-
-Eingefügt durch Ziff. I des BG vom 4. Febr. 1949, in Kraft seit 1. Jan. 1950
-(AS 1949 I 802 808; BBl 1947 III 661). Siehe die SchlB zu diesem Abschn.
-(vierter Abschn. des XIII. Tit.) am Schluss des OR.
-182 Fassung gemäss Ziff. II Art. 1 Ziff. 8 bzw. 9 des BG vom 25. Juni 1971, in Kraft seit
-1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
-183 Aufgehoben durch Ziff. I Bst. b des Anhangs zum BG vom 18. Dez. 1987 über das
-Internationale Privatrecht (IPRG – SR 291).
-
-159
-
-220
-
-Obligationenrecht
-
 2 Auf ein vertragliches Konkurrenzverbot sind die Bestimmungen über
 
 den Dienstvertrag entsprechend anwendbar. Ist ein Konkurrenzverbot
@@ -10915,18 +10972,30 @@ vereinbart, so hat der Agent bei Auflösung des Vertrages einen unabdingbaren An
 Art. 418e
 C. Vertretungsbefugnis
 
+185
+
+160
+
 1 Der Agent gilt nur als ermächtigt, Geschäfte zu vermitteln, Mängel-
 
 rügen und andere Erklärungen, durch die der Kunde sein Recht aus
 mangelhafter Leistung des Auftraggebers geltend macht oder sich vorbehält, entgegenzunehmen und die dem Auftraggeber zustehenden
 Rechte auf Sicherstellung des Beweises geltend zu machen.
+
+Aufgehoben durch Ziff. I Bst. b des Anhangs zum BG vom 18. Dez. 1987 über das
+Internationale Privatrecht (IPRG – SR 291).
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 2 Dagegen gilt er nicht als ermächtigt, Zahlungen entgegenzunehmen,
 
 Zahlungsfristen zu gewähren oder sonstige Änderungen des Vertrages
 mit den Kunden zu vereinbaren.
 3 Die Artikel 34 und 44 Absatz 3 des Bundesgesetzes vom 2. April
 
-1908184 über den Versicherungsvertrag bleiben vorbehalten.
+1908186 über den Versicherungsvertrag bleiben vorbehalten.
 Art. 418f
 D. Pflichten des
 Auftraggebers
@@ -10960,17 +11029,6 @@ Geschäfte dieser Art geworben hat.
 
 kreis ausschliesslich zugewiesen ist, hat Anspruch auf die vereinbarte
 oder, mangels Abrede, auf die übliche Provision für alle Geschäfte, die
-
-184
-
-160
-
-SR 221.229.1
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 mit Kunden dieses Gebietes oder Kundenkreises während des Agenturverhältnisses abgeschlossen werden.
 3 Soweit
 
@@ -10988,6 +11046,16 @@ vom Auftraggeber nicht zu vertretenden Grunde unterbleibt.
 2 Er fällt hingegen gänzlich dahin, wenn die Gegenleistung für die
 
 vom Auftraggeber bereits erbrachten Leistungen ganz oder zu einem
+186
+
+SR 221.229.1
+
+161
+
+220
+
+Obligationenrecht
+
 so grossen Teil unterbleibt, dass dem Auftraggeber die Bezahlung
 einer Provision nicht zugemutet werden kann.
 Art. 418i
@@ -10995,12 +11063,12 @@ c. Fälligkeit
 
 Soweit nicht etwas anderes vereinbart oder üblich ist, wird die Provision auf das Ende des Kalenderhalbjahres, in dem das Geschäft abgeschlossen wurde, im Versicherungsgeschäft jedoch nach Massgabe der
 Bezahlung der ersten Jahresprämie fällig.
+Art. 418k
 
 d. Abrechnung
 
 1 Ist der Agent nicht durch schriftliche Abrede zur Aufstellung einer
 
-Art. 418k
 Provisionsabrechnung verpflichtet, so hat ihm der Auftraggeber auf
 jeden Fälligkeitstermin eine schriftliche Abrechnung unter Angabe der
 provisionspflichtigen Geschäfte zu übergeben.
@@ -11027,12 +11095,6 @@ Tätigkeit
 
 zu bezahlen, wenn er ihn durch Verletzung seiner gesetzlichen oder
 vertraglichen Pflichten schuldhaft daran verhindert, die Provision in
-161
-
-220
-
-Obligationenrecht
-
 dem vereinbarten oder nach den Umständen zu erwartenden Umfange
 zu verdienen. Eine gegenteilige Abrede ist ungültig.
 2 Wird ein Agent, der für keinen andern Auftraggeber gleichzeitig tätig
@@ -11041,6 +11103,13 @@ sein darf, durch Krankheit, schweizerischen obligatorischen Militärdienst oder 
 verhindert, so hat er für verhältnismässig kurze Zeit Anspruch auf eine
 angemessene Entschädigung nach Massgabe des eingetretenen Verdienstausfalles, sofern das Agenturverhältnis mindestens ein Jahr
 gedauert hat. Auf dieses Recht kann der Agent nicht zum voraus verzichten.
+
+162
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 418n
 IV. Kosten
 und Auslagen
@@ -11085,13 +11154,6 @@ ein Jahr.
 3 Hat der Auflösung des Vertrages eine Kündigung vorauszugehen, so
 
 gilt ihre beiderseitige Unterlassung als Erneuerung des Vertrages.
-
-162
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 418q
 II. Kündigung
 1. Im
@@ -11106,6 +11168,13 @@ ersten Jahr der Vertragsdauer beiderseits auf das Ende des der Kündigung folgen
 es mit einer Kündigungsfrist von zwei Monaten auf das Ende eines
 Kalendervierteljahres gekündigt werden. Es kann jedoch eine längere
 Kündigungsfrist oder ein anderer Endtermin vereinbart werden.
+
+163
+
+220
+
+Obligationenrecht
+
 3 Für Auftraggeber und Agenten dürfen keine verschiedenen Kündi-
 
 gungsfristen vereinbart werden.
@@ -11156,16 +11225,11 @@ Art. 418u
 2. Entschädigung 1 Hat der Agent durch seine Tätigkeit den Kundenkreis des Auftragfür die Kundgebers wesentlich erweitert, und erwachsen diesem oder seinem
 schaft
 
-163
-
-220
-
-Obligationenrecht
-
 Rechtsnachfolger aus der Geschäftsverbindung mit der geworbenen
 Kundschaft auch nach Auflösung des Agenturverhältnisses erhebliche
 Vorteile, so haben der Agent oder seine Erben, soweit es nicht unbillig
 ist, einen unabdingbaren Anspruch auf eine angemessene Entschädigung.
+
 2 Dieser Anspruch beträgt höchstens einen Nettojahresverdienst aus
 
 diesem Vertragsverhältnis, berechnet nach dem Durchschnitt der letzten fünf Jahre oder, wenn das Verhältnis nicht so lange gedauert hat,
@@ -11174,8 +11238,14 @@ nach demjenigen der ganzen Vertragsdauer.
 
 Anspruch besteht, wenn das Agenturverhältnis aus einem
 Grund aufgelöst worden ist, den der Agent zu vertreten hat.
-Art. 418v
 
+164
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
+Art. 418v
 V. Rückgabepflichten
 
 Jede Vertragspartei hat auf den Zeitpunkt der Beendigung des Agenturverhältnisses der andern alles herauszugeben, was sie von ihr für die
@@ -11212,18 +11282,11 @@ III. Haftung des
 vertragsunfähigen
 Geschäftsführers
 
-164
-
 1 War der Geschäftsführer unfähig, sich durch Verträge zu verpflich-
 
 ten, so haftet er aus der Geschäftsführung nur, soweit er bereichert ist
 oder auf böswillige Weise sich der Bereicherung entäussert hat.
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
 2 Vorbehalten
-
-220
 
 bleibt eine weitergehende Haftung aus unerlaubten
 
@@ -11243,6 +11306,13 @@ den Verhältnissen angemessen waren, samt Zinsen zu ersetzen und ihn
 in demselben Masse von den übernommenen Verbindlichkeiten zu
 befreien sowie für andern Schaden ihm nach Ermessen des Richters
 Ersatz zu leisten.
+
+165
+
+220
+
+Obligationenrecht
+
 2 Diesen Anspruch hat der Geschäftsführer, wenn er mit der gehörigen
 
 Sorgfalt handelte, auch in dem Falle, wo der beabsichtigte Erfolg nicht
@@ -11279,12 +11349,6 @@ Sachen oder Wertpapieren zu besorgen übernimmt.
 
 Auftrag zur Anwendung, soweit nicht die Bestimmungen dieses Titels
 etwas anderes enthalten.
-165
-
-220
-
-Obligationenrecht
-
 Art. 426
 II. Pflichten des
 Kommissionärs
@@ -11302,9 +11366,16 @@ Art. 427
 2. Behandlung
 des Kommissionsgutes
 
+166
+
 1 Wenn das zum Verkaufe zugesandte Kommissionsgut sich in einem
 
 erkennbar mangelhaften Zustande befindet, so hat der Kommissionär
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 die Rechte gegen den Frachtführer zu wahren, für den Beweis des
 mangelhaften Zustandes und soweit möglich für Erhaltung des Gutes
 zu sorgen und dem Kommittenten ohne Verzug Nachricht zu geben.
@@ -11348,14 +11419,8 @@ jedoch der Handelsgebrauch am Orte des Geschäftes das
 Kreditieren des Kaufpreises mit sich bringt, ist in Ermangelung einer
 anderen Bestimmung des Kommittenten auch der Kommissionär dazu
 berechtigt.
-
-166
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 430
+
 5. DelcredereStehen
 
 1 Abgesehen von dem Falle, wo der Kommissionär unbefugterweise
@@ -11367,6 +11432,13 @@ Handelsgebrauch ist.
 2 Der Kommissionär, der für den Schuldner einsteht, ist zu einer Ver-
 
 gütung (Delcredere-Provision) berechtigt.
+
+167
+
+220
+
+Obligationenrecht
+
 Art. 431
 III. Rechte des
 Kommissionärs
@@ -11420,12 +11492,6 @@ des Kommissionsgutes
 
 Art. 435
 ruf des Auftrages der Kommittent mit der Zurücknahme des Gutes
-167
-
-220
-
-Obligationenrecht
-
 oder mit der Verfügung darüber ungebührlich zögert, so ist der Kommissionär berechtigt, bei der zuständigen Amtsstelle des Ortes, wo die
 Sache sich befindet, die Versteigerung zu verlangen.
 2 Die Versteigerung kann, wenn am Orte der gelegenen Sache weder
@@ -11435,6 +11501,13 @@ Anhören der Gegenpartei angeordnet werden.
 3 Der Versteigerung muss aber eine amtliche Mitteilung an den Kom-
 
 mittenten vorausgehen, sofern das Gut nicht einer schnellen Entwertung ausgesetzt ist.
+
+168
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 436
 5. Eintritt als
 Eigenhändler
@@ -11477,16 +11550,10 @@ Art. 439
 
 B. Speditionsvertrag
 
-168
-
 Wer gegen Vergütung die Versendung oder Weitersendung von
 Gütern für Rechnung des Versenders, aber in eigenem Namen, zu
 besorgen übernimmt (Spediteur), ist als Kommissionär zu betrachten,
 steht aber in Bezug auf den Transport der Güter unter den Bestimmungen über den Frachtvertrag.
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
 
 Sechzehnter Titel: Der Frachtvertrag
 Art. 440
@@ -11495,6 +11562,13 @@ A. Begriff
 1 Frachtführer ist, wer gegen Vergütung (Frachtlohn) den Transport
 
 von Sachen auszuführen übernimmt.
+
+169
+
+220
+
+Obligationenrecht
+
 2 Für den Frachtvertrag kommen die Vorschriften über den Auftrag zur
 
 Anwendung, soweit nicht die Bestimmungen dieses Titels etwas anderes enthalten.
@@ -11551,18 +11625,19 @@ Anzeige von der Ankunft des Gutes zum Zwecke der Abholung abgesandt hat;
 
 wenn der Empfänger nach Ankunft des Gutes am Bestimmungsorte die Ablieferung verlangt hat.
 
-169
-
-220
-
-Obligationenrecht
-
 2 In diesen Fällen hat der Frachtführer ausschliesslich die Anweisun-
 
 gen des Empfängers zu befolgen, ist jedoch hiezu, falls sich der
 Absender einen Empfangsschein hat geben lassen und das Gut noch
 nicht am Bestimmungsorte angekommen ist, nur dann verpflichtet,
 wenn dem Empfänger dieser Empfangsschein zugestellt worden ist.
+
+170
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 444
 II. Stellung des
 Frachtführers
@@ -11613,20 +11688,12 @@ Gutes
 1 Wenn ein Frachtgut verloren oder zugrunde gegangen ist, so hat der
 
 Art. 447
-
-170
-
 Frachtführer den vollen Wert zu ersetzen, sofern er nicht beweist, dass
 der Verlust oder Untergang durch die natürliche Beschaffenheit des
 Gutes oder durch ein Verschulden oder eine Anweisung des Absenders
 oder des Empfängers verursacht sei oder auf Umständen beruhe, die
 durch die Sorgfalt eines ordentlichen Frachtführers nicht abgewendet
 werden konnten.
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 2 Als ein Verschulden des Absenders ist zu betrachten, wenn er den
 
 Frachtführer von dem besonders hohen Wert des Frachtgutes nicht
@@ -11634,6 +11701,13 @@ unterrichtet hat.
 3 Verabredungen, wonach ein den vollen Wert übersteigendes Inter-
 
 esse oder weniger als der volle Wert zu ersetzen ist, bleiben vorbehalten.
+
+171
+
+220
+
+Obligationenrecht
+
 Art. 448
 b. Verspätung,
 Beschädigung,
@@ -11687,11 +11761,6 @@ erkennbaren Schaden, falls der Empfänger solchen innerhalb der Zeit,
 in der ihm nach den Umständen die Prüfung möglich oder zuzumuten
 war, entdeckt und den Frachtführer sofort nach der Entdeckung davon
 benachrichtigt hat.
-171
-
-220
-
-Obligationenrecht
 
 3 Diese Benachrichtigung muss jedoch spätestens acht Tage nach der
 
@@ -11702,6 +11771,12 @@ Art. 453
 1 In allen Streitfällen kann die am Orte der gelegenen Sache zuständige
 
 Amtsstelle auf Begehren eines der beiden Teile Hinterlegung des
+172
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Frachtgutes in dritte Hand oder nötigenfalls nach Feststellung des
 Zustandes den Verkauf anordnen.
 2 Der Verkauf kann durch Bezahlung oder Hinterlegung des Betrages
@@ -11748,23 +11823,22 @@ einer
 öffentlichen
 Transportanstalt
 
-172
-
 1 Ein Frachtführer oder Spediteur, der sich zur Ausführung des von
 
 ihm übernommenen Transportes einer öffentlichen Transportanstalt
 bedient oder zur Ausführung des von einer solchen übernommenen
 Transportes mitwirkt, unterliegt den für diese geltenden besonderen
 Bestimmungen über den Frachtverkehr.
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 2 Abweichende Vereinbarungen zwischen dem Frachtführer oder Spe-
 
 diteur und dem Auftraggeber bleiben jedoch vorbehalten.
 3 Dieser Artikel findet keine Anwendung auf Camionneure.
+
+173
+
+220
+
+Obligationenrecht
 
 Art. 457
 E. Haftung des
@@ -11818,15 +11892,17 @@ kann mehreren Personen zu gemeinsamer Unterschrift erteilt
 werden (Kollektiv-Prokura), mit der Wirkung, dass die Unterschrift
 des Einzelnen ohne die vorgeschriebene Mitwirkung der übrigen nicht
 verbindlich ist.
-173
-
-220
-
-Obligationenrecht
 
 3 Andere Beschränkungen der Prokura haben gegenüber gutgläubigen
 
 Dritten keine rechtliche Wirkung.
+
+174
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 461
 IV. Löschung
 der Prokura
@@ -11852,7 +11928,7 @@ Geschäfte gewöhnlich mit sich bringt.
 
 selverbindlichkeiten, zur Aufnahme von Darlehen und zur Prozessführung nur ermächtigt, wenn ihm eine solche Befugnis ausdrücklich
 erteilt worden ist.
-Art. 463185
+Art. 463187
 C. ...
 
 Art. 464
@@ -11863,24 +11939,24 @@ D. Konkurrenzverbot
 des ganzen Gewerbes bestellt ist oder in einem Arbeitsverhältnis zum
 Inhaber des Gewerbes steht, darf ohne Einwilligung des Geschäftsherrn weder für eigene Rechnung noch für Rechnung eines Dritten
 Geschäfte machen, die zu den Geschäftszweigen des Geschäftsherrn
-gehören.186
+gehören.188
 2 Bei Übertretung dieser Vorschrift kann der Geschäftsherr Ersatz des
 
 verursachten Schadens fordern und die betreffenden Geschäfte auf
 eigene Rechnung übernehmen.
 
-185
+187
 
 Aufgehoben durch Ziff. II Art. 6 Ziff. 1 des BG vom 25. Juni 1971 (am Schluss des OR,
 Schl- und Ueb des X. Tit.).
-186 Fassung gemäss Ziff. II Art. 1 Ziff. 10 des BG vom 25. Juni 1971, in Kraft seit
+188 Fassung gemäss Ziff. II Art. 1 Ziff. 10 des BG vom 25. Juni 1971, in Kraft seit
 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
-174
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+175
 
 220
+
+Obligationenrecht
 
 Art. 465
 E. Erlöschen
@@ -11892,7 +11968,7 @@ Handlungsvollmachten
 
 unbeschadet der Rechte, die sich aus einem unter den Beteiligten
 bestehenden Einzelarbeitsvertrag, Gesellschaftsvertrag, Auftrag od.
-dgl. ergeben können.187
+dgl. ergeben können.189
 2 Der
 
 Tod des Geschäftsherrn oder der Eintritt seiner Handlungsunfähigkeit hat das Erlöschen der Prokura oder Handlungsvollmacht
@@ -11939,16 +12015,16 @@ ihm nur solche Einreden entgegensetzen, die sich aus ihrem persönlichen Verhäl
 Lage dadurch, dass er an den Anweisungsempfänger Zahlung leisten
 soll, in keiner Weise verschlimmert wird, ist er zur Zahlung an diesen
 verpflichtet.
-187
+189
+
+176
 
 Fassung gemäss Ziff. II Art. 1 Ziff. 11 des BG vom 25. Juni 1971, in Kraft seit
 1. Jan. 1972 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
-175
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
-
-Obligationenrecht
 
 3 Vor
 
@@ -12010,15 +12086,14 @@ Art. 473
 II. Pflichten des
 Hinterlegers
 
-176
-
 1 Der Hinterleger haftet dem Aufbewahrer für die mit Erfüllung des
 
 Vertrages notwendig verbundenen Auslagen.
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+177
 
 220
+
+Obligationenrecht
 
 2 Er haftet ihm für den durch die Hinterlegung verursachten Schaden,
 
@@ -12085,11 +12160,11 @@ sprucht, so ist der Aufbewahrer dennoch zur Rückgabe an den Hinterleger verpfli
 gelegt oder die Eigentumsklage gegen ihn anhängig gemacht worden
 ist.
 
-177
+178
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
-
-Obligationenrecht
 
 2 Von diesen Hindernissen hat er den Hinterleger sofort zu benach-
 
@@ -12145,11 +12220,11 @@ als rätlich erscheinen lassen.
 
 während der Geschäftszeit sowie jederzeit die nötigen Erhaltungsmassregeln zu gestatten.
 
-178
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+179
 
 220
+
+Obligationenrecht
 
 Art. 484
 III. Vermengung
@@ -12212,11 +12287,11 @@ Haftung besteht jedoch, wenn dem Gastwirte oder seinen
 Dienstleuten kein Verschulden zur Last fällt, für die Sachen eines
 jeden einzelnen Gastes nur bis zum Betrage von 1000 Franken.
 
-179
+180
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
-
-Obligationenrecht
 
 Art. 488
 2. Haftung für
@@ -12278,13 +12353,13 @@ und Unterkunft zustehen.
 
 entsprechende Anwendung.
 
-180
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+181
 
 220
 
-Zwanzigster Titel:188 Die Bürgschaft
+Obligationenrecht
+
+Zwanzigster Titel:190 Die Bürgschaft
 Art. 492
 A. Voraussetzungen
 I. Begriff
@@ -12324,16 +12399,16 @@ die gegenüber der Eidgenossenschaft oder ihren
 für Frachten eingegangen werden, bedürfen in allen Fällen lediglich
 der schriftlichen Erklärung des Bürgen und der Angabe des zahlenmässig bestimmten Höchstbetrages seiner Haftung in der Bürgschaftsurkunde selbst.
 
-188
+190
+
+182
 
 Fassung gemäss Ziff. I des BG vom 10. Dez. 1941, in Kraft seit 1. Juli 1942
 (AS 58 279 290 644; BBl 1939 II 841). Die Ueb zu diesem Tit. siehe am Schluss des OR.
 
-181
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
-
-Obligationenrecht
 
 4 Ist
 
@@ -12365,12 +12440,12 @@ des Ehegatten
 
 der im einzelnen Fall vorgängig oder spätestens gleichzeitig abgegebenen schriftlichen Zustimmung des Ehegatten, wenn die Ehe nicht
 durch richterliches Urteil getrennt ist.
-2 ...189
+2 ...191
 3 Für nachträgliche Abänderungen einer Bürgschaft ist die Zustim-
 
 mung des andern Ehegatten nur erforderlich, wenn der Haftungsbetrag
 erhöht oder eine einfache Bürgschaft in eine Solidarbürgschaft umgewandelt werden soll, oder wenn die Änderung eine erhebliche Verminderung der Sicherheiten bedeutet.
-4 ...190
+4 ...192
 
 Art. 495
 B. Inhalt
@@ -12378,8 +12453,6 @@ I. Besonderheiten der
 einzelnen Bürgschaftsarten
 1. Einfache
 Bürgschaft
-
-189
 
 1 Der Gläubiger kann den einfachen Bürgen erst dann zur Zahlung an-
 
@@ -12389,16 +12462,18 @@ Gläubiger unter Anwendung der erforderlichen Sorgfalt bis zur Ausstellung eines
 den Wohnsitz ins Ausland verlegt hat und in der Schweiz nicht mehr
 belangt werden kann, oder wenn infolge Verlegung seines Wohnsitzes
 
+191
+
 Aufgehoben durch Ziff. I des BG vom 17. Juni 2005 (Bürgschaften. Zustimmung des
 Ehegatten), mit Wirkung seit 1. Dez. 2005 (AS 2005 5097 5098; BBl 2004 4955 4965).
-190 Aufgehoben durch Ziff. II 2 des BG vom 5. Okt. 1984 über die Änderung des ZGB
+192 Aufgehoben durch Ziff. II 2 des BG vom 5. Okt. 1984 über die Änderung des ZGB
 (AS 1986 122; BBl 1979 II 1191).
 
-182
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+183
 
 220
+
+Obligationenrecht
 
 im Ausland eine erhebliche Erschwerung der Rechtsverfolgung eingetreten ist.
 2 Bestehen für die verbürgte Forderung Pfandrechte, so kann der ein-
@@ -12448,11 +12523,11 @@ haben und für diese Schuld in der Schweiz belangt werden können,
 Betreibung eingeleitet worden ist. Das gleiche Recht steht ihm zu,
 soweit seine Mitbürgen für den auf sie entfallenden Teil Zahlung
 geleistet oder Realsicherheit gestellt haben. Für die geleisteten Zahlungen hat der Bürge, wenn nicht etwas anderes vereinbart worden ist,
-183
+184
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
-
-Obligationenrecht
 
 Rückgriff auf die solidarisch neben ihm haftenden Mitbürgen, soweit
 nicht jeder von ihnen den auf ihn entfallenden Teil bereits geleistet hat.
@@ -12489,8 +12564,6 @@ zum Gläubiger
 a. Umfang
 der Haftung
 
-184
-
 1 Der Bürge haftet in allen Fällen nur bis zu dem in der Bürgschafts-
 
 urkunde angegebenen Höchstbetrag.
@@ -12517,9 +12590,11 @@ vertragsmässige Zinse bis zum Betrage des laufenden und
 eines verfallenen Jahreszinses, oder gegebenenfalls für eine
 laufende und eine verfallene Annuität.
 
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+185
 
 220
+
+Obligationenrecht
 
 3 Wenn sich nicht etwas anderes aus dem Bürgschaftsvertrag oder aus
 
@@ -12561,11 +12636,11 @@ die Leistungspflicht eines im Ausland wohnhaften Hauptschuldners durch die ausl�
 Schweiz wohnhafte Bürge sich ebenfalls darauf berufen, soweit er auf
 diese Einrede nicht verzichtet hat.
 
-185
+186
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
-
-Obligationenrecht
 
 Art. 502
 d. Einreden
@@ -12597,23 +12672,23 @@ hung der Bürgschaft vorhandene oder vom Hauptschuldner nachträglich erlangte u
 2 Bei der Amts- und Dienstbürgschaft ist der Gläubiger dem Bürgen
 
 überdies verantwortlich, wenn infolge Unterlassung der Aufsicht über
-den Arbeitnehmer, zu der er verpflichtet ist, oder der ihm sonst zumutbaren Sorgfalt die Schuld entstanden ist oder einen Umfang angenommen hat, den sie andernfalls nicht angenommen hätte.191
+den Arbeitnehmer, zu der er verpflichtet ist, oder der ihm sonst zumutbaren Sorgfalt die Schuld entstanden ist oder einen Umfang angenommen hat, den sie andernfalls nicht angenommen hätte.193
 3 Der Gläubiger hat dem Bürgen, der ihn befriedigt, die zur Geltend-
 
 machung seiner Rechte dienlichen Urkunden herauszugeben und die
 nötigen Aufschlüsse zu erteilen. Ebenso hat er ihm die bei der Eingehung der Bürgschaft vorhandenen oder vom Hauptschuldner nachträglich eigens für diese Forderung bestellten Pfänder und anderweitigen Sicherheiten herauszugeben oder die für ihre Übertragung erforderlichen Handlungen vorzunehmen. Die dem Gläubiger für andere
 Forderungen zustehenden Pfand- und Retentionsrechte bleiben vorbehalten, soweit sie denjenigen des Bürgen im Rang vorgehen.
 
-191
-
-186
+193
 
 Fassung gemäss Ziff. II Art. 1 Ziff. 12 des BG vom 25. Juni 1971 in Kraft seit 1. Jan. 1972
 (am Schluss des OR, Schl- und Ueb des X. Tit.).
 
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+187
 
 220
+
+Obligationenrecht
 
 4 Weigert sich der Gläubiger ungerechtfertigterweise, diese Handlun-
 
@@ -12670,14 +12745,14 @@ a. Recht auf
 Sicherstellung
 und Befreiung
 
+188
+
 Der Bürge kann vom Hauptschuldner Sicherstellung und, wenn die
 Hauptschuld fällig ist, Befreiung von der Bürgschaft verlangen:
 
-187
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
-
-Obligationenrecht
 
 1.
 
@@ -12732,11 +12807,11 @@ Hauptschuldner wegen Irrtums oder Vertragsunfähigkeit unverbindlichen Schuld st
 Auftrag des Hauptschuldners übernommen, so haftet ihm dieser nach
 den Grundsätzen über den Auftrag.
 
-188
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+189
 
 220
+
+Obligationenrecht
 
 Art. 508
 bb. Anzeigepflicht
@@ -12794,15 +12869,17 @@ II. Bürgschaft
 auf Zeit;
 Rücktritt
 
+190
+
 1 Ist eine zukünftige Forderung verbürgt, so kann der Bürge die Bürg-
 
 schaft, solange die Forderung nicht entstanden ist, jederzeit durch eine
 schriftliche Erklärung an den Gläubiger widerrufen, sofern die Vermögensverhältnisse des Hauptschuldners sich seit der Unterzeichnung der
-Bürgschaft wesentlich verschlechtert haben oder wenn sich erst nach189
+Bürgschaft wesentlich verschlechtert haben oder wenn sich erst nach-
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
-
-Obligationenrecht
 
 träglich herausstellt, dass seine Vermögenslage wesentlich schlechter
 ist, als der Bürge in guten Treuen angenommen hatte. Bei einer Amtsoder Dienstbürgschaft ist der Rücktritt nicht mehr möglich, wenn das
@@ -12861,11 +12938,11 @@ keine bestimmte Amtsdauer, so kann der Amtsbürge die
 Bürgschaft je auf das Ende des vierten Jahres nach dem Amtsantritt
 unter Wahrung einer Kündigungsfrist von einem Jahr kündigen.
 
-190
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+191
 
 220
+
+Obligationenrecht
 
 3 Bei
 
@@ -12912,13 +12989,13 @@ Spielforderung behandelt.
 
 Schweiz ein Rechtsschutz nur gewährt, wenn die zuständige schweizerische Behörde den Vertrieb der Lose bewilligt hat.
 
-191
+192
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Obligationenrecht
-
-Art. 515a192
+Art. 515a194
 D. Spiel in
 Spielbanken,
 Darlehen von
@@ -12969,25 +13046,27 @@ ist, so wird der volle Betrag geschuldet.
 
 biger berechtigt, seine Ansprüche in Form einer Kapitalforderung geltend zu machen, deren Wert durch das Kapital bestimmt wird, womit
 die nämliche Leibrente zur Zeit der Konkurseröffnung bei einer soliden Rentenanstalt bestellt werden könnte.
-
-192
-
-192
-
-Eingefügt durch Anhang Ziff. 5 des Spielbankengesetzes vom 18. Dez. 1998, in Kraft seit
-1. April 2000 (SR 935.52).
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 519
-2. Übertragbarkeit193
+2. Übertragbarkeit195
 
 1 Der Leibrentengläubiger kann, sofern nicht etwas anderes vereinbart
 
 ist, die Ausübung seiner Rechte abtreten.
-2 ...194
+
+194
+
+Eingefügt durch Anhang Ziff. 5 des Spielbankengesetzes vom 18. Dez. 1998, in Kraft seit
+1. April 2000 (SR 935.52).
+195 Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
+(AS 1995 1227 1307; BBl 1991 III 1).
+
+193
+
+220
+
+Obligationenrecht
+
+2 ...196
 
 Art. 520
 IV. Leibrenten
@@ -12997,7 +13076,7 @@ Versicherungsvertrag
 
 Die Bestimmungen dieses Gesetzes über den Leibrentenvertrag finden
 keine Anwendung auf Leibrentenverträge, die unter dem Bundesgesetz
-vom 2. April 1908195 über den Versicherungsvertrag stehen, vorbehältlich der Vorschrift betreffend die Entziehbarkeit des Rentenanspruchs.
+vom 2. April 1908197 über den Versicherungsvertrag stehen, vorbehältlich der Vorschrift betreffend die Entziehbarkeit des Rentenanspruchs.
 
 B. Verpfründung
 I. Begriff
@@ -13027,25 +13106,11 @@ Hat der Pfründer dem Pfrundgeber ein Grundstück übertragen so steht
 ihm für seine Ansprüche das Recht auf ein gesetzliches Pfandrecht an
 diesem Grundstück gleich einem Verkäufer zu.
 
-193
-
-Fassung gemäss Anhang Ziff. 6 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
-(AS 1995 1227 1307; BBl 1991 III 1).
-194 Aufgehoben durch Anhang Ziff. 6 des BG vom 16. Dez. 1994 (AS 1995 1227;
-BBl 1991 III 1).
-195 SR 221.229.1
-
-193
-
-220
-
-Obligationenrecht
-
-Art. 524
 III. Inhalt
 
 1 Der Pfründer tritt in häusliche Gemeinschaft mit dem Pfrundgeber,
 
+Art. 524
 und dieser ist verpflichtet, ihm zu leisten, was der Pfründer nach dem
 Wert des Geleisteten und nach den Verhältnissen, in denen er bishin
 gestanden hat, billigerweise erwarten darf.
@@ -13053,6 +13118,18 @@ gestanden hat, billigerweise erwarten darf.
 
 und schuldet ihm in Krankheitsfällen die nötige Pflege und ärztliche
 Behandlung.
+196
+
+Aufgehoben durch Anhang Ziff. 6 des BG vom 16. Dez. 1994 (AS 1995 1227;
+BBl 1991 III 1).
+197 SR 221.229.1
+
+194
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 3 Pfrundanstalten können diese Leistungen in ihren Hausordnungen
 
 unter Genehmigung durch die zuständige Behörde als Vertragsinhalt
@@ -13092,19 +13169,12 @@ Art. 527
 2. Einseitige
 Aufhebung
 
-194
-
 1 Sowohl der Pfründer als der Pfrundgeber kann die Verpfründung
 
 einseitig aufheben, wenn infolge von Verletzung der vertraglichen
 Pflichten das Verhältnis unerträglich geworden ist oder wenn andere
 wichtige Gründe dessen Fortsetzung übermässig erschweren oder
 unmöglich machen.
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 2 Wird die Verpfründung aus einem solchen Grunde aufgehoben, so
 
 hat neben der Rückgabe des Geleisteten der schuldige Teil dem
@@ -13113,6 +13183,13 @@ schuldlosen eine angemessene Entschädigung zu entrichten.
 
 Begehren einer Partei oder von Amtes wegen die häusliche Gemeinschaft aufheben und dem Pfründer zum Ersatz dafür eine Leibrente
 zusprechen.
+
+195
+
+220
+
+Obligationenrecht
+
 Art. 528
 3. Aufhebung
 beim Tod des
@@ -13162,18 +13239,18 @@ I. Beiträge
 
 che Beiträge, und zwar in der Art und dem Umfange zu leisten, wie
 der vereinbarte Zweck es erheischt.
-
-195
-
-220
-
-Obligationenrecht
-
 3 In Bezug auf die Tragung der Gefahr und die Gewährspflicht finden,
 
 sofern der einzelne Gesellschafter den Gebrauch einer Sache zu überlassen hat, die Grundsätze des Mietvertrages und, sofern er Eigentum
 zu übertragen hat, die Grundsätze des Kaufvertrages entsprechende
 Anwendung.
+
+196
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 532
 II. Gewinn
 und Verlust
@@ -13222,13 +13299,6 @@ handeln, es hat aber jeder andere zur Geschäftsführung befugte Gesellschafter 
 von Rechtshandlungen, die über den gewöhnlichen Betrieb der
 gemeinschaftlichen Geschäfte hinausgehen, ist, sofern nicht Gefahr im
 Verzuge liegt, die Einwilligung sämtlicher Gesellschafter erforderlich.
-
-196
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 536
 V. Verantwortlichkeit unter
 sich
@@ -13236,8 +13306,14 @@ sich
 
 Kein Gesellschafter darf zu seinem besonderen Vorteile Geschäfte
 betreiben, durch die der Zweck der Gesellschaft vereitelt oder beeinträchtigt würde.
-Art. 537
 
+197
+
+220
+
+Obligationenrecht
+
+Art. 537
 2. Ansprüche aus 1 Für Auslagen oder Verbindlichkeiten, die ein Gesellschafter in den
 der Tätigkeit für
 die Gesellschaft Angelegenheiten der Gesellschaft macht oder eingeht, sowie für Ver-
@@ -13286,13 +13362,6 @@ Gesellschafter selbst dann entzogen werden, wenn der Gesellschaftsvertrag etwas 
 3 Ein wichtiger Grund liegt namentlich vor, wenn der Geschäftsführer
 
 sich einer groben Pflichtverletzung schuldig gemacht oder die Fähigkeit zu einer guten Geschäftsführung verloren hat.
-
-197
-
-220
-
-Obligationenrecht
-
 Art. 540
 VII. Geschäftsführende und
 nicht geschäftsführende Gesellschafter
@@ -13306,6 +13375,13 @@ schaftsvertrage etwas anderes vorgesehen ist, kommen auf das Verhältnis der ges
 
 Gesellschaftsangelegenheiten besorgt, oder wenn ein zur Geschäftsführung befugter Gesellschafter seine Befugnis überschreitet, so finden
 die Vorschriften über die Geschäftsführung ohne Auftrag Anwendung.
+
+198
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 541
 2. Einsicht in die
 Gesellschaftsangelegenheiten
@@ -13348,13 +13424,6 @@ sich bringen.
 
 oder sämtliche Gesellschafter Dritten gegenüber zu vertreten, wird
 vermutet, sobald ihm die Geschäftsführung überlassen ist.
-
-198
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 544
 II. Wirkung
 der Vertretung
@@ -13371,6 +13440,13 @@ den Liquidationsanteil ihres Schuldners in Anspruch nehmen.
 
 einem Dritten gegenüber Verpflichtungen eingegangen, so haften sie
 ihm solidarisch, unter Vorbehalt anderer Vereinbarung.
+
+199
+
+220
+
+Obligationenrecht
+
 Art. 545
 D. Beendigung
 der Gesellschaft
@@ -13432,12 +13508,6 @@ Vertrag auf sechs Monate kündigen.
 
 geschehen und darf, wenn jährliche Rechnungsabschlüsse vorgesehen
 sind, nur auf das Ende eines Geschäftsjahres erfolgen.
-199
-
-220
-
-Obligationenrecht
-
 3 Wird eine Gesellschaft nach Ablauf der Zeit, für die sie eingegangen
 
 worden ist, stillschweigend fortgesetzt, so gilt sie als auf unbestimmte
@@ -13455,6 +13525,12 @@ Kenntnis hat oder bei schuldiger Sorgfalt haben sollte.
 2 Wird die Gesellschaft durch den Tod eines Gesellschafters aufgelöst,
 
 so hat der Erbe des verstorbenen Gesellschafters den andern den
+200
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Todesfall unverzüglich anzuzeigen und die von seinem Erblasser zu
 besorgenden Geschäfte in guten Treuen fortzusetzen, bis anderweitige
 Fürsorge getroffen ist.
@@ -13501,12 +13577,6 @@ gen, die von der Geschäftsführung ausgeschlossen waren.
 2 Wenn jedoch der Gesellschaftsvertrag sich nur auf bestimmte einzel-
 
 ne Geschäfte bezog, die ein Gesellschafter in eigenem Namen auf
-200
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 gemeinsame Rechnung zu besorgen hatte, so hat er diese Geschäfte
 auch nach Auflösung der Gesellschaft allein zu erledigen und den
 übrigen Gesellschaftern Rechnung abzulegen.
@@ -13518,7 +13588,13 @@ Dritten
 An den Verbindlichkeiten gegenüber Dritten wird durch die Auflösung
 der Gesellschaft nichts geändert.
 
-Dritte Abteilung:196
+201
+
+220
+
+Obligationenrecht
+
+Dritte Abteilung:198
 Die Handelsgesellschaften und die Genossenschaft
 Vierundzwanzigster Titel: Die Kollektivgesellschaft
 Erster Abschnitt: Begriff und Errichtung
@@ -13552,8 +13628,6 @@ Art. 554
 dem sie ihren Sitz hat.
 2 Die Eintragung muss enthalten:
 
-196
-
 1.
 
 den Namen, den Wohnort und die Staatsangehörigkeit jedes
@@ -13568,15 +13642,6 @@ hat;
 
 den Zeitpunkt, mit dem die Gesellschaft ihren Anfang nimmt;
 
-Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I
-205, 1932 I 217). Siehe die Schl- und Ueb zu den Tit. XXIV–XXXIII am Schluss des OR.
-
-201
-
-220
-
-Obligationenrecht
-
 4.
 
 die Angaben über eine allfällige Beschränkung der Befugnis
@@ -13585,11 +13650,22 @@ zur Vertretung der Gesellschaft.
 Art. 555
 II. Vertretung
 
+198
+
+202
+
 In das Handelsregister können nur solche Anordnungen über die Vertretung eingetragen werden, die deren Beschränkung auf einen oder
 einzelne Gesellschafter oder eine Vertretung durch einen Gesellschafter in Gemeinschaft mit andern Gesellschaftern oder mit Prokuristen
 vorsehen.
-Art. 556
 
+Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185; BBl 1928 I
+205, 1932 I 217). Siehe die Schl- und Ueb zu den Tit. XXIV–XXXIII am Schluss des OR.
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
+Art. 556
 III. Formelle
 Erfordernisse
 
@@ -13628,13 +13704,6 @@ Abrede beträgt der Zinssatz vier vom Hundert.
 3 Ein vertraglich festgesetztes Honorar für die Arbeit eines Gesell-
 
 schafters wird bei der Ermittlung von Gewinn und Verlust als Gesellschaftsschuld behandelt.
-
-202
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 559
 C. Anspruch auf
 Gewinn, Zinse
@@ -13653,10 +13722,16 @@ der Bilanz bezogen werden.
 
 ein Gesellschafter Gewinne, Zinse und Honorare nicht
 bezieht, werden sie nach Feststellung der Bilanz seinem Kapitalanteil
+
+203
+
+220
+
+Obligationenrecht
+
 zugeschrieben, sofern nicht einer der andern Gesellschafter dagegen
 Einwendungen erhebt.
 Art. 560
-
 D. Verluste
 
 1 Ist der Kapitalanteil durch Verluste vermindert worden, so behält der
@@ -13688,14 +13763,8 @@ I. Grundsatz
 
 Enthält das Handelsregister keine entgegenstehenden Eintragungen, so
 sind gutgläubige Dritte zu der Annahme berechtigt, es sei jeder einzelne Gesellschafter zur Vertretung der Gesellschaft ermächtigt.
-
-203
-
-220
-
-Obligationenrecht
-
 Art. 564
+
 II. Umfang
 
 1 Die
@@ -13707,6 +13776,13 @@ Zweck der Gesellschaft mit sich bringen kann.
 2 Eine Beschränkung des Umfangs der Vertretungsbefugnis hat gegen-
 
 über gutgläubigen Dritten keine Wirkung.
+
+204
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 565
 III. Entziehung
 
@@ -13756,15 +13832,7 @@ Dritten gegenüber keine Wirkung.
 3 Der einzelne Gesellschafter kann jedoch, auch nach seinem Aus-
 
 scheiden, für Gesellschaftsschulden erst dann persönlich belangt werden, wenn er selbst in Konkurs geraten oder wenn die Gesellschaft
-aufgelöst oder erfolglos betrieben worden ist. Die Haftung des Gesell-
-
-204
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
-schafters aus einer zugunsten der Gesellschaft eingegangenen Solidarbürgschaft bleibt vorbehalten.
+aufgelöst oder erfolglos betrieben worden ist. Die Haftung des Gesellschafters aus einer zugunsten der Gesellschaft eingegangenen Solidarbürgschaft bleibt vorbehalten.
 Art. 569
 II. Haftung neu
 eintretender
@@ -13774,6 +13842,13 @@ Gesellschafter
 
 übrigen Gesellschaftern und mit seinem ganzen Vermögen auch für
 die vor seinem Beitritt entstandenen Verbindlichkeiten der Gesellschaft.
+
+205
+
+220
+
+Obligationenrecht
+
 2 Eine entgegenstehende Verabredung unter den Gesellschaftern hat
 
 Dritten gegenüber keine Wirkung.
@@ -13805,7 +13880,7 @@ schafter nicht zur Folge.
 kurs der Gesellschaft.
 3 Die Rechte der Gesellschaftsgläubiger im Konkurse des einzelnen
 
-Gesellschafters richten sich nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889197.
+Gesellschafters richten sich nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889199.
 Art. 572
 D. Stellung der
 Privatgläubiger
@@ -13820,17 +13895,6 @@ Anspruch zu nehmen.
 2 Gegenstand der Zwangsvollstreckung ist nur, was dem Schuldner an
 
 Zinsen, Honorar, Gewinn und Liquidationsanteil aus dem Gesellschaftsverhältnis zukommt.
-
-197
-
-SR 281.1
-
-205
-
-220
-
-Obligationenrecht
-
 Art. 573
 E. Verrechnung
 
@@ -13847,6 +13911,15 @@ eines Gesellschafters, so wird die Verrechnung sowohl zugunsten des
 Gesellschaftsgläubigers als auch des Gesellschafters zugelassen,
 sobald der Gesellschafter für eine Gesellschaftsschuld persönlich
 belangt werden kann.
+199
+
+206
+
+SR 281.1
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
 
 Vierter Abschnitt: Auflösung und Ausscheiden
 Art. 574
@@ -13884,18 +13957,12 @@ C. Ausscheiden
 von Gesellschaftern
 I. Übereinkommen
 
-206
-
 Sind die Gesellschafter vor der Auflösung übereingekommen, dass
 trotz des Ausscheidens eines oder mehrerer Gesellschafter die Gesellschaft unter den übrigen fortgesetzt werden soll, so endigt sie nur für
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 die Ausscheidenden; im Übrigen besteht sie mit allen bisherigen
 Rechten und Verbindlichkeiten fort.
 Art. 577
+
 II. Ausschliessung
 durch den
 Richter
@@ -13903,21 +13970,27 @@ Richter
 Wenn die Auflösung der Gesellschaft aus wichtigen Gründen verlangt
 werden könnte und diese vorwiegend in der Person eines oder mehrerer Gesellschafter liegen, so kann der Richter auf deren Ausschliessung und auf Ausrichtung ihrer Anteile am Gesellschaftsvermögen
 erkennen, sofern alle übrigen Gesellschafter es beantragen.
-Art. 578
 
+207
+
+220
+
+Obligationenrecht
+
+Art. 578
 III. Durch die
 übrigen Gesellschafter
 
 Fällt ein Gesellschafter in Konkurs oder verlangt einer seiner Gläubiger, der dessen Liquidationsanteil gepfändet hat, die Auflösung der
 Gesellschaft, so können die übrigen Gesellschafter ihn ausschliessen
 und ihm seinen Anteil am Gesellschaftsvermögen ausrichten.
+Art. 579
 
 IV. Bei zwei
 Gesellschaftern
 
 1 Sind nur zwei Gesellschafter vorhanden, so kann derjenige, der keine
 
-Art. 579
 Veranlassung zur Auflösung gegeben hatte, unter den gleichen Voraussetzungen das Geschäft fortsetzen und dem andern Gesellschafter
 seinen Anteil am Gesellschaftsvermögen ausrichten.
 2 Das gleiche kann der Richter verfügen, wenn die Auflösung wegen
@@ -13943,12 +14016,6 @@ Das Ausscheiden eines Gesellschafters sowie die Fortsetzung des
 Geschäftes durch einen Gesellschafter müssen in das Handelsregister
 eingetragen werden.
 
-207
-
-220
-
-Obligationenrecht
-
 Fünfter Abschnitt: Liquidation
 Art. 582
 A. Grundsatz
@@ -13963,6 +14030,12 @@ B. Liquidatoren
 
 tern besorgt, sofern in ihrer Person kein Hindernis besteht und soweit
 sich die Gesellschafter nicht auf andere Liquidatoren einigen.
+208
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 2 Auf Antrag eines Gesellschafters kann der Richter, sofern wichtige
 
 Gründe vorliegen, Liquidatoren abberufen und andere ernennen.
@@ -14000,13 +14073,6 @@ des widersprechenden Gesellschafters der Richter.
 
 ein Liquidator in Ausübung seiner geschäftlichen Verrichtungen
 begeht.
-
-208
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 586
 E. Vorläufige
 Verteilung
@@ -14028,6 +14094,13 @@ zustellen.
 2 Bei länger andauernder Liquidation sind jährliche Zwischenbilanzen
 
 zu errichten.
+
+209
+
+220
+
+Obligationenrecht
+
 Art. 588
 II. Rückzahlung
 des Kapitals und
@@ -14071,13 +14144,6 @@ und Frist
 1 Die Forderungen von Gesellschaftsgläubigern gegen einen Gesell-
 
 schafter für Verbindlichkeiten der Gesellschaft verjähren in fünf Jahren nach der Veröffentlichung seines Ausscheidens oder der Auflösung der Gesellschaft im Schweizerischen Handelsamtsblatt, sofern
-
-209
-
-220
-
-Obligationenrecht
-
 nicht wegen der Natur der Forderung eine kürzere Verjährungsfrist
 gilt.
 2 Wird
@@ -14099,6 +14165,12 @@ gung nur aus ungeteiltem Gesellschaftsvermögen sucht, nicht entgegengesetzt wer
 
 ven, so kann er den Gläubigern die fünfjährige Verjährung nicht entgegenhalten. Dagegen tritt für die ausgeschiedenen Gesellschafter an
 Stelle der fünfjährigen die zweijährige Frist nach den Grundsätzen der
+210
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Schuldübernahme; ebenso wenn ein Dritter das Geschäft mit Aktiven
 und Passiven übernimmt.
 Art. 593
@@ -14127,13 +14199,6 @@ nen, Kommanditäre jedoch auch juristische Personen und Handelsgesellschaften se
 3 Die Gesellschafter haben die Gesellschaft in das Handelsregister ein-
 
 tragen zu lassen.
-
-210
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 595
 B. Nichtkaufmännische
 Gesellschaft
@@ -14159,6 +14224,12 @@ Gesellschafters, für juristische Personen und Handelsgesellschaften die Firma u
 2.
 
 den Betrag der Kommanditsumme jedes Kommanditärs;
+
+211
+
+220
+
+Obligationenrecht
 
 3.
 
@@ -14199,13 +14270,6 @@ auf die Kollektivgesellschaft
 1 Das Rechtsverhältnis der Gesellschafter untereinander richtet sich
 
 zunächst nach dem Gesellschaftsvertrag.
-
-211
-
-220
-
-Obligationenrecht
-
 2 Soweit keine Vereinbarung getroffen ist, kommen die Vorschriften
 
 über die Kollektivgesellschaft zur Anwendung, jedoch mit den Abweichungen, die sich aus den nachfolgenden Bestimmungen ergeben.
@@ -14227,6 +14291,13 @@ Gesellschaft weder berechtigt noch verpflichtet.
 
 Geschäftsführung Widerspruch zu erheben, wenn diese Handlung zum
 gewöhnlichen Geschäftsbetrieb der Gesellschaft gehört.
+
+212
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 3 Er ist berechtigt, eine Abschrift der Gewinn- und Verlustrechnung
 
 und der Bilanz zu verlangen und deren Richtigkeit unter Einsichtnahme in die Bücher und Papiere zu prüfen oder durch einen unbeteiligten Sachverständigen prüfen zu lassen; im Streitfalle bezeichnet der
@@ -14258,17 +14329,11 @@ Art. 603
 
 B. Vertretung
 
-212
-
 Die Gesellschaft wird nach den für die Kollektivgesellschaft geltenden
 Vorschriften durch den oder die unbeschränkt haftenden Gesellschafter
 vertreten.
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 604
+
 C. Haftung des
 unbeschränkt
 haftenden
@@ -14286,8 +14351,14 @@ für die Gesellschaft
 Schliesst der Kommanditär für die Gesellschaft Geschäfte ab, ohne
 ausdrücklich zu erklären, dass er nur als Prokurist oder als Bevollmächtigter handle, so haftet er aus diesen Geschäften gutgläubigen
 Dritten gegenüber gleich einem unbeschränkt haftenden Gesellschafter.
-Art. 606
 
+213
+
+220
+
+Obligationenrecht
+
+Art. 606
 II. Mangelnder
 Eintrag
 
@@ -14302,13 +14373,13 @@ der Firma
 
 Ist der Name des Kommanditärs in die Firma der Gesellschaft aufgenommen worden, so haftet dieser den Gesellschaftsgläubigern wie ein
 unbeschränkt haftender Gesellschafter.
+Art. 608
 
 IV. Umfang
 der Haftung
 
 1 Der Kommanditär haftet Dritten gegenüber mit der im Handelsregis-
 
-Art. 608
 ter eingetragenen Kommanditsumme.
 2 Hat er selbst oder hat die Gesellschaft mit seinem Wissen gegenüber
 
@@ -14328,13 +14399,6 @@ auf andere Art kundgegebene Kommanditsumme durch Vereinbarung
 mit den übrigen Gesellschaftern oder durch Bezüge vermindert, so
 wird diese Veränderung Dritten gegenüber erst dann wirksam, wenn
 sie in das Handelsregister eingetragen und veröffentlicht worden ist.
-
-213
-
-220
-
-Obligationenrecht
-
 2 Für die vor dieser Bekanntmachung entstandenen Verbindlichkeiten
 
 bleibt der Kommanditär mit der unverminderten Kommanditsumme
@@ -14350,6 +14414,13 @@ ger kein Klagerecht gegen den Kommanditär.
 
 datoren oder die Konkursverwaltung verlangen, dass die Kommanditsumme in die Liquidations- oder Konkursmasse eingeworfen werde,
 soweit sie noch nicht geleistet oder soweit sie dem Kommanditär wieder zurückerstattet worden ist.
+
+214
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 Art. 611
 VII. Bezug von
 Zinsen und
@@ -14388,17 +14459,11 @@ aus dem Gesellschaftsverhältnis zukommt.
 Art. 614
 F. Verrechnung
 
-214
-
 1 Ein
 
 Gesellschaftsgläubiger, der gleichzeitig Privatschuldner des
 Kommanditärs ist, kann diesem gegenüber eine Verrechnung nur dann
 beanspruchen, wenn der Kommanditär unbeschränkt haftet.
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
 
 2 Im Übrigen richtet sich die Verrechnung nach den Vorschriften über
 
@@ -14422,6 +14487,13 @@ Gesellschaft
 
 Befriedigung der Gesellschaftsgläubiger verwendet unter Ausschluss
 der Privatgläubiger der einzelnen Gesellschafter.
+
+215
+
+220
+
+Obligationenrecht
+
 2 Was der Kommanditär auf Rechnung seiner Kommanditsumme an
 
 die Gesellschaft geleistet hat, kann er nicht als Forderung anmelden.
@@ -14456,29 +14528,37 @@ Bestimmungen entsprechend anwendbar. Dagegen haben der Tod und
 die Entmündigung des Kommanditärs die Auflösung der Gesellschaft
 nicht zur Folge.
 
-215
-
-220
-
-Obligationenrecht
-
-Sechsundzwanzigster Titel:198 Die Aktiengesellschaft
+Sechsundzwanzigster Titel:200 Die Aktiengesellschaft
 Erster Abschnitt: Allgemeine Bestimmungen
 Art. 620
 A. Begriff
 
 1 Die Aktiengesellschaft ist eine Gesellschaft mit eigener Firma, deren
 
-zum voraus bestimmtes Kapital (Aktienkapital199) in Teilsummen
+zum voraus bestimmtes Kapital (Aktienkapital201) in Teilsummen
 (Aktien) zerlegt ist und für deren Verbindlichkeiten nur das Gesellschaftsvermögen haftet.
 2 Die Aktionäre sind nur zu den statutarischen Leistungen verpflichtet
 
 und haften für die Verbindlichkeiten der Gesellschaft nicht persönlich.
+
+200
+201
+
+216
+
+Siehe auch die SchlB. zu diesem Tit. am Ende des OR.
+Ausdruck gemäss Ziff. II 1 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 3 Die
 
 Aktiengesellschaft kann auch für andere als wirtschaftliche
 Zwecke gegründet werden.
-Art. 621200
+Art. 621202
 
 B. Mindestkapital
 
@@ -14498,31 +14578,11 @@ bestimmten Verhältnis nebeneinander bestehen.
 
 beraktien oder Inhaberaktien in Namenaktien umgewandelt werden
 sollen oder dürfen.
-4 Der Nennwert der Aktie muss mindestens 1 Rappen betragen.201
+4 Der Nennwert der Aktie muss mindestens 1 Rappen betragen.203
 5 Die Aktientitel müssen durch mindestens ein Mitglied des Verwal-
 
-tungsrates 202 unterschrieben sein. Die Gesellschaft kann bestimmen,
+tungsrates 204 unterschrieben sein. Die Gesellschaft kann bestimmen,
 dass auch auf Aktien, die in grosser Zahl ausgegeben werden, mindestens eine Unterschrift eigenhändig beigesetzt werden muss.
-
-198
-199
-
-Siehe auch die SchlB. zu diesem Tit. am Ende des OR.
-Ausdruck gemäss Ziff. II 1 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
-200 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-201 Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Mai 2001
-(AS 2001 1047; BBl 2000 4337 Ziff. 2.2.1 5501).
-202 Ausdruck gemäss Ziff. II 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
-
-216
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 623
 II. Zerlegung
 und Zusammenlegung
@@ -14543,7 +14603,23 @@ III. Ausgabebetrag
 
 genden Betrage ausgegeben werden. Vorbehalten bleibt die Ausgabe
 neuer Aktien, die an Stelle ausgefallener Aktien treten.
-2–3 ... 203
+2–3 ... 205
+
+202
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+203 Fassung gemäss Ziff. I des BG vom 15. Dez. 2000, in Kraft seit 1. Mai 2001
+(AS 2001 1047; BBl 2000 4337 Ziff. 2.2.1 5501).
+204 Ausdruck gemäss Ziff. II 3 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
+205 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+
+217
+
+220
+
+Obligationenrecht
 
 Art. 625
 D. Zahl
@@ -14551,7 +14627,7 @@ der Mitglieder
 
 1 Bei der Gründung muss die Gesellschaft mindestens so viele Aktio-
 
-näre zählen, als für die Bildung des Verwaltungsrates und der Revisionsstelle 204 nach Vorschrift der Statuten notwendig sind, wenigstens
+näre zählen, als für die Bildung des Verwaltungsrates und der Revisionsstelle 206 nach Vorschrift der Statuten notwendig sind, wenigstens
 aber drei.
 2 Sinkt in der Folge die Zahl der Aktionäre unter diese Mindestzahl,
 
@@ -14559,7 +14635,7 @@ oder fehlt es der Gesellschaft an den vorgeschriebenen Organen, so
 kann der Richter auf Begehren eines Aktionärs oder eines Gläubigers
 die Auflösung verfügen, sofern die Gesellschaft nicht binnen angemessener Frist den gesetzmässigen Zustand wieder herstellt. Nach Anhebung der Klage kann der Richter auf Antrag einer Partei vorsorgliche
 Massnahmen anordnen.
-Art. 626205
+Art. 626207
 E. Statuten
 I. Gesetzlich
 vorgeschriebener
@@ -14587,21 +14663,6 @@ Anzahl, Nennwert und Art der Aktien;
 die Einberufung der Generalversammlung und das Stimmrecht
 der Aktionäre;
 
-203
-204
-
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
-Ausdruck gemäss Ziff. II 2 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
-205 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-217
-
-220
-
-Obligationenrecht
-
 6.
 
 die Organe für die Verwaltung und für die Revision;
@@ -14610,11 +14671,13 @@ die Organe für die Verwaltung und für die Revision;
 
 die Form der von der Gesellschaft ausgehenden Bekanntmachungen.
 
-Art. 627206
+Art. 627208
 II. Weitere
 Bestimmungen
 1. Im
 Allgemeinen
+
+206
 
 Zu ihrer Verbindlichkeit bedürfen der Aufnahme in die Statuten
 Bestimmungen über:
@@ -14634,6 +14697,19 @@ die Zusicherung von Bauzinsen;
 4.
 
 die Begrenzung der Dauer der Gesellschaft;
+
+Ausdruck gemäss Ziff. II 2 des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745). Diese Änderung ist im ganzen Erlass berücksichtigt.
+207 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+208 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+218
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
 
 5.
 
@@ -14662,38 +14738,44 @@ kann;
 einzelne Mitglieder des Verwaltungsrates oder Dritte;
 13. die Organisation und die Aufgaben der Revisionsstelle, sofern
 dabei über die gesetzlichen Vorschriften hinausgegangen wird.
-
-206
-
-218
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 628
 2. Im besonderen 1 Leistet ein Aktionär eine Sacheinlage, so müssen die Statuten den
 Sacheinlagen,
 Gegenstand und dessen Bewertung sowie den Namen des Einlegers
 Sachübernahmen, besondere
-und die ihm zukommenden Aktien angeben.208
-Vorteile 207
+und die ihm zukommenden Aktien angeben.210
+Vorteile 209
 2 Übernimmt die Gesellschaft von Aktionären oder Dritten Vermö-
 
 genswerte oder beabsichtigt sie solche Sachübernahmen, so müssen
 die Statuten den Gegenstand, den Namen des Veräusserers und die
-Gegenleistung der Gesellschaft angeben.209
+Gegenleistung der Gesellschaft angeben.211
 3 Werden bei der Gründung zugunsten der Gründer oder anderer Per-
 
 sonen besondere Vorteile ausbedungen, so sind die begünstigten Personen in den Statuten mit Namen aufzuführen, und es ist der gewährte
 Vorteil nach Inhalt und Wert genau zu bezeichnen.
 4 Die Generalversammlung kann nach zehn Jahren Bestimmungen der
 
-Statuten über Sacheinlagen oder Sachübernahmen aufheben.210
-Art. 629211
+Statuten über Sacheinlagen oder Sachübernahmen aufheben.212
+
+209
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+210 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+211 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+212 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+219
+
+220
+
+Obligationenrecht
+
+Art. 629213
 F. Gründung
 I. Errichtungsakt
 1. Inhalt
@@ -14718,46 +14800,20 @@ entsprechen;
 dass die gesetzlichen und statutarischen Anforderungen an die
 Leistung der Einlagen erfüllt sind.
 
-Art. 630212
+Art. 630214
 2. Aktienzeichnung
-
-207
-208
-209
-210
-211
-212
 
 Die Zeichnung bedarf zu ihrer Gültigkeit:
 1.
 
 der Angabe von Anzahl, Nennwert, Art, Kategorie und Ausgabebetrag der Aktien;
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-219
-
-220
-
-Obligationenrecht
-
 2.
 
 einer bedingungslosen Verpflichtung, eine dem Ausgabebetrag
 entsprechende Einlage zu leisten.
 
-Art. 631213
+Art. 631215
 II. Belege
 
 1 Im
@@ -14769,7 +14825,7 @@ Gründung einzeln nennen und bestätigen, dass sie den Gründern vorgelegen habe
 
 Errichtungsakt sind die Statuten, der Gründungsbericht, die
 Prüfungsbestätigung, die Sacheinlageverträge und die bereits vorliegenden Sachübernahmeverträge beizulegen.
-Art. 632214
+Art. 632216
 
 III. Einlagen
 1. Mindesteinlage
@@ -14780,28 +14836,36 @@ III. Einlagen
 2 In allen Fällen müssen die geleisteten Einlagen mindestens 50 000
 
 Franken betragen.
-Art. 633215
+
+213
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+214 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+215 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+216 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+220
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
+Art. 633217
 2. Leistung
 der Einlagen
 a. Einzahlungen
 
-1 Einlagen in Geld müssen bei einem dem Bankengesetz vom 8. No-
-
-vember 1934216 unterstellten Institut zur ausschliesslichen Verfügung
+1 Einlagen in Geld müssen bei einem dem Bankengesetz vom 8. November 1934218 unterstellten Institut zur ausschliesslichen Verfügung
 der Gesellschaft hinterlegt werden.
 2 Das Institut gibt den Betrag erst frei, wenn die Gesellschaft in das
 
 Handelsregister eingetragen ist.
-Art. 634217
+Art. 634219
 b. Sacheinlagen
-
-213
-214
-215
-216
-217
-
-220
 
 Sacheinlagen gelten nur dann als Deckung, wenn:
 1.
@@ -14819,21 +14883,7 @@ erhält;
 
 ein Gründungsbericht mit Prüfungsbestätigung vorliegt.
 
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-SR 952.0
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
-Art. 634a218
+Art. 634a220
 c. Nachträgliche
 Leistung
 
@@ -14843,10 +14893,16 @@ lagen auf nicht voll liberierte Aktien.
 2 Die nachträgliche Leistung kann in Geld, durch Sacheinlage oder
 
 durch Verrechnung erfolgen.
-Art. 635219
+Art. 635221
 3. Prüfung
 der Einlagen
 a. Gründungsbericht
+
+217
+218
+219
+220
+221
 
 Die Gründer geben in einem schriftlichen Bericht Rechenschaft über:
 1.
@@ -14862,47 +14918,13 @@ den Bestand und die Verrechenbarkeit der Schuld;
 die Begründung und die Angemessenheit besonderer Vorteile
 zugunsten von Gründern oder anderen Personen.
 
-Art. 635a220
-b. Prüfungsbestätigung
-
-Ein Revisor prüft den Gründungsbericht und bestätigt schriftlich, dass
-dieser vollständig und richtig ist.
-Art. 636–639221
-Art. 640
-
-G. Eintragung
-in das Handelsregister
-I. Anmeldung222
-
-1 Die Gesellschaft ist in das Handelsregister des Ortes einzutragen, an
-
-dem sie ihren Sitz hat.
-2 Die Anmeldung muss vom Verwaltungsrat beim Handelsregisteramt
-
-unterzeichnet oder schriftlich mit beglaubigten Unterschriften eingereicht werden.
-3 Der Anmeldung sind beizufügen:
-
-218
-219
-220
-221
-222
-
-1.
-
-eine beglaubigte Ausfertigung der Statuten;
-
-2.
-
-der Errichtungsakt mit den Beilagen;
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786: BBl 1983 II 745).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+SR 952.0
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786, BBl 1983 II 745).
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+(AS 1992 733 786: BBl 1983 II 745).
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
@@ -14912,19 +14934,55 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 
 Obligationenrecht
 
+Art. 635a222
+b. Prüfungsbestätigung
+
+Ein Revisor prüft den Gründungsbericht und bestätigt schriftlich, dass
+dieser vollständig und richtig ist.
+Art. 636–639223
+Art. 640
+
+G. Eintragung
+in das Handelsregister
+I. Anmeldung224
+
+1 Die Gesellschaft ist in das Handelsregister des Ortes einzutragen, an
+
+dem sie ihren Sitz hat.
+2 Die Anmeldung muss vom Verwaltungsrat beim Handelsregisteramt
+
+unterzeichnet oder schriftlich mit beglaubigten Unterschriften eingereicht werden.
+3 Der Anmeldung sind beizufügen:
+
+1.
+
+eine beglaubigte Ausfertigung der Statuten;
+
+2.
+
+der Errichtungsakt mit den Beilagen;
+
 3.
 
 der Ausweis über die Wahl der Mitglieder des Verwaltungsrates und der Revisionsstelle, unter Angabe des Wohnsitzes
 oder Sitzes, bei den Mitgliedern des Verwaltungsrates überdies
-der Staatsangehörigkeit.223
+der Staatsangehörigkeit.225
 
 4 Die mit der Ausübung der Vertretung beauftragten Personen sind
 anzumelden. Wenn sie durch den Verwaltungsrat bestellt sind, ist das
 Protokoll im Original oder in beglaubigter Abschrift beizulegen.
 
-Art. 641224
+Art. 641226
 II. Inhalt
 der Eintragung
+
+222
+223
+224
+225
+226
+
+222
 
 In das Handelsregister sind einzutragen:
 1.
@@ -14943,6 +15001,20 @@ enthalten, die Dauer der Gesellschaft;
 4.
 
 die Höhe des Aktienkapitals und der darauf geleisteten Einlagen;
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786, BBl 1983 II 745).
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
 
 5.
 
@@ -14975,20 +15047,6 @@ Wohnsitzes, des Sitzes oder einer im Handelsregister eingetragenen Zweigniederla
 11. die Art und Weise, wie die von der Gesellschaft ausgehenden
 Bekanntmachungen erfolgen und, wenn die Statuten hierüber
 eine Bestimmung enthalten, wie der Verwaltungsrat den Aktionären seine Erklärungen kundgibt.
-
-223
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-224 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-222
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
 Art. 642
 III. Zweignieder- 1 Zweigniederlassungen sind unter Bezugnahme auf die Eintragung
 lassungen
@@ -14999,13 +15057,13 @@ an dem sie sich befinden.
 2 Die Anmeldung ist von den mit der Vertretung betrauten Mitgliedern
 
 des Verwaltungsrates einzureichen.
-3 ...225
+3 ...227
 
 Art. 643
 H. Erwerb der
 Persönlichkeit
 I. Zeitpunkt;
-mangelnde Voraussetzungen226
+mangelnde Voraussetzungen228
 
 1 Die Gesellschaft erlangt das Recht der Persönlichkeit erst durch die
 
@@ -15018,6 +15076,19 @@ vorhanden waren.
 
 schriften missachtet und dadurch die Interessen von Gläubigern oder
 Aktionären in erheblichem Masse gefährdet oder verletzt worden, so
+227
+
+Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000
+(SR 272).
+228 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+223
+
+220
+
+Obligationenrecht
+
 kann der Richter auf Begehren solcher Gläubiger oder Aktionäre die
 Auflösung der Gesellschaft verfügen. Nach Anhebung der Klage kann
 der Richter auf Antrag einer Partei vorsorgliche Massnahmen anordnen.
@@ -15046,40 +15117,42 @@ Eintragung eingegangene Verpflichtungen
 
 schaft gehandelt worden, so haften die Handelnden persönlich und
 solidarisch.
-
-225
-
-Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000
-(SR 272).
-226 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-223
-
-220
-
-Obligationenrecht
-
 2 Wurden solche Verpflichtungen ausdrücklich im Namen der zu bil-
 
 denden Gesellschaft eingegangen und innerhalb einer Frist von drei
 Monaten nach der Eintragung in das Handelsregister von der Gesellschaft übernommen, so werden die Handelnden befreit, und es haftet
 nur die Gesellschaft.
-Art. 646227
+Art. 646229
 Art. 647
-J. Statutenänderung228
+J. Statutenänderung230
 
 1 Jeder Beschluss der Generalversammlung oder des Verwaltungsrates
 
-über eine Änderung der Statuten muss öffentlich beurkundet werden. 229
+über eine Änderung der Statuten muss öffentlich beurkundet werden. 231
 2 Der Beschluss muss vom Verwaltungsrat beim Handelsregisteramt
 
 angemeldet und auf Grund der entsprechenden Ausweise in das Handelsregister eingetragen werden.
 3 Er wird auch Dritten gegenüber unmittelbar mit der Eintragung in
 
 das Handelsregister wirksam.
-Art. 648–649230
-Art. 650231
+
+229
+230
+
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745)
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786: BBl 1983 II 745).
+231 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786: BBl 1983 II 745).
+
+224
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
+Art. 648–649232
+Art. 650233
 K. Erhöhung des
 Aktienkapitals
 I. Ordentliche
@@ -15087,9 +15160,6 @@ und genehmigte
 Kapitalerhöhung
 1. Ordentliche
 Kapitalerhöhung
-
-227
-228
 
 1 Die Erhöhung des Aktienkapitals wird von der Generalversammlung
 
@@ -15110,21 +15180,6 @@ Anzahl, Nennwert und Art der Aktien sowie Vorrechte einzelner Kategorien;
 3.
 
 den Ausgabebetrag oder die Ermächtigung an den Verwaltungsrat, diesen festzusetzen, sowie den Beginn der Dividendenberechtigung;
-
-Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745)
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786: BBl 1983 II 745).
-229 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786: BBl 1983 II 745).
-230 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745)
-231 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786: BBl 1983 II 745).
-
-224
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
 
 4.
 
@@ -15158,7 +15213,7 @@ Bezugsrechte.
 3 Wird die Kapitalerhöhung nicht innerhalb von drei Monaten ins Han-
 
 delsregister eingetragen, so fällt der Beschluss der Generalversammlung dahin.
-Art. 651232
+Art. 651234
 2. Genehmigte
 Kapitalerhöhung
 a. Statutarische
@@ -15167,6 +15222,22 @@ Grundlage
 1 Die Generalversammlung kann durch Statutenänderung den Verwal-
 
 tungsrat ermächtigen, das Aktienkapital innert einer Frist von längstens zwei Jahren zu erhöhen.
+
+232
+233
+
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745)
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786: BBl 1983 II 745).
+234 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+225
+
+220
+
+Obligationenrecht
+
 2 Die Statuten geben den Nennbetrag an, um den der Verwaltungsrat
 
 das Aktienkapital erhöhen kann. Das genehmigte Kapital darf die
@@ -15180,29 +15251,16 @@ und den Beginn der Dividendenberechtigung.
 
 des Aktienkapitals durchführen. Dabei erlässt er die notwendigen
 Bestimmungen, soweit sie nicht schon im Beschluss der Generalversammlung enthalten sind.
-Art. 651a233
+Art. 651a235
 b. Anpassung der 1 Nach
 Statuten
 
 jeder Kapitalerhöhung setzt der Verwaltungsrat den Nennbetrag des genehmigten Kapitals in den Statuten entsprechend herab.
 
-232
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-233 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-225
-
-220
-
-Obligationenrecht
-
 2 Nach Ablauf der für die Durchführung der Kapitalerhöhung fest-
 
 gelegten Frist wird die Bestimmung über die genehmigte Kapitalerhöhung auf Beschluss des Verwaltungsrates aus den Statuten gestrichen.
-Art. 652234
+Art. 652236
 3. Gemeinsame
 Vorschriften
 a. Aktienzeichnung
@@ -15218,7 +15276,7 @@ Erhöhung Bezug nehmen. Verlangt das Gesetz einen Emissionsprospekt, so nimmt de
 3 Enthält der Zeichnungsschein keine Befristung, so endet seine Ver-
 
 bindlichkeit drei Monate nach der Unterzeichnung.
-Art. 652a235
+Art. 652a237
 b. Emissionsprospekt
 
 1 Werden neue Aktien öffentlich zur Zeichnung angeboten, so gibt die
@@ -15226,8 +15284,23 @@ b. Emissionsprospekt
 Gesellschaft in einem Emissionsprospekt Aufschluss über:
 1.
 
+235
+
 den Inhalt der bestehenden Eintragung im Handelsregister, mit
 Ausnahme der Angaben über die zur Vertretung befugten Personen;
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+236 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+237 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+226
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
 
 2.
 
@@ -15260,21 +15333,7 @@ den Beschluss über die Ausgabe neuer Aktien.
 2 Öffentlich ist jede Einladung zur Zeichnung, die sich nicht an einen
 
 begrenzten Kreis von Personen richtet.
-
-234
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-235 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-226
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
-Art. 652b236
+Art. 652b238
 c. Bezugsrecht
 
 1 Jeder Aktionär hat Anspruch auf den Teil der neu ausgegebenen
@@ -15293,24 +15352,37 @@ darf niemand in unsachlicher Weise begünstigt oder benachteiligt werden.
 Bezug von Aktien eingeräumt hat, die Ausübung dieses Rechtes nicht
 wegen einer statutarischen Beschränkung der Übertragbarkeit von
 Namenaktien verwehren.
-Art. 652c237
+Art. 652c239
 d. Leistung
 der Einlagen
 
 Soweit das Gesetz nichts anderes vorschreibt, sind die Einlagen nach
 den Bestimmungen über die Gründung zu leisten.
 
+238
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+239 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+227
+
+220
+
+Obligationenrecht
+
+Art. 652d240
 e. Erhöhung
 aus Eigenkapital
 
 1 Das Aktienkapital kann auch durch Umwandlung von frei verwend-
 
-Art. 652d238
 barem Eigenkapital erhöht werden.
 2 Die Deckung des Erhöhungsbetrages wird mit der Jahresrechnung in
 
 der von den Aktionären genehmigten Fassung oder, wenn der Bilanzstichtag mehr als sechs Monate zurückliegt, mit einem geprüften Zwischenabschluss nachgewiesen.
-Art. 652e239
+Art. 652e241
 f. Kapitalerhöhungsbericht
 
 Der Verwaltungsrat gibt in einem schriftlichen Bericht Rechenschaft
@@ -15327,23 +15399,6 @@ den Bestand und die Verrechenbarkeit der Schuld;
 
 die freie Verwendbarkeit von umgewandeltem Eigenkapital;
 
-236
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-237 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-238 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-239 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-227
-
-220
-
-Obligationenrecht
-
 4.
 
 die Einhaltung des Generalversammlungsbeschlusses, insbesondere über die Einschränkung oder die Aufhebung des
@@ -15354,7 +15409,7 @@ Bezugsrechtes und die Zuweisung nicht ausgeübter oder entzogener Bezugsrechte;
 die Begründung und die Angemessenheit besonderer Vorteile
 zugunsten einzelner Aktionäre oder anderer Personen.
 
-Art. 652f240
+Art. 652f242
 g. Prüfungsbestätigung
 
 1 Die Revisionsstelle prüft den Kapitalerhöhungsbericht und bestätigt
@@ -15364,15 +15419,33 @@ schriftlich, dass dieser vollständig und richtig ist.
 
 neue Aktienkapital in Geld erfolgt, das Aktienkapital nicht zur Vornahme einer Sachübernahme erhöht wird und die Bezugsrechte nicht
 eingeschränkt oder aufgehoben werden.
-Art. 652g241
+Art. 652g243
 h. Statutenänderung und
 Feststellungen
+
+240
 
 1 Liegen
 
 der Kapitalerhöhungsbericht und, sofern erforderlich, die
 Prüfungsbestätigung vor, so ändert der Verwaltungsrat die Statuten
 und stellt dabei fest:
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+241 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+242 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+243 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+228
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 1.
 
 dass sämtliche Aktien gültig gezeichnet sind;
@@ -15396,21 +15469,7 @@ vorgelegen haben.
 3 Der öffentlichen Urkunde sind die geänderten Statuten, der Kapital-
 
 erhöhungsbericht, die Prüfungsbestätigung sowie die Sacheinlageverträge und die bereits vorliegenden Sachübernahmeverträge beizulegen.
-
-240
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-241 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-228
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
-Art. 652h242
+Art. 652h244
 i. Eintragung in
 das Handelsregister;
 Nichtigkeit
@@ -15432,7 +15491,7 @@ eine beglaubigte Ausfertigung der geänderten Statuten.
 3 Aktien, die vor der Eintragung der Kapitalerhöhung ausgegeben wer-
 
 den, sind nichtig; die aus der Aktienzeichnung hervorgehenden Verpflichtungen werden dadurch nicht berührt.
-Art. 653243
+Art. 653245
 II. Bedingte
 Kapitalerhöhung
 1. Grundsatz
@@ -15449,7 +15508,21 @@ auf den Bezug neuer Aktien (Wandel- oder Optionsrechte) einräumt.
 
 dem Umfang, als diese Wandel- oder Optionsrechte ausgeübt und die
 Einlagepflichten durch Verrechnung oder Einzahlung erfüllt werden.
-Art. 653a244
+
+244
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+245 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+229
+
+220
+
+Obligationenrecht
+
+Art. 653a246
 2. Schranken
 
 1 Der Nennbetrag, um den das Aktienkapital bedingt erhöht werden
@@ -15457,7 +15530,7 @@ Art. 653a244
 kann, darf die Hälfte des bisherigen Aktienkapitals nicht übersteigen.
 2 Die geleistete Einlage muss mindestens dem Nennwert entsprechen.
 
-Art. 653b245
+Art. 653b247
 3. Statutarische
 Grundlage
 
@@ -15478,23 +15551,6 @@ den Kreis der Wandel- oder der Optionsberechtigten;
 4.
 
 die Aufhebung der Bezugsrechte der bisherigen Aktionäre;
-
-242
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-243 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-244 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-245 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-229
-
-220
-
-Obligationenrecht
 
 5.
 
@@ -15524,7 +15580,7 @@ ist.
 
 bestimmung über die bedingte Kapitalerhöhung im Handelsregister
 eingeräumt werden, sind nichtig.
-Art. 653c246
+Art. 653c248
 4. Schutz
 der Aktionäre
 
@@ -15537,12 +15593,27 @@ ausgegeben werden, so sind diese Obligationen vorweg den Aktionären entsprechen
 Vorwegzeichnungsrecht kann beschränkt oder aufgehoben
 werden, wenn ein wichtiger Grund vorliegt.
 
+246
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+247 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+248 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+230
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 3 Durch die für eine bedingte Kapitalerhöhung notwendige Aufhebung
 
 des Bezugsrechtes sowie durch eine Beschränkung oder Aufhebung
 des Vorwegzeichnungsrechtes darf niemand in unsachlicher Weise
 begünstigt oder benachteiligt werden.
-Art. 653d247
+Art. 653d249
 5. Schutz der
 Wandel- oder
 Optionsberechtigten
@@ -15554,24 +15625,9 @@ den Statuten und im Emissionsprospekt vorbehalten wird.
 2 Wandel- oder Optionsrechte dürfen durch die Erhöhung des Aktien-
 
 kapitals, durch die Ausgabe neuer Wandel- oder Optionsrechte oder
-auf andere Weise nur beeinträchtigt werden, wenn der Konversionspreis gesenkt oder den Berechtigten auf andere Weise ein angemesse-
-
-246
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-247 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-230
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
-ner Ausgleich gewährt wird, oder wenn die gleiche Beeinträchtigung
+auf andere Weise nur beeinträchtigt werden, wenn der Konversionspreis gesenkt oder den Berechtigten auf andere Weise ein angemessener Ausgleich gewährt wird, oder wenn die gleiche Beeinträchtigung
 auch die Aktionäre trifft.
-Art. 653e248
+Art. 653e250
 6. Durchführung
 der Kapitalerhöhung
 a. Ausübung der
@@ -15584,10 +15640,10 @@ Kapitalerhöhung hinweist; verlangt das Gesetz einen Emissionsprospekt, so nimmt
 2 Die Leistung der Einlage durch Geld oder Verrechnung muss bei
 
 einem Bankinstitut erfolgen, das dem Bankengesetz vom 8. November
-1934 249 unterstellt ist.
+1934 251 unterstellt ist.
 3 Die Aktionärsrechte entstehen mit der Erfüllung der Einlagepflicht.
 
-Art. 653f250
+Art. 653f252
 b. Prüfungsbestätigung
 
 1 Ein
@@ -15599,7 +15655,23 @@ solcher erforderlich ist, dem Emissionsprospekt entsprochen hat.
 
 2 Er bestätigt dies schriftlich.
 
-Art. 653g251
+249
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+250 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+251 SR 952.0
+252 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+231
+
+220
+
+Obligationenrecht
+
+Art. 653g253
 c. Anpassung
 der Statuten
 
@@ -15612,36 +15684,14 @@ Prüfung fest. Er nimmt die nötigen Statutenanpassungen vor.
 2 In der öffentlichen Urkunde stellt die Urkundsperson fest, dass die
 
 Prüfungsbestätigung die verlangten Angaben enthält.
-Art. 653h252
+Art. 653h254
 d. Eintragung
 in das Handelsregister
 
-248
-249
-250
-251
-252
-
 Der Verwaltungsrat meldet dem Handelsregister spätestens drei Monate nach Abschluss des Geschäftsjahres die Statutenänderung an und
 reicht die öffentliche Urkunde und die Prüfungsbestätigung ein.
+Art. 653i255
 
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-SR 952.0
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-231
-
-220
-
-Obligationenrecht
-
-Art. 653i253
 7. Streichung
 
 1 Sind die Wandel- oder die Optionsrechte erloschen und wird dies von
@@ -15654,7 +15704,7 @@ die bedingte Kapitalerhöhung auf.
 Bericht des Revisors die verlangten Angaben enthält.
 Art. 654
 III. Vorzugsaktien
-1. Voraussetzungen254
+1. Voraussetzungen256
 
 1 Die Generalversammlung kann nach Massgabe der Statuten oder auf
 
@@ -15670,26 +15720,14 @@ werden. Eine abweichende Ordnung durch die Statuten bleibt vorbehalten.
 3 Dasselbe gilt, wenn statutarische Vorrechte, die mit Vorzugsaktien
 
 verbunden sind, abgeändert oder aufgehoben werden sollen.
-Art. 655255
-Art. 656
-2. Stellung der
-Vorzugsaktien256
-
-1 Die Vorzugsaktien geniessen gegenüber den Stammaktien die Vor-
-
-rechte, die ihnen in den ursprünglichen Statuten oder durch Statutenänderung ausdrücklich eingeräumt sind. Sie stehen im Übrigen den
-Stammaktien gleich.
-2 Die Vorrechte können sich namentlich auf die Dividende mit oder
-
-ohne Nachbezugsrecht, auf den Liquidationsanteil und auf die Bezugsrechte für den Fall der Ausgabe neuer Aktien erstrecken.
-
 253
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-254 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+254 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-255 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+255 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
 256 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
@@ -15699,7 +15737,19 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 656a257
+Art. 655257
+Art. 656
+2. Stellung der
+Vorzugsaktien258
+
+1 Die Vorzugsaktien geniessen gegenüber den Stammaktien die Vor-
+
+rechte, die ihnen in den ursprünglichen Statuten oder durch Statutenänderung ausdrücklich eingeräumt sind. Sie stehen im Übrigen den
+Stammaktien gleich.
+2 Die Vorrechte können sich namentlich auf die Dividende mit oder
+
+ohne Nachbezugsrecht, auf den Liquidationsanteil und auf die Bezugsrechte für den Fall der Ausgabe neuer Aktien erstrecken.
+Art. 656a259
 L. Partizipations- 1 Die Statuten können ein Partizipationskapital vorsehen, das in Teilscheine
 summen (Partizipationsscheine) zerlegt ist. Diese Partizipationsscheine
 I. Begriff;
@@ -15713,7 +15763,7 @@ när gelten, soweit das Gesetz nichts anderes vorsieht, auch für das
 Partizipationskapital, den Partizipationsschein und den Partizipanten.
 3 Die Partizipationsscheine sind als solche zu bezeichnen.
 
-Art. 656b258
+Art. 656b260
 II. Partizipations- und
 Aktienkapital
 
@@ -15732,11 +15782,29 @@ zuzuzählen.
 4 Eine genehmigte oder eine bedingte Erhöhung des Aktien- und des
 
 Partizipationskapitals darf insgesamt die Hälfte der Summe die bisherigen Aktien- und Partizipationskapitals nicht übersteigen.
+
+257
+258
+
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+259 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+260 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+233
+
+220
+
+Obligationenrecht
+
 5 Partizipationskapital
 
 kann im Verfahren der genehmigten oder
 bedingten Kapitalerhöhung geschaffen werden.
-Art. 656c259
+Art. 656c261
 
 III. Rechtsstellung des
 Partizipanten
@@ -15754,24 +15822,9 @@ Recht auf Einberufung einer Generalversammlung, das Teilnahmerecht, das Recht au
 3 Gewähren ihm die Statuten kein Recht auf Auskunft oder Einsicht
 oder kein Antragsrecht auf Einleitung einer Sonderprüfung (Art. 697a
 ff.), so kann der Partizipant Begehren um Auskunft oder Einsicht oder
-
-257
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-258 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-259 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-233
-
-220
-
-Obligationenrecht
-
 um Einleitung einer Sonderprüfung schriftlich zuhanden der Generalversammlung stellen.
-Art. 656d260
+
+Art. 656d262
 2. Bekanntgabe
 von Einberufung
 und Beschlüssen
@@ -15787,13 +15840,12 @@ Beschluss der Generalversammlung ist unverzüglich am
 Gesellschaftssitz und bei den eingetragenen Zweigniederlassungen zur
 Einsicht der Partizipanten aufzulegen. Die Partizipanten sind in der
 Bekanntgabe darauf hinzuweisen.
-Art. 656e261
+Art. 656e263
 
 3. Vertretung im
 Verwaltungsrat
 
 Die Statuten können den Partizipanten einen Anspruch auf einen Vertreter im Verwaltungsrat einräumen.
-Art. 656f 262
 
 4. Vermögensrechte
 a. Im
@@ -15801,8 +15853,28 @@ Allgemeinen
 
 1 Die Statuten dürfen die Partizipanten bei der Verteilung des Bilanz-
 
+Art. 656f 264
+
+261
+
 gewinnes und des Liquidationsergebnisses sowie beim Bezug neuer
 Aktien nicht schlechter stellen als die Aktionäre.
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+262 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+263 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+264 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745)
+
+234
+
+Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
+
+220
+
 2 Bestehen mehrere Kategorien von Aktien, so müssen die Partizipa-
 
 tionsscheine zumindest der Kategorie gleichgestellt sein, die am
@@ -15819,23 +15891,7 @@ gleichstehen, entsprechend beeinträchtigen.
 und die statutarischen Mitwirkungsrechte von Partizipanten nur mit
 Zustimmung einer besonderen Versammlung der betroffenen Partizipanten und der Generalversammlung der Aktionäre beschränkt oder
 aufgehoben werden.
-
-260
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-261 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-262 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745)
-
-234
-
-Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-
-220
-
-Art. 656g263
+Art. 656g265
 b. Bezugsrechte
 
 1 Wird ein Partizipationskapital geschaffen, so haben die Aktionäre ein
@@ -15850,7 +15906,7 @@ erhöht werden.
 das Partizipationskapital oder das Aktienkapital allein oder
 verhältnismässig stärker als das andere erhöht, so sind die Bezugsrechte so zuzuteilen, dass Aktionäre und Partizipanten am gesamten
 Kapital gleich wie bis anhin beteiligt bleiben können.
-Art. 657264
+Art. 657266
 
 M. Genussscheine
 
@@ -15867,6 +15923,20 @@ auf den Bezug neuer Aktien verliehen werden.
 
 zipationsschein genannt noch gegen eine Einlage ausgegeben werden,
 die unter den Aktiven der Bilanz ausgewiesen wird.
+
+265
+
+Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745)
+266 Fassung gemäss Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+235
+
+220
+
+Obligationenrecht
+
 4 Die Berechtigten bilden von Gesetzes wegen eine Gemeinschaft, für
 
 welche die Bestimmungen über die Gläubigergemeinschaft bei Anleihensobligationen sinngemäss gelten. Den Verzicht auf einzelne oder
@@ -15876,23 +15946,8 @@ beschliessen.
 5 Zugunsten der Gründer der Gesellschaft dürfen Genussscheine nur
 
 aufgrund der ursprünglichen Statuten geschaffen werden.
-Art. 658265
-
-263
-
-Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745)
-264 Fassung gemäss Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-265 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
-
-235
-
-220
-
-Obligationenrecht
-
-Art. 659266
+Art. 658267
+Art. 659268
 N. Eigene
 Aktien
 I. Einschränkung
@@ -15908,7 +15963,7 @@ Namenaktien erworben, so beträgt die Höchstgrenze 20 Prozent. Die
 über 10 Prozent des Aktienkapitals hinaus erworbenen eigenen Aktien
 sind innert zweier Jahre zu veräussern oder durch Kapitalherabsetzung
 zu vernichten.
-Art. 659a267
+Art. 659a269
 II. Folgen
 des Erwerbs
 
@@ -15918,7 +15973,7 @@ ruhen.
 2 Die Gesellschaft hat für die eigenen Aktien einen dem Anschaf-
 
 fungswert entsprechenden Betrag gesondert als Reserve auszuweisen.
-Art. 659b268
+Art. 659b270
 III. Erwerb durch 1 Ist eine Gesellschaft an Tochtergesellschaften mehrheitlich beteiligt,
 Tochtergesellso gelten für den Erwerb ihrer Aktien durch diese Tochtergesellschafschaften
 
@@ -15929,17 +15984,15 @@ eigener Aktien.
 
 Gesellschaft, die ihrerseits Aktien der Erwerberin hält, so gelten diese
 Aktien als eigene Aktien der Erwerberin.
-3 Die Reservebildung obliegt der Gesellschaft, welche die Mehrheits-
+267
+268
 
-beteiligung hält.
-
-266
-
+Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
 Fassung gemäss Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-267 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+269 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-268 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+270 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 236
@@ -15948,8 +16001,12 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
+3 Die Reservebildung obliegt der Gesellschaft, welche die Mehrheits-
+
+beteiligung hält.
+
 Zweiter Abschnitt: Rechte und Pflichten der Aktionäre
-Art. 660269
+Art. 660271
 A. Recht auf
 Gewinn- und
 Liquidationsanteil
@@ -15974,7 +16031,6 @@ II. Berechnungsart
 Die Anteile am Gewinn und am Liquidationsergebnis sind, sofern die
 Statuten nicht etwas anderes vorsehen, im Verhältnis der auf das
 Aktienkapital einbezahlten Beträge zu berechnen.
-Art. 662270
 
 B. Geschäftsbericht
 I. Im
@@ -15983,12 +16039,13 @@ Allgemeinen
 
 1 Der Verwaltungsrat erstellt für jedes Geschäftsjahr einen Geschäfts-
 
+Art. 662272
 bericht, der sich aus der Jahresrechnung, dem Jahresbericht und einer
 Konzernrechnung zusammensetzt, soweit das Gesetz eine solche verlangt.
 2 Die Jahresrechnung besteht aus der Erfolgsrechnung, der Bilanz und
 
 dem Anhang.
-Art. 662a271
+Art. 662a273
 2. Ordnungsmässige
 Rechnungslegung
 
@@ -15997,6 +16054,22 @@ Rechnungslegung
 gen Rechnungslegung so aufgestellt, dass die Vermögens- und
 Ertragslage der Gesellschaft möglichst zuverlässig beurteilt werden
 kann. Sie enthält auch die Vorjahreszahlen.
+
+271
+
+Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+272 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+273 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+
+237
+
+220
+
+Obligationenrecht
+
 2 Die
 
 ordnungsmässige Rechnungslegung erfolgt insbesondere nach
@@ -16008,21 +16081,6 @@ Vollständigkeit der Jahresrechnung;
 2.
 
 Klarheit und Wesentlichkeit der Angaben;
-
-269
-
-Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-270 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-271 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-
-237
-
-220
-
-Obligationenrecht
 
 3.
 
@@ -16047,7 +16105,7 @@ der Stetigkeit der Darstellung und Bewertung und vom Verrechnungsverbot sind in 
 4 Im Übrigen gelten die Bestimmungen über die kaufmännische Buch-
 
 führung.
-Art. 663272
+Art. 663274
 II. Erfolgsrechnung;
 Mindestgliederung
 
@@ -16065,7 +16123,7 @@ wand, Finanzaufwand sowie Aufwand für Abschreibungen gesondert
 ausgewiesen.
 4 Die Erfolgsrechnung zeigt den Jahresgewinn oder den Jahresverlust.
 
-Art. 663a273
+Art. 663a275
 III. Bilanz;
 Mindestgliederung
 
@@ -16078,17 +16136,11 @@ ferungen und Leistungen, andere Forderungen sowie Vorräte unterteilt, das Anlag
 3 Das Fremdkapital wird in Schulden aus Lieferungen und Leistungen,
 
 andere kurzfristige Verbindlichkeiten, langfristige Verbindlichkeiten
-und Rückstellungen unterteilt, das Eigenkapital in Aktienkapital,
-gesetzliche und andere Reserven sowie in einen Bilanzgewinn.
-4 Gesondert angegeben werden auch das nicht einbezahlte Aktienkapi-
-
-tal, die Gesamtbeträge der Beteiligungen, der Forderungen und der
-Verbindlichkeiten gegenüber anderen Gesellschaften des Konzerns
-272
+274
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-273 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+275 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 238
@@ -16097,9 +16149,15 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
+und Rückstellungen unterteilt, das Eigenkapital in Aktienkapital,
+gesetzliche und andere Reserven sowie in einen Bilanzgewinn.
+4 Gesondert angegeben werden auch das nicht einbezahlte Aktienkapi-
+
+tal, die Gesamtbeträge der Beteiligungen, der Forderungen und der
+Verbindlichkeiten gegenüber anderen Gesellschaften des Konzerns
 oder Aktionären, die eine Beteiligung an der Gesellschaft halten, die
 Rechnungsabgrenzungsposten sowie ein Bilanzverlust.
-Art. 663b274
+Art. 663b276
 IV. Anhang
 
 Der Anhang enthält:
@@ -16151,8 +16209,7 @@ Aktien, die eine andere Gesellschaft hält, an der sie mehrheitlich beteiligt is
 denen die Gesellschaft die eigenen Aktien erworben oder veräussert hat;
 11. den Betrag der genehmigten und der bedingten Kapitalerhöhung;
 12. die anderen vom Gesetz vorgeschriebenen Angaben.
-
-274
+276
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
@@ -16163,18 +16220,18 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 
 Obligationenrecht
 
-Art. 663c275
+Art. 663c277
 V. Beteiligungsverhältnisse
 bei Publikumsgesellschaften
 
-1 Gesellschaften, deren Aktien276 an einer Börse kotiert sind, haben im
+1 Gesellschaften, deren Aktien278 an einer Börse kotiert sind, haben im
 Anhang zur Bilanz bedeutende Aktionäre und deren Beteiligungen
 anzugeben, sofern diese ihnen bekannt sind oder bekannt sein müssten.
 2 Als bedeutende Aktionäre gelten Aktionäre und stimmrechtsverbun-
 
 dene Aktionärsgruppen, deren Beteiligung 5 Prozent aller Stimmrechte
 übersteigt. Enthalten die Statuten eine tiefere prozentmässige Begrenzung der Namenaktien (Art. 685d Abs. 1), so gilt für die Bekanntgabepflicht diese Grenze.
-Art. 663d277
+Art. 663d279
 VI. Jahresbericht
 
 1 Der Jahresbericht stellt den Geschäftsverlauf sowie die wirtschaft-
@@ -16183,7 +16240,7 @@ liche und finanzielle Lage der Gesellschaft dar.
 2 Er nennt die im Geschäftsjahr eingetretenen Kapitalerhöhungen und
 
 gibt die Prüfungsbestätigung wieder.
-Art. 663e278
+Art. 663e280
 VII. Konzernrechnung
 1. Pflicht zur
 Erstellung
@@ -16210,7 +16267,7 @@ Umsatzerlös von 20 Millionen Franken;
 
 3 Eine Konzernrechnung ist dennoch zu erstellen wenn:
 
-275
+277
 
 1.
 
@@ -16226,10 +16283,10 @@ Aktionäre, die zusammen mindestens 10 Prozent des Aktienkapitals vertreten, es 
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-276 Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-277 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+278 Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+279 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-278 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993
+280 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993
 (AS 1992 733 786; BBl 1983 II 745).
 
 240
@@ -16242,7 +16299,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 dies für eine möglichst zuverlässige Beurteilung der Vermögens und Ertragslage der Gesellschaft notwendig ist.
 
-Art. 663f 279
+Art. 663f 281
 2. Zwischengesellschaften
 
 1 Ist eine Gesellschaft in die Konzernrechnung einer Obergesellschaft
@@ -16256,7 +16313,7 @@ Jahresrechnung bekanntmacht.
 ist jedoch verpflichtet, eine besondere Konzernrechnung zu
 erstellen, wenn sie ihre Jahresrechnung veröffentlichen muss oder
 wenn Aktionäre, die zusammen mindestens 10 Prozent des Aktienkapitals vertreten, es verlangen.
-Art. 663g280
+Art. 663g282
 
 3. Erstellung
 
@@ -16267,7 +16324,7 @@ Rechnungslegung.
 
 lidierungs- und Bewertungsregeln. Weicht sie davon ab, so weist sie
 im Anhang darauf hin und vermittelt in anderer Weise die für den Einblick in die Vermögens- und Ertragslage des Konzerns nötigen Angaben.
-Art. 663h281
+Art. 663h283
 VIII. Schutz
 und Anpassung
 
@@ -16281,13 +16338,13 @@ mässigen Rechnungslegung den Besonderheiten des Unternehmens
 angepasst werden. Sie hat jedoch den gesetzlich vorgeschriebenen
 Mindestinhalt aufzuweisen.
 
-279
+281
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993
 (AS 1992 733 786; BBl 1983 II 745).
-280 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993
+282 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993
 (AS 1992 733 786; BBl 1983 II 745).
-281 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+283 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 241
@@ -16296,7 +16353,7 @@ Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1993
 
 Obligationenrecht
 
-Art. 664282
+Art. 664284
 IX. Bewertung
 1. Gründungs-,
 Kapitalerhöhungs- und
@@ -16305,7 +16362,7 @@ Organisationskosten
 Gründungs-, Kapitalerhöhungs- und Organisationskosten, die aus der
 Errichtung, der Erweiterung oder der Umstellung des Geschäfts entstehen, dürfen bilanziert werden. Sie werden gesondert ausgewiesen
 und innerhalb von fünf Jahren abgeschrieben.
-Art. 665283
+Art. 665285
 
 2. Anlagevermögen
 a. Im
@@ -16314,7 +16371,7 @@ Allgemeinen
 Das Anlagevermögen darf höchstens zu den Anschaffungs- oder den
 Herstellungskosten bewertet werden, unter Abzug der notwendigen
 Abschreibungen.
-Art. 665a284
+Art. 665a286
 
 b. Beteiligungen
 
@@ -16331,7 +16388,7 @@ der Absicht dauernder Anlage gehalten werden und einen massgeblichen Einfluss ve
 Anteile von mindestens 20 Prozent gelten als
 
 Beteiligung.
-Art. 666285
+Art. 666287
 3. Vorräte
 
 1 Rohmaterialien,
@@ -16342,7 +16399,7 @@ sowie Waren dürfen höchstens zu den Anschaffungs- oder den Herstellungskosten 
 2 Sind die Kosten höher als der am Bilanzstichtag allgemein geltende
 
 Marktpreis, so ist dieser massgebend.
-Art. 667286
+Art. 667288
 4. Wertschriften
 
 1 Wertschriften mit Kurswert dürfen höchstens zum Durchschnittskurs
@@ -16351,11 +16408,11 @@ des letzten Monats vor dem Bilanzstichtag bewertet werden.
 2 Wertschriften ohne Kurswert dürfen höchstens zu den Anschaffungs-
 
 kosten bewertet werden, unter Abzug der notwendigen Wertberichtigungen.
-282
-283
 284
 285
 286
+287
+288
 
 242
 
@@ -16374,8 +16431,8 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 668287
-Art. 669288
+Art. 668289
+Art. 669290
 5. Abschreibungen, Wertberichtigungen
 und Rückstellungen
 
@@ -16396,7 +16453,7 @@ Berücksichtigung der Interessen der Aktionäre rechtfertigt.
 4 Bildung und Auflösung von Wiederbeschaffungsreserven und dar-
 
 über hinausgehenden stillen Reserven sind der Revisionsstelle im einzelnen mitzuteilen.
-Art. 670289
+Art. 670291
 6. Aufwertung
 
 1 Ist
@@ -16409,7 +16466,7 @@ ist, bis höchstens zu diesem Wert aufgewertet werden. Der Aufwendungsbetrag ist
 
 der Generalversammlung schriftlich bestätigt, dass die gesetzlichen
 Bestimmungen eingehalten sind.
-Art. 671290
+Art. 671292
 C. Reserven
 I. Gesetzliche
 Reserven
@@ -16423,15 +16480,15 @@ sen, bis diese 20 Prozent des einbezahlten Aktienkapitals erreicht.
 
 hat, zuzuweisen:
 
-287
-288
+289
+290
 
 Aufgehoben durch Ziff I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-289 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+291 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-290 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+292 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 243
@@ -16468,26 +16525,26 @@ Gesellschaften, deren Zweck hauptsächlich in der Beteiligung an anderen Unterne
 Transportanstalten sind, unter Vorbehalt abweichender Bestimmungen des öffentlichen Rechts, von der Pflicht zur
 Bildung der Reserve befreit.
 
-6 ...291
+6 ...293
 
-Art. 671a292
+Art. 671a294
 2. Reserve für
 eigene Aktien
 
 Die Reserve für eigene Aktien kann bei Veräusserung oder Vernichtung von Aktien im Umfang der Anschaffungswerte aufgehoben werden.
-Art. 671b293
+Art. 671b295
 
 3. Aufwertungsreserve
 
-291
+293
 
 Die Aufwertungsreserve kann nur durch Umwandlung in Aktienkapital sowie durch Wiederabschreibung oder Veräusserung der aufgewerteten Aktiven aufgelöst werden.
 
 Aufgehoben durch Anhang Ziff. II 1 des Versicherungsaufsichtsgesetzes vom
 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (SR 961.01).
-292 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+294 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-293 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+295 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 244
@@ -16496,7 +16553,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 672294
+Art. 672296
 II. Statutarische
 Reserven
 1. Im
@@ -16510,7 +16567,7 @@ mehr als die vom Gesetz vorgeschriebenen 20 Prozent des einbezahlten Aktienkapit
 
 können die Anlage weiterer Reserven vorsehen und deren
 Zweckbestimmung und Verwendung festsetzen.
-Art. 673295
+Art. 673297
 
 2. Zu Wohlfahrtszwecken
 für Arbeitnehmer
@@ -16518,7 +16575,7 @@ für Arbeitnehmer
 Die Statuten können insbesondere auch Reserven zur Gründung und
 Unterstützung von Wohlfahrtseinrichtungen für Arbeitnehmer des
 Unternehmens vorsehen.
-Art. 674296
+Art. 674298
 
 III. Verhältnis
 des Gewinnanteils zu den
@@ -16555,17 +16612,17 @@ I. Dividenden
 1 Zinse dürfen für das Aktienkapital nicht bezahlt werden.
 2 Dividenden dürfen nur aus dem Bilanzgewinn und aus hierfür gebil-
 
-deten Reserven ausgerichtet werden.297
+deten Reserven ausgerichtet werden.299
 
-294
+296
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-295 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-296 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
 297 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+298 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+299 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 245
@@ -16589,7 +16646,7 @@ kann im Beschlusse über die Kapitalerhöhung den neuen Aktien eine
 bestimmte Verzinsung zu Lasten des Anlagekontos bis zu einem genau
 anzugebenden Zeitpunkt, höchstens jedoch bis zur Aufnahme des
 Betriebes der neuen Anlage zugestanden werden.
-Art. 677298
+Art. 677300
 III. Tantiemen
 
 Gewinnanteile an Mitglieder des Verwaltungsrates dürfen nur dem
@@ -16597,7 +16654,7 @@ Bilanzgewinn entnommen werden und sind nur zulässig, nachdem die
 Zuweisung an die gesetzliche Reserve gemacht und eine Dividende
 von 5 Prozent oder von einem durch die Statuten festgesetzten höheren
 Ansatz an die Aktionäre ausgerichtet worden ist.
-Art. 678299
+Art. 678301
 
 E. Rückerstattung von
 Leistungen
@@ -16618,11 +16675,11 @@ Aktionär zu; dieser klagt auf Leistung an die Gesellschaft.
 4 Die Pflicht zur Rückerstattung verjährt fünf Jahre nach Empfang der
 
 Leistung.
-Art. 679300
+Art. 679302
 II. Tantiemen
 im Konkurs
 
-298
+300
 
 1 Im
 
@@ -16631,9 +16688,9 @@ nach, dass die Voraussetzungen zur Ausrichtung der Tantiemen nach
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-299 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+301 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-300 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+302 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 246
@@ -16717,7 +16774,7 @@ vollen Nennwertes ausgegeben werden.
 2 Vor der Volleinzahlung ausgegebene Aktien sind nichtig. Schaden-
 
 ersatzansprüche bleiben vorbehalten.
-Art. 684301
+Art. 684303
 II. Namenaktien
 
 1 Die Namenaktien sind, wenn nicht Gesetz oder Statuten es anders
@@ -16727,7 +16784,7 @@ bestimmen, ohne Beschränkung übertragbar.
 
 Übertragung durch Rechtsgeschäft kann durch Übergabe des
 indossierten Aktientitels an den Erwerber erfolgen.
-Art. 685302
+Art. 685304
 
 H. Beschränkung 1 Nicht voll liberierte Namenaktien dürfen nur mit Zustimmung der
 der ÜbertragGesellschaft übertragen werden, es sei denn, sie werden durch Erbbarkeit
@@ -16741,7 +16798,7 @@ erworben.
 
 Zahlungsfähigkeit des Erwerbers zweifelhaft ist und die von der
 Gesellschaft geforderte Sicherheit nicht geleistet wird.
-Art. 685a303
+Art. 685a305
 II. Statutarische
 Beschränkung
 1. Grundsätze
@@ -16755,11 +16812,11 @@ sung.
 3 Tritt die Gesellschaft in Liquidation, so fällt die Beschränkung der
 
 Übertragbarkeit dahin.
-Art. 685b304
+Art. 685b306
 2. Nicht börsenkotierte Namenaktien
 a. Voraussetzungen der
 Ablehnung
-301
+303
 
 1 Die Gesellschaft kann das Gesuch um Zustimmung ablehnen, wenn
 
@@ -16768,11 +16825,11 @@ eigene Rechnung, für Rechnung anderer Aktionäre oder für Rechnung
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-302 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+304 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-303 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+305 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-304 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+306 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 248
@@ -16807,7 +16864,7 @@ tes nach Kenntnis des wirklichen Wertes ab, so gilt es als angenommen.
 7 Die Statuten dürfen die Voraussetzungen der Übertragbarkeit nicht
 
 erschweren.
-Art. 685c305
+Art. 685c307
 b. Wirkung
 
 1 Solange eine erforderliche Zustimmung zur Übertragung von Aktien
@@ -16824,17 +16881,17 @@ Vermögensrechte sogleich, die Mitwirkungsrechte erst mit der Zustimmung der Ges
 
 Monate nach Erhalt nicht oder zu Unrecht ab, so gilt die Zustimmung
 als erteilt.
-Art. 685d306
+Art. 685d308
 3. Börsenkotierte 1 Bei börsenkotierten Namenaktien kann die Gesellschaft einen ErwerNamenaktien
 ber als Aktionär nur ablehnen, wenn die Statuten eine prozentmässige
 a. Voraussetzungen der
 Begrenzung der Namenaktien vorsehen, für die ein Erwerber als
 Ablehnung
-305
+307
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-306 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+308 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 249
@@ -16849,10 +16906,10 @@ wird.
 
 verweigern, wenn der Erwerber auf ihr Verlangen nicht ausdrücklich
 erklärt, dass er die Aktien im eigenen Namen und auf eigene Rechnung erworben hat.
-3 Sind börsenkotierte307 Namenaktien durch Erbgang, Erbteilung oder
+3 Sind börsenkotierte309 Namenaktien durch Erbgang, Erbteilung oder
 
 eheliches Güterrecht erworben worden, kann der Erwerber nicht abgelehnt werden.
-Art. 685e308
+Art. 685e310
 b. Meldepflicht
 
 Werden börsenkotierte Namenaktien börsenmässig verkauft, so meldet
@@ -16863,7 +16920,7 @@ c. Rechtsübergang
 
 1 Werden
 
-Art. 685f 309
+Art. 685f 311
 börsenkotierte Namenaktien börsenmässig erworben, so
 gehen die Rechte mit der Übertragung auf den Erwerber über. Werden
 börsenkotierte Namenaktien ausserbörslich erworben, so gehen die
@@ -16884,13 +16941,13 @@ recht und die damit zusammenhängenden Rechte vom Zeitpunkt des
 richterlichen Urteils an anzuerkennen und dem Erwerber Schadenersatz zu leisten, sofern sie nicht beweist, dass ihr kein Verschulden zur
 Last fällt.
 
-307
-308
+309
+310
 
 Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-309 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+311 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 250
@@ -16899,12 +16956,12 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 685g310
+Art. 685g312
 d. Ablehnungsfrist
 
 Lehnt die Gesellschaft das Gesuch des Erwerbers um Anerkennung
 innert 20 Tagen nicht ab, so ist dieser als Aktionär anerkannt.
-Art. 686311
+Art. 686313
 
 4. Aktienbuch
 a. Eintragung
@@ -16921,7 +16978,7 @@ Erwerb der Aktie zu Eigentum oder die Begründung einer Nutzniessung voraus.
 4 Im Verhältnis zur Gesellschaft gilt als Aktionär oder als Nutzniesser,
 
 wer im Aktienbuch eingetragen ist.
-Art. 686a312
+Art. 686a314
 b. Streichung
 
 Die Gesellschaft kann nach Anhörung des Betroffenen Eintragungen
@@ -16932,7 +16989,7 @@ Art. 687
 
 5. Nicht voll
 einbezahlte
-Namenaktien313
+Namenaktien315
 
 1 Der
 
@@ -16951,15 +17008,15 @@ erklärt worden ist.
 des Erwerbers der Aktie im Aktienbuch von der Einzahlungspflicht
 befreit.
 
-310
+312
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-311 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-312 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
 313 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+314 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+315 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 251
@@ -16988,7 +17045,7 @@ angezeigt wird.
 
 Übertragung solcher Interimsscheine richtet sich nach den für die
 Übertragung von Namenaktien geltenden Vorschriften.
-Art. 689314
+Art. 689316
 J. Persönliche
 Mitgliedschaftsrechte
 I. Teilnahme an
@@ -17002,7 +17059,7 @@ und Beschlussfassung über die Gewinnverwendung, in der Generalversammlung aus.
 2 Er kann seine Aktien in der Generalversammlung selbst vertreten
 
 oder durch einen Dritten vertreten lassen, der unter Vorbehalt abweichender statutarischer Bestimmungen nicht Aktionär zu sein braucht.
-Art. 689a315
+Art. 689a317
 2. Berechtigung
 gegenüber der
 Gesellschaft
@@ -17016,11 +17073,11 @@ schriftlich bevollmächtigt ist.
 als Besitzer ausweist, indem er die Aktien vorlegt. Der Verwaltungsrat
 kann eine andere Art des Besitzesausweises anordnen.
 
-314
+316
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-315 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+317 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 252
@@ -17029,7 +17086,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 689b316
+Art. 689b318
 3. Vertretung
 des Aktionärs
 a. Im
@@ -17043,7 +17100,7 @@ des Vertretenen befolgen.
 eine Inhaberaktie aufgrund einer Verpfändung, Hinterlegung
 oder leihweisen Überlassung besitzt, darf die Mitgliedschaftsrechte nur
 ausüben, wenn er vom Aktionär hierzu in einem besonderen Schriftstück bevollmächtigt wurde.
-Art. 689c317
+Art. 689c319
 
 b. Organvertreter
 
@@ -17056,7 +17113,7 @@ c. Depotvertreter
 
 1 Wer als Depotvertreter Mitwirkungsrechte aus Aktien, die bei ihm
 
-Art. 689d318
+Art. 689d320
 hinterlegt sind, ausüben will, ersucht den Hinterleger vor jeder Generalversammlung um Weisungen für die Stimmabgabe.
 2 Sind Weisungen des Hinterlegers nicht rechtzeitig erhältlich, so übt
 
@@ -17065,8 +17122,8 @@ des Hinterlegers aus; fehlt eine solche, so folgt er den Anträgen des
 Verwaltungsrates.
 3 Als Depotvertreter gelten die dem Bankengesetz vom 8. November
 
-1934319 unterstellten Institute sowie gewerbsmässige Vermögensverwalter.
-Art. 689e320
+1934321 unterstellten Institute sowie gewerbsmässige Vermögensverwalter.
+Art. 689e322
 d. Bekanntgabe
 
 1 Organe, unabhängige Stimmrechtsvertreter und Depotvertreter geben
@@ -17074,11 +17131,11 @@ d. Bekanntgabe
 der Gesellschaft Anzahl, Art, Nennwert und Kategorie der von ihnen
 vertretenen Aktien bekannt. Unterbleiben diese Angaben, so sind die
 Beschlüsse der Generalversammlung unter den gleichen Voraussetzungen anfechtbar wie bei unbefugter Teilnahme an der Generalversammlung.
-316
-317
 318
 319
 320
+321
+322
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
@@ -17102,7 +17159,7 @@ es verlangt hat, so kann jeder Aktionär die Beschlüsse der Generalversammlung 
 
 Art. 690
 4. Mehrere
-Berechtigte321
+Berechtigte323
 
 1 Steht eine Aktie in gemeinschaftlichem Eigentum, so können die
 
@@ -17145,7 +17202,7 @@ Besitzer mehrerer Aktien beschränken.
 rung der Gesellschaft kann das Stimmrecht dem ursprünglichen
 Nennwert entsprechend beibehalten werden.
 
-321
+323
 
 254
 
@@ -17169,7 +17226,7 @@ dass auf jede Aktie eine Stimme entfällt.
 
 andere Aktien der Gesellschaft haben, nur als Namenaktien ausgegeben werden und müssen voll liberiert sein. Der Nennwert der übrigen
 Aktien darf das Zehnfache des Nennwertes der Stimmrechtsaktien
-nicht übersteigen.322
+nicht übersteigen.324
 3 Die Bemessung des Stimmrechts nach der Zahl der Aktien ist nicht
 
 anwendbar für:
@@ -17188,7 +17245,7 @@ die Beschlussfassung über die Einleitung einer Sonderprüfung;
 
 4.
 
-die Beschlussfassung über die Anhebung einer Verantwortlichkeitsklage.323
+die Beschlussfassung über die Anhebung einer Verantwortlichkeitsklage.325
 
 Art. 694
 3. Entstehung
@@ -17208,7 +17265,7 @@ Personen, die in irgendeiner Weise an der Geschäftsführung teilgenommen haben,
 2 Dieses Verbot bezieht sich nicht auf die Mitglieder der Revisions-
 
 stelle.
-Art. 696324
+Art. 696326
 IV. Kontrollrechte der
 Aktionäre
 1. Bekanntgabe
@@ -17220,13 +17277,13 @@ der Geschäftsbericht und der Revisionsbericht den Aktionären am
 Gesellschaftssitz zur Einsicht aufzulegen. Jeder Aktionär kann verlangen, dass ihm unverzüglich eine Ausfertigung dieser Unterlagen
 zugestellt wird.
 
-322
+324
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-323 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+325 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-324 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+326 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 255
@@ -17245,7 +17302,7 @@ Form.
 sammlung von der Gesellschaft den Geschäftsbericht in der von der
 Generalversammlung genehmigten Form sowie den Revisionsbericht
 verlangen.
-Art. 697325
+Art. 697327
 2. Auskunft
 und Einsicht
 
@@ -17267,7 +17324,7 @@ Beschluss des Verwaltungsrates und unter Wahrung der Geschäftsgeheimnisse einge
 4 Wird die Auskunft oder die Einsicht ungerechtfertigterweise verwei-
 
 gert, so ordnet sie der Richter am Sitz der Gesellschaft auf Antrag an.
-Art. 697a326
+Art. 697a328
 V. Recht auf
 Einleitung einer
 Sonderprüfung
@@ -17284,11 +17341,11 @@ Auskunft oder das Recht auf Einsicht bereits ausgeübt hat.
 schaft oder jeder Aktionär innert 30 Tagen den Richter um Einsetzung
 eines Sonderprüfers ersuchen.
 
-325
+327
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-326 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+328 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 256
@@ -17297,7 +17354,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 697b327
+Art. 697b329
 1 Entspricht die Generalversammlung dem Antrag nicht, so können
 2. Bei
 Ablehnung durch
@@ -17311,7 +17368,7 @@ dreier Monate den Richter ersuchen, einen Sonderprüfer einzusetzen.
 fers, wenn sie glaubhaft machen, dass Gründer oder Organe Gesetz
 oder Statuten verletzt und damit die Gesellschaft oder die Aktionäre
 geschädigt haben.
-Art. 697c328
+Art. 697c330
 3. Einsetzung
 
 1 Der Richter entscheidet nach Anhörung der Gesellschaft und des sei-
@@ -17324,7 +17381,7 @@ umschreibt im Rahmen des Gesuches den Prüfungsgegenstand.
 3 Der Richter kann die Sonderprüfung auch mehreren Sachverständi-
 
 gen gemeinsam übertragen.
-Art. 697d329
+Art. 697d331
 4. Tätigkeit
 
 1 Die Sonderprüfung ist innert nützlicher Frist und ohne unnötige Stö-
@@ -17339,7 +17396,7 @@ erteilen. Im Streitfall entscheidet der Richter.
 derprüfung an.
 4 Er ist zur Verschwiegenheit verpflichtet.
 
-Art. 697e330
+Art. 697e332
 5. Bericht
 
 1 Der Sonderprüfer berichtet einlässlich über das Ergebnis seiner Prü-
@@ -17347,15 +17404,15 @@ Art. 697e330
 fung, wahrt aber das Geschäftsgeheimnis. Er legt seinen Bericht dem
 Richter vor.
 
-327
+329
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-328 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-329 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
 330 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+331 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+332 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 257
@@ -17371,7 +17428,7 @@ andere schutzwürdige Interessen der Gesellschaft verletzen und deshalb den Gesu
 3 Er gibt der Gesellschaft und den Gesuchstellern Gelegenheit, zum
 
 bereinigten Bericht Stellung zu nehmen und Ergänzungsfragen zu stellen.
-Art. 697f 331
+Art. 697f 333
 1 Der Verwaltungsrat unterbreitet der nächsten Generalversammlung
 6. Behandlung
 und Bekanntgabe
@@ -17382,7 +17439,7 @@ den Bericht und die Stellungnahmen dazu.
 
 Aktionär kann während eines Jahres nach der Generalversammlung von der Gesellschaft eine Ausfertigung des Berichtes und
 der Stellungnahmen verlangen.
-Art. 697g332
+Art. 697g334
 
 7. Kostentragung 1 Entspricht der Richter dem Gesuch um Einsetzung eines Sonderprü-
 
@@ -17393,7 +17450,7 @@ oder teilweise den Gesuchstellern auferlegen.
 
 die Generalversammlung der Sonderprüfung zugestimmt, so
 trägt die Gesellschaft die Kosten.
-Art. 697h333
+Art. 697h335
 
 K. Offenlegung
 von Jahresrechnung und
@@ -17417,13 +17474,13 @@ die Aktien der Gesellschaft an einer Börse kotiert sind.
 schutzwürdiges Interesse nachweisen, Einsicht in die Jahresrechnung,
 die Konzernrechnung und die Revisionsberichte gewähren. Im Streitfall entscheidet der Richter.
 
-331
+333
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-332 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+334 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-333 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+335 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 258
@@ -17466,13 +17523,13 @@ die Entlastung der Mitglieder des Verwaltungsrates;
 6.
 
 die Beschlussfassung über die Gegenstände, die der Generalversammlung durch das Gesetz oder die Statuten vorbehalten
-sind. 334
+sind. 336
 
 Art. 699
 II. Einberufung
 und Traktandierung
 1. Recht
-und Pflicht335
+und Pflicht337
 
 1 Die Generalversammlung wird durch den Verwaltungsrat, nötigen-
 
@@ -17489,15 +17546,15 @@ Versammlungen werden je nach Bedürfnis einberufen.
 oder mehreren Aktionären, die zusammen mindestens 10 Prozent des
 Aktienkapitals vertreten, verlangt werden. Aktionäre, die Aktien im
 Nennwerte von 1 Million Franken vertreten, können die Traktandierung eines Verhandlungsgegenstandes verlangen. Einberufung und
-Traktandierung werden schriftlich unter Angabe des Verhandlungsgegenstandes und der Anträge anbegehrt.336
+Traktandierung werden schriftlich unter Angabe des Verhandlungsgegenstandes und der Anträge anbegehrt.338
 
-334
+336
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-335 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+337 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-336 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+338 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 259
@@ -17510,7 +17567,7 @@ Obligationenrecht
 
 messener Frist, so hat der Richter auf Antrag der Gesuchsteller die
 Einberufung anzuordnen.
-Art. 700337
+Art. 700339
 2. Form
 
 1 Die Generalversammlung ist spätestens 20 Tage vor dem Versamm-
@@ -17542,12 +17599,12 @@ abhalten.
 Generalversammlung fallenden Gegenstände gültig verhandelt und
 Beschluss gefasst werden, solange die Eigentümer oder Vertreter
 sämtlicher Aktien anwesend sind.
-Art. 702338
+Art. 702340
 III. Vorbereitende
 Massnahmen;
 Protokoll
 
-337
+339
 
 1 Der Verwaltungsrat trifft die für die Feststellung der Stimmrechte
 
@@ -17565,7 +17622,7 @@ die Beschlüsse und die Wahlergebnisse;
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-338 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991. in Kraft seit 1. Juli 1992
+340 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991. in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 260
@@ -17588,7 +17645,7 @@ Art. 703
 IV. Beschlussfassung und
 Wahlen
 1. Im
-Allgemeinen339
+Allgemeinen341
 
 Die Generalversammlung fasst ihre Beschlüsse und vollzieht ihre
 Wahlen, soweit das Gesetz oder die Statuten es nicht anders bestimmen, mit der absoluten Mehrheit der vertretenen Aktienstimmen.
@@ -17598,7 +17655,7 @@ Beschlüsse
 
 1 Ein Beschluss der Generalversammlung, der mindestens zwei Drittel
 
-Art. 704340
+Art. 704342
 der vertretenen Stimmen und die absolute Mehrheit der vertretenen
 Aktiennennwerte auf sich vereinigt, ist erforderlich für:
 1.
@@ -17633,7 +17690,7 @@ die Verlegung des Sitzes der Gesellschaft;
 
 8.
 
-...341
+...343
 
 2 Statutenbestimmungen, die für die Fassung bestimmter Beschlüsse
 
@@ -17644,13 +17701,13 @@ können nur mit dem vorgesehenen Mehr eingeführt werden.
 die Einführung von Stimmrechtsaktien nicht zugestimmt haben, sind
 während sechs Monaten nach dessen Veröffentlichung im Schweizerischen Handelsamtsblatt an statutarische Beschränkungen der Übertragbarkeit der Aktien nicht gebunden.
 
-339
+341
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991. in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-340 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991. in Kraft seit 1. Juli 1992
+342 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991. in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-341 Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung
+343 Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung
 seit 1. Juli 2004 (SR 221.301).
 
 261
@@ -17662,7 +17719,7 @@ Obligationenrecht
 Art. 705
 V. Abberufung
 des Verwaltungsrates und
-der Revisionsstelle342
+der Revisionsstelle344
 
 1 Die Generalversammlung ist berechtigt, die Mitglieder des Verwal-
 
@@ -17674,7 +17731,7 @@ Art. 706
 VI. Anfechtung
 von Generalversammlungsbeschlüssen
 1. Legitimation
-und Gründe343
+und Gründe345
 
 1 Der Verwaltungsrat und jeder Aktionär können Beschlüsse der Gene-
 
@@ -17700,13 +17757,13 @@ bewirken;
 4.
 
 die Gewinnstrebigkeit der Gesellschaft ohne Zustimmung
-sämtlicher Aktionäre aufheben.344
+sämtlicher Aktionäre aufheben.346
 
-3–4 ...345
+3–4 ...347
 5 Das Urteil, das einen Beschluss der Generalversammlung aufhebt,
 
 wirkt für und gegen alle Aktionäre.
-Art. 706a346
+Art. 706a348
 2. Verfahren
 
 1 Das Anfechtungsrecht erlischt, wenn die Klage nicht spätestens zwei
@@ -17719,11 +17776,11 @@ für die Gesellschaft.
 
 nem Ermessen auf die Gesellschaft und den Kläger.
 
-342
-343
 344
 345
 346
+347
+348
 
 262
 
@@ -17741,7 +17798,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 706b347
+Art. 706b349
 VII. Nichtigkeit
 
 Nichtig sind insbesondere Beschlüsse der Generalversammlung, die:
@@ -17762,11 +17819,11 @@ Mass hinaus beschränken oder
 die Grundstrukturen der Aktiengesellschaft missachten oder
 die Bestimmungen zum Kapitalschutz verletzen.
 
-B. Der Verwaltungsrat348
+B. Der Verwaltungsrat350
 Art. 707
 I. Im
 Allgemeinen
-1. Wählbarkeit349
+1. Wählbarkeit351
 
 1 Der Verwaltungsrat der Gesellschaft besteht aus einem oder mehre-
 
@@ -17778,7 +17835,7 @@ ten nachdem sie Aktionäre geworden sind.
 
 gesellschaft beteiligt, so ist sie als solche nicht als Mitglied des Verwaltungsrates wählbar; dagegen können an ihrer Stelle ihre Vertreter
 gewählt werden.
-Art. 708350
+Art. 708352
 2. Nationalität
 und Wohnsitz
 
@@ -17793,15 +17850,15 @@ Verwaltungsrates muss in der Schweiz wohnhaft sein.
 3 Ist mit der Verwaltung eine einzige Person betraut, so muss sie in der
 
 Schweiz wohnhaft sein und das Schweizer Bürgerrecht besitzen.
-347
+349
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-348 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-349 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
 350 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+351 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+352 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 263
@@ -17814,7 +17871,7 @@ Obligationenrecht
 
 terführer der Gesellschaft eine Frist zur Wiederherstellung des gesetzmässigen Zustandes zu setzen und nach fruchtlosem Ablauf die
 Gesellschaft von Amtes wegen als aufgelöst zu erklären.
-Art. 709351
+Art. 709353
 3. Vertretung
 von Aktionärskategorien und
 -gruppen
@@ -17826,7 +17883,7 @@ lichen Ansprüche mehrere Kategorien von Aktien, so ist durch die Statuten den A
 
 Statuten können besondere Bestimmungen zum Schutz von
 Minderheiten oder einzelnen Gruppen von Aktionären vorsehen.
-Art. 710352
+Art. 710354
 
 4. Amtsdauer
 
@@ -17836,7 +17893,7 @@ sofern die Statuten nichts anderes bestimmen. Die Amtsdauer darf
 jedoch sechs Jahre nicht übersteigen.
 2 Wiederwahl ist möglich.
 
-Art. 711353
+Art. 711355
 5. Ausscheiden
 aus dem
 Verwaltungsrat
@@ -17847,7 +17904,7 @@ waltungsrates ohne Verzug beim Handelsregister zur Eintragung an.
 2 Erfolgt diese Anmeldung nicht innert 30 Tagen, so kann der Ausge-
 
 schiedene die Löschung selbst anmelden.
-Art. 712354
+Art. 712356
 II. Organisation
 1. Präsident
 und Sekretär
@@ -17859,15 +17916,15 @@ Dieser muss dem Verwaltungsrat nicht angehören.
 
 ralversammlung gewählt wird.
 
-351
+353
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-352 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-353 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
 354 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+355 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+356 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 264
@@ -17876,7 +17933,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 713355
+Art. 713357
 2. Beschlüsse
 
 1 Die Beschlüsse des Verwaltungsrates werden mit der Mehrheit der
@@ -17888,19 +17945,19 @@ mung zu einem gestellten Antrag gefasst werden, sofern nicht ein Mitglied die m�
 3 Über die Verhandlungen und Beschlüsse ist ein Protokoll zu führen,
 
 das vom Vorsitzenden und vom Sekretär unterzeichnet wird.
-Art. 714356
+Art. 714358
 3. Nichtige
 Beschlüsse
 
 Für die Beschlüsse des Verwaltungsrates gelten sinngemäss die gleichen Nichtigkeitsgründe wie für die Beschlüsse der Generalversammlung.
-Art. 715357
+Art. 715359
 
 4. Recht auf
 Einberufung
 
 Jedes Mitglied des Verwaltungsrates kann unter Angabe der Gründe
 vom Präsidenten die unverzügliche Einberufung einer Sitzung verlangen.
-Art. 715a358
+Art. 715a360
 
 5. Recht
 auf Auskunft
@@ -17925,15 +17982,15 @@ vorgelegt werden.
 5 Weist der Präsident ein Gesuch auf Auskunft, Anhörung oder Ein-
 
 sicht ab, so entscheidet der Verwaltungsrat.
-355
+357
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-356 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+358 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-357 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+359 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-358 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+360 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 265
@@ -17946,7 +18003,7 @@ Obligationenrecht
 
 Auskunft und Einsichtnahme der Verwaltungsräte erweitern, bleiben
 vorbehalten.
-Art. 716359
+Art. 716361
 III. Aufgaben
 1. Im
 Allgemeinen
@@ -17958,7 +18015,7 @@ sind.
 2 Der Verwaltungsrat führt die Geschäfte der Gesellschaft, soweit er
 
 die Geschäftsführung nicht übertragen hat.
-Art. 716a360
+Art. 716a362
 2. Unübertragbare Aufgaben
 
 1 Der Verwaltungsrat hat folgende unübertragbare und unentziehbare
@@ -17992,7 +18049,7 @@ Gesetze, Statuten, Reglemente und Weisungen;
 
 6.
 
-die Erstellung des Geschäftsberichtes361 sowie die Vorbereitung der Generalversammlung und die Ausführung ihrer
+die Erstellung des Geschäftsberichtes363 sowie die Vorbereitung der Generalversammlung und die Ausführung ihrer
 Beschlüsse;
 
 7.
@@ -18005,13 +18062,13 @@ ner Beschlüsse oder die Überwachung von Geschäften Ausschüssen
 oder einzelnen Mitgliedern zuweisen. Er hat für eine angemessene
 Berichterstattung an seine Mitglieder zu sorgen.
 
-359
+361
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-360 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+362 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-361 Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+363 Berichtigt von der Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
 
 266
 
@@ -18019,7 +18076,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 716b362
+Art. 716b364
 3. Übertragung
 der Geschäftsführung
 
@@ -18036,7 +18093,7 @@ Geschäftsführung.
 3 Soweit die Geschäftsführung nicht übertragen worden ist, steht sie
 
 allen Mitgliedern des Verwaltungsrates gesamthaft zu.
-Art. 717363
+Art. 717365
 IV. Sorgfaltsund Treuepflicht
 
 1 Die
@@ -18047,7 +18104,7 @@ Geschäftsführung befasst sind, müssen ihre Aufgaben mit aller Sorgfalt erfül
 2 Sie haben die Aktionäre unter gleichen Voraussetzungen gleich zu
 
 behandeln.
-Art. 718364
+Art. 718366
 V. Vertretung
 1. Im
 Allgemeinen
@@ -18062,7 +18119,7 @@ gliedern (Delegierte) oder Dritten (Direktoren) übertragen.
 3 Mindestens ein Mitglied des Verwaltungsrates muss zur Vertretung
 
 befugt sein.
-Art. 718a365
+Art. 718a367
 2. Umfang und
 Beschränkung
 
@@ -18070,15 +18127,15 @@ Beschränkung
 
 schaft alle Rechtshandlungen vornehmen, die der Zweck der Gesellschaft mit sich bringen kann.
 
-362
+364
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786, BBl 1983 II 745).
-363 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+365 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-364 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+366 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-365 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+367 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786, BBl 1983 II 745).
 
 267
@@ -18103,22 +18160,22 @@ Art. 720
 Die zur Vertretung der Gesellschaft befugten Personen sind vom Verwaltungsrat zur Eintragung in das Handelsregister anzumelden, unter
 Vorlegung einer beglaubigten Abschrift des Beschlusses. Sie haben
 ihre Unterschrift beim Handelsregisteramt zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
-Art. 721366
+Art. 721368
 
 5. Prokuristen
 und Bevollmächtigte
 
 Der Verwaltungsrat kann Prokuristen und andere Bevollmächtigte
 ernennen.
-Art. 722367
+Art. 722369
 
 VI. Organhaftung
 
 Die Gesellschaft haftet für den Schaden aus unerlaubten Handlungen,
 die eine zur Geschäftsführung oder zur Vertretung befugte Person in
 Ausübung ihrer geschäftlichen Verrichtungen begeht.
-Art. 723–724368
-Art. 725369
+Art. 723–724370
+Art. 725371
 
 VII. Kapitalverlust und Überschuldung
 1. Anzeigepflichten
@@ -18129,14 +18186,14 @@ der gesetzlichen Reserven nicht mehr gedeckt ist, so beruft der Verwaltungsrat u
 ihr Sanierungsmassnahmen.
 2 Wenn begründete Besorgnis einer Überschuldung besteht, muss eine
 
-Zwischenbilanz erstellt und diese der Revisionsstelle zur Prüfung vor366
+Zwischenbilanz erstellt und diese der Revisionsstelle zur Prüfung vor368
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-367 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-368 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
 369 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+370 Aufgehoben durch Ziff. I des BG vom 4. Okt. 1991 (AS 1992 733; BBl 1983 II 745).
+371 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 268
@@ -18148,7 +18205,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 gelegt werden. Ergibt sich aus der Zwischenbilanz, dass die Forderungen der Gesellschaftsgläubiger weder zu Fortführungs- noch zu Veräusserungswerten gedeckt sind, so hat der Verwaltungsrat den Richter
 zu benachrichtigen, sofern nicht Gesellschaftsgläubiger im Ausmass
 dieser Unterdeckung im Rang hinter alle anderen Gesellschaftsgläubiger zurücktreten.
-Art. 725a370
+Art. 725a372
 2. Eröffnung
 oder Aufschub
 des Konkurses
@@ -18168,7 +18225,7 @@ Konkursaufschub muss nur veröffentlicht werden, wenn dies
 zum Schutze Dritter erforderlich ist.
 Art. 726
 
-VIII. Abberufung und Einstellung 371
+VIII. Abberufung und Einstellung 373
 
 1 Der Verwaltungsrat kann die von ihm bestellten Ausschüsse, Dele-
 
@@ -18181,8 +18238,8 @@ Beauftragten können vom Verwaltungsrat jederzeit in ihren Funktionen eingestell
 
 Eingestellten bleiben vorbehalten.
 
-C. Die Revisionsstelle372
-Art. 727373
+C. Die Revisionsstelle374
+Art. 727375
 I. Wahl
 1. Im
 Allgemeinen
@@ -18191,15 +18248,15 @@ Allgemeinen
 
 Revisionsstelle. Sie kann Ersatzleute bezeichnen.
 
-370
+372
 
 Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-371 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-372 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
 373 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+374 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+375 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 269
@@ -18211,7 +18268,7 @@ Obligationenrecht
 2 Wenigstens ein Revisor muss in der Schweiz seinen Wohnsitz, sei-
 
 nen Sitz oder eine eingetragene Zweigniederlassung haben.
-Art. 727a374
+Art. 727a376
 2. Befähigung
 a. Im
 Allgemeinen
@@ -18223,7 +18280,7 @@ Befähigung
 
 1 Die Revisoren müssen besondere fachliche Voraussetzungen erfül-
 
-Art. 727b375
+Art. 727b377
 len, wenn
 1.
 
@@ -18231,7 +18288,7 @@ die Gesellschaft Anleihensobligationen ausstehend hat;
 
 2.
 
-die Aktien der Gesellschaft an der Börse kotiert sind oder376
+die Aktien der Gesellschaft an der Börse kotiert sind oder378
 
 3.
 
@@ -18244,7 +18301,7 @@ c. 200 Arbeitnehmer im Jahresdurchschnitt.
 
 Bundesrat umschreibt die fachlichen Anforderungen an die
 besonders befähigten Revisoren.
-Art. 727c377
+Art. 727c379
 
 3. Unabhängigkeit
 
@@ -18253,18 +18310,18 @@ Art. 727c377
 der über die Stimmenmehrheit verfügt, unabhängig sein. Insbesondere
 dürfen sie weder Arbeitnehmer der zu prüfenden Gesellschaft sein
 noch Arbeiten für diese ausführen, die mit dem Prüfungsauftrag
-unvereinbar sind. Sie dürfen keine besonderen Vorteile annehmen.378
+unvereinbar sind. Sie dürfen keine besonderen Vorteile annehmen.380
 2 Sie
 
 müssen auch von Gesellschaften, die dem gleichen Konzern
 angehören, unabhängig sein, sofern ein Aktionär oder ein Gläubiger
 dies verlangt.
 
-374
-375
 376
 377
 378
+379
+380
 
 270
 
@@ -18282,7 +18339,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 727d379
+Art. 727d381
 4. Wahl einer
 Handelsgesellschaft oder
 Genossenschaft
@@ -18299,7 +18356,7 @@ Personen die Prüfung leiten, welche die Anforderungen an die Befähigung erfül
 
 sellschaft oder die Genossenschaft als auch für alle Personen, welche
 die Prüfung durchführen.
-Art. 727e380
+Art. 727e382
 II. Amtsdauer,
 Rücktritt,
 Abberufung und
@@ -18320,7 +18377,7 @@ Voraussetzungen für das Amt nicht erfüllt.
 4 Der Verwaltungsrat meldet die Beendigung des Amtes ohne Verzug
 
 beim Handelsregister an. Erfolgt diese Anmeldung nicht innert 30 Tagen, so kann der Ausgeschiedene die Löschung selbst anmelden.
-Art. 727f 381
+Art. 727f 383
 III. Einsetzung
 durch den
 Richter
@@ -18337,13 +18394,13 @@ Er bestimmt den Revisor nach seinem Ermessen.
 
 die Abberufung des von ihm ernannten Revisors verlangen.
 
-379
+381
 
 Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-380 Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+382 Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-381 Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+383 Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 271
@@ -18352,7 +18409,7 @@ Eingefügt durch Ziff I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 
 Obligationenrecht
 
-Art. 728382
+Art. 728384
 IV. Aufgaben
 1. Prüfung
 
@@ -18364,7 +18421,7 @@ Gesetz und Statuten entsprechen.
 
 Unterlagen und erteilt ihr die benötigten Auskünfte, auf Verlangen
 auch schriftlich.
-Art. 729383
+Art. 729385
 2. Berichterstattung
 
 1 Die
@@ -18376,13 +18433,13 @@ ohne Einschränkung, oder Rückweisung der Jahresrechnung.
 2 Der Bericht nennt die Personen, welche die Revision geleitet haben,
 
 und bestätigt, dass die Anforderungen an Befähigung und Unabhängigkeit erfüllt sind.
-Art. 729a384
+Art. 729a386
 3. Erläuterungsbericht
 
 Bei Gesellschaften, die von besonders befähigten Revisoren geprüft
 werden müssen, erstellt die Revisionsstelle zuhanden des Verwaltungsrates einen Bericht, worin sie die Durchführung und das Ergebnis
 ihrer Prüfung erläutert.
-Art. 729b385
+Art. 729b387
 
 4. Anzeigepflichten
 
@@ -18394,15 +18451,15 @@ dem Verwaltungsrat in wichtigen Fällen auch der Generalversammlung.
 
 offensichtlicher Überschuldung benachrichtigt die Revisionsstelle den Richter, wenn der Verwaltungsrat die Anzeige unterlässt.
 
-382
+384
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-383 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+385 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-384 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+386 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-385 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+387 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 272
@@ -18411,7 +18468,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 729c386
+Art. 729c388
 5. Voraussetzungen für die
 Beschlussfassung der
 Generalversammlung
@@ -18426,7 +18483,7 @@ kein Revisor anwesend, so sind sie anfechtbar.
 3 Auf die Anwesenheit eines Revisors kann die Generalversammlung
 
 durch einstimmigen Beschluss verzichten.
-Art. 730387
+Art. 730389
 6. Wahrung der
 Geschäftsgeheimnisse;
 Verschwiegenheit
@@ -18438,7 +18495,7 @@ lung die Geschäftsgeheimnisse der Gesellschaft.
 
 der Ausführung ihres Auftrages gemacht haben, einzelnen Aktionären
 oder Dritten Kenntnis zu geben. Vorbehalten bleibt die Auskunftspflicht gegenüber einem Sonderprüfer.
-Art. 731388
+Art. 731390
 V. Besondere
 Bestimmungen
 
@@ -18449,7 +18506,7 @@ Sie dürfen jedoch der Revisionsstelle weder Aufgaben des Verwaltungsrates zutei
 2 Die Generalversammlung kann zur Prüfung der Geschäftsführung
 
 oder einzelner ihrer Teile Sachverständige ernennen.
-Art. 731a389
+Art. 731a391
 VI. Prüfung
 der Konzernrechnung
 
@@ -18462,15 +18519,15 @@ den Konsolidierungsregeln übereinstimmt.
 gigkeit und die Aufgaben der Revisionsstelle sinngemäss, ausgenommen die Bestimmung über die Anzeigepflicht im Falle offensichtlicher
 Überschuldung.
 
-386
+388
 
 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-387 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+389 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-388 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+390 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-389 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+391 Eingefügt durch Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 273
@@ -18492,7 +18549,7 @@ eine entsprechende Änderung der Statuten zu beschliessen.
 
 deren Revisionsbericht festgestellt ist, dass die Forderungen der Gläubiger trotz der Herabsetzung des Aktienkapitals voll gedeckt sind. Der
 Revisionsbericht muss von einem besonders befähigten Revisor erstattet werden. Dieser muss an der Generalversammlung, die den
-Beschluss fasst, anwesend sein.390
+Beschluss fasst, anwesend sein.392
 3 Im Beschluss ist das Ergebnis des Revisionsberichtes festzustellen
 
 und anzugeben, in welcher Art und Weise die Kapitalherabsetzung
@@ -18503,7 +18560,7 @@ aus der Kapitalherabsetzung allfällig sich ergebender Buchgewinn ist ausschlies
 
 5 In keinem Fall darf das Aktienkapital unter 100 000 Franken herab-
 
-gesetzt werden.391
+gesetzt werden.393
 Art. 733
 B. Aufforderung
 an die Gläubiger
@@ -18520,7 +18577,7 @@ Art. 734
 C. Durchführung
 der Herabsetzung
 
-390
+392
 
 Die Herabsetzung des Aktienkapitals darf erst nach Ablauf der den
 Gläubigern gesetzten Frist und nach Befriedigung oder Sicherstellung
@@ -18529,7 +18586,7 @@ Urkunde ist der besondere Revisionsbericht beizulegen.
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-391 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+393 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 274
@@ -18567,34 +18624,34 @@ durch einen Beschluss der Generalversammlung, über den eine
 
 durch die Eröffnung des Konkurses;
 
-4.392 durch Urteil des Richters, wenn Aktionäre, die zusammen mindestens zehn Prozent des Aktienkapitals vertreten, aus wichtigen Gründen die Auflösung verlangen. Statt derselben kann
+4.394 durch Urteil des Richters, wenn Aktionäre, die zusammen mindestens zehn Prozent des Aktienkapitals vertreten, aus wichtigen Gründen die Auflösung verlangen. Statt derselben kann
 der Richter auf eine andere sachgemässe und den Beteiligten
 zumutbare Lösung erkennen;
 5.
 
 in den übrigen vom Gesetze vorgesehenen Fällen.
 
-Art. 737393
+Art. 737395
 II. Anmeldung
 beim Handelsregister
 
 Erfolgt die Auflösung der Gesellschaft nicht durch Konkurs oder
 richterliches Urteil, so ist sie vom Verwaltungsrat zur Eintragung in
 das Handelsregister anzumelden.
-Art. 738394
+Art. 738396
 
 III. Folgen
 
 Die aufgelöste Gesellschaft tritt in Liquidation, unter Vorbehalt der
 Fälle der Fusion, der Aufspaltung und der Übertragung ihres Vermögens auf eine Körperschaft des öffentlichen Rechts.
 
-392
+394
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-393 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+395 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-394 Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
+396 Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
 
 275
@@ -18621,7 +18678,7 @@ Art. 740
 II. Bestellung
 und Abberufung
 der Liquidatoren
-1. Bestellung395
+1. Bestellung397
 
 1 Die Liquidation wird durch den Verwaltungsrat besorgt, sofern sie
 
@@ -18634,17 +18691,17 @@ Handelsregister anzumelden, auch wenn die Liquidation vom Verwaltungsrat besorgt
 und zur Vertretung berechtigt sein. Ist kein zur Vertretung berechtigter
 Liquidator in der Schweiz wohnhaft, so ernennt der Richter auf Antrag
 eines Aktionärs oder eines Gläubigers einen Liquidator, der dieses
-Erfordernis erfüllt.396
+Erfordernis erfüllt.398
 4 Wird
 
 die Gesellschaft durch richterliches Urteil aufgelöst, so
-bestimmt der Richter die Liquidatoren.397
+bestimmt der Richter die Liquidatoren.399
 
 5 Im Falle des Konkurses besorgt die Konkursverwaltung die Liquida-
 
 tion nach den Vorschriften des Konkursrechtes. Die Organe der
 Gesellschaft behalten die Vertretungsbefugnis nur, soweit eine Vertretung durch sie noch notwendig ist.
-Art. 741398
+Art. 741400
 2. Abberufung
 
 1 Die Generalversammlung kann die von ihr ernannten Liquidatoren
@@ -18653,15 +18710,15 @@ jederzeit abberufen.
 2 Auf Antrag eines Aktionärs kann der Richter, sofern wichtige Grün-
 
 de vorliegen, Liquidatoren abberufen und nötigenfalls andere ernennen.
-395
+397
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-396 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-397 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
 398 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+399 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+400 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 276
@@ -18735,7 +18792,7 @@ des Vermögens
 1 Das Vermögen der aufgelösten Gesellschaft wird nach Tilgung ihrer
 
 Schulden, soweit die Statuten nichts anderes bestimmen, unter die
-Aktionäre nach Massgabe der einbezahlten Beträge und unter Berücksichtigung der Vorrechte einzelner Aktienkategorien verteilt.399
+Aktionäre nach Massgabe der einbezahlten Beträge und unter Berücksichtigung der Vorrechte einzelner Aktienkategorien verteilt.401
 2 Die Verteilung darf frühestens nach Ablauf eines Jahres vollzogen
 
 werden, von dem Tage an gerechnet, an dem der Schuldenruf zum
@@ -18744,7 +18801,7 @@ dritten Mal ergangen ist.
 
 wenn ein besonders befähigter Revisor bestätigt, dass die Schulden
 getilgt sind und nach den Umständen angenommen werden kann, dass
-keine Interessen Dritter gefährdet werden.400
+keine Interessen Dritter gefährdet werden.402
 Art. 746
 IV. Löschung im
 Handelsregister
@@ -18759,7 +18816,7 @@ Geschäftsbücher
 Die Geschäftsbücher der aufgelösten Gesellschaft sind während zehn
 Jahren an einem sicheren Ort aufzubewahren, der von den Liquidatoren, und wenn sie sich nicht einigen, vom Handelsregisteramt zu
 bezeichnen ist.
-Art. 748─750401
+Art. 748─750403
 
 C. Auflösung
 ohne Liquidation
@@ -18780,13 +18837,13 @@ soll.
 2 Der Beschluss der Generalversammlung ist nach den Vorschriften
 
 über die Auflösung zu fassen und beim Handelsregisteramt anzumelden.
-399
+401
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-400 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+402 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-401 Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung
+403 Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung
 seit 1. Juli 2004 (SR 221.301).
 
 278
@@ -18801,7 +18858,7 @@ gens der Gesellschaft mit Einschluss der Schulden vollzogen, und es
 ist die Firma der Gesellschaft zu löschen.
 
 Sechster Abschnitt: Verantwortlichkeit
-Art. 752402
+Art. 752404
 A. Haftung
 I. Für den
 Emissionsprospekt
@@ -18811,7 +18868,7 @@ Aktien, Obligationen oder anderen Titeln in Emissionsprospekten oder
 ähnlichen Mitteilungen unrichtige, irreführende oder den gesetzlichen
 Anforderungen nicht entsprechende Angaben gemacht oder verbreitet
 worden, so haftet jeder, der absichtlich oder fahrlässig dabei mitgewirkt hat, den Erwerbern der Titel für den dadurch verursachten Schaden.
-Art. 753403
+Art. 753405
 
 II. Gründungshaftung
 
@@ -18834,11 +18891,11 @@ Urkunde veranlassen, die unrichtige Angaben enthält;
 
 wissentlich dazu beitragen, dass Zeichnungen zahlungsunfähiger Personen angenommen werden.
 
-402
+404
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-403 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+405 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 279
@@ -18847,7 +18904,7 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 
 Obligationenrecht
 
-Art. 754404
+Art. 754406
 III. Haftung für
 Verwaltung,
 Geschäftsführung und
@@ -18865,7 +18922,7 @@ Organ überträgt, haftet für den von diesem verursachten Schaden,
 sofern er nicht nachweist, dass er bei der Auswahl, Unterrichtung und
 Überwachung die nach den Umständen gebotene Sorgfalt angewendet
 hat.
-Art. 755405
+Art. 755407
 
 IV. Revisionshaftung
 
@@ -18874,7 +18931,7 @@ der Kapitalerhöhung oder Kapitalherabsetzung befassten Personen
 sind sowohl der Gesellschaft als auch den einzelnen Aktionären und
 Gesellschaftsgläubigern für den Schaden verantwortlich, den sie durch
 absichtliche oder fahrlässige Verletzung ihrer Pflichten verursachen.
-Art. 756406
+Art. 756408
 
 B. Schaden der
 Gesellschaft
@@ -18890,7 +18947,7 @@ des Aktionärs geht auf Leistung an die Gesellschaft.
 Anlass zur Klage, so verteilt der Richter die Kosten, soweit sie nicht
 vom Beklagten zu tragen sind, nach seinem Ermessen auf den Kläger
 und die Gesellschaft.
-Art. 757407
+Art. 757409
 II. Ansprüche
 im Konkurs
 
@@ -18904,15 +18961,15 @@ machen.
 2 Verzichtet die Konkursverwaltung auf die Geltendmachung dieser
 
 Ansprüche, so ist hierzu jeder Aktionär oder Gläubiger berechtigt. Das
-404
+406
 
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-405 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
-406 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
-(AS 1992 733 786; BBl 1983 II 745).
 407 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+408 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+(AS 1992 733 786; BBl 1983 II 745).
+409 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 280
@@ -18923,13 +18980,13 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 Ergebnis wird vorab zur Deckung der Forderungen der klagenden
 Gläubiger gemäss den Bestimmungen des Schuldbetreibungs- und
-Konkursgesetzes vom 11. April 1889408 verwendet. Am Überschuss
+Konkursgesetzes vom 11. April 1889410 verwendet. Am Überschuss
 nehmen die klagenden Aktionäre im Ausmass ihrer Beteiligung an der
 Gesellschaft teil; der Rest fällt in die Konkursmasse.
 3 Vorbehalten bleibt die Abtretung von Ansprüchen der Gesellschaft
 
 gemäss Artikel 260 des Schuldbetreibungs- und Konkursgesetzes.
-Art. 758409
+Art. 758411
 III. Wirkung
 des Entlastungsbeschlusses
 
@@ -18943,7 +19000,7 @@ Aktien seither in Kenntnis des Beschlusses erworben haben.
 2 Das Klagerecht der übrigen Aktionäre erlischt sechs Monate nach
 
 dem Entlastungsbeschluss.
-Art. 759410
+Art. 759412
 C. Solidarität
 und Rückgriff
 
@@ -18973,13 +19030,13 @@ gerechnet.
 Strafrecht eine längere Verjährung vorschreibt, so gilt diese auch für
 den Zivilanspruch.
 
-408
-409
+410
+411
 
 SR 281.1
 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-410 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+412 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 281
@@ -18988,7 +19045,7 @@ Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 
 Obligationenrecht
 
-Art. 761411
+Art. 761413
 
 Siebenter Abschnitt:
 Beteiligung von Körperschaften des öffentlichen Rechts
@@ -18997,7 +19054,7 @@ Art. 762
 
 Bezirk oder Gemeinde ein öffentliches Interesse an einer Aktiengesellschaft, so kann der Körperschaft in den Statuten der Gesellschaft das
 Recht eingeräumt werden, Vertreter in den Verwaltungsrat oder in die
-Revisionsstelle abzuordnen, auch wenn sie nicht Aktionärin ist.412
+Revisionsstelle abzuordnen, auch wenn sie nicht Aktionärin ist.414
 2 Bei
 
 solchen Gesellschaften sowie bei gemischtwirtschaftlichen
@@ -19010,7 +19067,7 @@ nur ihr selbst zu.
 
 Mitglieder des Verwaltungsrates und der Revisionsstelle haben die
 gleichen Rechte und Pflichten wie die von der Generalversammlung
-gewählten. 413
+gewählten. 415
 4 Für die von einer Körperschaft des öffentlichen Rechts abgeordneten
 
 Mitglieder haftet die Körperschaft der Gesellschaft, den Aktionären
@@ -19028,13 +19085,13 @@ gegründet worden sind und unter Mitwirkung öffentlicher Behörden
 verwaltet werden, kommen, sofern der Kanton die subsidiäre Haftung
 für deren Verbindlichkeiten übernimmt, die Bestimmungen über die
 Aktiengesellschaft auch dann nicht zur Anwendung, wenn das Kapital
-411
+413
 
 Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
-412 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+414 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-413 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+415 Fassung gemäss Ziff. I des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
 
 282
@@ -19148,12 +19205,12 @@ haftender Gesellschafter.
 
 schaft die gleichen Vorschriften wie für die Auflösung der Aktiengesellschaft; doch kann eine Auflösung durch Beschluss der Generalversammlung vor dem in den Statuten festgesetzten Termin nur mit
 Zustimmung der Verwaltung erfolgen.
-3 ...414
+3 ...416
 
 Art. 771
 E. Kündigung
 
-414
+416
 
 284
 
@@ -19462,7 +19519,7 @@ der Hauptniederlassung in das Handelsregister des Ortes einzutragen,
 an dem sie sich befinden.
 
 2 Die Anmeldung ist von sämtlichen Geschäftsführern einzureichen.
-3 ...415
+3 ...417
 
 Art. 783
 H. Erwerb der
@@ -19501,7 +19558,7 @@ II. Eintragung
 
 lichen Statuten beim Handelsregisteramt angemeldet und eingetragen
 werden.
-415
+417
 
 Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
 seit 1. Jan. 2001 (SR 272).
@@ -20213,7 +20270,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 824─826416
+Art. 824─826418
 
 Fünfter Abschnitt: Verantwortlichkeit
 Art. 827
@@ -20259,7 +20316,7 @@ Art. 831
 Mitglieder beteiligt sein.
 2 Sinkt in der Folge die Zahl der Genossenschafter unter diese Min-
 
-destzahl oder fehlt es der Genossenschaft an den notwendigen Orga416
+destzahl oder fehlt es der Genossenschaft an den notwendigen Orga418
 
 Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung
 seit 1. Juli 2004 (SR 221.301).
@@ -20427,7 +20484,7 @@ an dem sie sich befinden.
 2 Die Anmeldung ist von den mit der Vertretung betrauten Mitgliedern
 
 der Verwaltung einzureichen.
-3 ...417
+3 ...419
 
 Art. 838
 V. Erwerb der
@@ -20457,7 +20514,7 @@ men werden.
 Statuten können unter Wahrung des Grundsatzes der nicht
 geschlossenen Mitgliederzahl die nähern Bestimmungen über den Eintritt treffen; sie dürfen jedoch den Eintritt nicht übermässig erschweren.
 
-417
+419
 
 304
 
@@ -20493,7 +20550,7 @@ das zuständige Organ.
 
 Mitgliedern abgeschlossenen Versicherungsverträge unterstehen in
 gleicher Weise wie die von ihr mit Dritten abgeschlossenen Versicherungsverträge den Bestimmungen des Bundesgesetzes vom 2. April
-1908418 über den Versicherungsvertrag.
+1908420 über den Versicherungsvertrag.
 
 Dritter Abschnitt: Verlust der Mitgliedschaft
 Art. 842
@@ -20518,7 +20575,7 @@ II. Beschränkung 1 Der Austritt kann durch die Statuten oder durch Vertrag auf 
 
 tens fünf Jahre ausgeschlossen werden.
 
-418
+420
 
 SR 221.229.1
 
@@ -20787,7 +20844,7 @@ fonds vorgeschrieben werden.
 
 vermögens oder, wenn Anteilscheine bestehen, die Hälfte des Genossenschaftskapitals nicht übersteigt, darf er nur zur Deckung von Verlusten oder zu Massnahmen verwendet werden, die geeignet sind, in
 Zeiten schlechten Geschäftsganges die Erreichung des Genossenschaftszweckes sicherzustellen.
-4 ...419
+4 ...421
 
 Art. 861
 4. Reinertrag bei
@@ -20814,13 +20871,13 @@ Wohlfahrtszwecken
 1 Die Statuten können insbesondere auch Fonds zur Gründung und
 
 Unterstützung von Wohlfahrtseinrichtungen für Angestellte und Arbeiter des Unternehmens sowie für Genossenschafter vorsehen.
-2–4 ...420
+2–4 ...422
 
 Art. 863
 6. Weitere
 Reserveanlagen
 
-419
+421
 
 1 Die dem Gesetz und den Statuten entsprechenden Einlagen in Reser-
 
@@ -20829,7 +20886,7 @@ gelangenden Reinertrag in Abzug zu bringen.
 
 Aufgehoben durch Anhang Ziff. II 1 des Versicherungsaufsichtsgesetzes vom
 17. Dez. 2004, mit Wirkung seit 1. Jan. 2006 (SR 961.01).
-420 Aufgehoben durch Ziff. I Buchst. b des BG vom 21. März 1958 (AS 1958 379;
+422 Aufgehoben durch Ziff. I Buchst. b des BG vom 21. März 1958 (AS 1958 379;
 BBl 1956 II 825).
 
 310
@@ -21008,7 +21065,7 @@ Obligationenrecht
 
 3 Die vorläufige Feststellung der Verpflichtungen der Genossenschaf-
 
-ter und die Verteilungsliste können nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889421 durch
+ter und die Verteilungsliste können nach den Vorschriften des Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889423 durch
 Beschwerde angefochten werden.
 4 Das
 
@@ -21064,7 +21121,7 @@ in das Handelsregister in Konkurs gerät.
 
 besteht auch die Nachschusspflicht fort.
 
-421
+423
 
 314
 
@@ -21263,7 +21320,7 @@ Obligationenrecht
 
 Statuten bedarf es einer Mehrheit von zwei Dritteln der abgegebenen
 Stimmen. Die Statuten können die Bedingungen für diese Beschlüsse
-noch erschweren.422
+noch erschweren.424
 Art. 889
 2. Bei Erhöhung
 der Leistungen
@@ -21313,7 +21370,7 @@ Monate nach der Beschlussfassung angehoben wird.
 3 Das Urteil, das einen Beschluss aufhebt, wirkt für und gegen alle
 
 Genossenschafter.
-422
+424
 
 318
 
@@ -21360,7 +21417,7 @@ Mitgliedern können durch die Statuten die Befugnisse der Generalversammlung gan
 sind die Befugnisse der Generalversammlung zur
 Einführung oder Vermehrung der Nachschusspflicht, zur Auflösung,
 zur Fusion, zur Spaltung und zur Umwandlung der Rechtsform der
-Genossenschaft.423
+Genossenschaft.425
 Art. 894
 sonen; die Mehrheit muss aus Genossenschaftern bestehen.
 
@@ -21382,7 +21439,7 @@ sterführer der Genossenschaft eine Frist zur Wiederherstellung des
 gesetzmässigen Zustandes zu setzen und nach fruchtlosem Ablauf die
 Genossenschaft von Amtes wegen als aufgelöst zu erklären.
 
-423
+425
 
 Fassung gemäss Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, in Kraft seit
 1. Juli 2004 (SR 221.301).
@@ -21691,10 +21748,10 @@ Genossenschafter, so muss der Liquidationsüberschuss zu genossenschaftlichen Zw
 5 Der Entscheid hierüber steht, wenn die Statuten es nicht anders ord-
 
 nen, der Generalversammlung zu.
-Art. 914424
+Art. 914426
 D. ...
 
-424
+426
 
 324
 
@@ -21862,7 +21919,7 @@ der Körperschaft selbst zu. Diese haftet gegenüber der Genossenschaft,
 den Genossenschaftern und den Gläubiger für diese Mitglieder, unter
 Vorbehalt des Rückgriffs nach dem Rechte des Bundes und der Kantone.
 
-Vierte Abteilung:425
+Vierte Abteilung:427
 Handelsregister, Geschäftsfirmen und kaufmännische
 Buchführung
 Dreissigster Titel: Das Handelsregister
@@ -21880,7 +21937,7 @@ ren.
 
 registers obliegt, und eine kantonale Aufsichtsbehörde zu bestimmen
 
-425
+427
 
 Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185;
 BBl 1928 I 205, 1932 I 217). Siehe die Schl- und UeB zu den Tit. XXIV–XXXIII am
@@ -21914,7 +21971,7 @@ Art. 929
 III. Verordnung
 des Bundesrates
 1. Im
-Allgemeinen426
+Allgemeinen428
 
 1 Der Bundesrat erlässt die Vorschriften über die Einrichtung, die Füh-
 
@@ -21922,7 +21979,7 @@ rung und die Beaufsichtigung des Handelsregisters, über das Verfahren, die Geb�
 2 Die Gebühren sollen der wirtschaftlichen Bedeutung des Unterneh-
 
 mens angepasst sein.
-Art. 929a427
+Art. 929a429
 2. Bei Führung
 des Handelsregisters mittels
 Informatik
@@ -21941,14 +21998,14 @@ vorschreiben.
 Art. 930
 IV. Öffentlichkeit
 
-426
+428
 
 Das Handelsregister mit Einschluss der Anmeldungen und der Belege
 ist öffentlich.
 
 Fassung gemäss Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische
 Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
-427 Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische
+429 Eingefügt durch Anhang Ziff. 2 des BG vom 19. Dez. 2003 über die elektronische
 Signatur, in Kraft seit 1. Jan. 2005 (SR 943.03).
 
 328
@@ -21970,7 +22027,7 @@ gen im Schweizerischen Handelsamtsblatt zu erfolgen.
 2bis Der Bundesrat kann die im Schweizerischen Handelsamtsblatt ver-
 
 öffentlichten Daten dem Publikum auch auf andere Art zur Verfügung
-stellen.428
+stellen.430
 3 Der
 
 Bundesrat erlässt die Vorschriften über die Einrichtung des
@@ -22010,7 +22067,7 @@ einer Firma
 1. Recht und
 Pflicht
 
-428
+430
 
 1 Wer ein Handels-, Fabrikations- oder ein anderes nach kaufmänni-
 
@@ -22054,7 +22111,7 @@ Identifikationsnummer
 
 1 Die im Handelsregister eingetragenen Einzelfirmen, Kollektiv- und
 
-Art. 936a429
+Art. 936a431
 Kommanditgesellschaften, Kapitalgesellschaften, Genossenschaften,
 Vereine, Stiftungen und Institute des öffentlichen Rechts erhalten eine
 Identifikationsnummer.
@@ -22074,7 +22131,7 @@ Art. 938
 
 V. Löschung
 
-429
+431
 
 330
 
@@ -22125,7 +22182,7 @@ Amtes wegen
 
 Der Registerführer hat die Beteiligten zur Erfüllung der Anmeldungspflicht anzuhalten und nötigenfalls die vorgeschriebenen Eintragungen
 von Amtes wegen vorzunehmen.
-Art. 941a430
+Art. 941a432
 
 3. Mitteilung
 von Mängeln an
@@ -22146,7 +22203,7 @@ Art. 943
 
 2. Ordnungsbussen
 
-430
+432
 
 1 Wenn das Gesetz die Beteiligung zur Anmeldung einer Eintragung
 
@@ -22192,7 +22249,7 @@ Inhalt
 1 Wer als alleiniger Inhaber ein Geschäft betreibt, muss den wesent-
 
 lichen Inhalt seiner Firma aus dem Familiennamen mit oder ohne Vornamen bilden.
-2 ...431
+2 ...433
 3 Der Firma darf kein Zusatz beigefügt werden, der ein Gesellschafts-
 
 verhältnis andeutet.
@@ -22214,7 +22271,7 @@ in der Firma einen Zusatz beizufügen, durch den diese deutlich von der
 
 bleiben die Ansprüche aus unlauterem Wettbewerb vorbehalten.
 
-431
+433
 
 332
 
@@ -22363,7 +22420,7 @@ kann auf Unterlassung der weitern Führung der Firma und bei Verschulden auf Sch
 
 Zweiunddreissigster Titel:
 Die kaufmännische Buchführung
-Art. 957432
+Art. 957434
 A. Pflicht zur
 Führung und
 Aufbewahrung
@@ -22398,7 +22455,7 @@ Art. 958
 B. Bilanzvorschriften
 I. Bilanzpflicht
 
-432
+434
 
 1 Wer
 
@@ -22440,7 +22497,7 @@ wird, für das Geschäft zukommt.
 
 Aktiengesellschaften, Kommanditaktiengesellschaften, Gesellschaften
 mit beschränkter Haftung sowie Versicherungs- und Kreditgenossenschaften aufgestellt sind.
-Art. 961433
+Art. 961435
 III. Unterzeichnung
 
 Betriebsrechnung und Bilanz sind vom Firmeninhaber, gegebenenfalls
@@ -22448,7 +22505,7 @@ von sämtlichen persönlich haftenden Gesellschaftern und, wenn es
 sich um eine Aktiengesellschaft, Kommanditaktiengesellschaft,
 Gesellschaft mit beschränkter Haftung oder Genossenschaft handelt,
 von den mit der Geschäftsführung betrauten Personen zu unterzeichnen.
-Art. 962434
+Art. 962436
 
 C. Dauer der
 Aufbewahrungspflicht
@@ -22462,11 +22519,11 @@ Geschäftsbücher, die Buchungsbelege und die Geschäftskorrespondenz sind währ
 res, in dem die letzten Eintragungen vorgenommen wurden, die
 Buchungsbelege entstanden sind und die Geschäftskorrespondenz einoder ausgegangen ist.
 
-433
+435
 
 Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002
 (AS 2002 949 952; BBl 1999 5149).
-434 Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002
+436 Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002
 (AS 2002 949 952; BBl 1999 5149).
 
 336
@@ -22475,7 +22532,7 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Art. 963435
+Art. 963437
 D. Editionspflicht
 
 1 Wer zur Führung von Geschäftsbüchern verpflichtet ist, kann bei
@@ -22497,9 +22554,9 @@ sie so vorgelegt werden, dass sie ohne Hilfsmittel gelesen werden können; oder
 die Mittel zur Verfügung gestellt werden, mit denen sie lesbar
 gemacht werden können.
 
-Art. 964436
+Art. 964438
 
-Fünfte Abteilung:437 Die Wertpapiere
+Fünfte Abteilung:439 Die Wertpapiere
 Dreiunddreissigster Titel:
 Die Namen-, Inhaber- und Ordrepapiere
 Erster Abschnitt: Allgemeine Bestimmungen
@@ -22523,12 +22580,12 @@ Urkunde zu leisten verpflichtet.
 durch die Urkunde ausgewiesenen Gläubiger befreit, wenn ihm nicht
 Arglist oder grobe Fahrlässigkeit zur Last fällt.
 
-435
+437
 
 Fassung gemäss Ziff. I des BG vom 22. Dez. 1999, in Kraft seit 1. Juni 2002
 (AS 2002 949 952; BBl 1999 5149).
-436 Aufgehoben durch Ziff. I des BG vom 22. Dez. 1999 (AS 2002 949; BBl 1999 5149).
-437 Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185;
+438 Aufgehoben durch Ziff. I des BG vom 22. Dez. 1999 (AS 2002 949; BBl 1999 5149).
+439 Fassung gemäss BG vom 18. Dez. 1936, in Kraft seit 1. Juli 1937 (AS 53 185;
 BBl 1928 I 205, 1932 I 217). Siehe die Schl- und UeB zu den Tit. XXIV-XXXIII am
 Schluss des OR.
 
@@ -22728,13 +22785,13 @@ Art. 981
 C. Kraftloserklärung
 I. Im
 Allgemeinen
-1. Begehren438
+1. Begehren440
 
 1 Inhaberpapiere, wie Aktien, Obligationen, Genussscheine, Coupons-
 
 bogen, Bezugsscheine für Couponsbogen, jedoch mit Ausschluss einzelner Coupons, werden auf Begehren des Berechtigten durch den
 Richter kraftlos erklärt.
-2 ...439
+2 ...441
 3 Der Gesuchsteller hat den Besitz und Verlust der Urkunde glaubhaft
 
 zu machen.
@@ -22774,11 +22831,11 @@ zerischen Handelsamtsblatt zu veröffentlichen.
 
 angemessene Veröffentlichung sorgen.
 
-438
+440
 
 Fassung gemäss Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
 seit 1. Jan. 2001 (SR 272).
-439 Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000
+441 Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
 
 341
@@ -23456,7 +23513,7 @@ Werktage zur Zahlung vorzulegen.
 
 Einlieferung in eine von der Schweizerischen Nationalbank
 anerkannte Abrechnungsstelle steht der Vorlegung zur Zahlung
-gleich.440
+gleich.442
 Art. 1029
 
 2. Recht
@@ -23471,7 +23528,7 @@ des quittierten Wechsels verlangen.
 
 dem Wechsel vermerkt und ihm eine Quittung erteilt wird.
 
-440
+442
 
 352
 
@@ -23526,11 +23583,11 @@ Frist zur Zahlung vorgelegt, so kann der Schuldner die Wechselsumme
 bei der zuständigen Behörde auf Gefahr und Kosten des Inhabers hinterlegen.
 
 VII. Rückgriff mangels Annahme und mangels Zahlung
-Art. 1033441
+Art. 1033443
 1. Rückgriff
 des Inhabers
 
-441
+443
 
 1 Der
 
@@ -24323,7 +24380,7 @@ Massnahmen
 1 Derjenige, dem ein Wechsel abhanden gekommen ist, kann beim
 
 Richter verlangen, dass dem Bezogenen die Bezahlung des Wechsels
-verboten werde.442
+verboten werde.444
 2 Der Richter ermächtigt mit dem Zahlungsverbot den Bezogenen, am
 Verfalltage den Wechselbetrag zu hinterlegen, und bestimmt den Ort
 der Hinterlegung.
@@ -24372,7 +24429,7 @@ ein Jahr.
 gebunden, wenn bei verfallenen Wechseln die Verjährung vor Ablauf
 der drei Monate eintreten würde.
 
-442
+444
 
 366
 
@@ -24447,7 +24504,7 @@ Obligationenrecht
 
 2 Fällt der letzte Tag einer Frist, innerhalb deren eine dieser Handlun-
 
-gen vorgenommen werden muss, auf einen Sonntag oder einen anderen staatlich anerkannten Feiertag443, so wird die Frist bis zum nächsten Werktage verlängert. Feiertage, die in den Lauf einer Frist fallen,
+gen vorgenommen werden muss, auf einen Sonntag oder einen anderen staatlich anerkannten Feiertag445, so wird die Frist bis zum nächsten Werktage verlängert. Feiertage, die in den Lauf einer Frist fallen,
 werden bei der Berechnung der Frist mitgezählt.
 Art. 1082
 b. Fristberechnung
@@ -24490,7 +24547,7 @@ auch wenn sie beglaubigt sind, oder durch eine öffentliche Beurkundung ersetzt 
 
 3 Die Unterschrift des Blinden muss beglaubigt sein.
 
-443
+445
 
 368
 
@@ -24993,7 +25050,7 @@ Art. 1118
 in eine
 Abrechnungsstelle
 
-Die Einlieferung in eine von der Schweizerischen Nationalbank anerkannte Abrechnungsstelle steht der Vorlegung zur Zahlung gleich.444
+Die Einlieferung in eine von der Schweizerischen Nationalbank anerkannte Abrechnungsstelle steht der Vorlegung zur Zahlung gleich.446
 
 5. Widerruf
 a. Im
@@ -25006,7 +25063,7 @@ wirksam.
 2 Wenn der Check nicht widerrufen ist, kann der Bezogene auch nach
 
 Ablauf der Vorlegungsfrist Zahlung leisten.
-444
+446
 
 376
 
@@ -25157,7 +25214,7 @@ nehmen, wenn über das Vermögen des Bezogenen der Konkurs eröffnet worden ist 
 eine Zwangsvollstreckung in sein Vermögen fruchtlos verlaufen ist.
 2 Dasselbe gilt, wenn der Inhaber infolge von Massnahmen, die auf
 
-Grund des Bankengesetzes vom 8. November 1934445 getroffen worden sind, über die Gutschrift beim Bezogenen nicht verfügen kann.
+Grund des Bankengesetzes vom 8. November 1934447 getroffen worden sind, über die Gutschrift beim Bezogenen nicht verfügen kann.
 Art. 1127
 c. Rechte des
 Inhabers bei
@@ -25201,7 +25258,7 @@ der Vorlegungsfrist vorgenommen werden.
 
 test oder die gleichbedeutende Feststellung auch noch an dem folgenden Werktage vorgenommen werden.
 
-445
+447
 
 SR 952.0
 
@@ -25302,7 +25359,7 @@ Art. 1135
 «Bankiers»
 
 In diesem Abschnitt sind unter der Bezeichnung «Bankier» Firmen zu
-verstehen, die dem Bankengesetz vom 8. November 1934446 unterstehen.
+verstehen, die dem Bankengesetz vom 8. November 1934448 unterstehen.
 Art. 1136
 
 2. Fristbestimmungen
@@ -25316,7 +25373,7 @@ Werktage stattfinden.
 bezügliche Handlung, insbesondere die Vorlegung, der Protest oder
 eine gleichbedeutende Feststellung vorgenommen werden muss, auf
 
-446
+448
 
 SR 952.0
 
@@ -25326,7 +25383,7 @@ SR 952.0
 
 Obligationenrecht
 
-einen Sonntag oder einen anderen staatlich anerkannten Feiertag447, so
+einen Sonntag oder einen anderen staatlich anerkannten Feiertag449, so
 wird die Frist bis zum nächsten Werktag verlängert.
 Feiertage, die in den Lauf einer Frist fallen, werden bei der Berechnung der Frist mitgezählt.
 Art. 1137
@@ -25366,7 +25423,7 @@ so wird durch Mängel in der Form der ersten Checkerklärung die Gültigkeit der
 geben hat, in der Schweiz gegenüber einem anderen Schweizer gültig,
 wenn sie den Formerfordernissen des schweizerischen Rechts genügt.
 
-447
+449
 
 382
 
@@ -25603,7 +25660,7 @@ Art. 1150
 Wechselbetreibung
 
 Die Bestimmungen des Schuldbetreibungs- und Konkursgesetzes vom
-11. April 1889448 betreffend die Wechselbetreibung finden auf die
+11. April 1889450 betreffend die Wechselbetreibung finden auf die
 Anweisung an Ordre keine Anwendung.
 
 II. Zahlungsversprechen
@@ -25621,7 +25678,7 @@ mungen über die Ehrenzahlung nicht.
 3 Die
 
 Bestimmungen des Schuldbetreibungs- und Konkursgesetzes
-vom 11. April 1889449 betreffend die Wechselbetreibung finden auf
+vom 11. April 1889451 betreffend die Wechselbetreibung finden auf
 das Zahlungsversprechen an Ordre keine Anwendung.
 Art. 1152
 C. Andere
@@ -25638,8 +25695,8 @@ lauten, durch Indossament übertragen werden.
 diese Urkunden sowie für andere indossierbare Papiere, wie
 Lagerscheine, Warrants, Ladescheine, gelten die Vorschriften des
 
-448
-449
+450
+451
 
 386
 
@@ -25751,7 +25808,7 @@ entsprechenden Prospektes ausgegeben worden, oder enthält dieser
 unrichtige oder den gesetzlichen Erfordernissen nicht entsprechende
 Angaben, so sind die Personen, die absichtlich oder fahrlässig mitgewirkt haben, solidarisch für den Schaden haftbar.
 
-Zweiter Abschnitt:450
+Zweiter Abschnitt:452
 Gläubigergemeinschaft bei Anleihensobligationen
 Art. 1157
 A. Voraussetzungen
@@ -25764,7 +25821,7 @@ seinen Wohnsitz oder eine geschäftliche Niederlassung hat, mit einheitlichen An
 
 Anleihens eine besondere Gläubigergemeinschaft.
 
-450
+452
 
 388
 
@@ -25921,7 +25978,7 @@ Gründe verlangen.
 3 Entspricht der Schuldner diesem Begehren nicht, so kann der Richter
 
 die Gesuchsteller ermächtigen, von sich aus eine Gläubigerversammlung einzuberufen.
-4 ...451
+4 ...453
 
 Art. 1166
 2. Stundung
@@ -25933,7 +25990,7 @@ Ansprüche der Anleihensgläubiger gestundet.
 2 Diese
 
 Stundung gilt nicht als Zahlungseinstellung im Sinne des
-Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889452; eine
+Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889454; eine
 Konkurseröffnung ohne vorgängige Betreibung kann nicht verlangt
 werden.
 
@@ -25952,11 +26009,11 @@ III. Abhaltung
 
 treter, bei in Nutzniessung stehenden Obligationen jedoch der Nutzniesser oder sein Vertreter. Der Nutzniesser wird aber dem Eigentümer
 
-451
+453
 
 Aufgehoben durch Anhang Ziff. 5 des Gerichtsstandsgesetzes vom 24. März 2000
 (SR 272).
-452 SR 281.1
+454 SR 281.1
 
 391
 
@@ -26273,13 +26330,13 @@ II. Nachlassvertrag
 
 pfandversicherten Anleihen ein besonderer Beschluss der Anleihensgläubiger über die Stellungnahme zum Nachlassvertrag nicht gefasst,
 und es gelten für ihre Zustimmung ausschliesslich die Vorschriften des
-Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889453.
+Schuldbetreibungs- und Konkursgesetzes vom 11. April 1889455.
 2 Auf die pfandversicherten Anleihensgläubiger kommen, soweit eine
 
 über die Wirkungen des Nachlassverfahrens hinausgehende Einschränkung ihrer Gläubigerrechte stattfinden soll, die Bestimmungen über
 die Gläubigergemeinschaft zur Anwendung.
 
-453
+455
 
 396
 
@@ -26321,20 +26378,20 @@ das Zustandekommen der Beschlüsse der Gläubigerversammlung bleiben vorbehalten
 
 Übergangsbestimmungen des Bundesgesetzes
 vom 30. März 1911
-I. Der Schlusstitel des Zivilgesetzbuches454 wird abgeändert wie folgt:
+I. Der Schlusstitel des Zivilgesetzbuches456 wird abgeändert wie folgt:
 Die Artikel 58 und 59 sind aufgehoben.
 Die Artikel 60 und 61 werden zu Artikel 58 und 59.
 Artikel 62 wird zu Artikel 60 und erhält folgende Fassung:
-...455
+...457
 Artikel 63 Absätze 1 und 2 werden zu Artikel 61.
 II. Dieses Gesetz tritt mit dem 1. Januar 1912 in Kraft.
 Der Bundesrat ist beauftragt, auf Grundlage der Bestimmungen des
-Bundesgesetzes vom 17. Juni 1874456 betreffend die Volksabstimmung über Bundesgesetze und Bundesbeschlüsse die Bekanntmachung
+Bundesgesetzes vom 17. Juni 1874458 betreffend die Volksabstimmung über Bundesgesetze und Bundesbeschlüsse die Bekanntmachung
 dieses Gesetzes zu veranstalten.
 
-454
-455
 456
+457
+458
 
 SR 210
 Text der Änderungen siehe im ZGB.
@@ -26347,20 +26404,20 @@ Text der Änderungen siehe im ZGB.
 Obligationenrecht
 
 Schlussbestimmungen der Änderung
-vom 23. März 1962457
+vom 23. März 1962459
 Art. 1
 A. Konkursprivileg
 
 Artikel 219 des Schuldbetreibungs- und Konkursgesetzes vom
-11. April 1889458 erhält folgenden Zusatz:
-Dritte Klasse: 459
+11. April 1889460 erhält folgenden Zusatz:
+Dritte Klasse: 461
 d. ...
 Art. 2
 
 B. Unlauterer
 Wettbewerb
 
-Die Artikel 1 und 13 des Bundesgesetzes vom 30. September 1943460
+Die Artikel 1 und 13 des Bundesgesetzes vom 30. September 1943462
 über den unlauteren Wettbewerb werden wie folgt ergänzt (bei Art. 1:
 Bst. i und k, bei Art. 13: Bst. h und i):
 ...
@@ -26378,15 +26435,15 @@ und Vergünstigungen auszuzahlen ist.
 Art. 4
 D. Inkrafttreten
 
-457
+459
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 Eingefügt durch Ziff. II des BG vom 23. März 1962, in Kraft seit 1. Jan. 1963
 (AS 1962 1047 1056; BBl 1960 I 523).
-458 SR 281.1
-459 Dieser Abschn. hat heute eine neue Fassung.
-460 [BS 2 951; AS 1978 2057, 1988 223 Art. 28]
+460 SR 281.1
+461 Dieser Abschn. hat heute eine neue Fassung.
+462 [BS 2 951; AS 1978 2057, 1988 223 Art. 28]
 
 398
 
@@ -26395,37 +26452,37 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 220
 
 Schlussbestimmungen zum Achten Titel
-und zum Achten Titelbis 461
+und zum Achten Titelbis 463
 Art. 1
-Der Bundesbeschluss vom 30. Juni 1972462 über Massnahmen gegen
+Der Bundesbeschluss vom 30. Juni 1972464 über Massnahmen gegen
 Missbräuche im Mietwesen wird aufgehoben.
 Art. 2
-Das Bundesgesetz vom 4. Oktober 1985463 über die landwirtschaftliche Pacht wird wie folgt geändert:
+Das Bundesgesetz vom 4. Oktober 1985465 über die landwirtschaftliche Pacht wird wie folgt geändert:
 Art. 1 Abs. 4
 ...
-Tit. zum 7. Abschnitt (des 2. Kapitels)464
+Tit. zum 7. Abschnitt (des 2. Kapitels)466
 ...
-Art. 22a465
+Art. 22a467
 ...
 7. Abschnittbis (des 2. Kapitels)
 ...
 Art. 3
-Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889466
+Das Schuldbetreibungs- und Konkursgesetz vom 11. April 1889468
 wird wie folgt geändert:
-Art. 23 Abs. 1 Ziff. 2467
+Art. 23 Abs. 1 Ziff. 2469
 Aufgehoben
 Neunter Titel:
 ...
 Art. 282
 Aufgehoben
 
-461
-462
 463
 464
 465
 466
 467
+468
+469
 
 Eingefügt durch Ziff. II des BG vom 15. Dez. 1989, in Kraft seit 1. Juli 1990
 (AS 1990 802 834; BBl 1985 I 1389).
@@ -26445,11 +26502,11 @@ Obligationenrecht
 Art. 283 Abs. 1
 ...
 Art. 4
-Das Strafgesetzbuch vom 21. Dezember 1937468 wird wie folgt
+Das Strafgesetzbuch vom 21. Dezember 1937470 wird wie folgt
 geändert:
 Art. 325bis
 ...
-Art. 326 Randtitel469
+Art. 326 Randtitel471
 ...
 Art. 326bis
 ...
@@ -26466,8 +26523,8 @@ Art. 6
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-468
-469
+470
+471
 
 400
 
@@ -26478,12 +26535,12 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-Schluss- und Übergangsbestimmungen zum X. Titel470
+Schluss- und Übergangsbestimmungen zum X. Titel472
 Art. 1
 Änderung
 des OR
 
-Das Obligationenrecht vom 30. März 1911471 wird wie folgt geändert:
+Das Obligationenrecht vom 30. März 1911473 wird wie folgt geändert:
 1. Art. 34 Abs. 1
 ...
 2. Art. 55 Abs. 1
@@ -26509,11 +26566,11 @@ Das Obligationenrecht vom 30. März 1911471 wird wie folgt geändert:
 12. Art. 503 Abs. 2
 ...
 
-470
+472
 
 Eingefügt durch Ziff. II des BG vom 25. Juni 1971, in Kraft seit 1. Jan. 1972
 (AS 1971 1465 1507; BBl 1967 II 241).
-471 SR 220. Die hiernach aufgeführten Änd. sind eingefügt in diesem BG.
+473 SR 220. Die hiernach aufgeführten Änd. sind eingefügt in diesem BG.
 
 401
 
@@ -26525,8 +26582,8 @@ Art. 2
 Änderung
 des ZGB
 
-Das Zivilgesetzbuch (ZGB)472 wird wie folgt geändert:
-1. Art. 89bis, Randtit. und Abs. 1, 3, 4473
+Das Zivilgesetzbuch (ZGB)474 wird wie folgt geändert:
+1. Art. 89bis, Randtit. und Abs. 1, 3, 4475
 ...
 2. Art. 331 Abs. 2
 ...
@@ -26535,7 +26592,7 @@ Art. 3
 Änderung des
 Versicherungsvertragsgesetzes
 
-Das Versicherungsvertragsgesetz vom 2. April 1908474 wird wie folgt
+Das Versicherungsvertragsgesetz vom 2. April 1908476 wird wie folgt
 geändert:
 Art. 87
 ...
@@ -26544,7 +26601,7 @@ Art. 4
 Änderung des
 Landwirtschaftsgesetzes
 
-Das Landwirtschaftsgesetz vom 3. Oktober 1951475 wird wie folgt
+Das Landwirtschaftsgesetz vom 3. Oktober 1951477 wird wie folgt
 geändert:
 Art. 100 Abs. 1
 ...
@@ -26553,7 +26610,7 @@ Art. 5
 Änderung des
 Arbeitsgesetzes
 
-Das Arbeitsgesetz vom 13. März 1964476 wird wie folgt geändert:
+Das Arbeitsgesetz vom 13. März 1964478 wird wie folgt geändert:
 Art. 38
 ...
 Art. 39 Randtit. und Abs. 1
@@ -26561,10 +26618,10 @@ Art. 39 Randtit. und Abs. 1
 Art. 49 Abs. 3
 ...
 
-472
-473
 474
 475
+476
+477
 
 SR 210. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Dieser Abs. ist heute aufgehoben.
@@ -26576,7 +26633,7 @@ SR 221.229.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 Abs. 1, 1993 1571 2080 Anhang Ziff. 11 3033 Art. 92 Ziff. 4, 1994 28, 1995 1469 Art. 59
 Ziff. 3 1837 3517 Ziff. I 2, 1996 2588 Anhang Ziff. 2, 2783, 1997 1187 1190,
 1998 1822. AS 1998 3033 Anhang Bst. c]
-476 SR 822.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
+478 SR 822.11. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
 402
 
@@ -26596,56 +26653,56 @@ Artikel 159 und 463 des Obligationenrechts,
 
 2.
 
-Artikel 130 des Bundesgesetzes vom 13. Juni 1911477 über die
+Artikel 130 des Bundesgesetzes vom 13. Juni 1911479 über die
 Kranken- und Unfallversicherung,
 
 3.
 
-Artikel 20 bis 26, 28, 29 und 69 Absätze 2 und 5 des Bundesgesetzes vom 18. Juni 1914478 über die Arbeit in den Fabriken,
+Artikel 20 bis 26, 28, 29 und 69 Absätze 2 und 5 des Bundesgesetzes vom 18. Juni 1914480 über die Arbeit in den Fabriken,
 
 4.
 
 Artikel 4, 8 Absätze 1, 2 und 5, 9 und 19 des Bundesgesetzes
-vom 12. Dezember 1940479 über die Heimarbeit,
+vom 12. Dezember 1940481 über die Heimarbeit,
 
 5.
 
-das Bundesgesetz vom 13. Juni 1941480 über das Anstellungsverhältnis der Handelsreisenden,
+das Bundesgesetz vom 13. Juni 1941482 über das Anstellungsverhältnis der Handelsreisenden,
 
 6.
 
-das Bundesgesetz vom 1. April 1949481 über die Beschränkung
+das Bundesgesetz vom 1. April 1949483 über die Beschränkung
 der Kündigung von Anstellungsverhältnissen bei Militärdienst,
 
 7.
 
 Artikel 96 und 97 des Landwirtschaftsgesetzes vom 3. Oktober
-1951482,
+1951484,
 
 8.
 
-Artikel 32 des Bundesgesetzes vom 25. September 1952483
+Artikel 32 des Bundesgesetzes vom 25. September 1952485
 über die Erwerbsausfallentschädigung an Wehrpflichtige
 (Erwerbsersatzordnung),
 
 9.
 
-Artikel 19 des Bundesgesetzes vom 28. September 1956484
+Artikel 19 des Bundesgesetzes vom 28. September 1956486
 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen,
 
-10. Artikel 49 des Zivilschutzgesetzes485,
+10. Artikel 49 des Zivilschutzgesetzes487,
 
-477
-
-478
 479
+
 480
 481
 482
-
 483
 484
+
 485
+486
+487
 
 [BS 8 281; AS 1959 858, 1964 965 Ziff. I-III, 1968 64, 1977 2249 Ziff. I 611,
 1978 1836 Anhang Ziff. 4, 1982 196 1676 Anhang Ziff. 1 2184 Art. 114, 1990 1091,
@@ -26675,9 +26732,9 @@ SR 221.215.311
 
 Obligationenrecht
 
-11. Artikel 20 Absatz 2 und 59 des Bundesgesetzes vom 20. September 1963486 über die Berufsbildung,
+11. Artikel 20 Absatz 2 und 59 des Bundesgesetzes vom 20. September 1963488 über die Berufsbildung,
 12. Artikel 64 und 72 Absatz 2 Buchstabe a des Arbeitsgesetzes
-vom 13. März 1964487.
+vom 13. März 1964489.
 Art. 7
 Anpassung
 altrechtlicher
@@ -26687,10 +26744,10 @@ Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden
 Arbeitsverträge (Einzelarbeitsverträge, Normalarbeitsverträge und
 Gesamtarbeitsverträge) sind innert der Frist von einem Jahr seinen
 Vorschriften anzupassen; nach Ablauf dieser Frist sind seine Vorschriften auf alle Arbeitsverträge anwendbar.
-2 Die im Zeitpunkt des Inkrafttretens488 bestehenden Personalfürsorgeeinrichtungen haben bis spätestens zum 1. Januar 1977 ihre Statuten
+2 Die im Zeitpunkt des Inkrafttretens490 bestehenden Personalfürsorgeeinrichtungen haben bis spätestens zum 1. Januar 1977 ihre Statuten
 oder Reglemente unter Beachtung der für die Änderung geltenden
 Formvorschriften den Artikeln 331 a, 331 b und 331c anzupassen; ab
-1. Januar 1977 sind diese Bestimmungen auf alle Personalfürsorgeeinrichtungen anwendbar.489
+1. Januar 1977 sind diese Bestimmungen auf alle Personalfürsorgeeinrichtungen anwendbar.491
 
 Art. 8
 Inkrafttreten
@@ -26699,7 +26756,7 @@ des Gesetzes
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
 Schlussbestimmungen zum vierten Abschnitt
-des XIII. Titels490
+des XIII. Titels492
 Art. 1
 A. Übergangsrecht
 
@@ -26714,11 +26771,11 @@ Absatz 2, 418o, 418p, 418r und 418s sofort Anwendung.
 bestehenden Agenturverträge innerhalb der Frist von zwei Jahren seinen Vorschriften anzupassen. Nach Ablauf dieser Frist ist das neue
 Recht auch auf die früher abgeschlossenen Agenturverträge anwendbar.
 
-486
-487
 488
 489
 490
+491
+492
 
 404
 
@@ -26744,8 +26801,8 @@ Art. 2
 B. Konkursprivileg
 
 Der Artikel 219 des Schuldbetreibungs- und Konkursgesetzes vom
-11. April 1889491 erhält folgenden Zusatz:
-Dritte Klasse: 492
+11. April 1889493 erhält folgenden Zusatz:
+Dritte Klasse: 494
 c. ...
 Art. 3
 
@@ -26753,7 +26810,7 @@ C. Inkrafttreten
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-Übergangsbestimmungen zum XX. Titel493
+Übergangsbestimmungen zum XX. Titel495
 1 Die Bestimmungen des neuen Rechts finden Anwendung auf alle
 
 Bürgschaften, die nach dem Inkrafttreten dieses Gesetzes eingegangen
@@ -26763,9 +26820,9 @@ worden sind.
 gangen worden sind, finden die Bestimmungen des neuen Rechts nur
 hinsichtlich der später eintretenden Tatsachen und mit folgenden Einschränkungen Anwendung:
 
-491
-492
 493
+494
+495
 
 1.
 
@@ -26817,18 +26874,18 @@ Die in Artikel 509 Absatz 3 genannte Frist beginnt für altrechtliche Bürgschaf
 
 3 Die Vorschriften der Artikel 67–71 des Bundesgesetzes vom 1. Okto-
 
-ber 1925494 über das Zollwesen bleiben vorbehalten.
+ber 1925496 über das Zollwesen bleiben vorbehalten.
 4 Der
 
 Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses
 Gesetzes.
 
 Schluss- und Übergangsbestimmungen
-zu den Titeln XXIV–XXXIII495
+zu den Titeln XXIV–XXXIII497
 Art. 1
 A. Anwendbarkeit des Schlusstitels
 
-Die Vorschriften des Schlusstitels des Zivilgesetzbuches496 finden
+Die Vorschriften des Schlusstitels des Zivilgesetzbuches498 finden
 auch Anwendung auf dieses Gesetz.
 Art. 2
 
@@ -26852,9 +26909,9 @@ ihre Statuten den neuen Bestimmungen widersprechen.
 nach Ablauf der Frist durch den Handelsregisterführer von Amtes
 wegen als aufgelöst zu erklären.
 
-494
-495
 496
+497
+498
 
 406
 
@@ -26876,8 +26933,8 @@ II. Wohlfahrtsfonds
 
 Haben Aktiengesellschaften, Kommanditaktiengesellschaften und
 Genossenschaften vor dem Inkrafttreten dieses Gesetzes Vermögensteile zur Gründung und Unterstützung von Wohlfahrtseinrichtungen
-für Angestellte und Arbeiter sowie für Genossenschafter erkennbar gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673497 und 862 anzupassen.
-Art. 4498
+für Angestellte und Arbeiter sowie für Genossenschafter erkennbar gewidmet, so haben sie diese Fonds binnen fünf Jahren den Bestimmungen der Artikel 673499 und 862 anzupassen.
+Art. 4500
 Art. 5
 
 C. Bilanzvorschriften
@@ -26891,7 +26948,7 @@ Bilanzierungsvorschriften gestatten. Ein solcher Beschluss des Bundesrates ist z
 2 Wenn
 
 bei der Aufstellung einer Bilanz ein solcher Bundesratsbeschluss zur Anwendung gekommen ist, ist dies in der Bilanz zu vermerken.
-Art. 6499
+Art. 6501
 
 II. ...
 
@@ -26906,18 +26963,18 @@ Rechte der im Zeitpunkte des Inkrafttretens vorhandenen Gläubiger
 nicht beeinträchtigt.
 2 Genossenschaften, deren Mitglieder lediglich kraft der Vorschrift des
 
-Artikels 689 des bisherigen Obligationenrechts500 persönlich für die
+Artikels 689 des bisherigen Obligationenrechts502 persönlich für die
 Verbindlichkeiten der Genossenschaft haften, stehen während fünf
 Jahren unter den Bestimmungen des bisherigen Rechts.
 
-497
-498
+499
+500
 
 Dieser Art. hat heute eine neue Fassung.
 Aufgehoben durch Anhang Ziff. 2 des Fusionsgesetzes vom 3. Okt. 2003, mit Wirkung
 seit 1. Juli 2004 (SR 221.301).
-499 Gegenstandslos
-500 AS 27 317
+501 Gegenstandslos
+502 AS 27 317
 
 407
 
@@ -26995,9 +27052,9 @@ Art. 13
 G. Gläubigergemeinschaft
 
 Für Fälle, auf die die Bestimmungen der Verordnung vom 20. Februar
-1918501 betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse502 angewendet worden
+1918503 betreffend die Gläubigergemeinschaft bei Anleihensobligationen und der ergänzenden Bundesratsbeschlüsse504 angewendet worden
 sind, gelten diese Vorschriften auch fernerhin.
-Art. 14503
+Art. 14505
 
 H. ...
 
@@ -27006,9 +27063,9 @@ J. Abänderung
 des Schuldbetreibungs- und
 Konkursgesetzes
 
-Das Schuldbetreibungs- und Konkursgesetz504 wird abgeändert wie
+Das Schuldbetreibungs- und Konkursgesetz506 wird abgeändert wie
 folgt:
-...505
+...507
 Art. 16
 
 K. Verhältnis
@@ -27016,7 +27073,7 @@ zum Bankengesetz
 I. Allgemeiner
 Vorbehalt
 
-Die Vorschriften des Bankengesetzes vom 8. November 1934506
+Die Vorschriften des Bankengesetzes vom 8. November 1934508
 bleiben vorbehalten.
 
 Art. 17
@@ -27024,9 +27081,9 @@ II. Abänderung
 einzelner
 Vorschriften
 
-Das Bankengesetz vom 8. November 1934507 wird abgeändert wie
+Das Bankengesetz vom 8. November 1934509 wird abgeändert wie
 folgt:
-...508
+...510
 Art. 18
 
 L. Aufhebung
@@ -27036,11 +27093,11 @@ Mit dem Inkrafttreten dieses Gesetzes sind die damit im Widerspruch
 stehenden zivilrechtlichen Bestimmungen des Bundes, insbesondere
 die dritte Abteilung des Obligationenrechts, betitelt: «Die Handelsgesellschaften, Wertpapiere und Geschäftsfirmen» (BG vom 14. Juni
 
-501
-502
 503
 504
 505
+506
+507
 
 [AS 34 231, 35 297, 36 623 893]
 [AS 51 673, 53 454, 57 1514, 58 934, 62 1088, 63 1342]
@@ -27050,9 +27107,9 @@ Es handelt sich um die Änderungen der Art. 39 Abs. 1 und 2, 47 Abs. 3, 68a, 178
 Ziff. 2, 182 Ziff. 4, 183 und 219 Abs. 4 Zweite Klasse Bst. e. Sie wurden eingefügt im
 genannten BG. Art. 39 Abs. 1, 47, 68a, 182 Ziff. 4 und 219 Abs. 4 Zweite Klasse sind
 inzwischen aufgehoben oder haben eine neue Fassung.
-506 SR 952.0
-507 SR 952.0
-508 Es handelt sich um die Art. 11 Abs. 2, 13 Abs. 2, 14 Abs. 4 und 39. Sie wurden eingefügt
+508 SR 952.0
+509 SR 952.0
+510 Es handelt sich um die Art. 11 Abs. 2, 13 Abs. 2, 14 Abs. 4 und 39. Sie wurden eingefügt
 im genannten BG. Art. 14 ist inzwischen aufgehoben und Art. 39 hat eine neue Fassung.
 
 409
@@ -27061,7 +27118,7 @@ im genannten BG. Art. 14 ist inzwischen aufgehoben und Art. 39 hat eine neue Fas
 
 Obligationenrecht
 
-1881509 über das Obligationenrecht, Art. 552–715 und 720–880), aufgehoben.
+1881511 über das Obligationenrecht, Art. 552–715 und 720–880), aufgehoben.
 Art. 19
 M. Inkrafttreten
 dieses Gesetzes
@@ -27070,15 +27127,15 @@ dieses Gesetzes
 2 Ausgenommen ist der Abschnitt über die Gläubigergemeinschaft bei
 
 Anleihensobligationen (Art. 1157–1182), dessen Inkrafttreten der
-Bundesrat festsetzen wird.510
+Bundesrat festsetzen wird.512
 3 Der Bundesrat wird mit dem Vollzug dieses Gesetzes beauftragt.
 
-Schlussbestimmungen zum Sechsundzwanzigsten Titel511
+Schlussbestimmungen zum Sechsundzwanzigsten Titel513
 Art. 1
 A. Schlusstitel
 des Zivilgesetzbuches
 
-Der Schlusstitel des Zivilgesetzbuches512 gilt für dieses Gesetz.
+Der Schlusstitel des Zivilgesetzbuches514 gilt für dieses Gesetz.
 
 B. Anpassung an
 das neue Recht
@@ -27105,15 +27162,15 @@ Gesellschaften, deren Partizipationskapital am 1. Januar 1985 das
 Doppelte des Aktienkapitals überstieg, sind von dessen Anpassung an
 die gesetzliche Begrenzung ausgenommen.
 
-509
-510
+511
+512
 
 [AS 5 635, 11 490; BS 2 784 Art. 103 Abs. 1. BS 2 3 SchlT Art. 60 Abs. 2]
 Dieser Abschnitt ist in der Fassung des BG vom 1. April 1949 in Kraft gesetzt worden.
 Für den Text in der ursprünglichen Fassung siehe AS 53 185.
-511 Eingefügt durch Ziff. III des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
+513 Eingefügt durch Ziff. III des BG vom 4. Okt. 1991, in Kraft seit 1. Juli 1992
 (AS 1992 733 786; BBl 1983 II 745).
-512 SR 210
+514 SR 210
 
 410
 
@@ -27164,11 +27221,11 @@ Art. 5
 
 3. Stimmrechtsaktien
 
-513
+515
 
 Gesellschaften, die in Anwendung von Artikel 10 der Schluss- und
 Übergangsbestimmungen des Bundesgesetzes vom 18. Dezember
-1936 über die Revision der Titel 24–33 des Obligationenrechtes513
+1936 über die Revision der Titel 24–33 des Obligationenrechtes515
 Stimmrechtsaktien mit einem Nennwert von unter zehn Franken beibehalten haben, sowie Gesellschaften, bei denen der Nennwert der
 grösseren Aktien mehr als das Zehnfache des Nennwertes der kleineren Aktien beträgt, müssen ihre Statuten dem Artikel 693 Absatz 2
 zweiter Satz nicht anpassen. Sie dürfen jedoch keine neuen Aktien
@@ -27198,8 +27255,8 @@ C. Änderung von
 Bundesgesetzen
 
 Es werden geändert:
-1. Bundesgesetz vom 27. Juni 1973514 über die Stempelabgaben
-Art. 1 Abs. 1 Bst. a und b515
+1. Bundesgesetz vom 27. Juni 1973516 über die Stempelabgaben
+Art. 1 Abs. 1 Bst. a und b517
 ...
 Art. 5 Abs. 1 Bst. a fünfter Strich und Abs. 2 Bst. b
 ...
@@ -27207,21 +27264,21 @@ Art. 6 Abs. 1 Bst. g
 ...
 Art. 7 Abs. 1 Bst. a und abis
 ...
-Art. 9 Abs. 1 Bst. c516 und d
+Art. 9 Abs. 1 Bst. c518 und d
 ...
-Art. 11 Bst. b517
+Art. 11 Bst. b519
 ...
-Art. 13 Abs. 2 Bst. a zweiter Strich 518
+Art. 13 Abs. 2 Bst. a zweiter Strich 520
 ...
-Art. 14 Abs. 1 Bst. a und b519
+Art. 14 Abs. 1 Bst. a und b521
 ...
 
-514
-515
 516
 517
 518
 519
+520
+521
 
 412
 
@@ -27236,14 +27293,14 @@ Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
 220
 
-2. Bundesgesetz vom 13. Oktober 1965520
+2. Bundesgesetz vom 13. Oktober 1965522
 über die Verrechnungssteuer
 Art. 4 Abs. 1 Bst. b
 ...
-3. Versicherungsaufsichtsgesetz521
-Art. 21 Abs. 2–4522
+3. Versicherungsaufsichtsgesetz523
+Art. 21 Abs. 2–4524
 ...
-Art. 42 Abs. 1 Bst. a523
+Art. 42 Abs. 1 Bst. a525
 ...
 Art. 8
 D. Referendum
@@ -27256,27 +27313,27 @@ E. Inkrafttreten
 Der Bundesrat bestimmt das Inkrafttreten.
 
 Schlussbestimmungen zum zweiten Abschnitt
-des XXXIV. Titels524
+des XXXIV. Titels526
 1.
 
-In Artikel 657 des Obligationenrechts wird Absatz 3 gestrichen; als letzter Absatz wird beigefügt.525
+In Artikel 657 des Obligationenrechts wird Absatz 3 gestrichen; als letzter Absatz wird beigefügt.527
 
 2.
 
-Die Artikel 71 Absatz 1, 72 Absatz 1 und 73 des Bundesgesetzes vom 28. September 1944526 über rechtliche Schutzmassnahmen für die Hotel- und die Stickereiindustrie werden aufgehoben und durch folgende Bestimmungen ersetzt:
+Die Artikel 71 Absatz 1, 72 Absatz 1 und 73 des Bundesgesetzes vom 28. September 1944528 über rechtliche Schutzmassnahmen für die Hotel- und die Stickereiindustrie werden aufgehoben und durch folgende Bestimmungen ersetzt:
 
 ...
 
-...527
+...529
 3.
 
 Die unter dem bisherigen Recht gefassten Gemeinschaftsbeschlüsse behalten ihre Gültigkeit unter dem neuen Recht.
 
-520
-521
 522
 523
 524
+525
+526
 
 SR 642.21. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
 SR 961.01. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
@@ -27284,10 +27341,10 @@ Abs. 4 hat heute eine neue Fassung.
 Dieser Bst. hat heute eine neue Fassung.
 Eingefügt durch Ziff. II des BG vom 1. April 1949, in Kraft seit 1. Jan. 1950
 (AS 1949 I 791 801; BBl 1947 III 869).
-525 Dieser Art. hat heute eine neue Fassung.
-526 [BS 10 454; AS 1949 I 791 Ziff. II 2, II 1665, 1950 II 963, 1953 509. AS 1955 1107
+527 Dieser Art. hat heute eine neue Fassung.
+528 [BS 10 454; AS 1949 I 791 Ziff. II 2, II 1665, 1950 II 963, 1953 509. AS 1955 1107
 Art. 80 Bst. c]
-527 Für den Text dieser Bestimmungen siehe AS 1949 I 791.
+529 Für den Text dieser Bestimmungen siehe AS 1949 I 791.
 
 413
 
@@ -27304,14 +27361,14 @@ Im Übrigen sind die Schluss- und Übergangsbestimmungen
 des Bundesgesetzes vom 18. Dezember 1936 über die Revision
 der Titel XXIV–XXXIII des Obligationenrechts anwendbar.
 
-528
+530
 
 414
 
 4.
 
 Mit dem Inkrafttreten dieses Gesetzes werden die widersprechenden Bestimmungen, insbesondere die Verordnung des
-Bundesrates vom 20. Februar 1918528 betreffend die Gläubigergemeinschaft bei Anleihensobligationen, aufgehoben.
+Bundesrates vom 20. Februar 1918530 betreffend die Gläubigergemeinschaft bei Anleihensobligationen, aufgehoben.
 
 5.
 
@@ -28695,6 +28752,7 @@ d. Lohn
 IX. Übrige Pflichten
 1. Kaution
 2. Zeugnis
+3. Informationspflicht
 
 220
 
@@ -28714,6 +28772,7 @@ Art. 329e
 Art. 329f
 Art. 330
 Art. 330a
+Art. 330b
 
 D. Personalvorsorge
 I. Pflichten des Arbeitgebers
@@ -28748,7 +28807,6 @@ G. Beendigung des Arbeitsverhältnisses
 I. Befristetes Arbeitsverhältnis
 
 Art. 334
-
 433
 
 220
@@ -30085,6 +30143,7 @@ Art. 663f
 Art. 663g
 Art. 663h
 Art. 664
+
 451
 
 220
@@ -30520,6 +30579,7 @@ Vermögenswerten
 F. Gründung
 G. Eintragung in das Handelsregister
 I. Anmeldung
+II. Inhalt der Eintragung
 
 Art. 772
 Art. 773
@@ -30530,17 +30590,15 @@ Art. 777
 Art. 778
 Art. 779
 Art. 780
-
+Art. 781
 457
 
 220
 
 Obligationenrecht
 
-II. Inhalt der Eintragung
 III. Zweigniederlassungen
 
-Art. 781
 Art. 782
 
 H. Erwerb der Persönlichkeit
@@ -30606,6 +30664,7 @@ II. Bilanzvorschriften und Reservefonds
 III. Rückerstattung bezogener Gewinnanteile
 
 F. Erwerbung oder Pfandnahme eigener Anteile
+
 458
 
 Art. 799
@@ -31519,7 +31578,7 @@ IV. Vorlegung und Zahlung
 2. Vorlegung zur Zahlung
 3. Zeitberechnung nach altem Stil
 4. Einlieferung in eine Abrechnungsstelle
-5. Widerruf
+
 470
 
 Art. 1115
@@ -31529,6 +31588,7 @@ Art. 1118
 
 Bundesgesetz betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
 
+5. Widerruf
 a. Im Allgemeinen
 b. Bei Tod, Handlungsunfähigkeit, Konkurs
 6. Prüfung der Indossamente
@@ -31551,6 +31611,7 @@ VI. Rückgriff mangels Zahlung
 VII. Gefälschter Check
 
 220
+
 Art. 1119
 Art. 1120
 Art. 1121
