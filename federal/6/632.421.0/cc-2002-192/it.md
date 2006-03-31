@@ -4,8 +4,8 @@ sr: "632.421.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/192"
 title: "Ordinanza dell' 8 marzo 2002 sulle aliquote di dazio per le merci nel traffico con l'AELS e la CE (Ordinanza sul libero scambio)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20060101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/192/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-192-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ con l’AELS e la CE
 632.421.0
 
 (Ordinanza sul libero scambio)
-dell’8 marzo 2002 (Stato 13 dicembre 2005)
+dell’8 marzo 2002 (Stato 21 marzo 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 3 della legge federale del 25 giugno 19821 sulle misure economiche
@@ -84,7 +84,8 @@ alle concessioni reciproche su taluni prodotti agricoli (con allegato);
 f.
 
 Scambio di lettere del 30 giugno 199610 tra la Svizzera e la Commissione
-delle Comunità europee relativo alle consultazioni, svoltesi nel quadro dell’OMC tra la Svizzera e la Comunità europea;
+delle Comunità europee relativo alle consultazioni, svoltesi nel quadro
+dell’OMC tra la Svizzera e la Comunità europea;
 
 g.
 
@@ -255,7 +256,9 @@ Art. 8
 
 Misure protezionistiche all’esportazione
 
-D’intesa con il Dipartimento federale delle finanze, il Dipartimento federale dell’economia può sospendere le aliquote preferenziali di cui all’allegato 3 o subordinare l’esportazione delle merci a certe condizioni o oneri al fine di evitare che, riesportando le stesse in Paesi non appartenenti alla Comunità economica europea o
+D’intesa con il Dipartimento federale delle finanze, il Dipartimento federale
+dell’economia può sospendere le aliquote preferenziali di cui all’allegato 3 o subordinare l’esportazione delle merci a certe condizioni o oneri al fine di evitare che,
+riesportando le stesse in Paesi non appartenenti alla Comunità economica europea o
 all’Associazione di libero scambio o in Paesi con i quali non sono stati conclusi
 accordi di libero scambio, siano elusi i dazi della tariffa d’esportazione svizzera
 applicabili per i Paesi in questione.
@@ -448,14 +451,12 @@ applicabile
 9010
 0210. 1191
 1991
-2010
-0301. 1000/
 35
+
 [36]
 [37]
 [38]
 [39]
-[40]
 
 Per gli Stati AELS
 Tariffa normale
@@ -498,15 +499,16 @@ meno
 cd 128: esente
 [38]
 [39]
-[40]
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 22 dic. 2004, in vigore dal 1° feb. 2005
-(RU 2005 569).
+(RU 2005 569). Aggiornato dal n. 3 dell’all. all’O del 1° mar. 2006 concernente la
+modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi
+nell’ambito della soppressione della denaturazione di cereali panificabili, in vigore dal
+1° apr. 2006 (RU 2006 867).
 ex 0106.1900: animali da pelliccia = esente
 ex 0208.4000: carne di balena = esente
 ex 0210.1191: prosciutti e loro pezzi, non disossati, cd 101 = esente
 ex 0210.1991: prosciutti e loro pezzi, disossati, cd 101 = esente
-ex 0210.2010: secche, cd 102 = esente
 
 7
 
@@ -520,6 +522,8 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+2010
+0301. 1000/
 0307. 9900
 0403. 1010
 1020
@@ -564,22 +568,9 @@ applicabile
 0090
 0703. 1011/1013
 1020/1021
-1030/1031
-1040/1041
-1050/1051
+[40]
 [41]
 [42]
-
-em
-em
-em
-em
-em
-em
-em
-em
-em
-em
 
 Per gli Stati AELS
 Tariffa normale
@@ -589,6 +580,19 @@ applicabile
 
 Tariffa normale
 meno
+
+[40]
+
+em
+em
+em
+em
+em
+em
+em
+em
+em
+em
 
 esente
 em
@@ -654,10 +658,8 @@ esente
 esente
 esente
 esente
-esente
-esente
-esente
 
+ex 0210.2010: secche, cd 102 = esente
 0406.1010/9099: cd 201 = esente (attualmente senza provvedimenti di gestione)
 ex 0407.0010: uova di volatili, in guscio, per il consumo, fresche, conservate o cotte,
 cd 129 = fr. 47.00
@@ -675,6 +677,9 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+1030/1031
+1040/1041
+1050/1051
 1060/1061
 1070/1071
 1080/2000
@@ -717,14 +722,11 @@ applicabile
 1011
 2011
 5000
-0811. 1000
-2090
 
 [44]
 [45]
 [46]
 [47]
-[48]
 
 Per gli Stati AELS
 Tariffa normale
@@ -735,6 +737,9 @@ applicabile
 Tariffa normale
 meno
 
+esente
+esente
+esente
 esente
 esente
 esente
@@ -771,6 +776,12 @@ esente
 cd 136: esente
 cd 137: esente
 cd 139: esente
+
+esente
+[46]
+
+cd 138: 0.90
+
 esente
 esente
 [47]
@@ -786,10 +797,6 @@ cd 142: esente
 esente
 
 esente
-[46]
-
-cd 138: 0.90
-esente
 esente
 
 [47]
@@ -797,15 +804,10 @@ esente
 esente
 esente
 
-[48]
-[49]
-
 ex 0710.8090: funghi = esente
 ex 0711.2000: nere = esente
 ex 0712.9081/9089: aglio non mescolato = esente
 ex 0802.9090: pinoli = esente
-ex 0811.1000: senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore
-lavorazione, cd 143 = fr. 10.00
 
 9
 
@@ -819,6 +821,8 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+0811. 1000
+2090
 9010
 9090
 0901. 1100/
@@ -826,8 +830,7 @@ applicabile
 0904. 1100/2010
 2090
 0910. 2000
-1001. 9039
-9040
+1001. 9060
 1005. 9030
 1207. 5091/5099
 1209. 1090/2600
@@ -860,13 +863,11 @@ applicabile
 1515. 9021
 9028/9029
 1516. 1010
-1091/1099
+[48]
 [49]
 [50]
 [51]
 [52]
-[53]
-[54]
 
 10
 
@@ -879,6 +880,9 @@ applicabile
 Tariffa normale
 meno
 
+[48]
+[49]
+
 cd 145: esente
 cd 146: esente
 esente
@@ -887,7 +891,6 @@ esente
 
 esente
 esente
-cd 148: 0.60[50]
 cd 148: 0.60
 cd 149: 0.50
 
@@ -927,30 +930,28 @@ esente
 54.55
 77.75
 
-[51]
-[51]
-[51]
+[50]
+[50]
+[50]
+
+[50]
 
 [51]
-
-[52]
 
 esente
 
 12.00
-[53]
+[52]
 
-[54]
-
+ex 0811.1000: senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore
+lavorazione, cd 143 = fr. 10.00
 ex 0811.2090: senza aggiunta di zuccheri o di altri dolcificanti, sfuse, per l’ulteriore
 lavorazione, cd 144 = fr. 10.00
-ex 1001.9039: per l’alimentazione di animali nelle aziende biologiche
 ex 1501.0018/0019, 0028/0029; 1502.0091/0099; 1506.0091/0099: per usi tecnici =
 esente
 ex 1510.0091/0099: oli estratti da residui di olive mediante prodotti chimici, per usi
 tecnici = esente
 ex 1516.1010: fabbricati esclusivamente con pesci o mammiferi marini = fr. 35.00
-ex 1516.1091/1099: fabbricati esclusivamente con pesci o mammiferi marini = esente
 
 632.421.0
 
@@ -962,6 +963,7 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+1091/1099
 2010
 2092
 2097
@@ -1007,39 +1009,37 @@ applicabile
 2000
 3000
 9010
-9020
-9090
 
+[53]
+[54]
 [55]
-[56]
+
+[54]
+
+esente
+esente
+em
+em
+em
+em
+em
+em
+em
+em
+esente
+em
+em
+esente
 
 Per gli Stati AELS
 Tariffa normale
 meno
 
 applicabile
-
-[55]
-
-55
+[53]
+54
 
 esente
-esente
-em
-em
-em
-em
-em
-em
-em
-em
-esente
-em
-em
-
-esente
-esente
-
 esente
 
 esente
@@ -1057,7 +1057,7 @@ meno
 esente
 esente
 
-[56]
+[55]
 
 esente
 esente
@@ -1087,7 +1087,6 @@ em
 em
 em
 em
-esente
 
 esente
 em
@@ -1102,12 +1101,8 @@ esente
 em
 em
 em
-esente
 
-[57]
-
-[57]
-
+ex 1516.1091/1099: fabbricati esclusivamente con pesci o mammiferi marini = esente
 ex 1516.2010: olio di ricino idrogenato («opal-wax») = esente
 ex 1603.0000: estratti di carne di balena, estratti e sughi di crostacei, molluschi o di altri
 invertebrati acquatici, sughi di pesci = esente
@@ -1124,6 +1119,8 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+9020
+9090
 1905. 1010/4029
 9025/9039
 9040
@@ -1160,18 +1157,15 @@ applicabile
 7010/7090
 9100
 9998
-2009. 3919
-3920
-2101. 1100
-[57]
-[58]
 
+[56]
+[57]
+
+[58]
 [59]
 [60]
 [61]
 [62]
-[63]
-[64]
 
 12
 
@@ -1180,6 +1174,10 @@ Tariffa normale
 meno
 
 applicabile
+
+esente
+
+esente
 
 em
 em
@@ -1217,16 +1215,18 @@ esente
 
 em
 
-[59]
-[60]
+[56]
 
+[58]
+[59]
+
+[60]
 [61]
-[62]
 
 esente
 esente
 em
-[63]
+[62]
 
 esente
 10.00
@@ -1234,12 +1234,13 @@ esente
 esente
 esente
 esente
-6.00
 
 Tariffa normale
 meno
 
-[58]
+[56]
+
+[57]
 
 esente
 em
@@ -1251,12 +1252,6 @@ esente
 esente
 esente
 em
-
-esente
-
-[64]
-
-esente
 
 esente
 
@@ -1271,7 +1266,6 @@ ex 2004.9049: carciofi = fr. 24.50
 ex 2005.9011: capperi e carciofi = fr. 17.50
 ex 2005.9040: capperi e carciofi = fr. 24.50
 ex 2008.1190: arachidi tostate = esente
-ex 2009.3920: concentrati = fr. 14.00
 
 632.421.0
 
@@ -1283,6 +1277,9 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+2009. 3919
+3920
+2101. 1100
 1211
 1219
 1291
@@ -1322,45 +1319,6 @@ applicabile
 9032
 9090
 2203. 0010/0039
-2204. 2121
-
-em
-esente
-em
-esente
-em
-esente
-em
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-em
-em
-em
-esente
-esente
-em
-esente
-esente
-esente
-esente
-em
-em
-esente
-esente
-esente
-esente
-esente
-[68]
 
 Per gli Stati AELS
 Tariffa normale
@@ -1371,6 +1329,49 @@ applicabile
 Tariffa normale
 meno
 
+6.00
+
+[63]
+
+esente
+em
+esente
+em
+esente
+em
+esente
+em
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+esente
+em
+em
+em
+esente
+esente
+em
+esente
+esente
+esente
+esente
+em
+em
+esente
+esente
+esente
+esente
+esente
+
+esente
 em
 esente
 em
@@ -1388,43 +1389,43 @@ esente
 esente
 esente
 esente
+esente
+esente
+esente
+[64]
+
+em
+em
+esente
+esente
+em
+esente
+esente
+esente
+esente
+em
+em
 esente
 esente
 esente
 [65]
-
-em
-em
-esente
-esente
-em
-esente
-esente
-esente
-esente
-em
-em
-esente
-esente
-esente
 [66]
-[67]
 
 esente
 esente
 
+[63]
+[64]
 [65]
-[66]
 
+ex 2009.3920: concentrati = fr. 14.00
 ex 2104.2000: prodotti di questa voce tranne quelli contenenti carne o frattaglie = esente
 ex 2202.9031: succo di pesche, di mirtilli, di more e di ribes, diluiti con acqua, aventi
 tenore in succo naturale del 60 % o meno, nonché il succo di ribes nero diluito con acqua,
 con tenore in succo naturale di 35 % o meno = fr. 4.00
-[67] ex 2202.9032: succo di pesche, di mirtilli, di more e di ribes, diluiti con acqua, aventi
+[66] ex 2202.9032: succo di pesche, di mirtilli, di more e di ribes, diluiti con acqua, aventi
 tenore in succo naturale del 60 % o meno, nonché il succo di ribes nero diluito con acqua,
 con tenore in succo naturale di 35 % o meno = fr. 7.00
-[68] ex 2204.2121, 2921/2922: Retsina (vino bianco greco), nei limiti del cd 116 e secondo la
-descrizione e nell’ambito dell’allegato 2 = esente
 
 13
 
@@ -1438,6 +1439,7 @@ Aliquota di dazio preferenziale in fr. per 100 kg lordi
 Per gli Stati CE
 applicabile
 
+2204. 2121
 2150
 2921/2922
 2950
@@ -1474,7 +1476,15 @@ applicabile
 3501. 1010/1090
 9011
 9019
+[67]
+[68]
+
 [69]
+[70]
+
+[71]
+
+14
 
 Per gli Stati AELS
 Tariffa normale
@@ -1485,16 +1495,17 @@ applicabile
 Tariffa normale
 meno
 
+[67]
+[68]
+67
 [69]
-68
+
+esente
+esente
+esente
+
 [70]
-
-esente
-esente
-esente
-
 [71]
-[72]
 
 esente
 esente
@@ -1550,20 +1561,20 @@ em
 esente
 em
 
+ex 2204.2121, 2921/2922: Retsina (vino bianco greco), nei limiti del cd 116 e secondo la
+descrizione e nell’ambito dell’allegato 2 = esente
 ex 2204.2150:
 – Porto, nei limiti del cd 115 e secondo la descrizione e nell’ambito dell’allegato 2 =
 esente
 – altri vini dolci, specialità e mistelle = fr. 8.50 (riguarda solo i prodotti ai sensi
 dell’allegato 7 dell’accordo)
-[70] ex 2204.2950: = fr. 8.50 (riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo)
-[71] 1.02.2005 – 31.01.2006 = 27.30;
+ex 2204.2950: = fr. 8.50 (riguarda solo i prodotti ai sensi dell’allegato 7 dell’accordo)
+1.02.2005 – 31.01.2006 = 27.30;
 1.02.2006 – 31.01.2007 = 13.70;
 1.02.2007 = esente
-[72] 1.02.2005 – 31.01.2006 = 46.70;
+1.02.2005 – 31.01.2006 = 46.70;
 1.02.2006 – 31.01.2007 = 23.30;
 1.02.2007 = esente
-
-14
 
 632.421.0
 
@@ -1701,7 +1712,7 @@ meno
 
 Tariffe doganali
 
-Allegato 273
+Allegato 272
 (art. 2)
 Numero del Voce di tariffa
 contingente
@@ -1717,7 +1728,7 @@ doganale
 
 106
 
-73
+72
 
 16
 
@@ -2230,7 +2241,7 @@ esente
 esente
 esente
 
-RS 632.10 Allegato
+RS 632.10, Allegato
 
 37
 38
@@ -2245,7 +2256,7 @@ RS 632.10 Allegato
 
 O sul libero scambio
 
-Allegato 474
+Allegato 473
 Numero del Voce di tariffa
 contingente
 doganale
@@ -2272,7 +2283,7 @@ doganale
 137
 138
 
-74
+73
 
 0101.9095
 
