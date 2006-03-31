@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/741"
 title: "Ordinanza del 10 novembre 2004 concernente l'abbandono del contingentamento lattiero (OACL)"
 short: "OACL"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20050101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’abbandono del contingentamento lattiero
 (OACL)
-del 10 novembre 2004 (Stato 7 dicembre 2004)
+del 10 novembre 2004 (Stato 21 marzo 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 36a capoverso 2 e 177 capoverso 1 della legge federale del
@@ -324,11 +324,7 @@ Amministrazione
 e procede agli adeguamenti.
 2 Inoltre, le incombono i compiti seguenti:
 
-a.
-
-registrazione, controllo, trasmissione e archiviazione dei dati concernenti il
-latte commercializzato dai membri;
-
+a.6 aggiornamento dei dati concernenti il latte commercializzato;
 b.
 
 aggiornamento del quantitativo di base secondo gli adeguamenti attuati nel
@@ -340,8 +336,12 @@ preparazione della documentazione per il controllo trimestrale del quantitativo 
 
 d.
 
-registrazione, aggiornamento e trasmissione dei dati sui quantitativi contrattuali e sulla durata dei contratti dei membri, con i quali l’organizzazione ha
-stipulato contratti d’acquisto del latte.
+...7
+
+3 L’organizzazione
+
+che delega l’amministrazione a un altro servizio deve darne
+notifica all’Ufficio federale.8
 
 Art. 15
 
@@ -351,6 +351,14 @@ Sanzioni
 2 Per garantire il rispetto delle proprie disposizioni l’organizzazione deve applicare le
 
 sanzioni che ha deciso.
+
+6
+7
+8
+
+Nuovo testo giusta il n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
+Abrogata dal n. I dell'O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 895).
+Introdotto dal n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
 
 5
 
@@ -365,35 +373,21 @@ Obbligo di notifica
 
 a.
 
-all’inizio di un anno lattiero i quantitativi convenuti con le organizzazioni o i
-produttori nonché la durata dei contratti d’acquisto del latte stipulati;
+entro il 10 giugno, i quantitativi convenuti con i produttori per l’anno lattiero
+in questione nonché la durata dei contratti d’acquisto del latte stipulati;
 
 b.
 
-le modifiche convenute nel corso dell’anno lattiero e i nuovi contratti
-d’acquisto del latte.
-
-2 L’organizzazione notifica al servizio incaricato dall’Ufficio federale:
-
-a.
-
-entro il giorno 10 del mese seguente il latte commercializzato in un mese da
-ogni produttore;
-
-b.
-
-all’inizio di un anno lattiero i quantitativi convenuti con i produttori, nonché
-la durata dei contratti d’acquisto del latte stipulati;
+entro il giorno 10 del mese seguente quello in cui è iniziato il contratto, le
+modifiche convenute nel corso dell’anno lattiero e i nuovi contratti d’acquisto
+del latte;
 
 c.
 
-le modifiche convenute nel corso dell’anno lattiero e i nuovi contratti
-d’acquisto del latte.
+entro il giorno 10 del mese seguente, il latte commercializzato in un mese da
+ogni produttore.9
 
-3 L’organizzazione
-
-che delega l’amministrazione a un altro servizio deve darne
-notifica all’Ufficio federale.
+2 e 3 ...10
 
 Sezione 5: Procedura
 Art. 17
@@ -404,6 +398,9 @@ Domande
 
 federale. L’organizzazione inoltra la domanda per i produttori ad essa associati.
 2 Le domande devono contenere in particolare le seguenti indicazioni:
+
+9
+10
 
 6
 
@@ -440,6 +437,9 @@ g.
 
 prova che l’amministrazione è garantita.
 
+Nuovo testo giusta il n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
+Abrogati dal n. I dell'O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 895).
+
 Abbandono del contingentamento lattiero
 
 Art. 18
@@ -448,9 +448,18 @@ Art. 18
 
 Termine di inoltro delle domande
 
-Le domande di abbandono del contingentamento lattiero vanno inoltrate almeno sei
+1 Le domande di abbandono del contingentamento lattiero vanno inoltrate almeno sei
+
 mesi prima dell’inizio dell’anno lattiero (1° maggio) a partire dal quale i produttori
 devono essere esclusi dal contingentamento lattiero.
+2 Se l’organizzazione adempie le condizioni giusta gli articoli 3, 4 o 5, può inoltrare
+
+entro fine febbraio le domande per produttori che non sono stati indicati nella
+domanda di cui al capoverso 1.11
+3 Le domande di produttori che vogliono essere esclusi dal contingentamento lattiero
+
+e che entrano a far parte di un’organizzazione, i cui produttori sono già stati esclusi dal
+contingentamento lattiero, vanno inoltrate entro fine febbraio.12
 Art. 19
 
 Decisione
@@ -473,6 +482,10 @@ supplementare
 Ai fini della commercializzazione di un quantitativo supplementare giusta
 l’articolo 12 vanno inoltrati all’Ufficio federale in particolare i seguenti documenti e
 prove:
+
+11
+12
+
 a.
 
 prova che il quantitativo supplementare richiesto non supera l’evoluzione del
@@ -497,6 +510,15 @@ e.
 prova che il valorizzatore del latte è responsabile della determinazione e del
 controllo del quantitativo di latte.
 
+Introdotto dal n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
+Introdotto dal n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
+
+7
+
+916.350.4
+
+Agricoltura
+
 Sezione 6: Controlli e misure amministrative
 Art. 21
 1 L’Ufficio federale si accorda con le organizzazioni sui dettagli di una valutazione
@@ -506,12 +528,6 @@ periodica congiunta della loro situazione concernente produzione e smercio.
 
 sono punite con misure amministrative.
 
-7
-
-916.350.4
-
-Agricoltura
-
 Sezione 7: Disposizioni finali
 Art. 22
 
@@ -520,21 +536,18 @@ Esecuzione
 1 L’Ufficio federale e le organizzazioni eseguono la presente ordinanza nel quadro
 
 delle loro competenze.
-2 L’Ufficio federale comunica mensilmente all’organizzazione l’entità dell’aumento
+2 L’Ufficio federale comunica alle organizzazioni i cui membri sono stati esclusi dal
 
-del quantitativo di base dell’organizzazione giusta l’articolo 7, nonché i nomi e gli
-indirizzi dei produttori che hanno determinato un aumento.
-3 I Servizi d’amministrazione del contingentamento lattiero comunicano all’orga-
-
-nizzazione i cui membri sono stati esclusi dal contingentamento lattiero:
+contingentamento lattiero:
 a.
 
-il quantitativo di base a sua disposizione per l’anno lattiero seguente;
+il quantitativo di base a loro disposizione in un anno lattiero;
 
 b.
 
-gli adeguamenti del quantitativo di base.
+gli adeguamenti del quantitativo di base.13
 
+3 ... 14
 4 Le organizzazioni soggiacciono alla vigilanza dell’Ufficio federale.
 
 Art. 23
@@ -544,4 +557,10 @@ Entrata in vigore e durata di validità
 La presente ordinanza entra in vigore il 1° gennaio 2005 ed è valida fino al 30 aprile
 2009.
 
+13
+14
+
 8
+
+Nuovo testo giusta il n. I dell'O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 895).
+Abrogato dal n. I dell'O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 895).

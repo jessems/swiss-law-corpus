@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/741"
 title: "Verordnung vom 10. November 2004 über den Ausstieg aus der Milchkontingentierung (VAMK)"
 short: "VAMK"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20050101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.350.4
 
 (VAMK)
-vom 10. November 2004 (Stand am 7. Dezember 2004)
+vom 10. November 2004 (Stand am 21. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 36a Absatz 2 und 177 Absatz 1 des Landwirtschaftsgesetzes
@@ -326,11 +326,7 @@ Administration
 nimmt die Anpassungen vor.
 2 Zusätzlich obliegen ihr folgende Aufgaben:
 
-a.
-
-Erfassen, Kontrollieren, Weiterleiten und Archivieren der Daten über die
-vermarktete Milch der Mitglieder;
-
+a.6 Nachführen der Daten über die vermarktete Milch;
 b.
 
 Nachführen der Basismenge nach den im Laufe eines Milchjahres vorgenommenen Anpassungen;
@@ -341,9 +337,28 @@ Bereitstellen der Unterlagen je Quartal für das Controlling der Mehrmenge;
 
 d.
 
-Erfassen, Nachführen und Weiterleiten von Vertragsmenge und -dauer der
-Mitglieder, mit denen die Organisation Milchkaufverträge abgeschlossen
-hat.
+...7
+
+3 Beauftragt die Organisation eine andere Stelle mit der Administration, so muss sie
+
+dies dem Bundesamt melden.8
+
+6
+7
+8
+
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 895).
+Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
+(AS 2006 895).
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 895).
+
+5
+
+916.350.4
+
+Landwirtschaft
 
 Art. 15
 
@@ -354,13 +369,7 @@ Sanktionen
 
 Durchsetzung ihrer Bestimmungen muss die Organisation die von ihr
 beschlossenen Sanktionen ergreifen.
-
-5
-
-916.350.4
 Art. 16
-
-Landwirtschaft
 
 Meldepflicht
 
@@ -368,34 +377,19 @@ Meldepflicht
 
 a.
 
-zu Beginn eines Milchjahres die mit den Organisationen oder mit den Produzentinnen und Produzenten vereinbarten Mengen sowie die Laufzeit der
-abgeschlossenen Milchkaufverträge;
+bis zum 10. Juni die mit den Produzentinnen und Produzenten für das betreffende Milchjahr vereinbarten Mengen und die Laufzeit der abgeschlossenen
+Milchkaufverträge;
 
 b.
 
-die im Laufe des Milchjahres vereinbarten Änderungen und die neuen
-Milchkaufverträge.
-
-2 Die Organisation meldet der vom Bundesamt beauftragten Stelle:
-
-a.
-
-bis zum 10. Tag des folgenden Monats die in einem Monat vermarktete
-Milch je Produzentin und Produzent;
-
-b.
-
-zu Beginn eines Milchjahres die mit den Produzentinnen und Produzenten
-vereinbarten Mengen sowie die Laufzeit der abgeschlossenen Milchkaufverträge;
+bis zum 10. Tag des dem Vertragsbeginn folgenden Monats die im Laufe des
+Milchjahres vereinbarten Änderungen und die neuen Milchkaufverträge;
 
 c.
 
-die im Laufe des Milchjahres vereinbarten Änderungen und die neuen
-Milchkaufverträge.
+bis zum 10. Tag des folgenden Monats die in einem Monat insgesamt vermarktete Milch je Produzentin und Produzent.9
 
-3 Beauftragt die Organisation eine andere Stelle mit der Administration, so muss sie
-
-dies dem Bundesamt melden.
+2 und 3 ...10
 
 5. Abschnitt: Verfahren
 Art. 17
@@ -406,6 +400,9 @@ Gesuche
 
 reichen. Die Organisation reicht das Gesuch für die ihr angeschlossenen Produzentinnen und Produzenten ein.
 2 Sie müssen insbesondere folgende Angaben enthalten:
+
+9
+10
 
 6
 
@@ -440,6 +437,11 @@ g.
 
 Nachweis, dass die Administration sichergestellt ist.
 
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 895).
+Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
+(AS 2006 895).
+
 Ausstieg aus der Milchkontingentierung
 
 Art. 18
@@ -448,9 +450,17 @@ Art. 18
 
 Gesuchsfrist
 
-Gesuche um Ausstieg aus der Milchkontingentierung sind mindestens sechs Monate
-vor dem Beginn des Milchjahres (1. Mai) einzureichen, ab dem die Produzentinnen
-und Produzenten von der Milchkontingentierung ausgenommen werden sollen.
+1 Gesuche um Ausstieg aus der Milchkontingentierung sind mindestens sechs Mona-
+
+te vor dem Beginn des Milchjahres (1. Mai) einzureichen, ab dem die Produzentinnen und Produzenten von der Milchkontingentierung ausgenommen werden sollen.
+2 Erfüllt die Organisation die Anforderungen nach Artikel 3, 4 oder 5, so kann sie
+
+Gesuche für Produzentinnen und Produzenten, die im Gesuch nach Absatz 1 nicht
+angegeben wurden, noch bis Ende Februar einreichen.11
+3 Gesuche von Produzentinnen und Produzenten, die von der Milchkontingentierung
+ausgenommen werden wollen und die sich einer Organisation anschliessen, deren
+Produzentinnen und Produzenten bereits von der Milchkontingentierung ausgenommen wurden, sind bis Ende Februar einzureichen.12
+
 Art. 19
 
 Entscheid
@@ -469,6 +479,10 @@ Art. 20
 Unterlagen für die Vermarktung einer Mehrmenge
 
 Zur Vermarktung einer Mehrmenge nach Artikel 12 müssen dem Bundesamt insbesondere folgende Unterlagen und Nachweise eingereicht werden:
+
+11
+12
+
 a.
 
 Nachweis, dass die verlangte Mehrmenge das Wachstum des Mengenbedarfs
@@ -491,6 +505,17 @@ e.
 
 Nachweis, dass und wie der Milchverwerter für die Festsetzung und Kontrolle der Milchmenge Verantwortung trägt.
 
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 895).
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 895).
+
+7
+
+916.350.4
+
+Landwirtschaft
+
 6. Abschnitt: Kontrollen und Verwaltungsmassnahmen
 Art. 21
 1 Das
@@ -502,12 +527,6 @@ gemeinsame periodische Beurteilung ihrer Produktions- und Absatzsituation.
 
 mit Verwaltungsmassnahmen geahndet.
 
-7
-
-916.350.4
-
-Landwirtschaft
-
 7. Abschnitt: Schlussbestimmungen
 Art. 22
 
@@ -516,21 +535,18 @@ Vollzug
 1 Das Bundesamt und die Organisationen vollziehen diese Verordnung im Rahmen
 
 ihrer Kompetenzen.
-2 Das Bundesamt teilt der Organisation monatlich mit, um welche Menge sich die
+2 Das Bundesamt teilt den Organisationen, deren Mitglieder von der Milchkontin-
 
-Basismenge der Organisation nach Artikel 7 erhöht, sowie Namen und Adressen der
-Produzentinnen und Produzenten, die eine Erhöhung ausgelöst haben.
-3 Die Administrationsstellen Milchkontingentierung teilen der Organisation, deren
-
-Mitglieder von der Milchkontingentierung ausgenommen wurden, mit:
+gentierung ausgenommen wurden, mit:
 a.
 
-die ihr im nächstfolgenden Milchjahr zur Verfügung stehende Basismenge;
+die ihnen in einem Milchjahr zur Verfügung stehende Basismenge;
 
 b.
 
-die Anpassungen der Basismenge.
+die Anpassungen der Basismenge.13
 
+3 ...14
 4 Die Organisationen unterstehen der Aufsicht des Bundesamtes.
 
 Art. 23
@@ -539,4 +555,12 @@ Inkrafttreten und Geltungsdauer
 
 Diese Verordnung tritt am 1. Januar 2005 in Kraft und gilt bis 30. April 2009.
 
+13
+14
+
 8
+
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 895).
+Aufgehoben durch Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. April 2006
+(AS 2006 895).

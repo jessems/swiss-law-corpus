@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/741"
 title: "Ordonnance du 10 novembre 2004 sur l'exemption du contingentement laitier (OECL)"
 short: "OECL"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20050101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/741/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-741-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’exemption du contingentement laitier
 916.350.4
 
 (OECL)
-du 10 novembre 2004 (Etat le 7 décembre 2004)
+du 10 novembre 2004 (Etat le 21 mars 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 36a, al. 2, et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -135,8 +135,7 @@ kilogrammes par année laitière;
 
 d.
 
-au moins 75 % des représentants siégeant dans les organes exercent une
-activité dans la production laitière;
+au moins 75 % des représentants siégeant dans les organes exercent une activité dans la production laitière;
 
 e.
 
@@ -340,10 +339,7 @@ Administration
 membres et procède aux adaptations.
 2 En outre, elle doit accomplir les tâches suivantes:
 
-a.
-
-saisir, vérifier, communiquer et archiver les données sur le lait commercialisé par les membres;
-
+a.6 mettre à jour les données sur le lait commercialisé;
 b.
 
 corriger la quantité de base selon les adaptations réalisées dans le courant
@@ -356,7 +352,9 @@ de la quantité supplémentaire;
 
 d.
 
-saisir, mettre à jour et transférer les données relatives à la quantité contractuelle et à la durée des contrats pour les membres avec lesquels l’organisation a conclu des contrats d’achat de lait.
+...7
+
+3 Si l’organisation mandate un autre service pour l’administration, elle doit l’annoncer à l’office.8
 
 Art. 15
 
@@ -366,7 +364,23 @@ Sanctions
 2 L’organisation doit prendre les sanctions qu’elle a prévues pour faire respecter ses
 
 dispositions.
+
+6
+7
+8
+
+Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 895).
+Abrogée par le ch. I de l'O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 895).
+Introduit par le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 895).
+
+5
+
+916.350.4
 Art. 16
+
+Agriculture
 
 Obligation d’annoncer
 
@@ -374,37 +388,21 @@ Obligation d’annoncer
 
 a.
 
-au début d’une année laitière, les quantités convenues avec les organisations
-ou les producteurs et la durée de validité des contrats d’achat de lait conclus;
-
-5
-
-916.350.4
-b.
-
-Agriculture
-
-les modifications convenues dans le courant de l’année laitière et les nouveaux contrats d’achat de lait.
-
-2 L’organisation annonce au service désigné par l’office:
-
-a.
-
-Au plus tard le 10e jour du mois suivant, la quantité de lait commercialisée
-en un mois par chaque producteur;
+jusqu’au 10 juin, les quantités convenues avec les producteurs pour l’année
+laitière prise en compte et la durée de validité des contrats d’achat de lait
+conclus;
 
 b.
 
-au début d’une année laitière, les quantités convenues avec les producteurs
-et la durée de validité des contrats d’achat de lait conclus;
+jusqu’au 10e jour du mois suivant l’entrée en force du contrat, les modifications convenues dans le courant de l’année laitière et les nouveaux contrats
+d’achat de lait;
 
 c.
 
-les modifications convenues dans le courant de l’année laitière et les nouveaux contrats d’achat de lait.
+jusqu’au 10e jour du mois suivant, la quantité de lait totale commercialisée
+en un mois par chaque producteur. 9
 
-3 Si l’organisation mandate un autre service pour l’administration, elle doit l’an-
-
-noncer à l’office.
+2 et 3 ...10
 
 Section 5
 
@@ -453,17 +451,32 @@ Art. 18
 
 Délai pour le dépôt des demandes
 
-Les demandes d’exemption du contingentement laitier doivent être déposées au
+1 Les demandes d’exemption du contingentement laitier doivent être déposées au
+
 moins six mois avant le début de l’année laitière (1er mai) à partir de laquelle
 l’exemption doit prendre effet.
+9
+10
 
 6
 
+Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 895).
+Abrogés par le ch. I de l'O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 895).
+
 Exemption du contingentement laitier
 
-Art. 19
-
 916.350.4
+
+2 Si l’organisation remplit les exigences mentionnées aux art. 3, 4 ou 5, elle peut
+
+présenter, jusqu’à fin février, une demande pour des producteurs non mentionnés
+dans la demande visée à l’al. 1.11
+3 Les demandes de producteurs souhaitant être exemptés du contingentement et
+
+s’associer à une organisation dont les membres bénéficient déjà de l’exemption,
+doivent être présentées jusqu’à fin février.12
+Art. 19
 
 Décision
 
@@ -483,8 +496,7 @@ Pour la commercialisation d’une quantité supplémentaire en vertu de l’art.
 convient de soumettre à l’office notamment les documents et preuves suivants:
 a.
 
-la preuve que la quantité supplémentaire demandée ne dépasse pas les
-besoins accrus en matière première;
+la preuve que la quantité supplémentaire demandée ne dépasse pas les besoins accrus en matière première;
 
 b.
 
@@ -514,6 +526,21 @@ Art. 21
 1 L’office convient avec les organisations des modalités d’une appréciation pério-
 
 dique commune de la situation de celles-ci en matière de production et de ventes.
+
+11
+12
+
+Introduit par le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 895).
+Introduit par le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 895).
+
+7
+
+916.350.4
+
+Agriculture
+
 2 Les infractions de l’organisation aux dispositions de la présente ordonnance sont
 
 punies par des mesures administratives.
@@ -529,28 +556,18 @@ Exécution
 1 L’office et les organisations exécutent la présente ordonnance dans le cadre de
 
 leurs compétences.
-2 L’office communique tous les mois à l’organisation l’augmentation de la quantité
+2 L’office communique aux organisations dont les membres ont été exemptés du
 
-de base de l’organisation visée à l’art. 7, ainsi que le nom et l’adresse des produteurs
-qui sont à l’origine d’une augmentation.
-7
-
-916.350.4
-
-Agriculture
-
-3 Les
-
-services administratifs chargés du contingentement laitier annoncent à
-l’organisation dont les membres ont été exemptés du contingentement:
+contingentement:
 a.
 
-la quantité de base dont elle disposera durant l’année laitière suivante;
+la quantité de base dont elles disposent durant une année laitière;
 
 b.
 
-les adaptations de la quantité de base.
+les adaptations de la quantité de base.13
 
+3 ...14
 4 Les organisations sont soumises à la surveillance de l’office.
 
 Art. 23
@@ -560,4 +577,11 @@ Entrée en vigueur et durée de validité
 La présente ordonnance entre en vigueur le 1er janvier 2005 et a effet jusqu’au
 30 avril 2009.
 
+13
+14
+
 8
+
+Nouvelle teneur selon le ch. I de l'O du 1er mars 2006, en vigueur depuis le 1er avril 2006
+(RO 2006 895).
+Abrogé par le ch. I de l'O du 1er mars 2006, avec effet au 1er avril 2006 (RO 2006 895).
