@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/57_57_57"
 title: "Loi fédérale du 13 mars 1964 sur le travail dans l'industrie, l'artisanat et le commerce (Loi sur le travail, LTr)"
 short: "LTr"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20050101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/57_57_57/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-57_57_57-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,11 +14,11 @@ format: "pdf"
 Loi fédérale
 sur le travail dans l’industrie, l’artisanat et le commerce
 (Loi sur le travail)
-du 13 mars 1964 (Etat le 13 août 2002)
+du 13 mars 1964 (Etat le 28 mars 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 26, 31bis, al. 2, 34bis, 34ter, 36, 64, 64bis, 85, 103 et 114bis
-de la constitution fédérale1;2
+de la constitution1,2
 vu le message du Conseil fédéral du 30 septembre 19603,
 arrête:
 
@@ -41,33 +41,22 @@ d’une entreprise, celles-ci sont seules soumises à la loi.
 3 La loi s’applique, dans la mesure où les circonstances le permettent,
 
 aux travailleurs occupés en Suisse par une entreprise sise à l’étranger.
-Art. 2
-Exceptions quant 1 La loi ne s’applique pas, sous réserve de l’art. 3a:5
-aux entreprises
-
-a.
-
-Aux administrations fédérales, cantonales et communales,
-sous réserve de l’al. 2 ci-après;
 
 RO 1966 57
 1
 [RS 1 3; RO 1976 2001]. Aux dispositions mentionnées correspondent actuellement les
 art. 63, 87, 92, 95, 110, 117, 122 et 177 al. 3, 188, al. 2 et 190, al. 1 (après l’entrée en
 vigueur de l’AF du 8 oct. 1999 sur la réforme de la justice - FF 1999 7831: art. 188, al. 2,
-189, al. 1, 191, al. 3, et 191a, al. 2) de la cst. du 18 avril 1999 (RS 101).
+189, al. 1, 191, al. 3, et 191a, al. 2) de la Constitution du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation
-de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+de bases légales concernant le traitement de données personnelles, en vigueur depuis le 1er
+sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
 3
 FF 1960 II 885
 4
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
 1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-5
-Nouvelle teneur selon le ch. I de la LF du 8 oct. 1993, en vigueur depuis le 1er mai 1994
-(RO 1994 1035 1036; FF 1993 I 757).
 
 1
 
@@ -75,15 +64,24 @@ Nouvelle teneur selon le ch. I de la LF du 8 oct. 1993, en vigueur depuis le 1er
 
 Protection des travailleurs
 
-b.6 Aux entreprises soumises à la législation fédérale sur le travail
+Art. 2
+Exceptions quant 1 La loi ne s’applique pas, sous réserve de l’art. 3a:5
+aux entreprises
+
+a.
+
+aux administrations fédérales, cantonales et communales, sous
+réserve de l’al. 2 ci-après;
+
+b.6 aux entreprises soumises à la législation fédérale sur le travail
 dans les entreprises de transports publics;
 c.
 
-Aux entreprises soumises à la législation fédérale sur la navigation maritime sous pavillon suisse;
+aux entreprises soumises à la législation fédérale sur la navigation maritime sous pavillon suisse;
 
 d.
 
-Aux entreprises agricoles ni aux services accessoires qui ont
+aux entreprises agricoles ni aux services accessoires qui ont
 pour activité prépondérante de traiter ou d’utiliser les produits
 de l’exploitation principale, ni aux offices locaux collecteurs
 de lait, ni aux entreprises qui y sont rattachées et travaillent le
@@ -91,16 +89,16 @@ lait;
 
 e.
 
-Les entreprises se livrant surtout à la production horticole de
+les entreprises se livrant surtout à la production horticole de
 plantes, sous réserve de l’al. 3 ci-après;
 
 f.
 
-A la pêche;
+à la pêche;
 
 g.
 
-Aux ménages privés.
+aux ménages privés.
 
 2 L’ordonnance désignera les établissements publics à assimiler aux
 
@@ -108,7 +106,8 @@ administrations de la Confédération, des cantons et des communes,
 ainsi que les entreprises fédérales, cantonales et communales auxquelles la loi est applicable.
 3 Certaines dispositions de la loi peuvent, par ordonnance, être décla-
 
-rées applicables à des entreprises se livrant surtout à la production horticole de plantes et formant des apprentis, en tant que cela est
+rées applicables à des entreprises se livrant surtout à la production
+horticole de plantes et formant des apprentis, en tant que cela est
 nécessaire pour protéger ceux-ci.
 4 Les dispositions de la loi et de ses ordonnances relatives à l’âge
 
@@ -117,54 +116,50 @@ Art. 3
 Exceptions quant
 aux personnes
 
-La loi, sous réserve de l’art. 3a, ne s’applique pas non plus:8
-a.
-
-Aux ecclésiastiques et autres personnes qui sont au service
-d’une église, ni aux membres des maisons professes, des maisons mères ou d’autres communautés religieuses;
-
-b.
-
-Au personnel domicilié en Suisse de l’administration publique
-d’un Etat étranger ou d’une organisation internationale;
-
-c.9 Au équipages des entreprises suisses de transport aérien;
-
+5
 6
 7
 8
-9
 
 2
 
+La loi, sous réserve de l’art. 3a, ne s’applique pas non plus:8
+a.
+
+aux ecclésiastiques et autres personnes qui sont au service
+d’une église, ni aux membres des maisons professes, des maisons mères ou d’autres communautés religieuses;
+
+Nouvelle teneur selon le ch. I de la LF du 8 oct. 1993, en vigueur depuis le 1er mai 1994
+(RO 1994 1035 1036; FF 1993 I 757).
 Nouvelle teneur selon l’art. 28 al. 2 de la loi du 8 oct. 1971 sur la durée du travail,
 en vigueur depuis le 28 mai 1972 (RS 822.21).
 Introduit par le ch. I de la LF du 19 mars 1999, en vigueur depuis le 1er août 2000
 (RO 2000 1568; FF 1999 475).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er janv. 2005 (RO 2002 2547; FF 2001 3021 5801).
-Nouvelle teneur selon le ch. II 2 de la LF du 18 juin 1993, en vigueur depuis le
-1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
 
 Travail dans l'industrie, l'artisanat et le commerce – LF
 
-d.
+b.
 
 822.11
 
-Aux travailleurs qui exercent une fonction dirigeante élevée,
+au personnel domicilié en Suisse de l’administration publique
+d’un Etat étranger ou d’une organisation internationale;
+
+c.9 au équipages des entreprises suisses de transport aérien;
+d.
+
+aux travailleurs qui exercent une fonction dirigeante élevée,
 une activité artistique indépendante ou une activité scientifique;
 
 e.10 aux enseignants des écoles privées, ni aux enseignants, assistants sociaux, éducateurs et surveillants occupés dans des établissements;
-f.11 Aux travailleurs à domicile;
+f.11 aux travailleurs à domicile;
 g.
 
-Aux voyageurs de commerce selon la législation fédérale;
+aux voyageurs de commerce selon la législation fédérale;
 
-h.12
-
-Aux travailleurs soumis à l’accord du 21 mai 195413 concernant les conditions de travail des bateliers rhénans.
-
+h.12 aux travailleurs soumis à l’accord du 21 mai 195413 concernant les conditions de travail des bateliers rhénans.
 Art. 3a14
 Dispositions sur
 la protection de
@@ -172,18 +167,16 @@ la santé15
 
 En revanche, les dispositions de la présente loi relatives à la protection
 de la santé (art. 6, 35 et 36a) s’appliquent aussi:16
-a.17 A l’administration fédérale ainsi qu’aux administrations cantonales et communales;
+a.17 à l’administration fédérale ainsi qu’aux administrations cantonales et communales;
 b.
 
-Aux travailleurs qui exercent une fonction dirigeante élevée,
+aux travailleurs qui exercent une fonction dirigeante élevée,
 une activité artistique indépendante ou une activité scientifique;
 
-c.18 Aux enseignants des écoles privées, de même qu’aux enseignants, assistants sociaux, éducateurs et surveillants occupés
+c.18 aux enseignants des écoles privées, de même qu’aux enseignants, assistants sociaux, éducateurs et surveillants occupés
 dans des établissements.
-Art. 4
-Entreprises
-familiales
 
+9
 10
 11
 12
@@ -194,18 +187,14 @@ familiales
 17
 18
 
-1 La loi ne s’applique pas aux entreprises dans lesquelles sont seuls
-
-occupés le conjoint du chef de l’entreprise, ses parents par le sang en
-ligne ascendante et descendante ainsi que leurs conjoints, ses enfants
-adoptifs et les enfants de son conjoint.
-
+Nouvelle teneur selon le ch. II 2 de la LF du 18 juin 1993, en vigueur depuis le
+1er janv. 1995 (RO 1994 3010 3027; FF 1992 I 587).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er janv. 2005 (RO 2002 2547; FF 2001 3021 5801).
 Nouvelle teneur selon l’art. 21 ch. 2 de la loi du 20 mars 1981 sur le travail à domicile,
 en vigueur depuis le 1er avril 1983 (RS 822.31).
-Introduite par le ch. II 2 de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995 (RO
-1994 3010 3027; FF 1992 I 587).
+Introduite par le ch. II 2 de la LF du 18 juin 1993, en vigueur depuis le 1er janv. 1995
+(RO 1994 3010 3027; FF 1992 I 587).
 RS 0.747.224.022
 Introduit par le ch. I de la LF du 8 oct. 1993, en vigueur depuis le 1er mai 1994
 (RO 1994 1035 1036; FF 1993 I 757).
@@ -224,6 +213,15 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 
 Protection des travailleurs
 
+Art. 4
+Entreprises
+familiales
+
+1 La loi ne s’applique pas aux entreprises dans lesquelles sont seuls
+
+occupés le conjoint du chef de l’entreprise, ses parents par le sang en
+ligne ascendante et descendante ainsi que leurs conjoints, ses enfants
+adoptifs et les enfants de son conjoint.
 2 Lorsque d’autres personnes que celles qui sont mentionnées à l’al. 1
 
 travaillent aussi dans l’entreprise, la loi s’applique uniquement à elles.
@@ -258,19 +256,19 @@ biens ou pour produire, transformer ou transporter de l’énergie, lorsque:
 
 a.
 
-L’emploi de machines ou d’autres installations techniques ou
+l’emploi de machines ou d’autres installations techniques ou
 bien l’exécution d’opérations en série déterminent la manière
 de travailler ou l’organisation du travail et que le personnel
 d’exploitation comprend, pour ces activités, au moins six travailleurs, ou lorsque
 
 b.
 
-Des procédés automatiques exercent une influence déterminante sur la manière de travailler ou l’organisation du travail,
+des procédés automatiques exercent une influence déterminante sur la manière de travailler ou l’organisation du travail,
 ou lorsque
 
 c.
 
-La vie ou la santé des travailleurs sont exposées à des dangers
+la vie ou la santé des travailleurs sont exposées à des dangers
 particuliers.
 
 Actuellement «Secrétariat d’Etat à l’économie (seco)» (art. 5 de l’O du 14 juin 1999 sur
@@ -331,13 +329,13 @@ de l’approbation des plans par les autorités cantonales.
 Nouveau terme selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
 1er août 2000 (RO 2000 1569 1580; FF 1998 1128). Il a été tenu compte de ces
 modifications dans tout le présent texte.
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1er al. 1).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1er al. 1).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1 al. 1).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1 al. 1).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
 1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
 (RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1er al. 1).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1 al. 1).
 
 5
 
@@ -379,16 +377,17 @@ travail
 
 1 La durée maximale de la semaine de travail est de:30
 
-a.31 45 heures pour les travailleurs occupés dans les entreprises
-industrielles ainsi que pour le personnel de bureau, le personnel technique et les autres employés, y compris le personnel de
+a.31 45 heures pour les travailleurs occupés dans les entreprises industrielles ainsi que pour le personnel de bureau, le personnel
+technique et les autres employés, y compris le personnel de
 vente des grandes entreprises de commerce de détail;
 b.
 
-Cinquante heures pour tous les autres travailleurs.
+50 heures pour tous les autres travailleurs.
 
 2 ...32
+3 Pour certaines catégories d’entreprises ou de travailleurs, la durée
 
-27
+maximum de la semaine de travail peut, par ordonnance, être tempo27
 28
 
 29
@@ -402,7 +401,7 @@ RS 172.010
 Introduit par le ch. I 16 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124;
 FF 1998 2221).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1er al. 1).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1 al. 1).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
 1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
@@ -413,20 +412,20 @@ Travail dans l'industrie, l'artisanat et le commerce – LF
 
 822.11
 
-3 Pour certaines catégories d’entreprises ou de travailleurs, la durée
-
-maximum de la semaine de travail peut, par ordonnance, être temporairement prolongée de quatre heures au plus, à la condition qu’elle ne
+rairement prolongée de quatre heures au plus, à la condition qu’elle ne
 soit pas dépassée en moyenne annuelle.
-4 Pour certaines catégories d’entreprises ou de travailleurs ou pour cer-
+4 Pour certaines catégories d’entreprises ou de travailleurs ou pour
 
-taines entreprises, l’office fédéral peut accorder l’autorisation de prolonger la durée maximum de la semaine de travail de quatre heures au
-plus, si des raisons impérieuses le justifient.
-5 Lorsque
+certaines entreprises, l’office fédéral peut accorder l’autorisation de
+prolonger la durée maximum de la semaine de travail de quatre heures
+au plus, si des raisons impérieuses le justifient.
+5 Lorsque des employés de bureau, des techniciens ou d’autres em-
 
-des employés de bureau, des techniciens ou d’autres
-employés, y compris le personnel de vente des grands établissements
-du commerce de détail, sont occupés dans la même entreprise ou partie d’entreprise avec33 des travailleurs pour lesquels la durée maximum de la semaine de travail est plus longue, cette durée vaut pour les
-uns comme pour les autres.
+ployés, y compris le personnel de vente des grands établissements du
+commerce de détail, sont occupés dans la même entreprise ou partie
+d’entreprise avec33 des travailleurs pour lesquels la durée maximum
+de la semaine de travail est plus longue, cette durée vaut pour les uns
+comme pour les autres.
 Art. 1034
 Travail de jour et 1 Il y a travail de jour entre 6 heures et 20 heures, et travail du soir,
 travail du soir
@@ -480,22 +479,22 @@ durée
 être dépassée.
 a.
 
-En cas d’urgence ou de surcroît extraordinaire de travail;
+en cas d’urgence ou de surcroît extraordinaire de travail;
 
 b.
 
-Pour dresser un inventaire, arrêter des comptes ou procéder à
+pour dresser un inventaire, arrêter des comptes ou procéder à
 une liquidation;
 
 c.
 
-Pour prévenir ou supprimer des perturbations dans l’entre
+pour prévenir ou supprimer des perturbations dans l’entre
 prise, si l’on ne peut attendre de l’employeur qu’il recoure à
 d’autres moyens.
 
-2 Le
+2 Le travail supplémentaire ne peut dépasser deux heures par travail-
 
-travail supplémentaire ne peut dépasser deux heures par travailleur et par jour, sauf les jours chômés ou en cas de nécessité, ni le
+leur et par jour, sauf les jours chômés ou en cas de nécessité, ni le
 nombre d’heures suivant par année civile:
 a.
 
@@ -548,16 +547,15 @@ Pauses
 
 a.
 
-Un quart d’heure, si la journée de travail dure plus de cinq
-heures et demie;
+un quart d’heure, si la journée de travail dure plus de cinq heures et demie;
 
 b.
 
-Une demi-heure, si la journée de travail dure plus de sept heures;
+une demi-heure, si la journée de travail dure plus de sept heures;
 
 c.
 
-Une heure, si la journée de travail dure plus de neuf heures.
+une heure, si la journée de travail dure plus de neuf heures.
 
 2 Les pauses comptent comme travail lorsque le travailleur n’est pas
 
@@ -654,6 +652,12 @@ n’excède pas une heure.
 3 Le temps de repos compensatoire prévu à l’al. 2 ne doit pas être
 
 accordé lorsque:
+
+41
+42
+
+10
+
 a.
 
 la durée moyenne du travail par équipes dans l’entreprise
@@ -669,14 +673,6 @@ c.
 des temps de repos compensatoires équivalents sont accordés
 aux travailleurs dans un délai d’une année, par convention collective de travail ou par une application par analogie de dispositions de droit public.
 
-4 Les dispositions relatives au temps de repos compensatoire au sens
-
-du l’al. 3, let. c, sont soumises à l’examen de l’office fédéral, qui se
-41
-42
-
-10
-
 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
 (RO 2000 1569 1580; FF 1998 1128).
 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
@@ -687,6 +683,9 @@ Travail dans l'industrie, l'artisanat et le commerce – LF
 
 822.11
 
+4 Les dispositions relatives au temps de repos compensatoire au sens
+
+du l’al. 3, let. c, sont soumises à l’examen de l’office fédéral, qui se
 prononce sur leur équivalence avec le temps de repos compensatoire
 légal prévu à l’al. 2.
 Art. 17c43
@@ -696,7 +695,8 @@ et conseils
 1 Le travailleur qui effectue un travail de nuit pendant une longue
 
 période a droit à un examen de son état de santé, de même qu’à des
-conseils sur la façon de réduire ou de supprimer les problèmes de santé liés à son travail.
+conseils sur la façon de réduire ou de supprimer les problèmes de
+santé liés à son travail.
 2 L’ordonnance règle les modalités d’application. L’examen médical
 
 peut être déclaré obligatoire pour certaines catégories de travailleurs.
@@ -725,6 +725,24 @@ l’organisation des transports, les possibilités de se reposer et de s’alime
 2 Les autorités qui les octroient peuvent assortir les autorisations por-
 
 tant sur la durée du travail de charges appropriées.
+
+43
+44
+45
+
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
+(RO 2000 1569 1580; FF 1998 1128).
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
+(RO 2000 1569 1580; FF 1998 1128).
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
+(RO 2000 1569 1580; FF 1998 1128).
+
+11
+
+822.11
+
+Protection des travailleurs
+
 Art. 1846
 Interdiction
 de travailler
@@ -736,27 +754,6 @@ d’occuper des travailleurs. L’art. 19 est réservé.
 2 Avec l’accord des représentants des travailleurs dans l’entreprise ou,
 
 à défaut, de la majorité des travailleurs concernés, l’intervalle de
-
-43
-44
-45
-46
-
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
-(RO 2000 1569 1580; FF 1998 1128).
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
-(RO 2000 1569 1580; FF 1998 1128).
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
-(RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-
-11
-
-822.11
-
-Protection des travailleurs
-
 24 heures défini à l’al. 1 peut être avancé ou retardé d’une heure au
 plus.
 Art. 1947
@@ -773,8 +770,8 @@ mises à autorisation.
 raisons techniques ou économiques le rendent indispensable.
 3 Le travail dominical temporaire est autorisé en cas de besoin urgent
 
-dûment établi. L’employeur accorde une majoration de salaire de 50 %
-au travailleur.
+dûment établi. L’employeur accorde une majoration de salaire de
+50 % au travailleur.
 4 Le travail dominical régulier ou périodique est soumis à l’autorisa-
 
 tion de l’office fédéral, le travail dominical temporaire, à celle des
@@ -799,34 +796,32 @@ d’au moins 24 heures consécutives coïncidant avec un jour de travail.
 
 le repos compensatoire, si cette mesure s’avère nécessaire, soit pour
 empêcher la détérioration de biens, soit pour prévenir ou supprimer
-des perturbations dans l’entreprise; le repos compensatoire doit
-cependant être accordé au plus tard pendant la semaine suivante.
-Art. 20a49
-Jours fériés et
-fêtes religieuses
-
+des perturbations dans l’entreprise; le repos compensatoire doit cependant être accordé au plus tard pendant la semaine suivante.
+46
 47
 48
-49
 
 12
 
-1 Le jour de la fête nationale est assimilé au dimanche. Les cantons
-
-peuvent assimiler au dimanche huit autres jours fériés par an au plus et
-les fixer différemment selon les régions.
-
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
 1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
 1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
-(RO 2000 1569 1580; FF 1998 1128).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
 
 Travail dans l'industrie, l'artisanat et le commerce – LF
 
 822.11
 
+Art. 20a49
+Jours fériés et
+fêtes religieuses
+
+1 Le jour de la fête nationale est assimilé au dimanche. Les cantons
+
+peuvent assimiler au dimanche huit autres jours fériés par an au plus et
+les fixer différemment selon les régions.
 2 Le travailleur est autorisé à interrompre son travail à l’occasion de
 
 fêtes religieuses autres que celles qui sont assimilées à des jours fériés
@@ -842,12 +837,12 @@ congé hebdomadaire
 1 Lorsque le travail hebdomadaire est réparti sur plus de cinq jours,
 
 l’employeur est tenu de donner au travailleur une demi-journée de
-congé par semaine, sauf dans les semailles comprenant un jour chômé.
+congé par semaine, sauf dans les semaines comprenant un jour chômé.
 2 L’employeur peut, avec l’accord du travailleur, donner en une seule
 
-fois, pour quatre semaines au plus, les demi-journées de congé hebdomadaire, à condition que la durée moyenne du travail hebdomadaire ne
-dépasse pas le maximum légal.
-3 L’article 20, al. 3, est applicable par analogie.50
+fois, pour quatre semaines au plus, les demi-journées de congé hebdomadaire, à condition que la durée moyenne du travail hebdomadaire
+ne dépasse pas le maximum légal.
+3 L’art. 20, al. 3, est applicable par analogie.50
 
 Art. 2251
 Interdiction de
@@ -856,9 +851,25 @@ temps de repos
 par d’autres
 prestations
 
-Dans la mesure où la loi prescrit des temps de repos, ceux-ci ne
-doivent pas être remplacés par des prestations en argent ou d’autres
+49
+50
+51
+
+Dans la mesure où la loi prescrit des temps de repos, ceux-ci ne doivent pas être remplacés par des prestations en argent ou d’autres
 avantages, sauf à la cessation des rapports de travail.
+
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
+(RO 2000 1569 1580; FF 1998 1128).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+
+13
+
+822.11
+
+Protection des travailleurs
 
 3. Travail continu52
 Art. 2353
@@ -869,29 +880,6 @@ Travail continu
 2 Le travail continu régulier ou périodique est autorisé lorsque des rai-
 
 sons techniques ou économiques le rendent indispensable.
-
-50
-51
-52
-53
-54
-
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur du titre selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Abrogé par le ch. I de la LF du 20 mars 1998 (RO 2000 1569; FF 1998 1128).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-
-13
-
-822.11
-
-Protection des travailleurs
-
 3 Le travail continu temporaire est autorisé en cas de besoin urgent
 
 dûment établi.
@@ -915,14 +903,37 @@ Art. 2556
 Alternance des
 équipes
 
-1 Le temps de travail doit être organisé de telle sorte qu’aucun tra-
+1 Le temps de travail doit être organisé de telle sorte qu’aucun travail-
 
-vailleur ne soit occupé plus de six semaines consécutives dans la
-même équipe.
+leur ne soit occupé plus de six semaines consécutives dans la même
+équipe.
 2 En cas de travail de jour ou du soir à deux équipes, le travailleur doit
 
 participer dans une proportion égale aux deux équipes et, en cas de
 travail de nuit, au travail de jour ou du soir et au travail de nuit.
+
+52
+53
+54
+55
+56
+
+14
+
+Nouvelle teneur du titre selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+Abrogé par le ch. I de la LF du 20 mars 1998 (RO 2000 1569; FF 1998 1128).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+Anciennement avant l’art. 26. Nouvelle teneur selon le ch. I de la LF du 20 mars 1998,
+en vigueur depuis le 1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+
+Travail dans l'industrie, l'artisanat et le commerce – LF
+
+822.11
+
 3 Avec l’accord des travailleurs concernés et pour autant que les char-
 
 ges et conditions fixées dans l’ordonnance soient observées, la période
@@ -932,29 +943,11 @@ Autres
 dispositions
 protectrices
 
-55
-56
-57
-
-14
-
 1 Pour protéger les travailleurs, d’autres dispositions sur le travail sup-
 
 plémentaire, sur le travail de nuit, sur le travail dominical, sur le travail par équipes et sur le travail continu peuvent être édictées par voie
 d’ordonnance, dans les limites de la durée maximale de la semaine de
 travail.57
-
-Anciennement avant l’art. 26. Nouvelle teneur selon le ch. I de la LF du 20 mars 1998,
-en vigueur depuis le 1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-
-Travail dans l'industrie, l'artisanat et le commerce – LF
-
-822.11
-
 2 Pour certaines catégories d’entreprises ou de travailleurs, la durée
 
 maximum de la semaine de travail peut, par ordonnance, être réduite
@@ -975,66 +968,37 @@ soumises par voie d’ordonnance à des dispositions spéciales remplaçant en t
 
 1bis Les petites entreprises artisanales, en particulier, sont exemptées
 de l’autorisation obligatoire pour le travail de nuit ou le travail dominical, lorsque celui-ci est inhérent à leur activité.59
+1ter Les magasins et entreprises de services situés dans les aéroports et
+
+dans les gares à forte fréquentation considérées comme des centres de
+transports publics peuvent occuper des travailleurs le dimanche.60
 2 De telles dispositions peuvent être édictées notamment pour:
 
+57
 58
 59
+60
 
 a.
 
-Les établissements d’éducation ou d’enseignement, les œuvres
+les établissements d’éducation ou d’enseignement, les œuvres
 sociales, les cliniques et hôpitaux, les cabinets médicaux ainsi
 que les pharmacies;
 
 b.
 
-Les hôtels, les restaurants, les cafés, les entreprises de spectacle ainsi que les entreprises qui ravitaillent les hôtels, restaurants et cafés à l’occasion de manifestations spéciales;
+les hôtels, les restaurants, les cafés, les entreprises de spectacle
+ainsi que les entreprises qui ravitaillent les hôtels, restaurants
+et cafés à l’occasion de manifestations spéciales;
 
-c.
-
-Les entreprises qui satisfont aux besoins du tourisme ou de la
-population agricole;
-
-d.
-
-Les entreprises qui assurent le ravitaillement en biens facilement périssables;
-
-e.
-
-Les entreprises qui traitent des produits agricoles, ainsi que les
-entreprises horticoles non visées par l’art. 2, al. 1, let. e;
-
-f.
-
-Les entreprises sylvicoles;
-
-g.
-
-Les entreprises qui assurent le ravitaillement en énergie électrique, gaz ou eau;
-
-h.
-
-Les entreprises qui approvisionnent des véhicules en carburant
-ou bien les entretiennent et les réparent;
-
-i.
-
-Les rédactions de journaux et périodiques;
-
-k.
-
-Le personnel au sol des transports aériens;
-
-l.
-
-Les travailleurs occupés sur des chantiers ou des carrières qui,
-en raison de leur situation géographique ou des conditions
-climatiques ou techniques particulières, demandent une réglementation spéciale de la durée du travail;
-
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
 1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
 Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
 (RO 2000 1569 1580; FF 1998 1128).
+Introduit par le ch. I de la LF du 8 oct. 2004, en vigueur depuis le 1er avril 2006
+(RO 2006 961 962; FF 2004 1485 1493).
 
 15
 
@@ -1042,7 +1006,48 @@ Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 
 
 Protection des travailleurs
 
-m. Les personnes dont le temps de travail comprend dans une
+c.
+
+les entreprises qui satisfont aux besoins du tourisme ou de la
+population agricole;
+
+d.
+
+les entreprises qui assurent le ravitaillement en biens facilement périssables;
+
+e.
+
+les entreprises qui traitent des produits agricoles, ainsi que les
+entreprises horticoles non visées par l’art. 2, al. 1, let. e;
+
+f.
+
+les entreprises sylvicoles;
+
+g.
+
+les entreprises qui assurent le ravitaillement en énergie électrique, gaz ou eau;
+
+h.
+
+les entreprises qui approvisionnent des véhicules en carburant
+ou bien les entretiennent et les réparent;
+
+i.
+
+les rédactions de journaux et périodiques;
+
+k.
+
+le personnel au sol des transports aériens;
+
+l.
+
+les travailleurs occupés sur des chantiers ou des carrières qui,
+en raison de leur situation géographique ou des conditions
+climatiques ou techniques particulières, demandent une réglementation spéciale de la durée du travail;
+
+m. les personnes dont le temps de travail comprend dans une
 large mesure une simple présence, ou les personnes dont l’activité entraîne de fréquents voyages ou déplacements.
 Art. 28
 Légères
@@ -1054,15 +1059,30 @@ loi et de l’ordonnance, lorsque l’application de ces prescriptions
 entraînerait des difficultés extraordinaires et que la majorité des travailleurs intéressés ou leurs représentants dans l’entreprise consentent
 à ces dérogations.
 
-IV. Dispositions spéciales de protection60
-1. Jeunes travailleurs61
+IV. Dispositions spéciales de protection61
+1. Jeunes travailleurs62
 Art. 29
 Prescriptions
 générales
 
+61
+62
+
+16
+
 1 Sont réputés jeunes gens les travailleurs des deux sexes âgés de
 
 moins de 19 ans révolus et les apprentis jusqu’à l’âge de 20 ans révolus.
+
+Nouvelle teneur du titre selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+Nouvelle teneur du titre selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+
+Travail dans l'industrie, l'artisanat et le commerce – LF
+
+822.11
+
 2 L’employeur doit avoir les égards voulus pour la santé des jeunes
 
 gens et veiller à la sauvegarde de la moralité. Il doit veiller notamment
@@ -1087,27 +1107,13 @@ détermine dans quelles catégories d’entreprise ou
 d’emplois et à quelles conditions:
 a.
 
-60
-61
-
-16
-
 les jeunes gens de plus de treize ans peuvent être chargés de
 faire des courses et d’effectuer des travaux légers;
 
-Nouvelle teneur du titre selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur du titre selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-
-Travail dans l'industrie, l'artisanat et le commerce – LF
-
 b.
 
-822.11
-
 les jeunes gens de moins de quinze ans peuvent être affectés à
-un travail dans le cadre de manifestations culturelles, artistiques ou sportives ainsi que dans la publicité.62
+un travail dans le cadre de manifestations culturelles, artistiques ou sportives ainsi que dans la publicité.63
 
 3 Les cantons où la scolarité obligatoire s’achève avant l’âge de 15 ans
 
@@ -1122,21 +1128,37 @@ et du repos
 celle des autres travailleurs de la même entreprise ou, à défaut d’autres
 travailleurs, la durée admise par l’usage local, et elle n’excédera pas
 neuf heures. Cette durée comprend le travail supplémentaire et le
-temps consacré pendant les heures de travail aux cours obligatoires.63
+temps consacré pendant les heures de travail aux cours obligatoires.64
 2 Le travail de jour des jeunes gens, pauses incluses, doit être compris
 
 dans un espace de douze heures. Les jeunes travailleurs de moins de
 seize ans révolus ne peuvent être occupés que jusqu’à 20 heures et
-ceux de plus de seize ans, jusqu’à 22 heures. Sont réservées les dispositions dérogatoires sur l’emploi de jeunes gens prévues à l’art. 30,
-al. 2.64
-3 Il est interdit d’affecter à un travail supplémentaire les jeunes gens de
+ceux de plus de seize ans, jusqu’à 22 heures. Sont réservées les dispo-
 
-moins de seize ans révolus.65
+63
+64
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+Nouvelle teneur de la phrase selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+
+17
+
+822.11
+
+Protection des travailleurs
+
+sitions dérogatoires sur l’emploi de jeunes gens prévues à l’art. 30,
+al. 2.65
+3 Il est interdit d’affecter à un travail supplémentaire les jeunes gens
+
+de moins de seize ans révolus.66
 4 L’employeur n’est autorisé à occuper des jeunes travailleurs ni la
 
 nuit, ni le dimanche. Des dérogations peuvent être prévues par voie
 d’ordonnance, notamment au profit de la formation professionnelle
-ainsi que pour les cas prévus à l’art. 30, al. 2.66
+ainsi que pour les cas prévus à l’art. 30, al. 2.67
 Art. 32
 Autres soins
 incombant à
@@ -1152,33 +1174,9 @@ instructions, il doit prendre les mesures qui s’imposent.
 le jeune travailleur vit dans le ménage de l’employeur,
 celui-ci doit lui donner une nourriture suffisante et adaptée à son âge,
 et le loger conformément aux exigences de l’hygiène et de la moralité.
+Art. 33 et 3468
 
-62
-63
-64
-65
-66
-
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur de la phrase selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-
-17
-
-822.11
-
-Protection des travailleurs
-
-Art. 33 et 3467
-
-2.68 Femmes enceintes et mères qui allaitent69
+2.69 Femmes enceintes et mères qui allaitent70
 Art. 35
 Protection de la
 santé durant la
@@ -1195,6 +1193,31 @@ ou dangereux, ou l’assortir de conditions particulières.
 3 Les femmes enceintes et les mères qui allaitent qui ne peuvent être
 
 occupées à certains travaux en vertu de l’al. 2 ont droit à 80 % de leur
+
+65
+66
+67
+68
+69
+70
+
+18
+
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+Abrogés par le ch. I de la LF du 20 mars 1998 (RO 2000 1569; FF 1998 1128).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+Anciennement avant l’art. 33.
+
+Travail dans l'industrie, l'artisanat et le commerce – LF
+
+822.11
+
 salaire, y compris une indemnité équitable pour la perte du salaire en
 nature, lorsqu’aucun travail équivalent ne peut leur être proposé.
 Art. 35a
@@ -1223,27 +1246,10 @@ paiement du
 salaire durant
 la maternité
 
-67
-68
-69
-
-18
-
 1 Chaque fois que cela est réalisable, l’employeur est tenu de proposer
 
-aux femmes enceintes qui accomplissent un travail entre 20 heures et 6
-heures un travail équivalent entre 6 heures et 20 heures. Cette obli-
-
-Abrogés par le ch. I de la LF du 20 mars 1998 (RO 2000 1569; FF 1998 1128).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Anciennement avant l’art. 33.
-
-Travail dans l'industrie, l'artisanat et le commerce – LF
-
-822.11
-
-gation vaut également pour la période entre la huitième et la seizième
+aux femmes enceintes qui accomplissent un travail entre 20 heures et
+6 heures un travail équivalent entre 6 heures et 20 heures. Cette obligation vaut également pour la période entre la huitième et la seizième
 semaine après l’accouchement.
 2 Lorsqu’aucun travail équivalent ne peut leur être proposé, les fem-
 
@@ -1251,14 +1257,29 @@ mes occupées entre 20 heures et 6 heures pendant les périodes fixées à
 l’al. 1 ont droit à 80 % de leur salaire calculé sans d’éventuelles majorations pour le travail de nuit, y compris une indemnité équitable pour
 la perte du salaire en nature.
 
-3. Travailleurs ayant des responsabilités familiales70
-Art. 3671
+3. Travailleurs ayant des responsabilités familiales71
+Art. 3672
 1 Lorsqu’il fixe les heures de travail et de repos, l’employeur doit tenir
 
 compte notamment des responsabilités familiales des travailleurs. Sont
 réputées responsabilités familiales l’éducation des enfants jusqu’à
 l’âge de quinze ans ainsi que la prise en charge de membres de la
 parenté ou de proches exigeant des soins.
+
+71
+72
+
+Titre introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
+(RO 2000 1569 1580; FF 1998 1128).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
+
+19
+
+822.11
+
+Protection des travailleurs
+
 2 Ces travailleurs ne peuvent être affectés à un travail supplémentaire
 
 sans leur consentement. A leur demande, une pause de midi d’au
@@ -1269,27 +1290,10 @@ congé aux travailleurs ayant des responsabilités familiales, pour le
 temps nécessaire à la garde d’un enfant malade, jusqu’à concurrence
 de trois jours.
 
-4.72 Autres catégories de travailleurs
+4.73 Autres catégories de travailleurs
 Art. 36a
 L’ordonnance peut interdire, pour des raisons de santé, l’occupation
 d’autres catégories de travailleurs à des travaux pénibles ou dangereux, ou la faire dépendre de conditions particulières.
-
-70
-71
-72
-
-Titre introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
-(RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
-(RO 2000 1569 1580; FF 1998 1128).
-
-19
-
-822.11
-
-Protection des travailleurs
 
 V. Règlement d’entreprise
 Art. 37
@@ -1310,46 +1314,23 @@ présent chapitre, établir volontairement un règlement d’entreprise.
 
 une délégation librement élue par les travailleurs, soit l’établir seul
 après avoir entendu les travailleurs.
-Art. 3873
+Art. 3874
 Contenu
 
 1 Le règlement d’entreprise doit contenir des dispositions sur la pro-
 
-tection de la santé et la prévention des accidents et, en tant qu’il est nécessaire, sur l’ordre intérieur et le comportement des travailleurs dans
-l’entreprise; des sanctions disciplinaires ne peuvent être infligées
+tection de la santé et la prévention des accidents et, en tant qu’il est
+nécessaire, sur l’ordre intérieur et le comportement des travailleurs
+dans l’entreprise; des sanctions disciplinaires ne peuvent être infligées
 qu’au cas et dans la mesure où le règlement d’entreprise le prévoit
 d’une manière convenable.
-2 Le règlement d’entreprise établi par convention peut aussi contenir
-
-d’autres dispositions concernant les rapports entre l’employeur et les
-travailleurs, pour autant que de telles dispositions ne portent pas sur
-des questions usuellement réglées dans la branche par convention collective ou autre accord collectif.
-3 Le contenu du règlement d’entreprise ne doit pas être contraire au
-
-droit impératif ni aux conventions collectives de travail qui lient l’employeur.
-Art. 39
-Contrôle,
-effets74
-
 73
-
 74
-
-75
 
 20
 
-1 Le règlement d’entreprise doit être soumis à l’autorité cantonale;
-
-lorsque l’autorité constate que les prescriptions du règlement d’entreprise ne sont pas compatibles avec la présente loi, la procédure prévue
-à l’art. 51 est applicable.75
-
-Nouvelle teneur selon le ch. II art. 5 de la LF du 25 juin 1971 revisant les titres X et Xbis
-du CO (contrat de travail), en vigueur depuis le 1er janv. 1972 (RS 220 in fine, disp. fin. et
-trans. tit. X).
-Nouvelle teneur selon le ch. II art. 5 de la LF du 25 juin 1971 revisant les titres X et Xbis
-du CO (contrat de travail), en vigueur depuis le 1er janv. 1972 (RS 220 in fine, disp. fin. et
-trans. tit. X).
+Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000
+(RO 2000 1569 1580; FF 1998 1128).
 Nouvelle teneur selon le ch. II art. 5 de la LF du 25 juin 1971 revisant les titres X et Xbis
 du CO (contrat de travail), en vigueur depuis le 1er janv. 1972 (RS 220 in fine, disp. fin. et
 trans. tit. X).
@@ -1358,6 +1339,23 @@ Travail dans l'industrie, l'artisanat et le commerce – LF
 
 822.11
 
+2 Le règlement d’entreprise établi par convention peut aussi contenir
+
+d’autres dispositions concernant les rapports entre l’employeur et les
+travailleurs, pour autant que de telles dispositions ne portent pas sur
+des questions usuellement réglées dans la branche par convention
+collective ou autre accord collectif.
+3 Le contenu du règlement d’entreprise ne doit pas être contraire au
+
+droit impératif ni aux conventions collectives de travail qui lient l’employeur.
+Art. 39
+Contrôle,
+effets75
+
+1 Le règlement d’entreprise doit être soumis à l’autorité cantonale;
+
+lorsque l’autorité constate que les prescriptions du règlement d’entreprise ne sont pas compatibles avec la présente loi, la procédure prévue
+à l’art. 51 est applicable.76
 2 Le règlement lie l’employeur et les travailleurs dès qu’il a été rendu
 
 public dans l’entreprise.
@@ -1369,20 +1367,39 @@ Art. 40
 
 a.
 
-Des dispositions par ordonnance dans les cas expressément
+des dispositions par ordonnance dans les cas expressément
 prévus par la loi;
 
 b.
 
-Des dispositions d’exécution destinées à préciser des prescriptions de la loi;
+des dispositions d’exécution destinées à préciser des prescriptions de la loi;
 
 c.
 
-Des dispositions administratives à l’intention des autorités
+des dispositions administratives à l’intention des autorités
 d’exécution et des autorités de surveillance.
 
-2 Avant d’édicter les dispositions prévues à l’al. 1, let. a et b, le
+2 Avant
+
+d’édicter les dispositions prévues à l’al. 1, let. a et b, le
 Conseil fédéral consultera les cantons, la Commission fédérale du travail et les organisations économiques intéressées.
+
+75
+
+76
+
+Nouvelle teneur selon le ch. II art. 5 de la LF du 25 juin 1971 revisant les titres X et Xbis
+du CO (contrat de travail), en vigueur depuis le 1er janv. 1972 (RS 220 in fine, disp. fin. et
+trans. tit. X).
+Nouvelle teneur selon le ch. II art. 5 de la LF du 25 juin 1971 revisant les titres X et Xbis
+du CO (contrat de travail), en vigueur depuis le 1er janv. 1972 (RS 220 in fine, disp. fin. et
+trans. tit. X).
+
+21
+
+822.11
+
+Protection des travailleurs
 
 2. Attributions et organisation des autorités
 Art. 41
@@ -1409,17 +1426,10 @@ loi et des ordonnances par les cantons. Elle peut donner des instructions aux au
 place expressément dans sa compétence, et elle assume l’exécution de
 la loi et des ordonnances dans les entreprises fédérales selon l’art. 2,
 al. 2.
-
-21
-
-822.11
-
-Protection des travailleurs
-
 3 L’office fédéral exerce les attributions de la Confédération selon les
 
 al. 1 et 2, en tant qu’elles ne sont pas confiées expressément au
-Conseil fédéral ou au Département fédéral de l’économie76.
+Conseil fédéral ou au Département fédéral de l’économie77.
 4 Dans l’exercice de ses attributions, l’office fédéral recourt aux Ins-
 
 pections fédérales du travail et au service médical du travail. Il peut en
@@ -1435,7 +1445,19 @@ posée de représentants des cantons, d’hommes de science et de représentants
 
 rales sur des questions de législation et d’exécution. Elle peut faire des
 suggestions de son propre chef.
-Art. 4477
+
+77
+
+22
+
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
+cette modification dans tout le présent texte.
+
+Travail dans l'industrie, l'artisanat et le commerce – LF
+
+822.11
+
+Art. 4478
 Obligation de
 garder le secret
 
@@ -1451,39 +1473,16 @@ renseignements qui leur sont nécessaires et s’accordent mutuellement
 le droit de consulter les documents officiels. Les faits signalés ou
 constatés en application de la présente disposition sont tenus secrets au
 sens de l’al. 1.
-Art. 44a78
+Art. 44a79
 1 L’office fédéral et les autorités cantonales compétentes en la matière
 
 peuvent, sur demande écrite et motivée, communiquer des données:
 a.
 
-76
-77
-
-78
-
-79
-
-22
-
 aux autorités chargées de la surveillance et de l’exécution des
 dispositions sur la sécurité au travail, fixées par la loi fédérale
-du 20 mars 1981 sur l’assurance-accidents79, pour autant que
+du 20 mars 1981 sur l’assurance-accidents80, pour autant que
 l’accomplissement de leurs tâches l’exige;
-
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation
-de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381)
-Introduit par le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-RS 832.20
-
-Travail dans l'industrie, l'artisanat et le commerce – LF
-
-822.11
 
 b.
 
@@ -1510,10 +1509,31 @@ motivée, à d’autres autorités de la Confédération, des cantons ou des
 communes ou à des tiers, pour autant que les personnes concernées y
 aient en l’espèce consenti par écrit ou que les circonstances permettent
 de présumer un tel consentement.
-3 La communication de données est autorisée à titre exceptionnel lors-
+3 La
 
-qu’il s’agit d’écarter un danger pour la vie ou la santé des travailleurs
-ou de tiers.
+communication de données est autorisée à titre exceptionnel
+lorsqu’il s’agit d’écarter un danger pour la vie ou la santé des travailleurs ou de tiers.
+
+78
+
+79
+
+80
+
+Nouvelle teneur selon le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation
+de bases légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381)
+Introduit par le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+RS 832.20
+
+23
+
+822.11
+
+Protection des travailleurs
+
 4 La communication de données rendues anonymes, notamment à des
 
 fins de planification, de statistique ou de recherche, n’est pas subordonnée au consentement des personnes concernées.
@@ -1522,7 +1542,7 @@ fins de planification, de statistique ou de recherche, n’est pas subordonnée 
 non sensibles à des autorités ou à des institutions, pour autant que ces
 données soient nécessaires à l’accomplissement de leurs tâches légales. Il peut prévoir de leur accorder cet accès par une procédure
 d’appel.
-Art. 44b80
+Art. 44b81
 1 Les cantons et l’office fédéral gèrent des systèmes d’information ou
 
 de documentation afin d’accomplir les tâches prévues par la présente
@@ -1543,21 +1563,7 @@ la présente loi.
 
 3 Le Conseil fédéral fixe les catégories de données à saisir, la durée de
 
-leur conservation, l’accès aux données et les autorisations de traite-
-
-80
-
-Introduit par le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-
-23
-
-822.11
-
-Protection des travailleurs
-
-ment. Il règle la collaboration avec les organes concernés, l’échange
+leur conservation, l’accès aux données et les autorisations de traitement. Il règle la collaboration avec les organes concernés, l’échange
 de données et la sécurité des données.
 
 3. Obligations des employeurs et des travailleurs
@@ -1568,18 +1574,36 @@ renseigner
 1 L’employeur, les travailleurs qu’il emploie et les personnes qu’il
 
 charge de tâches prévues par la présente loi sont tenus de donner aux
-autorités d’exécution et de surveillance tous les renseignements nécessaires à l’accomplissement de leurs tâches81.
+autorités d’exécution et de surveillance tous les renseignements nécessaires à l’accomplissement de leurs tâches82.
 2 L’employeur est tenu de permettre aux organes d’exécution et de
 
 surveillance de pénétrer dans l’entreprise, d’y faire des enquêtes et
 d’emporter des objets et des matériaux aux fins d’examen.
-Art. 4682
+
+81
+
+82
+
+24
+
+Introduit par le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
+légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+Nouvelle teneur selon le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation
+de bases légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+
+Travail dans l'industrie, l'artisanat et le commerce – LF
+
+822.11
+
+Art. 4683
 Registres
 ou autres pièces
 
 L’employeur tient à la disposition des autorités d’exécution et de surveillance les registres ou autres pièces contenant les informations
 nécessaires à l’exécution de la présente loi et de ses ordonnances. Pour
-le surplus, la loi fédérale du 19 juin 1992 sur la protection des données83 est applicable.
+le surplus, la loi fédérale du 19 juin 1992 sur la protection des données84 est applicable.
 
 Affichage
 de l’horaire
@@ -1589,7 +1613,7 @@ dérogation
 
 1 L’employeur doit porter à la connaissance des travailleurs, par voie
 
-Art. 4784
+Art. 4785
 d’affichage ou par tout autre moyen approprié:
 a.
 
@@ -1604,31 +1628,8 @@ autorisations de travail.
 
 détermine les horaires de travail qui doivent être
 communiqués à l’autorité cantonale.
+Art. 4886
 
-81
-
-82
-
-83
-84
-
-24
-
-Nouvelle teneur selon le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation
-de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-Nouvelle teneur selon le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation
-de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
-RS 235.1
-Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
-1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-
-Travail dans l'industrie, l'artisanat et le commerce – LF
-
-822.11
-
-Art. 4885
 Information et
 consultation
 
@@ -1649,45 +1650,31 @@ les mesures prévues à l’art. 17e concernant le travail de nuit.
 
 2 Le droit d’être consulté comprend le droit d’être entendu sur ces
 
-affaires et d’en débattre avant que l’employeur ne prenne une décision,
-ainsi que le droit d’obtenir communication des motifs de la décision
-prise lorsque les objections soulevées par les travailleurs ou leurs représentants dans l’entreprise n’ont pas été prises en considération, ou
-qu’elles ne l’ont été que partiellement.
+affaires et d’en débattre avant que l’employeur ne prenne une décision, ainsi que le droit d’obtenir communication des motifs de la décision prise lorsque les objections soulevées par les travailleurs ou leurs
+représentants dans l’entreprise n’ont pas été prises en considération,
+ou qu’elles ne l’ont été que partiellement.
 Art. 49
 Demandes
 de permis
 
-1 Pour obtenir un permis prévu par la loi, l’employeur présentera à
+83
 
-temps une requête motivée et accompagnée des pièces nécessaires.
-2 Si, pour cause d’urgence, l’employeur ne peut demander à temps un
-
-permis concernant la durée du travail, il le fera aussitôt que possible en
-indiquant la cause du retard. Dans les cas imprévisibles et de minime
-importance, il peut se dispenser de demander un permis après coup.
-3 Pour la délivrance des permis concernant la durée du travail, il ne
-
-peut être perçu qu’un modique émolument de chancellerie.86
-
-4. Décisions administratives et mesures administratives
-Art. 50
-Décisions
-administratives
-
+84
 85
 86
 
-1 Les décisions fondées sur la loi ou sur une ordonnance doivent être
+1 Pour obtenir un permis prévu par la loi, l’employeur présentera à
 
-communiquées par écrit. Lorsqu’il s’agit d’un refus total ou partiel de
-donner suite à une requête, elles doivent être motivées et mentionner
-le droit, le délai et l’autorité de recours.
+temps une requête motivée et accompagnée des pièces nécessaires.
 
+Nouvelle teneur selon le ch.VII 3 de la LF du 24 mars 2000 sur la création et l’adaptation
+de bases légales concernant le traitement de données personnelles, en vigueur depuis le
+1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+RS 235.1
 Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
 1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
-Nouvelle teneur selon le ch. II art. 5 de la LF du 25 juin 1971 revisant les titres X et Xbis
-du CO (contrat de travail), en vigueur depuis le 1er janv. 1972 (RS 220 in fine, disp. fin. et
-trans. tit. X).
+Nouvelle teneur selon le ch. I de la LF du 20 mars 1998, en vigueur depuis le
+1er août 2000 (RO 2000 1569 1580; FF 1998 1128).
 
 25
 
@@ -1695,6 +1682,25 @@ trans. tit. X).
 
 Protection des travailleurs
 
+2 Si, pour cause d’urgence, l’employeur ne peut demander à temps un
+
+permis concernant la durée du travail, il le fera aussitôt que possible
+en indiquant la cause du retard. Dans les cas imprévisibles et de minime importance, il peut se dispenser de demander un permis après
+coup.
+3 Pour la délivrance des permis concernant la durée du travail, il ne
+
+peut être perçu qu’un modique émolument de chancellerie.87
+
+4. Décisions administratives et mesures administratives
+Art. 50
+Décisions
+administratives
+
+1 Les décisions fondées sur la loi ou sur une ordonnance doivent être
+
+communiquées par écrit. Lorsqu’il s’agit d’un refus total ou partiel de
+donner suite à une requête, elles doivent être motivées et mentionner
+le droit, le délai et l’autorité de recours.
 2 Les décisions peuvent être modifiées ou rapportées en tout temps si
 
 les faits qui les ont motivées viennent à se modifier.
@@ -1711,12 +1717,11 @@ médical du travail signale l’infraction au contrevenant et l’invite à resp
 2 Si le contrevenant ne donne pas suite à cette intervention, l’autorité
 
 cantonale prend la décision voulue, sous menace de la peine prévue à
-l’art. 292 du code pénal suisse87.
-3 Lorsqu’une infraction selon l’al. 1 constitue en même temps une vio-
+l’art. 292 du code pénal suisse88.
+3 Lorsqu’une infraction selon l’al. 1 constitue en même temps une
 
-lation d’une convention collective de travail, l’autorité cantonale peut
-tenir compte, d’une manière appropriée, des mesures que les parties
-contractantes ont prises pour faire respecter la convention.
+violation d’une convention collective de travail, l’autorité cantonale
+peut tenir compte, d’une manière appropriée, des mesures que les parties contractantes ont prises pour faire respecter la convention.
 Art. 52
 Mesures de
 contrainte
@@ -1727,9 +1732,24 @@ administrative
 observée, l’autorité cantonale prend les mesures nécessaires pour rétablir l’ordre légal.
 2 Lorsque l’inobservation d’une décision selon l’art. 51, al. 2, met
 
-sérieusement en danger la vie ou la santé de travailleurs ou le voisinage de l’entreprise, l’autorité cantonale peut, après sommation
-écrite, s’opposer à l’utilisation de locaux ou d’installations, et, dans les
-cas particulièrement graves, fermer l’entreprise pour une période déterminée.
+sérieusement en danger la vie ou la santé de travailleurs ou le voisi87
+
+88
+
+26
+
+Nouvelle teneur selon le ch. II art. 5 de la LF du 25 juin 1971 revisant les titres X et Xbis
+du CO (contrat de travail), en vigueur depuis le 1er janv. 1972 (RS 220 in fine, disp. fin. et
+trans. tit. X).
+RS 311.0
+
+Travail dans l'industrie, l'artisanat et le commerce – LF
+
+822.11
+
+nage de l’entreprise, l’autorité cantonale peut, après sommation écrite,
+s’opposer à l’utilisation de locaux ou d’installations, et, dans les cas
+particulièrement graves, fermer l’entreprise pour une période déterminée.
 Art. 53
 Retrait et refus
 de permis concernant la durée
@@ -1749,26 +1769,14 @@ Dénonciations
 
 1 L’autorité compétente est tenue d’examiner les dénonciations pour
 
-inobservation de la loi, d’une ordonnance ou d’une décision, et, lors-
-
-87
-
-26
-
-RS 311.0
-
-Travail dans l'industrie, l'artisanat et le commerce – LF
-
-822.11
-
-qu’une dénonciation se révèle fondée, de procéder conformément aux
+inobservation de la loi, d’une ordonnance ou d’une décision, et, lorsqu’une dénonciation se révèle fondée, de procéder conformément aux
 art. 51 à 53.
 2 Si, en cas de dénonciation, l’autorité n’intervient pas ou ne prend que
 
 des mesures insuffisantes, l’autorité supérieure peut être saisie.
 
 5. Juridiction administrative
-Art. 5588
+Art. 5589
 Décisions de
 l’office fédéral
 prises en première instance
@@ -1791,9 +1799,21 @@ cantonale de recours.
 2 La décision doit être motivée et communiquée par écrit, avec indica-
 
 tion de la voie et du délai de recours, au recourant et à l’autorité dont
+
+89
+
+Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+
+27
+
+822.11
+
+Protection des travailleurs
+
 le prononcé a été attaqué. Pour le surplus, la procédure est rédigée par
 le droit cantonal.
-Art. 5789
+Art. 5790
 Recours contre
 les décisions
 cantonales de
@@ -1812,31 +1832,13 @@ recours
 1 Ont qualité pour recourir les employeurs et travailleurs intéressés et
 
 leurs associations, ainsi que toute personne qui justifie d’un intérêt
-direct.90
+direct.91
 2 Dans les cas prévus aux art. 55, al. 1, et 57, al. 1, le recours a effet
 
 suspensif.
 
-88
-89
-90
-
-Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Actuellement, la qualité pour recourir est déterminée, en procédure administrative,
-à l’art. 48 PA (RS 172.021) et, dans la procédure devant le TF, à l’art. 103 OJ, dans la
-teneur du 20 déc. 1968 (RS 173.110).
-
-27
-
-822.11
-
-Protection des travailleurs
-
 6. Dispositions pénales
-Art. 5991
+Art. 5992
 Responsabilité
 pénale de
 l’employeur
@@ -1845,33 +1847,56 @@ l’employeur
 
 a.
 
-La protection de la santé et l’approbation des plans, qu’il
-agisse intentionnellement ou par négligence;
+la protection de la santé et l’approbation des plans, qu’il agisse
+intentionnellement ou par négligence;
 
 b.
 
-La durée du travail ou du repos, s’il agit intentionnellement;
+la durée du travail ou du repos, s’il agit intentionnellement;
 
 c.
 
-La protection spéciale des jeunes gens ou des femmes, qu’il
+la protection spéciale des jeunes gens ou des femmes, qu’il
 agisse intentionnellement ou par négligence.
 
-2 L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal adminis-
+2 L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal admi-
 
-tratif92 est applicable.
-Art. 6093
+nistratif93 est applicable.
+Art. 6094
 Responsabilité
 pénale du
 travailleur
 
+90
+91
+
+92
+93
+94
+
+28
+
 1 Est punissable le travailleur qui enfreint intentionnellement les pres-
 
 criptions sur la protection de la santé.
+
+Nouvelle teneur selon le ch. 33 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+Actuellement, la qualité pour recourir est déterminée, en procédure administrative,
+à l’art. 48 PA (RS 172.021) et, dans la procédure devant le TF, à l’art. 103 OJ, dans la
+teneur du 20 déc. 1968 (RS 173.110).
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1 al. 1).
+RS 313.0
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1 al. 1).
+
+Travail dans l'industrie, l'artisanat et le commerce – LF
+
+822.11
+
 2 L’infraction par négligence est également punissable si elle met gra-
 
 vement en danger d’autres personnes.
-Art. 6194
+Art. 6195
 1 L’employeur est passible de l’emprisonnement pour six mois au plus
 
 ou d’une amende.
@@ -1881,75 +1906,42 @@ Art. 62
 Code pénal et
 poursuite pénale
 
-91
-92
-93
-94
-95
-
-28
-
-1 Les dispositions spéciales du code pénal suisse95 sont réservées.
+1 Les dispositions spéciales du code pénal suisse96 sont réservées.
 2 La poursuite pénale incombe aux cantons.
-
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1er al. 1).
-RS 313.0
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1er al. 1).
-Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1er al. 1).
-RS 311.0
-
-Travail dans l'industrie, l'artisanat et le commerce – LF
-
-822.11
 
 VII. Dispositions modifiant des lois fédérales
 Art. 63
 Loi sur la poursuite pour dettes
 et la faillite
 
-La loi fédérale du 11 avril 188996 sur la poursuite pour dettes et la faillite est modifiée comme il suit:
+La loi fédérale du 11 avril 188997 sur la poursuite pour dettes et la faillite est modifiée comme il suit:
 Art. 219, al. 4, première classe
 ...
-Art. 6497
+Art. 6498
 
 Loi sur la
 participation
 
-La loi du 17 décembre 1993 sur la participation98 est modifiée comme
+La loi du 17 décembre 1993 sur la participation99 est modifiée comme
 suit:
 Art. 10, let. a
 ...
-Art. 65
 
-Loi sur l’assurance en cas de
-maladie et
-d’accidents
-
-La loi fédérale du 13 juin 191199 sur l’assurance en cas de maladie et
-d’accidents est modifiée comme il suit:
-1. Art. 60, al. 1, ch. 2
-...
-2. Art. 60bis, ch. 3
-...
-3. Art. 65, al. 1 1 1bis et 3
-...
-4. Art. 65ter
-...
-
+95
 96
 97
-
 98
+
 99
 
+Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 1981 sur l’assuranceaccidents, en vigueur depuis le 1er janv. 1984 (RS 832.20, 832.201 art. 1 al. 1).
+RS 311.0
 RS 281.1. La disposition mentionnée ci-dessous est insérée dans ladite loi.
 Abrogé par le ch. II art. 6 ch. 12 de la LF du 25 juin 1971 revisant les titres X et Xbis du
 CO (contrat de travail) (RS 220 in fine. disp. fin. et trans. tit. X). Nouvelle teneur selon le
 ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er août 2000 (RO 2000 1569 1580;
 FF 1998 1128).
 RS 822.14. La disposition mentionnée ci-dessous est insérée dans ladite loi.
-RS 832.10. Actuellement «LF sur l’assurance-maladie». Les dispositions mentionnées
-ci-dessous sont abrogées.
 
 29
 
@@ -1957,24 +1949,64 @@ ci-dessous sont abrogées.
 
 Protection des travailleurs
 
+Art. 65
+Loi sur l’assurance en cas de
+maladie et
+d’accidents
+
+La loi fédérale du 13 juin 1911100 sur l’assurance en cas de maladie et
+d’accidents est modifiée comme il suit:
+1. Art. 60, al. 1, ch. 2
+...
+2. Art. 60bis, ch. 3
+...
+3. Art. 65, al. 1, 1bis et 3
+...
+4. Art. 65ter
+...
 5. Art 132
 ...
-Art. 66100
+Art. 66101
 Art. 67
+
 Loi sur le statut
 des fonctionnaires
 
-La loi fédérale du 30 juin 1927101 sur le statut des fonctionnaires est
+La loi fédérale du 30 juin 1927102 sur le statut des fonctionnaires est
 modifiée comme il suit:
-Art. 62, al. 1, 2e et 3e phrases102
+Art. 62, al. 1, 2e et 3e phrases103
 ...
 Art. 68
 
 Loi sur le travail
 à domicile
 
-La loi fédérale du 12 décembre 1940103 sur le travail à domicile est
+100
+
+101
+102
+103
+104
+
+30
+
+La loi fédérale du 12 décembre 1940104 sur le travail à domicile est
 modifiée comme il suit:
+
+[RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2, 1977 2249
+ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114, 1990 1091,
+1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511. RO 1995 1328 annexe ch. 1]
+Abrogé par l’art. 28 al. 1 de la loi du 8 oct. 1971 sur la durée du travail (RS 822.21).
+RS 172.221.10. Actuellement «Statut des fonctionnaires». La disposition mentionnée
+ci-dessous est insérée dans ledit statut.
+RO 1966 1587 ch. I
+[RS 8 231; RO 1951 1239 art. 14 al. 2; RS 2 189 in fine, disp. fin. et trans. tit. X art. 6
+ch. 4. RO 1983 108 art. 21 ch. 3]
+
+Travail dans l'industrie, l'artisanat et le commerce – LF
+
+822.11
+
 1. Art. 3, al. 1
 ...
 2. Art. 8, al. 5
@@ -1987,23 +2019,6 @@ Abrogé
 ...
 6. Art. 16, al. 2
 ...
-
-100
-101
-
-Abrogé par l’art. 28 al. 1 de la loi du 8 oct. 1971 sur la durée du travail (RS 822.21).
-RS 172.221.10. Actuellement «Statut des fonctionnaires». La disposition mentionnée
-ci-dessous est insérée dans ledit statut.
-102 RO 1966 1587 ch. I
-103 [RS 8 231; RO 1951 1239 art. 14 al. 2; RS 2 189 in fine, disp. fin. et trans. tit. X art. 6 ch.
-4. RO 1983 108 art. 21 ch. 3]
-
-30
-
-Travail dans l'industrie, l'artisanat et le commerce – LF
-
-822.11
-
 7. Art. 20, al. 1, let. C
 Abrogé
 Art. 69
@@ -2013,16 +2028,30 @@ d’engagement
 des voyageurs de
 commerce
 
-La loi fédérale du 13 juin 1941104 sur les conditions d’engagement des
+La loi fédérale du 13 juin 1941105 sur les conditions d’engagement des
 voyageurs de commerce est modifiée comme suit:
 ...
 Art. 70
 
 Loi d’organisation judiciaire
 
-La loi fédérale d’organisation judiciaire du 16 décembre 1943105 est
+La loi fédérale d’organisation judiciaire du 16 décembre 1943106 est
 modifiée comme il suit:
 ...
+
+105
+106
+
+[RS 2 768. RS 220 in fine, disp. fin. et trans. tit. X art. 6 ch. 5]
+RS 173.110. Il s’agit de la modification de l’art. 99 ch. IX, dans la teneur du
+16 déc. 1943, concernant le recours de droit administratif (RS 3 521), actuellement l’objet
+d’une nouvelle réglementation.
+
+31
+
+822.11
+
+Protection des travailleurs
 
 VIII. Dispositions finales et transitoires
 Art. 71
@@ -2032,76 +2061,79 @@ réservé
 Sont en particulier réservées:
 a.
 
-La législation fédérale sur la formation professionnelle, sur la
+la législation fédérale sur la formation professionnelle, sur la
 prévention des accidents et des maladies professionnelles et
 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles;
 
-b.106 les dispositions fédérales, cantonales et communales sur les
+b.107 les dispositions fédérales, cantonales et communales sur les
 rapports de service de droit public; toutefois, les prescriptions
 en matière de protection de la santé, de temps de travail et de
 repos ne peuvent faire l’objet de dérogations qu’en faveur des
 travailleurs;
 c.
 
-Les prescriptions de police fédérales, cantonales et communales, notamment celles qui concernent la police des constructions, la police du feu, la police sanitaire et la police des eaux,
-ainsi que le repos dominical et les heures d’ouverture des
-entreprises de vente au détail, des restaurants et cafés et des
-entreprises de spectacle.
-
-104
-105
-
-[RS 2 768. RS 220 in fine, disp. fin. et trans. tit. X art. 6 ch. 5]
-RS 173.110. Il s’agit de la modification de l’art. 99 ch. IX, dans la teneur du
-16 déc. 1943, concernant le recours de droit administratif (RS 3 521), actuellement l’objet
-d’une nouvelle réglementation.
-106 Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er janv. 2005 (RO 2002 2547; FF 2001 3021 5801).
-
-31
-
-822.11
-
-Protection des travailleurs
+les prescriptions de police fédérales, cantonales et communales, notamment celles qui concernent la police des constructions, la police du feu, la police sanitaire et la police des eaux,
+ainsi que le repos dominical et les heures d’ouverture des entreprises de vente au détail, des restaurants et cafés et des entreprises de spectacle.
 
 Art. 72
 Abrogation de
 lois fédérales
 
-1 Les lois fédérales suivantes sont abrogées dès l’entrée en vigueur de
+107
+108
+109
+110
+111
+112
 
+32
+
+1 Les lois fédérales suivantes sont abrogées dès l’entrée en vigueur de
 la présente loi:
+
 a.
 
-La loi fédérale du 2 novembre 1898107 concernant la fabrication et la vente des allumettes;
+la loi fédérale du 2 novembre 1898108 concernant la fabrication et la vente des allumettes;
 
 b.
 
-La loi fédérale du 18 juin 1914108 sur le travail dans les fabriques, sous réserve de l’al. 2 ci-après;
+la loi fédérale du 18 juin 1914109 sur le travail dans les fabriques, sous réserve de l’al. 2 ci-après;
 
 c.
 
-La loi fédérale du 31 mars 1922109 sur l’emploi des jeunes
-gens et des femmes dans les arts et métiers;
+la loi fédérale du 31 mars 1922110 sur l’emploi des jeunes gens
+et des femmes dans les arts et métiers;
 
 d.
 
-La loi fédérale du 26 septembre 1931110 sur le repos hebdomadaire;
+la loi fédérale du 26 septembre 1931111 sur le repos hebdomadaire;
 
 e.
 
-La loi fédérale du 24 juin 1938111 sur l’âge minimum des travailleurs.
+la loi fédérale du 24 juin 1938112 sur l’âge minimum des travailleurs.
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
+1er janv. 2005 (RO 2002 2547; FF 2001 3021 5801).
+[RS 8 117]
+RS 821.41
+[RS 8 207]
+[RS 8 125]
+[RS 8 218 223]
+
+Travail dans l'industrie, l'artisanat et le commerce – LF
+
+822.11
 
 2 Demeurent applicables aux entreprises industrielles les prescriptions
 
-suivantes de la loi fédérale du 18 juin 1914112 sur le travail dans les fabriques:
+suivantes de la loi fédérale du 18 juin 1914113 sur le travail dans les fabriques:
 a.
 
-...113
+...114
 
 b.
 
-Les prescriptions des art. 30, 31 et 33 à 35 sur la conciliation.
+les prescriptions des art. 30, 31 et 33 à 35 sur la conciliation.
 
 Art. 73
 Abrogation de
@@ -2112,49 +2144,23 @@ cantonales
 
 a.
 
-Les prescriptions cantonales se rapportant aux domaines
+les prescriptions cantonales se rapportant aux domaines
 qu’elle régit;
 
 b.
 
-Les prescriptions cantonales sur les vacances, sous réserve de
+les prescriptions cantonales sur les vacances, sous réserve de
 l’al. 2.
 
 2 Les prescriptions cantonales prévoyant de plus longues vacances que
 
-l’art. 341bis, al. 1, du code des obligations114 restent en vigueur, à titre
+l’art. 341bis, al. 1, du code des obligations115 restent en vigueur, à titre
 de dispositions de droit civil, dans les limites de l’al. 2 dudit article.
-
-107
-108
-109
-110
-111
-112
-113
-
-[RS 8 117]
-RS 821.41
-[RS 8 207]
-[RS 8 125]
-[RS 8 218 223]
-RS 821.41
-Abrogée par le ch. II art. 6 ch. 12 de la LF du 25 juin 1971 revisant les titres X et Xbis du
-CO (contrat de travail) (RS 220 in fine, disp. fin. et trans. tit. X).
-114 RS 220. A l’art 341bis al. 1 et 2, dans la teneur de la présente loi (RO 1966 57 art. 64),
-correspond actuellement l’art. 329a al. 1, dans la teneur du 16 déc. 1983.
-
-32
-
-Travail dans l'industrie, l'artisanat et le commerce – LF
-
-822.11
-
 3 Sont réservées les prescriptions cantonales concernant l’examen mé-
 
 dical des jeunes gens dans la mesure où la Confédération n’a pas fait
 usage de la compétence que lui confère l’art. 29, al. 4.
-4 ...115
+4 ...116
 
 Art. 74
 Entrée
@@ -2167,10 +2173,33 @@ loi. Il peut différer l’entrée en vigueur de certaines parties ou prescripti
 
 prescriptions de la présente loi, il déterminera, dans chaque acte de
 mise en vigueur, si et dans quelle mesure sont abrogées les lois mentionnées à l’art. 72, al. 1.
-Date de l’entrée en vigueur: 1er février 1966116
+Date de l’entrée en vigueur: 1er février 1966117
 
-Dispositions finales de la modification du 20 mars 1998117
+113
+114
+
+RS 821.41
+Abrogée par le ch. II art. 6 ch. 12 de la LF du 25 juin 1971 revisant les titres X et Xbis du
+CO (contrat de travail) (RS 220 in fine, disp. fin. et trans. tit. X).
+115 RS 220. A l’art 341bis al. 1 et 2, dans la teneur de la présente loi (RO 1966 57 art. 64),
+correspond actuellement l’art. 329a al. 1, dans la teneur du 16 déc. 1983.
+116 Abrogé par le ch. II 408 de la LF du 15 déc. 1989 relative à l’approbation d’actes
+législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
+117 ACF du 14 janv. 1966 (RO 1966 84)
+
+33
+
+822.11
+
+Protection des travailleurs
+
+Dispositions finales de la modification du 20 mars 1998118
 L’art. 17b, al. 2 à 4 entrera en vigueur:
+
+118
+
+34
+
 1.
 
 pour les femmes qui étaient jusqu’à présent soumises à l’interdiction du travail de nuit et qui sont appelées à fournir un tel
@@ -2182,17 +2211,4 @@ loi;
 pour les autres travailleurs, trois ans après l’entrée en vigueur
 des autres dispositions de la présente loi.
 
-115
-
-Abrogé par le ch. II 408 de la LF du 15 déc. 1989 relative à l’approbation d’actes
-législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
-116 ACF du 14 janv. 1966 (RO 1966 84)
-117 RO 2000 1569 1580; FF 1998 1128
-
-33
-
-822.11
-
-34
-
-Protection des travailleurs
+RO 2000 1569 1580; FF 1998 1128
