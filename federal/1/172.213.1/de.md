@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD)"
 short: "OV-EJPD"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20050101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Justiz- und Polizeidepartement
 (OV-EJPD)
-vom 17. November 1999 (Stand am 7. Dezember 2004)
+vom 17. November 1999 (Stand am 4. April 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -97,9 +97,10 @@ Eidgenössischen Volkswirtschaftsdepartement (EVD), die privatrechtlichen
 Grundlagen in den Bereichen des Vertrags- und Unternehmensrechts sowie
 des geistigen Eigentums.
 
-f.
+f.6
 
-Messwesen und Akkreditierung: Es erarbeitet die metrologischen Grundlagen, überwacht den Vollzug in den Kantonen und betreibt die Schweizerische Akkreditierungsstelle.
+Messwesen: Es erarbeitet die metrologischen Grundlagen und überwacht den
+Vollzug in den Kantonen.
 
 Art. 2
 
@@ -110,6 +111,7 @@ den allgemeinen Grundsätzen der Verwaltungstätigkeit (Art. 11 RVOV) insbesonde
 
 4
 5
+6
 
 2
 
@@ -129,6 +131,7 @@ internationale Zusammenarbeit.
 
 Aufgehoben durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
 Fassung gemäss Ziff. II 2 der V vom 25. Juni 2003 (AS 2003 2122).
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 
 Organisationsverordnung für das EJPD
 
@@ -147,7 +150,7 @@ von besonderer Bedeutung kann es dem Bundesrat vorlegen;
 
 b.
 
-...6
+...7
 
 Ämter 2. Kapitel:
 und weitere Verwaltungseinheiten
@@ -192,10 +195,10 @@ Es instruiert Beschwerden gegen Ämter des Departements.
 
 2 Dem Generalsekretariat administrativ zugeordnet sind die Spielbankenkommission
 
-und deren Sekretariat.7
+und deren Sekretariat.8
 
-6
 7
+8
 
 Aufgehoben durch Ziff. I der V vom 19. Dez. 2003, mit Wirkung seit 1. Febr. 2004
 (AS 2004 433).
@@ -213,7 +216,7 @@ Art. 5
 1 Die Ziele nach den Artikeln 6, 9, 12, 15, 19 und 22 dienen den Verwaltungsein-
 
 heiten des Departements als Richtschnur bei der Erfüllung ihrer Aufgaben und bei
-der Wahrnehmung ihrer Zuständigkeiten, wie sie in der Bundesgesetzgebung festgelegt sind.8
+der Wahrnehmung ihrer Zuständigkeiten, wie sie in der Bundesgesetzgebung festgelegt sind.9
 2 Die Vorbereitung von nationalen und internationalen Erlassen im eigenen Auf-
 
 gabenbereich ist grundsätzlich Sache der einzelnen Ämter; im internationalen
@@ -239,11 +242,10 @@ Ziele und Funktionen
 
 1 Das Bundesamt für Justiz (BJ) ist unter Berücksichtigung der Zuständigkeiten
 
-anderer Departemente die Fachbehörde und das Dienstleistungszentrum9 des Bundes
-für Rechtsfragen. Es verfolgt insbesondere folgende Ziele:
+anderer Departemente die Fachbehörde und das Dienstleistungszentrum10 des Bundes für Rechtsfragen. Es verfolgt insbesondere folgende Ziele:
 
-8
 9
+10
 
 4
 
@@ -313,17 +315,17 @@ Regelungen über das Handelsregister und über das Zivilstands- und das
 Grundbuchwesen, das landwirtschaftliche Boden- und Pachtrecht sowie die
 Regelungen über den Erwerb von Grundstücken durch Personen im Ausland; nicht eingeschlossen ist das Immaterialgüterrecht;
 
-c.10 Straf- und Strafprozessrecht (ohne Militär- und Nebenstrafrecht); eingeschlossen sind das Internationale Straf-, Strafprozess- und Strafvollstreckungsrecht, der Straf- und Massnahmenvollzug sowie die Hilfe an die
+c.11 Straf- und Strafprozessrecht (ohne Militär- und Nebenstrafrecht); eingeschlossen sind das Internationale Straf-, Strafprozess- und Strafvollstreckungsrecht, der Straf- und Massnahmenvollzug sowie die Hilfe an die
 Opfer von Gewaltverbrechen;
-d.11 Organisation und Verfahren der eidgenössischen Gerichte, Zusammenarbeit
+d.12 Organisation und Verfahren der eidgenössischen Gerichte, Zusammenarbeit
 mit ausländischen und internationalen Gerichten, Verwaltungsverfahren, allgemeiner Datenschutz, Presserecht, Lotteriewesen, Sozialhilfe für Auslandschweizerinnen und -schweizer sowie weitere Bereiche des öffentlichen
 Rechts, die nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
 2 Das BJ erteilt in den Rechtsbereichen nach Absatz 1 Rechtsauskünfte und erstellt
 
 Rechtsgutachten zuhanden der Bundesversammlung, des Bundesrates und der Bundesverwaltung.
 
-10
 11
+12
 
 Fassung gemäss Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265).
@@ -348,32 +350,32 @@ bereitet die Genehmigung kantonaler Erlasse in den Rechtsbereichen nach Absatz 1
 vor.
 6 Es bereitet die Berichte des Bundesrates zu Begnadigungen nach den Artikeln 394
 
-und 395 des Strafgesetzbuches12 (StGB) vor.
+und 395 des Strafgesetzbuches13 (StGB) vor.
 6a Es stellt eine rasch funktionierende internationale Rechtshilfe in Straf-, Verwaltungs-, Zivil- und Handelssachen sicher und entscheidet über Rechtshilfeersuchen,
 Auslieferungen, Überstellungen sowie über die stellvertretende Strafverfolgung und
-Strafvollstreckung.13
+Strafvollstreckung.14
 7 Es wirkt als Zentralbehörde des Bundes im Bereich der internationalen Kindsent-
 
 führungen, des internationalen Minderjährigenschutzes, der internationalen Alimentensachen, der internationalen Erbschaftssachen und der internationalen Rechtshilfe
-in Zivil- und Handelssachen.14
+in Zivil- und Handelssachen.15
 8 Es instruiert Beschwerden, über die der Bundesrat entscheidet, mit Ausnahme von
 
-Beschwerden gegen das Departement, Beschwerden gegen örtliche Verkehrsmassnahmen (Art. 3 Abs. 4 Strassenverkehrsgesetz vom 19. Dez. 195815, SVG),
-Abstimmungsbeschwerden (Art. 81 des Bundesgesetzes vom 17. Dez. 197616 über
+Beschwerden gegen das Departement, Beschwerden gegen örtliche Verkehrsmassnahmen (Art. 3 Abs. 4 Strassenverkehrsgesetz vom 19. Dez. 195816, SVG),
+Abstimmungsbeschwerden (Art. 81 des Bundesgesetzes vom 17. Dez. 197617 über
 die politischen Rechte) und Beschwerden wegen Verletzung von völkerrechtlichen
 Verträgen, die sich auf Freizügigkeit und Niederlassung beziehen (Art. 13 Abs. 1).
 9 Es vertritt die Schweiz in den Beschwerdeverfahren vor dem Europäischen
 Gerichtshof für Menschenrechte und dem Ausschuss der Vereinten Nationen gegen
-die Folter. Es kann dazu Beraterinnen und Berater beiziehen.17
+die Folter. Es kann dazu Beraterinnen und Berater beiziehen.18
 10 Es vollzieht die Übereinkommen des Internationalen Privat- und Zivilprozessrechts, soweit diese nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
 11 Es führt eine Fachstelle für Rechtsinformatik.
 
-12
 13
 14
 15
 16
 17
+18
 
 6
 
@@ -407,14 +409,14 @@ c.
 
 das Amt für das Handelsregister;
 
-d.18
+d.19
 
 ein automatisiertes Strafregister unter Mitwirkung anderer Bundesbehörden
 und der Kantone.
 
-2 Ihre Aufgaben und Zuständigkeiten werden in besonderen Erlassen19 geregelt.
+2 Ihre Aufgaben und Zuständigkeiten werden in besonderen Erlassen20 geregelt.
 
-4. Abschnitt:20 Bundesamt für Polizei
+4. Abschnitt:21 Bundesamt für Polizei
 Art. 9
 
 Ziele und Funktionen
@@ -447,9 +449,9 @@ Sicherheits-, Polizei- und Strafverfolgungsbehörden.
 
 2 Zur Verfolgung dieser Ziele nimmt fedpol folgende Funktionen wahr:
 
-18
 19
 20
+21
 
 a.
 
@@ -467,7 +469,7 @@ c.
 Es koordiniert und unterstützt interkantonale und internationale Ermittlungen.
 
 Eingefügt durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
-SR 211.112.1, 211.432.1, 221.411
+SR 211.112.2, 211.432.1, 221.411, 331
 Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. Febr. 2004
 (AS 2004 433).
 
@@ -512,7 +514,7 @@ Besondere Aufgaben
 a.
 
 folgende Zentralstellen:
-1. Waffen21,
+1. Waffen22,
 2. Atom,
 3. Kriegsmaterial,
 4. Sprengstoff und Pyrotechnik;
@@ -555,7 +557,7 @@ Identitäts- und Legitimationsausweise.
 
 4 Es nimmt fremdenpolizeiliche Aufgaben mit Bezug zur inneren Sicherheit wahr.
 
-21
+22
 
 8
 
@@ -593,7 +595,7 @@ Besondere Zuständigkeiten
 1 Fedpol ist zuständig für die Verhängung von Einreisesperren gegen Ausländer-
 
 innen und Ausländer, welche die innere oder äussere Sicherheit der Schweiz gefährden. Politisch bedeutsame Fälle sowie Anträge auf Ausweisung aus der Schweiz
-nach Artikel 121 Absatz 2 der Bundesverfassung22 legt es nach Rücksprache mit
+nach Artikel 121 Absatz 2 der Bundesverfassung23 legt es nach Rücksprache mit
 dem EDA dem Departement vor; dieses kann sie dem Bundesrat zum Entscheid
 unterbreiten.
 2 Es leitet Nachforschungen nach dem Aufenthalt von Personen und Sachen sowie
@@ -601,9 +603,9 @@ unterbreiten.
 nach vermissten Personen im In- und Ausland.
 3 Es ist die verfügende Behörde für im Ausland beantragte Ausweise gemäss Aus-
 
-weisgesetz vom 22. Juni 200123.
+weisgesetz vom 22. Juni 200124.
 
-5. Abschnitt: Bundesamt für Migration24
+5. Abschnitt:25 Bundesamt für Migration
 Art. 12
 
 Ziele und Funktionen
@@ -614,9 +616,9 @@ Belange der Ein- und Auswanderung, des Ausländerrechts, des Asyl- und Flüchtli
 Ziele:
 a.
 
-22
 23
 24
+25
 
 Gewährleistung einer kohärenten Ausländerpolitik; dazu gehören namentlich:
 SR 101
@@ -746,14 +748,14 @@ Bürgerrecht ermächtigt.
 gerichtsbeschwerde gegen letztinstanzliche kantonale Entscheide zu führen.
 3 Es ist zuständig für die Anerkennung von Staatenlosen.
 
-6. Abschnitt:25 ...
+6. Abschnitt:26 ...
 Art. 15–16
 
-7. Abschnitt:26 ...
+7. Abschnitt:27 ...
 Art. 17–18
 
-25
 26
+27
 
 Aufgehoben durch Ziff. II 2 der V vom 25. Juni 2003 (AS 2003 2122).
 Aufgehoben durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
@@ -764,15 +766,14 @@ Aufgehoben durch Ziff. I der V vom 28. Juni 2000 (AS 2000 1849).
 
 Bundeskanzlei und eidgenössische Departemente
 
-8. Abschnitt: Bundesamt für Metrologie und Akkreditierung27
+8. Abschnitt: Bundesamt für Metrologie28
 Art. 19
 
 Ziele und Funktionen
 
-1 Das Bundesamt für Metrologie und Akkreditierung (metas)28 ist die Fachbehörde
+1 Das Bundesamt für Metrologie (METAS) ist die Fachbehörde des Bundes für
 
-des Bundes für Messwesen und Konformitätsbewertung.29 Es verfolgt insbesondere
-folgende Ziele:
+Messwesen.29 Es verfolgt insbesondere folgende Ziele:
 a.
 
 Sicherstellung richtiger und gesetzeskonformer Messungen zum Schutz von
@@ -783,7 +784,7 @@ b.
 Bereitstellung und Vermittlung der für die Schweizer Wirtschaft nötigen
 metrologischen und konformitätsbewertenden Infrastruktur und Kompetenz.
 
-2 Zur Verfolgung dieser Ziele nimmt das metas folgende Funktionen wahr:
+2 Zur Verfolgung dieser Ziele nimmt das METAS folgende Funktionen wahr:30
 
 a.
 
@@ -806,21 +807,13 @@ an.
 
 d.
 
-Es betreibt die Schweizerische Akkreditierungsstelle, welche private und
-öffentliche Prüf- und Konformitätsbewertungsstellen in der Schweiz nach
-international anerkannten Anforderungen akkreditiert.
+...31
 
 Art. 20
 
 Besondere Aufgaben
 
-1 Das metas nimmt neben seinen Kernfunktionen folgende Aufgaben wahr:
-
-27
-28
-29
-
-12
+1 Das METAS32 nimmt neben seinen Kernfunktionen folgende Aufgaben wahr:33
 
 a.
 
@@ -828,42 +821,52 @@ Es unterstützt andere Bundesstellen und die Kantone bei der Lösung metrologisc
 
 b.
 
-Es unterstützt die Bezeichnungsbehörden bei der Beurteilung der Fachkompetenz von Konformitätsbewertungsstellen.
+...34
 
-c.
+c.35 Es führt das Sekretariat der Eidgenössischen Kommission für das Messwesen.
 
-Es führt die Sekretariate der Eidgenössischen Kommission für das Messwesen und der Eidgenössischen Akkredititierungskommission.
+28
+29
+30
+31
+32
+33
+34
+35
 
+12
+
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
+Aufgehoben durch Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 Bezeichnung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265). Diese Änd. ist im
 ganzen Erlass berücksichtigt.
-Bezeichnung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265). Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-Fassung des Satzes gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2001 265).
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
+Aufgehoben durch Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
+Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 
 Organisationsverordnung für das EJPD
 
 172.213.1
 
-2 Das metas vertritt die Schweiz nach dem Vertrag vom 20. Mai 187530 betreffend
+2 Das METAS vertritt die Schweiz nach dem Vertrag vom 20. Mai 187536 betreffend
 die Errichtung eines internationalen Mass- und Gewichtsbüros (Meterkonvention) in
 der Generalkonferenz für Mass und Gewicht.
-3 Das metas vertritt die Schweiz nach dem Übereinkommen vom 12. Oktober 195531
-zur Errichtung einer internationalen Organisation für das gesetzliche Messwesen im
-Komitee der Internationalen Organisation für das gesetzliche Messwesen.
+3 Das METAS vertritt die Schweiz nach dem Übereinkommen vom 12. Oktober
 
+195537 zur Errichtung einer internationalen Organisation für das gesetzliche Messwesen im Komitee der Internationalen Organisation für das gesetzliche Messwesen.
 Art. 21
 
 Besondere Zuständigkeiten
 
-1 Das metas ist zuständig für die Bezeichnung von Prüf- und Konformitätsbewer-
+1 Das METAS ist zuständig für die Bezeichnung von Prüf- und Konformitätsbewer-
 
 tungsstellen für Messinstrumente und -verfahren im Rahmen internationaler
 Abkommen.
-2 Es ist im Bereich der Akkreditierung zuständig für die Benennung von Gutachter-
+2 ...38
 
-innen und Gutachtern.
-
-9. Abschnitt:32 ...
+9. Abschnitt:39 ...
 Art. 22–24
 
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
@@ -885,10 +888,11 @@ Besondere Zuständigkeiten
 
 Die BA ist für folgende administrative Entscheide zuständig:
 
-30
-31
-32
-33
+36
+37
+38
+39
+40
 
 a.
 
@@ -896,10 +900,11 @@ Vollzug von Urteilen des Bundesstrafgerichts;
 
 b.
 
-...33
+...40
 
 SR 0.941.291
 SR 0.941.290
+Aufgehoben durch Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 Aufgehoben durch Ziff. I der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 4813).
 Aufgehoben durch Ziff. I der V vom 19. Dez. 2003, mit Wirkung seit 1. Febr. 2004
@@ -908,18 +913,19 @@ Aufgehoben durch Ziff. I der V vom 19. Dez. 2003, mit Wirkung seit 1. Febr. 2004
 13
 
 172.213.1
+
 c.
 
 Bundeskanzlei und eidgenössische Departemente
 
-...34
+...41
 
-d.35 Entscheid über die Ermächtigung zur Strafverfolgung von Angestellten des
+d.42 Entscheid über die Ermächtigung zur Strafverfolgung von Angestellten des
 Bundes, soweit dieser Entscheid durch Artikel 7 Absatz 1 der Verordnung
-vom 30. Dezember 195836 zum Verantwortlichkeitsgesetz an die BA delegiert ist;
+vom 30. Dezember 195843 zum Verantwortlichkeitsgesetz an die BA delegiert ist;
 e.
 
-Regelung von Anständen zwischen Kantonen über die Zuständigkeit in Verfahren gegen Kinder und Jugendliche (Art. 372 StGB37).
+Regelung von Anständen zwischen Kantonen über die Zuständigkeit in Verfahren gegen Kinder und Jugendliche (Art. 372 StGB44).
 
 Art. 27
 
@@ -937,24 +943,22 @@ internationales Recht den Behörden und Privaten den Zugang zu Informationen üb
 ausländisches Recht und begutachtet Rechtsfragen in seinem Aufgabenbereich.
 2 Seine Stellung, seine Aufgaben und seine Organisation richten sich nach dem
 
-Bundesgesetz vom 6. Oktober 197838 über das Schweizerische Institut für Rechtsvergleichung.
+Bundesgesetz vom 6. Oktober 197845 über das Schweizerische Institut für Rechtsvergleichung.
 
 3. Abschnitt: Eidgenössisches Institut für Geistiges Eigentum
 Art. 29
 1 Das Eidgenössische Institut für Geistiges Eigentum (IGE) ist nach dem Bundes-
 
-gesetz vom 24. März 199539 über Statut und Aufgaben des IGE die Fachbehörde des
-Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen40.
-2 Das IGE erfüllt seine gemeinwirtschaftlichen Aufgaben und die weiteren ihm vom
+gesetz vom 24. März 199546 über Statut und Aufgaben des IGE die Fachbehörde des
+Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen47.
 
-Bundesrat zugewiesenen Aufgaben unter der Aufsicht des Departements.
-34
-35
-36
-37
-38
-39
-40
+41
+42
+43
+44
+45
+46
+47
 
 14
 
@@ -971,6 +975,10 @@ SR 172.010.31, 231–232.23, 0.231–0.232.162.
 Organisationsverordnung für das EJPD
 
 172.213.1
+
+2 Das IGE erfüllt seine gemeinwirtschaftlichen Aufgaben und die weiteren ihm vom
+
+Bundesrat zugewiesenen Aufgaben unter der Aufsicht des Departements.
 
 4. Kapitel: Schlussbestimmungen
 Art. 30
@@ -996,63 +1004,85 @@ Anhang
 Aufhebung und Änderung bisherigen Rechts
 I
 Der nachfolgende Erlass wird aufgehoben:
-Verordnung vom 7. September 197741 über die Vertretung des Bundesrates vor der
+Verordnung vom 7. September 197748 über die Vertretung des Bundesrates vor der
 Europäischen Menschenrechtskommission und dem Europäischen Gerichtshof für
 Menschenrechte
 II
 Die nachfolgenden Erlasse werden wie folgt geändert:
-1. Verordnung vom 11. August 199942 über die Schweizerische
+
+1. Verordnung vom 11. August 199949 über die Schweizerische
 Asylrekurskommission
 Art. 17 Sachüberschrift und Abs. 1
 ...
-2. Verordnung vom 9. Mai 197943 über die Aufgaben der Departemente,
-Gruppen und Ämter
+
+2. Verordnung vom 9. Mai 197950 über die Aufgaben der
+Departemente, Gruppen und Ämter
 Art. 6 und 7
 Aufgehoben
-3. Verordnung vom 28. März 199044 über die Zuständigkeit der Departemente
-und der ihnen unterstellten Amtsstellen zur selbständigen Erledigung von
-Geschäften (Delegationsverordnung)
-Art. 9–14
-Aufgehoben
 
-41
-42
-43
-
-44
+48
+49
+50
 
 16
 
 [AS 1977 1549]
 SR 142.317. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 [AS 1979 684, 1983 1051, 1990 606 1535 1611, 1992 2 Art. 2 Bst. b 366, 1994 1080,
-1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 243 Anhang Ziff. 3 291 Anhang Ziff. II 2
-330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1]
-[AS 1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 243 Anhang
-Ziff. 4 291 Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2]
+1998 650, 1999 909 2179 Art. 17 Abs. 2, 2000 243 Anhang Ziff. 3 291 Anhang
+Ziff. II 2 330 Art. 18 Abs. 2 1239 Art. 12 Ziff. 1 1837 Art. 19 Ziff. 1]
 
 Organisationsverordnung für das EJPD
 
 172.213.1
 
-4. Verordnung vom 30. Dezember 195845 zum Verantwortlichkeitsgesetz
+3. Verordnung vom 28. März 199051 über die Zuständigkeit der
+Departemente und der ihnen unterstellten Amtsstellen zur
+selbständigen Erledigung von Geschäften (Delegationsverordnung)
+Art. 9–14
+Aufgehoben
+
+4. Verordnung vom 30. Dezember 195852 zum
+Verantwortlichkeitsgesetz
 Art. 7 Abs. 1
 ...
+
 5. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 199846
+vom 25. November 199853
 Anhang
 Liste der Verwaltungseinheiten der Bundesverwaltung
 Eidgenössisches Justiz- und Polizeidepartement
 ...
-6. Kriegsmaterialverordnung vom 25. Februar 199847
+
+6. Kriegsmaterialverordnung vom 25. Februar 199854
 Ersatz eines Ausdruckes
 In den Artikeln 13 Absatz 2, 14 Absatz 1 und 20 sowie in der Sachüberschrift zu
 Artikel 20 wird der Ausdruck «Bundesanwaltschaft» durch «Bundesamt für Polizei»
 ersetzt.
-7. Verordnung vom 14. November 197348 über die Luftfahrt
+
+7. Verordnung vom 14. November 197355 über die Luftfahrt
 Art. 122c Abs. 3
 ...
-8. Sprengstoffverordnung vom 26. März 198049
+51
+52
+53
+54
+55
+
+[AS 1990 606, 1996 2239, 1998 660, 1999 913 2179 Art. 17 Abs. 3, 2000 243
+Anhang Ziff. 4 291 Anhang Ziff. II 3 1239 Art. 12 Ziff. 2 1837 Art. 19 Ziff. 2]
+SR 170.321. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 514.511
+SR 748.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+
+17
+
+172.213.1
+
+Bundeskanzlei und eidgenössische Departemente
+
+8. Sprengstoffverordnung vom 26. März 198056
 Art. 5 Abs. 2
 ...
 Art. 15 Abs. 2
@@ -1060,22 +1090,8 @@ Art. 15 Abs. 2
 Art. 89 Abs. 2–6
 Aufgehoben
 
-45
-46
-47
-48
-49
-
-SR 170.321. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 514.511
-SR 748.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-[AS 1980 536, 1990 1982, 1998 993, 2000 187 Art. 21 Ziff. 9. AS 2001 334 Art. 120]
-
-17
-
-172.213.1
+56
 
 18
 
-Bundeskanzlei und eidgenössische Departemente
+[AS 1980 536, 1990 1982, 1998 993, 2000 187 Art. 21 Ziff. 9. AS 2001 334 Art. 120]
