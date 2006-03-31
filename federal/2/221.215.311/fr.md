@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658"
 title: "Loi fédérale du 28 septembre 1956 permettant d'étendre le champ d'application de la convention collective de travail (LECCT)"
 short: "LECCT"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20040601-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ de la convention collective de travail
 
 221.215.311
 
-du 28 septembre 1956 (Etat le 3 juin 2003)
+du 28 septembre 1956 (Etat le 28 mars 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 34ter de la constitution1; 2,
+vu l’art. 34ter de la constitution1, 2
 vu le message du Conseil fédéral du 29 janvier 19543,
 arrête:
 
@@ -91,11 +91,11 @@ générales
 L’extension ne peut être prononcée qu’aux conditions suivantes:
 1.
 
-Elle doit être nécessaire, en ce sens que si elle n’est pas décrétée, les employeurs et travailleurs liés par la convention risquent de subir de graves inconvénients;
+elle doit être nécessaire, en ce sens que si elle n’est pas décrétée, les employeurs et travailleurs liés par la convention risquent de subir de graves inconvénients;
 
 2.
 
-Elle ne doit pas être contraire à l’intérêt général et ne doit pas
+elle ne doit pas être contraire à l’intérêt général et ne doit pas
 léser les intérêts légitimes d’autres branches économiques ou
 d’autres milieux de la population. Elle doit en outre tenir équitablement compte des intérêts des minorités dans les branches
 économiques ou professions visées par elle, quand ces intérêts
@@ -103,16 +103,15 @@ résultent de la diversité des conditions régionales et des entreprises;
 
 3.
 
-Les employeurs et les travailleurs liés par la convention doivent respectivement former la majorité des employeurs et des
-travailleurs auxquels le champ d’application de la convention
-doit être étendu, et les employeurs liés par la convention doivent en outre occuper la majorité de tous les travailleurs. Lorsque des circonstances particulières le justifient, il peut être
-exceptionnellement dérogé à la règle exigeant la majorité des
-travailleurs liés par la convention;
+les employeurs et les travailleurs liés par la convention doivent
+respectivement former la majorité des employeurs et des travailleurs auxquels le champ d’application de la convention doit
+être étendu, et les employeurs liés par la convention doivent en
+outre occuper la majorité de tous les travailleurs. Lorsque des
+circonstances particulières le justifient, il peut être exceptionnellement dérogé à la règle exigeant la majorité des travailleurs
+liés par la convention;
 
-3.bis 9 En cas de requête au sens de l’art. 1a, les employeurs liés par
-la convention doivent représenter au moins 30 % des
-employeurs auxquels le champ d’application de la convention
-doit être étendu et occuper au moins 30 % de tous les travailleurs.
+3.bis 9 en cas de requête au sens de l’art. 1a, les employeurs liés par
+la convention doivent occuper au moins 50 % de tous les travailleurs.
 
 7
 8
@@ -121,10 +120,15 @@ doit être étendu et occuper au moins 30 % de tous les travailleurs.
 2
 
 Introduit par le ch. 3 de l’annexe à la la loi du 8 oct. 1999 sur les travailleurs détachés,
-en vigueur depuis le 1er juin 2004 (RS 823.20)
+en vigueur depuis le 1er juin 2004 (RS 823.20).
 RS 220
-Introduit par le ch. 3 de l’annexe à la la loi du 8 oct. 1999 sur les travailleurs détachés,
-en vigueur depuis le 1er juin 2004 (RS 823.20)
+Introduit par le ch. 3 de l’annexe à la la loi du 8 oct. 1999 sur les travailleurs détachés
+(RS 823.20). Nouvelle teneur selon l’art. 2 ch. 3 de l’AF du 17 déc. 2004 portant
+approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération
+suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des
+personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des
+mesures d’accompagnement concernant la libre circulation des personnes, en vigueur
+depuis le 1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
 
 Convention collective de travail – Champ d'application
 
@@ -132,27 +136,25 @@ Convention collective de travail – Champ d'application
 
 4.
 
-La convention ne doit pas violer l’égalité devant la loi ni rien
-contenir de contraire aux dispositions impératives du droit
-fédéral ou cantonal, sous réserve de l’art. 323quater du code des
+la convention ne doit pas violer l’égalité devant la loi ni rien
+contenir de contraire aux dispositions impératives du droit fédéral ou cantonal, sous réserve de l’art. 323quater du code des
 obligations10.
 
 5.
 
-La convention ne doit pas porter atteinte à la liberté d’association ni en particulier au droit de s’affilier à une association
+la convention ne doit pas porter atteinte à la liberté d’association ni en particulier au droit de s’affilier à une association
 ou de ne pas le faire;
 
 6.
 
-Les associations d’employeurs et de travailleurs qui ne sont
-pas liées par la convention doivent pouvoir y adhérer à égalité
-de droits et d’obligations avec les associations contractantes
-lorsqu’elles justifient d’un intérêt légitime et offrent des
-garanties suffisantes pour son observation;
+les associations d’employeurs et de travailleurs qui ne sont pas
+liées par la convention doivent pouvoir y adhérer à égalité de
+droits et d’obligations avec les associations contractantes lorsqu’elles justifient d’un intérêt légitime et offrent des garanties
+suffisantes pour son observation;
 
 7.
 
-Les employeurs et travailleurs qui ne sont pas liés par la convention doivent pouvoir s’affilier à l’association contractante
+les employeurs et travailleurs qui ne sont pas liés par la convention doivent pouvoir s’affilier à l’association contractante
 ou participer à la convention.
 
 Art. 3
@@ -174,22 +176,20 @@ amendes conventionnelles, leur extension ne peut être prononcée que:
 
 a.
 
-Si le contrôle et l’exécution sont réglés de façon satisfaisante
-et si une application correcte est assurée;
+si le contrôle et l’exécution sont réglés de façon satisfaisante et
+si une application correcte est assurée;
 
 b.
 
-Si les contributions aux frais de contrôle exigées des
-employeurs et des travailleurs non liés par la convention ne
-dépassent pas les montants qu’on obtient en répartissant les
-frais effectifs de manière égale entre tous les employeurs,
-d’une part, et entre tous les travailleurs, d’autre part;
+si les contributions aux frais de contrôle exigées des employeurs et des travailleurs non liés par la convention ne dépassent pas les montants qu’on obtient en répartissant les frais
+effectifs de manière égale entre tous les employeurs, d’une
+part, et entre tous les travailleurs, d’autre part;
 
 c.
 
-Si le produit des amendes conventionnelles sert à couvrir les
-frais de contrôle et si l’excédent est employé de manière
-appropriée, avant tout à des fins générales intéressant la branche économique ou la profession.
+si le produit des amendes conventionnelles sert à couvrir les
+frais de contrôle et si l’excédent est employé de manière appropriée, avant tout à des fins générales intéressant la branche
+économique ou la profession.
 
 RS 220. A la disposition mentionnée, en vigueur à la date de la présente loi
 (RO 1956 1645 art. 19), correspond actuellement l’art. 358, dans la teneur du 25 juin 1971.
@@ -306,8 +306,7 @@ d’extension
 1 La demande d’extension doit être adressée par écrit à l’autorité com-
 
 pétente par toutes les parties. Les clauses auxquelles la demande se
-rapporte doivent y être annexées dans les langues officielles des
-régions visées par l’extension.
+rapporte doivent y être annexées dans les langues officielles des régions visées par l’extension.
 2 La
 
 demande doit contenir des propositions précises concernant
@@ -443,8 +442,7 @@ en va de même des frais d’expertise et autres frais éventuels.
 
 frais et les répartit entre les parties. Une fois en force, les décisions sur
 ces frais sont assimilées à des jugements exécutoires selon l’art. 80 de
-la loi fédérale du 11 avril 188920 sur la poursuite pour dettes et la
-faillite.
+la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite20.
 
 17
 
@@ -460,7 +458,7 @@ Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d�
 des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
 FF 1988 II 1293).
 Nouvelle teneur de la phrase selon l’art. 17 ch. 2 de la loi du 21 mars 1986 sur les
-publications officielles, en vigueur depuis le 15 mai 1987 (RS 170.512).
+publications officielles, en vigueur depuis le 15 mai 1987 [RO 1987 600].
 RS 281.1
 
 7
