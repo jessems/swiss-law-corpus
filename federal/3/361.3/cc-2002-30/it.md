@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/30"
 title: "Ordinanza del 21 novembre 2001 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20050101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul trattamento dei dati segnaletici
 
 361.3
 
-del 21 novembre 2001 (Stato 7 dicembre 2004)
+del 21 novembre 2001 (Stato 28 marzo 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 351septies capoverso 3 del Codice penale1;
@@ -110,17 +110,14 @@ Autorità interessate
 
 Possono far confrontare dal servizio incaricato della gestione di AFIS le impronte
 digitali, le impronte palmari e gli indizi rilevati sui luoghi dei reati, le seguenti autorità:
-a.
-
-i servizi dell’Ufficio competenti per la polizia giudiziaria federale e per la
-corrispondenza Interpol;
-
-b.3 i servizi dell’Ufficio federale della migrazione (UFM) competenti per
+a.3 i servizi dell’Ufficio competenti per la Polizia giudiziaria federale, per la
+corrispondenza Interpol e per la cooperazione con l’Ufficio europeo di polizia (Europol);
+b.4 i servizi dell’Ufficio federale della migrazione (UFM) competenti per
 l’identificazione dei richiedenti l’asilo e delle persone bisognose di protezione, per l’esame delle condizioni d’entrata e per le procedure di polizia
 degli stranieri;
 c.
 
-...4
+...5
 
 d.
 
@@ -145,9 +142,29 @@ Art. 5
 Diritto d’informazione
 
 Il diritto d’informazione è retto dagli articoli 8 e 9 della legge federale del 19 giugno
-19925 sulla protezione dei dati. La domanda d’informazione è indirizzata per scritto
+19926 sulla protezione dei dati. La domanda d’informazione è indirizzata per scritto
 all’Ufficio; il richiedente deve dimostrare la propria identità.
+
+3
+4
+5
+6
+
+2
+
+Nuovo testo giusta il n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 957).
+Nuovo testo giusta il n. 11 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 4813).
+Abrogata dal n. 11 dell’all. all’O del 3 nov. 2004, con effetto dal 1° gen. 2005
+(RU 2004 4813).
+RS 235.1
+
+Trattamento dei dati segnaletici
+
 Art. 6
+
+361.3
 
 Obbligo di offrire i documenti all’Archivio federale
 
@@ -155,22 +172,6 @@ Obbligo di offrire i documenti all’Archivio federale
 
 i dati e i documenti non più necessari o da cancellare sono offerti per
 l’archiviazione all’Archivio federale.
-
-3
-4
-5
-
-2
-
-Nuovo testo giusta il n. 11 dell'all. all'O del 3 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4813).
-Abrogata dal n. 11 dell'all. all'O del 3 nov. 2004, con effetto dal 1° gen. 2005
-(RU 2004 4813).
-RS 235.1
-
-Trattamento dei dati segnaletici
-
-361.3
 
 2 I dati e i documenti che l’Archivio federale giudica privi di valore archivistico
 
@@ -249,20 +250,20 @@ e.
 
 impronte digitali di due dita rilevate, conformemente alla legislazione in
 materia, a uno straniero che:
-1. certifica la sua identità con un documento d’identità o di viaggio falsificato o falso,
-
 3
 
 361.3
 
 Coordinamento e prestazioni di servizio della polizia
 
+1.
 2.
 3.
 4.
-5.6
+5.7
 Art. 9
 
+certifica la sua identità con un documento d’identità o di viaggio falsificato o falso,
 è illecitamente in possesso del documento d’identità o di viaggio
 esibito,
 rifiuta o non è in grado di dimostrare la propria identità alla frontiera,
@@ -270,7 +271,7 @@ presenta documenti giustificativi falsi o falsificati,
 entra illegalmente in Svizzera.
 Accesso dell’UFM
 
-I collaboratori del servizio dell’UFM7 competenti per l’identificazione possono
+I collaboratori del servizio dell’UFM8 competenti per l’identificazione possono
 utilizzare l’AFIS per stampare le schede delle impronte digitali dei richiedenti
 l’asilo.
 Art. 10
@@ -282,7 +283,7 @@ Art. 11
 
 Sicurezza dei dati
 
-La sicurezza dei dati è retta dall’articolo 20 dell’ordinanza del 14 giugno 19938
+La sicurezza dei dati è retta dall’articolo 20 dell’ordinanza del 14 giugno 19939
 relativa alla legge federale sulla protezione dei dati e dalle raccomandazioni
 dall’Organo di strategia informatica della Confederazione.
 
@@ -292,26 +293,25 @@ Art. 12
 
 luogo del reato sono trattati nel sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli (IPAS) dell’Ufficio, nel sistema automatizzato di
 registrazione delle persone (AUPER) o nel registro centrale degli stranieri (RCS)
-dell’UFM.9
+dell’UFM.10
 2 Il numero di controllo è collegato dal servizio competente della gestione dell’AFIS
 
 agli altri dati personali o relativi agli indizi rilevati sul luogo del reato contenuti
 nell’IPAS, nell’AUPER o nel RCS.
 
-6
 7
-
 8
+
 9
+10
 
 4
 
 Introdotto dal n. I dell’O del 12 mag. 2004 (RU 2004 2577).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
-tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 RS 235.11
-Nuovo testo giusta il n. 11 dell'all. all'O del 3 nov. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. 11 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4813).
 
 Trattamento dei dati segnaletici
@@ -326,6 +326,9 @@ Comunicazione dei dati
 1 Al momento della comunicazione del risultato del confronto ai sensi dell’articolo 3
 
 lettera e, l’Ufficio comunica i seguenti dati:
+
+11
+
 a.
 
 dall’IPAS:
@@ -343,7 +346,8 @@ dall’IPAS:
 12. autorità, luogo e data della procedura d’identificazione,
 13. informazioni su fotografie e profili DNA disponibili,
 14. informazioni su documenti d’identità,
-15. misure.
+15. misure,
+16.11confronti d’impronte, di tracce o di profili del DNA con le identificazioni positive già effettuate («hit»);
 
 b.
 
@@ -356,7 +360,7 @@ dall’AUPER:
 6. nazionalità,
 7. appellativo,
 8. numero di controllo del processo,
-9. cantone di attribuzione
+9. cantone di attribuzione;
 
 c.
 
@@ -365,8 +369,7 @@ dal RCS:
 2. cognomi,
 3. nomi,
 4. data di nascita,
-5. sesso,
-6. nazionalità,
+Introdotto dal n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 957).
 
 5
 
@@ -374,9 +377,13 @@ dal RCS:
 
 Coordinamento e prestazioni di servizio della polizia
 
+5.
+6.
 7.
 8.
 
+sesso,
+nazionalità,
 numero di controllo del processo,
 autorità, luogo e data del rilevamento delle impronte digitali.
 
@@ -405,12 +412,10 @@ b.
 
 dopo la morte della persona in oggetto;
 
-c.
-
-dopo 30 anni con il consenso dell’autorità che ha fornito i dati; questa può
-rifiutare il consenso se nel frattempo la persona in oggetto è stata condannata
-per un crimine o un delitto.
-
+c.12 al più tardi dopo 30 anni; se, contemporaneamente al rilevamento delle
+impronte digitali, per una persona è stato allestito un profilo del DNA e
+quest’ultimo è conservato per più di 30 anni, le impronte digitali e il profilo
+del DNA sono cancellati simultaneamente.
 2 L’Ufficio cancella gli indizi sul luogo del reato:
 
 a.
@@ -433,12 +438,19 @@ Domanda di cancellazione dei dati nell’ambito della polizia
 1 L’Ufficio cancella le impronte delle dieci dita e quelle palmari su domanda della
 
 persona implicata:
+a.
+
+12
 
 6
 
-a.
-
 non appena si è concluso il procedimento per assoluzione passata in giudicato;
+Nuovo testo giusta il n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 957).
+
+Trattamento dei dati segnaletici
+
+361.3
 
 b.
 
@@ -448,10 +460,6 @@ c.
 
 cinque anni dopo la scadenza del periodo di prova nel caso dell’esecuzione
 di una pena condizionale;
-
-Trattamento dei dati segnaletici
-
-361.3
 
 d.
 
@@ -482,7 +490,7 @@ Cancellazione dei dati nell’ambito dell’asilo e degli stranieri
 1 La
 
 cancellazione dei dati di persone nell’ambito dell’asilo avviene secondo
-l’articolo 99 della legge del 26 giugno 199810 sull’asilo.
+l’articolo 99 della legge del 26 giugno 199813 sull’asilo.
 
 2 Le impronte di due dita secondo l’articolo 8 lettera e sono cancellate dopo due
 
@@ -493,24 +501,19 @@ Art. 18
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 1° dicembre 198611 sul sevizio d’identificazione è abrogata.
+L’ordinanza del 1° dicembre 198614 sul sevizio d’identificazione è abrogata.
 Art. 19
 
 Modifica del diritto in vigore
 
-L’ordinanza del 14 gennaio 199812 concernente l’entrata e la notificazione degli
+L’ordinanza del 14 gennaio 199815 concernente l’entrata e la notificazione degli
 stranieri è modificata come segue:
 Art. 9a
 ...
-Art. 20
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2002.
-
-10
-11
-12
+13
+14
+15
 
 RS 142.31
 [RU 1986 2346, 1990 1591 I n. 5 1879, 1992 1618 all. n. 6, 1993 1962 art. 36 n. 8,
@@ -520,7 +523,12 @@ RS 142.211. La modificazione qui appresso è inserita nell’O menzionata.
 7
 
 361.3
-
-8
+Art. 20
 
 Coordinamento e prestazioni di servizio della polizia
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2002.
+
+8
