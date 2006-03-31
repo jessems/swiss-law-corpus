@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/231"
 title: "Bundesgesetz vom 8. Oktober 1999 über die flankierenden Massnahmen bei entsandten Arbeitnehmerinnen und Arbeitnehmern und über die Kontrolle der in Normalarbeitsverträgen vorgesehenen Mindestlöhne (Entsendegesetz, EntsG)"
 short: "EntsG"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20040601-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/231/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-231-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Arbeitnehmer und flankierende Massnahmen
 
 (Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen
 und Arbeitnehmer)
-vom 8. Oktober 1999 (Stand am 3. Juni 2003)
+vom 8. Oktober 1999 (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 110 Absatz 1 Buchstaben a und b der Bundesverfassung1,
@@ -45,8 +45,7 @@ in einer Niederlassung oder einem Betrieb arbeiten, der zur Unternehmensgruppe d
 2 Der
 
 Begriff der Arbeitnehmerin und des Arbeitnehmers bestimmt sich nach
-schweizerischem Recht (Art. 319 ff. Obligationenrecht, OR3).
-
+schweizerischem Recht (Art. 319 ff. Obligationenrecht, OR3). Wer sich auf selbständige Erwerbstätigkeit beruft, hat diese gegenüber den zuständigen Kontrollorganen auf Verlangen nachzuweisen.4
 Art. 2
 
 Minimale Arbeits- und Lohnbedingungen
@@ -54,7 +53,30 @@ Minimale Arbeits- und Lohnbedingungen
 1 Die Arbeitgeber müssen den entsandten Arbeitnehmerinnen und Arbeitnehmern
 
 mindestens die Arbeits- und Lohnbedingungen garantieren, die in Bundesgesetzen,
-Verordnungen des Bundesrates, allgemein verbindlich erklärten Gesamtarbeitsverträgen und Normalarbeitsverträgen im Sinne von Artikel 360a OR4 in den folgenden
+Verordnungen des Bundesrates, allgemein verbindlich erklärten Gesamtarbeitsver-
+
+AS 2003 1370
+1
+SR 101
+2
+BBl 1999 6128
+3
+SR 220
+4
+Satz eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
+
+1
+
+823.20
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
+trägen und Normalarbeitsverträgen im Sinne von Artikel 360a OR5 in den folgenden
 Bereichen vorgeschrieben sind:
 a.
 
@@ -68,22 +90,6 @@ c.
 
 Mindestdauer der Ferien;
 
-AS 2003 1370
-1
-SR 101
-2
-BBl 1999 6128
-3
-SR 220
-4
-SR 220
-
-1
-
-823.20
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
 d.
 
 Arbeitssicherheit und Gesundheitsschutz am Arbeitsplatz;
@@ -96,13 +102,57 @@ f.
 
 Nichtdiskriminierung, namentlich Gleichbehandlung von Frau und Mann.
 
-2 Sind im Zusammenhang mit der Gewährung von Ferienansprüchen und Kinder-
+2 Sind im Zusammenhang mit der Sicherstellung von Lohnansprüchen, wie bei-
 
-zulagen Beiträge an Ausgleichskassen oder vergleichbare Einrichtungen durch
-allgemein verbindliche Gesamtarbeitsverträge vorgesehen, so gelten diese Bestimmungen auch für Arbeitgeber, welche Arbeitnehmer in die Schweiz entsenden,
-sofern das Land, in dem der Entsender seinen Sitz hat, eine gleiche Regelung kennt.
-Diese Bestimmung gilt nicht, wenn der Arbeitgeber nachweist, dass er Beiträge an
-eine solche Einrichtung im Staat seines Sitzes leistet.
+spielsweise Ferien, Feiertage oder Kinderzulagen, Beiträge an Ausgleichskassen
+oder vergleichbare Einrichtungen durch allgemein verbindlich erklärte Gesamtarbeitsverträge vorgesehen, so gelten diese Bestimmungen auch für Arbeitgeber, die
+Arbeitnehmerinnen und Arbeitnehmer in die Schweiz entsenden. Diese Bestimmung
+gilt nicht, wenn der Arbeitgeber nachweist, dass er für den gleichen Zeitabschnitt
+Beiträge an eine solche Einrichtung im Staat seines Sitzes leistet.6
+2bis Sieht ein allgemein verbindlich erklärter Gesamtarbeitsvertrag einen obligatorischen Beitrag an Weiterbildungskosten vor, so gelten die entsprechenden Bestimmungen auch für Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die
+Schweiz entsenden, sofern deren Entsendung länger als 90 Tage dauert.7
+2ter Sieht ein allgemein verbindlich erklärter Gesamtarbeitsvertrag die Hinterlegung
+
+einer Kaution durch den Arbeitgeber vor, so gelten die entsprechenden Bestimmungen auch für Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die Schweiz
+entsenden.8
+2quater Sieht ein allgemein verbindlich erklärter Gesamtarbeitsvertrag die Möglichkeit
+der Verhängung einer Konventionalstrafe durch die mit der Durchsetzung des Vertrages betrauten paritätischen Organe vor, so gelten die entsprechenden Bestimmun-
+
+5
+6
+
+7
+
+8
+
+2
+
+SR 220
+Fassung gemäss Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
+Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
+Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
+
+In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
+
+823.20
+
+gen bei Verstössen gegen Artikel 2 auch für Arbeitgeber, die Arbeitnehmerinnen
+und Arbeitnehmer in die Schweiz entsenden.9
 3 Die im Zusammenhang mit der Entsendung gewährten Entschädigungen gelten als
 
 Lohnbestandteil, sofern sie keinen Ersatz für tatsächlich getätigte Aufwendungen
@@ -152,48 +202,74 @@ Subunternehmer
 ausgeführt, so muss der Erstunternehmer, wie beispielsweise Total-, General- oder
 Hauptunternehmer, die Subunternehmer vertraglich verpflichten, dieses Gesetz
 einzuhalten.
-2
-
-In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
-
-823.20
-
 2 Fehlt eine solche Verpflichtung, so kann der Erstunternehmer für Verstösse von
 
 Subunternehmern gegen dieses Gesetz mit den Sanktionen nach Artikel 9 belegt
 werden; der Erstunternehmer haftet zudem zivilrechtlich für die Nichteinhaltung der
+9
+
+Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
+
+3
+
+823.20
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
 Mindestbedingungen nach Artikel 2. Erstunternehmer und Subunternehmer haften in
 diesem Fall solidarisch.
-Art. 6
+Art. 610
 
 Meldung
 
-1 Vor Beginn des Einsatzes hat der Arbeitgeber der zuständigen kantonalen Behörde
+1 Vor Beginn des Einsatzes muss der Arbeitgeber der vom Kanton nach Artikel 7
 
-nach Artikel 7 Absatz 1 Buchstabe d schriftlich und in der Amtssprache des Einsatzortes zu melden:
+Absatz 1 Buchstabe d bezeichneten Behörde schriftlich und in der Amtssprache des
+Einsatzortes die für die Durchführung der Kontrollen notwendigen Angaben melden,
+insbesondere:
 a.
 
-Zahl und Namen der entsandten Arbeitnehmerinnen und Arbeitnehmer;
+die Identität der in die Schweiz entsandten Personen;
 
 b.
 
-Datum des Arbeitsbeginns und voraussichtliche Dauer der Arbeiten;
+die in der Schweiz ausgeübte Tätigkeit;
 
 c.
 
-Art der auszuführenden Arbeiten;
-
-d.
-
-den genauen Ort, an dem die Arbeiten ausgeführt werden.
+den Ort, an dem die Arbeit ausgeführt wird.
 
 2 Der Arbeitgeber hat der Meldung nach Absatz 1 die Erklärung beizulegen, dass er
 
 von den Bedingungen nach den Artikeln 2 und 3 Kenntnis genommen hat und sich
 verpflichtet, sie einzuhalten.
-3 Der Bundesrat bezeichnet die Fälle, in denen von der Meldung abgesehen werden
+3 Die Arbeit darf frühestens acht Tage, nachdem der Einsatz gemeldet worden ist,
 
-kann.
+aufgenommen werden.
+4 Die vom Kanton nach Artikel 7 Absatz 1 Buchstabe d bezeichnete Behörde über-
+
+mittelt der kantonalen tripartiten Kommission sowie gegebenenfalls der durch den
+allgemein verbindlich erklärten Gesamtarbeitsvertrag der betreffenden Branche
+eingesetzten paritätischen Kommission unverzüglich eine Kopie der Meldung.
+5 Der Bundesrat präzisiert die Angaben, welche die Meldung enthalten muss. Er
+
+bezeichnet die Fälle:
+a.
+
+in denen von der Meldung abgesehen werden kann;
+
+b.
+
+in denen von der achttägigen Frist betreffend Arbeitsaufnahme abgewichen
+werden kann.
+
+6 Er regelt das Verfahren.
+
 Art. 7
 
 Kontrolle
@@ -202,12 +278,27 @@ Kontrolle
 
 a.
 
+10
+
+4
+
 bezüglich der Bestimmungen eines allgemein verbindlich erklärten Gesamtarbeitsvertrags: von den mit der Durchsetzung des Gesamtarbeitsvertrages
 betrauten paritätischen Organen;
 
+Fassung gemäss Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
+
+In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
+
+823.20
+
 b.
 
-bezüglich der Bestimmungen eines Normalarbeitsvertrages über Minimallöhne im Sinne von Artikel 360a OR5: von den durch die Kantone oder den
+bezüglich der Bestimmungen eines Normalarbeitsvertrages über Minimallöhne im Sinne von Artikel 360a OR11: von den durch die Kantone oder den
 Bund eingesetzten tripartiten Kommissionen (Art. 360b OR);
 
 c.
@@ -226,25 +317,64 @@ Amtssprache vorgelegt werden.
 3 Sind die notwendigen Dokumente nicht oder nicht mehr vorhanden, so hat der
 
 Arbeitgeber das Einhalten der gesetzlichen Bestimmungen zu beweisen, sofern er
-
-5
-
-SR 220
-
-3
-
-823.20
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
 nicht den Nachweis zu erbringen vermag, dass ihn am Verlust der Unterlagen kein
 Verschulden trifft.
 4 Der Arbeitgeber muss den Kontrollorganen jederzeit freien Zutritt zum Arbeits-
 
 platz und den Verwaltungsräumen gewähren.
-5 Bundesrat und Kantone regeln die Entschädigung der Organe, die mit der Kontrol-
+4bis Sieht ein allgemein verbindlich erklärter Gesamtarbeitsvertrag eine Regelung
 
-le der Gesetzesanwendung betraut sind.
+über die Auferlegung von Kontrollkosten vor, so gelten die entsprechenden Bestimmungen auch für Arbeitgeber, die Arbeitnehmerinnen und Arbeitnehmer in die
+Schweiz entsenden. In diesem Fall ist Artikel 9 Absatz 2 Buchstabe c nicht anwendbar.12
+5 Bundesrat und Kantone regeln die Entschädigung der Organe, die mit der Kontrolle der Gesetzesanwendung betraut sind.
+
+Art. 7a13
+
+Inspektoren
+
+1 Zur Erfüllung der Kontrollaufgaben nach Artikel 7 Absatz 1 Buchstabe b sowie
+
+der Beobachtungsaufgaben der tripartiten Kommissionen nach Artikel 360b Absätze 3–5 OR14 müssen die Kantone über eine ausreichende Zahl von Inspektoren
+verfügen. Sie können zur Erfüllung der Kontrollaufgaben nach Artikel 7 Absatz 1
+Buchstabe a eine Zusammenarbeit mit den paritätischen Organen vorsehen.
+11
+12
+
+13
+
+14
+
+SR 220
+Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
+Eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
+SR 220
+
+5
+
+823.20
+
+Arbeitsmarkt und Arbeitsbeschaffung
+
+2 Die Zahl der Inspektoren nach Absatz 1 bestimmt sich insbesondere nach der
+
+Grösse und der Struktur des betreffenden Arbeitsmarkts. Die Inspektoren arbeiten
+nach Möglichkeit mit anderen Arbeitsmarktinspektoren zusammen.
+3 Der Bund übernimmt 50 Prozent der von den Inspektoren verursachten Lohnkos-
+
+ten. Das Eidgenössische Volkswirtschaftsdepartement oder das von ihm bezeichnete
+Bundesamt kann mit den Kantonen Leistungsvereinbarungen treffen.
+4 Der Bundesrat regelt die Einzelheiten.
+
 Art. 8
 
 Zusammenarbeit
@@ -273,45 +403,43 @@ a.
 
 bei geringfügigen Verstössen gegen Artikel 2 und bei Verstössen gegen
 die Artikel 3 und 6 eine Verwaltungsbusse bis 5000 Franken aussprechen;
-Artikel 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 19746 ist anwendbar;
+Artikel 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 197415 ist anwendbar;
 
-b.
-
-bei Verstössen gegen Artikel 2, die nicht geringfügig sind, dem betreffenden
-Arbeitgeber verbieten, während ein bis fünf Jahren in der Schweiz seine
-Dienste anzubieten;
-
+b.16 bei Verstössen gegen Artikel 2, die nicht geringfügig sind, bei Verstössen im
+Sinne von Artikel 12 Absatz 1 oder bei Nichtbezahlung rechtskräftiger Bussen dem betreffenden Arbeitgeber verbieten, während ein bis fünf Jahren in
+der Schweiz seine Dienste anzubieten;
 c.
+
+15
+16
+
+6
 
 dem fehlbaren Arbeitgeber die Kontrollkosten ganz oder teilweise auferlegen.
 
-3 Die Behörde, die eine Sanktion ausspricht, stellt der zuständigen Bundesbehörde7
+SR 313.0
+Fassung gemäss Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
 
-eine Kopie ihres Entscheides zu. Diese führt eine Liste der Arbeitgeber, die Gegenstand einer rechtskräftigen Sanktion gewesen sind.
+In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
+
+823.20
+
+3 Die Behörde, die eine Sanktion ausspricht, stellt der zuständigen Bundesbehörde17
+
+eine Kopie ihres Entscheides zu. Diese führt eine Liste der Arbeitgeber, die Gegenstand einer rechtskräftigen Sanktion gewesen sind. Diese Liste ist öffentlich.18
 Art. 10
 
 Rechtsmittel
 
 Das Beschwerdeverfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom
-20. Dezember 19688 und nach dem Bundesrechtspflegegesetz vom 15. Januar 19929.
-
-6
-7
-8
-9
-
-4
-
-SR 313.0
-Gegenwärtig Staaatssekretariat für Wirtschaft (seco)
-SR 172.021
-SR 173.110
-
-In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
-
+20. Dezember 196819 und nach dem Bundesrechtspflegegesetz vom 15. Januar
+199220.
 Art. 11
-
-823.20
 
 Klagerecht
 
@@ -323,7 +451,7 @@ Strafbestimmungen
 
 1 Mit Busse bis zu 40 000 Franken wird bestraft, sofern nicht ein mit höherer Strafe
 
-bedrohtes Vergehen des Strafgesetzbuches10 vorliegt, wer:
+bedrohtes Vergehen des Strafgesetzbuches21 vorliegt, wer:
 a.
 
 in Verletzung der Auskunftspflicht wissentlich falsche Auskünfte erteilt oder
@@ -349,11 +477,35 @@ Strafverfolgung
 
 Strafbare Handlungen gegen dieses Gesetz werden von den Kantonen verfolgt und
 beurteilt.
+
+17
+18
+
+19
+20
+21
+
+Gegenwärtig Staaatssekretariat für Wirtschaft (seco).
+Satz eingefügt durch Art. 2 Ziff. 5 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
+SR 172.021
+SR 173.110
+SR 311.0
+
+7
+
+823.20
 Art. 14
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Aufsicht über den Vollzug
 
-Die zuständige Bundesbehörde11 beaufsichtigt den Vollzug dieses Gesetzes. Sie
+Die zuständige Bundesbehörde22 beaufsichtigt den Vollzug dieses Gesetzes. Sie
 kann den Kontrollorganen nach Artikel 7 Weisungen erteilen.
 Art. 15
 
@@ -362,32 +514,22 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten dieses Gesetzes; es gilt so lange das
 
-Abkommen vom 21. Juni 199912 zwischen der Schweizerischen Eidgenossenschaft
+Abkommen vom 21. Juni 199923 zwischen der Schweizerischen Eidgenossenschaft
 einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit in Kraft ist.
-
-10
-11
-12
-
-SR 311.0
-Gegenwärtig Staatssekretariat für Wirtschaft (seco)
-SR 0.142.112.681
-
-5
-
-823.20
-Datum des Inkrafttretens:13
+Datum des Inkrafttretens:24
 Anhang Ziff. 2 (Art. 360b und 360c OR): 1. Juni 2003
 alle übrigen Bestimmungen:
 1. Juni 2004
 
-13
+22
+23
+24
 
-6
+8
 
+Gegenwärtig Staatssekretariat für Wirtschaft (seco)
+SR 0.142.112.681
 BRB vom 14. Mai 2003 (AS 2003 1375)
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 In die Schweiz entsandte Arbeitnehmerinnen und Arbeitnehmer - BG
 
@@ -396,12 +538,12 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Bundesgesetz vom 18. Dezember 198714 über das Internationale Privatrecht
+1. Bundesgesetz vom 18. Dezember 198725 über das Internationale Privatrecht
 Ingress
 ...
 Art. 115 Absatz 3
 ...
-2. Obligationenrecht15
+2. Obligationenrecht26
 Art. 360a
 ...
 Art. 360b
@@ -415,19 +557,19 @@ Art. 360e
 Art. 360f
 ...
 
-14
-15
+25
+26
 
 SR 291. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
-7
+9
 
 823.20
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-3. Bundesgesetz vom 28. September 195616
+3. Bundesgesetz vom 28. September 195627
 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen
 Ingress
 ...
@@ -442,8 +584,8 @@ Art. 6
 Art. 20 Abs. 2
 ...
 
-16
+27
 
-8
+10
 
 SR 221.215.311. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
