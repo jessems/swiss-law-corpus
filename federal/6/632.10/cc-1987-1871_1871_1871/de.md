@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871"
 title: "Zolltarifgesetz vom 9. Oktober 1986 (ZTG)"
 short: "ZTG"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20060101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1871_1871_1871/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1871_1871_1871-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zolltarifgesetz
 632.10
 
 (ZTG)
-vom 9. Oktober 1986 (Stand am 13. Dezember 2005)
+vom 9. Oktober 1986 (Stand am 21. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 28 und 29 der Bundesverfassung1,
@@ -44,9 +44,9 @@ sind nach dem Bruttogewicht zu verzollen.
 2 Der Bundesrat erlässt Vorschriften zur Gewährleistung der Bruttoverzollung sowie
 
 zur Vermeidung von Missbräuchen und Unbilligkeiten, die sich aus dieser Verzollungsart ergeben können.
-3 Ist der Zollansatz auf je 100 kg festgelegt, so wird das für die Verzollung massge-
+3 Ist der Zollansatz auf je 100 kg festgelegt, so wird das für die Verzollung mass-
 
-bende Gewicht jeweils auf die nächsten 100 g aufgerundet.
+gebende Gewicht jeweils auf die nächsten 100 g aufgerundet.
 
 2. Abschnitt: Zolltarife
 Art. 3
@@ -392,20 +392,21 @@ Generaltarif26
 
 26
 
-Dieser Tarif und seine Änd. werden nicht mehr in der AS veröffentlicht, und er ist daher
-in der vorliegenden Sammlung nicht enthalten (Art. 15 Abs. 1 der Publikationsverordnung
-vom 17. Nov. 2004 – SR 170.512.1). Für den heutigen Stand dieses Tarifs, siehe AS 1987
-1876 2311, 1988 1067, 1989 139 Art. 1 1124 Art. 1 1214 2389 Art. 1, 1991 1599 Art. 1,
-1992 1232 Art. 1, 1993 955 Anhang 2004 Art. 1, 1994 1430 Art. 1 1634 Ziff. I 9 2785
-Art. 1, 1995 1829 4932 Art. 1, 2 5366, 1996 3310 Art. 1, 1997 2236 Ziff. II 2632 2633
-2831, 1998 1592 Art. 1, 1999 314 Art. 1 1514 Art. 1 1709 Art. 1 1727 Art. 1, 2001 2091
-Art. 1 2409 Art. 1 Abs. 2, 2002 3643, 2003 529 Art. 1, 2005 503 5447 Art. 1;
-SR 641.51 Anhang Ziff. 1, 641.61 Anhang 2 Ziff. 3.
+Der Generaltarif und seine Änd. werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) in der Amtlichen Sammlung nicht veröffentlicht
+(siehe AS 1987 1876 2311, 1988 1067, 1989 139 Art. 1 1124 Art. 1 2389 Art. 1,
+1991 1599 Art. 1, 1992 1232 Art. 1, 1993 955 Anhang 2004 Art. 1, 1994 1430 Art. 1 1634
+Ziff. I 9 2785 Art. 1, 1995 1829 Art. 1 4932 Art. 1 und 2 5366 Art. 1, 1996 3310 Art. 1,
+1997 2236 2632 Art. 1 2633 Art. 1 2831 Art. 1, 1998 1592 Art. 1, 1999 314 Art. 1 1514
+Art. 1 1709 Art. 1 1727 Art. 1, 2001 2091 Art. 1 2409 Art. 1 Abs. 2, 2002 3643,
+2003 529 Art. 1, 2005 503 Art. 1 und 2 5447 Art. 1, 2006 867; SR 641.51 Anhang Ziff. 1,
+641.61 Anhang 2 Ziff. 3).
 Der Text dieser Änd. kann bei der Oberzolldirektion, 3003 Bern, eingesehen werden.
-Ausserdem werden sie in den Generaltarif aufgenommen, der im Internet unter
-www.zoll.admin.ch publiziert wird.
-Die Änd. werden ebenfalls in den gestützt auf Art. 15 Abs. 2 dieses Gesetzes herausgegebenen Gebrauchszolltarif (D.3) übernommen, der von der Oberzolldirektion
-publiziert wird und bei ihr eingesehen und bezogen werden kann.
+Ausserdem werden diese Änd. in den Generaltarif aufgenommen, der im Internet unter
+www.ezv.admin.ch publiziert wird.
+Die Änd. werden ebenfalls in den gestützt auf Art. 15 Abs. 2 des vorliegenden Gesetzes
+herausgegebenen Zolltarif übernommen, der im Internet unter www.tares.ch konsultiert
+werden kann.
 
 7
 
