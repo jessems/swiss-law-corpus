@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Legge federale del 23 giugno 2000 sulla libera circolazione degli avvocati (Legge sugli avvocati, LLCA)"
 short: "LLCA"
 lang: "it"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20020801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20020801-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla libera circolazione degli avvocati
 935.61
 
 (Legge sugli avvocati, LLCA)
-del 23 giugno 2000 (Stato 30 luglio 2002)
+del 23 giugno 2000 (Stato 28 marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 95 della Costituzione federale1;
@@ -46,13 +46,7 @@ l’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS) p
 
 catura in uno Stato membro dell’UE o dell’AELS5 con uno dei titoli professionali
 elencati nell’allegato.
-Art. 3
 
-Rapporti con il diritto cantonale
-
-1 Rimane salvo il diritto dei Cantoni di stabilire, nei limiti della presente legge, le
-
-esigenze cui è subordinato l’ottenimento della patente di avvocato.
 RU 2002 863
 1
 RS 101
@@ -65,15 +59,20 @@ Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 200
 (RU 2002 2134 2135; FF 2002 2381).
 5
 Nuova espr. giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002
-(RU 2002 2134 2135; FF 2002 2381). E stato tenuto conto di questa modificazione in
-tutto il presente testo.
+(RU 2002 2134 2135; FF 2002 2381). E stato tenuto conto di questa modificazione in tutto il presente testo.
 
 1
 
 935.61
+Art. 3
 
 Servizi
 
+Rapporti con il diritto cantonale
+
+1 Rimane salvo il diritto dei Cantoni di stabilire, nei limiti della presente legge, le
+
+esigenze cui è subordinato l’ottenimento della patente di avvocato.
 2 Lo stesso vale per il diritto dei Cantoni di abilitare i titolari delle patenti di avvo-
 
 cato da essi rilasciate a esercitare la rappresentanza dinanzi alle loro autorità giudiziarie.
@@ -129,23 +128,23 @@ l’indirizzo professionale.
 
 di cui agli articoli 7 e 8.
 3 Pubblica l’iscrizione in un organo ufficiale cantonale.
-4 Le iscrizioni nel registro cantonale possono essere impugnate mediante ricorso
+4 Le iscrizioni nel registro cantonale possono essere impugnate mediante ricorso an-
 
-anche dall’associazione degli avvocati del Cantone interessato.
+che dall’associazione degli avvocati del Cantone interessato.
+
+2
+
+Legge sugli avvocati
+
 Art. 7
+
+935.61
 
 Condizioni di formazione
 
 1 Per poter essere iscritto nel registro, l’avvocato dev’essere titolare di una patente
 
 rilasciata dopo:
-
-2
-
-Legge sugli avvocati
-
-935.61
-
 a.
 
 studi in giurisprudenza conclusi con l’ottenimento di una licenza conferita
@@ -156,8 +155,8 @@ b.
 un praticantato di almeno un anno svolto in Svizzera e concluso con il superamento di un esame vertente su conoscenze giuridiche teoriche e pratiche.
 
 2 I Cantoni in cui l’italiano è lingua ufficiale possono riconoscere un diploma estero
-
 equivalente alla licenza ottenuto dopo studi in giurisprudenza in lingua italiana.
+
 Art. 8
 
 Condizioni personali
@@ -172,8 +171,7 @@ avere l’esercizio dei diritti civili;
 b.
 
 non aver subito condanne penali pronunciate per fatti incompatibili con
-l’esercizio della professione e la cui iscrizione non è stata cancellata dal
-casellario giudiziale;
+l’esercizio della professione e la cui iscrizione non è stata cancellata dal casellario giudiziale;
 
 c.
 
@@ -181,19 +179,17 @@ non essere gravato da attestati di carenza di beni;
 
 d.
 
-essere in grado di esercitare in piena indipendenza; può essere impiegato
-soltanto di persone iscritte a loro volta in un registro cantonale.
+essere in grado di esercitare in piena indipendenza; può essere impiegato soltanto di persone iscritte a loro volta in un registro cantonale.
 
 2 L’avvocato impiegato di un’organizzazione di pubblica utilità riconosciuta può
+
 chiedere di essere iscritto nel registro se adempie le condizioni di cui al capoverso 1
 lettere a-c e se la rappresentanza in giudizio si limita esclusivamente a mandati affidatigli nell’ambito dello scopo perseguito da tale organizzazione.
-
 Art. 9
 
 Radiazione dal registro
 
-L’avvocato che non adempie più una delle condizioni di iscrizione è radiato dal
-registro.
+L’avvocato che non adempie più una delle condizioni di iscrizione è radiato dal registro.
 Art. 10
 
 Consultazione del registro
@@ -218,17 +214,16 @@ dalle autorità cantonali di sorveglianza degli avvocati;
 d.
 
 dall’avvocato, per le indicazioni che lo concernono.
-
-2 Chiunque ha il diritto di sapere se un avvocato è iscritto nel registro e se è sospeso
-o definitivamente escluso dall’esercizio dell’avvocatura.
-
 3
 
 935.61
 
-Art. 11
-
 Servizi
+
+2 Chiunque ha il diritto di sapere se un avvocato è iscritto nel registro e se è sospeso
+
+o definitivamente escluso dall’esercizio dell’avvocatura.
+Art. 11
 
 Denominazione professionale
 
@@ -259,20 +254,17 @@ con cui ha rapporti professionali o privati;
 
 d.
 
-può pubblicizzare i servizi offerti, sempreché la pubblicità si limiti a fatti
-oggettivi e risponda ai bisogni d’informazione del pubblico;
+può pubblicizzare i servizi offerti, sempreché la pubblicità si limiti a fatti oggettivi e risponda ai bisogni d’informazione del pubblico;
 
 e.
 
-prima della conclusione di una causa, non può stipulare un accordo nel
-quale il suo cliente s’impegni a versargli parte dei proventi della causa anziché onorari; non può inoltre impegnarsi a rinunciare all’onorario in caso di
-soccombenza;
+prima della conclusione di una causa, non può stipulare un accordo nel quale
+il suo cliente s’impegni a versargli parte dei proventi della causa anziché onorari; non può inoltre impegnarsi a rinunciare all’onorario in caso di soccombenza;
 
 f.
 
 dev’essere assicurato entro limiti ragionevoli contro le conseguenze della
-sua responsabilità professionale, tenuto conto del genere e dell’entità dei
-rischi connessi con la sua attività;
+sua responsabilità professionale, tenuto conto del genere e dell’entità dei rischi connessi con la sua attività;
 
 g.
 
@@ -296,19 +288,19 @@ Art. 13
 
 Segreto professionale
 
-1 L’avvocato è tenuto, senza limiti di tempo e nei confronti di tutti, al segreto pro-
+1 L’avvocato è tenuto, senza limiti di tempo e nei confronti di tutti, al segreto profes-
 
-fessionale su quanto gli è stato confidato dai clienti a causa della sua professione. Il
-fatto di essere dispensato dal segreto professionale non obbliga l’avvocato a divulgare quanto gli è stato confidato.
-2 Vigila affinché i suoi ausiliari rispettino il segreto professionale.
-
+sionale su quanto gli è stato confidato dai clienti a causa della sua professione. Il
 4
 
 Legge sugli avvocati
 
-Art. 14
-
 935.61
+
+fatto di essere dispensato dal segreto professionale non obbliga l’avvocato a divulgare quanto gli è stato confidato.
+2 Vigila affinché i suoi ausiliari rispettino il segreto professionale.
+
+Art. 14
 
 Autorità cantonale di sorveglianza
 
@@ -323,6 +315,7 @@ Obbligo di comunicazione
 autorità giudiziarie e amministrative cantonali comunicano senza indugio
 all’autorità di sorveglianza del loro Cantone i fatti che potrebbero costituire una
 violazione delle regole professionali.
+
 2 Le
 
 autorità giudiziarie e amministrative federali comunicano senza indugio
@@ -338,8 +331,7 @@ cato non iscritto nel registro cantonale ne informa l’autorità di sorveglianz
 Cantone nel cui registro è iscritto l’avvocato.
 2 Se intende infliggere una misura disciplinare, consente all’autorità di sorveglianza
 
-del Cantone nel cui registro è iscritto l’avvocato di presentare osservazioni sul
-risultato dell’inchiesta.
+del Cantone nel cui registro è iscritto l’avvocato di presentare osservazioni sul risultato dell’inchiesta.
 3 L’esito del procedimento è notificato all’autorità di sorveglianza del Cantone nel
 
 cui registro è iscritto l’avvocato.
@@ -373,34 +365,33 @@ il divieto definitivo di esercitare.
 2 La multa può essere cumulata con la sospensione dall’esercizio dell’avvocatura o
 
 con il divieto definitivo di esercitare.
-3 Ove necessario, l’autorità di sorveglianza può decidere la sospensione anche a
+3 Ove necessario, l’autorità di sorveglianza può decidere la sospensione anche a ti-
 
-titolo cautelare.
+tolo cautelare.
+
+5
+
+935.61
 Art. 18
+
+Servizi
 
 Validità della sospensione dall’esercizio dell’avvocatura
 e del divieto definitivo di esercitare
 
 1 La sospensione dall’esercizio dell’avvocatura e il divieto definitivo di esercitare
+
 sono validi in tutto il territorio della Confederazione.
 2 Sono comunicati alle autorità di sorveglianza degli altri Cantoni.
 
-5
-
-935.61
-
 Art. 19
-
-Servizi
 
 Prescrizione
 
 1 L’azione disciplinare si prescrive in un anno dal giorno in cui l’autorità di sorve-
 
 glianza è venuta a conoscenza dei fatti contestati.
-2 La prescrizione è interrotta da qualsiasi atto istruttorio dell’autorità di sorveglian-
-
-za.
+2 La prescrizione è interrotta da qualsiasi atto istruttorio dell’autorità di sorveglianza.
 3 L’azione disciplinare decade definitivamente dieci anni dopo la commissione dei
 
 fatti contestati.
@@ -430,6 +421,7 @@ Principi
 cittadino di uno Stato membro dell’UE o dell’AELS abilitato a esercitare
 l’avvocatura nello Stato di provenienza con uno dei titoli professionali elencati
 nell’allegato può esercitare la rappresentanza in giudizio in Svizzera a titolo di prestazione di servizi.
+
 2 L’avvocato prestatore di servizi non è iscritto nel registro cantonale degli avvocati.
 
 Art. 22
@@ -438,31 +430,32 @@ Prova della qualità di avvocato
 
 Le autorità giudiziarie federali e cantonali e le autorità di sorveglianza degli avvocati
 possono chiedere al prestatore di servizi di documentare la sua qualità di avvocato.
-Art. 23
-
-Obbligo di agire di concerto con un avvocato iscritto nel registro
-
-Nell’esercizio delle attività per le quali è obbligatorio il ministero di un avvocato,
-l’avvocato prestatore di servizi agisce di concerto con un avvocato iscritto nel registro cantonale degli avvocati.
 
 6
 
 Legge sugli avvocati
 
-Art. 24
+Art. 23
 
 935.61
 
+Obbligo di agire di concerto con un avvocato iscritto nel registro
+
+Nell’esercizio delle attività per le quali è obbligatorio il ministero di un avvocato,
+l’avvocato prestatore di servizi agisce di concerto con un avvocato iscritto nel registro cantonale degli avvocati.
+Art. 24
+
 Denominazione professionale
 
-L’avvocato prestatore di servizi fa uso del suo titolo professionale di origine espresso nella lingua o in una delle lingue ufficiali dello Stato di provenienza, con indicazione dell’organizzazione professionale cui appartiene o della giurisdizione presso
-la quale è abilitato a esercitare in applicazione della legislazione di tale Stato.
+L’avvocato prestatore di servizi fa uso del suo titolo professionale di origine espresso nella lingua o in una delle lingue ufficiali dello Stato di provenienza, con indicazione dell’organizzazione professionale cui appartiene o della giurisdizione presso la
+quale è abilitato a esercitare in applicazione della legislazione di tale Stato.
 Art. 25
 
 Regole professionali
 
-L’avvocato prestatore di servizi è soggetto alle regole professionali di cui all’articolo 12, eccettuata quella concernente le difese d’ufficio e i mandati di gratuito
-patrocinio (lett. g) e quella relativa al registro (lett. j).
+L’avvocato prestatore di servizi è soggetto alle regole professionali di cui all’articolo
+12, eccettuata quella concernente le difese d’ufficio e i mandati di gratuito patrocinio
+(lett. g) e quella relativa al registro (lett. j).
 Art. 26
 
 Comunicazione delle misure disciplinari
@@ -484,6 +477,7 @@ cittadino di uno Stato membro dell’UE o dell’AELS abilitato a esercitare
 l’avvocatura nello Stato di provenienza con uno dei titoli elencati nell’allegato può
 esercitare permanentemente la rappresentanza in giudizio in Svizzera con il proprio
 titolo professionale di origine se è iscritto presso un’autorità cantonale di sorveglianza degli avvocati.
+
 2 Gli articoli 23-25 si applicano anche agli avvocati di cui al capoverso 1.
 
 Art. 28
@@ -494,32 +488,30 @@ Iscrizione presso l’autorità di sorveglianza
 
 dell’UE o dell’AELS autorizzati a esercitare permanentemente la rappresentanza in
 giudizio in Svizzera con il loro titolo professionale di origine.
-2 L’avvocato si iscrive presso l’autorità di sorveglianza del Cantone in cui dispone
-di un indirizzo professionale. Documenta la sua qualità di avvocato presentando un
-documento attestante che è iscritto presso l’autorità competente dello Stato di provenienza; tale attestato non deve essere stato rilasciato prima dei tre mesi precedenti
-la sua presentazione.
-3 Dopo aver iscritto l’avvocato all’albo, l’autorità di sorveglianza ne informa l’auto-
+2 L’avvocato si iscrive presso l’autorità di sorveglianza del Cantone in cui dispone di
 
-rità competente dello Stato di provenienza.
+un indirizzo professionale. Documenta la sua qualità di avvocato presentando un
+documento attestante che è iscritto presso l’autorità competente dello Stato di prove-
 
 7
 
 935.61
 
-Art. 29
-
 Servizi
+
+nienza; tale attestato non deve essere stato rilasciato prima dei tre mesi precedenti la
+sua presentazione.
+3 Dopo aver iscritto l’avvocato all’albo, l’autorità di sorveglianza ne informa l’autorità competente dello Stato di provenienza.
+
+Art. 29
 
 Cooperazione con l’autorità competente dello Stato di provenienza
 
 1 Prima di aprire un procedimento disciplinare contro un avvocato cittadino di uno
 
 Stato membro dell’UE o dell’AELS che esercita permanentemente la rappresentanza
-in giudizio in Svizzera con il proprio titolo professionale di origine, l’autorità di
-sorveglianza informa l’autorità competente dello Stato di provenienza.
-2 Durante il procedimento disciplinare, l’autorità di sorveglianza coopera con l’auto-
-
-rità competente dello Stato di provenienza, offrendole segnatamente la possibilità di
+in giudizio in Svizzera con il proprio titolo professionale di origine, l’autorità di sorveglianza informa l’autorità competente dello Stato di provenienza.
+2 Durante il procedimento disciplinare, l’autorità di sorveglianza coopera con l’autorità competente dello Stato di provenienza, offrendole segnatamente la possibilità di
 presentare osservazioni.
 
 Sezione 6:
@@ -541,13 +533,12 @@ b.
 
 è stato iscritto per almeno tre anni all’albo degli avvocati che esercitano con
 il loro titolo professionale di origine e dimostra che:
-1. durante questo periodo ha esercitato un’attività effettiva e regolare
-riguardante il diritto svizzero, o
+1. durante questo periodo ha esercitato un’attività effettiva e regolare riguardante il diritto svizzero, o
 2. pur avendo esercitato l’attività di cui al numero 1 per un periodo inferiore, ha sostenuto con successo un colloquio di verifica delle competenze professionali (art. 32).
 
 2 L’avvocato che adempie le condizioni di cui al capoverso 1 ha i medesimi diritti e
-obblighi degli avvocati titolari di una patente cantonale iscritti nel registro.
 
+obblighi degli avvocati titolari di una patente cantonale iscritti nel registro.
 Art. 31
 
 Prova attitudinale
@@ -555,28 +546,28 @@ Prova attitudinale
 1 Alla prova attitudinale sono ammessi gli avvocati cittadini degli Stati membri
 
 dell’UE o dell’AELS che:
+
+8
+
 a.
 
-hanno seguito con successo un ciclo di studi di una durata minima di tre
-anni in un’università e, se del caso, la formazione professionale richiesta
-oltre al ciclo di studi universitari, e
+hanno seguito con successo un ciclo di studi di una durata minima di tre anni
+in un’università e, se del caso, la formazione professionale richiesta oltre al
+ciclo di studi universitari, e
 
 b.
 
 sono in possesso di un diploma che consente loro l’esercizio dell’avvocatura
 in uno Stato membro dell’UE o dell’AELS.
 
-2 Gli avvocati di cui al capoverso 1 devono sostenere la prova attitudinale dinanzi
-
-alla commissione degli esami d’avvocatura del Cantone nel cui registro intendono
-essere iscritti.
-
-8
-
 Legge sugli avvocati
 
 935.61
 
+2 Gli avvocati di cui al capoverso 1 devono sostenere la prova attitudinale dinanzi
+
+alla commissione degli esami d’avvocatura del Cantone nel cui registro intendono
+essere iscritti.
 3 La prova attitudinale verte su materie previste nel programma dell’esame cantonale
 
 di avvocatura che sono sostanzialmente diverse da quelle comprese nella formazione
@@ -588,17 +579,16 @@ Art. 32
 
 Colloquio di verifica delle competenze professionali
 
-1 Il colloquio di verifica delle competenze professionali è condotto dalla commissio-
+1 Il colloquio di verifica delle competenze professionali è condotto dalla commis-
 
-ne degli esami d’avvocatura del Cantone nel cui registro l’avvocato intende essere
-iscritto.
+sione degli esami d’avvocatura del Cantone nel cui registro l’avvocato intende essere iscritto.
 2 La commissione si fonda segnatamente sulle informazioni e sui documenti forniti
 
 dall’avvocato in merito alla sua attività in Svizzera.
 3 Prende in considerazione le conoscenze e l’esperienza professionale dell’avvocato
+
 in materia di diritto svizzero nonché la sua partecipazione a corsi o seminari che
 vertono su tale diritto.
-
 Art. 33
 
 Denominazione professionale
@@ -609,7 +599,9 @@ cui registro è iscritto, della propria denominazione professionale di origine.
 Sezione 7: Procedura
 Art. 34
 1 I Cantoni disciplinano la procedura.
-2 Prevedono una procedura semplice e rapida per l’esame delle condizioni d’iscrizione nel registro cantonale degli avvocati.
+2 Prevedono una procedura semplice e rapida per l’esame delle condizioni d’iscri-
+
+zione nel registro cantonale degli avvocati.
 
 Sezione 8: Disposizioni finali
 Art. 35
@@ -617,8 +609,6 @@ Art. 35
 Diritto vigente: abrogazione e modifica
 
 La legge federale del 16 dicembre 19436 sull’organizzazione giudiziaria è modificata come segue:
-Ingresso
-...
 
 6
 
@@ -630,6 +620,8 @@ RS 173.110. Le modificazioni qui appresso sono inserite nell’O menzionata.
 
 Servizi
 
+Ingresso
+...
 Art. 29 cpv. 2
 ...
 Art. 29 cpv. 3
@@ -639,8 +631,7 @@ Art. 36
 
 Diritto transitorio
 
-I titolari di patenti di avvocato rilasciate conformemente al diritto cantonale previgente sono iscritti in un registro cantonale se avrebbero potuto ottenere un’autorizzazione di esercitare negli altri Cantoni in virtù dell’articolo 196 numero 5 della
-Costituzione federale.
+I titolari di patenti di avvocato rilasciate conformemente al diritto cantonale previgente sono iscritti in un registro cantonale se avrebbero potuto ottenere un’autorizzazione di esercitare negli altri Cantoni in virtù dell’articolo 196 numero 5 della Costituzione federale.
 Art. 37
 
 Referendum ed entrata in vigore
@@ -651,11 +642,12 @@ Referendum ed entrata in vigore
 e 10 capoverso 1 lettera b e le sezioni 4, 5 e 6 entrano in vigore soltanto in caso di
 entrata in vigore dell’Accordo del 21 giugno 19997 tra la Confederazione Svizzera,
 da una parte, e la Comunità europea e i suoi Stati membri, dall’altra, sulla libera circolazione delle persone.
-3 Per i cittadini di Stati membri dell’AELS, l’articolo 2 capoversi 2 e 3 e l’articolo 10 capoverso 1 lettera b cosí come le sezioni 4, 5 e 6 entrano in vigore unicamente in caso di entrata in vigore della legge federale del 14 dicembre 20018 relativa
+3 Per i cittadini di Stati membri dell’AELS, l’articolo 2 capoversi 2 e 3 e l’artico-
+
+lo 10 capoverso 1 lettera b cosí come le sezioni 4, 5 e 6 entrano in vigore unicamente in caso di entrata in vigore della legge federale del 14 dicembre 20018 relativa
 alle disposizioni concernenti la libera circolazione delle persone dell’Accordo del
 21 giugno 2001 di emendamento della Convenzione del 4 gennaio 1960 istitutiva
 dell’Associazione europea di libero scambio (AELS).9
-
 Data dell’entrata in vigore: 1° giugno 200210
 
 7
@@ -667,8 +659,8 @@ Data dell’entrata in vigore: 1° giugno 200210
 
 RS 0.142.112.681
 RU 2002 685. Questa legge è entrata in vigore il 1° giu. 2002.
-Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002 (RU 2002 2134
-2135; FF 2002 2381).
+Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002
+(RU 2002 2134 2135; FF 2002 2381).
 DF del 24 aprile 2002 (RU 2002 872)
 
 935.61
@@ -678,50 +670,74 @@ Legge sugli avvocati
 Allegato11
 (art. 21 cpv. 1 e 27 cpv.1)
 
-Elenco dei titoli professionali negli Stati membri dell’UE e
-dell’AELS secondo le direttive 77/249/CEE e 98/5/CE
+Elenco dei titoli professionali negli Stati membri dell’UE
+e dell’AELS secondo le direttive 77/249/CEE e 98/5/CE
+Austria
 Belgio
+Cipro
 Danimarca
+Estonia
+Finlandia
+Francia
 Germania
 Grecia
-Spagna
-Francia
 Irlanda
 Islanda
 Italia
+Lettonia
 Liechtenstein
+Lituania
 Lussemburgo
+Malta
 Norvegia
 Paesi Bassi
-Austria
+Polonia
 Portogallo
-Finlandia
-Svezia
 Regno Unito
+Repubblica Ceca
+Slovacchia
+Slovenia
+Spagna
+Svezia
+Ungheria
 
 11
 
-Avocat/Advocaat/Rechtsanwalt
-Advokat
 Rechtsanwalt
-∆ικηγοροζ
-Abogado/Advocat/Avogado/Abokatu
+Avocat/Advocaat/Rechtsanwalt
+Δικηγόρος
+Advokat
+Vandeadvokaat
+Asianajaja/Advokat
 Avocat
+Rechtsanwalt
+Δικηγοροζ
 Barrister, Solicitor
 Lögmaur
 Avvocato
+Zvērināts advokāts
 Rechtsanwalt
+Advokatas
 Avocat
+Avukat/Prokuratur Legali
 Advokat
 Advocaat
-Rechtsanwalt
+Adwokat/Radca prawny
 Advogado
-Asianajaja/Advokat
-Advokat
 Advocate/Barrister/Solicitor
+Advokát
+Advokát/Komerčný právnik
+Odvetnik/Odvetnica
+Abogado/Advocat/Avogado/Abokatu
+Advokat
+Ügyvéd
 
-Aggiornato dal n. I della LF del 22 mar. 2002, in vigore dal 1° ago. 2002
-(RU 2002 2134 2135; FF 2002 2381).
+Aggiornato dal n. I della LF del 22 mar. 2002 (RU 2002 2134 2135; FF 2002 2381) e
+dall'art. 2 n. 16 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero,
+mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati
+membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993;
+FF 2004 5203 5863).
 
 11
 

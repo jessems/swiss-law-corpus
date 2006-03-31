@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/153"
 title: "Loi fédérale du 23 juin 2000 sur la libre circulation des avocats (Loi sur les avocats, LLCA)"
 short: "LLCA"
 lang: "fr"
-version: "2002-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20020801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20020801-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/153/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-153-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la libre circulation des avocats
 935.61
 
 (Loi sur les avocats, LLCA)
-du 23 juin 2000 (Etat le 30 juillet 2002)
+du 23 juin 2000 (Etat le 28 mars 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 95 de la Constitution1,
@@ -63,13 +63,11 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
 1er août 2002 (RO 2002 2134 2135; FF 2002 2477).
 5
 Nouvelle expression selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er août 2002 (RO 2002 2134 2135; FF 2002 2477). Il a été tenu compte de cette
-modification dans tout le présent texte.
+1er août 2002 (RO 2002 2134 2135; FF 2002 2477). Il a été tenu compte de cette modification dans tout le présent texte.
 
 1
 
 935.61
-
 Art. 3
 
 Services
@@ -97,8 +95,8 @@ Registre cantonal des avocats
 
 1 Chaque canton institue un registre des avocats qui disposent d’une adresse profes-
 
-sionnelle sur le territoire cantonal et qui remplissent les conditions prévues aux
-art. 7 et 8.
+sionnelle sur le territoire cantonal et qui remplissent les conditions prévues aux art. 7
+et 8.
 2 Le registre contient les données personnelles suivantes:
 
 a.
@@ -153,15 +151,17 @@ Conditions de formation
 a.
 
 des études de droit sanctionnées soit par une licence délivrée par une université suisse, soit par un diplôme équivalent délivré par une université de l’un
-des Etats qui ont conclu avec la Suisse un accord de reconnaissance mutuelle des diplômes;
+des Etats qui ont conclu avec la Suisse un accord de reconnaissance mutuelle
+des diplômes;
 
 b.
 
 un stage d’une durée d’un an au moins effectué en Suisse et sanctionné par
 un examen portant sur les connaissances juridiques théoriques et pratiques.
 
-2 Les cantons dans lesquels l’italien est langue officielle peuvent reconnaître un diplôme étranger obtenu en langue italienne.
+2 Les cantons dans lesquels l’italien est langue officielle peuvent reconnaître un di-
 
+plôme étranger obtenu en langue italienne.
 Art. 8
 
 Conditions personnelles
@@ -188,10 +188,10 @@ d.
 que par des personnes elles-mêmes inscrites dans un registre cantonal.
 
 2 L’avocat qui est employé par une organisation reconnue d’utilité publique peut
+
 demander à être inscrit au registre à condition de remplir les conditions prévues à
 l’al. 1, let. a à c, et de limiter son activité de défenseur à des mandats concernant
 strictement le but visé par cette organisation.
-
 Art. 9
 
 Radiation du registre
@@ -221,8 +221,8 @@ d.
 l’avocat, pour les indications qui le concernent.
 
 2 Toute personne a le droit de demander si un avocat est inscrit au registre et s’il fait
-l’objet d’une interdiction de pratiquer.
 
+l’objet d’une interdiction de pratiquer.
 3
 
 935.61
@@ -236,7 +236,9 @@ Titre professionnel
 1 L’avocat fait usage de son titre professionnel d’origine ou du titre équivalent déli-
 
 vré dans le canton au registre duquel il est inscrit.
-2 Dans ses relations d’affaires, il mentionne son inscription à un registre ou un barreau cantonal.
+2 Dans ses relations d’affaires, il mentionne son inscription à un registre ou un bar-
+
+reau cantonal.
 
 Section 3
 
@@ -253,8 +255,7 @@ il exerce sa profession avec soin et diligence;
 
 b.
 
-il exerce son activité professionnelle en toute indépendance, en son nom
-personnel et sous sa propre responsabilité;
+il exerce son activité professionnelle en toute indépendance, en son nom personnel et sous sa propre responsabilité;
 
 c.
 
@@ -269,8 +270,7 @@ e.
 
 il ne peut pas, avant la conclusion d’une affaire, passer une convention avec
 son client par laquelle ce dernier accepterait de faire dépendre les honoraires
-du résultat de l’affaire; il ne peut pas non plus s’engager à renoncer à ses
-honoraires en cas d’issue défavorable du procès;
+du résultat de l’affaire; il ne peut pas non plus s’engager à renoncer à ses honoraires en cas d’issue défavorable du procès;
 
 f.
 
@@ -324,6 +324,7 @@ Devoir de communication
 
 autorités judiciaires et administratives cantonales annoncent sans retard à
 l’autorité de surveillance de leur canton les faits susceptibles de constituer une violation des règles professionnelles.
+
 2 Les
 
 autorités judiciaires et administratives fédérales annoncent sans retard à
@@ -342,8 +343,8 @@ canton au registre duquel l’avocat est inscrit.
 surveillance du canton au registre duquel l’avocat est inscrit la possibilité de déposer
 ses observations sur le résultat de l’enquête.
 3 Le résultat de la procédure doit être communiqué à l’autorité de surveillance du
-
 canton au registre duquel l’avocat est inscrit.
+
 Art. 17
 
 Mesures disciplinaires
@@ -372,9 +373,9 @@ e.
 l’interdiction définitive de pratiquer.
 
 2 L’amende peut être cumulée avec une interdiction de pratiquer.
-3 Si nécessaire, l’autorité de surveillance peut retirer provisoirement l’autorisation
+3 Si nécessaire, l’autorité de surveillance peut retirer provisoirement l’autorisation de
 
-de pratiquer.
+pratiquer.
 Art. 18
 
 Interdiction de pratiquer
@@ -385,7 +386,6 @@ Interdiction de pratiquer
 5
 
 935.61
-
 Art. 19
 
 Services
@@ -410,6 +410,7 @@ Radiation des mesures disciplinaires
 
 prononcé.
 2 L’interdiction temporaire de pratiquer est radiée du registre dix ans après la fin de
+
 ses effets.
 
 Section 4
@@ -487,6 +488,7 @@ Inscription au tableau
 l’UE ou de l’AELE autorisés à pratiquer la représentation en justice en Suisse de
 manière permanente sous leur titre d’origine.
 2 L’avocat s’inscrit auprès de l’autorité de surveillance du canton sur le territoire
+
 duquel il a une adresse professionnelle. Il établit sa qualité d’avocat en produisant
 une attestation de son inscription auprès de l’autorité compétente de son Etat de
 provenance; cette attestation ne doit pas dater de plus de trois mois.
@@ -510,7 +512,9 @@ provenance.
 
 Services
 
-2 L’autorité de surveillance coopère avec l’autorité compétente de l’Etat de provenance pendant la procédure disciplinaire en lui donnant notamment la possibilité de
+2 L’autorité de surveillance coopère avec l’autorité compétente de l’Etat de prove-
+
+nance pendant la procédure disciplinaire en lui donnant notamment la possibilité de
 déposer des observations.
 
 Section 6
@@ -538,8 +542,8 @@ en droit suisse et qu’il a passé avec succès un entretien de vérification
 de ses compétences professionnelles (art. 32).
 
 2 Il jouit alors des mêmes droits et obligations qu’un avocat titulaire d’un brevet
-cantonal inscrit au registre.
 
+cantonal inscrit au registre.
 Art. 31
 
 Epreuve d’aptitude
@@ -558,8 +562,11 @@ b.
 possèdent un diplôme permettant l’exercice de la profession d’avocat dans
 un Etat membre de l’UE ou de l’AELE.
 
-2 La commission des examens d’avocat du canton au registre duquel l’avocat souhaite être inscrit lui fait passer une épreuve d’aptitude.
+2 La commission des examens d’avocat du canton au registre duquel l’avocat sou-
+
+haite être inscrit lui fait passer une épreuve d’aptitude.
 3 L’épreuve porte sur les matières qui figurent au programme de l’examen cantonal
+
 d’accès à la profession d’avocat, et qui sont substantiellement différentes de celles
 comprises dans le cadre de la formation suivie par le candidat dans son Etat de provenance. Le contenu de l’épreuve est fixé compte tenu également de l’expérience
 professionnelle du candidat.
@@ -580,11 +587,12 @@ Entretien de vérification des compétences professionnelles
 haite être inscrit est compétente pour évaluer les compétences professionnelles de
 l’avocat lors d’un entretien.
 2 Elle se base notamment sur les informations et les documents produits par l’avocat
+
 et relatifs à son activité en Suisse.
 3 Elle prend en compte les connaissances et l’expérience professionnelle de l’avocat
+
 en droit suisse, ainsi que sa participation à des cours ou des séminaires portant sur le
 droit suisse.
-
 Art. 33
 
 Titre professionnel
@@ -627,7 +635,6 @@ RS 173.110. Les modifications mentionnées ci-dessous sont insérées dans ladit
 9
 
 935.61
-
 Art. 36
 
 Services
@@ -636,7 +643,6 @@ Droit transitoire
 
 Les titulaires de brevets d’avocat délivrés conformément à l’ancien droit cantonal
 sont inscrits à un registre cantonal s’ils pouvaient obtenir une autorisation de pratiquer dans les autres cantons en vertu de l’art. 196, ch. 5, de la Constitution.
-
 Art. 37
 
 Référendum et entrée en vigueur
@@ -651,7 +657,7 @@ en vigueur.
 
 let. b, ainsi que les sections 4 à 6 n’entrent en vigueur que si la loi fédérale du
 14 décembre 2001 relative aux dispositions concernant la libre circulation des personnes de l’Accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)8 entre elle-même en vigueur. 9
-Date de l'entrée en vigueur: 1er juin 200210
+Date de l’entrée en vigueur: 1er juin 200210
 
 7
 8
@@ -675,48 +681,73 @@ Annexe11
 
 Liste des titres professionnels dans les Etats membres de l’UE et
 de l’AELE selon les directives 77/249/CEE et 98/5/CE
-Allemagne:
-Autriche:
-Belgique:
-Danemark:
-Espagne:
-Finlande:
-France:
-Grèce:
-Irlande:
+Allemagne
+Autriche
+Belgique
+Chypre
+Danemark
+Espagne
+Estonie
+Finlande
+France
+Grèce
+Hongrie
+Irlande
 Islande
-Italie:
+Italie
+Lettonie
 Liechtenstein
-Luxembourg:
+Lituanie
+Luxembourg
+Malte
 Norvège
-Pays-Bas:
+Pays-Bas
+Pologne
 Portugal:
-Royaume-Uni:
-Suède:
+République tchèque
+Royaume-Uni
+Slovaquie
+Slovénie
+Suède
 
 11
 
 Rechtsanwalt
 Rechtsanwalt
 Avocat/Advocaat/Rechtsanwalt
+Δικηγόρος
 Advokat
 Abogado/Advocat/Avogado/Abokatu
+Vandeadvokaat
 Asianajaja/Advokat
 Avocat
-∆ικηγορος
+Δικηγορος
+Ügyvéd
 Barrister, Solicitor
 Lögmaur
 Avvocato
+Zvērināts advokāts
 Rechtsanwalt
+Advokatas
 Avocat
+Avukat/Prokuratur Legali
 Advokat
 Advocaat
+Adwokat/Radca prawny
 Advogado
+Advokát
 Advocate/Barrister/Solicitor
+Advokát/Komerčný právnik
+Odvetnik/Odvetnica
 Advokat
 
-Mise à jour selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le
-1er août 2002 (RO 2002 2134 2135; FF 2002 2477).
+Mise à jour selon le ch. I de la LF du 22 mars 2002 (RO 2002 2134; FF 2002 2477)
+et l’art. 2 ch. 16 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot.
+relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats
+membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres
+de la CE et portant approbation de la révision des mesures d’accompagnement concernant
+la libre circulation des personnes, en vigueur depuis le 1er avril 2006
+(RO 2006 979 994; FF 2004 5523 6187).
 
 11
 
