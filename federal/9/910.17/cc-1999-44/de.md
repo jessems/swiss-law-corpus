@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Verordnung vom 7. Dezember 1998 über Flächen- und Verarbeitungsbeiträge im Ackerbau (Ackerbaubeitragsverordnung, ABBV)"
 short: "ABBV"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20050701-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Flächen- und Verarbeitungsbeiträge im Ackerbau
 (Ackerbaubeitragsverordnung, ABBV)
-vom 7. Dezember 1998 (Stand am 28. Dezember 2004)
+vom 7. Dezember 1998 (Stand am 21. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 177 Absatz 1 und 180 Absatz 3 des Landwirtschaftsgesetzes
@@ -92,6 +92,17 @@ Landwirtschaft
 4 Für angestammte Flächen in der ausländischen Wirtschaftszone betragen die Bei-
 
 tragssätze 75 Prozent der Sätze für das Inland.
+5 Von
+
+den Anbaubeiträgen werden die EU-Direktzahlungen abgezogen, die für
+angestammte Flächen in der ausländischen Wirtschaftszone gemäss Verordnung
+(EG) Nr. 1782/2003 des Rates vom 29. September 2003 ausgerichtet werden, soweit
+diese nicht gemäss Artikel 67 Absatz 4 Buchstabe d der Direktzahlungsverordnung
+vom 7. Dezember 19989 von den Direktzahlungen abgezogen werden.10
+
+6 Für die Berechnung der Abzüge sind die EU-Direktzahlungen massgebend, die für
+
+das Vorjahr ausgerichtet wurden.11
 Art. 2
 
 Voraussetzungen und Auflagen
@@ -100,26 +111,57 @@ Voraussetzungen und Auflagen
 
 a.
 
-... 9
+... 12
 
 b.
 
 der Bewirtschafter oder die Bewirtschafterin den ökologischen Leistungsnachweis nach dem 1. Titel 3. Kapitel der Direktzahlungsverordnung vom
-7. Dezember 199810 erbringt;
+7. Dezember 199813 erbringt;
 
-c.11 auf dem Betrieb ein Arbeitsbedarf von mindestens 0,25 Standard-Arbeitskräften besteht;
-d.12 mindestens 50 Prozent der Arbeiten, die für die Bewirtschaftung des
+c.14 auf dem Betrieb ein Arbeitsbedarf von mindestens 0,25 Standard-Arbeitskräften besteht;
+d.15 mindestens 50 Prozent der Arbeiten, die für die Bewirtschaftung des
 Betriebs erforderlich sind, von betriebseigenen Arbeitskräften ausgeführt
 werden; der Arbeitsaufwand berechnet sich nach dem Arbeitsvoranschlag,
 Ausgabe 1996, der Eidgenössischen Forschungsanstalt für Agrarwirtschaft
 und Landtechnik Tänikon.
-2 Für den Anbau von Hanf darf nur zertifiziertes Saatgut nach der Saat- und Pflanzgut-Verordnung des EVD vom 7. Dezember 199813 verwendet werden. Zum Nachweis der Verwendung von zertifiziertem Saatgut sind sämtliche Etiketten der verwendeten Sorten oder sonstige Beweisunterlagen vorzulegen.14
+2 Für den Anbau von Hanf darf nur zertifiziertes Saatgut nach der Saat- und Pflanzgut-Verordnung des EVD vom 7. Dezember 199816 verwendet werden. Zum Nachweis der Verwendung von zertifiziertem Saatgut sind sämtliche Etiketten der verwendeten Sorten oder sonstige Beweisunterlagen vorzulegen.17
 
 Art. 3
 
 Beitragsausschluss
 
 Keine Beiträge werden ausgerichtet für:
+9
+10
+11
+12
+13
+14
+15
+16
+17
+
+2
+
+SR 910.13
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 885).
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 885).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5345).
+SR 910.13
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5345).
+Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
+SR 916.151.1
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 5345).
+
+Ackerbaubeitragsverordnung
+
+910.17
+
 a.
 
 Flächen ausserhalb der landwirtschaftlichen Nutzfläche;
@@ -132,41 +174,15 @@ c.
 
 Parzellen oder Parzellenteile mit hohem Besatz an Problemunkräutern, insbesondere Blacken, Ackerkratzdisteln, Quecken oder Flughafer;
 
-d.15 Flächen mit Kulturen nach Artikel 1 Absatz 1 Buchstabe a (ausgenommen
+d.18 Flächen mit Kulturen nach Artikel 1 Absatz 1 Buchstabe a (ausgenommen
 Hanf) und b, die vor ihrem Reifezustand und nicht zur Körnergewinnung
 geerntet werden;
-
-9
-10
-11
-12
-13
-14
-15
-
-2
-
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5345).
-SR 910.13
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5345).
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
-SR 916.151.1
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 5345).
-Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
-
-Ackerbaubeitragsverordnung
-
 e.
-
-910.17
 
 Flächen mit Kulturen nach Artikel 1 Absatz 1 Buchstabe c, die vor ihrem
 Reifezustand geerntet werden;
 
-d.16 Flächen mit Ölkürbissen, die nicht auf dem Feld ausgedroschen werden.
+d.19 Flächen mit Ölkürbissen, die nicht auf dem Feld ausgedroschen werden.
 Art. 4
 
 Altersgrenze
@@ -191,9 +207,23 @@ Gesuche
 ist an die vom Wohnsitzkanton bezeichnete Behörde zu richten.
 2 Ergänzend zu den Betriebsstrukturdaten nach der Landwirtschaftlichen Datenver-
 
-ordnung vom 7. Dezember 199817 meldet der Bewirtschafter oder die Bewirtschafterin der vom Wohnsitzkanton bezeichneten Behörde zwischen dem 15. April und
-dem 15. Mai die Parzellen der Kulturen, für die Anbaubeiträge ausgerichtet werden.
+ordnung vom 7. Dezember 199820 meldet der Bewirtschafter oder die Bewirtschafterin der vom Wohnsitzkanton bezeichneten Behörde zwischen dem 15. April und
+dem 15. Mai:
+a.
+
+die Parzellen der Kulturen, für die Anbaubeiträge ausgerichtet werden; und
+
+b.
+
+die für angestammte Flächen in der ausländischen Wirtschaftszone für das
+Vorjahr bezogenen EU-Direktzahlungen.21
+
 3 Der Kanton kann:
+
+18
+19
+20
+21
 
 a.
 
@@ -202,6 +232,18 @@ innerhalb der Frist nach Absatz 2 einen Anmeldetermin festlegen;
 b.
 
 für einzelne Massnahmen eine Voranmeldung verlangen.
+
+Fassung gemäss Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
+SR 919.117.71
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 885).
+
+3
+
+910.17
+
+Landwirtschaft
 
 Art. 6
 
@@ -221,19 +263,6 @@ Kontrollen
 
 der Bewirtschafter und Bewirtschafterinnen, kontrolliert die Bewirtschaftungsart und
 beurteilt vor der Ernte den Stand der Kulturen.
-
-16
-17
-
-Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
-SR 919.117.71
-
-3
-
-910.17
-
-Landwirtschaft
-
 2 Führt die zuständige Behörde der Gemeinde die Kontrollen durch, so übermittelt
 
 sie die Ergebnisse dem Kanton.
@@ -253,11 +282,19 @@ Kanton innerhalb von 48 Stunden eine weitere Betriebs- oder Feldkontrolle durchf
 
 schaft (Bundesamt) einen Bericht über ihre Kontrolltätigkeit und über die verfügten
 Sanktionen.
+7 Bewirtschafter oder Bewirtschafterinnen von Betrieben mit angestammten Flächen
+
+in der ausländischen Wirtschaftszone haben auf Verlangen dem Kanton eine Bestätigung der mit der Auszahlung beauftragten ausländischen Amtsstelle über die
+ausgerichteten EU-Direktzahlungen einzureichen.22
 Art. 8
 
 Auszahlung der Beiträge und Abrechnung
 
 1 Der Kanton:
+
+22
+
+4
 
 a.
 
@@ -272,8 +309,14 @@ c.
 
 stellt dem Bundesamt jährlich die Auszahlungslisten auf elektronischen
 Datenträgern zu;
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 885).
+
+Ackerbaubeitragsverordnung
 
 d.
+
+910.17
 
 reicht dem Bundesamt die Schlussabrechnung über alle Beiträge jeweils bis
 zum 1. März des folgenden Jahres ein.
@@ -291,14 +334,8 @@ Ausgestaltung der Datenübernahme fest.
 
 bewilligten Gesamtbetrag.
 
-4
-
-Ackerbaubeitragsverordnung
-
-910.17
-
 2. Kapitel: Verarbeitungsbeiträge
-Art. 918
+Art. 923
 
 Verarbeitung von Ölsaaten
 
@@ -308,9 +345,9 @@ men) Beiträge aus.
 2 Für die Jahre 2004 bis 2007 werden für die Beiträge nach Absatz 1 und Artikel 10
 
 Absatz 4 dieser Verordnung sowie Artikel 18a der Saatgutverordnung vom
-7. Dezember 199819 jährlich höchstens 8,5 Millionen Franken zur Verfügung
-gestellt.20
-Art. 1021
+7. Dezember 199824 jährlich höchstens 8,5 Millionen Franken zur Verfügung
+gestellt.25
+Art. 1026
 
 Verarbeitung durch Pilot- und Demonstrationsanlagen
 
@@ -335,23 +372,11 @@ einer allfälligen Markteinführung ermöglichen.
 rung von Menschen oder Tieren dienen. Die Beiträge werden nicht beschränkt, wenn
 Nebenprodukte, die bei der Verarbeitung entstehen, als Futtermittel verwendet
 werden.
-4 Die vom Bundesamt beauftragte Organisation teilt die Beiträge für die Verarbeitung von Ölsaaten zu.
-5 Das Bundesamt teilt die Beiträge für die auf landwirtschaftlicher Nutzfläche pro-
 
-duzierte Biomasse (ohne Ölsaaten) zu. Der Beitrag beträgt maximal 200 Franken pro
-Hektoliter daraus produziertem reinem Ethanol oder 4 Rappen pro Kilowattstunde
-daraus produzierter Energie.
-Art. 11
-
-Flächen im Ausland
-
-Verarbeitungsbeiträge werden auch ausgerichtet für das Erntegut von Kulturen, die
-auf angestammten Flächen in der ausländischen Wirtschaftszone, in der Enklave
-Büsingen und im Fürstentum Liechtenstein angebaut worden sind.
-18
-19
-20
-21
+23
+24
+25
+26
 
 Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 2507).
@@ -367,7 +392,20 @@ Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
 
 Landwirtschaft
 
-Art. 11a22
+4 Die vom Bundesamt beauftragte Organisation teilt die Beiträge für die Verarbeitung von Ölsaaten zu.
+5 Das Bundesamt teilt die Beiträge für die auf landwirtschaftlicher Nutzfläche pro-
+
+duzierte Biomasse (ohne Ölsaaten) zu. Der Beitrag beträgt maximal 200 Franken pro
+Hektoliter daraus produziertem reinem Ethanol oder 4 Rappen pro Kilowattstunde
+daraus produzierter Energie.
+Art. 11
+
+Flächen im Ausland
+
+Verarbeitungsbeiträge werden auch ausgerichtet für das Erntegut von Kulturen, die
+auf angestammten Flächen in der ausländischen Wirtschaftszone, in der Enklave
+Büsingen und im Fürstentum Liechtenstein angebaut worden sind.
+Art. 11a27
 
 Ernteausgleich
 
@@ -387,7 +425,7 @@ b.
 
 Mengen und Abnehmer der Verarbeitungsprodukte.
 
-Art. 12a23
+Art. 12a28
 
 Leistungsvereinbarung
 
@@ -403,21 +441,25 @@ der Beiträge nach Absatz 3.
 Wertschöpfung und zur effizienten Verarbeitung einzusetzen. Dabei sind folgende
 Bedingungen einzuhalten:
 
-22
-23
-24
+27
+28
 
 6
 
+Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
+Eingefügt durch Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2507).
+
+Ackerbaubeitragsverordnung
+
 a.
+
+910.17
 
 Es werden höchstens 35 Franken je 100 kg verarbeitete Ölsaaten ausbezahlt.
 
-b.24
-
-Der Beitrag für die Verarbeitung von nachwachsenden Rohstoffen in Pilotund Demonstrationsanlagen ist für Importraps im Rahmen des Ernteausgleichs so zu bemessen, dass der Einstandspreis von Importware jenen
+b.29 Der Beitrag für die Verarbeitung von nachwachsenden Rohstoffen in Pilotund Demonstrationsanlagen ist für Importraps im Rahmen des Ernteausgleichs so zu bemessen, dass der Einstandspreis von Importware jenen
 von verbilligtem Inlandraps in der Regel nicht unterschreitet.
-
 c.
 
 Alle Gesuchsteller sind gleich zu behandeln. Über die Beitragsgesuche wird
@@ -428,17 +470,7 @@ d.
 Für die Deckung der Kosten, die bei der Durchführung der Leistungsvereinbarung entstehen, kann die beauftragte Organisation angemessene Gebühren
 erheben. Die Gebühren müssen zuvor vom Eidgenössischen Volkswirtschaftsdepartement genehmigt werden.
 
-Eingefügt durch Ziff. I der V vom 10. Jan. 2001 (AS 2001 250).
-Eingefügt durch Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Juli 2005
-(AS 2004 5471).
-
-Ackerbaubeitragsverordnung
-
-Art. 1325
-
-910.17
+Art. 1330
 
 Gesuche
 
@@ -470,8 +502,21 @@ Kürzung und Verweigerung der Beiträge
 
 Gesuchstellerin:
 a.
+29
+30
 
 vorsätzlich oder fahrlässig falsche Angaben macht;
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Juli 2005
+(AS 2004 5471).
+Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2507).
+
+7
+
+910.17
+
+Landwirtschaft
 
 b.
 
@@ -494,18 +539,7 @@ festgestellt werden.
 2 Bei vorsätzlicher oder wiederholter Verletzung von Vorschriften können die Kan-
 
 tone die Gewährung von Beiträgen für zwei bis höchstens fünf Jahre verweigern.
-
-25
-
-Fassung gemäss Ziff. I der V vom 21. Sept. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2507).
-
-7
-
-910.17
-Art. 1526
-
-Landwirtschaft
+Art. 1531
 
 Eröffnung von Verfügungen
 
@@ -513,7 +547,7 @@ Eröffnung von Verfügungen
 2 Die Kantone eröffnen dem Bundesamt die Beschwerdeentscheide.
 
 4. Kapitel: Schlussbestimmungen
-Art. 1627
+Art. 1632
 
 Vollzug
 
@@ -523,16 +557,16 @@ beauftragte Organisation zuständig sind.
 2 Das Bundesamt beaufsichtigt den Vollzug durch die Kantone und die beauftragte
 
 Organisation.
-Art. 1728
+Art. 1733
 Art. 18
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-26
-27
-28
+31
+32
+33
 
 8
 
