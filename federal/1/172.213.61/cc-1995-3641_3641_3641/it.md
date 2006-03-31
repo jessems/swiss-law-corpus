@@ -4,8 +4,8 @@ sr: "172.213.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641"
 title: "Ordinanza del 19 giugno 1995 sul sistema informatizzato di ricerca (Ordinanza RIPOL)"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20050101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul sistema informatizzato di ricerca
 172.213.61
 
 (Ordinanza RIPOL)
-del 19 giugno 1995 (Stato 7 dicembre 2004)
+del 19 giugno 1995 (Stato 28 marzo 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 351bis capoverso 4 del Codice penale svizzero1,
@@ -1224,6 +1224,10 @@ Cantoni possono, in singoli casi, comunicare per scritto o verbalmente dati del
 RIPOL alle seguenti autorità, nella misura in cui tali dati servano allo svolgimento
 dei loro compiti legali:
 
+20
+
+12
+
 a.
 
 alle autorità giusta l’articolo 3 capoverso 3;
@@ -1233,19 +1237,20 @@ b.
 alle altre autorità giudiziarie e amministrative che svolgono compiti secondo
 l’articolo 2.
 
-3 La comunicazione dei dati dev’essere munita di un’indicazione dalla quale risulti
-
-che l’informazione ha carattere confidenziale e non può essere trasmessa ad altri
-interessati.
-20
-
-12
-
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
 Sistema informatizzato di ricerca
 
 172.213.61
+
+2bis L’Ufficio federale può, in singoli casi, comunicare per scritto o verbalmente dati
+
+del RIPOL all’Ufficio europeo di polizia (Europol), nella misura in cui tali dati
+servano allo svolgimento dei compiti legali di quest’ultimo.21
+3 La comunicazione dei dati dev’essere munita di un’indicazione dalla quale risulti
+
+che l’informazione ha carattere confidenziale e non può essere trasmessa ad altri
+interessati.
 
 Sezione 5: Protezione e sicurezza dei dati
 Art. 16
@@ -1255,7 +1260,7 @@ Diritti degli interessati
 1 I diritti degli interessati, segnatamente per quanto riguarda il diritto di informa-
 
 zione, rettificazione e radiazione, sono retti dalle disposizioni concernenti la legge
-federale del 19 giugno 199221 sulla protezione dei dati.
+federale del 19 giugno 199222 sulla protezione dei dati.
 2 La persona interessata che volesse far valere i propri diritti deve comprovare la sua
 
 identità e presentare una domanda scritta all’Ufficio federale o a un’autorità cantonale di polizia.
@@ -1293,7 +1298,18 @@ verbale d’aggiornamento è conservato per un anno.
 2 L’Ufficio federale e le altre autorità competenti possono ordinare registrazioni
 
 periodiche di consultazioni.
+21
+22
+
+Introdotto dal n. I dell'O del 10 mar. 2006 (RU 2006 937).
+RS 235.1
+
+13
+
+172.213.61
 Art. 19
+
+Cancelleria federale e Dipartimenti federali
 
 Durata di conservazione dei dati
 
@@ -1304,17 +1320,8 @@ divenga obsoleta.
 
 a.
 
-21
-
 i dati concernenti le segnalazioni di persone sono conservati al massimo fino
 alla prescrizione legale del perseguimento o dell’esecuzione;
-RS 235.1
-
-13
-
-172.213.61
-
-Cancelleria federale e Dipartimenti federali
 
 b.
 
@@ -1335,6 +1342,8 @@ casi motivati tale durata può essere prorogata di dieci anni al massimo.
 
 3 I dati concernenti le ricerche di veicoli sono conservati per dieci anni al massimo.
 4 Reati non chiariti e ricerca di oggetti:
+
+14
 
 a.
 
@@ -1357,6 +1366,10 @@ c.
 Le contravvenzioni sono radiate dopo la scadenza di un anno giusta la lettera
 b. Simultaneamente occorre radiare i dati concernenti testimoni, rappresentanti legali e titolari di documenti di legittimazione.
 
+Sistema informatizzato di ricerca
+
+172.213.61
+
 Sezione 6: Statistica e pianificazione
 Art. 20
 
@@ -1373,14 +1386,7 @@ anonimizzati. Questi devono essere distrutti una volta usati.
 3 I dati utilizzati e pubblicati per scopi statistici devono essere trattati in modo tale
 
 che non sia possibile individuare la persona interessata.
-
-14
-
-Sistema informatizzato di ricerca
-
 Art. 21
-
-172.213.61
 
 Comunicazione dei dati per l’allestimento di statistiche
 
@@ -1405,10 +1411,10 @@ Art. 23
 
 Abrogazione del diritto previgente ed entrata in vigore
 
-1 L’ordinanza RIPOL del 27 giugno 199022 è abrogata.
+1 L’ordinanza RIPOL del 27 giugno 199023 è abrogata.
 2 La presente ordinanza entra in vigore il 1° agosto 1995.
 
-22
+23
 
 [RU 1990 1070 1591 I n. 4, 1993 1962 art. 36 n. 6 3293]
 
@@ -1416,13 +1422,14 @@ Abrogazione del diritto previgente ed entrata in vigore
 
 16
 
+24
+25
+
 M
 
 M
-M
 
 M
-A
 
 A
 
@@ -1430,11 +1437,7 @@ UFM
 
 A
 
-A
-
 SR
-
-A
 
 A
 
@@ -1454,24 +1457,18 @@ IP
 
 A
 
-A
-
 GM
 
-Allegato23
+Allegato24
 (art. 6 cpv. 1)
 
 172.213.61
 
 M
 
-M
-
 POLC
 
 Cantoni
-
-C
 
 C
 
@@ -1485,13 +1482,9 @@ UIAML
 
 M
 
-M
-
 PLCi
 
 Comuni
-
-A
 
 A
 
@@ -1499,11 +1492,7 @@ PLCo
 
 C
 
-C
-
 PLS
-
-A
 
 A
 
@@ -1524,14 +1513,7 @@ Rappresentanze all’estero
 Servizi Interpol
 
 Nuovo testo giusta il n. 8 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4813).
-
-M
-
-Luogo, paese e data di nascita:
-
-23
-
-M
+Ora "fedpol".
 
 a. Schema dei dati personali
 Cognome, nome:
@@ -1551,7 +1533,7 @@ Confederazione
 Nome del campo dei dati
 
 Abbreviazioni
-UFP
+UFP25
 Ufficio federale di polizia
 MPC
 Ministero pubblico della Confederazione
@@ -1591,6 +1573,8 @@ A
 M
 M
 
+Sesso:
+
 Nazionalità, luogo d’origine:
 
 Stato civile:
@@ -1621,32 +1605,9 @@ Indizio d’identificazione
 17
 
 M
-
-Sesso:
-
 M
 
-M
-
-A
-
-–
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
+Luogo, paese e data di nascita:
 
 M
 
@@ -1661,6 +1622,34 @@ A
 A
 
 A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+–
+
+A
+
+A
+
+M
 
 M
 
@@ -1718,6 +1707,8 @@ A
 
 A
 
+A
+
 UFM
 
 A
@@ -1725,6 +1716,8 @@ A
 A
 
 –
+
+A
 
 A
 
@@ -1776,6 +1769,8 @@ A
 
 A
 
+A
+
 DGD Seco
 
 A
@@ -1783,6 +1778,8 @@ A
 A
 
 –
+
+A
 
 A
 
@@ -1834,6 +1831,8 @@ M
 
 M
 
+M
+
 POLC
 
 Cantoni
@@ -1845,6 +1844,8 @@ C
 C
 
 –
+
+C
 
 C
 
@@ -1900,6 +1901,8 @@ M
 
 M
 
+M
+
 PLCi
 
 Comuni
@@ -1911,6 +1914,8 @@ A
 A
 
 –
+
+A
 
 A
 
@@ -1962,6 +1967,8 @@ C
 
 C
 
+C
+
 PLS
 
 A
@@ -1969,6 +1976,8 @@ A
 A
 
 –
+
+A
 
 A
 

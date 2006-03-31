@@ -4,8 +4,8 @@ sr: "172.213.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641"
 title: "Ordonnance du 19 juin 1995 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20050101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ informatisées de police
 172.213.61
 
 (Ordonnance RIPOL)
-du 19 juin 1995 (Etat le 17 décembre 2004)
+du 19 juin 1995 (Etat le 28 mars 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 351bis, al. 4, du code pénal suisse1 (CP),
@@ -86,8 +86,7 @@ la loi fédérale du 26 mars 19312 sur le séjour et l’établissement des étr
 
 e.
 
-diffusion des interdictions d’utiliser un permis de conduire étranger non
-valable en Suisse;
+diffusion des interdictions d’utiliser un permis de conduire étranger non valable en Suisse;
 
 f.
 
@@ -277,9 +276,8 @@ tâches légales (art. 3, al. 3). Le droit de traiter des données enregistrées
 RIPOL est réglé en annexe.
 2 L’office édicte des instructions relatives à la forme du traitement des données et au
 
-droit d’accès des utilisateurs. Les mises en garde (alarmes) au sens de l’art. 10,
-1er alinéa, ne peuvent être consultées que par l’office, les autorités de police et les
-postes frontières.
+droit d’accès des utilisateurs. Les mises en garde (alarmes) au sens de l’art. 10, al. 1,
+ne peuvent être consultées que par l’office, les autorités de police et les postes frontières.
 
 16
 17
@@ -1298,6 +1296,9 @@ b.
 autres autorités judiciaires ou administratives accomplissant des tâches
 énoncées à l’art. 2.
 
+2bis L’office peut, dans le cas d’espèce, communiquer par écrit ou oralement des
+données figurant dans le RIPOL à l’Office européen de police (Europol), dans la
+mesure où celui-ci en a besoin pour accomplir ses tâches légales.21
 3 La communication de données doit être assortie d’une remarque précisant que les
 
 renseignements doivent être traités de manière confidentielle et qu’ils ne peuvent
@@ -1313,25 +1314,27 @@ Droits des personnes concernées
 
 1 Les droits des personnes concernées, notamment le droit à la consultation, à la rec-
 
-tification et à la suppression de données, sont régis par les dispositions de la loi fédérale du 19 juin 199221 sur la protection des données.
+tification et à la suppression de données, sont régis par les dispositions de la loi fédérale du 19 juin 199222 sur la protection des données.
 2 Pour faire valoir ses droits, la personne concernée doit justifier de son identité et
 
 présenter une demande écrite à l’office ou à une autorité cantonale de police.
-3 Les autorités de la Confédération et des cantons statuent après avoir consulté l’au-
-
-torité requérante et notifient leur décision en indiquant les voies de recours. Elles
-informent l’office de leur décision.
-
 21
+22
 
+Introduit par le ch. I de l'O du 10 mars 2006 (RO 2006 937).
 RS 235.1
 
 13
 
 172.213.61
-Art. 17
 
 Chancellerie fédérale et départements fédéraux
+
+3 Les autorités de la Confédération et des cantons statuent après avoir consulté l’au-
+
+torité requérante et notifient leur décision en indiquant les voies de recours. Elles
+informent l’office de leur décision.
+Art. 17
 
 Sécurité des données
 
@@ -1375,6 +1378,8 @@ Durée de conservation
 sans objet, les données y relatives sont radiées du RIPOL.
 2 Les dispositions suivantes s’appliquent aux signalements de personnes:
 
+14
+
 a.
 
 Les données relatives à des signalements de personnes sont conservées au
@@ -1389,8 +1394,11 @@ concernée.
 
 c.
 
-Les données relatives aux mesures d’éloignement prises contre des étrangers, visées à l’art. 2, let. d, sont conservées jusqu’à l’expiration de la
-mesure, mais au plus tard jusqu’au 80e anniversaire de l’étranger concerné.
+Les données relatives aux mesures d’éloignement prises contre des étrangers, visées à l’art. 2, let. d, sont conservées jusqu’à l’expiration de la mesure, mais au plus tard jusqu’au 80e anniversaire de l’étranger concerné.
+
+172.213.61
+
+RIPOL
 
 d.
 
@@ -1401,12 +1409,6 @@ dix ans au plus.
 3 Les données relatives à la recherche de véhicules sont conservées pendant dix ans
 
 au plus.
-14
-
-172.213.61
-
-RIPOL
-
 4 Les dispositions suivantes s’appliquent aux infractions non élucidées et à la recher-
 
 che d’objets:
@@ -1454,18 +1456,18 @@ de planification internes des affaires. Elles doivent être détruites après us
 3 Les données utilisées et publiées à des fins de statistique doivent être traitées de
 
 manière à exclure toute possibilité d’identification des personnes concernées.
+
+15
+
+172.213.61
 Art. 21
+
+Chancellerie fédérale et départements fédéraux
 
 Communication de données pour l’établissement de statistiques
 
 L’office tient à la disposition de l’Office fédéral de la statistique, après les avoir rendues anonymes, les données du RIPOL dont cet office a besoin pour accomplir ses
 tâches.
-
-15
-
-172.213.61
-
-Chancellerie fédérale et départements fédéraux
 
 Section 7
 
@@ -1490,20 +1492,19 @@ Art. 23
 
 Abrogation du droit en vigueur et entrée en vigueur
 
-1 L’ordonnance RIPOL du 27 juin 199022 est abrogée.
+1 L’ordonnance RIPOL du 27 juin 199023 est abrogée.
 2 La présente ordonnance entre en vigueur le 1er août 1995.
 
-22
+23
 
 16
 
 [RO 1990 1070 1591 ch. I 4, 1993 1962 art. 36 ch. 6 3293]
 
-M
-
-Date, lieu, pays de naissance:
-
 17
+
+24
+25
 
 SR
 
@@ -1514,22 +1515,16 @@ seco
 M
 
 M
-M
 
 M
-A
 
 A
-A
 
-A
 A
 
 A
 
 B
-
-A
 
 A
 
@@ -1537,53 +1532,39 @@ JM
 
 M
 
-M
-
 C
 
-C
+Cantons
+ODM
+
+POCA POLET
+
+OFJ
+
+OFP
+
+MPC
+
+Annexe24
+(art. 6, al. 1)
+
+172.213.61
 
 OCR
-
-Communes
 
 B
 
 M
 
-M
-
-A
+OCIAMT POMU
 
 A
 
 C
 
-C
+POCO POLET
 
-OCIAMT POMUU POCO POLET
-
-Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).
-
-M
-
-23
-
-ODM
-
-Cantons
-OFJ
-
-POCA POLET
-
-MPC
-
-Annexe23
-(art. 6, al. 1)
-
-172.213.61
-
-A
+Communes
 
 A
 
@@ -1602,7 +1583,7 @@ Polices communales
 Représentations suisses à l’étranger
 I Services d’INTERPOL
 
-OFP
+Confédération
 
 POCA
 POLET
@@ -1613,7 +1594,8 @@ POCO
 RE
 IP
 
-Confédération
+Nouvelle teneur selon le ch. 8 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).
+Actuellement "fedpol".
 
 a. Schéma de données de personnes:
 Nom, prénom:
@@ -1629,7 +1611,7 @@ B = contrôle si enregistré ou pas
 C = visualisation uniquement des étrangers enregistrés
 M = mutation
 Abréviations:
-OFP
+OFP25
 Office fédéral de la police
 MPC
 Ministère public de la Confédération
@@ -1666,10 +1648,6 @@ M
 
 M
 
-A
-
-M
-
 M
 
 A
@@ -1677,6 +1655,14 @@ A
 M
 
 M
+
+A
+
+M
+
+M
+
+Sexe:
 
 Nationalité, lieu d’origine:
 
@@ -1745,6 +1731,8 @@ M
 
 M
 
+M
+
 A
 
 –
@@ -1769,31 +1757,7 @@ M
 
 M
 
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+M
 
 A
 
@@ -1825,6 +1789,36 @@ A
 
 A
 
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 –
 
 –
@@ -1853,7 +1847,11 @@ A
 
 A
 
+A
+
 –
+
+A
 
 A
 
@@ -1886,6 +1884,8 @@ M
 M
 
 A
+
+M
 
 M
 
@@ -1910,6 +1910,8 @@ C
 C
 
 –
+
+C
 
 C
 
@@ -1944,7 +1946,7 @@ MPC
 
 Confédération
 
-Sexe:
+Date, lieu, pays de naissance:
 
 Nom du champ de données
 
@@ -1952,37 +1954,100 @@ Chancellerie fédérale et départements fédéraux
 
 OCR
 
+M
+
+M
+
+A
+
+–
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+C
+
+C
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+POCO POLET
+
 Communes
-
-M
-
-M
-
-A
-
-–
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
+OCIAMT POMU
 
 A
 
@@ -1991,60 +2056,6 @@ A
 –
 
 A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-C
-
-C
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-OCIAMT POMUU POCO POLET
-
-A
-
-A
-
-–
 
 A
 
@@ -2350,81 +2361,82 @@ RIPOL
 
 OCR
 
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+C
+
+–
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+POCO POLET
+
 Communes
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-C
-
-–
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 A
 
@@ -2753,87 +2765,88 @@ Chancellerie fédérale et départements fédéraux
 
 OCR
 
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+POCO POLET
+
 Communes
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 A
 
@@ -3171,83 +3184,84 @@ RIPOL
 
 OCR
 
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+C
+
+C
+
+–
+
+C
+
+C
+
+C
+
+C
+
+C
+
+–
+
+POCO POLET
+
 Communes
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-C
-
-C
-
-–
-
-C
-
-C
-
-C
-
-C
-
-C
-
-–
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 –
 
@@ -3493,65 +3507,66 @@ A
 
 OCR
 
+M
+
+M
+
+M
+
+M
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+POCO POLET
+
 Communes
-
-M
-
-M
-
-M
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 A
 
@@ -3789,65 +3804,66 @@ A
 
 OCR
 
+M
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+POCO POLET
+
 Communes
-
-M
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 RE
 
@@ -4024,57 +4040,58 @@ A
 
 OCR
 
+M
+
+M
+
+M
+
+A
+
+M
+
+A
+
+A
+
+M
+
+M
+
+M
+
+A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+POCO POLET
+
 Communes
-
-M
-
-M
-
-M
-
-A
-
-M
-
-A
-
-A
-
-M
-
-M
-
-M
-
-A
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 A
 
@@ -4230,53 +4247,54 @@ RIPOL
 
 OCR
 
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+POCO POLET
+
 Communes
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 A
 
@@ -4439,57 +4457,58 @@ Chancellerie fédérale et départements fédéraux
 
 OCR
 
+A
+
+A
+
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+POCO POLET
+
 Communes
-
-A
-
-A
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 A
 
@@ -4660,61 +4679,62 @@ RIPOL
 
 OCR
 
+A
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+POCO POLET
+
 Communes
-
-A
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 A
 A
@@ -4905,69 +4925,70 @@ Chancellerie fédérale et départements fédéraux
 
 OCR
 
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+POCO POLET
+
 Communes
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 A
 
@@ -5167,57 +5188,58 @@ RIPOL
 
 OCR
 
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+POCO POLET
+
 Communes
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 A
 
@@ -5377,57 +5399,58 @@ Chancellerie fédérale et départements fédéraux
 
 OCR
 
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+A
+
+A
+
+A
+
+A
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+POCO POLET
+
 Communes
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-A
-
-A
-
-A
-
-A
-
-M
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-OCIAMT POMUU POCO POLET
+OCIAMT POMU
 
 A
 
