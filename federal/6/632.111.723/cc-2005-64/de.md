@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/64"
 title: "Verordnung vom 22. Dezember 2004 über die Ausfuhrbeiträge für Erzeugnisse aus Landwirtschaftsprodukten (Ausfuhrbeitragsverordnung)"
 lang: "de"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20050201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20050201-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ aus Landwirtschaftsprodukten
 632.111.723
 
 (Ausfuhrbeitragsverordnung)
-vom 22. Dezember 2004 (Stand am 1. Februar 2005)
+vom 22. Dezember 2004 (Stand am 21. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 10 des Bundesgesetzes vom 13. Dezember 19741
@@ -50,8 +50,6 @@ ex 0405.
 ex 0408.
 0408.
 0408.
-1101.
-1102.
 
 Grundstoffbezeichnung
 
@@ -69,16 +67,12 @@ Grundstoffbezeichnung
 1910/1990
 9110/9190
 9910/9990
-0029
-1029
 
 Milch, auch Magermilch und Rahm
 Milchpulver, auch Magermilchpulver und Rahmpulver
 Kondensmilch, auch Kondensmagermilch
 Butter, auch eingesottene Butter und Fraktionen davon
 Eiprodukte
-
-Mehl von Weizen, Mengkorn und Roggen
 
 AS 2005 533
 1
@@ -96,7 +90,10 @@ Schweizerischer Zolltarif
 
 Tarifnummer
 
+1101.
+1102.
 1103.
+
 ex
 ex 1104.
 ex
@@ -104,12 +101,15 @@ ex 1104.
 
 Grundstoffbezeichnung
 
+00494
+10495
 1199,
 1919
 1919,
 2919
 3089
 
+Mehl von Weizen, Mengkorn und Roggen
 Andere Mahlprodukte von Weizen, Roggen und Mengkorn
 
 Keime von Weizen, Roggen und Mengkorn
@@ -151,6 +151,23 @@ Beitragsreduktionen
 
 Für die Ausfuhr nach Bestimmungsländern mit besonderen, die Einfuhr erleichternden Bedingungen können für die entsprechenden Grundstoffe tiefere Beiträge ausgerichtet werden oder kann auf die Gewährung von Beiträgen ganz verzichtet werden.
 
+4
+
+5
+
+2
+
+Neue Tarif-Nr. gemäss Anhang Ziff. 1 der V vom 1. März 2006 über die Änderung der
+Anhänge zum Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit dem Wegfall
+der Denaturierung von Brotgetreide, in Kraft seit 1. April 2006 (AS 2006 867).
+Neue Tarif-Nr. gemäss Anhang Ziff. 1 der V vom 1. März 2006 über die Änderung der
+Anhänge zum Zolltarifgesetz und weiterer Erlasse im Zusammenhang mit dem Wegfall
+der Denaturierung von Brotgetreide, in Kraft seit 1. April 2006 (AS 2006 867).
+
+Ausfuhrbeitragsverordnung
+
+632.111.723
+
 2. Abschnitt: Beitragsansätze
 Art. 4
 
@@ -162,13 +179,7 @@ sischen Volkswirtschaftsdepartement die Ansätze für die Ausfuhrbeiträge fest.
 2 Die Ausfuhrbeitragsansätze werden jährlich festgesetzt, sofern nicht wesentliche
 
 Preisänderungen kürzere Fristen bedingen.
-2
-
-Ausfuhrbeitragsverordnung
-
 Art. 5
-
-632.111.723
 
 Berechnung der Ausfuhrbeitragsansätze
 
@@ -213,6 +224,12 @@ Eiprodukten der Zolltarif-Nummern 0408.1110/1190, ex 1910/1990,
 9110/9190, ex 9910/9990 wird der Ausfuhrbeitragsansatz aufgrund des Zolles für
 Verarbeitungseier für die Nahrungsmittelindustrie ermittelt.
 
+3
+
+632.111.723
+
+Schweizerischer Zolltarif
+
 5 Bei
 
 Keimen von Weizen, Roggen und Mengkorn der Zolltarif-Nummern
@@ -224,12 +241,6 @@ Veröffentlichung
 
 Die Eidgenössische Zollverwaltung veröffentlicht die Quellen der Grundstoffpreise
 und die den Ausfuhrbeitragsansätzen zugrunde liegenden Grundstoffpreise.
-
-3
-
-632.111.723
-
-Schweizerischer Zolltarif
 
 3. Abschnitt: Beitragsbemessung
 Art. 8
@@ -269,6 +280,13 @@ zugeteilt.
 4 In Abweichung von den Absätzen 2 und 3 werden Beträge bis zu 100 000 Franken
 
 im Rahmen der verfügbaren Mittel in der beantragten Höhe zugeteilt.
+
+4
+
+Ausfuhrbeitragsverordnung
+
+632.111.723
+
 5 Gesuchsteller, denen bereits eine Vorausfestsetzungsbescheinigung erteilt worden
 
 ist, müssen diese zu mindestens 70 Prozent ausgeschöpft haben, bevor sie ein neues
@@ -285,12 +303,6 @@ tungserzeugnisse von der Oberzolldirektion ausgerichtet.
 für den anzuwendenden Ausfuhrbeitragsansatz ist das Datum der
 Annahme des Ausfuhrdokumentes durch das Zollamt.
 
-4
-
-Ausfuhrbeitragsverordnung
-
-632.111.723
-
 3 Bei Gesuchen mit einem Ausfuhrbeitrag von insgesamt weniger als 300 Franken
 
 wird kein Beitrag ausgerichtet.
@@ -303,8 +315,7 @@ Beförderung in ein Drittland
 
 Verarbeitungserzeugnisse, die nach EU-Mitgliedsstaaten ausgeführt und
 anschliessend in ein Drittland befördert werden, ohne in den zollrechtlich freien
-Verkehr der EU gelangt zu sein, wird die Differenz zwischen dem Beitrag für
-Ausfuhren nach EU-Mitgliedsstaaten und solche nach Drittländern ausgerichtet.
+Verkehr der EU gelangt zu sein, wird die Differenz zwischen dem Beitrag für Ausfuhren nach EU-Mitgliedsstaaten und solche nach Drittländern ausgerichtet.
 
 2 Berechtigte nach Artikel 10 Absatz 1 können ihre Gesuche um entsprechende
 
@@ -334,6 +345,13 @@ Gesuchsperiode und Verwirkungsfrist
 1 Gesuche um Ausfuhrbeiträge betreffend Ausfuhren der Monate Januar bis Novem-
 
 ber müssen spätestens im Dezember des gleichen Kalenderjahres eingereicht werden, und solche für Ausfuhren im Dezember im nachfolgenden Januar.
+
+5
+
+632.111.723
+
+Schweizerischer Zolltarif
+
 2 Für nicht nach Absatz 1 eingereichte Gesuche besteht kein Anspruch auf Ausfuhr-
 
 beiträge. Im Einzelfall kann die Oberzolldirektion Ausfuhrbeiträge vorsehen, sofern
@@ -344,13 +362,7 @@ Fabrikationsrezeptur
 
 Der Warenhersteller muss der Oberzolldirektion für Waren, für welche Ausfuhrbeiträge geltend gemacht werden, die vollständigen Fabrikationsrezepturen sowie eine
 Zusammenfassung über die beitragsberechtigten Grundstoffe zustellen.
-
-5
-
-632.111.723
 Art. 16
-
-Schweizerischer Zolltarif
 
 Beweismittel
 
@@ -359,9 +371,9 @@ Beweismittel
 den Fabrikationsunterlagen müssen mindestens folgende Angaben ersichtlich sein:
 Bezeichnung des hergestellten Produktes; Zusammensetzung des Produktes,
 namentlich Art und Gewicht, Gewicht der Ausbeute; Gewicht des Fabrikationsverlustes infolge Verdunstung; Herstellungsdatum; Unterschrift der für die Fabrikation verantwortlichen Person.
-2 Die Oberzolldirektion kann verlangen, dass ihr die Fabrikationsrezepte, Fabrikati-
+2 Die Oberzolldirektion kann verlangen, dass ihr die Fabrikationsrezepte, Fabrika-
 
-onsrapporte oder dergleichen vorgelegt bzw. Muster in Originalverpackung zur
+tionsrapporte oder dergleichen vorgelegt bzw. Muster in Originalverpackung zur
 Verfügung gestellt werden.
 3 Die Warenkontrollen, Fabrikationsrezepte, Fabrikationsrapporte, Rechnungen über
 
@@ -392,6 +404,11 @@ Art. 19
 Gebühr
 
 Die Oberzolldirektion erhebt eine Gebühr von 5 Prozent des auszurichtenden Ausfuhrbeitrages, im Minimum 30 Franken und im Maximum 1000 Franken je Gesuch.
+6
+
+Ausfuhrbeitragsverordnung
+
+632.111.723
 
 5. Abschnitt: Schlussbestimmungen
 Art. 20
@@ -399,27 +416,20 @@ Art. 20
 Vollzug
 
 Das Eidgenössische Finanzdepartement wird mit dem Vollzug beauftragt.
-
-6
-
-Ausfuhrbeitragsverordnung
-
 Art. 21
-
-632.111.723
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. Oktober 19954 über die Ausfuhrbeiträge für Erzeugnisse
+Die Verordnung vom 18. Oktober 19956 über die Ausfuhrbeiträge für Erzeugnisse
 aus Landwirtschaftsprodukten wird aufgehoben.
 Art. 22
 
 Inkrafttreten
 
-Diese Verordnung tritt am 1. Februar 2005 in Kraft.5
+Diese Verordnung tritt am 1. Februar 2005 in Kraft.7
 
-4
-5
+6
+7
 
 [AS 1995 4817, 1996 963, 1998 1566 2305, 1999 1517 1655 3579]
 Der Beschluss über das Inkrafttreten erfolgte mit Präsidialentscheid vom 26. Jan. 2005.
