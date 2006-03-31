@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture (LFA)"
 short: "LFA"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20060101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les allocations familiales dans l’agriculture
 836.1
 
 (LFA)1
-du 20 juin 1952 (Etat le 29 novembre 2005)
+du 20 juin 1952 (Etat le 28 mars 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, al. 3, let. b, et 64bis de la constitution fédérale2;3
@@ -577,9 +577,12 @@ V.52
 Relation avec le droit européen
 
 Art. 23a53
-Sont également applicables aux personnes visées à l’art. 2 du Règlement
+1 Sont
+
+également applicables aux personnes visées à l’art. 2 du règlement
 no 1408/7154 en ce qui concerne les prestations prévues à l’art. 4 dudit règlement tant
 qu’elles sont comprises dans le champ d’application matériel de la présente loi:
+a.
 
 48
 49
@@ -591,6 +594,14 @@ qu’elles sont comprises dans le champ d’application matériel de la présent
 
 54
 
+55
+
+l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
+d’autre part, la Communauté européenne et ses Etats membres sur la libre
+circulation des personnes (accord sur la libre circulation des personnes)55
+dans la version du protocole du 26 octobre 2004 relatif à l’extension de
+l’accord sur la libre circulation des personnes aux nouveaux Etats membres
+
 Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 6 oct. 2000 sur la partie générale
 du droit des assurances sociales, en vigueur depuis le 1er janv. 2003 (RS 830.1).
 RS 830.1
@@ -599,15 +610,17 @@ RS 831.10
 Introduit par le ch. I 11 de la LF du 8 oct. 1999 sur l’Ac. entre d’une part,
 la Confédération suisse et, d’autre part, la CE et ses Etats membres sur la libre circulation
 des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701 721; FF 1999 5440).
-Nouvelle teneur selon le ch. I 10 de la LF du 14 déc. 2001 relative aux dispositions
-concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant
-l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685 700; FF 2001 4729).
-Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés et à leur famille qui se déplacent à
-l’intérieur de la Communauté (JO no L 149 du 5 juillet 1971) (codifié par le Règlement
-(CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du 30 janv. 1997);
-modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
-(JO no L 38 du 12 fév. 1999).
+Nouvelle teneur selon l'art. 2 ch. 14 de l'AF du 17 déc. 2004 portant approbation et mise
+en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
+la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures
+d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
+1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187).
+Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux
+membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière
+version en vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.1) et la Convention AELE révisée.
+RS 0.142.112.681
 
 9
 
@@ -615,18 +628,15 @@ modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fé
 
 Allocations familiales
 
-a.
+de la CE56, son annexe II et les règlements nos 1408/71 et 574/7257 dans leur
+version adaptée;
+b.58 la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange59 dans la version de l’Accord du 21 juin 2001 amendant la
+Convention, son annexe K, l’appendice 2 de l’annexe K et les règlements nos
+1408/71 et 574/72 dans leur version adaptée.
+2 Lorsque les expressions «Etats membres de la Communauté européenne» et «Etats
 
-l’Accord du 21 juin 1999 entre, d’une part, la Confédération suisse et,
-d’autre part, la Communauté européenne et ses Etats membres sur la libre
-circulation des personnes55, son annexe II et les Règlements nos 1408/71 et
-574/7256 dans leur version adaptée57;
-
-b.
-
-l’Accord du 21 juin 2001 amendant la Convention instituant l’Association
-européenne de libre-échange58, son annexe O, l’appendice 2 de l’annexe O et
-les Règlements nos 1408/71 et 574/72 dans leur version adaptée59.
+de la Communauté européenne» figurent dans la présente loi, elles désignent les
+Etats auxquels s’applique l’accord cité à l’al. 1, let. a.
 
 VI.60
 
@@ -655,9 +665,7 @@ la présente loi non applicable dans ce canton si les travailleurs agricoles et 
 paysans reçoivent, en vertu des prescriptions cantonales, des allocations familiales
 au moins aussi élevées que celles qui sont fixées par la présente loi.
 
-55
 56
-
 57
 
 58
@@ -667,18 +675,15 @@ au moins aussi élevées que celles qui sont fixées par la présente loi.
 
 10
 
-RS 0.142.112.681
-Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 relatif à l’application du
-Règlement (CEE) 1408/71 (JO no L 74 du 27 mars 1972) (également codifié par le
-Règlement (CE) no 118/97 du Conseil, du 2 déc. 1996 (JO no L 28 du 30 janv. 1997);
-modifié en dernier lieu par le Règlement (CE) no 307/1999 du Conseil, du 8 fév. 1999
-(JO no L 38 du 12 fév. 1999).
-RS 0.831.109.268.1/.11. Une version consolidée provisoire des Règlements (CEE)
-nos 1408/71 et 574/72, y compris les modifications introduites par le Règlement (CE)
-no 307/1999 du Conseil, peut être obtenue à l’Office fédéral des assurances sociales,
-3003 Berne. Seule fait foi la version publiée dans le Journal Officiel des CE.
+RO 2006 995
+Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités
+d’application du Règlement (CEE) 1408/71 relatif à l’application des régimes de sécurité
+sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur
+famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en
+vigueur selon l’accord sur la libre circulation des personnes
+(RS 0.831.109.268.11) et la Convention AELE révisée.
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
 RS 0.632.31
-RS 0.831.106.1/.11, pas encore publiés au RO.
 Anciennement V.
 Nouvelle teneur selon le ch. I de la LF du 16 mars 1962, en vigueur depuis
 le 1er juillet 1962 (RO 1962 795 798; FF 1961 II 457).
