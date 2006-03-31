@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Legge federale del 20 giugno 1952 sugli assegni familiari nell'agricoltura (LAF)"
 short: "LAF"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20060101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli assegni familiari nell’agricoltura (LAF)1
 
 836.1
 
-del 20 giugno 1952 (Stato 29 novembre 2005)
+del 20 giugno 1952 (Stato 28 marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 3 lettera b e 64bis della Costituzione federale2;3
@@ -570,8 +570,10 @@ le prescrizioni della presente legge in uno dei modi specificati da detti artico
 
 V.52 Relazione con il diritto europeo
 Art. 23a53
-Per le persone designate nell’articolo 2 del regolamento n. 1408/7154 e in relazione
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7154 e in relazione
+
 con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
+a.
 
 48
 49
@@ -583,6 +585,12 @@ con le prestazioni previste nell’articolo 4 di questo regolamento, purché sia
 
 54
 
+55
+56
+
+l’Accordo del 21 giugno 199955 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200456
+relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
+
 Nuovo testo giusta il n. 15 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 RS 830.1
@@ -591,15 +599,18 @@ RS 831.10
 Introdotto dal n. I 11 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
 Svizzera da una parte, e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
 delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
-Nuovo testo giusta il n. I 10 della LF del 14 dic. 2001 relativa alle disposizioni
-concernenti la libera circolazione delle persone dell’Acc. di emendamento della Conv.
-istitutiva dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685 700; FF 2001 4435).
+Nuovo testo giusta l'art. 2 n. 14 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
+5863).
 Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
-dei regimi di sicurezza sociale ai lavoratori subordinati e ai loro familiari che si spostano
-all’interno della Comunità (GU L 149 del 5 lug. 1971) (consolidato dal regolamento (CE)
-n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del 30 gen. 1997); modificato l’ultima
-volta dal regolamento (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 38 del
-12 feb. 1999).
+dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro
+familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo
+sulla libera circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS
+riveduto.
+RS 0.142.112.681
+RU 2006 995
 
 9
 
@@ -607,16 +618,14 @@ volta dal regolamento (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999 (GU L 3
 
 Assegni familiari
 
-a.
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7257 nella loro
+versione aggiornata;
+b.58 la Convenzione del 4 gennaio 196059 istitutiva dell’Associazione europea di
+libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda
+la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
+2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
-l’Accordo del 21 giugno 199955 tra la Comunità europea ed i suoi Stati
-membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera
-circolazione delle persone, il suo allegato II e i regolamenti n. 1408/71 e
-n. 574/7256 nella loro versione aggiornata57;
-
-b.
-
-l’Accordo del 21 giugno 200158 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio, il suo allegato O, l’appendice 2 dell’allegato O e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata59.
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
 
 VI.60 Disposizioni esecutive e finali
 Art. 2461
@@ -648,9 +657,10 @@ Applicabilità della legge sull’AVS
 
 esecutive necessarie, sono applicabili per analogia le disposizioni della legge
 sull’AVS64.
-55
-56
+2 L’articolo 49a della legge sull’AVS si applica per analogia al trattamento di dati
 
+personali; l’articolo 50a della legge sull’AVS è applicabile alla comunicazione di
+dati, incluse le deroghe alla LPGA.
 57
 
 58
@@ -663,19 +673,12 @@ sull’AVS64.
 
 10
 
-RS 0.142.112.681
 Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
-di applicazione del regolamento (CEE) n. 1408/71 (GU L 74 del 27 mar. 1972)
-(consolidato dal regolamento (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del
-30 gen. 1997); modificato l’ultima volta dal regolamento (CE) n. 307/1999 del Consiglio,
-dell’8 feb. 1999, GU L 38 del 12 feb. 1999.
-RS 0.831.109.268.1/.11
-La versione provvisoria e consolidata del testo dei regolamenti n. 1408/71 e n. 574/72,
-con le modifiche introdotte dal regolamento (CE) n. 307/1999 del Consiglio, è ottenibile
-presso l’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa tuttavia fede
-unicamente il testo pubblicato nella Gazzetta ufficiale delle CE.
+di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
+sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
+spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl - RS 171.10).
 RS 0.632.31
-RS 0.831.106.1/.11 Non ancora pubblicato nella RU.
 Originaria sezione V.
 Nuovo testo giusta il n. I della LF del 16 mar. 1962, in vigore dal 1° lug. 1962
 (RU 1962 815 818).
@@ -688,10 +691,6 @@ Assegni familiari nell'agricoltura – LF
 
 836.1
 
-2 L’articolo 49a della legge sull’AVS si applica per analogia al trattamento di dati
-
-personali; l’articolo 50a della legge sull’AVS è applicabile alla comunicazione di
-dati, incluse le deroghe alla LPGA.
 3 La responsabilità per danni degli organi dell’AVS di cui all’articolo 49 della legge
 
 sull’AVS è retta dall’articolo 78 LPGA e dagli articoli 52, 70 e 71a della legge
