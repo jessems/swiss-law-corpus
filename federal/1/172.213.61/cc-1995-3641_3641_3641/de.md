@@ -4,8 +4,8 @@ sr: "172.213.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641"
 title: "Verordnung vom 19. Juni 1995 über das automatisierte Fahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20050101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3641_3641_3641/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3641_3641_3641-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 172.213.61
 
 (RIPOL-Verordnung)
-vom 19. Juni 1995 (Stand am 7. Dezember 2004)
+vom 19. Juni 1995 (Stand am 28. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 351bis Absatz 4 des Strafgesetzbuches (StGB)1,
@@ -133,6 +133,7 @@ b.10 die Bundesanwaltschaft im Rahmen ihrer Zuständigkeiten für die Bekämpfun
 Delikten, die der Bundesgerichtsbarkeit unterstehen;
 c.11 das Bundesamt für Justiz zu Zwecken der internationalen Rechtshilfe und
 zur Bekämpfung internationaler Kindsentführungen;
+d.12 das Bundesamt für Migration für Zwecke nach Artikel 2 Buchstabe d;
 
 4
 5
@@ -142,6 +143,7 @@ zur Bekämpfung internationaler Kindsentführungen;
 9
 10
 11
+12
 
 2
 
@@ -156,12 +158,11 @@ Ursprünglich Bst. g
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2951).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2951).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2951).
+Fassung gemäss Anhang Ziff. 8 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4813).
 
 RIPOL-Verordnung
 
-172.213.61
-
-d.12 das Bundesamt für Migration für Zwecke nach Artikel 2 Buchstabe d;
 e.
 
 ...13
@@ -169,6 +170,8 @@ e.
 f.
 
 die Polizeibehörden der Kantone.
+
+172.213.61
 
 3 Folgende Behörden können zur Erfüllung ihrer gesetzlichen Aufgaben Daten direkt
 
@@ -202,8 +205,15 @@ und Gegenständen, mit Ausnahme der personenbezogenen Daten;
 h.17 die Bundesbehörden, die zuständig sind für die Durchführung von Personensicherheitsprüfungen im Sinne von Artikel 2 Absatz 4 Buchstabe c des Bundesgesetzes vom 21. März 199718 über Massnahmen zur Wahrung der inneren Sicherheit;
 i.19 die ausstellenden Behörden gemäss Ausweisgesetz vom 22. Juni 200120 zur
 Abklärung allfälliger Verweigerungsgründe.
+Art. 4
 
-12
+Verantwortung
+
+1 Das
+
+Bundesamt trägt die Verantwortung für das RIPOL. Es koordiniert seine
+Tätigkeiten mit den am RIPOL beteiligten Behörden. Es erteilt dem Benutzer die
+
 13
 14
 15
@@ -213,8 +223,6 @@ Abklärung allfälliger Verweigerungsgründe.
 19
 20
 
-Fassung gemäss Anhang Ziff. 8 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4813).
 Aufgehoben durch Anhang Ziff. 8 der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 4813).
 Fassung gemäss Ziff. I der V vom 4. Dez. 2000 (AS 2000 2951).
@@ -231,19 +239,11 @@ SR 143.1
 3
 
 172.213.61
-Art. 4
 
 Bundeskanzlei und eidgenössische Departemente
 
-Verantwortung
-
-1 Das
-
-Bundesamt trägt die Verantwortung für das RIPOL. Es koordiniert seine
-Tätigkeiten mit den am RIPOL beteiligten Behörden. Es erteilt dem Benutzer die
 notwendigen Bewilligungen für den Gebrauch des Systems und überwacht die
 Einhaltung dieser Verordnung und die gestützt darauf erlassenen Weisungen.
-
 2 Die
 
 beteiligten Behörden tragen in ihrem Bereich die Verantwortung für die
@@ -274,8 +274,6 @@ Art. 7
 Inhalt der Personendatenbank
 
 1 Der Datensatz über Personen (Personendatensatz) enthält folgende Daten:
-
-4
 
 a.
 
@@ -321,14 +319,14 @@ l.
 
 Eingabedatum Person;
 
-RIPOL-Verordnung
-
-172.213.61
-
 m. Status Person;
 n.
 
+4
+
 Revokation Person (nur Zusatzpersonalien);
+
+RIPOL-Verordnung
 
 o.
 
@@ -341,6 +339,8 @@ Warnung;
 q.
 
 Identifikationshinweise.
+
+172.213.61
 
 2 Der
 
@@ -444,11 +444,6 @@ Hinweis;
 f.
 
 Aktenzeichen;
-5
-
-172.213.61
-
-Bundeskanzlei und eidgenössische Departemente
 
 g.
 
@@ -457,6 +452,11 @@ Status;
 h.
 
 Signalement;
+5
+
+172.213.61
+
+Bundeskanzlei und eidgenössische Departemente
 
 i.
 
@@ -575,8 +575,6 @@ o.
 
 Status;
 
-RIPOL-Verordnung
-
 p.
 
 Fahndungshinweise;
@@ -584,6 +582,8 @@ Fahndungshinweise;
 q.
 
 Halter;
+
+RIPOL-Verordnung
 
 r.
 
@@ -704,15 +704,15 @@ n.
 
 Deliktsgut und -betrag, Sachschaden, Bemerkung;
 
+o.
+
+Erledigungsdatum und -grund;
+
 7
 
 172.213.61
 
 Bundeskanzlei und eidgenössische Departemente
-
-o.
-
-Erledigungsdatum und -grund;
 
 p.
 
@@ -830,17 +830,17 @@ Ermittlungsort und -datum.
 
 4 Die Hauptentität Sache enthält folgende Daten:
 
-a.
-
 8
 
-Sach-Nummer (fortlaufende Systemnummer);
+a.
 
-RIPOL-Verordnung
+Sach-Nummer (fortlaufende Systemnummer);
 
 b.
 
 Erfasser, Eingabedatum und -zeit;
+
+RIPOL-Verordnung
 
 c.
 
@@ -962,15 +962,15 @@ Erfasser, Eingabedatum und -zeit;
 c.
 
 Original- und Aktiver Datenbesitzer;
+
+d.
+
+Mutierender, Mutationsdatum und -zeit;
 9
 
 172.213.61
 
 Bundeskanzlei und eidgenössische Departemente
-
-d.
-
-Mutierender, Mutationsdatum und -zeit;
 
 e.
 
@@ -1233,6 +1233,8 @@ RIPOL-Verordnung
 
 172.213.61
 
+2bis Das Bundesamt kann im Einzelfall Daten aus dem RIPOL schriftlich oder mündlich dem Europäischen Polizeiamt (Europol) bekanntgeben, soweit Europol diese
+zur Erfüllung seiner gesetzlichen Aufgaben benötigt.22
 3 Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Aus-
 
 kunft vertraulich zu behandeln ist und nicht an weitere Interessierte weitergegeben
@@ -1247,7 +1249,7 @@ Rechte der Betroffenen
 
 Rechte der Betroffenen, insbesondere das Auskunfts-, Berichtigungs- und
 Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 199222 über den Datenschutz.
+19. Juni 199223 über den Datenschutz.
 
 2 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch beim Bundesamt oder einer Polizeibehörde des Kantons einzureichen.
 3 Die Behörden des Bundes und der Kantone entscheiden nach Rücksprache mit der
@@ -1282,20 +1284,22 @@ Protokollierung
 1 Im RIPOL werden die Benutzer, welche die Daten erfassen oder mutieren, laufend
 
 protokolliert. Das Protokoll ist während eines Jahres aufzubewahren.
-2 Das Bundesamt und die weiteren zuständigen Aufsichtsbehörden können periodi-
-
-sche Protokollierungen von Abfragen anordnen.
-
 22
+23
 
+Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 937).
 SR 235.1
 
 13
 
 172.213.61
-Art. 19
 
 Bundeskanzlei und eidgenössische Departemente
+
+2 Das Bundesamt und die weiteren zuständigen Aufsichtsbehörden können periodi-
+
+sche Protokollierungen von Abfragen anordnen.
+Art. 19
 
 Aufbewahrungsdauer
 
@@ -1400,10 +1404,10 @@ Art. 23
 
 Aufhebung bisherigen Rechts und Inkrafttreten
 
-1 Die RIPOL-Verordnung vom 27. Juni 199023 wird aufgehoben.
+1 Die RIPOL-Verordnung vom 27. Juni 199024 wird aufgehoben.
 2 Diese Verordnung tritt am 1. August 1995 in Kraft.
 
-23
+24
 
 [AS 1990 1070 1591 Ziff. I 4, 1993 1962 Art. 36 Ziff. 6 3293]
 
@@ -1411,7 +1415,8 @@ Aufhebung bisherigen Rechts und Inkrafttreten
 
 16
 
-24
+25
+26
 
 BFM
 
@@ -1446,7 +1451,7 @@ STAPO GEPO FREPO VA
 Gemeinden
 
 172.213.61
-Anhang24
+Anhang25
 (Ziff. II / 8)
 
 Polizeibehörden der Kantone
@@ -1470,6 +1475,7 @@ VA
 IP
 
 Fassung gemäss Anhang Ziff. 8 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4813).
+Heute "fedpol".
 
 1. Personen-Datenbank
 B = RIPOL Abgleich ob verzeichnet
@@ -1478,7 +1484,7 @@ oder nicht
 Datenfeldnamen
 
 Abkürzungen:
-BAP
+BAP26
 Bundesamt für Polizei
 BA
 Bundesanwaltschaft
@@ -1518,7 +1524,6 @@ A
 M
 M
 A
-M
 
 Geburtsort, -land, -datum:
 
@@ -1546,8 +1551,6 @@ Revokation Person (nur Zusatzpersonalien):
 
 Datenbesitzer:
 
-Warnung:
-
 17
 
 BFM
@@ -1558,8 +1561,6 @@ OZD seco
 
 MJ
 
-M
-
 A
 
 –
@@ -1672,8 +1673,6 @@ A
 
 A
 
-A
-
 –
 
 –
@@ -1729,8 +1728,6 @@ A
 A
 
 A
-
-M
 
 A
 
@@ -1779,8 +1776,6 @@ RIPOL-Verordnung
 
 C
 
-C
-
 –
 
 C
@@ -1811,8 +1806,6 @@ FREPO SVA
 
 KIGA
 
-M
-
 A
 
 –
@@ -1843,8 +1836,6 @@ M
 
 A
 
-A
-
 –
 
 A
@@ -1870,8 +1861,6 @@ A
 A
 
 A
-
-C
 
 C
 
@@ -1940,11 +1929,6 @@ Gemeinden
 172.213.61
 
 M
-
-M
-M
-M
-M
 M
 
 M
@@ -1952,7 +1936,15 @@ M
 M
 M
 M
+
 M
+M
+M
+M
+M
+M
+
+Identifikationshinweise:
 
 b. Fahndungs- und
 Ausschreibungsdatensatz
@@ -2015,6 +2007,8 @@ A
 
 M
 
+M
+
 –
 
 A
@@ -2111,15 +2105,13 @@ A
 
 A
 
-–
-
 A
 
 –
 
 A
 
-A
+–
 
 A
 
@@ -2134,6 +2126,12 @@ A
 A
 
 A
+
+A
+
+A
+
+M
 
 M
 
@@ -2169,7 +2167,7 @@ BA
 Bund
 BAP
 
-Identifikationshinweise:
+Warnung:
 
 Datenfeldnamen
 
@@ -2180,6 +2178,8 @@ Bundeskanzlei und eidgenössische Departemente
 C
 
 –
+
+C
 
 C
 
@@ -2227,11 +2227,15 @@ A
 
 M
 
+M
+
 –
 
 A
 
 –
+
+A
 
 A
 
@@ -2256,6 +2260,8 @@ A
 C
 
 –
+
+C
 
 C
 
@@ -3135,7 +3141,6 @@ M
 A
 M
 M
-M
 
 Marke, Typ:
 
@@ -3155,8 +3160,6 @@ Amtsstelle:
 Aktenzeichen:
 
 Verfalldatum:
-
-Revokationsdatum:
 
 21
 
@@ -3195,8 +3198,6 @@ A
 
 A
 
-A
-
 M
 
 M
@@ -3245,8 +3246,6 @@ A
 
 A
 
-A
-
 –
 
 A
@@ -3254,8 +3253,6 @@ A
 A
 
 –
-
-M
 
 M
 
@@ -3319,8 +3316,6 @@ A
 
 A
 
-A
-
 FREPO SVA
 
 KIGA
@@ -3329,8 +3324,6 @@ M
 
 M
 
-M
-
 A
 
 M
@@ -3352,8 +3345,6 @@ M
 M
 
 M
-
-A
 
 A
 
@@ -3386,8 +3377,6 @@ A
 A
 
 –
-
-A
 
 A
 
@@ -3427,6 +3416,7 @@ M
 M
 M
 M
+M
 
 M
 
@@ -3435,7 +3425,8 @@ M
 M
 M
 A
-M
+
+Status:
 
 Fahndungshinweise:
 
@@ -3446,7 +3437,7 @@ Versicherung:
 Fundort, Strasse, Ermittlungsdatum und -stelle: M
 M
 
-Status:
+Eingabedatum:
 
 Warnung:
 
@@ -3463,8 +3454,6 @@ Fahndungsgrund:
 
 Amtsstelle:
 
-Aktenzeichen:
-
 A
 
 A
@@ -3489,11 +3478,11 @@ A
 
 M
 
-Eingabedatum:
-
 A
 
 M
+
+Täter (nur Anzahl):
 
 22
 
@@ -3535,9 +3524,9 @@ A
 
 A
 
-M
-
 A
+
+M
 
 M
 
@@ -3575,7 +3564,7 @@ BA
 Bund
 BAP
 
-Täter (nur Anzahl):
+Revokationsdatum:
 
 Datenfeldnamen
 
@@ -3613,9 +3602,9 @@ FREPO SVA
 
 KIGA
 
-M
-
 A
+
+M
 
 M
 
@@ -3708,6 +3697,9 @@ M
 M
 M
 M
+M
+
+Eingabedatum:
 
 Status:
 
@@ -3789,6 +3781,10 @@ A
 
 A
 
+A
+
+A
+
 M
 
 M
@@ -3802,6 +3798,8 @@ M
 A
 
 A
+
+M
 
 M
 
@@ -3823,11 +3821,13 @@ BA
 Bund
 BAP
 
-Eingabedatum:
+Aktenzeichen:
 
 Datenfeldnamen
 
 RIPOL-Verordnung
+
+A
 
 A
 
@@ -3864,6 +3864,12 @@ M
 A
 
 M
+
+M
+
+A
+
+A
 
 A
 
