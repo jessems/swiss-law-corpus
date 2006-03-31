@@ -3,58 +3,106 @@ jurisdiction: "SG"
 number: "230.1"
 title: "Gesetz über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/80531/de"
+version: "2006-04-01"
+source: "https://www.lexfind.ch/tolv/200616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16293"
 format: "pdf"
 ---
+
+Gesetzessammlung des Kantons St.Gallen
 
 230.1
 
 Gesetz
 über die Anerkennung von Ausbildungsabschlüssen
-vom 10. November 1994 1
+vom 10. November 1994 (Stand 1. April 2006)
+
 Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft des Regierungsrates vom 21. Dezember 1993 2 Kenntnis
-genommen und
-erlässt als Gesetz:
+hat von der Botschaft des Regierungsrates vom 21. Dezember 1993 1 Kenntnis genommen und
+erlässt
+als Gesetz:2
+Art. 1
 
 Grundsatz
-Art. 1.
-1 Der Staat fördert Bestrebungen, den grenzüberschreitenden Zugang zu
-Berufen und weiterführenden Schulen zu öffnen.
-Vereinbarungen
-Art. 2.
-1 Der Regierungsrat kann mit anderen Kantonen und Staaten Vereinbarungen
-über die Anerkennung von Ausbil-dungsabschlüssen abschliessen.3
-Vollzugsbeginn
-Art. 3.
-1 Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes. 4
-Die Präsidentin des Grossen Rates:
-Erika Forster
-Der Staatsschreiber:
-Dr. Dieter J. Niedermann
-Landammann und Regierungsrat des Kantons St.Gallen
-erklären:5
-Das Gesetz über die Anerkennung von Ausbildungsabschlüssen ist am 10.
-November 1994 rechtsgültig geworden, nachdem innert der Referendumsfrist
-vom 10. Oktober bis 9. November 1994 kein Begehren um Anordnung einer
-Volksabstimmung gestellt worden ist.6
-Das Gesetz wird ab 1. Januar 1995 angewendet.
-St.Gallen, 6. Dezember 1994
-Der Landammann:
-Dr. Walter Kägi
-Im Namen des Regierungsrates,
-Der Staatsschreiber:
-Dr. Dieter J. Niedermann
 
-1 Vom Grossen Rat erlassen am 28. September 1994; nach unbenützter
-Referendumsfrist rechtsgültig geworden am 10. November 1994; in Vollzug
-ab 1. Januar 1995.
-2 ABl 1994, 111.
-3 Vgl. Interkantonale Vereinbarung über die Anerkennung von
-Ausbildungsabschlüssen vom 18. Februar 1993 (in der Gesetzessammlung
-nicht veröffentlicht; siehe ABl 1994, 120 ff.).
-4 1. Januar 1995.
-5 ABl 1994, 2734.
-6 Referendumsvorlage siehe ABl 1994, 2084.
+Der Staat fördert Bestrebungen, den grenzüberschreitenden Zugang zu Berufen
+und weiterführenden Schulen zu öffnen.
+1
+
+Art. 2
+
+Vereinbarungen
+
+Der Regierungsrat kann mit anderen Kantonen und Staaten Vereinbarungen
+über die Anerkennung von Ausbildungsabschlüssen abschliessen. 3
+1
+
+Art. 2bis*
+
+Anerkennung von Hochschulen für pädagogische oder verwandte
+Berufe
+
+Die Regierung kann Schulen, die Ausbildungsabschlüsse in pädagogischen oder
+verwandten Berufen anbieten, als Hochschulen anerkennen.
+1
+
+Art. 3
+1
+
+1
+2
+3
+4
+
+Vollzugsbeginn
+
+Der Regierungsrat bestimmt den Vollzugsbeginn dieses Gesetzes. 4
+
+ABl 1994, 111.
+Vom Grossen Rat erlassen am 28. September 1994; nach unbenützter Referendumsfrist
+rechtsgültig geworden am 10. November 1994; in Vollzug ab 1. Januar 1995.
+Vgl. Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom
+18. Februar 1993 (in der Gesetzessammlung nicht veröffentlicht; siehe ABl 1994, 120 ff.).
+1. Januar 1995.
+
+nGS 29-80
+
+230.1
+
+* Änderungstabelle - Nach Bestimmung
+Bestimmung
+Erlass
+Art. 2bis
+
+Änderungstyp
+Grunderlass
+eingefügt
+
+nGS-Fundstelle
+29-80
+41-39
+
+Erlassdatum Vollzugsbeginn
+10.11.1994
+01.01.1995
+19.04.2006
+01.04.2006
+
+* Änderungstabelle - Nach Erlassdatum
+Erlassdatum Vollzugsbeginn Bestimmung
+10.11.1994
+01.01.1995
+Erlass
+19.04.2006
+01.04.2006
+Art. 2bis
+
+2
+
+Änderungstyp
+Grunderlass
+eingefügt
+
+nGS-Fundstelle
+29-80
+41-39
