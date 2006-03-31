@@ -5,17 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/163"
 title: "Ordinanza del 7 dicembre 1998 concernente il contingentamento della produzione lattiera (Ordinanza sul contingentamento lattiero, OCL)"
 short: "OCL"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20050701-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/163/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-163-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-916.350.1
 Ordinanza
 concernente il contingentamento
 della produzione lattiera
+
+916.350.1
+
 (Ordinanza sul contingentamento lattiero, OCL)
-del 7 dicembre 1998 (Stato 28 giugno 2005)
+del 7 dicembre 1998 (Stato 21 marzo 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 30 capoverso 1, 32 capoversi 1 e 2, 36 capoverso 2 e
@@ -366,7 +368,7 @@ a.
 
 Agricoltura
 
-... 24
+...24
 
 b.25 immediatamente prima dell’acquisto essere stati tenuti ininterrottamente
 durante almeno 18 mesi nella regione di montagna;
@@ -380,12 +382,12 @@ d.
 nel momento in cui giungono nell’azienda dell’acquirente essere gravidi da
 almeno 4 mesi oppure aver partorito meno di 2 mesi prima.
 
-2 Le domande vanno presentate, unitamente all’annuncio dell’effettivo giusta l’arti-
+2 Le
 
-colo 14 capoverso 1 lettera b dell’ordinanza del 27 giugno 199526 sulle epizoozie ed
-entro il termine ivi stabilito, al gestore della banca dati centrale (banca dati sul
-traffico di animali, BDTA). Dopo l’esame volto ad accertare se le condizioni sono
-adempiute, la domanda è trasmessa al competente Servizio d’amministrazione.27
+domande vanno presentate, unitamente all’annuncio dell’effettivo giusta
+l’articolo 14 capoverso 1 lettera b dell’ordinanza del 27 giugno 199526 sulle epizoozie ed entro il termine ivi stabilito, al gestore della banca dati centrale (banca dati sul
+traffico di animali, BDTA). L’Ufficio federale verifica se le condizioni sono adempiute e trasmette il risultato al competente Servizio d’amministrazione. A tal fine
+sono determinanti i dati contenuti nella BDTA al momento dell’inoltro della domanda.27
 2bis Se il termine di cui al capoverso 2 scade inutilizzato, la domanda può essere
 presentata entro i 60 giorni successivi. Per il dispendio supplementare il gestore
 della BDTA riscuote una tassa per lavori amministrativi.28
@@ -405,12 +407,7 @@ Obbligo di notifica per i valorizzatori di latte
 1 I valorizzatori di latte registrano giornalmente in chilogrammi le quantità di latte
 
 fornite loro dai produttori.
-2 Comunicano ogni mese entro il 10 del mese successivo al Servizio d’amministra-
 
-zione le quantità totali fornite da ogni produttore.
-3 I produttori delle aziende d’estivazione comunicano al Servizio d’amministrazione
-
-al termine dell’estivazione il latte da imputare al contingente secondo l’articolo 18.
 24
 25
 26
@@ -426,7 +423,8 @@ Abrogata dal n. I dell’O del 10 gen. 2001 (RU 2001 841).
 Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° mag. 2005
 (RU 2004 5479).
 RS 916.401
-Nuovo testo giusta il n. I dell’O del 18 dic. 2002 (RU 2003 152).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 891).
 Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 152).
 Nuovo testo giusta il n. I dell’O del 16 mag. 2001 (RU 2001 1410).
 Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° mag. 2005
@@ -436,15 +434,24 @@ Nuovo testo giusta il n. I dell’O del 10 gen. 2001, in vigore dal 1° mag. 200
 
 Contingentamento lattiero
 
-Art. 13
-
 916.350.1
+
+2 Comunicano ogni mese entro il 10 del mese successivo al servizio incaricato
+
+dall’Ufficio federale le quantità totali fornite da ogni produttore.32
+3I
+
+produttori delle aziende d’estivazione comunicano al servizio incaricato
+dall’Ufficio federale al termine dell’estivazione il latte da imputare al contingente
+secondo l’articolo 18.33
+
+Art. 1334
 
 Obbligo di notifica per commercianti diretti
 
 I commercianti diretti registrano giornalmente in chilogrammi le quantità di latte che
 impiegano per la commercializzazione diretta e comunicano ogni mese entro il
-10 del mese successivo al Servizio d’amministrazione il quantitativo totale.
+10 del mese successivo al servizio incaricato dall’Ufficio federale le quantità totali.
 Art. 14
 
 Notifica di dati da parte dell’Ufficio federale
@@ -463,11 +470,11 @@ l’effettivo di vacche dei produttori;
 c.
 
 le aziende dei produttori che forniscono la prova che le esigenze ecologiche
-sono rispettate secondo l’articolo 17 dell’ordinanza del 7 dicembre 199832
+sono rispettate secondo l’articolo 17 dell’ordinanza del 7 dicembre 199835
 sui pagamenti diretti;
 
-d.33 le aziende d’estivazione dei produttori che soddisfano le condizioni di cui
-all’articolo 10 dell’ordinanza del 29 marzo 200034 sui contributi d’estivazione;
+d.36 le aziende d’estivazione dei produttori che soddisfano le condizioni di cui
+all’articolo 10 dell’ordinanza del 29 marzo 200037 sui contributi d’estivazione;
 e.
 
 l’appartenenza delle aziende dei produttori alla regione di montagna o alla
@@ -476,7 +483,33 @@ regione di pianura.
 2 Per la superficie agricola utile e per l’effettivo di vacche sono determinanti i dati
 
 rilevati il giorno di riferimento dell’anno lattiero in questione ai sensi dell’articolo 5
-dell’ordinanza del 7 dicembre 199835 sui dati agricoli.
+dell’ordinanza del 7 dicembre 199838 sui dati agricoli.
+
+32
+33
+34
+35
+36
+37
+38
+
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 891).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 891).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 891).
+RS 910.13
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 2004
+(RU 2004 107).
+RS 910.133
+RS 919.117.71
+
+7
+
+916.350.1
+
+Agricoltura
 
 Sezione 5: Conteggio e determinazione della tassa
 Art. 15
@@ -493,26 +526,8 @@ quel momento pronunciata dal Servizio d’amministrazione o dalla Commissione
 regionale di ricorso in materia di contingentamento lattiero.
 3 Se in virtù di una decisione su ricorso un contingente è successivamente aumentato
 
-o ridotto, oppure se in occasione di un controllo si constata un superamento di contingente, il Servizio d’amministrazione effettua un nuovo conteggio. Per tale conteggio non si applica la restrizione di 5000 kg giusta l’articolo 16 capoversi 1 e 2.36
-32
-33
-34
-35
-36
-
-RS 910.13
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 2004
-(RU 2004 107).
-RS 910.133
-RS 919.117.71
-Per. introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 152).
-
-7
-
-916.350.1
+o ridotto, oppure se in occasione di un controllo si constata un superamento di contingente, il Servizio d’amministrazione effettua un nuovo conteggio. Per tale conteggio non si applica la restrizione di 5000 kg giusta l’articolo 16 capoversi 1 e 2.39
 Art. 16
-
-Agricoltura
 
 Riporto all’anno lattiero successivo
 
@@ -527,11 +542,11 @@ ma al massimo 5000 kg, è riportata sul seguente anno lattiero quale possibilit�
 fornitura supplementare.
 2bis Se nell’anno lattiero 2002/03 un produttore non esaurisce il suo contingente, la
 quantità di latte non fornito è riportata sull’anno lattiero 2003/04 quale possibilità di
-fornitura supplementare.37
+fornitura supplementare.40
 2ter Se nell’anno lattiero 2003/2004 un produttore non esaurisce il suo contingente, la
 
 quantità di latte non fornito è riportata sull’anno lattiero 2004/2005 quale possibilità
-di fornitura supplementare.38
+di fornitura supplementare.41
 3 Se in un’azienda cambia il produttore a partire dal 1° maggio, la quantità eccedente
 
 secondo il capoverso 1 può essere riportata sul nuovo anno lattiero soltanto con il
@@ -541,7 +556,22 @@ consenso del nuovo produttore.
 bestiame da reddito a causa di epizoozia, il Servizio d’amministrazione competente
 può autorizzarlo, su richiesta, a imputare sull’anno lattiero successivo la quantità di
 latte fornita in eccedenza per tale ragione, invece di pagare la tassa.
+
+39
+40
+41
+
+8
+
+Per. introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 152).
+Introdotto dal n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3733).
+Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 2004 (RU 2004 107).
+
+Contingentamento lattiero
+
 Art. 17
+
+916.350.1
 
 Tassa
 
@@ -549,7 +579,7 @@ Tassa
 
 5000 kg, per ogni chilo che supera il contingente di più di 5000 kg il produttore di
 latte paga una tassa di 60 centesimi. La tassa per le aziende d’estivazione è retta
-dall’articolo 36 capoverso 1 LAgr; essa ammonta a 10 centesimi.39
+dall’articolo 36 capoverso 1 LAgr; essa ammonta a 10 centesimi.42
 2 La quantità di latte imputabile al contingente si compone come segue:
 
 a.
@@ -566,32 +596,16 @@ c.
 meno la quantità mancante per l’esaurimento del contingente nell’anno
 lattiero precedente, ma al massimo 5000 kg.
 
-3 Se un produttore interrompe la fornitura di latte, occorre effettuare un conteggio
-finale. Sulla quantità di latte che supera il contingente è dovuta una tassa di 60 centesimi al chilo. Qualora vi sia il consenso secondo l’articolo 16 capoverso 3, il latte
-fornito in eccedenza, ma al massimo 5000 kg, può essere riportato sull’anno lattiero
-successivo.
+3 Il Servizio d’amministrazione allestisce un conteggio finale per i produttori che
 
-37
-38
-39
+interrompono la fornitura di latte o che sono stati esclusi dal contingentamento
+lattiero. La tassa è dovuta per l’intera quantità di latte che supera il contingente. Essa
+ammonta a 10 centesimi al chilogrammo per le quantità di latte commercializzate in
+eccedenza fino ad un massimo di 5000 kg.43
+4 Se un produttore interrompe la fornitura di latte prima del 1° maggio 2008 e vi è il
 
-8
-
-Introdotto dal n. I dell’O del 16 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3733).
-Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 2004 (RU 2004 107).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 2004
-(RU 2004 107).
-
-Contingentamento lattiero
-
-916.350.1
-
-4 Il Servizio d’amministrazione allestisce un conteggio finale per i produttori che
-
-abbandonano anticipatamente il contingentamento lattiero. La tassa è dovuta per
-l’intera quantità di latte che supera il contingente. Essa ammonta a 30 centesimi al
-chilogrammo per le quantità di latte commercializzato in eccedenza fino ad un
-massimo di 5000 kg.40
+consenso giusta l’articolo 16 capoverso 3, la quantità eccedente, ma al massimo
+5000 kg, può essere riportata sull’anno lattiero seguente.44
 Art. 18
 
 Latte computabile delle aziende d’estivazione
@@ -617,22 +631,39 @@ Autoapprovvigionamento
 Se un produttore fabbrica latticini nella propria azienda o nella sua azienda d’estivazione, in un anno lattiero gli sono computati a titolo di autoapprovvigionamento al
 massimo 40 kg di formaggio e 15 kg di burro per persona costantemente a vitto nella
 sua economia domestica.
+
+42
+43
+44
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 2004
+(RU 2004 107).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 891).
+Introdotto dal n. I dell’O del 10 nov. 2004 (RU 2004 5479). Nuovo testo giusta il n. I
+dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 891).
+
+9
+
+916.350.1
 Art. 20
+
+Agricoltura
 
 Compensazione tra l’azienda e l’azienda d’estivazione
 
 1 Se i produttori estivano vacche, il Servizio d’amministrazione può, su domanda,
 
 consentire loro di riportare una parte del latte prodotto nell’azienda d’estivazione nel
-medesimo anno lattiero sulla produzione dell’azienda o viceversa. Il latte commercializzato può essere imputato all’azienda d’estivazione soltanto fino al raggiungimento del suo contingente.41 Se il contingente di un’azienda d’estivazione è stato
+medesimo anno lattiero sulla produzione dell’azienda o viceversa. Il latte commercializzato può essere imputato all’azienda d’estivazione soltanto fino al raggiungimento del suo contingente.45 Se il contingente di un’azienda d’estivazione è stato
 aumentato dopo il 1° gennaio 2004, il latte commercializzato in misura suppletiva
-non può essere imputato all’azienda d’estivazione.42
+non può essere imputato all’azienda d’estivazione.46
 2 Le domande di compensazione dei contingenti devono essere presentate entro il
 
 1° marzo dell’anno lattiero per il quale è chiesta la compensazione.
 3 Il capoverso 1 non si applica ai produttori che sono stati esclusi con le loro aziende
 
-dal contingentamento lattiero.43
+dal contingentamento lattiero.47
 Art. 21
 
 Comunicazione delle possibilità di produzione nel successivo
@@ -640,24 +671,8 @@ anno lattiero
 
 All’inizio di ogni anno lattiero il Servizio d’amministrazione comunica ai produttori:
 a.
-40
-41
-42
-43
 
 il contingente per il nuovo anno lattiero;
-
-Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° mag. 2005 (RU 2004 5479).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 2004
-(RU 2004 107).
-Per. introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2541).
-Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° mag. 2005 (RU 2004 5479).
-
-9
-
-916.350.1
-
-Agricoltura
 
 b.
 
@@ -674,7 +689,7 @@ Incasso della tassa
 
 1 Il Servizio d’’amministrazione stabilisce per i produttori interessati l’importo della
 
-tassa per superamento di contingente dovuta per l’anno lattiero appena concluso.44
+tassa per superamento di contingente dovuta per l’anno lattiero appena concluso.48
 2I
 
 Cantoni compensano gli importi stabiliti con le successive prestazioni della
@@ -686,6 +701,23 @@ d’amministrazione incassa la tassa e la trasmette all’Ufficio federale.
 4 Le disposizioni e le decisioni relative all’incasso della tassa vanno comunicate ai
 
 Cantoni.
+
+45
+46
+47
+48
+
+10
+
+Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 2004
+(RU 2004 107).
+Per. introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2541).
+Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° mag. 2005 (RU 2004 5479).
+Nuovo testo giusta il n. I dell’O del 10 giu. 2005 (RU 2005 2541).
+
+Contingentamento lattiero
+
+916.350.1
 
 Sezione 6: Servizi d’amministrazione
 Art. 23
@@ -725,20 +757,8 @@ di prestazioni. Vi disciplina l’entità, le condizioni e la retribuzione delle
 richieste nonché la procedura.
 2 Il mandato di prestazioni è assegnato con procedura mediante invito ai sensi della
 
-legge federale del 16 dicembre 199445 sugli acquisti pubblici.
-44
-45
-
-10
-
-Nuovo testo giusta il n. I dell’O del 10 giu. 2005 (RU 2005 2541).
-RS 172.056.1
-
-Contingentamento lattiero
-
+legge federale del 16 dicembre 199449 sugli acquisti pubblici.
 Art. 25
-
-916.350.1
 
 Competenza
 
@@ -756,14 +776,24 @@ Art. 27
 1 Il Dipartimento federale dell’economia, l’Ufficio federale, i Cantoni e i Servizi
 
 d’amministrazione eseguono la presente ordinanza entro i limiti delle loro competenze.
+49
+
+RS 172.056.1
+
+11
+
+916.350.1
+
+Agricoltura
+
 2 L’Ufficio federale emana le istruzioni necessarie per l’esecuzione.
 3 L’Ufficio federale esegue controlli a campione e apre un’inchiesta se vi è sospetto
 
-di infrazione.46
-4 Emana le misure amministrative ai sensi degli articoli 169–171 LAgr.47
+di infrazione.50
+4 Emana le misure amministrative ai sensi degli articoli 169–171 LAgr.51
 
 Sezione 8: Disposizioni transitorie
-Art. 2848
+Art. 2852
 Art. 29
 
 Accordo del locatore
@@ -772,31 +802,12 @@ Accordo del locatore
 
 prima dello scadere del contratto d’affitto soltanto col consenso del locatore. Tale
 consenso non è richiesto se il contratto d’affitto è ricondotto giusta l’articolo 8
-capoverso 1 della legge federale del 4 ottobre 198549 sull’affitto agricolo.50
+capoverso 1 della legge federale del 4 ottobre 198553 sull’affitto agricolo.54
 2 Per il trasferimento definitivo di un contingente ripreso con terreno in affitto non è
 
 necessario l’accordo.
-
-46
-47
-48
-49
-50
-
-Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2541).
-Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2541).
-Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° mag. 2004 (RU 2004 107).
-RS 221.213.2
-Per. introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 404).
-
-11
-
-916.350.1
-
-Agricoltura
-
-Art. 30 e 3151
-Art. 31a52
+Art. 30 e 3155
+Art. 31a56
 
 Nuovi contingenti per aziende legate ad uno stabilimento per l’anno
 lattiero 2002/03 o 2003/04
@@ -814,7 +825,30 @@ allo stabilimento è pertanto considerato latte commercializzato.
 
 Le domande vanno presentate entro il 30 aprile 2004 al competente Servizio
 d’amministrazione.
-Art. 3253
+
+50
+51
+52
+53
+54
+55
+56
+
+12
+
+Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2541).
+Introdotto dal n. I dell’O del 10 giu. 2005 (RU 2005 2541).
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° mag. 2004 (RU 2004 107).
+RS 221.213.2
+Per. introdotto dal n. I dell’O del 12 gen. 2000 (RU 2000 404).
+Abrogati dal n. I dell’O del 26 nov. 2003, con effetto dal 1° mag. 2004 (RU 2004 107).
+Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 152).
+
+Contingentamento lattiero
+
+916.350.1
+
+Art. 3257
 Art. 33
 
 Ripresa della produzione di latte e trasferimento di contingenti
@@ -848,21 +882,6 @@ di animali, il contingente è nuovamente congelato.
 
 latte, il Servizio d’amministrazione può riassegnare il contingente congelato per
 l’inizio dell’anno lattiero successivo. Se il terreno non riviene all’azienda il cui
-
-51
-52
-53
-
-12
-
-Abrogati dal n. I dell’O del 26 nov. 2003, con effetto dal 1° mag. 2004 (RU 2004 107).
-Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 152).
-Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° mag. 2004 (RU 2004 107).
-
-Contingentamento lattiero
-
-916.350.1
-
 contingente è stato congelato, in caso di riassegnazione il Servizio d’amministrazione riduce il contingente del 50 per cento.
 7 La quantità dedotta è annullata.
 8 I contingenti congelati possono essere ritirati fino al 30 aprile 2004. I contingenti
@@ -879,9 +898,20 @@ avvisarne per scritto il Servizio d’amministrazione.
 
 lattiero, il Servizio d’amministrazione assegna, per il rispettivo anno lattiero, un
 contingente calcolato pro rata temporis.
-Art. 35 e 3654
-Art. 36a55
-Art. 36b56
+
+57
+
+Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° mag. 2004 (RU 2004 107).
+
+13
+
+916.350.1
+
+Agricoltura
+
+Art. 35 e 3658
+Art. 36a59
+Art. 36b60
 
 Contingente supplementare in caso di tracciabilità incompleta
 dell’animale
@@ -891,13 +921,13 @@ dell’animale
 la domanda di assegnazione di un contingente supplementare nel 2003 o
 nel 2004 è stata respinta per incompletezza della tracciabilità dell’animale, entro
 60 giorni il produttore può fornire al servizio designato dal Cantone la prova secondo cui, prima dell’acquisto, l’animale è stato tenuto ininterrottamente per almeno
-22 mesi nella regione di montagna.57
+22 mesi nella regione di montagna.61
 
 2 Il
 
 servizio cantonale esamina le prove e comunica il risultato di tale esame
 all’Ufficio federale nonché al competente Servizio d’amministrazione.
-Art. 36c58
+Art. 36c62
 
 Contingenti delle aziende d’estivazione
 
@@ -910,11 +940,17 @@ essere ritrasferiti all’azienda d’estivazione alla fine dell’anno lattiero
 
 ritrasferiti all’azienda alla scadenza del contratto di trasferimento.
 
-54
-55
-56
-57
+Sezione 9: Entrata in vigore
+Art. 37
+La presente ordinanza entra in vigore il 1° maggio 1999.
+
 58
+59
+60
+61
+62
+
+14
 
 Abrogati dal n. I dell’O del 26 nov. 2003, con effetto dal 1° mag. 2004 (RU 2004 107).
 Introdotto dal n. I dell’O del 18 dic. 2002 (RU 2003 152). Abrogato dal n. I dell’O del
@@ -925,22 +961,10 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 200
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° mag. 2004
 (RU 2004 107).
 
-13
-
-916.350.1
-
-Sezione 9: Entrata in vigore
-Art. 37
-La presente ordinanza entra in vigore il 1° maggio 1999.
-
-14
-
-Agricoltura
-
 Contingentamento lattiero
 
 916.350.1
-Allegato59
+Allegato63
 (art. 10b)
 
 Adeguamento dei contingenti delle organizzazioni di categoria
@@ -949,7 +973,7 @@ Con effetto a decorrere dal 1° maggio 2005, i contingenti dei produttori dell�
 singoli produttori avviene in funzione della lista datata 15 aprile 2005 di cui alla
 domanda dell’organizzazione di categoria.
 
-59
+63
 
 Introdotto dal n. II dell’O del 10 giu. 2005 (RU 2005 2541).
 
