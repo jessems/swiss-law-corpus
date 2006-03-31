@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
 title: "Ordonnance du 1<sup>er</sup> décembre 1999 sur le casier judiciaire informatisé"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/495/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-495-20050101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/495/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-495-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le casier judiciaire informatisé
 
 331
 
-du 1er décembre 1999 (Etat le 7 décembre 2004)
+du 1er décembre 1999 (Etat le 28 mars 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 360bis, al. 6, et 397bis, al. 1, let. h, du code pénal suisse (CP)1,
@@ -121,8 +121,7 @@ des fins d’assistance;
 
 l.8
 
-examen des conditions d’admission et d’exclusion dans le cadre de la loi
-fédérale du 6 octobre 1995 sur le service civil9.
+examen des conditions d’admission et d’exclusion dans le cadre de la loi fédérale du 6 octobre 1995 sur le service civil9.
 
 Art. 3
 
@@ -196,7 +195,8 @@ b.
 le Ministère public de la Confédération;
 
 c.12 l’Office fédéral de la police, dans le cadre des enquêtes de police judiciaire
-et de la prise ou de la levée de mesures d’éloignement;
+et de la prise ou de la levée de mesures d’éloignement, ainsi qu’aux fins de
+transmission de données à l’Office européen de police (Europol) lorsque celui-ci en a besoin dans le cadre d’une enquête de police judiciaire;
 d.
 
 le Groupe du personnel de l’armée, dans le cadre d’une exclusion de
@@ -251,19 +251,14 @@ c.
 
 les autorités tutélaires cantonales et communales;
 
-d.
-
-les autorités cantonales compétentes en matière de privation de liberté à des
-fins d’assistance;
-
 Nouvelle teneur selon le ch. 7 de l’annexe à l’O du 26 sept. 2003 relative aux conditions
 de travail du personnel du Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004
 (RS 172.220.117).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2964).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2000 (RO 2000 2964).
-Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du 10 mars 2006 (RO 2006 939).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4813).
-Abrogée par le ch. 9 de l'annexe à l'O du 3 nov. 2004, avec effet au 1er janv. 2005
+Abrogée par le ch. 9 de l’annexe à l’O du 3 nov. 2004, avec effet au 1er janv. 2005
 (RO 2004 4813).
 RS 120
 Introduite par le ch. 1 de l’annexe à l’O du 5 déc. 2003 sur la procédure d’admission au
@@ -274,6 +269,11 @@ service civil ( RS 824.016).
 331
 
 Casier judiciaire
+
+d.
+
+les autorités cantonales compétentes en matière de privation de liberté à des
+fins d’assistance;
 
 e.
 
@@ -287,8 +287,7 @@ grâce;
 
 g.
 
-les autorités cantonales compétentes pour la conduite de la procédure de
-naturalisation;
+les autorités cantonales compétentes pour la conduite de la procédure de naturalisation;
 
 h.17 le service de la Confédération compétent pour l’exécution de la section 5 de
 la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de
@@ -331,10 +330,8 @@ a.
 
 contrôlent périodiquement les délais d’épreuve des jugements selon les
 art. 41, ch. 4, 49, ch. 4, et 96, ch. 4, CP ainsi que selon les art. 32, ch. 4, ou
-34, ch. 4, du code pénal militaire (CPM)18; établissent les demandes de
-radiation et enregistrent ensuite les décisions correspondantes. Pour les
-jugements assortis d’un délai d’épreuve prononcés par une autorité fédérale,
-la gestion des délais d’épreuve incombe à l’office;
+34, ch. 4, du code pénal militaire (CPM)18; établissent les demandes de radiation et enregistrent ensuite les décisions correspondantes. Pour les jugements assortis d’un délai d’épreuve prononcés par une autorité fédérale, la
+gestion des délais d’épreuve incombe à l’office;
 
 b.
 
@@ -345,18 +342,17 @@ c.
 
 établissent les extraits du casier judiciaire pour les autorités cantonales non
 raccordées au casier judiciaire (art. 3, al. 4);
-
-d.
-
-assument la fonction de bureau de contact cantonal pour l’office en vue
-d’assurer le respect de l’ordonnance et des directives y relatives.
-
 Introduite par le ch. I de l’O du 4 déc. 2000 (RO 2000 2964).
 RS 321.0
 
 331
 
 informatisé
+
+d.
+
+assument la fonction de bureau de contact cantonal pour l’office en vue
+d’assurer le respect de l’ordonnance et des directives y relatives.
 
 2 Les cantons peuvent déférer des tâches supplémentaires à leur service de coordina-
 
@@ -433,8 +429,7 @@ Casier judiciaire
 
 e.
 
-la mention qu’une condamnation a été prononcée avec sursis ou avec un
-délai d’épreuve pour la radiation de l’amende (art. 41, 49 et 96 CP, art. 32 et
+la mention qu’une condamnation a été prononcée avec sursis ou avec un délai d’épreuve pour la radiation de l’amende (art. 41, 49 et 96 CP, art. 32 et
 34 CPM21);
 
 f.
@@ -587,8 +582,7 @@ de l’art. 59 CPM25;
 
 d.
 
-les condamnations à une peine privative de liberté de trois mois au plus,
-assorties d’un sursis, lorsque cinq ans se sont écoulés depuis la fin du délai
+les condamnations à une peine privative de liberté de trois mois au plus, assorties d’un sursis, lorsque cinq ans se sont écoulés depuis la fin du délai
 d’épreuve, et celles de plus de trois mois, mais de 18 mois au plus, assorties
 d’un sursis, lorsque dix ans se sont écoulés depuis la fin du délai d’épreuve,
 lorsque la radiation a été ordonnée en vertu des art. 41, ch. 4, ou 96 CP, ou
@@ -1316,7 +1310,7 @@ A
 
 A
 
-Nouvelle teneur selon le ch. 9 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).).
+Nouvelle teneur selon le ch. 9 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4813).).
 
 1. Identités
 Numéro d’identité

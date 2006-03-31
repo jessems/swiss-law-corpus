@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/495"
 title: "Ordinanza del 1° dicembre 1999 sul casellario giudiziale informatizzato"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/495/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-495-20050101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/495/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-495-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul casellario giudiziale informatizzato
 
 331
 
-del 1° dicembre 1999 (Stato 7 dicembre 2004)
+del 1° dicembre 1999 (Stato 28 marzo 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 360bis capoverso 6 e 397bis capoverso 1 lettera h
@@ -191,8 +191,10 @@ b.
 
 il Ministero pubblico della Confederazione;
 
-c.12 l’Ufficio federale di polizia nell’ambito di indagini della polizia giudiziaria
-nonché per la pronuncia o la revoca delle misure di allontanamento;
+c.12 l’Ufficio federale di polizia nell’ambito di indagini della polizia giudiziaria e
+per la pronuncia o la revoca delle misure di allontanamento nonché ai fini
+della trasmissione all’Ufficio europeo di polizia (Europol), se i dati sono
+necessari a Europol per un’indagine di polizia giudiziaria;
 d.
 
 il Gruppo del personale dell’esercito, per compiti concernenti esclusioni,
@@ -251,7 +253,7 @@ fini assistenziali;
 Nuovo testo giusta il n. 7 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
 personale del Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 172.220.117).
 Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964).
-Nuovo testo giusta il n. I dell’O del 4 dic. 2000 (RU 2000 2964).
+Nuovo testo giusta il n. I dell’O del 10 mar. 2006 (RU 2006 939).
 Nuovo testo giusta il n. 9 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4813).
 Abrogata dal n. 9 dell’all. all’O del 3 nov. 2004, con effetto vigore dal 1° gen. 2005
@@ -562,7 +564,7 @@ d.
 
 le condanne a una pena privativa della libertà condizionalmente sospesa:
 cinque anni dopo il periodo di prova per pene non superiori a tre mesi; dieci
-anni dopo tale periodo per pene di oltre tre fino a diciotto mesi, se l’iscri-
+anni dopo tale periodo per pene di oltre tre fino a diciotto mesi, se l’iscrizione è stata cancellata in base agli articoli 41 numero 4 o 96 CP o all’articolo 32 numero 4 CPM;
 
 RS 321.0
 RS 0.351.1
@@ -574,7 +576,6 @@ RS 321.0
 
 Casellario giudiziale
 
-zione è stata cancellata in base agli articoli 41 numero 4 o 96 CP o all’articolo 32 numero 4 CPM;
 e.
 
 le condanne a una multa: cinque anni dopo il periodo di prova, a condizione
@@ -614,8 +615,6 @@ Art. 16
 Dati
 
 1 I dati personali sono i seguenti:
-
-8
 
 a.
 
@@ -665,14 +664,15 @@ l.
 
 menzione di un’eventuale domanda pendente al casellario giudiziale straniero;
 
+m. statuto di soggiorno dello straniero;
+n.
+8
+
+data di mutazione.
+
 Informatizzato
 
 331
-
-m. statuto di soggiorno dello straniero;
-n.
-
-data di mutazione.
 
 2 I dati concernenti le false identità sono i seguenti:
 
@@ -788,11 +788,6 @@ numero della decisione (numero sistematico progressivo);
 b.
 
 data della decisione, della notifica;
-9
-
-331
-
-Casellario giudiziale
 
 c.
 
@@ -801,6 +796,11 @@ autorità giudicante;
 d.
 
 tipo di decisione;
+9
+
+331
+
+Casellario giudiziale
 
 e.
 
@@ -875,13 +875,6 @@ Obbligo di comunicazione e di iscrizione delle autorità cantonali
 
 Le autorità cantonali competenti iscrivono nel casellario le comunicazioni del loro
 Cantone oppure le trasmettono per iscrizione al servizio di coordinamento cantonale.
-
-10
-
-331
-
-Informatizzato
-
 Art. 20
 
 Obbligo di comunicazione delle autorità federali e straniere
@@ -890,6 +883,17 @@ Obbligo di comunicazione delle autorità federali e straniere
 
 Tribunale penale federale e le autorità amministrative della Confederazione
 trasmettono le loro comunicazioni all’Ufficio federale per iscrizione nel casellario.26
+
+26
+
+10
+
+Nuovo testo giusta il n. 7 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
+personale del Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 172.220.117).
+
+331
+
+Informatizzato
 
 2 I tribunali militari trasmettono le loro comunicazioni agli uffici competenti della
 
@@ -933,12 +937,10 @@ degli abitanti
 
 Gli uffici di stato civile e del controllo degli abitanti sono tenuti a fornire gratuitamente informazioni alle autorità abilitate al trattamento dei dati nel casellario per
 stabilire i dati personali da trattare.
-26
+
 27
 28
 
-Nuovo testo giusta il n. 7 dell’all. all’O del 26 set. 2003 sui rapporti di lavoro del
-personale del Tribunale penale federale, in vigore dal 1° apr. 2004 (RS 172.220.117).
 RS 0.351.1
 RS 321.0
 
