@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/64"
 title: "Ordonnance du 22 décembre 2004 réglant les contributions à l'exportation de produits agricoles transformés (Ordonnance sur les contributions à l'exportation)"
 lang: "fr"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20050201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20050201-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de produits agricoles transformés
 632.111.723
 
 (Ordonnance sur les contributions à l’exportation)
-du 22 décembre 2004 (Etat le 1er février 2005)
+du 22 décembre 2004 (Etat le 21 mars 2006)
 
 Le Conseil fédéral suisse
 vu les art. 3 et 10 de la loi fédérale du 13 décembre 1974 sur l’importation et
@@ -55,8 +55,6 @@ ex 0405.
 ex 0408.
 0408.
 0408.
-1101.
-1102.
 
 Lait, aussi lait écrémé et crème
 
@@ -74,15 +72,11 @@ Lait, aussi lait écrémé et crème
 1910/1990
 9110/9190
 9910/9990
-0029
-1029
 
 Poudre de lait, aussi poudre de lait écrémé et de crème
 Lait condensé, aussi lait écrémé condensé
 Beurre, aussi beurre fondu et fractions de beurre fondu
 Ovoproduits
-
-Farine de froment (blé), de seigle et de méteil
 
 RO 2005 533
 1
@@ -100,21 +94,27 @@ Tarif douanier suisse
 
 Numéro du tarif
 
+1101.
+1102.
+1103.
+
+ex
+ex 1104.
+ex
+ex 1104.
+
 Désignation du produit de base
 
-1103.
-ex
-ex 1104.
-ex
-ex 1104.
-
-Autres produits de mouture de froment (blé), de seigle et de méteil
-
+00494
+10495
 1199,
 1919
 1919,
 2919
 3089
+
+Farine de froment (blé), de seigle et de méteil
+Autres produits de mouture de froment (blé), de seigle et de méteil
 
 Germes de froment (blé), de seigle et de méteil
 
@@ -159,7 +159,18 @@ Réduction des contributions
 Il est possible de verser des contributions moins élevées ou de renoncer à l’octroi de
 contributions à l’exportation des produits de base concernés vers des pays destinataires qui offrent des conditions particulières facilitant l’importation.
 
+4
+
+5
+
 2
+
+Nouveau numéro selon le ch. 1 de l’annexe à l’O du 1er mars 2006 modifiant les annexes
+de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression
+de la dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
+Nouveau numéro selon le ch. 1 de l’annexe à l’O du 1er mars 2006 modifiant les annexes
+de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression
+de la dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
 
 Contributions à l'exportation
 
@@ -252,7 +263,8 @@ Calcul des contributions
 Art. 8
 1 Les contributions à l’exportation se calculent d’après les quantités de produits de
 
-base entrant dans la fabrication des marchandises exportées. Les quantités sont déterminées en pour-cent, selon la formule de fabrication du produit exporté.
+base entrant dans la fabrication des marchandises exportées. Les quantités sont
+déterminées en pour-cent, selon la formule de fabrication du produit exporté.
 2 S’il est prouvé que la fabrication entraîne des pertes par évaporation, la contribu-
 
 tion à l’exportation se calcule d’après la part en pour-cent du produit de base que
@@ -434,15 +446,15 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 18 octobre 1995 réglant les contributions à l’exportation de produits agricoles transformés4 est abrogée.
+L’ordonnance du 18 octobre 1995 réglant les contributions à l’exportation de produits agricoles transformés6 est abrogée.
 Art. 22
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er février 2005.5
+La présente ordonnance entre en vigueur le 1er février 2005.7
 
-4
-5
+6
+7
 
 [RO 1995 4817, 1996 963, 1998 1566 2305, 1999 1517 1655 3579]
 L’arrêté de mise en vigueur fait l’objet d’une décision présidentielle le 26 janv. 2005.

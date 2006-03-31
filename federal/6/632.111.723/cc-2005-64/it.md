@@ -4,8 +4,8 @@ sr: "632.111.723"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/64"
 title: "Ordinanza del 22 dicembre 2004 concernente i contributi all'esportazione di prodotti agricoli trasformati (Ordinanza sui contributi all'esportazione)"
 lang: "it"
-version: "2005-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20050201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20050201-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/64/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-64-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di prodotti agricoli trasformati
 632.111.723
 
 (Ordinanza sui contributi all’esportazione)
-del 22 dicembre 2004 (Stato 1° febbraio 2005)
+del 22 dicembre 2004 (Stato 21 marzo 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 10 della legge federale del 13 dicembre 19741 su l’importazione e
@@ -69,8 +69,8 @@ Designazione della merce
 1910/1990
 9110/9190
 9910/9990
-0029
-1029
+0049
+1049
 
 Latte, latte scremato e crema
 Latte in polvere, latte scremato in polvere e crema in polvere
@@ -112,7 +112,7 @@ Designazione della merce
 
 Altri prodotti della macinazione di frumento, segala e frumento
 segalato
-Germi di frumento, segala e frumento segalato
+Germi di frumento, segala e frumento segalato 4
 
 2 Per gli zuccheri e le melasse delle voci 1701, 1702 e 1703 della tariffa doganale
 
@@ -155,6 +155,18 @@ Per esportazioni a destinazione di determinati Paesi che offrono condizioni part
 atte ad agevolare l’importazione, i contributi per i rispettivi prodotti di base possono
 essere ridotti o fissati a zero.
 
+4
+
+2
+
+Aggiornato dal n. 1 dell’all. all’O del 1° mar. 2006 concernente la modifica degli allegati
+alla L sulla tariffa delle dogane e di altri atti legislativi nell’ambito della soppressione
+della denaturazione di cereali panificabili, in vigore dal 1° apr. 2006 (RU 2006 867).
+
+Contributi all'esportazione di prodotti agricoli trasformati
+
+632.111.723
+
 Sezione 2: Aliquote dei contributi
 Art. 4
 
@@ -166,13 +178,7 @@ dell’economia, le aliquote dei contributi all’esportazione.
 2 Le aliquote dei contributi all’esportazione sono fissate annualmente nella misura in
 
 cui variazioni di prezzo importanti non richiedano termini più brevi.
-2
-
-Contributi all'esportazione di prodotti agricoli trasformati
-
 Art. 5
-
-632.111.723
 
 Calcolo delle aliquote dei contributi all’esportazione
 
@@ -218,6 +224,11 @@ i prodotti di uova delle voci 0408.1110/1190, ex 1910/1990, 9110/9190,
 ex 9910/9990 della tariffa doganale, l’aliquota del contributo all’esportazione è
 calcolata sulla base del dazio per le uova di trasformazione destinate all’industria
 alimentare.
+3
+
+632.111.723
+
+Tariffa doganale svizzera
 
 5 Per i germi di frumento, segala e frumento segalato della voce ex 1104.3089 della
 
@@ -231,11 +242,6 @@ Pubblicazione
 L’Amministrazione federale delle dogane pubblica le fonti dei prezzi dei prodotti di
 base e i prezzi dei prodotti di base su cui si fondano le aliquote dei contributi
 all’esportazione.
-3
-
-632.111.723
-
-Tariffa doganale svizzera
 
 Sezione 3: Calcolo dei contributi
 Art. 8
@@ -276,6 +282,12 @@ il 5 per cento dei mezzi ancora disponibili il giorno della ricezione della rich
 4 In deroga ai capoversi 2 e 3, nei limiti dei mezzi disponibili gli importi fino a
 
 100 000 franchi sono attribuiti secondo l’importo domandato.
+4
+
+Contributi all'esportazione di prodotti agricoli trasformati
+
+632.111.723
+
 5 Prima di inoltrare una nuova richiesta, i richiedenti cui è già stato attribuito un
 
 certificato di predeterminazione devono avere esaurito quest’ultimo almeno fino a
@@ -290,13 +302,6 @@ prodotti trasformati esportati.
 2 La data d’accettazione del documento d’esportazione è determinante per l’aliquota
 
 del contributo applicabile.
-
-4
-
-Contributi all'esportazione di prodotti agricoli trasformati
-
-632.111.723
-
 3 Trattandosi di domande per le quali il contributo all’esportazione ha un importo
 
 complessivo inferiore a 300 franchi, non è pagato alcun contributo.
@@ -340,6 +345,13 @@ Periodo di domanda e termine di perenzione
 novembre devono essere presentate al più tardi nel mese di dicembre dello stesso anno
 civile; quelle relative alle esportazioni effettuate in dicembre, nel mese di gennaio
 dell’anno successivo.
+
+5
+
+632.111.723
+
+Tariffa doganale svizzera
+
 2 Le domande che non sono state presentate conformemente al capoverso 1 non danno
 
 diritto ai contributi all’esportazione. Nel singolo caso, la Direzione generale delle
@@ -351,22 +363,15 @@ Ricetta di fabbricazione
 
 Il fabbricante deve inviare alla Direzione generale delle dogane le ricette di fabbricazione complete delle merci per le quali sono richiesti contributi all’esportazione
 nonché una ricapitolazione dei prodotti di base aventi diritto ai contributi.
-
-5
-
-632.111.723
 Art. 16
-
-Tariffa doganale svizzera
 
 Mezzi probatori
 
 1 Il fabbricante deve tenere un controllo delle merci impiegate nella fabbricazione. I
 
-documenti concernenti la fabbricazione devono contenere almeno le seguenti indicazioni: designazione del prodotto fabbricato; composizione del prodotto,
-segnatamente genere e peso, peso del prodotto ottenuto; peso delle perdite di
-fabbricazione derivanti dall’evaporazione; data di fabbricazione; firma della persona
-responsabile della fabbricazione.
+documenti concernenti la fabbricazione devono contenere almeno le seguenti indicazioni: designazione del prodotto fabbricato; composizione del prodotto, segnatamente genere e peso, peso del prodotto ottenuto; peso delle perdite di fabbricazione
+derivanti dall’evaporazione; data di fabbricazione; firma della persona responsabile
+della fabbricazione.
 2 La Direzione generale delle dogane può esigere che le siano presentate le ricette di
 
 fabbricazione, i rapporti di fabbricazione o documenti simili, rispettivamente che le
@@ -397,7 +402,14 @@ Se durante l’esame di una domanda dei contributi o all’atto del controllo az
 dovesse risultare che le condizioni per il pagamento di contributi all’esportazione non
 sono adempite, o lo sono solo parzialmente, si rifiuta in misura corrispondente il
 pagamento dei contributi o si esige la restituzione dell’importo pagato a torto.
+
+6
+
+Contributi all'esportazione di prodotti agricoli trasformati
+
 Art. 19
+
+632.111.723
 
 Tassa
 
@@ -411,27 +423,20 @@ Art. 20
 Esecuzione
 
 Il Dipartimento federale delle finanze è incaricato dell’esecuzione.
-
-6
-
-Contributi all'esportazione di prodotti agricoli trasformati
-
 Art. 21
-
-632.111.723
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 18 ottobre 19954 concernente i contributi all’esportazione di prodotti
+L’ordinanza del 18 ottobre 19955 concernente i contributi all’esportazione di prodotti
 agricoli trasformati è abrogata.
 Art. 22
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 1° febbraio 2005.5
+La presente ordinanza entra in vigore il 1° febbraio 2005.6
 
-4
 5
+6
 
 [RU 1995 4817, 1996 963, 1998 1566 2305, 1999 1517 1655 3579]
 Il D sull’entrata in vigore è stato oggetto di una Dec. presidenziale del 26 gen. 2005.
