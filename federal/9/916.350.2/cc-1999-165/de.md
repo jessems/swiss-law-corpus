@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/165"
 title: "Verordnung vom 7. Dezember 1998 über Zulagen und Beihilfen im Milchbereich (Milchpreisstützungsverordnung, MSV)"
 short: "MSV"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20050701-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/165/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-165-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.350.2
 
 (Milchpreisstützungsverordnung, MSV)
-vom 7. Dezember 1998 (Stand am 28. Juni 2005)
+vom 7. Dezember 1998 (Stand am 21. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 28 Absatz 2, 38 Absatz 2, 39 Absatz 2, 40 Absatz 2,
@@ -178,9 +178,6 @@ Beihilfe für verarbeitete Magermilch
 
 1 Der Bund richtet Beihilfen aus für inländische Magermilch, die:
 
-12
-13
-
 a.
 
 zur Herstellung von Säurekasein, Labkasein oder Kaseinaten verwendet
@@ -195,6 +192,15 @@ c.
 in Form von Magermilchpulver oder als Magermilch für die Herstellung von
 Milchersatzfuttermitteln verwendet wird.
 
+2 Anspruch auf die Beihilfe hat, wer:
+
+a.
+
+12
+13
+
+Proteinkonzentrate, Säurekasein, Labkasein und Kaseinat im eigenen Unternehmen herstellt und verkauft oder weiterverwertet;
+
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5491).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -203,16 +209,9 @@ Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 3
 
 916.350.2
+b.
 
 Handel
-
-2 Anspruch auf die Beihilfe hat, wer:
-
-a.
-
-Proteinkonzentrate, Säurekasein, Labkasein und Kaseinat im eigenen Unternehmen herstellt und verkauft oder weiterverwertet;
-
-b.
 
 Milchersatzfuttermittel mit einem Anteil an Magermilchtrockenmasse von
 mindestens 30 Prozent im eigenen Betrieb oder Unternehmen herstellt und
@@ -245,8 +244,11 @@ inländischer Milch im eigenen Betrieb hergestellt wird.
 2 Die Beihilfe wird je Kilogramm netto für Vollmilchpulver mit einem Milchfett-
 
 gehalt von 26 Prozent festgelegt.
-3 Kondensat aus inländischer Milch wird dem Vollmilchpulver gleichgestellt.
+3 Ungezuckertes
 
+Kondensat aus inländischer Milch wird dem Vollmilchpulver
+
+gleichgestellt.15
 Art. 9
 
 Höhe
@@ -264,11 +266,14 @@ einzureichen.
 Administrationsstelle einzureichen.
 
 14
+15
 
 4
 
 Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Mai 2002
 (AS 2002 213).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 893).
 
 Milchpreisstützungsverordnung
 
@@ -296,7 +301,8 @@ fuhrbeihilfe aus:
 a.
 
 Käse der Tarifnummern 0406.10, 0406.20, 0406.30, ex 0406.40 und 0406.90
-des Zolltarifgesetzes15, der in Länder ausserhalb der EG exportiert wird;
+des Zolltarifgesetzes vom 9. Oktober 198616, der in Länder ausserhalb der
+EG exportiert wird;
 
 b.
 
@@ -338,7 +344,7 @@ tionsstelle einzureichen.
 als Käse ist dem Bundesamt für Landwirtschaft (Bundesamt) die Rezeptur des Produktes zusammen mit der Angabe der Gehaltsäquivalente und der Zolltarifnummer
 einzureichen.
 
-15
+16
 
 SR 632.10 Anhang
 
@@ -354,7 +360,7 @@ scheidet über die Anspruchsberechtigung nach den Artikeln 12 Absatz 1 Buchstabe
 4 Dem Gesuch sind der Entscheid des Bundesamtes nach Absatz 3 und die Ausfuhr-
 
 deklaration der Schweizer Zollbehörden beizulegen.
-5 ...16
+5 ...17
 
 Art. 16
 
@@ -416,7 +422,7 @@ Leistungsauftrag
 1 Das Bundesamt legt die Aufgaben in einem Leistungsauftrag fest. Umfang, Ver-
 
 fahren, Bedingungen und Abgeltung der verlangten Leistungen sind in einem Vertrag geregelt.
-16
+17
 
 6
 
@@ -426,7 +432,7 @@ Milchpreisstützungsverordnung
 
 916.350.2
 
-2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199417 über
+2 Der Leistungsauftrag wird nach dem Bundesgesetz vom 16. Dezember 199418 über
 das öffentliche Beschaffungswesen vergeben.
 
 Art. 19
@@ -481,13 +487,13 @@ unverarbeitet verkauft wurden;
 
 c.
 
-im Betrieb verarbeitet wurden.18
+im Betrieb verarbeitet wurden.19
 
 2bis Für die im Betrieb verarbeitete Rohstoffmenge sind anzugeben:
 
-17
 18
 19
+20
 
 a.
 
@@ -499,7 +505,7 @@ die Art der hergestellten Produkte;
 
 c.
 
-die Menge der hergestellten Produkte.19
+die Menge der hergestellten Produkte.20
 
 SR 172.056.1
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -515,12 +521,12 @@ Handel
 
 2ter Die Daten sind nach der von der Administrationsstelle vorgegebenen Struktur zu
 
-melden.20
+melden.21
 3 Der Milchverwerter oder die Milchverwerterin hat die zur Kontrolle nötigen Auf-
 
 zeichnungen, Rapporte und Belege betreffend Beihilfen und Zulagen mindestens
-drei Jahre aufzubewahren.21
-Art. 21a22
+drei Jahre aufzubewahren.22
+Art. 21a23
 
 Verwendungsvermerk
 
@@ -542,10 +548,10 @@ Vollzug
 1 Das Bundesamt vollzieht diese Verordnung.
 2 Das Bundesamt führt stichprobenweise Kontrollen durch und eröffnet bei Verdacht
 
-auf Widerhandlungen eine Untersuchung.23
+auf Widerhandlungen eine Untersuchung.24
 3 Das Bundesamt erlässt die Verwaltungsmassnahmen nach den Artikeln 169–171
 
-LwG. 24
+LwG.25
 Art. 23
 
 Inkrafttreten und Geltungsdauer
@@ -553,11 +559,11 @@ Inkrafttreten und Geltungsdauer
 1 Diese Verordnung tritt am 1. Mai 1999 in Kraft.
 2 Sie gilt bis zum 30. April 2009.
 
-20
 21
 22
 23
 24
+25
 
 8
 
@@ -615,7 +621,7 @@ ml
 
 Handel
 
-Anhang 225
+Anhang 226
 (Art. 2 Abs. 2)
 
 Umrechnungsfaktoren für die Zulagen für Milch, die mittels
@@ -659,7 +665,7 @@ Faktor
 1.003
 1.000
 
-25
+26
 
 10
 
