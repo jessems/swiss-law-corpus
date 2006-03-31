@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386"
 title: "Bundesgesetz vom 17. Dezember 1993 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge (Freizügigkeitsgesetz, FZG)"
 short: "FZG"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20050101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2386_2386_2386/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2386_2386_2386-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Hinterlassenen- und Invalidenvorsorge
 831.42
 
 (Freizügigkeitsgesetz, FZG)
-vom 17. Dezember 1993 (Stand am 23. November 2004)
+vom 17. Dezember 1993 (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 34quater und 64 der Bundesverfassung1,2
@@ -119,7 +119,8 @@ der Freizügigkeitseinrichtung den Eintritt in die neue Vorsorgeeinrichtung;
 
 b.
 
-der neuen Vorsorgeeinrichtung die bisherige Freizügigkeitseinrichtung sowie die Form des Vorsorgeschutzes.9
+der neuen Vorsorgeeinrichtung die bisherige Freizügigkeitseinrichtung
+sowie die Form des Vorsorgeschutzes.9
 
 3 Bei der Ausübung der Aufgabe gemäss Absatz 2 wird die Auffangeinrichtung als
 
@@ -195,7 +196,8 @@ ganz oder teilweise übernommen, so kann die Vorsorgeeinrichtung den entsprechen
 2 Der Abzug vermindert sich mit jedem Beitragsjahr um mindestens einen Zehntel
 
 des vom Arbeitgeber oder von der Arbeitgeberin übernommenen Betrags. Der nicht
-verbrauchte Teil fällt an ein Beitragsreservenkonto des Arbeitgebers oder der Arbeitgeberin.
+verbrauchte Teil fällt an ein Beitragsreservenkonto des Arbeitgebers oder der
+Arbeitgeberin.
 10
 11
 
@@ -390,8 +392,8 @@ Mindestbetrag bei Austritt aus der Vorsorgeeinrichtung
 1 Bei Austritt aus der Vorsorgeeinrichtung hat die versicherte Person zumindest
 
 Anspruch auf die eingebrachten Eintrittsleistungen samt Zinsen sowie auf die von
-ihr während der Beitragsdauer geleisteten Beiträge samt einem Zuschlag von 4
-Prozent pro Altersjahr ab dem 20. Altersjahr, höchstens aber von 100 Prozent. Das
+ihr während der Beitragsdauer geleisteten Beiträge samt einem Zuschlag von
+4 Prozent pro Altersjahr ab dem 20. Altersjahr, höchstens aber von 100 Prozent. Das
 Alter ergibt sich aus der Differenz zwischen dem Kalenderjahr und dem Geburtsjahr.
 2 Beiträge zur Finanzierung von Leistungen und zur Deckung von Kosten können
 
@@ -402,7 +404,8 @@ der verschiedenen Beiträge im Reglement festgelegt und der Bedarf in der Jahres
 
 a.
 
-Beitrag zur Finanzierung der Ansprüche auf Invalidenleistungen bis zum Erreichen der ordentlichen Altersgrenze;
+Beitrag zur Finanzierung der Ansprüche auf Invalidenleistungen bis zum
+Erreichen der ordentlichen Altersgrenze;
 
 b.
 
@@ -832,7 +835,7 @@ Geltungsbereich
 
 der Schweiz oder eines oder mehrerer Mitgliedstaaten der Europäischen Gemeinschaft im Bereich der sozialen Sicherheit gelten oder galten, soweit sie Staatsangehörige der Schweiz oder eines Mitgliedstaates der Europäischen Gemeinschaft sind
 oder als Staatenlose oder Flüchtlinge in der Schweiz oder im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnen, sowie für deren Familienangehörige gelten in Bezug auf Leistungen im Anwendungsbereich dieses Gesetzes auch die
-Bestimmungen des Abkommens vom 21. Juni 199950 zwischen der Schweizerischen
+die Koordinierung der Systeme der sozialen Sicherheit betreffenden Bestimmungen
 42
 43
 
@@ -842,8 +845,6 @@ Bestimmungen des Abkommens vom 21. Juni 199950 zwischen der Schweizerischen
 47
 48
 49
-
-50
 
 Fassung gemäss Ziff. I des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2693; BBl 2000 255).
@@ -862,7 +863,6 @@ Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaa
 andererseits über die Freizügigkeit (AS 2002 701; BBl 1999 6128). Fassung gemäss
 Anhang Ziff. 3 des BG vom 3. Okt. 2003 (1. BVG-Revision), in Kraft seit 1. Jan. 2005
 (AS 2004 1677 1700; BBl 2000 2637).
-SR 0.142.112.681
 
 13
 
@@ -870,41 +870,82 @@ SR 0.142.112.681
 
 Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
 
-Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) betreffend die Koordinierung der Systeme der Sozialen Sicherheit.
+des Abkommens vom 21. Juni 199950 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung
+des Protokolls vom 26. Oktober 200451 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten.52
 2 Für Arbeitnehmer und Selbständigerwerbende, für welche die Rechtsvorschriften
 
-der Schweiz, Islands, Liechtensteins oder Norwegens im Bereich der sozialen Sicherheit gelten oder galten, soweit sie Staatsangehörige der Schweiz oder Islands,
+der Schweiz, Islands, Liechtensteins oder Norwegens im Bereich der sozialen
+Sicherheit gelten oder galten, soweit sie Staatsangehörige der Schweiz oder Islands,
 Liechtensteins oder Norwegens sind oder als Staatenlose oder Flüchtlinge in der
 Schweiz oder im Gebiet Islands, Liechtensteins oder Norwegens wohnen, sowie für
 deren Familienangehörige gelten in Bezug auf Leistungen im Anwendungsbereich
-dieses Gesetzes auch die Bestimmungen des Abkommens vom 21. Juni 200151 zur
+dieses Gesetzes auch die Bestimmungen des Abkommens vom 21. Juni 200153 zur
 Änderung des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (revidiertes EFTA-Abkommen) betreffend die Koordinierung der Systeme der Sozialen Sicherheit.
+3 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
+
+päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
+das in Absatz 1 genannte Abkommen gilt.54
 Art. 25c
 
 Gleichbehandlung
 
 1 Personen, die in der Schweiz oder im Gebiet eines Mitgliedstaates der Europäischen
 
-Gemeinschaft wohnen und für die Artikel 25b Absatz 1 gilt, haben, soweit das Freizügigkeitsabkommen52 nichts anderes vorsieht, die gleichen Rechte und Pflichten auf
+Gemeinschaft wohnen und für die Artikel 25b Absatz 1 gilt, haben, soweit das Freizügigkeitsabkommen55 nichts anderes vorsieht, die gleichen Rechte und Pflichten auf
 Grund dieses Gesetzes wie Schweizer Staatsangehörige.
 2 Personen, die in der Schweiz, Island, Liechtenstein oder Norwegen wohnen und für
 
-die Artikel 25b Absatz 2 gilt, haben, soweit das revidierte EFTA-Abkommen53 nichts
+die Artikel 25b Absatz 2 gilt, haben, soweit das revidierte EFTA-Abkommen56 nichts
 anderes vorsieht, die gleichen Rechte und Pflichten auf Grund dieses Gesetzes wie
 Schweizer Staatsangehörige.
+
+50
+51
+52
+
+53
+54
+
+55
+56
+
+14
+
+SR 0.142.112.681
+AS 2006 995
+Fassung gemäss Art. 2 Ziff. 10 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
+SR 0.632.31
+Eingefügt durch Art. 2 Ziff. 10 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
+SR 0.142.112.681
+SR 0.632.31
+
+Freizügigkeitsgesetz
+
 Art. 25d
+
+831.42
 
 Verbot von Wohnortsklauseln
 
 Der Anspruch auf Geldleistungen, der nach diesem Gesetz besteht, darf:
 a.
 
-soweit das Freizügigkeitsabkommen54 nichts anderes vorsieht, nicht deshalb
+soweit das Freizügigkeitsabkommen57 nichts anderes vorsieht, nicht deshalb
 gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt werden, weil die berechtigte Person im Gebiet eines Mitgliedstaates der Europäischen Gemeinschaft wohnt;
 
 b.
 
-soweit das revidierte EFTA-Abkommen55 nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt
+soweit das revidierte EFTA-Abkommen58 nichts anderes vorsieht, nicht deshalb gekürzt, geändert, zum Ruhen gebracht, entzogen oder beschlagnahmt
 werden, weil die berechtigte Person im Gebiet von Island, Liechtenstein oder
 Norwegen wohnt.
 
@@ -914,25 +955,7 @@ Leistungsberechnung
 
 Leistungsansprüche im Anwendungsbereich dieses Gesetzes werden ausschliesslich
 auf Grund der Bestimmungen dieses Gesetzes festgestellt.
-51
-52
-53
-54
-55
-
-14
-
-SR 0.632.31
-SR 0.142.112.681
-SR 0.632.31
-SR 0.142.112.681
-SR 0.632.31
-
-Freizügigkeitsgesetz
-
 Art. 25f
-
-831.42
 
 Einschränkung von Barauszahlungen in die Mitgliedstaaten
 der Europäischen Gemeinschaft, nach Island, Liechtenstein oder
@@ -940,11 +963,11 @@ Norwegen
 
 1 Versicherte können die Barauszahlung nach Artikel 5 Absatz 1 Buchstabe a im
 
-Umfang des bis zum Austritt aus der Vorsorgeeinrichtung erworbenen Altersguthabens nach Artikel 15 BVG56 nicht verlangen, wenn sie:
+Umfang des bis zum Austritt aus der Vorsorgeeinrichtung erworbenen Altersguthabens nach Artikel 15 BVG59 nicht verlangen, wenn sie:
 a.
 
-nach den Rechtsvorschriften eines Mitgliedstaates der Europäischen Gemeinschaft für die Risiken Alter, Tod und Invalidität weiterhin obligatorisch
-versichert sind;
+nach den Rechtsvorschriften eines Mitgliedstaates der Europäischen
+Gemeinschaft für die Risiken Alter, Tod und Invalidität weiterhin obligatorisch versichert sind;
 
 b.
 
@@ -957,12 +980,30 @@ in Liechtenstein wohnen.
 
 2 Absatz 1 Buchstabe a tritt fünf Jahre nach Inkrafttreten des Freizügigkeitsabkom-
 
-mens57 in Kraft.
+mens60 in Kraft.
 3 Absatz 1 Buchstabe b tritt fünf Jahre nach Inkrafttreten des revidierten EFTA-
 
-Abkommens58 in Kraft.
+Abkommens61 in Kraft.
 
-9. Abschnitt:59 Schlussbestimmungen
+57
+58
+59
+60
+61
+
+SR 0.142.112.681
+SR 0.632.31
+SR 831.40
+SR 0.142.112.681
+SR 0.632.31
+
+15
+
+831.42
+
+Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
+
+9. Abschnitt:62 Schlussbestimmungen
 Art. 26
 
 Vollzug
@@ -975,7 +1016,7 @@ men der Erhaltung des Vorsorgeschutzes.
 schen Zinssatz von mindestens einem Prozent. Bei der Bestimmung des Zinsrahmens sind die tatsächlich verwendeten technischen Zinssätze zu berücksichtigen.
 3 Der Bundesrat bestimmt den Zinssatz, zu dem die im Zeitpunkt der Eheschliessung
 erworbenen Austritts- und Freizügigkeitsleistungen und die Einmaleinlagen für die
-Berechnung der aufzuteilenden Austrittsleistungen nach Artikel 22 aufgezinst werden.60
+Berechnung der aufzuteilenden Austrittsleistungen nach Artikel 22 aufgezinst werden.63
 
 Art. 27
 
@@ -985,26 +1026,6 @@ Art. 27
 
 Zeitpunkt des Eintritts in eine Vorsorgeeinrichtung beziehungsweise des Austritts
 aus einer solchen gilt.
-
-56
-57
-58
-59
-60
-
-SR 831.40
-SR 0.142.112.681
-SR 0.632.31
-Ursprünglich 8. Abschn.
-Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
-(AS 1999 1118 1144; BBl 1996 I 1).
-
-15
-
-831.42
-
-Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
-
 2 Die formelle Anpassung der Verträge und Reglemente muss spätestens fünf Jahre
 nach Inkrafttreten dieses Gesetzes abgeschlossen sein.
 3 Versicherungstechnische Fehlbeträge, die sich als Folge dieses Gesetzes ergeben,
@@ -1017,22 +1038,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 199561
+Datum des Inkrafttretens: 1. Januar 199564
 
-Schlussbestimmung der Änderung vom 18. Dez. 199862
+Schlussbestimmung der Änderung vom 18. Dez. 199865
 Die Artikel 24a und 24b des Freizügigkeitsgesetzes vom 17. Dezember 1993 gelten
 sinngemäss für Vorsorgeeinrichtungen, die Vorsorge- oder Freizügigkeitsguthaben
 führen, welche aus der Zeit vor dem Inkrafttreten dieser Änderung des Freizügigkeitsgesetzes stammen.
 
-Schlussbestimmungen der Änderung vom 14. Dezember 200163
-1 Artikel 5a Buchstaben a und b Ziffer 1 tritt fünf Jahre nach Inkrafttreten des Frei-
-
-zügigkeitsabkommens64 in Kraft.
-2 Artikel 5a Buchstaben a und b Ziffer 2 tritt fünf Jahre nach Inkrafttreten des revi-
-
-dierten EFTA-Abkommens65 in Kraft.
-
-61
 62
 63
 64
@@ -1040,23 +1052,46 @@ dierten EFTA-Abkommens65 in Kraft.
 
 16
 
+Ursprünglich 8. Abschn.
+Eingefügt durch Anhang Ziff. 7 des BG vom 26. Juni 1998, in Kraft seit 1. Jan. 2000
+(AS 1999 1118 1144; BBl 1996 I 1).
 BRB vom 3. Okt. 1994 (AS 1994 2394)
 AS 1999 1384; BBl 1998 5569
-AS 2002 685; BBl 2001 4963
-SR 0.142.112.681
-SR 0.632.31
 
 Freizügigkeitsgesetz
 
 831.42
+
+Schlussbestimmungen der Änderung vom 14. Dezember 200166
+1 Artikel 5a Buchstaben a und b Ziffer 1 tritt fünf Jahre nach Inkrafttreten des Frei-
+
+zügigkeitsabkommens67 in Kraft.
+2 Artikel 5a Buchstaben a und b Ziffer 2 tritt fünf Jahre nach Inkrafttreten des revi-
+
+dierten EFTA-Abkommens68 in Kraft.
+
+66
+67
+68
+
+AS 2002 685; BBl 2001 4963
+SR 0.142.112.681
+SR 0.632.31
+
+17
+
+831.42
+
+Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
+
 Anhang
 
 Änderung des bisherigen Rechts
-1. Das Zivilgesetzbuch66 wird wie folgt geändert:
-Art. 89bis Abs. 4 67
+1. Das Zivilgesetzbuch69 wird wie folgt geändert:
+Art. 89bis Abs. 4 70
 ...
 
-2. Das Obligationenrecht68 wird wie folgt geändert:
+2. Das Obligationenrecht71 wird wie folgt geändert:
 Art. 331 Randtitel, Abs. 1, 3 und 4
 ...
 Art. 331a
@@ -1070,22 +1105,23 @@ Art. 361 Abs. 1
 Art. 362 Abs. 1
 ...
 
-66
-67
-68
+69
+70
+71
+
+18
 
 SR 210
 Dieser Abs. ist heute aufgehoben.
 SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 
-17
+Freizügigkeitsgesetz
 
 831.42
 
-Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
-
-3. Das BVG69 wird wie folgt geändert:
-Art. 5 Abs. 2 zweiter Satz70
+3. Das Bundesgesetz vom 25. Juni 198272 über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge wird wie folgt geändert:
+Art. 5 Abs. 2 zweiter Satz73
 ...
 Art. 10 Abs. 3 erster Satz
 ...
@@ -1095,27 +1131,33 @@ Art. 27
 ...
 Art. 28–30
 Aufgehoben
-Art. 56 Abs. 1 Bst. c und d 71
+Art. 56 Abs. 1 Bst. c und d74
 ...
-Art. 59 Abs. 2 72
+Art. 59 Abs. 2 75
 ...
 Art. 60 Abs. 5
 ...
 Art. 70 Abs. 3
 ...
-Art. 72 Abs. 3 73
+Art. 72 Abs. 376
 ...
 
-69
-70
-71
 72
 73
-
-18
+74
+75
+76
 
 SR 831.40. Die hiernach aufgeführten Änd. sind eingefügt im genannten BG.
 Dieser Abs. hat heute eine neue Fassung.
 Dieser Art. hat heute eine neue Fassung.
 Dieser Art. hat heute eine neue Fassung.
 Dieser Abs. hat heute eine neue Fassung.
+
+19
+
+831.42
+
+20
+
+Berufliche Alters-, Hinterlassenen- und Invalidenversicherung
