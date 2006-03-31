@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/44"
 title: "Ordinanza del 7 dicembre 1998 concernente i contributi di superficie e di trasformazione nella campicoltura (Ordinanza sui contributi nella campicoltura, OCCamp)"
 short: "OCCamp"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20050701-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/44/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-44-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e di trasformazione nella campicoltura
 910.17
 
 (Ordinanza sui contributi nella campicoltura, OCCamp)
-del 7 dicembre 1998 (Stato 28 dicembre 2004)
+del 7 dicembre 1998 (Stato 21 marzo 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 177 capoverso 1 e 180 capoverso 3 della legge del 29 aprile 19981
@@ -88,6 +88,15 @@ Agricoltura
 
 aliquote dei contributi ammontano al 75 per cento delle aliquote all’interno del
 Paese.
+5 Dai contributi di coltivazione vengono dedotti i pagamenti diretti UE versati in
+
+virtù del Regolamento (CE) n. 1782/2003 del Consiglio del 29 settembre 2003 per le
+superfici nella zona economica estera coltivate per tradizione familiare, a condizione
+che tali pagamenti diretti UE non siano dedotti dai pagamenti diretti conformemente
+all’articolo 67 capoverso 4 lettera d dell’ordinanza del 7 dicembre 19988 sui pagamenti diretti.9
+6 Ai fini del calcolo delle deduzioni sono determinanti i pagamenti diretti UE versati
+
+per l’anno precedente.10
 Art. 2
 
 Condizioni e oneri
@@ -96,42 +105,28 @@ Condizioni e oneri
 
 a.
 
-... 8
+... 11
 
 b.
 
 il gestore fornisce la prova che le esigenze ecologiche sono rispettate di cui
-al titolo 1 capitolo 3 dell’ordinanza del 7 dicembre 19989 sui pagamenti
+al titolo 1 capitolo 3 dell’ordinanza del 7 dicembre 199812 sui pagamenti
 diretti;
 
-c.10 nell’azienda sussiste un fabbisogno di almeno 0,25 unità standard di manodopera;
-d.11 almeno il 50 per cento dei lavori necessari alla gestione dell’azienda devono
+c.13 nell’azienda sussiste un fabbisogno di almeno 0,25 unità standard di manodopera;
+d.14 almeno il 50 per cento dei lavori necessari alla gestione dell’azienda devono
 essere svolti da manodopera propria dell’azienda; il carico di lavoro viene
 calcolato in base al preventivo di lavoro, edizione 1996, della Stazione federale di ricerche in economia e tecnologia agricole di Tänikon.
 2 Per la coltivazione della canapa possono essere impiegate unicamente sementi
 
-certificate ai sensi dell’ordinanza del DFE del 7 dicembre 199812 sulle sementi e i
+certificate ai sensi dell’ordinanza del DFE del 7 dicembre 199815 sulle sementi e i
 tuberi-seme. Per provare l’impiego delle sementi certificate occorre presentare tutte
-le etichette delle varietà utilizzate o altri documenti giustificativi.13
+le etichette delle varietà utilizzate o altri documenti giustificativi.16
 Art. 3
 
 Esclusione dai contributi
 
 Non sono versati contributi per:
-a.
-
-superfici al di fuori della superficie agricola utile;
-
-b.
-
-superfici non coltivate per tradizione familiare nella zona economica estera;
-
-c.
-
-particelle o parti di particelle caratterizzate da un’elevata presenza di malerbe, in particolare romice, stoppione («cardo dei campi»), agropiro («gramigna») e avena selvatica;
-
-d.14 superfici con colture di cui all’articolo 1 capoverso 1 lettere a (canapa esclusa) e b, raccolte prima della loro maturazione e non per l’estrazione dei granelli;
-e.
 
 8
 9
@@ -140,12 +135,22 @@ e.
 12
 13
 14
+15
+16
 
 2
 
-superfici con colture di cui all’articolo 1 capoverso 1 lettera c, raccolte prima
-della loro maturazione;
+a.
 
+superfici al di fuori della superficie agricola utile;
+
+b.
+
+superfici non coltivate per tradizione familiare nella zona economica estera;
+
+RS 910.13
+Introdotto dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 885).
+Introdotto dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 885).
 Abrogata dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5345).
 RS 910.13
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
@@ -153,13 +158,22 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 10 gen. 2001 (RU 2001 250).
 RS 916.151.1
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5345).
-Nuovo testo giusta il n. I dell’O del 10 gen. 2001 (RU 2001 250).
 
 Contributi nella campicoltura
 
+c.
+
 910.17
 
-f.15 superfici con zucche per l’estrazione di olio, che non sono trebbiate sul campo.
+particelle o parti di particelle caratterizzate da un’elevata presenza di malerbe, in particolare romice, stoppione («cardo dei campi»), agropiro («gramigna») e avena selvatica;
+
+d.17 superfici con colture di cui all’articolo 1 capoverso 1 lettere a (canapa esclusa) e b, raccolte prima della loro maturazione e non per l’estrazione dei granelli;
+e.
+
+superfici con colture di cui all’articolo 1 capoverso 1 lettera c, raccolte prima
+della loro maturazione;
+
+f.18 superfici con zucche per l’estrazione di olio, che non sono trebbiate sul campo.
 Art. 4
 
 Limite di età
@@ -182,11 +196,25 @@ Domande
 1 I contributi di coltivazione sono versati solo su domanda scritta. Tale domanda
 
 deve essere presentata all’autorità designata dal Cantone di domicilio.
-2 A complemento dei dati della struttura aziendale ai sensi dell’ordinanza del 7 di-
+2 A complemento dei dati della struttura aziendale conformemente all’ordinanza del
 
-cembre 199816 sui dati delle aziende agricole, tra il 15 aprile e il 15 maggio il gestore notifica all’autorità designata dal Cantone di domicilio le particelle con colture
-aventi diritto ai contributi di coltivazione.
+7 dicembre 199819 sui dati agricoli, tra il 15 aprile e il 15 maggio il gestore notifica
+all’autorità designata dal Cantone di domicilio:
+a.
+
+le particelle con colture aventi diritto ai contributi di coltivazione; e
+
+b.
+
+i pagamenti diretti UE ricevuti per l’anno precedente per le superfici nella
+zona economica estera coltivate per tradizione familiare.20
+
 3 Il Cantone può:
+
+17
+18
+19
+20
 
 a.
 
@@ -196,6 +224,18 @@ domanda;
 b.
 
 richiedere una notifica preliminare per singoli provvedimenti.
+
+Nuovo testo giusta il n. I dell’O del 10 gen. 2001 (RU 2001 250).
+Introdotta dal n. I dell’O del 10 gen. 2001 (RU 2001 250).
+RS 919.117.71
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 885).
+
+3
+
+910.17
+
+Agricoltura
 
 Art. 6
 
@@ -217,19 +257,6 @@ trolla il tipo di gestione e valuta prima del raccolto lo stato delle colture.
 2 Se i controlli sono svolti dall’autorità comunale competente, essa ne comunica i
 
 risultati ai Cantoni.
-
-15
-16
-
-Introdotta dal n. I dell’O del 10 gen. 2001 (RU 2001 250).
-RS 919.117.71
-
-3
-
-910.17
-
-Agricoltura
-
 3 L’autorità cantonale competente esamina per campionatura l’attività di controllo
 
 delle autorità comunali.
@@ -246,6 +273,10 @@ essere effettuato prima del nuovo controllo.
 
 dell’agricoltura (Ufficio federale), un rapporto sulla loro attività di controllo e sulle
 sanzioni prese.
+7 I gestori di aziende con superfici nella zona economica estera coltivate per tradi-
+
+zione familiare sono tenuti, su richiesta, a presentare al Cantone un attestato del
+servizio estero incaricato dei versamenti relativo ai pagamenti diretti UE concessi.21
 Art. 8
 
 Versamento dei contributi e conteggio
@@ -274,6 +305,16 @@ volta entro il 1° marzo dell’anno successivo.
 2 I contributi che non possono essere assegnati, decadono dopo cinque anni. Il Can-
 
 tone deve rimborsarli all’Ufficio federale.
+21
+
+4
+
+Introdotto dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 885).
+
+Contributi nella campicoltura
+
+910.17
+
 3 Per l’allestimento delle distinte di pagamento l’Ufficio federale emana direttive e
 
 stabilisce, in collaborazione con i Cantoni, l’impostazione tecnica e organizzativa
@@ -283,30 +324,18 @@ della raccolta dei dati.
 porto totale autorizzato.
 
 Capitolo 2: Contributi di trasformazione
-Art. 917
+Art. 922
 
 Trasformazione di semi oleosi
 
 1 La Confederazione versa contributi per la trasformazione di semi oleosi (colza,
 
 soia e girasole).
-
-17
-
-4
-
-Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2507).
-
-Contributi nella campicoltura
-
-910.17
-
 2 Un importo annuo massimo di 8,5 milioni di franchi è concesso dal 2004 al 2007
 
 per i contributi secondo il capoverso 1 e l’articolo 10 capoverso 4 nonché secondo
-l’articolo 18a dell’ordinanza del 7 dicembre 199818 sulle sementi.19
-Art. 1020
+l’articolo 18a dell’ordinanza del 7 dicembre 199823 sulle sementi.24
+Art. 1025
 
 Trasformazione mediante impianti pilota e impianti di dimostrazione
 
@@ -334,32 +363,19 @@ sformazione di semi oleosi.
 
 agricola utile (senza i semi oleosi). Il contributo massimo è di 200 franchi per hl di
 etanolo puro risultante o di 4 ct. per kWh di energia così prodotta.
-Art. 11
 
-Superfici ubicate all’estero
+22
+23
+24
+25
 
-Sono versati contributi di trasformazione anche per il raccolto di superfici coltivate
-per tradizione familiare nella zona economica estera, nell’enclave di Büsingen e nel
-Principato del Liechtenstein.
-Art. 11a21
-
-Compensazione del raccolto
-
-Gli impianti pilota e di dimostrazione possono far valere il loro diritto a un contributo di trasformazione per la quantità corrispondente di colza importata, al massimo
-tuttavia per 3000 t, se forniscono, per compensare i piccoli raccolti, colza svizzera a
-fini industriali per l’estrazione di oli commestibili.
-
-18
-19
-20
-21
-
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2507).
 RS 916.151
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5345).
 Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2507).
-Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 250).
 
 5
 
@@ -367,6 +383,20 @@ Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 250).
 
 Agricoltura
 
+Art. 11
+
+Superfici ubicate all’estero
+
+Sono versati contributi di trasformazione anche per il raccolto di superfici coltivate
+per tradizione familiare nella zona economica estera, nell’enclave di Büsingen e nel
+Principato del Liechtenstein.
+Art. 11a26
+
+Compensazione del raccolto
+
+Gli impianti pilota e di dimostrazione possono far valere il loro diritto a un contributo di trasformazione per la quantità corrispondente di colza importata, al massimo
+tuttavia per 3000 t, se forniscono, per compensare i piccoli raccolti, colza svizzera a
+fini industriali per l’estrazione di oli commestibili.
 Art. 12
 
 Registrazioni
@@ -380,7 +410,7 @@ b.
 
 quantità e acquirenti dei prodotti trasformati.
 
-Art. 12a22
+Art. 12a27
 
 Accordo di prestazioni
 
@@ -394,27 +424,46 @@ fica annualmente il rispetto delle disposizioni contrattuali e l’utilizzazione
 
 incaricata è tenuta a utilizzare i contributi in vista dell’ottimizzazione del valore aggiunto e di una trasformazione efficiente. A questo scopo,
 vanno rispettate le condizioni seguenti:
+
+26
+27
+28
+
+6
+
 a.
 
 il contributo massimo è di 35 fr./100 kg di semi oleosi trasformati;
 
-b.23 per la colza importata nel quadro della compensazione del raccolto il contributo per la trasformazione di materie prime rinnovabili negli impianti pilota
+b.28
+
+per la colza importata nel quadro della compensazione del raccolto il contributo per la trasformazione di materie prime rinnovabili negli impianti pilota
 e negli impianti di dimostrazione va calcolato in modo che, di norma, il
 prezzo di costo della merce d’importazione non superi quello della colza
 indigena a prezzo ridotto;
+
 c.
 
 tutti i richiedenti devono essere trattati nello stesso modo; le domande di
 contributi sono evase mediante decisione formale, previa consultazione delle
 cerchie interessate;
 
+Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 250).
+Introdotto dal n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2001 2507).
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° lug. 2005
+(RU 2004 5471).
+
+Contributi nella campicoltura
+
 d.
+
+910.17
 
 l’organizzazione incaricata può riscuotere emolumenti adeguati per coprire
 le spese occasionate dall’esecuzione dell’accordo di prestazioni; questi emolumenti devono essere previamente approvati dal Dipartimento federale
 dell’economia.
 
-Art. 1324
+Art. 1329
 
 Domande
 
@@ -428,22 +477,6 @@ verso 4 devono essere presentate all’organizzazione incaricata al più tardi q
 mesi dopo la trasformazione dei semi oleosi. Le aziende di trasformazione devono
 comunicare entro il 1° aprile all’organizzazione incaricata la quantità probabile del
 prossimo raccolto che intendono trasformare.
-22
-23
-24
-
-6
-
-Introdotto dal n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002 (RU 2001 2507).
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° lug. 2005
-(RU 2004 5471).
-Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2507).
-
-Contributi nella campicoltura
-
-910.17
-
 3 Le domande di contributi di cui all’articolo 10 capoverso 5 devono essere presen-
 
 tate all’Ufficio federale al più tardi quattro mesi dopo la trasformazione delle materie prime rinnovabili.
@@ -486,8 +519,17 @@ sulla protezione della natura e del paesaggio; la mancata osservanza di queste d
 
 2 In caso di violazione intenzionale e ripetuta delle prescrizioni i Cantoni possono
 rifiutare di versare contributi per due fino a cinque anni al massimo.
+29
 
-Art. 1525
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2507).
+
+7
+
+910.17
+Art. 1530
+
+Agricoltura
 
 Notifica delle decisioni
 
@@ -496,19 +538,8 @@ Notifica delle decisioni
 su domanda.
 2 I Cantoni notificano all’Ufficio federale le decisioni su ricorso.
 
-25
-
-Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
-(RU 2001 2507).
-
-7
-
-910.17
-
-Agricoltura
-
 Capitolo 4: Disposizioni finali
-Art. 1626
+Art. 1631
 
 Esecuzione
 
@@ -517,18 +548,21 @@ Esecuzione
 non sia affidata ai Cantoni o all’organizzazione incaricata.
 2 Esso vigila sull’esecuzione da parte dei Cantoni e dell’organizzazione incaricata.
 
-Art. 1727
+Art. 1732
 Art. 18
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-26
-27
+30
+31
+32
 
 8
 
+Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
+(RU 2001 2507).
 Nuovo testo giusta il n. I dell’O del 21 set. 2001, in vigore dal 1° gen. 2002
 (RU 2001 2507).
 Abrogato dal n. I dell’O del 26 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5345).
