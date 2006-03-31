@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG)"
 short: "KVG"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20060101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 832.10
 
 (KVG)
-vom 18. März 1994 (Stand am 6. Dezember 2005)
+vom 18. März 1994 (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34bis der Bundesverfassung1,2
@@ -320,7 +320,7 @@ einem Wechsel des Versicherers auch die bei ihm abgeschlossenen Zusatzversicheru
 22
 23
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I des BG vom 24. März 2000, in Kraft seit 1. Okt. 2000
 (AS 2000 2305 2311; BBl 1999 793).
@@ -1008,7 +1008,7 @@ amt übertragen.
 
 67
 
-Heute: nach Art. 1a Abs. 2 Bst. b
+Heute: nach Art. 1a Abs. 2 Bst. b.
 
 15
 
@@ -2004,7 +2004,7 @@ Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über die Persone
 99
 Satz eingefügt durch Ziff. I des BG vom 18. Dez. 1998, in Kraft seit 1. Juli 1999
 (AS 1999 2041 2042; BBl 1998 1335 1342).
-100 Ursprünglich Abs. 4
+100 Ursprünglich Abs. 4.
 
 30
 
@@ -2238,7 +2238,7 @@ Arbeitslosenversicherung sowie deren Familienangehörigen.
 Eingefügt durch Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit
 1. Jan. 2006 (AS 2005 3587; BBl 2004 4327). Siehe auch die SchlB dieser Änd. am
 Schluss dieses Textes.
-110 Heute: von Art. 82
+110 Heute: von Art. 82.
 111 Fassung gemäss Ziff. I des BG vom 18. März 2005 (Prämienverbilligung), in Kraft seit
 1. Jan. 2006 (AS 2005 3587; BBl 2004 4327).
 112 Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2002 858; BBl 2000 4083).
@@ -2381,7 +2381,7 @@ mehr gerechtfertigt ist.
 
 36
 
-Heute: die Art. 11-15
+Heute: die Art. 11-15.
 Fassung gemäss Anhang Ziff. 11 des BG vom 6. Okt. 2000 über den Allgemeinen Teil
 des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003 (SR 830.1).
 
@@ -2573,7 +2573,7 @@ abweichende Prämien vorsehen. Diese sind so festzusetzen, dass die Kollektivver
 
 128
 
-Heute: Art. 61 Abs. 2 und 5
+Heute: Art. 61 Abs. 2 und 5.
 
 39
 
@@ -2668,9 +2668,8 @@ Art. 84141
 
 Bearbeiten von Personendaten
 
-Die mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zu
-bearbeiten oder bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem
-Gesetz übertragenen Aufgaben zu erfüllen, namentlich um:
+Die mit der Durchführung sowie der Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zu bearbeiten oder bearbeiten zu lassen, die sie benötigen, um die ihnen nach diesem Gesetz
+übertragenen Aufgaben zu erfüllen, namentlich um:
 a.
 
 für die Einhaltung der Versicherungspflicht zu sorgen;
@@ -3091,9 +3090,10 @@ Art. 95176
 
 6. Titel:177 Verhältnis zum europäischen Recht
 Art. 95a178
-Für die in Artikel 2 der Verordnung Nr. 1408/71179 bezeichneten Personen und in
+1 Für die in Artikel 2 der Verordnung Nr. 1408/71179 bezeichneten Personen und in
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
+
 a.
 
 172
@@ -3108,9 +3108,10 @@ a.
 179
 
 180
+181
 
-das Abkommen vom 21. Juni 1999180 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren
-Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die
+das Abkommen vom 21. Juni 1999180 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen)
+in der Fassung des Protokolls vom 26. Oktober 2004181 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, sein
 
 SR 830.1
 SR 313.0
@@ -3123,16 +3124,19 @@ Eingefügt durch Ziff. I 9 des BG vom 8. Okt. 1999 zum Abk. zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
 andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
 BBl 1999 6128).
-Fassung gemäss Ziff. I 8 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
-die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
-in Kraft seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
+Fassung gemäss Art. 2 Ziff. 11 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
+EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der
+EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der
+flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006
+(AS 2006 979 994; BBl 2004 5891 6565).
 Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der
-Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der
-Gemeinschaft zu- und abwandern (ABl Nr. L 149 vom 5. Juli 1971, S. 2) (kodifiziert
-durch Verordnung [EG] Nr. 118/97 des Rates vom 2. Dezember 1996, ABl Nr. L 28 vom
-30. Januar 1997, S. 1); zuletzt geändert durch die Verordnung (EG) Nr. 307/1999
-des Rates vom 8. Februar 1999 (ABl Nr. L 38 vom 12. Februar 1999, S. 1).
+Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren
+Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
+gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des
+revidierten EFTA-Übereinkommens.
 SR 0.142.112.681
+AS 2006 995
 
 47
 
@@ -3140,13 +3144,17 @@ SR 0.142.112.681
 
 Krankenversicherung
 
-Verordnungen Nr. 1408/71 und Nr. 574/72181 in ihrer angepassten Fassung182;
-b.
+Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/72182 in ihrer
+angepassten Fassung;
+b.183 das Übereinkommen vom 4. Januar 1960184 zur Errichtung der Europäischen
+Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
+zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
+Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
+angepassten Fassung.
+2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
 
-das Abkommen vom 21. Juni 2001183 zur Änderung des Übereinkommens
-zur Errichtung der Europäischen Freihandelsassoziation, sein Anhang O und
-Anlage 2 zu Anhang O sowie die Verordnungen Nr. 1408/71 und Nr. 574/72
-in ihrer angepassten Fassung184.
+päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
+das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 
 7. Titel:185 Schlussbestimmungen
 1. Kapitel: Vollzug
@@ -3174,8 +3182,6 @@ Fortführung der Versicherung durch anerkannte Krankenkassen
 welche die Krankenversicherung nach dem vorliegenden Gesetz fortführen wollen,
 haben dies dem Bundesamt spätestens sechs Monate vor dem Inkrafttreten dieses
 Gesetzes mitzuteilen. Gleichzeitig haben sie die Prämientarife für die obligatorische
-181
-
 182
 
 183
@@ -3186,18 +3192,11 @@ Gesetzes mitzuteilen. Gleichzeitig haben sie die Prämientarife für die obligat
 48
 
 Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
-kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dezember 1996,
-ABl Nr. L 28 vom 30. Januar 1997, S. 1); zuletzt geändert durch Verordnung (EG)
-Nr. 307/1999 des Rates vom 8. Februar 1999, ABl Nr. L 38 vom 12. Februar 1999, S. 1.
-SR 0.831.109.268.1/.11
-Eine provisorische, konsolidierte Fassung des Textes der Verordnungen (EWG)
-Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung (EG) des Rates
-Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherung,
-3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im Amtsblatt der EG
-publizierte Fassung.
+Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
+Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
 SR 0.632.31
-SR 0.831.106.1/.11; in der AS noch nicht veröffentlicht.
 Ursprünglich 6. Tit.
 [BS 8 281]
 
@@ -3313,7 +3312,7 @@ Gesetzes vorgenommen worden sind, werden nach bisherigem Recht gewährt.
 
 50
 
-Siehe heute: das BG vom 17. Dez. 2004 (SR 961.01)
+Siehe heute: das BG vom 17. Dez. 2004 (SR 961.01).
 
 832.10
 
