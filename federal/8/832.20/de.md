@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676"
 title: "Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG)"
 short: "UVG"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20060101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1676_1676_1676/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1676_1676_1676-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 832.20
 
 (UVG)
-vom 20. März 1981 (Stand am 6. Dezember 2005)
+vom 20. März 1981 (Stand am 28. März 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 34bis der Bundesverfassung1,2
@@ -117,7 +117,7 @@ die Fortdauer der Versicherung bei Arbeitslosigkeit.
 2
 
 Ursprünglich Erster Tit.
-Ursprünglich Art. 1
+Ursprünglich Art. 1.
 
 832.20
 
@@ -2563,9 +2563,26 @@ Unfallversicherung
 
 Zehnter Titel:158 Verhältnis zum europäischen Recht
 Art. 115a159
-Für die in Artikel 2 der Verordnung Nr. 1408/71160 bezeichneten Personen und in
+1 Für die in Artikel 2 der Verordnung Nr. 1408/71160 bezeichneten Personen und in
 Bezug auf die in Artikel 4 dieser Verordnung vorgesehenen Leistungen, soweit sie
 im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
+
+a.
+
+das Abkommen vom 21. Juni 1999161 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen)
+in der Fassung des Protokolls vom 26. Oktober 2004162 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, sein
+Anhang II und die Verordnungen Nr. 1408/71 und Nr. 574/72163 in ihrer
+angepassten Fassung;
+
+b.164 das Übereinkommen vom 4. Januar 1960165 zur Errichtung der Europäischen
+Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
+zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
+Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
+angepassten Fassung.
+2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
+
+päischen Gemeinschaft» verwenden, sind darunter die Staaten zu verstehen, für die
+das in Absatz 1 Buchstabe a genannte Abkommen gilt.
 
 158
 
@@ -2575,7 +2592,6 @@ im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
 161
 162
-
 163
 
 164
@@ -2583,44 +2599,28 @@ im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
 40
 
-a.
-
-das Abkommen vom 21. Juni 1999161 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren
-Mitgliedstaaten andererseits über die Freizügigkeit, sein Anhang II und die
-Verordnungen Nr. 1408/71 und Nr. 574/72162 in ihrer angepassten Fassung163;
-
-b.
-
-das Abkommen vom 21. Juni 2001164 zur Änderung des Übereinkommens
-zur Errichtung der Europäischen Freihandelsassoziation, sein Anhang O und
-Anlage 2 zu Anhang O sowie die Verordnungen Nr. 1408/71 und Nr. 574/72
-in ihrer angepassten Fassung165.
-
 Eingefügt durch Ziff. I 10 des BG vom 8. Okt. 1999 zum Abk. zwischen der
 Schweizerischen Eidgenossenschaft einerseits und der EG sowie ihren Mitgliedstaaten
 andererseits über die Freizügigkeit, in Kraft seit 1. Juni 2002 (AS 2002 701 722;
 BBl 1999 6128).
-Fassung gemäss Ziff. I 9 des BG vom 14. Dez. 2001 betreffend die Bestimmungen über
-die Personenfreizügigkeit im Abk. zur Änd. des Übereink. zur Errichtung der EFTA,
-in Kraft seit 1. Juni 2002 (AS 2002 685 700; BBl 2001 4963).
-Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der
-Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der
-Gemeinschaft zu- und abwandern (ABl Nr. L 149 vom 5. Juli 1971, S. 2) (kodifiziert
-durch Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996, ABl Nr. L 28 vom
-30. Jan. 1997, S. 1); zuletzt geändert durch die Verordnung (EG) Nr. 307/1999 des Rates
-vom 8. Febr. 1999 (ABl Nr. L 38 vom 12. Febr. 1999, S. 1).
+Fassung gemäss Art. 2 Ziff. 12 des BB vom 17. Dez. 2004 über die Genehmigung und
+Umsetzung des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf die
+neuen EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits
+und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits sowie über die
+Genehmigung der Revision der flankierenden Massnahmen zur Personenfreizügigkeit, in
+Kraft seit 1. April 2006 (AS 2006 979 994; BBl 2004 5891 6565).
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren
+Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
+gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des
+revidierten EFTA-Übereinkommens.
 SR 0.142.112.681
+AS 2006 995
 Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71, ABl Nr. L 74 vom 27. März 1972, S. 1 (ebenfalls
-kodifiziert durch die Verordnung [EG] Nr. 118/97 des Rates vom 2. Dez. 1996,
-ABl Nr. L 28 vom 30. Jan. 1997, S. 1); zuletzt geändert durch Verordnung (EG)
-Nr. 307/1999 des Rates vom 8. Febr. 1999, ABl Nr. L 38 vom 12. Febr. 1999, S. 1.
-SR 0.831.109.268.1/.11. Eine provisorische, konsolidierte Fassung des Textes der
-Verordnungen (EWG) Nr. 1408/71 und Nr. 574/72 mit den zuletzt durch die Verordnung
-(EG) des Rates Nr. 307/1999 erfolgten Änderungen kann beim Bundesamt für Sozialversicherung,3003 Bern, bezogen werden. Massgeblich ist hingegen allein die im
-Amtsblatt der EG publizierte Fassung.
+Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf
+Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der
+Gemeinschaft zu- und abwandern; in der jeweils gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.11) bzw. des revidierten EFTA-Übereinkommens.
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
 SR 0.632.31
-SR 0.831.106.1/.11; in der AS noch nicht veröffentlicht.
 
 832.20
 
@@ -2683,7 +2683,7 @@ wenn der Unfall oder die Berufskrankheit grobfahrlässig herbeigeführt wurde (A
 166
 167
 
-Ursprünglich Zehnter Titel
+Ursprünglich Zehnter Titel.
 [BS 8 281; AS 1959 858, 1964 965, 1968 64, 1971 1465 Schl- und UeB zum X. Tit.
 Art. 6 Ziff. 2, 1977 2249 Ziff. I 611, 1978 1836 Anhang Ziff. 4, 1982 196 2184 Art. 114,
 1990 1091, 1991 362 Ziff. II 412, 1992 288 Anhang Ziff. 37, 1995 511. AS 1995 1328
