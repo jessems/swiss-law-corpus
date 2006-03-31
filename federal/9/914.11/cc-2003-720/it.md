@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/720"
 title: "Ordinanza del 26 novembre 2003 concernente le misure sociali collaterali nell'agricoltura (OMSC)"
 short: "OMSC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20040101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ nell’agricoltura
 914.11
 
 (OMSC)
-del 26 novembre 2003 (Stato 22 dicembre 2003)
+del 26 novembre 2003 (Stato 21 marzo 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 79 capoverso 2, 80 capoversi 2 e 3, 81 capoverso 1, 86a capoverso 2
@@ -102,18 +102,54 @@ Requisiti personali
 le disposizioni generali del titolo 1 dell’ordinanza del 7 dicembre 19983 sui pagamenti diretti all’agricoltura.
 2 La concessione di un mutuo a titolo di aiuto per la conduzione aziendale confor-
 
-memente all’articolo 1 capoverso 1 lettera b presuppone che il richiedente abbia
-concluso una formazione professionale di base come agricoltore con attestato federale di capacità, conformemente all’articolo 38 della legge federale del 13 dicembre
-20024 sulla formazione professionale, o una formazione equivalente.
+memente all’articolo 1 capoverso 1 lettera b presuppone inoltre che il richiedente
+possieda una delle seguenti qualifiche:
+a.
+
+una formazione professionale di base come agricoltore con attestato federale
+di capacità conformemente all’articolo 38 della legge del 13 dicembre 20024
+sulla formazione professionale (LFPr);
+
+b.
+
+una formazione professionale come contadina con attestato professionale
+conformemente all’articolo 42 LFPr; o
+
+c.
+
+una qualifica equivalente in una professione agricola speciale.5
+
 3 In caso di richiedenti coniugati è sufficiente che uno dei coniugi adempia i requisiti
+
 di cui al capoverso 1.
-4 La gestione di un’azienda svolta con successo durante almeno tre anni e docu-
+4 La gestione di un’azienda svolta con successo durante almeno tre anni e documen-
 
-mentata è equiparata alla formazione di base.
-5 Per i gestori di aziende ubicate nelle regioni di cui all’articolo 3 capoverso 1, una
+tata è equiparata alle qualifiche giusta il capoverso 2. 6
+5 Per i gestori di aziende ubicate nelle regioni di cui all’articolo 3 capoverso 1, la
 
-formazione di base conclusa in un’altra professione è equiparata alla formazione di
-base di agricoltore.
+formazione professionale di base conclusa in un’altra professione con certificato
+federale di formazione pratica ai sensi dell’articolo 37 LFPr o con attestato federale
+
+3
+4
+5
+6
+
+2
+
+RS 910.13
+RS 412.10
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 887).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 887).
+
+Misure sociali collaterali
+
+914.11
+
+di capacità ai sensi dell’articolo 38 LFPr è equiparata alla formazione di base giusta
+il capoverso 2. 7
 Art. 5
 
 Reddito e sostanza
@@ -126,21 +162,8 @@ determinante del richiedente supera i 120 000 franchi.
 conduzione aziendale secondo l’articolo 1 capoverso 1 lettera b è ridotto del 10 per
 cento per ogni 5000 franchi di reddito supplementare. Gli importi inferiori al 20 per
 cento del mutuo non ridotto non vengono versati.
-
-3
-4
-
-2
-
-RS 910.13
-RS 412.10
-
-Misure sociali collaterali
-
-914.11
-
 3 Per reddito determinante si intende il reddito imponibile secondo la legge federale
-del 14 dicembre 19905 sull’imposta federale diretta, dopo deduzione di 40 000 franchi per i richiedenti coniugati.
+del 14 dicembre 19908 sull’imposta federale diretta, dopo deduzione di 40 000 franchi per i richiedenti coniugati.
 4 Se la sostanza rettificata del richiedente prima della concessione del mutuo supera i
 
 600 000 franchi, non è accordato alcun mutuo a titolo di aiuto per la conduzione
@@ -181,7 +204,19 @@ edifici di economia rurale.
 superare il doppio del valore di reddito.
 4 L’ultima conversione dei debiti deve risalire ad almeno dieci anni prima.
 
+7
+8
+
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 887).
+RS 642.11
+
+3
+
+914.11
 Art. 7
+
+Agricoltura
 
 Onere sopportabile
 
@@ -189,8 +224,6 @@ Onere sopportabile
 
 bile.
 2 L’onere è sopportabile se il richiedente è in grado di:
-
-5
 
 a.
 
@@ -211,14 +244,6 @@ effettuare gli investimenti futuri necessari; e
 e.
 
 rimanere solvibile.
-
-RS 642.11
-
-3
-
-914.11
-
-Agricoltura
 
 3 Per azienda, il totale dei mutui e dei crediti, sommato al saldo di precedenti crediti
 
@@ -269,7 +294,13 @@ diti di investimento e mutui a titolo di aiuto per la conduzione aziendale.
 3 Se la decisone nel merito è presa dall’Ufficio federale, esso stabilisce le condizioni
 
 e gli oneri nel singolo caso.
+4
+
+Misure sociali collaterali
+
 Art. 11
+
+914.11
 
 Obbligo di tenere la contabilità
 
@@ -280,21 +311,15 @@ contabilità aziendale.
 
 casi eccezionali, per i mutui inferiori all’importo limite conformemente
 all’articolo 10 capoverso 2 possono essere presentate singole registrazioni.
-
-4
-
-Misure sociali collaterali
-
 Art. 12
-
-914.11
 
 Garanzia dei mutui
 
 1 I mutui devono essere accordati se possibile con garanzie reali.
 2 Se il mutuatario non può trasferire al Cantone un pegno immobiliare esistente, il
 
-Cantone è autorizzato a ordinare, con la decisione di assegnazione del credito, la costituzione di un’ipoteca. Tale decisione vale come prova per l’Ufficio del registro
+Cantone è autorizzato a ordinare, con la decisione di assegnazione del credito, la
+costituzione di un’ipoteca. Tale decisione vale come prova per l’Ufficio del registro
 fondiario ai fini dell’iscrizione dell’ipoteca nel registro fondiario.
 Art. 13
 
@@ -312,13 +337,12 @@ agricola;
 
 c.
 
-la cessazione della gestione in proprio secondo l’articolo 9 della legge federale del 4 ottobre 19916 sul diritto fondiario rurale, tranne in caso di affitto a
+la cessazione della gestione in proprio secondo l’articolo 9 della legge federale del 4 ottobre 19919 sul diritto fondiario rurale, tranne in caso di affitto a
 un discendente;
 
 d.
 
-l’utilizzazione duratura di parti essenziali dell’azienda per scopi non
-agricoli;
+l’utilizzazione duratura di parti essenziali dell’azienda per scopi non agricoli;
 
 e.
 
@@ -331,8 +355,7 @@ l’apporto di capitali di terzi senza previa consultazione del Cantone;
 g.
 
 la mancata adozione di provvedimenti, nei termini fissati dal Cantone, per
-ovviare all’incuria nella gestione e nella manutenzione constatata dal
-Cantone;
+ovviare all’incuria nella gestione e nella manutenzione constatata dal Cantone;
 
 h.
 
@@ -353,15 +376,8 @@ superare i venti anni.
 2 I termini di rimborso dei mutui devono essere fissati secondo le possibilità econo-
 
 miche del mutuatario.
-3 Il Cantone può differire di tre anni al massimo, nei limiti del termine di cui al ca-
 
-poverso 1, il rimborso dei mutui accordati conformemente all’articolo 1 capoverso 1
-lettera a.
-4 Il Cantone può sospendere per un anno, nei limiti del termine di cui al capoverso 1,
-il rimborso del mutuo, se le condizioni economiche del mutuatario si deteriorano
-senza sua colpa.
-
-6
+9
 
 RS 211.412.11
 
@@ -371,6 +387,13 @@ RS 211.412.11
 
 Agricoltura
 
+3 Il Cantone può differire di tre anni al massimo, nei limiti del termine di cui al
+
+capoverso 1, il rimborso dei mutui accordati conformemente all’articolo 1 capoverso
+1 lettera a.
+4 Il Cantone può sospendere per un anno, nei limiti del termine di cui al capoverso 1,
+il rimborso del mutuo, se le condizioni economiche del mutuatario si deteriorano
+senza sua colpa.
 5 Se le condizioni economiche del mutuatario sono migliorate considerevolmente, il
 
 Cantone può aumentare adeguatamente il tasso di ammortamento nel periodo di
@@ -379,20 +402,20 @@ Art. 15
 
 Alienazione con utile
 
-1 Se l’azienda è alienata con utile prima dello scadere del termine di rimborso
+1 Se l’azienda è alienata con utile prima dello scadere del termine di rimborso con-
 
-convenuto inizialmente, i mutui a titolo di aiuto per la conduzione aziendale devono
+venuto inizialmente, i mutui a titolo di aiuto per la conduzione aziendale devono
 essere interamente rimborsati e rimunerati retroattivamente con un interesse del
 5 per cento. In caso di rimborso anticipato, l’obbligo di pagamento degli interessi si
 estingue cinque anni dopo il rimborso, ma al più tardi al termine del periodo di
 rimborso convenuto inizialmente.
 2 L’utile si calcola secondo gli articoli 31 capoverso 1, 32 e 33 della legge federale
 
-del 4 ottobre 19917 sul diritto fondiario rurale. L’Ufficio federale fissa i valori
+del 4 ottobre 199110 sul diritto fondiario rurale. L’Ufficio federale fissa i valori
 d’imputazione.
 3 L’interesse, cumulato con il rimborso di un contributo, non può superare l’utile.
 
-Art. 168
+Art. 1611
 
 Finanziamento
 
@@ -418,13 +441,13 @@ Restituzione dei fondi federali
 
 Il termine di disdetta per i fondi federali da restituire è di sei mesi.
 
-7
-8
+10
+11
 
 6
 
 RS 211.412.11
-Vedi tuttavia l'art. 7 cpv. 1 dell'O del 5 nov. 2003 sulla siccità (RS 914.12).
+Vedi tuttavia l’art. 7 cpv. 1 dell’O del 5 nov. 2003 sulla siccità (RS 914.12).
 
 Misure sociali collaterali
 
@@ -482,10 +505,10 @@ Art. 21
 Riqualificazione che dà diritto ai contributi
 
 1 La riqualificazione in una professione non agricola deve durare sei mesi al minimo.
-2 La riqualificazione in una professione non agricola deve soddisfare i criteri di una
+2 Essa deve soddisfare i criteri della procedura di qualificazione disciplinata da
 
-procedura di qualificazione riconosciuta conformemente agli articoli 38–44 della
-legge federale del 13 dicembre 20029 sulla formazione professionale.
+un’ordinanza in materia di formazione conformemente all’articolo 19 LFPr12 o
+comprendere una formazione di grado terziario.13
 Art. 22
 
 Contributi
@@ -498,23 +521,25 @@ a 6000 franchi all’anno.
 mese.
 3 I contributi per la riqualificazione sono accordati per tre anni al massimo.
 
-9
+12
+13
 
 RS 412.10
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 887).
 
 7
 
 914.11
+Art. 23
 
 Agricoltura
-
-Art. 23
 
 Costi di riqualificazione computabili
 
 Ai fini dei costi della riqualificazione si considerano le tasse d’iscrizione alla scuola
 o ai corsi nonché un’indennità di trasporto conformemente alla legge federale del
-14 dicembre199010 sull’imposta federale diretta.
+14 dicembre 199014 sull’imposta federale diretta.
 Art. 24
 
 Graduazione dei contributi di sostentamento
@@ -566,29 +591,38 @@ Art. 25
 
 Riduzione degli aiuti per la riqualificazione
 
-1 Se
+1 Se il reddito imponibile del richiedente o dei coniugi definito nell’articolo 5 capo-
 
-il reddito imponibile del richiedente o dei coniugi definito nell’articolo
-5 capoverso 3 supera 80 000 franchi, l’aiuto per la riqualificazione è ridotto del
-20 per cento per ogni 5000 franchi di reddito supplementare. Gli importi inferiori al
-20 per cento degli aiuti non ridotti non vengono versati.
+verso 3 supera 80 000 franchi, l’aiuto per la riqualificazione è ridotto del 20 per
+cento per ogni 5000 franchi di reddito supplementare. Gli importi inferiori al 20 per
+cento degli aiuti non ridotti non vengono versati.
+2 Se la sostanza rettificata del richiedente o dei coniugi definita nell’articolo5 capo-
 
-2 Se
-
-la sostanza rettificata del richiedente o dei coniugi definita nell’articolo
-5 capoverso 5 supera al momento dell’inoltro della domanda 600 000 franchi, l’aiuto
-per la riqualificazione è ridotto di 10 000 franchi per ogni 20 000 franchi di sostanza
-supplementare.
+verso 5 supera al momento dell’inoltro della domanda 600 000 franchi, l’aiuto per la
+riqualificazione è ridotto di 10 000 franchi per ogni 20 000 franchi di sostanza supplementare.
 Art. 26
 
 Domanda, esame e decisione
 
-1 Le domande di aiuto vanno inoltrate al Cantone.
-2 La domanda di contributi comprende in particolare i seguenti documenti:
+1 Le
 
-10
+domande di aiuto vanno inoltrate al Cantone prima della cessazione della
+gestione dell’azienda.15
+
+14
+15
 
 8
+
+RS 642.11
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 887).
+
+Misure sociali collaterali
+
+914.11
+
+2 La domanda di contributi comprende in particolare i seguenti documenti:
 
 a.
 
@@ -601,9 +635,6 @@ profilo di competenze;
 c.
 
 piano e costi della riqualificazione;
-RS 642.11
-
-Misure sociali collaterali
 
 d.
 
@@ -621,12 +652,10 @@ g.
 
 situazione reddituale e patrimoniale.
 
-914.11
-
 3 Se i dati di cui al capoverso 2 lettere a–c non illustrano in misura sufficiente le
 
-finalità della formazione, al richiedente può essere chiesto di presentare il risultato
-di un orientamento professionale.
+finalità della formazione, al richiedente può essere chiesto di presentare il risultato di
+un orientamento professionale.
 4 Il Cantone esamina la domanda e la trasmette all’Ufficio federale per decisione,
 
 unitamente alla sua proposta.
@@ -647,7 +676,7 @@ Menzione nel registro fondiario
 1 Al momento della cessazione dell’azienda, nel registro fondiario viene menzionata
 
 una restrizione di diritto pubblico della proprietà secondo cui le superfici che rimangono di proprietà del richiedente e l’edificio non possono costituire parti di
-un’azienda conformemente all’ordinanza del 7 dicembre 199811 sulla terminologia
+un’azienda conformemente all’ordinanza del 7 dicembre 199816 sulla terminologia
 agricola.
 2 La menzione è valida per 20 anni dalla cessazione dell’azienda. I costi sono a
 
@@ -662,13 +691,8 @@ Rimborso degli aiuti
 dell’ultimo aiuto deve restituire integralmente entro due anni gli importi ricevuti.
 Sono altresì imputati un interesse annuo del cinque per cento dall’ultimo pagamento
 e le spese amministrative per un ammontare di 1000 franchi.
-2 Se la riqualificazione è interrotta, gli aiuti percepiti devono essere rimborsati se la
 
-gestione continua. Sono inoltre prelevati 1000 franchi per spese amministrative. Se il
-richiedente si trova senza sua colpa in uno stato di bisogno, l’Ufficio federale può
-rinunciare parzialmente o completamente al rimborso.
-
-11
+16
 
 RS 910.91
 
@@ -678,9 +702,14 @@ RS 910.91
 
 Agricoltura
 
+2 Se la riqualificazione è interrotta, gli aiuti percepiti devono essere rimborsati se la
+
+gestione continua. Sono inoltre prelevati 1000 franchi per spese amministrative. Se il
+richiedente si trova senza sua colpa in uno stato di bisogno, l’Ufficio federale può
+rinunciare parzialmente o completamente al rimborso.
 3 Chi, dopo la concessione di aiuti per la riqualificazione e dopo la cessazione
 d’esercizio, riprende una gestione nei venti anni successivi all’ultimo versamento e
-percepisce contributi conformemente all’ordinanza del 7 dicembre 199812 sui pagamenti diretti deve rimborsare gli aiuti per la riqualificazione. Il termine per il rimborso, il pagamento degli interessi e delle spese amministrative è retto dal capoverso
+percepisce contributi conformemente all’ordinanza del 7 dicembre 199817 sui pagamenti diretti deve rimborsare gli aiuti per la riqualificazione. Il termine per il rimborso, il pagamento degli interessi e delle spese amministrative è retto dal capoverso
 1. L’importo da rimborsare è dedotto dai pagamenti diretti.
 
 Art. 30
@@ -694,13 +723,13 @@ Art. 31
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199813 concernente gli aiuti per la conduzione aziendale
+L’ordinanza del 7 dicembre 199818 concernente gli aiuti per la conduzione aziendale
 quale misura sociale nell’agricoltura è abrogata.
 Art. 32
 
 Modifica del diritto vigente
 
-L’ordinanza sulla siccità del 5 novembre 200314 è modificata come segue:
+L’ordinanza sulla siccità del 5 novembre 200319 è modificata come segue:
 Art. 7 cpv. 1
 ...
 Art. 8
@@ -714,9 +743,9 @@ Entrata in vigore
 
 31 dicembre 2011.
 
-12
-13
-14
+17
+18
+19
 
 10
 

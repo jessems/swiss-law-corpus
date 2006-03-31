@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/720"
 title: "Verordnung vom 26. November 2003 über die sozialen Begleitmassnahmen in der Landwirtschaft (SBMV)"
 short: "SBMV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20040101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/720/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-720-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in der Landwirtschaft
 914.11
 
 (SBMV)
-vom 26. November 2003 (Stand am 22. Dezember 2003)
+vom 26. November 2003 (Stand am 21. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 79 Absatz 2, 80 Absätze 2 und 3, 81 Absatz 1, 86a Absatz 2
@@ -75,13 +75,12 @@ SR 910.91
 914.11
 b.
 
+Art. 3
+
 Landwirtschaft
 
 Massnahmen zur Diversifizierung der Tätigkeit im landwirtschaftlichen und
 landwirtschaftsnahen Bereich nach Artikel 106 Absatz 1 Buchstabe c LwG.
-
-Art. 3
-
 Erforderlicher Arbeitsbedarf in gefährdeten Gebieten
 
 1 In Gebieten des Berg- und Hügelgebietes, in denen die Bewirtschaftung oder eine
@@ -100,10 +99,22 @@ Persönliche Voraussetzungen
 Bewirtschafter die allgemeinen Bestimmungen des 1. Titels der Verordnung vom
 7. Dezember 19983 über die Direktzahlungen an die Landwirtschaft erfüllt.
 2 Die Gewährung eines Betriebshilfedarlehens nach Artikel 1 Absatz 1 Buchstabe b
-setzt voraus, dass die Gesuchstellerin oder der Gesuchsteller über eine berufliche
-Grundbildung mit einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 des
-Berufsbildungsgesetzes vom 13. Dezember 20024 als Landwirtin/Landwirt oder eine
-gleichwertige Ausbildung verfügt.
+setzt zudem voraus, dass die Gesuchstellerin oder der Gesuchsteller über eine der
+folgenden Qualifikationen verfügt:
+
+a.
+
+eine berufliche Grundbildung als Landwirtin/Landwirt mit einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 des Berufsbildungsgesetzes vom
+13. Dezember 20024 (BBG);
+
+b.
+
+eine Berufsbildung als Bäuerin mit Fachausweis nach Artikel 42 BBG; oder
+
+c.
+
+eine gleichwertige Qualifikation in einem landwirtschaftlichen Spezialberuf.5
+
 3 Bei
 
 verheirateten Gesuchstellerinnen oder Gesuchstellern genügt es, wenn ein
@@ -111,13 +122,36 @@ Ehepartner die Voraussetzungen nach Absatz 2 erfüllt.
 
 4 Eine während mindestens drei Jahren ausgewiesene, erfolgreiche Betriebsführung
 
-ist der Grundbildung gleichgestellt.
+ist den Qualifikationen nach Absatz 2 gleichgestellt.6
 5 Für
 
 Bewirtschafterinnen oder Bewirtschafter von Betrieben in Gebieten nach
-Artikel 3 Absatz 1 wird eine abgeschlossene Grundbildung in einem anderen Beruf
-der Grundbildung als Landwirtin/Landwirt gleichgestellt.
+Artikel 3 Absatz 1 ist der beruflichen Grundbildung nach Absatz 2 Buchstabe a eine
+andere berufliche Grundbildung mit einem Eidgenössischen Berufsattest nach Artikel 37 BBG oder einem Eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG
+gleichgestellt.7
+
+3
+4
+5
+6
+7
+
+2
+
+SR 910.13
+SR 412.10
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 887).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 887).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 887).
+
+Sozialen Begleitmassnahmen
+
 Art. 5
+
+914.11
 
 Einkommen und Vermögen
 
@@ -131,23 +165,8 @@ um 10 Prozent gekürzt. Beträge unter 20 Prozent der ungekürzten Darlehen werd
 nicht ausgerichtet.
 3 Als massgebliches Einkommen gilt das steuerbare Einkommen nach dem Bundes-
 
-gesetz vom 14. Dezember 19905 über die direkte Bundessteuer, vermindert um
+gesetz vom 14. Dezember 19908 über die direkte Bundessteuer, vermindert um
 40 000 Franken für verheiratete Gesuchstellerinnen oder Gesuchsteller.
-
-3
-4
-5
-
-2
-
-SR 910.13
-SR 412.10
-SR 642.11
-
-914.11
-
-Sozialen Begleitmassnahmen
-
 4 Übersteigt das bereinigte Vermögen der Gesuchstellerin oder des Gesuchstellers
 
 vor der Darlehensgewährung 600 000 Franken, so wird kein Betriebshilfedarlehen
@@ -197,6 +216,9 @@ tung tragbar ist.
 2 Die Belastung ist tragbar, wenn die Gesuchstellerin oder der Gesuchsteller in der
 
 Lage ist:
+
+8
+
 a.
 
 die laufenden Ausgaben für Betrieb und Familie zu decken;
@@ -204,6 +226,14 @@ die laufenden Ausgaben für Betrieb und Familie zu decken;
 b.
 
 die anfallenden Zinsverpflichtungen zu erfüllen;
+
+SR 642.11
+
+3
+
+914.11
+
+Landwirtschaft
 
 c.
 
@@ -224,19 +254,13 @@ Franken
 
 a.
 b.
+Art. 8
 
 im Talgebiet ohne die Hügelzone
 im Berg- und Hügelgebiet
 
 600 000
 500 000
-
-3
-
-914.11
-Art. 8
-
-Landwirtschaft
 
 Höhe der Darlehen für Umschuldungen
 
@@ -279,6 +303,13 @@ Buchhaltungspflicht
 1 Während der Laufzeit der Darlehen sind dem Kanton auf Verlangen betriebswirt-
 
 schaftliche Buchhaltungen einzureichen.
+
+4
+
+Sozialen Begleitmassnahmen
+
+914.11
+
 2 In Ausnahmefällen können für Darlehen unter dem Grenzbetrag nach Artikel 10
 
 Absatz 2 Aufzeichnungen eingereicht werden.
@@ -292,14 +323,7 @@ Sicherung der Darlehen
 die Darlehensnehmerin oder der Darlehensnehmer kein bestehendes
 Grundpfandrecht auf den Kanton übertragen kann, ist der Kanton befugt, zusammen
 mit dem Entscheid über die Darlehensgewährung die Errichtung einer Grundpfandverschreibung zu verfügen. Eine solche Verfügung gilt als Ausweis für das Grundbuchamt zur Eintragung der Grundpfandverschreibung im Grundbuch.
-
-4
-
-Sozialen Begleitmassnahmen
-
 Art. 13
-
-914.11
 
 Widerruf der Darlehen
 
@@ -315,7 +339,7 @@ die Überbauung oder Verwendung von Boden zu anderen als landwirtschaftlichen Zw
 c.
 
 die Aufgabe der Selbstbewirtschaftung nach Artikel 9 des Bundesgesetzes
-vom 4. Oktober 19916 über das bäuerliche Bodenrecht, ausser bei Verpachtung an einen Nachkommen;
+vom 4. Oktober 19919 über das bäuerliche Bodenrecht, ausser bei Verpachtung an einen Nachkommen;
 
 d.
 
@@ -356,6 +380,17 @@ Sie beträgt höchstens 20 Jahre.
 2 Die Rückzahlungsfristen der Darlehen sind nach den wirtschaftlichen Möglichkei-
 
 ten der Darlehensnehmerin oder des Darlehensnehmers festzusetzen.
+
+9
+
+SR 211.412.11
+
+5
+
+914.11
+
+Landwirtschaft
+
 3 Der Kanton kann die Rückzahlung der Darlehen nach Artikel 1 Absatz 1 Buchsta-
 
 be a innerhalb der Frist nach Absatz 1 um höchstens drei Jahre aufschieben.
@@ -368,17 +403,6 @@ oder des Darlehensnehmers unverschuldet verschlechtern.
 sich die wirtschaftlichen Verhältnisse der Darlehensnehmerin oder des
 Darlehensnehmers wesentlich verbessert, kann der Kanton die Tilgungsrate während
 der Vertragsdauer angemessen erhöhen oder das Restdarlehen vorzeitig zurückfordern.
-
-6
-
-SR 211.412.11
-
-5
-
-914.11
-
-Landwirtschaft
-
 Art. 15
 
 Gewinnbringende Veräusserung
@@ -393,12 +417,12 @@ Ablauf der ursprünglich festgesetzten Rückzahlungsdauer.
 
 2 Der Gewinn wird nach den Artikeln 31 Absatz 1, 32 und 33 des Bundesgesetzes
 
-vom 4. Oktober 19917 über das bäuerliche Bodenrecht berechnet. Das Bundesamt
+vom 4. Oktober 199110 über das bäuerliche Bodenrecht berechnet. Das Bundesamt
 legt die Anrechnungswerte fest.
 3 Der Zins darf zusammen mit der Rückzahlung eines Beitrages den Gewinn nicht
 
 übersteigen.
-Art. 168
+Art. 1611
 
 Finanzierung
 
@@ -424,6 +448,18 @@ Rückforderung der Bundesmittel
 
 Die Kündigungsfrist für rückzufordernde Bundesmittel beträgt sechs Monate.
 
+10
+11
+
+6
+
+SR 211.412.11
+Siehe jedoch SR 914.12 Art. 7 Abs. 1.
+
+Sozialen Begleitmassnahmen
+
+914.11
+
 2. Abschnitt: Umschulungsbeihilfen für die Jahre 2004–2011
 Art. 19
 
@@ -441,19 +477,7 @@ Lebenskostenbeiträge.
 
 2 Pro Betrieb kann nur eine Person Umschulungsbeihilfen beantragen.
 
-7
-8
-
-6
-
-SR 211.412.11
-Siehe jedoch SR 914.12 Art. 7 Abs. 1.
-
-Sozialen Begleitmassnahmen
-
 Art. 20
-
-914.11
 
 Voraussetzungen
 
@@ -492,9 +516,9 @@ Unterstützte Umschulungen
 1 Die Umschulung in einen nichtlandwirtschaftlichen Beruf muss mindestens sechs
 
 Monate dauern.
-2 Sie muss den Kriterien eines anerkannten Qualifikationsverfahrens nach den Arti-
+2 Sie muss den Kriterien des Qualifikationsverfahrens einer Bildungsverordnung
 
-keln 38–44 des Berufsbildungsgesetzes vom 13. Dezember 20029 entsprechen.
+nach Artikel 19 BBG12 entsprechen oder eine tertiäre Ausbildung umfassen.13
 Art. 22
 
 Beiträge
@@ -505,26 +529,26 @@ Franken jährlich.
 2 Die Beiträge an die Lebenskosten betragen höchstens 4000 Franken pro Monat.
 3 Umschulungen werden höchstens während drei Jahren unterstützt.
 
-Art. 23
-
-Anrechenbare Umschulungskosten
-
-An die Umschulungskosten angerechnet werden Schul- oder Kursgeld sowie eine
-Wegentschädigung berechnet nach dem Bundesgesetz vom 14. Dezember 199010
-über die direkte Bundessteuer.
-
-9
-10
+12
+13
 
 SR 412.10
-SR 642.11
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 887).
 
 7
 
 914.11
-Art. 24
+Art. 23
 
 Landwirtschaft
+
+Anrechenbare Umschulungskosten
+
+An die Umschulungskosten angerechnet werden Schul- oder Kursgeld sowie eine
+Wegentschädigung berechnet nach dem Bundesgesetz vom 14. Dezember 199014
+über die direkte Bundessteuer.
+Art. 24
 
 Abstufung der Lebenskostenbeiträge
 
@@ -588,10 +612,19 @@ Art. 26
 
 Gesuche, Prüfung und Entscheid
 
-1 Gesuche um Beihilfen sind dem Kanton einzureichen.
+1 Gesuche um Beihilfen sind dem Kanton vor der Betriebsaufgabe einzureichen.15
 2 Das Beitragsgesuch umfasst insbesondere die folgenden Unterlagen:
 
+14
+15
+
 8
+
+SR 642.11
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. April 2006
+(AS 2006 887).
+
+Sozialen Begleitmassnahmen
 
 a.
 
@@ -621,8 +654,6 @@ g.
 
 Einkommens- und Vermögenslage.
 
-Sozialen Begleitmassnahmen
-
 914.11
 
 3 Ergeben die in Absatz 2 Buchstaben a–c verlangten Angaben keine ausreichende
@@ -649,7 +680,7 @@ Grundbuchanmerkung
 1 Bei der Aufgabe des Betriebes erfolgt eine Anmerkung als öffentlich-rechtliche
 
 Eigentumsbeschränkung im Grundbuch, welche untersagt, dass die der Gesuchstellerin oder dem Gesuchsteller verbleibende Fläche sowie das Gebäude Bestandteile
-eines Betriebes gemäss der landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199811 bilden.
+eines Betriebes gemäss der landwirtschaftlichen Begriffsverordnung vom 7. Dezember 199816 bilden.
 2 Die Anmerkung gilt ab Aufgabe des Betriebes für die Dauer von 20 Jahren. Die
 
 Kosten trägt die Gesuchstellerin oder der Gesuchsteller. Eine Löschung dieser
@@ -660,33 +691,32 @@ Rückzahlung von Beihilfen
 
 1 Erfolgt die Aufgabe der Bewirtschaftung des Betriebes einer Gesuchstellerin oder
 
-eines Gesuchstellers nicht spätestens zwei Jahre nach Auszahlung der letzten Beihilfen, so müssen diese innerhalb von zwei Jahren voll zurückbezahlt werden. Zusätzlich geschuldet ist ein Zins von fünf Prozent jährlich seit der letzten Auszahlung
-sowie Verwaltungskosten in der Höhe von 1000 Franken.
+eines Gesuchstellers nicht spätestens zwei Jahre nach Auszahlung der letzten Beihilfen, so müssen diese innerhalb von zwei Jahren voll zurückbezahlt werden.
+Zusätzlich geschuldet ist ein Zins von fünf Prozent jährlich seit der letzten Auszahlung sowie Verwaltungskosten in der Höhe von 1000 Franken.
 2 Wird eine Umschulung abgebrochen, so sind die bezogenen Beihilfen zurückzu-
 
 zahlen, sofern der Betrieb weitergeführt wird. Zusätzlich werden Verwaltungskosten
 in der Höhe von 1000 Franken erhoben. Bei einer unverschuldeten finanziellen
+16
+
+SR 910.91
+
+9
+
+914.11
+
+Landwirtschaft
+
 Notlage kann das Bundesamt auf die erforderliche Rückzahlung teilweise oder ganz
 verzichten.
 3 Wer nach Erhalt von Umschulungsbeihilfen und der Betriebsaufgabe innerhalb von
 
 20 Jahren seit der letzten Auszahlung erneut einen Betrieb übernimmt und nach der
-Direktzahlungsverordnung vom 7. Dezember 199812 Beiträge erhält, muss die
+Direktzahlungsverordnung vom 7. Dezember 199817 Beiträge erhält, muss die
 Umschulungsbeihilfen zurückzahlen. Die Frist für die Rückzahlung, die Verzinsung
 und die Verwaltungskosten richten sich nach Absatz 1. Der zu bezahlende Betrag
 wird von den Direktzahlungen abgezogen.
-11
-12
-
-SR 910.91
-SR 910.13
-
-9
-
-914.11
 Art. 30
-
-Landwirtschaft
 
 Oberaufsicht
 
@@ -697,13 +727,13 @@ Art. 31
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199813 über die Betriebshilfe als soziale
+Die Verordnung vom 7. Dezember 199818 über die Betriebshilfe als soziale
 Begleitmassnahme in der Landwirtschaft wird aufgehoben.
 Art. 32
 
 Änderung bisherigen Rechts
 
-Die Trockenheitsverordnung vom 5. November 200314 wird wie folgt geändert:
+Die Trockenheitsverordnung vom 5. November 200319 wird wie folgt geändert:
 Art. 7 Abs. 1
 ...
 Art. 8
@@ -717,10 +747,12 @@ Inkrafttreten
 
 31. Dezember 2011.
 
-13
-14
+17
+18
+19
 
 10
 
+SR 910.13
 [AS 1998 3121, 2001 169]
 SR 914.12
