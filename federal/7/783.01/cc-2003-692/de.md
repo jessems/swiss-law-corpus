@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/692"
 title: "Postverordnung vom 26. November 2003 (VPG)"
 short: "VPG"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20040101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/692/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-692-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Postverordnung
 783.01
 
 (VPG)
-vom 26. November 2003 (Stand am 22. Dezember 2003)
+vom 26. November 2003 (Stand am 10. Januar 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 Absatz 3, 4 Absatz 2, 5 Absatz 1, 6 Absätze 1 und 5,
@@ -58,9 +58,9 @@ g.
 
 Pakete: andere Sendungen bis zu einem Gewicht von 30 kg;
 
-h.
+h.2
 
-Briefpost-Schnellsendungen: Sendungen, für deren Beförderung das Fünffache des Preises der Post für die Beförderung eines A-Briefes der ersten
+Briefpost-Schnellsendungen: Sendungen, für deren Beförderung das Dreifache des Preises der Post für die Beförderung eines A-Briefes der ersten
 Gewichts- und Formatstufe bezahlt wird;
 
 i.
@@ -72,6 +72,8 @@ Gewichtsstufe bezahlt wird;
 AS 2003 4753
 1
 SR 783.0
+2
+Fassung gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. April 2006 (AS 2006 3).
 
 1
 
@@ -90,30 +92,35 @@ Reservierte Dienste
 
 1 Die reservierten Dienste umfassen die Beförderung der adressierten inländischen
 
-und aus dem Ausland eingehenden Briefpostsendungen.
+und aus dem Ausland eingehenden Briefpostsendungen, die nicht schwerer als
+100 Gramm sind.3
 2 Davon ausgenommen sind die nicht gewerbsmässige Beförderung durch Absende-
 
 rinnen oder Absender oder von ihnen beauftragte Personen und Sendungen, die nach
 den Allgemeinen Geschäftsbedingungen der Post von der Beförderung ausgeschlossen sind.
-Art. 3
+Art. 34
 
 Nicht reservierte Dienste
 
 Die nicht reservierten Dienste umfassen:
 a.
 
-die Beförderung der abgehenden Briefpostsendungen im internationalen
-Verkehr;
+die Beförderung der adressierten inländischen und aus dem Ausland eingehenden Briefpostsendungen, die schwerer als 100 Gramm sind;
 
 b.
 
-die Beförderung von adressierten Paketen bis 20 kg;
+die Beförderung der abgehenden Briefpostsendungen im internationalen
+Verkehr;
 
 c.
 
-die Beförderung von abonnierten Zeitungen und Zeitschriften;
+die Beförderung von adressierten Paketen bis 20 kg;
 
 d.
+
+die Beförderung von abonnierten Zeitungen und Zeitschriften;
+
+e.
 
 die Einzahlung, die Auszahlung und die Überweisung.
 
@@ -133,6 +140,18 @@ Zugang zu den Dienstleistungen des Universaldienstes
 
 Die Post gewährleistet den Zugang zu den Dienstleistungen des Universaldienstes.
 Sie berücksichtigt dabei die Bedürfnisse der Bevölkerung und der Wirtschaft.
+3
+4
+
+2
+
+Fassung gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. April 2006 (AS 2006 3).
+Fassung gemäss Ziff. I der V vom 16. Nov. 2005, in Kraft seit 1. April 2006 (AS 2006 3).
+
+783.01
+
+Verordnung
+
 Art. 6
 
 Poststellennetz
@@ -140,13 +159,6 @@ Poststellennetz
 1 Die Post betreibt landesweit ein flächendeckendes Poststellennetz und stellt sicher,
 
 dass die Dienstleistungen des Universaldienstes in allen Regionen für alle Bevölkerungsgruppen in angemessener Distanz erhältlich sind.
-
-2
-
-783.01
-
-Verordnung
-
 2 In den Poststellen sind die Dienstleistungen des Universaldienstes anzubieten. Ins-
 
 besondere aus Gründen der Sicherheit kann die Post auf das Anbieten von Finanzdienstleistungen verzichten.
@@ -219,7 +231,7 @@ Zahlungsverkehr
 serhalb des Universaldienstes und die damit zusammenhängenden Vor- und Nebenleistungen wie Kartengeldprodukte und Checkverkehr.
 2 Die Post kann Geldmarktanlagen anbieten, soweit dafür keine Bewilligung nach
 
-dem Börsengesetz vom 24. März 19952 erforderlich ist. Die Bedingungen für das
+dem Börsengesetz vom 24. März 19955 erforderlich ist. Die Bedingungen für das
 Angebot von Geldmarktanlagen werden in der Tresorerievereinbarung zwischen der
 Post und der Eidgenössischen Finanzverwaltung geregelt.
 3 Die Post darf für ihre Kundschaft Konten mit oder ohne Rückzugsbeschränkungen
@@ -250,7 +262,7 @@ Qualitätsziele
 Der Bundesrat gibt der Post im Rahmen der strategischen Ziele die Qualitätsziele für
 die Erfüllung ihres Universaldienstauftrages vor.
 
-2
+5
 
 4
 
@@ -589,11 +601,11 @@ distanzunabhängigen Tarifen mit ihren Dienstleistungen versorgen.
 chen, so geben sie der Regulationsbehörde vor dem jeweiligen Bemessungsjahr die
 zu erreichenden Qualitätsstandards bekannt und verpflichten sich zu einer jährlichen
 unabhängigen Prüfung der Einhaltung.
-3 Das definitive Gesuch um Gebührenbefreiung mit dem Nachweis zur Gebührenbe-
+3 Das definitive Gesuch um Gebührenbefreiung mit dem Nachweis zur Gebühren-
 
-freiung nach Absatz 1 und dem Bericht zur Einhaltung der Qualitätsstandards nach
-Absatz 2 ist spätestens per 1. April für das vergangene Jahr in schriftlicher und in
-elektronischer Form einzureichen.
+befreiung nach Absatz 1 und dem Bericht zur Einhaltung der Qualitätsstandards
+nach Absatz 2 ist spätestens per 1. April für das vergangene Jahr in schriftlicher und
+in elektronischer Form einzureichen.
 Art. 34
 
 Spezialfinanzierung und Sicherheitsleistung
@@ -830,12 +842,12 @@ Art. 45
 
 Aufhebung bisherigen Rechts
 
-Die Postverordnung vom 29. Oktober 19973 wird aufgehoben.
+Die Postverordnung vom 29. Oktober 19976 wird aufgehoben.
 Art. 46
 
 Änderung bisherigen Rechts
 
-Die Organisationsverordnung vom 6. Dezember 19994 für das Eidgenössische
+Die Organisationsverordnung vom 6. Dezember 19997 für das Eidgenössische
 Departement für Umwelt, Verkehr, Energie und Kommunikation wird wie folgt
 geändert:
 Art. 13a
@@ -853,8 +865,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-3
-4
+6
+7
 
 [AS 1997 2461, 2000 1662]
 SR 172.217.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
