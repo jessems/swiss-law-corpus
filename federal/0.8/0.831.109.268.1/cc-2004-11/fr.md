@@ -4,8 +4,8 @@ sr: "0.831.109.268.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/11"
 title: "Règlement (CEE) n<sup>o</sup> 1408/71 du Conseil du 14 juin 1971 relatif à l'application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l'intérieur de la Communauté. Adapté selon l'annexe II à l'accord sur la libre circulation des personnes entre la Communauté européenne et ses Etats membres d'une part, et la Suisse d'autre part (avec annexes)"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/11/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-11-20020601-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/11/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-11-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Adapté selon l’annexe II
 à l’accord sur la libre circulation des personnes
 entre la Communauté européenne et ses Etats membres d’une part,
 et la Suisse d’autre part2
-(Etat le 13 janvier 2004)
+(Etat le 1er avril 2006)
 
 Titre I
 
@@ -46,23 +46,25 @@ dans le cadre d’un régime de sécurité sociale s’appliquant à tous les r�
 bénéfice des travailleurs salariés ou non salariés, ou d’un régime
 visé au point iii) ou en l’absence d’un tel régime dans l’Etat membre concerné, lorsqu’elle répond à la définition donnée à l’annexe I;
 iii) qui est assurée à titre obligatoire contre plusieurs éventualités correspondant aux branches auxquelles s’applique le présent règlement dans
-le cadre d’un régime de sécurité sociale organisé d’une manière uni-
 
 RO 2004 121
 1
 Le présent texte correspond aux ordonnances en vigueur y compris leurs modifications
-selon la décision du comité mixte du 15 juillet 2003. Il s'agit d'une publication du droit
-communautaire, à titre exceptionnel et informatif, par laquelle les Suisses ne sont pas liés.
+selon la décision du comité mixte du 15 juillet 2003. Il a été mis à jour selon l’art. 1 de la
+D no 2/2003 du Comité mixte UE-Suisse du 15 juillet 2003, en vigueur depuis le 1er juin
+2002, à l’exception du point 3 let. b, en vigueur depuis le 1er juin 2003 (RO 2004 1277).
+Il s’agit d’une publication du droit communautaire, à titre exceptionnel et informatif, par
+laquelle les Suisses ne sont pas liés.
 2
-RS 0.142.112.681
+RS 0.142.112.681.
 
 1
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-forme au bénéfice de l’ensemble de la population rurale selon les critères fixés à l’annexe I;
+le cadre d’un régime de sécurité sociale organisé d’une manière uniforme au bénéfice de l’ensemble de la population rurale selon les critères fixés à l’annexe I;
 iv) qui est assurée à titre volontaire contre une ou plusieurs éventualités
 correspondant aux branches auxquelles s’applique le présent règlement,
 dans le cadre d’un régime de sécurité sociale d’un Etat membre organisé au bénéfice des travailleurs salariés ou non salariés ou de tous les
@@ -113,7 +115,6 @@ i)
 
 le terme «membre de la famille» désigne toute personne définie ou admise comme membre de la famille ou désignée comme membre du ménage par la législation au titre de laquelle les prestations sont servies ou,
 dans les cas visés à l’art. 22 par. 1 point a) et à l’art. 31, par la législation de l’Etat membre sur le territoire duquel elle réside; toutefois, si
-ces législations ne considèrent comme membre de la famille ou du mé-
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
@@ -121,7 +122,7 @@ ii)
 
 0.831.109.268.1
 
-nage qu’une personne vivant sous le toit du travailleur salarié ou non
+ces législations ne considèrent comme membre de la famille ou du ménage qu’une personne vivant sous le toit du travailleur salarié ou non
 salarié ou de l’étudiant, cette condition est réputée remplie lorsque la
 personne en cause est principalement à la charge de ce dernier. Si la législation d’un Etat membre ne permet pas d’identifier les membres de
 la famille des autres personnes auxquelles elle s’applique, le terme
@@ -167,13 +168,13 @@ Les dispositions de l’alinéa précédent ne peuvent pas avoir pour effet de
 soustraire du champ d’application du présent règlement les régimes auxquels
 le règlement no 3 a été appliqué.
 Le terme «législation» exclut également les dispositions régissant des régimes spéciaux de travailleurs non salariés dont la création est laissée à
-l’initiative des intéressés ou dont l’application est limitée à une partie du ter3
+3
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-ritoire de l’Etat membre en cause, qu’elles aient fait ou non l’objet d’une décision des pouvoirs publics les rendant obligatoires ou étendant leur champ
+l’initiative des intéressés ou dont l’application est limitée à une partie du territoire de l’Etat membre en cause, qu’elles aient fait ou non l’objet d’une décision des pouvoirs publics les rendant obligatoires ou étendant leur champ
 d’application. Les régimes spéciaux en cause sont mentionnés à l’annexe II;
 jbis) les termes «régime spécial des fonctionnaires» désignent tout régime de sécurité sociale qui est différent du régime général applicable aux travailleurs
 salariés dans les États membres concernés et auquel tous les fonctionnaires
@@ -285,7 +286,7 @@ de leur famille et à leurs survivants.
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 2. Le présent règlement s’applique aux survivants des travailleurs salariés ou non
 salariés et des étudiants qui ont été soumis à la législation d’un ou de plusieurs Etats
@@ -413,7 +414,7 @@ des accords intérimaires européens du 11 décembre 1953 concernant la sécurit
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 2. Nonobstant les dispositions de l’art. 6, restent applicables:
 a)
@@ -514,7 +515,7 @@ première fois sur le territoire d’un autre Etat membre.
 0.831.109.268.1
 Art. 11
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Revalorisation des prestations
 
@@ -625,7 +626,7 @@ peut être donné pour une période excédant douze mois;
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 2) la personne qui exerce normalement une activité salariée sur le territoire de deux
 ou plusieurs Etats membres est soumise à la législation déterminée comme suit:
@@ -730,7 +731,7 @@ législation du premier Etat membre;
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 4) la personne qui exerce une activité salariée à bord d’un navire battant pavillon
 d’un Etat membre et rémunérée au titre de cette activité par une entreprise ou une
@@ -838,7 +839,7 @@ membre.
 0.831.109.268.1
 Art. 16
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Règles particulières concernant le personnel de service des missions
 diplomatiques et des postes consulaires ainsi que les agents
@@ -928,7 +929,7 @@ des conditions d’assurance ou d’emploi, les prestations en nature qui leur s
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 vies sont censées l’être pour le compte de l’institution à laquelle le travailleur salarié
 ou non salarié est affilié, sauf si son conjoint ou la personne qui a la garde des enfants exerce une activité professionnelle sur le territoire dudit Etat membre.
@@ -1032,7 +1033,7 @@ n’affecte pas le droit aux prestations des membres de sa famille.
 0.831.109.268.1
 Art. 22bis
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Règles particulières pour certaines catégories de personnes
 
@@ -1133,7 +1134,7 @@ les dispositions de la législation qu’elle applique.
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 4. Sans préjudice des dispositions de la législation d’un Etat membre permettant
 l’octroi des prestations de maladie pendant une durée supérieure, la durée prévue au
@@ -1229,7 +1230,7 @@ l’Etat membre à la législation duquel le titulaire a été soumis le plus lo
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 charge des prestations à plusieurs institutions, la charge en incombe à celle
 de ces institutions qui applique la législation à laquelle le titulaire a été soumis en dernier lieu.
@@ -1337,7 +1338,7 @@ la pension ou la rente dues par elle, dans la mesure où les prestations servies
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 des art. 27, 28, 28bis, 29, 31 et 32 sont à la charge d’une institution dudit Etat
 membre.
@@ -1432,7 +1433,7 @@ autre Etat membre pour le même cas de maladie ou de maternité.
 
 Section 7
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Remboursements entre institutions
 
@@ -1519,7 +1520,7 @@ de l’intéressé qui résident sur le territoire d’un autre Etat membre, com
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 5. Si la législation visée aux par. 2 ou 3 prévoit des clauses de réduction, de suspension ou de suppression en cas de cumul avec des prestations de nature différente au
 sens de l’art. 46bis par. 2 ou avec d’autres revenus, l’art. 46bis par. 3 et l’art. 46quater
@@ -1617,7 +1618,7 @@ dispositions suivantes sont applicables:
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 a)
 
@@ -1714,7 +1715,7 @@ nouvelle liquidation en application des dispositions du chap. 3 dès que le bén
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 d’invalidité en vertu d’une législation non mentionnée à l’annexe IV partie A ou
 qu’il bénéficie de prestations de vieillesse au titre de la législation d’un autre Etat
@@ -1801,7 +1802,7 @@ aux ouvriers ou aux employés, selon le cas, d’un autre Etat membre, pour
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 l’acquisition, le maintien ou le recouvrement du droit aux prestations, à la condition
 que l’intéressé ait été affilié à l’un ou l’autre de ces régimes, même si ces périodes
@@ -1900,7 +1901,7 @@ même nature au sens du par. 1.
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 3. Pour l’application des clauses de réduction, de suspension ou de suppression prévues par la législation d’un Etat membre en cas de cumul d’une prestation
 d’invalidité, de vieillesse ou de survivants avec une prestation de même nature ou
@@ -2009,7 +2010,7 @@ d’assurance visées à l’art. 46 par. 2 point b), la division prévue aux pa
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 5. L’ensemble des dispositions précitées s’applique par analogie, si la législation
 d’un Etat membre ou de plusieurs Etats membres prévoit que le droit à une prestation ne peut pas être ouvert en cas de bénéfice d’une prestation de nature différente
@@ -2128,7 +2129,7 @@ en vertu des dispositions de cette législation.
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 2. L’institution compétente de chacun des autres Etats membres concernés prend en
 compte les périodes visées au par. 1, pour l’application de l’art. 46 par. 2, à l’exception du point b).
@@ -2218,7 +2219,7 @@ des fonctionnaires à la condition que toutes les périodes d’assurance aient 
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 complies dans le cadre d’un ou de plusieurs régimes spéciaux des fonctionnaires
 dans cet Etat membre ou soient assimilées à de telles périodes en vertu de la législation de cet Etat membre, il n’est tenu compte que des périodes qui peuvent être reconnues en vertu de la législation de cet Etat membre. Si, après qu’il a été tenu
@@ -2324,7 +2325,7 @@ L’accident de trajet survenu sur le territoire d’un Etat membre autre que l�
 0.831.109.268.1
 Art. 57
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Prestations pour maladie professionnelle si l’intéressé a été exposé
 au même risque dans plusieurs Etats membres
@@ -2416,7 +2417,7 @@ prestations dues après l’aggravation et celui des prestations qui auraient é
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 dues avant l’aggravation, selon les dispositions de la législation qu’elle applique, si la maladie considérée était survenue sous la législation de cet Etat
 membre;
@@ -2514,7 +2515,7 @@ spécial pour les travailleurs des mines et des établissements assimilés, les 
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 l’institution du lieu de séjour ou de résidence à laquelle ils s’adressent est compétente pour l’application de ce régime.
 2. Si la législation d’un Etat membre fixe une durée maximale pour l’octroi des
@@ -2614,7 +2615,7 @@ accomplies sous la législation qu’elle applique, à condition toutefois que l
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 des d’emploi eussent été considérées comme périodes d’assurance si elles avaient
 été accomplies sous cette législation.
@@ -2706,7 +2707,7 @@ moins.
 0.831.109.268.1
 Art. 70
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Service des prestations et remboursements
 
@@ -2801,7 +2802,7 @@ les dispositions de la législation de cet Etat, comme s’il avait été soumis
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 slation au cours de son dernier emploi, compte tenu le cas échéant des dispositions
 de l’art. 72. Ces prestations sont servies par l’institution du lieu de résidence et sont
@@ -2902,7 +2903,7 @@ ii)
 
 Art. 78
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 dans les autres cas, conformément à celle des législations de ces Etats
 membres à laquelle l’intéressé a été soumis le plus longtemps, si le
@@ -3004,7 +3005,7 @@ par. 3.
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 3. Les périodes d’assurance, d’emploi ou d’activité non salariée accomplies
 conformément aux dispositions d’un régime spécial des fonctionnaires ou les périodes considérées comme équivalentes par la législation de cet Etat membre sont, le
@@ -3088,8 +3089,8 @@ Art. 82
 
 Création, composition et fonctionnement
 
-1. Il est institué un comité consultatif pour la sécurité sociale des travailleurs migrants, ci-après dénommé «comité consultatif», composé de 90 membres titulaires, à
-raison, pour chacun des Etats membres, de:
+1. Il est institué un comité consultatif pour la sécurité sociale des travailleurs migrants, ci-après dénommé «comité consultatif», composé de 150 membres titulaires,
+à raison, pour chacun des Etats membres, de:3
 a)
 
 deux représentants du gouvernement, dont un au moins doit être membre de
@@ -3112,15 +3113,19 @@ La liste des membres titulaires et des membres suppléants est publiée par le C
 au Journal officiel des Communautés européennes.
 3. La durée du mandat des membres titulaires et des membres suppléants est de
 deux ans. Leur mandat est renouvelable. A l’expiration de leur mandat, les membres
-titulaires et les membres suppléants restent en fonction jusqu’à ce qu’il soit pourvu à
-leur remplacement ou au renouvellement de leur mandat.
+3
+
+Nouvelle teneur selon le prot. du 26 oct. 2004, en vigueur depuis le 1er avril 2006
+(RO 2008 4219).
 
 61
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
+titulaires et les membres suppléants restent en fonction jusqu’à ce qu’il soit pourvu à
+leur remplacement ou au renouvellement de leur mandat.
 4. Le comité consultatif est présidé par un représentant de la Commission. Le président ne participe pas au vote.
 5. Le comité consultatif se réunit au moins une fois par an. Il est convoqué par son
 président, soit à l’initiative de celui-ci, soit sur demande écrite adressée à ce dernier
@@ -3171,14 +3176,14 @@ présent règlement.
 2. Pour l’application du présent règlement, les autorités et les institutions des Etats
 membres se prêtent leurs bons offices, comme s’il s’agissait de l’application de leur
 propre législation. L’entraide administrative desdites autorités et institutions est en
-principe gratuite. Toutefois, les autorités compétentes des Etats membres peuvent
-convenir du remboursement de certains frais.
 62
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
+principe gratuite. Toutefois, les autorités compétentes des Etats membres peuvent
+convenir du remboursement de certains frais.
 3. Pour l’application du présent règlement, les autorités et les institutions des Etats
 membres peuvent communiquer directement entre elles, ainsi qu’avec les personnes
 intéressées ou leurs mandataires.
@@ -3225,15 +3230,13 @@ Un message électronique est considéré comme valide si le système informatiqu
 lequel est enregistré ledit message comporte les éléments de sécurité nécessaires
 pour éviter toute altération ou toute communication de l’enregistrement ou tout accès audit enregistrement. A tout moment, l’information enregistrée doit pouvoir être
 reproduite sous une forme immédiatement lisible. Lorsqu’un message électronique
-est transmis d’une institution de sécurité sociale vers une autre, des mesures de sécu-
-
 63
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-rité appropriées sont prises conformément aux dispositions communautaires pertinentes.
+est transmis d’une institution de sécurité sociale vers une autre, des mesures de sécurité appropriées sont prises conformément aux dispositions communautaires pertinentes.
 Art. 86
 
 Demandes, déclarations ou recours introduits auprès d’une autorité,
@@ -3272,13 +3275,13 @@ en application du présent règlement
 
 Le cas échéant, les transferts de sommes qui résultent de l’application du présent
 règlement ont lieu conformément aux accords en vigueur en cette matière entre les
-Etats membres intéressés au moment du transfert. Au cas où de tels accords ne sont
 64
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
+Etats membres intéressés au moment du transfert. Au cas où de tels accords ne sont
 pas en vigueur entre deux Etats membres, les autorités compétentes de ces Etats ou
 les autorités dont relèvent les paiements internationaux fixent, d’un commun accord,
 les mesures nécessaires pour effectuer ces transferts.
@@ -3329,13 +3332,13 @@ membre reconnaît ce droit.
 2. Si une personne bénéficie de prestations en vertu de la législation d’un Etat
 membre pour un dommage résultant de faits survenus sur le territoire d’un autre Etat
 membre, les dispositions de ladite législation qui déterminent les cas dans lesquels
-est exclue la responsabilité civile des employeurs ou de travailleurs salariés qu’ils
 65
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
+est exclue la responsabilité civile des employeurs ou de travailleurs salariés qu’ils
 occupent sont applicables à l’égard de ladite personne ou de l’institution compétente.
 Les dispositions du par. 1 sont également applicables aux droits éventuels de
 l’institution débitrice à l’encontre d’un employeur ou des travailleurs salariés qu’il
@@ -3385,13 +3388,13 @@ l’Etat membre intéressé ou sur une partie du territoire de cet Etat.
 4. Toute prestation qui n’a pas été liquidée ou qui a été suspendue en raison de la
 nationalité ou de la résidence de l’intéressé est, à la demande de celui-ci, liquidée ou
 rétablie à partir du 1er octobre 1972 ou de la date d’application du présent règlement
-sur le territoire de l’Etat membre intéressé ou sur une partie du territoire de cet Etat,
 66
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
+sur le territoire de l’Etat membre intéressé ou sur une partie du territoire de cet Etat,
 sous réserve que les droits antérieurement liquidés n’aient pas donné lieu à un règlement en capital.
 5. Les droits des intéressés qui ont obtenu, antérieurement au 1er octobre 1972 ou à
 la date d’application du présent règlement sur le territoire de l’Etat membre intéressé
@@ -3427,13 +3430,11 @@ montant est supérieur à celui des prestations qui seraient dues à partir de l
 française. Il n’est pas tenu compte des interruptions d’une durée inférieure à un mois
 ni des périodes de perception de prestations pour maladie ou chômage.
 Les modalités d’application du présent paragraphe, et notamment le partage de la
-charge de ces allocations, sont déterminées d’un commun accord par les Etats mem-
-
-67
+charge de ces allocations, sont déterminées d’un commun accord par les Etats mem67
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 bres intéressés ou par leurs autorités compétentes, après avis de la commission administrative.
 10. Les droits des intéressés, qui ont obtenu antérieurement à l’entrée en vigueur de
@@ -3491,7 +3492,7 @@ l’expiration d’un délai de deux ans à dater du 1er juin 1992.
 Art. 95bis
 
 Dispositions transitoires pour l’application du règlement (CEE)
-no 1248/923
+no 1248/924
 
 1. Le règlement (CEE) no 1248/92 n’ouvre aucun droit pour une période antérieure
 au 1er juin 1992.
@@ -3513,12 +3514,12 @@ sont pas prescrits sont acquis à partir de la date de demande, sous réserve de
 Art. 95ter
 
 Dispositions transitoires pour l’application du règlement (CEE)
-no 1247/924
+no 1247/925
 
 1. Le règlement (CEE) no 1247/92 n’ouvre aucun droit pour une période antérieure
 au 1er juin 1992.
-3
 4
+5
 
 Cet article n’est pas applicable à la Suisse dans le cadre de l’accord sur la libre
 circulation des personnes.
@@ -3529,7 +3530,7 @@ circulation des personnes.
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 2. Les périodes de résidence ou d’activité professionnelle salariée ou non salariée
 accomplies sur le territoire d’un Etat membre antérieurement au 1er juin 1992 sont
@@ -3616,7 +3617,7 @@ sous réserve de dispositions plus favorables de la législation de tout Etat me
 0.831.109.268.1
 Art. 95quinquies
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Dispositions transitoires applicables aux étudiants
 
@@ -3698,9 +3699,9 @@ Un règlement ultérieur fixe les modalités d’application du présent règlem
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-Annexe I
+Annexe I6
 
 Champ d’application personnel du Règlement
 I. Travailleurs salariés et/ou travailleurs non salariés
@@ -3708,7 +3709,9 @@ I. Travailleurs salariés et/ou travailleurs non salariés
 
 A. Belgique
 Sans objet.
-B. Danemark
+B. République Tchèque
+Sans objet.;
+C. Danemark
 1. Est considérée comme travailleur salarié, au sens de l’art. 1, point a) ii) du règlement, toute personne qui, du fait qu’elle exerce une activité salariée, est soumise:
 a)
 
@@ -3721,10 +3724,15 @@ législation sur le régime de pension complémentaire des salariés (arbejdsmar
 
 2. Est considérée comme travailleur non salarié, au sens de l’art. 1, point a) ii) du
 règlement, la personne qui, en vertu de la loi sur les prestations journalières en espèces en cas de maladie ou de maternité, a droit à ces allocations sur la base d’un revenu professionnel autre qu’un revenu salarial.
-C. Allemagne
+D. Allemagne
 Si une institution allemande est l’institution compétente pour l’octroi des prestations
 familiales, conformément au titre III, chap. 7 du règlement, est considérée au sens de
 l’art. 1, point a) ii) du règlement:
+
+6
+
+74
+
 a)
 
 comme travailleur salarié, la personne assurée à titre obligatoire contre le
@@ -3737,18 +3745,30 @@ b)
 comme travailleur non salarié, la personne qui exerce une activité non salariée et qui est tenue:
 – de s’assurer ou de cotiser pour le risque vieillesse dans un régime de
 travailleurs non salariés ou
-– de s’assurer dans le cadre de l’assurance pension obligatoire.
 
-D. Espagne
-Sans objet.
-
-74
+Mise à jour selon le prot. du 26 oct. 2004, en vigueur depuis le 1er avril 2006
+(RO 2008 4219).
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
+–
+
 0.831.109.268.1
 
-E. France
+de s’assurer dans le cadre de l’assurance pension obligatoire.
+
+E. Estonie
+Sans objet.;
+F. Grèce
+1. Sont considérées comme travailleurs salariés, au sens de l’art. 1, point a) iii) du
+règlement, les personnes assurées dans le cadre du régime OGA qui exercent uniquement une activité salariée ou qui sont ou ont été soumises à la législation d’un
+autre Etat membre et qui, de ce fait, ont ou ont eu la qualité de travailleur salarié, au
+sens de l’art. 1, point a) du règlement.
+2. Pour l’octroi des allocations familiales du régime national, sont considérées
+comme travailleurs salariés, au sens de l’art. 1, point a) ii) du règlement, les personnes visées à l’art. 1, points a) i) et iii) du règlement.
+G. Espagne
+Sans objet.
+H. France
 Si une institution française est l’institution compétente pour l’octroi des prestations
 familiales conformément au titre III, chap. 7 du règlement:
 1.
@@ -3766,14 +3786,7 @@ du règlement, toute personne qui exerce une activité non salariée et qui est
 tenue de s’assurer et de cotiser pour le risque vieillesse dans un régime de
 travailleurs non salariés.
 
-F. Grèce
-1. Sont considérées comme travailleurs salariés, au sens de l’art. 1, point a) iii) du
-règlement, les personnes assurées dans le cadre du régime OGA qui exercent uniquement une activité salariée ou qui sont ou ont été soumises à la législation d’un
-autre Etat membre et qui, de ce fait, ont ou ont eu la qualité de travailleur salarié, au
-sens de l’art. 1, point a) du règlement.
-2. Pour l’octroi des allocations familiales du régime national, sont considérées
-comme travailleurs salariés, au sens de l’art. 1, point a) ii) du règlement, les personnes visées à l’art. 1, points a) i) et iii) du règlement.
-G. Irlande
+I. Irlande
 1. Est considérée comme travailleur salarié, au sens de l’art. 1, point a) ii) du règlement, la personne qui est assurée, à titre obligatoire ou volontaire, conformément
 aux dispositions des art. 9, 21 et 49 de la loi codifiée de 1993 sur la sécurité sociale
 et les services sociaux [Social Welfare (Consolidation) Act 1993].
@@ -3781,33 +3794,58 @@ et les services sociaux [Social Welfare (Consolidation) Act 1993].
 règlement, la personne qui est assurée à titre obligatoire ou volontaire conformément
 aux dispositions des art. 17 et 21 de la loi codifiée de 1993 sur la sécurité sociale et
 les services sociaux [Social Welfare (Consolidation) Act 1993].
-H. Italie
-Sans objet.
-I. Luxembourg
-Sans objet.
 
 75
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-J. Pays-Bas
+J. Italie
+Sans objet.
+K. Chypre
+Sans objet.;
+L. Lettonie
+Sans objet.;
+M. Lituanie
+Sans objet.;
+N. Luxembourg
+Sans objet.
+O. Hongrie
+Sans objet.;
+P. Malte
+Est considéré comme travailleur non salarié au sens de l’art. 1, point a), sous ii), du
+règlement tout travailleur indépendant ou non salarié au sens de la loi sur la sécurité
+sociale (Cap. 318) de 1987.
+Q. Pays-Bas
 Est considérée comme travailleur non salarié, au sens de l’art. 1, point a) ii) du règlement, la personne qui exerce une activité ou une profession en dehors d’un
 contrat de travail.
-K. Autriche
+R. Autriche
 Sans objet.
-L. Portugal
+S. Pologne
 Sans objet.
-M. Finlande
+T. Portugal
+Sans objet.
+U. Slovénie
+Sans objet.
+V. Slovaquie
+Sans objet.
+
+76
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+W. Finlande
 Est considéré comme travailleur salarié ou non salarié, au sens de l’art. 1, point a)
 sous ii) du règlement, tout travailleur salarié ou non salarié au sens de la législation
 sur le régime de pension des salariés.
-N. Suède
+X. Suède
 Est considéré comme travailleur salarié ou non salarié, au sens de l’art. 1, point a)
 sous ii) du règlement, tout travailleur salarié ou non salarié au sens de la législation
 sur l’assurance contre les accidents du travail.
-O. Royaume-Uni
+Y. Royaume-Uni
 Est considérée comme travailleur salarié ou non salarié, au sens de l’art. 1, point a)
 ii) du règlement, toute personne qui a la qualité de travailleur salarié (employed earner) ou de travailleur non salarié (self-employed earner) au sens de la législation de
 Grande-Bretagne ou de la législation d’Irlande du Nord, ainsi que toute personne
@@ -3818,25 +3856,31 @@ Suisse
 Si une institution suisse est l’institution compétente pour l’octroi des prestations de
 soins de santé conformément au titre III, chap. 1 du règlement:
 Est considérée comme travailleur salarié au sens de l’art. 1, point a) ii) du règlement
-toute personne qui est travailleur salarié au sens de la loi fédérale sur l’assurancevieillesse et survivants5.
+toute personne qui est travailleur salarié au sens de la loi fédérale du 20 décembre
+1946 sur l’assurance-vieillesse et survivants7.
 Est considérée comme travailleur non salarié au sens de l’art. 1, point a) ii) du règlement toute personne qui est travailleur non salarié au sens de la loi fédérale sur
 l’assurance-vieillesse et survivants.
-
-5
-
-76
-
-RS 831.10
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
 
 II. Membres de la famille
 (Art. 1, point f) deuxième phrase du règlement)
 A. Belgique
 Sans objet.
-B. Danemark
+B. République tchèque
+Pour déterminer le droit aux prestations en nature en application des dispositions du
+chap. 1 du titre III du règlement, l’expression ‹membre de la famille› désigne le
+conjoint et/ou un enfant au sens de la loi sur la sécurité sociale no 117/1995 Sb..
+
+7
+
+RS 831.10
+
+77
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+C. Danemark
 Pour déterminer un droit aux prestations en nature en cas de maladie ou de maternité
 en application de l’art. 22, par. 1, point a) et de l’art. 31 du règlement, le terme
 «membre de la famille» désigne:
@@ -3849,51 +3893,78 @@ le conjoint d’un travailleur salarié, d’un travailleur indépendant ou d’
 un enfant de moins de dix-huit ans qui est sous la garde d’une personne qui a
 la qualité d’ayant droit aux termes du règlement.
 
-C. Allemagne
+D. Allemagne
 Sans objet.
-D. Espagne
+E. Estonie
 Sans objet.
-E. France
-Pour déterminer le droit aux allocations ou prestations familiales, le terme «membre
-de la famille» désigne toute personne mentionnée à l’art. L 512-3 du code de la sécurité sociale.
 F. Grèce
 Sans objet.
-G. Irlande
+G. Espagne
+Sans objet.
+H. France
+Pour déterminer le droit aux allocations ou prestations familiales, le terme «membre
+de la famille» désigne toute personne mentionnée à l’art. L 512-3 du code de la sécurité sociale.
+I. Irlande
 Pour déterminer le droit aux prestations de maladie et de maternité en nature en application du règlement, le terme «membre de la famille» désigne toute personne
 considérée comme Etant à la charge du travailleur salarié ou non salarié pour
 l’application des lois de 1947 à 1970 sur la santé (Health Acts 1947–1970).
-H. Italie
+J. Italie
 Sans objet.
-I. Luxembourg
+K. Chypre
 Sans objet.
+L. Lettonie
+Pour déterminer le droit aux prestations en nature en application des dispositions du
+chap. 1 du titre III du règlement, l’expression ‹membre de la famille› désigne le
+conjoint ou un enfant âgé de moins de 18 ans.
+78
 
-77
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Sécurité sociale
-
-J. Pays-Bas
+M. Lituanie
+Pour déterminer le droit aux prestations en nature en application des dispositions du
+chap. 1 du titre III du règlement, l’expression ‹membre de la famille› désigne le
+conjoint ou un enfant âgé de moins de 18 ans.
+N. Luxembourg
 Sans objet.
-K. Autriche
+O. Hongrie
 Sans objet.
-L. Portugal
+P. Malte
 Sans objet.
-M. Finlande
+Q. Pays-Bas
+Sans objet.
+R. Autriche
+Sans objet.
+S. Pologne
+Sans objet.
+T. Portugal
+Sans objet.
+U. Slovénie
+Sans objet.
+V. Slovaquie
+Pour déterminer le droit aux prestations en nature en application des dispositions du
+chap. 1 du titre III du règlement, l’expression ‹membre de la famille› désigne le
+conjoint et/ou un enfant à charge au sens de la loi sur les allocations familiales et les
+allocations spéciales pour enfants à charge..
+W. Finlande
 Pour déterminer le droit aux prestations en nature en application du chap. 1 du titre
 III du règlement, l’expression «membre de la famille» désigne le conjoint ou un enfant au sens de la loi sur l’assurance maladie.
-N. Suède
+X. Suède
 Pour déterminer le droit aux prestations en nature en application des dispositions du
 chapitre 1er du titre III du règlement, l’expression «membre de la famille» désigne le
 conjoint ou un enfant âgé de moins de 18 ans.
-O. Royaume-Uni
+79
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+Y. Royaume-Uni
 Pour déterminer le droit aux prestations en nature, le terme «membre de la famille»
 désigne:
 1. En ce qui concerne les législations de la Grande-Bretagne et de l’Irlande du
 Nord:
-
-78
-
 1)
 
 le conjoint, à condition que:
@@ -3915,18 +3986,11 @@ a la qualité d’ayant droit aux termes du règlement:
 i) vive avec la personne en question comme mari et femme ou
 ii) contribue à l’entretien de la personne en question,
 et que
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-b)
-
-3)
-
-0.831.109.268.1
-
-la personne en question:
+b) la personne en question:
 i) ne perçoive pas de gains en qualité de travailleur salarié, de travailleur non salarié ou d’ayant droit aux termes du règlement ou
 ii) ne bénéficie pas d’une prestation de sécurité sociale ou d’une pension basée sur sa propre assurance;
+
+3)
 
 tout enfant pour lequel la personne, le travailleur salarié, le travailleur non
 salarié ou une autre personne qui a la qualité d’ayant droit aux termes du règlement bénéficie ou pourrait bénéficier d’une prestation pour enfant.
@@ -3939,13 +4003,13 @@ Pour déterminer le droit aux prestations en nature en application du titre III 
 du règlement, le terme «membre de la famille» désigne le conjoint ainsi que les enfants de moins de 18 ans révolus et ceux de moins de 25 ans révolus qui fréquentent
 une école ou poursuivent des études ou un apprentissage.
 
-79
+80
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Sécurité sociale
-
-Annexe II
+Annexe II8
 (art. 1, points j) et u) du règlement)
 
 I. Régimes spéciaux de travailleurs non salariés exclus du champ
@@ -3953,25 +4017,39 @@ d’application du règlement en vertu de l’art. 1, point j),
 quatrième alinéa
 A. Belgique
 Sans objet.
-B. Danemark
+B. République Tchèque
+C. Danemark
 Sans objet.
-C. Allemagne
+D. Allemagne
 Les institutions d’assurance et de prévoyance (Versicherungs- und Versorgungswerke) pour médecins, dentistes, vétérinaires, pharmaciens, avocats, agents en brevets (Patentanwälte), notaires, vérificateurs économiques (Wirtschaftsprüfer),
 conseilleurs fiscaux, mandataires fiscaux (Steuerbevollmächtigte), pilotes de mer
 (Seelotsen) et architectes, créées en vertu de la législation des Länder et autres institutions d’assurance et de prévoyance, notamment les fonds d’assistance (Fürsorgeeinrichtungen) et le système d’extension de la répartition des honoraires (erweiterte Honorarverteilung).
-D. Espagne
+E. Estonie
+Sans objet.
+F. Grèce
+Sans objet.
+G. Espagne
 1. Les travailleurs exerçant une activité indépendante aux termes de l’art. 10 par. 2
 point c) du texte révisé de la loi générale sur la sécurité sociale (décret-loi royal
 no 1/1994 du 20 juin 1994) de l’art. 3 du décret no 2530/1970 du 20 août 1970 qui
 réglemente le régime spécial des travailleurs indépendants regroupés en collège professionnel et qui optent pour l’affiliation au système de mutuelle mis en place par le
 collège professionnel correspondant, au lieu de s’affilier au régime spécial de sécurité sociale des travailleurs indépendants.
+
+8
+
+Mise à jour selon le prot. du 26 oct. 2004, en vigueur depuis le 1er avril 2006
+(RO 2008 4219).
+
+81
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 2. Les régimes de prévoyance et/ou à caractère d’assistance sociale ou de bienfaisance, gérés par des institutions non soumises à la loi générale de sécurité sociale ou
 à la loi du 6 décembre 1941.
-E. France
+H. France
 1. Travailleurs non salariés non agricoles:
-
-80
-
 a)
 
 les régimes complémentaires d’assurance vieillesse et les régimes
@@ -3983,43 +4061,66 @@ b)
 les prestations supplémentaires visées à l’art. 9 de la loi no 66.509 du
 12 juillet 1966.
 
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
 2. Travailleurs non salariés agricoles:
 les assurances prévues aux art. 1049 et 1234.19 du code rural, respectivement en
 matière de maladie, maternité, vieillesse et en matière d’accidents du travail et de
 maladies professionnelles des travailleurs non salariés agricoles.
-F. Grèce
+I. Irlande
 Sans objet.
-G. Irlande
+J. Italie
 Sans objet.
-H. Italie
+K. Chypre
+1. Le régime de pension pour médecins travaillant en cabinet privé établi par la
+réglementation sur les médecins (pensions et allocations) de 1999 (P.I. 295/99) dans
+le cadre de la loi sur les médecins (associations, discipline et fonds de pension) de
+1967 (loi 16/67), telle que modifiée.
+2. Le régime de pensions pour avocats établi par la réglementation sur les avocats
+(pensions et allocations) de 1966 (P.I. 642/66), telle que modifiée, dans le cadre de
+la loi sur les avocats, Cap. 2, telle que modifiée.
+L. Lettonie
 Sans objet.
-I. Luxembourg
+M. Lituanie
+Sans objet.;
+N. Luxembourg
 Sans objet.
-J. Pays-Bas
+O. Hongrie
 Sans objet.
-K. Autriche
+
+82
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+P. Malte
+Sans objet.
+Q. Pays-Bas
+Sans objet.
+R. Autriche
 Les institutions d’assurance et de prévoyance (Versicherungs- und Versorgungswerke), institutions de prévoyance, notamment les fonds d’assistance (Fürsorgeeinrichtungen) et le système d’extension de la répartition des honoraires (erweiterte
 Honorarverteilung) pour médecins, vétérinaires, avocats, curateurs et ingénieurs civils (Ziviltechniker).
-L. Portugal
+S. Pologne
 Sans objet.
-M. Finlande
+T. Portugal
 Sans objet.
-N. Suède
+U. Slovénie
 Sans objet.
-O. Royaume-Uni
+V. Slovaquie
+Sans objet.
+W. Finlande
+Sans objet.
+X. Suède
+Sans objet.
+Y. Royaume-Uni
 Sans objet.
 Suisse
 Les allocations familiales aux indépendants en application des législations cantonales pertinentes (Grisons, Lucerne et Saint-Gall).
 
-81
+83
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 II. Allocations spéciales de naissance ou d’adoption exclues du champ
 d’application du règlement en vertu de l’art. 1, point u) i)
@@ -4032,13 +4133,19 @@ b)
 
 Prime d’adoption.
 
-B. Danemark
+B. République Tchèque
+Allocation de naissance.
+C. Danemark
 Néant.
-C. Allemagne
+D. Allemagne
 Néant.
-D. Espagne
+E. Estonie
+Allocation de naissance.
+F. Grèce
 Néant.
-E. France
+G. Espagne
+Néant.
+H. France
 a)
 
 Allocation pour jeune enfant servie jusqu’à l’âge de trois mois.
@@ -4047,13 +4154,24 @@ b)
 
 Allocation d’adoption.
 
-F. Grèce
+I. Irlande
 Néant.
-G. Irlande
+J. Italie
 Néant.
-H. Italie
+K. Chypre
 Néant.
-I. Luxembourg
+L. Lettonie
+Allocation de naissance.
+M. Lituanie
+Allocation de naissance.
+
+84
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+N. Luxembourg
 a)
 
 Les allocations prénatales.
@@ -4062,36 +4180,47 @@ b)
 
 Les allocations de naissance.
 
-J. Pays-Bas
+O. Hongrie
+Allocation de maternité.
+P. Malte
 Néant.
-K. Autriche
+Q. Pays-Bas
 Néant.
-L. Portugal
+R. Autriche
 Néant.
-
-82
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
-M. Finlande
+S. Pologne
+Allocation de naissance unique (loi du 29 novembre 1990 relative à l’assistance
+sociale).
+T. Portugal
+Néant.
+U. Slovénie
+Allocation de naissance.
+V. Slovaquie
+Allocation de naissance.
+W. Finlande
 L’allocation globale de maternité ou l’allocation forfaitaire de maternité en application de la loi sur les allocations de maternité.
-N. Suède
+X. Suède
 Néant.
-O. Royaume-Uni
+Y. Royaume-Uni
 Néant.
 Suisse
 Les allocations de naissance et les allocations d’adoption en application des législations cantonales pertinentes sur les prestations familiales (Fribourg, Genève, Jura,
 Lucerne, Neuchâtel, Schaffhouse, Schwyz, Soleure, Uri, Valais, Vaud).
+85
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 III. Prestations spéciales à caractère non contributif au sens de l’art. 4,
 par. 2ter qui ne relèvent pas du champ d’application du règlement
 A. Belgique
 Néant.
-B. Danemark
+B. République tchèque
 Néant.
-C. Allemagne
+C. Danemark
+Néant.
+D. Allemagne
 a)
 
 Les prestations accordées en vertu des législations des Länder en faveur des
@@ -4102,48 +4231,65 @@ b)
 Le supplément social en vertu de la loi concernant l’alignement des pensions
 du 28 juin 1990.
 
-D. Espagne
-Néant.
-E. France
+E. Estonie
 Néant.
 F. Grèce
 Néant.
-G. Irlande
+G. Espagne
 Néant.
-
-83
-
-0.831.109.268.1
-
-Sécurité sociale
-
-H. Italie
+H. France
 Néant.
-I. Luxembourg
+I. Irlande
 Néant.
-J. Pays-Bas
+J. Italie
 Néant.
-K. Autriche
-Les prestations accordées en vertu des législations des Bundesländer en faveur des
-personnes handicapées et des personnes nécessitant des soins.
-L. Portugal
+K. Chypre
 Néant.
-M. Finlande
+L. Lettonie
 Néant.
-N. Suède
+M. Lituanie
 Néant.
-O. Royaume-Uni
-Néant.
-Suisse
-Néant.
-
-84
+86
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Annexe IIbis
+N. Luxembourg
+Néant.
+O. Hongrie
+Néant.
+P. Malte
+Néant.
+Q. Pays-Bas
+Néant.
+R. Autriche
+Les prestations accordées en vertu des législations des Bundesländer en faveur des
+personnes handicapées et des personnes nécessitant des soins.
+S. Pologne
+Néant.
+T. Portugal
+Néant.
+U. Slovénie
+Néant.
+V. Slovaquie
+Néant.
+W. Finlande
+Néant.
+X. Suède
+Néant.
+Y. Royaume-Uni
+Néant.
+Suisse
+Néant.
+
+87
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+Annexe IIbis9
 
 Prestations spéciales à caractère non contributif
 (art. 10bis du règlement)
@@ -4161,7 +4307,9 @@ c)
 
 Les prestations familiales garanties (loi du 20 juillet 1971).
 
-B. Danemark
+B. République Tchèque
+L'allocation sociale (loi sur l’assistance sociale no 117/1995 Sb.).
+C. Danemark
 a)
 
 L’allocation fixe de réadaptation versée au titre de la loi sur l’aide sociale en
@@ -4176,46 +4324,25 @@ c)
 La prestation intérimaire aux chômeurs qui ont été engagés dans un «emploi
 flexible» pendant douze mois (ledighedsydelse) (loi no 455 du 10 juin 1997).
 
-C. Allemagne
+D. Allemagne
 Néant.
-D. Espagne
+E. Estonie
 a)
 
-Les prestations en vertu de la loi sur l’intégration sociale des handicapés (loi
-no 13/82 du 7 avril 1982).
+L’allocation pour adulte handicapé (loi du 27 janvier 1999 sur les prestations
+sociales pour handicapés).
 
 b)
 
-Les prestations en espèces d’assistance aux personnes âgées et aux invalides
-incapables de travailler (décret royal no 2620/81 du 24 juillet 1981).
-
-c)
-
-Les pensions d’invalidité et de retraite et les prestations familiales pour enfants à charge, de type non contributif, visées aux points c) et d) du par. 1 de
-l’art. 38 du texte révisé de la loi générale sur la sécurité sociale, approuvé
-par le décret-loi royal no 1/1994 du 20 juin 1994.
-
-E. France
-a)
-
-L’allocation supplémentaire du Fonds national de solidarité (loi du 30 juin
-1956).
-
-b)
-
-L’allocation aux adultes handicapés (loi du 30 juin 1975).
-
-c)
-
-L’allocation spéciale (loi du 10 juillet 1952).
-
-85
-
-0.831.109.268.1
-
-Sécurité sociale
+L’allocation de chômage (loi du 1er octobre 2000 sur la protection sociale
+des chômeurs).
 
 F. Grèce
+
+9
+
+88
+
 a)
 
 Les prestations spéciales pour les personnes âgées (loi 1296/82).
@@ -4228,6 +4355,13 @@ sous les drapeaux (loi 1483/84 art. 23 par. 1).
 c)
 
 L’allocation pour enfants aux mères non actives dont les maris sont prisonniers (loi 1483/84 art. 23 par. 2).
+
+Mise à jour selon le prot. du 26 oct. 2004, en vigueur depuis le 1er avril 2006
+(RO 2008 4219).
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
 
 d)
 
@@ -4259,10 +4393,38 @@ i)
 
 L’allocation aux aveugles (loi 958/79).
 
-G. Irlande
+G. Espagne
+a)
 
-86
+Les prestations en vertu de la loi sur l’intégration sociale des handicapés (loi
+no 13/82 du 7 avril 1982).
 
+b)
+
+Les prestations en espèces d’assistance aux personnes âgées et aux invalides
+incapables de travailler (décret royal no 2620/81 du 24 juillet 1981).
+
+c)
+
+Les pensions d’invalidité et de retraite et les prestations familiales pour enfants à charge, de type non contributif, visées aux points c) et d) du par. 1 de
+l’art. 38 du texte révisé de la loi générale sur la sécurité sociale, approuvé
+par le décret-loi royal no 1/1994 du 20 juin 1994.
+
+H. France
+a)
+
+L’allocation supplémentaire du Fonds national de solidarité (loi du 30 juin
+1956).
+
+b)
+
+L’allocation aux adultes handicapés (loi du 30 juin 1975).
+
+c)
+
+L’allocation spéciale (loi du 10 juillet 1952).
+
+I. Irlande
 a)
 
 Assistance chômage [Social Welfare (Consolidation) Act 1993, troisième partie, chap. 2].
@@ -4278,6 +4440,12 @@ Pension de veuve (non contributive), pension de veuf (non contributive) et
 pension d’orphelin (non contributive) [Social Welfare (Consolidation) Act
 1993, troisième partie, chapitre 6, tel que modifié par la cinquième partie du
 Social Welfare Act 1997].
+
+89
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 d)
 
@@ -4302,11 +4470,7 @@ h)
 
 L’allocation de mobilité (Health Act 1970, art. 61).
 
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
 i)
-
-0.831.109.268.1
 
 L’allocation de subsistance pour maladies infectieuses (Health Act 1947,
 art. 5 et art. 44 par. 5).
@@ -4323,7 +4487,7 @@ l)
 
 L’allocation de rééducation pour handicapés (Health Act 1970, art. 68, 69 et 72).
 
-H. Italie
+J. Italie
 a)
 
 Les pensions sociales aux ressortissants sans ressources (loi no 153 du
@@ -4362,7 +4526,51 @@ h)
 
 Allocation sociale (loi no 335 du 8 août 1995).
 
-I. Luxembourg
+K. Chypre
+
+90
+
+a)
+
+La pension sociale (loi sur la pension sociale de 1995 (loi 25(I)/95), telle que
+modifiée).
+
+b)
+
+L’allocation pour handicapés moteurs graves (décisions du Conseil des ministres no 38.210 du 16 octobre 1992, no 41.370 du 1er août 1994, no 46.183
+du 11 juin 1997 et no 53.675 du 16 mai 2001).
+
+c)
+
+L’allocation spéciale pour aveugles (loi de 1996 sur les allocations spéciales
+(loi 77(I)/96), telle que modifiée).
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+L. Lettonie
+a)
+
+L’allocation de sécurité sociale (loi sur l’assistance sociale du 26 octobre
+1995).
+
+b)
+
+L’indemnité pour frais de transport des personnes handicapées à mobilité
+réduite (loi sur l’assistance sociale du 26 octobre 1995).
+
+M. Lituanie
+a)
+
+La pension sociale (loi de 1994 sur les pensions sociales).
+
+b)
+
+L’indemnité spéciale de transport pour les handicapés ayant des problèmes
+de mobilité (loi de 2000 sur les indemnités de transport, art. 7).
+
+N. Luxembourg
 a)
 
 L’allocation spéciale pour les personnes gravement handicapées (loi du
@@ -4372,9 +4580,34 @@ b)
 
 L’allocation de maternité (loi du 30 avril 1980).
 
-J. Pays-Bas
+O. Hongrie
+a)
+
+La rente d’invalidité (décret no 83/1987 [XII 27] du Conseil des ministres
+sur la rente d’invalidité).
+
+b)
+
+La pension de vieillesse non contributive (loi III de 1993 sur l’administration
+sociale et les prestations sociales).
+
+c)
+
+L’allocation de transport (décret du gouvernement no 164/1995 [XII 27] sur
+les allocations de transport pour personnes gravement handicapées).
+
+P. Malte
+a)
+
+L’allocation supplémentaire (section 73 de la loi de 1987 sur la sécurité sociale).
+
+b)
+
+La pension de vieillesse (loi sur la sécurité sociale [Cap. 318] de 1987).
+
+Q. Pays-Bas
 Prestations au titre d’incapacité pour les jeunes handicapés (loi du 24 avril 1997).
-K. Autriche
+R. Autriche
 a)
 
 Le supplément compensatoire (loi fédérale du 9 septembre 1955 concernant
@@ -4387,13 +4620,15 @@ b)
 L’allocation de soins (Pflegegeld) au titre de la loi fédérale autrichienne sur
 l’allocation de soins (Bundespflegegeldgesetz), à l’exception de l’allocation
 de soins accordée par des compagnies d’assurance accident pour une infirmité causée par un accident du travail ou une maladie professionnelle.
-87
+91
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-L. Portugal
+S. Pologne
+La pension sociale (loi du 29 novembre 1990 sur l’assistance sociale).
+T. Portugal
 a)
 
 L’allocation familiale non contributive pour les enfants et les jeunes et sa
@@ -4426,7 +4661,25 @@ f)
 la pension de veuvage non contributive (décret réglementaire no 52/81 du
 11 novembre 1981).
 
-M. Finlande
+U. Slovénie
+a)
+
+La pension de l’Etat (loi du 23 décembre 1999 sur les pensions et l’assurance-invalidité).
+
+b)
+
+Le soutien des revenus pour les retraités (loi du 23 décembre 1999 sur les
+pensions et l’assurance-invalidité).
+
+c)
+
+L’allocation de subsistance (loi du 23 décembre 1999 sur les pensions et
+l’assurance-invalidité).
+
+V. Slovaquie
+L’ajustement des pensions qui constituent l’unique source de revenus (loi no
+100/1988 Zb.).
+W. Finlande
 a)
 
 L’allocation de soins pour enfants (loi sur l’allocation de soins pour enfants,
@@ -4445,10 +4698,15 @@ d)
 
 Allocation pour l’emploi (loi sur l’allocation pour l’emploi 1542/93).
 
-N. Suède
+X. Suède
 a)
+92
 
 L’allocation-logement versée aux retraités (loi 1994: 308).
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
 
 b)
 
@@ -4460,10 +4718,7 @@ c)
 L’allocation de soins pour enfants handicapés (loi 1962: 381, rééditée 1982:
 120).
 
-O. Royaume-Uni
-
-88
-
+Y. Royaume-Uni
 a)
 
 ...
@@ -4478,10 +4733,6 @@ c)
 
 Le crédit d’impôt pour les familles laborieuses (loi de 1992 sur les cotisations et prestations de sécurité sociale, art. 123(1)(b), loi de 1992 sur les cotisations et prestations de sécurité sociale [Irlande du Nord], art. 122(1)(b),
 et loi de 1999 sur les crédits d’impôt).
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
 
 d)
 
@@ -4515,35 +4766,50 @@ Act 1995, 28 juin 1995, Sections I, (2) (d) (ii) et 3, et Jobseekers [Northern
 Ireland] Order 1995, 18 octobre 1995, art. 3 (2) (d) (ii) et 5).
 
 Suisse
-
-6
-7
-
 a)
 
-Les prestations complémentaires (loi fédérale sur les prestations complémentaires du 19 mars 19656) et les prestations similaires prévues par les
+Les prestations complémentaires (loi fédérale sur les prestations complémentaires du 19 mars 196510) et les prestations similaires prévues par les
 législations cantonales.
+
+a1) L’allocation pour impotent [loi fédérale du 19 juin 1959 sur l’assurance invalidité (LAI)11 et loi fédérale du 20 décembre 1946 sur l’assurance vieil-
+
+10
+11
+
+RS 831.30
+RS 831.20
+
+93
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+lesse et survivants (LAVS)12 dans leurs versions révisées du 8 octobre
+1999].
+
+12
+
+94
 
 b)
 
 Les rentes pour cas pénibles de l’assurance-invalidité (art. 28, par. 1bis de la
-loi fédérale sur l’assurance-invalidité du 19 juin 19597 dans sa version révisée du 7 octobre 1994).
+loi fédérale du 19 juin 1959 sur l’assurance-invalidité dans sa version révisée
+du 7 octobre 1994).
 
 c)
 
 Les prestations non contributives de type mixte en cas de chômage, prévues
 par les législations cantonales.
 
-RS 831.30
-RS 831.20
+RS 831.10
 
-89
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Sécurité sociale
-
-Annexe III
+Annexe III13
 
 Dispositions de conventions de sécurité sociale qui restent
 applicables nonobstant l’art. 6 du règlement – dispositions de
@@ -4561,11 +4827,16 @@ certaines dispositions sont mentionnées à la présente annexe est maintenue en
 concerne lesdites dispositions.
 
 A. Dispositions de conventions de sécurité sociale qui restent
-applicables nonobstant l’art. 6 du règlement (art. 7, par. 2, point c)
-du règlement)
-1. Belgique – Danemark
+applicables nonobstant l’art. 6 du règlement (art. 7, par. 2, point c), et
+art. 3, par. 3, du règlement)
+1. Belgique – République Tchèque
+Pas de convention.
+2. Belgique – Danemark
 Sans objet.
-2. Belgique – Allemagne
+3. Belgique – Allemagne
+
+13
+
 a)
 
 Les art. 3 et 4 du protocole final du 7 décembre 1957 à la convention générale de la même date, dans la rédaction qui figure au protocole complémentaire du 10 novembre 1960.
@@ -4577,16 +4848,22 @@ de la même date, dans la rédaction qui figure au protocole complémentaire
 du 10 novembre 1960 (paiement des pensions et rentes dues pour la période
 antérieure à l’entrée en vigueur de la convention).
 
-3. Belgique – Espagne
-Néant.
+Mise à jour selon le prot. du 26 oct. 2004, en vigueur depuis le 1er avril 2006
+(RO 2008 4219).
 
-90
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+95
 
 0.831.109.268.1
 
-4. Belgique – France
+Assurance-vieillesse et survivants, assurance-invalidité
+
+4. Belgique - Estonie
+Pas de convention.
+5. Belgique – Grèce
+Art. 15, par. 2, art. 35, par. 2 et art. 37 de la convention générale du 1er avril 1958.
+6. Belgique – Espagne
+Néant.
+7. Belgique – France
 a)
 
 Les art. 13, 16 et 23 de l’accord complémentaire du 17 janvier 1948 à la
@@ -4601,17 +4878,31 @@ c)
 
 L’échange de lettres du 29 juillet 1953 relatif à l’allocation aux vieux travailleurs salariés.
 
-5. Belgique – Grèce
-Art. 15, par. 2, art. 35, par. 2 et art. 37 de la convention générale du 1er avril 1958.
-6. Belgique – Irlande
+8. Belgique – Irlande
 Sans objet.
-7. Belgique – Italie
+9. Belgique – Italie
 L’art. 29 de la convention du 30 avril 1948.
-8. Belgique – Luxembourg
+10. Belgique - Chypre
+Pas de convention.
+11. Belgique - Lettonie
+Pas de convention.
+12. Belgique - Lituanie
+Pas de convention.
+13. Belgique – Luxembourg
 Art. 2 et 4 de l’accord du 27 octobre 1971 (sécurité sociale d’outre-mer).
-9. Belgique – Pays-Bas
+14. Belgique - Hongrie
+Pas de convention.
+15. Belgique - Malte
+Pas de convention.
+16. Belgique – Pays-Bas
 Art. 2 et 4 de l’accord du 4 février 1969 (activité professionnelle outre-mer).
-10. Belgique – Autriche
+96
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+17. Belgique - Autriche
 a)
 
 L’art. 4 de la convention de sécurité sociale du 4 avril 1977 en ce qui concerne les personnes résidant dans un Etat tiers.
@@ -4620,33 +4911,91 @@ b)
 
 Le point III du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-11. Belgique – Portugal
+18. Belgique - Pologne
+Néant.
+19. Belgique – Portugal
 Art. 1 et 5 de la convention du 13 janvier 1965 (sécurité sociale des employés du
 Congo belge et du Ruanda-Urundi), dans la rédaction qui figure à l’accord conclu
 par échange de lettres datées du 18 juin 1982.
-12. Belgique – Finlande
-Sans objet.
-13. Belgique – Suède
-Sans objet.
-14. Belgique – Royaume-Uni
+20. Belgique - Slovénie
 Néant.
-91
+21. Belgique - Slovaquie
+Pas de convention.
+22. Belgique – Finlande
+Sans objet.
+23. Belgique – Suède
+Sans objet.
+24. Belgique – Royaume-Uni
+Néant.
+25. République Tchèque – Danemark
+Pas de convention.
+26. République Tchèque – Allemagne
+Pas de convention.
+27. République Tchèque – Estonie
+Pas de convention.
+28. République Tchèque – Grèce
+Néant.
+29. République Tchèque – Espagne
+Néant.
+97
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
+30. République Tchèque – France
+Néant.
+31. République Tchèque – Irlande
+Pas de convention.
+32. République Tchèque – Italie
+Pas de convention.
+33. République Tchèque – Chypre
+Néant.
+34. République Tchèque – Lettonie
+Pas de convention.
+35. République Tchèque – Lituanie
+Néant.
+36. République Tchèque – Luxembourg
+Néant.
+37. République Tchèque – Hongrie
+Néant.
+38. République Tchèque – Malte
+Pas de convention.
+39. République Tchèque – Pays-Bas
+Pas de convention.
+40. République Tchèque – Autriche
+L’art. 32, par. 3, de la Convention sur la sécurité sociale du 20 juillet 1999.
+41. République Tchèque – Pologne
+Néant.
+42. République Tchèque – Portugal
+Pas de convention.
+43. République Tchèque – Slovénie
+Néant.
+44. République Tchèque – Slovaquie
+L’art. 20 de la Convention sur la sécurité sociale du 29 octobre 1992.
+98
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+45. République Tchèque – Finlande
+Pas de convention.
+46. République Tchèque – Suède
+Pas de convention.
+47. République Tchèque – Royaume-Uni
+Néant.
 Belgique – Suisse
 a)
 
-L’art. 3, par. 1 de la convention de sécurité sociale du 24 septembre 19758
+L’art. 3, par. 1 de la convention de sécurité sociale du 24 septembre 197514
 en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
 
 b)
 
 Le point 4 du protocole final de ladite convention en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
 
-15. Danemark – Allemagne
+48. Danemark – Allemagne
 a)
 
 Le point 15 du protocole final à la convention sur les assurances sociales du
@@ -4656,21 +5005,43 @@ b)
 
 L’accord complémentaire du 14 août 1953 à la convention précitée.
 
-16. Danemark – Espagne
+49. Danemark - Estonie
+Pas de convention.
+50. Danemark – Grèce
 Sans objet.
-17. Danemark – France
+51. Danemark – Espagne
 Sans objet.
-18. Danemark – Grèce
+52. Danemark – France
 Sans objet.
-19. Danemark – Irlande
+53. Danemark – Irlande
 Sans objet.
-20. Danemark – Italie
+54. Danemark – Italie
 Sans objet.
-21. Danemark – Luxembourg
+55. Danemark - Chypre
+Pas de convention.
+14
+
+RS 0.831.109.172.1
+
+99
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+56. Danemark - Lettonie
+Pas de convention.
+57. Danemark - Lituanie
+Pas de convention.
+58. Danemark – Luxembourg
 Sans objet.
-22. Danemark – Pays-Bas
+59. Danemark – Hongrie
+Pas de convention.
+60. Danemark – Malte
+Pas de convention.
+61. Danemark – Pays-Bas
 Sans objet.
-23. Danemark – Autriche
+62. Danemark – Autriche
 a)
 
 L’art. 4 de la convention de sécurité sociale du 16 juin 1987 en ce qui concerne les personnes résidant dans un Etat tiers.
@@ -4679,33 +5050,54 @@ b)
 
 Le point I du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-24. Danemark – Portugal
+63. Danemark - Pologne
+Pas de convention.
+64. Danemark – Portugal
 Sans objet.
-
-8
-
-92
-
-RS 0.831.109.172.1
+65. Danemark - Slovénie
+Néant.
+66. Danemark - Slovaquie
+Pas de convention.
+67. Danemark – Finlande
+L’art. 10 de la convention nordique de sécurité sociale du 15 juin 1992.
+68. Danemark – Suède
+L’art. 10 de la convention nordique de sécurité sociale du 15 juin 1992.
+69. Danemark – Royaume-Uni
+Sans objet.
+100
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-25. Danemark – Finlande
-L’art. 10 de la convention nordique de sécurité sociale du 15 juin 1992.
-26. Danemark – Suède
-L’art. 10 de la convention nordique de sécurité sociale du 15 juin 1992.
-27. Danemark – Royaume-Uni
-Sans objet.
+70. Allemagne - Estonie
+Pas de convention.
 Danemark – Suisse
-L’art. 6 de la convention de sécurité sociale du 5 janvier 19839 modifiée par les
+L’art. 6 de la convention de sécurité sociale du 5 janvier 198315 modifiée par les
 conventions complémentaires no 1 du 18 septembre 1985 et no 2 du 11 avril 1996, en
 ce qui concerne le paiement de prestations en espèces à des personnes résidant dans
 un Etat tiers.
-28. Allemagne – Espagne
+71. Allemagne – Grèce
+a)
+
+L’art. 5, par. 2 de la convention générale du 25 avril 1961.
+
+b)
+
+Art. 8, par. 1, par. 2, point b) et par. 3, art. 9 à 11 et chap. I et IV, pour autant
+qu’ils concernent ces articles, de la convention sur l’assurance chômage du
+31 mai 1961, ainsi que la note au procès-verbal du 14 juin 1980.
+
+c)
+
+Protocole du 7 octobre 1991, en liaison avec la convention du 6 juillet 1984
+conclue entre le gouvernement de la République démocratique allemande et
+la République hellénique concernant le règlement de certains problèmes de
+pension.
+
+72. Allemagne – Espagne
 L’art. 4, par. 1 et art. 45, par. 2 de la convention sur la sécurité sociale du 4 décembre 1973.
-29. Allemagne – France
+73. Allemagne – France
 a)
 
 Art. 11, par. 1, art. 16, al. 2 et art. 19 de la convention générale du 10 juillet
@@ -4735,37 +5127,20 @@ f)
 Les titres II, III et IV de l’accord du 20 décembre 1963 (sécurité sociale du
 Land de Sarre).
 
-30. Allemagne – Grèce
+74. Allemagne – Irlande
+Sans objet.
 
-9
-
-a)
-
-L’art. 5, par. 2 de la convention générale du 25 avril 1961.
-
-b)
-
-Art. 8, par. 1, par. 2, point b) et par. 3, art. 9 à 11 et chap. I et IV, pour autant
-qu’ils concernent ces articles, de la convention sur l’assurance chômage du
-31 mai 1961, ainsi que la note au procès-verbal du 14 juin 1980.
+15
 
 RS 0.831.109.314.1
 
-93
+101
 
 0.831.109.268.1
-c)
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-Protocole du 7 octobre 1991, en liaison avec la convention du 6 juillet 1984
-conclue entre le gouvernement de la République démocratique allemande et
-la République hellénique concernant le règlement de certains problèmes de
-pension.
-
-31. Allemagne – Irlande
-Sans objet.
-32. Allemagne – Italie
+75. Allemagne – Italie
 a)
 
 Art. 3, par. 2, art. 23, par. 2, art. 26 et art. 36, par. 3 de la convention du
@@ -4777,9 +5152,26 @@ L’accord complémentaire du 12 mai 1953 à la convention du 5 mai 1953
 (paiement des pensions et rentes dues pour la période antérieure à l’entrée en
 vigueur de la convention).
 
-33. Allemagne – Luxembourg
+76. Allemagne - Chypre
+Pas de convention.
+77. Allemagne - Lettonie
+Pas de convention.
+78. Allemagne - Lituanie
+Pas de convention.
+79. Allemagne – Luxembourg
 Les art. 4, 5, 6 et 7 du traité du 11 juillet 1959 (Ausgleichsvertrag).
-34. Allemagne – Pays-Bas
+80. Allemagne - Hongrie
+a)
+
+art. 27, par. 3, et art. 40, par. 1, point b), de la Convention sur la sécurité sociale du 2 mai 1998.
+
+b)
+
+Point 16 du protocole final de ladite convention.
+
+81. Allemagne - Malte
+Pas de convention.
+82. Allemagne – Pays-Bas
 a)
 
 L’art. 3, par. 2 de la convention du 29 mars 1951.
@@ -4790,10 +5182,7 @@ Les art. 2 et 3 de l’accord complémentaire no 4 du 21 décembre 1956 à la
 convention du 29 mars 1951 (règlement des droits acquis dans le régime allemand d’assurance sociale par les travailleurs néerlandais entre le 13 mai
 1940 et le 1er septembre 1945).
 
-35. Allemagne – Autriche
-
-94
-
+83. Allemagne – Autriche
 a)
 
 L’art. 41 de la convention de sécurité sociale du 22 décembre 1966 modifiée
@@ -4814,6 +5203,12 @@ d)
 Le point 3 g) du protocole final à ladite convention en ce qui concerne les
 personnes résidant dans un Etat tiers.
 
+102
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
 e)
 
 L’art. 4 par. 1 de la convention, en ce qui concerne la législation allemande,
@@ -4822,16 +5217,8 @@ du territoire de la République fédérale d’Allemagne ainsi que les périodes
 d’assurance accomplies hors de ce territoire ne donnent pas droit à prestations ou n’y donnent droit qu’à certaines conditions, lorsque les bénéficiaires
 de ces prestations ne résident pas sur le territoire de la République fédérale
 d’Allemagne, dans les cas suivants:
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
-i)
-ii)
-
-la prestation est déjà allouée ou exigible au 1er janvier 1994;
-le bénéficiaire a établi sa résidence habituelle en Autriche avant le
+i) la prestation est déjà allouée ou exigible au 1er janvier 1994;
+ii) le bénéficiaire a établi sa résidence habituelle en Autriche avant le
 1er janvier 1994 et le versement des pensions dues au titre de l’assurance pension et accidents commence avant le 31 décembre 1994;
 ceci vaut également pour les périodes de perception d’une autre pension, y
 compris une pension de survivant, remplaçant la première, lorsque les périodes de perception se suivent sans interruption.
@@ -4857,11 +5244,39 @@ i)
 
 Le point 10 du protocole final à ladite convention.
 
-36. Allemagne – Portugal
+84. Allemagne – Pologne
+a)
+
+Convention du 9 octobre 1975 sur les allocations de vieillesse et la réparation des accidents du travail, dans les conditions et selon les modalités définies par l’art. 27, par. 2 à 4, de la Convention sur la sécurité sociale du 8 décembre 1990.
+
+b)
+
+L’art. 11, par. 3, l’art. 19, par. 4, l’art. 27, par. 5, et l’art. 28, par. 2, de la
+Convention sur la sécurité sociale du 8 décembre 1990.;
+
+85. Allemagne – Portugal
 L’art. 5, par. 2 de la convention du 6 novembre 1964.
-37. Allemagne – Finlande
+86. Allemagne – Slovénie
+a)
+
+L’art. 42 de la Convention sur la sécurité sociale du 24 septembre 1997.
+
+b)
+
+Le point 15 du protocole final de ladite convention.
+
+87. Allemagne - Slovaquie
+Pas de convention.
+
+103
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+88. Allemagne – Finlande
 L’art. 4 de l’accord sur la sécurité sociale du 28 avril 1997.
-38. Allemagne – Suède
+89. Allemagne – Suède
 a)
 
 L’art. 4, par. 2 de la convention de sécurité sociale du 27 février 1976.
@@ -4870,7 +5285,7 @@ b)
 
 Le point 8 a) du protocole final à ladite convention.
 
-39. Allemagne – Royaume-Uni
+90. Allemagne – Royaume-Uni
 a)
 
 Art. 3, par. 1 et 6 et art. 7, par. 2 à 6 de la convention sur la sécurité sociale
@@ -4886,16 +5301,59 @@ c)
 Art. 2, par. 5 et art. 5, par. 2 à 6 de la convention sur l’assurance chômage du
 20 avril 1960.
 
-95
+91. Estonie - Grèce
+Pas de convention.
+92. Estonie - Espagne
+Pas de convention.
+93. Estonie – France
+Pas de convention.
+94. Estonie – Irlande
+Pas de convention.
+95. Estonie – Italie
+Pas de convention.
+96. Estonie – Chypre
+Pas de convention.
+97. Estonie – Lettonie
+Néant.
+98. Estonie – Lituanie
+Néant.
+99. Estonie – Luxembourg
+Pas de convention.
+
+104
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Sécurité sociale
-
+100. Estonie – Hongrie
+Pas de convention.
+101. Estonie – Malte
+Pas de convention.
+102. Estonie – Pays-Bas
+Pas de convention.
+103. Estonie – Autriche
+Pas de convention.
+104. Estonie – Pologne
+Pas de convention.
+105. Estonie – Portugal
+Pas de convention.
+106. Estonie – Slovénie
+Pas de convention.
+107. Estonie – Slovaquie
+Pas de convention.
+108. Estonie – Finlande
+Néant.
+109. Estonie – Suède
+Néant.
+110. Estonie – Royaume-Uni
+Pas de convention.
 Allemagne – Suisse
 a)
 
-En ce qui concerne la convention de sécurité sociale du 25 février 196410
+16
+
+En ce qui concerne la convention de sécurité sociale du 25 février 196416
 modifiée par les conventions complémentaires no 1 du 9 septembre 1975 et
 no 2 du 2 mars 1989
 i) l’art. 4, par. 2, en ce qui concerne le paiement de prestations en espèces
@@ -4903,143 +5361,55 @@ i) l’art. 4, par. 2, en ce qui concerne le paiement de prestations en espèces
 ii) le point 9b, par. 1, points 2 à 4 du protocole final;
 iii) le point 9e, par. 1, let. b, phrases 1, 2 et 4 du protocole final.
 
+RS 0.831.109.136.1
+
+105
+
+0.831.109.268.1
 b)
 
-En ce qui concerne l’accord d’assurance-chômage du 20 octobre 198211,
+Assurance-vieillesse et survivants, assurance-invalidité
+
+En ce qui concerne l’accord d’assurance-chômage du 20 octobre 198217,
 modifié par le protocole additionnel du 22 décembre 1992,
 i) l’art. 7, par. 1;
 ii) l’art. 8, par. 5. L’Allemagne (commune de Büsingen) participe, à hauteur du montant de la contribution cantonale selon le droit suisse, au
 coût des places effectives de mesures relatives au marché du travail occupées par des travailleurs soumis à cette disposition.
 
-40. Espagne – France
+111. Espagne – Grèce
+Sans objet.
+112. France – Grèce
+Art. 16 quatrième alinéa et art. 30 de la convention générale du 19 avril 1958.
+113. Grèce – Irlande
+Sans objet.
+114. Grèce – Italie
+Sans objet.
+115. Grèce – Chypre
 Néant.
-41. Espagne – Grèce
+116. Grèce – Lettonie
+Pas de convention.
+117. Grèce – Lituanie
+Pas de convention.»;
+118. Grèce – Luxembourg
 Sans objet.
-42. Espagne – Irlande
-Sans objet.
-43. Espagne – Italie
-Art. 5, art. 18, par. 1, point c) et art. 23 de la convention sur la sécurité sociale du
-30 octobre 1979.
-44. Espagne – Luxembourg
-a)
+119. Grèce – Hongrie
+Pas de convention.
+120. Grèce – Malte
+Pas de convention.»;
+121. Grèce – Pays-Bas
+L’art. 4, par. 2 de la convention générale du 13 septembre 1966.
 
-L’art. 5, par. 2 de la convention du 8 mai 1969.
+17
 
-b)
+106
 
-L’art. 1 de l’arrangement administratif du 27 juin 1975 pour l’application de
-la convention du 8 mai 1969 aux travailleurs indépendants.
-
-45. Espagne – Pays-Bas
-L’art. 23, par. 2 de la convention sur la sécurité sociale du 5 février 1974.
-
-10
-11
-
-96
-
-RS 0.831.109.136.1
 RS 0.837.913.6
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-46. Espagne – Autriche
-a)
-
-L’art. 4 de la convention de sécurité sociale du 6 novembre 1981 en ce qui
-concerne les personnes résidant dans un Etat tiers.
-
-b)
-
-Le point II du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
-
-47. Espagne – Portugal
-Art. 4, par. 2, art. 16, par. 2 et art. 22 de la convention générale du 11 juin 1969.
-48. Espagne – Finlande
-L’art. 5, par. 2 de la convention de sécurité sociale du 19 décembre 1985.
-49. Espagne – Suède
-L’art. 5, par. 2 et l’art. 16 de la convention de sécurité sociale du 4 février 1983.
-50. Espagne – Royaume-Uni
-Néant.
-Espagne – Suisse
-a)
-
-L’art. 2 de la convention de sécurité sociale du 13 octobre 196912 modifiée
-par la convention complémentaire du 11 juin 1982, en ce qui concerne le
-paiement de prestations en espèces à des personnes résidant dans un Etat
-tiers.
-
-b)
-
-Le point 17 du protocole final à ladite convention; les personnes assurées
-dans l’assurance espagnole en application de cette disposition sont exemptées de l’affiliation à l’assurance-maladie suisse.
-
-51. France – Grèce
-Art. 16 quatrième alinéa et art. 30 de la convention générale du 19 avril 1958.
-52. France – Irlande
-Sans objet.
-53. France – Italie
-a)
-
-Les art. 20 et 24 de la convention générale du 31 mars 1948.
-
-b)
-
-L’échange de lettres du 3 mars 1956 (prestations de maladie aux travailleurs
-saisonniers dans les professions agricoles).
-
-54. France – Luxembourg
-Les art. 11 et 14 de l’accord complémentaire du 12 novembre 1949 à la convention
-générale de la même date (travailleurs des mines et établissements assimilés).
-12
-
-RS 0.831.109.332.2
-
-97
-
-0.831.109.268.1
-
-Sécurité sociale
-
-55. France – Pays-Bas
-L’art. 11 de l’accord complémentaire du 1er juin 1954 à la convention générale du
-7 janvier 1950 (travailleurs des mines et établissements assimilés).
-56. France – Autriche
-Néant.
-57. France – Portugal
-Néant.
-58. France – Finlande
-Néant.
-59. France – Suède
-Néant.
-60. France – Royaume-Uni
-L’échange de notes des 27 et 30 juillet 1970 relatif à la situation au regard de la sécurité sociale des professeurs du Royaume-Uni exerçant temporairement leur activité en France dans le cadre de la convention culturelle du 2 mars 1948.
-France – Suisse
-L’art. 3, par. 1 de la convention de sécurité sociale du 3 juillet 197513 en ce qui
-concerne le paiement de prestations en espèces à des personnes résidant dans un Etat
-tiers.
-61. Grèce – Irlande
-Sans objet.
-62. Grèce – Italie
-Sans objet.
-63. Grèce – Luxembourg
-Sans objet.
-64. Grèce – Pays-Bas
-L’art. 4, par. 2 de la convention générale du 13 septembre 1966.
-
-13
-
-98
-
-RS 0.831.109.349.1
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
-65. Grèce – Autriche
+122. Grèce – Autriche
 a)
 
 L’art. 4 de la convention de sécurité sociale du 14 décembre 1979 modifié
@@ -5050,49 +5420,228 @@ b)
 
 Le point II du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-66. Grèce – Portugal
+123. Grèce – Pologne
+Néant.
+124. Grèce – Portugal
 Sans objet.
-67. Grèce – Finlande
+125. Grèce – Slovénie
+Pas de convention.
+126. Grèce – Slovaquie
+Néant.
+127. Grèce – Finlande
 L’art. 5, par. 2 et l’art. 21 de la convention de sécurité sociale du 11 mars 1988.
-68. Grèce – Suède
+128. Grèce – Suède
 L’art. 5, par. 2 et l’art. 23 de la convention de sécurité sociale du 5 mai 1978 modifiée par la convention complémentaire du 14 septembre 1984.
-69. Grèce – Royaume-Uni
+129. Grèce – Royaume-Uni
 Sans objet.
 Grèce – Suisse
-L’art. 4 de la convention de sécurité sociale du 1er juin 197314 en ce qui concerne le
+L’art. 4 de la convention de sécurité sociale du 1er juin 197318 en ce qui concerne le
 paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
-70. Irlande – Italie
-Sans objet.
-71. Irlande – Luxembourg
-Sans objet.
-72. Irlande – Pays-Bas
-Sans objet.
-73. Irlande – Autriche
-L’art. 4 de la convention de sécurité sociale du 30 septembre 1988 en ce qui concerne les personnes résidant dans un Etat tiers.
-74. Irlande – Portugal
+130. Espagne – France
+Néant.
+131. Espagne – Irlande
 Sans objet.
 
-14
+18
 
 RS 0.831.109.372.1
 
-99
+107
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-75. Irlande – Finlande
+132. Espagne – Italie
+Art. 5, art. 18, par. 1, point c) et art. 23 de la convention sur la sécurité sociale du
+30 octobre 1979.
+133. Espagne - Chypre
+Pas de convention.
+134. Espagne – Lettonie
+Pas de convention.
+135. Espagne – Lituanie
+Pas de convention.
+136. Espagne – Luxembourg
+a)
+
+L’art. 5, par. 2 de la convention du 8 mai 1969.
+
+b)
+
+L’art. 1 de l’arrangement administratif du 27 juin 1975 pour l’application de
+la convention du 8 mai 1969 aux travailleurs indépendants.
+
+137. Espagne – Hongrie
+Pas de convention.
+138. Espagne – Malte
+Pas de convention.
+139. Espagne – Pays-Bas
+L’art. 23, par. 2 de la convention sur la sécurité sociale du 5 février 1974.
+140. Espagne – Autriche
+a)
+
+L’art. 4 de la convention de sécurité sociale du 6 novembre 1981 en ce qui
+concerne les personnes résidant dans un Etat tiers.
+
+b)
+
+Le point II du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
+
+141. Espagne - Pologne
+Néant.
+142. Espagne – Portugal
+Art. 4, par. 2, art. 16, par. 2 et art. 22 de la convention générale du 11 juin 1969.
+143. Espagne - Slovénie
+Pas de convention.
+144. Espagne - Slovaquie
+Pas de convention.
+108
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+145. Espagne – Finlande
+L’art. 5, par. 2 de la convention de sécurité sociale du 19 décembre 1985.
+146. Espagne – Suède
+L’art. 5, par. 2 et l’art. 16 de la convention de sécurité sociale du 4 février 1983.
+147. Espagne – Royaume-Uni
+Néant.
+Espagne – Suisse
+a)
+
+L’art. 2 de la convention de sécurité sociale du 13 octobre 196919 modifiée
+par la convention complémentaire du 11 juin 1982, en ce qui concerne le
+paiement de prestations en espèces à des personnes résidant dans un Etat
+tiers.
+
+b)
+
+Le point 17 du protocole final à ladite convention; les personnes assurées
+dans l’assurance espagnole en application de cette disposition sont exemptées de l’affiliation à l’assurance-maladie suisse.
+
+148. France – Irlande
 Sans objet.
-76. Irlande – Suède
+149. France – Italie
+a)
+
+Les art. 20 et 24 de la convention générale du 31 mars 1948.
+
+b)
+
+L’échange de lettres du 3 mars 1956 (prestations de maladie aux travailleurs
+saisonniers dans les professions agricoles).
+
+150. France – Chypre
+Pas de convention.
+151. France – Lettonie
+Pas de convention.
+152. France – Lituanie
+Pas de convention.
+153. France – Luxembourg
+Les art. 11 et 14 de l’accord complémentaire du 12 novembre 1949 à la convention
+générale de la même date (travailleurs des mines et établissements assimilés).
+154. France – Hongrie
+Pas de convention.
+19
+
+RS 0.831.109.332.2
+
+109
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+155. France – Malte
+Pas de convention.
+156. France – Pays-Bas
+L’art. 11 de l’accord complémentaire du 1er juin 1954 à la convention générale du
+7 janvier 1950 (travailleurs des mines et établissements assimilés).
+157. France – Autriche
+Néant.
+158. France – Pologne
+Néant.
+159. France – Portugal
+Néant.
+160. France – Slovénie
+Néant.
+161. France – Slovaquie
+Néant.
+162. France – Finlande
+Néant.
+163. France – Suède
+Néant.
+164. France – Royaume-Uni
+L’échange de notes des 27 et 30 juillet 1970 relatif à la situation au regard de la sécurité sociale des professeurs du Royaume-Uni exerçant temporairement leur activité en France dans le cadre de la convention culturelle du 2 mars 1948.
+France – Suisse
+L’art. 3, par. 1 de la convention de sécurité sociale du 3 juillet 197520 en ce qui
+concerne le paiement de prestations en espèces à des personnes résidant dans un Etat
+tiers.
+165. Irlande – Italie
 Sans objet.
-77. Irlande – Royaume-Uni
+166. Irlande – Chypre
+Pas de convention.
+20
+
+110
+
+RS 0.831.109.349.1
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+167. Irlande – Lettonie
+Pas de convention.
+168. Irlande – Lituanie
+Pas de convention.
+169. Irlande – Luxembourg
+Sans objet.
+170. Irlande – Hongrie
+Pas de convention.
+171. Irlande – Malte
+Pas de convention.
+172. Irlande – Pays-Bas
+Sans objet.
+173. Irlande – Autriche
+L’art. 4 de la convention de sécurité sociale du 30 septembre 1988 en ce qui concerne les personnes résidant dans un Etat tiers.
+174. Irlande – Pologne
+Pas de convention.
+175. Irlande – Portugal
+Sans objet.
+176. Irlande – Slovénie
+Pas de convention.
+177. Irlande – Slovaquie
+Pas de convention.
+178. Irlande – Finlande
+Sans objet.
+179. Irlande – Suède
+Sans objet.
+180. Irlande – Royaume-Uni
 L’art. 8 de l’accord du 14 septembre 1971 sur la sécurité sociale.
-78. Italie – Luxembourg
+
+111
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+181. Italie – Chypre
+Pas de convention.
+182. Italie – Lettonie
+Pas de convention.
+183. Italie – Lituanie
+Pas de convention.
+184. Italie – Luxembourg
 Art. 18, par. 2 et art. 24 de la convention générale du 29 mai 1951.
-79. Italie – Pays-Bas
+185. Italie – Hongrie
+Pas de convention.
+186. Italie - Malte
+Pas de convention.
+187. Italie – Pays-Bas
 L’art. 21, par. 2 de la convention générale du 28 octobre 1952.
-80. Italie – Autriche
+188. Italie – Autriche
 a)
 
 L’art. 5, par. 3 et l’art. 9, par. 2 de la convention de sécurité sociale du
@@ -5102,18 +5651,142 @@ b)
 
 L’art. 4 de ladite convention et le point 2 du protocole final de ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-81. Italie – Portugal
+189. Italie - Pologne
+Pas de convention.
+190. Italie – Portugal
 Sans objet.
-82. Italie – Finlande
+191. Italie – Slovénie
+a)
+
+L’accord sur l’exécution des obligations mutuelles en matière d’assurance
+sociale par référence au point 7 de l’annexe XIV du traité de paix (conclu
+par échange de notes le 5 février 1959).
+
+b)
+
+L’art. 43, par. 3, de la Convention sur la sécurité sociale du 7 juillet 1997
+concernant l’ex-zone B du territoire libre de Trieste.
+
+192. Italie – Slovaquie
+Pas de convention.»;
+
+112
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+193. Italie – Finlande
 Sans objet.
-83. Italie – Suède
+194. Italie – Suède
 L’art. 20 de la convention de sécurité sociale du 25 septembre 1979.
-84. Italie – Royaume-Uni
+195. Italie – Royaume-Uni
 Néant.
+196. Chypre – Lettonie
+Pas de convention.
+197. Chypre – Lituanie
+Pas de convention.
+198. Chypre – Luxembourg
+Pas de convention.
+199. Chypre – Hongrie
+Pas de convention.
+200. Chypre – Malte
+Pas de convention.
+201. Chypre – Pays-Bas
+Pas de convention.
+202. Chypre – Autriche
+Néant.
+203. Chypre – Pologne
+Pas de convention.
+204. Chypre – Portugal
+Pas de convention.
+205. Chypre – Slovénie
+Pas de convention.
+206. Chypre – Slovaquie
+Néant.
+
+113
+
+0.831.109.268.1
+207. Chypre – Finlande
+Pas de convention.
+208. Chypre – Suède
+Pas de convention.
+209. Chypre – Royaume-Uni
+Néant.
+210. Lettonie – Lituanie
+Néant.
+211. Lettonie – Luxembourg
+Pas de convention.
+212. Lettonie – Hongrie
+Pas de convention.
+213. Lettonie – Malte
+Pas de convention.
+214. Lettonie – Pays-Bas
+Pas de convention.
+215. Lettonie – Autriche
+Pas de convention.
+216. Lettonie – Pologne
+Pas de convention.
+217. Lettonie – Portugal
+Pas de convention.
+218. Lettonie – Slovénie
+Pas de convention.
+219. Lettonie – Slovaquie
+Pas de convention.
+220. Lettonie – Finlande
+Néant.
+221. Lettonie – Suède
+Néant.
+114
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+222. Lettonie – Royaume-Uni
+Pas de convention.
+223. Lituanie – Luxembourg
+Pas de convention.
+224. Lituanie – Hongrie
+Pas de convention.
+225. Lituanie – Malte
+Pas de convention.
+226. Lituanie – Pays-Bas
+Pas de convention.
+227. Lituanie – Autriche
+Pas de convention.
+228. Lituanie – Pologne
+Pas de convention.
+229. Lituanie – Portugal
+Pas de convention.
+230. Lituanie – Slovénie
+Pas de convention.
+231. Lituanie – Slovaquie
+Pas de convention.
+232. Lituanie – Finlande
+Néant.
+233. Lituanie – Suède
+Néant.
+234. Lituanie – Royaume-Uni
+Pas de convention.
+235. Luxembourg – Hongrie
+Pas de convention.
+
+115
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+236. Luxembourg – Malte
+Pas de convention.
 Italie – Suisse
 a)
 
-L’art. 3 deuxième phrase de la convention de sécurité sociale du 14 décembre 196215 modifiée par la convention complémentaire du 18 décembre
+L’art. 3 deuxième phrase de la convention de sécurité sociale du 14 décembre 196221 modifiée par la convention complémentaire du 18 décembre
 1963, l’accord complémentaire no 1 du 4 juillet 1969, le protocole supplémentaire du 25 février 1974 et l’accord complémentaire no 2 du 2 avril 1980,
 en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
 
@@ -5121,19 +5794,9 @@ b)
 
 L’art. 9, par. 1 de ladite convention.
 
-15
-
-100
-
-RS 0.831.109.454.2
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
-85. Luxembourg – Pays-Bas
+237. Luxembourg – Pays-Bas
 Néant.
-86. Luxembourg – Autriche
+238. Luxembourg – Autriche
 a)
 
 L’art. 5, par. 2 de la convention de sécurité sociale du 21 décembre 1971
@@ -5148,26 +5811,87 @@ c)
 
 Le point III du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-87. Luxembourg – Portugal
+239. Luxembourg – Pologne
+Néant.
+240. Luxembourg – Portugal
 L’art. 3, par. 2 de la convention du 12 février 1965.
-88. Luxembourg – Finlande
+241. Luxembourg – Slovénie
+Néant.
+242. Luxembourg – Slovaquie
+Pas de convention.
+243. Luxembourg – Finlande
 L’art. 5, par. 2 de la convention de sécurité sociale du 15 septembre 1988.
-89. Luxembourg – Suède
+244. Luxembourg – Suède
 a)
+
+21
+
+116
 
 L’art. 4 et l’art. 29, par. 1 de la convention de sécurité sociale du 21 février
 1985 en ce qui concerne les personnes résidant dans un Etat tiers.
 
+RS 0.831.109.454.2
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
 b)
+
+0.831.109.268.1
 
 L’art.,30 de ladite convention.
 
-90. Luxembourg – Royaume-Uni
+245. Luxembourg – Royaume-Uni
+Néant.
+246. Hongrie - Malte
+Pas de convention.
+247. Hongrie - Pays-Bas
+Néant.
+248. Hongrie – Autriche
+L’art. 23, par. 2, et l’art. 36, par. 3, de la Convention sur la sécurité sociale du 31
+mars 1999.
+249. Hongrie – Pologne
+Néant.
+250. Hongrie – Portugal
+Pas de convention.
+251. Hongrie – Slovénie
+L’art. 31 de la Convention sur la sécurité sociale du 7 octobre 1957.
+252. Hongrie – Slovaquie
+Néant.
+253. Hongrie – Finlande
+Néant.
+254. Hongrie – Suède
+Néant.
+255. Hongrie – Royaume-Uni
+Néant.
+256. Malte – Pays-Bas
+Pas de convention.
+257. Malte – Autriche
+Pas de convention.
+258. Malte – Pologne
+Pas de convention.
+117
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+259. Malte – Portugal
+Pas de convention.
+260. Malte – Slovénie
+Pas de convention.
+261. Malte – Slovaquie
+Pas de convention.
+262. Malte – Finlande
+Pas de convention.
+263. Malte – Suède
+Pas de convention.
+264. Malte – Royaume-Uni
 Néant.
 Luxembourg – Suisse
-L’art. 4, par. 2 de la convention de sécurité sociale du 3 juin 196716 modifiée par la
+L’art. 4, par. 2 de la convention de sécurité sociale du 3 juin 196722 modifiée par la
 convention complémentaire du 26 mars 1976.
-91. Pays-Bas – Autriche
+265. Pays-Bas – Autriche
 a)
 
 L’art. 3 de la convention de sécurité sociale du 7 mars 1974 modifiée par la
@@ -5177,31 +5901,43 @@ b)
 
 Le point II du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-92. Pays-Bas – Portugal
+266. Pays-Bas - Pologne
+Pas de convention.
+267 Pays-Bas – Portugal
 Art. 5, par. 2 et art. 31 de la convention du 19 juillet 1979.
+268. Pays-Bas – Slovénie
+Néant.
+269. Pays-Bas – Slovaquie
+Néant.
 
-16
+22
+
+118
 
 RS 0.831.109.518.2
 
-101
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Sécurité sociale
-
-93. Pays-Bas – Finlande
+270. Pays-Bas – Finlande
 Sans objet.
-94. Pays-Bas – Suède
+271. Pays-Bas – Suède
 L’art. 4 et l’art. 24, par. 3 de la convention de sécurité sociale du 2 juillet 1976 en ce
 qui concerne les personnes résidant dans un Etat tiers.
-95. Pays-Bas – Royaume-Uni
+272. Pays-Bas – Royaume-Uni
 Néant.
+273. Autriche - Pologne
+L’art. 33, par. 3, de la Convention sur la sécurité sociale du 7 septembre 1998.
 Pays-Bas – Suisse
-L’art. 4, deuxième phrase de la convention de sécurité sociale du 27 mai 197017.
-96. Autriche – Portugal
+L’art. 4, deuxième phrase de la convention de sécurité sociale du 27 mai 197023.
+274. Autriche – Portugal
 Néant.
-97. Autriche – Finlande
+275. Autriche – Slovénie
+L’art. 37 de la Convention sur la sécurité sociale du 10 mars 1997.
+276. Autriche – Slovaquie
+Pas de convention.
+277. Autriche – Finlande
 a)
 
 L’art. 4 de la convention de sécurité sociale du 11 décembre 1985 modifiée
@@ -5212,9 +5948,12 @@ b)
 
 Le point II du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-98. Autriche – Suède
+278. Autriche – Suède
 La convention de sécurité sociale du 21 mars 1996.
-99. Autriche – Royaume-Uni
+279. Autriche – Royaume-Uni
+
+23
+
 a)
 
 L’art. 3 de la convention de sécurité sociale du 22 juillet 1980 modifiée par
@@ -5224,36 +5963,57 @@ b)
 
 Le protocole relatif aux prestations en nature à ladite convention, à
 l’exception de l’art. 2 par. 3, en ce qui concerne les personnes ne pouvant
-demander de bénéficier des dispositions du chap. 1er du titre III du règlement.
 
+RS 0.831.109.636.2
+
+119
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+demander de bénéficier des dispositions du chap. 1er du titre III du règlement.
+280. Pologne – Portugal
+Pas de convention.
+281. Pologne – Slovénie
+Néant.
+282. Pologne – Slovaquie
+Néant.
+283. Pologne – Finlande
+Pas de convention.
+284. Pologne – Suède
+Néant.
+285. Pologne – Royaume-Uni
+Néant.
+286. Portugal – Slovénie
+Pas de convention.
+287. Portugal – Slovaquie
+Pas de convention.
 Autriche – Suisse
-L’art. 4 de la convention de sécurité sociale du 15 novembre 196718 modifiée par les
+L’art. 4 de la convention de sécurité sociale du 15 novembre 196724 modifiée par les
 conventions complémentaires no 1 du 17 mai 1973, no 2 du 30 novembre 1977, no 3
 du 14 décembre 1987 et no 4 du 11 décembre 1996, en ce qui concerne le paiement
 de prestations en espèces à des personnes résidant dans un Etat tiers.
+288. Portugal – Finlande
+Sans objet.
+289. Portugal – Suède
+L’art. 6 de la convention de sécurité sociale du 25 octobre 1978.
+290. Portugal – Royaume-Uni
+a)
 
-17
-18
+24
 
-102
+120
 
-RS 0.831.109.636.2
+L’art. 2, par. 1 du protocole concernant le traitement médical du 15 novembre 1978.
+
 RS 0.831.109.163.1
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
-0.831.109.268.1
-
-100. Portugal – Finlande
-Sans objet.
-101. Portugal – Suède
-L’art. 6 de la convention de sécurité sociale du 25 octobre 1978.
-102. Portugal – Royaume-Uni
-a)
-
-L’art. 2, par. 1 du protocole concernant le traitement médical du 15 novembre 1978.
-
 b)
+
+0.831.109.268.1
 
 En ce qui concerne les travailleurs portugais, pour la période allant du
 22 octobre 1987 à la fin de la période transitoire prévue à l’art. 220, par. 1 de
@@ -5261,49 +6021,99 @@ l’acte d’adhésion de l’Espagne et du Portugal: art. 26 de la convention s
 sécurité sociale du 15 novembre 1978, telle que modifiée par l’échange de
 lettres du 28 septembre 1987.
 
+291. Slovénie – Slovaquie
+Néant.
+292. Slovénie – Finlande
+Pas de convention.
+293. Slovénie – Suède
+Néant.
+294. Slovénie – Royaume-Uni
+Néant.
+295. Slovaquie – Finlande
+Pas de convention.
+296. Slovaquie – Suède
+Pas de convention.
+297. Slovaquie – Royaume-Uni
+Néant.
 Portugal – Suisse
 L’art. 3 deuxième phrase de la convention de sécurité sociale du 11 septembre
-197519 modifiée par l’avenant du 11 mai 1994, en ce qui concerne le paiement de
+197525 modifiée par l’avenant du 11 mai 1994, en ce qui concerne le paiement de
 prestations en espèces à des personnes résidant dans un Etat tiers.
-103. Finlande – Suède
+298. Finlande – Suède
 L’art. 10 de la convention nordique de sécurité sociale du 15 juin 1992.
-104. Finlande – Royaume-Uni
+299. Finlande – Royaume-Uni
 Néant.
 Finlande – Suisse
-L’art. 5, par. 2 de la convention de sécurité sociale du 28 juin 198520.
-105. Suède – Royaume-Uni
-L’art. 4, par. 3 de la convention de sécurité sociale du 29 juin 1987.
-Suède – Suisse
-L’art. 5, par. 2 de la convention de sécurité sociale du 20 octobre 197821.
-Suisse – Royaume-Uni
-L’art. 3, par. 1 et 2 de la convention de sécurité sociale du 21 février 196822 en ce
-qui concerne le paiement de prestations en espèces à des personnes résidant dans un
-Etat tiers.
-19
-20
-21
-22
+L’art. 5, par. 2 de la convention de sécurité sociale du 28 juin 198526.
+
+25
+26
 
 RS 0.831.109.654.1
 RS 0.831.109.345.1
-RS 0.831.109.714.1
-RS 0.831.109.367.1
 
-103
+121
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
+
+300. Suède – Royaume-Uni
+L’art. 4, par. 3 de la convention de sécurité sociale du 29 juin 1987.
+Suède – Suisse
+L’art. 5, par. 2 de la convention de sécurité sociale du 20 octobre 197827.
+République Tchèque–Suisse
+Néant
+Estonie–Suisse
+Pas de convention
+Chypre–Suisse
+Néant
+Lettonie–Suisse
+Pas de convention
+Lituanie–Suisse
+Pas de convention
+Hongrie–Suisse
+Néant
+Malte–Suisse
+Pas de convention
+Pologne–Suisse
+Pas de convention
+Slovénie–Suisse
+Néant
+Slovaquie–Suisse
+Néant
+Suisse – Royaume-Uni
+L’art. 3, par. 1 et 2 de la convention de sécurité sociale du 21 février 196828 en ce
+qui concerne le paiement de prestations en espèces à des personnes résidant dans un
+Etat tiers.
+
+27
+28
+
+122
+
+RS 0.831.109.714.1
+RS 0.831.109.367.1
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
 
 B. Dispositions de conventions dont le bénéfice n’est pas étendu à toutes
 les personnes auxquelles s’applique le règlement
 (art. 3, par. 3 du règlement)
-1. Belgique – Danemark
+1. Belqique – République Tchèque
+Pas de convention.
+2. Belgique – Danemark
 Sans objet.
-2. ...
-3. Belgique – Espagne
+3. ...
+4. Belgique – Estonie
+Pas de convention.
+5. Belgique – Grèce
 Néant.
-4. Belgique – France
+6. Belgique – Espagne
+Néant.
+7. Belgique – France
 a)
 
 L’échange de lettres du 29 juillet 1953 relatif à l’allocation aux vieux travailleurs salariés.
@@ -5313,17 +6123,31 @@ b)
 L’échange de lettres du 27 février 1953 (application de l’art. 4 par. 2 de la
 convention générale du 17 janvier 1948).
 
-5. Belgique – Grèce
+8. Belgique – Irlande
 Néant.
-6. Belgique – Irlande
+9. Belgique – Italie
 Néant.
-7. Belgique – Italie
-Néant.
-8. Belgique – Luxembourg
+10. Belgique – Chypre
+Pas de convention.
+11. Belgique – Lettonie
+Pas de convention.
+12. Belgique – Lituanie
+Pas de convention.
+13. Belgique – Luxembourg
 Art. 2 et 4 de l’accord du 27 octobre 1971 (sécurité sociale d’outre-mer).
-9. Belgique – Pays-Bas
+123
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+14. Belgique – Hongrie
+Pas de convention.
+15. Belgique – Malte
+Pas de convention.
+16. Belgique – Pays-Bas
 Art. 2 et 4 de l’accord du 4 février 1969 (activité professionnelle outre-mer).
-10. Belgique – Autriche
+17. Belgique – Autriche
 a)
 
 L’art. 4 de la convention de sécurité sociale du 4 avril 1977 en ce qui concerne les personnes résidant dans un Etat tiers.
@@ -5332,22 +6156,81 @@ b)
 
 Le point III du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-11. Belgique – Portugal
+18. Belgique – Pologne
+Néant.
+19. Belgique – Portugal
 Art. 1 et 5 de la convention du 13 janvier 1965 (sécurité sociale des employés du
 Congo belge et du Ruanda-Urundi), dans la rédaction qui figure à l’accord conclu
 par échange de lettres datées du 18 juin 1982.
+20. Belgique – Slovénie
+Néant.
+21. Belgique – Slovaquie
+Pas de convention.»;
+22. Belgique – Finlande
+Sans objet.
+23. Belgique – Suède
+Sans objet.
+24. Belgique – Royaume-Uni
+Néant.
+25. République Tchèque – Danemark
+Pas de convention.
+26. République Tchèque – Allemagne
+Pas de convention.
 
-104
+124
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-12. Belgique – Finlande
-Sans objet.
-13. Belgique – Suède
-Sans objet.
-14. Belgique – Royaume-Uni
+27. République Tchèque – Estonie
+Pas de convention.
+28. République Tchèque – Grèce
+Néant.
+29. République Tchèque – Espagne
+Néant.
+30. République Tchèque – France
+Néant.
+31. République Tchèque – Irlande
+Pas de convention.
+32. République Tchèque – Italie
+Pas de convention.
+33. République Tchèque – Chypre
+Néant.
+34. République Tchèque – Lettonie
+Pas de convention.
+35. République Tchèque – Lituanie
+Néant.
+36. République Tchèque – Luxembourg
+Néant.
+37. République Tchèque – Hongrie
+Néant.
+38. République Tchèque – Malte
+Pas de convention.
+39. République Tchèque – Pays-Bas
+Pas de convention.
+40. République Tchèque – Autriche
+L’art. 32, par. 3, de la Convention sur la sécurité sociale du 20 juillet 1999.
+
+125
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+41. République Tchèque – Pologne
+Néant.
+42. République Tchèque – Portugal
+Pas de convention.
+43. République Tchèque – Slovénie
+Néant.
+44. République Tchèque – Slovaquie
+Néant.
+45. République Tchèque – Finlande
+Pas de convention.
+46. République Tchèque – Suède
+Pas de convention.
+47. République Tchèque – Royaume-Uni
 Néant.
 Belgique – Suisse
 a)
@@ -5359,7 +6242,7 @@ b)
 
 Le point 4 du protocole final à ladite convention en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
 
-15. Danemark – Allemagne
+48. Danemark – Allemagne
 a)
 
 Le point 15 du protocole final à la convention sur les assurances sociales du
@@ -5369,28 +6252,39 @@ b)
 
 L’accord complémentaire du 14 août 1953 à la convention précitée.
 
-16. Danemark – Espagne
+49. Danemark – Estonie
+Pas de convention.
+50. Danemark – Grèce
 Sans objet.
-17. Danemark – France
+51. Danemark – Espagne
+Sans objet.
+52. Danemark – France
 Néant.
-18. Danemark – Grèce
-Sans objet.
-19. Danemark – Irlande
-Sans objet.
-20. Danemark – Italie
-Sans objet.
-21. Danemark – Luxembourg
-Sans objet.
-22. Danemark – Pays-Bas
-Sans objet.
+126
 
-105
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Sécurité sociale
-
-23. Danemark – Autriche
+53. Danemark – Irlande
+Sans objet.
+54. Danemark – Italie
+Sans objet.
+55. Danemark – Chypre
+Pas de convention.
+56. Danemark – Lettonie
+Pas de convention.
+57. Danemark – Lituanie
+Pas de convention.»;
+58. Danemark – Luxembourg
+Sans objet.
+59. Danemark – Hongrie
+Pas de convention.
+60. Danemark – Malte
+Pas de convention.
+61. Danemark – Pays-Bas
+Sans objet.
+62. Danemark – Autriche
 a)
 
 L’art. 4 de la convention de sécurité sociale du 4 avril 1977 en ce qui concerne les personnes résidant dans un Etat tiers.
@@ -5399,23 +6293,42 @@ b)
 
 Le point I du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-24. Danemark – Portugal
+63. Danemark – Pologne
+Pas de convention.
+64. Danemark – Portugal
 Sans objet.
-25. Danemark – Finlande
+65. Danemark – Slovénie
 Néant.
-26. Danemark – Suède
+
+127
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+66. Danemark – Slovaquie
+Pas de convention.
+67. Danemark – Finlande
 Néant.
-27. Danemark – Royaume-Uni
+68. Danemark – Suède
 Néant.
+69. Danemark – Royaume-Uni
+Néant.
+70. Allemagne – Estonie
+Pas de convention.
 Danemark – Suisse
 L’art. 6 de la convention de sécurité sociale du 5 janvier 1983 modifiée par les
 conventions complémentaires no 1 du 18 septembre 1985 et no 2 du 11 avril 1996, en
 ce qui concerne le paiement de prestations en espèces à des personnes résidant dans
 un Etat tiers.
-28. Allemagne – Espagne
+71. Allemagne – Grèce
+Protocole du 7 octobre 1991, en liaison avec la convention du 6 juillet 1984 conclue
+entre le gouvernement de la République démocratique allemande et la République
+hellénique concernant le règlement de certains problèmes de pension.
+72. Allemagne – Espagne
 Art. 4, par. 1 et art. 45, par. 2 de la convention sur la sécurité sociale du 4 décembre
 1973.
-29. Allemagne – France
+73. Allemagne – France
 a)
 
 Art. 16, deuxième alinéa et art. 19 de la convention générale du 10 juillet
@@ -5440,19 +6353,16 @@ e)
 Les titres II, III et IV de l’accord du 20 décembre 1963 (sécurité sociale du
 Land de Sarre).
 
-30. Allemagne – Grèce
-Protocole du 7 octobre 1991, en liaison avec la convention du 6 juillet 1984 conclue
-entre le gouvernement de la République démocratique allemande et la République
-hellénique concernant le règlement de certains problèmes de pension.
-106
+74. Allemagne – Irlande
+Sans objet.
+
+128
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-31. Allemagne – Irlande
-Sans objet.
-32. Allemagne – Italie
+75. Allemagne – Italie
 a)
 
 Art. 3, par. 2 et art. 26 de la convention du 5 mai 1953 (assurances sociales).
@@ -5463,9 +6373,20 @@ L’accord complémentaire du 12 mai 1953 à la convention du 5 mai 1953
 (paiement des pensions et rentes dues pour la période antérieure à l’entrée en
 vigueur de la convention).
 
-33. Allemagne – Luxembourg
+76. Allemagne – Chypre
+Pas de convention.
+77. Allemagne – Lettonie
+Pas de convention.
+78. Allemagne – Lituanie
+Pas de convention.
+79. Allemagne – Luxembourg
 Les art. 4, 5, 6 et 7 du traité du 11 juillet 1959 (règlement du contentieux germanoluxembourgeois).
-34. Allemagne – Pays-Bas
+80. Allemagne – Hongrie
+Le point 16 du protocole final de la Convention sur la sécurité sociale du 2 mai
+1998.
+81. Allemagne – Malte
+Pas de convention.
+82. Allemagne – Pays-Bas
 a)
 
 L’art. 3, par. 2 de la convention du 29 mars 1951.
@@ -5476,7 +6397,7 @@ Les art. 2 et 3 de l’accord complémentaire no 4 du 21 décembre 1956 à la
 convention du 29 mars 1951 (règlement des droits acquis dans le régime allemand d’assurance sociale par les travailleurs néerlandais entre le 13 mai
 1940 et le 1er septembre 1945).
 
-35. Allemagne – Autriche
+83. Allemagne – Autriche
 a)
 
 L’art. 41 de la convention de sécurité sociale du 22 décembre 1966 modifiée
@@ -5496,6 +6417,12 @@ d)
 
 Le point 3 g) du protocole final à ladite convention.
 
+129
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 e)
 
 L’art. 4, par. 1 de la convention, en ce qui concerne la législation allemande,
@@ -5509,12 +6436,8 @@ ii) le bénéficiaire a Etabli sa résidence habituelle en Autriche avant le
 1er janvier 1994 et le versement des pensions dues au titre de l’assurance pension et accidents commence avant le 31 décembre 1994;
 ceci vaut également pour les périodes de perception d’une autre pension, y
 compris une pension de survivant, remplaçant la première, lorsque les périodes de perception se suivent sans interruption.
-107
 
-0.831.109.268.1
 f)
-
-Sécurité sociale
 
 Le point 19 b) du protocole final à ladite convention. Lors de l’application
 du point 3 c) de cette disposition, le montant pris en considération par
@@ -5522,13 +6445,26 @@ l’institution compétente ne doit pas excéder le montant auquel donnent droit
 les périodes d’assurance correspondantes donnant lieu à rémunération de la
 part de cette institution.
 
-36. Allemagne – Portugal
+84. Allemagne – Pologne
+Néant.
+85. Allemagne – Portugal
 L’art. 5, par. 2 de la convention du 6 novembre 1964.
-37. Allemagne – Finlande
+86. Allemagne – Slovénie
+a)
+
+L’art. 42 de la Convention sur la sécurité sociale du 24 septembre 1997.
+
+b)
+
+Le point 15 du protocole final de ladite convention.
+
+87. Allemagne – Slovaquie
+Pas de convention.
+88. Allemagne – Finlande
 L’art. 4 de l’accord sur la sécurité sociale du 28 avril 1997.
-38. Allemagne – Suède
+89. Allemagne – Suède
 L’art. 4, par. 2 de la convention de sécurité sociale du 27 février 1976.
-39. Allemagne – Royaume-Uni
+90. Allemagne – Royaume-Uni
 a)
 
 Art. 3, par. 1 et 6 et art. 7, par. 2 à 6 de la convention sur la sécurité sociale
@@ -5539,11 +6475,63 @@ b)
 Les art. 2 à 7 du protocole final à la convention sur la sécurité sociale du
 20 avril 1960.
 
+130
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
 c)
+
+0.831.109.268.1
 
 Art. 2, par. 5 et art. 5, par. 2 à 6 de la convention sur l’assurance chômage du
 20 avril 1960.
 
+91.Estonie – Grèce
+Pas de convention.
+92. Estonie – Espagne
+Pas de convention.
+93. Estonie – France
+Pas de convention.
+94. Estonie – Irlande
+Pas de convention.
+95. Estonie – Italie
+Pas de convention.
+96. Estonie – Chypre
+Pas de convention.
+97. Estonie – Lettonie
+Néant.
+98. Estonie – Lituanie
+Néant.
+99. Estonie – Luxembourg
+Pas de convention.
+100. Estonie – Hongrie
+Pas de convention.
+101. Estonie – Malte
+Pas de convention.
+102. Estonie – Pays-Bas
+Pas de convention.
+103. Estonie – Autriche
+Pas de convention.
+104. Estonie – Pologne.
+Pas de convention.
+131
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+105. Estonie – Portugal
+Pas de convention.
+106. Estonie – Slovénie
+Pas de convention.
+107. Estonie – Slovaquie
+Pas de convention.
+108. Estonie – Finlande
+Néant.
+109. Estonie – Suède
+Néant.
+110. Estonie – Royaume-Uni
+Pas de convention.
 Allemagne – Suisse
 a)
 
@@ -5558,22 +6546,85 @@ i) l’art. 7, par. 1;
 ii) l’art. 8, par. 5. L’Allemagne (commune de Büsingen) participe, à hauteur du montant de la contribution cantonale selon le droit suisse, au
 coût des places effectives de mesures relatives au marché du travail occupées par des travailleurs soumis à cette disposition.
 
-40. Espagne – France
-Néant.
-41. Espagne – Grèce
+111. Espagne – Grèce
 Sans objet.
-42. Espagne – Irlande
+112. France – Grèce
+Néant
+113. Grèce – Irlande
 Sans objet.
-108
+114. Grèce – Italie
+Sans objet.
+
+132
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-43. Espagne – Italie
+115. Grèce – Chypre
+Néant.
+116. Grèce – Lettonie
+Pas de convention.
+117. Grèce – Lituanie
+Pas de convention.»;
+118. Grèce – Luxembourg
+Sans objet.
+119. Grèce – Hongrie
+Pas de convention.
+120. Grèce – Malte
+Pas de convention.
+121. Grèce – Pays-Bas
+Néant.
+122. Grèce – Autriche
+a)
+
+L’art. 4 de la convention de sécurité sociale du 14 décembre 1979 modifiée
+par la convention complémentaire du 21 mai 1986 en ce qui concerne les
+personnes résidant dans un Etat tiers.
+
+b)
+
+Le point II du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
+
+123. Grèce – Pologne
+Néant.
+124. Grèce – Portugal
+Sans objet.
+125. Grèce – Slovénie
+Pas de convention.
+126. Grèce – Slovaquie
+Néant.
+127. Grèce – Finlande
+L’art. 5, par. 2 de la convention de sécurité sociale du 11 mars 1988.
+
+133
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+128. Grèce – Suède
+L’art. 5, par. 2 de la convention de sécurité sociale du 5 mai 1978 modifiée par la
+convention complémentaire du 14 septembre 1984.
+129. Grèce – Royaume-Uni
+Sans objet.
+Grèce – Suisse
+L’art. 4 de la convention de sécurité sociale du 1er juin 1973 en ce qui concerne le
+paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
+130. Espagne – France
+Néant.
+131. Espagne – Irlande
+Sans objet.
+132. Espagne – Italie
 Art. 5, art. 18, par. 1, point c) et art. 23 de la convention sur la sécurité sociale du
 30 octobre 1979.
-44. Espagne – Luxembourg
+133. Espagne – Chypre
+Pas de convention.
+134. Espagne – Lettonie
+Pas de convention.
+135. Espagne – Lituanie
+Pas de convention.
+136. Espagne – Luxembourg
 a)
 
 L’art. 5, par. 2 de la convention du 8 mai 1969.
@@ -5583,9 +6634,20 @@ b)
 L’art. 1 de l’arrangement administratif du 27 juin 1975 pour l’application de
 la convention du 8 mai 1969 aux travailleurs indépendants.
 
-45. Espagne – Pays-Bas
+137. Espagne – Hongrie
+Pas de convention.
+138. Espagne – Malte
+Pas de convention.
+139. Espagne – Pays-Bas
 L’art. 23, par. 2 de la convention sur la sécurité sociale du 5 février 1974.
-46. Espagne – Autriche
+
+134
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+140. Espagne – Autriche
 a)
 
 L’art. 4 de la convention de sécurité sociale du 6 novembre 1981 en ce qui
@@ -5595,13 +6657,19 @@ b)
 
 Le point II du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-47. Espagne – Portugal
+141. Espagne – Pologne
+Néant.
+142. Espagne – Portugal
 Art. 4, par. 2, art. 16, par. 2 et art. 22 de la convention générale du 11 juin 1969.
-48. Espagne – Finlande
+143. Espagne – Slovénie
+Pas de convention.
+144. Espagne – Slovaquie
+Pas de convention.
+145. Espagne – Finlande
 L’art. 5, par. 2 de la convention de sécurité sociale du 19 décembre 1985.
-49. Espagne – Suède
+146. Espagne – Suède
 L’art. 5, par. 2 et l’art. 16 de la convention de sécurité sociale du 4 février 1983.
-50. Espagne – Royaume-Uni
+147. Espagne – Royaume-Uni
 Néant.
 Espagne – Suisse
 a)
@@ -5614,101 +6682,109 @@ b)
 Le point 17 du protocole final à ladite convention; les personnes assurées
 dans l’assurance espagnole en application de cette disposition sont exemptées de l’affiliation à l’assurance-maladie suisse.
 
-51. France – Grèce
-Néant
-52. France – Irlande
+148. France – Irlande
 Sans objet.
-109
+149. France – Italie
+Les art. 20 et 24 de la convention générale du 31 mars 1948.
+150. France – Chypre
+Pas de convention.
+135
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-53. France – Italie
-Les art. 20 et 24 de la convention générale du 31 mars 1948.
-54. France – Luxembourg
+151. France – Lettonie
+Pas de convention.
+152. France – Lituanie
+Pas de convention.
+153. France – Luxembourg
 Néant.
-55. France – Pays-Bas
+154. France – Hongrie
+Pas de convention.
+155. France – Malte
+Pas de convention.
+156. France – Pays-Bas
 Néant.
-56. France – Autriche
+157. France – Autriche
 Néant.
-57. France – Portugal
+158. France – Pologne
 Néant.
-58. France – Finlande
+159. France – Portugal
+Néant.
+160. France – Slovénie
+Néant.
+161. France – Slovaquie
 Sans objet.
-59. France – Suède
+162. France – Finlande
+Sans objet.
+163. France – Suède
 Néant.
-60. France – Royaume-Uni
+164. France – Royaume-Uni
 L’échange de notes des 27 et 30 juillet 1970 relatif à la situation au regard de la sécurité sociale des professeurs du Royaume-Uni exerçant temporairement leur activité en France dans le cadre de la convention culturelle du 2 mars 1948.
-France – Suisse
-L’art. 3, par. 1 de la convention de sécurité sociale du 3 juillet 1975 en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat
-tiers.
-61. Grèce – Irlande
-Sans objet.
-62. Grèce – Italie
-Sans objet.
-63. Grèce – Luxembourg
-Sans objet.
-64. Grèce – Pays-Bas
-Néant.
 
-110
+136
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-65. Grèce – Autriche
-a)
-
-L’art. 4 de la convention de sécurité sociale du 14 décembre 1979 modifiée
-par la convention complémentaire du 21 mai 1986 en ce qui concerne les
-personnes résidant dans un Etat tiers.
-
-b)
-
-Le point II du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
-
-66. Grèce – Portugal
+France – Suisse
+L’art. 3, par. 1 de la convention de sécurité sociale du 3 juillet 1975 en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat
+tiers.
+165. Irlande – Italie
 Sans objet.
-67. Grèce – Finlande
-L’art. 5, par. 2 de la convention de sécurité sociale du 11 mars 1988.
-68. Grèce – Suède
-L’art. 5, par. 2 de la convention de sécurité sociale du 5 mai 1978 modifiée par la
-convention complémentaire du 14 septembre 1984.
-69. Grèce – Royaume-Uni
+166. Irlande – Chypre
+Pas de convention.
+167. Irlande – Lettonie
+Pas de convention.
+168. Irlande – Lituanie
+Pas de convention.
+169. Irlande – Luxembourg
 Sans objet.
-Grèce – Suisse
-L’art. 4 de la convention de sécurité sociale du 1er juin 1973 en ce qui concerne le
-paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
-70. Irlande – Italie
+170. Irlande – Hongrie
+Pas de convention.
+171. Irlande – Malte
+Pas de convention.
+172. Irlande – Pays-Bas
 Sans objet.
-71. Irlande – Luxembourg
-Sans objet.
-72. Irlande – Pays-Bas
-Sans objet.
-73. Irlande – Autriche
+173. Irlande – Autriche
 L’art. 4 de la convention de sécurité sociale du 30 septembre 1988 en ce qui concerne les personnes résidant dans un Etat tiers.
-74. Irlande – Portugal
+174. Irlande – Pologne
+Pas de convention.
+175. Irlande – Portugal
 Sans objet.
-75. Irlande – Finlande
-Sans objet.
-
-111
+176. Irlande – Slovénie
+Pas de convention.
+177. Irlande – Slovaquie
+Pas de convention.
+137
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-76. Irlande – Suède
+178. Irlande – Finlande
 Sans objet.
-77. Irlande – Royaume-Uni
+179. Irlande – Suède
+Sans objet.
+180. Irlande – Royaume-Uni
 Néant.
-78. Italie – Luxembourg
+181. Italie – Chypre
+Pas de convention.
+182. Italie – Lettonie
+Pas de convention.
+183. Italie – Lituanie
+Pas de convention.
+184. Italie – Luxembourg
 Néant.
-79. Italie – Pays-Bas
+185. Italie – Hongrie
+Pas de convention.
+186. Italie – Malte
+Pas de convention.
+187. Italie – Pays-Bas
 Néant.
-80. Italie – Autriche
+188. Italie – Autriche
 a)
 
 L’art. 5, par. 3 et l’art. 9, par. 2 de la convention de sécurité sociale du
@@ -5718,14 +6794,138 @@ b)
 
 L’art. 4 de ladite convention et le point 2 du protocole final de ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-81. Italie – Portugal
+189. Italie – Pologne
+Pas de convention.
+190. Italie – Portugal
 Sans objet.
-82. Italie – Finlande
+
+138
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+191. Italie – Slovénie
+a)
+
+L’accord sur l’exécution des obligations mutuelles en matière d’assurance
+sociale par référence au point 7 de l’annexe XIV du traité de paix (conclu
+par échange de notes le 5 février 1959).
+
+b)
+
+L’art. 45, par. 3, de la Convention sur la sécurité sociale du 7 juillet 1997
+concernant l’ex-zone B du territoire libre de Trieste.
+
+192. Italie – Slovaquie
+Pas de convention.
+193. Italie – Finlande
 Sans objet.
-83. Italie – Suède
+194. Italie – Suède
 L’art. 20 de la convention de sécurité sociale du 25 septembre 1979.
-84. Italie – Royaume-Uni
+195. Italie – Royaume-Uni
 Néant.
+196. Chypre – Lettonie
+Pas de convention.
+197. Chypre – Lituanie
+Pas de convention.
+198. Chypre – Luxembourg
+Pas de convention.
+199. Chypre – Hongrie
+Pas de convention.
+200. Chypre – Malte
+Pas de convention.
+201. Chypre – Pays-Bas
+Pas de convention.
+202. Chypre – Autriche
+Néant.
+203. Chypre – Pologne
+Pas de convention.
+
+139
+
+0.831.109.268.1
+204. Chypre – Portugal
+Pas de convention.
+205. Chypre – Slovénie
+Pas de convention.
+206. Chypre – Slovaquie
+Néant.
+207. Chypre – Finlande
+Pas de convention.
+208. Chypre – Suède
+Pas de convention.
+209. Chypre – Royaume-Uni
+Néant.
+210. Lettonie – Lituanie
+Néant.
+211. Lettonie – Luxembourg
+Pas de convention.
+212. Lettonie – Hongrie
+Pas de convention.
+213. Lettonie – Malte
+Pas de convention.
+214. Lettonie – Pays-Bas
+Pas de convention.
+215. Lettonie – Autriche
+Pas de convention.
+216. Lettonie – Pologne
+Pas de convention.
+217. Lettonie – Portugal
+Pas de convention.
+218. Lettonie – Slovénie
+Pas de convention.
+140
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+219. Lettonie – Slovaquie
+Pas de convention.
+220. Lettonie – Finlande
+Néant.
+221. Lettonie – Suède
+Néant.
+222. Lettonie – Royaume-Uni
+Pas de convention.
+223. Lituanie – Luxembourg
+Pas de convention.
+224. Lituanie – Hongrie
+Pas de convention.
+225. Lituanie – Malte
+Pas de convention.
+226. Lituanie – Pays-Bas
+Pas de convention.
+227. Lituanie – Autriche
+Pas de convention.
+228. Lituanie – Pologne
+Pas de convention.
+229. Lituanie – Portugal
+Pas de convention.
+230. Lituanie – Slovénie
+Pas de convention.
+231. Lituanie – Slovaquie
+Pas de convention.
+232. Lituanie – Finlande
+Néant.
+
+141
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+233. Lituanie – Suède
+Néant.
+234. Lituanie – Royaume-Uni
+Pas de convention.
+235. Luxembourg – Hongrie
+Pas de convention.
+236. Luxembourg – Malte
+Pas de convention.
 Italie – Suisse
 a)
 
@@ -5739,16 +6939,9 @@ b)
 
 L’art. 9, par. 1 de ladite convention.
 
-85. Luxembourg – Pays-Bas
+237. Luxembourg – Pays-Bas
 Néant.
-
-112
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
-86. Luxembourg – Autriche
+238. Luxembourg – Autriche
 a)
 
 L’art. 5, par. 2 de la convention de sécurité sociale du 21 décembre 1971
@@ -5763,19 +6956,76 @@ c)
 
 Le point III du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-87. Luxembourg – Portugal
+238. Luxembourg – Pologne
+Néant.
+240. Luxembourg – Portugal
 L’art. 3, par. 2 de la convention du 12 février 1965.
-88. Luxembourg – Finlande
+241. Luxembourg – Slovénie
+Néant.
+242. Luxembourg – Slovaquie
+Pas de convention.
+142
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+243. Luxembourg – Finlande
 L’art. 5, par. 2 de la convention de sécurité sociale du 15 septembre 1988.
-89. Luxembourg – Suède
+244. Luxembourg – Suède
 L’art. 4 et l’art. 29, par. 1 de la convention de sécurité sociale du 21 février 1985 en
 ce qui concerne les personnes résidant dans un Etat tiers.
-90. Luxembourg – Royaume-Uni
+245. Luxembourg – Royaume-Uni
+Néant.
+246. Hongrie – Malte
+Pas de convention.
+247. Hongrie – Pays-Bas
+Néant.
+248. Hongrie – Autriche
+L’art. 36, par. 3, de la Convention sur la sécurité sociale du 31 mars 1999.
+249. Hongrie – Pologne
+Néant.
+250. Hongrie – Portugal
+Pas de convention.
+251. Hongrie – Slovénie
+L’art. 31 de la Convention sur la sécurité sociale du 7 octobre 1957.
+252. Hongrie – Slovaquie
+Néant.
+253. Hongrie – Finlande
+Néant.
+254. Hongrie – Suède
+Néant.
+255. Hongrie – Royaume-Uni
+Néant.
+256. Malte – Pays-Bas
+Pas de convention.
+
+143
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+257. Malte – Autriche
+Pas de convention.
+258. Malte – Pologne
+Pas de convention.
+259. Malte – Portugal
+Pas de convention.
+260. Malte – Slovénie
+Pas de convention.
+261. Malte – Slovaquie
+Pas de convention.
+262. Malte – Finlande
+Pas de convention.
+263. Malte – Suède
+Pas de convention.
+264. Malte – Royaume-Uni
 Néant.
 Luxembourg – Suisse
 L’art. 4, par. 2 de la convention de sécurité sociale du 3 juin 1967 modifiée par la
 convention complémentaire du 26 mars 1976.
-91. Pays-Bas – Autriche
+265. Pays-Bas – Autriche
 a)
 
 L’art. 3 de la convention de sécurité sociale du 7 mars 1974 modifiée par la
@@ -5785,27 +7035,39 @@ b)
 
 Le point II du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-92. Pays-Bas – Portugal
+266. Pays-Bas – Pologne
+Pas de convention.
+267. Pays-Bas – Portugal
 L’art. 5, par. 2 de la convention du 19 juillet 1979.
-93. Pays-Bas – Finlande
-Sans objet.
-94. Pays-Bas – Suède
-L’art. 4 et l’art. 24, par. 3 de la convention de sécurité sociale du 2 juillet 1976 en ce
-qui concerne les personnes résidant dans un Etat tiers.
+268. Pays-Bas – Slovénie
+Néant.
 
-113
+144
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Sécurité sociale
-
-95. Pays-Bas – Royaume-Uni
+269. Pays-Bas – Slovaquie
 Néant.
+270. Pays-Bas – Finlande
+Sans objet.
+271. Pays-Bas – Suède
+L’art. 4 et l’art. 24, par. 3 de la convention de sécurité sociale du 2 juillet 1976 en ce
+qui concerne les personnes résidant dans un Etat tiers.
+272. Pays-Bas – Royaume-Uni
+Néant.
+273. Autriche – Pologne
+L’art. 33, par. 3, de la Convention sur la sécurité sociale du 7 septembre 1998.
 Pays-Bas – Suisse
 L’art. 4, deuxième phrase de la convention de sécurité sociale du 27 mai 1970.
-96. Autriche – Portugal
+274. Autriche – Portugal
 Néant.
-97. Autriche – Finlande
+275. Autriche – Slovénie
+L’art. 37 de la Convention sur la sécurité sociale du 10 mars 1997.
+276. Autriche – Slovaquie
+Pas de convention.
+277. Autriche – Finlande
 a)
 
 L’art. 4 de la convention de sécurité sociale du 11 décembre 1985 modifiée
@@ -5816,65 +7078,126 @@ b)
 
 Le point II du protocole final à ladite convention en ce qui concerne les personnes résidant dans un Etat tiers.
 
-98. Autriche – Suède
+278. Autriche – Suède
 L’art. 5 de la convention de sécurité sociale du 21 mars 1996.
-99. Autriche – Royaume-Uni
+279. Autriche – Royaume-Uni
 a)
 
 L’art. 3 de la convention de sécurité sociale du 22 juillet 1981 modifiée par
 les conventions complémentaires no 1 du 9 décembre 1985 et no 2 du
 13 octobre 1992 en ce qui concerne les personnes résidant dans un Etat tiers.
 
+145
+
+0.831.109.268.1
 b)
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Le protocole relatif aux prestations en nature à ladite convention, à
 l’exception de l’art. 2, par. 3, en ce qui concerne les personnes ne pouvant
 demander de bénéficier des dispositions du chap. 1 du titre III du règlement.
 
+280. Pologne – Portugal
+Pas de convention.
+281. Pologne – Slovénie
+Néant.
+282. Pologne – Slovaquie
+Néant.
+283. Pologne – Finlande
+Sans objet.
+284. Pologne – Suède
+Néant.
+285. Pologne – Royaume-Uni
+Néant.
+286. Portugal – Slovénie
+Pas de convention.
+287. Portugal – Slovaquie
+Pas de convention.
 Autriche – Suisse
 L’art. 4 de la convention de sécurité sociale du 15 novembre 1967 modifiée par les
 conventions complémentaires no 1 du 17 mai 1973, no 2 du 30 novembre 1977, no 3
 du 14 décembre 1987 et no 4 du 11 décembre 1996, en ce qui concerne le paiement
 de prestations en espèces à des personnes résidant dans un Etat tiers.
-100. Portugal – Finlande
+288. Portugal – Finlande
 Sans objet.
-101. Portugal – Suède
+289. Portugal – Suède
 L’art. 6 de la convention de sécurité sociale du 25 octobre 1978.
-102. Portugal – Royaume-Uni
+290. Portugal – Royaume-Uni
 L’art. 2, par. 1 du protocole concernant le traitement médical du 15 novembre 1978.
-
-114
+291. Slovénie – Slovaquie
+Néant.
+146
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
+292. Slovénie – Finlande
+Pas de convention.
+293. Slovénie – Suède
+Néant.
+294. Slovénie – Royaume-Uni
+Néant.
+295. Slovaquie – Finlande
+Pas de convention.
+296. Slovaquie – Suède
+Pas de convention.
+297. Slovaquie – Royaume-Uni
+Néant.
 Portugal – Suisse
 L’art. 3 deuxième phrase de la convention de sécurité sociale du 11 septembre 1975
 modifiée par l’avenant du 11 mai 1994 en ce qui concerne le paiement de prestations
 en espèces à des personnes résidant dans un Etat tiers.
-103. Finlande – Suède
+298. Finlande – Suède
 Néant.
-104. Finlande – Royaume-Uni
+299. Finlande – Royaume-Uni
 Néant.
 Finlande – Suisse
 L’art. 5, par. 2 de la convention de sécurité sociale du 28 juin 1985.
-105. Suède – Royaume-Uni
+300. Suède – Royaume-Uni
 L’art. 4, par. 3 de la convention de sécurité sociale du 29 juin 1987.
 Suède – Suisse
 L’art. 5, par. 2 de la convention de sécurité sociale du 20 octobre 1978.
+République Tchèque–Suisse
+Néant
+Estonie–Suisse
+Pas de convention
+
+147
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+Chypre–Suisse
+Néant
+Lettonie–Suisse
+Pas de convention
+Lituanie–Suisse
+Pas de convention
+Hongrie–Suisse
+Néant
+Malte–Suisse
+Pas de convention
+Pologne–Suisse
+Pas de convention
+Slovénie–Suisse
+Néant
+Slovaquie–Suisse
+Néant.
 Royaume-Uni – Suisse
 L’art. 3, par. 1 et 2 de la convention de sécurité sociale du 21 février 1968 en ce qui
 concerne le paiement de prestations en espèces à des personnes résidant dans un Etat
 tiers.
 
-115
+148
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Sécurité sociale
-
-Annexe IV
+Annexe IV29
 (art. 37, par. 2, 38, par. 3, 45, par. 3, 46, par. 1, point b)
 et art. 46ter, par. 2 du règlement)
 
@@ -5899,15 +7222,49 @@ La législation concernant l’invalidité dans le régime de la sécurité soci
 d’outre-mer et le régime d’invalidité des anciens employés du Congo belge
 et du Ruanda-Urundi.
 
-B. Danemark
+B. République Tchèque
 Néant.
-C. Allemagne
+C. Danemark
 Néant.
-D. Espagne
+D. Allemagne
+Néant.
+E. Estonie
+
+29
+
+a)
+
+Les pensions d’invalidité accordées avant le 1er avril 2000 dans le cadre de
+la loi sur les allocations de l’Etat et qui sont maintenues dans le cadre de la
+loi sur l’assurance pension nationale.
+
+b)
+
+Les pensions nationales accordées pour invalidité conformément à la loi sur
+l’assurance pension nationale.
+
+c)
+
+Les pensions d’invalidité accordées conformément à la loi relative aux forces armées, à la loi relative au service de police, à la loi relative au ministère
+public, à la loi relative à la magistrature, à la loi relative aux rémunérations,
+pensions et autres garanties sociales des membres du Riigikogu et à la loi relative aux prestations officielles en faveur du président de la République.
+
+Mise à jour selon le prot. du 26 oct. 2004, en vigueur depuis le 1er avril 2006
+(RO 2008 4219).
+
+149
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+F. Grèce
+La législation relative au régime d’assurance agricole.
+G. Espagne
 Les législations relatives à l’assurance invalidité du régime général et des régimes
 spéciaux, à l’exception des régimes spéciaux des fonctionnaires, des forces armées
 et de l’administration judiciaire.
-E. France
+H. France
 1.
 
 Travailleurs salariés
@@ -5919,41 +7276,55 @@ Travailleurs non salariés
 La législation sur l’assurance invalidité des travailleurs non salariés
 agricoles.
 
-F. Grèce
-La législation relative au régime d’assurance agricole.
-G. Irlande
+I. Irlande
 La partie II, chap. 15, de la loi codifiée de 1993 sur la sécurité sociale (Social Welfare
 [Consolidation] Act 1993).
-116
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
-H. Italie
+J. Italie
 Néant.
-I. Luxembourg
+K. Chypre
 Néant.
-J. Pays-Bas
+L. Lettonie
+L’art. 16, par. 1 et 2, de la loi sur les pensions de l’Etat du 1er janvier 1996.
+M. Lituanie
+Néant.
+N. Luxembourg
+Néant.
+O. Hongrie
+Néant.
+P. Malte
+Néant.
+Q. Pays-Bas
 a)
+
+150
 
 La loi du 18 février 1966 sur l’assurance contre l’incapacité de travail,
 comme modifiée.
 
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
 b)
+
+0.831.109.268.1
 
 Loi du 24 avril 1997 sur l’assurance-incapacité de travail des indépendants
 (WAZ), comme modifiée.
 
-K. Autriche
+R. Autriche
 Néant.
-L. Portugal
+S. Pologne
 Néant.
-M. Finlande
+T. Portugal
+Néant.
+U. Slovénie
+Néant.
+V. Slovaquie
+Néant.
+W. Finlande
 Les pensions nationales pour les personnes qui sont nées handicapées ou qui le deviennent à un âge précoce [la loi nationale sur les pensions (547/93)].
-N. Suède
+X. Suède
 Néant.
-O. Royaume-Uni
+Y. Royaume-Uni
 a)
 
 Grande-Bretagne
@@ -5974,30 +7345,34 @@ Irlande du Nord de 1975 (Social Security Pensions [Northern Ireland] Order
 Suisse
 Néant.
 
-117
+151
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 B. Régimes spéciaux pour travailleurs non salariés au sens
-de l’art. 38, par. 3 et de l’art. 45, par. 3 du règlement
+de l’art. 38, par. 3 et de l’art. 45, par. 3 du règlement 1408/71
 A. Belgique
 Néant.
-B. Danemark
+B. République Tchèque
 Néant.
-C. Allemagne
+C. Danemark
+Néant.
+D. Allemagne
 L’assurance vieillesse des agriculteurs (Alterssicherung für Landwirte).
-D. Espagne
-Le régime d’abaissement de l’âge de retraite des travailleurs de la mer non salariés
-exerçant les activités décrites dans le décret royal no 2309 du 23 juillet 1970.
-E. France
+E. Estonie
 Néant.
 F. Grèce
 Néant.
-G. Irlande
+G. Espagne
+Le régime d’abaissement de l’âge de retraite des travailleurs de la mer non salariés
+exerçant les activités décrites dans le décret royal no 2309 du 23 juillet 1970.
+H. France
 Néant.
-H. Italie
+I. Irlande
+Néant.
+J. Italie
 Les régimes d’assurance pension pour (Assicurazione pensioni per):
 –
 
@@ -6035,6 +7410,10 @@ diplômés en sciences économiques (dottori commercialisti).
 
 experts-comptables et ingénieurs commerciaux (ragionieri e periti commerciali).
 
+152
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
 –
 
 conseillers du travail (consulenti del lavoro).
@@ -6047,25 +7426,44 @@ notaires (notai).
 
 agents en douane (spedizionieri doganali).
 
-118
+0.831.109.268.1
 
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+K. Chypre
+Néant.
+L. Lettonie
+Néant.
+M. Lituanie
+Néant.
+N. Luxembourg
+Néant.
+O. Hongrie
+Néant.
+P. Malte
+Néant.
+Q. Pays-Bas
+Néant.
+R. Autriche
+Néant.
+S. Pologne
+Néant.
+T. Portugal
+Néant.
+U. Slovénie
+Néant.
+V. Slovaquie
+Néant.
+W. Finlande
+Néant.
+
+153
 
 0.831.109.268.1
 
-I. Luxembourg
+Assurance-vieillesse et survivants, assurance-invalidité
+
+X. Suède
 Néant.
-J. Pays-Bas
-Néant.
-K. Autriche
-Néant.
-L. Portugal
-Néant.
-M. Finlande
-Néant.
-N. Suède
-Néant.
-O. Royaume-Uni
+Y. Royaume-Uni
 Néant.
 Suisse
 Néant.
@@ -6075,56 +7473,78 @@ renoncé au calcul de la prestation conformément à l’art. 46, par. 2
 du règlement
 A. Belgique
 Néant.
-B. Danemark
+B. République Tchèque
+Pensions d’invalidité (totale et partielle) et de survie (veuves, veufs, orphelins).
+C. Danemark
 Toutes les demandes de pension visées par la loi sur la pension sociale, à l’exception
 des pensions mentionnées à l’annexe IV partie D.
-C. Allemagne
+D. Allemagne
 Néant.
-D. Espagne
+E. Estonie
 Néant.
-
-119
-
-0.831.109.268.1
-
-Sécurité sociale
-
-E. France
+F. Grèce
+Néant.
+G. Espagne
+Néant.
+H. France
 Toutes les demandes d’allocations de retraite ou de survivants au titre des régimes
 de retraite complémentaire des travailleurs salariés, à l’exception des demandes de
 pensions de vieillesse ou de réversion du régime de retraite complémentaire du personnel navigant professionnel de l’aéronautique civile.
-F. Grèce
-Néant.
-G. Irlande
+I. Irlande
 Toutes les demandes de pensions de retraite, de pensions de vieillesse (contributives), de pensions de veuve (contributives) et de pensions de veuf (contributives).
-H. Italie
-Toutes les demandes de pensions d’invalidité, de retraite et de survie des travailleurs
-salariés ainsi que des catégories suivantes de travailleurs non salariés: cultivateurs
-directs, métayers, fermiers, artisans et personnes exerçant des activités commerciales.
-I. Luxembourg
-Néant.
-J. Pays-Bas
-Toutes les demandes de pension de vieillesse au titre de la loi du 31 mai 1956 sur
-l’assurance vieillesse généralisée, comme modifiée.
-K. Autriche
-Néant.
-L. Portugal
-Toutes les demandes de pensions d’invalidité, de vieillesse et de veuvage.
-M. Finlande
-Néant.
-N. Suède
-Toutes les demandes de pension de vieillesse de base et complémentaires, à
-l’exception des pensions visées à l’annexe IV, partie D.
-O. Royaume-Uni
-Toutes les demandes de pension de retraite et de veuve déterminées en application
-des dispositions du titre III chapitre 3 du règlement, à l’exception de celles pour lesquelles:
-
-120
+154
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
+J. Italie
+Toutes les demandes de pensions d’invalidité, de retraite et de survie des travailleurs
+salariés ainsi que des catégories suivantes de travailleurs non salariés: cultivateurs
+directs, métayers, fermiers, artisans et personnes exerçant des activités commerciales.
+K. Chypre
+Toutes les demandes de pensions de vieillesse, d’invalidité et de veuvage.
+L. Lettonie
+Néant.
+M. Lituanie
+Néant.
+N. Luxembourg
+Néant.
+O. Hongrie
+Les demandes de pension de vieillesse et d’invalidité lorsque le demandeur a acquis
+au moins 20 ans d’assurance en Hongrie. Les demandes de prestations de survie
+lorsque la personne décédée a acquis une pension complète exclusivement en vertu
+de la loi hongroise.
+P. Malte
+Néant.
+Q. Pays-Bas
+Toutes les demandes de pension de vieillesse au titre de la loi du 31 mai 1956 sur
+l’assurance vieillesse généralisée, comme modifiée.
+R. Autriche
+Néant.
+S. Pologne
+Toutes les demandes de pension de vieillesse, d’invalidité et de survie.»;
+T. Portugal
+Toutes les demandes de pensions d’invalidité, de vieillesse et de veuvage.
+U. Slovénie
+Néant.
+
+155
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+V. Slovaquie
+Néant.
+W. Finlande
+Néant.
+X. Suède
+Toutes les demandes de pension de vieillesse de base et complémentaires, à
+l’exception des pensions visées à l’annexe IV, partie D.
+Y. Royaume-Uni
+Toutes les demandes de pension de retraite et de veuve déterminées en application
+des dispositions du titre III chapitre 3 du règlement, à l’exception de celles pour lesquelles:
 a)
 
 au cours d’un exercice fiscal commençant le ou postérieur au 6 avril 1975:
@@ -6145,7 +7565,7 @@ base ainsi que de rentes de vieillesse du régime de prévoyance professionnelle
 
 D. Prestations et accords visés à l’art. 46ter, par. 2, point a)
 du règlement
-1. Prestations visées à l’art. 46ter, par. 2, point a) du règlement, dont le montant est
+1. Prestations visées à l’art. 46ter, par. 2, point a), du règlement, dont le montant est
 indépendant de la durée des périodes d’assurance ou de résidence accomplies:
 a)
 
@@ -6160,43 +7580,55 @@ résidence par des personnes auxquelles une pension a été servie au plus tard
 
 c)
 
+la pension nationale estonienne accordée conformément à la loi sur
+l’assurance pension nationale, les pensions de vieillesse accordées conformément à la loi sur le contrôle des comptes de l’État, à la loi relative au ser-
+
+156
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+vice de police et à la loi relative au ministère public, et les pensions de vieillesse et de survie accordées conformément à la loi relative au chancelier de
+justice, à la loi relative aux forces armées, à la loi relative à la magistrature,
+à la loi relative aux rémunérations, pensions et autres garanties sociales des
+membres du Riigikogu et à la loi relative aux prestations officielles en
+faveur du Président de la République;
+d)
+
 les pensions espagnoles de décès et de survivants octroyées dans le cadre des
 régimes généraux et spéciaux;
 
-d)
+e)
 
 l’allocation de veuvage de l’assurance veuvage du régime général français
 de sécurité sociale ou du régime des salariés agricoles;
 
-e)
+f)
 
 la pension de veuf ou de veuve invalide du régime général français de sécurité sociale ou du régime des salariés agricoles lorsqu’elle est calculée sur la
 base d’une pension d’invalidité du conjoint décédé, liquidée en application
-de l’art. 46, par. 1, point a) i);
-
-f)
-
-la pension de survie néerlandaise au titre de la loi du 21 décembre 1995 relative à l’assurance généralisée des survivants;
+de l’art. 46, par. 1, point a), sous i);
 
 g)
 
-les pensions nationales finlandaises déterminées conformément à la loi nationale sur les pensions du 8 juin 1956 et accordées au titre des dispositions
-transitoires de la loi nationale sur les pensions (547/93) ainsi que les suppléments de pension d’orphelin conformément à la loi sur les pensions de
-survie du 17 janvier 1969;
+la pension de survie néerlandaise au titre de la loi du 21 décembre 1995 relative à l’assurance généralisée des survivants;
 
-121
-
-0.831.109.268.1
 h)
 
-Sécurité sociale
+les pensions nationales finlandaises déterminées conformément à la loi
+nationale sur les pensions du 8 juin 1956 et accordées au titre des dispositions transitoires de la loi nationale sur les pensions (547/93) ainsi que les
+suppléments de pension d’orphelin conformément à la loi sur les pensions de
+survie du 17 janvier 1969;
+
+i)
 
 la pension de base suédoise complète accordée au titre de la législation sur la
 pension de base qui s’appliquait avant le 1er janvier 1993 et la pension de
 base complète accordée au titre des dispositions transitoires de la législation
 s’appliquant à partir de cette date.
 
-2. Prestations visées à l’art. 46ter, par. 2, point b) du règlement, dont le montant est
+2. Prestations visées à l’art. 46ter, par. 2, point b), du règlement, dont le montant est
 déterminé en fonction d’une période fictive censée être accomplie entre la date de
 réalisation du risque et une date ultérieure:
 a)
@@ -6216,35 +7648,51 @@ les pensions italiennes d’incapacité totale de travail (inabilità);
 
 d)
 
-les pensions luxembourgeoises d’invalidité et de survivants;
+les pensions lettonnes d’invalidité et de survivants pour lesquelles est prise
+en compte une période fictive d’assurance;
 
 e)
+
+les pensions lituaniennes d’invalidité et de survivants dans le cadre de
+l’assurance sociale;
+
+f)
+
+les pensions luxembourgeoises d’invalidité et de survivants;
+
+157
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+g)
+
+les pensions slovaques d’invalidité et les pensions d’invalidité partielle et
+pensions de survivants qui en sont dérivées;
+
+h)
 
 les pensions finlandaises d’emploi pour lesquelles ont été prises en compte
 les futures périodes conformément à la législation nationale;
 
-f)
+i)
 
 les pensions suédoises d’invalidité et de survivant pour lesquelles est prise
 en compte une période fictive d’assurance et les pensions suédoises de vieillesse pour lesquelles est prise en compte une période fictive déjà acquise.
 
-g)
+3. Accords visés à l’art. 46ter, par. 2, point b), sous i), du règlement, visant à éviter
+de prendre en considération deux ou plusieurs fois la même période fictive:
+a)
 
-les rentes (suisses) de survivants et d’invalidité selon la loi fédérale sur la
-prévoyance professionnelle vieillesse, survivants et invalidité du 25 juin
-198223.
+la convention nordique du 15 juin 1992 sur la sécurité sociale;
 
-3. Accords visés à l’art. 46ter, par. 2, point b) i) du règlement, visant à éviter de
-prendre en considération deux ou plusieurs fois la même période fictive:
-La convention nordique du 15 juin 1992 sur la sécurité sociale.
-L’accord sur la sécurité sociale du 28 avril 1997 conclu entre la République fédérale
-d’Allemagne et la Finlande.
+b)
 
-23
+l’accord sur la sécurité sociale du 28 avril 1997 conclu entre la République
+fédérale d’Allemagne et la Finlande..
 
-122
-
-RS 831.40
+158
 
 1. Régime général::
 – troisième groupe (tierce personne)
@@ -6261,7 +7709,7 @@ RS 831.40
 
 France
 
-123
+159
 
 Régimes appliqués par les institutions des Etats
 membres ayant pris la décision reconnaissant l’état
@@ -6346,7 +7794,7 @@ Régimes appliqués par les institutions des Etats
 membres ayant pris la décision reconnaissant l’état
 d’invalidité
 
-124
+160
 
 Luxembourg – Invalidité ouvriers
 – Invalidité employés
@@ -6355,7 +7803,7 @@ Italie
 
 Etats membres
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Concordance
 
@@ -6420,7 +7868,7 @@ OSSOM
 
 Italie
 
-125
+161
 
 1. Régime général:
 – invalidité ouvriers
@@ -6589,7 +8037,7 @@ Régime des gens de mer
 
 0.831.109.268.1
 
-126
+162
 
 *
 **
@@ -6683,7 +8131,7 @@ membres ayant pris la
 décision reconnaissant
 l’état d’invalidité
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Nonconcordance
 Nonconcordance
@@ -6745,7 +8193,7 @@ Belgique
 
 France
 
-127
+163
 
 Régimes appliqués par les institutions des Etats membres
 ayant pris la décision reconnaissant l’état d’invalidité
@@ -6814,9 +8262,9 @@ Régimes appliqués par les institutions italienne auxquelles s’impose la déc
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-Annexe VI
+Annexe VI30
 
 Modalités particulières d’application des législations de certains
 Etats membres
@@ -6853,15 +8301,21 @@ régime général d’invalidité et du régime des marins les périodes d’ass
 5. Les périodes d’assurance vieillesse accomplies par des travailleurs non salariés
 sous la législation belge avant l’entrée en vigueur de la législation sur l’incapacité de
 travail des travailleurs indépendants sont considérées comme des périodes accomplies sous cette dernière législation, pour l’application de l’art. 46, par. 2 du règlement.
-6. Pour déterminer si les conditions auxquelles la législation belge subordonne
-l’acquisition du droit aux prestations de chômage sont satisfaites, sont seulement
-prises en considération les journées de travail salarié; toutefois, les journées assimi128
+
+30
+
+164
+
+Mise à jour selon le prot. du 26 oct. 2004, en vigueur depuis le 1er avril 2006
+(RO 2008 4219).
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-lées au sens de ladite législation sont prises en considération dans la mesure où les
+6. Pour déterminer si les conditions auxquelles la législation belge subordonne
+l’acquisition du droit aux prestations de chômage sont satisfaites, sont seulement
+prises en considération les journées de travail salarié; toutefois, les journées assimilées au sens de ladite législation sont prises en considération dans la mesure où les
 journées qui les ont précédées Etaient des journées de travail salarié.
 7. Pour l’application des dispositions de l’art. 72 et de l’art. 79, par. 1, point a) du
 règlement, il est tenu compte des périodes d’emploi et/ou d’assurance accomplies
@@ -6900,16 +8354,18 @@ travailleurs indépendants, si l’intéressé, au moment où s’est produite l
 règlement.
 
 12. Le fait dommageable visé à l’art. 1 de la loi du 9 mars 1953 réalisant certains
-ajustements en matière de pensions militaires et accordant la gratuité des soins médicaux et pharmaceutiques aux invalides militaires du temps de paix, constitue un
-accident du travail ou une maladie professionnelle au sens du chap. 4 du titre III du
-règlement.
-129
+ajustements en matière de pensions militaires et accordant la gratuité des soins mé165
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-B. Danemark
+dicaux et pharmaceutiques aux invalides militaires du temps de paix, constitue un
+accident du travail ou une maladie professionnelle au sens du chap. 4 du titre III du
+règlement.
+B. République Tchèque
+Néant.
+C. Danemark
 1. ...
 2. En cas de résidence ou de séjour au Danemark, les travailleurs, salariés ou non
 salariés, demandeurs et titulaires de pension ou de rente, ainsi que les membres de
@@ -6950,19 +8406,18 @@ d)
 Les périodes à prendre en compte en vertu des points b) et c) ne seront cependant pas retenues lorsqu’elles coïncident avec les périodes prises en
 considération pour le calcul de la pension due à l’intéressé en vertu de la législation sur l’assurance obligatoire d’un autre Etat membre, ou lorsqu’elles
 coïncident avec les périodes au cours desquelles l’intéressé a bénéficié d’une
-pension au titre d’une telle législation. Ces périodes seront cependant retenues si le montant annuel de ladite pension est inférieur à la moitié du montant de base de la pension sociale.
+pension au titre d’une telle législation. Ces périodes seront cependant rete-
 
-4. Les dispositions du règlement n’affectent pas les dispositions transitoires des lois
-danoises du 7 juin 1972 concernant le droit à pension des ressortissants danois qui
-ont effectivement résidé au Danemark pendant une durée déterminée, immédiatement avant la date de la demande. Toutefois, la pension est attribuée, dans les conditions prévues pour les ressortissants danois, aux ressortissants des autres Etats mem-
-
-130
+166
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-bres qui ont effectivement résidé au Danemark pendant l’année précédant immédiatement la date de la demande.
+nues si le montant annuel de ladite pension est inférieur à la moitié du montant de base de la pension sociale.
+4. Les dispositions du règlement n’affectent pas les dispositions transitoires des lois
+danoises du 7 juin 1972 concernant le droit à pension des ressortissants danois qui
+ont effectivement résidé au Danemark pendant une durée déterminée, immédiatement avant la date de la demande. Toutefois, la pension est attribuée, dans les conditions prévues pour les ressortissants danois, aux ressortissants des autres Etats membres qui ont effectivement résidé au Danemark pendant l’année précédant immédiatement la date de la demande.
 5. a)
 
 Les périodes au cours desquelles un travailleur frontalier, qui a sa résidence
@@ -7000,18 +8455,18 @@ base pour le calcul des indemnités journalières au cours des périodes accompl
 7. L’art. 46bis, par. 3, point d) et l’art. 46quater, par. 1 et 3 du règlement et l’art. 7,
 par. 1 du règlement d’application ne s’appliquent pas aux pensions liquidées dans le
 cadre de la législation danoise.
+
+167
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 8. Pour l’application de l’art. 67 du règlement, les prestations de chômage des travailleurs non salariés assurés au Danemark sont calculées selon la législation danoise.
 9. Si le bénéficiaire d’une pension de retraite, éventuellement anticipée, danoise a
 également droit à une pension de survivant d’un autre Etat membre, ces pensions
 sont considérées, pour l’application de la législation danoise, comme étant des prestations de même nature au sens de l’art. 46bis, par. 1 du règlement, à la condition
 toutefois que la personne dont les périodes d’assurance ou de résidence servent de
-
-131
-
-0.831.109.268.1
-
-Sécurité sociale
-
 base au calcul de la pension de survivant ait accompli des périodes de résidence au
 Danemark.
 10. Une personne couverte par un régime spécial des fonctionnaires qui réside au
@@ -7027,7 +8482,7 @@ qui n’a pas droit à une pension danoise,
 peut se voir réclamer par les autorités compétentes le paiement du coût des prestations en nature servies au Danemark, dans la mesure où celles-ci sont couvertes par
 le régime spécial concerné et/ou par le régime d’assurance complémentaire personnelle. La présente disposition s’applique également au conjoint et aux enfants âgés
 de moins de 18 ans d’une personne se trouvant dans cette situation.
-C. Allemagne
+D. Allemagne
 1. Les dispositions de l’art. 10 du règlement ne portent pas atteinte aux dispositions
 en vertu desquelles les accidents (et maladies professionnelles) survenus hors du territoire de la République fédérale d’Allemagne, ainsi que les périodes accomplies
 hors de ce territoire, ne donnent pas lieu ou ne donnent lieu que dans certaines
@@ -7051,6 +8506,12 @@ sécurité sociale entraîne des charges exceptionnelles pour certaines institut
 d’assurance maladie, ces charges peuvent être totalement ou partiellement compensées. L’organisme allemand de liaison «assurance maladie – étranger» (Krankenversicherung – Ausland), Bonn, décide de cette compensation d’un commun accord
 avec les autres fédérations centrales de caisses de maladie. Les ressources nécessaires à la mise en œuvre de la compensation sont réparties entre l’ensemble des institutions d’assurance maladie, proportionnellement au nombre moyen des membres au
 cours de l’année précédente.
+168
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
 4. L’art. 7 du livre VI du code social est applicable aux ressortissants des autres
 Etats membres ainsi qu’aux apatrides et réfugiés résidant sur le territoire des autres
 Etats membres, selon les modalités suivantes.
@@ -7058,13 +8519,7 @@ Si les conditions générales sont remplies, des cotisations volontaires peuvent
 versées à l’assurance pension allemande:
 a)
 
-132
-
 lorsque l’intéressé a son domicile ou sa résidence sur le territoire de la République fédérale d’Allemagne;
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
 
 b)
 
@@ -7099,6 +8554,13 @@ au titre d’un régime spécial d’assurance vieillesse d’exploitants agrico
 à la condition de durée d’assurance requise pour l’assujettissement à la cotisation au
 sens de l’art. 27 de la loi sur l’assurance vieillesse des agriculteurs (Gesetz über die
 Alterssicherung der Landwirte – GAL) à la condition:
+
+169
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 a)
 
 que la déclaration motivant l’assujettissement soit déposée dans les délais
@@ -7113,12 +8575,6 @@ titre du régime d’assurance vieillesse des agriculteurs.
 12. Les périodes d’assurance obligatoire accomplies sous la législation d’un autre
 Etat membre, soit au titre d’un régime spécial d’artisans ou, à défaut, au titre d’un
 régime spécial de travailleurs non salariés ou au titre du régime général, sont prises
-133
-
-0.831.109.268.1
-
-Sécurité sociale
-
 en compte pour justifier l’existence des dix-huit années de cotisations obligatoires
 requises pour l’exemption de l’affiliation obligatoire à l’assurance pension des artisans non salariés.
 13. Pour l’application de la législation allemande sur l’affiliation obligatoire des
@@ -7147,19 +8603,19 @@ fonctionnaires et en ce qui concerne les périodes d’imputation suivant imméd
 17. Pour l’octroi des prestations aux personnes nécessitant des soins intensifs,
 conformément aux art. 53 et suivants du livre V du code social (SGB V), dans le
 cadre de l’aide accordée sous forme de prestations en nature, l’institution du lieu de
-résidence tient compte des périodes d’assurance, d’emploi ou de résidence accomplies en vertu de la législation d’un autre Etat membre, comme s’il s’agissait de périodes accomplies en vertu de la législation applicable à cette institution.
+résidence tient compte des périodes d’assurance, d’emploi ou de résidence accom170
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+plies en vertu de la législation d’un autre Etat membre, comme s’il s’agissait de périodes accomplies en vertu de la législation applicable à cette institution.
 18. Le titulaire d’une pension ou d’une rente en vertu de la législation allemande et
 d’une pension ou d’une rente en vertu de la législation d’un autre Etat membre est
 censé, pour l’application de l’art. 27 du règlement, avoir droit aux prestations en
 nature de l’assurance maladie maternité s’il est, en vertu de l’art. 8, par. 1, point 4 du
 livre V du code social (SGB V), exempté de l’obligation d’assurance maladie
 (Krankenversicherung).
-134
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
 19. Une période d’assurance pour éducation d’enfants conformément à la législation
 allemande est valide même pour la période pendant laquelle le travailleur salarié
 concerné a éduqué l’enfant dans un autre Etat membre pour autant que ce travailleur
@@ -7186,7 +8642,77 @@ droit à la fois à une pension en vertu du Beamtenversorgungsrecht et à une pe
 en vertu de la législation d’un autre Etat membre.
 23. Le chap. 4 ne s’applique pas aux personnes bénéficiant de prestations en nature
 servies par une assurance accident au titre d’un régime des fonctionnaires et du personnel assimilé.
-D. Espagne
+E. Estonie
+Néant.
+171
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+F. Grèce
+1. ...
+2. La loi no 1469/84 relative à l’affiliation volontaire au régime d’assurance pension
+pour les ressortissants grecs et les ressortissants étrangers d’origine grecque est applicable aux ressortissants d’autres Etats membres, aux apatrides et aux réfugiés résidant sur le territoire d’un Etat membre, conformément au deuxième alinéa.
+Pour autant que les autres conditions de ladite loi soient satisfaites, des cotisations
+peuvent être versées:
+a)
+
+lorsque la personne concernée est domiciliée ou réside sur le territoire d’un
+Etat membre et a, en outre, dans le passé, été affiliée à titre obligatoire au
+régime d’assurance pension grec ou
+
+b)
+
+indépendamment du lieu de domicile ou de résidence, lorsque la personne
+concernée a, dans le passé, soit résidé en Grèce pendant dix ans, avec ou
+sans interruption, soit été affiliée au régime grec, à titre obligatoire ou volontaire, pendant une période de mille cinq cents jours.
+
+3. Contrairement à ce qui est prévu par la législation pertinente appliquée par
+l’OGA, les périodes de pension dues en raison d’un accident de travail ou d’une
+maladie professionnelle conformément à la législation d’un Etat membre qui prévoit
+un cadre spécifique pour ces risques, et dès lors qu’elles coïncident avec des périodes d’emploi dans le secteur agricole en Grèce, seront considérées comme des périodes d’assurance au titre de la législation appliquée par l’OGA au sens défini au
+point r) de l’art. 1 du règlement.
+4. Dans le cadre de la législation grecque, l’application de l’art. 49, par. 2 du règlement est subordonnée à la condition que le nouveau calcul visé à l’article précité ne
+se fasse pas au détriment de l’intéressé.
+5. Lorsque les dispositions statutaires des caisses auxiliaires grecques d’assurance
+pension prévoient la possibilité de reconnaître des périodes d’assurance vieillesse
+obligatoire, accomplies auprès d’institutions grecques d’assurance légale de base,
+ces dispositions sont également applicables à des périodes d’assurance obligatoire de
+la branche «pensions», accomplies sous la législation de tout autre Etat membre, relevant du champ d’application matériel du règlement.
+6. Le travailleur assujetti jusqu’au 31 décembre 1992 à l’assurance obligatoire d’un
+autre Etat membre, et qui est soumis à l’assurance obligatoire grecque (régime légal
+de base) pour la première fois après le 1er janvier 1993, est considéré comme un
+«ancien assuré» au sens des dispositions de la loi n° 2084/92.
+7. Les fonctionnaires publics en activités ou en retraite, le personnel assimilé ainsi
+que les membres de leurs familles, couvertes par un régime spécial en matière de
+soins de santé, peuvent bénéficier des prestations en nature de maladie et de maternité en cas de nécessité immédiate au cours d’un séjour sur le territoire d’un autre
+Etat membre ou lorsqu’ils s’y rendent pour recevoir les soins appropriés à leur état
+de santé avec l’autorisation préalable de l’institution compétente grecque, selon les
+modalités prévues à l’art. 22, par. 1, points a) et c), à l’art. 22, par. 3 et à l’art. 31,
+point a) du présent règlement, dans les mêmes conditions que les travailleurs salariés
+172
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+et non salariés couverts par la législation grecque de sécurité sociale (régimes légaux).
+8. L’art. 22ter est applicable par analogie à tous les fonctionnaires publics, au personnel assimilé et aux membres de leur famille couverts par un régime spécial grec
+en matière de soins de santé.
+7. En ce qui concerne les fonctionnaires et le personnel assimilé recrutés jusqu’au
+31 décembre 1982, les dispositions du titre III, chap. 2 et 3, du règlement sont applicables par analogie si les intéressés ont accompli des périodes d’assurance dans un
+autre Etat membre, dans le cadre d’un régime spécial de pension des fonctionnaires
+ou du personnel assimilé ou d’un régime général, à condition que les intéressés aient
+été employés comme fonctionnaires ou comme personnel assimilé conformément
+aux dispositions de la législation grecque.
+8. Dans les cas où aucun droit à pension n’a été acquis dans le cadre d’un régime
+spécial des fonctionnaires et du personnel assimilé, l’application des dispositions de
+l’art. 43bis, par. 2, et de l’art. 51bis, par. 2, est sans préjudice de l’application de la
+législation grecque (code des pensions civiles et militaires) en matière de transfert
+des périodes d’assurance d’un régime spécial des fonctionnaires au régime général
+d’assurance des salariés, par le versement des cotisations requises.
+G. Espagne
 1. L’obligation d’exercer une activité salariée ou non, ou d’avoir été antérieurement
 assuré à titre obligatoire contre le même risque dans le cadre d’un régime établi au
 bénéfice des travailleurs salariés ou indépendants du même Etat membre, prévue à
@@ -7194,13 +8720,6 @@ l’art. 1, point a) iv) du présent règlement, n’est pas opposable aux perso
 conformément aux dispositions du décret royal no 317/1985 du 6 février 1985 sont
 affiliées à titre volontaire au régime général de sécurité sociale, en leur qualité de
 fonctionnaire ou d’employé au service d’une organisation internationale intergouvernementale.
-
-135
-
-0.831.109.268.1
-
-Sécurité sociale
-
 2. Les avantages offerts par le décret royal no 2805/79 du 7 décembre 1979 sur
 l’affiliation volontaire au régime général de sécurité sociale, seront étendus en application du principe de l’égalité de traitement aux ressortissants des autres Etats membres, réfugiés et apatrides, résidant sur le territoire communautaire, qui cessent
 d’être couverts à titre obligatoire par le système espagnol de sécurité sociale, en raison de leur entrée au service d’une organisation internationale.
@@ -7214,6 +8733,11 @@ moment de la réalisation du risque ou, à défaut, au cas où une prestation es
 due en vertu de la législation d’un autre Etat membre pour le même risque.
 Toutefois, cette dernière condition est censée être remplie dans le cas visé à
 l’art. 48, par. 1.
+173
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 b)
 
@@ -7250,16 +8774,9 @@ accidents du travail ou les maladies professionnelles au sens du titre III, chap
 règlement et aux fins de son application.
 7. a)
 
-136
-
-Dans la mesure où elles concernent des prestations en nature, les dispositions du titre III, chap. 1, sections 2 à 7, ne s’appliquent pas aux bénéficiaires du régime spécial des fonctionnaires, des forces armées et de l’admi-
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
-nistration judiciaire qui sont couverts par le «Mutualismo administrativo»
+Dans la mesure où elles concernent des prestations en nature, les dispositions du titre III, chap. 1, sections 2 à 7, ne s’appliquent pas aux bénéficiaires du régime spécial des fonctionnaires, des forces armées et de l’administration judiciaire qui sont couverts par le «Mutualismo administrativo»
 espagnol.
+
 b)
 
 Cependant, si une personne couverte par un de ces régimes réside dans un
@@ -7272,13 +8789,21 @@ aux prestations en nature servies en vertu de la législation nationale de l’E
 membre de résidence. Le cas échéant, cela peut se faire moyennant une référence à l’art. 17bis du règlement.
 
 8. Nonobstant les dispositions du point 7, pour les prestations en nature, les dispositions de l’art. 27 du règlement sont réputées s’appliquer à toute personne qui a
-droit à la fois à une pension en vertu d’un régime spécial des fonctionnaires, des forces armées ou de l’administration judiciaire et à une pension en vertu de la législation d’un autre Etat membre.
+droit à la fois à une pension en vertu d’un régime spécial des fonctionnaires, des for-
+
+174
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+ces armées ou de l’administration judiciaire et à une pension en vertu de la législation d’un autre Etat membre.
 9. Le régime spécial des étudiants espagnols («Seguro escolar») ne se fonde pas,
 pour la reconnaissance des prestations, sur l’accomplissement de périodes d’assurance, périodes d’emploi ou périodes de résidence, telles que définies à l’art. 1,
 points r), s) et sbis), du règlement. Par conséquent, les institutions espagnoles ne
 peuvent délivrer, aux fins de la totalisation des périodes, les certificats correspondants. Néanmoins, le régime spécial des étudiants espagnols s’appliquera aux étudiants qui sont ressortissants d’autres Etats membres et qui étudient en Espagne,
 dans les mêmes conditions que les étudiants de nationalité espagnole.
-E. France
+H. France
 1. a)
 
 L’allocation aux vieux travailleurs salariés ainsi que l’allocation aux vieux
@@ -7301,12 +8826,6 @@ d’activité salariée ou assimilée ou, selon le cas, les périodes d’activi
 salariée accomplies sur le territoire des départements européens et des départements d’outre-mer (Guadeloupe, Guyane, Martinique et Réunion) de la
 République française.
 
-137
-
-0.831.109.268.1
-
-Sécurité sociale
-
 2. L’allocation spéciale et l’indemnité cumulable prévues par la législation spéciale
 de sécurité sociale dans les mines ne sont servies qu’aux travailleurs occupés dans
 les mines de France.
@@ -7324,6 +8843,12 @@ régime français ne doit être exercée ni sur le territoire français, ni sur 
 le travailleur salarié ou non salarié doit, à la date de la demande d’admission
 au bénéfice de la loi, justifier soit d’avoir résidé en France pendant au moins
 dix années consécutives ou non, soit d’avoir été soumis à la législation française, à titre obligatoire ou facultatif continué, pendant la même durée.
+
+175
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Les conditions qui précèdent valent également pour l’application aux ressortissants
 des autres États membres des dispositions permettant à un travailleur salarié français
@@ -7361,12 +8886,6 @@ Ces dispositions sont applicables par analogie aux bénéficiaires de l’art. 2
 par. 2 et 3 et des art. 28 et 29 du règlement.
 
 7. Nonobstant les art. 73 et 74 du règlement, les allocations de logement, l’allocation de garde d’enfant à domicile, l’aide à la famille pour l’emploi d’une assistante
-138
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
 maternelle agréée et l’allocation parentale d’éducation ne sont accordées qu’aux intéressés et aux membres de leur famille résidant sur le territoire français.
 8. Tout travailleur salarié qui a cessé d’être assujetti à la législation française relative à l’assurance veuvage du régime général français de sécurité sociale ou du régime des salariés agricoles est censé avoir la qualité d’assuré au titre de cette législation au moment de la réalisation du risque, aux fins de l’application des dispositions du titre III chap. 3 du règlement, s’il est assuré en tant que travailleur salarié au
 titre de la législation d’un autre Etat membre au moment de la réalisation du risque
@@ -7374,81 +8893,20 @@ ou, à défaut, au cas où une prestation de survivant est due en vertu de la l�
 relative aux travailleurs salariés d’un autre Etat membre. Toutefois, cette condition
 est censée être remplie dans le cas visé à l’art. 48, par. 1.
 9. La législation française applicable à un travailleur salarié ou à un ancien travailleur salarié pour l’application du chap. 3 du titre III du règlement s’entend conjointement du ou des régimes de base d’assurance vieillesse et du ou des régimes de retraite complémentaire auxquels l’intéressé a été soumis.
-F. Grèce
-1. ...
-2. La loi no 1469/84 relative à l’affiliation volontaire au régime d’assurance pension
-pour les ressortissants grecs et les ressortissants étrangers d’origine grecque est applicable aux ressortissants d’autres Etats membres, aux apatrides et aux réfugiés résidant sur le territoire d’un Etat membre, conformément au deuxième alinéa.
-Pour autant que les autres conditions de ladite loi soient satisfaites, des cotisations
-peuvent être versées:
-a)
 
-lorsque la personne concernée est domiciliée ou réside sur le territoire d’un
-Etat membre et a, en outre, dans le passé, été affiliée à titre obligatoire au
-régime d’assurance pension grec ou
+176
 
-b)
-
-indépendamment du lieu de domicile ou de résidence, lorsque la personne
-concernée a, dans le passé, soit résidé en Grèce pendant dix ans, avec ou
-sans interruption, soit été affiliée au régime grec, à titre obligatoire ou volontaire, pendant une période de mille cinq cents jours.
-
-3. Contrairement à ce qui est prévu par la législation pertinente appliquée par
-l’OGA, les périodes de pension dues en raison d’un accident de travail ou d’une
-maladie professionnelle conformément à la législation d’un Etat membre qui prévoit
-un cadre spécifique pour ces risques, et dès lors qu’elles coïncident avec des périodes d’emploi dans le secteur agricole en Grèce, seront considérées comme des périodes d’assurance au titre de la législation appliquée par l’OGA au sens défini au
-point r) de l’art. 1 du règlement.
-4. Dans le cadre de la législation grecque, l’application de l’art. 49, par. 2 du règlement est subordonnée à la condition que le nouveau calcul visé à l’article précité ne
-se fasse pas au détriment de l’intéressé.
-5. Lorsque les dispositions statutaires des caisses auxiliaires grecques d’assurance
-pension prévoient la possibilité de reconnaître des périodes d’assurance vieillesse
-139
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Sécurité sociale
-
-obligatoire, accomplies auprès d’institutions grecques d’assurance légale de base,
-ces dispositions sont également applicables à des périodes d’assurance obligatoire de
-la branche «pensions», accomplies sous la législation de tout autre Etat membre, relevant du champ d’application matériel du règlement.
-6. Le travailleur assujetti jusqu’au 31 décembre 1992 à l’assurance obligatoire d’un
-autre Etat membre, et qui est soumis à l’assurance obligatoire grecque (régime légal
-de base) pour la première fois après le 1er janvier 1993, est considéré comme un
-«ancien assuré» au sens des dispositions de la loi n° 2084/92.
-7. Les fonctionnaires publics en activités ou en retraite, le personnel assimilé ainsi
-que les membres de leurs familles, couvertes par un régime spécial en matière de
-soins de santé, peuvent bénéficier des prestations en nature de maladie et de maternité en cas de nécessité immédiate au cours d’un séjour sur le territoire d’un autre
-Etat membre ou lorsqu’ils s’y rendent pour recevoir les soins appropriés à leur état
-de santé avec l’autorisation préalable de l’institution compétente grecque, selon les
-modalités prévues à l’art. 22, par. 1, points a) et c), à l’art. 22, par. 3 et à l’art. 31,
-point a) du présent règlement, dans les mêmes conditions que les travailleurs salariés
-et non salariés couverts par la législation grecque de sécurité sociale (régimes légaux).
-8. L’art. 22ter est applicable par analogie à tous les fonctionnaires publics, au personnel assimilé et aux membres de leur famille couverts par un régime spécial grec
-en matière de soins de santé.
-7. En ce qui concerne les fonctionnaires et le personnel assimilé recrutés jusqu’au
-31 décembre 1982, les dispositions du titre III, chap. 2 et 3, du règlement sont applicables par analogie si les intéressés ont accompli des périodes d’assurance dans un
-autre Etat membre, dans le cadre d’un régime spécial de pension des fonctionnaires
-ou du personnel assimilé ou d’un régime général, à condition que les intéressés aient
-été employés comme fonctionnaires ou comme personnel assimilé conformément
-aux dispositions de la législation grecque.
-8. Dans les cas où aucun droit à pension n’a été acquis dans le cadre d’un régime
-spécial des fonctionnaires et du personnel assimilé, l’application des dispositions de
-l’art. 43bis, par. 2, et de l’art. 51bis, par. 2, est sans préjudice de l’application de la
-législation grecque (code des pensions civiles et militaires) en matière de transfert
-des périodes d’assurance d’un régime spécial des fonctionnaires au régime général
-d’assurance des salariés, par le versement des cotisations requises.
-G. Irlande
+I. Irlande
 1. En cas de résidence ou de séjour en Irlande, les travailleurs salariés ou non salariés, les chômeurs, les demandeurs et titulaires de pension ou de rente ainsi que les
 membres de leur famille visés à l’art. 19, par. 1, à l’art. 22, par. 1 et 3, à l’art. 25,
 par. 1 et 3, à l’art. 26, par. 1 et aux art. 28bis, 29 et 31 du règlement, bénéficient gratuitement de l’ensemble des soins médicaux prévus par la législation irlandaise lorsque la charge de ces prestations incombe à l’institution d’un Etat membre autre que
 l’Irlande.
 2. Les membres de la famille d’un travailleur salarié ou non salarié qui est soumis à
 la législation d’un Etat membre autre que l’Irlande et qui satisfait aux prestations,
-140
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
 compte tenu, le cas échéant, de l’art. 18 du règlement, bénéficient, lorsqu’ils résident
 en Irlande, gratuitement de l’ensemble des soins médicaux prévus par la législation
 irlandaise. La charge des prestations ainsi servies incombe à l’institution à laquelle
@@ -7479,6 +8937,13 @@ travailler au sens de la législation irlandaise.
 7. Pour l’application de l’art. 44, par. 2, le travailleur salarié est censé avoir demandé expressément qu’il soit sursis à la liquidation de la pension de vieillesse à
 laquelle il aurait droit en vertu de la législation irlandaise, s’il n’a pas pris effectivement sa retraite lorsque cette condition est requise pour obtenir la pension de vieillesse.
 8. ...
+
+177
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 9. Un chômeur qui retourne en Irlande après l’expiration de la période de trois mois
 pendant laquelle il a continué à bénéficier des prestations en vertu de la législation
 de l’Irlande en application de l’art. 69, par. 1 du règlement peut prétendre aux prestations de chômage, nonobstant l’art. 69, par. 2, s’il satisfait aux conditions fixées
@@ -7493,19 +8958,26 @@ ii)
 
 faire de l’Irlande l’Etat compétent pour servir des prestations prévues par les
 art. 18 ou 38 ou par l’art. 39 par. 1 du règlement.
-141
-
-0.831.109.268.1
-
-Sécurité sociale
 
 11. Le droit au complément de revenu familial au titre de la seule législation irlandaise est suspendu lorsque, durant la même période et pour le même membre de la
 famille, les prestations familiales sont dues uniquement en vertu de la législation du
 Royaume-Uni, ou en application des art. 73, 74, 77, 78 ou 78bis du règlement jusqu’à
 concurrence du montant de ces prestations.
-H. Italie
+J. Italie
 Néant.
-I. Luxembourg
+K. Chypre
+Aux fins de l’application des dispositions de l’art. 18, par. 1, de l’art. 38, de l’art. 45,
+par. 1 à 3, de l’art. 64, de l’art. 67, par. 1 et 2, et de l’art. 72 du règlement, pour toute
+période commençant le 6 octobre 1980 ou après cette date, une semaine d’assurance
+dans le cadre de la législation de la République de Chypre est déterminée en divisant
+le total des revenus assurables pour la période concernée par le montant hebdomadaire des revenus assurables de base applicable durant l’exercice de contribution, à
+condition que le nombre de semaines ainsi déterminé ne dépasse pas le nombre de
+semaines calendrier durant la période en cause.
+L. Lettonie
+Néant.
+M. Lituanie
+Néant.
+N. Luxembourg
 1. Par dérogation aux dispositions de l’art. 94 par. 2 du règlement, les périodes
 d’assurance ou assimilées accomplies par un travailleur salarié ou non salarié sous la
 législation luxembourgeoise d’assurance pension, d’invalidité, de vieillesse ou de
@@ -7513,6 +8985,13 @@ décès, soit avant le 1er janvier 1946, soit avant une date antérieure fixée 
 convention bilatérale ne seront prises en considération pour l’application de cette
 législation que dans la mesure où l’intéressé justifie de six mois d’assurance sous le
 régime luxembourgeois postérieurement à la date entrant en ligne de compte. Dans
+
+178
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
 le cas où plusieurs conventions bilatérales entrent en jeu, sont prises en considération les périodes d’assurance ou assimilées à partir de la date la plus ancienne.
 2. Pour l’attribution de la part fixe dans les pensions luxembourgeoises, les périodes
 d’assurance accomplies sous la législation luxembourgeoise par des travailleurs salariés ou non salariés ne résidant pas sur le territoire luxembourgeois sont assimilées à
@@ -7535,26 +9014,28 @@ fonctionnaires ou du personnel assimilé d’un autre Etat membre, les dispositi
 la législation luxembourgeoise sur l’assurance rétroactive sont suspendues.
 7. La validation de périodes par le régime statutaire luxembourgeois est opérée en
 fonction des seules périodes luxembourgeoises.
-
-142
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
 8. Les personnes qui bénéficient d’une protection en matière d’assurance-maladie
 au Grand-duché de Luxembourg et qui poursuivent des études dans un autre Etat
 membre sont dispensées de l’affiliation en tant qu’étudiant au titre de la législation
 du pays d’études.
-J. Pays-Bas
+O. Hongrie
+Néant.
+P. Malte
+Néant.
+Q. Pays-Bas
 1. Assurance frais de maladie
 a)
 
 En ce qui concerne le droit aux prestations en nature en vertu de la législation néerlandaise, il y a lieu d’entendre par bénéficiaire des prestations en
 nature, aux fins de l’application du chap. 1 du titre III, la personne assurée
+179
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 ou coassurée en vertu de l’assurance visée par la loi néerlandaise sur les
 caisses de maladie.
-
 b)
 
 ...
@@ -7569,10 +9050,12 @@ leurs proches parents (loi générale sur les pensions civiles),
 – les pensions au titre de la loi du 6 octobre 1966 (Staatsblad 445) portant
 nouvelle réglementation des pensions des militaires et de leurs proches
 parents (loi générale sur les pensions des militaires),
-– les pensions au titre de la loi du 15 février 1967 (Staatsblad 138) portant nouvelle réglementation des pensions des membres du personnel
+–
+les pensions au titre de la loi du 15 février 1967 (Staatsblad 138) portant nouvelle réglementation des pensions des membres du personnel
 des chemins de fer néerlandais et de leurs proches parents (loi sur les
 pensions des chemins de fer),
-– les pensions au titre du règlement relatif aux conditions de service des
+–
+les pensions au titre du règlement relatif aux conditions de service des
 chemins de fer néerlandais (RDV 1964 NS),
 – les prestations à titre de pension avant l’âge de 65 ans en vertu d’un régime de pension ayant pour but de fournir une assistance vieillesse aux
 travailleurs et anciens travailleurs, ou les prestations à titre de retraite
@@ -7587,12 +9070,6 @@ l’art. 22, par. 1, point b) et par. 3 en relation avec le par. 1, point b), au
 art. 25 et 26, qui ont droit à des prestations en vertu de la législation d’un autre Etat membre, ne sont pas assurés en vertu de la loi générale sur les frais
 de maladie exceptionnels (Algemene Wet Bijzondere Ziektekosten).
 
-143
-
-0.831.109.268.1
-
-Sécurité sociale
-
 2. Application de la législation néerlandaise sur l’assurance vieillesse généralisée
 (AOW)
 a)
@@ -7606,7 +9083,13 @@ Par dérogation à l’art. 7 de l’AOW, peut également obtenir l’assimilati
 titulaire qui n’a résidé ou travaillé aux Pays-Bas qu’avant le 1er janvier 1957
 selon les conditions énoncées ci-dessus.
 
+180
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
 b)
+
+0.831.109.268.1
 
 La réduction visée à l’art. 13, par. 1 de l’AOW n’est pas applicable aux années civiles ou aux parties d’années civiles antérieures à la date du 2 août
 1989 durant lesquelles, entre sa quinzième et sa soixante-cinquième année,
@@ -7644,13 +9127,7 @@ Les points a), b), c) et d) ne sont applicables que si le titulaire a résidé d
 six ans sur le territoire d’un ou de plusieurs Etats membres après l’âge de 59
 ans accomplis et tant qu’il réside sur le territoire de l’un de ces Etats membres.
 
-144
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
 f)
-
-0.831.109.268.1
 
 Par dérogation à l’art. 45, par. 1, de l’AOW (loi relative à l’assurance généralisée vieillesse) et à l’art. 63, par. 1, de l’ANW (loi relative à l’assurance
 généralisée des survivants), le conjoint d’un travailleur salarié ou non salarié
@@ -7660,6 +9137,13 @@ législations pour les seules périodes postérieures à la date du 2 août 1989
 durant lesquelles le travailleur salarié ou non salarié est ou a été soumis à
 l’assurance obligatoire en vertu des législations précitées. Cette autorisation
 prend fin le jour où se termine la période d’assurance obligatoire du travailleur salarié ou non salarié.
+
+181
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 Cette autorisation prend fin le jour où se termine la période d’assurance obligatoire du travailleur salarié ou non salarié. Toutefois, cette autorisation ne
 prend pas fin lorsque l’assurance obligatoire du travailleur salarié ou non salarié a été interrompue par suite du décès du travailleur et que sa veuve perçoit une rente dans le cadre de la loi relative à l’assurance généralisée des
 survivants.
@@ -7673,7 +9157,6 @@ Pour le conjoint d’un travailleur salarié ou non salarié devenu assuré obli
 fixée conformément aux dispositions relatives à la fixation de la prime
 d’assurance volontaire en vertu de l’assurance vieillesse généralisée et de
 l’assurance généralisée des survivants.
-
 g)
 
 L’autorisation visée au point f) n’est accordée que si le conjoint du travailleur salarié ou non salarié a fait part à la Sociale Verzekeringsbank, dans un
@@ -7686,12 +9169,6 @@ auquel s’appliquent les dispositions de l’art. 14, par. 1, de l’art. 14bis
 ou de l’art. 17 du règlement ne peut faire usage de la possibilité prévue au
 point f) quatrième alinéa si ledit conjoint, conformément aux seules dispositions de la législation néerlandaise, est déjà ou a déjà été autorisé à s’assurer
 librement.
-
-145
-
-0.831.109.268.1
-
-Sécurité sociale
 
 h)
 
@@ -7708,6 +9185,12 @@ d’assurance générale vieillesse (AOW).
 
 3. Application de la législation néerlandaise relative à l’assurance généralisée des
 survivants
+182
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
 a)
 
 Tout travailleur salarié ou non salarié qui a cessé d’être assujetti à la législation néerlandaise relative à l’assurance généralisée des survivants est censé
@@ -7743,19 +9226,13 @@ l’application de l’art. 46, par. 2, du règlement, les périodes d’assuran
 4. Application de la législation néerlandaise relative à l’incapacité de travail
 a)
 
-146
-
 Tout travailleur salarié ou non salarié qui a cessé d’être assuré au titre de la
 loi du 18 février 1966 relative à l’assurance contre l’incapacité de travail
 (WAO) et/ou au titre de la loi du 11 décembre 1975 relative à l’incapacité de
 travail (AAW) et la loi du 24 avril 1997 sur l’assurance incapacité de travail
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
 des indépendants est censé l’être encore au moment de la réalisation du risque, aux fins de l’application des dispositions du titre III, chap. 3, du règlement, s’il est assuré pour ce même risque au titre de la législation d’un autre
 Etat membre ou, à défaut, au cas où une prestation est due en vertu de la législation d’un autre Etat membre pour le même risque. Toutefois, cette dernière condition est censée être remplie dans le cas visé à l’art. 48, par. 1.
+
 b)
 
 Si, en application du point a), l’intéressé a droit à une prestation d’invalidité
@@ -7764,9 +9241,17 @@ l’art. 46, par. 2 du règlement:
 i) conformément aux dispositions prévues par la loi du 18 février 1966
 précitée (WAO), si l’intéressé, au moment où s’est produite l’incapacité
 de travail, était assuré pour ce risque au titre de la législation d’un autre
+183
+
+0.831.109.268.1
+
+ii)
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 Etat membre en tant que travailleur salarié au sens de l’art. 1, point a),
 du règlement;
-ii) conformément aux dispositions prévues par la loi du 24 avril 1997 sur
+conformément aux dispositions prévues par la loi du 24 avril 1997 sur
 l’assurance incapacité de travail des indépendants, si l’intéressé, au
 moment où s’est produite l’incapacité du travail:
 – était assuré pour ce risque au titre de la législation d’un autre Etat
@@ -7800,12 +9285,6 @@ en vertu de la loi sur les suppléments. Le droit à ce supplément et le montan
 de celui-ci sont exclusivement calculés sur la base des dispositions de la loi
 sur les suppléments.
 
-147
-
-0.831.109.268.1
-
-Sécurité sociale
-
 5. Application de la législation néerlandaise sur les allocations familiales
 a)
 
@@ -7823,6 +9302,13 @@ fixé selon les modalités prévues par le règlement d’application visé à
 l’art. 98 du règlement.
 
 6. Application de certaines dispositions transitoires
+
+184
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
 L’art. 45, par. 1, n’est pas d’application lors de l’appréciation du droit aux prestations en vertu des dispositions transitoires des législations sur l’assurance vieillesse
 généralisée (art. 46), sur l’assurance généralisée des veuves et des orphelins et sur
 l’assurance généralisée contre l’incapacité de travail.
@@ -7830,7 +9316,7 @@ l’assurance généralisée contre l’incapacité de travail.
 La personne qui exerce aux Pays-Bas une activité, autre qu’une activité exercée dans
 le cadre d’une relation de travail, pour le compte d’une société à responsabilité limitée dans laquelle elle a un «intérêt considérable» au sens de la législation néerlandaise (c’est-à-dire un intérêt donnant au moins 50 % des droits de vote) est considérée, pour l’application des dispositions du titre II du règlement, comme une personne
 exerçant une activité salariée.
-K. Autriche
+R. Autriche
 1. L’application du règlement ne porte pas atteinte aux dispositions du droit autrichien relatives au transfert des périodes d’assurance, par le versement d’un montant
 correspondant, en cas de passage d’un régime général à un régime spécial de fonctionnaires ou inversement.
 2. Pour l’application de l’art. 46, par. 2, du règlement, il n’est pas tenu compte des
@@ -7842,13 +9328,6 @@ législation autrichienne, le jour d’ouverture du droit à pension (Stichtag) 
 vertu de la législation autrichienne, des personnes dont la situation en matière de
 sécurité sociale a été affectée pour des raisons politiques, religieuses ou imputables à
 leur famille.
-
-148
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
 5. L’art. 22, par. 1, point a), du règlement s’applique également aux personnes assurées contre la maladie dans le cadre d’une loi autrichienne sur la protection de certaines catégories de personnes ayant subi un préjudice (Versorgungsgesetze).
 6. Aux fins de l’application du règlement, les prestations servies au titre de la loi sur
 la protection des forces armées (Heeresversorgungsgesetz – HVG) sont considérées
@@ -7856,13 +9335,32 @@ comme des prestations servies au titre d’accidents du travail et de maladies p
 7. L’allocation spéciale au titre de la loi sur l’allocation spéciale du 30 novembre
 1973 (Sonderunterstützungsgesetz) est considérée, pour l’application du règlement,
 comme pension de vieillesse.
-L. Portugal
+
+185
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+S. Pologne
+Aux fins de l’application de l’art. 88 de la Charte des enseignants du 26 janvier
+1982, en ce qui concerne le droit des enseignants à une retraite anticipée, les périodes d’emploi comme enseignant accomplies dans le cadre de la législation d’un
+autre Etat membre sont considérées comme des périodes d’emploi accomplies
+comme enseignant dans le cadre de la législation polonaise, et la cessation d’une
+relation d’emploi d’enseignant accomplie dans le cadre de la législation d’un autre
+Etat membre est considérée comme la cessation d’une relation d’emploi
+d’enseignant dans le cadre de la législation polonaise.»;
+T. Portugal
 En ce qui concerne les personnes couvertes par le régime spécial des fonctionnaires
 et du personnel assimilé, qui ne travaillent plus pour l’administration portugaise au
 moment de leur départ à la retraite ou de la détermination de leurs droits à pension,
 le dernier salaire versé par cette administration est pris en compte aux fins du calcul
 de la pension.
-M. Finlande
+U. Slovénie
+Néant.
+V. Slovaquie
+Néant.
+W. Finlande
 1. Pour déterminer s’il doit être tenu compte de la période comprise entre la date de
 réalisation de l’éventualité ouvrant droit à pension et l’âge d’admission à la pension
 (période future) lors du calcul du montant de la pension finlandaise des salariés, les
@@ -7882,15 +9380,15 @@ payer un supplément en cas de retard dans l’examen de la demande de prestatio
 pour l’application des dispositions de la législation finlandaise à ce sujet, les demandes adressées à un institution d’un autre Etat auquel s’applique ce règlement sont
 réputées avoir été introduites à la date à laquelle cette demande et ses annexes sont
 parvenues à l’institution compétente en Finlande.
-4. Lors de l’application des dispositions du titre III, chap. 3, du règlement, le travailleur salarié ou non salarié qui n’est plus assuré au titre du régime national des
-pensions est censé rester assuré si, au moment où le risque se concrétise, il est assuré
-au titre de la législation d’un autre Etat membre ou, lorsque tel n’est pas le cas, s’il a
-149
+186
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Sécurité sociale
-
+4. Lors de l’application des dispositions du titre III, chap. 3, du règlement, le travailleur salarié ou non salarié qui n’est plus assuré au titre du régime national des
+pensions est censé rester assuré si, au moment où le risque se concrétise, il est assuré
+au titre de la législation d’un autre Etat membre ou, lorsque tel n’est pas le cas, s’il a
 droit à une pension correspondant au même risque selon la législation d’un autre
 Etat membre. Cette dernière condition est toutefois censée être remplie dans le cas
 visé à l’art. 48, par. 1.
@@ -7908,7 +9406,7 @@ elle est redevable du coût des prestations en nature qui lui sont servies en Fi
 ainsi qu’aux membres de sa famille, dans la mesure où ces prestations sont couvertes
 par le régime spécial des fonctionnaires et par le régime d’assurance complémentaire
 personnelle.
-N. Suède
+X. Suède
 1. Lors de l’application de l’art. 72 du règlement, pour déterminer le droit d’une
 personne à des prestations familiales, les périodes d’assurance accomplies dans un
 autre Etat membre sont assimilées à des périodes de cotisation définies sur la base
@@ -7933,21 +9431,20 @@ a)
 à laquelle les dispositions du titre III, chap. 1, sections 2 à 7, ne sont pas
 applicables et
 
+187
+
+0.831.109.268.1
 b)
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 qui n’a pas droit à une pension suédoise,
 
 est redevable du coût des soins médicaux donnés en Suède selon les barèmes applicables, en vertu de la législation suédoise, aux non-résidents, dans la mesure où les
 soins donnés sont couverts par le régime spécial concerné et/ou par le régime
-d’assurance complémentaire personnelle. La présente disposition s’applique égale150
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
-ment au conjoint et aux enfants âgés de moins de 18 ans d’une personne se trouvant
+d’assurance complémentaire personnelle. La présente disposition s’applique également au conjoint et aux enfants âgés de moins de 18 ans d’une personne se trouvant
 dans cette situation.
-O. Royaume-Uni
+Y. Royaume-Uni
 1. Lorsqu’une personne réside habituellement sur le territoire de Gibraltar ou a été,
 depuis sa dernière arrivée sur ce territoire, tenue de cotiser sous la législation de Gibraltar en qualité de travailleur salarié, et qu’elle demande, en raison d’incapacité de
 travail, de maternité ou de chômage, à être exemptée du versement des cotisations
@@ -7980,25 +9477,25 @@ prestation de survie immédiatement avant l’âge de la retraite, ou bénéfici
 
 3. a)
 
+188
+
 Si des prestations de chômage prévues par la législation du Royaume-Uni
 sont servies à une personne en vertu de l’art. 71, par. 1, point a) ii) ou
 point b) ii), du règlement, les périodes d’assurance, d’emploi ou d’activité
 non salariée accomplies par cette personne sous la législation d’un autre Etat
 membre sont considérées, pour l’ouverture du droit aux prestations pour enfants (child benefit), que la législation du Royaume-Uni subordonne à une
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
 période de présence en Grande-Bretagne ou, le cas échéant, en Irlande du
 Nord, comme des périodes de présence en Grande-Bretagne ou, le cas
 échéant, en Irlande du Nord.
-
 b)
 
 Si, en vertu du titre II du règlement, à l’exclusion de l’art. 13, par. 2, point f),
 la législation du Royaume-Uni est applicable à un travailleur salarié ou non
-151
-
-0.831.109.268.1
-
-Sécurité sociale
-
 salarié qui ne satisfait pas à la condition requise par la législation du
 Royaume-Uni pour l’ouverture du droit aux prestations pour enfants (child
 benefit):
@@ -8011,6 +9508,7 @@ d’assurance, d’emploi ou d’activité non salariée accomplies par ledit
 travailleur, sous la législation d’un autre Etat membre sont considérées
 comme des périodes de présence en Grande-Bretagne ou, le cas
 échéant, en Irlande du Nord, aux fins du respect cette condition.
+
 c)
 
 En ce qui concerne les demandes d’allocations familiales (family allowances) au titre de la législation de Gibraltar, les points a) et b) s’appliquent par
@@ -8039,19 +9537,19 @@ d’Irlande du Nord, ou travailleur salarié (employed person) sous la législat
 
 7. Le règlement ne s’applique pas aux dispositions de la législation du RoyaumeUni destinées à mettre en vigueur un accord de sécurité sociale conclu entre le
 Royaume-Uni et un Etat tiers.
+
+189
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 8. Pour l’application du titre III chap. 3 du règlement, il n’est tenu compte ni des
 cotisations proportionnelles versées par l’assuré sous la législation du Royaume-Uni,
 ni des prestations proportionnelles de vieillesse payables sous cette législation. Le
 montant des prestations proportionnelles s’ajoute au montant de la prestation due en
 vertu de la législation du Royaume-Uni, déterminé conformément audit chapitre, la
 somme des deux montants constituant la prestation effectivement due à l’intéressé.
-
-152
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
-
 9. ...
 10. Pour l’application du règlement relatif aux prestations non contributives de
 l’assurance sociale et à l’assurance chômage (non-contributory social insurance benefits and unemployment insurance ordinance) à Gibraltar, toute personne à qui le
@@ -8085,21 +9583,21 @@ cette semaine;
 ii) pour chaque semaine d’assurance, d’activité non salariée ou de résidence comme travailleur non salarié, l’intéressé est censé avoir payé
 une cotisation de classe 2 en tant que travailleur non salarié;
 
+190
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
 c)
+
+0.831.109.268.1
 
 pour chaque semaine complète pour laquelle il peut faire état d’une période
 assimilée à une période d’assurance, d’emploi, d’activité non salariée ou de
 résidence, l’intéressé est censé avoir bénéficié d’un crédit de cotisations ou
 de salaires, selon le cas, dans la limite nécessaire pour porter son facteur
 «gain» global de cette année d’imposition au niveau requis pour faire de
-
-153
-
-0.831.109.268.1
-
-Sécurité sociale
-
 cette année d’imposition une année à prendre en compte au sens de la législation du Royaume-Uni sur l’octroi de crédits de cotisations ou de salaires.
+
 13.2. Pour l’application de l’art. 46, par. 2, point b), du règlement:
 a)
 
@@ -8137,7 +9635,12 @@ loi sur les pensions de sécurité sociale 1975 (Social Security Pensions Act
 Irlande du Nord 1975 (Social Security Pensions [Northern Ireland] Order
 1975);
 
+191
+
+0.831.109.268.1
 b)
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 une moyenne des surplus de facteurs «gain» est calculée conformément à
 l’art. 47, par. 1, point b), du règlement, interprété comme indiqué au point a)
@@ -8146,12 +9649,6 @@ Royaume-Uni par le nombre d’années d’imposition sur le revenu au sens de
 la législation du Royaume-Uni (y compris les fractions d’année), accomplies
 sous cette législation à partir du 6 avril 1978 durant la période d’assurance
 en cause.
-
-154
-
-Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
-
-0.831.109.268.1
 
 15.2. Pour le calcul du montant de la part de pension qui consiste en un élément additionnel au sens de la législation du Royaume-Uni, les termes «périodes
 d’assurance et de résidence» figurant à l’art. 46, par. 2, du règlement désignent les
@@ -8189,8 +9686,14 @@ date des trois jours ci-après à quiconque était antérieurement assujetti à 
 du Royaume-Uni en tant que travailleur salarié ou non salarié:
 a)
 
+192
+
 le jour où la résidence est transférée dans l’autre Etat membre visé à
 l’art. 13, par. 2, point f;
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
 
 b)
 
@@ -8203,14 +9706,7 @@ c)
 le dernier jour de toute période de service de prestations britanniques en matière de maladie, maternité (y compris les prestations en nature pour lesquelles le Royaume-Uni est l’Etat compétent) ou prestation de chômage qui:
 i) a pris cours avant la date de transfert de résidence dans un autre Etat
 membre ou, si elle a débuté à une date ultérieure,
-155
-
-0.831.109.268.1
-ii)
-
-Sécurité sociale
-
-a suivi immédiatement l’exercice d’une activité salariée ou non salariée
+ii) a suivi immédiatement l’exercice d’une activité salariée ou non salariée
 dans un autre Etat membre, alors que cette personne était assujettie à la
 législation du Royaume-Uni.
 
@@ -8238,55 +9734,89 @@ prestations familiales sont dues uniquement en vertu de la législation irlandai
 en application des art. 73, 74, 77, 78 ou 78bis du règlement jusqu’à concurrence du
 montant de ces prestations.
 Suisse
-1. L’art. 2 de la loi fédérale sur l’assurance-vieillesse et survivants24 ainsi que
-l’art. 1 de la loi fédérale sur l’assurance-invalidité25, qui régissent l’assurance facultative dans ces branches d’assurance pour les ressortissants suisses résidant dans
-un Etat auquel le présent accord ne s’applique pas, sont applicables aux personnes
-résidant hors de Suisse ressortissants des autres Etats auxquels le présent accord
-s’applique ainsi qu’aux réfugiés et apatrides résidant sur le territoire de ces Etats,
-lorsque ces personnes déclarent leur adhésion à l’assurance facultative au plus tard
-une année à compter du jour où elles ont cessé d’être assurées à l’assurancevieillesse, survivants et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans.
+1. L’art. 2 de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et
+survivants31 ainsi que l’art. 1 de la loi fédérale du 19 juin 1959 sur l’assuranceinvalidité32, qui régissent l’assurance facultative dans ces branches d’assurance pour
+les ressortissants suisses résidant dans un Etat auquel le présent accord ne s’applique
+pas, sont applicables aux personnes résidant hors de Suisse ressortissants des autres
+Etats auxquels le présent accord s’applique ainsi qu’aux réfugiés et apatrides résidant sur le territoire de ces Etats, lorsque ces personnes déclarent leur adhésion à
+31
+32
+
+RS 831.10
+RS 831.20
+
+193
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+l’assurance facultative au plus tard une année à compter du jour où elles ont cessé
+d’être assurées à l’assurance-vieillesse, survivants et invalidité suisse après une
+période d’assurance ininterrompue d’au moins cinq ans.
 2. Lorsqu’une personne cesse d’être assurée à l’assurance-vieillesse, survivants et
 invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans,
 elle a le droit de continuer l’assurance avec l’accord de l’employeur, si elle travaille
 dans un Etat auquel le présent accord ne s’applique pas pour le compte d’un employeur en Suisse et si elle en fait la demande dans un délai de 6 mois à compter du
 jour où elle cesse d’être assurée.
-24
-25
+3. Assurance obligatoire dans l’assurance maladie suisse et possibilités d’exemption.
+a)
 
-156
+Les dispositions légales suisses sur l’assurance maladie obligatoire sont applicables aux personnes suivantes qui ne résident pas en Suisse:
+i) les personnes soumises aux dispositions légales suisses en vertu du titre II du règlement;
+ii) les personnes pour lesquelles la Suisse est l’Etat compétent en vertu des
+art. 28, 28bis ou 29 du règlement;
+iii) les personnes admises au bénéfice de prestations de chômage de
+l’assurance suisse;
+iv) les membres de la famille des personnes visées aux points i) et iii) ou
+d’un travailleur salarié ou non salarié qui réside en Suisse et est assuré
+dans le cadre de l’assurance maladie suisse, lorsque ces membres de la
+famille ne résident pas dans l’un des Etats suivants: Danemark, Espagne, Hongrie, Portugal, Suède et Royaume-Uni;
+v) les membres de la famille, des personnes visées au point ii) ou d’un titulaire de pension qui réside en Suisse et est assuré dans le cadre de
+l’assurance maladie suisse, lorsque ces membres de la famille ne résident pas dans l’un des Etats suivants: Danemark, Portugal, Suède et
+Royaume-Uni.
+On entend par ‹membres de la famille› les personnes définies comme
+membres de la famille dans la législation de l’Etat de résidence.
 
-RS 831.10
-RS 831.20
+b)
+
+Les personnes visées au point a) peuvent sur demande être exemptées de
+l’assurance obligatoire tant qu’elles résident dans l’un des Etats suivants et
+peuvent prouver qu’elles y bénéficient d’une couverture en cas de maladie:
+Allemagne, Autriche, France, Italie et, dans les cas visés au point a) iv) et v),
+Finlande.
+Cette demande:
+aa) doit être déposée dans les trois mois qui suivent la survenance de
+l’obligation de s’assurer en Suisse; lorsque, dans des cas justifiés, la
+demande est déposée après ce délai, l’exemption déploie ses effets dès
+le début de l’assujettissement à l’assurance obligatoire;
+bb) vaut pour l’ensemble des membres de la famille qui résident dans le
+même Etat.;
+
+194
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-3. Assurance obligatoire dans l’assurance-maladie suisse et possibilités d’exemption
-a)
-
-Sont assurées obligatoirement dans l’assurance-maladie suisse les personnes
-suivantes qui ne résident pas en Suisse:
-i) les personnes soumises aux dispositions légales suisses en vertu du titre
-II du règlement;
-ii) les personnes pour lesquelles la Suisse est l’Etat compétent en vertu des
-art. 28, 28bis ou 29 du règlement;
-iii) les personnes au bénéfice de prestations de chômage de l’assurance
-suisse;
-iv) les membres de la famille de ces personnes ou d’un travailleur qui réside en Suisse et est assuré dans l’assurance-maladie suisse, lorsque ces
-membres de famille ne résident pas dans l’un des Etats suivants: Danemark, Espagne, Portugal, Suède, Royaume-Uni.
-
-b)
-
-Les personnes mentionnées à la let. a) peuvent sur demande être exemptées
-de l’assurance obligatoire si elles résident dans l’un des Etats suivants et
-prouvent qu’elles y bénéficient d’une couverture en cas de maladie: Allemagne, Autriche, Finlande et, dans les cas visés sous la let. a) i)–iii), au Portugal. Cette demande doit être déposée dans les trois mois qui suivent la survenance de l’obligation de s’assurer en Suisse; lorsque la demande est déposée après ce délai, l’assurance déploie ses effets dès l’affiliation.
-
-4. Les personnes qui résident en Allemagne, Autriche, Belgique ou aux Pays-Bas
-mais qui sont assurées en Suisse pour les soins en cas de maladie bénéficient en cas
-de séjour en Suisse de l’application par analogie de l’art. 20, première et deuxième
-phrase du règlement. Dans ces cas, l’assureur suisse prend en charge la totalité des
-coûts facturés.
+3bis. Lorsqu’une personne soumise aux dispositions légales suisses en vertu du
+titre II du règlement est assujettie pour l’assurance maladie aux dispositions légales
+d’un autre Etat partie au présent accord en application du point 3 b), les coûts des
+prestations en nature en cas d’accident non professionnel sont répartis pour moitié
+entre l’assureur suisse contre les accidents professionnels et non professionnels et les
+maladies professionnelles et l’institution d’assurance maladie de l’autre Etat, lorsqu’il existe un droit à ces prestations de la part des deux organismes. L’assureur
+suisse contre les accidents professionnels et non professionnels et les maladies
+professionnelles prend à sa charge l’intégralité des coûts en cas d’accident professionnel, d’accident sur le chemin du travail ou de maladie professionnelle, même s’il
+existe un droit à prestations de la part d’un organisme d’assurance maladie du pays
+de résidence.
+3ter. Les personnes qui travaillent mais ne résident pas en Suisse et qui sont affiliées
+à l’assurance maladie légale de leur Etat de résidence en application du point 3 b),
+bénéficient des dispositions de l’art. 22, par. 1, point a), pour tout état venant à
+nécessiter des prestations lors d’un séjour en Suisse.;
+4. Les personnes qui résident en Allemagne, Hongrie, Autriche, Belgique ou aux
+Pays-Bas mais qui sont assurées en Suisse pour les soins en cas de maladie bénéficient en cas de séjour en Suisse de l’application par analogie de l’art. 20, première et
+deuxième phrase du règlement. Dans ces cas, l’assureur suisse prend en charge la
+totalité des coûts facturés.
 5. Pour l’application des art. 22, 22a, 22b, 22c, 25 et 31 du règlement, l’assureur
 suisse prend en charge la totalité des coûts facturés.
 6. Le remboursement des prestations d’assurance-maladie versées par l’institution
@@ -8296,94 +9826,88 @@ l’art. 93 du règlement (CEE) no 574/72.
 d’un autre Etat auquel le présent accord s’applique sont prises en compte pour réduire ou lever une éventuelle réserve dans l’assurance d’indemnités journalières en
 cas de maternité ou de maladie lorsque la personne s’assure auprès d’un assureur
 suisse dans les trois mois après sa sortie de l’assurance étrangère.
-8. Tout travailleur salarié ou non salarié qui n’est plus assuré selon la législation
-suisse sur l’assurance-invalidité est considéré, pour l’application du titre III chap. 3
-du règlement, comme assuré par cette assurance pour l’octroi d’une rente d’invalidité ordinaire
-a)
-
-pendant la durée d’un an à compter de l’interruption de travail ayant précédé
-l’invalidité, s’il a dû renoncer à son activité lucrative en Suisse suite à un accident ou à une maladie et si l’invalidité a été constatée dans ce pays; il est
-
-157
+8. Sans préjudice des dispositions du titre III du règlement, tout travailleur salarié
+ou non salarié qui n’est plus assujetti à la législation suisse sur l’assurance invalidité
+est considéré comme assuré par cette assurance pendant une durée d’un an à compter
+du jour de l’interruption du travail ayant précédé l’invalidité s’il a dû renoncer à son
+activité lucrative en Suisse à la suite d’un accident ou d’une maladie et si l’invalidité
+a été constatée dans ce pays; il est tenu de payer des cotisations à l’assurance vieillesse, survivants et invalidité comme s’il était domicilié en Suisse. Cette disposition
+ne s’applique pas s’il est soumis à la législation d’un autre Etat membre conformément à l’art. 13, par. 2, points a) à e), aux art. 14 à 14 septies ou à l’art. 17 du règlement.;
+9. Lorsqu’une personne qui exerçait en Suisse une activité lucrative salariée ou non
+salariée couvrant ses besoins vitaux a dû cesser son activité à la suite d’un accident
+ou d’une maladie et qu’elle n’est plus soumise à la législation suisse sur l’assurance
+195
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-tenu de payer des cotisations à l’assurance-vieillesse, survivants et invalidité
-comme s’il était domicilié en Suisse;
-b)
+invalidité, elle est considérée comme couverte par cette assurance pour l’octroi de
+mesures de réadaptation et durant toute la période pendant laquelle elle bénéficie de
+ces mesures, à condition qu’elle n’ait pas repris une nouvelle activité hors de Suisse.
 
-pour la période pendant laquelle il bénéficie de mesures de réadaptation de
-la part de l’assurance-invalidité après la cessation de son activité lucrative; il
-reste soumis à l’obligation de cotiser à l’assurance-vieillesse, survivants et
-invalidité;
-
-c)
-
-dans les cas où les points a) et b) ne sont pas applicables,
-i) s’il est assuré au titre de la législation sur l’assurance-vieillesse, survivants ou invalidité d’un autre Etat auquel le présent accord s’applique à
-la date à laquelle le risque assuré est réalisé au sens de la législation
-suisse sur l’assurance-invalidité; ou
-ii) s’il a droit à une pension au titre de l’assurance-invalidité ou vieillesse
-d’un autre Etat auquel le présent accord s’applique ou s’il perçoit une
-telle pension; ou
-iii) s’il est incapable de travailler alors qu’il est soumis à la législation d’un
-autre Etat auquel le présent accord s’applique et a droit au versement de
-prestations de la part d’une assurance-maladie ou accident de cet Etat
-ou s’il reçoit une telle prestation; ou
-iv) s’il a droit, pour cause de chômage, au versement de prestations de la
-part de l’assurance-chômage d’un autre Etat auquel le présent accord
-s’applique ou s’il reçoit une telle prestation; ou
-v) s’il a travaillé en Suisse comme frontalier et que, pendant les trois années ayant immédiatement précédé la réalisation du risque selon la
-législation suisse, il a versé des cotisations au titre de cette législation
-pendant au moins douze mois.
-
-9. Le point 8, let. a), est applicable par analogie pour l’octroi de mesures de réadaptation de l’assurance-invalidité suisse.
-
-158
+196
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-Annexe VII
+Annexe VII33
 
 Cas dans lesquels une personne est soumise simultanément à la
 législation de deux Etats membres
 (art. 14quater point b) du règlement)
 1. Exercice d’une activité non salariée en Belgique et d’une activité salariée dans un
-autre Etat membre.
-2. Exercice d’une activité non salariée au Danemark et d’une activité salariée dans
-un autre Etat membre par une personne résidant au Danemark.
-3. Pour les régimes agricoles d’assurance accident et d’assurance vieillesse: exercice d’une activité non salariée agricole en Allemagne et d’une activité salariée dans
-un autre Etat membre.
-4. Exercice d’une activité non salariée en Espagne et d’une activité salariée dans un
-autre Etat membre par une personne résidant en Espagne.
-5. Exercice d’une activité non salariée en France et d’une activité salariée dans un
-autre Etat membre, sauf le Luxembourg.
-6. Exercice d’une activité non salariée: agricole en France et d’une activité salariée
+autre État membre.
+2. Exercice d’une activité non salariée en République tchèque et d’une activité
+salariée dans un autre État membre.
+3. Exercice d’une activité non salariée au Danemark et d’une activité salariée dans
+un autre État membre par une personne résidant au Danemark.
+4. Pour les régimes agricoles d’assurance accident et d’assurance vieillesse: exercice d’une activité non salariée agricole en Allemagne et d’une activité salariée dans
+un autre État membre.
+5. Exercice d’une activité non salariée en Estonie et d’une activité salariée dans un
+autre État membre par une personne résidant en Estonie.
+6. Pour le régime d’assurance des non-salariés: exercice d’une activité non salariée
+en Grèce et d’une activité salariée dans un autre État membre.
+7. Exercice d’une activité non salariée en Espagne et d’une activité salariée dans un
+autre État membre par une personne résidant en Espagne.
+8. Exercice d’une activité non salariée en France et d’une activité salariée dans un
+autre État membre, sauf le Luxembourg.
+9. Exercice d’une activité non salariée agricole en France et d’une activité salariée
 au Luxembourg.
-7. Pour le régime d’assurance des non-salariés: exercice d’une activité non salariée
-en Grèce et d’une activité salariée dans un autre Etat membre.
-8. Exercice d’une activité non salariée en Italie et d’une activité salariée dans un
-autre Etat membre.
-9. …
-10. Exercice d’une activité non salariée au Portugal et d’une activité salariée dans
-un autre Etat membre.
-11. Exercice d’une activité non salariée en Finlande et d’une activité salariée dans
-un autre Etat membre par une personne résidant en Finlande.
-12. Exercice d’une activité non salariée en Suède et d’une activité salariée dans un
-autre Etat membre par une personne résidant en Suède.
-Exercice d’une activité non salariée en Suisse et d’une activité salariée dans tout autre Etat auquel le présent accord est applicable.
+10. Exercice d’une activité non salariée en Italie et d’une activité salariée dans un
+autre État membre.
+11. Exercice d’une activité non salariée à Chypre et d’une activité salariée dans un
+autre État membre par une personne résidant à Chypre.
+12. Exercice d’une activité non salariée à Malte et d’une activité salariée dans un
+autre État membre.
+13. Exercice d’une activité non salariée au Portugal et d’une activité salariée dans
+un autre État membre.
+14. Exercice d’une activité non salariée en Finlande et d’une activité salariée dans
+un autre État membre par une personne résidant en Finlande.
+15. Exercice d’une activité non salariée en Slovaquie et d’une activité salariée dans
+un autre État membre.
+33
 
-159
+Nouvelle teneur selon le prot. du 26 oct. 2004, en vigueur depuis le 1er avril 2006
+(RO 2008 4219).
+
+197
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
-Annexe VIII
+16. Exercice d’une activité non salariée en Suède et d’une activité salariée dans un
+autre État membre par une personne résidant en Suède.».
+
+198
+
+Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
+
+0.831.109.268.1
+
+Annexe VIII34
 
 Régimes qui prévoient pour les orphelins que des allocations
 familiales ou des allocations supplémentaires spéciales
@@ -8402,48 +9926,80 @@ c)
 
 Prestations familiales prévues dans le régime des anciens employés du Congo belge et du Rwanda-Urundi.
 
-B. Danemark
+B. République Tchèque
+Néant.
+C. Danemark
 Les allocations familiales spéciales pour enfants à charge ainsi que les allocations
 familiales ordinaires ou supplémentaires allouées lorsque le détenteur de l’autorité
 parentale est le seul soutien de famille. En outre, les prestations familiales servies à
 tous les enfants de moins de 18 ans lorsqu’ils résident au Danemark et lorsque le
 détenteur de l’autorité parentale est assujetti pleinement à l’impôt en vertu du choix
 danois.
-C. Allemagne
+D. Allemagne
 Néant
-D. Espagne
+E. Estonie
 Néant
-E. France
-L’ensemble des régimes de base de sécurité sociale, à l’exception des régimes spéciaux de travailleur salariés (fonctionnaires, ouvriers de l’État, marins, clercs de notaire, agents d’EDF-GDF, de la SNCF et de la RATP, personnels de l’Opéra et de la
-Comédie française...) autres que le régime des travailleurs des mines.
 F. Grèce
 Néant
-G. Irlande
+G. Espagne
+Néant
+
+34
+
+Mise à jour selon le prot. du 26 oct. 2004, en vigueur depuis le 1er avril 2006
+(RO 2008 4219).
+
+199
+
+0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+H. France
+L’ensemble des régimes de base de sécurité sociale, à l’exception des régimes spéciaux de travailleur salariés (fonctionnaires, ouvriers de l’État, marins, clercs de notaire, agents d’EDF-GDF, de la SNCF et de la RATP, personnels de l’Opéra et de la
+Comédie française...) autres que le régime des travailleurs des mines.
+I. Irlande
 Les prestations pour enfants, l’allocation (contributive) pour orphelin et les compléments de pension (contributive) de veuve et de pension (contributive) de veuf dus
 pour les enfants remplissant les conditions requises en vertu de la loi codifiée de
 1993 sur la sécurité sociale et les services sociaux [Social Welfare Consolidation
 Act 1993] et de ses modifications ultérieures.
-160
+J. Italie
+Néant
+K. Chypre
+Néant.
+L. Lettonie
+Néant.
+M. Lituanie
+Néant.
+N. Luxembourg
+Néant
+O. Hongrie
+Néant.
+P. Malte
+Néant.
+Q. Pays-Bas
+Néant
+R. Autriche
+Néant
+S. Pologne
+Néant
+T. Portugal
+Néant
+200
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
 0.831.109.268.1
 
-H. Italie
+U. Slovénie
+Néant.
+V. Slovaquie
+Néant.
+W. Finlande
 Néant
-I. Luxembourg
+X. Suède
 Néant
-J. Pays-Bas
-Néant
-K. Autriche
-Néant
-L. Portugal
-Néant
-M. Finlande
-Néant
-N. Suède
-Néant
-O. Royaume-Uni
+Y. Royaume-Uni
 1. Grande-Bretagne et Irlande du Nord
 Dispositions de la loi sur les cotisations et prestations de sécurité sociale (Social Security Contributions and Benefits Act), de 1992, et de la loi sur les cotisations et
 prestations de sécurité sociale (Irlande du Nord) [Social Security Contributions and
@@ -8457,11 +10013,11 @@ long terme [Social Security (Open Long-Term Benefits Scheme) Ordinance], de
 terme) [Social Security (Closed Long-Term Benefits Scheme) Ordinance], de 1996,
 concernant la majoration des allocations pour enfants à charge versées aux pensionnés et l’allocation pour tuteurs.
 
-161
+201
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Table des matières
 Titre I
@@ -8526,7 +10082,7 @@ par un régime spécial des fonctionnaires qui sont simultanément des travaille
 territoire d’un ou de plusieurs autres Etats membres
 Art. 14sexies
 
-162
+202
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
@@ -8592,13 +10148,13 @@ Art. 22quater
 Art. 23
 Art. 24
 
-163
+203
 
 0.831.109.268.1
 
 Section 3
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Chômeurs et membres de leur famille
 Art. 25
@@ -8661,7 +10217,7 @@ Dispositions particulières concernant les étudiants et les
 membres de leur famille
 Dispositions communes
 
-164
+204
 
 Art. 34bis
 Art. 34ter
@@ -8741,13 +10297,13 @@ vieillesse – Nouveau calcul des prestations liquidées au titre de l’art. 39
 Art. 42
 
 Art. 43
-165
+205
 
 0.831.109.268.1
 
 Section 5
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Personnes couvertes par un régime spécial des
 fonctionnaires
@@ -8802,7 +10358,7 @@ Art. 51
 Personnes couvertes par un régime spécial des
 fonctionnaires
 Art. 51bis
-166
+206
 
 Application des régimes de sécurité sociale aux travailleurs salariés Règlement (CEE) no 1408/71
 
@@ -8881,11 +10437,11 @@ Art. 64
 
 Art. 65
 
-167
+207
 
 0.831.109.268.1
 
-Sécurité sociale
+Assurance-vieillesse et survivants, assurance-invalidité
 
 celui où se trouve l’institution à laquelle incombait la
 charge des prestations en nature
@@ -8944,7 +10500,7 @@ familiales en vertu de la législation de l’Etat compétent et
 en vertu de la législation du pays de résidence des membres de la famille
 Etudiants
 
-168
+208
 
 Art. 72
 Art. 72bis
@@ -9025,13 +10581,14 @@ Art. 90
 Art. 91
 Art. 92
 
-169
+209
 
 0.831.109.268.1
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 Droit des institutions débitrices à l’encontre de tiers
 responsables
-
-Sécurité sociale
 
 Art. 93
 
@@ -9047,13 +10604,13 @@ Dispositions transitoires pour l’application du règlement
 (CEE) no 1247/92
 Art. 95ter
 Dispositions transitoires pour l’application du règlement
-Art. 95quater
 (CE) no 1606/98
+Art. 95quater
 Dispositions transitoires applicables aux étudiants
 Art. 95quinquies
 Dispositions transitoires pour l’application du règlement
-(CE) no 1399/1999
 Art. 95sexies
+(CE) no 1399/1999
 Accords relatifs au remboursement entre institutions
 Art. 96
 Notifications concernant certaines dispositions
@@ -9061,4 +10618,4 @@ Art. 97
 Règlement d’application
 Art. 98
 
-170
+210
