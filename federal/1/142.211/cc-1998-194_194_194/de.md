@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/194_194_194"
 title: "Verordnung vom 14. Januar 1998 über Einreise und Anmeldung von Ausländerinnen und Ausländern (VEA)"
 short: "VEA"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20050101-de-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20060401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und Ausländern
 142.211
 
 (VEA)
-vom 14. Januar 1998 (Stand am 7. Dezember 2004)
+vom 14. Januar 1998 (Stand am 28. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 3, 3 Absatz 1, 22c Absatz 3 und 25 Absatz 1
@@ -151,7 +151,8 @@ e.
 Flugpassagiere des konzessionierten Linienverkehrs, die sich im Transit
 befinden, nach Artikel 5 Absätze 1 und 3;
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
 SR 0.748.0
 
@@ -458,7 +459,7 @@ Vollziehungsverordnung vom 1. März 194928 zum BG über Aufenthalt und
 Niederlassung der Ausländer, ANAV);
 i.29 Erwerbstätigkeit ohne Stellenantritt, sofern diese nicht länger als acht Tage
 innerhalb eines Kalenderjahres ausgeübt wird. Ausgenommen sind Tätigkeiten im Bauhaupt- und Baunebengewerbe, Gastgewerbe, Reinigungsgewerbe
-in Betrieben und Haushalten sowie im Überwachungs- und Sicherheitsdienst.
+in Betrieben und Haushalten, im Reisendengewerbe sowie im Überwachungs- und Sicherheitsdienst.
 2 Für einen länger dauernden Aufenthalt oder andere Aufenthaltszwecke darf die
 
 Auslandvertretung das Visum nur mit der Ermächtigung der zuständigen Behörden
@@ -480,7 +481,7 @@ Fassung gemäss Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
 Eingefügt durch Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325).
 SR 142.201
 Eingefügt durch Ziff. I der V vom 5. Sept. 2001 (AS 2001 2325). Fassung gemäss
-Ziff. II 2 der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004 (AS 2004 1569).
+Ziff. II 2 der V vom 2. Nov. 2005, in Kraft seit 1. April 2006 (AS 2006 923).
 
 7
 
@@ -614,10 +615,6 @@ Zuständigkeit des Bundesamtes
 Bundesamt ist für die Visumerteilung zuständig. Vorbehalten bleiben die
 Zuständigkeiten des EDA nach Artikel 16 und der kantonalen Fremdenpolizeibehörden, sofern für den vorgesehenen Aufenthalt eine Aufenthaltsbewilligung erforderlich ist.32
 
-2 Das Bundesamt ist für alle weiteren Aufgaben zuständig, die keiner anderen Bun-
-
-desbehörde zugewiesen werden, insbesondere für die Regelung der Konsultationspflicht im Einzelfall, der Berichterstattung über erteilte und verweigerte Visa sowie
-der Visumstatistik.
 30
 31
 32
@@ -633,6 +630,10 @@ Fassung gemäss Anhang Ziff. 3 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 200
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+2 Das Bundesamt ist für alle weiteren Aufgaben zuständig, die keiner anderen Bun-
+
+desbehörde zugewiesen werden, insbesondere für die Regelung der Konsultationspflicht im Einzelfall, der Berichterstattung über erteilte und verweigerte Visa sowie
+der Visumstatistik.
 3 Es erlässt die erforderlichen Weisungen.
 
 Art. 19
@@ -752,8 +753,10 @@ c.
 
 dem Staatssekretariat für Wirtschaft (seco)36;
 SR 142.201
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 [AS 2000 1294] gestrichen.
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 [AS 2000 1294] angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) gestrichen.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Ausdruck gemäss Art. 22 Abs. 3 der V vom 17. Nov. 1999, in Kraft seit 1. Juli 1999
 (AS 2000 187).
 

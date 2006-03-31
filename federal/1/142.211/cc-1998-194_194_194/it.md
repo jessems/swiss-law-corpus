@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/194_194_194"
 title: "Ordinanza del 14 gennaio 1998 concernente l'entrata e la notificazione degli stranieri (OEnS)"
 short: "OEnS"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20050101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’entrata e la notificazione degli stranieri
 (OEnS)
-del 14 gennaio 1998 (Stato 7 dicembre 2004)
+del 14 gennaio 1998 (Stato 28 marzo 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3, 3 capoverso 1, 22c capoverso 3 e 25 capoverso 1
@@ -150,8 +150,8 @@ e.
 
 i passeggeri del traffico di linea aereo concessionato che si trovano in transito giusta l’articolo 5 capoversi 1 e 3;
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 Nuovo testo giusta il n. I dell’O del 5 set. 2001 (RU 2001 2325).
 RS 0.748.0
 
@@ -460,7 +460,8 @@ d’esecuzione del 1° mar. 194928 della LF concernente la dimora e il domicilio
 i.29 attività lucrativa senza assunzione d’impiego, purché non sia esercitata per
 oltre otto giorni per anno civile. Sono eccettuate le attività nei settori
 dell’edilizia, ivi compresi il genio civile e i rami accessori dell’edilizia, della
-ristorazione, dei lavori di pulizia in aziende o a domicilio nonché del servizio di sorveglianza e di sicurezza;
+ristorazione, dei lavori di pulizia in aziende o a domicilio, del commercio
+ambulante nonché del servizio di sorveglianza e di sicurezza.
 2 Per un soggiorno più lungo o con altri scopi, la rappresentanza all’estero può rila-
 
 sciare il visto solo se autorizzata dall’autorità competente (art. 16–18).
@@ -490,7 +491,7 @@ Nuovo testo giusta il n. I dell’O del 5 set. 2001 (RU 2001 2325).
 Introdotta dal n. I dell’O del 5 set. 2001 (RU 2001 2325).
 RS 142.201
 Introdotta dal n. I dell’O del 5 set. 2001 (RU 2001 2325). Nuovo testo giusta il n. II 2
-dell’O del 18 feb. 2004, in vigore dal 1° giu. 2004 (RU 2004 1569).
+dell'O del 2 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 923).
 
 7
 
@@ -626,7 +627,7 @@ mente il visto su incarico dell’Ufficio:
 
 RS 0.191.01
 RS 0.191.02
-Nuovo testo giusta il n. 3 dell'all. all'O del 3 nov. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. 3 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4813).
 
 9
@@ -756,8 +757,8 @@ autorità e le organizzazioni nazionali e internazionali interessate e coopera a
 35
 
 RS 142.201
-La designazione dell’unità amministrativa è stata stralciata giusta l’art. 4a dell’O del
-15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata stralciata in applicazione
+dell’art. 16 cpv. 3 dell'O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Nuova denominazione giusta l’art. 22 cpv. 3 dell’O del 17 nov. 1999, in vigore dal
 1° lug. 1999 (RU 2000 187).
 
