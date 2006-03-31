@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/194_194_194"
 title: "Ordonnance du 14 janvier 1998 concernant l'entrée et la déclaration d'arrivée des étrangers (OEArr)"
 short: "OEArr"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20050101-fr-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/194_194_194/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-194_194_194-20060401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des étrangers
 142.211
 
 (OEArr)
-du 14 janvier 1998 (Etat le 7 décembre 2004)
+du 14 janvier 1998 (Etat le 28 mars 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3, 3, al. 1, 22c, al. 3, et 25, al. 1, de la loi fédérale
@@ -50,8 +50,7 @@ ne faire l’objet ni d’une interdiction d’entrée ni d’une expulsion admi
 
 c.
 
-présenter les garanties nécessaires en vue d’une sortie de Suisse dans les
-délais impartis;
+présenter les garanties nécessaires en vue d’une sortie de Suisse dans les délais impartis;
 
 d.
 
@@ -124,8 +123,7 @@ Libération de l’obligation du visa
 
 a.
 
-les ressortissants d’Etats étrangers avec lesquels la Suisse a conclu des
-accords bilatéraux ou multilatéraux en la matière;
+les ressortissants d’Etats étrangers avec lesquels la Suisse a conclu des accords bilatéraux ou multilatéraux en la matière;
 
 b.
 
@@ -150,8 +148,8 @@ e.
 les passagers d’entreprises de transport aérien bénéficiaires d’une concession
 en Suisse, voyageant en transit selon l’art. 5, al. 1 et 3;
 
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle teneur selon le ch. ch. I de l’O du 5 sept. 2001 (RO 2001 2325).
 RS 0.748.0
 
@@ -173,8 +171,7 @@ contre les falsifications.
 notamment la sortie de Suisse dans les délais impartis est garantie, sont en outre
 dispensés de l’obligation du visa pour un séjour ne dépassant pas trois mois effectué
 aux fins visées à l’art. 11, al. 1:8
-a.9 les ressortissants d’Etats étrangers avec lesquels la Suisse a conclu des
-accords bilatéraux ou multilatéraux pertinents, ainsi que les ressortissants
+a.9 les ressortissants d’Etats étrangers avec lesquels la Suisse a conclu des accords bilatéraux ou multilatéraux pertinents, ainsi que les ressortissants
 d’Afrique du Sud, d’Argentine, d’Australie, du Brésil, du Canada, d’El Salvador, des Etats-Unis d’Amérique, du Guatemala, du Guyana, du Mexique,
 du Nicaragua, d’Uruguay et du Venezuela;
 b.10 les titulaires d’un passeport diplomatique, de service ou spécial valable de la
@@ -436,11 +433,10 @@ Demande de visa
 
 l’étranger compétente pour son lieu de domicile, à l’aide de la formule prévue à cet
 effet. L’office fédéral définit les exceptions en la matière.
-2 La
+2 La demande de visa doit être accompagnée du document de voyage et, sur de-
 
-demande de visa doit être accompagnée du document de voyage et, sur
-demande, d’autres justificatifs prouvant le but et les modalités du séjour ou du transit envisagés.
-
+mande, d’autres justificatifs prouvant le but et les modalités du séjour ou du transit
+envisagés.
 3 En plus des conditions d’entrée requises à l’art. 1, les conditions suivantes doivent
 
 être remplies pour l’octroi d’un visa de transit:
@@ -505,8 +501,8 @@ Droit de cité. Etablissement. Séjour
 
 i.29 activité lucrative sans prise d’emploi, dans la mesure où elle n’est pas exercée plus de huit jours par année civile. Sont exceptées les activités exercées
 dans les secteurs de la construction, du génie civil et du second œuvre, de la
-restauration et de l’hôtellerie, du nettoyage industriel ou domestique, de la
-surveillance et de la sécurité.
+restauration et de l’hôtellerie, du nettoyage industriel ou domestique, du
+commerce itinérant et de la surveillance et de la sécurité.
 2 Pour des séjours plus prolongés ou effectués à d’autres fins, les représentations à
 
 l’étranger ne délivreront des visas qu’avec l’autorisation des autorités compétentes
@@ -568,7 +564,7 @@ mois à compter de l’échéance du séjour.
 8
 
 Introduite par le ch. ch. I de l’O du 5 sept. 2001 (RO 2001 2325). Nouvelle teneur selon le
-ch. II 2 de l’O du 18 fév. 2004, en vigueur depuis le 1er juin 2004 (RO 2004 1569).
+ch. II 2 de l’O du 2 nov. 2005, en vigueur depuis le 1er avril 2006 (RO 2006 923).
 
 Entrée et déclaration d’arrivée des étrangers
 
@@ -682,8 +678,7 @@ l’étranger délivrent des visas de leur propre chef:
 a.
 
 pour un ou plusieurs transits (visa de transit), si le transit a lieu dans les
-48 heures; le visa de transit aéroportuaire se limite au séjour dans la zone
-internationale de transit de l’aéroport;
+48 heures; le visa de transit aéroportuaire se limite au séjour dans la zone internationale de transit de l’aéroport;
 
 b.
 
@@ -719,7 +714,7 @@ dans des accords bilatéraux ou multilatéraux.
 
 10
 
-Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 3 nov. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4813).
 
 Entrée et déclaration d’arrivée des étrangers
@@ -865,8 +860,8 @@ et 24 LSEE.
 
 12
 
-La désignation de l’unité administrative a été supprimée par l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1).
+La désignation de l'unité administrative a été adaptée en application de l'art. 16 al. 3 de l'O
+du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle dénomination selon l’art. 22 al. 3 de l’O du 17 nov. 1999, en vigueur depuis le
 1er juillet 1999 (RO 2000 187).
 
