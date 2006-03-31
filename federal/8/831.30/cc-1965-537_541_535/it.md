@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1965/537_541_535"
 title: "Legge federale del 19 marzo 1965 sulle prestazioni complementari all'assicurazione per la vecchiaia, i superstiti e l'invalidità (LPC)"
 short: "LPC"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/537_541_535/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-537_541_535-20040101-it-pdf-a.pdf"
+version: "2006-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/537_541_535/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1965-537_541_535-20060401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per la vecchiaia, i superstiti e l’invalidità
 831.30
 
 (LPC)1
-del 19 marzo 1965 (Stato 4 novembre 2003)
+del 19 marzo 1965 (Stato 28 marzo 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti l’articolo 34quater capoverso 7 della Costituzione federale e l’articolo 11
@@ -163,7 +163,7 @@ ricevono una rendita di vecchiaia dell’AVS;
 b.
 
 non raggiungono la durata di contributo minimo prevista dall’articolo 29
-capoverso 1 LAVS18, ma sono in età di pensionamento.
+capoverso 1 della LF del 20 dicembre 194618 sull’assicurazione per la vecchiaia e per i superstiti (LAVS), ma sono in età di pensionamento.
 
 Art. 2b19
 
@@ -213,7 +213,7 @@ b.
 potrebbero pretendere una rendita giusta la lettera a se avessero raggiunto la
 durata di contributo minimo richiesta dall’articolo 29 capoverso 1 LAVS23 e
 adempissero le condizioni assicurative enumerate dall’articolo 6 capoverso 1
-LAI24;
+della LF del 19 giugno 195924 sull’assicurazione per l’invalidità (LAI);
 
 c.25 hanno diritto a un assegno per grandi invalidi dell’AI e hanno compiuto
 18 anni;
@@ -367,8 +367,8 @@ spese sono a carico degli inquilini;
 
 i.
 
-la coordinazione con la riduzione dei premi ai sensi della legge federale
-sull’assicurazione malattie (LAMal)35.
+la coordinazione con la riduzione dei premi ai sensi della legge federale del
+18 marzo 199435 sull’assicurazione malattie (LAMal).
 
 Art. 3b36
 
@@ -423,9 +423,9 @@ RS 832.10
 Introdotto dal n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2952 2959; FF 1997 I 1085). Vedi anche le disp. fin. di detta modificazione alla
 fine del presente testo.
-Attualmente questi importi sono stati fissati a 15 700 franchi al minimo e 17 300 franchi
-al massimo, 23 550 franchi al minimo e 25 950 franchi al massimo, 8260 franchi al
-minimo e 9060 franchi al massimo (art. 1 dell’O 03 del 20 set. 2002 – RS 831.308).
+Attualmente questi importi sono stati fissati a 16 040 franchi al minimo e 17 640 franchi
+al massimo, 24 060 franchi al minimo e 26 460 franchi al massimo, 8425 franchi al
+minimo e 9225 franchi al massimo (art. 1 dell’O 05 del 24 set. 2004 – RS 831.309).
 
 831.30
 
@@ -719,7 +719,7 @@ Responsabilità per danni
 
 In deroga all’articolo 78 LPGA54, la responsabilità per danni è retta dal diritto
 cantonale.
-Art. 7–855
+Art. 7 e 855
 Art. 9
 
 Sussidi
@@ -727,7 +727,7 @@ Sussidi
 1 I sussidi che la Confederazione concede ai Cantoni per le spese derivanti dalle
 
 prestazioni complementari sono finanziati mediante le risorse generali, per quanto
-non possano essere prelevati dalla riserva prevista nell’articolo 111 LAVS56 .57
+non possano essere prelevati dalla riserva prevista nell’articolo 111 LAVS56.57
 
 50
 51
@@ -786,7 +786,6 @@ a.63 un sussidio massimo di 12 milioni di franchi64 alla Fondazione svizzera Pro
 Senectute;
 b.65 un sussidio massimo di 8 milioni di franchi66 all’Associazione svizzera Pro
 Infirmis;
-c.
 
 57
 
@@ -804,9 +803,6 @@ c.
 65
 
 66
-
-un sussidio massimo di 2 milioni di franchi67 alla Fondazione svizzera Pro
-Juventute.68
 
 Nuovo testo giusta il n. I della LF del 5 ott. 1984, in vigore dal 1° gen. 1986
 (RU 1985 2017 2018; FF 1981 III 677). Vedi anche la disp. fin. di detta modificazione
@@ -837,6 +833,11 @@ Ora 14,5 millioni di franchi (art. 2 dell’O 03 del 20 set. 2002 – RS 831.308
 831.30
 
 Prestazioni complementari all'AVS e AI
+
+un sussidio massimo di 2 milioni di franchi67 alla Fondazione svizzera Pro
+Juventute.68
+
+c.
 
 1bis Nel fissare le nuove rendite in conformità dell’articolo 33ter LAVS69 il Consiglio
 
@@ -872,8 +873,7 @@ superstiti e invalidi.
 
 prevedere un ordinamento particolare, in casi rigorosi, a favore degli invalidi
 bisognosi che hanno beneficiato o probabilmente beneficeranno di una prestazione
-dell’assicurazione per l’invalidità nonché delimitare il campo di attività delle singole
-istituzioni.75
+
 67
 68
 69
@@ -883,7 +883,6 @@ istituzioni.75
 72
 73
 74
-75
 
 12
 
@@ -903,12 +902,13 @@ Nuovo testo giusta il n. 4 dell’all. alla LF del 7 ott. 1994 (10a revisione de
 in vigore dal 1° gen. 1997 (RU 1996 2466 2490; FF 1990 II 1).
 Nuova espressione giusta il n. I della LF del 20 giu. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2952 2959; FF 1997 I 1085).
-Nuovo testo giusta il n. I della LF del 9 ott. 1970, in vigore dal 1° gen. 1971
-(RU 1971 32 36; FF 1970 I 149).
 
 831.30
 
 Legge federale
+
+dell’assicurazione per l’invalidità nonché delimitare il campo di attività delle singole
+istituzioni.75
 
 3. Disposizioni comuni
 Art. 1276
@@ -937,16 +937,8 @@ presentano, ogni anno, al Consiglio federale un rapporto e un rendiconto e forni
 3 Il Consiglio federale può ridurre o sopprimere i sussidi, se essi non sono usati
 
 conformemente alle prescrizioni della presente legge o delle sue disposizioni esecutive.
-Art. 15
 
-Approvazione delle prescrizioni
-
-1 I Cantoni, che, in virtù della presente legge, pretendono sussidi alle prestazioni
-
-complementari, sottopongono le loro relative disposizioni all’approvazione della
-Confederazione82. La Confederazione può subordinare il pagamento di contributi
-alla condizione che singole disposizioni siano modificate o non siano applicate.
-
+75
 76
 77
 
@@ -954,8 +946,9 @@ alla condizione che singole disposizioni siano modificate o non siano applicate.
 79
 80
 81
-82
 
+Nuovo testo giusta il n. I della LF del 9 ott. 1970, in vigore dal 1° gen. 1971
+(RU 1971 32 36; FF 1970 I 149).
 Nuovo testo giusta il n. 9 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
 Introdotto dal n. I della LF del 20 giu. 1997 (RU 1997 2952 2959; FF 1997 I 1085).
@@ -967,16 +960,21 @@ RS 831.10
 RS 830.1
 Nuovo testo giusta il n. 9 dell’all. alla LF del 6 ott. 2000 sulla parte generale del diritto
 delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RS 830.1).
-Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
-(RU 1991 362 369: FF 1988 II 1149).
 
 13
 
 831.30
+Art. 15
 
 Prestazioni complementari all'AVS e AI
 
+Approvazione delle prescrizioni
+
+1 I Cantoni, che, in virtù della presente legge, pretendono sussidi alle prestazioni
+
+complementari, sottopongono le loro relative disposizioni all’approvazione della
+Confederazione82. La Confederazione può subordinare il pagamento di contributi
+alla condizione che singole disposizioni siano modificate o non siano applicate.
 2 Le direttive delle istituzioni di utilità pubblica devono essere approvate dall’Ufficio
 federale delle assicurazioni sociali e sono vincolanti per gli organi delle istituzioni.
 
@@ -1004,25 +1002,22 @@ comminata una pena più grave. Le due pene possono essere cumulate.86
 zioni inesatte o rifiuta di dare informazioni, chiunque si oppone a un controllo ordinato dall’autorità competente o in qualsiasi modo lo impedisce, è punito con la multa
 fino a 5000 franchi, in quanto non sia data alcuna fattispecie descritta nel capoverso
 1.87
-3 È applicabile l’articoli 90 LAVS88.
+3 È applicabile l’articolo 90 LAVS88.
 
-4.89 Relazione con il diritto europeo
-Art. 16a90
-Per le persone designate nell’articolo 2 del regolamento n. 1408/7191 e in relazione
-con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano
-comprese nel campo d’applicazione della presente legge, sono applicabili anche:
+82
+
 83
 84
 85
 86
 87
 88
-89
-
-90
 
 14
 
+Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
+(RU 1991 362 369: FF 1988 II 1149).
 Introdotto dal n. I dell’O dell’AF del 21 giu. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3453 3470; FF 2002 715).
 RS 830.1
@@ -1032,28 +1027,69 @@ Nuovo testo dell’ultimo comma giusta il n. III della LF del 30 giu. 1972, in v
 Nuovo testo dell’ultimo comma giusta il n. III della LF del 30 giu. 1972, in vigore dal
 1° gen. 1973 (RU 1972 2314; FF 1971 II 729).
 RS 831.10
-Introdotta dal n. I 6 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
-Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
-delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
-Nuovo testo giusta il n. I 5 della LF del 14 dic. 2001 relativa alle disposizioni concernenti
-la libera circolazione delle persone dell’Acc. di emendamento della Conv. istitutiva
-dell’AELS, in vigore dal 1° giu. 2002 (RU 2002 685 700; FF 2001 4963).
-
-831.30
 
 Legge federale
 
+831.30
+
+4.89 Relazione con il diritto europeo
+Art. 16a90
+1 Per le persone designate nell’articolo 2 del regolamento n. 1408/7191 e in relazione
+
+con le prestazioni previste nell’articolo 4 di questo regolamento, purché siano comprese nel campo d’applicazione della presente legge, sono applicabili anche:
 a.
 
-l’Accordo del 21 giugno 199992 tra la Comunità europea ed i suoi Stati
-membri, da una parte, e la Confederazione Svizzera, dall’altra, sulla libera
-circolazione delle persone, il suo allegato II e i regolamenti n. 1408/71 e
-n. 574/7293 nella loro versione aggiornata94;
+l’Accordo del 21 giugno 199992 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone, nella versione del Protocollo del 26 ottobre 200493
+relativo all’estensione dell’Accordo ai nuovi Stati membri della Comunità
+europea, il suo allegato II e i regolamenti n. 1408/71 e n. 574/7294 nella loro
+versione aggiornata;
 
-b.
+b.95 la Convenzione del 4 gennaio 196096 istitutiva dell’Associazione europea di
+libero scambio nella versione dell’Accordo del 21 giugno 2001 che emenda
+la Convenzione, il suo allegato K, l’appendice 2 dell’allegato K e i regolamenti n. 1408/71 e n. 574/72 nella loro versione aggiornata.
+2 Laddove le disposizioni della presente legge fanno uso dell’espressione «Stati
 
-l’Accordo del 21 giugno 200195 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio, il suo allegato O, l’appendice 2 dell’allegato O e i regolamenti n. 1408/71 e n. 574/72 nella loro
-versione aggiornata96.
+membri della Comunità europea», questa espressione è riferita agli Stati cui è applicabile l’Accordo di cui al capoverso 1 lettera a.
+
+89
+
+90
+
+91
+
+92
+93
+94
+
+95
+96
+
+Introdotta dal n. I 6 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione
+Svizzera da una parte e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione
+delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
+Nuovo testo giusta l'art. 2 n. 8 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi
+Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai
+nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979 993; FF 2004 5203
+5863).
+Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione dei
+regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari
+che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera
+circolazione delle persone (RS 0.831.109.268.1), risp. dell’Accordo AELS riveduto.
+RS 0.142.112.681
+RU 2006 995
+Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le modalità
+di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di
+sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si
+spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RS 0.831.109.268.11), risp. dell’Accordo AELS riveduto.
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl - RS 171.10).
+RS 0.632.31
+
+15
+
+831.30
+
+Prestazioni complementari all'AVS e AI
 
 5.97 Disposizioni finali e transitorie
 Art. 1798
@@ -1071,46 +1107,6 @@ Entrata in vigore ed esecuzione
 
 prescrizioni.
 Data dell’entrata in vigore: 1° gennaio 1966100
-91
-
-Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giu. 1971, relativo all’applicazione
-dei regimi di sicurezza sociale ai lavoratori subordinati e ai loro familiari che si spostano
-all’interno della Comunità (GU L 149 del 5 lug. 1971) (consolidato dal
-regolamento (CE) n. 118/97 del Consiglio, del 2 dic. 1996, GU L 28 del
-30 gen. 1997); modificato l’ultima volta dal regolamento (CE) n. 307/1999
-del Consiglio, dell’8 feb. 1999 (GU L 38 del 12 feb. 1999).
-92
-RS 0.142.112.681
-93
-Regolamento (CEE) n. 574/72 del Consiglio, del 21 mar. 1972, che stabilisce le
-modalità di applicazione del regolamento (CEE) n. 1408/71 (GU L 74 del
-27 mar. 1972) (consolidato dal regolamento (CE) n. 118/97 del Consiglio, del
-2 dic. 1996, GU L 28 del 30 gen. 1997); modificato l’ultima volta dal
-regolamento (CE) n. 307/1999 del Consiglio, dell’8 feb. 1999, GU L 38 del12 feb. 1999.
-Fa tuttavia fede unicamente il testo pubblicato nella Gazzetta ufficiale delle CE.
-94
-RS 0.831.109.268.1/.11
-La versione provvisoria e consolidata del testo dei regolamenti n. 1408/71 e n. 574/72,
-con le modifiche introdotte dal regolamento (CE) n. 307/1999 del Consiglio, è ottenibile
-presso l’Ufficio federale delle assicurazioni sociali, 3003 Berna. Fa tuttavia fede
-unicamente il testo pubblicato nella Gazzetta ufficiale delle CE.
-95
-RS 0.632.31
-96
-RS 0.831.106.1/.11
-97
-Originaria parte 4.
-98
-Abrogato dal n. I della LF del 9 ott. 1970 (RU 1971 32: FF 1970 I 149).
-99
-RS 831.10
-100 DCF del 24 giu. 1965 (RU 1965 544).
-
-15
-
-831.30
-
-Prestazioni complementari all'AVS e AI
 
 Disposizione finale della modificazione del 5 ottobre 1984101
 L’Assemblea federale può, con decreto federale di obbligatorietà generale non sottostante a referendum, stabilire contributi del 10 fino al 70 per cento nel caso in cui la
@@ -1132,6 +1128,26 @@ capoversi 1, 2 e 4 e dell’articolo 4 capoverso 1 lettere a e b.
 
 rere dal 1986.
 
+97
+98
+99
+100
+101
+102
+
+16
+
+Originaria parte 4.
+Abrogato dal n. I della LF del 9 ott. 1970 (RU 1971 32: FF 1970 I 149).
+RS 831.10
+DCF del 24 giu. 1965 (RU 1965 544).
+RU 1985 2017; FF 1981 III 677
+RU 1986 699; FF 1985 I 80
+
+Legge federale
+
+831.30
+
 Disposizioni finali della modificazione del 20 giugno 1997103
 a. Fabbisogno vitale
 Il Consiglio federale può adattare gli importi previsti all’articolo 3b capoverso 1
@@ -1147,21 +1163,6 @@ dalla data dell’entrata in vigore.
 
 l’articolo 3b capoverso 1 lettera b sia applicato a partire da una data ulteriore, ma al
 più tardi un anno dopo l’entrata in vigore della presente modifica.
-
-101
-102
-103
-
-16
-
-RU 1985 2017; FF 1981 III 677
-RU 1986 699; FF 1985 I 80
-RU 1997 2952; FF 1997 I 1085
-
-Legge federale
-
-831.30
-
 3 Fino al momento del calcolo delle spese di locazione ai sensi dell’articolo 3b
 
 capoverso 1 lettera b da parte del Cantone, le spese da computare a titolo di locazione comprendono:
@@ -1182,6 +1183,10 @@ Oltre alle necessarie disposizioni esecutive, i Cantoni possono emanare provviso
 purché vi siano autorizzati dalla presente legge; queste ordinanze rimangono in
 vigore fino all’emanazione delle disposizioni legislative, ma in ogni caso non oltre
 un anno dall’entrata in vigore della presente modifica.
+
+103
+
+RU 1997 2952; FF 1997 I 1085
 
 17
 
