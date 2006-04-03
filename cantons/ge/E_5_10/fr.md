@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2005-03-31"
-source: "https://www.lexfind.ch/tolv/174030/fr"
+version: "2006-04-04"
+source: "https://www.lexfind.ch/tolv/174032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -83,19 +83,24 @@ les revenus ou la fortune ne sont pas suffisants pour couvrir les frais d'une pr
 2 Les dispositions prévues par l'article 143A de la loi sur l'organisation judiciaire, du 22 novembre 1941, sont applicables.
 
 Titre II Règles générales de procédure
-Chapitre I Compétence
+Chapitre I(11) Ouverture d'une procédure
+Art. 10A(11)
+Toute personne peut porter à la connaissance des autorités des faits susceptibles d'entraîner l'ouverture d'une procédure administrative. Toutefois, l'autorité ne donne aucune suite aux
+dénonciations anonymes.
+
+Chapitre IA Compétence
 Art. 11 Compétence
 1 La compétence des autorités est déterminée par la loi et ne peut être créée par accord entre les parties.
 2 L'autorité examine d'office sa compétence.
 3 Si elle décline sa compétence, elle transmet d'office l'affaire à l'autorité compétente et en avise les parties.
 Art. 12 Pouvoir de décision
+
 1 En l'absence de dispositions légales leur attribuant spécialement la compétence de statuer, les services des départements agissent sur délégation et prennent leurs décisions en tant
 qu'organes au nom et pour le compte du département auquel ils sont rattachés.
 2 Il en va de même pour les décisions émanant des services de la chancellerie et ceux des établissements et corporations publics. Dans les cas des communes, les décisions prises
 par les services de l'administration communale sont assimilées à des décisions du conseil administratif ou du maire.
 3 L'autorité administrative hiérarchiquement supérieure ne peut évoquer une affaire traitée par une autorité subordonnée si cela a pour effet de priver les parties d'une possibilité de
 recours à une juridiction administrative.
-
 Art. 12A(7) Coordination
 Lorsque plusieurs législations ayant entre elles un lien matériel étroit sont applicables à un projet, les procédures doivent être coordonnées.
 Art. 13 Contestations et conflits
@@ -116,7 +121,7 @@ a) s'ils ont un intérêt personnel dans l'affaire;
 b) s'ils sont parents ou alliés d'une partie en ligne directe ou jusqu'au quatrième degré inclusivement, en ligne collatérale ou s'ils sont unis par mariage, fiançailles, adoption ou
 par des liens nourriciers;
 c) s'ils représentent une partie ou ont agi pour une partie dans la même affaire;
-d) s'il existe des circonstances de nature à faire suspecter leur impartialité.
+d) s'il existe des circonstances de nature à faire suspecter leur partialité.
 3 La demande de récusation doit être présentée sans délai à l'autorité. La récusation des membres des juridictions administratives a lieu selon les règles des articles 96 à 101 de la loi
 sur l'organisation judiciaire.
 4 La décision sur récusation d'un membre d'une autorité collégiale est prise par cette autorité en l'absence de ce membre.
@@ -178,7 +183,6 @@ Art. 25 Entraide administrative
 1 Les autorités administratives peuvent requérir auprès d'autres administrations les pièces et informations nécessaires à l'établissement des faits. Il en va de même des juridictions
 administratives qui peuvent requérir l'assistance des autorités administratives.
 2 Sous réserve des situations dans lesquelles il y a péril en la demeure, lorsqu'une autorité administrative ou une juridiction administrative entend requérir, conformément à l'alinéa 1,
-
 des pièces ou des informations auprès d'une autre autorité, elle en avise préalablement les parties.
 3 L'autorité requise est tenue de prêter assistance, sauf :
 a) lorsque les pièces et informations demandées doivent rester secrètes en vertu de la loi;
@@ -258,12 +262,12 @@ b) l'apport d'une chose;
 c) le transport sur place.
 
 Section 7 Expertise
+
 Art. 38 Expertise
 1 Lorsqu'une expertise est ordonnée, l'autorité nomme un ou des experts.
 2 Elle détermine le cas échéant à qui incombe l'avance de frais et fixe le montant de cette avance.
 Art. 39 Récusation
 1 Un délai est imparti aux parties pour proposer, s'il y a lieu, la récusation des experts nommés.
-
 2 Les causes de récusation prévues à l'article 15, alinéa 2, s'appliquent.
 Art. 40 Sanctions
 1 L'expert qui fait preuve de négligence dans l'exécution de sa mission, qui tarde sans justes motifs à l'accomplir, peut être relevé de son mandat et être condamné à une amende de
@@ -338,17 +342,17 @@ Art. 50 Définition
 3 La loi définit les cas où une réclamation doit être présentée avant que les juridictions administratives ne puissent être saisies par la voie d'un recours.
 Art. 51 Procédure
 1 La réclamation est formée par écrit avec indication des motifs ainsi que des moyens de preuves éventuels.
+
 2 La réclamation a effet suspensif. Les dispositions de l'article 66, alinéa 2, sont réservées.
 3 A qualité pour former réclamation celui qui a qualité pour recourir.
 4 La réclamation doit être formée dans les 30 jours dès la notification de la décision. Les dispositions de l'article 63, alinéas 2 à 5, sont applicables par analogie.
 Art. 52 Délais pour statuer
 1 La nouvelle décision doit être prise dans les 60 jours dès la réception de la réclamation.
-
 2 Si les circonstances l'exigent, l'autorité peut statuer dans un délai plus long; l'administré doit être informé par écrit de cet ajournement et de ses raisons avant l'expiration du premier
 délai.
 
 Chapitre IV Exécution des décisions
-Art. 53 Exécution des décisions - Conditions générales
+Art. 53 Exécution des décisions – Conditions générales
 1 Une décision est exécutoire lorsque :
 a) elle ne peut plus être attaquée par réclamation ou par recours;
 b) le recours ou la réclamation n'a pas d'effet suspensif;
@@ -420,6 +424,7 @@ Art. 64 Acte de recours
 2 Le recours adressé à une autorité incompétente est transmis d'office à la juridiction administrative compétente et le recourant en est averti. L'acte est réputé déposé à la date à
 laquelle il a été adressé à la première autorité.
 Art. 65 Contenu
+
 1 L'acte de recours contient, sous peine d'irrecevabilité, la désignation de la décision attaquée et les conclusions du recourant.
 2 L'acte de recours contient également l'exposé des motifs ainsi que l'indication des moyens de preuve. Les pièces dont dispose le recourant doivent être jointes. A défaut, la juridiction
 saisie impartit un bref délai au recourant pour satisfaire à ces exigences, sous peine d'irrecevabilité.
@@ -501,12 +506,12 @@ Dans ce cas, la révision peut avoir lieu d'office, notamment sur communication 
 serait admise et une nouvelle décision prise.
 Art. 82 Mesures provisionnelles
 Dès le dépôt de la demande de révision, la juridiction saisie peut suspendre l'exécution de la décision attaquée et ordonner d'autres mesures provisionnelles, en exigeant au besoin des
+
 sûretés.
 Art. 83 Décision
 1 La juridiction peut ordonner les mesures probatoires nécessaires à l'établissement des faits.
 2 Si la juridiction considère la demande comme fondée, elle annule la décision attaquée et en prend une nouvelle.
 3 Les dispositions des articles 72, 78 et 79 sont applicables par analogie.
-
 Art. 84 Interprétation
 1 A la demande d'une partie, la juridiction qui a statué interprète sa décision, lorsqu'elle contient des obscurités ou des contradictions dans le dispositif ou entre le dispositif et les
 considérants.
@@ -580,11 +585,11 @@ sur l'organisation judiciaire du 22 novembre 1941.
 3 Est applicable l'article 80 de la présente loi pour les causes visées à l'article 56V, alinéa 2, de la loi sur l'organisation judiciaire, du 22 novembre 1941.
 
 Titre V Dispositions transitoires et finales
+
 Art. 90 Clause abrogatoire
 La loi instituant un code de procédure administrative, du 6 décembre 1968, est abrogée.
 Art. 91 Entrée en vigueur
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
-
 Art. 92 Dispositions transitoires
 La présente loi n'est applicable ni aux procédures pendantes devant les autorités administratives au moment de son entrée en vigueur, ni aux recours, réclamations ou actions
 pendants devant les juridictions administratives au moment de son entrée en vigueur. Dans ces procédures, les anciennes règles sont applicables.
@@ -626,8 +631,10 @@ Entrée en vigueur
 01.08.2003
 
 21.01.2005
+26.01.2006
 
 31.03.2005
+04.04.2006
 
 Modifications :
 1. a. : 62 (ATF non publié)
@@ -642,5 +649,8 @@ Modifications :
 6/1c-d) 6/1b, 89I;
 n.t. : chap. III du titre III, 50/1, titre IVA, 89A-89H
 10. n. : 63/6, 69/4, 77/3
+11. n. : (d. : chap. I
+
+chap. IA) chap. I, 10A
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
