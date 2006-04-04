@@ -1,74 +1,58 @@
 ---
 jurisdiction: "NE"
 number: "821.125.90"
-title: "Arrêté approuvant la convention conclue le 17 novembre 1997 entre l'office médico-pédagogique et la Fédération neuchâteloise des assureurs-maladie"
+title: "Arrêté approuvant l'accord concernant les modalités d'application du TARMED entre santésuisse et le SMPea"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/54777/fr"
+version: "2006-04-05"
+source: "https://www.lexfind.ch/tolv/54780/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10310"
 format: "pdf"
 ---
 
 821.125.90
-9
-janvier
-1998
+5
+avril
+2006
 
 Arrêté
-approuvant la convention conclue
-le 17 novembre 1997 entre
-l'office médico-pédagogique et
-la Fédération neuchâteloise des assureurs-maladie
+approuvant l’accord concernant les modalités
+d’application du TARMED entre santésuisse et le SMPea
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l’assurance-maladie (LAMal), du 18 mars 19941);
-vu l’ordonnance sur certaines prestations de l’assurance obligatoire des
-soins en cas de maladie (OPAS), du 29 septembre 19952);
-à la demande de la Fédération neuchâteloise des assureurs-maladie
-(FNAM), à Neuchâtel, sollicitant l’approbation de la nouvelle convention
-conclue par elle avec l’office médico-pédagogique (OMP), le 17 novembre
-1997;
-vu le préavis du service de la santé publique;
-sur la proposition de la conseillère d'Etat, cheffe du Département de la
-justice, de la santé et de la sécurité,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
+vu la convention-cadre TARMED entre santésuisse et la Fédération des
+médecins suisses (FMH), du 5 juin 2002, et approuvée par le Conseil fédéral le
+30 septembre 2002;
+vu le contrat concernant le contrôle et le pilotage des prestations et des prix
+dans le domaine du TARMED (CPP national) entre santésuisse, la FMH et les
+sociétés cantonales de médecine, du 26 septembre 2005;
+vu la convention neuchâteloise d’adhésion à la convention-cadre TARMED
+(CCA) entre santésuisse et la Société neuchâteloise de médecine (SNM), du
+18 janvier 2006, et approuvée par le Conseil d’Etat le 15 mars 2006;
+sur la proposition du conseiller d'Etat, chef du Département de la santé et des
+affaires sociales,
 arrête:
 
-Article premier La convention conclue le 17 novembre 1997 entre l’office
-médico-pédagogique et la Fédération neuchâteloise des assureursmaladie, à Neuchâtel, relative au traitement des assuré des caissesmaladie par ledit office, ainsi que le tarif qui en fait partie intégrante, sont
-approuvés.
-Art. 2 Le présent arrêté prend effet au 1er janvier 1998.
-3)
-
-Art. 3 Le présent arrêté abroge et remplace celui du 29 février 1984 liant
-la Fédération cantonale neuchâteloise des sociétés de secours mutuels et
-l’office médico-pédagogique, ceux des 27 novembre 19894) et 29 février
-FO 1998 No 4
-1)
-RS 832.10
-2)
-RS 832.112.31
-3)
-Abrogés antérieurement
-4)
-Abrogés antérieurement
-
-1
-
-821.125.90
-19925) fixant le tarif de l’office médico-pédagogique pour les assurés des
-6)
-caisses-maladie, celui du 5 juillet 1995 concernant le physiothérapie, ainsi
-que tout accord passé antérieurement entre la Fédération neuchâteloise
-des caisses-maladie et l’office médico-pédagogique.
-
-Art. 4 Le Département de l’instruction publique et des affaires culturelles
-et chargé de l’application du présent arrêté qui sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
-
-5)
-6)
-
+Article premier L’accord concernant les modalités d’application du TARMED,
+signé le 24 février 2006 entre santésuisse et le service médico-psychologique
+pour enfants et adolescents (SMPea), valable dès le 1er janvier 2006, est
+approuvé.
+Art. 2 1Le présent arrêté annule et remplace l’arrêté approuvant la convention
+conclue le 17 novembre 1997 entre l’office médico-pédagogique et la
+Fédération neuchâteloise des assureurs-maladie, du 9 janvier 19982).
 2
 
-Abrogés antérieurement
-Abrogés antérieurement
+Il entre immédiatement en vigueur.
+
+3
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+FO 2006 No 27
+1)
+RS 832.16
+2)
+FO 1998 N° 4
+
+1
