@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.910"
 title: "Ordnung für das Masterstudium «Sustainable Development» an der Philosophisch-Historischen, der Philosophisch-Naturwissenschaftlichen und der Wirtschaftswissenschaftlichen Fakultät der Universität Basel"
 lang: "de"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/15320/de"
+version: "2006-04-06"
+source: "https://www.lexfind.ch/tolv/15325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3612"
 format: "pdf"
 ---
@@ -35,32 +35,33 @@ genehmigt.
 Verliehener Grad
 § 2. Die Fakultäten verleihen für ein bestandenes Masterstudium gemeinsam den Grad eines «Master of Arts and Science in Sustainable
 Development».
+Zulassung zum Studium
+§ 3. Die Voraussetzungen und das Verfahren für die Zulassung zum
+Masterstudium sind grundsätzlich in § 16 der Studierenden-Ordnung
+der Universität Basel vom 18. Mai 2005 geregelt.
 
 1)
 
 SG 440.110.
 
 1
-1. 10. 2005 71
+1. 10. 2006 74
 
 446.910
 
 Fakultäten
 
-Zulassung zum Studium
-§ 3. Die Voraussetzungen und das Verfahren für die Zulassung zum
-Masterstudium sind grundsätzlich in § 16 der Studierenden-Ordnung
-der Universität Basel vom 18. Mai 2005 geregelt.
 2
+
 Für die Zulassung zum Masterstudium Sustainable Development
 muss zudem der Nachweis folgender zusätzlicher Vorkenntnisse erbracht werden:
 a) 12 KP in Mathematik und Statistik inkl. Methoden der empirischen Sozialforschung
 b) 12 KP zu philosophischen, sozialwissenschaftlichen, naturwissenschaftlichen und ökonomischen Themen der Nachhaltigkeitsproblematik.
 Einzelheiten zu diesen Anforderungen regelt die Wegleitung.
 3
-Die Zulassung zum Masterstudiengang Sustainable Development erfolgt auf Antrag der Curriculumskommission gemäss § 16 Abs. 3–5 der
-Studierenden-Ordnung durch das Rektorat. Den Betroffenen wird der
-Zulassungsentscheid mittels Verfügung mitgeteilt.
+Die Zulassung zum Masterstudiengang Sustainable Development erfolgt auf Antrag der Studiendekaninnen bzw. Studiendekane der drei
+Fakultäten (im Folgenden Studiendekaninnen bzw. Studiendekane) gemäss § 16 Abs. 3–5 der Studierenden-Ordnung durch das Rektorat.
+Den Betroffenen wird der Zulassungsentscheid mittels Verfügung mitgeteilt.2)
 4
 Studierende, die an einer anderen Universität oder Hochschule vom
 Studium in Sustainable Development oder einem vergleichbaren
@@ -77,10 +78,17 @@ Die Berechnung der Kreditpunkte richtet sich nach dem European
 Credit Transfer System ECTS. Die Anzahl Kreditpunkte (KP) pro
 Lehrveranstaltung entspricht dem realen Lernaufwand für die Studierenden. Als Richtwert wird ein KP für 30 Stunden studentischer Arbeitszeit einer bzw. eines durchschnittlichen Studierenden vergeben.
 3
-Die Curriculumskommission genehmigt jedes Semester die Anzahl
-der in den Lehrveranstaltungen erwerbbaren Kreditpunkte für das
-Masterstudium Sustainable Development, sofern es sich nicht um in
-anderen Studiengängen der beteiligten Fakultäten enthaltene Lehrangebote handelt, bei welchen die Kreditpunkte durch die jeweilige Fakultät genehmigt werden.
+Die Studiendekaninnen bzw. Studiendekane genehmigen auf Antrag
+der Curriculumskommission jedes Semester die Anzahl der in den
+Lehrveranstaltungen erwerbbaren Kreditpunkte für das Masterstudium Sustainable Development, sofern es sich nicht um in anderen Studiengängen der beteiligten Fakultäten enthaltene Lehrangebote handelt, bei welchen die Kreditpunkte durch die jeweilige Fakultät genehmigt werden.3)
+
+2)
+
+§ 3 Abs. 3 in der Fassung der Fakultätsbeschlüsse vom 10./22. 11. / 1. 12. 2005
+(wirksam seit 6. 4. 2006).
+3)
+§ 5 Abs. 3 in der Fassung der Fakultätsbeschlüsse vom 10./22. 11. / 1. 12. 2005
+(wirksam seit 6. 4. 2006).
 
 2
 
@@ -138,7 +146,7 @@ oder
 Fakultät sowie 24 KP aus Lehrveranstaltungen gemäss dem
 Learning Contract
 3
-1. 10. 2005 71
+1. 10. 2006 74
 
 446.910
 
@@ -157,15 +165,16 @@ die Namen der für die Masterarbeit verantwortlichen Dozierenden,
 sowie die Masternote.
 5
 Studierenden, welche das Masterstudium nicht bestanden haben,
-wird der Ausschluss vom Studium in Sustainable Development auf Antrag der Curriculumskommission von den Fakultäten mittels Verfügung mitgeteilt.
+wird der Ausschluss vom Studium in Sustainable Development durch
+die Studiendekaninnen bzw. Studiendekane mittels Verfügung mitgeteilt.4)
 3
 
 iii. leistungsüberprüfungen
 Erwerb von Kreditpunkten
 § 8. Kreditpunkte werden durch genügende studentische Leistungen
 erworben. Sie werden vergeben für:
-a) Anbieterbezogene Leistungsüberprüfungen2)
-b) Leistungsüberprüfungen zu Lehrveranstaltungen3)
+a) Anbieterbezogene Leistungsüberprüfungen5)
+b) Leistungsüberprüfungen zu Lehrveranstaltungen6)
 c) Ausseruniversitäres Praktikum
 d) Interdisziplinäres Projekt
 e) Masterarbeit
@@ -181,7 +190,27 @@ nachfolgenden Bestimmungen.
 3
 Die Notenskala reicht von 6 bis 1, wobei für das Bestehen mindestens
 die Note 4 erreicht werden muss.
+
+4)
+
+§ 7 Abs. 5 in der Fassung der Fakultätsbeschlüsse vom 10./22. 11. / 1. 12. 2005
+(wirksam seit 6. 4. 2006).
+5)
+Lehrangebot, welches in Studiengängen der beteiligten Fakultäten enthalten
+ist und nach den Regeln der entsprechenden Studiengänge überprüft wird
+(Fussnote ist Bestandteil des Erlasses).
+6)
+Lehrangebot, welches von den Studiendekaninnen und Studiendekanen gemäss § 5 Abs. 3 genehmigt wird (Fussnote in der Fassung der Fakultätsbeschlüsse vom 10./22. 11. / 1. 12. 2005, wirksam seit 6. 4. 2006, ist Bestandteil des
+Erlasses).
+
 4
+
+Ausserfak.: Sustainable Development, MasterO
+
+446.910
+
+4
+
 Die Benotung einer Leistungsüberprüfung erfolgt in ganzen oder
 halben Noten. Dabei ist folgender Notenschlüssel zu verwenden.
 6 hervorragend
@@ -190,34 +219,20 @@ halben Noten. Dabei ist folgender Notenschlüssel zu verwenden.
 4,5 befriedigend
 4 genügend
 < 4 ungenügend
-2)
-
-Lehrangebot, welches in Studiengängen der beteiligten Fakultäten enthalten
-ist und nach den Regeln der entsprechenden Studiengänge überprüft wird.
-3)
-Lehrangebot, welches von der Curriculumskommission gemäss § 5 Abs. 3 genehmigt wird.
-
-4
-
-Ausserfak.: Sustainable Development, MasterO
-
-446.910
-
 5
-
 Notendurchschnitte werden auf zwei Kommastellen gerundet. Halbe
 Hundertstel werden aufgerundet.
 6
 Die Masternote wird auf eine Kommastelle gerundet. Halbe Zehntel
 werden aufgerundet.
 Anbieterbezogene Leistungsüberprüfungen
-§ 10. Die nach Massgabe der Bestimmungen der anbietenden Organisationseinheit überprüften Lehrveranstaltungen in den Modulen gemäss § 7 Abs. 1 lit. a–d werden in der Wegleitung bezeichnet, diejenigen
-gemäss § 7 Abs. 1 lit. g im jeweiligen Learning Contract.
+§ 10.7) Die nach Massgabe der Bestimmungen der anbietenden Fakultäten überprüften Lehrveranstaltungen in den Modulen gemäss § 7
+Abs. 1 lit. a–d werden in der Wegleitung bezeichnet, diejenigen gemäss
+§ 7 Abs. 1 lit. g im jeweiligen Learning Contract.
 Leistungsüberprüfungen zu Lehrveranstaltungen
-§ 11. Die Leistungsüberprüfungen der Lehrveranstaltungen der Module gemäss § 7 Abs. 1 lit. a bis e, welche gemäss § 5 Abs. 3 von der
-Curriculumskommission genehmigt werden, finden durch schriftliche
-oder mündliche Prüfungen, Referate, Essays bzw. kleine Seminararbeit, Übungsaufgaben, Berichte oder Protokolle, ausführliche Arbeit
-bzw. grosse Seminararbeit statt.
+§ 11.8) Die Leistungsüberprüfungen der Lehrveranstaltungen der
+Module gemäss § 7 Abs. 1 lit. a–e, welche gemäss § 5 Abs. 3 von den Studiendekaninnen bzw. Studiendekanen auf Antrag der Curriculumskommission genehmigt werden, finden durch schriftliche oder mündliche Prüfungen, Referate, Essays bzw. kleine Seminararbeit, Übungsaufgaben, Berichte oder Protokolle, ausführliche Arbeit bzw. grosse
+Seminararbeit statt.
 2
 Als Lehrveranstaltungen sind folgende Lehr- bzw. Lernformen vorgesehen:
 a) Vorlesungen
@@ -229,8 +244,16 @@ f) Exkursionen
 g) Geländepraktika
 h) Seminararbeiten.
 
+7)
+
+§§ 10, 18 und 20 samt Titel in der Fassung der Fakultätsbeschlüsse vom 10./22.
+11. / 1. 12. 2005 (wirksam seit 6. 4. 2006).
+8)
+§ 11 Abs. 1, 3 (ohne Grafik) und 10 in der Fassung der Fakultätsbeschlüsse vom
+10./22. 11. / 1. 12. 2005 (wirksam seit 6. 4. 2006).
+
 5
-1. 10. 2005 71
+1. 10. 2006 74
 
 446.910
 
@@ -239,6 +262,7 @@ Fakultäten
 3
 
 Die Zuordnung der Leistungsüberprüfungstypen zu den unterschiedlichen Lehrveranstaltungen erfolgt gemäss der folgenden Systematik. Über Abweichungen entscheidet die Curriculumskommission.
+Die Studiendekaninnen bzw. Studiendekane sind zu informieren.
 Lehr- bzw.
 Lernform
 
@@ -339,7 +363,7 @@ werden.
 Essays bzw. kleine Seminararbeit umfassen rund 10 Seiten, ausführliche Arbeit bzw. grosse Seminararbeit rund 20 Seiten.
 10
 Die Leistungsüberprüfungen werden in der Regel benotet. Über
-Abweichungen entscheidet die Curriculumskommission.
+Abweichungen entscheidet die Curriculumskommission. Die Studiendekaninnen bzw. Studiendekane sind zu informieren.
 11
 Erfolgt eine Leistungsüberprüfung als Gruppenleistung, muss die
 Leistung jeder bzw. jedes Studierenden individuell ausgewiesen und
@@ -390,7 +414,7 @@ Bei Verhinderung aus gesundheitlichen Gründen ist der Curriculumskommission ein
 Bleibt eine Studentin oder ein Student entgegen den Voraussetzungen von Abs. 1 oder Abs. 2 einer Prüfung fern, so gilt die Prüfung als
 nicht bestanden (fail) bzw. wird mit der Note 1.0 bewertet.
 7
-1. 10. 2005 71
+1. 10. 2006 74
 
 446.910
 
@@ -402,35 +426,47 @@ Unlauteres Prüfungsverhalten
 Das Einreichen eines Plagiats, insbesondere die unbefugte Verwertung unter Anmassung der Autorenschaft, führt zum Nichtbestehen
 der betreffenden schriftlichen Arbeit.
 Anrechnung von Studien- und Prüfungsleistungen
-§ 18. Über die Anrechnung von vergleichbaren Studien- und Prüfungsleistungen, welche in einem anderen Studiengang oder an einer
+§ 18.9) Über die Anrechnung von vergleichbaren Studien- und Prüfungsleistungen, welche in einem anderen Studiengang oder an einer
 anderen Hochschule erbracht wurden bzw. werden, sowie über die Anrechnung von Kreditpunkten, welche in einem anderen Studiengang
-oder an einer anderen Hochschule erworben wurden bzw. werden, entscheiden die drei Fakultäten auf Antrag der Curriculumskommission
+oder an einer anderen Hochschule erworben wurden bzw. werden, entscheiden die Studiendekaninnen bzw. Studiendekane der drei Fakultäten auf Antrag der Curriculumskommission
 2
-Den Betroffenen wird die Anrechnung von Studien- und Prüfungsleistungen sowie von Kreditpunkten mittels Verfügung mitgeteilt. Die
-Anrechnungsverfügung wird auf Antrag der Curriculumskommission
-durch die Fakultäten erlassen.
+Die Anrechnungsverfügung von Studien- und Prüfungsleistungen
+sowie von Kreditpunkten wird durch die Studiendekaninnen bzw. Studiendekane erlassen.
 
 iv. zuständigkeiten
 Curriculumskommission
-§ 19. Die Curriculumskommission besteht aus je einer bzw. einem
+§ 19.10) Die Curriculumskommission besteht aus je einer bzw. einem
 von den drei Fakultäten delegierten Dozierenden (in der Regel aus der
 Gruppierung I) und je einem Mitglied der Gruppierungen II, III und V.
 2
-Die Delegierten der Fakultäten werden von deren Fakultätsversammlungen gewählt. Die übrigen Mitglieder werden durch die Gruppierungen gewählt.
+Die Delegierten der Fakultäten werden von deren Fakultätsversammlungen gewählt. Die übrigen Mitglieder werden durch die Gruppierungen gewählt; dabei soll jede der drei Fakultäten angemessen vertreten sein. Die Wahl erfolgt für zwei Jahre.
 3
-Die Curriculumskommission konstituiert sich selbst.
+Die Curriculumskommission konstituiert sich selbst. Die oder der
+Vorsitzende hat bei Stimmengleichheit den Stichentscheid.
 4
-Die Curriculumskommission nimmt die ihr in dieser Ordnung zugewiesenen Aufgaben wahr. Darüber hinaus überprüft sie den Studienfortschritt und trägt die Verantwortung für die Organisation und den
-korrekten Ablauf der Leistungsüberprüfungen bei den nicht in anderen Studiengängen der beteiligten Fakultäten enthaltenen Lehrangeboten und entscheidet in diesem Bereich in allen Fragen der Leistungsüberprüfung, für welche diese Ordnung keine Bestimmungen enthält.
-Härtefälle
-§ 20. In Härtefällen kann die Curriculumskommission begründete
-Ausnahmen von den in dieser Ordnung genannten Regelungen gewähren.
+Die Curriculumskommission nimmt die ihr in dieser Ordnung zugewiesenen Aufgaben wahr.
+
+9)
+10)
 
 8
+
+§ 18: Siehe Fussnote 7.
+§ 19 Abs. 2–4 in der Fassung der Fakultätsbeschlüsse vom 10./22. 11. / 1. 12.
+2005 (wirksam seit 6. 4. 2006).
 
 Ausserfak.: Sustainable Development, MasterO
 
 446.910
+
+Studiendekaninnen bzw. Studiendekane11)
+§ 20.11) Die Studiendekaninnen bzw. Studiendekane der drei beteiligten Fakultäten nehmen die ihnen in dieser Ordnung zugewiesenen Aufgaben wahr.
+2
+Darüber hinaus können sie in Härtefällen begründete Ausnahmen
+von den in dieser Ordnung genannten Regelungen gewähren.
+3
+Im Rotationsprinzip wird eine Studiendekanin bzw. ein Studiendekan als Ansprechperson bestimmt, die auch zeichnungsberechtigt ist.
+Diese Person stellt sicher, dass Entscheide im Kollegialprinzip erfolgen.
 
 v. rechtsmittel
 Verfügungen und Rekurse
@@ -454,5 +490,9 @@ Basel, den 19. Mai 2005
 Namens der Wirtschaftswissenschaftlichen Fakultät
 Der Dekan: Prof. Dr. Heinz Zimmermann
 
+11)
+
+§ 20 samt Titel: Siehe Fussnote 7.
+
 9
-1. 10. 2005 71
+1. 10. 2006 74
