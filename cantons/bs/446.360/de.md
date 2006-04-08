@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "446.360"
 title: "Ordnung für den Erwerb der Doktorwürde an der Medizinischen Fakultät der Universität Basel"
 lang: "de"
-version: "2004-08-29"
-source: "https://www.lexfind.ch/tolv/17665/de"
+version: "2006-04-09"
+source: "https://www.lexfind.ch/tolv/17666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4076"
 format: "pdf"
 ---
@@ -41,15 +41,19 @@ Die Zulassung setzt ein eidgenössisches oder fakultäres Ärztinnenoder Arzt- b
 Diplome respektive Studienabschlüsse, die an der Herkunftshochschule zur Promotion berechtigen, voraus.
 3
 Promovierende mit äquivalenten Diplomen müssen vor der Einreichung ihrer Dissertationsarbeit eine mindestens einjährige vollzeitliche ärztliche Tätigkeit praktischer oder wissenschaftlicher Art in der
-Schweiz vorweisen. Auf Antrag der Referentin bzw. des Referenten
-kann das Dekanat die Genehmigung zu einer kürzeren Frist erteilen.
+Schweiz oder an einem akademischen Partnerspital der Universität
+Basel vorweisen. Auf Antrag der Referentin bzw. des Referenten kann
+das Dekanat die Genehmigung zu einer kürzeren Frist erteilen1a).
 
 1)
+1a)
 
 SG 440.110.
+§ 3 Abs. 3 in der Fassung des Fakultätsbeschlusses vom 19. 12. 2005 (wirksam
+seit 9. 4. 2006).
 
 1
-1. 10. 2004 68
+1. 5. 2006 73
 
 446.360
 
@@ -120,7 +124,7 @@ die Dissertationsarbeit als nicht eingereicht. Bei einer Rücknahme
 nach Vorliegen eines ablehnenden Gutachtens gilt das Verfahren als erfolglos beendet.
 
 3
-1. 10. 2004 68
+1. 5. 2006 73
 
 446.360
 
@@ -205,7 +209,7 @@ die Überreichung der Urkunde durch die Dekanin bzw. den Dekan am
 Dies academicus.
 
 5
-1. 10. 2004 68
+1. 5. 2006 73
 
 446.360
 
