@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Übereinkommen vom 26. Juni 1990 über die vorübergehende Verwendung (mit Anlagen)"
 lang: "de"
-version: "2005-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20050607/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20050607-de-pdf-a.pdf"
+version: "2006-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20060410/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20060410-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. September 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1995
 In Kraft getreten für die Schweiz am 11. August 1995
 
-(Stand am 5. Juli 2005)
+(Stand am 6. Juni 2006)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens, das im Rahmen des Rates für die
@@ -100,7 +100,7 @@ e)
 «Zoll- oder Wirtschaftsunion»
 eine von in Artikel 24 Absatz 1 genannten Mitgliedern errichtete und aus
 diesen Mitgliedern bestehende Union, die befugt ist, ihre eigenen für alle
-Mitglieder verbindlichen Rechtsvorschriften in bezug auf die in diesem
+Mitglieder verbindlichen Rechtsvorschriften in Bezug auf die in diesem
 Übereinkommen geregelten Angelegenheiten zu erlassen und gemäss ihren
 internen Verfahrensvorschriften über die Unterzeichnung und die Ratifikation des Übereinkommens oder den Beitritt zu entscheiden;
 
@@ -299,7 +299,7 @@ Verbote und Beschränkungen
 Art. 19
 Dieses Übereinkommen hindert nicht die Anwendung von Verboten und Beschränkungen, die nach nationalen Gesetzen und sonstigen Vorschriften aus anderen als
 wirtschaftlichen Gründen wie zum Beispiel Gründen der öffentlichen Moral oder
-Ordnung, öffentlichen Sicherheit, öffentlichen Hygiene oder Gesundheit, aus veterinärpolizeilichen oder pflanzenschutzrechtlichen Gründen oder zum Schutz gefährdeter Arten freilebender Tiere und Pflanzen oder von Urheberrechten oder gewerblichem Eigentum auferlegt wurden.
+Ordnung, öffentlichen Sicherheit, öffentlichen Hygiene oder Gesundheit, aus veterinärpolizeilichen oder pflanzenschutzrechtlichen Gründen oder zum Schutz gefährdeter Arten frei lebender Tiere und Pflanzen oder von Urheberrechten oder gewerblichem Eigentum auferlegt wurden.
 
 7
 
@@ -368,7 +368,7 @@ Art. 23
 unmittelbare Verhandlungen zwischen diesen Parteien beigelegt.
 (2) Streitigkeiten, die nicht durch unmittelbare Verhandlungen beigelegt werden,
 werden von den an den Streitigkeiten beteiligten Parteien dem Verwaltungsausschuss vorgelegt, der sie prüft und Empfehlungen für ihre Beilegung erteilt.
-(3) Die streitenden Parteien können im voraus vereinbaren, die Empfehlungen des
+(3) Die streitenden Parteien können im Voraus vereinbaren, die Empfehlungen des
 Verwaltungsausschusses als verbindlich anzunehmen.
 
 9
@@ -410,7 +410,7 @@ erforderlichen Auskünfte: Artikel 8 und Artikel 24 Absatz 7 sowie Anlage A Arti
 2 Absätze 2 und 3 und Anlage E Artikel 4. Sie notifizieren auch jede Änderung bei
 der Anwendung dieser Bestimmungen.
 (7) Nach den Absätzen 1, 2 und 4 kann jede Zoll- oder Wirtschaftsunion Vertragspartei dieses Übereinkommens werden. Die Zoll- oder Wirtschaftsunion unterrichtet
-den Verwahrer über ihre Zuständigkeiten in bezug auf die durch dieses Übereinkommen erfassten Bereiche. Die Zoll- oder Wirtschaftsunion, die Vertragspartei
+den Verwahrer über ihre Zuständigkeiten in Bezug auf die durch dieses Übereinkommen erfassten Bereiche. Die Zoll- oder Wirtschaftsunion, die Vertragspartei
 dieses Übereinkommens ist, übt die Rechte in den in ihre Zuständigkeit fallenden
 Bereichen im eigenen Namen aus und erfüllt die Verpflichtungen, die das Übereinkommen ihren Mitgliedern überträgt, die Vertragsparteien dieses Übereinkommens
 
@@ -443,7 +443,7 @@ erhält alle Unterzeichnungen mit und ohne Vorbehalt der Ratifikation, Ratifikat
 d)
 
 prüft, ob die Unterzeichnungen, Urkunden, Notifikationen oder Mitteilungen
-in bezug auf dieses Übereinkommen in guter und gehöriger Form gehalten
+in Bezug auf dieses Übereinkommen in guter und gehöriger Form gehalten
 sind, und bringt die Angelegenheit gegebenenfalls der betreffenden Vertragspartei zur Kenntnis;
 
 e)
@@ -602,8 +602,2600 @@ SR 0.120
 
 Zollordnung im allgemeinen
 
-Liste der Anlagen zum Übereinkommen, die für die Schweiz
-verbindlich sind5
+Anlage A
+
+Anlage über Zollpapiere für die vorübergehende Verwendung
+(Carnets ATA, Carnets CPD)
+Kapitel I
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet,
+(a) «Zollpapier für die vorübergehende Verwendung»:
+das als Zolldeklaration gültige internationale Zollpapier, durch das die Nämlichkeit der Waren (einschliesslich Beförderungsmittel) gesichert werden
+kann und das eine international gültige Sicherheit für die Entrichtung der
+Eingangsabgaben einschliesst;
+(b) «Carnet ATA»:
+das Zollpapier für die vorübergehende Verwendung, das für die vorübergehende Verwendung von Waren, ausgenommen Beförderungsmittel, verwendet wird;
+(c) «Carnet CPD»:
+das Zollpapier für die vorübergehende Verwendung, das für die vorübergehende Verwendung von Beförderungsmitteln verwendet wird;
+(d) «Bürgschaftskette»:
+ein von einer internationalen Organisation verwaltetes Bürgschaftssystem,
+dem bürgende Verbände angehören;
+(e) «internationale Organisation»:
+eine Organisation, der nationale Verbände angehören, die berechtigt sind, für
+Zollpapiere für die vorübergehende Verwendung zu bürgen und sie auszustellen;
+(f) «bürgender Verband»:
+einen Verband, der von den Zollbehörden einer Vertragspartei zur Bürgschaftsleistung für die in Artikel 8 dieser Anlage genannten Beträge im Gebiet dieser Vertragspartei zugelassen ist und einer Bürgschaftskette angehört;
+(g) «ausgebender Verband»:
+einen Verband, der von den Zollbehörden zur Ausstellung von Zollpapieren
+für die vorübergehende Verwendung zugelassen ist und unmittelbar oder
+mittelbar einer Bürgschaftskette angehört;
+(h) «zuständiger ausgebender Verband»:
+einen in einer anderen Vertragspartei errichteten und derselben Bürgschaftskette angehörenden ausgebenden Verband;
+
+16
+
+Vorübergehende Verwendung
+
+(i)
+
+0.631.24
+
+«Transitverfahren»:
+das Zollverfahren, in dem Waren unter zollamtlicher Überwachung von einer Zollstelle zu einer anderen Zollstelle befördert werden.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+(1) Jede Vertragspartei erkennt nach Artikel 5 des Übereinkommens anstelle ihrer
+nationalen Zollpapiere und als gültige Sicherheit für die Entrichtung der in Artikel 8
+dieser Anlage genannten Beträge die für ihr Gebiet gültigen Zollpapiere für die
+vorübergehende Verwendung an, die nach dieser Anlage für Waren (einschliesslich
+Beförderungsmittel) ausgestellt und verwendet werden, die nach den anderen von
+der Vertragspartei angenommenen Anlagen des Übereinkommens vorübergehend
+eingeführt werden.
+(2) Jede Vertragspartei kann unter denselben Voraussetzungen ausgestellte und
+verwendete Zollpapiere für die vorübergehende Verwendung auch für Verfahren der
+vorübergehenden Verwendung nach ihren nationalen Gesetzen oder sonstigen Vorschriften anerkennen.
+(3) Jede Vertragspartei kann unter denselben Voraussetzungen ausgestellte und
+verwendete Zollpapiere für die vorübergehende Verwendung für das Transitverfahren anerkennen.
+(4) Zur Veredelung oder Reparatur bestimmte Waren (einschliesslich Beförderungsmittel) dürfen nicht mit Zollpapieren für die vorübergehende Verwendung
+eingeführt werden.
+Art. 3
+(1) Die Zollpapiere für die vorübergehende Verwendung entsprechen den Mustern
+in den Anhängen zu dieser Anlage, das Carnet ATA dem Anhang I, das Carnet CPD
+dem Anhang II.
+(2) Die Anhänge zu dieser Anlage gelten als Bestandteil der Anlage.
+
+Kapitel III
+Bürgschaft und Ausgabe von Zollpapieren
+für die vorübergehende Verwendung
+Art. 4
+(1) Jede Vertragspartei kann gegen Sicherheiten und unter Bedingungen, die sie
+festsetzt, bürgenden Verbänden die Bewilligung erteilen, die Bürgschaft zu übernehmen und entweder selbst oder durch ausgebende Verbände Zollpapiere für die
+vorübergehende Verwendung auszugeben.
+17
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+(2) Ein bürgender Verband wird von einer Vertragspartei nur zugelassen, wenn
+seine Bürgschaft sich auf die im Gebiet dieser Vertragspartei entstandenen Verbindlichkeiten aus Vorgängen mit Waren (einschliesslich Beförderungsmittel) erstreckt,
+für die Zollpapiere für die vorübergehende Verwendung von den zuständigen ausgebenden Verbänden ausgegeben worden sind.
+Art. 5
+(1) Die ausgebenden Verbände dürfen nur Zollpapiere für die vorübergehende
+Verwendung ausstellen, deren Gültigkeitsdauer ein Jahr vom Tag der Ausstellung an
+nicht überschreitet.
+(2) Die Angaben des ausgebenden Verbandes in den Zollpapieren für die vorübergehende Verwendung dürfen nur mit Zustimmung des ausgebenden oder des bürgenden Verbandes geändert werden. Nach der Annahme der Zollpapiere durch die
+Zollbehörden des Gebietes der vorübergehenden Verwendung dürfen Änderungen in
+den Zollpapieren nicht ohne Zustimmung dieser Behörden vorgenommen werden.
+(3) Nach Aushändigung eines Carnets ATA darf in die Warenliste auf der Rückseite
+des Umschlagblattes und gegebenenfalls auf Zusatzblättern (Allgemeine Liste) keine
+Ware mehr aufgenommen werden.
+Art. 6
+Das Zollpapier für die vorübergehende Verwendung muss folgende Angaben enthalten:
+–
+
+den Namen des ausgebenden Verbandes,
+
+–
+
+den Namen der internationalen Bürgschaftskette;
+
+–
+
+die Länder und Zollgebiete, in denen das Zollpapier gültig ist; und
+
+–
+
+den Namen der bürgenden Verbände der betreffenden Länder und Zollgebiete.
+
+Art. 7
+Die Wiederausfuhrfrist für die mit einem Zollpapier für die vorübergehende Verwendung eingeführten Waren (einschliesslich Beförderungsmittel) darf die Gültigkeitsdauer des Zollpapiers nicht überschreiten.
+
+Kapitel IV
+Bürgschaft
+Art. 8
+(1) Jeder bürgende Verband verpflichtet sich gegenüber den Zollbehörden der
+Vertragspartei, in deren Gebiet er seinen Sitz hat, zur Entrichtung der Eingangsabgaben und der sonstigen Beträge mit Ausnahme der in Artikel 4 Absatz 4 des Übereinkommens genannten Beträge, die bei Nichterfüllung der für die vorübergehende
+18
+
+Vorübergehende Verwendung
+
+0.631.24
+
+Verwendung oder das Transitverfahren geltenden Bedingungen für Waren (einschliesslich Beförderungsmittel) zu zahlen sind, die mit einem vom zuständigen
+ausgebenden Verband ausgestellten Zollpapier für die vorübergehende Verwendung
+in dieses Gebiet verbracht werden. Er haftet mit den Personen, die die vorgenannten
+Beträge schulden, solidarisch für die Entrichtung dieser Beträge.
+(2) Carnet ATA
+Der bürgende Verband ist nicht verpflichtet, einen die Eingangsabgaben um mehr
+als 10 vom Hundert übersteigenden Betrag zu entrichten.
+Carnet CPD
+Der vom bürgenden Verband verlangte Betrag darf nicht höher sein als die Summe
+der zu entrichtenden Eingangsabgaben zuzüglich etwaiger Zinsen.
+(3) Haben die Zollbehörden des Gebietes der vorübergehenden Verwendung ein
+Zollpapier für die vorübergehende Verwendung für bestimmte Waren (einschliesslich Beförderungsmittel) vorbehaltlos erledigt, so können sie vom bürgenden Verband für diese Waren (einschliesslich Beförderungsmittel) die Entrichtung der in
+Absatz 1 genannten Beträge nicht mehr verlangen. Dagegen kann eine Forderung
+dem bürgenden Verband gegenüber noch geltend gemacht werden, wenn nachträglich festgestellt wird, dass die Erledigung des Zollpapiers nicht ordnungsgemäss
+oder auf betrügerische Weise erwirkt worden ist oder dass die für die vorübergehende Verwendung oder das Transitverfahren geltenden Bestimmungen verletzt worden
+sind.
+(4) Carnet ATA
+Die Zollbehörden können die Entrichtung der in Absatz 1 genannten Beträge vom
+bürgenden Verband nicht mehr verlangen, wenn ein solcher Anspruch nicht innerhalb eines Jahres nach Ablauf der Gültigkeitsdauer des Carnets ATA bei diesem
+Verband geltend gemacht worden ist.
+Carnet CPD
+Die Zollbehörden können die Entrichtung der in Absatz 1 genannten Beträge vom
+bürgenden Verband nicht mehr verlangen, wenn dem bürgenden Verband die Nichterledigung des Carnets CPD nicht innerhalb eines Jahres nach Ablauf der Gültigkeitsdauer dieses Carnets mitgeteilt worden ist. Ausserdem liefern die Zollbehörden
+dem bürgenden Verband innerhalb eines Jahres nach Mitteilung der Nichterledigung
+Einzelheiten über die Berechnung der Eingangsabgaben. Werden diese Auskünfte
+nicht innerhalb eines Jahres geliefert, so erlischt die Haftung des bürgenden Verbandes für diese Beträge.
+
+19
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Kapitel V
+Erledigung der Zollpapiere für die vorübergehende Verwendung
+Art. 9
+(1) Carnet ATA
+a)
+
+Die bürgenden Verbände können innerhalb einer Frist von sechs Monaten
+von dem Tag, an dem die Zollbehörden die Entrichtung der in Artikel 8 Absatz 1 dieser Anlage genannten Beträge verlangen, nachweisen, dass die Waren gemäss dieser Anlage wiederausgeführt worden sind oder das Carnet
+ATA auf andere Weise ordnungsgemäss erledigt worden ist.
+
+b)
+
+Wird dieser Nachweis innerhalb der vorgesehenen Frist nicht erbracht, so
+hat der bürgende Verband diese Beträge sofort zu hinterlegen oder vorläufig
+zu entrichten. Die hinterlegten oder vorläufig entrichteten Beträge werden
+nach Ablauf von drei Monaten vom Tag der Hinterlegung oder Entrichtung
+an endgültig vereinnahmt. Während dieser Zeit kann der bürgende Verband
+noch den Nachweis nach Buchstabe a) erbringen, um die Erstattung der hinterlegten oder entrichteten Beträge zu erwirken.
+
+c)
+
+Bei Vertragsparteien, deren Gesetze und sonstige Vorschriften die Hinterlegung oder vorläufige Entrichtung von Eingangsabgaben nicht vorsehen, gelten die nach Buchstabe b) entrichteten Beträge als endgültig vereinnahmt;
+sie werden jedoch zurückgezahlt, wenn der Nachweis nach Buchstabe a) innerhalb von drei Monaten vom Tag der Entrichtung an erbracht wird.
+
+(2) Carnet CPD
+
+20
+
+a)
+
+Die bürgenden Verbände können innerhalb einer Frist von einem Jahr von
+dem Tag der Mitteilung über die Nichterledigung der Carnets CPD nachweisen, dass die Beförderungsmittel gemäss dieser Anlage wiederausgeführt
+worden sind oder das Carnet CPD auf andere Weise ordnungsgemäss erledigt ist. Diese Frist gilt jedoch erst vom Tage des Ablaufs der Gültigkeitsdauer des Carnets CPD an. Erkennen die Zollbehörden die Gültigkeit des
+Nachweises nicht an, so haben sie den bürgenden Verband innerhalb eines
+Jahres entsprechend zu unterrichten.
+
+b)
+
+Wird dieser Nachweis innerhalb der vorgesehenen Frist nicht erbracht, so
+hat der bürgende Verband die zu entrichtenden Eingangsabgaben innerhalb
+einer Frist von höchstens drei Monaten zu hinterlegen oder vorläufig zu entrichten. Die hinterlegten oder vorläufig entrichteten Eingangsabgaben werden nach Ablauf eines Jahres vom Tag der Hinterlegung oder Entrichtung an
+endgültig vereinnahmt. Während dieses Zeitraums kann der bürgende Verband noch den Nachweis nach Buchstabe a) erbringen, um die Erstattung der
+hinterlegten oder entrichteten Beträge zu erwirken.
+
+c)
+
+Bei Vertragsparteien, deren Gesetze und sonstige Vorschriften die Hinterlegung oder vorläufige Entrichtung von Eingangsabgaben nicht vorsehen, gelten die nach Buchstabe b) entrichteten Beträge als endgültig vereinnahmt;
+
+Vorübergehende Verwendung
+
+0.631.24
+
+sie werden jedoch zurückgezahlt, wenn der Nachweis nach Buchstabe a) innerhalb eines Jahres vom Tag der Entrichtung an erbracht wird.
+Art. 10
+(1) Die Wiederausfuhr der mit einem Zollpapier für die vorübergehende Verwendung eingeführten Waren (einschliesslich Beförderungsmittel) ist durch das ordnungsgemäss ausgefüllte und mit dem Stempel der Zollbehörden des Gebiets der
+vorübergehenden Verwendung versehene Wiederausfuhrblatt (Stammabschnitt)
+nachzuweisen.
+(2) Ist die Wiederausfuhr nicht nach Absatz 1 bescheinigt worden, so können die
+Zollbehörden des Gebiets der vorübergehenden Verwendung auch nach Ablauf der
+Gültigkeitsdauer des Zollpapiers für die vorübergehende Verwendung als Nachweis
+der Wiederausfuhr anerkennen:
+a)
+
+die von den Zollbehörden einer anderen Vertragspartei im Zollpapier für die
+vorübergehende Verwendung bei der Einfuhr oder Wiedereinfuhr vorgenommenen Eintragungen oder eine Bescheinigung dieser Behörden aufgrund
+von Eintragungen in einem vom Zollpapier bei der Einfuhr oder Wiedereinfuhr in ihr Gebiet entnommenen Trennabschnitt, sofern sich diese Eintragungen auf eine Einfuhr oder Wiedereinfuhr beziehen, die feststellbar später
+als die nachzuweisende Wiederausfuhr stattgefunden hat;
+
+b)
+
+jedes andere Beweismittel dafür, dass sich die Waren (einschliesslich Beförderungsmittel) ausserhalb des genannten Gebiets befinden.
+
+(3) Verzichten die Zollbehörden einer Vertragspartei auf die Wiederausfuhr bestimmter, mit einem Zollpapier für die vorübergehende Verwendung in ihr Gebiet
+eingeführter Waren (einschliesslich Beförderungsmittel), so wird der bürgende
+Verband erst dann von seinen Verpflichtungen frei, wenn diese Behörden im Zollpapier bescheinigt haben, dass die Zollbehandlung dieser Waren (einschliesslich
+Beförderungsmittel) ordnungsgemäss erledigt worden ist.
+Art. 11
+In den Fällen des Artikels 10 Absatz 2 dieser Anlage sind die Zollbehörden berechtigt, für die Erledigung eine Gebühr zu erheben.
+
+Kapitel Vl
+Verschiedene Bestimmungen
+Art. 12
+Die am Amtsplatz der Zollstellen während der Öffnungszeiten erteilten Bescheinigungen in den nach dieser Anlage verwendeten Zollpapieren für die vorübergehende
+Verwendung sind gebührenfrei.
+
+21
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Art. 13
+Bei Vernichtung oder Zerstörung, Verlust oder Diebstahl eines Zollpapiers für die
+vorübergehende Verwendung von Waren (einschliesslich Beförderungsmittel), die
+sich im Gebiet einer Vertragspartei befinden, erkennen die Zollbehörden dieser
+Vertragspartei auf Antrag des ausgebenden Verbandes vorbehaltlich der von ihnen
+festgesetzten Bedingungen ein Ersatzpapier an, dessen Gültigkeit am gleichen Tag
+abläuft wie die des ersetzten Zollpapiers.
+Art. 14
+(1) Ist vorauszusehen, dass die vorübergehende Verwendung die Gültigkeitsdauer
+des Zollpapiers für die vorübergehende Verwendung überschreitet, weil der Inhaber
+des Papiers die Waren (einschliesslich Beförderungsmittel) innerhalb dieses Zeitraums nicht wiederausführen kann, so kann der ausgebende Verband ein Ersatzpapier ausstellen. Dieses Ersatzpapier ist den Zollbehörden der betreffenden Vertragsparteien zur Prüfung vorzulegen. Bei Annahme des Ersatzpapiers erledigen die
+betreffenden Zollbehörden das ersetzte Papier.
+(2) Die Gültigkeitsdauer der Carnets CPD kann nur einmal für höchstens ein Jahr
+verlängert werden. Nach Ablauf dieser Frist ist ein neues Carnet CPD als Ersatz für
+das abgelaufene auszustellen und von den Zollbehörden anzuerkennen.
+Art. 15
+In den Fällen des Artikels 7 Absatz 3 des Übereinkommens benachrichtigen die
+Zollbehörden nach Möglichkeit den bürgenden Verband, wenn von ihnen oder auf
+ihre Veranlassung mit einem Zollpapier in die vorübergehende Verwendung übergeführte Waren (einschliesslich Beförderungsmittel) beschlagnahmt worden sind, für
+deren Eingangsabgaben dieser Verband haftet; sie teilen ihm ausserdem die beabsichtigten Massnahmen mit.
+Art. 16
+Im Fall eines Zollvergehens, einer anderen Zuwiderhandlung oder eines Missbrauchs sind die Vertragsparteien ungeachtet der Bestimmungen dieser Anlage
+berechtigt, gegen die Benutzer eines Zollpapiers für die vorübergehende Verwendung die erforderlichen Massnahmen zur Erhebung der zu entrichtenden Eingangsabgaben und sonstigen Beträge und zur Verhängung von Strafen oder Bussen zu
+treffen, die diese Personen verwirkt haben. In diesen Fällen haben die Verbände den
+Zollbehörden ihre Unterstützung zu gewähren.
+Art. 17
+Zollpapiere für die vorübergehende Verwendung oder Teile davon, die in dem
+Gebiet, in das sie eingeführt werden, ausgegeben wurden oder zur Ausgabe in diesem Gebiet bestimmt sind und die einem ausgebenden Verband von einem bürgenden Verband, von einer internationalen Organisation oder von den Zollbehörden
+einer Vertragspartei zugesandt werden, sind von Eingangsabgaben sowie von Ein-
+
+22
+
+Vorübergehende Verwendung
+
+0.631.24
+
+fuhrverboten und Einfuhrbeschränkungen befreit. Entsprechende Erleichterungen
+gelten auch für die Ausfuhr.
+Art. 18
+(1) Die Vertragsparteien können einen Vorbehalt nach Artikel 29 des Übereinkommens in Bezug auf die Anerkennung von Carnets ATA für den Postverkehr einlegen.
+(2) Andere Vorbehalte zu dieser Anlage sind nicht zulässig.
+Art. 19
+(1) Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens das Zollabkommen über das Carnet A.T.A. für die vorübergehende Einfuhr
+von Waren (A.T.A.-Abkommen), Brüssel, 6. Dezember 19615, in den Beziehungen
+zwischen den Vertragsparteien, die diese Anlage angenommen haben und die Vertragsparteien des genannten Übereinkommens sind, ausser Kraft und tritt an dessen
+Stelle.
+(2) Unbeschadet der Bestimmungen des Absatzes 1 sind Carnets ATA, die vor
+Inkrafttreten dieser Anlage nach dem A.T.A.-Abkommen ausgestellt worden sind,
+anzuerkennen, bis die Vorgänge, für die sie ausgestellt wurden, abgeschlossen sind.
+
+5
+
+SR 0.631.244.57
+
+23
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anhang I zu Anlage A
+Appendix I to Annex A
+
+Vordruck des Carnets ATA
+Das Carnet ATA wird in englischer oder französischer Sprache und im Bedarfsfall
+in einer zweiten Sprache gedruckt.
+Die Masse des Carnets ATA sind 396 × 210 mm und die der Trennabschnitte
+297 × 210 mm.
+
+Model of ATA carnet
+The ATA carnet shall be printed in English or French and may also be printed in a
+second language.
+The size of the ATA carnet shall be 396 × 210 mm and that of the vouchers
+297 × 210 mm.
+
+24
+
+Vorübergehende Verwendung
+
+0.631.24
+Anhang II zu Anlage A
+Appendix Il to Annex A
+
+Vordruck des Carnets CPD
+Alle vorgedruckten Angaben im Carnet CPD sind in englischer und französischer
+Sprache abzufassen.
+Die Masse des Carnets CPD sind 21 × 29,7 cm.
+Der ausgebende Verband hat auf jedem Blatt seinen Namen und anschliessend die
+Anfangsbuchstaben der internationalen Bürgschaftskette zu vermerken, der er angehört.
+
+Model of CPD carnet
+The CPD carnet is printed in English and French.
+The size of the CPD carnet shall be 21 × 29,7 cm.
+The issuing association shall insert its name on each voucher and shall include the
+initials of the international guaranteeing chain to which it belongs.
+
+25
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anlage B. 1.
+
+Anlage über Waren, die auf Ausstellungen, Messen,
+Kongressen oder ähnlichen Veranstaltungen ausgestellt oder
+verwendet werden sollen
+Kapitel I
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet
+«Veranstaltung»
+1.
+
+Ausstellungen, Messen und ähnliche Leistungsschauen des Handels, der Industrie, der Landwirtschaft oder des Handwerks;
+
+2.
+
+Ausstellungen oder Veranstaltungen, die in erster Linie karitativen Zwecken
+dienen;
+
+3.
+
+Ausstellungen oder Veranstaltungen, die in erster Linie der Förderung der
+Wissenschaft, der Technik, des Handwerks, der Kunst, der Erziehung oder
+der Kultur, des Sports, der Religion, des Kultes, des Fremdenverkehrs oder
+der Völkerverständigung dienen;
+
+4.
+
+Treffen von Vertretern internationaler Organisationen oder internationaler
+Gruppen von Organisationen;
+
+5.
+
+Treffen oder Gedächtnisfeiern offiziellen Charakters;
+
+ausgenommen davon sind Ausstellungen privater Natur, die in Verkaufsstellen oder
+Geschäftsräumen zum Verkauf ausländischer Waren durchgeführt werden.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+(1) Zur vorübergehenden Verwendung werden nach Artikel 2 des Übereinkommens
+zugelassen:
+a)
+
+6
+
+26
+
+Waren, die auf einer Veranstaltung ausgestellt oder vorgeführt werden sollen, einschliesslich der in den Anlagen zum Abkommen über die Einfuhr
+von Gegenständen erzieherischen, wissenschaftlichen oder kulturellen Charakters, UNESCO, New York, 22. November 19506 und dem dazugehörigen
+Protokoll, Nairobi, 26. November 1976, genannten Gegenstände;
+
+SR 0.631.145.141
+
+Vorübergehende Verwendung
+
+0.631.24
+
+b)
+
+Waren, die im Zusammenhang mit der Ausstellung ausländischer Erzeugnisse auf einer Veranstaltung verwendet werden sollen, wie
+(i) Waren, die zur Vorführung der ausgestellten ausländischen Maschinen
+oder Apparate benötigt werden,
+(ii) Konstruktions- und Ausstattungsmaterial, einschliesslich der elektrotechnischen Ausrüstung für die für eine begrenzte Zeit zu errichtenden
+Stände ausländischer Aussteller,
+(iii) Werbe- und Anschauungsmaterial, das offensichtlich zur Werbung für
+die ausgestellten ausländischen Waren verwendet werden soll, wie Tonund Videoaufnahmen, Filme und Diapositive sowie die zu ihrer Vorführung erforderlichen Apparate;
+
+c)
+
+Gegenstände, einschliesslich Übersetzungseinrichtungen, Ton- und Videoaufnahmegeräte und Filme erzieherischen, wissenschaftlichen oder kulturellen Charakters, die auf internationalen Treffen, Konferenzen oder Kongressen verwendet werden sollen.
+
+(2) Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu
+können,
+a)
+
+muss Anzahl oder Menge jeder eingeführten Ware ihrer Zweckbestimmung
+angemessen sein;
+
+b)
+
+muss den Zollbehörden des Gebietes der vorübergehenden Verwendung
+glaubhaft gemacht werden, dass die Bedingungen dieses Übereinkommens
+erfüllt werden.
+
+Kapitel III
+Verschiedene Bestimmungen
+Art. 3
+Die in die vorübergehende Verwendung übergeführten Waren dürfen, solange sie
+die in diesem Übereinkommen vorgesehenen Erleichterungen geniessen, nicht
+a)
+
+verliehen, vermietet oder sonst gegen Entgelt verwendet werden oder
+
+b)
+
+von dem Veranstaltungsgelände entfernt werden,
+
+es sei denn, dass das nationale Recht des Landes der vorübergehenden Verwendung
+dies gestattet.
+Art. 4
+(1) Die Wiederausfuhrfrist für Waren, die eingeführt werden, um auf Ausstellungen,
+Messen, Kongressen oder ähnlichen Veranstaltungen ausgestellt oder verwendet zu
+werden, beträgt mindestens sechs Monate ab dem Tag der Überführung in die vorübergehende Verwendung.
+(2) Unbeschadet von Absatz 1 lassen die Zollbehörden zu, dass Waren, die auf einer
+späteren Veranstaltung ausgestellt oder verwendet werden sollen, im Gebiet der
+27
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+vorübergehenden Verwendung verbleiben dürfen, sofern die in den Gesetzen und
+sonstigen Vorschriften dieses Gebietes vorgesehenen Voraussetzungen erfüllt und
+die Waren innerhalb eines Jahres nach dem Tag der Überführung in die vorübergehende Verwendung wiederausgeführt werden.
+Art. 5
+(1) Nach Artikel 13 des Übereinkommens werden folgende Waren frei von Eingangsabgaben und frei von Einfuhrverboten und Einfuhrbeschränkungen zum freien
+Verkehr übergeführt:
+
+28
+
+a)
+
+kleine Muster einschliesslich Kostproben von Lebensmitteln und Getränken,
+die auf der Veranstaltung ausgestellte ausländische Waren darstellen und
+entweder als fertige Muster eingeführt oder erst auf der Veranstaltung aus
+nicht abgepackt eingeführten Waren hergestellt worden sind, wenn
+(i) sie unentgeltlich aus dem Ausland geliefert und nur auf der Veranstaltung an die Besucher zu ihrer persönlichen Verwendung oder zu ihrem
+persönlichen Verbrauch unentgeltlich verteilt werden,
+(ii) sie als Werbemuster erkennbar sind und nur einen geringen Einzelwert
+haben,
+(iii) sie für kommerzielle Zwecke ungeeignet und gegebenenfalls in Mengen
+abgepackt sind, die erheblich kleiner als die kleinsten im Einzelhandel
+verkauften Mengen sind,
+(iv) die nicht in Packungen nach Nummer (iii) verteilten Kostproben von
+Lebensmitteln und Getränken auf der Veranstaltung verzehrt werden,
+(v) Gesamtwert und Gesamtmenge der Muster nach Ansicht der Zollbehörden des Landes der vorübergehenden Verwendung der Art der Veranstaltung, der Zahl ihrer Besucher und dem Ausmass der Beteiligung des
+Ausstellers angemessen sind;
+
+b)
+
+Waren, die ausschliesslich zu ihrer Vorführung oder zur Vorführung der auf
+der Veranstaltung ausgestellten ausländischen Maschinen oder Apparate
+eingeführt und im Verlauf der Vorführung verbraucht, vernichtet oder zerstört werden, sofern Gesamtwert und Gesamtmenge der Waren nach Ansicht
+der Zollbehörden des Gebietes der vorübergehenden Verwendung der Art
+der Veranstaltung, der Zahl ihrer Besucher und dem Ausmass der Beteiligung des Ausstellers angemessen sind;
+
+c)
+
+Waren mit geringem Wert, die bei der Errichtung, Einrichtung und Ausstattung der für eine begrenzte Zeit zu errichtenden Stände ausländischer Aussteller verbraucht werden, wie Farben, Lacke und Tapeten;
+
+d
+
+Drucksachen, Kataloge, Prospekte, Preislisten, Werbeplakate, Kalender
+(auch mit Bildern) und ungerahmte Lichtbilder, die offensichtlich zur Werbung für die ausgestellten ausländischen Waren verwendet werden sollen,
+wenn
+(i) diese Waren unentgeltlich aus dem Ausland geliefert und nur auf der
+Veranstaltung an die Besucher unentgeltlich verteilt werden, und
+
+Vorübergehende Verwendung
+
+0.631.24
+
+(ii) Gesamtwert und Gesamtmenge dieser Waren nach Ansicht der Zollbehörden des Landes der vorübergehenden Verwendung der Art der Veranstaltung, der Zahl ihrer Besucher und dem Ausmass der Beteiligung
+des Ausstellers angemessen sind;
+e)
+
+Akten, schriftliche Aufzeichnungen, Formblätter und sonstige Schriftstücke,
+die zur Verwendung als solche auf oder im Zusammenhang mit internationalen Treffen, Konferenzen oder Kongressen eingeführt werden.
+
+(2) Absatz 1 gilt nicht für alkoholische Getränke, Tabak, Tabakwaren sowie Brennund Treibstoffe.
+Art. 6
+(1) Bei der Einfuhr und Wiederausfuhr von Waren, die auf einer Veranstaltung
+ausgestellt oder verwendet werden sollen oder ausgestellt oder verwendet worden
+sind, werden die Zollbeschau und die Zollabfertigung in allen Fällen, in denen dies
+möglich und zweckmässig ist, auf dem Veranstaltungsgelände vorgenommen.
+(2) Jede Vertragspartei wird sich bemühen, innerhalb des Geländes einer auf ihrem
+Gebiet stattfindenden Veranstaltung für eine angemessene Zeitdauer jeweils eine
+Zollstelle einzurichten, wenn sie dies wegen der Bedeutung und Grösse der Veranstaltung für zweckmässig hält.
+Art. 7
+Die Bestimmungen dieses Übereinkommens gelten auch für Erzeugnisse, die im
+Verlauf der Veranstaltung bei der Vorführung ausgestellter Maschinen oder Apparate aus vorübergehend eingeführten Waren anfallen.
+Art. 8
+Jede Vertragspartei kann einen Vorbehalt nach Artikel 29 des Übereinkommens in
+Bezug auf die Bestimmungen des Artikels 5 Absatz 1 Buchstabe a) dieser Anlage
+einlegen.
+Art. 9
+Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
+das Zollabkommen über Erleichterungen für die Einfuhr von Waren, die auf Ausstellungen, Messen, Kongressen oder ähnlichen Veranstaltungen ausgestellt oder verwendet werden sollen, Brüssel, 8. Juni 19617, in den Beziehungen zwischen den
+Vertragsparteien, die diese Anlage angenommen haben und die Vertragsparteien des
+genannten Zollabkommens sind, ausser Kraft und tritt an dessen Stelle.
+
+7
+
+SR 0.631.244.56
+
+29
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anlage B.2.
+
+Anlage über Berufsausrüstung
+Kapitel I
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet «Berufsausrüstung»
+1.
+
+Ausrüstung für Presse, Rundfunk und Fernsehen, welche Vertreter der Presse, des Rundfunks oder des Fernsehens benötigen, die zur Berichterstattung
+oder für Aufnahmen oder Sendungen im Rahmen bestimmter Programme in
+ein anderes Land einreisen. Eine erläuternde Liste ist im Anhang I enthalten;
+
+2.
+
+kinematographische Ausrüstung, die eine Person benötigt, die zur Herstellung eines bestimmten Films oder mehrerer bestimmter Filme in ein anderes
+Land einreist. Eine erläuternde Liste ist im Anhang II enthalten;
+
+3.
+
+jede andere Ausrüstung, die eine Person, welche zur Durchführung einer bestimmten Aufgabe in ein anderes Land einreist, zur Ausübung ihres Gewerbes oder Berufs benötigt. Dazu gehört nicht die Ausrüstung, die zur gewerblichen Herstellung, zum Abpacken von Waren oder (soweit es sich nicht um
+Handwerkszeuge handelt) zur Ausbeutung von Bodenschätzen, für die Errichtung, Instandsetzung oder Instandhaltung von Gebäuden, zu Erdarbeiten
+oder zu ähnlichen Zwecken verwendet werden soll. Eine erläuternde Liste ist
+im Anhang III enthalten;
+
+4.
+
+das jeweilige Hilfsgerät zu der in den Ziffern 1, 2 und 3 genannten Ausrüstung und das Zubehör.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+Zur vorübergehenden Verwendung werden nach Artikel 2 des Übereinkommens
+zugelassen:
+
+30
+
+a)
+
+Berufsausrüstung;
+
+b)
+
+Ersatzteile, die zur Instandsetzung von Berufsausrüstung eingeführt werden,
+die bereits nach Buchstabe a) in die vorübergehende Verwendung übergeführt worden ist.
+
+Vorübergehende Verwendung
+
+0.631.24
+
+Kapitel III
+Verschiedene Bestimmungen
+Art. 3
+(1) Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu
+können, muss die Berufsausrüstung
+a)
+
+im Eigentum einer Person stehen, die ihren Wohnsitz oder Sitz ausserhalb
+des Gebietes der vorübergehenden Verwendung hat;
+
+b)
+
+von einer Person eingeführt werden, die ihren Wohnsitz oder Sitz ausserhalb
+des Gebietes der vorübergehenden Verwendung hat;
+
+c)
+
+nur von der in das Gebiet der vorübergehenden Verwendung einreisenden
+Person oder unter ihrer persönlichen Aufsicht benutzt werden.
+
+(2) Absatz 1 Buchstabe c) gilt nicht für eine Ausrüstung, die für die Herstellung
+eines Films, einer Fernsehsendung oder audiovisueller Arbeiten im Rahmen eines
+Vertrages über eine Gemeinschaftsproduktion eingeführt wird, der mit einer Person,
+die ihren Sitz im Gebiet der vorübergehenden Verwendung hat, geschlossen worden
+ist und den die zuständigen Behörden dieses Gebietes aufgrund einer zwischenstaatlichen Vereinbarung über die Gemeinschaftsproduktion genehmigt haben.
+(3) Die kinematographische Ausrüstung und die Ausrüstung für Presse, Rundfunk
+und Fernsehen dürfen nicht Gegenstand eines Miet- oder ähnlichen Vertrages sein,
+der mit einer Person geschlossen worden ist, die ihren Sitz im Gebiet der vorübergehenden Verwendung hat; dies gilt jedoch nicht im Falle von gemeinsamen Rundfunk- und Fernsehsendungen.
+Art. 4
+(1) Für die vorübergehende Verwendung von Ausrüstung für Rundfunk und Fernsehen sowie von Rundfunk- und Fernsehübertragungswagen und ihrer Ausrüstung,
+die von für diesen Zweck durch die Zollbehörden des Gebietes der vorübergehenden
+Verwendung anerkannten öffentlichen oder privaten Einrichtungen eingeführt werden, wird weder die Vorlage eines Zollpapiers noch eine Sicherheitsleistung verlangt.
+(2) Die Zollbehörden können die Vorlage einer Liste oder eines genauen Verzeichnisses der in Absatz 1 genannten Ausrüstung mit einer schriftlichen Wiederausfuhrverpflichtung verlangen.
+Art. 5
+Die Wiederausfuhrfrist für Berufsausrüstung beträgt mindestens zwölf Monate ab
+dem Tag der Überführung in die vorübergehende Verwendung. Für Fahrzeuge kann
+die Wiederausfuhrfrist jedoch je nach Zweck und beabsichtigter Aufenthaltsdauer
+im Gebiet der vorübergehenden Verwendung festgesetzt werden.
+
+31
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Art. 6
+Jede Vertragspartei ist berechtigt, die vorübergehende Verwendung der in den
+Anhängen I bis III genannten Fahrzeuge zu verweigern oder die Bewilligung zu
+widerrufen, wenn die Fahrzeuge auf dem Gebiet der Vertragspartei Personen gegen
+Entgelt aufnehmen oder Waren laden, um innerhalb desselben Gebietes die Personen
+wieder abzusetzen beziehungsweise die Waren wieder auszuladen, auch wenn dies
+nur gelegentlich geschieht.
+Art. 7
+Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
+Art. 8
+Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
+das Zollabkommen über die vorübergehende Einfuhr von Berufsausrüstung, Brüssel,
+8. Juni 19618, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage
+angenommen haben und die Vertragsparteien des genannten Zollabkommens sind,
+ausser Kraft und tritt an dessen Stelle.
+
+8
+
+32
+
+SR 0.631.244.54
+
+Vorübergehende Verwendung
+
+0.631.24
+Anhang I
+
+Ausrüstung für Presse, Rundfunk und Fernsehen
+Erläuternde Liste
+A. Presseausrüstung, wie
+–
+
+Personal Computer;
+
+–
+
+Telefax-Geräte;
+
+–
+
+Schreibmaschinen;
+
+–
+
+Aufnahmeapparate aller Art (Filmkameras und elektronische Kameras);
+
+–
+
+Apparate zum Senden, Aufnehmen oder Wiedergeben von Ton und Bild
+(Tonbandgeräte, Videoaufnahme- und Videowiedergabegeräte, Mikrophone,
+Mischpulte, Lautsprecher);
+
+–
+
+unbespielte oder bespielte Ton- oder Bildträger;
+
+–
+
+Instrumente und Apparate für technische Prüfungen und Messungen (Oszillographen, Test- und Prüfgeräte für Tonbandgeräte und Videogeräte, Multimeter, Werkzeugkoffer und Werkzeugtaschen, Vektorskope, Generatoren
+zur Erzeugung von Videosignalen usw.);
+
+–
+
+Beleuchtungsgeräte (Scheinwerfer, Transformatoren, Stative);
+
+–
+
+Betriebszubehör (Kassetten, Belichtungsmesser, Objektive, Stative, Akkumulatoren, Antriebsriemen, Batterieladegeräte, Monitoren).
+
+B. Rundfunkausrüstung, wie
+–
+
+Fernmeldegeräte, wie Sende-Empfangsgeräte oder Sender, Terminals für
+Netzoder Kabelanschluss, Satellitenverbindungen;
+
+–
+
+Geräte zur Erzeugung von Tonfrequenzen (Geräte für die Aufnahme, Aufzeichnung und Wiedergabe von Ton);
+
+–
+
+Instrumente und Apparate für technische Prüfungen und Messungen (Oszillographen, Test- und Prüfgeräte für Tonbandgeräte und Videogeräte, Multimeter, Werkzeugkoffer und Werkzeugtaschen, Vektorskope, Geräte zur Erzeugung von Videosignalen usw.);
+
+–
+
+Betriebszubehör (Uhren, Stoppuhren, Kompasse, Mikrophone, Mischpulte,
+Tonbänder, Stromaggregate, Transformatoren, Batterien und Akkumulatoren, Batterieladegeräte, Heiz-, Belüftungs- und Entlüftungsgeräte usw.);
+
+–
+
+unbespielte oder bespielte Tonträger.
+
+C. Fernsehausrüstung, wie
+–
+
+Fernsehkameras;
+
+–
+
+telekinematographische Geräte;
+
+33
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+–
+
+Instrumente und Apparate für technische Prüfungen und Messungen;
+
+–
+
+Sende- und Wiederaussendegeräte;
+
+–
+
+Fernmeldegeräte;
+
+–
+
+Apparate zur Aufnahme oder Wiedergabe von Ton oder Bild (Tonbandgeräte, Videoaufnahme- und Videowiedergabegeräte, Mikrophone, Mischpulte,
+Lautsprecher);
+
+–
+
+Beleuchtungsgeräte (Scheinwerfer, Transformatoren, Stative);
+
+–
+
+Schneideausrüstung;
+
+–
+
+Betriebszubehör (Uhren, Stoppuhren, Kompasse, Objektive, Belichtungsmesser, Stative, Batterieladegeräte, Kassetten, Stromaggregate, Transformatoren, Batterien und Akkumulatoren, Heiz-, Belüftungs- und Entlüftungsgeräte usw.);
+
+–
+
+unbespielte oder bespielte Ton- oder Bildträger (Vor- oder Nachspann, StationsErkennungszeichen, Musikeinblendungen usw.);
+
+–
+
+Probekopien;
+
+–
+
+Musikinstrumente, Kostüme, Kulissen und andere Bühnenrequisiten, Bühnen, Masken und Schminkmaterial, Haartrockner.
+
+D. Für die vorstehenden Zwecke gebaute oder besonders hergerichtete Fahrzeuge,
+wie Fahrzeuge für
+
+34
+
+–
+
+Fernsehübertragungen;
+
+–
+
+Fernsehzubehör;
+
+–
+
+Aufzeichnung von Videosignalen;
+
+–
+
+Tonaufzeichnungen und Tonwiedergabe;
+
+–
+
+Zeitlupenaufnahmen;
+
+–
+
+Beleuchtung.
+
+Vorübergehende Verwendung
+
+0.631.24
+Anhang II
+
+Kinematographische Ausrüstung
+Erläuternde Liste
+A. Ausrüstung, wie
+–
+
+Aufnahmeapparate aller Art (Filmkameras und elektronische Kameras);
+
+–
+
+Instrumente und Apparate für technische Prüfungen und Messungen (Oszillographen, Test- und Prüfgeräte für Tonbandgeräte und Videogeräte, Multimeter, Werkzeugkoffer und Werkzeugtaschen, Vektorskope, Generatoren
+zur Ergänzung von Videosignalen usw.);
+
+–
+
+fahrbare Stative für Bildaufnahmeapparate und Kräne;
+
+–
+
+Beleuchtungsgeräte (Scheinwerfer, Transformatoren, Stative);
+
+–
+
+Schneideausrüstung;
+
+–
+
+Apparate zur Aufnahme oder Wiedergabe von Ton oder Bild (Tonbandgeräte, Videoaufnahme- und Videowiedergabegeräte, Mikrophone, Mischpulte,
+Lautsprecher);
+
+–
+
+unbespielte oder bespielte Ton- oder Bildträger (Vor- oder Nachspann, Stationserkennungszeichen, Musikeinblendungen usw.);
+
+–
+
+Probekopien;
+
+–
+
+Betriebszubehör (Uhren, Stoppuhren, Kompasse, Mikrophone, Mischpulte,
+Tonbänder, Stromaggregate, Transformatoren, Batterien und Akkumulatoren, Batterieladegeräte, Heiz-, Belüftungs- und Entlüftungsgeräte usw.);
+
+–
+
+Musikinstrumente, Kostüme, Kulissen und andere Bühnenrequisiten, Bühnen, Masken und Schminkmaterial, Haartrockner.
+
+B. Für die vorstehenden Zwecke gebaute oder besonders hergerichtete Fahrzeuge.
+
+35
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anhang III
+
+Andere Ausrüstung
+Erläuternde Liste
+A. Ausrüstung für die Montage, Erprobung, Inbetriebnahme, Prüfung, Überwachung, Instandhaltung oder Instandsetzung von Maschinen, Anlagen, Beförderungsmitteln usw., wie
+–
+
+Werkzeuge;
+
+–
+
+Apparate und Instrumente für Messungen, Prüfungen oder Überwachungen
+(von Temperatur, Druck, Entfernung, Höhe, Oberfläche, Geschwindigkeit
+usw.) einschliesslich elektrotechnischer Geräte (Voltmeter, Ampèremeter,
+Messkabel, Komparatoren, Transformatoren, Registriergeräte usw.) und
+Lehren;
+
+–
+
+Apparate und Ausrüstung zum Photographieren von Maschinen und Anlagen
+während oder nach ihrer Montage;
+
+–
+
+Apparate für die technische Überwachung von Schiffen.
+
+B. Ausrüstung, die Geschäftsleute, Betriebsberater, Sachverständige für Produktivitätsfragen, Buchprüfer und Angehörige ähnlicher Berufe benötigen, wie
+–
+
+Personal Computer;
+
+–
+
+Schreibmaschinen;
+
+–
+
+Ton- und Bildsende-, Ton- und Bildaufnahme- oder Ton- und Bildwiedergabegeräte;
+
+–
+
+Rechengeräte und Rechenapparate.
+
+C. Ausrüstung, die Sachverständige benötigen, welche topographische Untersuchungen oder geophysikalische Schürfarbeiten auszuführen haben, wie
+–
+
+Messgeräte und Messapparate;
+
+–
+
+Bohrausrüstung;
+
+–
+
+Sende- und Fernmeldegerät.
+
+D. Geräte, die für Sachverständige im Kampf gegen die Umweltverschmutzung
+bestimmt sind.
+E. Instrumente und Apparate, die Ärzte, Chirurgen, Tierärzte, Hebammen und
+Angehörige ähnlicher Berufe benötigen.
+F. Ausrüstung, die Archäologen, Paläontologen, Geographen, Zoologen und andere
+Wissenschaftler benötigen.
+
+36
+
+Vorübergehende Verwendung
+
+0.631.24
+
+G. Ausrüstung, die Artisten, Schauspielertruppen und Orchester benötigen, einschliesslich aller bei öffentlichen oder privaten Aufführungen verwendeten Gegenstände (Musikinstrumente, Kulissen, Kostüme usw.).
+H. Ausrüstung, die Vortragsreisende zur Veranschaulichung ihrer Vorträge benötigen.
+I. Geräte, die bei Fotoreisen benötigt werden (Aufnahmeapparate aller Art, Kassetten, Belichtungsmesser, Objektive, Stative, Akkumulatoren, Antriebsriemen, Batterieladegeräte, Monitoren, Beleuchtungsgeräte, Modeartikel und Modezubehör für
+Mannequins usw.).
+J. Für die vorstehenden Zwecke gebaute oder besonders hergerichtete Fahrzeuge,
+wie bewegliche Prüfeinheiten, fahrbare Werkstätten und fahrbare Laboratorien.
+
+37
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anlage B.3.
+
+Anlage über Behälter, Paletten, Umschliessungen, Muster und
+andere im Rahmen eines Handelsgeschäfts eingeführte Waren
+Kapitel I
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet
+a)
+
+«im Rahmen eines Handelsgeschäfts eingeführte Waren»
+Behälter, Paletten, Umschliessungen, Muster, Werbefilme sowie im Rahmen
+eines Handelsgeschäfts eingeführte Waren aller Art, deren Einfuhr aber kein
+Handelsgeschäft an sich darstellt;
+
+b)
+
+«Umschliessungen»
+alle Gegenstände und Materialien, die in dem Zustand, in dem sie eingeführt
+werden, als Umschliessung, als Schutz, zum Stauen oder Teilen von Waren
+dienen oder dienen sollen; ausgenommen ist als Massengut eingeführtes
+Umschliessungsmaterial wie Stroh, Papier, Glaswolle, Späne usw. Ausgenommen sind auch Behälter und Paletten im Sinne der Buchstaben c) und d);
+
+c)
+
+«Behälter»
+eine Transportausrüstung (Möbeltransportbehälter, abnehmbarer Tank oder
+anderes ähnliches Gerät), die
+(i) einen zur Aufnahme von Waren bestimmten ganz oder teilweise geschlossenen Hohlkörper darstellt;
+(ii) von dauerhafter Beschaffenheit und daher genügend widerstandsfähig
+ist, um wiederholt verwendet werden zu können,
+(iii) besonders dafür gebaut ist, um die Beförderung von Waren durch einen
+oder mehrere Verkehrsträger ohne Umladung des Inhalts zu erleichtern;
+(iv) so gebaut ist, dass es leicht gehandhabt werden kann, insbesondere bei
+der Umladung von einem Verkehrsträger auf einen anderen;
+(v) so gebaut ist, dass es leicht beladen und entladen werden kann, und
+(vi) einen Rauminhalt von mindestens einem Kubikmeter hat.
+Der Begriff «Behälter» schliesst das Zubehör und die Ausrüstung des Behälters je nach seiner Art ein, sofern Zubehör und Ausrüstung mit dem Behälter
+zusammen befördert werden.
+Der Begriff «Behälter» schliesst weder Fahrzeuge noch deren Zubehör oder
+Ersatzteile noch Umschliessungen oder Paletten ein. Abnehmbare Karosserien gelten als Behälter;
+
+38
+
+Vorübergehende Verwendung
+
+0.631.24
+
+d)
+
+«Palette»
+eine Vorrichtung, auf deren Boden sich eine gewisse Gütermenge zu einer
+Verladeeinheit zusammenfassen lässt, um als solche befördert oder mit mechanischen Geräten bewegt oder gestapelt zu werden. Diese Vorrichtung besteht entweder aus zwei durch Stützen miteinander verbundenen Böden oder
+aus einem auf Füssen ruhenden Boden; ihre Gesamthöhe ist möglichst niedrig gehalten, ohne dass dadurch die Handhabung mit Gabelstaplern oder Palettenwagen behindert wird; sie kann auch mit einem Aufsetzrahmen versehen sein;
+
+e)
+
+«Muster»
+Gegenstände, die eine bestimmte Art bereits hergestellter Waren darstellen
+oder die Modelle von Waren sind, deren Herstellung vorgesehen ist; ausgenommen hiervon sind jedoch gleichartige Erzeugnisse, die in solchen Mengen von derselben Person eingeführt oder an denselben Empfänger gesandt
+werden, dass sie insgesamt gesehen keine Muster im handelsüblichen Sinne
+darstellen;
+
+f)
+
+«Werbefilme»
+bespielte Bildträger, mit oder ohne Tonstreifen, die im wesentlichen Bilder
+wiedergeben, welche die Art von Erzeugnissen oder die Arbeitsweise von
+Betriebsausrüstungsgegenständen zeigen, die von einer Person, die ihren
+Wohnsitz oder Sitz im Gebiet einer anderen Vertragspartei hat, zum Verkauf
+oder zur Vermietung angeboten werden, vorausgesetzt, dass sie ihrer Art
+nach nur für Vorführungen vor etwaigen Kunden, nicht aber für öffentliche
+Vorführungen geeignet sind und in einem Packstück eingeführt werden, das
+nur eine Kopie jedes Films enthält und nicht zu einer grösseren Sendung von
+Filmen gehört;
+
+g)
+
+«Binnenverkehr»
+die Beförderung von Waren, die innerhalb des Zollgebiets einer Vertragspartei eingeladen werden, um auch innerhalb des Zollgebiets dieser Vertragspartei wieder ausgeladen zu werden.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+Die folgenden im Rahmen eines Handelsgeschäfts eingeführten Waren werden nach
+Artikel 2 des Übereinkommens zur vorübergehenden Verwendung zugelassen:
+a)
+
+Umschliessungen mit Inhalt, die leer oder mit Inhalt wiederausgeführt oder
+die leer eingeführt werden, um mit Inhalt wiederausgeführt zu werden;
+
+b)
+
+beladene und unbeladene Behälter sowie Behälterzubehör und Behälterausrüstung, die zusammen mit einem Behälter vorübergehend verwendet werden, um gesondert oder zusammen mit einem anderen Behälter wiederausge-
+
+39
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+führt zu werden, oder die gesondert vorübergehend eingeführt werden, um
+zusammen mit einem Behälter wiederausgeführt zu werden;
+c)
+
+Ersatzteile, die zur Instandsetzung der in die vorübergehende Verwendung
+nach Buchstabe b) übergeführten Behälter bestimmt sind;
+
+d)
+
+Paletten;
+
+e)
+
+Muster;
+
+f)
+
+Werbefilme;
+
+g)
+
+alle anderen Waren, die für einen der im Anhang I zu dieser Anlage aufgeführten Zwecke im Rahmen eines Handelsgeschäfts eingeführt werden, deren Einfuhr aber kein Handelsgeschäft an sich darstellt.
+
+Art. 3
+Diese Anlage berührt nicht die Zollvorschriften der Vertragsparteien über die Einfuhr von Waren in Behältern oder Umschliessungen oder auf Paletten.
+Art. 4
+(1) Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu
+können,
+
+40
+
+a)
+
+müssen die Umschliessungen ausschliesslich von der Person wiederausgeführt werden, der die vorübergehende Verwendung bewilligt worden ist. Die
+Umschliessungen dürfen nicht – auch nicht gelegentlich – zur Warenbeförderung im Binnenverkehr verwendet werden;
+
+b)
+
+müssen die Behälter nach Massgabe des Anhangs II dieser Anlage gekennzeichnet sein. Sie können zur Warenbeförderung im Binnenverkehr verwendet werden, wobei jede Vertragspartei berechtigt ist, die Verwendung von
+folgenden Voraussetzungen abhängig zu machen:
+– der Behälter muss auf dem zumutbar kürzesten Weg an den Ort oder näher an den Ort befördert werden, an dem der Behälter mit Ausfuhrwaren
+beladen oder leer wiederausgeführt werden soll;
+– der Behälter wird vor seiner Wiederausfuhr nur ein einziges Mal im Binnenverkehr verwendet;
+
+c)
+
+müssen Paletten oder die gleiche Anzahl Paletten von gleichem Typ und annähernd gleichem Wert vorher ausgeführt worden sein oder müssen später
+ausgeführt oder wiederausgeführt werden;
+
+d)
+
+müssen Muster und Werbefilme einer Person mit Wohnsitz oder Sitz ausserhalb des Gebietes der vorübergehenden Verwendung gehören und dürfen nur
+eingeführt werden, um Ausstellungs- oder Vorführzwecken im Gebiet der
+vorübergehenden Verwendung zu dienen mit dem Ziel, Aufträge für Waren
+einzuholen, die in dieses Gebiet eingeführt werden sollen. Sie dürfen, solange sie sich im Gebiet der vorübergehenden Verwendung befinden, weder
+verkauft noch ihrem normalen Gebrauch – ausser zu Vorführzwecken – zu-
+
+Vorübergehende Verwendung
+
+0.631.24
+
+geführt noch vermietet oder sonst in irgendeiner Weise entgeltlich verwendet
+werden;
+e)
+
+dürfen die in den Nummern 1 und 2 des Anhangs I bezeichneten Waren
+nicht gewinnbringend verwendet werden.
+
+(2) Jede Vertragspartei ist berechtigt, Behälter, Paletten oder Umschliessungen, die
+Gegenstand eines Kaufs, Mietkaufs, einer Vermietung oder eines ähnlichen Vertrages durch eine Person waren, die in ihrem Gebiet ihren Wohnsitz oder Sitz hat, nicht
+zur vorübergehenden Verwendung zuzulassen.
+Art. 5
+(1) Die vorübergehende Verwendung wird für Behälter, Paletten und Umschliessungen bewilligt, ohne dass die Vorlage eines Zollpapiers oder die Leistung einer
+Sicherheit verlangt wird.
+(2) Statt Vorlage eines Zollpapiers und anstelle einer Sicherheitsleistung für die
+Behälter kann von der Person, der die vorübergehende Verwendung bewilligt worden ist, verlangt werden, sich schriftlich zu verpflichten,
+(i)
+
+den Zollbehörden auf Verlangen genaue Angaben über die Bewegungen jedes in die vorübergehende Verwendung übergeführten Behälters einschliesslich des Tages und des Ortes der Einfuhr und der Wiederausfuhr zu machen
+oder eine Aufstellung der Behälter zusammen mit einer Wiederausfuhrverpflichtung vorzulegen;
+
+(ii) die Eingangsabgaben zu entrichten, die gefordert werden können, wenn die
+Voraussetzungen für die vorübergehende Verwendung nicht erfüllt sind.
+(3) Statt Vorlage eines Zollpapiers und anstelle einer Sicherheitsleistung für die
+Paletten und Umschliessungen kann von der Person, der die vorübergehende Verwendung bewilligt worden ist, verlangt werden, sich gegenüber den Zollbehörden
+schriftlich zur Wiederausfuhr zu verpflichten.
+(4) Personen, die das Verfahren der vorübergehenden Verwendung regelmässig in
+Anspruch nehmen, sind berechtigt, eine Globalverpflichtung abzugeben.
+Art. 6
+Die Wiederausfuhrfrist für im Rahmen eines Handelsgeschäfts eingeführte Waren
+beträgt mindestens sechs Monate ab dem Tag der Überführung in die vorübergehende Verwendung.
+Art. 7
+Jede Vertragspartei kann nach Artikel 29 des Übereinkommens einen Vorbehalt
+a)
+
+für höchstens drei Warenarten nach Artikel 2;
+
+b)
+
+zu Artikel 5 Absatz 1 dieser Anlage einlegen.
+
+41
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Art. 8
+Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
+Art. 9
+Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
+die folgenden Abkommen und Bestimmungen in den Beziehungen zwischen den
+Vertragsparteien, die diese Anlage angenommen haben und Vertragsparteien der
+genannten Abkommen sind, ausser Kraft und tritt an deren Stelle:
+
+9
+10
+11
+12
+
+42
+
+–
+
+Europäisches Abkommen über die Zollbehandlung von Paletten, die im internationalen Verkehr verwendet werden, Genf, 9. Dezember 19609;
+
+–
+
+Zollabkommen über die vorübergehende Einfuhr von Umschliessungen,
+Brüssel, 6. Oktober 196010;
+
+–
+
+Artikel 2 bis 11 und Anlagen 1 (Absätze 1 und 2) bis 3 des Zollabkommens
+über Behälter, Genf, 2. Dezember 197211;
+
+–
+
+Artikel 3, 5 und 6 (1.b und 2) des Internationalen Abkommens zur Erleichterung der Einfuhr von Handelsmustern und Werbematerial, Genf, 7. November 195212.
+
+SR 0.631.250.12
+SR 0.631.244.53
+SR 0.631.250.112
+SR 0.631.244.52
+
+Vorübergehende Verwendung
+
+0.631.24
+Anhang I
+
+Aufstellung der Waren nach Artikel 2 Buchstabe g)
+1. Waren, die für Prüf- oder Kontrollzwecke, für Versuche oder Vorführungen
+eingeführt werden.
+2. Waren zur Verwendung bei Prüfungen, Kontrollen, Versuchen oder Vorführungen.
+3. Belichtete und entwickelte kinematographische Filme, Positivfilme und andere
+bespielte Bildträger, die vor ihrer kommerziellen Verwendung vorgeführt werden
+sollen.
+4. Filme, Magnetbänder, Magnetfilme und andere Ton- oder Bildträger für Überspielung von Ton, Nachsynchronisation oder Wiedergabe.
+5. Unentgeltlich gelieferte Datenträger zur Verwendung bei der elektronischen
+Datenverarbeitung.
+6. Gegenstände (einschliesslich Fahrzeuge), die ihrer Natur nach lediglich zur
+Werbung für bestimmte Waren oder bestimmte Zwecke verwendet werden können.
+
+43
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anhang II
+
+Vorschriften über die Kennzeichnung der Behälter
+(1) Die Behälter müssen an einer geeigneten, gut sichtbaren Stelle eine dauerhafte
+Aufschrift mit den folgenden Angaben tragen:
+a)
+
+die Bezeichnung des Eigentümers oder Halters;
+
+b)
+
+die dem Behälter vom Eigentümer oder Halter gegebenen Erkennungszeichen und Erkennungsnummern,
+
+c)
+
+das Eigengewicht des Behälters einschliesslich der fest angebrachten Ausrüstung.
+
+(2) Das Land, in dem der Behälter beheimatet ist, kann ausgeschrieben oder mit
+dem Ländercode ISO Alpha-2 nach der Internationalen Norm ISO 3166 oder mit
+dem im internationalen Kraftfahrzeugverkehr verwendeten Nationalitätszeichen
+angegeben werden. Jedes Land kann die Verwendung seines Namens oder seines
+Zeichens auf dem Behälter von der Beachtung seiner nationalen Rechtsvorschriften
+abhängig machen. Der Eigentümer oder Halter kann entweder mit seinem vollen
+Namen oder mit einer feststehenden Kennzeichnung ausgewiesen werden, wobei
+aber Sinnbilder wie Embleme oder Flaggen ausgeschlossen sind.
+(3) Damit die Erkennungszeichen und Erkennungsnummern auf den Behältern bei
+Verwendung von Kunststoff-Folien als dauerhaft gelten können, müssen die folgenden Voraussetzungen erfüllt sein:
+a)
+
+es ist ein Hochleistungsklebemittel zu verwenden. Nach dem Auftragen
+muss die Zerreissfestigkeit der Folie geringer sein als die endgültige Haftfähigkeit, so dass die Folie beim Entfernen zerstört wird. Eine nach der Gussmethode hergestellte Folie erfüllt diese Voraussetzungen. Eine nach der Kalandermethode hergestellte Folie darf nicht verwendet werden;
+
+b)
+
+sind Erkennungszeichen und Erkennungsnummern zu ändern, so ist die zu
+ersetzende Folie zunächst vollständig zu entfernen, bevor die neue Folie
+aufgetragen wird; das Aufbringen einer neuen Folie über einer bestehenden
+Folie ist nicht gestattet.
+
+(4) Die in Absatz 3 festgelegten Voraussetzungen für die Verwendung von Kunststoff-Folie bei der Kennzeichnung von Behältern schliessen die Möglichkeit der
+Anwendung anderer Methoden zur dauerhaften Kennzeichnung nicht aus.
+
+44
+
+Vorübergehende Verwendung
+
+0.631.24
+Anlage B.4.
+
+Anlage über Waren, die für ein Herstellungsverfahren
+eingeführt werden
+Kapitel I
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet
+1.
+
+«Waren, die für ein Herstellungsverfahren eingeführt werden»
+a
+Matrizen, Klischees, Platten, Formen, Zeichnungen, Pläne, Modelle und
+ähnliche Gegenstände,
+b) Geräte zum Messen, Überprüfen oder Überwachen und ähnliche Gegenstände,
+c) Spezialwerkzeuge und Spezialinstrumente,
+die zur Verwendung in einem Herstellungsverfahren eingeführt werden, und
+
+2.
+
+«Austauschproduktionsmittel»
+Instrumente, Apparate und Maschinen, die einem Kunden vom Lieferanten
+oder Instandsetzenden bis zur Lieferung oder Instandsetzung ähnlicher Waren zur Verfügung gestellt werden.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+Für ein Herstellungsverfahren eingeführte Waren werden nach Artikel 2 des Übereinkommens zur vorübergehenden Verwendung zugelassen.
+
+Kapitel III
+Verschiedene Bestimmungen
+Art. 3
+Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu können,
+a)
+
+müssen die für ein Herstellungsverfahren eingeführten Waren im Eigentum
+einer Person stehen, die ihren Sitz ausserhalb des Gebietes der vorübergehenden Verwendung hat, und müssen für eine Person mit Sitz in diesem Gebiet bestimmt sein;
+
+45
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+b)
+
+müssen die Erzeugnisse, die sich aus der Verwendung der für ein Herstellungsverfahren gemäss Artikel 1 Absatz 1 eingeführten Waren ergeben, ganz
+oder teilweise – je nach den nationalen Rechtsvorschriften – aus dem Gebiet
+der vorübergehenden Verwendung ausgeführt werden;
+
+c)
+
+müssen der Person mit Sitz in dem Gebiet der vorübergehenden Verwendung vom oder durch den Lieferanten der Produktionsmittel, deren Lieferung sich verzögert oder die instand zu setzen sind, vorübergehend und unentgeltlich Austauschproduktionsmittel zur Verfügung gestellt werden.
+
+Art. 4
+(1) Die Wiederausfuhrfrist für die in Artikel 1 Absatz 1 bezeichneten Waren beträgt
+mindestens zwölf Monate ab dem Tag der Überführung in die vorübergehende
+Verwendung.
+(2) Die Wiederausfuhrfrist für die Austauschproduktionsmittel beträgt mindestens
+sechs Monate ab dem Tag der Überführung in die vorübergehende Verwendung.
+
+46
+
+0.631.24
+
+Vorübergehende Verwendung
+
+Anlage B.5.
+
+Anlage über Waren, die für den Unterricht,
+für wissenschaftliche oder kulturelle Zwecke eingeführt werden
+Kapitel I
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet
+a)
+
+«Waren, die für den Unterricht, für wissenschaftliche oder kulturelle Zwecke
+eingeführt werden»
+wissenschaftliches Gerät und Lehrmaterial, Betreuungsgut für Seeleute sowie alle sonstigen Sachen, die im Rahmen einer unterrichtenden, wissenschaftlichen oder kulturellen Betätigung eingeführt werden;
+
+b)
+
+in Buchstabe a)
+(i) «wissenschaftliches Gerät und Lehrmaterial»
+alle Modelle, Instrumente, Apparate, Maschinen und Zubehör, die zur
+wissenschaftlichen Forschung, zum Unterricht oder für die Berufsausbildung verwendet werden;
+(ii) «Betreuungsgut für Seeleute»
+die Sachen, die der kulturellen oder unterrichtenden Betätigung, der
+Freizeitgestaltung sowie der religiösen und sportlichen Betätigung der
+Personen dienen, die Aufgaben wahrnehmen, die im Falle eines ausländischen, im internationalen Verkehr eingesetzten Schiffes mit dem
+Schiffsbetrieb oder Schiffsdienst auf See zusammenhängen.
+Erläuternde Listen des «Lehrmaterials», des «Betreuungsguts für Seeleute»
+und «aller sonstigen Waren, die im Rahmen einer unterrichtenden, wissenschaftlichen oder kulturellen Betätigung eingeführt werden» sind in den Anhängen I, II und III enthalten.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+Zur vorübergehenden Verwendung werden nach Artikel 2 des Übereinkommens
+zugelassen:
+a)
+
+Waren, die ausschliesslich für den Unterricht, für wissenschaftliche oder
+kulturelle Zwecke eingeführt werden;
+
+47
+
+0.631.24
+b)
+
+Zollordnung im allgemeinen
+
+Ersatzteile für das nach Buchstabe a) in die vorübergehende Verwendung
+übergeführte wissenschaftliche Gerät und Lehrmaterial sowie Werkzeuge,
+die eigens zur Instandhaltung, Prüfung, Einstellung oder Instandsetzung dieses Geräts oder Materials hergestellt worden sind.
+
+Kapitel III
+Verschiedene Bestimmungen
+Art. 3
+Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu können,
+a)
+
+müssen die Waren, die für den Unterricht, für wissenschaftliche oder kulturelle Zwecke eingeführt werden, einer Person mit Sitz ausserhalb des Gebietes der vorübergehenden Verwendung gehören und von zugelassenen Einrichtungen in Mengen eingeführt werden, die ihrer Zweckbestimmung
+angemessen sind. Sie dürfen nicht für gewerbliche Zwecke verwendet werden;
+
+b)
+
+das Betreuungsgut für Seeleute muss an Bord von ausländischen, im internationalen Verkehr eingesetzten Schiffen verwendet oder aus einem Schiff
+zum vorübergehenden Gebrauch durch die Schiffsbesatzung an Land ausgeladen werden, oder es muss eingeführt werden, um in Heimen, Klubs und
+Erholungsstätten für Seeleute verwendet zu werden, die von amtlichen Stellen oder von kirchlichen oder anderen nicht auf Gewinnerzielung gerichteten
+Organisationen verwaltet werden sowie in Gotteshäusern, in denen regelmässig Gottesdienste für Seeleute abgehalten werden.
+
+Art. 4
+Für die vorübergehende Verwendung von wissenschaftlichem Gerät und Lehrmaterial sowie von an Bord eines Schiffes verwendetem Betreuungsgut für Seeleute wird
+weder die Vorlage eines Zollpapiers noch eine Sicherheitsleistung verlangt. Gegebenenfalls kann für das wissenschaftliche Gerät und das Lehrmaterial ein Verzeichnis
+und eine schriftliche Wiederausfuhrverpflichtung verlangt werden.
+Art. 5
+Die Wiederausfuhrfrist für die für den Unterricht, für wissenschaftliche oder kulturelle Zwecke eingeführten Waren beträgt mindestens zwölf Monate ab dem Tag der
+Überführung in die vorübergehende Verwendung.
+Art. 6
+Jede Vertragspartei kann für das wissenschaftliche Gerät und das Lehrmaterial einen
+Vorbehalt nach Artikel 29 des Übereinkommens in Bezug auf die Bestimmungen
+des Artikels 4 dieser Anlage einlegen.
+
+48
+
+Vorübergehende Verwendung
+
+0.631.24
+
+Art. 7
+Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
+Art. 8
+Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
+das Zollabkommen über Betreuungsgut für Seeleute, Brüssel, 1. Dezember 196413,
+das Zollübereinkommen über die vorübergehende Einfuhr von wissenschaftlichem
+Gerät, Brüssel, 11. Juni 196814, und das Zollübereinkommen über die vorübergehende Einfuhr von pädagogischem Material, Brüssel, 8. Juni 197015, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und
+Vertragsparteien der genannten Zollabkommen sind, ausser Kraft und tritt an deren
+Stelle.
+
+13
+14
+15
+
+SR 0.631.145.273
+SR 0.631.242.011
+SR 0.631.242.012
+
+49
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anhang I
+
+Erläuternde Liste
+
+50
+
+a)
+
+Apparate zur Aufnahme oder Wiedergabe von Ton oder Bild, wie
+– Projektionsapparate für Diapositive und Bildstreifen;
+– Kinematographische Projektionsapparate;
+– Rückprojektoren und Episkope;
+– Tonbandgeräte, Videogeräte und Videoausrüstung;
+– Ausrüstung für Ringleitungs-(Kabel-)Fernsehen.
+
+b)
+
+Ton- und Bildträger, wie
+– Diapositive, Bildstreifen und Mikrofilme;
+– Kinematographische Filme;
+– Tonaufnahmen (Magnetbänder, Schallplatten);
+– Videobänder.
+
+c)
+
+Spezialmaterial, wie
+– Bibliographisches und audiovisuelles Material für Bibliotheken;
+– fahrbare Bibliotheken;
+– Sprachlabore;
+– Simultandolmetsch-Anlagen;
+– mechanische oder elektronische Geräte für den programmierten Unterricht;
+– eigens für den Unterricht oder die Berufsausbildung von Behinderten
+gestaltete Gegenstände.
+
+d)
+
+Anderes Material, wie
+– Wandbilder, Modelle, Schaubilder, Landkarten, Pläne, Photographien
+und Zeichnungen;
+– Instrumente, Apparate und Modelle für den Anschauungsunterricht;
+– Sammlungen von Gegenständen mit optischer oder akustischer didaktischer Information zur Aneignung eines Unterrichtsstoffs (Lehrmittelsätze);
+– Instrumente, Apparate, Werkzeuge und Werkzeugmaschinen zum Erlernen eines praktischen Berufs;
+– Ausrüstung, einschliesslich für Rettungseinsätze gebauter oder besonders hergerichteter Fahrzeuge, die für die Ausbildung der bei Rettungseinsätzen eingesetzten Personen eingeführt wird.
+
+Vorübergehende Verwendung
+
+0.631.24
+Anhang II
+
+Erläuternde Liste
+a)
+
+Druckschriften, wie
+– Bücher aller Art;
+– Fernlehrgänge;
+– Zeitungen und Zeitschriften;
+– Broschüren mit Angaben über die in den Häfen vorhandenen Betreuungsdienste.
+
+b)
+
+Bild- und Tonmaterial, wie
+– Apparate zur Wiedergabe von Ton und Bild;
+– Tonbandgeräte;
+– Rundfunk-, Fernsehempfangsgeräte;
+– Projektoren;
+– Aufnahmen auf Schallplatten oder Tonbändern (Sprachkurse, Rundfunksendungen, Glückwünsche, Musik und Unterhaltung);
+– belichtete und entwickelte Filme;
+– Diapositive;
+– Videobänder.
+
+c)
+
+Sportartikel, wie
+– Sportkleidung;
+– Bälle;
+– Schläger und Netze;
+– Deckspiele;
+– Geräte für Leicht- und Schwerathletik;
+– Gymnastikgeräte.
+
+d)
+
+Gegenstände zum Zeitvertreib, wie
+– Gesellschaftsspiele;
+– Musikinstrumente;
+– Geräte und Zubehör für Laienspiele;
+– Malgeräte, Schnitzwerkzeug, Werkzeug für Holz- und Metallarbeiten,
+Teppichknüpfgeräte usw.
+
+e)
+
+Kultgegenstände.
+
+f)
+
+Teile, Ersatzteile und Zubehör von Betreuungsgut.
+
+51
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anhang III
+
+Erläuternde Liste
+Waren, wie
+
+52
+
+1.
+
+Kostüme und Bühnenausstattungen, die an Schauspielgesellschaften oder
+Theater unentgeltlich verliehen werden.
+
+2.
+
+Partituren, die an Konzerthäuser oder Orchester unentgeltlich verliehen werden.
+
+0.631.24
+
+Vorübergehende Verwendung
+
+Anlage B.6.
+
+Anlage über persönliche Gebrauchsgegenstände der Reisenden
+und zu Sportzwecken eingeführte Waren
+Kapitel I
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet
+a)
+
+«Reisender»
+jede Person, die das Gebiet einer Vertragspartei, in dem sie nicht ihren gewöhnlichen Wohnsitz hat, als Tourist, zu sportlichen oder geschäftlichen
+Zwecken, zum Besuch von Fachtagungen, aus gesundheitlichen Gründen, zu
+Studienzwecken usw. vorübergehend aufsucht;
+
+b)
+
+«persönliche Gebrauchsgegenstände»
+alle neuen oder gebrauchten Gegenstände, die ein Reisender unter Berücksichtigung aller Umstände seiner Reise in angemessenem Umfang zum persönlichen Gebrauch benötigt, jedoch ohne die zu Handelszwecken eingeführten
+Waren.
+Eine
+erläuternde
+Liste
+der
+persönlichen
+Gebrauchsgegenstände ist im Anhang I dieser Anlage enthalten;
+
+c)
+
+«zu Sportzwecken eingeführte Waren»
+Sportartikel und andere Artikel, die die Reisenden bei sportlichen Wettkämpfen oder Darbietungen sowie zum Training im Gebiet der vorübergehenden Verwendung benötigen. Eine erläuternde Liste dieser Waren ist im
+Anhang II dieser Anlage enthalten.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+Persönliche Gebrauchsgegenstände und zu Sportzwecken eingeführte Waren werden
+nach Artikel 2 des Übereinkommens zur vorübergehenden Verwendung zugelassen.
+
+53
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Kapitel III
+Verschiedene Bestimmungen
+Art. 3
+Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu können,
+a)
+
+müssen die persönlichen Gebrauchsgegenstände vom Reisenden persönlich
+oder in seinem (mitgeführten oder nicht mitgeführten) Gepäck eingeführt
+werden;
+
+b)
+
+müssen die zu Sportzwecken eingeführten Waren einer Person mit Wohnsitz
+oder Sitz ausserhalb des Gebietes der vorübergehenden Verwendung gehören und in Mengen eingeführt werden, die der beabsichtigten Verwendung
+angemessen sind.
+
+Art. 4
+(1) Persönliche Gebrauchsgegenstände werden zur vorübergehenden Verwendung
+zugelassen, ohne dass die Vorlage eines Zollpapiers oder die Leistung einer Sicherheit verlangt wird. Jedoch können für Gegenstände, die hohen Eingangsabgaben
+unterliegen, ein Zollpapier und eine Sicherheitsleistung verlangt werden.
+(2) Für Waren, die zu Sportzwecken eingeführt werden, können nach Möglichkeit
+ein Verzeichnis sowie eine schriftliche Wiederausfuhrverpflichtung anstelle eines
+Zollpapiers und einer Sicherheitsleistung anerkannt werden.
+Art. 5
+(1) Persönliche Gebrauchsgegenstände sind spätestens dann wiederauszuführen,
+wenn die Person, die sie eingeführt hat, das Gebiet der vorübergehenden Verwendung verlässt.
+(2) Die Wiederausfuhrfrist für die zu Sportzwecken eingeführten Waren beträgt
+mindestens zwölf Monate ab dem Tag der Überführung in die vorübergehende
+Verwendung.
+Art. 6
+Die Anhänge dieser Anlage sind Bestandteil dieser Anlage.
+Art. 7
+Diese Anlage setzt mit ihrem Inkrafttreten nach Artikel 27 des Übereinkommens die
+Artikel 2 und 5 des Abkommens über die Zollerleichterungen im Reiseverkehr, New
+York, 4. Juni 195416, in den Beziehungen zwischen den Vertragsparteien, die diese
+Anlage angenommen haben und Vertragsparteien des genannten Abkommens sind,
+ausser Kraft und tritt an deren Stelle.
+
+16
+
+54
+
+SR 0.631.250.21
+
+Vorübergehende Verwendung
+
+0.631.24
+Anhang I
+
+Erläuternde Liste
+1. Kleidung.
+2. Toilettenartikel.
+3. Persönlicher Schmuck.
+4. Photoapparate und Filmkameras mit einer angemessenen Anzahl von Filmen
+und Zubehör.
+5. Tragbare Vorführgeräte für Diapositive und Filme und deren Zubehör sowie
+eine angemessene Anzahl von Diapositiven oder Filmen.
+6. Videokameras und tragbare Videoaufnahmegeräte mit einer angemessenen
+Anzahl von Bändern.
+7. Tragbare Musikinstrumente.
+8. Tragbare Plattenspieler mit Schallplatten.
+9. Tragbare Tonaufnahme- und Tonwiedergabegeräte (einschliesslich Diktiergeräte) mit Bändern.
+10. Tragbare Rundfunkempfangsgeräte.
+11. Tragbare Fernsehgeräte.
+12. Tragbare Schreibmaschinen.
+13. Tragbare Rechenmaschinen.
+14. Tragbare Personal Computer.
+15. Ferngläser.
+16. Kinderwagen.
+17. Rollstühle für Behinderte.
+18. Sportausrüstung wie Zelte und andere Campingausrüstung, Angelgerät, Bergsteigerausrüstung, Taucherausrüstung, Sportfeuerwaffen mit Munition, Fahrräder ohne Motor, Kanus oder Kajaks von weniger als 5,5 m Länge, Skier,
+Tennisschläger, Surfbretter, Windsurfer, Golfausrüstung, Flugdrachen, Paragleiter.
+19. Tragbare Dialysegeräte und ähnliche medizinische Apparate sowie Einwegzubehör.
+20. Andere offensichtlich persönliche Gegenstände.
+
+55
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anhang II
+
+Erläuternde Liste
+A. Ausrüstungsgegenstände für Leichtathletik, wie
+–
+
+Hürden;
+
+–
+
+Speere, Diskusse, Stäbe, Gewichte, Hämmer.
+
+B. Ausrüstungsgegenstände für Ballspiele, wie
+–
+
+Bälle aller Art,
+
+–
+
+Tennisschläger, Schlaghölzer, Keulen, Stöcke und ähnliches;
+
+–
+
+Netze aller Art;
+
+–
+
+Torpfosten.
+
+C. Ausrüstungsgegenstände für Wintersport, wie
+–
+
+Skier und Stöcke;
+
+–
+
+Schlittschuhe;
+
+–
+
+Rodelschlitten und Rennschlitten;
+
+–
+
+Eisstockausrüstung («Curling»).
+
+D. Sportkleidung, Sportschuhe, Sporthandschuhe, Kopfbedeckungen für den Sport
+usw. aller Art.
+E. Ausrüstungsgegenstände für Wassersport, wie
+–
+
+Kanus und Kajaks;
+
+–
+
+Segel- und Ruderboote, Segel, Ruder, Paddel;
+
+–
+
+Surfbretter und Segel.
+
+F. Motorfahrzeuge, wie
+–
+
+Kraftfahrzeuge;
+
+–
+
+Motorräder;
+
+–
+
+Motorboote.
+
+G. Ausrüstungsgegenstände für verschiedene Veranstaltungen, wie
+
+56
+
+–
+
+Sportwaffen und Munition;
+
+–
+
+Fahrräder ohne Motor;
+
+–
+
+Pfeile und Bogen;
+
+Vorübergehende Verwendung
+
+–
+
+Fechtausrüstung;
+
+–
+
+Gymnastikausrüstung;
+
+–
+
+Kompasse;
+
+–
+
+Sportmatten und Tatami-Matten;
+
+–
+
+Ausrüstung für Gewichtheben;
+
+–
+
+Reitausrüstung und Sulkies;
+
+–
+
+Paragleiter, Flugdrachen, Windsurfer;
+
+–
+
+Bergsteigerausrüstung;
+
+–
+
+Musikkassetten für Veranstaltungen.
+
+0.631.24
+
+H. Hilfsausrüstungsgegenstände, wie
+–
+
+Mess- und Anzeigegeräte;
+
+–
+
+Apparate für Blut- und Urinuntersuchungen.
+
+57
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anlage B.7.
+
+Anlage über Werbematerial für den Fremdenverkehr
+Kapitel I
+Begriffsbestimmung
+Art. 1
+im Sinne dieser Anlage bedeutet
+«Werbematerial für den Fremdenverkehr»
+Waren, die eingeführt werden, um die Öffentlichkeit anzuregen, fremde Länder zu
+besuchen, insbesondere, um dort an kulturellen, religiösen, touristischen, sportlichen
+oder beruflichen Treffen oder Veranstaltungen teilzunehmen. Eine erläuternde Liste
+ist im Anhang zu dieser Anlage enthalten.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+Werbematerial für den Fremdenverkehr wird nach Artikel 2 des Übereinkommens
+zur vorübergehenden Verwendung zugelassen; ausgenommen hiervon ist jedoch das
+in Artikel 5 dieser Anlage bezeichnete Material, für das Befreiung von den Eingangsabgaben gewährt wird.
+
+Kapitel III
+Verschiedene Bestimmungen
+Art. 3
+Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu können,
+muss das Werbematerial für den Fremdenverkehr einer Person mit Sitz ausserhalb
+des Gebietes der vorübergehenden Verwendung gehören und in Mengen eingeführt
+werden, die seiner Zweckbestimmung angemessen sind.
+Art. 4
+Die Wiederausfuhrfrist für das Werbematerial für den Fremdenverkehr beträgt
+mindestens zwölf Monate ab dem Tag der Überführung in die vorübergehende
+Verwendung.
+
+58
+
+Vorübergehende Verwendung
+
+0.631.24
+
+Art. 5
+Für nachstehendes Werbematerial wird Befreiung von den Eingangsabgaben gewährt:
+a)
+
+Papiere (Faltblätter, Broschüren, Bücher, Zeitschriften, Reiseführer, Plakate
+mit oder ohne Rahmen, nicht eingerahmte Photographien und photographische Vergrösserungen, Landkarten mit oder ohne Abbildungen, bedruckte
+Fenstertransparente), die zur unentgeltlichen Verteilung bestimmt sind; Voraussetzung dafür ist, dass diese Papiere nicht mehr als 25 vom Hundert Geschäftsreklame enthalten und dass ihr allgemeiner Werbezweck offensichtlich ist;
+
+b)
+
+Listen und Jahrbücher ausländischer Hotels, die von den offiziellen Fremdenverkehrsorganisationen oder auf ihre Veranlassung veröffentlicht werden, sowie Fahrpläne im Ausland tätiger Verkehrsunternehmen, wenn diese
+Papiere zur unentgeltlichen Verteilung bestimmt sind und nicht mehr als 25
+vom Hundert Geschäftsreklame enthalten;
+
+c)
+
+technisches Material, das den von den nationalen offiziellen Fremdenverkehrsorganisationen anerkannten Vertretern oder bezeichneten Korrespondenten übersandt wird und das nicht zur Verteilung bestimmt ist, wie Jahrbücher, Telephonverzeichnisse, Hotellisten, Messekataloge, handwerkliche
+Muster von geringem Wert, Prospekte über Museen, Universitäten, Bäder
+und ähnliche Einrichtungen.
+
+Art. 6
+Der Anhang dieser Anlage ist Bestandteil dieser Anlage.
+Art. 7
+Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
+das Zusatzprotokoll zum Abkommen über die Zollerleichterungen im Reiseverkehr,
+betreffend die Einfuhr von Werbeschriften und Werbematerial für den Fremdenverkehr, New York, 4. Juni 195417, in den Beziehungen zwischen den Vertragsparteien,
+die diese Anlage angenommen haben und Vertragsparteien des genannten Protokolls
+sind, ausser Kraft und tritt an dessen Stelle.
+
+17
+
+SR 0.631.250.211
+
+59
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anhang
+
+Erläuternde Liste
+1. Gegenstände, die zur Ausstellung in den Geschäftsstellen der von den nationalen
+offiziellen Fremdenverkehrs-Organisationen anerkannten Vertreter oder bezeichneten Korrespondenten oder an anderen von den Zollbehörden des Gebietes der vorübergehenden Verwendung zugelassenen Stellen bestimmt sind:
+Bilder und Zeichnungen, eingerahmte Fotografien und fotografische Vergrösserungen, Kunstbücher, Malereien, Kunststiche und Lithographien, Bildhauerund
+Tapisseriearbeiten und andere ähnliche künstlerische Erzeugnisse.
+2. Gegenstände für Schaufenster (Schaukästen, Gestelle und dergleichen) einschliesslich der zu ihrem Betrieb erforderlichen elektrischen und technischen
+Ausrüstung.
+3. Dokumentarfilme, Schallplatten, bespielte Tonbänder und andere Tonaufnahmen
+zur unentgeltlichen Vorführung, mit Ausnahme solcher, die als Geschäftsreklame verwendet werden können, und solcher, die allgemein im Gebiet der vorübergehenden Verwendung verkauft werden.
+4. Fahnen in angemessener Anzahl.
+5. Dioramen, Modelle, Diapositive, Klischees und fotografische Negative.
+6. Muster von Gegenständen des einheimischen Handwerks, Volkstrachten und
+ähnlichen Gegenständen der Volkskunst in angemessener Anzahl.
+
+60
+
+0.631.24
+
+Vorübergehende Verwendung
+
+Anlage B.8.
+
+Anlage über Waren, die im Grenzverkehr eingeführt werden
+Kapitel I
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet
+a)
+
+«Waren, die im Grenzverkehr eingeführt werden»
+– Waren, die die Grenzbewohner in Ausübung ihres Handwerks oder ihres Berufes (Handwerker, Ärzte usw.) mit sich führen;
+– persönliche Habe oder Haushaltsartikel, die von Grenzbewohnern zur
+Instandsetzung, Be- oder Verarbeitung eingeführt werden;
+– Geräte zur Nutzung von Grundstücken in der Grenzzone des Gebietes
+der vorübergehenden Verwendung;
+– im Zusammenhang mit einem Rettungseinsatz (Feuer, Überschwemmungen usw.) eingeführtes Gerät, das einer amtlichen Einrichtung gehört;
+
+b)
+
+«Grenzzone»
+den Teil des Zollgebiets entlang der Landesgrenze, dessen Ausdehnung von
+den nationalen Rechtsvorschriften bestimmt wird und dessen Abgrenzung
+zur Unterscheidung des Grenzverkehrs von anderen Verkehrsformen dient;
+
+c)
+
+«Grenzbewohner»
+Personen, die ihren Sitz oder Wohnsitz in einer Grenzzone haben;
+
+d)
+
+«Grenzverkehr»
+Einfuhren der Grenzbewohner zwischen zwei gegenüberliegenden Grenzzonen.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+Im Grenzverkehr eingeführte Waren werden nach Artikel 2 des Übereinkommens
+zur vorübergehenden Verwendung zugelassen.
+
+61
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Kapitel III
+Verschiedene Bestimmungen
+Art. 3
+Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu können,
+a)
+
+müssen im Grenzverkehr eingeführte Waren einem Bewohner der Grenzzone gehören, die der Grenzzone gegenüberliegt, in der die Waren vorübergehend verwendet werden;
+
+b)
+
+müssen Geräte zur Nutzung von Grundstücken von Bewohnern der Grenzzone, die der Grenzzone gegenüberliegt, in der die Geräte vorübergehend
+verwendet werden, für Arbeiten auf Grundstücken benutzt werden, die in der
+letztgenannten Grenzzone liegen. Die Geräte müssen für landwirtschaftliche
+oder forstwirtschaftliche Arbeiten wie das Abladen oder die Beförderung
+von Holz oder für die Fischzucht benutzt werden;
+
+c)
+
+darf der Grenzverkehr zur Instandsetzung, Be- oder Verarbeitung keinesfalls
+gewerblicher Natur sein.
+
+Art. 4
+(1) Für die vorübergehende Verwendung von im Grenzverkehr eingeführten Waren
+wird weder die Vorlage eines Zollpapiers noch eine Sicherheitsleistung verlangt.
+(2) Jede Vertragspartei kann die vorübergehende Verwendung der im Grenzverkehr
+eingeführten Waren von der Hinterlegung eines Verzeichnisses und einer schriftlichen Wiederausfuhrverpflichtung abhängig machen.
+(3) Die vorübergehende Verwendung kann auch lediglich aufgrund einer Eintragung in ein von der Zollstelle geführtes Register gestattet werden.
+Art. 5
+(1) Die Wiederausfuhrfrist für im Grenzverkehr eingeführte Waren beträgt mindestens zwölf Monate ab dem Tag der Überführung in die vorübergehende Verwendung.
+(2) Jedoch sind die zur Nutzung von Grundstücken eingeführten Geräte wiederauszuführen, sobald die Arbeiten beendet sind.
+
+62
+
+Vorübergehende Verwendung
+
+0.631.24
+Anlage B.9.
+
+Anlage über Waren, die für humanitäre Zwecke eingeführt werden
+Kapitel I
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet
+a)
+
+«Waren, die für humanitäre Zwecke eingeführt werden»
+medizinisch-chirurgisches Material und Labormaterial und Hilfssendungen;
+
+b)
+
+«Hilfssendungen»
+alle Waren, wie Fahrzeuge und andere Beförderungsmittel, Decken, Zelte,
+Häuser in Fertigbauweise oder andere dringend notwendige Waren, die befördert werden, um den Opfern von Naturkatastrophen oder ähnlichen Unglücken zu helfen.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+Für humanitäre Zwecke eingeführte Waren werden nach Artikel 2 des Übereinkommens zur vorübergehenden Verwendung zugelassen.
+
+Kapitel III
+Verschiedene Bestimmungen
+Art. 3
+Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu können,
+a)
+
+müssen die für humanitäre Zwecke eingeführten Waren einer Person gehören, die ihren Sitz ausserhalb des Gebietes der vorübergehenden Verwendung hat und unentgeltlich ausgeliehen werden;
+
+b)
+
+muss das medizinisch-chirurgische Material und Labormaterial für Krankenhäuser und andere medizinische Einrichtungen bestimmt sein, die es in
+Notfällen dringend benötigen, vorausgesetzt, dass dieses Material im Gebiet
+der vorübergehenden Verwendung nicht in ausreichender Menge vorhanden
+ist;
+
+c)
+
+müssen Hilfssendungen für von den zuständigen Behörden des Gebietes der
+vorübergehenden Verwendung zugelassene Personen bestimmt sein.
+63
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Art. 4
+(1) Statt Vorlage eines Zollpapiers und anstelle einer Sicherheitsleistung kann für
+das medizinisch-chirurgische Material und Labormaterial so weit wie möglich ein
+Warenverzeichnis zusammen mit einer schriftlichen Wiederausfuhrverpflichtung
+anerkannt werden.
+(2) Für die vorübergehende Verwendung von Hilfssendungen wird weder die Vorlage eines Zollpapiers noch eine Sicherheitsleistung verlangt. Die Zollbehörden
+können jedoch die Vorlage eines Warenverzeichnisses zusammen mit einer schriftlichen Wiederausfuhrverpflichtung verlangen.
+Art. 5
+(1) Die Wiederausfuhrfrist für medizinisch-chirurgisches Material und Labormaterial richtet sich nach dem Bedarf.
+(2) Die Wiederausfuhrfrist für Hilfssendungen beträgt mindestens zwölf Monate ab
+dem Tag der Überführung in die vorübergehende Verwendung.
+
+64
+
+Vorübergehende Verwendung
+
+0.631.24
+Anlage C
+
+Anlage über Beförderungsmittel
+Kapitel I
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet
+a)
+
+«Beförderungsmittel»
+alle Schiffe (einschliesslich Leichter, kleine Binnenfrachtschiffe – auch an
+Bord eines Schiffes beförderte – und Tragflügelboote), Luftkissenboote,
+Flugzeuge, Strassenkraftfahrzeuge (einschliesslich Fahrräder mit Motor,
+Anhänger, Sattelanhänger und Lastzüge) sowie rollendes Eisenbahnmaterial
+– auch im Beförderungsmittel befindliche gewöhnliche Ersatzteile, Zubehör
+und Ausrüstung (einschliesslich Spezialausrüstung für das Beladen, Entladen, das Umschlagen und die Sicherung der Waren);
+
+b)
+
+«gewerbliche Verwendung»
+die Beförderung von Personen gegen Entgelt oder die gewerbliche Beförderung von Waren gegen oder ohne Entgelt;
+
+c)
+
+«eigener Gebrauch»
+die Beförderung durch den Beteiligten ausschliesslich zum persönlichen Gebrauch mit Ausnahme der gewerblichen Verwendung;
+
+d)
+
+«Binnenverkehr»
+die Beförderung von Personen oder Waren, die im Gebiet der vorübergehenden Verwendung aufgenommen oder eingeladen und auch innerhalb dieses
+Gebietes wieder abgesetzt oder ausgeladen werden;
+
+e)
+
+«gewöhnliche Kraftstoffbehälter»
+die vom Hersteller vorgesehenen Behälter für alle Beförderungsmittel der
+gleichen Art wie die in Frage stehenden, deren dauerhafte Anbringung die
+unmittelbare Verwendung eines bestimmten Kraftstoffs für den Antrieb und
+gegebenenfalls für den Betrieb von Kühl- und anderen Systemen während
+der Beförderung ermöglicht. An Beförderungsmitteln angebrachte Behälter,
+die für die unmittelbare Verwendung von Kraftstoff anderer Art vorgesehen
+sind, und Behälter, die an den anderen Systemen angebracht sind, mit denen
+das Beförderungsmittel gegebenenfalls ausgestattet ist, gelten ebenfalls als
+gewöhnliche Kraftstoffbehälter.
+
+65
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Kapitel II
+Geltungsbereich
+Art. 2
+Zur vorübergehenden Verwendung werden nach Artikel 2 des Übereinkommens
+zugelassen:
+a)
+
+Beförderungsmittel zur gewerblichen Verwendung oder zum eigenen Gebrauch;
+
+b)
+
+Ersatzteile und Ausrüstung, die zur Instandsetzung bereits vorübergehend
+eingeführter Beförderungsmittel dienen sollen. Für die ersetzten, nicht wieder ausgeführten Teile und Ausrüstungen sind die Eingangsabgaben zu entrichten, wenn sie nicht gemäss Artikel 14 des Übereinkommens behandelt
+werden.
+
+Art. 3
+Regelmässige Wartungs- und Instandsetzungsarbeiten, die während der Fahrt in das
+Gebiet der vorübergehenden Verwendung oder innerhalb dieses Gebietes erforderlich sind und die während der Dauer der vorübergehenden Verwendung vorgenommen werden, lassen die Bestimmungen des Artikels 1 Buchstabe a) des Übereinkommens unberührt.
+Art. 4
+(1) Der Kraftstoff, der sich in den gewöhnlichen Kraftstoffbehältern der vorübergehend eingeführten Beförderungsmittel befindet, und die Schmieröle für den normalen Gebrauch dieser Beförderungsmittel werden von Eingangsabgaben und von
+Einfuhrverboten und Einfuhrbeschränkungen befreit.
+(2) Bei Strassenkraftfahrzeugen zur gewerblichen Verwendung ist jedoch jede
+Vertragspartei berechtigt, Höchstgrenzen für die in den gewöhnlichen Kraftstoffbehältern der vorübergehend eingeführten Fahrzeuge enthaltenen Kraftstoffmengen
+festzusetzen, die von Eingangsabgaben und von Einfuhrverboten und Einfuhrbeschränkungen für ihr Gebiet befreit werden.
+
+Kapitel III
+Verschiedene Bestimmungen
+Art. 5
+Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu können,
+a)
+
+66
+
+müssen die Beförderungsmittel zur gewerblichen Verwendung in einem anderen als dem Gebiet der vorübergehenden Verwendung auf den Namen einer Person zum Verkehr zugelassen sein, die ihren Sitz oder Wohnsitz ausserhalb des Gebietes der vorübergehenden Verwendung hat, und von
+
+Vorübergehende Verwendung
+
+0.631.24
+
+Personen eingeführt und verwendet werden, die von diesem Gebiet aus ihre
+Geschäftstätigkeit ausüben,
+b)
+
+müssen die Beförderungsmittel zum eigenen Gebrauch in einem anderen als
+dem Gebiet der vorübergehenden Verwendung auf den Namen einer Person
+zum Verkehr zugelassen sein, die ihren Sitz oder Wohnsitz ausserhalb des
+Gebietes der vorübergehenden Verwendung hat, und von Personen mit
+Wohnsitz in diesem Gebiet eingeführt und verwendet werden.
+
+Art. 6
+Für die vorübergehende Verwendung von Beförderungsmitteln wird weder die
+Vorlage eines Zollpapiers noch eine Sicherheitsleistung verlangt.
+Art. 7
+Unbeschadet der Bestimmungen des Artikels 5 dieser Anlage
+a)
+
+können die Beförderungsmittel zur gewerblichen Verwendung von dritten
+Personen benutzt werden, wenn diese von der Person, der die vorübergehende Verwendung bewilligt worden ist, gehörig dazu ermächtigt sind und ihre
+Geschäftstätigkeit in deren Namen ausüben, auch wenn sie ihren Sitz oder
+Wohnsitz im Gebiet der vorübergehenden Verwendung haben;
+
+b)
+
+können die Beförderungsmittel zum eigenen Gebrauch von dritten Personen
+benutzt werden, wenn diese von der Person, der die vorübergehende Verwendung bewilligt worden ist, gehörig dazu ermächtigt sind. Jede Vertragspartei kann die Benutzung durch eine Person mit Wohnsitz in ihrem Gebiet
+gestatten, insbesondere dann, wenn das Beförderungsmittel für Rechnung
+und nach den Weisungen der Person benutzt wird, der die vorübergehende
+Verwendung bewilligt worden ist.
+
+Art. 8
+Jede Vertragspartei ist berechtigt, in den folgenden Fällen die vorübergehende
+Verwendung zu versagen oder die Bewilligung zu widerrufen:
+a)
+
+für Beförderungsmittel zur gewerblichen Verwendung, die im Binnenverkehr benutzt werden;
+
+b)
+
+für Beförderungsmittel zum eigenen Gebrauch, die für eine gewerbliche
+Verwendung im Binnenverkehr benutzt werden;
+
+c)
+
+für Beförderungsmittel, die nach der Einfuhr vermietet werden oder die,
+wenn sie als Mietfahrzeuge eingeführt wurden, zu einem anderen Zweck als
+zur unmittelbaren Wiederausfuhr neu vermietet oder untervermietet werden.
+
+Art. 9
+(1) Beförderungsmittel zur gewerblichen Verwendung sind wiederauszuführen,
+sobald die Beförderung beendet ist, für die sie eingeführt worden sind.
+
+67
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+(2) Beförderungsmittel zum eigenen Gebrauch dürfen innerhalb eines Zeitraums
+von jeweils zwölf Monaten für die Dauer. von sechs Monaten – auch mit Unterbrechungen – im Gebiet der vorübergehenden Verwendung verbleiben.
+Art. 10
+Jede Vertragspartei kann nach Artikel 29 des Übereinkommens einen Vorbehalt zu
+a)
+
+Artikel 2 Buchstabe a) dieser Anlage in Bezug auf die vorübergehende Verwendung von Strassenkraftfahrzeugen und rollendem Eisenbahnmaterial,
+
+b)
+
+Artikel 6 dieser Anlage in Bezug auf Strassenkraftfahrzeuge zur gewerblichen Verwendung und Beförderungsmittel zum eigenen Gebrauch,
+
+c)
+
+Artikel 9 Absatz 2 dieser Anlage
+einlegen.
+
+Art. 11
+Diese Anlage setzt mit ihrem Inkrafttreten gemäss Artikel 27 des Übereinkommens
+das Zollabkommen über die vorübergehende Einfuhr privater Strassenfahrzeuge,
+New York, 4. Juni 195418, das Zollabkommen über die vorübergehende Einfuhr
+gewerblicher Strassenfahrzeuge, Genf, 18. Mai 195619 und das Zollabkommen über
+die vorübergehende Einfuhr von Wasserfahrzeugen und Luftfahrzeugen zum eigenen Gebrauch, Genf, 18. Mai 195620, in den Beziehungen zwischen den Vertragsparteien, die diese Anlage angenommen haben und Vertragsparteien der genannten
+Zollabkommen sind, ausser Kraft und tritt an deren Stelle.
+
+18
+19
+20
+
+68
+
+SR 0.631.251.4
+SR 0.631.252.52
+SR 0.631.251.7
+
+Vorübergehende Verwendung
+
+0.631.24
+Anlage D
+
+Anlage über Tiere
+Kapitel 1
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet
+a)
+
+«Tiere»
+lebende Tiere aller Art;
+
+b)
+
+«Grenzzone»
+den Teil des Zollgebiets entlang der Landesgrenze, dessen Ausdehnung von
+den nationalen Rechtsvorschriften bestimmt wird und dessen Abgrenzung
+zur Unterscheidung des Grenzverkehrs von anderen Verkehrsformen dient;
+
+c)
+
+«Grenzbewohner»
+Personen, die ihren Sitz oder Wohnsitz in einer Grenzzone haben;
+
+d)
+
+«Grenzverkehr»
+Einfuhren der Grenzbewohner zwischen zwei gegenüberliegenden Grenzzonen.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+Zur vorübergehenden Verwendung werden nach Artikel 2 des Übereinkommens
+Tiere zugelassen, die für die im Anhang zu dieser Anlage genannten Zwecke eingeführt werden.
+
+Kapitel III
+Verschiedene Bestimmungen
+Art. 3
+Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu können,
+a)
+
+müssen die Tiere einer Person gehören, die ihren Sitz oder Wohnsitz ausserhalb des Gebietes der vorübergehenden Verwendung hat;
+
+69
+
+0.631.24
+b)
+
+Zollordnung im allgemeinen
+
+müssen Zugtiere, die zur Nutzung von Grundstücken in der Grenzzone der
+vorübergehenden Verwendung eingesetzt werden, von Bewohnern der gegenüberliegenden Grenzzone eingeführt werden.
+
+Art. 4
+(1) Für die vorübergehende Verwendung der in Artikel 3 Buchstabe b) dieser Anlage genannten Zugtiere und der als Wanderherde oder zum Weiden auf Grundstücken
+in der Grenzzone eingeführten Tiere wird weder die Vorlage eines Zollpapiers noch
+eine Sicherheitsleistung verlangt. (2) Jede Vertragspartei kann die vorübergehende
+Verwendung der in Absatz 1 genannten Tiere von der Hinterlegung eines Verzeichnisses und einer schriftlichen Wiederausfuhrverpflichtung abhängig machen.
+Art. 5
+(1) Jede Vertragspartei kann nach Artikel 29 des Übereinkommens einen Vorbehalt
+zu Artikel 4 Absatz 1 dieser Anlage einlegen.
+(2) Jede Vertragspartei kann nach Artikel 29 des Übereinkommens einen Vorbehalt
+auch zu den Nummern 12 und 13 des Anhangs dieser Anlage einlegen.
+Art. 6
+Die Wiederausfuhrfrist für die Tiere beträgt mindestens zwölf Monate ab dem Tag
+der Überführung in die vorübergehende Verwendung.
+Art. 7
+Der Anhang dieser Anlage ist Bestandteil dieser Anlage.
+
+70
+
+Vorübergehende Verwendung
+
+0.631.24
+Anhang
+
+Liste nach Artikel 2
+1
+
+Dressur.
+
+2. Training.
+3. Zucht.
+4. Beschlagen oder Wiegen.
+5. Tierärztliche Behandlung.
+6. Prüfen (z. B. im Hinblick auf einen Kauf).
+7. Teilnahme an öffentlichen Veranstaltungen, Ausstellungen, Wettkämpfen,
+Wettbewerben oder Vorführungen.
+8. Vorstellungen (Zirkustiere usw.).
+9. Reisen (Haustiere von Reisenden).
+10. Ausübung einer Funktion (Polizeihunde oder Polizeipferde, Spürhunde,
+Blindenhunde usw.).
+11. Rettungseinsätze.
+12. Weiden, auch als Wanderherde.
+13. Arbeitsleistung einschliesslich Beförderung.
+14. Medizinische Zwecke (Lieferung von Schlangengift usw.).
+
+71
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Anlage E
+
+Anlage über Waren, die unter teilweiser Befreiung von den
+Eingangsabgaben eingeführt werden
+Kapitel I
+Begriffsbestimmungen
+Art. 1
+Im Sinne dieser Anlage bedeutet
+a)
+
+«Waren, die unter teilweiser Befreiung eingeführt werden»
+Waren, die in den anderen Anlagen genannt sind, die aber nicht alle dort
+vorgesehenen Voraussetzungen für die vorübergehende Verwendung unter
+völliger Befreiung von den Eingangsabgaben erfüllen, sowie Waren, die in
+den anderen Anlagen nicht genannt sind und die eingeführt werden, um zum
+Beispiel für Produktionszwecke oder die Ausführung von Arbeiten vorübergehend verwendet zu werden;
+
+b)
+
+«teilweise Befreiung»
+die Befreiung von der Entrichtung eines Teils der Eingangsabgaben, die erhoben worden wären, wenn die Waren an dem Tag, an dem sie in die vorübergehende Verwendung übergeführt wurden, zum freien Verkehr übergeführt worden wären.
+
+Kapitel II
+Geltungsbereich
+Art. 2
+Die in Artikel 1 Buchstabe a) dieser Anlage genannten Waren werden nach Artikel 2
+des Übereinkommens zur vorübergehenden Verwendung unter teilweiser Befreiung
+zugelassen.
+
+Kapitel III
+Verschiedene Bestimmungen
+Art. 3
+Um die in dieser Anlage genannten Erleichterungen in Anspruch nehmen zu können,
+müssen die unter teilweiser Befreiung eingeführten Waren einer Person gehören, die
+ihren Wohnsitz oder Sitz ausserhalb des Gebietes der vorübergehenden Verwendung
+hat.
+
+72
+
+Vorübergehende Verwendung
+
+0.631.24
+
+Art. 4
+Jede Vertragspartei kann eine Liste der Waren erstellen, die für die vorübergehende
+Verwendung unter teilweiser Befreiung in Frage kommen oder davon ausgenommen
+sind. Der Inhalt dieser Liste wird dem Depositar des Übereinkommens mitgeteilt.
+Art. 5
+Die nach dieser Anlage zu erhebenden Eingangsabgaben dürfen je Monat oder
+angefangenen Monat, während dessen die Waren dem Verfahren der vorübergehenden Verwendung unter teilweiser Befreiung unterliegen, 5 vom Hundert der Eingangsabgaben nicht übersteigen, die für diese Waren erhoben worden wären, wenn
+sie an dem Tag, an dem sie in die vorübergehende Verwendung übergeführt wurden,
+zum freien Verkehr übergeführt worden wären.
+Art. 6
+Die zu erhebenden Eingangsabgaben dürfen auf keinen Fall den Betrag übersteigen,
+der erhoben worden wäre, wenn die Waren an dem Tag, an dem sie in die vorübergehende Verwendung übergeführt wurden, zum freien Verkehr übergeführt worden
+wären.
+Art. 7
+(1) Die nach dieser Anlage geschuldeten Eingangsabgaben werden von den zuständigen Behörden bei Beendigung des Verfahrens erhoben.
+(2) Wenn das Verfahren der vorübergehenden Verwendung nach Artikel 13 des
+Übereinkommens durch die Überführung in den freien Verkehr beendet wird, sind
+die im Rahmen der teilweisen Befreiung gegebenenfalls erhobenen Eingangsabgaben von den für die Abfertigung zum freien Verkehr zu entrichtenden Eingangsabgaben abzuziehen.
+Art. 8
+Die Wiederausfuhrfrist für die unter teilweiser Befreiung eingeführten Waren richtet
+sich nach den Bestimmungen der Artikel 5 und 6 dieser Anlage.
+Art. 9
+Jede Vertragspartei kann nach Artikel 29 des Übereinkommens einen Vorbehalt zu
+Artikel 2 dieser Anlage in Bezug auf die teilweise Befreiung von den Eingangsabgaben einlegen.
+
+73
+
+0.631.24
+
+Zollordnung im allgemeinen
+
+Geltungsbereich am 10. April 200621
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Algerien*
+Australien*
+China*
+Dänemark*
+Hongkong*
+Jordanien*
+Liechtenstein*
+Litauen*
+Mauritius*
+Mongolei*
+Nigeria*
+Österreich*
+Polen*
+Schweiz*
+Simbabwe*
+Slowakei*
+Slowenien*
+Spanien*
+Tadschikistan*
+Tschechische Republik*
+
+8. Mai
+9. Januar
+27. August
+18. Juni
+15. Februar
+24. Juni
+11. Mai
+26. Februar
+7. Juni
+5. Juni
+10. Juni
+29. September
+12. September
+11. Mai
+17. November
+22. September
+23. Oktober
+18. Juni
+27. August
+24. November
+
+Inkrafttreten
+
+1998
+1992 B
+1993 B
+1997
+1995 B
+1992 B
+1995
+1998 B
+1995 B
+2003 B
+1993
+1994 B
+1995 B
+1995
+1992
+2000 B
+2000 B
+1997
+1997 B
+1999
+
+8. August
+27. November
+27. November
+18. September
+15. Mai
+27. November
+11. August
+26. Mai
+7. September
+5. September
+27. November
+29. Dezember
+12. Dezember
+11. August
+27. November
+22. Dezember
+23. Januar
+18. September
+27. November
+24. Februar
+
+1998
+1993
+1993
+1997
+1995
+1993
+1995
+1998
+1995
+2003
+1993
+1994
+1995
+1995
+1993
+2000
+2001
+1997
+1997
+2000
+
+*
+
+Vorbehalte und Erklärungen.
+Der Wortlaut der Vorbehalte gegenüber einzelnen Bestimmungen in den Anlagen kann
+bei der Oberzolldirektion, Sektion für internationale Angelegenheiten, 3003 Bern,
+eingesehen werden.
+
+21
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
+74
+
+Vorübergehende Verwendung
+
+0.631.24
+
+Vorbehalte und Erklärungen
+Schweiz22
+Die Schweiz hat folgende Anlagen mit Vorbehalten angenommen:
 Anlage A
 Anlage B.1
 Anlage B.2
@@ -615,10 +3207,6 @@ Anlage B.8
 Anlage B.9
 Anlage C
 Anlage D
-
-5
-
-16
 
 über Zollpapiere für die vorübergehende Verwendung (Carnets
 ATA, Carnets CPD).
@@ -638,118 +3226,14 @@ Sportzwecken eingeführte Waren.
 über Beförderungsmittel.
 über Tiere.
 
-Der Wortlaut der Anlagen und die Vorbehalte der Schweiz gegenüber einzelnen
-Bestimmungen können bei der Oberzolldirektion, Sektion für internationale
-Angelegenheiten, 3003 Bern, eingesehen werden.
-
-0.631.24
-
-Vorübergehende Verwendung
-
-Geltungsbereich des Übereinkommens am 7. Juni 2005
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-In-Kraft-Treten
-
-Algerien
-Australien
-China
-Dänemark
-Hong Kong
-Jordanien
-Litauen
-Mauritius
-Mongolei
-Nigeria
-Österreich
-Polen
-Schweiz*
-Simbabwe
-Slowakei
-Slowenien
-Spanien
-Tadschikistan
-Tschechische Republik
-
-8. Mai
-1998
-9. Januar
-1992 B
-27. August
-1993 B
-18. Juni
-1997
-15. Februar
-1995 B
-24. Juni
-1992 B
-26. Februar
-1998 B
-7. Juni
-1995 B
-5. Juni
-2003 B
-10. Juni
-1993
-29. September 1994 B
-12. September 1995 B
-11. Mai
-1995
-17. November 1992
-22. September 2000 B
-23. Oktober
-2000 B
-18. Juni
-1997
-27. August
-1997 B
-24. November 1999
-
-8. August
-1998
-27. November 1993
-27. November 1993
-18. September 1997
-15. Mai
-1995
-27. November 1993
-26. Mai
-1998
-7. September 1995
-5. September 2003
-27. November 1993
-29. Dezember 1994
-12. Dezember 1995
-11. August
-1995
-27. November 1993
-22. Dezember 2000
-23. Januar
-2001
-18. September 1997
-27. November 1997
-24. Februar
-2000
-
-*
-
-Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-Schweiz6
 Das Übereinkommen gilt für das Fürstentum Liechtenstein, solange dieses durch
-einen Zollanschlussvertrag7 an die Schweizerische Eidgenossenschaft gebunden ist.
+einen Zollanschlussvertrag23 an die Schweizerische Eidgenossenschaft gebunden ist.
 
-Geltungsbereich der Anlagen8 am 7. Juni 20059
+Geltungsbereich der Anlagen am 10. April 200624
 
-6
-7
-8
-
-9
+22
+23
+24
 
 Art. 1 Abs. 1 Bst. b des BB vom 21. Sept. 1994 (AS 1995 4683).
 SR 0.631.112.514
@@ -758,12 +3242,11 @@ Internet Seite der Weltzollorganisation (World Customs Organization)
 http://www.wcoomd.org/ie/fr/Conventions/conventions.html eingesehen oder bei der
 Oberzolldirektion, Sektion für internationale Angelegenheiten, 3003 Bern, bezogen
 werden.
-Diese Veröffentlichung ersetzt die frühere in AS 1995 4777.
 
-17
+75
 
 0.631.24
 
-18
+76
 
 Zollordnung im allgemeinen
