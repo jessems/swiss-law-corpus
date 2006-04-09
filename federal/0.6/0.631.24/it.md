@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convenzione del 26 giugno 1990 relativa all'ammissione temporanea (con All.)"
 lang: "it"
-version: "2005-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20050607/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20050607-it-pdf-a.pdf"
+version: "2006-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20060410/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20060410-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 21 settembre 19942
 Ratificata con strumento depositato dalla Svizzera l’11 maggio 1995
 Entrata in vigore per la Svizzera l’11 agosto 1995
 
-(Stato 5 luglio 2005)
+(Stato 6 giugno 2006)
 
 Preambolo
 Le Parti contraenti della presente convenzione, elaborata sotto gli auspici del Consiglio di cooperazione doganale,
@@ -356,7 +356,7 @@ o territori doganali di cui all’articolo 24 che non sono Parti contraenti, non
 organizzazioni internazionali interessate, a farsi rappresentare alle sessioni del
 comitato da osservatori.
 8. Le proposte sono messe ai voti. Ogni Parte contraente rappresentata alla riunione
-dispone di un voto. Le proposte diverse dalle proposte di emendamento della presente convenzione sono adottate dal comitato a maggioranza dei voti espressi dai
+dispone di un voto. Le proposte diverse dalle proposte di emendamento della pre-
 
 8
 
@@ -364,6 +364,7 @@ Ammissione temporanea
 
 0.631.24
 
+sente convenzione sono adottate dal comitato a maggioranza dei voti espressi dai
 membri presenti e votanti. Le proposte di emendamento della presente convenzione
 sono adottate a maggioranza dei due terzi dei voti espressi dai membri presenti e
 votanti.
@@ -820,7 +821,7 @@ c)
 
 Ordinamento generale
 
-Per le Parti contraenti le cui leggi e i cui regolamenti’non prevedano il deposito o il versamento provvisorio dei dazi e delle tasse all’importazione, i pagamenti che venissero effettuati alle condizioni di cui alla lettera b) sono da
+Per le Parti contraenti le cui leggi e i cui regolamenti non prevedano il deposito o il versamento provvisorio dei dazi e delle tasse all’importazione, i pagamenti che venissero effettuati alle condizioni di cui alla lettera b) sono da
 considerarsi definitivi, ma il loro ammontare è rimborsato qualora le prove
 di cui alla lettera a) siano fornite in un termine di tre mesi dalla data del pagamento.
 
@@ -1313,31 +1314,74 @@ Appendice I
 Materiale per la stampa, la radiodiffusione e la televisione
 Lista illustrativa
 A. Materiale per la stampa, quale:
-– personal computer:
-– telecopiatrici;
-– macchine per scrivere;
-– apparecchi da presa di immagini di qualsiasi genere (cinematografici o elettronici);
-– apparecchi di trasmissione, di registrazione o di riproduzione del suono o delle
-immagini (magnetofoni, videoregistratori, lettori di videocassette, microfoni, tavoli di dosaggio, casse acustiche);
-– supporti di suono o di immagini, registrati o meno;
-– strumenti e apparecchi di misurazione e di controllo tecnico (oscillografi, sistemi
-di controllo dei magnetofoni e dei videoregistratori, multimetri, cassette per attrezzi e sacche, vettorscopi, generatori di videosegnali, ecc.);
-– materiale per illuminazione (proiettori, trasformatori, supporti);
-– accessori (cassette, fotometri, obiettivi, supporti, accumulatori, cinghie di trasmissione, carica-batteria, monitor).
+–
+
+personal computer:
+
+–
+
+telecopiatrici;
+
+–
+
+macchine per scrivere;
+
+–
+
+apparecchi da presa di immagini di qualsiasi genere (cinematografici o elettronici);
+
+–
+
+apparecchi di trasmissione, di registrazione o di riproduzione del suono o
+delle immagini (magnetofoni, videoregistratori, lettori di videocassette, microfoni, tavoli di dosaggio, casse acustiche);
+
+–
+
+supporti di suono o di immagini, registrati o meno;
+
+–
+
+strumenti e apparecchi di misurazione e di controllo tecnico (oscillografi,
+sistemi di controllo dei magnetofoni e dei videoregistratori, multimetri, cassette per attrezzi e sacche, vettorscopi, generatori di videosegnali, ecc.);
+
+–
+
+materiale per illuminazione (proiettori, trasformatori, supporti);
+
+–
+
+accessori (cassette, fotometri, obiettivi, supporti, accumulatori, cinghie di
+trasmissione, carica-batteria, monitor).
+
 B. Materiale per la radiodiffusione, quale:
-– materiale per telecomunicazioni, quale apparecchi ricetrasmittenti o apparecchi
-trasmittenti per la radiodiffusione, terminali raccordabili a rete o a cavo, collegamenti via satellite;
-– apparecchi di produzione della frequenza audio (apparecchi di registrazione del
-suono, di registrazione e di riproduzione);
-– strumenti e apparecchi di misurazione e di controllo tecnico (oscillografi, sistemi
-di controllo dei magnetofoni e dei videoregistratori, multimetri, cassette per attrezzi e sacche, vettorscopi, generatori di videosegnali, ecc.);
-– accessori (orologi, cronometri, bussole, microfoni, tavoli di dosaggio, nastri
-magnetici per la registrazione del suono, gruppi elettrogeni, trasformatori, pile e
-accumulatori, carica-batteria, apparecchi di riscaldamento, di condizionamento
-dell’aria e di ventilazione, ecc.);
-– supporti di suono, registrati o meno.
+–
+
+materiale per telecomunicazioni, quale apparecchi ricetrasmittenti o apparecchi trasmittenti per la radiodiffusione, terminali raccordabili a rete o a cavo, collegamenti via satellite;
+
+–
+
+apparecchi di produzione della frequenza audio (apparecchi di registrazione
+del suono, di registrazione e di riproduzione);
+
+–
+
+strumenti e apparecchi di misurazione e di controllo tecnico (oscillografi,
+sistemi di controllo dei magnetofoni e dei videoregistratori, multimetri, cassette per attrezzi e sacche, vettorscopi, generatori di videosegnali, ecc.);
+
+–
+
+accessori (orologi, cronometri, bussole, microfoni, tavoli di dosaggio, nastri
+magnetici per la registrazione del suono, gruppi elettrogeni, trasformatori,
+pile e accumulatori, carica-batteria, apparecchi di riscaldamento, di condizionamento dell’aria e di ventilazione, ecc.);
+
+–
+
+supporti di suono, registrati o meno.
+
 C. Materiale per la televisione, quale:
-– apparecchi per la ripresa di immagini televisive;
+–
+
+apparecchi per la ripresa di immagini televisive;
 
 33
 
@@ -1345,28 +1389,83 @@ C. Materiale per la televisione, quale:
 
 Ordinamento generale
 
-– telecinema;
-– strumenti e apparecchi di misurazione e di controllo tecnico;
-– apparecchi di trasmissione e di ritrasmissione;
-– apparecchi di comunicazione;
-– apparecchi di registrazione o di riproduzione del suono o delle immagini (magnetofoni, videoregistratori, lettori video, microfoni, tavoli di dosaggio, casse acustiche);
-– materiale per illuminazione (proiettori, trasformatori, supporti);
-– materiale per il montaggio;
-– accessori (orologi, cronometri, bussole, obiettivi fotometri, cavalletti, caricabatteria, cassette, gruppi elettrogeni);
-– trasformatori, batterie e accumulatori, apparecchi di riscaldamento, di condizionamento dell’aria e di ventilazione, ecc.);
-– supporti di suono o di immagini, registrati o meno (titoli di testa, segnali d’identificazione delle emittenti, stacchi musicali, ecc.);
-– copie rapide;
-– strumenti musicali, costumi, scenari e altri accessori di teatro, palchi, prodotti per
-il trucco, asciugacapelli.
+–
+
+telecinema;
+
+–
+
+strumenti e apparecchi di misurazione e di controllo tecnico;
+
+–
+
+apparecchi di trasmissione e di ritrasmissione;
+
+–
+
+apparecchi di comunicazione;
+
+–
+
+apparecchi di registrazione o di riproduzione del suono o delle immagini
+(magnetofoni, videoregistratori, lettori video, microfoni, tavoli di dosaggio,
+casse acustiche);
+
+–
+
+materiale per illuminazione (proiettori, trasformatori, supporti);
+
+–
+
+materiale per il montaggio;
+
+–
+
+accessori (orologi, cronometri, bussole, obiettivi fotometri, cavalletti, caricabatteria, cassette, gruppi elettrogeni);
+
+–
+
+trasformatori, batterie e accumulatori, apparecchi di riscaldamento, di condizionamento dell’aria e di ventilazione, ecc.);
+
+–
+
+supporti di suono o di immagini, registrati o meno (titoli di testa, segnali d’identificazione delle emittenti, stacchi musicali, ecc.);
+
+–
+
+copie rapide;
+
+–
+
+strumenti musicali, costumi, scenari e altri accessori di teatro, palchi, prodotti per il trucco, asciugacapelli.
+
 D. Veicoli progettati o adattati appositamente per essere utilizzati ai fini sopraindicati, quali veicoli per:
-– trasmissioni televisive;
-– accessori televisivi;
-– la registrazione di videosegnali:
-– la registrazione e la riproduzione del suono;
-– la diffusione di immagini al rallentatore;
-– l’illuminazione.
 
 34
+
+–
+
+trasmissioni televisive;
+
+–
+
+accessori televisivi;
+
+–
+
+la registrazione di videosegnali:
+
+–
+
+la registrazione e la riproduzione del suono;
+
+–
+
+la diffusione di immagini al rallentatore;
+
+–
+
+l’illuminazione.
 
 Ammissione temporanea
 
@@ -1376,22 +1475,51 @@ Appendice II
 Materiale cinematografico
 Lista illustrativa
 A. Materiale, quale:
-– apparecchi da presa di immagini di qualsiasi genere (cinematografici o elettronici);
-– strumenti e apparecchi di misurazione e di controllo tecnico (oscillografi, sistemi
-di controllo dei magnetofoni, multimetri, cassette per attrezzi e sacche, vettorscopi, generatori di videosegnali, ecc.);
-– carrelli e gru;
-– materiale per illuminazione (proiettori, trasformatori, supporti);
-– materiale per il montaggio;
-– apparecchi di registrazione o di riproduzione del suono o delle immagini (magnetofoni, videoregistratori, lettori di videocassette, microfoni, tavoli di dosaggio,
-casse acustiche);
-– supporti di suono o di immagini, registrati o meno (titoli di testa, segnali
+–
+
+apparecchi da presa di immagini di qualsiasi genere (cinematografici o elettronici);
+
+–
+
+strumenti e apparecchi di misurazione e di controllo tecnico (oscillografi,
+sistemi di controllo dei magnetofoni, multimetri, cassette per attrezzi e sacche, vettorscopi, generatori di videosegnali, ecc.);
+
+–
+
+carrelli e gru;
+
+–
+
+materiale per illuminazione (proiettori, trasformatori, supporti);
+
+–
+
+materiale per il montaggio;
+
+–
+
+apparecchi di registrazione o di riproduzione del suono o delle immagini
+(magnetofoni, videoregistratori, lettori di videocassette, microfoni, tavoli di
+dosaggio, casse acustiche);
+
+–
+
+supporti di suono o di immagini, registrati o meno (titoli di testa, segnali
 d’identificazione dell’emittente, stacchi musicali, ecc.);
-– copie rapide;
-– accessori (orologi, cronometri, bussole, microfoni, tavoli di dosaggio, nastri
-magnetici, gruppi elettrogeni, trasformatori, batterie e accumulatori, caricabatteria, apparecchi di riscaldamento, di condizionamento dell’aria e di ventilazione,
-ecc.);
-– strumenti musicali, costumi, scenari e altri accessori di teatro, palchi, prodotti per
-il trucco, asciugacapelli.
+
+–
+
+copie rapide;
+
+–
+
+accessori (orologi, cronometri, bussole, microfoni, tavoli di dosaggio, nastri
+magnetici, gruppi elettrogeni, trasformatori, batterie e accumulatori, caricabatteria, apparecchi di riscaldamento, di condizionamento dell’aria e di ventilazione, ecc.);
+
+–
+
+strumenti musicali, costumi, scenari e altri accessori di teatro, palchi, prodotti per il trucco, asciugacapelli.
+
 B. Veicoli progettati o adattati appositamente per essere utilizzati ai fini sopraindicati.
 
 35
@@ -1407,23 +1535,57 @@ Lista illustrativa
 A. Materiale per il montaggio, il collaudo, l’avviamento, il controllo, la verifica, la
 manutenzione o la riparazione di macchine, di attrezzature, di materiale da trasporto,
 ecc., quale:
-– utensili;
-– materiale e apparecchi di misurazione, verifica o controllo (di temperatura, di
-pressione, di distanza, di altezza, di superficie, di velocità, ecc.), compresi gli apparecchi elettrici (voltimetri, amperometri, cavi di misurazione, comparatori, trasformatori, registratori, ecc.) e i calibri;
-– apparecchi e materiale per fotografare le macchine e le attrezzature durante e
+–
+
+utensili;
+
+–
+
+materiale e apparecchi di misurazione, verifica o controllo (di temperatura,
+di pressione, di distanza, di altezza, di superficie, di velocità, ecc.), compresi
+gli apparecchi elettrici (voltimetri, amperometri, cavi di misurazione, comparatori, trasformatori, registratori, ecc.) e i calibri;
+
+–
+
+apparecchi e materiale per fotografare le macchine e le attrezzature durante e
 dopo il montaggio;
-– apparecchi per il controllo tecnico delle navi.
+
+–
+
+apparecchi per il controllo tecnico delle navi.
+
 B. Materiale necessario agli uomini d’affari, agli esperti di organizzazione scientifica o tecnica del lavoro, di produttività, di contabilità, nonché alle persone che esercitano professioni analoghe, quale:
-– personal computer;
-– macchine per scrivere;
-– apparecchi di trasmissione, di registrazione o di riproduzione del suono o delle
-immagini;
-– strumenti e apparecchi di calcolo.
+–
+
+personal computer;
+
+–
+
+macchine per scrivere;
+
+–
+
+apparecchi di trasmissione, di registrazione o di riproduzione del suono o
+delle immagini;
+
+–
+
+strumenti e apparecchi di calcolo.
+
 C. Materiale necessario agli esperti incaricati di rilevamenti topografici o di lavori
 di prospezione geofisica, quale:
-– strumenti e apparecchi di misurazione;
-– materiale di trivellazione;
-– apparecchi di trasmissione e di comunicazione.
+–
+
+strumenti e apparecchi di misurazione;
+
+–
+
+materiale di trivellazione;
+
+–
+
+apparecchi di trasmissione e di comunicazione.
+
 D. Materiale necessario agli esperti incaricati di combattere l’inquinamento.
 E. Strumenti e apparecchi necessari ai medici, ai chirurghi, ai veterinari, alle levatrici, nonché alle persone che esercitano professioni analoghe.
 F. Materiale necessario agli esperti di archeologia, paleontologia, geografia, zoologia, ecc.
@@ -1892,14 +2054,18 @@ Per poter beneficiare delle agevolazioni accordate dal presente allegato:
 a)
 
 le merci importate a fini educativi, scientifici o culturali devono appartenere
-ad una persona stabilita fuori del territorio di ammissione temporanea ed essere importate, in numero ragionevole, da istituti riconosciuti, tenuto conto
+ad una persona stabilita fuori del territorio di ammissione temporanea ed
+essere importate, in numero ragionevole, da istituti riconosciuti, tenuto conto
 della loro destinazione. Esse non devono essere utilizzate a fini commerciali;
 
 b)
 
-il materiale per il conforto dei marittimi deve essere utilizzato a bordo di navi straniere adibite al traffico marittimo internazionale o temporaneamente
+il materiale per il conforto dei marittimi deve essere utilizzato a bordo di
+navi straniere adibite al traffico marittimo internazionale o temporaneamente
 sbarcato da una nave per essere utilizzato a terra dall’equipaggio, o importato per essere utilizzato in luoghi di ritrovo, circoli e locali di ricreazione per
-marittimi gestiti da organismi ufficiali o da organizzazioni religiose o di altro genere, senza scopo di lucro, e in luoghi di culto in cui si celebrano regolarmente funzioni religiose per i marittimi.
+marittimi gestiti da organismi ufficiali o da organizzazioni religiose o di
+altro genere, senza scopo di lucro, e in luoghi di culto in cui si celebrano
+regolarmente funzioni religiose per i marittimi.
 
 Art. 4
 L’ammissione temporanea di materiale scientifico e didattico e di materiale per il
@@ -2195,48 +2361,128 @@ Appendice II
 
 Lista illustrativa
 A. Materiale per l’atletica leggera, quale:
-– ostacoli,
-– giavellotti, dischi, aste, pesi, martelli.
+–
+
+ostacoli,
+
+–
+
+giavellotti, dischi, aste, pesi, martelli.
+
 B. Materiale per giochi con la palla, quale:
-– palle di qualsiasi genere,
-– racchette, mazzette, mazze da golf, bastoni, mazze da baseball e articoli affini,
-– reti di qualsiasi tipo,
-– montanti da rete.
+–
+
+palle di qualsiasi genere,
+
+–
+
+racchette, mazzette, mazze da golf, bastoni, mazze da baseball e articoli affini,
+
+–
+
+reti di qualsiasi tipo,
+
+–
+
+montanti da rete.
+
 C. Materiale per gli sport invernali, quale:
-– sci e bastoncini,
-– pattini,
-– slitte e bob,
-– materiale per il «curling».
+–
+
+sci e bastoncini,
+
+–
+
+pattini,
+
+–
+
+slitte e bob,
+
+–
+
+materiale per il «curling».
+
 D. Indumenti, calzature, guanti e copricapo di qualsiasi genere per uso sportivo,
 ecc.,
 E. Materiale per gli sport nautici, quale:
-– canoe e kayak,
-– barche a vela e a remi, vele, imbarcazioni leggere per il canottaggio e pagaie,
-– acquaplani e vele.
+–
+
+canoe e kayak,
+
+–
+
+barche a vela e a remi, vele, imbarcazioni leggere per il canottaggio e pagaie,
+
+–
+
+acquaplani e vele.
+
 F. Veicoli, quali autovetture, motociclette, natanti.
 G. Materiale destinato a varie manifestazioni, quale:
-– armi da tiro sportivo e munizioni,
-– cicli senza motore,
-– archi e frecce,
-– materiale per la scherma,
-– materiale per la ginnastica,
-– bussole,
-– tappeti per gli sport di lotta e tatami,
-– materiale per il sollevamento pesi,
-– materiale per l’equitazione, sulkies,
-– parapendio, deltaplani, tavole a vela,
-– materiale per l’alpinismo,
-– cassette musicali per accompagnare le dimostrazioni.
 
 56
 
+–
+
+armi da tiro sportivo e munizioni,
+
+–
+
+cicli senza motore,
+
+–
+
+archi e frecce,
+
+–
+
+materiale per la scherma,
+
+–
+
+materiale per la ginnastica,
+
+–
+
+bussole,
+
 Ammissione temporanea
+
+–
+
+tappeti per gli sport di lotta e tatami,
+
+–
+
+materiale per il sollevamento pesi,
+
+–
+
+materiale per l’equitazione, sulkies,
+
+–
+
+parapendio, deltaplani, tavole a vela,
+
+–
+
+materiale per l’alpinismo,
+
+–
+
+cassette musicali per accompagnare le dimostrazioni.
 
 0.631.24
 
 H. Materiale ausiliario, quale:
-– materiale di misurazione e affissione dei risultati,
-– apparecchi per l’analisi del sangue e dell’urina.
+–
+
+materiale di misurazione e affissione dei risultati,
+
+–
+
+apparecchi per l’analisi del sangue e dell’urina.
 
 57
 
@@ -2531,7 +2777,7 @@ trasporto sia, all’occorrenza, per il funzionamento, durante il trasporto, dei
 sistemi di refrigerazione o di altri sistemi.
 Sono parimenti considerati serbatoi normali i serbatoi installati sui mezzi di
 trasporto che consentono l’utilizzazione diretta di altri tipi di carburante
-nonché i serbatoi adattati ad altri sistemi di cui possono ess ere muniti i mezzi di trasporto.
+nonché i serbatoi adattati ad altri sistemi di cui possono essere muniti i mezzi di trasporto.
 
 65
 
@@ -2855,31 +3101,32 @@ allegato, in merito alla sospensione parziale delle tasse all’importazione.
 
 Ordinamento generale
 
-Campo d’applicazione della convenzione il 7 giugno 2005
+Campo d’applicazione il 10 aprile 200621
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Algeria
-Australia
-Austria
-Cina
-Danimarca
-Giordania
-Hong Kong
-Lituania
-Maurizio
-Mongolia
-Nigeria
-Polonia
-Repubblica Ceca
-Slovacchia
-Slovenia
-Spagna
+Algeria*
+Australia*
+Austria*
+Cina*
+Danimarca*
+Giordania*
+Hong Kong*
+Liechtenstein*
+Lituania*
+Maurizio*
+Mongolia*
+Nigeria*
+Polonia*
+Repubblica Ceca*
+Slovacchia*
+Slovenia*
+Spagna*
 Svizzera*
-Tagikistan
-Zimbabwe
+Tagikistan*
+Zimbabwe*
 
 8 maggio
 9 gennaio
@@ -2888,6 +3135,7 @@ Zimbabwe
 18 giugno
 24 giugno
 15 febbraio
+11 maggio
 26 febbraio
 7 giugno
 5 giugno
@@ -2912,6 +3160,7 @@ Entrata in vigore
 1997
 1992 A
 1995 A
+1995
 1998 A
 1995 A
 2003 A
@@ -2932,6 +3181,7 @@ Entrata in vigore
 18 settembre
 27 novembre
 15 maggio
+11 agosto
 26 maggio
 7 settembre
 5 settembre
@@ -2952,6 +3202,7 @@ Entrata in vigore
 1997
 1993
 1995
+1995
 1998
 1995
 2003
@@ -2965,66 +3216,70 @@ Entrata in vigore
 1997
 1993
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
+Il testo delle riserve circa talune disposizioni degli allegati può essere consultato presso la
+Direzione generale delle dogane, Sezione degli affari internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
-Svizzera21
-La Svizzera ha accettato gli allegati seguenti con riserve:
+Svizzera22
+La Svizzera ha accettato i seguenti allegati con riserve:
 Allegato A
-
-relativo ai titoli di ammissione temporanea (Carnet ATA, Carnet
-CPD).
-Allegato B.1. relativo alle merci destinate ad essere presentate o utilizzate in
-occasione di un’esposizione, una fiera, un congresso o una manifestazione analoga.
-Allegato B.2. relativo al materiale professionale.
-Allegato B.3. relativo ai contenitori, alle palette, agli imballaggi, ai campioni e alle
-altre merci importate nel quadro di un’operazione commerciale22.
+Allegato B.1
+Allegato B.2
+Allegato B.3
 
 21
 22
 
 74
 
+relativo ai titoli di ammissione temporanea (Carnet ATA,
+Carnet CPD).
+relativo alle merci destinate ad essere presentate o utilizzate in
+occasione di un’esposizione, una fiera, un congresso o una
+manifestazione analoga.
+relativo al materiale professionale.
+relativo ai contenitori, alle palette, agli imballaggi, ai campioni e alle
+altre merci importate nel quadro di un’operazione commerciale.
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 Art. 1 cpv. 1 lett. b del DF del 21 set. 1994 (RU 1995 4683).
-Accettazione con riserve. Il testo delle riserve formulate su talune disposizioni di questo
-allegato può essere consultato presso la Direzione generale delle dogane, servizio di stato
-maggiore Affari internazionali, 3003 Berna.
 
 Ammissione temporanea
 
+Allegato B.5
+Allegato B.6
+Allegato B.7
+Allegato B.8
+Allegato B.9
+Allegato C
+Allegato D
+
 0.631.24
 
-Allegato B.5. relativo alle merci importate a fini educativi, scientifici o culturali23.
-Allegato B.6. relativo agli effetti personali dei viaggiatori e alle merci importate a
-fini sportivi.
-Allegato B.7. relativo al materiale di propaganda turistica.
-Allegato B.8. relativo alle merci importate in regime di traffico frontaliero.
-Allegato B.9. relativo alle merci importate a fini umanitari.
-Allegato C
+relativo alle merci importate a fini educativi, scientifici o culturali.
+relativo agli effetti personali dei viaggiatori e alle merci importate
+a fini sportivi.
+relativo al materiale di propaganda turistica.
+relativo alle merci importate in regime di traffico frontaliero.
+relativo alle merci importate a fini umanitari.
 concernente i mezzi di trasporto.
-Allegato D
 relativo agli animali.
-La convenzione estende i suoi effetti al Principato del Liechtenstein fintanto che
-esso resta legato alla Confederazione Svizzera da un trattato24 di unione doganale.
 
-Campo d’applicazione degli allegati25 il 7 giugno 200526
+La Convenzione si applica anche al Principato del Liechtenstein, finché esso rimane
+vincolato alla Confederazione Svizzera da un Trattato di unione doganale23.
+
+Campo d’applicazione degli allegati il 10 aprile 200624
 
 23
-
 24
-25
 
-26
-
-Accettazione con riserve. Il testo delle riserve formulate su talune disposizioni di questo
-allegato può essere consultato presso la Direzione generale delle dogane, servizio di stato
-maggiore Affari internazionali, 3003 Berna.
 RS 0.631.112.514
 Il campo d’applicazione degli all. non è pubblicato nella RU. I testi francese e inglese
 possono essere consultati sul sito internet dell’Organizzazione mondiale delle dogane
 http://www.wcoomd.org/ie/fr/Conventions/conventions.html oppure ottenuti presso
 la Direzione generale delle dogane, Sezione degli affari internazionali, 3003 Berna.
-La presente pubblicazione sostituisce quella in RU 1995 4778.
 
 75
 

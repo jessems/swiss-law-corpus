@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convention du 26 juin 1990 relative à l'admission temporaire (avec annexes)"
 lang: "fr"
-version: "2005-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20050607/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20050607-fr-pdf-a.pdf"
+version: "2006-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20060410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20060410-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 21 septembre 19941
 Instrument de ratification déposé par la Suisse le 11 mai 1995
 Entrée en vigueur pour la Suisse le 1er août 1995
 
-(Etat le 5 juillet 2005)
+(Etat le 6 juin 2006)
 
 Préambule
 Les Parties contractantes à la présente Convention, élaborée sous les auspices du
@@ -569,14 +569,13 @@ Art. 31
 Partie contractante peut la dénoncer à tout moment après la date de son entrée en
 vigueur, telle qu’elle est fixée à l’article 26 de la présente Convention.
 2. La dénonciation est notifiée par un instrument écrit déposé auprès du dépositaire.
-
+3. La dénonciation prend effet six mois après la réception de l’instrument de dénonciation par le dépositaire.
 13
 
 0.631.24
 
 Régime général
 
-3. La dénonciation prend effet six mois après la réception de l’instrument de dénonciation par le dépositaire.
 4. Les dispositions des paragraphes 2 et 3 du présent article sont également applicables en ce qui concerne les Annexes à la Convention, toute Partie contractante pouvant, à tout moment après la date de leur entrée en vigueur, telle qu’elle est fixée à
 l’article 26 de la présente Convention, retirer son acceptation d’une ou de plusieurs
 Annexes. La Partie contractante qui retire son acceptation de toutes les Annexes est
@@ -2910,31 +2909,32 @@ prévues à l’Article 29 de la présente Convention, à l’égard de l’Arti
 
 Régime général
 
-Champ d’application de la convention le 7 juin 2005
+Champ d’application le 10 avril 200620
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Algérie
-Australie
-Autriche
-Chine
-Danemark
-Espagne
-Hong Kong
-Jordanie
-Lituanie
-Maurice
-Mongolie
-Nigéria
-Pologne
-République tchèque
-Slovaquie
-Slovénie
+Algérie*
+Australie*
+Autriche*
+Chine*
+Danemark*
+Espagne*
+Hong Kong*
+Jordanie*
+Liechtenstein*
+Lituanie*
+Maurice*
+Mongolie*
+Nigéria*
+Pologne*
+République tchèque*
+Slovaquie*
+Slovénie*
 Suisse*
-Tadjikistan
-Zimbabwe
+Tadjikistan*
+Zimbabwe*
 
 8 mai
 9 janvier
@@ -2944,6 +2944,7 @@ Zimbabwe
 18 juin
 15 février
 24 juin
+11 mai
 26 février
 7 juin
 5 juin
@@ -2966,6 +2967,7 @@ Entrée en vigueur
 1997
 1995 A
 1992 A
+1995
 1998 A
 1995 A
 2003 A
@@ -2986,6 +2988,7 @@ Entrée en vigueur
 18 septembre
 15 mai
 27 novembre
+11 août
 26 mai
 7 septembre
 5 septembre
@@ -3006,6 +3009,7 @@ Entrée en vigueur
 1997
 1995
 1993
+1995
 1998
 1995
 2003
@@ -3018,68 +3022,68 @@ Entrée en vigueur
 1997
 1993
 
-* Réserves et déclarations, voir ci-après.
+*
 
-Réserves et déclarations
-Suisse20
-La Suisse a accepté les annexes suivantes avec réserves:
-Annexe A
-Annexe B.1.
-Annexe B.2.
-Annexe B.3.
+Réserves et déclarations.
+Le texte des réserves formulées par la Suisse à l’égard de certaines dispositions des
+annexes peut être consulté auprès de la Direction générale des douanes, section des
+affaires internationales, 3003 Berne.
 
 20
-21
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html.).
 
 74
 
-relative aux titres d’admission temporaire (carnets ATA, carnets
-CPD).
-relative aux marchandises destinées à être présentées ou utilisées à
-une exposition, une foire, un congrès ou une manifestation similaire.
-relative au matériel professionnel.
-relative aux conteneurs, palettes, emballages, échantillons et autres
-marchandises importées dans le cadre d’une opération commerciale21.
-
-Art. 1 al. 1 let. b de l’AF du 21 sept. 1994 (RO 1995 4683).
-Acceptation assortie de réserves. Le texte des réserves formulées à l’égard de certaines
-dispositions de cette annexe peut être consulté auprès de la Direction générale des
-douanes, Service d’état-major Affaires internationales, 3003 Berne.
-
 Admission temporaire
-
-Annexe B.5.
-Annexe B.6.
-Annexe B.7.
-Annexe B.8.
-Annexe B.9.
-Annexe C
-Annexe D
 
 0.631.24
 
-relative aux marchandises importées dans un but éducatif, scientifique ou culturel22.
+Réserves et déclarations
+Suisse21
+La Suisse a accepté les annexes suivantes avec réserves:
+Annexe A
+Annexe B.1
+Annexe B.2
+Annexe B.3
+Annexe B.5
+Annexe B.6
+Annexe B.7
+Annexe B.8
+Annexe B.9
+Annexe C
+Annexe D
+
+relative aux titres d’admission temporaire (carnets ATA,
+carnets CPD).
+relative aux marchandises destinées à être présentées ou utilisées
+à une exposition, une foire, un congrès ou une manifestation
+similaire.
+relative au matériel professionnel.
+relative aux conteneurs, palettes, emballages, échantillons et
+autres marchandises importées dans le cadre d’une opération
+commerciale.
+relative aux marchandises importées dans un but éducatif,
+scientifique ou culturel.
 relative aux effets personnels des voyageurs et aux marchandises
-importées dans un but sportif
+importées dans un but sportif.
 relative au matériel de propagande touristique.
 relative aux marchandises importées en trafic frontalier.
 relative aux marchandises importées dans un but humanitaire.
 relative aux moyens de transport.
 relative aux animaux.
 
-La convention étend ses effets à la Principauté de Liechtenstein aussi longtemps que
-celle-ci est liée à la Confédération suisse par un traité23 d’union douanière.
+La convention étend ses effets à la Principauté du Liechtenstein aussi longtemps que
+celle-ci est liée à la Confédération suisse par un traité d’union douanière22.
 
-Champ d’application des annexes24 le 7 juin 2005
+Champ d’application des annexes23 le 10 avril 2006
 
+21
 22
-
 23
-24
 
-Acceptation assortie de réserves. Le texte des réserves formulées à l’égard de certaines
-dispositions de cette annexe peut être consulté auprès de la Direction générale des
-douanes, Service d’état-major Affaires internationales, 3003 Berne.
+Art. 1, al. 1, let. b, de l’AF du 21 sept. 1994 (RO 1995 4683).
 RS 0.631.112.514
 Le champ d’application des annexes n’est pas publié dans le RO. Il peut être consulté
 à l’adresse du Site Internet de l’Organisation mondiale des douanes:
