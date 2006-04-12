@@ -3,26 +3,27 @@ jurisdiction: "GE"
 number: "C 1 10.72"
 title: "Règlement relatif à la formation gymnasiale au collège pour adultes Alice-Rivaz"
 lang: "fr"
-version: "2003-06-26"
-source: "https://www.lexfind.ch/tolv/178070/fr"
+version: "2006-04-13"
+source: "https://www.lexfind.ch/tolv/178073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31671"
 format: "pdf"
 ---
 
 Règlement relatif à la formation gymnasiale au
 collège pour adultes Alice-Rivaz
+(RGymCA)
 
 C 1 10.72
 
 Tableau historique
 du 8 mai 2002
-(Entrée en vigueur :16 mai 2002)
+(Entrée en vigueur : 16 mai 2002)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu le concordat intercantonal sur la coordination scolaire, du 14 décembre 1970;
-vu l'accord intercantonal sur la reconnaissance des diplômes de fin d'études adopté par la conférence suisse des directeurs cantonaux de l'instruction publique le 18 février 1993;
-vu l'ordonnance du Conseil fédéral/règlement de la conférence suisse des directrices et directeurs cantonaux de l'instruction publique sur la reconnaissance des certificats de maturité
-gymnasiale, des 16 janvier/15 février 1995 (ci-après ordonnance/règlement sur la maturité gymnasiale);
+vu l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, adopté par la conférence suisse des directeurs cantonaux de l'instruction publique le 18 février 1993;
+vu l'ordonnance du Conseil fédéral/règlement de la conférence suisse des directeurs cantonaux de l'instruction publique sur la reconnaissance des certificats de maturité gymnasiale,
+des 16 janvier/15 février 1995 (ci-après : ordonnance/règlement sur la maturité gymnasiale);
 vu la loi sur l'instruction publique, du 6 novembre 1940, en particulier ses articles 60 à 62 et 88 à 91;
 vu la loi sur la formation continue des adultes, du 18 mai 2000, en particulier ses articles 1 à 5;
 vu le règlement de l'enseignement secondaire, du 14 octobre 1998;
@@ -35,7 +36,7 @@ Art. 1 Principe et but
 d'obtention du certificat de maturité gymnasiale des élèves du collège pour adultes Alice-Rivaz. Ce dernier est destiné à des personnes qui veulent soit entreprendre ou reprendre des
 études gymnasiales, soit, après une première formation, acquérir la formation nécessaire pour pouvoir suivre des études universitaires ou certaines formations professionnelles au
 niveau tertiaire.
-2 La formation gymnasiale au collège pour adultes Alice-Rivaz comprend 4 niveaux : propédeutique, 1 ère, 2 e et 3 e années.
+2 La formation gymnasiale au collège pour adultes Alice-Rivaz comprend 4 niveaux : propédeutique, 1 re, 2 e et 3 e années.
 3 La direction du collège pour adultes Alice-Rivaz prend en compte dans l'application du présent règlement la situation particulière des élèves lorsque les circonstances le justifient.
 Art. 2 Equivalence de la formation gymnasiale dans l'enseignement secondaire postobligatoire
 1 La direction du collège pour adultes Alice-Rivaz veille à l'équivalence du certificat de maturité gymnasiale qu'elle délivre avec celui remis par le collège de Genève.
@@ -56,13 +57,13 @@ musique, arts visuels.
 Chapitre II Conditions d'admission
 Art. 4 Admission - âge, activité parallèle, prérequis scolaire et délai
 1 L'âge minimum requis est de 20 ans. Pour le niveau propédeutique, l'âge de 19 ans peut être admis. Toutefois, les titulaires d'un diplôme « école du degré diplôme », d'un diplôme de
-commerce ou d'un certificat fédéral de capacité, ou d'un titre jugé équivalent, peuvent être admis dès leurs 18 ans révolus.
+commerce ou d'un certificat fédéral de capacité, d'une maturité professionnelle ou d'un titre jugé équivalent, peuvent être admis dès leurs 18 ans révolus. (2)
 2 A l'inscription, l'élève doit en principe avoir une expérience professionnelle certifiée d'une année ou une expérience jugée équivalente. En outre, il doit exercer parallèlement à ses
 études une activité professionnelle ou une activité jugée similaire. (1)
-3 Pour entrer au niveau propédeutique, l'élève doit répondre aux exigences d'entrée en 1 ère année du collège de Genève.
+3 Pour entrer au niveau propédeutique, l'élève doit répondre aux exigences d'entrée en 1 re année du collège de Genève.
 4 Pour l'élève qui ne remplit pas ces conditions en raison d'une seule discipline insuffisante, une admission sur dossier est possible avec obligation pour ce dernier de suivre un cours
 avec une dotation horaire supérieure dans ladite discipline.
-5 Pour entrer en 1 ère année, l'élève doit avoir le niveau de fin de 1 ère année du collège de Genève.
+5 Pour entrer en 1 re année, l'élève doit avoir le niveau de fin de 1 re année du collège de Genève.
 6 Pour les élèves issus d'une filière autre que la filière gymnasiale : filière professionnelle commerciale, filière « école du degré diplôme », et en particulier pour les titulaires d'un
 certificat fédéral de capacité, une procédure permettant de reconnaître des équivalences est mise en place par l'école.
 7 Lorsque le niveau ne peut être établi sur dossier, la candidate ou le candidat est soumis à des examens d'admission ou d'orientation.
@@ -78,12 +79,13 @@ article.
 4 Demeurent réservées les dispositions de la Convention entre la République et canton de Genève et le canton de Vaud relative à l'admission dans leurs écoles publiques respectives
 d'élèves domiciliés sur le territoire de l'autre canton.
 Art. 5 Appréciation des examens
-En propédeutique, 1 ère et 2 e années, les examens d'admission portent sur les disciplines suivantes : français, mathématiques, langues et, suivant les cas, sur l'option spécifique. Ils
-sont appréciés par des notes exprimées à l'entier ou à la demie selon l'échelle de notes définie dans le règlement de l'enseignement secondaire.
+En propédeutique, 1 re et 2 e années, les examens d'admission portent sur les disciplines suivantes : français, mathématiques, langues et, suivant les cas, sur l'option spécifique. Ils sont
+appréciés par des notes exprimées à l'entier ou à la demie selon l'échelle de notes définie dans le règlement de l'enseignement secondaire, du 14 octobre 1998.
 
 Chapitre III Conditions de promotion
 Art. 6 Notes
-1 Toutes les disciplines d'enseignement visées à l'article 3 font l'objet d'une évaluation fondée sur l'échelle de notes définie dans le règlement de l'enseignement secondaire.
+1 Toutes les disciplines d'enseignement visées à l'article 3 font l'objet d'une évaluation fondée sur l'échelle de notes définie dans le règlement de l'enseignement secondaire, du 14
+octobre 1998.
 2 L'année scolaire est divisée en deux semestres. Pour les cours à l'année, la note obtenue au 1 er semestre peut être indicative.
 3 Pour chaque discipline d'enseignement, la note annuelle est la moyenne arithmétique, établie au dixième, des notes semestrielles ou de l'ensemble des travaux effectués durant
 l'année.
@@ -94,8 +96,9 @@ Art. 7 Conditions de promotion
 2 Est promu par tolérance l'élève dont les résultats satisfont aux conditions suivantes :
 a) la moyenne générale est égale ou supérieure à 4,0;
 b) en option spécifique, la note est égale ou supérieure à 4,0;
+
 c) la somme des écarts à 4,0 des notes insuffisantes (au maximum 3 notes) ne dépasse pas 1,0.
-3 Restent réservées les dispositions concernant la promotion par dérogation définies dans le règlement de l'enseignement secondaire.
+3 Restent réservées les dispositions concernant la promotion par dérogation définies dans le règlement de l'enseignement secondaire, du 14 octobre 1998.
 
 Chapitre IV Examens et obtention du certificat de maturité gymnasiale
 Art. 8 Disciplines de maturité
@@ -110,24 +113,23 @@ g) les arts visuels ou la musique;
 h) l'option spécifique;
 i) l'option complémentaire.
 2 Dans les choix de l'option spécifique et de l'option complémentaire, certaines combinaisons sont exclues par l'article 9 de l'ordonnance/règlement sur la maturité gymnasiale.
-Art. 9 Session
-La session d'examens de maturité a lieu chaque année au cours du mois de septembre.
+Art. 9 (2) Session
+La session d'examens de maturité a lieu chaque année au cours des mois de juin, août et septembre.
 Art. 10 Portée des examens
 En référence aux dispositions fédérales et intercantonales sur la reconnaissance des certificats de maturité gymnasiale et à la loi cantonale sur l'instruction publique, les examens de
 maturité tiennent compte de l'étendue des connaissances des élèves, tout en intégrant la maturité d'esprit et la liberté de jugement de ces derniers.
-Art. 11 Admissibilité
-Seuls les élèves qui ont suivi régulièrementles cours de la dernière année sont admis aux examens de maturité. Ils doivent avoir, en outre, atteint le seuil de suffisance pour leur travail
-de maturité.
+Art. 11(2) Admissibilité
+Seuls les élèves qui ont suivi régulièrement les cours de la dernière année sont admis aux examens de maturité.
 Art. 12 Programme des examens
 Les examens de maturité portent essentiellement sur le programme des deux dernières années d'enseignement, et plus particulièrement sur le programme de la dernière année.
 Art. 13 Disciplines faisant l'objet d'un examen de maturité
 1 Les examens de maturité comportent un examen écrit et un examen oral dans les disciplines suivantes :
 a) le français;
 b) la deuxième langue nationale (allemand ou italien);
-c) les mathématiques;
-d) l'option spécifique;
-e) l'option complémentaire ou la troisième langue (langue nationale, anglais ou latin) selon le choix effectué par l'élève.
-Dans les disciplines artistiques et en sport, l'examen écrit peut être remplacé par un examen pratique.
+c) la troisième langue (langue nationale, anglais ou latin);
+d) les mathématiques;
+e) l'option spécifique.
+Dans les disciplines artistiques, l'examen écrit peut être remplacé par un examen pratique. (2)
 2 Le règlement interne du collège pour adultes Alice-Rivaz précise la nature, la forme, la durée, l'objet des différents examens, ainsi que le rôle des jurés d'examen.
 Art. 14 Examens écrits
 1 Les questions d'examen sont préparées par chaque maître examinateur ou par le collège des maîtres examinateurs. Elles sont approuvées par la direction de l'établissement.
@@ -140,8 +142,33 @@ Art. 16 Travail de maturité
 1 Dans le courant des deux années terminales, chaque élève doit effectuer, seul ou en équipe, un travail autonome d'une certaine importance. Ce travail fait l'objet d'un texte ou d'un
 commentaire rédigé et d'une présentation orale.
 2 Dans le cas d'un travail d'équipe, l'évaluation tient compte de l'apport personnel de chacun.
+Art. 16A(2) Dispositions relatives à l'évaluation et la prise en compte du travail de maturité
+1 Sous réserve de dispositions nouvelles de l'ordonnance/règlement sur la maturité gymnasiale qui précisent l'évaluation et la prise en compte du travail de maturité, les dispositions
+des alinéas 2 et 3 du présent article s'appliquent.
+2 Le travail de maturité est apprécié selon l'échelle suivante :
+a) très bien;
+b) bien;
+c) suffisant;
+d) insuffisant.
+3 L'appréciation du travail figure sur le certificat de maturité. L'appréciation « travail de maturité insuffisant » entre dans le décompte des trois notes insuffisantes tolérées pour la
+réussite de la maturité selon l'article 19, alinéa 2, lettre b, du présent règlement.
+4 Un travail non exécuté, non rendu ou rendu en dehors des délais est traité selon les dispositions de l'article 16B, alinéa 1, lettre a, chiffre 2, appliquées par analogie.
+Art. 16B(2) Fraude ou plagiat dans le cadre du travail de maturité
+1 Suivant la gravité de la faute commise par l'élève, les mesures et sanctions suivantes peuvent être décidées :
+a) par la direction de l'établissement :
+1° annuler le travail de maturité,
+2° imposer un nouveau travail de maturité pour autant que les circonstances aggravantes de la lettre b ci-dessous ne soient pas remplies. Ce nouveau travail se réalise selon
+le calendrier de la volée suivante. L'élève, après avoir rendu et soutenu le nouveau travail obtient, en cas de réussite, le certificat de maturité au plus tôt au mois de janvier
+qui suit ses examens de maturité;
+b) par la conseillère ou le conseiller d'Etat en charge du département :
+- exclure l'élève du Collège pour adultes Alice-Rivaz. Cette sanction ne peut être prononcée qu'en cas de faute grave répétée, en particulier de volonté avérée de tromper.
+Elle doit être précédée d'un avertissement écrit de la direction attirant clairement l'attention de l'élève, et sur la menace d'exclusion du Collège pour adultes Alice-Rivaz en
+cas de nouveau plagiat ou fraude.
+2 Les faits qui fondent une mesure ou une sanction doivent être établis par la direction d'établissement conformément aux articles 18 et suivants de la loi sur la procédure
+administrative, du 12 septembre 1985.
+3 Les dispositions de l'article 33 du règlement de l'enseignement secondaire, du 14 octobre 1998, demeurent réservées.
 Art. 17 Notes d'examen
-1 Les notes des maîtres et du juré sont établies à la demie, conformément à l'échelle de notes définie dans le règlement de l'enseignement secondaire.
+1 Les notes des maîtres et du juré sont établies à la demie, conformément à l'échelle de notes définie dans le règlement de l'enseignement secondaire, du 14 octobre 1998.
 2 La note d'un examen écrit ou oral est la moyenne arithmétique, établie au dixième, des notes du maître et du juré.
 3 La note à l'examen est la moyenne arithmétique, établie au dixième, des notes des examens écrits et oraux.
 Art. 18 Notes de maturité
@@ -156,6 +183,7 @@ c) en sciences humaines, sur la base des résultats de la dernière année d'ens
 pour adultes Alice-Rivaz;
 d) dans les autres disciplines de maturité, sur la base des résultats de la dernière année enseignée, selon une pondération définie dans le règlement interne du collège pour
 adultes Alice-Rivaz.
+
 3 La moyenne générale est la moyenne arithmétique, établie au dixième, des notes des neuf disciplines de maturité définies à l'article 8.
 Art. 19 Critères de réussite
 1 Les critères de réussite sont définis à l'article 16 de l'ordonnance/règlement sur la maturité gymnasiale.
@@ -177,19 +205,18 @@ Le certificat de maturité porte :
 a) un titre principal : « Confédération suisse »;
 b) un sous-titre : « République et canton de Genève »;
 c) une mention : « Certificat de maturité » établi conformément à l'ordonnance du Conseil fédéral/règlement de la CDIP sur la reconnaissance des certificats de maturité
-gymnasiale du 16 janvier/15 février 1995;
+gymnasiale du 16 janvier / 15 février 1995;
 d) le nom du collège pour adultes Alice-Rivaz;
 e) le nom, le(s) prénom(s), le lieu d'origine (pour les étrangers : nationalité et lieu de naissance) et la date de naissance du titulaire;
 f) la période pendant laquelle le titulaire a fréquenté le collège pour adultes Alice-Rivaz;
 g) les neuf notes obtenues dans les disciplines de maturité définies à l'article 9;
-
 h) le titre du travail de maturité ainsi que son évaluation;
 i) le cas échéant, la mention « maturité bilingue » avec indication de la deuxième langue;
 j) les signatures du chef du département et du directeur de l'établissement visé sous lettre d.
 
 Chapitre V Dispositions finales et transitoires
 Art. 23 Clause abrogatoire
-Le règlement du collège du soir, du 26 mai 1976 (C 1 10.33), est abrogé.
+Le règlement du collège du soir, du 26 mai 1976, est abrogé.
 Art. 24 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 Art. 25 Dispositions transitoires
@@ -213,10 +240,11 @@ Entrée en vigueur
 16.05.2002
 
 18.06.2003
+05.04.2006
 
 26.06.2003
+13.04.2006
 
-Modification :
+Modifications :
 1. n.t. : 4/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n. : 16A-16B; n.t. : 4/1, 9, 11, 13/1
