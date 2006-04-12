@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "E 3 15.04"
 title: "Règlement concernant la commission de conciliation en matière de baux et loyers"
 lang: "fr"
-version: "2000-03-09"
-source: "https://www.lexfind.ch/tolv/172325/fr"
+version: "2006-04-13"
+source: "https://www.lexfind.ch/tolv/172329/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31135"
 format: "pdf"
 ---
 
 Règlement concernant la commission de
 conciliation en matière de baux et loyers
+(RCCBL)
 
 E 3 15.04
 
@@ -27,7 +28,7 @@ assesseurs issus des groupements représentatifs des locataires pour les baux d'
 et du commerce pour les baux artisanaux et commerciaux, de 25 à 40 assesseurs représentant les milieux immobiliers.(2)
 2 La commission comprend en outre 4 spécialistes des questions sociales.
 Art. 2 Présidence
-1 Le président de la commission, choisi parmi les magistrats ou anciens magistrats du pouvoir judiciaire, est nommé par le Conseil d'Etat pour une période de 2 ans. (4)
+1 Le président de la commission, choisi parmi les magistrats ou anciens magistrats du pouvoir judiciaire, est nommé par le Conseil d'Etat. (6)
 2 Il constitue les sections et répartit entre elles les affaires.
 3 Il préside la section des cas sociaux.
 Art. 3 Procédure
@@ -37,7 +38,7 @@ Art. 4 Amendes
 1 Le président de chaque section peut infliger les amendes prévues à l'article 6 de la loi. Il statue sur opposition.
 2 Le recouvrement des amendes est effectué par le service des contraventions.
 Art. 5 Secrétariat
-1 La commission dispose d'un secrétariat permanent qui dépend du département de justice, police et sécurité.
+1 La commission dispose d'un secrétariat permanent qui dépend du département des institutions. (5)
 2 Le secrétariat tient les registres, prépare les dossiers, envoie les convocations et établit les statistiques. D'une manière générale, il renseigne les parties.
 Art. 6 Jeton de présence
 Les membres de la commission reçoivent un jeton de présence dont le montant est fixé par le Conseil d'Etat.
@@ -69,16 +70,20 @@ Entrée en vigueur
 10.12.1990
 22.12.1993
 01.03.2000
+28.02.2006
+05.04.2006
 
 15.08.1978
 20.12.1990
 01.01.1994
 09.03.2000
+28.02.2006
+13.04.2006
 
 Modifications :
 1. n.t. : référence de la loi (anc. I 5 12)
 2. n.t. : 1/1
 3. n.t. : dénomination du département (5/1)
 4. n.t. : 2/1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+5. n.t. : rectification selon 7C/1, B 2 05 (5)
+6. n.t. : 2/1
