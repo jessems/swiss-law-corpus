@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.06"
 title: "Règlement d'application des dispositions fédérales relatives à la protection contre les accidents majeurs et les organismes dangereux pour l'environnement"
 lang: "fr"
-version: "2005-03-03"
-source: "https://www.lexfind.ch/tolv/175014/fr"
+version: "2006-04-13"
+source: "https://www.lexfind.ch/tolv/175015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31378"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ c) prescrire lorsqu'il y a lieu des obligations, des interdictions ou des niveau
 d) en cas de manquement aux dispositions arrêtées, arrêter des mesures provisionnelles, effectuer la mise en conformité et prononcer des sanctions;
 e) fixer les règles relatives à l'information de la population en ces matières.
 Art. 2 Principes d'organisation et de collaboration
-1 Le département de l'intérieur, de l'agriculture et de l'environnement assure l'unité conceptuelle et stratégique des mesures prises dans le canton.
+1 Le département du territoire (ci-après : le département) assure l'unité conceptuelle et stratégique des mesures prises dans le canton. (3)
 2 Conformément à l'article 4 de la loi d'application de la loi fédérale sur la protection de l'environnement, du 2 octobre 1997, il exerce toutes les compétences qui ne sont pas
 déléguées à une autre autorité par la loi ou le présent règlement.
 3 Toute autorité compétente au sens du présent règlement peut requérir de toute autre autorité cantonale les informations, préavis ou expertises qui lui sont nécessaires pour effectuer
@@ -55,18 +55,19 @@ a) de coordonner l'exécution cantonale de la protection contre les accidents ma
 b) de donner son préavis, de sa propre initiative ou à la demande des autorités compétentes, sur des cas particuliers traitant de l'acceptabilité des risques;
 c) d'édicter des directives relatives à l'information de la population sur les risques majeurs;
 d) de rendre régulièrement compte au Conseil d'Etat du suivi de ses activités.
-Art. 4 Composition
-1 La commission est composée de représentants opérationnels des services suivants, nommés par le Conseil d'Etat :
-a) le service de sécurité de la division des exploitations et de l'intervention de l'environnement (ci-après : le service);
+Art. 4 (3) Composition
+1 La commission est composée de représentants des services suivants, nommés par le Conseil d'Etat :
+a) le service de sécurité du département (ci-après : le service);
 b) la sécurité civile;
-c) le service des contrôles de l'assainissement;
+c) le domaine de l'eau;
 d) l'office cantonal de l'inspection et des relations du travail (ci-après : l'office);
 e) la police;
 f) le service sécurité-salubrité de la direction de la police des constructions;
 g) le service du pharmacien cantonal;
-h) le service d'incendie et de secours de la Ville de Genève.
-2 La commission est présidée par le directeur de la division des exploitations et de l'intervention de l'environnement.
-3 Le service scientifique de l'environnement reçoit communication de l'ordre du jour et du procès-verbal des séances, auxquelles il peut être associé.
+h) la direction de l'aménagement du territoire;
+i) le service cantonal d'intervention environnementale;
+j) le service d'incendie et de secours de la Ville de Genève.
+2 La commission choisit son président ou sa présidente parmi ses membres.
 
 Chapitre III Protection contre les accidents majeurs
 Section 1 Organe d'alerte, d'information et d'alarme
@@ -100,10 +101,10 @@ i) de coordonner le prononcé de décisions, dans les cas où plusieurs autorit�
 j) de se prononcer, dans le cadre des études d'impact sur l'environnement (EIE), sur les aspects liés à la protection contre les accidents majeurs;
 k) de recevoir ou requérir les rapports sur les accidents majeurs survenus dans des entreprises et d'informer les autorités concernées (art. 11, al. 3 et 4, OPAM);
 l) de fournir périodiquement à l'office fédéral de l'environnement, des forêts et du paysage les informations exigées par les articles 16 et 17, OPAM;
-m) de renseigner, sur demande, la direction de l'aménagement dans le cadre de la coordination prévue par l'article 8 de la loi fédérale sur l'aménagement du territoire, en ce qui
 
-concerne l'implantation de nouvelles installations soumises à l'OPAM dans des zones à forte densité de population (zones d'habitation, centres commerciaux, stades de sport,
-etc.), ainsi que l'utilisation des zones à bâtir dans le voisinage d'installations existantes soumises à l'OPAM.
+m) de renseigner, sur demande, la direction de l'aménagement du territoire dans le cadre de la coordination prévue par l'article 8 de la loi fédérale sur l'aménagement du
+territoire, en ce qui concerne l'implantation de nouvelles installations soumises à l'OPAM dans des zones à forte densité de population (zones d'habitation, centres commerciaux,
+stades de sport, etc.), ainsi que l'utilisation des zones à bâtir dans le voisinage d'installations existantes soumises à l'OPAM.(3)
 Art. 9 Autres attributions en matière de risque
 L'office est chargé :
 a) de faire appliquer les dispositions de l'article 10, alinéa 1, LPE aux entreprises qui, en cas d'événements extraordinaires, pourraient causer de graves dommages à la
@@ -131,8 +132,8 @@ d) la procédure d'autorisation concernant les laboratoires d'analyses médicale
 Section 3 Voies de communication
 Art. 12 Autorités compétentes
 1 Le service est compétent pour l'application de l'OPAM aux voies de communication.
-2 Sont réservées les compétences du département de justice, police et sécurité, s'agissant des mesures ordonnées dans le cadre de ses attributions, soit notamment les mesures de
-limitation de la circulation, les autorisations spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
+2 Sont réservées les compétences du département des institutions, (2) s'agissant des mesures ordonnées dans le cadre de ses attributions, soit notamment les mesures de limitation de
+la circulation, les autorisations spéciales pour certains véhicules et les expertises des véhicules et des bateaux.
 Art. 13 Attributions
 Le service est chargé :
 a) de déterminer quelles voies de communication doivent être considérées comme des installations ferroviaires et des routes de grand transit au sens de l'article 1, alinéa 2,
@@ -186,8 +187,7 @@ b) le cas échéant, de représenter le canton dans le cadre du groupe fédéral
 c) d'assurer le contrôle ultérieur (surveillance du marché) dans les cas où le service du pharmacien cantonal ou le service de protection de la consommation ne l'effectuent pas
 déjà en vertu d'autres prescriptions(art. 28 et 29, ODE);
 d) sur demande, de fournir à la population les renseignements disponibles (art. 34, ODE);
-e) il est également compétent pour lutter contre les organismes nuisibles pour l'environnement et d'en informer l'office fédéral de l'environnement, des forêts et du paysage (art.
-32, al. 1 et 2, ODE).
+e) il est également compétent pour lutter contre les organismes nuisibles pour l'environnement et d'en informer l'office fédéral de l'environnement (art. 32, al. 1 et 2, ODE). (3)
 2 Le service de l'agriculture fournit son préavis aux autorités fédérales compétentes :
 a) lors des demandes d'autorisation de dissémination expérimentales (art. 14 et 18, al. 4, lettre c, ODE);
 b) lors de l'octroi des autorisations de dissémination expérimentales (art. 19, al. 1, ODE).
@@ -250,10 +250,14 @@ vigueur
 25.12.2001
 
 23.02.2005
+28.02.2006
+05.04.2006
 
 03.03.2005
+28.02.2006
+13.04.2006
 
-Modification :
+Modifications :
 1. n.t. : 11/1a
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2, 12)
+3. n.t. : 2/1, 4, 8/m, 18/1e
