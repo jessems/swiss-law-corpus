@@ -4,8 +4,8 @@ sr: "844.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054"
 title: "Verordnung vom 17. April 1991 über die Verbesserung der Wohnverhältnisse in Berggebieten"
 lang: "de"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054/20021101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1054_1054_1054-20021101-de-pdf-a.pdf"
+version: "2006-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054/20060418/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1054_1054_1054-20060418-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ in Berggebieten
 
 844.1
 
-vom 17. April 1991 (Stand am 12. November 2002)
+vom 17. April 1991 (Stand am 18. April 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22 Absatz 1 des Bundesgesetzes vom 20. März 19701
@@ -53,6 +53,7 @@ Abgrenzung des Berggebiets
 rungsgebiet, die Bergzonen I - IV und die Hügelzone gemäss den Absätzen 2, 3 und
 4 von Artikel 1 der Verordnung vom 7. Dezember 19982 über den landwirtschaftlichen Produktionskataster und die Ausscheidung von Zonen.3
 2 Bauzonen im Hauptsiedlungsgebiet von Gemeinden mit über 10 000 Einwohnern
+
 gelten nicht als Berggebiet.
 
 AS 1991 1054
@@ -67,7 +68,6 @@ Fassung gemäss Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
 1
 
 844.1
-
 Art. 3
 
 Wohnverhältnisse
@@ -162,7 +162,6 @@ nem Einkommen tragbar sein.
 3 Finanzhilfen an Ergänzungsbauten im Sinne von Artikel 3 Absatz 1 Buchstabe e
 
 des Bundesgesetzes mit zwei Wohnungen werden nur gewährt, wenn ein längerfristiger Bedarf an Wohnraum für die Familie oder den Betrieb nachgewiesen ist.
-
 4
 5
 6
@@ -175,7 +174,6 @@ SR 843.1
 3
 
 844.1
-
 Art. 11
 
 Wohnverhältnisse
@@ -218,6 +216,7 @@ Grenze um 14 300 Franken.
 3 Betagten, Invaliden und Pflegebedürftigen wird 1/20 des die Grenze übersteigenden
 
 Vermögens als Einkommen angerechnet.
+
 4 Das Departement passt die Vermögensgrenze und den Zuschlag für Kinder in glei-
 
 chem Verhältnis wie die Einkommensgrenze an.
@@ -231,8 +230,8 @@ ihren Eltern leben, bleiben unberücksichtigt.
 
 4
 
-[BS 6 350; AS 1950 1467, 1954 1316, 1958 398, 1971 947, 1973 1066, 1975 1213,
-1977 2103, 1978 2066, 1982 144, 1984 584, 1985 1222, 1988 878, 1992 1072.
+[BS 6 350; AS 1950 1467, 1954 1316, 1958 398, 1971 947, 1973 1066, 1975 1213, 1977
+2103, 1978 2066, 1982 144, 1984 584, 1985 1222, 1988 878, 1992 1072.
 AS 1991 1184 Art. 201]. Heute: nach dem BG vom 14. Dez. 1990 über die direkte
 Bundessteuer (DBG - SR 642.11).
 Heute: von Art. 39 Abs. 2 DBG.
@@ -288,16 +287,18 @@ Folgen
 samt Zins zum mittleren Hypothekarzinssatz vom Zeitpunkt der Zweckentfremdung
 an zurückzuerstatten.
 2 Bei Zweckentfremdung gemäss Artikel 14 Buchstabe c ist dem Eigentümer eine
+
 Frist zur Wiederherstellung der bestimmungsgemässen Belegung der Wohnung anzusetzen. Wird diese Frist nicht eingehalten, so ist die Finanzhilfe samt Zins zum
 mittleren Hypothekarzinssatz zurückzuerstatten.
 3 Eine grundlegende Verbesserung der finanziellen Verhältnisse im Sinne von Arti-
 
 kel 13 Absatz 2 des Bundesgesetzes und Artikel 14 Buchstabe d liegt dann vor,
-wenn das Einkommen die zulässige Höhe um mehr als 20 Prozent überschreitet. In
+wenn das Einkommen die zulässige Höhe um mehr als 30 Prozent überschreitet.9 In
 bezug auf das Vermögen ist das Verhältnis des tatsächlichen zum zulässigen Einkommen zu würdigen. In beiden Fällen kann eine ganze oder teilweise Rückerstattung der Finanzhilfe gemäss Absatz 2 verlangt werden.
-4 Bei Zweckentfremdung gemäss Artikel 14 Buchstabe e ist dem Eigentümer eine
-Frist von drei Monaten zur Berichtigung des Mietvertrages und zur Rückzahlung der
-zuviel bezogenen Beträge an den Mieter zu setzen. Kommt der Eigentümer bis dahin
+
+9
+
+Fassung gemäss Ziff. I der V vom 29. März 2006 (AS 2006 1261).
 
 5
 
@@ -305,13 +306,19 @@ zuviel bezogenen Beträge an den Mieter zu setzen. Kommt der Eigentümer bis dah
 
 Wohnverhältnisse
 
+4 Bei Zweckentfremdung gemäss Artikel 14 Buchstabe e ist dem Eigentümer eine
+
+Frist von drei Monaten zur Berichtigung des Mietvertrages und zur Rückzahlung der
+zuviel bezogenen Beträge an den Mieter zu setzen. Kommt der Eigentümer bis dahin
 dieser Forderung nicht nach, so ist die Finanzhilfe mit Zins zum mittleren Hypothekarzinssatz zurückzuerstatten.
 5 Das Bundesamt setzt den anwendbaren mittleren Hypothekarzinssatz fest.
-6 Massgebend für die Höhe der Rückerstattung ist das Verhältnis zwischen der tat-
+6 Massgebend
 
-sächlichen und der bestimmungsgemässen Verwendungsdauer (Art. 29 Abs. 1 des
-Subventionsgesetzes vom 5. Okt. 19909). Die bestimmungsgemässe Verwendungsdauer beträgt 30 Jahre. In Härtefällen kann die Rückforderung ermässigt oder auf sie
-verzichtet werden.10
+für die Höhe der Rückerstattung ist das Verhältnis zwischen der
+tatsächlichen und der bestimmungsgemässen Verwendungsdauer (Art. 29 Abs. 1 des
+Subventionsgesetzes vom 5. Okt. 199010). Die bestimmungsgemässe Verwendungsdauer beträgt 30 Jahre. In Härtefällen kann die Rückforderung ermässigt oder auf sie
+verzichtet werden.11
+
 Art. 16
 
 Überwachung der Zweckerhaltung durch die Kantone
@@ -331,7 +338,7 @@ Ein Gewinn im Sinne von Artikel 13 Absatz 2 des Bundesgesetzes liegt vor, wenn
 das Grundstück, auf welchem sich der verbesserte oder neu erstellte Wohnbau befindet, zu einem Preis die Hand ändert, der die Nettoanlagekosten (Bruttoanlagekosten abzüglich der Beiträge und Naturalleistungen der Gemeinwesen und Dritter)
 zuzüglich genehmigter wertvermehrender Aufwendungen und die marktüblichen
 Wohnrechte bzw. die Selbstkosten des Eigentümers übersteigt.
-Art. 17a11
+Art. 17a12
 
 Verfügungen über die Rückerstattung
 
@@ -344,21 +351,14 @@ Art. 18
 Gesuche
 
 Die Gesuche sind dem Kanton mit folgenden Beilagen einzureichen:
-
-9
+a.
 10
 11
+12
 
 6
 
-a.
-
 einer Katasterkopie oder einem Situationsplan;
-
-b.
-
-den Plänen im Massstab 1:100 (Keller- und Geschossgrundrisse, bei Neubauten mit eingezeichneter Möblierungsmöglichkeit; Schnitte und Fassaden);
-
 SR 616.1
 Eingefügt durch Ziff. I der V vom 16. Okt. 2002 (AS 2002 3485).
 Eingefügt durch Anhang Ziff. 24 der V vom 3. Febr. 1993 über Vorinstanzen des
@@ -368,6 +368,10 @@ seit 1. Jan. 1994 (SR 173.51).
 Verbesserung in Berggebieten – V
 
 844.1
+
+b.
+
+den Plänen im Massstab 1:100 (Keller- und Geschossgrundrisse, bei Neubauten mit eingezeichneter Möblierungsmöglichkeit; Schnitte und Fassaden);
 
 c.
 
@@ -407,9 +411,9 @@ Art. 21
 
 Zusicherung und Annahme der Beitragsbedingungen
 
-1 Zuständig für die Zusicherung von Finanzhilfe ist das Bundesamt. Die Zusiche-
+1 Zuständig für die Zusicherung von Finanzhilfe ist das Bundesamt. Die Zusicherung
 
-rung wird dem Gesuchsteller durch den Kanton schriftlich eröffnet.
+wird dem Gesuchsteller durch den Kanton schriftlich eröffnet.
 2 Binnen eines Monats seit der Eröffnung hat der Gesuchsteller dem Kanton mitzu-
 
 teilen, ob er die an die Zusicherung geknüpften Bedingungen annimmt.
@@ -424,17 +428,20 @@ Abrechnung
 
 mit den entsprechenden Belegen einzureichen.
 2 Der Abrechnung sind ferner Ausweise über die im Grundbuch erfolgte Anmerkung
+
 der öffentlich-rechtlichen Eigentumsbeschränkung beizulegen und eine Bestätigung,
 dass der Bauherr seine Versicherungspflicht gemäss Artikel 5 erfüllt hat.
-3 Die Anmerkung der öffentlich-rechtlichen Eigentumsbeschränkung im Grundbuch
 
-ist durch den Kanton erst unmittelbar vor der Einreichung der Abrechnung zu veranlassen; im Falle von Abschlagszahlungen ist jedoch bereits dem Zahlungsgesuch eine Bestätigung über die erfolgte Anmeldung dieser Anmerkung beizulegen.
 7
 
 844.1
 
 Wohnverhältnisse
 
+3 Die Anmerkung der öffentlich-rechtlichen Eigentumsbeschränkung im Grundbuch
+
+ist durch den Kanton erst unmittelbar vor der Einreichung der Abrechnung zu veranlassen; im Falle von Abschlagszahlungen ist jedoch bereits dem Zahlungsgesuch
+eine Bestätigung über die erfolgte Anmeldung dieser Anmerkung beizulegen.
 4 Der Kanton prüft die Bauabrechnung und kontrolliert die beendigten Arbeiten und
 
 Gebäude. Er unterbreitet dem Bundesamt seinen Antrag auf Genehmigung.
@@ -457,7 +464,8 @@ Art. 24
 
 Auszahlung von Gemeinde- und Drittleistungen
 
-Barleistungen von Gemeinden und soweit sie eine gesetzliche Gegenleistung zur Finanzhilfe bilden, auch solche von Dritten, sind in der Regel dem Kanton zuzuweisen, der sie zusammen mit seiner eigenen Barleistung und dem Beitrag des Bundes
+Barleistungen von Gemeinden und soweit sie eine gesetzliche Gegenleistung zur
+Finanzhilfe bilden, auch solche von Dritten, sind in der Regel dem Kanton zuzuweisen, der sie zusammen mit seiner eigenen Barleistung und dem Beitrag des Bundes
 an den Berechtigten ausrichtet.
 Art. 25
 
@@ -478,19 +486,19 @@ Kanton schriftlich anzumelden und glaubhaft zu machen, dass die Forderung gefäh
 2 Der Kanton setzt dem Bauherrn eine Frist für die Stellungnahme zur angemeldeten
 
 Forderung.
-3 Erachtet der Kanton den Anspruch als berechtigt, so sperrt er die Auszahlung der
-
-zugesicherten Beiträge und fordert durch eingeschriebenen Brief den Bauherrn auf,
-die Forderung innert einer festgesetzten Frist zu begleichen. Mit dieser Aufforderung ist die Androhung zu verbinden, dass im Falle der Nichteinhaltung, unter Vorbehalt von Artikel 27, sämtliche Handwerker, Unternehmer, Lieferanten und Architekten auf Kosten des Bauherrn öffentlich aufgefordert werden, ihre Forderungen
-binnen 20 Tagen beim Kanton anzumelden.
 
 8
 
 Verbesserung in Berggebieten – V
 
-Art. 27
-
 844.1
+
+3 Erachtet der Kanton den Anspruch als berechtigt, so sperrt er die Auszahlung der
+
+zugesicherten Beiträge und fordert durch eingeschriebenen Brief den Bauherrn auf,
+die Forderung innert einer festgesetzten Frist zu begleichen. Mit dieser Aufforderung ist die Androhung zu verbinden, dass im Falle der Nichteinhaltung, unter Vorbehalt von Artikel 27, sämtliche Handwerker, Unternehmer, Lieferanten und Architekten auf Kosten des Bauherrn öffentlich aufgefordert werden, ihre Forderungen
+binnen 20 Tagen beim Kanton anzumelden.
+Art. 27
 
 Feststellung und Anfechtung der Forderung
 
@@ -513,6 +521,7 @@ Verteilung
 
 im Sinne von Artikel 22 Bericht und Abrechnung über die bisher ausgeführten Arbeiten; er stellt ihm Antrag auf Auszahlung des der kantonalen Gegenleistung entsprechenden Bundesanteiles, soweit beide zusammen zur Deckung der Handwerkerforderungen nötig sind.
 2 Nach Genehmigung des Antrages und Überweisung des Bundesanteils durch das
+
 Bundesamt verteilt der Kanton die verfügbare Gesamtsumme der Barbeiträge des
 Bundes unter die Anspruchsberechtigten im Verhältnis ihrer Forderungen.
 
@@ -528,31 +537,32 @@ Bundesgesetzes gestattet, kann es beim Vorliegen besonderer Verhältnisse in ein
 
 Departement kann seine Befugnisse ganz oder teilweise dem Bundesamt
 übertragen.
+
+9
+
+844.1
 Art. 30
+
+Wohnverhältnisse
 
 Vollzug durch die Kantone
 
 1 Die Kantone erlassen im Rahmen der Bestimmungen des Bundes die für das Ver-
 
-fahren erforderlichen Vorschriften und bezeichnen die mit dem Vollzug beauftragten Stellen.
+fahren erforderlichen Vorschriften und bezeichnen die mit dem Vollzug beauftragten
+Stellen.
 2 Die kantonalen Erlasse sind dem Departement zur Kenntnis zu bringen.
-
-9
-
-844.1
 
 Art. 31
 
-Wohnverhältnisse
-
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 13. Januar 197112 über die Verbesserung der Wohnverhältnisse in Berggebieten wird aufgehoben.
+Die Verordnung vom 13. Januar 197113 über die Verbesserung der Wohnverhältnisse in Berggebieten wird aufgehoben.
 Art. 32
 
 Übergangsbestimmung
 
-Gesuche, die nach Inkrafttreten der Änderung vom 5. Oktober 199013 des Bundesgesetzes eingereicht werden, werden nach den Bestimmungen dieser Verordnung
+Gesuche, die nach Inkrafttreten der Änderung vom 5. Oktober 199014 des Bundesgesetzes eingereicht werden, werden nach den Bestimmungen dieser Verordnung
 behandelt.
 Art. 33
 
@@ -560,8 +570,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 1991 in Kraft.
 
-12
 13
+14
 
 10
 

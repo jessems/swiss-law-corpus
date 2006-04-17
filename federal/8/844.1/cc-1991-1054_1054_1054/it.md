@@ -4,8 +4,8 @@ sr: "844.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054"
 title: "Ordinanza del 17 aprile 1991 per il miglioramento delle condizioni d'abitazione nelle regioni di montagna"
 lang: "it"
-version: "2002-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054/20021101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1054_1054_1054-20021101-it-pdf-a.pdf"
+version: "2006-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1054_1054_1054/20060418/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1054_1054_1054-20060418-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nelle regioni di montagna
 
 844.1
 
-del 17 aprile 1991 (Stato 12 novembre 2002)
+del 17 aprile 1991 (Stato 18 aprile 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 22 capoverso 1 della legge federale del 20 marzo 19701
@@ -48,7 +48,9 @@ Delimitazione delle regioni di montagna
 1 Sono reputate regioni di montagna ai sensi dell’articolo 2 della legge le zone di
 
 estivazione, le zone di montagna I–IV e le zone collinari ai sensi dell’articolo 1 capoversi 2–4 dell’ordinanza del 7 dicembre 19982 concernente il catasto della produzione agricola e la delimitazione di zone.3
-2 Nei Comuni d’oltre 10 000 abitanti, la zona edificabile sita nel territorio dell’agglomerato principale non è compresa nella regione di montagna.
+2 Nei Comuni d’oltre 10 000 abitanti, la zona edificabile sita nel territorio dell’ag-
+
+glomerato principale non è compresa nella regione di montagna.
 
 RU 1991 1054
 1
@@ -62,10 +64,9 @@ Nuovo testo giusta il n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 200
 1
 
 844.1
-
 Art. 3
 
-Condizioni d’abitazione
+Condizioni d'abitazione
 
 Inizio e proseguimento dei lavori
 
@@ -76,8 +77,9 @@ dalla sua assegnazione e continuati per quanto possibile senza interruzione.
 3 In casi particolari, il Cantone può autorizzare per scritto un inizio anticipato o una
 
 proroga dei lavori.
-4 L’assegnazione del sussidio è caduca, se non vengono osservate le condizioni concernenti l’inizio e l’esecuzione senza interruzione dei lavori.
+4 L’assegnazione del sussidio è caduca, se non vengono osservate le condizioni con-
 
+cernenti l’inizio e l’esecuzione senza interruzione dei lavori.
 Art. 4
 
 Aggiudicazione dei lavori
@@ -115,8 +117,8 @@ Capitolo 2: Requisiti edilizi
 Art. 8
 1 Eseguito il miglioramento, l’abitazione deve rispondere ai bisogni degli occupanti.
 2 I risanamenti importanti sono eseguiti secondo l’ordinanza del 12 maggio 19894
-
-concernente l’area abitabile netta e la relativa ripartizione in vani come pure la dotazione della cucina e i servizi igienici.
+concernente l’area abitabile netta e la relativa ripartizione in vani come pure la
+dotazione della cucina e i servizi igienici.
 3 Le nuove costruzioni devono adempiere le condizioni del capoverso 2.
 
 Capitolo 3: Costi edilizi
@@ -126,13 +128,13 @@ Art. 9
 abitazione, non è accordato di regola alcun sussidio.
 2 Nel caso di risanamenti importanti e di nuove costruzioni, non devono essere sor-
 
-passati i limiti stabiliti dall’ordinanza del 17 dicembre 19865 relativa ai costi di costruzione di nuove abitazioni.
+passati i limiti stabiliti dall’ordinanza del 17 dicembre 19865 relativa ai costi di
+costruzione di nuove abitazioni.
 3 I limiti di costo possono essere modificati, se situazioni particolari lo giustificano,
 
 dall’Ufficio federale, nel singolo caso, e dal Dipartimento federale dell’economia6
 (Dipartimento) per regioni intere.
 4 I limiti di costo di cui al capoverso 2 sono adeguati conformemente all’articolo 51
-
 capoverso 2 dell’ordinanza del 30 novembre 19817 relativa alla legge federale che
 promuove la costruzione di abitazioni e l’accesso alla loro proprietà.
 
@@ -147,11 +149,10 @@ da persone di condizioni finanziarie modeste.
 2 Dopo il miglioramento, gli oneri a carico degli abitanti, tenuto conto dei loro red-
 
 diti, devono essere sopportabili.
-3 Il sussidio per le costruzioni completive con due appartamenti, ai sensi dell’arti-
+3 Il sussidio per le costruzioni completive con due appartamenti, ai sensi dell’articolo
 
-colo 3 capoverso 1 lettera e della legge, è accordato soltanto se esiste un bisogno a
-lungo termine della famiglia o dell’azienda.
-
+3 capoverso 1 lettera e della legge, è accordato soltanto se esiste un bisogno a lungo
+termine della famiglia o dell’azienda.
 4
 5
 6
@@ -166,10 +167,9 @@ RS 843.1
 3
 
 844.1
-
 Art. 11
 
-Condizioni d’abitazione
+Condizioni d'abitazione
 
 Limiti di reddito
 
@@ -178,6 +178,7 @@ Limiti di reddito
 ponibile inferiore a fr. 40 600 giusta il decreto del Consiglio federale del 9 dicembre
 19408 concernente la riscossione d’un imposta federale diretta.
 2 L’importo determinante è stabilito in base all’attestazione dell’autorità fiscale, che
+
 il richiedente il sussidio federale è tenuto a produrre. Se il reddito si è modificato in
 misura notevole rispetto all’ultima dichiarazione fiscale, il richiedente deve documentario.
 3 Il limite di reddito è aumentato di fr. 2100 per ogni figlio ancora minorenne di
@@ -238,7 +239,8 @@ Cambiamento di destinazione
 Vi è cambiamento di destinazione in particolare quando:
 a.
 
-dei locali sono successivamente adoperati in tutto o in parte per un uso diverso da quello d’abitazione;
+dei locali sono successivamente adoperati in tutto o in parte per un uso
+diverso da quello d’abitazione;
 
 b.
 
@@ -261,43 +263,44 @@ Art. 15
 
 Conseguenze
 
-1 Ove sia stato riscontrato un cambiamento di destinazione giusta l’articolo 14 lette-
+1 Ove sia stato riscontrato un cambiamento di destinazione giusta l’articolo 14 lettere
 
-re a e b, il sussidio, compreso l’interesse annuo calcolato al saggio ipotecario medio,
+a e b, il sussidio, compreso l’interesse annuo calcolato al saggio ipotecario medio,
 deve essere restituito, a contare dal momento in cui è avvenuto il cambiamento di
 destinazione.
-2 Ove sia stato riscontrato un cambiamento di destinazione giusta l’articolo 14 let-
-
-tera c, al proprietario deve essere fissato un termine per ripristinare l’occupazione
-regolare dell’abitazione. Qualora tale termine non sia rispettato, il sussidio, compreso l’interesse annuo al saggio ipotecario medio, deve essere restituito.
+2 Ove sia stato riscontrato un cambiamento di destinazione giusta l’articolo 14 lettera
+c, al proprietario deve essere fissato un termine per ripristinare l’occupazione regolare dell’abitazione. Qualora tale termine non sia rispettato, il sussidio, compreso
+l’interesse annuo al saggio ipotecario medio, deve essere restituito.
 3 Vi è un assestamento essenziale della situazione finanziaria, giusta l’articolo 13
+
 capoverso 2 della legge e l’articolo 14 lettera d della presente ordinanza, allorché il
-reddito supera la somma autorizzata di più del 20 per cento. Per quanto concerne la
+reddito supera la somma autorizzata di più del 30 per cento.9 Per quanto concerne la
 sostanza, occorre tener conto del rapporto tra reddito effettivo e massimo autorizzato. In ambedue i casi, può essere chiesta la restituzione totale o parziale del sussidio
 conformemente al capoverso 2.
-4 Ove sia stato riscontrato un cambiamento di destinazione giusta l’articolo 14 let-
-
-tera e, al proprietario deve essere notificato un termine di tre mesi entro il quale deve
+4 Ove sia stato riscontrato un cambiamento di destinazione giusta l’articolo 14 lettera
+e, al proprietario deve essere notificato un termine di tre mesi entro il quale deve
 rettificare il contratto di locazione e restituire al conduttore le somme indebitamente
 riscosse. Il proprietario che non ottempera nel termine deve restituire il sussidio,
 compreso l’interesse al saggio ipotecario medio.
 5 L’Ufficio federale stabilisce il saggio ipotecario medio applicabile.
-6 Determinante per l’importo da restituire è il rapporto tra il periodo effettivo di uti-
+6 Determinante per l’importo da restituire è il rapporto tra il periodo effettivo di
 
-lizzazione e quello prestabilito (art. 29 cpv. 1 della legge del 5 ottobre 19909 sui
-sussidi). Il periodo di utilizzazione prestabilito è di 30 anni. In casi di rigore, l’importo da restituire può essere ridotto o vi si può rinunciare totalmente.10
+utilizzazione e quello prestabilito (art. 29 cpv. 1 della L del 5 ott. 199010 sui sussidi).
+
 9
 10
 
+Nuovo testo giusta il n. I dell’O del 29 mar. 2006 (RU 2006 1261).
 RS 616.1
-Introdotto dal n. I dell’O del 16 ott. 2002 (RU 2002 3485).
 
 5
 
 844.1
 
-Condizioni d’abitazione
+Condizioni d'abitazione
 
+Il periodo di utilizzazione prestabilito è di 30 anni. In casi di rigore, l’importo da
+restituire può essere ridotto o vi si può rinunciare totalmente.11
 Art. 16
 
 Vigilanza del Cantone sul mantenimento della destinazione
@@ -319,7 +322,7 @@ costo netto (costo lordo meno i contributi e le prestazioni in natura
 di enti e di terzi), più le spese autorizzate che aumentano il valore dell’immobile e i
 diritti d’abitazione usuali sul mercato, ovvero le spese effettivamente sopportate dal
 proprietario.
-Art. 17a11
+Art. 17a12
 
 Decisioni sulla restituzione di sussidi
 
@@ -334,6 +337,7 @@ Domande
 Le domande devono essere presentate ai Cantoni con i seguenti documenti:
 
 11
+12
 
 6
 
@@ -343,7 +347,8 @@ una copia del catasto o un piano di situazione;
 
 b.
 
-i piani in scala 1:100 (cantine, piani, sezioni e facciate e, ove trattisi di nuove costruzioni, indicazioni di ammobiliamento);
+i piani in scala 1:100 (cantine, piani, sezioni e facciate e, ove trattisi di nuove
+costruzioni, indicazioni di ammobiliamento);
 
 c.
 
@@ -357,7 +362,7 @@ d’interesse ipotecari, provvigioni periodiche eventuali, modalità e ammontare
 e.
 
 ogni altro documento utile all’esame della domanda.
-
+Introdotto dal n. I dell’O del 16 ott. 2002 (RU 2002 3485).
 Introdotto dal n. 24 dell’all. all’O del 3 feb. 1993 sulle autorità le cui decisioni possono
 essere deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore
 dal 1° gen. 1994 (RS 173.1).
@@ -396,8 +401,8 @@ scritto al richiedente.
 
 Cantone se accetta le condizioni dell’assegnazione.
 3 Nel caso di non accettazione, il Cantone annulla l’assegnazione. L’Ufficio federale
-ne è avvisato.
 
+ne è avvisato.
 Art. 22
 
 Resoconto
@@ -417,15 +422,16 @@ richiesta va unita già alla domanda di pagamento.
 4 Il Cantone verifica il resoconto e controlla i lavori ultimati e gli edifici. Esso sot-
 
 topone all’Ufficio federale la sua proposta d’approvazione.
-5 L’Ufficio federale stabilisce in base a questa proposta l’importo definitivo del sussidio.
+5 L’Ufficio federale stabilisce in base a questa proposta l’importo definitivo del sus-
+
+sidio.
 
 7
 
 844.1
-
 Art. 23
 
-Condizioni d’abitazione
+Condizioni d'abitazione
 
 Pagamento
 
@@ -441,8 +447,8 @@ Art. 24
 Pagamento di prestazioni di Comuni e di terzi
 
 Le prestazioni in contanti dei Comuni e, in quanto costituenti una controprestazione
-legale del sussidio, quelle di terzi, vanno di regola versate al Cantone che provvede
-a pagarle all’avente diritto insieme con la sua propria prestazione in contanti ed il
+legale del sussidio, quelle di terzi, vanno di regola versate al Cantone che provvede a
+pagarle all’avente diritto insieme con la sua propria prestazione in contanti ed il
 sussidio federale.
 Art. 25
 
@@ -467,7 +473,8 @@ dito annunciato.
 
 sussidi assegnati e, con lettera raccomandata, ingiunge al committente di saldare il
 credito entro un termine stabilito. L’ingiunzione è fatta con la comminatoria che, in
-caso di mancata soddisfazione del richiedente e fatto salvo l’articolo 27, si inviteranno pubblicamente tutti gli artigiani, imprenditori, fornitori e architetti a notificare, a spese del committente, entro venti giorni i loro crediti al Cantone.
+caso di mancata soddisfazione del richiedente e fatto salvo l’articolo 27, si inviteranno pubblicamente tutti gli artigiani, imprenditori, fornitori e architetti a notificare,
+a spese del committente, entro venti giorni i loro crediti al Cantone.
 Art. 27
 
 Costatazione e contestazione del credito
@@ -485,8 +492,8 @@ Miglioramento nelle regioni di montagna – O
 
 844.1
 
-nel Foglio ufficiale svizzero di commercio, nel Foglio ufficiale del Cantone e, a discrezione di quest’ultimo, in altri periodici. Nel contesto si avvertirà che i crediti
-non notificati entro il termine stabilito non saranno considerati nella ripartizione dei
+nel Foglio ufficiale svizzero di commercio, nel Foglio ufficiale del Cantone e, a discrezione di quest’ultimo, in altri periodici. Nel contesto si avvertirà che i crediti non
+notificati entro il termine stabilito non saranno considerati nella ripartizione dei
 sussidi federali non ancora pagati.
 Art. 28
 
@@ -509,7 +516,8 @@ Esecuzione da parte della Confederazione
 
 1 Il Dipartimento federale è incaricato di eseguire la presente ordinanza. Ove le fi-
 
-nalità della legge lo consentano, può essere eccezionalmente derogato, in singoli casi, alle disposizioni della presente ordinanza.
+nalità della legge lo consentano, può essere eccezionalmente derogato, in singoli
+casi, alle disposizioni della presente ordinanza.
 2 Il Dipartimento federale può delegare le proprie competenze, in tutto o in parte,
 
 all’Ufficio federale.
@@ -526,16 +534,16 @@ Art. 31
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 13 gennaio 197112 per il miglioramento delle condizioni d’abitazione nelle regioni di montagna è abrogata.
+L’ordinanza del 13 gennaio 197113 per il miglioramento delle condizioni d’abitazione nelle regioni di montagna è abrogata.
 Art. 32
 
 Disposizione transitoria
 
-Le domande inoltrate dopo l’entrata in vigore della modifica del 5 ottobre 199013
+Le domande inoltrate dopo l’entrata in vigore della modifica del 5 ottobre 199014
 della legge sottostanno alle disposizioni della presente ordinanza.
 
-12
 13
+14
 
 [RU 1971 186, 1975 1458, 1976 1534, 1979 152, 1981 99, 1989 233, 1991 370 all.
 n. 19]
@@ -544,10 +552,9 @@ RU 1991 202
 9
 
 844.1
-
 Art. 33
 
-Condizioni d’abitazione
+Condizioni d'abitazione
 
 Entrata in vigore
 
