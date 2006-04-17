@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
 title: "Legge federale del 20 marzo 1970 per il miglioramento delle condizioni d'abitazione nelle regioni di montagna"
 short: "LMAM"
 lang: "it"
-version: "2001-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20010515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20010515-it-pdf-a.pdf"
+version: "2006-04-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/172_176_176/20060418/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-172_176_176-20060418-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ nelle regioni di montagna
 
 844
 
-del 20 marzo 1970 (Stato 22 maggio 2001)
+del 20 marzo 1970 (Stato 18 aprile 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 34sexies capoverso 2 lettera b della Costituzione federale1,2
@@ -37,7 +37,8 @@ montagna.
 famiglie e persone di condizioni finanziarie modeste.
 3 La Confederazione assegna il sussidio anche se l’abitazione miglio-
 
-rata o suppletiva sarà abitata da famiglie o persone di condizioni finanziarie modeste soltanto all’atto del rendiconto.
+rata o suppletiva sarà abitata da famiglie o persone di condizioni
+finanziarie modeste soltanto all’atto del rendiconto.
 Art. 2
 Delimitazione
 delle regioni
@@ -55,23 +56,22 @@ RU 1971 176
 [CS 3 1; RU 1972 1681]. A questa disposizione corrisponde ora l’art. 108 della Cost.
 federale del 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 15 mag. 2001 (RU 2001
-1406 1407; FF 2000 4315).
+Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 15 mag. 2001
+(RU 2001 1406 1407; FF 2000 4315).
 3
 FF 1969 I 798
 4
-Nuovo testo giusta il n. I della LF del 5 ott. 1990. in vigore dal 1° feb. 1991 (RU 1991
-202 204; FF 1989 III 362).
+Nuovo testo giusta il n. I della LF del 5 ott. 1990. in vigore dal 1° feb. 1991
+(RU 1991 202 204; FF 1989 III 362).
 5
-Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981
-96 98; FF 1980 II 221).
+Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981
+(RU 1981 96 98; FF 1980 II 221).
 
-isquelle konnte nicht gefunden werden.
 1
 
 844
 
-Condizioni d’abitazione
+Condizioni d'abitazione
 
 II. Sussidi federali
 Art. 3
@@ -89,12 +89,11 @@ di polizia edilizia;
 b.
 
 il miglioramento dell’abitazione mediante:
-– l’adduzione d’acqua e di energia, tenuto conto che i
-sussidi accordati in virtù di altre disposizioni federali
-devono essere computati;
+– l’adduzione d’acqua e di energia, tenuto conto che i sussidi accordati in virtù di altre disposizioni federali devono
+essere computati;
 – la sistemazione d’impianti sanitari;
-– l’aumento del numero dei locali abitabili, tenuto conto
-del numero dei membri della famiglia;
+– l’aumento del numero dei locali abitabili, tenuto conto del
+numero dei membri della famiglia;
 
 c.
 
@@ -107,8 +106,7 @@ non potrebbe essere intrapreso a cagione dell’entità dei costi
 rispetto ai risultati;
 
 e.6 le costruzioni completive con due appartamenti al massimo,
-qualora le condizioni di spazio o l’entità dei costi non
-consentano di ampliare la superficie abitabile esistente;
+qualora le condizioni di spazio o l’entità dei costi non consentano di ampliare la superficie abitabile esistente;
 f.7
 
 l’acquisto di edifici o di parti di edifici laddove tale acquisto è
@@ -136,25 +134,26 @@ d’investimento giusta la legge federale del 23 marzo 19628 su
 i crediti agricoli d’investimento e gli aiuti per la conduzione
 aziendale agricola;
 
+Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204;
+FF 1989 III 362).
+Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204;
+FF 1989 III 362).
+[RU 1962 1323, 1966 1334, 1967 806, 1972 2532, 1977 2249, 1987 1069, 1991 362, 1991
+362 857, 1992 288. RU 1998 3033 all. lett. f]. Vedi ora la L del 29 apr. 1998
+sull'agricoltura (RS 910.1).
+
+Miglioramento nelle regioni di montagna – LF
+
 c.
+
+844
 
 costruzioni nuove in cui la superficie abitabile per abitazione
 non è sufficiente o nelle quali l’arredamento non raggiunge un
 determinato livello;
 
-Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204;
-FF 1989 III 362).
-Introdotta dal n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991 202 204;
-FF 1989 III 362).
-RS 914.1
-
-Miglioramento nelle regioni di montagna – LF
-
-844
-
 d.9 progetti per i quali, tenuto conto dell’aiuto previsto, gli oneri a
-carico dei proprietari o le pigioni non sono in rapporto
-adeguato con il reddito e il patrimonio di chi abita la casa;
+carico dei proprietari o le pigioni non sono in rapporto adeguato con il reddito e il patrimonio di chi abita la casa;
 e.
 
 progetti il cui finanziamento è previsto a saggi d’interesse
@@ -177,20 +176,25 @@ La Confederazione accorda il sussidio soltanto se i lavori sono conformi alle es
 della natura e del paesaggio e dell’ambiente.
 Art. 5
 
-Entità del sussidio federale
+Entità del
+sussidio federale
 
-1 Il sussidio federale, graduato secondo la capacità finanziaria del
+1 Il
+
+sussidio federale, graduato secondo la capacità finanziaria del
 Cantone, è del 10 fino al 30 per cento delle spese computabili. Nel
 singolo caso, questa aliquota può essere ridotta.13
+
 2 Sono prese in considerazione le spese complessive di costruzione,
 
 comprese le tasse, ma esclusi gli interessi, le spese di acquisto del terreno e le indennità che fossero dovute a terzi. I lavori eseguiti dal
 committente come pure le sue forniture, sono computati secondo le
 tariffe locali.
-3 Il sussidio federale può essere vincolato alla condizione che sia as-
+3 Il
 
-sicurato il finanziamento delle spese da esso non coperte, tenuto conto
-delle prestazioni del committente.
+sussidio federale può essere vincolato alla condizione che sia
+assicurato il finanziamento delle spese da esso non coperte, tenuto
+conto delle prestazioni del committente.
 
 9
 10
@@ -198,22 +202,22 @@ delle prestazioni del committente.
 12
 13
 
-Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991
-202 204; FF 1989 III 362).
+Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991
+(RU 1991 202 204; FF 1989 III 362).
 Introdotta dal n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981 96 98;
 FF 1980 II 221).
-Introdotto giusta il n. 23 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr.
-1991 (RS 616.1).
-Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991 (RU 1991
-202 204; FF 1989 II 362).
-Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981
-96 98; FF 1980 II 221).
+Introdotto giusta il n. 23 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal
+1° apr. 1991 (RS 616.1).
+Nuovo testo giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° feb. 1991
+(RU 1991 202 204; FF 1989 II 362).
+Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981
+(RU 1981 96 98; FF 1980 II 221).
 
 3
 
 844
 
-Condizioni d’abitazione
+Condizioni d'abitazione
 
 Art. 614
 Sussidio
@@ -239,10 +243,14 @@ Ammontare
 della prestazione
 cantonale
 
-1 La prestazione del Cantone, aggiunta al sussidio federale, deve ba-
+1 La
 
-stare a coprire nei casi dell’articolo 5 il 50 per cento e, nei casi dell’articolo 6, il 75 per cento delle spese computabili.
+prestazione del Cantone, aggiunta al sussidio federale, deve
+bastare a coprire nei casi dell’articolo 5 il 50 per cento e, nei casi
+dell’articolo 6, il 75 per cento delle spese computabili.
+
 2 Se il sussidio federale è ridotto nel singolo caso (art. 5 cpv. 1), il
+
 Cantone può ridurre la sua prestazione nelle stesse proporzioni.
 3 Il Cantone può subordinare la sua prestazione alla condizione che il
 
@@ -251,17 +259,6 @@ Art. 9
 Prestazioni
 di terzi
 
-1 Le prestazioni dei Comuni e – ove non siano essi stessi committenti
-
-dei lavori - quelle d’altri Cantoni, di enti di diritto pubblico, di datori
-di lavoro, di fondazioni o di istituzioni d’utilità pubblica possono essere computate nell’importo della prestazione cantonale prevista
-nell’articolo 7; esse possono tuttavia sostituire il contributo del Cantone soltanto nella proporzione di quattro quinti. Il Cantone risponde
-delle prestazioni di terzi verso la Confederazione e verso il committente dei lavori.17
-2 Le prestazioni di terzi conformemente al capoverso 1 sono compu-
-
-tate nell’importo della prestazione cantonale soltanto ove il terzo consenta agli organi di controllo federali e cantonali, in ogni momento e
-nel modo che essi preferiscono, di verificare se la prestazione dei terzi
-
 14
 15
 16
@@ -269,19 +266,31 @@ nel modo che essi preferiscono, di verificare se la prestazione dei terzi
 
 4
 
-Introdotto giusta il n. 23 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr.
-1991 (RS 616.1).
-Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981
-96 98; FF 1980 II 221).
-Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981
-96 98; FF 1980 II 221).
-Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981 (RU 1981
-96 98; FF 1980 II 221).
+1 Le prestazioni dei Comuni e – ove non siano essi stessi committenti
+
+dei lavori – quelle d’altri Cantoni, di enti di diritto pubblico, di datori
+di lavoro, di fondazioni o di istituzioni d’utilità pubblica possono essere computate nell’importo della prestazione cantonale prevista nell’articolo 7; esse possono tuttavia sostituire il contributo del Cantone
+soltanto nella proporzione di quattro quinti. Il Cantone risponde delle
+prestazioni di terzi verso la Confederazione e verso il committente dei
+lavori.17
+
+Introdotto giusta il n. 23 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal
+1° apr. 1991 (RS 616.1).
+Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981
+(RU 1981 96 98; FF 1980 II 221).
+Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981
+(RU 1981 96 98; FF 1980 II 221).
+Nuovo testo giusta il n. I della LF del 10 ott. 1980, in vigore dal 15 feb. 1981
+(RU 1981 96 98; FF 1980 II 221).
 
 Miglioramento nelle regioni di montagna – LF
 
 844
 
+2 Le prestazioni di terzi conformemente al capoverso 1 sono compu-
+
+tate nell’importo della prestazione cantonale soltanto ove il terzo consenta agli organi di controllo federali e cantonali, in ogni momento e
+nel modo che essi preferiscono, di verificare se la prestazione dei terzi
 sia stata effettivamente fornita e se essa non sia stata successivamente
 restituita.
 Art. 10
@@ -292,12 +301,14 @@ cantonale
 1 I Cantoni e i Comuni, come pure gli altri enti di diritto pubblico,
 
 possono fornire i loro contributi altrimenti che in forma di sussidi a
-fondo perduto. Le loro prestazioni potranno essere fornite, ad esempio, in forma di prestiti a interesse ridotto o in natura, a condizione
-che siano equivalenti a un contributo in contanti.
+fondo perduto. Le loro prestazioni potranno essere fornite, ad esempio,
+in forma di prestiti a interesse ridotto o in natura, a condizione che
+siano equivalenti a un contributo in contanti.
 2 Tutti i terzi indicati nell’articolo 9, possono fornire prestazioni in
-natura in luogo e vece di prestazioni in contanti; esse devono essere
-indipendenti da quelle cui il committente del lavoro ha comunque diritto.
 
+natura in luogo e vece di prestazioni in contanti; esse devono essere
+indipendenti da quelle cui il committente del lavoro ha comunque
+diritto.
 Art. 11
 Compensazione
 e cessione
@@ -310,7 +321,8 @@ della presente legge o di altre disposizioni federali concernenti il promoviment
 2 Il diritto alle prestazioni promesse non può essere ceduto senza il
 
 consenso scritto del Cantone. Tale consenso può tuttavia essere accordato soltanto nel caso in cui la cessione tenda a garantire un credito
-relativo a lavori o a forniture sussidiabili per risanamenti o nuove costruzioni.
+relativo a lavori o a forniture sussidiabili per risanamenti o nuove
+costruzioni.
 Art. 12
 Trasferimento
 
@@ -319,6 +331,12 @@ non può essere trasferito a beneficio di altre abitazioni. Tuttavia, il
 sussidio assegnato o versato in favore di abitazioni distrutte dal fuoco
 o dagli elementi naturali può essere trasferito alle nuove abitazioni
 sostitutive, semprechè rimangano adempite le condizioni cui è subordinato l’aiuto federale.
+
+5
+
+844
+
+Condizioni d'abitazione
 
 III. Disposizioni particolari
 Art. 13
@@ -333,20 +351,17 @@ obblighi cui quest’ultimo è vincolato non sono adempiuti affatto o lo
 sono soltanto in modo insufficiente, il sussidio può essere ridotto o la
 promessa ritirata. Le prestazioni già fornite dovranno essere restituite
 parzialmente o completamente.
-
-5
-
-844
-
-Condizioni d’abitazione
-
 2 Se durante il ventennio a contare dal pagamento dei sussidi (nel caso
 
-di acconti, dopo il pagamento finale), l’oggetto per il quale è stato accordato l’aiuto federale è sviato dallo scopo primitivo oppure la proprietà fondiaria è alienata, entro lo stesso termine, con lucro, le prestazioni della Confederazione dovranno essere rimborsate completamente o parzialmente. Il rimborso totale o parziale delle prestazioni
+di acconti, dopo il pagamento finale), l’oggetto per il quale è stato
+accordato l’aiuto federale è sviato dallo scopo primitivo oppure la proprietà fondiaria è alienata, entro lo stesso termine, con lucro, le prestazioni della Confederazione dovranno essere rimborsate completamente o parzialmente. Il rimborso totale o parziale delle prestazioni
 può parimente essere chiesto se la situazione finanziaria dell’assegnatario si è assestata in modo assai considerevole e presumibilmente duraturo. Non è considerato sviamento dallo scopo il fatto che vani
-inoccupati siano transitoriamente dati in affitto, purchè il Cantone
+inoccupati siano transitoriamente dati in affitto, purché il Cantone
 consenta.18
-3 A domanda dell’autorità cantonale competente, l’obbligo del rimborso va gratuitamente menzionato nel registro fondiario a titolo di restrizione di diritto pubblico della proprietà fondiaria.
+3 A domanda dell’autorità cantonale competente, l’obbligo del rim-
+
+borso va gratuitamente menzionato nel registro fondiario a titolo di
+restrizione di diritto pubblico della proprietà fondiaria.
 4 La mutazione di proprietà durante il ventennio successivo al paga-
 
 mento dei sussidi (nel caso di acconti, dopo il pagamento finale) può
@@ -360,47 +375,40 @@ senso dell’articolo 836 del Codice civile svizzero20, tale garanzia deve
 estendersi al rimborso al quale ha diritto la Confederazione.
 6 In caso di contestazioni relative alla restituzione di sussidi federali,
 
-l’autorità federale competente emana una decisione. In caso di
-contestazione sul rapporto tra Confederazione e Cantoni è fatta salva
+l’autorità federale competente emana una decisione. In caso di contestazione sul rapporto tra Confederazione e Cantoni è fatta salva
 l’azione di diritto amministrativo in virtù dell’articolo 116 lettera a
-della legge federale sull’organizzazione giudiziaria21.22
+
+18
+19
+20
+
+6
+
+Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979
+(RU 1979 149 151: FF 1977 III 73).
+Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979
+(RU 1979 149 151: FF 1977 III 73).
+RS 210
+
+Miglioramento nelle regioni di montagna – LF
+
+844
+
+della legge federale del 16 dicembre 194321 sull’organizzazione giudiziaria.22
 Art. 14
 Prescrizione
 
 1 I diritti alla restituzione giusta l’articolo 13 capoversi 1 e 2, si pre-
 
 scrivono in un anno a contare dal giorno in cui l’autorità cantonale
-competente ne ha avuto cognizione, ma al più tardi entro dieci anni
-dal giorno in cui sono sorti. Tuttavia, se essi derivano da un atto pu-
+competente ne ha avuto cognizione, ma al più tardi entro dieci anni dal
+giorno in cui sono sorti. Tuttavia, se essi derivano da un atto punibile,
+per il quale la legislazione penale stabilisca una prescrizione più
+lunga, è applicabile quest’ultima.
+2 La prescrizione è interrotta da qualsiasi atto d’esazione; essa è sospe-
 
-18
-19
-20
-21
-22
-
-6
-
-Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979 (RU 1979
-149 151: FF 1977 III 73).
-Nuovo testo giusta il n. I della LF del 9 mar. 1978, in vigore dal 1° feb. 1979 (RU 1979
-149 151: FF 1977 III 73).
-RS 210
-RS 173.110
-Introdotto dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73). Nuovo testo
-giusta il. n. 23 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere
-deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal 1°
-gen. 1994 (RS 173.51).
-
-Miglioramento nelle regioni di montagna – LF
-
-844
-
-nibile, per il quale la legislazione penale stabilisca una prescrizione
-più lunga, è applicabile quest’ultima.
-2 La prescrizione è interrotta da qualsiasi atto d’esazione; essa è sospesa fintanto che la persona della quale si tratta non possa essere
-escussa in Svizzera.
-
+sa fintanto che la persona della quale si tratta non possa essere escussa
+in Svizzera.
 Art. 15
 Diritto di pegno
 degli artigiani
@@ -413,37 +421,50 @@ materiali necessari per tali lavori, hanno, a garanzia del loro credito, in
 confronto del committente o dell’imprenditore, un diritto di pegno
 legale sul sussidio in contanti che le autorità federali hanno deciso
 d’assegnare al committente del lavoro.
-2 Il diritto di pegno si estende soltanto all’aliquota del sussidio in contanti che il committente può pretendere secondo il grado d’avanzamento dei lavori e che non è ancora stata pagata. Tale aliquota è stabilita definitivamente dall’autorità cantonale.
+2 Il diritto di pegno si estende soltanto all’aliquota del sussidio in con-
+
+tanti che il committente può pretendere secondo il grado d’avanzamento dei lavori e che non è ancora stata pagata. Tale aliquota è stabilita definitivamente dall’autorità cantonale.
 3 Il diritto di pegno nasce nel momento in cui è promesso il sussidio e
+
 si estingue col pagamento del sussidio al committente del lavoro, al
 suo rappresentante o al cessionario.
 4 Se,
 
 per garantire delle anticipazioni, il committente ha ceduto il
 credito derivante dalla promessa di sussidio pagabile in contanti, il
-cessionario può pure prevalersi del diritto di pegno, semprechè le anticipazioni abbiano servito al pagamento di crediti relativi a lavori o a
-forniture sussidiabili per risanamenti o nuove costruzioni.
+cessionario può pure prevalersi del diritto di pegno, semprechè le
+anticipazioni abbiano servito al pagamento di crediti relativi a lavori o
+a forniture sussidiabili per risanamenti o nuove costruzioni.
 
 5 Il diritto di domandare la costituzione d’un’ipoteca legale nel senso
+
 dell’articolo 837 numero 3 del Codice civile svizzero23, non è leso in
 alcun modo dal diritto di pegno previsto nei capoversi 1 a 4 del presente articolo.
 
-Art. 16
-b. Graduatoria
+21
+22
 
 23
 
-Se più diritti di pegno sono fatti valere in tempo utile, secondo l’articolo 15 capoversi 1 a 4, i loro titolari hanno uguale diritto di essere
-soddisfatti sul pegno, qualunque sia la data del credito o la data alla
-quale il diritto di pegno è stato fatto valere.
-
+RS 173.110
+Introdotto dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73). Nuovo testo
+giusta il. n. 23 dell’all. dell’O del 3 feb. 1993 sulle autorità le cui decisioni possono essere
+deferite al Tribunale federale e al Tribunale federale delle assicurazioni, in vigore dal
+1° gen. 1994 (RS 173.51).
 RS 210
 
 7
 
 844
 
-Condizioni d’abitazione
+Condizioni d'abitazione
+
+Art. 16
+b. Graduatoria
+
+Se più diritti di pegno sono fatti valere in tempo utile, secondo l’articolo 15 capoversi 1 a 4, i loro titolari hanno uguale diritto di essere
+soddisfatti sul pegno, qualunque sia la data del credito o la data alla
+quale il diritto di pegno è stato fatto valere.
 
 IV. Obbligo d’informare, sanzioni, disposizioni penali
 e protezione giuridica24
@@ -458,54 +479,51 @@ esaminare i libri, i conti e gli altri documenti pertinenti. L’obbligo
 d’informare si estende a tutti coloro che hanno partecipato o partecipano all’allestimento dei piani, al finanziamento, all’esecuzione,
 all’amministrazione dei lavori o alla gestione dell’edificio che è preso
 in considerazione.
-2 Qualora sia rifiutata un’informazione o non fossero presentati i documenti chiesti, l’assegnazione o il pagamento del sussidio può essere
-negato e la prestazione già fatta può essere ripetuta. Gli artigiani,
-gl’imprenditori, i fornitori, gli architetti e le altre persone che hanno
-partecipato ai lavori o alla fornitura di materiale possono essere
+2 Qualora
+
+sia rifiutata un’informazione o non fossero presentati i
+documenti chiesti, l’assegnazione o il pagamento del sussidio può
+essere negato e la prestazione già fatta può essere ripetuta. Gli artigiani, gl’imprenditori, i fornitori, gli architetti e le altre persone che
+hanno partecipato ai lavori o alla fornitura di materiale possono essere
 esclusi dalla partecipazione ad altri lavori o forniture sussidiati o
 commessi dalla Confederazione.
+
 3 L’articolo 292 del Codice penale svizzero25 rimane riservato.
 
 Art. 1826
 Sviamento
 
-1 Chiunque induce in
+1 Chiunque induce in errore l’autorità con indicazioni inveritiere o
 
-errore l’autorità con indicazioni inveritiere o
 dissimulazione dei fatti oppure tenta di indurla in errore è escluso
 dalla concessione di sussidi federali secondo la presente legge o altre
 disposizioni federali concernenti la costruzione di abitazioni sussidiate; gli artigiani, gli imprenditori, gli architetti e le altre persone
 colpevoli sono esclusi da qualsiasi partecipazione ad altri lavori inerenti a provvedimenti di risanamento o costruzione d’abitazioni.
-
 2 È fatto salvo il procedimento penale.
+
+24
+25
+26
+
+8
+
+Nuovo testo giusta il n. 42 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+RS 311.0
+Nuovo testo giusta il n. 23 dell’all. della L del 5 ott. 1990, in vigore dal 1° apr. 1991
+(RS 616.1).
+
+Miglioramento nelle regioni di montagna – LF
+
+844
 
 Art. 18a27
 Protezione
 giuridica
 
-24
-25
-26
-27
-
-8
-
 Le decisioni dell’Ufficio federale delle abitazioni sono impugnabili
 dinanzi alla commissione di ricorso DFEP; le decisioni di questa sono
-definitive, in quanto non sia ammissibile il ricorso di diritto
-amministrativo al Tribunale federale.
-
-Nuovo testo giusta il n. 42 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU
-1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-RS 311.0
-Nuovo testo giusta il n. 23 dell’all. della L del 5 ott. 1990, in vigore dal 1° apr. 1991 (RS
-616.1).
-Introdotto dal n. 42 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994 (RU 1992
-288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
-
-Miglioramento nelle regioni di montagna – LF
-
-844
+definitive, in quanto non sia ammissibile il ricorso di diritto amministrativo al Tribunale federale.
 
 V. Finanziamento
 Art. 1928
@@ -524,18 +542,41 @@ Art. 2129
 Termine
 d’assegnazione
 
-Gli aiuti finanziari previsti dalla presente legge possono essere assegnati30 soltanto fino al 31 dicembre 2005.
+Gli aiuti finanziari previsti dalla presente legge possono essere assegnati fino all’entrata in vigore del decreto federale del 3 ottobre
+200330 concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni.
+Art. 22
 
 Esecuzione
 
 1 Il Consiglio federale è incaricato dell’esecuzione ed emana le neces-
 
-Art. 22
 sarie disposizioni. Esso può delegare le sue competenze al Dipartimento federale dell’economia pubblica e ai servizi che ne dipendono.
 2 I Cantoni emanano, nel quadro del diritto federale, le prescrizioni
 
 esecutive. Essi le comunicano al Dipartimento federale dell’economia
 pubblica.31
+27
+28
+29
+30
+31
+
+Introdotto dal n. 42 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
+(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+Abrogato dal n. I della LF del 10 ott. 1980 (RU 1981 96; FF 1980 II 221).
+Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 18 apr. 2006
+(RU 2006 1259 1260; FF 2005 4715).
+FF 2003 5745
+Nuovo testo del per. 2 giusta il n. II 417 della LF del 15 dic. 1989 concernente
+l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal
+1° feb. 1991 (RU 1991 362 369, FF 1988 II 1149).
+
+9
+
+844
+
+Condizioni d'abitazione
+
 3 a 5 ...32
 
 Art. 23
@@ -544,28 +585,10 @@ Entrata in vigore
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge.
 Data dell’entrata in vigore: 1° gennaio 197133
 
-28
-29
-30
-31
-
 32
 33
 
-Abrogato dal n. I della LF del 10 ott. 1980 (RU 1981 96; FF 1980 II 221).
-Nuovo testo giusta il n. I della LF del 15 dic. 2000, in vigore dal 15 mag. 2001 (RU 2001
-1406 1407; FF 2000 4315).
-Testo rettificato dalla Commissione di redazione dell’Ass. fed. (Art. 33 LRC- RS 171.11).
-Nuovo testo del per. 2 giusta il n. II 417 della LF del 15 dic. 1989 concernente
-l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal
-1° feb. 1991 (RU 1991 362 369, FF 1988 II 1149).
-Abrogati dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73).
-DCF del 13 gen. 1971 (RU 1971 185).
-
-9
-
-844
-
 10
 
-Condizioni d’abitazione
+Abrogati dal n. I della LF del 9 mar. 1978 (RU 1979 149; FF 1977 III 73).
+DCF del 13 gen. 1971 (RU 1971 185).
