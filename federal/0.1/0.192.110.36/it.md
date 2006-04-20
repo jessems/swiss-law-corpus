@@ -4,14 +4,15 @@ sr: "0.192.110.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/248"
 title: "Sesto Protocollo addizionale del 5 marzo 1996 all'Accordo generale concernente i privilegi e le immunità del Consiglio d'Europa"
 lang: "it"
-version: "2003-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20030728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-248-20030728-it-pdf-a.pdf"
+version: "2006-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20060421/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-248-20060421-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
 0.192.110.36
+
 Sesto Protocollo addizionale
 all’Accordo generale concernente i privilegi e le immunità
 del Consiglio d’Europa
@@ -19,12 +20,14 @@ Concluso a Strasburgo il 5 marzo 1996
 Firmato dalla Svizzera il 27 agosto 19982
 Entrato in vigore per la Svizzera il 1° novembre 1998
 
-(Stato 5 agosto 2003)
+(Stato 30 maggio 2006)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 vista la Convenzione per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali3, firmata a Roma il 4 novembre 1950 (di seguito denominata «la Convenzione»);
-Visto il Protocollo n. 11 alla Convenzione, che ristruttura il meccanismo di controllo istituito dalla Convenzione4, firmato a Strasburgo l’11 maggio 1994 (di seguito denominato «Protocollo n. 11 alla Convenzione») e che istituisce una Corte
-permanente europea dei diritti dell’uomo (di seguito denominata «la Corte») in sostituzione della Commissione e della Corte europea dei diritti dell’uomo;
+Visto il Protocollo n. 11 alla Convenzione, che ristruttura il meccanismo di controllo
+istituito dalla Convenzione4, firmato a Strasburgo l’11 maggio 1994 (di seguito
+denominato «Protocollo n. 11 alla Convenzione») e che istituisce una Corte permanente europea dei diritti dell’uomo (di seguito denominata «la Corte») in
+sostituzione della Commissione e della Corte europea dei diritti dell’uomo;
 Visto inoltre l’articolo 51 della Convenzione che specifica che i giudici, durante
 l’esercizio delle loro funzioni, godono dei privilegi e delle immunità previsti nell’articolo 40 dello Statuto del Consiglio d’Europa e dagli accordi conclusi in virtù di
 detto articolo;
@@ -35,12 +38,11 @@ Considerando l’opportunità di un nuovo Protocollo all’Accordo generale per 
 Hanno convenuto quanto segue:
 Art. 1
 Oltre ai privilegi e alle immunità di cui all’articolo 18 dell’Accordo generale, i giudici, sia per quanto li riguarda sia per quanto riguarda i loro coniugi e figli minori,
-godono dei privilegi, immunità, esenzioni e agevolazioni accordati secondo il diritto
-internazionale ai rappresentanti diplomatici.
 
 RU 2000 1650
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 Senza riserva di ratifica.
 3
@@ -62,6 +64,8 @@ RS 0.192.110.35
 
 Organizzazioni internazionali
 
+godono dei privilegi, immunità, esenzioni e agevolazioni accordati secondo il diritto
+internazionale ai rappresentanti diplomatici.
 Art. 2
 Ai fini dell’applicazione del presente Protocollo, il termine «giudici» designa indifferentemente i giudici eletti secondo l’articolo 22 della Convenzione e ogni giudice
 ad hoc designato da uno Stato interessato in virtù dell’articolo 27 paragrafo 2 della
@@ -90,7 +94,6 @@ dovere di revocare tale immunità in tutti i casi in cui, a suo parere, l’immu
 4. Il Segretario generale del Consiglio d’Europa è abilitato a pronunciare, d’intesa
 con il Presidente della Corte, la revoca delle immunità degli altri membri dell’Ufficio di cancelleria, in conformità con le disposizioni dell’articolo 19 dell’Accordo
 generale tenendo debitamente conto delle considerazioni di cui al paragrafo 3.
-
 2
 
 Privilegi e immunità del Consiglio d’Europa Sesto Protocollo addizionale
@@ -127,9 +130,11 @@ all’Accordo generale che ulteriormente lo firma senza riserva di ratifica, acc
 Art. 9
 1. Ogni Stato può, al momento della firma senza riserva di ratifica, della ratifica o in
 ogni altro ulteriore momento, dichiarare, mediante notifica indirizzata al Segretario
-generale del Consiglio d’Europa, che il presente Protocollo si applica a tutti i territori o a uno qualsiasi dei territori di cui esso cura le relazioni internazionali e ai
-quali la Convenzione e i Protocolli si applicano.
-2. Il Protocollo si applica al territorio o ai territori designati nella notifica a decorrere dal trentesimo giorno successivo alla data in cui il Segretario generale del Consiglio d’Europa ha ricevuto detta notifica.
+generale del Consiglio d’Europa, che il presente Protocollo si applica a tutti i territori o a uno qualsiasi dei territori di cui esso cura le relazioni internazionali e ai quali
+la Convenzione e i Protocolli si applicano.
+2. Il Protocollo si applica al territorio o ai territori designati nella notifica a decorrere
+dal trentesimo giorno successivo alla data in cui il Segretario generale del Consiglio
+d’Europa ha ricevuto detta notifica.
 3. Ogni dichiarazione resa ai sensi del paragrafo 1 può essere ritirata o modificata
 per quanto concerne ogni territorio indicato nella stessa dichiarazione, mediante notifica indirizzata al Segretario generale. Il ritiro o la modifica ha effetto il primo
 
@@ -139,7 +144,8 @@ per quanto concerne ogni territorio indicato nella stessa dichiarazione, mediant
 
 Organizzazioni internazionali
 
-giorno del mese successivo allo scadere di un periodo di un mese dopo la data di ricezione della notifica da parte del Segretario generale.
+giorno del mese successivo allo scadere di un periodo di un mese dopo la data di
+ricezione della notifica da parte del Segretario generale.
 Art. 10
 Il Segretario generale del Consiglio d’Europa notifica agli Stati membri del Consiglio d’Europa:
 a.
@@ -167,17 +173,18 @@ certificata conforme a ciascuno degli Stati membri del Consiglio d’Europa.
 
 4
 
-0.192.110.36
-
 Privilegi e immunità del Consiglio d’Europa Sesto Protocollo addizionale
 
-Campo d’applicazione del sesto protocollo addizionale il
-28 luglio 2003
+0.192.110.36
+
+Campo d'applicazione il 21 aprile 20069
 Stati partecipanti
 
 Ratifica
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
+
+Entrata in vigore
 
 Albania
 Andorra
@@ -203,182 +210,147 @@ Lituania
 Lussemburgo
 Macedonia
 Malta
-Marocco
 Moldova*
+Monaco
 Norvegia
-Paesi Bassi
+Paesi Bassi*
 Antille olandesi
 Aruba
 Polonia
-Regno Unito*
+Regno Unito
+Isola di Man*
 Repubblica Ceca
 Romania
 Russia
+Serbia e Montenegro
 Slovacchia
-Slovenia
-Spagna
-Svezia
 
 4 giugno
-24 novembre
+1998 F
+24 novembre 1998
 18 giugno
+2002
 15 luglio
+1998
 29 giugno
+2000
 31 maggio
+2001
 9 febbraio
+2000
 11 ottobre
+1997
 28 agosto
-16 dicembre
+1998
+16 dicembre 1998
 19 giugno
-17 novembre
+1998
+17 novembre 1998
 20 giugno
+2000
 2 ottobre
+2001
 19 marzo 2001
 28 ottobre
+1998
 5 giugno
-3 novembre
+1998
+3 novembre 1997
 15 gennaio
+1998 F
 24 giugno
+1998
 22 giugno
+1999
 5 agosto
-29 novembre
+1998
+29 novembre 2002
 3 luglio
-12 ottobre
+2002
 27 giugno
+2001
+30 novembre 2005
 22 maggio
+1998
 21 gennaio
+1997
 21 gennaio
+1997
 21 gennaio
+1997
 24 gennaio
-9 novembre
+2003
+9 novembre 2001
+2 ottobre
+2003
 24 giugno
+1998
 9 aprile
+1999
 10 maggio
-24 novembre
-29 novembre
-21 gennaio
-2 luglio
+2001
+26 aprile
+2005
+24 novembre 1999
 
-Entrata in vigore
-
-1998 F
-1998
-2002
-1998
-2000
-2001
-2000
-1997
-1998
-1998
-1998
-1998
-2000
-2001
-1998
-1998
-1997
-1998 F
-1998
-1999
-1998
-2002
-2002
-1999
-2001
-1998
-1997
-1997
-1997
-2003
-2001
-1998
-1999
-2001
-1999
-2001
-1999
-1998
-
-1° novembre
-25 dicembre
+1° novembre 1998
+25 dicembre 1998
 19 luglio
-1° novembre
+2002
+1° novembre 1998
 30 luglio
+2000
 1° luglio
+2001
 10 marzo
-1° novembre
-1° novembre
+2000
+1° novembre 1998
+1° novembre 1998
 17 gennaio
-1° novembre
-18 dicembre
+1999
+1° novembre 1998
+18 dicembre 1998
 21 luglio
-3 novembre
+2000
+3 novembre 2001
 20 aprile
-1° novembre
-1° dicembre
-1° novembre
-1° novembre
-1° dicembre
+2001
+1° novembre 1998
+1° dicembre 1999
+1° novembre 1998
+1° novembre 1998
+1° dicembre 1999
 1° ottobre
-1° novembre
-30 dicembre
+1999
+1° novembre 1998
+30 dicembre 2002
 4 agosto
-1° dicembre
+2002
 28 luglio
-1° dicembre
-1° novembre
-1° novembre
-1° novembre
+2001
+31 dicembre 2005
+1° dicembre 1999
+1° novembre 1998
+1° novembre 1998
+1° novembre 1998
 25 febbraio
-10 dicembre
-1° novembre
-10 maggio
-11 giugno
-25 dicembre
-30 dicembre
-22 febbraio
-1° novembre
-
-1998
-1998
-2002
-1998
-2000
-2001
-2000
-1998
-1998
-1999
-1998
-1998
-2000
-2001
-2001
-1998
-1999
-1998
-1998
-1999
-1999
-1998
-2002
-2002
-1999
-2001
-1999
-1998
-1998
-1998
 2003
-2001
-1998
+10 dicembre 2001
+1° novembre 2003
+1° novembre 1998
+10 maggio
 1999
+11 giugno
 2001
-1999
-2001
-1999
-1998
+27 maggio
+2005
+25 dicembre 1999
+
+9
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 5
 
 0.192.110.36
@@ -388,44 +360,52 @@ Organizzazioni internazionali
 Stati partecipanti
 
 Ratifica
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Slovenia
+Spagna
+Svezia
 Svizzera
+Turchia
+Ucraina
 Ungheria
 
+29 novembre
+21 gennaio
+2 luglio
 14 maggio
+17 settembre
+17 settembre
 1° aprile
 
 *
 
+6
+
 Entrata in vigore
 
-1998
-1998
-
-1° dicembre
-1° novembre
-
+2001
 1999
 1998
+1998
+2003
+2003
+1998
 
-Riserva e dichiarazioni vedi qui appresso
+30 dicembre 2001
+22 febbraio
+1999
+1° novembre 1998
+1° dicembre 1999
+18 ottobre
+2003
+18 ottobre
+2003
+1° novembre 1998
 
-Dichiarazioni
-Francia
-La Repubblica francese dichiara di interpretare, conformemente alla propria prassi
-usuale in materia di esenzioni fiscali e doganali accordate ai rappresentanti diplomatici, l’articolo 1 in fine del Protocollo, come non applicabile ai propri cittadini né
-ai «dimoranti permanenti» sul proprio territorio in quanto accorda dette esenzioni
-considerando i giudici al pari dei rappresentanti diplomatici.
-Moldova
-La Repubblica di Moldova dichiara che il Sesto Protocollo non sarà applicato al
-territorio de facto controllato dalle autorità dell’autoproclamata Repubblica di
-Transnistria, fino alla soluzione definitiva del conflitto in tale regione.
-
-Riserva
-Regno Unito
-Fintanto che non sarà stata adottata la legislazione necessaria, il Regno Unito si riserva il diritto di non applicare l’articolo 1 del Sesto Protocollo ai coniugi e ai figli
-minori dei giudici.
-
-6
+Riserve e dichiarazioni.
+Le riserve e dichiarazione non sono pubblicate nella RU. I testi francese e inglese si
+possono consultare sul sito internet del Consiglio d’Europa: http://conventions.coe.int od
+ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
