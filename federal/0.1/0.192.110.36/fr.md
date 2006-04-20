@@ -4,8 +4,8 @@ sr: "0.192.110.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/248"
 title: "Sixième prot. add. du 5 mars 1996 à l'Accord général sur les privilèges et immunités du Conseil de l'Europe"
 lang: "fr"
-version: "2003-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20030728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-248-20030728-fr-pdf-a.pdf"
+version: "2006-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/248/20060421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-248-20060421-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conclu à Strasbourg le 5 mars 1996
 Signé par la Suisse le 27 août 19981
 Entrée en vigueur pour la Suisse le 1er novembre 1998
 
-(Etat le 5 août 2003)
+(Etat le 30 mai 2006)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 Vu la Convention de sauvegarde des droits de l’homme et des libertés fondamentales2, signée à Rome le 4 novembre 1950 (ci-après dénommée «la Convention»);
@@ -35,7 +35,6 @@ Deuxième5, Quatrième6 et Cinquième7 Protocoles;
 Considérant qu’un nouveau Protocole à l’Accord général est opportun pour accorder
 des privilèges et immunités aux juges de la Cour;
 Sont convenus de ce qui suit:
-
 Art. 1
 Outre les privilèges et immunités prévus à l’art. 18 de l’Accord général, les juges,
 tant en ce qui les concerne qu’en ce qui concerne leurs conjoints et enfants mineurs,
@@ -174,7 +173,13 @@ Fait à Strasbourg, le 5 mars 1996, en français et en anglais, les deux textes 
 l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
 (Suivent les signatures)
 
-Champ d’application du Protocole additionnel le 28 juillet 2003
+4
+
+Privilèges et immunités du Conseil de l'Europe - Sixième prot. add.
+
+0.192.110.36
+
+Champ d’application le 21 avril 20068
 Etats parties
 
 Ratification
@@ -190,59 +195,6 @@ Belgique
 Bulgarie
 Chypre
 Croatie
-
-4 juin
-2 octobre
-24 novembre
-18 juin
-15 juillet
-29 juin
-31 mai
-9 février
-11 octobre
-
-4
-
-Entrée en vigueur
-
-1998 Si
-2001
-1998
-2002
-1998
-2000
-2001
-2000
-1997
-
-1er novembre
-3 novembre
-25 décembre
-19 juillet
-1er novembre
-30 juillet
-1er juillet
-10 mars
-1er novembre
-
-1998
-2001
-1998
-2002
-1998
-2000
-2001
-2000
-1998
-
-Privilèges et immunités du Conseil de l'Europe - Sixième prot. add.
-
-Etats parties
-
-Ratification
-Signature sans réserve
-de ratification (Si)
-
 Danemark
 Espagne
 Estonie
@@ -260,22 +212,29 @@ Lituanie
 Luxembourg
 Macédoine
 Malte
-Maroc
 Moldova*
+Monaco
 Norvège
-Pays-Bas
+Pays-Bas*
 Antilles néerlandaises
 Aruba
 Pologne
 République tchèque
 Roumanie
-Royaume-Uni*
+Royaume-Uni
+Ile de Man*
 Russie
-Slovaquie
-Slovénie
-Suède
-Suisse
+Serbie-et-Monténégro
 
+4 juin
+2 octobre
+24 novembre
+18 juin
+15 juillet
+29 juin
+31 mai
+9 février
+11 octobre
 28 août
 21 janvier
 16 décembre
@@ -293,8 +252,8 @@ Suisse
 5 août
 29 novembre
 3 juillet
-12 octobre
 27 juin
+30 novembre
 22 mai
 21 janvier
 21 janvier
@@ -303,18 +262,23 @@ Suisse
 24 juin
 9 avril
 9 novembre
+2 octobre
 10 mai
-24 novembre
-29 novembre
-2 juillet
-14 mai
+26 avril
 
-*
-
-0.192.110.36
+8
 
 Entrée en vigueur
 
+1998 Si
+2001
+1998
+2002
+1998
+2000
+2001
+2000
+1997
 1998
 1999
 1998
@@ -332,8 +296,8 @@ Entrée en vigueur
 1998
 2002
 2002
-1999
 2001
+2005
 1998
 1997
 1997
@@ -342,12 +306,19 @@ Entrée en vigueur
 1998
 1999
 2001
+2003
 2001
-1999
-2001
-1998
-1998
+2005
 
+1er novembre
+3 novembre
+25 décembre
+19 juillet
+1er novembre
+30 juillet
+1er juillet
+10 mars
+1er novembre
 1er novembre
 22 février
 17 janvier
@@ -365,8 +336,8 @@ Entrée en vigueur
 1er novembre
 30 décembre
 4 août
-1er décembre
 28 juillet
+31 décembre
 1er décembre
 1er novembre
 1er novembre
@@ -375,12 +346,19 @@ Entrée en vigueur
 1er novembre
 10 mai
 10 décembre
-11 juin
-25 décembre
-30 décembre
 1er novembre
-1er décembre
+11 juin
+27 mai
 
+1998
+2001
+1998
+2002
+1998
+2000
+2001
+2000
+1998
 1998
 1999
 1999
@@ -398,8 +376,8 @@ Entrée en vigueur
 1998
 2002
 2002
-1999
 2001
+2005
 1999
 1998
 1998
@@ -408,13 +386,12 @@ Entrée en vigueur
 1998
 1999
 2001
+2003
 2001
-1999
-2001
-1998
-1999
+2005
 
-Réserve et déclarations, voir ci-après.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 5
 
@@ -422,17 +399,55 @@ Réserve et déclarations, voir ci-après.
 
 Organisations internationales
 
-Réserve et déclarations
-France
-La République française déclare qu’elle interprète, conformément à sa pratique habituelle s’agissant des exemptions fiscales et douanières accordées aux envoyés diplomatiques, l’art. 1 in fine du Protocole, en tant qu’il accorde de telles exemptions
-par assimilation des juges à des envoyés diplomatiques, comme ne s’appliquant ni à
-ses ressortissants ni aux «résidents permanents» sur son territoire.
-Moldova
-La République de Moldova déclare que le Sixième Protocole ne sera pas appliqué
-sur le territoire effectivement contrôlé par les autorités de la République autoproclamée transniestrienne jusqu’au règlement final du conflit dans cette région.
-Royaume-Uni
-Tant que la législation nécessaire n’aura pas été décrétée, le Royaume-Uni se réserve
-le droit de ne pas appliquer l’art. 1 du Sixième Protocole en ce qui concerne les
-épouses et les enfants mineurs des juges.
+Etats parties
+
+Ratification
+Signature sans réserve
+de ratification (Si)
+
+Slovaquie
+Slovénie
+Suède
+Suisse
+Turquie
+Ukraine
+
+24 novembre
+29 novembre
+2 juillet
+14 mai
+17 septembre
+17 septembre
+
+*
 
 6
+
+Entrée en vigueur
+
+1999
+2001
+1998
+1998
+2003
+2003
+
+25 décembre
+30 décembre
+1er novembre
+1er décembre
+18 octobre
+18 octobre
+
+1999
+2001
+1998
+1999
+2003
+2003
+
+Réserves et déclarations
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe :
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
