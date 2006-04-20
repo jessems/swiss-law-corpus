@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocole n<sup>o</sup> 13 du 3 mai 2002 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, relatif à l'abolition de la peine de mort en toutes circonstances"
 lang: "fr"
-version: "2005-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20050412/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20050412-fr-pdf-a.pdf"
+version: "2006-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20060421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20060421-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclu à Vilnius le 3 mai 2002
 Instrument de ratification déposé par la Suisse le 3 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2003
 
-(Etat le 3 mai 2005)
+(Etat le 30 mai 2006)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 convaincus que le droit de toute personne à la vie est une valeur fondamentale dans
@@ -148,7 +148,7 @@ l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera co
 
 Droits de l'homme et libertés fondamentales
 
-Champ d’application le 12 avril 2005
+Champ d’application le 21 avril 20063
 Etats parties
 
 Ratification
@@ -173,18 +173,25 @@ Irlande
 Islande
 Liechtenstein
 Lituanie
+Luxembourg
 Macédoine
 Malte
+Monaco
+Norvège
+Pays-Bas
+Antilles néerlandaises
+Aruba
 Portugal
 République tchèque
 Roumanie
-Royaume-Uni* a
+Royaume-Uni
+Akrotiri et Dhekelia
+Guernesey
+Ile de Man
+Jersey
 Saint-Marin
 Serbie-et-Monténégro
-Slovénie
-Suède
-Suisse
-Ukraine
+Slovaquie
 
 11 octobre
 26 mars
@@ -206,22 +213,27 @@ Ukraine
 10 novembre
 5 décembre
 29 janvier
+21 mars
 13 juillet
 3 mai
+30 novembre
+16 août
+10 février
+10 février
+10 février
 3 octobre
 2 juillet
 7 avril
 10 octobre
+1er avril
+16 avril
+16 avril
+16 avril
 25 avril
 3 mars
-4 décembre
-22 avril
-3 mai
-11 mars
+18 août
 
-*
-
-a
+3
 
 4
 
@@ -247,18 +259,25 @@ Entrée en vigueur
 2004
 2002
 2004
+2006
 2004
 2002
+2005
+2005
+2006
+2006
+2006
 2003
 2004
 2003
 2003
-2003
+2004
+2004
+2004
 2004
 2003
-2003
-2002
-2003
+2004
+2005
 
 1er février
 1er juillet
@@ -280,18 +299,25 @@ Entrée en vigueur
 1er mars
 1er juillet
 1er mai
+1er juillet
 1er novembre
 1er juillet
+1er mars
+1er décembre
+1er juin
+1er juin
+1er juin
 1er février
 1er novembre
 1er août
 1er février
 1er août
-1er juillet
-1er avril
+1er août
+1er août
+1er août
 1er août
 1er juillet
-1er juillet
+1er décembre
 
 2005
 2003
@@ -313,17 +339,69 @@ Entrée en vigueur
 2005
 2003
 2004
+2006
+2004
+2003
+2006
+2005
+2006
+2006
+2006
+2004
 2004
 2003
 2004
 2004
-2003
+2004
+2004
 2004
 2003
 2004
+2005
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
+0.101.093
+
+Abolition de la peine de mort en toutes circonstances - prot. no 13
+
+Etats parties
+
+Ratification
+
+Slovénie
+Suède
+Suisse
+Turquie
+Ukraine
+
+4 décembre
+22 avril
+3 mai
+20 février
+11 mars
+
+*
+
+Entrée en vigueur
+
+2003
+2003
+2002
+2006
+2003
+
+1er avril
+1er août
+1er juillet
+1er juin
+1er juillet
+
 2004
 2003
 2003
+2006
 2003
 
 Réserves et déclarations.
@@ -331,5 +409,11 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
-Le Protocole s'applique à la zone métropolitaine de la Grande-Bretagne et d'Irlande
-du Nord.
+
+5
+
+0.101.093
+
+6
+
+Droits de l'homme et libertés fondamentales
