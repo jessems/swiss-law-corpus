@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protokoll Nr. 13 vom 3. Mai 2002 zur Konvention zum Schutz der Menschenrechte und Grundfreiheiten über die vollständige Abschaffung der Todesstrafe"
 lang: "de"
-version: "2005-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20050412/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20050412-de-pdf-a.pdf"
+version: "2006-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20060421/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20060421-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Wilna am 3. Mai 2002
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 2002
 In Kraft getreten für die Schweiz am 1. Juli 2003
 
-(Stand am 3. Mai 2005)
+(Stand am 30. Mai 2006)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 in der Überzeugung, dass in einer demokratischen Gesellschaft das Recht jedes
@@ -148,12 +148,12 @@ Mitgliedstaaten des Europarats beglaubigte Abschriften.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 12. April 2005
+Geltungsbereich am 21. April 20064
 Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
 Andorra
 Belgien
@@ -172,8 +172,14 @@ Island
 Kroatien
 Liechtenstein
 Litauen
+Luxemburg
 Malta
 Mazedonien
+Monaco
+Niederlande
+Aruba
+Niederländische Antillen
+Norwegen
 Österreich
 Portugal
 Rumänien
@@ -181,12 +187,14 @@ San Marino
 Schweden
 Schweiz
 Serbien und Montenegro
+Slowakei
 Slowenien
 Tschechische Republik
+Türkei
 Ukraine
 Ungarn
-Vereinigtes Königreich* a
-Zypern
+Vereinigtes Königreich
+Akrotiri und Dhekelia
 
 26. März
 2003
@@ -200,7 +208,8 @@ Zypern
 1. November 2003
 1. Mai
 2004
-11. Oktober 2004
+11. Oktober
+2004
 25. Februar
 2004
 29. November 2004
@@ -216,10 +225,21 @@ Zypern
 5. Dezember 2002
 29. Januar
 2004
+21. März
+2006
 3. Mai
 2002
 13. Juli
 2004
+30. November 2005
+10. Februar
+2006
+10. Februar
+2006
+10. Februar
+2006
+16. August
+2005
 12. Januar
 2004
 3. Oktober
@@ -234,17 +254,21 @@ Zypern
 2002
 3. März
 2004
+18. August
+2005
 4. Dezember 2003
 2. Juli
 2004
+20. Februar
+2006
 11. März
 2003
 16. Juli
 2003
 10. Oktober
 2003
-12. März
-2003
+1. April
+2004
 
 1. Juli
 2003
@@ -277,8 +301,19 @@ Zypern
 1. Mai
 2004
 1. Juli
+2006
+1. Juli
 2003
 1. November 2004
+1. März
+2006
+1. Juni
+2006
+1. Juni
+2006
+1. Juni
+2006
+1. Dezember 2005
 1. Mai
 2004
 1. Februar
@@ -293,26 +328,74 @@ Zypern
 2003
 1. Juli
 2004
+1. Dezember 2005
 1. April
 2004
 1. November 2004
+1. Juni
+2006
 1. Juli
 2003
 1. November 2003
 1. Februar
 2004
-1. Juli
-2003
+1. August
+2004
+
+4
+
+4
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
+0.101.093
+
+Vollständige Abschaffung der Todesstrafe – Protokoll Nr. 13
+
+Vertragsstaaten
+
+Ratifikation
+
+Guernsey
+Insel Man
+Jersey
+Zypern
+
+16. April
+16. April
+16. April
+12. März
 
 *
 
-a
+Inkrafttreten
 
-4
+2004
+2004
+2004
+2003
+
+1. August
+1. August
+1. August
+1. Juli
+
+2004
+2004
+2004
+2003
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite des Europarates:
 http://conventions.coe.int/treaty/FR/cadreprincipal eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Protokoll gilt für das Kerngebiet des Vereinigten Königreichs und Nordirlands.
+
+5
+
+0.101.093
+
+6
+
+Menschenrechte und Grundfreiheiten
