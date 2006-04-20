@@ -4,8 +4,8 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Convenzione internazionale del 26 ottobre 1961 sulla protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione"
 lang: "it"
-version: "2003-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20031128/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20031128-it-pdf-a.pdf"
+version: "2006-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20060421/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20060421-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Appprovata dall’Assemblea federale il 4 giugno 19922
 Strumento di adesione depositato dalla Svizzera il 24 giugno 1993
 Entrata in vigore per la Svizzera il 24 settembre 1993
 
-(Stato 1° giugno 2004)
+(Stato 30 maggio 2006)
 
 Gli Stati contraenti,
 animati dal desiderio di proteggere i diritti degli artisti interpreti o esecutori, dei
@@ -480,12 +480,10 @@ conferenza allo scopo di revisionare la convenzione. Il Segretario notificherà 
 richiesta a tutti gli Stati contraenti. Se, entro il termine di sei mesi dalla data della
 notifica indirizzata dal Segretario generale dell’Organizzazione delle Nazioni Unite,
 almeno la metà degli Stati contraenti esprimerà il proprio assenso alla richiesta
-stessa, il Segretario generale ne informerà il Direttore generale dell’Ufficio
-internazionale dei lavoro, il Direttore generale dell’Organizzazione delle Nazioni
-Unite per l’educazione, la scienza e la cultura e il Direttore dell’Ufficio dell’Unione
-internazionale per la protezione delle opere letterarie ed artistiche, i quali
-convocheranno una conferenza di revisione in collaborazione con il Comitato
-intergovernativo previsto all’articolo 32.
+stessa, il Segretario generale ne informerà il Direttore generale dell’Ufficio internazionale dei lavoro, il Direttore generale dell’Organizzazione delle Nazioni Unite per
+l’educazione, la scienza e la cultura e il Direttore dell’Ufficio dell’Unione internazionale per la protezione delle opere letterarie ed artistiche, i quali convocheranno
+una conferenza di revisione in collaborazione con il Comitato intergovernativo
+previsto all’articolo 32.
 2. Ogni revisione della presente convenzione dovrà essere adottata con la maggioranza dei due terzi degli Stati presenti alla Conferenza di revisione a condizione che
 tale maggioranza comprenda i due terzi degli Stati che, alla data della Conferenza di
 revisione, fanno parte della convenzione.
@@ -618,7 +616,7 @@ opere letterarie ed artistiche.
 Protezione degli artisti interpreti o esecutori, dei produttori
 di fonogrammi e degli organismi di radiodiffusione
 
-Campo d'applicazione della Convenzione il 28 novembre 2003
+Campo d'applicazione il 21 aprile 20069
 Stati partecipanti
 
 Ratifica
@@ -627,10 +625,13 @@ Dichiarazione di
 successione (S)
 
 Albania
+Andorra
 Argentina
 Armenia
 Australia*
 Austria*
+Azerbaigian
+Bahrein
 Barbados
 Belarus*
 Belgio*
@@ -645,31 +646,31 @@ Colombia
 Congo (Brazzaville)*
 Costa Rica
 Croazia*
-Danimarca
+Danimarca*
 Dominica
 Ecuador
 El Salvador
-Estonia
+Emirati Arabi Uniti
+Estonia*
 Figi*
 Filippine
 Finlandia*
 Francia*
+Georgia
 Germania*
 Giamaica
 Giappone*
 Grecia
 Guatemala
-Honduras
-Irlanda*
-Islanda*
-Israele*
-Italia*
 
 1° giugno
+25 febbraio
 2 dicembre
 31 ottobre
 30 giugno
 9 marzo
+8 luglio
+18 ottobre
 18 giugno
 27 febbraio
 2 luglio
@@ -688,29 +689,31 @@ Italia*
 9 agosto
 19 dicembre
 29 marzo
+14 ottobre
 28 gennaio
 11 gennaio
 25 giugno
 21 luglio
 3 aprile
+14 maggio
 21 luglio
 27 ottobre
 26 luglio
 6 ottobre
 14 ottobre
-16 novembre
-19 giugno
-15 marzo
-30 settembre
-8 gennaio
+
+9
 
 Entrata in vigore
 
 2000 A
+2004 A
 1991
 2002 A
 1992 A
 1973
+2005 A
+2005 A
 1983 A
 2003 A
 1999
@@ -729,27 +732,27 @@ Entrata in vigore
 1999 A
 1963
 1979 A
+2004 A
 2000 A
 1972 A
 1984 A
 1983
 1987
+2004 A
 1966
 1993 A
 1989 A
 1992 A
 1976 A
-1989 A
-1979
-1994
-2002
-1975
 
 1° settembre
+25 maggio
 2 marzo
 31 gennaio
 30 settembre
 9 giugno
+8 ottobre
+18 gennaio
 18 settembre
 27 maggio
 2 ottobre
@@ -768,27 +771,27 @@ Entrata in vigore
 9 novembre
 18 maggio
 29 giugno
+14 gennaio
 28 aprile
 11 aprile
 25 settembre
 21 ottobre
 3 luglio
+14 agosto
 21 ottobre
 27 gennaio
 26 ottobre
 6 gennaio
 14 gennaio
-16 febbraio
-19 settembre
-15 giugno
-30 dicembre
-8 aprile
 
 2000
+2004
 1992
 2003
 1992
 1973
+2005
+2006
 1983
 2003
 1999
@@ -807,21 +810,21 @@ Entrata in vigore
 1999
 1964
 1979
+2005
 2000
 1972
 1984
 1983
 1987
+2004
 1966
 1994
 1989
 1993
 1977
-1990
-1979
-1994
-2002
-1975
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 13
 
@@ -836,10 +839,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Honduras
+Irlanda*
+Islanda*
+Israele*
+Italia*
 Kirghizistan
 Lesotho*
 Lettonia*
 Libano
+Liberia
 Liechtenstein*
 Lituania*
 Lussemburgo*
@@ -867,19 +876,24 @@ Romania*
 Russia*
 Saint Lucia*
 Serbia e Montenegro
+Siria
 Slovacchia*
 Slovenia*
 Spagna*
 Svezia*
 Svizzera*
 Togo
-Ucraina
-Ungheria
 
+16 novembre
+19 giugno
+15 marzo
+30 settembre
+8 gennaio
 13 maggio
 26 ottobre
 20 maggio
 12 maggio
+16 settembre
 12 luglio
 22 aprile
 25 novembre
@@ -907,23 +921,28 @@ Ungheria
 26 febbraio
 17 maggio
 10 marzo
+13 febbraio
 28 maggio
 9 luglio
 14 agosto
 13 luglio
 24 giugno
 10 marzo
-12 marzo
-10 novembre
 
 14
 
 Entrata in vigore
 
+1989 A
+1979
+1994
+2002
+1975
 2003 A
 1989 A
 1999 A
 1997
+2005 A
 1999 A
 1999 A
 1975 A
@@ -951,19 +970,24 @@ Entrata in vigore
 2003 A
 1996 A
 2003
+2006 A
 1993 S
 1996 A
 1991
 1962
 1993 A
 2003 A
-2002 A
-1994
 
+16 febbraio
+19 settembre
+15 giugno
+30 dicembre
+8 aprile
 13 agosto
 26 gennaio
 20 agosto
 12 agosto
+16 dicembre
 12 ottobre
 22 luglio
 25 febbraio
@@ -991,19 +1015,24 @@ Entrata in vigore
 26 maggio
 17 agosto
 10 giugno
+13 maggio
 1° gennaio
 9 ottobre
 14 novembre
 18 maggio
 24 settembre
 10 giugno
-12 giugno
-10 febbraio
 
+1990
+1979
+1994
+2002
+1975
 2003
 1990
 1999
 1997
+2005
 1999
 1999
 1976
@@ -1031,14 +1060,13 @@ Entrata in vigore
 2003
 1996
 2003
+2006
 1993
 1996
 1991
 1964
 1993
 2003
-2002
-1995
 
 0.231.171
 
@@ -1052,9 +1080,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turchia
+Ucraina
+Ungheria
 Uruguay
 Venezuela
 
+8 gennaio
+12 marzo
+10 novembre
 4 aprile
 30 ottobre
 
@@ -1062,20 +1096,30 @@ Venezuela
 
 Entrata in vigore
 
+2004 A
+2002 A
+1994
 1977 A
 1995 A
 
+8 aprile
+12 giugno
+10 febbraio
 4 luglio
 30 gennaio
 
+2004
+2002
+1995
 1977
 1996
 
-Riserve e dichiarazioni, vedi qui appresso
-Le riserve e dichiarazioni, ad eccezione della dichiarazione della Svizzera, non sono
-pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet
-dell’Organizzazione mondiale della proprietà intellettuale: www.ompi.org/treaties/indexfr.html oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP),
-Sezione Trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni, vedi qui appresso.
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
+nella RU. I testi francese e inglese si possono consultare sul sito internet
+dell’Organizzazione mondiale della proprietà intellettuale: http://www.wipo.int/treaties/fr/
+od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
 
 Dichiarazione
 Svizzera
