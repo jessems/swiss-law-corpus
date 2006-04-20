@@ -4,8 +4,8 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Convention internationale du 26 octobre 1961 sur la protection des artistes interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion"
 lang: "fr"
-version: "2003-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20031128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20031128-fr-pdf-a.pdf"
+version: "2006-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20060421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20060421-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 4 juin 19921
 Instrument d’adhésion déposé par la Suisse le 24 juin 1993
 Entrée en vigueur pour la Suisse le 24 septembre 1993
 
-(Etat le 1er juin 2004)
+(Etat le 30 mai 2006)
 
 Les Etats contractants,
 animés du désir de protéger les droits des artistes interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion,
@@ -590,7 +590,7 @@ l’Organisation des Nations Unies pour l’éducation, la science et la culture
 et artistiques.
 (Suivent les signatures)
 
-Champ d’application de la convention le 28 novembre 2003
+Champ d’application le 21 avril 20068
 Etats parties
 
 Ratification
@@ -600,35 +600,31 @@ succession (S)
 
 Albanie
 Allemagne*
+Andorre
 Argentine
 Arménie
 Australie*
 Autriche*
+Azerbaïdjan
+Bahreïn
 Barbade
 Bélarus*
 Belgique*
-Bolivie
-Brésil
-Bulgarie*
-Burkina Faso
-Canada*
-Cap-Vert
 
 1er juin
 21 juillet
+25 février
 2 décembre
 31 octobre
 30 juin
 9 mars
+8 juillet
+18 octobre
 18 juin
 27 février
 2 juillet
-24 août
-29 juin
-31 mai
-14 octobre
-4 mars
-3 avril
+
+8
 
 12
 
@@ -636,51 +632,45 @@ Entrée en vigueur
 
 2000 A
 1966
+2004 A
 1991
 2002 A
 1992 A
 1973
+2005 A
+2005 A
 1983 A
 2003 A
 1999
-1993 A
-1965
-1995 A
-1987 A
-1998 A
-1997 A
 
 1er septembre
 21 octobre
+25 mai
 2 mars
 31 janvier
 30 septembre
 9 juin
+8 octobre
+18 janvier
 18 septembre
 27 mai
 2 octobre
-24 novembre
-29 septembre
-31 août
-14 janvier
-4 juin
-3 juillet
+
+Une version du champ d’application mise à jour est publiée sur le site web
+du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 2000
 1966
+2004
 1992
 2003
 1992
 1973
+2005
+2006
 1983
 2003
 1999
-1993
-1965
-1995
-1988
-1998
-1997
 
 0.231.171
 
@@ -694,6 +684,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Bolivie
+Brésil
+Bulgarie*
+Burkina Faso
+Canada*
+Cap-Vert
 Chili
 Colombie
 Congo (Brazzaville)*
@@ -702,12 +698,14 @@ Croatie*
 Danemark*
 Dominique
 El Salvador
+Emirats arabes unis
 Equateur
 Espagne*
-Estonie
+Estonie*
 Fidji*
 Finlande*
 France*
+Géorgie
 Grèce
 Guatemala
 Honduras
@@ -722,22 +720,20 @@ Kirghizistan
 Lesotho*
 Lettonie*
 Liban
+Libéria
 Liechtenstein*
 Lituanie*
 Luxembourg*
 Macédoine*
 Mexique
 Moldova*
-Monaco*
-Nicaragua
-Niger*
-Nigéria*
-Norvège*
-Panama
-Paraguay
-Pays-Bas*
-Pérou
 
+24 août
+29 juin
+31 mai
+14 octobre
+4 mars
+3 avril
 5 juin
 17 juin
 29 juin
@@ -746,12 +742,14 @@ Pérou
 23 juin
 9 août
 29 mars
+14 octobre
 19 décembre
 14 août
 28 janvier
 11 janvier
 21 juillet
 3 avril
+14 mai
 6 octobre
 14 octobre
 16 novembre
@@ -766,24 +764,22 @@ Pérou
 26 octobre
 20 mai
 12 mai
+16 septembre
 12 juillet
 22 avril
 25 novembre
 2 décembre
 17 février
 5 septembre
-6 septembre
-10 mai
-5 avril
-29 juillet
-10 avril
-2 juin
-26 novembre
-7 juillet
-7 mai
 
 Entrée en vigueur
 
+1993 A
+1965
+1995 A
+1987 A
+1998 A
+1997 A
 1974
 1976 A
 1962 A
@@ -792,12 +788,14 @@ Entrée en vigueur
 1965
 1999 A
 1979 A
+2004 A
 1963
 1991
 2000 A
 1972 A
 1983
 1987
+2004 A
 1992 A
 1976 A
 1989 A
@@ -812,22 +810,20 @@ Entrée en vigueur
 1989 A
 1999 A
 1997
+2005 A
 1999 A
 1999 A
 1975 A
 1997 A
 1964
 1995 A
-1985
-2000 A
-1963 A
-1993 A
-1978 A
-1983 A
-1969
-1993 A
-1985 A
 
+24 novembre
+29 septembre
+31 août
+14 janvier
+4 juin
+3 juillet
 5 septembre
 17 septembre
 18 mai
@@ -836,12 +832,14 @@ Entrée en vigueur
 23 septembre
 9 novembre
 29 juin
+14 janvier
 18 mai
 14 novembre
 28 avril
 11 avril
 21 octobre
 3 juillet
+14 août
 6 janvier
 14 janvier
 16 février
@@ -856,22 +854,20 @@ Entrée en vigueur
 26 janvier
 20 août
 12 août
+16 décembre
 12 octobre
 22 juillet
 25 février
 2 mars
 18 mai
 5 décembre
-6 décembre
-10 août
-18 mai
-29 octobre
-10 juillet
-2 septembre
-26 février
-7 octobre
-7 août
 
+1993
+1965
+1995
+1988
+1998
+1997
 1974
 1976
 1964
@@ -880,12 +876,14 @@ Entrée en vigueur
 1965
 1999
 1979
+2005
 1964
 1991
 2000
 1972
 1983
 1987
+2004
 1993
 1977
 1990
@@ -900,21 +898,13 @@ Entrée en vigueur
 1990
 1999
 1997
+2005
 1999
 1999
 1976
 1998
 1964
 1995
-1985
-2000
-1964
-1993
-1978
-1983
-1970
-1993
-1985
 13
 
 0.231.171
@@ -928,28 +918,48 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Monaco*
+Nicaragua
+Niger*
+Nigéria*
+Norvège*
+Panama
+Paraguay
+Pays-Bas*
+Pérou
 Philippines
 Pologne*
 Portugal
 République dominicaine
-République tchèque
+République tchèque*
 Roumanie*
 Royaume-Uni*
-Bermudes
-Gibraltar
+Bermudes*
+Gibraltar*
 Ile de Man
 Russie*
 Sainte-Lucie*
 Serbie-et-Monténégro
 Slovaquie*
 Slovénie*
-Suède
+Suède*
 Suisse*
+Syrie
 Togo
+Turquie
 Ukraine
 Uruguay
 Venezuela
 
+6 septembre
+10 mai
+5 avril
+29 juillet
+10 avril
+2 juin
+26 novembre
+7 juillet
+7 mai
 25 juin
 13 mars
 17 avril
@@ -957,6 +967,15 @@ Venezuela
 30 septembre
 22 juillet
 
+1985
+2000 A
+1963 A
+1993 A
+1978 A
+1983 A
+1969
+1993 A
+1985 A
 1984 A
 1997 A
 2002 A
@@ -964,6 +983,15 @@ Venezuela
 1993 S
 1998 A
 
+6 décembre
+10 août
+18 mai
+29 octobre
+10 juillet
+2 septembre
+26 février
+7 octobre
+7 août
 25 septembre
 13 juin
 17 juillet
@@ -971,6 +999,15 @@ Venezuela
 1er janvier
 22 octobre
 
+1985
+2000
+1964
+1993
+1978
+1983
+1970
+1993
+1985
 1984
 1997
 2002
@@ -988,7 +1025,9 @@ Venezuela
 9 juillet
 13 juillet
 24 juin
+13 février
 10 mars
+8 janvier
 12 mars
 4 avril
 30 octobre
@@ -1003,7 +1042,9 @@ Venezuela
 1996 A
 1962
 1993 A
+2006 A
 2003 A
+2004 A
 2002 A
 1977 A
 1995 A
@@ -1018,7 +1059,9 @@ Venezuela
 9 octobre
 18 mai
 24 septembre
+13 mai
 10 juin
+8 avril
 12 juin
 4 juillet
 30 janvier
@@ -1033,7 +1076,9 @@ Venezuela
 1996
 1964
 1993
+2006
 2003
+2004
 2002
 1977
 1996
@@ -1044,12 +1089,11 @@ Venezuela
 
 Entrée en vigueur
 
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l'exception de celles de la Suisse, ne sont pas publiées au
+Réserves et déclarations
+Les réserves et déclarations, à l’exception de celles des la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-de l’Organisation mondiale de la propriété intellectuelle:
-www.ompi.org/treaties/index-fr.html ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+de l’Organisation mondiale de la propriété intellectuelle : http://www.wipo.int/treaties/fr ou
+obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Protection des artistes interprètes ou exécutants, des producteurs
 de phonogrammes et des organismes de radiodiffusion

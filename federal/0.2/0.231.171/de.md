@@ -4,8 +4,8 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Internationales Abkommen vom 26. Oktober 1961 über den Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen"
 lang: "de"
-version: "2003-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20031128/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20031128-de-pdf-a.pdf"
+version: "2006-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20060421/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20060421-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Beitrittsurkunde hinterlegt am 24. Juni 1993
 In Kraft getreten für die Schweiz am 24. September 1993
 
-(Stand am 1. Juni 2004)
+(Stand am 30. Mai 2006)
 
 Die vertragsschliessenden Staaten,
 von dem Wunsche geleitet, die Rechte der ausübenden Künstler, der Hersteller von
@@ -457,7 +457,7 @@ Vereinten Nationen gerichtete Mitteilung die Einberufung einer Konferenz zur
 Revision dieses Abkommens beantragen. Der Generalsekretär teilt diesen Antrag
 allen vertragsschliessenden Staaten mit. Wenn innerhalb von sechs Monaten seit der
 Mitteilung des Generalsekretärs der Organisation der Vereinten Nationen mindestens die Hälfte der vertragsschliessenden Staaten ihm ihre Zustimmung zu diesem
-Antrag bekanntgegeben hat, unterrichtet der Generalsekretär den Generaldirektor
+Antrag bekannt gegeben hat, unterrichtet der Generalsekretär den Generaldirektor
 des Internationalen Arbeitsamtes, den Generaldirektor der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur und den Direktor des Büros
 des Internationalen Verbandes zum Schutze von Werken der Literatur und der
 Kunst, die in Zusammenarbeit mit dem in Artikel 32 vorgesehenen Ausschuss von
@@ -587,7 +587,7 @@ Internationalen Verbandes zum Schutze von Werken der Literatur und der Kunst.
 Schutz der ausübenden Künstler, der Hersteller von Tonträgern
 und der Sendeunternehmen
 
-Geltungsbereich des Abkommens am 28. November 2003
+Geltungsbereich am 21. April 20068
 Vertragsstaaten
 
 Ratifikation
@@ -595,9 +595,12 @@ Beitritt (B)
 Nachfolgeerklärung (N)
 
 Albanien
+Andorra
 Argentinien
 Armenien
+Aserbaidschan
 Australien*
+Bahrain
 Barbados
 Belarus*
 Belgien*
@@ -613,10 +616,11 @@ Dominica
 Dominikanische Republik
 Ecuador
 El Salvador
-Estland
+Estland*
 Fidschi*
 Finnland*
 Frankreich*
+Georgien
 Griechenland
 Guatemala
 Honduras
@@ -628,18 +632,14 @@ Jamaika
 Japan*
 Kanada*
 Kap Verde
-Kirgisistan
-Kolumbien
-Kongo (Brazzaville)*
-Kroatien*
-Lesotho*
-Lettland*
-Libanon
 
 1. Juni
+25. Februar
 2. Dezember
 31. Oktober
+8. Juli
 30. Juni
+18. Oktober
 18. Juni
 27. Februar
 2. Juli
@@ -659,6 +659,7 @@ Libanon
 11. Januar
 21. Juli
 3. April
+14. Mai
 6. Oktober
 14. Oktober
 16. November
@@ -670,20 +671,18 @@ Libanon
 26. Juli
 4. März
 3. April
-13. Mai
-17. Juni
-29. Juni
-20. Januar
-26. Oktober
-20. Mai
-12. Mai
+
+8
 
 In-Kraft-Treten
 
 2000 B
+2004 B
 1991
 2002 B
+2005 B
 1992 B
+2005 B
 1983 B
 2003 B
 1999
@@ -703,6 +702,7 @@ In-Kraft-Treten
 1972 B
 1983
 1987
+2004 B
 1992 B
 1976 B
 1989 B
@@ -714,18 +714,14 @@ In-Kraft-Treten
 1989 B
 1998 B
 1997 B
-2003 B
-1976 B
-1962 B
-2000 B
-1989 B
-1999 B
-1997
 
 1. September
+25. Mai
 2. März
 31. Januar
+8. Oktober
 30. September
+18. Januar
 18. September
 27. Mai
 2. Oktober
@@ -745,6 +741,7 @@ In-Kraft-Treten
 11. April
 21. Oktober
 3. Juli
+14. August
 6. Januar
 14. Januar
 16. Februar
@@ -756,18 +753,14 @@ In-Kraft-Treten
 26. Oktober
 4. Juni
 3. Juli
-13. August
-17. September
-18. Mai
-20. April
-26. Januar
-20. August
-12. August
 
 2000
+2004
 1992
 2003
+2005
 1992
+2006
 1983
 2003
 1999
@@ -787,6 +780,7 @@ In-Kraft-Treten
 1972
 1983
 1987
+2004
 1993
 1977
 1990
@@ -798,13 +792,10 @@ In-Kraft-Treten
 1989
 1998
 1997
-2003
-1976
-1964
-2000
-1990
-1999
-1997
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 13
 
 0.231.171
@@ -817,6 +808,14 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Kirgisistan
+Kolumbien
+Kongo (Brazzaville)*
+Kroatien*
+Lesotho*
+Lettland*
+Libanon
+Liberia
 Liechtenstein*
 Litauen*
 Luxemburg*
@@ -845,17 +844,23 @@ Serbien und Montenegro
 Slowakei*
 Slowenien*
 Spanien*
+Syrien
 Togo
 Tschechische Republik*
+Türkei
 Ukraine
 Ungarn
 Uruguay
 Venezuela
-Vereinigtes Königreich*
-Bermudas*
-Gibraltar*
-Insel Man
 
+13. Mai
+17. Juni
+29. Juni
+20. Januar
+26. Oktober
+20. Mai
+12. Mai
+16. September
 12. Juli
 22. April
 25. November
@@ -884,23 +889,27 @@ Insel Man
 28. Mai
 9. Juli
 14. August
+13. Februar
 10. März
 30. September
+8. Januar
 12. März
 10. November
 4. April
 30. Oktober
-30. Oktober
-10. März
-20. Dezember
-28. April
-
-*
 
 14
 
 In-Kraft-Treten
 
+2003 B
+1976 B
+1962 B
+2000 B
+1989 B
+1999 B
+1997
+2005 B
 1999 B
 1999 B
 1975 B
@@ -929,17 +938,23 @@ In-Kraft-Treten
 1993 N
 1996 B
 1991
+2006 B
 2003 B
 1993 N
+2004 B
 2002 B
 1994
 1977 B
 1995 B
-1963
-1970
-1966
-1999
 
+13. August
+17. September
+18. Mai
+20. April
+26. Januar
+20. August
+12. August
+16. Dezember
 12. Oktober
 22. Juli
 25. Februar
@@ -968,17 +983,23 @@ In-Kraft-Treten
 1. Januar
 9. Oktober
 14. November
+13. Mai
 10. Juni
 1. Januar
+8. April
 12. Juni
 10. Februar
 4. Juli
 30. Januar
-18. Mai
-10. Juni
-20. März
-28. Juli
 
+2003
+1976
+1964
+2000
+1990
+1999
+1997
+2005
 1999
 1999
 1976
@@ -1007,27 +1028,66 @@ In-Kraft-Treten
 1993
 1996
 1991
+2006
 2003
 1993
+2004
 2002
 1995
 1977
 1996
+
+0.231.171
+
+Schutz der ausübenden Künstler, der Hersteller von Tonträgern
+und der Sendeunternehmen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Vereinigte Arabische Emirate
+Vereinigtes Königreich*
+Bermudas*
+Gibraltar*
+Insel Man
+
+14. Oktober
+30. Oktober
+10. März
+20. Dezember
+28. April
+
+*
+
+In-Kraft-Treten
+
+2004 B
+1963
+1970
+1966
+1999
+
+14. Januar
+18. Mai
+10. Juni
+20. März
+28. Juli
+
+2005
 1964
 1970
 1967
 1999
 
 Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden, ausgenommen die Erklärungen der Schweiz, in
-der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der
-Internet-Seite der Weltorganisation für geistiges Eigentum: www.ompi.org/treaties/indexfr.html eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003
-Bern, bezogen werden.
-
-Schutz der ausübenden Künstler, der Hersteller von Tonträgern
-und der Sendeunternehmen
-
-0.231.171
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Weltorganisation für geistiges Eigentum : http://www.wipo.int/treaties/fr eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
 
 Erklärungen
 Schweiz
