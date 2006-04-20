@@ -4,8 +4,8 @@ sr: "0.101.093"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/396"
 title: "Protocollo n. 13 del 3 maggio 2002 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle liberta fondamentali, relativo all'abolizione della pena di morte in qualsiasi circostanza"
 lang: "it"
-version: "2005-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20050412/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20050412-it-pdf-a.pdf"
+version: "2006-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/396/20060421/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-396-20060421-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Vilnius il 3 maggio 2002
 Ratificato con strumenti di ratifica depositati dalla Svizzera il 3 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2003
 
-(Stato 3 maggio 2005)
+(Stato 30 maggio 2006)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 convinti che il diritto di qualsiasi persona alla vita è un valore fondamentale in una
@@ -152,7 +152,7 @@ certificata conforme a ciascuno degli Stati Membri del Consiglio d’Europa.
 
 Diritti dell'uomo e libertà fondamentali
 
-Campo d’applicazione il 12 aprile 2005
+Campo di applicazione il 21 aprile 20064
 Stati partecipanti
 
 Ratifica
@@ -166,7 +166,7 @@ Cipro
 Croazia
 Danimarca
 Groenlandia
-Isole Färöer
+Isole Faeröer
 Estonia
 Finlandia
 Georgia*
@@ -176,19 +176,27 @@ Irlanda
 Islanda
 Liechtenstein
 Lituania
+Lussemburgo
 Macedonia
 Malta
+Monaco
+Norvegia
+Paesi Bassi
+Antille olandesi
+Aruba
 Portogallo
-Regno Unito* a
+Regno Unito
+Akrotiri e Dhekelia
+Guernesey
+Isola di Man
+Jersey
 Repubblica Ceca
 Romania
 San Marino
 Serbia e Montenegro
+Slovacchia
 Slovenia
 Svezia
-Svizzera
-Ucraina
-Ungheria
 
 26 marzo
 12 gennaio
@@ -209,21 +217,31 @@ Ungheria
 10 novembre
 5 dicembre
 29 gennaio
+21 marzo
 13 luglio
 3 maggio
+30 novembre
+16 agosto
+10 febbraio
+10 febbraio
+10 febbraio
 3 ottobre
 10 ottobre
+1° aprile
+16 aprile
+16 aprile
+16 aprile
 2 luglio
 7 aprile
 25 aprile
 3 marzo
+18 agosto
 4 dicembre
 22 aprile
-3 maggio
-11 marzo
-16 luglio
 
-*
+4
+
+4
 
 Entrata in vigore
 
@@ -246,91 +264,149 @@ Entrata in vigore
 2004
 2002
 2004
+2006
 2004
 2002
+2005
+2005
+2006
+2006
+2006
 2003
 2003
+2004
+2004
+2004
+2004
 2004
 2003
 2003
 2004
-2003
-2003
-2002
+2005
 2003
 2003
 
 1° luglio
+2003
 1° maggio
+2004
 1° ottobre
-1° novembre
+2003
+1° novembre 2003
 1° luglio
+2003
 1° luglio
+2003
 1° luglio
+2003
 1° luglio
+2003
 1° maggio
-1° novembre
+2004
+1° novembre 2003
 1° giugno
+2004
 1° marzo
-1° settembre
-1° febbraio
+2005
+1° settembre 2003
+1° febbraio 2005
 1° giugno
+2005
 1° luglio
+2003
 1° marzo
+2005
 1° luglio
+2003
 1° maggio
-13 luglio
+2004
 1° luglio
-1° febbraio
-1° febbraio
-1° novembre
-1° agosto
-1° agosto
+2006
+1° novembre 2004
 1° luglio
+2003
+1° marzo
+2006
+1° dicembre 2005
+1° giugno
+2006
+1° giugno
+2006
+1° giugno
+2006
+1° febbraio 2004
+1° febbraio 2004
+1° agosto
+2004
+1° agosto
+2004
+1° agosto
+2004
+1° agosto
+2004
+1° novembre 2004
+1° agosto
+2003
+1° agosto
+2003
+1° luglio
+2004
+1° dicembre 2005
 1° aprile
+2004
 1° agosto
-1° luglio
-1° luglio
-1° novembre
+2003
 
-2003
-2004
-2003
-2003
-2003
-2003
-2003
-2003
-2004
-2003
-2004
-2005
-2003
-2005
-2005
-2003
-2005
-2003
-2004
-2004
-2003
-2004
-2004
-2004
-2003
-2003
-2004
-2004
-2003
-2003
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
+0.101.093
+
+Abolizione della pena di morte in qualsiasi circostanza –
+Protocollo n. 13
+
+Stati partecipanti
+
+Ratifica
+
+Svizzera
+Turchia
+Ucraina
+Ungheria
+
+3 maggio
+20 febbraio
+11 marzo
+16 luglio
+
+*
+
+Entrata in vigore
+
+2002
+2006
 2003
 2003
+
+1° luglio
+2003
+1° giugno
+2006
+1° luglio
+2003
+1° novembre 2003
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul Sito Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal od ottenere alla Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-a Il prot. s’applica alla zona metropolitana della Gran Bretagna e dell’Irlanda del Nord.
+Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si
+possono consultare sul sito internet del Consiglio d'Europa:
+http://conventions.coe.int/treaty/FR/cadreprincipal
+od ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
 
-4
+5
+
+0.101.093
+
+6
+
+Diritti dell'uomo e libertà fondamentali
