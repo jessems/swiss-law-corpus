@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.4"
 title: "Loi sur l'Etablissement hospitalier multisite cantonal"
 lang: "fr"
-version: "2005-08-24"
-source: "https://www.lexfind.ch/tolv/56185/fr"
+version: "2006-04-24"
+source: "https://www.lexfind.ch/tolv/56190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10580"
 format: "pdf"
 ---
@@ -17,9 +17,12 @@ novembre
 Loi
 sur l'Etablissement hospitalier multisite cantonal (LEHM)
 
+Etat au
+24 avril 2006
+
 Le Grand Conseil de la République et Canton de Neuchâtel,
-vu l'article 5, alinéa 1, lettre e, de la Constitution de la République et Canton
-de Neuchâtel, du 24 septembre 20001);
+vu l'article 5, alinéa 1, lettre e, de la Constitution de la République et Canton de
+Neuchâtel, du 24 septembre 20001);
 vu la loi de santé (LS), du 6 février 19952);
 sur la proposition du Conseil d'Etat, du 15 septembre 2004,
 décrète:
@@ -55,10 +58,17 @@ sites suivants:
 Buts
 
 Art. 3 L'EHM a pour buts de:
+a) diriger et gérer les hôpitaux publics de soins physiques sur leur site
+d'implantation;
+b) garantir à la population les infrastructures et les équipements hospitaliers
+adéquats permettant l'accès pour tous à des soins de qualité;
+c) maîtriser l'évolution des coûts de la santé par une affectation optimale des
+ressources à disposition;
+d) mettre en œuvre la planification sanitaire définie par le Conseil d'Etat;
+e) promouvoir l'intégration en son sein des structures indépendantes dont les
+activités sont nécessaires au bon fonctionnement des hôpitaux.
 
-o
-
-FO 2004 N 96
+FO 2004 No 96
 1)
 RSN 101
 2)
@@ -67,26 +77,16 @@ RSN 800.1
 1
 
 802.4
-a) diriger et gérer les hôpitaux publics de soins physiques sur leur site
-d'implantation;
-b) garantir à la population les infrastructures et les équipements hospitaliers
-adéquats permettant l'accès pour tous à des soins de qualité;
-c) maîtriser l'évolution des coûts de la santé par une affectation optimale
-des ressources à disposition;
-d) mettre en œuvre la planification sanitaire définie par le Conseil d'Etat;
-e) promouvoir l'intégration en son sein des structures indépendantes dont
-les activités sont nécessaires au bon fonctionnement des hôpitaux.
 Garantie de l'Etat
 
 Art. 4 L'Etat peut garantir les engagements de l'EHM.
 
 Patrimoine
 
-Art. 5 Le patrimoine de l'EHM est constitué des biens dont il est
-propriétaire et qu'il gère de manière autonome.
+Art. 5 Le patrimoine de l'EHM est constitué des biens dont il est propriétaire
+et qu'il gère de manière autonome.
 
 Exonération fiscale Art. 6
-
 Droit des patients
 et des patientes
 
@@ -105,29 +105,21 @@ consentement éclairé.
 Responsabilité
 
 Art. 8 La responsabilité de tout le personnel de l'EHM, y compris celle des
-membres du Conseil d'administration, est régie par la loi sur la
-responsabilité des collectivités publiques et de leurs agents (loi sur la
-responsabilité), du 26 juin 19893).
+membres du Conseil d'administration, est régie par la loi sur la responsabilité
+des collectivités publiques et de leurs agents (loi sur la responsabilité), du 26
+juin 19893).
 
-Rapports de travail Art. 9
+Rapports de travail Art. 94)
 
 Les rapports de travail de tout le personnel de l'EHM sont régis par
-une convention collective de travail de droit privé (CCT Santé 21), sous
+une convention collective de travail de droit public (CCT Santé 21).
 
-3)
-
-2
-
-RSN 150.10
-
-802.4
-réserve des exceptions prévues par la convention collective de travail ellemême.
 Formation du
 personnel
 
-Art. 10 L'EHM favorise la formation du personnel, notamment par la
-création et la coordination de places de stage et d'apprentissage à l'intérieur
-de ses services.
+Art. 10 L'EHM favorise la formation du personnel, notamment par la création
+et la coordination de places de stage et d'apprentissage à l'intérieur de ses
+services.
 
 CHAPITRE 2
 Autorités supérieures
@@ -145,8 +137,18 @@ budget et les comptes de l'Etat.
 2
 
 Il est informé des options stratégiques prises par l'EHM ainsi que de la
-réalisation des objectifs par un rapport quadriennal établi par le Conseil
-d'Etat conformément à l'article 83 LS.
+réalisation des objectifs par un rapport quadriennal établi par le Conseil d'Etat
+conformément à l'article 83 LS.
+
+3)
+4)
+
+2
+
+RSN 150.10
+Teneur selon L du 21 février 2006 (FO 2006 N° 18)
+
+802.4
 Conseil d'Etat
 
 Art. 13
@@ -158,18 +160,14 @@ Le Conseil d'Etat:
 a) nomme les membres du Conseil d'administration de l'EHM;
 b) exerce la haute surveillance sur l'EHM;
 c) définit les missions de l'EHM pour chaque hôpital de site;
-d) veille à la conservation de l'importance relative des sites et à l'égalité
-entre les régions;
+d) veille à la conservation de l'importance relative des sites et à l'égalité entre
+les régions;
 e) détermine avec l'EHM les mandats de prestations dans le cadre de la
 planification sanitaire;
 f) fixe avec l'EHM le mode de financement de ses prestations;
-g) fixe avec l'EHM son budget annuel global et, dans ce cadre, la
-participation de l'Etat, sous forme d'indemnité;
+g) fixe avec l'EHM son budget annuel global et, dans ce cadre, la participation
+de l'Etat, sous forme d'indemnité;
 h) garantit si nécessaire les engagements de l'EHM;
-
-3
-
-802.4
 i) autorise les investissements exceptionnels de l'EHM, en particulier ceux
 nécessaires à la rénovation complète d'un hôpital de site ou à la
 construction d'un nouvel hôpital de site;
@@ -186,59 +184,54 @@ Organes
 Art. 14 Les organes de l'EHM sont:
 a) le Conseil d'administration;
 b) la direction générale.
-Section 1: Le Conseil d'administration
 
+Section 1: Le Conseil d'administration
 Composition
 
-Art. 15 1Le Conseil d'administration se compose de sept administratrices
-ou administrateurs nommés par le Conseil d'Etat.
+Art. 15 1Le Conseil d'administration se compose de sept administratrices ou
+administrateurs nommés par le Conseil d'Etat.
 2
 
 Le Conseil d'Etat désigne parmi eux ou elles le ou la président-e et le ou la
 vice-président-e du Conseil d'administration.
 3
 
-Le ou la président-e du Conseil d'administration assure le lien avec le
-Conseil d'Etat ou le département compétent.
+Le ou la président-e du Conseil d'administration assure le lien avec le Conseil
+d'Etat ou le département compétent.
 Incompatibilités
 
-Art. 16 Ne peuvent être nommées au Conseil d'administration les
-personnes suivantes:
+Art. 16 Ne peuvent être nommées au Conseil d'administration les personnes
+suivantes:
 a) l'ensemble du personnel des hôpitaux, y compris les médecins;
 b) les personnes se trouvant en situation de conflit d'intérêt, notamment les
 représentants des fournisseurs.
 
-Récusation
-
-Art. 17 Les membres du Conseil d'administration de l'EHM doivent se
-récuser d'office lors de discussion ou de vote dans les cas prévus à l'article
-11 de la loi sur la procédure et la juridiction administratives (LPJA), du
-27 juin 19794).
-
-4)
-
-4
-
-RSN 152.130
+3
 
 802.4
+Récusation
+
+Art. 17 Les membres du Conseil d'administration de l'EHM doivent se récuser
+d'office lors de discussion ou de vote dans les cas prévus à l'article 11 de la loi
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795).
+
 Durée
 
-Art. 18 1Les membres du Conseil d'administration de l'EHM sont nommés
-au début de chaque période de législature.
+Art. 18 1Les membres du Conseil d'administration de l'EHM sont nommés au
+début de chaque période de législature.
 2
 
 Ils sont immédiatement rééligibles au maximum trois fois.
 
 Limite d'âge
 
-Art. 19 L'âge limite des membres du Conseil d'administration est fixée à
-70 ans.
+Art. 19 L'âge limite des membres du Conseil d'administration est fixée à 70
+ans.
 
 Rémunération
 
-Art. 20 1La rémunération des membres du Conseil d'administration est
-fixée par le Conseil lui-même.
+Art. 20 1La rémunération des membres du Conseil d'administration est fixée
+par le Conseil lui-même.
 2
 
 Cette rémunération doit être approuvée par le Conseil d'Etat.
@@ -259,8 +252,8 @@ expressément à une autorité supérieure ou à un autre organe de l'EHM.
 
 Le Conseil d'administration, notamment:
 
-a) définit la stratégie et la politique de l'EHM dans le cadre fixé par le
-Conseil d'Etat;
+a) définit la stratégie et la politique de l'EHM dans le cadre fixé par le Conseil
+d'Etat;
 b) négocie avec le Conseil d'Etat les mandats de prestations;
 c) règle les devoirs et les attributions de la direction générale;
 d) définit la politique du personnel;
@@ -271,13 +264,8 @@ h) détermine la politique d'information au sein de l'EHM et à travers les
 médias;
 i) arrête la politique de formation du personnel;
 j) négocie les conventions tarifaires avec les assureurs;
-
-5
-
-802.4
-k) négocie les accords de partenariat ou de collaboration avec les
-institutions reconnues d'utilité publique intégrées dans la planification
-sanitaire.
+k) négocie les accords de partenariat ou de collaboration avec les institutions
+reconnues d'utilité publique intégrées dans la planification sanitaire.
 4
 
 Il édicte les règlements relatifs à l'organisation et à la gestion de l'EHM.
@@ -288,14 +276,21 @@ Il nomme et révoque:
 
 a) les membres de la direction générale;
 b) l'organe de révision.
+
+5)
+
+4
+
+RSN 152.130
+
+802.4
 6
 
 Le Conseil d'administration:
 
 a) négocie avec le Conseil d'Etat le budget annuel;
 b) contracte les emprunts nécessaires;
-c) décide de l'acquisition ou de l'aliénation des biens mobiliers ou
-immobiliers;
+c) décide de l'acquisition ou de l'aliénation des biens mobiliers ou immobiliers;
 d) décide de l'acceptation de donations.
 Séances
 
@@ -326,12 +321,9 @@ En cas d'égalité de voix, celle du ou de la président-e est prépondérante.
 
 Procès-verbaux
 
-6
+Art. 26 Le Conseil d'administration tient un procès-verbal de ses délibérations
+et de ses décisions.
 
-Art. 26 Le Conseil d'administration tient un procès-verbal de ses
-délibérations et de ses décisions.
-
-802.4
 Participation de
 tiers aux séances
 du Conseil
@@ -339,8 +331,8 @@ d'administration
 
 Art. 27 1Le Conseil d'administration peut inviter à ses séances, avec voix
 consultative, toutes les personnes qu'il estime nécessaire, notamment le
-directeur général ou la directrice générale, les directeurs ou les directrices
-des sites, les médecins cadres, les responsables des soins infirmiers et du
+directeur général ou la directrice générale, les directeurs ou les directrices des
+sites, les médecins cadres, les responsables des soins infirmiers et du
 personnel des hôpitaux.
 2
 
@@ -362,13 +354,16 @@ Nomination
 Art. 29 Le Conseil d'administration nomme les membres de la direction
 générale.
 
+5
+
+802.4
 Compétences
 
 Art. 30 La direction générale:
 a) exerce la direction opérationnelle de l'EHM;
 b) exécute les décisions du Conseil d'administration;
-c) instruit et préavise, à l'intention du Conseil d'administration, les dossiers
-de la compétence du Conseil d'administration;
+c) instruit et préavise, à l'intention du Conseil d'administration, les dossiers de
+la compétence du Conseil d'administration;
 d) nomme et révoque les médecins cadres, les infirmiers chefs ou les
 infirmières cheffes ainsi que les directeurs ou les directrices de sites;
 e) exerce la surveillance directe sur les activités de chaque hôpital de site;
@@ -378,12 +373,9 @@ g) intervient dans l'urgence.
 
 Règlement interne
 
-Art. 31 Le fonctionnement interne et les missions de la direction générale
-font l'objet d'un règlement élaboré par le Conseil d'administration.
+Art. 31 Le fonctionnement interne et les missions de la direction générale font
+l'objet d'un règlement élaboré par le Conseil d'administration.
 
-7
-
-802.4
 CHAPITRE 4
 Organe de révision
 Nomination et
@@ -410,46 +402,45 @@ Il doit être indépendant de l'EHM et de l'Etat.
 Missions
 
 Art. 34 L'organe de révision doit:
-a) vérifier si la comptabilité, les comptes annuels et les opérations de
-gestion sont conformes à la loi;
+a) vérifier si la comptabilité, les comptes annuels et les opérations de gestion
+sont conformes à la loi;
 b) établir à l'intention du Conseil d'Etat un rapport sur les résultats de la
 révision;
-c) recommander au Conseil d'Etat l'approbation des comptes annuels avec
-ou sans restriction ou leur renvoi au Conseil d'administration;
-d) attester dans son rapport annuel qu'il remplit les exigences de
-qualification et d'indépendance;
+c) recommander au Conseil d'Etat l'approbation des comptes annuels avec ou
+sans restriction ou leur renvoi au Conseil d'administration;
+d) attester dans son rapport annuel qu'il remplit les exigences de qualification
+et d'indépendance;
 e) établir à l'intention du Conseil d'administration un rapport dans lequel il
 commente l'exécution et le résultat de sa vérification.
 
 Missions
 complémentaires
 
-Art. 35 Le Conseil d'Etat ou le Conseil d'administration peut charger
-l'organe de révision de vérifications complémentaires.
+6
 
+Art. 35 Le Conseil d'Etat ou le Conseil d'administration peut charger l'organe
+de révision de vérifications complémentaires.
+
+802.4
 CHAPITRE 5
 Conseil des hôpitaux
 Statuts
 
-Art. 36 Le Conseil des hôpitaux est une commission consultative
-permanente du Conseil d'Etat.
+Art. 36 Le Conseil des hôpitaux est une commission consultative permanente
+du Conseil d'Etat.
 
 Nomination
 
-Art. 37 Le Conseil des hôpitaux est nommé par le Conseil d'Etat au début
-de chaque période de législature.
-
-8
-
-802.4
+Art. 37 Le Conseil des hôpitaux est nommé par le Conseil d'Etat au début de
+chaque période de législature.
 
 Composition
 
 Art. 38 1Le Conseil des hôpitaux se compose de quinze membres
-représentant les diverses régions, les propriétaires des hôpitaux qui ont
-adhéré à l'EHM, les professions hospitalières, les assureurs-maladie, les
-forces politiques du canton et les cliniques au sens de l'article 97, alinéa 2,
-de la loi de santé.
+représentant les diverses régions, les propriétaires des hôpitaux qui ont adhéré
+à l'EHM, les professions hospitalières, les assureurs-maladie, les forces
+politiques du canton et les cliniques au sens de l'article 97, alinéa 2, de la loi
+de santé.
 2
 
 Il se constitue lui-même.
@@ -458,11 +449,10 @@ Participant-e-s
 avec voix
 consultative
 
-Art. 39 1La conseillère ou le conseiller d'Etat en charge de la santé
-publique, le président ou la présidente du Conseil d'administration, le
-directeur ou la directrice générale et le chef ou la cheffe du service de la
-santé publique assistent de droit aux séances du Conseil des hôpitaux,
-avec voix consultative.
+Art. 39 1La conseillère ou le conseiller d'Etat en charge de la santé publique,
+le président ou la présidente du Conseil d'administration, le directeur ou la
+directrice générale et le chef ou la cheffe du service de la santé publique
+assistent de droit aux séances du Conseil des hôpitaux, avec voix consultative.
 2
 
 Le Conseil des hôpitaux peut faire appel à des experts externes.
@@ -492,8 +482,8 @@ b) de suppression ou de création de sites hospitaliers;
 c) d'attribution ou de suppression de missions sur un site.
 2
 
-Il propose au Conseil d'Etat les mesures qui lui paraissent nécessaires
-pour le bon fonctionnement de l'EHM.
+Il propose au Conseil d'Etat les mesures qui lui paraissent nécessaires pour le
+bon fonctionnement de l'EHM.
 Préavis
 
 Art. 42 1Les préavis du Conseil des hôpitaux sont mentionnés dans les
@@ -504,18 +494,18 @@ Si le Conseil d'Etat s'en écarte, il doit s'en expliquer.
 
 Indemnités
 
-Art. 43 Le Conseil d'Etat fixe les indemnités de présence, de déplacement
-et de subsistance des membres du Conseil des hôpitaux.
+Art. 43 Le Conseil d'Etat fixe les indemnités de présence, de déplacement et
+de subsistance des membres du Conseil des hôpitaux.
 
-9
+7
 
 802.4
 CHAPITRE 6
 Dispositions financières
 Principe
 
-Art. 44 Les ressources financières de l'EHM sont composées des recettes
-de l'exercice annuel et des subventions de l'Etat, sous forme d'indemnités.
+Art. 44 Les ressources financières de l'EHM sont composées des recettes de
+l'exercice annuel et des subventions de l'Etat, sous forme d'indemnités.
 
 Versement des
 subventions
@@ -523,12 +513,14 @@ subventions
 Art. 45 Toutes les subventions de l'Etat, sous forme d'indemnités, aux
 prestations hospitalières sont versées à l'EHM.
 
-Part cantonale des Art. 46 La part cantonale des hospitalisations hors canton est prise en
+Part cantonale des Art. 46 La part cantonale des hospitalisations hors canton
 hospitalisations
 compte dans le subventionnement global annuel de l'EHM.
 hors canton
 Relations avec les
 cliniques privées
+
+est prise en
 
 Art. 47 1L'EHM négocie avec les cliniques privées le coût de la prise en
 charge de patients.
@@ -547,8 +539,8 @@ Dispositions transitoires et finales
 Section 1: Intégration des hôpitaux de site
 Principe
 
-Art. 49 1L'intégration des hôpitaux de site à l'EHM doit être négociée avec
-les fondations et les communes qui en sont actuellement propriétaires.
+Art. 49 1L'intégration des hôpitaux de site à l'EHM doit être négociée avec les
+fondations et les communes qui en sont actuellement propriétaires.
 2
 
 Chaque convention d'intégration doit être approuvée par le Conseil d'Etat.
@@ -556,22 +548,19 @@ Chaque convention d'intégration doit être approuvée par le Conseil d'Etat.
 Cadre des
 négociations
 
-Art. 50 Les principes généraux suivants doivent prévaloir dans le cadre
-des négociations, à savoir:
+Art. 506) Les principes généraux suivants doivent prévaloir dans le cadre des
+négociations, à savoir:
 a) le personnel des institutions est repris par l'EHM sur la base de la
-convention collective de travail CCT Santé 21 de droit privé;
-b) le personnel des institutions repris doit être affilié à une caisse de
-pensions; le transfert est défini et géré par l'Etat;
-
-10
-
-802.4
+convention collective de travail CCT Santé 21 de droit public;
+b) le personnel des institutions repris doit être affilié à une caisse de pensions;
+le transfert est défini et géré par l'Etat;
 c) les biens mobiliers et immobiliers afférents au secteur hospitalier des
 institutions sont seuls loués ou vendus à l'EHM;
-d) les valeurs des biens vendus à l'EHM ne doivent pas excéder leur valeur
-au bilan;
+d) les valeurs des biens vendus à l'EHM ne doivent pas excéder leur valeur au
+bilan;
 e) les institutions gardent la propriété de l'ensemble de leur patrimoine
 extrahospitalier.
+
 Durée des
 négociations et
 conciliation
@@ -579,10 +568,17 @@ conciliation
 Art. 51
 2005.
 
+6)
+
+8
+
 1
 
 Les négociations doivent avoir abouti au plus tard le 31 décembre
 
+Teneur selon L du 21 février 2006 (FO 2006 N° 18)
+
+802.4
 2
 
 En cas de divergences, les parties aux négociations ou l'une d'entre elles
@@ -590,47 +586,45 @@ seulement peuvent faire appel en tout temps au Conseil d'Etat pour tenter la
 conciliation ou pour procéder à un arbitrage.
 3
 
-Le Conseil d'Etat détermine de cas en cas les modalités de son
-intervention.
+Le Conseil d'Etat détermine de cas en cas les modalités de son intervention.
+
 Exonération fiscale Art. 52
 
 Les transferts immobiliers résultant de l'intégration des hôpitaux de
 site à l'EHM sont exonérés des lods et des émoluments du registre foncier.
 
 NonArt. 53 1Si les négociations n'aboutissent pas avec l'une ou l'autre des
-aboutissement des institutions, les hôpitaux qu'elles exploitent conservent leur statut et leur
+aboutissement des
+institutions, les hôpitaux qu'elles exploitent conservent leur statut et leur mode
 négociations
 
-mode de financement actuels jusqu'au 31 décembre 2006.
+de financement actuels jusqu'au 31 décembre 2006.
+
 2
 
-Un accord de partenariat ou de collaboration, au sens de l'article 21,
-alinéa 3, lettre k, peut être négocié avec l'EHM.
+Un accord de partenariat ou de collaboration, au sens de l'article 21, alinéa 3,
+lettre k, peut être négocié avec l'EHM.
 3
 
 Dès le 1er janvier 2007, et faute d'avoir été reconnus d'utilité publique, ces
 hôpitaux deviennent des cliniques au sens de l'article 97, alinéa 2, LS; en
-outre, ils ne peuvent plus se prévaloir des droits et des obligations résultant
-de la présente loi.
+outre, ils ne peuvent plus se prévaloir des droits et des obligations résultant de
+la présente loi.
+
 Section 2: Phase de transition en matière financière
 Couverture des
 déficits
 
-Art. 54 Jusqu'à la mise en place des moyens nécessaires à
-l'établissement du cadre budgétaire global prévu aux articles 44 à 48, le
-mode de financement des hôpitaux de site actuellement en vigueur subsiste
-(couverture des déficits).
+Art. 54 Jusqu'à la mise en place des moyens nécessaires à l'établissement
+du cadre budgétaire global prévu aux articles 44 à 48, le mode de financement
+des hôpitaux de site actuellement en vigueur subsiste (couverture des déficits).
 
 Phase de
 transition
 
 Art. 55 La transition du financement actuel vers le mode de financement
-retenu pour l'EHM doit intervenir de manière progressive pour être effective
-au plus tard le 1er janvier 2008.
-
-11
-
-802.4
+retenu pour l'EHM doit intervenir de manière progressive pour être effective au
+plus tard le 1er janvier 2008.
 
 Section 3: Autres hôpitaux
 Statut transitoire
@@ -644,75 +638,31 @@ Les dispositions de l'article 53, alinéas 2 et 3, sont au surplus applicables.
 Section 4: Modification du droit antérieur
 Loi de santé
 
-Art. 57 La loi de santé (LS), du 6 février 19955), est modifiée comme suit:
-Art. 9, al. 2, let. g (nouvelle)
-g) de déterminer avec l'EHM les mandats de prestations dans le
-cadre de la planification sanitaire.
-Art. 16, al. 3, let. c
-c) Abrogée
-Art. 17a (nouveau)
-
-Conseil des
-hôpitaux
-
-Le Conseil des hôpitaux est régi par la loi sur l'Etablissement
-hospitalier multisite cantonal (LEHM), du 30 novembre 2004.
-Art. 78, let. d
-d) les hôpitaux et les cliniques.
-Art. 83, al. 2
-2
-
-Il tient compte des propositions du Conseil de santé et du Conseil
-des hôpitaux.
-Art. 83, al. 3
-3
-
-Tous les quatre ans, il adresse au Grand Conseil un rapport
-d'information sur l'état de la planification et sur les options
-
-5)
-
-12
+Art. 57 La loi de santé (LS), du 6 février 19957), est modifiée comme suit:
+Art. 9, al. 2, let. g (nouvelle)8)
+Art. 16, al. 3, let. c - Abrogée
+Art. 17a (nouveau)9)
+Titre précédant l'article 97
+Section 4: Hôpitaux et cliniques10)
+Art. 9811)
+7)
 
 RSN 800.1
+Texte inséré dans ladite L
+9)
+Texte inséré dans ladite L
+10)
+Texte inséré dans ladite L
+11)
+Texte inséré dans ladite L
+8)
+
+9
 
 802.4
-stratégiques prises par l'EHM, ainsi que sur la réalisation des objectifs
-qui lui ont été confiés.
-Titre précédant l'article 97
-Section 4: Hôpitaux et cliniques
-Art. 97, al. 1
-1
-
-Les hôpitaux et les cliniques sont des institutions qui accueillent et
-traitent des personnes dont l'état de santé physique, psychique ou
-mentale nécessite des soins aigus, de réadaptation ou des soins
-palliatifs. Ces institutions ont en outre un rôle de formation et de
-référence pour l'ensemble des professionnels et institutions de la
-santé du canton. Ils se répartissent dans les catégories suivantes:
-a) soins physiques;
-b) soins psychiatriques;
-c) transition dans le domaine des soins psychiatriques.
-Art. 98
-Les hôpitaux reconnus d'utilité publique se répartissent en trois
-catégories:
-a) les hôpitaux pour soins physiques;
-b) les hôpitaux psychiatriques;
-c) les hôpitaux de transition psychiatrique, au sens de l'article 97,
-alinéa 1, lettre c.
-Art. 99
-a) hôpital pour
-soins physiques
-
-Les hôpitaux pour soins physiques offrent leurs prestations à
-l'ensemble de la population du canton.
-Art. 101
-Abrogé
-Art. 101a
-Abrogé
-13
-
-802.4
+Art. 9912)
+Art. 101 - Abrogé
+Art. 101a - Abrogé
 
 Section 5: Référendum facultatif, promulgation et entrée en vigueur
 Référendum
@@ -733,9 +683,211 @@ Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
 Il pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
-Loi acceptée en votation populaire le 5 juin 2005, par 47.837 oui contre
-16.201 non.
-Loi promulguée par arrêté du Conseil d'Etat du 24 août 2005.
-L'entrée en vigueur est immédiate.
+Loi acceptée en votation populaire le 5 juin 2005, par 47.837 oui contre 16.201
+non.
+Loi promulguée par arrêté du Conseil d'Etat du 24 août 2005. L'entrée en
+vigueur est immédiate.
+
+12)
+
+10
+
+Texte inséré dans ladite L
+
+802.4
+LOI SUR L’ETABLISSEMENT HOSPITALIER MULTISITE CANTONAL
+(LEHM)
+TABLE DES MATIERES
+Articles
+CHAPITRE 1
+
+CHAPITRE 2
+
+CHAPITRE 3
+Section 1
+
+Section 2
+
+CHAPITRE 4
+
+CHAPITRE 5
+
+Dispositions générales
+Raison sociale et statut ..........................................
+Siège et sites ..........................................................
+Buts ........................................................................
+Garantie de l'Etat ....................................................
+Patrimoine ..............................................................
+Exonération fiscale .................................................
+Droit des patients et des patientes .........................
+Responsabilité ........................................................
+Rapports de travail .................................................
+Formation du personnel .........................................
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+
+Autorités supérieures
+Autorités supérieures .............................................
+Grand Conseil ........................................................
+Conseil d'Etat .........................................................
+
+11
+12
+13
+
+Organisation
+Organes ..................................................................
 
 14
+
+Le Conseil d'administration
+Composition ...........................................................
+Incompatibilités .......................................................
+Récusation .............................................................
+Durée ......................................................................
+Limite d'âge ............................................................
+Rémunération .........................................................
+Compétence ...........................................................
+Séances .................................................................
+Convocation ...........................................................
+Quorum ..................................................................
+Décisions ................................................................
+Procès-verbaux ......................................................
+Participation de tiers aux séances du Conseil
+d'administration ......................................................
+
+27
+
+La direction générale
+Composition ...........................................................
+Nomination .............................................................
+Compétences .........................................................
+Règlement interne ..................................................
+
+28
+29
+30
+31
+
+Organe de révision
+Nomination et durée du mandat .............................
+Qualité de l'organe de révision ...............................
+Missions .................................................................
+Missions complémentaires .....................................
+
+32
+33
+34
+35
+
+Conseil des hôpitaux
+Statuts ....................................................................
+
+36
+
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+
+11
+
+802.4
+
+CHAPITRE 6
+
+CHAPITRE 7
+Section 1
+
+Section 2
+
+Section 3
+Section 4
+Section 5
+
+12
+
+Nomination .............................................................
+Composition ...........................................................
+Participant-e-s avec voix consultative ....................
+Organisation ...........................................................
+Missions .................................................................
+Préavis ...................................................................
+Indemnités ..............................................................
+
+37
+38
+39
+40
+41
+42
+43
+
+Dispositions financières
+Principe ..................................................................
+Versement des subventions ...................................
+Part cantonale des hospitalisations hors canton ....
+Relations avec les cliniques privées .......................
+Paiement des indemnités .......................................
+
+44
+45
+46
+47
+48
+
+Dispositions transitoires et finales
+Intégration des hôpitaux de site
+Principe ..................................................................
+Cadre des négociations ..........................................
+Durée des négociations et conciliation ...................
+Exonération fiscale .................................................
+Non-aboutissement des négociations ....................
+
+49
+50
+51
+52
+53
+
+Phase de transition en matière financière
+Couverture des déficits ...........................................
+Phase de transition .................................................
+
+54
+55
+
+Autres hôpitaux
+Statut transitoire .....................................................
+
+56
+
+Modification du droit antérieur
+Loi de santé ............................................................
+
+57
+
+Référendum facultatif, promulgation et entrée en
+vigueur
+Référendum facultatif .............................................
+Promulgation et entrée en vigueur .........................
+
+58
+59
