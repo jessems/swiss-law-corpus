@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protokoll vom 30. November 1999 zum Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend die Verringerung von Versauerung, Eutrophierung und bodennahem Ozon (mit Anhängen)"
 lang: "de"
-version: "2005-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20051213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20051213-de-pdf-a.pdf"
+version: "2006-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20060424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20060424-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 18. März 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. September 2005
 In Kraft getreten für die Schweiz am 13. Dezember 2005
 
-(Stand am 7. Februar 2006)
+(Stand am 16. Mai 2006)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung durchzuführen;
@@ -307,13 +307,14 @@ Anhang VI oder VIII erfassten Produkten zu verringern. Spätestens auf der zweit
 Tagung des Exekutivorgans nach Inkrafttreten dieses Protokolls prüfen die Vertragsparteien im Hinblick auf die Annahme eines Anhangs über Produkte, einschliesslich der Kriterien für die Auswahl solcher Produkte, Grenzwerte für den
 Gehalt an flüchtigen organischen Verbindungen in nicht durch Anhang VI oder VIII
 erfassten Produkten sowie Fristen für die Anwendung der Grenzwerte.
-8. Jede Vertragspartei wird vorbehaltlich des Absatzes 10:
+
 6
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
 0.814.327
 
+8. Jede Vertragspartei wird vorbehaltlich des Absatzes 10:
 a)
 
 mindestens die in Anhang IX festgelegten Massnahmen zur Ammoniakverringerung anwenden und
@@ -372,13 +373,15 @@ Exekutivorgan ihre jeweiligen Verpflichtungen zur Emissionsverringerung hinsicht
 automatischen Einbeziehung in Anhang II vor.
 12. Die Vertragsparteien nehmen vorbehaltlich des Ergebnisses der ersten nach
 Artikel 10 Absatz 2 vorgesehenen Überprüfung und spätestens ein Jahr nach
-Abschluss derselben Verhandlungen über weitere Verpflichtungen zur Emissionsverringerung auf.
+
 7
 
 0.814.327
-Art. 4
 
 Schutz des ökologischen Gleichgewichts
+
+Abschluss derselben Verhandlungen über weitere Verpflichtungen zur Emissionsverringerung auf.
+Art. 4
 
 Informations- und Technologieaustausch
 
@@ -414,6 +417,9 @@ Art. 5
 1. Jede Vertragspartei fördert in Übereinstimmung mit ihren Gesetzen, sonstigen
 Vorschriften und Gepflogenheiten die Bereitstellung von Informationen für die breite
 Öffentlichkeit, einschliesslich Informationen über:
+
+8
+
 a)
 
 die nationalen jährlichen Emissionen von Schwefel, Stickstoffoxiden,
@@ -436,16 +442,14 @@ die angewandten oder anzuwendenden Strategien und Massnahmen, um die
 in diesem Protokoll behandelten und in Artikel 6 dargelegten Probleme der
 Luftverunreinigung zu vermindern.
 
-2. Des Weiteren kann jede Vertragspartei der Öffentlichkeit breit gestreute Informationen im Hinblick auf Emissionsverringerungen zur Verfügung stellen, einschliesslich Informationen über:
-a)
-
-8
-
-weniger umweltschädliche Kraftstoffe, erneuerbare Energien und Energieeffizienz, einschliesslich ihrer Nutzung im Verkehr;
-
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
 0.814.327
+
+2. Des Weiteren kann jede Vertragspartei der Öffentlichkeit breit gestreute Informationen im Hinblick auf Emissionsverringerungen zur Verfügung stellen, einschliesslich Informationen über:
+a)
+
+weniger umweltschädliche Kraftstoffe, erneuerbare Energien und Energieeffizienz, einschliesslich ihrer Nutzung im Verkehr;
 
 b)
 
@@ -515,6 +519,11 @@ die Durchführung von Betriebsführungsprogrammen, einschliesslich freiwilliger 
 Instrumente fördern, wobei die vom Exekutivorgan auf seiner siebzehnten
 Tagung (Beschluss 1999/1) angenommenen Leitfaden VI sowie eventuelle
 Änderungen desselben zu berücksichtigen sind;
+9
+
+0.814.327
+
+Schutz des ökologischen Gleichgewichts
 
 h)
 
@@ -522,15 +531,8 @@ Politiken und Massnahmen entsprechend den nationalen Bedingungen
 durchführen und weiterentwickeln, beispielsweise den schrittweisen Abbau
 oder die Abschaffung von Unzulänglichkeiten des Marktes, steuerlichen
 Anreizen, Steuer- und Zollbefreiungen und Subventionen in allen Sektoren,
-die Schwefel, Stickstoffoxide, Ammoniak und flüchtige organische Verbin-
+die Schwefel, Stickstoffoxide, Ammoniak und flüchtige organische Verbindungen emittieren, die dem Ziel des Protokolls zuwiderlaufen, und Marktinstrumente anwenden und
 
-9
-
-0.814.327
-
-Schutz des ökologischen Gleichgewichts
-
-dungen emittieren, die dem Ziel des Protokolls zuwiderlaufen, und Marktinstrumente anwenden und
 i)
 
 sofern kosteneffizient, Massnahmen zur Verringerung von Emissionen aus
@@ -582,18 +584,18 @@ EMEP diesem über den Exekutivsekretär der Kommission in regelmässigen,
 vom Lenkungsorgan des EMEP festzulegenden und von den Vertragsparteien
 auf einer Tagung des Exekutivorgans zu billigenden Abständen die folgenden
 Informationen:
-i) die Niveaus der Emissionen für Schwefel, Stickstoffoxide, Ammoniak
-und flüchtige organische Verbindungen; sie hält sich dabei zumindest an
-die Methoden sowie die zeitliche und räumliche Auflösung, die vom
-Lenkungsorgan des EMEP festgelegt worden sind;
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
 0.814.327
 
-ii)
+i)
 
-die Niveaus der Emissionen für jeden Stoff im Basisjahr (1990); sie hält
+die Niveaus der Emissionen für Schwefel, Stickstoffoxide, Ammoniak
+und flüchtige organische Verbindungen; sie hält sich dabei zumindest an
+die Methoden sowie die zeitliche und räumliche Auflösung, die vom
+Lenkungsorgan des EMEP festgelegt worden sind;
+ii) die Niveaus der Emissionen für jeden Stoff im Basisjahr (1990); sie hält
 sich dabei an dieselben Methoden sowie dieselbe zeitliche und räumliche
 Auflösung;
 iii) Angaben über prognostizierte Emissionen und derzeitige Verringerungspläne und,
@@ -635,14 +637,14 @@ Ausbreitungsmodelle, um für die Zwecke des Artikels 3 Absatz 1 den Unterschied
 zwischen den tatsächlichen Depositionen von Schwefel und Stickstoffverbindungen
 und den kritischen Eintragsraten sowie den Unterschied zwischen den tatsächlichen
 Ozonkonzentrationen und den in Anhang I festgelegten kritischen Konzentrationen
-für Ozon weiter zu verringern; auch alternative Bewertungsverfahren können verwendet werden, sofern sie von den Vertragsparteien auf einer Tagung des Exekutivorgans genehmigt werden.
-
 11
 
 0.814.327
-Art. 8
 
 Schutz des ökologischen Gleichgewichts
+
+für Ozon weiter zu verringern; auch alternative Bewertungsverfahren können verwendet werden, sofern sie von den Vertragsparteien auf einer Tagung des Exekutivorgans genehmigt werden.
+Art. 8
 
 Forschung, Entwicklung und Überwachung
 
@@ -698,16 +700,17 @@ die Identifizierung von zeitlichen Trends und das wissenschaftliche Verständnis
 und flüchtigen organischen Verbindungen sowie der Photooxidantien auf die
 menschliche Gesundheit, einschliesslich ihres Beitrags zu den Konzentrationen partikelförmiger Stoffe, auf die Umwelt, insbesondere Versauerung und
 Eutrophierung, und auf Materialien, vor allem historische und kulturelle
-Denkmäler, wobei die Beziehungen zwischen Schwefeloxiden, Stickstoffoxiden, Ammoniak, flüchtigen organischen Verbindungen und troposphärischem Ozon zu berücksichtigen sind;
-
-h)
-
-Emissionsverringerungstechniken und Verfahren und Techniken zur Verbesserung der Energieeffizienz, Energieeinsparung und Nutzung erneuerbarer
-Energien;
+Denkmäler, wobei die Beziehungen zwischen Schwefeloxiden, Stickstoff-
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
 0.814.327
+
+oxiden, Ammoniak, flüchtigen organischen Verbindungen und troposphärischem Ozon zu berücksichtigen sind;
+h)
+
+Emissionsverringerungstechniken und Verfahren und Techniken zur Verbesserung der Energieeffizienz, Energieeinsparung und Nutzung erneuerbarer
+Energien;
 
 i)
 
@@ -762,16 +765,16 @@ b)
 
 bei diesen Überprüfungen werden die besten verfügbaren wissenschaftlichen
 Informationen über die Auswirkungen der Versauerung, Eutrophierung und
-Photooxidantien berücksichtigt, einschliesslich der Bewertung aller diesbezüglichen gesundheitlichen Auswirkungen, der kritischen Eintragsraten und
-Konzentrationen, der Entwicklung und Verbesserung integrierter Bewertungsmodelle, der technologischen Entwicklungen, der sich verändernden
-wirtschaftlichen Bedingungen, der Fortschritte bei den Datengrundlagen für
-Emissionen und Emissionsminderungstechniken, insbesondere hinsichtlich
-13
+Photooxidantien berücksichtigt, einschliesslich der Bewertung aller diesbe13
 
 0.814.327
 
 Schutz des ökologischen Gleichgewichts
 
+züglichen gesundheitlichen Auswirkungen, der kritischen Eintragsraten und
+Konzentrationen, der Entwicklung und Verbesserung integrierter Bewertungsmodelle, der technologischen Entwicklungen, der sich verändernden
+wirtschaftlichen Bedingungen, der Fortschritte bei den Datengrundlagen für
+Emissionen und Emissionsminderungstechniken, insbesondere hinsichtlich
 Ammoniak und flüchtiger organischer Verbindungen, und der Erfüllung der
 Verpflichtungen hinsichtlich der Emissionsmengen;
 c)
@@ -814,17 +817,17 @@ Erklärung berührt nicht die beim Internationalen Gerichtshof oder bei dem Schi
 nach Absatz 2 wird die Streitigkeit auf Ersuchen einer der Streitparteien einem
 Vergleichsverfahren unterworfen, wenn nach Ablauf von zwölf Monaten, nachdem
 eine Vertragspartei einer anderen notifiziert hat, dass eine Streitigkeit zwischen ihnen
-besteht, die betreffenden Vertragsparteien ihre Streitigkeit nicht durch die in Absatz 1
-genannten Mittel beilegen konnten.
-6. Für die Zwecke des Absatzes 5 wird eine Vergleichskommission gebildet. Die
-Kommission besteht aus einer jeweils gleichen Anzahl von Mitgliedern, die durch die
-betreffenden Parteien oder, falls mehrere Parteien des Vergleichsverfahrens eine
 14
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
 0.814.327
 
+besteht, die betreffenden Vertragsparteien ihre Streitigkeit nicht durch die in Absatz 1
+genannten Mittel beilegen konnten.
+6. Für die Zwecke des Absatzes 5 wird eine Vergleichskommission gebildet. Die
+Kommission besteht aus einer jeweils gleichen Anzahl von Mitgliedern, die durch die
+betreffenden Parteien oder, falls mehrere Parteien des Vergleichsverfahrens eine
 Streitgenossenschaft bilden, durch die Gesamtheit dieser Parteien ernannt werden,
 sowie einem Vorsitzenden, der gemeinsam von den auf diese Weise ernannten
 Mitgliedern gewählt wird. Die Kommission fällt einen Spruch mit Empfehlungscharakter, den die Parteien nach Treu und Glauben prüfen.
@@ -858,16 +861,15 @@ vorgelegt haben, sofern mindestens sechzehn Vertragsparteien keine solche Notifi
 Absatz 3 genannten Anhänge, nicht genehmigen kann, notifiziert dies dem Verwahrer
 schriftlich innerhalb von neunzig Tagen ab dem Zeitpunkt der Mitteilung ihrer
 Annahme. Der Verwahrer setzt unverzüglich alle Vertragsparteien über jede dieser
-eingegangenen Notifikationen in Kenntnis. Eine Vertragspartei kann jederzeit ihre
-frühere Notifikation durch eine Annahme ersetzen; mit Hinterlegung einer Annahmeurkunde beim Verwahrer tritt die Änderung des betreffenden Anhangs für diese
-Vertragspartei in Kraft.
-
 15
 
 0.814.327
 
 Schutz des ökologischen Gleichgewichts
 
+eingegangenen Notifikationen in Kenntnis. Eine Vertragspartei kann jederzeit ihre
+frühere Notifikation durch eine Annahme ersetzen; mit Hinterlegung einer Annahmeurkunde beim Verwahrer tritt die Änderung des betreffenden Anhangs für diese
+Vertragspartei in Kraft.
 6. Anpassungen des Anhangs II bedürfen der einvernehmlichen Annahme durch die
 auf einer Tagung des Exekutivorgans anwesenden Vertragsparteien und treten für alle
 Vertragsparteien dieses Protokolls am neunzigsten Tag nach dem Zeitpunkt, zu dem
@@ -911,10 +913,6 @@ Inkrafttreten
 
 1. Dieses Protokoll tritt am neunzigsten Tag nach Hinterlegung der sechzehnten
 Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
-2. Für alle die Voraussetzungen des Artikels 14 Absatz 1 erfüllenden Staaten und
-Organisationen, die nach der Hinterlegung der sechzehnten Ratifikations-, Annahme-,
-Genehmigungs- oder Beitrittsurkunde dieses Protokoll ratifizieren, annehmen,
-genehmigen oder ihm beitreten, tritt das Protokoll am neunzigsten Tag nach der
 
 16
 
@@ -922,6 +920,10 @@ Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
 0.814.327
 
+2. Für alle die Voraussetzungen des Artikels 14 Absatz 1 erfüllenden Staaten und
+Organisationen, die nach der Hinterlegung der sechzehnten Ratifikations-, Annahme-,
+Genehmigungs- oder Beitrittsurkunde dieses Protokoll ratifizieren, annehmen,
+genehmigen oder ihm beitreten, tritt das Protokoll am neunzigsten Tag nach der
 Hinterlegung ihrer eigenen Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 Art. 18
 
@@ -1052,15 +1054,17 @@ Anhang II.
 
 20
 
+0.814.327
+
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
-0.814.327
-Anhang II
+Anhang II10
 
 Emissionshöchstmengen
 Die Emissionshöchstmengen in den folgenden Tabellen beziehen sich auf Artikel 3
 Absätze 1 und 10 dieses Protokolls. Die Emissionsmengen für 1980 und 1990 und die
 prozentualen Emissionsverringerungen sind nur zu Informationszwecken angegeben.
+Tabelle 1
 Emissionshöchstmengen für Schwefel (kt SO2 pro Jahr)
 Vertragspartei
 
@@ -1089,8 +1093,7 @@ Polen
 Portugal
 Republik Moldau
 Rumänien
-Russische Föderationb
-PEMA
+10
 
 Emissionsmengen
 1980
@@ -1122,8 +1125,6 @@ Emissionsmengen
 266
 308
 1 055
-7 161
-1 062
 
 73
 637
@@ -1150,10 +1151,6 @@ Emissionsmengen
 362
 265
 1 311
-4460
-1 133
-
-Tabelle 1
 
 Emissionshöchstmengen
 2010
@@ -1175,16 +1172,16 @@ Emissionsverringerungen für 2010
 500
 
 0%
-– 25 %
-– 72 %
-– 57 %
-– 70 %
-– 90 %
-– 55 %
-– 68 %
-7%
-– 76 %
-– 70 %
+–25 %
+–72 %
+–57 %
+–70 %
+–90 %
+–55 %
+–68 %
++7 %
+–76 %
+–70 %
 
 70
 107
@@ -1199,28 +1196,29 @@ Emissionsverringerungen für 2010
 135
 918
 
-– 61 %
-– 10 %
-– 27 %
-– 35 %
-– 73 %
-– 75 %
-– 58 %
-– 57 %
-– 56 %
-– 53 %
-– 49 %
-– 30 %
+–61 %
+–10 %
+–27 %
+–35 %
+–73 %
+–75 %
+–58 %
+–57 %
+–56 %
+–53 %
+–49 %
+–30 %
 
-635
+Fassung gemäss Anpassung, in Kraft seit 24. April 2006 (AS 2006 1885).
 
-– 44 %
 21
 
 0.814.327
 
 Vertragspartei
 
+Russische Föderationb
+PEMA
 Schweden
 Schweiz
 Slowakei
@@ -1232,6 +1230,7 @@ Ungarn
 Vereinigte Staaten von
 Amerikac
 Vereinigtes Königreich
+Zypern
 Europäische Gemeinschaft
 a
 
@@ -1251,6 +1250,8 @@ Prozentuale
 Emissionsverringerungen für 2010
 (Basisjahr 1990)
 
+4460
+1 133
 119
 43
 543
@@ -1260,6 +1261,7 @@ Emissionsverringerungen für 2010
 2 782
 1 010
 
+635
 67
 26
 110
@@ -1269,28 +1271,34 @@ Emissionsverringerungen für 2010
 1457
 550
 
-– 44 %
-– 40 %
-– 80 %
-– 86 %
-– 65 %
-– 85 %
-– 48 %
-– 46 %
+–44 %
+–44 %
+–40 %
+–80 %
+–86 %
+–65 %
+–85 %
+–48 %
+–46 %
 
 3 731
+46
 16 436
 
 625
+39
 4059
 
-– 83 %
-– 75 %
+–83 %
+–15 %
+–75 %
 
 1980
 
 1990
 
+7 161
+1 062
 491
 116
 780
@@ -1301,41 +1309,39 @@ Emissionsverringerungen für 2010
 1 633
 
 4 863
+28
 26 456
 
-Bei der Ratifikation, Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zu
-diesem Protokoll wird Kanada entweder auf nationaler Ebene oder für sein PEMA eine
+Bei der Ratifikation, Annahme oder Genehmigung dieses Prot. oder beim Beitritt zu
+diesem Prot. wird Kanada entweder auf nationaler Ebene oder für sein PEMA eine
 Emissionshöchstmenge für Schwefel vorlegen und sich um die Vorlage einer Höchstmenge
 für 2010 bemühen. Das PEMA für Schwefel wird dem SOMA entsprechen, das nach
-Anhang III des am 14. Juni 1994 in Oslo angenommenen Protokolls betreffend die weitere
+Anhang III des am 14. Juni 1994 in Oslo angenommenen Prot. betreffend die weitere
 Verringerung von Schwefelemissionen als SOMA Südost-Kanada bestimmt wurde. Es
 handelt sich um eine Fläche von 1 Mio. km2, die Folgendes umfasst: sämtliche Gebiete der
-Provinzen Prince-Edward-Island, Neuschottland und New Brunswick,
-das gesamte Gebiet der Provinz Quebec südlich einer geraden Linie zwischen HavreSt. Pierre an der Nordküste des St.-Lorenz-Golfs und dem Punkt, an dem die Grenze
-Quebec/Ontario auf die Küstenlinie der James-Bucht trifft, sowie das gesamte Gebiet der
-Provinz Ontario südlich einer geraden Linie zwischen dem Punkt, an dem die Grenze
-Ontario/Quebec die Küstenlinie der James-Bucht schneidet, und dem Fluss Nipigon in der
-Nähe des Nordufers des Oberen Sees.
+Provinzen Prince-Edward-Island, Neuschottland und New Brunswick, das gesamte Gebiet
+der Provinz Quebec südlich einer geraden Linie zwischen Havre-St. Pierre an der Nordküste des St.-Lorenz-Golfs und dem Punkt, an dem die Grenze Quebec/Ontario auf die
+Küstenlinie der James-Bucht trifft, sowie das gesamte Gebiet der Provinz Ontario südlich
+einer geraden Linie zwischen dem Punkt, an dem die Grenze Ontario/Quebec die Küstenlinie der James-Bucht schneidet, und dem Fluss Nipigon in der Nähe des Nordufers des
+Oberen Sees.
 Die Zahlen betreffen den europäischen Teil innerhalb des EMEP-Gebiets.
-Bei der Ratifikation, Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zu
-diesem Protokoll werden die Vereinigten Staaten von Amerika Folgendes zur Aufnahme in
+Bei der Ratifikation, Annahme oder Genehmigung dieses Prot. oder beim Beitritt zu
+diesem Prot. werden die Vereinigten Staaten von Amerika Folgendes zur Aufnahme in
 diesen Anhang vorlegen: a) spezifische Emissionsverringerungsmassnahmen für mobile
 und ortsfeste Schwefelquellen, die entweder auf nationaler Ebene anzuwenden sind oder
 innerhalb eines PEMA, sofern ein PEMA für Schwefel zur Aufnahme in Anhang III
 vorgelegt worden ist; b) einen Schätzwert für die Gesamtemissionen von Schwefel im Jahr
 1990, entweder auf nationaler Ebene oder für das PEMA; c) einen Richtwert für die
 Gesamtemissionen von Schwefel im Jahr 2010, entweder auf nationaler Ebene oder für das
-PEMA; d) dazugehörige Schätzungen der prozentualen Verringerung der Schwefelemissionen. Die Angaben zu Buchstabe b [lit. b] werden in die Tabelle und die Angaben zu den
-[lit.] Buchstaben a, c und d in eine Fussnote zu der Tabelle aufgenommen.
+PEMA; d) dazugehörige Schätzungen der prozentualen Verringerung der Schwefelemissionen. Die Angaben zu Buchstabe b werden in die Tabelle und die Angaben zu den
+Buchstaben a, c und d in eine Fussnote zu der Tabelle aufgenommen.
 
 0.814.327
 
 Verringerung von Versauerung, Eutrophierung und bodennahem Ozon
 
-Emissionshöchstmengen für Stickstoffoxide (kt NO2 pro Jahr)
-
 Tabelle 2
-
+Emissionshöchstmengen für Stickstoffoxide (kt NO2 pro Jahr)
 Vertragspartei
 
 Emissionsmengen
@@ -1431,16 +1437,16 @@ Ungarn
 1000
 
 0%
-– 11 %
-– 47 %
-– 26 %
-– 55 %
-– 60 %
-– 43 %
-– 54 %
+–11 %
+–47 %
+–26 %
+–55 %
+–60 %
+–43 %
+–54 %
 0%
-– 43 %
-– 48 %
+–43 %
+–48 %
 
 87
 84
@@ -1456,17 +1462,17 @@ Ungarn
 437
 
 0%
-– 10 %
-– 41 %
-– 30 %
-– 52 %
-– 54 %
-– 28 %
-– 45 %
-– 31 %
-– 25 %
-– 10 %
-– 20 %
+–10 %
+–41 %
+–30 %
+–52 %
+–54 %
+–28 %
+–45 %
+–31 %
+–25 %
+–10 %
+–20 %
 
 265
 148
@@ -1478,15 +1484,15 @@ Ungarn
 1222
 198
 
-– 26 %
-– 56 %
-– 52 %
-– 42 %
-– 27 %
-– 24 %
-– 61 %
-– 35 %
-– 17 %
+–26 %
+–56 %
+–52 %
+–42 %
+–27 %
+–24 %
+–61 %
+–35 %
+–17 %
 23
 
 0.814.327
@@ -1502,6 +1508,8 @@ Vereinigte Staaten von
 Amerikac
 Vereinigtes Königreich
 2 673
+Zypern
+18
 Europäische Gemeinschaft 13 161
 a
 
@@ -1516,18 +1524,20 @@ für 2010
 (Basisjahr 1990)
 
 1181
+23
 6671
 
-– 56 %
-– 49 %
+–56 %
++28 %
+–49 %
 
-Bei der Ratifikation, Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zu
-diesem Protokoll wird Kanada entweder auf nationaler Ebene oder – sofern es ein PEMA
-für Stickstoffoxide vorgelegt hat – für sein PEMA die Emissionswerte für 1990 und die
+Bei der Ratifikation, Annahme oder Genehmigung dieses Prot. oder beim Beitritt zu
+diesem Prot. wird Kanada entweder auf nationaler Ebene oder – sofern es ein PEMA für
+Stickstoffoxide vorgelegt hat – für sein PEMA die Emissionswerte für 1990 und die
 Emissionshöchstmengen für 2010 im Hinblick auf Stickstoffoxide vorlegen.
 Die Zahlen betreffen den europäischen Teil innerhalb des EMEP-Gebiets.
-Bei der Ratifikation, Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zu
-diesem Protokoll werden die Vereinigten Staaten von Amerika Folgendes zur Aufnahme in
+Bei der Ratifikation, Annahme oder Genehmigung dieses Prot. oder beim Beitritt zu
+diesem Prot. werden die Vereinigten Staaten von Amerika Folgendes zur Aufnahme in
 diesen Anhang vorlegen: a) spezifische Emissionsverringerungsmassnahmen für mobile
 und ortsfeste Stickstoffoxidquellen, die entweder auf nationaler Ebene anzuwenden sind
 oder innerhalb eines PEMA, sofern ein PEMA für Stickstoffoxide zur Aufnahme in
@@ -1539,10 +1549,8 @@ prozentualen Verringerung der Stickstoffoxidemissionen. Die Angaben zu Buchstabe
 werden in die Tabelle und die Angaben zu den Buchstaben a, c und d in eine Fussnote zu
 der Tabelle aufgenommen.
 
-Emissionshöchstmengen für Ammoniak (kt NH3 pro Jahr)
-
 Tabelle 3
-
+Emissionshöchstmengen für Ammoniak (kt NH3 pro Jahr)
 Vertragspartei
 
 Emissionsmengen
@@ -1567,7 +1575,6 @@ Griechenland
 Irland
 Italien
 Kroatien
-Lettland
 
 25
 219
@@ -1581,7 +1588,6 @@ Lettland
 126
 466
 37
-44
 
 25
 158
@@ -1595,21 +1601,19 @@ Lettland
 116
 419
 30
-44
 
 0%
-– 28 %
-– 31 %
-– 25 %
-– 43 %
-– 28 %
-– 11 %
-– 4%
-– 9%
-– 8%
-– 10 %
-– 19 %
-0%
+–28 %
+–31 %
+–25 %
+–43 %
+–28 %
+–11 %
+–4 %
+–9 %
+–8 %
+–10 %
+–19 %
 
 24
 
@@ -1622,6 +1626,8 @@ Vertragspartei
 Emissionsmengen
 1990
 
+Lettland
+44
 Liechtenstein
 0,15
 Litauen
@@ -1664,6 +1670,8 @@ Ungarn
 124
 Vereinigtes Königreich
 333
+Zypern
+7
 Europäische Gemeinschaft 3671
 a
 
@@ -1674,6 +1682,7 @@ Emissionsverringerungen
 für 2010
 (Basisjahr 1990)
 
+44
 0,15
 84
 7
@@ -1688,13 +1697,14 @@ für 2010
 0%
 0%
 0%
-– 43 %
 0%
-– 19 %
-– 8%
-10 %
-– 14 %
-– 30 %
+–43 %
+0%
+–19 %
+–8 %
++10 %
+–14 %
+–30 %
 
 49
 57
@@ -1706,19 +1716,21 @@ für 2010
 592
 90
 297
+9
 3129
 
-– 20 %
-– 7%
-– 13 %
-– 37 %
-– 17 %
-1%
-– 35 %
-– 19 %
-– 27 %
-– 11 %
-– 15 %
+–20 %
+–7 %
+–13 %
+–37 %
+–17 %
++1 %
+–35 %
+–19 %
+–27 %
+–11 %
++29 %
+–15 %
 
 Die Zahlen betreffen den europäischen Teil innerhalb des EMEP Gebiets.
 
@@ -1728,9 +1740,9 @@ Die Zahlen betreffen den europäischen Teil innerhalb des EMEP Gebiets.
 
 Schutz des ökologischen Gleichgewichts
 
+Tabelle 4
 Emissionshöchstmengen für flüchtige organische Verbindungen
 (kt VOC pro Jahr)
-Tabelle 4
 Vertragspartei
 
 Emissionsmengen
@@ -1824,16 +1836,16 @@ Ukraine
 1159
 
 0%
-– 42 %
-– 56 %
-– 15 %
-– 52 %
-– 69 %
-– 38 %
-– 63 %
-– 30 %
-– 72 %
-– 48 %
+–42 %
+–56 %
+–15 %
+–52 %
+–69 %
+–38 %
+–63 %
+–30 %
+–72 %
+–48 %
 
 90
 136
@@ -1848,18 +1860,18 @@ Ukraine
 100
 523
 
-– 14 %
-– 11 %
-– 45 %
-– 11 %
-– 55 %
-– 62 %
-– 37 %
-– 55 %
-– 4%
-– 68 %
-– 36 %
-– 15 %
+–14 %
+–11 %
+–45 %
+–11 %
+–55 %
+–62 %
+–37 %
+–55 %
+–4 %
+–68 %
+–36 %
+–15 %
 
 165
 241
@@ -1870,14 +1882,14 @@ Ukraine
 220
 797
 
-– 19 %
-– 54 %
-– 51 %
-– 6%
-– 5%
-– 39 %
-– 49 %
-– 42 %
+–19 %
+–54 %
+–51 %
+–6 %
+–5 %
+–39 %
+–49 %
+–42 %
 
 26
 
@@ -1896,6 +1908,8 @@ Vereinigte Staaten von
 Amerikac
 Vereinigtes Königreich
 2 555
+Zypern
+18
 Europäische Gemeinschaft 15 353
 a
 
@@ -1911,22 +1925,24 @@ für 2010
 
 137
 
-– 33 %
+–33 %
 
 1200
+14
 6600
 
-– 53 %
-– 57 %
+–53 %
+–22 %
+–57 %
 
-Bei der Ratifikation, Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zu
-diesem Protokoll wird Kanada entweder auf nationaler Ebene oder – sofern es ein PEMA
-für flüchtige organische Verbindungen vorgelegt hat – für sein PEMA die Emissionswerte
-für 1990 und die Emissionshöchstmengen für 2010 im Hinblick auf flüchtige organische
+Bei der Ratifikation, Annahme oder Genehmigung dieses Prot. oder beim Beitritt zu
+diesem Prot. wird Kanada entweder auf nationaler Ebene oder – sofern es ein PEMA für
+flüchtige organische Verbindungen vorgelegt hat – für sein PEMA die Emissionswerte für
+1990 und die Emissionshöchstmengen für 2010 im Hinblick auf flüchtige organische
 Verbindungen vorlegen.
 Die Zahlen betreffen den europäischen Teil innerhalb des EMEP-Gebiets.
-Bei der Ratifikation, Annahme oder Genehmigung dieses Protokolls oder beim Beitritt zu
-diesem Protokoll werden die Vereinigten Staaten von Amerika Folgendes zur Aufnahme in
+Bei der Ratifikation, Annahme oder Genehmigung dieses Prot. oder beim Beitritt zu
+diesem Prot. werden die Vereinigten Staaten von Amerika Folgendes zur Aufnahme in
 diesen Anhang vorlegen: a) spezifische Emissionsverringerungsmassnahmen für mobile
 und ortsfeste Quellen flüchtiger organischer Verbindungen, die entweder auf nationaler
 Ebene anzuwenden sind oder innerhalb eines PEMA, sofern ein PEMA für flüchtige
@@ -1974,7 +1990,7 @@ mg/m3), bezogen auf Standardbedingungen für Temperatur und Druck von Trockengas
 im Abgas gelten die in den nachstehenden Tabellen für jede Kategorie von Quellen
 angegebenen Werte. Ein Verdünnen der Abgase zur Verringerung der Schadstoffkonzentrationen ist nicht zulässig. Das An- und Abfahren und die Wartung von
 Anlagen sind ausgenommen.
-3. Die Emissionen sind in allen Fällen zu überwachen10. Die Einhaltung der Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche oder diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere technisch zweckmässige Verfahren in Frage.
+3. Die Emissionen sind in allen Fällen zu überwachen11. Die Einhaltung der Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche oder diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere technisch zweckmässige Verfahren in Frage.
 4. Probenahmen und Schadstoffanalysen sowie Referenzmessverfahren zur Kalibrierung von Messeinrichtungen sind auf der Grundlage der Normen des Europäischen
 Komitees für Normung (CEN) oder der Internationalen Organisation für Normung
 (ISO) durchzuführen. Bis zur Entwicklung von CEN- oder ISO-Normen sind nationale Normen anzuwenden.
@@ -1985,7 +2001,7 @@ als eingehalten, wenn keiner der errechneten Tagesmittelwerte den Grenzwert übe
 überschreitet und b) 97 % aller 48-Stunden-Mittelwerte 110 % der Grenzwerte nicht
 überschreiten.
 
-10
+11
 
 Unter Überwachung ist eine umfassende Tätigkeit zu verstehen, die das Messen von
 Emissionen, das Erstellen von Mengenbilanzen usw. umfasst. Sie kann kontinuierlich
@@ -2270,7 +2286,7 @@ der Schadstoffkonzentrationen ist nicht zulässig. Die Grenzwerte beziehen sich
 grundsätzlich auf NO und NO2 gemeinsam, gemeinhin als NOx bezeichnet und
 angegeben als NO2. Das An- und Abfahren und die Wartung von Anlagen sind
 ausgenommen.
-3. Die Emissionen sind in allen Fällen zu überwachen11. Die Einhaltung der Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche oder diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere technisch zweckmässige Verfahren in Frage.
+3. Die Emissionen sind in allen Fällen zu überwachen12. Die Einhaltung der Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche oder diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere technisch zweckmässige Verfahren in Frage.
 4. Probenahmen und Schadstoffanalysen sowie Referenzmessverfahren zur Kalibrierung von Messeinrichtungen sind auf der Grundlage der Normen des Europäischen
 Komitees für Normung (CEN) oder der Internationalen Organisation für Normung
 (ISO) durchzuführen. Bis zur Entwicklung von CEN- oder ISO-Normen sind nationale Normen anzuwenden.
@@ -2279,7 +2295,7 @@ Komitees für Normung (CEN) oder der Internationalen Organisation für Normung
 keiner der errechneten Tagesmittelwerte den Grenzwert überschreitet und wenn
 keines der Stundenmittel den Grenzwert um 100 % überschreitet.
 
-11
+12
 
 Unter Überwachung ist eine umfassende Tätigkeit zu verstehen, die das Messen von
 Emissionen, das Erstellen von Massenbilanzen usw. umfasst. Sie kann kontinuierlich oder
@@ -2850,11 +2866,11 @@ sind oder die Krebs verursachen können, vererbbaren genetischen
 Schaden hervorrufen können, Krebs durch Inhalieren verursachen können, die Fruchtbarkeit beeinträchtigen oder das ungeborene Kind schädigen können.
 4. Folgende Anforderungen müssen erfüllt werden:
 
-12
+13
 
 a)
 
-Die NMVOC-Emissionen sind zu überwachen 12 und die Einhaltung der
+Die NMVOC-Emissionen sind zu überwachen 13 und die Einhaltung der
 Grenzwerte ist zu überprüfen. Als Prüfverfahren kommen kontinuierliche
 oder diskontinuierliche Messungen, Bauartgenehmigungen oder jedes andere
 technisch zweckmässige Verfahren in Frage; zusätzlich müssen sie wirtschaftlich tragbar sein;
@@ -4485,14 +4501,13 @@ a
 b
 
 Mit Wirkung ab den angegebenen Zeitpunkten und mit Ausnahme von Fahrzeugen und
-Motoren, die in Länder ausgeführt werden, die Nichtvertragsparteien dieses Protokolls
-sind, und von Ersatzmotoren für im Verkehr befindliche Fahrzeuge verbieten die
-Vertragsparteien die Zulassung, den Verkauf, die Inbetriebnahme oder den Einsatz von
-neuen Fahrzeugen, die über einen Diesel- oder Gasmotor angetrieben werden, und den
-Verkauf und den Einsatz von neuen Diesel- oder Gasmotoren, wenn deren Emissionen
-nicht im Einklang mit den jeweiligen Grenzwerten sind. Mit Wirkung ab 12 Monaten vor
-diesen Zeitpunkten kann die Typzulassung verweigert werden, wenn die Grenzwerte nicht
-eingehalten werden.
+Motoren, die in Länder ausgeführt werden, die Nichtvertragsparteien dieses Prot. sind, und
+von Ersatzmotoren für im Verkehr befindliche Fahrzeuge verbieten die Vertragsparteien
+die Zulassung, den Verkauf, die Inbetriebnahme oder den Einsatz von neuen Fahrzeugen,
+die über einen Diesel- oder Gasmotor angetrieben werden, und den Verkauf und den
+Einsatz von neuen Diesel- oder Gasmotoren, wenn deren Emissionen nicht im Einklang mit
+den jeweiligen Grenzwerten sind. Mit Wirkung ab 12 Monaten vor diesen Zeitpunkten
+kann die Typzulassung verweigert werden, wenn die Grenzwerte nicht eingehalten werden.
 Motoren mit einem Hubraum unter 0,75 dm3 je Zylinder und einer Nenndrehzahl von mehr
 als 3000 min–1.
 
@@ -4553,8 +4568,8 @@ Messung der Emissionen von gasbetriebenen Motoren im Hinblick auf die gültigen
 Grenzwerte in Reihe A sind einer erneuten Prüfung zu unterziehen und, wo erforderlich, in
 Einklang mit dem in Artikel 13 der Richtlinie 70/156/EWG festgelegten Verfahren zu ändern.
 Mit Wirkung ab den angegebenen Zeitpunkten und mit Ausnahme von Fahrzeugen und
-Motoren, die in Länder ausgeführt werden, die Nichtvertragsparteien dieses Protokolls
-sind, und von Ersatzmotoren für im Verkehr befindliche Fahrzeuge verbieten die
+Motoren, die in Länder ausgeführt werden, die Nichtvertragsparteien dieses Prot. sind, und
+von Ersatzmotoren für im Verkehr befindliche Fahrzeuge verbieten die
 Vertragsparteien die Zulassung, den Verkauf, die Inbetriebnahme oder den Einsatz von
 neuen Fahrzeugen, die über einen Diesel- oder Gasmotor angetrieben werden, und den
 Verkauf und den Einsatz von neuen Diesel- oder Gasmotoren, wenn deren Emissionen
@@ -4615,8 +4630,8 @@ Partikel
 a
 
 Mit Wirkung ab dem angegebenen Zeitpunkt und mit Ausnahme von Maschinen und
-Motoren, die in Länder ausgeführt werden, die Nichtvertragsparteien dieses Protokolls
-sind, genehmigen die Vertragsparteien die Zulassung, wo anwendbar, und die
+Motoren, die in Länder ausgeführt werden, die Nichtvertragsparteien dieses Prot. sind,
+genehmigen die Vertragsparteien die Zulassung, wo anwendbar, und die
 Vermarktung von neuen Motoren, ob in Maschinen eingebaut oder nicht, nur, wenn diese
 die in der Tabelle festgelegten Grenzwerte erfüllen. Die Typzulassung für einen Motortyp
 oder eine Motorenfamilie wird ab dem 30. Juni 1998 verweigert, wenn die Grenzwerte
@@ -4675,8 +4690,8 @@ a
 1,5
 
 Mit Wirkung ab den angegebenen Zeitpunkten und mit Ausnahme von Maschinen und
-Motoren, die in Länder ausgeführt werden, die Nichtvertragsparteien dieses Protokolls
-sind, genehmigen die Vertragsparteien die Zulassung, wo anwendbar, und die
+Motoren, die in Länder ausgeführt werden, die Nichtvertragsparteien dieses Prot. sind,
+genehmigen die Vertragsparteien die Zulassung, wo anwendbar, und die
 Vermarktung von neuen Motoren, ob in Maschinen eingebaut oder nicht, nur, wenn diese
 die in der Tabelle festgelegten Grenzwerte erfüllen. Die Typgenehmigung für einen
 Motortyp oder eine Motorenfamilie wird zwölf Monate vor diesen Zeitpunkten
@@ -5352,7 +5367,7 @@ Schutz des ökologischen Gleichgewichts
 
 punkt, ab dem diese Massnahmen spätestens angewandt werden müssen, ist der
 31. Dezember 2009 für Vertragsparteien im Übergang zur Markwirtschaft und der
-31. Dezember 2007 für andere Vertragsparteien.13
+31. Dezember 2007 für andere Vertragsparteien.14
 7. Innerhalb eines Jahres nach Inkrafttreten dieses Protokolls für eine Vertragspartei
 stellt sie sicher, dass auf zu pflügenden Flächen ausgebrachter Festmist spätestens
 innerhalb von 24 Stunden nach der Ausbringung eingearbeitet wird, soweit sie dies
@@ -5363,22 +5378,22 @@ D. Lagerung von Hofdünger
 verwendet sie für neue Güllelager in grossen Schweine- und Geflügelhaltungsbetrieben mit 2000 Mastschweinen oder 750 Sauen bzw. 40 000 Stück Geflügel emissionsarme Lagereinrichtungen oder -verfahren, die nachgewiesenermassen zu einer
 Emissionsverringerung um 40 % oder mehr, verglichen mit dem (in dem in Absatz 6
 genannten Richtlinienpapier) Referenzwert, führen, oder andere Einrichtungen oder
-Verfahren, die nachweislich denselben Wirkungsgrad aufweisen.14
+Verfahren, die nachweislich denselben Wirkungsgrad aufweisen.15
 9. Bei bestehenden Güllelagern in grossen Schweine- und Geflügelhaltungsbetrieben
 mit 2000 Mastschweinen oder 750 Sauen bzw. 40 000 Stück Geflügel erreicht eine
 Vertragspartei Emissionsverringerungen von 40 %, soweit sie die erforderlichen
-Verfahren für technisch und wirtschaftlich machbar hält.15 Der Zeitpunkt, ab dem
+Verfahren für technisch und wirtschaftlich machbar hält.16 Der Zeitpunkt, ab dem
 diese Massnahmen spätestens angewandt werden müssen, ist der 31. Dezember 2009
 für Vertragsparteien im Übergang zur Marktwirtschaft und der 31. Dezember 2007
-für alle anderen Vertragsparteien.16
-
-13
+für alle anderen Vertragsparteien.17
 
 14
 
 15
 
 16
+
+17
 
 76
 
@@ -5411,10 +5426,10 @@ E. Stallhaltung
 10. Innerhalb eines Jahres nach Inkrafttreten dieses Protokolls für eine Vertragspartei
 verwendet sie für neue Stallungen in grossen Schweine- und Geflügelhaltungsbetrieben mit 2000 Mastschweinen oder 750 Sauen bzw. 40 000 Stück Geflügel
 Stallhaltungssysteme, die nachgewiesenermassen zu einer Emissionsverringerung
-von 20 % oder mehr, verglichen mit dem (in dem in Absatz 6 genannten Richtlinienpapier) Referenzwert, führen, oder andere Systeme oder Verfahren, die nachweislich denselben Wirkungsgrad aufweisen.17 Die Anwendbarkeit kann aus Tierschutzgründen begrenzt sein, beispielsweise bei Systemen mit Stroheinstreu für
+von 20 % oder mehr, verglichen mit dem (in dem in Absatz 6 genannten Richtlinienpapier) Referenzwert, führen, oder andere Systeme oder Verfahren, die nachweislich denselben Wirkungsgrad aufweisen.18 Die Anwendbarkeit kann aus Tierschutzgründen begrenzt sein, beispielsweise bei Systemen mit Stroheinstreu für
 Schweine sowie Volièren- und Auslaufsystemen für Geflügel.
 
-17
+18
 
 Ist eine Vertragspartei der Meinung, dass andere nachweislich denselben Wirkungsgrad
 aufweisende Systeme oder Verfahren für die Lagerung von Hofdünger und die
@@ -5430,7 +5445,7 @@ gestützten Bericht vor.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 27. September 2005
+Geltungsbereich am 17. Februar 200619
 Vertragsstaaten
 
 Ratifikation
@@ -5457,6 +5472,7 @@ Slowenien
 Spanien
 Tschechische Republik
 Vereinigte Staaten*
+Vereinigtes Königreich*
 
 5. Juli
 2005
@@ -5492,6 +5508,7 @@ Vereinigte Staaten*
 12. August
 2004
 22. November 2004
+8. Dezember 2005
 
 3. Oktober
 2005
@@ -5530,18 +5547,25 @@ Vereinigte Staaten*
 2005
 17. Mai
 2005
+8. März
+2005
 
 *
 
 a
 b
 
+19
+
 78
 
 Erklärungen.
-Die Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Protokoll gilt nicht für die Färöer und Grönland.
+Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
+Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
+Das Prot. gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).

@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocole du 30 novembre 1999 à la Convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique (avec annexes)"
 lang: "fr"
-version: "2005-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20051213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20051213-fr-pdf-a.pdf"
+version: "2006-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20060424/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20060424-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 18 mars 20051
 Instrument de ratification déposé par la Suisse le 14 septembre 2005
 Entré en vigueur pour la Suisse le 13 décembre 2005
 
-(Etat le 7 février 2006)
+(Etat le 16 mai 2006)
 
 Les Parties,
 déterminées à appliquer la Convention sur la pollution atmosphérique transfrontière
@@ -38,7 +38,9 @@ sachant que les émissions provenant des Parties à l’intérieur de la région
 Commission économique des Nations Unies pour l’Europe contribuent à la pollution
 atmosphérique à l’échelle de l’hémisphère et du monde, et constatant que ces émissions sont susceptibles d’être transportées d’un continent à l’autre et qu’il faudrait
 procéder à des études plus approfondies sur ce sujet,
-sachant également que le Canada et les Etats-Unis d’Amérique sont en train de négocier au niveau bilatéral des réductions des émissions d’oxydes d’azote et de composés organiques volatils pour faire face aux effets transfrontières de l’ozone,
+sachant également que le Canada et les Etats-Unis d’Amérique sont en train de
+négocier au niveau bilatéral des réductions des émissions d’oxydes d’azote et de
+composés organiques volatils pour faire face aux effets transfrontières de l’ozone,
 sachant en outre que le Canada entreprendra de nouvelles réductions des émissions
 de soufre d’ici à 2010 en application de la Stratégie pan-canadienne de lutte contre
 les pluies acides au-delà de l’an 2000, et que les Etats-Unis se sont engagés à mettre
@@ -56,7 +58,8 @@ RO 2006 257
 
 Protection de l'équilibre écologique
 
-résolues à appliquer une approche multieffets et multipolluants pour prévenir ou réduire au minimum les dépassements des charges et des niveaux critiques,
+résolues à appliquer une approche multieffets et multipolluants pour prévenir ou
+réduire au minimum les dépassements des charges et des niveaux critiques,
 tenant compte des émissions provenant de certaines activités et installations existantes responsables des niveaux actuels de pollution atmosphérique et du développement de futures activités et installations,
 sachant que des techniques et des méthodes de gestion sont disponibles pour réduire
 les émissions de ces substances,
@@ -64,15 +67,17 @@ résolues à prendre des mesures pour anticiper, prévenir ou réduire au minimu
 émissions de ces substances, compte tenu de l’application de la démarche fondée sur
 le principe de précaution telle qu’elle est définie au principe 15 de la Déclaration de
 Rio sur l’environnement et le développement,
-réaffirmant que les Etats, conformément à la Charte des Nations Unies2 et aux principes du droit international, ont le droit souverain d’exploiter leurs propres ressources selon leurs propres politiques en matière d’environnement et de développement
-et le devoir de faire en sorte que les activités exercées dans les limites de leur juridiction ou sous leur contrôle ne causent pas de dommages à l’environnement dans
-d’autres Etats ou dans des zones ne relevant pas de la juridiction nationale,
+réaffirmant que les Etats, conformément à la Charte des Nations Unies2 et aux
+principes du droit international, ont le droit souverain d’exploiter leurs propres
+ressources selon leurs propres politiques en matière d’environnement et de développement et le devoir de faire en sorte que les activités exercées dans les limites de
+leur juridiction ou sous leur contrôle ne causent pas de dommages à l’environnement
+dans d’autres Etats ou dans des zones ne relevant pas de la juridiction nationale,
 conscientes de la nécessité d’adopter, pour lutter contre la pollution atmosphérique,
 une approche régionale efficace par rapport à son coût qui tienne compte du fait que
 les effets et le coût des mesures antipollution varient selon les pays,
 notant la contribution importante du secteur privé et du secteur non gouvernemental
-à la connaissance des effets liés à ces substances et des techniques antipollution disponibles, et les efforts que ces secteurs déploient pour aider à réduire les émissions
-dans l’atmosphère,
+à la connaissance des effets liés à ces substances et des techniques antipollution
+disponibles, et les efforts que ces secteurs déploient pour aider à réduire les émissions dans l’atmosphère,
 sachant que les mesures prises pour réduire les émissions de soufre, d’oxydes
 d’azote, d’ammoniac et de composés organiques volatils ne sauraient être un moyen
 d’exercer une discrimination arbitraire ou injustifiable, ni une façon détournée de
@@ -83,7 +88,10 @@ l’atmosphère et leurs effets sur la santé et l’environnement, ainsi que su
 des mesures antipollution, et reconnaissant la nécessité d’améliorer ces connaissances et de poursuivre la coopération scientifique et technique afin de parvenir à mieux
 comprendre ces questions,
 notant qu’au titre du Protocole relatif à la lutte contre les émissions d’oxydes d’azote
-ou leurs flux transfrontières3, adopté à Sofia le 31 octobre 1988, et du Protocole relatif à la lutte contre les émissions de composés organiques volatils ou leurs flux transfrontières4, adopté à Genève le 18 novembre 1991, des dispositions ont déjà été prises pour lutter contre les émissions d’oxydes d’azote et de composés organiques
+ou leurs flux transfrontières3, adopté à Sofia le 31 octobre 1988, et du Protocole
+relatif à la lutte contre les émissions de composés organiques volatils ou leurs flux
+transfrontières4, adopté à Genève le 18 novembre 1991, des dispositions ont déjà été
+prises pour lutter contre les émissions d’oxydes d’azote et de composés organiques
 
 2
 3
@@ -99,7 +107,8 @@ Réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique
 
 0.814.327
 
-volatils et que les annexes techniques des deux Protocoles fournissent déjà des indications quant aux techniques à appliquer pour réduire ces émissions,
+volatils et que les annexes techniques des deux Protocoles fournissent déjà des
+indications quant aux techniques à appliquer pour réduire ces émissions,
 notant également qu’au titre du Protocole relatif à une nouvelle réduction des émissions de soufre5, adopté à Oslo le 14 juin 1994, des dispositions ont déjà été prises
 pour réduire les émissions de soufre afin de contribuer à la baisse des dépôts acides
 en diminuant l’ampleur des dépassements des dépôts critiques de soufre, qui ont été
@@ -119,7 +128,8 @@ l’azote et, autant que possible, ne pas provoquer un accroissement des émissi
 d’azote réactif, y compris d’hémioxyde d’azote, ce qui pourrait aggraver d’autres
 problèmes relatifs à l’azote,
 conscientes de ce que le méthane et le monoxyde de carbone émis par les activités
-humaines concourent, en présence d’oxydes d’azote et de composés organiques volatils, à la formation d’ozone troposphérique,
+humaines concourent, en présence d’oxydes d’azote et de composés organiques
+volatils, à la formation d’ozone troposphérique,
 conscientes également des engagements que les Parties ont contractés au titre de la
 Convention-cadre des Nations Unies sur les changements climatiques6,
 sont convenues de ce qui suit:
@@ -234,7 +244,9 @@ L’objectif du présent Protocole est de maîtriser et de réduire les émissio
 d’oxydes d’azote, d’ammoniac et de composés organiques volatils qui sont causées
 par des activités anthropiques et qui sont susceptibles d’avoir des effets nocifs sur la
 santé, les écosystèmes naturels, les matériaux et les cultures du fait de l’acidification, de l’eutrophisation ou de la formation d’ozone troposphérique consécutives à
-un transport atmosphérique transfrontière à longue distance, et de faire en sorte, autant que possible, qu’à long terme et en procédant par étapes, compte tenu des progrès des connaissances scientifiques, les dépôts d’origine atmosphérique et les
+un transport atmosphérique transfrontière à longue distance, et de faire en sorte,
+autant que possible, qu’à long terme et en procédant par étapes, compte tenu des
+progrès des connaissances scientifiques, les dépôts d’origine atmosphérique et les
 concentrations dans l’atmosphère ne dépassent pas:
 a)
 
@@ -268,7 +280,9 @@ maîtrise ses émissions annuelles de composés polluants conformément aux obli
 2. Chaque Partie applique les valeurs limites spécifiées aux annexes IV, V et VI à
 chaque source fixe nouvelle entrant dans une catégorie de sources fixes mentionnée
 dans ces annexes, au plus tard dans les délais spécifiés à l’annexe VII. Une Partie
-peut, sinon, appliquer des stratégies différentes de réduction des émissions qui aboutissent globalement à des niveaux d’émission équivalents pour l’ensemble des catégories de sources.
+peut, sinon, appliquer des stratégies différentes de réduction des émissions qui
+aboutissent globalement à des niveaux d’émission équivalents pour l’ensemble des
+catégories de sources.
 3. Pour autant que cela soit techniquement et économiquement faisable et compte
 tenu des coûts et avantages, chaque Partie applique les valeurs limites spécifiées aux
 annexes IV, V et VI à chaque source fixe existante entrant dans une catégorie de
@@ -283,11 +297,13 @@ l’annexe VII. Une Partie peut, sinon, appliquer des stratégies différentes d
 pour l’ensemble des catégories de sources ou, pour les Parties situées hors de la zone
 géographique des activités de l’EMEP, qui sont nécessaires pour atteindre les objectifs nationaux ou régionaux de réduction de l’acidification et satisfaire aux normes
 nationales de qualité de l’air.
-4. Les valeurs limites pour les chaudières et appareils de chauffage industriel, nouveaux ou déjà en place, d’une puissance thermique nominale supérieure à 50 MWth
-et les véhicules utilitaires lourds neufs sont évaluées par les Parties à une session de
-l’Organe exécutif en vue d’amender les annexes IV, V et VIII au plus tard deux ans
-après la date d’entrée en vigueur du présent Protocole.
-5. Chaque Partie applique les valeurs limites pour les carburants et les sources mobiles nouvelles visées à l’annexe VIII au plus tard dans les délais spécifiés à
+4. Les valeurs limites pour les chaudières et appareils de chauffage industriel,
+nouveaux ou déjà en place, d’une puissance thermique nominale supérieure à
+50 MWth et les véhicules utilitaires lourds neufs sont évaluées par les Parties à une
+session de l’Organe exécutif en vue d’amender les annexes IV, V et VIII au plus tard
+deux ans après la date d’entrée en vigueur du présent Protocole.
+5. Chaque Partie applique les valeurs limites pour les carburants et les sources
+mobiles nouvelles visées à l’annexe VIII au plus tard dans les délais spécifiés à
 l’annexe VII.
 6. Chaque Partie devrait appliquer les meilleures techniques disponibles aux sources
 mobiles et à chaque source fixe nouvelle ou existante, en tenant compte des documents d’orientation I à V adoptés par l’Organe exécutif à sa dix-septième session
@@ -295,10 +311,12 @@ mobiles et à chaque source fixe nouvelle ou existante, en tenant compte des doc
 7. Chaque Partie prend des mesures appropriées fondées notamment sur des critères
 scientifiques et économiques pour réduire les émissions de composés organiques
 volatils associées à l’utilisation de produits qui ne figurent pas dans l’annexe VI ou
-VIII. Au plus tard à la deuxième session de l’Organe exécutif après l’entrée en vigueur du présent Protocole, les Parties envisagent, en vue d’adopter une annexe sur
-les produits, y compris des critères pour le choix de ces produits, des valeurs limites
-concernant la teneur en composés organiques volatils des produits qui ne figurent
-pas dans l’annexe VI ou VIII, ainsi que les délais d’application de ces valeurs.
+VIII. Au plus tard à la deuxième session de l’Organe exécutif après l’entrée en
+vigueur du présent Protocole, les Parties envisagent, en vue d’adopter une annexe
+sur les produits, y compris des critères pour le choix de ces produits, des valeurs
+limites concernant la teneur en composés organiques volatils des produits qui ne
+figurent pas dans l’annexe VI ou VIII, ainsi que les délais d’application de ces
+valeurs.
 8. Chaque Partie, sous réserve des dispositions du par. 10:
 a)
 
@@ -363,7 +381,8 @@ soumettent à l’Organe exécutif leurs engagements respectifs en matière de r
 des émissions de soufre, d’oxydes d’azote et de composés organiques volatils, qui
 seront automatiquement incorporés dans l’annexe II.
 12. Les Parties, sous réserve des conclusions du premier examen prévu au par. 2 de
-l’art. 10, et au plus tard un an après l’achèvement de cet examen, entament des négociations sur de nouvelles obligations en matière de réduction des émissions.
+l’art. 10, et au plus tard un an après l’achèvement de cet examen, entament des
+négociations sur de nouvelles obligations en matière de réduction des émissions.
 Art. 4
 
 Echange d’informations et de technologie
@@ -371,7 +390,8 @@ Echange d’informations et de technologie
 1. Chaque Partie, agissant conformément à ses lois, règlements et pratiques ainsi
 qu’à ses obligations au titre du présent Protocole, crée des conditions propices à
 l’échange d’informations, de technologies et de techniques, dans le but de réduire les
-émissions de soufre, d’oxydes d’azote, d’ammoniac et de composés organiques volatils en s’attachant à promouvoir notamment:
+émissions de soufre, d’oxydes d’azote, d’ammoniac et de composés organiques
+volatils en s’attachant à promouvoir notamment:
 a)
 
 la constitution et l’actualisation de bases de données sur les meilleures techniques disponibles, dont celles qui permettent d’accroître l’efficacité énergétique, les brûleurs peu polluants et les bonnes pratiques agricoles respectueuses de l’environnement;
@@ -532,7 +552,8 @@ azotés, de composés organiques volatils et d’ozone sur la santé, les écosy
 
 Protection de l'équilibre écologique
 
-3. Toute Partie peut prendre des mesures plus strictes que celles prévues par le présent Protocole.
+3. Toute Partie peut prendre des mesures plus strictes que celles prévues par le
+présent Protocole.
 Art. 7
 
 Informations à communiquer
@@ -575,7 +596,8 @@ l’al. b), si l’Organe exécutif leur en fait la demande.
 2. Les informations à communiquer en application de l’al. a) du par. 1 seront
 conformes à la décision relative à la présentation et à la teneur des communications,
 que les Parties adopteront à une session de l’Organe exécutif. Les termes de cette
-décision seront revus, selon qu’il conviendra, pour déterminer tout élément à y ajouter concernant la présentation ou la teneur des informations à communiquer.
+décision seront revus, selon qu’il conviendra, pour déterminer tout élément à y
+ajouter concernant la présentation ou la teneur des informations à communiquer.
 
 10
 
@@ -597,7 +619,9 @@ Sur les calculs des bilans du soufre et de l’azote oxydé et réduit et des
 informations pertinentes sur le transport à longue distance de l’ozone et de
 ses précurseurs.
 
-Les Parties situées en dehors de la zone géographique des activités de l’EMEP mettent à disposition des informations similaires si l’Organe exécutif leur en fait la demande.
+Les Parties situées en dehors de la zone géographique des activités de l’EMEP
+mettent à disposition des informations similaires si l’Organe exécutif leur en fait la
+demande.
 4. L’Organe exécutif, conformément à l’al. b) du par. 2 de l’art. 10 de la Convention, prend les dispositions voulues pour la préparation d’informations sur les effets
 des dépôts de composés soufrés et azotés et des concentrations d’ozone.
 5. Aux sessions de l’Organe exécutif, les Parties prennent les dispositions voulues
@@ -702,7 +726,8 @@ Respect des obligations
 Le respect par chaque Partie des obligations qu’elle a contractées en vertu du présent
 Protocole est examiné périodiquement. Le Comité d’application créé par la décision
 1997/2 adoptée par l’Organe exécutif à sa quinzième session procède à ces examens
-et fait rapport aux Parties à une session de l’Organe exécutif conformément aux dispositions de l’annexe de cette décision et à tous amendements y relatifs.
+et fait rapport aux Parties à une session de l’Organe exécutif conformément aux
+dispositions de l’annexe de cette décision et à tous amendements y relatifs.
 
 12
 
@@ -753,9 +778,12 @@ de l’application du présent Protocole, les Parties concernées s’efforcent 
 par voie de négociation ou par tout autre moyen pacifique de leur choix. Les parties
 au différend informent l’Organe exécutif de leur différend.
 2. Lorsqu’elle ratifie, accepte ou approuve le présent Protocole ou y adhère, ou à
-tout moment par la suite, une Partie qui n’est pas une organisation d’intégration économique régionale peut déclarer dans un instrument écrit soumis au Dépositaire que
-pour tout différend lié à l’interprétation ou à l’application du Protocole, elle reconnaît comme obligatoire(s) ipso facto et sans accord spécial l’un des deux moyens de
-règlement ci-après ou les deux à l’égard de toute Partie acceptant la même obligation:
+tout moment par la suite, une Partie qui n’est pas une organisation d’intégration
+économique régionale peut déclarer dans un instrument écrit soumis au Dépositaire
+que pour tout différend lié à l’interprétation ou à l’application du Protocole, elle
+reconnaît comme obligatoire(s) ipso facto et sans accord spécial l’un des deux
+moyens de règlement ci-après ou les deux à l’égard de toute Partie acceptant la
+même obligation:
 
 13
 
@@ -780,16 +808,19 @@ procédures visées à l’al. b).
 expire conformément à ses propres termes ou jusqu’à l’expiration d’un délai de trois
 mois à compter de la date à laquelle une notification écrite de la révocation de cette
 déclaration a été déposée auprès du Dépositaire.
-4. Le dépôt d’une nouvelle déclaration, la notification de la révocation d’une déclaration ou l’expiration d’une déclaration n’affecte en rien la procédure engagée devant la Cour internationale de Justice ou le tribunal arbitral, à moins que les parties
-au différend n’en conviennent autrement.
-5. Sauf dans le cas où les parties à un différend ont accepté le même moyen de règlement prévu au par. 2, si, à l’expiration d’un délai de douze mois à compter de la
+4. Le dépôt d’une nouvelle déclaration, la notification de la révocation d’une déclaration ou l’expiration d’une déclaration n’affecte en rien la procédure engagée
+devant la Cour internationale de Justice ou le tribunal arbitral, à moins que les parties au différend n’en conviennent autrement.
+5. Sauf dans le cas où les parties à un différend ont accepté le même moyen de
+règlement prévu au par. 2, si, à l’expiration d’un délai de douze mois à compter de la
 date à laquelle une Partie a notifié à une autre Partie l’existence d’un différend entre
 elles, les Parties concernées ne sont pas parvenues à régler leur différend par les
 moyens visés au par. 1, le différend, à la demande de l’une quelconque des parties
 au différend, est soumis à conciliation.
 6. Aux fins du par. 5, une commission de conciliation est créée. La commission est
 composée de membres désignés, en nombre égal, par chaque partie concernée ou,
-lorsque les parties à la procédure de conciliation font cause commune, par l’ensemble de ces parties, et d’un président choisi conjointement par les membres ainsi désignés. La commission émet une recommandation que les parties au différend examinent de bonne foi.
+lorsque les parties à la procédure de conciliation font cause commune, par l’ensemble de ces parties, et d’un président choisi conjointement par les membres ainsi
+désignés. La commission émet une recommandation que les parties au différend
+examinent de bonne foi.
 Art. 12
 
 Annexes
@@ -829,7 +860,9 @@ au moins n’aient pas soumis cette notification.
 autre que celles visées au par. 3 en donne notification au Dépositaire par écrit dans
 un délai de quatre-vingt-dix jours à compter de la date de la communication de son
 adoption. Le Dépositaire informe sans retard toutes les Parties de la réception de
-cette notification. Une Partie peut à tout moment substituer une acceptation à sa notification antérieure et, après le dépôt d’un instrument d’acceptation auprès du Dépositaire, l’amendement à cette annexe prend effet à l’égard de cette Partie.
+cette notification. Une Partie peut à tout moment substituer une acceptation à sa
+notification antérieure et, après le dépôt d’un instrument d’acceptation auprès du
+Dépositaire, l’amendement à cette annexe prend effet à l’égard de cette Partie.
 6. Les ajustements à l’annexe II sont adoptés par consensus par les Parties présentes
 à une session de l’Organe exécutif et prennent effet à l’égard de toutes les Parties au
 présent Protocole le quatre-vingt-dixième jour qui suit la date à laquelle le Secrétaire
@@ -936,13 +969,19 @@ par les Parties sont récapitulées en vue d’être utilisées dans les modèle
 intégrée employés pour aider à fixer les plafonds d’émission indiqués à l’annexe II.
 B. Pour les Parties situées en Amérique du Nord
 2. Dans la partie orientale du Canada, les charges critiques combinées de soufre et
-d’azote pour les écosystèmes forestiers ont été déterminées conformément aux méthodes scientifiques et à des critères (étude des pluies acides au Canada, 1997) analogues à ceux utilisés dans le Manual on methodologies and criteria for mapping
-critical levels/loads and geographical areas where they are exceeded élaboré en vertu de la Convention. Dans cette partie du Canada, les valeurs de charges critiques
+d’azote pour les écosystèmes forestiers ont été déterminées conformément aux
+méthodes scientifiques et à des critères (étude des pluies acides au Canada, 1997)
+analogues à ceux utilisés dans le Manual on methodologies and criteria for mapping
+critical levels/loads and geographical areas where they are exceeded élaboré en
+vertu de la Convention. Dans cette partie du Canada, les valeurs de charges critiques
 (telles que définies à l’art. 1) d’acidité se rapportent à la concentration des sulfates
 dans les précipitations, exprimée en kg/ha/an. L’Alberta, dans la partie occidentale
 du Canada, où les niveaux des dépôts sont actuellement inférieurs aux limites écologiques, a adopté, pour l’acidité potentielle, les systèmes génériques de classification
 des charges critiques utilisés pour les sols en Europe. On obtient l’acidité potentielle
-en soustrayant le total des dépôts (humides et secs) de cations basiques du total correspondant au soufre et à l’azote. En plus des charges critiques pour l’acidité potentielle, l’Alberta a fixé des charges cibles et des charges de surveillance pour la gestion des émissions acidifiantes.
+en soustrayant le total des dépôts (humides et secs) de cations basiques du total
+correspondant au soufre et à l’azote. En plus des charges critiques pour l’acidité
+potentielle, l’Alberta a fixé des charges cibles et des charges de surveillance pour la
+gestion des émissions acidifiantes.
 3. Dans le cas des Etats-Unis d’Amérique, les effets de l’acidification sont évalués
 par l’étude de la sensibilité des écosystèmes, de la charge totale des écosystèmes en
 composés acidifiants et de l’incertitude associée aux mécanismes d’élimination de
@@ -968,8 +1007,10 @@ III. Niveaux critiques d’ozone
 A. Pour les Parties situées dans la zone géographique des activités de l’EMEP
 6. Les niveaux critiques (tels que définis à l’art. 1) d’ozone sont déterminés, pour
 protéger les plantes, conformément au Manual on methodologies and criteria for
-mapping critical levels/loads and geographical areas where they are exceeded élaboré en vertu de la Convention. Ils sont exprimés par un indice d’exposition cumulée au-delà d’une concentration limite d’ozone de 40 ppb (parties par milliard en
-volume). Cet indice d’exposition est appelé AOT40 (exposition cumulée au-delà
+mapping critical levels/loads and geographical areas where they are exceeded
+élaboré en vertu de la Convention. Ils sont exprimés par un indice d’exposition
+cumulée au-delà d’une concentration limite d’ozone de 40 ppb (parties par milliard
+en volume). Cet indice d’exposition est appelé AOT40 (exposition cumulée au-delà
 d’une concentration limite de 40 ppb). On calcule sa valeur en faisant la somme des
 différences entre les concentrations horaires (en ppb) et 40 ppb pour chaque heure
 durant laquelle la concentration est supérieure à 40 ppb.
@@ -982,8 +1023,8 @@ pour les cultures devrait permettre de protéger également d’autres plantes t
 les arbres et la végétation naturelle. Les travaux scientifiques se poursuivent en vue
 d’arriver à une interprétation plus différenciée des dépassements des niveaux critiques d’ozone pour la végétation.
 8. Un niveau critique d’ozone pour la santé est représenté par la valeur moyenne de
-120 μg/m3 sur 8 heures que préconisent les Directives de l’OMS concernant la qualité de l’air. En collaboration avec le Bureau régional de l’Europe de l’Organisation
-mondiale de la santé (EURO-OMS), un niveau critique exprimé par un indice,
+120 μg/m3 sur 8 heures que préconisent les Directives de l’OMS concernant la
+qualité de l’air. En collaboration avec le Bureau régional de l’Europe de l’Organisation mondiale de la santé (EURO-OMS), un niveau critique exprimé par un indice,
 l’AOT60 (exposition cumulée au-delà d’une concentration limite de 60 ppb), soit
 120 μg/m3, calculé sur une année, a été adopté en remplacement de celui indiqué
 dans les Directives de l’OMS concernant la qualité de l’air aux fins de son utilisation
@@ -1004,24 +1045,27 @@ Les plafonds d’émission figurant à l’annexe II sont définis en fonction d
 nécessaire pour respecter le standard pan-canadien pour l’ozone.
 10. Dans le cas des Etats-Unis d’Amérique, les niveaux critiques d’ozone sont fixés
 pour protéger avec une marge suffisante de sécurité la santé publique de tout effet
-nocif connu ou prévu et servent à établir une norme nationale de qualité de l’air ambiant. Les modèles d’évaluation intégrés et la norme de qualité de l’air aident à fixer
-les plafonds et/ou réductions d’émission pour les Etats-Unis d’Amérique indiqués à
-l’annexe II.
+nocif connu ou prévu et servent à établir une norme nationale de qualité de l’air
+ambiant. Les modèles d’évaluation intégrés et la norme de qualité de l’air aident à
+fixer les plafonds et/ou réductions d’émission pour les Etats-Unis d’Amérique
+indiqués à l’annexe II.
 
 20
 
 Réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique
 
 0.814.327
-Annexe II
+Annexe II9
 
 Plafonds d’émission
-Les plafonds d’émission indiqués dans les tableaux ci-après correspondent aux dispositions des par. 1 et 10 de l’art. 3 du présent Protocole. Les niveaux des émissions
-de 1980 et 1990 et les pourcentages de réduction des émissions ne sont donnés que
-pour information.
-Plafonds d’émission pour le soufre (en milliers de tonnes de SO2 par an)
+Les plafonds d’émission indiqués dans les tableaux ci-après correspondent aux
+dispositions des par. 1 et 10 de l’art. 3 du présent Protocole. Les niveaux des émissions de 1980 et 1990 et les pourcentages de réduction des émissions ne sont donnés
+que pour information.
 Tableau 1
+Plafonds d’émission pour le soufre (en milliers de tonnes de SO2 par an)
 Partie
+
+Niveaux des émissions
 
 Arménie
 Autriche
@@ -1031,6 +1075,7 @@ Bulgarie
 Canada (niveau national)a
 ZGEP (ZGOS)
 Croatie
+Chypre
 République tchèque
 Danemark
 Finlande
@@ -1046,11 +1091,8 @@ Lituanie
 Luxembourg
 Pays-Bas
 Norvège
-Pologne
-Portugal
-République de Moldova
+9
 
-Niveaux des émissions
 1980
 
 1990
@@ -1063,6 +1105,7 @@ Niveaux des émissions
 4 643
 3 135
 150
+28
 2 257
 450
 584
@@ -1078,9 +1121,6 @@ Niveaux des émissions
 24
 490
 137
-4 100
-266
-308
 
 73
 91
@@ -1090,6 +1130,7 @@ Niveaux des émissions
 3 236
 1 873
 180
+46
 1 876
 182
 260
@@ -1105,16 +1146,14 @@ Niveaux des émissions
 15
 202
 53
-3 210
-362
-265
 
 Plafonds
 d’émission
 pour 2010
 
 Pourcentage de
-réduction des émissions pour 2010
+réduction des
+émissions pour 2010
 (année de base 1990)
 
 73
@@ -1124,12 +1163,13 @@ réduction des émissions pour 2010
 856
 
 0%
-– 57 %
-– 25 %
-– 72 %
-– 57 %
+–57 %
+–25 %
+–72 %
+–57 %
 
 70
+39
 283
 55
 116
@@ -1145,29 +1185,27 @@ réduction des émissions pour 2010
 4
 50
 22
-1397
-170
-135
 
-– 61 %
-– 85 %
-– 70 %
-– 55 %
-– 68 %
-– 90 %
-7%
-– 46 %
-– 76 %
-– 70 %
-– 10 %
-– 27 %
-– 35 %
-– 73 %
-– 75 %
-– 58 %
-– 56 %
-– 53 %
-– 49 %
+–61 %
+–15 %
+–85 %
+–70 %
+–55 %
+–68 %
+–90 %
++7 %
+–46 %
+–76 %
+–70 %
+–10 %
+–27 %
+–35 %
+–73 %
+–75 %
+–58 %
+
+Nouvelle teneur selon l'ajustement entré en vigueur le 24 avril 2006 (RO 2006 1885).
+
 21
 
 0.814.327
@@ -1176,6 +1214,9 @@ Partie
 
 Niveaux des émissions
 
+Pologne
+Portugal
+République de Moldova
 Roumanie
 Fédération de Russieb
 ZGEB
@@ -1201,6 +1242,9 @@ Protection de l'équilibre écologique
 
 1990
 
+4 100
+266
+308
 1 055
 7 161
 1 062
@@ -1212,6 +1256,9 @@ Protection de l'équilibre écologique
 3 849
 4 863
 
+3 210
+362
+265
 1 311
 4 460
 1 133
@@ -1232,12 +1279,19 @@ d’émission
 pour 2010
 
 Pourcentage de
-réduction des émissions pour 2010
+réduction des
+émissions pour 2010
 (année de base 1990)
 
+1397
+170
+135
 918
 
-– 30 %
+–56 %
+–53 %
+–49 %
+–30 %
 
 635
 110
@@ -1248,29 +1302,32 @@ réduction des émissions pour 2010
 1457
 625
 
-– 44 %
-– 80 %
-– 86 %
-– 65 %
-– 44 %
-– 40 %
-– 48 %
-– 83 %
+–44 %
+–80 %
+–86 %
+–65 %
+–44 %
+–40 %
+–48 %
+–83 %
 
 4059
 
-– 75 %
+–75 %
 
 Au moment de la ratification, de l’acceptation ou de l’approbation du présent Protocole
-ou de l’adhésion à celui-ci, le Canada devra soumettre un plafond d’émission pour le soufre applicable soit au niveau national soit dans sa ZGEP, et s’efforcera de fournir un plafond d’émission pour 2010. La ZGEP pour le soufre correspondra à la Zone de gestion
+ou de l’adhésion à celui-ci, le Canada devra soumettre un plafond d’émission pour le
+soufre applicable soit au niveau national soit dans sa ZGEP, et s’efforcera de fournir un
+plafond d’émission pour 2010. La ZGEP pour le soufre correspondra à la Zone de gestion
 des oxydes de soufre (ZGOS), désignée ZGOS du sud-est canadien en application de
 l’annexe III du Protocole à la Convention de 1979 sur la pollution atmosphérique
 transfrontière à longue distance, relatif à une nouvelle réduction des émissions de soufre,
-adopté à Oslo le 14 juin 1994. Cette zone couvre une superficie de 1 million de km2 englobant tout le territoire des provinces de l’Île du Prince-Edouard, de la Nouvelle-Ecosse
-et du Nouveau-Brunswick, tout le territoire de la province du Québec au sud d’une ligne
-droite allant du Havre-Saint-Pierre, sur la côte septentrionale du golfe du Saint-Laurent au
-point où la frontière Québec-Ontario coupe la côte de la baie James, ainsi que tout le territoire de la province de l’Ontario au sud d’une ligne droite allant du point où la frontière
-Ontario-Québec coupe la côte de la baie James au fleuve Nipigon, près de la rive septentrionale du lac Supérieur.
+adopté à Oslo le 14 juin 1994. Cette zone couvre une superficie de 1 million de km2
+englobant tout le territoire des provinces de l’Île du Prince-Edouard, de la NouvelleEcosse et du Nouveau-Brunswick, tout le territoire de la province du Québec au sud d’une
+ligne droite allant du Havre-Saint-Pierre, sur la côte septentrionale du golfe du SaintLaurent au point où la frontière Québec-Ontario coupe la côte de la baie James, ainsi que
+tout le territoire de la province de l’Ontario au sud d’une ligne droite allant du point où la
+frontière Ontario-Québec coupe la côte de la baie James au fleuve Nipigon, près de la rive
+septentrionale du lac Supérieur.
 Les chiffres concernent la partie européenne située dans la zone géographique des
 activités de l’EMEP.
 Au moment de la ratification, de l’acceptation ou de l’approbation du présent Protocole
@@ -1280,20 +1337,17 @@ provenant de sources mobiles et de sources fixes applicables soit au niveau nati
 dans une ZGEP s’ils ont désigné une ZGEP pour le soufre aux fins d’inclusion à l’annexe
 III; b) une valeur correspondant au niveau estimatif total des émissions de soufre en 1990,
 soit au niveau national soit dans la ZGEP; c) une indication du niveau total des émissions
-de soufre pour 2010, soit au niveau national soit dans la ZGEP; d) des estimations
-connexes du pourcentage de réduction des émissions de soufre. La valeur visée au point
-b) sera incorporée dans le tableau et les données visées aux points a), c) et d) feront
-l’objet d’une note.
+de soufre pour 2010, soit au niveau national soit dans la ZGEP; d) des estimations connexes du pourcentage de réduction des émissions de soufre. La valeur visée au point b) sera
+incorporée dans le tableau et les données visées aux points a), c) et d) feront l’objet d’une
+note.
 
 Réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique
 
-Plafonds d’émission pour les oxydes d’azote
-(en milliers de tonnes de NO2 par an)
-
 0.814.327
-
 Tableau 2
 
+Plafonds d’émission pour les oxydes d’azote
+(en milliers de tonnes de NO2 par an)
 Partie
 
 Niveaux des
@@ -1313,6 +1367,7 @@ Belgique
 Bulgarie
 Canadaa
 Croatie
+Chypre
 République tchèque
 Danemark
 Finlande
@@ -1347,6 +1402,7 @@ Suisse
 361
 2 104
 87
+18
 742
 282
 300
@@ -1381,12 +1437,13 @@ Suisse
 266
 
 0%
-– 45 %
-– 11 %
-– 47 %
-– 26 %
+–45 %
+–11 %
+–47 %
+–26 %
 
 87
+23
 286
 127
 170
@@ -1408,25 +1465,26 @@ Suisse
 437
 
 0%
-– 61 %
-– 55 %
-– 43 %
-– 54 %
-– 60 %
++28 %
+–61 %
+–55 %
+–43 %
+–54 %
+–60 %
 0%
-– 17 %
-– 43 %
-– 48 %
-– 10 %
-– 41 %
-– 30 %
-– 52 %
-– 54 %
-– 28 %
-– 31 %
-– 25 %
-– 10 %
-– 20 %
+–17 %
+–43 %
+–48 %
+–10 %
+–41 %
+–30 %
+–52 %
+–54 %
+–28 %
+–31 %
+–25 %
+–10 %
+–20 %
 
 265
 130
@@ -1435,12 +1493,12 @@ Suisse
 148
 79
 
-– 26 %
-– 42 %
-– 27 %
-– 24 %
-– 56 %
-– 52 %
+–26 %
+–42 %
+–27 %
+–24 %
+–56 %
+–52 %
 23
 
 0.814.327
@@ -1470,14 +1528,14 @@ Communauté européenne
 1222
 1181
 
-– 35 %
-– 56 %
+–35 %
+–56 %
 
 13 161
 
 6671
 
-– 49 %
+–49 %
 
 a
 
@@ -1502,11 +1560,9 @@ ZGEP; d) des estimations connexes du pourcentage de réduction des émissions d�
 d’azote. La valeur visée du point b) sera incorporée dans le tableau et les données visées
 aux points a), c) et d) feront l’objet d’une note.
 
+Tableau 3
 Plafonds d’émission pour l’ammoniac
 (en milliers de tonnes de NH3 par an)
-
-Tableau 3
-
 Partie
 
 Niveaux des
@@ -1525,13 +1581,13 @@ Bélarus
 Belgique
 Bulgarie
 Croatie
+Chypre
 République tchèque
 Danemark
 Finlande
 France
 Allemagne
 Grèce
-Hongrie
 
 25
 81
@@ -1539,13 +1595,13 @@ Hongrie
 107
 144
 37
+7
 156
 122
 35
 814
 764
 80
-124
 
 25
 66
@@ -1553,27 +1609,27 @@ Hongrie
 74
 108
 30
+9
 101
 69
 31
 780
 550
 73
-90
 
 0%
-– 19 %
-– 28 %
-– 31 %
-– 25 %
-– 19 %
-– 35 %
-– 43 %
-– 11 %
-– 4%
-– 28 %
-– 9%
-– 27 %
+–19 %
+–28 %
+–31 %
+–25 %
+–19 %
++29 %
+–35 %
+–43 %
+–11 %
+–4 %
+–28 %
+–9 %
 
 24
 
@@ -1593,6 +1649,7 @@ Pourcentage de réduction
 des émissions pour 2010
 (année de base 1990)
 
+Hongrie
 Irlande
 Italie
 Lettonie
@@ -1616,6 +1673,7 @@ Ukraine
 Royaume-Uni
 Communauté européenne
 
+124
 126
 466
 44
@@ -1639,6 +1697,7 @@ Communauté européenne
 333
 3671
 
+90
 116
 419
 44
@@ -1652,18 +1711,19 @@ Communauté européenne
 42
 210
 
-– 8%
-– 10 %
+–27 %
+–8 %
+–10 %
 0%
 0%
 0%
 0%
-– 43 %
+–43 %
 0%
-– 8%
-10 %
-– 14 %
-– 30 %
+–8 %
++10 %
+–14 %
+–30 %
 
 49
 39
@@ -1675,15 +1735,15 @@ Communauté européenne
 297
 3129
 
-– 20 %
-– 37 %
-– 17 %
-1%
-– 7%
-– 13 %
-– 19 %
-– 11 %
-– 15 %
+–20 %
+–37 %
+–17 %
++1 %
+–7 %
+–13 %
+–19 %
+–11 %
+–15 %
 
 a
 
@@ -1696,9 +1756,9 @@ activités de l’EMEP.
 
 Protection de l'équilibre écologique
 
+Tableau 4
 Plafonds d’émission pour les composés organiques volatils
 (en milliers de tonnes de COV par an)
-Tableau 4
 Partie
 
 Niveaux des
@@ -1718,6 +1778,7 @@ Belgique
 Bulgarie
 Canadaa
 Croatie
+Chypre
 République tchèque
 Danemark
 Finlande
@@ -1752,6 +1813,7 @@ Suisse
 217
 2 880
 105
+18
 435
 178
 209
@@ -1786,12 +1848,13 @@ Suisse
 185
 
 0%
-– 55 %
-– 42 %
-– 56 %
-– 15 %
+–55 %
+–42 %
+–56 %
+–15 %
 
 90
+14
 220
 85
 130
@@ -1812,26 +1875,27 @@ Suisse
 100
 523
 
-– 14 %
-– 49 %
-– 52 %
-– 38 %
-– 63 %
-– 69 %
-– 30 %
-– 33 %
-– 72 %
-– 48 %
-– 11 %
-– 45 %
-– 11 %
-– 55 %
-– 62 %
-– 37 %
-– 4%
-– 68 %
-– 36 %
-– 15 %
+–14 %
+–22 %
+–49 %
+–52 %
+–38 %
+–63 %
+–69 %
+–30 %
+–33 %
+–72 %
+–48 %
+–11 %
+–45 %
+–11 %
+–55 %
+–62 %
+–37 %
+–4 %
+–68 %
+–36 %
+–15 %
 
 165
 140
@@ -1840,12 +1904,12 @@ Suisse
 241
 144
 
-– 19 %
-– 6%
-– 5%
-– 39 %
-– 54 %
-– 51 %
+–19 %
+–6 %
+–5 %
+–39 %
+–54 %
+–51 %
 
 26
 
@@ -1876,14 +1940,14 @@ Communauté européenne
 797
 1200
 
-– 42 %
-– 53 %
+–42 %
+–53 %
 
 15 353
 
 6600
 
-– 57 %
+–57 %
 
 a
 
@@ -1898,12 +1962,16 @@ Les chiffres concernent la partie européenne située dans la zone géographique
 activités de l’EMEP.
 Au moment de la ratification, de l’acceptation ou de l’approbation du présent Protocole
 ou de l’adhésion à celui-ci, les Etats-Unis d’Amérique devront fournir pour inclusion dans
-la présente annexe: a) les mesures précises de réduction des émissions de composés organiques volatils provenant de sources mobiles et de sources fixes applicables soit au niveau
-national soit dans une ZGEP, s’ils ont désigné une ZGEP pour les composés organiques
-volatils aux fins d’inclusion à l’annexe III; b) une valeur correspondant au niveau estimatif total des émissions de composés organiques volatils en 1990, soit au niveau national
-soit dans la ZGEP; c) une indication du niveau total des émissions de composés organiques volatils pour 2010, soit au niveau national soit dans la ZGEP;
+la présente annexe: a) les mesures précises de réduction des émissions de composés
+organiques volatils provenant de sources mobiles et de sources fixes applicables soit au
+niveau national soit dans une ZGEP, s’ils ont désigné une ZGEP pour les composés
+organiques volatils aux fins d’inclusion à l’annexe III; b) une valeur correspondant au
+niveau estimatif total des émissions de composés organiques volatils en 1990, soit au
+niveau national soit dans la ZGEP; c) une indication du niveau total des émissions de
+composés organiques volatils pour 2010, soit au niveau national soit dans la ZGEP;
 d) des estimations connexes du pourcentage de réduction des émissions des composés
-organiques volatils. La valeur visée au point b) sera incorporée dans le tableau et les données visées aux points a), c) et d) feront l’objet d’une note.
+organiques volatils. La valeur visée au point b) sera incorporée dans le tableau et les
+données visées aux points a), c) et d) feront l’objet d’une note.
 
 27
 
@@ -1919,7 +1987,8 @@ ZGEP de la Fédération de Russie
 La ZGEP est la zone comprenant l’oblast de Murmansk, la République de Carélie,
 l’oblast de Léningrad (y compris Saint-Pétersbourg), l’oblast de Pskov, l’oblast de
 Novgorod et l’oblast de Kaliningrad. La frontière de la ZGEP coïncide avec les
-frontières d’Etat et les limites administratives de ces sujets de la Fédération de Russie.
+frontières d’Etat et les limites administratives de ces sujets de la Fédération de
+Russie.
 
 28
 
@@ -1933,7 +2002,8 @@ de sources fixes
 1. La section A s’applique aux Parties autres que le Canada et les Etats-Unis
 d’Amérique, la section B au Canada et la section C aux Etats-Unis d’Amérique.
 A. Parties autres que le Canada et les Etats-Unis d’Amérique
-2. Aux fins de la section A, sauf dans le cas du tableau 2 et des par. 11 et 12, on entend par valeur limite, la quantité d’une substance gazeuse contenue dans les gaz
+2. Aux fins de la section A, sauf dans le cas du tableau 2 et des par. 11 et 12, on
+entend par valeur limite, la quantité d’une substance gazeuse contenue dans les gaz
 résiduaires d’une installation, qui ne doit pas être dépassée. Sauf indication
 contraire, elle est calculée en masse de polluant par volume de gaz résiduaires (et
 exprimée en mg/m3), en supposant des conditions normales de température et de
@@ -1942,11 +2012,12 @@ teneur en oxygène des effluents gazeux, on retiendra les valeurs indiquées dan
 tableaux ci-après pour chaque catégorie de sources. La dilution effectuée dans le but
 de diminuer les concentrations de polluants dans les gaz résiduaires n’est pas autorisée. Les phases de démarrage et d’arrêt et les opérations d’entretien du matériel sont
 exclues.
-3. Les émissions doivent être surveillées dans tous les cas9. Le respect des valeurs
+3. Les émissions doivent être surveillées dans tous les cas10. Le respect des valeurs
 limites doit être vérifié. On peut appliquer différentes méthodes de vérification –
 mesures continues ou intermittentes, agrément de type ou toute autre méthode techniquement valable.
 4. Les méthodes de prélèvement et d’analyse d’échantillons de polluants ainsi que
-les méthodes de mesure de référence pour l’étalonnage des systèmes de mesure doivent être conformes aux normes fixées par le Comité européen de normalisation
+les méthodes de mesure de référence pour l’étalonnage des systèmes de mesure
+doivent être conformes aux normes fixées par le Comité européen de normalisation
 (CEN) ou par l’Organisation internationale de normalisation (ISO). En attendant la
 mise au point de normes CEN ou ISO, il y aura lieu d’appliquer les normes nationales.
 5. Les mesures des émissions devraient être effectuées en continu lorsque les émissions de SO2 sont supérieures à 75 kg/h.
@@ -1958,7 +2029,7 @@ d’émission sont respectées si a) aucune des valeurs moyennes mensuelles ne d
 les valeurs limites; et b) 97 % de toutes les valeurs moyennes calculées sur 48 heures
 ne dépassent pas 110 % des valeurs limites.
 
-9
+10
 
 La surveillance doit être conçue comme un tout, comprenant la mesure des émissions,
 le bilan massique, etc. Elle peut être effectuée de façon continue ou intermittente.
@@ -1987,7 +2058,8 @@ Valeur limite
 
 Autre possibilité
 pour le rendement
-d’épuration des combustibles solides
+d’épuration des
+combustibles solides
 domestiques
 
 50–100
@@ -2037,7 +2109,8 @@ installations existantes
 linéaire)
 400
 
-Combustibles gazeux en général, installations nouvelles et existantes
+Combustibles gazeux en général,
+installations nouvelles et existantes
 
 35
 
@@ -2073,7 +2146,8 @@ Valeur limite
 
 Autre possibilité
 pour le rendement
-d’épuration des combustibles solides
+d’épuration des
+combustibles solides
 domestiques
 
 nouvelles 200
@@ -2142,7 +2216,8 @@ moyens destinés à être utilisés comme combustibles, et dont au moins 85 % en
 y compris les pertes de distillation, distillent à 350 °C. Les carburants utilisés pour les
 véhicules routiers et autres et les tracteurs agricoles sont exclus de cette définition. Le
 gazole à usage marin est inclus dans cette définition s’il répond à la description ci-dessus
-ou s’il a une viscosité ou une densité qui entre dans les fourchettes de viscosité ou de densité définies pour les distillats marins au tableau I de la norme ISO 8217 (1996).
+ou s’il a une viscosité ou une densité qui entre dans les fourchettes de viscosité ou de
+densité définies pour les distillats marins au tableau I de la norme ISO 8217 (1996).
 
 11. Installations Claus: pour les installations qui produisent plus de 50 Mg de soufre
 par jour:
@@ -2155,10 +2230,12 @@ b)
 Désulfuration de 97 % pour les installations existantes.
 
 12. Production de dioxyde de titane: dans les installations nouvelles et existantes,
-les rejets résultant des phases de digestion et de calcination dans le processus de fabrication de dioxyde de titane doivent être ramenés à une valeur ne dépassant pas
+les rejets résultant des phases de digestion et de calcination dans le processus de
+fabrication de dioxyde de titane doivent être ramenés à une valeur ne dépassant pas
 10 kg d’équivalent SO2 par Mg de dioxyde de titane produit.
 B. Canada
-13. Les valeurs limites pour la réduction des émissions de dioxyde de soufre provenant des sources fixes nouvelles entrant dans la catégorie de source fixe ci-après seront déterminées d’après les renseignements disponibles sur les techniques et les
+13. Les valeurs limites pour la réduction des émissions de dioxyde de soufre provenant des sources fixes nouvelles entrant dans la catégorie de source fixe ci-après
+seront déterminées d’après les renseignements disponibles sur les techniques et les
 niveaux de réduction, notamment les valeurs limites appliquées dans d’autres pays,
 et le document suivant: Gazette du Canada, partie I. Ministère de l’environnement.
 Lignes directrices nationales sur les dégagements des centrales thermiques nouvelles. 15 mai 1993, p. 1633 à 1638.
@@ -2237,27 +2314,32 @@ de sources fixes
 d’Amérique, la section B au Canada et la section C aux Etats-Unis d’Amérique.
 A. Parties autres que le Canada et les Etats-Unis d’Amérique
 2. Aux fins de la section A, on entend par valeur limite la quantité d’une substance
-gazeuse contenue dans les gaz résiduaires d’une installation, qui ne doit pas être dépassée. Sauf indication contraire, elle est calculée en masse de polluant par volume
-de gaz résiduaires (et exprimée en mg/m3), en supposant des conditions normales de
-température et de pression pour des gaz secs (volume à 273,15 K, 101,3 kPa). En ce
-qui concerne la teneur en oxygène des effluents gazeux, on retiendra les valeurs indiquées dans les tableaux ci-après pour chaque catégorie de sources. La dilution effectuée dans le but de diminuer les concentrations de polluants dans les gaz résiduaires n’est pas autorisée. Les valeurs limites s’appliquent en général à la somme de
-NO et NO2, couramment désignée par NOx, exprimée en NO2. Les phases de démarrage et d’arrêt et les opérations d’entretien du matériel sont exclues.
-3. Les émissions doivent être surveillées10 dans tous les cas. Le respect des valeurs
+gazeuse contenue dans les gaz résiduaires d’une installation, qui ne doit pas être
+dépassée. Sauf indication contraire, elle est calculée en masse de polluant par
+volume de gaz résiduaires (et exprimée en mg/m3), en supposant des conditions
+normales de température et de pression pour des gaz secs (volume à 273,15 K,
+101,3 kPa). En ce qui concerne la teneur en oxygène des effluents gazeux, on retiendra les valeurs indiquées dans les tableaux ci-après pour chaque catégorie de sources. La dilution effectuée dans le but de diminuer les concentrations de polluants
+dans les gaz résiduaires n’est pas autorisée. Les valeurs limites s’appliquent en
+général à la somme de NO et NO2, couramment désignée par NOx, exprimée en
+NO2. Les phases de démarrage et d’arrêt et les opérations d’entretien du matériel
+sont exclues.
+3. Les émissions doivent être surveillées11 dans tous les cas. Le respect des valeurs
 limites doit être vérifié. On peut appliquer différentes méthodes de vérification –
 mesures continues ou intermittentes, agrément de type ou toute autre méthode techniquement valable.
 4. Les méthodes de prélèvement et d’analyse d’échantillons des polluants ainsi que
-les méthodes de mesure de référence pour l’étalonnage des systèmes de mesure doivent être conformes aux normes fixées par le Comité européen de normalisation
+les méthodes de mesure de référence pour l’étalonnage des systèmes de mesure
+doivent être conformes aux normes fixées par le Comité européen de normalisation
 (CEN) ou par l’Organisation internationale de normalisation (ISO). En attendant la
 mise au point de normes CEN ou ISO, il y aura lieu d’appliquer les normes nationales.
 5. Les mesures des émissions devraient être effectuées en continu lorsque les émissions de NOx sont supérieures à 75 kg/heure.
 6. En cas de mesures en continu, sauf pour les installations de combustion existantes visées au tableau 1, les normes d’émission sont respectées si les valeurs moyennes journalières calculées ne dépassent pas la valeur limite et si aucune valeur
 horaire ne dépasse de 100 % la valeur limite.
-7. En cas de mesures en continu pour les installations de combustion existantes visées au tableau 1, les normes d’émission sont respectées si a) aucune des valeurs
+7. En cas de mesures en continu pour les installations de combustion existantes
+visées au tableau 1, les normes d’émission sont respectées si a) aucune des valeurs
 moyennes mensuelles ne dépasse les valeurs limites et b) 95 % de toutes les valeurs
 moyennes calculées sur 48 heures ne dépassent pas 110 % des valeurs limites
 d’émission.
-
-10
+11
 
 34
 
@@ -2270,7 +2352,8 @@ Réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique
 
 8. En cas de mesures intermittentes, il faut au minimum, pour que les normes
 d’émission soient respectées, que la valeur moyenne déterminée en fonction d’un
-nombre approprié de mesures effectuées dans des conditions représentatives ne dépasse pas la valeur de la norme d’émission.
+nombre approprié de mesures effectuées dans des conditions représentatives ne
+dépasse pas la valeur de la norme d’émission.
 9. Chaudières et appareils de chauffage industriel de puissance thermique nominale
 supérieure à 50 MWth:
 
@@ -2356,7 +2439,8 @@ autres combustibles.
 
 Réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique
 
-10. Turbines à combustion continentales d’une puissance thermique nominale supérieure à 50 MWth: les valeurs limites pour les émissions de NOx exprimées en
+10. Turbines à combustion continentales d’une puissance thermique nominale
+supérieure à 50 MWth: les valeurs limites pour les émissions de NOx exprimées en
 mg/Nm3 (d’une teneur en O2 de 15 %) sont calculées pour une seule turbine. Les
 valeurs limites indiquées dans le tableau 2 s’appliquent uniquement aux turbines
 dont la charge est supérieure à 70 %.
@@ -2484,8 +2568,9 @@ Ateliers d’agglomération nouveaux et existants
 a
 
 Production et transformation des métaux: installations de grillage ou d’agglomération de
-minerais, fonderies et aciéries (première ou deuxième fusion), y compris en coulée continue, d’une capacité supérieure à 2,5 Mg/heure, installations de transformation des métaux
-ferreux (laminoirs à chaud > 20 Mg/heure d’acier brut).
+minerais, fonderies et aciéries (première ou deuxième fusion), y compris en coulée
+continue, d’une capacité supérieure à 2,5 Mg/heure, installations de transformation des
+métaux ferreux (laminoirs à chaud > 20 Mg/heure d’acier brut).
 
 14. Production d’acide nitrique:
 Valeurs limites pour les émissions de NOx provenant d’installations
@@ -2530,7 +2615,9 @@ mars 1998. PN1285.
 Protection de l'équilibre écologique
 
 C. Etats-Unis d’Amérique
-16. Les valeurs limites pour la réduction des émissions de NOx provenant des sources fixes nouvelles entrant dans les catégories de sources fixes ci-après sont indiquées dans les documents suivants:
+16. Les valeurs limites pour la réduction des émissions de NOx provenant des
+sources fixes nouvelles entrant dans les catégories de sources fixes ci-après sont
+indiquées dans les documents suivants:
 
 40
 
@@ -2816,11 +2903,11 @@ dommages génétiques héréditaires ou le cancer par inhalation, diminuer
 la fécondité ou nuire à l’enfant in utero.
 4. Il est satisfait aux prescriptions ci-après:
 
-11
+12
 
 a)
 
-Les émissions de COVNM doivent être surveillées11 et le respect des valeurs
+Les émissions de COVNM doivent être surveillées12 et le respect des valeurs
 limites vérifié. On peut appliquer différentes méthodes de vérification – mesures continues ou intermittentes, agrément de type ou toute autre méthode
 techniquement valable; en outre, ces méthodes doivent être viables sur le
 plan économique;
@@ -2922,7 +3009,8 @@ dérogation en faveur de cette installation à condition qu’il n’y ait pas l
 craindre des risques importants pour la santé ou l’environnement. Pour chaque dérogation, l’exploitant doit démontrer à la satisfaction de l’autorité
 compétente que la meilleure technique disponible est utilisée.
 
-7. Les valeurs limites pour les émissions de COV provenant des catégories de sources définies au par. 3 sont celles indiquées aux par. 8 à 21 ci-après.
+7. Les valeurs limites pour les émissions de COV provenant des catégories de
+sources définies au par. 3 sont celles indiquées aux par. 8 à 21 ci-après.
 8. Stockage et distribution d’essence:
 Valeurs limites pour les émissions de COV provenant
 des opérations de stockage et de distribution d’essence,
@@ -2939,13 +3027,15 @@ desservant les installations de stockage
 et de distribution dans les dépôts
 des raffineries ou les terminaux
 
-5000 m3 de débit annuel d’essence
+5000 m3 de débit
+annuel d’essence
 
 10 g COV/Nm3
 méthane compris
 
 Note: Les vapeurs déplacées au cours des opérations de remplissage des réservoirs de stockage
-de l’essence doivent être récupérées soit dans d’autres réservoirs de stockage soit dans des dispositifs antiémissions respectant les valeurs limites indiquées dans le tableau ci-dessus.
+de l’essence doivent être récupérées soit dans d’autres réservoirs de stockage soit dans des
+dispositifs antiémissions respectant les valeurs limites indiquées dans le tableau ci-dessus.
 
 47
 
@@ -3078,14 +3168,18 @@ ou > 3500 châssis
 70 g COVNM/m2
 revêtus/an)
 
-Installations nouvelles, revêtement de ca- >15 (≤ 5000 unités
-bines de camions neufs (N1, N2, N3)
+Installations nouvelles, revêtement de
+cabines de camions neufs (N1, N2, N3)
+
+>15 (≤ 5000 unités
 revêtues/an)
 
 65 g COVNM/m2
 
-Installations nouvelles, revêtement de ca- >15 (> 5000 unités
-bines de camions neufs (N1, N2, N3)
+Installations nouvelles, revêtement de
+cabines de camions neufs (N1, N2, N3)
+
+>15 (> 5000 unités
 revêtues/an)
 
 55 g COVNM/m2
@@ -3181,8 +3275,10 @@ b
 Pour une consommation de solvant ≤ 15 Mg/an (revêtement de véhicules automobiles),
 ce sont les valeurs indiquées au tableau 14 (Finition de véhicules) qui s’appliquent.
 Les valeurs limites totales sont exprimées en fonction du rapport de la masse de solvant
-(g) émise à la superficie du produit (en m2). Par superficie du produit, on entend la superficie représentant la somme de la surface totale d’application d’un revêtement par électrophorèse et de la superficie de tous les éléments qui peuvent être ajoutés lors des phases
-successives de l’opération, sur lesquels sont appliqués les mêmes revêtements.
+(g) émise à la superficie du produit (en m2). Par superficie du produit, on entend la
+superficie représentant la somme de la surface totale d’application d’un revêtement par
+électrophorèse et de la superficie de tous les éléments qui peuvent être ajoutés lors des
+phases successives de l’opération, sur lesquels sont appliqués les mêmes revêtements.
 La surface de la zone d’application d’un revêtement par électrophorèse est calculée au
 moyen de la formule suivante: (2 x poids total de l’enveloppe): (épaisseur moyenne de la
 tôle x densité de la tôle).
@@ -3249,7 +3345,8 @@ consommation
 de solvant
 (Mg/an)
 
-La valeur limite s’applique aux opérations d’application du revêtement et de séchage effectuées dans des conditions prescrites de confinement.
+La valeur limite s’applique aux opérations d’application du revêtement et de séchage
+effectuées dans des conditions prescrites de confinement.
 Lorsqu’il n’est pas possible de procéder dans des conditions de confinement (construction
 navale, revêtement d’aéronefs, etc.), les installations peuvent être dispensées de
 l’application de ces valeurs. Le programme de réduction visé à l’al. a) du par. 6 doit alors
@@ -3257,7 +3354,8 @@ l’application de ces valeurs. Le programme de réduction visé à l’al. a) d
 que cette option n’est pas applicable sur le plan technique et économique. Dans ce cas,
 l’exploitant devra démontrer à la satisfaction de l’autorité compétente que la meilleure
 technique disponible est utilisée.
-La première valeur concerne les opérations de séchage, la seconde l’application du revêtement.
+La première valeur concerne les opérations de séchage, la seconde l’application du
+revêtement.
 Lorsque, dans le revêtement de textiles, les techniques employées permettent de réutiliser
 les solvants récupérés, la valeur limite est portée à 150 mg C/Nm3 au total pour le séchage
 et le revêtement.
@@ -3378,13 +3476,15 @@ COVNM.
 On peut appliquer une valeur limite totale de 3 % du solvant utilisé au lieu de la limite de
 concentration dans les gaz résiduaires et de la valeur limite pour les émissions fugaces de
 COVNM.
-La valeur limite pour les émissions fugaces n’inclut pas les solvants vendus avec les préparations en récipient scellé.
+La valeur limite pour les émissions fugaces n’inclut pas les solvants vendus avec les
+préparations en récipient scellé.
 
 0.814.327
 
 Réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique
 
-15. Impression (flexographie, impression sur rotative offset par thermofixation, rotogravure d’édition, etc.):
+15. Impression (flexographie, impression sur rotative offset par thermofixation,
+rotogravure d’édition, etc.):
 Valeurs limites pour les émissions de COVNM provenant
 des procédés d’impression
 Tableau 9
@@ -3518,14 +3618,16 @@ c
 
 d
 
-Lorsque les techniques employées permettent de réutiliser les solvants récupérés, la valeur limite est portée à 150 mg C/Nm3.
+Lorsque les techniques employées permettent de réutiliser les solvants récupérés, la
+valeur limite est portée à 150 mg C/Nm3.
 On peut appliquer une valeur limite totale de 5 % du solvant utilisé au lieu de la limite de
 concentration dans les gaz résiduaires et de la valeur limite pour les émissions fugaces de
 COVNM.
 On peut appliquer une valeur limite totale de 15 % du solvant utilisé au lieu de la limite
 de concentration dans les gaz résiduaires et de la valeur limite pour les émissions fugaces
 de COVNM.
-La valeur limite pour les émissions fugaces n’inclut pas les solvants vendus avec les préparations de revêtement en récipient scellé.
+La valeur limite pour les émissions fugaces n’inclut pas les solvants vendus avec les
+préparations de revêtement en récipient scellé.
 
 17. Mise en œuvre du caoutchouc naturel ou synthétique:
 Valeurs limites pour les émissions de COVNM provenant
@@ -3569,7 +3671,8 @@ de concentration dans les gaz résiduaires et de la valeur limite pour les émis
 de COVNM.
 Lorsque les techniques employées permettent de réutiliser le solvant récupéré, la valeur
 limite est portée à 150 mg C/Nm3.
-La valeur limite pour les émissions fugaces n’inclut pas les solvants vendus avec les préparations en récipient scellé.
+La valeur limite pour les émissions fugaces n’inclut pas les solvants vendus avec les
+préparations en récipient scellé.
 
 18. Nettoyage de surfaces:
 
@@ -3779,7 +3882,8 @@ lieu de la limite de concentration dans les gaz résiduaires et de la valeur lim
 émissions fugaces de COVNM.
 
 B. Canada
-22. Les valeurs limites pour la réduction des émissions de composés organiques volatils (COV) provenant des sources fixes nouvelles entrant dans les catégories de
+22. Les valeurs limites pour la réduction des émissions de composés organiques
+volatils (COV) provenant des sources fixes nouvelles entrant dans les catégories de
 sources fixes ci-après seront déterminées d’après les renseignements disponibles sur
 les techniques et les niveaux de réduction, notamment les valeurs limites appliquées
 dans d’autres pays, et les documents suivants:
@@ -3851,14 +3955,16 @@ revêtements commerciaux et industriels canadiens. Finition d’automobiles,
 octobre 1998. PN1288.
 
 C. Etats-Unis d’Amérique
-23. Les valeurs limites pour la réduction des émissions de COV provenant des sources fixes nouvelles dans les catégories de sources fixes ci-après sont précisées dans
-les documents suivants:
+23. Les valeurs limites pour la réduction des émissions de COV provenant des
+sources fixes nouvelles dans les catégories de sources fixes ci-après sont précisées
+dans les documents suivants:
 
 58
 
 a)
 
-Enceintes de stockage d’hydrocarbures liquides – Recueil des règlements fédéraux (C.F.R.), titre 40, partie 60, sections K et Ka;
+Enceintes de stockage d’hydrocarbures liquides – Recueil des règlements
+fédéraux (C.F.R.), titre 40, partie 60, sections K et Ka;
 
 b)
 
@@ -3973,7 +4079,8 @@ b)
 de définir de futures possibilités de réduction des émissions.
 
 Définitions
-3. Les définitions suivantes fournissent un cadre pour l’établissement du bilan massique.
+3. Les définitions suivantes fournissent un cadre pour l’établissement du bilan
+massique.
 
 60
 
@@ -4081,13 +4188,15 @@ Principes
 1. Le programme de réduction vise à donner à l’exploitant la possibilité d’obtenir
 par d’autres moyens une réduction des émissions équivalente à celle qu’il obtiendrait
 en appliquant les valeurs limites. A cet effet, l’exploitant peut utiliser n’importe quel
-programme de réduction spécialement conçu pour son installation à condition d’obtenir une réduction des émissions équivalente. Les Parties rendront compte des progrès réalisés en vue de parvenir à une même réduction des émissions, y compris des
-enseignements tirés de l’application du programme de réduction.
+programme de réduction spécialement conçu pour son installation à condition d’obtenir une réduction des émissions équivalente. Les Parties rendront compte des
+progrès réalisés en vue de parvenir à une même réduction des émissions, y compris
+des enseignements tirés de l’application du programme de réduction.
 Mise en œuvre
 2. Le programme ci-après est utilisable pour l’application de revêtements, vernis,
-adhésifs ou encres. Dans les cas où cet arrangement ne convient pas, l’autorité compétente peut autoriser l’exploitant à appliquer tout autre système qui, à son avis, est
-conforme aux principes ci-exposés. La conception du programme tient compte des
-faits suivants:
+adhésifs ou encres. Dans les cas où cet arrangement ne convient pas, l’autorité
+compétente peut autoriser l’exploitant à appliquer tout autre système qui, à son avis,
+est conforme aux principes ci-exposés. La conception du programme tient compte
+des faits suivants:
 a)
 
 Lorsque des produits de substitution contenant peu ou pas de solvants sont
@@ -4205,7 +4314,8 @@ transition, un an après la date d’entrée en vigueur du présent Protocole
 ou le 31 décembre 2007, la date la plus éloignée étant retenue;
 ii) Dans le cas des Parties qui sont des pays dont l’économie est en transition, huit ans après l’entrée en vigueur du présent Protocole.
 
-2. Les délais d’application des valeurs limites pour les carburants et les sources mobiles nouvelles dont il est fait mention au par. 5 de l’art. 3, et des valeurs limites
+2. Les délais d’application des valeurs limites pour les carburants et les sources
+mobiles nouvelles dont il est fait mention au par. 5 de l’art. 3, et des valeurs limites
 pour le gazole dont il est fait mention au tableau 2 de l’annexe IV, sont:
 i)
 
@@ -4224,8 +4334,9 @@ où celles-ci sont assujetties à des délais plus rapprochés pour le gazole en
 vertu du Protocole sur une nouvelle réduction des émissions de soufre.
 
 3. Aux fins de la présente annexe, l’expression «pays dont l’économie est en transition» s’entend des Parties qui ont fait, dans leur instrument de ratification,
-d’acceptation, d’approbation ou d’adhésion, une déclaration selon laquelle elles souhaitent être traitées en tant que pays dont l’économie est en transition aux fins des
-par. 1 et/ou 2 de la présente annexe.
+d’acceptation, d’approbation ou d’adhésion, une déclaration selon laquelle elles
+souhaitent être traitées en tant que pays dont l’économie est en transition aux fins
+des par. 1 et/ou 2 de la présente annexe.
 
 65
 
@@ -4242,7 +4353,8 @@ Introduction
 d’Amérique, la section B au Canada et la section C aux Etats-Unis d’Amérique.
 2. La présente annexe indique les valeurs limites pour les NOx, exprimées en équivalents dioxyde d’azote (NO2), et les hydrocarbures, dont la plupart sont des composés organiques volatils, ainsi que les spécifications environnementales applicables
 aux carburants commercialisés pour les véhicules.
-3. Les délais à respecter pour l’application des valeurs limites figurant dans la présente annexe sont énoncés dans l’annexe VII.
+3. Les délais à respecter pour l’application des valeurs limites figurant dans la
+présente annexe sont énoncés dans l’annexe VII.
 A. Parties autres que le Canada et les Etats-Unis d’Amérique
 Voitures particulières et véhicules utilitaires légers
 4. Les valeurs limites pour les véhicules à moteur ayant au moins quatre roues et
@@ -4363,7 +4475,8 @@ Et les véhicules de la catégorie M qui sont visés dans la note c.
 1.1.2002 pour les véhicules de la catégorie M qui sont visés dans la note c.
 1.1.2007 pour les véhicules de la catégorie M qui sont visés dans la note c.
 Jusqu’au 1er janvier 2003, les véhicules de cette catégorie équipés de moteur à allumage par compression qui sont des véhicules non routiers ou des véhicules
-de masse maximale supérieure à 2000 kg et qui sont conçus pour transporter plus de six personnes, y compris le conducteur, seront considérés comme des véhicules de la catégorie N1, classe III, dans la ligne A.
+de masse maximale supérieure à 2000 kg et qui sont conçus pour transporter plus de six personnes, y compris le conducteur, seront considérés comme des
+véhicules de la catégorie N1, classe III, dans la ligne A.
 
 2,3
 2,3
@@ -4525,8 +4638,10 @@ moteurs de remplacement de véhicules en circulation, les Parties interdiront
 l’immatriculation, la vente, la mise en circulation ou l’utilisation des véhicules neufs
 à moteur à allumage par compression ou fonctionnant au gaz et la vente et l’utilisation des
 moteurs neufs à allumage par compression ou fonctionnant au gaz lorsque les émissions
-de ces moteurs ne satisfont pas aux valeurs limites respectives. Douze mois avant ces dates, l’agrément de type pourra être refusé en cas de non-respect des valeurs limites.
-Pour les moteurs de moins de 0,75 dm3 de cylindrée par cylindre dont le régime de puissance nominale est supérieur à 3000 tours par minute.
+de ces moteurs ne satisfont pas aux valeurs limites respectives. Douze mois avant ces
+dates, l’agrément de type pourra être refusé en cas de non-respect des valeurs limites.
+Pour les moteurs de moins de 0,75 dm3 de cylindrée par cylindre dont le régime de
+puissance nominale est supérieur à 3000 tours par minute.
 
 Valeurs limites pour les véhicules utilitaires lourds – essai ETC
 (cycle d’essai européen en conditions transitoires)a
@@ -4587,9 +4702,11 @@ Particulesd
 
 Les conditions de vérification de l’acceptabilité des essais ETC pour mesurer les
 émissions des moteurs fonctionnant au gaz par rapport aux valeurs limites prévues à la
-ligne A seront réexaminées et, si nécessaire, modifiées conformément à la procédure définie à l’art. 13 de la Directive 70/156/CEE.
+ligne A seront réexaminées et, si nécessaire, modifiées conformément à la procédure
+définie à l’art. 13 de la Directive 70/156/CEE.
 A compter des dates données, sauf pour les véhicules et les moteurs destinés
-à l’exportation vers des pays qui ne sont pas parties au présent Protocole et pour les moteurs de remplacement de véhicules en circulation, les Parties interdiront
+à l’exportation vers des pays qui ne sont pas parties au présent Protocole et pour les
+moteurs de remplacement de véhicules en circulation, les Parties interdiront
 l’immatriculation, la vente, la mise en circulation ou l’utilisation des véhicules neufs
 à moteur à allumage par compression ou fonctionnant au gaz et la vente et l’utilisation des
 moteurs neufs à allumage par compression ou fonctionnant au gaz lorsque leurs émissions
@@ -4597,7 +4714,8 @@ ne satisfont pas aux valeurs limites respectives. Douze mois avant ces dates, l�
 de type pourra être refusé en cas de non-respect des valeurs limites.
 Pour les moteurs fonctionnant au gaz naturel uniquement.
 Ne s’applique pas aux moteurs fonctionnant au gaz à la phase A et aux phases B1 et B2.
-Pour les moteurs de moins de 0,75 dm3 de cylindrée par cylindre dont le régime de puissance nominale est supérieur à 3000 tours par minute.
+Pour les moteurs de moins de 0,75 dm3 de cylindrée par cylindre dont le régime de
+puissance nominale est supérieur à 3000 tours par minute.
 
 Réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique
 
@@ -4806,50 +4924,39 @@ destinés aux véhicules équipés de moteur à allumage commandé
 Type: essence
 Paramètre
 
-Tableau 8
-Unité
-
 Indice d’octane recherche
 Indice d’octane moteur
-Pression de vapeur Reid, pé- kPa
-riode estivalec
+Pression de vapeur Reid,
+période estivalec
 Distillation:
 – évaporation à 100 °C
-% v/v
 – évaporation à 150 °C
-% v/v
 Analyse des hydrocarbures:
 – oléfines
-% v/v
 – aromatiques
 – benzène
 Teneur en oxygène
-% m/m
 Composés oxygénés:
 – méthanol, des agents
-% v/v
 stabilisateurs doivent
 être ajoutés
 – éthanol, des agents
-% v/v
 stabilisateurs peuvent
 être nécessaires
 – alcool isopropylique
-% v/v
 – alcool tertio-butylique
-% v/v
 – alcool iso-butylique
-% v/v
 – éthers contenant
-% v/v
 5 atomes de carbone
 ou plus par molécule
-Autres composés oxygénése % v/v
+Autres composés oxygénése
 Teneur en soufre
-mg/kg
 a
 
 b
+
+Tableau 8
+Unité
 
 Date de
 publication
@@ -4863,6 +4970,8 @@ Min.
 Max.
 
 Méthodeb
+
+kPa
 
 95
 85
@@ -4880,6 +4989,9 @@ EN 12
 1993
 1993
 
+% v/v
+% v/v
+
 46
 75
 
@@ -4889,6 +5001,9 @@ EN 12
 EN-ISO 3405
 
 1988
+
+% v/v
+% m/m
 
 –
 –
@@ -4910,6 +5025,8 @@ EN 1601
 1995
 1996
 
+% v/v
+
 –
 
 3
@@ -4918,6 +5035,8 @@ EN 1601
 
 1996
 
+% v/v
+
 –
 
 5
@@ -4925,6 +5044,11 @@ EN 1601
 EN 1601
 
 1996
+
+% v/v
+% v/v
+% v/v
+% v/v
 
 –
 –
@@ -4945,6 +5069,9 @@ EN 1601
 1996
 1996
 1996
+
+% v/v
+mg/kg
 
 –
 –
@@ -4981,8 +5108,9 @@ polaire, la période estivale doit débuter au plus tard le 1er juin et se termi
 31 août et la pression de vapeur Reid est limitée à 70 kPa.
 d
 Sauf pour l’essence sans plomb ordinaire (indice d’octane moteur (IOM) minimal de 81 et
-indice d’octane recherche (IOR) minimal de 91, pour laquelle la teneur maximale en oléfines doit être de 21 % v/v. Ces limites ne font pas obstacle à la mise sur le marché d’un
-Etat membre d’une autre essence sans plomb dont les indices d’octane sont
+indice d’octane recherche (IOR) minimal de 91, pour laquelle la teneur maximale en
+oléfines doit être de 21 % v/v. Ces limites ne font pas obstacle à la mise sur le marché
+d’un Etat membre d’une autre essence sans plomb dont les indices d’octane sont
 inférieurs à ceux prévus dans la présente annexe.
 e
 Autres mono-alcools dont le point final de distillation n’est pas supérieur à celui prévu
@@ -5081,12 +5209,15 @@ b
 EN: norme européenne; IP: The Institute of Petroleum; DIS: projet de norme
 internationale.
 Note: Les Parties font en sorte qu’au 1er janvier 2000 au plus tard, ne peut être commercialisé
-sur leur territoire qu’un carburant diesel conforme aux spécifications environnementales indiquées au tableau 9. Il est loisible aux Parties qui établissent que le fait d’interdire un carburant
-diesel dont la teneur en soufre n’est pas conforme aux spécifications correspondantes du tableau 9, tout en ne dépassant pas les concentrations actuelles, exposerait leurs industries à de
-graves difficultés s’agissant des modifications nécessaires à apporter à leurs installations de
+sur leur territoire qu’un carburant diesel conforme aux spécifications environnementales
+indiquées au tableau 9. Il est loisible aux Parties qui établissent que le fait d’interdire un
+carburant diesel dont la teneur en soufre n’est pas conforme aux spécifications correspondantes
+du tableau 9, tout en ne dépassant pas les concentrations actuelles, exposerait leurs industries à
+de graves difficultés s’agissant des modifications nécessaires à apporter à leurs installations de
 fabrication au plus tard le 1er janvier 2000, de repousser le délai de commercialisation sur leur
 territoire au 1er janvier 2003 au plus tard. En pareil cas, la Partie concernée précise, dans une
-déclaration à déposer en même temps que son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, qu’elle a l’intention de repousser le délai et présente à l’Organe exécutif, par écrit, les motifs de sa décision.
+déclaration à déposer en même temps que son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, qu’elle a l’intention de repousser le délai et présente à l’Organe
+exécutif, par écrit, les motifs de sa décision.
 
 73
 
@@ -5099,30 +5230,23 @@ destinés aux véhicules équipés de moteur à allumage commandé
 Type: essence
 Paramètre
 
-Tableau 10
-Unité
-
 Indice d’octane recherche
 Indice d’octane moteur
-Pression de vapeur Reid, pé- kPa
-riode estivale
+Pression de vapeur Reid,
+période estivale
 Distillation:
 – évaporation à 100 °C
-% v/v
 – évaporation à 150 °C
-% v/v
 Analyse des hydrocarbures:
 – oléfines
-% v/v
 – aromatiques
-% v/v
 – benzène
-% v/v
 Teneur en oxygène
-% m/m
 Teneur en soufre
-mg/kg
 a
+
+Tableau 10
+Unité
 
 Limitesa
 
@@ -5132,16 +5256,28 @@ Min.
 
 Méthodeb
 
-Max.
+kPa
 
 95
 85
 –
-–
-–
+
+% v/v
+% v/v
 
 –
 –
+
+% v/v
+% v/v
+% v/v
+% m/m
+mg/kg
+
+–
+–
+
+Max.
 
 Date de
 publication
@@ -5255,8 +5391,10 @@ b
 EN: norme européenne; DIS: projet de norme internationale.
 Note: Les Parties font en sorte qu’au 1er janvier 2005 au plus tard, ne peut être commercialisé
 sur leur territoire qu’un carburant diesel conforme aux spécifications envionnementales indiquées au tableau 11. Il est loisible aux Parties qui établissent que le fait d’interdire un carburant
-diesel dont la teneur en soufre n’est pas conforme aux spécifications correspondantes du tableau 11, tout en étant conforme à celles du tableau 9, exposerait leurs industries à de graves
-difficultés s’agissant des modifications nécessaires à apporter à leurs installations de fabrication au plus tard le 1er janvier 2005, de repousser le délai de commercialisation sur leur territoire au 1er janvier 2007 au plus tard. En pareil cas, la Partie concernée précise, dans une déclaration à déposer en même temps que son instrument de ratification, d’acceptation,
+diesel dont la teneur en soufre n’est pas conforme aux spécifications correspondantes du
+tableau 11, tout en étant conforme à celles du tableau 9, exposerait leurs industries à de graves
+difficultés s’agissant des modifications nécessaires à apporter à leurs installations de fabrication au plus tard le 1er janvier 2005, de repousser le délai de commercialisation sur leur territoire au 1er janvier 2007 au plus tard. En pareil cas, la Partie concernée précise, dans une
+déclaration à déposer en même temps que son instrument de ratification, d’acceptation,
 d’approbation ou d’adhésion, qu’elle a l’intention de repousser le délai et présente à l’Organe
 exécutif, par écrit, les motifs de sa décision.
 
@@ -5311,12 +5449,14 @@ Mesures à prendre pour maîtriser les émissions d’ammoniac
 de sources agricoles
 1. Les Parties qui sont soumises aux obligations énoncées à l’al. a) du par. 8 de
 l’art. 3 doivent prendre les mesures énoncées dans la présente annexe.
-2. Chaque Partie doit tenir dûment compte de la nécessité de réduire les pertes survenant tout au long du cycle de l’azote.
+2. Chaque Partie doit tenir dûment compte de la nécessité de réduire les pertes
+survenant tout au long du cycle de l’azote.
 A. Code indicatif de bonnes pratiques agricoles
 3. Dans un délai d’un an à compter de la date à laquelle le présent Protocole entrera
-en vigueur à leur égard, les Parties établiront, publieront et diffuseront un code indicatif de bonnes pratiques agricoles pour lutter contre les émissions d’ammoniac. Ce
-code tiendra compte des conditions propres au territoire national et comprendra des
-dispositions concernant:
+en vigueur à leur égard, les Parties établiront, publieront et diffuseront un code
+indicatif de bonnes pratiques agricoles pour lutter contre les émissions d’ammoniac.
+Ce code tiendra compte des conditions propres au territoire national et comprendra
+des dispositions concernant:
 –
 
 La gestion de l’azote, compte tenu de l’ensemble du cycle de l’azote;
@@ -5352,21 +5492,24 @@ solides à base d’urée.
 en vigueur à leur égard, les Parties interdiront l’utilisation d’engrais au carbonate
 d’ammonium.
 C. Application de lisier et de fumier
-6. Chaque Partie doit veiller à ce que les techniques d’application du lisier peu polluantes (énumérées dans le document d’orientation V adopté par l’Organe exécutif à
-sa dix-septième session [décision 1999/1] et les amendements y relatifs), dont il a
-été démontré qu’elles permettaient de réduire les émissions d’au moins 30 % par
+6. Chaque Partie doit veiller à ce que les techniques d’application du lisier peu
+polluantes (énumérées dans le document d’orientation V adopté par l’Organe exécutif à sa dix-septième session [décision 1999/1] et les amendements y relatifs), dont il
+a été démontré qu’elles permettaient de réduire les émissions d’au moins 30 % par
 rapport à la technique de référence précisée dans ce document, soient utilisées pour
-autant que la Partie en question les juge applicables, compte tenu des conditions pédologiques et géomorphologiques locales, du type de lisier et de la structure des ex77
+autant que la Partie en question les juge applicables, compte tenu des conditions
+pédologiques et géomorphologiques locales, du type de lisier et de la structure des
+77
 
 0.814.327
 
 Protection de l'équilibre écologique
 
-ploitations. La date limite d’application de ces mesures est fixée au 31 décembre
+exploitations. La date limite d’application de ces mesures est fixée au 31 décembre
 2009 pour les Parties en transition sur le plan économique et au 31 décembre 2007
-pour les autres Parties12.
+pour les autres Parties13.
 7. Dans un délai d’un an à compter de la date à laquelle le présent Protocole entrera
-en vigueur à leur égard, les Parties veilleront à ce que le fumier appliqué sur des terres destinées à être labourées soit enfoui au moins dans les 24 heures qui suivent
+en vigueur à leur égard, les Parties veilleront à ce que le fumier appliqué sur des
+terres destinées à être labourées soit enfoui au moins dans les 24 heures qui suivent
 l’épandage pour autant qu’elles jugent cette mesure applicable compte tenu des
 conditions pédologiques et géomorphologiques locales et de la structure des exploitations.
 D. Stockage du lisier
@@ -5375,20 +5518,20 @@ en vigueur à leur égard, les Parties utiliseront, pour les enceintes nouvelles
 2000 porcs d’engraissement, 750 truies ou 40 000 volailles, les systèmes ou techniques de stockage peu polluants (énumérés dans le document d’orientation mentionné
 au par. 6) dont il a été démontré qu’ils permettaient de réduire les émissions de 40 %
 ou plus par rapport aux systèmes ou techniques de référence, ou d’autres systèmes
-ou techniques ayant une efficacité équivalente démontrable13.
+ou techniques ayant une efficacité équivalente démontrable14.
 9. Pour les enceintes existantes de stockage du lisier dans les grands centres d’élevage porcin et avicole de 2000 porcs d’engraissement, 750 truies ou 40 000 volailles, les Parties doivent parvenir à une réduction des émissions de 40 % pour autant
 qu’elles jugent que l’application des techniques nécessaires est techniquement et
-économiquement possible14. La date limite d’application de ces mesures est fixée au
+économiquement possible15. La date limite d’application de ces mesures est fixée au
 31 décembre 2009 pour les Parties en transition sur le plan économique et au
-31 décembre 2007 pour toutes les autres Parties15.
-
-12
+31 décembre 2007 pour toutes les autres Parties16.
 
 13
 
 14
 
 15
+
+16
 
 78
 
@@ -5418,14 +5561,16 @@ Réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique
 0.814.327
 
 E. Logement des animaux
-10. Dans un délai d’un an à compter de la date à laquelle le présent Protocole entrera en vigueur à leur égard, les Parties utiliseront pour les installations nouvelles servant au logement des animaux dans les grands centres d’élevage porcin et avicole de
-2000 porcs d’engraissement, 750 truies ou 40 000 volailles, les systèmes de logement (énumérés dans le document d’orientation mentionné au par. 6) dont il a été
-démontré qu’ils permettaient de réduire les émissions de 20 % ou plus par rapport au
-système de référence, ou d’autres systèmes ou techniques ayant une efficacité équivalente démontrable16. L’applicabilité de ces systèmes peut être limitée pour des
-raisons tenant au bien-être des animaux, par exemple dans les systèmes paillés pour
-les porcs et les systèmes d’élevage en volière ou en libre parcours pour la volaille.
+10. Dans un délai d’un an à compter de la date à laquelle le présent Protocole entrera en vigueur à leur égard, les Parties utiliseront pour les installations nouvelles
+servant au logement des animaux dans les grands centres d’élevage porcin et avicole
+de 2000 porcs d’engraissement, 750 truies ou 40 000 volailles, les systèmes de
+logement (énumérés dans le document d’orientation mentionné au par. 6) dont il a
+été démontré qu’ils permettaient de réduire les émissions de 20 % ou plus par rapport au système de référence, ou d’autres systèmes ou techniques ayant une efficacité équivalente démontrable17. L’applicabilité de ces systèmes peut être limitée pour
+des raisons tenant au bien-être des animaux, par exemple dans les systèmes paillés
+pour les porcs et les systèmes d’élevage en volière ou en libre parcours pour la
+volaille.
 
-16
+17
 
 Lorsqu’une Partie juge que, pour se conformer aux dispositions des par. 8 et 10, elle peut
 utiliser pour le stockage du lisier et le logement des animaux d’autres systèmes ou
@@ -5440,7 +5585,7 @@ techniques ayant une efficacité équivalente démontrable, ou que la réduction
 
 Protection de l'équilibre écologique
 
-Champ d’application le 27 septembre 2005
+Champ d’application le 17 février 200618
 Etats parties
 
 Ratification
@@ -5461,6 +5606,7 @@ Pays-Basb
 Portugal
 République tchèque
 Roumanie*
+Royaume-Uni*
 Slovaquie
 Slovénie
 Suède
@@ -5481,6 +5627,7 @@ Suisse
 16 février
 12 août
 5 septembre
+8 décembre
 28 avril
 4 mai
 28 mars
@@ -5490,6 +5637,8 @@ Suisse
 
 a
 b
+
+18
 
 80
 
@@ -5511,6 +5660,7 @@ Entrée en vigueur
 2004
 2003
 2005
+2005
 2004
 2002
 2005
@@ -5530,6 +5680,7 @@ Entrée en vigueur
 17 mai
 17 mai
 17 mai
+8 mars
 27 juillet
 17 mai
 17 mai
@@ -5554,10 +5705,15 @@ Entrée en vigueur
 2005
 2005
 2005
+2005
 
 Déclarations.
-Les déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les
-textes en français et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
+être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ ou
+obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html.)
