@@ -4,8 +4,8 @@ sr: "0.814.327"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/54"
 title: "Protocollo del 30 novembre 1999 alla Convenzione sull'inquinamento atmosferico transfrontaliero a grande distanza, del 1979, relativo alla riduzione dell'acidificazione, dell'eutrofizzazione e dell'ozono troposferico (con all.)"
 lang: "it"
-version: "2005-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20051213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20051213-it-pdf-a.pdf"
+version: "2006-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/54/20060424/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-54-20060424-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 18 marzo 20052
 Ratificato con strumenti depositati dalla Svizzera il 14 settembre 2005
 Entrato in vigore per la Svizzera il 13 dicembre 2005
 
-(Stato 7 febbraio 2006)
+(Stato 16 maggio 2006)
 
 Le Parti,
 determinate a dare effetto alla Convenzione sull’inquinamento transfrontaliero a
@@ -1017,15 +1017,16 @@ Uniti d’America.
 
 Protezione dell'equilibrio ecologico
 
-Allegato II
+Allegato II10
 
 Limiti di emissione
 I limiti di emissione elencati nelle tabelle sottostanti si riferiscono alle disposizioni
-dell’articolo 3, paragrafi 1 e 10, del presente protocollo. I livelli di emissione del
+dell’articolo 3, paragrafi 1 e 10, del presente Protocollo. I livelli di emissione del
 1980 e del 1990 e la percentuale relativa alla riduzione delle emissioni sono inseriti
 unicamente a scopo informativo.
+Tabella 1
 Limiti di emissione per lo zolfo
-(espressi come tonnellate di SO2 all’anno)
+(in migliaia di tonnellate di SO2 all’anno)
 Parte contraente
 
 Armenia
@@ -1035,6 +1036,7 @@ Belgio
 Bulgaria
 Canada (livello nazionale)a
 ZGEI (ZGOZ)
+Cipro
 Croazia
 Repubblica Ceca
 Danimarca
@@ -1050,12 +1052,9 @@ Liechtenstein
 Lituania
 Lussemburgo
 Paesi Bassi
-Norvegia
-Polonia
-Portogallo
-20
+10
 
-Tabella 1
+20
 
 Livelli di emissione
 1980
@@ -1069,6 +1068,7 @@ Livelli di emissione
 2 050
 4 643
 3 135
+28
 150
 2 257
 450
@@ -1084,9 +1084,6 @@ Livelli di emissione
 311
 24
 490
-137
-4 100
-266
 
 73
 91
@@ -1095,6 +1092,7 @@ Livelli di emissione
 2 008
 3 236
 1 873
+46
 180
 1 876
 182
@@ -1110,9 +1108,6 @@ Livelli di emissione
 222
 15
 202
-53
-3 210
-362
 
 Limiti di
 emissione
@@ -1131,11 +1126,12 @@ riferimento 1990)
 856
 
 0%
-– 57 %
-– 25 %
-– 72 %
-– 57 %
+–57 %
+–25 %
+–72 %
+–57 %
 
+39
 70
 283
 55
@@ -1151,33 +1147,33 @@ riferimento 1990)
 145
 4
 50
-22
-1397
-170
 
-– 61 %
-– 85 %
-– 70 %
-– 55 %
-– 68 %
-– 90 %
-7%
-– 46 %
-– 76 %
-– 70 %
-– 10 %
-– 27 %
-– 35 %
-– 73 %
-– 75 %
-– 58 %
-– 56 %
-– 53 %
+–15 %
+–61 %
+–85 %
+–70 %
+–55 %
+–68 %
+–90 %
++7 %
+–46 %
+–76 %
+–70 %
+–10 %
+–27 %
+–35 %
+–73 %
+–75 %
+
+Nuovo testo giusta l'adeguamento, entrato in vigore il 24 apr. 2006 (RU 2006 1885).
 
 Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico
 
 Parte contraente
 
+Norvegia
+Polonia
+Portogallo
 Moldova
 Romania
 Federazione Russab
@@ -1196,39 +1192,6 @@ a
 b
 c
 
-Livelli di emissione
-1980
-
-1990
-
-308
-1 055
-7 161
-1 062
-780
-235
-2 959
-491
-116
-3 849
-4 863
-
-265
-1 311
-4 460
-1 133
-543
-194
-2 182
-119
-43
-2 782
-3 731
-
-26 456
-
-16 436
-
 0.814.327
 
 Limiti di
@@ -1241,11 +1204,32 @@ percentuale per il
 2010 (anno di
 riferimento 1990)
 
+53
+3 210
+362
+265
+1 311
+4 460
+1 133
+543
+194
+2 182
+119
+43
+2 782
+3 731
+
+22
+1397
+170
 135
 918
 
-– 49 %
-– 30 %
+–58 %
+–56 %
+–53 %
+–49 %
+–30 %
 
 635
 110
@@ -1256,24 +1240,47 @@ riferimento 1990)
 1457
 625
 
-– 44 %
-– 80 %
-– 86 %
-– 65 %
-– 44 %
-– 40 %
-– 48 %
-– 83 %
+–44 %
+–80 %
+–86 %
+–65 %
+–44 %
+–40 %
+–48 %
+–83 %
+
+16 436
 
 4059
 
-– 75 %
+–75 %
 
-Alla ratifica, accettazione o approvazione, o all’adesione al presente protocollo, il Canada
-presenta un limite di emissione per lo zolfo, a livello nazionale o per la relativa ZGEI,
-e tenterà di fornire tale limite per il 2010. La ZGEI per lo zolfo corrisponderà alla zona di
-gestione degli ossidi di zolfo (ZGOZ) designata ai sensi dell’allegato III del protocollo
-relativo ad un’ulteriore riduzione delle emissioni di zolfo, adottato a Oslo il
+Livelli di emissione
+1980
+
+1990
+
+137
+4 100
+266
+308
+1 055
+7 161
+1 062
+780
+235
+2 959
+491
+116
+3 849
+4 863
+26 456
+
+Alla ratifica, accettazione o approvazione, o all’adesione al presente Protocollo, il Canada
+deve presentare un limite di emissione per lo zolfo, a livello nazionale o per la relativa
+ZGEI, e tenterà di fornire tale limite per il 2010. La ZGEI per lo zolfo corrisponderà alla
+zona di gestione degli ossidi di zolfo (ZGOZ) designata ai sensi dell’allegato III del
+Protocollo relativo ad un’ulteriore riduzione delle emissioni di zolfo, adottato a Oslo il
 14 giugno 1994, come ZGOZ del Canada sud-orientale. Si tratta di una superficie di
 1 milione di km2 comprendente tutto il territorio delle province dell’Isola Principe
 Edoardo, Nuova Scozia e New Brunswick, tutto il territorio della provincia del Quebec a
@@ -1284,9 +1291,9 @@ cui il confine tra Quebec e Ontario interseca la linea costiera della Baia di Ja
 fiume Nipigon, vicino alla sponda settentrionale del Lago Superiore.
 Le cifre si riferiscono alla parte europea della zona EMEP.
 Alla ratifica, accettazione o approvazione, o all’adesione al presente protocollo, gli Stati
-Uniti d’America presentano, ai fini dell’inserimento nel presente allegato: a) misure
-specifiche di riduzione delle emissioni applicabili alle fonti mobili e fisse di zolfo a
-livello nazionale o all’interno di una ZGEI, qualora abbiano presentato una ZGEI per lo
+Uniti d’America devono presentare, ai fini dell’inserimento nel presente allegato: a)
+misure specifiche di riduzione delle emissioni applicabili alle fonti mobili e fisse di zolfo
+a livello nazionale o all’interno di una ZGEI, qualora abbiano presentato una ZGEI per lo
 zolfo da inserire nell’allegato III; b) un valore per i livelli complessivi stimati delle
 emissioni di zolfo relativi al 1990, su scala nazionale o per la ZGEI; c) un valore
 indicativo per i livelli complessivi di emissione di zolfo relativi al 2010, su scala
@@ -1300,11 +1307,9 @@ lettere a), c) e d) saranno inserite in una nota alla tabella.
 
 Protezione dell'equilibrio ecologico
 
-Limiti di emissione per gli ossidi di azoto
-(espressi come tonnellate di NO2 all’anno)
-
 Tabella 2
-
+Limiti di emissione per gli ossidi di azoto
+(in migliaia di tonnellate di NO2 all’anno)
 Parte contraente
 
 Livelli di emissione
@@ -1323,6 +1328,7 @@ Bielorussia
 Belgio
 Bulgaria
 Canadaa
+Cipro
 Croazia
 Repubblica Ceca
 Danimarca
@@ -1350,7 +1356,6 @@ Slovenia
 Spagnab
 Svezia
 Svizzera
-Ucraina
 
 46
 194
@@ -1358,6 +1363,7 @@ Ucraina
 339
 361
 2 104
+18
 87
 742
 282
@@ -1385,7 +1391,6 @@ Ucraina
 1 113
 338
 166
-1 888
 
 46
 107
@@ -1394,11 +1399,12 @@ Ucraina
 266
 
 0%
-– 45 %
-– 11 %
-– 47 %
-– 26 %
+–45 %
+–11 %
+–47 %
+–26 %
 
+23
 87
 286
 127
@@ -1420,26 +1426,27 @@ Ucraina
 90
 437
 
+28 %
 0%
-– 61 %
-– 55 %
-– 43 %
-– 54 %
-– 60 %
+–61 %
+–55 %
+–43 %
+–54 %
+–60 %
 0%
-– 17 %
-– 43 %
-– 48 %
-– 10 %
-– 41 %
-– 30 %
-– 52 %
-– 54 %
-– 28 %
-– 31 %
-– 25 %
-– 10 %
-– 20 %
+–17 %
+–43 %
+–48 %
+–10 %
+–41 %
+–30 %
+–52 %
+–54 %
+–28 %
+–31 %
+–25 %
+–10 %
+–20 %
 
 265
 130
@@ -1447,15 +1454,13 @@ Ucraina
 847
 148
 79
-1222
 
-– 26 %
-– 42 %
-– 27 %
-– 24 %
-– 56 %
-– 52 %
-– 35 %
+–26 %
+–42 %
+–27 %
+–24 %
+–56 %
+–52 %
 
 22
 
@@ -1475,21 +1480,25 @@ Riduzione delle emissioni
 in percentuale per il 2010
 (anno di riferimento 1990)
 
+Ucraina
 Regno Unito
 Stati Uniti d’Americac
 Comunità europea
 
+1 888
 2 673
 
+1222
 1181
 
-– 56 %
+–35 %
+–56 %
 
 13 161
 
 6671
 
-– 49 %
+–49 %
 
 a
 
@@ -1497,25 +1506,22 @@ b
 c
 
 Alla ratifica, accettazione o approvazione, o all’adesione al presente protocollo, il Canada
-presenta i livelli di emissione del 1990 e i limiti di emissione per il 2010 relativi agli
-ossidi di azoto, a livello nazionale o per l’eventuale ZGEI per gli ossidi di azoto.
+deve presentare i livelli di emissione del 1990 e i limiti di emissione per il 2010 relativi
+agli ossidi di azoto, a livello nazionale o per l’eventuale ZGEI per gli ossidi di azoto.
 Le cifre si riferiscono alla parte europea della zona EMEP.
 Alla ratifica, accettazione o approvazione, o all’adesione al presente protocollo, gli Stati
-Uniti d’America presentano, ai fini dell’inserimento nel presente allegato: a) misure
-specifiche di riduzione delle emissioni applicabili alle fonti mobili e fisse di ossidi di
-azoto a livello nazionale o all’interno di una ZGEI, qualora abbiano presentato una ZGEI
-per gli ossidi di azoto da inserire nell’allegato III; b) un valore per i livelli complessivi
-stimati di emissione di ossidi di azoto relativi al 1990, su scala nazionale o per la ZGEI;
-c) un valore indicativo per i livelli complessivi di emissione di ossidi di azoto relativi al
-2010, su scala nazionale o per la ZGEI; d) stime associate della percentuale di riduzione
-delle emissioni di ossidi di azoto. La voce della lettera b) sarà inserita nella tabella,
-mentre le voci di cui alle lettere a), c) e d) saranno inserite in una nota alla tabella.
-
-Limiti di emissione per l’ammoniaca
-(espressi come tonnellate di NH3 all’anno)
+Uniti d’America devono presentare, ai fini dell’inserimento nel presente allegato: a)
+misure specifiche di riduzione delle emissioni applicabili alle fonti mobili e fisse di ossidi
+di azoto a livello nazionale o all’interno di una ZGEI, qualora abbiano presentato una
+ZGEI per gli ossidi di azoto da inserire nell’allegato III; b) un valore per i livelli complessivi stimati di emissione di ossidi di azoto relativi al 1990, su scala nazionale o per la
+ZGEI; c) un valore indicativo per i livelli complessivi di emissione di ossidi di azoto
+relativi al 2010, su scala nazionale o per la ZGEI; d) stime associate della percentuale di
+riduzione delle emissioni di ossidi di azoto. La voce della lettera b) sarà inserita nella
+tabella, mentre le voci di cui alle lettere a), c) e d) saranno inserite in una nota alla tabella.
 
 Tabella 3
-
+Limiti di emissione per l’ammoniaca
+(in migliaia di tonnellate di NH3 all’anno)
 Parte contraente
 
 Livelli di emissione
@@ -1533,6 +1539,7 @@ Austria
 Bielorussia
 Belgio
 Bulgaria
+Cipro
 Croazia
 Repubblica Ceca
 Danimarca
@@ -1542,14 +1549,13 @@ Germania
 Grecia
 Ungheria
 Irlanda
-Italia
-Lettonia
 
 25
 81
 219
 107
 144
+7
 37
 156
 122
@@ -1559,14 +1565,13 @@ Lettonia
 80
 124
 126
-466
-44
 
 25
 66
 158
 74
 108
+9
 30
 101
 69
@@ -1576,26 +1581,22 @@ Lettonia
 73
 90
 116
-419
-44
 
 0%
-– 19 %
-– 28 %
-– 31 %
-– 25 %
-– 19 %
-– 35 %
-– 43 %
-– 11 %
-– 4%
-– 28 %
-– 9%
-– 27 %
-– 8%
-– 10 %
-0%
-
+–19 %
+–28 %
+–31 %
+–25 %
++29 %
+–19 %
+–35 %
+–43 %
+–11 %
+–4 %
+–28 %
+–9 %
+–27 %
+–8 %
 23
 
 0.814.327
@@ -1614,6 +1615,8 @@ Riduzione delle emissioni
 in percentuale per il 2010
 (anno di riferimento 1990)
 
+Italia
+Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
@@ -1624,7 +1627,7 @@ Portogallo
 Moldova
 Romania
 Federazione Russaa
-GEI
+ZGEI
 Slovacchia
 Slovenia
 Spagnaa
@@ -1634,6 +1637,8 @@ Ucraina
 Regno Unito
 Comunità europea
 
+466
+44
 0,15
 84
 7
@@ -1654,6 +1659,8 @@ Comunità europea
 333
 3671
 
+419
+44
 0,15
 84
 7
@@ -1664,15 +1671,17 @@ Comunità europea
 42
 210
 
+–10 %
 0%
 0%
 0%
-– 43 %
 0%
-– 8%
-10 %
-– 14 %
-– 30 %
+–43 %
+0%
+–8 %
++10 %
+–14 %
+–30 %
 
 49
 39
@@ -1684,15 +1693,15 @@ Comunità europea
 297
 3129
 
-– 20 %
-– 37 %
-– 17 %
+–20 %
+–37 %
+–17 %
 1%
-– 7%
-– 13 %
-– 19 %
-– 11 %
-– 15 %
+–7 %
+–13 %
+–19 %
+–11 %
+–15 %
 
 a
 
@@ -1703,10 +1712,10 @@ Le cifre si riferiscono alla parte europea della zona EMEP.
 Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposferico
 
 0.814.327
+Tabella 4
 
 Limiti di emissione per i composti organici volatili
-(espressi come migliaia di tonnellate di COV all’anno)
-Tabella 4
+(in migliaia di tonnellate di COV all’anno)
 Parte contraente
 
 Livelli di emissione
@@ -1725,6 +1734,7 @@ Bielorussia
 Belgio
 Bulgaria
 Canadaa
+Cipro
 Croazia
 Repubblica Ceca
 Danimarca
@@ -1752,7 +1762,6 @@ Slovenia
 Spagnab
 Svezia
 Svizzera
-Ucraina
 
 81
 351
@@ -1760,6 +1769,7 @@ Ucraina
 324
 217
 2 880
+18
 105
 435
 178
@@ -1787,7 +1797,6 @@ Ucraina
 1 094
 526
 292
-1 369
 
 81
 159
@@ -1796,11 +1805,12 @@ Ucraina
 185
 
 0%
-– 55 %
-– 42 %
-– 56 %
-– 15 %
+–55 %
+–42 %
+–56 %
+–15 %
 
+14
 90
 220
 85
@@ -1822,26 +1832,27 @@ Ucraina
 100
 523
 
-– 14 %
-– 49 %
-– 52 %
-– 38 %
-– 63 %
-– 69 %
-– 30 %
-– 33 %
-– 72 %
-– 48 %
-– 11 %
-– 45 %
-– 11 %
-– 55 %
-– 62 %
-– 37 %
-– 4%
-– 68 %
-– 36 %
-– 15 %
+–22 %
+–14 %
+–49 %
+–52 %
+–38 %
+–63 %
+–69 %
+–30 %
+–33 %
+–72 %
+–48 %
+–11 %
+–45 %
+–11 %
+–55 %
+–62 %
+–37 %
+–4 %
+–68 %
+–36 %
+–15 %
 
 165
 140
@@ -1849,15 +1860,13 @@ Ucraina
 669
 241
 144
-797
 
-– 19 %
-– 6%
-– 5%
-– 39 %
-– 54 %
-– 51 %
-– 42 %
+–19 %
+–6 %
+–5 %
+–39 %
+–54 %
+–51 %
 25
 
 0.814.327
@@ -1876,21 +1885,25 @@ Riduzione delle emissioni
 in percentuale per il 2010
 (anno di riferimento 1990)
 
+Ucraina
 Regno Unito
 Stati Uniti d’Americac
 Comunità europea
 
+1 369
 2 555
 
+797
 1200
 
-– 53 %
+–42 %
+–53 %
 
 15 353
 
 6600
 
-– 57 %
+–57 %
 
 a
 
@@ -1900,7 +1913,7 @@ c
 26
 
 Alla ratifica, accettazione o approvazione, o all’adesione al presente protocollo, il Canada
-presenta i livelli di emissione del 1990 e i limiti di emissione per il 2010 relativi ai
+deve presentare i livelli di emissione del 1990 e i limiti di emissione per il 2010 relativi ai
 composti organici volatili, a livello nazionale o per l’eventuale ZGEI per i composti
 organici volatili.
 Le cifre si riferiscono alla parte europea della zona EMEP.
@@ -1949,7 +1962,7 @@ scarico gassoso (espresso come mg/m3), in condizioni normali di temperatura e
 pressione del gas a secco (volume a 273,15 K, 101,3 kPa). Per il contenuto di ossigeno presente nel gas di scarico, si applicano i valori indicati nelle tabelle seguenti
 per ciascuna categoria di fonti. Non è consentito procedere alla diluizione per abbassare la concentrazione degli inquinanti negli scarichi gassosi. Sono escluse le fasi di
 avvio, chiusura e manutenzione dell’impianto.
-3. Le emissioni devono essere monitorate10 in tutti i casi. Occorre verificare il
+3. Le emissioni devono essere monitorate11 in tutti i casi. Occorre verificare il
 rispetto dei valori limite. I metodi di verifica possono comprendere misurazioni in
 continuo o discontinue, l’omologazione o qualsiasi altro metodo tecnicamente
 valido.
@@ -1969,7 +1982,7 @@ limite.
 requisito minimo, se il valore medio ottenuto su un numero adeguato di misurazioni
 in condizioni rappresentative non supera il valore dello standard di emissione.
 
-10
+11
 
 28
 
@@ -2252,7 +2265,7 @@ procedere alla diluizione per abbassare la concentrazione degli inquinanti negli
 scarichi gassosi. I valori limite riguardano, in genere, l’NO e l’NO2, comunemente
 indicati come NOx, espressi come NO2. Sono escluse le fasi di avvio, chiusura e
 manutenzione dell’impianto.
-3. Le emissioni devono essere monitorate11 in tutti i casi. Occorre verificare il
+3. Le emissioni devono essere monitorate12 in tutti i casi. Occorre verificare il
 rispetto dei valori limite. I metodi di verifica possono comprendere misurazioni in
 continuo o meno, l’omologazione o qualsiasi altro metodo tecnicamente valido.
 4. Il campionamento e l’analisi degli inquinanti e i metodi di misurazione di riferimento per calibrare eventuali sistemi di misurazione devono essere conformi alle
@@ -2268,7 +2281,7 @@ della tabella 1, gli standard di emissione sono rispettati se: a) nessuno dei va
 medi mensili supera il valore limite e b) se il 95 % di tutti i valori medi su 48 ore
 non supera il 110 % del valore limite.
 
-11
+12
 
 32
 
@@ -2832,11 +2845,11 @@ per il sistema riproduttivo o che possono provocare il cancro, possibili
 alterazioni genetiche ereditarie, il cancro per inalazione, ridurre la fertilità o provocare danni ai feti.
 4. Devono essere effettuate le seguenti operazioni:
 
-12
+13
 
 a)
 
-monitorare le emissioni di COVNM12 e verificarne la conformità ai valori
+monitorare le emissioni di COVNM13 e verificarne la conformità ai valori
 limite. I metodi di verifica possono comprendere misurazioni in continuo o
 discontinue, l’omologazione o qualsiasi altro metodo tecnicamente valido;
 essi devono inoltre essere economicamente validi;
@@ -5382,7 +5395,7 @@ Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposfer
 0.814.327
 
 scadenze per l’applicazione delle misure in questione sono le seguenti: 31 dicembre
-2009 per le parti ad economia in transizione e 31 dicembre 2007 per le altre parti.13
+2009 per le parti ad economia in transizione e 31 dicembre 2007 per le altre parti.14
 7. Entro un anno dall’entrata in vigore del presente protocollo per le parti interessate, esse provvedono affinché l’effluente animale solido applicato al terreno da arare
 sia incorporato entro almeno 24 ore dall’applicazione, nella misura in cui ritengano
 tale misura applicabile, tenendo conto delle condizioni locali del suolo, delle condizioni geomorfologiche e della struttura dell’azienda agricola.
@@ -5391,25 +5404,25 @@ D. Stoccaggio dell’effluente animale
 grandi dimensioni (con 2000 suini da ingrasso o 750 scrofe o 40 000 capi di pollame), sistemi o tecniche di stoccaggio a basse emissioni dimostrabilmente in grado di
 ridurre le emissioni del 40 % o più rispetto ai sistemi di riferimento (indicati nel
 documento di cui al paragrafo 6), o in alternativa altri sistemi o tecniche di cui sia
-dimostrata un’efficienza equivalente.14
+dimostrata un’efficienza equivalente.15
 9. Per i depositi di fanghi esistenti in allevamenti di suini e pollame di grandi
 dimensioni (con 2000 suini da ingrasso o 750 scrofe o 40 000 capi di pollame), le
 parti devono ottenere una riduzione delle emissioni pari al 40 %, nella misura in cui
 ritengano che le tecniche necessarie a tal fine risultino fattibili sotto il profilo tecnico
-e economico.15 Le scadenze per l’applicazione delle misure in questione sono le
+e economico.16 Le scadenze per l’applicazione delle misure in questione sono le
 seguenti: 31 dicembre 2009 per le parti ad economia in transizione e 31 dicembre
-2007 per le altre parti.16
+2007 per le altre parti.17
 E. Sistemi di ricovero per animali
 10. Entro un anno dall’entrata in vigore del presente protocollo per le parti interessate, esse utilizzano, nei nuovi sistemi di ricovero per animali in allevamenti di
 suini e pollame di grandi dimensioni (con 2000 suini da ingrasso o 750 scrofe o
 40 000 capi di pollame), sistemi di ricovero dimostrabilmente in grado di ridurre le
-13
-
 14
 
 15
 
 16
+
+17
 
 Ai fini del presente protocollo, per «parte ad economia in transizione» s’intende una parte
 che, attraverso gli strumenti di ratifica, accettazione, approvazione o adesione,
@@ -5440,10 +5453,10 @@ Protezione dell'equilibrio ecologico
 
 emissioni del 20 % o più rispetto ai sistemi di riferimento (indicati nel documento di
 cui al paragrafo 6), o in alternativa altri sistemi o tecniche di cui sia dimostrata
-un’efficienza equivalente.17 L’applicabilità della presente disposizione può essere
+un’efficienza equivalente.18 L’applicabilità della presente disposizione può essere
 limitata per motivi attinenti al benessere degli animali, ad esempio nel caso di sistemi a letto di paglia per i suini e i volatili e di sistemi all’aperto per il pollame.
 
-17
+18
 
 76
 
@@ -5458,7 +5471,7 @@ Riduzione dell’acidificazione, dell’eutrofizzazione e dell’ozono troposfer
 
 0.814.327
 
-Campo d’applicazione il 27 settembre 2005
+Campo d’applicazione il 17 febbraio 200619
 Stati Parte
 
 Ratifica
@@ -5475,12 +5488,13 @@ Lussemburgo
 Norvegia
 Paesi Bassib
 Portogallo
+Regno Unito*
 Repubblica ceca
 Rumania*
 Slovacchia
 Slovenia
 Spagna
-Stati-uniti*
+Stati Uniti*
 Svezia
 Svizzera
 
@@ -5495,6 +5509,7 @@ Svizzera
 30 gennaio
 5 febbraio
 16 febbraio
+8 dicembre
 12 agosto
 5 settembre
 28 aprile
@@ -5509,6 +5524,8 @@ Svizzera
 a
 b
 
+19
+
 Entrata in vigore
 
 2005
@@ -5521,6 +5538,7 @@ Entrata in vigore
 2001
 2002
 2004
+2005
 2005
 2004
 2003
@@ -5542,6 +5560,7 @@ Entrata in vigore
 17 maggio
 17 maggio
 17 maggio
+8 marzo
 17 maggio
 17 maggio
 27 luglio
@@ -5570,14 +5589,18 @@ Entrata in vigore
 2005
 2005
 2005
+2005
 
 Dichiarazioni.
 Le dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si possono
-consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite:
+consultare sul sito internet dell’Organizzazione delle Nazioni Unite:
 http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.
-Il Prot. non s'applica alle Isole Färöer né alla Groenlandia.
+Il Prot. non s’applica alle Isole Färöer né alla Groenlandia.
 Per il Regno in Europa.
+
+Una versione d'campo di applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 77
 
