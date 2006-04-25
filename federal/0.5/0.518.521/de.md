@@ -4,8 +4,8 @@ sr: "0.518.521"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362"
 title: "Zusatzprotokoll vom 8. Juni 1977 zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte (Protokoll I) (mit Anhängen)"
 lang: "de"
-version: "2005-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20050617/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20050617-de-pdf-a.pdf"
+version: "2006-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20060426/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20060426-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Februar 1982
 In Kraft getreten für die Schweiz am 17. August 1982
 
-(Stand am 5. Juli 2005)
+(Stand am 6. Juni 2006)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -282,7 +282,8 @@ e)
 
 bedeutet «Sanitätseinheiten» militärische oder zivile Einrichtungen und
 sonstige Einheiten, die zu sanitätsdienstlichen Zwecken gebildet worden
-sind, nämlich zum Aufsuchen, zur Bergung, Beförderung, Untersuchung oder Behandlung – einschliesslich erster Hilfe – der Verwundeten, Kranken
+sind, nämlich zum Aufsuchen, zur Bergung, Beförderung, Untersuchung
+oder Behandlung – einschliesslich erster Hilfe – der Verwundeten, Kranken
 und Schiffbrüchigen sowie zur Verhütung von Krankheiten. Der Begriff umfasst unter anderem Lazarette und ähnliche Einheiten, Blutspendedienste,
 medizinische Vorsorgezentren und -institute, medizinische Depots sowie
 medizinische und pharmazeutische Vorratslager dieser Einheiten. Die Sanitätseinheiten können ortsfest oder beweglich, ständig oder nichtständig sein;
@@ -826,7 +827,7 @@ einzuschränken. Nimmt die Partei, die das Ersuchen gestellt hat, die Gegenvorsc
 schnell erfolgen und die Vereinbarungen schnell getroffen werden können.
 5. Die Parteien treffen ferner die notwendigen Massnahmen, damit der Inhalt der
 Mitteilungen und Vereinbarungen den betreffenden militärischen Einheiten schnell
-bekanntgegeben wird und damit diesen Einheiten schnell mitgeteilt wird, welche
+bekannt gegeben wird und damit diesen Einheiten schnell mitgeteilt wird, welche
 Mittel der Kenntlichmachung von den in Betracht kommenden Sanitätsluftfahrzeugen verwendet werden.
 Art. 30
 
@@ -897,7 +898,7 @@ landen beziehungsweise zu wassern, Folge zu leisten.
 2. Überfliegt ein Sanitätsluftfahrzeug infolge eines Navigationsfehlers oder infolge
 einer Notlage, welche die Sicherheit des Fluges beeinträchtigt, ohne Einverständnis
 oder in Abweichung von den dabei festgelegten Bedingungen das Hoheitsgebiet
-eines neutralen oder eines anderen nicht am Konflikt beteiligten Staates, so unternimmt er alle Anstrengungen, um seinen Flug bekanntzugeben und um sich zu
+eines neutralen oder eines anderen nicht am Konflikt beteiligten Staates, so unternimmt er alle Anstrengungen, um seinen Flug bekannt zu geben und um sich zu
 erkennen zu geben. Sobald dieser Staat das Sanitätsluftfahrzeug erkannt hat, unternimmt er alle zumutbaren Anstrengungen, um die Weisung zum Landen oder Wassern nach Artikel 30 Absatz 1 zu erteilen oder um andere Massnahmen zur Wahrung
 seiner eigenen Interessen zu treffen und um in beiden Fällen dem Luftfahrzeug Zeit
 zur Befolgung der Weisung zu lassen, bevor es angegriffen werden kann.
@@ -955,7 +956,8 @@ dieses Protokolls eine günstigere Behandlung erfahren würden,
 a)
 
 die in Artikel 138 des IV. Abkommens genannten Auskünfte über Personen
-zu registrieren, die infolge von Feindseligkeiten oder Besetzung festgenommen, in Haft gehalten oder anderweitig mehr als zwei Wochen gefangengehalten worden sind oder die während eines Freiheitsentzugs verstorben
+zu registrieren, die infolge von Feindseligkeiten oder Besetzung festgenommen, in Haft gehalten oder anderweitig mehr als zwei Wochen gefangen
+gehalten worden sind oder die während eines Freiheitsentzugs verstorben
 sind;
 
 b)
@@ -989,7 +991,7 @@ Sterbliche Überreste
 1. Sterbliche Überreste von Personen, die im Zusammenhang mit einer Besetzung
 oder während eines durch Besetzung oder Feindseligkeiten verursachten Freiheitsentzugs verstorben sind, und von Personen, die keine Angehörigen des Staates
 waren, in dem sie infolge von Feindseligkeiten verstorben sind, werden geachtet;
-auch die Grabstätten aller dieser Personen werden nach Artikel 130 des IV. Abkommens geachtet, instandgehalten und gekennzeichnet, soweit die Überreste oder
+auch die Grabstätten aller dieser Personen werden nach Artikel 130 des IV. Abkommens geachtet, instand gehalten und gekennzeichnet, soweit die Überreste oder
 Grabstätten nicht auf Grund der Abkommen und dieses Protokolls eine günstigere
 Behandlung erfahren würden.
 2. Sobald die Umstände und die Beziehungen zwischen den gegnerischen Parteien
@@ -1051,7 +1053,8 @@ unbeschränktes Recht in der Wahl der Methoden und Mittel der Kriegführung.
 2. Es ist verboten, Waffen, Geschosse und Material sowie Methoden der Kriegführung zu verwenden, die geeignet sind, überflüssige Verletzungen oder unnötige
 Leiden zu verursachen.
 3. Es ist verboten Methoden oder Mittel der Kriegführung zu verwenden, die dazu
-bestimmt sind oder von denen erwartet werden kann, dass sie ausgedehnte, langanhaltende und schwere Schäden der natürlichen Umwelt verursachen.
+bestimmt sind oder von denen erwartet werden kann, dass sie ausgedehnte, lang
+anhaltende und schwere Schäden der natürlichen Umwelt verursachen.
 Art. 36
 
 Neue Waffen
@@ -1217,7 +1220,7 @@ wegen einer von ihr begangenen Straftat vor Gericht gestellt und bestraft wird.
 nicht an einem Angriff oder an einer Kriegshandlung zur Vorbereitung eines Angriffs beteiligt ist, verwirkt wegen seiner früheren Tätigkeit nicht sein Recht, als
 Kombattant und Kriegsgefangener zu gelten.
 6. Dieser Artikel berührt nicht das Recht einer Person, nach Artikel 4 des III. Abkommens als Kriegsgefangener zu gelten.
-7. Dieser Artikel bezweckt nicht, die allgemein anerkannte Staatenpraxis in bezug
+7. Dieser Artikel bezweckt nicht, die allgemein anerkannte Staatenpraxis in Bezug
 auf das Tragen von Uniformen durch Kombattanten zu ändern, die den regulären,
 uniformierten bewaffneten Einheiten einer am Konflikt beteiligten Partei angehören.
 8. Ausser den in Artikel 13 des I. und II. Abkommens genannten Kategorien von
@@ -1260,7 +1263,7 @@ Art. 46
 
 Spione
 
-1. Ungeachtet anderslautender Bestimmungen der Abkommen oder dieses Protokolls hat ein Angehöriger der Streitkräfte einer am Konflikt beteiligten Partei, der
+1. Ungeachtet anders lautender Bestimmungen der Abkommen oder dieses Protokolls hat ein Angehöriger der Streitkräfte einer am Konflikt beteiligten Partei, der
 bei Ausübung von Spionage in die Gewalt einer gegnerischen Partei gerät, keinen
 Anspruch auf den Status eines Kriegsgefangenen und kann als Spion behandelt
 werden.
@@ -1661,7 +1664,7 @@ Unverteidigte Orte
 
 1. Unverteidigte Orte dürfen – gleichviel mit welchen Mitteln – von den am Konflikt beteiligten Parteien nicht angegriffen werden.
 2. Die zuständigen Behörden einer am Konflikt beteiligten Partei können jeden der
-gegnerischen Partei zur Besetzung offenstehenden bewohnten Ort in der Nähe oder
+gegnerischen Partei zur Besetzung offen stehenden bewohnten Ort in der Nähe oder
 innerhalb einer Zone, in der Streitkräfte miteinander in Berührung gekommen sind,
 zum unverteidigten Ort erklären. Ein solcher Ort muss folgende Voraussetzungen
 erfüllen:
@@ -1800,7 +1803,7 @@ viii) Aufspüren und Kennzeichnung von Gefahrenzonen;
 ix) Dekontaminierung und ähnliche Schutzmassnahmen;
 x) Bereitstellung von Notunterkünften und -verpflegungsgütern;
 xi) Notdienst zur Wiederherstellung und Aufrechterhaltung der Ordnung in
-notleidenden Gebieten;
+Not leidenden Gebieten;
 xii) Notinstandsetzung unentbehrlicher öffentlicher Versorgungseinrichtungen;
 xiii) Bestattungsnotdienst;
 xiv) Hilfsdienste bei der Erhaltung lebensnotwendiger Objekte;
@@ -2255,7 +2258,7 @@ bleibt die Einheit der Familien bei ihrer Unterbringung nach Möglichkeit erhalt
 6. Personen, die aus Gründen im Zusammenhang mit dem bewaffneten Konflikt
 festgenommen, in Haft gehalten oder interniert werden, wird auch nach Beendigung
 des Konflikts bis zu ihrer endgültigen Freilassung, ihrer Heimschaffung oder Niederlassung der in diesem Artikel vorgesehene Schutz gewährt.
-7. Zur Ausschaltung jedes Zweifels hinsichtlich der Verfolgung und des Gerichtsverfahrens in bezug auf Personen, die der Begehung von Kriegsverbrechen oder von
+7. Zur Ausschaltung jedes Zweifels hinsichtlich der Verfolgung und des Gerichtsverfahrens in Bezug auf Personen, die der Begehung von Kriegsverbrechen oder von
 Verbrechen gegen die Menschlichkeit beschuldigt werden, sind folgende Grundsätze
 anzuwenden:
 a)
@@ -2657,7 +2660,7 @@ Art. 88
 Rechtshilfe in Strafsachen
 
 1. Die Hohen Vertragsparteien gewähren einander die weitestgehende Hilfe im
-Zusammenhang mit Verfahren, die in bezug auf schwere Verletzungen der Abkommen oder dieses Protokolls eingeleitet werden.
+Zusammenhang mit Verfahren, die in Bezug auf schwere Verletzungen der Abkommen oder dieses Protokolls eingeleitet werden.
 2. Vorbehaltlich der durch die Abkommen und durch Artikel 85 Absatz 1 dieses
 Protokolls festgelegten Rechte und Pflichten arbeiten die Hohen Vertragsparteien,
 sofern die Umstände dies erlauben, auf dem Gebiet der Auslieferung zusammen.
@@ -2702,7 +2705,7 @@ jede Hohe Vertragspartei einen Namen vorschlagen kann.
 c)
 
 Die Mitglieder der Kommission sind in persönlicher Eigenschaft tätig und
-üben ihr Amt bis zur Wahl der neuen Mitglieder auf der darauffolgenden
+üben ihr Amt bis zur Wahl der neuen Mitglieder auf der darauf folgenden
 Sitzung aus.
 
 d)
@@ -2729,15 +2732,14 @@ Verpflichtung übernimmt, die Zuständigkeit der Kommission zur Untersuchung der
 
 b)
 
-Die obengenannten Erklärungen werden beim Depositar hinterlegt; dieser
+Die oben genannten Erklärungen werden beim Depositar hinterlegt; dieser
 leitet Abschriften an die Hohen Vertragsparteien weiter.
 
 c)
 
 Die Kommission ist zuständig,
 i) alle Tatsachen zu untersuchen, von denen behauptet wird, dass sie eine
-schwere Verletzung im Sinne der Abkommen und dieses Protokolles
-oder einen anderen erheblichen Verstoss gegen die Abkommen oder das
+schwere Verletzung im Sinne der Abkommen und dieses Protokolls oder einen anderen erheblichen Verstoss gegen die Abkommen oder das
 Protokoll darstellen;
 ii) dazu beizutragen, dass die Abkommen und dieses Protokoll wieder eingehalten werden, indem sie ihre guten Dienste zur Verfügung stellt.
 
@@ -2874,7 +2876,7 @@ sind.
 das Protokoll gebunden. Sie sind durch das Protokoll auch gegenüber jeder nicht
 durch das Protokoll gebundenen Partei gebunden, wenn diese dessen Bestimmungen
 annimmt und anwendet.
-3. Das Organ, das ein Volk vertritt, welches in einen gegen eine Hohe Vertragspartei gerichteten bewaffneten Konflikt der in Artikel 1 Absatz 4 erwähnten Art verwickelt ist, kann sich verpflichten, die Abkommen und dieses Protokoll in bezug auf
+3. Das Organ, das ein Volk vertritt, welches in einen gegen eine Hohe Vertragspartei gerichteten bewaffneten Konflikt der in Artikel 1 Absatz 4 erwähnten Art verwickelt ist, kann sich verpflichten, die Abkommen und dieses Protokoll in Bezug auf
 diesen Konflikt anzuwenden, indem es eine einseitige Erklärung an den Depositar
 richtet. Nach Eingang beim Depositar hat diese Erklärung im Zusammenhang mit
 dem Konflikt folgende Wirkungen:
@@ -2906,7 +2908,7 @@ Art. 98
 Revision des Anhangs 1
 
 1. Spätestens vier Jahre nach Inkrafttreten dieses Protokolls und danach in Abständen von mindestens vier Jahren konsultiert das Internationale Komitee vom Roten
-Kreuz die Hohen Vertragsparteien in bezug auf den Anhang I des Protokolls und
+Kreuz die Hohen Vertragsparteien in Bezug auf den Anhang I des Protokolls und
 kann, wenn es dies für erforderlich hält, eine Tagung von Sachverständigen zur
 Überprüfung des Anhangs I und zur Unterbreitung der wünschenswert erscheinenden Änderungen vorschlagen. Sofern nicht innerhalb von sechs Monaten nach
 Übermittlung eines diesbezüglichen Vorschlags an die Hohen Vertragsparteien ein
@@ -3013,7 +3015,7 @@ Depositar hinterlegt; dieser übermittelt allen Vertragsparteien der Abkommen be
 
 Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
-Geltungsbereich am 17. Juni 2005
+Geltungsbereich am 26. April 200610
 Vertragsstaaten
 
 Ratifikation
@@ -3021,11 +3023,11 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten*
 Albanien
-Algerien*
+Algerien* a
 Angola*
 Antigua und Barbuda
 Äquatorialguinea
@@ -3037,8 +3039,8 @@ Bahamas
 Bahrain
 Bangladesch
 Barbados
-Belarus*
-Belgien*
+Belarus* a
+Belgien* a
 Belize
 Benin
 Boliviena
@@ -3046,24 +3048,22 @@ Bosnien und Herzegowinaa
 Botsuana
 Brasiliena
 Brunei
-Bulgariena c
-Burkina Faso
+Bulgariena
+Burkina Fasoa
 Burundi
-Chile
+Chilea
 China*
 Hongkong
-Macaud
+Macauc
 Cook-Inselna
-Costa Ricaa c
-Côte d’Ivoire
-Dänemark*
-Deutschland*
+Costa Ricaa
+Côte d'Ivoire
+Dänemark* a
+Deutschland* a
 Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
-El Salvador
-Estland
 
 9. Oktober
 1992
@@ -3134,9 +3134,6 @@ Estland
 1991 B
 10. April
 1979
-23. November 1978
-18. Januar
-1993 B
 
 9. April
 1993
@@ -3182,7 +3179,8 @@ Estland
 20. April
 1988
 10. Dezember 1993
-24. Oktober 1991
+24. Oktober
+1991
 14. März
 1984
 1. Juli
@@ -3196,14 +3194,19 @@ Estland
 17. Dezember 1982
 14. August
 1991
-25. Oktober 1996
+25. Oktober
+1996
 26. November 1994
-8. Oktober 1991
-10. Oktober 1979
-23. Mai
+8. Oktober
+1991
+10. Oktober
 1979
-18. Juli
-1993
+
+10
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 57
 
 0.518.521
@@ -3217,9 +3220,11 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
-Finnland*
+El Salvador
+Estland
+Finnland* a
 Frankreich*
 Gabun
 Gambia
@@ -3234,36 +3239,37 @@ Guyana
 Heiliger Stuhl
 Honduras
 Irland* a
-Island*
-Italien*
+Island* a
+Italien* a
 Jamaika
+Japan* a
 Jemen
 Jordanien
 Kambodscha
 Kamerun
-Kanada*
+Kanada* a
 Kap Verdea
 Kasachstan
-Katara c
+Katara
 Kenia
 Kirgisistan
 Kolumbiena
 Komoren
 Kongo (Brazzaville)
-Kongo (Kinshasa)a c
+Kongo (Kinshasa)a
 Korea (Nord-)
-Korea (Süd-)*
+Korea (Süd-)* a
 Kroatiena
 Kuba
 Kuwait
-Laosa c
+Laosa
 Lesotho
 Lettland
 Libanon
-Liberia
-Libyen
-Liechtenstein*
 
+23. November 1978
+18. Januar
+1993 B
 7. August
 1980
 11. April
@@ -3297,6 +3303,8 @@ Liechtenstein*
 1986
 29. Juli
 1986 B
+31. August
+2004 B
 17. April
 1990
 1. Mai
@@ -3335,16 +3343,15 @@ Liechtenstein*
 24. Dezember 1991 B
 23. Juli
 1997 B
-30. Juni
-1988 B
-7. Juni
-1978 B
-10. August
-1989
 
+23. Mai
+1979
+18. Juli
+1993
 7. Februar
 1981
-11. Oktober 2001
+11. Oktober
+2001
 8. Oktober
 1980
 12. Juli
@@ -3368,12 +3375,16 @@ Liechtenstein*
 16. August
 1995
 19. November 1999
-10. Oktober 1987
+10. Oktober
+1987
 27. August
 1986
 29. Januar
 1987
-17. Oktober 1990
+28. Februar
+2005
+17. Oktober
+1990
 1. November 1979
 14. Juli
 1998
@@ -3382,7 +3393,8 @@ Liechtenstein*
 1991
 16. September 1995
 21. Dezember 1991
-5. Oktober 1988
+5. Oktober
+1988
 23. August
 1999
 21. Dezember 1991
@@ -3409,10 +3421,6 @@ Liechtenstein*
 1992
 23. Januar
 1998
-30. Dezember 1988
-7. Dezember 1978
-10. Februar
-1990
 
 58
 
@@ -3427,53 +3435,59 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Liberia
+Libyen
+Liechtenstein* a
 Litauena
-Luxemburga c
+Luxemburga
 Madagaskara
 Malawi
 Malediven
-Malia c
-Malta*
+Malia
+Malta* a
 Mauretanien
 Mauritiusb
 Mazedonien* a
 Mexiko
 Mikronesien
-Moldova
+Moldau
 Monaco
 Mongolei* a
 Mosambik
-Namibiaa c
-Neuseeland*
+Namibiaa
+Neuseeland* a
 Nicaragua
-Niederlande*
+Niederlande* a
 Aruba
 Niederländische Antillen
 Niger
 Nigeria
-Norwegen*
+Norwegen* a d
 Oman
-Österreich*
+Österreich* a
 Palau
-Panamaa c
+Panamaa
 Paraguaya
 Peru
 Polena
 Portugala
 Ruandaa
 Rumäniena
-Russland*
+Russland* a
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Salomoninseln
 Sambia
-Samoa
-San Marino
-São Tomé und Príncipe
 
+30. Juni
+1988 B
+7. Juni
+1978 B
+10. August
+1989
 13. Juli
 2000 B
 29. August
@@ -3546,13 +3560,11 @@ São Tomé und Príncipe
 19. September 1988 B
 4. Mai
 1995 B
-23. August
-1984 B
-5. April
-1994
-5. Juli
-1996 B
 
+30. Dezember 1988
+7. Dezember 1978
+10. Februar
+1990
 13. Januar
 2001
 28. Februar
@@ -3564,7 +3576,8 @@ São Tomé und Príncipe
 1992
 8. August
 1989
-17. Oktober 1989
+17. Oktober
+1989
 14. September 1980
 22. September 1982
 8. September 1991
@@ -3613,15 +3626,11 @@ São Tomé und Príncipe
 1986
 7. April
 1983
-8. Oktober 1983
+8. Oktober
+1983
 19. März
 1989
 4. November 1995
-23. Februar
-1985
-5. Oktober 1994
-5. Januar
-1997
 59
 
 0.518.521
@@ -3635,11 +3644,14 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Samoa
+San Marino
+São Tomé und Príncipe
 Saudi-Arabien*
-Schweden*
-Schweiz*
+Schweden* a
+Schweiza
 Senegal
 Serbien und Montenegroa
 Seychellena
@@ -3647,14 +3659,16 @@ Sierra Leone
 Simbabwe
 Slowakeia
 Sloweniena
-Spanien*
+Spanien* a
 Südafrika
+Sudan
 Suriname
 Swasiland
 Syrien
 Tadschikistana
 Tansania
-Togoa c
+Timor-Leste
+Togoa
 Tongaa
 Trinidad und Tobagoa
 Tschad
@@ -3662,25 +3676,26 @@ Tschechische Republika
 Tunesien
 Turkmenistan
 Uganda
-Ukraine*
+Ukrainea
 Ungarna
-Uruguay*
+Uruguaya
 Usbekistan
 Vanuatu
 Venezuela
-Vereinigte Arabische Emiratea c
+Vereinigte Arabische Emiratea
 Vereinigtes Königreich* a
 Akrotiri und Dhekelia* a
 Anguilla* a
 Bermudas* a
 Britische Jungferninseln* a
 Britisches AntarktisTerritorium* a
-Britisches Territorium im
-Indischen Ozean* a
-Falklandinseln* a
-Kaimaninseln* a
-Montserrat* a
 
+23. August
+1984 B
+5. April
+1994
+5. Juli
+1996 B
 21. August
 1987 B
 31. August
@@ -3703,6 +3718,8 @@ Montserrat* a
 21. April
 1989
 21. November 1995 B
+7. März
+2006 B
 16. Dezember 1985 B
 2. November 1995 B
 14. November 1983 B
@@ -3710,6 +3727,8 @@ Montserrat* a
 1993 N
 15. Februar
 1983 B
+12. April
+2005 B
 21. Juni
 1984
 20. Januar
@@ -3750,6 +3769,12 @@ Montserrat* a
 2. Juli
 2002
 
+23. Februar
+1985
+5. Oktober
+1994
+5. Januar
+1997
 21. Februar
 1988
 29. Februar
@@ -3773,6 +3798,7 @@ Montserrat* a
 1989
 21. Mai
 1996
+7. September 2006
 16. Juni
 1986
 2. Mai
@@ -3782,6 +3808,8 @@ Montserrat* a
 21. Dezember 1991
 15. August
 1983
+12. Oktober
+2005
 21. Dezember 1984
 20. Juli
 2003
@@ -3797,7 +3825,8 @@ Montserrat* a
 13. September 1991
 25. Juli
 1990
-12. Oktober 1989
+12. Oktober
+1989
 13. Juni
 1986
 8. April
@@ -3820,33 +3849,13 @@ Montserrat* a
 
 2. Juli
 
-2002
-
 2. Januar
-
-2003
-
-2. Juli
-2. Juli
-2. Juli
-2. Juli
-
-2002
-2002
-2002
-2002
-
-2. Januar
-2. Januar
-2. Januar
-2. Januar
-
-2003
-2003
-2003
-2003
 
 60
+
+2002
+
+2003
 
 0.518.521
 
@@ -3854,6 +3863,11 @@ Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
 Vertragsstaaten
 
+Britisches Territorium im
+Indischen Ozean* a
+Falklandinseln* a
+Kaimaninseln* a
+Montserrat* a
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)* a
 St. Helena und Nebengebiete
@@ -3877,7 +3891,27 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-In-Kraft-Treten
+Inkrafttreten
+
+2. Juli
+2. Juli
+2. Juli
+2. Juli
+
+2002
+2002
+2002
+2002
+
+2. Januar
+2. Januar
+2. Januar
+2. Januar
+
+2003
+2003
+2003
+2003
 
 2. Juli
 
@@ -3908,39 +3942,27 @@ In-Kraft-Treten
 1979
 
 2. Januar
-2003
 2. Januar
-2003
 19. April
-1982
 17. Januar
-1985
-1. Dezember 1979
+1. Dezember
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Internationalen Komitees vom Roten Kreuz:
-http://www.icrc.org/dih.nsf/WEB?OpenNavigator eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Dieser Vertragsstaat anerkennt die Zuständigkeit der Internationalen
-Ermittlungskommission gemäss Art. 90 des Prot.
-Publikation auf Grund einer Einwendung dieses Staates gegen die
-Hoheitsgebiets-Erklärung einer anderen Vertragspartei.
-Publikation auf Grund der nachträglichen Erklärung dieses Vertragsstaates betreffend
-Art. 90 des Protokolls.
+2003
+2003
+1982
+1985
+1979
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite des Internationalen Komitees vom
+Roten Kreuz: http://www.icrc.org/dih.nsf/WEB?OpenNavigator eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Dieser Vertragsstaat anerkennt die Zuständigkeit der Internationalen Ermittlungskommission gemäss Art. 90 des Prot.
+Publikation auf Grund einer Einwendung dieses Staates gegen die HoheitsgebietsErklärung einer anderen Vertragspartei.
 Auf Grund einer Erklärung der Volksrepublik China vom 31. Mai 1999 ist das Prot. seit
 dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
-
-Erklärung
-Schweiz10
-Gemäss Artikel 90 Absatz 2 des Protokolls I anerkennt die Schweiz von Rechts
-wegen und ohne besondere Übereinkunft, gegenüber jeder anderen Hohen Vertragspartei, welche dieselbe Verpflichtung übernimmt, die Zuständigkeit der internationalen Ermittlungskommission zur Untersuchung der Behauptungen einer solchen
-anderen Partei.
-
-10
-
-Art. 2 des BB vom 9. Okt. 1981 (SR 518.52)
+Das Prot. gilt nicht für Niue und Tokelau.
 
 61
 
@@ -4316,15 +4338,14 @@ Art. 11
 Benutzung internationaler Codes
 
 Sanitätseinheiten und -transportmittel können auch die von der Internationalen
-Fernmeldeunion, der Internationalen Zivilluftfahrt-Organisation und der Internationalen Seeschiffahrts-Organisation festgelegten Codes und Signale benutzen. Diese
+Fernmeldeunion, der Internationalen Zivilluftfahrt-Organisation und der Internationalen Seeschifffahrts-Organisation festgelegten Codes und Signale benutzen. Diese
 Codes und Signale sind nach Massgabe der von diesen Organisationen festgelegten
 Normen, Praktiken und Verfahren zu benutzen.
 Art. 12
 
 Andere Nachrichtenmittel
 
-Ist kein zweiseitiger Funkverkehr möglich, so können die Signale verwendet werden, die in dem von der Internationalen Seeschiffahrts-Organisation angenommenen
-Internationalen Signalbuch oder in der jeweils gültigen einschlägigen Anlage des am
+Ist kein zweiseitiger Funkverkehr möglich, so können die Signale verwendet werden, die in dem von der Internationalen Seeschifffahrts-Organisation angenommenen Internationalen Signalbuch oder in der jeweils gültigen einschlägigen Anlage
 
 68
 
@@ -4332,8 +4353,7 @@ Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
 0.518.521
 
-7. Dezember 194415 in Chicago geschlossenen Abkommens über die Internationale
-Zivilluftfahrt vorgesehen sind.
+des am 7. Dezember 194415 in Chicago geschlossenen Abkommens über die Internationale Zivilluftfahrt vorgesehen sind.
 Art. 13
 
 Flugpläne
