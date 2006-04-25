@@ -4,8 +4,8 @@ sr: "0.518.521"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362"
 title: "Protocollo aggiuntivo dell'8 giugno 1977 alle Convenzioni di Ginevra del 12 agosto 1949 relativo alla protezione delle vittime dei conflitti armati internazionali (Protocollo I) (con All.)"
 lang: "it"
-version: "2005-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20050617/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20050617-it-pdf-a.pdf"
+version: "2006-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20060426/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20060426-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 9 ottobre 19812
 Istrumento di ratificazione depositato dalla Svizzera il 17 febbraio 1982
 Entrato in vigore per la Svizzera il 17 agosto 1982
 
-(Stato 5 luglio 2005)
+(Stato 6 giugno 2006)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -809,7 +809,7 @@ Atterraggio e ispezione degli aeromobili sanitari
 1. Agli aeromobili sanitari che sorvolano zone dominate di fatto dalla Parte avversaria, oppure zone il cui dominio non sia chiaramente stabilito, potrà essere intimato di
 atterrare o ammarare, a seconda dei casi, per permettere l’ispezione prevista nei paragrafi seguenti. Gli aeromobili sanitari dovranno obbedire a qualsiasi intimazione
 del genere.
-2. Se un aeromobile sanitario atterra o ammarra su intimazione o per altri motivi,
+2. Se un aeromobile sanitario atterra o ammara su intimazione o per altri motivi,
 potrà essere sottoposto a ispezione soltanto per verificare gli elementi menzionati nei
 paragrafi 3 e 4. L’ispezione dovrà avere inizio senza ritardo ed essere effettuata speditamente. La Parte che procede all’ispezione non dovrà esigere che i feriti e i malati
 siano sbarcati dall’aeromobile, salvo che lo sbarco sia indispensabile all’ispezione.
@@ -862,7 +862,7 @@ Stati neutrali o altri Stati che non sono Parti in conflitto
 1. Gli aeromobili sanitari non potranno né sorvolare il territorio di uno Stato neutrale o di un altro Stato non Parte in conflitto, né atterrarvi o ammararvi, salvo in
 virtù di un accordo preventivo. Se un tale accordo esiste, detti aeromobili saranno
 rispettati per tutta la durata del volo e in occasione di eventuali scali. Essi dovranno
-però obbedire a qualsiasi intimazione di atterrare o di ammarrare, a seconda dei casi.
+però obbedire a qualsiasi intimazione di atterrare o di ammarare, a seconda dei casi.
 2. Un aeromobile sanitario che, in assenza di un accordo preventivo o contravvenendo alle disposizioni di un accordo, sorvola il territorio di uno Stato neutrale o di
 un altro Stato non Parte in conflitto, sia per errore di navigazione, sia a causa di una
 situazione di urgenza concernente la sicurezza del volo, dovrà fare tutto il possibile
@@ -870,7 +870,7 @@ per notificare il proprio volo e per farsi identificare. Il detto Stato, non app
 riconosciuto un tale aeromobile, dovrà compiere ogni ragionevole sforzo per dare
 l’ordine di atterrare o di ammarare indicato nell’articolo 30 paragrafo 1, o per adottare altre misure onde salvaguardare i propri interessi e dare all’aeromobile, in ambedue i casi, il tempo di ottemperare, prima di ricorrere ad un attacco.
 3. Se un aeromobile sanitario, in virtù di un accordo o nelle circostanze indicate nel
-paragrafo 2, atterra o ammarra sul territorio di uno Stato neutrale o di un altro Stato
+paragrafo 2, atterra o ammara sul territorio di uno Stato neutrale o di un altro Stato
 non Parte in conflitto, in seguito a intimazione o per altri motivi, sarà soggetto a
 ispezione per stabilire se si tratta effettivamente di un aeromobile sanitario.
 L’ispezione dovrà avere inizio senza ritardo ed essere effettuata speditamente. La
@@ -2909,7 +2909,7 @@ farà pervenire copie certificate conformi a tutte le Parti delle Convenzioni.
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione protocollo aggiuntivo il 17 giugno 2005
+Campo d’applicazione il 26 aprile 200610
 Stati partecipanti
 
 Ratifica
@@ -2940,7 +2940,7 @@ Botswana
 Brasilea
 Brunei
 Bulgariaa c
-Burkina Faso
+Burkina Fasoa
 Burundi
 Cambogia
 Camerun
@@ -2955,9 +2955,6 @@ Ciproa c
 Colombiaa
 Comore
 Congo (Brazzaville)
-Congo (Kinshasa)a c
-Corea (Nord)
-Corea (Sud)*
 
 16 luglio
 16 agosto
@@ -2997,9 +2994,8 @@ Corea (Sud)*
 1° settembre
 21 novembre
 10 novembre
-3 giugno
-9 marzo
-15 gennaio
+
+10
 
 54
 
@@ -3043,9 +3039,6 @@ Entrata in vigore
 1993 A
 1985 A
 1983 A
-1982 A
-1988 A
-1982
 
 16 gennaio
 16 febbraio
@@ -3085,9 +3078,6 @@ Entrata in vigore
 1° marzo
 21 maggio
 10 maggio
-3 dicembre
-9 settembre
-15 luglio
 
 1994
 1990
@@ -3127,9 +3117,9 @@ Entrata in vigore
 1994
 1986
 1984
-1982
-1988
-1982
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.518.521
 
@@ -3142,6 +3132,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Congo (Kinshasa)a c
+Corea (Nord)
+Corea (Sud)* a
 Costa Ricaa c
 Croaziaa
 Cuba
@@ -3162,13 +3155,14 @@ Georgia
 Germania*
 Ghana
 Giamaica
+Giappone* a
 Gibuti
 Giordania
 Greciaa c
 Grenada
 Guatemala
-Guineaa c
 Guinea equatoriale
+Guineaa c
 Guinea-Bissau
 Guyana
 Honduras
@@ -3182,11 +3176,10 @@ Kirghizistan
 Kuwait
 Laosa c
 Lesotho
-Lettonia
-Libano
-Liberia
-Libia
 
+3 giugno
+9 marzo
+15 gennaio
 15 dicembre
 11 maggio
 25 novembre
@@ -3207,13 +3200,14 @@ Libia
 14 febbraio
 28 febbraio
 29 luglio
+31 agosto
 8 aprile
 1° maggio
 31 marzo
 23 settembre
 19 ottobre
-11 luglio
 24 luglio
+11 luglio
 21 ottobre
 18 gennaio
 16 febbraio
@@ -3227,13 +3221,12 @@ Libia
 17 gennaio
 18 novembre
 20 maggio
-24 dicembre
-23 luglio
-30 giugno
-7 giugno
 
 Entrata in vigore
 
+1982 A
+1988 A
+1982
 1983 A
 1992 S
 1982 A
@@ -3254,13 +3247,14 @@ Entrata in vigore
 1991
 1978
 1986 A
+2004 A
 1991 A
 1979
 1989
 1998 A
 1987
-1984 A
 1986 A
+1984 A
 1986 A
 1988 A
 1995
@@ -3274,11 +3268,10 @@ Entrata in vigore
 1985 A
 1980
 1994 A
-1991 A
-1997 A
-1988 A
-1978 A
 
+3 dicembre
+9 settembre
+15 luglio
 15 giugno
 8 ottobre
 25 maggio
@@ -3299,13 +3292,14 @@ Entrata in vigore
 14 agosto
 7 dicembre
 29 gennaio
+28 febbraio
 8 ottobre
 1° novembre
 30 settembre
 23 marzo
 19 aprile
-11 gennaio
 24 gennaio
+11 gennaio
 21 aprile
 18 luglio
 16 agosto
@@ -3319,11 +3313,10 @@ Entrata in vigore
 17 luglio
 18 maggio
 20 novembre
-24 giugno
-23 gennaio
-30 dicembre
-7 dicembre
 
+1982
+1988
+1982
 1984
 1991
 1983
@@ -3344,13 +3337,14 @@ Entrata in vigore
 1991
 1978
 1987
+2005
 1991
 1979
 1989
 1999
 1988
-1985
 1987
+1985
 1987
 1988
 1995
@@ -3364,10 +3358,6 @@ Entrata in vigore
 1985
 1981
 1994
-1992
-1998
-1988
-1978
 55
 
 0.518.521
@@ -3381,6 +3371,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lettonia
+Libano
+Liberia
+Libia
 Liechtenstein*
 Lituaniaa
 Lussemburgoa c
@@ -3421,11 +3415,11 @@ Anguilla* a
 Bermuda* a
 Georgia del Sud e Isole
 Sandwich del Sud* a
-Isole Caimane* a
-Isole Falkland* a
-Isole Turche e Caicos* a
-Isole Vergini britanniche* a
 
+24 dicembre
+23 luglio
+30 giugno
+7 giugno
 10 agosto
 13 luglio
 29 agosto
@@ -3465,6 +3459,10 @@ Isole Vergini britanniche* a
 2 luglio
 2 luglio
 
+1991 A
+1997 A
+1988 A
+1978 A
 1989
 2000 A
 1989
@@ -3504,6 +3502,10 @@ Isole Vergini britanniche* a
 2002
 2002
 
+24 giugno
+23 gennaio
+30 dicembre
+7 dicembre
 10 febbraio
 13 gennaio
 28 febbraio
@@ -3543,6 +3545,10 @@ Isole Vergini britanniche* a
 2 gennaio
 2 gennaio
 
+1992
+1998
+1988
+1978
 1990
 2001
 1990
@@ -3583,27 +3589,11 @@ Isole Vergini britanniche* a
 2003
 
 2 luglio
-2 luglio
-2 luglio
-2 luglio
-2 luglio
 
-2002
-2002
-2002
-2002
 2002
 
 2 gennaio
-2 gennaio
-2 gennaio
-2 gennaio
-2 gennaio
 
-2003
-2003
-2003
-2003
 2003
 
 56
@@ -3623,6 +3613,10 @@ successione (S)
 
 Entrata in vigore
 
+Isole Caimane* a
+Isole Falkland* a
+Isole Turche e Caicos* a
+Isole Vergini britanniche* a
 Montserrat* a
 Sant’Elena e dipendenze
 (Ascension e Tristan da
@@ -3655,6 +3649,7 @@ Slovacchiaa
 Sloveniaa
 Spagna*
 Sudafrica
+Sudan
 Suriname
 Svezia*
 Svizzera*
@@ -3662,18 +3657,29 @@ Swaziland
 São Tomé e Príncipe
 Tagikistana
 Tanzania
-Togoa c
-Tongaa
-Trinidad e Tobagoa
-Tunisia
-Turkmenistan
 
+2 luglio
+2 luglio
+2 luglio
+2 luglio
 2 luglio
 
 2002
+2002
+2002
+2002
+2002
 
 2 gennaio
+2 gennaio
+2 gennaio
+2 gennaio
+2 gennaio
 
+2003
+2003
+2003
+2003
 2003
 
 2 luglio
@@ -3719,6 +3725,7 @@ Turkmenistan
 26 marzo
 21 aprile
 21 novembre
+7 marzo
 16 dicembre
 31 agosto
 17 febbraio
@@ -3726,11 +3733,6 @@ Turkmenistan
 5 luglio
 13 gennaio
 15 febbraio
-21 giugno
-20 gennaio
-20 luglio
-9 agosto
-10 aprile
 
 2002
 1984 A
@@ -3755,6 +3757,7 @@ Turkmenistan
 1992 S
 1989
 1995 A
+2006 A
 1985 A
 1979
 1982
@@ -3762,11 +3765,6 @@ Turkmenistan
 1996 A
 1993 S
 1983 A
-1984
-2003 A
-2001 A
-1979
-1992 S
 
 2 gennaio
 17 gennaio
@@ -3791,6 +3789,7 @@ Turkmenistan
 25 giugno
 21 ottobre
 21 maggio
+7 settembre
 16 giugno
 29 febbraio
 17 agosto
@@ -3798,11 +3797,6 @@ Turkmenistan
 5 gennaio
 21 dicembre
 15 agosto
-21 dicembre
-20 luglio
-20 gennaio
-9 febbraio
-26 dicembre
 
 2003
 1985
@@ -3827,6 +3821,7 @@ Turkmenistan
 1991
 1989
 1996
+2006
 1986
 1980
 1982
@@ -3834,11 +3829,6 @@ Turkmenistan
 1997
 1991
 1983
-1984
-2003
-2002
-1980
-1991
 57
 
 0.518.521
@@ -3852,6 +3842,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Timor-Leste
+Togoa c
+Tongaa
+Trinidad e Tobagoa
+Tunisia
+Turkmenistan
 Ucraina*
 Uganda
 Ungheriaa
@@ -3864,6 +3860,12 @@ Yemen
 Zambia
 Zimbabwe
 
+12 aprile
+21 giugno
+20 gennaio
+20 luglio
+9 agosto
+10 aprile
 25 gennaio
 13 marzo
 12 aprile
@@ -3885,6 +3887,12 @@ d
 
 Entrata in vigore
 
+2005 A
+1984
+2003 A
+2001 A
+1979
+1992 S
 1990
 1991 A
 1989
@@ -3897,6 +3905,12 @@ Entrata in vigore
 1995 A
 1992 A
 
+12 ottobre
+21 dicembre
+20 luglio
+20 gennaio
+9 febbraio
+26 dicembre
 25 luglio
 13 settembre
 12 ottobre
@@ -3909,6 +3923,12 @@ Entrata in vigore
 4 novembre
 19 aprile
 
+2005
+1984
+2003
+2002
+1980
+1991
 1990
 1991
 1989
@@ -3921,26 +3941,26 @@ Entrata in vigore
 1995
 1993
 
-Riserve e dichiarazioni, vedi qui di seguito.
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
 RU. I testi francese e inglese possono essere consultati sul sito internet del Comitato
 internazionale della Croce Rossa: http://www.icrc.org/dih.nsf/WEB?OpenNavigator
 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
 Trattati internazionali, 3003 Berna.
-Questo Stato riconosce la competenza della Commissione internazionale di accertamento
-dei fatti conformemente all’art. 90 del Prot.
+Questo Stato partecipante riconosce la competenza della Commissione internazionale di
+accertamento dei fatti conformemente all’art. 90 del Prot.
 Pubblicazione al fine di menzionare l’obiezione di questo Stato nei confronti di una dichiarazione territoriale di un altro Stato partecipante.
 Pubblicazione al fine di menzionare la dichiarazione successiva di questo Stato partecipante conformemente all’art. 90 del Prot.
 In base a una dichiarazione della Repubblica Popolare Cinese del 31 mag. 1999, il Prot. è
 applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
 
 Dichiarazione
-Svizzera 10
+Svizzera 11
 Inoltre la Svizzera riconosce, giusta l’articolo 90 paragrafo 2 del Protocollo I, di
 pieno diritto e senza accordo speciale, rispetto ad ogni altra Alta Parte contraente che
 accetti tale obbligo, la competenza della Commissione internazionale di accertamento dei fatti per indagare sulle denunzie di detta altra Parte contraente.
 
-10
+11
 
 58
 
@@ -3949,7 +3969,7 @@ Art. 2 del DF del 9 ott. 1981 (RS 518.52).
 Protezione delle vittime dei conflitti armati internazionali – Prot. I
 
 0.518.521
-Allegato I 11
+Allegato I 12
 
 Regolamento relativo all’identificazione
 Art. 1
@@ -3978,7 +3998,7 @@ civile e permanente
 
 1. La carta d’identità del personale sanitario e religioso, civile e permanente, prevista nell’articolo 18 paragrafo 3 dei Protocollo, dovrebbe:
 
-11
+12
 
 a.
 
@@ -4137,7 +4157,7 @@ Forma
 
 Il segno distintivo (rosso su fondo bianco) dovrà avere le dimensioni richieste dalle
 circostanze. Le Alte Parti contraenti possono ispirarsi per la forma della croce, della
-mezzaluna o leone e sole12 ai modelli della figura 2.
+mezzaluna o leone e sole13 ai modelli della figura 2.
 Segni distintivi in rosso su fondo bianco
 
 Art. 5
@@ -4167,7 +4187,7 @@ dalle unità e mezzi di trasporto sanitari.
 non devono essere impiegati per altri scopi, fatti salvi i segnali luminosi (vedi par. 3
 dappresso).
 
-12
+13
 
 62
 
@@ -4245,7 +4265,7 @@ sorveglianza.
 
 3. Per facilitare le comunicazioni indicate nei paragrafi 1 e 2, nonché le comunicazioni indicate negli articoli 22, 23 e 25–31 del Protocollo, le Alte Parti contraenti, le
 Parti in conflitto o una di queste ultime, agendo di comune accordo o separatamente,
-possono stabilire, conformemente alla Tavola di ripartizione delle bande di frequenza inclusa nel Regolamento delle radiocomunicazioni13, e pubblicare le frequenze nazionali da esse scelte per tali comunicazioni. Dette frequenze dovranno
+possono stabilire, conformemente alla Tavola di ripartizione delle bande di frequenza inclusa nel Regolamento delle radiocomunicazioni14, e pubblicare le frequenze nazionali da esse scelte per tali comunicazioni. Dette frequenze dovranno
 essere notificate all’Unione internazionale delle telecomunicazioni, conformemente
 alla procedura approvata da una Conferenza amministrativa mondiale delle radiocomunicazioni.
 Art. 9
@@ -4253,7 +4273,7 @@ Art. 9
 Identificazione mediante mezzi elettronici
 
 1. Il sistema di radar secondario di sorveglianza (SSR), quale è specificato
-nell’Allegato 10 della Convenzione di Chicago del 7 dicembre 194414 sull’aviazione
+nell’Allegato 10 della Convenzione di Chicago del 7 dicembre 194415 sull’aviazione
 civile internazionale e relativi aggiornamenti periodici, potrà essere utilizzato per
 identificare e seguire il movimento di un aeromobile sanitario. Il modo e il codice
 SSR da riservare all’uso esclusivo degli aeromobili sanitari devono essere stabiliti
@@ -4272,8 +4292,8 @@ della nave (o da qualsiasi altro mezzo di identificazione riconosciuto dai trasp
 sanitari) preceduto dal gruppo YYY emesso in codice morse su una apposita frequenza acustica, ad esempio 5kHz.
 Le Parti in conflitto che volessero utilizzare il segnale acustico sottomarino di identificazione qui innanzi lo comunicheranno appena possibile alle Parti interessate e
 
-13
 14
+15
 
 64
 
@@ -4315,7 +4335,7 @@ Art. 12
 Altri mezzi di comunicazione
 
 Quando non sia possibile una radiocomunicazione bilaterale, potranno essere impiegati i segnali previsti nel Codice internazionale adottato dall’Organizzazione marittima. internazionale, o nel corrispondente Allegato della Convenzione di Chicago
-del 7 dicembre 194415 sull’Aviazione civile internazionale, e relativi aggiornamenti
+del 7 dicembre 194416 sull’Aviazione civile internazionale, e relativi aggiornamenti
 periodici.
 Art. 13
 
@@ -4325,7 +4345,7 @@ Gli accordi e notifiche relativi ai piani di volo indicati nell’articolo 29 de
 saranno, per quanto possibile, formulati conformemente alle procedure stabilite
 dall’Organizzazione dell’Aviazione civile internazionale.
 
-15
+16
 
 RS 0.748.0
 
@@ -4339,7 +4359,7 @@ Protezione delle vittime della guerra
 Segnali e procedure per l’intercettazione degli aeromobili sanitari
 
 Se un aeromobile intercettatore viene impiegato per identificare un aeromobile sanitario in volo o per intimargli l’atterraggio in applicazione degli articoli 30 e 31 del
-Protocollo, dovrebbero essere utilizzati dall’aeromobile intercettore e dall’aeromobile sanitario le procedure normalizzate di intercettazione visiva e radio, prescritte nell’Allegato 2 della Convenzione di Chicago del 7 dicembre 194416
+Protocollo, dovrebbero essere utilizzati dall’aeromobile intercettore e dall’aeromobile sanitario le procedure normalizzate di intercettazione visiva e radio, prescritte nell’Allegato 2 della Convenzione di Chicago del 7 dicembre 194417
 sull’Aviazione civile internazionale, e relativi aggiornamenti periodici.
 
 Capitolo V
@@ -4355,7 +4375,7 @@ presente Regolamento.
 modello rappresentato nella figura 3.
 3. Se il personale della protezione civile è autorizzato a portare armi leggere individuali, la carta d’identità dovrebbe indicarlo.
 
-16
+17
 
 66
 
