@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convenzione delle Nazioni Unite dell'11 aprile 1980 sui contratti di compravendita internazionale di merci"
 lang: "it"
-version: "2004-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20040325/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20040325-it-pdf-a.pdf"
+version: "2006-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20060427/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20060427-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 6 ottobre 19892
 Strumento di adesione depositato dalla Svizzera il 21 febbraio 1990
 Entrata in vigore per la Svizzera il 1° marzo 1991
 
-(Stato 20 luglio 2004)
+(Stato 30 maggio 2006)
 
 Gli Stati partecipi della presente Convenzione,
 visti gli obiettivi generali iscritti nelle risoluzioni relative all’instaurazione di un
@@ -51,9 +51,8 @@ b)
 se le norme di diritto internazionale privato sfociano nell’applicazione della
 legge di uno Stato contraente.
 
-2 Non si tiene conto del fatto che le parti hanno stabile organizzazione in Stati diver-
+2 Non si tiene conto del fatto che le parti hanno stabile organizzazione in Stati diversi se tale fatto non risulta né dal contratto, né da transazioni anteriori tra le parti, né
 
-si se tale fatto non risulta né dal contratto, né da transazioni anteriori tra le parti, né
 RU 1991 307; FF 1989 I 601
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -146,7 +145,6 @@ Art. 7
 
 internazionale e della necessità di promuoverne l’uniformità dell’applicazione come
 pure d’assicurare il rispetto della buona fede nel commercio internazionale.
-
 2 Le questioni concernenti le materie disciplinate dalla presente Convenzione non
 
 esplicitamente decise dalla stessa sono regolate secondo i principi generali ai quali
@@ -157,9 +155,7 @@ Art. 8
 
 parte devono essere interpretati secondo l’intenzione di quest’ultima, se l’altra parte
 conosceva o non poteva ignorare tale intenzione.
-
 2 Se il capoverso 1 non è applicabile, le indicazioni e gli altri comportamenti di una
-
 parte devono essere interpretati secondo il senso che avrebbe dato loro una persona
 ragionevole della stessa qualità dell’altra parte, posta nella stessa situazione.
 3 Onde appurare l’intenzione di una parte o il parere che avrebbe avuto una persona
@@ -213,6 +209,7 @@ Parte II
 Conclusione del contratto
 Art. 14
 1 La proposta di concludere un contratto, rivolta a una o più persone determinate,
+
 costituisce un’offerta se è sufficientemente precisa e se indica la volontà dell’autore
 di essere vincolato in caso d’accettazione. Una proposta è sufficientemente precisa
 se designa le merci e, esplicitamente o implicitamente, fissa quantità e prezzo o
@@ -254,7 +251,6 @@ Art. 18
 
 dell’offerta costituisce accettazione. Il silenzio o l’inazione non possono per sé
 valere come accettazione.
-
 2 L’accettazione di un’offerta esplica i suoi effetti dal momento in cui l’indicazione
 
 dell’approvazione perviene all’offerente. L’accettazione non esplica effetti se l’indicazione dell’approvazione non perviene all’offerente entro il termine stipulato o, in
@@ -488,13 +484,12 @@ Art. 36
 
 ne, di ogni vizio di conformità esistente al momento del trasferimento dei rischi al
 compratore, anche se tale vizio risulta soltanto dopo questo momento.
-
 2 Il venditore è pure responsabile di ogni vizio di conformità che interviene dopo il
+
 momento indicato nel capoverso precedente e che sia imputabile all’esecuzione di
 uno qualsiasi dei suoi obblighi, compresa la violazione di una garanzia secondo la
 quale, durante un certo periodo, le merci restano adatte al loro uso normale o a un
 uso speciale o conservano qualità o caratteristiche specifiche.
-
 Art. 37
 In caso di fornitura anticipata, il venditore ha il diritto, fino alla data prevista per la
 fornitura, sia di fornire un articolo o una quantità mancante, o merci nuove in sostituzione delle merci non conformi al contratto, sia di accantonare ogni vizio di conformità delle merci, a condizione che l’esercizio di tale diritto non causi al compratore inconvenienti o spese sproporzionati. Il compratore ha tuttavia il diritto di
@@ -503,11 +498,9 @@ Art. 38
 1 Il compratore deve esaminare le merci o farle esaminare entro il termine più breve
 
 possibile, come permesso dalle circostanze.
-
 2 Se il contratto implica un trasporto di merci, l’esame può essere differito fino
 
 all’arrivo a destinazione.
-
 3 Se le merci sono dirottate o rispedite a cura del compratore senza che questi abbia
 
 avuto sufficiente possibilità di esaminarle e se, al momento della conclusione del
@@ -579,8 +572,8 @@ quale ne ha avuto conoscenza o avrebbe dovuto averne conoscenza.
 Diritto delle obbligazioni
 
 2 Il venditore non può prevalersi delle disposizioni del capoverso 1 se conosceva il
-diritto o la pretesa del terzo e la relativa natura.
 
+diritto o la pretesa del terzo e la relativa natura.
 Art. 44
 Nonostante le disposizioni degli articoli 39 capoverso 1 e 43 capoverso 1, il compratore può ridurre il prezzo conformemente all’articolo 50 o chiedere risarcimento,
 fatta eccezione per il lucro cessante se ha una scusa ragionevole per aver omesso la
@@ -602,6 +595,7 @@ b)
 chiedere risarcimento giusta gli articoli 74 a 77.
 
 2 Il compratore non perde il diritto di chiedere risarcimento per il fatto di esercitare
+
 altri diritti che gli competono.
 3 Se il compratore esercita uno dei diritti di cui dispone in caso di violazione del
 
@@ -639,7 +633,6 @@ può, prima che sia spirato tale termine, esercitare alcuno dei diritti di cui d
 caso di violazione del contratto. Il compratore non perde tuttavia, per tale ragione, il
 diritto di chiedere risarcimento per remora nell’adempimento.
 Art. 48
-
 1 Fatto salvo l’articolo 49, il venditore può, anche dopo la data della fornitura,
 
 accantonare a sue spese ogni vizio d’adempimento degli obblighi, a condizione che
@@ -659,7 +652,6 @@ decisione conformemente al capoverso 2.
 
 sente articolo ha effetti soltanto se essa è ricevuta dall’acquirente.
 Art. 49
-
 1 Il compratore può dichiarare sciolto il contratto:
 
 a)
@@ -710,11 +702,13 @@ valore che le merci conformi al contratto avrebbero avuto a quel momento. Se tut
 venditore conformemente a tali articoli, il compratore non può ridurre il prezzo.
 Art. 51
 1 Se il venditore fornisce soltanto una parte delle merci o se soltanto una parte delle
+
 merci fornite è conforme al contratto, gli articoli da 46 a 50 si applicano per quanto
 concerne la parte mancante o non conforme.
-2 Il compratore può dichiarare sciolto il contratto soltanto se l’inadempimento parziale o la fornitura non conforme al contratto costituisce una violazione essenziale
-del contratto.
+2 Il compratore può dichiarare sciolto il contratto soltanto se l’inadempimento par-
 
+ziale o la fornitura non conforme al contratto costituisce una violazione essenziale
+del contratto.
 Art. 52
 1 Se il venditore fornisce le merci prima della data fissata, il compratore ha la facoltà
 
@@ -766,9 +760,9 @@ se il pagamento deve avvenire contro consegna della merce o dei documenti,
 nel luogo nel quale avviene la consegna.
 
 2 Il venditore deve sopportare qualsiasi aumento delle spese accessorie al pagamento
-
 risultanti dal cambiamento della stabile organizzazione dopo la conclusione del
 contratto.
+
 Art. 58
 1 Se il compratore non è tenuto a pagare il prezzo in un altro momento determinato,
 
@@ -786,11 +780,10 @@ a condizione che le merci o i documenti rappresentativi saranno consegnati al co
 Diritto delle obbligazioni
 
 3 Il compratore non è tenuto a pagare il prezzo prima di avere avuto la possibilità di
-
 esaminare le merci, a meno che le modalità di fornitura o di pagamento convenute
 tra le parti non gli lascino tale possibilità.
-Art. 59
 
+Art. 59
 Il compratore deve pagare il prezzo alla data fissata nel contratto o risultante dal
 contratto e dalla presente Convenzione, senza che occorra alcuna domanda o altra
 formalità da parte del venditore.
@@ -826,9 +819,9 @@ chiedere risarcimento giusta gli articoli 74 a 77.
 2 Il venditore non perde il diritto di chiedere risarcimento per il fatto di esercitare
 
 altri diritti che gli competono.
+3 Se il venditore esercita uno dei diritti di cui dispone in caso di violazione del con-
 
-3 Se il venditore esercita uno dei diritti di cui dispone in caso di violazione del contratto, nessun giudice o arbitro può accordare al compratore un termine suppletivo.
-
+tratto, nessun giudice o arbitro può accordare al compratore un termine suppletivo.
 Art. 62
 Il venditore può esigere dal compratore il pagamento del prezzo, l’accettazione della
 fornitura o l’adempimento degli altri obblighi del compratore, a meno che non abbia
@@ -845,7 +838,6 @@ Art. 63
 1 Il venditore può impartire al compratore un termine suppletivo di durata ragione-
 
 vole per l’adempimento degli obblighi.
-
 2 A meno che non abbia ricevuto dal compratore una notifica che l’informi che que-
 
 st’ultimo non adempirà gli obblighi entro il termine impartito, il venditore non può,
@@ -868,8 +860,8 @@ all’articolo 63 capoverso 1 o se dichiara che non lo farà entro il termine co
 impartito.
 
 2 Tuttavia, ove il compratore abbia pagato il prezzo, il venditore perde il diritto di
-
 dichiarare sciolto il contratto, se non l’ha fatto valere:
+
 a)
 
 in caso di adempimento tardivo da parte del compratore, prima di aver avuto
@@ -910,7 +902,6 @@ rischi al compratore non libera quest’ultimo dall’obbligo di pagare il prezz
 che tali eventi non siano dovuti a fatti del venditore.
 Art. 67
 1 Se il contratto di vendita implica un trasporto di merci e il venditore non è tenuto a
-
 consegnarli in un luogo determinato, i rischi sono trasferiti al compratore a partire
 dalla consegna delle merci al primo trasportatore per trasmissione al compratore
 conformemente al contratto di vendita. Se il venditore è tenuto a consegnare le merci
@@ -937,12 +928,11 @@ Art. 69
 non appena questi ritira la merce o, se non lo fa in tempo debito, a partire dal momento in cui le merci sono poste a sua disposizione ed egli commette una violazione
 del contratto non accettando la fornitura.
 2 Se però il compratore è tenuto a ritirare le merci in un luogo diverso dalla stabile
-
 organizzazione del venditore, i rischi sono trasferiti non appena la fornitura è dovuta
 e l’acquirente sa che le merci sono poste a sua disposizione in questo luogo.
+3 Se la vendita concerne merci non ancora individualizzate, le merci sono conside-
 
-3 Se la vendita concerne merci non ancora individualizzate, le merci sono considerate essere state poste a disposizione del compratore soltanto dopo essere state chiaramente identificate ai fini del contratto.
-
+rate essere state poste a disposizione del compratore soltanto dopo essere state chiaramente identificate ai fini del contratto.
 18
 
 Contratti di compravendita internazionale di merci –
@@ -981,14 +971,14 @@ ha un documento che gli permette di ottenerle. Il presente capoverso concerne so
 
 deve inviare immediatamente una notificazione a tale effetto all’altra parte e procedere all’adempimento se l’altra parte fornisce assicurazioni sufficienti di buon adempimento degli obblighi.
 Art. 72
+1 Se prima della data dell’adempimento del contratto è evidente che una parte com-
 
-1 Se prima della data dell’adempimento del contratto è evidente che una parte commetterà una violazione essenziale del contratto, l’altra parte può dichiarare sciolto il
+metterà una violazione essenziale del contratto, l’altra parte può dichiarare sciolto il
 contratto.
 2 Se dispone del tempo necessario, la parte che ha l’intenzione di dichiarare sciolto il
 
 contratto deve notificarlo all’altra parte in condizioni ragionevoli onde permetterle di
 fornire assicurazioni sufficienti del buon adempimento degli obblighi.
-
 3 Le disposizioni del capoverso 2 non sono applicabili se l’altra parte ha dichiarato
 
 che non adempirà i suoi obblighi.
@@ -1005,6 +995,7 @@ Diritto delle obbligazioni
 quanto concerne tale fornitura, l’altra parte può dichiarare sciolto il contratto per
 quanto concerne tale fornitura.
 2 Se l’inadempienza di una delle parti di un obbligo relativo alla fornitura dà all’altra
+
 parte serie ragioni di pensare che vi sarà violazione essenziale del contratto per
 quanto concerne gli obblighi futuri, essa può dichiarare sciolto il contratto per l’avvenire, a condizione di farlo entro un termine ragionevole.
 3 Il compratore che dichiara sciolto il contratto per quanto concerne una fornitura
@@ -1101,7 +1092,6 @@ Diritto delle obbligazioni
 
 diversi da quello di chiedere risarcimento in virtù della presente Convenzione.
 Art. 80
-
 Una parte non può invocare un’inadempienza dell’altra parte nella misura in cui tale
 inadempienza sia dovuta a un suo atto o a una sua omissione.
 
@@ -1112,12 +1102,13 @@ Art. 81
 
 risarcimento che può essere dovuto. Esso non ha effetti sulle stipulazioni del contratto relative al regolamento delle controversie o ai diritti e obblighi delle parti in
 caso di scioglimento.
+2 La
 
-2 La parte che ha adempiuto il contratto totalmente o parzialmente può esigere
+parte che ha adempiuto il contratto totalmente o parzialmente può esigere
 dall’altra parte restituzione di quanto essa ha fornito o pagato in adempimento del
 contratto. Se le due parti sono tenute a effettuare restituzioni, esse vi devono procedere simultaneamente.
-
 Art. 82
+
 1 Il compratore perde il diritto di dichiarare sciolto il contratto o di esigere dal ven-
 
 ditore la fornitura di merci di sostituzione ove gli sia impossibile restituire le merci
@@ -1156,7 +1147,6 @@ Art. 84
 1 Se il venditore è tenuto a restituire il prezzo, deve anche pagare gli interessi
 
 sull’ammontare di tale prezzo a contare dal giorno del pagamento.
-
 2 Il compratore deve al venditore l’equivalente di tutti i profitti che ha tratto dalle
 
 merci o da parte delle stesse:
@@ -1185,12 +1175,12 @@ virtù del contratto o della presente Convenzione, deve prendere le misure ragio
 autorizzato a trattenere le merci fino a che abbia ottenuto dal compratore il rimborso
 delle spese ragionevoli.
 2 Se le merci spedite al compratore sono state messe a sua disposizione nel luogo di
+
 destinazione e se il compratore esercita il diritto di rifiutarle, egli deve prenderne
 possesso per conto del venditore a condizione di poterlo fare senza pagamento del
 prezzo e senza inconvenienti o spese sproporzionate. Questa disposizione non si applica se il venditore è presente sul luogo della destinazione o se vi è in tale luogo una
 persona autorizzata a prendere in consegna le merci per suo conto. I diritti e gli
 obblighi del compratore che prende possesso delle merci in virtù del presente capoverso sono retti dal capoverso precedente.
-
 Art. 87
 La parte che è obbligata a prendere misure per assicurare la conservazione delle
 merci può depositare le stesse nei magazzini di un terzo a spese dell’altra parte, a
@@ -1213,7 +1203,6 @@ per tempo all’altra parte l’intenzione di vendere.
 causare spese sproporzionate, la parte che è tenuta ad assicurarne la conservazione
 conformemente agli articoli 85 o 86 deve adeguatamente impegnarsi a venderle.
 Nella misura del possibile, essa deve notificare all’altra parte l’intenzione di vendere.
-
 3 La parte che vende le merci ha il diritto di trattenere sul provento della vendita un
 
 ammontare equivalente alle spese ragionevoli di conservazione e di vendita delle
@@ -1233,7 +1222,6 @@ Art. 91
 
 della Conferenza delle Nazioni Unite sui contratti di vendita internazionale di merci
 e resterà aperta alla firma di tutti gli Stati alla sede dell’Organizzazione delle Nazioni Unite, a Nuova York, fino al 30 settembre 1981.
-
 2 La presente Convenzione sottostà alla ratificazione, accettazione o approvazione da
 
 parte degli Stati firmatari.
@@ -1257,10 +1245,11 @@ Art. 92
 Stato contraente può, al momento della firma, della ratificazione,
 dell’accettazione, dell’approvazione o dell’adesione, dichiarare di non essere vincolato dalla seconda parte della presente Convenzione o di non essere vincolato dalla
 terza parte della presente Convenzione.
+
 2 Uno Stato contraente che, in virtù del capoverso 1, fa una dichiarazione relativa
+
 alla seconda parte o alla terza parte della presente Convenzione non è considerato
 Stato contraente ai sensi dell’articolo 1 capoverso 1 della Convenzione, per le materie regolate dalla parte della Convenzione alla quale si applica tale dichiarazione.
-
 Art. 93
 1 Ogni Stato contraente che comprende una o più unità territoriali nelle quali, secon-
 
@@ -1270,7 +1259,9 @@ ad ogni momento modificare tale dichiarazione con una nuova dichiarazione.
 2 Tali dichiarazioni devono essere notificate al depositario e devono indicare espli-
 
 citamente le unità territoriali alle quali si applica la Convenzione.
-3 Se, in virtù di una dichiarazione fatta conformemente al presente articolo, la presente Convenzione si applica a una o più unità territoriali di uno Stato contraente,
+3 Se, in virtù di una dichiarazione fatta conformemente al presente articolo, la pre-
+
+sente Convenzione si applica a una o più unità territoriali di uno Stato contraente,
 ma non a tutte, e se la stabile organizzazione di una parte è situata su tale Stato, questa stabile organizzazione è considerata, ai fini della presente Convenzione, come
 non situata in uno Stato contraente, a meno che non sia situata in un’unità territoriale
 alla quale si applica la Convenzione.
@@ -1278,10 +1269,12 @@ alla quale si applica la Convenzione.
 
 articolo, la Convenzione si applica all’insieme del territorio di tale Stato.
 Art. 94
+1 Due o più Stati contraenti che, nelle materie disciplinate dalla presente Convenzio-
 
-1 Due o più Stati contraenti che, nelle materie disciplinate dalla presente Convenzione, applicano regole giuridiche identiche o analoghe possono, in ogni momento, dichiarare che la Convenzione non si applica ai contratti di compravendita o alla loro
+ne, applicano regole giuridiche identiche o analoghe possono, in ogni momento, dichiarare che la Convenzione non si applica ai contratti di compravendita o alla loro
 conclusione se le parti hanno la loro stabile organizzazione in questi Stati. Tali dichiarazioni possono essere fatte congiuntamente o essere unilaterali e reciproche.
 2 Uno Stato contraente che, nelle materie disciplinate dalla presente Convenzione,
+
 applica regole giuridiche identiche o analoghe a quelle di uno o più Stati non
 contraenti può, in ogni momento, dichiarare che la Convenzione non si applica ai
 contratti di compravendita o alla loro conclusione se le parti hanno stabile organizzazione in tali Stati.
@@ -1317,7 +1310,6 @@ dell’approvazione.
 2 Le dichiarazioni e la conferma delle dichiarazioni devono essere fatte per scritto e
 
 notificate formalmente al depositario.
-
 3 Le dichiarazioni prendono effetto alla data dell’entrata in vigore della presente
 
 Convenzione nei confronti dello Stato dichiarante. Tuttavia, le dichiarazioni delle
@@ -1331,6 +1323,7 @@ dichiarazione da parte del depositario.
 ogni momento ritirarla con una notificazione formale indirizzata per scritto al depositario. Il ritiro prende effetto il primo giorno del mese che segue la scadenza di un
 periodo di sei mesi dopo la data di ricevuta della notificazione da parte del depositario.
 5 Il ritiro di una dichiarazione fatta in virtù dell’articolo 94 rende caduche, a partire
+
 dalla data in cui prende effetto, tutte le dichiarazioni reciproche fatte da un altro
 Stato in virtù dello stesso articolo.
 
@@ -1351,11 +1344,13 @@ dodici mesi dopo la data del deposito del decimo strumento di ratificazione,
 d’accettazione, d’approvazione o d’adesione, compreso ogni strumento contenente
 una dichiarazione fatta in virtù dell’articolo 92.
 2 Se uno Stato ratifica, accetta o approva la presente Convenzione o vi aderisce dopo
+
 il deposito del decimo strumento di ratificazione, d’accettazione, d’approvazione o
 d’adesione, la Convenzione, ad eccezione della parte esclusa, entra in vigore nei
 confronti di tale Stato, fatte salve le disposizioni del capoverso 6 del presente articolo, il primo giorno del mese che segue la scadenza di un periodo di dodici mesi
 dopo la data di deposito dello strumento di ratificazione, d’accettazione, d’approvazione o d’adesione.
 3 Ogni Stato che ratifica, accetta o approva la presente Convenzione o vi aderisce e
+
 che è Stato partecipe della Convenzione concernente una legge uniforme sulle formazioni dei contratti di compravendita a carattere internazionale di cose mobili
 corporee conclusa all’Aia il 1° luglio 1964 (Convenzione dell’Aia del 1964 sulla
 formazione) o della Convenzione concernente una legge uniforme sulla compravendita a carattere internazionale di cose mobili corporee conclusa all’Aia il 1° luglio
@@ -1363,16 +1358,21 @@ formazione) o della Convenzione concernente una legge uniforme sulla compravendi
 denuncia contemporaneamente, secondo il caso, la Convenzione dell’Aia del 1964
 sulla vendita o la Convenzione dell’Aia del 1964 sulla formazione, o queste due
 convenzioni, inviando a tale scopo una notificazione al Governo dei Paesi Bassi.
-4 Ogni Stato contraente della Convenzione dell’Aia del 1964 sulla vendita che ratifica, accetta o approva la presente Convenzione o vi aderisce e che dichiara o ha dichiarato in virtù dell’articolo 92 di non essere vincolato dalla seconda parte della
+4 Ogni Stato contraente della Convenzione dell’Aia del 1964 sulla vendita che ratifi-
+
+ca, accetta o approva la presente Convenzione o vi aderisce e che dichiara o ha dichiarato in virtù dell’articolo 92 di non essere vincolato dalla seconda parte della
 Convenzione, denuncia, al momento della ratificazione, dell’accettazione, dell’approvazione o dell’adesione, la Convenzione dell’Aia del 1964 sulla vendita inviando
 a tale scopo una notificazione al Governo dei Paesi Bassi.
-5 Ogni Stato contraente della Convenzione dell’Aia del 1964 sulla vendita che ratifica, accetta o approva la presente Convenzione o vi aderisce e che dichiara o ha dichiarato in virtù dell’articolo 92 di non essere vincolato dalla terza parte della Convenzione, denuncia, al momento della ratificazione, dell’accettazione, dell’approvazione o dell’adesione, la Convenzione dell’Aia del 1964 sulla formazione inviando a
+5 Ogni Stato contraente della Convenzione dell’Aia del 1964 sulla vendita che ratifi-
+
+ca, accetta o approva la presente Convenzione o vi aderisce e che dichiara o ha dichiarato in virtù dell’articolo 92 di non essere vincolato dalla terza parte della Convenzione, denuncia, al momento della ratificazione, dell’accettazione, dell’approvazione o dell’adesione, la Convenzione dell’Aia del 1964 sulla formazione inviando a
 tale scopo una notificazione al Governo dei Paesi Bassi.
 6 Ai fini del presente articolo, le ratificazioni, accettazioni, approvazioni e adesioni
-
 effettuate per rapporto alla presente Convenzione da parte di Stati contraenti della
 Convenzione dell’Aia del 1964 sulla formazione o della Convenzione dell’Aia del
-1964 sulla vendita prenderanno effetto soltanto alla data alla quale le denunce even27
+1964 sulla vendita prenderanno effetto soltanto alla data alla quale le denunce even-
+
+27
 
 0.221.211.1
 
@@ -1388,6 +1388,7 @@ presente Convenzione si applica alla formazione dei contratti conclusi in
 seguito a una proposta intervenuta dopo l’entrata in vigore della Convenzione per
 rapporto agli Stati contraenti menzionati all’articolo 1 capoverso 1 lettera a) o allo
 Stato contraente menzionato all’articolo 1 capoverso 1 lettera b).
+
 2 La presente Convenzione si applica unicamente ai contratti conclusi dopo l’entrata
 
 in vigore per rapporto agli Stati contraenti menzionati all’articolo 1 capoverso 1 lettera a) o allo Stato contraente menzionato all’articolo 1 capoverso 1 lettera b).
@@ -1395,12 +1396,10 @@ Art. 101
 1 Ogni Stato contraente può denunciare la presente Convenzione, o la seconda o la
 
 terza parte della Convenzione, con una notificazione scritta indirizzata al depositario.
-
 2 La denuncia prende effetto il primo giorno del mese che segue la scadenza di un
 
 periodo di dodici mesi dopo la data di ricevuta della notificazione da parte del depositario. Se un termine più lungo per la denuncia è indicato nella notificazione, la denuncia prende effetto alla scadenza del termine in questione dopo la data di ricevuta
 della notificazione.
-
 Fatto a Vienna, l’11 aprile millenovecentoottanta, in un solo esemplare di cui i testi
 arabo, cinese, francese, inglese, spagnolo e russo sono ugualmente autentici.
 
@@ -1415,7 +1414,7 @@ la presente Convenzione.
 Contratti di compravendita internazionale di merci –
 Conv. delle Nazioni Unite
 
-Campo di applicazione della convenzione il 25 marzo 2004
+Campo d'applicazione il 27 aprile 20063
 Stati partecipanti
 
 Ratifica
@@ -1425,15 +1424,14 @@ successione (S)
 
 Argentina*
 19 luglio
-17 marzo
 Australia*
-Stati australiani e territori
-continentali australiani
+17 marzo
+Stati australiani e territori continentali australiani
 17 marzo
 Territori australiani esteri, ad
-eccezione dell'Isola Christmas, delle Isole Cocos
-(Keeling) e delle Isole Ashmore e Cartier
-17 marzo
+eccezione dell'Isola Christmas,
+delle Isole Cocos (Keeling) e
+delle Isole Ashmore e Cartier 17 marzo
 Austria
 29 dicembre
 Belarus*
@@ -1448,12 +1446,16 @@ Burundi
 4 settembre
 Canada*
 23 aprile
-7 febbraio
 Cile*
+7 febbraio
 Cina*
 11 dicembre
+Cipro
+7 marzo
 Colombia
 10 luglio
+Corea (Sud)
+17 febbraio
 Croazia
 8 giugno
 Cuba
@@ -1466,10 +1468,12 @@ Egitto
 6 dicembre
 Estonia*
 20 settembre
-15 dicembre
 Finlandia*
+15 dicembre
 Francia
 6 agosto
+Gabon
+15 dicembre
 Georgia
 16 agosto
 Germania*
@@ -1488,14 +1492,7 @@ Israele
 22 gennaio
 Italia
 11 dicembre
-Kirghizistan
-11 maggio
-Lesotho
-18 giugno
-Lettonia*
-31 luglio
-Lituania*
-18 gennaio
+3
 
 Entrata in vigore
 
@@ -1524,7 +1521,9 @@ Entrata in vigore
 1991 A
 1990
 1986
+2005 A
 2001 A
+2004 A
 1998 S
 1994 A
 1989
@@ -1533,6 +1532,7 @@ Entrata in vigore
 1993 A
 1987
 1982
+2004 A
 1994 A
 1989
 1998 A
@@ -1542,76 +1542,56 @@ Entrata in vigore
 2001 A
 2002 A
 1986
-1999 A
-1981
-1997 A
-1995 A
 
 1° aprile
-1° gennaio
-1° novembre
-1° novembre
+1989
+1° gennaio 1989
+1° novembre 1990
+1° novembre 1997
 6 marzo
+1992
 1° agosto
+1991
 1° ottobre
+1999
 1° maggio
+1992
 1° marzo
-1° gennaio
-1° agosto
-8 ottobre
-1° dicembre
-1° marzo
-1° febbraio
-1° gennaio
-1° ottobre
-1° gennaio
-1° gennaio
-1° settembre
-1° gennaio
-1° febbraio
-1° febbraio
-1° novembre
+1991
+1° gennaio 1988
 1° aprile
-1° giugno
-1° febbraio
-1° gennaio
-1° giugno
-1° gennaio
+2006
 1° agosto
-1° febbraio
-
-1989
-1989
-1990
-1997
-1992
-1991
-1999
-1992
-1991
-1988
 2002
+1° marzo
+2005
+8 ottobre
 1991
-1995
+1° dicembre 1995
+1° marzo
 1990
-1993
-1988
+1° febbraio 1993
+1° gennaio 1988
+1° ottobre
 1994
-1989
-1988
-1995
+1° gennaio 1989
+1° gennaio 1988
+1° gennaio 2006
+1° settembre 1995
+1° gennaio 1991
+1° febbraio 1999
+1° febbraio 1992
+1° novembre 2003
+1° aprile
 1991
-1999
-1992
-2003
-1991
+1° giugno
 2002
-2003
-1988
-2000
-1988
-1998
-1996
+1° febbraio 2003
+1° gennaio 1988
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 29
 
 0.221.211.1
@@ -1625,6 +1605,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kirghizistan
+Lesotho
+Lettonia*
+Liberia
+Lituania*
 Lussemburgo*
 Mauritania
 Messico
@@ -1632,8 +1617,9 @@ Moldova
 Mongolia
 Norvegia*
 Nuova Zelanda*
-Paesi Bassi*
+Paesi Bassi
 Aruba
+Paraguay*
 Perù
 Polonia
 Repubblica Ceca*
@@ -1656,6 +1642,11 @@ Uruguay
 Uzbekistan
 Zambia
 
+11 maggio
+18 giugno
+31 luglio
+16 settembre
+18 gennaio
 30 gennaio
 20 agosto
 29 dicembre
@@ -1665,6 +1656,7 @@ Zambia
 22 settembre
 13 dicembre
 13 dicembre
+13 gennaio
 25 marzo
 19 maggio
 30 settembre
@@ -1689,8 +1681,15 @@ Zambia
 
 *
 
+30
+
 Entrata in vigore
 
+1999 A
+1981
+1997 A
+2005 A
+1995 A
 1997 A
 1999 A
 1987 A
@@ -1700,6 +1699,7 @@ Entrata in vigore
 1994 A
 1990
 1990
+2006 A
 1999 A
 1995
 1993 S
@@ -1722,72 +1722,60 @@ Entrata in vigore
 1996 A
 1986 A
 
-1° febbraio
-1° settembre
-1° gennaio
-1° novembre
-1° gennaio
-1° agosto
-1° ottobre
-1° gennaio
-1° gennaio
-1° aprile
 1° giugno
-1° gennaio
-1° giugno
-1° settembre
-1° ottobre
-27 aprile
-1° marzo
-1° gennaio
-1° gennaio
-25 giugno
+2000
+1° gennaio 1988
 1° agosto
-1° gennaio
-1° gennaio
-1° marzo
-1° febbraio
-1° marzo
-1° gennaio
-1° febbraio
-1° dicembre
-1° gennaio
-
 1998
-2000
+1° ottobre
+2006
+1° febbraio 1996
+1° febbraio 1998
+1° settembre 2000
+1° gennaio 1989
+1° novembre 1995
+1° gennaio 1999
+1° agosto
 1989
+1° ottobre
 1995
-1999
-1989
-1995
-1992
-1992
+1° gennaio 1992
+1° gennaio 1992
+1° febbraio 2007
+1° aprile
 2000
+1° giugno
 1996
-1993
+1° gennaio 1993
+1° giugno
 1992
-1991
+1° settembre 1991
+1° ottobre
 2001
+27 aprile
 1992
+1° marzo
 1996
-1988
+1° gennaio 1988
+1° gennaio 1993
+25 giugno
+1991
+1° agosto
+1991
+1° gennaio 1988
+1° gennaio 1989
+1° marzo
+1991
+1° febbraio 1991
+1° marzo
 1993
-1991
-1991
-1988
-1989
-1991
-1991
-1993
-1988
-2000
-1997
-1988
+1° gennaio 1988
+1° febbraio 2000
+1° dicembre 1997
+1° gennaio 1988
 
-Riserve e dichiarazioni, vedi qui appresso.
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in francese e in inglese
-possono essere consultati sul sito Internet del Consiglio d’Europa: http://untreaty.un.org/
-oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
-Trattati internazionali, 3003 Berna.
-
-30
+possono essere consultati sul sito internet dell’Organizzazione delle Nazione Unite:
+http://untreaty.un.org oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
