@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2004-03-20"
-source: "https://www.lexfind.ch/tolv/173189/fr"
+version: "2006-04-29"
+source: "https://www.lexfind.ch/tolv/173191/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31217"
 format: "pdf"
 ---
@@ -180,9 +180,11 @@ Art. 14A(28) Constitution et buts
 3. Fondation HBM Jean Dutoit,
 4. Fondation HBM Emile Dupont,
 qui ont pour but principal la construction, l'acquisition et l'exploitation d'immeubles et de logements destinés aux personnes à revenus modestes.
-2 Chaque fondation présente un rapport d'activités annuel au Conseil d'Etat
-Art. 14B(28) Fortune
+2 La fondation René et Kate Block, créée par la loi concernant la fondation René et Kate Block, du 9 octobre 1969, est assimilée aux fondations immobilières figurant à l'alinéa 1, du
+présent article.(31)
+3 Chaque fondation présente un rapport d'activités annuel au Conseil d'Etat.
 
+Art. 14B(28) Fortune
 1 La fortune des fondations immobilières est constituée par des dotations de l'Etat ou des communes; elle est indépendante de celle de la collectivité publique qui l'a dotée.
 2 La dotation peut consister dans l'octroi de crédits ou dans la donation d'immeubles.
 3 Les biens immobiliers propriété des fondations immobilières ne peuvent être cédés que conformément à l'article 80A de la Constitution.
@@ -212,13 +214,13 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 les modifications de ceux-ci.
 Art. 14F(28) Secrétariat des fondations immobilières de droit public et commission administrative
 1 Un secrétariat commun, constitué sous forme d'un établissement public, dénommé le Secrétariat des fondations immobilières de droit public, doté d'un personnel salarié, est chargé
-d'assurer les tâches administratives et de gestion commune d'intérêt général des fondations immobilières. Ce secrétariat est placé sous l'autorité d'une commission administrative
-nommée par le Conseil d'Etat et formée de :
-- un conseiller d'Etat ou son suppléant,
-- un représentant de l'office cantonal du logement avec voix consultative,
-- les présidents des fondations immobilières ou un autre représentant de celles-ci désigné à leur place ainsi que les représentants supplémentaires des fondations, afin que le
-nombre des membres de la commission administrative (désignés par les fondations) corresponde au nombre de partis représentés au Grand Conseil et que chacun d'entre eux
-bénéficie ainsi d'un membre au sein de cette commission.
+d'assurer les tâches administratives et de gestion commune d'intérêt général des fondations immobilières et de la fondation René et Kate Block. Ce secrétariat est placé sous l'autorité
+d'une commission administrative nommée par le Conseil d'Etat et formée de :
+a) un conseiller d'Etat ou son suppléant;
+b) un représentant de l'office cantonal du logement avec voix consultative;
+c) les présidents des fondations immobilières et de la fondation René et Kate Block ou un autre représentant de celles-ci désigné à leur place ainsi que les représentants
+supplémentaires des fondations, afin que le nombre des membres de la commission administrative (désignés par les fondations) corresponde au nombre de partis représentés au
+Grand Conseil et que chacun d'entre eux bénéficie ainsi d'un membre au sein de cette commission.(31)
 2 Le Conseil d'Etat nomme le président de la commission administrative.
 3 La commission administrative se réunit au moins une fois par mois. Elle a notamment pour tâche de définir les critères communs en matière de construction, rénovation, financement
 et gestion d'immeubles. Elle gère et organise le secrétariat et les services qui en dépendent. Elle établit le budget de fonctionnement du secrétariat commun et son cahier des charges,
@@ -258,6 +260,7 @@ selon une répartition fixée par le Conseil d'Etat.
 cas échéant, de leur gestion aux nouvelles fondations.
 4 Les conseils de fondation dont la dissolution est prévue à l'alinéa 1 nomment, d'ici au 31 janvier 2002, des liquidateurs; ces nominations sont soumises à l'approbation du Conseil
 d'Etat.
+5 Les immeubles visés à l'alinéa 2, du présent article, destinés au logement des personnes âgées, sont transférés à la Fondation René et Kate Block au 31 décembre 2005. (31)
 
 Chapitre III Encouragement à la construction de logements d'utilité publique
 Art. 15 Modalités de l'aide
@@ -270,6 +273,7 @@ corporations de droit public, des coopératives d'habitations et des organismes 
 Art. 16(21) Catégories d'immeubles
 1 Les catégories d'immeubles admises au bénéfice de la présente loi sont les suivantes :
 a) catégorie 1, immeubles d'habitation bon marché (HBM);
+
 b) catégorie 2, immeubles d'habitation à loyers modérés (HLM);
 c) (25)
 d) catégorie 4, immeubles d'habitation mixte (HM), comprenant des logements avec subvention proportionnelle aux revenus des locataires et des logements sans subvention.
@@ -352,10 +356,10 @@ b) 70% lorsque les fonds propres représentent de 26 à 50% du prix de revient d
 c) 50% lorsque les fonds propres représentent de 51 à 75% du prix de revient des immeubles;
 d) 30% lorsque les fonds propres représentent plus de 75% du prix de revient des immeubles.
 2 Le pourcentage de réduction accordé initialement est fixe pendant les 10 premières années; il est ensuite réduit de moitié pendant les 10 années suivantes pour disparaître totalement
+
 dès la 21e année. Dans les cas d'application de l'article 17, alinéa 3, lettre a, et lorsque le financement par des fonds propres ne dépasse pas 5% du prix de revient des immeubles, le
 pourcentage de réduction accordé initialement est fixe pendant 20 ans pour prendre fin dès la 21e année. La dégressivité ou la suppression du pourcentage de réduction accordé en
 vertu du présent article n'est pas prise en considération pour les modifications de l'état locatif prévues par l'article 42, alinéa 1, de la loi.
-
 3 Le pourcentage de fonds propres déterminant pour la fixation de la réduction du taux d'imposition est celui figurant sur le plan financier pris en considération lors de la fixation initiale
 des loyers par le Conseil d'Etat. La variation du pourcentage de fonds propres résultant de l'amortissement régulier des dettes hypothécaires n'entraîne pas une modification de la
 réduction du taux accordée initialement. En revanche, le pourcentage de réduction du taux d'imposition peut être revu en cas de modification ultérieure du financement des immeubles,
@@ -465,10 +469,10 @@ Art. 31A(21) Exceptions
 revanche, les loyers de ces logements restent placés sous le contrôle de l'autorité compétente.
 2 Le Conseil d'Etat peut autoriser le propriétaire d'un immeuble de la catégorie 1 ou 2 à renoncer, pour un certain nombre de logements, aux prestations de l'Etat. Les locataires de ces
 logements ne sont également pas soumis aux limites de revenus fixées à l'article 30; en revanche, les loyers de ces logements restent placés sous le contrôle de l'autorité
+
 compétente.(25)
 3 Le Conseil d'Etat est autorisé à édicter des mesures exceptionnelles permettant de déroger en faveur du locataire au barème d'entrée et au barème de sortie, aux conditions d'octroi
 et au montant de l'allocation de logement et de la subvention personnalisée, ainsi que de réduire, voire de supprimer les surtaxes, ou de fixer un délai pour appliquer le taux d'effort
-
 prévu en cas de sous-occupation, en particulier pour des motifs sociaux. (25)
 Art. 31B(18) Autres conditions relatives aux locataires
 Congé
@@ -516,6 +520,10 @@ accordés par l'Etat deviennent de plein droit échus et exigibles, les avantage
 doivent être immédiatement remboursées.(25)
 2 En outre, il est dû, par le propriétaire qui n'a pas observé ces conditions, une amende administrative dont le montant peut atteindre 20% du prix de revient total de l'immeuble.
 3 Les créances de l'Etat découlant de l'application du présent article portent intérêt dès la date de mise au bénéfice de la présente loi.
+4 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les
+sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant
+solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes
+responsables.(30)
 Art. 35 Sûretés
 1 Les immeubles admis au bénéfice de la présente loi sont grevés des restrictions de droit public (art. 962 du code civil) prévues par la présente loi et son règlement d'application;
 mention en est faite au registre foncier.
@@ -548,12 +556,12 @@ d) les allocations de logement versées en vertu des articles 39A à 39C; (18)
 e) les prestations versées en application d'une des lois visées à l'article 51, alinéa 2.
 2 Les produits provenant de l'application de la présente loi, tels que restitutions de subventions, d'exonérations fiscales, amendes, notamment, entrent dans les revenus généraux de
 l'Etat. (18)
+
 3 Le produit de la surtaxe est destiné exclusivement, et en sus des moyens mis à disposition par le budget de l'Etat, à financer la construction de logements des catégories 1 (HBM) et 2
 (HLM), en particulier des logements prévus par la loi pour un plan d'urgence-logements, du 21 juin 1991. (18)
 
 Chapitre IIIA(18) Allocation de logement
 Section 1(18) Conditions générales
-
 Art. 39A(18) Principe
 1 Si le loyer d'un immeuble admis au bénéfice de la présente loi constitue pour le locataire une charge manifestement trop lourde, eu égard à son revenu et à sa fortune, et si un
 échange avec un logement moins onéreux ne peut se réaliser sans inconvénients majeurs, ce locataire peut être mis au bénéfice d'une allocation de logement.(25)
@@ -582,10 +590,10 @@ Art. 39D(27) Prêts à terme consentis aux coopératives d'habitation
 1 Le Conseil d'Etat peut accorder des prêts avec intérêt, garantis par nantissement des parts sociales de coopératives d'habitation dont les statuts remplissent les conditions de l'article
 13B et dont les fonds propres sont insuffisants pour couvrir ses frais dans le cadre d'un projet de construction de logements.
 2 Le Conseil d'Etat fixe les conditions de prêt, notamment :
-- son taux, le taux de référence étant le taux moyen des emprunts de l'Etat;
-- son montant, qui ne doit pas dépasser 10% du prix de revient estimé du projet, tel qu'agréé par l'office cantonal du logement;
-- les modalités de sa libération;
-- l'affectation des sommes prêtées.
+– son taux, le taux de référence étant le taux moyen des emprunts de l'Etat;
+– son montant, qui ne doit pas dépasser 10% du prix de revient estimé du projet, tel qu'agréé par l'office cantonal du logement;
+– les modalités de sa libération;
+– l'affectation des sommes prêtées.
 3 Le prêt ne peut être accordé que sur la base d'un plan localisé de quartier ou d'une autorisation préalable ou définitive de construire entrés en force. Il doit être remboursé 6 mois au
 plus tard après la date moyenne de prise de possession des logements par leurs locataires. Il peut être dénoncé si le chantier n'a pas été ouvert dans les cinq ans à compter de son
 octroi.
@@ -629,13 +637,13 @@ prévus par la loi. Une copie conforme de la décision relative au nouveau loyer
 8 La formule avise en outre le locataire qu'il est autorisé à consulter, auprès du service compétent, les pièces du dossier sur la base desquelles le loyer a été fixé. (6)
 Art. 43(13) Réclamation du propriétaire
 1 Le propriétaire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l'article 42.
+
 2 La réclamation est motivée par écrit et comporte, s'il y a lieu, toutes les pièces justificatives. Le service compétent informe les locataires du dépôt de la réclamation et leur impartit un
 délai de 10 jours pour intervenir à la procédure et faire leurs observation écrites sur la réclamation, s'ils s'y croient fondés, en précisant que la décision sur réclamation leur est
 opposable, qu'ils soient ou non intervenus.
 3 Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours.
 Art. 44(13) Réclamation du locataire
 1 Si le bail porte sur un logement, le locataire peut, dans le délai de 30 jours, déposer une réclamation auprès du service compétent, contre les décisions visées à l'article 42 et plus
-
 particulièrement contre les avis notifiés sur formule officielle par le propriétaire.(25)
 2 La réclamation est motivée par écrit et comporte, s'il y a lieu, toutes pièces justificatives. Le service compétent informe le propriétaire du dépôt de la réclamation et lui impartit un délai
 de 10 jours pour intervenir à la procédure et faire ses observations écrites sur la réclamation, s'il s'y croit fondé, en précisant que la décision sur réclamation lui est opposable, qu'il soit
@@ -686,7 +694,7 @@ e) immeubles soumis à la loi concernant l'encouragement à la construction de l
 f) immeubles soumis à la loi générale d'encouragement à la construction de logements à caractère social, du 28 juin 1974;
 g) immeubles appartenant aux fondations de droit public créées en vertu :
 1° de la loi créant une fondation, sous le titre de « logements économiques », du 28 juin 1919;
-2° de la loi créant une fondation sous le titre de « Cité-Jardin - Nouvel-Aïre », du 29 septembre 1923;
+2° de la loi créant une fondation sous le titre de « Cité-Jardin – Nouvel-Aïre », du 29 septembre 1923;
 3° de la loi autorisant le Conseil d'Etat à créer des fondations pour la construction de maisons destinées à parer la pénurie de logements, du 14 février 1948;
 h) immeubles soumis à la loi d'application de la loi fédérale du 19 mars 1965, concernant l'encouragement à la construction de logements, du 7 avril 1967.
 3 Les immeubles visés à l'alinéa 2, lettre h, ne sont pas soumis aux dispositions sur la surtaxe aussi longtemps qu'ils bénéficient d'une aide fédérale.
@@ -809,5 +817,11 @@ a. : section 5 du chap. II
 05.10.2001 01.12.2001
 29. n. : 10/2h, 11/4; n.t. : 13/1
 23.01.200444 20.03.2004
+30. n. : 34/4
+07.10.200551 10.12.2005
+17.02.200652 29.04.2006
+31. n. : (d. : 14A/2
+14A/3) 14A/2, 14G/5;
+n.t. : 14F/1
 
 LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
