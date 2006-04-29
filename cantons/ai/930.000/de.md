@@ -3,30 +3,35 @@ jurisdiction: "AI"
 number: "930.000"
 title: "Gesetz über die Handels- und Gewerbepolizei"
 lang: "de"
-version: "2003-04-27"
-source: "https://www.lexfind.ch/tolv/187660/de"
+version: "2006-04-30"
+source: "https://www.lexfind.ch/tolv/187659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1325"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 521
 
 Gesetz über die
-Handels- und Gewerbepolizei
+Handels- und Gewerbepolizei (HGPG)
 vom 30. April 19891
+
 Die Landsgemeinde des Kantons Appenzell I. Rh.
-gestützt auf Art. 31 Abs. 2 der Bundesverfassung sowie Art. 20 der Kantonsverfassung vom 24. Wintermonat 1872
+gestützt auf Art. 94 Abs. 4 der Bundesverfassung vom 18. April 1999, Art. 17 Abs. 1
+des Bundesgesetzes über das Gewerbe der Reisenden vom 23. März 2001 sowie
+Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 18722
 beschliesst:
+
 I. Allgemeine Bestimmungen
-Art. 12
+Art. 13
 1
 
-Dieses Gesetz regelt das Marktgewerbe, die öffentlichen Aufführungen und die öffentlichen Schaustellungen, soweit diese nicht unter das Bundesrecht fallen (d.h.
-ohne Benützung von Anlagen erfolgen), den Betrieb von Waren- und Dienstleistungsautomaten sowie den Vollzug der Bundesgesetzgebung über das Gewerbe der
-Reisenden.
+Dieses Gesetz regelt das Marktgewerbe, die öffentlichen Aufführungen und die
+öffentlichen Schaustellungen, soweit diese nicht unter das Bundesrecht fallen (d.h.
+ohne Benützung von Anlagen erfolgen), den Betrieb von Waren- und Dienstleistungsautomaten sowie den Vollzug der Bundesgesetzgebung über das Gewerbe
+der Reisenden.
 
 Geltungsbereich
 und Bewilligungspflicht
@@ -35,7 +40,7 @@ und Bewilligungspflicht
 
 Die Gewerbearten im Sinne von Abs. 1 dieses Artikels dürfen nur aufgrund eines
 entsprechenden Patentes ausgeübt werden.
-Art. 23
+Art. 24
 1
 
 Patente im Sinne von Art. 1 Abs. 2 dieses Gesetzes werden in der Regel nur an
@@ -51,13 +56,14 @@ b) handlungsfähig ist;
 c) in der Schweiz Wohnsitz hat;
 d) Gewähr für eine ordnungsgemässe Ausübung des Gewerbes bietet.
 
-1 Mit Revisionen vom 30. April 2000 und 27. April 2003.
-2 Abgeändert (Abs. 1 und 2) durch LdsgB vom 27. April 2003.
-3 Abgeändert durch LdsgB vom 27. April 2003.
+1 Mit Revisionen vom 30. April 2000, 27. April 2003 und 30. April 2006.
+2 Titel ergänzt und Ingress abgeändert durch LdsgB vom 30. April 2006.
+3 Abgeändert (Abs. 1 und 2) durch LdsgB vom 27. April 2003.
+4 Abgeändert durch LdsgB vom 27. April 2003.
 
 Voraussetzungen der Patentpflicht
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 
 521
 
@@ -83,10 +89,8 @@ nicht unter das Bundesrecht fallen, werden vom Bezirk ausgestellt.
 Art. 42
 Ausübungszeiten
 
-Für die Ausübung der in Art. 1 Abs. 1 genannten Gewerbearten und jene im Sinne
-der Bundesgesetzgebung über das Gewerbe der Reisenden gelten die Vorschriften
-des Gesetzes über die öffentlichen Ruhetage und der Verordnung betreffend die
-Öffnung von Verkaufsgeschäften an öffentlichen Ruhetagen.
+Für die Ausübung der in Art. 1 Abs. 1 dieses Gesetzes genannten Gewerbearten
+und jene im Sinne der Bundesgesetzgebung über das Gewerbe der Reisenden gelten die Vorschriften des Gesetzes über die öffentlichen Ruhetage und der Verordnung betreffend die Öffnung von Verkaufsgeschäften an öffentlichen Ruhetagen.
 Art. 53
 
 Patententzug
@@ -111,11 +115,12 @@ Zuständigkeit
 
 Die Ansetzung von Märkten im Sinne von Art. 6 dieses Gesetzes ist Sache des
 betreffenden Bezirksrates.
+
 1 Neue Fassung durch LdsgB vom 27. April 2003.
-2 Abgeändert durch LdsgB vom 27. April 2003.
+2 Abgeändert durch LdsgB vom 27. April 2003. Ergänzt durch LdsgB vom 30. April 2006.
 3 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 3
 
 521
@@ -143,50 +148,45 @@ eines ordentlichen Marktes für eine vom Bezirksrat festgelegte Dauer erteilt.
 Patentdauer
 
 III. Öffentliche Aufführungen und öffentliche Schaustellungen1
-Art. 102
-A. - D.3
-Art. 11 - 20
-E. 4
-Art. 215
+Art. 10 - 202
+Art. 213
 Eine öffentliche Aufführung bzw. eine öffentliche Schaustellung betreibt, wer unter
 Vorbehalt der Bundesgesetzgebung über das Gewerbe der Reisenden ausserhalb
 von festen Räumlichkeiten musikalische, theatralische, artistische oder künstlerische Vorführungen sowie Schaustellungen irgendeiner Art veranstaltet.
-
-Begriff der öffentlichen Aufführungen bzw. öffentlichen
-Schaustellungen
-
-Art. 22
+Art. 224
 1
 
 Wird die öffentliche Aufführung bzw. die öffentliche Schaustellung gemeinsam von
 einer Gruppe bestritten, hat nur der Leiter ein Patent zu lösen.
-
-1 Neuer Titel durch LdsgB vom 27. April 2003.
-2 Aufgehoben durch LdsgB vom 27. April 2003.
-3 Titel und Bestimmungen der bisherigen Unterkapitel aufgehoben durch LdsgB vom 27. April 2003.
-4 Titel aufgehoben durch LdsgB vom 27. April 2003.
-5 Abgeändert durch LdsgB vom 27. April 2003.
-
-Voraussetzungen der Patenterteilung
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-
-521
-
-4
-
 2
 
-Im weiteren wird das Patent für öffentliche Aufführungen bzw. öffentliche Schaustellungen zusätzlich zu den in Art. 2 dieses Gesetzes aufgeführten Bedingungen nur
-erteilt, wenn:
+Im weiteren wird das Patent für öffentliche Aufführungen bzw. öffentliche Schaustellungen zusätzlich zu den in Art. 2 dieses Gesetzes aufgeführten Bedingungen
+nur erteilt, wenn:
 a) der betreffende Grundeigentümer die Benutzung des benötigten Platzes gestattet;
 b) der öffentliche Verkehr nicht beeinträchtigt wird;
 c) die öffentliche Aufführung bzw. die öffentliche Schaustellung weder gegen die
 guten Sitten und die religiösen Gefühle verstösst noch die öffentliche Ruhe und
 Ordnung sowie Sicherheit stört bzw. gefährdet.
+
+1 Neuer Titel durch LdsgB vom 27. April 2003.
+2 Aufgehoben durch LdsgB vom 27. April 2003.
+3 Abgeändert durch LdsgB vom 27. April 2003.
+4 Abgeändert (Abs. 3) durch LdsgB vom 30. April 2006.
+
+Begriff der öffentlichen Aufführungen bzw. öffentlichen
+Schaustellungen
+Voraussetzungen der Patenterteilung
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+
+521
+
+4
+
 3
 
-Vorbehalten bleibt die Bewilligung der Polizeidirektion im Sinne von Art. 46 der Vollziehungsverordnung zum Strassengesetz für den Kanton Appenzell I. Rh.
+Vorbehalten bleiben Art. 9 ff. des Gesetzes über das Strassenwesen vom 26. April
+1998.
 Art. 23
 Haftpflichtversicherung
 
@@ -196,10 +196,9 @@ Art. 24
 Patentfreiheit
 
 Sportliche Veranstaltungen sowie Platzkonzerte einheimischer Musikgesellschaften,
-Gesangsvereine, Jodlerchöre etc. fallen nicht unter die Bestimmungen dieses Gesetzes, auch wenn zum Zwecke der Deckung der Unkosten ein Eintritt verlangt
-wird.
+Gesangsvereine, Jodlerchöre etc. fallen nicht unter die Bestimmungen dieses Gesetzes, auch wenn zum Zwecke der Deckung der Unkosten ein Eintritt verlangt wird.
 IV. Waren- und Dienstleistungsautomaten
-Art. 25
+Art. 251
 
 Begriff des Waren- und Dienstleistungsautomaten
 
@@ -213,34 +212,36 @@ Automaten, die Anlass zu Täuschungen geben, sind verboten.
 3
 
 Für den Betrieb von Getränke- und Speiseautomaten gelten die Bestimmungen des
-Gesetzes über das Gastgewerbe und den Handel mit alkoholischen Getränken.
+Gesetzes über das Gastgewerbe und den Handel mit alkoholischen Getränken vom
+24. April 1994.
 Art. 26
+
 Voraussetzungen der Patenterteilung
 
 1
 
-Das Waren- und Dienstleistungsautomatenpatent wird auch an juristische Personen
-sowie Kollektiv- oder Kommanditgesellschaften erteilt. Art. 2 dieses Gesetzes ist
-sinngemäss anwendbar.
+Das Waren- und Dienstleistungsautomatenpatent wird auch an juristische Personen sowie Kollektiv- oder Kommanditgesellschaften erteilt. Art. 2 dieses Gesetzes
+ist sinngemäss anwendbar.
 2
 
 Im weiteren wird das Patent für einen Waren- und Dienstleistungsautomaten nur
 erteilt, wenn:
 a) der betreffende Grundeigentümer die Anbringung bzw. Aufstellung des Automaten gestattet;
-
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-5
-
-521
-
 b) der öffentliche Verkehr durch den Standort des Automaten nicht gefährdet wird.
 Vorbehalten bleiben die baupolizeilichen Vorschriften.
 Art. 27
+Patentfreiheit
+
 Nicht patentpflichtig im Sinne dieses Gesetzes sind Automaten, die in Geschäftslokalen angebracht sind sowie solche für den Verkauf von Fahrkarten für öffentliche
 Transportanstalten und Postwertzeichen. Ebenfalls von der Patentpflicht befreit sind
 Tankstellen für die Abgabe von flüssigen bzw. gasförmigen Treibstoffen.
 
-Patentfreiheit
+1 Ergänzt (Abs. 3) durch LdsgB vom 30. April 2006.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+5
+
+521
 
 Art. 28
 Das Patent für einen Waren- und Dienstleistungsautomaten wird auf unbestimmte
@@ -254,7 +255,8 @@ Art. 291
 
 Es werden folgende Gebühren erhoben:
 a) Marktpatent pro Tag bis Fr. 500.—;
-b) Patent für öffentliche Aufführungen und öffentliche Schaustellungen (soweit diese nicht unter das Bundesrecht fallen) pro Tag Fr. 20.— bis Fr. 500.—;
+b) Patent für öffentliche Aufführungen und öffentliche Schaustellungen (soweit
+diese nicht unter das Bundesrecht fallen) pro Tag Fr. 20.— bis Fr. 500.—;
 c) Patent für Waren- und Dienstleistungsautomaten pro Jahr Fr. 20.— bis Fr.
 200.—.
 
@@ -270,59 +272,56 @@ a) für Patente für öffentliche Aufführungen und öffentliche Schaustellungen
 diese nicht unter das Bundesrecht fallen, bei Bedürftigkeit des Gesuchstellers;
 b) für sämtliche Patentarten, wenn die Gewerbetätigkeit wohltätigen bzw. gemeinnützigen Zwecken dient.
 
-1 Neue Fassung durch LdsgB vom 27. April 2003.
-2 Abgeändert (lit. a) durch LdsgB vom 27. April 2003.
-
 Erlass
 
-Gesetzessammlung Appenzell I. Rh. – 53. Nachtrag – Dezember 2003
-
-521
-
-6
-
-VI. Strafverfolgung1
-Art. 31
-Strafbestimmungen
-
+VI. Strafverfolgung3
+Art. 314
 1
 
-Die Strafverfolgung von Widerhandlungen gegen Vorschriften dieses Gesetzes und
-der dazugehörenden Ausführungsbestimmungen wird mit Haft oder Busse bestraft
-und richtet sich nach den Bestimmungen der kantonalen Strafprozessordnung.
+Widerhandlungen gegen Vorschriften dieses Gesetzes und der dazugehörenden
+Ausführungsbestimmungen werden mit Busse bestraft. Die Strafverfolgung richtet
+sich nach den Bestimmungen der kantonalen Strafprozessordnung.
 2
 
 Wird die Widerhandlung im Betrieb einer juristischen Person oder einer Kollektivoder Kommanditgesellschaft begangen, so sind die Strafbestimmungen auf die Mitglieder der Organe oder der Gesellschaft anwendbar, die für sie gehandelt haben
 oder hätten handeln sollen, jedoch unter solidarischer Mithaftung der juristischen
 Person oder der Gesellschaft für Bussen und Kosten.
-Art. 322
+
+1 Neue Fassung durch LdsgB vom 27. April 2003.
+2 Abgeändert (lit. a) durch LdsgB vom 27. April 2003.
+3 Titel abgeändert durch LdsgB vom 27. April 2003.
+4 Abgeändert (Abs. 1) durch LdsgB vom 30. April 2006.
+
+Strafbestimmungen
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+
+521
+
+6
+
+Art. 321
+
 VII. Ausführungs- und Schlussbestimmungen
-Art. 33
+Art. 332
 Ausführungsbestimmungen
 
-Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen, insbesondere die nähere Ausgestaltung des Gebührenrahmens. Zudem
-haben jene Bezirke, die Märkte im Sinne von Art. 6 dieses Gesetzes durchführen,
-ein Marktreglement zu erlassen.
-Art. 34
+1
 
-Änderung des
-Gesetzes über
-die öffentlichen
-Ruhetage
+Der Grosse Rat erlässt die zu diesem Gesetz notwendigen Ausführungsbestimmungen, insbesondere die nähere Ausgestaltung des Gebührenrahmens.
+2
 
-Art. 5 Abs. 1 des Gesetzes über die öffentlichen Ruhetage vom 25. April 1982 wird
-um eine lit. h mit folgendem Wortlaut ergänzt: «die Durchführung von Kilbenen».
-
-Inkrafttreten und
-Aufhebung bisherigen Rechts
+Bezirke, die Märkte im Sinne von Art. 6 dieses Gesetzes durchführen, haben ein
+Marktreglement zu erlassen.
+Art. 343
+Art. 354
+Inkrafttreten
 
 Dieses Gesetz tritt nach Annahme durch die Landsgemeinde auf 1. Januar 1990 in
-Kraft. Mit dem Inkrafttreten werden alle diesem Gesetze widersprechenden Bestimmungen aufgehoben, insbesondere:
-– Art. 66 des Strassengesetzes vom 24. April 1960 (GS 746);
-– Verordnung über die Handels- und Gewerbepolizei im Kanton Appenzell I. Rh.
-vom 20. November 1934 (GS 521).
+Kraft.
 
-Art. 35
-
-1 Titel abgeändert durch LdsgB vom 27. April 2003.
-2 Aufgehoben durch VerwVG vom 30. April 2000.
+1 Aufgehoben durch VerwVG vom 30. April 2000.
+2 Bisheriger erster Satz wird Abs. 1 und bisheriger zweiter Satz wird abgeändert zu Abs. 2 durch
+LdsgB vom 30. April 2006.
+3 Aufgehoben durch LdsgB vom 30. April 2006.
+4 Zweiter Satz aufgehoben durch LdsgB vom 30. April 2006.
