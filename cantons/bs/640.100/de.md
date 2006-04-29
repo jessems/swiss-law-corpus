@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/12376/de"
+version: "2006-04-30"
+source: "https://www.lexfind.ch/tolv/12380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3099"
 format: "pdf"
 ---
@@ -118,7 +118,7 @@ b) Unternehmensumstrukturierungen . . . . . . . . . . . . . . . . . . . . . . . 
 18
 
 1
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -367,7 +367,7 @@ III. Zeitliche Grundlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 43
 
 3
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -566,11 +566,13 @@ II. Steuerrekurskommission . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 58
 
-1. abschnitt: steuerbehörden
-
 ..............................
 
 59
+
+1. abschnitt: steuerbehörden
+
+2. abschnitt: veranlagung der steuer
 
 A. Allgemeine Verfahrensgrundsätze . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -608,18 +610,16 @@ II. Verfahrensrechtliche Stellung der steuerpflichtigen Person . . . . . . . . .
 62
 62
 
-2. abschnitt: veranlagung der steuer
+III. Fristen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+62
 
 5
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
 Allgemeine Steuern
-
-III. Fristen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-62
 
 IV. Veranlagungsverjährung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
@@ -813,7 +813,6 @@ G. Besondere Bestimmungen zum Verfahren bei der Quellensteuer . . . . . . .
 76
 77
 77
-77
 78
 78
 78
@@ -822,20 +821,21 @@ G. Besondere Bestimmungen zum Verfahren bei der Quellensteuer . . . . . . .
 79
 79
 79
+80
 
 3. Teil: Steuerstrafrecht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-80
+81
 
 3. abschnitt: bezug und sicherung der steuer
 
 A. Verletzung von Verfahrenspflichten und Steuerhinterziehung . . . . . . . . .
 
-80
+81
 
 I. Verletzung von Verfahrenspflichten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-80
+81
 
 II. Steuerhinterziehung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Vollendete Steuerhinterziehung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -847,17 +847,17 @@ im Inventarverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 6. Steuerhinterziehung von Ehegatten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 7. Juristische Personen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-80
-80
-81
-81
-81
 81
 81
 82
+82
+82
+82
+82
+83
 
 7
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -872,18 +872,18 @@ III. Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 6. Verjährung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 7. Bezug der Bussen und Kosten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-82
-82
-82
-82
+83
 83
 83
 83
 84
+84
+84
+85
 
 B. Steuervergehen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-84
+85
 
 1. Steuerbetrug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Veruntreuung von Quellensteuern . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -891,41 +891,41 @@ B. Steuervergehen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 4. Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 5. Verjährung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-84
-84
-84
-84
 85
+85
+85
+85
+86
 
 4. Teil: Verhältnis zu den Landgemeinden . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-86
+87
 
 I. Abgrenzung der Steuerhoheiten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-86
+87
 
 II. Finanzausgleich . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-87
+88
 
 5. Teil: Schlussbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-88
+89
 
 I. Ausführungsbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-88
+89
 
 II. Aufhebung und Änderung geltenden Rechts . . . . . . . . . . . . . . . . . . . . . .
 1. Aufhebung des bisherigen Steuergesetzes . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Änderung des kantonalen Übertretungsstrafgesetzes . . . . . . . . . . . . . . . .
 3. Änderung des Handänderungssteuergesetzes . . . . . . . . . . . . . . . . . . . . . .
 
-88
-88
-88
-88
+89
+89
+89
+89
 
 III. Übergangsbestimmungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Wohnsitzwechsel im Verhältnis zu Praenumerandokantonen . . . . . . . . .
@@ -946,33 +946,34 @@ b) Bezüger und Bezügerinnen von Kinderalimenten . . . . . . . . . . . . . . . 
 a) Steuerschlüssel . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 b) Kompensationszahlungen des Kantons . . . . . . . . . . . . . . . . . . . . . . . . .
 
-88
-88
+89
 89
 90
-90
-90
-90
-91
 91
 91
 91
 91
 92
 92
-93
-93
-93
+92
+92
 
 IV. Inkraftsetzung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-94
+95
 
 Anhang (Ausgleich der kalten Progression) . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-95
+96
 
 8
+
+92
+93
+93
+94
+94
+94
 
 Steuergesetz
 
@@ -1010,7 +1011,7 @@ In der Stadt wird keine Gemeindesteuer erhoben.
 § 2 in der Fassung des GRB vom 20. 3. 2002, angenommen in der Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003).
 
 9
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -1095,7 +1096,7 @@ Die Steuerpflicht endet mit dem Tode oder dem Wegzug der steuerpflichtigen Perso
 § 8: Abs. 3 in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001); Abs. 4 beigefügt durch denselben GRB.
 
 11
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -1192,7 +1193,7 @@ Wohnsitz in der Schweiz hat.
 Titel 5. in der Fassung des GRB vom 14. 9. 2005 (wirksam seit 30. 10. 2005; Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
 
 13
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -1283,7 +1284,7 @@ Trinkgelder und andere geldwerte Vorteile.
 Kapitalabfindungen aus einer mit dem Arbeitsverhältnis verbundenen Vorsorgeeinrichtung oder gleichartige, der Vorsorge dienende Kapitalabfindungen des Arbeitgebers werden nach § 39 besteuert.
 
 15
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -1369,7 +1370,7 @@ d) Einkünfte aus der Ausbeutung von Kies, Sand und anderen Bestandteilen des Bo
 Der Regierungsrat erlässt die näheren Ausführungsbestimmungen.
 
 17
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -1449,7 +1450,7 @@ Berufsunkosten kann er Pauschalbeträge festlegen; anstelle dieser Beträge kann
 die nachgewiesenen tatsächlichen Kosten in Abzug bringen.
 
 19
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -1536,7 +1537,7 @@ d) die gemäss Gesetz, Statut oder Reglement geleisteten Einlagen,
 Prämien und Beiträge zum Erwerb von Ansprüchen aus der Alters-, Hinterlassenen- und Invalidenversicherung und aus Einrichtungen der beruflichen Vorsorge;
 
 21
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -1627,7 +1628,7 @@ Siehe Fussnote 3.
 Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003).
 
 23
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -1749,7 +1750,7 @@ in der Fassung des GRB vom 18. 2. 2004 (wirksam seit 4. 4. 2004).
 10)
 
 25
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -1850,7 +1851,7 @@ Andere Schulden wie Solidar- und Bürgschaftsschulden, für welche
 die steuerpflichtige Person nicht allein haftet, werden nur insoweit abgezogen, als sie von der steuerpflichtigen Person getragen werden müssen.
 
 27
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -1944,7 +1945,7 @@ a) Eintritt der Mündigkeit
 ganze Steuerperiode getrennt vom Vermögen des Inhabers oder der Inhaberin der elterlichen Sorge besteuert.
 
 29
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2030,7 +2031,7 @@ Kapitals im Kanton steuerpflichtig sind, entrichten die Steuern für die
 im Kanton steuerbaren Werte nach dem Steuersatz, der ihrem gesamten Gewinn und Kapital entspricht.
 
 31
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2111,7 +2112,7 @@ sozialen Krankenversicherung und der Erbringung oder der Sicherstellung ihrer Le
 Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
 
 33
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2191,7 +2192,7 @@ Gewinn zugerechnet, soweit sie nicht mehr begründet sind.
 Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sinngemäss nach Abs. 1.
 
 35
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2280,7 +2281,7 @@ Ratschlag Nr. 9348); Abs. 2–4 eingefügt durch denselben GRB; dadurch wurde
 der bisherige Abs. 2 zu Abs. 5.
 
 37
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2375,7 +2376,7 @@ a) Erträge, die bei der leistenden Kapitalgesellschaft oder Genossenschaft gesc
 b) Aufwertungsgewinne auf Beteiligungen.
 
 39
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2470,7 +2471,7 @@ Ein Geschäftsabschluss ist auch erforderlich bei Verlegung des Sitzes, der Verw
 ins Ausland sowie bei Abschluss der Liquidation.
 
 41
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2561,7 +2562,7 @@ werden im ordentlichen Verfahren veranlagt, wenn einer der beiden
 Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
 
 43
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2636,7 +2637,7 @@ diese Leistungen sowie für die an deren Stelle tretenden Ersatzeinkünfte einem
 Abs. 1–5.
 
 45
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2729,7 +2730,7 @@ Eigentümer oder der Eigentümerin zugerechnet.
 2
 
 47
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2814,7 +2815,7 @@ des Rechtsvorgängers oder der Rechtsvorgängerin massgeblich.
 Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
 
 49
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2902,7 +2903,7 @@ b) von den gemäss § 66 lit. c–g steuerbefreiten juristischen Personen,
 soweit deren Grundstücke nicht nach § 113 von der Grundstücksteuer ausgenommen sind;
 
 51
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -2985,7 +2986,7 @@ zu Lebzeiten.
 seit 10. 2. 2003).
 
 53
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3064,7 +3065,7 @@ iv. steuerberechnung
 2003).
 
 55
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3158,7 +3159,7 @@ Die Erbschafts- und Schenkungssteuer wird im Anschluss an ihre
 Entstehung veranlagt und erhoben.
 
 57
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3238,7 +3239,7 @@ Wahrscheinlichkeit einer unvollständigen Versteuerung besteht.
 2. Titel in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 59
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3317,7 +3318,7 @@ sind den Steuerbehörden so vorzulegen, dass sie ohne Hilfsmittel lesbar sind. D
 § 144 Abs. 2 beigefügt durch GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 61
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3406,7 +3407,7 @@ steuerpflichtigen Personen.
 Die zuständigen Behörden des Kantons und der Gemeinden übermitteln der Steuerverwaltung die nötigen Angaben.
 
 63
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3489,7 +3490,7 @@ vorbehalten.
 § 153 Abs. 3 in der Fassung des GRB vom 6. 6. 2001 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001).
 
 65
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3581,7 +3582,7 @@ Entscheidungsgründe und einer Rechtsmittelbelehrung schriftlich mitgeteilt.
 § 159a: Siehe Fussnote 26.
 
 67
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3670,7 +3671,7 @@ Das Verfahren richtet sich nach den Bestimmungen des Gesetzes
 Der Rekurs an das Verwaltungsgericht steht auch der Steuerverwaltung offen.
 
 69
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3759,7 +3760,7 @@ Veranlagungs-, das Einsprache- und das Rekursverfahren sinngemäss
 anwendbar.
 
 71
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3852,7 +3853,7 @@ Ist die Verfügung über die vom Nachlass geschuldeten Steuern in
 Rechtskraft erwachsen, veranlagt die Steuerverwaltung die Erbschaftssteuer unter Mitwirkung der Inventarbehörde.
 
 73
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3945,7 +3946,7 @@ e) mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen Person i
 2001, publiziert am 9. 6. 2001); Abs. 2 lit. c in der Fassung desselben GRB.
 
 75
-1. 1. 2006 72
+1. 5. 2006 73
 
 640.100
 
@@ -3999,11 +4000,13 @@ Die provisorisch bezogene Steuer wird in der definitiven Steuerabrechnung angere
 Die provisorische Steuerrechnung kann in Form einer anfechtbaren
 und nach § 198 vollstreckbaren Verfügung (Akontozahlungsverfügung) eröffnet werden.
 5
-Gegen die Akontozahlungsverfügung kann innert 30 Tagen nach Zustellung schriftlich Einsprache bei der Steuerverwaltung und gegen den
-Einspracheentscheid Rekurs beim Finanzdepartement erhoben werden. Mit der Einsprache oder dem Rekurs kann nur geltend gemacht
-werden, dass keine Steuerpflicht besteht oder dass der mutmassliche
-Steuerbetrag tiefer ist als die in Rechnung gestellte Forderung. Der
-Entscheid des Finanzdepartements ist endgültig.
+Innert 30 Tagen nach Zustellung kann gegen die Verfügung schriftlich Einsprache bei der Steuerverwaltung und gegen den Einspracheentscheid Rekurs beim Finanzdepartement erhoben werden. Mit der
+Einsprache oder dem Rekurs kann nur geltend gemacht werden, dass
+keine Steuerpflicht besteht oder dass der voraussichtliche Steuerbetrag
+tiefer ist als die in Rechnung gestellte Forderung. Der Entscheid des Finanzdepartements ist endgültig.
+6
+Bei Kapitalleistungen aus Vorsorge im Sinne von § 39 erfolgt eine
+provisorische Steuerrechnung nach Abs. 4 von Amtes wegen. Eine Einsprache oder ein Rekurs dagegen hat keine aufschiebende Wirkung.
 5. Zwangsvollstreckung
 § 198. Werden die ausstehenden Steuerbeträge, Zinsen oder Gebühren auf Mahnung hin nicht bezahlt, wird gegen die zahlungspflichtige
 Person die Betreibung eingeleitet.
@@ -4014,6 +4017,21 @@ sind ihr gehörende Vermögenswerte mit Arrest belegt oder fallen Zahlungserleic
 Rechtskräftige Verfügungen und Entscheide der mit dem Vollzug
 dieses Gesetzes betrauten Behörden sind vollstreckbaren gerichtlichen
 Urteilen im Sinne von Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs gleichgestellt.
+
+30a)
+
+Titel 4a (Nummerierung redaktionell berichtigt) und § 197a eingefügt durch
+GRB vom 14. 9. 2005 (wirksam seit 30. 10. 2005; Ratschlag Nr. 04.1965.01
+[9426], Kommissionsbericht Nr. 04.1965.02); Abs. 5 in der Fassung des GRB
+vom 15. 3. 2006 (wirksam seit 30. 4. 2006; Ratschlag Nr. 04.1965.03); Abs. 6 beigefügt durch den vorerwähnten GRB vom 15. 3. 2006.
+
+77
+1. 5. 2006 73
+
+640.100
+
+Allgemeine Steuern
+
 6. Bezugsverjährung
 § 199. Steuerforderungen verjähren fünf Jahre, nachdem die Veranlagungsverfügung rechtskräftig geworden ist.
 2
@@ -4022,20 +4040,6 @@ Abs. 2 und 3.
 3
 Die Verjährung tritt in jedem Fall zehn Jahre nach Ablauf des Jahres
 ein, in dem die Steuer rechtskräftig festgesetzt worden ist.
-
-30a)
-
-Titel 4a (Nummerierung redaktionell berichtigt) und § 197a eingefügt durch
-GRB vom 14. 9. 2005 (wirksam seit 30. 10. 2005; Ratschlag Nr. 04.1965.01
-[9426], Kommissionsbericht Nr. 04.1965.02).
-
-77
-1. 1. 2006 72
-
-640.100
-
-Allgemeine Steuern
-
 7. Zahlungserleichterungen
 § 200. Auf begründetes Gesuch hin kann die Steuerverwaltung die
 Zahlungsfrist erstrecken oder Ratenzahlungen bewilligen.
@@ -4072,11 +4076,6 @@ kann jeder Ehegatte getrennte Rückerstattung im Verhältnis zu seinem
 Anteil an der Gesamtsteuer verlangen. Die Rückerstattung von
 Steuern an geschiedene und an rechtlich oder tatsächlich getrenntlebende Ehegatten, die von ihnen noch gemeinsam erhoben wurden, erfolgt nach Massgabe der von ihnen einvernehmlich beantragten Aufteilung; kommt keine einvernehmliche Aufteilung zustande, erfolgt die
 Rückerstattung im Verhältnis der Anteile an der Gesamtsteuer.
-10. Steuersicherung
-§ 203. Hat die steuerpflichtige Person keinen Wohnsitz in der
-Schweiz oder erscheint die Bezahlung der von ihr geschuldeten Steuer
-als gefährdet, kann die Steuerverwaltung auch vor der rechtskräftigen
-Veranlagung die Sicherstellung des mutmasslich geschuldeten Steuerbetrags mittels Verfügung verlangen.
 
 78
 
@@ -4084,8 +4083,12 @@ Steuergesetz
 
 640.100
 
+10. Steuersicherung
+§ 203. Hat die steuerpflichtige Person keinen Wohnsitz in der
+Schweiz oder erscheint die Bezahlung der von ihr geschuldeten Steuer
+als gefährdet, kann die Steuerverwaltung auch vor der rechtskräftigen
+Veranlagung die Sicherstellung des mutmasslich geschuldeten Steuerbetrags mittels Verfügung verlangen.
 2
-
 Die Sicherstellungsverfügung gibt den sicherzustellenden Betrag an
 und ist sofort vollstreckbar. Sie hat im Betreibungsverfahren die gleichen Wirkungen wie ein vollstreckbares Gerichtsurteil.
 3
@@ -4108,6 +4111,14 @@ das Pfandrecht nicht innert sechs Monaten seit der Eigentumsübertragung auf Ant
 13. Bezugsverfahren
 § 206. Die Bestimmungen über die Veranlagung der Steuer gelten
 sinngemäss auch für das Verfahren über den Steuerbezug.
+
+79
+1. 5. 2006 73
+
+640.100
+
+Allgemeine Steuern
+
 14. Besondere Bestimmungen zum Bezug der Quellensteuer
 § 207. Die an der Quelle erhobene Steuer ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren
 Leistung fällig.
@@ -4119,12 +4130,11 @@ Für verspätet entrichtete Steuern werden Verzugszinsen belastet.
 4
 Der Regierungsrat kann für die §§ 97–100 Bezugsminima festlegen.
 
-79
-1. 1. 2006 72
+80
+
+Steuergesetz
 
 640.100
-
-Allgemeine Steuern
 
 3. Teil: Steuerstrafrecht
 A. Verletzung von Verfahrenspflichten und Steuerhinterziehung
@@ -4159,11 +4169,12 @@ Zeigt die steuerpflichtige Person die Steuerhinterziehung an, bevor
 sie der Steuerbehörde bekannt ist, kann die Busse auf einen Fünftel der
 hinterzogenen Steuer ermässigt werden.
 
-80
-
-Steuergesetz
+81
+1. 5. 2006 73
 
 640.100
+
+Allgemeine Steuern
 
 2. Versuchte Steuerhinterziehung
 § 210. Wer eine Steuer zu hinterziehen versucht, wird mit Busse bestraft.
@@ -4202,12 +4213,11 @@ zum Betrag ihres Anteils am Nachlass mit Einschluss der Vorempfänge.
 6. Steuerhinterziehung von Ehegatten
 § 214. Die steuerpflichtige Person, die in rechtlich und tatsächlich ungetrennter Ehe lebt, wird nur für die Hinterziehung ihrer eigenen Steuerfaktoren bestraft. § 211 bleibt vorbehalten.
 
-81
-1. 1. 2006 72
+82
+
+Steuergesetz
 
 640.100
-
-Allgemeine Steuern
 
 7. Juristische Personen
 § 215. Werden mit Wirkung für eine juristische Person Steuern hinterzogen oder Steuern zu hinterziehen versucht, wird die juristische
@@ -4237,11 +4247,12 @@ Erlass einer Strafverfügung erfolgen.
 2
 Die angeschuldigte Person kann Einsicht in die Akten nehmen, sobald dies ohne Gefährdung des Untersuchungszweckes möglich ist.
 
-82
-
-Steuergesetz
+83
+1. 5. 2006 73
 
 640.100
+
+Allgemeine Steuern
 
 4. Entscheid
 § 219. Nach Abschluss der Untersuchung erlässt die Steuerverwaltung eine Straf- oder Einstellungsverfügung.
@@ -4277,12 +4288,11 @@ Die Verjährung wird durch jede Strafverfolgungshandlung gegenüber der steuerpf
 Personen. Mit jeder Unterbrechung beginnt die Verjährungsfrist neu
 zu laufen; sie kann aber insgesamt nicht um mehr als die Hälfte ihrer ursprünglichen Dauer hinausgeschoben werden.
 
-83
-1. 1. 2006 72
+84
+
+Steuergesetz
 
 640.100
-
-Allgemeine Steuern
 
 7. Bezug der Bussen und Kosten
 § 222. Bussen und Kosten werden 30 Tage nach Zustellung der Strafverfügung fällig.
@@ -4316,11 +4326,12 @@ Das Verfahren richtet sich nach der kantonalen Strafprozessordnung.
 3
 Entscheide der letzten kantonalen Instanz unterliegen der Nichtigkeitsbeschwerde an das Bundesgericht.
 
-84
-
-Steuergesetz
+85
+1. 5. 2006 73
 
 640.100
+
+Allgemeine Steuern
 
 5. Verjährung
 § 227. Die Strafverfolgung der Steuervergehen verjährt nach Ablauf
@@ -4332,12 +4343,11 @@ jeder Unterbrechung beginnt die Verjährungsfrist neu zu laufen; sie
 kann aber insgesamt nicht um mehr als fünf Jahre hinausgeschoben
 werden.
 
-85
-1. 1. 2006 72
+86
+
+Steuergesetz
 
 640.100
-
-Allgemeine Steuern
 
 4. Teil: Verhältnis zu den Landgemeinden
 i. abgrenzung der steuerhoheiten
@@ -4372,16 +4382,17 @@ entsprechendem Masse.
 
 31)
 
-86
-
 § 228: Abs. 1 Satz 2 und Abs. 2 Satz 2 in der Fassung des GRB vom 6. 6. 2001
 (wirksam seit 1. 1. 2001, publiziert am 9. 6. 2001); Abs. 5 in der Fassung des
 GRB vom 20. 3. 2002, angenommen in der Volksabstimmung vom 31. 5./2. 6.
 2002 (wirksam seit 1. 1. 2003).
 
-Steuergesetz
+87
+1. 5. 2006 73
 
 640.100
+
+Allgemeine Steuern
 
 ii. finanzausgleich
 § 229.32) Beträgt die Einkommenssteuerbelastung in einer Landgemeinde weniger als 95 Prozent der Einkommenssteuerbelastung im
@@ -4391,14 +4402,13 @@ Kanton jährlich pro Prozentpunkt der Abweichung einen Finanzausgleich von 35 Fr
 
 32)
 
+88
+
 § 229 in der Fassung des GRB vom 20. 3. 2002, angenommen in der Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003).
 
-87
-1. 1. 2006 72
+Steuergesetz
 
 640.100
-
-Allgemeine Steuern
 
 5. Teil: Schlussbestimmungen
 i. ausführungsbestimmungen
@@ -4435,11 +4445,12 @@ am 9. 6. 2001); dadurch wurden die bisherigen Titel 1.–6. zu Titel 2.–7.
 34)
 35)
 
-88
-
-Steuergesetz
+89
+1. 5. 2006 73
 
 640.100
+
+Allgemeine Steuern
 
 2. Erstmalige Anwendung des neuen Rechts37)
 § 234.38) Das neue Recht findet erstmals Anwendung:
@@ -4484,6 +4495,8 @@ haben.
 37)
 38)
 
+90
+
 2. Titel: Siehe Fussnote 36.
 § 234: Abs. 4 und 5 beigefügt durch GRB vom 20. 3. 2002, angenommen in der
 Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003); Abs. 6 beigefügt durch GRB vom 13. 11. 2002 (wirksam seit 1. 1. 2003); Abs. 7 beigefügt
@@ -4494,12 +4507,9 @@ GRB vom 21. 10. 2004 (wirksam seit 9. 12. 2004; Ratschlag Nr. 9348); Abs. 12
 (Nummerierung redaktionell berichtigt) beigefügt durch GRB vom 14. 9. 2005
 (wirksam seit 30. 10. 2005; Ratschlag Nr. 04.1965.01 [9426], Kommissionsbericht Nr. 04.1965.02).
 
-89
-1. 1. 2006 72
+Steuergesetz
 
 640.100
-
-Allgemeine Steuern
 
 10
 
@@ -4542,11 +4552,12 @@ Schenkung erworben hat.
 5. Titel: Siehe Fussnote 36.
 40)
 
-90
-
-Steuergesetz
+91
+1. 5. 2006 73
 
 640.100
+
+Allgemeine Steuern
 
 b) Kapitalabfindungen
 § 238. Bei vor dem 1. Januar 2002 fällig gewordenen Kapitalabfindungen aus beruflicher Vorsorge sind die eigenen Beiträge zum Erwerb von Vorsorgeansprüchen, soweit sie nach altem Recht nicht abziehbar waren und besteuert wurden, von der Abfindungssumme in
@@ -4583,12 +4594,11 @@ Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1. 2003); dadurch wurden 
 43)
 7. Titel: Siehe Fussnoten 36 und 42.
 
-91
-1. 1. 2006 72
+92
+
+Steuergesetz
 
 640.100
-
-Allgemeine Steuern
 
 b) Bezüger und Bezügerinnen von Kinderalimenten
 § 241. Zur Milderung der steuerlichen Mehrbelastung infolge der
@@ -4623,13 +4633,14 @@ eine unbesteuerte Reserve im Sinne dieser Bestimmung besteht. Am
 
 44)
 
-92
-
 8. Titel: Siehe Fussnoten 36 und 42.
 
-Steuergesetz
+93
+1. 5. 2006 73
 
 640.100
+
+Allgemeine Steuern
 
 4
 
@@ -4665,7 +4676,6 @@ steuerpflichtigen Personen durch die gemäss Grossratsbeschluss vom
 Die Kriterien für die Verwendung der Kompensationszahlungen legt
 der Gemeinderat in einem Reglement fest. Dieses Reglement ist vor
 seiner Veröffentlichung dem Regierungsrat zur Genehmigung vorzulegen.
-
 45)
 
 9. Titel sowie §§ 242a und 242b beigefügt durch GRB vom 20. 3. 2002, angenommen in der Volksabstimmung vom 31. 5./2. 6. 2002 (wirksam seit 1. 1.
@@ -4673,21 +4683,21 @@ seiner Veröffentlichung dem Regierungsrat zur Genehmigung vorzulegen.
 46)
 § 242b: Siehe Fussnote 45.
 
-93
-1. 1. 2006 72
+94
+
+Steuergesetz
 
 640.100
-
-Allgemeine Steuern
 
 iv. inkraftsetzung
 § 243. Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und wird auf den 1. Januar 2001 wirksam.
 
-94
+95
+1. 5. 2006 73
 
 640.100
 
-Steuergesetz
+Allgemeine Steuern
 
 Anhang (Ausgleich der kalten Progression)47)
 Mit erstmaliger Wirkung für die Einkommenssteuer der Steuerperiode 1999, soweit sie im Jahre 2000 fällig wird, werden gestützt auf
@@ -4767,6 +4777,8 @@ Abzug gemäss § 35 Abs. 1 lit. g (Kinderbetreuungskostenabzug): . . . . . . . .
 
 47)
 
+96
+
 Fr. 500/1000.–
 Fr.
 1000.–
@@ -4795,12 +4807,9 @@ Fr.
 Anhang beigefügt durch RRB vom 16. 1. 2001 (wirksam seit 1. 1. 2001, publiziert am 20. 1. 2001); 1. und 2. Zwischentitel samt Text beigefügt durch RRB
 vom 10. 8. 2004 (wirksam seit 1. 1. 2005).
 
-95
-1. 1. 2006 72
-
 640.100
 
-Allgemeine Steuern
+Steuergesetz
 
 2. Ausgleich der kalten Progression ab Steuerperiode 2005
 Mit erstmaliger Wirkung für die Einkommenssteuer der Steuerperiode 2005 werden gestützt auf § 37 des Steuergesetzes die Tarifstufen
@@ -4879,8 +4888,6 @@ Abzug gemäss § 35 Abs. 1 lit. f (Abzug bei Bezug von
 Ergänzungsleistungen): . . . . . . . . . . . . . . . . . . . . . . . .
 Abzug gemäss § 35 Abs. 1 lit. g (Kinderbetreuungskostenabzug): . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-96
-
 Fr. 550/1 100.–
 Fr.
 1 100.–
@@ -4911,3 +4918,6 @@ Fr.
 Fr.
 
 5 500.–
+
+97
+1. 5. 2006 73
