@@ -3,191 +3,227 @@ jurisdiction: "BS"
 number: "153.810"
 title: "Verordnung zum Gesetz über die Verwaltungsgebühren"
 lang: "de"
-version: "1993-06-27"
-source: "https://www.lexfind.ch/tolv/11673/de"
+version: "2006-04-30"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.810/versions/3190/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3004"
-format: "pdf"
+format: "lexwork"
 ---
-
-Verwaltungsgebühren: V
 
 153.810
 
 Verordnung zum Gesetz über die Verwaltungsgebühren
-Vom 20. Juni 1972
-Der Regierungsrat des Kantons Basel-Stadt, aufgrund des Gesetzes
-über die Verwaltungsgebühren vom 9. März 19721), erlässt folgende
-Verordnung:
-Geltungsbereich
-§ 1. Die Regeln dieser Verordnung sind beim Erlass aller Gebührenordnungen zu berücksichtigen, insoweit nicht das Gesetz, das zum betreffenden Gebührenerlass die Grundlage bildet, etwas anderes bestimmt.
-Kostendeckungsprinzip
-a) Verwaltungsaufwand
-§ 2. Die Höhe der Gebühren für Verwaltungshandlungen richtet sich
-grundsätzlich nach dem Verwaltungsaufwand.
-2
-Die Gesamtheit der durch die entsprechende Amtshandlung entstehenden mittelbaren und unmittelbaren Kosten bilden den massgeblichen Verwaltungsaufwand.
-b) Mittelbare Kosten
-§ 3. Zu den mittelbaren Kosten gehören eine angemessene Quote für
-die Amortisation der Anlagen und Einrichtungen, Sachunterhalt,
-Miete, Reinigung usw.
-c) Unmittelbare Kosten
-§ 4. Die unmittelbaren Kosten bestehen vor allem im Personalaufwand, namentlich wenn ganz besondere Sachkenntnisse erforderlich
-sind, im Materialverbrauch und ähnlichen Kosten.
-d) Gesamtkostendeckung
-§ 5. Für einen bestimmten Verwaltungszweig sollen die Gesamteingänge an Gebühren den Gesamtaufwand für die durch Gebühren zu
-deckende Tätigkeit nicht überschreiten. Ein mässiger Gebührenüberschuss ist zulässig.
-2
-Die Höhe der konkreten Gebühr darf nicht zu weit vom Wert der
-konkreten Leistung abweichen.
 
-1)
+Vom 20. Juni 1972 (Stand 30. April 2006)
 
-SG 153.800.
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 5. 1998
+aufgrund des Gesetzes über die Verwaltungsgebühren vom 9. März 1972[^1],
 
-49
+erlässt folgende Verordnung:
 
-153.810
+# 1. Geltungsbereich[^2]
 
-Regierung und Verwaltung
+###### § 1
 
-Äquivalenzprinzip und Interessenprinzip
-§ 6. Bei der Verteilung der Gesamtkosten auf die einzelne gebührenpflichtige Leistung darf insbesondere auch auf das (ökonomische) Interesse des Privaten an der gebührenpflichtigen Handlung abgestellt
-werden.
-2
-Lässt es der geldmässig erfassbare Wert einer Verwaltungsleistung
-zu, so ist auch die Erhöhung der Gebühr über die effektiv verursachten
-Kosten im Einzelfall gerechtfertigt (Verwaltungspreis).
-3
-Überwiegt eindeutig das öffentliche Interesse, so soll die Gebühr ermässigt oder nicht erhoben werden.
-Gebührenrahmen und Tarife
-§ 7. Der Regierungsrat oder die oberste Exekutivbehörde der Gemeinden setzt die für die einzelnen Amtshandlungen und Leistungen
-der Verwaltung zu entrichtenden Gebühren nach Massgabe der §§ 2
-und 3 des Gesetzes über die Verwaltungsgebühren sowie der §§ 2–6
-dieser Verordnung in Gebührenrahmen oder Tarifen fest.
-2
-Die einzelnen Gebühren können auch pauschal, proportional oder in
-ähnlich vereinfachter Weise festgelegt werden.
-Koordination der Gebührenansätze
-§ 8. Vor Erlass oder Änderung einer Gebührenordnung holt der Regierungsrat den Mitbericht des Finanzdepartementes ein.
-2
-Das Finanzdepartement hat darauf hinzuwirken, dass die vom Regierungsrat zu erlassenden Gebührenansätze im Rahmen des Möglichen
-aufeinander abgestimmt sind. Es führt zu diesem Zweck eine Sammlung sämtlicher Gebührenordnungen, die sich auf das Gesetz über die
-Verwaltungsgebühren stützen.
-Kanzleigebühren
-§ 9. Kanzleigebühren werden für einfache Tätigkeiten der Verwaltung erhoben.
-2
-Sie werden von den Departementen nach den besonderen Bedürfnissen ihrer Abteilungen in einer Weisung geregelt und dem Regierungsrat für sich und zuhanden des Finanzdepartementes zur Kenntnis gebracht.
-3
-Nötigenfalls kann der Regierungsrat auf Antrag des Finanzdepartementes vereinheitlichende Normen aufstellen.
-Schreibgebühren
-§ 10. Die Departemente legen in ihrem Geschäftsbereich die Ansätze der Schreibgebühren in einem Tarif fest.
+<sup>1</sup> Die Regeln dieser Verordnung sind beim Erlass aller Gebührenordnungen zu berücksichtigen, insoweit nicht das Gesetz, das zum betreffenden Gebührenerlass die Grundlage bildet, etwas anderes bestimmt.
 
-2
+# 2. Kostendeckungsprinzip
 
-Verwaltungsgebühren: V
+###### § 2 a) Verwaltungsaufwand
 
-153.810
+<sup>1</sup> Die Höhe der Gebühren für Verwaltungshandlungen richtet sich grundsätzlich nach dem Verwaltungsaufwand.
 
-Spruchgebühr
-§ 11.2) Die Spruchgebühr beträgt:
-a) für Entscheide von Departementen oder Departementskommissionen Fr. 20.– bis Fr. 850.–, in besonderen Fällen bis Fr. 1750.–,
-b) für Entscheide des Regierungsrates oder ihm gleichgestellter Instanzen Fr. 50.– bis Fr. 1750.–, in besonderen Fällen bis Fr. 3500.–.
-Zuschlag zur ordentlichen Gebühr
-§ 12. Ein Zuschlag zur ordentlichen Gebühr gemäss § 11 dieser Verordnung kann in folgenden Fällen erhoben werden:
-a) wenn der Gebührenpflichtige die Verwaltungshandlung böswillig
-oder offensichtlich leichtfertig veranlasst;
-b) wenn er die Verwaltungshandlung durch trölerisches Verhalten erschwert;
-c) wenn der Streitwert, der Umfang der Streitsache oder die Art der
-Beschwerdeführung es rechtfertigen oder wenn wesentliche Vermögensinteressen auf dem Spiele stehen und der betreffende
-Grund besonders schwerwiegend ist.
-2
-Die Spruchgebühr beträgt dann im Falle von § 11 lit. a dieser Verordnung bis Fr. 3500.–, im Falle von § 11 lit. b bis Fr. 7000.–.3)
-Parteientschädigung
-§ 13.4) Handelt es sich nicht um einen offensichtlichen Bagatellfall, so
-kann dem teilweise oder ganz obsiegenden Beschwerdeführer oder
-Beigeladenen, dem im Verwaltungsverfahren Anwaltskosten entstanden sind, eine Parteientschädigung im Rahmen von § 11 dieser Verordnung zuerkannt werden.
-2
-Rechtfertigen es der Streitwert oder der Umfang der Streitsache
-oder stehen wesentliche Vermögensinteressen auf dem Spiele, kann die
-Parteientschädigung im Rahmen von § 12 Abs. 2 dieser Verordnung
-festgesetzt werden.
-3
-Dem ganz obsiegenden Beschwerdeführer oder Beigeladenen können die Anwaltskosten in vollem Umfang zugesprochen werden, wenn
-es sich um einen Entscheid von erheblicher Tragweite handelt und
-grobe Verfahrensfehler oder offensichtliche Rechtsverletzungen vorliegen.
-Festsetzung von Spruchgebühr und Parteientschädigung
-§ 14. Die Auferlegung von Spruchgebühr und Parteientschädigung
-ist nur verbindlich, wenn sie im Dispositiv des Entscheides festgesetzt
-wird.
-2)
+<sup>2</sup> Die Gesamtheit der durch die entsprechende Amtshandlung entstehenden mittelbaren und unmittelbaren Kosten bilden den massgeblichen Verwaltungsaufwand.
 
-§ 11 in der Fassung des RRB vom 9. 2. 1993 (wirksam seit 27. 6. 1993, publiziert
-am 14. 7. 1993).
-§ 12 Abs. 2: Erhöhung der Spruchgebühr durch RRB vom 9. 2. 1993 (wirksam
-seit 27. 6. 1993, publiziert am 14. 7. 1993).
-4)
-§ 13: Abs. 1 in der Fassung des RRB vom 9. 2. 1993 (wirksam seit 27. 6. 1993, publiziert am 14. 7. 1993). Abs. 3 durch denselben RRB beigefügt.
-3)
+###### § 3 b) Mittelbare Kosten
 
-3
-1. 5. 1998
+<sup>1</sup> Zu den mittelbaren Kosten gehören eine angemessene Quote für die Amortisation der Anlagen und Einrichtungen, Sachunterhalt, Miete, Reinigung usw.
 
-49
+###### § 4 c) Unmittelbare Kosten
 
-153.810
+<sup>1</sup> Die unmittelbaren Kosten bestehen vor allem im Personalaufwand, namentlich wenn ganz besondere Sachkenntnisse erforderlich sind, im Materialverbrauch und ähnlichen Kosten.
 
-Regierung und Verwaltung
+###### § 5 d) Gesamtkostendeckung
 
-2
+<sup>1</sup> Für einen bestimmten Verwaltungszweig sollen die Gesamteingänge an Gebühren den Gesamtaufwand für die durch Gebühren zu deckende Tätigkeit nicht überschreiten. Ein mässiger Gebührenüberschuss ist zulässig.
 
-Dasselbe gilt für die Auferlegung weiterer amtlicher Kosten, wie
-Auslagen für Gutachten, Augenschein, Beweiserhebung und andere
-besondere Vorkehren.
-Unentgeltliche Rechtspflege5)
-a) Allgemeine Voraussetzungen
-§ 15.5) Ein Anspruch auf unentgeltliche Rechtspflege besteht, wenn
-folgende Voraussetzungen erfüllt sind:
-– Bedürftigkeit;
-– das Rechtsbegehren darf nicht offensichtlich als aussichtslos erscheinen;
-– die verlangte Prozesshandlung darf nicht offensichtlich prozessual
-unzulässig sein;
-– der Entscheid muss für den gesuchstellenden Beschwerdeführer von
-erheblicher Tragweite sein.
-2
-Die Bedürftigkeit des gesuchstellenden Beschwerdeführers wird gemäss den für die Berechnung des betreibungsrechtlichen Existenzminimums massgebenden Richtlinien abgeklärt.
-b) Unentgeltlicher Rechtsbeistand
-§ 16.6) Für die Bestellung eines unentgeltlichen Rechtsbeistandes
-müssen zusätzlich folgende Voraussetzungen erfüllt sein:
-– die sich im Verfahren stellenden Fragen dürfen nicht leicht zu beantworten sein;
-– der gesuchstellende Beschwerdeführer darf nicht selbst genügend
-rechtskundig sein.
-2
-Die Höhe der Entschädigung des Rechtsbeistandes bemisst sich
-grundsätzlich nach dessen Zeitaufwand und dem jeweils vom Appellationsgericht festgelegten Stundenansatz. Spesen werden in der Regel
-nicht vergütet.
-c) Verfahren
-§ 17.7) Die Bewilligung der unentgeltlichen Rechtspflege setzt ein
-schriftlich begründetes Gesuch voraus, worin die Bedürftigkeit glaubhaft gemacht wird.
-2
-Das Gesuch muss spätestens mit der Begründung des Rekurses eingereicht werden.
-3
-Über das Gesuch entscheidet im Verfahren vor dem Regierungsrat
-das Departement, dem die Instruktion zuhanden des Regierungsrates
-übertragen wurde.
-Schlussbestimmung
-§ 18.8) Diese Verordnung ist zu publizieren. Sie tritt sofort in Wirksamkeit.
-5)
+<sup>2</sup> Die Höhe der konkreten Gebühr darf nicht zu weit vom Wert der konkreten Leistung abweichen.
 
-§§ 15–17 samt Titel eingefügt durch RRB vom 9. 2. 1993 (wirksam seit 27. 6.
-1993, publiziert am 14. 7. 1993). Dadurch wurde der bisherige § 15 zu § 18.
-§ 16: Siehe Fussnote 5.
-7)
-§ 17: Siehe Fussnote 5.
-8)
-§ 18: Siehe Fussnote 5.
-6)
+# 3. Äquivalenzprinzip und Interessenprinzip
 
-4
+###### § 6
+
+<sup>1</sup> Bei der Verteilung der Gesamtkosten auf die einzelne gebührenpflichtige Leistung darf insbesondere auch auf das (ökonomische) Interesse des Privaten an der gebührenpflichtigen Handlung abgestellt werden.
+
+<sup>2</sup> Lässt es der geldmässig erfassbare Wert einer Verwaltungsleistung zu, so ist auch die Erhöhung der Gebühr über die effektiv verursachten Kosten im Einzelfall gerechtfertigt (Verwaltungspreis).
+
+<sup>3</sup> Überwiegt eindeutig das öffentliche Interesse, so soll die Gebühr ermässigt oder nicht erhoben werden.
+
+# 4. Gebührenrahmen und Tarife
+
+###### § 7
+
+<sup>1</sup> Der Regierungsrat oder die oberste Exekutivbehörde der Gemeinden setzt die für die einzelnen Amtshandlungen und Leistungen der Verwaltung zu entrichtenden Gebühren nach Massgabe der §§ 2 und 3 des Gesetzes über die Verwaltungsgebühren sowie der §§ 2–6 dieser Verordnung in Gebührenrahmen oder Tarifen fest.
+
+<sup>2</sup> Die einzelnen Gebühren können auch pauschal, proportional oder in ähnlich vereinfachter Weise festgelegt werden.
+
+# 5. Koordination der Gebührenansätze
+
+###### § 8
+
+<sup>1</sup> Vor Erlass oder Änderung einer Gebührenordnung holt der Regierungsrat den Mitbericht des Finanzdepartementes ein.
+
+<sup>2</sup> Das Finanzdepartement hat darauf hinzuwirken, dass die vom Regierungsrat zu erlassenden Gebührenansätze im Rahmen des Möglichen aufeinander abgestimmt sind. Es führt zu diesem Zweck eine Sammlung sämtlicher Gebührenordnungen, die sich auf das Gesetz über die Verwaltungsgebühren stützen.
+
+# 6. Kanzleigebühren
+
+###### § 9
+
+<sup>1</sup> Kanzleigebühren werden für einfache Tätigkeiten der Verwaltung erhoben.
+
+<sup>2</sup> Sie werden von den Departementen nach den besonderen Bedürfnissen ihrer Abteilungen in einer Weisung geregelt und dem Regierungsrat für sich und zuhanden des Finanzdepartementes zur Kenntnis gebracht.
+
+<sup>3</sup> Nötigenfalls kann der Regierungsrat auf Antrag des Finanzdepartementes vereinheitlichende Normen aufstellen.
+
+# 7. Schreibgebühren
+
+###### § 10
+
+<sup>1</sup> Die Departemente legen in ihrem Geschäftsbereich die Ansätze der Schreibgebühren in einem Tarif fest.
+
+# 8. Spruchgebühr
+
+###### § 11 \*
+
+<sup>1</sup> Die Spruchgebühr beträgt:
+
+- a) für Entscheide von Departementen oder Departementskommissionen CHF 20 bis CHF 850, in besonderen Fällen bis CHF 1'750,
+- b) für Entscheide des Regierungsrates oder ihm gleichgestellter Instanzen CHF 50 bis CHF 1'750, in besonderen Fällen bis CHF 3'500.
+
+# 9. Zuschlag zur ordentlichen Gebühr
+
+###### § 12
+
+<sup>1</sup> Ein Zuschlag zur ordentlichen Gebühr gemäss § 11 dieser Verordnung kann in folgenden Fällen erhoben werden:
+
+- a) wenn der Gebührenpflichtige die Verwaltungshandlung böswillig oder offensichtlich leichtfertig veranlasst;
+- b) wenn er die Verwaltungshandlung durch trölerisches Verhalten erschwert;
+- c) wenn der Streitwert, der Umfang der Streitsache oder die Art der Beschwerdeführung es rechtfertigen oder wenn wesentliche Vermögensinteressen auf dem Spiele stehen und der betreffende Grund besonders schwerwiegend ist.
+
+<sup>2</sup> Die Spruchgebühr beträgt dann im Falle von § 11 lit. a dieser Verordnung bis CHF 3'500, im Falle von § 11 lit. b bis CHF 7'000.[^3]
+
+# 10. Parteientschädigung
+
+###### § 13
+
+<sup>1</sup> Handelt es sich nicht um einen offensichtlichen Bagatellfall, so kann dem teilweise oder ganz obsiegenden Beschwerdeführer oder Beigeladenen, dem im Verwaltungsverfahren Anwaltskosten entstanden sind, eine Parteientschädigung im Rahmen von § 11 dieser Verordnung zuerkannt werden. \*
+
+<sup>2</sup> Rechtfertigen es der Streitwert oder der Umfang der Streitsache oder stehen wesentliche Vermögensinteressen auf dem Spiele, kann die Parteientschädigung im Rahmen von § 12 Abs. 2 dieser Verordnung festgesetzt werden.
+
+<sup>3</sup> Dem ganz obsiegenden Beschwerdeführer oder Beigeladenen können die Anwaltskosten in vollem Umfang zugesprochen werden, wenn es sich um einen Entscheid von erheblicher Tragweite handelt und grobe Verfahrensfehler oder offensichtliche Rechtsverletzungen vorliegen. \*
+
+# 11. Festsetzung von Spruchgebühr und Parteientschädigung
+
+###### § 14
+
+<sup>1</sup> Die Auferlegung von Spruchgebühr und Parteientschädigung ist nur verbindlich, wenn sie im Dispositiv des Entscheides festgesetzt wird.
+
+<sup>2</sup> Dasselbe gilt für die Auferlegung weiterer amtlicher Kosten, wie Auslagen für Gutachten, Augenschein, Beweiserhebung und andere besondere Vorkehren.
+
+# 12. Kostenvorschuss
+
+###### § 14a \*
+
+<sup>1</sup> Eine Partei kann in besonderen Fällen gemäss § 15 Abs. 2 des Gesetzes über die Verwaltungsgebühren angehalten werden, die durch das Begehren mutmasslich entstehenden Kosten vorzuschiessen. Als besondere Fälle gelten namentlich:
+
+- a) wenn eine Partei keinen festen Wohnsitz in der Schweiz hat;
+- b) wenn die Partei aus einem erledigten und nicht mehr weiterziehbaren Verfahren vor einer hiesigen Verwaltungs- oder Gerichtsbehörde Kosten schuldet;
+- c) wenn der Rekurs nach summarischer Prüfung offensichtlich aussichtslos erscheint;
+- d) wenn das Begehren auf die Durchführung einer beantragten Beweismassnahme gerichtet ist.
+
+<sup>2</sup> Bei Nichtleistung des Kostenvorschusses innert der gesetzten Frist wird auf das Begehren nicht eingetreten.
+
+# 13. Verzugszins, Mahngebühren
+
+###### § 14b \*
+
+<sup>1</sup> Die Zahlungsfrist von Gebühren beträgt 30 Tage.
+
+<sup>2</sup> Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
+
+<sup>3</sup> Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese betragen:
+
+- a) erste Mahnung
+- b) Mahngebühren ab zweiter Mahnung
+- c) Umtriebsgebühr für Inkassomassnahmen
+
+<sup>4</sup> Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
+
+# 14. Unentgeltliche Rechtspflege[^4]
+
+###### § 15 \* a) Unentgeltliche Prozessführung
+
+<sup>1</sup> Ist eine Partei bedürftig und erscheint ihr Begehren nicht zum vornherein aussichtslos, kann auf Antrag hin auf die Leistung eines Kostenvorschusses oder auf die Erhebung von Gebühren ganz oder teilweise verzichtet werden.
+
+###### § 16 \* b) Unentgeltliche Verbeiständung
+
+<sup>1</sup> Ausserdem kann einer bedürftigen Partei, wenn sie nicht imstande ist, ihre Sache selbst zu vertreten und ihr Begehren nicht zum vornherein aussichtslos erscheint, eine Anwältin oder ein Anwalt auf Kosten des Kantons beigegeben werden.
+
+<sup>2</sup> Die Höhe der Entschädigung der Anwältin oder des Anwalts bemisst sich grundsätzlich nach dessen Zeitaufwand und dem jeweils vom Appellationsgericht festgelegten Stundenansatz.
+
+###### § 17 \* c) Verfahren
+
+<sup>1</sup> Die Bewilligung der unentgeltlichen Rechtspflege setzt ein schriftlich begründetes Gesuch voraus, worin die Bedürftigkeit glaubhaft gemacht wird.
+
+<sup>2</sup> … \*
+
+<sup>3</sup> Über das Gesuch entscheidet im Verfahren vor dem Regierungsrat das Departement, dem die Instruktion zuhanden des Regierungsrates übertragen wurde.
+
+<sup>4</sup> Wenn die Partei später dazu imstande ist, so hat sie dem Kanton Ersatz zu leisten. \*
+
+# 15. Schlussbestimmung
+
+###### § 18 \*
+
+<sup>1</sup> Diese Verordnung ist zu publizieren. Sie tritt sofort in Wirksamkeit.
+
+KB 28.06.1972
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 20.06.1972 | 20.06.1972 | Erlass | Erstfassung | KB 28.06.1972 |
+| 09.02.1993 | 27.06.1993 | § 11 | totalrevidiert | - |
+| 09.02.1993 | 27.06.1993 | § 13 Abs. 1 | geändert | - |
+| 09.02.1993 | 27.06.1993 | § 13 Abs. 3 | eingefügt | - |
+| 09.02.1993 | *keine Angabe* | § 17 | totalrevidiert | - |
+| 09.02.1993 | *keine Angabe* | § 18 | totalrevidiert | - |
+| 11.04.2006 | 30.04.2006 | § 14a | eingefügt | - |
+| 11.04.2006 | 30.04.2006 | § 14b | eingefügt | - |
+| 11.04.2006 | 30.04.2006 | § 15 | totalrevidiert | - |
+| 11.04.2006 | 30.04.2006 | § 16 | totalrevidiert | - |
+| 11.04.2006 | 30.04.2006 | § 17 Abs. 2 | aufgehoben | - |
+| 11.04.2006 | 30.04.2006 | § 17 Abs. 4 | eingefügt | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.06.1972 | 20.06.1972 | Erstfassung | KB 28.06.1972 |
+| § 11 | 09.02.1993 | 27.06.1993 | totalrevidiert | - |
+| § 13 Abs. 1 | 09.02.1993 | 27.06.1993 | geändert | - |
+| § 13 Abs. 3 | 09.02.1993 | 27.06.1993 | eingefügt | - |
+| § 14a | 11.04.2006 | 30.04.2006 | eingefügt | - |
+| § 14b | 11.04.2006 | 30.04.2006 | eingefügt | - |
+| § 15 | 11.04.2006 | 30.04.2006 | totalrevidiert | - |
+| § 16 | 11.04.2006 | 30.04.2006 | totalrevidiert | - |
+| § 17 | 09.02.1993 | *keine Angabe* | totalrevidiert | - |
+| § 17 Abs. 2 | 11.04.2006 | 30.04.2006 | aufgehoben | - |
+| § 17 Abs. 4 | 11.04.2006 | 30.04.2006 | eingefügt | - |
+| § 18 | 09.02.1993 | *keine Angabe* | totalrevidiert | - |
+
+[^1]: SG 153.800.
+[^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+[^3]: § 12 Abs. 2: Erhöhung der Spruchgebühr durch RRB vom 9. 2. 1993 (wirksam seit 27. 6. 1993, publiziert am 14. 7. 1993).
+[^4]: Titel eingefügt durch RRB vom 9. 2. 1993 (wirksam seit 27. 6. 1993, publiziert am 14. 7. 1993).
