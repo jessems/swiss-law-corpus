@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.051.1"
 title: "RÈGLEMENT d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/122843/fr"
+version: "2006-05-01"
+source: "https://www.lexfind.ch/tolv/122851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22130"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 RÈGLEMENT
 d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise
 (RLASV)
-du 26 octobre 2005 (état: 01.01.2006)
+du 26 octobre 2005 (état: 01.05.2006)
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
@@ -776,74 +776,38 @@ droit et notifiée par écrit aux personnes concernées.
 R.d'applic.LASV
 
 Chapitre III
-Art. 47
 
 Institutions et établissements
 
-Subventions (Art. 63 LASV)
+Art. 47 1
 
-1
+...
 
-Le soutien financier prévu à l'article 63 LASV A est accordé aux institutions en
-tenant compte de leur situation financière et de la nature des besoins auxquels elles
-répondent.
-Art. 48
+Art. 48 1
 
-Autorisation d'exploiter (Art. 65 LASV)
+...
 
-1
+Art. 49 1
 
-La demande d'autorisation d'exploiter doit être présentée au département, conformément à ses directives sur les demandes d'autorisation d'exploiter.
-Art. 49
+...
 
-1
+Art. 50 1
 
-L'autorisation d'exploiter précise notamment :
-a.
-b.
-c.
-d.
+...
 
-Art. 50
+Art. 51 1
 
-la durée de l'autorisation;
-la capacité d'accueil maximum;
-l'obligation de soumettre au département tout changement de direction;
-toute modification de la capacité d'accueil et tout projet de transformation
-ou d'aménagement nouveau.
-Surveillance (Art. 66 LASV)
+...
 
-1
-
-Le département ou l'organe de contrôle qu'il mandate vérifie que le budget soit
-respecté et que les directives relatives aux équipements susmentionnés soient appliquées.
-
-2
-
-Le département a accès en tout temps à la comptabilité de l'établissement.
-
-Art. 51
-1
-
-Le département s'assure de la qualité des prestations offertes aux usagers des établissements. Entrent notamment dans ces prestations :
-a.
-b.
-c.
 Art. 52
-1
 
-la dotation, la qualification, les possibilités de formation et de perfectionnement du personnel d'encadrement;
-l'accompagnement quotidien des usagers;
-le service hôtelier.
-Frais journaliers en établissements médicaux-sociaux non reconnus d'intérêt public (Art. 68 LASV)
+Frais journaliers en établissements médicaux-sociaux non reconnus d'intérêt public (Art. 68 LASV) 1
+
+1
 
 Conformément à l'article 68, alinéa 1 LASV A, les frais journaliers pris en considération en établissements médico-sociaux non reconnus d'intérêt public sont fixés
 d'un commun accord entre les établissements et le département, par l'intermédiaire
 du Service des assurances sociales et de l'hébergement.
-
-850.051.1
-
-Aide sociale
 2
 
 Ces frais journaliers sont calculés selon des règles identiques à celles appliquées
@@ -860,11 +824,13 @@ leurs résidents bénéficiaires du RI ou d'une prestation complémentaire AVS o
 sous réserve des prestations à charge de l'assurance-maladie.
 
 4
+
 Lorsqu'un accord n'a pu être conclu avec un établissement, le département fixe un
 prix par journée sur la base de critères applicables aux établissements similaires.
+
 5
 
-L'article 31 de la loi d'aide aux personnes recourant à l'hébergement médicosocial B est réservé.
+...
 
 Chapitre IV
 
@@ -875,12 +841,15 @@ SECTION I
 RÉVISION
 
 Art. 53
+1
 
 Révision (Art. 70 LASV)
 
-1
-
 Est un organe de révision reconnu tout membre de la Chambre fiduciaire vaudoise.
+
+850.051.1
+
+Aide sociale
 
 SECTION II
 Art. 54
@@ -896,7 +865,6 @@ Le département fournit aux autorités d'application les avances nécessaires à
 A ce titre, il verse aux autorités concernées des avances mensuelles calculées sur
 la base des dépenses nettes moyennes du trimestre précédent.
 3
-
 Si les circonstances l'exigent, les avances peuvent être ajustées sur demande dûment justifiée de l'autorité d'application.
 4
 
@@ -917,19 +885,18 @@ lorsqu'une prestation a été allouée alors que les obligations en matière de
 vérification au sens de l'article 17, alinéa 4 du présent règlement n'ont pas
 été observées;
 
-850.051.1
-
-R.d'applic.LASV
-
 b.
 
 lorsqu'une prestation a été allouée alors que les conditions d'octroi
 n'étaient manifestement par réunies.
+
 2
+
 Si l'autorité d'application constate elle-même le type de situation mentionné sous
 lettre a ou b du précédent alinéa, qu'elle en informe le département et qu'elle prend
 les mesures correctrices nécessaires, le SPAS renonce à sanctionner l'autorité d'application.
 3
+
 Le SPAS établit le montant des charges ou du préjudice financier résultant de l'application de l'article 72, alinéa 1, lettres a et b LASV A.
 4
 
