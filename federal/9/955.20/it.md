@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/381"
 title: "Ordinanza dell'Autorità federale di vigilanza sui mercati finanziari del 20 agosto 2002 sull'esercizio a titolo professionale dell'attività di intermediazione finanziaria ai sensi della legge sul riciclaggio di denaro (OAIF-FINMA)"
 short: "OAIF-FINMA"
 lang: "it"
-version: "2002-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/381/20020915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-381-20020915-it-pdf-a.pdf"
+version: "2006-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/381/20060501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-381-20060501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dell’autorità di controllo per la lotta contro il riciclaggio
 di denaro sull’esercizio a titolo professionale dell’attività
 di intermediazione finanziaria nel settore non-bancario
 (OAP-LRD)
-del 20 agosto 2002 (Stato 27 agosto 2002)
+del 20 agosto 2002 (Stato 25 aprile 2006)
 
 L’Autorità di controllo per la lotta contro il riciclaggio di denaro
 (autorità di controllo),
@@ -52,8 +52,7 @@ attività assoggettate. Determinante è il ricavo lordo senza deduzione di riduz
 
 c.
 
-utile lordo: ricavo della vendita dopo deduzione dei costi per la merce
-(prezzo d’acquisto), tuttavia senza deduzione di altre riduzioni del ricavo.
+utile lordo: ricavo della vendita dopo deduzione dei costi per la merce (prezzo d’acquisto), tuttavia senza deduzione di altre riduzioni del ricavo.
 
 d.
 
@@ -69,13 +68,17 @@ RS 220
 
 955.20
 
-e.
-
 Riciclaggio di denaro
 
-persone prossime: parenti in linea retta; coniuge; coeredi fino a chiusura
-della divisone successoria; eredi sostituti e sostituti del legatario secondo
-l’articolo 488 del codice civile3.
+e.3 persone prossime: i parenti e gli affini in linea retta; i parenti fino al terzo
+grado della linea collaterale; il coniuge (anche divorziato); le persone in
+unione domestica registrata; i coeredi fino a chiusura della divisione successoria; gli eredi sostituti e i sostituti del legatario secondo l’articolo 488 del
+Codice civile4;
+f.5
+
+ricavo dell’operazione di credito: tutte le entrate realizzate per il tramite di
+operazioni di credito dopo deduzione della quota destinata al rimborso del
+credito.
 
 Sezione 2: Criteri per l’attività a titolo professionale
 Art. 4
@@ -85,8 +88,9 @@ Ricavo
 1 Agisce a titolo professionale chiunque da un’attività assoggettata realizza un ricavo
 
 superiore a 20 000 franchi durante un anno civile.
-2 Per l’impresa commerciale che gestisce il conto economico secondo il metodo lordo, è determinante l’utile lordo.
+2 Per l’impresa commerciale che gestisce il conto economico secondo il metodo
 
+lordo, è determinante l’utile lordo.
 Art. 5
 
 Numero delle controparti
@@ -104,13 +108,22 @@ Art. 7
 
 Transazioni
 
-1 Agisce a titolo professionale chiunque nell’ambito di un’attività assoggettata ese-
+1 Agisce
 
-gue transazioni il cui volume totale supera i 2 milioni di franchi durante un anno
+a titolo professionale chiunque nell’ambito di un’attività assoggettata
+esegue transazioni il cui volume totale supera i 2 milioni di franchi durante un anno
 civile.
+
 2 In caso di relazioni d’affari continue le seguenti transazioni non vengono conside-
 
 rate:
+
+3
+4
+5
+
+2
+
 a.
 
 afflusso di valori patrimoniali;
@@ -119,34 +132,29 @@ b.
 
 reinvestimenti all’interno dello stesso deposito.
 
-3 Nei contratti bilaterali soltanto la prestazione fornita dalla controparte è imputata
-
-al volume totale delle transazioni.
-Art. 8
-
-Attività di cambio accessoria
-
-Chiunque esercita un’attività di cambio accessoria a margine di un’attività principale al di fuori del settore finanziario, agisce sempre a titolo professionale se effettua
-una o più operazioni di cambio legate tra loro per un importo superiore a
-5000 franchi, oppure è disposto ad effettuarle.
-
-3
-
-2
-
+Nuovo testo giusta il n. I dell’O dell’autorità di controllo del 21 mar. 2006, in vigore dal
+1° mag. 2006 (RU 2006 1359).
 RS 210
+Introdotta dal n. I dell’O dell’autorità di controllo del 21 mar. 2006, in vigore dal
+1° mag. 2006 (RU 2006 1359).
 
 Esercizio a titolo professionale dell’attività di intermediazione finanziaria
 nel settore non-bancario
 
-Art. 9
-
 955.20
 
-Distributori e rappresentanti di fondi di investimento
+3 Nei contratti bilaterali soltanto la prestazione fornita dalla controparte è imputata al
 
-I distributori ed i rappresentanti di fondi di investimento ai sensi dell’articolo 2
-capoverso 3 lettera d LRD agiscono a titolo professionale, se necessitano di un’autorizzazione ai sensi della legge sui fondi di investimento del 18 marzo 19944.
+volume totale delle transazioni.
+Art. 8
+
+Attività di cambio accessoria
+
+Chiunque esercita un’attività di cambio accessoria a margine di un’attività principale
+al di fuori del settore finanziario, agisce sempre a titolo professionale se effettua una
+o più operazioni di cambio legate tra loro per un importo superiore a 5000 franchi,
+oppure è disposto ad effettuarle.
+Art. 96
 Art. 10
 
 Attività per le persone prossime
@@ -154,6 +162,20 @@ Attività per le persone prossime
 Le attività assoggettate esercitate per le persone prossime sono considerate per il
 giudizio sull’attività a titolo professionale solo se con esse è realizzato un ricavo ai
 sensi dell’articolo 4 capoverso 1.
+Art. 10a7
+
+Operazione di credito
+
+Le operazioni di credito secondo l’articolo 2 capoverso 3 lettera a LRD sono effettuate a titolo professionale solo se:
+a.
+
+con esse viene realizzato un ricavo superiore a 250 000 franchi durante un
+anno civile; e
+
+b.
+
+viene concesso un volume di crediti che supera in un qualsiasi momento i
+5 milioni di franchi.
 
 Sezione 3: Disposizioni finali
 Art. 11
@@ -161,7 +183,12 @@ Art. 11
 Passaggio ad un’attività di intermediazione finanziaria a titolo
 professionale
 
-1 Chiunque passa da un’attività di intermediazione finanziaria a titolo non professionale ad una a titolo professionale secondo la sezione 2, deve:
+1 Chiunque passa da un’attività di intermediazione finanziaria a titolo non professio-
+
+nale ad una a titolo professionale secondo la sezione 2, deve:
+
+6
+7
 
 a.
 
@@ -172,9 +199,21 @@ b.
 entro due mesi, essere affiliato ad un organismo di autodisciplina oppure
 deporre presso l’autorità di controllo una richiesta di autorizzazione all’esercizio dell’attività.
 
-2 Fino all’affiliazione ad un organismo di autodisciplina oppure fino all’autorizzazione da parte dell’autorità di controllo, è vietato agli intermediari finanziari ai sensi
-del capoverso 1:
+Abrogato dal n. I dell’O dell’autorità di controllo del 21 mar. 2006, con effetto dal
+1° mag. 2006 (RU 2006 1359).
+Introdotto dal n. I dell’O dell’autorità di controllo del 21 mar. 2006, in vigore dal
+1° mag. 2006 (RU 2006 1359).
 
+3
+
+955.20
+
+Riciclaggio di denaro
+
+2 Fino all’affiliazione ad un organismo di autodisciplina oppure fino all’autorizza-
+
+zione da parte dell’autorità di controllo, è vietato agli intermediari finanziari ai sensi
+del capoverso 1:
 a.
 
 avviare nuove relazioni d’affari assoggettate;
@@ -191,13 +230,3 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 15 settembre 2002.
 
 4
-
-RS 951.31
-
-3
-
-955.20
-
-4
-
-Riciclaggio di denaro
