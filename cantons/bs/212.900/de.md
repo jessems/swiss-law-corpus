@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.900"
 title: "Verordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2004-02-01"
-source: "https://www.lexfind.ch/tolv/18152/de"
+version: "2006-05-01"
+source: "https://www.lexfind.ch/tolv/18154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4246"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ rechtsgültige Stiftungsurkunde vor, muss sie oder er die Errichtung zuerst beur
 SG 211.100.
 
 1
-1. 5. 2004 67
+1. 5. 2006 73
 
 212.900
 
@@ -65,8 +65,8 @@ Die Aufsichtsbehörde genehmigt Urkundenänderungen von untergeordneter Bedeutun
 3
 Die Aufsichtsbehörde hebt Stiftungen auf Antrag oder von Amtes
 wegen auf, wenn diese ihren Zweck nachweislich nicht mehr erfüllen
-können. Vorbehalten bleibt die richterliche Aufhebung nach § 20 des
-Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch.
+können. Vorbehalten bleibt die richterliche Aufhebung nach Art. 88
+Abs. 2 des Schweizerischen Zivilgesetzbuches.2)
 Aufsichtsmittel
 § 4. Zur Durchführung der Aufsicht ergreift die Aufsichtsbehörde
 alle erforderlichen Massnahmen. Sie kann insbesondere
@@ -75,12 +75,26 @@ b) Gutachten und Expertisen anordnen
 c) Ersatzvornahmen anordnen
 d) Stiftungsorgane ermahnen, verwarnen oder abberufen
 e) Kommissarische Verwaltungen einsetzen
-f) eine Revisionsstelle bei einer Stiftung ernennen.
+f) eine Revisionsstelle bei einer Stiftung ernennen
+g) eine besonders befähigte Revisionsstelle nach Art. 2 der Verordnung über die Revisionsstelle von Stiftungen ernennen.3)
 2
 Die Aufsichtsbehörde kann von sich aus oder auf Anzeige Dritter jederzeit vom Stiftungsrat Auskunft und die Herausgabe von sachdienlichen Unterlagen verlangen.
 3
 Die Kosten für aufsichtsrechtliche Massnahmen gehen zulasten der
 betroffenen Stiftung.
+
+2)
+3)
+
+2
+
+§ 3 Abs. 3 in der Fassung des RRB vom 11. 4. 2006 (wirksam seit 1. 5. 2006).
+§ 4 Abs. 1 lit. g beigefügt durch RRB vom 11. 4. 2006 (wirksam seit 1. 5. 2006).
+
+Stiftungsaufsicht: V
+
+212.900
+
 Stiftungsverzeichnis
 § 5. Die Aufsichtsbehörde führt ein Verzeichnis über alle Stiftungen,
 die der kantonalen Aufsicht unterstehen.
@@ -91,19 +105,13 @@ das Datum der Errichtung der Stiftung und der Aufsichtsübernahme.
 Eine Stiftung kann beantragen, dass die im Verzeichnis erfassten
 Daten der betreffenden Stiftung nicht an Dritte herausgegeben werden. Der Antrag ist schriftlich einzureichen.
 
-2
-
-Stiftungsaufsicht: V
-
-212.900
-
 iii. aufgaben des stiftungsrates
 Rechnungsablage
-§ 6. Der Stiftungsrat reicht der Aufsichtsbehörde jährlich innert längstens sechs Monaten nach Abschluss des Rechnungsjahres die Berichterstattung ein. Diese umfasst:
+§ 6.4) Der Stiftungsrat reicht der Aufsichtsbehörde jährlich innert
+längstens sechs Monaten nach Abschluss des Rechnungsjahres die Berichterstattung ein. Diese umfasst:
 a) die vom Stiftungsrat genehmigte Bilanz und die Betriebsrechnung
-mit den Vorjahreszahlen
-b) den Bericht der Revisionsstelle, sofern die Stiftung gemäss Urkunde über eine Revisionsstelle verfügt oder eine solche durch die
-Aufsichtsbehörde angeordnet wurde
+mit den Vorjahreszahlen und den Anhang
+b) den Bericht der Revisionsstelle
 c) den Bericht über die Tätigkeit der Stiftung
 d) allfällige weitere von der Aufsichtsbehörde einverlangte Unterlagen.
 2
@@ -112,8 +120,38 @@ kaufmännischen Buchführung (Art. 957ff. des Schweizerischen Obligationsrechts)
 3
 Die Berichterstattungsunterlagen sind im Original und rechtsgültig
 unterzeichnet einzureichen.
+4
+Die Aufsichtsbehörde kann die Stiftung von der Pflicht befreien, eine
+Revisionsstelle zu bezeichnen, wenn die Voraussetzungen nach
+Art. 83a Abs. 4 des Schweizerischen Zivilgesetzbuches erfüllt sind und
+einfache finanzielle Verhältnisse vorliegen. Diese Befreiung ist jederzeit widerrufbar.
+5
+Das Gesuch um Befreiung ist der Aufsichtsbehörde spätestens drei
+Monate vor dem Rechnungsabschluss der Stiftung einzureichen. Die
+Befreiung erfolgt mit Wirkung für das nächste Rechnungsjahr.
+6
+Ist die Stiftung von der Pflicht befreit, eine Revisionsstelle zu bezeichnen, so muss sie jährlich die gemäss § 6 Abs. 1 verlangten Unterlagen einreichen, mit Ausnahme des Berichts der Revisionsstelle. Weiter
+muss sie bestätigen, dass
+a) die Jahresrechnung vollständig ist und alle relevanten Geschäftsfälle und Sachverhalte gesetzeskonform abbildet (Vollständigkeitserklärung);
+b) die Bilanz zu Verkehrswerten erstellt ist;
+c) das Vermögen dem Zweck entsprechend verwendet worden ist
+und
+d) die Voraussetzungen für die Befreiung weiterhin gegeben sind.
+
+4)
+
+§ 6: Abs. 1 lit. a und b in der Fassung des RRB vom 11. 4. 2006 (wirksam seit 1. 5.
+2006); Abs. 4–6 beigefügt durch denselben RRB.
+
+3
+1. 5. 2006 73
+
+212.900
+
+Personen- und Familienrecht
+
 Urkundenänderungen
-§ 7. Sofern die Voraussetzungen für eine Urkundenänderung vorliegen, kann der Stiftungsrat eine Urkundenänderung beschliessen. Die
+§ 7.5) Sofern die Voraussetzungen für eine Urkundenänderung vorliegen, kann der Stiftungsrat eine Urkundenänderung beschliessen. Die
 Urkundenänderung ist der Aufsichtsbehörde mit einem entsprechenden Gesuch zur Genehmigung einzureichen.
 2
 Das Gesuch umfasst
@@ -126,24 +164,39 @@ Die Unterlagen gemäss Abs. 2 lit. a–c sind direkt der Aufsichtsbehörde einzu
 direkt dem Handelsregister einzureichen. Die Aufsichtsbehörde teilt
 dem Handelsregister die Genehmigung der Urkundenänderung mit.
 4
-Die Unterlagen können im Entwurf zur Vorprüfung bei der Aufsichtsbehörde eingereicht werden.
+Soweit eine Urkundenänderung nach Art. 86a des Schweizerischen
+Zivilgesetzbuches durch die Stifterin oder den Stifter beantragt wird
+und die übrigen gesetzlichen Voraussetzungen erfüllt sind, entfällt die
+separate Begründung und der Stiftungsratsbeschluss gemäss Abs. 2
+lit. b und c.
 5
+Die Unterlagen können im Entwurf zur Vorprüfung bei der Aufsichtsbehörde eingereicht werden.
+6
 Für Urkundenänderungen nach Art. 85 und 86 des Schweizerischen
-Zivilgesetzbuches ist der Regierungsrat zuständig. Das Verfahren richtet sich nach § 19 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch sowie nach § 7 Abs. 1 –4 hiervor. In diesen Fällen teilt der
-Regierungsrat dem Handelsregister die Genehmigung der Urkundenänderung mit.
-
+Zivilgesetzbuches ist der Regierungsrat zuständig. Das Verfahren richtet sich nach § 19 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch sowie nach Abs. 1–4 hiervor. In diesen Fällen teilt der Regierungsrat dem Handelsregister die Genehmigung der Urkundenänderung mit.
+Mitteilungspflichten
+§ 8.6) Vom Stiftungsrat erlassene Reglemente und deren allfällige Änderungen sind der Aufsichtsbehörde umgehend zur Kenntnis zu bringen. Dies gilt auch für geänderte Stiftungsurkunden.
+2
+Alle Stiftungsrätinnen und Stiftungsräte sowie die Revisionsstelle
+sind im Handelsregister einzutragen.
 3
-1. 5. 2004 67
+Änderungen von Stiftungsorganen sind, soweit sie im Handelsregister einzutragen sind, dem Handelsregister zur Eintragung zu melden.
+Diese Änderungen sind unabhängig von der Eintragungspflicht im
+Handelsregister umgehend der Aufsichtsbehörde mitzuteilen.
+
+5)
+
+§ 7: Abs. 4 und 5 in der Fassung des RRB vom 11. 4. 2006 (wirksam seit 1. 5.
+2006); Abs. 6 beigefügt durch denselben RRB.
+6)
+§ 8: Abs. 2 in der Fassung des RRB vom 11. 4. 2006 (wirksam seit 1. 5. 2006);
+Abs. 3 beigefügt durch denselben RRB.
+
+4
+
+Stiftungsaufsicht: V
 
 212.900
-
-Personen- und Familienrecht
-
-Mitteilungspflichten
-§ 8. Vom Stiftungsrat erlassene Reglemente und deren allfällige Änderungen sind der Aufsichtsbehörde umgehend zur Kenntnis zu bringen. Dies gilt auch für geänderte Stiftungsurkunden.
-2
-Änderungen von Stiftungsorganen sind, soweit sie im Handelsregister einzutragen sind, dem Handelsregister zur Eintragung zu melden. Diese Änderungen sind unabhängig von der Eintragungspflicht
-im Handelsregister umgehend der Aufsichtsbehörde mitzuteilen.
 
 iv. gebühren
 § 9. Die Aufsichtsbehörde erhebt für ihre Aufsichtstätigkeit Gebühren.
@@ -181,30 +234,34 @@ bis 50 000.– . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 50.�
 über 55 Mio. bis 65 Mio. . . . . . . . . . . . . . . . . . Fr. 3500.–
 mehr als 65 Mio. . . . . . . . . . . . . . . . . . . . . . . . . Fr. 4000.–
 
-4
-
-Stiftungsaufsicht: V
+5
+1. 5. 2006 73
 
 212.900
+
+Personen- und Familienrecht
 
 5
 
 Die Gebühren für die weitere Tätigkeit der Aufsichtsbehörde betragen:
-a) Übernahme der Aufsicht . . . . . . . . . . . . Fr. 300.–
+a) Übernahme der Aufsicht . . . . . . . . . . . Fr. 300.–
 b) Sitzverlegungen/Entlassung aus der
-Aufsicht . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 300.–
-c) Liquidationen . . . . . . . . . . . . . . . . . . . . . Fr. 500.–
-d) Fusionen . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 1000.– bis Fr. 3000.–
-e) Aufhebungen mit oder ohne formelle Liquidation . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 500.– bis Fr. 2500.–
-f) Genehmigung von Urkundenänderungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 300.– bis Fr. 500.–
-g) Reglementsprüfungen . . . . . . . . . . . . . . Fr. 80.–
-h) Abgabe eines Registerauszuges . . . . . . Fr. 50.–
-i) Anordnung von Massnahmen nach § 4 . Fr. 500.– bis Fr. 5000.–
+Aufsicht . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 300.–
+c) Liquidationen . . . . . . . . . . . . . . . . . . . . Fr. 500.–
+d) Fusionen . . . . . . . . . . . . . . . . . . . . . . . . Fr. 1000.– bis Fr. 3000.–
+e) Aufhebungen mit oder ohne formelle
+Liquidation . . . . . . . . . . . . . . . . . . . . . . Fr. 500.– bis Fr. 2500.–
+f) Genehmigung von Urkundenänderungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 300.– bis Fr. 500.–
+g) Reglementsprüfungen . . . . . . . . . . . . . Fr. 80.–
+h) Abgabe eines Registerauszuges . . . . . Fr. 50.–
+i) Anordnung von Massnahmen nach § 4 Fr. 500.– bis Fr. 5000.–
 j) Mahnung für Berichterstattung pro
-Mahnung . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.–
-k) Beratung und Begutachtung von Stiftungsangelegenheiten . . . . . . . . . . . . . . . nach Zeitaufwand
+Mahnung . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.–
+k) Beratung und Begutachtung von Stiftungsangelegenheiten . . . . . . . . . . . . . . nach Zeitaufwand
 l) Einsichtnahme ins Stiftungsverzeichnis Fr. 50.– bis Fr. 500.–
 m) Bearbeitung von Aufsichtsbeschwerden Fr. 500.– bis Fr. 2000.–
+n) Bearbeitung von Befreiungsgesuchen
+betreffend die Revisionsstelle . . . . . . . Fr. 300.– bis Fr. 1000.–7)
 Zur Zahlung der vorgeschriebenen Gebühr ist verpflichtet, wer die
 Amtshandlung veranlasst. Wer eine Amtshandlung veranlasst, kann
 zudem zur Leistung eines Kostenvorschusses angehalten werden. Bei
@@ -217,16 +274,17 @@ verdoppelt werden.
 v . schlussbestimmungen
 Änderung bisherigen Rechts
 § 10. § 38 II Ziffer 2 der Verordnung zum Einführungsgesetz zum
-Schweizerischen Zivilgesetzbuch vom 9. Dezember 19112) wird aufgehoben.
+Schweizerischen Zivilgesetzbuch vom 9. Dezember 19118) wird aufgehoben.
 Publikation, Wirksamkeit
 § 11. Diese Verordnung ist zu publizieren; sie wird am 1. Februar
-2004 wirksam.3)
+2004 wirksam.9)
 
-2)
-3)
+7)
 
+§ 9 Abs. 5 lit. n beigefügt durch RRB vom 11. 4. 2006 (wirksam seit 1. 5. 2006).
 SG 211.110.
+9)
 Publiziert am 7. 2. 2004.
+8)
 
-5
-1. 5. 2004 67
+6
