@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060401-de-pdf-a.pdf"
+version: "2006-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 18. April 2006)
+vom 20. September 1999 (Stand am 2. Mai 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -163,8 +163,8 @@ Ziff. I der V des EFD vom 14. Jan. 2004 (AS 2004 453), vom 31. März 2004 (AS 20
 des EFD vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567), vom
 28. Sept. 2005 (AS 2005 4729), vom 31. Okt. 2005 (AS 2005 4955), vom 30. Nov. 2005
 (AS 2005 5733), vom 30. Nov. 2005 (AS 2005 5731), vom 30. Dez. 2005 (AS 2006 75),
-vom 16. Jan. 2006 (AS 2006 217), vom 16. März 2006 (AS 2006 1073) sowie vom
-31. März 2006 (AS 2006 1257).
+vom 16. Jan. 2006 (AS 2006 217), vom 16. März 2006 (AS 2006 1073), vom
+31. März 2006 (AS 2006 1257) sowie vom 19. April 2006 (AS 2006 1431).
 SR 632.10 Anhang
 
 631.146.31
@@ -1767,7 +1767,11 @@ Rohzucker, fest,
 Glukose, fest, chemisch rein oder nicht
 30 29
 30 38
+1702.
+Glukosesirup
+30 48
 1904.
+
 Getreidekörner, gebrochen und
 90 90 zubereitet
 Bemerkung:
@@ -1810,11 +1814,14 @@ zu technischen Zwecken
 
 7.—
 
+als Nährstoff für Bakterien bei der Herstellung
+pharmazeutischer
+Produkte
 zur Herstellung von
 Cornflakes und
 dergleichen
 
-6.—
+1.––
 
 zur industriellen
 Weiterverarbeitung
@@ -1851,6 +1858,8 @@ Weiterverarbeitung
 Zollansatz
 Fr. je 100 kg
 brutto
+
+6.—
 
 3.—
 3.—
