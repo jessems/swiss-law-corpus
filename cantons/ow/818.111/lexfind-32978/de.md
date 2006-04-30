@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "818.111"
 title: "Ausführungsbestimmungen über die Tierseuchenkasse"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/191319/de"
+version: "2006-05-01"
+source: "https://www.lexfind.ch/tolv/191321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32978"
 format: "pdf"
 ---
@@ -80,6 +80,8 @@ Art. 3
 
 Kostentragung durch die Tierseuchenkasse
 
+1
+
 Die Tierseuchenkasse entschädigt folgende Leistungen, falls sie vom
 Kantonstierarzt oder von der Kantonstierärztin angeordnet werden:
 1.
@@ -110,8 +112,7 @@ Actinobacillose der Schweine.
 Impfungen/Behandlungen:
 Rauschbrandimpfstoff,
 Schutzimpfungen gegen Rauschbrand,
-Vorbeugende Behandlung der Schafräude (Räudebad) einschliesslich
-Medikamente.
+...6
 Verschiedenes:
 Bienenwaben samt Rahmen: je nach Beschaffenheit und Zustand 10
 bis 35 Rappen pro Quadratdezimeter. Für einzuschmelzende Waben
@@ -124,12 +125,18 @@ wird ein Verwertungserlös von 50 Prozent angerechnet.
 4.
 4.1
 
+2
+Die Tierseuchenkasse entschädigt bei der vorbeugenden Behandlung der
+Schafräude die Kosten für das Bademittel, wenn diese Vorbeugemassnahme vom Kantonstierarzt oder der Kantonstierärztin empfohlen wird und
+die Schafräude eine Tierkrankheit gemäss der Tierseuchenverordnung7
+darstellt.8
+
 Art. 4
 
 Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über die Entschädigungen und Gebühren im
-Veterinärwesen (Gebührentarif Veterinärwesen) vom 21. Dezember 19996
+Veterinärwesen (Gebührentarif Veterinärwesen) vom 21. Dezember 19999
 werden aufgehoben.
 Art. 5
 
@@ -145,12 +152,19 @@ in Kraft.
 4
 5
 6
+7
+8
+9
 
 ABl 2005, 192; geändert durch die Ausführungsbestimmungen über die
 Kennzeichnung der Hunde vom 27. September 2005, in Kraft seit 1. Januar 2006
-(ABl 2005, 1477)
+(ABl 2005, 1477), und Nachtrag vom 8. Mai 2006, in Kraft rückwirkend seit 1. Mai 2006
+(ABl 2006, 690)
 GDB 818.1
-Aufgehoben durch AB über die Kennzeichnung der Hunde
+Aufgehoben durch Art. 7 der AB über die Kennzeichnung der Hunde (GDB 818.311)
 SR 916.401
 SR 916.401
+Aufgehoben durch Nachtrag vom 8. Mai 2006
+SR 916.401
+Abs. 2 eingefügt durch Nachtrag vom 8. Mai 2006
 LB XXV, 421, und ABl 2001, 1378
