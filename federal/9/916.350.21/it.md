@@ -4,17 +4,19 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordinanza del DFE del 7 dicembre 1998 concernente l'importo degli aiuti per i latticini e le prescrizioni relative all'importazione di latte intero in polvere"
 lang: "it"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20050701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20050701-it-pdf-a.pdf"
+version: "2006-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20060501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20060501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-916.350.21
 Ordinanza del DFE
 concernente l’importo degli aiuti per i latticini e
 le prescrizioni relative all’importazione di
 latte intero in polvere1
-del 7 dicembre 1998 (Stato 28 giugno 2005)
+
+916.350.21
+
+del 7 dicembre 1998 (Stato 11 aprile 2006)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 9 e 14 dell’ordinanza del 7 dicembre 19982 sul sostegno del
@@ -195,6 +197,7 @@ Latte scremato
 – caseinati
 – Promilk®
 – Miprotein®
+– Ledor®
 Latte intero in polvere e latte condensato
 – latte intero in polvere 26 % grasso s.s., in caso
 di rinuncia all’importazione
@@ -207,10 +210,13 @@ di rinuncia all’importazione
 0.10
 0.10
 0.10
+0.10
 
 0.67
 
 Nuovo testo giusta il n. I dell’O del DFE del 10 giu. 2005 (RU 2005 2547).
+Aggiornato giusta il n. I dell’O del DFE del 1° mar. 2006, in vigore dal 1° mag. 2006
+(RU 2006 1139).
 
 3
 
