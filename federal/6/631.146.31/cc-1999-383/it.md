@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060401-it-pdf-a.pdf"
+version: "2006-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 18 aprile 2006)
+del 20 settembre 1999 (Stato 2 maggio 2006)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -162,10 +162,11 @@ del 30 nov. 2004 (RU 2004 4969), del 28 ott. 2004 (RU 2004 4563), del 20 gen. 20
 del 6 apr. 2005 (RU 2005 1827), del 29 apr. 2005 (RU 2005 2125), dal n. II dell’O del
 DFF del 21 giu. 2005 (RU 2005 2509), dai n. I delle O del DFF del 18 ago. 2005
 (RU 2005 4237), del 31 ago. 2005 (RU 2005 4567), del 28 set. 2005 (RU 2005 4729), del
-31 ott. 2005 (RU 2005 4955), del 30 nov. 2005 (RU 2005 5733) del 30 nov. 2005 (RU
-2005 5731), del 30 dic. 2005 (RU 2006 75), del 16 gen. 2006 (RU 2006 217), del 16 mar.
-2006 (RU 2006 1073) e del 31 mar. 2006 (RU 2006 1257).
-RS 632.10 allegato
+31 ott. 2005 (RU 2005 4955), del 30 nov. 2005 (RU 2005 5733) del 30 nov. 2005
+(RU 2005 5731), del 30 dic. 2005 (RU 2006 75), del 16 gen. 2006 (RU 2006 217),
+del 16 mar. 2006 (RU 2006 1073), del 31 mar. 2006 (RU 2006 1257) e del 19 apr. 2006
+(RU 2006 1431).
+RS 632.10, Allegato
 
 631.146.31
 
@@ -1821,11 +1822,54 @@ per usi tecnici
 
 631.146.31
 
-Voce di tariffa
-
 Fondamenti per la riscossione del dazio
 
+Voce di tariffa
+
 Designazione della merce
+
+Impiego
+
+1702.
+
+Sciroppo di glucosio
+
+utilizzato come sostanza
+nutritiva per i batteri
+nell’ambito della
+fabbricazione di prodotti farmaceutici
+per la fabbricazione di
+corn flakes e prodotti
+simili
+
+1.––
+
+per l’ulteriore
+lavorazione industriale
+per l’ulteriore
+lavorazione industriale
+per l’ulteriore
+lavorazione industriale
+per l’ulteriore lavorazione e condizionamento in recipienti
+ermeticamente chiusi di
+5 kg o meno, nonché
+fabbricazione
+industriale di polvere di
+pomodoro
+per la fabbricazione di
+salse pronte per il
+consumo
+per la produzione di
+minestre e salse pronte
+per la cottura o il
+consumo
+per l’ulteriore
+lavorazione industriale
+per l’ulteriore lavorazione industriale
+
+3.—
+
+30 48
 
 1904.
 
@@ -1880,50 +1924,19 @@ Polpe
 80 00
 99 11
 99 96
-
 7
 
 18
 
 RS 632.319
 
-Impiego
-
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
-per la fabbricazione di
-corn flakes e prodotti
-simili
-
 6.—
 
-per l’ulteriore
-lavorazione industriale
-per l’ulteriore
-lavorazione industriale
-per l’ulteriore
-lavorazione industriale
-per l’ulteriore lavorazione e condizionamento in recipienti
-ermeticamente chiusi di
-5 kg o meno, nonché
-fabbricazione
-industriale di polvere di
-pomodoro
-per la fabbricazione di
-salse pronte per il
-consumo
-per la produzione di
-minestre e salse pronte
-per la cottura o il
-consumo
-per l’ulteriore
-lavorazione industriale
-per l’ulteriore lavorazione industriale
-
-3.—
 3.—
 3.—
 esenti
@@ -2181,6 +2194,9 @@ fogli d’imballaggio
 per la fabbricazione di
 fibre-cemento
 
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+
 Dazio di
 favore
 Fr. / 100 kg
@@ -2200,9 +2216,6 @@ esenti
 —.03
 —.10
 3.80
-
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 
 631.146.31
 
