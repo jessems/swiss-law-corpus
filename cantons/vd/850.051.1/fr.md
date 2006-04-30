@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.051.1"
 title: "RÈGLEMENT d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise"
 lang: "fr"
-version: "2006-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e92e5db9-70fd-41f4-b77f-679da34bbb6c/html"
+version: "2006-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/59cdea79-37c2-4cc7-a4d5-14f4e0fdab2d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22130"
 format: "portal-html"
 ---
@@ -371,36 +371,15 @@ arrête
 
 # Chapitre III Institutions et établissements
 
-###### Art. 47 Subventions (Art. 63 LASV)[^30]
+###### Art. 47 …[^30]
 
-<sup>1</sup> Le soutien financier prévu à l'article 63 LASV est accordé aux institutions en tenant compte de leur situation financière et de la nature des besoins auxquels elles répondent.
+###### Art. 48 …[^31]
 
-###### Art. 48 Autorisation d'exploiter (Art. 65 LASV)[^31]
+###### Art. 49 …[^32]
 
-<sup>1</sup> La demande d'autorisation d'exploiter doit être présentée au département, conformément à ses directives sur les demandes d'autorisation d'exploiter.
+###### Art. 50 …[^33]
 
-###### Art. 49[^32]
-
-<sup>1</sup> L'autorisation d'exploiter précise notamment :
-
-- a. la durée de l'autorisation;
-- b. la capacité d'accueil maximum;
-- c. l'obligation de soumettre au département tout changement de direction;
-- d. toute modification de la capacité d'accueil et tout projet de transformation ou d'aménagement nouveau.
-
-###### Art. 50 Surveillance (Art. 66 LASV)[^33]
-
-<sup>1</sup> Le département ou l'organe de contrôle qu'il mandate vérifie que le budget soit respecté et que les directives relatives aux équipements susmentionnés soient appliquées.
-
-<sup>2</sup> Le département a accès en tout temps à la comptabilité de l'établissement.
-
-###### Art. 51[^34]
-
-<sup>1</sup> Le département s'assure de la qualité des prestations offertes aux usagers des établissements. Entrent notamment dans ces prestations :
-
-- a. la dotation, la qualification, les possibilités de formation et de perfectionnement du personnel d'encadrement;
-- b. l'accompagnement quotidien des usagers;
-- c. le service hôtelier.
+###### Art. 51 …[^34]
 
 ###### Art. 52 Frais journaliers en établissements médicaux-sociaux non reconnus d'intérêt public (Art. 68 LASV)[^35]
 
@@ -412,7 +391,7 @@ arrête
 
 <sup>4</sup> Lorsqu'un accord n'a pu être conclu avec un établissement, le département fixe un prix par journée sur la base de critères applicables aux établissements similaires.
 
-<sup>5</sup> L'article 31 de la loi d'aide aux personnes recourant à l'hébergement médico-social est réservé.
+<sup>5</sup> …
 
 # Chapitre IV Révision et répartition des charges
 
@@ -459,7 +438,7 @@ arrête
 
 # Annexes
 
-- [850.051.1.annexe](https://prestations.vd.ch/pub/blv-publication/api/actes/86dc5911-3814-4eb8-baac-e4b1a20db83c/annexes/1?dmev=01.01.2006)
+- [850.051.1.annexe](https://prestations.vd.ch/pub/blv-publication/api/actes/86dc5911-3814-4eb8-baac-e4b1a20db83c/annexes/1?dmev=01.05.2006)
 
 [^1]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
 [^2]: Historique: Modif. 9 du 25.11.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 3a, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 3c, Al. 4; entrée en vigueur au 01.01.2021; Introduction Art. 3d; entrée en vigueur au 01.01.2021; Introduction Art. 3e; entrée en vigueur au 01.01.2021; Introduction Art. 3f; entrée en vigueur au 01.01.2021; Introduction Art. 3g; entrée en vigueur au 01.01.2021; Introduction Art. 3h; entrée en vigueur au 01.01.2021)
