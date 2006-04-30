@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Verordnung des EVD vom 7. Dezember 1998 über die Höhe der Beihilfen für Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver"
 lang: "de"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20050701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20050701-de-pdf-a.pdf"
+version: "2006-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20060501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20060501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EVD
 über die Höhe der Beihilfen für Milchprodukte
 und Vorschriften für die Einfuhr von Vollmilchpulver1
-vom 7. Dezember 1998 (Stand am 28. Juni 2005)
+vom 7. Dezember 1998 (Stand am 11. April 2006)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 9 und 14 der Milchpreisstützungsverordnung vom
@@ -189,7 +189,9 @@ Magermilch
 – Kaseinaten
 – Promilk®
 – Miprotein®
+– Ledor®
 
+0.10
 0.10
 0.10
 0.10
@@ -206,7 +208,9 @@ bei Importverzicht
 0.07
 0.77
 
-Fassung gemäss Ziff. I der V des EVD vom 10. Juni 2005 (AS 2005 2547).
+Fassung gemäss Ziff. I der V des EVD vom 10. Juni 2005 (AS 2005 2547). Bereinigt
+gemäss Ziff I der V des EVD vom 1. März 2006, in Kraft seit 1. Mai 2006
+(AS 2006 1139).
 
 3
 
