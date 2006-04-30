@@ -3,102 +3,89 @@ jurisdiction: "OW"
 number: "921.115"
 title: "Ausführungsbestimmungen über den Gewässerschutz in der Landwirtschaft"
 lang: "de"
-version: "2002-03-26"
-source: "https://www.lexfind.ch/tolv/67695/de"
+version: "2006-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/921.115/versions/661/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13196"
-format: "pdf"
+format: "lexwork"
 ---
 
 921.115
-Ausführungsbestimmungen
-über den Gewässerschutz in der Landwirtschaft
-vom 26. März 20021
+
+Ausführungsbestimmungen<br>über den Gewässerschutz in der Landwirtschaft
+
+vom 26.03.2002 (Stand 01.05.2006)
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 14 Absatz 3 und 6 des Gewässerschutzgesetzes
-vom 24. Januar 19912,
-gestützt auf Artikel 1 Absatz 2 Buchstabe h der Vollziehungsverordnung zum
-eidgenössischen Gewässerschutzgesetz vom 27. Februar 19763,
+
+in Ausführung von Artikel 14 Absatz 1, 3 und 6 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991[^1],
+
+gestützt auf Artikel 2 Absatz 1 Buchstabe a der Vollziehungsverordnung zum Bundesgesetz über den Schutz der Gewässer (kantonale Gewässerschutzverordnung) vom 16. März 2006[^2], \*
+
 beschliesst:
-Art. 1
 
-Geltungsbereich und Zweck
+###### Art. 1 Geltungsbereich und Zweck
 
-1
+<sup>1</sup> Diese Ausführungsbestimmungen gelten für Betriebe mit Nutztierhaltung nach Art. 22 der Gewässerschutzverordnung[^3].
 
-Diese Ausführungsbestimmungen gelten für Betriebe mit Nutztierhaltung
-nach Art. 22 der Gewässerschutzverordnung4.
+<sup>2</sup> Sie haben den Zweck, zum Schutz der Gewässer den Nährstoffaustrag aus diesen Betrieben zu begrenzen. Dazu legen sie, in Abhängigkeit der klimatischen und pflanzenbaulichen Verhältnisse, die höchstens zulässige Nährstoffbelastung des Bodens sowie die notwendige Lagerkapazität für Gülle fest.
 
-2
+###### Art. 2 Nährstoffbelastung
 
-Sie haben den Zweck, zum Schutz der Gewässer den Nährstoffaustrag aus
-diesen Betrieben zu begrenzen. Dazu legen sie, in Abhängigkeit der klimatischen und pflanzenbaulichen Verhältnisse, die höchstens zulässige Nährstoffbelastung des Bodens sowie die notwendige Lagerkapazität für Gülle
-fest.
-Art. 2
+<sup>1</sup> Jeder Betrieb hat eine ausgeglichene Nährstoffbilanz aufzuweisen. Für die Bilanzierung gelten die Bestimmungen von Ziff. 2.1 des Anhangs zur Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung)[^4].
 
-Nährstoffbelastung
+<sup>2</sup> Weist ein Betrieb keine Nährstoffbilanz auf, so gelten die DGVE-Orientierungswerte gemäss der BLW/BUWAL-Wegleitung für den Gewässerschutz in der Landwirtschaft vom Juli 1994.
 
-1
+###### Art. 3 Lagerkapazität
 
-Jeder Betrieb hat eine ausgeglichene Nährstoffbilanz aufzuweisen. Für die
-Bilanzierung gelten die Bestimmungen von Ziff. 2.1 des Anhangs zur Verordnung über die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung)5.
+<sup>1</sup> Fällt auf einem Betrieb Gülle an, so müssen Lagereinrichtungen mit einer Lagerkapazität für mindestens die folgende Zeitdauer vorhanden sein:
 
-2
+|  | Zone | Zeitdauer |
+|---|---|---|
+| a. | Talzone | 4 Monate |
+| b. | Voralpine Hügelzone | 4 Monate |
+| c. | Bergzone 1 | 5 Monate |
+| d. | Bergzone 2 | 5 Monate |
+| e. | Bergzone 3 | 6 Monate |
+| f. | Bergzone 4 | 6 Monate |
 
-Weist ein Betrieb keine Nährstoffbilanz auf, so gelten die DGVEOrientierungswerte gemäss der BLW/BUWAL-Wegleitung für den Gewässerschutz in der Landwirtschaft vom Juli 1994.
-Art. 3
+<sup>2</sup> Die Lagereinrichtungen eines Betriebes müssen der geforderten Kapazität in folgenden Fällen nicht angepasst werden:
 
-Lagerkapazität
+|  | Soll-Lagervolumen | Fehlende Lagerkapazität |
+|---|---|---|
+| a. | bis 200 m³ | weniger als 30 m³ |
+| b. | über 200 m³ | weniger als 50 m³ |
 
-1
-
-Fällt auf einem Betrieb Gülle an, so müssen Lagereinrichtungen mit einer
-Lagerkapazität für mindestens die folgende Zeitdauer vorhanden sein:
-a. Talzone
-4 Monate
-b. Voralpine Hügelzone
-4 Monate
-c. Bergzone 1
-5 Monate
-d. Bergzone 2
-5 Monate
-e. Bergzone 3
-6 Monate
-f. Bergzone 4
-6 Monate
-
-2
-
-Die Lagereinrichtungen eines Betriebes müssen der geforderten Kapazität
-in folgenden Fällen nicht angepasst werden:
-Soll-Lagervolumen:
-Fehlende Lagerkapazität:
-3
-weniger als 30 m3,
-a. bis 200 m
-3
-weniger als 50 m3.
-b. über 200 m
 Die Lagerkapazität von drei Monaten darf in keinem Fall unterschritten werden.
 
-AB über den Gewässerschutz in der Landwirtschaft
+###### Art. 4 Inkrafttreten
 
-Art. 4
+<sup>1</sup> Diese Ausführungsbestimmungen treten sofort in Kraft.
 
-Inkrafttreten
+**Informationen zum Erlass**
 
-Diese Ausführungsbestimmungen treten sofort in Kraft.
+Ursprüngliche Fundstelle: OGS 2002, 7
 
-1
-2
-3
-4
-5
+geändert durch
 
-ABl 2002, 402
-SR 814.20
-GDB 783.11
-SR 814.201
-SR 910.13
+- Nachtrag vom 8. Mai 2006, in Kraft rückwirkend seit 1. Mai 2006 (OGS 2006, 41)
 
-921.115
+OGS 2002, 7
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.03.2002 | 26.03.2002 | Erlass | Erstfassung | OGS 2002, 7 |
+| 08.05.2006 | 01.05.2006 | Ingress | geändert | OGS 2006, 41 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.03.2002 | 26.03.2002 | Erstfassung | OGS 2002, 7 |
+| Ingress | 08.05.2006 | 01.05.2006 | geändert | OGS 2006, 41 |
+
+[^1]: SR 814.20
+[^2]: GDB 783.11
+[^3]: SR 814.201
+[^4]: SR 910.13
