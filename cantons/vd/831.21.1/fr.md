@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.21.1"
 title: "ARRÊTÉ concernant l'application de la loi du 29 novembre 1965 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/118356/fr"
+version: "2006-05-01"
+source: "https://www.lexfind.ch/tolv/118363/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21494"
 format: "pdf"
 ---
@@ -14,12 +14,13 @@ ARRÊTÉ
 concernant l'application de la loi du 29 novembre 1965
 sur les prestations complémentaires à l'assurancevieillesse, survivants et invalidité
 (ALVPC)
-du 24 mars 1971 (état: 01.01.2005)
+du 24 mars 1971 (état: 01.05.2006)
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi fédérale du 19 mars 1965 (LFPC) A et la loi cantonale du 29 novembre
-1965 (LVPC) sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité B
+vu la loi fédérale du 19 mars 1965 (LFPC) et la loi cantonale du 29 novembre 1965
+(LVPC) sur les prestations complémentaires à l'assurance-vieillesse, survivants et
+invalidité B
 vu le préavis du Département de la prévoyance sociale et des assurances C
 arrête
 
@@ -233,7 +234,7 @@ Pour les personnes qui doivent subvenir à des frais de séjour dans des établi
 30'900.-, soit le 175% du montant destiné à la couverture des besoins vitaux des
 personnes seules, conformément à l'article 3a, alinéa 3, LFPC.
 
-Art. 7quater 3, 4, 5, 6, 7, 12, 18, 19, 20
+Art. 7quater 3, 4, 5, 6, 7, 12, 18, 19, 20, 24
 1
 
 Le produit de la fortune mobilière et immobilière ainsi qu'une part de la fortune
@@ -252,19 +253,24 @@ Lorsque le requérant de prestations complémentaires ou une autre personne comp
 -
 
 si cet immeuble sert d'habitation à l'une de ces personnes au moins, seule
-la valeur de l'immeuble supérieure à Fr. 75'000.-- entre en considération
+la valeur de l'immeuble supérieure à Fr. 75'000.- entre en considération
 au titre de la fortune;
 
 AVS/AI : prestations complémentaires
 
 -
 
+-
+
 831.21.1
 
 si cet immeuble ne sert pas d'habitation à l'une de ces personnes au moins,
-la valeur vénale de l'immeuble est prise en considération; les immeubles
-situés dans un autre canton sont pris en considération conformément à la
-réglementation de ce canton.
+la valeur vénale de l'immeuble est prise en considération. Cette valeur est
+estimée par le Service des assurances sociales et de l'hébergement du Département de la santé et de l'action sociale. En présence d'immeubles
+agricoles, l'estimation des biens-fonds s'opère sur la base de la valeur vénale ou de la valeur de rendement, dans la mesure où celle-ci est applicable en vertu des dispositions du droit foncier rural et du droit successoral
+paysan; dans les deux situations, le service précité requiert l'avis d'une
+institution compétente;
+les immeubles situés dans un autre canton sont pris en considération conformément à la réglementation de ce canton.
 
 Art. 7quinquies 7, 9, 10, 14, 18, 21
 1
@@ -284,6 +290,7 @@ bénéficier de ces déductions pour un an au maximum.
 
 Art. 7sexties Montant affecté aux dépenses personnelles 7, 8, 9, 12
 1
+
 Conformément à l'article 2b, alinéa 2, de la loi A, un montant mensuel de 240
 francs pour les personnes seules et de 480 francs pour les couples est à prendre en
 compte dans le calcul du revenu des bénéficiaires séjournant dans un établissement, afin de leur permettre de faire face à leurs dépenses personnelles.
@@ -302,20 +309,19 @@ Les versements de la Caisse concernant les frais de maladie et de moyens auxilia
 Le montant des frais de maladie et de moyens auxiliaires pris en considération
 pendant un exercice annuel est calculé en tenant compte de la date à laquelle les
 soins médicaux ou les moyens auxiliaires ont été facturés.
+
+831.21.1
 Art. 9
 
-1
+A. d'applic. LPC-AVS/AI
 
 Remboursement des frais de maladie 1, 2, 18
+
+1
 
 La Caisse rembourse à l'ayant droit, jusqu'à concurrence de la quotité disponible,
 le montant des frais de maladie et de moyens auxiliaires qui doivent être pris en
 considération au sens de l'article 3d, LFPC A. L'article 15 est réservé.
-
-831.21.1
-
-A. d'applic. LPC-AVS/AI
-
 Art. 10 1
 
 ...
@@ -337,9 +343,10 @@ Moyens auxiliaires 1
 La Caisse peut conclure des conventions avec les ayants droit, ainsi qu'avec tout
 établissement ou service officiel ou privé compétent, pour la reprise et la réutilisation de moyens auxiliaires au sens des directives de l'Office fédéral des assurances
 sociales, lorsque le bénéficiaire n'en a plus besoin ou est décédé.
+Art. 14
+
 Arrondi 18
 
-Art. 14
 1
 
 Le versement de la Caisse effectué en paiement de factures de frais de maladie ou
@@ -351,7 +358,6 @@ Frais de maladie qui ne sont pas pris en considération par une
 assurance
 
 1
-
 La Caisse ne prend en considération les factures de frais de maladie et de moyens
 auxiliaires concernant un ayant droit qui bénéficie d'une assurance en cas de maladie ou d'accident que si la société d'assurance lui fournit une déclaration écrite
 exposant le motif pour lequel il ne lui incombe pas, en tout ou partie, de payer ces
@@ -360,39 +366,25 @@ recours.
 
 Chapitre IIA
 Art. 15bis
+1
 
 Frais journaliers en établissement
 
-Frais pris en compte 7, 13
-
-1
+Frais pris en compte 7, 13, 24
 
 En conformité aux articles 2a et 2b de la loi A, les frais journaliers de séjour pris
-en considération sont fixés ci-après, ils ne comprennent pas les prestations à charge
-de l'assurance-maladie.
-1.
-2.
-
-Pour les établissements partie à la Convention vaudoise d'hospitalisation,
-les prix par journée sont fixés par ladite convention ou, à défaut, par le
-tarif cantonal au sens de la législation fédérale sur l'assurance-maladie B.
-Pour les autres établissements, les prix par journée sont fixés d'un commun accord avec le Département de la prévoyance sociale et des assurances (ci-après: le département) C, par l'intermédiaire de ses services
-compétents, en application des législations en matière d'aide aux person-
+en considération sont fixés en application des législations relatives à l'aide aux personnes recourant à l'action médico-sociale B, à l'action sociale vaudoise C, aux mesures d'aide et d'intégration pour personnes handicapées D ainsi qu'à la protection
+des mineurs E.
 
 AVS/AI : prestations complémentaires
 
 831.21.1
 
-nes recourant à l'hébergement médico-social D, de financement des institutions et organismes pour personnes handicapées adultes E, de
-prévoyance et d'aide sociales F ainsi que de protection de la jeunesse G.
-3.
-
-Lorsqu'aucun accord n'a pu être conclu, le département fixe un prix par
-journée sur la base de critères applicables aux établissements similaires.
-
 2
 
-Les prix journaliers fixés conformément aux chiffres 1 à 3 ci-dessus, sont communiqués à la Caisse par les services compétents du département.
+Les prix journaliers fixés conformément à l'alinéa précédent sont communiqués à
+la Caisse par les services compétents des Départements de la santé et de l'action
+sociale et de la formation et de la jeunesse.
 Art. 15ter
 
 Décompte complémentaire des ayants droit 7
@@ -402,18 +394,22 @@ Décompte complémentaire des ayants droit 7
 Pour tenir compte de situations particulières (entrée ou sortie d'un établissement
 en cours de mois, changement de statut de l'ayant droit, etc.), la Caisse peut établir
 un décompte complémentaire pour le mois en cause.
-Art. 15quater Obligation de renseigner 7
+Art. 15quater Obligation de renseigner 7, 24
 
 1
 
-En conformité à l'article 2c de la loi A, dans les délais fixés par les services compétents du département, les établissements fournissent, sur des formules adéquates, toutes les informations utiles à l'élaboration de leur budget et à la justification
-des prix par journée. Ils fournissent notamment les comptes d'exploitation (plan
-comptable VESKA pour les établissements médico-sociaux), de pertes et profits et
-de bilan, ainsi que les données statistiques relatives à l'exploitation.
+En conformité à l'article 2c de la loi A, dans les délais fixés par les services compétents, les établissements fournissent, sur des formules adéquates, toutes les informations utiles à l'élaboration de leur budget et à la justification des prix par
+journée. Ils fournissement notamment les comptes d'exploitation, de pertes et profits et de bilan, ainsi que les données statistiques relatives à l'exploitation.
 2
-
 Sur demande des services compétents, les établissements fournissent tous renseignements et pièces permettant de vérifier l'affectation conforme des prestations
 complémentaires allouées à titre de frais de séjour et de dépenses personnelles.
+3
+
+En matière de contrôle et de surveillance des établissements médico-sociaux, des
+divisions pour malades chroniques des hôpitaux et des centres de traitement et de
+réadaptation ainsi que des homes non médicalisés, sont applicables les normes de
+contrôle et de surveillance fixées par la législation d'aide aux personnes recourant
+à l'action médico-sociale B.
 
 Chapitre IIB
 
