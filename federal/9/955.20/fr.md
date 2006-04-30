@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/381"
 title: "Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 20 août 2002 sur l'activité d'intermédiaire financier exercée à titre professionnel au sens de la loi sur le blanchiment d'argent (OAIF-FINMA)"
 short: "OAIF-FINMA"
 lang: "fr"
-version: "2002-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/381/20020915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-381-20020915-fr-pdf-a.pdf"
+version: "2006-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/381/20060501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-381-20060501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de l’Autorité de contrôle en matière de lutte contre le blanchiment
 d’argent concernant l’activité d’intermédiaire financier dans le secteur
 non bancaire exercée à titre professionnel
 (OAP-LBA)
-du 20 août 2002 (Etat le 27 août 2002)
+du 20 août 2002 (Etat le 25 avril 2006)
 
 L’Autorité de contrôle en matière de lutte contre le blanchiment d’argent
 (autorité de contrôle),
@@ -75,13 +75,15 @@ RS 220
 
 955.20
 
-e.
+Blanchiment d'argent
 
-Blanchiment d’argent
+e.3 personnes proches: les parents et alliés en ligne directe, les parents en ligne
+collatérale jusqu’au troisième degré, les conjoints (même divorcés), les partenaires enregistrés, les cohéritiers jusqu’à la clôture du partage successoral
+et les appelés et substituts du légataire au sens de l’art. 488 du code civil4;
+f.5
 
-personnes proches: parents en ligne directe; conjoints; cohéritiers jusqu'à la
-clôture du partage successoral; appelés et substituts du légataire au sens de
-l'art. 488 du code civil3.
+produit des opérations de crédit: toutes les entrées de fonds liées aux opérations de crédit après déduction des montants destinés au remboursement du
+crédit.
 
 Section 2
 
@@ -121,7 +123,14 @@ Transactions
 des transactions dont le volume total dépasse deux millions de francs durant une
 année civile.
 2 Dans les cas de relations d’affaires durables, les transactions suivantes ne sont pas
+
 prises en compte:
+
+3
+4
+5
+
+2
 
 a.
 
@@ -130,6 +139,17 @@ l’entrée de valeurs patrimoniales;
 b.
 
 les réinvestissements à l’intérieur du même dépôt.
+
+Nouvelle teneur selon le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, en vigueur
+depuis le 1er mai 2006 (RO 2006 1359).
+RS 210
+Introduite par le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, en vigueur depuis
+le 1er mai 2006 (RO 2006 1359).
+
+Activité d'intermédiaire financier dans le secteur non bancaire exercée
+à titre professionnel
+
+955.20
 
 3 Pour les contrats bilatéraux, seule la contre-prestation fournie par le cocontractant
 
@@ -141,31 +161,28 @@ Activité de change à titre accessoire
 Quiconque exerce une activité de change à titre accessoire à côté d’une activité principale en-dehors du secteur financier agit toujours à titre professionnel lorsqu’il
 effectue ou est disposé à effectuer une ou plusieurs opérations de change liées entre
 elles pour un montant supérieur à 5000 francs.
-3
-
-2
-
-RS 210
-
-Activité d'intermédiaire financier dans le secteur non bancaire exercée
-à titre professionnel
-
-Art. 9
-
-955.20
-
-Distributeurs et représentants de fonds de placement
-
-Les distributeurs et représentants de fonds de placement au sens de l’art. 2, al. 3,
-let. d, LBA agissent à titre professionnel lorsqu’ils doivent obtenir une autorisation
-selon la loi fédérale du 18 mars 1994 sur les fonds de placement4.
+Art. 96
 Art. 10
 
 Activités pour des personnes proches
 
 Les activités assujetties exercées pour des personnes proches ne sont prises en
-compte lorsqu'il s'agit de déterminer si l'activité est exercée à titre professionnel que
-si un produit répondant au critère de l'art. 4, al. 1, est réalisé de la sorte.
+compte lorsqu’il s’agit de déterminer si l’activité est exercée à titre professionnel
+que si un produit répondant au critère de l’art. 4, al. 1, est réalisé de la sorte.
+Art. 10a7
+
+Opérations de crédit
+
+Les opérations de crédit au sens de l’art. 2, al. 3, let. a, LBA ne sont effectuées à titre
+professionnel que si:
+a.
+
+le produit réalisé est supérieur à 250 000 francs durant une année civile;
+
+b.
+
+le volume des crédits octroyés dépasse cinq millions de francs à un moment
+donné.
 
 Section 3
 
@@ -175,9 +192,9 @@ Art. 11
 
 Passage à une activité d’intermédiaire financier à titre professionnel
 
-1 Quiconque passe d’une activité d’intermédiaire financier à titre non professionnel
+1 Quiconque passe d’une activité d’intermédiaire financier à titre non professionnel à
 
-à une activité à titre professionnel selon la section 2 doit:
+une activité à titre professionnel selon la section 2 doit:
 a.
 
 respecter immédiatement les obligations de diligence selon le chap. 2 LBA;
@@ -187,11 +204,24 @@ b.
 dans un délai de deux mois, avoir obtenu l’affiliation à un organisme d’autorégulation ou avoir déposé une demande d’autorisation d’exercer l’activité
 auprès de l’autorité de contrôle.
 
-2 Tant
+2 Tant qu’ils ne sont pas affiliés à un organisme d’autorégulation ou que l’auto-
 
-qu’ils ne sont pas affiliés à un organisme d’autorégulation ou que
-l’autorisation n’a pas été octroyée par l’autorité de contrôle, les intermédiaires
-financiers au sens de l’al. 1 ont l’interdiction:
+risation n’a pas été octroyée par l’autorité de contrôle, les intermédiaires financiers
+au sens de l’al. 1 ont l’interdiction:
+6
+7
+
+Abrogé par le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, avec effet au
+1er mai 2006 (RO 2006 1359).
+Introduit par le ch. I de l’O de l’autorité de contrôle du 21 mars 2006, en vigueur depuis
+le 1er mai 2006 (RO 2006 1359).
+
+3
+
+955.20
+
+Blanchiment d'argent
+
 a.
 
 d’établir de nouvelles relations d’affaires assujetties;
@@ -208,13 +238,3 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 15 septembre 2002.
 
 4
-
-RS 951.31
-
-3
-
-955.20
-
-4
-
-Blanchiment d’argent
