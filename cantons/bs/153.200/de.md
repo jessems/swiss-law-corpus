@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BS"
 number: "153.200"
-title: "Verordnung betreffend Regierungs- und Verwaltungstätigkeit in ausserordentlichen Lagen"
+title: "Verordnung über die Sicherstellung der Regierungs- und Verwaltungstätigkeit in besonderen und ausserordentlichen Lagen"
 lang: "de"
-version: "1999-03-14"
-source: "https://www.lexfind.ch/tolv/9967/de"
+version: "2006-05-01"
+source: "https://www.lexfind.ch/tolv/9970/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2755"
 format: "pdf"
 ---
@@ -13,78 +13,99 @@ Ausserordentliche Lagen: V
 
 153.200
 
-Verordnung betreffend Regierungs- und Verwaltungstätigkeit
-in ausserordentlichen Lagen1)
-Vom 29. März 1989
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 3, 34
-und 56 des Organisationsgesetzes vom 22. April 19762), die §§ 1, 13 und
-15 des Beamtengesetzes vom 25. April 19683) sowie den § 3 des Polizeigesetzes vom 13. November 19964), beschliesst:5)
-
-1. zweck
-
+Verordnung über die Sicherstellung der Regierungs- und
+Verwaltungstätigkeit in besonderen und ausserordentlichen
+Lagen
+Vom 27. Juni 2006
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf §§ 3 und 34
+des Gesetzes betreffend die Organisation des Regierungsrates und der
+Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom
+22. April 19761), § 12 des Personalgesetzes vom 17. November 19992)
+und § 3 des Gesetzes betreffend die Kantonspolizei des Kantons BaselStadt (Polizeigesetz, PolG) vom 13. November 19963), beschliesst:
 Zweck
-§ 1. Diese Verordnung bezweckt die Sicherstellung der Regierungsund Verwaltungstätigkeit sowie die Führung ausserordentlicher Lagen
-insbesondere bei Katastrophen, bei welchen mit hoher sachlicher und
-zeitlicher Dringlichkeit ein koordinierter Einsatz der Mittel des Kantons erforderlich ist.
-
-2. zuständigkeiten
-
-Kantonaler Führungsstab
-§ 2. Zur Vorbereitung der Beschlüsse des Regierungsrates in ausserordentlichen Lagen sowie zu deren Vollzug wirkt ein Kantonaler Führungsstab als Stabs- und Führungsorgan des Regierungsrates.
-Katastrophenorganisation
-§ 3. Für die Bewältigung von Katastrophenlagen und aussergewöhnlichen Unglücksfällen wirkt eine Katastrophenorganisation. Diese ist
-Teil des Kantonalen Führungsstabes.
-Beauftragter für Gesamtverteidigung
-§ 4. Soweit diese Verordnung keine andere Zuständigkeit vorsieht,
-wird der Chef der Militärverwaltung mit der Gesamtplanung aller
-Massnahmen auf dem Gebiet der Gesamtverteidigung beauftragt. Er
-übt die Funktion eines «Beauftragten für Gesamtverteidigung» aus.
-
+§ 1. Diese Verordnung regelt die Regierungs- und Verwaltungstätigkeit und die Führung in besonderen und ausserordentlichen Lagen, die
+für deren Sicherstellung notwendigen Vorbereitungen sowie deren
+Rückführung in die normale Lage.
+Kantonale Krisenorganisation Basel-Stadt
+§ 2. Die Kantonale Krisenorganisation Basel-Stadt ist das Stabs- und
+Führungsorgan des Regierungsrates für besondere und ausserordentliche Lagen.
+2
+Ist der Regierungsrat nicht mehr in der Lage, die Regierungstätigkeit
+ordentlich auszuüben, so fasst die Krisenorganisation die zwingend
+notwendigen Beschlüsse und erteilt die zwingend notwendigen Anordnungen.
+Organisation der Kantonalen Krisenorganisation Basel-Stadt
+§ 3. Die Kantonale Krisenorganisation Basel-Stadt untersteht dem
+Regierungsrat.
+2
+In besonderen und ausserordentlichen Lagen entscheidet anstelle
+des Regierungsrates die Vorsteherin oder der Vorsteher des Sicherheitsdepartementes über dringliche und unaufschiebbare Massnahmen.
+3
+Die Krisenorganisation Basel-Stadt wird von der Gesamtverantwortlichen oder vom Gesamtverantwortlichen geleitet und besteht aus
+– dem Kantonalen Krisenstab,
+– einer oder mehreren Schadenplatzorganisationen und
+– einer oder mehreren Sammelplatzorganisationen.
+Die Gesamtverantwortliche oder der Gesamtverantwortliche stellt den
+Kontakt zur Departementsvorsteherin oder zum Departementsvorsteher des Sicherheitsdepartementes sicher und informiert diese oder diesen zeitgerecht über die angeordneten Massnahmen.
 1)
 
-Meldestelle für ausserordentliche Ereignisse gemäss Art. 10 des BG über den
-Umweltschutz vom 7. 10. 1983 ist die Einsatzzentrale der Kantonspolizei (RRB
-vom 29. 3. 1989, KtBl 1989 I 428).
-2)
 SG 153.100.
-3)
 SG 162.100.
-4)
+3)
 SG 510.100.
-5)
-Ingress und § 7 in der Fassung des RRB vom 9. 3. 1999 (wirksam seit 14. 3.
-1999).
+2)
 
 1
-1. 5. 1999
-
-52
+1. 5. 2006 73
 
 153.200
 
 Regierung und Verwaltung
 
-3. aufgaben
+4
 
-Kantonaler Führungsstab
-§ 5. Der Kantonale Führungsstab
-– berät im Sinne der Vorsorge den Regierungsrat in Fragen der Bewältigung ausserordentlicher Lagen und trifft dafür – soweit nicht fachlich abgegrenzte andere Zuständigkeiten gegeben sind – die organisatorischen Vorbereitungen;
-– berät im Einsatzfall den Regierungsrat bei allen Problemen, die sich
-aus der ausserordentlichen Lage ergeben;
-– bereitet lage- und zeitgerecht die Beschlüsse des Regierungsrates
-vor und sorgt für deren Durchführung;
-– trifft im Sinne des Regierungsrates die unaufschiebbaren Massnahmen;
-– koordiniert im Einsatzfall die Anstrengungen der Gesamtverteidigung im Kanton, die nachbarliche Hilfeleistung sowie die Zusammenarbeit mit den Bundesbehörden und der Armee.
-Katastrophenorganisation
-§ 6. Der Einsatzleiter Katastrophenorganisation hat mit seinem Stab
-die Aufgabe, Vorbereitungen zu treffen für die Bewältigung von Lagen,
-bei welchen mit hoher sachlicher und zeitlicher Dringlichkeit ein koordinierter Einsatz aller notwendigen und verfügbaren Mittel erforderlich ist.
+In besonderen und ausserordentlichen Lagen amtet die Gesamtverantwortliche oder der Gesamtverantwortliche als Gesamteinsatzleiterin oder Gesamteinsatzleiter.
+5
+Die im Anhang wiedergegebenen Organigramme der «Kantonalen
+Krisenorganisation Basel-Stadt», «Kantonaler Krisenstab BaselStadt», «Schadenplatzorganisation» und «Sammelplatzorganisation»
+bilden integrierende Bestandteile dieser Verordnung.
+Organisation des Kantonalen Krisenstabes
+§ 4. Der Kantonale Krisenstab wird von einer Stabschefin oder
+einem Stabschef geleitet und besteht aus
+– dem Kernstab,
+– den Fachbereichen mit ihren zugehörigen Diensten und
+– der Anlagenbetriebsorganisation.
 2
-Dem Katastrophenstab obliegen im Ereignisfall die entsprechenden
-Führungsmassnahmen zur Vermeidung und Begrenzung von Schäden
-sowie zur Schadensbehebung. Die Schadenplatzorganisation ist für
-Rettung und Bergung von Menschen sowie für Schadensbegrenzung an
-Sachwerten zuständig, die Sammelplatzorganisation für die Bereitstellung der Infrastruktur zur Betreuung der Betroffenen.
+Der Krisenstab setzt sich aus folgenden Fachbereichen und Diensten
+zusammen:
+a) Fachbereich Rettung:
+– Feuerwehr
+– Rettungssanität
+– Zivilschutz
+– Kulturgüterschutz
+b) Fachbereich Gesundheit:
+– Versorgung
+– Betreuung
+– Veterinär
+c) Fachbereich Sicherheit:
+– Polizei
+– Ermittlung
+d) Fachbereich ABC:
+– Ereignisdienst
+– Expertinnen und Experten
+– Analytik
+e) Fachbereich Technik:
+– Werke
+– Bau
+– Schifffahrt
+– Gewässer
+– Abwasser
+f) Fachbereich Führungsunterstützung
+– Übermittlung
+– Lage (Nachrichtendienst)
+– Informatik
+– Koordination externe Hilfe
+– Einsatzzentrale (Polizei)
+– Recht
 
 2
 
@@ -92,93 +113,86 @@ Ausserordentliche Lagen: V
 
 153.200
 
-4. organisation
-
-Kantonaler Führungsstab
-§ 7.6) Der von einer Stabschefin bzw. einem Stabschef geleitete Kantonale Führungsstab setzt sich aus folgenden Sektionen und Diensten
-zusammen:
-Sektionen:
-Dienste:
-– Sanität,
-– Nachrichtendienst,
-– Atom-/Chemie-Schutz,
-– Übermittlungsdienst,
-– Technik,
-– Informationsdienst,
-– Landesversorgung,
-– Rechtsdienst,
-– Zivilschutz,
-– Kulturgüterschutz,
-– Polizei,
-– Flüchtlinge,
-– Feuerwehr.
-– Koordinierte Seelsorge,
-– Informatik,
-– Koordination externer Hilfe,
-– Kanzlei.
-2
-Der Anlagebetriebszug ist Teil der Zivilschutzorganisation.
-Katastrophenorganisation
-§ 8. Die vom Einsatzleiter geführte Katastrophenorganisation besteht aus dem Katastrophenstab, den Schadenplatz- und Sammelplatzorganisationen sowie den zur Bewältigung der ausserordentlichen
-Lage benötigten Diensten der kantonalen Verwaltung und des Zivilschutzes.
-2
-Die Katastrophenorganisation untersteht dem Vorsteher des Polizeiund Militärdepartementes.
+g) Logistik
+– Transport
+– Material
+– Verpflegung
+– Finanzen
+– Landesversorgung
+– Anlagenbetrieb
+– Kanzlei
 3
-Einsatzleiter der Katastrophenorganisation ist der Polizeikommandant oder – gemäss Beschluss des Regierungsrates – nach einem Teiloder Gesamtaufgebot des Zivilschutzes der Ortschef. Ihm unterstehen
-der Katastrophenstab, ein oder mehrere Schadenplatzkommandanten
-sowie ein oder mehrere Sammelplatzkommandanten. Dem oder den
-Schadenplatzkommandanten sind die Einsatzkräfte, dem oder den
-Sammelplatzkommandanten die für die Infrastruktur notwendigen
-Kräfte unterstellt.
-Organisationspläne
-§ 9. Die Organisationspläne «Kantonaler Führungsstab Basel-Stadt»
-und «Katastrophenorganisation des Kantons Basel-Stadt» bilden einen
-integrierenden Bestandteil dieser Verordnung7).
-
-6)
-7)
-
-§ 7: Siehe Fussnote 5.
-Organisationspläne: Siehe Anhang.
+Der Informations- und Mediendienst ist der Stabschefin oder dem
+Stabschef direkt zugeordnet.
+4
+Für den Betrieb des geschützten Standortes stellt der Zivilschutz der
+Krisenorganisation einen Übermittlungs-, einen Nachrichten- und
+einen Anlagebetriebszug zur Verfügung.
+5
+Falls es sich als notwendig erweist, stellen die kantonale Verwaltung
+und der Zivilschutz weiteres Personal zur Verfügung.
+Organisation der Schadenplätze
+§ 5. Die Schadenplatzorganisation ist für die Rettung und Bergung
+von Menschen sowie für die Schadenbegrenzung an Sachwerten zuständig.
+2
+Sie wird von einer Schadenplatzkommandantin oder einem Schadenplatzkommandanten geleitet.
+3
+Der Schadenplatzorganisation gehören in der Regel folgende
+Dienste aus den Fachbereichen an:
+a) Polizei
+b) Feuerwehr
+c) Rettungssanität
+d) Zivilschutz
+e) Ermittlung
+f) Logistik
+g) Technik
+h) Ereignisdienst (ABC)
+i) Lage (Nachrichtendienst)
+j) Information / Medien
+Organisation der Sammelplätze
+§ 6. Die Sammelplatzorganisation ist für die Betreuung und Registrierung der unverletzten Betroffenen zuständig.
+2
+Sie wird von einer Sammelplatzkommandantin oder einem Sammelplatzkommandanten geleitet.
+3
+Der Sammelplatzorganisation gehören in der Regel folgende
+Dienste aus den Fachbereichen an:
+a) Betreuung
+b) Ermittlung
+c) Zivilschutz
+d) Koordinierte Seelsorge
 
 3
-1. 5. 1999
-
-52
+1. 5. 2006 73
 
 153.200
 
 Regierung und Verwaltung
 
-Pflichtenhefte
-§ 10. Für den Beauftragten für Gesamtverteidigung, den Stabschef,
-den Einsatzleiter Katastrophenorganisation, die Chefs der Sektionen,
-die Dienstchefs sowie deren Stellvertreter erlässt der Regierungsrat
-Pflichtenhefte.
-
-5. personelles
-
-Verpflichtung zur Mitarbeit im Kantonalen Führungsstab
-§ 11. Die kantonalen Beamten und Angestellten sind zur Übernahme einer Funktion im Rahmen des Kantonalen Führungsstabes
-und der Katastrophenorganisation verpflichtet.
-Ernennungen
-§ 12. Der Regierungsrat ernennt den Stabschef, seinen Stellvertreter,
-sowie auf Vorschlag des Stabschefs die Chefs der Sektionen sowie die
-Dienstschefs. Alle übrigen Angehörigen des Kantonalen Führungsstabes werden im Einvernehmen mit dem zuständigen Departementsvorsteher auf Vorschlag der Chefs der Sektionen bzw. Dienstchefs durch
-den Stabschef ernannt, diejenigen des Katastrophenstabes werden
-durch den Einsatzleiter bestimmt. Dieser bestimmt auch die Schadenplatz- und Sammelplatzkommandanten.
+Aufräumungs- und Wiederaufbauorganisation
+§ 7. Die Aufräumungs- und Wiederaufbau-Organisation ist ein
+Stabsorgan des Regierungsrates für die Rückführung besonderer und
+ausserordentlicher Lagen in die normale Lage. Sie beantragt dem Regierungsrat die notwendigen Vorbereitungsmassnahmen.
 2
-Die Mitglieder des Kantonalen Führungsstabes werden auf eine
-Amtsdauer von vier Jahren gewählt. Die Wahl erfolgt gleichzeitig mit
-den regierungsrätlichen Kommissionen.
-Freistellung
-§ 13. Die Mitglieder des Kantonalen Führungsstabes sowie der Katastrophenorganisation sind im Rahmen ihrer Funktion für Vorbereitung, Ausbildung, Übungen, Einsatz und Auswertungen freizustellen.
-Personal für die Stabsdienste
-§ 14. Das Personal für die Stabsdienste rekrutiert sich aus der Kantonalen Verwaltung oder wird vom Amt für Zivilschutz aus der Zahl der
-Schutzdienstpflichtigen gestellt.
-Nichtbeamtete Mitglieder des Kantonalen Führungsstabes
-§ 15. Mitgliedern, die weder Beamte noch Angestellte des Kantons
-sind, werden Kommissionsentschädigungen ausgerichtet. Im Einsatzfall haben sie Rechte und Pflichten eines Schutzdienstpflichtigen.
+Die Aufräumungs- und Wiederaufbau-Organisation und die Krisenorganisation arbeiten miteinander zusammen und stimmen ihre Tätigkeiten aufeinander ab.
+Aufgaben der Kantonalen Krisenorganisation Basel-Stadt
+§ 8. Die Krisenorganisation Basel-Stadt hat unter der Führung der
+Gesamtverantwortlichen oder des Gesamtverantwortlichen folgende
+Aufgaben:
+a) Beratung des Regierungsrates in der Vorsorge und Bewältigung
+von besonderen und ausserordentlichen Lagen und trifft die dazu
+nötigen Vorbereitungen.
+b) Bereitet lage- und zeitgerecht Entwürfe zu Beschlüssen dem Regierungsrat vor und sorgt, wenn der Regierungsrat sie genehmigt
+hat, dafür, dass sie umgesetzt werden.
+c) Trifft die Vorbereitungen für die Bewältigung von besonderen und
+ausserordentlichen Lagen, bei welchen mit hoher sachlicher und
+zeitlicher Dringlichkeit ein koordinierter Einsatz aller notwendigen und verfügbaren Mittel erforderlich ist.
+d) Trifft im Einsatzfall im Rahmen der §§ 2 und 3 die erforderlichen
+Führungsmassnahmen zur Vermeidung und Begrenzung von
+Schäden sowie zur Schadensbehebung.
+e) Koordiniert im Einsatzfall die nachbarliche Hilfeleistung sowie
+die Zusammenarbeit interkantonal, international, mit den Bundesbehörden und der Armee.
+f) Leistet die notwendige Unterstützung für die «Aufräum- und Wiederaufbau-Phase» in der besonderen und ausserordentlichen Lage
+und arbeitet mit der Aufräumungs- und Wiederaufbau-Organisation zusammen.
 
 4
 
@@ -186,134 +200,289 @@ Ausserordentliche Lagen: V
 
 153.200
 
-6. aufgebote
-
-Aufbieten des Kantonalen Führungsstabes
-§ 16. Der Regierungsrat ordnet den Einsatz des Kantonalen Führungsstabes an.
+Aufgebot der Kantonalen Krisenorganisation Basel-Stadt
+§ 9. Befugt, die Kantonale Krisenorganisation Basel-Stadt aufzubieten, sind
+a) der Regierungsrat,
+b) die Vorsteherin oder der Vorsteher des Sicherheitsdepartementes,
+c) die Gesamtverantwortliche oder der Gesamtverantwortliche der
+Krisenorganisation Basel-Stadt,
+d) die Stellvertreterin oder der Stellvertreter der Gesamtverantwortlichen oder des Gesamtverantwortlichen,
+e) die Stabschefin oder der Stabschef des Krisenstabes,
+f) die Stellvertreterin oder der Stellvertreter der Stabschefin oder
+des Stabschefs.
 2
-Ein Mitglied des Regierungsrates, der Stabschef oder sein Stellvertreter können den Kantonalen Führungsstab aufbieten, wenn der Regierungsrat als Gesamtbehörde nicht handlungsfähig ist. Der Regierungsrat hat bei nächster Gelegenheit über das Aufgebot Beschluss zu
-fassen.
-Aufbieten des Katastrophenstabes
-§ 17. Der Katastrophenstab wird aufgeboten, wenn Ereignisse eintreten oder drohen, welche unverzügliche Entscheidungen und eine interdepartementale Koordination der Massnahmen erfordern. Das unverzügliche Aufgebot des Katastrophenstabes wird durch Katastrophenalarm ausgelöst.
-2
-Zur Auslösung des Katastrophenalarmes sind der Vorsteher des Polizei- und Militärdepartementes sowie die Polizei- und Berufsfeuerwehroffiziere befugt.
+Wenn Ereignisse eintreten oder drohen, welche unverzügliche Entscheidungen und eine interdepartementale Koordination der Massnahmen erfordern, sind auch alle Polizei- und Berufsfeuerwehroffizierinnen und -offiziere zum Aufgebot befugt.
 3
-Mit der Auslösung des Katastrophenalarmes übernimmt der Einsatzleiter die Leitung und Koordination der Massnahmen.
-
-7. pflichten der beamten und angestellten
-
-18. Die Beamten und Angestellten können im Zusammenhang mit
-dieser Verordnung von ihren Vorgesetzten sowie vom Stabschef des
-Kantonalen Führungsstabes bzw. vom Einsatzleiter Katastrophenorganisation verpflichtet werden, unter erschwerten Bedingungen auch zusätzliche Aufgaben zu übernehmen und an entsprechenden Übungen
-teilzunehmen.
-
-8. ausbildung und übungen
-
-Ausbildung
-§ 19. Der Stabschef ist für die Ausbildung der Chefs der Sektionen
-sowie der Dienstchefs, das Amt für Zivilschutz ist in Zusammenarbeit
-mit den Chefs der Sektionen und den Dienstchefs für die Ausbildung
-des Personals der Stabsdienste und des Anlagebetriebszuges verantwortlich.
+Das unverzügliche Aufgebot der Kantonalen Krisenorganisation
+wird durch «Katastrophenalarm» ausgelöst.
+Pflichtenhefte
+§ 10. Der Regierungsrat erlässt auf Antrag des Sicherheitsdepartementes das Pflichtenheft
+– der Gesamtverantwortlichen oder des Gesamtverantwortlichen der
+Krisenorganisation Basel-Stadt,
+– der Stabschefin oder des Stabschefs der Krisenorganisation und
+– der Leiterinnen oder Leiter der Fachbereiche.
 2
-Der Einsatzleiter der Katastrophenorganisation sorgt für die Ausbildung derjenigen Mitarbeiter, die in einem Katastrophenfall Kaderfunktionen zu übernehmen haben.
+Die Stabschefin oder der Stabschef der Krisenorganisation erlässt
+die weiteren Pflichtenhefte und legt sie der Gesamtverantwortlichen
+oder dem Gesamtverantwortlichen zur Genehmigung vor.
+Verpflichtung zur Mitarbeit in der Krisenorganisation Basel-Stadt
+§ 11. Die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt
+sind verpflichtet, eine Funktion in der Krisenorganisation Basel-Stadt
+zu übernehmen.
+2
+Die Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt sind
+im Rahmen ihrer in der Krisenorganisation Basel-Stadt übernommenen Funktionen für Vorbereitung, Ausbildung, Übungen, Einsatz und
+Auswertung frei zu stellen.
 3
-Zur Vorbereitung der Stabstätigkeit bietet der Stabschef nach Bedarf
-zu Sitzungen und Übungen auf.
+Die Gesamtverantwortliche oder der Gesamtverantwortliche, die
+Stabschefin oder der Stabschef der Krisenorganisation und die Leiterinnen und Leiter der Fachbereiche und Dienste sind berechtigt, Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt zu verpflichten,
+auch unter erschwerten Bedingungen andere oder zusätzliche Aufgaben zu übernehmen.
 
 5
-1. 5. 1999
-
-52
+1. 5. 2006 73
 
 153.200
 
 Regierung und Verwaltung
 
-9. budgetierung, rechnung und berichterstattung
-
-Kosten
-§ 20. Die Kosten aus der Tätigkeit des Kantonalen Führungsstabes
-und der Katastrophenorganisation sind in das Budget und in die Rechnung des Polizei- und Militärdepartementes aufzunehmen.
-Berichterstattung
-§ 21. Der Stabschef berichtet – im Einvernehmen mit dem Einsatzleiter Katastrophenorganisation – dem Vorsteher des Polizei- und Militärdepartementes zuhanden des Regierungsrates jährlich über den
-Stand der Vorbereitungen des Kantonalen Führungsstabes und der Katastrophenorganisation.
-
-10. geheimhaltung
-
-Geheimhaltung
-§ 22. Alle mit den Vorbereitungen und Tätigkeiten des Kantonalen
-Führungsstabes zusammenhängenden Massnahmen, Vorkehren und
-Dokumente sind zu klassifizieren. Die Verletzung der Geheimnispflicht ist gemäss Strafgesetzbuch strafbar.
+Nicht zum Personal des Kantons Basel-Stadt gehörende Mitglieder der
+Kantonalen Krisenorganisation Basel-Stadt
+§ 12. Mitglieder der Kantonalen Krisenorganisation Basel-Stadt, die
+nicht Mitarbeiterinnen oder Mitarbeiter des Kantons Basel-Stadt sind,
+werden für ihre Tätigkeit entschädigt.
 2
-Für den Umgang mit klassifizierten Unterlagen gelten die Vorschriften der Zentralstelle für Gesamtverteidigung bzw. die militärischen
-Vorschriften.
+In besonderen und ausserordentlichen Lagen haben sie die gleichen
+Rechte und Pflichten wie zum Personal des Kantons Basel-Stadt gehörende Mitglieder der Krisenorganisation Basel-Stadt.
+Ernennungen
+§ 13. Der Regierungsrat ernennt
+– die Gesamtverantwortliche oder den Gesamtverantwortlichen und
+die Stellvertreterin oder den Stellvertreter der Krisenorganisation
+Basel-Stadt,
+– die Stabschefin oder den Stabschef der Krisenorganisation und die
+Stellvertreterin oder den Stellvertreter der Krisenorganisation und
+– auf Vorschlag der Gesamtverantwortlichen oder des Gesamtverantwortlichen die Leiterinnen und Leiter der Fachbereiche.
+2
+Die Gesamtverantwortliche oder der Gesamtverantwortliche ernennt im Einvernehmen mit der Vorsteherin oder dem Vorsteher des
+zuständigen Departementes die übrigen Mitglieder der Krisenorganisation Basel-Stadt.
 3
-Als Kontrollinstanz wirkt die Militärverwaltung.
-
-11. schlussbestimmungen
-
-Aufhebung bisherigen Rechts
-§ 23. Die Verordnung betreffend Regierungs- und Verwaltungstätigkeit in ausserordentlichen Lagen vom 23. August 1983 wird aufgehoben.
-Publikation und Inkrafttreten
-§ 24. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.8)
-
-8)
+Die Gesamtverantwortliche oder der Gesamtverantwortliche ernennt die Kommandantinnen und Kommandanten der Schadenplatzund Sammelplatzorganisation.
+4
+Die Mitglieder der Krisenorganisation Basel-Stadt werden auf die
+Dauer von zwei Jahren ernannt.
+5
+Der Regierungsrat nimmt die Ernennungen vor, wenn er den Tätigkeitsbericht der Krisenorganisation Basel-Stadt behandelt.
+Ausbildung
+§ 14. Die Gesamtverantwortliche oder der Gesamtverantwortliche
+sorgt dafür, dass die Mitglieder der Krisenorganisation Basel-Stadt für
+ihren Einsatz in besonderen und ausserordentlichen Lagen ausgebildet
+und vorbereitet sind.
+2
+Der Zivilschutz bildet in Zusammenarbeit mit den Leiterinnen und
+Leitern der Fachbereiche und der Dienste die Angehörigen des Nachrichten-, des Übermittlungs-, des Anlagenbetriebszuges und weiteres
+Personal aus.
+3
+Die Gesamtverantwortliche oder der Gesamtverantwortliche und
+die Stabschefin oder der Stabschef der Krisenorganisation können zu
+Ausbildungen, Übungen, Sitzungen und weiteren vorbereitenden Tätigkeiten aufbieten.
 
 6
 
-Wirksam seit 9. 4. 1989.
+Ausserordentliche Lagen: V
+
+153.200
+
+Koordination der Katastrophenvorsorge
+§ 15. Eine Dienststelle der Kantonspolizei ist dafür besorgt, dass die
+Kantonale Krisenorganisation jederzeit aufgeboten werden kann und
+einsatzbereit ist. Sie trifft die dafür erforderlichen allgemeinen und
+grundsätzlichen Vorbereitungen. Sie ist der Stabschefin oder dem
+Stabschef der Kantonalen Krisenorganisation unterstellt.
+Kostenübernahme
+§ 16. Die Kosten für die Tätigkeit der Krisenorganisation Basel-Stadt
+sind in das Budget und in die Rechnung des Sicherheitsdepartementes
+aufzunehmen.
+Aufhebung bisherigen Rechts
+§ 17. Die Verordnung betreffend Regierungs- und Verwaltungstätigkeit in ausserordentlichen Lagen vom 29. März 1989 wird aufgehoben.
+Publikation und Wirksamkeit
+§ 18. Diese Verordnung ist zu publizieren; sie wird am 1. Mai 2006
+wirksam.4)
+
+4)
+
+Publiziert am 1. 7. 2006.
+
+7
+1. 5. 2006 73
+
+8
+Ständige Organisation
+
+Miliz-Organisation
+
+Politische Instanzen
+
+Schadenplatz/-plätze
+(Schpl)
+SchadenplatzKommandant/-in
+
+Gemeinden
+Riehen / Bettingen
+
+Kantone
+
+Bund
+
+Frankreich
+
+Deutschland
+
+Kant Ter Vrb Stab
+BS
+
+Armee
+
+Koordination
+Katastrophenvorsorge
+
+Krisenstab Basel-Stadt
+(KS BS)
+Stabschef/-in
+
+Kantonale
+Krisenorganisation
+Basel-Stadt (KKO BS)
+Gesamtverantwortliche/r
+
+Departementsvorsteher/
+-in
+Sicherheitsdepartement
+
+Regierungsrat
+
+Adjutant/-in
+GV KKO
+
+Sammelplatz (Spl)
+SammelplatzKommandant/-in
+
+Stab Wiederaufbau/
+Räumung
+
+153.200
+Regierung und Verwaltung
+
+1. 5. 2006 73
+Veterinär
+
+Betreuung
+
+Rettungssanität
+
+Zivilschutz
+
+Kulturgüterschutz
+
+Versorgung
+
+Rettung
+
+Feuerwehr
+
+Fachbereich
+
+Gesundheit
+
+Fachbereich
+
+Information &
+Medien
+
+Ermittlung
+
+Polizei
+
+Sicherheit
+
+Fachbereich
+
+Analytik
+
+Experten
+
+Ereignisdienst
+
+ABC
+
+Fachbereich
+
+Stabschef/-in
+
+Kantonaler Krisenstab
+Basel-Stadt
+
+Fachbereich
+
+Anlagebetrieb
+
+Kanzlei
+
+Nachrichtenzug
+
+Übermittlungszug / EZ Polizei
+
+EZ Polizei
+
+Abwasser
+
+Landesversorgung
+
+Finanzen
+
+Koordination
+ext. Hilfe
+Gewässer
+
+Rechtsdienst
+
+Verpflegung
+
+Material
+
+Transport
+
+Logistik
+
+Fachbereich
+
+Informatik
+
+Lage
+
+Übermittlung
+
+Führungsunterstützung
+
+Schifffahrt
+
+Bau
+
+Werke
+
+Technik
+
+Fachbereich
+
+Adjutant/-in SC KKS
 
 Ausserordentliche Lagen: V
 
 153.200
 
-Anhang: Organisationspläne9)
-Abkürzungsverzeichnis
-AC
-Ag
-BVB
-Gde
-GWK
-KFS
-Koord.
-Ltg
-Pol Kdo
-SBB
-Stadtkdo
-Stv
-Ter Div
-ZS
-ZSO
-
-9)
-
-Atom-/Chemie
-Aufgebot
-Basler Verkehrs-Betriebe
-Gemeinde
-Grenzwachtkorps
-Kantonaler Führungsstab
-Koordiniert/e
-Leitung
-Polizeikommando
-Schweizerische Bundesbahnen
-Stadtkommando
-Stellvertreterin/Stellvertreter
-Territorialdivision
-Zivilschutz
-Zivilschutzorganisation
-
-Anhang in der Fassung des RRB vom 9. 3. 1999 (wirksam seit 14. 3. 1999).
-
-7
-1. 5. 1999
-
-52
+9
 
 153.200
-Abb.
 
-8
+10
 
 Regierung und Verwaltung
 
@@ -321,9 +490,5 @@ Ausserordentliche Lagen: V
 
 153.200
 
-Abb.
-
-9
-1. 5. 1999
-
-52
+11
+1. 5. 2006 73
