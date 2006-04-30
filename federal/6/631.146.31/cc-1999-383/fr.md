@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060401-fr-pdf-a.pdf"
+version: "2006-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 18 avril 2006)
+du 20 septembre 1999 (Etat le 2 mai 2006)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -169,7 +169,8 @@ ch. II de l’O du DFF du 21 juin 2005 (RO 2005 2509), le ch. I des O du DFF du
 18 août 2005 (RO 2005 4237), du 31 août 2005 (RO 2005 4567), du 28 sept. 2005
 (RO 2005 4729), du 31 oct. 2005 (RO 2005 4955), du 30 nov. 2005 (RO 2005 5733), du
 30 nov. 2005 (RO 2005 5731), du 30 déc. 2005 (RO 2006 75), du 16 janv. 2006
-(RO 2006 217), du 16 mars 2006 (RO 2006 1073) et du 31 mars 2006 (RO 2006 1257).
+(RO 2006 217), du 16 mars 2006 (RO 2006 1073), du 31 mars 2006 (RO 2006 1257) et
+du 19 avril 2006 (RO 2006 1431).
 RS 632.10 annexe
 
 631.146.31
@@ -1013,20 +1014,22 @@ Linters de coton, blanchis et dégraissés
 
 1501.
 1501.
-1501.
 
 00 18
 00 19
-00 19
 
 Saindoux, fondus ou pressés
-Saindoux
 
-Graisses de porc (y compris le saindoux)
+auxiliaire pour la production de jambon
+1501.
+Graisses de porc (y compris le saindoux) pour usages techniques
 00 18 et graisses de volailles
 00 19
 00 28
 00 29
+00 19
+
+Saindoux
 
 pour la litière dans les
 écuries ou pour la
@@ -1039,8 +1042,6 @@ celluloïd, d’acétate de
 cellulose ou de viscose
 pour la fabrication de
 graisses alimentaires
-auxiliaire pour la production de jambon
-pour usages techniques
 
 Taux du droit
 Fr. par 100 kg
@@ -1077,12 +1078,6 @@ Désignation de la marchandise
 
 1502.
 
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
 Graisses des animaux des espèces
 00 91 bovine, ovine ou caprine, brutes ou
 00 99 fondues même pressées ou extraites
@@ -1107,6 +1102,37 @@ Graisses et huiles et leurs fractions, de
 1504.
 Huile de foie de morue
 10 91
+1506.
+
+Autres graisses et huiles animales et
+00 91 leurs fractions, même raffinées, mais non
+00 99 chimiquement modifiées
+1507.
+Huile de soja et ses fractions, même
+10 90 raffinées, mais non chimiquement
+90 18 modifiées
+90 19
+90 98
+90 99
+1507.
+Huile de soja et ses fractions, même
+90 98 raffinées, mais non chimiquement
+modifiées
+
+1507.
+
+10
+
+Fractions de l’huile de soja, même
+90 18 raffinées, non chimiquement modifiées,
+90 19 ayant un point de fusion situé au-dessus
+de celui de l’huile de soja
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
 
 pour la fabrication de
 graisses alimentaires
@@ -1129,8 +1155,6 @@ pour l’alimentation des
 animaux
 
 1.—
-
-1506.
 
 pour usages techniques
 
@@ -1159,30 +1183,6 @@ suivantes du raffinage:
 désacidification, décoloration, désodorisation)
 
 139.70
-
-Autres graisses et huiles animales et
-00 91 leurs fractions, même raffinées, mais non
-00 99 chimiquement modifiées
-1507.
-Huile de soja et ses fractions, même
-10 90 raffinées, mais non chimiquement
-90 18 modifiées
-90 19
-90 98
-90 99
-1507.
-Huile de soja et ses fractions, même
-90 98 raffinées, mais non chimiquement
-modifiées
-
-1507.
-
-10
-
-Fractions de l’huile de soja, même
-90 18 raffinées, non chimiquement modifiées,
-90 19 ayant un point de fusion situé au-dessus
-de celui de l’huile de soja
 
 142.70
 
@@ -1759,30 +1759,9 @@ Sucre brut, à l’état solide, non travaillé,
 Glucose, à l’état solide, chimiquement
 30 29 pur ou non
 30 38
-1904.
-Grains de céréales, concassés et préparés
-90 90 Remarque:
-Marchandises de la Communauté européenne, de l’Association européenne
-de libre-échange et des pays bénéficiaires de préférences selon l’ordonnance
-du 27 juin 1995 sur les droits de douane
-applicables aux marchandises dans
-le trafic avec les Etats ayant conclu des
-accords de libre-échange8: Fr. 4.80.
-2001.
-Cornichons, en récipients
-10 10 excédant 50 kg
-2001.
-Oignons perlés, en récipients
-90 91 excédant 50 kg
-2001.
-Peperoncini (capsicum annuum L.),
-90 98 en récipients de plus de 50 kg
-
-8
-
-16
-
-RS 632.319
+1702.
+Sirop de glucose
+30 48
 
 Emploi
 
@@ -1821,21 +1800,36 @@ pour usages techniques
 
 7.—
 
-pour la fabrication de
+utilisé comme substance
+nutritive pour les bactéries lors de la fabrication
+de produits pharmaceutiques
+1904.
+Grains de céréales, concassés et préparés pour la fabrication de
+90 90 Remarque:
 corn flakes et produits
 similaires
+Marchandises de la Communauté européenne, de l’Association européenne
+de libre-échange et des pays bénéficiaires de préférences selon l’ordonnance
+du 27 juin 1995 sur les droits de douane
+applicables aux marchandises dans
+le trafic avec les Etats ayant conclu des
+accords de libre-échange8: Fr. 4.80.
+2001.
+Cornichons, en récipients
+pour la mise en œuvre
+10 10 excédant 50 kg
+industrielle
+
+1.––
+
+8
+
+16
+
+RS 632.319
 
 6.—
 
-pour la mise en œuvre
-industrielle
-pour la mise en œuvre
-industrielle
-pour la mise en oeuvre
-industrielle
-
-3.—
-3.—
 3.—
 
 631.146.31
@@ -1846,82 +1840,25 @@ No du tarif
 
 Désignation de la marchandise
 
-2002.
+2001.
 
+Oignons perlés, en récipients
+90 91 excédant 50 kg
+2001.
+Peperoncini (capsicum annuum L.),
+90 98 en récipients de plus de 50 kg
+2002.
 Pulpes, purées et concentrés de tomates,
 90 10 en récipients de plus de 5 kg, d’une
 teneur en extrait sec de 25 % en poids
 ou plus, composés de tomates et d’eau,
 même additionnés de sel ou
 d’assaisonnement
-
 2002.
+2005.
 
 Pulpes de tomates, d’une teneur en
 90 10 extrait sec de 7 à 10 % en poids
-
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
-pour la mise en œuvre et
-conditionnement dans
-des récipients hermétiquement fermés
-n’excédant pas 5 kg
-ainsi que fabrication
-industrielle de poudre de
-tomates
-pour la fabrication de
-sauces prêtes à la
-consommation
-pour la fabrication de
-soupes et de sauces
-prêtes à la cuisson ou à
-la consommation
-pour la mise en oeuvre
-industrielle
-pour la mise en oeuvre
-industrielle
-
-exempt
-
-pour la fabrication de
-produits du numéro de
-tarif 2007
-
-–.10
-
-pour la fabrication de
-substances de base
-pour la mise en œuvre
-ultérieure
-2009.
-Jus de raisin, non concentré, non fermen- pour la préparation de
-61 11 té, sans addition d’alcool, en récipients
-jus de raisins sans
-d’une contenance excédant 3 l
-alcool ou mélanges de
-jus de raisins avec
-d’autres jus de fruits
-sans alcool
-2009.
-Jus de fruits tropicaux, non additionnés
-pour la mise en oeuvre
-80.81 de sucre ou d’autres édulcorants
-industrielle
-2009.
-Jus autres que de fruits tropicaux,
-pour la fabrication de
-80.89 non additionnés de sucre ou d’autres
-produits du numéro de
-édulcorants
-tarif 2007
-
-10.––
-
-2005.
 
 Légumes à cosse, écossés, précuits ou
 40 10 étuvés, séchés, en récipients de plus
@@ -1952,41 +1889,94 @@ Pulpes
 Aloe vera
 99 99
 
+Emploi
+
+pour la mise en œuvre
+industrielle
+pour la mise en oeuvre
+industrielle
+pour la mise en œuvre et
+conditionnement dans
+des récipients hermétiquement fermés
+n’excédant pas 5 kg
+ainsi que fabrication
+industrielle de poudre de
+tomates
+pour la fabrication de
+sauces prêtes à la
+consommation
+pour la fabrication de
+soupes et de sauces
+prêtes à la cuisson ou à
+la consommation
+pour la mise en oeuvre
+industrielle
+pour la mise en oeuvre
+industrielle
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+3.—
+3.—
+exempt
+
 exempt
 4.50
 
 3.—
 –.10
 
-15.—
+pour la fabrication de
+produits du numéro de
+tarif 2007
 
 –.10
+
+pour la fabrication de
+substances de base
+pour la mise en œuvre
+ultérieure
+2009.
+Jus de raisin, non concentré, non fermen- pour la préparation de
+61 11 té, sans addition d’alcool, en récipients
+jus de raisins sans
+d’une contenance excédant 3 l
+alcool ou mélanges de
+jus de raisins avec
+d’autres jus de fruits
+sans alcool
+2009.
+Jus de fruits tropicaux, non additionnés
+pour la mise en oeuvre
+80.81 de sucre ou d’autres édulcorants
+industrielle
+
+10.––
+
+15.—
+
 –.10
 
 17
 
 631.146.31
 
-Bases de la perception des droits
-
 No du tarif
+
+Bases de la perception des droits
 
 Désignation de la marchandise
 
-Emploi
+2009.
 
+Jus autres que de fruits tropicaux,
+80.89 non additionnés de sucre ou d’autres
+édulcorants
 2102.
-
 Suspensions de levures «Metiozim»
-
-pour l’extraction de la
-substance pharmaceutique de base «S-adenosilL-metionina (SAMe)»
-pour la mise en œuvre
-pour obtention
-d’extraits, de poudre
-et de flocons pour
-l’industrie alimentaire
-pour la mise en œuvre
+10 99
 
 2102.
 
@@ -2006,8 +1996,6 @@ pour la mise en œuvre
 2302.
 
 18
-
-10 99
 
 Levures fermentées en cave, d’une
 10 99 teneur en substances sèches
@@ -2030,6 +2018,20 @@ n’excédant pas 20 %
 
 Sauce de soja
 Sauces
+
+Emploi
+
+pour la fabrication de
+produits du numéro de
+tarif 2007
+pour l’extraction de la
+substance pharmaceutique de base «S-adenosilL-metionina (SAMe)»
+pour la mise en œuvre
+pour obtention
+d’extraits, de poudre
+et de flocons pour
+l’industrie alimentaire
+pour la mise en œuvre
 
 pour la fabrication de
 produits du numéro de
@@ -2074,6 +2076,7 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+–.10
 1.—
 
 1.—
@@ -2256,6 +2259,7 @@ Thermo-Mecanical Pulp)
 4810.
 Carton en cellulose, en rouleaux, d’un
 13 10 poids au m2 excédant 150 g
+
 4810.
 
 4810.
@@ -2367,15 +2371,10 @@ No du tarif
 5210.
 5212.
 5208.
-
 5209.
 5210.
 5211.
 5212.
-5402.
-5402.
-
-5402.
 5402.
 5402.
 
@@ -2404,13 +2403,19 @@ broderie industrielle
 
 20.—
 
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+pour le guipage
+
+–.50
+
 11 00/
 19 00
 11 00
 Tissus de coton, écrus ou crémés sur
 12 00/ écru, pesant plus de 120 g par m2
 19 00
-
 11 00/
 19 00
 11 00/
@@ -2421,36 +2426,30 @@ Tissus de coton, écrus ou crémés sur
 21 00
 Fils de multifilaments de polyamide,
 10 00 titrant de 220 à 5500 décitex
-10 00
-41 00
-51 00
-20 00
-31 00
-32 00
 
-pour la fabrication de
-cordes, cordelettes,
-rubans et sangles
-Fils de filaments synthétiques (autres que pour le guipage
-les fils à coudre), en polyamide, écrus,
-blanchis ou matés en blanc, non texturés,
-simples, de 16,7 décitex ou moins, non
-conditionnés pour la vente au détail
+Fils de filaments synthétiques (autres
+10 00 que les fils à coudre), en polyamide,
+41 00 écrus, blanchis ou matés en blanc, non
+51 00 texturés, simples, de 16,7 décitex ou
+moins, non conditionnés pour la vente au
+détail
+5402.
 Fils de multifilaments de polyester,
 pour la fabrication de
-titrant de 220 à 5500 décitex
+20 00 titrant de 220 à 5500 décitex
 cordes, cordelettes,
 rubans et sangles
+5402.
 Cordura, fils texturés de polyamide,
 pour le retordage ou le
-titrant de 180 à 370 dtex
+31 00 titrant de 180 à 370 dtex
 tissage
+5402.
 Cordura, fils texturés de polyamide,
 pour le retordage ou le
-titrant de 560 dtex
+32 00 titrant de 560 dtex
 tissage
 
-–.50
 10.—
 
 –.50
@@ -2475,7 +2474,8 @@ Fils de filaments synthétiques
 texturés, non conditionnés pour la vente
 au détail
 5404.
-Monofilaments (élastomères) en polyuré10 00 thane, écrus, blanchis ou matés en blanc
+Monofilaments (élastomères) en poly10 00 uréthane, écrus, blanchis ou matés en
+blanc
 5404.
 Monofilaments synthétiques, d’une
 10 00 longueur maximale de 1,5 m, même en
@@ -2640,8 +2640,8 @@ Autres articles confectionnés
 à usage unique
 6309.
 Articles de friperie en matières textiles,
-00 00 portant des traces appréciables d’usage et
-présentés en vrac ou en balles, sacs ou
+00 00 portant des traces appréciables d’usage
+et présentés en vrac ou en balles, sacs ou
 conditionnements similaires
 6403.
 Souliers
