@@ -1,63 +1,92 @@
 ---
 jurisdiction: "BS"
 number: "415.500"
-title: "Verordnung über Ferienversorgung und Freizeitbeschäftigung von Schulkindern"
+title: "Weisung betreffend die Vergütung für die Leitung von freiwilligen Kursen und ähnlichen Angeboten sowie für Tätigkeiten in Verbindung mit Jugend und Sport"
 lang: "de"
-version: "1958-10-14"
-source: "https://www.lexfind.ch/tolv/17006/de"
+version: "2006-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/415.500/versions/3479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3918"
-format: "pdf"
+format: "lexwork"
 ---
 
-Ferienversorgung und Freizeitbeschäftigung: V
-
 415.500
 
-Verordnung über Ferienversorgung und Freizeitbeschäftigung
-von Schulkindern
-Vom 14. Oktober 1958
-Der Regierungsrat des Kantons Basel-Stadt, in Ausführung von
-§ 147 des Schulgesetzes vom 4. April 19291), erlässt folgende Verordnung:
-§ 1. Während der Schulferien werden für Kinder aus minderbemittelten Familien im Rahmen der zur Verfügung stehenden Kredite Ferienmöglichkeiten in Familien auf dem Land, in Heimen, Kolonien und
-Horten geschaffen.
-2
-Soweit Plätze vorhanden sind, können gegen Bezahlung der vollen
-Kosten auch Kinder aus nicht minderbemittelten Familien aufgenommen werden.
-§ 2. Die Ferienversorgung gemäss § 1 wird vom Sozialpädagogischen
-Dienst2) durchgeführt.
-§ 3. Der Sozialpädagogische Dienst3) unterstützt die Ferienversorgung privater Institutionen durch Kostenbeiträge an Kinder aus minderbemittelten Familien sowie durch leihweise Abgabe von Ausrüstungen.
-2
-Es haben nur solche private Institutionen Anspruch auf Unterstützung, deren Ferienversorgung keine höheren Kosten verursacht als
-jene des Sozialpädagogischen Dienstes3) und die Gewähr für eine geordnete Durchführung der Ferienversorgung bieten.
-§ 4. Während der Schulzeit werden im Rahmen der zur Verfügung
-stehenden Kredite Spiel- und Bastelhorte eingerichtet, um unbeaufsichtigte, schulpflichtige Kinder nach Schulschluss vor den Gefahren
-der Strasse zu bewahren und zu einer sinnvollen Freizeitbeschäftigung
-anzuhalten.
-§ 5. Die Spiel- und Bastelhorte gemäss § 4 werden von einem vom Erziehungsdepartement ernannten Hortleiter organisiert, welcher der
-Aufsicht des Sozialpädagogischen Dienstes4) untersteht.
-§ 6. Das Erziehungsdepartement erlässt die notwendigen Richtlinien
-für die Durchführung der Ferienversorgung und der Spiel- und Bastelhorte.
+Weisung betreffend die Vergütung für die Leitung von freiwilligen Kursen und ähnlichen Angeboten sowie für Tätigkeiten in Verbindung mit Jugend und Sport
 
-1)
+Vom 5. September 2006 (Stand 1. Mai 2006)
 
-§ 147 des Schulgesetzes ist aufgehoben. Die V kann sich jetzt auf das G betreffend kantonale Jugendhilfe vom 17. 10. 1984 (SG 415.100) stützen.
-§ 2: Infolge Reorganisation des Erziehungsdepartements ist der Sozialpädagogische Dienst im Ressort Dienste aufgegangen (vgl. RRB vom 11. 2. 1997).
-3)
-§ 3: Siehe Fussnote 2.
-4)
-§ 5: Siehe Fussnote 2.
-2)
+Der Regierungsrat des Kantons Basel-Stadt
 
-1
-1. 1. 2001 57
+beschliesst:
 
-415.500
+###### § 1 Geltungsbereich
 
-Schulfürsorge
+<sup>1</sup> Diese Weisung regelt die Vergütung für die Leitung von freiwilligen Kursen und Angeboten, welche im Auftrag des Kantons Basel-Stadt erteilt werden, sowie von Aus- und Weiterbildungsprogrammen und Anlässen im Rahmen von Jugend und Sport.
 
-§ 7. Mit dem Erlass dieser Verordnung wird die Verordnung über die
-Schülerhorte der Primar-, Sekundar- und Realschulen des Kantons Basel-Stadt vom 21. November 1933 mit Abänderungen vom 27. Juni 1939
-und 7. November 1952 aufgehoben.
-Diese Verordnung ist zu publizieren; sie tritt sofort in Wirksamkeit.
+###### § 2
 
-2
+<sup>1</sup> Bei Personen, welche nicht beim Arbeitgeber Kanton Basel-Stadt angestellt sind, erfolgt der Auftrag gemäss der Richtlinie für «Unselbständig Selbständigerwerbende» vom 5. April 2005 mittels einer Vereinbarung.
+
+<sup>2</sup> Bei Personen, welche beim Kanton Basel-Stadt angestellt sind, wird das Honorar als Zulage vergütet. Dies gemäss § 15a Lohngesetz sowie § 38 der Arbeitszeitverordnung.
+
+###### § 3 Honoraransatz
+
+<sup>1</sup> Das Honorar richtet sich nach dem übertragenen Auftrag und dem zu erteilenden Angebot gemäss der Vergütungstabelle für Leiterinnen und Leiter von freiwilligen Kursen. Das Honorar ist pro volle Stunde berechnet (60 Minuten). Die allfällige Vor- und Nachbearbeitungszeit ist im Ansatz mitberücksichtigt.
+
+<sup>2</sup> Im Bruttohonorar eingeschlossen sind der Anteil für Feiertage, Ferien und des dreizehnten Monatslohnes. Im Ansatz für «Unselbständig Selbständigerwerbende» zudem die Arbeitgeberanteile für die Sozialversicherungen.
+
+<sup>3</sup> Bei Personen im Auftragsverhältnis als «Unselbständig Selbständigerwerbende» werden die Beiträge für Sozialversicherungen des Arbeitgebers und Arbeitnehmers vom Stundenansatz abgezogen.
+
+<sup>4</sup> Personen, welche als Selbständigerwerbende von der Ausgleichskasse anerkannt werden, erhalten das Honorar ohne Abzüge.
+
+###### § 4 Arbeitszeit
+
+<sup>1</sup> Es werden die durchgeführten Lektionen bzw. Kurseinheiten und die effektiv geleistete Arbeitszeit gemäss der vereinbarten Dauer für das Angebot (einer Lektion, einer Kurseinheit) vergütet.
+
+<sup>2</sup> Es erfolgt keine zusätzliche Vergütung für allfällige vorbereitende Sitzungen oder Ähnliches.
+
+<sup>3</sup> Für Einsätze nach 20 Uhr sowie an Sonn- und Feiertagen kann kein Zeitzuschlag geltend gemacht werden.
+
+###### § 5 Angestellte beim Kanton – Tätigkeit im Rahmen der Anstellung
+
+<sup>1</sup> Erfolgt der Einsatz im Rahmen einer festen Anstellung beim Kanton Basel-Stadt und ist dieser gemäss der übertragenen Funktion zumutbar, erfolgt keine zusätzliche Entschädigung.
+
+<sup>2</sup> Vergütungen für Einsätze bei anderen Anbietern (z.B. bei anderen Kantonen) fliessen an den Arbeitgeber bzw. sind an diesen zurückzuerstatten, sofern die Einsätze während der Arbeitszeit erfolgen (im Falle von Jugend und Sport ist die EO-Karte einzureichen).
+
+###### § 6 Angestellte beim Kanton – Tätigkeit während der Freizeit
+
+<sup>1</sup> Erfolgt der Einsatz effektiv in der Freizeit und besteht aufgrund der auszuübenden Funktion keine Verpflichtung zur Beteiligung, werden die Ansätze gemäss Tabelle vergütet. Dasselbe gilt, wenn Angebote ausserhalb des Regelunterrichts angeboten werden wie z.B. freiwilliger Schul-und/oder Lehrlingssport.
+
+<sup>2</sup> Erfolgt nur ein Teil des Einsatzes in der Freizeit, besteht der Anspruch auf eine Vergütung für den in der Freizeit geleisteten Einsatz. Die Abrechnung erfolgt gemäss § 5 Abs. 2.
+
+###### § 7 Nachweis im Lohnausweis
+
+<sup>1</sup> Bei Personen, welche die Vergütungen zusätzlich zu einer Festanstellung beim Kanton beziehen, sind die Vergütungen im Lohnausweis auszuweisen. Alle übrigen erhalten einen Lohnausweis.
+
+###### § 8 Schlussbestimmung
+
+<sup>1</sup> Mit Wirksamkeit dieser Weisung werden aufgehoben:
+
+– Die Verordnung über Ferienversorgung und Freizeitbeschäftigung von Schulkindern vom 14. Oktober 1958
+
+– Die Lohnarten 4540, 4320, 4900, 4800
+
+###### § 9 Wirksamkeit
+
+<sup>1</sup> Diese Weisung ist zu publizieren. Sie wird rückwirkend am 1. Mai 2006 wirksam.[^1]
+
+KB 09.09.2006
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.09.2006 | 01.05.2006 | Erlass | Erstfassung | KB 09.09.2006 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.09.2006 | 01.05.2006 | Erstfassung | KB 09.09.2006 |
+
+[^1]: Publiziert am 9. 9. 2006.
