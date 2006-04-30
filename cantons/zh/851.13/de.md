@@ -1,0 +1,228 @@
+---
+jurisdiction: "ZH"
+number: "851.13"
+title: "Asylfürsorgeverordnung"
+lang: "de"
+version: "2006-05-01"
+source: "https://www.lexfind.ch/tolv/124614/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/22372"
+format: "pdf"
+---
+
+Asylfürsorgeverordnung (AfV)
+
+851.13
+
+Asylfürsorgeverordnung (AfV)
+(vom 25. Mai 2005)1
+Der Regierungsrat,
+gestützt auf §§ 5 a und 5 b des Gesetzes über die öffentliche Sozialhilfe
+(Sozialhilfegesetz) vom 14. Juni 19812,
+beschliesst:
+
+I. Allgemeines
+§ 1. Als Asylsuchende im Sinne dieser Verordnung gelten
+Begriff
+a. Personen mit hängigem Asylverfahren, ihre Ehegatten und ihre
+minderjährigen Kinder,
+b. vorläufig Aufgenommene,
+c. Schutzbedürftige ohne Aufenthaltsbewilligung.
+§ 2. 1 Die Leistungen an Asylsuchende umfassen
+Leistungen an
+Asylsuchende
+a. Unterbringung,
+b. Betreuung,
+c. Unterstützung (Sach- und Geldleistungen).
+2 Die für Unterbringung und Betreuung zuständigen Stellen können Programme zur Ausbildung und Beschäftigung von Asylsuchenden durchführen.
+§ 3. 1 Die Sicherheitsdirektion5 bestimmt die Kriterien für die Bemessung der
+Bemessung der den Asylsuchenden zu gewährenden Unterstützung Unterstützung
+auf der Grundlage der vom Bund festgelegten Beiträge.
+2 Sie berücksichtigt dabei
+a. den Status gemäss § 1,
+b. den Stand des Asylverfahrens,
+c. das Verhalten der oder des Asylsuchenden im Asylverfahren,
+d. das Verhalten der oder des Asylsuchenden gegenüber den zuständigen Behörden und Organisationen.
+§ 4. Das kantonale Sozialamt vollzieht die dem Kanton in der Vollzug
+Betreuung, Unterbringung und Unterstützung der Asylsuchenden übertragenen Aufgaben. Vorbehalten bleibt die Zuständigkeit des Amtes
+für Jugend und Berufsberatung gemäss § 13.
+
+1. 7. 06 - 53
+
+1
+
+851.13
+Aufsicht
+
+Asylfürsorgeverordnung (AfV)
+
+§ 5. Die Sicherheitsdirektion5 ist für die Aufsicht über die Betreuung, Unterbringung und Unterstützung von Asylsuchenden zuständig.
+
+II. Aufgaben von Kanton und Gemeinden
+Zuständigkeit
+für Leistungen
+gemäss § 2
+
+§ 6. 1 Der Kanton sorgt während einer ersten Phase für die Leistungen gemäss § 2 für durch den Bund neu zugewiesene Asylsuchende.
+Die Errichtung der notwendigen Unterkünfte bedarf keiner Einwilligung der Standortgemeinde.
+2 Danach weist der Kanton die Asylsuchenden den einzelnen
+Gemeinden zu. Mit der Zuweisung geht die Zuständigkeit für die
+Erbringung der Leistungen gemäss § 2 an die Gemeinden über.
+
+Zuweisung
+
+§ 7. 1 Das kantonale Sozialamt nimmt die Zuweisung vor. Es
+berücksichtigt dabei die Einheit der Familie.
+2 Nach der Zuweisung haben Asylsuchende ihren Aufenthalt in der
+Gemeinde, der sie zugewiesen sind.
+3 Der Zuweisungsentscheid kann von den Asylsuchenden nur mit
+der Begründung angefochten werden, er verletze den Grundsatz der
+Einheit der Familie.
+
+Aufnahmequote
+
+§ 8. Für ganz oder teilweise sozialhilfeabhängige Asylsuchende
+legt der Regierungsrat eine Aufnahmequote für die Gemeinden fest.
+Diese wird in Prozenten der Bevölkerungszahl festgelegt.
+
+Verletzung
+der Aufnahmepflicht
+
+§ 9. Kommt eine Gemeinde ihren Pflichten nicht nach, so ordnet
+das kantonale Sozialamt die Ersatzvornahme an. Die säumige Gemeinde hat dem Kanton sämtliche Kosten, einschliesslich der entstehenden Verwaltungskosten, zu ersetzen.
+
+Beiträge des
+Kantons
+
+§ 10. 1 Der Kanton leistet den Gemeinden Beiträge für die Erfüllung ihrer Aufgaben im Bereich der Asylfürsorge.
+2 Der Regierungsrat legt die Beiträge auf der Grundlage der Leistungen des Bundes fest.
+
+Gesundheitsversorgung
+
+§ 11. Der Kanton sorgt für die Kranken- und Unfallversicherung
+der ganz oder teilweise sozialhilfeabhängigen Asylsuchenden. Er kann
+die Wahl des Versicherers und der Leistungserbringer gemäss Art. 26
+Abs. 4 der Asylverordnung 24 einschränken.
+
+2
+
+Asylfürsorgeverordnung (AfV)
+
+851.13
+
+§ 12. 1 Der Kanton kann für Asylsuchende mit besonderen Asylsuchende
+Bedürfnissen geeignete Einrichtungen zur Verfügung stellen, in denen mit besonderen
+Bedürfnissen
+die Leistungen gemäss § 2 Abs. 1 erbracht werden.
+2 Die Unterbringung und Betreuung in einer Einrichtung für
+besondere Bedürfnisse bewirkt keine Änderung in der Sozialhilfezuständigkeit.
+§ 13. 1 Das Amt für Jugend und Berufsberatung erfüllt die Auf- Unbegleitete
+gaben nach Art. 7 Abs. 2 der Asylverordnung 13. Entscheide in der minderjährige
+Asylsuchende
+Kompetenz der Vormundschaftsbehörde sind vorbehalten.
+2 Zur Finanzierung der Aufgaben gemäss Abs. 1 erhebt das Amt für
+Jugend und Berufsberatung von den Gemeinden einen nach der
+Bevölkerungszahl abgestuften Beitrag.
+§ 14. 1 Kanton und Gemeinden können die Erfüllung ihrer Auf- Aufgabenübertragung
+gaben im Asylwesen ganz oder teilweise Dritten überlassen.
+2 Erfüllt der Kanton Aufgaben aus dem Zuständigkeitsbereich der
+Gemeinden, so kann er von ihnen Beiträge erheben.
+§ 15. 1 Die kantonalen und kommunalen Amtsstellen informieren Informationssich gegenseitig über die für den Vollzug der kantonalen und kommu- austausch und
+nalen Aufgaben im Asylwesen notwendigen Tatsachen, insbesondere Meldepflicht
+betreffend die Arbeitstätigkeit von Asylsuchenden und die Krankenund Unfallversicherung. Sie tauschen die erforderlichen Daten aus.
+2 Die Gemeinden sind verpflichtet, dem Kanton Veränderungen in
+den persönlichen Verhältnissen der Asylsuchenden unverzüglich zu
+melden. Sie haben dem Kanton die durch eine verspätete Meldung
+entstehenden Kosten zu ersetzen.
+
+III. Pflichten der Asylsuchenden
+§ 16. 1 Die Asylsuchenden sind verpflichtet, in den Unterkünften Wahrung
+von Ruhe
+Ruhe und Ordnung zu wahren.
+und Ordnung
+2 Die Betreiberinnen und Betreiber von Asylunterkünften erlassen
+mit Genehmigung der für die Unterbringung zuständigen Behörde
+eine Hausordnung. Sie ergreifen Massnahmen, wenn dies zur Wahrung
+der Sicherheit des Betreuungspersonals, der Mitbewohnerinnen und
+Mitbewohner sowie zur Aufrechterhaltung der Ordnung in den Unterkünften notwendig ist.
+
+1. 7. 06 - 53
+
+3
+
+851.13
+
+Asylfürsorgeverordnung (AfV)
+
+Einhaltung weiterer Pflichten
+
+§ 17. 1 Verletzen Asylsuchende ihnen obliegende Pflichten, so
+können die für die Sozialhilfe zuständigen Behörden folgende Sanktionen anordnen:
+a. Kürzung von Unterstützungsleistungen,
+b. Beschränkung auf Nothilfe für eine angemessene Dauer,
+c. Verweigerung von individuellem Wohnraum,
+d. Verweigerung der Teilnahme an Ausbildungs- und Beschäftigungsprogrammen.
+2 Die Sanktionen gemäss Abs. 1 können insbesondere angeordnet
+werden, wenn die asylsuchende Person
+a. ihren gesetzlichen Mitwirkungspflichten im Asylverfahren nicht
+nachkommt,
+b. gegenüber den Sozialhilfebehörden keine oder falsche Angaben
+macht,
+c. Unterstützungsleistungen unzweckmässig verwendet,
+d. Auflagen oder Weisungen missachtet.
+3 Die für die Sozialhilfe zuständigen Behörden können zudem bei
+der für Arbeitsbewilligungen zuständigen Behörde deren Verweigerung oder Entzug beantragen.
+4 Die Anordnung einer Sanktion gemäss Abs. 1 und der Antrag
+gemäss Abs. 3 werden der asylsuchenden Person vorgängig angedroht.
+Eine solche Androhung kann mit der durchzusetzenden Auflage oder
+Weisung verbunden werden.
+
+Rückerstattung
+von Leistungen
+
+§ 18. 1 Wer unter unwahren oder unvollständigen Angaben Sozialhilfe erwirkt hat, ist zur Rückerstattung der bezogenen Leistungen verpflichtet. Ist die Person weiterhin auf Sozialhilfe angewiesen, können
+die Leistungen auf ein Minimum gekürzt werden, unter Anrechnung
+des gekürzten Teils auf die Rückerstattung.
+2 Asylsuchende haben erhaltene Sozialhilfe insbesondere auch
+dann zurückzuerstatten, wenn
+a. sie rückwirkend Leistungen von Sozial- oder Privatversicherungen,
+haftpflichtigen oder anderen Dritten erhalten, davon ausgenommen sind Genugtuungsleistungen,
+b. sie aus Erbschaft, Lotteriegewinn oder anderen nicht auf eigene
+Arbeitsleistung zurückzuführenden Gründen in finanziell günstige
+Verhältnisse gelangen.
+3 Stehen rückerstattungspflichtigen Asylsuchenden von Sozial- oder
+Privatversicherungen, von haftpflichtigen oder anderen Dritten rückwirkend geschuldete Leistungen zu, so kann die für die Sozialhilfe
+zuständige Behörde im Umfang der Rückerstattungspflicht die direkte
+Auszahlung an sich verlangen.
+4
+
+Asylfürsorgeverordnung (AfV)
+
+851.13
+
+4 Im Übrigen richtet sich die Rückerstattung von Sozialhilfeleistungen nach Bundesrecht.
+
+§ 19. 1 Die zuständige Behörde kann für die Leistung von Sozial- Abtretung von
+hilfe von der oder dem Asylsuchenden die Abtretung bestehender Ansprüchen
+oder künftiger vermögensrechtlicher Ansprüche gegenüber Dritten
+verlangen.
+2 Eine Abtretung kann nur bis zur Höhe der bereits empfangenen
+Leistungen verlangt werden.
+
+IV. Schlussbestimmung
+§ 20. Diese Verordnung tritt auf den 1. Juli 2005 in Kraft.
+
+Inkrafttreten
+
+1
+
+OS 60, 168.
+LS 851.1.
+3 SR 142.311.
+4 SR 142.312.
+5 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
+seit 1. Mai 2006.
+2
+
+1. 7. 06 - 53
+
+5
