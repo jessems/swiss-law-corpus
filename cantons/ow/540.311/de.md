@@ -3,92 +3,67 @@ jurisdiction: "OW"
 number: "540.311"
 title: "Ausführungsbestimmungen über die Sicherstellung der Trinkwasserversorgung in Notlagen"
 lang: "de"
-version: "1993-05-01"
-source: "https://www.lexfind.ch/tolv/66587/de"
+version: "2006-05-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/540.311/versions/752/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12942"
-format: "pdf"
+format: "lexwork"
 ---
 
 540.311
-Ausführungsbestimmungen
-über die Sicherstellung der Trinkwasserversorgung
-in Notlagen
-vom 6. April 19931
+
+Ausführungsbestimmungen<br>über die Sicherstellung der Trinkwasserversorgung in Notlagen
+
+vom 08.05.2006 (Stand 01.05.2006)
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 18 Absatz 1 der Verordnung über die Sicherstellung der Trinkwasserversorgung in Notlagen (VTN) vom 20. November
-19912,
-gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 19683,
+
+in Ausführung von Artikel 18 Absatz 1 der Verordnung über die Sicherstellung der Trinkwasserversorgung in Notlagen (VTN) vom 20. November 1991[^1],
+
+gestützt auf Artikel 2 Absatz 1 Buchstabe m der Vollziehungsverordnung zum Bundesgesetz über den Schutz der Gewässer (kantonale Gewässerschutzverordnung) vom 16. März 2006[^2],
+
 beschliesst:
-Art. 1
 
-Einwohner- und Bezirksgemeinden
+###### Art. 1 Einwohnergemeinden
 
-Die Einwohner- und Bezirksgemeinden sind für die Koordination der
-Aufgaben der Inhaber der Wasserversorgungsanlagen auf Gemeindegebiet
-zuständig.
-Art. 2
+<sup>1</sup> Die Einwohnergemeinden sind für die Koordination der Aufgaben der Inhaber oder Inhaberinnen der Wasserversorgungsanlagen auf ihrem Gemeindegebiet zuständig.
 
-Justizdepartement
+###### Art. 2 Volkswirtschaftsdepartement
 
-1
+<sup>1</sup> Das Volkswirtschaftsdepartement:
 
-Das Justizdepartement ist zuständig für:
-a. die Bezeichnung der Gemeinden, die einzeln oder zusammen mit andern
-Gemeinden in einem bestimmten Versorgungsgebiet die Trinkwasserversorgung in Notlagen sicherstellen müssen (Art. 5 Abs. 2 VTN); es holt
-vorgängig die Stellungnahmen der Gemeinden ein;
-b. die Genehmigung der Pläne für die Massnahmen zur Sicherstellung der
-Trinkwasserversorgung in Notlagen (Art. 11 Abs. 3 VTN);
-c. die Festlegung der Fristen für den Vollzug der Massnahmen (Art. 18
-Abs. 2 VTN);
-d. die Information des Bundesamtes über den Stand der Arbeiten (Art. 18
-Abs. 3 VTN).
+- a. genehmigt die Pläne für die Massnahmen zur Sicherstellung der Trinkwasserversorgung in Notlagen (Art. 11 Abs. 3 VTN);
+- b. legt die Fristen für den Vollzug der Massnahmen fest (Art. 18 Abs. 2 VTN).
 
-2
+###### Art. 3 Laboratorium der Urkantone
 
-Sobald die Einrichtung regionaler Werkhöfe und die Beschaffung von
-schwerem Material (Art. 7 Abs. 1 VTN) notwendig werden, stellt das
-Justizdepartement dem Regierungsrat einen entsprechenden Antrag.
-Art. 3
+<sup>1</sup> In Notfällen legt das Laboratorium der Urkantone den Umfang der durchzuführenden Kontrollen fest, erhebt oder organisiert die erforderlichen Wasserproben und entscheidet über die Nutzbarkeit von Wasser als Trinkwasser.
 
-Amt für Umweltschutz
+###### Art. 4 Kantonspolizei
 
-Das Amt für Umweltschutz vollzieht die Verordnung über die Sicherstellung
-der Trinkwasserversorgung in Notlagen, soweit nicht ausdrücklich eine
-andere Vollzugsbehörde bestimmt ist. Es ist namentlich zuständig für:
-a. die Erstellung der Inventare über die Wasserversorgungsanlagen,
-Grundwasservorkommen und Quellen, die sich für die Trinkwasserversorgung in Notlagen eignen (Art. 8 VTN);
-b. die Koordination der Ausbildung für das Personal.
-Art. 4
+<sup>1</sup> Die Kantonspolizei koordiniert die Abgabe der vom Bund gelieferten ABC-Schutzausrüstung an das Personal, das Aufgaben nach der Verordnung über die Sicherstellung der Trinkwasserversorgung in Notlagen wahrnimmt (Art. 6 VTN).
 
-Labor der Urkantone
+###### Art. 5 Aufhebung bisherigen Rechts
 
-In Notfällen legt das Laboratorium der Urkantone den Umfang der
-durchzuführenden Kontrollen fest, erhebt oder organisiert die erforderlichen
-Wasserproben und entscheidet über die Nutzbarkeit von Wasser als
-Trinkwasser.
+<sup>1</sup> Die Ausführungsbestimmungen über die Sicherstellung der Trinkwasserversorgung in Notlagen vom 6. April 1993[^3] werden aufgehoben.
 
-AB über die Sicherstellung der Trinkwasserversorgung in Notlagen
+###### Art. 6 Inkrafttreten
 
-Art. 5
+<sup>1</sup> Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Mai 2006 in Kraft.
 
-540.311
+OGS 2006, 44
 
-Amt für Zivilschutz
+# Änderungstabelle - Nach Beschluss
 
-Das Amt für Zivilschutz koordiniert die Abgabe der vom Bund gelieferten ACSchutzausrüstung an das Personal, das Aufgaben nach der Verordnung
-über die Sicherstellung der Trinkwasserversorgung in Notlagen wahrnimmt
-(Art. 6 VTN).
-Art. 6
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 08.05.2006 | 01.05.2006 | Erlass | Erstfassung | OGS 2006, 44 |
 
-Inkrafttreten
+# Änderungstabelle - Nach Artikel
 
-Diese Ausführungsbestimmungen treten am 1. Mai 1993 in Kraft.
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.05.2006 | 01.05.2006 | Erstfassung | OGS 2006, 44 |
 
-1
-2
-3
-
-LB XXII, 272
-SR 531.32
-LB XIII, 1
+[^1]: SR 531.32
+[^2]: GDB 783.11
+[^3]: OGS 1993, 106
