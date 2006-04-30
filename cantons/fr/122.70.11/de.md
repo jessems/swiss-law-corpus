@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/23069/de"
+version: "2006-05-01"
+source: "https://www.lexfind.ch/tolv/23071/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -121,11 +121,8 @@ Personal und Organisation, einer Person, die für eine einer Dienstchefin
 oder einem Dienstchef unterstellte Organisationseinheit verantwortlich ist,
 die Befugnisse einer Dienstchefin oder eines Dienstchefs übertragen.
 Art. 5
-
 Höhere Kader (Art. 8 Bst. d StPG)
-
 1 Höhere Kader im Sinne des StPG sind:
-
 a) die in Artikel 4 Abs. 1 und 2 bezeichneten Personen;
 b) die von der Direktion oder der Anstalt nach Stellungnahme des Amtes
 für Personal und Organisation bezeichneten Mitarbeiterinnen und
@@ -308,6 +305,7 @@ Beförderung besetzt wird. In diesem Fall kann die interne Ausschreibung
 auf die betreffenden Verwaltungseinheiten beschränkt werden.
 3 Bei offenen Stellen, die für weniger als ein Jahr zu besetzen sind, kann
 die Anstellungsbehörde ganz auf die Ausschreibung verzichten.
+
 Art. 16
 b) Rückgriff auf Personalvermittlungsunternehmen
 1 Das Amt für Personal und Organisation erstellt eine Liste der
@@ -351,11 +349,8 @@ Staatspersonal – R
 4 Die Mehrkosten gehen zu Lasten des Budgets der Anstellungsbehörde.
 
 Art. 17
-
 c) Ausschreibung
-
 1 Eine Stelle wird ausgeschrieben, sobald der Zeitpunkt bestimmt ist, ab
-
 dem sie frei ist.
 2 Die Ausschreibung erfolgt in Form eines Inserates, das insbesondere die
 zu besetzende Stelle, die Anforderungen der Stelle und die
@@ -588,7 +583,7 @@ freier Wahl mit einer Bewilligung zur Berufsausübung im Kanton
 Freiburg.
 Art. 27
 c) Unzureichender Gesundheitszustand (Art. 28 StPG)
-1 Erlaubt es der Gesundheitszustand der angestellten Person nicht, die
+Erlaubt es der Gesundheitszustand der angestellten Person nicht, die
 vorgesehene Tätigkeit auf Dauer auszuüben, so wird der Vertrag hinfällig.
 2 Die Anstellungsbehörde informiert die angestellte Person umgehend auf
 schriftlichem Wege.
@@ -598,6 +593,7 @@ der auf den Erhalt der Mitteilung folgenden Woche.
 4 Eine Falschangabe zum Gesundheitszustand gilt als wichtiger
 Entlassungsgrund im Sinne von Artikel 44 StPG und von Artikel 32 dieses
 Reglements.
+1
 
 12
 
@@ -906,8 +902,11 @@ Leistungen des Staates die Entschädigung nach Artikel 34.
 6 Bei teilweiser Versetzung in den Ruhestand werden die Leistungen des
 Staates in jedem Fall im entsprechenden Verhältnis angepasst.
 Art. 39
+
 c) Förderung der freiwilligen Pensionierung (Art. 55 StPG)
+
 1 Die Massnahme zur Förderung der freiwilligen Pensionierung kann für
+
 das gesamte Personal oder für besondere Kategorien eingeführt werden.
 
 18
@@ -1491,11 +1490,8 @@ Prämie der obligatorischen Unfallversicherung (UVG)
 Der UVG-Prämienanteil für Nichtberufsunfälle geht zu Lasten des
 Personals. Er wird direkt vom Gehalt abgezogen.
 Art. 79
-
 Feststellung des Unfalls oder der Berufskrankheit
-
 1 Die Feststellung des Unfalls oder der Berufskrankheit einer Mitarbeiterin
-
 oder eines Mitarbeiters erfolgt gemäss den Artikeln 53–60 der Verordnung
 des Bundes über die Unfallversicherung (UVV).
 2 Die Mitarbeiterin oder der Mitarbeiter lässt der Dienstchefin oder dem
@@ -1546,8 +1542,7 @@ der
 Niederkunft
 bezogenen
 Mutterschaftsurlaubs kann nicht weiter aufgeteilt werden.
-2
-Die Mitarbeiterin kann bis zu 4 Wochen ihres bezahlten
+2 Die Mitarbeiterin kann bis zu zwei Wochen ihres bezahlten
 Mutterschaftsurlaubs vor dem voraussichtlichen Zeitpunkt der Niederkunft
 beziehen. Reicht der Rest des bezahlten Mutterschaftsurlaubs nicht aus, um
 die 16 Wochen nach der Niederkunft abzudecken, kann die Mitarbeiterin
@@ -1643,9 +1638,13 @@ Vorgesetzte oder den direkten Vorgesetzten frühzeitig zu benachrichtigen.
 Gehaltssystem
 1. Gehaltsskalen und ausserordentliche Gehaltsskalen
 Art. 89
+
 Struktur der Gehaltsskalen (Art. 80 StPG)
+
 1 Die allgemeine Gehaltsskala umfasst 36 Gehaltsklassen.
-2 Die Anzahl Klassen der Sondergehaltsskala wird entsprechend der
+2
+
+Die Anzahl Klassen der Sondergehaltsskala wird entsprechend der
 Einreihung der betroffenen Funktionen festgesetzt.
 3 Die einzelnen Gehaltsklassen sind in je 20 Gehaltsstufen unterteilt. Die
 Gehaltsstufen können in halbe Stufen unterteilt werden.
@@ -1663,6 +1662,7 @@ Staatspersonal – R
 
 Er legt die ausserordentlichen Gehaltsskalen in den besonderen
 Regelungen für die betreffenden Personalkategorien fest.
+
 Art. 91
 Teuerungsanpassung (Art. 81 StPG)
 1 Der Staatsrat entscheidet jedes Jahr über die Anpassung der
@@ -1791,7 +1791,7 @@ periodisch einen Bericht über die in Anwendung der Absätze 1 und 2
 getroffenen Entscheide und fügt diesem Bericht seine Stellungnahme bei.
 Art. 99
 c) Ausrichtung in Form einer Gehaltszulage (Art. 84 StPG)
-Die Arbeitsmarktzulage kann in Form einer Gehaltszulage gewährt
+1 Die Arbeitsmarktzulage kann in Form einer Gehaltszulage gewährt
 werden, die maximal 20 % des für die Funktion vorgesehenen
 Höchstgehalts einschliesslich dreizehntes Monatsgehalt betragen darf.
 2 Der Staatsrat entscheidet auf Antrag der Anstellungsbehörde und nach
@@ -1801,8 +1801,6 @@ Gewährung und die Höhe der Arbeitsmarktzulage.
 Gegenstand eines regelmässigen Berichts der Anstellungsbehörde
 zuhanden des Staatsrates. Das Amt für Personal und Organisation nimmt
 dazu Stellung.
-1
-
 Art. 100 Ausrichtung an eine ganze Personalkategorie (Art. 84 StPG)
 1 Die Arbeitsmarktzulage kann einer Gruppe von Mitarbeiterinnen und
 Mitarbeitern ausgerichtet werden, die dieselbe Funktion ausüben, wenn es
@@ -2006,8 +2004,12 @@ staatlichen Zulage bis zur Höhe einer vollen Zulage festgesetzt, und zwar
 im Verhältnis des Beschäftigungsgrads der bei der subventionierten
 Institution beschäftigten Person.
 9. Dienstaltersgeschenk (Art. 98 StPG)
-Art. 113 Wert und Form
+Art. 113
+
+Wert und Form
+
 1 Das Dienstaltersgeschenk entspricht dem Wert eines Monatsgehalts oder
+
 eines bezahlten Urlaubs von einem Monat (20 Arbeitstage). Es wird im
 Verhältnis des im Anstellungsvertrag festgelegten Beschäftigungsgrads
 oder für das Lehrpersonal im Verhältnis des durchschnittlichen
@@ -2093,16 +2095,12 @@ der damit verbundenen Auslagen.
 a) die Dienstchefinnen oder Dienstchefs für Dienstreisen innerhalb der
 Schweiz;
 b) die Direktion oder Anstalt für Dienstreisen ins Ausland.
-Art. 120
-
-Vergütete Kosten
-
+Art. 120 Vergütete Kosten
 1 Die Reisekosten sind auf das Notwendige zu beschränken.
 2 Nur die der Mitarbeiterin oder dem Mitarbeiter tatsächlich entstandenen
 Auslagen werden vergütet.
 3 Die Auszahlung der Vergütung kann jederzeit von der Vorlage von
 Belegen abhängig gemacht werden.
-
 Art. 121 Abrechnung und Auszahlung
 Die Entschädigung wird in der Regel Ende Monat zusammen mit dem
 Gehalt aufgrund einer Abrechnung ausbezahlt, die die Mitarbeiterin oder
@@ -2144,7 +2142,7 @@ Privatfahrzeuges ist die Dienstchefin oder der Dienstchef zuständig. Für
 die allgemeine Bewilligung der Benützung eines Privatfahrzeugs ist die
 Direktion oder Anstalt zuständig.
 Art. 124 b) Allgemeine Bewilligung
-Die allgemeine Bewilligung wird Mitarbeiterinnen oder Mitarbeitern
+1 Die allgemeine Bewilligung wird Mitarbeiterinnen oder Mitarbeitern
 erteilt, wenn ihre Funktion häufige Reisen erfordert.
 2
 Die
@@ -2159,7 +2157,6 @@ eine Teilkaskoversicherung für Diebstahl, Feuer und Glasbruch
 abgeschlossen haben.
 3 Die Mitarbeiterin oder der Mitarbeiter muss sich zudem verpflichten, das
 Fahrzeug während der ganzen Dienstreise selber zu lenken.
-1
 
 45
 
@@ -2189,6 +2186,7 @@ Verkehrsmitteln ein Halbtax-Abonnement der SBB lohnen würde,
 berechnet die Mitarbeiterin oder der Mitarbeiter, die oder der ein HalbtaxAbonnement besitzt, den vollen Fahrpreis für die jeweiligen Dienstreisen,
 bis die Abonnementskosten gedeckt sind. Dazu ist eine Abrechnung
 aufzustellen.
+
 Art. 126 b) Privatfahrzeuge
 1 Ist einer Mitarbeiterin oder einem Mitarbeiter die Benützung des eigenen
 Fahrzeugs für eine Dienstreise bewilligt worden, so erhält sie oder er eine
@@ -2604,12 +2602,8 @@ der dem bisherigen Gehalt am nächsten liegenden höheren
 Gehaltsstufe.
 2 Die Gewährung der jährlichen Gehaltserhöhung gemäss den Artikeln
 103–106 StPR erfolgt nach dem Wechsel gemäss Absatz 1.
-Art. 153
-
-Festsetzung des Gehalts in der neuen Sondergehaltsskala
-
+Art. 153 Festsetzung des Gehalts in der neuen Sondergehaltsskala
 1 Am 1. Januar 2004 erfolgt der Wechsel von der bisherigen Besoldung
-
 ausser Klasse zur neuen Sondergehaltsskala nach den folgenden
 Grundsätzen:
 

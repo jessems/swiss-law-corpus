@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.11"
 title: "Reglement über das Staatspersonal"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/23069/fr"
+version: "2006-05-01"
+source: "https://www.lexfind.ch/tolv/23071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5246"
 format: "pdf"
 ---
@@ -213,8 +213,11 @@ peuvent édicter des directives de gestion concernant le personnel qu’elles
 sont appelées à gérer, sous réserve du préavis du Service du personnel et
 d’organisation et de l’approbation de la Direction ou de l’établissement.
 Art. 11
+
 Préavis (art. 12 et 13 LPers)
+
 1 Le Service du personnel et d’organisation préavise les décisions prises à
+
 l’égard d’un collaborateur ou d’une collaboratrice par les autorités
 d’engagement, ainsi que dans tous les cas expressément prévus par le
 présent règlement.
@@ -261,11 +264,8 @@ fonds d’entraide sociale.
 CHAPITRE III
 Procédure d’engagement
 Art. 14
-
 Conditions générales (art. 25 LPers)
-
 1 L’engagement d’un collaborateur ou d’une collaboratrice ne peut avoir
-
 lieu que si le poste à pourvoir figure au budget ou est garanti, tant sous
 6
 
@@ -654,11 +654,8 @@ collaboratrice.
 5 La décision de renvoi prend effet dès sa réception par le collaborateur ou
 la collaboratrice.
 Art. 33
-
 Suppression de poste (art. 47 LPers)
-
 1 Est considérée comme suppression de poste :
-
 a) la suppression totale ou partielle d’un poste garanti dans le contrat
 d’engagement ;
 b) la modification durable et importante du cahier des charges du titulaire
@@ -1085,11 +1082,8 @@ collaborateur ou la collaboratrice en avise immédiatement le chef ou la
 cheffe de service. Sont réservées les dispositions spéciales applicables au
 personnel enseignant.
 Art. 63
-
 Réduction
-
 1 La durée des vacances est réduite si, au cours de l’année, le collaborateur
-
 ou la collaboratrice a été empêché-e de travailler durant plus de deux mois
 au total. Dans ce cas, les deux premiers mois d’absence ne sont pas pris en
 considération pour le calcul de la réduction.
@@ -1135,8 +1129,11 @@ l’article 65.
 5 L’autorisation de report au-delà de la moitié des vacances doit être
 préalable et donnée par écrit, sur le préavis de l’entité de gestion.
 Art. 65
+
 Remplacement en argent
+
 1 Tant que durent les rapports de service, les vacances ne peuvent être
+
 remplacées par des prestations en argent ou d’autres avantages.
 2 Lorsque ces rapports cessent en cours d’année, les vacances qui n’ont pas
 été prises sont compensées par un supplément de traitement correspondant
@@ -1223,7 +1220,7 @@ congé ne peut être pris que lors de l’événement qui le justifie et les jou
 qui le suivent.
 Art. 68
 b) Autres cas (art. 118 LPers)
-La compétence d’accorder des congés payés de courte durée pour
+1 La compétence d’accorder des congés payés de courte durée pour
 d’autres motifs que ceux qui sont prévus à l’article 67 appartient :
 a) aux chefs ou cheffes de service, pour des congés allant jusqu’à un jour
 par an, lorsqu’il s’agit d’obligations du collaborateur ou de la
@@ -1237,8 +1234,6 @@ gestion, pour les congés payés de six à quinze jours.
 concernant l’octroi de congés pour des motifs déterminés (par ex. : cours
 « Jeunesse et Sport »). La compétence d’accorder des congés dans le cadre
 de telles directives appartient aux chefs et cheffes de service.
-1
-
 Art. 69
 Congés payés de longue durée (art. 118 LPers)
 1 La compétence d’octroyer des congés payés d’une durée supérieure à
@@ -1261,11 +1256,8 @@ c) l’obligation de remboursement en cas de départ du collaborateur ou de
 la collaboratrice dans un délai déterminé après la fin du congé payé.
 4 Le règlement sur la formation continue du personnel est réservé.
 Art. 70
-
 Congés non payés (art. 120 LPers)
-
 1 La compétence d’octroyer des congés non payés appartient :
-
 a) aux chefs ou cheffes de service, pour les congés de moins de dix jours ;
 b) aux entités de gestion, sur le préavis du service concerné, pour les
 congés de onze à vingt jours ;
@@ -1292,9 +1284,10 @@ année civile pour l’ensemble des charges assumées par un collaborateur ou
 une collaboratrice.
 Art. 73
 Absence supplémentaire
-1 Les jours d’absence dépassant la durée du congé payé doivent être
+Les jours d’absence dépassant la durée du congé payé doivent être
 imputés sur les vacances ou doivent faire l’objet d’une demande de congé
 non payé.
+1
 
 28
 
@@ -1314,7 +1307,6 @@ charge.
 8. Années de service (art. 47 al. 4 LPers)
 Art. 75
 1 Comptent comme années de service toutes les années durant lesquelles le
-
 collaborateur ou la collaboratrice a travaillé pendant six mois au moins et a
 perçu pour cette activité un traitement mensualisé.
 2 Toutefois, en cas d’interruption d’activité de plus de deux ans, les années
@@ -1412,7 +1404,7 @@ a) Personnel engagé pour une durée indéterminée
 1 Sous réserve de l’alinéa 2, le congé de maternité peut être pris en partie
 avant et en totalité ou en partie après l’accouchement. La part du congé de
 maternité prise après l’accouchement n’est pas fractionnable.
-2 La collaboratrice peut prendre jusqu’à quatre semaines de son congé payé
+2 La collaboratrice peut prendre jusqu’à deux semaines de son congé payé
 de maternité avant la date présumée de l’accouchement. Si le solde du
 congé payé de maternité n’est pas suffisant pour couvrir les seize semaines
 qui suivent l’accouchement, les semaines non couvertes sont, sur requête
@@ -1510,12 +1502,10 @@ fonction de la classification des fonctions concernées.
 être subdivisés en demi-paliers.
 Art. 90
 Publication (art. 79 LPers)
-Le Conseil d’Etat fixe l’échelle générale et l’échelle spéciale des
+1 Le Conseil d’Etat fixe l’échelle générale et l’échelle spéciale des
 traitements par voie d’ordonnance.
 2 Il fixe les barèmes particuliers dans les réglementations spécifiques aux
 catégories de personnel concernées.
-1
-
 Art. 91
 Adaptation au renchérissement (art. 81 LPers )
 1 Le Conseil d’Etat rend chaque année une décision relative à l’adaptation
@@ -1793,12 +1783,8 @@ Le nouveau traitement est fixé conformément à l’article 87 LPers.
 L’ancien traitement n’est pas garanti.
 3 Sont réservés les cas soumis aux articles 34 et 35 LPers.
 8. Allocation d’employeur pour enfant (art. 96 LPers)
-Art. 110
-
-Montant
-
+Art. 110 Montant
 1 Le montant de l’allocation est de :
-
 a) 150 francs pour chacun des deux premiers enfants ;
 b) 75 francs pour le troisième enfant et chacun des suivants.
 2 L’allocation est versée en proportion du taux d’activité du collaborateur
@@ -1852,12 +1838,8 @@ Sur la base des indications de l’autorité d’engagement à l’entité de ge
 responsable du versement des salaires, la gratification d’ancienneté est
 payée le mois de l’échéance du droit. A défaut d’indications, la
 gratification d’ancienneté est versée intégralement en argent.
-Art. 115
-
-Modalités de la prise du congé payé
-
+Art. 115 Modalités de la prise du congé payé
 1 Le congé payé peut être pris en une fois ou fractionné. La date de la prise
-
 de congé est fixée en fonction des besoins du service par le chef ou la
 cheffe de service, sur la proposition du collaborateur ou de la
 collaboratrice.
@@ -2020,8 +2002,12 @@ du personnel et d’organisation, l’octroi d’une indemnité supplémentaire 
 collaborateur ou à la collaboratrice qui utilise régulièrement son véhicule
 pour des transports de matériel ou sur des chemins difficiles.
 C. Indemnité de subsistance et de logement
-Art. 128 Droit à l’indemnité
+Art. 128
+
+Droit à l’indemnité
+
 1 Donne droit à l’indemnité de subsistance et de logement tout déplacement
+
 de service qui empêche le collaborateur ou la collaboratrice de prendre ses
 repas ou de loger au lieu habituel.
 2 Est considéré comme un empêchement de prendre son repas à son
@@ -2133,8 +2119,12 @@ ponctuelles prévues à l’article 48 pour le travail accompli, dans le cadre d
 l’horaire ordinaire, la nuit, le dimanche ou un jour chômé ne sont versées à
 ces surveillants et surveillantes que pour le montant dépassant l’indemnité
 forfaitaire mensuelle.
-Art. 137 Gardes-faune
+Art. 137
+
+Gardes-faune
+
 1 En lieu et place des indemnités prévues par les articles 48, 57 et 58, les
+
 gardes-faune touchent une indemnité forfaitaire mensuelle dont le montant
 est fixé dans l’annexe III du présent règlement.
 2…
@@ -2684,11 +2674,11 @@ la collaboratrice marié-e
 ou assumant, en vertu
 d’obligations légales,
 l’entretien de personnes
-1350 francs
 vivant dans son ménage
+1350 francs
 – pour tout autre
-338 francs
 collaborateur ou toute
+338 francs
 autre collaboratrice
 Indemnité de subsistance (art. 129)
 – pour le petit déjeuner
@@ -2716,9 +2706,9 @@ centrale (art. 136)
 – pour les surveillants et
 surveillantes engagés
 jusqu’au 1er janvier 1992,
-428 francs
 indice de novembre 1996
 par mois
+428 francs
 Indemnité de service des gardes-faune (art. 137)
 – par mois
 445 francs
@@ -2733,14 +2723,13 @@ d’encouragement des inventions et suggestions du personnel
 Dispositions diverses]
 6. Formation professionnelle (LStP art. 48)
 Art. 135 Initiative et coordination
-Les Directions, les établissements et le Service du personnel et
+1 Les Directions, les établissements et le Service du personnel et
 d’organisation étudient et proposent au Conseil d’Etat les mesures propres
 à améliorer la formation des collaborateurs.
 2 Le Service du personnel et d’organisation coordonne l’ensemble des
 mesures relatives à la formation professionnelle, prête son concours aux
 services et informe, selon la procédure de l’article 10, les collaborateurs
 des possibilités de formation existantes.
-1
 
 58
 
@@ -2803,11 +2792,13 @@ l’intérêt prépondérant de l’Etat, celui-ci peut renoncer à exiger la
 restitution de ces prestations.
 7. Inventions et suggestions
 Art. 143 Inventions
-1 L’article 332 du code des obligations s’applique par analogie aux
+L’article 332 du code des obligations s’applique par analogie aux
 inventions du collaborateur.
 2 Au surplus, lorsqu’une invention au sens de l’article 332 al. 1 du code
 des obligations présente une valeur économique notable pour l’Etat, le
 Conseil d’Etat alloue une récompense équitable à l’auteur.
+1
+
 Art. 144 Suggestions
 1 Lorsqu’un collaborateur formule une suggestion propre à améliorer les
 méthodes ou les moyens de travail de manière durablement avantageuse
@@ -2820,3 +2811,9 @@ la Commission consultative permanente pour les questions de personnel et
 sur proposition de la Direction intéressée.
 
 60
+
+Personnel de l'Etat – R
+
+122.70.11
+
+61
