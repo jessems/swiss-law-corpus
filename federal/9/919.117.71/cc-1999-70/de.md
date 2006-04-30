@@ -4,8 +4,8 @@ sr: "919.117.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/70"
 title: "Verordnung vom 7. Dezember 1998 über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung)"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20040101-de-pdf-a.pdf"
+version: "2006-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/70/20060501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-70-20060501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ von landwirtschaftlichen Daten
 919.117.71
 
 (Landwirtschaftliche Datenverordnung)
-vom 7. Dezember 1998 (Stand am 22. Dezember 2003)
+vom 7. Dezember 1998 (Stand am 21. März 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 177 Absatz 1 und 185 Absätze 2 und 3
-des Landwirtschaftsgesetzes1
+des Landwirtschaftsgesetzes vom 29. April 19981
 sowie Artikel 25 des Bundesstatistikgesetzes vom 9. Oktober 19922,
 verordnet:
 
@@ -81,16 +81,19 @@ Landwirtschaft
 betreffend die Minimalbetriebsgrösse erfüllen; die Daten sind im Anhang 2
 (Nummern I bis VI) aufgeführt;
 b.3 Daten, die dem Vollzug des Landwirtschaftsgesetzes dienen, insbesondere
-Daten für die Gewährung von Beiträgen (Anhang 2, Nummer VIII bis XVII)
-sowie die Administration der Milchkontingentierung (Anhang 2, Nummer VII);
+Daten für die Gewährung von Beiträgen (Anhang 2, Nummern I–VI, VIII–
+XVII) sowie für die Administration der Milchkontingentierung (Anhang 2,
+Nummern I–V);
 c.
 
-Daten für die Realisierung der Erhebungen nach der Verordnung vom 30.
-Juni 19934 über die Durchführung von statistischen Erhebungen des Bundes,
-im Rahmen ihrer Mitwirkungspflicht;
+Daten für die Realisierung der Erhebungen nach der Verordnung vom
+30. Juni 19934 über die Durchführung von statistischen Erhebungen des
+Bundes, im Rahmen ihrer Mitwirkungspflicht;
 
 d.5 Daten, für die Strukturverbesserungsmassnahmen und die Betriebshilfe als
-soziale Begleitmassnahme (Anhang 2, Nummer XX und XXI).
+soziale Begleitmassnahme (Anhang 2, Nummer XX und XXI);
+e.6 Daten zu Tierhaltungen mit Klauentieren nach Art. 6 Bst. o der Tierseuchenverordnung vom 27. Juni 19957, die dem Vollzug des Tierseuchengesetzes vom 1. Juli 19668 dienen, soweit die Daten nicht schon im Rahmen
+von Abs. 1 Bst. a und b erfasst wurden (Anhang 2, Nummern I und II).
 2 Die
 
 Betriebsstrukturdaten werden bei der Bewirtschafterin oder dem Bewirtschafter des Betriebes erhoben.
@@ -107,22 +110,11 @@ b.
 Daten über die Erträge der Apfel- und Birnenkulturen der Schweiz nach der
 Verordnung über die Durchführung von statistischen Erhebungen des Bundes (Anhang 2, Nummer XVIII).
 
-4 Die Administrationsstellen Milchkontingentierung (ASMK) erheben die Milchkon-
+4 Die Administrationsstellen Milchkontingentierung (ASMK) erheben und verwalten
 
-tingentierungsdaten sämtlicher Produzenten. Die Daten sind im Anhang 2 (Nummer
-VII) aufgeführt.
-5 Die
-
-Administrationsstelle Milchbeihilfen (ASMB) erhebt die Daten über die
-Milchverwertung. Die Daten sind in Anhang 3 (Nummern I bis VI) aufgeführt.6
-
-6 Die akkreditierten Zertifizierungsstellen (ZSBIO) nach Artikel 28 der Bio-Ver-
-
-ordnung vom 22. September 19977 erheben die Daten über die kontrollierten Produktions-, Aufbereitungs- und Einfuhrunternehmen. Die Daten sind in Anhang 3
-(Nummer VII) aufgeführt.8
-7 Die akkreditierten Zertifizierungsstellen (ZSAOP) nach Artikel 18 der GUB/GGA-
-
-Verordnung vom 28. Mai 19979 erheben die Daten über die Produktions-, Aufbereitungs- und Veredelungsbetriebe. Für die ZSAOP gelten die Artikel 4 und 7 nicht.
+die Milchkontingentierungsdaten der Produzenten, die der Milchkontingentierung
+unterstellt sind. Die Daten sind in Anhang 2 (Nummer VII) aufgeführt.9
+5 Die Administrationsstelle Milchbeihilfen (ASMB) erhebt:
 
 3
 4
@@ -131,26 +123,45 @@ Verordnung vom 28. Mai 19979 erheben die Daten über die Produktions-, Aufbereit
 7
 8
 9
+10
 
 2
 
-Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 3554).
+a.
+
+die Daten über die Milchverwertung. Die Daten sind in Anhang 3 (Nummern I–VI) aufgeführt;
+
+b.
+
+alle Milchproduktionsdaten (Anhang 2, Nummer VII) und Vertragsdaten bei
+den Meldepflichtigen.10
+
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 SR 431.012.1
 Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3554).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
-SR 910.18
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
-SR 910.12
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+SR 916.401
+SR 916.40
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 
 Landwirtschaftliche Datenverordnung
 
-Art. 3
-
 919.117.71
+
+6 Die akkreditierten Zertifizierungsstellen (ZSBIO) nach Artikel 28 der Bio-Ver-
+
+ordnung vom 22. September 199711 erheben die Daten über die kontrollierten Produktions-, Aufbereitungs- und Einfuhrunternehmen. Die Daten sind in Anhang 3
+(Nummer VII) aufgeführt.12
+7 Die akkreditierten Zertifizierungsstellen (ZSAOP) nach Artikel 18 der GUB/GGA-
+
+Verordnung vom 28. Mai 199713 erheben die Daten über die Produktions-, Aufbereitungs- und Veredelungsbetriebe. Für die ZSAOP gelten die Artikel 4 und 7 nicht.
+8 Das Bundesamt kann den zuständigen kantonalen Stellen zur Erfassung und Ver-
+
+waltung der Hofdüngerverträge sowie zur Sichtung der damit verbundenen relevanten Betriebsdaten und zur Kontrolle der Hofdüngerflüsse (Anhang 2, Nummern I–V)
+die Bearbeitung der entsprechenden Daten in seinem Informationssystem ermöglichen.14
+Art. 3
 
 Delegation der Erhebung
 
@@ -195,6 +206,23 @@ und vom Bundesamt für Statistik genehmigt werden.
 
 von ihnen elektronisch erfasst, so müssen die Fragebogen oder der Datenkatalog
 vom Bundesamt genehmigt werden.
+11
+12
+13
+14
+
+SR 910.18
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4963).
+SR 910.12
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+
+3
+
+919.117.71
+
+Landwirtschaft
+
 5 Die ZSBIO können dem Bundesamt die geeignetste Form der Erhebung vorschla-
 
 gen, welches diese zu genehmigen hat.
@@ -209,6 +237,10 @@ Zeitpunkt und Häufigkeit der Erhebungen
 1 Die Erhebung der Daten nach Artikel 2 Absatz 1 Buchstaben a und b wird jährlich
 
 anfangs Mai durchgeführt. Das Bundesamt legt den Stichtag fest.
+1bis Die Daten nach Anhang 2 Nummern I und II werden fortlaufend aufgrund der
+
+eingehenden Meldungen (Art. 14 Abs. 1 der Tierseuchenverordnung vom 27. Juni
+199515) aktualisiert, insbesondere auch bei Wechsel des Tierhalters.16
 2 Die Daten nach Artikel 2 Absätze 1 Buchstabe c und 3 werden erhoben:
 
 a.
@@ -223,19 +255,13 @@ c.
 
 für die Ausstossmengen Kernobstsaft nach Bedarf;
 
-3
-
-919.117.71
-
-Landwirtschaft
-
 d.
 
 für die Verarbeitungsdaten wöchentlich oder nach Bedarf; und
 
 e.
 
-für die Erhebungen nach der Verordnung vom 30. Juni 199310 über die
+für die Erhebungen nach der Verordnung vom 30. Juni 199317 über die
 Durchführung von statistischen Erhebungen des Bundes jährlich.
 
 3 Die Daten nach Artikel 2 Absatz 4 werden jährlich erhoben.
@@ -250,13 +276,32 @@ Sömmerung;
 b.
 
 bei den Handelsbetrieben, die Milch und Milchprodukte exportieren,
-wöchentlich, jedoch spätestens innert 30 Tagen nach Abwicklung eines Exportes.
+wöchentlich, jedoch spätestens innert 30 Tagen nach Abwicklung eines
+Exportes.
 
 5 Die Daten nach Artikel 2 Absatz 6 werden nach Bedarf erhoben.
 6 Die Daten nach Artikel 2 Absatz 1 Buchstabe d werden für die Behandlung der
 
-Gesuche um Investitions- und Betriebshilfen erhoben.11
+Gesuche um Investitions- und Betriebshilfen erhoben.18
+
+15
+16
+17
+18
+
+4
+
+SR 916.401
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+SR 431.012.1
+Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3554).
+
+Landwirtschaftliche Datenverordnung
+
 Art. 6
+
+919.117.71
 
 Betriebe mit mehreren Produktionsstätten
 
@@ -271,9 +316,9 @@ Umfang und Zuständigkeit
 1 Die
 
 Erfassung der erhobenen Daten umfasst die Vollständigkeitskontrolle, die
-Ve-rifikation und die Korrektur der Daten, sowie deren Aufnahme auf elektronische
+Verifikation und die Korrektur der Daten, sowie deren Aufnahme auf elektronische
 Datenträger. Der Verzicht auf die Aufnahme auf elektronische Datenträger kann
-vom Bundesamt auf Antrag für die Daten nach Artikel 2 den Absätzen 1 Buchstaben c und d sowie 6 genehmigt werden.12
+vom Bundesamt auf Antrag für die Daten nach Artikel 2 den Absätzen 1 Buchstaben c und d sowie 6 genehmigt werden.19
 
 2 Die Erhebungsorgane erfassen die von ihnen erhobenen Daten.
 3 Die Modalitäten der Erfassung der Daten nach Artikel 2 Absatz 1 Buchstabe c
@@ -281,30 +326,16 @@ vom Bundesamt auf Antrag für die Daten nach Artikel 2 den Absätzen 1 Buchstabe
 werden vom Bundesamt für Statistik und der verantwortlichen Stelle in Zusammenarbeit mit den Kantonen festgelegt.
 4 Das Bundesamt für Statistik steht bei der Datenerfassung beratend zur Verfügung.
 
-10
-11
-12
-
-4
-
-SR 431.012.1
-Eingefügt durch Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3554).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2001
-3554).
-
-Landwirtschaftliche Datenverordnung
-
-Art. 813
-
-919.117.71
+Art. 820
 
 Betriebsregister
 
 1 Das Bundesamt definiert in Absprache mit den Kantonen und den direkt betroffe-
 
 nen Bundesstellen für die Betriebsregister verbindliche Strukturen, einen minimalen
-Datenbestand sowie die notwendigen Regeln zur Erfassung aller Landwirtschaftsbetriebe.
+Datenbestand sowie die notwendigen Regeln zur Erfassung aller Betriebs- und
+Gemeinschaftsformen nach der Landwirtschaftlichen Begriffsverordnung vom
+7. Dezember 199821 (Art. 6–12) und aller Tierhaltungen nach der Tierseuchenverordnung vom 27. Juni 199522 (Art. 6 Bst. o).23
 2 Die Kantone aktualisieren die Betriebsregister und leiten die Daten an das Bundes-
 
 amt in vereinbarter Form und Häufigkeit weiter.
@@ -314,11 +345,47 @@ Art. 9
 
 Weiterleitung der erfassten Daten
 
-1 Die Daten nach Artikel 2 Absatz 1 Buchstabe a sind von den Kantonen jährlich bis
+1 Die Daten sind wie folgt an das Bundesamt weiterzuleiten:
+19
+20
+21
+22
+23
 
-spätestens am 30. September an das Bundesamt weiter zu leiten. Das Bundesamt für
-Statistik hat zur Erfüllung seiner Aufgaben auf diese Daten als auch auf diejenigen
-nach Artikel 8 freien Zugriff.14
+Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 3554).
+Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4963).
+SR 910.91
+SR 916.401
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+
+5
+
+919.117.71
+
+Landwirtschaft
+
+a.
+
+Daten nach Artikel 2 Absatz 1 Buchstabe a: jährlich bis spätestens am
+30. September;
+
+b.
+
+Daten nach Artikel 8 zu Tierhaltungen mit Klauentieren und Tierhaltern
+nach Artikel 6 Buchstabe o der Tierseuchenverordnung vom 27. Juni 199524:
+innert 7 Tagen nach Neuerfassungen und Mutationen der entsprechenden
+Daten;
+
+c.
+
+Daten nach Artikel 8 zu Betriebs- und Gemeinschaftsformen nach den Artikeln 6–12 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember
+199825, die Milch und Milchprodukte in Verkehr bringen: innert Monatsfrist
+nach Neuerfassungen und Mutationen der entsprechenden Daten.26
+
+1bis Das Bundesamt für Statistik hat zur Erfüllung seiner Aufgaben auf die Daten
+nach den Artikeln 2 Absatz 1 Buchstabe a und 8 freien Zugriff.27
 2 Die Daten nach Artikel 2 Absätze 1 Buchstabe b und 5 sind an das Bundesamt
 weiter zu leiten. Die Daten nach Artikel 2 Absatz 1 Buchstabe c sind an das Bundesamt und das Bundesamt für Statistik weiterzuleiten. Diese setzen die Abgabetermine
 fest.
@@ -341,30 +408,37 @@ Art. 11
 
 Verantwortung für die Informationssysteme
 
-1 Das Bundesamt ist für die Entwicklung und den Betrieb seiner Informationssy-
+1 Das Bundesamt ist für die Entwicklung und den Betrieb seiner Informationssys-
 
-steme verantwortlich. Es koordiniert seine Tätigkeiten mit den Erhebungsorganen
+teme verantwortlich. Es koordiniert seine Tätigkeiten mit den Erhebungsorganen
 und den Datenempfängern.
-2 Die ASMB ist für die Entwicklung und den Betrieb ihres Informationssystems ver-
+2 Die ASMB ist für die Entwicklung und den Betrieb seiner Informationssysteme
 
-antwortlich. Sie koordiniert ihre Tätigkeiten mit den Datenempfängern.
-13
-14
+verantwortlich. Sie koordiniert ihre Tätigkeiten mit den Datenlieferanten und Datenempfängern.28
 
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
+24
+25
+26
+27
+28
 
-5
+6
+
+SR 916.401
+SR 910.91
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006, mit Ausnahme
+von Bst. b, welcher am 1. Jan. 2007 in Kraft tritt (AS 2006 897).
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+
+Landwirtschaftliche Datenverordnung
 
 919.117.71
 
-Landwirtschaft
+3 Der EDV-Dienstleistungserbringer des Eidgenössischen Volkswirtschaftsdeparte-
 
-3 Das Bundesamt für Informatik und Telekommunikation unterstützt das Bundesamt
-
-in technischer Hinsicht in der Entwicklung und dem Betrieb der Informationssysteme.15
+mentes unterstützt das Bundesamt in technischer Hinsicht in der Entwicklung und
+dem Betrieb der Informationssysteme.29
 Art. 12
 
 Eingabe und Mutation der Daten
@@ -372,9 +446,11 @@ Eingabe und Mutation der Daten
 1 Das Bundesamt liest die von den Erhebungsorganen erfassten und weitergeleiteten
 
 Daten nach vorgängiger Prüfung in seine Informationssysteme ein.
-2 Es ist zuständig für die Mutation der eingelesenen Daten und informiert die zu-
+2 Es
 
-ständigen Erhebungsorgane über Änderungen.
+ist zuständig für die Mutation der eingelesenen Daten und informiert die
+zuständigen Erhebungsorgane über Änderungen.
+
 3 Die ASMB liest die erhobenen Daten nach vorgängiger Prüfung in ihr Informati-
 
 onssystem ein und ist zuständig für die Mutationen.
@@ -387,7 +463,7 @@ Daten der Informationssysteme
 3 aufgeführt.
 2 Die Daten des Informationssystems über die Milchverwertung sind in Anhang 3
 
-(Nummern I bis VI) aufgeführt.16
+(Nummern I bis VI) aufgeführt.30
 
 3. Kapitel:
 Verwendung, Weitergabe und Veröffentlichung der Daten
@@ -424,67 +500,66 @@ Evaluation bestehender und Vorbereitung neuer Massnahmen.
 
 2 Die ASMB verwendet die Daten des Informationssystems zur Erfüllung der im
 
-Leistungsauftrag (Art. 18 der V vom 7. Dez. 199817 über Zielpreis, Zulagen und
+Leistungsauftrag (Art. 18 der V vom 7. Dez. 199831 über Zielpreis, Zulagen und
 Beihilfen im Milchbereich) festgehaltenen Aufgaben.
 
-15
-16
-17
+29
+30
+31
 
-6
-
-Fassung gemäss Anhang Ziff. II 16 der Bundesinformatikverordnung vom 23. Febr. 2000,
-in Kraft seit 1. April 2000 [AS 2000 2227].
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4963).
 SR 916.350.2. Heute: die V über Zulagen und Beihilfen im Milchbereich.
 
-Landwirtschaftliche Datenverordnung
-
-Art. 15
+7
 
 919.117.71
+Art. 15
 
-Bekanntgabe der Daten18
+Landwirtschaft
+
+Bekanntgabe der Daten32
 
 1 Das Bundesamt kann weitergeben:
 
 a.
 
 an das Bundesamt für Statistik: sämtliche Daten der Informationssysteme
-mit Ausnahme der Daten zu den Strukturverbesserungsmassnahmen und Betriebshilfen (Anhang 2, Nummer XX und XXI) und Daten über den Ertrag
-und die Schätzung des Ertrages der Apfel- und Birnenkulturen der Schweiz
-sowie Daten über die Kernobstbuchführung (Anhang 2, Nummern XVIII
-und XIX) für die Durchführung des Mehrjahresprogramms der statistischen
-Tätigkeiten;
+mit Ausnahme der Daten zu den Strukturverbesserungsmassnahmen und
+Betriebshilfen (Anhang 2, Nummer XX und XXI) und Daten über den
+Ertrag und die Schätzung des Ertrages der Apfel- und Birnenkulturen der
+Schweiz sowie Daten über die Kernobstbuchführung (Anhang 2, Nummern
+XVIII und XIX) für die Durchführung des Mehrjahresprogramms der statistischen Tätigkeiten;
 
-b.19 an das Bundesamt für wirtschaftliche Landesversorgung: Daten zur
+b.33 an das Bundesamt für wirtschaftliche Landesversorgung: Daten zur
 Betriebsidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen, zu den Arbeitskräften und zur Milchkontingentierung (Anhang 2,
 Nummern I und III–VII) sowie Daten über die Milchbeihilfen (Anhang 3,
 Nummern I–VI) und die Lagerhaltung von Obst und Obstprodukten
 (Anhang 2, Nummer XIX) für die Planung der Ernährungssicherung;
-c.20 an die Eidgenössische Alkoholverwaltung: Daten zur Betriebsidentifikation,
+c.34 an die Eidgenössische Alkoholverwaltung: Daten zur Betriebsidentifikation,
 zur Personenidentifikation, zum Tierbestand, zu den Anbauflächen inkl.
 Rebflächen in Steil- und Terrassenlagen, Hochstamm-Feldobstbäumen und
 zu den Arbeitskräften (Anhang 2, Nummern I bis III, V, VI und IX) für die
 Zuerkennung und die Überwachung des steuerfreien Eigenbedarfs an
 Branntwein;
-d.21 an die Oberzolldirektion: Daten zur Betriebsidentifikation, zur Personenidentifikation, zum Tierbestand, zur Sömmerung und zu den Anbauflächen
+d.35 an die Oberzolldirektion: Daten zur Betriebsidentifikation, zur Personenidentifikation, zum Tierbestand, zur Sömmerung und zu den Anbauflächen
 (Anhang 2, Nummern I bis V) für die Mineralölsteuerrückerstattung sowie
 Daten über exportierte Milch und Milchprodukte (Anhang 3, Nummern I bis
 V) für den Massnahmenvollzug Milchbeihilfen;
-e. 22 an das Bundesamt für Umwelt, Wald und Landschaft: Daten zur Betriebsidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen und
-zu den Auszahlungsdaten (Anhang 2, Nummern I, III–V, IX, XI, XIII–XVII)
-sowie der Lagerhaltung von Obst und Obstprodukten für die Evaluation bestehender und die Vorbereitung neuer Massnahmen;
-f. 23 an das Bundesamt für Veterinärwesen, an das Institut für Viruskrankheiten
+e.36 an das Bundesamt für Umwelt: Daten zur Betriebsidentifikation, zum Tierbestand, zur Sömmerung, zu den Anbauflächen und zu den Auszahlungsdaten (Anhang 2, Nummern I, III–V, IX, XI, XIII–XVII) sowie der Lagerhaltung von Obst und Obstprodukten für die Evaluation bestehender und die
+Vorbereitung neuer Massnahmen;
+f.37 an das Bundesamt für Veterinärwesen, an das Institut für Viruskrankheiten
 und Immunprophylaxe, die kantonalen Veterinärämter, den Betreiber der
 TVD und die Milchwirtschaftlichen Inspektions- und Beratungsdienste:
-18
-19
-20
-21
-22
-23
+Daten zur Betriebsidentifikation, zur Personenidentifikation, zum Tier32
+33
+34
+35
+36
+37
+
+8
 
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
 (AS 2000 646).
@@ -494,82 +569,85 @@ Fassung gemäss Ziff. I der V vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002
 (AS 2001 3554).
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4963).
-Fassung gemäss Ziff. I der V vom 12. Januar 2000, in Kraft seit 1. März 2000
-(AS 2000 646).
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 
-7
+Landwirtschaftliche Datenverordnung
 
 919.117.71
 
-Landwirtschaft
-
-Daten zur Betriebsidentifikation, zur Personenidentifikation, zum Tierbestand, zur Sömmerung und Angaben bezüglich der auf dem Betrieb verwerteten Milchmenge (Anhang 2, Nummern I–IV und XVI; Anhang 3,
-Nummern I–IV) für veterinärrechtliche Massnahmen, zur Vollzugsunterstützung (TVD) und Qualitätssicherung und -kontrolle (MIBD);
+bestand, zur Sömmerung und Angaben bezüglich der auf dem Betrieb verwerteten Milchmenge (Anhang 2, Nummern I–IV und XVI; Anhang 3,
+Nummern I–IV) für veterinärrechtliche Massnahmen, zur Vollzugsunterstützung (TVD) und Qualitätssicherung und -kontrolle (MIBD) sowie Daten für
+den Vollzug des Lebensmittelgesetzes vom 9. Oktober 199238 und des
+Anhangs 11 des Abkommens vom 21. Juni 199939 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den
+Handel mit landwirtschaftlichen Erzeugnissen (Anhang 2, Nummern I–V,
+VII und XVI; Anhang 3, Nummern I–VII);
 g.
 
 an das Bundesamt für Sozialversicherung: Daten zur Betriebsidentifikation
-und zur Personenidentifikation (Anhang 2, Nummern I und II) für den Vollzug des Bundesgesetzes vom 20. Juni 195224 über die Familienzulagen in
+und zur Personenidentifikation (Anhang 2, Nummern I und II) für den Vollzug des Bundesgesetzes vom 20. Juni 195240 über die Familienzulagen in
 der Landwirtschaft;
 
-h.
-
-an die ASMK: Daten zur Betriebsidentifikation, zur Personenidentifikation,
+h.41 an die ASMB: Daten zur Betriebsidentifikation, zur Personenidentifikation,
 zum Tierbestand, zur Sömmerung und zu den Anbauflächen (Anhang 2,
-Nummern I–V und VII) für den Vollzug der Milchkontingentierung;
-
-i.25 an die eidgenössischen Forschungsanstalten: Daten der Informationssysteme
-gemäss den Anhängen 2 und 3 in anonymisierter Form, zu Forschungszwecken;
-j. 26 an die kantonalen Landwirtschaftsämter: Daten zur Betriebsidentifikation,
+Nummern I–V) für den Vollzug der Milchkontingentierung;
+i.42 an die eidgenössischen Forschungsanstalten und schweizerischen Hochschulen sowie den Schweizerischen Bauernverband: Daten der Informationssysteme gemäss den Anhängen 2 und 3 in anonymisierter Form, zu Forschungsund Studienzwecken;
+j. 43 an die kantonalen Landwirtschaftsämter: Daten zur Betriebsidentifikation,
 zur Personenidentifikation und zur Milchkontingentierung (Anhang 2,
 Teil 1, Nummern I, II und VII) für den Vollzug der Direktzahlungen sowie
 Daten zum Bestand Obstkulturen (Anhang 2, Teil 1, Nummer XVIII) für den
 Vollzug obstwirtschaftlicher Massnahmen;
-k.27 an die ZSBIO: Daten zur Betriebsidentifikation, zur Personenidentifikation,
+k.44 an die ZSBIO: Daten zur Betriebsidentifikation, zur Personenidentifikation,
 zum Tierbestand, zu den Anbauflächen, zur Milchkontingentierung, zu den
 Öko-Ausgleichsflächen, zur Auszahlung von Öko-Beiträgen und Sömmerungbeiträgen (Anhang 2, Teil 1, Nummern I–V, VII, IX, XI und XVI) für
 den Vollzug der Kontrolle von Bio-Betrieben;
-l.28 an die durch den Bewirtschafter oder die Bewirtschafterin bezeichneten Produzenten- und Branchenorganisationen: Betriebs- und Bewirtschafter- sowie
+l.45 an die durch den Bewirtschafter oder die Bewirtschafterin bezeichneten Produzenten- und Branchenorganisationen: Betriebs- und Bewirtschafter- sowie
 Tier- und Flächendaten gemäss Anhang 2, Nummern I–VI und IX–XVI.
 Dabei legt das Bundesamt die Liste der berechtigten Produzenten- und
 Branchenorganisationen fest;
-m.29 an die zuständigen Kantonschemiker: Daten des Informationssystems
-(Anhang 3, Nummern I bis VI) zum Vollzug der GUB/GGA-Verordnung
-vom 28. Mai 199730.
+38
+39
+40
+41
+42
+43
+44
+45
 
-24
-25
-26
-27
-28
-29
-30
-
-8
-
+SR 817.0
+SR 0.916.026.81
 SR 836.1
-Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 Eingefügt durch Ziff. I der V vom 12. Januar 2000, in Kraft seit 1. März 2000
 (AS 2000 646).
 Eingefügt durch Ziff. I der V vom 31. Mai 2000, in Kraft seit 1. Juli 2000
 (AS 2000 1492).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4963).
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
-SR 910.12
 
-Landwirtschaftliche Datenverordnung
+9
 
 919.117.71
 
-2 Das
+Landwirtschaft
 
-Bundesamt für Umwelt, Wald und Landschaft sowie die eidgenössischen
-landwirtschaftlichen Forschungsanstalten dürfen die Daten nur für nicht personenbezogene Zwecke verwenden.
+m.46 an das Bundesamt für Gesundheit und die für den Vollzug des Lebensmittelgesetzes zuständigen kantonalen Stellen: Daten des Informationssystems
+(Anhang 3, Nummern I–VI) zum Vollzug der GUB/GGA-Verordnung vom
+28. Mai 199747 sowie Daten für den Vollzug des Lebensmittelgesetzes vom
+9. Oktober 1992 und des Anhangs 11 des Abkommens vom 21. Juni 1999
+zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen
+(Anhang 2, Nummern I–V, VII und XVI; Anhang 3, Nummern I–VII);
+n.48 an die zuständigen kantonalen Stellen und die von diesen beauftragten Kontrollorganisationen zur Überwachung der Hofdüngerflüsse die Daten nach
+Anhang 2, Nummern I–IV.
+1bis Das Bundesamt kann einen Online-Zugriff auf Daten von Anhang 2 Nummern I
 
+und II sowie IV–VI für das Bundesamt für Statistik und die zuständigen kantonalen
+Stellen erteilen.49
+2 Das Bundesamt für Umwelt sowie die eidgenössischen landwirtschaftlichen For-
+
+schungsanstalten dürfen die Daten nur für nicht personenbezogene Zwecke verwenden.50
 3 Die Datenempfänger nach Absatz 1 sind in ihrem Aufgabenbereich für den Daten-
 
 schutz verantwortlich.
@@ -594,12 +672,32 @@ Berichtigung falscher Daten
 
 Unrichtige Daten sind von den zuständigen Erhebungs- oder Bundesorganen zu
 berichtigen.
-Art. 1931
+
+46
+47
+48
+49
+50
+
+10
+
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4963). Fassung gemäss Ziff. I
+der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+SR 910.12
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Eingefügt durch Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+Fassung gemäss Ziff. I der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
+
+Landwirtschaftliche Datenverordnung
+
+Art. 1951
+
+919.117.71
 
 Datensicherheit
 
 Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni
-199332 zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 26. September 200333.
+199352 zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 26. September 200353.
 
 5. Kapitel: Schlussbestimmungen
 Art. 20
@@ -613,44 +711,32 @@ beauftragt sind.
 3 Kosten für Massnahmen, welche infolge falscher oder fehlender Angaben anfallen,
 
 gehen zu Lasten der Verursacher.
-
-31
-32
-33
-
-Fassung gemäss Anhang Ziff. II 5 der Bundesinformatikverordnung vom 26. Sept. 2003
-(SR 172.010.58).
-SR 235.11
-SR 172.010.58
-
-9
-
-919.117.71
-Art. 20a34
-
-Landwirtschaft
-
-Übergangsbestimmung zur Änderung vom 26. November 2003
-
-Die Daten nach Artikel 8 Absatz 2 und Artikel 9 Absatz 1 geben die Kantone für die
-Erhebungen des Jahres 2004 auch an das Bundesamt für Statistik weiter.
+Art. 20a54
 Art. 21
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-34
+51
+52
+53
+54
 
-10
+Fassung gemäss Anhang Ziff. II 5 der Bundesinformatikverordnung vom 26. Sept. 2003
+(SR 172.010.58).
+SR 235.11
+SR 172.010.58
+Eingefügt durch Ziff. I der V vom 26. Nov. 2003 (AS 2003 4963). Aufgehoben durch
+Ziff. I der V vom 1. März 2006, mit Wirkung seit 1. Mai 2006 (AS 2006 897).
 
-Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
-
-Landwirtschaftliche Datenverordnung
+11
 
 919.117.71
-Anhang 135
+
+Landwirtschaft
+
+Anhang 155
 
 1
 
@@ -658,42 +744,50 @@ Beteiligte Institutionen am Informationssystem
 
 ASMB
 ASMK
+BAFU
+BAG
 BFS
 BLW
 BWL (ER)
 
 Administrationsstelle Milchbeihilfen
 Administrationsstelle Milchkontingentierung
+Bundesamt für Umwelt
+Bundesamt für Gesundheit
 Bundesamt für Statistik
 Bundesamt für Landwirtschaft
 Bundesamt für wirtschaftliche Landesversorgung,
 Bereich Ernährung
-Bundesamt für Umwelt, Wald und Landschaft
 Bundesamt für Veterinärwesen
 Eidgenössische Alkoholverwaltung
-Eidgenössische landwirtschaftliche Forschungsanstalt
+Eidgenössische landwirtschaftliche Forschungsanstalten
+Hochschulen (Universitäten, ETH, Fachhochschulen)
 Institut für Viruskrankheiten und Immunprophylaxe
-Kantonschemiker
 Kantonale Landwirtschaftsämter
+Zuständige kantonale Stelle für Hofdünger
 Kantonale Veterinärämter
+Kantonale Laboratorien
 Milchwirtschaftliche Inspektions- und Beratungsdienste
 Oberzolldirektion
 Produzenten- und Branchenorganisationen
+Schweizerischer Bauernverband
 Tierverkehrsdatenbank
 akkreditierte Zertifizierungsstellen nach Artikel 28
-der Bio-Verordnung vom 22. September 199736
+der Bio-Verordnung vom 22. September 199756
 
-BUWAL
 BVET
 EAV
 FA
+HS
 IVI
-KC
 KLA
+KSH
 KVA
+KL
 MIBD
 OZD
 PBO
+SBV
 TVD
 ZSBIO
 
@@ -712,18 +806,18 @@ Informationssystem der Oberzolldirektion
 
 OZD
 
-35
-36
+55
+56
 
-Fassung gemäss Ziff. II der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4963).
+12
+
+Fassung gemäss Ziff. II der V vom 1. März 2006, in Kraft seit 1. Mai 2006
+(AS 2006 897).
 SR 910.18
 
-11
+Landwirtschaftliche Datenverordnung
 
 919.117.71
-
-Landwirtschaft
 
 3
 
@@ -734,13 +828,19 @@ B
 C
 
 Direktzugriff (sichten, mutieren, löschen, archivieren)
-Mutationsmeldungen mittels elektronischem Mailing
-Datenempfänger: Beschaffung der Daten mittels Datenträgeraustausch (Floppydisks, Magnetbänder, Kassetten, Papierlisten oder
-Formulare) oder elektronischem Mailing.
+Mutationsmeldungen mittels E-Mail
+Datenempfänger: Beschaffung der Daten mittels Datenträgeraustausch (elektronische Datenträger, Kassetten, Papierlisten oder
+Formulare) oder E-Mail.
 Datenlieferant: Bekanntgabe der Daten mittels Datenträgertausch
-(Floppydisks, Magnetbänder, Kassetten, Papierlisten oder Formulare) oder elektronischem Mailing.
+(elektronische Datenträger, Kassetten, Papierlisten oder Formulare)
+oder E-Mail (beinhaltet auch die Datenrücklieferung durch den
+Empfänger gemäss C)
+Online – Zugriff für die zuständigen kantonalen Stellen (beinhaltet
+auch den Datenempfang gemäss C)
 
 D
+
+L
 
 4
 
@@ -762,17 +862,19 @@ Hügelzone
 Landwirtschaftliche Nutzfläche
 Übergangszone
 
-12
-
 13
 
-37
+14
+
+57
 
 II
 
 I
 
 Nr.
+
+FAT-Typologie
 
 Standortgemeinde,
 Weiler, Hofname,
@@ -788,8 +890,8 @@ A
 A
 D
 
-C
-C
+L
+L
 C
 
 C
@@ -800,26 +902,24 @@ A
 A
 A
 
-C
-C
+L
+L
 
-C
-C
+L
+L
 
-C
+L
 
-C
-C
+L
+L
 
-C
+L
 
-C
+L
 
+L
 C
-C
-C
-
-BFS
+L
 
 A
 A
@@ -830,9 +930,21 @@ C
 
 C
 C
+C
+
+C
+C
+
+C
+
+C
+
 C
 
 FA
+BFS BWL
+HS
+SBV
 
 A
 
@@ -844,7 +956,7 @@ Weitergabe BLW
 an andere
 Systeme
 
-Fassung gemäss Ziff. II der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4963).
+Fassung gemäss Ziff. II der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 
 – Kantonale Personennummer
 – Name, Adresse und Wohnsitzgemeinde der Person
@@ -855,7 +967,7 @@ Gesellschaft
 bzw. der Bewirtschafterin
 oder Gründungsjahr des
 Unternehmens
-– Beruf
+– Haupttätigkeit (beruflich)
 – Rechtsform
 
 – Betriebs- und Gemeinschaftsform
@@ -863,7 +975,6 @@ Unternehmens
 Berg-, Sömmerungsgebiet)
 – Betriebszone
 – Betriebswirtschaftliche
-FAT-Typologie
 Ausrichtung
 – TVD-Nummern
 
@@ -873,20 +984,9 @@ Ausrichtung
 
 Beschreibung Inhalt
 
-Inhalt und Zugriff auf die Informationssysteme, Teil 1
+Inhalt und Zugriff auf die Informationssysteme
 
-Landwirtschaftliche Datenverordnung
-
-C
-C
-
-C
-
-C
-
-C
-
-BWL
+Landwirtschaft
 
 C
 C
@@ -911,22 +1011,6 @@ C
 
 C
 
-BUWAL
-
-C
-
-C
-C
-
-D
-
-C
-
-C
-
-C
-
-C
 C
 C
 
@@ -934,24 +1018,80 @@ C
 C
 
 C
-
-C, D C
-C, D C
-
-C, D C
-C, D C
-
-C, D C
-C, D C, D
-
-C
-
-D
 C
 
 D
 
-C, D C
+C
+
+C
+
+C
+
+C
+C
+C
+
+C
+C
+
+C
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+C
+C
+
+BAFU BVET BAG
+IVI
+KL
+KVA
+TVD
+
+C
+
+C
+
+C
+
+C
+
+D, L C
+D, L C
+
+D, L C
+D, L C
+
+C
+C
+
+C
+C
+
+D, L C
+C
+D, L C, D C
+
+L
+
+D, L C
+L
+C
+
+D, L C
+
+D, L C
 
 C
 C
@@ -1009,22 +1149,21 @@ C
 
 ASMK ASMB OZD ZSBIO PBO
 
-D
+D, L C
 C
 C
-C, D
 C, D C
+D, L C
+C
 
-BVET KLA
-IVI
-KVA
-TVD
+KLA
+KSH
 
-Anhang 237
+Anhang 257
 
 919.117.71
 
-14
+15
 
 –
 –
@@ -1038,6 +1177,9 @@ Wald
 Unproduktive Fläche
 Flächen ohne landwirtschaftliche Hauptzweckbestimmung
 – Landwirtschaftliche Nutzfläche
+– Offenes Ackerland aufgeteilt Flächenangaben gemäss
+nach Kulturen
+Fragebogen
 
 Angaben des ganzjährig bewirt- Tierkategorien und
 schafteten Betriebs:
@@ -1046,6 +1188,7 @@ Sömmerungsdauer
 gesömmerten Tiere
 – Sömmerungsdauer
 – Bewirtschaftungsart Flächen
+(nach ÖLN, Bio)
 
 IV
 
@@ -1063,7 +1206,6 @@ Anzahl Tiere folgender Tierkategorien:
 – Schweine
 – Nutzgeflügel
 – Andere Tiere
-– Durchschnittlicher Bestand
 
 – Bank- oder Postverbindung
 mit Zahlungsadresse
@@ -1074,31 +1216,75 @@ III
 
 Nr.
 
-Landwirtschaft
+Landwirtschaftliche Datenverordnung
 
-ESSA
-
-C
-C
-C
 C
 C
 
 A
+BFSA
+Zählungen
 
 C
 C
 
 A
 A
+C
+C
+C
+C
+
+C
+
 A
-A
-A
-A
+
+C
+C
+C
+C
+C
+C
+C
+C
+
+C
+
+L
+
+C
+C
+C
+C
+
+C
+L
 
 C
 
 C
+C
+C
+C
+C
+C
+C
+C
+
+C
+
+C
+
+C
+C
+C
+C
+
+C
+C
+
+C
+
 C
 C
 C
@@ -1109,10 +1295,17 @@ C
 C
 
 FA
+BFS BWL
+HS
+SBV
 
 A
-
 A
+A
+A
+
+ESSA
+
 A
 A
 A
@@ -1131,56 +1324,9 @@ Systeme
 C
 
 C
-C
-C
-C
-
-C
-C
 
 C
 
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-BFS
-
-C
-
-C
-C
-C
-C
-
-C
-C
-
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-BWL
-
-C
-
-C
-
-C
 C
 C
 C
@@ -1195,6 +1341,8 @@ EAV
 C
 
 C
+
+C
 C
 C
 C
@@ -1212,16 +1360,14 @@ C
 C
 C
 C
-C
-
-BUWAL
-
-C
-C
 
 C
 
 C
+C
+
+C
+
 C
 C
 C
@@ -1233,32 +1379,22 @@ C
 
 C
 
-D
+C
 
-D
-D
-D
-D
+C
 
-D
-D
+C
+C
+C
+C
+C
+C
+C
+C
 
-D
-
-D
-D
-D
-D
-D
-D
-D
-D
-D
-
-D
-
-BVET KLA
+BAFU BVET BAG
 IVI
+KL
 KVA
 TVD
 
@@ -1268,6 +1404,45 @@ C
 C
 C
 C
+C
+C
+C
+C
+
+C
+C
+C
+C
+
+D
+
+C
+
+D, L C
+
+D
+D
+D
+D
+
+C
+
+C
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+C
+C
+C
+C
 
 C
 C
@@ -1282,28 +1457,7 @@ C
 C
 C
 C
-C
 
-C
-
-C
-C
-C
-C
-
-C
-C
-
-C
-
-C
-C
-C
-C
-C
-C
-C
-C
 C
 
 C
@@ -1320,7 +1474,6 @@ C
 C
 C
 C
-C
 
 C
 
@@ -1329,6 +1482,7 @@ C
 C
 
 C
+
 C
 C
 C
@@ -1340,13 +1494,38 @@ C
 
 ASMK ASMB OZD ZSBIO PBO
 
+D
+C
+D, L C
+
+D
+
+D
+D
+D
+D
+D
+D
+D
+D
+
+D
+
+KLA
+KSH
+
 919.117.71
 
-15
+16
 
 VI
 
 Nr.
+
+Flächenangaben gemäss
+Fragebogen
+
+Bemerkungen
 
 Anzahl beschäftigte Personen
 Arbeitskräfte gemäss
@@ -1358,63 +1537,12 @@ Beitragsgesuch
 (ohne Haushaltarbeiten)
 – Ehegatte oder
 übrige männliche mitarbeitende Familienmitglieder
-ESSA
-
-BFSZählungen
-
-C
-C
-C
-
-C
-C
-C
-
-A
-A
-A
-
-A
-A
-A
-
-C
-C
-C
-
-A
-A
-A
-
-A
-
-C
-
-C
-
-FA
-
-A
-
-A
-
-Weitergabe BLW
-an andere
-Systeme
-
-Flächenangaben gemäss BFSFragebogen
-Zählungen
-
-Bemerkungen
 
 – Grünland, aufgeteilt nach
 Nutzungsart
 – Dauerkulturen, aufgeteilt
-Flächenangaben gemäss
 nach Kulturen
-Fragebogen
 – Kulturen in geschütztem
-ESSA
 Anbau, aufgeteilt nach
 Kulturen
 – Weitere Flächen innerhalb
@@ -1423,271 +1551,31 @@ Kulturen (Streueland,
 Torfland, Hecken- und
 Feldgehölze)
 – Pachtland
-– Angestammte Flächen im
-Ausland
+– Angestammte Flächen
+im Ausland
 – Nicht angestammte Flächen
 im Ausland
 – Rebflächen in Steil- und
 Terrassenlagen (ab 30 %
 Hangneigung)
 
-– Offenes Ackerland aufgeteilt nach Kulturen
-
-Beschreibung Inhalt
-
-Landwirtschaftliche Datenverordnung
-
-C
-
-C
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-BFS
-
-C
-
-C
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-BWL
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-EAV
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-BUWAL
-
-D
-
-D
-D
-
-D
-
-D
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-BVET KLA
-IVI
-KVA
-TVD
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-ASMK ASMB OZD ZSBIO PBO
-
-919.117.71
-
-16
-
-VIII
-
-VII
-
-Nr.
-
-– Beitragsberechtigte Nutzfläche nach Flächenkategorien
-– Abzug infolge Überschreitung der Einkommens- und
-Vermögensgrenze
-
-– Zusatzkontingent
-– Sonderkontingent
-– Kontingentsanpassungen
-aufgeteilt nach Grund
-– vermarktete Milch in kg
-– Überlieferungsabgabe
-– Kontingentsnummer
-– Status Kontingent
-– Kontingentsübertrag
-– Abrechnungskontingent
-– Direkt vermarktete Milch
-– Milchgehalt (Fett, Eiweiss)
-– Status Silagefütterung
-
-– Kontingentstyp
-– Grundkontingent
-
-– Ehegattin oder
-übrige weibliche mitarbeitende Familienmitglieder (ohne
-Haushaltarbeiten)
-– Männliche familienfremde
-Arbeitskräfte
-– Weibliche familienfremde
-Arbeitskräfte (ohne Haushaltarbeiten)
-
 Beschreibung Inhalt
 
 Landwirtschaft
 
-Auszahlungsdaten für
-den Flächenbeitrag
-
-Daten gemäss jährlicher
-Erhebung durch die
-Administrationsstellen
-Milchkontingentierung
-
-Bemerkungen
-
 ESSA
 
+BFSZählungen
+
+ESSA
 C
 
-A
-
-C
-C
-
-A
-
-C
-C
-C
-C
-C
-C
 C
 C
 C
 
 A
-A
-A
-A
-A
-A
-A
+
 A
 A
 A
@@ -1700,19 +1588,58 @@ A
 A
 A
 
+A
+
+C
+
+C
+
+C
+
+L
+
+L
+L
+
+C
+
 C
 C
 
 C
 
-A
+C
 
-A
-A
+C
+
+C
+
+C
+
+C
+C
+
+C
+
+C
+C
+
+C
+
+C
+
+C
 
 C
 
 FA
+BFS BWL
+HS
+SBV
+
+A
+
+A
 
 A
 
@@ -1723,22 +1650,6 @@ Systeme
 C
 
 C
-
-C
-C
-C
-C
-C
-C
-C
-C
-C
-
-C
-C
-C
-
-C
 C
 
 C
@@ -1746,25 +1657,9 @@ C
 C
 
 C
-
-BFS
-
-C
 C
 
 C
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-BWL
 
 C
 
@@ -1774,15 +1669,6 @@ C
 
 EAV
 
-BUWAL
-
-D
-
-D
-
-C
-C
-
 C
 
 C
@@ -1790,34 +1676,59 @@ C
 
 C
 
-D
+C
 
-D
+C
 
-D
+C
 
-BVET KLA
+C
+
+C
+C
+
+C
+
+BAFU BVET BAG
 IVI
+KL
 KVA
 TVD
 
-D
-D
-C
-D
-D
-D
-D
-D
-D
+D, L
+
+D, L
+D, L
 
 D
-D
+
 D
 
 D
 D
 
+D
+
+D
+
+D
+
+D
+
+KLA
+KSH
+
+C
+
+C
+C
+
+C
+
+C
+
+C
+
 C
 
 C
@@ -1832,6 +1743,27 @@ C
 C
 
 C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
 C
 
 C
@@ -1842,6 +1774,247 @@ ASMK ASMB OZD ZSBIO PBO
 
 17
 
+VIII
+
+VII
+
+Nr.
+
+Daten gemäss jährlicher
+Erhebung durch die
+Administrationsstellen
+Milchkontingentierung
+und Milchbeihilfen
+
+Bemerkungen
+
+– Beitragsberechtigte NutzAuszahlungsdaten für
+fläche nach Flächenden Flächenbeitrag
+kategorien
+– Abzug infolge Überschreitung
+der Einkommens- und
+Vermögensgrenze
+– Flächenbeitrag
+
+– Zusatzkontingent
+– Kontingentsanpassungen
+aufgeteilt nach Grund
+– vermarktete Milch in kg
+– Überlieferungsabgabe
+– Kontingentsübertrag
+– Lieferrecht
+– Direkt vermarktete Milch
+– Milchgehalt (Fett, Eiweiss)
+– Status Silagefütterung
+
+– Kontingentstyp
+– Grundkontingent
+
+– Ehegattin oder
+übrige weibliche mitarbeitende Familienmitglieder
+(ohne Haushaltarbeiten)
+– Männliche familienfremde
+Arbeitskräfte
+– Weibliche familienfremde
+Arbeitskräfte (ohne Haushaltarbeiten)
+
+Beschreibung Inhalt
+
+Landwirtschaftliche Datenverordnung
+
+C
+
+A
+
+C
+C
+C
+
+A
+A
+
+C
+C
+C
+C
+C
+C
+C
+
+A
+A
+A
+A
+A
+A
+A
+A
+
+C
+C
+
+D
+A
+
+C
+C
+
+C
+
+A
+
+A
+A
+
+C
+
+C
+
+C
+
+C
+
+C
+C
+C
+C
+C
+C
+C
+
+C
+C
+
+C
+C
+
+L
+
+L
+
+L
+
+C
+C
+
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+FA
+BFS BWL
+HS
+SBV
+
+A
+
+Weitergabe BLW
+an andere
+Systeme
+
+C
+
+C
+
+C
+
+EAV
+
+C
+
+C
+
+C
+
+C
+
+BAFU BVET BAG
+IVI
+KL
+KVA
+TVD
+
+D
+
+D
+
+D
+
+C
+C
+
+C
+
+C
+
+C
+
+D, L
+
+D, L
+
+D, L
+
+KLA
+KSH
+
+C
+D
+D
+D
+C
+D
+D
+
+C
+D
+
+D
+D
+
+D
+C
+C
+C
+D
+C
+C
+
+C
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+ASMK ASMB OZD ZSBIO PBO
+
+919.117.71
+
+18
+
 IX
 
 Nr.
@@ -1851,8 +2024,8 @@ Bemerkungen
 Beitragsberechtigte Öko-Ausgleichsflächen:
 – Extensiv genutzte Wiesen,
 aufgeteilt nach Beitragskategorien
-– Streueflächen, aufgeteilt nach
-Beitragskategorien
+– Streueflächen, aufgeteilt
+nach Beitragskategorien
 – Hecken und Feldgehölze,
 aufgeteilt nach Beitragskategorien
 – Wenig intensiv genutzte
@@ -1873,11 +2046,9 @@ anrechenbare Öko-Ausgleichsflächen
 – Einheimische standortgerechte Einzelbäume
 (1 Stück = 1 Are)
 
-– Flächenbeitrag
-
 Beschreibung Inhalt
 
-Landwirtschaftliche Datenverordnung
+Landwirtschaft
 
 C
 C
@@ -1907,45 +2078,38 @@ A
 A
 A
 A
+
+C
+
+C
+C
+C
+
+C
+
+C
+C
+C
+C
+
+C
+
+C
+
+C
 
 C
 
 FA
-
-A
+BFS BWL
+HS
+SBV
 
 A
 
 Weitergabe BLW
 an andere
 Systeme
-
-C
-
-C
-C
-C
-
-C
-
-C
-C
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-BFS
-
-BWL
 
 C
 
@@ -1972,35 +2136,35 @@ C
 
 C
 
-BUWAL
-
-D
-
-D
-D
-D
-
-D
-
-D
-D
-D
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-BVET KLA
+BAFU BVET BAG
 IVI
+KL
 KVA
 TVD
+
+D
+
+D
+D
+D
+
+D
+
+D
+D
+D
+D
+
+D
+
+D
+
+D
+
+D
+
+KLA
+KSH
 
 C
 
@@ -2027,12 +2191,13 @@ ASMK ASMB OZD ZSBIO PBO
 
 919.117.71
 
-18
+19
 
-– Anzahl beitragsberechtigte Auszahlungsdaten für
-Nutztiere der Rindergattung Etho-Beiträge: Besonders
+– Anzahl beitragsberechtigte Auszahlungsdaten
+Nutztiere der Rindergattung für Etho-Beiträge:
 in GVE
-tierfreundliche Stallhaltung
+Besonders tierfreundliche
+Stallhaltung
 – Anzahl beitragsberechtigte
 Ziegen und Kaninchen in
 GVE
@@ -2043,25 +2208,28 @@ Geflügel in GVE
 
 XI
 
-Auszahlungsdaten für
-Öko-Beiträge (Bio-Landbau)
+Auszahlungsdaten
+für Öko-Beiträge
+(Bio-Landbau)
 
 Bemerkungen
 
 – Beitrag total für den BioLandbau
 
 – Hecken und Feldgehölze
-– Wassergraben, Tümpel,
-Teich
+– Wassergraben, Tümpel, Teich
 – Ruderalfläche, Steinhaufen
 und -wälle
 – Trockenmauer
 – Unbefestigte, natürliche
 Wege
-– Rebflächen mit hoher Artenvielfalt
-– Weitere ökologische Ausgleichsflächen
+– Rebflächen mit hoher
+Artenvielfalt
+– Weitere ökologische
+Ausgleichsflächen
 – Total Flächen nicht beitragsberechtigte Elemente (II)
-– Total Öko-Ausgleichsflächen (I + II)
+– Total Öko-Ausgleichs-flächen
+(I + II)
 
 Beschreibung Inhalt
 
@@ -2069,232 +2237,9 @@ X
 
 Nr.
 
-Landwirtschaft
-
-C
-C
-C
-C
-C
-C
-
-A
-A
-A
-A
-A
-A
-
-C
-
-C
-C
-C
-
-A
-
-A
-A
-A
-
-C
-
-C
-
-A
-
-A
-
-C
-C
-
-FA
-
-A
-A
-
-Weitergabe BLW
-an andere
-Systeme
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-
-BFS
-
-BWL
-
-EAV
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-
-BUWAL
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-D
-
-D
-
-D
-D
-
-BVET KLA
-IVI
-KVA
-TVD
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-C
-
-ASMK ASMB OZD ZSBIO PBO
-
-919.117.71
-
-Bemerkungen
-
-19
-
-– Anzahl RGVE
-Auszahlungsdaten für die
-– Anzahl beitragsberechtigte Haltung Raufutter
-RGVE nach Beitragskateverzehrender Nutztiere
-gorien
-– Anzahl RGVE nach Förderlimite
-– Anzahl gesömmerte
-RGVE
-– Milchkontingent
-– Abzug infolge Überschreitung der Einkommens- und
-Vermögensgrenze
-
-XIII
-
-Totalbetrag Öko- und
-Ethobeiträge
-
-– Auszahlungsbetrag total
-
-– Beitrag total für besonders
-tierfreundliche Stallhaltung
-– Anzahl beitragsberechtigte Auszahlungsdaten für
-Nutztiere der Rindergattung Etho-Beiträge: Regelin GVE
-mässiger Auslauf im
-Freien
-– Anzahl beitragsberechtigte
-übrige Raufutter verzehrende Nutztiere und Kaninchen
-– Anzahl beitragsberechtigte
-Schweine in GVE
-– Anzahl beitragsberechtigte
-Geflügel in GVE
-– Beitrag total für regelmässigen Auslauf im
-Freien
-
-Beschreibung Inhalt
-
-XII
-
-Nr.
-
 Landwirtschaftliche Datenverordnung
 
 C
-
-C
-C
-C
-
-A
-
-A
-A
-A
-
-C
-C
-C
 C
 C
 C
@@ -2303,54 +2248,70 @@ A
 A
 A
 A
+
+C
+
+C
+C
+C
+
+A
+
+A
 A
 A
 
 C
 
 C
+C
 
+A
 A
 
 A
 
+C
+C
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+C
+
+C
+C
 C
 
 FA
+BFS BWL
+HS
+SBV
 
+A
+A
 A
 
 Weitergabe BLW
 an andere
 Systeme
-
-C
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-BFS
-
-BWL
 
 EAV
 
@@ -2361,7 +2322,6 @@ C
 C
 
 C
-C
 
 C
 
@@ -2371,37 +2331,53 @@ C
 
 C
 
-BUWAL
+C
+C
 
-D
-D
+C
+C
+C
 
-D
-
-D
-
-D
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-BVET KLA
+BAFU BVET BAG
 IVI
+KL
 KVA
 TVD
 
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+D
+
+D
+D
+D
+
+KLA
+KSH
+
+C
+
+C
+
+C
+
 C
 
 C
@@ -2410,6 +2386,13 @@ C
 
 C
 
+C
+
+C
+C
+
+C
+C
 C
 
 ASMK ASMB OZD ZSBIO PBO
@@ -2418,14 +2401,195 @@ ASMK ASMB OZD ZSBIO PBO
 
 20
 
+– Anzahl RGVE
+Auszahlungsdaten für
+– Anzahl beitragsberechtigte die Haltung Raufutter
+RGVE nach Beitragsverzehrender Nutztiere
+kategorien
+– Anzahl RGVE nach Förderlimite
+– Anzahl gesömmerte
+RGVE
+– Milchkontingent
+
+XIII
+
+C
+
+A
+
+C
+C
+C
+C
+C
+
+A
+A
+A
+A
+A
+
+C
+
+C
+
+A
+
+A
+
+C
+
+A
+
+Totalbetrag Öko- und
+Ethobeiträge
+
+C
+
+A
+
+– Auszahlungsbetrag total
+
+C
+
+A
+
+C
+
+C
+
+C
+
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+FA
+BFS BWL
+HS
+SBV
+
+– Anzahl beitragsberechtigte Auszahlungsdaten für
+Nutztiere der Rindergattung Etho-Beiträge: Regelin GVE
+mässiger Auslauf im
+Freien
+– Anzahl beitragsberechtigte
+übrige Raufutter verzehrende
+Nutztiere und Kaninchen
+– Anzahl beitragsberechtigte
+Schweine in GVE
+– Anzahl beitragsberechtigte
+Geflügel in GVE
+– Beitrag total für regelmässigen Auslauf im
+Freien
+
+Weitergabe BLW
+an andere
+Systeme
+
+A
+
+Bemerkungen
+
+– Beitrag total für besonders
+tierfreundliche Stallhaltung
+
+Beschreibung Inhalt
+
+XII
+
+Nr.
+
+Landwirtschaft
+
+EAV
+
+C
+
+C
+
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+C
+
+BAFU BVET BAG
+IVI
+KL
+KVA
+TVD
+
+D
+
+D
+
+D
+
+D
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+KLA
+KSH
+
+C
+
+C
+
+C
+
+C
+
+ASMK ASMB OZD ZSBIO PBO
+
+919.117.71
+
+21
+
 XV
 
 XIV
 
 Nr.
 
-Auszahlungsdaten für die
-Tierhaltung unter
+Auszahlungsdaten für
+die Tierhaltung unter
 erschwerten Produktionsbedingungen
 
 Bemerkungen
@@ -2442,38 +2606,36 @@ Beitragskategorien
 (30–50 %) im Rebbau
 – Flächen in Steillagen (50 %
 und mehr) im Rebbau
-– Flächen in Terrassenlagen (ab
-30 %) im Rebbau
-– Abzug infolge Überschreitung der Einkommens- und
+– Flächen in Terrassenlagen
+(ab 30 %) im Rebbau
+– Abzug infolge Überschreitung
+der Einkommens- und
 Vermögensgrenze
-– Auszahlungsbetrag Hangbeiträge im Futter- und Ackerbau
-– Auszahlungsbetrag Hangbeiträge im Rebbau
 
 – Anzahl beitragsberechtigte
 RGVE
 – Bruttobetrag
-– Abzug infolge Überschreitung der Einkommens- und
-Vermögensgrenze
+– Abzug infolge Überschreitung
+der Einkommens- und Vermögensgrenze
 – Auszahlungsbetrag
 
 – Anzahl RGVE
 
+– Abzug infolge Überschreitung
+der Einkommens- und
+Vermögensgrenze
 – Auszahlungsbetrag
 
 Beschreibung Inhalt
 
-Landwirtschaft
+Landwirtschaftliche Datenverordnung
 
 C
 C
 C
 C
 C
-C
-C
 
-A
-A
 A
 A
 A
@@ -2492,6 +2654,38 @@ A
 A
 
 A
+
+C
+
+A
+
+C
+
+C
+
+A
+A
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+C
+
+C
 
 C
 
@@ -2500,47 +2694,15 @@ C
 C
 
 FA
-
-A
-
-A
+BFS BWL
+HS
+SBV
 
 A
 
 Weitergabe BLW
 an andere
 Systeme
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-BFS
-
-BWL
 
 EAV
 
@@ -2558,39 +2720,39 @@ C
 
 C
 
-BUWAL
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-D
-
-D
-
-D
-
-D
-
-BVET KLA
+BAFU BVET BAG
 IVI
+KL
 KVA
 TVD
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+D
+
+D
+
+D
+
+D
+
+D
+
+KLA
+KSH
 
 ASMK ASMB OZD ZSBIO PBO
 
@@ -2598,8 +2760,8 @@ ASMK ASMB OZD ZSBIO PBO
 
 Bemerkungen
 
-Für Sömmerungs-, Hirten- und Struktur- und AuszahGemeinschaftsweidebetriebe:
-lungsdaten für
+Für Sömmerungs-, Hirten- und Struktur- und AusGemeinschaftsweidebetriebe:
+zahlungsdaten für
 – Anzahl der gesömmerten
 Sömmerungsbeiträge
 Tiere pro Tierkategorie
@@ -2607,23 +2769,21 @@ Tiere pro Tierkategorie
 – Fläche Sömmerungsweiden
 – Verfügter Normalbesatz
 – Aktueller Besatz
-– Kürzungen nach Art. 16
-der SömmerungsbeitragsV
-vom 29. März 200038
+– Kürzungen nach Art. 16 SöBV
 – Auszahlungsbetrag
 Sömmerungsbeiträge
 
+– Auszahlungsbetrag Hangbeiträge im Futter- und
+Ackerbau
+– Auszahlungsbetrag Hangbeiträge im Rebbau
+
 Beschreibung Inhalt
 
-21
-
-38
-
-SR 910.133
+22
 
 XVII – Flächen mit Raps, Soja,
-Auszahlungsdaten für
-Sonnenblumen, Ölkürbisse, Anbaubeiträge
+Auszahlungsdaten
+Sonnenblumen, Ölkürbisse, für Anbaubeiträge
 Lein und Hanf (Ölsaaten)
 – Fläche mit Ackerbohnen,
 Lupinen und Eiweisserbsen
@@ -2633,38 +2793,29 @@ ohne Hanf, aufgeteilt nach
 Kulturen
 – Auszahlungsbetrag Ölsaaten
 – Auszahlungsbetrag Körnerleguminosen
-– Auszahlungsbetrag Faserpflanzen
-– Anbauflächen und Kulturen
 
 XVI
 
 Nr.
 
-Landwirtschaftliche Datenverordnung
+Landwirtschaft
 
 ESSA
 
 C
-
-C
-C
-C
-C
 C
 
-A
+C
+C
+C
 
 A
-A
+
 A
 A
 A
 
 C
-
-A
-C
-
 C
 C
 C
@@ -2676,47 +2827,53 @@ A
 A
 A
 A
+A
+A
+
+C
+
+C
 
 A
+
+A
+
+C
+
+C
+C
+
+C
+
+C
+
+C
+
+C
+C
+C
+C
+C
+C
+
+C
+
+C
+
+C
 
 C
 
 FA
+BFS BWL
+HS
+SBV
 
 A
 
 Weitergabe BLW
 an andere
 Systeme
-
-C
-
-C
-
-C
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-C
-C
-C
-C
-
-C
-
-BFS
-
-C
-
-BWL
 
 EAV
 
@@ -2730,41 +2887,44 @@ C
 C
 
 C
-
-BUWAL
-
 C
 C
 
 C
+C
 
-D
+C
 
-D
-
-D
-D
-
-D
-
-D
-
-D
-
-D
-
-D
-D
-D
-D
-D
-
-D
-
-BVET KLA
+BAFU BVET BAG
 IVI
+KL
 KVA
 TVD
+
+D
+D
+
+D
+
+D
+
+D
+
+D
+D
+D
+D
+D
+D
+
+D
+
+D
+
+D
+
+KLA
+KSH
 
 C
 
@@ -2788,46 +2948,48 @@ ASMK ASMB OZD ZSBIO PBO
 
 919.117.71
 
+– Auszahlungsbetrag Faserpflanzen
+– Anbauflächen und Kulturen
 im Ausland
-– Auszahlungsbetrag total für
-die Anbaubeiträge
+– Auszahlungsbetrag total
+für die Anbaubeiträge
 
 Beschreibung Inhalt
 
-22
+23
 
-– Betriebsdaten
-– Technische Beschreibung
-bez. Verbesserungsart
-– Gesamtinvestitionskosten
+XIX
 
-XX
+C
+C
 
-Daten für Strukturverbesserungen
+A
+A
 
-Kernobstbuchführung:
-– Herkunft, Verarbeitung und Statistische Zwecke und
-Ausgang von Äpfeln und
+Statistische Zwecke und
 Auszahlungsdaten für
-Birnen
 Beiträge an die Obstverwertung
-– Eingang, Verwertung, Ausgang und Vorratshaltung
-von Apfel- und Birnenprodukten
-– Lagerhaltung von Obst
-Planung der Ernährungsund Obstprodukten
-sicherung
 
 Schätzung des Ertrages
 der Apfel- und Birnenkulturen der Schweiz
 
-C
+A
 
 A
 
-C, D
+A
 
-C, D
-C, D
+C
+
+C
+
+C
+
+C
+
+C
+
+C
 
 C
 
@@ -2842,16 +3004,9 @@ C
 C
 
 FA
-
-A
-
-A
-
-A
-
-A
-
-A
+BFS BWL
+HS
+SBV
 
 A
 
@@ -2859,14 +3014,28 @@ Weitergabe BLW
 an andere
 Systeme
 
-Jährliche Erhebung über BFSdie Obstkulturen in der ZählunSchweiz
-gen
+Jährliche Erhebung über BFSA
+die Obstkulturen in der
+Zählungen
+Schweiz
 Ertrag und Verwendung
+A
 der Apfel- und Birnenkulturen der Schweiz
+A
 
 Bemerkungen
 
-XIX
+– Eingang, Verwertung,
+Ausgang und Vorratshaltung
+von Apfel- und Birnenprodukten
+– Lagerhaltung von Obst
+Planung der Ernährungsund Obstprodukten
+sicherung
+
+Kernobstbuchführung:
+– Herkunft, Verarbeitung
+und Ausgang von Äpfeln
+und Birnen
 
 – Stichprobe Ertragsverwendung
 – Stichprobe Behangsdichte
@@ -2878,54 +3047,62 @@ XVIII – Bestand Obstkulturen
 
 Nr.
 
-Landwirtschaft
-
-C
-
-C
-
-BFS
-
-C
-
-BWL
+Landwirtschaftliche Datenverordnung
 
 EAV
 
-BUWAL
+BAFU BVET BAG
+IVI
+KL
+KVA
+TVD
 
 C, D
 
 D
 
-BVET KLA
-IVI
-KVA
-TVD
+D
+
+D
+
+KLA
+KSH
 
 ASMK ASMB OZD ZSBIO PBO
 
 919.117.71
 
-23
+– Betriebshilfe
 
 XXI
 
-Nr.
+24
 
-– Betriebshilfe
-
+– Betriebsdaten
+– Technische Beschreibung
+bez. Verbesserungsart
+– Gesamtinvestitionskosten
 – Beitragsberechtigte Kosten
 – Investitionshilfen
 
 Beschreibung Inhalt
 
-Landwirtschaftliche Datenverordnung
+XX
+
+Nr.
+
+Landwirtschaft
 
 Betriebshilfedaten
 
+Daten für Strukturverbesserungen
+
 Bemerkungen
 
+C, D
+
+C, D
+C, D
 C, D
 
 C, D
@@ -2936,19 +3113,20 @@ an andere
 Systeme
 
 FA
-
-BFS
-
-BWL
+BFS BWL
+HS
+SBV
 
 EAV
 
-BUWAL
-
-BVET KLA
+BAFU BVET BAG
 IVI
+KL
 KVA
 TVD
+
+KLA
+KSH
 
 ASMK ASMB OZD ZSBIO PBO
 
@@ -2959,9 +3137,9 @@ Rohstoffeingang
 
 III
 
-24
+25
 
-39
+58
 
 IV
 
@@ -2973,10 +3151,6 @@ IV
 
 II
 
-Magermilch, Butter,
-ESSA
-Sirtenrahm, Milchzentrifugenrahm, Milchersatzfuttermittel
-
 Menge, Produkt
 
 ESSA
@@ -2985,7 +3159,6 @@ ESSA
 
 ESSA
 
-C
 C
 
 C
@@ -3009,6 +3182,13 @@ an andere
 Systeme
 
 C
+
+C
+
+C
+
+C
+
 C
 
 C
@@ -3017,32 +3197,23 @@ C
 
 C
 
+C
+C
+C
+C
+C
+
+C
+C
+C
+C
 C
 
 FA
-
-C
-C
-
-C
-
-C
-
-C
-C
-C
-C
-C
-
-C
-C
-C
-C
-C
-
 BFS
+HS
+SBV
 
-C
 C
 
 C
@@ -3061,11 +3232,10 @@ C
 
 BWL
 
-Fassung gemäss Ziff. II der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4963).
+Fassung gemäss Ziff. II der V vom 1. März 2006, in Kraft seit 1. Mai 2006 (AS 2006 897).
 
 Rohstoffausgang
 – Milch
-– Milchprodukte
 
 – Milchprodukte
 
@@ -3104,28 +3274,12 @@ Beschreibung Inhalt
 
 Nr.
 
-Inhalt und Zugriff auf die Informationssysteme, Teil 2
+Inhalt und Zugriff auf die Informationssysteme
 
-Landwirtschaft
+Landwirtschaftliche Datenverordnung
 
 EAV
 
-BUWAL
-
-C
-
-C
-
-C
-C
-C
-C
-
-C
-C
-C
-
-C
 C
 
 C
@@ -3142,77 +3296,84 @@ C
 C
 C
 
-BVET KC
+C
+
+C
+
+C
+
+C
+C
+C
+C
+
+C
+C
+C
+C
+
+D
+
+D
+
+D
+
+D
+D
+D
+D
+D
+
+D
+D
+D
+D
+D
+
+C
+
+C
+
+C
+
+C
+C
+C
+C
+
+C
+C
+C
+C
+
+C
+
+C
+
+C
+C
+C
+C
+
+C
+C
+C
+
+BAFU BVET BAG KLA ASMK ASMB OZD ZSBIO MIBD
 IVI
+KL
 KVA
 
-D
-D
-
-D
-
-D
-
-D
-D
-D
-D
-D
-
-D
-D
-D
-D
-D
-
-C
-C
-
-C
-
-C
-
-C
-C
-C
-C
-
-C
-C
-C
-C
-
-C
-
-C
-
-C
-C
-C
-C
-
-C
-C
-C
-
-KLA ASMK ASMB OZD ZSBIO MIBD
-
-Anhang 339
+Anhang 358
 
 919.117.71
 
-25
+26
 
-40
-
-SR 910.18
-
-Bio-Verordnung vom
-22. September 199740
+Bio-Verordnung
 – Name, Adresse des Unternehmens
 – Art der Tätigkeit und der
 Erzeugnisse
-– Sämtliche Parzellen, Zeitpunkt der letzten Anwendung zulässiger Mittel
 
 VII
 
@@ -3221,6 +3382,123 @@ Produktebezeichnung
 gemäss Verzeichnis
 Produkteliste ASMB
 (Homepage BLW)
+ESSA
+
+ESSA
+
+919.117.71
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+D
+
+D
+
+D
+
+D
+
+D
+
+D
+
+C
+
+C
+
+C
+
+D
+
+D
+
+BAFU BVET BAG KLA ASMK ASMB OZD ZSBIO MIBD
+IVI
+KL
+KVA
+
+C
+
+C
+
+C
+
+C
+
+C
+
+EAV
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+BWL
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+C
+
+FA
+BFS
+HS
+SBV
+
+C
+
+C
+
+C
+
+Weitergabe BLW
+an andere
+Systeme
+
+Magermilch, Butter,
+ESSA
+Sirtenrahm, Milchzentrifugenrahm, Milchersatzfuttermittel
 
 Bemerkungen
 
@@ -3245,6 +3523,8 @@ Milchverwertung
 – Input: Eingesetzte Milch
 und Milchprodukte
 
+– Milchprodukte
+
 Beschreibung Inhalt
 
 VI
@@ -3253,89 +3533,19 @@ V
 
 Nr.
 
+Landwirtschaft
+
+27
+
+Nr.
+
+– Sämtliche Parzellen, Zeitpunkt der letzten Anwendung zulässiger Mittel
+
+Beschreibung Inhalt
+
 Landwirtschaftliche Datenverordnung
 
-ESSA
-
-ESSA
-
-D
-
-D
-
-D
-
-D
-
-D
-
-C
-
-C
-
-KLA ASMK ASMB OZD ZSBIO MIBD
-
-D
-
-C
-
-C
-
-C
-
-BVET KC
-IVI
-KVA
-
-C
-
-BUWAL
-
-D
-
-EAV
-
-C
-
-C
-
-C
-
-C
-
-BWL
-
-D
-
-C
-
-C
-
-C
-
-C
-
-C
-
-BFS
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-C
-
-FA
-
-C
+Bemerkungen
 
 C
 
@@ -3343,10 +3553,30 @@ Weitergabe BLW
 an andere
 Systeme
 
-919.117.71
+FA
+BFS
+HS
+SBV
+
+BWL
+
+EAV
+
+C
+
+C
+
+D
+
+BAFU BVET BAG KLA ASMK ASMB OZD ZSBIO MIBD
+IVI
+KL
+KVA
 
 919.117.71
 
-26
+919.117.71
+
+28
 
 Landwirtschaft
