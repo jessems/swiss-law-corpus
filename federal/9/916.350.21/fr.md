@@ -4,8 +4,8 @@ sr: "916.350.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/164"
 title: "Ordonnance du DFE du 7 décembre 1998 concernant le montant des aides pour les produits laitiers et les dispositions relatives à l'importation de poudre de lait entier"
 lang: "fr"
-version: "2005-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20050701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20050701-fr-pdf-a.pdf"
+version: "2006-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/164/20060501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-164-20060501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ l’importation de poudre de lait entier1
 
 916.350.21
 
-du 7 décembre 1998 (Etat le 28 juin 2005)
+du 7 décembre 1998 (Etat le 11 avril 2006)
 
 Le Département fédéral de l’économie,
 vu les art. 9 et 14 de l’ordonnance du 7 décembre 1998 sur le soutien du prix
@@ -187,7 +187,9 @@ Lait écrémé
 – caséinates
 – Promilk®
 – Miprotein®
+– Ledor®
 
+0.10
 0.10
 0.10
 0.10
@@ -208,7 +210,9 @@ Poudre de lait entier et lait concentré
 0.07
 0.77
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 10 juin 2005 (RO 2005 2547).
+Nouvelle teneur selon le ch. I de l’O du DFE du 10 juin 2005 (RO 2005 2547). Mise à
+jour selon le ch. I de l’O du DFE du 1er mars 2006, en vigueur depuis le 1er mai 2006
+(RO 2006 1139).
 
 3
 
