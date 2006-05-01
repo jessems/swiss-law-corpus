@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562"
 title: "Legge federale del 9 marzo 1978 sulla protezione degli animali (LPDA)"
 short: "LPDA"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/562_562_562/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-562_562_562-20040101-it-pdf-a.pdf"
+version: "2006-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/562_562_562/20060502/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-562_562_562-20060502-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455
 
 (LPDA)
-del 9 marzo 1978 (Stato 2 dicembre 2003)
+del 9 marzo 1978 (Stato 2 maggio 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 25bis, 27sexies e 64bis della Costituzione federale1;2
@@ -83,7 +83,7 @@ Protezione della natura e del paesaggio
 
 spavento.
 
-Sezione 2: Custodia degli animali
+Sezione 2: Custodia degli animali9
 Art. 3
 
 Disposizioni comuni
@@ -129,18 +129,24 @@ Custodia di animali selvatici
 1 Per la custodia professionale di animali selvatici occorre un’autorizzazione dell’au-
 
 torità cantonale.
+
+9
+
+2
+
+Poichè non si integra correttamente nella sistematica della LF del 9 mar. 1978, vedi alla
+fine del presente testo il tenore del nuovo art. 6 cpv. 3, già in vigore, della LF del 16 dic.
+2005 sulla protezione degli animali.
+
+Protezione degli animali – LF
+
+455
+
 2 Soggiace all’obbligo d’autorizzazione anche la custodia privata di animali selvatici
 
 che pongono esigenze speciali per la custodia e per la cura. Il Consiglio federale,
 uditi i Cantoni, designa tali animali.
-
-2
-
-Protezione degli animali – LF
-
 Art. 7
-
-455
 
 Professione di guardiano d’animali
 
@@ -148,6 +154,65 @@ Il Consiglio federale può esigere un certificato di capacità per l’esercizio
 professione di guardiano d’animali e stabilirne le condizioni per il rilascio, ove ciò
 risulti indicato per la tutela della vita e del benessere degli animali. La disposizione
 non s’applica all’agricoltura.
+
+Sezione 2a:10 Allevamento di animali e modificazioni genetiche di
+animali
+Art. 7a
+
+Allevamento e produzione di animali
+
+1 L’applicazione di metodi naturali nonché di tecniche d’ingegneria genetica o di
+
+altri metodi artificiali di allevamento e di riproduzione non deve causare agli animali
+genitori e alla loro progenie dolori, sofferenze, lesioni o disturbi del comportamento
+dovuti e connessi all’obiettivo zootecnico; sono fatte salve le disposizioni concernenti gli esperimenti sugli animali.
+2 Il Consiglio federale emana prescrizioni sull’allevamento e sulla produzione di
+
+animali e determina i criteri per valutare la liceità degli obiettivi di allevamento e dei
+metodi di riproduzione; in tal ambito tiene conto della dignità della creatura. Esso
+può vietare l’allevamento, la produzione e la custodia di animali con determinate
+caratteristiche.
+Art. 7b
+
+Obbligo di autorizzazione per animali geneticamente modificati
+
+1 La produzione, l’allevamento, la custodia, il commercio e l’utilizzazione di animali
+
+geneticamente modificati necessitano ciascuno di un’autorizzazione cantonale. La
+procedura d’autorizzazione è retta dalle disposizioni concernenti gli esperimenti
+sugli animali e dalla legge del 21 marzo 200311 sull’ingegneria genetica.
+2 Il Consiglio federale, sentite le cerchie interessate, la Commissione federale d’etica
+
+per la biotecnologia nel settore non umano, la Commissione federale per la sicurezza
+biologica e la Commissione federale per gli esperimenti sugli animali (art. 19),
+stabilisce criteri per la ponderazione degli interessi in riferimento alla produzione,
+all’allevamento, alla custodia, al commercio e all’utilizzazione di animali geneticamente modificati.
+3 Il Consiglio federale può prevedere deroghe all’obbligo d’autorizzazione o sempli-
+
+ficazioni nella procedura d’autorizzazione, segnatamente quando è accertato che la
+produzione o l’allevamento non provoca negli animali dolori, sofferenze, lesioni o
+10
+
+11
+
+Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal 2
+mag. 2006, ad eccezione dell'art. 7b che entra in vigore più tardi (RS 814.91; RU 2006
+1425).
+RS 814.91
+
+3
+
+455
+
+Protezione della natura e del paesaggio
+
+disturbi del comportamento e quando è altrimenti tenuta in considerazione la dignità
+della creatura.
+Art. 7c
+
+Divieto di animali che presentano anomalie
+
+Il Consiglio federale può vietare la produzione, l’allevamento, la custodia, il commercio o l’utilizzazione di animali che presentano anomalie anatomiche e comportamentali.
 
 Sezione 3: Commercio e pubblicità con animali
 Art. 8
@@ -171,7 +236,7 @@ condizionare l’importazione, l’esportazione ed il transito di animali, nonch
 prodotti animali. È fatta salva l’importazione di carne koscher e di carne halal al fine
 di assicurare un approvvigionamento sufficiente di tale carne alle comunità ebraica e
 musulmana. Il diritto di importare e il diritto di acquistare la carne koscher e la carne
-halal spettano unicamente ai membri di queste comunità, nonché alle persone giuridiche e società di persone appartenenti ad esse.9
+halal spettano unicamente ai membri di queste comunità, nonché alle persone giuridiche e società di persone appartenenti ad esse.12
 2 Esso disciplina o vieta l’importazione, l’esportazione ed il transito di animali, per
 
 motivi di protezione delle specie, e può comprendere nei provvedimenti anche i
@@ -186,16 +251,16 @@ lesioni.
 
 scarico, il ricovero, l’alimentazione, la custodia e la spedizione.
 
-9
+12
+
+4
 
 Secondo e terzo per. introdotti dal n. I della LF del 20 giu. 2004, in vigore dal
 1° gen. 2003 (RU 2003 4181 4182; FF 2002 4395).
 
-3
+Protezione degli animali – LF
 
 455
-
-Protezione della natura e del paesaggio
 
 Sezione 5: Interventi su animali vivi
 Art. 11
@@ -216,7 +281,7 @@ animali vivi con lo scopo di verificare un’ipotesi scientifica, ottenere infor
 ricavare o controllare una sostanza oppure accertare gli effetti sull’animale di
 determinati provvedimenti, nonché qualsiasi utilizzazione di animali per la ricerca
 sperimentale sul comportamento.
-Art. 1310
+Art. 1313
 
 Limitazione all’indispensabile
 
@@ -227,7 +292,7 @@ devono essere limitati all’indispensabile.
 2 Il Consiglio federale fissa i criteri per valutare l’indispensabilità degli esperimenti:
 
 Può dichiarare inammissibili determinati scopi degli esperimenti.
-Art. 13a11
+Art. 13a14
 
 Obbligo d’annuncio e d’autorizzazione
 
@@ -239,18 +304,16 @@ cantonale.
 2 Gli esperimenti di cui all’articolo 13 capoverso 1 possono essere eseguiti soltanto
 
 previa autorizzazione. L’autorizzazione è di durata limitata.
-Art. 1412
+Art. 1415
 
 Autorizzazione
 
 Le autorizzazioni sono accordate ai direttori scientifici di istituti o laboratori per
 esperimenti che servano a uno degli scopi seguenti:
 
-10
-11
-12
-
-4
+13
+14
+15
 
 a.
 
@@ -268,9 +331,11 @@ Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
 Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
 (RU 1991 2345 2348; FF 1990 III 1037).
 
-Protezione degli animali – LF
+5
 
 455
+
+Protezione della natura e del paesaggio
 
 c.
 
@@ -312,7 +377,7 @@ l’articolo 15 capoverso 2.
 3 Gli esperimenti su animali superiori, come ad esempio i mammiferi, possono essere
 eseguiti soltanto se su animali inferiori non è possibile raggiungere lo scopo.
 3bis Gli animali devono essere accuratamente assuefatti alle condizioni sperimentali e
-assistiti con perizia prima, durante e dopo l’esperimento.13
+assistiti con perizia prima, durante e dopo l’esperimento.16
 4 L’animale sottoposto a forti dolori, sofferenze o gravi spaventi in un esperimento
 
 non può più essere impiegato in altri.
@@ -327,21 +392,22 @@ Verbale
 
 in cui sono indicati lo scopo, il procedimento, l’eventuale anestesia, come pure la
 specie e il numero degli animali impiegati.
-2 I verbali sono conservati durante tre anni e tenuti a disposizione degli organi di
 
-sorveglianza.14
-13
+16
+
+6
 
 Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
 (RU 1991 2345 2348; FF 1990 III 1037).
 
-5
+Protezione degli animali – LF
 
 455
 
-Protezione della natura e del paesaggio
+2 I verbali sono conservati durante tre anni e tenuti a disposizione degli organi di
 
-Art. 1815
+sorveglianza.17
+Art. 1818
 
 Procedura d’autorizzazione e sorveglianza
 
@@ -361,13 +427,13 @@ animali. I Cantoni possono affidarle altri compiti.
 
 istituti e i laboratori che eseguono esperimenti sugli animali e i centri di
 custodia degli animali da laboratorio devono tenere un registro dettagliato dell’effettivo degli animali.
-Art. 1916
+Art. 1919
 
 Commissione federale
 
 Il Consiglio federale istituisce una commissione di specialisti che consiglia l’Ufficio
 federale di veterinaria. Essa è pure a disposizione dei Cantoni per questioni di principio e casi controversi.
-Art. 19a17
+Art. 19a20
 
 Centro di documentazione e statistica
 
@@ -384,12 +450,10 @@ animali.
 esperimenti sugli animali. Essa contiene le indicazioni occorrenti onde valutare
 l’applicazione della legislazione sulla protezione degli animali.
 
-14
-15
-16
 17
-
-6
+18
+19
+20
 
 Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
 (RU 1991 2345 2348; FF 1990 III 1037).
@@ -400,11 +464,13 @@ Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 199
 Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
 (RU 1991 2345 2348; FF 1990 III 1037).
 
-Protezione degli animali – LF
-
-Art. 19b18
+7
 
 455
+
+Protezione della natura e del paesaggio
+
+Art. 19b21
 
 Riconoscimento internazionale di metodi alternativi
 
@@ -437,7 +503,9 @@ Art. 22
 necessità a fatiche eccessive.
 2 È vietato inoltre:
 
-18
+21
+
+8
 
 a.
 
@@ -472,11 +540,9 @@ sbarazzarsene;
 Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
 (RU 1991 2345 2348; FF 1990 III 1037).
 
-7
+Protezione degli animali – LF
 
 455
-
-Protezione della natura e del paesaggio
 
 g.
 
@@ -492,8 +558,8 @@ in gare sportive.
 
 Sezione 9:
 Sussidi per la ricerca e promozione di progetti per la protezione
-degli animali19
-Art. 2320
+degli animali22
+Art. 2323
 1 La Confederazione può finanziare la ricerca scientifica sul comportamento e la
 
 protezione degli animali.
@@ -528,19 +594,19 @@ Intervento dell’autorità
 trascurati o del tutto maltenuti. Essa può sequestrare cautelativamente gli animali e
 ricoverarli adeguatamente a spese del detentore; se necessario essa può anche
 venderli o farli mattare. Essa può avvalersi all’uopo degli organi di polizia.
-19
-20
-
-8
+22
+23
 
 Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
 (RU 1991 2345 2348; FF 1990 III 1037).
 Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
 (RU 1991 2345 2348; FF 1990 III 1037).
 
-Protezione degli animali – LF
+9
 
 455
+
+Protezione della natura e del paesaggio
 
 2 Il ricavo della realizzazione dell’animale, dedotte le spese della procedura, spetta al
 
@@ -552,12 +618,12 @@ Rimedi giuridici
 1 Le
 
 decisioni dell’Ufficio federale di veterinaria sono impugnabili dinanzi alla
-commissione di ricorso DFEP.21
+commissione di ricorso DFE24.25
 
 2 Del rimanente, sono applicabili le disposizioni generali sull’amministrazione della
 
 giustizia federale.
-Art. 26a22
+Art. 26a26
 
 Ricorso delle autorità
 
@@ -605,32 +671,34 @@ animale, ancorché evitabili per lo scopo prefisso (art. 16 cpv. 1),
 
 franchi.
 
-21
-22
+24
+25
+26
 
+10
+
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Nuovo testo giusta il n. 19 dell’all. alla LF del 4 ott. 1991, in vigore dal 1° gen. 1994
-(RU 1992 288; RS 173.110.01 art. 2 cpv. 1; FF 1991 II 413).
+(RU 1992 288; RU 1993 877 art. 2 cpv. 1; FF 1991 II 413).
 Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
 (RU 1991 2345 2348; FF 1990 III 1037).
 
-9
-
-455
-
-Protezione della natura e del paesaggio
+Protezione degli animali – LF
 
 Art. 28
 
+455
+
 Infrazioni nel commercio internazionale
 
-1. Chiunque, violando intenzionalmente la Convenzione del 3 marzo 197323 sul
+1. Chiunque, violando intenzionalmente la Convenzione del 3 marzo 197327 sul
 commercio internazionale delle specie di fauna e di flora selvatiche minacciate di
 estinzione, importa, esporta, fa transitare animali o prodotti animali menzionati agli
 allegati I a III, o ne prende possesso è punito con la detenzione o la multa.
 Se l’autore ha agito per negligenza, la pena è dell’arresto o della multa fino a 20000
 franchi.
 2. Chiunque intenzionalmente infrange le prescrizioni sul commercio internazionale
-emanate in virtù dell’articolo 9 capoverso 124 della presente legge, è punito con
+emanate in virtù dell’articolo 9 capoverso 128 della presente legge, è punito con
 l’arresto o la multa fino a 20000 franchi. Il tentativo e la complicità sono punibili.
 Se l’autore ha agito per negligenza, la pena è della multa.
 Art. 29
@@ -642,6 +710,12 @@ a.
 
 trasgredisce le prescrizioni sulla custodia di animali (art. 3 e 4);
 
+abis. 29 alleva o produce animali in violazione delle prescrizioni (art. 7a);
+ater.30 in violazione delle prescrizioni produce, alleva, custodisce, commercia o
+utilizza animali geneticamente modificati (art. 7b);
+aquater.31 in violazione delle prescrizioni, produce, alleva, detiene, commercia o
+utilizza animali che presentano anomalie anatomiche o comportamentali
+(art. 7c);
 b.
 
 viola le prescrizioni sul trasporto di animali (art. 10);
@@ -666,6 +740,28 @@ Se l’autore ha agito per negligenza la pena è della multa.
 legge o alle prescrizioni emanate in virtù della stessa oppure a una singola decisione
 notificatagli richiamando la pena comminata dal presente articolo è punito con la
 multa.
+
+27
+28
+29
+30
+31
+
+RS 0.453
+RU 1981 1064
+Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal
+2 mag. 2006 (RS 814.91; RU 2006 1425).
+Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, non ancora in
+vigore (RS 814.91; RU 2006 1425).
+Introdotta dal n. 3 dell'all. alla L del 21 mar. 2003 sull'ingegneria genetica, in vigore dal
+2 mag. 2006 (RS 814.91; RU 2006 1425).
+
+11
+
+455
+
+Protezione della natura e del paesaggio
+
 Art. 30
 
 Prescrizione
@@ -676,67 +772,42 @@ Art. 31
 
 Persone giuridiche e società commerciali
 
-È applicabile l’articolo 6 della legge federale del 22 marzo 197425 sul diritto penale
+È applicabile l’articolo 6 della legge federale del 22 marzo 197432 sul diritto penale
 amministrativo.
-
-23
-24
-25
-
-10
-
-RS 0.453
-RU 1981 1064
-RS 313.0
-
-Protezione degli animali – LF
-
 Art. 32
-
-455
 
 Azione penale
 
 1 L’azione penale e il giudizio dei reati incombono ai Cantoni. L’Ufficio federale di
 
-veterinaria26 può promuovere azione d’ufficio ai sensi dell’articolo 258 della legge
-federale del 15 giugno 193427 sulla procedura penale.
+veterinaria33 può promuovere azione d’ufficio ai sensi dell’articolo 258 della legge
+federale del 15 giugno 193434 sulla procedura penale.
 2 L’Ufficio federale di veterinaria persegue e giudica le infrazioni di cui all’articolo
 
 28, come anche quelle commesse all’atto dell’importazione, del transito e dell’esportazione. Se vi è simultaneamente un’infrazione alla legge federale del 1° ottobre
-192528 sulle dogane, l’inchiesta è condotta dall’Amministrazione delle dogane che
-emana parimenti il decreto penale.29
+192535 sulle dogane, l’inchiesta è condotta dall’Amministrazione delle dogane che
+emana parimenti il decreto penale.36
 2bis Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso
-2, come anche un’infrazione giusta la legge federale del 1° ottobre 1925 sulle dogane, la legge federale del 9 ottobre 199230 sulle derrate alimentari, la legge del
-1° luglio 196631 sulle epizoozie, la legge federale del 20 giugno 198632 sulla caccia o
-quella del 14 dicembre 197333 sulla pesca, perseguibile dalla stessa autorità amministrativa della Confederazione, è applicata la pena incorsa per l’infrazione più grave;
-la pena può essere aumentata adeguatamente.34
+2, come anche un’infrazione giusta la legge federale del 1° ottobre 1925 sulle dogane, la legge federale del 9 ottobre 199237 sulle derrate alimentari, la legge del
+1° luglio 196638 sulle epizoozie, la legge federale del 20 giugno 198639 sulla caccia o
+quella del 14 dicembre 197340 sulla pesca, perseguibile dalla stessa autorità amministrativa della Confederazione, è applicata la pena incorsa per l’infrazione più grave;
+la pena può essere aumentata adeguatamente.41
 
-Sezione 12: Disposizioni esecutive
-Art. 33
-
-Esecuzione
-
-1 Il Consiglio federale emana le prescrizioni d’esecuzione. Può autorizzare l’Ufficio
-
-federale di veterinaria ad emanare prescrizioni esecutive di natura tecnica.
-2 L’esecuzione della presente legge spetta ai Cantoni.
-3 L’esecuzione al confine doganale, la procedura d’autorizzazione giusta l’articolo 5
-
-e la sorveglianza del commercio internazionale di animali e di prodotti animali
-spettano però alla Confederazione.
-
-26
-
-27
-28
-29
-30
-31
 32
 33
-34
 
+34
+35
+36
+37
+38
+39
+40
+41
+
+12
+
+RS 313.0
 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
 delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
 (non pubblicato). Di tale modificazione è tenuto conto in tutto il presente testo.
@@ -752,19 +823,30 @@ ora: «la LF del 21 giu. 1991» (RS 923.0).
 Introdotto dall’art. 59 n. 1 della LF del 9 ott. 1992 sulle derrate alimentari, in vigore dal
 1° lug. 1995 (RS 817.0).
 
-11
+Protezione degli animali – LF
 
 455
 
-Protezione della natura e del paesaggio
+Sezione 12: Disposizioni esecutive
+Art. 33
 
-Art. 33a35
+Esecuzione
+
+1 Il Consiglio federale emana le prescrizioni d’esecuzione. Può autorizzare l’Ufficio
+
+federale di veterinaria ad emanare prescrizioni esecutive di natura tecnica.
+2 L’esecuzione della presente legge spetta ai Cantoni.
+3 L’esecuzione al confine doganale, la procedura d’autorizzazione giusta l’articolo 5
+
+e la sorveglianza del commercio internazionale di animali e di prodotti animali
+spettano però alla Confederazione.
+Art. 33a42
 
 Protezione degli investimenti
 
 Gli edifici e le attrezzature destinati agli animali da reddito e autorizzati secondo la
 presente legge possono essere utilizzati almeno per la durata ordinaria d’ammortamento.
-Art. 34 36
+Art. 34 43
 
 Poteri degli organi di controllo
 
@@ -775,8 +857,9 @@ Art. 35
 
 Alta vigilanza della Confederazione
 
-Il Dipartimento federale dell’economia pubblica e il suo Ufficio federale di veterinaria esercitano l’alta vigilanza della Confederazione sull’esecuzione della presente
-legge da parte dei Cantoni.
+Il Dipartimento federale dell’economia44 e il suo Ufficio federale di veterinaria
+esercitano l’alta vigilanza della Confederazione sull’esecuzione della presente legge
+da parte dei Cantoni.
 Art. 36
 
 Disposizioni cantonali
@@ -786,14 +869,34 @@ Disposizioni cantonali
 Cantoni sono tenuti ad allestirle.
 2 Le disposizioni cantonali d’esecuzione richiedono per la loro validità l’approva-
 
-zione della Confederazione 37.
+zione della Confederazione 45.
+
+42
+43
+44
+45
+
+Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
+(RU 2003 4181 4182; FF 2002 4395).
+Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
+(RU 1991 2345 2348; FF 1990 III 1037).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
+Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti
+legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
+(RU 1991 362 369; FF 1988 II 1149).
+
+13
+
+455
+
+Protezione della natura e del paesaggio
 
 Sezione 13: Disposizioni finali
 Art. 37
 
 Abrogazione
 
-È abrogato l’articolo 264 del Codice penale svizzero 38.
+È abrogato l’articolo 264 del Codice penale svizzero 46.
 Art. 38
 
 Referendum ed entrata in vigore
@@ -801,23 +904,21 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 198139
+Data dell’entrata in vigore: 1° luglio 198147
 
-35
-36
-37
+Articolo 6 capoverso 3 della legge del 16 dicembre 2005 sulla protezione
+degli animali in vigore dal 2 maggio 200648
+3 Il Consiglio federale può altresì stabilire i requisiti in materia di formazione
 
-38
-39
+e perfezionamento professionali dei detentori di animali e delle persone che
+addestrano animali.
 
-12
+46
+47
+48
 
-Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4181 4182; FF 2002 4395).
-Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° dic. 1991
-(RU 1991 2345 2348; FF 1990 III 1037).
-Espressione modificata dal n. III della LF del 15 dic. 1989 conc. l’approvazione di atti
-legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991
-(RU 1991 362 369; FF 1988 II 1149).
+14
+
 RS 311.0
 DCF del 27 mag. 1981 (RU 1981 571)
+RU 2006 1423; FF 2006 315
