@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/562_562_562"
 title: "Loi fédérale du 9 mars 1978 sur la protection des animaux (LPA)"
 short: "LPA"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/562_562_562/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-562_562_562-20040101-fr-pdf-a.pdf"
+version: "2006-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/562_562_562/20060502/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-562_562_562-20060502-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ sur la protection des animaux
 455
 
 (LPA)
-du 9 mars 1978 (Etat le 2 décembre 2003)
+du 9 mars 1978 (Etat le 2 mai 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 25bis, 27sexies et 64bis de la constitution fédérale1;2
+vu les art. 25bis, 27sexies et 64bis de la constitution1,2
 vu le message du Conseil fédéral du 9 février 19773,
 arrête:
 
@@ -37,11 +37,10 @@ maux; elle vise à assurer leur protection et leur bien-être.
 2 Elle s’applique aux vertébrés. Le Conseil fédéral détermine à quels invertébrés elle
 
 est applicable et dans quelle mesure.4
-3 Sont réservées la loi fédérale du 10 juin 19255 sur la chasse et la protection des oi-
-
-seaux, la loi fédérale du 1er juillet 19666 sur la protection de la nature et du paysage,
+3 Sont réservées la loi fédérale du 10 juin 19255 sur la chasse et la protection des oiseaux, la loi fédérale du 1er juillet 19666 sur la protection de la nature et du paysage,
 la loi fédérale du 14 décembre 19737 sur la pêche, ainsi que la loi du 1er juillet 19668
 sur les épizooties.
+
 Art. 2
 
 Principes
@@ -89,7 +88,7 @@ ou des dommages ni les mettre en état d’anxiété.
 
 Section 2
 
-Détention d’animaux
+Détention d’animaux9
 
 Art. 3
 
@@ -117,8 +116,8 @@ principes de la protection des animaux, notamment certaines formes de détention
 cage et dans l’obscurité permanente.
 2 Il peut soumettre à autorisation certaines formes de détention.
 3 Il fixe une période de transition pour permettre d’adapter les installations existantes
-aux prescriptions qu’il aura édictées.
 
+aux prescriptions qu’il aura édictées.
 Art. 5
 
 Systèmes de stabulation et aménagements d’étables
@@ -134,7 +133,13 @@ charge du requérant.
 stabulation et les aménagements d’étables qui se trouvent déjà dans le commerce,
 peuvent encore être vendus.
 
+9
+
 2
+
+Voir, à la fin du présent texte, la teneur de l'art. 6 al. 3 de la loi du 16 déc. 2005 sur la
+protection des animaux totalement révisée qui ne s’intègre pas correctement dans la
+systématique de la présente loi.
 
 Protection des animaux - LF
 
@@ -157,6 +162,67 @@ Profession de gardien d’animaux
 
 Lorsqu’il est indiqué de prendre des mesures aux fins de protéger la vie et le bienêtre des animaux, le Conseil fédéral peut subordonner l’exercice de la profession de
 gardien d’animaux à l’obtention d’un certificat de capacité et fixe les conditions attachées à la délivrance de ce certificat. Cette disposition ne s’applique pas à l’agriculture.
+
+Section 2a10
+Elevage d’animaux et modifications obtenues par génie génétique
+Art. 7a
+
+Elevage et production d’animaux
+
+1 L’utilisation de méthodes d’élevage et de reproduction naturelles ainsi que de mé-
+
+thodes basées sur le génie génétique ou d’autres méthodes artificielles ne doit causer
+ni chez les parents ni chez les descendants des douleurs, des maux, des dommages
+ou des troubles du comportement qui seraient liés directement ou indirectement au
+but de l’élevage; les dispositions relatives aux expériences sur animaux sont réservées.
+2 Le
+
+Conseil fédéral édicte des prescriptions sur l’élevage et la production
+d’animaux et fixe les critères pour évaluer l’admissibilité des buts de l’élevage et des
+méthodes de reproduction; ce faisant, il tient compte du respect de l’intégrité des
+organismes vivants. Il peut interdire l’élevage, la production et la détention
+d’animaux ayant des caractéristiques particulières.
+Art. 7b
+
+Régime de l’autorisation pour les animaux génétiquement modifiés
+
+1 La production, l’élevage, la détention, la commercialisation et l’utilisation d’ani-
+
+maux génétiquement modifiés sont soumis à autorisation cantonale. La procédure
+d’autorisation est régie par les dispositions sur l’expérimentation animale (art. 12 à
+19b) et par la loi du 21 mars 2003 sur le génie génétique11.
+
+10
+
+11
+
+Introduite par le ch. 3 de l'annexe à la loi du 21 mars 2003 sur le génie génétique, en
+vigueur depuis le 2 mai 2006, à l'exception de l'art. 7b, pas encore en vigueur
+(RS 814.91; RO 2006 1425).
+RS 814.91
+
+3
+
+455
+
+Protection de la nature et du paysage
+
+2 Après avoir entendu les milieux intéressés, la Commission fédérale d’éthique pour
+
+la biotechnologie dans le domaine non humain, la Commission fédérale d’experts
+pour la sécurité biologique et la Commission fédérale pour les expériences sur animaux (art. 19), le Conseil fédéral fixe les critères permettant de pondérer les intérêts
+lors de la production, de l’élevage, de la détention, de la commercialisation et de
+l’utilisation d’animaux génétiquement modifiés.
+3 Il peut prévoir des dérogations au régime de l’autorisation ou une simplification de
+la procédure d’autorisation, notamment lorsqu’il est établi que les animaux ne subissent pas de douleurs, de maux, de dommages ou de troubles du comportement qui
+découleraient de la production ou de l’élevage et que le respect de l’intégrité des organismes vivants est pris en compte.
+
+Art. 7c
+
+Interdiction d’animaux anormaux
+
+Le Conseil fédéral peut interdire la production, l’élevage, la détention, la commercialisation ou l’utilisation d’animaux présentant des anomalies dans leur anatomie et
+dans leur comportement.
 
 Section 3
 
@@ -185,25 +251,25 @@ bordonner à certaines conditions l’importation, l’exportation et le transit
 ainsi que de produits d’origine animale, les limiter ou les interdire. L’importation de
 viande kascher et de viande halal pour assurer un approvisionnement suffisant des
 communautés juives et musulmanes est réservée. Le droit d’importer et le droit
-d’acquérir cette viande est réservé aux membres de ces communautés ainsi qu’aux
-personnes morales et aux sociétés de personnes qui leur sont affiliées.9
+d’acquérir cette viande sont réservés aux membres de ces communautés ainsi qu’aux
+personnes morales et aux sociétés de personnes qui leur sont affiliées.12
 2 Pour des raisons relevant de la conservation des espèces, le Conseil fédéral règle
 
 ou interdit l’importation, l’exportation et le transit d’animaux et peut inclure dans
 ses prescriptions des produits d’origine animale.
 
-9
+12
+
+4
 
 2e et 3e phrases introduites par le ch. I de la LF du 20 juin 2003, en vigueur depuis le
 1er janv. 2004 (RO 2003 4181 4182; FF 2002 4395).
 
-3
-
-455
-
-Protection de la nature et du paysage
+Protection des animaux - LF
 
 Section 4
+
+455
 
 Transports d’animaux
 
@@ -238,7 +304,7 @@ Par expérience sur animaux il faut entendre toute intervention au cours de laqu
 des animaux vivants sont utilisés aux fins de vérifier une hypothèse scientifique,
 d’obtenir des informations, de produire une substance, d’en contrôler la nature et de
 vérifier sur l’animal les effets d’une mesure déterminée, ainsi que l’utilisation d’animaux à des fins de recherche expérimentale sur le comportement.
-Art. 1310
+Art. 1313
 
 Limitation à l’indispensable
 
@@ -247,55 +313,56 @@ Limitation à l’indispensable
 ges, les mettent dans un état de grande anxiété ou peuvent perturber notablement
 leur état général, doivent être limitées à l’indispensable.
 2 Le Conseil fédéral fixe les critères permettant de déterminer quelles expériences
+
 sont indispensables. Il peut exclure certains buts.
 
-10
-
-4
+13
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc.
 1991 (RO 1991 2345 2348; FF 1990 III 1197).
 
-Protection des animaux - LF
-
-Art. 13a11
+5
 
 455
+
+Protection de la nature et du paysage
+
+Art. 13a14
 
 Régime de l’annonce et de l’autorisation
 
 1 Quiconque a l’intention d’exécuter des expériences sur animaux doit en informer
 
 l’autorité cantonale.
-2 Les expériences sur animaux visées à l’article 13, 1er alinéa, sont soumises à une
+2 Les expériences sur animaux visées à l’art. 13, al. 1, sont soumises à une autorisa-
 
-autorisation dont la durée de validité est limitée.
-Art. 1412
+tion dont la durée de validité est limitée.
+Art. 1415
 
 Autorisation
 
 Les autorisations sont accordées aux directeurs scientifiques d’instituts ou de laboratoires pour des expériences qui servent:
 a.
 
-A la recherche scientifique;
+à la recherche scientifique;
 
 b.
 
-A la production et au contrôle de substances, notamment de sérums, vaccins,
+à la production et au contrôle de substances, notamment de sérums, vaccins,
 réactifs pour diagnostics et médicaments;
 
 c.
 
-A la détermination de processus ou d’états physiologiques ou pathologiques;
+à la détermination de processus ou d’états physiologiques ou pathologiques;
 
 d.
 
-A l’enseignement dans les hautes écoles et à la formation de personnel spécialisé, pour autant que les expériences soient absolument indispensables a la
+à l’enseignement dans les hautes écoles et à la formation de personnel spécialisé, pour autant que les expériences soient absolument indispensables à la
 formation;
 
 e.
 
-A la conservation ou à la multiplication de matériel vivant à des fins médicales ou à d’autres fins scientifiques, dans la mesure où il est impossible de
+à la conservation ou à la multiplication de matériel vivant à des fins médicales ou à d’autres fins scientifiques, dans la mesure où il est impossible de
 procéder autrement.
 
 Art. 15
@@ -321,32 +388,31 @@ Exécution des expériences soumises à autorisation
 1 Des douleurs, maux ou dommages ne peuvent être imposés à un animal que si le
 
 but visé ne peut pas être atteint d’une autre manière.
-2 Lorsqu’une expérience provoque des douleurs qui ne sont pas insignifiantes, elle
 
-doit être pratiquée sous anesthésie locale ou générale, si le but à atteindre n’empêche
-11
-12
+14
+15
+
+6
 
 Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991
 (RO 1991 2345 2348; FF 1990 III 1197).
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc.
 1991 (RO 1991 2345 2348; FF 1990 III 1197).
 
-5
+Protection des animaux - LF
 
 455
 
-Protection de la nature et du paysage
-
+2 Lorsqu’une expérience provoque des douleurs qui ne sont pas insignifiantes, elle
+doit être pratiquée sous anesthésie locale ou générale, si le but à atteindre n’empêche
 pas de procéder de la sorte. En pareil cas, l’expérience ne peut être exécutée qu’en
-présence du spécialiste expérimenté mentionné à l’article 15, 2e alinéa.
+présence du spécialiste expérimenté mentionné à l’art. 15, al. 2.
 3 Des expériences ne doivent être exécutées sur des animaux de classes supérieures,
 
 par exemple sur des mammifères, que s’il n’est pas possible d’atteindre le but visé
 avec des animaux de classes inférieures.
 3bis Les animaux doivent être préalablement habitués aux conditions de l’expérience
-
-et être soignés convenablement avant, pendant et après celle-ci.13
+et être soignés convenablement avant, pendant et après celle-ci.16
 4 Lorsqu’une intervention a causé à un animal de fortes douleurs, des maux ou une
 
 grande peur, il ne doit pas être utilisé pour de nouvelles expériences.
@@ -363,8 +429,8 @@ Procès-verbal
 d’établir un procès-verbal consignant le but visé, le mode d’exécution, les anesthésies éventuellement opérées ainsi que l’espèce et le nombre d’animaux utilisés.
 2 Les procès-verbaux seront conservés pendant trois ans et tenus à la disposition des
 
-organes de surveillance.14
-Art. 1815
+organes de surveillance.17
+Art. 1818
 
 Procédure d’autorisation et surveillance
 
@@ -383,11 +449,9 @@ Les cantons peuvent lui confier d’autres tâches.
 
 les animaleries doivent tenir un registre détaillé de l’effectif des animaux.
 
-13
-14
-15
-
-6
+16
+17
+18
 
 Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991
 (RO 1991 2345 2348; FF 1990 III 1197).
@@ -396,17 +460,19 @@ Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc.
 1991 (RO 1991 2345 2348; FF 1990 III 1197).
 
-Protection des animaux - LF
-
-Art. 1916
+7
 
 455
+
+Protection de la nature et du paysage
+
+Art. 1919
 
 Commission fédérale
 
 Le Conseil fédéral désigne une commission de spécialistes qui conseille l’Office vétérinaire fédéral. Elle est également à la disposition des cantons pour des questions
 de principe et des cas controversés.
-Art. 19a17
+Art. 19a20
 
 Service de documentation et statistique
 
@@ -420,7 +486,7 @@ expériences.
 3 L’Office vétérinaire fédéral publie annuellement une statistique de toutes les expé-
 
 riences sur animaux. Y figurent les indications nécessaires pour apprécier l’application de la législation sur la protection des animaux.
-Art. 19b18
+Art. 19b21
 
 Reconnaissance internationale de méthodes alternatives
 
@@ -450,9 +516,11 @@ Méthodes d’étourdissement
 duit tardivement, il ne doit occasionner aucune douleur.
 2 Le Conseil fédéral spécifie les méthodes d’étourdissement autorisées.
 
-16
-17
-18
+19
+20
+21
+
+8
 
 Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc.
 1991 (RO 1991 2345 2348; FF 1990 III 1197).
@@ -461,13 +529,11 @@ Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 
 Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991
 (RO 1991 2345 2348; FF 1990 III 1197).
 
-7
-
-455
-
-Protection de la nature et du paysage
+Protection des animaux - LF
 
 Section 8
+
+455
 
 Pratiques interdites
 
@@ -479,68 +545,58 @@ ner inutilement.
 
 a.
 
-De mettre à mort des animaux de façon cruelle;
+de mettre à mort des animaux de façon cruelle;
 
 b.
 
-De mettre à mort des animaux par jeu ou par perversité, notamment en pratiquant des tirs sur des animaux apprivoisés ou captifs;
+de mettre à mort des animaux par jeu ou par perversité, notamment en pratiquant des tirs sur des animaux apprivoisés ou captifs;
 
 c.
 
-D’organiser des combats entre animaux ou avec des animaux, au cours desquels ceux-ci sont maltraités ou mis à mort;
+d’organiser des combats entre animaux ou avec des animaux, au cours desquels ceux-ci sont maltraités ou mis à mort;
 
 d.
 
-D’employer des animaux vivants pour dresser des chiens ou contrôler leur
+d’employer des animaux vivants pour dresser des chiens ou contrôler leur
 agressivité, exception étant faite pour le dressage et le contrôle des chiens
 dans des terriers artificiels, aux conditions fixées par le Conseil fédéral;
 
 e.
 
-D’employer des animaux pour des exhibitions, pour la publicité, pour le
-tournage de films ou à des fins analogues, s’il en résulte manifestement pour
+d’employer des animaux pour des exhibitions, pour la publicité, pour le tournage de films ou à des fins analogues, s’il en résulte manifestement pour
 l’animal des douleurs, des maux ou des dommages;
 
 f.
 
-De lâcher ou d’abandonner, dans l’intention de s’en défaire, un animal dont
+de lâcher ou d’abandonner, dans l’intention de s’en défaire, un animal dont
 l’existence dépend des soins de l’homme;
 
 g.
 
-D’amputer les griffes des chats et autres félidés, de couper les oreilles des
+d’amputer les griffes des chats et autres félidés, de couper les oreilles des
 chiens, de supprimer les organes vocaux ou d’appliquer d’autres moyens
 pour empêcher les animaux de donner de la voix ou d’exprimer leur douleur;
 
 h.
 
-D’administrer des substances destinées à stimuler les capacités physiques
+d’administrer des substances destinées à stimuler les capacités physiques
 d’animaux en vue de joutes sportives (dopage).
 
 3 Le Conseil fédéral peut interdire d’autres pratiques sur des animaux.
 
-Section 9
-Subventions pour la recherche et l’encouragement de projets servant
-la protection des animaux19
-Art. 2320
-1 La Confédération peut encourager, par des aides financières, la recherche scienti-
-
-fique sur le comportement animal et la protection des animaux.
-
-19
-20
-
-8
-
-Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc.
-1991 (RO 1991 2345 2348; FF 1990 III 1197).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc.
-1991 (RO 1991 2345 2348; FF 1990 III 1197).
-
-Protection des animaux - LF
+9
 
 455
 
+Protection de la nature et du paysage
+
+Section 9
+Subventions pour la recherche et l’encouragement de projets servant
+la protection des animaux22
+Art. 2323
+1 La Confédération peut encourager, par des aides financières, la recherche scienti-
+
+fique sur le comportement animal et la protection des animaux.
 2 Elle encourage et soutient notamment, en collaboration avec les hautes écoles et
 
 l’industrie, le développement et l’application de méthodes qui permettent de renoncer à des expériences sur animaux ou de réduire le nombre des animaux de laboratoire utilisés et les contraintes qui leur sont imposées.
@@ -557,13 +613,13 @@ Indépendamment de la peine dont est passible une personne, l’autorité peut i
 temporairement ou pour une durée indéterminée la détention ou le commerce d’animaux, ou l’exercice d’une activité professionnelle impliquant leur utilisation:
 a.
 
-Aux personnes qui ont été punies pour avoir enfreint à plusieurs reprises ou
+aux personnes qui ont été punies pour avoir enfreint à plusieurs reprises ou
 gravement les dispositions de la présente loi, les prescriptions d’exécution
 ou les décisions particulières prises par l’autorité;
 
 b.
 
-Aux personnes qui, pour cause de maladie mentale, de faiblesse d’esprit,
+aux personnes qui, pour cause de maladie mentale, de faiblesse d’esprit,
 d’alcoolisme ou pour d’autres raisons, sont incapables de détenir un animal.
 
 Art. 25
@@ -578,16 +634,31 @@ faut, elle fait vendre ou abattre les animaux. A cet effet, il lui est loisible 
 2 Le produit de la mise en valeur de l’animal revient à son propriétaire, après déduc-
 
 tion des frais de procédure.
+
+22
+23
+
+10
+
+Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc.
+1991 (RO 1991 2345 2348; FF 1990 III 1197).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc.
+1991 (RO 1991 2345 2348; FF 1990 III 1197).
+
+Protection des animaux - LF
+
 Art. 26
+
+455
 
 Voies de droit
 
 1 Les décisions de l’Office vétérinaire fédéral peuvent être déférées à la commission
 
-de recours DFEP21.
+de recours DFE24.25
 2 Pour le reste, les dispositions générales de la procédure fédérale sont applicables.
 
-Art. 26a22
+Art. 26a26
 
 Droit de recours des autorités
 
@@ -598,19 +669,6 @@ droit cantonal et fédéral.
 2 Les autorités cantonales notifient immédiatement leurs décisions à l’Office vétéri-
 
 naire fédéral.
-21
-22
-
-Nouvelle teneur selon le ch. 19 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
-1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
-Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991
-(RO 1991 2345 2348; FF 1990 III 1197).
-
-9
-
-455
-
-Protection de la nature et du paysage
 
 Section 11
 
@@ -624,25 +682,26 @@ Mauvais traitements envers les animaux
 
 a.
 
-Maltraité un animal, l’aura gravement négligé ou surmené inutilement (art.
-22, 1er al.);
+maltraité un animal, l’aura gravement négligé ou surmené inutilement (art.
+22, al. 1);
 
 b.
 
-Mis à mort des animaux de façon cruelle (art. 22, 2e al., let. a);
+mis à mort des animaux de façon cruelle (art. 22, al. 2, let. a);
 
 c.
 
-Mis à mort des animaux par jeu ou par perversité, notamment en pratiquant
-des tirs sur des animaux apprivoisés ou captifs (art. 22, 2e al., let. b);
+mis à mort des animaux par jeu ou par perversité, notamment en pratiquant
+des tirs sur des animaux apprivoisés ou captifs (art. 22, al. 2, let. b);
 
 d.
 
-Organisé des combats entre animaux ou avec des animaux, au cours desquels ceux-ci sont maltraités ou mis à mort (art. 22, 2e al., let. c);
+organisé des combats entre animaux ou avec des animaux, au cours desquels
+ceux-ci sont maltraités ou mis à mort (art. 22, al. 2, let. c);
 
 e.
 
-Infligé à un animal, lors d’expériences, des douleurs, des maux ou des dommages alors que le but visé aurait pu être atteint autrement (art. 16, 1er al.),
+infligé à un animal, lors d’expériences, des douleurs, des maux ou des dommages alors que le but visé aurait pu être atteint autrement (art. 16, al. 1),
 
 sera puni de l’emprisonnement ou de l’amende.
 2 Si l’auteur a agi par négligence, il sera puni des arrêts ou d’une amende de 20 000
@@ -652,58 +711,73 @@ Art. 28
 
 Infractions dans le commerce international
 
-Celui qui, ayant enfreint intentionnellement la convention du 3 mars 197323 sur le
+Celui qui, ayant enfreint intentionnellement la convention du 3 mars 197327 sur le
 commerce international des espèces de faune et de flore sauvages menacées d’extinction, aura importé, exporté, fait transiter des animaux ou des produits d’origine
-animale mentionnés aux annexes I à III de cette convention ou en aura pris possession, sera puni de l’emprisonnement ou de l’amende. Si l’auteur a agi par négligence, il sera puni des arrêts ou d’une amende de 20 000 francs au plus.
-1
+animale mentionnés aux annexes I à III de cette convention ou en aura pris posses1
 
+24
+25
+26
+27
+
+Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+Nouvelle teneur selon le ch. 19 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le
+1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
+Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc. 1991
+(RO 1991 2345 2348; FF 1990 III 1197).
+RS 0.453
+
+11
+
+455
+
+Protection de la nature et du paysage
+
+sion, sera puni de l’emprisonnement ou de l’amende. Si l’auteur a agi par négligence, il sera puni des arrêts ou d’une amende de 20 000 francs au plus.
 2 Celui qui, intentionnellement, aura contrevenu aux dispositions prises en vertu de
-
-l’article 9, 1er alinéa24, de la présente loi concernant le commerce international
-d’animaux, sera puni des arrêts ou d’une amende de 20 000 francs au plus. La tentative et la complicité sont punissables.
+l’art. 9, al. 128, de la présente loi concernant le commerce international d’animaux,
+sera puni des arrêts ou d’une amende de 20 000 francs au plus. La tentative et la
+complicité sont punissables.
 Si l’auteur a agi par négligence, il sera puni d’une amende.
+
 Art. 29
 
 Autres infractions
 
 1 Celui qui, intentionnellement:
 
-23
-24
-
-10
-
 a.
 
-N’aura pas respecté les prescriptions concernant la détention des animaux
+n’aura pas respecté les prescriptions concernant la détention des animaux
 (art. 3 et 4);
 
+abis.29 aura contrevenu aux dispositions concernant l’élevage et la production
+d’animaux (art. 7a);
+ater.30 aura contrevenu aux dispositions concernant la production, l’élevage, la
+détention, la commercialisation et l’utilisation d’animaux génétiquement
+modifiés (art. 7b);
+aquater.31 aura contrevenu aux dispositions interdisant la production, l’élevage, la
+détention, la commercialisation et l’utilisation d’animaux présentant des
+anomalies dans leur anatomie et dans leur comportement (art. 7c);
 b.
 
-Aura contrevenu aux dispositions concernant le transport des animaux
+aura contrevenu aux dispositions concernant le transport des animaux
 (art. 10);
-
-RS 0.453
-RO 1981 1064
-
-Protection des animaux - LF
-
-455
 
 c.
 
-Aura contrevenu aux dispositions concernant les interventions ou les expériences sur animaux (art. 11, 13, 14, 15, 16, 2e à 5e al.);
+aura contrevenu aux dispositions concernant les interventions ou les expériences sur animaux (art. 11, 13, 14, 15, 16, al. 2 à 5);
 
 d.
 
-Aura contrevenu aux dispositions concernant l’abattage (art. 20 et 21);
+aura contrevenu aux dispositions concernant l’abattage (art. 20 et 21);
 
 e.
 
-Aura enfreint les interdictions énumérées à l’article 22, 2e alinéa, lettres d
-à h25 ,
+aura enfreint les interdictions énumérées à l’art. 22, al. 2, let. d à h32 ,
 
-sera puni des arrêts ou d’une amende de 20 000 francs au plus, à moins que l’article 27 de la présente loi ne soit applicable.
+sera puni des arrêts ou d’une amende de 20 000 francs au plus, à moins que l’art. 27
+de la présente loi ne soit applicable.
 La tentative et la complicité sont punissables.
 Si l’auteur a agi par négligence, la peine sera l’amende.
 2 Celui qui, intentionnellement ou par négligence, aura contrevenu d’une autre ma-
@@ -711,7 +785,28 @@ Si l’auteur a agi par négligence, la peine sera l’amende.
 nière à la présente loi, à ses prescriptions d’exécution ou à une décision particulière
 qui lui aura été notifiée avec menace des sanctions pénales prévues par le présent
 article, sera puni de l’amende.
+28
+29
+30
+31
+32
+
+12
+
+RO 1981 1064
+Introduite par le ch. 3 de l'annexe à la loi du 21 mars 2003 sur le génie génétique, en
+vigueur depuis le 2 mai 2006 (RS 814.91; RO 2006 1425).
+Introduite par le ch. 3 de l'annexe à la loi du 21 mars 2003 sur le génie génétique,
+pas encore en vigueur (RS 814.91; RO 2006 1425).
+Introduite par le ch. 3 de l'annexe à la loi du 21 mars 2003 sur le génie génétique, en
+vigueur depuis le 2 mai 2006 (RS 814.91; RO 2006 1425).
+RO 1981 1064
+
+Protection des animaux - LF
+
 Art. 30
+
+455
 
 Prescription
 
@@ -721,7 +816,7 @@ Art. 31
 
 Application aux personnes morales et aux sociétés commerciales
 
-L’article 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif26 est
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif33 est
 applicable.
 Art. 32
 
@@ -729,26 +824,28 @@ Poursuite pénale
 
 1 La poursuite pénale et le jugement des actes punissables incombent aux cantons.
 
-L’Office vétérinaire fédéral peut déposer une plainte d’office au sens de l’article 258
-de la loi fédérale du 15 juin 1934 sur la procédure pénale27.
-2 L’Office vétérinaire fédéral poursuit et juge les infractions visées à l’article 28,
+L’Office vétérinaire fédéral peut déposer une plainte d’office au sens de l’art. 258 de
+la loi fédérale du 15 juin 1934 sur la procédure pénale34.
+2 L’Office vétérinaire fédéral poursuit et juge les infractions visées à l’art. 28, ainsi
 
-ainsi que celles commises lors de l’importation, du transit et de l’exportation. S’il y
-a simultanément infraction à la loi du 1er octobre 1925 sur les douanes28, l’enquête
-est menée par l’Administration des douanes qui décerne aussi le mandat de répression.29
-2bis Si un acte constitue à la fois une infraction selon le 2e alinéa, ainsi qu’une infraction à la loi sur les douanes, à celle du 9 octobre 199230 sur les denrées alimentaires,
-à celle du 1er juillet 196631 sur les épizooties, à celle du 20 juin 198632 sur la chasse
+que celles commises lors de l’importation, du transit et de l’exportation. S’il y a simultanément infraction à la loi du 1er octobre 1925 sur les douanes35, l’enquête est
+menée par l’Administration des douanes qui décerne aussi le mandat de répression.36
+2bis Si un acte constitue à la fois une infraction selon l’al. 2, ainsi qu’une infraction à
+la loi sur les douanes, à celle du 9 octobre 199237 sur les denrées alimentaires, à
+celle du 1er juillet 196638 sur les épizooties, à celle du 20 juin 198639 sur la chasse
+ou à celle du 14 décembre 197340 sur la pêche, poursuivie par la même autorité administrative de la Confédération, la peine encourue pour l’infraction la plus grave
+sera appliquée; cette peine pourra être augmentée de manière appropriée.41
 
-25
-26
-27
-28
-29
-30
-31
-32
+33
+34
+35
+36
+37
+38
+39
+40
+41
 
-RO 1981 1064
 RS 313.0
 RS 312.0
 RS 631.0
@@ -757,15 +854,16 @@ en vigueur depuis le 1er juillet 1995 (RS 817.0).
 RS 817.0
 RS 916.40
 RS 922.0
+[RO 1975 2345, 1985 660 ch. I 81, 1992 1860 art. 75 ch. 1. RO 1991 2259 art. 27 ch. 1].
+Actuellement «la LF du 21 juin 1991» (RS 923.0).
+Introduit par l’art. 59 ch. 1 de la loi du 9 oct. 1992 sur les denrées alimentaires, en vigueur
+depuis le 1er juillet 1995 (RS 817.0).
 
-11
+13
 
 455
 
 Protection de la nature et du paysage
-
-ou à celle du 14 décembre 197333 sur la pêche, poursuivie par la même autorité administrative de la Confédération, la peine encourue pour l’infraction la plus grave
-sera appliquée; cette peine pourra être augmentée de manière appropriée.34
 
 Section 12
 
@@ -779,18 +877,18 @@ Exécution
 
 vétérinaire fédéral à établir des prescriptions de caractère technique.
 2 L’exécution incombe aux cantons.
-3 L’exécution à la frontière douanière, la procédure d’autorisation au sens de l’article
+3 L’exécution à la frontière douanière, la procédure d’autorisation au sens de l’art. 5
 
-5 ainsi que la surveillance du commerce international des animaux et des produits
+ainsi que la surveillance du commerce international des animaux et des produits
 d’origine animale relèvent toutefois de la Confédération.
-Art. 33a35
+Art. 33a42
 
 Protection des investissements
 
 Les bâtiments et installations destinés aux animaux de rente, qui ont été autorisés
 selon la présente loi, peuvent être utilisés, après la construction, au moins pendant la
 durée ordinaire d’amortissement.
-Art. 3436
+Art. 3443
 
 Droit d’accès
 
@@ -800,30 +898,10 @@ Art. 35
 
 Haute surveillance de la Confédération
 
-Le Département fédéral de l’économie publique et l’Office vétérinaire fédéral exercent la haute surveillance de la Confédération sur l’exécution de la présente loi dans
-les cantons.
-
-33
-34
-35
-36
-
-12
-
-[RO 1975 2345, 1985 660 ch. I 81, 1992 1860 art. 75 ch. 1. RO 1991 2259 art. 27 ch. 1].
-Actuellement «la LF du 21 juin 1991» (RS 923.0).
-Introduit par l’art. 59 ch. 1 de la loi du 9 oct. 1992 sur les denrées alimentaires, en vigueur
-depuis le 1er juillet 1995 (RS 817.0).
-Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4181 4182; FF 2002 4395).
-Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc.
-1991 (RO 1991 2345 2348; FF 1990 III 1197).
-
-Protection des animaux - LF
-
+Le Département fédéral de l’économie44 et l’Office vétérinaire fédéral exercent la
+haute surveillance de la Confédération sur l’exécution de la présente loi dans les
+cantons.
 Art. 36
-
-455
 
 Dispositions cantonales
 
@@ -832,7 +910,25 @@ Dispositions cantonales
 plémentaires, les cantons sont tenus d’établir la réglementation nécessaire.
 2 Pour être valables, les dispositions cantonales d’exécution doivent avoir été ap-
 
-prouvées par la Confédération37.
+prouvées par la Confédération45.
+
+42
+43
+44
+45
+
+14
+
+Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4181 4182; FF 2002 4395).
+Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er déc.
+1991 (RO 1991 2345 2348; FF 1990 III 1197).
+Nouvelle dénomination selon l'ACF du 19 déc. 1997 (non publié).
+Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
+des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
+FF 1988 II 1293).
+
+Protection des animaux - LF
 
 Section 13
 
@@ -842,7 +938,9 @@ Art. 37
 
 Abrogation du droit en vigueur
 
-L’article 264 du code pénal38 est abrogé.
+455
+
+L’art. 264 du code pénal46 est abrogé.
 Art. 38
 
 Référendum et entrée en vigueur
@@ -850,23 +948,25 @@ Référendum et entrée en vigueur
 1 La présente loi est soumise au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 198139
+Date de l’entrée en vigueur: 1er juillet 198147
 
-37
+Teneur de l’art. 6 al. 3 de la loi du 16 décembre 2005 sur la
+protection des animaux, en vigueur depuis le 2 mai 200648
+3 Il peut fixer les exigences auxquelles doivent satisfaire la formation et la formation
+continue des détenteurs d’animaux et des personnes qui éduquent des animaux.
 
-38
-39
+46
+47
+48
 
-Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
-des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
-FF 1988 II 1293).
 RS 311.0
 ACF du 27 mai 1981 (RO 1981 571)
+RO 2006 1423; FF 2006 317
 
-13
+15
 
 455
 
-14
+16
 
 Protection de la nature et du paysage
