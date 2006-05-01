@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/572_572_572"
 title: "Ordinanza del 27 maggio 1981 sulla protezione degli animali (OPAn)"
 short: "OPAn"
 lang: "it"
-version: "2001-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/572_572_572/20010901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-572_572_572-20010901-it-pdf-a.pdf"
+version: "2006-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/572_572_572/20060502/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-572_572_572-20060502-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ sulla protezione degli animali
 455.1
 
 (OPAn)
-del 27 maggio 1981 (Stato 4 settembre 2001)
+del 27 maggio 1981 (Stato 2 maggio 2006)
 
 Il Consiglio federale svizzero,
-visto l’articolo 33 della legge del 9 marzo 19781
-sulla protezione degli animali (legge),2
+visto l’articolo 33 della legge federale del 9 marzo 19781 sulla protezione degli
+animali (legge);
+visto l’articolo 6 capoverso 3 della legge federale del 16 dicembre 20052 sulla protezione degli animali,3
 ordina:
 
 Capitolo 1: Prescrizioni generali sulla custodia di animali
@@ -30,22 +31,23 @@ Custodia adeguata all’animale
 
 1 Gli animali devono essere tenuti in modo che non turbi le loro funzioni corporee e
 
-il loro comportamento e che non superi le loro possibilità d’adattamento. 3
+il loro comportamento e che non superi le loro possibilità d’adattamento. 4
 2 La nutrizione, la cura e il ricovero sono adeguati se corrispondono, secondo il li-
 
 vello dell’esperienza e le conoscenze fisiologiche, etologiche e igieniche, ai bisogni
 dell’animale.
 3 Gli animali non devono essere tenuti continuamente attaccati.
-4 Le deroghe alle prescrizioni sulla custodia sono eccezionalmente ammissibili, se ri-
+4 Le deroghe alle prescrizioni sulla custodia sono eccezionalmente ammissibili, se
 
-sultano necessarie per prevenire o guarire malattie.
+risultano necessarie per prevenire o guarire malattie.
 Art. 2
 
 Nutrizione
 
 1 Gli animali sono approvvigionati regolarmente e bastevolmente con foraggio ade-
 
-guato e, se necessario, con acqua. Se sono tenuti in gruppi, il custode provvede affinché ogni animale riceva foraggio e acqua in modo sufficiente.
+guato e, se necessario, con acqua. Se sono tenuti in gruppi, il custode provvede
+affinché ogni animale riceva foraggio e acqua in modo sufficiente.
 2 Il foraggio dev’essere di natura tale e composto in modo che gli animali possano
 
 soddisfare il bisogno d’occuparsi vincolato alla nutrizione e proprio alla loro specie.
@@ -57,8 +59,10 @@ RU 1981 572
 1
 RS 455
 2
-Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+RU 2006 1423; FF 2006 315
 3
+Nuovo testo giusta il n. I dell’O del 12 apr. 2006 (RU 2006 1427).
+4
 RU 1981 951
 
 1
@@ -76,21 +80,23 @@ Cura
 il comportamento proprio della specie, nella misura in cui esso è limitato dalla tenuta
 e necessario per la salute.
 2 Il custode controlla con sufficiente frequenza lo stato di salute degli animali e le
+
 attrezzature. Elimina immediatamente i difetti delle attrezzature che menomano le
 condizioni di salute degli animali oppure prende altre adeguate misure protettive.
 3 Il custode deve immediatamente ricoverare, curare e trattare o magari uccidere gli
-animali malati o feriti, secondo il loro stato.
 
+animali malati o feriti, secondo il loro stato.
 Art. 4
 
 Ricovero
 
-1 Il custode, per gli animali che non possono adattarsi alle condizioni climatiche, de-
+1 Il custode, per gli animali che non possono adattarsi alle condizioni climatiche,
 
-ve provvedere al ricovero.
+deve provvedere al ricovero.
 2 I ricoveri devono essere facilmente accessibili e spaziosi in modo che gli animali
 
-possano reggersi e coricarsi normalmente; devono essere costruiti in modo che il pericolo di ferimento sia esiguo.
+possano reggersi e coricarsi normalmente; devono essere costruiti in modo che il
+pericolo di ferimento sia esiguo.
 Art. 5
 
 Parchi
@@ -100,11 +106,13 @@ Parchi
 compresi le gabbie, i terrari, gli acquari, i bacini d’allevamento e gli stagni per pesci,
 ma non i contenitori da trasporto.
 2 I parchi devono essere costruiti e sistemati in modo che il pericolo di ferimento sia
+
 esiguo e gli animali non possano fuggire.
 3 I parchi, in cui gli animali soggiornano durevolmente o prevalentemente devono
-essere sufficientemente vasti e sistemati in modo che gli animali possano muoversi in
-maniera adeguata alla loro specie. I parchi e i loro suoli devono essere configurati in
-modo che non sia pregiudicata la salute degli animali.
+
+essere sufficientemente vasti e sistemati in modo che gli animali possano muoversi
+in maniera adeguata alla loro specie. I parchi e i loro suoli devono essere configurati
+in modo che non sia pregiudicata la salute degli animali.
 4 Se i parchi sono occupati da più animali, il custode deve tener conto del comporta-
 
 mento nel gruppo. Se nello stesso parco sono tenuti animali di più specie, dev’essere
@@ -112,8 +120,8 @@ loro data la possibilità di evitarsi e di mettersi al sicuro. Per gli animali c
 preponderantemente o temporaneamente solitari o per soggetti che non si tollerano,
 devono essere previsti parchi d’isolamento.
 5 I parchi devono inoltre soddisfare, per gli animali menzionati negli allegati 1 a 3, i
-requisiti minimi in essi prescritti.
 
+requisiti minimi in essi prescritti.
 Art. 6
 
 Stalli, box, dispositivi d’attacco
@@ -136,10 +144,12 @@ Clima
 1 I locali in cui sono tenuti animali devono essere costruiti, utilizzati e aerati in modo
 
 che procurino un clima adeguato.
-2 Nei locali chiusi con aerazione artificiale, l’afflusso d’aria fresca dev’essere assicurato anche nel caso di guasto all’impianto.
+2 Nei locali chiusi con aerazione artificiale, l’afflusso d’aria fresca dev’essere assicu-
+
+rato anche nel caso di guasto all’impianto.
 
 Capitolo 2: Guardiano d’animali
-Art. 84
+Art. 85
 
 Formazione
 
@@ -150,7 +160,7 @@ settore speciale.
 2 La formazione si svolge in un’azienda di formazione riconosciuta.
 3 Le aziende di formazione organizzano i corsi e incoraggiano lo studio personale.
 
-Art. 95
+Art. 96
 
 Esame
 
@@ -167,11 +177,11 @@ veterinaria (Ufficio federale).
 dulo dell’Ufficio federale. Il certificato è valido in tutta la Svizzera.
 4 I Cantoni possono riscuotere una tassa d’esame.
 
-Art. 106
+Art. 107
 
 Regolamento
 
-Il Dipartimento federale dell’economia7 (Dipartimento) disciplina l’ottenimento del
+Il Dipartimento federale dell’economia8 (Dipartimento) disciplina l’ottenimento del
 certificato di capacità.
 Art. 11
 
@@ -181,10 +191,10 @@ Impiego di guardiani d’animali
 
 professionalmente il commercio di animali, negli stabilimenti per animali da laboratorio, negli allevamenti e commerci di animali da laboratorio, nei rifugi e pensioni
 per animali, nelle cliniche per animali e nelle aziende che allevano e tengono professionalmente animali da compagnia, gli animali devono, di principio, essere tenuti o
-4
 5
 6
 7
+8
 
 Nuovo testo giusta il n. I dell’O del 12 ago. 1986 (RU 1986 1408).
 Nuovo testo giusta il n. I dell’O del 12 ago. 1986 (RU 1986 1408).
@@ -197,7 +207,7 @@ Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
 Protezione della natura e del paesaggio
 
-direttamente sorvegliati da guardiani con certificato di capacità. Il numero dei guardiani dev’essere proporzionato alla specie e all’effettivo degli animali.8
+direttamente sorvegliati da guardiani con certificato di capacità. Il numero dei guardiani dev’essere proporzionato alla specie e all’effettivo degli animali.9
 2 Non sono necessari guardiani di animali con certificato di capacità per gli animali
 
 che, secondo la scienza e l’esperienza, possono essere tenuti facilmente e governati
@@ -207,7 +217,8 @@ da persone senza speciali conoscenze del ramo.
 sione presuppone conoscenze e capacità comparabili, assuma il posto di guardiano
 d’animali con certificato di capacità.
 4 Le cliniche per animali sono stabilimenti con direzione veterinaria, nei quali gli
-animali malati o feriti sono curati in degenza.9
+
+animali malati o feriti sono curati in degenza.10
 
 Capitolo 3: Animali domestici
 Sezione 1: Disposizioni generali
@@ -215,8 +226,8 @@ Art. 12
 
 Concetto
 
-Sono considerati animali domestici gli animali addomesticati dei generi equino, bovino, suino, ovino e caprino, eccettuati le specie esotiche, i conigli, i cani, i gatti e i
-volatili domestici (polli, tacchini, galline faraone, oche, anatre, piccioni).
+Sono considerati animali domestici gli animali addomesticati dei generi equino, bovino, suino, ovino e caprino, eccettuate le specie esotiche, nonché i conigli, i cani, i
+gatti e i volatili domestici (polli, tacchini, galline faraone, oche, anatre, piccioni).
 Art. 13
 
 Pavimenti
@@ -234,12 +245,15 @@ Art. 14
 Illuminazione
 
 1 Gli animali domestici non possono essere tenuti permanentemente all’oscuro.
-2 Le stalle, in cui gli animali soggiornano permanentemente o prevalentemente, devono possibilmente essere illuminate con luce diurna naturale. L’intensità luminosa,
-nel settore degli animali, dev’essere, di giorno, di almeno 15 lux e, per i volatili domestici, di almeno 5 lux.
+2 Le stalle, in cui gli animali soggiornano permanentemente o prevalentemente, de-
+
+vono possibilmente essere illuminate con luce diurna naturale. L’intensità luminosa,
+nel settore degli animali, dev’essere, di giorno, di almeno 15 lux e, per i volatili
+domestici, di almeno 5 lux.
 3 La fase luminosa non può essere estesa artificialmente a più di 16 ore per giorno.
 
-8
 9
+10
 
 4
 
@@ -271,38 +285,32 @@ ferro.
 o foraggi analoghi.
 3 L’uso delle museruole è vietato.
 
-Art. 16a10
+Art. 16a11
 
 Tenuta dei vitelli
 
 1 La stabulazione fissa per i vitelli fino all’età di quattro mesi è vietata, eccetto tem-
 
-poraneamente per i vitelli da allevamento e durante l’abbeverata.11
+poraneamente per i vitelli da allevamento e durante l’abbeverata.12
 2 I vitelli di due settimane a quattro mesi devono essere tenuti in sistemi di stabula-
 
 zione in gruppo. Sono eccettuati i vitelli tenuti in cascine con un accesso duraturo a
-un parco all’aperto.12
+un parco all’aperto.13
 3 I vitelli tenuti individualmente devono essere in contatto visivo con animali della
 
 stessa specie.
-Art. 1713
+Art. 1714
 
 Settore di riposo
 
 1 Per i vitelli fino a quattro mesi, per le vacche e manze in gestazione avanzata, non-
 
-ché per i tori riproduttori, il settore di riposo deve essere provvisto di lettiera sufficiente e adeguata.14
+ché per i tori riproduttori, il settore di riposo deve essere provvisto di lettiera sufficiente e adeguata.15
 2 Per il rimanente bestiame bovino, nelle nuove costruzioni e nelle trasformazioni
+
 deve essere sistemato un settore di riposo provvisto di lettiera sufficiente e adeguata
 o di materiale soffice e plastico.
 
-Art. 1815
-
-Stabulazione fissa
-
-Il bestiame bovino tenuto attaccato deve potersi muovere regolarmente fuori della
-stalla, almeno durante 90 giorni all’anno.
-10
 11
 12
 13
@@ -314,22 +322,29 @@ Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del pres
 Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 
 5
 
 455.1
 
-Art. 19
+Art. 1816
 
 Protezione della natura e del paesaggio
+
+Stabulazione fissa
+
+Il bestiame bovino tenuto attaccato deve potersi muovere regolarmente fuori della
+stalla, almeno durante 90 giorni all’anno.
+Art. 19
 
 Stabulazione libera
 
 1 Nella stabulazione libera per il bestiame bovino, le corsie, nel luogo di sosta, de-
 
 vono essere sistemate in modo che gli animali possano evitarsi.
-2 Nella stabulazione libera con box non devono essere stabulati più animali del numero dei box disponibili.
+2 Nella stabulazione libera con box non devono essere stabulati più animali del nu-
+
+mero dei box disponibili.
 3 Per gli animali partorienti o malati dev’essere disponibile un reparto speciale.
 
 Sezione 3: Suini
@@ -339,13 +354,13 @@ Occupazione
 
 I suini devono potersi occupare a lungo con paglia, foraggi grossolani o altri oggetti
 adeguati.
-Art. 2116
+Art. 2117
 
 Pavimenti delle stalle e giacigli
 
-1 I pavimenti delle poste singole per scrofe e dei box per verri d’allevamento pos-
+1 I pavimenti delle poste singole per scrofe e dei box per verri d’allevamento possono
 
-sono essere grigliati o perforati soltanto per metà e quelli dei box di allevamento dei
+essere grigliati o perforati soltanto per metà e quelli dei box di allevamento dei
 suinetti soltanto per i due terzi.
 2 Per i suini tenuti in gruppo, nelle nuove costruzioni e nelle trasformazioni deve essere sistemato un settore di riposo con un pavimento non perforato.
 
@@ -359,16 +374,8 @@ goli. Sono eccettuati singoli suini da ingrasso, che sono in ritardo nello svilu
 che vengono ingrassati.
 2 Le gabbie per scrofe in asciutta possono essere utilizzate soltanto durante il periodo
 
-di monta e al massimo durante 10 giorni.17 18
-3 I suini non devono essere tenuti attaccati.19 20
-
-Art. 22a21
-
-Tenuta in gruppo
-
-1 Le scrofe tenute in gruppo possono essere fissate a poste di foraggiamento o a box
-
-di foraggiamento e di riposo soltanto durante il foraggiamento.
+di monta e al massimo durante 10 giorni.18 19
+3 I suini non devono essere tenuti attaccati.20 21
 
 16
 17
@@ -381,28 +388,36 @@ di foraggiamento e di riposo soltanto durante il foraggiamento.
 
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del presente testo.
-Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 
 Protezione degli animali - O
 
+Art. 22a22
+
 455.1
 
+Tenuta in gruppo
+
+1 Le scrofe tenute in gruppo possono essere fissate a poste di foraggiamento o a box
+
+di foraggiamento e di riposo soltanto durante il foraggiamento.
 2 In sistemi con box di foraggiamento e di riposo, le corsie devono essere sufficien-
 
-temente larghe, in modo tale che gli animali possano girarsi ed evitarsi senza impedimento.22
-Art. 2323
+temente larghe, in modo tale che gli animali possano girarsi ed evitarsi senza impedimento.23
+Art. 2324
 
 Box per il parto
 
 1 I box per il parto devono essere sistemati in modo che la scrofa madre possa girarsi
 
-liberamente. Durante il parto, in casi eccezionali la scrofa può essere fissata.24
-2 Alcuni giorni prima del parto, il box deve essere provvisto sufficientemente di paglia lunga o di materiale adeguato alla costruzione del nido e, durante l’allattamento,
-di una lettiera bastevole.
+liberamente. Durante il parto, in casi eccezionali la scrofa può essere fissata.25
+2 Alcuni giorni prima del parto, il box deve essere provvisto sufficientemente di pa-
 
+glia lunga o di materiale adeguato alla costruzione del nido e, durante l’allattamento,
+di una lettiera bastevole.
 Art. 24
 
 Gabbie per lattonzoli
@@ -410,7 +425,7 @@ Gabbie per lattonzoli
 I lattonzoli non possono essere tenuti in gabbie a due o più piani. La parte superiore
 della gabbia dev’essere aperta.
 
-Sezione 3a:25 Conigli domestici
+Sezione 3a:26 Conigli domestici
 Art. 24a
 
 Occupazione e tenuta in gruppo
@@ -427,27 +442,24 @@ Parchi, gabbie e attrezzature
 
 1 Le gabbie devono:
 
+22
+23
+24
+25
+26
+
 a.
 
 avere una superficie di suolo secondo l’allegato 1, tavole 141 e 142, numero
-11 oppure, se la superficie è minore, essere attrezzate con una superficie sopraelevata di almeno 20 cm sulla quale gli animali possono sdraiarsi completamente distesi;
+11 oppure, se la superficie è minore, essere attrezzate con una superficie
+sopraelevata di almeno 20 cm sulla quale gli animali possono sdraiarsi completamente distesi;
 
 b.
 
 avere, almeno su di una parte, un’altezza che permetta agli animali di sedersi
 in posizione eretta;
 
-c.
-
-essere attrezzate con una zona oscurata nella quale gli animali possono ritirarsi.
-
-2 Gabbie senza lettiera possono essere utilizzate unicamente in locali climatizzati.
-
-22
-23
-24
-25
-
+Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del presente testo.
@@ -459,6 +471,11 @@ Introdotta dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1
 
 Protezione della natura e del paesaggio
 
+c.
+
+essere attrezzate con una zona oscurata nella quale gli animali possono ritirarsi.
+
+2 Gabbie senza lettiera possono essere utilizzate unicamente in locali climatizzati.
 3 I parchi o le gabbie per le coniglie in gestazione avanzata devono essere provvisti
 di spazi per la nidificazione. Gli animali devono poterli imbottire con paglia o altro
 materiale adatto alla preparazione del nido. Le coniglie devono potersi allontanare
@@ -495,6 +512,7 @@ Pareggio del becco, uccisione di pulcini
 
 mangiare normalmente.
 2 I pulcini, che vengono uccisi, non possono essere sovrapposti fintanto che vivono
+
 ancora.
 
 Sezione 5: Autorizzazione per i sistemi e gli impianti di stabulazione
@@ -506,6 +524,7 @@ Obbligo d’autorizzazione
 
 bovino, ovino, caprino, suino, ai conigli e ai volatili domestici, è necessaria un’autorizzazione secondo l’articolo 5 della legge.
 2 Soggiacciono all’obbligo d’autorizzazione gli impianti di stabulazione con i quali
+
 gli animali sono frequentemente in contatto, come:
 
 8
@@ -522,6 +541,8 @@ c.
 
 le delimitazioni e i dispositivi per dirigere gli animali;
 
+Protezione degli animali - O
+
 d.
 
 i dispositivi d’attacco;
@@ -529,8 +550,6 @@ i dispositivi d’attacco;
 e.
 
 i dispositivi per la deposizione delle uova.
-
-Protezione degli animali - O
 
 455.1
 
@@ -545,14 +564,14 @@ Procedura d’autorizzazione
 
 menti necessari per la valutazione, all’Ufficio federale.
 2 L’esame pratico, se è necessario, è eseguito presso la stazione federale di ricerche
+
 d’economia aziendale e di genio rurale oppure un altro servizio adeguato. L’Ufficio
 federale sottopone al richiedente un preventivo delle spese.
 3 Il richiedente deve mettere gratuitamente a disposizione, per l’esame, i sistemi e gli
-
 impianti di stabulazione. Può essere tenuto a pagare un acconto per le spese procedurali.
 4 L’Ufficio federale rilascia l’autorizzazione. Può limitarla nel tempo e vincolarla a
-condizioni ed oneri.
 
+condizioni ed oneri.
 Art. 29
 
 Commissione per gli impianti di stabulazione
@@ -564,10 +583,11 @@ Cantoni, come pure di studiosi e specialisti delle questioni concernenti la prot
 e la tenuta degli animali, e la costruzione di stalle.
 2 Il Dipartimento ne designa il presidente. Del rimanente, la Commissione si costi-
 
-tuisce da sé. Compila il suo regolamento interno. L’Ufficio federale ne assume la segreteria.
+tuisce da sé. Compila il suo regolamento interno. L’Ufficio federale ne assume la
+segreteria.
 3 L’Ufficio federale può far capo alla Commissione in tutti i contesti connessi con
-l’autorizzazione di sistemi e di impianti di stabulazione. La Commissione si pronuncia sulle domande e sui risultati degli esami pratici, presentatile dall’Ufficio federale.
 
+l’autorizzazione di sistemi e di impianti di stabulazione. La Commissione si pronuncia sulle domande e sui risultati degli esami pratici, presentatile dall’Ufficio federale.
 Art. 30
 
 Segnatura e pubblicazione
@@ -577,16 +597,8 @@ Segnatura e pubblicazione
 lazione autorizzati con il numero d’autorizzazione e comunicare al custode, nel
 modo d’uso, le condizioni e gli oneri vincolati all’autorizzazione.
 2 L’Ufficio federale pubblica le autorizzazioni, come pure le condizioni e gli oneri ad
+
 esse vincolati, nel «Bollettino dell’Ufficio federale di veterinaria».
-
-Sezione 6: Cani
-Art. 31
-
-Tenuta di cani
-
-1 I cani tenuti in locali devono potersi muovere giornalmente in modo corrispondente
-
-al loro bisogno. Se possibile devono poter uscire all’aperto.
 
 9
 
@@ -594,9 +606,35 @@ al loro bisogno. Se possibile devono poter uscire all’aperto.
 
 Protezione della natura e del paesaggio
 
+Sezione 6: Cani
+Art. 30a27
+
+Allevamento e socializzazione
+
+1 La selezione, l’allevamento dei cuccioli, la tenuta e l’addestramento di cani devono
+
+essere finalizzati ad ottenere cani con un carattere equilibrato, facilmente socializzabili e con un potenziale di aggressività minimo nei confronti degli esseri umani e
+degli animali. Non è permesso esaltare il potenziale di aggressività nei discendenti.
+2 I cuccioli devono essere sufficientemente socializzati con gli esseri umani e con
+
+altri cani nonché abituati al loro ambiente.
+Art. 31
+
+Tenuta di cani
+
+1 I cani devono avere quotidianamente sufficiente contatto con gli esseri umani e,
+
+nel limite del possibile, con altri cani.28
+1bis I cani tenuti in locali devono potersi muovere giornalmente in modo corrispondente al loro bisogno. Se possibile devono poter uscire all’aperto.29
 2 I cani attaccati devono potersi muovere in uno spazio di almeno 20 m2. L’allacciamento a nodo scorsoio è vietato.
 3 I cani tenuti all’aperto devono disporre di un rifugio.
+4 Chi tiene un cane deve adottare le necessarie misure di sicurezza affinché il cane
 
+non costituisca un pericolo per le persone e gli animali.30
+5 I particolari compiti dei cani d’assistenza e di utilità pubblica, dei cani da caccia,
+
+dei cani da conduzione del bestiame e dei cani da protezione del bestiame vanno
+tenuti in debita considerazione.31
 Art. 32
 
 Cani da traino
@@ -610,10 +648,18 @@ Art. 33
 
 Addestramento di cani da caccia
 
-1 I cani bassotti possono essere addestrati ed esaminati soltanto in una tana artifi-
+1 I cani bassotti possono essere addestrati ed esaminati soltanto in una tana artificiale,
 
-ciale, approvata dall’autorità cantonale.
+approvata dall’autorità cantonale.
 2 La tana artificiale è approvata se:
+
+27
+28
+29
+30
+31
+
+10
 
 a.
 
@@ -623,15 +669,25 @@ b.
 
 i movimenti della volpe e del cane possono essere osservati grazie ad appositi dispositivi;
 
+Introdotto dal n. I dell’O del 12 apr. 2006 (RU 2006 1427).
+Introdoto dal n. I dell’O del 12 apr. 2006 (RU 2006 1427).
+Originario cpv. 1.
+Introdotto dal n. I dell’O del 12 apr. 2006 (RU 2006 1427).
+Introdotto dal n. I dell’O del 12 apr. 2006 (RU 2006 1427).
+
+Protezione degli animali - O
+
 c.
+
+455.1
 
 il sistema delle serrande è disposto in modo che, manovrandolo, sia escluso
 un contatto diretto tra cane e volpe.
 
 3 Qualsiasi manifestazione nella quale i cani bassotti sono addestrati o esaminati in
-tana dev’essere annunciata all’autorità cantonale. Questa ne provvede alla sorveglianza permanente. Può limitare il numero delle tane e delle manifestazioni.
 
-Art. 3426
+tana dev’essere annunciata all’autorità cantonale. Questa ne provvede alla sorveglianza permanente. Può limitare il numero delle tane e delle manifestazioni.
+Art. 3432
 
 Rapporti con i cani
 
@@ -649,38 +705,76 @@ l’impiego a regola d’arte di sistemi di recinzione di terreni.
 
 peutici l’utilizzazione di dispositivi secondo il capoverso 3 a persone che si dimostrano in possesso delle necessarie capacità.
 
-26
+Capitolo 3a33: Pensioni e rifugi per animali e animali da compagnia
+Art. 34a34
 
-10
+Notifiche
+
+1 I veterinari, i medici, le autorità doganali e gli addestratori di cani sono tenuti a
+
+notificare all’autorità cantonale competente i casi in cui un cane:
+a.
+
+ha ferito gravemente persone o animali;
+
+b.
+
+presenta un comportamento aggressivo superiore alla media.
+
+2 I Cantoni possono estendere l’obbligo della notifica ad altre categorie di persone.
+
+Art. 34b35
+
+Controlli e misure
+
+1 Se le è notificato un caso di cui all’articolo 34a l’autorità cantonale competente
+
+procede alla verifica dei fatti. A tal fine può avvalersi di esperti.
+2 L’Ufficio federale disciplina le modalità di verifica.
+3 Se dalla verifica dei fatti risulta che il cane presenta disturbi del comportamento,
+segnatamente aggressività eccessiva, l’autorità cantonale competente ordina le misure necessarie.
+
+32
+33
+34
+35
 
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+Introdotto dal n. I dell’O del 12 apr. 2006 (RU 2006 1427).
+Introdotto dal n. I dell’O del 12 apr. 2006 (RU 2006 1427).
 
-Protezione degli animali - O
+11
 
 455.1
 
-Capitolo 3a27: Pensioni e rifugi per animali e animali da compagnia
-Art. 34a
+Protezione della natura e del paesaggio
+
+4 L’autorità cantonale competente può esigere che il detentore del cane segua corsi
+
+specifici sul modo di trattare i cani.
+Art. 34c36
 
 Definizioni
 
 1 Per «pensioni» si intendono le aziende nelle quali gli animali vengono tenuti in
 
 pensione e per «rifugi» quelle nelle quali gli animali abbandonati vengono assistiti.
-2 Per «animali da compagnia» si intendono gli animali che vengono tenuti nell’economia domestica per l’interesse che suscitano o come compagni oppure che sono
-previsti per una siffatta utilizzazione.
+2 Per «animali da compagnia» si intendono gli animali che vengono tenuti nell’eco-
 
-Art. 34b
+nomia domestica per l’interesse che suscitano o come compagni oppure che sono
+previsti per una siffatta utilizzazione.
+Art. 34d37
 
 Notifica di pensioni e di rifugi per animali e di allevamenti e tenute
 professionali di animali da compagnia
 
 1 Chi esercita o intende esercitare una pensione o un rifugio per animali deve notifi-
 
-carlo all’autorità cantonale.28
+carlo all’autorità cantonale.38
 2 Chi esercita o intende esercitare professionalmente l’allevamento o la tenuta di ani-
 
-mali da compagnia deve notificarlo all’autorità cantonale.29
+mali da compagnia deve notificarlo all’autorità cantonale.39
 3 Occorre indicare:
 
 a.
@@ -710,10 +804,13 @@ Concetto
 (art. 12) e i roditori da laboratorio, allevati specialmente per esperimenti su animali.
 2 Sono equiparati agli animali selvatici:
 
-27
-28
-29
-30
+36
+37
+38
+39
+40
+
+12
 
 a.
 
@@ -725,25 +822,23 @@ i discendenti derivanti dall’incrocio fra discendenti di cui alla lettera a;
 
 c.
 
-i discendenti derivanti dall’incrocio fra discendenti di cui alla lettera a e
-animali selvatici.30
-
-Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+i discendenti derivanti dall’incrocio fra discendenti di cui alla lettera a e animali selvatici.40
+Originario art. 34a.
+Originario art. 34b.
 Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del presente testo.
 Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del presente testo.
 Introdotto dal n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 2001 (RU 2001 2063).
 
-11
-
-455.1
+Protezione degli animali - O
 
 Art. 36
 
-Protezione della natura e del paesaggio
+455.1
 
 Divieto di foraggiamento
 
-Negli stabilimenti di tenuta d’animali selvatici aperti al pubblico, eccettuati gli impianti per uccelli acquatici, va vietato ai visitatori il foraggiamento incontrollato degli animali.
+Negli stabilimenti di tenuta d’animali selvatici aperti al pubblico, eccettuati gli impianti per uccelli acquatici, va vietato ai visitatori il foraggiamento incontrollato
+degli animali.
 Art. 37
 
 Cattura e immissione in recinti di animali selvatici
@@ -752,8 +847,9 @@ Cattura e immissione in recinti di animali selvatici
 
 zioni veterinarie. Gli animali devono essere osservati fino a cessazione degli effetti.
 2 Agli animali dei quali è presumibile una reazione di spavento se vengono immessi
-in un nuovo parco da selvaggina, la limitazione del medesimo dev’essere resa ben riconoscibile. A una comunità esistente possono essere aggregati altri animali soltanto
-se essi prima vengono assuefatti e dopo osservati.
+
+in un nuovo parco da selvaggina, la limitazione del medesimo dev’essere resa ben
+riconoscibile. A una comunità esistente possono essere aggregati altri animali soltanto se essi prima vengono assuefatti e dopo osservati.
 
 Sezione 2: Autorizzazione per la tenuta di animali selvatici
 Art. 38
@@ -767,7 +863,8 @@ a.
 i giardini zoologici, i circhi, i parchi con vie di passaggio, i parchi per animali selvatici, i piccoli zoo, i delfinari, le voliere, gli acquari o i terrari
 d’esposizione, come pure gli impianti analoghi che
 1. possono essere visitati verso pagamento oppure
-2. possono essere visitati senza pagamento, ma sono esercitati in connessione con stabilimenti professionali, come ristoranti, distributori di benzina, negozi o aziende di trasporto, oppure per animare in generale il turismo;
+2. possono essere visitati senza pagamento, ma sono esercitati in connessione con stabilimenti professionali, come ristoranti, distributori di benzina, negozi o aziende di trasporto, oppure per animare in generale il
+turismo;
 
 b.
 
@@ -783,28 +880,31 @@ d.
 
 le esposizioni temporanee pubbliche di animali.
 
-2 Sono eccettuate le peschiere, le vasche per la tenuta di pesci commestibili e gli acquari individuali.
+2 Sono eccettuate le peschiere, le vasche per la tenuta di pesci commestibili e gli ac-
 
+quari individuali.
 Art. 39
 
 Tenuta privata di animali selvatici
 
 I seguenti animali selvatici possono essere tenuti, anche a scopo non professionale,
 soltanto con autorizzazione:
-a.31 mammiferi, eccetto i lama, gli alpaca e i loro ibridi nonché gli insettivori e i
+a.41 mammiferi, eccetto i lama, gli alpaca e i loro ibridi nonché gli insettivori e i
 piccoli roditori;
-31
-
-12
+41
 
 Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 2001 (RU 2001 2063).
 
-Protezione degli animali - O
+13
 
 455.1
 
-b.32 struzzi, kivi, pinguini, pellicani, cormorani, aninghe, gressori, fenicotteri, rapaci diurni, gru, limicoli, ara e cacatua di grossa taglia, rapaci notturni, caprimulgiformi, colibrì, trogoni, bucerotidi di grossa taglia, nettarinie, paradiseidi;
-c.33 testuggini giganti e solcate, tartarughe marine, coccodrilli, iguane di grossa taglia, Chamaeleo calyptratus, Tupinambis sp., tuatare, varani che allo stato
+Protezione della natura e del paesaggio
+
+b.42 struzzi, kivi, pinguini, pellicani, cormorani, aninghe, gressori, fenicotteri,
+rapaci diurni, gru, limicoli, ara e cacatua di grossa taglia, rapaci notturni,
+caprimulgiformi, colibrì, trogoni, bucerotidi di grossa taglia, nettarinie, paradiseidi;
+c.43 testuggini giganti e solcate, tartarughe marine, coccodrilli, iguane di grossa taglia, Chamaeleo calyptratus, Tupinambis sp., tuatare, varani che allo stato
 adulto raggiungono una lunghezza complessiva di oltre 1 metro, Varanus mitchelli, Varanus semiremex, elodermi, serpenti velenosi, boidi che allo stato
 adulto raggiungono più di tre metri di lunghezza, eccetto il boa constrictor;
 d.
@@ -826,17 +926,19 @@ rilasciare un’autorizzazione soltanto se uno specialista riconosciuto prova co
 perizia che essi saranno tenuti in modo adeguato.
 2 Trattasi segnatamente degli animali seguenti:
 
-a.34 ornitorinco, koala, cinocefalo, orso formichiere nano, pangolino gigante, folidoti;
+a.44 ornitorinco, koala, cinocefalo, orso formichiere nano, pangolino gigante,
+folidoti;
 b.
 
-strolaghe, pigopodi, procellariiformi, fetonti, sule, fregate, serpentario, otarde grandi, sterne, alcidi, rondoni (tranne i nidatori delle specie indigene);
+strolaghe, pigopodi, procellariiformi, fetonti, sule, fregate, serpentario, otarde
+grandi, sterne, alcidi, rondoni (tranne i nidatori delle specie indigene);
 
-c.35 iguana marina, camaleonti, eccetto il Chamaeleo calyptratus, Python boeleni, serpenti marini (Hydrophiidae);
+c.45 iguana marina, camaleonti, eccetto il Chamaeleo calyptratus, Python boeleni, serpenti marini (Hydrophiidae);
 d.
 
 rana golìa;
 
-e.36 selaci pelagici, carcarinidi.
+e.46 selaci pelagici, carcarinidi.
 Art. 41
 
 Procedura d’autorizzazione
@@ -850,11 +952,13 @@ quartiere d’inverno o gli impianti stabili per gli animali. Se essi si trovano
 l’autorizzazione, connessa con il permesso d’importazione dell’Ufficio federale, è rilasciata dal Cantone in cui il circo o l’esposizione itinerante soggiornerà per la prima
 volta.
 
-32
-33
-34
-35
-36
+42
+43
+44
+45
+46
+
+14
 
 Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 2001 (RU 2001 2063).
 Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 2001 (RU 2001 2063).
@@ -862,11 +966,9 @@ Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 200
 Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 2001 (RU 2001 2063).
 Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 2001 (RU 2001 2063).
 
-13
+Protezione degli animali - O
 
 455.1
-
-Protezione della natura e del paesaggio
 
 3 La domanda indica:
 
@@ -887,32 +989,39 @@ d.
 per le tenute professionali di animali selvatici, l’effettivo e la formazione del
 personale che ne prende cura.
 
-4 Per i giardini zoologici, i circhi e gl’impianti analoghi (art. 38 cpv. 1 lett. a) va utilizzato il modulo dell’Ufficio federale.
+4 Per i giardini zoologici, i circhi e gl’impianti analoghi (art. 38 cpv. 1 lett. a) va uti-
 
+lizzato il modulo dell’Ufficio federale.
 Art. 42
 
 Presupposti all’autorizzazione
 
-1 I locali, i parchi e le attrezzature devono corrispondere alle specie e al numero de-
+1 I locali, i parchi e le attrezzature devono corrispondere alle specie e al numero degli
 
-gli animali, nonché allo scopo dello stabilimento. Devono essere costruiti in modo
-che gli animali non possano fuggire. I parchi per animali da circo, che si producono
+animali, nonché allo scopo dello stabilimento. Devono essere costruiti in modo che
+gli animali non possano fuggire. I parchi per animali da circo, che si producono
 sovente sull’arena e per quelli nei quali gli animali sono tenuti per breve durata, possono rimanere inferiori ai requisiti minimi secondo l’allegato 2.
 2 Gli animali, se necessario, devono essere protetti, con provvedimenti edili, dagli
+
 influssi atmosferici, dai disturbi provocati da visitatori, dal rumore e dai gas di scarico.
-3 Dev’essere assicurata la sorveglianza veterinaria regolare degli animali; sono eccettuate le esposizioni temporanee e le piccole tenute private.
+3 Dev’essere assicurata la sorveglianza veterinaria regolare degli animali; sono eccet-
+
+tuate le esposizioni temporanee e le piccole tenute private.
 4 Se, per una tenuta di animali selvatici non sono prescritti guardiani con certificato
+
 di capacità, il richiedente deve provare che l’addetto dispone di conoscenze sufficienti sulla tenuta.
 5 Per le esposizioni temporanee di animali, il richiedente deve provare che essi, dopo
-l’esposizione possono essere collocati in un altro luogo adeguato.
 
+l’esposizione possono essere collocati in un altro luogo adeguato.
 Art. 43
 1 L’autorizzazione per giardini zoologici, circhi e impianti analoghi (art. 38 cpv. 1
+
 lett. a) è rilasciata sul modulo dell’Ufficio federale. Essa è generale oppure limitata a
 determinate specie, e stabilisce il numero minimo dei guardiani titolari del certificato
 di capacità. Di regola non è limitata nel tempo.
-2 L’autorizzazione per la tenuta di animali selvatici secondo l’articolo 38 capoverso
-1 lettere b e c è limitata a determinate specie di animali. Essa stabilisce la grandezza
+2 L’autorizzazione per la tenuta di animali selvatici secondo l’articolo 38 capoverso 1
+
+lettere b e c è limitata a determinate specie di animali. Essa stabilisce la grandezza
 dei parchi, la densità ammissibile d’occupazione, il numero minimo dei guardiani
 titolari del certificato di capacità e il modo di procedere per lo stordimento e l’uccisione degli animali. Di regola non è limitata nel tempo.
 3 Le altre autorizzazioni (art. 38 cpv. 1 lett. d, 39 e 40) stabiliscono le specie e il nu-
@@ -921,11 +1030,11 @@ mero degli animali. La loro validità è limitata a due anni al massimo. Per le 
 tenute private di animali selvatici, l’autorità cantonale può prescrivere un numero
 minimo di guardiani titolari del certificato di capacità.
 
-14
-
-Protezione degli animali - O
+15
 
 455.1
+
+Protezione della natura e del paesaggio
 
 4 Le autorizzazioni possono stabilire in modo più particolareggiato il foraggiamento,
 
@@ -938,13 +1047,13 @@ Controlli e annunci
 
 gli animali secondo le istruzioni dell’autorità cantonale.
 2 Deve preannunciare all’autorità cantonale i mutamenti importanti delle costruzioni
+
 o dell’effettivo degli animali. L’autorità decide sulla necessità di una nuova autorizzazione.
 3 Essa verifica, almeno annualmente, le tenute professionali di animali selvatici. Se
-
-due controlli consecutivi non hanno dato adito a contestazioni, l’autorità può prolungare l’intervallo di tempo prima di effettuare il controllo successivo, ma al massimo fino a tre anni.37
+due controlli consecutivi non hanno dato adito a contestazioni, l’autorità può prolungare l’intervallo di tempo prima di effettuare il controllo successivo, ma al massimo fino a tre anni.47
 
 Capitolo 5: Commercio e pubblicità con animali
-Art. 4538
+Art. 4548
 
 Obbligo d’autorizzazione
 
@@ -953,9 +1062,9 @@ Obbligo d’autorizzazione
 mali (art. 8 cpv. 1 della legge) è parimenti necessaria per i mercati di piccoli animali
 e per le esposizioni di animali in cui essi sono venduti. Sono eccettuate le manifestazioni locali.
 2 Per il commercio di bestiame secondo l’articolo 34 capoverso 1 dell’ordinanza del
-27 giugno 199539 sulle epizoozie, la relativa patente vale come autorizzazione. Per il
-commercio di bestiame secondo l’articolo 34 capoverso 2 dell’ordinanza sulle epizoozie, l’autorizzazione non è necessaria.
 
+27 giugno 199549 sulle epizoozie, la relativa patente vale come autorizzazione. Per il
+commercio di bestiame secondo l’articolo 34 capoverso 2 dell’ordinanza sulle epizoozie, l’autorizzazione non è necessaria.
 Art. 46
 
 Procedura d’autorizzazione
@@ -966,9 +1075,11 @@ essere presentate all’autorità cantonale. Le autorizzazioni per fiere e merca
 della manifestazione.
 2 Le domande d’autorizzazione per il commercio con animali devono indicare:
 
-37
-38
-39
+47
+48
+49
+
+16
 
 a.
 
@@ -986,11 +1097,9 @@ Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 200
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 RS 916.401
 
-15
+Protezione degli animali - O
 
 455.1
-
-Protezione della natura e del paesaggio
 
 3 Per i commerci di animali con esposizione annessa (zoo commerciali) dev’essere
 
@@ -1025,7 +1134,7 @@ dispone di locali, parchi e attrezzature adeguati.
 esposti, l’autorità cantonale può rilasciare l’autorizzazione anche se i parchi sono inferiori ai requisiti minimi di cui all’allegato 2.
 3 L’autorizzazione per la pubblicità con animali è rilasciata se è assicurato che essi
 
-non soffrono nè subiscono danni.
+non soffrono né subiscono danni.
 Art. 48
 
 Contenuto dell’autorizzazione
@@ -1036,8 +1145,10 @@ del certificato di capacità sono necessari. L’autorizzazione per il commercio
 numero limitato di animali può essere rilasciata anche se il richiedente non è titolare
 del certificato di capacità, ma prova di possedere conoscenze sufficienti nella tenuta
 degli animali corrispondenti.
-2 Nelle autorizzazioni per fiere e mercati con animali piccoli ed esposizioni di animali in cui essi sono venduti o per la pubblicità con animali deve risultare garantito,
-con l’imposizione di condizioni ed oneri, che gli animali non soffrono nè subiscono
+2 Nelle autorizzazioni per fiere e mercati con animali piccoli ed esposizioni di ani-
+
+mali in cui essi sono venduti o per la pubblicità con animali deve risultare garantito,
+con l’imposizione di condizioni ed oneri, che gli animali non soffrono né subiscono
 danni. Queste autorizzazioni sono limitate nel tempo.
 3 Le altre autorizzazioni per il commercio con animali non sono normalmente limi-
 
@@ -1046,11 +1157,12 @@ Art. 49
 
 Controlli
 
-1 L’autorità cantonale verifica i commerci autorizzati di animali almeno ogni due an-
+1 L’autorità cantonale verifica i commerci autorizzati di animali almeno ogni due
 
-ni.
-2 Il titolare dell’autorizzazione deve tenere un registro di controllo dell’effettivo degli animali, secondo le istruzioni dell’autorità cantonale.
+anni.
+2 Il titolare dell’autorizzazione deve tenere un registro di controllo dell’effettivo
 
+degli animali, secondo le istruzioni dell’autorità cantonale.
 Art. 50
 
 Primati e felidi
@@ -1059,12 +1171,11 @@ Primati e felidi
 
 gatto domestico) è permesso soltanto ai giardini e ai parchi zoologici, riconosciuti al
 riguardo dall’autorità cantonale.
-
-16
-
-Protezione degli animali - O
+17
 
 455.1
+
+Protezione della natura e del paesaggio
 
 2 Il riconoscimento presuppone:
 
@@ -1088,7 +1199,7 @@ Art. 51
 Autorizzazione di tenuta per il cessionario
 
 Chi cede un animale che può essere tenuto soltanto con autorizzazione deve sincerarsi che il cessionario sia titolare di questa autorizzazione.
-Art. 51a40
+Art. 51a50
 
 Limite di età per compratori di animali
 
@@ -1106,11 +1217,13 @@ sporto e la consegna possano essere svolti rapidamente. Deve trasmettere le istr
 2 Il vettore deve sincerarsi che siano disponibili i documenti necessari ed eseguire il
 
 trasporto con celerità e riguardo. È responsabile, dal ritiro alla consegna, del ricovero
-e dell’assistenza agli animali. Dopo aver caricato gli animali, deve trasportarli immediatamente al luogo di destinazione e annunciarne subito l’arrivo al destinatario.41
+e dell’assistenza agli animali. Dopo aver caricato gli animali, deve trasportarli immediatamente al luogo di destinazione e annunciarne subito l’arrivo al destinatario.51
 3 Il destinatario, insieme con il vettore, deve scaricare immediatamente gli animali;
-deve, nella misura del necessario, ricoverarli, abbeverarli, foraggiarli e prenderne cura, in considerazione dei disagi precedenti. Gli animali selvatici devono essere riambientati con cura.42
 
-Art. 5343
+deve, nella misura del necessario, ricoverarli, abbeverarli, foraggiarli e prenderne
+cura, in considerazione dei disagi precedenti. Gli animali selvatici devono essere
+riambientati con cura.52
+Art. 5353
 
 Selezione, preparazione e assistenza
 
@@ -1119,21 +1232,21 @@ Selezione, preparazione e assistenza
 il trasporto senza danni. Gli animali malati, feriti, indeboliti o in gestazione avanzata
 e gli animali giovani tributari dei loro genitori possono essere trasportati solamente
 con speciali provvedimenti precauzionali.
-40
-41
-42
-43
+50
+51
+52
+53
+
+18
 
 Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 
-17
+Protezione degli animali - O
 
 455.1
-
-Protezione della natura e del paesaggio
 
 2 Gli animali devono essere adeguatamente preparati per il trasporto e, se necessario,
 
@@ -1145,13 +1258,17 @@ necessario personale accompagnante se il mittente o il destinatario ha garantito
 se del caso, durante tutto il trasporto o durante le fermate intermedie gli animali hanno a disposizione acqua e foraggio e vengono curati.
 4 Il bestiame lattifero in lattazione dev’essere munto due volte al giorno.
 5 Se necessario, gli animali devono essere trasportati in scompartimenti o contenitori
+
 separati secondo la specie, l’età e il sesso. Gli animali incompatibili vanno tenuti separati.
-6 I solipedi e gli ungulati, se non sono trasportati in contenitori, devono essere caricati e scaricati su rampe antisdrucciolevoli. Le rampe non devono essere troppo ripide né presentare interstizi così ampi che gli animali potrebbero ferirsi. Devono essere provviste di una protezione laterale adeguata alla taglia e al peso degli animali,
+6 I solipedi e gli ungulati, se non sono trasportati in contenitori, devono essere cari-
+
+cati e scaricati su rampe antisdrucciolevoli. Le rampe non devono essere troppo ripide né presentare interstizi così ampi che gli animali potrebbero ferirsi. Devono essere provviste di una protezione laterale adeguata alla taglia e al peso degli animali,
 eccetto che questi ultimi vengano condotti a mano e l’altezza del ponte di carico non
-superi 50 cm.44
+superi 50 cm.54
 7 Gli equini, eccettuati gli animali giovani non ancora abituati, devono portare una
 cavezza durante il viaggio. Le cavezze di corda sono vietate. Se gli equini vengono
-trasportati in gruppo senza essere attaccati, i ferri degli zoccoli posteriori devono essere tolti.
+trasportati in gruppo senza essere attaccati, i ferri degli zoccoli posteriori devono
+essere tolti.
 8 I tori d’età superiore a 18 mesi devono recare un anello al naso. Si può rinunciare
 
 all’apposizione dell’anello al naso se, prima di uno spostamento o della macellazione:
@@ -1162,9 +1279,9 @@ in una stabulazione libera; e se
 
 b.
 
-sono state prese. le misure speciali necessarie per garantire un trasporto sicuro, nonché un carico e uno scarico sicuri.45
+sono state prese. le misure speciali necessarie per garantire un trasporto sicuro, nonché un carico e uno scarico sicuri.55
 
-8bis È vietato servirsi delle corna o dell’anello del naso e di corde per legare il bestiame bovino.46
+8bis È vietato servirsi delle corna o dell’anello del naso e di corde per legare il bestiame bovino.56
 9 Gli animali possono essere guidati, condotti, caricati o scaricati soltanto da persone
 
 competenti o sufficientemente istruite. Quest’ultime devono trattare gli animali con
@@ -1176,21 +1293,21 @@ zione dei treni, i carri ferroviari devono essere spostati il meno possibile.
 
 porto.
 
-44
-45
-46
-
-18
+54
+55
+56
 
 Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 2001 (RU 2001 2063).
 Introdotto dal n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 2001 (RU 2001 2063).
 
-Protezione degli animali - O
+19
+
+455.1
 
 Art. 54
 
-455.1
+Protezione della natura e del paesaggio
 
 Mezzi di trasporto
 
@@ -1205,18 +1322,15 @@ b.
 
 le porte, le finestre e i finestrini devono, durante il trasporto, poter essere fissati in modo sicuro;
 
-c.47 dev’essere evitato, con pavimenti antisdrucciolevoli, pareti di separazione,
-recinti e dispositivi di sostegno, che gli animali possano sdrucciolare o i
-contenitori spostarsi. Le rampe che i responsabili portano con sé devono
-soddisfare le esigenze dell’articolo 53 capoverso 6;
+c.57 dev’essere evitato, con pavimenti antisdrucciolevoli, pareti di separazione,
+recinti e dispositivi di sostegno, che gli animali possano sdrucciolare o i contenitori spostarsi. Le rampe che i responsabili portano con sé devono soddisfare le esigenze dell’articolo 53 capoverso 6;
 d.
 
 i dispositivi d’attacco devono essere resistenti in modo che non possano
-spezzarsi, se normalmente sollecitati, durante il trasporto. Devono essere
-sufficientemente lunghi, affinché gli animali possano reggersi normalmente,
+spezzarsi, se normalmente sollecitati, durante il trasporto. Devono essere sufficientemente lunghi, affinché gli animali possano reggersi normalmente,
 coricarsi, come pure foraggiarsi ed abbeverarsi;
 
-e.48 gli animali devono disporre di uno spazio sufficiente. Gli animali da reddito
+e.58 gli animali devono disporre di uno spazio sufficiente. Gli animali da reddito
 devono disporre delle superfici minime di carico indicate nell’allegato 4. Dev’essere tenuto conto dei bisogni delle singole specie, delle condizioni climatiche e segnatamente dello stato di tosatura. Se le superfici di carico sono
 grandi oppure se gli animali dispongono di più del doppio della superficie
 minima di carico secondo l’allegato 4, devono essere inserite pareti di separazione;
@@ -1225,23 +1339,25 @@ f.
 devono essere assicurati un sufficiente afflusso d’aria fresca, come anche la
 protezione dagli influssi atmosferici nocivi e dai gas di scarico.
 
-g.49 50 sui veicoli utilizzati professionalmente per il trasporto di animali da reddito
+g.59 60 sui veicoli utilizzati professionalmente per il trasporto di animali da reddito
 secondo l’allegato 4 deve essere indicata la superficie di carico disponibile in
 m2, eventualmente per piano, chiaramente visibile dall’esterno. Inoltre nel
 veicolo deve essere presente una copia dell’allegato 4;
-h.51 52 sui veicoli utilizzati professionalmente per il trasporto di animali deve essere applicata davanti e dietro la scritta ben visibile «Animali vivi».
+h.61 62 sui veicoli utilizzati professionalmente per il trasporto di animali deve essere applicata davanti e dietro la scritta ben visibile «Animali vivi».
 2 Con gli animali non possono essere caricate merci pregiudizievoli per essi.
 3 I mezzi di trasporto possono servire come luoghi di stanza durante interruzioni ab-
 
 bastanza lunghe del viaggio soltanto se gli animali dispongono delle superfici minime di tenuta indicate negli allegati, hanno accesso in ogni momento all’acqua o se
 del caso al latte e vengono foraggiati negli intervalli di tempo corrispondenti alla
 
-47
-48
-49
-50
-51
-52
+57
+58
+59
+60
+61
+62
+
+20
 
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
@@ -1250,13 +1366,11 @@ Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del pres
 Introdotta dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Vedi anche le disp. fin. della modificazione del 14 mag. 1997 alla fine del presente testo.
 
-19
+Protezione degli animali - O
 
 455.1
 
-Protezione della natura e del paesaggio
-
-specie. Inoltre, devono essere adempite le esigenze di un clima adeguato agli animali.53
+specie. Inoltre, devono essere adempite le esigenze di un clima adeguato agli animali.63
 Art. 55
 
 Contenitori di trasporto
@@ -1288,12 +1402,13 @@ un sufficiente afflusso d’aria fresca; nei contenitori chiusi contenenti anima
 eterotermi dev’essere disposta una riserva d’aria o d’ossigeno; se necessario,
 occorre prevedere un isolamento termico;
 
-f.54 essere costruiti in modo che gli animali possano essere osservati e, se necessario, assistiti; i contenitori per trasporti di notevole durata devono essere
+f.64 essere costruiti in modo che gli animali possano essere osservati e, se necessario, assistiti; i contenitori per trasporti di notevole durata devono essere
 muniti di attrezzature di abbeverata e di foraggiamento che possano essere
 manipolate senza che gli animali abbiano a fuggire.
-2 I contenitori di spedizione devono recare il simbolo di un animale oppure l’iscrizione «animali vivi». Su due pareti laterali opposte un segno deve indicare la parte in
-alto o quella in basso. Sono eccettuati:
+2 I contenitori di spedizione devono recare il simbolo di un animale oppure l’iscri-
 
+zione «animali vivi». Su due pareti laterali opposte un segno deve indicare la parte in
+alto o quella in basso. Sono eccettuati:
 a.
 
 i contenitori il cui interno è visibile da ogni lato;
@@ -1303,33 +1418,34 @@ b.
 i contenitori che sono trasportati, senza trasbordo, in numero rilevante come
 spedizione unica, da veicoli appositamente contrassegnati.
 
-3 I contenitori accatastabili devono essere costruiti in modo che rimangano stabilmente sovrapposti, che gli orifizi d’aerazione non vengano otturati durante l’accatastamento e che le escrezioni non possano raggiungere i contenitori sottostanti.
+3 I contenitori accatastabili devono essere costruiti in modo che rimangano stabil-
 
+mente sovrapposti, che gli orifizi d’aerazione non vengano otturati durante l’accatastamento e che le escrezioni non possano raggiungere i contenitori sottostanti.
 Art. 56
 
 Eccezioni
 
 Nei trasporti postali e aerei può essere derogato alle prescrizioni di trasporto nella
 misura in cui le deroghe siano necessarie a cagione delle condizioni particolari e gli
-animali non soffrano nè subiscano danni.
+animali non soffrano né subiscano danni.
 
-53
-54
-
-20
+63
+64
 
 Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 
-Protezione degli animali - O
+21
 
 455.1
 
-Art. 5755
+Protezione della natura e del paesaggio
+
+Art. 5765
 
 Capitolo 7: Esperimenti su animali
-Sezione 1: Animali da esperimento56
-Art. 58 57
+Sezione 1: Animali da esperimento66
+Art. 58 67
 
 Campo d’applicazione e definizioni
 
@@ -1339,7 +1455,7 @@ brati, anche ai decapodi (Decapoda) e ai cefalopodi (Cephalopoda).
 2 Sono considerati animali da esperimento tutti gli animali giusta il capoverso 1 che
 
 sono utilizzati in esperimenti su animali o di cui si prevede l’impiego a questo scopo.
-Art. 58a 58
+Art. 58a 68
 
 Tenuta
 
@@ -1347,9 +1463,9 @@ Tenuta
 
 mento.
 2 Sono ammesse deroghe ai capitoli 1, 3, 4 e all’articolo 59 nella misura in cui esse
-sono necessarie per conseguire lo scopo dell’esperimento e se sono autorizzate; devono durare il meno possibile.
 
-Art. 59 59
+sono necessarie per conseguire lo scopo dell’esperimento e se sono autorizzate; devono durare il meno possibile.
+Art. 59 69
 
 Prescrizioni speciali sulla tenuta
 
@@ -1364,16 +1480,19 @@ alcun tremolio molesto.
 
 esposti a rumori eccessivi o improvvisi. Anche nell’occuparsi degli animali si devono evitare rumori eccessivi o improvvisi.
 3 Gli animali da esperimento devono essere abituati al contatto con l’uomo prima
+
 dell’inizio di un esperimento.
 4 I primati, i gatti e i cani, esclusi gli animali insocievoli, devono essere tenuti con
 
 individui della stessa specie.
 
-55
-56
-57
-58
-59
+65
+66
+67
+68
+69
+
+22
 
 Abrogato dal n. I dell’O del 14 mag. 1997 (RU 1997 1121).
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
@@ -1381,13 +1500,11 @@ Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 199
 Introdotto dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
 Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
 
-21
+Protezione degli animali - O
+
+Art. 59a 70
 
 455.1
-
-Protezione della natura e del paesaggio
-
-Art. 59a 60
 
 Provenienza
 
@@ -1402,38 +1519,38 @@ animali se appartengono a specie che è difficile allevare in numero sufficiente
 
 non sono stati allevati specialmente a tale scopo. Fanno eccezione i gatti, i cani e i
 conigli.
-Art. 59b61
+Art. 59b71
 
 Allevamenti e commerci di animali da esperimento riconosciuti
 
 1 Chi alleva o acquista animali da esperimento per cederli deve notificarlo all’auto-
 
-rità cantonale con una domanda di riconoscimento dell’azienda. Devono essere segnatamente indicati la persona responsabile, la specie e il numero degli animali nonché il volume dell’eventuale commercio.
+rità cantonale con una domanda di riconoscimento dell’azienda. Devono essere
+segnatamente indicati la persona responsabile, la specie e il numero degli animali
+nonché il volume dell’eventuale commercio.
 2 L’azienda è riconosciuta se sono adempite le condizioni di cui agli articoli 11, 58a
-e 59 nonché quelle dell’articolo 63 sul controllo degli effettivi.62
 
-Art. 59c63
+e 59 nonché quelle dell’articolo 63 sul controllo degli effettivi.72
+Art. 59c73
 
 Marchiatura
 
 I primati, i cani e i gatti previsti come animali da esperimento devono essere marchiati durevolmente, di regola prima dello svezzamento.
 
-Sezione 1a: Formazione e perfezionamento del personale specializzato64
-Art. 59d65
+Sezione 1a: Formazione e perfezionamento del personale specializzato74
+Art. 59d75
 
 Direttore degli esperimenti e persone che effettuano esperimenti
 su animali
 
 1 Gli specialisti sotto la cui direzione sono effettuati esperimenti su animali devono:
 
-60
-61
-62
-63
-64
-65
-
-22
+70
+71
+72
+73
+74
+75
 
 a.
 
@@ -1453,9 +1570,11 @@ Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1
 Introdotto dal n. I dell’O del 23 ott. 1991 (RU 1991 2349). Nuovo testo giusta il n. I
 dell’O del 14 mag. 1997, in vigore dal 1° lug. 1999 (RU 1997 1121).
 
-Protezione degli animali - O
+23
 
 455.1
+
+Protezione della natura e del paesaggio
 
 c.
 
@@ -1475,13 +1594,13 @@ zionamento per aggiornare le loro conoscenze in materia di esperimenti sugli ani
 4 In collaborazione con le associazioni di categoria, le aziende che effettuano esperi-
 
 menti su animali organizzano corsi per la formazione speciale e il perfezionamento.
-Art. 59e66
+Art. 59e76
 
 Contenuto della formazione e del perfezionamento
 
 L’Ufficio federale disciplina la formazione speciale per i direttori degli esperimenti e
 per le persone che ne effettuano, in particolare il contenuto e il volume dell’insegnamento, nonché la sua durata, compresi i periodi di pratica (stage) e il perfezionamento.
-Art. 59f67
+Art. 59f77
 
 Controllo della formazione e del perfezionamento
 
@@ -1502,36 +1621,37 @@ in casi fondati, può prescrivere la formazione in un campo particolare a dirett
 
 d.
 
-può riconoscere a direttori degli esperimenti una durata inferiore di esperienza pratica, se possono provare di disporre di una formazione speciale
-sufficiente.
+può riconoscere a direttori degli esperimenti una durata inferiore di esperienza pratica, se possono provare di disporre di una formazione speciale sufficiente.
 
-2 Formazioni, corsi di perfezionamento e corsi speciali esteri equivalenti vengono ri-
+2 Formazioni, corsi di perfezionamento e corsi speciali esteri equivalenti vengono
 
-conosciuti dall’autorità cantonale.
-Art. 60 68
+riconosciuti dall’autorità cantonale.
+
+76
+77
+
+24
+
+Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1999 (RU 1997 1121).
+
+Protezione degli animali - O
+
+455.1
+
+Sezione 2: Autorizzazione di esperimenti
+Art. 60 78
 
 Obbligo d’autorizzazione
 
 1 Gli esperimenti giusta l’articolo 13 capoverso 1 della legge possono essere eseguiti
 
 solo con un’autorizzazione.
-66
-67
-68
+2 Un’autorizzazione
 
-Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
-Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1999 (RU 1997 1121).
-Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+è richiesta segnatamente per gli esperimenti nell’ambito dei
 
-23
-
-455.1
-
-Protezione della natura e del paesaggio
-
-2 Un’autorizzazione è richiesta segnatamente per gli esperimenti nell’ambito dei
 quali:
-
 a.
 
 si procede ad interventi chirurgici sull’animale;
@@ -1551,8 +1671,8 @@ sono provocati effetti patologici sull’animale;
 
 e.
 
-animali sono infettati con microrganismi o parassiti oppure sono immunizzati o è loro somministrato materiale cellulare, anche se questo è effettuato a
-scopo diagnostico;
+animali sono infettati con microrganismi o parassiti oppure sono immunizzati
+o è loro somministrato materiale cellulare, anche se questo è effettuato a scopo diagnostico;
 
 f.
 
@@ -1561,12 +1681,12 @@ si lavora su animali narcotizzati, anche se gli animali sono uccisi sotto narcos
 g.
 
 si lavora su animali per i quali si ammette, in base alla loro morfologia o ai
-loro geni, che possono avvertire dolori, sofferenze, lesioni o una notevole
-ansietà oppure che subiscono considerevoli pregiudizi dello stato generale;
+loro geni, che possono avvertire dolori, sofferenze, lesioni o una notevole ansietà oppure che subiscono considerevoli pregiudizi dello stato generale;
 
 h.
 
-si lavora su embrioni, ovuli, spermatozoi o larve e gli esperimenti durano oltre la nascita, lo schiudersi o lo stadio larvale;
+si lavora su embrioni, ovuli, spermatozoi o larve e gli esperimenti durano
+oltre la nascita, lo schiudersi o lo stadio larvale;
 
 i.
 
@@ -1576,18 +1696,16 @@ k.
 
 gli animali sono tenuti in deroga alle prescrizioni di tenuta giusta gli articoli 58a e 59.
 
-Art. 6169
+Art. 6179
 
 Condizioni per il rilascio di un’autorizzazione
 
-1 Un esperimento su animali secondo l’articolo 13 capoverso 1 della legge può es-
+1 Un esperimento su animali secondo l’articolo 13 capoverso 1 della legge può essere
 
-sere in particolare autorizzato se:
+in particolare autorizzato se:
 
-69
-70
-
-24
+78
+79
 
 a.
 
@@ -1606,6 +1724,15 @@ d.
 la specie animale prevista non può essere sostituita da una specie di livello
 evolutivo inferiore;
 
+Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+
+25
+
+455.1
+
+Protezione della natura e del paesaggio
+
 e.
 
 è impiegato il numero più ridotto di animali necessario e si tiene conto dei
@@ -1621,18 +1748,11 @@ sono soddisfatte le esigenze riguardanti la provenienza degli animali;
 
 h.
 
-il direttore degli esperimenti e le persone che li effettuano adempiono le esigenze di formazione e di perfezionamento secondo la sezione 1a.70
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
-
-Protezione degli animali - O
-
-455.1
+il direttore degli esperimenti e le persone che li effettuano adempiono le esigenze di formazione e di perfezionamento secondo la sezione 1a.80
 
 2 Gli esperimenti su animali per gli scopi sottoindicati possono essere autorizzati
-unicamente alle seguenti condizioni supplementari:
 
+unicamente alle seguenti condizioni supplementari:
 a.
 
 per l’insegnamento nelle università e per la formazione di specialisti, solo se
@@ -1643,8 +1763,7 @@ b.
 
 per la registrazione di sostanze e di prodotti in un altro Stato se le esigenze
 della registrazione corrispondono ai disciplinamenti internazionali o se, confrontate a quelle della Svizzera, non richiedono un numero più rilevante di
-esperimenti su animali o di animali per un esperimento e non richiedono
-esperimenti su animali che provocano maggiori disagi per questi ultimi.
+esperimenti su animali o di animali per un esperimento e non richiedono esperimenti su animali che provocano maggiori disagi per questi ultimi.
 
 3 Un esperimento su animali non deve essere autorizzato se:
 
@@ -1667,7 +1786,7 @@ d.
 
 confrontato al profitto tratto dalle conoscenze o dai risultati provoca all’animale dolori, sofferenze o lesioni sproporzionati.
 
-Art. 61a71
+Art. 61a81
 
 Autorizzazione
 
@@ -1675,15 +1794,27 @@ Autorizzazione
 
 è responsabile del rispetto delle prescrizioni della legislazione in materia di protezione degli animali e delle condizioni ed oneri inerenti all’autorizzazione.
 2 L’autorizzazione è valida ogni volta per esperimenti o serie di esperimenti praticati
+
 allo scopo di trovare risposte a precise questioni oppure con finalità ben determinate.
-La validità è limitata al massimo a tre anni.72
+La validità è limitata al massimo a tre anni.82
+
+80
+81
+82
+
+26
+
+Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+Introdotto dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+
+Protezione degli animali - O
+
+455.1
+
 3 Eventuali deroghe alle prescrizioni di tenuta e a quelle relative alla provenienza di
 
 animali sono fissate nell’autorizzazione. Essa può contenere condizioni ed oneri riguardanti:
-
-71
-72
-
 a.
 
 la specie e il numero degli animali;
@@ -1693,15 +1824,6 @@ b.
 la custodia, l’alimentazione, le cure e la sorveglianza degli animali prima,
 durante e dopo l’esperimento;
 
-Introdotto dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
-
-25
-
-455.1
-
-Protezione della natura e del paesaggio
-
 c.
 
 il metodo per limitare i dolori, le sofferenze, le lesioni o l’ansietà di ogni animale;
@@ -1710,7 +1832,7 @@ d.
 
 la provenienza degli animali e il loro reimpiego dopo l’esperimento.
 
-Art. 6273
+Art. 6283
 
 Procedura d’autorizzazione
 
@@ -1718,15 +1840,19 @@ Procedura d’autorizzazione
 
 Le notifiche e le domande devono essere presentate secondo il modello di formulario
 dell’Ufficio federale.
-2 L’autorità cantonale decide subito se è richiesta un’autorizzazione per l’esperimento su animali notificato. Se necessario chiede documenti complementari.
-3 L’autorità cantonale trasmette le domande d’autorizzazione, per esame, alla commissione per gli esperimenti sugli animali e decide in base al preavviso di quest’ultima. Se la sua decisione è contraria al preavviso, deve motivarla nei confronti della
+2 L’autorità cantonale decide subito se è richiesta un’autorizzazione per l’esperi-
+
+mento su animali notificato. Se necessario chiede documenti complementari.
+3 L’autorità cantonale trasmette le domande d’autorizzazione, per esame, alla com-
+
+missione per gli esperimenti sugli animali e decide in base al preavviso di quest’ultima. Se la sua decisione è contraria al preavviso, deve motivarla nei confronti della
 commissione.
 4 Un’autorizzazione può essere usata unicamente dopo aver stabilito che non si è
 
 fatto uso di rimedi giuridici.
 
 Sezione 3: Controlli e annunci
-Art. 6374
+Art. 6384
 
 Controlli
 
@@ -1748,31 +1874,27 @@ l’eventuale marchiatura (registro).
 
 2 I registri di controllo, giusta il capoverso l, devono essere conservati per tre anni.
 3 L’autorità cantonale sorveglia gli istituti e i laboratori che eseguono esperimenti su
-
 animali nonché gli allevamenti e i commerci di animali da esperimento. Li sottopone
 a controllo ogni anno.
-Art. 63a75
+83
+84
+
+Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+
+27
+
+455.1
+
+Protezione della natura e del paesaggio
+
+Art. 63a85
 
 Notifiche
 
 1 Chi svolge esperimenti su animali deve notificare all’autorità cantonale, secondo il
 
 modello di formulario dell’Ufficio federale:
-
-73
-74
-75
-
-26
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-Introdotto dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-
-Protezione degli animali - O
-
-455.1
-
 a.
 
 la conclusione dell’esperimento o della serie di esperimenti entro tre mesi dal
@@ -1803,14 +1925,32 @@ Art. 64
 
 membri. È composta segnatamente di almeno un rappresentante dei Cantoni come
 pure di specialisti in materia di animali da esperimento e di custodia di animali da
-esperimento nonché di specialisti di questioni riguardanti la protezione degli animali.76
-2 Il Consiglio federale nomina i membri della commissione e ne designa il presidente. Per il rimanente, la commissione si costituisce da sè. Compila il suo regolamento interno. L’Ufficio federale provvede alla segreteria.
+esperimento nonché di specialisti di questioni riguardanti la protezione degli animali.86
+2 Il Consiglio federale nomina i membri della commissione e ne designa il presi-
+
+dente. Per il rimanente, la commissione si costituisce da sè. Compila il suo regolamento interno. L’Ufficio federale provvede alla segreteria.
 3 L’Ufficio federale può far capo alla commissione per tutte le questioni riguardanti
-gli esperimenti su animali, anche in relazione all’esame delle decisioni cantonali giusta l’articolo 26a della legge.77
+
+gli esperimenti su animali, anche in relazione all’esame delle decisioni cantonali giusta l’articolo 26a della legge.87
 4 I Cantoni, se fanno capo ai servizi della commissione, ne assumono i costi secondo
+
 le aliquote della Confederazione.
 
-Sezione 5:78 Servizio di documentazione e di statistica
+85
+86
+87
+
+28
+
+Introdotto dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+
+Protezione degli animali - O
+
+455.1
+
+Sezione 5:88 Servizio di documentazione e di statistica
 Art. 64a
 
 Servizio di documentazione
@@ -1820,20 +1960,6 @@ Servizio di documentazione
 mali e i metodi alternativi sono a disposizione delle autorità della Confederazione e
 dei Cantoni, come pure di scienziati e di privati interessati, purché ragioni inerenti
 alla protezione di dati personali o di segreti commerciali non vi si oppongano.
-76
-77
-78
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-Introdotta dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-
-27
-
-455.1
-
-Protezione della natura e del paesaggio
-
 2 Il servizio di documentazione informa periodicamente le autorità cantonali in meri-
 
 to alle nuove conoscenze e allo stato delle sue informazioni.
@@ -1844,7 +1970,7 @@ Statistica
 Per la presentazione e la pubblicazione della statistica, l’Ufficio federale tiene conto
 di disciplinamenti e di raccomandazioni internazionali.
 
-Capitolo 7a79: Macellazione di animali
+Capitolo 7a89: Macellazione di animali
 Art. 64c
 
 Consegna
@@ -1856,8 +1982,10 @@ natura lo stato di cura e di salute degli animali destinati alla macellazione; c
 delle carni è presente, l’esame e il controllo giusta il capoverso 1 sono effettuati da
 una persona designata dall’autorità competente.
 3 Per quanto riguarda il pollame, l’esame giusta il capoverso 1 può essere effettuato
+
 nell’azienda di provenienza.
 4 Le persone incaricate dell’esame e del controllo giusta i capoversi 1 e 2 notificano
+
 all’autorità cantonale le infrazioni alla legislazione sulla protezione degli animali.
 5 Se, dopo il loro arrivo all’impianto di macellazione, gli animali non possono essere
 
@@ -1871,32 +1999,36 @@ Ricetto
 1 Nel caso di temperature elevate e di tempo afoso occorre provvedere a rinfrescare
 
 gli animali nell’impianto di macellazione.
+
+88
+89
+
+Introdotta dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+
+29
+
+455.1
+
+Protezione della natura e del paesaggio
+
 2 Gli animali che non vengono macellati subito dopo il loro arrivo vanno sistemati su
 
 una superficie abbastanza grande e protetti da condizioni meteorologiche estreme,
 nonché abbeverati.
-3 Gli animali che vengono macellati alcune ore dopo il loro arrivo vanno ricettati secondo le esigenze minime di cui nell’allegato 1 e protetti da condizioni meteorologiche estreme, nonché abbeverati ed eventualmente foraggiati.
+3 Gli animali che vengono macellati alcune ore dopo il loro arrivo vanno ricettati se-
+
+condo le esigenze minime di cui nell’allegato 1 e protetti da condizioni meteorologiche estreme, nonché abbeverati ed eventualmente foraggiati.
 4 Gli animali incompatibili a causa della specie o del sesso, dell’età o della prove-
 
 nienza devono essere tenuti separati.
-
-79
-
-28
-
-Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
-
-455.1
-
-Protezione degli animali - O
-
 5 Gli animali in lattazione devono, in linea di massima, essere macellati il giorno
 
 della consegna, altrimenti devono essere munti.
 6 Se animali destinati alla macellazione vengono tenuti durante la notte nell’impianto
+
 di macellazione, il loro stato generale e di salute deve essere controllato alla sera e
 alla mattina da una persona designata dall’azienda di macellazione.
-
 Art. 64e
 
 Conduzione degli animali
@@ -1909,7 +2041,6 @@ di conduzione soltanto se l’animale condotto può scostarsi.
 
 sdrucciolevoli ed essere illuminate in modo adeguato. Non devono avere restringimenti cuneiformi e parti che possano ferire gli animali.
 4 Le corsie per la conduzione di singoli animali devono essere sistemate in modo che
-
 gli animali non possano saltare gli uni sugli altri e possano, se del caso, essere liberati lateralmente.
 5 Le corsie per la conduzione di singoli animali devono essere possibilmente corte e
 
@@ -1920,7 +2051,9 @@ Procedimenti di stordimento
 
 1 I seguenti procedimenti di stordimento sono ammissibili per:
 
-80
+90
+
+30
 
 a.
 
@@ -1928,7 +2061,7 @@ animali della specie equina:
 
 – punzone o pallottola nel cervello;
 
-b.80
+b.90
 
 animali della specie bovina:
 
@@ -1946,6 +2079,12 @@ suini:
 – elettricità,
 – anidride carbonica,
 – getto di liquido ad alta pressione;
+
+Nuovo testo giusta il n. 1 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
+
+455.1
+
+Protezione degli animali - O
 
 d.
 
@@ -1970,18 +2109,9 @@ pollame:
 – forte colpo rintuzzato sulla testa,
 – punzone.
 
-Nuovo testo giusta il n. 1 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
-
-29
-
-455.1
-
-Protezione della natura e del paesaggio
-
-2 Previa intesa con l’autorità cantonale, l’Ufficio federale può autorizzare altri proce-
-
-dimenti di stordimento o procedimenti modificati. L’autorizzazione è limitata nel
+2 Previa intesa con l’autorità cantonale, l’Ufficio federale può autorizzare altri procedimenti di stordimento o procedimenti modificati. L’autorizzazione è limitata nel
 tempo e può essere legata a oneri e condizioni.
+
 Art. 64g
 
 Stordimento
@@ -1989,10 +2119,12 @@ Stordimento
 1 Gli animali destinati alla macellazione devono essere storditi in piedi o in posizione
 
 eretta, eccettuati il pollame e i conigli.
-2 L’utilizzazione di impianti di trasporto non deve comportare dolori o ferite evitabili.
-3 Tranne in caso di decapitazione e di macellazione rituale, il pollame deve essere
-stordito prima del dissanguamento.
+2 L’utilizzazione di impianti di trasporto non deve comportare dolori o ferite evita-
 
+bili.
+3 Tranne in caso di decapitazione e di macellazione rituale, il pollame deve essere
+
+stordito prima del dissanguamento.
 Art. 64h
 
 Dissanguamento
@@ -2000,10 +2132,10 @@ Dissanguamento
 1 Il dissanguamento deve essere effettuato sezionando o incidendo i vasi sanguigni
 
 principali nella regione del collo. Deve avvenire il più rapidamente possibile dopo lo
-stordimento e finché l’animale è incosciente.81
+stordimento e finché l’animale è incosciente.91
 2 Se il dissanguamento di animali storditi è ritardato, lo stordimento di altri animali
-va immediatamente sospeso.
 
+va immediatamente sospeso.
 Art. 64i
 
 Prescrizioni di esecuzione dei Cantoni
@@ -2016,18 +2148,22 @@ macellazione.
 
 zione sulla protezione degli animali nell’ambito della macellazione è esente da emolumenti.
 
-Capitolo 8: Eccezioni dall’obbligo di anestetizzare82
-Art. 6583
+91
+
+Nuovo testo giusta il n. 1 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
+
+31
+
+455.1
+
+Protezione della natura e del paesaggio
+
+Capitolo 8: Eccezioni dall’obbligo di anestetizzare92
+Art. 6593
 1 L’anestesia non è richiesta per gli interventi se , secondo il giudizio del veterinario,
 
 si rivela inopportuna o inattuabile per motivi medici.
 2 Le persone esperte possono eseguire i seguenti interventi senza anestesia:
-
-81
-82
-83
-
-30
 
 a.
 
@@ -2036,14 +2172,6 @@ accorciamento della coda agli agnelli fino al settimo giorno di vita; il moncone
 b.
 
 castrazione di suini di sesso maschile fino al quattordicesimo giorno di vita;
-
-Nuovo testo giusta il n. 1 dell’all. all’O del 28 mar. 2001 (RU 2001 1337).
-Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 2001 (RU 2001 2063).
-
-Protezione degli animali - O
-
-455.1
 
 c.
 
@@ -2100,33 +2228,29 @@ g.
 impiegare, nelle competizioni equestri, cavalli ai quali sono stati tagliati o
 anestetizzati i nervi degli arti;
 
-h.84 recidere la coda ai cani e praticare interventi chirurgici volti a trasformare le
+h.94 recidere la coda ai cani e praticare interventi chirurgici volti a trasformare le
 orecchie dei cani in orecchie cadenti;
-i.85 offrire, vendere o esporre cani con orecchie o code recise che hanno subìto
-l’intervento o sono stati importati infrangendo le disposizioni svizzere sulla
-protezione degli animali;
-k.86 procedere ad interventi chirurgici per facilitare la tenuta degli animali da
-compagnia, come la resezione dei denti e degli artigli. Sono eccettuati
-l’asportazione della falange supplementare dei cani e gli interventi per prevenire la riproduzione;
+92
+93
+94
 
-84
-85
+32
 
-86
-
-Introdotta dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
-Originaria lett. h. Introdotta dall’art. 89 n. I dell’O del 20 apr. 1988 concernente
-l’importazione, il transito e l’esportazione di animali e prodotti animali (RS 916.443.11).
 Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2001, in vigore dal 1° set. 2001 (RU 2001 2063).
 Introdotta dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 
-31
+Protezione degli animali - O
 
 455.1
 
-Protezione della natura e del paesaggio
-
-l.87 ricorrere a mezzi ausiliari che ledano le parti molli dei decapodi (Decapoda)
+i.95 offrire, vendere o esporre cani con orecchie o code recise che hanno subìto
+l’intervento o sono stati importati infrangendo le disposizioni svizzere sulla
+protezione degli animali;
+k.96 procedere ad interventi chirurgici per facilitare la tenuta degli animali da
+compagnia, come la resezione dei denti e degli artigli. Sono eccettuati
+l’asportazione della falange supplementare dei cani e gli interventi per prevenire la riproduzione;
+l.97 ricorrere a mezzi ausiliari che ledano le parti molli dei decapodi (Decapoda)
 per limitare gli animali nei loro movimenti.
 2 L’autorità cantonale può obbligare l’organizzatore di competizioni sportive ad ese-
 
@@ -2137,7 +2261,9 @@ Art. 67
 1 Le domande per ottenere l’appoggio in lavori di ricerca nel campo della protezione
 
 degli animali e dell’etologia devono essere presentate all’Ufficio federale, con i documenti necessari per la loro valutazione.
-2 L’Ufficio federale decide sull’assegnazione di un sussidio e ne stabilisce le condizioni e gli oneri.
+2 L’Ufficio federale decide sull’assegnazione di un sussidio e ne stabilisce le condi-
+
+zioni e gli oneri.
 3 Per la valutazione delle domande, può far capo a specialisti.
 
 Capitolo 11: Provvedimenti amministrativi
@@ -2147,7 +2273,27 @@ Cauzione
 
 I Cantoni possono subordinare a cauzione le autorizzazioni per la tenuta professionale di animali selvatici e per il commercio professionale con animali. L’importo è
 stabilito secondo la specie e l’effettivo degli animali. Con la cauzione possono essere
-coperte spese per i provvedimenti che il Cantone deve prendere secondo l’articolo 25 della legge.
+coperte spese per i provvedimenti che il Cantone deve prendere secondo l’articolo 25
+della legge.
+
+95
+
+96
+97
+
+Originaria lett. h. Introdotta dall’art. 89 n. I dell’O del 20 apr. 1988 concernente l’importazione,
+il transito e l’esportazione di animali e prodotti animali (RS 916.443.11).
+Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+Introdotta dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+Originaria lett. i. Introdotta dal n. I dell’O del 23 ott. 1991 (RU 1991 2349). Nuovo testo giusta il
+n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+
+33
+
+455.1
+
+Protezione della natura e del paesaggio
+
 Art. 69
 
 Diniego e revoca di autorizzazioni
@@ -2157,22 +2303,13 @@ Diniego e revoca di autorizzazioni
 mente le prescrizioni su la protezione degli animali, la protezione delle specie o la
 polizia delle epizoozie.
 2 L’autorità concedente revoca un’autorizzazione, se i suoi presupposti fondamentali
+
 non sono più adempiuti oppure se non sono rispettati, nonostante avvertimento, le
 condizioni e gli oneri.
 3 Sono riservati i provvedimenti secondo gli articoli 24 e 25 della legge.
 4 L’autorizzazione di sistemi e impianti di stabulazione è revocata se nella pratica si
+
 manifestano difetti considerevoli.
-
-87
-
-32
-
-Originaria lett. i. Introdotta dal n. I dell’O del 23 ott. 1991 (RU 1991 2349). Nuovo testo giusta
-il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
-
-Protezione degli animali - O
-
-455.1
 
 Capitolo 12: Disposizioni finali
 Sezione 1: Esecuzione
@@ -2185,14 +2322,19 @@ Sorveglianza
 te ordinanza da parte dei Cantoni.
 2 Può organizzare corsi di formazione per gli organi esecutivi cantonali. I partecipanti non sono risarciti dalla Confederazione.
 
-Art. 7188
+Art. 7198
 
 Prescrizioni tecniche d’esecuzione e formulari
 
 1 L’Ufficio federale può emanare prescrizioni tecniche d’esecuzione.
 2 Elabora i formulari previsti nell’ordinanza.
 3 I modelli di formulari per le notifiche e le domande giusta l’articolo 62 capoverso 1
+
 devono prescrivere la fornitura di informazioni riguardanti:
+
+98
+
+34
 
 a.
 
@@ -2220,74 +2362,67 @@ f.
 
 le persone responsabili.
 
+Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+
+Protezione degli animali - O
+
+455.1
+
 Sezione 2: Modificazioni
 Art. 72
-1. L’ordinanza del 14 novembre 197989 concernente la comunicazione di decisioni
+1. L’ordinanza del 14 novembre 197999 concernente la comunicazione di decisioni
 penali cantonali è modificata come segue:
 Art. 1 n. 19
 Abrogato
 Art. 4 n. 32
 ...
-
-88
-89
-
-Nuovo testo giusta il n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-[RU 1979 1953, 1980 1031, 1983 1968 art. 106 cpv. 1. RU 1984 1350 art. 6 cpv. 1]
-
-33
-
-455.1
-
-Protezione della natura e del paesaggio
-
-2. L’ordinanza del 13 novembre 1962 90 sulle norme della circolazione stradale
+2. L’ordinanza del 13 novembre 1962 100 sulle norme della circolazione stradale
 (ONC) è modificata come segue:
 Art. 74
 ...
 Allegato II
 (Direttive per il carico di animali vivi su veicoli a motore)
 Abrogato
-3. L’ordinanza del 27 agosto 1969 91 concernente la costruzione e l’equipaggiamento
-dei veicoli stradali è modificata come segue:
+3. L’ordinanza del 27 agosto 1969 101 concernente la
+l’equipaggiamento dei veicoli stradali è modificata come segue:
+
+costruzione
+
+e
+
 Parte seconda, capo secondo
 9. ...
 Art. 47a
 ...
 Art. 64 cpv. 4
 ...
-4. L’ordinanza del 15 dicembre 1967 92 sulle epizoozie è modificata come segue:
+
+99
+100
+101
+
+[RU 1979 1953, 1980 1031, 1983 1968 art. 106 cpv. 1. RU 1984 1350 art. 6 cpv. 1]
+RS 741.11. Le modificazioni qui appresso sono inserite nell’O menzionata.
+[RU 1969 839, 1972 1781, 1975 541 n. II 2, 1976 2611 2867, 1979 1922, 1982 495 531 n.
+II 1107, 1983 627 art. 88 n. 1, 1984 1338, 1985 608 620 art. 36 cpv. 1, 1986 1833, 1988
+876, 1989 410 n. II 2 1195, 1991 78 n. III, 1992 536, 1993 2062, 1994 167 n. II 214 n. I, II
+816 n. II 3 1326. RU 1995 4425 all. 1 n. I lett. a].
+
+35
+
+455.1
+
+Protezione della natura e del paesaggio
+
+4. L’ordinanza del 15 dicembre 1967 102 sulle epizoozie è modificata come segue:
 Art. 13 n. 13.11
 ...
-5. La tariffa del 13 giugno 197793 per le prestazioni dell’Ufficio veterinario federale
+5. La tariffa del 13 giugno 1977103 per le prestazioni dell’Ufficio veterinario federale
 è modificata come segue:
 Titolo
 ...
 Art. 1 cpv. 1
 ...
-90
-91
-
-92
-
-93
-
-34
-
-RS 741.11. Le modificazioni qui appresso sono inserite nell’O menzionata.
-[RU 1969 839, 1972 1781, 1975 541 n. II 2, 1976 2611 2867, 1979 1922, 1982 495 531
-n. II 1107, 1983 627 art. 88 n. 1, 1984 1338, 1985 608 620 art. 36 cpv. 1, 1986 1833,
-1988 876, 1989 410 n. II 2 1195, 1991 78 n. III, 1992 536, 1993 2062, 1994 167 n. II 214
-n. I, II 816 n. II 3 1326. RU 1995 4425 all. 1 n. I lett. a].
-[RU 1967 2100, 1971 371, 1974 840 1130, 1976 1136, 1977 1194 art. 84 cpv. 1, 1978
-325, 1980 1064, 1982 1300, 1984 1039, 1985 1346, 1988 206 800 art. 89 n. 4, 1990 375,
-1991 370 all. n. 22 1333, 1993 920 art. 29 n. 4 3373. RU 1995 3716 art. 314 n. 1]
-[RU 1977 1230, 1979 2634 art. 2 n. 7, 1981 1248 art. 24 n. 2. RU 1985 1727 art. 25 n. 1]
-
-Protezione degli animali - O
-
-455.1
-
 Sezione 6a
 ...
 Art. 14a
@@ -2298,15 +2433,18 @@ Art. 73
 
 Termini transitori
 
-1 e 2 ...94
+1 e 2 ...104
 2bis Su domanda del custode di animali, l’autorità cantonale può permettere per un
-
 periodo transitorio che stalle per bestiame da latte già esistenti il 1° luglio 1981 e in
-cui le dimensioni delle poste sono inferiori al massimo del 5 per cento ai valori limite indicati fra parentesi nell’Allegato 1, tavola 11, numeri 17 e 18, non debbano essere adeguate o debbano esserlo solo parzialmente:
+cui le dimensioni delle poste sono inferiori al massimo del 5 per cento ai valori limite
+indicati fra parentesi nell’Allegato 1, tavola 11, numeri 17 e 18, non debbano essere
+adeguate o debbano esserlo solo parzialmente:
+
+102
+
 a.
 
-se le trasformazioni o le nuove costruzioni necessarie non possono essere
-eseguite in breve tempo per mancanza di fondi; e
+se le trasformazioni o le nuove costruzioni necessarie non possono essere eseguite in breve tempo per mancanza di fondi; e
 
 b.
 
@@ -2314,13 +2452,28 @@ se i piani di costruzione esistono o sono almeno in via d’elaborazione oppure
 
 c.
 
-se le stalle fanno parte di aziende che cesseranno l’attività nel settore del bestiame da latte al più tardi entro la fine del 1999.95
+se le stalle fanno parte di aziende che cesseranno l’attività nel settore del
+bestiame da latte al più tardi entro la fine del 1999.105
 
-2ter I custodi di animali che richiedono un’autorizzazione speciale giusta il capoverso 2bis devono inviare una domanda motivata all’autorità cantonale entro il 30
+[RU 1967 2100, 1971 371, 1974 840 1130, 1976 1136, 1977 1194 art. 84 cpv. 1, 1978
+325, 1980 1064, 1982 1300, 1984 1039, 1985 1346, 1988 206 800 art. 89 n. 4, 1990 375,
+1991 370 all. n. 22 1333, 1993 920 art. 29 n. 4 3373. RU 1995 3716 art. 314 n. 1]
+103 [RU 1977 1230, 1979 2634 art. 2 n. 7, 1981 1248 art. 24 n. 2. RU 1985 1727 art. 25 n. 1]
+104 Abrogati dal n. I dell’O del 14 mag. 1997 (RU 1997 1121).
+105 Introdotto dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+
+36
+
+Protezione degli animali - O
+
+455.1
+
+2ter I custodi di animali che richiedono un’autorizzazione speciale giusta il capo-
+
+verso 2bis devono inviare una domanda motivata all’autorità cantonale entro il 30
 giugno 1992, indicando dettagliatamente il genere di deroga alle prescrizioni e lo
 stato della pianificazione del risanamento. Nel rilasciare l’autorizzazione, l’autorità
 cantonale, per mezzo di limitazioni, condizioni ed oneri, si assicura che:
-
 a.
 
 l’eccezione giusta il capoverso 2bis duri soltanto finché le ragioni lo giustifichino;
@@ -2331,28 +2484,12 @@ i miglioramenti di poste realizzabili con spese e lavoro ragionevoli siano effet
 
 c.
 
-siano soddisfatte le altre esigenze della legislazione sulla protezione degli animali.96
+siano soddisfatte le altre esigenze della legislazione sulla protezione degli animali.106
 
-3 ...97
+3 ...107
 
-94
-95
-96
-97
-
-Abrogati dal n. I dell’O del 14 mag. 1997 (RU 1997 1121).
-Introdotto dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-Introdotto dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-Abrogato dal n. I dell’O del 14 mag. 1997 (RU 1997 1121).
-
-35
-
-455.1
-
-Protezione della natura e del paesaggio
-
-Art. 7498
-Art. 7599
+Art. 74108
+Art. 75109
 Art. 76
 
 Eccezioni
@@ -2361,9 +2498,8 @@ Eccezioni
 
 a.
 
-gli attuali sistemi e impianti di stabulazione per la tenuta di bovini e suini, le cui
-dimensioni non sono inferiori ai valori-limite indicati tra parentesi nell’allegato
-1;
+gli attuali sistemi e impianti di stabulazione per la tenuta di bovini e suini, le
+cui dimensioni non sono inferiori ai valori-limite indicati tra parentesi nell’allegato 1;
 
 b.
 
@@ -2371,7 +2507,7 @@ gli attuali parchi per conigli, gatti e cani domestici, per gli animali selvatic
 i roditori da laboratorio, le cui dimensioni sono superiori al 90 per cento
 delle dimensioni minime secondo gli allegati;
 
-c. 100 le stalle per il bestiame da latte già esistenti il 1° luglio 1981 e in cui le dimensioni delle poste sono inferiori al massimo del 5 per cento ai valori limite
+c. 110 le stalle per il bestiame da latte già esistenti il 1° luglio 1981 e in cui le dimensioni delle poste sono inferiori al massimo del 5 per cento ai valori limite
 indicati fra parentesi nell’Allegato 1, tavola 11, numeri 17 e 18:
 1. se gli animali non vi sono tenuti complessivamente oltre 10 settimane
 durante il foraggiamento invernale e se per il resto sono sistemati in
@@ -2380,42 +2516,39 @@ stalle conformi alle prescrizioni oppure
 per otto ore al giorno; e
 3. se sono soddisfatte le altre esigenze della legislazione sulla protezione
 degli animali.
-1bis I miglioramenti di poste realizzabili con spese e lavoro ragionevoli devono essere
 
-effettuati immediatamente.101
-1ter In casi fondati, l’autorità cantonale può, su richiesta, autorizzare eccezioni limi-
+106
+107
+108
+109
+110
 
-tate nel tempo all’obbligo di concedere movimento ai bovini.102
-2 Nel caso di divari notevoli dalle prescrizioni sulla protezione degli animali, l’autorità cantonale può ordinare il ripristino dello stato legale entro un termine transitorio adeguatamente ridotto.
-
-3 Le esigenze supplementari di formazione giusta l’articolo 59d capoverso 1 lettera b
-per i direttori degli esperimenti e capoverso 2 per le persone che ne effettuano valgono soltanto per coloro che il 1° luglio 1999 non esercitano ancora questa funzione.103
-
-98
-99
-100
-101
-102
-103
-
-36
-
+Introdotto dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+Abrogato dal n. I dell’O del 14 mag. 1997 (RU 1997 1121).
 Abrogato dal n. I dell’O del 27 giu. 2001 (RU 2001 2063).
 Abrogato dal n. I dell’O del 14 mag. 1997 (RU 1997 1121).
 Introdotta dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-Introdotta dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
-Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
-Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+
+37
 
 455.1
 
-Protezione degli animali - O
+Protezione della natura e del paesaggio
+
+1bis I miglioramenti di poste realizzabili con spese e lavoro ragionevoli devono essere
+effettuati immediatamente.111
+1ter In casi fondati, l’autorità cantonale può, su richiesta, autorizzare eccezioni limitate nel tempo all’obbligo di concedere movimento ai bovini.112
+2 Nel caso di divari notevoli dalle prescrizioni sulla protezione degli animali, l’au-
+
+torità cantonale può ordinare il ripristino dello stato legale entro un termine transitorio adeguatamente ridotto.
+3 Le esigenze supplementari di formazione giusta l’articolo 59d capoverso 1 lettera b
+per i direttori degli esperimenti e capoverso 2 per le persone che ne effettuano valgono soltanto per coloro che il 1° luglio 1999 non esercitano ancora questa funzione.113
 
 Sezione 4: Entrata in vigore
 Art. 77
 La presente ordinanza entra in vigore il 1° luglio 1981.
 
-Disposizioni finali della modificazione del 23 ottobre 1991104
+Disposizioni finali della modificazione del 23 ottobre 1991114
 1 Le disposizioni attualmente in vigore si applicano:
 
 a.
@@ -2424,22 +2557,20 @@ agli esperimenti su animali autorizzati;
 
 b.
 
-alle domande d’autorizzazione per esperimenti su animali che sono state
-inoltrate prima del 1° dicembre 1991.
+alle domande d’autorizzazione per esperimenti su animali che sono state inoltrate prima del 1° dicembre 1991.
 
 2 Per l’adeguamento di gabbie per conigli che il 31 dicembre 1991 sono conformi alle
+
 esigenze giusta la tabella qui appresso, si applica un termine transitorio di 10 anni.
 Specie di animali Unità di detenzione
-
-Conigli
-
-Gabbia
 
 Peso kg
 
 Superficie di base
 
 Altezza
+
+Conigli
 
 Fino a 3
 3–5
@@ -2457,10 +2588,21 @@ della razza
 40-60 cm a seconda
 della razza
 
+Gabbia
+
 Gabbia d’allevamento fino a 3
-(coniglia madre con figliata)
+(coniglia madre con
+figliata)
 3–5
 5–7
+
+111
+112
+113
+114
+115
+
+38
 
 5000 cm2
 
@@ -2471,20 +2613,28 @@ Gabbia d’allevamento fino a 3
 40-60 cm a seconda
 della razza
 40-60 cm a seconda
-della razza.105
+della razza.115
 
 9000 cm2
 
-3 ...106
-4 Le gabbie per conigli costruite prima del 1° dicembre 1991 non devono essere adeguate se la loro superficie di suolo corrisponde almeno all’85 per cento dei valori indicati nella tavola 141 numero 11.
+Introdotta dal n. I dell’O del 23 ott. 1991, in vigore dal 1° dic. 1991 (RU 1991 2349).
+Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+Introdotto dal n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
+RU 1991 2349
+Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 
-Disposizioni finali della modificazione del 14 maggio 1997107
+Protezione degli animali - O
+
+455.1
+
+3 ...116
+4 Le gabbie per conigli costruite prima del 1° dicembre 1991 non devono essere ade-
+
+guate se la loro superficie di suolo corrisponde almeno all’85 per cento dei valori
+indicati nella tavola 141 numero 11.
+
+Disposizioni finali della modificazione del 14 maggio 1997117
 1 Entro fine giugno 1998 vanno inoltrate all’autorità cantonale le notificazioni per:
-
-104
-105
-106
-107
 
 a.
 
@@ -2494,25 +2644,14 @@ b.
 
 allevamenti e tenute professionali di animali da compagnia (art. 34b cpv. 2)
 
-RU 1991 2349
-Nuovo testo giusta il n. I dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
-Abrogato dal n. I dell’O del 14 mag. 1997 (RU 1997 1121).
-RU 1997 1121
-
-37
-
-455.1
-
-Protezione della natura e del paesaggio
-
 esistenti il 1° luglio 1997.
 2 Entro fine giugno 1998 sui veicoli esistenti il 1° luglio 1997, utilizzati professio-
 
 nalmente per il trasporto di animali (art. 54 cpv. 1 lett. g) deve essere indicata la superficie di carico in m2 e deve essere applicata la scritta «Animali vivi» (art. 54
 cpv. 1 lett. h).
 3 Per le tenute di animali esistenti il 1° luglio 1997 si applica un termine transitorio
-che scade alla fine di giugno 1999 per quanto concerne:
 
+che scade alla fine di giugno 1999 per quanto concerne:
 a.
 
 l’articolo 53 capoverso 6 (protezione laterale);
@@ -2523,8 +2662,8 @@ l’allegato 1 tavola 11 numero 21 (tenuta di vitelli di età fino a 2 settimane
 box individuali di 70 cm di larghezza).
 
 4 Per le tenute di animali esistenti il 1° luglio 1997 si applica un termine transitorio
-che scade alla fine di giugno 2002 per quanto concerne:
 
+che scade alla fine di giugno 2002 per quanto concerne:
 a.
 
 l’articolo 16a capoverso 1 (stabulazione fissa di vitelli);
@@ -2544,16 +2683,30 @@ l’articolo 22 capoverso 3 (divieto di attaccare le scrofe); durante il periodo
 dell’asciutta, agli animali legati occorre concedere quotidianamente movimento fuori delle poste, eccetto durante i primi dieci giorni.
 
 5 Per le tenute di animali esistenti il 1° luglio 1997 si applica un termine transitorio
+
 che scade alla fine di giugno 2007 per quanto concerne:
+
+116
+117
 
 a.
 
 l’articolo 22 capoverso 2 (gabbie per scrofe): durante il periodo dell’asciutta,
-le scrofe che vengono tenute in gabbie devono potersi muovere quotidianamente fuori delle poste, eccetto durante i primi 10 giorni dopo lo slattamento. Per il movimento quotidiano deve esserci spazio a sufficienza;
+le scrofe che vengono tenute in gabbie devono potersi muovere quotidianamente fuori delle poste, eccetto durante i primi 10 giorni dopo lo slattamento.
+Per il movimento quotidiano deve esserci spazio a sufficienza;
 
 b.
 
 l’articolo 22a capoverso 2 (larghezza delle corsie);
+
+Abrogato dal n. I dell’O del 14 mag. 1997 (RU 1997 1121).
+RU 1997 1121
+
+39
+
+455.1
+
+Protezione della natura e del paesaggio
 
 c.
 
@@ -2561,41 +2714,31 @@ l’articolo 23 capoverso 1 (gabbie che non possono essere aperte, situate nei
 box per il parto); i box per il parto provvisti di gabbia devono essere sistemati in modo che i lattonzoli possano stendersi e poppare da entrambi i lati
 della scrofa.
 
-Disposizioni finali della modificazione del 27 giugno 2001108
+Disposizioni finali della modificazione del 27 giugno 2001118
 1 Le persone o le aziende che il 1° settembre 2001 detengono ara e cacatua di grossa
 
 taglia nonché iguane di grossa taglia devono presentare una domanda d’autorizzazione all’autorità cantonale entro fine agosto 2002.
-2 Per quanto riguarda le tenute di animali selvatici esistenti il 1° settembre 2001, i termini transitori qui di seguito fanno stato per l’adattamento alle nuove esigenze minime:
+2 Per quanto riguarda le tenute di animali selvatici esistenti il 1° settembre 2001, i ter-
 
-108
+mini transitori qui di seguito fanno stato per l’adattamento alle nuove esigenze minime:
 
-38
+118
 
-RU 2001 2063
-
-Protezione degli animali - O
-
-455.1
+40
 
 a.
 
-fine agosto 2002 per i parchi esistenti in cui sono tenuti ara e cacatua di
-grossa taglia nonché iguane di grossa taglia, se le dimensioni dei parchi sono
-inferiori al 30 per cento delle dimensioni minime prescritte dall’allegato 2
+fine agosto 2002 per i parchi esistenti in cui sono tenuti ara e cacatua di grossa taglia nonché iguane di grossa taglia, se le dimensioni dei parchi sono inferiori al 30 per cento delle dimensioni minime prescritte dall’allegato 2
 (animali selvatici) o se le esigenze poste alla sistemazione dei parchi non sono soddisfatte;
 
 b.
 
-fine agosto 2004 per i parchi esistenti in cui sono tenuti ara e cacatua di
-grossa taglia nonché iguane di grossa taglia, se le dimensioni dei parchi sono
-inferiori al 50 per cento delle dimensioni minime prescritte dall’allegato 2
+fine agosto 2004 per i parchi esistenti in cui sono tenuti ara e cacatua di grossa taglia nonché iguane di grossa taglia, se le dimensioni dei parchi sono inferiori al 50 per cento delle dimensioni minime prescritte dall’allegato 2
 (animali selvatici);
 
 c.
 
-fine agosto 2006 per i parchi esistenti in cui sono tenuti ara e cacatua di
-grossa taglia nonché iguane di grossa taglia, se le dimensioni dei parchi sono
-inferiori al 90 per cento delle dimensioni minime prescritte dall’allegato 2
+fine agosto 2006 per i parchi esistenti in cui sono tenuti ara e cacatua di grossa taglia nonché iguane di grossa taglia, se le dimensioni dei parchi sono inferiori al 90 per cento delle dimensioni minime prescritte dall’allegato 2
 (animali selvatici);
 
 d.
@@ -2604,14 +2747,14 @@ fine agosto 2011 per i parchi e i bacini esistenti in cui sono tenute le altre
 specie di animali selvatici, se le dimensioni dei parchi o dei bacini sono inferiori al 90 per cento delle dimensioni minime prescritte dall’allegato 2 (animali selvatici) o se le esigenze poste alla sistemazione dei parchi non sono
 soddisfatte.
 
-39
+RU 2001 2063
 
-Allegato 1109
+Allegato 1119
 (art. 5 cpv. 5)
 
 455.1
 
-40
+41
 
 85
 85
@@ -2648,19 +2791,19 @@ Allegato 1109
 (160)
 (195)
 
-Giaciglio con lettiera
-
-Superficie di suolo per capo m2
 Pavimenti
 completamente perforati
 
-Larghezza cm
+Giaciglio con lettiera
 
+Superficie di suolo per capo m2
 Lunghezza cm
 
 Posta
+Larghezza cm
 
-Aggiornato giusta il n. I dell’O del 23 ott. 1991 (RU 1991 2349) e il n. II cpv. 1 dell’O del 14 mag. 1997, in vigore dal 1o lug. 1997 (RU 1997 1121). Vedi anche le disp. fin. mod. 14 mag. 1997 qui avanti..
+Aggiornato giusta il n. I dell’O del 23 ott. 1991 (RU 1991 2349) e il n. II cpv. 1 dell’O del 14 mag. 1997, in vigore dal 1o lug. 1997 (RU 1997 1121). Vedi
+anche le disp. fin. mod. 14 mag. 1997 qui avanti..
 
 Stabulazione in box
 vitelli fino a 2 settimane
@@ -2670,7 +2813,7 @@ vitelli di 2 settimane a 4 mesi
 21
 22
 
-109
+119
 
 Stabulazione a posta fissa
 vitelli sino a 3 settimane
@@ -2701,7 +2844,7 @@ Osservazione preliminare
 
 Requisiti minimi per la tenuta di animali domestici
 
-Protezione della natura e del paesaggio
+Protezione degli animali – O
 
 Stabulazione in gruppo
 vitelli sino a 3 settimane
@@ -2730,6 +2873,9 @@ lattifere, in box di riposo contrappostib)
 2,3
 2,5
 
+Pavimenti
+completamente perforati
+
 1,0
 1,2–1,5c)
 1,8d)
@@ -2741,22 +2887,18 @@ lattifere, in box di riposo contrappostib)
 Giaciglio con lettiera
 
 Superficie di suolo per capo m2
-Pavimenti
-completamente perforati
-
-Larghezza cm
-
 Lunghezza cm
 
 Posta
+Larghezza cm
 
 455.1
 
-41
+42
 
 Osservazioni
 a)
-Lo spazio sopra la mangiatoia, in caso di posta corta, deve essere a disposizione degli animali in qualunque momento affinchè possano sdraiarsi, alzarsi, riposare e alimentarsi. La struttura della mangiatoia deve consentire di eseguire i movimenti caratteristici della specie e permettere un facile accesso al foraggio.
+Lo spazio sopra la mangiatoia, in caso di posta corta, deve essere a disposizione degli animali in qualunque momento affinché possano sdraiarsi, alzarsi, riposare e alimentarsi. La struttura della mangiatoia deve consentire di eseguire i movimenti caratteristici della specie e permettere un facile accesso al foraggio.
 b)
 Le misure per le lattifere valgono per animali con un’altezza del garrese di 135 cm +/- 5 cm. Per animali di taglia maggiore le misure vanno corrispondentemente aumentate; per animali di taglia minore, vanno adeguatamente ridotte.
 c)
@@ -2780,7 +2922,7 @@ Spazio libero sotto la parete frontale, rispettivamente la barra frontale: 60 - 
 38
 39
 
-Protezione degli animali – O
+Protezione della natura e del paesaggio
 
 Superficie al suolo
 Poste singole/ Poste fisse
@@ -2847,7 +2989,7 @@ di 60–110 kg
 
 Scrofe
 
-42
+43
 
 Osservazioni
 a)
@@ -2875,13 +3017,11 @@ Numero di posti al trogolo nell’alimentazione a scorta
 
 12 Suini (eccettuati i minipigs)
 
-Protezione della natura e del paesaggio
+Protezione degli animali – O
 
 455.1
 
-Superficie del pavimento per capo1)
-In pollai con letamaio e lettiera profonda
-(tenuta al suolo)
+44
 
 2
 21
@@ -2901,6 +3041,14 @@ In pollai con letamaio e lettiera profonda
 142
 
 112
+
+1
+11
+111
+
+Superficie del pavimento per capo1)
+In pollai con letamaio e lettiera profonda
+(tenuta al suolo)
 
 Attrezzatura dei pollai
 Mangiatoie e abbeveratoi
@@ -2922,15 +3070,9 @@ Fondo grigliato
 Pendenza massima
 Diametro minimo del filo
 
-1
-11
-111
-
 13 Pollame domestico
 
-Protezione degli animali – O
-
-Animali di ingrasso
+Protezione della natura e del paesaggio
 
 Razze sino a 2 kg: 1 m2 per 7 capi
 Razze sopra i 2 kg 1 m2 per 6 capi
@@ -2947,23 +3089,6 @@ Razze sopra i 2 kg 1 m2 per 6 capi
 0
 1 mm
 
-8 cm/animale
-3 cm/animale
-3 cm/animale
-2 cm/animale
-1 ogni 15 animali, minimo però 2 ogni unità di tenuta
-2,5 cm/animale
-2,5 cm/animale
-1,5 cm/animale
-1,5 cm/animale
-
-16 cm/animale
-
-Ovaiole
-Animali d’allevamento
-
-43
-
 1 m2 per 14 capi
 
 0
@@ -2975,11 +3100,28 @@ Animali d’allevamento
 3 cm/animale
 2 cm/animale
 
+8 cm/animale
 3 cm/animale
+3 cm/animale
+2 cm/animale
+1 ogni 15 animali, minimo però 2 ogni unità di tenuta
+2,5 cm/animale
+2,5 cm/animale
+1,5 cm/animale
+1,5 cm/animale
 
 Pulcini di razza
 ovaiole sino
 a 10 settimane
+
+3 cm/animale
+
+Animali di ingrasso
+
+16 cm/animale
+
+Ovaiole
+Animali d’allevamento
 
 455.1
 
@@ -3022,7 +3164,7 @@ Altezza4)
 2
 21
 
-44
+45
 
 22
 23
@@ -3100,7 +3242,7 @@ La superficie minima al suolo delle gabbie dev’essere almeno di 0,6 m2 e l’a
 
 22
 
-Protezione della natura e del paesaggio
+Protezione degli animali – O
 
 Superficie supplementare per il compartimento del nido
 
@@ -3110,16 +3252,7 @@ Superficie supplementare per il compartimento del nido
 
 Vedi anche le disp. fin. mod. 23 ott. 1991 qui avanti.
 
-3
-
-22
-23
-
-3500 cm2
-50 cm
-
-3500 cm2
-50 cm
+46
 
 1000 cm2
 800 cm2
@@ -3130,6 +3263,17 @@ Superficie per animale3)
 
 1500 cm2
 1200 cm2
+
+3500 cm2
+50 cm
+
+3500 cm2
+50 cm
+
+3
+
+22
+23
 
 5000 cm2
 
@@ -3196,9 +3340,7 @@ Almeno il 35 per cento della superficie complessiva deve avere quest’altezza.
 
 3
 
-Protezione degli animali – O
-
-45
+Protezione della natura e del paesaggio
 
 455.1
 
@@ -3207,13 +3349,7 @@ fino a 1,5 kg
 Peso
 oltre 1,5 kg
 
-455.1
-
-box1)
-
-Cane
-
-46
+47
 
 Nota:
 1)
@@ -3232,9 +3368,9 @@ fino a 24
 28–32
 più di 32
 
-gabbia
+box1)
 
-Gatto
+Cane
 
 Peso kg
 
@@ -3243,7 +3379,11 @@ più di 4
 
 Unità di tenuta
 
+gabbia
+
 Specie
+
+Gatto
 
 151 Tenuta individuale
 
@@ -3281,7 +3421,9 @@ Almeno il 35 per cento della superficie complessiva deve avere quest’altezza.
 Per gruppi di oltre cinque animali, la zona in cui essi possono ritirarsi deve essere accessibile da più punti e, per gruppi di oltre dieci animali, deve essere
 divisa in compartimenti.
 
-Protezione della natura e del paesaggio
+Protezione degli animali – O
+
+455.1
 
 7,5
 10,0
@@ -3305,9 +3447,10 @@ sino a 16 kg
 Superficie di suolo
 m2
 
-1)
+48
 
 Nota:
+1)
 I cani devono giornalmente uscire all’aperto secondo il loro bisogno (art. 31).
 
 Canile
@@ -3338,7 +3481,7 @@ Specie
 
 152 Tenuta in gruppo
 
-Protezione degli animali – O
+Protezione della natura e del paesaggio
 
 10,0
 13,0
@@ -3377,23 +3520,23 @@ sopra i 28 kg
 Superficie di suolo
 m2
 
-47
-
 455.1
 
-Allegato 2110
+Allegato 2120
 (art. 5 cpv. 5)
 
 455.1
 
-48
+49
 
-110
+120
 
 Nuovo testo giusta il n. II dell’O del 27 giu. 2001, in vigore dal 1° set. 2001 (RU 2001 2063). Vedi anche le disp. fin. mod. 27 giu. 2001 qui avanti.
 
 Nelle tenute sperimentali si può rinunciare al parco esterno. Nelle altre tenute, dove è prescritto un parco esterno, è consentito rinunciarvi, se la
-luce solare con un’adeguata temperatura esterna può penetrare attraverso finestre oppure porte o soffitti scorrevoli e se sussiste la possibilità di illuminare il parco con una luce artificiale che equivale qualitativamente a quella solare. In questo caso, le dimensioni del parco interno devono corrispondere almeno a quelle di un parco esterno o, se sono previsti un parco esterno e uno interno, alla superficie totale di questi ultimi.
+luce solare con un’adeguata temperatura esterna può penetrare attraverso finestre oppure porte o soffitti scorrevoli e se sussiste la possibilità di
+illuminare il parco con una luce artificiale che equivale qualitativamente a quella solare. In questo caso, le dimensioni del parco interno devono
+corrispondere almeno a quelle di un parco esterno o, se sono previsti un parco esterno e uno interno, alla superficie totale di questi ultimi.
 
 Per le specie che hanno particolari esigenze, ad esempio per quanto concerne l’umidità dell’aria, la temperatura o l’alimentazione, occorre tener
 conto di tali esigenze anche se nella tavola non vi è alcuna indicazione in tal senso. Gli animali con attività notturne tenuti in parchi esterni devono
@@ -3425,6 +3568,8 @@ Pteropodi di piccola taglia
 (p. es. pteropo del Nilo)
 Preropodi di grossa taglia
 Pipistrello
+
+50
 
 Tupaidi, uistitì
 Microcebi
@@ -3666,8 +3811,6 @@ Per animale in più b)
 
 Requisiti particolari
 
-49
-
 455.1
 
 15
@@ -3711,7 +3854,7 @@ Istrici
 
 Castoro
 
-50
+51
 
 10
 
@@ -3930,9 +4073,6 @@ Requisiti particolari
 
 455.1
 
-–
-20
-
 10
 30
 40
@@ -3940,8 +4080,6 @@ Requisiti particolari
 100
 150
 
-2
-2
 2
 5
 2
@@ -3964,6 +4102,13 @@ griseus
 Sciacalli, coyote, cuon alpino
 Crisocione
 
+52
+
+–
+20
+
+2
+2
 20
 20
 
@@ -4185,23 +4330,15 @@ esterno
 
 Requisiti particolari
 
-51
-
 455.1
 
-2
-2
-2
-2
-2
-2
 2
 2
 
 Lontra nana
 Lontra comune, Aonyx antiqua
 
-52
+53
 
 RU 2001 3595
 
@@ -4215,19 +4352,11 @@ RU 2001 3595
 2
 2
 2
+2
+2
+2
 
-Donnola
-Ermellino
-Puzzola, visone selvatico, furetto
-Furetto (come animale da compagnia con
-possibilità di uscire dalla gabbia e di muoversi nell’appartamento)111
-Martora arboricola
-Taira
-Ghiottone
-Moffetta
-Tasso
-
-111
+121
 
 5
 10
@@ -4235,10 +4364,21 @@ Tasso
 
 2
 2
-1
 2
-2
-2
+
+Donnola
+Ermellino
+Puzzola, visone selvatico, furetto
+Furetto (come animale da compagnia con
+possibilità di uscire dalla gabbia e di
+muoversi nell’appartamento)121
+Martora arboricola
+Taira
+Ghiottone
+Moffetta
+Tasso
+
+200
 
 15
 25
@@ -4250,18 +4390,16 @@ Tasso
 –
 20
 
-200
-
 4
+2
+2
+1
+2
+2
+2
 
-Lupo, licaone
-
-Orso malese
-Altri orsi grandi, panda gigante
-Orso polare
-Panda minore, procione
-Potosino, bassarisco
-Coati
+Superficie a)
+m2
 
 –
 –
@@ -4341,11 +4479,19 @@ m2
 
 Per gruppi sino a n animali
 Parco esterno
-Superficie a)
-m2
+
+Orso malese
+Altri orsi grandi, panda gigante
+Orso polare
+Panda minore, procione
+Potosino, bassarisco
+Coati
+
+(n)
 
 Numero
-(n)
+
+Lupo, licaone
 
 Specie
 
@@ -4443,9 +4589,6 @@ viverridi arboricoli
 Fossa, arcticide, zibetto, gatto selvatico,
 gatto della giungla, jaguarondi
 
-50
-
-2
 2
 2
 2
@@ -4459,6 +4602,12 @@ Protele
 Iene
 
 Oritteropo
+
+54
+
+50
+
+2
 
 –
 
@@ -4658,12 +4807,10 @@ tigre 18)
 2) 4) 6) 11) 15) 21) 23)
 
 2) 4) 6) 11) 15) 17) 21)
-gatto viverrino, gatto
-dalla muso piatto: 18)
+gatto viverrino, gatto dalla
+muso piatto: 18)
 
 2) 4) 6) 11) 15) 17) 21)
-
-53
 
 1) 15)
 1) 15) 20)
@@ -4688,26 +4835,11 @@ Requisiti particolari
 5
 2
 2
-2
-2
-4
-2
-2
+
 6
 6
 3
 2
-
-Zebra della steppa, asino selvatico
-Zebra di montagna, cavallo selvatico
-Tapiro
-Rinoceronte
-
-Cinghiale nano
-Altri cinghiali
-Pecari
-Ippopotamo pigmeo
-Ippopotamo
 
 Lama, alpaca
 Guanaco, vigogna
@@ -4715,7 +4847,24 @@ Cammelli, dromedari
 
 Kancil
 
-54
+55
+
+2
+2
+4
+2
+2
+
+Cinghiale nano
+Altri cinghiali
+Pecari
+Ippopotamo pigmeo
+Ippopotamo
+
+Zebra della steppa, asino selvatico
+Zebra di montagna, cavallo selvatico
+Tapiro
+Rinoceronte
 
 500
 
@@ -4936,6 +5085,8 @@ parchi
 Requisiti particolari
 
 455.1
+
+56
 
 500
 400
@@ -5161,8 +5312,6 @@ esterno
 
 6) 8) 27)
 
-55
-
 6) cefalofi, dik–dik, antilopi nane: 4), oreotrago:
 2) 6)
 6)
@@ -5176,7 +5325,8 @@ esterno
 8) 27) 29) 30) 31)
 sambar: 18)
 8) 27) 29) 30) 31) barasinga, cervo delle paludi,
-renna, cervo di padre David: 18)
+renna, cervo di padre
+David: 18)
 8) 18) 28) 31) 32)
 
 6) 18)
@@ -5263,7 +5413,7 @@ Requisiti particolari
 
 455.1
 
-56
+57
 
 Requisiti particolari
 1) Possibilità di scavare.
@@ -5276,11 +5426,11 @@ Requisiti particolari
 8) Per le specie abituate all’inverno è sufficiente un riparo (lama, alpaca: 2 m2 per animale), per le altre specie che amano il calore occorre prevedere un parco
 interno o una stalla conformemente alle indicazioni. Camelidi: nel caso di stalle singole le dimensione vanno raddoppiate.
 9) Possibilità di tenuta al soffitto oppure nel terzo superiore del parco; per gli animali cavernicoli, casse per dormire aperte sul davanti.
-10) Diversi posti per alimentarsi raggiungibili dagli animali anche arrampicandosi.
 
 Osservazioni
 a) Se nella tavola 23 sono prescritte dimensioni minime, tale superficie deve essere aggiunta alla superficie indicata alla tavola 21.
-b) Se le dimensioni dei parchi sono indicate con misure minime per le superfici di base e i volumi, il volume deve essere aumentato proporzionalmente alla superficie di base.
+b) Se le dimensioni dei parchi sono indicate con misure minime per le superfici di base e i volumi, il volume deve essere aumentato proporzionalmente alla superficie di
+base.
 c) Queste dimensioni sono applicabili solamente agli animali allevati dall’uomo in parchi o ai giovani animali tenuti in parchi analoghi. Gli animali catturati in
 natura non sono adatti per questo tipo di tenuta.
 
@@ -5296,8 +5446,9 @@ Protezione degli animali – O
 
 455.1
 
-57
+58
 
+10) Diversi posti per alimentarsi raggiungibili dagli animali anche arrampicandosi.
 11) Possibilità di separazione o di chiusura.
 12) Per la bertuccia, il macaco orsino, il macaco dalla faccia rossa e la gelada non è necessario un parco interno; basta una capanna isolata. La stessa cosa vale per
 le altre specie tenute all’aperto durante l’estate.
@@ -5312,10 +5463,13 @@ le altre specie tenute all’aperto durante l’estate.
 21) Box individuale per ogni animale; superficie al suolo: animali da preda di piccola taglia 0,5-1 m2, ghiottone, felini di media taglia, puma, pantera nebulosa
 1,5 m2, felini di grossa taglia, ghepardo 2,5 m2, orso malese, iene, protele 4 m2, grossi orsi, panda gigante 6 m2.
 22) Se si tratta di suolo lasciato allo stato naturale occorrono 50m2 per i canguri di piccola taglia e 1000 m2 o più per gli orsi.
-23) Locale interno solo per specie e sottospecie sensibili al freddo, altrimenti box per dormire isolati per ogni animale adulto o un parco interno conforme alle indicazioni della tavola.
-24) Possibilità di fare il bagno o la doccia tutto l’anno (per gli elefanti e i rinoceronti asiatici). Per il tapiro, l’ippopotamo e l’ippopotamo pigmeo occorre un bacino interno ed esterno. Per le dimensioni del bacino esterno si veda la tavola 23.
+23) Locale interno solo per specie e sottospecie sensibili al freddo, altrimenti box per dormire isolati per ogni animale adulto o un parco interno conforme alle
+indicazioni della tavola.
+24) Possibilità di fare il bagno o la doccia tutto l’anno (per gli elefanti e i rinoceronti asiatici). Per il tapiro, l’ippopotamo e l’ippopotamo pigmeo occorre un bacino
+interno ed esterno. Per le dimensioni del bacino esterno si veda la tavola 23.
 25) Tronchi d’albero o termitai artificiali e bagni di sabbia o fango per la cura della pelle.
-26) Box individuali. Per le specie sociali deve esistere il contatto visivo tra i box individuali; tali box devono essere riscaldati per le specie che non sopportano bene l’inverno.
+26) Box individuali. Per le specie sociali deve esistere il contatto visivo tra i box individuali; tali box devono essere riscaldati per le specie che non sopportano bene
+l’inverno.
 27) A seconda della specie, possibilità di separarsi per i giovani maschi o vie di fuga per le giovani femmine e gli animali giovani.
 28) Suolo morbido negli impianti esterni (prato, pezzi di corteccia).
 29) Fango. Suidi; possibilità di scavare e di rotolarsi nel fango.
@@ -5323,7 +5477,6 @@ le altre specie tenute all’aperto durante l’estate.
 31) Solo gli impianti parzialmente fissi contano come superficie. Per gli impianti che dispongono solo di suolo naturale, le dimensioni devono essere triplicate e i
 parchi devono poter essere suddivisi.
 32) Tronchi d’albero per dare la possibilità ai buoi muschiati di occuparsi.
-33) Veranda supplementare o parco interno di 80 m2.
 
 Protezione degli animali – O
 
@@ -5331,8 +5484,6 @@ Protezione degli animali – O
 100
 50
 50
-–
-–
 
 4
 6
@@ -5340,26 +5491,22 @@ Protezione degli animali – O
 2
 2
 6
-6
-2
-
-Pellicani
-Cormorani, aninghe
 
 Becco a scarpa
 Mitteria del Senegal, mitteria gigante,
 marabù, airone golia
 Cicogne di media e piccola taglia
 Aironi di grossa taglia (A. cenerino)
-Aironi di media taglia (A. guardabuoi),
-ibis, spatole
-Tarabuso di grossa taglia, umbretta
 
-58
+59
 
 60
 
 12
+
+Pellicani
+Cormorani, aninghe
+
 40
 10
 
@@ -5388,9 +5535,6 @@ Superficie a)
 m2
 
 (n)
-
-20
-20
 
 40
 30
@@ -5431,12 +5575,10 @@ Specie
 
 22 Parchi per uccelli
 
+33) Veranda supplementare o parco interno di 80 m2.
 34) Coppia monogama con prole accettata.
 
 Protezione degli animali – O
-
-50
-50
 
 160
 90
@@ -5460,9 +5602,6 @@ Protezione degli animali – O
 Volume
 m3
 
-–
-–
-
 25
 10
 5
@@ -5484,9 +5623,6 @@ m3
 
 Superficie
 m2
-
-2
-2
 
 10
 6
@@ -5515,9 +5651,6 @@ Voliera
 Per animale in più
 Parchi
 
-0,5
-2
-
 5
 1
 1
@@ -5541,9 +5674,6 @@ m2
 
 Superficie/
 anim. c)
-
-7) 10) 11)
-4) 7) 8) 10) 11)
 
 7) 12)
 7) 10) 11)
@@ -5574,7 +5704,6 @@ Spazio interno Requisiti particolari
 –
 –
 –
-–
 
 2
 2
@@ -5585,10 +5714,6 @@ Spazio interno Requisiti particolari
 2
 2
 2
-2
-8
-6
-10
 
 Gruidi di grossa taglia(gru cenerina)
 Gruidi di piccola taglia (damigella)
@@ -5596,13 +5721,11 @@ Gruidi di piccola taglia (damigella)
 Pappagalli di grossa taglia (ara e cacatua
 di grossa taglia)
 
-Limicoli
-Labbi codalunga, gabbiani di grossa taglia
-Gabbiani di piccola taglia
+60
 
 –
-30
-–
+
+2
 
 –
 
@@ -5611,7 +5734,54 @@ Gabbiani di piccola taglia
 
 –
 
+–
+–
+–
+100
+
 2
+
+6
+2
+2
+10
+
+Superficie a)
+m2
+
+(n)
+
+4
+
+–
+–
+
+6
+2
+20
+10
+4
+
+10
+
+20
+
+30
+
+20
+20
+6
+–
+
+Superficie a)
+m2
+
+Voliere
+
+Per gruppi sino a n animali
+Parco
+
+Numero
 
 Aquile e avvoltoi di grossa taglia
 Aquile di piccola taglia (aquila minore),
@@ -5627,61 +5797,15 @@ Civette di grossa taglia (gufo reale)
 Civette di media taglia (barbagianni)
 Civette di piccola taglia (civetta comune)
 
-–
-100
-
-2
-10
-
-Superficie a)
-m2
-
-(n)
-
-12
-30
-30
-
-4
-
-–
-–
-
-6
-2
-20
-10
-4
-
-10
-
-20
-
-30
-
-6
-–
-
-Superficie a)
-m2
-
-Voliere
-
-Per gruppi sino a n animali
-Parco
-
-Numero
-
+Aironi di media taglia (A. guardabuoi), ibis,
+spatole
+Tarabuso di grossa taglia, umbretta
 Aironi di piccola taglia (tarabusino)
 Fenicotteri
 
 Specie
 
 Protezione degli animali – O
-
-30
-90
-90
 
 8
 
@@ -5700,15 +5824,13 @@ Protezione degli animali – O
 
 120
 
+50
+50
 12
 –
 
 Volume
 m3
-
-–
-2
-–
 
 –
 
@@ -5728,14 +5850,12 @@ m3
 –
 
 –
+–
+–
 5
 
 Superficie
 m2
-
-1
-2
-1
 
 1
 
@@ -5754,6 +5874,8 @@ m2
 
 10
 
+2
+2
 –
 –
 
@@ -5764,10 +5886,6 @@ Voliera
 
 Per animale in più
 Parchi
-
-0,5
-–
-–
 
 –
 
@@ -5786,6 +5904,8 @@ Parchi
 
 3
 
+0,5
+2
 –
 0,5
 
@@ -5793,10 +5913,6 @@ m2
 
 Superficie/
 anim. c)
-
-7) 11)
-7)
-7)
 
 5) 14) 16) 18)
 
@@ -5815,27 +5931,34 @@ anim. c)
 
 10) 11) 13) 14) 15)
 
+7) 10) 11)
+4) 7) 8) 10) 11)
 4) 7) 9) 10)
 7) 8) 12)
 
 Spazio interno Requisiti particolari
 
-59
-
 455.1
 
-60
+2
+2
+2
+2
+2
 
-1)
-2)
-3)
-4)
+Succiacapri, nittibi,
+Colibrì, nettarinie
+Quetzal, trogoni
+Bucerotidi di grossa taglia
+Paradiseidi
 
-2
-2
-2
-2
-2
+61
+
+a)
+b)
+c)
+d)
+e)
 
 –
 –
@@ -5843,32 +5966,31 @@ Spazio interno Requisiti particolari
 –
 –
 
-Superficie a)
-m2
-
-(n)
-
+–
+30
+–
 10
 2
 10
 20
 10
 
+12
+30
+30
+
 Superficie a)
 m2
-
-Voliere
-
-Per gruppi sino a n animali
-Parco
-
-Numero
 
 20
 3
 30
 60
 25
+
+30
+90
+90
 
 Volume
 m3
@@ -5879,6 +6001,10 @@ m3
 –
 –
 
+–
+2
+–
+
 Superficie
 m2
 
@@ -5887,6 +6013,10 @@ m2
 4
 –
 4
+
+1
+2
+1
 
 Superficie b)
 m2
@@ -5902,6 +6032,10 @@ Parchi
 –
 –
 
+0,5
+–
+–
+
 m2
 
 Superficie/
@@ -5912,6 +6046,10 @@ anim. c)
 10) 14)
 10) 14)
 4) 10) 14)
+
+7) 11)
+7)
+7)
 
 Spazio interno Requisiti particolari
 
@@ -5926,26 +6064,27 @@ Ara macao, Ara militaris, Ara rubrogenys, Cyanopsitta spixii.
 Cacatua di grossa taglia: Cacatua alba, Cacatua galerita, Cacatua moluccensis, Cacatua ophthalmica, Calyptorhynchus funeurus, Calyptorhynchus lathami,
 Calyptorhynchus magnificus, Probosciger aterrimus.
 
-Bagno di sabbia.
-I parchi devono poter essere collegati fra loro.
-Il parco deve disporre di un rifugio.
-Possibilità di nascondersi adeguate alla specie - canneto, arbusti, cavità negli alberi, buche nel terreno, ecc.
-
-Requisiti particolari
-
-a)
-b)
-c)
-d)
-e)
-
 Osservazioni
 
-Succiacapri, nittibi,
-Colibrì, nettarinie
-Quetzal, trogoni
-Bucerotidi di grossa taglia
-Paradiseidi
+8
+6
+10
+
+Superficie a)
+m2
+
+(n)
+
+Voliere
+
+Per gruppi sino a n animali
+Parco
+
+Numero
+
+Limicoli
+Labbi codalunga, gabbiani di grossa taglia
+Gabbiani di piccola taglia
 
 Specie
 
@@ -5953,67 +6092,14 @@ Protezione degli animali – O
 
 455.1
 
-Visone selvatico, puzzola
-Nutria selvatica
-Castoro
-Idrochero
+62
 
-Specie
-
-23 Bacini per mammiferi
-
-1
-2
-30
-6
-
-m2
-
-(n)
-
-2
-2
-5
-5
-
-Superficie
-
-Numero
-
-0,2
-0,5
-0,8
-0,5
-
-m
-
-Profondità
-
-Per gruppi sino a n animali
-
-0,2
-1
-24
-3
-
-Volume
-m3
-
-–
-–
-–
-1
-
-m2
-
-Per animale in più a)
-
-Requisiti particolari
-
-61
-
-5) Parco interno; parco esterno facoltativo.
-6) Per la tenuta di specie antartiche e subantartiche, i locali devono essere climatizzati. Per le specie di grossa taglia occorre prevedere in inverno un accesso al
+Bagno di sabbia.
+I parchi devono poter essere collegati fra loro.
+Il parco deve disporre di un rifugio.
+Possibilità di nascondersi adeguate alla specie - canneto, arbusti, cavità negli alberi, buche nel terreno, ecc.
+Parco interno; parco esterno facoltativo.
+Per la tenuta di specie antartiche e subantartiche, i locali devono essere climatizzati. Per le specie di grossa taglia occorre prevedere in inverno un accesso al
 parco esterno o alle passeggiate («parata dei pinguini»).
 7 ) Se sono richiesti bacini con dimensioni minime si veda la tavola 24. Occorre un bacino adeguato anche per le specie che non compaiono nella tavola 24.
 8) Possibilità di fare il bagno anche nel parco interno.
@@ -6029,12 +6115,52 @@ liberamente.
 17) Nella stagione fredda, possibilità di tenere i pinguini di piccola taglia in parchi in cui non vi è pericolo di gelo.
 18) Rami naturali in abbondanza affinché gli uccelli posano rosicchiare e arrampicarsi.
 
+1)
+2)
+3)
+4)
+5)
+6)
+
+Requisiti particolari
+
 Protezione degli animali – O
 
-62
+63
 
-a)
+Visone selvatico, puzzola
+Nutria selvatica
+Castoro
+Idrochero
+Lontra nana
+Aonyx antiqua, lontra comune
+Lontra gigante
+Lontra marina
+Orsi, ad eccezione dell’orso malese
+Orso polare
+Rinoceronte asiatico
+Ippopotamo pigmeo
+Ippopotamo
+Tapiri
+Sireni
+Foche
+Leoni marini, otarie
+Elefanti marini, trichechi
+Delfini, tursiopi
+Platanistidi asiatici
+Platanistidi sudamericani
+Orca, delfinottero bianco, globicefalo
 
+Specie
+
+23 Bacini per mammiferi
+
+Protezione degli animali – O
+
+2
+2
+5
+5
 2
 2
 2
@@ -6054,6 +6180,14 @@ a)
 4
 2
 
+(n)
+
+Numero
+
+1
+2
+30
+6
 10
 20
 60
@@ -6075,8 +6209,12 @@ a)
 
 m2
 
-(n)
+Superficie
 
+0,2
+0,5
+0,8
+0,5
 0,5
 0,8
 1,5
@@ -6102,10 +6240,10 @@ Profondità
 
 Per gruppi sino a n animali
 
-Superficie
-
-Numero
-
+0,2
+1
+24
+3
 5
 16
 90
@@ -6128,6 +6266,10 @@ Numero
 Volume
 m3
 
+–
+–
+–
+1
 2
 –
 8
@@ -6166,32 +6308,18 @@ Requisiti particolari
 Se le dimensioni dei bacini sono determinate dalle misure minime per le superfici di base e i volumi, il volume deve essere aumentato proporzionatamente alla
 superficie di base.
 
-Osservazione
-
-Lontra nana
-Aonyx antiqua, lontra comune
-Lontra gigante
-Lontra marina
-Orsi, ad eccezione dell’orso malese
-Orso polare
-Rinoceronte asiatico
-Ippopotamo pigmeo
-Ippopotamo
-Tapiri
-Sireni
-Foche
-Leoni marini, otarie
-Elefanti marini, trichechi
-Delfini, tursiopi
-Platanistidi asiatici
-Platanistidi sudamericani
-Orca, delfinottero bianco, globicefalo
-
-Specie
-
-Protezione degli animali – O
-
 455.1
+
+6
+12
+12
+4
+6
+10
+
+(n)
+
+Numero
 
 12
 12
@@ -6202,22 +6330,7 @@ Protezione degli animali – O
 
 m2
 
-(n)
-
-6
-12
-12
-4
-6
-10
-
-Superficie
-
-Numero
-
-Requisiti particolari
-1) Bacino con sponda alta e uscita.
-2) Profondità variabile con bassofondo.
+64
 
 2
 2
@@ -6230,6 +6343,8 @@ m
 Profondità
 
 Per gruppi sino a n animali
+
+Superficie
 
 Osservazioni
 a) Il volume del bacino va aumentato proporzionalmente alla superficie.
@@ -6274,28 +6389,43 @@ Per animale in più a)
 
 Requisiti particolari
 
-63
-
 Requisiti particolari
-1) Le dimensioni indicate sono applicabili unicamente ai bacini. È inoltre richiesta un’adeguata parte di terreno. Dimensioni minime per animale: foca 5 m2, leone marino, otaria, tricheco, elefante marino: 10 m2.
+1) Le dimensioni indicate sono applicabili unicamente ai bacini. È inoltre richiesta un’adeguata parte di terreno. Dimensioni minime per animale: foca 5 m2, leone
+marino, otaria, tricheco, elefante marino: 10 m2.
 2) Rendimento dei filtri: l’impianto deve permettere di ricambiare l’intero volume dell’acqua in 4 ore al massimo.
 3) Compresi i bacini accessori di 150 m2 e di 3,5 m di profondità con la possibilità di separare gli animali e con approvvigionamento in acqua indipendente.
 4) Acqua salata.
 5) Compresi i bacini accessori e i bacini per separare gli animali; almeno un bacino di separazione con un approvvigionamento in acqua indipendente.
 
+a)
+
+Osservazione
+
 Protezione degli animali – O
 
-2
+65
 
-Iguane nere (Ctenosaurus acanthura,
-Ctenosaurus similis)
+Tuatare
+Chamaeleo calyptratus
+Iguane verdi (Iguana iguana,
+Iguana delicatissima).
 
-64
+Coccodrillo del Nilo, coccodrillo
+marino, gaviale
+Alligatore del Mississippi, caimano
+nero, altre specie di coccodrilli
+di grossa taglia
+Caimano dagli occhiali, jacaré,
+alligatore della Cina
+Paleosuchi, osteolemo
 
-6
+Testuggini giganti
+Testuggine solcata
+Tartarughe marine
 
-1
-3
+Specie
+
+25 Rettili e anfibi
 
 2
 
@@ -6324,6 +6454,9 @@ Ctenosaurus similis)
 12
 –
 
+Superficie
+m2
+
 (n)
 
 2
@@ -6331,41 +6464,16 @@ Ctenosaurus similis)
 2
 
 Terreno
-Superficie
-m2
 
 Numero
 
 Per gruppi sino a n animali a) b)
 
-Tuatare
-Chamaeleo calyptratus
-Iguane verdi (Iguana iguana,
-Iguana delicatissima).
-Iguane terrestri delle Galapagos
-(Conolophus sp.), iguana rinoceronte
-(Cyclura sp.)
-
-Coccodrillo del Nilo, coccodrillo
-marino, gaviale
-Alligatore del Mississippi, caimano
-nero, altre specie di coccodrilli
-di grossa taglia
-Caimano dagli occhiali, jacaré,
-alligatore della Cina
-Paleosuchi, osteolemo
-
-Testuggini giganti
-Testuggine solcata
-Tartarughe marine
-
-Specie
-
-25 Rettili e anfibi
+Requisiti particolari
+1) Bacino con sponda alta e uscita.
+2) Profondità variabile con bassofondo.
 
 Protezione degli animali – O
-
-–
 
 –
 
@@ -6391,8 +6499,6 @@ Bacino
 –
 
 –
-
-–
 –
 
 1,6
@@ -6408,10 +6514,6 @@ Bacino
 
 Volume
 m3
-
-2
-
-2
 
 2
 
@@ -6432,10 +6534,6 @@ m3
 m
 
 Altezza del parco c)
-
-0,5
-
-4
 
 0,5
 
@@ -6459,9 +6557,6 @@ m2
 Terreno
 
 Per animale in più
-Bacino
-
-–
 
 –
 
@@ -6481,11 +6576,7 @@ Bacino
 Superficie
 m2
 
-3) 7) 8) 9) 16)
-17)
-
-3) 7) 8) 9) 10)
-16) 17)
+Bacino
 
 2) 3) 7) 17)
 
@@ -6508,7 +6599,6 @@ Requisiti particolari
 455.1
 
 2
-
 2
 
 2
@@ -6519,9 +6609,8 @@ Requisiti particolari
 
 2
 
-2
-
-2
+Tegu (Tupinambis sp.)
+Dracena (Dracaena sp.)
 
 Varani giganti (lunghezza complessiva
 superiore a 2 m)
@@ -6536,21 +6625,12 @@ complessiva fino a 2 m)
 Varanus albigularis, Varanus bengalensis, Varanus flavirufus, Varanus
 giganteus, Varanus gouldii
 
-Varanus niloticus (incluso Varanus ornatus)
+66
 
-Varanus olivaceus
+2
 
-Varanus rudicollis
-
-Varanus varius
-
-6
-
-6
-
-6
-
-6
+Iguane nere (Ctenosaurus acanthura,
+Ctenosaurus similis)
 
 6
 
@@ -6563,13 +6643,16 @@ Varanus varius
 3
 3
 
+3
+
+6
+
 Superficie
 m2
 
 (n)
 
-2
-2
+1
 
 Terreno
 
@@ -6577,8 +6660,9 @@ Numero
 
 Per gruppi sino a n animali a) b)
 
-Tegu (Tupinambis sp.)
-Dracena (Dracaena sp.)
+Iguane terrestri delle Galapagos
+(Conolophus sp.), iguana rinoceronte
+(Cyclura sp.)
 
 Specie
 
@@ -6588,22 +6672,16 @@ Protezione degli animali – O
 
 1
 
-1
-
-1
-
 2
 
 1
+
+–
 
 Superficie
 m2
 
 Bacino
-
-0,2
-
-0,2
 
 0,3
 
@@ -6613,16 +6691,10 @@ Bacino
 
 0,2
 
+–
+
 Volume
 m3
-
-1,5
-
-1,5
-
-2
-
-2
 
 1,5
 
@@ -6635,17 +6707,13 @@ m3
 1,5
 1,5
 
+2
+
+2
+
 m
 
 Altezza del parco c)
-
-2
-
-2
-
-2
-
-2
 
 2
 
@@ -6658,16 +6726,16 @@ Altezza del parco c)
 1
 1
 
+0,5
+
+4
+
 Superficie
 m2
 
 Terreno
 
 Per animale in più
-
-0,2
-
-0,2
 
 0,25
 
@@ -6677,21 +6745,12 @@ Per animale in più
 
 0,25
 
+–
+
 Superficie
 m2
 
 Bacino
-
-65
-
-3) 5) 7) 8) 9) 17)
-
-2) 3) 5) 7) 8) 9)
-16) 17)
-3) 5) 7) 9) 17)
-18)
-2) 3) 5) 7) 9) 12)
-16) 17)
 
 3) 5) 7) 8) 9) 16)
 17)
@@ -6707,63 +6766,79 @@ Bacino
 2) 3) 7) 9) 15)
 17)
 
+3) 7) 8) 9) 16)
+17)
+
+3) 7) 8) 9) 10)
+16) 17)
+
 Requisiti particolari
 
 455.1
 
-66
-
-3
+2
 
 2
 
-Varanus yuwonoi
-
-3
-
-3
+2
 
 2
+
+2
+
+2
+
+2
+
+2
+
+Varanus rudicollis
+
+Varanus varius
+
+Varani di media taglia (lunghezza
+complessiva fino a 1,4 m)
+Varanus caerulivirens, Varanus
+cerambonensis, Varanus doreanus,
+Varanus dumerilii
+
+Varanus exanthematicus
+
+Varanus flavescens
+
+Varanus glebopalma
+
+Varanus griseus
 
 Varanus jobiensis, Varanus indicus
 (incluso V. spinulosus), Varanus
 melinus
 
-3
+67
 
 2
 
-2
-
-Varanus griseus
+Varanus olivaceus
 
 3
 
 3
 
-2
-
-Varanus glebopalma
+3
 
 3
 
-2
-
-2
-
-Varanus flavescens
+3
 
 3
 
-Varanus mertensi
-Varanus rosenbergi, Varanus spenceri,
-Varanus yemenensis
+6
 
-2
+6
 
-Varanus exanthematicus
+6
 
-3
+6
 
 Superficie
 m2
@@ -6778,11 +6853,8 @@ Numero
 
 Per gruppi sino a n animali a) b)
 
-Varani di media taglia (lunghezza
-complessiva fino a 1,4 m)
-Varanus caerulivirens, Varanus
-cerambonensis, Varanus doreanus,
-Varanus dumerilii
+Varanus niloticus (incluso Varanus
+ornatus)
 
 Specie
 
@@ -6792,15 +6864,13 @@ Protezione degli animali – O
 
 –
 
-2
-
 1
 
 –
 
 1
 
-–
+1
 
 1
 
@@ -6813,15 +6883,13 @@ Bacino
 
 –
 
-0,4
-
 0,2
 
 –
 
 0,2
 
-–
+0,2
 
 0,2
 
@@ -6834,17 +6902,19 @@ m3
 
 1
 
-1,5
-
-1
-
-1
-
 1
 
 1
 
 1,5
+
+1,5
+
+1,5
+
+2
+
+2
 
 m
 
@@ -6862,11 +6932,13 @@ Altezza del parco c)
 
 1
 
-1
+2
 
-1
+2
 
-1
+2
+
+2
 
 Superficie
 m2
@@ -6881,29 +6953,21 @@ Per animale in più
 
 0,1
 
-0,1
-
 –
 
 0,1
 
-–
+0,2
 
-0,1
+0,2
 
 Superficie
 m2
 
 Bacino
 
-3) 5) 7) 8) 9) 16)
-17)
 2) 3) 5) 7) 9) 17)
 18)
-
-2) 3) 5) 7) 9) 17)
-18)
-2) 3) 5) 7) 9) 17)
 
 2) 3) 5) 7) 9) 17)
 18)
@@ -6916,20 +6980,37 @@ Bacino
 3) 5) 7) 8) 9) 16)
 17)
 
+3) 5) 7) 8) 9) 17)
+
+2) 3) 5) 7) 8) 9)
+16) 17)
+3) 5) 7) 9) 17)
+18)
+2) 3) 5) 7) 9) 12)
+16) 17)
+
 Requisiti particolari
 
 455.1
 
 2
+
+2
+2
+
+2
 2
 
 2
 
 2
 
-2
+Varanus yuwonoi
 
-2
+Varani di piccola taglia con esigenze
+particolari
+Varanus mitchelli
+Varanus semiremex
 
 Elodermi
 Eloderma horridum
@@ -6941,38 +7022,50 @@ Python molurus, Python sebae
 
 Python reticulatus
 
-Eunectes sp.
+68
 
-Epicrates angulifer, Morelia amethistina (sinonimo: Liasis amethistinus),
-Morelia olivacea, Morelia papuana,
-Morelia oenpelliensis
-lunghezza totale
+3
 
-2/3 × 1/3
-
-–
-
-1/4 × 1/4
-
-lunghezza
-totale,
-min. 1 m2
+2
 
 2/3 × 1/2
 
-–
+lunghezza
+totale
+2/3 × 1/2 lunghezza totale
 
-–
+3
+2
 
-–
-–
+1,5
+1,5
 
-0,5
-1
+3
+
+3
 
 Superficie
 m2
 
+(n)
+
+2
+
+Terreno
+
+Numero
+
+Per gruppi sino a n animali a) b)
+
+Varanus mertensi
+Varanus rosenbergi, Varanus spenceri,
+Varanus yemenensis
+
+Specie
+
+Protezione degli animali – O
+
+–
 –
 
 –
@@ -6983,90 +7076,35 @@ m2
 0,1
 0,2
 
+0,2
+
+–
+
+0,4
+
 Volume
 m3
 
 –
 
-Superficie
-del bacino
-× 0,1
-lunghezza
-totale
-
-Bacino
-
-lunghezza
-totale
-
-lunghezza totale
-2/3 × 1/2 lunghezza totale
-
-2/3 × 1/2
-
-3
-2
-
-1,5
-1,5
-
-Superficie
-m2
-
-(n)
-
-2
-2
-
-Terreno
-
-Numero
-
-Per gruppi sino a n animali a) b)
-
-Varani di piccola taglia con esigenze
-particolari
-Varanus mitchelli
-Varanus semiremex
-
-Specie
-
-Protezione degli animali – O
-
-mass. 2,2 m
-
-di base
-
-1/7 superficie
-
-di base
-1/7 superficie
-di base
-
-1/2 lunghezza totale,
-
-1/7 superficie
-
-mass. 2,5 m
-1/2 lunghezza totale,
-mass. 2,2 m
-
-di base
-
-1/7 superficie
-
-0,5
-0,5
+–
+–
 
 0,5
 1
 
+1
+
+–
+
+2
+
 Superficie
 m2
 
-Terreno
+Bacino
 
-Per animale in più
+mass. 2,5 m
 
 2/3 lunghezza totale,
 
@@ -7080,13 +7118,42 @@ mass. 2,2 m
 1,5
 1,2
 
+1,5
+
+1
+
+1
+
 m
 
 Altezza del parco c)
 
-–
+di base
 
-0,2
+1/7 superficie
+
+di base
+
+1/7 superficie
+
+0,5
+0,5
+
+0,5
+1
+
+1
+
+1
+
+1
+
+Superficie
+m2
+
+Terreno
+
+Per animale in più
 
 –
 
@@ -7096,18 +7163,18 @@ Altezza del parco c)
 –
 
 0,1
+0,1
+
+0,1
+
+–
+
 0,1
 
 Superficie
 m2
 
 Bacino
-
-2) 3) 7) 9)
-
-67
-
-2) 3) 7) 10) 16)
 
 2) 3) 7) 10) 16)
 
@@ -7120,159 +7187,66 @@ Bacino
 2) 3) 5) 7) 9) 12)
 17) 18)
 
+3) 5) 7) 8) 9) 16)
+17)
+2) 3) 5) 7) 9) 17)
+18)
+
+2) 3) 5) 7) 9) 17)
+
 Requisiti particolari
 
 455.1
 
 2
 
+2
+
+2
+
+Serpenti velenosi:
+Ophiophagus hannah
+
+Dendroaspis polylepis, Oxyuranus sp.
+
 Dendroaspis angusticeps, Dendroaspis
 jamesoni, Dendroaspis viridis,
 Dispholidus typus, Pseudohaje sp.
 
-2
-
-Altri serpenti velenosi: specie terrestri
-
-68
-
-2
-
-Altri serpenti velenosi: specie
-arboricole
-2/3 × 1/2 lunghezza totale
-2/3 × 1/2 lunghezza totale
-
-1 × 1/2 lunghezza totale
-
-2/3 × 1/2 lunghezza totale
-
-2/3 × 1/3 lunghezza totale
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-1/2 lunghezza totale
-
-2/3 lunghezza totale
-
-1/2 lunghezza totale
-
-1/2 lunghezza totale
-
-1/2 lunghezza totale
-
-1/2 lunghezza totale
-
-lunghezza totale
-
-2/3 × 1/2
-
-1/2 lunghezza totale,
-
-m
-
-–
-–
-
-di base
-1/7 superficie
-di base
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Superficie
-m2
-
-Bacino
-
-1/7 superficie
-
-di base
-
-1/7 superficie
-
-di base
-
-1/7 superficie
-
-di base
-
-1/7 superficie
-
-–
-
-–
-
-Superficie
-m2
-
-Terreno
-
-Per animale in più
-
-ma almeno le dimensioni seguenti: 0,4 m lunghezza, 0,3 m larghezza, 0,3 m altezza
-
-2
-
-Viperidi e crotàlidi di grossa taglia
-(lunghezza totale superiore a 1,2 m)
+69
 
 Altri elàpidi di lunghezza totale
 superiore a 1 m
 
 2
 
-Dendroaspis polylepis, Oxyuranus sp.
+Epicrates angulifer, Morelia amethistina (sinonimo: Liasis amethistinus),
+Morelia olivacea, Morelia papuana,
+Morelia oenpelliensis
 
-–
+2/3 × 1/2 lunghezza totale
 
-Volume
-m3
+2/3 × 1/3 lunghezza totale
 
-Altezza del parco c)
+2/3 × 1/2
 
-mass. 2,2 m
-
-–
-
-Superficie
-m2
-
-Bacino
-
-lunghezza totale
+lunghezza
+totale
 
 2/3 × 2/3
+
+lunghezza
+totale
+
+2/3 × 1/3
+
+lunghezza
+totale
+
+2/3 × 1/2
+
+lunghezza
+totale
 
 Superficie
 m2
@@ -7287,18 +7261,117 @@ Numero
 
 Per gruppi sino a n animali a) b)
 
-Serpenti velenosi:
-Ophiophagus hannah
+Eunectes sp.
 
 Specie
 
 Protezione degli animali – O
 
-2) 8) 13)
+–
 
-7)
+–
 
-13)
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+Superficie del
+bacino
+× 0,1
+lunghezza
+totale
+
+Volume
+m3
+
+–
+
+–
+
+1/4 × 1/4
+
+lunghezza
+totale,
+min. 1 m2
+
+Superficie
+m2
+
+Bacino
+
+1/2 lunghezza totale
+
+1/2 lunghezza totale
+
+1/2 lunghezza totale
+
+mass. 2,2 m
+
+1/2 lunghezza totale,
+
+mass. 2,2 m
+
+1/2 lunghezza totale,
+
+mass. 2,2 m
+
+1/2 lunghezza totale,
+
+m
+
+Altezza del parco c)
+
+di base
+
+1/7 superficie
+
+di base
+
+1/7 superficie
+
+–
+
+–
+
+di base
+
+1/7 superficie
+
+di base
+
+1/7 superficie
+
+Superficie
+m2
+
+Terreno
+
+Per animale in più
+
+–
+
+–
+
+–
+
+–
+
+–
+
+0,2
+
+Superficie
+m2
+
+Bacino
 
 2) 13)
 
@@ -7308,42 +7381,55 @@ Protezione degli animali – O
 
 3) 14) 15)
 
+2) 3) 7) 9)
+
+2) 3) 7) 10) 16)
+
 Requisiti particolari
 
 455.1
 
 –
 
-Superficie
-m2
+–
+–
 
-(n)
+–
 
-1
-
-Terreno
-
-Numero
-
-Per gruppi sino a n animali a) b)
-
-Superficie
-m2
-
-Bacino
-
-1
+–
 
 Volume
 m3
 
-–
+1/2 lunghezza totale
+
+2/3 lunghezza totale
+
+1/2 lunghezza totale
 
 m
 
 Altezza del parco c)
 
+1
+
 –
+
+1
+
+–
+
+–
+
+di base
+1/7 superficie
+di base
+
+1/7 superficie
+
+di base
+
+1/7 superficie
 
 Superficie
 m2
@@ -7354,12 +7440,24 @@ Per animale in più
 
 0,33 m3
 
+–
+
+–
+
+–
+
 Superficie
 m2
 
 Bacino
 
 3) 4)
+
+2) 8) 13)
+
+7)
+
+13)
 
 Requisiti particolari
 
@@ -7370,21 +7468,12 @@ incidente, per l’adattamento o per la riproduzione e l’allevamento.
 Per lunghezza totale si intende la lunghezza media degli animali adulti.
 L’indicazione riguarda l’altezza media dei parchi; in certi punti essi possono essere più alti o più bassi.
 
-69
+70
 
 1) Possibilità supplementare di uscire all’aperto, fintanto che lo consentono le condizioni meteorologiche: tuttavia l’area esterna deve essere riscaldata.
-2) Talune specie devono poter fare il bagno in un bacino o in una piscina riscaldabili di dimensioni sufficienti; questa prescrizione vale anche per i parchi utilizzati per separare gli animali.
+2) Talune specie devono poter fare il bagno in un bacino o in una piscina riscaldabili di dimensioni sufficienti; questa prescrizione vale anche per i parchi utilizzati
+per separare gli animali.
 3) Si deve tener conto della struttura sociale; non si deve escludere la tenuta individuale.
-4) Impianto di filtrazione appropriato. Salamandra gigante: la metà del volume d’acqua deve essere rinnovato ogni ora.
-5) Per tutte le testuggini giganti, i coccodrilli e i varani: se più animali sono custoditi nello stesso parco, quest’ultimo, ove occorra, deve poter essere suddiviso
-oppure devono essere disponibili altri parchi idonei a separare gli animali.
-6) Impianto di condizionamento dell’aria indispensabile (condizionamento con termostato); gli animali devono essere tenuti a una temperatura di 16°C fino a un
-massimo di 20°C; il bacino o il flusso d’acqua devono avere la stessa temperatura; ogni animali deve disporre di una tana nella terra. Nel caso di tenuta di
-animali importati, devono essere osservate le condizioni d’esportazione dello Stato di provenienza.
-7) Tutti i parchi devono offrire agli animali, secondo la specie, possibilità orizzontali e/o verticali per arrampicarsi quali alberi , rami dello stesso spessore
-del corpo degli animali, rami fini oppure pareti di sughero o di roccia.
-8) Possibilità di scavare.
-9) Possibilità di nascondersi.
 
 Requisiti particolari
 
@@ -7397,39 +7486,80 @@ Osservazioni
 
 Salamandra gigante
 
+2
+
+Altri serpenti velenosi: specie terrestri
+
+2/3 × 1/2 lunghezza totale
+2/3 × 1/2 lunghezza totale
+
+–
+
+Superficie
+m2
+
+Bacino
+
+ma almeno le dimensioni seguenti: 0,4 m lunghezza, 0,3 m larghezza, 0,3 m altezza
+
+2
+
+Altri serpenti velenosi: specie
+arboricole
+
+za totale
+
+1 × 1/2 lunghez-
+
+Superficie
+m2
+
+(n)
+
+2
+
+Terreno
+
+Numero
+
+Per gruppi sino a n animali a) b)
+
+Viperidi e crotàlidi di grossa taglia
+(lunghezza totale superiore a 1,2 m)
+
 Specie
 
 Protezione degli animali – O
 
-70
+455.1
 
-10)
-11)
-12)
-13)
-14)
-15)
-16)
-17)
-18)
+71
 
-Costruzione solida del parco (terrario).
-Solidi box che permettono di separare gli animali (casse di trasposto) sono richiesti anche in caso di tenuta individuale.
-Di quando in quando aggiungere sale nel bacino (10 g al litro); abbeveratoi separati, spruzzare regolarmente.
-Nascondigli nei quali sia possibile osservare gli animali, quali buche nel terreno o alberi cavi, cassoni con un’apertura oppure tubi di sughero.
-Cassoni con apertura, manipolabili dall’esterno, devono essere disponibili anche in caso di tenuta individuale.
-Deve essere data la prova che si è in grado di rifornire gli animali con un numero sufficiente di animali da preda.
-Giacigli sopraelevati.
-Una lampada termica deve essere disponibile per ogni animale in modo che ognuno di essi possa esporsi individualmente ai suoi raggi.
-Un impianto di irrorazione o di nebulizzazione è indispensabile.
+4) Impianto di filtrazione appropriato. Salamandra gigante: la metà del volume d’acqua deve essere rinnovato ogni ora.
+5) Per tutte le testuggini giganti, i coccodrilli e i varani: se più animali sono custoditi nello stesso parco, quest’ultimo, ove occorra, deve poter essere suddiviso
+oppure devono essere disponibili altri parchi idonei a separare gli animali.
+6) Impianto di condizionamento dell’aria indispensabile (condizionamento con termostato); gli animali devono essere tenuti a una temperatura di 16°C fino a un
+massimo di 20°C; il bacino o il flusso d’acqua devono avere la stessa temperatura; ogni animali deve disporre di una tana nella terra. Nel caso di tenuta di
+animali importati, devono essere osservate le condizioni d’esportazione dello Stato di provenienza.
+7) Tutti i parchi devono offrire agli animali, secondo la specie, possibilità orizzontali e/o verticali per arrampicarsi quali alberi , rami dello stesso spessore
+del corpo degli animali, rami fini oppure pareti di sughero o di roccia.
+8) Possibilità di scavare.
+9) Possibilità di nascondersi.
+10) Costruzione solida del parco (terrario).
+11) Solidi box che permettono di separare gli animali (casse di trasposto) sono richiesti anche in caso di tenuta individuale.
+12) Di quando in quando aggiungere sale nel bacino (10 g al litro); abbeveratoi separati, spruzzare regolarmente.
+13) Nascondigli nei quali sia possibile osservare gli animali, quali buche nel terreno o alberi cavi, cassoni con un’apertura oppure tubi di sughero.
+14) Cassoni con apertura, manipolabili dall’esterno, devono essere disponibili anche in caso di tenuta individuale.
+15) Deve essere data la prova che si è in grado di rifornire gli animali con un numero sufficiente di animali da preda.
+16) Giacigli sopraelevati.
+17) Una lampada termica deve essere disponibile per ogni animale in modo che ognuno di essi possa esporsi individualmente ai suoi raggi.
+18) Un impianto di irrorazione o di nebulizzazione è indispensabile.
 
 Protezione degli animali – O
 
 455.1
 
-455.1
-
-Protezione degli animali – O
+Protezione della natura e del paesaggio
 
 Allegato 3
 (Art. 5 cpv. 5)
@@ -7544,18 +7674,17 @@ Osservazioni:
 Se trattasi di ratti di stirpi che vivono in armonia, una gabbia di questa dimensione può
 ospitare due animali.
 
-71
+72
 
 455.1
 
-Protezione della natura e del paesaggio
+Protezione degli animali – O
 
-Allegato 4112
+Allegato 4122
 (art. 54 lett. e)
 
 Superfici minime di carico per il trasporto di animali da reddito
-Superficie113 media minima, in m2, necessaria per animale:
-
+Superficie123 media minima, in m2, necessaria per animale:
 Equini
 Puledri
 Equini leggeri
@@ -7596,8 +7725,6 @@ sotto 35 kg
 35-55 kg
 più di 55 kg
 
-112
-
 0,20
 0,30
 0,50
@@ -7605,9 +7732,9 @@ più di 55 kg
 15– 25 kg
 25– 50 kg
 50– 75 kg
-75–100 kg
+75– 90 kg
 90–110 kg
-100–125 kg
+110–125 kg
 125–150 kg
 150-200 kg
 più di 200 kg
@@ -7644,9 +7771,17 @@ d’allevamento
 
 0,50
 
+122
+
 Introdotto dal n. II dell’O del 14 mag. 1997, in vigore dal 1° lug. 1997 (RU 1997 1121).
 Nuovo testo giusta il n. II dell’O del 28 set. 1998, in vigore dal 1° nov. 1998
 (RU 1998 2303).
-113 In funzione della durata del trasporto, dello stato degli animali o delle condizioni meteorologiche, le superfici minime devono, se necessario, essere adeguatamente aumentate.
+123 In funzione della durata del trasporto, dello stato degli animali o delle condizioni meteorologiche, le superfici minime devono, se necessario, essere adeguatamente aumentate.
 
-72
+73
+
+455.1
+
+74
+
+Protezione della natura e del paesaggio
