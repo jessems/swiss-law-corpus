@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d'exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2005-02-24"
-source: "https://www.lexfind.ch/tolv/176404/fr"
+version: "2006-05-04"
+source: "https://www.lexfind.ch/tolv/176406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -48,11 +48,10 @@ pas assimilées à des pièces.
 
 Surface nette minimum des logements :(13)
 Nombre de pièces avec cuisine
-Espaces individuels
 
 2 2,5/3 3,5/4 4,5/5 5,5/6
 
-chambres (m2 )
+Espaces individuels - chambres (m2)
 
 12
 
@@ -80,7 +79,7 @@ chambres (m2 )
 
 Espaces communautaires
 
-(séjour coin à manger cuisine) (m2)
+(séjour - coin à manger - cuisine) (m2)
 Surface nette totale minimum (m2)
 
 25
@@ -139,11 +138,9 @@ m et pour moitié lorsqu'il est situé entre 1,80 m et 2,40 m. Pour les logement
 la surface des halls et dégagements est prise en considération.(13)
 2 La surface moyenne nette par pièce s'obtient en divisant les surfaces nettes des logements d'un immeuble
 par le nombre total des pièces.
-3 La surface moyenne brute par pièce se calcule en divisant la surface totale des étages
+3 La surface moyenne brute par pièce se calcule en divisant la surface totale des étages - mesurée au nu
 
-mesurée au nu
-
-extérieur des façades et à l'axe des mitoyens par le nombre total de pièces. Le calcul fait abstraction des
+extérieur des façades et à l'axe des mitoyens - par le nombre total de pièces. Le calcul fait abstraction des
 locaux commerciaux et s'effectue séparément pour les logements en attique ou en combles.
 4 Par surface locative du logement, on entend l'addition des surfaces des pièces habitables du logement et de
 la cuisine ou du laboratoire, des dégagements, couloirs, réduits et locaux sanitaires; elle est comptée en plein
@@ -401,7 +398,7 @@ Art. 9A(15) Prise en compte de la fortune
 Définition
 
 1 Par fortune, il faut entendre l'ensemble de la fortune imposable au sens des articles 1 et suivants de la loi sur
-l'imposition des personnes physiques (LIPP III) impôt sur la fortune , du 22 septembre 2000, à laquelle
+l'imposition des personnes physiques (LIPP III) - impôt sur la fortune -, du 22 septembre 2000, à laquelle
 s'ajoutent les éléments de fortune situés hors du canton de Genève (fortune déterminante pour le taux
 d'imposition fiscal).
 Période de prise en compte
@@ -655,6 +652,18 @@ etc.
 Art. 21A(15) Limite de fortune
 L'allocation de logement ne peut être accordée lorsque l'un au moins des membres du groupe de personnes
 occupant le logement dispose d'une fortune au sens de l'article 9A.
+Art. 21B(18) Homologation des logements
+1 Le loyer d'un logement situé dans un immeuble construit avant 1951 est agréé lorsqu'il ne dépasse pas le
+
+loyer moyen par pièce pour 90% des logements comportant le même nombre de pièces et construits entre
+1951 et 1955.
+2 Le loyer d'un logement situé dans un immeuble construit entre 1951 et 1976 est agréé lorsqu'il ne dépasse
+
+pas le loyer moyen par pièce pour 90% des logements comportant le même nombre de pièces et construits à
+la même époque.
+3 Le loyer d'un logement situé dans un immeuble construit après 1977 est agréé lorsque le loyer par pièce ne
+dépasse pas le loyer fixé chaque année par le Conseil d'Etat sur la base du loyer maximum admis pour les
+logements subventionnés neufs.
 Art. 22 Champ d'application
 1 L'allocation de logement ne peut pas être accordée aux locataires :
 
@@ -769,6 +778,7 @@ Responsabilité solidaire
 indûment touchées (allocation de logement ou subvention personnalisée) est réservé. Les personnes
 majeures occupant le logement sont solidairement responsables du paiement de la surtaxe ou de la prestation
 indûment touchée.
+
 Résiliation du bail
 
 3 Lorsque le service compétent constate qu'un locataire est en retard de plus de 30 jours pour le paiement de
@@ -782,7 +792,6 @@ circonstances indépendantes de leur volonté, dans une situation telle que le p
 requise aurait pour eux des conséquences particulièrement dures.
 2 La décision de remise peut faire l'objet d'une réclamation écrite auprès du service compétent avec indication
 des motifs et, s'il y a lieu, dépôt des pièces justificatives.
-
 3 La décision sur réclamation du service compétent n'est pas susceptible de recours en application de l'article
 56B de la loi sur l'organisation judiciaire, du 22 novembre 1941.
 
@@ -901,6 +910,7 @@ service compétent. Sa décision n'est pas sujette à recours.
 Art. 34H(17) Résiliation du bail
 Lorsque le service compétent constate que le coopérateur n'exécute pas les obligations lui incombant en vertu
 de la loi ou du présent règlement, il peut requérir la résiliation du bail en application de l'article 31B de la loi.
+
 Art. 34I(17) Clauses obligatoires
 Le contrat de prêt à terme accordé par l'Etat à un candidat-locataire d'une coopérative contient les clauses
 obligatoires suivantes :
@@ -913,7 +923,6 @@ droit, au gré du créancier;
 c) l'élection de domicile ferme, définitive et irrévocable, attributive de for judiciaire, du débiteur
 hypothécaire dans le canton, avec indication d'une adresse;
 d) en cas de prêt accordé à la coopérative pour le coopérateur en application de l'article 39Ede la loi,
-
 doivent au surplus être communiqués les noms des bénéficiaires, le montant des parts sociales et les
 appartements concernés.
 
@@ -978,6 +987,7 @@ f) le débiteur a l'obligation d'assurer les bâtiments compris dans l'affectati
 risques d'incendie (forces de la nature comprises), dégâts d'eau et responsabilité civile du propriétaire
 d'immeuble, auprès d'une entreprise concessionnaire en Suisse, agréée par le créancier, auquel il doit
 être justifié du paiement des primes annuelles sous peine d'exigibilité du capital prêté avec ses intérêts;
+
 les sommes assurées pour ces risques comprennent des indemnités suffisantes pour déblaiement et
 pour chômage des loyers; un certificat de garantie de gage immobilier aux conditions usuelles doit être
 remis au créancier et à l'Etat, par l'entreprise qui assume à leur égard les mêmes obligations;
@@ -1053,6 +1063,7 @@ b) baisse du taux des intérêts des dettes hypothécaires;
 c) transfert de propriété de l'immeuble.
 
 Chapitre VIII Exonération fiscale
+
 Art. 56 Début et fin
 1 L'exonération fiscale de l'impôt immobilier complémentaire et le taux d'imposition réduit débutent en principe
 
@@ -1065,8 +1076,8 @@ immobilier complémentaire et le taux d'imposition réduit sont accordés dans l
 la loi, et en fixe la quotité.
 Art. 58 Taxation
 Lorsqu'il est constaté que les conditions de l'exonération fiscale n'étaient pas réunies ou ne le sont plus et qu'il
-
 y a lieu à taxation, le département des finances(5) applique, à l'égard de toutes les personnes sans exception
+
 ayant bénéficié de l'exonération, la procédure prévue par les articles 319 à 371 de la loi générale sur les
 contributions publiques, du 9 novembre 1887.
 Art. 59(13) Déclarations obligatoires
@@ -1147,7 +1158,6 @@ e) tous documents utiles faisant ressortir l'état des gages existants sur la pa
 charge foncière;
 f) les plans de l'immeuble projeté avec cotes principales des constructions prévues (plans de situation au
 1:500, plans du sous-sol, du rez-de-chaussée et de tous les étages, façades et coupes au 1:100);
-
 g) un descriptif des travaux, avec indication détaillée du volume SIA (selon modèle adopté par le Conseil
 d'Etat);
 h) un plan financier complet, daté et signé, selon modèle adopté par le Conseil d'Etat;
@@ -1180,7 +1190,7 @@ L'accord de principe est strictement personnel et incessible.
 Art. 71 Examen intermédiaire
 L'Etat peut faire examiner par un ou plusieurs agents ou mandataires de son choix, pendant la durée de
 l'accord de principe, le développement des travaux de construction et d'équipement.
-Art. 72 Cautionnement des crédits de construction Naissance
+Art. 72 Cautionnement des crédits de construction - Naissance
 1 Lorsque le cautionnement des crédits de construction est prévu dans l'accord de principe, il prend naissance
 à la signature de la convention de cautionnement.
 2 Cette convention devient de plein droit et sans avertissement caduque, avec effet rétroactif au jour de sa
@@ -1213,6 +1223,7 @@ de la demande.
 
 Art. 76 Pièces annexes
 A la demande doivent être annexés :
+
 a) (13)
 
 b) le permis d'occuper provisoire ou définitif;(13)
@@ -1226,7 +1237,6 @@ aux plans soumis pour la mise en location provisoire;
 g) une copie des accords de consolidation hypothécaires, avec indication du taux d'intérêt hypothécaire
 applicable au moment de la demande définitive;
 h) un rapport d'expert fixant la valeur de gage de l'immeuble;
-
 i) une attestation notariée récente de propriété avec indication de l'état des gages et l'absence de toute
 charge foncière;
 j) une attestation irrévocable de domicile élu, attributif de for judiciaire dans le canton;
@@ -1297,6 +1307,7 @@ Art. 82(9) Emoluments et frais
 dossier, majoré à raison de 0,75‰ du prix de revient global devisé. L'émolument total ne peut toutefois pas
 excéder 25 000 F.
 2 Les modifications des plans techniques et financiers nécessitant une nouvelle étude du service compétent
+
 font l'objet d'un émolument complémentaire de 1 000 F par dossier.
 3 Toute demande de prolongation des prestations de l'Etat, de transfert desdites prestations à un nouveau
 propriétaire ou de modification du financement admis par le Conseil d'Etat, doit être accompagnée du
@@ -1311,7 +1322,6 @@ d'office du service compétent, au sens de l'article 42 de la loi.
 copropriétaires visés à l'article 26, lettre d, de la loi. Un émolument de 200 F est également perçu lors de
 toute demande de fixation du prix de revente maximum autorisé d'un logement soumis au contrôle de l'Etat
 en vertu de l'article 32A, alinéa 5, de la loi et de l'article 5, alinéa 3, de la loi générale sur les zones de
-
 développement, du 29 juin 1957.
 6 Pour toute recherche et fourniture à un ayant droit de documents relatifs à un dossier qui n'est plus soumis
 au contrôle de l'Etat, il est perçu un émolument qui ne peut être inférieur à 100 F, ni supérieur à 500 F.
@@ -1381,6 +1391,7 @@ locataires s'appliquent par trois paliers :
 a) du 1er avril 2001 au 31 mars 2002, la subvention personnalisée équivaut au montant calculé selon le
 règlement en vigueur avant les présentes modifications, duquel sont soustraits 33% de la diminution de
 la subvention personnalisée calculée selon le présent règlement;
+
 b) du 1er avril 2002 au 31 mars 2003, la subvention personnalisée équivaut au montant calculé selon le
 règlement en vigueur avant les présentes modifications, duquel sont soustraits 66% de la diminution de
 la subvention personnalisée calculée selon le présent règlement;
@@ -1468,6 +1479,7 @@ a) Dès la deuxième année de location, à compter de l'entrée en vigueur du b
 locataire peut résilier le bail moyennant un préavis écrit de 3 mois pour une échéance
 trimestrielle du bail.
 b) Lorsque le locataire restitue la chose sans observer le délai ou terme de congé, il doit
+
 aviser le bailleur par écrit en indiquant la date de restitution de la chose et il doit présenter
 au moins un locataire solvable et qui soit disposé à reprendre le bail aux mêmes conditions
 à la date de restitution de la chose indiquée par le locataire. Si le bailleur a des objections
@@ -1483,7 +1495,6 @@ Par le bailleur
 a) en cas de non-paiement du loyer ou des redevances accessoires (chauffage, eau
 chaude, etc.) échues. Dans ce cas le bailleur impartit au locataire un délai de 30 jours en lui
 indiquant qu'à défaut de paiement, il résiliera le bail. Faute de paiement dans le délai ainsi
-
 imparti, le bailleur peut résilier le contrat moyennant un préavis minimum de 30 jours pour
 la fin d'un mois;
 b) lorsque le comportement du locataire ou d'une personne faisant ménage commun avec
@@ -1569,7 +1580,6 @@ domicile du bailleur ou à son compte postal ou bancaire.
 Lorsque le locataire est en retard de plus de dix jours dans le paiement d'une mensualité et qu'il a
 fait l'objet d'une vaine mise en demeure écrite, le bailleur peut exiger que le loyer, acomptes de
 chauffage et de frais accessoires soient acquittés trimestriellement à l'avance, dès le mois
-
 suivant l'échéance du délai fixé dans la mise en demeure. Pour tout rappel justifié, le bailleur est
 autorisé à percevoir du locataire des frais de rappel de 10 F.
 Art. 13 Garantie
@@ -1637,6 +1647,7 @@ montant des acomptes versés.
 Le bailleur, sur demande d'un locataire, lui remettra un exemplaire du compte général et du
 tableau de répartition de l'immeuble. Il doit, d'autre part, permettre au locataire ou à son
 mandataire dûment autorisé d'examiner librement au domicile du bailleur toutes les pièces
+
 originales justificatives des dépenses portées en compte et recevoir verbalement ou par
 écrit les explications utiles.
 Le locataire, ou son mandataire, est habilité à contrôler en tout temps l'état des stocks et
@@ -1710,6 +1721,7 @@ lequel elle a été louée.
 Art. 24 Obligations et frais à la charge du bailleur
 Le bailleur est tenu d'entretenir la chose dans un état approprié à l'usage pour lequel elle a été
 louée, à l'exception des menus travaux de nettoyage ou de réparations indispensables à
+
 l'entretien normal de la chose louée et qui incombent au locataire.
 Le bailleur supporte les frais :
 a) d'établissement du bail et de ses avenants;
@@ -1725,7 +1737,6 @@ contribution d'exploitation des stations d'épuration;
 h) de réparation et de réfection dues à l'usure normale de l'appartement. Si après 10 ans,
 respectivement 15 ans, les papiers peints et les vernis sont usés, leur remplacement ou
 leur réfection est à la charge du bailleur.
-
 Art. 25 Fonctionnement des services généraux
 Le bailleur doit veiller au bon fonctionnement des services généraux (eau, éclairage, ascenseur,
 chauffage, climatisation, réfrigération, etc.) qui existent dans l'immeuble. En cas d'interruption, il
@@ -1793,6 +1804,7 @@ factures.
 Demeurent réservés :
 a) les cas de force majeure revêtant un caractère d'extrême urgence (incendie,
 inondation);
+
 b) les travaux destinés à remédier à un défaut restreignant sans l'entraver
 considérablement l'usage de la chose louée lorsque le bailleur n'a pas supprimé ce défaut
 dans un délai convenable;
@@ -1811,7 +1823,6 @@ Quels que soient les travaux entrepris par le locataire, toutes les installation
 résultent (conduites de gaz, d'eau, d'électricité, tuyaux, fils, plaques de propreté, baguettes
 d'encadrement, papiers peints, sonneries, serrures, etc.) restent acquises à l'immeuble à moins
 que le bailleur ne se soit réservé le droit de réclamer la remise des locaux dans leur état
-
 antérieur.
 Art. 30 Absence du locataire
 En cas d'absence, le locataire prend toutes dispositions utiles pour éviter que se produisent par
@@ -1872,6 +1883,7 @@ f) d'entreposer des objets (motocycles, bicyclettes, poussettes, caisses à fleu
 etc.) dans les cages d'escalier ou en dehors des emplacements réservés à cet effet;
 g) de nourrir les pigeons, mouettes et autres animaux pouvant salir et endommager
 l'immeuble;
+
 h) de jeter quoi que ce soit par les fenêtres ou les balcons, de secouer des tapis, nattes,
 brosses, balais, chiffons, etc., dans les escaliers et paliers, aux fenêtres et hors des
 balcons;
@@ -1887,7 +1899,6 @@ Dans les locaux loués comme habitation, les activités professionnelles même p
 interdites, sauf convention contraire entre le bailleur et le locataire et sous réserve des
 autorisations administratives nécessaires. Le locataire veille alors à ce qu'elles ne portent pas
 préjudice aux autres locataires, au voisinage ou à l'immeuble lui-même.
-
 Art. 38 Animaux
 La détention d'animaux est tolérée à bien plaire, à condition qu'ils ne gênent pas les autres
 locataires et ne nuisent pas à la tranquillité et à la propreté de l'immeuble.
@@ -1943,6 +1954,7 @@ Est également valable toute communication ou notification du bailleur qui attei
 une autre adresse.
 Toute communication ou notification du locataire au bailleur est valablement adressée à ce
 dernier à l'adresse figurant dans le bail.
+
 Art. 50 Timbre
 Chaque partie supporte l'impôt du timbre pour l'exemplaire du bail qu'elle détient.
 Art. 51 Juridiction
@@ -2036,6 +2048,8 @@ Les modifications de loyer fixées par le service compétent doivent être notif
 moyennant préavis minimum de 30 jours.
 Ces modifications de loyer sont applicables dans les conditions et délai fixés ci-dessus, quelle que soit la date de conclusion
 du bail ou de son échéance.
+
+Conditions générales au verso
 
 II.
 5.
@@ -3178,6 +3192,12 @@ n.t. : 22/1c-d, 24/2, chap XIII
 
 24.02.2005
 
+18. n. : 21B
+
+26.04.2006
+
+04.05.2006
+
 RSG
 
 I 4 05.01
@@ -3195,5 +3215,3 @@ Modifications :
 
 (d. : section 4 du chap. II section 5 du chap. II) section 4 du chap. II (20A-20K);
 n.t. : 6/4, 7/4, 9/1-2, 11/3, 24/1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
