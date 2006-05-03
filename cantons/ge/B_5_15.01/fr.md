@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d'application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers"
 lang: "fr"
-version: "2004-10-07"
-source: "https://www.lexfind.ch/tolv/171007/fr"
+version: "2006-05-04"
+source: "https://www.lexfind.ch/tolv/171008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -84,18 +84,20 @@ b) une double annuité et un coulissement dans la nouvelle classe ou dans la cla
 antérieure; (5)
 c) une annuité et un coulissement dans la nouvelle classe lorsque la nouvelle fonction est située une classe au-dessus de la fonction antérieure;
 d) le niveau salarial du titulaire promu ne peut être inférieur aux normes fixées à l'article 3.
-Art. 9 Changement de fonction avec rétrogradation sur demande du titulaire
+Art. 9 Changement de fonction avec rétrogradation (19)
 1 Lorsqu'un titulaire postule une fonction moins bien classée que celle qu'il occupe et que sa demande est acceptée, son nouveau traitement est fixé dans la classe correspondant à sa
 nouvelle fonction.
-2 Les normes prévues lors de la promotion s'appliquent dans ce cas de manière inverse; toutefois, le niveau de rémunération atteint ne subit pas de réduction lorsqu'il est inférieur au
+2 Lorsqu'un titulaire est affecté dans une fonction moins bien classée que celle qu'il occupe pour des motifs relevant de l'article 12, alinéa 3, de la loi générale sur le personnel de
+l'administration et des établissements publics médicaux, du 4 décembre 1997, son nouveau traitement est fixé dans la classe correspondant à sa nouvelle fonction. (19)
+3 Les normes prévues lors de la promotion s'appliquent dans ce cas de manière inverse; toutefois, le niveau de rémunération atteint ne subit pas de réduction lorsqu'il est inférieur au
 montant maximum de la nouvelle classe. Le traitement est, dans ce cas, bloqué jusqu'au moment où, par le jeu des annuités, le niveau salarial fixé dans la nouvelle classe dépasse le
 traitement antérieur. Le titulaire bénéficie alors d'un déblocage de sa rémunération et d'un coulissement dans la classe de sa nouvelle fonction.
-3 En aucun cas, le montant maximum de la classe de la nouvelle fonction ne peut être dépassé.
-4 Les fonctionnaires en poste depuis 20 ans au moins et qui se trouvent dans cette situation pour raison de santé conservent leur traitement de base ancien.
+4 En aucun cas, le montant maximum de la classe de la nouvelle fonction ne peut être dépassé.
+5 Les fonctionnaires en poste depuis 20 ans au moins et qui se trouvent dans cette situation pour raison de santé conservent leur traitement de base ancien.
 Art. 10(13) Suspension d'annuité en cas d'absence prolongée
+
 En cas d'absence de plus de 6 mois par année civile pour cause de congés non payés, l'augmentation ordinaire de traitement est supprimée, sous réserve des règles régissant le congé
 parental.
-
 Art. 11 Dispositions diverses
 Maximum de classe
 
@@ -213,6 +215,7 @@ vigueur
 21.12.1994
 13.03.1995
 30.07.1997
+—
 01.07.1998
 24.02.1999
 07.03.2001
@@ -228,6 +231,7 @@ vigueur
 01.01.1995
 23.03.1995
 01.01.1998
+—
 09.07.1998
 01.07.1999
 01.07.2001
@@ -237,10 +241,12 @@ vigueur
 20.11.2002
 29.10.2003
 27.09.2004
+26.04.2006
 
 28.11.2002
 06.11.2003
 07.10.2004
+04.05.2006
 
 Modifications et commentaires:
 1. n. : 13A-13F, 14/2;
@@ -266,5 +272,6 @@ a. : 2/2, 5/3, 5A/2, 6, tableaux
 16. n. : 16/2
 17. n.t. : 16/2
 18. n.t. : 16/2
+19. n. : (d. : 9/2-4
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+9/3-5) 9/2; n.t. : 9 (note)
