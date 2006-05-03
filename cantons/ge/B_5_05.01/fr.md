@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d'application de la loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/169590/fr"
+version: "2006-05-04"
+source: "https://www.lexfind.ch/tolv/169591/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -382,9 +382,7 @@ devait être mis abusivement à contribution en payant le traitement entier.
 cette période.
 
 Chapitre III Assurances
-Art. 42 Assurance-maladie
-1 L'Etat participe au paiement de la prime de l'assurance-maladie obligatoire versée par le membre du personnel régulier, par l'apprenti et par l'agent spécialisé.
-2 Les autres membres du personnel font l'objet de dispositions particulières.
+Art. 42(7)
 Art. 43 Assurance-accidents
 1 L'Etat pourvoit à l'assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l'assuranceaccidents, du 20 mars 1981.
 2 La prime d'assurance contre les accidents non professionnels est à la charge du membre du personnel.
@@ -396,8 +394,8 @@ Art. 44 Résiliation en temps inopportun
 Les articles 336c et 336d du code des obligations sont applicables par analogie.
 
 Titre VI Dispositions particulières aux fonctionnaires
-
 Chapitre I Conditions et affectation
+
 Art. 45 Conditions
 1 Peut être nommée fonctionnaire, toute personne définie à l'article 5 de la loi et qui remplit les conditions suivantes :
 a) avoir, en règle générale, occupé un emploi au sein de l'administration cantonale durant 3 ans et avoir accompli à satisfaction les tâches qui lui incombaient à ce titre;
@@ -428,7 +426,7 @@ Art. 48 Arrêté de nomination
 a) la fonction occupée par le fonctionnaire;
 b) le taux d'activité;
 c) la classe et le traitement correspondant.
-2 Sous réserve de l'article 11 de la loi, toute modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'un nouvel arrêté du Conseil d'Etat.
+2 Toute modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'un nouvel arrêté du Conseil d'Etat. (8)
 Art. 49 Remise de l'arrêté de nomination
 Chaque fonctionnaire reçoit au moment de sa nomination une copie certifiée conforme de l'arrêté de nomination du Conseil d'Etat .
 
@@ -480,6 +478,7 @@ connaissances professionnelles et sa situation.
 
 Chapitre II Engagement
 Art. 56 Engagement
+
 L'engagement fait l'objet d'une lettre de l'office du personnel ou des services administratifs et financiers du département de l'instruction publique qui mentionne notamment :
 a) la fonction occupée par l'employé;
 b) le taux d'activité;
@@ -533,8 +532,7 @@ exerçant une activité régulière faisant l'objet d'une rétribution mensuelle
 2 Dans ce cas, les articles 41 et 59 s'appliquent.
 
 Chapitre III Assurances
-Art. 65 Assurance-maladie
-L'Etat participe au paiement de la prime d'assurance-maladie obligatoire versée par l'auxiliaire exerçant une activité régulière faisant l'objet d'une rétribution mensuelle.
+Art. 65(7)
 
 Titre IX Dispositions relatives aux apprentis
 Chapitre I Dispositions générales
@@ -557,10 +555,10 @@ Chaque apprenti reçoit, au moment de son engagement, l'original du contrat d'ap
 Chapitre III Organisation
 Art. 70 Cours
 L'apprenti est tenu de suivre, en plus des cours professionnels, les cours organisés à son intention par le maître d'apprentissage.
-
 Art. 71 Organisation
 1 Le plan d'apprentissage est déterminé par l'office du personnel d'entente avec les chefs de service intéressés, selon les directives de l'office pour l'orientation, la formation
 professionnelle et continue.(5)
+
 2 Le plan d'apprentissage est élaboré de telle façon que l'apprenti acquière sa formation dans divers services de l'administration et, le cas échéant, dans une entreprise privée.
 
 Chapitre IV Indemnités
@@ -607,8 +605,7 @@ Art. 80 Principe
 2 Le stagiaire a droit à son indemnité dès le jour où il occupe sa fonction et jusqu'au jour où, pour toute raison, il cesse de l'occuper.
 
 Chapitre IV Assurances
-Art. 81 Assurance-maladie
-L'Etat participe au paiement de la prime d'assurance maladie obligatoire versée par le stagiaire en activité depuis plus d'une année.
+Art. 81(7)
 
 Chapitre V Fin des rapports de service
 Art. 82 Résiliation des rapports de service
@@ -635,11 +632,11 @@ g) si l'engagement est de durée indéterminée, le délai de congé.
 
 Chapitre II Traitement
 Art. 86 Principe
-
 1 Le traitement de l'agent spécialisé est fixé par le Conseil d'Etat, sous réserve des compétences du Grand Conseil à l'occasion du vote du budget.
 2 L'agent spécialisé a droit à son traitement dès le jour où il occupe sa fonction, jusqu'au jour où il cesse de l'occuper.
 Art. 87 Absence pour cause de maladie ou d'accident
 1 Pendant la première année de service, le traitement de l'agent spécialisé est :
+
 a) réduit de moitié, en cas d'absence pour cause de maladie établie par certificat médical, continue ou discontinue, excédant un mois au total sur une période de 6 mois à compter
 du premier jour d'absence;
 b) réduit de moitié après 5 jours ouvrables d'absence au total, non justifiée par certificat médical, sur une période de 6 mois, à compter du premier jour d'absence;
@@ -693,7 +690,7 @@ Intitulé
 
 B 5 05.01
 
-R d’application de la loi générale relative au personnel de l’administration cantonale et des établissements
+R d'application de la loi générale relative au personnel de l'administration cantonale et des établissements
 publics médicaux
 
 Date
@@ -720,9 +717,13 @@ vigueur
 
 23.03.2005
 11.05.2005
+23.11.2005
+26.04.2006
 
 02.04.2005
 01.07.2005
+01.01.2006
+04.05.2006
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -737,5 +738,5 @@ n.t. : 33/1c, 33/n 1°, 34/2a-b, 36;
 a. : 34/2c
 5. n.t. : 68/2, 71/1, 72/1
 6. n.t. : 34/2a
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. a. : 42, 65, 81
+8. n.t. : 48/2
