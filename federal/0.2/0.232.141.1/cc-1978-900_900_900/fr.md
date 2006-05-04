@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/900_900_900"
 title: "Traité de coopération du 19 juin 1970 en matière de brevets (PCT)"
 short: "PCT"
 lang: "fr"
-version: "2004-02-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20040213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20040213-fr-pdf-a.pdf"
+version: "2006-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/900_900_900/20060505/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-900_900_900-20060505-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 29 novembre 19761
 Instrument de ratification déposé par la Suisse le 14 septembre 1977
 Entré en vigueur pour la Suisse le 24 janvier 1978
 
-(Etat le 25 mai 2004)
+(Etat le 6 juin 2006)
 
 Les Etats contractants,
 Désireux de contribuer au développement de la science et de la technologie,
@@ -29,10 +29,12 @@ Désireux de perfectionner la protection légale des inventions,
 Désireux de simplifier et de rendre plus économique l’obtention de la protection des
 inventions lorsqu’elle est désirée dans plusieurs pays,
 Désireux de faciliter et de hâter l’accès de tous aux informations techniques contenues dans les documents qui décrivent les inventions nouvelles,
-Désireux de stimuler et d’accélérer le progrès économique des pays en voie de développement en adoptant des mesures de nature à accroître l’efficacité de leurs systèmes légaux de protection des inventions, qu’ils soient nationaux ou régionaux, en
-leur permettant d’avoir facilement accès aux informations relatives à l’obtention de
-solutions techniques adaptées à leurs besoins spécifiques et en leur facilitant l’accès
-au volume toujours croissant de la technologie moderne,
+Désireux de stimuler et d’accélérer le progrès économique des pays en voie de
+développement en adoptant des mesures de nature à accroître l’efficacité de leurs
+systèmes légaux de protection des inventions, qu’ils soient nationaux ou régionaux,
+en leur permettant d’avoir facilement accès aux informations relatives à l’obtention
+de solutions techniques adaptées à leurs besoins spécifiques et en leur facilitant
+l’accès au volume toujours croissant de la technologie moderne,
 Convaincus que la coopération internationale facilitera grandement la réalisation de
 ces buts,
 Ont conclu le présent traité:
@@ -43,14 +45,14 @@ Art. 1
 Etablissement d’une union
 
 1) Les Etats parties au présent traité (ci-après dénommés «Etats contractants») sont
-constitués à l’état d’union pour la coopération dans le domaine du dépôt, de la recherche et de l’examen des demandes de protection des inventions, ainsi que pour la
-prestation de services techniques spéciaux. Cette union est dénommée Union internationale de coopération en matière de brevets.
-2) Aucune disposition du présent traité ne peut être interprétée comme restreignant
-les droits prévus par la Convention de Paris pour la protection de la propriété indus-
+constitués à l’état d’union pour la coopération dans le domaine du dépôt, de la
+recherche et de l’examen des demandes de protection des inventions, ainsi que pour
+la prestation de services techniques spéciaux. Cette union est dénommée Union
+internationale de coopération en matière de brevets.
 
 RO 1978 900; FF 1976 II 1
 1
-Art. 1er ch. 2 de l’AF du 29 nov. 1976 (RO 1977 1709)
+Art. 1 ch. 2 de l’AF du 29 nov. 1976 (RO 1977 1709)
 
 1
 
@@ -58,7 +60,8 @@ Art. 1er ch. 2 de l’AF du 29 nov. 1976 (RO 1977 1709)
 
 Propriété industrielle
 
-trielle2 en faveur des nationaux des pays parties à cette convention ou des personnes
+2) Aucune disposition du présent traité ne peut être interprétée comme restreignant
+les droits prévus par la Convention de Paris pour la protection de la propriété industrielle2 en faveur des nationaux des pays parties à cette convention ou des personnes
 domiciliées dans ces pays.
 Art. 2
 
@@ -79,8 +82,10 @@ d’invention, aux certificats d’auteur d’invention, aux certificats d’uti
 modèles d’utilité, aux brevets ou certificats d’addition, aux certificats
 d’auteur d’invention additionnels et aux certificats d’utilité additionnels;
 
-iii) on entend par «brevet national» un brevet délivré par une administration nationale;
-iv) on entend par «brevet régional» un brevet délivré, par une administration nationale ou intergouvernementale habilitée à délivrer des brevets ayant effet
+iii) on entend par «brevet national» un brevet délivré par une administration
+nationale;
+iv) on entend par «brevet régional» un brevet délivré, par une administration
+nationale ou intergouvernementale habilitée à délivrer des brevets ayant effet
 dans plus d’un Etat;
 v)
 
@@ -94,39 +99,40 @@ viii) toute référence à une «demande» s’entend comme une référence aux 
 ix) toute référence à un «brevet» s’entend comme une référence aux brevets nationaux et régionaux;
 x)
 
-toute référence à la «législation nationale» s’entend comme une référence à
-la législation nationale d’un Etat contractant ou, lorsqu’il s’agit d’une demande régionale ou d’un brevet régional, au traité qui prévoit le dépôt de
-demandes régionales ou la délivrance de brevets régionaux;
-
-xi) on entend par «date de priorité», aux fins du calcul des délais:
-a) lorsque la demande internationale comporte une revendication de priorité selon l’article 8, la date du dépôt de la demande dont la priorité est
-ainsi revendiquée;
-
 2
 3
 
 2
+
+toute référence à la «législation nationale» s’entend comme une référence à
+la législation nationale d’un Etat contractant ou, lorsqu’il s’agit d’une
+demande régionale ou d’un brevet régional, au traité qui prévoit le dépôt de
+demandes régionales ou la délivrance de brevets régionaux;
 
 RS 0.232.01/.04
 RS 0.232.141.11
 
 Coopération en matière de brevets – Traité
 
-b)
-c)
-
 0.232.141.1
 
-lorsque la demande internationale comporte plusieurs revendications de
-priorité selon l’article 8, la date du dépôt de la demande la plus ancienne dont la priorité est ainsi revendiquée;
-lorsque la demande internationale ne comporte aucune revendication de
-priorité selon l’article 8, la date du dépôt international de cette demande;
-
+xi) on entend par «date de priorité», aux fins du calcul des délais:
+a) lorsque la demande internationale comporte une revendication de priorité selon l’art. 8, la date du dépôt de la demande dont la priorité est ainsi revendiquée;
+b) lorsque la demande internationale comporte plusieurs revendications de
+priorité selon l’art. 8, la date du dépôt de la demande la plus ancienne
+dont la priorité est ainsi revendiquée;
+c) lorsque la demande internationale ne comporte aucune revendication de
+priorité selon l’art. 8, la date du dépôt international de cette demande;
 xii) on entend par «office national» l’administration gouvernementale d’un Etat
-contractant chargée de délivrer des brevets; toute référence à un «office national» s’entend également comme une référence à toute administration intergouvernementale chargée par plusieurs Etats de délivrer des brevets régionaux, à condition que l’un de ces Etats au moins soit un Etat contractant
+contractant chargée de délivrer des brevets; toute référence à un «office
+national» s’entend également comme une référence à toute administration
+intergouvernementale chargée par plusieurs Etats de délivrer des brevets
+régionaux, à condition que l’un de ces Etats au moins soit un Etat contractant
 et que ces Etats aient autorisé ladite administration à assumer les obligations
-et à exercer les pouvoirs que le présent traité et le règlement d’exécution attribuent aux offices nationaux;
-xiii) on entend par «office désigné» l’office national de l’Etat désigné par le déposant conformément au chapitre I du présent traité, ainsi que tout office
+et à exercer les pouvoirs que le présent traité et le règlement d’exécution
+attribuent aux offices nationaux;
+xiii) on entend par «office désigné» l’office national de l’Etat désigné par le
+déposant conformément au chapitre I du présent traité, ainsi que tout office
 agissant pour cet Etat;
 xiv) on entend par «office élu» l’office national de l’Etat élu par le déposant
 conformément au chapitre II du présent traité, ainsi que tout office agissant
@@ -141,6 +147,12 @@ protection de la propriété intellectuelle (BIRPI);
 xx) on entend par «Directeur général» le Directeur général de l’Organisation et,
 tant que les BIRPI existeront, le Directeur des BIRPI.
 
+3
+
+0.232.141.1
+
+Propriété industrielle
+
 Chapitre I
 Demande internationale et recherche internationale
 Art. 3
@@ -149,13 +161,6 @@ Demande internationale
 
 1) Les demandes de protection des inventions dans tout Etat contractant peuvent
 être déposées en tant que demandes internationales au sens du présent traité.
-
-3
-
-0.232.141.1
-
-Propriété industrielle
-
 2) Une demande internationale doit comporter, conformément au présent traité et au
 règlement d’exécution4, une requête, une description, une ou plusieurs revendications, un ou plusieurs dessins (lorsqu’ils sont requis) et un abrégé.
 3) L’abrégé sert exclusivement à des fins d’information technique; il ne peut être
@@ -192,25 +197,20 @@ des Etats parties audit traité, la désignation de l’un de ces Etats et
 l’indication du désir d’obtenir un brevet régional doivent être assimilées à
 une désignation de tous ces Etats; si, selon la législation nationale de l’Etat
 désigné, la désignation de cet Etat a les effets d’une demande régionale, cette
-désignation doit être assimilée à l’indication du désir d’obtenir un brevet régional;
+désignation doit être assimilée à l’indication du désir d’obtenir un brevet
+régional;
 
 iii) le nom et les autres renseignements prescrits relatifs au déposant et au mandataire (le cas échéant);
 iv) le titre de l’invention;
 v)
 
+4
+
+4
+
 le nom de l’inventeur et les autres renseignements prescrits le concernant
 dans le cas où la législation d’au moins l’un des Etats désignés exige que ces
 indications soient fournies dès le dépôt d’une demande nationale; dans les
-autres cas, lesdites indications peuvent figurer soit dans la requête, soit dans
-des notices distinctes adressées à chaque office désigné dont la législation
-nationale exige ces indications mais permet qu’elles ne soient données
-qu’après le dépôt de la demande nationale.
-
-2) Toute désignation est soumise au paiement, dans le délai prescrit, des taxes prescrites.
-
-4
-
-4
 
 RS 0.232.141.11
 
@@ -218,10 +218,14 @@ Coopération en matière de brevets – Traité
 
 0.232.141.1
 
-3) Si le déposant ne demande pas d’autres titres de protection visés à l’article 43, la
+autres cas, lesdites indications peuvent figurer soit dans la requête, soit dans
+des notices distinctes adressées à chaque office désigné dont la législation
+nationale exige ces indications mais permet qu’elles ne soient données
+qu’après le dépôt de la demande nationale.
+2) Toute désignation est soumise au paiement, dans le délai prescrit, des taxes prescrites.
+3) Si le déposant ne demande pas d’autres titres de protection visés à l’art. 43, la
 désignation signifie que la protection demandée consiste en la délivrance d’un brevet
-par ou pour l’Etat désigné. Aux fins du présent alinéa, l’article 2.ii) ne s’applique
-pas.
+par ou pour l’Etat désigné. Aux fins du présent alinéa, l’art. 2.ii) ne s’applique pas.
 4) L’absence, dans la requête, du nom de l’inventeur et des autres renseignements
 concernant l’inventeur n’entraîne aucune conséquence dans les Etats désignés dont
 la législation nationale exige ces indications mais permet qu’elles ne soient données
@@ -236,13 +240,14 @@ Art. 6
 
 Revendications
 
-La ou les revendications doivent définir l’objet de la protection demandée. Les revendications doivent être claires et concises. Elles doivent se fonder entièrement sur
-la description.
+La ou les revendications doivent définir l’objet de la protection demandée. Les
+revendications doivent être claires et concises. Elles doivent se fonder entièrement
+sur la description.
 Art. 7
 
 Dessins
 
-1) Sous réserve de l’alinéa 2)ii), des dessins doivent être fournis lorsqu’ils sont nécessaires à l’intelligence de l’invention.
+1) Sous réserve de l’al. 2)ii), des dessins doivent être fournis lorsqu’ils sont nécessaires à l’intelligence de l’invention.
 2) Si l’invention est d’une nature telle qu’elle peut être illustrée par des dessins,
 même s’ils ne sont pas nécessaires à son intelligence:
 i)
@@ -255,39 +260,35 @@ ii)
 tout office désigné peut exiger que le déposant lui fournisse de tels dessins
 dans le délai prescrit.
 
+5
+
+0.232.141.1
 Art. 8
+
+Propriété industrielle
 
 Revendication de priorité
 
 1) La demande internationale peut comporter une déclaration, conforme aux prescriptions du règlement d’exécution5, revendiquant la priorité d’une ou de plusieurs
-demandes antérieures déposées dans ou pour tout pays partie à la Convention de Paris pour la protection de la propriété industrielle6.
+demandes antérieures déposées dans ou pour tout pays partie à la Convention de
+Paris pour la protection de la propriété industrielle6.
 2) a)
 
-5
-6
-7
+Sous réserve du sous-alinéa b), les conditions et les effets de toute revendication de priorité présentée conformément à l’al. 1) sont ceux que prévoit
+l’art. 4 de l’Acte de Stockholm de la Convention de Paris pour la protection
+de la propriété industrielle7.
 
-Sous réserve du sous-alinéa b), les conditions et les effets de toute revendication de priorité présentée conformément à l’alinéa 1) sont ceux que prévoit
-l’article 4 de l’Acte de Stockholm de la Convention de Paris pour la protection de la propriété industrielle7.
-
-RS 0.232.141.11
-RS 0.232.01/.04
-RS 0.232.04
-
-5
-
-0.232.141.1
 b)
 
-Art. 9
-
-Propriété industrielle
-
-La demande internationale qui revendique la priorité d’une ou plusieurs demandes antérieures déposées dans ou pour un Etat contractant peut désigner
-cet Etat. Si la demande internationale revendique la priorité d’une ou de plusieurs demandes nationales déposées dans ou pour un Etat désigné ou la
+La demande internationale qui revendique la priorité d’une ou plusieurs
+demandes antérieures déposées dans ou pour un Etat contractant peut désigner cet Etat. Si la demande internationale revendique la priorité d’une ou de
+plusieurs demandes nationales déposées dans ou pour un Etat désigné ou la
 priorité d’une demande internationale qui avait désigné un seul Etat, les
 conditions et les effets produits par la revendication de priorité dans cet Etat
 sont ceux que prévoit la législation nationale de ce dernier.
+
+Art. 9
+
 Déposant
 
 1) Toute personne domiciliée dans un Etat contractant et tout national d’un tel Etat
@@ -309,7 +310,29 @@ Art. 11
 
 Date du dépôt et effets de la demande internationale
 
-1) L’office récepteur accorde, en tant que date du dépôt international, la date de réception de la demande internationale pour autant qu’il constate, lors de cette réception, que:
+1) L’office récepteur accorde, en tant que date du dépôt international, la date de
+réception de la demande internationale pour autant qu’il constate, lors de cette réception, que:
+
+5
+6
+7
+8
+9
+10
+
+6
+
+RS 0.232.141.11
+RS 0.232.01/.04
+RS 0.232.04
+RS 0.232.01/.04
+RS 0.232.141.11
+RS 0.232.141.11
+
+Coopération en matière de brevets – Traité
+
+0.232.141.1
+
 i)
 
 le déposant n’est pas dépourvu manifestement, pour des raisons de domicile
@@ -321,47 +344,29 @@ ii)
 la demande internationale est rédigée dans la langue prescrite;
 
 iii) la demande internationale comporte au moins les éléments suivants:
-a) une indication selon laquelle elle a été déposée à titre de demande internationale;
+a) une indication selon laquelle elle a été déposée à titre de demande
+internationale;
 b) la désignation d’un Etat contractant au moins;
 c) le nom du déposant, indiqué de la manière prescrite;
 d) une partie qui, à première vue, semble constituer une description;
-
-8
-9
-10
-
-6
-
-RS 0.232.01/.04
-RS 0.232.141.11
-RS 0.232.141.11
-
-Coopération en matière de brevets – Traité
-
-e)
-
-0.232.141.1
-
-une partie qui, à première vue, semble constituer une ou des revendications.
-
+e) une partie qui, à première vue, semble constituer une ou des revendications.
 2) a)
 
 Si l’office récepteur constate que la demande internationale ne remplit pas,
-lors de sa réception, les conditions énumérées à l’alinéa 1), il invite le déposant, conformément au règlement d’exécution11, à faire la correction nécessaire.
+lors de sa réception, les conditions énumérées à l’al. 1), il invite le déposant,
+conformément au règlement d’exécution11, à faire la correction nécessaire.
 
 b)
 
 Si le déposant donne suite à cette invitation, conformément au règlement
 d’exécution, l’office récepteur accorde, en tant que date du dépôt international, la date de réception de la correction exigée.
 
-3) Sous réserve de l’article 64.4), toute demande internationale remplissant les
-conditions énumérées aux points i) à iii) de l’alinéa 1) et à laquelle une date de dépôt
-international a été accordée a, dès la date du dépôt international, les effets d’un dépôt
+3) Sous réserve de l’art. 64.4), toute demande internationale remplissant les conditions énumérées aux points i) à iii) de l’al. 1) et à laquelle une date de dépôt international a été accordée a, dès la date du dépôt international, les effets d’un dépôt
 national régulier dans chaque Etat désigné; cette date est considérée comme date de
 dépôt effectif dans chaque Etat désigné.
 4) Toute demande internationale remplissant les conditions énumérées aux points i)
-à iii) de l’alinéa 1) est considérée comme ayant la valeur d’un dépôt national régulier
-au sens de la Convention de Paris pour la protection de la propriété industrielle12.
+à iii) de l’al. 1) est considérée comme ayant la valeur d’un dépôt national régulier au
+sens de la Convention de Paris pour la protection de la propriété industrielle12.
 Art. 12
 
 Transmission de la demande internationale au Bureau international
@@ -372,23 +377,13 @@ et à l’administration chargée de la recherche internationale
 au Bureau international et un autre exemplaire («copie de recherche») est transmis à
 l’administration compétente chargée de la recherche internationale visée à l’article
 16, conformément au règlement d’exécution13.
-2) L’exemplaire original est considéré comme l’exemplaire authentique de la demande internationale.
+2) L’exemplaire original est considéré comme l’exemplaire authentique de la
+demande internationale.
 3) La demande internationale est considérée comme retirée si le Bureau international ne reçoit pas l’exemplaire original dans le délai prescrit.
-Art. 13
-
-Possibilité pour les offices désignés de recevoir copie de la demande
-internationale
-
-1) Tout office désigné peut demander au Bureau international une copie de la demande internationale avant la communication prévue à l’article 20; le Bureau international lui remet cette copie dès que possible après l’expiration d’un délai d’une
-année à compter de la date de priorité.
-2) a)
 
 11
 12
 13
-
-Le déposant peut, en tout temps, remettre à tout office désigné une copie de
-sa demande internationale.
 
 RS 0.232.141.11
 RS 0.232.01/.04
@@ -397,8 +392,20 @@ RS 0.232.141.11
 7
 
 0.232.141.1
+Art. 13
 
 Propriété industrielle
+
+Possibilité pour les offices désignés de recevoir copie de la demande
+internationale
+
+1) Tout office désigné peut demander au Bureau international une copie de la
+demande internationale avant la communication prévue à l’art. 20; le Bureau international lui remet cette copie dès que possible après l’expiration d’un délai d’une
+année à compter de la date de priorité.
+2) a)
+
+Le déposant peut, en tout temps, remettre à tout office désigné une copie de
+sa demande internationale.
 
 b)
 
@@ -408,7 +415,7 @@ international remet dès que possible cette copie audit office.
 c)
 
 Tout office national peut notifier au Bureau international qu’il ne désire pas
-recevoir les copies visées au sous-alinéa b); dans ce cas, ledit sousalinéa ne
+recevoir les copies visées au sous-alinéa b); dans ce cas, ledit sous-alinéa ne
 s’applique pas pour cet office.
 
 Art. 14
@@ -427,33 +434,25 @@ v) remplit, dans la mesure prévue par le règlement d’exécution, les conditi
 b)
 
 Si l’office récepteur constate que l’une de ces prescriptions n’est pas observée, il invite le déposant à corriger la demande internationale dans le délai
-prescrit; à défaut, cette demande est considérée comme retirée et l’office récepteur le déclare.
+prescrit; à défaut, cette demande est considérée comme retirée et l’office
+récepteur le déclare.
 
 2) Si la demande internationale se réfère à des dessins bien que ceux-ci ne soient
 pas inclus dans la demande, l’office récepteur le notifie au déposant, qui peut remettre ces dessins dans le délai prescrit; la date du dépôt international est alors la date de
 réception desdits dessins par l’office récepteur. Sinon, toute référence à de tels dessins est considérée comme inexistante.
 3) a)
 
-Si l’office récepteur constate que les taxes prescrites par l’article 3.4) iv)
-n’ont pas été payées dans le délai prescrit ou que la taxe prescrite par
-l’article 4.2) n’a été payée pour aucun des Etats désignés, la demande internationale est considérée comme retirée et l’office récepteur le déclare.
+Si l’office récepteur constate que les taxes prescrites par l’art. 3.4) iv) n’ont
+pas été payées dans le délai prescrit ou que la taxe prescrite par l’art. 4.2) n’a
+été payée pour aucun des Etats désignés, la demande internationale est
+considérée comme retirée et l’office récepteur le déclare.
 
 b)
 
-Si l’office récepteur constate que la taxe prescrite par l’article 4.2) a été
-payée dans le délai prescrit pour un ou plusieurs Etats désignés (mais non
-pour tous ces Etats), la désignation de ceux desdits Etats pour lesquels la
-taxe n’a pas été payée dans le délai prescrit est considérée comme retirée et
-l’office récepteur le déclare.
+Si l’office récepteur constate que la taxe prescrite par l’art. 4.2) a été payée
+dans le délai prescrit pour un ou plusieurs Etats désignés (mais non pour tous
+ces Etats), la désignation de ceux desdits Etats pour lesquels la taxe n’a pas
 
-4) Si, après qu’il a accordé à la demande internationale une date de dépôt international, l’office récepteur constate, dans le délai prescrit, que l’une quelconque des
-conditions énumérées aux points i) à iii) de l’article 11.1) n’était pas remplie à cette
-date, cette demande est considérée comme retirée et l’office récepteur le déclare.
-Art. 15
-
-Recherche internationale
-
-1) Chaque demande internationale fait l’objet d’une recherche internationale.
 14
 
 8
@@ -464,17 +463,27 @@ Coopération en matière de brevets – Traité
 
 0.232.141.1
 
+été payée dans le délai prescrit est considérée comme retirée et l’office
+récepteur le déclare.
+4) Si, après qu’il a accordé à la demande internationale une date de dépôt international, l’office récepteur constate, dans le délai prescrit, que l’une quelconque des
+conditions énumérées aux points i) à iii) de l’art. 11.1) n’était pas remplie à cette
+date, cette demande est considérée comme retirée et l’office récepteur le déclare.
+Art. 15
+
+Recherche internationale
+
+1) Chaque demande internationale fait l’objet d’une recherche internationale.
 2) La recherche internationale a pour objet de découvrir l’état de la technique pertinent.
 3) La recherche internationale s’effectue sur la base des revendications, compte tenu
 de la description et des dessins (le cas échéant).
-4) L’administration chargée de la recherche internationale visée à l’article 16
-s’efforce de découvrir l’état de la technique pertinent dans toute la mesure où ses
-moyens le lui permettent et doit, en tout cas, consulter la documentation spécifiée
-par le règlement d’exécution15.
+4) L’administration chargée de la recherche internationale visée à l’art. 16 s’efforce
+de découvrir l’état de la technique pertinent dans toute la mesure où ses moyens le
+lui permettent et doit, en tout cas, consulter la documentation spécifiée par le règlement d’exécution15.
 5) a)
 
 Le titulaire d’une demande nationale déposée auprès de l’office national
-d’un Etat contractant ou de l’office agissant pour un tel Etat peut, si la législation nationale de cet Etat le permet, et aux conditions prévues par cette législation, demander qu’une recherche semblable à une recherche internationale («recherche de type international») soit effectuée sur cette demande.
+d’un Etat contractant ou de l’office agissant pour un tel Etat peut, si la législation nationale de cet Etat le permet, et aux conditions prévues par cette
+législation, demander qu’une recherche semblable à une recherche internationale («recherche de type international») soit effectuée sur cette demande.
 
 b)
 
@@ -484,8 +493,9 @@ peut, si la législation nationale de cet Etat le permet, soumettre à une reche
 c)
 
 La recherche de type international est effectuée par l’administration chargée
-de la recherche internationale, visée à l’article 16, qui serait compétente pour
-procéder à la recherche internationale si la demande nationale était une demande internationale déposée auprès de l’office visé aux sous-alinéas a) et
+de la recherche internationale, visée à l’art. 16, qui serait compétente pour
+procéder à la recherche internationale si la demande nationale était une
+demande internationale déposée auprès de l’office visé aux sous-alinéas a) et
 b). Si la demande nationale est rédigée dans une langue dans laquelle
 l’administration chargée de la recherche internationale estime n’être pas à
 même de traiter la demande, la recherche de type international est effectuée
@@ -500,14 +510,7 @@ Art. 16
 Administration chargée de la recherche internationale
 
 1) La recherche internationale est effectuée par une administration chargée de la
-recherche internationale; celle-ci peut être soit un office national, soit une organisation intergouvernementale, telle que l’Institut international des brevets, dont les attributions comportent l’établissement de rapports de recherche documentaire sur
-l’état de la technique relatif à des inventions objet de demandes de brevets.
-2) Si, en attendant l’institution d’une seule administration chargée de la recherche
-internationale, il existe plusieurs administrations chargées de la recherche internationale, chaque office récepteur spécifie, conformément aux dispositions de l’accord
-applicable mentionné à l’alinéa 3)b), celle ou celles de ces administrations qui seront
-compétentes pour procéder à la recherche pour les demandes internationales déposées auprès de cet office.
-
-15
+recherche internationale; celle-ci peut être soit un office national, soit une organisa15
 
 RS 0.232.141.11
 
@@ -517,6 +520,13 @@ RS 0.232.141.11
 
 Propriété industrielle
 
+tion intergouvernementale, telle que l’Institut international des brevets, dont les
+attributions comportent l’établissement de rapports de recherche documentaire sur
+l’état de la technique relatif à des inventions objet de demandes de brevets.
+2) Si, en attendant l’institution d’une seule administration chargée de la recherche
+internationale, il existe plusieurs administrations chargées de la recherche internationale, chaque office récepteur spécifie, conformément aux dispositions de l’accord
+applicable mentionné à l’al. 3)b), celle ou celles de ces administrations qui seront
+compétentes pour procéder à la recherche pour les demandes internationales déposées auprès de cet office.
 3) a)
 
 Les administrations chargées de la recherche internationale sont nommées
@@ -525,9 +535,11 @@ nommés en qualité d’administration chargée de la recherche internationale.
 
 b)
 
-La nomination dépend du consentement de l’office national ou de
-l’organisation intergouvernementale en cause et de la conclusion d’un accord, qui doit être approuvé par l’Assemblée, entre cet office ou cette organisation et le Bureau international. Cet accord spécifie les droits et obligations des parties et contient en particulier l’engagement formel dudit office
-ou de ladite organisation d’appliquer et d’observer toutes les règles communes de la recherche internationale.
+La nomination dépend du consentement de l’office national ou de l’organisation intergouvernementale en cause et de la conclusion d’un accord, qui
+doit être approuvé par l’Assemblée, entre cet office ou cette organisation et
+le Bureau international. Cet accord spécifie les droits et obligations des parties et contient en particulier l’engagement formel dudit office ou de ladite
+organisation d’appliquer et d’observer toutes les règles communes de la
+recherche internationale.
 
 c)
 
@@ -545,7 +557,7 @@ Avant de prendre une décision quant à la nomination d’un office national ou
 d’une organisation intergouvernementale ou quant à la prolongation d’une
 telle nomination, de même qu’avant de laisser une telle nomination prendre
 fin, l’Assemblée entend l’office ou l’organisation en cause et prend l’avis du
-Comité de coopération technique visé à l’article 56, une fois ce Comité établi.
+Comité de coopération technique visé à l’art. 56, une fois ce Comité établi.
 
 Art. 17
 
@@ -553,9 +565,23 @@ Procédure au sein de l’administration chargée
 de la recherche internationale
 
 1) La procédure au sein de l’administration chargée de la recherche internationale
-est déterminée par le présent traité, le règlement d’exécution17 et l’accord que le Bureau international conclut, conformément au présent traité et au règlement
+est déterminée par le présent traité, le règlement d’exécution17 et l’accord que le
+Bureau international conclut, conformément au présent traité et au règlement
 d’exécution, avec cette administration.
+
+16
+17
+
+10
+
+RS 0.232.141.11
+RS 0.232.141.11
+
+Coopération en matière de brevets – Traité
+
 2) a)
+
+0.232.141.1
 
 Si l’administration chargée de la recherche internationale estime:
 i) que la demande internationale concerne un objet à l’égard duquel elle
@@ -566,33 +592,22 @@ elle le déclare et notifie au déposant et au Bureau international qu’un rapp
 de recherche internationale ne sera pas établi.
 
 b)
-16
-17
-
-10
 
 Si l’une des situations mentionnées au sous-alinéa a) n’existe qu’en relation
-avec certaines revendications, le rapport de recherche internationale l’in-
+avec certaines revendications, le rapport de recherche internationale l’indique pour ces revendications et il est établi, pour les autres revendications,
+conformément à l’art. 18.
 
-RS 0.232.141.11
-RS 0.232.141.11
-
-Coopération en matière de brevets – Traité
-
-0.232.141.1
-
-dique pour ces revendications et il est établi, pour les autres revendications,
-conformément à l’article 18.
 3) a)
 
-Si l’administration chargée de la recherche internationale estime que la demande internationale ne satisfait pas à l’exigence d’unité de l’invention telle
-qu’elle est définie dans le règlement d’exécution, elle invite le déposant à
-payer des taxes additionnelles. L’administration chargée de la recherche internationale établit le rapport de recherche internationale sur les parties de la
-demande internationale qui ont trait à l’invention mentionnée en premier lieu
-dans les revendications («invention principale») et, si les taxes additionnelles
-requises ont été payées dans le délai prescrit, sur les parties de la demande
-internationale qui ont trait aux inventions pour lesquelles lesdites taxes ont
-été payées.
+Si l’administration chargée de la recherche internationale estime que la
+demande internationale ne satisfait pas à l’exigence d’unité de l’invention
+telle qu’elle est définie dans le règlement d’exécution, elle invite le déposant
+à payer des taxes additionnelles. L’administration chargée de la recherche
+internationale établit le rapport de recherche internationale sur les parties de
+la demande internationale qui ont trait à l’invention mentionnée en premier
+lieu dans les revendications («invention principale») et, si les taxes additionnelles requises ont été payées dans le délai prescrit, sur les parties de la
+demande internationale qui ont trait aux inventions pour lesquelles lesdites
+taxes ont été payées.
 
 b)
 
@@ -600,9 +615,10 @@ La législation nationale de tout Etat désigné peut prévoir, que lorsque
 l’office nationale de cet Etat estime justifiée l’invitation, mentionnée au
 sous-alinéa a), de l’administration chargée de la recherche internationale et
 lorsque le déposant n’a pas payé toutes les taxes additionnelles, les parties de
-la demande internationale qui n’ont par conséquent pas fait l’objet d’une recherche sont considérées comme retirées pour ce qui concerne les effets dans
-cet Etat, à moins qu’une taxe particulière ne soit payée par le déposant à
-l’office national dudit Etat.
+la demande internationale qui n’ont par conséquent pas fait l’objet d’une
+recherche sont considérées comme retirées pour ce qui concerne les effets
+dans cet Etat, à moins qu’une taxe particulière ne soit payée par le déposant
+à l’office national dudit Etat.
 
 Art. 18
 
@@ -611,11 +627,22 @@ Rapport de recherche internationale
 1) Le rapport de recherche internationale est établi dans le délai prescrit et dans la
 forme prescrite.
 2) Le rapport de recherche internationale est, dès qu’il a été établi, transmis par
-l’administration chargée de la recherche internationale au déposant et au Bureau international.
-3) Le rapport de recherche internationale ou la déclaration visée à l’article 17.2)a)
-est traduit conformément au règlement d’exécution18. Les traductions sont préparées
-par le Bureau international ou sous sa responsabilité.
+l’administration chargée de la recherche internationale au déposant et au Bureau
+international.
+3) Le rapport de recherche internationale ou la déclaration visée à l’art. 17.2)a) est
+traduit conformément au règlement d’exécution18. Les traductions sont préparées par
+le Bureau international ou sous sa responsabilité.
+
+18
+
+RS 0.232.141.11
+
+11
+
+0.232.141.1
 Art. 19
+
+Propriété industrielle
 
 Modification des revendications auprès du Bureau international
 
@@ -626,22 +653,9 @@ une brève déclaration, conformément au règlement d’exécution19, expliquan
 modifications et précisant les effets que ces dernières peuvent avoir sur la description et sur les dessins.
 2) Les modifications ne doivent pas aller au-delà de l’exposé de l’invention figurant
 dans la demande internationale telle qu’elle a été déposée.
-
-18
-19
-
-RS 0.232.141.11
-RS 0.232.141.11
-
-11
-
-0.232.141.1
-
-Propriété industrielle
-
-3) L’inobservation des dispositions de l’alinéa 2) n’a pas de conséquence dans les
-Etats désignés dont la législation nationale permet que les modifications aillent
-au-delà de l’exposé de l’invention.
+3) L’inobservation des dispositions de l’al. 2) n’a pas de conséquence dans les Etats
+désignés dont la législation nationale permet que les modifications aillent au-delà de
+l’exposé de l’invention.
 Art. 20
 
 Communication aux offices désignés
@@ -649,16 +663,19 @@ Communication aux offices désignés
 1) a)
 
 La demande internationale, avec le rapport de recherche internationale (y
-compris toute indication visée à l’article 17.2)b)) ou la délcaration mentionnée à l’article 17.2)a), est communiquée, conformément au règlement d’exécution20, à tout office désigné qui n’a pas renoncé, totalement ou partiellement, à cette communication.
+compris toute indication visée à l’art. 17.2)b)) ou la déclaration mentionnée
+à l’art. 17.2)a), est communiquée, conformément au règlement d’exécution20, à tout office désigné qui n’a pas renoncé, totalement ou partiellement, à cette communication.
 
 b)
 
 La communication comprend la traduction (telle qu’elle est prescrite) dudit
 rapport ou de ladite déclaration.
 
-2) Si les revendications ont été modifiées selon l’article 19.1), la communication
-doit soit comporter le texte intégral des revendications telles qu’elles ont été déposées et telles qu’elles ont été modifiées, soit comporter le texte intégral des revendications telles qu’elles ont été déposées et préciser les modifications apportées; elle
-doit en outre, le cas échéant, comporter la déclaration visée à l’article 19.1).
+2) Si les revendications ont été modifiées selon l’art. 19.1), la communication doit
+soit comporter le texte intégral des revendications telles qu’elles ont été déposées et
+telles qu’elles ont été modifiées, soit comporter le texte intégral des revendications
+telles qu’elles ont été déposées et préciser les modifications apportées; elle doit en
+outre, le cas échéant, comporter la déclaration visée à l’art. 19.1).
 3) Sur requête de l’office désigné ou du déposant, l’administration chargée de la
 recherche internationale leur adresse, conformément au règlement d’exécution, copie
 des documents cités dans le rapport de recherche internationale.
@@ -669,37 +686,37 @@ Publication internationale
 1) Le Bureau international procède à la publication de demandes internationales.
 2) a)
 
-Sous réserve des exceptions prévues au sous-alinéa b) et à l’article 64.3), la
+19
+20
+
+12
+
+Sous réserve des exceptions prévues au sous-alinéa b) et à l’art. 64.3), la
 publication internationale de la demande internationale a lieu à bref délai
 après l’expiration d’un délai de dix-huit mois à compter de la date de priorité
 de cette demande.
-
-b)
-
-Le déposant peut demander au Bureau international de publier sa demande
-internationale en tout temps avant l’expiration du délai mentionné au
-sous-alinéa a). Le Bureau international procède en conséquence, conformément au règlement d’exécution21.
-
-3) Le rapport de recherche internationale ou la déclaration visée à l’article 17.2)a)
-est publié conformément au règlement d’exécution.
-4) La langue et la forme de la publication internationale, ainsi que d’autres détails,
-sont fixés par le règlement d’exécution.
-5) Il n’est procédé à aucune publication internationale si la demande internationale
-est retirée ou considérée comme retirée avant l’achèvement de la préparation technique de la publication.
-
-20
-21
-
-12
 
 RS 0.232.141.11
 RS 0.232.141.11
 
 Coopération en matière de brevets – Traité
 
+b)
+
 0.232.141.1
 
-6) Si le Bureau international estime que la demande internationale contient des expressions ou des dessins contraires aux bonnes mœurs ou à l’ordre public, ou des
+Le déposant peut demander au Bureau international de publier sa demande
+internationale en tout temps avant l’expiration du délai mentionné au
+sous-alinéa a). Le Bureau international procède en conséquence, conformément au règlement d’exécution21.
+
+3) Le rapport de recherche internationale ou la déclaration visée à l’art. 17.2)a) est
+publié conformément au règlement d’exécution.
+4) La langue et la forme de la publication internationale, ainsi que d’autres détails,
+sont fixés par le règlement d’exécution.
+5) Il n’est procédé à aucune publication internationale si la demande internationale
+est retirée ou considérée comme retirée avant l’achèvement de la préparation technique de la publication.
+6) Si le Bureau international estime que la demande internationale contient des
+expressions ou des dessins contraires aux bonnes mœurs ou à l’ordre public, ou des
 déclarations dénigrantes au sens du règlement d’exécution, il peut les omettre de ses
 publications, en indiquant la place et le nombre des mots ou des dessins omis. Il
 fournit, sur demande, des copies spéciales des passages ainsi omis.
@@ -707,47 +724,33 @@ Art. 22
 
 Copies, traductions et taxes pour les offices désignés
 
-1) Le déposant remet à chaque office désigné une copie de la demande internationale (sauf si la communication visée à l’article 20 a déjà eu lieu) et une traduction
-(telle qu’elle est prescrite) de cette demande et lui paie (le cas échéant) la taxe nationale au plus tard à l’expiration d’un délai de vingt mois à compter de la date de priorité. Dans le cas où le nom de l’inventeur et les autres renseignements, prescrits par
-la législation de l’Etat désigné, relatifs à l’inventeur ne sont pas exigés dès le dépôt
+1) Le déposant remet à chaque office désigné une copie de la demande internationale (sauf si la communication visée à l’art. 20 a déjà eu lieu) et une traduction (telle
+qu’elle est prescrite) de cette demande et lui paie (le cas échéant) la taxe nationale au
+plus tard à l’expiration d’un délai de trente mois à compter de la date de priorité.
+Dans le cas où le nom de l’inventeur et les autres renseignements, prescrits par la
+législation de l’Etat désigné, relatifs à l’inventeur ne sont pas exigés dès le dépôt
 d’une demande nationale, le déposant doit, s’ils ne figurent pas déjà dans la requête,
 les communiquer à l’office national de cet Etat ou à l’office agissant pour ce dernier
-au plus tard à l’expiration d’un délai de vingt mois à compter de la date de priorité.
+au plus tard à l’expiration d’un délai de trente mois à compter de la date de priorité.22
 2) Lorsque l’administration chargée de la recherche internationale déclare, conformément à l’article 17.2) a), qu’un rapport de recherche internationale ne sera pas
-établi, le délai pour l’accomplissement des actes mentionnés à l’alinéa 1) du présent
-article est le même que celui que prévoit l’alinéa 1).22
+établi, le délai pour l’accomplissement des actes mentionnés à l’al. 1) du présent
+article est le même que celui que prévoit l’al. 1).23
 3) La législation de tout Etat contractant peut, pour l’accomplissement des actes
-visés aux alinéas 1) et 2), fixer des délais expirant après ceux qui figurent auxdits
-alinéas.
+visés aux al. 1) et 2), fixer des délais expirant après ceux qui figurent auxdits alinéas.
 Art. 23
 
 Suspension de la procédure nationale
 
 1) Aucun office désigné ne traite ni n’examine la demande internationale avant
-l’expiration du délai applicable selon l’article 22.
-2) Nonobstant les dispositions de l’alinéa 1), tout office désigné peut, sur requête
-expresse du déposant, traiter ou examiner en tout temps la demande internationale.
-Art. 24
+l’expiration du délai applicable selon l’art. 22.
 
-Perte possible des effets dans des Etats désignés
-
-1) Sous réserve de l’article 25 dans le cas visé au point ii) ci-après, les effets de la
-demande internationale prévus à l’article 11.3) cessent dans tout Etat désigné et cette
-cessation a les mêmes conséquences que le retrait d’une demande nationale dans cet
-Etat:
-i)
-
-si le déposant retire sa demande internationale ou la désignation de cet Etat;
-
-ii)
-
-si la demande internationale est considérée comme retirée en raison des articles 12.3), 14.1) b), 14.3 a) ou 14.4), ou si la désignation de cet Etat est
-considérée comme retirée selon l’article 14.3)b);
-
-iii) si le déposant n’accomplit pas, dans le délai applicable, les actes mentionnés
-à l’article 22.
+21
 22
+23
 
+RS 0.232.141.11
+Nouvelle teneur selon le ch. I de la modification 3 oct. 2001, en vigueur depuis le
+1er avril 2002 (RO 2005 1507).
 Disposition modifiée le 1er janv. 1985 (RO 1984 1538).
 
 13
@@ -756,9 +759,31 @@ Disposition modifiée le 1er janv. 1985 (RO 1984 1538).
 
 Propriété industrielle
 
-2) Nonobstant les dispositions de l’alinéa 1), tout office désigné peut maintenir les
-effets prévus à l’article 11.3) même lorsqu’il n’est pas exigé que de tels effets soient
-maintenus en raison de l’article 25.2).
+2) Nonobstant les dispositions de l’al. 1), tout office désigné peut, sur requête
+expresse du déposant, traiter ou examiner en tout temps la demande internationale.
+Art. 24
+
+Perte possible des effets dans des Etats désignés
+
+1) Sous réserve de l’art. 25 dans le cas visé au point ii) ci-après, les effets de la
+demande internationale prévus à l’art. 11.3) cessent dans tout Etat désigné et cette
+cessation a les mêmes conséquences que le retrait d’une demande nationale dans cet
+Etat:
+i)
+
+si le déposant retire sa demande internationale ou la désignation de cet Etat;
+
+ii)
+
+si la demande internationale est considérée comme retirée en raison des
+art. 12.3), 14.1) b), 14.3 a) ou 14.4), ou si la désignation de cet Etat est
+considérée comme retirée selon l’art. 14.3)b);
+
+iii) si le déposant n’accomplit pas, dans le délai applicable, les actes mentionnés
+à l’art. 22.
+2) Nonobstant les dispositions de l’al. 1), tout office désigné peut maintenir les
+effets prévus à l’art. 11.3) même lorsqu’il n’est pas exigé que de tels effets soient
+maintenus en raison de l’art. 25.2).
 Art. 25
 
 Revision par des offices désignés
@@ -767,7 +792,7 @@ Revision par des offices désignés
 
 Lorsque l’office récepteur refuse d’accorder une date de dépôt international
 ou déclare que la demande internationale est considérée comme retirée, ou
-lorsque le Bureau international fait une constation selon l’article 12.3), ce
+lorsque le Bureau international fait une constatation selon l’art. 12.3), ce
 Bureau adresse à bref délai, sur requête du déposant, à tout office désigné
 indiqué par celui-ci, copie de tout document contenu dans le dossier.
 
@@ -787,49 +812,47 @@ dans le délai prescrit.
 Sous réserve des dispositions du sous-alinéa b), tout office désigné, si la taxe
 nationale (le cas échéant) a été payée et si la traduction appropriée (telle
 quelle est prescrite) a été remise dans le délai prescrit, décide si le refus, la
-déclaration ou la constatation mentionnés à l’alinéa 1) étaient justifiés au
-sens du présent traité et du règlement d’exécution23; s’il constate que le refus
-ou la déclaration est le résultat d’une erreur ou d’une omission de l’office récepteur, ou que la constatation est le résultat d’une erreur ou d’une omission
-du Bureau international, il traite la demande internationale, pour ce qui
+déclaration ou la constatation mentionnés à l’al. 1) étaient justifiés au sens
+du présent traité et du règlement d’exécution24; s’il constate que le refus ou
+la déclaration est le résultat d’une erreur ou d’une omission de l’office
+récepteur, ou que la constatation est le résultat d’une erreur ou d’une omission du Bureau international, il traite la demande internationale, pour ce qui
 concerne ses effets dans l’Etat de l’office désigné, comme si une telle erreur
 ou omission ne s’était pas produite.
 
-b)
-
-Lorsque l’exemplaire original parvient au Bureau international après
-l’expiration du délai prescrit à l’article 12.3) en raison d’une erreur ou d’une
-omission du déposant, le sous-alinéa a) ne s’applique que dans les circonstances mentionnées à l’article 48.2).
-
-Art. 26
-
-Occasion de corriger auprès des offices désignés
-
-Aucun office désigné ne peut rejeter une demande internationale pour le motif que
-cette dernière ne remplit pas les conditions du présent traité et du règlement
-d’exécution24 sans donner d’abord au déposant l’occasion de corriger ladite demande dans la mesure et selon la procédure prévues par la législation nationale pour
-des situations identiques ou comparables se présentant à propos de demandes nationales.
-
-23
 24
 
 14
 
 RS 0.232.141.11
-RS 0.232.141.11
 
 Coopération en matière de brevets – Traité
 
-Art. 27
+b)
+
+Art. 26
 
 0.232.141.1
+
+Lorsque l’exemplaire original parvient au Bureau international après
+l’expiration du délai prescrit à l’art. 12.3) en raison d’une erreur ou d’une
+omission du déposant, le sous-alinéa a) ne s’applique que dans les circonstances mentionnées à l’art. 48.2).
+Occasion de corriger auprès des offices désignés
+
+Aucun office désigné ne peut rejeter une demande internationale pour le motif que
+cette dernière ne remplit pas les conditions du présent traité et du règlement
+d’exécution25 sans donner d’abord au déposant l’occasion de corriger ladite
+demande dans la mesure et selon la procédure prévues par la législation nationale
+pour des situations identiques ou comparables se présentant à propos de demandes
+nationales.
+Art. 27
 
 Exigences nationales
 
 1) Aucune législation nationale ne peut exiger que la demande internationale satisfasse, quant à sa forme ou son contenu, à des exigences différentes de celles qui sont
-prévues dans le présent traité et dans le règlement d’exécution25 ou à des exigences
+prévues dans le présent traité et dans le règlement d’exécution26 ou à des exigences
 supplémentaires.
-2) Les dispositions de l’alinéa 1) ne sauraient affecter l’application de l’article 7.2)
-ni empêcher aucune législation nationale d’exiger, une fois que le traitement de la
+2) Les dispositions de l’al. 1) ne sauraient affecter l’application de l’art. 7.2) ni
+empêcher aucune législation nationale d’exiger, une fois que le traitement de la
 demande internationale a commencé au sein de l’office désigné:
 i)
 
@@ -850,8 +873,23 @@ l’office désigné.
 contenu des demandes nationales, des exigences qui, du point de vue des déposants,
 sont plus favorables que celles que prévoient le présent traité et le règlement
 d’exécution pour les demandes internationales, l’office national, les tribunaux et tous
-autres organes compétents de l’Etat désigné ou agissant pour ce dernier peuvent appliquer les premières exigences, en lieu et place des dernières, aux demandes internationales, sauf si le déposant requiert que les exigences prévues par le présent traité
-et par le règlement d’exécution soient appliquées à sa demande internationale.
+autres organes compétents de l’Etat désigné ou agissant pour ce dernier peuvent
+appliquer les premières exigences, en lieu et place des dernières, aux demandes
+internationales, sauf si le déposant requiert que les exigences prévues par le présent
+traité et par le règlement d’exécution soient appliquées à sa demande internationale.
+
+25
+26
+
+RS 0.232.141.11
+RS 0.232.141.11
+
+15
+
+0.232.141.1
+
+Propriété industrielle
+
 5) Rien dans le présent traité ni dans le règlement d’exécution ne peut être compris
 comme pouvant limiter la liberté d’aucun Etat contractant de prescrire toutes conditions matérielles de brevetabilité qu’il désire. En particulier, toute disposition du
 présent traité et du règlement d’exécution concernant la définition de l’état de la
@@ -863,16 +901,6 @@ demandes.
 à toute condition de droit matériel de brevetabilité qu’elle prescrit.
 7) Tout office récepteur, de même que tout office désigné qui a commencé à traiter
 la demande internationale, peut appliquer toute disposition de sa législation nationale relative à la représentation obligatoire du déposant par un mandataire habilité
-25
-
-RS 0.232.141.11
-
-15
-
-0.232.141.1
-
-Propriété industrielle
-
 auprès de cet office et à l’indication obligatoire d’une adresse de service dans l’Etat
 désigné aux fins de la réception de notifications.
 8) Rien dans le présent traité ni dans le règlement d’exécution ne peut être compris
@@ -885,11 +913,13 @@ Modification des revendications, de la description et des dessins
 auprès des offices désignés
 
 1) Le déposant doit avoir l’occasion de modifier les revendications, la description et
-les dessins, dans le délai prescrit, auprès de chaque office désigné. Aucun office désigné ne peut délivrer de brevet ni refuser d’en délivrer avant l’expiration de ce délai, sauf accord exprès du déposant.
-2) Les modifications ne doivent pas aller au-delà de l’exposé de l’invention qui figure dans la demande internationale telle qu’elle a été déposée, sauf si la législation
-nationale de l’Etat désigné le permet expressément.
+les dessins, dans le délai prescrit, auprès de chaque office désigné. Aucun office
+désigné ne peut délivrer de brevet ni refuser d’en délivrer avant l’expiration de ce
+délai, sauf accord exprès du déposant.
+2) Les modifications ne doivent pas aller au-delà de l’exposé de l’invention qui
+figure dans la demande internationale telle qu’elle a été déposée, sauf si la législation nationale de l’Etat désigné le permet expressément.
 3) Les modifications doivent être conformes à la législation nationale de l’Etat désigné pour tout ce qui n’est pas fixé par le présent traité ou par le règlement
-d’exécution26.
+d’exécution27.
 4) Lorsque l’office désigné exige une traduction de la demande internationale, les
 modifications doivent être établies dans la langue de la traduction.
 Art. 29
@@ -897,10 +927,23 @@ Art. 29
 Effets de la publication internationale
 
 1) Pour ce qui concerne la protection de tout droit du déposant dans un Etat désigné,
-la publication internationale d’une demande internationale a, dans cet Etat, sous réserve des dispositions des alinéas 2) à 4), les mêmes effets que ceux qui sont attachés par la législation nationale de cet Etat à la publication nationale obligatoire de
+la publication internationale d’une demande internationale a, dans cet Etat, sous
+27
+
+16
+
+RS 0.232.141.11
+
+Coopération en matière de brevets – Traité
+
+0.232.141.1
+
+réserve des dispositions des al. 2) à 4), les mêmes effets que ceux qui sont attachés
+par la législation nationale de cet Etat à la publication nationale obligatoire de
 demandes nationales non examinées comme telles.
-2) Si la langue de la publication internationale diffère de celle des publications requises par la législation nationale de l’Etat désigné, ladite législation nationale peut
-prévoir que les effets prévus à l’alinéa 1) ne se produisent qu’à partir de la date où:
+2) Si la langue de la publication internationale diffère de celle des publications
+requises par la législation nationale de l’Etat désigné, ladite législation nationale
+peut prévoir que les effets prévus à l’al. 1) ne se produisent qu’à partir de la date où:
 i)
 
 une traduction dans cette dernière langue est publiée conformément à la législation nationale; ou
@@ -913,27 +956,16 @@ pour inspection, conformément à la législation nationale; ou
 iii) une traduction dans cette dernière langue est transmise par le déposant à
 l’utilisateur non autorisé, effectif ou éventuel, de l’invention faisant l’objet
 de la demande internationale; ou
-
-26
-
-16
-
-RS 0.232.141.11
-
-Coopération en matière de brevets – Traité
-
-0.232.141.1
-
 iv) les deux actes visés aux points i) et iii), ou les deux actes visés aux Points ii)
 et iii), ont été accomplis.
 3) La législation nationale de tout Etat désigné peut prévoir que, lorsque la publication internationale a été effectuée, sur requête du déposant, avant l’expiration d’un
-délai de dix-huit mois à compter de la date de priorité, les effets prévus à l’alinéa 1)
-ne se produisent qu’à partir de l’expiration d’un délai de dix-huit mois à compter de
-la date de priorité.
+délai de dix-huit mois à compter de la date de priorité, les effets prévus à l’al. 1) ne
+se produisent qu’à partir de l’expiration d’un délai de dix-huit mois à compter de la
+date de priorité.
 4) La législation nationale de tout Etat désigné peut prévoir que les effets prévus à
-l’alinéa 1) ne se produisent qu’à partir de la date de réception, par son office national
-ou par l’office agissant pour cet Etat, d’un exemplaire de la publication, effectuée
-conformément à l’article 21, de la demande internationale. Cet office publie, dès que
+l’al. 1) ne se produisent qu’à partir de la date de réception, par son office national ou
+par l’office agissant pour cet Etat, d’un exemplaire de la publication, effectuée
+conformément à l’art. 21, de la demande internationale. Cet office publie, dès que
 possible, la date de réception dans sa gazette.
 Art. 30
 
@@ -948,16 +980,24 @@ publication internationale, sauf requête ou autorisation du déposant.
 b)
 
 Le sous-alinéa a) ne s’applique pas aux transmissions à l’administration
-compétente chargée de la recherche internationale, aux transmissions prévues à l’article 13 ni aux communications prévues à l’article 20.
+compétente chargée de la recherche internationale, aux transmissions prévues à l’art. 13 ni aux communications prévues à l’art. 20.
 
 2) a)
 
-Aucun office national ne peut permettre à des tiers d’avoir accès à la demande internationale, sauf requête ou autorisation du déposant, avant celle
+Aucun office national ne peut permettre à des tiers d’avoir accès à la
+demande internationale, sauf requête ou autorisation du déposant, avant celle
 des dates suivantes qui intervient la première:
 i) date de la publication internationale de la demande internationale;
-ii) date de réception de la communication de la demande internationale selon l’article 20;
+ii) date de réception de la communication de la demande internationale
+selon l’art. 20;
 iii) date de réception d’une copie de la demande internationale selon
-l’article 22.
+l’art. 22.
+
+17
+
+0.232.141.1
+
+Propriété industrielle
 
 b)
 
@@ -969,23 +1009,18 @@ la demande internationale et titre de l’invention.
 
 c)
 
-Le sous-alinéa a) ne saurait empêcher un office désigné de permettre aux autorités judiciaires d’avoir accès à la demande internationale.
+Le sous-alinéa a) ne saurait empêcher un office désigné de permettre aux
+autorités judiciaires d’avoir accès à la demande internationale.
 
-3) L’alinéa 2)a) s’applique à tout office récepteur, sauf pour les transmissions prévues à l’article 12.1).
+3) L’al. 2)a) s’applique à tout office récepteur, sauf pour les transmissions prévues à
+l’art. 12.1).
 4) Au sens du présent article, l’expression «avoir accès» comprend tout moyen par
 lequel des tiers peuvent prendre connaissance, et comprend donc la communication
-individuelle et la publication générale; toutefois, aucun office national ne peut publier une demande internationale ou sa traduction avant la publication internationale
+individuelle et la publication générale; toutefois, aucun office national ne peut
+publier une demande internationale ou sa traduction avant la publication internationale ou avant l’expiration d’un délai de vingt mois à compter de la date de priorité si
+la publication internationale n’a pas eu lieu à l’expiration de ce délai.
 
-17
-
-0.232.141.1
-
-Propriété industrielle
-
-ou avant l’expiration d’un délai de vingt mois à compter de la date de priorité si la
-publication internationale n’a pas eu lieu à l’expiration de ce délai.
-
-Chapitre II27
+Chapitre II
 Examen préliminaire international
 Art. 31
 
@@ -997,7 +1032,7 @@ d’exécution28.
 2) a)
 
 Tout déposant qui, au sens du règlement d’exécution, est domicilié dans un
-Etat contractant lié par le chapitre II ou est le national d’un tel Etat et dont la
+Etat contractant lié par le chap. II ou est le national d’un tel Etat et dont la
 demande internationale a été déposée auprès de l’office récepteur de cet Etat
 ou agissant pour le compte de cet Etat, peut présenter une demande
 d’examen préliminaire international.
@@ -1011,17 +1046,27 @@ des demandes internationales de présenter des demandes d’examen préliminaire
 établie dans la langue et dans la forme prescrites.
 4) a)
 
+28
+
+18
+
 La demande d’examen préliminaire international doit indiquer celui ou ceux
 des Etats contractants où le déposant a l’intention d’utiliser les résultats de
 l’examen préliminaire international («Etats élus»). Des Etats contractants
-additionnels peuvent être élus ultérieurement. Les élections ne peuvent porter que sur des Etats contractants déjà désignés conformément à l’article 4.
+additionnels peuvent être élus ultérieurement. Les élections ne peuvent porter que sur des Etats contractants déjà désignés conformément à l’art. 4.
+
+RS 0.232.141.11
+
+Coopération en matière de brevets – Traité
 
 b)
 
-Les déposants visés à l’alinéa 2)a) peuvent élire tout Etat contractant lié par
-le chapitre II. Les déposants visés à l’alinéa 2)b) ne peuvent élire que les
-Etats contractants liés par le chapitre II qui se sont déclarés disposés à être
-élus par de tels déposants.
+0.232.141.1
+
+Les déposants visés à l’al. 2)a) peuvent élire tout Etat contractant lié par le
+chap. II. Les déposants visés à l’al. 2)b) ne peuvent élire que les Etats
+contractants liés par le chap. II qui se sont déclarés disposés à être élus par
+de tels déposants.
 
 5) La demande d’examen préliminaire international donne lieu au paiement des
 taxes prescrites dans le délai prescrit.
@@ -1031,36 +1076,22 @@ b)
 
 La demande d’examen préliminaire international doit être présentée à
 l’administration compétente chargée de l’examen préliminaire international
-mentionnée à l’article 32.
+mentionnée à l’art. 32.
 Toute élection ultérieure doit être soumise au Bureau international.
 
 7) Chaque office élu reçoit notification de son élection.
-27
-28
-
-18
-
-La Suisse n’est pas liée par ce chapitre (voir la réserve de la Suisse à la fin du présent
-traité).
-RS 0.232.141.11
-
-Coopération en matière de brevets – Traité
-
 Art. 32
-
-0.232.141.1
 
 Administration chargée de l’examen préliminaire international
 
 1) L’examen préliminaire international est effectué par l’administration chargée de
 l’examen préliminaire international.
-2) Pour les demandes d’examen préliminaire international visées à l’article 31.2)a)
-et à l’article 31.2)b), l’office récepteur ou l’Assemblée, respectivement, précise,
-conformément aux dispositions de l’accord applicable conclu entre l’administration
-ou les administrations intéressées chargées de l’examen préliminaire international et
-le Bureau international, celle ou celles de ces administrations qui seront compétentes
+2) Pour les demandes d’examen préliminaire international visées à l’art. 31.2)a) et à
+l’art. 31.2)b), l’office récepteur ou l’Assemblée, respectivement, précise, conformément aux dispositions de l’accord applicable conclu entre l’administration ou les
+administrations intéressées chargées de l’examen préliminaire international et le
+Bureau international, celle ou celles de ces administrations qui seront compétentes
 pour procéder à l’examen préliminaire.
-3) Les dispositions de l’article 16.3) s’appliquent, mutatis mutandis, aux administrations chargées de l’examen préliminaire international.
+3) Les dispositions de l’art. 16.3) s’appliquent, mutatis mutandis, aux administrations chargées de l’examen préliminaire international.
 Art. 33
 
 Examen préliminaire international
@@ -1077,23 +1108,21 @@ pas, à la date pertinente prescrite, évidente pour un homme du métier.
 4) Aux fins de l’examen préliminaire international, l’invention dont la protection est
 demandée est considérée comme susceptible d’application industrielle si, conformément à sa nature, elle peut être produite ou utilisée (au sens technologique) dans
 tout genre d’industrie. Le terme «industrie» doit être compris dans son sens le plus
-large, comme dans la Convention de Paris pour la protection de la propriété industrielle30.
-5) Les critères qui précèdent ne servent qu’aux fins de l’examen préliminaire international. Tout Etat contractant peut appliquer des critères additionnels ou différents
-afin de décider si, dans cet Etat, l’invention est brevetable ou non.
-6) L’examen préliminaire international doit prendre en considération tous les documents cités dans le rapport de recherche internationale. Il peut prendre en considération tous documents additionnels considérés comme pertinents dans le cas d’espèce.
-
 29
-30
 
 RS 0.232.141.11
-RS 0.232.01/.04
 
 19
 
 0.232.141.1
-Art. 34
 
 Propriété industrielle
+
+large, comme dans la Convention de Paris pour la protection de la propriété industrielle30.
+5) Les critères qui précèdent ne servent qu’aux fins de l’examen préliminaire international. Tout Etat contractant peut appliquer des critères additionnels ou différents
+afin de décider si, dans cet Etat, l’invention est brevetable ou non.
+6) L’examen préliminaire international doit prendre en considération tous les documents cités dans le rapport de recherche internationale. Il peut prendre en considération tous documents additionnels considérés comme pertinents dans le cas d’espèce.
+Art. 34
 
 Procédure au sein de l’administration chargée de l’examen
 préliminaire international
@@ -1110,18 +1139,20 @@ b)
 
 Le déposant a le droit de modifier les revendications, la description et les
 dessins, de la manière prescrite et dans le délai prescrit, avant l’établissement
-du rapport d’examen préliminaire international. Les modifications ne doivent pas aller au-delà de l’exposé de l’invention figurant dans la demande internationale telle qu’elle a été déposée.
+du rapport d’examen préliminaire international. Les modifications ne doivent pas aller au-delà de l’exposé de l’invention figurant dans la demande
+internationale telle qu’elle a été déposée.
 
 c)
 
-Le déposant reçoit de l’administration chargée de l’examen préliminaire international au moins un avis écrit, sauf si ladite administration estime que
+Le déposant reçoit de l’administration chargée de l’examen préliminaire
+international au moins un avis écrit, sauf si ladite administration estime que
 toutes les conditions suivantes sont remplies:
-i) l’invention répond aux critères figurant à larticle 33.1);
+i) l’invention répond aux critères figurant à l’art. 33.1);
 ii) la demande internationale remplit les conditions du présent traité et du
 règlement d’exécution dans la mesure où elles sont contrôlées par ladite
 administration;
-iii) il n’est pas envisagé de présenter des observations au sens de l’article
-35.2), dernière phrase.
+iii) il n’est pas envisagé de présenter des observations au sens de
+l’art. 35.2), dernière phrase.
 
 d)
 
@@ -1140,28 +1171,33 @@ b)
 La législation nationale de tout Etat élu peut prévoir que, lorsque le déposant
 choisit de limiter les revendications au sens du sous-alinéa a), les parties de
 la demande internationale qui, en conséquence de la limitation, ne font pas
-l’objet d’un examen préliminaire international sont, pour ce qui concerne les
-effets dans cet Etat, considérées comme retirées, à moins qu’une taxe particulière ne soit payée par le déposant à l’office national dudit Etat.
 
-c)
-
-Si le déposant ne donne pas suite à l’invitation mentionnée au sous-alinéa a)
-dans le délai prescrit, l’administration chargée de l’examen préliminaire international établit un rapport d’examen préliminaire international sur les parties de la demande internationale qui ont trait à ce qui semble constituer
-l’invention principale et donne sur ce point des indications dans le rapport.
-La législation nationale de tout Etat élu peut prévoir que, lorsque l’office national de cet Etat estime justifiée l’invitation de l’administration chargée de
-l’examen préliminaire international, les parties de la demande internationale
-
+30
 31
 
 20
 
+RS 0.232.01/.04
 RS 0.232.141.11
 
 Coopération en matière de brevets – Traité
 
 0.232.141.1
 
-qui n’ont pas trait à l’invention principale sont, pour ce qui concerne les effets dans cet Etat, considérées comme retirées, à moins qu’une taxe particulière ne soit payée par le déposant à cet office.
+l’objet d’un examen préliminaire international sont, pour ce qui concerne les
+effets dans cet Etat, considérées comme retirées, à moins qu’une taxe particulière ne soit payée par le déposant à l’office national dudit Etat.
+c)
+
+Si le déposant ne donne pas suite à l’invitation mentionnée au sous-alinéa a)
+dans le délai prescrit, l’administration chargée de l’examen préliminaire
+international établit un rapport d’examen préliminaire international sur les
+parties de la demande internationale qui ont trait à ce qui semble constituer
+l’invention principale et donne sur ce point des indications dans le rapport.
+La législation nationale de tout Etat élu peut prévoir que, lorsque l’office
+national de cet Etat estime justifiée l’invitation de l’administration chargée
+de l’examen préliminaire international, les parties de la demande internationale qui n’ont pas trait à l’invention principale sont, pour ce qui concerne les
+effets dans cet Etat, considérées comme retirées, à moins qu’une taxe particulière ne soit payée par le déposant à cet office.
+
 4) a)
 
 Si l’administration chargée de l’examen préliminaire international estime:
@@ -1172,18 +1208,16 @@ tel examen, ou
 ii) que la description, les revendications ou les dessins ne sont pas clairs,
 ou que les revendications ne se fondent pas de façon adéquate sur la
 description, de sorte qu’une opinion valable ne peut être formée au sujet
-de la nouveauté, de l’activité inventive (non-évidence) ou de
-l’application industrielle de l’invention dont la protection est demandée,
-elle n’aborde pas les questions mentionnées à l’article 33.1) et fait connaître
-au déposant cette opinion et ses motifs.
+de la nouveauté, de l’activité inventive (non-évidence) ou de l’application industrielle de l’invention dont la protection est demandée,
+elle n’aborde pas les questions mentionnées à l’art. 33.1) et fait connaître au
+déposant cette opinion et ses motifs.
 
 b)
 
+Art. 35
+
 Si l’une des situations mentionnées au sous-alinéa a) n’existe qu’à l’égard de
 certaines revendications ou en relation avec certaines revendications, les dispositions dudit sous-alinéa a) ne s’appliquent qu’à l’égard de ces revendications.
-
-Article 35
-
 Rapport d’examen préliminaire international
 
 1) Le rapport d’examen préliminaire international est établi dans le délai prescrit et
@@ -1191,27 +1225,12 @@ dans la forme prescrite.
 2) Le rapport d’examen préliminaire international ne contient aucune déclaration
 quant à la question de savoir si l’invention dont la protection est demandée est ou
 semble être brevetable ou non au regard d’une législation nationale quelconque. Il
-déclare, sous réserve de l’alinéa 3), en relation avec chaque revendication, si cette
+déclare, sous réserve de l’al. 3), en relation avec chaque revendication, si cette
 revendication semble répondre aux critères de nouveauté, d’activité inventive
 (non-évidence) et d’application industrielle, tels que ces critères sont définis, aux
-fins de l’examen préliminaire international, à l’article 33.1) à 4). Cette déclaration
-doit être accompagnée de la citation des documents qui semblent étayer la conclusion déclarée, et de toutes explications qui peuvent s’imposer en l’espèce. A cette
-déclaration doivent également être jointes les autres observations prévues par le règlement d’exécution32.
-3) a)
-
-Si l’administration chargée de l’examen préliminaire international estime,
-lors de l’établissement du’ rapport d’examen préliminaire international, que
-l’une quelconque des situations mentionnées à l’article 34.4)a) existe, le rapport en fait état et indique les motifs. Il ne doit contenir aucune déclaration
-au sens de l’alinéa 2).
-
-b)
-
-Si l’une des situations mentionnées à l’article 34.4)b) existe, le rapport
-d’examen préliminaire international contient, pour les revendications en
-
-32
-
-RS 0.232.141.11
+fins de l’examen préliminaire international, à l’art. 33.1) à 4). Cette déclaration doit
+être accompagnée de la citation des documents qui semblent étayer la conclusion
+déclarée, et de toutes explications qui peuvent s’imposer en l’espèce. A cette décla-
 
 21
 
@@ -1219,7 +1238,22 @@ RS 0.232.141.11
 
 Propriété industrielle
 
-question, l’indication prévue au sous-alinéa a) et, pour les autres revendications, la déclaration indiquée à l’alinéa 2).
+ration doivent également être jointes les autres observations prévues par le règlement
+d’exécution32.
+3) a)
+
+Si l’administration chargée de l’examen préliminaire international estime,
+lors de l’établissement du’ rapport d’examen préliminaire international, que
+l’une quelconque des situations mentionnées à l’art. 34.4)a) existe, le rapport
+en fait état et indique les motifs. Il ne doit contenir aucune déclaration au
+sens de l’al. 2).
+
+b)
+
+Si l’une des situations mentionnées à l’art. 34.4)b) existe, le rapport
+d’examen préliminaire international contient, pour les revendications en
+question, l’indication prévue au sous-alinéa a) et, pour les autres revendications, la déclaration indiquée à l’al. 2).
+
 Art. 36
 
 Transmission, traduction et communication du rapport d’examen
@@ -1235,7 +1269,8 @@ dans les langues prescrites.
 b)
 
 Toute traduction dudit rapport est préparée par le Bureau international ou
-sous sa responsabilité; toute traduction de ses annexes est préparée par le déposant.
+sous sa responsabilité; toute traduction de ses annexes est préparée par le
+déposant.
 
 3) a)
 
@@ -1247,7 +1282,7 @@ b)
 La traduction prescrite des annexes est transmise, dans le délai prescrit, par
 le déposant aux offices élus.
 
-4) L’article 20.3) s’applique, mutatis mutandis, aux copies de tout document qui est
+4) L’art. 20.3) s’applique, mutatis mutandis, aux copies de tout document qui est
 cité dans le rapport d’examen préliminaire international et qui n’a pas été cité dans le
 rapport de recherche internationale.
 Art. 37
@@ -1259,12 +1294,20 @@ ou d’élections
 2) Si l’élection de tous les Etats élus est retirée, la demande d’examen préliminaire
 international est considérée comme retirée.
 3) a)
-
-Tout retrait doit être notifié au Bureau international.
-
 b)
 
+32
+
+22
+
+Tout retrait doit être notifié au Bureau international.
 Le Bureau international le notifie aux offices élus intéressés et à l’administration intéressée chargée de l’examen préliminaire international.
+
+RS 0.232.141.11
+
+Coopération en matière de brevets – Traité
+
+0.232.141.1
 
 4) a)
 
@@ -1275,34 +1318,33 @@ de la demande internationale pour ce qui concerne cet Etat.
 b)
 
 Le retrait de la demande d’examen préliminaire international ou de l’élection
-n’est pas considéré comme un retrait de la demande internationale s’il est effectué avant l’expiration du délai applicable selon l’article 22; toutefois, tout
+n’est pas considéré comme un retrait de la demande internationale s’il est
+effectué avant l’expiration du délai applicable selon l’art. 22; toutefois, tout
 Etat contractant peut prévoir dans sa législation nationale, qu’il n’en ira ainsi
 que si son office national reçoit, dans ce délai, copie de la demande internationale, une traduction (telle qu’elle est prescrite) de ladite demande et la
 taxe nationale.
 
-22
-
-Coopération en matière de brevets – Traité
-
 Art. 38
-
-0.232.141.1
 
 Caractère confidentiel de l’examen préliminaire international
 
 1) Sauf requête ou autorisation du déposant, le Bureau international et l’administration chargée de l’examen préliminaire international ne peuvent permettre à aucun moment, à aucune personne ou administration – à l’exception des offices élus,
 après l’établissement du rapport d’examen préliminaire international – d’avoir accès,
-au sens et aux conditions de l’article 30.4), au dossier de l’examen préliminaire international.
-2) Sous réserve de l’alinéa 1) et des articles 36.1) et 3) et 37.3)b), le Bureau international et l’administration chargée de l’examen préliminaire international ne peuvent donner, sauf requête ou autorisation du déposant, aucune information relative à
-la délivrance ou au refus de délivrance d’un rapport d’examen préliminaire international, ou encore au retrait ou au maintien de la demande d’examen préliminaire international ou d’une élection quelconque.
+au sens et aux conditions de l’art. 30.4), au dossier de l’examen préliminaire international.
+2) Sous réserve de l’al. 1) et des art. 36.1) et 3) et 37.3)b), le Bureau international et
+l’administration chargée de l’examen préliminaire international ne peuvent donner,
+sauf requête ou autorisation du déposant, aucune information relative à la délivrance
+ou au refus de délivrance d’un rapport d’examen préliminaire international, ou
+encore au retrait ou au maintien de la demande d’examen préliminaire international
+ou d’une élection quelconque.
 Art. 39
 
 Copies, traductions et taxes pour les offices élus
 
 1) a33) Si l’élection d’un Etat contractant a été effectuée avant l’expiration du
-dix-neuvième mois à compter de la date de priorité, l’article 22 ne s’applique
+dix-neuvième mois à compter de la date de priorité, l’art. 22 ne s’applique
 pas à cet Etat; le déposant remet à chaque office élu une copie de la demande
-internationale (sauf si la communication visée à l’article 20 a déjà eu lieu) et
+internationale (sauf si la communication visée à l’art. 20 a déjà eu lieu) et
 une traduction (telle qu’elle est prescrite) de cette demande et lui paie (le cas
 échéant) la taxe nationale au plus tard à l’expiration d’un délai de trente mois
 à compter de la date de priorité.
@@ -1311,18 +1353,10 @@ b)
 Toute législation nationale peut, pour l’accomplissement des actes mentionnés au sous-alinéa a), fixer des délais expirant après celui qui figure audit
 sous-alinéa.
 
-2) Les effets prévus à l’article 11.3) cessent dans l’Etat élu avec les mêmes conséquences que celles qui découlent du retrait d’une demande nationale dans cet Etat si
-le déposant n’exécute pas les actes mentionnés à l’alinéa 1)a) dans le délai applicable selon l’alinéa 1)a) ou b).
-3) Tout office élu peut maintenir les effets prévus à l’article 11.3) même lorsque le
-déposant ne remplit pas les conditions prévues à l’alinéa 1)a) ou b).
-Art. 40
+2) Les effets prévus à l’art. 11.3) cessent dans l’Etat élu avec les mêmes conséquences que celles qui découlent du retrait d’une demande nationale dans cet Etat si
+le déposant n’exécute pas les actes mentionnés à l’al. 1)a) dans le délai applicable
+selon l’al. 1)a) ou b).
 
-Suspension de l’examen national et des autres procédures
-
-1) Si l’élection d’un Etat contractant est effectuée avant l’expiration du dix-neuvième mois à compter de la date de priorité, l’article 23 ne s’applique pas à cet Etat
-et son office national, ou tout office agissant pour cet Etat, n’effectue pas l’examen
-et n’engage aucune autre procédure relative à la demande internationale, sous réserve de l’alinéa 2), avant l’expiration du délai applicable selon l’article 39.
-2) Nonobstant les dispositions de l’alinéa 1), tout office élu peut, sur requête expresse du déposant, en tout temps procéder à l’examen et engager toute autre procédure relative à la demande internationale.
 33
 
 Disposition modifiée le 1er janv. 1985 (RO 1984 1538).
@@ -1330,9 +1364,23 @@ Disposition modifiée le 1er janv. 1985 (RO 1984 1538).
 23
 
 0.232.141.1
-Art. 41
 
 Propriété industrielle
+
+3) Tout office élu peut maintenir les effets prévus à l’art. 11.3) même lorsque le
+déposant ne remplit pas les conditions prévues à l’al. 1)a) ou b).
+Art. 40
+
+Suspension de l’examen national et des autres procédures
+
+1) Si l’élection d’un Etat contractant est effectuée avant l’expiration du dix-neuvième mois à compter de la date de priorité, l’art. 23 ne s’applique pas à cet Etat et
+son office national, ou tout office agissant pour cet Etat, n’effectue pas l’examen et
+n’engage aucune autre procédure relative à la demande internationale, sous réserve
+de l’al. 2), avant l’expiration du délai applicable selon l’art. 39.
+2) Nonobstant les dispositions de l’al. 1), tout office élu peut, sur requête expresse
+du déposant, en tout temps procéder à l’examen et engager toute autre procédure
+relative à la demande internationale.
+Art. 41
 
 Modification des revendications, de la description et des dessins
 auprès des offices élus
@@ -1341,8 +1389,8 @@ auprès des offices élus
 les dessins, dans le délai prescrit, auprès de chaque office élu. Aucun office élu ne
 peut délivrer de brevet ni refuser d’en délivrer avant l’expiration de ce délai, sauf
 accord exprès du déposant.
-2) Les modifications ne doivent pas aller au-delà de l’exposé de l’invention qui figure dans la demande internationale telle qu’elle a été déposée, sauf si la législation
-nationale de l’Etat élu le permet expressément.
+2) Les modifications ne doivent pas aller au-delà de l’exposé de l’invention qui
+figure dans la demande internationale telle qu’elle a été déposée, sauf si la législation nationale de l’Etat élu le permet expressément.
 3) Les modifications doivent être conformes à la législation nationale de l’Etat élu
 pour tout ce qui n’est pas fixé par le présent traité ou par le règlement d’exécution34.
 4) Lorsque l’office élu exige une traduction de la demande internationale, les modifications doivent être établies dans la langue de la traduction.
@@ -1361,20 +1409,8 @@ Art. 43
 
 Recherche de certains titres de protection
 
-Le déposant peut indiquer, conformément au règlement d’exécution35, que sa demande internationale tend à la délivrance d’un certificat d’auteur d’invention, d’un
-certificat d’utilité ou d’un modèle d’utilité et non à celle d’un brevet, ou à la délivrance d’un brevet ou certificat d’addition, d’un certificat d’auteur d’invention additionnel ou d’un certificat d’utilité additionnel, dans tout Etat désigné ou élu dont la
-législation prévoit la délivrance de certificats d’auteur d’invention, de certificats
-d’utilité, de modèles d’utilité, de brevets ou certificats d’addition, de certificats
-d’auteur d’invention additionnels ou de certificats d’utilité additionnels; les effets
-découlant de cette indication sont déterminés par le choix effectué par le déposant.
-Aux fins du présent article et de toute règle y relative, l’article 2.ii) ne s’applique
-pas.
-Art. 44
-
-Recherche de deux titres de protection
-
-Pour tout Etat désigné ou élu dont la législation permet qu’une demande tendant à la
-délivrance d’un brevet ou de l’un des autres titres de protection mentionnés à
+Le déposant peut indiquer, conformément au règlement d’exécution35, que sa
+demande internationale tend à la délivrance d’un certificat d’auteur d’invention,
 34
 35
 
@@ -1387,14 +1423,28 @@ Coopération en matière de brevets – Traité
 
 0.232.141.1
 
+d’un certificat d’utilité ou d’un modèle d’utilité et non à celle d’un brevet, ou à la
+délivrance d’un brevet ou certificat d’addition, d’un certificat d’auteur d’invention
+additionnel ou d’un certificat d’utilité additionnel, dans tout Etat désigné ou élu dont
+la législation prévoit la délivrance de certificats d’auteur d’invention, de certificats
+d’utilité, de modèles d’utilité, de brevets ou certificats d’addition, de certificats
+d’auteur d’invention additionnels ou de certificats d’utilité additionnels; les effets
+découlant de cette indication sont déterminés par le choix effectué par le déposant.
+Aux fins du présent article et de toute règle y relative, l’art. 2.ii) ne s’applique pas.
+Art. 44
+
+Recherche de deux titres de protection
+
+Pour tout Etat désigné ou élu dont la législation permet qu’une demande tendant à la
+délivrance d’un brevet ou de l’un des autres titres de protection mentionnés à
 l’article 43 puisse également viser un autre de ces titres de protection, le déposant
 peut indiquer, conformément au règlement d’exécution36, les deux titres de protection dont il demande la délivrance; les effets qui en découlent sont déterminés par les
-indications du déposant. Aux fins du présent article, l’article 2.ii) ne s’applique pas.
+indications du déposant. Aux fins du présent article, l’art. 2.ii) ne s’applique pas.
 Art. 45
 
 Traité de brevet régional
 
-1) Tout traité prévoyant la délivrance d’un brevet régional («traité de brevet régional») et donnant à toute personne, autorisée par l’article 9 à déposer des demandes
+1) Tout traité prévoyant la délivrance d’un brevet régional («traité de brevet régional») et donnant à toute personne, autorisée par l’art. 9 à déposer des demandes
 internationales, le droit de déposer des demandes tendant à la délivrance de tels brevets peut stipuler que les demandes internationales contenant la désignation ou
 l’élection d’un Etat partie à la fois au traité de brevet régional et au présent traité
 peuvent être déposées en vue de la délivrance de brevets régionaux.
@@ -1406,21 +1456,34 @@ Art. 46
 Traduction incorrecte de la demande internationale
 
 Si, en raison d’une traduction incorrecte de la demande internationale, l’étendue
-d’un brevet délivré à la suite de cette demande dépasse l’étendue de la demande internationale dans sa langue d’origine, les autorités compétentes de l’Etat contractant
-considéré peuvent limiter en conséquence et d’une manière rétroactive l’étendue du
-brevet et déclarer qu’il est nul et non avenu dans la mesure où son étendue dépasse
-celle de la demande internationale dans sa langue d’origine.
+d’un brevet délivré à la suite de cette demande dépasse l’étendue de la demande
+internationale dans sa langue d’origine, les autorités compétentes de l’Etat contractant considéré peuvent limiter en conséquence et d’une manière rétroactive l’étendue
+du brevet et déclarer qu’il est nul et non avenu dans la mesure où son étendue
+dépasse celle de la demande internationale dans sa langue d’origine.
 Art. 47
 
 Délais
 
-1) Le calcul des délais prévus dans le présent traité est fixé par le réglement
+1) Le calcul des délais prévus dans le présent traité est fixé par le règlement
 d’exécution37.
+
+36
+37
+
+RS 0.232.141.11
+RS 0.232.141.11
+
+25
+
+0.232.141.1
+
+Propriété industrielle
+
 2) a)
 
-Tous les délais fixés dans les chapitres I et II du présent traité peuvent, en
-dehors de toute revision selon l’article 60, être modifiés par décision des
-Etats contractants.
+Tous les délais fixés dans les chap. I et II du présent traité peuvent, en
+dehors de toute revision selon l’art. 60, être modifiés par décision des Etats
+contractants.
 
 b)
 
@@ -1436,22 +1499,10 @@ Art. 48
 Retards dans l’observation de certains délais
 
 1) Lorsqu’un délai, fixé dans le présent traité ou dans le règlement d’exécution38,
-n’est pas observé pour cause d’interruption des services postaux, de perte ou de retard inévitables du courrier, ce délai est considéré comme observé dans les cas préci36
-37
-38
-
-RS 0.232.141.11
-RS 0.232.141.11
-RS 0.232.141.11
-
-25
-
-0.232.141.1
-
-Propriété industrielle
-
-sés au règlement d’exécution et sous réserve que soient remplies les conditions de
-preuve et autres conditions prescrites dans ledit règlement.
+n’est pas observé pour cause d’interruption des services postaux, de perte ou de
+retard inévitables du courrier, ce délai est considéré comme observé dans les cas
+précisés au règlement d’exécution et sous réserve que soient remplies les conditions
+de preuve et autres conditions prescrites dans ledit règlement.
 2) a)
 
 Tout Etat contractant doit, pour ce qui le concerne, excuser pour des motifs
@@ -1484,8 +1535,18 @@ principalement de brevets et de demandes publiées.
 2) Le Bureau international peut fournir ces services d’information soit directement,
 soit par l’intermédiaire d’une ou de plusieurs administrations chargées de la recherche internationale ou d’autres institutions spécialisées, nationales ou internationales,
 avec lesquelles il aura pu conclure des accords.
-3) Les services d’information fonctionnent de manière à faciliter tout particulièrement l’acquisition, par les Etats contractants qui sont des pays en voie de développement, des connaissances techniques et de la technologie, y compris le
-«know-how» publié disponible.
+
+38
+
+26
+
+RS 0.232.141.11
+
+Coopération en matière de brevets – Traité
+
+0.232.141.1
+
+3) Les services d’information fonctionnent de manière à faciliter tout particulièrement l’acquisition, par les Etats contractants qui sont des pays en voie de développement, des connaissances techniques et de la technologie, y compris le «knowhow» publié disponible.
 4) Les services d’information peuvent être obtenus par les gouvernements des Etats
 contractants, par leurs nationaux et par les personnes qui sont domiciliées sur leur
 territoire. L’Assemblée peut décider d’étendre ces services à d’autres intéressés.
@@ -1493,27 +1554,21 @@ territoire. L’Assemblée peut décider d’étendre ces services à d’autres
 
 Tout service fourni aux gouvernements des Etats contractants doit l’être à
 son prix de revient; toutefois, pour les gouvernements des Etats contractants
-qui sont des pays en voie de développement, le service est fourni audessous
+qui sont des pays en voie de développement, le service est fourni au-dessous
 de ce prix si la différence peut être couverte par les bénéfices réalisés sur la
 prestation de services à des destinataires autres que les gouvernements
-d’Etats contractants ou par les moyens mentionnés à l’article 51.4).
+d’Etats contractants ou par les moyens mentionnés à l’art. 51.4).
 
 b)
 
 Le prix de revient visé au sous-alinéa a) doit être entendu comme consistant
 dans les frais qui s’ajoutent à ceux que l’office national ou l’administration
-
-26
-
-Coopération en matière de brevets – Traité
-
-0.232.141.1
-
 chargée de la recherche internationale doivent engager de toute façon pour
 s’acquitter de leurs tâches.
+
 6) Les détails relatifs à l’application du présent article sont réglementés par décisions de l’Assemblée et, dans les limites fixées par cette dernière, par les groupes de
 travail qu’elle pourra instituer à cette fin.
-7) Si elle l’estime nécessaire, l’Assemblée recommande d’autres modes de financement pour compléter ceux qui sont prévus à l’alinéa 5).
+7) Si elle l’estime nécessaire, l’Assemblée recommande d’autres modes de financement pour compléter ceux qui sont prévus à l’al. 5).
 Art. 51
 
 Assistance technique
@@ -1527,27 +1582,34 @@ assurer une représentation appropriée des pays en voie de développement.
 
 b)
 
-Le Directeur général invite, de sa propre initiative ou sur la requête du Comité, des représentants des organisations intergouvernementales s’occupant
-d’assistance technique aux pays en voie de développement à prendre part
-aux travaux du Comité.
+Le Directeur général invite, de sa propre initiative ou sur la requête du
+Comité, des représentants des organisations intergouvernementales s’occupant d’assistance technique aux pays en voie de développement à prendre
+part aux travaux du Comité.
 
 3) a)
 
-Le Comité a pour tâche l’organisation et la supervision de l’assistance technique accordée aux Etats contractants qui sont des pays en voie de développement, afin de développer leurs systèmes de brevets, soit au niveau
-national, soit au niveau régional.
+Le Comité a pour tâche l’organisation et la supervision de l’assistance technique accordée aux Etats contractants qui sont des pays en voie de développement, afin de développer leurs systèmes de brevets, soit au niveau national, soit au niveau régional.
 
 b)
 
 L’assistance technique comprend notamment la formation de spécialistes, la
-mise à disposition d’experts et la fourniture d’équipements à des fins de démonstration et de fonctionnement.
+mise à disposition d’experts et la fourniture d’équipements à des fins de
+démonstration et de fonctionnement.
 
-4) En vue du financement de projets entrant dans le cadre du présent article, le Bureau international s’efforce de conclure des accords, d’une part avec des organisations internationales de financement et des organisations intergouvernementales, en
+4) En vue du financement de projets entrant dans le cadre du présent article, le
+Bureau international s’efforce de conclure des accords, d’une part avec des organisations internationales de financement et des organisations intergouvernementales, en
 particulier avec l’Organisation des Nations Unies, les agences des Nations Unies
+27
+
+0.232.141.1
+
+Propriété industrielle
+
 ainsi qu’avec les institutions spécialisées des Nations Unies ayant compétence en
 matière d’assistance technique, de même que, d’autre part, avec les gouvernements
 des Etats bénéficiaires de l’assistance technique.
-5) Les détails relatifs à l’application du présent article sont réglementés par décisions
-de l’Assemblée et, dans les limites fixées par cette dernière, par les groupes de travail qu’elle pourra instituer à cette fin.
+5) Les détails relatifs à l’application du présent article sont réglementés par décisions de l’Assemblée et, dans les limites fixées par cette dernière, par les groupes de
+travail qu’elle pourra instituer à cette fin.
 Art. 52
 
 Rapports avec les autres dispositions du, traité
@@ -1555,12 +1617,6 @@ Rapports avec les autres dispositions du, traité
 Aucune disposition du présent chapitre n’affecte les dispositions financières figurant
 dans les autres chapitres du présent traité. Ces dispositions ne sont pas applicables au
 présent chapitre ni à sa mise en œuvre.
-
-27
-
-0.232.141.1
-
-Propriété industrielle
 
 Chapitre V
 Dispositions administratives
@@ -1570,8 +1626,8 @@ Assemblée
 
 1) a)
 
-L’Assemblée est composée des Etats contractants, sous réserve de l’article
-57.8).
+L’Assemblée est composée des Etats contractants, sous réserve de
+l’art. 57.8).
 
 b)
 
@@ -1589,20 +1645,30 @@ des conférences de revision;
 iv) examine et approuve les rapports et les activités du Directeur général
 relatifs à l’Union et lui donne toutes directives utiles concernant les
 questions de la compétence de l’Union;
-v) examine et approuve les rapports et les activités du Comité exécutif établi conformément à l’alinéa 9) et lui donne des directives;
+v) examine et approuve les rapports et les activités du Comité exécutif établi conformément à l’al. 9) et lui donne des directives;
 vi) arrête le programme, adopte le budget triennal de l’Union et approuve
 ses comptes de clôture;
 vii) adopte le règlement financier de l’Union;
 viii) crée les comités et groupes de travail qu’elle juge utiles à la réalisation
 des objectifs de l’Union;
-ix) décide quels sont les Etats non contractants et, sous réserve de l’alinéa
-8), quelles sont les organisations intergouvernementales et internationales non gouvernementales qui peuvent être admis à ses réunions en
-qualité d’observateurs;
-x) entreprend toute autre action appropriée en vue d’atteindre les objectifs
-de l’Union et s’acquitte de toutes autres fonctions utiles dans le cadre
-du présent traité.
+ix) décide quels sont les Etats non contractants et, sous réserve de l’al. 8),
+quelles sont les organisations intergouvernementales et internationales
+non gouvernementales qui peuvent être admis à ses réunions en qualité
+d’observateurs;
+
+28
+
+Coopération en matière de brevets – Traité
+
+x)
 
 b)
+
+0.232.141.1
+
+entreprend toute autre action appropriée en vue d’atteindre les objectifs
+de l’Union et s’acquitte de toutes autres fonctions utiles dans le cadre
+du présent traité.
 
 Sur les questions qui intéressent également d’autres unions administrées par
 l’Organisation, l’Assemblée statue après avoir pris connaissance de l’avis du
@@ -1612,30 +1678,27 @@ Comité de coordination de l’Organisation.
 celui-ci.
 4) Chaque Etat contractant dispose d’une voix.
 5) a)
-b)
-
-28
 
 La moitié des Etats contractants constitue le quorum.
-Si ce quorum n’est pas atteint, l’Assemblée peut prendre des décisions; toutefois, ces décisions, à l’exception de celles qui concernent sa procédure, ne
-deviennent exécutoires que si le quorum et la majorité requis sont atteints
 
-Coopération en matière de brevets – Traité
-
-0.232.141.1
-
-par le moyen du vote par correspondance prévu par le règlement
-d’exécution39.
-6) a)
 b)
 
-Sous réserve des articles 47.2)b), 58.2)b), 58.3) et 61.2)b), les décisions de
+Si ce quorum n’est pas atteint, l’Assemblée peut prendre des décisions; toutefois, ces décisions, à l’exception de celles qui concernent sa procédure, ne
+deviennent exécutoires que si le quorum et la majorité requis sont atteints
+par le moyen du vote par correspondance prévu par le règlement d’exécution39.
+
+6) a)
+
+Sous réserve des art. 47.2)b), 58.2)b), 58.3) et 61.2)b), les décisions de
 l’Assemblée sont prises à la majorité des deux tiers des votes exprimés.
+
+b)
+
 L’abstention n’est pas considérée comme un vote.
 
-7) S’il s’agit de questions intéressant exclusivement les Etats liés par le chapitre II,
-toute référence aux Etats contractants figurant aux alinéas 4), 5) et 6) est considérée
-comme s’appliquant seulement aux Etats liés par le chapitre II.
+7) S’il s’agit de questions intéressant exclusivement les Etats liés par le chap. II,
+toute référence aux Etats contractants figurant aux al. 4), 5) et 6) est considérée
+comme s’appliquant seulement aux Etats liés par le chap. II.
 8) Toute organisation intergouvernementale nommée en tant qu’administration
 chargée de la recherche internationale ou en tant qu’administration chargée de
 l’examen préliminaire international est admise en qualité d’observateur aux réunions
@@ -1652,25 +1715,6 @@ b)41 L’Assemblée se réunit en session extraordinaire sur convocation adress�
 par le Directeur général, à la demande du Comité exécutif ou à la demande
 d’un quart des Etats contractants.
 12) L’assemblée adopte son règlement intérieur.
-Art. 54
-
-Comité exécutif
-
-1) Lorsque l’Assemblée aura établi un Comité exécutif, il sera soumis aux dispositions suivantes.
-2) a)
-
-Sous réserve de l’article 57.8), le Comité exécutif est composé des Etats élus
-par l’Assemblée parmi les Etats membres de celle-ci.
-
-b)
-
-Le gouvernement de chaque Etat membre du Comité exécutif est représenté
-par un délégué, qui peut être assisté de suppléants, de conseillers et
-d’experts.
-
-3) Le nombre des Etats membres du Comité exécutif correspond au quart du nombre des Etats membres de l’Assemblée. Dans le calcul des sièges à pourvoir, le reste
-subsistant après la division par quatre n’est pas pris en considération.
-
 39
 40
 41
@@ -1682,9 +1726,26 @@ Anciennement let. c.
 29
 
 0.232.141.1
+Art. 54
 
 Propriété industrielle
 
+Comité exécutif
+
+1) Lorsque l’Assemblée aura établi un Comité exécutif, il sera soumis aux dispositions suivantes.
+2) a)
+
+Sous réserve de l’art. 57.8), le Comité exécutif est composé des Etats élus
+par l’Assemblée parmi les Etats membres de celle-ci.
+
+b)
+
+Le gouvernement de chaque Etat membre du Comité exécutif est représenté
+par un délégué, qui peut être assisté de suppléants, de conseillers et
+d’experts.
+
+3) Le nombre des Etats membres du Comité exécutif correspond au quart du nombre des Etats membres de l’Assemblée. Dans le calcul des sièges à pourvoir, le reste
+subsistant après la division par quatre n’est pas pris en considération.
 4) Lors de l’élection des membres du Comité exécutif, l’Assemblée tient compte
 d’une répartition géographique équitable.
 5) a)
@@ -1706,7 +1767,8 @@ L’Assemblée réglemente les modalités de l’élection et de la réélection
 
 Le Comité exécutif:
 i) prépare le projet d’ordre du jour de l’Assemblée;
-ii) soumet à l’Assemblée des propositions relatives aux projets de programme et de budget biennal42 de l’Union préparés par le Directeur général;
+ii) soumet à l’Assemblée des propositions relatives aux projets de programme et de budget biennal42 de l’Union préparés par le Directeur
+général;
 iii) ...43
 iv) soumet à l’Assemblée, avec les commentaires appropriés, les rapports
 périodiques du Directeur général et les rapports annuels de vérification
@@ -1724,6 +1786,18 @@ Sur les questions qui intéressent également d’autres unions administrées pa
 l’Organisation, le Comité exécutif statue après avoir pris connaissance de
 l’avis du Comité de coordination de l’Organisation.
 
+42
+43
+
+30
+
+Disposition modifiée le 3 mai 1984 (RO 1984 566).
+Disposition abrogée le 3 mai 1984 (RO 1984 566).
+
+Coopération en matière de brevets – Traité
+
+0.232.141.1
+
 7) a)
 
 Le Comité exécutif se réunit une fois par an en session ordinaire, sur convocation du Directeur général, autant que possible pendant la même période et
@@ -1735,16 +1809,9 @@ Le Comité exécutif se réunit en session extraordinaire sur convocation adress
 son président ou d’un quart de ses membres.
 
 8) a)
-
-42
-43
-
-30
-
-Chaque Etat membre du Comité exécutif dispose d’une voix.
-
 b)
 
+Chaque Etat membre du Comité exécutif dispose d’une voix.
 La moitié des Etats membres du Comité exécutif constitue le quorum.
 
 c)
@@ -1760,13 +1827,6 @@ e)
 Un délégué ne peut représenter qu’un seul Etat et ne peut voter qu’au nom
 de celui-ci.
 
-Disposition modifiée le 3 mai 1984 (RO 1984 566).
-Disposition abrogée le 3 mai 1984 (RO 1984 566).
-
-Coopération en matière de brevets – Traité
-
-0.232.141.1
-
 9) Les Etats contractants qui ne sont pas membres du Comité exécutif sont admis à
 ses réunions en qualité d’observateurs, de même que toute organisation intergouvernementale nommée en tant qu’administration chargée de la recherche internationale
 ou en tant qu’administration chargée de l’examen préliminaire international.
@@ -1775,7 +1835,8 @@ Art. 55
 
 Bureau international
 
-1) Les tâches administratives incombant à l’Union sont assurées par le Bureau international.
+1) Les tâches administratives incombant à l’Union sont assurées par le Bureau
+international.
 2) Le Bureau international assure le secrétariat des divers organes de l’Union.
 3) Le Directeur général est le plus haut fonctionnaire de l’Union et la représente.
 4) Le Bureau international publie une gazette et les autres publications indiquées
@@ -1797,7 +1858,16 @@ b)
 
 Le Bureau international peut consulter des organisations intergouvernementales et internationales non gouvernementales sur la préparation des conférences de revision.
 
+44
+
+RS 0.232.141.11
+
+31
+
+0.232.141.1
 c)
+
+Propriété industrielle
 
 Le Directeur général et les personnes désignées par lui prennent part, sans
 droit de vote, aux délibérations dans les conférences de revision.
@@ -1816,19 +1886,9 @@ b)
 
 Les administrations chargées de la recherche internationale ou de l’examen
 préliminaire international sont ex officio membres du Comité. Lorsqu’une
-
-44
-
-RS 0.232.141.11
-
-31
-
-0.232.141.1
-
-Propriété industrielle
-
 telle administration est l’office national d’un Etat contractant, celui-ci ne
 peut avoir d’autre représentation au Comité.
+
 c)
 
 Si le nombre des Etats contractants le permet, le nombre total des membres
@@ -1866,10 +1926,16 @@ tous les avis et recommandations du Comité. Il peut y joindre ses commentaires.
 b)
 
 Le Comité exécutif peut exprimer ses opinions quant à tout avis ou recommandation ou à toute autre activité du Comité et peut inviter ce dernier à
+
+32
+
+Coopération en matière de brevets – Traité
+
+0.232.141.1
+
 étudier des questions relevant de sa compétence et à faire rapport à leur
 sujet. Le Comité exécutif peut soumettre à l’Assemblée, avec des commentaires appropriés, les avis, recommandations et rapports du Comité.
-
-7) Jusqu’à l’établissement du Comité exécutif, les références à ce dernier qui figurent à l’alinéa 6) sont considérées comme se rapportant à l’Assemblée.
+7) Jusqu’à l’établissement du Comité exécutif, les références à ce dernier qui figurent à l’al. 6) sont considérées comme se rapportant à l’Assemblée.
 8) L’Assemblée arrête les détails relatifs à la procédure du Comité.
 Art. 57
 
@@ -1881,17 +1947,11 @@ L’Union a un budget.
 
 b)
 
-32
-
 Le budget de l’Union comprend les recettes et les dépenses propres à
 l’Union ainsi que sa contribution au budget des dépenses communes aux
 unions administrées par l’Organisation.
 
-Coopération en matière de brevets – Traité
-
 c)
-
-0.232.141.1
 
 Sont considérées comme dépenses communes aux unions les dépenses qui
 ne sont pas attribuées exclusivement à l’Union, mais également à une ou
@@ -1901,8 +1961,7 @@ présentent pour elle.
 
 2) Le budget de l’Union est arrêté compte tenu des exigences de coordination avec
 les budgets des autres unions administrées par l’Organisation.
-3) Sous réserve de l’alinéa 5), le budget de l’Union est financé par les ressources
-suivantes:
+3) Sous réserve de l’al. 5), le budget de l’Union est financé par les ressources suivantes:
 i)
 
 les taxes et sommes dues pour les services rendus par le Bureau international
@@ -1916,7 +1975,8 @@ l’Union et les droits afférents à ces publications;
 iii) les dons, legs et subventions;
 iv) les loyers, intérêts et autres revenus divers.
 4) Le montant des taxes et sommes dues au Bureau international ainsi que le prix de
-vente de ses publications sont fixés de manière à couvrir normalement toutes les dépenses occasionnées au Bureau international par l’administration du présent traité.
+vente de ses publications sont fixés de manière à couvrir normalement toutes les
+dépenses occasionnées au Bureau international par l’administration du présent traité.
 5) a)
 
 Si un exercice budgétaire se clôt avec un déficit, les Etats membres, sous
@@ -1925,14 +1985,21 @@ déficit.
 
 b)
 
-L’Assemblée arrête la contribution de chaque Etat contractant, en tenant dûment compte du nombre des demandes internationales qui sont parvenues de
-chacun d’eux au cours de l’année considérée.
+L’Assemblée arrête la contribution de chaque Etat contractant, en tenant
+dûment compte du nombre des demandes internationales qui sont parvenues
+de chacun d’eux au cours de l’année considérée.
 
 c)
 
 Si le déficit peut être couvert provisoirement en tout ou en partie par d’autres
 moyens, l’Assemblée peut, dans cette mesure, décider de le reporter et de ne
 pas demander de contributions aux Etats contractants.
+
+33
+
+0.232.141.1
+
+Propriété industrielle
 
 d)
 
@@ -1953,19 +2020,14 @@ budget de l’année précédente est reconduit selon les modalités prévues pa
 
 L’Union possède un fonds de roulement constitué par un versement unique
 effectué par chaque Etat contractant. Si le fonds devient insuffisant,
-33
-
-0.232.141.1
-
-Propriété industrielle
-
 l’Assemblée prend les mesures nécessaires à son augmentation. Si une partie
 de ce fonds n’est plus nécessaire, elle est remboursée aux Etats contractants.
+
 b)
 
 Le montant du versement initial de chaque Etat contractant au fonds précité
 ou de sa participation à l’augmentation de celui-ci est fixé par l’Assemblée
-sur la base de principes semblables à ceux qui sont prévus à l’alinéa 5)b).
+sur la base de principes semblables à ceux qui sont prévus à l’al. 5)b).
 
 c)
 
@@ -1980,7 +2042,8 @@ contractant, compte tenu des dates de ces versements.
 8) a)
 
 L’accord de siège conclu avec l’Etat sur le territoire duquel l’Organisation a
-son siège prévoit que, si le fonds de roulement est insuffisant, cet Etat accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
+son siège prévoit que, si le fonds de roulement est insuffisant, cet Etat
+accorde des avances. Le montant de ces avances et les conditions dans lesquelles elles sont accordées font l’objet, dans chaque cas, d’accords séparés
 entre l’Etat en cause et l’Organisation. Aussi longtemps qu’il est tenu
 d’accorder des avances, cet Etat dispose ex officio d’un siège à l’Assemblée
 et au Comité exécutif.
@@ -1988,10 +2051,18 @@ et au Comité exécutif.
 b)
 
 L’Etat visé au sous-alinéa a) et l’Organisation ont chacun le droit de dénoncer l’engagement d’accorder des avances moyennant notification par écrit.
-La dénonciation prend effet trois ans après la fin de l’année au cours de laquelle elle a été notifiée.
+La dénonciation prend effet trois ans après la fin de l’année au cours de
+laquelle elle a été notifiée.
 
 9) La vérification des comptes est assurée, selon les modalités prévues par le règlement financier, par un ou plusieurs Etats contractants ou par des contrôleurs extérieurs. Ils sont, avec leur consentement, désignés par l’Assemblée.
+
+34
+
+Coopération en matière de brevets – Traité
+
 Art. 58
+
+0.232.141.1
 
 Règlement d’exécution
 
@@ -2013,17 +2084,13 @@ L’Assemblée peut modifier le règlement d’exécution.
 
 b)
 
-Sous réserve de l’alinéa 3), les modifications exigent la majorité des trois
-quarts des votes exprimés.
+Sous réserve de l’al. 3), les modifications exigent la majorité des trois quarts
+des votes exprimés.
 
 3) a)
 
 Le règlement d’exécution précise les règles qui ne peuvent être modifiées
 que:
-
-45
-
-34
 
 i)
 
@@ -2032,18 +2099,12 @@ par décision unanime, ou
 ii)
 
 à la condition qu’un désaccord ne soit manifesté ni par un des Etats contractants dont l’office national fonctionne en tant qu’administration chargée de
-
-RS 0.232.141.11
-
-Coopération en matière de brevets – Traité
-
-0.232.141.1
-
 la recherche internationale ou de l’examen préliminaire international, ni,
 lorsqu’une telle administration est une organisation intergouvernementale,
 par l’Etat contractant membre de cette organisation mandaté à cet effet par
 les autres Etats membres réunis au sein de l’organisme compétent de cette
 organisation.
+
 b)
 
 Pour que l’une quelconque de ces règles puisse, à l’avenir, être soustraite
@@ -2065,7 +2126,19 @@ Art. 59
 
 Différends
 
-Sous réserve de l’article 64.5), tout différend entre deux ou plusieurs Etats contractants concernant l’interprétation ou l’application du présent traité et du règlement
+Sous réserve de l’art. 64.5), tout différend entre deux ou plusieurs Etats contractants
+concernant l’interprétation ou l’application du présent traité et du règlement
+
+45
+
+RS 0.232.141.11
+
+35
+
+0.232.141.1
+
+Propriété industrielle
+
 d’exécution46 qui ne sera pas réglé par voie de négociation peut être porté par l’un
 quelconque des Etats en cause devant la Cour internationale de Justice par voie de
 requête conforme au Statut de la Cour47, à moins que les Etats en cause ne conviennent d’un autre mode de règlement. Le Bureau international sera informé par l’Etat
@@ -2083,30 +2156,18 @@ conférences spéciales des Etats contractants.
 2) La convocation d’une conférence de revision est décidée par l’Assemblée.
 3) Toute organisation intergouvernementale nommée en tant qu’administration
 chargée de la recherche internationale ou en tant qu’administration chargée de
-46
-47
-
-RS 0.232.141.11
-RS 0.193.501
-
-35
-
-0.232.141.1
-
-Propriété industrielle
-
 l’examen préliminaire international est admise en qualité d’observateur à toute
 conférence de revision.
-4) Les articles 53.5), 9) et 11), 54, 55.4) à 8), 56 et 57 peuvent être modifiés soit par
-une conférence de revision, soit d’après les dispositions de l’article 61.
+4) Les art. 53.5), 9) et 11), 54, 55.4) à 8), 56 et 57 peuvent être modifiés soit par une
+conférence de revision, soit d’après les dispositions de l’art. 61.
 Art. 61
 
 Modification de certaines dispositions du traité
 
 1) a)
 
-Des propositions de modification des articles 53.5), 9) et 11), 54, 55.4) à 8),
-56 et 57 peuvent être présentées par tout Etat membre de l’Assemblée, par le
+Des propositions de modification des art. 53.5), 9) et 11), 54, 55.4) à 8), 56
+et 57 peuvent être présentées par tout Etat membre de l’Assemblée, par le
 Comité exécutif ou par le Directeur général.
 
 b)
@@ -2116,8 +2177,7 @@ contractants six mois au moins avant d’être soumises à l’examen de l’Ass
 
 2) a)
 
-Toute modification des articles visés à l’alinéa 1) est adoptée par
-l’Assemblée.
+Toute modification des articles visés à l’al. 1) est adoptée par l’Assemblée.
 
 b)
 
@@ -2125,22 +2185,37 @@ L’adoption requiert les trois quarts des votes exprimés.
 
 3) a)
 
-Toute modification des articles visés à l’alinéa 1) entre en vigueur un mois
-après la réception par le Directeur général des notifications écrites
-d’acceptation, effectuée en conformité avec leurs règles constitutionnelles
-respectives, de la part des trois quarts des Etats qui étaient membres de
-l’Assemblée au moment où la modification a été adoptée.
+Toute modification des articles visés à l’al. 1) entre en vigueur un mois après
+la réception par le Directeur général des notifications écrites d’acceptation,
+effectuée en conformité avec leurs règles constitutionnelles respectives, de la
+part des trois quarts des Etats qui étaient membres de l’Assemblée au
+moment où la modification a été adoptée.
 
 b)
 
 Toute modification de ces articles ainsi acceptée lie tous les Etats qui sont
 membres de l’Assemblée au moment où la modification entre en vigueur,
-étant entendu que toute modification qui augmente les obligations financières des Etats contractants ne lie que ceux d’entre eux qui ont notifié leur acceptation de ladite modification.
+étant entendu que toute modification qui augmente les obligations financiè-
 
+46
+47
+
+36
+
+RS 0.232.141.11
+RS 0.193.501
+
+Coopération en matière de brevets – Traité
+
+0.232.141.1
+
+res des Etats contractants ne lie que ceux d’entre eux qui ont notifié leur
+acceptation de ladite modification.
 c)
 
 Toute modification acceptée conformément au sous-alinéa a) lie tous les
-Etats qui deviennent membres de l’Assemblée après la date à laquelle la modification est entrée en vigueur conformément au sous-alinéa a).
+Etats qui deviennent membres de l’Assemblée après la date à laquelle la
+modification est entrée en vigueur conformément au sous-alinéa a).
 
 Chapitre VIII
 Clauses finales
@@ -2160,25 +2235,18 @@ le dépôt d’un instrument d’adhésion.
 
 2) Les instruments de ratification ou d’adhésion sont déposés auprès du Directeur
 général.
-
-36
-
-Coopération en matière de brevets – Traité
-
-0.232.141.1
-
-3) Les dispositions de l’article 24 de l’Acte de Stockholm de la Convention de Paris
+3) Les dispositions de l’art. 24 de l’Acte de Stockholm de la Convention de Paris
 pour la protection de la propriété industrielle48 s’appliquent au présent traité.
-4) L’alinéa 3) ne saurait en aucun cas être interprété comme impliquant la reconnaissance ou l’acceptation tacite par l’un quelconque des Etats contractants de la
+4) L’al. 3) ne saurait en aucun cas être interprété comme impliquant la reconnaissance ou l’acceptation tacite par l’un quelconque des Etats contractants de la
 situation de fait de tout territoire auquel le présent traité est rendu applicable par un
 autre Etat contractant en vertu dudit alinéa.
 Art. 63
-
-Entrée en vigueur du traité
-
 1) a)
 
-Sous réserve des dispositions de l’alinéa 3), le présent traité entre en vigueur
+48
+
+Entrée en vigueur du traité
+Sous réserve des dispositions de l’al. 3), le présent traité entre en vigueur
 trois mois après que huit Etats ont déposé leurs instruments de ratification ou
 d’adhésion, à condition que quatre au moins de ces Etats remplissent lune
 des conditions suivantes:
@@ -2186,61 +2254,56 @@ i) le nombre des demandes déposées dans l’Etat en cause est supérieur à
 quarante mille selon les statistiques annuelles les plus récentes publiées
 par le Bureau international;
 ii) les nationaux de l’Etat en cause ou les personnes qui y sont domiciliées
-ont, selon les statistiques annuelles les plus récentes publiées par le Bureau international, déposé dans un pays étranger au moins mille demandes;
+ont, selon les statistiques annuelles les plus récentes publiées par le
+Bureau international, déposé dans un pays étranger au moins mille
+demandes;
 iii) l’office national de l’Etat en cause a reçu de nationaux de pays étrangers ou de personnes domiciliées dans de tels pays, selon les statistiques
 annuelles les plus récentes publiées par le Bureau international, au
 moins dix mille demandes.
 
-b)
-
-Aux fins du présent alinéa, l’expression «demandes» n’englobe pas les demandes de modèles d’utilité.
-
-2) Sous réserve de l’alinéa 3), tout Etat qui ne devient pas partie au présent traité au
-moment de l’entrée en vigueur selon l’alinéa 1) est lié par le présent traité trois mois
-après la date à laquelle il a déposé son instrument de ratification ou d’adhésion.
-3) Les dispositions du chapitre II et les règles correspondantes du règlement
-d’exécution49 annexé au présent traité ne sont toutefois applicables qu’à la date à
-laquelle trois Etats remplissant l’une au moins des conditions énumérées à l’alinéa 1)
-sont devenus parties au présent traité sans déclarer, selon l’article 64.1), qu’ils
-n’entendent pas être liés par les dispositions du chapitre II. Cette date ne peut toutefois être antérieure à celle de l’entrée en vigueur initiale selon l’alinéa 1).
-Art. 64
-
-Réserves
-
-1) a)
-
-Tout Etat peut déclarer qu’il n’est pas lié par les dispositions du chapitre II.
-
-b)
-
-Les Etats faisant une déclaration selon le sous-alinéa a) ne sont pas liés par
-les dispositions du chapitre II et par les dispositions correspondantes du réglement d’exécution50.
-
-48
-49
-50
-
 RS 0.232.04
-RS 0.232.141.11
-RS 0.232.141.11
 
 37
 
 0.232.141.1
-2) a)
+b)
 
 Propriété industrielle
 
-Tout Etat qui n’a pas fait une déclaration selon l’alinéa 1)a) peut déclarer
-que:
-i) il n’est pas lié par les dispositions de l’article 39.1) concernant la remise
+Aux fins du présent alinéa, l’expression «demandes» n’englobe pas les
+demandes de modèles d’utilité.
+
+2) Sous réserve de l’al. 3), tout Etat qui ne devient pas partie au présent traité au
+moment de l’entrée en vigueur selon l’al. 1) est lié par le présent traité trois mois
+après la date à laquelle il a déposé son instrument de ratification ou d’adhésion.
+3) Les dispositions du chapitre II et les règles correspondantes du règlement
+d’exécution49 annexé au présent traité ne sont toutefois applicables qu’à la date à
+laquelle trois Etats remplissant l’une au moins des conditions énumérées à l’al. 1)
+sont devenus parties au présent traité sans déclarer, selon l’art. 64.1), qu’ils
+n’entendent pas être liés par les dispositions du chap. II. Cette date ne peut toutefois
+être antérieure à celle de l’entrée en vigueur initiale selon l’al. 1).
+Art. 64
+1) a)
+
+Réserves
+Tout Etat peut déclarer qu’il n’est pas lié par les dispositions du chap. II.
+
+b)
+
+Les Etats faisant une déclaration selon le sous-alinéa a) ne sont pas liés par
+les dispositions du chap. II et par les dispositions correspondantes du règlement d’exécution50.
+
+2) a)
+
+Tout Etat qui n’a pas fait une déclaration selon l’al. 1)a) peut déclarer que:
+i) il n’est pas lié par les dispositions de l’art. 39.1) concernant la remise
 d’une copie de la demande internationale et d’une traduction (telle
 qu’elle est exigée) de cette dernière;
-ii) l’obligation de suspendre le traitement national, figurant à l’article 40,
+ii) l’obligation de suspendre le traitement national, figurant à l’art. 40,
 n’empêche pas la publication, par son office national ou par
 l’intermédiaire de ce dernier, de la demande internationale ou d’une
 traduction de cette dernière, étant toutefois entendu que cet Etat n’est
-pas dispensé des obligations prévues aux articles 30 et 38.
+pas dispensé des obligations prévues aux art. 30 et 38.
 
 b)
 
@@ -2255,28 +2318,42 @@ b)
 Lorsque, à l’expiration d’un délai de dix-huit mois à compter de la date de
 priorité, la demande internationale ne comporte que la désignation d’Etats
 ayant fait des déclarations selon le sous-alinéa a), la demande internationale
-n’est pas publiée conformément à l’article 21.2).
+n’est pas publiée conformément à l’art. 21.2).
 
 c)
 
 En cas d’application des dispositions du sous-alinéa b), la demande internationale est cependant publiée par le Bureau international:
 i) sur requête du déposant: conformément au règlement d’exécution;
 ii) lorsqu’une demande nationale ou un brevet basés sur la demande internationale sont publiés par l’office national de tout Etat désigné qui a fait
-une déclaration selon le sous-alinéa a) ou pour le compte d’un tel office: à bref délai après cette publication mais au plus tôt dix-huit mois
-après la date de priorité.
+une déclaration selon le sous-alinéa a) ou pour le compte d’un tel
 
+49
+50
+
+38
+
+RS 0.232.141.11
+RS 0.232.141.11
+
+Coopération en matière de brevets – Traité
+
+0.232.141.1
+
+office: à bref délai après cette publication mais au plus tôt dix-huit mois
+après la date de priorité.
 4) a)
 
 Tout Etat dont la législation nationale reconnaît à ses brevets un effet sur
 l’état de la technique à compter d’une date antérieure à celle de la publication mais n’assimile pas, aux fins de l’état de la technique, la date de priorité
 revendiquée selon la Convention de Paris pour la protection de la propriété
-industrielle51 à la date du dépôt effectif dans cet Etat peut déclarer que le dépôt hors de son territoire d’une demande internationale le désignant n’est pas
-assimilé à un dépôt effectif sur son territoire aux fins de l’état de la technique.
+industrielle51 à la date du dépôt effectif dans cet Etat peut déclarer que le
+dépôt hors de son territoire d’une demande internationale le désignant n’est
+pas assimilé à un dépôt effectif sur son territoire aux fins de l’état de la technique.
 
 b)
 
 Tout Etat faisant la déclaration mentionnée au sous-alinéa a) ne sera pas,
-dans cette mesure, lié par l’article 11.3).
+dans cette mesure, lié par l’art. 11.3).
 
 c)
 
@@ -2285,26 +2362,17 @@ temps, déclarer par écrit la date à partir de laquelle et les conditions auxq
 désignant se produit sur son territoire. Cette déclaration peut être modifiée
 en tout temps par notification adressée au Directeur général.
 
-51
-
-38
-
-RS 0.232.01/.04
-
-Coopération en matière de brevets – Traité
-
-0.232.141.1
-
-5) Tout Etat peut déclarer qu’il, ne se considère pas lié par l’article 59. En ce qui
+5) Tout Etat peut déclarer qu’il, ne se considère pas lié par l’art. 59. En ce qui
 concerne tout différend entre un Etat contractant qui a fait une telle déclaration et
-tout autre Etat contractant, les dispositions de l’article 59 ne sont pas applicables.
+tout autre Etat contractant, les dispositions de l’art. 59 ne sont pas applicables.
 6) a)
 
 Toute déclaration faite selon le présent article doit l’être par écrit. Elle peut
 l’être lors de la signature du présent traité, lors du dépôt de l’instrument de
-ratification ou d’adhésion, ou, sauf dans le cas visé à l’alinéa 5), ultérieurement en tout temps par notification adressée au Directeur général. Dans le
-cas de ladite notification, la déclaration produit effet six mois après la date
-de réception de la notification par le Directeur général et n’affecte pas les
+ratification ou d’adhésion, ou, sauf dans le cas visé à l’al. 5), ultérieurement
+en tout temps par notification adressée au Directeur général. Dans le cas de
+ladite notification, la déclaration produit effet six mois après la date de
+réception de la notification par le Directeur général et n’affecte pas les
 demandes internationales déposées avant l’expiration de cette période de six
 mois.
 
@@ -2312,11 +2380,12 @@ b)
 
 Toute déclaration faite selon le présent article peut être retirée en tout temps
 par notification adressée au Directeur général. Un tel retrait devient effectif
-trois mois après la date de réception de la notification par le Directeur général et, lorsqu’il s’agit du retrait d’une déclaration selon l’alinéa 3), n’affecte
-pas les demandes internationales déposées avant l’expiration de cette période
-de trois mois.
+trois mois après la date de réception de la notification par le Directeur général et, lorsqu’il s’agit du retrait d’une déclaration selon l’al. 3), n’affecte pas
+les demandes internationales déposées avant l’expiration de cette période de
+trois mois.
 
-7) Aucune réserve autre que celles qui sont autorisées aux alinéas 1) à 5) n’est admise au présent traité.
+7) Aucune réserve autre que celles qui sont autorisées aux al. 1) à 5) n’est admise au
+présent traité.
 Art. 65
 
 Application progressive
@@ -2324,13 +2393,23 @@ Application progressive
 1) Si l’accord conclu avec une administration chargée de la recherche internationale
 ou de l’examen préliminaire international prévoit, à titre transitoire, une limitation
 du nombre ou du type des demandes internationales que cette administration
-s’engage à traiter, l’Assemblée prend les mesures nécessaires à l’application progressive du présent traité et du règlement d’exécution52 à des catégories déterminées
+s’engage à traiter, l’Assemblée prend les mesures nécessaires à l’application pro51
+
+RS 0.232.01/.04
+
+39
+
+0.232.141.1
+
+Propriété industrielle
+
+gressive du présent traité et du règlement d’exécution52 à des catégories déterminées
 de demandes internationales. Cette disposition est. aussi applicable aux demandes de
-recherche de type international selon l’article 15.5).
-2) L’Assemblée fixe les dates à partir desquelles, sous réserve de l’alinéa 1), les
+recherche de type international selon l’art. 15.5).
+2) L’Assemblée fixe les dates à partir desquelles, sous réserve de l’al. 1), les
 demandes internationales peuvent être déposées et les demandes d’examen préliminaire international peuvent être présentées. Ces dates ne peuvent être postérieures au
-sixième mois suivant, selon le cas, l’entrée en vigueur du présent traité conformément aux dispositions de l’article 63.1) ou l’application du chapître II conformément
-à l’article 63.3).
+sixième mois suivant, selon le cas, l’entrée en vigueur du présent traité conformément aux dispositions de l’art. 63.1) ou l’application du chap. II conformément à
+l’art. 63.3).
 Art. 66
 
 Dénonciation
@@ -2340,17 +2419,6 @@ Directeur général.
 2) La dénonciation prend effet six mois après la date de réception de la notification
 par le Directeur général. Cette dénonciation n’altère pas les effets de la demande
 internationale dans l’Etat qui procède à la dénonciation si c’est avant l’expiration de
-
-52
-
-RS 0.232.141.11
-
-39
-
-0.232.141.1
-
-Propriété industrielle
-
 cette période de six mois que la demande a été déposée et que, si l’Etat en cause a
 été élu, l’élection a été effectuée.
 Art. 67
@@ -2375,10 +2443,26 @@ Fonctions du dépositaire
 
 1) L’exemplaire original du présent traité, lorsqu’il n’est plus ouvert à la signature,
 est déposé auprès du Directeur général.
-2) Le Directeur général certifie et transmet deux copies du présent traité et du règlement d’exécution53 qui y est annexé aux gouvernements de tous les Etats parties à
-la Convention de Paris pour la protection de la propriété industrielle54 et, sur demande, au gouvernement de tout autre Etat.
+2) Le Directeur général certifie et transmet deux copies du présent traité et du
+règlement d’exécution53 qui y est annexé aux gouvernements de tous les Etats parties à la Convention de Paris pour la protection de la propriété industrielle54 et, sur
+demande, au gouvernement de tout autre Etat.
 3) Le Directeur général fait enregistrer le présent traité auprès du Secrétariat de
 l’Organisation des Nations Unies.
+
+52
+53
+54
+
+40
+
+RS 0.232.141.11
+RS 0.232.141.11
+RS 0.232.01/.04
+
+Coopération en matière de brevets – Traité
+
+0.232.141.1
+
 4) Le Directeur général certifie et transmet deux copies de toute modification du
 présent traité et du règlement d’exécution aux gouvernements de tous les Etats
 contractants et, sur demande, au gouvernement de tout autre Etat.
@@ -2389,39 +2473,29 @@ Notifications
 Le Directeur général notifie aux gouvernements de tous les Etats parties à la Convention de Paris pour la protection de la propriété industrielle55:
 i)
 
-les signatures apposées selon l’article 62;
+les signatures apposées selon l’art. 62;
 
 ii)
 
-le dépôt d’instruments de ratification ou d’adhésion selon l’article 62;
+le dépôt d’instruments de ratification ou d’adhésion selon l’art. 62;
 
 iii) la date d’entrée en vigueur du présent traité et la date à partir de laquelle le
-chapitre II est applicable selon l’article 63.3);
-iv) les déclarations faites en vertu de l’article 64.1) à 5);
+chapitre II est applicable selon l’art. 63.3);
+iv) les déclarations faites en vertu de l’art. 64.1) à 5);
 v)
 
-les retraits de toutes déclarations effectués en vertu de l’article 64.6) b);
+les retraits de toutes déclarations effectués en vertu de l’art. 64.6) b);
 
-vi) les dénonciations reçues en application de l’article 66;
-vii) les déclarations faites en vertu de l’article 31.4).
-53
-54
-55
-
-40
-
-RS 0.232.141.11
-RS 0.232.01/.04
-RS 0.232.01/.04
-
-Coopération en matière de brevets – Traité
-
-0.232.141.1
-
+vi) les dénonciations reçues en application de l’art. 66;
+vii) les déclarations faites en vertu de l’art. 31.4).
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
 traité.
 Fait à Washington le dix-neuf juin mil neuf cent soixante-dix.
 (Suivent les signatures)
+
+55
+
+RS 0.232.01/.04
 
 41
 
@@ -2429,12 +2503,13 @@ Fait à Washington le dix-neuf juin mil neuf cent soixante-dix.
 
 Propriété industrielle
 
-Champ d’application du traité le 13 février 2004
+Champ d’application le 5 mai 200656
 Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Afrique du Sud*
 Albanie
@@ -2461,11 +2536,12 @@ Chine
 Hong Kong
 Chypre
 Colombie
+Comores
 Congo (Brazzaville)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemark
@@ -2473,10 +2549,7 @@ Dominique
 Egypte
 Emirats arabes unis
 Equateur
-Espagne*
-Estonie
-Etats-Unis*
-Finlande*
+Espagne
 
 16 décembre
 4 juillet
@@ -2499,6 +2572,30 @@ Finlande*
 21 décembre
 15 mars
 2 octobre
+1er octobre
+6 juin
+1er janvier
+29 novembre
+3 janvier
+8 août
+8 avril
+10 mai
+3 mai
+31 janvier
+1er avril
+16 avril
+1er septembre
+7 mai
+6 juin
+10 décembre
+7 février
+16 août
+
+56
+
+42
+
+Entrée en vigueur
 
 1998 A
 1995 A
@@ -2521,6 +2618,24 @@ Finlande*
 1988 A
 1973 A
 1989
+1993 A
+1997
+1998 A
+2000 A
+2005 A
+1977 A
+1980 A
+1984 A
+1999 A
+1991
+1998 A
+1996 A
+1978
+1999 A
+2003
+1998 A
+2001 A
+1989 A
 
 16 mars
 4 octobre
@@ -2543,6 +2658,24 @@ Finlande*
 21 mars
 24 janvier
 2 janvier
+1er janvier
+1er juillet
+1er avril
+28 février
+3 avril
+24 janvier
+8 juillet
+10 août
+3 août
+30 avril
+1er juillet
+16 juillet
+1er décembre
+7 août
+6 septembre
+10 mars
+7 mai
+16 novembre
 
 1999
 1995
@@ -2565,70 +2698,11 @@ Finlande*
 1989
 1978
 1990
-
-6 juin
-1er janvier
-29 novembre
-8 août
-8 avril
-10 mai
-3 mai
-31 janvier
-1er avril
-16 avril
-1er septembre
-7 mai
-6 juin
-10 décembre
-7 février
-16 août
-24 mai
-26 novembre
-1er juillet
-
-1997
-1998 A
-2000 A
-1977 A
-1980 A
-1984 A
-1999 A
-1991
-1998 A
-1996 A
-1978
-1999 A
-2003
-1998 A
-2001 A
-1989 A
-1994 A
-1975
-1980
-
-1er juillet
-1er avril
-28 février
-24 janvier
-8 juillet
-10 août
-3 août
-30 avril
-1er juillet
-16 juillet
-1er décembre
-7 août
-6 septembre
-10 mars
-7 mai
-16 novembre
-24 août
-24 janvier
-1er octobre
-
+1994
 1997
 1998
 2001
+2005
 1978
 1980
 1984
@@ -2642,13 +2716,9 @@ Finlande*
 1999
 2001
 1989
-1994
-1978
-1980
 
-42
-
-Entrée en vigueur
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 0.232.141.1
 
@@ -2658,22 +2728,27 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
 Entrée en vigueur
 
+Estonie
+Etats-Unis* **
+Finlande*
 France*
 Départements et territoires
-d'outre-mer
+d’outre-mer*
 Gabon
 Gambie
 Géorgie*
 Ghana
-Grèce*
+Grèce
 Grenade
 Guinée
 Guinée équatoriale
 Guinée-Bissau
+Honduras
 Hongrie*
 Inde*
 Indonésie*
@@ -2685,9 +2760,11 @@ Japon
 Kazakhstan*
 Kenya
 Kirghizistan*
+Laos*
 Lesotho
 Lettonie
 Libéria
+Libye
 Liechtenstein
 Lituanie
 Luxembourg
@@ -2700,19 +2777,25 @@ Mauritanie
 Mexique
 Moldova*
 Monaco
-Mongolie
-Mozambique*
-Namibie
-Nicaragua
-Niger
-Norvège*
 
+24 mai
+26 novembre
+1er juillet
 25 novembre
 
+1994 A
+1975
+1980
 1977
 
+24 août
+24 janvier
+1er octobre
 25 février
 
+1994
+1978
+1980
 1978
 
 25 novembre
@@ -2725,6 +2808,7 @@ Norvège*
 27 février
 17 avril
 12 septembre
+20 mars
 27 mars
 7 septembre
 5 juin
@@ -2736,9 +2820,11 @@ Norvège*
 16 février
 8 mars
 14 février
+14 mars
 21 juillet
 7 juin
 27 mai
+15 juin
 19 décembre
 5 avril
 31 janvier
@@ -2751,12 +2837,6 @@ Norvège*
 1er octobre
 14 février
 22 mars
-27 février
-18 février
-1er octobre
-6 décembre
-21 décembre
-1er octobre
 
 1977
 1975 A
@@ -2768,6 +2848,7 @@ Norvège*
 1991 A
 2001 A
 1997 A
+2006 A
 1980
 1998 A
 1997 A
@@ -2779,9 +2860,11 @@ Norvège*
 1993 S
 1994 A
 1994 S
+2006 A
 1995 A
 1993 A
 1994 A
+2005 A
 1979 A
 1994 A
 1978
@@ -2794,12 +2877,6 @@ Norvège*
 1994 A
 1994 S
 1979
-1991 A
-2000 A
-2003 A
-2002 A
-1992 A
-1979
 
 25 février
 24 janvier
@@ -2811,6 +2888,7 @@ Norvège*
 27 mai
 17 juillet
 12 décembre
+20 juin
 27 juin
 7 décembre
 5 septembre
@@ -2822,9 +2900,11 @@ Norvège*
 25 décembre
 8 juin
 25 décembre
+14 juin
 21 octobre
 7 septembre
 27 août
+15 septembre
 19 mars
 5 juillet
 30 avril
@@ -2837,12 +2917,6 @@ Norvège*
 1er janvier
 25 décembre
 22 juin
-27 mai
-18 mai
-1er janvier
-6 mars
-21 mars
-1er janvier
 
 1978
 1978
@@ -2854,6 +2928,7 @@ Norvège*
 1991
 2001
 1997
+2006
 1980
 1998
 1997
@@ -2865,9 +2940,11 @@ Norvège*
 1991
 1994
 1991
+2006
 1995
 1993
 1994
+2005
 1980
 1994
 1978
@@ -2880,149 +2957,193 @@ Norvège*
 1995
 1991
 1979
-1991
-2000
-2004
-2003
-1993
-1980
 43
 
 0.232.141.1
 
-Etats parties
-
 Propriété industrielle
+
+Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Mongolie
+Mozambique*
+Namibie
+Nicaragua
+Niger
+Nigéria
+Norvège*
 Nouvelle-Zélande
-1er septembre
 Oman
-26 juillet
 Ouganda
-9 novembre
 Ouzbékistan*
-18 août
 Papouasie-Nouvelle-Guinée
-14 mars
-Pays-Bas*
+Pays-Bas
 Antilles néerlandaises
-10 avril
 Aruba
 Philippines
-17 mai
 Pologne*
-25 septembre
 Portugal
-24 août
-23 avril
-Roumanie*
-Royaume-Uni
-Ile de Man
-27 juillet
-Russie*
-29 décembre
 République centrafricaine
-15 septembre
 République tchèque
-18 décembre
-Saint-Vincent-et-les Grenadines 6 mai
+Roumanie*
+Royaume-Uni*
+Ile de Man
+Russie*
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les
+Grenadines
 Sainte-Lucie*
-30 mai
 Sénégal
-8 mars
 Serbie-et-Monténégro
-1er novembre
 Seychelles
-7 août
 Sierra Leone
-17 mars
 Singapour
-23 novembre
 Slovaquie
-30 décembre
 Slovénie
-1er décembre
 Soudan
-16 janvier
 Sri Lanka
-26 novembre
 Suède*
-17 février
 Suisse
-14 septembre
 Swaziland
-20 juin
 Syrie
-26 mars
 Tadjikistan*
-14 février
 Tanzanie
-14 juin
-Tchad
-12 février
-Togo
-28 janvier
-Trinité-et-Tobago
-10 décembre
-Tunisie*
-10 septembre
-Turkménistan*
-1er mars
-Turquie
+
+27 février
+18 février
 1er octobre
-Ukraine*
-21 septembre
+6 décembre
+21 décembre
+8 février
+1er octobre
+1er septembre
+26 juillet
+9 novembre
+18 août
+14 mars
+10 avril
+10 avril
 
-44
-
-Entrée en vigueur
-
+1991 A
+2000 A
+2003 A
+2002 A
+1992 A
+2005 A
+1979
 1992 A
 2001 A
 1994 A
 1993 S
 2003 A
+1979
+1979
 
+17 mai
+25 septembre
+24 août
+15 septembre
+18 décembre
+23 avril
+24 octobre
+27 juillet
+29 décembre
+27 juillet
+14 septembre
+6 mai
+30 mai
+8 mars
+1er novembre
+7 août
+17 mars
+23 novembre
+30 décembre
+1er décembre
+16 janvier
+26 novembre
+17 février
+14 septembre
+20 juin
+26 mars
+14 février
+14 juin
+
+44
+
+Entrée en vigueur
+
+2001
+1990 A
+1992 A
+1971 A
+1992 S
+1979
+1977
+1983
+1977
+2005 A
+2004 A
+
+27 mai
+18 mai
+1er janvier
+6 mars
+21 mars
+8 mai
+1er janvier
 1er décembre
 26 octobre
 9 février
 25 décembre
 14 juin
-
-1992
-2001
-1995
-1991
-2003
-
-1979
-2001
-1990 A
-1992 A
-1979
-
+10 juillet
 10 juillet
 1er janvier
 17 août
 25 décembre
 24 novembre
+24 janvier
+1er janvier
 23 juillet
+24 janvier
+29 octobre
+29 mars
+27 octobre
+14 décembre
 
+1991
+2000
+2004
+2003
+1993
+2005
+1980
+1992
+2001
+1995
+1991
+2003
+1979
 1979
 1986
 2001
 1990
 1992
+1978
+1993
 1979
-
+1978
 1983
-1977
-1971 A
-1992 S
+1978
+2005
+2004
+
 2002 A
 1996 A
 1972
@@ -3040,18 +3161,7 @@ Entrée en vigueur
 2003
 1994 S
 1999 A
-1974 A
-1975
-1993 A
-2001 A
-1995 S
-1995 A
-1992 S
 
-29 octobre
-29 mars
-24 janvier
-1er janvier
 6 août
 30 août
 24 janvier
@@ -3069,18 +3179,7 @@ Entrée en vigueur
 26 juin
 25 décembre
 14 septembre
-24 janvier
-24 janvier
-10 mars
-10 décembre
-25 décembre
-1er janvier
-25 décembre
 
-1983
-1978
-1978
-1993
 2002
 1996
 1978
@@ -3098,13 +3197,6 @@ Entrée en vigueur
 2003
 1991
 1999
-1978
-1978
-1994
-2001
-1991
-1996
-1991
 
 0.232.141.1
 
@@ -3114,35 +3206,76 @@ Etats parties
 
 Ratification
 Adhésion (A)
-Déclaration de succession (S)
+Déclaration de
+succession (S)
 
+Tchad
+Togo
+Trinité-et-Tobago
+Tunisie*
+Turkménistan*
+Turquie
+Ukraine*
 Vietnam
 Zambie
 Zimbabwe
 
+12 février
+28 janvier
+10 décembre
+10 septembre
+1er mars
+1er octobre
+21 septembre
 10 décembre
 15 août
 11 mars
 
 *
+**
 
 Entrée en vigueur
 
+1974 A
+1975
+1993 A
+2001 A
+1995 S
+1995 A
+1992 S
 1992 A
 2001 A
 1997 A
 
+24 janvier
+24 janvier
+10 mars
+10 décembre
+25 décembre
+1er janvier
+25 décembre
 10 mars
 15 novembre
 11 juin
 
+1978
+1978
+1994
+2001
+1991
+1996
+1991
 1993
 2001
 1997
 
-Réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
-la propriété intellectuelle : www.ompi.org/treaties/index-fr.html ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003
-Berne.
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation
+mondiale de la propriété intellectuelle: http://www.wipo.int/treaties/fr ou obtenus à la
+Direction du droit international public (DDIP), Section des traités internationaux,
+3003 Berne.
 
 45
 
