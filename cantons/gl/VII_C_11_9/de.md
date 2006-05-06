@@ -3,99 +3,94 @@ jurisdiction: "GL"
 number: "VII C/11/9"
 title: "Verordnung über die Fuss- und Wanderwege"
 lang: "de"
-version: "1989-07-01"
-source: "https://www.lexfind.ch/tolv/34109/de"
+version: "2006-05-07"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20C/11/9/versions/1214/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6913"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Glarus
-1995
 
 VII C/11/9
 
 Verordnung über die Fuss- und Wanderwege
-(Vom 25. April 1989)
 
-Der Regierungsrat,
-gestützt auf Artikel 16 Absatz 2 des Bundesgesetzes über Fuss- und Wanderwege vom 4. Oktober 1985 und zur vorläufigen Ergänzung des Strassengesetzes vom 2. Mai 19711),
-erlässt folgende Vorschriften:
-Art. 1
-Kantonale Fachstelle, Fachorganisationen
-1 Als kantonale Fachstelle für Fuss- und Wanderwege wird die Baudirektion
+Vom 15.02.2006 (Stand 07.05.2006)
 
-bezeichnet.
-2
-Die Fachstelle kann einzelne Aufgaben dem Verkehrsverein GlarnerlandWalensee, Glarner Wanderwege oder andern geeigneten Fachorganisationen übertragen.
-Art. 2
-Wegnetzpläne, Allgemeines
-1
-Die Fuss- und Wanderwege werden in Wegnetzplänen festgehalten. Diese
-Pläne enthalten einerseits die erstellten und anderseits die vorgesehenen
-Wege.
-2 Die Wegnetzpläne sind mindestens alle zehn Jahre der Entwicklung anzupassen.
+Der Landrat,
 
-Art. 3
-Fusswegnetzpläne
-Im Rahmen der Nutzungsplanung gemäss den Bestimmungen des kantonalen Raumplanungs- und Baugesetzes erstellen die Gemeinden Pläne über
-die Fusswegnetze innerhalb der geschlossenen Ortslage.
-Art. 4
-Wanderwegnetzpläne
-1 Die kantonale Fachstelle erarbeitet zusammen mit den Gemeinden und
-den Fachorganisationen die Entwürfe für die Wanderwegnetzpläne.
-2
-Der Regierungsrat genehmigt die Entwürfe und eröffnet das Mitwirkungsverfahren, in das die Oeffentlichkeit einbezogen ist.
+gestützt auf Artikel 89 Buchstabe d der Kantonsverfassung[^1] und das Bundesgesetz über Fuss- und Wanderwege vom 4. Oktober 1985,
 
-1) GS VII C/11/1
+verordnet:
 
-1. 7.1989 – 14
+###### Art. 1 Kantonale Fachstelle, Fachorganisationen
 
-1
+<sup>1</sup> Der Regierungsrat bezeichnet die kantonale Fachstelle für Fuss- und Wanderwege.
 
-VII C/11/9
+<sup>2</sup> Die Fachstelle kann einzelne Aufgaben geeigneten Fachorganisationen übertragen.
 
-Fuss- und Wanderwege – V
+###### Art. 2 Netzpläne
 
-3 Nach
+<sup>1</sup> Die Fuss- und Wanderwege werden in Wegnetzplänen festgehalten. Diese Pläne enthalten einerseits die erstellten und anderseits die vorgesehenen Wege.
 
-Abschluss des Mitwirkungsverfahrens überarbeitet die kantonale
-Fachstelle die Entwürfe zuhanden des Regierungsrates. Der Regierungsrat
-erlässt die Wanderwegnetzpläne; diese sind für die Behörden verbindlich.
-Art. 5
-Fuss- und Wanderwege
-1 Fuss- und Wanderwege sind öffentlich begangene Strassen im Sinne des
-Strassengesetzes.
-2 In den Wegnetzplänen aufgenommene, bestehende Fuss- und Wanderwege stehen unter der unmittelbaren Aufsicht der Gemeinderäte. Diese sorgen dafür, dass der Gemeingebrauch im Rahmen des Strassengesetzes
-sowie die Markierung gewährleistet sind.
-3
-Bei der Erfüllung ihrer übrigen Aufgaben nehmen die Gemeinden auf die
-Fuss- und Wanderwege Rücksicht.
-4
-Erhebliche Aenderungen der Linienführung, die Aenderung der Belagsart
-sowie die Aufhebung von Wanderwegen, die im Wegnetzplan enthalten
-sind, bedürfen der Genehmigung des Regierungsrates.
-5
-Der Ersatz eines in den Netzplänen enthaltenen Fuss- und Wanderweges
-ist Sache des Verursachers des Ersatzgrundes.
+<sup>2</sup> Die Wegnetzpläne sind mindestens alle zehn Jahre der Entwicklung anzupassen.
 
-Art. 6
-Kantonsbeiträge
-1
+###### Art. 3 Fusswegnetzpläne
 
-Der Kanton leistet Beiträge an die Erstellungs-, Markierungs- und Unterhaltskosten von Wanderwegen, die im Netzplan enthalten sind.
-2
-Der Kanton kann Beiträge an private Fachorganisationen ausrichten,
-sofern diesen Aufgaben gemäss Artikel 1 Absatz 2 übertragen werden.
-Art. 7
-Beschwerderecht
-Soweit gegen Verfügungen oder Erlasse von Behörden des Kantons oder
-der Gemeinden Rechtsmittel zulässig sind, steht das Beschwerderecht auch
-den kantonalen Organisationen zu, welche sich statutengemäss mit Fussund Wanderwegen befassen.
-Art. 8
-Uebergangsbestimmung
-Bis zum Inkrafttreten der Netzpläne gilt die Wanderkarte «Glarnerland»,
-Massstab 1:50 000, Ausgabe 1984, als provisorischer Wegnetzplan.
-Art. 9
-Inkrafttreten
-Diese Verordnung tritt am 1. Juli 1989 in Kraft.
-2
+<sup>1</sup> Im Rahmen der Nutzungsplanung gemäss den Bestimmungen des kantonalen Raumplanungs- und Baugesetzes[^2] erstellen die Gemeinden Pläne über die Fusswegnetze innerhalb der geschlossenen Ortslage.
+
+###### Art. 4 Wanderwegnetzpläne
+
+<sup>1</sup> Die kantonale Fachstelle erarbeitet zusammen mit den Gemeinden und den Fachorganisationen die Entwürfe für die Wanderwegnetzpläne.
+
+<sup>2</sup> Der Regierungsrat genehmigt die Entwürfe und eröffnet das Mitwirkungsverfahren, in das die Öffentlichkeit einbezogen ist.
+
+<sup>3</sup> Nach Abschluss des Mitwirkungsverfahrens überarbeitet die kantonale Fachstelle die Entwürfe zuhanden des Regierungsrates. Der Regierungsrat erlässt die Wanderwegnetzpläne; diese sind für die Behörden verbindlich.
+
+###### Art. 5 Fuss- und Wanderwege
+
+<sup>1</sup> Fuss- und Wanderwege sind öffentlich begangene Strassen im Sinne des Strassengesetzes.
+
+<sup>2</sup> In den Netzplänen aufgenommene, bestehende Fuss- und Wanderwege stehen unter der unmittelbaren Aufsicht der Gemeinderäte. Diese sorgen dafür, dass der Gemeingebrauch im Rahmen des Strassengesetzes sowie die Markierung gewährleistet sind.
+
+<sup>3</sup> Bei der Erfüllung ihrer übrigen Aufgaben nehmen die Gemeinden auf die Fuss- und Wanderwege Rücksicht.
+
+<sup>4</sup> Erhebliche Änderungen der Linienführung, die Änderung der Belagsart sowie die Aufhebung von Wanderwegen, die im Netzplan enthalten sind, bedürfen der Genehmigung des zuständigen Departements.
+
+<sup>5</sup> Der Ersatz eines in den Netzplänen enthaltenen Fuss- und Wanderweges ist Sache des Verursachers des Ersatzgrundes.
+
+###### Art. 6 Kantonsbeiträge
+
+<sup>1</sup> Der Kanton kann Beiträge bis 45 Prozent an die Erstellungs-, Markierungs- und Unterhaltskosten von Wanderwegen leisten, die im Netzplan enthalten sind.
+
+<sup>2</sup> Er kann Beiträge an private Fachorganisationen ausrichten, sofern diesen Aufgaben gemäss Artikel 1 Absatz 2 übertragen werden.
+
+<sup>3</sup> Die Zuständigkeit für die Zusprechung von Beiträgen richtet sich nach dem Finanzhaushaltgesetz[^3].
+
+###### Art. 7 Beschwerderecht
+
+<sup>1</sup> Soweit gegen Verfügungen oder Erlasse von Behörden des Kantons oder der Gemeinden Rechtsmittel zulässig sind, steht das Beschwerderecht auch den kantonalen Organisationen zu, welche sich statutengemäss mit Fuss- und Wanderwegen befassen.
+
+###### Art. 8 Kantonale Aufsicht
+
+<sup>1</sup> Die kantonale Aufsicht über die in den Netzplänen enthaltenen Wanderwege obliegt dem zuständigen Departement.
+
+###### Art. 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt nach der Landsgemeinde 2006 sofort in Kraft.
+
+SBE IX/6 305
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 15.02.2006 | 07.05.2006 | Erlass | Erstfassung | SBE IX/6 305 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.02.2006 | 07.05.2006 | Erstfassung | SBE IX/6 305 |
+
+[^1]: GS I A/1/1
+[^2]: GS VII B/1/1
+[^3]: GS VI A/1/2
