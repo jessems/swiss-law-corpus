@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/6/6"
 title: "Verordnung über Arbeitszeit, Ferien und Urlaube der Staatsbediensteten"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/35625/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35626/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7146"
 format: "pdf"
 ---
@@ -21,36 +21,39 @@ beschliesst:
 Art. 1
 Geltungsbereich
 1 Diese Verordnung gilt für alle Staatsbediensteten des Kantons.
-2 Von dieser Verordnung abweichende Regelungen für bestimmte Verwal-
-
-tungszweige müssen vom Regierungsrat genehmigt werden und bleiben ausdrücklich vorbehalten.
-Art. 2 *
-Arbeitszeit
-1 Die wöchentliche Arbeitszeit beträgt 42 Stunden.
 2
 
+Von dieser Verordnung abweichende Regelungen für bestimmte Verwaltungszweige müssen vom Regierungsrat genehmigt werden und bleiben
+ausdrücklich vorbehalten.
+Art. 2 *
+Arbeitszeit
+
+1
+
+Die wöchentliche Arbeitszeit beträgt 42 Stunden.
 Soweit die gleitende Arbeitszeit noch nicht eingeführt ist, gelten die folgenden Arbeitszeiten:
 – Montag bis Donnerstag
-07.15 –11.45 Uhr, 13.30 –17.30 Uhr;
+07.15–11.45 Uhr, 13.30 –17.30 Uhr;
 – Freitag
-07.15 –11.45 Uhr, 13.30 –17.00 Uhr.
+07.15–11.45 Uhr, 13.30 –17.00 Uhr.
 3 Am Vortag vor dem Fahrtsfest, dem Karfreitag, der Auffahrt, dem 1. August
 und dem 1. November wird die Arbeitszeit um eine Stunde reduziert; die
 gleiche Reduktion gilt für den ersten Dienstag im Dezember (Versammlung
 des Staatspersonalverbandes).
 4 Der Samstag ist arbeitsfrei.
+2
+
 Art. 3 *
 Feiertage
 1 Die Staatsbediensteten haben neben den Sonntagen Anspruch auf die fol-
 
 genden gesetzlichen Feiertage: Neujahr, Fahrtsfest, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, 1. August, 1. November, Weihnachten und
 26. Dezember.
-2 Ueberdies sind die nachstehenden Tage arbeitsfrei: 2. Januar, Fasnachtsmontag, Landsgemeindemontag, Nachmittage des 24. und 31. Dezember.
-1)
+2
+Überdies sind die nachstehenden Tage arbeitsfrei: 2. Januar, Fasnachtsmontag, Landsgemeindemontag, Nachmittage des 24. und 31. Dezember.
+1) GS II A/1/2, aufgehoben; nun Personalgesetz, GS II A/6/1, Art. 24
 
-GS II A/1/2
-
-1. 7.1996 – 21
+7.5. 2006 – 30/31
 
 1
 
@@ -72,26 +75,24 @@ b. bis und mit dem Kalenderjahr, in dem sie das 49. Altersjahr vollenden, 20
 Arbeitstage;
 c. vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden, 25 Arbeitstage.
 2 Einem Staatsbediensteten, der in den Ferien ernstlich erkrankt oder schwer
-verunfallt, kann der zuständige Direktionsinhaber bzw. der Obergerichtspräsident bei Vorliegen eines ärztlichen Zeugnisses einen angemessenen Feriennachbezug gewähren.
+verunfallt, kann der zuständige Departementsvorsteher bzw. der Obergerichtspräsident bei Vorliegen eines ärztlichen Zeugnisses einen angemessenen Feriennachbezug gewähren.
 Art. 5
 Bezug der Ferien
 1 Der Bezug der Ferien ist vom Staatsbediensteten mit dem direkten Vorgesetzten abzusprechen. Die Ferien sind derart anzusetzen, dass die Arbeit
 bzw. der Betrieb nicht beeinträchtigt wird, wobei auf die Wünsche des
 Staatsbediensteten nach Möglichkeit Rücksicht zu nehmen ist.
 2 Die Ferien sollen vorab der Erholung des Staatsbediensteten dienen. Sie
-sind grundsätzlich in ganzen Wochen zu beziehen und sollen in der Regel nur
-zweimal unterteilt werden.
+sind grundsätzlich in ganzen Wochen zu beziehen und sollen in der Regel
+nur zweimal unterteilt werden.
 3 Die Ferien sollen im Kalenderjahr, in dem sie anfallen, bezogen werden. Ist
 dies aus zwingenden Gründen nicht möglich, können sie im Einverständnis
 mit dem direkten Vorgesetzten in den ersten drei Monaten des folgenden
-Jahres nachbezogen werden. Ein späterer Nachbezug ist nur ausnahmsweise
-und mit Einwilligung des zuständigen Direktionsinhabers bzw. des Obergerichtspräsidenten möglich.
+Jahres nachbezogen werden. Ein späterer Nachbezug ist nur ausnahmsweise und mit Einwilligung des zuständigen Departementsvorstehers bzw.
+des Obergerichtspräsidenten möglich.
 
 Art. 6
 Kürzung des Ferienanspruches
-1 Setzt ein Staatsbediensteter während eines Kalenderjahres wegen Krankheit, Unfalls oder Militärdienstes länger als drei Monate oder wegen unbezahlten Urlaubes länger als einen Monat aus, werden die Ferien im Verhältnis zur
-dienstlichen Abwesenheit gekürzt; bei Krankheit, Unfall oder Militärdienst
-fallen für die Kürzung die ersten drei Monate der Abwesenheit ausser
+1 Setzt ein Staatsbediensteter während eines Kalenderjahres wegen Krankheit, Unfalls oder Militärdienstes länger als drei Monate oder wegen unbezahlten Urlaubes länger als einen Monat aus, werden die Ferien im Verhältnis zur dienstlichen Abwesenheit gekürzt; bei Krankheit, Unfall oder Militärdienst fallen für die Kürzung die ersten drei Monate der Abwesenheit ausser
 Betracht.
 
 2
@@ -114,9 +115,10 @@ a. Geburt eines Kindes
 1 Tage pro Jahr
 b. Heirat
 2 Tage pro Jahr
-c. Todesfall des Ehegatten, eines Kindes oder der Eltern 3 Tage pro Jahr
+c. Todesfall des Ehegatten, eines Kindes oder der Eltern
+3 Tage pro Jahr
 d. Todesfall in der Verwandtschaft
-oder nahestehender Personen
+oder nahe stehender Personen
 bis 1 Tage pro Jahr
 e. Wohnungswechsel
 1 Tage pro Jahr
@@ -127,32 +129,31 @@ von «Jugend und Sport»
 bis 5 Tage pro Jahr
 h. militärische Rekrutierung und Entlassung
 1 Tage pro Jahr
-1/ Tage pro Jahr
+1/2 Tage pro Jahr
 i. militärische Inspektion
-2
 3 Andere oder weitergehende bezahlte Urlaube können bewilligen:
-– einzelne Arbeitstage der Direktionsvorsteher bzw. der Obergerichtspräsident, unter Orientierung des Personaldienstes;
+– einzelne Arbeitstage der Departementsvorsteher bzw. der Obergerichtspräsident, unter Orientierung des Personaldienstes;
 – in den übrigen Fällen der Regierungsrat bzw. die Verwaltungskommission
 der Gerichte.
-Art. 8
-Schwangerschaft und Niederkunft
-Bei Schwangerschaft und Niederkunft wird der Arbeitnehmerin, sofern das
-Arbeitsverhältnis bei der Niederkunft noch besteht und solange es andauert,
-ein bezahlter Urlaub von zehn Wochen gewährt, sofern sie wenigstens zwölf
-Monate im Dienste des Kantons stand. Bei kürzerer Dienstdauer besteht
-Anspruch auf bezahlten Urlaub wie folgt:
-– im ersten Dienstmonat
-14 Tage
-– vom zweiten bis zum Ende des sechsten Dienstmonats
-1 Monat
+Art. 8 *
+Mutterschaft
+1
+
+Bei Mutterschaft erhält die Angestellte während 14 Wochen das volle Gehalt,
+sofern sie wenigstens zwölf Monate im Dienste des Kantons stand.
+2 Bei kürzerer Dienstzeit besteht Anspruch auf das volle Gehalt wie folgt:
+– vom ersten bis zum Ende des sechsten Dienstmonats
+4 Wochen
 – vom siebten bis zum Ende des zwölften Dienstmonats
-2 Monate
+8 Wochen
+Für die restliche Anspruchsdauer gemäss eidgenössischem Erwerbsersatzgesetz gelangt 80 Prozent des Gehalts zur Auszahlung.
 Art. 9
 Militär-, Zivilschutz- und Feuerwehrdienst
-1 Während der Rekrutenschule sowie obligatorischen Diensten bis zu vier
+1
+Während der Rekrutenschule sowie obligatorischen Diensten bis zu vier
+Wochen im Jahr erhält der Staatsbedienstete das volle Gehalt. Über die
 
-Wochen im Jahr erhält der Staatsbedienstete das volle Gehalt. Ueber die
-1. 7.1996 – 21
+7.5. 2006 – 30/31
 
 3
 
@@ -171,16 +172,22 @@ werden, wenn dem Arbeitgeber daraus keine Nachteile erwachsen.
 2 Der zuständige Direktionsinhaber bzw. der Obergerichtspräsident entscheidet über Urlaubsgesuche bis zu einem Monat; darüber hinaus ist der Regierungsrat bzw. die Verwaltungskommission der Gerichte zuständig.
 Art. 11
 Anwendung des Obligationenrechtes
-Im übrigen gelten sinngemäss die Bestimmungen des Schweizerischen Obligationenrechtes über den Einzelarbeitsvertrag.
+Im Übrigen gelten sinngemäss die Bestimmungen des Schweizerischen Obligationenrechtes über den Einzelarbeitsvertrag.
 Art. 12
 Inkrafttreten, Aufhebung bisherigen Rechtes
 Diese Verordnung tritt auf den 1. Januar 1990 in Kraft und ersetzt die gleichlautende Verordnung vom 10. Januar 1989.
-Aenderungen der Verordnung:
+Änderungen der Verordnung:
 RR 5. Nov. 1991 (SBE 5. Bd. Heft 2 S. 86)
 Art. 7 Abs. 2 Bst. f in Kraft ab 1. Januar 1992
 RR 7. Febr. 1994 (SBE 5. Bd. Heft 7 S. 346)
 Art. 3 Abs. 1 und (2) in Kraft ab sofort
 RR 4. Dez. 1995 (SBE 6. Bd. Heft 2 S. 154)
 Art. 2 Abs. 3, 3 Abs. 2 in Kraft ab 1. Januar 1996
+RR 31. Mai 2005 (SBE 9. Bd. Heft 4 S. 231)
+Art. 8 in Kraft ab 1. Juli 2005; für die Leistungen des Kantons bei
+Geburten, die vor dem 1. Juli 2005 erfolgt sind, gilt die Übergangsbestimmung zur Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz sinngemäss. Am 1. Juli 2005
+laufende Lohnfortzahlungen gemäss bisherigem Recht werden fortgeführt; die Mutterschaftsentschädigung gemäss dem eidgenössischen Erwerbsersatzgesetz geht gemäss Artikel 19 des Personalgesetzes an den Kanton.
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 4 Abs. 2, 5 Abs. 3, 7 Abs. 3 in Kraft ab LG 2006
 
 4
