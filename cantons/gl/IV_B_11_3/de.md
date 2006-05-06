@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/11/3"
 title: "Verordnung über die Schulzahnpflege"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/34166/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/34169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6922"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ b. die Genossenschaft Schulzahnklinik;
 
 GS IV B/1/3
 
-10.11. 2004 – 29
+7. 5. 2006 – 30/31
 
 1
 
@@ -56,7 +56,7 @@ IV B/11/3
 Schulzahnpflege – V
 
 c. die Schulbehörden;
-d. die kantonale Bildungsdirektion.
+d. das Departement für Bildung und Kultur (Departement).
 Art. 6
 Durchführung; Genossenschaft Schulzahnklinik
 1 Die Schulzahnpflege wird durch die im Kanton ansässigen privaten Zahnärzte durchgeführt. Sofern organisatorische Gründe vorliegen, können auch
@@ -68,7 +68,9 @@ Fragen des schulzahnärztlichen Dienstes.
 
 Art. 7
 Wahl des Schulzahnarztes
-1 Die Wahl des für eine Schulgemeinde zuständigen Schulzahnarztes ist
+1 Die
+
+Wahl des für eine Schulgemeinde zuständigen Schulzahnarztes ist
 Sache der Schulbehörde. Diese vereinbart mit dem gewählten Schulzahnarzt das Pflichtenheft.
 2 In der Regel wird der Schulzahnarzt aus dem Kreis der in der Region praktizierenden Zahnärzte bestimmt.
 
@@ -76,22 +78,22 @@ II. Prophylaxe und Untersuchung
 Art. 8
 Prophylaxe
 1 Im Rahmen der Schulzahnpflege werden folgende Vorbeugemassnahmen
+
 durchgeführt:
 a. Abgabe von Merkblättern und Aufklärung der Erziehungsberechtigten;
 b. Empfehlungen für Ernährung, Mundhygiene und Fluorprophylaxe;
-c. regelmässiges Ueben der Zahnreinigung.
+c. regelmässiges Üben der Zahnreinigung.
 2 Für die Reinigungsübungen kann spezielles Prophylaxepersonal eingesetzt
 werden. Die Abrechnungen mit den Schulgemeinden erfolgen durch die
 Genossenschaft Schulzahnklinik.
-
 Art. 9
 Untersuchung
 1 Sämtliche Lernende im obligatorischen Kindergartenjahr und während der
+
 Dauer der obligatorischen Schulpflicht werden einmal im Jahr durch den
 Schulzahnarzt auf den Zustand ihrer Mundhöhle untersucht.
 2 Die Schulbehörde befreit Kinder von der Untersuchungspflicht, wenn ein
 Kind nachweisbar bereits in zahnärztlicher Behandlung steht.
-
 2
 
 Schulzahnpflege – V
@@ -124,14 +126,14 @@ Kanton und Schulgemeinde je zur Hälfte getragen.
 Art. 13
 Rechnungsstellung
 Der Schulzahnarzt stellt den Schulgemeinden Rechnung für die Untersuchung. Die Schulgemeinden rechnen über ihren und den kantonalen Anteil
-mit der Bildungsdirektion ab.
+mit dem Departement ab.
 
 IV. Aufsicht, Verantwortlichkeit
 Art. 14
 Aufsicht über die gewählten Schulzahnärzte
 Die gewählten Schulzahnärzte stehen unter der administrativen Aufsicht der
 Schulbehörde.
-10.11. 2004 – 29
+7. 5. 2006 – 30/31
 
 3
 
@@ -142,9 +144,10 @@ Schulzahnpflege – V
 Art. 15
 Aufsicht über die Genossenschaft Schulzahnklinik
 1 Die Genossenschaft Schulzahnklinik steht bezüglich der Prophylaxe unter
+der administrativen Aufsicht des Kantons. Diese wird durch das Departement wahrgenommen.
+2 Die Genossenschaft Schulzahnklinik erstattet dem Departement jährlich
+Bericht über seine Tätigkeit, insbesondere über die Prophylaxe.
 
-der administrativen Aufsicht des Kantons. Diese wird durch die Bildungsdirektion wahrgenommen.
-2 Die Genossenschaft Schulzahnklinik erstattet der Bildungsdirektion jährlich Bericht über ihre Tätigkeit, insbesondere über die Prophylaxe.
 Art. 16
 Verantwortlichkeit
 Die Haftung für Schäden im Zusammenhang mit Prophylaxe und Untersuchungen richtet sich nach dem Staatshaftungsgesetz1).
@@ -158,6 +161,10 @@ Inkrafttreten, Aufhebung des bisherigen Rechts
 1 Diese Verordnung tritt auf den 1. August 2004 in Kraft.
 2
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 13. November 2002 über die Schulzahnpflege aufgehoben.
+
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 5 Bst. d, 13, 15 in Kraft ab LG 2006
 
 1)
 
