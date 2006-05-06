@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V D/1/2"
 title: "Verordnung zum Sachversicherungsgesetz"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/33837/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33839/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6875"
 format: "pdf"
 ---
@@ -26,7 +26,6 @@ Insbesondere regelt sie die Belange der Gebäudeversicherung, der Sachversicheru
 Art. 2
 Verwaltungskommission
 1
-
 Der Verwaltungskommission obliegt die Oberleitung sowie die Aufsicht
 und Kontrolle der Kantonalen Sachversicherung.
 2
@@ -42,18 +41,19 @@ zuhanden des Regierungsrates;
 e. Behandlung von Beschwerden gegen Verfügungen der Geschäftsleitung;
 f. Behandlung weiterer Geschäfte, die gemäss Gesetz nicht einem anderen
 Organ übertragen sind.
+
 Art. 3
 Geschäftsleitung
-1 Der
-
-Geschäftsleitung obliegt die Leitung der Kantonalen Sachversicherung.
-2
-Sie nimmt insbesondere folgende Aufgaben wahr:
+1 Der Geschäftsleitung obliegt die Leitung der Kantonalen Sachversicherung.
+2 Sie nimmt insbesondere folgende Aufgaben wahr:
 a. Besorgung der Geschäfte im Rahmen des Sachversicherungsgesetzes
-und dessen Verordnung und des Geschäftsreglementes;
+und dessen Verordnung und des Geschäftsreglementes2);
 1) GS V D/1
+2)
 
-1. 7.1994 –19
+GS V D/1/4
+
+7. 5. 2006 – 30/31
 
 1
 
@@ -68,7 +68,7 @@ der Geschäfte und ausserordentliche Vorkommnisse;
 d. Antragstellung über die der Verwaltungskommission zum Entscheid vorbehaltenen Angelegenheiten;
 e. Vollzug der Beschlüsse der Verwaltungskommission;
 f. Erlass der für die Geschäftsleitung erforderlichen Anweisungen im Rahmen der Beschlüsse der Verwaltungskommission;
-g. Aufstellen und Ueberwachen des Budgets;
+g. Aufstellen und Überwachen des Budgets;
 h. Führung des Personals.
 Art. 4
 Kontrollstelle
@@ -78,12 +78,13 @@ Geschäftsführung im Rahmen des Sachversicherungsgesetzes.
 a. Berichterstattung zuhanden der Verwaltungskommission und des Regierungsrates;
 b. Vorschläge für Massnahmen zuhanden der Verwaltungskommission oder
 des Regierungsrates bei Wahrnehmung von Mängeln oder Pflichtverletzungen;
-c. Ueberprüfung der fristgerechten Erledigung der festgestellten Mängel.
+c. Überprüfung der fristgerechten Erledigung der festgestellten Mängel.
 
 Art. 5
-Mitwirkung von Amtsstellen
-1 Alle kantonalen Amtsstellen sowie die Gemeinden haben der Gebäudeversicherung und dem Kulturschadenfonds die zur Ausübung ihrer Tätigkeit
-erforderlichen Auszüge und Informationen zu erteilen.
+Mitwirkung von Verwaltungsstellen
+1 Alle kantonalen Verwaltungsstellen sowie die Gemeinden haben der
+Gebäudeversicherung und dem Kulturschadenfonds die zur Ausübung ihrer
+Tätigkeit erforderlichen Auszüge und Informationen zu erteilen.
 2 Polizei, Verhöramt und Gerichte haben der Kantonalen Sachversicherung
 im Rahmen der prozessrechtlichen Bestimmungen die erforderlichen Auskünfte zu erteilen und ihr die entsprechenden Unterlagen zur Verfügung zu
 stellen, soweit das zur Erledigung von Schadenfällen nötig ist.
@@ -116,7 +117,7 @@ Art. 8
 Landwirtschaftliche Gebäude
 Als landwirtschaftliche Gebäude gelten: Wohngebäude zu landwirtschaftlichen Betrieben, Scheunen, Ställe, Gewächshäuser, Silos, Remisen, Kleintierställe, Forsthäuser, Alp- und Sennhütten, Bienenhäuser und dergleichen.
 Art. 9
-Oeffentliche Gebäude
+Öffentliche Gebäude
 Als öffentliche Gebäude gelten insbesondere:
 a. Büro- und Verwaltungsgebäude;
 b. Schulgebäude, einschliesslich Kindergärten und Internate;
@@ -133,13 +134,13 @@ m. Ferien-, Jugend- und Kinderheime;
 n. Bahnhöfe und bahnbetriebliche Bauten;
 o. die der allgemeinen Elektrizitäts-, Gas- und Wasserversorgung und der
 Kehrichtbeseitigung dienenden Bauten sowie Kläranlagen und dergleichen;
-p. PTT-Gebäude, Mehrzweckgebäude, Warenhäuser, selbständige Lagerhäuser und Werkhöfe.
+p. PTT-Gebäude, Mehrzweckgebäude, Warenhäuser, selbstständige Lagerhäuser und Werkhöfe.
 Art. 10
 Industrielle Gebäude, Hotels
 1 Als industrielle Gebäude gelten alle betriebsnotwendigen Gebäude von
 Betrieben, die gemäss eidgenössischem Arbeitsgesetz aufgrund einer
 
-1. 7.1994 –19
+7. 5. 2006 – 30/31
 
 3
 
@@ -147,7 +148,8 @@ V D/1/2
 
 Sachversicherung – V
 
-Verfügung des Bundesamtes für Industrie, Gewerbe und Arbeit den Sondervorschriften für industrielle Betriebe unterstellt sind.
+Verfügung des Staatssekretariats für Wirtschaft den Sondervorschriften für
+industrielle Betriebe unterstellt sind.
 2
 Als Hotels gelten Beherbergungsbetriebe mit mehr als 30 Gästebetten.
 Art. 11
@@ -156,14 +158,12 @@ Als gewerbliche Gebäude gelten insbesondere Verkaufsgeschäfte; Gastbetriebe; G
 als Industriebetriebe bezeichnet sind, ferner Laboratorien, Praxen und dergleichen.
 Art. 12
 Gebäudeähnliche Objekte
-1
-
-Als gebäudeähnliche Objekte gelten dauerhafte und sachgerecht erstellte
-selbständige bauliche Anlagen wie Silos, Treppen, Schwimmbassins und
+1 Als gebäudeähnliche Objekte gelten dauerhafte und sachgerecht erstellte
+selbstständige bauliche Anlagen wie Silos, Treppen, Schwimmbassins und
 dergleichen.
-2
-Die gebäudeähnlichen Objekte werden mit den entsprechenden Gebäuden
+2 Die gebäudeähnlichen Objekte werden mit den entsprechenden Gebäuden
 versichert.
+
 Art. 13
 Gemischte Objekte
 Bei Gebäuden, die aufgrund ihrer Nutzung nur teilweise der Versicherungspflicht gemäss Artikel 15 Absatz 1 des Sachversicherungsgesetzes unterstehen, entscheidet der flächenmässig grössere Anteil über die Versicherungspflicht bei der Gebäudeversicherung.
@@ -171,7 +171,8 @@ Art. 14
 Mit dem Gebäude versicherte Einrichtungen
 1 Mit dem Gebäude versichert sind alle gebäudevollendenden sowie alle mit
 dem Gebäude fest verbundenen Einrichtungen.
-2 Ausgenommen sind alle Einrichtungen, die vom Mieter oder Pächter installiert wurden und nicht ins Eigentum des Gebäudebesitzers übergehen sowie
+2
+Ausgenommen sind alle Einrichtungen, die vom Mieter oder Pächter installiert wurden und nicht ins Eigentum des Gebäudebesitzers übergehen sowie
 Maschinen und Anlagen, welche ausschliesslich betrieblichen Zwecken
 dienen.
 3 Der Regierungsrat erlässt das erforderliche Abgrenzungsreglement.
@@ -179,7 +180,8 @@ dienen.
 2. Versicherungspflicht
 Art. 15
 Beginn der Versicherungspflicht
-1 Die Versicherungspflicht beginnt mit der Inangriffnahme von Bauarbeiten
+1
+Die Versicherungspflicht beginnt mit der Inangriffnahme von Bauarbeiten
 an Gebäuden oder Gebäudeteilen.
 
 4
@@ -205,11 +207,11 @@ Ende der Versicherungspflicht
 Art. 17
 Kontrolle des Obligatoriums
 1
-
 Die Gebäudeversicherung hat darüber zu wachen, dass alle Gebäude
 gegen Feuer- und Elementarschäden versichert sind.
 2
 Sie führt dazu ein Verzeichnis sämtlicher der Versicherungspflicht unterliegenden Gebäude und holt bei Gebäuden gemäss Artikel 15 des Sachversicherungsgesetzes die Versicherungsnachweise ein.
+
 3. Versicherte Gefahren
 Art. 18
 Feuerschäden
@@ -221,8 +223,7 @@ Elementarschäden
 2 Als Beschädigungen durch Sturmwind werden Schäden anerkannt, welche
 durch Windeinwirkung von mindestens 75 km/h verursacht werden, das
 heisst durch eine Einwirkung, die in der Umgebung des versicherten Gebäudes Bäume umwirft oder Gebäude abdeckt.
-3
-Die Deckung für Schneedruckschäden ist nur gegeben, wenn die Gebäude
+3 Die Deckung für Schneedruckschäden ist nur gegeben, wenn die Gebäude
 den technisch geforderten Belastungsannahmen entsprechen. Bei ausserordentlichen Verhältnissen sind geeignete Abwehrmassnahmen zu treffen.
 4 Durch Schneelast entstandene Schäden an Bedachungsmaterialien,
 Schneefängen, Dachrinnen, Kaminen und dergleichen sind nicht gedeckt.
@@ -235,9 +236,9 @@ V D/1/2
 
 Sachversicherung – V
 
-5 Keine Hochwasser- und Ueberschwemmungsschäden sind Beschädigun-
+5 Keine
 
-gen durch Rückstau aus Ableitungen, Entwässerungsleitungen sowie durch
+Hochwasser- und Überschwemmungsschäden sind Beschädigungen durch Rückstau aus Ableitungen, Entwässerungsleitungen sowie durch
 Anstieg des Grundwasserspiegels.
 4. Versicherungswerte
 Art. 20
@@ -267,7 +268,7 @@ Art. 24
 Transportkosten
 Für Gebäude ohne ordentliche Zufahrtsmöglichkeit sind die Transportkosten
 separat zu ermitteln und zu versichern.
-1) GS IV G/1
+1) GS IV G/1/1
 
 6
 
@@ -338,12 +339,11 @@ allfällige Ausschlüsse.
 
 Art. 30
 Gefahrenerhöhung und Gefahrenminderung
-1 Der Eigentümer hat der Gebäudeversicherung jede wesentliche Gefahren-
-
-erhöhung innert Monatsfrist zu melden.
+1 Der Eigentümer hat der Gebäudeversicherung jede wesentliche Gefahrenerhöhung innert Monatsfrist zu melden.
 2
 Bei Gefahrenminderung sind die Prämien vom Zeitpunkt an zu berichtigen,
 da der Eigentümer der Gebäudeversicherung die Aenderung schriftlich mitgeteilt hat.
+
 6. Schadenfall
 Art. 31
 Schadenermittlung
@@ -407,7 +407,7 @@ Art. 38
 Selbstbehalt
 Der Selbstbehalt für den Geschädigten beträgt in jedem Fall mindestens
 300 Franken.
-1. 7.1994 –19
+7. 5. 2006 – 30/31
 
 9
 
@@ -429,5 +429,8 @@ Sachversicherungsgesetz.
 Art. 41
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1995 in Kraft.
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 5, 10 Abs. 1 in Kraft ab LG 2006
 
 10
