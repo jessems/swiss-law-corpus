@@ -3,14 +3,14 @@ jurisdiction: "GL"
 number: "II G/2/1"
 title: "Kantonales Submissionsgesetz"
 lang: "de"
-version: "1997-07-01"
-source: "https://www.lexfind.ch/tolv/33383/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6809"
 format: "pdf"
 ---
 
 Kanton Glarus
-1997
+2002
 
 II G/2/1
 
@@ -31,12 +31,10 @@ b. den Wettbewerb unter den Anbietern zu stärken;
 c. die objektive Beurteilung der Angebote sicherzustellen;
 d. den wirtschaftlichen Einsatz der öffentlichen Mittel zu fördern;
 e. die Gleichbehandlung aller Anbieter zu gewährleisten.
-
 Erster Abschnitt: Geltungsbereich
 Art. 3
 Auftraggeber
 1 Diesem Gesetz unterstehen als Auftraggeber:
-
 a. die kantonale Verwaltung;
 b. die selbständigen öffentlichrechtlichen Anstalten und Körperschaften des
 Kantons mit Ausnahme der Glarner Kantonalbank;
@@ -50,6 +48,7 @@ sowie der Telekommunikation tätig sind, diesem Gesetz unterstellen.
 auf weitere Auftraggeber anwendbar erklären, wenn die öffentliche Hand
 Beiträge ausrichtet, die zusammen mehr als die Hälfte der anrechenbaren
 Kosten betragen.
+
 1. 7.1997– 22
 
 1
@@ -207,6 +206,7 @@ sichtigt.
 Die Eidgenössische Mehrwertsteuer wird nicht berücksichtigt.
 Art. 19
 Offenes und selektives Verfahren (Schwellenwerte)
+
 1
 Aufträge werden im offenen oder im selektiven Verfahren vergeben, wenn
 der geschätzte Gesamtwert des Auftrags folgenden Betrag erreicht:
@@ -289,6 +289,7 @@ haft ausgeschrieben werden.
 Aufträge auch im Rahmen des Prüfsystems ausschreiben.
 Art. 24
 Einladungsverfahren
+
 1 Der Auftraggeber bestimmt, welche Anbieter er ohne Ausschreibung zur
 Einreichung eines Angebotes einladen will.
 2 Er muss nach Möglichkeit mindestens drei Angebote einholen.
@@ -312,14 +313,14 @@ Vergütung, Depot
 Die Ausarbeitung der Angebote wird grundsätzlich nicht vergütet. Vorbehalten bleiben anderslautende Bestimmungen im Rahmen der Ausschreibung.
 2 Der Auftraggeber kann für die Aushändigung der Ausschreibungsunterlagen ein Depot verlangen. Bei Einreichung eines ordnungsgemässen Angebotes wird dem Anbieter der bezahlte Betrag zurückvergütet.
 
-Viertes Kapitel: Oeffnung, Prüfung, Zuschlag und Zuständigkeit
+Viertes Kapitel: Öffnung, Prüfung, Zuschlag und Zuständigkeit
 Art. 28
-Oeffnung der Angebote
+Öffnung der Angebote
 1
 Der Auftraggeber lässt die Angebote durch wenigstens zwei Beauftragte
 öffnen.
 
-1. 7.1997– 22
+7. 5. 2006 – 30/31
 
 7
 
@@ -327,10 +328,10 @@ II G/2/1
 
 Kantonales Submissionsgesetz
 
-2 Ueber die Oeffnung wird ein Protokoll erstellt, das die Beauftragten unter-
+2 Über die Öffnung wird ein Protokoll erstellt, das die Beauftragten unter-
 
 zeichnen.
-3 Die Anbieter können bei der Oeffnung der Angebote anwesend sein.
+3 Die Anbieter können bei der Öffnung der Angebote anwesend sein.
 4 Ort und Zeit der Offertöffnung sind in den Offertunterlagen anzugeben.
 Art. 29
 Prüfung der Angebote
@@ -344,6 +345,7 @@ Erläuterungen verlangen, die schriftlich festgehalten werden.
 3 Der Auftraggeber korrigiert offensichtliche Rechnungsfehler.
 Art. 30
 Kriterien für den Zuschlag
+
 1 Grundsätzlich erhält das wirtschaftlich günstigste Angebot den Zuschlag.
 Neben dem Preis können insbesondere folgende Kriterien berücksichtigt
 werden:
@@ -353,7 +355,7 @@ c. Kundendienst;
 d. Betriebskosten;
 e. technischer Wert;
 f. Zweckmässigkeit;
-g. Aesthetik;
+g. Ästhetik;
 h. Umweltverträglichkeit;
 i. Erfahrung, Fachkompetenz;
 k. Aus- und Weiterbildung;
@@ -365,8 +367,9 @@ Betracht.
 
 Art. 31
 Zuständigkeit
-1
-Die Direktionen oder durch Gesetz, Verordnung oder Beschluss des Regierungsrates eingesetzte Kommissionen können die Aufträge in eigener Kompetenz vergeben, wenn der geschätzte Gesamtwert:
+1 Die Departemente oder durch Gesetz, Verordnung oder Beschluss des
+Regierungsrates eingesetzte Kommissionen können die Aufträge in eigener
+Kompetenz vergeben, wenn der geschätzte Gesamtwert:
 
 8
 
@@ -386,12 +389,11 @@ Anbieter werden aufgelistet und die Nettoangebotspreise der bereinigten
 Offerten angegeben.
 Art. 33
 Vertragsabschluss
-1 Der Vertrag mit dem Anbieter darf nach dem Zuschlag abgeschlossen wer-
-
-den, wenn:
+1 Der Vertrag mit dem Anbieter darf nach dem Zuschlag abgeschlossen werden, wenn:
 a. die Beschwerdefrist unbenutzt abgelaufen ist;
 b. der Beschwerde die aufschiebende Wirkung nicht erteilt wurde.
 2 Ist eine Beschwerde ohne aufschiebende Wirkung hängig, teilt der Auftraggeber einen allfälligen Vertragsabschluss umgehend der Beschwerdeinstanz mit.
+
 Art. 34
 Abbruch und Wiederholung des Verfahrens
 1 Der Auftraggeber kann das Verfahren aus wichtigen Gründen jederzeit
@@ -431,11 +433,11 @@ von Beschwerden gegen Verfügungen der Auftraggeber im Sinne von Artikel 3 und A
 Art. 37
 Gründe
 1 Mit der Beschwerde können gerügt werden:
-
 a. Rechtsverletzungen, einschliesslich Ueberschreitung oder Missbrauch
 des Ermessens;
 b. unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts.
 2 Unangemessenheit kann nicht geltend gemacht werden.
+
 Art. 38
 Aufschiebende Wirkung
 1 Die
@@ -452,9 +454,9 @@ den daraus entstehenden Schaden.
 Art. 39
 Entscheid
 1 Ist die Beschwerde begründet, der Vertrag aber noch nicht abgeschlossen,
-
 kann das Verwaltungsgericht die Verfügung aufheben und in der Sache
 selbst entscheiden oder diese an den Auftraggeber zurückweisen.
+
 10
 
 Kantonales Submissionsgesetz
@@ -466,7 +468,8 @@ II G/2/1
 das Verwaltungsgericht lediglich feststellen, inwiefern die Verfügung rechtswidrig ist.
 Art. 40
 Ergänzendes Recht
-Im übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz.
+
+Im Übrigen richtet sich der Rechtsschutz nach dem Verwaltungsrechtspflegegesetz.
 Zweiter Abschnitt: Haftung des Auftraggebers und des Anbieters
 Art. 41
 Haftung des Auftraggebers
@@ -476,7 +479,7 @@ rechtswidrige Verfügungen verursacht hat.
 Die Haftung ist auf die Aufwendungen beschränkt, die dem Anbieter im
 Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren entstanden
 sind.
-3 Im übrigen richtet sich die Haftung nach dem Staatshaftungsgesetz1).
+3 Im Übrigen richtet sich die Haftung nach dem Staatshaftungsgesetz1).
 
 Art. 42
 Verfahren
@@ -496,7 +499,7 @@ b. das Prüfsystem;
 
 GS II F/2
 
-1. 7.1997– 22
+7. 5. 2006 – 30/31
 
 11
 
@@ -508,7 +511,7 @@ c. die Ausschreibung;
 d. die Eröffnung und Veröffentlichung;
 e. den Planungs- und Gesamtleistungswettbewerb.
 Art. 45
-Ueberwachung der Anbieter
+Überwachung der Anbieter
 Der Auftraggeber kann die Einhaltung der Arbeitsschutzbestimmungen, der
 Arbeitsbedingungen und der Gleichbehandlung von Frau und Mann kontrollieren oder kontrollieren lassen. Auf Verlangen haben die Anbieter die Einhaltung nachzuweisen.
 Art. 46
@@ -526,5 +529,9 @@ Inkrafttreten, Vollzug
 
 Dieses Gesetz tritt am 1. Juli 1997 in Kraft.
 Der Regierungsrat wird mit dem Vollzug beauftragt.
+
+Änderung des Gesetzes:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 31 Abs. 1 in Kraft ab LG 2006
 
 12
