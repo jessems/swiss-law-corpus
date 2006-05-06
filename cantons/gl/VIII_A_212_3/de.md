@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/212/3"
 title: "Promotionsordnung der Pflegeschule Glarus (Berufsschule für Gesundheits- und Krankenpflege Diplomniveau I und II)"
 lang: "de"
-version: "1999-06-08"
-source: "https://www.lexfind.ch/tolv/36503/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7273"
 format: "pdf"
 ---
@@ -31,7 +31,6 @@ Begriffe
 verstanden.
 Diplomniveau I wird nachfolgend als DN I bezeichnet, Diplomniveau II als
 DN II.
-
 2
 
 Art. 2
@@ -81,6 +80,7 @@ durch Lehrer der Schule bei gefährdeter Promotion.
 Art. 6
 Erfüllungsnormen
 1
+
 Die Erfüllungsnormen sind in den Qualifikationselementen, welche von der
 Schulleitung erlassen werden, umschrieben.
 2 DN I:
@@ -99,7 +99,6 @@ a. Werden die Erfüllungsnormen der Qualifikation der ersten Phase oder
 eines theoretischen Prüfungsteils nicht erreicht, findet ein Gespräch
 zwischen der Schülerin und der Schulleitung, unter nachfolgender Information an die Schulkommission, statt. Gemeinsam wird das weitere Vorgehen festgelegt.
 b. Bei nochmaligem Ungenügen kann die Schülerin auf Antrag der Schulleitung von der Schulkommission von der weiteren Ausbildung ausgeschlossen bzw. entlassen werden.
-
 2
 
 Pflegeschule – Promotionsordnung
@@ -119,32 +118,32 @@ b. die Schülerin darf
 der Ausbildungszeit versäumt haben.
 Art. 8
 Abschlussbeurteilung
-1 Die Abschlussbeurteilung am Ende der Ausbildung erfolgt nach den Aus-
-
-bildungsbestimmungen des Schweizerischen Roten Kreuzes vom 1. Januar
+1 Die Abschlussbeurteilung am Ende der Ausbildung erfolgt nach den Ausbildungsbestimmungen des Schweizerischen Roten Kreuzes vom 1. Januar
 1992.
 2 Besteht die Schülerin die Abschlussbeurteilung nicht, kommen die Wiederholungsmöglichkeiten gemäss den Ausbildungsbestimmungen des Schweizerischen Roten Kreuzes vom 1. Januar 1992 zur Anwendung.
 
 III. Schlussbestimmungen
-Art. 9
+Art. 9 *
 Rechtsschutz
-1
-Der Rechtsschutz gegen Entscheide der Schulorgane richtet sich nach
-Artikel 35 a des Gesundheitsgesetzes1).
-2
-In Prüfungs- und Promotionsangelegenheiten beträgt die Beschwerdefrist
-zehn Tage.
-
+Der Rechtsschutz gegen Entscheide der Schulorgane richtet sich nach dem
+Einführungsgesetz zum Berufsbildungsgesetz2).
 Art. 10
 Inkrafttreten; Aufhebung bisherigen Rechts
-1 Diese Promotionsbestimmungen treten sofort in Kraft.
-2
+1
 
+Diese Promotionsbestimmungen treten sofort in Kraft.
 Die Promotionsbestimmungen vom 13. April 1993 der Pflegeschule Glarus
 werden damit aufgehoben.
+2
 
+Änderung der Promotionsordnung:
+RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
+Art. 9 in Kraft ab Landsgemeinde 2006
 1) GS VIII A/1/1
+2)
 
-1. 7.1999 – 24
+GS IV B/51/1
+
+7. 5. 2006 – 30/31
 
 3
