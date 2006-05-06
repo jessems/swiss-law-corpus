@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/7/1"
 title: "Normalarbeitsvertrag für männliche und weibliche Arbeitnehmer in der Landwirtschaft"
 lang: "de"
-version: "1980-01-01"
-source: "https://www.lexfind.ch/tolv/32757/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/32759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6716"
 format: "pdf"
 ---
@@ -17,50 +17,52 @@ IX D/7/1
 Normalarbeitsvertrag für männliche und weibliche Arbeitnehmer in der Landwirtschaft1)
 (Vom 4. Dezember 1972)
 Der Regierungsrat des Kantons Glarus,
-gestützt auf die Artikel 359, 359a und 360 des Schweizerischen
+gestützt auf die Artikel 359, 359 a und 360 des Schweizerischen
 Obligationenrechts,
 beschliesst:
 Art. 1
-Oertlicher
-Der Normalarbeitsvertrag gilt für alle landwirtschaftlichen BeGeltungsbereich
+Örtlicher
+Geltungsbereich
 
-triebe im Kanton Glarus. Er gilt als Vertragswille, soweit nicht
+Der Normalarbeitsvertrag gilt für alle landwirtschaftlichen Betriebe im Kanton Glarus. Er gilt als Vertragswille, soweit nicht
 für einzelne Bestimmungen schriftlich etwas anderes vereinbart
 wurde. Bei schriftlich vereinbarten Abweichungen sind die Artikel 361 und 362 des Schweizerischen Obligationenrechtes zu
 beachten.
-Art. 2
+
+Persönlicher
+Geltungsbereich
 
 1
 
-Dieser Normalarbeitsvertrag
-Persönlicher
-Geltungsbereich Arbeitsverhältnisse zwischen
-
-findet Anwendung auf alle
-männlichen und weiblichen
+Dieser Normalarbeitsvertrag findet Anwendung auf alle
+Arbeitsverhältnisse zwischen männlichen und weiblichen
 Arbeitnehmern, die vorwiegend in einem landwirtschaftlichen
 Betrieb oder landwirtschaftlichen Haushalt des Kantons Glarus
 beschäftigt sind, und ihren Arbeitgebern.
-2 Ausgenommen sind Personen, die einem Lehrvertrag unterstehen, sowie Taglöhner und das nur saisonmässig beschäftigte Personal. Als saisonmässig beschäftigt gilt, wer von vornherein für eine Dauer von nicht mehr als acht Monaten angestellt wurde.
-Art. 3
+2
+Ausgenommen sind Personen, die einem Lehrvertrag unterstehen, sowie Taglöhner und das nur saisonmässig beschäftigte
+Personal. Als saisonmässig beschäftigt gilt, wer von Vornherein
+für eine Dauer von nicht mehr als acht Monaten angestellt
+wurde.
 
 Allgemeine
 Pflichten
 
-1 Der Arbeitnehmer hat seine Arbeit sorgfältig und nach besten
+1
 
+Art. 2
+
+Art. 3
+Der Arbeitnehmer hat seine Arbeit sorgfältig und nach besten
 Kräften auszuführen. Er hat sich der in landesüblicher Weise
 geführten Hausordnung zu unterziehen und einen soliden
 Lebenswandel zu führen. Er ist für den Schaden verantwortlich,
 den er absichtlich oder fahrlässig dem Arbeitgeber zufügt (Art.
 321e Abs. 1 OR). Für leichte Fahrlässigkeit ist er nur im Wiederholungsfalle ersatzpflichtig.
-2
-Das Mass der Sorgfalt bestimmt sich nach dem Vertragsverhältnis, unter Berücksichtigung des Bildungsgrades oder der
-1) Bei
+2 Das Mass der Sorgfalt bestimmt sich nach dem Vertragsverhältnis, unter Berücksichtigung des Bildungsgrades oder der
+1) Bei Anwendung dieses Erlasses ist zu prüfen, inwieweit Widersprüche zum Bundesrecht bestehen.
 
-Anwendung dieses Erlasses ist zu prüfen, inwieweit Widersprüche zum Bundesrecht bestehen.
-
-1. 7.1977– 2
+7. 5. 2006 – 30/31
 
 1
 
@@ -75,7 +77,7 @@ Abs. 2 OR).
 3 Der Arbeitnehmer hat Anspruch auf gute Behandlung durch
 den Arbeitgeber und dessen Angehörige. Die Hausordnung hat
 auf berechtigte Interessen des Arbeitnehmers angemessen
-Rücksicht zu nehmen (Art. 332 ZGB). Den ledigen Arbeitnehmern ist im besonderen Familienanschluss zu gewähren.
+Rücksicht zu nehmen (Art. 332 ZGB). Den ledigen Arbeitnehmern ist im Besonderen Familienanschluss zu gewähren.
 Art. 4
 Arbeitszeit
 
@@ -83,21 +85,22 @@ Arbeitszeit
 
 Mai bis September elf Stunden, in den übrigen Monaten zehn
 Stunden nicht überschreiten.
-2 Der Arbeitnehmer hat bei Bedarf die ihm zumutbare Ueberzeitarbeit zu leisten. Sie wird mit vermehrter Freizeit, längeren
+2 Der Arbeitnehmer hat bei Bedarf die ihm zumutbare Überzeitarbeit zu leisten. Sie wird mit vermehrter Freizeit, längeren
 Ferien oder entsprechender Lohnzahlung mit 25 Prozent Zuschlag kompensiert. Der Arbeitgeber hat eine einwandfreie
-Kontrolle der Ueberstunden zu führen. Die Ueberstunden sind
+Kontrolle der Überstunden zu führen. Die Überstunden sind
 am Ende jedes Monats abzurechnen. Angestellten, die das
 18. Altersjahr noch nicht zurückgelegt haben, ist eine zusammenhängende Ruhezeit von mindestens zwölf Stunden zu
 gewähren.
 Art. 5
-1
-
 Sonntagsruhe
+
+1
 
 Am Sonntag ist die Arbeit auf das unbedingt Notwendigste zu
 beschränken.
 2 Jedem Arbeitnehmer ist die Gelegenheit zur Ausübung seiner
 religiösen Pflichten zu geben.
+Art. 6
 
 Freizeit
 
@@ -108,8 +111,6 @@ Sonntag fallen.
 Mehrarbeit
 
 1 In
-
-Art. 6
 
 Art. 7
 dringenden Fällen, namentlich zur Sicherung der Ernten
@@ -126,7 +127,7 @@ IX D/7/1
 2 Der Arbeitnehmer ist auch verpflichtet, während der Ferien-
 
 und Feiertage anderer Arbeitnehmer die zur Aufrechterhaltung
-des Betriebes notwendigen zusätzlichen Arbeiten zu übernehmen. Ueberschreitet die Mehrarbeit eine gewisse Stundenzahl
+des Betriebes notwendigen zusätzlichen Arbeiten zu übernehmen. Überschreitet die Mehrarbeit eine gewisse Stundenzahl
 pro Monat, so ist sie durch zusätzliche Freizeit zu kompensieren.
 Art. 8
 1
@@ -144,7 +145,9 @@ lesen.
 Teilnahme am
 Vereinsleben
 
-Der Arbeitnehmer kann am Vereinsleben teilnehmen, soweit dadurch seine Pflichten gegenüber dem Arbeitgeber nicht beeinträchtigt werden.
+Der Arbeitnehmer kann am Vereinsleben teilnehmen, soweit
+dadurch seine Pflichten gegenüber dem Arbeitgeber nicht
+beeinträchtigt werden.
 
 Ferien
 
@@ -158,7 +161,7 @@ bis zum 10. Dienstjahr
 drei Wochen
 ab 11. Dienstjahr
 vier Wochen
-über 45jährige ab 4. Dienstjahr vier Wochen
+über 45-Jährige ab 4. Dienstjahr vier Wochen
 2 Dauert das Arbeitsverhältnis weniger als acht Monate, so hat
 der Arbeitnehmer nur Anspruch auf Ferien pro rata temporis,
 entsprechend zwei Wochen pro Jahr.
@@ -173,7 +176,7 @@ Ferienanspruch im Verhältnis zur Dauer des Arbeitsverhältnisses im betreffende
 Feiertage und Abwesenheit, für welche der Arbeitgeber nach
 Artikel 11 zur Lohnzahlung verpflichtet ist, dürfen nicht mit den
 Ferien verrechnet werden.
-1. 7.1999 – 24
+7. 5. 2006 – 30/31
 
 3
 
@@ -226,24 +229,25 @@ Familien- und Kinderzulagen dürfen bei der Festsetzung des
 Lohnes nicht berücksichtigt werden und sind ohne Abzüge
 auszurichten.
 Art. 14
-Eine Kommission, bestehend aus vier Vertretern des Glarner
 Festsetzung
-von Richtlöhnen Bauernbundes, unter Vorsitz der Kantonalen Landwirtschaftsdirektion, setzt Richtlöhne fest. Dabei ist auf die Löhne anderer
+von Richtlöhnen
+
+Eine Kommission, bestehend aus vier Vertretern des Glarner
+Bauernbundes, unter Vorsitz des Departements für Volkswirtschaft und Inneres, setzt Richtlöhne fest. Dabei ist auf die
 4
 
 Arbeitnehmer Landwirtschaft – Normalarbeitsvertrag
 
 IX D/7/1
 
-ungelernter Berufe, auf die Lebenshaltungskosten und die
-landwirtschaftlichen Einkommensverhältnisse angemessen
-Rücksicht zu nehmen.
+Löhne anderer ungelernter Berufe, auf die Lebenshaltungskosten und die landwirtschaftlichen Einkommensverhältnisse
+angemessen Rücksicht zu nehmen.
 Art. 15
 Barlohn
 
 1 Der
 
-Barlohn samt Sozialzulagen und der allfällige Lohnzuschlag für Ueberstundenarbeit sind spätestens am Ende jeden
+Barlohn samt Sozialzulagen und der allfällige Lohnzuschlag für Überstundenarbeit sind spätestens am Ende jeden
 Monats auszuzahlen. Vom ersten Monatslohn kann ein Viertel
 des Gesamtlohnes (Bar- und Naturallohn) zurückbehalten werden. In den Fällen, in denen der Arbeitgeber eine Vermittlungsgebühr oder Reisekosten entrichten musste, darf der Lohnrückbehalt die Hälfte des Monatslohnes ausmachen.
 Art. 16
@@ -282,9 +286,11 @@ gegen die wirtschaftlichen Folgen von Krankheit versichert ist.
 Die Wahl des Versicherungsträgers ist Sache der direkten Verständigung zwischen Arbeitgeber und Arbeitnehmer. Ist eine
 solche nicht möglich, so bestimmt der Arbeitgeber die Kasse.
 
-1) GS IX D/7/2; inzwischen aufgehoben
+1)
 
-1. 7.1980 – 5
+GS IX D/7/2; inzwischen aufgehoben
+
+7. 5. 2006 – 30/31
 
 5
 
@@ -353,7 +359,6 @@ Probezeit
 
 Die ersten zwei Wochen des Arbeitsverhältnisses gelten als
 Probezeit.
-Art. 23
 
 Kündigung
 
@@ -380,14 +385,16 @@ auch der Arbeitnehmer das Arbeitsverhältnis sofort auflösen
 2 Als wichtiger Grund ist namentlich jeder Umstand anzusehen,
 bei dessen Vorhandensein dem Kündigenden aus Gründen der
 Sittlichkeit oder nach Treu und Glauben die Fortsetzung des
-Arbeitsverhältnisses nicht mehr zugemutet werden darf (Art.
-337 Abs. 2 OR).
+Arbeitsverhältnisses nicht mehr zugemutet werden darf (Art. 337
+Abs. 2 OR).
 3 Unverschuldete Verhinderung des Arbeitnehmers an der
 Arbeitsleistung darf in keinem Fall als wichtiger Grund angesehen werden (Art. 337 Abs. 3 OR).
 
 Schadenersatz
 
 1 Liegt
+
+Art. 23
 
 Art. 24
 
@@ -400,7 +407,7 @@ Berücksichtigung aller aus dem Arbeitsverhältnis entstehenden
 Forderungen (Art. 337b Abs. 1 OR).
 2 In den andern Fällen bestimmt der Richter die vermögensrechtlichen Folgen der fristlosen Auflösung unter Würdigung
 aller Umstände nach seinem Ermessen (Art. 337 b Abs. 2 OR).
-1. 7.1980 – 5
+7. 5. 2006 – 30/31
 
 7
 
@@ -417,7 +424,7 @@ Art. 28
 
 Streitigkeiten
 
-Ueber Forderungsstreitigkeiten aus Arbeitsverhältnissen entscheidet bis zu einem Streitwert von 5000 Franken der Zivilgerichtspräsident (Art. 26 EG OR)1).
+Über Forderungsstreitigkeiten aus Arbeitsverhältnissen entscheidet bis zu einem Streitwert von 5000 Franken der Zivilgerichtspräsident (Art. 26 EG OR)1).
 Art. 29
 
 Bestehende
@@ -426,55 +433,52 @@ Verträge
 
 Bei Inkrafttreten dieses Normalarbeitsvertrages bereits bestehende Arbeitsverträge werden, soweit sie dem Arbeitnehmer
 günstigere Ansprüche sichern, durch diesen nicht berührt.
+Art. 30
 
 Vorbehalt des
 Zivilrechts
 
-Im übrigen gelten die Bestimmungen des Schweizerischen
+Im Übrigen gelten die Bestimmungen des Schweizerischen
 Obligationenrechts, des Schweizerischen Zivilgesetzbuches,
 des Schweizerischen Landwirtschaftsgesetzes und der kantonalen Einführungsgesetze hiezu.
 
-Art. 30
+Aushändigung
+des Normalarbeitsvertrages
 
-Art. 31
 1 Der Arbeitgeber hat jedem Arbeitnehmer ein Exemplar dieses
 
-Aushändigung
-des NormalNormalarbeitsvertrages samt Anhang auszuhändigen. Dieselbe
-arbeitsvertrages
-
-Pflicht besteht mit Bezug auf Aenderungen dieses Normalarbeitsvertrages oder wichtiger, das landwirtschaftliche
+Art. 31
+Normalarbeitsvertrages samt Anhang auszuhändigen. Dieselbe
+Pflicht besteht mit Bezug auf Änderungen dieses Normalarbeitsvertrages oder wichtiger, das landwirtschaftliche
 Arbeitsverhältnis tangierender Bestimmungen des Schweizerischen Obligationenrechts.
 2 Normalarbeitsverträge, einschliesslich der ihnen als Anhang
 beigefügten arbeitsrechtlichen Bestimmungen des Schweizerischen Obligationenrechts, können bei der Drucksachen- und
 Materialzentrale der kantonalen Verwaltung bezogen werden.
 Art. 32
-
 Inkrafttreten
 
 Dieser Normalarbeitsvertrag tritt nach seiner Veröffentlichung
 im Amtsblatt des Kantons Glarus auf den 1. Januar 1973 in
 Kraft und ersetzt den Normalarbeitsvertrag für männliche und
+weibliche Arbeitnehmer in der Landwirtschaft, erlassen vom
+Regierungsrat am 2. November 19552).
 1)
 
-8
-
 GS III B/2/1
+
+2) N 21 1247
+
+8
 
 Arbeitnehmer Landwirtschaft – Normalarbeitsvertrag
 
 IX D/7/1
 
-weibliche Arbeitnehmer in der Landwirtschaft, erlassen vom
-Regierungsrat am 2. November 19551).
-Aenderung des Normalarbeitsvertrages:
+Änderungen des Normalarbeitsvertrages:
 RR 18. Dez. 1979 (SBE 1. Bd. Heft 10)
 Art. 20a (n), in Kraft ab 1. Januar 1980
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art. 14 in Kraft ab LG 2006
 
-1)
-
-N 21 1247
-
-1. 7.1980 – 5
+7. 5. 2006 – 30/31
 
 9
