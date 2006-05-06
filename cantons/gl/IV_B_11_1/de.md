@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/11/1"
 title: "Verordnung über die Schulgesundheitspflege"
 lang: "de"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/35960/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35961/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7201"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ Verordnung über die Schulgesundheitspflege
 Art. 1
 Grundsatz
 
-Die Schulgemeinden sorgen für die gesundheitliche Ueberwachung der Schule durch einen Schularzt (eidg. dipl. Arzt). Für
-besondere Aufgaben kann die Erziehungsdirektion zusätzliche
-Kräfte beiziehen. Die ärztliche Behandlung ist nicht Sache der
-Schule.
+Die Schulgemeinden sorgen für die gesundheitliche Überwachung der Schule durch einen Schularzt (eidg. dipl. Arzt). Für
+besondere Aufgaben kann das Departement für Bildung und
+Kultur (Departement) zusätzliche Kräfte beiziehen. Die ärztliche
+Behandlung ist nicht Sache der Schule.
 Art. 2
 
 Pflichten des
@@ -39,21 +39,21 @@ b. eine Zwischenuntersuchung im 5. Schuljahr und eine
 Schlussuntersuchung vor der Entlassung aus der Schulpflicht vorzunehmen;
 c. bei schwächlichen und kränklichen Kindern auch Zwischenuntersuchungen vorzunehmen;
 d. Spezialuntersuchungen und Impfungen gemäss Weisungen
-der Erziehungsdirektion und der Sanitätsdirektion vorzunehmen. Alle Schüler der ersten und der Abschlussklasse sollen
-auf Tuberkulinreaktion geprüft und anschliessend auf freiwilliger Basis gegen Tuberkulose geimpft werden. Lehrer und
-Schulbedienstete haben sich mindestens alle drei Jahre
-einer Thoraxdurchleuchtung oder einer Schirmbilduntersuchung zu unterziehen; ebenso sind Stellvertreter beim
-erstmaligen Schulantritt und nachher periodisch alle drei
-Jahre entsprechend zu untersuchen;
+des Departements und desjenigen für Finanzen und Gesundheit vorzunehmen. Alle Schüler der ersten und der Abschlussklasse sollen auf Tuberkulinreaktion geprüft und
+anschliessend auf freiwilliger Basis gegen Tuberkulose
+geimpft werden. Lehrer und Schulbedienstete haben sich
+mindestens alle drei Jahre einer Thoraxdurchleuchtung oder
+einer Schirmbilduntersuchung zu unterziehen; ebenso sind
+Stellvertreter beim erstmaligen Schulantritt und nachher periodisch alle drei Jahre entsprechend zu untersuchen;
 e. mitzuwirken, wenn es sich um die Befreiung einzelner
 Schüler von Unterrichtsfächern oder um die Einweisung in
-Ferienkolonien und Erholungsheime handelt. Ueber die Einweisung in Hilfsklassen oder Anstalten ist die diesbezügliche
+Ferienkolonien und Erholungsheime handelt. Über die Einweisung in Hilfsklassen oder Anstalten ist die diesbezügliche
 Verordnung massgebend. Auf eine enge Zusammenarbeit
 zwischen Schularzt und Schulpsychologe ist besonders zu
 achten;
 f. die Lehrer und Schulbehörden in Fragen der Schulgesundheitspflege zu beraten. Der Schularzt ist, sofern Fragen der
 Schulgesundheitspflege behandelt werden, zu den Sitzungen des Schulrates beizuziehen.
-1. 7.1988 –13
+7. 5. 2006 – 30/31
 
 1
 
@@ -131,29 +131,28 @@ Art. 8
 Aufsicht
 
 Die Schulärzte stehen unter der Aufsicht des zuständigen
-Schulrates. Bei Meinungsverschiedenheiten entscheidet die
-Erziehungsdirektion, die nötigenfalls Fachleute beiziehen kann.
+Schulrates. Bei Meinungsverschiedenheiten entscheidet das
+Departement, das nötigenfalls Fachleute beiziehen kann.
 Art. 8 a
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach Artikel 151 des Schulgesetzes.
+Der Rechtsschutz richtet sich nach Artikel 151 des Schulgesetzes2).
 Art. 9
 
 Inkrafttreten
 
 Diese Verordnung tritt auf Beginn des Schuljahres 1973/74 in
-Kraft. Diejenige vom 29. April 19642) wird ausser Kraft gesetzt.
-Aenderung der Verordnung:
+Kraft. Diejenige vom 29. April 19643) wird ausser Kraft gesetzt.
+Änderungen der Verordnung:
 LR 2. Dez. 1987 (SBE 3. Bd. Heft 4 S. 323)
 Art. 7, 8a (n) in Kraft ab 1. Januar 1988
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art. 1, 2 Abs. 2 Bst. d, 8 in Kraft ab LG 2006
 
-1)
-2)
+1) GS IV B/1/3; Bildungsgesetz vom 6. Mai 2001: Art. 111 Abs. 2 Bst. b
+2) Bildungsgesetz: Art. 114
+3) N 28 1815
 
-GS IV B/1/3
-N 28 1815
-
-1. 7.1988 –13
+7. 5. 2006 – 30/31
 
 3
