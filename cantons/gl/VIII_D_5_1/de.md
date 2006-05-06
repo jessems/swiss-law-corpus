@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/5/1"
 title: "Gesetz über Kinderzulagen für Arbeitnehmer"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/35388/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7113"
 format: "pdf"
 ---
@@ -19,18 +19,18 @@ Gesetz über Kinderzulagen für Arbeitnehmer
 
 I. Geltungsbereich
 Art. 1
-Unterstellung
-
 1
+
+Unterstellung
 
 Dem Gesetz sind alle natürlichen und juristischen Personen
 unterstellt, die im Kanton Glarus Wohn- oder Geschäftssitz
 haben, eine Zweigniederlassung oder Betriebsstätte unterhalten
 und Löhne an dauernd oder vorübergehend tätige Arbeitnehmer ausrichten.
-2 Wer als Arbeitgeber oder als Arbeitnehmer gilt, richtet sich in
+2
+Wer als Arbeitgeber oder als Arbeitnehmer gilt, richtet sich in
 der Regel nach der Gesetzgebung über die eidgenössische
 Alters- und Hinterlassenenversicherung (AHV).
-Art. 2 *
 
 Ausnahmen
 von der Unterstellung
@@ -41,23 +41,28 @@ b. die kantonalen Behörden und Verwaltungen, Anstalten und
 Betriebe mit ihrem Personal;
 c. die landwirtschaftlichen Arbeitgeber im Sinne des Bundesgesetzes vom 20. Juni 1952 über die Familienzulagen in der
 Landwirtschaft;
-d. die Arbeitgeber in Bezug auf den mitarbeitenden Ehegatten.
+d. die Arbeitgeber in Bezug auf den mitarbeitenden Ehegatten
+oder die in eingetragener Partnerschaft lebende Person.
+
+Art. 2 *
 
 II. Kinderzulagen
 Art. 3 *
 Bezugsberech- 1 Anspruch auf Kinderzulagen haben Arbeitnehmer, die im
 tigte Personen Dienste eines dem Gesetz unterstellten Arbeitgebers stehen.
 2 Arbeitnehmer, die nicht vollbeschäftigt sind, haben Anspruch
-
 auf eine der Arbeitszeit entsprechende Teilzulage.
 3 Alleinerziehende Teilzeitbeschäftigte, denen die Obhut eines
 Kindes anvertraut ist, haben Anspruch auf die volle Zulage,
 sofern sie während mindestens acht Stunden pro Woche für
 den gleichen Arbeitgeber tätig sind. Liegt die Wochenarbeitszeit beim gleichen Arbeitgeber unter acht Stunden, beträgt der
 Anspruch 1⁄5 der vollen Zulage, wobei bei mehreren Arbeitsverhältnissen pro Kind höchstens eine volle Zulage zur Auszahlung gelangt.
-4 Kleinbauern im Hauptberuf, die Kinderzulagen aufgrund des
+4
+Kleinbauern im Hauptberuf, die Kinderzulagen aufgrund des
 Bundesgesetzes vom 20. Juni 1952 über die Familienzulagen in
-der Landwirtschaft beziehen und im Nebenberuf als Arbeitneh1. 7. 2003 – 28
+der Landwirtschaft beziehen und im Nebenberuf als Arbeitneh-
+
+7. 5. 2006 – 30/31
 
 1
 
@@ -75,6 +80,16 @@ Zulageberechtigte Kinder
 
 1 Als Kinder, für die ein Anspruch auf Kinderzulagen besteht,
 
+Anspruchskonkurrenz
+
+1 Sind beide Elternteile aufgrund dieses Gesetzes, der auslän-
+
+Höhe der
+Kinderzulage;
+Altersgrenze
+
+1 Die Höhe der Kinderzulage wird vom Landrat festgelegt.
+
 gelten Kinder verheirateter und unverheirateter Eltern sowie
 Stief-, Adoptiv- und Pflegekinder.
 2
@@ -83,11 +98,6 @@ Monats, in dem das Kind geboren wird. Er erlischt am Ende des
 Monats, in dem das Kind die Altersgrenze erreicht oder in dem
 es stirbt.
 Art. 5 *
-
-Anspruchskonkurrenz
-
-1 Sind beide Elternteile aufgrund dieses Gesetzes, der auslän-
-
 dischen Gesetzgebung oder anderer Vorschriften über die
 Kinderzulagen anspruchsberechtigt, darf nur eine Kinderzulage
 gewährt werden.
@@ -99,13 +109,6 @@ b. dem Inhaber der elterlichen Sorge;
 c. der Person, die in überwiegendem Masse für den Unterhalt
 des Kindes aufkommt.
 Art. 6 *
-
-Höhe der
-Kinderzulage;
-Altersgrenze
-
-1 Die Höhe der Kinderzulage wird vom Landrat festgelegt.
-
 2 Die Kinderzulage wird bis zum vollendeten 16. Altersjahr gewährt.
 3
 Die Bezugsberechtigung wird verlängert für unverheiratete
@@ -117,6 +120,7 @@ abgeschlossen werden kann, längstens jedoch bis zum
 vollendeten 25. Altersjahr. Ein Ausbildungsaufenthalt bis
 maximal zwölf Monate im Ausland lässt den gewöhnlichen
 Aufenthalt in der Schweiz fortbestehen.
+
 2
 
 Kinderzulagen für Arbeitnehmer – G
@@ -182,7 +186,7 @@ Kinderzulagen
 Wer Kinderzulagen bezogen hat, auf die ihm ein Anspruch
 nicht oder nur in geringerem Masse zustand, hat den zu
 Unrecht bezogenen Betrag zurückzuerstatten.
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 3
 
@@ -202,6 +206,11 @@ Familienausgleichskasse
 
 1 Der Kanton errichtet eine kantonale Familienausgleichskasse
 
+Rechtsstellung
+und Organisation
+
+1 Die kantonale Kasse ist eine öffentlich-rechtliche Anstalt mit
+
 (kantonale Kasse). Diese hat die Kinderzulagen auszurichten
 sowie die Arbeitgeberbeiträge zu erheben.
 2 Die kantonale Kasse kann die Ausrichtung der Kinderzulagen
@@ -209,14 +218,9 @@ den Arbeitgebern übertragen. Diese haben über ihre Beiträge
 und die ausbezahlten Kinderzulagen mit der kantonalen Kasse
 periodisch abzurechnen.
 Art. 13 *
-
-Rechtsstellung
-und Organisation
-
-1 Die kantonale Kasse ist eine öffentlich-rechtliche Anstalt mit
-
 Sitz in Glarus. Ihre Geschäftsführung wird der Kantonalen Ausgleichskasse (AHV) übertragen.
-2 Der Regierungsrat regelt die Organisation der kantonalen
+2
+Der Regierungsrat regelt die Organisation der kantonalen
 Kasse.
 Art. 14 *
 1 Die dem Gesetz unterstellten Arbeitgeber haben sich der kan-
@@ -226,10 +230,13 @@ der Arbeitgeber tonalen
 
 oder einer vom Kanton anerkannten Familienausgleichskasse anzuschliessen.
 2 Der kantonalen Kasse werden alle Arbeitgeber angeschlossen, die nicht einer anerkannten Familienausgleichskasse angehören.
-3 Die Anerkennung wird vom Regierungsrat ausgesprochen,
-wenn eine Kasse die im Gesetz vorgesehenen Mindestzulagen
-ausrichtet, alle Arbeitnehmer ihrer Mitglieder erfasst und für eine
-geordnete Geschäftsführung Gewähr bietet. Die von einer Verbandsausgleichskasse der AHV geführten Kassen werden anerkannt, wenn sie diese Voraussetzungen erfüllen.
+3
+Die Anerkennung wird von dem durch den Regierungsrat
+bezeichneten Departement ausgesprochen, wenn eine Kasse
+die im Gesetz vorgesehenen Mindestzulagen ausrichtet, alle
+Arbeitnehmer ihrer Mitglieder erfasst und für eine geordnete
+Geschäftsführung Gewähr bietet. Die von einer Verbandsausgleichskasse der AHV geführten Kassen werden anerkannt,
+wenn sie diese Voraussetzungen erfüllen.
 4
 Die Anerkennung ist zu widerrufen, wenn die Voraussetzungen hiezu nicht mehr erfüllt sind.
 5 Die Bestimmungen des Bundesgesetzes über die Alters- und
@@ -288,16 +295,16 @@ dürfen nur zur Finanzierung der Kinderzulagen und zur
 Deckung der Verwaltungskosten verwendet werden.
 
 Verwendung
-der Ueberschüsse
+der Überschüsse
 
-Ueberschüsse der Ausgleichskassen sind zu verwenden:
+Überschüsse der Ausgleichskassen sind zu verwenden:
 a. vorerst zur Bildung eines angemessenen Betriebs- und
 Reservefonds;
 b. sodann zur Verbesserung der Leistungen oder zur Herabsetzung der Beiträge oder für beides.
 
 Art. 19
 
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 5
 
@@ -318,21 +325,20 @@ Auskünfte zu erteilen.
 2
 Die mit der Durchführung des Gesetzes betrauten Personen
 haben über ihre Wahrnehmungen gegenüber Drittpersonen Verschwiegenheit zu beobachten.
-Art. 21
+Art. 21*
 Rechtsschutz
 
 1
 
-Gegen die auf Grund dieses Gesetzes erlassenen Verfügungen kann innert 30 Tagen bei der verfügenden Stelle gemäss
-Verwaltungsrechtspflegegesetz1) Einsprache erhoben werden.
+Gegen die aufgrund dieses Gesetzes erlassenen Verfügungen
+kann innert 30 Tagen bei der verfügenden Stelle gemäss Verwaltungsrechtspflegegesetz1) Einsprache erhoben werden.
 2
 Gegen Einspracheentscheide kann beim Verwaltungsgericht
 gemäss Verwaltungsrechtspflegegesetz Beschwerde erhoben
 werden.
 3
-Das Verwaltungsgericht ist auch kantonale Rekursbehörde
-gemäss Artikel 22 des Bundesgesetzes vom 20. Juni 1952 über
-die Familienzulagen in der Landwirtschaft.
+Das Verwaltungsgericht ist auch kantonale Beschwerdeinstanz im Sinne von Artikel 22 Absatz 1 des Bundesgesetzes
+vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft.
 Art. 22
 
 Vollstreckbarkeit
@@ -382,18 +388,18 @@ Aufhebung bisherigen Rechts
 1
 
 Art. 27 *
-Artikel 4 dieses Gesetzes tritt am 1. Juli 1974 in Kraft. Ueber
-die Inkraftsetzung der übrigen Artikel beschliesst der Landrat.
+Artikel 4 dieses Gesetzes tritt am 1. Juli 1974 in Kraft. Über die
+Inkraftsetzung der übrigen Artikel beschliesst der Landrat.
 2 Mit Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Vorschriften des kantonalen Rechts, insbesondere das
 Gesetz vom 1. Mai 1960 über die obligatorische Ausrichtung von
 Kinderzulagen an Arbeitnehmer1) sowie die Vollziehungsverordnung2) zu diesem Gesetz vom 15. November 1961, aufgehoben.
 Datum des Inkrafttretens: 1. Januar 19773).
-Aenderungen des Gesetzes:
+Änderungen des Gesetzes:
 LG 21. Mai 1978 (SBE 1. Bd. Heft 5 S. 146)
 (Art. 4), in Kraft ab 1. Januar 1978
 LG 3. Mai 1981
 (SBE 2. Bd. Heft 1 S. 55)
-Art. 2, (3 Abs. 3 und 4), (5), (6), (7 Abs. 2 und 3) in
+Art. (2), (3 Abs. 3 und 4), (5), (6), (7 Abs. 2 und 3) in
 Kraft ab 1. Juli 1981
 LG 5. Mai 1985
 (SBE 2. Bd. Heft 9 S. 405)
@@ -406,18 +412,32 @@ LG 4. Mai 2003
 Art. 3 Abs. 3 (n), Abs. 3 und 4 bisher zu 4 und 5, Art. 5
 bisher zu 4, 6 bisher zu 5 Abs. 2, 4 bisher zu 6 Abs. 2
 und 3 (n), 7 (n), 7 bisher zu 8, 8 bisher zu 9, 9 bisher
-zu 10 Abs. 2, 10 bisher zu 11, 11 bisher zu 12, 12 bisher zu 13, 13 bisher zu 14 Abs. 2 (n), Abs. 2 und 3 bisher zu 3 und 4, 5 (n), 14 bisher zu 15, 16 (n), 17 (n),
-18 (n), 19 (n), 16 bisher zu 20, 21 (n), 22 (n), 19 bisher
+zu 10 Abs. 2, 10 bisher zu 11, 11 bisher zu 12, 12 bisher zu 13, 13 bisher zu 14 Abs. 2 (n), Abs. 2 und 3 bisher zu (3) und 4, 5 (n), 14 bisher zu 15, 16 (n), 17 (n),
+18 (n), 19 (n), 16 bisher zu 20, (21 [n]), 22 (n), 19 bisher
 zu 23, 20 bisher zu 24, 21 bisher zu 25, 22 bisher zu
 26, 23 bisher zu 27 in Kraft ab 1. Januar 2004
 1)
 2)
-3)
 
 N 24 1496
 N 26 1650
-B des LR vom 17. Dez. 1975
 
-1. 7. 2003 – 28
+3) B des LR vom 17. Dez. 1975
+
+7. 5. 2006 – 30/31
 
 7
+
+VIII D/5/1
+LG 7. Mai 2006
+
+LG 7. Mai 2006
+
+8
+
+Kinderzulagen für Arbeitnehmer – G
+(SBE 9. Bd. Heft 6 S. 000)
+Art. 2 Bst. d (Partnerschaftsgesetz), RR bestimmt
+Inkrafttreten
+(SBE 9. Bd. Heft 6 S. 000)
+Art. 14 Absatz 3, 21 Abs. 3 in Kraft ab sofort (RVO)
