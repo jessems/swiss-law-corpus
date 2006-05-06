@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/51/1"
 title: "Verordnung zum Vollzug des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände und des Bundesgesetzes über den Verkehr mit Giften"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/33651/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6850"
 format: "pdf"
 ---
@@ -39,21 +39,22 @@ B. Aufsicht und Organisation
 Art. 2
 Aufsicht
 1
+
 Der Landrat ist zuständig für die Wahl des Kantonschemikers.1) Er kann
 diese Wahlkompetenz im Rahmen von interkantonalen Vereinbarungen über
 einen gemeinsamen Vollzug der Lebensmittelkontrolle an den Regierungsrat
 delegieren.
 2 Der Regierungsrat ist zuständig für:
 a. die Wahl des Kantonstierarztes, der kantonalen Lebensmittel- und
-Fleischinspektoren und des weiteren Personals der kantonalen Lebensmittel- und Fleischkontrolle;
+Fleischinspektoren und des weiteren Personals der kantonalen Lebensmittel- und Fleischkontrolle;1)
 b. den Abschluss von Vereinbarungen über einen gemeinsamen Vollzug der
 Lebensmittelkontrolle mit anderen Kantonen;
 c. den Erlass der weiteren notwendigen Vollzugsbestimmungen.
 1)
 
-Wahlkompetenz nun beim RR; LG 5. Mai 1996, Aenderung Gesetz über die Behörden und Beamten, II A/1/2, Artikel 15 Absatz 2
+Wahlkompetenz ab 1. Juli 2002 gemäss Art. 9 Personalgesetz (GS II A/6/1)
 
-1. 7.1996 – 21
+7. 5. 2006 – 30/31
 
 1
 
@@ -61,17 +62,20 @@ VIII A/51/1
 
 Lebensmittel, Gebrauchsgegenstände, Verkehr mit Giften – VV
 
-3 Die Sanitätsdirektion übt die unmittelbare Aufsicht über den Vollzug der
+3 Das
 
-Lebensmittelkontrolle aus. Sie ist Rechtsmittelinstanz gegenüber Entscheiden der Lebensmittelkontrolle nach Massgabe der Rechtsschutzbestimmungen dieser Verordnung.
+Departement für Finanzen und Gesundheit (Departement) übt die
+unmittelbare Aufsicht über den Vollzug der Lebensmittelkontrolle aus. Es ist
+Rechtsmittelinstanz gegenüber Entscheiden der Lebensmittelkontrolle nach
+Massgabe der Rechtsschutzbestimmungen dieser Verordnung.
 4
-Die Sanitätsdirektion kann aufgrund der eidgenössischen Hygienebestimmungen Richtlinien betreffend die Anforderungen an Räume und Einrichtungen erlassen, die der Herstellung, der Verarbeitung, der Lagerung,
-dem Transport oder der Abgabe von Lebensmitteln dienen; dasselbe gilt entsprechend für Personalräume von Lebensmittelbetrieben.
+Das Departement kann aufgrund der eidgenössischen Hygienebestimmungen Richtlinien betreffend die Anforderungen an Räume und Einrichtungen
+erlassen, die der Herstellung, der Verarbeitung, der Lagerung, dem Transport
+oder der Abgabe von Lebensmitteln dienen; dasselbe gilt entsprechend für
+Personalräume von Lebensmittelbetrieben.
 Art. 3
 Vollzugsorgane und Aufgaben
-1 Die
-
-Lebensmittelkontrolle (einschliesslich die Trinkwasserkontrolle) wird
+1 Die Lebensmittelkontrolle (einschliesslich die Trinkwasserkontrolle) wird
 vollzogen:
 a. vom Kantonschemiker und den ihm unterstellten Laboratorien, Lebensmittelinspektoren und den vom Regierungsrat allenfalls eingesetzten
 Lebensmittelkontrolleuren;
@@ -84,20 +88,23 @@ c. die Bewilligungserteilung;
 d. die Aus- und Weiterbildung der mit der Kontrolle betrauten Personen
 gemäss Artikel 41 Absatz 2 LMG;
 e. die Zusammenarbeit mit dem Bund;
-f. die Information der Oeffentlichkeit gemäss Artikel 43 LMG.
+f. die Information der Öffentlichkeit gemäss Artikel 43 LMG.
 3 Die Vollzugsorgane der Lebensmittelkontrolle beurteilen die Gesuchsunterlagen für Neubauten, Umbauten und Einrichtungen von Betrieben, welche
 der Lebensmittelgesetzgebung unterstehen, auf deren Rechtmässigkeit und
 nach Massgabe der Artikel 11 und 21 der kantonalen Bauverordnung1) vom
 6. Juni 1989.
 4 Die Laboratorien untersuchen Lebensmittel und Gebrauchsgegenstände.
+
 Art. 4
 Giftkontrolle
 Der Kantonschemiker und die ihm unterstellten Organe vollziehen im weiteren die eidgenössischen Vorschriften über den Verkehr mit Giften (Giftgesetz).
 Sie haben insbesondere folgende Aufgaben:
 a. Erteilung von Bewilligungen gemäss den Artikeln 8 und 9 des Giftgesetzes;
-1) GS VII B/1/2
+1)
 
 2
+
+GS VII B/1/2
 
 Lebensmittel, Gebrauchsgegenstände, Verkehr mit Giften – VV
 
@@ -132,9 +139,11 @@ Strafprozessordnung1) zu. Namentlich untersuchen sie strafbare Handlungen
 im Bereich der Lebensmittel- und Giftgesetzgebung, sammeln die Beweismittel und verzeigen der Widerhandlung verdächtige Personen beim Richter.
 Sofern erforderlich, können sie die Mitwirkung der Polizei beanspruchen.
 
-1) GS III F/1
+1)
 
-1. 7.1996 – 21
+GS III F/1
+
+7. 5. 2006 – 30/31
 
 3
 
@@ -146,10 +155,10 @@ C. Gebühren
 Art. 9
 Umfang
 1
-
 Die kantonalen Vollzugsorgane erheben für ihre Vollzugstätigkeit Gebühren,
 soweit das eidgenössische Lebensmittelrecht dies zulässt.
 2 Der Regierungsrat erlässt hierüber einen Gebührentarif1).
+
 Art. 10
 Entschädigung für Proben
 1
@@ -170,14 +179,12 @@ werden.
 Art. 12
 Beschwerde
 1 Gegen Einspracheentscheide gemäss Artikel 11 und gegen Verfügungen,
-gegen welche eine Einsprache nicht zulässig ist, kann schriftlich und begründet bei der Sanitätsdirektion eine Beschwerde eingereicht werden. Die
-Rechtsmittelfristen betragen:
+gegen welche eine Einsprache nicht zulässig ist, kann schriftlich und begründet beim Departement eine Beschwerde eingereicht werden. Die Rechtsmittelfristen betragen:
 a. zehn Tage gegen Einspracheentscheide im Rahmen der Lebensmittelkontrolle;
 b. fünf Tage gegen Einspracheentscheide im Rahmen der Fleischkontrolle;
 c. 30 Tage gegen Verfügungen im Rahmen des Vollzugs der Giftkontrolle.
 2
-Beschwerdeentscheide der Sanitätsdirektion unterliegen unmittelbar der
-Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht. Die Beschwerdefristen richten sich nach Absatz 1, resp. Artikel 55 LMG.
+Beschwerdeentscheide des Departements unterliegen unmittelbar der Verwaltungsgerichtsbeschwerde an das Verwaltungsgericht. Die Beschwerdefristen richten sich nach Absatz 1, resp. Artikel 55 LMG.
 
 1) GS VIII A/51/4
 
@@ -192,7 +199,7 @@ Strafverfolgung
 Die Strafverfolgung der nach Bundesgesetz mit Strafe bedachten Handlungen ist – unter Vorbehalt von Artikel 8 – Sache der ordentlichen Untersuchungs- und Strafbehörden nach Massgabe der Bestimmungen der
 Strafprozessordnung.
 
-E. Uebergangs- und Schlussbestimmungen
+E. Übergangs- und Schlussbestimmungen
 Art. 14
 Altrechtliche Vollzugsorgane
 Die Funktion der Ortsexperten wird per 31. Dezember 1995 aufgehoben.
@@ -211,7 +218,10 @@ d. Regierungsratsbeschluss über den Vollzug der eidgenössischen Vorschriften �
 Art. 16
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
+Änderungen des Gesetzes:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 2 Abs. 3 und 4, 12 in Kraft ab LG 2006
 
-1. 7.1996 – 21
+7. 5. 2006 – 30/31
 
 5
