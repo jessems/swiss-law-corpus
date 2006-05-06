@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/4/1"
 title: "Verordnung über die Errichtung, Aenderung und Beaufsichtigung von Einrichtungen der beruflichen Vorsorge und Stiftungen"
 lang: "de"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/36832/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36834/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7324"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Glarus
 
 III B/4/1
 
-Verordnung über die Errichtung, Aenderung und
+Verordnung über die Errichtung, Änderung und
 Beaufsichtigung von Einrichtungen der beruflichen
 Vorsorge und Stiftungen
 (Stiftungsverordnung)
@@ -40,18 +40,19 @@ Stiftungen, die der Aufsicht des Bundes unterstehen sowie auf kirchliche
 Stiftungen und Familienstiftungen.
 Art. 2
 Aufsichtsbehörden
-1 Kantonale Aufsichtsbehörde ist die Direktion des Innern (Aufsichtsbehörde
-über berufliche Vorsorge und Stiftungen). Die Aufsichtstätigkeit wird unter
-Vorbehalt einer anderen Regelung im Sinne von Artikel 15c Absatz 5 EG ZGB
-im Kanton Glarus in Amtsverbindung vom Direktionssekretariat wahrgenommen.
+1 Kantonale Aufsichtsbehörde ist das Departement für Volkswirtschaft und
+Inneres (Aufsichtsbehörde über berufliche Vorsorge und Stiftungen). Die
+Aufsichtstätigkeit wird unter Vorbehalt einer anderen Regelung im Sinne von
+Artikel 15c Absatz 5 EG ZGB im Kanton Glarus in Amtsverbindung vom Departementssekretariat wahrgenommen.
 2 Der Gemeinderat ist Aufsichtsbehörde über die einer einzelnen Gemeinde
 zugehörenden Stiftungen.
-3
-In Zweifelsfällen bezeichnet die Direktion des Innern die Aufsichtsbehörde.
+3 In Zweifelsfällen bezeichnet das Departement für Volkswirtschaft und Inneres die Aufsichtsbehörde.
 
-1) GS III B/1/1
+1)
 
-1. 7. 2002 – 27
+GS III B/1/1
+
+7. 5. 2006 – 30/31
 
 1
 
@@ -81,7 +82,7 @@ Destinatären.
 Die dem Bundesgesetz über die Freizügigkeit in der beruflichen Alters-,
 Hinterlassenen- und Invalidenvorsorge unterstellte Vorsorgeeinrichtung
 reicht der Aufsichtsbehörde unaufgefordert jeweils den aktuellen Bericht
-des Experten für berufliche Vorsorge betreffend die periodische Ueberprüfung ein.
+des Experten für berufliche Vorsorge betreffend die periodische Überprüfung ein.
 3 Die Vorsorgeeinrichtung reicht auf Verlangen der Aufsichtsbehörde weitere
 Unterlagen ein.
 
@@ -137,13 +138,9 @@ Die Aufsichtsbehörde
 3. trifft die zur Erfüllung ihrer Aufgaben erforderlichen Anordnungen.
 Art. 12
 Einsichtnahme in die Berichterstattung
-1
+1 Die Aufsichtsbehörde nimmt Einsicht in die ihr eingereichten Unterlagen.
+2 Diese Einsichtnahme hat nicht den Zweck einer Entlastung der verantwortlichen Organe.
 
-Die Aufsichtsbehörde nimmt Einsicht in die ihr eingereichten Unterlagen.
-
-2 Diese Einsichtnahme hat nicht den Zweck einer Entlastung der verantwort-
-
-lichen Organe.
 1. 7. 2002 – 27
 
 3
@@ -291,8 +288,11 @@ III B/4/1
 
 IX. Schlussbestimmung
 Art. 24
-Diese Verordnung tritt am 1. Juli 2002 in Kraft. Die Verordnung vom 8. September 1986 über die Errichtung, Aenderung und Beaufsichtigung von Stiftungen wird damit aufgehoben.
+Diese Verordnung tritt am 1. Juli 2002 in Kraft. Die Verordnung vom 8. September 1986 über die Errichtung, Änderung und Beaufsichtigung von Stiftungen wird damit aufgehoben.
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 2 Abs. 1 und 3 in Kraft ab LG 2006
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 7
