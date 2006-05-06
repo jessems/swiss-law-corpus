@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/12/3"
 title: "Gebührentarif für den Strassenverkehr und die Schifffahrt"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/36485/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36487/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7272"
 format: "pdf"
 ---
@@ -37,28 +37,28 @@ Zahlungsverzug
 1
 
 Bei Zahlungsverzug wird nach erfolgter Mahnung das Betreibungsverfahren eingeleitet.
-2 Weitere Dienstleistungen des Strassenverkehrsamtes werden erst nach
-Begleichung des geschuldeten Betrages und nur gegen Barzahlung erbracht.
+2 Weitere Dienstleistungen des Strassenverkehrs- und Schifffahrtsamtes
+werden erst nach Begleichung des geschuldeten Betrages und nur gegen
+Barzahlung erbracht.
 3 Der Halter hat nebst dem geschuldeten Betrag auch die entsprechenden
 Bearbeitungs- und Entzugsgebühren zu entrichten.
 Art. 4
 Verrechnung, Rückerstattung, Verjährung
-1 Guthaben können mit allfälligen Forderungen verrechnet und zurückerstat-
-
-tet werden, wenn das Guthaben nach Abzug der Spesen mehr als 10 Franken beträgt.
+1 Guthaben können mit allfälligen Forderungen verrechnet und zurückerstattet werden, wenn das Guthaben nach Abzug der Spesen mehr als 10 Franken beträgt.
 2
 Noch nicht zurückbezahlte Guthaben innerhalb der gleichen Schildnummer werden bei der nächsten Rechnungsstellung verrechnet.
 3
 Forderungen und Guthaben verjähren fünf Jahre nach Ablauf des Kalenderjahres, in dem sie fällig wurden.
+
 Art. 5
 Barauslagen, Kostenvorschuss
-Entstandene Kosten für medizinische oder verkehrspsychologische Gutachten, Strafregisterauszüge usw. können der betroffenen Person auf8. 7. 2004 – 28
+Entstandene Kosten für medizinische oder verkehrspsychologische Gutachten, Strafregisterauszüge usw. können der betroffenen Person auf7. 5. 2006 – 30/31
 
 1
 
 VII D/12/3
 
-Strassenverkehr und Schifffahrt– Gebührentarif
+Strassenverkehr und Schifffahrt – Gebührentarif
 
 erlegt werden. Zudem kann ein angemessener Kostenvorschuss erhoben
 werden.
@@ -66,11 +66,11 @@ werden.
 II. Strassenverkehr
 Art. 6
 Führerausweise
-Franken
 Für Führerausweise werden Gebühren wie folgt erhoben:
+Franken
 1. Ausstellung Führerausweis im Kreditkartenformat (FAK)
 65.—
-2. Ersatz FAK in Folge Verlust oder Aenderungen irgendwelcher Art
+2. Ersatz FAK in Folge Verlust oder Änderungen irgendwelcher Art
 45.—
 3. Lernfahrausweis
 80.—
@@ -86,7 +86,6 @@ Für Führerausweise werden Gebühren wie folgt erhoben:
 8. Umschreibung eines ausländischen Führerausweises
 (inkl. Gesuch- und Ausweisprüfung)
 100.— bis 400.—
-
 Art. 7
 Führerprüfungen
 Für Führerprüfungen werden Gebühren wie folgt erhoben:
@@ -120,22 +119,22 @@ Franken
 Art. 8
 Administrativmassnahmen
 Für Administrativmassnahmen im Strassenverkehr werden Gebühren wie
-Franken
 folgt erhoben:
+Franken
 1. Verweigerung, Entzug oder Aberkennung von Ausweisen sowie
 Fahrverbot
 200.—
 2. Verwarnung
 100.—
-3. Aenderung einer Massnahme
+3. Änderung einer Massnahme
 100.— bis 200.—
 2
 
 VII D/12/3
 
-Strassenverkehr und Schifffahrt– Gebührentarif
+Strassenverkehr und Schifffahrt – Gebührentarif
 
-4. Ueberprüfung der Fahrtauglichkeit, Anordnung von Auflagen
+4. Überprüfung der Fahrtauglichkeit, Anordnung von Auflagen
 100.—
 5. Verkehrsunterricht zur Nachschulung
 180.— bis 300.—
@@ -235,7 +234,7 @@ Franken
 
 VII D/12/3
 
-Strassenverkehr und Schifffahrt– Gebührentarif
+Strassenverkehr und Schifffahrt – Gebührentarif
 
 5. Lastwagen
 a. bis 7500 kg
@@ -391,7 +390,7 @@ nach Aufwand
 
 VII D/12/3
 
-Strassenverkehr und Schifffahrt– Gebührentarif
+Strassenverkehr und Schifffahrt – Gebührentarif
 
 Landwirtschaftliche Fahrzeuge
 27. Arbeitskarren
@@ -405,8 +404,8 @@ Landwirtschaftliche Fahrzeuge
 180.—
 32. Landw. Anhänger
 180.—
-Technische Aenderungen
-33. a. Technische Aenderungen, Erstellung Prüfberichte
+Technische Änderungen
+33. a. Technische Änderungen, Erstellung Prüfberichte
 b. Anhängerkupplung
 c. Felgenprüfung
 pro angebrochene Viertelstunde
@@ -476,11 +475,11 @@ Franken
 
 VII D/12/3
 
-Strassenverkehr und Schifffahrt– Gebührentarif
+Strassenverkehr und Schifffahrt – Gebührentarif
 
 5. Depotgebühr für ein Jahr
 6. Für ein max. weiteres Jahr zusätzlich
-7. Uebertragung von Kontrollschildern
+7. Übertragung von Kontrollschildern
 a. unter Ehepartnern
 b. für ein- bis dreistellige Kontrollschilder
 c. in allen übrigen Fällen
@@ -509,8 +508,8 @@ Franken
 50.— bis 200.—
 Art. 14
 Sonderbewilligungen
-Für Sonderbewilligungen werden Gebühren wie folgt erhoben:
 Franken
+Für Sonderbewilligungen werden Gebühren wie folgt erhoben:
 1. Sonderbewilligungen
 a. Einzelbewilligung
 50.— bis 500.—
@@ -549,9 +548,10 @@ b. Bewilligung
 120.— bis 500.—
 9. Ausstellung administrativer Verfügungen
 50.— bis 200.—
+
 6
 
-Strassenverkehr und Schifffahrt– Gebührentarif
+Strassenverkehr und Schifffahrt – Gebührentarif
 
 VII D/12/3
 
@@ -566,15 +566,14 @@ Art. 16
 Verschiedene Dienstleistungen
 1 Gutachten, Expertisen, Bescheinigungen, Abklärungen, Auskünfte, Auffor-
 
-derungen usw. sowie Dienstleistungen ausserhalb des Strassenverkehrsamtes werden nach Zeitaufwand verrechnet. Der Stundenansatz beträgt 120
-Franken.
+derungen usw. sowie Dienstleistungen ausserhalb des Strassenverkehrsund Schifffahrtsamtes werden nach Zeitaufwand verrechnet. Der Stundenansatz beträgt 120 Franken.
 2
 Abklärungen für die Verkehrszulassung von invaliden Personen erfolgen
 kostenlos.
 Art. 17
 Kanzleigebühr
-Die Kanzleigebühren betragen für:
 Franken
+Die Kanzleigebühren betragen für:
 1. Fotokopien
 a. Grundgebühr
 5.—
@@ -599,38 +598,33 @@ Ausweisen und Kontrollschildern)
 10.—
 10. Zustellgebühren
 nach Aufwand
+
 Art. 18
 Ausgabe Kontrollschilder
 1
+Kontrollschilder dürfen nur vom Strassenverkehrs- und Schifffahrtsamt bezogen werden und bleiben mit Ausnahme der befristeten Schilder Eigentum
+des Staates.
 
-Kontrollschilder dürfen nur vom Strassenverkehrsamt bezogen werden und
-bleiben mit Ausnahme der befristeten Schilder Eigentum des Staates.
-8. 7. 2004 – 28
+7. 5. 2006 – 30/31
 
 7
 
 VII D/12/3
 
-Strassenverkehr und Schifffahrt– Gebührentarif
+Strassenverkehr und Schifffahrt – Gebührentarif
 
 2
 
-Das Strassenverkehrsamt kann besondere Kontrollschilder durch eine
-spezielle Preisgestaltung den Kunden zum Gebrauch überlassen.
+Das Strassenverkehrs- und Schifffahrtsamt kann besondere Kontrollschilder durch eine spezielle Preisgestaltung den Kunden zum Gebrauch überlassen.
 3
 Kontrollschilder werden auf Kosten des Fahrzeughalters ersetzt.
-4
-Kontrollschilder werden in der Regel für ein Jahr auf den Namen der Kunden deponiert. Die Verlängerung für max. ein weiteres Jahr ist möglich.
-5
-Die Uebertragung von Kontrollschildern ist frei. Das Strassenverkehrsamt
-kann dafür eine Entschädigung verlangen.
+4 Kontrollschilder werden in der Regel für ein Jahr auf den Namen der Kunden deponiert. Die Verlängerung für max. ein weiteres Jahr ist möglich.
+5 Die Übertragung von Kontrollschildern ist frei. Das Strassenverkehrs- und
+Schifffahrtsamt kann dafür eine Entschädigung verlangen.
 
 III. Schifffahrt
 Art. 19
 Schiffsprüfungen
-
-Franken
-
 Motorschiffe zum Personentransport
 1. bis 4.41 kW Motorleistung
 2. bis 18.38 kW Motorleistung
@@ -651,6 +645,8 @@ ohne
 Motor
 
 mit Aussenbordmotor
+
+Franken
 
 42.—
 60.—
@@ -695,7 +691,7 @@ entsprechende Teil- oder Nachprüfungsgebühr als Ausbleibegebühr zu entrichten
 
 VII D/12/3
 
-Strassenverkehr und Schifffahrt– Gebührentarif
+Strassenverkehr und Schifffahrt – Gebührentarif
 
 Art. 20
 Schiffsführerprüfung
@@ -747,7 +743,6 @@ Kanton
 Art. 22
 Besondere Bewilligungen
 Sonderbewilligungen
-Franken
 1. Bewilligung von Versuchsfahrten und nautischen
 Veranstaltungen
 85.— bis 360.—
@@ -775,13 +770,13 @@ Zusätzliche Bewilligungen
 10. Bewilligungen
 72.— bis 420.—
 
-8. 7. 2004 – 28
+7. 5. 2006 – 30/31
 
 9
 
 VII D/12/3
 
-Strassenverkehr und Schifffahrt– Gebührentarif
+Strassenverkehr und Schifffahrt – Gebührentarif
 
 IV. Schlussbestimmungen
 Art. 23
@@ -793,5 +788,8 @@ Der Gebührentarif für den Strassenverkehr vom 18. März 2003 wird aufgehoben.
 Art. 24
 Inkrafttreten
 Dieser Gebührentarif tritt am 1. Juli 2004 in Kraft.
+Änderung des Tarifs:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 3 Abs. 2, 16 Abs. 1, 18 Abs. 1, 2 und 5 in Kraft ab LG 2006
 
 10
