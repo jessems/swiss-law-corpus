@@ -3,49 +3,57 @@ jurisdiction: "GL"
 number: "VII D/3/1"
 title: "Gesetz über die nicht eidgenössisch konzessionierten Transportanlagen"
 lang: "de"
-version: "1995-05-07"
-source: "https://www.lexfind.ch/tolv/33102/de"
+version: "2006-05-07"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/3/1/versions/1124/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6768"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Glarus
-1995
 
 VII D/3/1
 
-Gesetz über die nicht eidgenössisch konzessionierten
-Transportanlagen
-(Vom 6. Mai 1979)
+Gesetz über die nicht eidgenössisch konzessionierten Transportanlagen
+
+Vom 06.05.1979 (Stand 07.05.2006)
 
 Die Landsgemeinde,
-gestützt auf die Verordnung des Schweizerischen Bundesrates vom
-22. März 1972 über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über Skilifte (Verordnung) sowie das Konkordat vom
-15. Oktober 1951 über die nicht eidgenössisch konzessionierten Seilbahnen
-und Skilifte (Konkordat),
+
+gestützt auf die Verordnung des Schweizerischen Bundesrates vom 22. März 1972 über die Luftseilbahnen mit Personenbeförderung ohne Bundeskonzession und über Skilifte (Verordnung) sowie das Konkordat vom 15. Oktober 1951 über die nicht eidgenössisch konzessionierten Seilbahnen und Skilifte (Konkordat),
+
 beschliesst:
-Art. 1*
-1 Der Regierungsrat ist zuständige Behörde für die Erteilung der Bewilligung
-zum Bau oder Betrieb einer unter die Verordnung oder das Konkordat fallenden Transportanlage. Der Regierungsrat ist auch zuständig für die Aenderung, Erneuerung oder den Widerruf einer erteilten Bewilligung. Ferner verleiht er das Enteignungsrecht (Konkordat Art. 4).
-2 In den übrigen Fällen ist, soweit die Verordnung oder das Konkordat nichts
-anderes vorsehen, die Polizeidirektion zuständige kantonale Instanz.
 
-Art. 2
-1 Der Regierungsrat wird mit dem Vollzug der sich aus der Verordnung und
-dem Konkordat ergebenden Aufgaben beauftragt.
-2 Er kann auch, was die nicht eidgenössisch konzessionierten Transportanlagen angeht, weitergehende oder ergänzende kantonale Vorschriften
-und Weisungen erlassen.
+###### Art. 1 \*
 
-Art. 3
-Dieses Gesetz tritt sofort in Kraft und ersetzt dasjenige vom 4. Mai 1952
-betreffend Bau und Betrieb von Luftseilbahnen und Skilifts1).
-Aenderung des Gesetzes:
-LG 7. Mai 1995
-(SBE 6. Bd. Heft 1 S. 29)
-Art. 1 Abs. 2 in Kraft ab sofort
+<sup>1</sup> Der Regierungsrat bezeichnet das zuständige Departement für die Erteilung der Bewilligung zum Bau oder Betrieb einer unter die Verordnung oder das Konkordat fallenden Transportanlage. Dieses Departement ist auch zuständig für die Änderung, Erneuerung oder den Widerruf einer erteilten Bewilligung sowie alle übrigen Aufgaben, soweit die Verordnung oder das Konkordat nichts anderes vorsehen[^1].
 
-1)
+<sup>2</sup> Der Regierungsrat verleiht das Enteignungsrecht (Konkordat Art. 4).
 
-N 16 883
+###### Art. 2
 
-1. 7.1995 – 20
+<sup>1</sup> Der Regierungsrat wird mit dem Vollzug der sich aus der Verordnung und dem Konkordat ergebenden Aufgaben beauftragt.
+
+<sup>2</sup> Er kann auch, was die nicht eidgenössisch konzessionierten Transport anlagen angeht, weitergehende oder ergänzende kantonale Vorschriften und Weisungen erlassen.
+
+###### Art. 3
+
+<sup>1</sup> Dieses Gesetz tritt sofort in Kraft und ersetzt dasjenige vom 4. Mai 1952 betreffend Bau und Betrieb von Luftseilbahnen und Skilifts[^2].
+
+SBE I/8 263
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 06.05.1979 | 06.05.1979 | Erlass | Erstfassung | SBE I/8 263 |
+| 07.05.1995 | 07.05.1995 | Art. 1 | totalrevidiert | SBE VI/1 29 |
+| 07.05.2006 | 07.05.2006 | Art. 1 | totalrevidiert | SBE X/1 61 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 06.05.1979 | 06.05.1979 | Erstfassung | SBE I/8 263 |
+| Art. 1 | 07.05.1995 | 07.05.1995 | totalrevidiert | SBE VI/1 29 |
+| Art. 1 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 61 |
+
+[^1]: Zuständig ist das Departement Volkswirtschaft und Inneres (Regierungs- und Verwaltungsorganisationsverordnung, GS II A/3/3, Anhang I Ziff. 5 Bst. q)
+[^2]: N 16 883
