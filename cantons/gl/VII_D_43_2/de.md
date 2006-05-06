@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/43/2"
 title: "Verordnung zum Gesetz über die Besteuerung der Wasserfahrzeuge"
 lang: "de"
-version: "2003-07-01"
-source: "https://www.lexfind.ch/tolv/35132/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7069"
 format: "pdf"
 ---
@@ -47,6 +47,7 @@ Grundtaxe für die Ausstellung von Kollektivbewilligungen
 Zuschlag für Motorschiffe je kW gemäss der in der Kollektivbewilligung zugelassenen Motorenleistung
 Zuschlag für Segelschiffe je m2 gemäss der in der Kollektivbewilligung zugelassenen Segelfläche
 und je kW der zugelassenen Motorenleistung
+1)
 
 Franken
 
@@ -63,7 +64,7 @@ Franken
 3.60
 5.40
 
-1) GS VII D/43/1
+GS VII D/43/1
 
 1. 7. 2003 – 28
 
@@ -117,7 +118,7 @@ Art. 9
 Hinterlegung der Betriebsbewilligung
 Wird ein im Kanton Glarus immatrikuliertes Wasserfahrzeug im Steuerjahr
 nicht in Verkehr gesetzt, so ist die Betriebsbewilligung bis spätestens
-31. März bei der kantonalen Schifffahrtskontrolle zu hinterlegen.
+31. März beim Strassenverkehrs- und Schifffahrtsamt zu hinterlegen.
 Art. 10
 Veränderungen während der Steuerperiode
 1 Wird der Standort eines Wasserfahrzeuges während der Steuerperiode in
@@ -137,12 +138,14 @@ Kontrollnummer anzubringen.
 Art. 12
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1978 in Kraft.
-Aenderungen der Verordnung:
+Änderungen der Verordnung:
 LR 2. Dez. 1987 (SBE 3. Bd. Heft 4 S. 333)
 Art. 7 (+), Art. 8 (+) in Kraft ab 1. Januar 1988
 LR 25. Juni 2003 (SBE 8. Bd. Heft 8 S. 487)
 Art. 2 in Kraft ab 1. Juli 2003
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 9 in Kraft ab LG 2006
 
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 3
