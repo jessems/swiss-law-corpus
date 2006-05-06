@@ -3,20 +3,20 @@ jurisdiction: "GL"
 number: "IV B/12/3"
 title: "Verordnung über die Förderangebote für fremdsprachige Lernende"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/33002/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33005/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6748"
 format: "pdf"
 ---
 
 Kanton Glarus
-1995
+2002
 
 IV B/12/3
 
 Verordnung über die Förderangebote für
 fremdsprachige Lernende
-(Vom 11. Juni 2002)
+(Vom 11. Juni 2002; in Kraft bis 31. Juli 2011)
 
 Der Regierungsrat,
 gestützt auf Artikel 51 des Gesetzes vom 6. Mai 2001 über Schule und
@@ -30,9 +30,9 @@ Diese Verordnung regelt den speziellen Deutschunterricht für Fremdsprachige (Df
 Durchführung der Kurse in heimatlicher Sprache und Kultur (HSK Kurse).
 Art. 2
 Beratungsstelle für Fremdsprachige
-Die Bildungsdirektion führt eine Beratungsstelle für Fremdsprachige. Deren
-Leitung berät die Schulbehörden und Lehrpersonen in fachlichen und organisatorischen Fragen, beaufsichtigt den DfF Unterricht und trifft die ihr in
-dieser Verordnung zugewiesenen Entscheide.
+Das Departement für Bildung und Kultur (Departement) führt eine Beratungsstelle für Fremdsprachige. Deren Leitung berät die Schulbehörden und
+Lehrpersonen in fachlichen und organisatorischen Fragen, beaufsichtigt den
+DfF Unterricht und trifft die ihr in dieser Verordnung zugewiesenen Entscheide.
 Art. 3
 Angebote
 Es bestehen insbesondere folgende Angebote:
@@ -45,11 +45,9 @@ Es bestehen insbesondere folgende Angebote:
 Art. 4
 Kosten
 Die Kosten für den DfF Unterricht gehen gemäss Artikel 111 Absatz 1 Buchstabe a Bildungsgesetz zu Lasten Kanton und Schulgemeinde.
-1)
+1) GS IV B/1/3
 
-GS IV B/1/3
-
-1. 7. 2002 – 27
+1. 7. 2010 – 35
 
 1
 
@@ -95,7 +93,7 @@ Förderangebote fremdsprachige Lernende – V
 
 IV B/12/3
 
-Weiterführung das vollständig ausgefüllte offizielle Formular der Bildungsdirektion «Antrag Deutsch für Fremdsprachige» zu verwenden. Der DfF
+Weiterführung das vollständig ausgefüllte offizielle Formular des Departements «Antrag Deutsch für Fremdsprachige» zu verwenden. Der DfF
 Unterricht im Kindergarten wird nicht mitgezählt.
 2
 Die zuständige Schulbehörde bzw. Schulleitung entscheidet über die
@@ -136,7 +134,7 @@ DfF Unterricht an der Volksschule
 
 Der DfF Unterricht wird für die Dauer eines Schuljahres angeordnet.
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 3
 
@@ -179,7 +177,8 @@ HSK Kurse
 
 Die HSK Kurse sind in allen Klassen der Volksschule zugelassen. Der Besuch der HSK Kurse wird empfohlen, ist jedoch freiwillig. Die Kurse finden
 ausserhalb der ordentlichen Schulzeit statt.
-2 Die HSK Kurse umfassen für die erste Klasse höchstens zwei Lektionen
+2
+Die HSK Kurse umfassen für die erste Klasse höchstens zwei Lektionen
 und nachher höchstens drei Lektionen pro Woche.
 3 Die Schulgemeinden stellen für die Kurse geeignete Schulräume unentgeltlich zur Verfügung. Die Lehrpersonen der HSK Kurse sind verpflichtet,
 für die Einhaltung der Hausordnung zu sorgen.
@@ -192,7 +191,7 @@ IV B/12/3
 IV. Spezielle Anforderungen an die Lehrpersonen
 Art. 18
 Ausbildung
-Die Lehrpersonen verfügen über einen von der Bildungsdirektion anerkannten Fähigkeitsausweis.
+Die Lehrpersonen verfügen über einen vom Departement anerkannten Fähigkeitsausweis.
 Art. 19
 Weiterbildung
 Organisation und Durchführung von fachspezifischen Weiterbildungskursen
@@ -200,25 +199,25 @@ für Lehrpersonen des DfF Angebots obliegen der Beratungsstelle für Fremdsprach
 Art. 20
 Zusammenarbeit
 1
-
 Um die Bildungsziele zu erreichen, arbeiten Erziehungsberechtigte, Lehrpersonen und DfF Lehrpersonen zusammen.
 2
 Fehlen die Unterstützung der Erziehungsberechtigten und die willige Mitarbeit der Lernenden, können die Schulbehörden in Absprache mit der
 Leitung der Beratungsstelle für Fremdsprachige das Angebot beenden.
 3 Für Promotionsentscheide sind die Lehrpersonen DfF und allfällige andere
 Förderlehrkräfte einzubeziehen.
+
 Art. 21
 Anstellungsbedingungen
 Die Anstellung richtet sich nach Artikel 63 des Bildungsgesetzes.
 Art. 22
 Besoldung und Lohnfortzahlung
-Die Bildungsdirektion regelt die Besoldung der Lehrpersonen.
+Das Departement regelt die Besoldung der Lehrpersonen.
 Art. 23
 HSK Lehrpersonen
 Die Auswahl, Anstellung und Besoldung der HSK Lehrpersonen ist Sache
 der Kursträger.
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 5
 
@@ -235,5 +234,9 @@ Mit ihrem Inkrafttreten werden das Reglement über Massnahmen für
 fremdsprachige Kinder und das Reglement über die Durchführung von
 Kursen in heimatlicher Sprache und Kultur, je vom 21. September 1992, aufgehoben.
 2
+
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 2, 10 Abs. 1, 18, 22 in Kraft ab LG 2006
 
 6
