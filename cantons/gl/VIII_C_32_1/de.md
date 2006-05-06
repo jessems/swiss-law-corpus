@@ -1,70 +1,73 @@
 ---
 jurisdiction: "GL"
 number: "VIII C/32/1"
-title: "Verordnung zum Bundesgesetz vom 8. Oktober 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen"
+title: "Vollzugsverordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/35140/de"
+version: "2006-05-07"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/32/1/versions/1132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7070"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Glarus
-2004
-
 VIII C/32/1
 
-Verordnung zum Bundesgesetz vom 8. Oktober 1999
-über die in die Schweiz entsandten Arbeitnehmerinnen
-und Arbeitnehmer und flankierende Massnahmen
-(Vom 16. Dezember 2003)
+Vollzugsverordnung zum Bundesgesetz über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer und flankierende Massnahmen \*
+
+Vom 16.12.2003 (Stand 07.05.2006)
 
 Der Regierungsrat,
-gestützt auf das Bundesgesetz vom 8. Oktober 1999 über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer sowie die Artikel 360a ff.
-Obligationenrecht,
+
+gestützt auf das Bundesgesetz vom 8. Oktober 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer sowie die Artikel 360a ff. Obligationenrecht,
+
 verordnet:
-Art. 1
-Vollzugsbehörde
-Der Vollzug obliegt dem kantonalen Arbeitsamt, soweit nachfolgend nichts
-anderes bestimmt wird. Insbesondere ist es zuständige Behörde gemäss
-Artikel 7 Absatz 1 Buchstabe d des Bundesgesetzes über die in die Schweiz
-entsandten Arbeitnehmerinnen und Arbeitnehmer.
-Art. 2
-Tripartite Kommission
-1
 
-Die tripartite Kommission gemäss Artikel 360 b OR wird vom Regierungsrat
-gewählt und besteht aus sechs ordentlichen Mitgliedern. Sie setzt sich aus
-je zwei Vertreterinnen oder Vertretern der Arbeitgeber- und Arbeitnehmerorganisationen sowie des Kantons zusammen.
-2 Sie untersteht der Aufsicht der Direktion des Innern und kann Experten
-beiziehen.
-3
-Der Regierungsrat bestimmt den Vorsitz. Im Uebrigen konstituiert sich die
-Kommission selbst. Sie kann ein Sekretariat bestimmen.
-4 Der Regierungsrat erlässt ein Reglement, welches insbesondere die
-Arbeitsweise und das Abstimmungsverfahren der Kommission regelt sowie
-die Höhe und die Modalitäten der Entschädigungen nach Artikel 9 der Entsendeverordnung bestimmt.
-Art. 3
-Finanzierung
-Die Mitglieder der tripartiten Kommission werden nach Massgabe des Beschlusses über die Taggelder und Reiseentschädigungen für Behörden- und
-Kommissionsmitglieder1) entschädigt.
-1) GS II C/1/2
+###### Art. 1 \* Abteilung Arbeit
 
-1. 7. 2004 – 29
+<sup>1</sup> Der Abteilung Arbeit obliegt der Vollzug, soweit nachfolgend nichts anderes bestimmt wird. Insbesondere ist sie zuständige Behörde gemäss Artikel 7 Absatz 1 Buchstabe d des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer.
 
-1
+###### Art. 2 Tripartite Kommission
 
-VIII C/32/1
+<sup>1</sup> Die tripartite Kommission gemäss Artikel 360b OR wird vom Regierungsrat gewählt und besteht aus sechs ordentlichen Mitgliedern. Sie setzt sich aus je zwei Vertreterinnen oder Vertretern der Arbeitgeber- und Arbeitnehmerorganisationen sowie des Kantons zusammen.
 
-In die Schweiz entsandte Arbeitnehmende – V zum BG
+<sup>2</sup> Sie untersteht dem Departement Volkswirtschaft und Inneres und kann Experten beiziehen. \*
 
-Art. 4
-Rechtsschutz
-Gegen Verfügungen der zuständigen Behörde kann innert 30 Tagen seit
-Eröffnung beim Regierungsrat Beschwerde erhoben werden.
-Art. 5
-Inkrafttreten
-Diese Verordnung tritt am 1. Juni 2004 in Kraft.
+<sup>3</sup> Der Regierungsrat bestimmt den Vorsitz. Im Übrigen konstituiert sich die Kommission selbst. Sie kann ein Sekretariat bestimmen.
 
-2
+<sup>4</sup> Der Regierungsrat erlässt ein Reglement, welches insbesondere die Arbeitsweise und das Abstimmungsverfahren der Kommission regelt sowie die Höhe und die Modalitäten der Entschädigungen nach Artikel 9 der Entsendeverordnung bestimmt.
+
+###### Art. 3 Finanzierung
+
+<sup>1</sup> Die Mitglieder der tripartiten Kommission werden nach Massgabe des Beschlusses über die Taggelder und Reiseentschädigungen für Behörden- und Kommissionsmitglieder[^1] entschädigt.
+
+###### Art. 4 \* Rechtsschutz
+
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz[^2].
+
+###### Art. 5 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Juni 2004 in Kraft.
+
+SBE IX/1 42
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 16.12.2003 | 01.06.2004 | Erlass | Erstfassung | SBE IX/1 42 |
+| 21.03.2006 | 07.05.2006 | Erlasstitel | geändert | SBE IX/7 395 |
+| 21.03.2006 | 07.05.2006 | Art. 1 | totalrevidiert | SBE IX/7 395 |
+| 21.03.2006 | 07.05.2006 | Art. 2 Abs. 2 | geändert | SBE IX/7 395 |
+| 21.03.2006 | 07.05.2006 | Art. 4 | totalrevidiert | SBE IX/7 395 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.12.2003 | 01.06.2004 | Erstfassung | SBE IX/1 42 |
+| Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 395 |
+| Art. 1 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 395 |
+| Art. 2 Abs. 2 | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 395 |
+| Art. 4 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 395 |
+
+[^1]: GS II C/1/2 (nun Lohnverordnung GS II C/1/1)
+[^2]: GS III G/1
