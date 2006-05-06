@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/8"
 title: "Verordnung über die Arbeitszeit, Ruhetage, Ferien und Urlaube der Angehörigen der Kantonspolizei"
 lang: "de"
-version: "1989-01-01"
-source: "https://www.lexfind.ch/tolv/34432/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/34434/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6961"
 format: "pdf"
 ---
@@ -27,11 +27,11 @@ Arbeitszeit
 1
 
 Die tägliche Arbeitszeit beträgt 8 1/2 Stunden.
-
-2 Sofern nicht Schicht- oder unregelmässiger Dienst zu leisten ist, gelten die
-
+Sofern nicht Schicht- oder unregelmässiger Dienst zu leisten ist, gelten die
 folgenden Arbeitszeiten:
 Montag bis Sonntag: 7.30 bis 12.00 Uhr und 14.00 bis 18.00 Uhr.
+2
+
 Art. 3
 Ruhetage
 1 Die Korpsangehörigen haben Anspruch auf wöchentlich zwei Ruhetage.
@@ -39,22 +39,19 @@ Ruhetage
 
 der Regelung der Pikettstellung des Polizeikorps sind der
 Samstag und Sonntag sowie die Feiertage arbeitsfrei.
-3
-Die Pikettstellung des Polizeikorps wird in einem speziellen Reglement
+3 Die Pikettstellung des Polizeikorps wird in einem speziellen Reglement
 geordnet.
-4 Ruhe- und Feiertage, die infolge der Pikettstellung nicht bezogen werden
+4
+Ruhe- und Feiertage, die infolge der Pikettstellung nicht bezogen werden
 können, werden mit freien Werktagen ausgeglichen.
 5 Der dienstfreie Tag beginnt grundsätzlich mit dem offiziellen Arbeitsbeginn
 und endigt bei Arbeitsbeginn des nächstfolgenden Tages.
 6 Mehr als vier dienstfreie Tage können in der Regel nicht zusammengelegt
 werden.
-7 Das Polizeikommando berücksichtigt nach Möglichkeit Wünsche zum
-Bezugsdatum.
-1)
 
-GS II A/1/2
+1) Gesetz per LG 2006 aufgehoben; Grundlage: Art. 24, 29 Personalgesetz) (GS II A/6/1)
 
-1. 7.1989 –14
+7. 5. 2006 – 30/31
 
 1
 
@@ -62,20 +59,25 @@ V A/11/8
 
 Arbeitszeit, Ruhetage, Ferien, Urlaube Kantonspolizei – V
 
-8 Das Polizeikommando vermerkt auf der monatlichen Pikettdienstliste die
+7 Das
 
+Polizeikommando berücksichtigt nach Möglichkeit Wünsche zum
+Bezugsdatum.
+8
+Das Polizeikommando vermerkt auf der monatlichen Pikettdienstliste die
 zum Ausgleich bewilligten dienstfreien Tage.
-9 Nachträgliche Aenderungen der Pikettdienstliste bedürfen der Genehmigung des Polizeikommandos.
-10 Wird der Korpsangehörige in Ausnahmefällen an einem dienstfreien Tag
+9
+Nachträgliche Änderungen der Pikettdienstliste bedürfen der Genehmigung des Polizeikommandos.
+10
+Wird der Korpsangehörige in Ausnahmefällen an einem dienstfreien Tag
 durch das Polizeikommando zu einer Dienstleistung aufgeboten, so hat er
 den dienstfreien Tag für die Dauer der dienstlichen Beanspruchung zu
 unterbrechen.
-11 Ueber die Kompensation für einen gemäss Absatz 10 unterbrochenen
-Ruhetag entscheidet das Polizeikommando.
-12
-Dienstverrichtungen an Arbeits- und Pikett-Tagen, die über Mitternacht
+11
+Über die Kompensation für einen gemäss Absatz 10 unterbrochenen Ruhetag entscheidet das Polizeikommando.
+12 Dienstverrichtungen an Arbeits- und Pikett-Tagen, die über Mitternacht
 hinaus andauern, werden, sofern möglich, durch eine angemessene Ruhestellung am Vormittag des auf die ausserordentliche Beanspruchung folgenden Tages ausgeglichen.
-Art. 4
+Art. 4 1)
 Beliebig beziehbare Ruhetage
 Als Ausgleich anstelle des Kirchweihmontags, der Nachmittage des
 1. Augusts, des 24. und 31. Dezembers, der Reduktion der Arbeitszeit um
@@ -83,24 +85,17 @@ eine Stunde vor dem Fahrtsfest, dem Karfreitag, der Auffahrt und dem
 1. November sowie um eine halbe Stunde wöchentlich (42-Stunden-Woche)
 werden – der entgangenen Stundenzahl entsprechend – beliebig beziehbare
 Ruhetage gewährt.
-Art. 5
+Art. 5 1)
 Feiertage
-1 Die
-
-Korpsangehörigen haben Anspruch auf die folgenden gesetzlichen
+1 Die Korpsangehörigen haben Anspruch auf die folgenden gesetzlichen
 Feiertage: Neujahr, Fahrtsfest, Karfreitag, Ostermontag, Auffahrt, Pfingstmontag, 1. November, Weihnachten und 26. Dezember.
-2 Ueberdies sind die nachstehenden Tage arbeitsfrei: 2. Januar, Fasnachtsmontag und Landsgemeindemontag.
+2 Überdies sind die nachstehenden Tage arbeitsfrei: 2. Januar, Fasnachtsmontag und Landsgemeindemontag.
 3 Fallen Feiertage nach Absatz 1 oder arbeitsfreie Tage nach Absatz 2 in den
 Ferien auf einen Montag bis Freitag, so werden sie nachgewährt.
-Art. 6
-Ferien
-1
-Die Korpsangehörigen haben alljährlich Anspruch auf bezahlte Ferien wie
-folgt:
-a. bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, 25
-Arbeitstage;
-b. bis und mit dem Kalenderjahr, in dem sie das 49. Altersjahr vollenden, 20
-Arbeitstage;
+
+1) Regelung sinngemäss nach Art. 3 Verordnung über Arbeitszeit, Ferien und Urlaube
+
+der Staatsbediensteten (GS II A/6/6)
 
 2
 
@@ -108,43 +103,42 @@ Arbeitszeit, Ruhetage, Ferien, Urlaube Kantonspolizei – V
 
 V A/11/8
 
+Art. 6
+Ferien
+1 Die Korpsangehörigen haben alljährlich Anspruch auf bezahlte Ferien wie
+
+folgt:
+a. bis und mit dem Kalenderjahr, in dem sie das 20. Altersjahr vollenden, 25
+Arbeitstage;
+b. bis und mit dem Kalenderjahr, in dem sie das 49. Altersjahr vollenden, 20
+Arbeitstage;
 c. vom Beginn des Kalenderjahres an, in dem sie das 50. Altersjahr vollenden, 25 Arbeitstage.
 2 Einem Korpsangehörigen, der in den Ferien ernstlich erkrankt oder schwer
-verunfallt, kann der Polizeidirektor bei Vorliegen eines ärztlichen Zeugnisses
-einen angemessenen Feriennachbezug gewähren.
+verunfallt, kann der Vorsteher oder die Vorsteherin des Departements für Sicherheit und Justiz bei Vorliegen eines ärztlichen Zeugnisses einen angemessenen Feriennachbezug gewähren.
 3 Ferienwünsche sind dem Polizeikommando bis zum 15. Dezember des
 Vorjahres schriftlich mitzuteilen. Das Polizeikommando erstellt einen Ferienplan.
 Art. 7
 Bezug der Ferien
-1 Der Bezug der Ferien ist vom Korpsangehörigen mit dem direkten Vor-
-
-gesetzten abzusprechen. Die Ferien sind derart anzusetzen, dass die Arbeit
+1 Der Bezug der Ferien ist vom Korpsangehörigen mit dem direkten Vorgesetzten abzusprechen. Die Ferien sind derart anzusetzen, dass die Arbeit
 bzw. der Betrieb nicht beeinträchtigt wird, wobei auf die Wünsche des
 Korpsangehörigen nach Möglichkeit Rücksicht zu nehmen ist.
-2 Die Ferien sollen vorab der Erholung des Korpsangehörigen dienen. Sie
+2
+Die Ferien sollen vorab der Erholung des Korpsangehörigen dienen. Sie
 sind grundsätzlich in ganzen Wochen zu beziehen und sollen in der Regel
 nur zweimal unterteilt werden.
 3
 Die Ferien sollen im Kalenderjahr, in dem sie anfallen, bezogen werden. Ist
 dies aus zwingenden Gründen nicht möglich, können sie im Einverständnis
 mit dem direkten Vorgesetzten in den ersten drei Monaten des folgenden
-Jahres nachbezogen werden. Ein späterer Nachbezug ist nur ausnahmsweise und mit Einwilligung des Polizeidirektors möglich.
+Jahres nachbezogen werden. Ein späterer Nachbezug ist nur ausnahmsweise und mit Einwilligung des Departementsvorstehers oder der Departementsvorsteherin möglich.
+
 Art. 8
 Kürzung des Ferienanspruches
-1 Setzt ein Korpsangehöriger während eines Kalenderjahres wegen Krank-
-
-heit, Unfalls oder Militärdienstes länger als drei Monate oder wegen unbezahlten Urlaubes länger als einen Monat aus, so werden die Ferien im Verhältnis zur dienstlichen Abwesenheit gekürzt; bei Krankheit, Unfall oder
+1 Setzt ein Korpsangehöriger während eines Kalenderjahres wegen Krankheit, Unfalls oder Militärdienstes länger als drei Monate oder wegen unbezahlten Urlaubes länger als einen Monat aus, so werden die Ferien im Verhältnis zur dienstlichen Abwesenheit gekürzt; bei Krankheit, Unfall oder
 Militärdienst fallen für die Kürzung die ersten drei Monate der Abwesenheit
 ausser Betracht.
-2 Wird das Arbeitsverhältnis im Laufe des Kalenderjahres angetreten oder
-aufgelöst, bemessen sich die Ferien entsprechend der Anstellungsdauer.
-Art. 9
-Bezahlter Urlaub
-1 Müssen Korpsangehörige aus andern Gründen als Krankheit, Unfall oder
-Militärdienst den Dienst aussetzen, haben sie beim direkten Vorgesetzten
-rechtzeitig um Urlaub nachzusuchen.
 
-1. 7.1989 –14
+7. 5. 2006 – 30/31
 
 3
 
@@ -152,32 +146,32 @@ V A/11/8
 
 Arbeitszeit, Ruhetage, Ferien, Urlaube Kantonspolizei – V
 
+2 Wird das Arbeitsverhältnis im Laufe des Kalenderjahres angetreten oder
+
+aufgelöst, bemessen sich die Ferien entsprechend der Anstellungsdauer.
+Art. 9
+Bezahlter Urlaub
+1
+
+Müssen Korpsangehörige aus andern Gründen als Krankheit, Unfall oder
+Militärdienst den Dienst aussetzen, haben sie beim direkten Vorgesetzten
+rechtzeitig um Urlaub nachzusuchen.
 2 Den Korpsangehörigen wird in folgenden Fällen bezahlter Urlaub gewährt:
-
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-
-Geburt eines Kindes
+a. Geburt eines Kindes
 1 Tage
-Heirat
+b. Heirat
 2 Tage
-Todesfall des Ehegatten, eines Kindes oder der Eltern
+c. Todesfall des Ehegatten, eines Kindes oder der Eltern
 3 Tage
-Todesfall in der Verwandtschaft
+d. Todesfall in der Verwandtschaft
 1 Tage
-Todesfall von nahestehenden Personen
-bis 1/2 Tag
-Wohnungswechsel
-1 Tage
-Ausübung öffentlicher Aemter
-bis 15 Tage pro Jahr
-anerkannte Leiterkurse im Rahmen
+e. Todesfall von nahestehenden Personen
+bis 1/2 Tag1)
+f. Wohnungswechsel
+1 Tag1)
+g. Ausübung öffentlicher Ämter
+bis 15 Tage pro Jahr1)
+h. anerkannte Leiterkurse im Rahmen
 von «Jugend + Sport»
 bis 5 Tage pro Jahr
 i. militärische Rekrutierung und Entlassung
@@ -185,7 +179,7 @@ i. militärische Rekrutierung und Entlassung
 1/ Tag
 k. militärische Inspektion
 2
-Art. 10
+Art. 10 1)
 Schwangerschaft und Niederkunft
 Bei Schwangerschaft und Niederkunft wird der Arbeitnehmerin, sofern das
 Arbeitsverhältnis bei Niederkunft noch besteht und solange das Arbeitsverhältnis andauert, ein bezahlter Urlaub von zehn Wochen gewährt, sofern sie
@@ -199,22 +193,16 @@ Dienstdauer besteht Anspruch auf bezahlten Urlaub wie folgt:
 2 Monate
 Art. 11
 Militär- und Zivilschutzdienst
-
-1
-
-Während der Rekrutenschule und obligatorischer Dienste bis zu vier
-Wochen im Jahr erhält der Korpsangehörige das volle Gehalt. Ueber die
+1 Während der Rekrutenschule und obligatorischer Dienste bis zu vier
+Wochen im Jahr erhält der Korpsangehörige das volle Gehalt. Über die
 Gehaltsansprüche der Korpsangehörigen bei anderweitigen Dienstleistungen erlässt der Regierungsrat nähere Bestimmungen.
-2 Für nicht obligatorische Militärdienste muss die Bewilligung des Polizeidirektors eingeholt werden.
-3
-Diese Bestimmung findet auf den Zivilschutzdienst sinngemäss Anwendung.
-Art. 12
-Unbezahlter Urlaub
-1
-Unbezahlter Urlaub kann ausnahmsweise in begründeten Fällen gewährt
-werden, wenn dem Arbeitgeber daraus keine Nachteile erwachsen.
-2 Der Polizeidirektor entscheidet über Urlaubsgesuche bis zu einem Monat;
-darüber hinaus ist der Regierungsrat zuständig.
+2
+Für nicht obligatorische Militärdienste muss die Bewilligung des Departementsvorstehers oder der Departementsvorsteherin eingeholt werden.
+
+1)
+
+Es gelten die Vorschriften von Art. 7 resp. 8 Verordnung über Arbeitszeit, Ferien und
+Urlaube der Staatsbediensteten.
 
 4
 
@@ -222,14 +210,28 @@ Arbeitszeit, Ruhetage, Ferien, Urlaube Kantonspolizei – V
 
 V A/11/8
 
+3 Diese Bestimmung findet auf den Zivilschutzdienst sinngemäss Anwen-
+
+dung.
+Art. 12
+Unbezahlter Urlaub
+1 Unbezahlter Urlaub kann ausnahmsweise in begründeten Fällen gewährt
+werden, wenn dem Arbeitgeber daraus keine Nachteile erwachsen.
+2
+Der Departementsvorsteher oder die Departementsvorsteherin entscheidet
+über Urlaubsgesuche bis zu einem Monat; darüber hinaus ist der Regierungsrat zuständig.
+
 Art. 13
 Anwendung des Obligationenrechtes
-Im übrigen gelten sinngemäss die Bestimmungen des Schweizerischen
+Im Übrigen gelten sinngemäss die Bestimmungen des Schweizerischen
 Obligationenrechtes über den Einzelarbeitsvertrag.
 Art. 14
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1989 in Kraft.
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 6 Abs. 2, 7 Abs. 3, 11 Abs. 2, 12 Abs. 2 in Kraft ab LG 2006
 
-1. 7.1989 –14
+7. 5. 2006 – 30/31
 
 5
