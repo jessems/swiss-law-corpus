@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX C/1/2"
 title: "Verordnung zum Tourismusgesetz"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/35357/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35358/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7105"
 format: "pdf"
 ---
@@ -21,20 +21,24 @@ Abschnitt 1: Allgemeines
 Art. 1
 Kommission zur Förderung des Tourismus
 1 Der Regierungsrat bestellt eine Kommission zur Förderung des Tourismus.
-2 Die Kommission berät den Regierungsrat in Fragen des Tourismus.
-3 Der Kommission gehören Vertreter des Kantons, der Gemeinden sowie der
+2
+
+Die Kommission berät den Regierungsrat in Fragen des Tourismus.
+Der Kommission gehören Vertreter des Kantons, der Gemeinden sowie der
 interessierten Verbände und Organisationen an. Sie umfasst höchstens acht
 Mitglieder, wobei die verschiedenen Regionen des Kantons angemessen
 vertreten sein müssen.
-4 Der Inhaber der Direktion des Innern führt von Amtes wegen den Vorsitz.
+4
+Der Vorsteher oder die Vorsteherin des Departements für Volkswirtschaft
+und Inneres (Departement) führt von Amtes wegen den Vorsitz.
+3
 
 Art. 2
 Mitgliedschaften
-1
+1 Der Kanton kann Mitglied von Tourismusorganisationen werden.
+2 Der Regierungsrat entscheidet über Mitgliedschaft und Beiträge im Rah-
 
-Der Kanton kann Mitglied von Tourismusorganisationen werden.
-Der Regierungsrat entscheidet über Mitgliedschaft und Beiträge im Rahmen seiner Ausgabenkompetenzen.
-2
+men seiner Ausgabenkompetenzen.
 
 Abschnitt 2: Beiträge und Finanzierungsbeihilfen
 Art. 3
@@ -48,7 +52,7 @@ Werbung leisten.
 
 GS IX C/1/1
 
-1. 7.1992 –17
+7. 5. 2006 – 30/31
 
 1
 
@@ -83,18 +87,18 @@ Beherbergungsmöglichkeiten entstehen, oder er kann Bürgschaften und
 Darlehen bis zum Umfang von 1/3 der Gesamtkosten gewähren.
 Art. 8
 Gesuchsunterlagen
-Die Direktion des Innern legt fest, welche notwendigen Unterlagen (Pläne,
-Kostenvoranschlag, Umweltverträglichkeitsprüfung, Baubeschrieb, Finanzierungsnachweis usw.) zur Behandlung der Beitragsgesuche eingereicht
-werden müssen.
+Das Departement legt fest, welche notwendigen Unterlagen (Pläne, Kostenvoranschlag, Umweltverträglichkeitsprüfung, Baubeschrieb, Finanzierungsnachweis usw.) zur Behandlung der Beitragsgesuche eingereicht werden
+müssen.
 Art. 9
 Prüfung und Entscheid
 1
-Die Direktion des Innern prüft die Gesuche, holt Mitberichte ein und unterbreitet sie der Kommission zur Förderung des Tourismus.
+
+Das Departement prüft die Gesuche, holt Mitberichte ein und unterbreitet
+sie der Kommission zur Förderung des Tourismus.
 2
 Die Kommission zur Förderung des Tourismus tagt in der Regel einmal pro
 Quartal. Behandelt werden nur Gesuche, die bis Quartalsende vollständig
 eingereicht sind.
-
 2
 
 Tourismus – V
@@ -108,20 +112,20 @@ Die Kommission zur Förderung des Tourismus stellt Antrag an den Regierungsrat.
 freiem Ermessen. Seine Entscheide sind endgültig.
 Art. 10
 Auszahlung von Beiträgen
-1 Die Direktion des Innern ist zuständig für die Auszahlung der Beiträge.
-2 Die
+1 Das Departement ist zuständig für die Auszahlung der Beiträge.
+2 Die Beitragsempfänger haben dem Departement eine Schlussabrechnung
 
-Beitragsempfänger haben der Direktion des Innern eine Schlussabrechnung einzureichen.
+einzureichen.
 Art. 11
 Rückforderung
 Ueber die Rückforderung von Beiträgen entscheidet die Direktion des
 Innern.
 Art. 12
 Gewährung von Darlehen, Bürgschaften und Zinskostenbeiträgen
-1 Die Direktion des Innern schliesst für die Gewährung von Darlehen, Bürgschaften und Zinskostenbeiträgen die entsprechenden Verträge mit den
-Beherbergern ab.
-2 Die Beherberger haben der Direktion des Innern eine Schlussabrechnung
-einzureichen und periodisch Bericht zu erstatten.
+1 Das Departement schliesst für die Gewährung von Darlehen, Bürgschaften
+
+und Zinskostenbeiträgen die entsprechenden Verträge mit den Beherbergern ab.
+2 Die Beherberger haben dem Departement eine Schlussabrechnung einzureichen und periodisch Bericht zu erstatten.
 
 Abschnitt 3: Beherbergungs- und Kurtaxen
 Art. 13
@@ -135,7 +139,7 @@ Art. 15
 Meldeformular
 Als Grundlage für die Veranlagung dienen die vom Kanton abgegebenen
 Meldeformulare oder entsprechende Formulare der Gemeinden.
-1. 7.1992 –17
+7. 5. 2006 – 30/31
 
 3
 
@@ -156,18 +160,15 @@ Gemeinde an diese, bzw. den von ihr beauftragten Verkehrs- oder Kurverein
 abzuliefern.
 Art. 18
 Ablieferung an die Staatskasse
-1 Die für den Zeitraum vom 1. Mai bis 30. April eingegangenen Beherber-
-
-gungstaxen sind von den Gemeinden bis zum 30. Juni an die Staatskasse zu
+1 Die für den Zeitraum vom 1. Mai bis 30. April eingegangenen Beherbergungstaxen sind von den Gemeinden bis zum 30. Juni an die Staatskasse zu
 überweisen.
 2
 Den Gemeinden wird eine Inkassovergütung von 5 Prozent der erhobenen
 Beherbergungstaxen gewährt.
+
 Art. 19
 Pauschale
-1 Eigentümer
-
-und Dauermieter von Ferienhäusern und Ferienwohnungen
+1 Eigentümer und Dauermieter von Ferienhäusern und Ferienwohnungen
 sowie von Wohnzelten, Mobilhomes und dergleichen leisten die Beherbergungs- und Kurtaxe für die Eigennutzung im Rahmen einer Pauschale.
 2
 Als Dauermieter gilt, wer mit dem Vermieter einen Vertrag über mindestens
@@ -175,12 +176,25 @@ drei nacheinander folgende Monate abgeschlossen hat.
 3 Falls mehrere Dauermieter innerhalb eines Jahres für jeweils mehr als drei
 Monate dasselbe Objekt mieten, sind alle verpflichtet, die Pauschale zu
 bezahlen.
+
 Art. 20
 Amtliche Veranlagung
 Wird die Meldepflicht trotz schriftlicher Mahnung nicht oder nur unvollständig erfüllt, setzt die Gemeinde bzw. der von ihr beauftragte Verkehrs- oder
 Kurverein die Abgabe fest.
 
+4
+
+Tourismus – V
+
+IX C/1/2
+
 Abschnitt 4: Inkrafttreten
 Art. 21
 Diese Verordnung tritt am 1. Januar 1992 in Kraft.
-4
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 1 Abs. 4, 8, 9 Abs. 1, 10, 11, 12 in Kraft ab LG 2006
+
+7. 5. 2006 – 30/31
+
+5
