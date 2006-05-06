@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/212/4"
 title: "Promotionsordnung der Pflegeschule Glarus für den Ausbildungsgang zur Fachangestellten Gesundheit FAGE"
 lang: "de"
-version: "2004-08-01"
-source: "https://www.lexfind.ch/tolv/35651/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35652/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7152"
 format: "pdf"
 ---
@@ -48,12 +48,12 @@ Art. 4
 Entlassung
 Beim Vorliegen schwerwiegender Gründe kann die Schulkommission die
 sofortige Entlassung bzw. den Ausschluss aus der Ausbildung verfügen. Die
-Schulkommission informiert das Amt für Berufsbildung.
+Schulkommission informiert die Fachstelle für Berufsbildung.
 1)
 
 GS VIII A/212/2
 
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 1
 
@@ -64,16 +64,16 @@ Ausbildungsgang FAGE – Promotionsordnung
 II. Promotionsbestimmungen
 Art. 5
 Beurteilung des Bildungsstands während der Ausbildung
-1
+1 Der Bildungsstand der Lernenden wird während der Probezeit und in der
 
-Der Bildungsstand der Lernenden wird während der Probezeit und in der
 Regel halbjährlich durch die Pflegeschule Glarus festgehalten. Für seine
 Beurteilung werden die Leistungen an den drei Lernorten (Pflegeschule Glarus, Praktikumsort, überbetriebliche Kurse) herangezogen.
 2
 Die Beurteilung des Bildungsstands erfolgt in Form von schriftlichen,
 mündlichen und praktischen Prüfungen sowie mittels Qualifikation der
 Lernenden in praktischen Ausbildungssituationen.
-3 Die Erfüllungsnormen sind in den Qualifikationselementen umschrieben,
+3
+Die Erfüllungsnormen sind in den Qualifikationselementen umschrieben,
 welche von der Schulleitung erlassen werden.
 4
 Die Leistungen werden mit den Noten 1– 6 bewertet. Die Noten 4 und
@@ -81,26 +81,28 @@ höhere bezeichnen genügende Leistungen; Noten unter 4 bezeichnen
 ungenügende Leistungen.
 Art. 6
 Massnahmen bei Nichterfüllung der geforderten Leistung
-1
-Werden die Erfüllungsnormen nicht erreicht, findet ein Gespräch zwischen
-der Lernenden und der Schulleitung statt. Gemeinsam wird das weitere Vorgehen festgelegt und anschliessend der Schulkommission und dem Amt für
-Berufsbildung Bericht erstattet. Bei Minderjährigen wird die gesetzliche Vertretung in Kenntnis gesetzt.
-2
-Bei nochmaligem Ungenügen kann das Ausbildungsverhältnis auf Antrag
-der Schulleitung durch die Schulkommission aufgelöst werden. In besonderen Fällen kann davon abgesehen werden, falls Aussicht darauf besteht,
-dass die Ausbildungsziele erreicht werden. Das Amt für Berufsbildung wird
-informiert.
+1 Werden die Erfüllungsnormen nicht erreicht, findet ein Gespräch zwischen
 
+der Lernenden und der Schulleitung statt. Gemeinsam wird das weitere Vorgehen festgelegt und anschliessend der Schulkommission und der Fachstelle für Berufsbildung Bericht erstattet. Bei Minderjährigen wird die
+gesetzliche Vertretung in Kenntnis gesetzt.
+2 Bei nochmaligem Ungenügen kann das Ausbildungsverhältnis auf Antrag
+der Schulleitung durch die Schulkommission aufgelöst werden. In besonderen Fällen kann davon abgesehen werden, falls Aussicht darauf besteht,
+dass die Ausbildungsziele erreicht werden. Die Fachstelle für Berufsbildung
+wird informiert.
 Art. 7
 Qualifikationsverfahren
 Das Qualifikationsverfahren erfolgt gemäss den Artikeln 16 – 22 der Bildungsverordnung vom 1. Juli 2002 für die FAGE.
 
 III. Schlussbestimmungen
-Art. 8
+Art. 8 *
 Rechtsschutz
-Beschwerdeinstanz gegen erstinstanzliche Verfügungen der Schulorgane ist
-das zuständige Departement.
+Der Rechtsschutz gegen Entscheide der Schulorgane richtet sich nach dem
+Einführungsgesetz zum Berufsbildungsgesetz1).
+1)
+
 2
+
+GS IV B/51/1
 
 Ausbildungsgang FAGE – Promotionsordnung
 
@@ -110,7 +112,10 @@ Art. 9
 Inkrafttreten
 Diese Promotionsbestimmungen treten auf Beginn des Schuljahres 2004 in
 Kraft.
+Änderung der Promotionsordnung:
+RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
+Art. 4, 6, 8 in Kraft ab Landsgemeinde 2006
 
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 3
