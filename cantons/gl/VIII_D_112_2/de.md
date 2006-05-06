@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII D/112/2"
 title: "Vollziehungsverordnung zum Einführungsgesetz über die Alters- und Hinterlassenenversicherung"
 lang: "de"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/36546/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36548/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7279"
 format: "pdf"
 ---
@@ -24,28 +24,31 @@ Aufsicht und
 Organisation
 
 Die Aufsicht über die kantonale Ausgleichskasse wird vom
-Regierungsrat durch die von ihm bezeichnete Direktion des
-Innern ausgeübt. Diese unterbreitet dem Regierungsrat Antrag
-über:
-a. die Wahl des Personals;
-b. die Wahl des Revisors;
-c. die Wahl der Zweigstellenleiter;
+Regierungsrat durch das von ihm bezeichnete Departement für
+Volkswirtschaft und Inneres (Departement) ausgeübt. Dieses
+unterbreitet dem Regierungsrat Antrag über:
+a. die Wahl des Personals2);
+b. die Wahl des Revisors2);
+c. die Wahl der Zweigstellenleiter2);
 d. die Einreihung des Personals in die Besoldungsklassen des
 geltenden Gesetzes über die Behörden und Beamten des
-Kantons Glarus2);
+Kantons Glarus3);
 e. die Ansätze der von den Abrechnungspflichtigen zu entrichtenden Verwaltungskostenbeiträge;
 f. die Höhe der den Gemeinden zustehenden Vergütungen für
 die Führung der Zweigstellen.
 
 Art. 2
-Obliegenheiten 1 Der Kassenleiter wird vom Landrat auf Vorschlag des Regiedes Kassenrungsrates gewählt.3)
+Obliegenheiten 1 Der Kassenleiter wird vom Landrat auf Vorschlag des Regiedes Kassenrungsrates gewählt2)
+
+.
+
 leiters
 
-2
-Der Kassenleiter trifft alle Massnahmen, die für die Erfüllung
-der Kassenaufgaben gemäss Bundesgesetz über die Altersund Hinterlassenenversicherung und der zudienenden Vollzugsverordnung notwendig sind. Er ist der Direktion des Innern
-für eine geordnete Geschäftsführung verantwortlich und erstattet ihr zuhanden des Regierungsrates über die Durchführung
-seiner Aufgaben Bericht.
+2 Der Kassenleiter trifft alle Massnahmen, die für die Erfüllung
+
+der Kassenaufgaben gemäss Bundesgesetz über die Altersund Hinterlassenenversicherung und der zudienenden Vollzugsverordnung notwendig sind. Er ist dem Departement für
+eine geordnete Geschäftsführung verantwortlich und erstattet
+ihr zuhanden des Regierungsrates über die Durchführung seiner Aufgaben Bericht.
 3
 Der Kassenleiter überwacht die den Gemeinden übertragenen
 Aufgaben.
@@ -54,11 +57,11 @@ Aufgaben.
 
 Bei Anwendung dieses Erlasses ist zu prüfen, inwieweit Widersprüche
 zum Bundesrecht bestehen.
-GS II A/1/2
-3) Wahl seit B LG 5. Mai 1996 durch RR
+Wahlkompetenzen s. Personalgesetz (GS II A/6/1)
+3) Nun Besoldungsverordnung (GS II C/2/1)
 2)
 
-1. 7.1988 – 13
+7. 5. 2006 – 30/31
 
 1
 
@@ -109,8 +112,7 @@ Kassenleiter den Gemeinderat zu benachrichtigen. Dieser ist für
 die sofortige Behebung der Mängel verantwortlich.
 4
 Muss dieses Mahnverfahren wiederholt gegen den gleichen
-Zweigstellenleiter angewendet werden, so kann die Direktion
-auf Antrag des Kassenleiters die Abberufung des Zweigstellenleiters verlangen unter Kostenfolge für die betreffende
+Zweigstellenleiter angewendet werden, so kann das Departement auf Antrag des Kassenleiters die Abberufung des Zweigstellenleiters verlangen unter Kostenfolge für die betreffende
 Gemeinde.
 2
 
@@ -152,15 +154,14 @@ b. der Zweigstellen
 Revisionsberichte
 
 1 Die kantonale Ausgleichskasse ist jährlich zweimal durch eine
-
 externe, vom Regierungsrat zu bezeichnende Kontrollstelle zu
 revidieren.
 2 Die Gemeindezweigstellen werden in der Regel jährlich mindestens einmal an Ort und Stelle durch den Revisor der kantonalen Ausgleichskasse kontrolliert.
 3
-Die Revisionsberichte sind dem Bundesamt für Sozialversicherung und der Direktion zuhanden des Regierungsrates
+Die Revisionsberichte sind dem Bundesamt für Sozialversicherung und dem Departement zuhanden des Regierungsrates
 zuzustellen.
-Art. 9
 
+Art. 9
 Arbeitgeberkontrollen
 
 1 Die Arbeitgeberkontrollen sind nach Massgabe der Bundesvorschriften (Art. 162 und 163 AHVV) vom Revisor der kantonalen Ausgleichskasse durchzuführen.
@@ -175,7 +176,7 @@ Art. 10
 Kontrollberichte
 
 Der Revisor hat über jede Arbeitgeberkontrolle einen schriftlichen Bericht abzugeben. Dieser ist in doppelter Ausfertigung
-1. 7.1988 – 13
+7. 5. 2006 – 30/31
 
 3
 
@@ -192,17 +193,12 @@ Revisionskosten
 Die Kosten für die Kassenrevision, die Revision der Gemeindezweigstellen und die Arbeitgeberkontrollen gelten als Verwaltungskosten und gehen zu Lasten der kantonalen Ausgleichskasse.
 Art. 12
 
-1
-VerwaltungsDie Ansätze der gemäss Artikel 10 Absatz 1 des Einführungskostenansätze,
-gesetzes
-zum Bundesgesetz über die Alters- und HinterlasZinsen, Mahngebühren,
-senenversicherung zu erhebenden Verwaltungskostenbeiträge
-Bussengelder
-werden vom Regierungsrat festgelegt.
+1 Die Ansätze der gemäss Artikel 10 Absatz 1 des EinführungsVerwaltungskostenansätze, gesetzes zum Bundesgesetz über die Alters- und HinterlasZinsen, Mahnsenenversicherung zu erhebenden Verwaltungskostenbeiträge
+gebühren,
+Bussengelder werden vom Regierungsrat festgelegt.
 usw.
-2 Zinsen,
+2 Zinsen, Mahngebühren, Bussengelder und allfällige Einnahmen aus verkauften Drucksachen werden zur Deckung der Verwaltungskosten der kantonalen Ausgleichskasse verwendet.
 
-Mahngebühren, Bussengelder und allfällige Einnahmen aus verkauften Drucksachen werden zur Deckung der Verwaltungskosten der kantonalen Ausgleichskasse verwendet.
 Art. 13
 Vergütung an
 die Ortsgemeinden
@@ -223,9 +219,11 @@ Inkraftsetzung
 
 Diese Verordnung tritt nach Genehmigung durch das Eidgenössische Volkswirtschaftsdepartement rückwirkend auf den
 1. Januar 1948 in Kraft.
-Aenderung der Vollziehungsverordnung:
+Änderungen der Vollziehungsverordnung:
 LR 2. Dez. 1987 (SBE 3. Bd. Heft 4 S. 339)
 Art. 7 Abs. 2 in Kraft ab 1. Januar 1988 (Genehm. BR
 8. Juni 1988)
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art. 1, 2 Abs. 2, 5 Abs. 4, 8 Abs. 3 in Kraft ab
+LG 2006
 
 4
