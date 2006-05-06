@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/11/3"
 title: "Reglement über die Beförderungen bei der Kantonspolizei"
 lang: "de"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/35728/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35729/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7160"
 format: "pdf"
 ---
@@ -26,12 +26,12 @@ Begriff
 Als Beförderung gilt:
 a. der Aufstieg in einen höheren Dienstgrad gemäss den Artikeln 4 und 5
 der Verordnung über die Organisation des Polizeikorps1);
-b. die Höhereinreihung gemäss Artikel 7 der Verordnung über die Besoldungen der Staatsbediensteten2).
+b. die Höhereinreihung gemäss Artikel 7 der Verordnung über die Besoldungen der Angestellten des Kantons2).
 Art. 3
 Voraussetzungen
 1 Für eine Beförderung sind massgebend die Fähigkeiten, die Erfahrung und
 
-bisherigen Leistungen, das persönliche Verhalten, der Aufgaben- und Pflichtenkreis, die Selbständigkeit und Verantwortung sowie die Stellung als
+bisherigen Leistungen, das persönliche Verhalten, der Aufgaben- und Pflichtenkreis, die Selbstständigkeit und Verantwortung sowie die Stellung als
 Vorgesetzter.
 2 Für eine Beförderung ist in jedem Fall eine Mitarbeiterbeurteilung erforderlich.
 Art. 4
@@ -40,8 +40,9 @@ Die Organisationsstruktur unterscheidet zwischen Führungs- und Fachfunktionen, 
 aus dem Funktionendiagramm und der Stellenbeschreibung ersichtlich.
 Art. 5
 Beförderung bis zum Wachtmeister mbA
-1 Die Beförderung zum Gefreiten, Gefreiten mbA, Korporal, Korporal mbA,
+1
 
+Die Beförderung zum Gefreiten, Gefreiten mbA, Korporal, Korporal mbA,
 Wachtmeister und Wachtmeister mbA wird aufgrund der Mitarbeiterbeurteilung vorgenommen.
 1)
 2)
@@ -49,7 +50,7 @@ Wachtmeister und Wachtmeister mbA wird aufgrund der Mitarbeiterbeurteilung vorge
 GS V A/11/1
 GS II C/2/1
 
-1. 7.1998 – 23
+7. 5. 2006 – 30/31
 
 1
 
@@ -67,7 +68,7 @@ Beförderungen Kantonspolizei – R
 3
 Die Beförderung zum Gefreiten mbA, Korporal mbA und Wachtmeister
 mbA ist an keine bestimmten Wartefristen, jedoch, nach angemessener
-Einarbeitungszeit, an die Uebernahme der entsprechenden Fachfunktionen
+Einarbeitungszeit, an die Übernahme der entsprechenden Fachfunktionen
 gebunden.
 4
 Die Beförderung zum Gefreiten, Korporal und Wachtmeister ist nicht an
@@ -78,30 +79,46 @@ einem Polizeikorps können ganz oder teilweise angerechnet werden.
 Art. 6
 Beförderung in höhere Unteroffiziers- und Offiziersgrade
 Für die Beförderung zum Feldweibel, Adjutanten und Offizier ist neben der
-fachlichen und persönlichen Qualifikation die Uebernahme einer entsprechenden Funktion erforderlich.
+fachlichen und persönlichen Qualifikation die Übernahme einer entsprechenden Funktion erforderlich.
 Art. 7
 Beförderungstermin
-1 Als Beförderungstermin gilt in der Regel der 1. Januar.
-2 Bei der Besetzung neuer oder vakanter Stellen kann die Beförderung auch
+1
 
+Als Beförderungstermin gilt in der Regel der 1. Januar.
+Bei der Besetzung neuer oder vakanter Stellen kann die Beförderung auch
 auf den Zeitpunkt des Stellenantritts hin erfolgen.
+
+2
+
 Art. 8
 Beförderungshindernisse
 Beförderungshindernisse sind Disziplinarmassnahmen gemäss Artikel 10
 Absatz 2 der Verordnung über die Organisation des Polizeikorps.
 Art. 9
 Zuständigkeit
-1 Für die Erstellung des Funktionendiagramms und der Stellenbeschreibun-
-
-gen ist das Polizeikommando zuständig; sie sind durch die Polizeidirektion
-zu genehmigen.
-2 Für die Beförderungen ist der Regierungsrat zuständig.
-Art. 10
-Inkrafttreten; Aufhebung bisherigen Rechts
 1
 
-Dieses Reglement tritt am 1. Januar 1998 in Kraft.
-gleichlautende Reglement vom 2. September 1980 wird damit aufgehoben.
-2 Das
+Für die Erstellung des Funktionendiagramms und der Stellenbeschreibungen ist das Polizeikommando zuständig; sie sind durch das Departement für
+Sicherheit und Justiz zu genehmigen.
+2
+Für die Beförderungen ist der Regierungsrat zuständig.
+Art. 10
+Inkrafttreten; Aufhebung bisherigen Rechts
+1 Dieses Reglement tritt am 1. Januar 1998 in Kraft.
 
 2
+
+Beförderungen Kantonspolizei – R
+
+V A/11/3
+
+2 Das
+
+gleichlautende Reglement vom 2. September 1980 wird damit aufgehoben.
+Änderung des Reglements:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 9 Abs. 1 in Kraft ab LG 2006
+
+7. 5. 2006 – 30/31
+
+3
