@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/8"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/35492/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7127"
 format: "pdf"
 ---
@@ -90,7 +90,7 @@ Art. 7
 Gewährleistung der Sonderschulung
 Der Kanton gewährleistet die Sonderschulung soweit möglich durch den
 Abschluss von Leistungsaufträgen gemäss Artikel 115 Absatz 2 des Bildungsgesetzes mit privaten Trägern von innerkantonalen Einrichtungen und
-im Uebrigen durch die Ermöglichung des auswärtigen Schulbesuches oder
+im Übrigen durch die Ermöglichung des auswärtigen Schulbesuches oder
 der Sonderschulung gemäss Einzelvereinbarung.
 
 1)
@@ -225,12 +225,12 @@ Art. 17
 Interkantonale Vereinbarungen
 Der Regierungsrat ist ermächtigt, mit andern Kantonen oder mit ausserkantonalen Einrichtungen Vereinbarungen betreffend Benutzung von Sonderschulen und deren finanzielle Abgeltung abzuschliessen.
 
-IV. Zugang, Begleitung und Aenderung
+IV. Zugang, Begleitung und Änderung
 Art. 18
 Anmeldung beim Schulpsychologischen Dienst
 1
 Die Lehrpersonen sind verpflichtet, Kinder, bei denen eine Sonderschulmassnahme in Betracht fällt, nach Rücksprache mit den Erziehungsberechtigten beim Schulpsychologischen Dienst zur Abklärung anzumelden.
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 5
 
@@ -247,11 +247,11 @@ Art. 19
 Vorbereitung des Entscheides
 1 Nach erfolgter schulpsychologischer Untersuchung orientiert die Schulbehörde die Erziehungsberechtigten über den Befund und die geeigneten
 Massnahmen.
-2 Besondere Kostengutsprache des Kantons ist bei der Bildungsdirektion
-einzuholen für:
+2 Besondere Kostengutsprache des Kantons ist beim Departement für Bildung und Kultur (Departement) einzuholen für:
 a. externe Betreuung des Besuches einer Klasse des ordentlichen Volksschulangebotes in besonderen Fällen (Art. 5 Bst. c) und
 b. besondere heilpädagogische bzw. pädagogisch-therapeutische Massnahmen (Art. 5 Bst. d).
-3 Die Bildungsdirektion entscheidet über Kostengutsprachen gemäss Absatz 2 auf Antrag des Schulpsychologischen Dienstes.
+3 Das Departement entscheidet über Kostengutsprachen gemäss Absatz 2
+auf Antrag des Schulpsychologischen Dienstes.
 
 Art. 20
 Zuweisung; Information
@@ -264,10 +264,9 @@ Die abgebenden und die aufnehmenden Lehrpersonen haben sich gegenseitig zu infor
 Art. 21
 Begleitung der Sonderschulung
 1 Die administrative Zuständigkeit für Lernende, die in Sonderschulen unterrichtet werden, bleibt bei der Schulbehörde des Wohnortes. Sie entscheidet
-über die Aenderung der Sonderschulung und deren Verlängerung über die
+über die Änderung der Sonderschulung und deren Verlängerung über die
 Schulpflicht hinaus (Art. 6 Abs. 2) sowie über die Versetzung in die Regelklasse.
-2
-Der Schulpsychologische Dienst begleitet nach Bedarf und im Rahmen
+2 Der Schulpsychologische Dienst begleitet nach Bedarf und im Rahmen
 seiner personellen Möglichkeiten den Prozess der Sonderschulung.
 3
 Er orientiert die Erziehungsberechtigten, die Lehrpersonen, die Schulleitung und die Schulbehörde über den Befund von Zwischenuntersuchungen.
@@ -279,8 +278,8 @@ Sonderschulung – V
 IV B/31/8
 
 Art. 22
-Aenderung der Sonderschulung, Verlängerung und Versetzung
-Für das Entscheidverfahren betreffend Ueberweisung in eine andere Sonderschule, Wechsel der Sonderschulmassnahme, Verlängerung der Sonderschulung über die Schulpflicht hinaus oder Versetzung in eine Klasse des
+Änderung der Sonderschulung, Verlängerung und Versetzung
+Für das Entscheidverfahren betreffend Überweisung in eine andere Sonderschule, Wechsel der Sonderschulmassnahme, Verlängerung der Sonderschulung über die Schulpflicht hinaus oder Versetzung in eine Klasse des
 ordentlichen Volksschulangebotes gelten die Artikel 18 – 20 sinngemäss.
 
 V. Finanzielle Bestimmungen
@@ -301,27 +300,31 @@ Art. 24
 Rechtsschutz
 1 Bei Streitigkeiten aus dem Schulverhältnis, an denen private Schulen mit
 
-öffentlichem Auftrag (Art. 13 Abs. 3 Bst. a) beteiligt sind, kann die Bildungsdirektion angerufen werden, welche darüber einen Entscheid trifft.
+öffentlichem Auftrag (Art. 13 Abs. 3 Bst. a) beteiligt sind, kann das Departement angerufen werden, welches darüber einen Entscheid trifft.
 2 Bei Streitigkeiten aus dem Schulverhältnis und aus dem Anstellungsverhältnis von Lehrpersonen, an denen als öffentliche Schulen anerkannte Einrichtungen mit privater Trägerschaft (Art. 13 Abs. 3 Bst. a) beteiligt sind, entscheidet die oberste Schulinstanz als kantonale Schulbehörde im Sinne von
 Artikel 114 Absatz 3 des Bildungsgesetzes.
-3 Im Uebrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf
+3 Im Übrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf
 diese Verordnung nach Artikel 114 des Bildungsgesetzes.
 Art. 25
 Aufhebung bisherigen Rechts
 Mit Inkrafttreten dieser Verordnung wird die Verordnung vom 11. Februar
 1987 über die Sonderschulen aufgehoben.
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 7
 
 IV B/31/8
+
+Sonderschulung – V
+
 Art. 26
 Vollzug
 Der Regierungsrat wird mit dem Vollzug beauftragt.
 Art. 27
 Inkrafttreten
 Diese Verordnung tritt auf den 1. August 2003 in Kraft.
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 19 Abs. 2 und 3, 24 Abs. 1 in Kraft ab LG 2006
 
 8
-
-Sonderschulung – V
