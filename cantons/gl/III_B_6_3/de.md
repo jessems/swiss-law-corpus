@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/6/3"
 title: "Reglement über die Grundbuchvermessung im Kanton Glarus"
 lang: "de"
-version: "1989-03-28"
-source: "https://www.lexfind.ch/tolv/35724/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7159"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Reglement über die Grundbuchvermessung
 im Kanton Glarus
 (Vom 25. September 1978)
 (Genehmigt vom EJPD am 20. November 1987)
-
 Der Regierungsrat,
 in Ausführung der eidgenössischen Vermessungsvorschriften und gestützt
 auf Artikel 239 des Einführungsgesetzes zum Zivilgesetzbuch vom 7. Mai
@@ -26,7 +25,7 @@ A. Allgemeines
 Art. 1
 Zweck
 Zur Anlegung des Grundbuches sollen alle Gemeinden des Kantons vermessen werden (ZGB Art. 950, Schlusstitel ZGB Art. 40, Art. 28 und 29 Vo).
-Art. 2*
+Art. 2 *
 Durchführung
 1
 Die Grundeigentümer sind verpflichtet, Arbeiten an der Grundbuchvermessung auf ihrem Gebiet zu dulden.
@@ -45,12 +44,12 @@ Veränderungen und Beschädigungen der Vermessungs- und Grenzzeichen
 sind unverzüglich dem zuständigen Geometer zu melden.
 
 1)
+2)
 
 GS III B/1/1
+GS III B/3/1
 
-2) GS III B/3/1
-
-1. 7.1989 – 14
+7. 5. 2006 – 30/31
 
 1
 
@@ -81,15 +80,14 @@ dem Nachführungsgeometer und dem Grundbuchamt, soweit dies in
 Ergänzung der bundesrechtlichen Vorschriften und der Weisungen der
 Eidgenössischen Vermessungsdirektion notwendig ist.
 Art. 6
-Baudirektion
-Die Baudirektion überwacht die Grundbuchvermessung und hat insbesondere folgende Aufgaben:
+Departement für Bau und Umwelt
+Das Departement für Bau und Umwelt (Departement) überwacht die Grundbuchvermessung und hat insbesondere folgende Aufgaben:
 a. die Festlegung der jährlich auszuführenden Vermarkungs- und Vermessungsarbeiten;
 b. die Koordination zwischen der Eidgenössischen Vermessungsdirektion
 einerseits und dem Grundbuchamt anderseits;
 c. die Behandlung aller übrigen mit der Triangulation, der Vermarkung, der
-Parzellarvermessung, dem Uebersichtsplan und der Nachführung der
-Vermessungswerke zusammenhängenden Fragen, soweit nicht eine
-andere Behörde zuständig ist.
+Parzellarvermessung, dem Übersichtsplan und der Nachführung der Vermessungswerke zusammenhängenden Fragen, soweit nicht eine andere
+Behörde zuständig ist.
 Art. 7
 Grundbuchamt
 Das kantonale Grundbuchamt wirkt mit:
@@ -105,14 +103,15 @@ Grenzen;
 c. bei der öffentlichen Planauflage und Einsprachenerledigung der Parzellarvermessung;
 d. bei der Nachführung.
 Art. 8
-Gemeinderat, Gemeindebeamter des Grundbuchamtes
-1
-Der Gemeinderat hat folgende Aufgaben:
+Gemeinderat, Gemeindebeamter des Grundbuchamtes1)
+1 Der Gemeinderat hat folgende Aufgaben:
+
 a. er ist Mitunterzeichner der Werkverträge mit den patentierten freierwerbenden Ingenieur-Geometern für Vermarkung und Parzellarvermessung;
 b. er führt die administrativen Geschäfte (Rechnungswesen, Auskunfterteilung usw.) aus Werkverträgen für Vermarkung und Parzellarvermessung;
 c. er wirkt mit bei der Einsprachenerledigung aus Auflage der verpflockten
 Grenzen.
-2 Der Gemeindebeamte des Grundbuchamtes hat folgende Aufgaben:
+2
+Der Gemeindebeamte des Grundbuchamtes hat folgende Aufgaben:
 a. er wirkt mit bei der Grenzfestlegung;
 b. er wirkt mit bei der Einsprachenerledigung der verpflockten Grenzen.
 
@@ -122,9 +121,9 @@ Durchführung
 Der Kanton führt die Triangulation IV. Ordnung nach Massgabe der bundesrechtlichen Vorschriften durch.
 Art. 10
 Amtliche Bekanntmachung; Gemeindedelegierter
-1 Vor Beginn der Triangulationsarbeiten einer Sektion erlässt die Baudirek-
+1
 
-tion im Amtsblatt eine amtliche Bekanntmachung. Gleichzeitig fordert sie
+Vor Beginn der Triangulationsarbeiten einer Sektion erlässt das Departement im Amtsblatt eine amtliche Bekanntmachung. Gleichzeitig fordert es
 die in Frage kommenden Gemeindebehörden auf, je einen Gemeindedelegierten zu bezeichnen, welcher für die Abwicklung der Geschäfte zu sorgen
 hat, die den Gemeinden überbunden werden.
 2
@@ -133,7 +132,11 @@ Art. 11
 Mitteilung an Grundeigentümer
 Die beabsichtigte Errichtung eines trigonometrischen Punktes wird dem
 Grundeigentümer durch die Gemeindekanzlei schriftlich mitgeteilt.
-1. 7.1979 – 4
+1)
+
+Es werden keine Gemeindegrundbücher mehr geführt (s. auch Art. 15, 20, 25, 29)
+
+7. 5. 2006 – 30/31
 
 3
 
@@ -144,16 +147,17 @@ Grundbuchvermessung – R
 Art. 12
 Erhaltung und Revision der Triangulationspunkte; Meldepflicht
 1 Die Triangulation IV. Ordnung, inbegriffen die Anschlusspunkte I. bis III.
-Ordnung, ist auf unbeschränkte Dauer zu erhalten. Die Baudirektion führt
-ein Verzeichnis über alle trigonometrischen Punkte und über alle vorkommenden Veränderungen. Sie bringt solche Veränderungen der Eidgenössischen Landestopographie und der technischen Vermessungsaufsicht sofort
-zur Kenntnis. Die Baudirektion führt eine periodische Revision aller trigonometrischen Punkte durch.
+Ordnung, ist auf unbeschränkte Dauer zu erhalten. Das Departement führt
+ein Verzeichnis über alle trigonometrischen Punkte und über alle vorkommenden Veränderungen. Es bringt solche Veränderungen der Eidgenössischen Landestopographie und der technischen Vermessungsaufsicht sofort
+zur Kenntnis. Das Departement führt eine periodische Revision aller trigonometrischen Punkte durch.
 2 Falls bei einer Signalstelle eine bauliche Veränderung beabsichtigt wird,
-hat der Grundeigentümer der Baudirektion Anzeige zu erstatten, damit die
-nötigen Anordnungen für den Schutz oder die Verlegung des Punktes getroffen werden können.
+hat der Grundeigentümer dem Departement Anzeige zu erstatten, damit die
+nötigen Anordnungen für den Schutz oder die Verlegung des Punktes
+getroffen werden können.
 3
 Die staatlichen Organe, die Gemeindebehörden und die Geometer sind
-verpflichtet, Beobachtungen über Zerstörung, Gefährdung oder Veränderungen von Versicherungen trigonometrischer Punkte der Baudirektion schriftlich mitzuteilen. Diese sorgt für die Wiederherstellung oder Sicherung der
-Punkte.
+verpflichtet, Beobachtungen über Zerstörung, Gefährdung oder Veränderungen von Versicherungen trigonometrischer Punkte dem Departement
+schriftlich mitzuteilen. Dieses sorgt für die Wiederherstellung oder Sicherung der Punkte.
 
 D. Vermarkung und Parzellarvermessung
 1. Allgemeines
@@ -167,7 +171,8 @@ Art. 15
 Mitwirkende
 1 Bei der Vermarkung haben der Geometer, der Gemeindebeamte des
 Grundbuchamtes und die Grundeigentümer mitzuwirken (Art. 28 Abs. 2 Vo).
-2 Im Bedürfnisfalle sind zu diesen Arbeiten ein Mitglied des Gemeinderates
+2
+Im Bedürfnisfalle sind zu diesen Arbeiten ein Mitglied des Gemeinderates
 und des Grundbuchamtes beizuziehen.
 
 4
@@ -184,8 +189,9 @@ Kosten und verlieren zudem jegliches Einspracherecht.
 Art. 17
 Vorweisen von Rechtstiteln
 Die Grundeigentümer sind verpflichtet, anlässlich der Vermarkung dem Geometer die Dienstbarkeiten, wie Wegrechte usw., soweit sie aufgenommen
-und im Plan dargestellt werden können, bekanntzugeben. Im Uebrigen
-erfolgt die endgültige Regelung der Dienstbarkeiten nach dem dafür geltenden besonderen Verfahren.
+und im Plan dargestellt werden können, bekanntzugeben. Im Übrigen erfolgt
+die endgültige Regelung der Dienstbarkeiten nach dem dafür geltenden
+besonderen Verfahren.
 Art. 18
 Vereinigung von Grundstücken
 Soweit tunlich, sollen mehrere nebeneinanderliegende und dem gleichen
@@ -200,6 +206,7 @@ angestrebt werden.
 Art. 20
 Verpflockungsauflage, Einsprachenerledigung
 1
+
 Jede vom Geometer mit Pfählen abgesteckte Grenze, gegen die innert
 14 Tagen, vom Datum der öffentlichen Bekanntmachung des Gemeinderates
 an gerechnet, keine schriftliche Einsprache beim Gemeinderat erfolgt, erhält
@@ -211,12 +218,11 @@ Wenn eine Einigung nicht erzielt werden kann, setzt das Grundbuchamt
 eine zerstörliche Frist von sechs Monaten an, binnen welcher die Beteiligten
 den Rechtsstreit vertraglich zu regeln oder nach Zivilprozessordnung1)
 anhängig zu machen haben (Art. 29 Vo).
-
 1)
 
 GS III C/1
 
-1. 7.1979 – 4
+7. 5. 2006 – 30/31
 
 5
 
@@ -247,7 +253,8 @@ Monaten vertraglich zu regeln oder nach Zivilprozessordnung anhängig zu
 machen.
 Art. 23
 Anerkennung
-Nach Abschluss des Verfahrens gemäss Artikel 21 und 22 erklärt der Regierungsrat das Vermessungswerk als rechtskräftig und erkennt ihm die Beweiskraft einer öffentlichen Urkunde zu. Die Anerkennung durch das Eidgenössische Justiz- und Polizeidepartement bleibt vorbehalten. Die Genehmigung des Regierungsrates ist im Amtsblatt zu veröffentlichen.
+Nach Abschluss des Verfahrens gemäss Artikel 21 und 22 erklärt der Regierungsrat das Vermessungswerk als rechtskräftig und erkennt ihm die
+Beweiskraft einer öffentlichen Urkunde zu. Die Anerkennung durch das Eidgenössische Justiz- und Polizeidepartement bleibt vorbehalten. Die Genehmigung des Regierungsrates ist im Amtsblatt zu veröffentlichen.
 4. Aufbewahrung und Benützung der Vermessungswerke
 Art. 24
 Aufbewahrung
@@ -263,11 +270,10 @@ III B/6/3
 
 Art. 25
 Versicherung
-1 Die
-
-Originalbestandteile des Vermessungswerkes sind feuersicher und
+1 Die Originalbestandteile des Vermessungswerkes sind feuersicher und
 trocken aufzubewahren und durch den Kanton gegen Feuerschaden zu versichern.
 2 Die Gemeinden sind verpflichtet, ihre Pläne, Bücher oder Karteien in geeigneten Einrichtungen aufzubewahren.
+
 Art. 26
 Benützung
 1
@@ -290,7 +296,7 @@ Arbeit geschieht in enger Zusammenarbeit mit dem kantonalen Grundbuchamt.
 2
 Die beim kantonalen Grundbuchamt und bei den Gemeinden aufbewahrten Kopien der Grundbuchpläne sowie die Flächen- und Eigentümerverzeichnisse sind jährlich nachzuführen.
 
-1. 7.1979 – 4
+7. 5. 2006 – 30/31
 
 7
 
@@ -342,18 +348,16 @@ Beitrag von 20 Prozent in denjenigen Fällen, in denen der Bund einen Beitrag ge
 Art. 36
 Vermessungskosten
 Die Kosten der Triangulation IV. Ordnung, der Parzellarvermessung und des
-Uebersichtsplanes, soweit sie nicht vom Bund getragen werden, sind vom
+Übersichtsplanes, soweit sie nicht vom Bund getragen werden, sind vom
 Kanton und von den Gemeinden je zur Hälfte zu übernehmen (Art. 252
 Abs. 1 EG ZGB).
-
 Art. 37
 Nachführungskosten
-1
+1 Die Kosten der Nachführung im öffentlichen Interesse, wie Nachführung
 
-Die Kosten der Nachführung im öffentlichen Interesse, wie Nachführung
 der Triangulation IV. Ordnung und der Fixpunkte der Parzellarvermessung,
 Erneuerung von Akten der Parzellarvermessung, Umkartierung, Nachführung der Kulturgrenzen, soweit solche nicht direkt mit Grenz- und
-Gebäudemutationen zusammenhängen, und Nachführung des Uebersichtsplanes, sind nach Abzug des Bundesbeitrages je zur Hälfte vom Kanton und
+Gebäudemutationen zusammenhängen, und Nachführung des Übersichtsplanes, sind nach Abzug des Bundesbeitrages je zur Hälfte vom Kanton und
 von den Gemeinden zu übernehmen.
 2 Die Kosten im privaten Interesse, wie Grenzmutationen und deren Vermarkung, Gebäudemutationen, Wiederherstellung von Grenzzeichen, sind durch
 den Verursacher zu tragen.
@@ -361,10 +365,15 @@ den Verursacher zu tragen.
 G. Schlussbestimmung
 Art. 38
 1
+
 Dieses Reglement tritt nach der Genehmigung durch das Eidgenössische
 Justiz- und Polizeidepartement auf den 1. Januar 1979 in Kraft.
+2 Damit wird das Reglement vom 14. März 1923 über die Grundbuchvermessung im Kanton Glarus aufgehoben1).
+1)
 
-1. 7.1989 – 14
+LB 4 96
+
+7. 5. 2006 – 30/31
 
 9
 
@@ -372,15 +381,10 @@ III B/6/3
 
 Grundbuchvermessung – R
 
-2 Damit wird das Reglement vom 14. März 1923 über die Grundbuchvermes-
-
-sung im Kanton Glarus aufgehoben1).
-Aenderung des Reglementes:
+Änderungen des Reglementes:
 RR 28. März 1989 (SBE 4. Bd. Heft 1 S. 11)
 Art. 2 Abs. 4 in Kraft ab sofort (Genehm. BR 18. 12. 1989)
-
-1)
-
-LB 4 96
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 6, 10 Abs. 1, 12 in Kraft ab LG 2006
 
 10
