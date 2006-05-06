@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GL"
 number: "VII D/5/1"
-title: "Kantonale Zuständigkeitsordnung zum Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt und der Vollziehungsverordnung zu diesem Gesetz vom 5. Juni 1950"
+title: "Kantonale Zuständigkeitsordnung zur Luftfahrtgesetzgebung des Bundes"
 lang: "de"
-version: "1951-02-19"
-source: "https://www.lexfind.ch/tolv/33277/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6793"
 format: "pdf"
 ---
@@ -14,66 +14,48 @@ Kanton Glarus
 
 VII D/5/1
 
-Kantonale Zuständigkeitsordnung zum Bundesgesetz
-vom 21. Dezember 1948 über die Luftfahrt und der
-Vollziehungsverordnung zu diesem Gesetz vom
-5. Juni 19501)
+Kantonale Zuständigkeitsordnung zur
+Luftfahrtgesetzgebung des Bundes
 (Erlassen vom Regierungsrat am 14. Dezember 1950)
 (Genehmigt vom Bundesrat am 19. Februar 1951)
 
-Art. 1
-Kantonale Aufsichtsbehörde
-Kantonale Aufsichtsbehörde im Sinne von Artikel 4 LFG ist der Regierungsrat. Er übt auch die ihm durch die Artikel 20, 28, 32 und 37 LFG eingeräumten Rechte aus.
-Art. 2
-Kantonale Behörde zur administrativen Untersuchung von Flugunfällen
-Kantonale Behörde zur Durchführung der administrativen Untersuchung bei
-Flugunfällen gemäss Artikel 24 LFG ist das Verhöramt des Kantons Glarus.
-Art. 3
-Verfahren für die Aufhebung der Sicherungsbeschlagnahme
-1
-Für die Beurteilung von Anträgen zur Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen ist der Zivilgerichtspräsident zuständig.
-2 Das Verfahren richtet sich nach Artikel 16 EG SchKG2) und nach den Artikeln 253 und 255 –258 ZPO3).
-
-Art. 4
+Art. 1*
+Zuständige kantonale Behörde
+Zuständige kantonale Behörde im Sinne der Bundesgesetzgebung über die
+Luftfahrt ist der Regierungsrat, soweit nichts anderes vorgesehen ist.
+Art. 2 **
+......
+Art. 3 *
+Verfahren zur Aufhebung der Sicherungsbeschlagnahme
+Über Anträge auf Aufhebung der Sicherungsbeschlagnahme von Luftfahrzeugen entscheidet der Kantonsgerichtspräsident im schnellen Verfahren
+nach Artikel 66 der Zivilprozessordnung1).
+Art. 3 a
+Publikation von Gesuchen und Koordination
+Das Departement für Bau und Umwelt veranlasst die Publikation von Gesuchen für die Betriebs- und Baubewilligungen von Flugplätzen und sorgt für
+die Koordination der Stellungnahmen der kantonalen Fachstellen.
+Art. 4 *
 Flughindernisse
-1 Wer
+Zuständig zur Entgegennahme und Weiterleitung von Meldungen über Luftfahrthindernisse an die die zuständige Bundesstelle ist die Abteilung Wald.
+Art. 5 und 6 **
+......
+Art. 7
+Schlussbestimmung
+Diese Zuständigkeitsordnung tritt nach Genehmigung durch den Bundesrat
+in Kraft.
+** Aufgehoben RR 21. März 2006 per LG 2006
+1) GS III C/1
 
-eine Anlage schaffen will, die ein Flughindernis darstellt oder ein
-solches Flughindernis verlegen oder wesentlich verändern will, hat sein
-Bauvorhaben gemäss den Artikeln 68 und 69 VV der kantonalen Baudirektion4) zuhanden des Eidgenössischen Luftamtes anzumelden.
-2
-Die Baudirektion4) wird auch mit der Beschaffung von Unterlagen für das
-Verzeichnis von Flughindernissen beauftragt.
-1) Bei Anwendung dieses Erlasses ist zu prüfen, inwieweit Widersprüche zum Bundes-
-
-recht bestehen.
-GS III D/1
-3)
-GS III C/1
-4)
-Laut B des RR vom 28. 2. 1984 nun Direktion für Landwirtschaft, Wald und Umwelt
-zuständig
-2)
-
-1. 7.1995 – 20
+7. 5. 2006 – 30/31
 
 1
 
 VII D/5/1
 
-Luftfahrt, Kant. Zuständigkeitsordnung zum BG
+Luftfahrtgesetzgebung – Kant. Zuständigkeitsordnung
 
-Art. 5
-Polizeibewilligungen
-Zur Abgabe von Erklärungen sowie zur Erhebung von Einsprachen gemäss
-den Artikeln 87, 103, 104 und 115 VV ist die Polizeidirektion zuständig.
-Art. 6
-Wahlbehörde
-Der kantonale Vertreter in die Eidgenössische Untersuchungskommission
-(Art. 25 LFG) und in die Rekurskommission (Art. 82 VV) wird vom Regierungsrat gewählt.
-Art. 7
-Schlussbestimmung
-Diese Zuständigkeitsordnung tritt nach Genehmigung durch den Bundesrat
-in Kraft.
+Änderung der Zuständigkeitsordnung:
+RR 21. März 2006 (SBE Bd. 9 Heft 6 S. 000)
+Titel, Art. 1, 2 (+), 3, 3a (n), 4, 5 (+), 6 (+) in Kraft ab Landsgemeinde
+2006
 
 2
