@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/32/3"
 title: "Verordnung über die Kommission für Lehrmittel"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/35681/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35684/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7155"
 format: "pdf"
 ---
@@ -15,24 +15,25 @@ Kanton Glarus
 IV B/32/3
 
 Verordnung über die Kommission für Lehrmittel
-(Erlassen vom Regierungsrat am 4. Juni 2002)
+(Vom 4. Juni 2002; in Kraft bis 31. Juli 2011)
 
 Der Regierungsrat,
 gestützt auf Artikel 85 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz),1)
 verordnet:
 Art. 1
 Grundsatz
-1 Der Regierungsrat ernennt eine Kommission für Lehrmittel (Lehrmittelkommission).
-2
-Diese ist der Bildungsdirektion zugeordnet, an die sie Anträge stellt und
-von der sie Aufträge entgegennimmt.
+1 Der Regierungsrat ernennt eine Kommission für Lehrmittel (Lehrmittelkom-
 
+mission).
+2
+Diese ist dem Departement für Bildung und Kultur (Departement) zugeordnet, an das sie Anträge stellt und von dem sie Aufträge entgegennimmt.
 Art. 2
 Zusammensetzung
 1
 
-Eine Person des Bildungsamtes hat den Vorsitz.
-der Lehrmittelkommission sind mit je einem Mitglied vertreten und
+Eine Person der Hauptabteilung Volksschule und Sport (Hauptabteilung)
+hat den Vorsitz.
+2 In der Lehrmittelkommission sind mit je einem Mitglied vertreten und
 stimmberechtigt:
 – der Kindergarten,
 – die Primarschule 1./2. Klasse,
@@ -46,15 +47,15 @@ stimmberechtigt:
 – die Hauswirtschaft, Textiles Gestalten, Werken,
 – die Kantonsschule,
 – das Bildungsamt.
-3 Die Kommission wählt aus ihrer Mitte eine Aktuarin oder einen Aktuar.
+3
+Die Kommission wählt aus ihrer Mitte eine Aktuarin oder einen Aktuar.
 4
 Die Lehrmittelverwalterin oder der Lehrmittelverwalter nimmt von Amtes
 wegen mit beratender Stimme an den Kommissionssitzungen teil.
-2 In
 
 1) GS IV B/1/3
 
-1. 7. 2002 – 27
+1. 7. 2010 – 35
 
 1
 
@@ -74,17 +75,18 @@ vor Semesterende schriftlich an den Regierungsrat, mit Kopie an den Vorsitz
 der Kommission, zu richten.
 Art. 4
 Aufgaben und Befugnisse
-1 Die Lehrmittelkommission berät auf Antrag des Bildungsamtes oder der
-Stufenkonferenzen über die unterrichtsleitenden und ergänzenden Lehrmittel und deren Gebrauchsdauer sowie über die Unterrichtshilfen. Sie
-schlägt diese gemäss Artikel 98 Bildungsgesetz der Bildungsdirektion zur
-Bewilligung vor.
-2 Sie erstellt ein Lehrmittelverzeichnis, welches die von der Bildungsdirektion bewilligten unterrichtsleitenden und ergänzenden Lehrmittel und Unterrichtshilfen enthält.
+1 Die Lehrmittelkommission berät auf Antrag der Hauptabteilung oder der
+Stufenkonferenzen über die unterrichtsleitenden und ergänzenden Lehrmittel
+und deren Gebrauchsdauer sowie über die Unterrichtshilfen. Sie schlägt
+diese gemäss Artikel 98 Bildungsgesetz dem Departement zur Bewilligung
+vor.
+2 Sie erstellt ein Lehrmittelverzeichnis, welches die vom Departement bewilligten unterrichtsleitenden und ergänzenden Lehrmittel und Unterrichtshilfen
+enthält.
 3 Will eine Lehrperson ein nicht aufgeführtes Lehrmittel verwenden, so hat
-sie die schriftliche Bewilligung der zuständigen Fachperson des Bildungsamtes einzuholen.
+sie die schriftliche Bewilligung der zuständigen Fachperson der Hauptabteilung einzuholen.
 4 Die Kommission berät in Lehrmittelfragen die Leitung der Lehrmittelverwaltung und des Didaktischen Zentrums.
-5 Sie kann mit Genehmigung der Bildungsdirektion und in Zusammenarbeit
-mit der Lehrmittelverwaltung eigene Lehrmittel schaffen oder bestehende
-Lehrmittel überarbeiten.
+5 Sie kann mit Genehmigung des Departements und in Zusammenarbeit mit
+der Lehrmittelverwaltung eigene Lehrmittel schaffen oder bestehende Lehrmittel überarbeiten.
 
 Art. 5
 Entschädigung
@@ -104,7 +106,10 @@ IV B/32/3
 Art. 7
 Inkrafttreten
 Die vorliegende Verordnung tritt auf den 1. August 2002 in Kraft.
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 1 Abs. 2, 2 Abs. 1, 4 Abs. 1, 2, 3 und 5 in Kraft ab LG 2006
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 3
