@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/12/2"
 title: "Verordnung über die Förderangebote"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/36632/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7297"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Die Schulgemeinden haben bei Bedarf
 (Legasthenie- und Diskalkulietherapie, Stützunterricht) und
 1) GS IV B/1/3
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 1
 
@@ -65,7 +65,7 @@ IV B/12/2
 Förderangebote – V
 
 – für besonders begabte Lernende (vorzeitige Einschulung, fachbezogene
-Leistungsgruppen, Ueberspringen einer Klasse, vorzeitiger Uebertritt in
+Leistungsgruppen, Überspringen einer Klasse, vorzeitiger Übertritt in
 höhere Klassen)
 Förderangebote sicherzustellen.
 2 Der Förderunterricht kann durch einzelne Förderlektionen oder durch
@@ -73,29 +73,29 @@ ambulante Fördermassnahmen (Heilpädagogische Schülerhilfe) abgedeckt
 werden.
 3 Es ist darauf zu achten, dass diese Angebote nach Möglichkeit im Schulhaus und in einem dafür geeigneten Raum durchgeführt werden.
 4 Die Anzahl Stellenprozente für Förderangebote richtet sich nach der Pensenpoolregelung.
-5 Schulgemeinden können mit Bewilligung der Bildungsdirektion einen
-Sprachheilkindergarten führen.
+5 Schulgemeinden können mit Bewilligung des Departements für Bildung
+und Kultur (Departement) einen Sprachheilkindergarten führen.
 
 II. Organisation
 Art. 4
 Anmeldung
-1 Die Erziehungsberechtigten, die Lehrperson oder ein Arzt/eine Aerztin
+1 Die Erziehungsberechtigten, die Lehrperson oder ein Arzt/eine Ärztin
 können Lernende, bei denen ein Förderangebot angezeigt ist, nach gegenseitiger Rücksprache zur Abklärung beim Schulpsychologischen Dienst
 anmelden.
 2
-Die Erziehungsberechtigten, die Lehrperson oder ein Arzt/eine Aerztin
+Die Erziehungsberechtigten, die Lehrperson oder ein Arzt/eine Ärztin
 können ein sprachauffälliges Kind nach gegenseitiger Rücksprache zur
 Abklärung beim Logopädischen Dienst anmelden.
 
 Art. 5
 Aufnahmeentscheid
-1 Ueber die Aufnahme in ein Förderangebot entscheidet die zuständige
+1 Über die Aufnahme in ein Förderangebot entscheidet die zuständige
 Schulbehörde aufgrund des Antrages des Schulpsychologischen Dienstes.
 2 Dem Schulpsychologischen Dienst liegt ein Bericht der Klassenlehrperson
 vor.
 3
-Bei medizinischen Anliegen ist ein Bericht eines Arztes/einer Aerztin einzuholen.
-4 Ueber die Aufnahme in den Sprachheilkindergarten entscheidet die zuständige Schulbehörde auf Antrag des Logopädischen Dienstes.
+Bei medizinischen Anliegen ist ein Bericht eines Arztes/einer Ärztin einzuholen.
+4 Über die Aufnahme in den Sprachheilkindergarten entscheidet die zuständige Schulbehörde auf Antrag des Logopädischen Dienstes.
 5 Bei der vorzeitigen Einschulung entscheidet die Schulbehörde gemäss
 Artikel 43 Absatz 2 des Bildungsgesetzes auf schriftliches Gesuch der Erziehungsberechtigten und nach Beizug der Kindergartenlehrperson. In diesem
 Fall muss der Schulpsychologische Dienst nicht zwingend beigezogen werden.
@@ -111,14 +111,14 @@ Durchführung
 Die Förderlektionen ausserhalb des Klassenverbandes erfolgen nach Rücksprache mit allen Beteiligten während oder ausserhalb der ordentlichen
 Unterrichtszeit.
 Art. 7
-Verfahren beim Ueberspringen einer Klasse
+Verfahren beim Überspringen einer Klasse
 1 Für die Anmeldung und die Aufnahme gelten die Artikel 5 und 6.
-2 Das Ueberspringen einer Klasse ist sowohl auf der Primar- als auch auf
-der Sekundarstufe I möglich.
+2 Das Überspringen einer Klasse ist sowohl auf der Primar- als auch auf der
+Sekundarstufe I möglich.
 
 Art. 8
 Verfahren bei Rückschulung aus dem Sprachheilkindergarten
-Ueber die Rückschulung in den Regelkindergarten entscheidet die zuständige Schulbehörde auf Antrag des Logopädischen Dienstes und nach
+Über die Rückschulung in den Regelkindergarten entscheidet die zuständige Schulbehörde auf Antrag des Logopädischen Dienstes und nach
 Beizug der Lehrperson des Sprachheilkindergartens.
 Art. 9
 Kosten
@@ -129,7 +129,7 @@ Die Erziehungsberechtigten haben keine Beiträge zu leisten.
 3
 Sie können jedoch an den Kosten der Förderangebote beteiligt werden,
 sofern sie Abklärungen, Massnahmen oder Dienstleistungen wünschen,
-welche über die von der Bildungsdirektion festgelegten Angebote hinausgehen.
+welche über die vom Departement festgelegten Angebote hinausgehen.
 
 III. Lehrpersonen
 Art. 10
@@ -141,7 +141,7 @@ Stützlehrpersonen erteilt.
 2
 Heilpädagogische Schülerhilfe wird von Heilpädagoginnen/Heilpädagogen
 erteilt.
-1. 7. 2002 – 27
+LG 7. 5. 2006 – 30/31
 
 3
 
@@ -155,8 +155,9 @@ son geführt, welche über eine anerkannte Ausbildung zur Kindergartenlehrperson
 zur Logopädin/zum Logopäden oder zur Heilpädagogin/zum Heilpädagogen
 verfügt.
 4
-Die Lehrpersonen verfügen über einen von der Bildungsdirektion anerkannten Fähigkeitsausweis für die zu unterrichtende Stufe.
-5 Die Bildungsdirektion entscheidet über die Anerkennung gleichwertiger
+Die Lehrpersonen verfügen über einen vom Departement anerkannten
+Fähigkeitsausweis für die zu unterrichtende Stufe.
+5 Das Departement entscheidet über die Anerkennung gleichwertiger
 Diplome oder über die Zulassung weiterer Personen.
 Art. 11
 Weiterbildung
@@ -197,7 +198,10 @@ gemäss der Pensenpoolregelung zur Verfügung.
 Art. 16
 Inkrafttreten
 Diese Verordnung tritt auf den 1. August 2002 in Kraft.
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 3 Abs. 5, 9 Abs. 3, 10 Abs. 4 und 5 in Kraft ab LG 2006
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 5
