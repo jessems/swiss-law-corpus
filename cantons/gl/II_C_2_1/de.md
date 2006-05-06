@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/2/1"
 title: "Verordnung über die Besoldungen der Angestellten des Kantons"
 lang: "de"
-version: "2003-06-25"
-source: "https://www.lexfind.ch/tolv/33046/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6757"
 format: "pdf"
 ---
@@ -83,7 +83,7 @@ Fr.
 
 Angelerntes Personal II
 Pflegehilfspersonal II
-Oekonomiepersonal II
+Ökonomiepersonal II
 Raumpflegepersonal
 Angelerntes Personal I
 Pflegehilfspersonal I
@@ -337,7 +337,7 @@ Abteilungsleiter IV
 25
 
 Steuerrevisor
-Jurist/Oekonom II
+Jurist/Ökonom II
 Psychologe I
 Arbeitsinspektor
 
@@ -373,22 +373,6 @@ Hauptabteilungsleiter V
 
 37
 
-Schulpsychologe
-Kulturbeauftragter
-Ingenieur I
-Kreisforstingenieur
-Abteilungsleiter II
-Hauptabteilungsleiter IV
-Schulinspektor
-Jurist/Oekonom I
-Verhörrichter
-Gerichtsschreiber I
-Oberarzt
-Abteilungsleiter I
-Hauptabteilungsleiter III
-Leitender Arzt
-Hauptabteilungsleiter II
-
 75 420
 78 340
 
@@ -417,8 +401,20 @@ Hauptabteilungsleiter II
 123 248
 
 98 010
+Hauptabteilungsleiter I
 102 720
-107 780
+Staatsbedienstete der Besoldungs- 107 780
+klasse 29 und höher in Anwendung
+von Artikel 7 Absatz 2
+Staatsbedienstete der Besoldungs- 113 020
+klasse 30 und höher in Anwendung
+von Artikel 7 Absatz 2
+Staatsbedienstete der Besoldungs- 117 560
+klasse 31 und höher in Anwendung
+von Artikel 7 Absatz 2
+Staatsbedienstete der Besoldungs- 122 090
+klasse 32 und höher in Anwendung
+von Artikel 7 Absatz 2
 
 121 532
 127 373
@@ -440,26 +436,27 @@ Hauptabteilungsleiter II
 
 161 159
 
-Hauptabteilungsleiter I
-Staatsbedienstete der Besoldungsklasse 29 und höher in Anwendung
-von Artikel 7 Absatz 2
-Staatsbedienstete der Besoldungs- 113 020
-klasse 30 und höher in Anwendung
-von Artikel 7 Absatz 2
-Staatsbedienstete der Besoldungs- 117 560
-klasse 31 und höher in Anwendung
-von Artikel 7 Absatz 2
-Staatsbedienstete der Besoldungs- 122 090
-klasse 32 und höher in Anwendung
-von Artikel 7 Absatz 2
+Schulpsychologe
+Kulturbeauftragter
+Ingenieur I
+Kreisforstingenieur
+Abteilungsleiter II
+Hauptabteilungsleiter IV
+Schulinspektor
+Jurist/Ökonom I
+Verhörrichter
+Gerichtsschreiber I
+Oberarzt
+Abteilungsleiter I
+Hauptabteilungsleiter III
+Leitender Arzt
+Hauptabteilungsleiter II
 
 Art. 4 *
 13. Monatslohn
-1
-Die Besoldungen werden in 13 gleich hohe Raten aufgeteilt; monatlich
+1 Die Besoldungen werden in 13 gleich hohe Raten aufgeteilt; monatlich
 werden 1/13, in den Monaten Juni und Dezember zusätzlich je zur Hälfte der
 13. Monatslohn ausbezahlt.
-
 4
 
 Besoldungsverordnung
@@ -478,30 +475,32 @@ Einreihung in die einzelnen Besoldungsklassen
 1 Die Einreihung der Staatsbediensteten in die einzelnen Besoldungsklassen
 erfolgt im Rahmen der Bestimmungen dieser Verordnung durch den Regierungsrat bzw. die Verwaltungskommission der Gerichte.
 2 Bei der Einreihung sind insbesondere die Vorbildung, die Berufserfahrung,
-der Aufgaben- und Pflichtenkreis, der Grad der Selbständigkeit und der Verantwortung sowie die Stellung als Vorgesetzter massgebend.
+der Aufgaben- und Pflichtenkreis, der Grad der Selbstständigkeit und der
+Verantwortung sowie die Stellung als Vorgesetzter massgebend.
 3 Bei Eintritt in den Staatsdienst ist eine tiefere Einreihung als das Grundgehalt möglich.
-4 Ueber Zuordnung und Einreihung haben sich die Direktionen und die
+4 Über Zuordnung und Einreihung haben sich die Departemente und die
 Gerichte mit dem Personaldienst abzusprechen.
 
 Art. 6
 Erfahrungszulagen
 1
+
 Beim Diensteintritt erhalten die Staatsbediensteten in der Regel das Grundgehalt der Besoldungsklasse, in welcher die Funktion gemäss Artikel 3 eingereiht ist. Waren Staatsbedienstete vor der Wahl längere Zeit in privater
 oder öffentlicher Stellung tätig, kann die Dienstzeit ganz oder teilweise
 angerechnet werden.
 2 Die Staatsbediensteten erhalten auf Beginn eines Kalenderjahres nach
 jedem Dienstjahr eine Zulage von 2 Prozent des Grundgehaltes bis höchstens 24 Prozent nach zwölf Dienstjahren (erstes Maximum). Bei Diensteintritt in der ersten Jahreshälfte ist das angebrochene Jahr anzurechnen.
-
 Art. 7
 Leistungszulagen
-1 Der Regierungsrat oder die Verwaltungskommission der Gerichte kann
+1 Der
+
+Regierungsrat oder die Verwaltungskommission der Gerichte kann
 Staatsbedienstete um vier Leistungsstufen von je 2 Prozent bis höchstens
 8 Prozent des Grundgehaltes höher einreihen (zweites Maximum).
 2 Ferner können Staatsbedienstete bis zu fünf, für die Funktionen der Grundlohnklasse 33 bis zu vier Besoldungsklassen (Leistungsklassen) höher eingereiht werden. Ausserdem können in Abweichung von Artikel 6 Absatz 2 bis
 zum Erreichen des ersten Maximums zusätzliche Erfahrungszulagen gewährt
 werden.
-
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 5
 
@@ -518,38 +517,37 @@ Gerichte ab Besoldungsklasse 25 ausnahmsweise eine Zulage bis höchstens
 Art. 8
 Tiefereinreihung
 1 Der Regierungsrat oder die Verwaltungskommission der Gerichte kann bei
-
 Vorliegen besonderer Umstände, insbesondere bei ungenügender Leistung,
 eine tiefere Besoldung beschliessen.
 2
 Eine tiefere Einreihung aus disziplinarischen Gründen bleibt vorbehalten.
-Art. 9
+
+Art. 9 *
 Sozialzulagen
 1 Die Staatsbediensteten haben Anspruch auf eine Familienzulage von 840
-
-Franken pro Jahr, sofern sie verheiratet sind und der Verdienst des im Dienste
-des Kantons stehenden Ehegatten mehr als 50 Prozent des Einkommens beider Ehegatten beträgt. Ledige, Verwitwete oder Geschiedene sind ebenfalls
-anspruchsberechtigt, sofern sie eine Unterhalts- oder eine regelmässige
-Unterstützungspflicht von mindestens 16 Prozent des Gehaltes erfüllen. Bei
-Teilzeitbeschäftigung wird die Zulage anteilmässig berechnet.
+Franken pro Jahr, sofern sie gleichzeitig Bezüger von Kinderzulagen sind.
+Bei Teilzeitbeschäftigten wird die Zulage anteilsmässig berechnet.
 2
 Für die Kinderzulage finden die Vorschriften des Gesetzes über Kinderzulagen für Arbeitnehmer1) Anwendung.
+
 Art. 10 *
 Teuerungszulagen
-1
+1 Als Grundlage der Besoldungen gilt ein Indexstand von 100 Punkten (Basis
 
-Als Grundlage der Besoldungen gilt ein Indexstand von 100 Punkten (Basis
 Mai 1993).
 2 Der Landrat setzt die Teuerungszulagen aufgrund des Indexanstiegs bei
 den Lebenskosten, des wirtschaftlichen Umfeldes sowie der finanziellen
 Lage des Kantons fest. Die Zulagen werden auf Grundgehalt, Erfahrungsund Leistungszulagen ausgerichtet.
 Art. 11
 Treueprämien
-1 Bei guter, pflichtgetreuer Erfüllung des 10. und danach aller weiteren fünf
-
+1
+Bei guter, pflichtgetreuer Erfüllung des 10. und danach aller weiteren fünf
 Dienstjahre erhalten die Staatsbediensteten eine Treueprämie. Diese beträgt
 für das 10. und 15. Dienstjahr ein halbes, ab dem 20. Dienstjahr ein volles
 Monatsgehalt.
+2
+Als Bemessungsgrundlage gilt die Monatsbesoldung (ohne Sozialzulagen)
+bei Vollendung des betreffenden Dienstjahres.
 1)
 
 6
@@ -560,29 +558,30 @@ Besoldungsverordnung
 
 II C/2/1
 
-2 Als Bemessungsgrundlage gilt die Monatsbesoldung (ohne Sozialzulagen)
-
-bei Vollendung des betreffenden Dienstjahres.
 3
+
 Anstelle des Barbetrages kann den Staatsbediensteten, sofern es die
 dienstlichen Verhältnisse zulassen, bezahlter Urlaub gewährt werden. Der
 Regierungsrat erlässt entsprechende Richtlinien.
 Art. 12
 Besoldungsnachgenuss im Falle des vorzeitigen Ablebens; Rente
-1 Hinterlassen Staatsbedienstete Familienangehörige, für die sie im Zeitpunkt
 
+1
+
+Hinterlassen Staatsbedienstete Familienangehörige, für die sie im Zeitpunkt
 des Ablebens zu sorgen hatten, so haben sie Anspruch auf einen
 Besoldungsnachgenuss, der dem zuletzt bezogenen Gehalt entspricht. Der
 Besoldungsnachgenuss wird bei weniger als 15 Dienstjahren für ein Vierteljahr, von 15 Dienstjahren an für ein halbes Jahr ausgerichtet.
-2 Der Anspruch auf Rente beginnt mit dem Tag, von dem an der Besoldungsnachgenuss aufhört; allfällige Leistungen der Sozialversicherungen werden
+2
+Der Anspruch auf Rente beginnt mit dem Tag, von dem an der Besoldungsnachgenuss aufhört; allfällige Leistungen der Sozialversicherungen werden
 vom Besoldungsnachgenuss in Abzug gebracht.
 Art. 13 *
 Schaffung und Einreihung neuer Stellen
 1
-
 Neugeschaffene Stellen sind durch den Regierungsrat bzw. die Verwaltungskommission der Gerichte in eine der 33 Besoldungsklassen einzureihen. Artikel 5 ist sinngemäss anzuwenden.
 2
 Die Schaffung neuer Stellen bedarf der Zustimmung des Landrates. Sämtliche neu geschaffenen Stellen sind alljährlich im Amtsbericht aufzuführen.
+
 Art. 14
 Besitzstand
 Bei der Einführung dieser Verordnung ist der Besitzstand betragsmässig zu
@@ -590,17 +589,18 @@ wahren; eine allfällige Abrundung bis zu 2 Promille des Bruttogehaltes (ohne
 Sozialzulagen) gilt als Wahrung des Besitzstandes. Vorbehalten bleibt eine
 tiefere Einreihung nach Artikel 8.
 Art. 15
-Uebergangsregelung
+Übergangsregelung
 1
 
 Soweit die Bestimmungen dieser Verordnung das Spitalpersonal betreffen,
 gelten sie bis zum Inkrafttreten der durch die Spitalleitung zu erlassenden
 Besoldungsordnung gemäss Artikel 15 Absatz 1 der Verordnung über die
 Organisation des Kantonsspitals1).
-
+2
+Jene Staatsbedienstete, die zwischen dem 1. Oktober 1996 und 30. September 2001 ihr 15-Jahr-Dienstjubiläum feiern, erhalten als Treueprämie weiterhin einen vollen Monatslohn.
 1) GS VIII A/211/1
 
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 7
 
@@ -608,10 +608,8 @@ II C/2/1
 
 Besoldungsverordnung
 
-2 Jene Staatsbedienstete, die zwischen dem 1. Oktober 1996 und 30. Septem-
-
-ber 2001 ihr 15-Jahr-Dienstjubiläum feiern, erhalten als Treueprämie weiterhin einen vollen Monatslohn.
 3 Die Treueprämien für 25 und 40 Dienstjahre sind in den kommenden vier
+
 Jahren anteilsmässig so zu kürzen, dass ab dem 1. Oktober 2000 noch ein
 voller Monatslohn bezogen werden kann.
 Art. 16
@@ -620,11 +618,15 @@ Die Verordnung vom 29. Juni 1994 über die Besoldungen der Staatsbediensteten wi
 Art. 17
 Inkrafttreten
 Diese Verordnung tritt am 1. Oktober 1996 in Kraft.
-Aenderungen der Verordnung:
+Änderungen der Verordnung:
 LR 19. Dez. 2001 (SBE 8. Bd. Heft 3 S. 171)
 Art. 3 Besoldungsklassen 13, 15 und 17 (Pflegebereich) in Kraft ab
 1. Januar 2002
 LR 25. Juni 2003 (SBE 8. Bd. Heft 8 S. 480)
 Titel, Art. 1 Abs. 1, 4 Abs. 1, 10 Abs. 2, 13 Abs. 2 in Kraft ab sofort
+LR 8. Dez. 2004 (SBE 9. Bd. Heft 3 S. 180)
+Art. 9 Abs. 1 in Kraft ab 1. Januar 2005
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 5 Abs. 4 in Kraft ab LG 2006
 
 8
