@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/36708/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36709/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7309"
 format: "pdf"
 ---
@@ -14,45 +14,50 @@ Kanton Glarus
 
 VIII E/21/3
 
-Gesetz über die öffentliche Sozialhilfe
+Gesetz über die öffentliche Sozialhilfe1)
 (Sozialhilfegesetz)
 (Vom 7. Mai 1995)
 
 Die Landsgemeinde,
-gestützt auf Artikel 29 der Kantonsverfassung1),
+gestützt auf Artikel 29 der Kantonsverfassung2),
 beschliesst:
 
 I. Allgemeine Bestimmungen
 Art. 1
 Gegenstand
-1 Das Gesetz regelt die öffentliche Sozialhilfe zugunsten von Personen und
-
+1
+Das Gesetz regelt die öffentliche Sozialhilfe zugunsten von Personen und
 Personengruppen aller Altersstufen, die sich im Kantonsgebiet aufhalten
 oder für die der Kanton oder die Gemeinden aufgrund anderer Erlasse
 zuständig sind.
-2 Es regelt spezielle Hilfsangebote für besondere Bevölkerungsgruppen, insbesondere für Jugendliche, Betagte, Behinderte, Suchtgefährdete und
+2
+Es regelt spezielle Hilfsangebote für besondere Bevölkerungsgruppen, insbesondere für Jugendliche, Betagte, Behinderte, Suchtgefährdete und
 Suchtkranke.
 3 Es regelt die Aufsicht über Heime und heimähnliche Einrichtungen innerhalb des Kantons, soweit sie nicht durch Gesetz anderen Instanzen vorbehalten ist.
+
 Art. 2
 Aufgabe; Grundsatz der Subsidiarität; Koordination
 1 Die öffentliche Sozialhilfe hat zur Aufgabe, materiellen und persönlichen
 Notlagen von Menschen vorzubeugen, sie zu verhindern, zu lindern oder zu
 beheben.
-2 Oeffentliche Sozialhilfe ist einer hilfesuchenden Person in einer drohenden
+2
+Öffentliche Sozialhilfe ist einer hilfesuchenden Person in einer drohenden
 oder eingetretenen Notlage zu gewähren, wenn keine Möglichkeit besteht,
 andere wirksame öffentliche oder private Hilfe zu leisten.
 3 Die Instanzen der öffentlichen Sozialhilfe arbeiten dabei mit anderen
 öffentlichen und privaten Institutionen zusammen. Der Kanton fördert das
 Zusammenwirken von öffentlicher und privater Hilfe.
-4 Der Kanton koordiniert im weiteren die Angebote des Sozial- und des
+4
+Der Kanton koordiniert im Weiteren die Angebote des Sozial- und des
 Gesundheitswesens, insbesondere bei den ambulanten Dienstleistungen
 und in der Prävention.
-
 1)
+2)
 
+Gesetz steht vor Erneuerung; nicht alle Bezeichnungen an RVOG anpassbar
 GS I A/1/1
 
-1. 7.1995 – 20
+7. 5. 2006 – 30/31
 
 1
 
@@ -66,20 +71,22 @@ Art und Umfang der Hilfe
 
 zelfalls. Es besteht ein Rechtsanspruch auf die Gewährung der notwendigen
 Hilfe.
-2 Die Sozialhilfe ist nur so lange zu gewähren, bis die Hilfesuchenden wirtschaftlich und sozial wieder selbständig sind.
+2 Die Sozialhilfe ist nur so lange zu gewähren, bis die Hilfesuchenden wirtschaftlich und sozial wieder selbstständig sind.
 3 Sie umfasst die Sicherung einer menschenwürdigen Existenz der Hilfesuchenden, unabhängig von den Ursachen der Notlage, von Alter, Geschlecht,
 Religion oder Staatsangehörigkeit.
 Art. 4
 Grundsätze der Hilfeleistung
-1 Die persönliche Integrität und die Menschenwürde der Hilfesuchenden
+1 Die
+
+persönliche Integrität und die Menschenwürde der Hilfesuchenden
 sind zu achten.
 2 Die Sozialhilfeinstanzen haben dafür zu sorgen, dass die Hilfe rechtzeitig
 und angemessen gewährt wird.
 3 Sie fördern die Selbsthilfe und Eigenständigkeit der Hilfesuchenden.
-4 Sie haben private und andere öffentliche Hilfe zu vermitteln.
+4
+Sie haben private und andere öffentliche Hilfe zu vermitteln.
 5
 Die Ursachen der Notlage sind abzuklären und nach Möglichkeit zu beseitigen oder zu vermindern.
-
 Art. 5
 Amtsgeheimnis; Auskunftsrecht
 1
@@ -89,17 +96,20 @@ zur Verschwiegenheit über amtliche Angelegenheiten verpflichtet, die ihrer
 Natur nach oder gemäss besonderer Vorschrift geheimzuhalten sind.
 2 Keine Schweigepflicht im Einzelfall besteht zwischen Sozialhilfebehörden
 von Gemeinden, Kanton und Bund im Rahmen des gegenseitigen
-Geschäftsverkehrs. Im weiteren bleiben die Vorschriften über Amts- und
+Geschäftsverkehrs. Im Weiteren bleiben die Vorschriften über Amts- und
 Rechtshilfe sowie über Auskünfte von Behörden gemäss den Artikeln 24, 25
 und 50 Verwaltungsrechtspflegegesetz1) vorbehalten. In jedem Fall dürfen
-aber nur jene Daten und Tatbestände weitergegeben werden, deren Kenntnis für die Aufgabenerfüllung der anderen Amtsstelle oder Behörde erforderlich ist.
-3
-Die Fürsorgedirektion ist in den übrigen Fällen befugt, gegenüber in- und
-ausländischen Gerichts- und Verwaltungsbehörden Auskünfte aus den
-Sozialhilfeakten zu erteilen oder das Kantonale Sozialamt dazu zu ermächtigen, soweit ein überwiegendes öffentliches Interesse besteht.
-1) GS III G/1
+aber nur jene Daten und Tatbestände weitergegeben werden, deren Kenntnis für die Aufgabenerfüllung der anderen Verwaltungsstelle oder Behörde
+erforderlich ist.
+3 Das Departement für Volkswirtschaft und Inneres (Departement) ist in den
+übrigen Fällen befugt, gegenüber in- und ausländischen Gerichts- und Verwaltungsbehörden Auskünfte aus den Sozialhilfeakten zu erteilen oder das
+Kantonale Sozialamt dazu zu ermächtigen, soweit ein überwiegendes
+öffentliches Interesse besteht.
+1)
 
 2
+
+GS III G/1
 
 Sozialhilfegesetz
 
@@ -144,7 +154,7 @@ Die Organisation der Fürsorgegemeinden richtet sich nach den Bestimmungen des G
 
 GS II E/2
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 3
 
@@ -173,28 +183,28 @@ zugewiesenen Asylsuchenden und Flüchtlingen;
 h. die Anordnung der erforderlichen Abklärungen durch Sachverständige in
 Absprache mit dem Kantonalen Sozialdienst;
 i. die Gewährung von Beiträgen an wohltätige Institutionen, welche die Aufgaben der Fürsorgegemeinden unterstützen und erleichtern;
-k. die Uebernahme der Kosten von auswärtigen Gemeindebürgern oder
+k. die Übernahme der Kosten von auswärtigen Gemeindebürgern oder
 Einwohnern gemäss den Bestimmungen des Bundesgesetzes über die
 Zuständigkeit für die Unterstützung Bedürftiger;
-l. die Uebernahme der von den Vormundschaftsbehörden zu Lasten der
+l. die Übernahme der von den Vormundschaftsbehörden zu Lasten der
 Fürsorgegemeinden angeordneten Kosten für Kindesschutzmassnahmen;
 m. der Vollzug aller den Fürsorgegemeinden übertragenen Aufgaben, sofern
 nicht ausdrücklich eine andere Instanz mit diesen Aufgaben betraut wird.
-3 Die Sozialbehörde kann einzelne Obliegenheiten mit Bewilligung der Fürsorgedirektion dem Kantonalen Sozialdienst übertragen.
+3 Die Sozialbehörde kann einzelne Obliegenheiten mit Bewilligung des Departements dem Kantonalen Sozialdienst übertragen.
 2
 
 B. Kanton
 Art. 11*
-Fürsorgedirektion
+Departement für Volkswirtschaft und Inneres
 1
 
-Die Fürsorgedirektion führt die Aufsicht über das Sozialwesen. Sie koordiniert die Angebote des Gesundheits- und des Sozialwesens.
+Das Departement führt die Aufsicht über das Sozialwesen. Es koordiniert
+die Angebote des Gesundheits- und des Sozialwesens.
 2
-Sie ist für die Aufsicht über Heime und heimähnliche Einrichtungen zuständig, insbesondere für die Erteilung und den Entzug von Bewilligungen.
+Es ist für die Aufsicht über Heime und heimähnliche Einrichtungen zuständig, insbesondere für die Erteilung und den Entzug von Bewilligungen.
 3
-Die Fürsorgedirektion entscheidet über Beschwerden gegen Entscheide
-der Sozialbehörden der Gemeinden, des Kantonalen Sozialamtes und des
-Kantonalen Sozialdienstes.
+Es entscheidet über Beschwerden gegen Entscheide der Sozialbehörden
+der Gemeinden, des Kantonalen Sozialamtes und des Kantonalen Sozialdienstes.
 ** Aufgehoben LG 6. Mai 2001 per 1. Juli 2001
 
 4
@@ -203,7 +213,7 @@ Sozialhilfegesetz
 
 VIII E/21/3
 
-4 Sie vollzieht alle dem Kanton in der öffentlichen Sozialhilfe übertragenen
+4 Es vollzieht alle dem Kanton in der öffentlichen Sozialhilfe übertragenen
 
 Aufgaben, sofern nicht ausdrücklich eine andere Instanz damit betraut wird.
 Art. 12
@@ -242,18 +252,17 @@ b. Mithilfe beim Vollzug von Beschlüssen der Sozialbehörden;
 c. Leistung von persönlicher Hilfe;
 d. Abklärung, Beratung und Führung von Betreuungsmandaten der Zivilund Strafrechtspflege (Vormundschaftswesen, Straf- und Massnahmenvollzug bei Kindern und Jugendlichen, Schutzaufsicht);
 e. Führung einer kantonalen Alimenteninkassostelle;
-f. Oeffentlichkeitsarbeit und Information über das Dienstleistungsangebot.
+f. Öffentlichkeitsarbeit und Information über das Dienstleistungsangebot.
 3 Der Regierungsrat regelt den detaillierten Leistungsauftrag des kantonalen
 Sozialdienstes. Er kann ihm weitere Aufgaben übertragen.
 4
 Die Gemeinden haben den Kanton für seine Dienstleistungen mit 50 Prozent der Kosten zu entschädigen. Der Regierungsrat regelt die Einzelheiten.
 Art. 14
 Besondere Sozialdienste
-1 Der Regierungsrat kann weitere Tätigkeitsbereiche der Sozialhilfe beste-
-
-henden Aemtern oder Institutionen des Kantons übertragen. Er kann mittels
+1 Der Regierungsrat kann weitere Tätigkeitsbereiche der Sozialhilfe bestehenden Ämtern oder Institutionen des Kantons übertragen. Er kann mittels
 Vereinbarung diese Aufgaben auch Institutionen anderer Kantone übertragen.
-2. 5. 2004 – 28
+
+7. 5. 2006 – 30/31
 
 5
 
@@ -296,7 +305,7 @@ Die vorbeugende Hilfe dient zur Abwendung sozialer Notlagen sowie zur
 Bekämpfung der Ursachen derselben.
 2
 Die vorbeugende Hilfe erfolgt durch Information, Beratung oder Schulung,
-durch allgemeine Oeffentlichkeitsarbeit sowie durch Beiträge.
+durch allgemeine Öffentlichkeitsarbeit sowie durch Beiträge.
 3 Der Kanton koordiniert die vorbeugende Hilfe der öffentlichen und privaten
 Organisationen.
 
@@ -312,11 +321,13 @@ VIII E/21/3
 B. Persönliche Hilfe
 Art. 19
 Grundsatz
-1 Wer sich in einer Notlage befindet, kann bei der örtlichen Sozialbehörde
+1
+Wer sich in einer Notlage befindet, kann bei der örtlichen Sozialbehörde
 oder beim Kantonalen Sozialdienst um persönliche Hilfe nachsuchen.
 2 Der Kantonale Sozialdienst und die Sozialbehörde der Gemeinde gewähren die persönliche Hilfe selbst oder vermitteln die Dienstleistungen anderer
 öffentlicher oder privater Institutionen.
-3 Die persönliche Hilfe ist durch geeignetes Personal zu erbringen. Sie ist in
+3
+Die persönliche Hilfe ist durch geeignetes Personal zu erbringen. Sie ist in
 der Regel an kein bestimmtes Verfahren gebunden und kostenlos, sofern
 keine speziellen Behandlungen und Abklärungen durch Dritte notwendig
 sind.
@@ -352,7 +363,7 @@ Wer für den Lebensunterhalt für sich und für seine Angehörigen mit gleichem 
 2
 Sie ist individuell nach den Bedürfnissen des Einzelfalls zu bemessen.
 
-2. 5. 2004 – 28
+7. 5. 2006 – 30/31
 
 7
 
@@ -362,34 +373,34 @@ Sozialhilfegesetz
 
 Art. 23
 Umfang
-1 Die wirtschaftliche Hilfe erstreckt sich auf die Sicherung des sozialen Exi-
-
-stenzminimums von Hilfesuchenden und ihren Angehörigen sowie auf die
+1 Die wirtschaftliche Hilfe erstreckt sich auf die Sicherung des sozialen Existenzminimums von Hilfesuchenden und ihren Angehörigen sowie auf die
 Gewährung von materiellen Leistungen, die dem Ziel wirtschaftlicher und
-persönlicher Selbständigkeit der Betroffenen dienen. Sie kann mit persönlicher Hilfe verbunden werden.
+persönlicher Selbstständigkeit der Betroffenen dienen. Sie kann mit persönlicher Hilfe verbunden werden.
 2 Sie hat die notwendige medizinische Pflege zu Hause, in einem Heim oder
 im Spital zu gewährleisten.
 3
 Für die Bemessung sind in der Regel die Richtlinien der Schweizerischen
-Konferenz für öffentliche Fürsorge massgebend; über Ausnahmen entscheidet die Fürsorgedirektion.
+Konferenz für öffentliche Fürsorge massgebend; über Ausnahmen entscheidet das Departement.
+
 Art. 24
 Inhalt
 Die wirtschaftliche Hilfe umfasst insbesondere:
 a. die Gewährleistung von Obdach, medizinischer Versorgung, Nahrung und
 Bekleidung;
-b. die Abgabe oder die Ueberweisung von Geldbeträgen;
+b. die Abgabe oder die Überweisung von Geldbeträgen;
 c. die Begleichung von Rechnungen;
 d. die Geltendmachung von Forderungen gegenüber Dritten;
 e. das Ausstellen von Kostengutsprachen;
 f. die Gewährung zinsloser Darlehen in Ausnahmefällen.
 Art. 25
 Verpfändung, Pfändung, Abtretung und Verrechnung
-1 Die materielle Hilfe darf weder gepfändet, verpfändet noch abgetreten
+1 Die
+
+materielle Hilfe darf weder gepfändet, verpfändet noch abgetreten
 werden.
 2 Sie darf nicht mit geschuldeten Steuern verrechnet werden.
-
 Art. 26
-Uebergang von Ansprüchen gegenüber Dritten
+Übergang von Ansprüchen gegenüber Dritten
 1
 Bestehen Ansprüche von hilfesuchenden Personen gegenüber Dritten, so
 kann die Gewährung materieller Hilfe davon abhängig gemacht werden,
@@ -449,7 +460,7 @@ deren Realisierung nicht möglich oder zumutbar ist, wird die Gewährung
 von wirtschaftlicher Hilfe von der Unterzeichnung einer Rückerstattungsverpflichtung abhängig gemacht.
 2 Die der Rückerstattungsverpflichtung zugrundeliegende Forderung kann
 pfandrechtlich sichergestellt werden.
-2. 5. 2004 – 28
+7. 5. 2006 – 30/31
 
 9
 
@@ -460,7 +471,6 @@ Sozialhilfegesetz
 Art. 30
 Mitwirkungspflichten
 1 Personen, die um materielle Hilfe nachsuchen, haben den mit dem Vollzug
-
 dieses Gesetzes betrauten Instanzen alle zur Bemessung der Hilfe notwendigen Auskünfte zu erteilen und Einsicht in ihre Unterlagen, insbesondere in
 ihre Steuerakten, zu gewähren.
 2 Aenderungen der wirtschaftlichen oder sich auf die materielle Hilfeleistung
@@ -468,6 +478,7 @@ auswirkenden persönlichen Verhältnisse sind der unterstützenden Stelle
 unverzüglich mitzuteilen.
 3
 Hilfesuchenden, die ihre Mitwirkungspflichten verletzen, kann nach erfolgloser Mahnung die wirtschaftliche Hilfe gekürzt oder verweigert werden.
+
 Art. 31
 Verwandtenunterstützungspflicht
 1 Die Unterstützungspflicht von Verwandten unterstützter Personen richtet
@@ -478,7 +489,9 @@ sich nach den Bestimmungen des ZGB.
 Gericht ein.
 Art. 32
 Rückerstattung
-1 Wer unter unrichtigen oder unvollständigen Angaben materielle Hilfe
+1 Wer
+
+unter unrichtigen oder unvollständigen Angaben materielle Hilfe
 erwirkt hat, ist zu deren Rückerstattung verpflichtet.
 2
 Rechtmässig bezogene wirtschaftliche Hilfe ist zurückzuerstatten, wenn
@@ -491,7 +504,6 @@ oder bis zum Abschluss einer ordentlichen Erstausbildung bezogen hat,
 unterliegt keiner Rückerstattungspflicht.
 4 Stirbt eine unterstützte Person, entsteht ein Anspruch auf Rückerstattung
 gegenüber dem Nachlass. Dieser Anspruch geht bis zur Höhe des erhaltenen Erbteils auf die Erben über.
-
 Art. 33
 Geltendmachung des Anspruchs, Verjährung
 1 Rückerstattungen sind durch die Sozialbehörde mittels anfechtbarer Verfügung geltend zu machen.
@@ -540,7 +552,7 @@ kann vorsehen, dass die Inkassohilfe durch die Sozialbehörde wahrgenommen wird.
 2 Die Sozialbehörde am Wohnsitz des unterhaltsberechtigten Kindes oder
 die kantonale Alimenteninkassostelle richten auf begründetes Gesuch der
 
-2. 5. 2004 – 28
+7. 5. 2006 – 30/31
 
 11
 
@@ -556,9 +568,9 @@ Gebührenerhebung.
 Art. 37
 Ausserschulische Jugendarbeit, ergänzende Jugend- und Familienhilfe
 1 Der Kanton kann die ausserschulische Jugendarbeit sowie die ergänzende
+
 Jugend- und Familienhilfe gemeinnütziger, privater oder öffentlicher Organisationen unterstützen.
 2 Eine Beitragsgewährung setzt voraus, dass die betreffenden Organisationen angemessene Eigenleistungen erbringen und nicht wesentliche anderweitige Unterstützungen erhalten.
-
 B. Betagten- und Behindertenhilfe
 Art. 38
 Aufgaben der Gemeinden
@@ -612,8 +624,7 @@ soweit sie von den Suchterkrankten nicht selber getragen werden können.
 Art. 41
 Aufgaben des Kantons
 1 Der Kanton koordiniert die Tätigkeiten der Suchthilfe zwischen den
-Gemeinden und den mit Suchtfragen befassten Behörden und Amtsstellen
-des Kantons. Er arbeitet dabei mit anderen Kantonen zusammen.
+Gemeinden und den mit Suchtfragen befassten Behörden und Verwaltungsstellen des Kantons. Er arbeitet dabei mit anderen Kantonen zusammen.
 2 Der Kanton betreibt Beratungs- und Betreuungseinrichtungen für Suchterkrankte oder Suchtgefährdete. Er kann diese Aufgaben gemeinnützigen
 Institutionen übertragen.
 3 Der Kanton kann öffentlichen oder privaten gemeinnützigen Institutionen
@@ -626,7 +637,7 @@ verbunden werden.
 
 GS VIII E/23/2
 
-2. 5. 2004 – 28
+7. 5. 2006 – 30/31
 
 13
 
@@ -637,7 +648,6 @@ Sozialhilfegesetz
 V. Aus- und Weiterbildung
 Art. 42
 1
-
 Der Regierungsrat fördert die Aus- und Weiterbildung der im Bereich der
 Sozialhilfe Tätigen. Er kann dafür Beiträge gewähren.
 2
@@ -647,34 +657,34 @@ Vereinbarungen über Aufnahme und Kostenbeteiligung von Glarner Schülerinnen un
 VI. Heimaufsicht
 Art. 43
 Grundsatz
-1
-Der Kanton ist für die Aufsicht über Alters- und Pflegeheime, über anerkannte Behinderteneinrichtungen, über Heime für Kinder und Jugendliche
+1 Der Kanton ist für die Aufsicht über Alters- und Pflegeheime, über anerkannte Behinderteneinrichtungen, über Heime für Kinder und Jugendliche
 und weitere stationäre Einrichtungen für Erwachsene zuständig.
 2
-Die Aufsicht über Kinder- und Jugendheime richtet sich nach der Verordnung über die Aufnahme von Pflegekindern und nach dem Schulgesetz1).
+Die Aufsicht über Kinder- und Jugendheime richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur
+Adoption, der kantonalen Gesundheitsgesetzgebung und Artikel 45.
 
 Art. 44
 Betriebsbewilligung
-1 Der Betrieb eines Heimes oder einer Einrichtung, die mehr als drei Kinder,
-Jugendliche oder Erwachsene ganztägig betreut, bedarf einer Bewilligung.
-2 Der Regierungsrat regelt das Bewilligungsverfahren.
-3 Die Fürsorgedirektion erteilt und entzieht Betriebsbewilligungen und übt
-die Aufsicht aus, sofern keine andere Stelle dafür zuständig ist.
-4 Die Erteilung der Bewilligung kann mit Auflagen und Weisungen verbunden
-werden.
-
-Art. 45
-Kontrollen
 1
 
-Die der Heimaufsicht unterstellten Heime und Einrichtungen können durch
-die von der Fürsorgedirektion bezeichneten Stellen einer Inspektion unterzogen werden.
-2
-Bei groben Missständen ist die Fürsorgedirektion nach vorgängiger erfolgloser Mahnung und Fristansetzung befugt, gegenüber der Trägerschaft des
-Heimes oder der Einrichtung Weisungen zu erteilen oder die Betriebsschliessung anzuordnen. In schwerwiegenden Fällen kann eine sofortige
-Betriebsschliessung angeordnet werden.
-1) GS IV B/1/3
+Der Betrieb eines Heimes oder einer Einrichtung, die mehr als drei Kinder,
+Jugendliche oder Erwachsene ganztägig betreut, bedarf einer Bewilligung.
+2 Der Regierungsrat regelt das Bewilligungsverfahren.
+3 Das Departement erteilt und entzieht Betriebsbewilligungen und übt die
+Aufsicht aus, sofern keine andere Stelle dafür zuständig ist.
+4
+Die Erteilung der Bewilligung kann mit Auflagen und Weisungen verbunden
+werden.
+Art. 45
+Kontrollen
+1 Die der Heimaufsicht unterstellten Heime und Einrichtungen können durch
 
+die vom Departement bezeichneten Stellen einer Inspektion unterzogen
+werden.
+2
+Bei groben Missständen ist das Departement nach vorgängiger erfolgloser
+Mahnung und Fristansetzung befugt, gegenüber der Trägerschaft des Heimes oder der Einrichtung Weisungen zu erteilen oder die Betriebsschliessung anzuordnen. In schwerwiegenden Fällen kann eine sofortige
+Betriebsschliessung angeordnet werden.
 14
 
 Sozialhilfegesetz
@@ -723,7 +733,7 @@ GS VI A/1/3; VI A/1/3/1
 
 2) GS VI C/1/1
 
-2. 5. 2004 – 28
+7. 5. 2006 – 30/31
 
 15
 
@@ -736,13 +746,12 @@ Art. 50
 Beiträge für die Unterbringung in stationären Einrichtungen
 1
 
-Die Fürsorgedirektion kann Beiträge an inner- und ausserkantonale stationäre Einrichtungen ausrichten, sofern die Unterbringung durch Fachleute
-abgeklärt ist, die Betroffenen, ihre Angehörigen oder die Versorger für einen
-angemessenen Teil der Kosten selber aufkommen und die Restkosten nicht
+Das Departement kann Beiträge an inner- und ausserkantonale stationäre
+Einrichtungen ausrichten, sofern die Unterbringung durch Fachleute abgeklärt ist, die Betroffenen, ihre Angehörigen oder die Versorger für einen angemessenen Teil der Kosten selber aufkommen und die Restkosten nicht
 anderweitig gedeckt werden können.
 2
-Im Weiteren kann die Fürsorgedirektion an die Kosten von besonders
-aufwendigen inner- und ausserkantonalen Plazierungen in stationären Einrichtungen den Fürsorgegemeinden Beiträge gewähren.
+Im Weiteren kann es an die Kosten von besonders aufwändigen inner- und
+ausserkantonalen Platzierungen in stationären Einrichtungen den Fürsorgegemeinden Beiträge gewähren.
 3 Die Beiträge werden dem Defizitausgleichsfonds für Fürsorgegemeinden
 belastet.
 4 Die Einzelheiten, insbesondere die Höhe der Beiträge, Eltern- und Versorgerbeiträge, Kostengutsprachen und Verfahren, regelt der Regierungsrat.
@@ -773,39 +782,36 @@ VIII E/21/3
 
 fachen Fällen kann die Sozialbehörde ohne Abklärung durch den Kantonalen Sozialdienst direkt entscheiden. In Fällen zeitlicher Dringlichkeit ist in
 jedem Fall der Notbedarf bis zum Abschluss des Gesuchsverfahrens sicherzustellen.
-2 Jede kantonale oder kommunale Behörde oder Amtsstelle ist verpflichtet,
-hilfesuchende Personen auf die Möglichkeiten eines Unterstützungsgesuches hinzuweisen.
+2 Jede kantonale oder kommunale Behörde oder Verwaltungsstelle ist verpflichtet, hilfesuchende Personen auf die Möglichkeiten eines Unterstützungsgesuches hinzuweisen.
 Art. 54 *
 Beschwerde
 1 Gegen Verfügungen der Sozialbehörden, des Kantonalen Sozialamtes und
-
-des Kantonalen Sozialdienstes kann innert 30 Tagen bei der Fürsorgedirektion Verwaltungsbeschwerde erhoben werden.
+des Kantonalen Sozialdienstes kann innert 30 Tagen beim Departement Verwaltungsbeschwerde erhoben werden.
 2
-Gegen erstinstanzliche Verfügungen der Fürsorgedirektion kann innert 30
-Tagen beim Regierungsrat Beschwerde erhoben werden.
+Gegen erstinstanzliche Verfügungen des Departements kann innert 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
 3
-Beschwerdeentscheide der Fürsorgedirektion gemäss Absatz 1 unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes unmittelbar der
-Beschwerde an das Verwaltungsgericht.
+Beschwerdeentscheide des Departements gemäss Absatz 1 unterliegen
+nach Massgabe des Verwaltungsrechtspflegegesetzes unmittelbar der Beschwerde an das Verwaltungsgericht.
 
-IX. Schluss- und Uebergangsbestimmungen
+IX. Schluss- und Übergangsbestimmungen
 Art. 55
 Inkrafttreten
 Dieses Gesetz tritt am 1. Januar 1996 in Kraft.
 Art. 56
 Aufhebung bisherigen Rechts
 1 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle damit im
-
 Widerspruch stehenden Bestimmungen des kantonalen Rechts aufgehoben,
 insbesondere das Gesetz vom 1. Mai 1966 über die öffentliche Fürsorge.
 2 Die folgenden Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch1) werden aufgehoben: Artikel 50 Absatz 3, Artikel 50a und Artikel 53b.
+
 Art. 57
-Aenderung bisherigen Rechts
+Änderung bisherigen Rechts
 In allen Erlassen des Kantons ist die Bezeichnung «Gesetz über die öffentliche Fürsorge» durch «Gesetz über die öffentliche Sozialhilfe» zu ersetzen.
 1)
 
 GS III B/1/1
 
-2. 5. 2004 – 28
+7. 5. 2006 – 30/31
 
 17
 
@@ -819,7 +825,7 @@ Gemeindeeigene Heime, die bisher nicht wirtschaftlich verselbstständigt
 sind, sind innert zweier Jahre an die neuen gesetzlichen Bestimmungen
 anzupassen.
 Art. 59
-Uebergangsrecht
+Übergangsrecht
 1 Das neue Gesetz findet auf alle im Zeitpunkt seines Inkrafttretens hängigen Verfahren Anwendung.
 2 Die Dauer der Fristen, die im Zeitpunkt des Inkrafttretens laufen, richtet
 sich nach bisherigem Recht.
@@ -827,7 +833,7 @@ sich nach bisherigem Recht.
 Eine Betriebsbewilligung gemäss Artikel 44 Absatz 1 wird ohne formelles
 Bewilligungsverfahren allen Heimen erteilt, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes bestehen, unter den Geltungsbereich der Heimaufsicht fallen und noch über keine Bewilligung verfügen.
 
-Aenderungen des Gesetzes:
+Änderungen des Gesetzes:
 LG 7. Mai 2000
 (SBE 7. Bd. Heft 5 S. 160)
 (Art. 36) in Kraft ab sofort
@@ -837,17 +843,20 @@ Art. 10 Abs. 2 Bst. f (+), 11 Abs. 3, 36 Abs. 1 und 3, 54 Abs. 1 in Kraft
 ab 1. Juli 2001
 LG 4. Mai 2003
 (SBE 8. Bd. Heft 8 S. 425)
-Art. 13 Abs. 2 Bst. d in Kraft ab sofort (Aenderung Strafprozessordnung)
+Art. 13 Abs. 2 Bst. d in Kraft ab sofort (Änderung Strafprozessordnung)
 LG 4. Mai 2003
 (SBE 8. Bd. Heft 8 S. 448)
-Art. 48 Abs. 2– 4 in Kraft ab 1. Juli 2003 (Aenderung Gemeindehaushaltgesetz)
+Art. 48 Abs. 2– 4 in Kraft ab 1. Juli 2003 (Änderung Gemeindehaushaltgesetz)
 Bei der gesetzlichen Defizitdeckung werden erstmals die Schulund Fürsorgerechnungen 2004 nach Massgabe des neuen Rechts
 behandelt. Massgebend für die vermögensrechtlichen Verhältnisse
 der Gemeinden ist der Stand am 31. Dezember 2004.
 LG 2. Mai 2004
-(SBE 9. Bd. Heft 1 S. 000)
+(SBE 9. Bd. Heft 2 S. 90)
 Art. 39 Abs. 2, 3 und 4 in Kraft ab 1. Juni 2004; für Gesuche, über die
 zum Zeitpunkt des Inkrafttretens noch nicht entschieden worden
 ist, gelten die neuen Beitragssätze.
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 5 Abs. 2 und 3, 10 Abs. 3, 11, 23 Abs. 3, 43 Abs. 2, 44 Abs. 3, 45, 50
+Abs. 1 und 2, 54 in Kraft ab LG 2006
 
 18
