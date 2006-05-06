@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III D/1"
 title: "Gesetz über die Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/32739/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/32746/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6713"
 format: "pdf"
 ---
@@ -28,34 +28,34 @@ Art. 2 *
 Betreibungsamt, Konkursamt
 1
 
-Betreibungs- und Konkursamt sind zusammengelegt. Es wird von einem
-Amtsvorsteher oder einer Amtsvorsteherin geleitet.
-2 Der Regierungsrat wählt den Amtsvorsteher oder die Amtsvorsteherin, je
-eine Stellvertretung für den Betreibungs- und den Konkursbereich sowie die
-übrigen Angestellten und stellt das erforderliche Kanzleipersonal an.
-3
-Der Amtsvorsteher bzw. die Amtsvorsteherin ist berechtigt, für einzelne
+Betreibungs- und Konkursamt sind zusammengelegt.
+
+2 . . . . . .**
+3 Der Amtsvorsteher bzw. die Amtsvorsteherin ist berechtigt, für einzelne
 Obliegenheiten Private beizuziehen, deren Kosten im erlaubten Rahmen
 zulasten der betreffenden Konkursmasse bzw. Betreibung gehen.
+
 Art. 3 *
 Unvereinbarkeit und Ausstand
 1 Die Personen, welche Funktionen der Aufsichtsbehörde wahrnehmen,
 sowie die Angestellten des Betreibungs- und Konkursamtes dürfen nicht
-Mitglieder der Verwaltungsorgane von Kreditinstituten oder ähnlichen Erwerbsgesellschaften sein.
-2 Befindet sich eine Person des Betreibungs- und Konkursamtes im
+Mitglieder der Verwaltungsorgane von Kreditinstituten oder ähnlichen
+Erwerbsgesellschaften sein.
+2
+Befindet sich eine Person des Betreibungs- und Konkursamtes im
 Ausstand, so weist der Amtsvorsteher oder die Amtsvorsteherin dieses
 Verfahren einer anderen Person zu. Nötigenfalls bestimmt die Aufsichtsbehörde ausserordentliche Betreibungs- oder Konkursbeamte, die auch
 Private sein können (Art. 5).
 3
-Ueber streitige Ausstandsbegehren entscheidet die Aufsichtsbehörde.
+Über streitige Ausstandsbegehren entscheidet die Aufsichtsbehörde.
 
-Art. 4
+Art. 4 *
 Organisation, Unterschriftenregelung
-1
-Das Betreibungs- und Konkursamt bildet einen Teil der kantonalen
-Verwaltung und ist in die Direktion des Innern eingegliedert.
+1 Das Betreibungs- und Konkursamt bildet einen Teil der kantonalen Verwaltung und ist in das vom Regierungsrat bezeichnete Departement eingegliedert.
 
-1. 7. 2002 – 27
+** Aufgehoben LG 7. Mai 2006 per sofort
+
+7. 5. 2006 – 30/31
 
 1
 
@@ -77,25 +77,29 @@ und der behördlichen Aufsicht.
 3 Das ernennende Organ hat in der Regel den Nachweis einer Berufshaftpflichtversicherung mit genügender Deckung zu verlangen.
 4
 Wird der Kanton für Schäden, welche Private oder private Firmen verursacht haben, haftbar gemacht, so kann er nach Massgabe des Staatshaftungsgesetzes1) auf jene Rückgriff nehmen.
-Art. 6
+Art. 6 *
 Rechnungswesen
 1 Die nach Massgabe des Bundesrechtes zu beziehenden Gebühren fallen
-an den Kanton.
-2 Das Betreibungs- und Konkursamt besorgt seine Rechnungsführung selbst.
-3 Die Rechnungsführung ist jährlich durch eine geeignete externe Revisionsstelle zu prüfen, welche von der Aufsichtsbehörde bestimmt wird.
 
+an den Kanton.
+2 und 3 . . . . . .**
 Art. 7
 Depositenanstalt
 Als Depositenanstalt (Art. 24 SchKG) wird die Glarner Kantonalbank
 bezeichnet.
-Art. 8
+Art. 8 *
 Zustellung der Urkunden
-1 Die Urkunden des Betreibungs- und Konkursamtes werden in der Regel
+1
 
+Die Urkunden des Betreibungs- und Konkursamtes werden in der Regel
 durch die Post zugestellt.
-2 Wenn die Zustellung durch die Post scheitert, werden die Urkunden polizeilich zugestellt.
+2 Scheitert die Zustellung durch die Post, werden die Urkunden soweit möglich durch das Betreibungs- und Konkursamt direkt zugestellt. Ist dies nicht
+möglich, so erfolgt die Zustellung durch die Kantonspolizei.
 
-1) GS II F/2
+1)
+
+GS II F/2
+** Aufgehoben LG 2006 per sofort
 
 2
 
@@ -104,19 +108,18 @@ EG SchKG
 III D/1
 
 B. Aufsichtsbehörden und Verfahren
-Art. 9
+Art. 9 *
 Aufsichtsbehörde
-Einzige kantonale Aufsichtsbehörde ist die Direktion des Innern.
+Einzige kantonale Aufsichtsbehörde ist das vom Regierungsrat bezeichnete
+Departement.
 Art. 10
 Verfahren
-1
-Soweit das Bundesrecht und dieses Gesetz keine Regelung enthalten, gilt
+1 Soweit das Bundesrecht und dieses Gesetz keine Regelung enthalten, gilt
 für die Verfahren vor der Aufsichtsbehörde und den Rechtsschutz das Verwaltungsrechtspflegegesetz (VRG)1).
 2
 Gegen die Entscheide der Aufsichtsbehörde über SchKG-Beschwerden
 besteht kein kantonales Rechtsmittel.
-3
-Die von der Aufsichtsbehörde angeordneten Disziplinarmassnahmen unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht.
+3 Die von der Aufsichtsbehörde angeordneten Disziplinarmassnahmen unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht.
 
 C. Weitere Bestimmungen
 Art. 11
@@ -132,19 +135,15 @@ D. Richterliche Zuständigkeiten und gerichtliche Verfahren
 Art. 13 *
 Richterliche Zuständigkeit und gerichtliches Verfahren richten sich nach den
 Bestimmungen der Zivilprozessordnung4).
-
 1)
 
 GS III G/1
 
 2) GS III G/2
-3)
-
-GS III A/5
-
+3) GS III A/5
 4) GS III C/1
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 3
 
@@ -155,7 +154,7 @@ EG SchKG
 Art. 14 – 23 **
 ......
 
-E. Schluss- und Uebergangsbestimmungen
+E. Schluss- und Übergangsbestimmungen
 Art. 24
 Aufhebung bisherigen Rechts
 1 Das kantonale Einführungsgesetz vom 6. Mai 1906 zum Bundesgesetz vom
@@ -163,7 +162,7 @@ Aufhebung bisherigen Rechts
 2 Alle dem vorliegenden Gesetz widersprechenden Bestimmungen, insbesondere diejenigen in der Zivilprozessordnung, sind aufgehoben.
 
 Art. 25
-Uebergangsbestimmung
+Übergangsbestimmung
 Für Beschwerdeverfahren, aufsichts- und disziplinarrechtliche Verfahren
 sowie gerichtliche Verfahren, die vor Inkrafttreten dieses Gesetzes hängig
 geworden sind, gilt für die sachlichen Zuständigkeiten das bisherige
@@ -172,15 +171,19 @@ Art. 26
 Inkrafttreten
 Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde und der
 Genehmigung durch den Bund in Kraft1).
-Aenderungen des Einführungsgesetzes:
+Änderungen des Einführungsgesetzes:
 LG 6. Mai 2001
 (SBE 8. Bd. Heft 1 S. 86)
 Art. 13, Art. 14–23 samt den Titeln I und II (+) in Kraft ab 1. Januar
 2002 (ZPO, GS III C/1, Art. 360 Bst. g)
 LG 5. Mai 2002
 (SBE 8. Bd. Heft 4 S. 255)
-Art. 2 Abs. 2, 3 Abs. 1 in Kraft ab 1. Juli 2002 (Personalgesetz,
+Art. (2 Abs. 2), 3 Abs. 1 in Kraft ab 1. Juli 2002 (Personalgesetz,
 GS II A/6/1, Art. 61 Bst. i)
+LG 7. Mai 2006
+(SBE 9. Bd. Heft 6 S. 000)
+Art. 2 Abs. 1 und 2 (+), 4 Abs. 1, 6 Abs. 2 (+) und 3 (+), 8 Abs. 2, 9 in
+Kraft ab sofort (RVO)
 
 ** Aufgehoben LG 6. Mai 2001 per 1. Januar 2002
 1)
