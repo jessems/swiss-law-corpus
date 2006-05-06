@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III I/3"
 title: "Reglement über die Anwaltsprüfung"
 lang: "de"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/35229/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7082"
 format: "pdf"
 ---
@@ -23,15 +23,14 @@ beschliesst:
 Art. 1
 Anmeldung
 1
-
 Bewerber, welche die Prüfung zur Erlangung des Glarner Anwaltspatentes
-im Sinne von Artikel 66 Absatz 1 und 67 GOG bestehen wollen, haben sich
-bis jeweils 31. Mai bei der Verwaltungskommission der Gerichte des Kantons Glarus (nachfolgend Kommission genannt) anzumelden, welche über
-die Zulassung entscheidet.
+im Sinne der Artikel 66 Absatz 1 und 67 GOG bestehen wollen, haben sich
+bis jeweils 31. Mai bei der Verwaltungskommission der Gerichte des Kantons Glarus (Kommission) anzumelden, welche über die Zulassung entscheidet.
 2
 Verspätete Anmeldungen werden für die Prüfung des folgenden Jahres vorgemerkt.
 3
 Der Anmeldung sind sämtliche Belege über die Erfüllung der Zulassungsvoraussetzungen gemäss Artikel 2 beizulegen.
+
 Art. 2 *
 Voraussetzungen
 1 Zur Anwaltsprüfung werden nur Bewerber zugelassen, welche
@@ -52,7 +51,7 @@ Der Bewerber hat nach Studienabschluss während mindestens eines Jahres eine vol
 
 GS III A/2
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 1
 
@@ -66,7 +65,7 @@ wegen Krankheit, Unfalls, Militärdienstes oder Ferien, abzuziehen.
 2
 Die Kommission kann auch eine in Teilzeit ausgeübte juristische Tätigkeit
 im Sinne von Absatz 1 ganz oder teilweise anrechnen. Ferner kann sie eine
-ausserhalb des Kantons Glarus oder eine auf der Regierungskanzlei, beim
+ausserhalb des Kantons Glarus oder eine auf der Staatskanzlei, beim
 Grundbuchamt, dem Betreibungs- und Konkursamt oder auf dem Verhöramt
 des Kantons Glarus vollamtlich oder teilzeitlich ausgeübte praktische juristische Tätigkeit ganz oder teilweise anrechnen, bei ausserkantonaler Tätigkeit jedoch höchstens bis zur Dauer von vier Monaten.
 3 Vor Aufnahme der Praktikumstätigkeit hat der Bewerber bei der Kommission die Bewilligung einzuholen. Diese wird aufgrund eines Planes des
@@ -122,13 +121,13 @@ Prüfung ausgeschlossen.
 Art. 8
 Zulassung zur mündlichen Prüfung
 1 Jeweils nach Schluss der zweiten schriftlichen Klausur legen die mit der
-
 Durchführung betrauten Mitglieder die Arbeiten mit ihrem Bewertungsantrag
 der Kommission vor.
 2 Bewertet die Kommission beide schriftlichen Arbeiten als ungenügend
 (unter Note 4) oder beträgt die Durchschnittsnote weniger als 3,0, so wird
 der Bewerber zur mündlichen Prüfung nicht zugelassen und die Prüfung gilt
 als nicht bestanden.
+
 Art. 9
 Durchführung der mündlichen Prüfung
 1 Die mündliche Prüfung vor der gesamten Kommission umfasst den Prü-
@@ -137,7 +136,7 @@ fungsstoff gemäss Artikel 5 und dauert höchstens zwei Stunden. Die Bewerber we
 2 Werden ausnahmsweise zwei Bewerber miteinander geprüft, wovon ihnen
 mit der Einladung zur mündlichen Prüfung Kenntnis zu geben ist, so dauert
 die Prüfung höchstens drei Stunden.
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 3
 
@@ -178,12 +177,12 @@ nicht mehr zugelassen. Ein Rückzug ohne hinreichenden Grund nach Prüfungsbegin
 Art. 13
 Prüfungsgebühren
 1 Die Prüfungsgebühr für die ganze Prüfung, einschliesslich Patenterteilung
-
 und Publikation des Entscheides, beträgt 2000 Franken.
 2
 Wer die Prüfung nicht besteht oder sich von der Prüfung zurückzieht, hat
 eine Gebühr von 1200 Franken zu entrichten.
 3 Die Prüfungsgebühr gemäss Absatz 1 ist vor Beginn der schriftlichen Prüfung bei der Gerichtskasse einzuzahlen.
+
 4
 
 Anwaltsprüfung – R
@@ -209,7 +208,7 @@ Artikel 3;
 – die Vorschriften vom 17. November 1983 über die Durchführung der
 Anwaltsprüfung.
 
-Aenderungen des Reglementes:
+Änderungen des Reglementes:
 Verwaltungs(SBE 5. Bd. Heft 2 S. 78)
 kommission
 (Art. 3 Abs. 2) in Kraft ab 1. Januar 1992
@@ -220,11 +219,13 @@ kommission
 Art. 2, 3 Abs. 1 und 2 in Kraft ab 1. Januar 1999
 der Gerichte
 16. Dez. 1998
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 3 Abs. 2 in Kraft ab LG 2006
 
 1)
 
 GS III C/6; nun GS III I/2
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 5
