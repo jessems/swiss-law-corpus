@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/25/3"
 title: "Reglement über den Fonds zur Unterstützung armer Kinder"
 lang: "de"
-version: "1991-11-05"
-source: "https://www.lexfind.ch/tolv/35833/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35835/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7182"
 format: "pdf"
 ---
@@ -16,9 +16,9 @@ armer Kinder
 
 Art. 1
 Grundlage
-Unter der Bezeichnung «Fonds zur Unterstützung armer Kinder» besteht bei
-der Fürsorgedirektion ein Fonds, der auf ein Vermächtnis von Joachim Dürst,
-Niederurnen, zurückgeht.
+Unter der Bezeichnung «Fonds zur Unterstützung armer Kinder» besteht beim
+Departement für Volkswirtschaft und Inneres (Departement) ein Fonds, der
+auf ein Vermächtnis von Joachim Dürst, Niederurnen, zurückgeht.
 Art. 2
 Zweck
 Der Fonds dient der Unterstützung bedürftiger Kinder und Jugendlicher.
@@ -29,19 +29,22 @@ Verfügbare Mittel
 Es kann der gesamte jährliche Zinsertrag verwendet werden.
 Das Kapital darf nicht angegriffen werden.
 3
-Allfällige Zuwendungen sind je nach Bedürfnis zum Kapital oder zu den verfügbaren Mitteln zu schlagen.
+Allfällige Zuwendungen sind je nach Bedürfnis zum Kapital oder zu den
+verfügbaren Mitteln zu schlagen.
 2
 
 Art. 4
 Verfügung und Verwaltung
-1
+1 Das Departement verfügt über die Verwendung der Fondsmittel.
+2
 
-Die Fürsorgedirektion verfügt über die Verwendung der Fondsmittel.
-
-2 Die Verwaltung obliegt der Staatskasse.
+Die Verwaltung obliegt der Staatskasse.
 
 Art. 5
 Inkrafttreten
 Dieses Reglement tritt sofort in Kraft.
+Änderung des Reglements:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 1, 4 Abs. 1 in Kraft ab LG 2006
 
-1. 7.1992 –17
+7. 5. 2006 – 30/31
