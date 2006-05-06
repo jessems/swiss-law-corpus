@@ -3,14 +3,14 @@ jurisdiction: "GL"
 number: "VII B/1/1"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/34465/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/34467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6967"
 format: "pdf"
 ---
 
 Kanton Glarus
-1998
+2002
 
 VII B/1/1
 
@@ -47,7 +47,7 @@ Grundlagen
 Der Regierungsrat bestimmt in den Grundzügen, wie sich das Kantonsgebiet räumlich entwickeln soll und koordiniert die Sachplanungen der einzelnen Abteilungen der kantonalen Verwaltung. Ferner berücksichtigt er die
 Konzepte und Sachpläne des Bundes, die Richtpläne der Nachbarkantone
 sowie regionale Entwicklungskonzepte und Pläne.
-1. 7.1988 – 13
+7. 5. 2006 – 30/31
 
 1
 
@@ -57,9 +57,7 @@ Raumplanungs- und Baugesetz
 
 Art. 5
 Verbindlichkeit und Anpassungen
-1 Der Richtplan ist für die Behörden des Kantons und der Gemeinden ver-
-
-bindlich.
+1 Der Richtplan ist für die Behörden des Kantons und der Gemeinden verbindlich.
 2
 Haben sich die Verhältnisse geändert, stellen sich neue Aufgaben oder ist
 eine gesamthaft bessere Lösung möglich, so wird der Richtplan überprüft
@@ -68,19 +66,19 @@ und entsprechend angepasst.
 wenn notwendig überarbeitet.
 4
 Die Interessen von Gemeinden und Regionen sind angemessen zu berücksichtigen.
+
 Art. 6
 Zuständigkeiten und Verfahren
-1 Die Baudirektion erarbeitet die Entwürfe für den Richtplan sowie für all-
+1
 
-fällige Anpassungen und Ueberarbeitungen in Zusammenarbeit mit den
-Regionalplanungsgruppen und den Gemeinden.
-2 Der Regierungsrat genehmigt diese Entwürfe und eröffnet das Mitwirkungsverfahren, in das die Oeffentlichkeit und weitere Träger raumwirksamer Aufgaben einbezogen sind.
-3
-Nach Abschluss des Mitwirkungsverfahrens überarbeitet die Baudirektion
+Das Departement für Bau und Umwelt (Departement) erarbeitet die Entwürfe für den Richtplan sowie für allfällige Anpassungen und Überarbeitungen in Zusammenarbeit mit den Regionalplanungsgruppen und den Gemeinden.
+2 Der Regierungsrat genehmigt diese Entwürfe und eröffnet das Mitwirkungsverfahren, in das die Öffentlichkeit und weitere Träger raumwirksamer Aufgaben einbezogen sind.
+3 Nach Abschluss des Mitwirkungsverfahrens überarbeitet das Departement
 den Entwurf zuhanden des Regierungsrates. Der Regierungsrat erlässt den
 Richtplan, welcher dem Landrat und anschliessend dem Bundesrat zur
 Genehmigung vorzulegen ist.
-4 Der Landrat kann den Entwurf des Regierungsrates ganz oder teilweise
+4
+Der Landrat kann den Entwurf des Regierungsrates ganz oder teilweise
 annehmen, ablehnen oder an den Regierungsrat zurückweisen.
 
 III. Nutzungsplan der Gemeinde
@@ -105,12 +103,12 @@ VII B/1/1
 Art. 8
 Bauzonen
 1 Bauzonen umfassen Land, das sich für die Ueberbauung eignet und
-
 a. weitgehend überbaut ist oder
 b. voraussichtlich innert 15 Jahren benötigt und erschlossen wird.
 2
 Bauzonen sind insbesondere die Kern-, Wohn-, Gewerbe-, Industrie- und
 Ferienhauszonen sowie Zonen für öffentliche Bauten und Anlagen.
+
 Art. 9
 Landwirtschaftszonen
 Landwirtschaftszonen umfassen Land, das
@@ -127,6 +125,7 @@ nicht bestimmter Nutzung sind die Gebiete dieser Zonen definitiv einer Bauzone o
 Art. 11
 Schutzzonen
 1
+
 Schutzzonen umfassen:
 a. Bäche, Flüsse, Seen und ihre Ufer;
 b. besonders schöne sowie naturkundlich oder kulturgeschichtlich wertvolle Landschaften;
@@ -138,7 +137,6 @@ a. zur Uferlinie, beziehungsweise zum oberen Böschungsrand stehender
 oder fliessender, künstlicher und natürlicher Gewässer innerhalb der Bauzonen 5 m; ausserhalb der Bauzonen bei Seen, Linth und Sernf 30 m und
 ausserhalb der Bauzonen bei den übrigen Gewässern 10 m;
 b. zu Waldrändern 15 m.
-
 1. 7.1988 – 13
 
 3
@@ -201,9 +199,9 @@ Verfahren
 Gemeinderat erarbeitet den Nutzungsplan. Er beachtet dabei die
 Ergebnisse der regionalen Planungen, die kantonale Richtplanung sowie die
 einschlägigen eidgenössischen und kantonalen Vorschriften. Der Gemeinderat sorgt dafür, dass die Bevölkerung bei der Erarbeitung des Nutzungsplanes in geeigneter Weise mitwirken kann.
-2 Die Stimmberechtigten erlassen den Nutzungsplan sowie allfällige Aenderungen und Anpassungen desselben.
-3 Der Nutzungsplan bedarf der Genehmigung durch den Regierungsrat. Die
-Baudirektion führt auf Verlangen des Gemeinderates ein Vorprüfungsverfahren durch.
+2 Die Stimmberechtigten erlassen den Nutzungsplan sowie allfällige Änderungen und Anpassungen desselben.
+3 Der Nutzungsplan bedarf der Genehmigung durch den Regierungsrat. Das
+Departement führt auf Verlangen des Gemeinderates ein Vorprüfungsverfahren durch.
 Art. 17
 Planungszonen
 1 Müssen Nutzungspläne angepasst werden oder liegen noch keine vor, so
@@ -227,7 +225,7 @@ Bauzonen werden durch die Gemeinden erschlossen. Diese können vorsehen, dass di
 Grundeigentümern überwälzt werden. Die Gemeinden erlassen die notwendigen Vorschriften.
 ** Aufgehoben LG 5. Mai 1996 per sofort
 
-1. 7.1996 – 21
+7. 5. 2006 – 30/31
 
 5
 
@@ -309,12 +307,11 @@ Gebäudeabstand
 sich mindestens 3/4 der sichtbaren Höhe des höheren Gebäudes entsprechen, darf aber nicht weniger als 8 m betragen. Eingeschossige Bauten und
 Anlagen mit einer sichtbaren Höhe bis zu 3,30 m fallen bei der Berechnung
 des Gebäudeabstandes ausser Betracht.
-2 Für Wohnbauten mit sechs und mehr Geschossen wird der Gebäudeabstand bzw. der Abstand zur Parzellengrenze durch Baulinien im Ueberbauungsplan festgelegt.
+2 Für Wohnbauten mit sechs und mehr Geschossen wird der Gebäudeabstand bzw. der Abstand zur Parzellengrenze durch Baulinien im Überbauungsplan festgelegt.
 3
 Die Gebäudeabstände werden von den Umfassungswänden an gerechnet.
-4
-Bei Bauten und Anlagen im bestehenden Dorfgebiet und im Rahmen von
-Ueberbauungsplänen kann der Gemeinderat Ausnahmen von diesen Abständen bewilligen, soweit kein öffentliches Interesse dagegen steht.
+4 Bei Bauten und Anlagen im bestehenden Dorfgebiet und im Rahmen von
+Überbauungsplänen kann der Gemeinderat Ausnahmen von diesen Abständen bewilligen, soweit kein öffentliches Interesse dagegen steht.
 Art. 28
 Baulinien
 Die Gemeinden können vorschreiben, dass Bauten und Anlagen an die Baulinie zu stellen sind.
@@ -332,8 +329,7 @@ Geschosszahl von Wohnbauten
 steht indessen das Recht zu, in ihren Vorschriften auch Wohngebäude mit
 mehr als drei Vollgeschossen zuzulassen.
 2 Beim Bau von Wohngebäuden mit mehr als sechs Vollgeschossen ist der
-Erlass eines Ueberbauungsplanes mit entsprechenden Baubestimmungen
-erforderlich. Die Baubestimmungen müssen Vorschriften enthalten, welche
+Erlass eines Überbauungsplanes mit entsprechenden Baubestimmungen erforderlich. Die Baubestimmungen müssen Vorschriften enthalten, welche
 gewährleisten, dass die Nachbarschaft nicht wesentlich durch Schattenwurf
 beeinträchtigt wird und dass insbesonders genügend Frei- und Parkflächen
 sowie Kinderspielplätze angelegt werden.
@@ -345,7 +341,7 @@ Ausführung der Bauten
 Alle Bauten und Anlagen sind nach den anerkannten Regeln der Baukunde
 und mit für den betreffenden Bauzweck geeigneten Materialien auszuführen. Die Konstruktionsteile müssen die für ihre Bestimmungen erforderliche
 Festigkeit aufweisen; von den verwendeten Materialien darf keine gesundheitsschädigende Wirkung ausgehen. Auf die Bedürfnisse von Behinderten
-ist Rücksicht zu nehmen. Oeffentliche Gebäude und Gebäude mit grossem
+ist Rücksicht zu nehmen. Öffentliche Gebäude und Gebäude mit grossem
 Publikumsverkehr sind behindertengerecht zu gestalten.
 2 Bauten und Anlagen haben dem Charakter ihrer baulichen und landschaftlichen Umgebung sowie dem Orts- und Landschaftsbild Rechnung zu tragen.
 3 Der Regierungsrat erlässt Vorschriften über:
@@ -408,7 +404,7 @@ Bauten und Anlagen werden «errichtet», wenn sie von Grund auf neu erstellt
 werden (Neubau) oder wenn sie an die Stelle eines abgebrochenen oder
 zerstörten Werkes treten (Wiederaufbau, Ersatzbau).
 
-1. 7.1996 – 21
+7. 5. 2006 – 30/31
 
 9
 
@@ -418,7 +414,7 @@ Raumplanungs- und Baugesetz
 
 7 Bauten und Anlagen werden «geändert», wenn sie durch An- oder Aufbau-
 
-ten erweitert, wenn sie umgebaut und wenn sie im Aeussern erneuert (Aussenrenovationen, Aenderung der Farbgebung) sowie wenn sie einer neuen
+ten erweitert, wenn sie umgebaut und wenn sie im Äussern erneuert (Aussenrenovationen, Änderung der Farbgebung) sowie wenn sie einer neuen
 Nutzung zugeführt werden (Zweckänderung).
 8
 Baubehörde ist, je nach der internen Zuständigkeitsordnung der betreffenden Gemeinde, der Gemeinderat oder die hiefür bestellte Baukommission.
@@ -432,21 +428,22 @@ b. das Land erschlossen ist.
 Rechts sowie die Vorschriften der Gemeinden bleiben vorbehalten.
 Art. 34
 Abweichungen von Bauzonenvorschriften
-Abweichend von Artikel 33 Absatz 1 Buchstabe a kann mit Zustimmung der
-Baudirektion ausnahmsweise die Errichtung oder Aenderung von Bauten und
-Anlagen innerhalb der Bauzone bewilligt werden, deren Zweck der Nutzungszone nicht entspricht, wenn wichtige Gründe vorliegen und die öffentlichen Interessen gewahrt werden können.
+Abweichend von Artikel 33 Absatz 1 Buchstabe a kann mit Zustimmung des
+Departements ausnahmsweise die Errichtung oder Änderung von Bauten
+und Anlagen innerhalb der Bauzone bewilligt werden, deren Zweck der Nutzungszone nicht entspricht, wenn wichtige Gründe vorliegen und die öffentlichen Interessen gewahrt werden können.
 Art. 35
 Neubauten ausserhalb der Bauzone
-1 Mit Zustimmung der Baudirektion können ausnahmsweise auch Bewilligungen erteilt werden, Bauten und Anlagen ausserhalb der Bauzonen zu
+1 Mit Zustimmung des Departements können ausnahmsweise auch Bewilli-
+
+gungen erteilt werden, Bauten und Anlagen ausserhalb der Bauzonen zu
 errichten oder ihren Zweck zu ändern, wenn der Zweck der Bauten und
 Anlagen einen solchen Standort erfordert und keine überwiegenden Interessen entgegenstehen.
 2 Der Landrat erlässt die erforderlichen Vorschriften1).
-
 Art. 36
-Aenderungen bestehender Bauten ausserhalb der Bauzonen
+Änderungen bestehender Bauten ausserhalb der Bauzonen
 1
 
-Ausserdem können mit Zustimmung der Baudirektion ausnahmsweise
+Ausserdem können mit Zustimmung des Departements ausnahmsweise
 Bewilligungen erteilt werden, bestehende Bauten und Anlagen ausserhalb
 der Bauzone, welche dem Zweck der Nutzungszone nicht entsprechen, zu
 erneuern, teilweise zu ändern oder wieder aufzubauen, wenn dies mit den
@@ -471,15 +468,13 @@ und ob das Baugespann mit den Plänen übereinstimmt.
 2 Stellt die Baubehörde Mängel fest, so verlangt sie vom Gesuchsteller deren
 Behebung innert angemessener Frist mit der Androhung, dass andernfalls
 auf das Baugesuch nicht eingetreten werde.
-3 Das Baugesuch ist im Rahmen der Vorprüfung der Baudirektion zuhanden
-der zuständigen kantonalen Amtsstellen vorzulegen.
+3 Das Baugesuch ist im Rahmen der Vorprüfung dem Departement zuhanden der zuständigen kantonalen Verwaltungsstellen vorzulegen.
 Art. 38
 Publikation im Amtsblatt
-Liegen die Stellungnahmen der zuständigen kantonalen Amtsstellen vor, so
-ist das Baugesuch im Amtsblatt auszuschreiben und von da an während
-14 Tagen in der Gemeindekanzlei zur Einsichtnahme aufzulegen.
+Liegen die Stellungnahmen der zuständigen kantonalen Verwaltungsstellen
+vor, so ist das Baugesuch im Amtsblatt auszuschreiben und von da an während 14 Tagen in der Gemeindekanzlei zur Einsichtnahme aufzulegen.
 Art. 39
-Oeffentlich-rechtliche Einsprachen
+Öffentlich-rechtliche Einsprachen
 1 Wer ein schutzwürdiges Interesse hat, kann binnen 14 Tagen seit der
 Veröffentlichung im Amtsblatt beim Gemeinderat zuhanden der Baubehörde
 schriftlich Einsprache wegen Verletzung öffentlich-rechtlicher Bestimmungen einreichen. Die Einsprache ist zu begründen.
@@ -503,7 +498,7 @@ Art. 41
 Privatrechtliche Klage
 Wer die Verletzung privater Rechte geltend macht, kann binnen 14 Tagen seit
 der Publikation im Amtsblatt Vermittlung am Ort der gelegenen Sache einleiten.
-1. 7.1996 – 21
+7. 5. 2006 – 30/31
 
 11
 
@@ -513,7 +508,7 @@ Raumplanungs- und Baugesetz
 
 Art. 42
 Schadenersatzansprüche
-Ueber Schadenersatzansprüche wegen missbräuchlicher oder mutwilliger
+Über Schadenersatzansprüche wegen missbräuchlicher oder mutwilliger
 Einsprachen und Klagen wird im ordentlichen Zivilprozess entschieden.
 Art. 43
 Baubeginn
@@ -523,19 +518,20 @@ Vorbehalten bleiben die Anordnung vorsorglicher Massnahmen sowie der
 Entzug der aufschiebenden Wirkung einer Beschwerde.
 Art. 44
 Planänderungen
-1 Bei
-
-Abänderungen der genehmigten Pläne ist das in diesem Abschnitt
+1 Bei Abänderungen der genehmigten Pläne ist das in diesem Abschnitt
 bestimmte Verfahren neu einzuleiten.
 2
-Unwesentliche Aenderungen, welche weder öffentliche noch private Interessen berühren, können aufgrund nachträglicher Planvorlagen ohne nochmalige Ausschreibung bewilligt werden.
+Unwesentliche Änderungen, welche weder öffentliche noch private Interessen berühren, können aufgrund nachträglicher Planvorlagen ohne nochmalige Ausschreibung bewilligt werden.
+
 Art. 45
 Einstellung von Bauarbeiten
-1 Wird mit den Bauarbeiten begonnen, obwohl keine rechtskräftige Baubewilligung vorliegt, oder wird ein Bau in Abweichung von der erteilten
+1 Wird
+
+mit den Bauarbeiten begonnen, obwohl keine rechtskräftige Baubewilligung vorliegt, oder wird ein Bau in Abweichung von der erteilten
 Bewilligung erstellt, hat die Baubehörde unverzüglich die Einstellung der
-Bauarbeiten anzuordnen. Soweit Interessen des Kantons unmittelbar betroffen sind, steht dieselbe Befugnis auch der Baudirektion zu.
+Bauarbeiten anzuordnen. Soweit Interessen des Kantons unmittelbar betroffen sind, steht dieselbe Befugnis auch dem Departement zu.
 2
-Für den Fall der Widerhandlung droht die Baubehörde oder die Baudirektion die Ueberweisung an den Strafrichter gemäss Artikel 57 dieses Gesetzes an.
+Für den Fall der Widerhandlung droht die Baubehörde oder das Departement die Überweisung an den Strafrichter gemäss Artikel 57 dieses Gesetzes an.
 3
 Baueinstellungsverfügungen sind vorläufig vollstreckbar. Einer Beschwerde
 kommt nur aufschiebende Wirkung zu, sofern dies die Beschwerdeinstanz
@@ -543,13 +539,11 @@ verfügt.
 4
 Vorbehalten bleibt die Zuständigkeit des Zivilrichters bei der Verletzung
 privater Rechte.
-
 Art. 46
 Wiederherstellung des gesetzmässigen Zustandes
 1 Die Baubehörde verfügt auf Kosten des Bauherrn nach den Vorschriften
 
-des Gesetzes über die Verwaltungsrechtspflege1) die Aenderung oder die
-1) GS III G/1
+des Gesetzes über die Verwaltungsrechtspflege1) die Änderung oder die Ent1) GS III G/1
 
 12
 
@@ -557,7 +551,8 @@ Raumplanungs- und Baugesetz
 
 VII B/1/1
 
-Entfernung widerrechtlich erstellter Bauten, sofern die Abweichung gegenüber den Bauvorschriften nicht geringfügig ist.
+fernung widerrechtlich erstellter Bauten, sofern die Abweichung gegenüber
+den Bauvorschriften nicht geringfügig ist.
 2 Für sämtliche entstehenden Kosten steht der Gemeinde an der Liegenschaft ein gesetzliches, allen eingetragenen Belastungen vorgehendes
 Pfandrecht ohne Eintragung im Grundbuch zu, welches fünf Jahre nach der
 rechtskräftigen Vollstreckungsverfügung erlischt.
@@ -580,10 +575,9 @@ Anzeigepflicht
 Bauherr ist verpflichtet, der Baubehörde über die Aufstellung der
 Schnurgerüste, Beginn und Vollendung des Rohbaues sowie über die Fertigstellung der Baute rechtzeitig Kenntnis zu geben.
 2
-Die am Baubewilligungsverfahren beteiligten Behörden bzw. Amtsstellen
-sind zur Baukontrolle berechtigt.
+Die am Baubewilligungsverfahren beteiligten Behörden bzw. Verwaltungsstellen sind zur Baukontrolle berechtigt.
 
-VIII. Uebergangsbestimmungen
+VIII. Übergangsbestimmungen
 Art. 49
 Vorläufige Bauzone
 In den Gemeinden, die noch keine Nutzungsplanung besitzen, bezeichnet
@@ -593,7 +587,7 @@ Vorläufige Landwirtschaftszone
 In den Gemeinden, die noch keine Landwirtschaftszone ausgeschieden
 haben, bildet das Land ausserhalb der Bauzonen, welches sich für die
 landwirtschaftliche Nutzung oder den Gartenbau eignet oder im Gesamtinteresse landwirtschaftlich genutzt werden sollte, die Landwirtschaftszone.
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 13
 
@@ -622,20 +616,20 @@ der darauf beruhenden Vorschriften der Gemeinden obliegt in erster Linie
 den Gemeinderäten und deren Organen. Die Aufsicht übt der Regierungsrat
 aus.
 3 Aufgaben, die in die Kompetenz des Regierungsrates fallen, werden durch
-die Baudirektion in Zusammenarbeit mit den interessierten Amtsstellen vorbereitet.
-4 Die Baudirektion führt die kantonale Fachstelle für Raumplanung.
+das Departement in Zusammenarbeit mit den interessierten Verwaltungsstellen vorbereitet.
+4 Das Departement führt die kantonale Fachstelle für Raumentwicklung.
 5
 Der Regierungsrat erlässt die im Gesetz bezeichneten erforderlichen Vorschriften, soweit nicht der Landrat zuständig ist.
 
 Art. 53 a
 Gebühren
 1
+
 Kanton und Gemeinden können Gebühren erheben für die Erteilung von
 Bewilligungen, die Vornahme von Prüfungen und Kontrollen sowie für die
 Erbringung von besonderen Dienstleistungen.
 2
 Der Regierungsrat erlässt einen Gebührentarif.
-
 Art. 54
 Rechtsschutz bei der Nutzungsplanung
 1 Der Nutzungsplan wird öffentlich aufgelegt. Die Auflagefrist beträgt 30 Tage.
@@ -673,21 +667,20 @@ des Kantons kann binnen 14 Tagen beim Regierungsrat Beschwerde erhoben werden.
 Beschwerdeentscheide unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes der Beschwerde an das Verwaltungsgericht.
 Art. 57*
 Strafbestimmung
-1 Uebertretungen dieses Gesetzes und seiner Ausführungserlasse werden
+1 Übertretungen dieses Gesetzes und seiner Ausführungserlasse werden auf
 
-auf Antrag des Gemeinderates oder der Baudirektion vom zuständigen
-Richter mit Busse bestraft. Uebertretungen der baupolizeilichen Vorschriften
-der Gemeinden werden vom Gemeinderat, beziehungsweise auf Antrag desselben oder der Baudirektion vom zuständigen Richter, mit Busse bestraft.
-Bei schwerwiegenden Uebertretungen kann der Richter zusätzlich auf Haft
+Antrag des Gemeinderates oder des Departements vom zuständigen Richter mit Busse bestraft. Übertretungen der baupolizeilichen Vorschriften der
+Gemeinden werden vom Gemeinderat, beziehungsweise auf Antrag desselben oder des Departements vom zuständigen Richter, mit Busse bestraft.
+Bei schwerwiegenden Übertretungen kann der Richter zusätzlich auf Haft
 erkennen.
 2 Das Strafverfahren richtet sich nach den einschlägigen Bestimmungen für
-Uebertretungen. Fällt eine Uebertretung in die Strafkompetenz des Gemeinderates, so nimmt die Baudirektion, wenn sie eine Bestrafung verlangt, die
-Stellung einer Anzeigerin ein.
+Übertretungen. Fällt eine Übertretung in die Strafkompetenz des Gemeinderates, so nimmt das Departement, wenn es eine Bestrafung verlangt, die
+Stellung eines Anzeigers ein.
 1)
 
 GS II E/2
 
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 15
 
@@ -707,7 +700,7 @@ Art. 59
 Inkrafttreten
 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
 Datum des Inkrafttretens: 1. Oktober 19891)
-Aenderungen des Gesetzes:
+Änderungen des Gesetzes:
 LG 2. Mai 1993
 (SBE 5. Bd. Heft 5 S. 279)
 Art. 16 Abs. 2, 18 Abs. 2, 55 Abs. 3, 57 Abs. 1 und 2 in Kraft ab 1. Juli
@@ -718,6 +711,9 @@ Art. 18 (+) per sofort; bereits zugesicherte Beiträge werden ausbezahlt.
 LG 2. Mai 2004
 (SBE 9. Bd. Heft 2 S. 89)
 Art. 53 a (n) in Kraft ab 1. Juli 2004
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 6 Abs. 1 und 3, 16 Abs. 3, 34, 35 Abs. 1, 36 Abs. 1, 37 Abs. 3, 38, 45
+Abs. 1 und 2, 48 Abs. 2, 53 Abs. 3 und 4, 57 Abs. 1 und 2 in Kraft ab LG 2006
 
 1) B des RR vom 6. Juni 1989
 
