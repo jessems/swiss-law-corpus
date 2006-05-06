@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GL"
 number: "IX B/25/5"
-title: "Vollziehungsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition"
+title: "Vollzugsverordnung zum Bundesgesetz über Waffen, Waffenzubehör und Munition"
 lang: "de"
-version: "1999-07-01"
-source: "https://www.lexfind.ch/tolv/35889/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7190"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ Kanton Glarus
 
 IX B/25/5
 
-Vollziehungsverordnung zum Bundesgesetz über
-Waffen, Waffenzubehör und Munition
-(Vollziehungsverordnung zum Waffengesetz)
+Vollzugsverordnung zum Bundesgesetz über Waffen,
+Waffenzubehör und Munition
+(Vollzugsverordnung zum Waffengesetz)
 (Vom 8. Juni 1999)
 
 Der Regierungsrat,
@@ -24,21 +24,20 @@ gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1) und Artikel 38
 Ziffer 2 des Bundesgesetzes vom 20. Juni 1997 über Waffen, Waffenzubehör
 und Munition (Waffengesetz, WG),
 verordnet:
-Art. 1
-Vollzug
-Der Vollzug der Bundesgesetzgebung über Waffen, Waffenzubehör und
-Munition sowie die Aufsicht obliegen, soweit sie nicht ausdrücklich dem
-Bund vorbehalten sind, der Polizeidirektion und der Kantonspolizei.
-Art. 2
-Polizeidirektion
+Art. 1*
+Aufsicht
+Die Aufsicht über den Vollzug der Bundesgesetzgebung über Waffen, Waffenzubehör und Munition obliegt dem Departement für Sicherheit und Justiz.
+Art. 2 *
+Hauptabteilung Justiz
 1
 
-Die Polizeidirektion ist zuständig für:
+Die Hauptabteilung Justiz ist zuständig für:
 a. die Erteilung von Waffenhandelsbewilligungen gemäss Artikel 17 Waffengesetz,
 b. den Entzug von Bewilligungen gemäss Artikel 30 Waffengesetz.
 2
-Die Polizeidirektion orientiert die Kantonspolizei über erteilte Waffenhandelsbewilligungen und Entzüge von Bewilligungen aller Art (Art. 30 WG).
-Art. 3
+Sie orientiert die Kantonspolizei über erteilte Waffenhandelsbewilligungen
+und Entzüge von Bewilligungen aller Art (Art. 30 WG).
+Art. 3 *
 Kantonspolizei
 1 Die Kantonspolizei erteilt die Waffenerwerbsscheine an:
 a. Schweizer Staatsangehörige mit Wohnsitz im Kanton,
@@ -47,12 +46,14 @@ c. ausländische Staatsangehörige mit Niederlassungsbewilligung und
 Wohnsitz im Kanton,
 d. ausländische Staatsangehörige ohne Niederlassungsbewilligung (Art. 12
 WG).
-2
-Sie führt Prüfungen durch für die Gesuchsteller von:
+2 Sie führt Prüfungen durch für die Gesuchsteller von:
 a. Waffentragbewilligungen gemäss Reglement des Eidgenössischen Justizund Polizeidepartements (EJPD) gestützt auf Artikel 27 Waffengesetz,
-1) GS I A/1/1
 
-1. 7.1999 – 24
+1)
+
+GS I A/1/1
+
+7. 5. 2006 – 30/31
 
 1
 
@@ -65,21 +66,21 @@ Artikel 17 Waffengesetz.
 3
 Sie ist zuständige Instanz für die Erteilung von:
 a. Waffentragbewilligungen gemäss Artikel 27 Waffengesetz,
-b. Bewilligungen für nichtgewerbsmässige Ein-, Aus- und Durchfuhr von
-Waffen, Waffenzubehör und Munition (Art. 25 WG),
+b. . . . . . .**
 c. Ausnahmebewilligungen gemäss den Artikeln 5, 19 und 20 Waffengesetz.
 4 Sie überprüft die Geschäftsräume im Zusammenhang mit Gesuchen um
-Waffenhandelsbewilligungen und erstattet der Polizeidirektion Bericht über
-die Prüfung (Art. 17 Abs. 2 Bst. d WG).
+Waffenhandelsbewilligungen und erstattet der Hauptabteilung Justiz Bericht
+über die Prüfung (Art. 17 Abs. 2 Bst. d WG).
 5 Sie ist zuständig für die Beschlagnahmung von Waffen, wesentlichen Waffenbestandteilen, Munition oder Munitionsbestandteilen gemäss Artikel 31
 Waffengesetz oder Artikel 32 der Strafprozessordnung des Kantons Glarus1).
-6 Sie nimmt die gesetzlichen Ueberwachungs- und Kontrollfunktionen
+6 Sie nimmt die gesetzlichen Überwachungs- und Kontrollfunktionen
 gemäss den Artikeln 22 und 29 Waffengesetz wahr.
-7 Sie beantragt Bewilligungsentzüge bei der Polizeidirektion (Art. 30 WG).
+7 Sie beantragt Bewilligungsentzüge bei der Hauptabteilung Justiz (Art. 30
+WG).
 8
 Sie nimmt alle anderen Aufgaben im Zusammenhang mit der Bundesgesetzgebung über Waffen, Waffenzubehör und Munition wahr, die nicht
 einer anderen Behörde zugewiesen sind.
-Art. 4
+Art. 4 *
 Gesuche
 1 Wer um einen Erwerbsschein für Waffen oder wesentliche Waffenbestandteile ersucht, hat das dafür vorgesehene Formular vollständig und wahrheitsgetreu auszufüllen, zu unterzeichnen und mit einem Zentralstrafregisterauszug, der vor höchstens drei Monaten ausgestellt wurde, sowie der
 Kopie eines amtlichen Ausweises an die Kantonspolizei zu senden.
@@ -95,10 +96,13 @@ Zentralstrafregisterauszuges gemäss Artikel 4 Absatz 1, der Kopie eines
 amtlichen Ausweises, eines Handelsregisterauszuges, dem Nachweis über
 die bestandene Prüfung für die Waffenhandelsbewilligung und der Pläne der
 Geschäftsräumlichkeiten, ebenfalls bei der Kantonspolizei einzureichen.
-Nach der gesetzlich vorgeschriebenen Ueberprüfung leitet die Polizei das
-Gesuch an die Polizeidirektion weiter.
-4 Bewilligungsgesuche für nichtgewerbsmässige Ein-, Aus- und Durchfuhr
-von Waffen, wesentlichen Waffenbestandteilen, Munition oder Munitions1) GS III F/1
+Nach der gesetzlich vorgeschriebenen Überprüfung leitet die Kantonspolizei
+das Gesuch an die Hauptabteilung Justiz weiter.
+4 . . . . . .**
+1)
+
+GS III F/1
+** Aufgehoben RR 21. März 2006 per LG 2006
 
 2
 
@@ -106,9 +110,9 @@ Waffengesetz – VV
 
 IX B/25/5
 
-bestandteilen sind mit dem entsprechenden Formular und den darauf vorgeschriebenen Beilagen an die Kantonspolizei zu richten.
-5
-Entsprechende Formulare können bei den Polizeistützpunkten, den Inhabern von Waffenhandelsbewilligungen oder direkt bei der Kantonspolizei
+5 Entsprechende Formulare können bei den Polizeistützpunkten, den Inha-
+
+bern von Waffenhandelsbewilligungen oder direkt bei der Kantonspolizei
 bezogen werden.
 Art. 5
 Meldung an Zentralstelle
@@ -116,7 +120,6 @@ Die Kantonspolizei erstattet die gemäss Artikel 13 Waffengesetz und Artikel 47 
 Art. 6
 Bewilligungsregister
 1
-
 Die Kantonspolizei ist befugt, über erteilte Bewilligungen ein Register zu
 führen.
 2
@@ -125,33 +128,27 @@ verfassten Formularen (Art. 32 Abs. 2 WV) erhoben werden, soweit sie für
 die Bewirtschaftung der Bewilligung notwendig und geeignet sind. Unrichtig
 gewordene Daten sind auf begründetes Gesuch einer eingetragenen Person
 hin oder von Amtes wegen zu aktualisieren.
-3
-Die Ansprüche der registrierten Personen, insbesondere auf Auskunft und
+3 Die Ansprüche der registrierten Personen, insbesondere auf Auskunft und
 Berichtigung, richten sich nach dem allgemeinen Datenschutzrecht.
+
 Art. 7
 Bekanntgabe von Daten
 Daten des kantonalen Registers können interessierten eidgenössischen und
 kantonalen Behörden im Einzelfall auf Gesuch hin bekannt gegeben werden,
 wenn die Daten zur Erfüllung einer gesetzlichen Aufgabe unbedingt benötigt
 werden und eine andere Beschaffung nicht zumutbar ist.
-Art. 8
+Art. 8 *
 Rechtsschutz
-1 Gegen Verfügungen der Kantonspolizei kann binnen 30 Tagen beim Regie-
+Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz1).
+Art. 9 *
+Inkrafttreten
+Diese Vollzugsverordnung tritt auf den 1. Juli 1999 in Kraft.
+Änderung der Vollzugsverordnung:
+RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
+Titel, Art. 1, 2, 3 Abs. 3 Bst. b (+), Abs. 4 und 7, 4 Abs. 3 und 4 (+), 8,
+9 in Kraft ab Landsgemeinde 2006
+1) GS III G/1
 
-rungsrat Beschwerde erhoben werden. Die Beschwerdeentscheide des
-Regierungsrates unterliegen der Beschwerde an das Verwaltungsgericht.
-2 Gegen erstinstanzliche Verfügungen der Polizeidirektion kann binnen 30
-Tagen beim Regierungsrat und gegen dessen Entscheide beim Verwaltungsgericht Beschwerde erhoben werden.
-1. 7.1999 – 24
+7. 5. 2006 – 30/31
 
 3
-
-IX B/25/5
-
-Waffengesetz – VV
-
-Art. 9
-Inkrafttreten
-Diese Vollziehungsverordnung tritt auf den 1. Juli 1999 in Kraft.
-
-4
