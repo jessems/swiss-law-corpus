@@ -1,47 +1,66 @@
 ---
 jurisdiction: "GL"
 number: "VIII B/21/3"
-title: "Vorschriften über Tankanlagen"
+title: "Verordnung über Tankanlagen"
 lang: "de"
-version: "1994-06-20"
-source: "https://www.lexfind.ch/tolv/35440/de"
+version: "2006-05-07"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/21/3/versions/965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7120"
-format: "pdf"
+format: "lexwork"
 ---
 
 VIII B/21/3
-Vorschriften über Tankanlagen
-(Vom 20. Juni 1994)
+
+Verordnung über Tankanlagen \*
+
+Vom 20.06.1994 (Stand 07.05.2006)
 
 Der Regierungsrat,
-gestützt auf Artikel 5 der Verordnung des Landrates vom 25. Juni 1980 zum
-Einführungsgesetz zum Gewässerschutzgesetz1),
-erlässt folgende Vorschriften:
-Art. 1
-Zuständigkeit
-Die Aufgaben der Gewässerschutzstelle in bezug auf Tankanlagen gemäss
-der Verordnung des Bundesrates über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten werden durch das Amt für Umweltschutz
-wahrgenommen.
-Art. 2
-Anzeige der Revision, Fälligkeit
-Die jeweils fälligen Anlagerevisionen werden den Anlageeigentümern angezeigt. Die Fälligkeit ergibt sich aus den gesetzlich festgesetzten Fristen oder
-aus den gemäss Artikel 46 Absatz 2 der Verordnung des Bundesrates über
-den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten individuell
-festgesetzten kürzeren Zeitabständen.
-Art. 3
-Mitteilung an die kantonale Amtsstelle
-Der Beginn der Revisionsarbeiten sowie die Abnahmebereitschaft einer
-Anlage vor Betriebsaufnahme ist dem Amt für Umweltschutz mindestens 48
-Stunden im voraus schriftlich mitzuteilen. Bei Revisionen ist der Zeitpunkt
-mitzuteilen, in welchem die Anlage gereinigt ist und zum Anstrich bereit
-steht.
-Art. 4
-Inkrafttreten
-Diese Vorschriften treten sofort in Kraft. Die Vorschriften der Baudirektion
-vom 20. Mai 1987 über Tankanlagen werden damit aufgehoben.
 
-1)
+gestützt auf Artikel 3 Absatz 1 der Verordnung vom 20. Dezember 1995 zum Einführungsgesetz zum Gewässerschutzgesetz[^1], \*
 
-GS VIII B/21/4
+verordnet:
 
-1. 7.1994 –19
+###### Art. 1 \* Zuständigkeit
+
+<sup>1</sup> Die Aufgaben der kantonalen Behörde in Bezug auf Tankanlagen gemäss der Verordnung des Bundesrates über den Schutz der Gewässer vor wassergefährdenden Flüssigkeiten (eidgenössische Verordnung) werden durch die Abteilung Umweltschutz und Energie wahrgenommen.
+
+###### Art. 2 \* Anzeige der Revision, Fälligkeit
+
+<sup>1</sup> Die jeweils fälligen Anlagerevisionen werden den Anlageeigentümern angezeigt. Die Fälligkeit ergibt sich aus der durch die eidgenössische Verordnung festgesetzten Frist oder aus den gemäss Artikel 16 Absatz 3 eidgenössische Verordnung individuell festgesetzten kürzeren Zeitabständen.
+
+###### Art. 3 \* Mitteilung der Revision
+
+<sup>1</sup> Der Beginn der Revisionsarbeiten sowie die Abnahmebereitschaft einer Anlage vor Betriebsaufnahme ist der Abteilung Umweltschutz und Energie mindestens 48 Stunden im Voraus schriftlich mitzuteilen. Bei Revisionen ist der Zeitpunkt mitzuteilen, in welchem die Anlage gereinigt ist und zum Anstrich bereitsteht.
+
+###### Art. 4 \* Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt sofort in Kraft. Die Vorschriften der Baudirektion vom 20. Mai 1987 über Tankanlagen werden damit aufgehoben.
+
+SBE V/7 442
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 20.06.1994 | 20.06.1994 | Erlass | Erstfassung | SBE V/7 442 |
+| 21.03.2006 | 07.05.2006 | Erlasstitel | geändert | SBE IX/7 338 |
+| 21.03.2006 | 07.05.2006 | Ingress | geändert | SBE IX/7 338 |
+| 21.03.2006 | 07.05.2006 | Art. 1 | totalrevidiert | SBE IX/7 338 |
+| 21.03.2006 | 07.05.2006 | Art. 2 | totalrevidiert | SBE IX/7 338 |
+| 21.03.2006 | 07.05.2006 | Art. 3 | totalrevidiert | SBE IX/7 338 |
+| 21.03.2006 | 07.05.2006 | Art. 4 | totalrevidiert | SBE IX/7 338 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.06.1994 | 20.06.1994 | Erstfassung | SBE V/7 442 |
+| Erlasstitel | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 338 |
+| Ingress | 21.03.2006 | 07.05.2006 | geändert | SBE IX/7 338 |
+| Art. 1 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 338 |
+| Art. 2 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 338 |
+| Art. 3 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 338 |
+| Art. 4 | 21.03.2006 | 07.05.2006 | totalrevidiert | SBE IX/7 338 |
+
+[^1]: GS VIII B/21/4
