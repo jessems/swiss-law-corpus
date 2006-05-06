@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/2"
 title: "Verordnung über die Eröffnung und Führung von Apotheken und Drogerien sowie über den Verkehr mit Heilmitteln"
 lang: "de"
-version: "1988-01-01"
-source: "https://www.lexfind.ch/tolv/34783/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/34784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7012"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ Apotheken
 
 Es gibt zwei Arten von Apotheken, nämlich:
 a. öffentliche Apotheken;
-b. private Apotheken der Aerzte, Tierärzte und Krankenanstalten.
+b. private Apotheken der Ärzte, Tierärzte und Krankenanstalten.
 Art. 2 *
 
 Betriebsbewilligung
@@ -33,10 +33,10 @@ Betriebsbewilligung
 
 Die Errichtung und der Betrieb einer öffentlichen Apotheke ist
 bewilligungspflichtig.
-2 Die Sanitätsdirektion erteilt unter Beachtung von Artikel 9 und
-18 des Gesundheitsgesetzes1) diese Betriebsbewilligung, wenn
-der Eigentümer, Pächter oder Verwalter das eidgenössische
-Apothekerdiplom besitzt und wenn die Geschäftsräume, Einrichtungen und Arzneivorräte den Vorschriften dieser Verordnung entsprechen.
+2 Das Departement für Finanzen und Gesundheit (Departement)
+erteilt unter Beachtung von Artikel 9 und 18 des Gesundheitsgesetzes1) diese Betriebsbewilligung, wenn der Eigentümer,
+Pächter oder Verwalter das eidgenössische Apothekerdiplom
+besitzt und wenn die Geschäftsräume, Einrichtungen und Arzneivorräte den Vorschriften dieser Verordnung entsprechen.
 3 Die Betriebsbewilligung berechtigt zum Betrieb nur einer
 öffentlichen Apotheke.
 4
@@ -54,8 +54,7 @@ ApothekerAssistent
 
 einer öffentlichen Apotheke vorstehen zu können, ist
 unter Vorweisung des eidgenössischen Apothekerdiploms,
-einer Fotokopie oder einer beglaubigten Abschrift bei der
-Sanitätsdirektion eine Berufsausübungsbewilligung einzuholen.
+einer Fotokopie oder einer beglaubigten Abschrift beim Departement eine Berufsausübungsbewilligung einzuholen.
 2
 Die Stellvertretung eines Eigentümers oder Verwalters einer
 öffentlichen Apotheke bei Krankheit, Ferien, Militärdienst, Konkurs oder Tod darf bei genauer Zeitbeschränkung nur durch
@@ -63,11 +62,10 @@ einen eidgenössisch diplomierten Apotheker, einen ApothekerAssistenten oder ein
 3
 Als Apotheker-Assistenten dürfen dauernd nur Personen
 beschäftigt werden, welche die eidgenössische Assistentenprüfung bestanden haben. Ihre Einstellung ist innert 14 Tagen
-der Sanitätsdirektion schriftlich zu melden unter Beilage der
-Ausweise.
+dem Departement schriftlich zu melden unter Beilage der Ausweise.
 1) GS VIII A/1/1
 
-1. 7.1988 – 13
+7. 5. 2006 – 30/31
 
 1
 
@@ -115,10 +113,9 @@ Arznei-Keller
 mindestens 20 m2
 Flaschen-Keller (Spülraum)
 mindestens 12 m2
-2
-Die Vorschriften der Artikel 4 und 5 gelten auch bei einer Verlegung oder einem Umbau.
+2 Die Vorschriften der Artikel 4 und 5 gelten auch bei einer Verlegung oder einem Umbau.
 3 Mit dem Gesuch um Erteilung einer Betriebsbewilligung sind
-der Sanitätsdirektion die Pläne für die bauliche Gestaltung der
+dem Departement die Pläne für die bauliche Gestaltung der
 Geschäftsräume vorzulegen.
 
 Art. 6
@@ -131,11 +128,9 @@ und in der ihrer Haltbarkeit angemessenen Menge;
 b. die von der Pharmakopöe geforderten Gerätschaften und
 Behälter in gebrauchsfähigem Zustand, die zur Herstellung,
 Prüfung und Aufbewahrung der Heilmittel benötigt werden;
-1)
+1) GS VII B/1/1 (heute Raumplanungs- und Baugesetz)
 
 2
-
-GS VII B/1/1 (heute Raumplanungs- und Baugesetz)
 
 Apotheken, Drogerien und Verkehr mit Heilmitteln – V
 
@@ -149,15 +144,16 @@ Art. 7*
 Private
 Apotheken
 
-1 Wer eine private Apotheke führen will, hat bei der Sanitäts-
+1 Wer eine private Apotheke führen will, hat beim Departement
 
-direktion eine Bewilligung einzuholen. Die Bewilligung ist bei
-Aerzten und Tierärzten persönlich und erlischt mit der Aufgabe
-des Berufes oder der Einstellung des Betriebes.
+eine Bewilligung einzuholen. Die Bewilligung ist bei Ärzten und
+Tierärzten persönlich und erlischt mit der Aufgabe des Berufes
+oder der Einstellung des Betriebes.
 2 Den Inhabern der privaten Apotheken ist die Herstellung und
 Abgabe von Heilmitteln nur für den eigenen Berufsbedarf
 gestattet.
-3 Die Bestimmungen in Artikel 9 des Gesundheitsgesetzes finden für die Inhaber von privaten Apotheken sinngemäss
+3 Die Bestimmungen in Artikel 9 des Gesundheitsgesetzes1)
+finden für die Inhaber von privaten Apotheken sinngemäss
 Anwendung.
 Art. 8
 
@@ -172,12 +168,12 @@ Drogerie
 
 Bewilligungen
 
-1 Für die Errichtung und den Betrieb einer Drogerie finden
+1
+Für die Errichtung und den Betrieb einer Drogerie finden
 neben den Vorschriften des Gesetzes die Bestimmungen der
 Artikel 2 und 3 dieser Verordnung sinngemäss Anwendung.
-2
-Bewilligungen zum Betrieb und zur Berufsausübung erteilt die
-Sanitätsdirektion.
+2 Bewilligungen zum Betrieb und zur Berufsausübung erteilt
+das Departement.
 3
 Die Stellvertretung eines Eigentümers oder Verwalters einer
 Drogerie erfolgt durch einen Drogisten mit dem eidgenössischen Fähigkeitsausweis.
@@ -191,8 +187,11 @@ b. einen Arbeitsraum, der den feuerpolizeilichen Vorschriften
 entspricht, mit fliessendem Wasser und genügender Entlüftungsmöglichkeit versehen ist;
 c. einen feuersichern Kellerraum für die leicht entzündbaren
 und explosionsgefährlichen Stoffe;
-d. einen Vorratsraum.
-1. 7.1988 – 13
+1)
+
+GS VIII A/1/1
+
+7. 5. 2006 – 30/31
 
 3
 
@@ -200,16 +199,16 @@ VIII A/1/2
 
 Apotheken, Drogerien und Verkehr mit Heilmitteln – V
 
-2 Alle Räume müssen trocken, gut gelüftet und genügend be-
-
-lichtet sein.
+d. einen Vorratsraum.
+2
+Alle Räume müssen trocken, gut gelüftet und genügend belichtet sein.
 Art. 11
 Betriebsvorschriften
 
-1 Wo mit einer Drogerie ein Kolonial- oder Spezereiwarengeschäft verbunden ist, sind die Lager- und Verkaufsräume zu
+1
+Wo mit einer Drogerie ein Kolonial- oder Spezereiwarengeschäft verbunden ist, sind die Lager- und Verkaufsräume zu
 trennen.
-2
-Drogen, Chemikalien und Heilmittel sind in den ihren Eigenschaften entsprechenden Lager- und Verkaufsräumen in
+2 Drogen, Chemikalien und Heilmittel sind in den ihren Eigenschaften entsprechenden Lager- und Verkaufsräumen in
 zweckdienlichen Behältern mit genauen und deutlich lesbaren
 Anschriften aufzubewahren.
 
@@ -227,23 +226,23 @@ bauliche
 
 betriebliche
 
-1 Oeffentliche Apotheken sowie Drogerien werden vor der Neuerrichtung oder dem Umbau insbesondere auf die Beachtung
+1 Öffentliche Apotheken sowie Drogerien werden vor der Neu-
+
+errichtung oder dem Umbau insbesondere auf die Beachtung
 der baulichen Vorschriften kontrolliert.
 2 Die Kontrolle der Betriebsführung erfolgt in unregelmässigen
 Zeitabschnitten und in besondern Fällen, wo es als geboten
 erscheint.
-3
-Die Kontrolle der öffentlichen und privaten Apotheken, der
+3 Die Kontrolle der öffentlichen und privaten Apotheken, der
 Drogerien und der Heilmittelkästen wird durch Sachverständige
 vorgenommen.
-4
-Die Sachverständigen werden von der Sanitätsdirektion bezeichnet, der spätestens 14 Tage nach jeder Kontrolle ein
-schriftlicher Bericht einzureichen ist.
-5
-Die Kontrolle der Kolonial- oder Spezereiwarengeschäfte
-erfolgt durch das kantonale Lebensmittelinspektorat.
-
+4 Die Sachverständigen werden vom Departement bezeichnet,
+dem spätestens 14 Tage nach jeder Kontrolle ein schriftlicher
+Bericht einzureichen ist.
+5 Die Kontrolle der Kolonial- oder Spezereiwarengeschäfte
+erfolgt durch das Amt für Lebensmittelkontrolle.
 Art. 14
+
 Auskunft
 
 1
@@ -270,24 +269,25 @@ und Abgabe
 den
 Bestimmungen in den Artikel 20 – 22 des Gesundheitsvon Heilmitteln
 
+Listen
+
+Überwachung
+des Heilmittelverkehrs
+Reklame
+
 gesetzes.
 2 Massgebend sind dabei die von der Interkantonalen Kontrollstelle für Heilmittel (IKS) aufgestellten Listen für die Apotheken
-und Drogerien, wobei die Sanitätsdirektion für die Drogerien,
-insbesondere an Orten ohne Apotheken, zusätzliche Listen
-bewilligen kann.
+und Drogerien, wobei das Departement für die Drogerien, insbesondere an Orten ohne Apotheken, zusätzliche Listen bewilligen kann.
 3 Diese Bewilligungen für die Drogerien sind persönlich.
-Ueberwachung 4 Die Sanitätsdirektion überwacht den Verkehr mit Arzneimitdes Heilmittelteln, pharmazeutischen Spezialitäten sowie medizinischen
-verkehrs
-Apparaten und Gegenständen für Heilzwecke.
-5 Sie ist befugt, Heilmittel und Apparate, die widerrechtlich
-Reklame
+4 Das Departement überwacht den Verkehr mit Arzneimitteln,
+pharmazeutischen Spezialitäten sowie medizinischen Apparaten und Gegenständen für Heilzwecke.
+5 Es ist befugt, Heilmittel und Apparate, die widerrechtlich
 angepriesen oder vertrieben werden, sowie die betreffenden
 Drucksachen zu beschlagnahmen und den Ausschluss solcher
 Postsendungen zu erwirken.
-Listen
-
 Art. 16 *
-Verkaufsbewil- 1 Die in Artikel 27 des Gesundheitsgesetzes vorgesehene Verligung für pharkaufsbewilligung für den Verkauf von pharmazeutischen Speziamazeutische
+
+Verkaufsbewil- 1 Die in Artikel 27 des Gesundheitsgesetzes1) vorgesehene Verligung für pharkaufsbewilligung für den Verkauf von pharmazeutischen Speziamazeutische
 Spezialitäten
 litäten und von für den Laiengebrauch bestimmten Apparaten
 und Apparate
@@ -299,32 +299,25 @@ Verweigerung
 und Entzug
 der Verkaufsbewilligung
 
-ist bei der Sanitätsdirektion von derjenigen Firma einzuholen,
-die für den Vertrieb die Verantwortung übernimmt.
+ist beim Departement von derjenigen Firma einzuholen, die für
+den Vertrieb die Verantwortung übernimmt.
 2
 Jede Verkaufsbewilligung setzt die Registrierung durch die
 IKS voraus, gilt für die Dauer des Gutachtens und für die von
 der IKS zugelassene Reklame.
-3
-Pharmazeutische Spezialitäten ausserkantonaler Herstelleroder Vertriebsfirmen gelten, ohne dass ein besonderes Gesuch
+3 Pharmazeutische Spezialitäten ausserkantonaler Herstelleroder Vertriebsfirmen gelten, ohne dass ein besonderes Gesuch
 einzureichen wäre, als bewilligt, sofern im Kanton Glarus keine
 Publikumsreklame gemacht wird und die betreffenden Spezialitäten von der IKS registriert sind.
-4
-Jedes Gesuch um Erteilung einer Verkaufsbewilligung kann
+4 Jedes Gesuch um Erteilung einer Verkaufsbewilligung kann
 abgelehnt oder jede Verkaufsbewilligung zurückgezogen werden, wenn Hersteller- oder Vertriebsfirma keine Gewähr für
 richtige Herstellung, Behandlung oder Aufbewahrung bieten.
 5
 Für medizinische Apparate und Vorrichtungen für den Allgemeingebrauch kann die Verkaufsbewilligung auch geeigneten
 Geschäften erteilt werden (Sanitätsgeschäften usw.).
-Art. 17 *
 
-Heilmittelkästen
+1) GS VIII A/1/1
 
-1
-Die Sanitätsdirektion kann im Sinne von Artikel 23 des
-Gesundheitsgesetzes die Führung sogenannter Heilmittelkästen
-
-1. 7.1988 – 13
+7. 5. 2006 – 30/31
 
 5
 
@@ -332,37 +325,49 @@ VIII A/1/2
 
 Apotheken, Drogerien und Verkehr mit Heilmitteln – V
 
-bewilligen und bezeichnet die zu führenden bewilligungspflichtigen Heilmittel.
+Art. 17 *
+Heilmittelkästen
+
+1
+Das Departement kann im Sinne von Artikel 23 des Gesundheitsgesetzes1) die Führung so genannter Heilmittelkästen bewilligen und bezeichnet die zu führenden bewilligungspflichtigen Heilmittel.
 2
 Der Halter ist pflichtig, die Heilmittel aus einer öffentlichen, im
 Kanton Glarus befindlichen Apotheke bzw. Drogerie zu beziehen und über Einkauf und Abgabe Buch zu führen. Er untersteht der Aufsicht gemäss Artikel 13 dieser Verordnung.
+
 Art. 18
 Spezerei- und
 Kolonialwarengeschäfte
 
 Spezereihandlungen, Kolonialwarengeschäfte und irgendwelche andere Geschäfte dürfen ab 1. Juli 1957 nur noch die
-gemäss Antrag der IKS in allen Geschäften freiverkäuflichen
-und die von der Sanitätsdirektion bewilligten Produkte abgeben.
+gemäss Antrag der IKS in allen Geschäften frei verkäuflichen
+und die vom Departement bewilligten Produkte abgeben.
 Art. 19 *
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach Artikel 35a des Gesundheitsgesetzes.
+Der Rechtsschutz richtet sich nach Artikel 35a des Gesundheitsgesetzes.1)
 Art. 20
 
 Gebühren
 
-Die Erteilung der Bewilligungen im Sinne der Artikel 2, 3, 7, 9,
-16, 17 ist gebührenpflichtig. Die Gebühren werden vom Regierungsrat festgesetzt.
+Die Erteilung der Bewilligungen im Sinne der Artikel 2, 3, 7, 9, 16,
+17 ist gebührenpflichtig. Die Gebühren werden vom Regierungsrat festgesetzt.
 Art. 21
 
 Inkrafttreten
 
 Diese Verordnung tritt sofort nach Erlass durch den Landrat in
 Kraft.
-Aenderung der Verordnung:
+Änderung der Verordnungen:
 LR 2. Dez. 1987 (SBE 3. Bd. Heft 4 S. 333)
 Titel (n), Art. 2 Abs. 2, 7 Abs. 3, 13 Abs. 5, 15 Abs. 1, 16
 Abs. 1, 17 Abs. 1, 19 in Kraft ab 1. Januar 1988
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz (GS II A/3/2): Art. 2 Abs. 2, 3 Abs.1 und 3, 5 Abs. 3, 7 Abs. 1,
+9 Abs. 2, 13 Abs. 4 und 5, 15 Abs. 2, 4 und 5, 16 Abs. 1, 17 Abs. 1, 18 in
+Kraft ab LG 2006
+
+1)
 
 6
+
+GS VIII A/1/1
