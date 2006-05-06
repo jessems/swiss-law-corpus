@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/4/1"
 title: "Verordnung über die Besoldung der Lehrpersonen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/36760/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7316"
 format: "pdf"
 ---
@@ -31,8 +31,7 @@ Lehrpersonen des Kindergartens, der Volksschule und der Sonderschulen,
 sowie die Lehrpersonen der kantonalen Schulen.
 Art. 2
 Einstufung
-Die Bildungsdirektion, bzw. bei den kantonalen Schulen die zuständige Aufsichtskommission, nimmt die Lohneinstufungen der einzelnen Lehrpersonen
-vor.
+Das Departement für Bildung und Kultur (Departement), bzw. bei den kantonalen Schulen die zuständige Aufsichtskommission, nimmt die Lohneinstufungen der einzelnen Lehrpersonen vor.
 Art. 3
 Beginn und Ende des Besoldungsanspruchs
 1 Lehrpersonen, die auf Beginn des Schuljahres oder des zweiten Semesters auf unbestimmte Zeit oder für mindestens ein Semester angestellt werden, beziehen ihre Besoldung vom 1. August oder vom 1. Februar an.
@@ -51,7 +50,7 @@ Beginn des nächsten Kalenderjahres gewährt.
 1) GS I A/1/1
 2) GS IV B/1/3
 
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 1
 
@@ -61,7 +60,8 @@ Besoldung Lehrpersonen – V
 
 3 Als Dienstjahre können auch anderweitige Tätigkeiten der Lehrpersonen,
 
-namentlich im erweiterten Erziehungsbereich, anerkannt werden. Die Bildungsdirektion erlässt hierzu Richtlinien.
+namentlich im erweiterten Erziehungsbereich, anerkannt werden. Das
+Departement erlässt hierzu Richtlinien.
 Art. 5
 Treueprämien
 1 Bei Erfüllung des zehnten und danach aller weiteren fünf Dienstjahre im
@@ -86,12 +86,12 @@ Gesetzes über Kinderzulagen für Arbeitnehmer vom Kanton.
 Art. 7
 Teuerungszulagen
 1 Als Grundlage der Besoldungen gilt ein Indexstand von 100 Punkten (Basis
-
 Mai 1993).
 2 Der Landrat setzt die Teuerungszulagen aufgrund des Indexanstiegs bei
 den Lebenskosten, des wirtschaftlichen Umfeldes sowie der finanziellen
 Lage von Kanton und Gemeinden fest. Sie werden auf Grundgehalt und
 Dienstalterszulagen ausgerichtet.
+
 Art. 8
 Zusatzlektionen
 1
@@ -125,7 +125,7 @@ Personen bis
 1,5 Tage
 e. Wohnungswechsel
 1,5 Tage
-f. Ausübung öffentlicher Aemter
+f. Ausübung öffentlicher Ämter
 60 Lektionen pro Jahr
 g. Entlassung aus der Militärdienstpflicht
 0,5 Tage
@@ -134,7 +134,6 @@ g. Entlassung aus der Militärdienstpflicht
 Art. 10
 Lohnfortzahlung im Todesfall, Rente
 1
-
 Im Todesfall von Lehrpersonen besteht während des Sterbemonats der
 Besoldungsanspruch weiter. Hinterlässt die Lehrperson den Ehepartner
 oder die Ehepartnerin bzw. den Lebenspartner oder die Lebenspartnerin
@@ -142,7 +141,9 @@ oder minderjährige Kinder, so kommt denselben zusätzlich während weiterer dre
 2 Die Besoldungsansprüche gemäss Absatz 1 bestehen grundsätzlich für
 das volle Gehalt; allfällige Leistungen der Sozialversicherung werden jedoch
 in Abzug gebracht.
-3 Der Anspruch auf Rente richtet sich nach den Statuten der Lehrerversicherungskasse1).
+3 Der Anspruch auf Rente richtet sich nach dem Vorsorgereglement der
+Pensionskasse des Kantons Glarus1).
+
 Art. 11
 Unfallversicherung
 1 Die Lehrpersonen werden nach Massgabe des Bundesgesetzes über die
@@ -150,9 +151,9 @@ Unfallversicherung gegen Berufs- und Nichtberufsunfälle versichert.
 2 Der Prämienanteil der Nichtberufsunfallversicherung wird der Lehrperson
 vom Lohn in Abzug gebracht.
 
-1) GS II D/3/1
+1) GS II D/2/2
 
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 3
 
@@ -163,8 +164,8 @@ Besoldung Lehrpersonen – V
 Art. 12
 Stellvertretungen
 Ist eine Lehrperson länger als drei Tage in der Ausübung des Berufes
-verhindert, so hat die zuständige Schulbehörde für eine geeignete Stellvertretung zu sorgen. Das Bildungsamt steht den Schulbehörden bei der
-Anstellung beratend zur Verfügung.
+verhindert, so hat die zuständige Schulbehörde für eine geeignete Stellvertretung zu sorgen. Die Hauptabteilung für Volksschule und Sport steht den
+Schulbehörden bei der Anstellung beratend zur Verfügung.
 
 II. Besoldungen
 Art. 13
@@ -213,14 +214,14 @@ II C/4/1
 Regierungsrat legt die Besoldung der Lehrpersonen ohne entsprechende Ausbildung fest.
 Art. 15
 Zusatzlektionen, Stellvertretung, Spezialunterricht
-Die Bildungsdirektion regelt die Festsetzung der Entschädigung für Zusatzlektionen, der Entschädigung an Stellvertretungen sowie an Lehrpersonen
-für Spezialunterricht (z. B. Logopädie, Legasthenie, Deutsch für Fremdsprachige, Förderunterricht).
+Das Departement regelt die Festsetzung der Entschädigung für Zusatzlektionen, der Entschädigung an Stellvertretungen sowie an Lehrpersonen für
+Spezialunterricht (z. B. Logopädie, Legasthenie, Deutsch für Fremdsprachige, Förderunterricht).
 
 III. Rechtsschutz- und Schlussbestimmungen
 Art. 16
 Rechtsschutz
 Der Rechtsschutz gegen Entscheide gestützt auf diese Verordnung richtet
-sich nach Artikel 114 des Bildungsgesetzes und im Uebrigen nach dem Verwaltungsrechtspflegegesetz1).
+sich nach Artikel 114 des Bildungsgesetzes und im Übrigen nach dem Verwaltungsrechtspflegegesetz1).
 Art. 17
 Nicht anwendbares Recht
 Für die Lehrpersonen an der Kantonsschule und an den Berufsschulen finden die Artikel 8 (Zusatzlektionen) und 15 (Stellvertretungen) keine Anwendung.
@@ -230,19 +231,24 @@ Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 25. März
 1987 über die Besoldung der Lehrer aufgehoben.
 Art. 19 *
 Inkrafttreten
-1 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
+1
+
+Diese Verordnung tritt am 1. Januar 2003 in Kraft.
+
 2 Die daraus resultierende Erhöhung der Löhne erfolgt im Umfang von 50
+
 Prozent auf diesen Zeitpunkt. Die vollständige Anpassung der Löhne erfolgt
 nicht vor Ende des Jahres 2007.
-
-Aenderung der Verordnung:
+Änderungen der Verordnung:
 LR 14. Jan. 2004 (SBE 9. Bd. Heft 2 S. 63)
 Art. 19 in Kraft ab 1. Januar 2004
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 2, 4 Abs. 3, 10 Abs. 3, 12, 15 in Kraft ab LG 2006
 1)
 
 GS III G/1
 
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 5
 
