@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I F/1"
 title: "Gesetz über den Schutz von Personendaten"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/33113/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6770"
 format: "pdf"
 ---
@@ -105,41 +105,46 @@ I F/1
 
 Person aus den Umständen nicht erkennbar waren oder mit denen die
 betroffene Person nicht rechnen musste.
-Art. 6
+Art. 6 *
 Verantwortlichkeiten, Auslagerung
 1 Bearbeiten mehrere öffentliche Organe Personendaten aus einer gemeinsamen Datensammlung, trägt in erster Linie der Inhaber der Datensammlung die Verantwortung; jede Behörde bleibt aber für ihren Bereich verantwortlich. Dem Inhaber der Datensammlung ist die Durchführung von
 Kontrollen über die Einhaltung der Datenschutzbestimmungen bei den
 andern öffentlichen Organen zu gestatten.
-2
-Das Bearbeiten von Personendaten darf an Dritte ausgelagert werden,
-a. wenn es in einem formellen Gesetz vorgesehen ist, und
+2 Das Bearbeiten von Personendaten darf an Dritte ausgelagert werden,
+a. . . . . . .**
 b. wenn das den Auftrag vergebende öffentliche Organ dafür sorgt, dass die
 Daten nur so bearbeitet werden, wie es ihm selbst erlaubt ist, und
 c. wenn keine Geheimhaltungspflichten entgegenstehen.
-3 Die Einhaltung der Bestimmungen über den Datenschutz und die Datensicherheit seitens des beauftragten Dritten ist mittels Weisungen, Kontrollrechten, Auflagen, Vereinbarungen oder mit andern geeigneten Mitteln
+3
+Die Einhaltung der Bestimmungen über den Datenschutz und die Datensicherheit seitens des beauftragten Dritten ist mittels Weisungen, Kontrollrechten, Auflagen, Vereinbarungen oder mit andern geeigneten Mitteln
 sicherzustellen. Der Beauftragte darf die zur Verfügung gestellten Personendaten nur dem Auftraggeber bekannt geben und nicht in eigenem Ermessen
 bearbeiten, unter Vorbehalt anderslautender Vereinbarung.
 
 Art. 7
 Beschaffen von Personendaten
 1
-
 Die Beschaffung von Personendaten hat grundsätzlich bei den betroffenen
 Personen selbst in einer für sie erkennbaren Weise zu erfolgen.
-2 Bei systematischen Erhebungen, namentlich mit Fragebogen, gibt das
+2
+Bei systematischen Erhebungen, namentlich mit Fragebogen, gibt das
 öffentliche Organ den Zweck, die Rechtsgrundlage der Datenbeschaffung
 und allfällige weitere Empfänger der Daten an. Es weist darauf hin, ob eine
 Auskunftspflicht besteht und welche Folgen eine Verweigerung der Auskunft
 haben kann.
-3 Im Uebrigen können Personendaten bei Dritten beschafft werden, wenn
+3
+Im Übrigen können Personendaten bei Dritten beschafft werden, wenn
 eine direkte Erhebung bei der betroffenen Person insbesondere unverhältnismässig oder nicht möglich ist und die Grundsätze der Bearbeitung von
 Personendaten gemäss Artikel 4 beachtet werden.
+
 Art. 8
 Datensicherheit
-1 Wer Personendaten bearbeitet, sorgt durch angemessene organisatorische und technische Vorkehren für ihre Sicherung vor Verlust sowie vor
+1
+Wer Personendaten bearbeitet, sorgt durch angemessene organisatorische und technische Vorkehren für ihre Sicherung vor Verlust sowie vor
 unbefugter Bearbeitung oder Kenntnisnahme.
 
-1. 7. 2002 – 27
+** Aufgehoben LG 1. Mai 2005 per sofort
+
+7. 5. 2006 – 30/31
 
 3
 
@@ -149,7 +154,8 @@ Datenschutzgesetz
 
 2 Der Regierungsrat erlässt hinsichtlich einzuhaltender Mindestanforderun-
 
-gen nach Anhörung insbesondere der Abteilung für Informatik und Organisation EDV sowie des Landesarchivs ausführende Vorschriften.
+gen nach Anhörung insbesondere der Fachstelle Informatik/EDV sowie des
+Landesarchivs ausführende Vorschriften.
 Art. 9
 Allgemeine Einschränkung der Bekanntgabe von Personendaten
 1
@@ -214,7 +220,6 @@ medizinischen Forschung.
 Art. 12
 Vernichten und Archivieren
 1 Die öffentlichen Organe müssen die Personendaten, die sie zur Erfüllung
-
 ihrer Aufgaben oder zu Sicherungs- oder Beweiszwecken voraussichtlich
 nicht mehr benötigen, einem Archiv der öffentlichen Hand zur Ablieferung
 anbieten.
@@ -223,7 +228,7 @@ Werden zur Archivierung angebotene Personendaten als nicht archivwürdig bezeich
 a. sie anonymisiert sind;
 b. sie zu Beweis- oder Sicherungszwecken aufbewahrt werden müssen;
 c. die Löschung aufgrund einer erfolgten Vernetzung von Datensammlungen die Integrität anderer Datenstämme gefährdet und sich dies technisch nicht verhindern lässt.
-3 Ueber die Vernichtung von Personendaten ist ein Protokoll zu erstellen.
+3 Über die Vernichtung von Personendaten ist ein Protokoll zu erstellen.
 
 III. Rechte der betroffenen Personen
 Art. 13
@@ -231,7 +236,7 @@ Register
 1
 Die öffentlichen Organe im Sinne von Artikel 2 führen, soweit sie dem
 Gesetz unterstehen, über ihre Datensammlungen ein Register. Wesentliche
-Aenderungen haben sie der Aufsichtsstelle innert 30 Tagen zu melden. Die
+Änderungen haben sie der Aufsichtsstelle innert 30 Tagen zu melden. Die
 
 1. 7. 2002 – 27
 
@@ -312,10 +317,9 @@ Rechtsschutz
 Das öffentliche Organ erlässt einen beschwerdefähigen, begründeten Entscheid, wenn eine gesuchstellende Person oder eine betroffene Drittperson
 es verlangt.
 2 Die kantonale Aufsichtsstelle ist ebenfalls berechtigt gegen den Entscheid
-des öffentlichen Organes, der auch ihr zu eröffnen ist, Beschwerde zu
-führen.
+des öffentlichen Organes, der auch ihr zu eröffnen ist, Beschwerde zu führen.
 3
-Im Uebrigen richten sich das Verfahren und der Rechtsschutz nach dem
+Im Übrigen richten sich das Verfahren und der Rechtsschutz nach dem
 Verwaltungsrechtspflegegesetz1) und nach dem Gerichtsorganisationsgesetz2).
 1)
 
@@ -323,7 +327,7 @@ GS III G/1
 
 2) GS III A/2
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 7
 
@@ -333,9 +337,7 @@ Datenschutzgesetz
 
 Art. 19
 Schlichtungsverfahren
-1 Jede
-
-in eigenen Rechten betroffene Person kann der kantonalen Aufsichtsstelle einen Antrag auf Schlichtung stellen, wenn sie eine Verletzung
+1 Jede in eigenen Rechten betroffene Person kann der kantonalen Aufsichtsstelle einen Antrag auf Schlichtung stellen, wenn sie eine Verletzung
 von Datenschutzvorschriften rügt.
 2 Kommt eine Einigung zustande, hält die Aufsichtsstelle dies schriftlich
 fest; das Verfahren gilt damit als erledigt.
@@ -362,8 +364,8 @@ Die kantonale Aufsichtsstelle
 a. überwacht die Anwendung der Datenschutzvorschriften;
 b. bringt dem öffentlichen Organ oder dessen Aufsichtsbehörde Mängel bei
 der Bearbeitung von Personendaten zur Kenntnis und empfiehlt nötigenfalls Massnahmen;
-c. berät in Zusammenarbeit mit den zuständigen Fachstellen der Verwaltung, insbesondere mit der Abteilung für Informatik und Organisation EDV
-und dem Landesarchiv, die öffentlichen Organe in Fragen des Datenschutzes und der Datensicherheit;
+c. berät in Zusammenarbeit mit den zuständigen Fachstellen der Verwaltung, insbesondere mit der Fachstelle Informatik/EDV und dem Landesarchiv, die öffentlichen Organe in Fragen des Datenschutzes und der
+Datensicherheit;
 d. erteilt den betroffenen Personen Auskunft über ihre Rechte;
 e. vermittelt zwischen betroffenen Personen und öffentlichen Organen und
 führt auf Verlangen das Schlichtungsverfahren gemäss Artikel 19 durch;
@@ -393,7 +395,6 @@ der Beendigung der Amtsausübung.
 Art. 22
 Gebühren
 1 Die öffentlichen Organe sowie die kantonale Aufsichtsstelle behandeln die
-
 Gesuche von betroffenen Personen, welche die ihnen gemäss diesem
 Gesetz zustehenden Rechte geltend machen, in der Regel kostenlos.
 2
@@ -405,15 +406,16 @@ oder in rechtsmissbräuchlicher Weise die gleichen Begehren bei demselben öffen
 3 Der Regierungsrat kann für begründete Fälle weitere Ausnahmen von der
 Kostenlosigkeit vorsehen.
 
-V. Uebergangs- und Schlussbestimmungen
+V. Übergangs- und Schlussbestimmungen
 Art. 23
-Uebergangsbestimmungen
+Übergangsbestimmungen
 1
+
 Innert drei Jahren nach Inkrafttreten dieses Gesetzes haben die dem Gesetz
 unterstehenden öffentlichen Organe ihre bestehenden Datensammlungen
 dem neuen Recht anzupassen und ihre Register zu erstellen. Die Aufsichtsstelle richtet das kantonale Register der Datensammlungen innert vier Jahren nach Inkrafttreten des Gesetzes ein.
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 9
 
@@ -432,5 +434,11 @@ Der Regierungsrat erlässt die notwendigen Ausführungs- und Vollzugsbestimmunge
 Art. 25
 Inkrafttreten
 Das Gesetz tritt auf den 1. Januar 2003 in Kraft.
+Änderungen des Gesetzes:
+LG 1. Mai 2005
+(SBE 9. Bd. Heft 4 S. 211)
+Art. 6 Abs. 2 Bst. a (+) in Kraft ab sofort
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 8 Abs. 2, 21 Abs. 1 Bst. c in Kraft ab LG 2006
 
 10
