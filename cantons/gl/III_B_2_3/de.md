@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/2/3"
 title: "Einführungsgesetz zu den bundesrechtlichen Bestimmungen über die Miete und die nichtlandwirtschaftliche Pacht"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/35623/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35624/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7145"
 format: "pdf"
 ---
@@ -27,11 +27,12 @@ Dieses Einführungsgesetz regelt den Vollzug der Bestimmungen des Obligationenre
 Art. 2
 Hinterlegung des Mietzinses
 1 Wo die Bundesgesetzgebung es vorsieht, hat der Mieter den Mietzins bei
+
 der kantonalen Gerichtskasse zu hinterlegen.
-2
 Hinterlegte Gelder bis zu einem Betrag von 10 000 Franken werden kostenund zinslos verwaltet. Beträge über 10 000 Franken werden nach drei Monaten zum jeweils gültigen Sparheftzinssatz der Glarner Kantonalbank verzinst.
-3 Ueber diese Gelder darf nur mit Zustimmung der Schlichtungsbehörde bzw.
+3 Über diese Gelder darf nur mit Zustimmung der Schlichtungsbehörde bzw.
 des Richters verfügt werden.
+2
 
 Art. 3
 Formulare
@@ -43,12 +44,12 @@ Mietzinsen (Art. 269b und 269c OR) gilt die Kopie der Mietzinsvereinbarung als r
 Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen).
 
 2. Abschnitt: Organisation
-Art. 4
-Zuständige Direktion
-1 Der Direktion des Innern obliegt der Vollzug der Gesetzgebung über die
+Art. 4*
+Zuständiges Departement
+1 Der Regierungsrat bezeichnet das für den Vollzug der Gesetzgebung über
+die Miete und die nichtlandwirtschaftliche Pacht zuständige Departement.
 
-Miete und die nichtlandwirtschaftliche Pacht.
-1. 7.1997– 22
+7. 5. 2006 – 30/31
 
 1
 
@@ -56,28 +57,31 @@ III B/2/3
 
 Miet- und Pachtrecht – EG
 
-2 Sie hat die nach der Bundesgesetzgebung in die Zuständigkeit des Kan-
+2 Es hat die nach der Bundesgesetzgebung in die Zuständigkeit des Kan-
 
 tons fallenden Massnahmen zu treffen, die nicht einer anderen Behörde oder
 Instanz zugewiesen werden.
 Art. 5 *
 Schlichtungsbehörde
 a. Zusammensetzung
-1 Die kantonale Schlichtungsbehörde gemäss Artikel 274a OR besteht aus
+1
+
+Die kantonale Schlichtungsbehörde gemäss Artikel 274a OR besteht aus
 dem Vorsitzenden und je einem Vertreter von Vermieter- und Mieterverbänden.
 2 . . . . . .**
-
-Art. 6
+Art. 6 *
 b. Wahl
-1 Der Regierungsrat wählt die Schlichtungsbehörde auf eine verfassungs-
+1
+Der Regierungsrat wählt die Schlichtungsbehörde auf eine verfassungsmässige Amtsdauer. Er bezeichnet für jedes Mitglied und den Präsidenten
+einen Stellvertreter. Es können auch Personen gewählt werden, die im Kanton nicht stimmberechtigt sind.
+2 Er wählt zudem den Sekretär und dessen Stellvertreter.
 
-mässige Amtsdauer.
-2 Er wählt den Sekretär und bezeichnet für jedes Mitglied sowie für den Präsidenten und den Sekretär einen Stellvertreter.
 Art. 7
 c. Aufgaben
-1 Die Schlichtungsbehörde hat alle nach der Bundesgesetzgebung in ihre
-
+1
+Die Schlichtungsbehörde hat alle nach der Bundesgesetzgebung in ihre
 Zuständigkeit fallenden Entscheide zu treffen.
+2
 Sie ist zuständig für:
 a. die Beratung der Parteien nach Massgabe von Artikel 11 dieses Einführungsgesetzes (Art. 274a Abs. 1 Bst. a OR);
 b. den Versuch, eine Einigung zwischen den Parteien herbeizuführen
@@ -93,7 +97,6 @@ g. die Genehmigung der Formulare gemäss Artikel 3;
 h. die Entgegennahme von Mietzinszahlungen zuhanden der kantonalen
 Hinterlegungsstelle (Art. 259 g OR und Art. 288 OR);
 i. die Erfüllung der weitern ihr durch die Gesetzgebung zugewiesenen Aufgaben.
-2
 
 ** Aufgehoben LG 4. Mai 1997 per 1. Juli 1997
 
@@ -105,13 +108,14 @@ III B/2/3
 
 Art. 8 *
 Gerichtsbehörden
-Die Zuständigkeit der Gerichtsbehörden richtet sich nach der Zivilprozessordnung1).
+Die Zuständigkeit der Gerichtsbehörden richtet sich nach der Zivilprozessordnung (ZPO)1).
 Art. 9 **
 ......
-Art. 10
+Art. 10 *
 Weitere Behörden
-1 Behörde im Sinne von Artikel 268b OR ist das Betreibungsamt am Ort der
-gelegenen Sache.
+1 Zuständige Behörde im Sinne von Artikel 268b OR ist das Betreibungs- und
+
+Konkursamt.
 2 Nötigenfalls kann es polizeiliche Hilfe beiziehen.
 
 3. Abschnitt: Verfahren
@@ -143,7 +147,7 @@ b. das Rechtsbegehren;
 GS III C/1
 ** Aufgehoben LG 6. Mai 2001 per 1. Januar 2002
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 3
 
@@ -162,12 +166,10 @@ Aufschiebende Wirkung
 
 verhältnisses haben aufschiebende Wirkung.
 2 Der Vorsitzende kann die aufschiebende Wirkung von Amtes wegen oder
-
 auf Begehren hin entziehen.
 Art. 15
 Ausbleiben einer oder beider Parteien in Fällen, die nicht in die Entscheidkompetenz der Schlichtungsbehörde fallen
 1
-
 Erscheint eine Partei nach erfolgter Vorladung nicht vor der Schlichtungsbehörde, so findet die Verhandlung statt, wenn der Sachverhalt ausreichend
 abgeklärt werden kann. In den übrigen Fällen werden die Parteien ein zweites Mal vorgeladen.
 2 Die Schlichtungsbehörde erarbeitet den Schlichtungsvorschlag nach
@@ -177,6 +179,7 @@ Beweise.
 Annahme oder Verwerfung zugestellt. Wird der Schlichtungsvorschlag
 durch eine Partei abgelehnt oder bleibt er unbeantwortet, so gilt er als
 gescheitert.
+
 Art. 16 *
 Ausbleiben einer Partei in Fällen, wo der Schlichtungsbehörde die Entscheidkompetenz zusteht
 1 Die Parteien werden unter Androhung des Versäumnisurteils vorgeladen.
@@ -194,7 +197,7 @@ III B/2/3
 
 Art. 17 *
 Ergänzende Bestimmungen
-1 Das Verfahren richtet sich im Uebrigen sinngemäss nach den Artikeln 57 ff.
+1 Das Verfahren richtet sich im Übrigen sinngemäss nach den Artikeln 57 ff.
 der ZPO.
 2 Die Schlichtungsbehörde stellt den Sachverhalt von Amtes wegen fest.
 3 Die Durchführung von Augenscheinen sowie Abnahmen und Abgaben von
@@ -206,7 +209,6 @@ Kosten
 
 sind wettzuschlagen.
 2 Bei mutwilliger Beanspruchung der Schlichtungsbehörde kann die fehlbare
-
 Partei zur Bezahlung der Kosten und zur Leistung einer Entschädigung an
 die Gegenpartei verpflichtet werden.
 
@@ -226,7 +228,7 @@ Aufhebung bisherigen Rechts
 Mit Inkrafttreten dieses Einführungsgesetzes sind alle widersprechenden
 Bestimmungen aufgehoben, insbesondere die Vollzugsverordnung vom
 15. Januar 1973 zum Bundesbeschluss über Massnahmen gegen Missbräuche im Mietwesen.
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 5
 
@@ -238,7 +240,7 @@ Art. 22
 Inkrafttreten
 Der Regierungsrat setzt das Inkrafttreten dieses Einführungsgesetzes fest.
 Datum des Inkrafttretens: 1. April 19921)
-Aenderungen des Einführungsgesetzes:
+Änderungen des Einführungsgesetzes:
 LG 4. Mai 1997
 (SBE 6. Bd. Heft 5 S. 449)
 Art. 5 Abs. 2 (+), (8) in Kraft ab 1. Juli 1997 (Genehm. Eidg. Justizund Polizeidepartement 8. Juli 1997)
@@ -246,6 +248,12 @@ LG 6. Mai 2001
 (SBE 8. Bd. Heft 1 S. 85)
 Art. 8, 9 (+), 16 Abs. 2, 17 Abs. 1, 19 in Kraft ab 1. Januar 2002 (ZPO,
 GS III C/1, Art. 360 Bst. e)
+LG 1. Mai 2005
+(SBE 9. Bd. Heft 4 S. 216)
+Art. 6 in Kraft ab sofort
+LG 7. Mai 2006
+(SBE 9. Bd. Heft 4 S. 216)
+Art. 4, 10 Abs. 1 in Kraft ab sofort (RVO)
 
 1)
 
