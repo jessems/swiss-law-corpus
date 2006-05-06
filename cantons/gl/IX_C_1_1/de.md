@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX C/1/1"
 title: "Gesetz zur Förderung des Tourismus"
 lang: "de"
-version: "1992-01-01"
-source: "https://www.lexfind.ch/tolv/33461/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6820"
 format: "pdf"
 ---
@@ -30,13 +30,11 @@ Umwelt
 1 Bei der Tourismusförderung sind die natürlichen Lebensgrundlagen sowie
 
 Natur, Landschaft und Ortsbild zu schonen.
+2
 Vorhaben sind zu bevorzugen, die
 a. möglichst gut mit öffentlichen oder gewerbsmässigen Verkehrsmitteln
 erschlossen sind;
 b. Energie sparsam und zweckmässig verwenden.
-
-2
-
 Art. 3
 Einsatz der Mittel
 Der Kanton setzt die Mittel des Tourismusfonds wie folgt ein:
@@ -48,7 +46,9 @@ Beiträge an Information und Werbung
 1 Beiträge
 
 für Tourismuswerbung werden ausgerichtet, sofern diese eine
-Region oder den Kanton betrifft. Beiträge für die Werbung zugunsten kan1. 7.1991–16
+Region oder den Kanton betrifft. Beiträge für die Werbung zugunsten kan-
+
+7. 5. 2006 – 30/31
 
 1
 
@@ -65,7 +65,6 @@ Auflagen und Bedingungen sicherzustellen.
 Art. 5
 Beiträge an andere Massnahmen
 1 Beiträge an andere Massnahmen können gewährt werden, wenn diese dem
-
 Gesamtinteresse dienen und nach Grösse und Kosten in einem vernünftigen
 Verhältnis zur touristischen Bedeutung des betreffenden Ortes oder der
 Region stehen.
@@ -79,6 +78,7 @@ sowie für die Freihaltung des Geländes zur Ausübung des Skisportes.
 4 Falls Beiträge der öffentlichen Hand aufgrund anderer Bestimmungen des
 Kantons oder des Bundes erhältlich gemacht werden können, entfällt eine
 Beitragsleistung nach diesem Gesetz.
+
 Art. 6
 Darlehen, Bürgschaften und Zinskostenbeiträge
 Die Mittel des Tourismusfonds können verwendet werden zur Gewährung,
@@ -112,21 +112,21 @@ Die Beiträge sind nach der Bedeutung der Massnahme und der Leistungskraft des G
 Art. 10
 Auszahlung
 1
+
 Die Auszahlung der Beiträge erfolgt nach Prüfung der Abrechnung und
 Abnahme der Anlage oder Einrichtung.
 2
 Nach Massgabe des Baufortschrittes können Teilzahlungen geleistet werden.
-
 Art. 11
-Ueberwachung
+Überwachung
 1
 
-Die Direktion des Innern überwacht die Verwendung der Beiträge.
-Darlehen sind wenn möglich mittels Grundpfandrechten sicherzustellen.
-3 Die Beitragsempfänger haben Buch zu führen und jederzeit Einsicht in die
+Das Departement für Volkswirtschaft und Inneres (Departement) überwacht
+die Verwendung der Beiträge.
+2 Darlehen sind wenn möglich mittels Grundpfandrechten sicherzustellen.
+3
+Die Beitragsempfänger haben Buch zu führen und jederzeit Einsicht in die
 Bücher und Belege zu gewähren.
-2
-
 Art. 12
 Rückforderung
 1
@@ -135,7 +135,7 @@ Beiträge werden zurückgefordert, wenn
 a. Beitragsbedingungen nicht erfüllt oder Auflagen nicht eingehalten werden;
 b. der Unterhalt vernachlässigt wird;
 c. die Anlage oder Einrichtung dem Zweck entfremdet oder gewinnbringend veräussert wird.
-1. 7.1991–16
+7. 5. 2006 – 30/31
 
 3
 
@@ -145,14 +145,17 @@ Tourismusgesetz
 
 2 Werden Grundstücke mit Anlagen und Einrichtungen veräussert, an die
 
-Beiträge ausgerichtet wurden, ist dies der Direktion des Innern zu melden.
-3 Zurückgeforderte Beiträge sind dem Tourismusfonds zuzuweisen.
+Beiträge ausgerichtet wurden, ist dies dem Departement zu melden.
+3
+Zurückgeforderte Beiträge sind dem Tourismusfonds zuzuweisen.
 
 II. Finanzierung
 Art. 13
 Tourismusfonds
 1 Die Beiträge werden aus dem Tourismusfonds erbracht.
-2 Der Tourismusfonds wird von der Finanzdirektion verwaltet.
+2
+Der Tourismusfonds wird vom Departement für Finanzen und Gesundheit
+verwaltet.
 
 Art. 14
 Mittelbeschaffung
@@ -176,7 +179,6 @@ Artikel 2 Absatz 1 Buchstaben a, b, c und i,
 b. die Eigentümer von Ferienwohnungen und Ferienhäusern.
 2 Die Abgabe kann auf den Beherbergungspreis überwälzt werden. Sie darf
 aber dem Gast nicht speziell verrechnet werden.
-
 Art. 16
 Ausnahmen
 Keine Abgabe ist zu entrichten für die Beherbergung von
@@ -186,7 +188,7 @@ am Abgabeort;
 
 4
 
-GS IX B/22/1
+GS IX B/22/1; nun Gastgewerbegesetz, keine Patenttaxen mehr
 
 Tourismusgesetz
 
@@ -209,7 +211,7 @@ Ansätze
 Der Regierungsrat legt mindestens sechs Monate im voraus die Höhe der
 Beherbergungstaxe fest. Sie darf einen halben Franken (Indexstand 125)
 nicht übersteigen.
-2 Die Beherbergungstaxe wird grundsätzlich pro Uebernachtung des Gastes
+2 Die Beherbergungstaxe wird grundsätzlich pro Übernachtung des Gastes
 erhoben.
 3 Eigentümer oder Dauermieter von Ferienhäusern und Ferienwohnungen,
 Wohnzelten, Mobilhomes und dergleichen leisten die Beherbergungstaxe im
@@ -229,7 +231,7 @@ Art. 19
 Grundsatz
 Die Gemeinden erheben Kurtaxen. Als Gäste gelten alle Personen, für welche
 eine Beherbergungstaxe entrichtet werden muss.
-1. 7.1991–16
+7. 5. 2006 – 30/31
 
 5
 
@@ -282,12 +284,10 @@ Vollstreckbarkeit von Entscheiden
 
 gungstaxen sowie über die Rückforderung von Beiträgen sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Bundesgesetzes über
 Schuldbetreibung und Konkurs gleichgestellt.
-2 Im übrigen richtet sich die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege.
+2 Im Übrigen richtet sich die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege.
 Art. 26
 Strafbestimmung
-1 Wer
-
-die Meldepflichten nach diesem Gesetz und seinen Ausführungsbestimmungen nicht erfüllt oder falsche Angaben macht, wird mit Busse bis
+1 Wer die Meldepflichten nach diesem Gesetz und seinen Ausführungsbestimmungen nicht erfüllt oder falsche Angaben macht, wird mit Busse bis
 1000 Franken bestraft.
 2
 Unabhängig von der Busse sind in jedem Falle nicht bezahlte Beträge
@@ -304,7 +304,10 @@ Mit dem Inkrafttreten dieses Gesetzes werden das Kurtaxengesetz vom
 Art. 29
 Inkrafttreten
 Dieses Gesetz tritt auf den 1. Januar 1992 in Kraft.
+Änderung des Gesetzes:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 11 Abs. 1, 12 Abs. 2, 13 Abs. 2 in Kraft ab LG 2006
 
-1. 7.1991–16
+7. 5. 2006 – 30/31
 
 7
