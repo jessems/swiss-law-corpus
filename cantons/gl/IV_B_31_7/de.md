@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/7"
 title: "Richtlinien über das Erheben von Beiträgen der Erziehungsberechtigten während der obligatorischen Schulzeit"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/35123/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7067"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ IV B/31/7
 Richtlinien über das Erheben von Beiträgen der
 Erziehungsberechtigten während der obligatorischen
 Schulzeit
-(Vom 31. Juli 2002)
+(Vom 31. Juli 2002; in Kraft bis 31. Juli 2011)
 
 Das Bildungsamt,
 gestützt auf Artikel 11 Absätze 2 und 4 des Gesetzes vom 6. Mai 2001 über
@@ -28,22 +28,21 @@ Geltungsbereich
 Diese Richtlinien gelten für den Kindergarten, die Primarstufe, die Kleinklasse, die Ober-, Real- und Sekundarschule sowie die Sonderschulen.
 Art. 2
 Grundsatz
-1 Die Schulträger können für Arbeiten, welche mit hohen Materialkosten ver-
-
-bunden sind sowie für Exkursionen, Schulverlegungen, Schulreisen und
+1 Die Schulträger können für Arbeiten, welche mit hohen Materialkosten verbunden sind sowie für Exkursionen, Schulverlegungen, Schulreisen und
 Projekte von den Erziehungsberechtigten einen Beitrag verlangen (Art.11
 Abs. 2 Bildungsgesetz). In Härtefällen kann die Schulbehörde den Beitrag
 erlassen (Art. 11 Abs. 4 Bildungsgesetz).
 2
 Die Vorgaben des Lehrplans sollen in der Regel erfüllt werden, ohne dass
 hohe Kosten verursacht und auf die Erziehungsberechtigten abgewälzt werden.
+
 Art. 3
 Arbeiten mit hohem Materialaufwand; Unterrichtsprojekte
 1
 
 Für obligatorische Klassenarbeiten in den Fächern Werken und Textiles
 Gestalten stellt die Schulgemeinde ein Materialbudget zur Verfügung. Als
-Berechnungsgrundlage dienen die entsprechenden Richtwerte des Bildungsamtes.
+Berechnungsgrundlage dienen die entsprechenden Richtwerte der Hauptabteilung Volksschule und Sport.
 2 Will ein einzelnes Kind entgegen der Unterrichtsplanung eine grössere
 oder luxuriösere Arbeit ausführen, so müssen die Erziehungsberechtigten
 die Differenz zu den ordentlichen Materialkosten übernehmen. Die aufwändigere Arbeit kann nur ausgeführt werden, wenn die Erziehungsberechtigten
@@ -55,7 +54,7 @@ Schulbehörde.
 
 GS IV B/1/3
 
-1. 7. 2003 – 28
+7. 1. 2010 – 35
 
 1
 
@@ -97,3 +96,15 @@ Art. 7
 Inkrafttreten
 Diese Richtlinien treten auf den 1. August 2002 in Kraft.
 2
+
+Beiträge Erziehungsberechtigte – Richtlinien
+
+IV B/31/7
+
+Änderung der Richtlinien:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 3 Abs. 1 in Kraft ab LG 2006
+
+7. 5. 2006 – 30/31
+
+3
