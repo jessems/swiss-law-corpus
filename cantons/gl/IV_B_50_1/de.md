@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/50/1"
 title: "Verordnung über das Freiwillige Schulische Zusatzangebot"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/33701/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6859"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ IV B/50/1
 
 Verordnung über das Freiwillige Schulische
 Zusatzangebot
-(Vom 13. November 2002)
+(Vom 13. November 2002; in Kraft bis 31. Juli 2011)
 
 Der Landrat,
 gestützt auf die Artikel 11 Absatz 3, 26 –30, 45 Absatz 2, 62 Absatz 3, 81 Absatz 1 und 104 des Gesetzes vom 6. Mai 2001 über Schule und Bildung
@@ -47,11 +47,9 @@ Art. 5
 Standorte
 Die Standorte der Bildungsgänge werden vom Regierungsrat bestimmt; er
 kann das gesamte Angebot an einem Ort konzentrieren.
-1)
+1) GS IV B/1/3
 
-GS IV B/1/3
-
-1. 7. 2003 – 28
+1. 7. 2010 – 35
 
 1
 
@@ -75,10 +73,10 @@ durch praktische Arbeitseinsätze sowie durch die Ausgleichung der individuellen
 
 Art. 8
 Neuntes Schuljahr der Schule für Lebensgestaltung
-1 Das neunte Schuljahr der Schule für Lebensgestaltung schliesst an die
+1
+Das neunte Schuljahr der Schule für Lebensgestaltung schliesst an die
 Kleinklassen der Sekundarstufe I und an die Oberschule an.
-2
-Es dient der Persönlichkeitsentwicklung, der Unterstützung bei der Berufswahl sowie der Schaffung von günstigen Voraussetzungen für den weiteren
+2 Es dient der Persönlichkeitsentwicklung, der Unterstützung bei der Berufswahl sowie der Schaffung von günstigen Voraussetzungen für den weiteren
 beruflichen Werdegang.
 3
 Das Angebot richtet sich vorwiegend an Jugendliche, die sich auf eine einfache Erwerbstätigkeit, eine Dienstleistungs- oder eine Betreuungstätigkeit
@@ -87,7 +85,8 @@ Sozialkompetenz sowie die Schulung praktischer Fertigkeiten.
 
 Art. 9
 Zehntes Schuljahr der Schule für Lebensgestaltung
-1 Das zehnte Schuljahr der Schule für Lebensgestaltung schliesst nach Abschluss der obligatorischen Schulzeit an die Real- oder die Sekundarschule
+1
+Das zehnte Schuljahr der Schule für Lebensgestaltung schliesst nach Abschluss der obligatorischen Schulzeit an die Real- oder die Sekundarschule
 an.
 2
 Es dient neben der Persönlichkeitsentwicklung insbesondere der Vorbereitung auf eine Berufsausbildung.
@@ -167,7 +166,7 @@ Aufnahme in die Bildungsgänge
 Voraussetzung für die Aufnahme in die einzelnen Bildungsgänge sind der
 entsprechende schulische Werdegang der Lernenden (Art. 7–11), die dem
 Angebot entsprechende Neigung und die Bereitschaft zur Mitarbeit sowie
-bei den Bildungsgängen des zehnten Schuljahres eine bestimmte schulische Leistungsfähigkeit. Ueber die Aufnahme entscheidet die Aufsichtskommission.
+bei den Bildungsgängen des zehnten Schuljahres eine bestimmte schulische Leistungsfähigkeit. Über die Aufnahme entscheidet die Aufsichtskommission.
 2 Die Aufsichtskommission regelt in Zusammenarbeit mit den abgebenden
 Schulen die Aufnahmebedingungen im Einzelnen und das Aufnahmeverfahren; sie regelt zudem die Auswahl unter den die Aufnahmebedingungen
 erfüllenden Lernenden bei Erschöpfung des Platzangebotes (Art. 13 Abs. 3).
@@ -180,6 +179,7 @@ Jahreskurses.
 Art. 16
 Disziplinarmassnahmen gegenüber Lernenden
 1
+
 Das Disziplinarwesen gegenüber Lernenden richtet sich nach Artikel 45
 des Bildungsgesetzes. Im Einzelnen gelten die nachfolgenden Bestimmungen.
 2
@@ -188,7 +188,6 @@ Störung des Schulbetriebes, die wiederholte Missachtung der Absenzenordnung und
 3
 Mögliche Disziplinarmassnahmen ausserhalb des Unterrichtsbetriebes
 sind die Verwarnung und der Ausschluss aus dem Bildungsgang. Bei
-
 4
 
 Freiwilliges Schulisches Zusatzangebot – V
@@ -198,8 +197,7 @@ IV B/50/1
 schweren Verfehlungen ist ein Ausschluss ohne vorgängige Verwarnung
 möglich.
 4
-Ueber die Disziplinarmassnahmen ausserhalb des Unterrichtsbetriebes
-entscheidet die Aufsichtskommission auf Antrag der Schulleitung.
+Über die Disziplinarmassnahmen ausserhalb des Unterrichtsbetriebes entscheidet die Aufsichtskommission auf Antrag der Schulleitung.
 Art. 17
 Zeugnis
 Die Lernenden erhalten Semesterzeugnisse oder ein Abgangszeugnis. Die
@@ -209,8 +207,8 @@ Aufsichtskommission bestimmt.
 IV. Lehrpersonen
 Art. 18
 Zulassung zum Schuldienst
-1 Grundsätzlich werden Lehrpersonen angestellt, die im Besitze eines von der
-Bildungsdirektion anerkannten Fähigkeitsausweises der Sekundarstufe I sind.
+1 Grundsätzlich werden Lehrpersonen angestellt, die im Besitze eines vom
+Departement für Bildung und Kultur (Departement) anerkannten Fähigkeitsausweises der Sekundarstufe I sind.
 2 Die Aufsichtskommission kann in begründeten Fällen Ausnahmen beschliessen.
 
 Art. 19
@@ -228,11 +226,9 @@ Organe des Freiwilligen Schulischen Zusatzangebotes sind:
 a. die Aufsichtskommission,
 b. die Schulleitung und
 c. der Konvent.
-1)
+1) GS II C/4/1
 
-GS II C/4/1
-
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 5
 
@@ -246,10 +242,10 @@ Zusammensetzung der Aufsichtskommission
 Berufsberatung, dem Leiter oder der Leiterin des kantonalen Förderangebotes für fremdsprachige Lernende und zwei Personen der abnehmenden
 Schulen.
 2 Die Kommission wird vom Regierungsrat jeweils auf die verfassungsmässige Amtsdauer bestellt; er bestimmt als Präsident oder Präsidentin eine
-Fachperson aus der Bildungsdirektion.
+Fachperson aus dem Departement.
 3 An den Sitzungen der Aufsichtskommission nehmen mit beratender Stimme
 die Schulleitung sowie eine Vertretung des Konvents teil.
-4 Die Protokollführung wird durch die Bildungsdirektion besorgt.
+4 Die Protokollführung wird durch das Departement besorgt.
 
 Art. 23
 Obliegenheiten der Aufsichtskommission
@@ -267,7 +263,7 @@ und über die Hausordnung;
 c. Festsetzung der Entschädigung für besondere Verwaltungsaufgaben;
 d. Festlegung des Rahmens für Angebote der Nachbetreuung (Art. 12
 Abs. 2);
-e. Vorbereitung des Budgets zuhanden der Erziehungsdirektion;
+e. Vorbereitung des Budgets zuhanden des Departements;
 f. Beschlussfassung über die jeweilige Durchführung von Bildungsgängen
 (Art. 13 Abs. 1 und 2);
 g. Genehmigung der Jahresplanung und des Stundenplans;
@@ -298,7 +294,7 @@ c. Anstellung von Fachpersonen für spezielle Unterrichtspensen oder von
 Lehrpersonen für kurzfristige Einsätze;
 d. Leitung des Konvents;
 e. Organisation der Schul-Evaluation und Berichterstattung an die Aufsichtskommission (Art. 34);
-f. Vertretung der Schule gegenüber den Schulbehörden, den andern Schulen und der Oeffentlichkeit;
+f. Vertretung der Schule gegenüber den Schulbehörden, den andern Schulen und der Öffentlichkeit;
 g. Vorbereitung der Geschäfte der Aufsichtskommission unter Berücksichtigung der Kompetenzen des Konvents;
 h. Erstellung des Budgets zuhanden der Aufsichtskommission.
 3 Die Schulleitung kann bestimmte Obliegenheiten gemäss den Buchstaben
@@ -368,7 +364,7 @@ Stundenplan
 der örtlichen Verhältnisse Rücksicht zu nehmen. Er kann statt mit der
 Abfolge von Einzellektionen auch in Tages- oder Wochenstrukturen dargestellt werden, wenn dies den Gegebenheiten des jeweiligen Bildungsganges besser entspricht.
 2 Er wird vom Konvent erarbeitet und unterliegt der Genehmigung durch die
-Aufsichtskommission; diese gibt der Bildungsdirektion bis spätestens Ende
+Aufsichtskommission; diese gibt dem Departement bis spätestens Ende
 Juni davon Kenntnis.
 Art. 33
 Klassengrössen
@@ -399,8 +395,9 @@ Qualitätsentwicklung und Qualitätssicherung
 Das Freiwillige Schulische Zusatzangebot nimmt regelmässig Evaluationen
 vor (Selbst- und Fremdevaluation). Dabei werden insbesondere die Zielerreichung, die Qualität des Unterrichts, die Zusammenarbeit der Lehrpersonen,
 die Aufnahmeverfahren und die Verwendung der Mittel überprüft.
-2 Ueber die Ergebnisse der Evaluationen ist der Aufsichtskommission Bericht zu erstatten.
-1. 7. 2003 – 28
+2 Über die Ergebnisse der Evaluationen ist der Aufsichtskommission Bericht
+zu erstatten.
+7. 5. 2006 – 30/31
 
 9
 
@@ -415,7 +412,7 @@ Rechtsschutz
 Gegen Verfügungen der Schulleitung kann bei der Aufsichtskommission
 und gegen Verfügungen und Beschwerdeentscheide der Aufsichtskommission beim Regierungsrat Beschwerde erhoben werden.
 2
-Im Uebrigen richtet sich der Rechtsschutz nach Artikel 114 des Bildungsgesetzes.
+Im Übrigen richtet sich der Rechtsschutz nach Artikel 114 des Bildungsgesetzes.
 
 Art. 36
 Aufhebung bisherigen Rechts
@@ -424,5 +421,9 @@ Vorlage des neuen Schulgesetzes.
 Art. 37
 Inkrafttreten
 Diese Verordnung tritt auf den 1. August 2002 in Kraft.
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 18 Abs. 1, 22 Abs. 2 und 4, 23 Abs. 2 Bst. e, 32 Abs. 2 in Kraft ab LG
+2006
 
 10
