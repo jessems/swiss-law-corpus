@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/6"
 title: "Verordnung über Kantonsbeiträge an Bildungskosten und über die Entschädigung der auswärtigen Schulbesuche"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/35929/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7196"
 format: "pdf"
 ---
@@ -41,14 +41,15 @@ d. 50 Prozent an die Transporte der Lernenden;
 e. 50 Prozent an die Kosten des schulärztlichen Dienstes gemäss Verordnung über die Schulgesundheitspflege2);
 f. 50 Prozent des Kostendrittels für die Behandlungskosten gemäss Verordnung über die Schulzahnpflege3);
 
-1) GS IV B/1/3
+1)
 2)
+3)
 
+GS IV B/1/3
 GS IV B/11/1
+GS IV B/11/3; gemäss B der LG 2004 keine Beiträge mehr an Behandlungskosten
 
-3) GS IV B/11/3
-
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 1
 
@@ -66,11 +67,13 @@ Kostenverrechnung bei auswärtigem Schulbesuch
 abgebende Schulgemeinde hat der aufnehmenden Schulgemeinde
 folgende maximalen Beiträge zu entrichten:
 a. Kindergarten, Primarschule 1. bis 6. Klasse inklusive Einführungs- und
-Kleinklassen 4000 Franken je Schuljahr und Lernende.
-b. Ober-, Real- und Sekundarschule 5500 Franken je Schuljahr und Lernende.
+Kleinklassen 4000 Franken je Schuljahr und Lernende;
+b. Ober-, Real- und Sekundarschule 5500 Franken je Schuljahr und Lernende;
 2 Die Schulgelder werden zwischen den Gemeinden direkt abgerechnet.
-3 Der Anteil aus der Einkommens- und Reinertragssteuer wird ausschliesslich für innerkantonale Schüler an die aufnehmende Gemeinde ausgerichtet.
-4 Die Schulgemeinde des Wohnortes ist verpflichtet, weitere Kosten wie für
+3
+Der Anteil aus der Einkommens- und Reinertragssteuer wird ausschliesslich für innerkantonale Schüler an die aufnehmende Gemeinde ausgerichtet.
+4
+Die Schulgemeinde des Wohnortes ist verpflichtet, weitere Kosten wie für
 Kantonsschule, Zahnpflege, zu tragen.
 Art. 4
 Kosten für Sonderschulung
@@ -81,16 +84,20 @@ Sonderschulheimen.
 Art. 5
 Kosten für Weiterbildung der Lehrpersonen
 Die Beitragsleistungen des Kantons an die Kosten der Weiterbildung für
-Lehrpersonen werden im Reglement der Bildungsdirektion über die Weiterbildung geregelt.
+Lehrpersonen werden im Reglement des Departements für Bildung und Kultur (Departement) über die Weiterbildung1) geregelt.
 Art. 6
 Beiträge an Erwachsenenbildung
 Beiträge an die Erwachsenenbildung können nach Artikel 39 Absatz 2 des
 Bildungsgesetzes im Einzelfall gewährt werden.
 Art. 7
 Beiträge an die Weiterbildung von Schulbehörden
-Beiträge an die Weiterbildung von Schulbehörden können nach Antrag des
-Bildungsamtes gewährt werden.
+Beiträge an die Weiterbildung von Schulbehörden können nach Antrag der
+Hauptabteilung Volksschule und Sport gewährt werden.
+1)
+
 2
+
+GS IV C/1/3
 
 Kantonsbeiträge an Bildungskosten/auswärtigen Schulbesuch – V
 
@@ -106,13 +113,14 @@ Art. 9
 Verfahren
 1
 
-Die Bildungsdirektion errechnet den Kantonsbeitrag an die Besoldungen
-der fest gewählten Lehrpersonen aufgrund der Angaben der Schulverwaltungen.
+Das Departement errechnet den Kantonsbeitrag an die Besoldungen der
+fest gewählten Lehrpersonen aufgrund der Angaben der Schulverwaltungen.
 2 Der Kanton leistet sämtliche Prämien für die Schulversicherung zum Voraus und belastet die Schulgemeinden mit den Treffnissen für Lehrpersonen
 und Gemeinde.
 3 Die Kostenabrechnungen für die Schulgesundheits- und Schulzahnpflege
-sind der Bildungsdirektion einzureichen.
-4 Die Bildungsdirektion legt die Eingabetermine für das Abrechnungsverfahren fest.
+sind dem Departement einzureichen.
+4 Das Departement legt die Eingabetermine für das Abrechnungsverfahren
+fest.
 Art. 10
 Auszahlung
 1 Die Auszahlungen gemäss Artikel 2 erfolgen über die Jahresabrechnung
@@ -125,10 +133,14 @@ Der Regierungsrat wird mit dem Vollzug beauftragt.
 Art. 12
 Inkrafttreten
 1 Diese Verordnung tritt auf den 1. August 2002 in Kraft und wird erstmals für
+
 die Jahresrechnungen 2002 angewendet.
 2 Die Verordnung vom 5. Dezember 1984 über Beiträge an die Kosten der
 Volksschule wird aufgehoben.
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 5, 7, 9 Abs. 1, 3 und 4 in Kraft ab LG 2006
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 3
