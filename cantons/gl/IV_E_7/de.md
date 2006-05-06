@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV E/7"
 title: "Reglement über die Ausrichtung von Stipendien und Studiendarlehen"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/37396/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/37398/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7404"
 format: "pdf"
 ---
@@ -138,7 +138,7 @@ Berechnung der Stipendien
 Bei der Festlegung der Stipendien wird von den anerkannten Ausbildungskosten ausgegangen, wobei diese jeweils höchstens bis zum folgenden
 Betrag berücksichtigt werden:
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 3
 
@@ -164,19 +164,20 @@ Medizinstudium 16 Semester stipendiert. Beim Wechsel der Ausbildungsrichtung kan
 Stipendien so lange gewährt, bis die zuerst begonnene Ausbildung ordentlicherweise abgeschlossen werden könnte (Art. 4 Abs. 2 Stipendienverordnung).
 Art. 15
 Besonders hohe Ausbildungskosten
-Bei ausserordentlich hohen Ausbildungskosten, insbesondere durch Schulund Studiengebühren und Lehrmittel, kann die Erziehungsdirektion auf
-schriftliches Gesuch hin höhere Stipendien gewähren.
+Bei ausserordentlich hohen Ausbildungskosten, insbesondere durch Schulund Studiengebühren und Lehrmittel, kann das Departement für Bildung
+und Kultur (Departement) auf schriftliches Gesuch hin höhere Stipendien
+gewähren.
 Art. 16
 Bezugsberechtigung
 Zum Bezug von Stipendien ist berechtigt, wer die Bedingungen nach Artikel 7 der Stipendienverordnung erfüllt und eine im Artikel 2 der Stipendienverordnung genannte Ausbildung absolviert.
 Art. 17
 Auszahlung
 1 Der Stipendienbetrag wird auf 100 Franken auf- bzw. abgerundet.
-2 Das Minimalstipendium beträgt 600 Franken und wird noch ausgerichtet,
+2
+Das Minimalstipendium beträgt 600 Franken und wird noch ausgerichtet,
 wenn der errechnete Betrag über 400 Franken liegt.
 3 Die Auszahlung des Stipendiums erfolgt erst nach Absolvierung eines ersten Semesters.
-4
-Die Stipendien werden nur für die ausgeschriebene Abrechnungsperiode
+4 Die Stipendien werden nur für die ausgeschriebene Abrechnungsperiode
 ausgerichtet.
 
 4
@@ -193,8 +194,8 @@ nicht möglich.
 Art. 18
 Anlehren, Vorkurse, Fernkurse
 1
-Für Anlehren werden nur Stipendien ausgerichtet, wenn der Vertrag vom
-Kantonalen Amt für Berufsbildung genehmigt worden ist.
+Für Anlehren werden nur Stipendien ausgerichtet, wenn der Vertrag von
+der Fachstelle für Berufsbildung genehmigt worden ist.
 2 Vorkurse für eine berufliche Ausbildung werden für die Maximaldauer von
 einem Jahr stipendiert, wenn sie für die nachfolgende Berufslehre vorgeschrieben sind. Voraussetzung für die Stipendierung ist der tatsächliche
 Beginn der Berufslehre. Für Vorkurse, welche durch Schulangebote im Kanton Glarus (10. Schuljahr, Hauswirtschaftlicher Jahreskurs) gleichwertig
@@ -202,7 +203,7 @@ abgedeckt werden, können keine Stipendien gewährt werden.
 3 Vorkurse zu einer höheren Ausbildung werden für die Dauer von höchstens
 einem Semester stipendiert. Voraussetzung dazu ist die anschliessende
 Aufnahme des vorbereiteten Studiums.
-4 Fernkurse werden in der Regel nicht stipendiert. Ueber Ausnahmen entscheidet die Erziehungsdirektion.
+4 Fernkurse werden in der Regel nicht stipendiert. Über Ausnahmen entscheidet das Departement.
 
 Art. 19
 Weiterbildungskurse
@@ -224,7 +225,7 @@ Art. 21
 Schulpflichtige Kinder und Kleinkinder
 Für schulpflichtige Kinder und Kleinkinder können keine Kosten abgezogen
 werden.
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 5
 
@@ -249,12 +250,13 @@ Der Regierungsrat kann die in Franken festgelegten Beträge den veränderten Ver
 7. Studiendarlehen
 Art. 25
 Voraussetzungen
-1 Bei Zweitausbildungen werden Studiendarlehen anstelle von Stipendien
+1
+
+Bei Zweitausbildungen werden Studiendarlehen anstelle von Stipendien
 gewährt. In Härtefällen und bei Ausbildungen, die nur als Zweitausbildungen
 absolviert werden können, kann von diesem Grundsatz abgewichen werden.
 2 Ausnahmsweise können Studiendarlehen auch als Ergänzung zu Stipendien gewährt werden, wenn diese zur finanziellen Bewältigung der ordentlichen Ausbildungszeit nicht ausreichen. In der Regel müssen die formellen
 Voraussetzungen als Stipendiaten gemäss den Artikeln 7 und 8 der Stipendienverordnung erfüllt sein.
-
 Art. 26
 Höhe
 Die Maximalhöhe der jährlich bewilligten Studiendarlehen beträgt:
@@ -262,16 +264,17 @@ Die Maximalhöhe der jährlich bewilligten Studiendarlehen beträgt:
 werden und
 – 13 000 Franken, wenn die Darlehen als Ersatz von Stipendien gewährt
 werden.
+Art. 27
+Verzinsung
+Die Studiendarlehen werden durch die Staatskasse ausbezahlt. Nach
+Abschluss des Studiums haben die Schuldner die Darlehen zum Zinssatz,
 6
 
 Stipendienreglement
 
 IV E/7
 
-Art. 27
-Verzinsung
-Die Studiendarlehen werden durch die Staatskasse ausbezahlt. Nach Abschluss des Studiums haben die Schuldner die Darlehen zum Zinssatz, den
-die Glarner Kantonalbank für eine erste Hypothek verrechnet, zu verzinsen.
+den die Glarner Kantonalbank für eine erste Hypothek verrechnet, zu verzinsen.
 Art. 28
 Rückzahlungen
 Die Rückzahlungspflicht des Studiendarlehens beginnt spätestens fünf
@@ -285,15 +288,15 @@ Verzichtet der Kanton ganz oder teilweise auf die Rückzahlung eines Studiendarl
 
 8. Informationspflicht
 Art. 30
-Die Erziehungsdirektion orientiert die Oeffentlichkeit über die Stipendienund Studiendarlehensmöglichkeiten durch jährlich zweimalige (Frühjahr und
+Das Departement orientiert die Öffentlichkeit über die Stipendien- und
+Studiendarlehensmöglichkeiten durch jährlich zweimalige (Frühjahr und
 Herbst) Publikation im Amtsblatt des Kantons Glarus.
 
-9. Inkrafttreten, Uebergangsbestimmungen
+9. Inkrafttreten, Übergangsbestimmungen
 Art. 31*
 1 Dieses Reglement tritt auf den 1. März 2001 in Kraft.
-2
+2 Auf diesen Zeitpunkt wird das Reglement vom 15. Februar 1994 über die
 
-Auf diesen Zeitpunkt wird das Reglement vom 15. Februar 1994 über die
 Ausrichtung von Stipendien und Studiendarlehen aufgehoben.
 3
 Alle laufenden Stipendien werden nach dem Reglement vom 15. Februar
@@ -302,11 +305,13 @@ eintreten würde. Andernfalls wird mit der Frühjahrsabrechnung 2001 das
 vorliegende Reglement angewendet.
 4 Die Auszahlung aller laufenden sowie der neuen Stipendien wird ab
 1. Januar 2004 bis Ende 2007 um 1000 Franken gekürzt.
-Aenderung des Reglements:
+Änderungen des Reglements:
 RR 11. Nov. 2003 (SBE 9. Bd. Heft 1 S. 26)
 Art. 31 Abs. 4 (n) in Kraft ab 1. Januar 2004
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 15, 18 Abs. 1 und 4, 30 in Kraft ab LG 2006
 
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 7
 
