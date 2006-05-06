@@ -1,17 +1,21 @@
 ---
 jurisdiction: "GL"
 number: "VI C/4/1"
-title: "Gebührentarif für die Polizeivorsteher"
+title: "Gebührentarif für die Einwohnerkontrollen"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/36663/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7303"
 format: "pdf"
 ---
 
 VI C/4/1
-Gebührentarif für die Polizeivorsteher
+Gebührentarif für die Einwohnerkontrollen
 (Erlassen vom Regierungsrat am 2. März 2004)
+
+Der Regierungsrat,
+gestützt auf Artikel 99 b der Kantonsverfassung1) und Artikel 14 des Gesetzes vom 1. Mai 1983 über Niederlassung und Aufenthalt2),
+verordnet:
 
 I.
 Die Polizeivorsteher sind berechtigt, folgende Gebühren zu erheben:
@@ -60,10 +64,22 @@ obigen Tarifen hinzuzurechnen.
 Aufwendungen (Wohnsitzbestätigungen usw.) werden
 zusätzlich belastet.
 
+1) GS I A/1/1
+2)
+
+GS I C/21/2
+
+7. 5. 2006 – 30/31
+
+1
+
+VI C/4/1
+
+Einwohnerkontrollen – Gebührentarif
+
 II.
 Die Polizeivorsteher dürfen für ihre Bemühungen folgende Provisionen verrechnen:
-1. für den Einzug der Jagdpatente, pro Patent
-15 Franken
+1. . . . . . .**
 2. für die Ausstellung von (Jugend-) Fischereipatenten,
 pro Patent
 10 Prozent, höchstens 15 Franken
@@ -73,4 +89,10 @@ pro Patent
 III.
 Dieser Tarif tritt auf den 1. Juli 2004 in Kraft und ersetzt den Gebührentarif
 für die Polizeivorsteher vom 19. November 1991.
-1. 7. 2004 – 29
+Änderung des Gebührentarifs:
+RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
+Titel, Ingress (n), Ziff. II 1. (+) in Kraft ab Landsgemeinde 2006
+
+** Aufgehoben RR 21. März 2006 per LG 2006
+
+2
