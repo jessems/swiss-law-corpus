@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/10"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2001-10-01"
-source: "https://www.lexfind.ch/tolv/33151/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6775"
 format: "pdf"
 ---
@@ -39,19 +39,19 @@ ZGB) der unterhaltsberechtigten Person tragen nach Massgabe dieser Verordnung di
 Art. 3
 Leistungen des Kantons
 1
-
-Der Kantonale Sozialdienst entscheidet nach Massgabe dieser Verordnung
-im Einzelfall über die Gesuche um Inkassohilfe und Bevorschussung. Insbesondere trifft er die notwendigen Massnahmen für die Inkassohilfe, richtet
-bewilligte Vorschüsse aus und berät die antragstellenden Personen.
-2 Der Kanton beteiligt sich nach Massgabe dieser Verordnung an den Aufwendungen des Kantonalen Sozialdienstes.
-3 Die Kantonale Alimenteninkassostelle gewährt den örtlichen Sozialbehörden Einsicht in die Akten derjenigen Fälle, bei denen sie zur Uebernahme
-der Kosten gemäss Artikel 2 zuständig sind.
+Die Hauptabteilung Soziales (Hauptabteilung) entscheidet nach Massgabe
+dieser Verordnung im Einzelfall über die Gesuche um Inkassohilfe und
+Bevorschussung. Insbesondere trifft er die notwendigen Massnahmen für
+die Inkassohilfe, richtet bewilligte Vorschüsse aus und berät die antragstellenden Personen.
+2 Der Kanton beteiligt sich nach Massgabe dieser Verordnung an den Aufwendungen der Hauptabteilung.
+3 Die Kantonale Alimenteninkassostelle gewährt den örtlichen Sozialbehörden Einsicht in die Akten derjenigen Fälle, bei denen sie zur Übernahme der
+Kosten gemäss Artikel 2 zuständig sind.
 
 1)
 
 GS VIII E/21/3
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 1
 
@@ -63,11 +63,11 @@ Zweiter Abschnitt: Inkassohilfe
 Art. 4
 Inkasso
 Vernachlässigt eine Person ihre Unterhaltspflicht gegenüber ihren Kindern
-oder dem geschiedenen Ehepartner, leistet der Kantonale Sozialdienst bei
-der Vollstreckung des Unterhaltsanspruches in geeigneter Weise Hilfe.
+oder dem geschiedenen Ehepartner, leistet die Hauptabteilung bei der Vollstreckung des Unterhaltsanspruches in geeigneter Weise Hilfe.
 Art. 5
 Vorgehen
-Bei Gewährung der Inkassohilfe trifft der Kantonale Sozialdienst die geeigneten Massnahmen für das Alimenteninkasso.
+Bei Gewährung der Inkassohilfe trifft die Hauptabteilung die geeigneten
+Massnahmen für das Alimenteninkasso.
 
 Dritter Abschnitt: Bevorschussung von Unterhaltsbeiträgen
 I. Grundsatz, Gegenstand und Umfang
@@ -132,7 +132,7 @@ d. die Eltern des unterhaltsberechtigten Kindes zusammen wohnen;
 e. der Unterhalt des Kindes anderweitig gesichert ist;
 f. die erforderlichen Unterlagen und Auskünfte vorenthalten werden;
 g. dem Kind zuzumuten ist, seinen Unterhalt selbstständig zu bestreiten.
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 3
 
@@ -147,11 +147,13 @@ Ausschluss im Besonderen
 Mittel des unmündigen Kindes günstige Verhältnisse vor, besteht kein
 Anspruch auf Bevorschussung. Dasselbe gilt, wenn der vor Erreichen der
 Mündigkeit obhutsberechtigte Elternteil eines mündigen Kindes in günstigen Verhältnissen lebt.
-2 Die finanziellen Verhältnisse eines gemäss Artikel 278 Absatz 2 ZGB beistandspflichtigen Stiefelternteiles oder eines Konkubinatspartners werden
+2
+Die finanziellen Verhältnisse eines gemäss Artikel 278 Absatz 2 ZGB beistandspflichtigen Stiefelternteiles oder eines Konkubinatspartners werden
 nach Massgabe von Artikel 14 mit berücksichtigt.
 Art. 14
 Günstige Verhältnisse
 1 Günstige Verhältnisse im Sinne von Artikel 13 liegen vor, wenn:
+
 a. das steuerbare Einkommen des alleinstehenden obhutsberechtigten
 Elternteils unter Einschluss der Einkünfte des Kindes den Betrag von
 41 500 Franken plus 3500 Franken pro Kind übersteigt;
@@ -162,14 +164,13 @@ eheähnlichen Verhältnissen lebenden obhutsberechtigten Elternteils
 unter Einschluss der finanziellen Mittel des Kindes und des Stiefelternteils oder des Konkubinatspartners den Betrag von 120 000 Franken übersteigt. Der Wert des selbstbewohnten Teils der Wohnliegenschaft wird in
 der Regel nicht angerechnet.
 2
-Die Fürsorgedirektion kann im Rahmen der Teuerung die Grenzwerte
-gemäss den Buchstaben a – c anpassen.
-
+Das Departement für Volkswirtschaft und Inneres (Departement) kann im
+Rahmen der Teuerung die Grenzwerte gemäss den Buchstaben a – c anpassen.
 Art. 15
 Härtefälle
 Liegen beim Anspruchsberechtigten oder dessen gesetzlichem Vertreter
-drückende Verhältnisse wie zum Beispiel hohe Ausbildungs- oder Krankheitskosten vor, so kann der Kantonale Sozialdienst von den Bestimmungen
-dieses Abschnittes abweichende Verfügungen treffen.
+drückende Verhältnisse wie zum Beispiel hohe Ausbildungs- oder Krankheitskosten vor, so kann die Hauptabteilung von den Bestimmungen dieses
+Abschnittes abweichende Verfügungen treffen.
 Art. 16
 Unangemessene Unterhaltsbeiträge
 Entsprach die Höhe des vereinbarten Unterhaltsbeitrages zum Zeitpunkt der
@@ -184,12 +185,14 @@ Vierter Abschnitt: Verfahren
 Art. 17
 Gesuchstellende Personen; Hilfestellung
 1
-
 Gesuche um Leistungen gemäss dieser Verordnung können durch den
 gesetzlichen Vertreter des Kindes oder durch das mündige Kind selbst
-sowie durch den unterhaltsberechtigten Ehegatten beim Kantonalen Sozialdienst eingereicht werden.
+sowie durch den unterhaltsberechtigten Ehegatten bei der Hauptabteilung
+eingereicht werden.
 2
-Der Kantonale Sozialdienst leistet dem Gesuchsteller bei der Zusammenstellung der notwendigen Unterlagen nötigenfalls Beistand.
+Die Hauptabteilung leistet dem Gesuchsteller bei der Zusammenstellung
+der notwendigen Unterlagen nötigenfalls Beistand.
+
 Art. 18
 Gesuch
 1 Dem Gesuch um Inkassohilfe sind die Rechtstitel, aus denen der Anspruch
@@ -205,17 +208,18 @@ Inkassohilfe eingereicht werden.
 
 Art. 19
 Prüfung
-1 Der Kantonale Sozialdienst prüft das eingereichte Gesuch und die beigelegten Unterlagen. Er hat, soweit erforderlich, weitere Abklärungen anzustellen.
+1 Die Hauptabteilung prüft das eingereichte Gesuch und die beigelegten
+Unterlagen. Er hat, soweit erforderlich, weitere Abklärungen anzustellen.
 2
-Der Kantonale Sozialdienst ist berechtigt, bei den zuständigen Stellen von
+Die Hauptabteilung ist berechtigt, bei den zuständigen Stellen von
 Gemeinde und Kanton Erkundigungen über die Einkommensverhältnisse
 des Unterhaltsberechtigten und dessen gesetzlichen Vertreters einzuholen.
 
 Art. 20
 Auskunftspflicht
 Der Gesuchsteller ist verpflichtet, über die zur Beurteilung seines Gesuches
-massgeblichen Verhältnisse wahrheitsgetreu Auskunft zu geben und erhebliche Aenderungen zu melden.
-1. 7. 2001– 26
+massgeblichen Verhältnisse wahrheitsgetreu Auskunft zu geben und erhebliche Änderungen zu melden.
+7. 5. 2006 – 30/31
 
 5
 
@@ -225,18 +229,16 @@ Inkassohilfe, Bevorschussung Unterhaltsbeiträge – V
 
 Art. 21
 Entscheid
-Der Kantonale Sozialdienst erlässt über die Bewilligung des Gesuches eine
-Verfügung, die nebst dem Gesuchsteller auch der Sozialbehörde der
-gemäss Artikel 2 kostenpflichtigen Fürsorgegemeinde zuzustellen ist.
+Die Hauptabteilung erlässt über die Bewilligung des Gesuches eine Verfügung, die nebst dem Gesuchsteller auch der Sozialbehörde der gemäss
+Artikel 2 kostenpflichtigen Fürsorgegemeinde zuzustellen ist.
 Art. 22
 Veränderte Verhältnisse
 1
 
 Bei Veränderung der Verhältnisse sind die Voraussetzungen neu zu überprüfen.
 2
-Der Kantonale Sozialdienst hat zudem von Amtes wegen jedes Jahr
-abzuklären, ob die Voraussetzungen der Bevorschussung noch gegeben
-sind.
+Die Hauptabteilung hat zudem von Amtes wegen jedes Jahr abzuklären,
+ob die Voraussetzungen der Bevorschussung noch gegeben sind.
 
 Fünfter Abschnitt: Finanzielles
 Art. 23
@@ -245,9 +247,9 @@ Kostentragung
 gehen in erster Linie zu Lasten des Schuldners des Unterhaltsbeitrages und,
 soweit sie von diesem nicht erhältlich zu machen sind, zu Lasten der
 gemäss Artikel 2 kostenpflichtigen Fürsorgegemeinde.
-2 Die Verteilung der Kosten für die eigenen Leistungen des Kantonalen
-Sozialdienstes, die nicht durch die Gebühren gemäss Artikel 26 gedeckt
-sind, richtet sich nach Artikel 13 Absatz 4 SHG.
+2 Die Verteilung der Kosten für die eigenen Leistungen der Hauptabteilung,
+die nicht durch die Gebühren gemäss Artikel 26 gedeckt sind, richtet sich
+nach Artikel 13 Absatz 4 SHG.
 
 Art. 24
 Rückforderungen beim Schuldner
@@ -261,9 +263,10 @@ ausgerichteten Vorschüssen, in zweiter Linie mit den Inkassokosten zu verrechne
 
 Art. 25
 Rückerstattungen des Gesuchstellers
-1 Bezahlt der Schuldner bevorschusste Unterhaltsbeiträge direkt an das
-Kind oder an andere Berechtigte, so sind die Vorschüsse dem bevorschussenden Gemeinwesen zurückzuerstatten.
+1 Bezahlt
 
+der Schuldner bevorschusste Unterhaltsbeiträge direkt an das
+Kind oder an andere Berechtigte, so sind die Vorschüsse dem bevorschussenden Gemeinwesen zurückzuerstatten.
 6
 
 Inkassohilfe, Bevorschussung Unterhaltsbeiträge – V
@@ -275,7 +278,7 @@ VIII E/21/10
 sind, dürfen weder vom Kind noch vom nicht verpflichteten Elternteil
 zurückgefordert werden.
 3
-Ein allfälliger Ueberschuss ist, soweit Unterhaltsbeiträge offen sind, dem
+Ein allfälliger Überschuss ist, soweit Unterhaltsbeiträge offen sind, dem
 Unterhaltsberechtigten abzuliefern.
 4
 Im Weiteren bleibt die Verpflichtung zur Rückerstattung unrechtmässig
@@ -283,24 +286,26 @@ bezogener Leistungen vorbehalten. Diese sind zum ordentlichen Verzugszinssatz zu
 Art. 26
 Gebühren
 1
-Der Kantonale Sozialdienst kann nach Massgabe der nachfolgenden Bestimmungen für seine Leistungen bei Inkassohilfe und Bevorschussung
-angemessene Gebühren erheben.
+Die Hauptabteilung kann nach Massgabe der nachfolgenden Bestimmungen für seine Leistungen bei Inkassohilfe und Bevorschussung angemessene Gebühren erheben.
 2 Die Gebühren sind dem Schuldner aufzuerlegen.
 3 Für den Gesuchsteller ist die gewährte Hilfe bei Kinderunterhaltsansprüchen unentgeltlich (Art. 290 ZGB). Für die Inkassohilfe von Ehegattenunterhaltsbeiträgen hat er nur dann Gebühren zu bezahlen, wenn bei ihm günstige Verhältnisse gemäss Artikel 14 vorliegen und wenn diese nicht beim
 Schuldner erhältlich gemacht werden können.
-4 Der Regierungsrat regelt die Gebührenhöhe. Sie hat sich nach den Aufwendungen des Kantonalen Sozialdienstes zu richten.
+4 Der Regierungsrat regelt die Gebührenhöhe. Sie hat sich nach den Aufwendungen der Hauptabteilung zu richten.
 
 Art. 27
 Abrechnung mit den Fürsorgegemeinden
 1 Die Zahlungen werden zunächst aus dem Ausgleichsfonds für Fürsorgegemeinden bezogen.
-2 Der Kantonale Sozialdienst erstellt jährlich zu Handen der Fürsorgegemeinden eine Abrechnung über die Bevorschussungszahlungen, die inkassierten Unterhaltsbeiträge, seine eigenen Aufwendungen und die dafür
-bezogenen Gebühren. Aus der Abrechnung müssen die finanziellen Vorgänge der einzelnen Fälle ersichtlich sein.
+2 Die Hauptabteilung erstellt jährlich zu Handen der Fürsorgegemeinden
+eine Abrechnung über die Bevorschussungszahlungen, die inkassierten
+Unterhaltsbeiträge, ihre eigenen Aufwendungen und die dafür bezogenen
+Gebühren. Aus der Abrechnung müssen die finanziellen Vorgänge der einzelnen Fälle ersichtlich sein.
 3 Mit der Zustellung der Abrechnung werden die Fürsorgegemeinden zur
 Zahlung ihrer Kostenanteile (Art. 23) an den Ausgleichsfonds aufgefordert.
-4 Die Aufwendungen des Kantonalen Sozialdienstes abzüglich der eingegangenen Gebühren gemäss Artikel 26 wird mit der separaten Abrechnung zwischen Fürsorgegemeinden und Kantonalem Sozialdienst gemäss
-Artikel 13 SHG abgerechnet.
+4 Die Aufwendungen der Hauptabteilung abzüglich der eingegangenen
+Gebühren gemäss Artikel 26 wird mit der separaten Abrechnung zwischen
+Fürsorgegemeinden und Hauptabteilung gemäss Artikel 13 SHG abgerechnet.
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 7
 
@@ -312,11 +317,12 @@ Sechster Abschnitt: Schlussbestimmungen
 Art. 28
 Beschwerde
 1
-Gegen Verfügungen des Kantonalen Sozialdienstes kann binnen 30 Tagen
-bei der Fürsorgedirektion Beschwerde erhoben werden. Der Sozialbehörde
-der gemäss Artikel 2 kostenpflichtigen Fürsorgegemeinde steht das Beschwerderecht zu.
-2 Gegen Beschwerdeentscheide der Fürsorgedirektion kann binnen 30
-Tagen Beschwerde beim Verwaltungsgericht erhoben werden.
+Gegen Verfügungen der Hauptabteilung kann binnen 30 Tagen beim
+Departement Beschwerde erhoben werden. Der Sozialbehörde der gemäss
+Artikel 2 kostenpflichtigen Fürsorgegemeinde steht das Beschwerderecht
+zu.
+2 Gegen Beschwerdeentscheide des Departements kann binnen 30 Tagen
+Beschwerde beim Verwaltungsgericht erhoben werden.
 
 Art. 29
 Inkrafttreten
@@ -326,17 +332,20 @@ Inkrafttreten
 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 11. Februar 1987 über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen
 für Kinder aufgehoben.
 
-Siebter Abschnitt: Uebergangsbestimmungen
+Siebter Abschnitt: Übergangsbestimmungen
 Art. 30
 1
 
-Für neue Anträge ist der Kantonale Sozialdienst ab 1. Oktober 2001 zuständig.
-2 Verfügungen der kommunalen Sozialbehörden, welche vor Inkrafttreten
+Für neue Anträge ist die Hauptabteilung ab 1. Oktober 2001 zuständig.
+Verfügungen der kommunalen Sozialbehörden, welche vor Inkrafttreten
 dieser Verordnung erlassen wurden, bleiben in Kraft. Ihr Vollzug geht mit
-Inkrafttreten dieser Verordnung gemeindeweise gemäss einem Uebernahmeplan an den Kantonalen Sozialdienst über.
-3
-Bis zur Uebernahme der bestehenden Verfügungen durch den Kantonalen
-Sozialdienst sind die örtlichen Sozialbehörden weiterhin zuständig. Die
-Uebernahmen sind bis Ende 2001 abzuschliessen.
+Inkrafttreten dieser Verordnung gemeindeweise gemäss einem Übernahmeplan an die Hauptabteilung über.
+3 Bis zur Übernahme der bestehenden Verfügungen durch die Hauptabteilung sind die örtlichen Sozialbehörden weiterhin zuständig. Die Übernahmen sind bis Ende 2001 abzuschliessen.
+2
+
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 3 Abs. 1 und 2, 4, 5, 14 Abs. 2, 15, 17, 19, 21, 22 Abs. 2, 23 Abs. 2, 26
+Abs. 1 und 4, 27 Abs. 2 und 4, 28, 30 in Kraft ab LG 2006
 
 8
