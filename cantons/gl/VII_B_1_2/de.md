@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII B/1/2"
 title: "Bauverordnung"
 lang: "de"
-version: "2000-09-01"
-source: "https://www.lexfind.ch/tolv/33182/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6778"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ I. Bauvorschriften
 A. Vermeidung von baulichen Barrieren für Behinderte
 Art. 1
 Allgemeine Massnahmen
-1 Bei der Errichtung und bei wesentlichen Aenderungen von Bauten und
+1 Bei der Errichtung und bei wesentlichen Änderungen von Bauten und
 Anlagen sind bauliche Barrieren für Behinderte nach Möglichkeit zu vermeiden. Die Ansprüche der einzelnen Behindertengruppen sind gegeneinander
 abzuwägen.
 2 Wohnbauten sind, unter der Voraussetzung, dass nicht unverhältnismässige Kosten entstehen, so zu gestalten, dass eine spätere Anpassung an die
@@ -60,12 +60,13 @@ VII B/1/2
 
 Bauverordnung
 
-3 Bei der Errichtung und Aenderung von öffentlichen Bauten und Anlagen
+3 Bei der Errichtung und Änderung von öffentlichen Bauten und Anlagen und
 
-und solchen mit grossem Publikumsverkehr sind die Anforderungen der
-Norm SN 521500, behindertengerechtes Bauen, der Schweizerischen Zentralstelle für Baurationalisierung CRB (Ausgabe 1988) einzuhalten. Den Nachweis über die Einhaltung hat der Gesuchsteller zu erbringen. Zustimmende
-Gutachten von Organisationen, welche sich zur Hauptsache mit dem Bauen
-für Behinderte befassen, werden als Nachweis anerkannt.
+solchen mit grossem Publikumsverkehr sind die Anforderungen der Norm SN
+521500, behindertengerechtes Bauen, der Schweizerischen Zentralstelle für
+Baurationalisierung CRB (Ausgabe 1988) einzuhalten. Den Nachweis über
+die Einhaltung hat der Gesuchsteller zu erbringen. Zustimmende Gutachten
+von Organisationen, welche sich zur Hauptsache mit dem Bauen für Behinderte befassen, werden als Nachweis anerkannt.
 
 B. Vorschriften für Bauten mit Wohn- und Arbeitsräumen
 Art. 3
@@ -109,11 +110,11 @@ D. Vorschriften für Bauten an öffentlichen Strassen
 Art. 9
 Dachwasser, Schnee und Eis
 1 An Gebäuden, welche unmittelbar an öffentlichen Strassen stehen, muss
-
 das Dachwasser gefasst und in geschlossener Leitung abgeführt werden.
 2 Der Eigentümer eines an einer öffentlichen Strasse stehenden Gebäudes
 hat Vorkehrungen zu treffen, dass Schnee oder Eis nicht vom Dach auf die
 Strasse abrutschen kann.
+
 E. Lärmschutz und Lebensmittelpolizei
 Art. 10
 Lärmschutz
@@ -142,7 +143,7 @@ Art. 12 *
 Geltungsbereich
 1
 
-Diese Vorschriften finden bei der Errichtung oder Aenderung von Verkaufseinheiten des Detailhandels (Einkaufszentren) Anwendung, sofern deren gesamte Nettoladenfläche 1000 m2 und mehr beträgt.
+Diese Vorschriften finden bei der Errichtung oder Änderung von Verkaufseinheiten des Detailhandels (Einkaufszentren) Anwendung, sofern deren gesamte Nettoladenfläche 1000 m2 und mehr beträgt.
 2
 Ausgenommen sind einmalige Erweiterungen, bei denen der Zuwachs an
 Nettoladenfläche nicht mehr als 20 Prozent ausmacht.
@@ -227,8 +228,8 @@ Bauverordnung
 
 – die Fassadenpläne im Massstab 1:100 mit genauer Angabe der Höhenlage des Erdgeschossbodens gegenüber dem bestehenden Terrain sowie
 der neue Terrainverlauf mit Anschüttungen und Abgrabungen.
-2 Bei Aenderung von Bauten und Anlagen ist der Zustand vor und nach der
-beabsichtigten Aenderung darzustellen.
+2 Bei Änderung von Bauten und Anlagen ist der Zustand vor und nach der
+beabsichtigten Änderung darzustellen.
 3 Bei Bauten und Anlagen in Kernzonen oder in Schutzzonen ist bei den
 Fassadenplänen die unmittelbare Umgebung, insbesondere die benachbarten Gebäude, miteinzubeziehen. Zudem können die Gemeinden Perspektiven oder Fotomontagen verlangen.
 4 Aus den Plänen müssen ersichtlich sein: Konstruktionsstärken, Stockwerkskoten, Raumhöhen, Treppen- und Korridorbreiten, Innenmasse und Zweckbestimmung der einzelnen Räume, Fenstergrössen.
@@ -240,12 +241,12 @@ Angaben über die technischen Anlagen wie Heizungen, sanitäre Einrichtungen, An
 Art. 20
 Gesuche für Ausnahmebewilligungen; besondere Nachweise
 1
+
 Gesuche für Ausnahmebewilligungen, insbesondere gemäss den Artikeln 11
 Absatz 3, 27 Absatz 4, 34, 35 und 36 des Raumplanungs- und Baugesetzes,
 sind zu begründen und zusammen mit dem Baugesuch einzureichen.
 2 Wenn für die Erteilung der Baubewilligung besondere Nachweise notwendig sind, so sind diese Bestandteile des Baugesuches und zusammen mit
 diesem einzureichen.
-
 Art. 21
 Weitere Unterlagen
 1
@@ -264,15 +265,14 @@ VII B/1/2
 
 Art. 22
 Anzahl und Form der Unterlagen
-1 Alle
-
-Unterlagen sind grundsätzlich dreifach einzureichen, wobei je ein
+1 Alle Unterlagen sind grundsätzlich dreifach einzureichen, wobei je ein
 Exemplar der Unterlagen mit dem Entscheid über die Baubewilligung dem
 Bauherrn zurückgegeben wird.
 2 Die Einforderung von mehr als drei Exemplaren der Unterlagen aufgrund
 spezieller Vorschriften oder von Vorschriften der Gemeinden bleibt vorbehalten.
 3 Pläne, Berichte und Nachweise sind zu datieren und vom Bauherrn sowie
 vom Architekten oder Ingenieur zu unterzeichnen. Berichte und Pläne (gefaltet) sind im Format A4 einzureichen.
+
 Art. 23
 Baugesuchsformular; Nummerierung
 1 Für alle Baugesuche sind die durch den Regierungsrat genehmigten Bau-
@@ -282,18 +282,19 @@ gesuchsformulare zu verwenden. Diese Formulare können bei den Gemeindekanzleien
 fortlaufend zu nummerieren; die entsprechenden Entscheide über die Baubewilligung erhalten die gleichen Nummern wie das Baugesuch.
 Art. 24
 Stellungnahmen zu Gesuchen für Ausnahmebewilligungen
-Die Stellungnahmen der Gemeinderäte zu Gesuchen für Ausnahmebewilligungen gemäss den Artikeln 11 Absatz 3, 35 und 36 des Raumplanungsund Baugesetzes sind der Baudirektion im Rahmen des Vorprüfungsverfahrens vorzulegen.
+Die Stellungnahmen der Gemeinderäte zu Gesuchen für Ausnahmebewilligungen gemäss den Artikeln 11 Absatz 3, 35 und 36 des Raumplanungsund Baugesetzes sind dem Departement für Bau und Umwelt (Departement)
+im Rahmen des Vorprüfungsverfahrens vorzulegen.
 Art. 25
 Eröffnung des Entscheides
 Der Entscheid über das Baugesuch und die öffentlich-rechtlichen Einsprachen ist dem Gesuchsteller und den Einsprechern sofort nach Abschluss
 des Verfahrens zu eröffnen. Gleichzeitig ist eine Kopie des Entscheides mit
-einem Exemplar des Baugesuches sowie allen Beilagen dem kantonalen
-Hoch- und Tiefbauamt, Abteilung Hochbau, zuzustellen.
+einem Exemplar des Baugesuches sowie allen Beilagen der Hauptabteilung
+Hochbau zuzustellen.
 Art. 26
 Archivierung
 Baubewilligungen und Baugesuchsakten sind bei der Gemeinde und beim
 Kanton während 30 Jahren zu archivieren.
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 7
 
@@ -304,7 +305,7 @@ Bauverordnung
 Art. 27
 Mitteilung der Verwirkung der Baubewilligung
 Baubewilligungen, deren Gültigkeit vom Gemeinderat verlängert wurde,
-sowie solche, die unbenutzt abgelaufen sind, sind der Baudirektion innert
+sowie solche, die unbenutzt abgelaufen sind, sind dem Departement innert
 Monatsfrist zu melden.
 
 V. Schlussbestimmungen
@@ -322,11 +323,13 @@ Bauten und Anlagen;
 b. die Weisungen vom 8. September 1987 über Baugesuche und Baubewilligungen;
 c. die Verordnung vom 15. Juli 1980 über die Planung und den Bau von
 Einkaufszentren;
-d. die Richtlinien vom 1. April 1981 für die Aenderung von Bauten und
-Anlagen ausserhalb der Bauzone.
+d. die Richtlinien vom 1. April 1981 für die Änderung von Bauten und Anlagen
+ausserhalb der Bauzone.
 
-Aenderung der Verordnung:
+Änderungen der Verordnung:
 RR 22. Aug. 2000 (SBE 7. Bd. Heft 7 S. 283)
 Art. 12 Abs. 3, 14 Abs. 1 in Kraft ab 1. September 2000
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 24, 25, 27 in Kraft ab LG 2006
 
 8
