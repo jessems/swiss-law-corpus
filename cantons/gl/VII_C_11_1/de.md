@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII C/11/1"
 title: "Strassengesetz"
 lang: "de"
-version: "2001-05-06"
-source: "https://www.lexfind.ch/tolv/36086/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7218"
 format: "pdf"
 ---
@@ -116,7 +116,8 @@ mit dieser gleichlaufen;
 c. die mit dem Boden fest verbundenen Signale, Markierungen,
 Verkehrseinrichtungen und -anlagen aller Art, die der Sicherheit und dem flüssigen Ablauf des Verkehrs oder dem Schutz
 der Anlieger dienen, und die Bepflanzung.
-2 Nebenanlagen der Strassen sind Werkhöfe, Park- und Lagerplätze und sonstige Einrichtungen, die überwiegend den Aufgaben der Strassenbauverwaltung dienen.
+2
+Nebenanlagen der Strassen sind Werkhöfe, Park- und Lagerplätze und sonstige Einrichtungen, die überwiegend den Aufgaben der Strassenbauverwaltung dienen.
 2
 
 Strassengesetz
@@ -186,15 +187,6 @@ Flurwege
 
 1 Zu den Güter- und Waldstrassen gehören alle Fahrstrassen,
 
-zu den Flurwegen alle Wege, die nur bestimmten Grundstücken
-und nicht dem öffentlichen Verkehr dienen.
-2
-Güterstrassen, Waldstrassen und Flurwege, welche nicht eine
-besondere Parzelle bilden, sind im Grundbuch als öffentlichrechtliche Beschränkungen oder Dienstbarkeiten bei den belasteten Grundstücken anzumerken.
-3 Waldstrassen sind die nach der Waldgesetzgebung als solche
-bezeichneten Strassen
-Art. 13
-
 7. Sonstige
 öffentliche
 Strassen und
@@ -204,6 +196,14 @@ Privatstrassen
 
 1 Sonstige öffentliche Strassen und öffentlich begangene Privat-
 
+zu den Flurwegen alle Wege, die nur bestimmten Grundstücken
+und nicht dem öffentlichen Verkehr dienen.
+2
+Güterstrassen, Waldstrassen und Flurwege, welche nicht eine
+besondere Parzelle bilden, sind im Grundbuch als öffentlichrechtliche Beschränkungen oder Dienstbarkeiten bei den belasteten Grundstücken anzumerken.
+3 Waldstrassen sind die nach der Waldgesetzgebung als solche
+bezeichneten Strassen
+Art. 13
 strassen sind:
 a. die Landesfusswege, die alten Landstrassen und Passwege
 als gesetzliche Wegrechte zugunsten des Landes Glarus;
@@ -229,15 +229,15 @@ der geschlossenen Ortslage
 
 1 Die geschlossene Ortslage ist der Teil des Gemeindegebietes,
 
+VII. Baunormen
+
+1 Die öffentlichen Strassen sollen ihrer Einreihung und den An-
+
 Art. 15
 der in geschlossener oder offener Bauweise zusammenhängend bebaut ist.
 2 Durch einzelne unbebaute Grundstücke, zur Bebauung ungeeignetes oder entzogenes Gelände oder einseitige Bebauung
 wird der Zusammenhang nicht unterbrochen.
 Art. 16
-VII. Baunormen
-
-1 Die öffentlichen Strassen sollen ihrer Einreihung und den An-
-
 forderungen des Verkehrs entsprechend erstellt oder korrektioniert werden.
 4
 
@@ -249,8 +249,8 @@ VII C/11/1
 
 die minimalen Radien für die Kantons- und Gemeindeverbindungsstrassen sowie die Art des Unterhaltes werden durch den
 Regierungsrat festgesetzt.
-Art. 17
-VIII. Oeffentlicherklärung
+Art. 17 *
+VIII. Öffentlicherklärung
 1. Wirkung
 
 2. Umstufung
@@ -261,7 +261,7 @@ VIII. Oeffentlicherklärung
 
 1
 
-Mit der Oeffentlicherklärung wird eine Strasse in eine
+Mit der Öffentlicherklärung wird eine Strasse in eine
 bestimmte Kategorie eingereiht, und das Strassenterrain wird
 zu Eigentum oder zu einem beschränkten dinglichen Rechte
 enteignet.
@@ -272,10 +272,9 @@ sie in die entsprechende Strassenkategorie auf- oder abzustufen.
 Hat eine Strasse jede Verkehrsbedeutung verloren oder liegen
 überwiegende Gründe des öffentlichen Wohles vor, so ist die
 Strasse duch Verfügung der zuständigen Strassenbaubehörde
-aufzuheben. Mit der Aufhebung fallen Gemeingebrauch widerrufliche Sondernutzungen dahin.
-4 Oeffentlicherklärung, Umstufung und Aufhebung sind durch
-die das Strassenverzeichnis führende Behörde öffentlich
-bekanntzumachen.
+(Art. 83 Abs. 2) aufzuheben. Mit der Aufhebung fallen Gemeingebrauch und widerrufliche Sondernutzungen dahin.
+4 Öffentlicherklärung, Umstufung und Aufhebung sind durch die
+das Strassenverzeichnis führende Behörde öffentlich bekanntzumachen.
 Art. 18
 
 IX. Zuteilung
@@ -294,14 +293,13 @@ X. Strassenverzeichnisse
 
 1 Die Strassenverzeichnisse für die Kantonsstrassen, Gemeinde-
 
-Art. 19
+Art. 19 *
 verbindungsstrassen, alten Landstrassen, Passwege und mit
-Kantonsbeiträgen erstellten Wanderwege werden von der kantonalen Baudirektion, für die übrigen Strassen vom Gemeinderat
+Kantonsbeiträgen erstellten Wanderwege werden vom zuständigen Departement, für die übrigen Strassen vom Gemeinderat
 geführt.
-2
-Der Inhalt und die Art und Weise der Führung der Verzeichnisse
+2 Der Inhalt und die Art und Weise der Führung der Verzeichnisse
 werden durch ein Reglement des Regierungsrates festgelegt.
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 5
 
@@ -323,7 +321,7 @@ den Vorrang vor dem ruhenden Verkehr.
 3 Gemeingebrauch liegt nicht mehr vor, wenn die Strasse nicht
 vorwiegend zum Verkehr, sondern zu andern Zwecken benützt
 wird.
-Art. 21
+Art. 21*
 1
 
 Die Ortsgemeinden können für das Dauerparkieren von
@@ -337,7 +335,7 @@ Die Ortsgemeinden, in denen Gebühren erhoben werden sollen, erlassen die erford
 die Voraussetzung der Gebührenpflicht, die Gebührenhöhe, die
 Modalitäten der Gebührenerhebung und den Vollzug. Die
 betreffenden Gemeindeerlasse bedürfen der Genehmigung
-durch die Polizeidirekton.
+durch das für die Verkehrspolizei zuständige Departement.
 Art. 22
 2. Sondernutzung
 
@@ -351,7 +349,7 @@ und zum Schutze der Strasse erforderlichen Bedingungen und
 Auflagen zu versehen.
 3
 Der Erlaubnisnehmer hat dem Träger der Strassenbaulast alle
-Kosten zu ersetzen, die diesem durch die Sondernutzung entstehen. Ueberdies können Sondernutzungsgebühren erhoben
+Kosten zu ersetzen, die diesem durch die Sondernutzung entstehen. Überdies können Sondernutzungsgebühren erhoben
 werden, bei deren Bemessung auch der wirtschaftliche Vorteil
 der Sondernutzung zu berücksichtigen ist.
 Art. 23
@@ -375,7 +373,8 @@ Art. 24 *
 Absatz 3 des Bundesgesetzes über den Strassenverkehr und
 der Artikel 35 und 36 der Verordnung über die Strassenverkehrsregeln und nach Anhören des Gemeinderates die vorwiegend
 dem Durchgangsverkehr dienenden Kantonsstrassen dem Verkehr mit Motorfahrzeugen reservieren und andere Benützungsarten einschränken oder verbieten.
-2 Ebenso kann er vorwiegend dem land- und forstwirtschaftlichen Verkehr dienende Strassen für den Durchgangsverkehr
+2
+Ebenso kann er vorwiegend dem land- und forstwirtschaftlichen Verkehr dienende Strassen für den Durchgangsverkehr
 mit Motorfahrzeugen sperren. Die einschlägigen Bestimmungen
 des Kantonalen Waldgesetzes1) bleiben vorbehalten.
 Art. 25
@@ -383,11 +382,10 @@ Art. 25
 
 5. Zufahrten
 
-Die Erstellung oder Aenderung einer Zufahrt oder eines Zuganges zu einer öffentlichen Strasse gilt ausserhalb der geschlossenen Ortslage als Sondernutzung und bedarf der Bewilligung der
-zuständigen Strassenbaubehörde. Eine Aenderung liegt auch
-vor, wenn eine Zufahrt gegenüber dem bisherigen Zustand
-einem wesentlich grössern oder andersartigen Verkehr dienen
-soll.
+Die Erstellung oder Änderung einer Zufahrt oder eines Zuganges zu einer öffentlichen Strasse gilt ausserhalb der geschlossenen Ortslage als Sondernutzung und bedarf der Bewilligung der
+zuständigen Strassenbaubehörde. Eine Änderung liegt auch vor,
+wenn eine Zufahrt gegenüber dem bisherigen Zustand einem
+wesentlich grössern oder andersartigen Verkehr dienen soll.
 2 Die Strassenbaubehörde hat vom Erlaubnisnehmer alle Massnahmen hinsichtlich der örtlichen Lage, der Art und Ausgestaltung der Zufahrt zu verlangen, die aus Gründen der Sicherheit
 oder Flüssigkeit des Verkehrs erforderlich sind.
 3 Die Bewilligung ist insbesondere dann zu erteilen, wenn durch
@@ -398,11 +396,12 @@ Strassen
 
 1 Wer
 
+Art. 26
 eine Strasse als Strassenbenützer oder als Strassenanstösser über das übliche Mass hinaus verunreinigt, hat die
 Verunreinigung ohne Aufforderung unverzüglich zu beseitigen.
 2 Die Strassenbaubehörde kann die Verunreinigung auf Kosten
 des Verursachers beseitigen.
-
+Art. 27
 7. Vorschriften
 zum Schutze
 der öffentlichen Strassen
@@ -413,11 +412,6 @@ andere Gegenstände so zu befördern, dass dadurch die
 Strasse beschädigt werden kann;
 b. in die Strassenentwässerungsanlagen Flüssigkeiten aller Art
 ohne Bewilligung der Strassenbaubehörde einzuleiten.
-
-Art. 26
-
-Art. 27
-
 1)
 
 GS IX E/1/1
@@ -452,8 +446,7 @@ erkannten Regeln der Strassenbaukunst zu beachten. Ebenso
 sind die Belange des Umwelt-, Natur-, Landschafts- und Ortsbildschutzes angemessen zu berücksichtigen.
 4 Beim Wechsel der Strassenbaulast hat der bisherige Träger
 4. Wechsel
-der Strassendafür
-einzustehen, dass er ihr in dem durch die bisherige Strasbaulast
+der Strassendafür einzustehen, dass er ihr in dem durch die bisherige Strasbaulast
 senkategorie gebotenen Ausbauzustand genügt hat. Er hat sich
 überdies aus der Unterhaltspflicht loszukaufen. Die Loskaufsumme beträgt in der Regel den zwanzigfachen Betrag der mittleren jährlichen Unterhaltskosten der letzten zehn Jahre und
 wird im Streitfalle im Enteignungsverfahren festgesetzt.
@@ -488,7 +481,7 @@ der Erhaltung des ordnungsgemässen Strassenzustandes
 dienen, inbegriffen Beleuchtung, Signalisierung, Reinigung,
 Schneeräumung und Glatteisbekämpfung.
 2 Die Verwaltungskosten und Schuldzinsen sind ausgenommen.
-Art. 31
+Art. 31*
 
 IV. Schutzbauten
 
@@ -498,7 +491,8 @@ Verkehrs können ausserhalb des eigentlichen Strassengebietes
 besondere bauliche Anlagen erstellt werden.
 2 Das für diese Anlagen erforderliche Land kann im Enteignungsverfahren erworben werden.
 3
-Liegt Gefahr im Verzug, so kann die Baudirektion den sofortigen Beginn der Arbeiten verfügen.
+Liegt Gefahr im Verzug, so kann das zuständige Departement
+den sofortigen Beginn der Arbeiten verfügen.
 Art. 32
 
 V. Wasserablauf und
@@ -519,13 +513,12 @@ VI. Verkehrsumleitungen
 1
 
 Bei vorübergehenden Verkehrsbeschränkungen sind die Träger der Strassenbaulast anderer Strassen verpflichtet, eine Umleitung des Verkehrs auf ihre Strassen zu dulden.
-2
-Die im Interesse der Verkehrssicherheit hierfür notwendigen
+2 Die im Interesse der Verkehrssicherheit hierfür notwendigen
 Mehraufwendungen oder durch die Umleitung verursachten
 Schäden sind dem Träger der Strassenbaulast der Umleitungsstrecke zu vergüten.
 3
 Im Streitfalle erfolgt der Entscheid im Enteignungsverfahren.
-1. 7.1987– 12
+7. 5. 2006 – 30/31
 
 9
 
@@ -557,18 +550,16 @@ und Strassenbaulast
 
 Der Kanton ist Eigentümer der Kantonsstrassen und trägt für
 diese die Strassenbaulast.
-
-2. Gemeindebeiträge an die
-Erstellungskosten
+Art. 36 *
 
 1 Gemeinden, durch deren Gebiet die Kantonsstrasse sich zieht,
+2. Gemeindebeiträge an die oder welche in der Umgebung des Strassenzuges liegen und ein
+Erstellungskosten
+besonderes Interesse an der Strasse haben, sind zu einer ange-
 
-Art. 36
-oder welche in der Umgebung des Strassenzuges liegen und ein
-besonderes Interesse an der Strasse haben, sind zu einer angemessenen Beitragsleistung an die Neubau-, Korrektions-,
+messenen Beitragsleistung an die Neubau-, Korrektions-,
 Belagseinbau- und Belagsänderungskosten der Strassenstrecken innerhalb der geschlossenen Ortslage verpflichtet.
-2 Diese Beiträge werden vom Regierungsrat festgesetzt und
-betragen 10 – 40 Prozent der nach Abzug einer allfälligen Bundessubvention verbleibenden Nettoanlagekosten.
+2 Diese Beiträge werden vom zuständigen Departement festgesetzt und betragen 10 – 40 Prozent der nach Abzug einer allfälligen Bundessubvention verbleibenden Nettoanlagekosten.
 3 Bei Festsetzung des Beitrages sind insbesondere zu berücksichtigen:
 a. die Grösse und Bevölkerungsdichte der Gemeinde;
 b. die Finanzkraft der Gemeinde;
@@ -580,14 +571,13 @@ IV. Ortsumfahrungen
 und andere
 Strassenverlegungen
 
-1
+1 Die Strassenbaulast für Ortsumfahrungen von Kantonsstras-
 
-Die Strassenbaulast für Ortsumfahrungen von Kantonsstrassen obliegt dem Kanton. Die Beiträge der Gemeinden an die
+sen obliegt dem Kanton. Die Beiträge der Gemeinden an die
 Erstellungskosten richten sich nach Artikel 36.
 2
 Bei Ortsumfahrungen und Verlegungen von Kantonsstrassen
-und Gemeindeverbindungsstrassen entscheidet der Regierungsrat nach Anhören des Gemeinderates über Eigentum und
-Baulast der bisherigen Strasse.
+und Gemeindeverbindungsstrassen entscheidet der Regierungsrat nach Anhören des Gemeinderates über Eigentum und Baulast der bisherigen Strasse.
 10
 
 Strassengesetz
@@ -596,9 +586,9 @@ VII C/11/1
 
 C. Gemeindeverbindungsstrassen
 Art. 38
-1
-
 I. Baubeschlusskompetenz
+
+1
 
 Die Gemeinde beschliesst den Bau neuer und die Korrektion
 bestehender Gemeindeverbindungsstrassen.
@@ -606,6 +596,7 @@ bestehender Gemeindeverbindungsstrassen.
 Der Regierungsrat kann eine Gemeinde zur Korrektion einer
 Gemeindeverbindungsstrasse verhalten, wenn das Verkehrsinteresse den durchgehenden Ausbau eines Strassenzuges
 erfordert.
+Art. 39
 
 II. Eigentum
 und Strassenbaulast
@@ -616,41 +607,46 @@ Die Gemeinde ist Eigentümerin der Gemeindeverbindungsstrassen und trägt für d
 2. Gemeindebeiträge an die
 Erstellungskosten
 
-1
+1 Die
 
-Die Gemeinden können zu einer angemessenen Beitragsleistung an die Erstellungs-, Korrektions-, Belagseinbau- und
+Gemeinden können zu einer angemessenen Beitragsleistung an die Erstellungs-, Korrektions-, Belagseinbau- und
 Belagsänderungskosten für Gemeindeverbindungsstrassen verpflichtet werden, die nicht in ihrem Gebiet liegen, an denen sie
 aber ein besonderes Interesse haben.
-2
-An Gemeindeverbindungsstrassen, die bloss äussere Teile
+2 An Gemeindeverbindungsstrassen, die bloss äussere Teile
 einer Gemeinde durchziehen, ohne dem Verkehr eines erheblichen Teiles der Gemeinde zu dienen, sollen diejenigen Gemeinden, welche dadurch unmittelbar miteinander verbunden werden, einen angemessenen Beitrag leisten.
 3
-Der Regierungsrat setzt die Beiträge fest.
+Das zuständige Departement setzt die Beiträge fest.
 
 3. Kantonsbeitrag an die
 Erstellungskosten
 
 1 Von
 
-Art. 39
-
-Art. 40
-
-Art. 41
 den Kosten für Neubau, Korrektion, Belagseinbau und
 Belagsänderung der Gemeindeverbindungsstrassen übernimmt
 der Kanton 25 – 35 Prozent.
-2 Die Festsetzung erfolgt durch den Regierungsrat nach Massgabe von Artikel 36 Absatz 3.
-Art. 42
+2 Die Festsetzung erfolgt nach Massgabe von Artikel 36 Absatz 3.
+3
+Beiträge bis zu 100 000 Franken beschliesst das zuständige
+Departement, höhere Beiträge der Regierungsrat.
+
 4. Gemeindebeiträge an die
 Unterhaltskosten
 
+1
+
+Art. 40 *
+
+Art. 41*
+
+Art. 42 *
 Bei dem in Artikel 40 Absatz 2 vorgesehenen Falle können die
 unmittelbar verbundenen Gemeinden auch zu einer Beitragsleistung an den Unterhalt desjenigen Strassenstückes, welches
 bloss äussere Teile einer andern Gemeinde durchzieht und
 nicht dem Verkehr eines erheblichen Teiles dieser Gemeinde
 dient, angehalten werden.
-1. 7. 2001– 26
+2 Das zuständige Departement setzt die Beiträge fest.
+7. 5. 2006 – 30/31
 
 11
 
@@ -658,12 +654,16 @@ VII C/11/1
 
 Strassengesetz
 
-Art. 43
+Art. 43 *
 5. Kantonsbeitrag an die
 Unterhaltskosten
 
-Bei Gemeindeverbindungsstrassen mit besonders beschwerlichem Unterhalt kann der Regierungsrat an finanzschwache
-Gemeinden einen Beitrag an die Unterhaltskosten ausrichten.
+1 Bei Gemeindeverbindungsstrassen mit besonders beschwer-
+
+lichem Unterhalt kann der Kanton finanzschwachen Gemeinden
+einen Beitrag an die Unterhaltskosten ausrichten.
+2 Beiträge bis zu 100 000 Franken beschliesst das zuständige
+Departement, höhere Beiträge der Regierungsrat.
 
 D. Gemeindestrassen
 Art. 44
@@ -672,6 +672,7 @@ I. Baubeschlusskompetenz
 Die Gemeinde beschliesst den Bau neuer und die Korrektion
 bestehender Gemeindestrassen aufgrund eines generellen
 Strassenprojektes.
+Art. 45
 
 II. Eigentum
 und Strassenbaulast
@@ -685,14 +686,15 @@ Erstellungskosten
 
 1 Der Kanton kann an die Erstellungs-, Korrektions-, Belagsein-
 
-Art. 45
-
-Art. 46
+Art. 46 *
 bau- und Belagsänderungskosten der Gemeindestrassen von
 besonderer Bedeutung Beiträge bis zu höchstens 30 Prozent
 ausrichten.
 2 Die Höhe der Beiträge wird nach Massgabe der Finanzkraft der
-Gemeinde und der Bedeutung der Strasse durch den Regierungsrat festgesetzt.
+Gemeinde und der Bedeutung der Strasse festgesetzt.
+3
+Beiträge bis zu 100 000 Franken beschliesst das zuständige
+Departement, höhere Beiträge der Regierungsrat.
 Art. 47
 1 Die Gemeinde kann bis zu 50 Prozent der Erstellungs-, Korrek-
 
@@ -701,17 +703,16 @@ und Interessen- tions-, Belagseinbau- und Belagsänderungskosten den interestenb
 die Erstellungs- sierten Liegenschaftseigentümern nach dem Perimeterverfahkosten
 
 ren überbinden.
-2 Der Gemeinderat setzt den Perimeter fest.
-Art. 48
 
+2 Der Gemeinderat setzt den Perimeter fest.
+
+Art. 48
 4. Kantonsbeitrag an die
 Unterhaltskosten
 
 Der Kanton richtet an die Unterhaltskosten der Gemeindestrassen Beiträge aus, gemäss den Bestimmungen des Gesetzes
 über die Motorfahrzeugsteuern1).
-1)
-
-nun in Art. 10 EG SVG (GS VII D/11/1) geregelt
+1) nun in Art. 10 EG SVG (GS VII D/11/1) geregelt
 
 12
 
@@ -725,7 +726,7 @@ I. Baubeschlusskompetenz
 
 Die Korporation beschliesst im Einvernehmen mit dem
 Gemeinderat den Bau neuer und die Korrektion bestehender
-Korporationsstrassen auf Grund eines genehmigten Strassenprojektes.
+Korporationsstrassen aufgrund eines genehmigten Strassenprojektes.
 Art. 50
 
 II. Eigentum
@@ -740,47 +741,42 @@ Erstellungskosten
 
 1
 
-Art. 51
+Art. 51*
 Der Kanton kann an die Erstellungs-, Korrektions-, Belagseinbau- und Belagsänderungskosten der Korporationsstrassen von
 besonderer Bedeutung Beiträge bis zu höchstens 20 Prozent
-ausrichten, sofern auf Grund anderer Bestimmungen keine
+ausrichten, sofern aufgrund anderer Bestimmungen keine
 Beiträge ausgerichtet werden können.
 2 Wenn Korporationsstrassen die Funktion von Gemeindestrassen mit besonderer Bedeutung erfüllen, können Beiträge
 gemäss Artikel 46 ausgerichtet werden.
 3
 Die Höhe der Beiträge wird nach Massgabe der ökonomischen Verhältnisse der Korporation und der Bedeutung der
-Strasse durch den Regierungsrat festgesetzt.
+Strasse festgesetzt.
+4 Beiträge bis zu 100 000 Franken beschliesst das zuständige
+Departement, höhere Beiträge der Regierungsrat.
 
 F. Landesfusswege, Gebirgspässe, Fahrtsweg
 und Wanderwege
-Art. 52
+Art. 52 *
 I. Landesfusswege,
 Gebirgspässe,
 Fahrtsweg
 Unterhaltspflicht
 
-1
+1 Die Landesfusswege, Gebirgspässe und der Fahrtsweg stehen
 
-Die Landesfusswege, Gebirgspässe und der Fahrtsweg stehen
 unter der unmittelbaren Aufsicht der Gemeinderäte, welche
 dafür zu sorgen haben, dass dieselben in gehörigem Zustand
 unterhalten und nicht ohne Einwilligung des Gemeinderates
-bzw. des Regierungsrates verlegt oder verändert werden. Der
-Unterhalt lastet auf den Anstössern, soweit nicht Verträge oder
-bisherige Uebung etwas anderes bestimmen.
-2 Die Breite der Landesfusswege beträgt im Minimum 90 cm.
-Art. 53
-1 Der Kanton kann an die Erstellungskosten von Wanderwegen
+bzw. des zuständigen Departements verlegt oder verändert werden. Der Unterhalt lastet auf den Anstössern, soweit nicht Verträge oder bisherige Übung etwas anderes bestimmen.
+2
+Die Breite der Landesfusswege beträgt im Minimum 90 cm.
+Art. 53 *
 
 II. Wanderwege
-Beiträge leisten.
-Kantonsbeitrag
-2
-an die
-Der Regierungsrat setzt die Beiträge fest.
-Erstellungskosten
 
-1. 7.1983 – 8
+Die Planung des Wanderwegnetzes, die Gewährleistung der
+Wanderwegnutzung und die Förderung der Wanderwege durch
+7. 5. 2006 – 30/31
 
 13
 
@@ -788,45 +784,55 @@ VII C/11/1
 
 Strassengesetz
 
+den Kanton richten sich nach der Verordnung über die Fussund Wanderwege1).
+
 Dritter Abschnitt: Beleuchtung, Reinigung und
 Winterdienst
 Art. 54
-1
-
 I. Beleuchtung
 
-Bau, Betrieb und Unterhalt der Beleuchtungsanlagen öffentlicher Strassen sind Sache der Gemeinde.
-2 Bau, Betrieb und Unterhalt der Beleuchtungsanlagen für
-besonders wichtige Verkehrsknotenpunkte ausserhalb der
-geschlossenen Ortslage sind Sache des Strasseneigentümers.
+1
 
 II. Reinigung
 
 1 Die Reinigung öffentlicher Strassen innerhalb der geschlosse-
 
+Bau, Betrieb und Unterhalt der Beleuchtungsanlagen öffentlicher Strassen sind Sache der Gemeinde.
+2 Bau, Betrieb und Unterhalt der Beleuchtungsanlagen für
+besonders wichtige Verkehrsknotenpunkte ausserhalb der
+geschlossenen Ortslage sind Sache des Strasseneigentümers.
 Art. 55
 nen Ortslage ist Sache der Gemeinde und ausserhalb der geschlossenen Ortslage Sache des Strasseneigentümers.
-2 Die Gemeinden können innerhalb der geschlossenen Ortslage
-die Pflicht zur Reinigung der Trottoirs den Eigentümern der angrenzenden Grundstücke überbinden.
+2
+Die Gemeinden können innerhalb der geschlossenen Ortslage
+die Pflicht zur Reinigung der Trottoirs den Eigentümern der
+angrenzenden Grundstücke überbinden.
 Art. 56
+
 III. Winterdienst
 
-1 Die Schneeräumung auf den Kantonsstrassen ist Sache des
+1
 
-Kantons.
-2 Auf den Gemeindeverbindungs- und Gemeindestrassen obliegt die Schneeräumung den Gemeinden und auf den übrigen
-Strassen den Strasseneigentümern.
-3 Die Glatteisbekämpfung ist Sache des Strasseneigentümers.
-Auf den Trottoirs innerhalb der geschlossenen Ortslage längs
-der Kantonsstrassen obliegt sie der Gemeinde.
-Art. 57
 IV. Schneestangen und
 Schneehürden
 
 Wo es auf Strecken notwendig ist, sind zur Bezeichnung der
 Strassenrichtung und zur Freihaltung der Strassenränder durch
-den Strasseneigentümer im Winter Schneestangen und
-Schneehürden aufzustellen.
+den Strasseneigentümer im Winter Schneestangen und Schneehürden aufzustellen.
+
+Die Schneeräumung auf den Kantonsstrassen ist Sache des
+Kantons.
+2 Auf den Gemeindeverbindungs- und Gemeindestrassen
+obliegt die Schneeräumung den Gemeinden und auf den übrigen Strassen den Strasseneigentümern.
+3
+Die Glatteisbekämpfung ist Sache des Strasseneigentümers.
+Auf den Trottoirs innerhalb der geschlossenen Ortslage längs
+der Kantonsstrassen obliegt sie der Gemeinde.
+Art. 57
+
+1)
+
+GS VII C/11/9
 
 14
 
@@ -844,8 +850,9 @@ I. Strassenplan
 Zur Sicherstellung des Verkehrsraumes für die Neuanlage
 oder Korrektion einer öffentlichen Strasse kann durch die
 Strassenbaubehörde ein Strassenplan aufgestellt werden.
-2 Der Strassenplan enthält ein generelles Projekt, die von der
-Ueberbauung freizuhaltenden Flächen für die Haupt- und
+2
+Der Strassenplan enthält ein generelles Projekt, die von der
+Überbauung freizuhaltenden Flächen für die Haupt- und
 Nebenanlagen (Art. 6), die Höhenlage der Strasse, die ausserhalb der Strassenfläche gelegenen Flächen für zugehörige
 Schutz- und Entwässerungsanlagen und die Baulinien, über die
 hinaus nicht gebaut werden darf.
@@ -875,10 +882,11 @@ Art. 60
 Ablauf der Einsprachefrist hat der Gemeinderat die
 III. Genehmigungsverfahren Strassenpläne betreffend die Kantons- und Gemeindeverbindungsstrassen nebst allfälligen Einsprachen mit seiner Vernehmlassung dem Regierungsrate zur Genehmigung einzureichen. Die übrigen Strassenpläne unterliegen der Genehmigung
 durch den Gemeinderat.
-2 Der Beschluss der Genehmigungsbehörde ist durch den
+2
+Der Beschluss der Genehmigungsbehörde ist durch den
 Gemeinderat sofort öffentlich bekanntzugeben, womit die
 Rechtswirkungen des Strassenplanes eintreten.
-1. 7.1983 – 8
+7. 5. 2006 – 30/31
 
 15
 
@@ -892,6 +900,10 @@ des Strassenplanes
 
 1 Ein Strassenplan kann von der Strassenbaubehörde jederzeit
 
+V. Bausperre
+
+1 Vom Tage der öffentlichen Auflage eines Strassenplanes an
+
 abgeändert oder aufgehoben werden, wobei das gleiche wie
 für die Erstellung vorgeschriebene Verfahren einzuhalten ist.
 2 Wenn ein Grundeigentümer in der berechtigten Annahme,
@@ -899,18 +911,14 @@ dass der Strassenplan in Kraft bleibe, bauliche Massnahmen
 getroffen hat, die nach Massgabe eines neuen Planes ganz
 oder teilweise beseitigt werden müssen oder ihren Nutzen verlieren, so ist ihm Schadenersatz zu leisten.
 Art. 62
-
-V. Bausperre
-
-1 Vom Tage der öffentlichen Auflage eines Strassenplanes an
-
 dürfen auf dessen Geltungsgebiet keinerlei mit der spätern
 Zweckbestimmung des Landes im Widerspruch stehende oder
 sie erschwerende Dienstbarkeiten errichtet sowie keine Neubauten erstellt oder bauliche Veränderungen vorgenommen
 werden, welche nach Inhalt des Planes nicht zulässig sind oder
 dessen Ausführung beeinträchtigen würden.
 2 Aus dieser Eigentumsbeschränkung steht dem Grundeigentümer kein Entschädigungsanspruch zu.
-Art. 63
+Art. 63 *
+
 VI. Vorläufiges
 Bauverbot
 
@@ -922,19 +930,17 @@ sie für dieses Gebiet ein vorläufiges Bauverbot im Sinne von
 Artikel 62 erlassen.
 2 Ein solches Bauverbot erlischt, wenn die Strassenbaubehörde
 nicht innerhalb von sechs Monaten vom Tage der Bekanntgabe
-an den Strassenplan öffentlich auflegt und das vorgeschriebene Verfahren einleitet. Der Regierungsrat kann diese Frist auf
-höchstens zwölf Monate erstrecken, sofern die Ausarbeitung
-des Strassenplanes grössere planerische Arbeiten erfordert.
+an den Strassenplan öffentlich auflegt und das vorgeschriebene Verfahren einleitet. Das zuständige Departement, bzw. bei
+Kantonsstrassen der Regierungsrat, kann diese Frist auf höchstens zwölf Monate erstrecken, sofern die Ausarbeitung des
+Strassenplanes grössere planerische Arbeiten erfordert.
 3 Aus einem solchen vorläufigen Bauverbot hat der Grundeigentümer keinen Anspruch auf Entschädigung.
 Art. 64
-1 Wird ein bestimmtes Grundstück von Baulinien so zerschnit-
 
-VII. Pflicht des
-Baulastträgers
-zur Uebernahme ten, dass auf keinem der freibleibenden Abschnitte eine ordentvon Grundliche Baute erstellt werden kann, oder fällt der grössere Teil des
+VII. Pflicht des 1 Wird ein bestimmtes Grundstück von Baulinien so zerschnitBaulastträgers
+zur Übernahme ten, dass auf keinem der freibleibenden Abschnitte eine ordentvon Grundliche Baute erstellt werden kann, oder fällt der grössere Teil des
 stücken
 Grundstückes zwischen die Baulinien, so kann der Eigentümer
-1. im Allgemeinen
+1. Im Allgemeinen
 frühestens fünf Jahre nach ihrer Genehmigung verlangen, dass
 
 16
@@ -945,17 +951,17 @@ VII C/11/1
 
 der Baulastträger das ganze Grundstück zum Verkehrswert,
 ohne Berücksichtigung der Baulinien, übernimmt.
-2 Bei bebauten Grundstücken tritt unter den gleichen Voraussetzungen die Uebernahmepflicht nach zehn Jahren ein.
+2 Bei bebauten Grundstücken tritt unter den gleichen Voraussetzungen die Übernahmepflicht nach zehn Jahren ein.
 Art. 65
 2. Bei Baufällig- Wenn ein über die Baulinie vorstehendes Gebäude baufällig
 keit oder Zeroder durch Brand oder höhere Gewalt zerstört wird und auf dem
 störung eines
 Gebäudes
 hinter der Baulinie verbleibenden Raum eine ordentliche Baute
+
 nicht mehr erstellt werden kann, so hat der Baulastträger auf
 Verlangen des Grundeigentümers das ganze Grundstück zum
 Vekehrswert zu übernehmen.
-
 Art. 66
 1
 
@@ -969,9 +975,10 @@ Eigentümers gegen Entschädigung vom Baulastträger zu übernehmen.
 
 VII. Ausführungsprojekt
 
-1 Das Ausführungsprojekt ist von der Strassenbaubehörde auf
+1
 
 Art. 67
+Das Ausführungsprojekt ist von der Strassenbaubehörde auf
 eine erkennbare Weise auszustecken, öffentlich bekanntzumachen und auf der Gemeindekanzlei zur Einsichtnahme und Einspracheerhebung binnen 30 Tagen aufzulegen.
 2 Das Ausführungsprojekt hat über Art, Umfang und Lage des
 Werkes samt Nebenanlagen, über die Einzelheiten seiner bautechnischen Gestaltung und über die Baulinien Aufschluss zu
@@ -981,9 +988,9 @@ Baulinien festzulegen. Bei deren Bemessung ist vor allem auf
 die Anforderungen der Verkehrssicherheit und der Wohnhygiene
 sowie auf die Bedürfnisse eines allfälligen künftigen Strassenausbaues Rücksicht zu nehmen.
 4
-Für das Genehmigungsverfahren, die Abänderung des Ausführungsprojektes und die Pflicht des Baulastträgers zur Uebernahme von Grundstücken kommen die für den Strassenplan
+Für das Genehmigungsverfahren, die Abänderung des Ausführungsprojektes und die Pflicht des Baulastträgers zur Übernahme von Grundstücken kommen die für den Strassenplan
 aufgestellten Vorschriften analog zur Anwendung.
-1. 7.1983 – 8
+7. 5.2006 – 30/31
 
 17
 
@@ -1003,7 +1010,7 @@ IX. Enteignung
 
 der Genehmigung des Strassenplanes bzw. des Ausführungsprojektes wird dem Träger der Strassenbaulast das
 Enteignungsrecht erteilt, soweit eine Enteignung zur Erfüllung
-der Aufgaben aus der Strassenbaulast erforderlich und ein gütliches Uebereinkommen nicht erhältlich ist.
+der Aufgaben aus der Strassenbaulast erforderlich und ein gütliches Übereinkommen nicht erhältlich ist.
 2 Das genehmigte Ausführungsprojekt ist dem Enteignungsverfahren1) zugrunde zu legen. Es ist für die Enteignungsbehörde
 verbindlich.
 
@@ -1054,7 +1061,7 @@ massgebend. Die Normalien des Bundes bleiben vorbehalten.
 4 Die Strassenbaubehörde kann Ausnahmen von den Strassenabstandsvorschriften bewilligen, wenn die bauliche Anlage
 weder die Sicherheit und Flüssigkeit des Verkehrs, noch einen
 künftigen Strassenbau beeinträchtigt.
-Art. 71
+Art. 71*
 2. Im Besonderen
 
 1
@@ -1068,10 +1075,11 @@ die Fläche zwischen Strassenabstandslinie oder Baulinie und
 Motorfahrzeuge auszugestalten.
 3 In der geschlossenen Ortslage können die in Artikel 70 genannten Abstände herabgesetzt oder erhöht werden, wenn es
 die Verkehrssicherheit verlangt oder dies zum Schutze historischer oder zur planerischen Gestaltung neuer Ortskerne erforderlich ist. Die abgeänderten Abstände sind über grössere, zusammenhängende Strecken mit Baulinien in Bebauungs- oder
-Strassenplänen festzulegen, die vom Regierungsrate zu genehmigen sind.
+Strassenplänen festzulegen, die vom zuständigen Departement
+zu genehmigen sind.
 4
 Die Erstellung von Tankstellen und andern Anlagen, die erfahrungsgemäss einen regen Fahrzeugverkehr aufweisen, bedarf
-der Bewilligung des Regierungsrates.
+der Bewilligung des zuständigen Departements.
 Art. 72
 1 An baulichen Anlagen, welche über die Strassenabstandslinie
 
@@ -1087,7 +1095,7 @@ Bauten
 im Allgemeinen
 
 Hinblick auf den künftigen Strassenausbau und die Sichtverhältnisse, nicht beeinträchtigt werden.
-1. 7.1983 – 8
+7. 5. 2006 –30/31
 
 19
 
@@ -1200,7 +1208,7 @@ den Anstössern.
 des Strassenverkehrs dienen, müssen durch den Strasseneigentümer erstellt und unterhalten werden.
 3 Entlang von Kantons-, Gemeindeverbindungs- und Gemeindestrassen ausserhalb des eigentlichen Alpgebietes besteht bei
 freiem Weidgang für den Anstösser Abschrankungspflicht.
-1. 7. 1983 – 8
+7. 5.2006 –30/31
 
 21
 
@@ -1210,11 +1218,11 @@ Strassengesetz
 
 Art. 78
 VIII. Kostentragung bei
-Aenderungen
+Änderungen
 bestehender
 Anlagen
 
-Notwendige Aenderungen an bestehenden Anlagen gehen zu
+Notwendige Änderungen an bestehenden Anlagen gehen zu
 Lasten des Trägers der Strassenbaulast. Stand eine Anlage
 schon im Widerspruch zu früheren gesetzlichen Vorschriften, so
 hat der Eigentümer oder Besitzer die Kosten zu tragen.
@@ -1262,7 +1270,7 @@ X. Massnahmen Zum Schutze der Strassen und des Verkehrs vor nachteiligen
 zum Schutze der Einwirkungen der Natur, insbesondere vor Schneeverwehungen,
 Strassen und
 des Verkehrs
-Steinschlag, Erdrutschen, Ueberführungen und Ueberschwem-
+Steinschlag, Erdrutschen, Überführungen und Überschwem-
 
 22
 
@@ -1273,15 +1281,16 @@ VII C/11/1
 mungen, haben die Eigentümer und Besitzer von benachbarten
 Grundstücken (Anstösser und Hinterlieger) die notwendigen Einrichtungen zu dulden.
 2 Die Strassenbaubehörde hat den Betroffenen die Ausführung
-solcher Massnahmen mindestens zehn Tage vor Beginn der Arbeiten schriftlich bekanntzugeben, es sei denn, es liege Gefahr
+solcher Massnahmen mindestens zehn Tage vor Beginn der
+Arbeiten schriftlich bekanntzugeben, es sei denn, es liege Gefahr
 im Verzuge. Die Betroffenen können diese Massnahmen im Einvernehmen mit der Strassenbaubehörde selbst durchführen.
-3
-Dauernde bauliche Schutzmassnahmen zur Sicherung der
+3 Dauernde bauliche Schutzmassnahmen zur Sicherung der
 Strasse und des Verkehrs können im Planfeststellungsverfahren
 (Art. 58ff.) durchgeführt werden.
 4 Der Träger der Strassenbaulast kann von der Aufsichtsbehörde
 zu den erforderlichen Schutzvorkehrungen verpflichtet werden.
-5 Die Kosten für Schutzmassnahmen, die infolge Veränderungen an benachbarten Grundstücken notwendig geworden sind,
+5
+Die Kosten für Schutzmassnahmen, die infolge Veränderungen an benachbarten Grundstücken notwendig geworden sind,
 haben die Eigentümer dieser Grundstücke zu tragen, soweit die
 Veränderungen nicht auf Naturereignisse oder höhere Gewalt
 zurückzuführen sind.
@@ -1298,25 +1307,19 @@ II. Strassenbaubehörden
 
 1 Oberste Strassenbaubehörde ist der Regierungsrat.
 
-III. Kompetenz
-der Strassenaufsichtsbehörde
-
-1 Die
-
-Art. 83
+Art. 83 *
 2 Strassenbaubehörden sind:
-a. für Kantonsstrassen die Baudirektion;
+a. für Kantonsstrassen das zuständige Departement;
 b. für Gemeindeverbindungsstrassen und Gemeindestrassen
 die Gemeinderäte;
 c. für Korporationsstrassen der Vorstand der Strassengenossenschaft;
 d. für alle übrigen öffentlichen und privaten Strassen bezüglich
 Wahrnehmung der hoheitlichen Befugnisse der Gemeinderat.
+3 Der Regierungsrat kann in der Vollzugsverordnung Befugnisse
+der Strassenbaubehörde für die Kantonsstrassen einer dem zuständigen Departement nachgeordneten Verwaltungsbehörde
+übertragen.
 
-Art. 84
-Strassenaufsichtsbehörde überwacht die Erfüllung der
-Aufgaben, die den Trägern der Strassenbaulast obliegen.
-2 Sie trifft die zu ihrer Sicherstellung erforderlichen Massnahmen.
-1. 7. 2001– 26
+7. 5. 2006 –30/31
 
 23
 
@@ -1324,24 +1327,42 @@ VII C/11/1
 
 Strassengesetz
 
-Art. 85
+Art. 84
+1 Die
+
+III. Kompetenz
+der Strassenaufsichtsbehörde
+
+Strassenaufsichtsbehörde überwacht die Erfüllung der
+Aufgaben, die den Trägern der Strassenbaulast obliegen.
+2 Sie trifft die zu ihrer Sicherstellung erforderlichen Massnahmen.
+
 IV. Strassenaufsichtsbehörden
 
 1 Oberste Strassenaufsichtsbehörde ist der Regierungsrat.
-2 Die besondere Aufsicht über die Kantonsstrassen übt die
-Baudirektion und über alle andern Strassen der Gemeinderat
-aus.
-3 Der Gemeinderat schreitet auch bei Privatstrassen ein, wenn
+
+Art. 85 *
+2 Die
+
+besondere Aufsicht über die Kantonsstrassen übt das
+zuständige Departement und über alle andern Strassen der
+Gemeinderat aus.
+3
+Der Gemeinderat schreitet auch bei Privatstrassen ein, wenn
 sie öffentlich begangen werden und ein gefahrdrohender
 Zustand besteht. Seine Verfügung richtet sich immer gegen den
 Strasseneigentümer. Es bleibt diesem unbenommen, andere
 Beteiligte zu belangen. Wo keine andere Unterhaltspflicht nachweisbar ist, lastet sie auf den an die Strasse unmittelbar anstossenden Grundstücken.
-
 Art. 86
+
 V. Organe der
 Strassenpolizei
 
 1 Die Handhabung der Strassenpolizei obliegt:
+
+VI. Rechtsschutz
+
+1 Gegen
 
 a. den mit der Verkehrsaufsicht betrauten Polizeiorganen des
 Kantons (Strassenverkehrspolizei). In besonderen Fällen
@@ -1355,36 +1376,36 @@ die Vorschriften des Strassengesetzes der vorgesetzten
 Behörde zu melden und für die Beseitigung gesetzeswidriger
 Zustände besorgt zu sein.
 Art. 87 *
-
-VI. Rechtsschutz
-
-1 Gegen
-
 Verfügungen der Gemeindebehörden betreffend die
 Erhebung von Gebühren für das Dauerparkieren auf öffentlichem Grund (Art. 21) kann binnen 30 Tagen beim Gemeinderat
 Einsprache erhoben werden.
-2 Im Uebrigen richtet sich der Rechtsschutz gegen Verfügungen, die gestützt auf dieses Gesetz oder dessen Ausführungserlasse ergehen, nach dem Verwaltungsrechtspflegegesetz1).
+2 Gegen Einspracheentscheide der Gemeinderäte betreffend
+Strassenpläne und Ausführungsprojekte (Art. 60 Abs. 1 und 67
+Abs. 4) kann binnen 30 Tagen beim Regierungsrat Beschwerde
+erhoben werden.
+24
+
+Strassengesetz
+
+VII C/11/1
+
+3 Im Übrigen richtet sich der Rechtsschutz gegen Verfügungen,
+
+die gestützt auf dieses Gesetz oder dessen Ausführungserlasse
+ergehen, nach dem Verwaltungsrechtspflegegesetz1).
 
 Siebenter Abschnitt: Finanzierung
 Art. 88
 Zweckgebundene
 Einnahmen
 
+Weitere
+Einnahmen
+
 1 Für die Finanzierung der Erstellungs-, Korrektions-, Belags-
 
 einbau-, Belagsänderungs-, Betriebs- und Unterhaltskosten der
 Strassen verwendet der Kanton folgende Einnahmen:
-1) GS III G/1
-
-24
-
-Strassengesetz
-
-Weitere
-Einnahmen
-
-VII C/11/1
-
 a. die Beiträge des Bundes;
 b. die dem Kanton zufallenden Anteile am Benzinzoll;
 c. die Nettoeinnahmen aus dem Motorfahrzeug- und Fahrradverkehr;
@@ -1393,12 +1414,13 @@ d. die Beiträge der Gemeinden.
 nicht aus, können durch den Landrat weitere Einnahmen aus
 der ordentlichen Verwaltungsrechnung für die Finanzierung beschlossen werden.
 
-Achter Abschnitt: Vollzugs-, Uebergangs-,
+Achter Abschnitt: Vollzugs-, Übergangs-,
 Straf- und Schlussbestimmungen
-Art. 89
+Art. 89 *
 I. Ausführungsvorschriften
 
-Der Landrat erlässt die zur Ausführung dieses Gesetzes erforderlichen Vorschriften.
+Der Regierungsrat erlässt die zur Ausführung dieses Gesetzes
+erforderlichen Vorschriften.
 Art. 90
 
 II. Anlegung
@@ -1406,7 +1428,6 @@ der Strassenverzeichnisse
 
 Die Strassenverzeichnisse sind von den Strassenbaubehörden
 innerhalb von zwei Jahren seit Inkrafttreten dieses Gesetzes anzulegen.
-Art. 91
 
 III. Neueinteilung
 
@@ -1414,8 +1435,22 @@ Bei Strassen, die infolge Neueinteilung in eine höhere Kategorie
 versetzt werden, sind die allfällig notwendigen Erweiterungen
 oder Verbesserungen als Erstellung oder Korrektion im Sinne
 der Artikel 36, 40 und 41 dieses Gesetzes zu behandeln.
-Art. 92
 
+Art. 91
+
+1)
+
+GS III G/1
+
+7. 5. 2006 –30/31
+
+25
+
+VII C/11/1
+
+Strassengesetz
+
+Art. 92
 IV. Ablösung
 der privatrechtlichen Unterhaltspflicht bei
 Neubau und
@@ -1428,15 +1463,8 @@ Korrektion von Strassen diese Pflicht abgenommen oder vermindert wird, haben daf
 eine der abgenommenen oder verminderten Last entsprechende Entschädigung zu leisten, welche, sofern sie nicht auf
 gütlichem Wege vereinbart werden kann, auf dem Wege des
 Expropriationsverfahrens zu ermitteln ist.
-1. 7.1995 – 20
-
-25
-
-VII C/11/1
-
-Strassengesetz
-
 Art. 93
+
 V. Bestehende
 Sondernutzungsrechte
 
@@ -1447,10 +1475,10 @@ durch Enteignung aufgehoben werden.
 
 VI. Strafbestimmungen
 
-1 Die
+1
 
 Art. 94
-vorsätzliche oder fahrlässige Widerhandlung gegen die
+Die vorsätzliche oder fahrlässige Widerhandlung gegen die
 Artikel 21 Absatz 1, 23, 24, 25 Absatz 1, 26 Absatz 1, 27, 32, 33
 Absatz 1, 58 Absatz 2, 62 Absatz 1, 70, 71 Absatz 2, 72 Absatz 1,
 73 Absätze 1 und 6, 75, 76, 77, 79 Absätze 1, 3 und 4, 80 und 81
@@ -1458,8 +1486,9 @@ dieses Gesetzes und die sich darauf stützenden Ausführungsvorschriften und Ver
 nicht der Tatbestand einer mit höherer Strafe bedrohten Handlung vorliegt.
 2 Ausser dem Eigentümer, Besitzer oder Bauherr sind auch die
 Bauleitung, der Bauunternehmer und dessen leitende Organe
-sowie Bauhandwerker strafbar, wenn sie bei solchen Uebertretungen mitgewirkt haben.
-3 Die Bestimmungen des Schweizerischen Strafgesetzbuches
+sowie Bauhandwerker strafbar, wenn sie bei solchen Übertretungen mitgewirkt haben.
+3
+Die Bestimmungen des Schweizerischen Strafgesetzbuches
 und des Bundesgesetzes über den Strassenverkehr sowie des
 Einführungsgesetzes zum Schweizerischen Strafgesetzbuch1)
 bleiben vorbehalten.
@@ -1467,6 +1496,17 @@ Art. 95 *
 VII. Beseitigung Die Beseitigung widerrechtlich erstellter Bauten richtet sich
 widerrechtlich nach den entsprechenden Bestimmungen des Baugesetzes2).
 erstellter Bauten
+
+1) GS III E/1
+2)
+
+GS VII B/1/1
+
+26
+
+Strassengesetz
+
+VII C/11/1
 
 Art. 96
 VIII. Vollstreckbarkeit
@@ -1479,17 +1519,6 @@ Art. 97
 
 IX. Ausserkraft- 1 Mit dem Inkrafttreten dieses Gesetzes werden alle widerspretretende Vorchenden Bestimmungen aufgehoben.
 schriften
-1) GS III E/1
-2)
-
-GS VII B/1/1
-
-26
-
-Strassengesetz
-
-VII C/11/1
-
 2 Insbesondere treten folgende Vorschriften ausser Kraft:
 
 1. das Strassengesetz für den Kanton Glarus vom 3. Mai 19251);
@@ -1502,14 +1531,16 @@ vom 4. Mai 19523);
 Ausrichtung von Landesbeiträgen an den Unterhalt und die
 Korrektion der Schwändi- und Soolstrasse4).
 Art. 98
-X. Inkrafttreten 1 Dieses Gesetz tritt nach der Annahme durch die Landsgeund Vollzug
-meinde am 1. Januar 1972 in Kraft.
-2
+X. Inkrafttreten
+und Vollzug
 
-Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
+1 Dieses
+
+Gesetz tritt nach der Annahme durch die Landsgemeinde am 1. Januar 1972 in Kraft.
+2 Der Regierungsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 3 Artikel 48 tritt gleichzeitig mit dem neuen Gesetz über die
 Motorfahrzeugsteuern in Kraft5).
-Aenderungen des Gesetzes:
+Änderungen des Gesetzes:
 LG 1. Mai 1983
 (SBE 2. Bd. Heft 5 S. 253)
 (Art. 22 [+])
@@ -1523,11 +1554,6 @@ LG 7. Mai 1995
 (SBE 6. Bd. Heft 1 S. 97)
 Art. 12 Abs. 3 (n), 24 Abs. 2, 59 Abs. 4 (n) in Kraft ab
 1. Juli 1995
-LG 6. Mai 2001
-(SBE 7. Bd. Heft 9 S. 481)
-Art. 20 neue Marginalie a., 21 (n), 21 bisher zu 22, 87
-in Kraft ab sofort
-
 1)
 
 LB 2 241
@@ -1542,6 +1568,25 @@ GS VII B/1/1
 
 1. Januar 1974
 
-1. 7. 2001– 26
+7. 5. 2006 –30/31
 
 27
+
+VII C/11/1
+LG 6. Mai 2001
+
+LG 7. Mai 2006
+
+28
+
+Strassengesetz
+(SBE 7. Bd. Heft 9 S. 481)
+Art. 20 neue Marginalie a., 21 (n), 21 bisher zu 22,
+(87) in Kraft ab sofort
+(SBE 7. Bd. Heft 9 S. 481)
+Art. 17 Abs. 3, 19 Abs. 1, 21 Abs. 3, 31 Abs. 3, 36
+Abs. 2, 40 Abs. 3, 41 Abs. 2 und 3 (n), 42, 43, 46
+Abs. 2 und 3 (n), 51 Abs. 3 und 4 (n), 52 Abs. 1, 53, 63
+Abs. 2, 71 Abs. 3 und 4, 83 Abs. 2 Bst. a und Abs. 3
+(n), 85 Abs. 2, 87 Abs. 2 (n), Abs. 2 bisher zu 3, 89 in
+Kraft ab sofort (RVO)
