@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V D/1/4"
 title: "Geschäftsreglement der kantonalen Sachversicherung"
 lang: "de"
-version: "1989-03-28"
-source: "https://www.lexfind.ch/tolv/36538/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7278"
 format: "pdf"
 ---
@@ -12,107 +12,449 @@ format: "pdf"
 V D/1/4
 Geschäftsreglement der kantonalen Sachversicherung
 (Geschäftsreglement KSV)
-(Vom 22. April 1986)
+Vom 22. April 1986 (Stand 7. Mai 2006)
 
 Der Regierungsrat,
-gestützt auf Artikel 4 Abs. 2 des Gesetzes vom 21. Mai 1978 über die kantonale Sachversicherung (KSV),1)
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) und das Sachversicherungsgesetz vom 2. Mai 19932), *
 beschliesst:
 Art. 1
+
 Rechtsgrundlagen
+
 1
 
-Für den Geschäftsumfang der KSV sind das Sachversicherungsgesetz
-vom 21. Mai 19781) sowie das Brandschutzgesetz vom 6. Mai 19792) massgebend.
-2 Soweit die Gesetze und die dazugehörigen Erlasse nichts anderes vorschreiben, kommen die Bestimmungen des Geschäftsreglementes zur
-Anwendung.
-Art. 2
+Für den Tätigkeitsbereich der Kantonalen Sachversicherung (KSV) sind das
+Sachversicherungsgesetz und das Brandschutzgesetz 3) massgebend. *
+2
+Soweit die Gesetze und die dazugehörigen Erlasse nichts anderes vorschreiben, kommen die Bestimmungen des Geschäftsreglementes zur Anwendung.
+Art. 2 *
+
 Genehmigung durch den Regierungsrat
-Die Aufsichtskommission hat dem Regierungsrat zur Genehmigung zu unterbreiten:
-a. den jährlichen Geschäftsbericht;
-b. die Jahresrechnungen der Versicherungsabteilungen, des Kulturschadenfonds und des kantonalen Feuerschutzfonds samt den Berichten der
-Kontrollstelle;
-c. den Prämientarif für die Versicherungen;
-d. die Versicherungsbedingungen;
-e. das Reglement über das Schätzungswesen und die Richtlinien für die
+
+1
+
+Die Verwaltungskommission hat dem Regierungsrat zur Genehmigung zu
+unterbreiten:
+a.
+den jährlichen Geschäftsbericht;
+b.
+die Jahresrechnungen der Versicherungsabteilungen, des Kulturschadenfonds und des kantonalen Feuerschutzfonds samt den Berichten
+der Kontrollstelle;
+c.
+den Prämientarif für die Versicherungen;
+d.
+die Versicherungsbedingungen;
+e.
+das Reglement über das Schätzungswesen 4) und die Richtlinien für die
 Ermittlung der Versicherungswerte;
-f. die Weisungen über die Kontrolle der Versicherungspflicht von Gebäudeund Fahrhabe-Feuerversicherungen durch die Gemeinden.
-Art. 3 *
-Aufsichtskommission
-1 Der Inhaber der Direktion des Innern als Vorsitzender sowie die vom Landrat gewählten sechs Mitglieder bilden die Aufsichtskommission der KSV.
+f.
+die Weisungen über die Kontrolle der Versicherungspflicht von Gebäude- und Fahrhabe-Feuerversicherungen durch die Gemeinden.
+Art. 2a
+
+Administrative Zuweisung
+
+1
+
+Die KSV ist administrativ dem Departement Sicherheit und Justiz zugewiesen. *
+Art. 3
+
+Verwaltungskommission
+
+1
+
+Den Vorsitz in der Verwaltungskommission hat der Vorsteher oder die Vorsteherin des Departements Sicherheit und Justiz inne. *
 1)
 2)
+3)
+4)
 
+GS I A/1/1
 GS V D/1
 GS V C/1/1
+GS V D/1/5
 
-1. 7.1989 –14
+SBE III/1 13
 
 1
 
 V D/1/4
+2
 
-Geschäftsreglement KSV
-
-2 Der Verwalter der KSV nimmt an den Sitzungen der Aufsichtskommission
-
-mit beratender Stimme teil, ausgenommen bei Beschwerden gegen Verfügungen der Verwaltung gemäss Artikel 59 des Sachversicherungsgesetzes
-und gemäss Artikel 32 des Brandschutzgesetzes.
-3 Zur gültigen Beschlussfassung ist die Anwesenheit von wenigstens vier
+Der Geschäftsleiter oder die Geschäftsleiterin der KSV nimmt an den Sitzungen der Verwaltungskommission mit beratender Stimme teil, ausgenommen bei Behandlung der von der Verwaltungskommission zu beurteilenden
+Beschwerden. *
+3
+Zur gültigen Beschlussfassung ist die Anwesenheit von wenigstens vier
 Mitgliedern erforderlich.
 4
-Die Aufsichtskommission konstituiert sich selbst und versammelt sich
-nach Bedarf.
-5 Die Aufsichtskommission kann zur Vorberatung ihrer Geschäfte Ausschüsse einsetzen, die aus mindestens drei Mitgliedern bestehen.
+Die Verwaltungskommission konstituiert sich selbst und versammelt sich
+nach Bedarf. *
+5
+Die Verwaltungskommission kann zur Vorberatung ihrer Geschäfte Ausschüsse einsetzen, die aus mindestens drei Mitgliedern bestehen. *
 6
-Die Beschlüsse der Aufsichtskommission bzw. der Ausschüsse sind zu
-protokollieren. Die Protokolle sind jeweils an der nächsten Sitzung zu
-genehmigen.
-
+Die Beschlüsse der Verwaltungskommission bzw. der Ausschüsse sind zu
+protokollieren. Die Protokolle sind jeweils an der nächsten Sitzung zu genehmigen. *
 Art. 4 *
-Befugnisse der Aufsichtskommission
+
+Befugnisse der Verwaltungskommission
+
 1
-Die Aufsichtskommission entscheidet über die Indexierung, Rückgriffe,
+
+Die Verwaltungskommission entscheidet über die Indexierung, Rückgriffe,
 Beschwerden und Prozessführung. Sie genehmigt die Rückversicherungsverträge.
-2 Die Aufsichtskommission wählt ihren Sekretär und die nebenamtlichen Mitarbeiter. Sie legt die Entschädigungen für alle nebenamtlichen Mitarbeiter
-fest.
-3 Die Aufsichtskommission beschliesst über die Aeufnung der Reservefonds, über die Ausgaben und Anlagen der KSV sowie über die Finanzkompetenzen des Präsidenten, der Ausschüsse und der Geschäftsleitung.
-4 Die Aufsichtskommission regelt die Unterschriftenberechtigung.
-5 Die Aufsichtskommission genehmigt die Schäden.
-6 Die Aufsichtskommission behandelt die Anträge an den Regierungsrat.
-
+2
+Die Verwaltungskommission wählt ihren Sekretär und die nebenamtlichen
+Mitarbeiter. Sie legt die Entschädigungen für alle nebenamtlichen Mitarbeiter fest.
+3
+Die Verwaltungskommission beschliesst über die Äufnung der Reservefonds, über die Ausgaben und Anlagen der KSV sowie über die Finanzkompetenzen des Präsidenten, der Ausschüsse und der Geschäftsleitung.
+4
+Die Verwaltungskommission regelt die Unterschriftenberechtigung.
+5
+Die Verwaltungskommission genehmigt die Schäden.
+6
+Die Verwaltungskommission behandelt die Anträge an den Regierungsrat.
 Art. 5
+
 Geschäftsleitung
+
 1
 
-Die Geschäftsleitung der KSV obliegt dem Verwalter. Er hat die Interessen
-der KSV zu wahren, sie nach aussen zu vertreten und die Beschlüsse der
-vorgesetzten Behörden auszuführen.
+Der Geschäftsleiter oder die Geschäftsleiterin hat die Interessen der KSV
+zu wahren, sie nach aussen zu vertreten und die Beschlüsse der vorgesetzten Behörden auszuführen. *
 2
 Das Personal, die nebenamtlichen Mitarbeiter und die Schätzungsorgane
 sind der Geschäftsleitung unterstellt.
-3 Die Geschäftsleitung befindet über alle Angelegenheiten, die nicht einem
+3
+Die Geschäftsleitung befindet über alle Angelegenheiten, die nicht einem
 anderen Organ vorbehalten sind.
+Art. 6 *
+1
+
+Kontrollstelle
+
+Die Kontrollstelle hat jährlich die Rechnungen der Gebäude- und Fahrhabeversicherung, den Kulturschadenfonds sowie den Feuerschutzfonds zu
+prüfen.
+2
+Sie erstattet hierüber der Verwaltungskommission einen schriftlichen Bericht.
 2
 
-Geschäftsreglement KSV
+V D/1/4
+Art. 7
+
+Inkrafttreten
+
+1
+
+Dieses Reglement tritt am 1. Mai 1986 in Kraft; es ersetzt dasjenige vom
+27. Dezember 1979.
+
+3
 
 V D/1/4
 
-Art. 6
-Kontrollstelle
-1 Die
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-Kontrollstelle hat jährlich die Rechnungen der Gebäude- und Fahrhabeversicherung, den Kulturschadenfonds sowie den Feuerschutzfonds zu
-prüfen.
-2 Sie erstattet hierüber der Aufsichtskommission einen schriftlichen Bericht.
-Art. 7
 Inkrafttreten
-Dieses Reglement tritt am 1. Mai 1986 in Kraft; es ersetzt dasjenige vom
-27. Dezember 1979.
-Aenderung des Reglementes:
-RR 28. März 1989 (SBE 4. Bd. Heft 1 S. 18)
-Art. 3 Abs. 2, 4 Abs. 1 und 5 in Kraft ab sofort
 
-1. 7.1989 –14
+Element
 
-3
+Änderung
+
+SBE Fundstelle
+
+28.03.1989
+
+28.03.1989
+
+Art. 3 Abs. 2
+
+geändert
+
+SBE IV/1 18
+
+28.03.1989
+
+28.03.1989
+
+Art. 4
+
+totalrevidiert
+
+SBE IV/1 18
+
+21.03.2006
+
+07.05.2006
+
+Ingress
+
+geändert
+
+SBE IX/7 363
+
+21.03.2006
+
+07.05.2006
+
+Art. 1 Abs. 1
+
+geändert
+
+SBE IX/7 363
+
+21.03.2006
+
+07.05.2006
+
+Art. 2
+
+totalrevidiert
+
+SBE IX/7 363
+
+21.03.2006
+
+07.05.2006
+
+Art. 2a Abs. 1
+
+eingefügt
+
+SBE IX/7 363
+
+21.03.2006
+
+07.05.2006
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE IX/7 363
+
+21.03.2006
+
+07.05.2006
+
+Art. 3 Abs. 2
+
+geändert
+
+SBE IX/7 363
+
+21.03.2006
+
+07.05.2006
+
+Art. 3 Abs. 4
+
+geändert
+
+SBE IX/7 363
+
+21.03.2006
+
+07.05.2006
+
+Art. 3 Abs. 5
+
+geändert
+
+SBE IX/7 363
+
+21.03.2006
+
+07.05.2006
+
+Art. 3 Abs. 6
+
+geändert
+
+SBE IX/7 363
+
+21.03.2006
+
+07.05.2006
+
+Art. 4
+
+totalrevidiert
+
+SBE IX/7 363
+
+21.03.2006
+
+07.05.2006
+
+Art. 5 Abs. 1
+
+geändert
+
+SBE IX/7 363
+
+21.03.2006
+
+07.05.2006
+
+Art. 6
+
+totalrevidiert
+
+SBE IX/7 363
+
+4
+
+V D/1/4
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Ingress
+
+21.03.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/7 363
+
+Art. 1 Abs. 1
+
+21.03.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/7 363
+
+Art. 2
+
+21.03.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/7 363
+
+Art. 2a Abs. 1
+
+21.03.2006
+
+07.05.2006
+
+eingefügt
+
+SBE IX/7 363
+
+Art. 3 Abs. 1
+
+21.03.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/7 363
+
+Art. 3 Abs. 2
+
+28.03.1989
+
+28.03.1989
+
+geändert
+
+SBE IV/1 18
+
+Art. 3 Abs. 2
+
+21.03.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/7 363
+
+Art. 3 Abs. 4
+
+21.03.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/7 363
+
+Art. 3 Abs. 5
+
+21.03.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/7 363
+
+Art. 3 Abs. 6
+
+21.03.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/7 363
+
+Art. 4
+
+28.03.1989
+
+28.03.1989
+
+totalrevidiert
+
+SBE IV/1 18
+
+Art. 4
+
+21.03.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/7 363
+
+Art. 5 Abs. 1
+
+21.03.2006
+
+07.05.2006
+
+geändert
+
+SBE IX/7 363
+
+Art. 6
+
+21.03.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE IX/7 363
+
+5
