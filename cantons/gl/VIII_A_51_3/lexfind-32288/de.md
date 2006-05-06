@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/51/3"
 title: "Vollziehungsverordnung zur Verordnung des Bundesrates über den Handel mit Wein"
 lang: "de"
-version: "1989-12-18"
-source: "https://www.lexfind.ch/tolv/183017/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/183018/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32288"
 format: "pdf"
 ---
@@ -26,28 +26,31 @@ Buchstabe a der Verordnung des Eidgenössischen Departementes des
 Innern über die Gebühren für den Handel mit Wein vom 7. Dezember 1972,
 beschliesst:
 Art. 1
-Die Sanitätsdirektion wird als zuständige kantonale Behörde zur Entgegennahme der Gesuche und zur Erteilung der Bewilligung zur Ausübung des
-Handels mit Wein im Sinne der vorgenannten eidgenössischen Erlasse
-bezeichnet.
+Das Departement für Finanzen und Gesundheit (Departement) wird als
+zuständige kantonale Behörde zur Entgegennahme der Gesuche und zur
+Erteilung der Bewilligung zur Ausübung des Handels mit Wein im Sinne der
+vorgenannten eidgenössischen Erlasse bezeichnet.
 Art. 2
-Im Bewilligungsverfahren kann die Sanitätsdirektion eine Gebühr von
-50 –100 Franken erheben, wobei die Festsetzung im Einzelfall nach den entsprechenden Vorschriften des Verwaltungsrechtspflegegesetzes2) und der
-Kostenverordnung3) erfolgt.
+Im Bewilligungsverfahren kann das Departement eine Gebühr von 50 –100
+Franken erheben, wobei die Festsetzung im Einzelfall nach den entsprechenden Vorschriften des Verwaltungsrechtspflegegesetzes2) und der Kostenverordnung3) erfolgt.
 Art. 3
-Der Rechtsschutz gegen Verfügungen der Sanitätsdirektion richtet sich
-nach dem Verwaltungsrechtspflegegesetz.
+Der Rechtsschutz gegen Verfügungen des Departements richtet sich nach
+dem Verwaltungsrechtspflegegesetz.
 Art. 4
-1
-
-Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft.
-Vollziehungsverordnung vom 27. Dezember 1945 zum Bundesratsbeschluss vom 12. Juli 1944 über die Ausübung des Handels mit Wein wird
-damit aufgehoben.
+1 Diese Verordnung tritt mit der Genehmigung durch den Bundesrat in Kraft.
 2 Die
 
-1) Neuer Erlass gestützt auf die Verordnung über die Anpassung der regierungsrätlichen Erlasse an das VRG und die daran angepassten Vorschriften, Ziffer 36 (SBE 4.
-Bd. Heft 1 S. 24)
-2)
+Vollziehungsverordnung vom 27. Dezember 1945 zum Bundesratsbeschluss vom 12. Juli 1944 über die Ausübung des Handels mit Wein wird
+damit aufgehoben.
+Änderung der Vollziehungsverordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 1, 2 in Kraft ab LG 2006
+1) Neuer Erlass gestützt auf die Verordnung über die Anpassung der regierungsrätlichen
+
+Erlasse an das VRG und die daran angepassten Vorschriften, Ziffer 36 (SBE 4. Bd. Heft1
+S. 24)
 GS III G/1
 3) GS III G/2
+2)
 
-1. 7.1989 – 14
+7. 5. 2006 – 30/31
