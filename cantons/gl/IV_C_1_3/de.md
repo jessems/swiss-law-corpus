@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV C/1/3"
 title: "Reglement betreffend die Weiterbildung der Lehrpersonen"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/37186/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/37187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7372"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Reglement betreffend die Weiterbildung der
 Lehrpersonen
 (Vom 12. Mai 2003)
 
-Die Bildungsdirektion,
+Das Departement für Bildung und Kultur,
 gestützt auf Artikel 72 des Gesetzes vom 6. Mai 2001 über Schule und Bildung (Bildungsgesetz)1),
 beschliesst:
 
@@ -54,7 +54,7 @@ die Fachpersonen für Fördermassnahmen und der Familienergänzenden
 Betreuungsangebote haben sich gewissenhaft weiterzubilden.
 1) GS IV B/1/3
 
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 1
 
@@ -62,10 +62,10 @@ IV C/1/3
 
 Weiterbildung Lehrpersonen – R
 
-2 Die Schulbehörden können nach Rücksprache mit dem Bildungsamt Lehr-
+2 Die
 
-personen verpflichten, eine bestimmte Weiterbildung zu besuchen (Art. 72
-Abs. 2 Bildungsgesetz).
+Schulbehörden können nach Rücksprache mit der Hauptabteilung
+Volksschule und Sport Lehrpersonen verpflichten, eine bestimmte Weiterbildung zu besuchen (Art. 72 Abs. 2 Bildungsgesetz).
 Art. 5
 Durchführung der Weiterbildung
 1 Es werden zur Erfüllung der Weiterbildung obligatorische und individuell
@@ -73,8 +73,8 @@ frei wählbare Kurse angeboten. Diese finden in der Regel in der unterrichtsfrei
 2 Die von der Leitung LWB als obligatorisch erklärten Weiterbildungsangebote können in begründeten Fällen (z. B. bei Einführungsveranstaltungen für
 neue Lehrinhalte, Lehrmittel, Lehr- und Lernformen, Kaderweiterbildung und
 Nach- bzw. Zusatzqualifikationen) während der Unterrichtszeit durchgeführt
-werden. Ueber Dispensationen entscheidet die Leitung LWB nach Anhörung
-der zuständigen Fachpersonen des Bildungsamtes.
+werden. Über Dispensationen entscheidet die Leitung LWB nach Anhörung
+der zuständigen Fachpersonen der Hauptabteilung Volksschule und Sport.
 3 Die zuständige Schulbehörde kann in begründeten Fällen Lehrpersonen
 frei wählbare, individuelle Weiterbildung während der Unterrichtszeit bewilligen.
 4 Für die Schulinterne Weiterbildung (SCHILW) kann ein Teil der Präsenzzeit
@@ -110,33 +110,35 @@ Weiterbildung Lehrpersonen – R
 
 IV C/1/3
 
-der zuständigen Fachperson des Bildungsamtes unterzeichnet werden
-muss. Es werden nur testierte und von der Leitung LWB bewilligte Weiterbildungen anerkannt.
+der zuständigen Fachperson der Hauptabteilung Volksschule und Sport
+unterzeichnet werden muss. Es werden nur testierte und von der Leitung
+LWB bewilligte Weiterbildungen anerkannt.
 2
 Die Lehrperson hat auf Verlangen der Schulbehörde, der Schulleitung oder
-den Fachpersonen des Bildungsamtes über ihre Weiterbildung Rechenschaft abzulegen.
+den Fachpersonen der Hauptabteilung Volksschule und Sport über ihre
+Weiterbildung Rechenschaft abzulegen.
 Art. 8
 Anrechenbarkeit
 1 Ein ganzer Weiterbildungstag umfasst mindestens sechs, ein halber drei
+
 Stunden inklusive eine Pause pro Halbtag.
 2 Bei Supervision und Beratungen können ganze und halbe Stunden angerechnet werden.
 3 Bei LWB-Impulsveranstaltungen, bei Referaten usw. wird die Dauer der
 Gesamtveranstaltung im Testatheft eingetragen.
-
 Art. 9
 Weitere Kursteilnehmende
-1 Sofern freie Plätze vorhanden sind, können folgende Personen am LWB-
-
-Programmangebot teilnehmen:
+1 Sofern freie Plätze vorhanden sind, können folgende Personen am LWBProgrammangebot teilnehmen:
 a. Lehrpersonen, die an Privatschulen im Kanton Glarus unterrichten oder
-durch die Bildungsdirektion bewilligten Privatunterricht erteilen;
+durch das Departement für Bildung und Kultur (Departement) bewilligten
+Privatunterricht erteilen;
 b. Lehrpersonen, welche zur Zeit keinen Unterricht erteilen (z.B. Wiedereinsteiger und Wiedereinsteigerinnen, Stellvertreter und Stellvertreterinnen);
 c. mit der Schule verbundene Personen (z.B. Fachpersonen der familienergänzenden Betreuungsangebote, Katecheten und Katechetinnen,
 Behördenmitglieder);
 d. Fachkräfte der pädagogisch-therapeutischen Dienste des Kantons;
 e. an der Sekundarstufe II unterrichtende Lehrpersonen;
 f. Lehrpersonen aus andern EDK-Ost Kantonen.
-2 An Veranstaltungen der LWB, welche keine Begrenzung der Teilnehmerzahl
+2
+An Veranstaltungen der LWB, welche keine Begrenzung der Teilnehmerzahl
 haben, können auch ausserschulische Personen teilnehmen.
 
 II. Weiterbildungsbereiche
@@ -146,7 +148,7 @@ Die individuell frei wählbare Weiterbildung ist möglich:
 a. ohne Gesuch
 – in den von der LWB des Kantons angebotenen Kursen (LWB-Programmheft und anderen von der LWB bezeichneten Kursangeboten),
 – in Kursen von schule und weiterbildung schweiz, swch.ch;
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 3
 
@@ -166,9 +168,11 @@ in das Glarner Schulwesen organisiert die LWB verschiedene obligatorisch
 zu besuchende Veranstaltungen, welche teilweise auch in der Unterrichtszeit durchgeführt werden können.
 Art. 12
 Weiterbildungsurlaub
-1 Lehrpersonen, welche die Voraussetzungen gemäss dem Urlaubsreglement erfüllen, können einen dreimonatigen, besoldungsberechtigten Weiterbildungsurlaub beziehen.
+1 Lehrpersonen,
+
+welche die Voraussetzungen gemäss dem Urlaubsreglement erfüllen, können einen dreimonatigen, besoldungsberechtigten Weiterbildungsurlaub beziehen.
 2 Der Weiterbildungsurlaub kann im Rahmen eines Intensivweiterbildungsangebotes der EDK-Ost, der Pädagogischen Hochschule Zürich oder eines
-von der Lehrperson selbst ausgearbeiteten, individuellen Weiterbildungsprogramms, bezogen werden. Das individuelle Weiterbildungsprogramm hat
+von der Lehrperson selbst ausgearbeiteten, individuellen Weiterbildungsprogramms bezogen werden. Das individuelle Weiterbildungsprogramm hat
 ein mindestens zwei Wochen dauerndes Berufspraktikum in einem schulfernen Bereich zu enthalten.
 3
 Das individuell gestaltete Weiterbildungsprogramm ist der Leitung LWB
@@ -180,7 +184,6 @@ der Leitung LWB.
 Die Lehrpersonen haben spätestens zwei Monate nach Beendigung des
 Weiterbildungsurlaubs zuhanden der Schulbehörde und der Leitung LWB
 einen persönlichen, schriftlichen Bericht darüber abzugeben.
-
 Art. 13
 Schulinterne Weiterbildung
 1 Die SCHILW fördert das Zusammenwirken aller an einer Schule tätigen
@@ -198,18 +201,18 @@ IV C/1/3
 
 3 Die Schule bestimmt Form und Inhalt der SCHILW selbst. Sie hat sich je-
 
-doch nach den diesbezüglichen Weisungen des Bildungsamtes zu richten.
-Die Leitung LWB kann zur Beratung beigezogen werden.
+doch nach den diesbezüglichen Weisungen der Hauptabteilung Volksschule
+und Sport zu richten. Die Leitung LWB kann zur Beratung beigezogen werden.
 4 Die Schulbehörde resp. die Schulleitung reicht das Gesuch um Genehmigung und um Mitfinanzierung des SCHILW-Projektes (Art. 30) sechs Monate
 vor der Durchführung an die Leitung LWB ein.
 Art. 14
 Hospitation
-1 Die Hospitation erfolgt im Rahmen der kollegialen Zusammenarbeit in- und
+1
 
+Die Hospitation erfolgt im Rahmen der kollegialen Zusammenarbeit in- und
 ausserhalb des Schulhauses. Sie ist als Weiterbildung anerkannt und im
 Testatheft einzutragen.
-2
-Eine Lehrperson kann dafür jährlich maximal vier Unterrichtshalbtage einsetzen. An zwei Unterrichtshalbtagen besucht sie den Unterricht einer ausgewählten Lehrperson, an den zwei andern Unterrichtshalbtagen empfängt
+2 Eine Lehrperson kann dafür jährlich maximal vier Unterrichtshalbtage einsetzen. An zwei Unterrichtshalbtagen besucht sie den Unterricht einer ausgewählten Lehrperson, an den zwei andern Unterrichtshalbtagen empfängt
 sie deren Gegenbesuch.
 3
 Die Hospitationsbroschüre der LWB regelt die Einzelheiten.
@@ -221,16 +224,19 @@ Beratungstelefon, Abklärungsberatung, Einzelsupervision, Gruppensupervision und
 
 Art. 16
 Nach- bzw. Zusatzqualifikationen
-Die Rahmenbedingungen für Nach- bzw. Zusatzqualifikationen, insbesondere die Regelungen betreffend Antrag, Bewilligung, Finanzierung, Rückerstattung sowie Stellvertretungen, setzt die Bildungsdirektion zusammen
-mit der Leitung LWB fest.
+Die Rahmenbedingungen für Nach- bzw. Zusatzqualifikationen, insbesondere die Regelungen betreffend Antrag, Bewilligung, Finanzierung, Rückerstattung sowie Stellvertretungen, setzt das Departement zusammen mit
+der Leitung LWB fest.
 Art. 17
 Kaderweiterbildung
-1 Lehrpersonen können sich durch entsprechende Weiterbildung für die
-Uebernahme von Schulleitungs- und Kursleitungsaufgaben, für Praxisberatungen oder für andere Kaderfunktionen qualifizieren.
-2 Die Rahmenbedingungen für die Qualifikation, insbesondere die Regelungen betreffend Antrag, Bewilligung, Finanzierung, Rückerstattung sowie
-Stellvertretungen setzt die Bildungsdirektion zusammen mit der Leitung
-LWB fest.
-1. 7. 2003 – 28
+1
+Lehrpersonen können sich durch entsprechende Weiterbildung für die
+Übernahme von Schulleitungs- und Kursleitungsaufgaben, für Praxisberatungen oder für andere Kaderfunktionen qualifizieren.
+2
+Die Rahmenbedingungen für die Qualifikation, insbesondere die Regelungen betreffend Antrag, Bewilligung, Finanzierung, Rückerstattung sowie
+Stellvertretungen setzt das Departement zusammen mit der Leitung LWB
+fest.
+
+7. 5. 2006 – 30/31
 
 5
 
@@ -240,15 +246,14 @@ Weiterbildung Lehrpersonen – R
 
 Art. 18
 Projektmitarbeit und Kursleitung
-Die Mitwirkung von Lehrpersonen in Schulentwicklungsprojekten, in Projekt-, Arbeits-, Fach- oder Begleitgruppen im Auftrag der Bildungsdirektion
+Die Mitwirkung von Lehrpersonen in Schulentwicklungsprojekten, in Projekt-, Arbeits-, Fach- oder Begleitgruppen im Auftrag des Departements
 sowie die im Auftrag der Leitung LWB übernommenen Kursleitungsaufgaben werden als Weiterbildung anerkannt. Diese Tätigkeiten sind im Testatheft einzutragen.
 
 III. Organisation der Weiterbildung
 Art. 19
 Leitung
 1
-Eine Fachperson des Bildungsamtes hat die fachliche und administrative
-Leitung der LWB inne.
+Eine Fachperson der Hauptabteilung Volksschule und Sport hat die fachliche und administrative Leitung der LWB inne.
 2 Die Leitung LWB ist für die Kursevaluation besorgt.
 3 Die Leitung LWB ist in den massgebenden schweizerischen und interkantonalen Gremien der Lehrerweiterbildung vertreten.
 
@@ -258,15 +263,16 @@ Arbeitsgruppe
 Der Arbeitsgruppe LWB gehört je eine Vertretung folgender Stufen an:
 Kindergarten, Primarschule, Sekundarstufe I, Heilpädagogische Lehrkräfte
 Glarus, Hauswirtschaft/Textiles Gestalten/Werken, Turnen und Sport.
-2 Die Fachpersonen des Bildungsamts können an den Sitzungen teilnehmen.
+2 Die Fachpersonen der Hauptabteilung Volksschule und Sport können an
+den Sitzungen teilnehmen.
 3
 Die Stufenvorstände bestimmen ihre Vertretung in der Arbeitsgruppe vor
 Semesterbeginn und geben sie schriftlich der Leitung LWB bekannt.
 4
 Die Stufenvertretungen haben zwei Monate vor Semesterschluss auf
 Semesterende den Rücktritt schriftlich bei der Leitung LWB einzureichen.
-5 Die Protokollführung erfolgt durch das Sekretariat des Bildungsamtes oder
-stellvertretend durch ein Mitglied der Arbeitsgruppe LWB.
+5 Die Protokollführung erfolgt durch das Sekretariat der Hauptabteilung
+Volksschule und Sport oder stellvertretend durch ein Mitglied der Arbeitsgruppe LWB.
 
 Art. 21
 Kursprogramm
@@ -290,8 +296,8 @@ Art. 23
 Kurslokalitäten
 1
 Die Kurslokalitäten und die dem Kursangebot entsprechende Infrastruktur
-werden von den Schulgemeinden und von der Bildungsdirektion gemäss
-Artikel 103 Bildungsgesetz unentgeltlich zur Verfügung gestellt.
+werden von den Schulgemeinden und vom Departement gemäss Artikel 103
+Bildungsgesetz unentgeltlich zur Verfügung gestellt.
 2 Anfragen betreffend Schulräumlichkeiten haben frühzeitig an die Schulbehörde zu erfolgen.
 
 Art. 24
@@ -316,7 +322,7 @@ Art. 26
 Individuell frei wählbare Weiterbildung
 1 Die Kurskosten der individuell frei wählbaren Weiterbildung innerhalb und
 ausserhalb des Kantons werden vom Kanton getragen.
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 7
 
@@ -355,11 +361,9 @@ bei einem Rücktritt aus dem Schuldienst der Gemeinde das während des
 Urlaubs bezogene Gehalt, bei Rücktritt aus dem Schuldienst des Kantons
 auch das Kursgeld zurückzuerstatten ist. Die detaillierte Rückerstattungsregelung findet sich im Reglement betreffend Beurlaubung von Lehrpersonen1) (Art. 4 und 6).
 
-1)
+1) GS IV C/2/2
 
 8
-
-GS IV C/2/2
 
 Weiterbildung Lehrpersonen – R
 
@@ -404,7 +408,7 @@ LWB beanspruchen möchten, setzen sich frühzeitig mit der Leitung LWB in
 Verbindung. Die Mitfinanzierung wird gestützt auf die Rahmenbedingungen
 (Art. 16 und 17) mit der Lehrperson und der Schulbehörde geregelt sowie
 schriftlich festgehalten.
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 9
 
@@ -419,8 +423,7 @@ samt Unterkunft und Verpflegung werden zu je einem Drittel von der Schulgemeinde
 übernimmt zusätzlich die weiteren Spesen.
 Art. 35
 Mitwirkung in verschiedenen Arbeitsgruppen
-Die Mitwirkung in Schulentwicklungsprojekten, in Arbeits-, Fach- oder Begleitgruppen im Auftrag der Bildungsdirektion wird durch Entlastung oder
-Entschädigung honoriert.
+Die Mitwirkung in Schulentwicklungsprojekten, in Arbeits-, Fach- oder Begleitgruppen im Auftrag des Departements wird durch Entlastung oder Entschädigung honoriert.
 Art. 36
 Kantonal- und Stufenkonferenzen der Lehrerschaft
 An den nicht administrativen Teil der Jahreskonferenzen kann die LWB
@@ -429,8 +432,8 @@ Art. 37
 Vorfinanzierung der Kursgelder
 Die Vorfinanzierung der Kursgelder erfolgt in der Regel in folgenden Fällen:
 a. bei den von der EDK anerkannten Intensivweiterbildungen;
-b. bei Zusatz- bzw. Nachqualifikationen und Kaderweiterbildungen, die von
-der Bildungsdirektion veranlasst werden sowie
+b. bei Zusatz- bzw. Nachqualifikationen und Kaderweiterbildungen, die vom
+Departement veranlasst werden sowie
 c. bei der Weiterbildung als Schulleitungsbeauftragte mit Mandat der Schulbehörde.
 Art. 38
 Rückerstattung von Beiträgen
@@ -459,6 +462,11 @@ Inkrafttreten
 Dieses Reglement tritt am 1. August 2003 in Kraft.
 Es ersetzt alle bisherigen Vorschriften.
 
-1. 7. 2003 – 28
+Änderung des Reglements:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Ingress, Art. 4 Abs. 2, 5 Abs. 2, 7, 9 Abs. 1 Bst. a, 13 Abs. 3, 16, 17 Abs. 2,
+18, 19 Abs. 1, 20 Abs. 2 und 5, 35, 37 Bst. b in Kraft ab LG 2006
+
+7. 5. 2006 – 30/31
 
 11
