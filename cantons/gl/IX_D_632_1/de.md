@@ -1,75 +1,58 @@
 ---
 jurisdiction: "GL"
 number: "IX D/632/1"
-title: "Verordnung über den Vollzug der Bundeserlasse betreffend die Milchwirtschaft"
+title: "Beschluss betreffend den Vollzug der eidgenössischen Milchqualitätsverordnung"
 lang: "de"
-version: "1998-01-28"
-source: "https://www.lexfind.ch/tolv/37100/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/37103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7364"
 format: "pdf"
 ---
 
-Kanton Glarus
-2002
-
 IX D/632/1
+Beschluss betreffend den Vollzug der eidgenössischen
+Milchqualitätsverordnung
+Vom 21. März 2006 (Stand 7. Mai 2006)
 
-Verordnung über den Vollzug der Bundeserlasse
-betreffend die Milchwirtschaft1)
-(Vom 6. Februar 1974)
-
-Der Landrat,
-gestützt auf den Beschluss der Landsgemeinde vom 1. Mai 1955 betreffend
-den Vollzug des Bundesgesetzes vom 3. Oktober 1951 über die Förderung
-der Landwirtschaft und die Erhaltung des Bauernstandes (Landwirtschaftsgesetz), die Verordnung des Bundesrates vom 18. Oktober 1995 über die
-Qualitätssicherung in der Milchwirtschaft (QSMV) sowie die Verordnung des
-Bundesrates vom 24. Januar 1996 über die Qualitätskontrolle und Qualitätsbezahlung der Verkehrsmilch (QKBV),
+Der Regierungsrat,
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1), Artikel 20 Absatz 1 des Einführungsgesetzes vom 7. Mai 2000 zum Bundesgesetz über
+die Landwirtschaft2) und die Artikel 6 und 7 der eidgenössischen Milchqualitätsverordnung,
 verordnet:
-Art. 1*
+Art. 1
+
 Vereinbarung MIBD NOS
-Der Kanton Glarus gehört der «Vereinbarung über den Milchwirtschaftlichen
-Inspektions- und Beratungsdienst Nordostschweiz (MIBD NOS)» an.
-Art. 2 *
-Vertreter in der Aufsichtskommission
-Der Regierungsrat bezeichnet den Vertreter des Kantons in der Aufsichtskommission (Art. 6 Abs. 1 Bst. a der Vereinbarung).
-Art. 3 **
-......
-Art. 4 **
-......
-Art. 5 *
-Rechtsmittel
-Beschwerdeinstanz im Sinne von Artikel 22 Absatz 2 QSMV ist der Regierungsrat.
-
-1)
-
-Bei Anwendung dieses Erlasses ist zu prüfen, inwieweit Widersprüche zum Bundesrecht bestehen.
-** Art. 3 und 4 aufgehoben LR 28. Januar 1998 per sofort
-
-1. 7. 2002 – 27
 
 1
 
-IX D/632/1
+Der Kanton Glarus gehört der «Vereinbarung über den Milchwirtschaftlichen Inspektions- und Beratungsdienst Nordostschweiz (MIBD NOS)» vom
+21. April 1997 an.
+Art. 2
 
-Vollzug der Bundeserlasse betr. Milchwirtschaft – V
+Vertreter in der Aufsichtskommission
 
-Art. 6 *
+1
+
+Der Regierungsrat bezeichnet den Vertreter des Kantons in der Aufsichtskommission (Art. 6 Abs. 1 Bst a der Vereinbarung).
+Art. 3
+
 Kostenbeteiligung
-Die Kostenbeteiligung richtet sich nach den Artikeln 14ff. der Vereinbarung.
-Die mutmasslichen Kosten werden jährlich ins Budget aufgenommen.
-Art. 7 *
-Vollzug
-Der Regierungsrat wird mit dem Vollzug beauftragt.
-Art. 8 *
+
+1
+
+Die Kostenbeteiligung richtet sich nach den Artikeln 14 ff. der Vereinbarung. Die mutmasslichen Kosten werden jährlich ins Budget aufgenommen.
+Art. 4
+1
+
+1)
+2)
+
 Inkrafttreten
-Diese Verordnung tritt auf den 1. Januar 1974 in Kraft und ersetzt diejenige
-vom 14. November 19561).
-Aenderungen der Verordnung:
-LR 2. Dez. 1987 (SBE 3. Bd. Heft 4 S. 344)
-(Art. 5 zweiter Satz) in Kraft ab 1. Januar 1988
-LR 28. Jan. 1998 (SBE 8. Bd. Heft 3 S. 129)
-Ingress, Art. 1, 2, 3 (+), 4 (+), 5, 6, 7 (Sachüberschrift), 8 (Sachüberschrift) in Kraft ab sofort
 
-1) N 21 1254
+Dieser Beschluss tritt nach der Landsgemeinde 2006 sofort in Kraft.
 
-2
+GS I A/1/1
+GS IX D/1/1
+
+SBE IX/7 414
+
+1
