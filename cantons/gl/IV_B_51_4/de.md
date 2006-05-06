@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/4"
 title: "Schulordnung der Kantonalen Gewerblichen Berufsschule Ziegelbrücke"
 lang: "de"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/37083/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/37084/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7363"
 format: "pdf"
 ---
@@ -15,15 +15,16 @@ Kanton Glarus
 IV B/51/4
 
 Schulordnung der Kantonalen Gewerblichen
-Berufsschule Ziegelbrücke
+Berufsfachschule Ziegelbrücke
 (Erlassen vom Landrat am 6. März 2002)
 
 I. Allgemeine Bestimmungen
 Art. 1
 Zweck
-1 Der Kanton führt eine gewerblich-industrielle Berufsschule im Sinne des
+1 Der Kanton führt eine gewerblich-industrielle Berufsfachschule im Sinne
 
-Bundesgesetzes vom 19. April 1978 über die Berufsbildung (BBG), der Verordnung des Bundesrates vom 7. November 1979 über die Berufsbildung
+des Bundesgesetzes vom 19. April 1978 über die Berufsbildung (BBG), der
+Verordnung des Bundesrates vom 7. November 1979 über die Berufsbildung
 (BBV), des kantonalen Einführungsgesetzes vom 3. Mai 1981 zum Bundesgesetz über die Berufsbildung (EG)1) und des kantonalen Bildungsgesetzes2)
 vom 6. Mai 2001.
 2 Sie wird im folgenden «Schule» genannt.
@@ -48,14 +49,11 @@ GS IV B/51/1
 
 2) GS IV B/1/3
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 1
 
-IV B/51/4
-
-Kantonale Gewerbliche Berufsschule Ziegelbrücke – Schulordnung
-
+IV B/51/4 Kantonale Gewerbliche Berufsfachschule Ziegelbrücke – Schulordnung
 II. Auszubildende
 Art. 4
 Schulbesuch
@@ -64,7 +62,7 @@ In den Pflichtunterricht sind alle Lehrlinge und Lehrtöchter aufzunehmen,
 die eine vertraglich geregelte Lehre absolvieren und von der zuständigen
 Behörde zugewiesen werden.
 2
-Hospitierende haben keinen Anspruch auf Aufnahme in den Pflichtunterricht. Ueber ihre Zulassung entscheidet die Schulleitung.
+Hospitierende haben keinen Anspruch auf Aufnahme in den Pflichtunterricht. Über ihre Zulassung entscheidet die Schulleitung.
 3 Die Lehrlinge und Lehrtöchter haben am ersten Schultag den Lehrvertrag
 mitzubringen.
 4
@@ -83,8 +81,9 @@ Auszubildenden der Besuch der einheimischen oder der vereinbarten auswärtigen B
 Art. 7
 Zeugnis
 1 Am Schluss jedes Semesters wird ein Zeugnis ausgestellt.
-2 Zeugnisnoten sind gemäss Artikel 4 des Verwaltungsrechtspflegegesetzes1)
+2
 
+Zeugnisnoten sind gemäss Artikel 4 des Verwaltungsrechtspflegegesetzes1)
 bei der Schulleitung anfechtbar, wenn sie für die Lehrabschlussprüfung oder
 die Abschlussprüfung der Berufsmittelschule zählen; die Beschwerdefrist
 beträgt zehn Tage. Die Schulleitung erlässt über die strittige Zeugnisnote
@@ -95,7 +94,7 @@ eine anfechtbare Verfügung.
 
 GS III G/1
 
-Kantonale Gewerbliche Berufsschule Ziegelbrücke – Schulordnung
+Kantonale Gewerbliche Berufsfachschule Ziegelbrücke – Schulordnung
 
 IV B/51/4
 
@@ -136,14 +135,11 @@ Der Lehrkörper besteht aus den Mitgliedern der Schulleitung, den Lehrpersonen i
 
 GS IV E/2
 
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 3
 
-IV B/51/4
-
-Kantonale Gewerbliche Berufsschule Ziegelbrücke – Schulordnung
-
+IV B/51/4 Kantonale Gewerbliche Berufsfachschule Ziegelbrücke – Schulordnung
 Art. 14
 Lehrauftrag
 1 Die Lehrpersonen erfüllen ihren Auftrag gemäss den Bestimmungen des
@@ -157,7 +153,7 @@ Lehrverpflichtung
 1
 
 Die Lehrverpflichtung der Lehrpersonen im Hauptamt beträgt 26 Lektionen
-pro Woche. Im Rahmen ihrer Anstellung können die Lehrpersonen zur Uebernahme von schulischen Zusatzfunktionen verpflichtet werden.
+pro Woche. Im Rahmen ihrer Anstellung können die Lehrpersonen zur Übernahme von schulischen Zusatzfunktionen verpflichtet werden.
 2 Es können von der Aufsichtskommission auf Antrag der Schulleitung auch
 reduzierte Pensen geschaffen werden.
 3 Die Lektionen dauern 45 Minuten.
@@ -185,7 +181,7 @@ Besetzung der Lehrstellen
 Die hauptamtlichen Lehrstellen, auch als reduzierte Pensen, sind zur Besetzung auszuschreiben.
 4
 
-Kantonale Gewerbliche Berufsschule Ziegelbrücke – Schulordnung
+Kantonale Gewerbliche Berufsfachschule Ziegelbrücke – Schulordnung
 
 IV B/51/4
 
@@ -225,28 +221,26 @@ oder der Rektorin Schulangelegenheiten, berät Anträge an die Aufsichtskommissi
 Art. 24
 Rechte und Pflichten
 Rechte und Pflichten werden in einem von der Aufsichtskommission erlassenen Pflichtenheft festgelegt.
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 5
 
-IV B/51/4
-
-Kantonale Gewerbliche Berufsschule Ziegelbrücke – Schulordnung
-
+IV B/51/4 Kantonale Gewerbliche Berufsfachschule Ziegelbrücke – Schulordnung
 V. Aufsicht
 Art. 25
 Aufsichtskommission
 1
 Die Aufsicht über die Schule übt die Aufsichtskommission aus. Diese setzt
 sich folgendermassen zusammen:
-– Bildungsdirektor/in (Präsidium),
+– Vorsteher/in des Departements für Bildung und Kultur (Departement) (Präsidium),
 – sechs vom Regierungsrat gewählte Mitglieder,
-– Inhaber/in des Amtes für Berufsbildung (beratende Stimme),
+– Inhaber/in der Fachstelle für Berufsbildung (beratende Stimme),
 – Rektor/in und Prorektor/in (beratende Stimme),
 – Vertreter/in Lehrerschaft (beratende Stimme).
 2
 Für bestimmte Aufgaben kann die Aufsichtskommission Spezialkommissionen einsetzen, die sich in der Regel aus Mitgliedern der Aufsichtskommission zusammensetzen.
-3 Das Protokoll der Sitzungen wird durch das Sekretariat der Schule geführt.
+3
+Das Protokoll der Sitzungen wird durch das Sekretariat der Schule geführt.
 
 Art. 26
 Obliegenheiten
@@ -254,11 +248,10 @@ Obliegenheiten
 
 Die Aufsichtskommission ist in Bezug auf die Leitung und den Betrieb der
 Schule für alle Entscheide zuständig, die nicht ausdrücklich anderen Behörden und Organen vorbehalten sind.
-2
-Ihr obliegen insbesondere:
+2 Ihr obliegen insbesondere:
 – Antrag für die Wahl der Schulleitung,
 – Wahl der Lehrpersonen im Hauptamt,
-– Uebertragung besonderer Aufgaben an Lehrpersonen,
+– Übertragung besonderer Aufgaben an Lehrpersonen,
 – Festsetzung der Entschädigung für besondere Verwaltungsaufgaben,
 – Schulbesuche,
 – Erlass von Disziplinarmassnahmen ausserhalb des Unterrichtsbetriebes,
@@ -271,11 +264,11 @@ Festsetzung der Kurskosten,
 einer Disziplinarordnung und von Pflichtenheften für die Schulleitung und
 für das weitere Personal,
 – Genehmigung der Stundenpläne,
-– Genehmigung des Budgets zuhanden der Bildungsdirektion.
+– Genehmigung des Budgets zuhanden des Departements.
 
 6
 
-Kantonale Gewerbliche Berufsschule Ziegelbrücke – Schulordnung
+Kantonale Gewerbliche Berufsfachschule Ziegelbrücke – Schulordnung
 
 IV B/51/4
 
@@ -285,7 +278,7 @@ Rechtsschutz
 1
 Gegen Verfügungen der Konvente und der Schulleitung kann bei der Aufsichtskommission Beschwerde erhoben werden. Die Beschwerdefrist beträgt 30 Tage, in Prüfungs- und Promotionsangelegenheiten zehn Tage.
 2
-Im Uebrigen richtet sich der Rechtsschutz nach dem Einführungsgesetz
+Im Übrigen richtet sich der Rechtsschutz nach dem Einführungsgesetz
 zum Berufsbildungsgesetz und nach dem Verwaltungsrechtspflegegesetz.
 
 Art. 28
@@ -297,6 +290,10 @@ Die Schulordnung vom 16. November 1983 der Kantonalen Gewerblichen
 Berufsschule ist damit aufgehoben.
 2
 
-1. 7. 2002 – 27
+Änderung der Schulordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Titel, Art. 1 Abs. 1, 25 Abs. 1, 26 Abs. 2 in Kraft ab LG 2006
+
+7. 5. 2006 – 30/31
 
 7
