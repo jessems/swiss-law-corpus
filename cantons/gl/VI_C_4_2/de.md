@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/4/2"
 title: "Kantonaler Gebührentarif zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/32853/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/32855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6728"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ Aufenthalt und Niederlassung der Ausländer
 Der Regierungsrat,
 gestützt auf die eidgenössische Verordnung über die Gebühren zum
 Bundesgesetz über Aufenthalt und Niederlassung der Ausländer,
-beschliesst:
+verordnet:
 Art. 1
 Die kantonalen Gebühren betragen
 
@@ -49,12 +49,12 @@ Bewilligung der Behandlung
 von Gesuchen um Bewilligung der Einreise, wenn die
 Zusicherung oder Einreisebewilligung vom Bundesamt für Ausländerfragen zu
 erteilen ist
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 Kanton
 Fr.
 
-Polizeiamt
+Einwohnerkontrolle
 Fr.
 
 Total
@@ -102,8 +102,9 @@ h. für das Einholen eines Strafregisterauszuges
 besorgt wird
 25.—
 – wenn er durch die
-Gemeinde bzw. das
-Polizeiamt besorgt wird
+Gemeinde bzw. die
+Einwohnerkontrolle
+besorgt wird
 —.—
 i. für den Eintrag
 – der An- und Abmeldung
@@ -214,7 +215,10 @@ Art. 3
 2 Der kantonale Gebührentarif vom 6. August 1991 zum Bundesgesetz über
 
 Aufenthalt und Niederlassung der Ausländer wird damit aufgehoben.
+Änderung des Gebührentarifs:
+RR 21. März 2006 (SBE 9. Bd. Heft 6 Seite 000)
+Ingress, Art. 1 Einleitung, Bst. h in Kraft ab Landsgemeinde 2006
 
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 3
