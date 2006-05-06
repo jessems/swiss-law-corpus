@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/10"
 title: "Richtlinien über die Festsetzung von Blockzeiten im Kindergarten, in der Primar- und Hilfsschule"
 lang: "de"
-version: "1997-05-06"
-source: "https://www.lexfind.ch/tolv/33360/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33363/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6806"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ IV B/1/10
 
 Richtlinien über die Festsetzung von Blockzeiten
 im Kindergarten, in der Primar- und Hilfsschule
-(Erlassen vom Regierungsrat am 6. Mai 1997)
+(Erlassen vom Regierungsrat am 6. Mai 1997; in Kraft bis 31. Juli 2011)
 
 1. Zweck
 Diese Richtlinien regeln die Minimalanforderungen, welche bei der Festsetzung von Blockzeiten erfüllt werden müssen.
@@ -46,7 +46,7 @@ Die Blockzeitenregelung gilt für alle an den betreffenden Klassen unterrichtend
 4. Freiwillige Betreuungsangebote
 Ein freiwilliges Betreuungsangebot in Ergänzung zum Blockunterricht geht
 zu Lasten der Schulgemeinde/des Schulkreises. Diese/dieser kann ein
-1. 7.1997– 22
+1. 7. 2010 – 35
 
 1
 
@@ -63,9 +63,12 @@ Kosten zu beteiligen.
 Die Minimalanforderungen gelten für die ersten drei Jahre nach der Einführung der Blockzeiten (bis Ende Schuljahr 1999/2000). Im dritten Jahr
 dieser Zeitspanne werden die Richtlinien aufgrund der Erfahrungen überarbeitet und ab Schuljahr 2000/2001 in revidierter Form in Kraft gesetzt.
 Dem Gesuch der Schulbehörden um Bewilligung zur Einführung von Blockzeiten sind die notwendigen Unterlagen (Stundenpläne usw.) beizulegen.
-Das Gesuch muss spätestens bis Ende Mai bei der Erziehungsdirektion eingereicht werden.
+Das Gesuch muss spätestens bis Ende Mai beim Departement für Bildung
+und Kultur eingereicht werden.
 6. Inkrafttreten
 Die Blockzeiten können auf Beginn des Schuljahres 1997/1998 eingeführt
 werden.
+Änderung der Richtlinien:
+Anpassung gemäss Art. 34 Abs. 2 des Regierungs- und Verwaltungsorganisationsgesetzes (GS II A/3/2): Ziff. 5 in Kraft ab LG 2006
 
 2
