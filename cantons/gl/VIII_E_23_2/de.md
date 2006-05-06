@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/23/2"
 title: "Reglement über die Beitragsleistungen an Bauten und Betriebseinrichtungen für Betagte und Behinderte"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/36679/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36681/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7306"
 format: "pdf"
 ---
@@ -115,8 +115,7 @@ e. mutmasslicher Versicherungswert nach Bauabschluss;
 f. Nachweis über getätigte Instandhaltungsarbeiten in den letzten zehn
 Jahren;
 g. Ausschreibung und Arbeitsvergebung nach den Grundsätzen der kantonalen Submissionsgesetzgebung1).
-2
-Für Einrichtungsbeiträge nach Massgabe von Artikel 5 gelten vorstehende
+2 Für Einrichtungsbeiträge nach Massgabe von Artikel 5 gelten vorstehende
 Voraussetzungen sinngemäss.
 
 Art. 7
@@ -129,20 +128,21 @@ III. Beitragsgesuch
 Art. 8
 Gesuch
 1
-Beitragsgesuche für Bauvorhaben und Einrichtungen sind der Fürsorgedirektion des Kantons Glarus einzureichen.
+Beitragsgesuche für Bauvorhaben und Einrichtungen sind dem Departement für Volkswirtschaft und Inneres einzureichen.
 2
 Bereits in der Phase «Vorprojekt», also vor Eingabe des Baugesuchs, muss
-das Vorhaben der Fürsorgedirektion gemeldet werden.
+das Vorhaben dem Departement für Volkswirtschaft und Inneres gemeldet
+werden.
 3 Das Beitragsgesuch ist rechtzeitig, mindestens jedoch sechs Monate vor
 Beginn der Bauausführung bzw. drei Monate vor der Beschaffung von Einrichtungsgegenständen, der zuständigen Stelle einzureichen.
-4 Die Fürsorgedirektion kann in begründeten Fällen auf schriftliches Gesuch
-hin einen vorzeitigen Baubeginn bzw. eine sofortige Beschaffung von Einrichtungsgegenständen bewilligen.
+4 Das Departement für Volkswirtschaft und Inneres kann in begründeten Fällen auf schriftliches Gesuch hin einen vorzeitigen Baubeginn bzw. eine
+sofortige Beschaffung von Einrichtungsgegenständen bewilligen.
 
 1)
 
 GS II G
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 3
 
@@ -162,14 +162,14 @@ Bei Neubauten, Erneuerungen und Instandsetzungen mit Kosten über
 a. Bedarfsnachweis gemäss kantonaler Planung;
 b. detailliertes Raumprogramm mit Angabe von Grösse und Zweckbestimmung der Räume;
 c. Projekt mit detailliertem Kostenvoranschlag (gem. BKP) inkl. Situations-,
-Grundriss-, Schnitt- und Fassadenplänen, Erläuterungsbericht mit Baubeschrieb und kubischer Berechnung gemäss SIA, in Absprache mit der
-Fürsorge- und Baudirektion, mindestens jedoch Vorprojekt mit Kostenschätzung;
+Grundriss-, Schnitt- und Fassadenplänen, Erläuterungsbericht mit Baubeschrieb und kubischer Berechnung gemäss SIA, in Absprache mit dem
+Departement für Volkswirtschaft und Inneres und dem Departement für
+Bau und Umwelt, mindestens jedoch Vorprojekt mit Kostenschätzung;
 d. Finanzierungsplan mit entsprechenden Zusicherungen.
-3 Die Fürsorge- und/oder die Baudirektion können weitere Unterlagen wie
-Schätzungsberichte, Kaufverträge für Liegenschaften, Betriebskonzepte,
-Stellenpläne und dergleichen bei Projekten von grösserer finanzieller
-Bedeutung zur Beurteilung einfordern, und ihr/ihnen sind auf Verlangen Einsicht in die Submissionsunterlagen und in die Arbeitsvergebungen zu
-gewähren.
+3 Das Departement für Volkswirtschaft und Inneres und/oder das Departement für Bau und Umwelt können weitere Unterlagen wie Schätzungsberichte, Kaufverträge für Liegenschaften, Betriebskonzepte, Stellenpläne
+und dergleichen bei Projekten von grösserer finanzieller Bedeutung zur
+Beurteilung einfordern, und ihm/ihnen sind auf Verlangen Einsicht in die
+Submissionsunterlagen und in die Arbeitsvergebungen zu gewähren.
 
 Art. 10
 Beitragsgesuche für Betriebseinrichtungen
@@ -179,18 +179,17 @@ Anschaffungen von Betriebseinrichtungen, die mit Neubauten, Erneuerungen und Ins
 behandelt.
 2 Für übrige Anschaffungen ist das Beitragsgesuch gemäss Artikel 8 Absatz 1 dieses Reglements einzureichen.
 3 Beitragsgesuche, deren Betrag 30 000 Franken gesamthaft nicht übersteigt, können ohne vorgängiges Gesuch zusammen mit einer Begründung
-der Anschaffung, der Kostenzusammenstellung und den Originalrechnungen samt Zahlungsbelegen direkt zur Ausrichtung eines Beitrages der Fürsorgedirektion eingereicht werden.
+der Anschaffung, der Kostenzusammenstellung und den Originalrechnungen samt Zahlungsbelegen direkt zur Ausrichtung eines Beitrages dem
+Departement für Volkswirtschaft und Inneres eingereicht werden.
 4
 
 Beitragsleistungen Bauten/Betriebseinrichtungen Betagte/Behinderte – R VIII E/23/2
 
 Art. 11
 Invalideneinrichtungen
-1 Die Fürsorgedirektion ist bei den von der Eidgenössischen Invalidenversi-
+1 Das Departement für Volkswirtschaft und Inneres ist bei den von der Eid-
 
-cherung anerkannten Einrichtungen Koordinationsstelle im Verkehr mit dem
-Bundesamt für Sozialversicherung. Beitragsgesuche zuhanden des Bundes
-sind bei der Fürsorgedirektion einzureichen.
+genössischen Invalidenversicherung anerkannten Einrichtungen Koordinationsstelle im Verkehr mit dem Bundesamt für Sozialversicherung. Beitragsgesuche zuhanden des Bundes sind bei ihm einzureichen.
 2 Die Geltendmachung eines Kantons- und Bundesbeitrages hat nach den
 Richtlinien betreffend Gesuche um Baubeiträge des Bundesamtes für
 Sozialversicherung zu erfolgen.
@@ -203,31 +202,26 @@ c. Beitragsgesuch und definitives Projekt.
 IV. Beitragszusicherung und Auszahlung
 Art. 12
 Vorprüfung
-Die Fürsorgedirektion und die Baudirektion prüfen die Gesuche, deren
-Betrag 30 000 Franken gesamthaft übersteigt, insbesondere in Bezug auf
-Bedürfnis, Eignung und Dringlichkeit des Projektes sowie auf die Höhe der
-Kosten. Sie erstatten anschliessend der Kommission für Betagten- und
-Behinderteneinrichtungen Bericht und Antrag.
+Das Departement für Volkswirtschaft und Inneres und das Departement für
+Bau und Umwelt prüfen die Gesuche, deren Betrag 30 000 Franken gesamthaft übersteigt, insbesondere in Bezug auf Bedürfnis, Eignung und Dringlichkeit des Projektes sowie auf die Höhe der Kosten. Sie erstatten anschliessend der Kommission für Betagten- und Behinderteneinrichtungen
+Bericht und Antrag.
 Art. 13
 Anrechenbare Kosten
-1
-Als anrechenbar in Betracht fallen die Kosten für:
+1 Als anrechenbar in Betracht fallen die Kosten für:
 a. den Erwerb von Liegenschaften, mit Ausnahme des Landerwerbs;
 b. die Errichtung, die Erneuerung und die Instandsetzung von Bauten,
 einschliesslich der Wohnungen des für den Heimbetrieb unerlässlichen
 Personals;
 c. die Anschaffung unerlässlicher Einrichtungen.
-2
-Aufwendungen, die nur teilweise den Zwecken für Betagte oder Behinderte dienen, werden anteilsmässig berücksichtigt.
-3
-Nicht anrechenbar sind:
+2 Aufwendungen, die nur teilweise den Zwecken für Betagte oder Behinderte dienen, werden anteilsmässig berücksichtigt.
+3 Nicht anrechenbar sind:
 a. Kosten des Landerwerbs, Minderwertentschädigungen, Vermessungsund Fertigungskosten, Provisorien sowie alle Nebenkosten unter BKP 5,
 ausser Vervielfältigungen;
 b. Anschaffungen für Nebenbetriebe, soweit sie nicht unmittelbar dem
 Zweck des Hauptbetriebes dienen;
 c. Arbeiten ausserhalb des Baugrundstückes (Erschliessungen usw.);
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 5
 
@@ -240,7 +234,8 @@ Verrechnung der getätigten Instandhaltungsarbeiten
 1 Kann der Antragsteller den Nachweis, nach Massgabe von Artikel 6 Ab-
 
 satz 1 Buchstabe f, über die getätigten Instandhaltungsarbeiten in den letzten zehn Jahren nicht erbringen, so wird die fehlende Instandhaltungsleistung von den anrechenbaren Kosten in Abzug gebracht.
-2 Die regierungsrätliche Kommission legt zuhanden des Regierungsrates
+2
+Die regierungsrätliche Kommission legt zuhanden des Regierungsrates
 den Betrag fest, der in Abzug gebracht wird. Als Richtgrösse gilt eine
 Instandhaltung von mindestens 1 Prozent pro Jahr des Versicherungswertes.
 Art. 15
@@ -250,11 +245,12 @@ Franken pro Bett nicht übersteigen.
 Art. 16
 Kommission für Betagten- und Behindertenbauten
 1 Die regierungsrätliche Kommission für Betagten- und Behindertenbauten
-
 prüft und beurteilt die eingegangenen Gesuche und erstattet dem Regierungsrat Bericht und Antrag.
-2 Ueber Beitragsgesuche mit Gesamtkosten bis 100 000 Franken entscheidet die Kommission direkt.
-3
-Kantonale Stellungnahmen zuhanden des Bundesamtes für Sozialversicherung erstattet die Fürsorgedirektion direkt.
+2
+Über Beitragsgesuche mit Gesamtkosten bis 100 000 Franken entscheidet
+die Kommission direkt.1)
+3 Kantonale Stellungnahmen zuhanden des Bundesamtes für Sozialversicherung erstattet das Departement für Volkswirtschaft und Inneres direkt.
+
 Art. 17
 Beitragszusicherung
 1
@@ -262,109 +258,119 @@ Beitragszusicherung
 Ein Kantonsbeitrag gemäss Artikel 39 Sozialhilfegesetz wird durch den
 Regierungsrat zugesichert, wenn das Projekt den gestellten Anforderungen
 entspricht und die Aufwendungen angemessen sind.
-2 Die Zusicherung der Beiträge erfolgt unter Vorbehalt der endgültigen
-Abrechnung durch die Fürsorgedirektion und unter Vorbehalt der gemäss
-Budget verfügbaren Mittel.
+
+1) Entscheide
+
+der Kommission unterliegen der Beschwerde an den Regierungsrat
+(Entscheide einer regierungsrätlichen Kommission)
+
 6
 
 Beitragsleistungen Bauten/Betriebseinrichtungen Betagte/Behinderte – R VIII E/23/2
-3 Die Zusicherung von Kantonsbeiträgen kann mit Bedingungen und Auf-
+2 Die
 
-lagen verknüpft werden. Auflagen können sein:
-a. Bei grösseren Bauvorhaben müssen in der Regel je ein Vertreter der Bauund Fürsorgedirektion als Berater der Baukommission beigezogen
-werden. Der Entscheid, beratend tätig zu werden, liegt bei der Fürsorgeresp. Baudirektion.
-b. Sofern die Fürsorge- und/oder die Baudirektion eine Beratung als erforderlich erachten, sind jeweils sämtliche Unterlagen, welche die Mitglieder
-der Baukommission erhalten (z.B. Sitzungseinladungen, Protokolle), den
-erwähnten beiden Direktionen zuzustellen.
+Zusicherung der Beiträge erfolgt unter Vorbehalt der endgültigen
+Abrechnung durch das Departement für Volkswirtschaft und Inneres und
+unter Vorbehalt der gemäss Budget verfügbaren Mittel.
+3 Die Zusicherung von Kantonsbeiträgen kann mit Bedingungen und Auflagen verknüpft werden. Auflagen können sein:
+a. Bei grösseren Bauvorhaben müssen in der Regel je ein Vertreter des
+Departements für Bau und Umwelt und des Departements für Volkswirtschaft und Inneres als Berater der Baukommission beigezogen werden.
+Der Entscheid, beratend tätig zu werden, liegt bei den Departementen.
+b. Sofern das Departement für Volkswirtschaft und Inneres und/oder das
+Departement für Bau und Umwelt eine Beratung als erforderlich erachten,
+sind jeweils sämtliche Unterlagen, welche die Mitglieder der Baukommission erhalten (z. B. Sitzungseinladungen, Protokolle), den erwähnten beiden Departementen zuzustellen.
 
 V. Beitragsauszahlung
 Art. 18
 Abrechnung von Bauten
-1 Nach Ausführung des Projektes ist eine detaillierte Abrechnung mit folgenden Unterlagen der Fürsorgedirektion einzureichen:
+1 Nach Ausführung des Projektes ist eine detaillierte Abrechnung mit folgen-
+
+den Unterlagen dem Departement für Volkswirtschaft und Inneres einzureichen:
 a. genehmigte und revidierte Bauabrechnung gemäss BKP der Schweizerischen Zentralstelle für Baurationalisierung, dreistellig gegliedert;
 b. quittierte, gemäss BKP geordnete Rechnungsbelege;
 c. Ausführungspläne, sofern diese von den Projektplänen abweichen.
-2 Die Baudirektion prüft die Abrechnung und legt die anrechenbaren Kosten
-fest.
-3
-Aufgrund der ausgewiesenen anrechenbaren Kosten wird der Beitrag endgültig festgesetzt:
-a. falls die Bauabrechnung den zugesicherten Betrag nicht übersteigt, direkt durch die Fürsorgedirektion;
+2 Das Departement für Bau und Umwelt prüft die Abrechnung und legt die
+anrechenbaren Kosten fest.
+3 Aufgrund der ausgewiesenen anrechenbaren Kosten wird der Beitrag endgültig festgesetzt:
+a. falls die Bauabrechnung den zugesicherten Betrag nicht übersteigt,
+direkt durch das Departement für Volkswirtschaft und Inneres;
 b. falls die Bauabrechnung den zugesicherten Betrag übersteigt, entscheidet die regierungsrätliche Kommission für Betagten- und Behindertenbauten über einen allfälligen zusätzlichen Beitrag. Artikel 16 Absätze 1
 und 2 dieses Reglements gelten analog.
-
 Art. 19
 Abrechnung von Einrichtungsbeiträgen
-Nach erfolgter Anschaffung sind der Fürsorgedirektion eine Abrechnung
-samt quittierten Abrechnungsbelegen zuzustellen. Artikel 18 Absätze 2 und
-3 dieses Reglements ist sinngemäss anwendbar.
+Nach erfolgter Anschaffung sind dem Departement für Volkswirtschaft und
+Inneres eine Abrechnung samt quittierten Abrechnungsbelegen zuzustellen.
+Artikel 18 Absätze 2 und 3 dieses Reglements ist sinngemäss anwendbar.
+7. 5. 2006 – 30/31
+
+7
+
+VIII E/23/2 Beitragsleistungen Bauten/Betriebseinrichtungen Betagte/Behinderte – R
 Art. 20
 Bauteuerung
 Die in der Zeit zwischen dem der Kostenberechnung zugrunde gelegten
 Preisstand und dem Baubeginn eingetretene Teuerung wird gemäss Zürcher
 Baukostenindex berücksichtigt.
-1. 7. 2001– 26
-
-7
-
-VIII E/23/2 Beitragsleistungen Bauten/Betriebseinrichtungen Betagte/Behinderte – R
 Art. 21
 Projektänderungen
 1 An die Kosten für zusätzliche, im genehmigten Projekt nicht vorgesehene
 grössere Arbeiten und Einrichtungen, kann ein Kantonsbeitrag nur ausgerichtet werden, wenn das in den Artikeln 8 ff. vorgesehene Gesuchsprozedere eingehalten wird.
-2
-Desgleichen sind Ueberschreitungen des Kostenvoranschlages um mehr
-als 10 Prozent mit entsprechender Begründung frühzeitig der Fürsorgedirektion zu melden, ansonsten die Mehrkosten nicht mehr als beitragsberechtigt
-anerkannt werden können.
+2 Desgleichen sind Überschreitungen des Kostenvoranschlages um mehr
+als 10 Prozent mit entsprechender Begründung frühzeitig dem Departement
+für Volkswirtschaft und Inneres zu melden, ansonsten die Mehrkosten nicht
+mehr als beitragsberechtigt anerkannt werden können.
 
 Art. 22
 Akontozahlungen
-1 Akontozahlungen können von der Fürsorgedirektion auf Gesuch hin ent-
-
-sprechend dem jeweiligen durch den bauleitenden Architekten zu bestätigenden Wert der ausgeführten Arbeiten und der angeschafften Einrichtungen gewährt werden.
-2 Akontozahlungen unter 50 000 Franken werden keine ausgerichtet.
-
-Art. 23
-Höhe der Beiträge
 1
-Bei Betagteneinrichtungen beträgt der Kantonsbeitrag 30 Prozent der
-anrechenbaren Kosten.
+Akontozahlungen können vom Departement für Volkswirtschaft und
+Inneres auf Gesuch hin entsprechend dem jeweiligen durch den bauleitenden Architekten zu bestätigenden Wert der ausgeführten Arbeiten und der
+angeschafften Einrichtungen gewährt werden.
 2
-Bei Behinderteneinrichtungen beträgt der Kantonsbeitrag 50 Prozent der
-nach Abzug der Bundessubventionen und allfälliger anderer kantonaler
-Subventionen verbleibenden anerkannten Kosten.
+Akontozahlungen unter 50 000 Franken werden keine ausgerichtet.
 
+Art. 23 **
+......
 Art. 24
 Rückerstattung der Beiträge
 1
-
 Werden Bauten, für die Beiträge ausgerichtet wurden, vor Ablauf von 25
 Jahren seit der Schlusszahlung ihrer Zweckbestimmung entfremdet oder
 auf einen nicht gemeinnützigen Rechtsträger übertragen, so sind die Beiträge vollumfänglich zurückzuerstatten.
-2 Die Rückforderung ist von der Fürsorgedirektion binnen einer Frist von fünf
-Jahren seit der Entfremdung geltend zu machen.
-3
-Bei privaten Trägerschaften kann der Kantonsbeitrag grundpfandrechtlich
+2 Die Rückforderung ist vom Departement für Volkswirtschaft und Inneres
+binnen einer Frist von fünf Jahren seit der Entfremdung geltend zu machen.
+3 Bei privaten Trägerschaften kann der Kantonsbeitrag grundpfandrechtlich
 gesichert werden.
+
+** Aufgehoben RR 10. August 2004 per 1. Juni 2004
+
 8
 
 Beitragsleistungen Bauten/Betriebseinrichtungen Betagte/Behinderte – R VIII E/23/2
 
-VI. Schluss- und Uebergangsbestimmungen
+VI. Schluss- und Übergangsbestimmungen
 Art. 25
 Rechtsschutz
 Der Rechtsschutz gegen Verfügungen der beteiligten Organe, Behörden und
 Amtsstellen richtet sich nach dem Verwaltungsrechtspflegegesetz1).
 Art. 26
 Inkrafttreten; Aufhebung bisherigen Rechts
-1 Dieses Reglement tritt am 1. Januar 2001 in Kraft.
-2
+1
+
+Dieses Reglement tritt am 1. Januar 2001 in Kraft.
 Es ersetzt das Reglement vom 2. März 1998 über die Beitragsleistungen an
 Bauten und Betriebseinrichtungen für Betagte und Behinderte.
+2
 
-1)
+Änderungen des Reglements:
+RR 10. Aug. 2004 (SBE 9. Bd. Heft 3 S. 159)
+Art. 23 (+) in Kraft ab 1. Juni 2004
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 8 Abs. 1, 2 und 4, 9 Abs. 2 Bst. c und 3, 10 Abs. 3, 11 Abs. 1, 12, 16
+Abs. 3, 17 Abs. 2 und 3, 18, 19, 21 Abs. 2, 22 Abs. 1, 24 Abs. 2 in Kraft ab LG 7. Mai 2006
 
-GS III G/1
+1) GS III G/1
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 9
