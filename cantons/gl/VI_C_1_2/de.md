@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VI C/1/2"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/33195/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6780"
 format: "pdf"
 ---
@@ -25,17 +25,16 @@ Erster Teil: Kantonssteuern
 Erster Abschnitt: Verfahrensbestimmungen
 Art. 1
 Das Verfahren richtet sich nach den Bestimmungen des Steuergesetzes,
-sofern dieses besondere Vorschriften enthält, und im Uebrigen nach den
+sofern dieses besondere Vorschriften enthält, und im Übrigen nach den
 Bestimmungen des Gesetzes vom 4. Mai 1986 über die Verwaltungsrechtspflege2).
 Zweiter Abschnitt: Verfahrensgrundsätze
 A. Allgemeine Bestimmungen
 Art. 2
 Protokoll
-1 Die
-
-Steuerbehörden erstellen über wesentliche Amtshandlungen, die
+1 Die Steuerbehörden erstellen über wesentliche Amtshandlungen, die
 aktenmässig keinen anderweitigen Niederschlag finden, ein kurzes Protokoll. Dieses ist unterschriftlich zu bestätigen, wenn Erklärungen des Steuerpflichtigen oder eines Dritten festgehalten werden.
 2 Eingaben und Kopien der ausgehenden Mitteilungen an den Steuerpflichtigen werden geordnet aufbewahrt.
+
 Art. 3
 Notwendige Ankündigung von Rechtsnachteilen
 Bei Verfügungen treten die gesetzlich mit ihrer Nichtbeachtung verbundenen Rechtsnachteile, wie Einschätzung nach pflichtgemässem Ermessen,
@@ -82,14 +81,12 @@ Einspracheverfahrens dem Steuerpflichtigen auferlegt, wenn sich die Einsprache g
 Ermessen richtet, die wegen schuldhafter Verletzung von Verfahrenspflichten vorgenommen werden musste.
 Art. 7
 Schriftliche Auskünfte
-Uebersteigen schriftliche Auskünfte an Steuerpflichtige das übliche Mass,
+Übersteigen schriftliche Auskünfte an Steuerpflichtige das übliche Mass,
 können hiefür Kosten auferlegt werden.
 Art. 8
 Allgemeiner Umfang der Kosten
-1
-Können Kosten auferlegt werden, umfassen diese, vorbehältlich von Absatz 3, eine Gebühr sowie die Barauslagen.
-2
-Die Gebühr beträgt, vorbehältlich Artikel 9, zwischen 100 und 3500 Franken. Sie richtet sich nach dem Verfahrensaufwand.
+1 Können Kosten auferlegt werden, umfassen diese, vorbehältlich von Absatz 3, eine Gebühr sowie die Barauslagen.
+2 Die Gebühr beträgt, vorbehältlich Artikel 9, zwischen 100 und 3500 Franken. Sie richtet sich nach dem Verfahrensaufwand.
 3 Soweit gestützt auf Artikel 147 Absatz 2 StG Kosten auferlegt werden können, werden nur die Barauslagen berechnet.
 
 2
@@ -141,7 +138,8 @@ von
 8 001 bis 11 500
 von über 1 200 000
 11 501 bis 35 000
-2 In Fällen, die besonders umfangreich oder aufwändig sind, kann der
+2
+In Fällen, die besonders umfangreich oder aufwändig sind, kann der
 Höchstansatz bis auf das Doppelte erhöht werden. Anderseits können bei
 wenig aufwändigen Verfahren die Kosten auf die Hälfte reduziert werden.
 3 Bei Selbstanzeige wird auf die Erhebung der Kosten verzichtet.
@@ -154,15 +152,16 @@ Kostenerlass wegen Bedürftigkeit
 Bedürftigen können auf Gesuch hin die Kosten erlassen werden, soweit sie
 diese nicht durch offensichtlich unbegründete Begehren verursacht haben.
 D. Meldepflichten
-Art. 12
-Weisungen der Finanzdirektion
-Die Finanzdirektion ist befugt, allgemeine Weisungen über das Meldeverfahren der zur Auskunft und Anzeige verpflichteten Verwaltungsbehörden,
-Gerichte und Mitarbeiter der Steuerverwaltung zu erlassen.
-Art. 13
+Art. 12 *
+Weisungen des zuständigen Departements
+Das für das Steuerwesen zuständige Departement ist befugt, allgemeine
+Weisungen über das Meldeverfahren der zur Auskunft und Anzeige verpflichteten Verwaltungsbehörden, Gerichte und Mitarbeiter der Steuerverwaltung zu erlassen.
+Art. 13 *
 Meldungen über strafbare Handlungen
 Die Steuerbehörden melden strafbare Handlungen, die sie in Ausübung
-ihres Amtes feststellen, der Finanzdirektion. Vorbehalten bleiben die besonderen Zuständigkeiten bei der Ahndung von Steuerdelikten.
-1. 7. 2001– 26
+ihres Amtes feststellen, dem zuständigen Departement. Vorbehalten bleiben
+die besonderen Zuständigkeiten bei der Ahndung von Steuerdelikten.
+7. 5. 2006 – 30/31
 
 3
 
@@ -174,9 +173,7 @@ Dritter Abschnitt: Das Einschätzungsverfahren
 A. Die Anlage der Register und Akten
 Art. 14
 Kantonssteuerregister
-1 Die kantonale Steuerverwaltung legt in jedem Kalenderjahr ein Kantons-
-
-steuerregister über alle sicher oder mutmasslich steuerpflichtigen Personen
+1 Die kantonale Steuerverwaltung legt in jedem Kalenderjahr ein Kantonssteuerregister über alle sicher oder mutmasslich steuerpflichtigen Personen
 an.
 2 In das Register werden eingetragen:
 1. natürliche Personen, die zu Beginn der Steuerperiode im Kanton steuerpflichtig sind; später in die Steuerpflicht eintretende natürliche Personen
@@ -184,6 +181,7 @@ werden nachgetragen;
 2. juristische Personen, die zu Beginn der Steuerperiode im Kanton steuerpflichtig sind und deren Steuerperiode im Kalenderjahr endet. Nach dem
 1. Januar in die Steuerpflicht eintretende juristische Personen werden
 nachgetragen; sie werden später jedoch in das Register des nachfolgenden Kalenderjahres übertragen, wenn das Geschäftsjahr erst im folgenden Kalenderjahr endet.
+
 Art. 15
 Taxationsregister
 Die kantonale Steuerverwaltung legt das Taxationsregister an.
@@ -191,7 +189,7 @@ Art. 16
 Informationsaustausch
 Die zuständigen Gemeindeinstanzen haben der kantonalen Steuerverwaltung sofort von Amtes wegen die von diesem verlangten Informationen über
 die persönlichen und wirtschaftlichen Verhältnisse der Steuerpflichtigen
-sowie alle Tatsachen, die eine Aenderung der Steuerpflicht verursachen, zu
+sowie alle Tatsachen, die eine Änderung der Steuerpflicht verursachen, zu
 liefern (insbesondere Eintritt in die Steuerpflicht, Wegzug aus der Gemeinde).
 B. Das Steuererklärungsverfahren
 Art. 17
@@ -208,15 +206,14 @@ VI C/1/2
 
 Art. 18
 Allgemeine Regel für die Zustellung der Steuererklärungsformulare
-1 Die
-
-Zustellung der Steuererklärungsformulare erfolgt jeweils spätestens
+1 Die Zustellung der Steuererklärungsformulare erfolgt jeweils spätestens
 bis Ende Januar an die steuerpflichtigen natürlichen und spätestens bis
 Ende März an die steuerpflichtigen juristischen Personen für die im vergangenen Kalenderjahr abgeschlossene Steuerperiode.
 2 Ein weiteres Steuererklärungsformular wird zugestellt, wenn im laufenden
 Kalenderjahr die Steuerpflicht in der Schweiz endet. Es bezieht sich auf die
 laufende Steuerperiode bis zur Beendigung der Steuerpflicht in der
 Schweiz.
+
 Art. 19
 Mündigkeit
 Steuerpflichtigen natürlichen Personen wird erstmals bis Ende Januar des
@@ -263,11 +260,11 @@ geprüft.
 Art. 26
 Mahnverfahren
 1 Steuerpflichtige, welche die Steuererklärung nicht rechtzeitig eingereicht
+
 oder die von der kantonalen Steuerverwaltung zur Behebung formeller Mängel angesetzte Frist missachtet haben, werden unter Hinweis auf die Folgen
 der Unterlassung gemahnt, die Verfahrenspflichten innerhalb einer letzten
 Frist von zehn Tagen vollständig und richtig zu erfüllen.
 2 Die Mahnfrist kann nur bei Vorliegen besonderer Umstände erstreckt werden.
-
 Vierter Abschnitt: Steuerrekurskommission
 Art. 27
 Stellung, Organisation und Verfahren
@@ -294,21 +291,21 @@ Bestellung
 die vier ordentlichen Mitglieder sowie die vier Ersatzmitglieder der Steuerrekurskommission.
 2 Die Wahlvorbereitung obliegt dem Landratsbüro. Vorschläge für die Wahl
 sind dem Büro spätestens 20 Tage vor der Wahl einzureichen.
-3
-Die Steuerrekurskommission konstituiert sich im Uebrigen selbst; sie
+3 Die Steuerrekurskommission konstituiert sich im Übrigen selbst; sie
 bestimmt insbesondere das Vizepräsidium.
 
 Art. 29
 Sekretariat
-1 Die Steuerrekurskommission bestimmt das Sekretariat.
-2 Der jeweilige Sekretär oder die jeweilige Sekretärin hat beratende Stimme
-
-und ist antragsberechtigt.
-Art. 30
-Aufgaben
 1
 
-Dem Präsidium obliegen insbesondere:
+Die Steuerrekurskommission bestimmt das Sekretariat.
+Der jeweilige Sekretär oder die jeweilige Sekretärin hat beratende Stimme
+und ist antragsberechtigt.
+2
+
+Art. 30
+Aufgaben
+1 Dem Präsidium obliegen insbesondere:
 1. die Leitung der Steuerrekurskommission;
 2. die Verantwortung für den ordnungsgemässen Geschäftsgang der
 Rekurskommission;
@@ -318,9 +315,10 @@ und die Publikation von grundlegenden Entscheiden.
 2 Dem Sekretariat obliegen insbesondere:
 1. die Verfahrensleitung;
 2. die Abfassung der Urteile und deren Zustellung an die Parteien;
-3. die Abwicklung und Ueberwachung des Rechnungswesens;
+3. die Abwicklung und Überwachung des Rechnungswesens;
 4. nach Rücksprache mit dem Präsidium der Entscheid über Erlass und
 Abschreibung von Gerichtskosten.
+
 Art. 31
 Unvereinbarkeiten, Ausstand
 1 Die Unvereinbarkeiten richten sich nach Artikel 75 Absatz 4 der Kantonsverfassung1).
@@ -329,7 +327,7 @@ Unvereinbarkeiten, Ausstand
 
 GS I A/1/1
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 7
 
@@ -337,7 +335,7 @@ VI C/1/2
 
 Steuergesetz – V
 
-Art. 32
+Art. 32 *
 Entschädigungen
 1 Die Entschädigung des Präsidiums richtet sich nach dem Beschluss über
 
@@ -347,11 +345,12 @@ die Taggelder und Reiseentschädigungen für Behörde- und Kommissionsmitglieder
 3
 Die Entschädigung des Sekretärs oder der Sekretärin richtet sich nach der
 Verordnung über die Besoldungen der Staatsbediensteten3) und wird von
-der Steuerrekurskommission unter Beizug des Personaldienstes festgelegt.
+der Steuerrekurskommission unter Beizug der für das Personalwesen
+zuständigen Verwaltungsbehörde festgelegt.
 Fünfter Abschnitt: Das Inventar
-Art. 33
+Art. 33 *
 Todesfallmeldung
-Das zuständige Zivilstandsamt meldet die Todesfälle der kantonalen Steuerverwaltung.
+Das kantonale Zivilstandsamt meldet die Todesfälle der kantonalen Steuerverwaltung.
 Art. 34
 Bewilligungspflicht für Verfügungen über das zu inventierende Vermögen
 Nach Bekanntwerden des Todesfalles teilt die kantonale Steuerverwaltung
@@ -384,13 +383,12 @@ VI C/1/2
 
 Art. 37
 Frist für die Inventaraufnahme
-1 Das Inventar wird spätestens innert zweier Monate nach der Inventarauf-
-
-nahme ausgefertigt.
+1 Das Inventar wird spätestens innert zweier Monate nach der Inventaraufnahme ausgefertigt.
 2
 Die kantonale Steuerverwaltung kann ausnahmsweise die Frist zur Einreichung des Inventars erstrecken.
 3 Mit dem Inventar sind der kantonalen Steuerverwaltung alle zur Prüfung
 nötigen Belege einzureichen.
+
 Art. 38
 Vormundschaftliches oder gerichtliches Inventar
 Stellt die kantonale Steuerverwaltung fest, dass ein vormundschaftliches
@@ -401,7 +399,7 @@ Melde- und Auskunftspflichten des Grundbuchamtes
 1
 Das Grundbuchamt meldet der kantonalen Steuerverwaltung jede Handänderung.
 2 Zudem meldet es jede Errichtung einer Dienstbarkeit oder Anmerkung
-einer öffentlichrechtlichen Eigentumsbeschränkung, sofern sie gegen Entgelt von mehr als 2000 Franken erfolgt.
+einer öffentlich-rechtlichen Eigentumsbeschränkung, sofern sie gegen Entgelt von mehr als 2000 Franken erfolgt.
 3
 Auf besonderes Verlangen ist auch hinsichtlich früherer Beurkundungen,
 Handänderungen und diesen gleichgestellten Rechtsgeschäften Auskunft
@@ -415,8 +413,7 @@ Das gesetzliche Pfandrecht für die Grundstückgewinnsteuer erstreckt sich
 auch auf die Zinsen.
 Art. 41
 Informationspflicht; Sicherstellung
-1
-Die Urkundspersonen und das Grundbuchamt machen die Parteien ausdrücklich auf das Bestehen und die Tragweite des gesetzlichen Grundpfandrechts für die Grundstückgewinnsteuern aufmerksam; insbesondere
+1 Die Urkundspersonen und das Grundbuchamt machen die Parteien ausdrücklich auf das Bestehen und die Tragweite des gesetzlichen Grundpfandrechts für die Grundstückgewinnsteuern aufmerksam; insbesondere
 
 1. 7. 2001– 26
 
@@ -489,7 +486,7 @@ Art. 48
 Festsetzung der Steuerkraft der Ortsgemeinden
 Massgebend für die Steuerkraft der Ortsgemeinden im Sinne der Artikel
 243 – 245 StG ist die Steuerkraft, die sich aus dem Sollsteuerertrag der Einkommens-, Gewinn-, Vermögens- und Kapitalsteuer, geteilt durch die aktuellste mittlere Einwohnerzahl, ergibt.
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 11
 
@@ -500,7 +497,6 @@ Steuergesetz – V
 Art. 49
 Steuerstarke, -mittelstarke und -schwache Ortsgemeinden
 1
-
 Steuerstark im Sinne von Artikel 243 StG sind alle Ortsgemeinden, deren
 Sollsteuerkraft über dem kantonalen Durchschnitt liegt.
 2
@@ -509,6 +505,7 @@ der beiden ersten nicht mehr starken und dem der beiden schwächsten
 Gemeinden liegt.
 3 Die übrigen Ortsgemeinden sind steuermittelstark im Sinne von Artikel 244
 Absatz 1 StG.
+
 Art. 50
 Durchschnittlicher Gesamtsteuerzuschlag
 1
@@ -519,9 +516,10 @@ die Gesamtbevölkerung des Kantons.
 2 Als Basis für die Einlagen in den Ausgleichsfonds für finanzschwache
 Ortsgemeinden gemäss Artikel 244 StG dient der durchschnittliche Steuerzuschlag gemäss Absatz 1, gerundet auf eine Kommastelle.
 
-Art. 51
+Art. 51*
 Anrechnung von zweckgebundenen Finanzierungen
 1 Nach Artikel 244 Absatz 3 StG werden einer steuerschwachen oder einer
+
 steuermittelstarken Ortsgemeinde, die wegen eines unterdurchschnittlichen
 Gesamtsteuerzuschlages Einlagen in den Ausgleichsfonds für finanzschwache Ortsgemeinden zu leisten hätte, zweckgebundene Finanzierungen unter
 folgenden Bedingungen angerechnet:
@@ -536,7 +534,6 @@ Runsenkorporationen nach den Vorschriften des Einführungsgesetzes zum
 Schweizerischen Zivilgesetzbuch1) sowie des Strassengesetzes2).
 3 Bestehen in einer Gemeinde mehrere Bodenverbesserungsunternehmen,
 wie Strassen-, Weg-, Fluss-, Bach- oder Runsenkorporationen, so dürfen
-
 1)
 2)
 
@@ -550,11 +547,9 @@ Steuergesetz – V
 VI C/1/2
 
 die von diesen Unternehmen erhobenen Abgaben zusammengezählt werden, falls drei Viertel der Grundeigentümer einer Gemeinde betroffen sind.
-4 Es obliegt der betroffenen Gemeinde, gegenüber der Finanzdirektion
-Ansprüche gemäss Artikel 244 Absatz 3 StG rechtzeitig geltend zu machen.
-Die Gemeinde hat alle erforderlichen Voraussetzungen, die eine Anrechnung
-zweckgebundener Abgaben betreffen, der Finanzdirektion unaufgefordert
-nachzuweisen.
+4 Es obliegt der betroffenen Gemeinde, gegenüber dem zuständigen Departement Ansprüche gemäss Artikel 244 Absatz 3 StG rechtzeitig geltend zu
+machen. Die Gemeinde hat alle erforderlichen Voraussetzungen, die eine
+Anrechnung zweckgebundener Abgaben betreffen, dem zuständigen Departement unaufgefordert nachzuweisen.
 
 Fünfter Teil: Schlussbestimmungen
 Art. 52
@@ -566,7 +561,7 @@ Rückerstattung bei ausserordentlichen Aufwendungen
 Die Rückerstattung der Kantons- und Gemeindesteuern aufgrund ausserordentlicher Aufwendungen im Sinne von Artikel 257 Absatz 5 StG erfolgt
 durch die Gemeinden.
 Art. 54
-Uebergangsrecht
+Übergangsrecht
 1
 
 Die im Zeitpunkt des Inkrafttretens des neuen Rechts hängigen Verfahren
@@ -575,12 +570,14 @@ erledigt.
 2 Die Steuerrekurskommission ist zuständig für Beschwerden gegen Einspracheentscheide der Veranlagungsbehörde, die nach dem 31. Dezember
 2000 anhängig gemacht werden. Die vor dem 31. Dezember 2000 eingereichten Beschwerden werden durch das Verwaltungsgericht als einzige
 kantonale Beschwerdeinstanz entschieden.
-3 Im Uebrigen gelten die Uebergangsbestimmungen des Steuergesetzes
-sinngemäss.
+3 Im Übrigen gelten die Übergangsbestimmungen des Steuergesetzes sinngemäss.
 Art. 55
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 2001 in Kraft.
+Änderung der Verordnung:
+LR 15. Febr. 2006 (SBE 9. Bd. Heft 6 S. 000)
+Art. 12, 13, 32 Abs. 3, 33, 51 Abs. 4 in Kraft ab LG 2006
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 13
