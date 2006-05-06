@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/52/1"
 title: "Kantonale Fleischhygieneverordnung"
 lang: "de"
-version: "1996-10-21"
-source: "https://www.lexfind.ch/tolv/37449/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/37451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7409"
 format: "pdf"
 ---
@@ -29,18 +29,18 @@ Art. 1
 Organisation des Vollzugs
 Der Vollzug der eidgenössischen und kantonalen Erlasse betreffend die
 Fleischkontrolle obliegt folgenden Organen:
-a. der Sanitätsdirektion;
+a. dem Departement für Finanzen und Gesundheit (Departement);
 b. dem Kantonstierarzt;
 c. dem Kantonschemiker;
 d. den Gemeinderäten;
 e. den Fleischkontrolleuren;
 f. den Lebensmittelinspektoren.
 Art. 2
-Sanitätsdirektion
-1 Die Sanitätsdirektion ist kantonale Aufsichtsbehörde.
+Departement für Finanzen und Gesundheit
+1 Das Departement ist kantonale Aufsichtsbehörde.
 2
 
-Ihr obliegen zudem:
+Ihm obliegen zudem:
 a. die Erteilung von Betriebsbewilligungen gemäss Artikel 10 FHyV;
 b. die Ausweitung der Fleischkontrollpflicht auf Schlachtbetriebe gemäss
 Artikel 34 Absatz 3 FHyV;
@@ -51,7 +51,7 @@ fallenden, die Fleischkontrolle betreffenden Geschäften.
 
 1) GS VIII A/51/1
 
-21. 10.1996 – 21
+7. 5. 2006 – 30/31
 
 1
 
@@ -78,8 +78,8 @@ Kantonschemiker
 Dem Kantonschemiker und den ihm unterstellten Organen der Lebensmittelkontrolle (Lebensmittelinspektoren und Lebensmittelkontrolleure) obliegen:
 a. die Kontrolle aller Lebensmittel (inkl. Fleisch und Fleischwaren) an der
 Verkaufsfront;
-b. die Ueberwachung der Lager-, Kühl- und Verarbeitungsräume in Betrieben, die nicht der Definition für Metzgereien nach Artikel 8 Absatz 3
-dieser Verordnung entsprechen;
+b. die Überwachung der Lager-, Kühl- und Verarbeitungsräume in Betrieben,
+die nicht der Definition für Metzgereien nach Artikel 8 Absatz 3 dieser Verordnung entsprechen;
 c. die Durchführung der amtlichen Laboruntersuchungen im Rahmen der
 Schlachttier- und Fleischuntersuchungen, soweit die entsprechende
 Kapazität vorhanden ist.
@@ -118,24 +118,26 @@ Art. 7 **
 ......
 Art. 8
 Zuständigkeit/Zusammenarbeit mit der Lebensmittelkontrolle
-1 Für
-
-die Kontrolle an der Verkaufsfront sind grundsätzlich der Kantonschemiker bzw. dessen Vollzugsbeauftragte zuständig.
+1 Für die Kontrolle an der Verkaufsfront sind grundsätzlich der Kantonschemiker bzw. dessen Vollzugsbeauftragte zuständig.
 2 Für die Kontrolle im Bereich Schlachtung sind grundsätzlich der Kantonstierarzt bzw. dessen Vollzugsbeauftragte zuständig.
 3 Im Bereich von Metzgereien mit eigener Schlachtung oder eigener Zerlegung und Produktion werden auch die entsprechenden Räume durch die
 Fleischkontrollorgane überwacht.
 4 Die Vollzugsorgane führen die Kontrolle soweit möglich gemeinsam und
 nach Absprache durch.
+
 Art. 9
 Tätigkeitsbeschränkung
 Fleischkontrolleure haben dann in Ausstand zu treten, wenn die in Artikel 13
 des kantonalen Verwaltungsrechtspflegegesetzes2) angeführten Sachverhalte auf sie zutreffen.
-1) GS VIII A/52/2
+1)
+
+GS VIII A/52/2
+
 2) GS III G/1
 
 ** Aufgehoben RR 21. Oktober 1996 ab sofort
 
-21. 10.1996 – 21
+7. 5. 2006 – 30/31
 
 3
 
@@ -157,8 +159,7 @@ Ungeniessbares Fleisch
 1 Ungeniessbare Schlachttierkörper oder Teile von solchen und ungeniessbare Fleischwaren dürfen nicht als menschliche Nahrungsmittel abgegeben
 oder verarbeitet werden.
 2 Die unschädliche Beseitigung der beschlagnahmten Ware hat gemäss der
-Verordnung vom 3. Februar 1993 über die Entsorgung tierischer Abfälle zu
-erfolgen.
+Verordnung vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten zu erfolgen.
 
 Art. 13
 Aufhebung bisherigen Rechts
@@ -168,8 +169,10 @@ vom Regierungsrat am 19. Juni 1959, ausser Kraft gesetzt.
 Art. 14
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
-Aenderung der Verordnung:
-RR 21. Okt. 1996 (SBE 6. Bd. Heft 3 S. 000)
+Änderungen der Verordnung:
+RR 21. Okt. 1996 (SBE 6. Bd. Heft 4 S. 344)
 Art. 4, 7 (+) in Kraft ab sofort
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 1 Bst. a, 2 in Kraft ab LG 2006 (Hinweis aktualisiert: Art. 12 Abs. 2)
 
 4
