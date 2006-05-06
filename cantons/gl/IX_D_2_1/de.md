@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX D/2/1"
 title: "Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht"
 lang: "de"
-version: "2004-05-02"
-source: "https://www.lexfind.ch/tolv/37023/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/37026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7353"
 format: "pdf"
 ---
@@ -24,11 +24,9 @@ gestützt auf die Artikel 5, 56, 58 Absatz 2, 90 und 91 Absatz 2 des Bundesgeset
 beschliesst:
 
 I. Zuständigkeiten
-Art. 1
-Landwirtschaftsdirektion
-1 Die Landwirtschaftsdirektion ist die zuständige kantonale Behörde nach
-
-Artikel 90 Buchstaben a, c, d und e BGBB.
+Art. 1*
+Zuständige kantonale Verwaltungsbehörde
+1 Der Regierungsrat bezeichnet die zuständige kantonale Verwaltungsbehörde nach Artikel 90 Buchstaben a, c, d und e BGBB.
 2 Sie entscheidet insbesondere über:
 a. Ausnahmen vom Realteilungs- und Zerstückelungsverbot (Art. 60 BGBB);
 b. Bewilligungen für den Erwerb von landwirtschaftlichen Gewerben und
@@ -41,19 +39,20 @@ der Bauzone (Art. 86 BGBB);
 e. Ertragswertschätzungen (Art. 87 BGBB) auf Antrag der Kantonalen
 Liegenschaften-Schätzungskommission.
 3
-Ausserdem trifft die Landwirtschaftsdirektion auf Antrag einer Partei, die
-daran ein schutzwürdiges Interesse hat, Feststellungsverfügungen im Rahmen ihrer Zuständigkeit (Art. 84 BGBB).
-Art. 2
+Ausserdem trifft die zuständige kantonale Verwaltungsbehörde auf Antrag
+einer Partei, die daran ein schutzwürdiges Interesse hat, Feststellungsverfügungen im Rahmen ihrer Zuständigkeit (Art. 84 BGBB).
+
+Art. 2 *
 Kantonale Liegenschaften-Schätzungskommission
-1 Die Kantonale Liegenschaften-Schätzungskommission amtet als Fachkommission für die Landwirtschaftsdirektion. Sie nimmt im Auftrag der
-Landwirtschaftsdirektion Ertragswertschätzungen vor und stellt dieser
-Antrag. Sie kann von der Landwirtschaftsdirektion auch zu anderweitigen
-Begutachtungen herangezogen werden.
+1
+Die Kantonale Liegenschaften-Schätzungskommission amtet als Fachkommission für die zuständige kantonale Verwaltungsbehörde. Sie nimmt in
+deren Auftrag Ertragswertschätzungen vor und stellt ihr Antrag. Sie kann
+von der zuständigen kantonalen Verwaltungsbehörde auch zu anderweitigen Begutachtungen herangezogen werden.
 2
 Die Kantonale Liegenschaften-Schätzungskommission besteht aus dem
 Präsidenten, vier Mitgliedern, von denen mindestens zwei dem Bauernstand
 
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 1
 
@@ -64,26 +63,25 @@ Bäuerliches Bodenrecht – EG zum BG
 angehören müssen, und zwei Ersatzmitgliedern. Wahlbehörde ist der Regierungsrat. Die Kommission bestimmt ihren Sekretär.
 3 Die Schätzungen werden in der Regel vom Kommissionspräsidenten bzw.
 seinem Stellvertreter und einem Mitglied durchgeführt.
-4
-Die Kostentragung für amtliche Ertragswertschätzungen richtet sich nach
-dem Verwaltungsrechtspflegegesetz1). In den übrigen Fällen stellt die Landwirtschaftsdirektion dem Auftraggeber nach Aufwand Rechnung.
-Art. 3
+4 Die Kostentragung für amtliche Ertragswertschätzungen richtet sich nach
+dem Verwaltungsrechtspflegegesetz1). In den übrigen Fällen stellt die zuständige kantonale Verwaltungsbehörde dem Auftraggeber nach Aufwand
+Rechnung.
+Art. 3 *
 Aufsichtsbehörde
-Aufsichtsbehörde im Sinne von Artikel 90 Buchstabe b BGBB ist der Regierungsrat.
+Beschwerdeberechtigte Aufsichtsbehörde im Sinne von Artikel 90 Buchstabe b BGBB ist ein nicht der verfügenden Verwaltungsbehörde vorgesetztes Departement.
 Art. 4
 Beschwerdeinstanz
 Beschwerdeinstanz im Sinne von Artikel 90 Buchstabe f BGBB ist das Verwaltungsgericht.
-Art. 5
+Art. 5 *
 Zivilgerichtliche Behörden
-1 Ueber
-
-die Zuweisung landwirtschaftlicher Gewerbe und Grundstücke,
+1
+Über die Zuweisung landwirtschaftlicher Gewerbe und Grundstücke,
 Kaufs- und Vorkaufsrechte sowie Gewinnansprüche an solchen (Art. 11– 57
 BGBB) entscheidet im Streitfall die zuständige Kammer des Kantonsgerichtes.
 2
 Für den Entscheid anstelle der fehlenden oder verweigerten Zustimmung
-des Ehegatten zur Veräusserung eines landwirtschaftlichen Gewerbes
-(Art. 40 Abs. 2 BGBB) ist der Einzelrichter in Zivilsachen des Kantonsgerichtes zuständig.
+des Ehegatten oder der Person in eingetragener Partnerschaft zur Veräusserung eines landwirtschaftlichen Gewerbes (Art. 40 Abs. 2 BGBB) ist der
+Einzelrichter in Zivilsachen des Kantonsgerichtes zuständig.
 
 Il. Ergänzendes kantonales Recht
 Art. 6 *
@@ -91,7 +89,7 @@ Kleine landwirtschaftliche Betriebe in den Bergzonen III und IV sowie
 Alpbetriebe (Art. 5 BGBB)
 Den Bestimmungen des BGBB über landwirtschaftliche Gewerbe unterstehen neben landwirtschaftlichen Gewerben im Sinne von Artikel 7 BGBB:
 a. kleine landwirtschaftliche Betriebe, zu deren Bewirtschaftung mindestens die Hälfte einer Standardarbeitskraft im Sinne des Bundesrechts
-erforderlich ist, sofern die betriebsnotwendigen Oekonomiegebäude und
+erforderlich ist, sofern die betriebsnotwendigen Ökonomiegebäude und
 1) GS
 
 III G/1; den Eigentümern werden 4 Promille des Ertragswertes, mindestens
@@ -122,13 +120,14 @@ Vorkaufsrechten vor.
 2 Die kantonalen Vorkaufsrechte können in folgender Rangfolge ausgeübt
 werden: 1. Ortsgemeinden und Tagwen, 2. übrige Körperschaften im Sinne
 von Artikel 7.
-3 Machen mehrere Berechtigte im gleichen Rang ihr Vorkaufsrecht geltend,
+3
+Machen mehrere Berechtigte im gleichen Rang ihr Vorkaufsrecht geltend,
 so erhält derjenige den Vorzug, der die Interessen der ortsansässigen Viehbesitzer vertritt.
 Art. 9
 Realteilungs- und Zerstückelungsverbot (Art. 58 Abs. 2 BGBB)
 Die Zerstückelung von landwirtschaftlichen Grundstücken in kleinere Parzellen als 1 ha ist unzulässig.
 
-III. Verfahrens- und Strafbestimmungen
+III. Verfahrensvorschriften; Strafbestimmung
 Art. 10
 Grundsatz
 1 Das Verfahren vor den Verwaltungsbehörden und dem Verwaltungsgericht
@@ -136,7 +135,7 @@ Grundsatz
 richtet sich unter Vorbehalt des Bundesrechts und der nachfolgenden
 Bestimmungen nach dem Verwaltungsrechtspflegegesetz.
 2 Die zivilgerichtlichen Verfahren richten sich nach den einschlägigen zivilprozessualen Bestimmungen.
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 3
 
@@ -144,22 +143,13 @@ IX D/2/1
 
 Bäuerliches Bodenrecht – EG zum BG
 
-Art. 11
-Bewilligungsverfahren bei Handänderungen (Art. 61ff. BGBB)
-1 Veräusserer und Erwerber haben der Landwirtschaftsdirektion auf einem
-
-Fragebogen über alle Umstände Aufschluss zu geben, die für die Erteilung
-der Bewilligung vorausgesetzt werden.
-2 Das Gesuch um eine Bewilligung ist zusammen mit dem Fragebogen bei
-der Landwirtschaftsdirektion einzureichen. Geht es um die Bewilligung
-eines Kaufgeschäftes gemäss den Artikeln 61ff. BGBB, so ist dem Gesuch
-auch eine Ertragswertschätzung beizulegen. Die Landwirtschaftsdirektion
-entscheidet, ob eine bereits vorhandene Schätzung früheren Datums
-genügt.
-Art. 12
-Bewilligungsverfahren bei einer Arrondierung (Art. 60 Bst. d BGBB)
-Dem Gesuch um eine Arrondierung eines nichtlandwirtschaftlichen Grundstückes ausserhalb der Bauzone ist ein Auszug über die Mutationen seit
-Inkrafttreten dieses Gesetzes beizulegen.
+Art. 11*
+Ertragswertschätzung
+Geht es um die Bewilligung eines Kaufgeschäftes gemäss den Artikeln 61ff.
+BGBB, so ist dem Gesuch auch eine Ertragswertschätzung beizulegen. Die
+zuständige kantonale Verwaltungsbehörde entscheidet, ob eine bereits vorhandene Schätzung früheren Datums genügt.
+Art. 12 **
+......
 Art. 13
 Auskunftspflicht der Behörden
 Die mit dem Vollzug des BGBB betrauten Behörden orientieren sich auf
@@ -170,8 +160,7 @@ Strafbestimmung
 
 Wer im Bewilligungsverfahren vorsätzlich falsche Angaben macht oder
 erhebliche Tatsachen verschweigt, wird mit Haft oder Busse bestraft.
-2
-Die Anwendung von Artikel 251 StGB über Urkundenfälschung oder von
+2 Die Anwendung von Artikel 251 StGB über Urkundenfälschung oder von
 Artikel 253 StGB über Erschleichung einer falschen Beurkundung bleibt vorbehalten.
 
 IV. Schlussbestimmungen
@@ -180,26 +169,35 @@ Aufhebung bisherigen Rechts
 Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch
 stehenden Erlasse aufgehoben, namentlich das Einführungsgesetz vom
 3. Mai 1953 zum Bundesgesetz vom 12. Juni 1951 über die Erhaltung des
-bäuerlichen Grundbesitzes, das Gesetz vom 2. Mai 1948 betreffend die Einführung des Bundesgesetzes vom 12. Dezember 1940 über die Entschul4
+bäuerlichen Grundbesitzes, das Gesetz vom 2. Mai 1948 betreffend die Einführung des Bundesgesetzes vom 12. Dezember 1940 über die Entschuldung landwirtschaftlicher Heimwesen sowie der Beschluss vom 6. Mai 1951
+betreffend die Entschuldung landwirtschaftlicher Heimwesen.
+Art. 15 a
+Übergangsbestimmungen zu Artikel 6
+Auf die Änderung vom 2. Mai 2004 von Artikel 6 finden die übergangsrechtlichen Bestimmungen der Artikel 94 und 95 BGBB sinngemäss Anwendung.
+** Aufgehoben LG 7. Mai 2006 per sofort
+
+4
 
 Bäuerliches Bodenrecht – EG zum BG
 
 IX D/2/1
 
-dung landwirtschaftlicher Heimwesen sowie der Beschluss vom 6. Mai 1951
-betreffend die Entschuldung landwirtschaftlicher Heimwesen.
-Art. 15 a
-Uebergangsbestimmungen zu Artikel 6
-Auf die Aenderung vom 2. Mai 2004 von Artikel 6 finden die übergangsrechtlichen Bestimmungen der Artikel 94 und 95 BGBB sinngemäss Anwendung.
 Art. 16
 Inkrafttreten
 Dieses Gesetz tritt nach seiner Genehmigung durch den Bund am 1. Juli
 1994 in Kraft.
-Aenderung des Einführungsgesetzes:
+Änderungen des Einführungsgesetzes:
 LG 2. Mai 2004
 (SBE 9. Bd. Heft 2 S. 99)
 Art. 6 Sachüberschrift und Bst. a, 15 a (n) in Kraft ab sofort
+LG 7. Mai 2006
+(SBE 9. Bd. Heft 6 S. 000)
+Art. 5 Abs. 2 (Partnerschaftsgesetz), RR bestimmt das Inkrafttreten
+LG 7. Mai 2006
+(SBE 9. Bd. Heft 6 S. 000)
+Art. 1 Sachüberschrift, Abs. 1 und 3, 2 Abs. 1 und 4, 3, Titel III.,
+Art. 11, 12 (+) in Kraft ab sofort (RVO)
 
-1. 7. 2004 – 29
+7. 5. 2006 – 30/31
 
 5
