@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III F/2"
 title: "Verordnung über die Schutzaufsicht"
 lang: "de"
-version: "2003-01-28"
-source: "https://www.lexfind.ch/tolv/191262/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/191263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32944"
 format: "pdf"
 ---
@@ -28,10 +28,10 @@ Art. 1*
 Zuständigkeit
 1 Die Schutzaufsicht wird vom kantonalen Sozialdienst ausgeübt.
 2
-Fallen die Leitung des Sozialdienstes und die Schutzaufsichtsperson personell zusammen, so übernimmt die Leitung des Kantonalen Sozialamtes
+Fallen die Leitung des Sozialdienstes und die Schutzaufsichtsperson personell zusammen, so übernimmt die Leitung der Hauptabteilung Soziales
 dessen Funktion im Sinne dieser Verordnung.
 
-Art. 2
+Art. 2 *
 Anwendbares Recht
 1 Die Schutzaufsicht richtet sich nach dem Schweizerischen Strafgesetzbuch.
 2 Sie besteht für:
@@ -40,8 +40,8 @@ Schutzaufsicht gestellt werden;
 b. die von einem Glarner Richter gemäss Artikel 43 Ziffer 2 Absatz 2 StGB in
 eine Heil- oder Pflegeanstalt Eingewiesenen und Verwahrten, die vom
 erkennenden Gericht unter Schutzaufsicht gestellt werden;
-c. die vom Glarner Regierungsrat aus einer Strafanstalt, einer Verwahrungsanstalt, einer Arbeitserziehungsanstalt, einer Trinkerheilanstalt oder
-Rauschgiftheilanstalt bedingt Entlassenen und unter Schutzaufsicht
+c. die von der Abteilung Verwaltungspolizei aus einer Strafanstalt, einer Verwahrungsanstalt, einer Arbeitserziehungsanstalt, einer Trinkerheilanstalt
+oder Rauschgiftheilanstalt bedingt Entlassenen und unter Schutzaufsicht
 Gestellten (Art. 38 Ziff. 2; 42 Ziff. 4 Abs. 2, 43 Ziff. 4 Abs. 2; 44 Ziff. 4
 Abs. 2 und Ziff. 6 StGB);
 d. die von einem Glarner Richter zu bedingtem Strafvollzug verurteilten
@@ -53,7 +53,7 @@ StGB unter Schutzaufsicht gestellt werden;
 GS III E/1
 GS VIII E/21/3
 
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 1
 
@@ -61,15 +61,17 @@ III F/2
 
 Schutzaufsicht – V
 
-e. die vom Glarner Regierungsrat bedingt aus der Erziehungsanstalt entlassenen und unter Schutzaufsicht gestellten Jugendlichen (Art. 94 Ziff. 1
-und 100ter Ziff. 1 Abs. 1 StGB);
+e. die von der Abteilung Verwaltungspolizei bedingt aus der Erziehungsanstalt entlassenen und unter Schutzaufsicht gestellten Jugendlichen
+(Art. 94 Ziff. 1 und 100ter Ziff. 1 Abs. 1 StGB);
 f. die durch die zuständigen Behörden eines anderen Kantons, durch ein
 Militärgericht oder durch ein anderes eidgenössisches Gericht unter
 Schutzaufsicht Gestellten, die im Kanton Glarus Wohnsitz haben und die
 Schutzaufsicht von der auswärtigen Behörde den Glarner Behörden übertragen wird.
 Art. 3 *
 Bestimmung der Schutzaufsichtsperson
-1 Die Leitung des Sozialdienstes kann die Schutzaufsicht selbst wahrnehmen oder eine Angestellte oder einen Angestellten als Schutzaufsichtsperson bezeichnen. Im Uebrigen gilt Artikel 14 hienach.
+1 Die Leitung des Sozialdienstes kann die Schutzaufsicht selbst wahrneh-
+
+men oder eine Angestellte oder einen Angestellten als Schutzaufsichtsperson bezeichnen. Im Übrigen gilt Artikel 14 hienach.
 2 Ist die schutzbeaufsichtigte Person bevormundet, so soll in der Regel der
 Vormund als Schutzaufsichtsperson bestellt werden.
 3 Ausnahmsweise können ausserhalb der Sozialberatung stehende volljährige Personen als freiwillige Schutzaufsichtspersonen beigezogen werden.
@@ -105,7 +107,7 @@ Wohnungsvermieterin, dem Arbeitgeber oder der Arbeitgeberin und anderen
 involvierten Personen in persönlichem Kontakt.
 4
 Die Schutzaufsichtsperson besorgt die Lohnverwaltung aufgrund einer
-Weisung im Sinne des Strafgesetzbuches. Ueber die Durchführung von freiwilligen Lohnverwaltungen auf Ersuchen der Betroffenen entscheidet die
+Weisung im Sinne des Strafgesetzbuches. Über die Durchführung von freiwilligen Lohnverwaltungen auf Ersuchen der Betroffenen entscheidet die
 Leitung des Sozialdienstes nach freiem Ermessen.
 Art. 5 *
 Weitergehende Betreuung
@@ -115,8 +117,7 @@ der Schutzaufsicht aufzunehmen.
 sich überdies jederzeit an den Kantonalen Sozialdienst wenden können.
 3
 Die Schutzaufsichtspersonen sowie die mit der vorgängigen Betreuung
-beauftragten Personen haben jederzeit Zutritt zu Untersuchungs- und Strafgefangenen, wobei der Besuch vorgängig dem Verhörrichter bzw. dem
-Strafvollzugsbeamten zu melden ist.
+beauftragten Personen haben jederzeit Zutritt zu Untersuchungs- und Strafgefangenen, wobei der Besuch vorgängig dem Verhörrichter bzw. der Fachstelle Justizvollzug zu melden ist.
 4 Nach Ablauf der Schutzaufsicht kann die Betreuung durch Angestellte des
 Kantonalen Sozialdienstes fortgesetzt werden, wenn die betroffene Person
 es selber wünscht und die Leitung des Sozialdienstes zustimmt und festlegt, wer die Betreuungsaufgabe wahrzunehmen hat.
@@ -124,10 +125,11 @@ es selber wünscht und die Leitung des Sozialdienstes zustimmt und festlegt, wer
 Art. 6 *
 Materielle Hilfe
 1
-Zur Ueberbrückung von Notfällen kann die Leitung des Sozialdienstes der
+Zur Überbrückung von Notfällen kann die Leitung des Sozialdienstes der
 schutzbeaufsichtigten Person nach freien Ermessen zinslose Darlehen bis
 zum Betrag von 3000 Franken ausrichten. Höhere Darlehen sind von der
-Leitung des Sozialamtes zu bewilligen. Alle Beiträge unterliegen der Rückerstattungspflicht.
+Leitung der Hauptabteilung Soziales zu bewilligen. Alle Beiträge unterliegen
+der Rückerstattungspflicht.
 2
 Gewöhnliche materielle Sozialhilfe ist bei der Sozialbehörde der Wohnsitzgemeinde der schutzbeaufsichtigten Person geltend zu machen.
 
@@ -140,7 +142,7 @@ Art. 8
 Entlassung
 Die Schutzaufsichtsperson stimmt die Entlassungsvorbereitungen mit den
 Einrichtungen des Straf- und Massnahmenvollzuges ab. Sie ist befugt, in die
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 3
 
@@ -186,7 +188,9 @@ Schutzaufsicht – V
 
 III F/2
 
-lungen der Fürsorgedirektion betreffend der Entschädigung von vormundschaftlichen Betreuerinnen und Betreuern sind analog anwendbar.
+lungen des Departements für Volkswirtschaft und Inneres betreffend der
+Entschädigung von vormundschaftlichen Betreuerinnen und Betreuern sind
+analog anwendbar.
 Art. 13 *
 Dauer
 1 Die Schutzaufsicht dauert bis zum Ende der vom Gericht oder von der
@@ -200,34 +204,30 @@ Behörde die Aufhebung der Schutzaufsicht beantragen kann.
 Art. 14 *
 Aufsicht
 1
+
 Die Leitung des Sozialdienstes überwacht die Mandatsführung der Schutzaufsichtspersonen. Diese haben der Leitung des Sozialdienstes alljährlich
 im Januar über ihre Tätigkeit im Vorjahr schriftlich Bericht zu erstatten. Für
 private Schutzaufsichtspersonen gilt Artikel 3 Absatz 4 dieser Verordnung.
 Die Leitung des Sozialdienstes erstattet alljährlich im Februar schriftlich
-Bericht über alle Schutzaufsichten an die Leitung des Sozialamtes.
+Bericht über alle Schutzaufsichten an die Leitung der Hauptabteilung
+Soziales.
 2 Die Leitung des Sozialdienstes unterstützt die Schutzaufsichtspersonen in
 fachtechnischen Fragen.
-3 Die Leitung des Sozialamtes erstattet dem Direktionsvorsteher oder der
-Direktionsvorsteherin alljährlich Bericht.
-
+3
+Die Leitung des Sozialamtes erstattet dem Departementsvorsteher oder
+der Departementsvorsteherin alljährlich Bericht.
 Art. 15 **
 ......
 
 III. Rechtsschutz
 Art. 16 *
-1
-Gegen Handlungen oder Unterlassungen der Schutzaufsichtsperson kann
-die schutzbeaufsichtigte Person beim zuständigen Direktionsvorsteher oder
-bei der zuständigen Direktionsvorsteherin Beschwerde führen.
-2
-Im Uebrigen richtet sich der Rechtsschutz nach den Bestimmungen des
-Verwaltungsrechtspflegegesetzes1).
+Der Rechtsschutz gegen Handlungen oder Unterlassungen der Schutzaufsichtsperson richtet sich nach dem Verwaltungsrechtspflegegesetz1).
 
 ** Aufgehoben RR 28. Januar 2003 per sofort
 1)
 GS III G/1
 
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 5
 
@@ -237,16 +237,19 @@ Schutzaufsicht – V
 
 IV. Schlussbestimmungen
 Art. 17
-1 Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 1. Okto-
-
-ber 1942 über die Schutzaufsicht und die Entlassenenfürsorge aufgehoben.
+1
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung vom 1. Oktober 1942 über die Schutzaufsicht und die Entlassenenfürsorge aufgehoben.
 2
 Die Verordnung tritt am 1. Januar 1999 in Kraft.
-Aenderung der Verordnung:
+
+Änderungen der Verordnung:
 RR 28. Jan. 2003 (SBE 8. Bd. Heft 7 S. 365)
-Art. 1, 3, 4 Abs. 1 und 2 bisher zu Abs. 2 und 3, Abs. 4, 5 Abs. 1, Abs.3
-und 4 bisher zu Abs. 2 und 3, Abs. 4, 6 Abs. 1, 9 Abs. 2, 10, 11, 12
-Abs. 2, 13 Abs. 3, 14, Titel III. (+), Titel IV. und V. bisher zu III. und IV.,
-Art. 15 (+), 16 Abs. 1 in Kraft ab sofort
+Art. (1), 3, 4 Abs. 1 und 2 bisher zu Abs. 2 und 3, Abs. 4, 5 Abs. 1,
+Abs. 3 und (4) bisher zu Abs. 2 und (3), Abs. 4, (6 Abs. 1), 9 Abs. 2,
+10, 11, (12 Abs. 2), 13 Abs. 3, (14), Titel III. (+), Titel IV. und V. bisher
+zu III. und IV., Art. 15 (+), (16 Abs. 1) in Kraft ab sofort
+RR 21. März 2006 (SBE 9. Bd. Heft 6)
+Art. 1 Abs. 2, 2 Abs. 2 Bst. c und e, 5 Abs. 3, 6 Abs. 1, 12 Abs. 2,
+14 Abs. 1 und 3, 16 in Kraft ab Landsgemeinde 2006
 
 6
