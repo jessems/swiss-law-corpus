@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII C/11/8"
 title: "Radroutengesetz"
 lang: "de"
-version: "1999-05-02"
-source: "https://www.lexfind.ch/tolv/36139/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36141/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7224"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ deren Gebiet sie führt.
 
 1) GS VII C/11/1
 
-1. 7.1987– 12
+7. 5. 2006 – 30/31
 
 1
 
@@ -77,29 +77,24 @@ Fahrradtaxen zur Verfügung. Reichen sie nicht aus, kann der Landrat weitere Mit
 
 Art. 7 *
 Rechtsschutz
-1 Der Rechtsschutz richtet sich unter Vorbehalt der folgenden Abweichung
-nach dem Gesetz über die Verwaltungsrechtspflege.1)
-2
-Gegen Verfügungen von Gemeindeorganen kann binnen 30 Tagen bei der
-Baudirektion Beschwerde erhoben werden. Beschwerdeentscheide der
-Baudirektion unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht.
-
+Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz.1)
 Art. 8
 Inkrafttreten
 Dieses Gesetz tritt am 1. Januar 1984 in Kraft.
-Aenderungen des Gesetzes:
+Änderungen des Gesetzes:
 LG 3. Mai 1987
 (SBE 3. Bd. Heft 3 S. 174)
 Art. 6 in Kraft ab 1. Januar 1988
 LG 3. Mai 1987
 (SBE 3. Bd. Heft 3 S. 219)
-Art. 7 in Kraft ab 1. Oktober 1987
+(Art. 7) in Kraft ab 1. Oktober 1987
+LG 7. Mai 2006
+(SBE 9. Bd. Heft 6 S. 000)
+Art. 7 in Kraft ab sofort (RVO)
 
-1)
+1) GS III G/1
 
 2
-
-GS III G/1
 
 VII C/11/8
 
@@ -108,6 +103,8 @@ Radroutengesetz
 Anhang zum Radroutengesetz
 Radroute Linthal-Bilten (Radroutenkonzept)
 Generelle Linienführung
+
+Länge (km) Bestehender Zustand
 
 Linthal SBB – Sändlibrücke
 Sändlibrücke – Seggenbrücke
@@ -126,12 +123,33 @@ SBB-Station – Tschächli Luchsingen
 Tschächli – Leuggelbach
 Leuggelbach – Villa Sonnenhof
 
-Länge (km) Bestehender Zustand
-
 0,2
 0,3
 0,3
 0,7
+
+Villa Sonnenhof – D. Jenny & Co., Haslen
+
+1,4
+
+D. Jenny & Co. – Zusingen – Migros
+Schwanden
+Migros – Freiberg – Plattenau – Thermastrasse – SBB-Linthbrücke
+SBB-Linthbrücke – Weidmann & Co. AG,
+Im Steg
+Weidmann & Co. AG – Ennetlinth Mitlödi
+Ennetlinth – Sändli Mitlödi
+
+1,4
+
+Sändli – Pfadiheim – Mühlefuhr Ennenda
+Mühlefuhr – Bleiche – Kapelle Ennenda
+Kapelle – Ob. Allmeind – Knobel AG,
+Ennenda
+Knobel AG – Eberle AG, Ennenda
+Eberle AG – Untere Allmeind – Kronenplatz – Linthbrücke, Ennetbühls
+Linthbrücke – Schwimmbad – Alpenbrückli
+Alpenbrückli – Mühle Streiff
 
 0,9
 
@@ -186,29 +204,6 @@ teilw. Fussweg
 1,0
 0,2
 
-Villa Sonnenhof – D. Jenny & Co., Haslen
-
-1,4
-
-D. Jenny & Co. – Zusingen – Migros
-Schwanden
-Migros – Freiberg – Plattenau – Thermastrasse – SBB-Linthbrücke
-SBB-Linthbrücke – Weidmann & Co. AG,
-Im Steg
-Weidmann & Co. AG – Ennetlinth Mitlödi
-Ennetlinth – Sändli Mitlödi
-
-1,4
-
-Sändli – Pfadiheim – Mühlefuhr Ennenda
-Mühlefuhr – Bleiche – Kapelle Ennenda
-Kapelle – Ob. Allmeind – Knobel AG,
-Ennenda
-Knobel AG – Eberle AG, Ennenda
-Eberle AG – Untere Allmeind – Kronenplatz – Linthbrücke, Ennetbühls
-Linthbrücke – Schwimmbad – Alpenbrückli
-Alpenbrückli – Mühle Streiff
-
 1,8
 0,9
 0,4
@@ -223,9 +218,8 @@ Gemeindestrasse
 Fussweg
 private Güterstrasse1)
 
-1)
+1) Neue Linienführung: ab Alpenbrückli links der Linth bzw. rechtsseitig entlang der
 
-Neue Linienführung: ab Alpenbrückli links der Linth bzw. rechtsseitig entlang der
 Bahnlinie und durchs Rollengut bis zur Linthbrücke in Netstal (LG 2. 5. 1999)
 
 1. 7. 2000 – 25
