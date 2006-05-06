@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/8"
 title: "Reglement über die Durchführung der Abschlussprüfungen der Berufsmaturitätsschulen"
 lang: "de"
-version: "2000-08-01"
-source: "https://www.lexfind.ch/tolv/33912/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33913/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6888"
 format: "pdf"
 ---
@@ -35,18 +35,17 @@ und schriftlichen Prüfungen. Sie achtet auf eine angemessene Vertretung
 der Fachhochschulen.
 Art. 4
 Kandidatinnen und Kandidaten
-Zugelassen zu den Prüfungen wird, wer den ordentlichen Berufsmaturitätsunterricht gemäss den Lehrplänen und Schulorganisation erfüllt hat. Ueber
+Zugelassen zu den Prüfungen wird, wer den ordentlichen Berufsmaturitätsunterricht gemäss den Lehrplänen und Schulorganisation erfüllt hat. Über
 Ausnahmen entscheidet die Kommission.
 Art. 5
 Prüfungsinhalt
 1
-
 Der Prüfungsinhalt richtet sich nach den Lehrplänen und den eidgenössischen Vorschriften.
 1)
 
 GS IV B/51/1
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 1
 
@@ -67,7 +66,7 @@ sich über mindestens fünf Fächer, die schriftlich und/oder mündlich geprüft
 werden.
 Art. 6
 Wegleitungen
-Ergänzende Bestimmungen werden in den Wegleitungen der kaufmännischen sowie der gewerblich-industriellen Berufsschule erlassen.
+Ergänzende Bestimmungen werden in den Wegleitungen der kaufmännischen sowie der gewerblich-industriellen Berufsfachschule erlassen.
 Art. 7
 Noten
 1 Als Fachnote in den Prüfungsfächern gilt der Durchschnitt des Prüfungsergebnisses und der Durchschnittsnote aus den letzten zwei SemesterZeugnisnoten.
@@ -92,31 +91,29 @@ Abschlussprüfungen Berufsmaturitätsschulen – R
 
 IV B/51/8
 
-2
+2 In den einzelnen Fächern bereits abgelegte Prüfungen müssen nicht wieder-
 
-In den einzelnen Fächern bereits abgelegte Prüfungen müssen nicht
-wiederholt werden.
+holt werden.
 Art. 10
 Ausweis
-1
-Die Kommission entscheidet aufgrund des Prüfungsergebnisses über die
-Erteilung des Berufsmaturazeugnisses.
-2 Der Erziehungsdirektor und der Schulleiter unterschreiben den Ausweis.
+1 Die Kommission entscheidet aufgrund des Prüfungsergebnisses über die
 
+Erteilung des Berufsmaturazeugnisses.
+2
+Der Vorsteher oder die Vorsteherin des Departements für Bildung und Kultur und der Schulleiter unterschreiben den Ausweis.
 Art. 11
 Einsprachemöglichkeit
 1 Die
 
 Kandidatinnen und Kandidaten können bei Nichtbestehen der Abschlussprüfung gegen den Entscheid der Kommission Rekurs erheben.
-2 Diese Einsprache muss innert zehn Tagen nach Erhalt des Entscheides
-schriftlich und begründet bei der Erziehungsdirektion des Kantons Glarus
-eingereicht werden.
+2
+Diese Einsprache muss innert zehn Tagen nach Erhalt des Entscheides
+schriftlich und begründet beim Departement für Bildung und Kultur eingereicht werden.
 Art. 12
 Erteilung des Fähigkeitsausweises
 1 Mit der bestandenen Berufsmaturität wird der Fähigkeitsausweis erteilt.
-2 Ueber die Erteilung des Fähigkeitsausweises bei nicht bestandener Be-
+2 Über die Erteilung des Fähigkeitsausweises bei nicht bestandener Berufsmaturität erlassen die zuständigen Behörden besondere Bestimmungen.
 
-rufsmaturität erlassen die zuständigen Behörden besondere Bestimmungen.
 Art. 13
 Wiederholung
 1 Allgemein: Die Abschlussprüfung kann nur einmal, frühestens nach Ablauf
@@ -131,11 +128,11 @@ aus Zeugnisnoten zusammen, wird eine zusätzliche Prüfung anberaumt.
 Vornoten: Bei den Wiederholungsprüfungen werden die Vornoten nur
 gezählt, wenn der Unterricht übers Jahr regelmässig und mit allen Notenarbeiten besucht worden ist.
 4
-Vorbereitung: Die Berufsschulen des Kantons Glarus führen keine Vorbereitungen für Repetentinnen und Repetenten durch. Den Repetentinnen und
-Repetenten ist es freigestellt, den regulären Unterricht als Hospitantin oder
-Hospitant zu besuchen.
+Vorbereitung: Die Berufsfachschulen des Kantons Glarus führen keine Vorbereitungen für Repetentinnen und Repetenten durch. Den Repetentinnen
+und Repetenten ist es freigestellt, den regulären Unterricht als Hospitantin
+oder Hospitant zu besuchen.
 
-1. 7. 2001– 26
+7. 5. 2006 – 30/31
 
 3
 
@@ -146,21 +143,25 @@ Abschlussprüfungen Berufsmaturitätsschulen – R
 Art. 14
 Widerhandlung
 1 Bei Zuwiderhandlung gegen die Prüfungsbestimmungen und Anweisungen
-
 der Prüfungsorgane kann die Kommission die Kandidatinnen und Kandidaten von der Prüfung ausschliessen.
 2 Auch der Gebrauch unerlaubter Hilfsmittel sowie der aktive und passive
 Austausch von Informationen haben den Ausschluss aus der Gesamtprüfung zur Folge.
 3 Es wird in diesen Fällen in allen Prüfungsfächern die Note 1 gesetzt. Das
 Recht zur Wiederholung gemäss Artikel 13 dieses Reglementes bleibt bestehen.
+
 Art. 15
 Kosten
 Die Abschlussprüfung ist für die Kandidatinnen und Kandidaten unentgeltlich.
 Art. 16
-Uebergangsbestimmungen
-Die neuen Bestimmungen in den Artikeln 5 und 7 gelten für die Abschlussprüfungen der Kantonalen gewerblichen Berufsschule ab 2002, für die kaufmännische Berufsschule ab 2001.
+Übergangsbestimmungen
+Die neuen Bestimmungen in den Artikeln 5 und 7 gelten für die Abschlussprüfungen der Kantonalen gewerblichen Berufsfachschule ab 2002, für die
+kaufmännische Berufsfachschule ab 2001.
 Art. 17
 Inkrafttreten
 Dieses Reglement tritt rückwirkend auf den 1. August 2000 in Kraft und
 ersetzt das Reglement vom 17. April 1997.
+Änderung des Reglements:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 6, 10 Abs. 2, 11 Abs. 2, 13 Abs. 4, 16 in Kraft ab LG 2005
 
 4
