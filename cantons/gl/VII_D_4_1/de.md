@@ -3,127 +3,121 @@ jurisdiction: "GL"
 number: "VII D/4/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt"
 lang: "de"
-version: "1987-10-01"
-source: "https://www.lexfind.ch/tolv/36183/de"
+version: "2006-05-07"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/4/1/versions/1257/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7229"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Glarus
-1995
 
 VII D/4/1
 
 Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt
+
 (Kantonales Schifffahrtsgesetz)
+
+Vom 04.05.1980 (Stand 07.05.2006)
+
 (Erlassen von der Landsgemeinde am 4. Mai 1980)
 
-Art. 1
-Rechtsgrundlagen
-Für die Schifffahrt auf den Gewässern des Kantons Glarus gelten folgende
-Erlasse:
-a. das Bundesgesetz über die Binnenschifffahrt (Bundesgesetz);
-b. die Verordnung des Bundesrates über die Schifffahrt auf schweizerischen
-Gewässern;
-c. die Interkantonale Vereinbarung über die Schifffahrt auf dem Zürichsee
-und dem Walensee1) und die gestützt darauf erlassenen Vorschriften der
-Interkantonalen Schifffahrtskommission;
-d. das Reglement der Eidgenössischen Linthkommission über die Schifffahrt auf dem Linthkanal 2);
-e. Erlasse und Beschlüsse des Regierungsrates über die Schifffahrt auf glarnerischen Gewässern.
-Art. 2
-Interkantonale Gewässer
-1 Der Regierungsrat ist zuständig zum Abschluss von Vereinbarungen mit
+###### Art. 1 \* Rechtsgrundlagen
 
-andern Kantonen über die Regelung der Schifffahrt auf interkantonalen
-Gewässern (Zürichsee, Linthkanal und Walensee).
-2 Für die Schifffahrt auf dem Linthkanal bleiben die Zuständigkeiten der Eidgenössischen Linthkommission vorbehalten.
-Art. 3
-Klöntalersee
-1
+<sup>1</sup> Für die Schifffahrt auf den Gewässern des Kantons Glarus gelten namentlich folgende Erlasse:
 
-Die Vorschriften der Interkantonalen Vereinbarung über die Schifffahrt auf
-dem Zürichsee und dem Walensee sind sinngemäss für die Schifffahrt auf
-dem Klöntalersee anwendbar, soweit vom Regierungsrat keine anderweitigen Regelungen getroffen werden.
-2 Das Stationieren von Wasserfahrzeugen aller Art ist nur an den durch die
-Aufsichtsorgane der NOK hiefür bewilligten Liegeplätzen erlaubt.
+- a. das Bundesgesetz über die Binnenschifffahrt (Bundesgesetz) und die zugehörigen eidgenössischen Verordnungen;
+- b. die Interkantonale Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee[^1] und die gestützt darauf erlassenen Vorschriften der Interkantonalen Schifffahrtskommission;
+- c. die Interkantonale Vereinbarung über das Linthwerk und die zugehörigen Vorschriften der Linthkommission betreffend die Schifffahrt auf dem Linthkanal und den Seitengewässern[^2];
+- d. Erlasse und Beschlüsse des Regierungsrates über die Schifffahrt auf glarnerischen Gewässern.
 
-1) GS VII D/41/1
-2)
+###### Art. 2 \* Interkantonale Gewässer
 
-GS VII D/41/4
+<sup>1</sup> Der Regierungsrat ist zuständig zum Abschluss von Vereinbarungen mit anderen Kantonen über die Regelung der Schifffahrt auf interkantonalen Gewässern.
 
-1. 7.1980 – 5
+<sup>2</sup> Für die Schifffahrt auf dem Linthkanal und den Seitengewässern bleibt die Interkantonale Vereinbarung über das Linthwerk vorbehalten.
 
-1
+###### Art. 3 Klöntalersee
 
-VII D/4/1
+<sup>1</sup> Die Vorschriften der Interkantonalen Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee sind sinngemäss für die Schifffahrt auf dem Klöntalersee anwendbar, soweit vom Regierungsrat keine anderweitigen Regelungen getroffen werden.
 
-Kantonales Schifffahrtsgesetz
+<sup>2</sup> Das Stationieren von Wasserfahrzeugen aller Art ist nur an den durch die Aufsichtsorgane der NOK hierfür bewilligten Liegeplätzen erlaubt.
 
-Art. 4
-Beschränkungen der Schiffahrt
-1 Die motorisierte Schifffahrt ist lediglich auf dem Walensee, dem Linthkanal
+###### Art. 4 \* Beschränkungen der Schifffahrt
 
-und dem Klöntalersee gestattet.
-2 Der Regierungsrat kann im Rahmen des Bundesrechtes und der interkantonalen Vereinbarungen, soweit das öffentliche Interesse oder der Schutz
-wichtiger Rechtsgüter, insbesondere der Umweltschutz, es erfordern, die
-Schifffahrt auf den glarnerischen Gewässern verbieten, einschränken oder
-die Zahl der auf einem Gewässer zugelassenen Schiffe begrenzen.
-Art. 5
-Erlass weiterer Vorschriften
-Der Regierungsrat erlässt alle für den Vollzug des eidgenössischen, interkantonalen und kantonalen Schifffahrtsrechts erforderlichen oder ergänzenden Vorschriften.
-Art. 6
-Aufsicht, Vollzug
-1 Die Schifffahrt im Kanton Glarus untersteht der unmittelbaren Aufsicht der
-Polizeidirektion.
-2 Die Polizeidirektion vollzieht das Bundesrecht, die interkantonalen Vereinbarungen und die Vorschriften dieses Gesetzes, soweit nicht ausdrücklich
-eine andere Instanz als zuständig bezeichnet ist.
-3 Als kantonale Schifffahrtskontrolle amtet das Polizeikommando.
+<sup>1</sup> Die motorisierte Schifffahrt ist auf dem Walensee und dem Klöntalersee gestattet; im Übrigen ist sie unter Vorbehalt von Absatz 2 untersagt.
 
-Art. 7
-Sturmwarn- und Seerettungsdienst
-1
+<sup>2</sup> Für die Schifffahrt auf dem Linthkanal und den Seitengewässern sind die Interkantonale Vereinbarung über das Linthwerk und die zugehörigen Vorschriften der Linthkommission massgebend.
 
-Der Sturmwarndienst am Walensee ist Sache der Uferkantone.
-Die Ufergemeinden organisieren den Seerettungsdienst. Sie können diese
-Aufgabe auch gemeinsam lösen oder Dritten übertragen.
-3
-Der Regierungsrat legt die Beiträge fest, welche aus den Erträgnissen der
-Wasserfahrzeugsteuer an den Seerettungsdienst geleistet werden.
-2
+<sup>3</sup> Der Regierungsrat kann im Rahmen des Bundesrechtes und der interkantonalen Vereinbarungen, soweit das öffentliche Interesse oder der Schutz wichtiger Rechtsgüter, insbesondere der Umweltschutz, es erfordern, die Schifffahrt auf den glarnerischen Gewässern verbieten, einschränken oder die Zahl der auf einem Gewässer zugelassenen Schiffe begrenzen.
 
-Art. 8
-Gebühren
-Die Erhebung von Gebühren richtet sich nach einem vom Regierungsrat zu
-erlassenden Tarif.
-Art. 9
-Strafbestimmung
-Zuwiderhandlungen gegen dieses Gesetz und die gestützt darauf erlassenen Beschlüsse und Verfügungen werden vom Richter mit Haft oder Busse
-2
+###### Art. 5 \* Erlass weiterer Vorschriften; Zuständigkeiten
 
-Kantonales Schifffahrtsgesetz
+<sup>1</sup> Der Regierungsrat erlässt alle für den Vollzug des eidgenössischen, interkantonalen und kantonalen Schifffahrtsrechts erforderlichen oder ergänzenden Vorschriften. Er bestimmt die zuständigen Verwaltungsbehörden.
 
-VII D/4/1
+###### Art. 5a–6 \* …
 
-bestraft, soweit nicht die Strafbestimmungen des Bundes oder interkantonales Recht zur Anwendung kommen.
-Art. 10*
-Rechtsschutz
-Gegen Verfügungen der Polizeidirektion kann binnen 30 Tagen beim
-Regierungsrat und gegen dessen Entscheide beim Verwaltungsgericht
-Beschwerde erhoben werden.
-Art. 11
-Inkrafttreten
-1
+###### Art. 7 Sturmwarn- und Seerettungsdienst
 
-Dieses Gesetz tritt auf den 1. Juli 1980 in Kraft.
+<sup>1</sup> Der Sturmwarndienst am Walensee ist Sache der Uferkantone.
 
-2 Alle ihm widersprechenden Vorschriften werden damit aufgehoben.
+<sup>2</sup> Die Ufergemeinden organisieren den Seerettungsdienst. Sie können diese Aufgabe auch gemeinsam lösen oder Dritten übertragen.
 
-Aenderung des Gesetzes:
-LG 3. Mai 1987
-(SBE 3. Bd. Heft 3 S. 220)
-Art. 10 in Kraft ab 1. Oktober 1987
+<sup>3</sup> Der Regierungsrat legt die Beiträge fest, welche aus den Erträgnissen der Wasserfahrzeugsteuer an den Seerettungsdienst geleistet werden.
 
-1. 7.1987– 12
+###### Art. 8 Gebühren
 
-3
+<sup>1</sup> Die Erhebung von Gebühren richtet sich nach einem vom Regierungsrat zu erlassenden Tarif.
+
+###### Art. 9 Strafbestimmung
+
+<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz und die gestützt darauf erlassenen Beschlüsse und Verfügungen werden vom Richter mit Haft oder Busse bestraft, soweit nicht die Strafbestimmungen des Bundes oder interkantonales Recht zur Anwendung kommen.
+
+###### Art. 10 \* Rechtsschutz
+
+<sup>1</sup> Der Rechtsschutz gegen Verfügungen im Anwendungsbereich dieses Gesetzes richtet sich unter Vorbehalt der nachfolgenden Abweichung nach dem Verwaltungsrechtspflegegesetz[^3].
+
+<sup>2</sup> Verfügungen betreffend des Entzugs und der Wiedererteilung von Ausweisen sowie Verwarnungen unterliegen unmittelbar der Beschwerde an das Verwaltungsgericht; es kann auch die Angemessenheit dieser Verfügungen überprüfen.
+
+###### Art. 11 Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz tritt auf den 1. Juli 1980 in Kraft.
+
+<sup>2</sup> Alle ihm widersprechenden Vorschriften werden damit aufgehoben.
+
+SBE I/11 365
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 04.05.1980 | 01.07.1980 | Erlass | Erstfassung | SBE I/11 365 |
+| 03.05.1987 | 01.10.1987 | Art. 10 | totalrevidiert | SBE III/3 220 |
+| 01.05.2005 | 01.05.2005 | Art. 1 | totalrevidiert | SBE IX/4 217 |
+| 01.05.2005 | 01.05.2005 | Art. 2 | totalrevidiert | SBE IX/4 217 |
+| 01.05.2005 | 01.05.2005 | Art. 4 | totalrevidiert | SBE IX/4 217 |
+| 01.05.2005 | 01.05.2005 | Art. 5a | eingefügt | SBE IX/4 217 |
+| 01.05.2005 | 01.05.2005 | Art. 6 | totalrevidiert | SBE IX/4 217 |
+| 01.05.2005 | 01.05.2005 | Art. 10 | totalrevidiert | SBE IX/4 217 |
+| 07.05.2006 | 07.05.2006 | Art. 5 | totalrevidiert | SBE X/1 61 |
+| 07.05.2006 | 07.05.2006 | Art. 5a | aufgehoben | SBE X/1 61 |
+| 07.05.2006 | 07.05.2006 | Art. 6 | aufgehoben | SBE X/1 61 |
+| 07.05.2006 | 07.05.2006 | Art. 10 | totalrevidiert | SBE X/1 61 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.05.1980 | 01.07.1980 | Erstfassung | SBE I/11 365 |
+| Art. 1 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 217 |
+| Art. 2 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 217 |
+| Art. 4 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 217 |
+| Art. 5 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 61 |
+| Art. 5a | 01.05.2005 | 01.05.2005 | eingefügt | SBE IX/4 217 |
+| Art. 5a | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 61 |
+| Art. 6 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 217 |
+| Art. 6 | 07.05.2006 | 07.05.2006 | aufgehoben | SBE X/1 61 |
+| Art. 10 | 03.05.1987 | 01.10.1987 | totalrevidiert | SBE III/3 220 |
+| Art. 10 | 01.05.2005 | 01.05.2005 | totalrevidiert | SBE IX/4 217 |
+| Art. 10 | 07.05.2006 | 07.05.2006 | totalrevidiert | SBE X/1 61 |
+
+[^1]: GS VII D/41/1
+[^2]: GS VII B/55, GS VII D/41/4
+[^3]: GS III G/1
