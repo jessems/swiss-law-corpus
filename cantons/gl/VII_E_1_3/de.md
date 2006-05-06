@@ -1,10 +1,10 @@
 ---
 jurisdiction: "GL"
 number: "VII E/1/3"
-title: "Vorschriften zum Energiegesetz"
+title: "Vollzugsverordnung zur Energiegesetzgebung"
 lang: "de"
-version: "2001-10-01"
-source: "https://www.lexfind.ch/tolv/36406/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/36409/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7262"
 format: "pdf"
 ---
@@ -14,18 +14,61 @@ Kanton Glarus
 
 VII E/1/3
 
-Vorschriften zum Energiegesetz
+Vollzugsverordnung zur Energiegesetzgebung
 (Erlassen vom Regierungsrat am 4. September 2001)
 
-1. Allgemeine Bestimmungen
+Der Regierungsrat,
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung, das Energiegesetz vom 7. Mai 2000 und die Verordnung vom 27. Juni 2001 zum Energiegesetz,1)
+verordnet:
+
+1. Zuständigkeiten
+Art. 1a
+Departement für Bau und Umwelt
+1
+Das Departement für Bau und Umwelt (Departement) ist das zuständige
+Departement im Sinne des Energiegesetzes und der Verordnung zum
+Energiegesetz.
+2
+Es nimmt die ihm im Energiegesetz, in der Verordnung zum Energiegesetz
+und in dieser Verordnung zugewiesenen Aufgaben wahr.
+3
+Es ist zudem zuständige Behörde nach der Bundesgesetzgebung über die
+Energie und für alle Fragen zuständig, soweit in den kantonalen Erlassen
+über das Energiewesen keine andere Behörde bezeichnet ist.
+Art. 1b
+Abteilung Umweltschutz und Energie
+Die Abteilung Umweltschutz und Energie nimmt alle Aufgaben wahr, die im
+Energiegesetz und der Verordnung zum Energiegesetz der zuständigen kantonalen Verwaltungsbehörde zugewiesen sind, soweit nicht ausdrücklich
+etwas anderes vorgesehen ist.
+
+Art. 1c
+Energiefachstelle; Energieberatung
+1 Die Abteilung Umweltschutz und Energie führt die Energiefachstelle.
+2
+Die Energiefachstelle sorgt für die Information und Beratung über den
+sparsamen, rationellen und umweltschonenden Einsatz von Energie sowie
+die Nutzung erneuerbarer Energien. Das Departement kann diese Aufgabe
+durch Leistungsvereinbarung auf Dritte übertragen.
+
+2. Allgemeine Bestimmungen
 Art. 1
 Begriffe
-1
-Die Begriffsdefinitionen in Artikel 1 der Energieverordnung des Bundes
+1 Die Begriffsdefinitionen in Artikel 1 der Energieverordnung des Bundes
 (EnV) sowie in Ziffer 1 («Verständigung») der SIA Norm 380/1 (Ausgabe
+1)
+
+GS I A/1/1; VII E/1/1; VII E/1/2
+
+7. 5. 2006 – 30/31
+
+1
+
+VII E/1/3
+
+Energiegesetzgebung – VV
+
 2001), gelten, soweit sie in der vorliegenden Verordnung vorkommen, analog.
-2
-Darüber hinaus bedeuten in dieser Verordnung:
+2 Darüber hinaus bedeuten in dieser Verordnung:
 a. Baute/Gebäude: im Erdboden eingelassene oder darauf stehende, künstlich geschaffene, auf Dauer angelegte bauliche Einrichtung, die einen
 Raum zum Schutze von Menschen und Sachen gegen äussere, namentlich atmosphärische Einflüsse mehr oder weniger vollständig abschliesst;
 darunter fallen auch Fahrnisbauten, sofern sie über einen längeren Zeitraum ortsfest verwendet werden;
@@ -39,27 +82,15 @@ an ihm mehr als blosse Oberflächen-Auffrischungs- oder Reparaturarbeiten vorgen
 e. von der Umnutzung betroffen: ein Bauteil gilt als «von der Umnutzung
 betroffen», wenn daran durch die Umnutzung die Temperaturdifferenz
 aufgrund der Standardnutzung verändert wird.
-
-Art. 2
+Art. 2 *
 Stand der Technik
-1 Die
-
-Baudirektion legt periodisch den «Stand der Technik» anhand der
+1 Das Departement legt periodisch den «Stand der Technik» anhand der
 Empfehlung der Energiefachstellenkonferenz fest.
-2
-Die nachfolgenden Fachnormen umschreiben den neusten Stand der
+2 Die nachfolgenden Fachnormen umschreiben den neusten Stand der
 Technik:
 a. Norm SIA 180 «Wärme- und Feuchteschutz im Hochbau», Ausgabe 1999;
 b. Empfehlung SIA V382/1 «Technische Anforderungen an lüftungstechnischen Anlagen», Ausgabe 1992;
 c. Empfehlung SIA V382/3 «Bedarfsermittlung für lüftungstechnische Anlagen», Ausgabe 1992;
-1. 7. 2002 – 27
-
-1
-
-VII E/1/3
-
-Energiegesetz – Vorschriften
-
 d. Norm SIA 384/1 «Zentralheizungen», Ausgabe 1991;
 e. Empfehlung SIA 384/2 «Wärmeleistungsbedarf von Gebäuden», Ausgabe
 1982;
@@ -67,23 +98,36 @@ f. Richtlinie SWKI 395-3 «Jährlicher Energiebedarf von lüftungstechnischen
 Anlagen», Ausgabe 1998;
 g. Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2001;
 h. Empfehlung SIA 380/4 «Elektrische Energie im Hochbau».
-3 Soweit die nachfolgenden Bestimmungen von diesen Fachnormen abweichen, gehen diese den Fachnormen vor.
+3
+Soweit die nachfolgenden Bestimmungen von diesen Fachnormen abweichen, gehen diese den Fachnormen vor.
 
-2. Wärmeschutz von Gebäuden
+2
+
+Energiegesetzgebung – VV
+
+VII E/1/3
+
+3. Energieversorgung
+Art. 2a
+Das Departement ist zuständig für die Bewilligung der Neuerstellung oder
+Erweiterung einer Anlage zur Gewinnung von Energie mit einer elektrischen
+Leistung von mehr als 200 kW bis 1 MW (Art. 3 Abs. 1 Energiegesetz).
+
+4. Wärmeschutz von Gebäuden
 Art. 3
 Anforderungen und Nachweis
-1 Die Anforderungen an den Wärmeschutz von Gebäuden richten sich – ausser bei Kühlräumen und Gewächshäusern – nach der Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2001.
-2
-Für den Nachweis sind für den Kanton Glarus die Daten der Klimastation
+1
+Die Anforderungen an den Wärmeschutz von Gebäuden richten sich – ausser bei Kühlräumen und Gewächshäusern – nach der Norm SIA 380/1 «Thermische Energie im Hochbau», Ausgabe 2001.
+2 Für den Nachweis sind für den Kanton Glarus die Daten der Klimastation
 Glarus zu verwenden (Anhang 1).
-3 Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu
+3
+Der Systemnachweis für Umbauten und Umnutzungen hat alle Räume zu
 umfassen, die Bauteile aufweisen, die vom Umbau oder von der Umnutzung
 betroffen werden. Die vom Umbau oder der Umnutzung nicht betroffenen
 Räume können ebenfalls in den Systemnachweis einbezogen werden. Der
 Heizwärmebedarf darf den in früher erteilten Baubewilligungen direkt oder
 indirekt über Einzelanforderungen geforderten Grenzwert nicht überschreiten.
-4
-Bei Umbauten und Umnutzungen gelten die Einzelanforderungen für alle
+4 Bei Umbauten und Umnutzungen gelten die Einzelanforderungen für alle
 vom Umbau oder von der Umnutzung betroffenen Bauteile. Für neue Bauteile gelten die Einzelanforderungen für Neubauten.
 
 Art. 4
@@ -99,25 +143,28 @@ c. gegen Erdreich oder ungeheizte Räume: 10°C.
 Für Kühl- und Tiefkühlräume mit weniger als 30 m3 Nutzvolumen sind die
 Anforderungen auch erfüllt, wenn die umschliessenden Bauteile einen mittleren U-Wert von U ≤ 0,15 W/m2 K einhalten.
 
-2
+Art. 5
+Gewächshäuser
+Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachs7. 5. 2006 – 30/31
 
-Energiegesetz – Vorschriften
+3
 
 VII E/1/3
 
-Art. 5
-Gewächshäuser
-Gewerbliche und landwirtschaftliche Gewächshäuser, in denen für die Aufzucht, Produktion oder Vermarktung von Pflanzen vorgegebene Wachstumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss der Empfehlung der Energiefachstellenkonferenz Nr. 5
+Energiegesetzgebung – VV
+
+tumsbedingungen aufrecht erhalten werden müssen, gelten die Anforderungen gemäss der Empfehlung der Energiefachstellenkonferenz Nr. 5
 «Gewächshäuser».
 
-3. Anforderung an haustechnische Anlagen
+5. Anforderung an haustechnische Anlagen
 Art. 6
 Wassererwärmer und Wärmespeicher
-1 Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach
+1
+
+Wassererwärmer sowie Warmwasser- und Wärmespeicher, für die nach
 Bundesrecht keine energetischen Anforderungen bestehen, dürfen bezüglich allseitiger Wärmedämmung die Dämmstärken gemäss Anhang 2 nicht
 unterschreiten.
 2 Wassererwärmer sind für eine Betriebstemperatur von max. 60° C auszulegen. Ausgenommen sind Wassererwärmer, deren Temperatur aus betrieblichen oder aus hygienischen Gründen höher sein muss.
-
 Art. 7
 Wärmeverteilung und -abgabe
 1 Die Vorlauftemperaturen für neue oder ersetzte Wärmeabgabesysteme
@@ -125,46 +172,42 @@ dürfen bei der massgebenden Auslegetemperatur höchstens 50° C betragen.
 Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für Gewächshäuser und ähnliches, sofern diese nachgewiesenermassen eine höhere Vorlauftemperatur benötigen.
 2
 Für Umbauten, in denen infolge Auslegung der Heizflächen die Vorlauftemperatur erhöht werden muss, ist ein Nachweis zu erbringen.
-3
-Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen
+3 Folgende neue oder im Rahmen eines Umbaus neu erstellte Installationen
 inklusive Armaturen und Pumpen sind durchgehend mindestens mit den
 Dämmstärken gemäss Anhang 3 gegen Wärmeverluste zu dämmen:
 a. Verteilleitungen der Heizung in unbeheizten Räumen;
 b. Warmwasserleitungen in unbeheizten Räumen, ausgenommen Stichleitungen ohne Begleitheizungen zu einzelnen Zapfstellen;
 c. Warmwasserleitungen von Zirkulationssystemen oder Warmwasserleitungen mit Begleitheizungen in beheizten Räumen;
 d. Warmwasserleitungen vom Speicher bis zum Verteiler (inkl. Verteiler).
-4
-In begründeten Fällen wie z. B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30° C und bei Armaturen,
+4 In begründeten Fällen wie z. B. bei Kreuzungen, Wand- und Deckendurchbrüchen, bei maximalen Vorlauftemperaturen von 30° C und bei Armaturen,
 Pumpen usw. können die Dämmstärken reduziert werden. Die angegebenen
 Dämmstärken gelten für Betriebstemperaturen bis 90° C, bei höheren Betriebstemperaturen sind die Dämmstärken angemessen zu erhöhen.
+5
+Bei erdverlegten Leitungen dürfen die UR-Werte gemäss Anhang 4 nicht
+überschritten werden.
+6 Beim Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den
+Anforderungen gemäss Absatz 3 anzupassen, soweit es die örtlichen Platzverhältnisse zulassen.
 
-1. 7. 2002 – 27
+4
 
-3
+Energiegesetzgebung – VV
 
 VII E/1/3
 
-Energiegesetz – Vorschriften
+7 In beheizten Räumen sind Einrichtungen zu installieren, die es ermögli-
 
-5 Bei erdverlegten Leitungen dürfen die U -Werte gemäss Anhang 4 nicht
-R
-
-überschritten werden.
-Ersatz des Wärmeerzeugers sind frei zugängliche Leitungen den
-Anforderungen gemäss Absatz 3 anzupassen, soweit es die örtlichen Platzverhältnisse zulassen.
-7
-In beheizten Räumen sind Einrichtungen zu installieren, die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln.
+chen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln.
 Ausgenommen sind Räume, die überwiegend mittels träger Flächenheizungen mit einer Vorlauftemperatur von höchstens 30° C beheizt werden.
-6 Beim
-
 Art. 8
 Lüftungstechnische Anlagen
-1
-Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer
+1 Lüftungstechnische
+
+Anlagen mit Aussenluft und Fortluft sind mit einer
 Wärmerückgewinnung auszurüsten.
 2 Mechanische Abluftanlagen von beheizten Räumen sind entweder mit
-einer kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder einer Nutzung der Wärme der Abluft auszurüsten, sofern der Abluftvolumenstrom mehr als 2500 m3/h beträgt und die Betriebsdauer mehr
-als 500 h/a beträgt.
+einer kontrollierten Zuführung der Ersatzluft und einer Wärmerückgewinnung oder einer Nutzung der Wärme der Abluft auszurüsten, sofern der
+Abluftvolumenstrom mehr als 2500 m3/h beträgt und die Betriebsdauer
+mehr als 500 h/a beträgt.
 3 Die Luftgeschwindigkeiten dürfen in Apparaten, bezogen auf die Nettofläche, 2 m/s und im massgebenden Strang der Kanäle folgende Werte nicht
 überschreiten:
 bis
@@ -181,58 +224,56 @@ sind.
 4 Für Räume oder Raumgruppen mit wesentlich abweichenden Nutzungen
 oder Betriebszeiten sind lufttechnische Anlagen zu installieren, die einen
 individuellen Betrieb ermöglichen.
-
 Art. 9
 Elektrische Energie in öffentlichen Hochbauten
 In öffentlichen Gebäuden, welche wesentlich durch den Kanton mitfinanziert
 werden, sind bei Neu- und Umbauten die Anforderungen der SIA Empfehlung 380/4 (Ausgabe 1995) einzuhalten.
-4
-
-Energiegesetz – Vorschriften
-
-VII E/1/3
-
 Art. 10
 Minergie-Standard in kantonalen Hochbauten
 1 Neubauten des Kantons sind nach dem Minergie-Standard auszuführen.
-2 Bei Umbauten ist der Minergie-Standard anzustreben, sofern dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
+2
+Bei Umbauten ist der Minergie-Standard anzustreben, sofern dies technisch und betrieblich möglich und der Aufwand verhältnismässig ist.
 
-4. Weitere Bestimmungen
-Art. 11
-Private Kontrolle im Energienachweis
-1
-
-Die Baudirektion führt ein Verzeichnis über die zur privaten Kontrolle zugelassenen Fachleute.
-2 Voraussetzung zur Zulassung dieser Fachleute ist:
-– eine einschlägige Berufsausbildung mit Fachausweis oder die nachgewiesene Aneignung der nötigen Fachkenntnisse in der Praxis;
-– regelmässige Teilnahme an den Weiterbildungsseminaren der Energiefachstelle, sowie keine Beanstandungen bei den Nachkontrollen durch die
-Baudirektion.
-3 Beim Nachweis mit privater Kontrolle ist durch die Gemeinde nur noch zu
-prüfen:
-– ob der private Kontrolleur im Verzeichnis der zugelassenen Fachleute aufgeführt ist;
-– ob alle in der Baubewilligung verlangten Fachbereichs-Nachweise eingereicht wurden;
-– ob der Nachweis vollständig ist.
-4 Die Baudirektion kann Stichproben vornehmen oder durch sachkundige
-Dritte vornehmen lassen.
-
-5. Schlussbestimmungen
-Art. 12
-Aufhebung bisherigen Rechts
-Es werden folgende Vorschriften bzw. Erlasse aufgehoben:
-– Vorschriften zum Energiegesetz vom 8. November 1988;
-– Beschluss vom 14. Mai 1991 über den Vollzug des Bundesbeschlusses für
-eine sparsame und rationelle Energienutzung (GS VII E/1/4);
-– Weisung vom 8. Dezember 1977 bezüglich Raumtemperaturen.
-Art. 13
-Inkrafttreten
-Diese Vorschriften treten auf den 1. Oktober 2001 in Kraft
-1. 7. 2002 – 27
+7. 5. 2006 – 30/31
 
 5
 
 VII E/1/3
 
-Energiegesetz – Vorschriften
+Energiegesetzgebung – VV
+
+6. Weitere Bestimmungen
+Art. 11*
+Für den Beizug von Privaten zur Kontrolle der baulichen Anforderungen an
+eine sparsame und rationelle Energienutzung gilt die Interkantonale Vereinbarung vom 8. November 2005 über den Vollzug der privaten Kontrolle im
+Energiebereich1). Das Departement für Bau und Umwelt bestellt die Vertretung des Kantons in der Steuerungskommission und nimmt alle innerkantonalen Aufgaben im Zusammenhang mit dieser Vereinbarung wahr.
+
+7. Schlussbestimmungen
+Art. 12
+Aufhebung bisherigen Rechts
+Es werden folgende Vorschriften bzw. Erlasse aufgehoben:
+– Vorschriften zum Energiegesetz vom 8. November 1988;
+– Beschluss vom 14. Mai 1991 über den Vollzug des Bundesbeschlusses für
+eine sparsame und rationelle Energienutzung;
+– Weisung vom 8. Dezember 1977 bezüglich Raumtemperaturen.
+Art. 13 *
+Inkrafttreten
+Diese Verordnung tritt auf den 1. Oktober 2001 in Kraft.
+Änderung der Verordnung:
+RR 21. März 2006 (SBE 9. Bd. Heft 6 S. 000)
+Titel, Ingress (n), Titel 1. (n), Art. 1a (n), 1b (n), 1c (n), Titel 1. bisher zu 2.,
+Art. 2 Abs. 1, Titel 3. (n), Art. 2a (n), Titel 2. bis 5. bisher zu 4. bis 7.,
+Art. 11, 13 in Kraft ab Landsgemeinde 2006
+
+1)
+
+6
+
+Beitrittsbeschluss RR 30. Mai 2006 per 1. Juli 2006; GS VII E/1/4
+
+VII E/1/3
+
+Energiegesetzgebung – VV
 
 Anhang 1
 Die für den Systemnachweis zu verwendenden Daten der Klimastation Glarus gemäss Artikel 3 Absatz 2 (Grundlage: SIA 381/2, Ausgabe 1988):
@@ -337,14 +378,14 @@ Zoll
 
 3/8˝ –1/2˝
 
-6
+7. 5. 2006 – 30/31
 
 3/4˝ –11/4˝
 
-11/2˝– 2˝
-21/2˝– 3˝
-4˝ – 6˝
-7˝ – 8˝
+11/2˝ – 2˝
+21/2˝ – 3˝
+4˝– 6˝
+7˝– 8˝
 
 bei  >0,03 W/mK bis  ≤ 0,05 W/mK
 
@@ -364,9 +405,11 @@ bei  ≤ 0,03 W/mK
 80 mm
 80 mm
 
+7
+
 VII E/1/3
 
-Energiegesetz – Vorschriften
+Energiegesetzgebung – VV
 
 Anhang 4
 Minimale UR-Werte gemäss Artikel 7 Absatz 5 für erdverlegte Leitungen:
@@ -440,7 +483,7 @@ DN
 
 0,16
 
-1. 7. 2002 – 27
+8
 
 25
 1˝
@@ -466,5 +509,3 @@ DN
 80
 3˝
 0,28
-
-7
