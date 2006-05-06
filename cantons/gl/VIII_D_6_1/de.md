@@ -3,163 +3,203 @@ jurisdiction: "GL"
 number: "VIII D/6/1"
 title: "Einführungsgesetz zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/35984/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/35988/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7204"
 format: "pdf"
 ---
 
-Kanton Glarus
-2004
-
 VIII D/6/1
-
 Einführungsgesetz zum Bundesgesetz über die
 Arbeitsvermittlung und den Personalverleih
+Vom 7. Mai 1995 (Stand 7. Mai 2006)
+
 (Erlassen von der Landsgemeinde am 7. Mai 1995)
 
-A. Organisation
-Art. 1
-Regierungsrat
-Der Regierungsrat überwacht den Vollzug dieses Gesetzes und erlässt die
-zu seiner Durchführung notwendigen Ausführungsbestimmungen.
-Art. 2 *
-Arbeitsamt
+1. Organisation
+Art. 1 *
+
+Ausführung der Bundesgesetzgebung
+
 1
+
+Der Vollzug des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (AVG) und seiner Ausführungsbestimmungen ist Sache des
+Kantons.
+2
+Der Regierungsrat regelt die organisationsrechtlichen Belange der Aufgabenerfüllung durch das kantonale Arbeitsamt im Sinne des Bundesgesetzes
+(Arbeitsamt).
+Art. 2 *
+
+Arbeitsamt
+
+1
+
 Die Aufsicht über die öffentliche und private Arbeitsvermittlung sowie über
 den Personalverleih obliegt dem Arbeitsamt.
 2
 Es koordiniert die Arbeitsvermittlung mit den regionalen Arbeitsvermittlungszentren und erlässt die entsprechenden Weisungen.
-3 Es untersteht der Aufsicht der Direktion des Innern.
-Art. 3 **
-......
+3
+…… *
+Art. 3 *
+
+……
+
 Art. 4 *
+
 Verwaltungskosten
+
+1
+
 Die nicht subventionsberechtigten Verwaltungskosten des Arbeitsamtes
 trägt der Kanton.
 
-B. Oeffentliche Arbeitsvermittlung
+2. Öffentliche Arbeitsvermittlung
 Art. 5
+
 Umfang der Vermittlungstätigkeit
+
 1
+
 Die öffentliche Arbeitsvermittlung erstreckt sich auf alle Erwerbszweige
 und steht allen Arbeitgebern und Arbeitnehmern unentgeltlich zur Verfügung.
 2
 Vorbehalten bleiben die Bestimmungen der Verordnung des Bundesrates
 vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer.
-Art. 6 *
-Meldung offener Stellen
-1
-Die Arbeitgeber werden angehalten, offene Stellen dem Arbeitsamt oder
-den Arbeitsvermittlungszentren zu melden.
-** Art. 3 aufgehoben LG 2. Mai 2004 per 1. Januar 2005
 
-1. 7. 2004 – 29
+SBE VI/1 38
 
 1
 
 VIII D/6/1
+Art. 6
 
-Arbeitsvermittlung und Personalverleih – EG zum BG
+Meldung offener Stellen
 
-2 Der Regierungsrat kann bei ausserordentlich grosser Arbeitslosigkeit die
+1
 
+Die Arbeitgeber werden angehalten, offene Stellen dem Arbeitsamt oder
+den Arbeitsvermittlungszentren zu melden. *
+2
+Der Regierungsrat kann bei ausserordentlich grosser Arbeitslosigkeit die
 Pflicht zur Meldung offener Stellen bei der öffentlichen Arbeitsvermittlung
 einführen.
 Art. 7 *
+
 Meldung von Entlassungen und Betriebsschliessungen
-Sind bei Entlassungen oder Betriebsschliessungen mindestens sechs
-Arbeitnehmer betroffen, muss der Arbeitgeber das Arbeitsamt möglichst
-frühzeitig, spätestens aber zum Zeitpunkt, in dem er die Kündigungen ausspricht, in Kenntnis setzen.
 
-C. Private Arbeitsvermittlung
-Art. 8 *
+1
+
+Sind bei Entlassungen oder Betriebsschliessungen mindestens sechs Arbeitnehmer betroffen, muss der Arbeitgeber das Arbeitsamt möglichst frühzeitig, spätestens aber zum Zeitpunkt, in dem er die Kündigungen ausspricht, in Kenntnis setzen.
+
+3. Private Arbeitsvermittlung
+Art. 8
+
 Bewilligung
-1 Private Arbeitsvermittlungsstellen bedürfen einer Bewilligung des Arbeits-
 
-amtes.
-2 Die Bewilligung wird unbefristet erteilt und berechtigt zur Vermittlung in
-der ganzen Schweiz.
-3 Zusätzlich wird eine Urkunde ausgestellt, welche die Angaben gemäss
-Artikel 13 Absatz 2 der Verordnung des Bundesrates vom 16. Januar 1991
+1
+
+Private Arbeitsvermittlungsstellen bedürfen einer Bewilligung des Arbeitsamtes. *
+2
+Die Bewilligung wird unbefristet erteilt und berechtigt zur Vermittlung in der
+ganzen Schweiz.
+3
+Zusätzlich wird eine Urkunde ausgestellt, welche die Angaben gemäss Artikel 13 Absatz 2 der Verordnung des Bundesrates vom 16. Januar 1991
 über die Arbeitsvermittlung und den Personalverleih (AVV) enthält.
 Art. 9
+
 Vermittlung von Ausländern
-Bei der Vermittlung von Ausländern haben die Arbeitsvermittlungsstellen die
-Vorschriften über die Beschäftigung von ausländischen Arbeitskräften zu
+
+1
+
+Bei der Vermittlung von Ausländern haben die Arbeitsvermittlungsstellen
+die Vorschriften über die Beschäftigung von ausländischen Arbeitskräften zu
 beachten und die Ausländer über die betreffenden Bestimmungen zu unterrichten.
 Art. 10 *
+1
+
 Aufsicht
+
 Das Arbeitsamt beaufsichtigt die privaten Arbeitsvermittlungsstellen.
 
-D. Personalverleih
-Art. 11*
-Bewilligung
-1 Arbeitgeber (Verleiher), die Dritten (Einsatzbetrieben) gewerbsmässig
-Arbeitnehmer überlassen, bedürfen einer Bewilligung des Arbeitsamtes.
+4. Personalverleih
+Art. 11
+1
 
+Bewilligung
+
+Arbeitgeber (Verleiher), die Dritten (Einsatzbetrieben) gewerbsmässig Arbeitnehmer überlassen, bedürfen einer Bewilligung des Arbeitsamtes. *
+2
+Die Bewilligung wird unbefristet erteilt und berechtigt zum Personalverleih
+in der ganzen Schweiz.
 2
 
-Arbeitsvermittlung und Personalverleih – EG zum BG
-
 VIII D/6/1
+3
 
-2 Die Bewilligung wird unbefristet erteilt und berechtigt zum Personalverleih
-
-in der ganzen Schweiz.
-3 Zusätzlich wird eine Urkunde ausgestellt, welche die Angaben gemäss
-Artikel 42 Absatz 2 AVV enthält.
+Zusätzlich wird eine Urkunde ausgestellt, welche die Angaben gemäss Artikel 42 Absatz 2 AVV enthält.
 Art. 12 *
+1
+
 Aufsicht
+
 Das Arbeitsamt beaufsichtigt den privaten Personalverleih.
-Art. 13
+
+Art. 13 *
+
 Ausländische Arbeitnehmer
+
+1
+
 Der Personalverleih von Arbeitnehmern aus dem Ausland in die Schweiz ist
-nicht gestattet (Art. 12 Abs. 2 Bundesgesetz vom 6. Oktober 1989 über die
-Arbeitsvermittlung und den Personalverleih; AVG).
-Art. 14 *
+nicht gestattet (Art. 12 Abs. 2 AVG).
+Art. 14
+
 Kaution
+
 1
 
 Die Kaution für die Bewilligung zum Personalverleih ist bei der Staatskasse
 zu hinterlegen.
-2 Die Staatskasse darf die Kaution nur mit Zustimmung des Arbeitsamtes
-herausgeben.
-3 Die Zustimmung für die Herausgabe der Kaution wird vom Arbeitsamt
-erteilt, sofern keine Einsprachen erhoben werden und die Voraussetzungen
-nach Artikel 38 AVV erfüllt sind.
-Art. 15
+2
+Die Staatskasse darf die Kaution nur mit Zustimmung des Arbeitsamtes
+herausgeben. *
+3
+Die Zustimmung für die Herausgabe der Kaution wird vom Arbeitsamt erteilt, sofern keine Einsprachen erhoben werden und die Voraussetzungen
+nach Artikel 38 AVV erfüllt sind. *
+Art. 15 *
+
 Gebühren
+
+1
+
 Die Erhebung der Bewilligungsgebühren zu Lasten der Verleihbetriebe und
 der privaten Arbeitsvermittler richtet sich nach der Gebührenverordnung des
-Bundesrates vom 10. Januar 1991 zum Arbeitsvermittlungsgesetz und dem
+Bundesrates vom 16. Januar 1991 zum Arbeitsvermittlungsgesetz und dem
 kantonalen Gebührentarif vom 23. Dezember 1991 zum Arbeitsvermittlungsgesetz1).
 
-E. Rechtsschutz
+5. Rechtsschutz
 Art. 16 *
 1
 
 Gegen Entscheide des Arbeitsamtes kann innerhalb von 30 Tagen beim
 verfügenden Amt Einsprache erhoben werden.
+2
+Gegen Einspracheentscheide des Arbeitsamtes kann innert 30 Tagen beim
+Verwaltungsgericht Beschwerde geführt werden.
+3
+Soweit das Bundesrecht nichts anderes bestimmt, gelten im Übrigen die
+Bestimmungen des Verwaltungsrechtspflegegesetzes 2).
+
 1)
+2)
 
 GS VIII D/6/2/1
-
-1. 7. 2004 – 29
+GS III G/1
 
 3
 
 VIII D/6/1
-
-Arbeitsvermittlung und Personalverleih – EG zum BG
-
-2 Gegen Einspracheentscheide des Arbeitsamtes kann innert 30 Tagen beim
-
-Verwaltungsgericht Beschwerde geführt werden.
-3 Soweit das Bundesrecht nichts anderes bestimmt, gelten im Uebrigen die
-Bestimmungen des Verwaltungsrechtspflegegesetzes1).
-
-F. Strafbestimmung
+6. Strafbestimmung
 Art. 17
 1
 
@@ -168,23 +208,369 @@ Widerhandlungen gegen die Bestimmungen des Bundesgesetzes werden
 nach Artikel 39 AVG geahndet.
 2
 
-G. Inkrafttreten; Aufhebung bisherigen Rechts
+7. Inkrafttreten; Aufhebung bisherigen Rechts
 Art. 18
 1
 
 Der Regierungsrat bestimmt das Inkrafttreten.
-
-2 Mit Inkrafttreten dieses Gesetzes wird das Einführungsgesetz vom 3. Mai
-
+Mit Inkrafttreten dieses Gesetzes wird das Einführungsgesetz vom 3. Mai
 1953 zu den Bundesgesetzen vom 22. Juni 1951 über die Arbeitslosenversicherung und die Arbeitsvermittlung sowie die entsprechende Vollziehungsverordnung vom 17. Februar 1954 aufgehoben.
-Datum des Inkrafttretens: 1. Januar 19962)
-Aenderung des Einführungsgesetzes:
-LG 2. Mai 2004
-(SBE 9. Bd. Heft 2 S. 94)
-Art. 2, 3 (+), 4, 6 Abs. 1, 7, 8 Abs. 1, 10, 11 Abs. 1, 12, 14 Abs. 2 und 3,
-16 in Kraft ab 1. Januar 2005
+2
 
-1) GS III G/1
-2) B des RR vom 25. September 1995
+Datum des Inkrafttretens: 1. Januar 19961)
+
+1)
 
 4
+
+B des RR vom 25. September 1995
+
+VIII D/6/1
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+02.05.2004
+
+01.01.2005
+
+Art. 2
+
+totalrevidiert
+
+SBE IX/2 94
+
+02.05.2004
+
+01.01.2005
+
+Art. 3
+
+aufgehoben
+
+SBE IX/2 94
+
+02.05.2004
+
+01.01.2005
+
+Art. 4
+
+totalrevidiert
+
+SBE IX/2 94
+
+02.05.2004
+
+01.01.2005
+
+Art. 6 Abs. 1
+
+geändert
+
+SBE IX/2 94
+
+02.05.2004
+
+01.01.2005
+
+Art. 7
+
+totalrevidiert
+
+SBE IX/2 94
+
+02.05.2004
+
+01.01.2005
+
+Art. 8 Abs. 1
+
+geändert
+
+SBE IX/2 94
+
+02.05.2004
+
+01.01.2005
+
+Art. 10
+
+totalrevidiert
+
+SBE IX/2 94
+
+02.05.2004
+
+01.01.2005
+
+Art. 11 Abs. 1
+
+geändert
+
+SBE IX/2 94
+
+02.05.2004
+
+01.01.2005
+
+Art. 12
+
+totalrevidiert
+
+SBE IX/2 94
+
+02.05.2004
+
+01.01.2005
+
+Art. 14 Abs. 2
+
+geändert
+
+SBE IX/2 94
+
+02.05.2004
+
+01.01.2005
+
+Art. 14 Abs. 3
+
+geändert
+
+SBE IX/2 94
+
+02.05.2004
+
+01.01.2005
+
+Art. 16
+
+totalrevidiert
+
+SBE IX/2 94
+
+07.05.2006
+
+07.05.2006
+
+Art. 1
+
+totalrevidiert
+
+SBE X/1 77
+
+07.05.2006
+
+07.05.2006
+
+Art. 2 Abs. 3
+
+aufgehoben
+
+SBE X/1 77
+
+07.05.2006
+
+07.05.2006
+
+Art. 13
+
+totalrevidiert
+
+SBE X/1 77
+
+07.05.2006
+
+07.05.2006
+
+Art. 15
+
+totalrevidiert
+
+SBE X/1 77
+
+5
+
+VIII D/6/1
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 1
+
+07.05.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE X/1 77
+
+Art. 2
+
+02.05.2004
+
+01.01.2005
+
+totalrevidiert
+
+SBE IX/2 94
+
+Art. 2 Abs. 3
+
+07.05.2006
+
+07.05.2006
+
+aufgehoben
+
+SBE X/1 77
+
+Art. 3
+
+02.05.2004
+
+01.01.2005
+
+aufgehoben
+
+SBE IX/2 94
+
+Art. 4
+
+02.05.2004
+
+01.01.2005
+
+totalrevidiert
+
+SBE IX/2 94
+
+Art. 6 Abs. 1
+
+02.05.2004
+
+01.01.2005
+
+geändert
+
+SBE IX/2 94
+
+Art. 7
+
+02.05.2004
+
+01.01.2005
+
+totalrevidiert
+
+SBE IX/2 94
+
+Art. 8 Abs. 1
+
+02.05.2004
+
+01.01.2005
+
+geändert
+
+SBE IX/2 94
+
+Art. 10
+
+02.05.2004
+
+01.01.2005
+
+totalrevidiert
+
+SBE IX/2 94
+
+Art. 11 Abs. 1
+
+02.05.2004
+
+01.01.2005
+
+geändert
+
+SBE IX/2 94
+
+Art. 12
+
+02.05.2004
+
+01.01.2005
+
+totalrevidiert
+
+SBE IX/2 94
+
+Art. 13
+
+07.05.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE X/1 77
+
+Art. 14 Abs. 2
+
+02.05.2004
+
+01.01.2005
+
+geändert
+
+SBE IX/2 94
+
+Art. 14 Abs. 3
+
+02.05.2004
+
+01.01.2005
+
+geändert
+
+SBE IX/2 94
+
+Art. 15
+
+07.05.2006
+
+07.05.2006
+
+totalrevidiert
+
+SBE X/1 77
+
+Art. 16
+
+02.05.2004
+
+01.01.2005
+
+totalrevidiert
+
+SBE IX/2 94
+
+6
