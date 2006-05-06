@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/4"
 title: "Verordnung über die Beurteilung, die Promotion und den Uebertritt der Lernenden an der Volksschule"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/33442/de"
+version: "2006-05-07"
+source: "https://www.lexfind.ch/tolv/33443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6816"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Glarus
 IV B/31/4
 
 Verordnung über die Beurteilung, die Promotion und
-den Uebertritt der Lernenden an der Volksschule
+den Übertritt der Lernenden an der Volksschule
 (Promotionsverordnung)
 (Vom 13. Mai 2003)
 
@@ -47,7 +47,7 @@ Information der Erziehungsberechtigten
 1 Die Lernenden und die Erziehungsberechtigten werden im ersten Quartal
 
 durch die Klassenlehrperson über die Beurteilung, das Promotions- und das
-Uebertrittsverfahren informiert.
+Übertrittsverfahren informiert.
 2
 Die Klassenlehrperson lädt die Erziehungsberechtigten von Lernenden der
 Primarstufe mindestens einmal jährlich sowie diejenigen von Lernenden der
@@ -239,13 +239,13 @@ bereits die Einschulung unter Vorbehalten erfolgte.
 Art. 15
 Sonderfälle der Promotion
 1
+
 In besonderen Fällen kann die Schulbehörde auf Antrag der Klassenlehrperson wegen Fremdsprachigkeit, wegen Fördermassnahmen oder bei
 pädagogisch-therapeutischen Massnahmen folgende, in der Regel nicht
 länger als auf drei Jahre befristete Anordnungen treffen: Lernzielbefreiung,
 Fachdispensation, Notendispensation sowie Verlängerung der provisorischen Aufnahme in einen Schultyp der Sekundarstufe I (Art. 20). In schwierigen Fällen ist der Schulpsychologische Dienst beizuziehen.
 2 Lernende, welche durch Deutschunterricht für Fremdsprachige, durch den
 Besuch der Intensiv- bzw. der Integrationsklasse, durch Fördermassnahmen
-
 1)
 
 GS IV B/31/1
@@ -280,7 +280,7 @@ den Promotionsantrag.
 mitgeteilt werden.
 
 Art. 17
-Rückversetzung bei definitiver Promotion und Ueberspringen von Klassen
+Rückversetzung bei definitiver Promotion und Überspringen von Klassen
 1
 
 Die Rückversetzung trotz definitiver Promotion wird gestattet, sofern gesundheitliche oder entwicklungsbedingte Gründe dafür sprechen. Ueber
@@ -291,7 +291,7 @@ beigezogen werden.
 Promotion wird nur ausnahmsweise gestattet, wenn diese Massnahme aus
 Gründen gemäss Absatz 1 im Einzelfall geeigneter ist, als die Zuweisung in
 einen Schultyp der Sekundarstufe I.
-3 Das Ueberspringen einer Klasse richtet sich nach der Verordnung über die
+3 Das Überspringen einer Klasse richtet sich nach der Verordnung über die
 Förderangebote1).
 
 1) GS IV B/12/2
@@ -302,18 +302,18 @@ Promotionsverordnung
 
 IV B/31/4
 
-IV. Uebertritt an die Sekundarstufe I
+IV. Übertritt an die Sekundarstufe I
 Art. 18
 Orientierung der Erziehungsberechtigten; Zuweisung
 1
-Im Laufe des ersten Semesters der sechsten Klasse orientiert die Klassenlehrperson die Erziehungsberechtigten über das Uebertrittsverfahren. Mit
+Im Laufe des ersten Semesters der sechsten Klasse orientiert die Klassenlehrperson die Erziehungsberechtigten über das Übertrittsverfahren. Mit
 dem Zeugnis des ersten Semesters informiert sie die Erziehungsberechtigten darüber, welcher Schultyp der Sekundarstufe I für ihr Kind grundsätzlich
 geeignet ist.
 2 Gegen Ende des dritten Schulquartals teilt die Klassenlehrperson der
 Schulbehörde mit, welchem Schultyp die Lernenden zugewiesen werden
 können. Die Schulbehörde prüft die Zuweisungsvorschläge und kann die
 Klassenlehrperson dazu beiziehen. Die Schulbehörde teilt den Erziehungsberechtigten ihren Entscheid schriftlich mit.
-3 Der Uebertritt in die Sekundarstufe I ist grundsätzlich prüfungsfrei. Vorbehalten bleiben die Bestimmungen gemäss Aufnahmereglement der
+3 Der Übertritt in die Sekundarstufe I ist grundsätzlich prüfungsfrei. Vorbehalten bleiben die Bestimmungen gemäss Aufnahmereglement der
 Kantonsschule1).
 
 Art. 19
@@ -324,8 +324,8 @@ Gehen die Erziehungsberechtigten mit dem Zuweisungsentscheid nicht
 einig, so können sie ihr Kind innert zehn Tagen schriftlich bei der Schulbehörde für den gewünschten Schultyp anmelden.
 2 Lernende, die aufgrund einer solchen Anmeldung in einen anspruchsvolleren Schultyp eintreten möchten, haben sich der Einspracheprüfung zu
 unterziehen. Diese Prüfung wird zentral vorbereitet und grundsätzlich
-dezentral durchgeführt; die zuständigen Behörden können zentrale Prüfungen vereinbaren; solche können auch von der Bildungsdirektion angeordnet
-werden.
+dezentral durchgeführt; die zuständigen Behörden können zentrale Prüfungen vereinbaren; solche können auch vom Departement für Bildung und
+Kultur angeordnet werden.
 3
 Der Aufnahmeentscheid erfolgt durch die Behörde der aufnehmenden
 Schule.
@@ -335,11 +335,9 @@ Die Aufnahme in einen Schultyp der Sekundarstufe I für das erste Semester
 ist grundsätzlich provisorisch. Vorbehalten bleiben die Bestimmungen
 gemäss Aufnahmereglement der Kantonsschule.
 
-1)
+1) GS IV B/4/4
 
-GS IV B/4/4
-
-1. 7. 2003 – 28
+7. 5. 2006 – 30/31
 
 7
 
@@ -350,14 +348,13 @@ Promotionsverordnung
 Art. 21
 Durchlässigkeit innerhalb der Sekundarstufe I
 1 Auf Antrag der Klassenlehrperson können Lernende der Ober- oder der
-
 Realschule in einen anspruchsvolleren Schultyp versetzt werden. In der
 Regel wird das Schuljahr im anspruchsvolleren Schultyp wiederholt. Dies
 gilt sinngemäss für Lernende der Kleinklasse der Sekundarstufe I.
 2 In besonderen Fällen kann die Klassenlehrperson jederzeit eine Versetzung
 in einen anspruchsvolleren Schultyp beantragen.
 3 Wer in der Real- oder Sekundarschule nicht promoviert ist, wird grundsätzlich im selben Schultyp rückversetzt. Die Klassenlehrperson kann die Versetzung in den weniger anspruchsvollen Schultyp beantragen.
-4 Ueber die Anträge gemäss den voranstehenden Absätzen entscheidet die
+4 Über die Anträge gemäss den voranstehenden Absätzen entscheidet die
 Schulbehörde.
 5 Wünschen die Erziehungsberechtigten ohne entsprechenden Antrag der
 Klassenlehrperson (Abs. 1) einen Wechsel am Ende eines Schuljahres der
@@ -374,6 +371,10 @@ Inkrafttreten; Aufhebung bisherigen Rechts
 1 Diese Verordnung tritt auf den 1. August 2003 in Kraft.
 2
 
-8
-
 Sie ersetzt die Promotionsordnung für die Volksschule vom 18. Juni 1990.
+
+Änderung der Verordnung:
+Anpassung gemäss Art. 34 Abs. 2 Regierungs- und Verwaltungsorganisationsgesetz
+(GS II A/3/2): Art. 19 Abs. 2 in Kraft ab LG 2006
+
+8
