@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Übereinkommen vom 28. Januar 1981 zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten"
 lang: "de"
-version: "2004-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20040713/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20040713-de-pdf-a.pdf"
+version: "2006-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20060508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20060508-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Juni 19972
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Oktober 1997
 Für die Schweiz in Kraft getreten am 1. Februar 1998
 
-(Stand am 14. September 2004)
+(Stand am 6. Juni 2006)
 
 Präambel
 Die Mitgliederstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
@@ -585,75 +585,194 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Datenschutz
 
-Geltungsbereich des Übereinkommens am 13. Juli 2004
+Geltungsbereich am 8. Mai 20063
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
+Albanien*
 Belgien*
+Bosnien und Herzegowina
 Bulgarien
-Dänemark*
+Dänemark* a
 Deutschland*
 Estland*
 Finnland*
 Frankreich*
+Georgien
 Griechenland
 Irland*
 Island*
 Italien*
+Kroatien*
 Lettland*
 Liechtenstein*
-Litauen
+Litauen*
 Luxemburg*
 Malta*
-Niederlande*
+Mazedonien*
+Niederlande* b
 Norwegen*
 Österreich*
 Polen
-Portugal
+Portugal*
 Rumänien*
-Schweden
+Schweden*
 Schweiz*
+Serbien und Montenegro*
 Slowakei*
 Slowenien*
 Spanien*
 Tschechische Republik*
 Ungarn*
+
+14. Februar
+2005
+28. Mai
+1993
+31. März
+2006
+18. September 2002
+23. Oktober
+1989
+19. Juni
+1985
+14. November 2001
+2. Dezember 1991
+24. März
+1983
+14. Dezember 2005
+11. August
+1995
+25. April
+1990
+25. März
+1991
+29. März
+1997
+21. Juni
+2005
+30. Mai
+2001
+11. Mai
+2004
+1. Juni
+2001
+10. Februar
+1988
+28. Februar
+2003
+24. März
+2006
+24. August
+1993
+20. Februar
+1984
+30. März
+1988
+23. Mai
+2002
+2. September 1993
+27. Februar
+2002
+29. September 1982
+2. Oktober
+1997
+6. September 2005
+13. September 2000
+27. Mai
+1994
+31. Januar
+1984
+9. Juli
+2001
+8. Oktober
+1997
+
+1. Juni
+2005
+1. September 1993
+1. Juli
+2006
+1. Januar
+2003
+1. Februar
+1990
+1. Oktober
+1985
+1. März
+2002
+1. April
+1992
+1. Oktober
+1985
+1. April
+2006
+1. Dezember 1995
+1. August
+1990
+1. Juli
+1991
+1. Juli
+1997
+1. Oktober
+2005
+1. September 2001
+1. September 2004
+1. Oktober
+2001
+1. Juni
+1988
+1. Juni
+2003
+1. Juli
+2006
+1. Dezember 1993
+1. Oktober
+1985
+1. Juli
+1988
+1. September 2002
+1. Januar
+1994
+1. Juni
+2002
+1. Oktober
+1985
+1. Februar
+1998
+1. Januar
+2006
+1. Januar
+2001
+1. September 1994
+1. Oktober
+1985
+1. November 2001
+1. Februar
+1998
+
+3
+
+12
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
+Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
+
+Vertragsstaaten
+
+Ratifikation
+
 Vereinigtes Königreich*
 Guernsey
 Insel Man*
 Jersey
 Zypern*
 
-28. Mai
-18. September
-23. Oktober
-19. Juni
-14. November
-2. Dezember
-24. März
-11. August
-25. April
-25. März
-29. März
-30. Mai
-11. Mai
-1. Juni
-10. Februar
-28. Februar
-24. August
-20. Februar
-30. März
-23. Mai
-2. September
-27. Februar
-29. September
-2. Oktober
-13. September
-27. Mai
-31. Januar
-9. Juli
-8. Oktober
 26. August
 26. August
 21. Januar
@@ -662,129 +781,38 @@ Zypern*
 
 *
 
-12
-
-In-Kraft-Treten
-
-1993
-2002
-1989
-1985
-2001
-1991
-1983
-1995
-1990
-1991
-1997
-2001
-2004
-2001
-1988
-2003
-1993
-1984
-1988
-2002
-1993
-2002
-1982
-1997
-2000
-1994
-1984
-2001
-1997
-1987
-1987
-1993
-1987
-2002
-
-1. September
-1. Januar
-1. Februar
-1. Oktober
-1. März
-1. April
-1. Oktober
-1. Dezember
-1. August
-1. Juli
-1. Juli
-1. September
-1. September
-1. Oktober
-1. Juni
-1. Juni
-1. Dezember
-1. Oktober
-1. Juli
-1. September
-1. Januar
-1. Juni
-1. Oktober
-1. Februar
-1. Januar
-1. September
-1. Oktober
-1. November
-1. Februar
-1. Dezember
-1. Dezember
-1. Mai
-1. Dezember
-1. Juni
-
-1993
-2003
-1990
-1985
-2002
-1992
-1985
-1995
-1990
-1991
-1997
-2001
-2004
-2001
-1988
-2003
-1993
-1985
-1988
-2002
-1994
-2002
-1985
-1998
-2001
-1994
-1985
-2001
-1998
-1987
-1987
-1993
-1987
-2002
-
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
+a
+b
 
 0.235.1
 
-Erklärungen
-Schweiz3
+Inkrafttreten
 
-3
+1987
+1987
+1993
+1987
+2002
+
+1. Dezember 1987
+1. Dezember 1987
+1. Mai
+1993
+1. Dezember 1987
+1. Juni
+2002
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+des Europarates : http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereink. findet keine Anwendung auf die Färöer und Grönland.
+Für das Königreich in Europa.
+
+Erklärungen
+Schweiz4
+
+4
 
 A.
 
@@ -799,7 +827,7 @@ kantonalen Parlamenten im Rahmen ihrer Beratungen angelegt
 und benutzt werden,
 b. Datensammlungen des Internationalen Komitees vom Roten
 Kreuz,
-c. Sammlungen von Personendaten, die eine natürliche Person ausschliesslich zum persönlichen Gebrauch bearbeitet und deren Daten sie nicht an Aussenstehende bekanntgibt.
+c. Sammlungen von Personendaten, die eine natürliche Person ausschliesslich zum persönlichen Gebrauch bearbeitet und deren Daten sie nicht an Aussenstehende bekannt gibt.
 
 B.
 

@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Convenzione del 28 gennaio 1981 per la protezione delle persone in relazione all'elaborazione automatica dei dati a carattere personale"
 lang: "it"
-version: "2004-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20040713/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20040713-it-pdf-a.pdf"
+version: "2006-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20060508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20060508-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 5 giugno 19972
 Strumenti di ratifica depositati dalla Svizzera il 2 ottobre 1997
 Entrata in vigore per la Svizzera il 1° febbraio 1998
 
-(Stato 14 settembre 2004)
+(Stato 6 giugno 2006)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -224,7 +224,7 @@ b.
 ottenere a ragionevoli intervalli e senza eccessivo ritardo o spesa la conferma
 dell’esistenza o meno, nella collezione automatizzata, di dati a carattere
 personale che la riguardano e la comunicazione di tali dati in forma
-intellegibile;
+intelligibile;
 
 c.
 
@@ -511,8 +511,7 @@ automatica dei datia carattere personale
 3. Inoltre, ogni emendamento proposto da una Parte o dal Comitato dei Ministri viene
 comunicato al Comitato consultivo che presenta al Comitato dei Ministri il suo parere
 sull’emendamento proposto.
-4. II Comitato dei Ministri esamina l’emendamento proposto ed ogni parere
-presentato dal Comitato consultivo e può approvare l’emendamento.
+4. II Comitato dei Ministri esamina l’emendamento proposto ed ogni parere presentato dal Comitato consultivo e può approvare l’emendamento.
 5. II testo di ogni emendamento approvato dal Comitato dei Ministri in conformità al
 comma 4 del presente articolo è trasmesso alle Parti per l’accettazione.
 6. Ogni emendamento approvato in conformità al comma 4 del presente articolo
@@ -531,10 +530,10 @@ di ratifica, d’accettazione o di approvazione saranno depositati presso il Seg
 Generale del Consiglio d’Europa.
 2. La presente Convenzione entrerà in vigore il primo giorno del mese successivo alla
 scadenza di un periodo di tre mesi dopo la data in cui cinque Stati membri del
-Consiglio d’Europa avranno espresso il loro consenso ad essere vincolati dalla
-Convenzione in conformità alle disposizioni del comma precedente.
+Consiglio d’Europa avranno espresso il loro consenso ad essere vincolati dalla Convenzione in conformità alle disposizioni del comma precedente.
 3. Per ogni Stato membro che esprimerà successivamente il suo consenso ad essere
-vincolato dalla Convenzione, questa entrerà in vigore il primo giorno del mese successivo alla scadenza di un periodo di tre mesi dopo la data del deposito dello strumento di ratifica, di accettazione o di approvazione.
+vincolato dalla Convenzione, questa entrerà in vigore il primo giorno del mese
+successivo alla scadenza di un periodo di tre mesi dopo la data del deposito dello strumento di ratifica, di accettazione o di approvazione.
 Art. 23
 
 Adesione di Stati non membri
@@ -586,6 +585,9 @@ Notificazioni
 
 II Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del
 Consiglio e ad ogni Stato che abbia aderito alla presente Convenzione:
+
+10
+
 a.
 
 ogni firma;
@@ -604,14 +606,12 @@ d.
 
 ogni altro atto, notificazione o comunicazione relativo alla presente Convenzione.
 
-In fede di che, i sottoscritti, allo scopo debitamente autorizzati, hanno firmato la presente Convenzione.
-10
-
 Protezione delle persone in relazione all’elaborazione
 automatica dei datia carattere personale
 
 0.235.1
 
+In fede di che, i sottoscritti, allo scopo debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto a Strasburgo, il 28 gennaio 1981, in francese ed in inglese, i due testi facendo
 ugualmente fede, in un solo esemplare che sarà depositato negli archivi del Consiglio
 d’Europa. Il Segretario Generale del Consiglio d’Europa ne trasmetterà una copia
@@ -625,19 +625,23 @@ Stato invitato ad aderire alla presente Convenzione.
 
 Protezione dei dati
 
-Campo d'applicazione della convenzione il 13 luglio 2004
+Campo d'applicazione l'8 maggio 20063
 Stati partecipanti
 
 Ratifica
 
+Albania*
 Austria*
 Belgio*
+Bosnia e Erzegovina
 Bulgaria
 Cipro*
-Danimarca*
+Croazia*
+Danimarca* a
 Estonia*
 Finlandia*
 Francia*
+Georgia
 Germania*
 Grecia
 Irlanda*
@@ -645,34 +649,38 @@ Islanda*
 Italia*
 Lettonia*
 Liechtenstein*
-Lituania
+Lituania*
 Lussemburgo*
+Macedonia*
 Malta*
 Norvegia*
-Paesi Bassi*
+Paesi Bassi* b
 Polonia
-Portogallo
+Portogallo*
 Regno Unito*
 Guernesey
 Isola di Man*
 Jersey
 Repubblica Ceca*
 Romania*
+Serbia e Montenegro*
 Slovacchia*
 Slovenia*
 Spagna*
-Svezia
-Svizzera*
-Ungheria*
+Svezia*
 
+14 febbraio
 30 marzo
 28 maggio
+31 marzo
 18 settembre
 21 febbraio
+21 giugno
 23 ottobre
 14 novembre
 2 dicembre
 24 marzo
+14 dicembre
 19 giugno
 11 agosto
 25 aprile
@@ -682,6 +690,7 @@ Ungheria*
 11 maggio
 1° giugno
 10 febbraio
+24 marzo
 28 febbraio
 20 febbraio
 24 agosto
@@ -693,27 +702,30 @@ Ungheria*
 26 agosto
 9 luglio
 27 febbraio
+6 settembre
 13 settembre
 27 maggio
 31 gennaio
 29 settembre
-2 ottobre
-8 ottobre
 
-*
+3
 
 12
 
 Entrata in vigore
 
+2005
 1988
 1993
+2006
 2002
 2002
+2005
 1989
 2001
 1991
 1983
+2005
 1985
 1995
 1990
@@ -723,6 +735,7 @@ Entrata in vigore
 2004
 2001
 1988
+2006
 2003
 1984
 1993
@@ -734,96 +747,117 @@ Entrata in vigore
 1987
 2001
 2002
+2005
 2000
 1994
 1984
 1982
-1997
-1997
 
-1° luglio
-1° settembre
-1° gennaio
 1° giugno
-1° febbraio
+2005
+1° luglio
+1988
+1° settembre 1993
+1° luglio
+2006
+1° gennaio 2003
+1° giugno
+2002
+1° ottobre
+2005
+1° febbraio 1990
 1° marzo
+2002
 1° aprile
-1° ottobre
-1° ottobre
-1° dicembre
-1° agosto
-1° luglio
-1° luglio
-1° settembre
-1° settembre
-1° ottobre
-1° giugno
-1° giugno
-1° ottobre
-1° dicembre
-1° settembre
-1° gennaio
-1° dicembre
-1° dicembre
-1° maggio
-1° dicembre
-1° novembre
-1° giugno
-1° gennaio
-1° settembre
-1° ottobre
-1° ottobre
-1° febbraio
-1° febbraio
-
-1988
-1993
-2003
-2002
-1990
-2002
 1992
+1° ottobre
 1985
+1° aprile
+2006
+1° ottobre
 1985
-1995
+1° dicembre 1995
+1° agosto
 1990
+1° luglio
 1991
+1° luglio
 1997
+1° settembre 2001
+1° settembre 2004
+1° ottobre
 2001
-2004
-2001
+1° giugno
 1988
+1° luglio
+2006
+1° giugno
 2003
+1° ottobre
 1985
+1° dicembre 1993
+1° settembre 2002
+1° gennaio 1994
+1° dicembre 1987
+1° dicembre 1987
+1° maggio
 1993
+1° dicembre 1987
+1° novembre 2001
+1° giugno
 2002
-1994
-1987
-1987
-1993
-1987
-2001
-2002
-2001
-1994
+1° gennaio 2006
+1° gennaio 2001
+1° settembre 1994
+1° ottobre
 1985
+1° ottobre
 1985
-1998
-1998
 
-Riserve e dichiarazioni, vedi qui appresso.
-Le riserve e dichiarazioni, ad eccezione delle dichiarazioni della Svizzera, non sono
-pubblicate nella RU. I testi francesi e inglesi si possono consultare sul Sito Internet del
-Consiglio d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
+0.235.1
 
 Protezione delle persone in relazione all’elaborazione
 automatica dei datia carattere personale
 
-0.235.1
+Stati partecipanti
+
+Ratifica
+
+Svizzera*
+Ungheria*
+
+2 ottobre
+8 ottobre
+
+*
+
+a
+b
+
+Entrata in vigore
+
+1997
+1997
+
+1° febbraio
+1° febbraio
+
+1998
+1998
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazione, ad eccezione di quelle della Svizzera, non sono pubblicate nella
+RU. I testi francese e inglese si possono consultare sul sito Internet del Consiglio d’Europa:
+http://conventions.coe.int od ottenere presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+La Conv. non s'applica né alle isole Féroé, né alla Groenlandia.
+Per il Regno in Europa.
 
 Dichiarazioni
-Svizzera3
+Svizzera4
 A. La Svizzera, conformemente all’articolo 3 della convenzione, formula la dichiarazione qui appresso:
 1.
 
@@ -843,7 +877,7 @@ ad uso strettamente personale e che non sono comunicati a terzi.
 B. L’«Incaricato federale della protezione dei dati» è l’autorità competente per fornire
 assistenza per l’attuazione della convenzione.
 
-3
+4
 
 Art. 2 del DF del 5 giu. 1997 (RU 2002 2845).
 

@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Convention du 28 janvier 1981 pour la protection des personnes à l'égard du traitement automatisé des données à caractère personnel"
 lang: "fr"
-version: "2004-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20040713/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20040713-fr-pdf-a.pdf"
+version: "2006-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20060508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20060508-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 5 juin 19971
 Instrument de ratification déposé par la Suisse le 2 octobre 1997
 Entrée en vigueur pour la Suisse le 1er février 1998
 
-(Etat le 14 septembre 2004)
+(Etat le 6 juin 2006)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -91,14 +91,17 @@ Art. 3
 
 Champ d’application
 
-1. Les Parties s’engagent à appliquer la présente Convention aux fichiers et aux traitements automatisés de données à caractère personnel dans les secteurs public et privé.
+1. Les Parties s’engagent à appliquer la présente Convention aux fichiers et aux
+traitements automatisés de données à caractère personnel dans les secteurs public et
+privé.
 2. Tout Etat peut, lors de la signature ou du dépôt de son instrument de ratification,
 d’acceptation, d’approbation ou d’adhésion, ou à tout moment ultérieur, faire connaître par déclaration adressée au Secrétaire général du Conseil de l’Europe:
 a.
 
 qu’il n’appliquera pas la présente Convention à certaines catégories de
 fichiers automatisés de données à caractère personnel dont une liste sera
-déposée. Il ne devra toutefois pas inclure dans cette liste des catégories de fichiers automatisés assujetties selon son droit interne à des dispositions de
+déposée. Il ne devra toutefois pas inclure dans cette liste des catégories de
+fichiers automatisés assujetties selon son droit interne à des dispositions de
 protection des données. En conséquence, il devra amender cette liste par une
 nouvelle déclaration lorsque des catégories supplémentaires de fichiers
 automatisés de données à caractère personnel seront assujetties à son régime
@@ -114,8 +117,10 @@ c.
 qu’il appliquera la présente Convention également aux fichiers de données à
 caractère personnel ne faisant pas l’objet de traitements automatisés.
 
-3. Tout Etat qui a étendu le champ d’application de la présente Convention par l’une
-des déclarations visées aux al. 2.b ou c ci-dessus peut, dans ladite déclaration, indiquer que les extensions ne s’appliqueront qu’à certaines catégories de fichiers à caractère personnel dont la liste sera déposée.
+3. Tout Etat qui a étendu le champ d’application de la présente Convention par
+l’une des déclarations visées aux al. 2.b ou c ci-dessus peut, dans ladite déclaration,
+indiquer que les extensions ne s’appliqueront qu’à certaines catégories de fichiers à
+caractère personnel dont la liste sera déposée.
 
 2
 
@@ -404,7 +409,8 @@ l’assistance qu’elles prêtent aux personnes concernées résidant à l’é
 afférents aux experts et aux interprètes. Ces frais et droits seront à la charge de la
 Partie qui a désigné l’autorité qui a fait la demande d’assistance.
 2. La personne concernée ne peut être tenue de payer, en liaison avec les démarches
-entreprises pour son compte sur le territoire d’une autre Partie, des frais et droits autres que ceux exigibles des personnes résidant sur le territoire de cette Partie.
+entreprises pour son compte sur le territoire d’une autre Partie, des frais et droits
+autres que ceux exigibles des personnes résidant sur le territoire de cette Partie.
 3. Les autres modalités relatives à l’assistance concernant notamment les formes et
 procédures ainsi que les langues à utiliser seront établies directement entre les Parties concernées.
 
@@ -458,7 +464,8 @@ l’Europe. Il tient sa première réunion dans les douze mois qui suivent l’e
 vigueur de la présente Convention. Il se réunit par la suite au moins une fois tous les
 deux ans et, en tout cas, chaque fois qu’un tiers des représentants des Parties
 demande sa convocation.
-2. La majorité des représentants des Parties constitue le quorum nécessaire pour tenir une réunion du Comité consultatif.
+2. La majorité des représentants des Parties constitue le quorum nécessaire pour
+tenir une réunion du Comité consultatif.
 3. A l’issue de chacune de ses réunions, le Comité consultatif soumet au Comité des
 Ministres du Conseil de l’Europe un rapport sur ses travaux et sur le fonctionnement
 de la Convention.
@@ -562,8 +569,7 @@ Art. 27
 
 Notifications
 
-Le Secrétaire général du Conseil de l’Europe notifiera aux Etats membres du Conseil
-et à tout Etat ayant adhéré à la présente Convention:
+Le Secrétaire général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré à la présente Convention:
 a.
 
 toute signature;
@@ -597,21 +603,25 @@ tout Etat invité à adhérer à la présente Convention.
 
 Protection des données
 
-Champ d’application de la convention le 13 juillet 2004
+Champ d’application le 8 mai 20062
 Etats parties
 
 Ratification
 
+Albanie*
 Allemagne*
 Autriche*
 Belgique*
+Bosnie et Herzégovine
 Bulgarie
 Chypre*
-Danemark*
+Croatie*
+Danemark* a
 Espagne*
 Estonie*
 Finlande*
 France*
+Géorgie
 Grèce
 Hongrie*
 Irlande*
@@ -619,34 +629,37 @@ Islande*
 Italie*
 Lettonie*
 Liechtenstein*
-Lituanie
+Lituanie*
 Luxembourg*
+Macédoine*
 Malte*
 Norvège*
-Pays-Bas*
+Pays-Bas* b
 Pologne
-Portugal
+Portugal*
 République tchèque*
 Roumanie*
 Royaume-Uni*
 Guernesey
-Ile de Man
+Ile de Man*
 Jersey
+Serbie-et-Monténégro*
 Slovaquie*
-Slovénie*
-Suède
-Suisse*
 
+14 février
 19 juin
 30 mars
 28 mai
+31 mars
 18 septembre
 21 février
+21 juin
 23 octobre
 31 janvier
 14 novembre
 2 décembre
 24 mars
+14 décembre
 11 août
 8 octobre
 25 avril
@@ -656,6 +669,7 @@ Suisse*
 11 mai
 1er juin
 10 février
+24 mars
 28 février
 20 février
 24 août
@@ -667,27 +681,29 @@ Suisse*
 26 août
 21 janvier
 26 août
+6 septembre
 13 septembre
-27 mai
-29 septembre
-2 octobre
 
-*
+2
 
 12
 
 Entrée en vigueur
 
+2005
 1985
 1988
 1993
+2006
 2002
 2002
+2005
 1989
 1984
 2001
 1991
 1983
+2005
 1995
 1997
 1990
@@ -697,6 +713,7 @@ Entrée en vigueur
 2004
 2001
 1988
+2006
 2003
 1984
 1993
@@ -708,21 +725,23 @@ Entrée en vigueur
 1987
 1993
 1987
+2005
 2000
-1994
-1982
-1997
 
+1er juin
 1er octobre
 1er juillet
 1er septembre
+1er juillet
 1er janvier
 1er juin
+1er octobre
 1er février
 1er octobre
 1er mars
 1er avril
 1er octobre
+1er avril
 1er décembre
 1er février
 1er août
@@ -732,6 +751,7 @@ Entrée en vigueur
 1er septembre
 1er octobre
 1er juin
+1er juillet
 1er juin
 1er octobre
 1er décembre
@@ -744,20 +764,25 @@ Entrée en vigueur
 1er mai
 1er décembre
 1er janvier
-1er septembre
-1er octobre
-1er février
+1er janvier
 
+Une version du champ d’application mise à jour est publiée sur le site web
+du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
+2005
 1985
 1988
 1993
+2006
 2003
 2002
+2005
 1990
 1985
 2002
 1992
 1985
+2006
 1995
 1998
 1990
@@ -767,6 +792,7 @@ Entrée en vigueur
 2004
 2001
 1988
+2006
 2003
 1985
 1993
@@ -778,26 +804,55 @@ Entrée en vigueur
 1987
 1993
 1987
+2006
 2001
-1994
-1985
-1998
-
-Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l’exception des déclarations de la Suisse, ne sont pas
-publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse
-du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
 
 Protection des personnes à l'égard du traitement automatisé des données
 à caractère personnel
 
+Etats parties
+
+Ratification
+
+Slovénie*
+Suède*
+Suisse*
+
+27 mai
+29 septembre
+2 octobre
+
+*
+
+a
+b
+
 0.235.1
 
+Entrée en vigueur
+
+1994
+1982
+1997
+
+1er septembre
+1er octobre
+1er février
+
+1994
+1985
+1998
+
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+du Conseil de l’Europe : http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+La conv. ne s'applique pas aux îles Féroé et au Groenland.
+Pour le Royaume en Europe.
+
 Déclarations
-Suisse2
+Suisse3
 A. La Suisse, conformément à l’art. 3 de la convention, formule la déclaration
 suivante:
 1.
@@ -818,7 +873,7 @@ des tiers.
 B. Le «préposé fédéral à la protection des données» est l’autorité compétente pour
 accorder l’assistance pour la mise en œuvre de la convention.
 
-2
+3
 
 Art. 2 de l'AF du 5 juin 1997 (RO 2002 2845).
 
