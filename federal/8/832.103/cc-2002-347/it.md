@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Ordinanza del 3 luglio 2002 che limita il numero di fornitori di prestazioni ammessi ad esercitare la propria attività a carico dell'assicurazione obbligatoria contro le malattie (OLNF)"
 short: "OLNF"
 lang: "it"
-version: "2005-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20050704/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20050704-it-pdf-a.pdf"
+version: "2006-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20060510/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20060510-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 che limita il numero di fornitori di prestazioni ammessi
 ad esercitare la propria attività a carico dell’assicurazione
 obbligatoria contro le malattie
-del 3 luglio 2002 (Stato 21 giugno 2005)
+del 3 luglio 2002 (Stato 9 maggio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 55a capoversi 1 e 4 della legge federale del 18 marzo 19941
@@ -62,7 +62,7 @@ RU 2002 2549
 1
 RS 832.10
 2
-Nuovo testo giusta il n. I dell'O del 25 mag. 2005, in vigore dal 4 lug. 2005
+Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
 (RU 2005 2353).
 
 1
@@ -130,14 +130,14 @@ ma al più tardi sino al 3 luglio 2005.
 
 2
 
-Introdotto dal n. I dell'O del 25 mag. 2005, in vigore dal 4 lug. 2005 (RU 2005 2353).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell'O
-del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Nuovo testo giusta il n. I dell'O del 25 mag. 2005, in vigore dal 4 lug. 2005
+Introdotto dal n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005 (RU 2005 2353).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
+Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
 (RU 2005 2353).
-Nuovo testo giusta il n. I dell'O del 25 mag. 2005, in vigore dal 4 lug. 2005
+Nuovo testo giusta il n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005
 (RU 2005 2353).
-Introdotto dal n. I dell'O del 25 mag. 2005, in vigore dal 4 lug. 2005 (RU 2005 2353).
+Introdotto dal n. I dell’O del 25 mag. 2005, in vigore dal 4 lug. 2005 (RU 2005 2353).
 
 832.103
 
@@ -145,6 +145,7 @@ Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
 
 Allegato 18
+(art. 1 e 3)
 
 Numero massimo di fornitori di prestazioni
 Popolazione
@@ -153,6 +154,10 @@ residente in 1000
 Allergologia e
 immunologia
 clinica
+
+Medicina generale
+
+Anestesiologia
 
 Regione del Lemano
 Ginevra
@@ -164,18 +169,18 @@ Vaud
 283.6
 648.5
 
-13
-7
+30
+24
 1
 5
 
-628
-211
+629
+212
 127
 290
 
-111
-51
+136
+76
 5
 55
 
@@ -341,28 +346,23 @@ Ticino
 
 0
 
-120
+123
 
-21
+25
 
 Totale Svizzera
 
 7405.1
 
-23
+40
 
-3665
+3669
 
-349
+378
 
 8
 
-Medicina generale
-
-Anestesiologia
-
-Nuovo testo giusta il n. II dell'O del 25 mag. 2005, in vigore dal 4 lug. 2005
-(RU 2005 2353).
+Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1727).
 
 3
 
@@ -385,23 +385,23 @@ Ginevra
 Vallese
 Vaud
 
-8
-4
+13
+9
 0
 4
 
-2
-1
+5
+4
 1
 0
 
-132
-52
+148
+68
 20
 60
 
-91
-43
+102
+54
 7
 41
 
@@ -563,23 +563,23 @@ Zugo
 
 Ticino
 
-4
+5
 
 0
 
-31
+34
 
-19
+18
 
 Totale Svizzera
 
-40
+46
 
-11
+14
 
-617
+636
 
-330
+340
 
 4
 
@@ -602,23 +602,23 @@ Ginevra
 Vallese
 Vaud
 
-33
-15
+41
+23
 3
 15
 
-52
-22
+63
+33
 9
 21
 
-245
-107
+264
+126
 28
 110
 
-21
-12
+28
+19
 2
 7
 
@@ -780,23 +780,23 @@ Zugo
 
 Ticino
 
-8
+9
 
-12
+14
 
 48
 
-4
+5
+
+107
+
+234
+
+1053
+
+65
 
 Totale Svizzera
-
-98
-
-221
-
-1034
-
-57
 
 5
 
@@ -817,23 +817,23 @@ Ginevra
 Vallese
 Vaud
 
-8
-5
+14
+11
 1
 2
 
-1
-0
+7
+6
 0
 1
 
-586
-285
+602
+301
 73
 228
 
-5
-0
+18
+13
 0
 5
 
@@ -995,23 +995,23 @@ Zugo
 
 Ticino
 
+0
+
 1
 
-2
+138
 
-130
-
-0
+1
 
 Totale Svizzera
 
-15
+20
 
-14
+19
 
-2289
+2313
 
-15
+29
 
 6
 
@@ -1037,8 +1037,8 @@ Ginevra
 Vallese
 Vaud
 
-109
-47
+126
+64
 11
 51
 
@@ -1047,13 +1047,13 @@ Vaud
 1
 4
 
-220
-100
+249
+129
 26
 94
 
-84
-32
+100
+48
 5
 47
 
@@ -1217,21 +1217,21 @@ Ticino
 
 15
 
+3
+
+38
+
 2
-
-40
-
-5
 
 Totale Svizzera
 
-344
+361
 
-45
+46
 
-808
+835
 
-330
+343
 
 7
 
@@ -1256,13 +1256,13 @@ Ginevra
 Vallese
 Vaud
 
+9
+7
+1
+1
+
+6
 5
-3
-1
-1
-
-1
-0
 0
 1
 
@@ -1271,8 +1271,8 @@ Vaud
 0
 1
 
-22
-8
+30
+16
 3
 11
 
@@ -1440,17 +1440,17 @@ Ticino
 
 0
 
-11
+1
 
 Totale Svizzera
 
-20
+24
+
+7
 
 2
 
-2
-
-119
+117
 
 8
 
@@ -1473,23 +1473,23 @@ Ginevra
 Vallese
 Vaud
 
-8
-2
+16
+10
 3
 3
 
-18
-8
+21
+11
 2
 8
 
-44
-17
+53
+26
 6
 21
 
-2
-0
+6
+4
 0
 2
 
@@ -1651,23 +1651,23 @@ Zugo
 
 Ticino
 
-1
+5
 
 4
 
-11
+12
 
-1
+2
 
 Totale Svizzera
 
-34
+46
 
-65
+68
 
-215
+225
 
-11
+16
 
 9
 
@@ -1683,28 +1683,32 @@ traumatologia
 dell’apparato
 locomotore
 
+Otorinolaringoiatria
+
+Patologia
+
 Regione del Lemano
 Ginevra
 Vallese
 Vaud
 
-153
-60
+169
+76
 15
 78
 
-112
-46
+127
+61
 15
 51
 
-74
-31
+83
+40
 11
 32
 
-4
-3
+8
+7
 1
 0
 
@@ -1868,27 +1872,23 @@ Ticino
 
 23
 
-23
+24
 
-12
+14
 
-1
+0
 
 Totale Svizzera
 
-643
+659
 
-481
+497
 
-330
+341
 
-26
+29
 
 10
-
-Otorinolaringoiatria
-
-Patologia
 
 832.103
 
@@ -1912,23 +1912,23 @@ Ginevra
 Vallese
 Vaud
 
-0
-0
+1
+1
 0
 0
 
-20
-7
+29
+16
 6
 7
 
-46
-20
+50
+24
 3
 23
 
-52
-18
+53
+19
 12
 22
 
@@ -2092,7 +2092,7 @@ Ticino
 
 0
 
-4
+11
 
 5
 
@@ -2100,13 +2100,13 @@ Ticino
 
 Totale Svizzera
 
-4
+5
 
-63
+79
 
-111
+115
 
-169
+170
 
 11
 
@@ -2129,23 +2129,23 @@ Ginevra
 Vallese
 Vaud
 
-317
-116
+392
+191
 48
 153
 
-3
-0
+8
+5
 1
 2
 
-534
-278
+582
+326
 32
 224
 
-80
-38
+108
+66
 18
 24
 
@@ -2307,21 +2307,21 @@ Zugo
 
 Ticino
 
-66
+82
 
 2
 
-53
+66
 
-7
+10
 
-1110
+1201
 
-11
+16
 
-2071
+2132
 
-195
+226
 
 Totale Svizzera
 
@@ -2349,23 +2349,23 @@ Ginevra
 Vallese
 Vaud
 
-3
-1
+4
+2
 0
 2
 
-0
-0
+1
+1
 0
 0
 
-56
-31
+71
+46
 10
 15
 
-2
-1
+5
+4
 0
 1
 
@@ -2531,19 +2531,19 @@ Ticino
 
 0
 
-17
-
-0
-
-Totale Svizzera
-
-8
+9
 
 1
 
-303
+Totale Svizzera
 
-21
+9
+
+2
+
+310
+
+25
 
 13
 
@@ -2555,13 +2555,17 @@ Urologia
 
 Dentisti
 
+Chiropratici
+
+Farmacisti
+
 Regione del Lemano
 Ginevra
 Vallese
 Vaud
 
-44
-18
+45
+19
 7
 19
 
@@ -2738,7 +2742,7 @@ Zugo
 
 Ticino
 
-7
+8
 
 190
 
@@ -2746,7 +2750,7 @@ Ticino
 
 174
 
-155
+157
 
 3920
 
@@ -2758,18 +2762,14 @@ Totale Svizzera
 
 14
 
-Chiropratici
-
-Farmacisti
-
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
+
+832.103
 
 Laboratori
 
 Fisioterapisti
-
-832.103
 
 Infermieri
 
@@ -2989,11 +2989,6 @@ d’ergoterapia
 
 Logopedisti
 
-Organizzazioni
-di cure e d’aiuto
-a domicilio
-(Spitex)
-
 Regione del Lemano
 Ginevra
 Vallese
@@ -3197,6 +3192,11 @@ Totale Svizzera
 
 16
 
+Organizzazioni
+di cure e d’aiuto
+a domicilio
+(Spitex)
+
 Numero di fornitori di prestazioni ammessi ad esercitare la propria attività
 a carico dell’assicurazione obbligatoria contro le malattie
 
@@ -3292,6 +3292,7 @@ Totale Svizzera
 Assicurazione contro le malattie
 
 Allegato 29
+(art. 2)
 
 Densità della copertura sanitaria per ogni 100 000 abitanti
 Allergologia e
@@ -3307,23 +3308,23 @@ Ginevra
 Vallese
 Vaud
 
-1.0
-1.6
+2.2
+5.6
 0.4
 0.8
 
 46.2
-49.3
+49.5
 44.8
 44.7
 
-8.2
-11.9
+10.0
+17.8
 1.8
 8.5
 
-0.6
-0.9
+1.0
+2.1
 0.0
 0.6
 
@@ -3487,28 +3488,27 @@ Ticino
 
 0.0
 
-37.9
+38.9
 
-6.6
+7.9
 
-1.3
+1.6
 
 Totale Svizzera
 
-0.3
+0.5
 
 49.5
 
-4.7
+5.1
 
-0.5
+0.6
 
 9
 
 18
 
-Nuovo testo giusta il n. II dell'O del 25 mag. 2005, in vigore dal 4 lug. 2005
-(RU 2005 2353).
+Nuovo testo giusta il n. I dell’O del 26 apr. 2006 (RU 2006 1727).
 
 832.103
 
@@ -3530,23 +3530,23 @@ Ginevra
 Vallese
 Vaud
 
-0.1
-0.2
+0.4
+0.9
 0.4
 0.0
 
-9.7
-12.2
+10.9
+15.9
 7.1
 9.3
 
-6.7
-10.0
+7.5
+12.6
 2.5
 6.3
 
-2.4
-3.5
+3.0
+5.4
 1.1
 2.3
 
@@ -3710,21 +3710,21 @@ Ticino
 
 0.0
 
-9.8
+10.7
 
-6.0
+5.7
 
-2.5
+2.8
 
 Totale Svizzera
 
-0.1
+0.2
 
-8.3
+8.6
 
-4.5
+4.6
 
-1.3
+1.4
 
 19
 
@@ -3748,23 +3748,23 @@ Ginevra
 Vallese
 Vaud
 
-3.8
-5.1
+4.6
+7.7
 3.2
 3.2
 
-18.0
-25.0
+19.4
+29.4
 9.9
 17.0
 
-1.5
-2.8
+2.1
+4.4
 0.7
 1.1
 
-0.6
-1.2
+1.0
+2.6
 0.4
 0.3
 
@@ -3926,23 +3926,23 @@ Zugo
 
 Ticino
 
-3.8
+4.4
 
 15.2
 
-1.3
+1.6
 
-0.3
+0.0
 
 Totale Svizzera
 
-3.0
+3.2
 
-14.0
+14.2
 
-0.8
+0.9
 
-0.2
+0.3
 
 20
 
@@ -3964,23 +3964,23 @@ Ginevra
 Vallese
 Vaud
 
-0.1
-0.0
+0.5
+1.4
 0.0
 0.2
 
-43.1
-66.6
+44.3
+70.3
 25.7
 35.2
 
-0.4
-0.0
+1.3
+3.0
 0.0
 0.8
 
-8.0
-11.0
+9.3
+15.0
 3.9
 7.9
 
@@ -4142,23 +4142,23 @@ Zugo
 
 Ticino
 
-0.6
+0.3
 
-41.1
+43.6
 
-0.0
+0.3
 
 4.7
 
 Totale Svizzera
 
-0.2
+0.3
 
-30.9
+31.2
 
-0.2
+0.4
 
-4.6
+4.9
 
 21
 
@@ -4187,18 +4187,18 @@ Vaud
 0.4
 0.6
 
-16.2
-23.4
+18.3
+30.1
 9.2
 14.5
 
-6.2
-7.5
+7.4
+11.2
 1.8
 7.2
 
-0.4
 0.7
+1.6
 0.4
 0.2
 
@@ -4360,11 +4360,11 @@ Zugo
 
 Ticino
 
+0.9
+
+12.0
+
 0.6
-
-12.6
-
-1.6
 
 0.3
 
@@ -4372,9 +4372,9 @@ Totale Svizzera
 
 0.6
 
-10.9
+11.3
 
-4.5
+4.6
 
 0.3
 
@@ -4400,23 +4400,23 @@ Ginevra
 Vallese
 Vaud
 
+0.4
+1.2
+0.0
+0.2
+
 0.1
 0.0
 0.0
 0.2
 
-0.1
-0.0
-0.0
-0.2
-
-1.6
-1.9
+2.2
+3.7
 1.1
 1.7
 
-0.6
-0.5
+1.2
+2.3
 1.1
 0.5
 
@@ -4582,19 +4582,19 @@ Ticino
 
 0.0
 
-3.5
-
 0.3
+
+1.6
 
 Totale Svizzera
 
-0.0
+0.1
 
 0.0
 
 1.6
 
-0.5
+0.6
 
 23
 
@@ -4615,23 +4615,23 @@ Ginevra
 Vallese
 Vaud
 
-1.3
-1.9
+1.5
+2.6
 0.7
 1.2
 
-3.2
-4.0
+3.9
+6.1
 2.1
 3.2
 
-0.1
-0.0
+0.4
+0.9
 0.0
 0.3
 
-11.2
-14.0
+12.4
+17.8
 5.3
 12.0
 
@@ -4795,9 +4795,9 @@ Ticino
 
 1.3
 
-3.5
+3.8
 
-0.3
+0.6
 
 7.3
 
@@ -4805,11 +4805,11 @@ Totale Svizzera
 
 0.9
 
-2.9
+3.0
 
-0.1
+0.2
 
-8.7
+8.9
 
 24
 
@@ -4836,23 +4836,23 @@ Ginevra
 Vallese
 Vaud
 
-8.2
-10.7
+9.3
+14.3
 5.3
 7.9
 
-5.4
-7.2
+6.1
+9.3
 3.9
 4.9
 
-0.3
-0.7
+0.6
+1.6
 0.4
 0.0
 
-0.0
-0.0
+0.1
+0.2
 0.0
 0.0
 
@@ -5014,19 +5014,19 @@ Zugo
 
 Ticino
 
-7.3
+7.6
 
-3.8
+4.4
 
-0.3
+0.0
 
 0.0
 
 Totale Svizzera
 
-6.5
+6.7
 
-4.5
+4.6
 
 0.4
 
@@ -5054,23 +5054,23 @@ Ginevra
 Vallese
 Vaud
 
-1.5
-1.6
+2.1
+3.7
 2.1
 1.1
 
-3.4
-4.7
+3.7
+5.6
 1.1
 3.5
 
-3.8
-4.2
+3.9
+4.4
 4.2
 3.4
 
-23.3
-27.1
+28.8
+44.6
 16.9
 23.6
 
@@ -5232,23 +5232,23 @@ Zugo
 
 Ticino
 
-1.3
+3.5
 
 1.6
 
 2.8
 
-20.9
+25.9
 
 Totale Svizzera
 
-0.9
+1.1
 
-1.5
+1.6
 
 2.3
 
-15.0
+16.2
 
 26
 
@@ -5273,23 +5273,23 @@ Ginevra
 Vallese
 Vaud
 
-0.2
-0.0
+0.6
+1.2
 0.4
 0.3
 
-39.3
-65.0
+42.8
+76.2
 11.3
 34.5
 
-5.9
-8.9
+7.9
+15.4
 6.3
 3.7
 
-0.2
-0.2
+0.3
+0.5
 0.0
 0.3
 
@@ -5453,19 +5453,19 @@ Ticino
 
 0.6
 
-16.7
+20.9
 
-2.2
+3.2
 
 0.0
 
 Totale Svizzera
 
-0.1
+0.2
 
-28.0
+28.8
 
-2.6
+3.1
 
 0.1
 
@@ -5490,23 +5490,23 @@ Ginevra
 Vallese
 Vaud
 
-0.0
-0.0
-0.0
-0.0
-
-4.1
-7.2
-3.5
-2.3
-
 0.1
 0.2
 0.0
+0.0
+
+5.2
+10.7
+3.5
+2.3
+
+0.4
+0.9
+0.0
 0.2
 
-3.2
-4.2
+3.3
+4.4
 2.5
 2.9
 
@@ -5670,17 +5670,17 @@ Ticino
 
 0.0
 
-5.4
+2.8
 
-0.0
+0.3
 
-2.2
+2.5
 
 Totale Svizzera
 
 0.0
 
-4.1
+4.2
 
 0.3
 

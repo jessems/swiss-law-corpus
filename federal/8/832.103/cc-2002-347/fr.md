@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Ordonnance du 3 juillet 2002 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF)"
 short: "OLAF"
 lang: "fr"
-version: "2005-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20050704/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20050704-fr-pdf-a.pdf"
+version: "2006-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20060510/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20060510-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’assurance-maladie obligatoire
 
 832.103
 
-du 3 juillet 2002 (Etat le 21 juin 2005)
+du 3 juillet 2002 (Etat le 9 mai 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 55a, al. 1 et 4, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie1,2
@@ -58,7 +58,7 @@ RO 2002 2549
 1
 RS 832.10
 2
-Nouvelle teneur selon le ch. I de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
 (RO 2005 2353).
 
 1
@@ -123,15 +123,15 @@ au plus jusqu’au 3 juillet 2005.
 
 2
 
-Introduit par le ch. I de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+Introduit par le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
 (RO 2005 2353).
-La désignation de l'unité administrative a été adaptée selon l'art. 16 al. 3 de l'O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Nouvelle teneur selon le ch. I de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
 (RO 2005 2353).
-Nouvelle teneur selon le ch. I de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+Nouvelle teneur selon le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
 (RO 2005 2353).
-Introduit par le ch. I de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
+Introduit par le ch. I de l’O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
 (RO 2005 2353).
 
 832.103
@@ -140,14 +140,18 @@ Limitation de l'admission des fournisseurs de prestations à pratiquer à la cha
 de l'assurance-maladie obligatoire
 
 Annexe 18
+(art. 1 et 3)
 
 Nombre maximum de fournisseurs de prestations
 Population
 résidente
 en 1000
 
-Allergologie et im- Médecine générale
-munologie clinique
+Allergologie et
+immunologie
+clinique
+
+Médecine générale
 
 Anesthésiologie
 
@@ -161,18 +165,18 @@ Vaud
 283.6
 648.5
 
-13
-7
+30
+24
 1
 5
 
-628
-211
+629
+212
 127
 290
 
-111
-51
+136
+76
 5
 55
 
@@ -212,8 +216,8 @@ Soleure
 2
 
 Suisse du Nord-Ouest 1012.5
-558.9
 Argovie
+558.9
 Bâle-Campagne
 262.9
 Bâle-Ville
@@ -246,10 +250,10 @@ Zurich
 
 Suisse orientale
 Appenzell Rh.-Ext.
-Appenzell Rh.-I.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -335,24 +339,23 @@ Tessin
 
 0
 
-120
+123
 
-21
+25
 
 Total Suisse
 
 7405.1
 
-23
+40
 
-3665
+3669
 
-349
+378
 
 8
 
-Nouvelle teneur selon le ch. II de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
-(RO 2005 2353).
+Nouvelle teneur selon le ch. I de l’O du 26 avril 2006 (RO 2006 1727).
 
 3
 
@@ -372,23 +375,23 @@ Genève
 Valais
 Vaud
 
-8
-4
+13
+9
 0
 4
 
-2
-1
+5
+4
 1
 0
 
-132
-52
+148
+68
 20
 60
 
-91
-43
+102
+54
 7
 41
 
@@ -463,11 +466,11 @@ Zurich
 72
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -549,23 +552,23 @@ Zoug
 
 Tessin
 
-4
+5
 
 0
 
-31
+34
 
-19
+18
 
 Total Suisse
 
-40
+46
 
-11
+14
 
-617
+636
 
-330
+340
 
 4
 
@@ -578,31 +581,33 @@ Endocrinologiediabétologie
 
 Gastro-entérologie
 
-Gynécologie et obs- Hématologie
-tétrique
+Gynécologie et
+obstétrique
+
+Hématologie
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-33
-15
+41
+23
 3
 15
 
-52
-22
+63
+33
 9
 21
 
-245
-107
+264
+126
 28
 110
 
-21
-12
+28
+19
 2
 7
 
@@ -641,12 +646,14 @@ Soleure
 2
 0
 
-Suisse du Nord-Ouest 18
-2
+Suisse du Nord-Ouest
 Argovie
 Bâle-Campagne
-3
 Bâle-Ville
+
+18
+2
+3
 13
 
 32
@@ -675,11 +682,11 @@ Zurich
 7
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -761,23 +768,23 @@ Zoug
 
 Tessin
 
-8
+9
 
-12
+14
 
 48
 
-4
+5
+
+107
+
+234
+
+1053
+
+65
 
 Total Suisse
-
-98
-
-221
-
-1034
-
-57
 
 5
 
@@ -786,7 +793,8 @@ Total Suisse
 Assurance-maladie
 
 Chirurgie cardiaque Infectiologie
-et vasculaire thoracique
+et vasculaire
+thoracique
 
 Médecine interne
 
@@ -797,23 +805,23 @@ Genève
 Valais
 Vaud
 
-8
-5
+14
+11
 1
 2
 
-1
-0
+7
+6
 0
 1
 
-586
-285
+602
+301
 73
 228
 
-5
-0
+18
+13
 0
 5
 
@@ -888,11 +896,11 @@ Zurich
 4
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -974,23 +982,23 @@ Zoug
 
 Tessin
 
+0
+
 1
 
-2
+138
 
-130
-
-0
+1
 
 Total Suisse
 
-15
+20
 
-14
+19
 
-2289
+2313
 
-15
+29
 
 6
 
@@ -1015,8 +1023,8 @@ Genève
 Valais
 Vaud
 
-109
-47
+126
+64
 11
 51
 
@@ -1025,13 +1033,13 @@ Vaud
 1
 4
 
-220
-100
+249
+129
 26
 94
 
-84
-32
+100
+48
 5
 47
 
@@ -1106,11 +1114,11 @@ Zurich
 72
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -1194,21 +1202,21 @@ Tessin
 
 15
 
+3
+
+38
+
 2
-
-40
-
-5
 
 Total Suisse
 
-344
+361
 
-45
+46
 
-808
+835
 
-330
+343
 
 7
 
@@ -1219,25 +1227,28 @@ Assurance-maladie
 Chirurgie
 pédiatrique
 
-Pharmacologie clini- Génétique
-que et
-médicale
+Pharmacologie
+clinique et
 toxicologie
 
-Oncologie médicale
+Génétique
+médicale
+
+Oncologie
+médicale
 
 Région lémanique
 Genève
 Valais
 Vaud
 
+9
+7
+1
+1
+
+6
 5
-3
-1
-1
-
-1
-0
 0
 1
 
@@ -1246,8 +1257,8 @@ Vaud
 0
 1
 
-22
-8
+30
+16
 3
 11
 
@@ -1322,11 +1333,11 @@ Zurich
 26
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -1414,17 +1425,17 @@ Tessin
 
 0
 
-11
+1
 
 Total Suisse
 
-20
+24
+
+7
 
 2
 
-2
-
-119
+117
 
 8
 
@@ -1439,30 +1450,31 @@ Neurochirurgie
 
 Neurologie
 
-Médecine nucléaire
+Médecine
+nucléaire
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-8
-2
+16
+10
 3
 3
 
-18
-8
+21
+11
 2
 8
 
-44
-17
+53
+26
 6
 21
 
-2
-0
+6
+4
 0
 2
 
@@ -1537,11 +1549,11 @@ Zurich
 3
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -1623,23 +1635,23 @@ Zoug
 
 Tessin
 
-1
+5
 
 4
 
-11
+12
 
-1
+2
 
 Total Suisse
 
-34
+46
 
-65
+68
 
-215
+225
 
-11
+16
 
 9
 
@@ -1655,28 +1667,32 @@ traumatologie de
 l’appareil
 locomoteur
 
+Oto-rhinolaryngologie
+
+Pathologie
+
 Région lémanique
 Genève
 Valais
 Vaud
 
-153
-60
+169
+76
 15
 78
 
-112
-46
+127
+61
 15
 51
 
-74
-31
+83
+40
 11
 32
 
-4
-3
+8
+7
 1
 0
 
@@ -1751,11 +1767,11 @@ Zurich
 5
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -1839,27 +1855,23 @@ Tessin
 
 23
 
-23
+24
 
-12
+14
 
-1
+0
 
 Total Suisse
 
-643
+659
 
-481
+497
 
-330
+341
 
-26
+29
 
 10
-
-Oto-rhinolaryngologie
-
-Pathologie
 
 832.103
 
@@ -1879,23 +1891,23 @@ Genève
 Valais
 Vaud
 
-0
-0
+1
+1
 0
 0
 
-20
-7
+29
+16
 6
 7
 
-46
-20
+50
+24
 3
 23
 
-52
-18
+53
+19
 12
 22
 
@@ -1970,11 +1982,11 @@ Zurich
 26
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -2058,7 +2070,7 @@ Tessin
 
 0
 
-4
+11
 
 5
 
@@ -2066,13 +2078,13 @@ Tessin
 
 Total Suisse
 
-4
+5
 
-63
+79
 
-111
+115
 
-169
+170
 
 11
 
@@ -2083,7 +2095,8 @@ Assurance-maladie
 Médecins praticiens Prévention et santé
 publique
 
-Psychiatrie et psychothérapie
+Psychiatrie et
+psychothérapie
 
 Radiologie
 
@@ -2092,23 +2105,23 @@ Genève
 Valais
 Vaud
 
-317
-116
+392
+191
 48
 153
 
-3
-0
+8
+5
 1
 2
 
-534
-278
+582
+326
 32
 224
 
-80
-38
+108
+66
 18
 24
 
@@ -2183,11 +2196,11 @@ Zurich
 29
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -2269,21 +2282,21 @@ Zoug
 
 Tessin
 
-66
+82
 
 2
 
-53
+66
 
-7
+10
 
-1110
+1201
 
-11
+16
 
-2071
+2132
 
-195
+226
 
 Total Suisse
 
@@ -2301,31 +2314,33 @@ Médecine légale
 
 Rhumatologie
 
-Médecine tropicale et médecine
-des voyages
+Médecine
+tropicale et
+médecine des
+voyages
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-3
-1
+4
+2
 0
 2
 
-0
-0
+1
+1
 0
 0
 
-56
-31
+71
+46
 10
 15
 
-2
-1
+5
+4
 0
 1
 
@@ -2400,11 +2415,11 @@ Zurich
 7
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -2490,19 +2505,19 @@ Tessin
 
 0
 
-17
-
-0
-
-Total Suisse
-
-8
+9
 
 1
 
-303
+Total Suisse
 
-21
+9
+
+2
+
+310
+
+25
 
 13
 
@@ -2514,13 +2529,17 @@ Urologie
 
 Dentistes
 
+Chiropraticiens
+
+Pharmaciens
+
 Région lémanique
 Genève
 Valais
 Vaud
 
-44
-18
+45
+19
 7
 19
 
@@ -2610,11 +2629,11 @@ Zurich
 226
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.-I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -2696,7 +2715,7 @@ Zoug
 
 Tessin
 
-7
+8
 
 190
 
@@ -2704,7 +2723,7 @@ Tessin
 
 174
 
-155
+157
 
 3920
 
@@ -2716,20 +2735,17 @@ Total Suisse
 
 14
 
-Chiropraticiens
-
-Pharmaciens
-
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
+
+832.103
 
 Laboratoires
 
 Physiothérapeutes
 
-Infirmiers et infirmières
-
-832.103
+Infirmiers et
+infirmières
 
 Sages-femmes
 
@@ -2829,11 +2845,11 @@ Zurich
 170
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -2946,10 +2962,6 @@ d’ergothérapie
 
 Logopédistes
 
-Organisations de
-soins et d’aide à
-domicile (Spitex)
-
 Région lémanique
 Genève
 Valais
@@ -3046,11 +3058,11 @@ Zurich
 161
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -3152,6 +3164,10 @@ Total Suisse
 
 16
 
+Organisations de
+soins et d’aide à
+domicile (Spitex)
+
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
@@ -3198,11 +3214,11 @@ Zurich
 58
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -3246,10 +3262,15 @@ Total Suisse
 Assurance-maladie
 
 Annexe 29
+(art. 2)
 
 Densité pour 100 000 habitants
-Allergologie et im- Médecine
-munologie clinique générale
+Allergologie et
+immunologie
+clinique
+
+Médecine
+générale
 
 Anesthésiologie
 
@@ -3260,23 +3281,23 @@ Genève
 Valais
 Vaud
 
-1.0
-1.6
+2.2
+5.6
 0.4
 0.8
 
 46.2
-49.3
+49.5
 44.8
 44.7
 
-8.2
-11.9
+10.0
+17.8
 1.8
 8.5
 
-0.6
-0.9
+1.0
+2.1
 0.0
 0.6
 
@@ -3352,10 +3373,10 @@ Zurich
 
 Suisse orientale
 Appenzell Rh.-Ext.
-Appenzell Rh.-I.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -3439,28 +3460,27 @@ Tessin
 
 0.0
 
-37.9
+38.9
 
-6.6
+7.9
 
-1.3
+1.6
 
 Total Suisse
 
-0.3
+0.5
 
 49.5
 
-4.7
+5.1
 
-0.5
+0.6
 
 9
 
 18
 
-Nouvelle teneur selon le ch. II de l'O du 25 mai 2005, en vigueur depuis le 4 juillet 2005
-(RO 2005 2353).
+Nouvelle teneur selon le ch. I de l’O du 26 avril 2006 (RO 2006 1727).
 
 832.103
 
@@ -3482,23 +3502,23 @@ Genève
 Valais
 Vaud
 
-0.1
-0.2
+0.4
+0.9
 0.4
 0.0
 
-9.7
-12.2
+10.9
+15.9
 7.1
 9.3
 
-6.7
-10.0
+7.5
+12.6
 2.5
 6.3
 
-2.4
-3.5
+3.0
+5.4
 1.1
 2.3
 
@@ -3573,11 +3593,11 @@ Zurich
 1.2
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -3661,21 +3681,21 @@ Tessin
 
 0.0
 
-9.8
+10.7
 
-6.0
+5.7
 
-2.5
+2.8
 
 Total Suisse
 
-0.1
+0.2
 
-8.3
+8.6
 
-4.5
+4.6
 
-1.3
+1.4
 
 19
 
@@ -3685,33 +3705,38 @@ Assurance-maladie
 
 Gastro-entérologie
 
-Gynécologie et obs- Hématologie
-tétrique
+Gynécologie et
+obstétrique
 
-Chirurgie cardiaque et vasculaire thoracique
+Hématologie
+
+Chirurgie
+cardiaque et
+vasculaire
+thoracique
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-3.8
-5.1
+4.6
+7.7
 3.2
 3.2
 
-18.0
-25.0
+19.4
+29.4
 9.9
 17.0
 
-1.5
-2.8
+2.1
+4.4
 0.7
 1.1
 
-0.6
-1.2
+1.0
+2.6
 0.4
 0.3
 
@@ -3786,11 +3811,11 @@ Zurich
 0.2
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -3872,23 +3897,23 @@ Zoug
 
 Tessin
 
-3.8
+4.4
 
 15.2
 
-1.3
+1.6
 
-0.3
+0.0
 
 Total Suisse
 
-3.0
+3.2
 
-14.0
+14.2
 
-0.8
+0.9
 
-0.2
+0.3
 
 20
 
@@ -3910,23 +3935,23 @@ Genève
 Valais
 Vaud
 
-0.1
-0.0
+0.5
+1.4
 0.0
 0.2
 
-43.1
-66.6
+44.3
+70.3
 25.7
 35.2
 
-0.4
-0.0
+1.3
+3.0
 0.0
 0.8
 
-8.0
-11.0
+9.3
+15.0
 3.9
 7.9
 
@@ -4001,11 +4026,11 @@ Zurich
 5.7
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -4087,23 +4112,23 @@ Zoug
 
 Tessin
 
-0.6
+0.3
 
-41.1
+43.6
 
-0.0
+0.3
 
 4.7
 
 Total Suisse
 
-0.2
+0.3
 
-30.9
+31.2
 
-0.2
+0.4
 
-4.6
+4.9
 
 21
 
@@ -4116,9 +4141,13 @@ maxillo-faciale
 
 Pédiatrie
 
-Psychiatrie et psy- Chirurgie pédiachothérapie d’enfants trique
-et
+Psychiatrie et
+psychothérapie
+d’enfants et
 d’adolescents
+
+Chirurgie
+pédiatrique
 
 Région lémanique
 Genève
@@ -4130,18 +4159,18 @@ Vaud
 0.4
 0.6
 
-16.2
-23.4
+18.3
+30.1
 9.2
 14.5
 
-6.2
-7.5
+7.4
+11.2
 1.8
 7.2
 
-0.4
 0.7
+1.6
 0.4
 0.2
 
@@ -4216,11 +4245,11 @@ Zurich
 0.2
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -4302,11 +4331,11 @@ Zoug
 
 Tessin
 
+0.9
+
+12.0
+
 0.6
-
-12.6
-
-1.6
 
 0.3
 
@@ -4314,9 +4343,9 @@ Total Suisse
 
 0.6
 
-10.9
+11.3
 
-4.5
+4.6
 
 0.3
 
@@ -4327,10 +4356,12 @@ Total Suisse
 Limitation de l'admission des fournisseurs de prestations à pratiquer à la charge
 de l'assurance-maladie obligatoire
 
-Pharmacologie clini- Génétique
-que et
-médicale
+Pharmacologie
+clinique et
 toxicologie
+
+Génétique
+médicale
 
 Oncologie
 médicale
@@ -4342,23 +4373,23 @@ Genève
 Valais
 Vaud
 
+0.4
+1.2
+0.0
+0.2
+
 0.1
 0.0
 0.0
 0.2
 
-0.1
-0.0
-0.0
-0.2
-
-1.6
-1.9
+2.2
+3.7
 1.1
 1.7
 
-0.6
-0.5
+1.2
+2.3
 1.1
 0.5
 
@@ -4433,11 +4464,11 @@ Zurich
 0.9
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -4523,19 +4554,19 @@ Tessin
 
 0.0
 
-3.5
-
 0.3
+
+1.6
 
 Total Suisse
 
-0.0
+0.1
 
 0.0
 
 1.6
 
-0.5
+0.6
 
 23
 
@@ -4554,23 +4585,23 @@ Genève
 Valais
 Vaud
 
-1.3
-1.9
+1.5
+2.6
 0.7
 1.2
 
-3.2
-4.0
+3.9
+6.1
 2.1
 3.2
 
-0.1
-0.0
+0.4
+0.9
 0.0
 0.3
 
-11.2
-14.0
+12.4
+17.8
 5.3
 12.0
 
@@ -4645,11 +4676,11 @@ Zurich
 11.5
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -4733,9 +4764,9 @@ Tessin
 
 1.3
 
-3.5
+3.8
 
-0.3
+0.6
 
 7.3
 
@@ -4743,11 +4774,11 @@ Total Suisse
 
 0.9
 
-2.9
+3.0
 
-0.1
+0.2
 
-8.7
+8.9
 
 24
 
@@ -4757,37 +4788,40 @@ Limitation de l'admission des fournisseurs de prestations à pratiquer à la cha
 de l'assurance-maladie obligatoire
 
 Chirurgie
-Oto-rhinoorthopédique et
-laryngologie
+orthopédique et
 traumatologie
-de l’appareil locomoteur
+de l’appareil
+locomoteur
+
+Oto-rhinolaryngologie
 
 Pathologie
 
-Médecine pharmaceutique
+Médecine
+pharmaceutique
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-8.2
-10.7
+9.3
+14.3
 5.3
 7.9
 
-5.4
-7.2
+6.1
+9.3
 3.9
 4.9
 
-0.3
-0.7
+0.6
+1.6
 0.4
 0.0
 
-0.0
-0.0
+0.1
+0.2
 0.0
 0.0
 
@@ -4827,8 +4861,8 @@ Soleure
 0.0
 
 Suisse du Nord-Ouest 5.0
-3.8
 Argovie
+3.8
 Bâle-Campagne
 4.2
 Bâle-Ville
@@ -4860,11 +4894,11 @@ Zurich
 0.1
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -4946,19 +4980,19 @@ Zoug
 
 Tessin
 
-7.3
+7.6
 
-3.8
+4.4
 
-0.3
+0.0
 
 0.0
 
 Total Suisse
 
-6.5
+6.7
 
-4.5
+4.6
 
 0.4
 
@@ -4975,30 +5009,31 @@ et réadaptation
 reconstructive et
 esthétique
 
-Médecins praticiens
+Médecins
+praticiens
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-1.5
-1.6
+2.1
+3.7
 2.1
 1.1
 
-3.4
-4.7
+3.7
+5.6
 1.1
 3.5
 
-3.8
-4.2
+3.9
+4.4
 4.2
 3.4
 
-23.3
-27.1
+28.8
+44.6
 16.9
 23.6
 
@@ -5073,11 +5108,11 @@ Zurich
 17.8
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -5159,23 +5194,23 @@ Zoug
 
 Tessin
 
-1.3
+3.5
 
 1.6
 
 2.8
 
-20.9
+25.9
 
 Total Suisse
 
-0.9
+1.1
 
-1.5
+1.6
 
 2.3
 
-15.0
+16.2
 
 26
 
@@ -5187,34 +5222,36 @@ de l'assurance-maladie obligatoire
 Prévention et
 santé publique
 
-Psychiatrie et psychothérapie
+Psychiatrie et
+psychothérapie
 
 Radiologie
 
-Radiooncologie/ radiothérapie
+Radiooncologie/
+radiothérapie
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-0.2
-0.0
+0.6
+1.2
 0.4
 0.3
 
-39.3
-65.0
+42.8
+76.2
 11.3
 34.5
 
-5.9
-8.9
+7.9
+15.4
 6.3
 3.7
 
-0.2
-0.2
+0.3
+0.5
 0.0
 0.3
 
@@ -5289,11 +5326,11 @@ Zurich
 0.2
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -5377,19 +5414,19 @@ Tessin
 
 0.6
 
-16.7
+20.9
 
-2.2
+3.2
 
 0.0
 
 Total Suisse
 
-0.1
+0.2
 
-28.0
+28.8
 
-2.6
+3.1
 
 0.1
 
@@ -5404,30 +5441,31 @@ Médecine légale
 Rhumatologie
 
 Médecine tropicale et Urologie
-médecine des voyages
+médecine des
+voyages
 
 Région lémanique
 Genève
 Valais
 Vaud
 
-0.0
-0.0
-0.0
-0.0
-
-4.1
-7.2
-3.5
-2.3
-
 0.1
 0.2
 0.0
+0.0
+
+5.2
+10.7
+3.5
+2.3
+
+0.4
+0.9
+0.0
 0.2
 
-3.2
-4.2
+3.3
+4.4
 2.5
 2.9
 
@@ -5502,11 +5540,11 @@ Zurich
 2.3
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -5590,17 +5628,17 @@ Tessin
 
 0.0
 
-5.4
+2.8
 
-0.0
+0.3
 
-2.2
+2.5
 
 Total Suisse
 
 0.0
 
-4.1
+4.2
 
 0.3
 
@@ -5717,11 +5755,11 @@ Zurich
 2.1
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -5829,7 +5867,8 @@ Assurance-maladie
 
 Physiothérapeutes
 
-Infirmiers et infirmières
+Infirmiers et
+infirmières
 
 Sages-femmes
 
@@ -5896,8 +5935,8 @@ Soleure
 2.0
 
 Suisse du Nord-Ouest 80.0
-52.8
 Argovie
+52.8
 Bâle-Campagne
 108.8
 Bâle-Ville
@@ -5929,11 +5968,11 @@ Zurich
 8.3
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
@@ -6147,11 +6186,11 @@ Zurich
 4.6
 
 Suisse orientale
-Appenzell Rh.- Ext.
-Appenzell Rh.- I.
+Appenzell Rh.-Ext.
+Appenzell Rh.-Int.
 Glaris
 Grisons
-St-Gall
+Saint-Gall
 Schaffhouse
 Thurgovie
 
