@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/347"
 title: "Verordnung vom 3. Juli 2002 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung (VEZL)"
 short: "VEZL"
 lang: "de"
-version: "2005-07-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20050704/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20050704-de-pdf-a.pdf"
+version: "2006-05-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/347/20060510/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-347-20060510-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der obligatorischen Krankenpflegeversicherung
 
 832.103
 
-vom 3. Juli 2002 (Stand am 21. Juni 2005)
+vom 3. Juli 2002 (Stand am 9. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 55a Absätze 1 und 4 des Bundesgesetzes vom 18. März 19941
@@ -118,7 +118,7 @@ Inkrafttreten der Änderung vom 25. Mai 2005 zu laufen.
 
 Eingefügt durch Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
 (AS 2005 2353).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Fassung gemäss Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
 (AS 2005 2353).
@@ -154,6 +154,7 @@ Eingefügt durch Ziff. I der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
 Krankenversicherung
 
 Anhang 18
+(Art. 1 und 3)
 
 Maximale Anzahl Leistungserbringer
 Wohnbevölkerung
@@ -162,6 +163,10 @@ in 1000
 Allergologie
 und klinische
 Immunologie
+
+Allgemeinmedizin
+
+Anästhesiologie
 
 Westschweiz
 Genf
@@ -173,18 +178,18 @@ Waadt
 283.6
 648.5
 
-13
-7
+30
+24
 1
 5
 
-628
-211
+629
+212
 127
 290
 
-111
-51
+136
+76
 5
 55
 
@@ -349,30 +354,25 @@ Tessin
 
 0
 
-120
+123
 
-21
+25
 
 CH insgesamt
 
 7405.1
 
-23
+40
 
-3665
+3669
 
-349
+378
 
 8
 
 4
 
-Allgemeinmedizin
-
-Fassung gemäss Ziff. II der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
-(AS 2005 2353).
-
-Anästhesiologie
+Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1727).
 
 832.103
 
@@ -393,23 +393,22 @@ Genf
 Wallis
 Waadt
 
-8
-4
+13
+9
 0
 4
 
-2
+5
+4
 1
-1
-0
 
-132
-52
+148
+68
 20
 60
 
-91
-43
+102
+54
 7
 41
 
@@ -570,23 +569,23 @@ Zug
 
 Tessin
 
-4
+5
 
 0
 
-31
+34
 
-19
+18
 
 CH insgesamt
 
-40
+46
 
-11
+14
 
-617
+636
 
-330
+340
 
 5
 
@@ -609,23 +608,23 @@ Genf
 Wallis
 Waadt
 
-33
-15
+41
+23
 3
 15
 
-52
-22
+63
+33
 9
 21
 
-245
-107
+264
+126
 28
 110
 
-21
-12
+28
+19
 2
 7
 
@@ -786,23 +785,23 @@ Zug
 
 Tessin
 
-8
+9
 
-12
+14
 
 48
 
-4
+5
+
+107
+
+234
+
+1053
+
+65
 
 CH insgesamt
-
-98
-
-221
-
-1034
-
-57
 
 6
 
@@ -823,23 +822,23 @@ Genf
 Wallis
 Waadt
 
-8
-5
+14
+11
 1
 2
 
-1
-0
+7
+6
 0
 1
 
-586
-285
+602
+301
 73
 228
 
-5
-0
+18
+13
 0
 5
 
@@ -1000,23 +999,23 @@ Zug
 
 Tessin
 
+0
+
 1
 
-2
+138
 
-130
-
-0
+1
 
 CH insgesamt
 
-15
+20
 
-14
+19
 
-2289
+2313
 
-15
+29
 
 7
 
@@ -1032,13 +1031,17 @@ Gesichtschirurgie
 Kinder- und
 Jugendmedizin
 
+Kinder- und
+Jugendpsychiatrie und
+-psychotherapie
+
 Westschweiz
 Genf
 Wallis
 Waadt
 
-109
-47
+126
+64
 11
 51
 
@@ -1047,13 +1050,13 @@ Waadt
 1
 4
 
-220
-100
+249
+129
 26
 94
 
-84
-32
+100
+48
 5
 47
 
@@ -1216,27 +1219,23 @@ Tessin
 
 15
 
+3
+
+38
+
 2
-
-40
-
-5
 
 CH insgesamt
 
-344
+361
 
-45
+46
 
-808
+835
 
-330
+343
 
 8
-
-Kinder- und
-Jugendpsychiatrie und
--psychotherapie
 
 832.103
 
@@ -1257,13 +1256,13 @@ Genf
 Wallis
 Waadt
 
+9
+7
+1
+1
+
+6
 5
-3
-1
-1
-
-1
-0
 0
 1
 
@@ -1272,8 +1271,8 @@ Waadt
 0
 1
 
-22
-8
+30
+16
 3
 11
 
@@ -1440,17 +1439,17 @@ Tessin
 
 0
 
-11
+1
 
 CH insgesamt
 
-20
+24
+
+7
 
 2
 
-2
-
-119
+117
 
 9
 
@@ -1471,23 +1470,23 @@ Genf
 Wallis
 Waadt
 
-8
-2
+16
+10
 3
 3
 
-18
-8
+21
+11
 2
 8
 
-44
-17
+53
+26
 6
 21
 
-2
-0
+6
+4
 0
 2
 
@@ -1648,23 +1647,23 @@ Zug
 
 Tessin
 
-1
+5
 
 4
 
-11
+12
 
-1
+2
 
 CH insgesamt
 
-34
+46
 
-65
+68
 
-215
+225
 
-11
+16
 
 10
 
@@ -1689,23 +1688,23 @@ Genf
 Wallis
 Waadt
 
-153
-60
+169
+76
 15
 78
 
-112
-46
+127
+61
 15
 51
 
-74
-31
+83
+40
 11
 32
 
-4
-3
+8
+7
 1
 0
 
@@ -1868,21 +1867,21 @@ Tessin
 
 23
 
-23
+24
 
-12
+14
 
-1
+0
 
 CH insgesamt
 
-643
+659
 
-481
+497
 
-330
+341
 
-26
+29
 
 11
 
@@ -1897,28 +1896,35 @@ Physikalische
 Medizin und
 Rehabilitation
 
+Plastische,
+Rekonstruktive
+und Ästhetische
+Chirurgie
+
+Pneumologie
+
 Westschweiz
 Genf
 Wallis
 Waadt
 
-0
-0
+1
+1
 0
 0
 
-20
-7
+29
+16
 6
 7
 
-46
-20
+50
+24
 3
 23
 
-52
-18
+53
+19
 12
 22
 
@@ -2075,13 +2081,12 @@ Zug
 0
 0
 1
-2
 
 Tessin
 
 0
 
-4
+11
 
 5
 
@@ -2089,22 +2094,15 @@ Tessin
 
 CH insgesamt
 
-4
+5
 
-63
+79
 
-111
+115
 
-169
+170
 
 12
-
-Plastische,
-Rekonstruktive
-und Ästhetische
-Chirurgie
-
-Pneumologie
 
 832.103
 
@@ -2127,23 +2125,23 @@ Genf
 Wallis
 Waadt
 
-317
-116
+392
+191
 48
 153
 
-3
-0
+8
+5
 1
 2
 
-534
-278
+582
+326
 32
 224
 
-80
-38
+108
+66
 18
 24
 
@@ -2304,21 +2302,21 @@ Zug
 
 Tessin
 
-66
+82
 
 2
 
-53
+66
 
-7
+10
 
-1110
+1201
 
-11
+16
 
-2071
+2132
 
-195
+226
 
 CH insgesamt
 
@@ -2342,23 +2340,23 @@ Genf
 Wallis
 Waadt
 
-3
-1
+4
+2
 0
 2
 
-0
-0
+1
+1
 0
 0
 
-56
-31
+71
+46
 10
 15
 
-2
-1
+5
+4
 0
 1
 
@@ -2523,31 +2521,31 @@ Tessin
 
 0
 
-17
-
-0
-
-CH insgesamt
-
-8
+9
 
 1
 
-303
+CH insgesamt
 
-21
+9
+
+2
+
+310
+
+25
 
 14
 
 Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
 zu Lasten der obligatorischen Krankenpflegeversicherung
 
+832.103
+
 Urologie
 
 Zahnärzte und
 Zahnärztinnen
-
-832.103
 
 Chiropraktoren und Apotheker und
 Chiropraktorinnen Apothekerinnen
@@ -2557,8 +2555,8 @@ Genf
 Wallis
 Waadt
 
-44
-18
+45
+19
 7
 19
 
@@ -2734,7 +2732,7 @@ Zug
 
 Tessin
 
-7
+8
 
 190
 
@@ -2742,7 +2740,7 @@ Tessin
 
 174
 
-155
+157
 
 3920
 
@@ -2973,6 +2971,8 @@ CH insgesamt
 Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
 zu Lasten der obligatorischen Krankenpflegeversicherung
 
+832.103
+
 Ergotherapeuten
 und Ergotherapeutinnen
 
@@ -2981,8 +2981,6 @@ Ergotherapie
 
 Logopäden und
 Logopädinnen
-
-832.103
 
 Organisationen
 der Krankenpflege und Hilfe
@@ -3286,6 +3284,7 @@ Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit
 zu Lasten der obligatorischen Krankenpflegeversicherung
 
 Anhang 29
+(Art. 2)
 
 Versorgungsdichte pro 100 000 Einwohner und Einwohnerinnen
 Allergologie
@@ -3303,23 +3302,23 @@ Genf
 Wallis
 Waadt
 
-1.0
-1.6
+2.2
+5.6
 0.4
 0.8
 
 46.2
-49.3
+49.5
 44.8
 44.7
 
-8.2
-11.9
+10.0
+17.8
 1.8
 8.5
 
-0.6
-0.9
+1.0
+2.1
 0.0
 0.6
 
@@ -3482,26 +3481,25 @@ Tessin
 
 0.0
 
-37.9
+38.9
 
-6.6
+7.9
 
-1.3
+1.6
 
 CH insgesamt
 
-0.3
+0.5
 
 49.5
 
-4.7
+5.1
 
-0.5
+0.6
 
 9
 
-Fassung gemäss Ziff. II der V vom 25. Mai 2005, in Kraft seit 4. Juli 2005
-(AS 2005 2353).
+Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1727).
 
 19
 
@@ -3524,23 +3522,23 @@ Genf
 Wallis
 Waadt
 
-0.1
-0.2
+0.4
+0.9
 0.4
 0.0
 
-9.7
-12.2
+10.9
+15.9
 7.1
 9.3
 
-6.7
-10.0
+7.5
+12.6
 2.5
 6.3
 
-2.4
-3.5
+3.0
+5.4
 1.1
 2.3
 
@@ -3703,21 +3701,21 @@ Tessin
 
 0.0
 
-9.8
+10.7
 
-6.0
+5.7
 
-2.5
+2.8
 
 CH insgesamt
 
-0.1
+0.2
 
-8.3
+8.6
 
-4.5
+4.6
 
-1.3
+1.4
 
 20
 
@@ -3742,23 +3740,23 @@ Genf
 Wallis
 Waadt
 
-3.8
-5.1
+4.6
+7.7
 3.2
 3.2
 
-18.0
-25.0
+19.4
+29.4
 9.9
 17.0
 
-1.5
-2.8
+2.1
+4.4
 0.7
 1.1
 
-0.6
-1.2
+1.0
+2.6
 0.4
 0.3
 
@@ -3919,23 +3917,23 @@ Zug
 
 Tessin
 
-3.8
+4.4
 
 15.2
 
-1.3
+1.6
 
-0.3
+0.0
 
 CH insgesamt
 
-3.0
+3.2
 
-14.0
+14.2
 
-0.8
+0.9
 
-0.2
+0.3
 
 21
 
@@ -3956,23 +3954,23 @@ Genf
 Wallis
 Waadt
 
-0.1
-0.0
+0.5
+1.4
 0.0
 0.2
 
-43.1
-66.6
+44.3
+70.3
 25.7
 35.2
 
-0.4
-0.0
+1.3
+3.0
 0.0
 0.8
 
-8.0
-11.0
+9.3
+15.0
 3.9
 7.9
 
@@ -4133,23 +4131,23 @@ Zug
 
 Tessin
 
-0.6
+0.3
 
-41.1
+43.6
 
-0.0
+0.3
 
 4.7
 
 CH insgesamt
 
-0.2
+0.3
 
-30.9
+31.2
 
-0.2
+0.4
 
-4.6
+4.9
 
 22
 
@@ -4179,18 +4177,18 @@ Waadt
 0.4
 0.6
 
-16.2
-23.4
+18.3
+30.1
 9.2
 14.5
 
-6.2
-7.5
+7.4
+11.2
 1.8
 7.2
 
-0.4
 0.7
+1.6
 0.4
 0.2
 
@@ -4351,11 +4349,11 @@ Zug
 
 Tessin
 
+0.9
+
+12.0
+
 0.6
-
-12.6
-
-1.6
 
 0.3
 
@@ -4363,9 +4361,9 @@ CH insgesamt
 
 0.6
 
-10.9
+11.3
 
-4.5
+4.6
 
 0.3
 
@@ -4392,23 +4390,23 @@ Genf
 Wallis
 Waadt
 
+0.4
+1.2
+0.0
+0.2
+
 0.1
 0.0
 0.0
 0.2
 
-0.1
-0.0
-0.0
-0.2
-
-1.6
-1.9
+2.2
+3.7
 1.1
 1.7
 
-0.6
-0.5
+1.2
+2.3
 1.1
 0.5
 
@@ -4573,19 +4571,19 @@ Tessin
 
 0.0
 
-3.5
-
 0.3
+
+1.6
 
 CH insgesamt
 
-0.0
+0.1
 
 0.0
 
 1.6
 
-0.5
+0.6
 
 24
 
@@ -4607,23 +4605,23 @@ Genf
 Wallis
 Waadt
 
-1.3
-1.9
+1.5
+2.6
 0.7
 1.2
 
-3.2
-4.0
+3.9
+6.1
 2.1
 3.2
 
-0.1
-0.0
+0.4
+0.9
 0.0
 0.3
 
-11.2
-14.0
+12.4
+17.8
 5.3
 12.0
 
@@ -4786,9 +4784,9 @@ Tessin
 
 1.3
 
-3.5
+3.8
 
-0.3
+0.6
 
 7.3
 
@@ -4796,11 +4794,11 @@ CH insgesamt
 
 0.9
 
-2.9
+3.0
 
-0.1
+0.2
 
-8.7
+8.9
 
 25
 
@@ -4824,23 +4822,23 @@ Genf
 Wallis
 Waadt
 
-8.2
-10.7
+9.3
+14.3
 5.3
 7.9
 
-5.4
-7.2
+6.1
+9.3
 3.9
 4.9
 
-0.3
-0.7
+0.6
+1.6
 0.4
 0.0
 
-0.0
-0.0
+0.1
+0.2
 0.0
 0.0
 
@@ -4862,7 +4860,7 @@ Solothurn
 5.4
 4.4
 5.9
-4.8
+.8
 3.3
 
 0.6
@@ -5001,19 +4999,19 @@ Zug
 
 Tessin
 
-7.3
+7.6
 
-3.8
+4.4
 
-0.3
+0.0
 
 0.0
 
 CH insgesamt
 
-6.5
+6.7
 
-4.5
+4.6
 
 0.4
 
@@ -5045,23 +5043,23 @@ Genf
 Wallis
 Waadt
 
-1.5
-1.6
+2.1
+3.7
 2.1
 1.1
 
-3.4
-4.7
+3.7
+5.6
 1.1
 3.5
 
-3.8
-4.2
+3.9
+4.4
 4.2
 3.4
 
-23.3
-27.1
+28.8
+44.6
 16.9
 23.6
 
@@ -5222,23 +5220,23 @@ Zug
 
 Tessin
 
-1.3
+3.5
 
 1.6
 
 2.8
 
-20.9
+25.9
 
 CH insgesamt
 
-0.9
+1.1
 
-1.5
+1.6
 
 2.3
 
-15.0
+16.2
 
 27
 
@@ -5262,23 +5260,23 @@ Genf
 Wallis
 Waadt
 
-0.2
-0.0
+0.6
+1.2
 0.4
 0.3
 
-39.3
-65.0
+42.8
+76.2
 11.3
 34.5
 
-5.9
-8.9
+7.9
+15.4
 6.3
 3.7
 
-0.2
-0.2
+0.3
+0.5
 0.0
 0.3
 
@@ -5441,19 +5439,19 @@ Tessin
 
 0.6
 
-16.7
+20.9
 
-2.2
+3.2
 
 0.0
 
 CH insgesamt
 
-0.1
+0.2
 
-28.0
+28.8
 
-2.6
+3.1
 
 0.1
 
@@ -5476,23 +5474,23 @@ Genf
 Wallis
 Waadt
 
-0.0
-0.0
-0.0
-0.0
-
-4.1
-7.2
-3.5
-2.3
-
 0.1
 0.2
 0.0
+0.0
+
+5.2
+10.7
+3.5
+2.3
+
+0.4
+0.9
+0.0
 0.2
 
-3.2
-4.2
+3.3
+4.4
 2.5
 2.9
 
@@ -5655,17 +5653,17 @@ Tessin
 
 0.0
 
-5.4
+2.8
 
-0.0
+0.3
 
-2.2
+2.5
 
 CH insgesamt
 
 0.0
 
-4.1
+4.2
 
 0.3
 
