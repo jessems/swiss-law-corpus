@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.212"
 title: "Kantonsratsbeschluss betreffend Bewilligung von Personalstellen in den Jahren 2005 – 2008"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/111363/de"
+version: "2006-05-10"
+source: "https://www.lexfind.ch/tolv/111369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20726"
 format: "pdf"
 ---
@@ -47,11 +47,16 @@ BGS 154.21
 2)
 
 1
-1. 1. 2006 - 30
+2. A. – 1. 1. 2007 – 0
 
 154.212
-g) das gesamte Personal der sich am Pilotprojekt zur Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget «Pragma» beteiligenden Ämter und Abteilungen (Stand 1. Januar 2005: 55,4 Stellen).
+g) das gesamte Personal der sich am Pilotprojekt zur Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget «Pragma» beteiligenden Ämter und Abteilungen (Stand 1. Januar 2005: 55,4 Stellen).1)
 §2
 Dieser Beschluss tritt am 1. Januar 2005 in Kraft.
 
+1)
+
 2
+
+Mit RRB vom 10. Mai 2005 wurden 26.80 Personaleinheiten vom KRB ausgenommen. Der neue Bestand
+der Stelleneinheiten in den Pragma-Ämtern beträgt 82.2 Stellen.
