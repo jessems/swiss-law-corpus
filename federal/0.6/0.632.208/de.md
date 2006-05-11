@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Übereinkommen vom 9. Dezember 2002 zur Gründung der Agentur für Internationale Handelsinformation und -kooperation (AITIC) als zwischenstaatliche Organisation (mit Anhang)"
 lang: "de"
-version: "2005-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20050630/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20050630-de-pdf-a.pdf"
+version: "2006-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20060512/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20060512-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 21. März 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. März 2004
 In Kraft getreten für die Schweiz am 30. April 2004
 
-(Stand am 2. August 2005)
+(Stand am 22. August 2006)
 
 Die Parteien an diesem Übereinkommen,
 in Anbetracht der zunehmenden Bedeutung des internationalen Handels als Motor
@@ -322,18 +322,19 @@ bei der Erreichung der Ziele dieses Übereinkommens gemäss Artikel 2, ob die
 Dienste der AITIC weiterhin nötig sind. Der Rat kann in der Folge entscheiden, das
 Übereinkommen aufzulösen. Bei der Auflösung wird das Vermögen der AITIC
 unter die gegenwärtigen und früheren Gebermitglieder verteilt, und zwar im Verhältnis zum Gesamtbeitrag jedes Mitglieds an den Haushalt der AITIC.
-
-7
-
-0.632.208
 Art. 16
-
-Zolltarife
 
 Zustimmung zur Bindung und Inkrafttreten
 
 1. Dieses Übereinkommen liegt vom 9. Dezember 2002 bis zum 31. Dezember
 2003 für jedes WTO-Mitglied und jeden Staat oder jedes unabhängige Zollgebiet in
+
+7
+
+0.632.208
+
+Zolltarife
+
 einem Beitrittsverfahren zur WTO zur Unterzeichnung auf. Sie können ihre Zustimmung, gebunden zu sein, erklären durch:
 (a) Unterschrift; oder
 (b) Unterschrift unter Vorbehalt der Ratifizierung, Annahme oder Genehmigung.
@@ -365,19 +366,19 @@ nicht vor dem Datum gemäss Paragraph 1 von Artikel 16 hinterlegt haben.
 2. Jeder andere Staat oder jedes unabhängige Zollgebiet kann diesem Übereinkommen nach zwischen ihm und der AITIC ausgehandelten Umständen und Voraussetzungen beitreten.
 3. Die Beitrittsurkunden sind beim Depositar zu hinterlegen. Der Beitritt wird am
 30. Tag nach dem Datum wirksam, an dem die Beitrittsurkunde hinterlegt wurde.
+Art. 18
+
+Vorbehalte
+
+Vorbehalte zu Bestimmungen dieses Übereinkommens sind nicht zulässig.
 
 8
 
 Gründung der AITIC als zwischenstaatliche Organisation - Übereink.
 
-Art. 18
+Art. 19
 
 0.632.208
-
-Vorbehalte
-
-Vorbehalte zu Bestimmungen dieses Übereinkommens sind nicht zulässig.
-Art. 19
 
 Anhänge
 
@@ -391,6 +392,7 @@ Depositar und Registrierung
 Charta der Vereinten Nationen4 registriert.
 Geschehen zu Genf am 9. Dezember 2002, in einer einzigen Ausfertigung, in englischer, französischer und spanischer Sprache, wobei die drei Texte in gleicher Weise
 authentisch sind.
+
 (Es folgen die Unterschriften)
 
 4
@@ -456,7 +458,7 @@ Wechselkursen vom 12. Sept. 2002. Es handelt sich ausschliesslich um Richtwerte.
 
 Gründung der AITIC als zwischenstaatliche Organisation - Übereink.
 
-Geltungsbereich am 30. Juni 2005
+Geltungsbereich am 12. Mai 20065
 Vertragsstaaten
 
 Ratifikation
@@ -464,10 +466,11 @@ Beitritt (B)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Afghanistan
 Algerien
+Antigua und Barbuda
 Äthiopien
 Barbados
 Benin
@@ -475,9 +478,13 @@ Bhutan
 Bolivien
 Burundi
 Dänemark
+Dominica
 Dominikanische Republik
+Ecuador
 Finnland
+Gabun
 Gambia
+Georgien
 Guatemala
 Guinea
 Guyana
@@ -499,18 +506,12 @@ Mongolei
 Montenegro
 Mosambik
 Nicaragua
-Niederlande
-Nigeria
-Ruanda
-Sambia
-Samoa
-Schweden
-Schweiz
-Sri Lanka
 
 22. Dezember 2004 U
 10. Januar
 2003 U
+6. Oktober
+2005 B
 9. Dezember 2002 U
 31. Dezember 2004 U
 14. Februar
@@ -520,10 +521,17 @@ Sri Lanka
 19. Juni
 2003 U
 9. Dezember 2002 U
+19. Oktober
+2005 B
 9. Dezember 2002 U
+11. November 2005
 4. Februar
 2005
+10. Mai
+2006 B
 24. November 2003 U
+10. April
+2006 B
 13. Dezember 2004 U
 20. Oktober
 2003 U
@@ -558,103 +566,86 @@ Sri Lanka
 2004 U
 10. Oktober
 2003 U
-22. Januar
-2004
-31. Januar
-2003 U
-17. Dezember 2004 U
-9. Dezember 2002 U
-17. Juni
-2005 B
-20. Dezember 2002
-12. März
-2004
-20. Mai
-2003 U
 
 21. Januar
+2005
 30. April
+2004
+5. November 2005
 30. April
+2004
 30. Januar
+2005
 30. April
+2004
 30. April
+2004
 30. April
+2004
 30. April
+2004
 30. April
+2004
+18. November 2005
 30. April
+2004
+11. Dezember 2005
 6. März
+2005
+9. Juni
+2006
 30. April
+2004
+10. Mai
+2006
 12. Januar
+2005
 30. April
+2004
 30. April
+2004
 30. April
+2004
 30. April
+2004
 30. April
+2004
 22. Januar
+2005
 30. April
+2004
 30. April
+2004
 30. April
+2004
 30. April
+2004
 30. April
+2004
 12. Januar
+2005
 14. Juli
+2005
 30. April
+2004
 30. April
+2004
 16. Januar
+2005
 17. April
+2005
 2. Juli
+2005
 30. April
+2004
 30. April
-30. April
-30. April
-16. Januar
-30. April
-17. Juli
-30. April
-30. April
-30. April
+2004
 
-2005
-2004
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-2005
-2004
-2004
-2004
-2004
-2004
-2005
-2005
-2004
-2004
-2005
-2005
-2005
-2004
-2004
-2004
-2004
-2005
-2004
-2005
-2004
-2004
-2004
+5
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 11
 
 0.632.208
@@ -668,9 +659,17 @@ Beitritt (B)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Niederlande
+Nigeria
+Ruanda
 St. Lucia
+Sambia
+Samoa
+Schweden
+Schweiz
+Sri Lanka
 Togo
 Tschad
 Uganda
@@ -678,8 +677,21 @@ Vanuatu
 Vereinigtes Königreich
 Zentralafrikanische Republik
 
+22. Januar
+2004
+31. Januar
+2003 U
+17. Dezember 2004 U
 21. Juni
 2005 B
+9. Dezember 2002 U
+17. Juni
+2005 B
+20. Dezember 2002
+12. März
+2004
+20. Mai
+2003 U
 9. Dezember 2002 U
 28. April
 2004 U
@@ -690,7 +702,15 @@ Zentralafrikanische Republik
 30. März
 2005 B
 
+30. April
+30. April
+16. Januar
 21. Juli
+30. April
+17. Juli
+30. April
+30. April
+30. April
 30. April
 28. Mai
 12. Januar
@@ -700,7 +720,15 @@ Zentralafrikanische Republik
 
 12
 
+2004
+2004
 2005
+2005
+2004
+2005
+2004
+2004
+2004
 2004
 2004
 2005

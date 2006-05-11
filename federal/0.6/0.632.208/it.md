@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Accordo del 9 dicembre 2002 che istituisce in organizzazione intergovernativa l'Agenzia di cooperazione e d'informazione per il commercio internazionale (ACICI) (con all.)"
 lang: "it"
-version: "2005-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20050630/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20050630-it-pdf-a.pdf"
+version: "2006-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20060512/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20060512-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 21 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 12 marzo 2004
 Entrato in vigore per la Svizzera il 30 aprile 2004
 
-(Stato 2 agosto 2005)
+(Stato 22 agosto 2006)
 
 Le Parti al presente Accordo
 prendendo atto dell’importanza crescente del commercio internazionale quale motore
@@ -479,11 +479,11 @@ Nota: le equivalenze in franchi svizzeri sono basate sui tassi di cambio medi de
 
 10
 
-0.632.208
-
 Istituzione dell'ACICI in organizzazione intergovernativa – Acc.
 
-Campo d’applicazione il 30 giugno 2005
+0.632.208
+
+Campo d'applicazione il 12 maggio 20065
 Stati partecipanti
 
 Ratifica
@@ -493,6 +493,7 @@ di ratificazione (F)
 
 Afghanistan
 Algeria
+Antigua e Barbuda
 Barbados
 Benin
 Bhutan
@@ -503,9 +504,13 @@ Capo Verde
 Ciad
 Congo (Brazzaville)
 Danimarca
+Dominica
+Ecuador
 Etiopia
 Finlandia
+Gabon
 Gambia
+Georgia
 Giamaica
 Giordania
 Guatemala
@@ -521,21 +526,14 @@ Maurizio
 Moldova
 Mongolia
 Montenegro
-Mozambicoa
+Mozambico
 Nicaragua
 Nigeria
 Paesi Bassi
-Regno Unito
-Rep. Centrafricana
-Repubblica Dominicana
-Ruanda
-Saint Lucia
-Samoa
-Sri Lanka
-Svezia
 
 22 dicembre
 10 gennaio
+6 ottobre
 31 dicembre
 14 febbraio
 9 dicembre
@@ -546,9 +544,13 @@ Svezia
 28 aprile
 3 febbraio
 9 dicembre
+19 ottobre
+11 novembre
 9 dicembre
 4 febbraio
+10 maggio
 24 novembre
+10 aprile
 23 dicembre
 7 luglio
 13 dicembre
@@ -568,19 +570,14 @@ Svezia
 10 ottobre
 31 gennaio
 22 gennaio
-8 febbraio
-30 marzo
-9 dicembre
-17 dicembre
-21 giugno
-17 giugno
-20 maggio
-20 dicembre
+
+5
 
 Entrata in vigore
 
 2004 F
 2003 F
+2005 A
 2004 F
 2003 F
 2002 F
@@ -591,9 +588,13 @@ Entrata in vigore
 2004 F
 2003 F
 2002 F
+2005 A
+2005
 2002 F
 2005
+2006 A
 2003 F
+2006 A
 2004 F
 2003 F
 2004 F
@@ -613,17 +614,10 @@ Entrata in vigore
 2003 F
 2003 F
 2004
-2005
-2005 A
-2002 F
-2004 F
-2005 A
-2005 A
-2003 F
-2002
 
 21 gennaio
 30 aprile
+5 novembre
 30 gennaio
 30 aprile
 30 aprile
@@ -634,9 +628,13 @@ Entrata in vigore
 28 maggio
 30 aprile
 30 aprile
+18 novembre
+11 dicembre
 30 aprile
 6 marzo
+9 giugno
 30 aprile
+10 maggio
 22 gennaio
 30 aprile
 12 gennaio
@@ -656,19 +654,11 @@ Entrata in vigore
 30 aprile
 30 aprile
 30 aprile
-10 marzo
-29 aprile
-30 aprile
-16 gennaio
-21 luglio
-17 luglio
-30 aprile
-30 aprile
 
 2005
 2004
 2005
-2004
+2005
 2004
 2004
 2004
@@ -679,7 +669,12 @@ Entrata in vigore
 2004
 2004
 2005
+2005
 2004
+2005
+2006
+2004
+2006
 2005
 2004
 2005
@@ -699,14 +694,10 @@ Entrata in vigore
 2004
 2004
 2004
-2005
-2005
-2004
-2005
-2005
-2005
-2004
-2004
+
+Una versione del campo d'applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 11
 
 0.632.208
@@ -720,6 +711,14 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Regno Unito
+Rep. Centrafricana
+Repubblica Dominicana
+Ruanda
+Saint Lucia
+Samoa
+Sri Lanka
+Svezia
 Svizzera
 Togo
 Uganda
@@ -727,6 +726,14 @@ Vanuatu
 Yemen
 Zambia
 
+8 febbraio
+30 marzo
+9 dicembre
+17 dicembre
+21 giugno
+17 giugno
+20 maggio
+20 dicembre
 12 marzo
 9 dicembre
 13 dicembre
@@ -738,6 +745,14 @@ Zambia
 
 Entrata in vigore
 
+2005
+2005 A
+2002 F
+2004 F
+2005 A
+2005 A
+2003 F
+2002
 2004
 2002 F
 2004 F
@@ -745,6 +760,14 @@ Entrata in vigore
 2003 F
 2002 F
 
+10 marzo
+29 aprile
+30 aprile
+16 gennaio
+21 luglio
+17 luglio
+30 aprile
+30 aprile
 30 aprile
 30 aprile
 12 gennaio
@@ -752,6 +775,14 @@ Entrata in vigore
 30 aprile
 30 aprile
 
+2005
+2005
+2004
+2005
+2005
+2005
+2004
+2004
 2004
 2004
 2005

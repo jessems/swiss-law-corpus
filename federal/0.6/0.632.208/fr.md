@@ -4,8 +4,8 @@ sr: "0.632.208"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/568"
 title: "Accord du 9 décembre 2002 instituant l'Agence de coopération et d'information pour le commerce international (ACICI) en tant qu'organisation intergouvernementale (avec annexe)"
 lang: "fr"
-version: "2005-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20050630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20050630-fr-pdf-a.pdf"
+version: "2006-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/568/20060512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-568-20060512-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,14 +22,13 @@ Approuvé par l’Assemblée fédérale le 21 mars 20031
 Instrument de ratification déposé par la Suisse le 12 mars 2004
 Entré en vigueur pour la Suisse le 30 avril 2004
 
-(Etat le 2 août 2005)
+(Etat le 22 août 2006)
 
 Les Parties au présent Accord,
 prenant note de l’importance grandissante du commerce international en tant que
 moteur de la croissance et du développement et du potentiel qu’il offre pour contribuer à lutter contre la pauvreté,
 prenant note en outre de l’importance du renforcement des capacités et de la coopération technique liés au commerce pour une participation accrue des pays en développement au système commercial multilatéral,
-réaffirmant leur attachement à un système commercial multilatéral équitable et auquel l’ensemble des Etats de l’Organisation mondiale du commerce2 (OMC)
-participerait,
+réaffirmant leur attachement à un système commercial multilatéral équitable et auquel l’ensemble des Etats de l’Organisation mondiale du commerce2 (OMC) participerait,
 reconnaissant qu’il importe de renforcer la capacité des pays en développement et
 des pays dont l’économie est en transition disposant de ressources limitées, y compris les petites économies vulnérables, la priorité étant donnée aux pays les moins
 avancés et aux pays sans représentation à Genève, de participer de manière effective
@@ -85,15 +84,13 @@ politique commerciale et le système commercial multilatéral;
 (b) en aidant les Membres participants, dans la poursuite de leurs objectifs de
 politique commerciale, à se préparer en vue des négociations et des autres
 activités de l’OMC; et
-(c) en diffusant des informations et des analyses à l’intention des Membres
-participants sur les négociations, les activités en matière de politique commerciale multilatérale et la coopération technique et le renforcement des capacités liés au commerce dans le cadre de l’OMC, compte tenu des dispositions de l’art. 4.
+(c) en diffusant des informations et des analyses à l’intention des Membres participants sur les négociations, les activités en matière de politique commerciale multilatérale et la coopération technique et le renforcement des capacités liés au commerce dans le cadre de l’OMC, compte tenu des dispositions de l’art. 4.
 Art. 3
 
 Fonctions
 
 1. L’ACICI aura pour fonction:
-(a) d’observer les faits nouveaux intervenant dans l’évolution du système
-commercial multilatéral, les négociations et les autres travaux de l’OMC de
+(a) d’observer les faits nouveaux intervenant dans l’évolution du système commercial multilatéral, les négociations et les autres travaux de l’OMC de
 façon à fournir des renseignements et des conseils à ce sujet aux Membres
 participants;
 
@@ -475,7 +472,7 @@ Agence de coopération et d'information pour le commerce international - Ac.
 
 0.632.208
 
-Champ d’application le 30 juin 2005
+Champ d’application le 12 mai 20064
 Etats parties
 
 Ratification
@@ -484,8 +481,11 @@ Signature sans
 réserve de ratification
 (Si)
 
+Entrée en vigueur
+
 Afghanistan
 Algérie
+Antigua-et-Barbuda
 Barbade
 Bénin
 Bhoutan
@@ -495,9 +495,13 @@ Cambodge
 Cap-Vert
 Congo (Brazzaville)
 Danemark
+Dominique
+Equateur
 Ethiopie
 Finlande
+Gabon
 Gambie
+Géorgie
 Guatemala
 Guinée
 Guyana
@@ -517,17 +521,10 @@ Mozambique
 Nicaragua
 Nigéria
 Ouganda
-Pays-Bas
-République centrafricaine
-République dominicaine
-Royaume-Uni
-Rwanda
-Sainte-Lucie
-Samoa
-Sri Lanka
 
 22 décembre
 10 janvier
+6 octobre
 31 décembre
 14 février
 9 décembre
@@ -537,9 +534,13 @@ Sri Lanka
 12 novembre
 3 février
 9 décembre
+19 octobre
+11 novembre
 9 décembre
 4 février
+10 mai
 24 novembre
+10 avril
 13 décembre
 20 octobre
 13 septembre
@@ -559,61 +560,10 @@ Sri Lanka
 10 octobre
 31 janvier
 13 décembre
-22 janvier
-30 mars
-9 décembre
-8 février
-17 décembre
-21 juin
-17 juin
-20 mai
-
-Entrée en vigueur
-
-2004 Si
-2003 Si
-2004 Si
-2003 Si
-2002 Si
-2002 Si
-2003 Si
-2003 Si
-2003 Si
-2003 Si
-2002 Si
-2002 Si
-2005
-2003 Si
-2004 Si
-2003 Si
-2003 Si
-2002 Si
-2002 Si
-2004
-2004 Si
-2003 Si
-2004 Si
-2005 A
-2003 Si
-2003 Si
-2004
-2005
-2005 A
-2004 Si
-2003 Si
-2003 Si
-2004 Si
-2004
-2005 A
-2002 Si
-2005
-2004 Si
-2005 A
-2005 A
-2003 Si
 
 21 janvier
 30 avril
+5 novembre
 30 janvier
 30 avril
 30 avril
@@ -623,9 +573,13 @@ Entrée en vigueur
 30 avril
 30 avril
 30 avril
+18 novembre
+11 décembre
 30 avril
 6 mars
+9 juin
 30 avril
+10 mai
 12 janvier
 30 avril
 30 avril
@@ -645,19 +599,52 @@ Entrée en vigueur
 30 avril
 30 avril
 12 janvier
-30 avril
-29 avril
-30 avril
-10 mars
-16 janvier
-21 juillet
-17 juillet
-30 avril
+
+4
+
+2004 Si
+2003 Si
+2005 A
+2004 Si
+2003 Si
+2002 Si
+2002 Si
+2003 Si
+2003 Si
+2003 Si
+2003 Si
+2002 Si
+2005 A
+2005
+2002 Si
+2005
+2006 A
+2003 Si
+2006 A
+2004 Si
+2003 Si
+2003 Si
+2002 Si
+2002 Si
+2004
+2004 Si
+2003 Si
+2004 Si
+2005 A
+2003 Si
+2003 Si
+2004
+2005
+2005 A
+2004 Si
+2003 Si
+2003 Si
+2004 Si
 
 2005
 2004
 2005
-2004
+2005
 2004
 2004
 2004
@@ -667,7 +654,12 @@ Entrée en vigueur
 2004
 2004
 2005
+2005
 2004
+2005
+2006
+2004
+2006
 2005
 2004
 2004
@@ -687,14 +679,10 @@ Entrée en vigueur
 2004
 2004
 2005
-2004
-2005
-2004
-2005
-2005
-2005
-2005
-2004
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 11
 
 0.632.208
@@ -709,6 +697,14 @@ Signature sans
 réserve de ratification
 (Si)
 
+Pays-Bas
+République centrafricaine
+République dominicaine
+Royaume-Uni
+Rwanda
+Sainte-Lucie
+Samoa
+Sri Lanka
 Suède
 Suisse
 Tchad
@@ -717,6 +713,14 @@ Vanuatu
 Yémen
 Zambie
 
+22 janvier
+30 mars
+9 décembre
+8 février
+17 décembre
+21 juin
+17 juin
+20 mai
 20 décembre
 12 mars
 28 avril
@@ -729,6 +733,14 @@ Zambie
 
 Entrée en vigueur
 
+2004
+2005 A
+2002 Si
+2005
+2004 Si
+2005 A
+2005 A
+2003 Si
 2002
 2004
 2004 Si
@@ -738,6 +750,14 @@ Entrée en vigueur
 2002 Si
 
 30 avril
+29 avril
+30 avril
+10 mars
+16 janvier
+21 juillet
+17 juillet
+30 avril
+30 avril
 30 avril
 28 mai
 30 avril
@@ -745,6 +765,14 @@ Entrée en vigueur
 30 avril
 30 avril
 
+2004
+2005
+2004
+2005
+2005
+2005
+2005
+2004
 2004
 2004
 2004
