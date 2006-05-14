@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "747.4"
 title: "Verordnung über das Stationieren von Schiffen"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/121951/de"
+version: "2006-05-15"
+source: "https://www.lexfind.ch/tolv/121954/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22026"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ planung, des Natur- und Heimatschutzes, der Fischerei und der öffentlichen Schi
 § 6. 1 Das Verfahren richtet sich nach den Bestimmungen des Verfahren
 Wasserwirtschaftsgesetzes und der Konzessionsverordnung. Gesuche
 sind mit den erforderlichen Unterlagen der Baudirektion einzureichen.
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 1
 
@@ -52,8 +52,7 @@ sind mit den erforderlichen Unterlagen der Baudirektion einzureichen.
 Stationierungsverordnung
 
 2 Die Baudirektion holt die Stellungnahmen der Gemeinde, der
-Sicherheitsdirektion5 und der öffentlichen Schiffahrt ein und setzt sich
-mit der Volkswirtschaftsdirektion4 ins Einvernehmen.
+Sicherheitsdirektion und der öffentlichen Schifffahrt ein.4
 
 Gebührenpflicht
 
@@ -98,19 +97,21 @@ und Abschreibung der Anlagen nicht übersteigen.
 ein um höchstens 10% höheres Entgelt als von Gemeindeeinwohnern
 erhoben werden.
 
+Entgelt
+bei anderen
+mehrplätzigen
+Anlagen
+
+§ 13. Das Entgelt für die Benützung von Liegeplätzen in privaten
+mehrplätzigen Stationierungsanlagen darf die Gesamtkosten der Anlage
+einschliesslich der Aufwendungen für den Kapitaldienst, die Verwaltung und die erforderlichen Rückstellungen sowie eines angemessenen
+Unternehmensgewinnes anteilmässig nicht übersteigen. Allfällige zusätzliche Dienstleistungen müssen separat verrechnet werden.
 2
 
 Stationierungsverordnung
 
 747.4
 
-§ 13. Das Entgelt für die Benützung von Liegeplätzen in privaten Entgelt
-mehrplätzigen Stationierungsanlagen darf die Gesamtkosten der bei anderen
-Anlage einschliesslich der Aufwendungen für den Kapitaldienst, die mehrplätzigen
-Anlagen
-Verwaltung und die erforderlichen Rückstellungen sowie eines angemessenen Unternehmensgewinnes anteilmässig nicht übersteigen.
-Allfällige zusätzliche Dienstleistungen müssen separat verrechnet
-werden.
 § 14. 1 Die Zuteilung von Liegeplätzen kann dem Benützer ent- Entzug von
 zogen werden, wenn sein Verhalten öffentlichen Interessen wider- Liegeplätzen
 spricht.
@@ -138,26 +139,20 @@ offen.
 der Reihenfolge der Warteliste.
 5 Stirbt der Benützer eines Bootsplatzes, kann der Platz auf Gesuch
 hin auf den Ehepartner oder auf die Kinder übertragen werden.
-
-1. 7. 06 - 53
+§ 17. Die Gemeinden und die Unterkonzessionäre führen ein Verzeichnis
+Verzeichnis über die ihrer Verwaltung unterstehenden Liegeplätze,
+das Angaben über die Art der Stationierungsanlage, über die Polizeinummer des Schiffes und über die Person des Benützers enthält. Das
+nachgeführte Verzeichnis samt Warteliste ist jedes Jahr auf den 1. April
+dem Amt für Gewässerschutz und Wasserbau und der kantonalen Seepolizei zu übergeben.
+§ 18. Der Baudirektion obliegt die Aufsicht über das Stationie- Aufsicht
+rungswesen.
+1. 10. 06 - 54
 
 3
 
 747.4
 
 Stationierungsverordnung
-
-Verzeichnis
-
-§ 17. Die Gemeinden und die Unterkonzessionäre führen ein
-Verzeichnis über die ihrer Verwaltung unterstehenden Liegeplätze,
-das Angaben über die Art der Stationierungsanlage, über die Polizeinummer des Schiffes und über die Person des Benützers enthält. Das
-nachgeführte Verzeichnis samt Warteliste ist jedes Jahr auf den 1. April
-dem Amt für Gewässerschutz und Wasserbau und der kantonalen Seepolizei zu übergeben.
-
-Aufsicht
-
-§ 18. Der Baudirektion obliegt die Aufsicht über das Stationierungswesen.
 
 V. Schlussbestimmung
 Inkrafttreten
@@ -176,10 +171,8 @@ Schiffen vom 23. April 1980 aufgehoben.
 OS 52, 265.
 LS 724.21.
 3 Vgl. GS V, 662.
-4 Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 641). In Kraft seit 1. August
-1998.
-5 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
-seit 1. Mai 2006.
+4 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 321; ABl 2006, 1062). In Kraft
+seit 15. Mai 2006.
 2
 
 4
