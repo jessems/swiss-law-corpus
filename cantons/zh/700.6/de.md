@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/128995/de"
+version: "2006-05-15"
+source: "https://www.lexfind.ch/tolv/128997/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ solche Anlagen sind jedoch bewilligungspflichtig in Kernzonen
 sowie im Geltungsbereich einer anderen Schutzanordnung oder
 eines Ortsbild- oder Denkmalschutzinventars;
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 1
 
@@ -130,7 +130,7 @@ j.
 Umweltverträglichkeitsbericht;
 k. Begründung für allfällige Ausnahmegesuche;
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 3
 
@@ -219,7 +219,7 @@ fügung zusammen.14
 überwiesen, welche sie zusammen mit ihrem eigenen Beschluss eröffnet. Ist keine Bewilligung der örtlichen Baubehörde nötig, erfolgt die
 Eröffnung durch die kantonale Leitstelle.14
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 5
 
@@ -304,7 +304,7 @@ gang des Gesuches, sobald die Unterlagen vollständig sind.
 2 Mit der Eingangsbestätigung wird den Gesuchstellenden und den
 weiteren Stellen das Datum bekannt gegeben, an welchem die Behandlungsfrist von 30 Tagen endet.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 7
 
@@ -367,7 +367,7 @@ halten.
 zu erteilen hatten, auf ihr Verlangen zu den sie betreffenden Kontrollen
 bei.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 9
 
@@ -405,6 +405,8 @@ LS 700.1.
 Kraft seit 1. Januar 2006.
 16 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
+17 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 317; ABl 2006, 1062). In Kraft
+seit 15. Mai 2006.
 2
 
 10
@@ -423,12 +425,12 @@ oder Genehmigung) weiterer, kantonaler Stellen (§ 318
 PBG2; § 7 BVV) bedarf;
 Spalte 2: die beantragenden Stellen mit folgenden Kurzbezeichnungen:
 ALN
-Amt für Landschaft und Natur (Volkswirtschaftsdirektion)
+Amt für Landschaft und Natur (Baudirektion17)
 ARV
 Amt für Raumordnung und Vermessung
 (Baudirektion)
 AWA
-Amt für Wirtschaft und Arbeit (Volkswirtschaftsdirektion)
+Amt für Wirtschaft und Arbeit (Baudirektion17)
 AWEL Amt für Abfall, Wasser, Energie und Luft
 (Baudirektion)
 GS
@@ -447,7 +449,7 @@ Beurteilung die abgekürzte Behandlungsfrist von 30 Tagen gemäss § 19 BVV gilt
 innert der für das ordentliche Verfahren geltenden Fristen angeordnet wird.
 b. Weitere Prüfungen und Bewilligungen auf Grund der Spezialgesetzgebung des Bundes und des Kantons bleiben vorbehalten.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 11
 
@@ -518,9 +520,10 @@ von 1.2.3 und 1.2.4)
 bewilligung (vor der Festsetzung einer
 (Fachstelle)9
 Nutzungszone)
-1.2.3 im Rahmen der Zuständigkeit der
+1.2.317 in Naturschutzgebieten, im Nahbereich von
 ALN
-Volkswirtschaftsdirektion nach 1.4.1 und 1.4.2 (Fachstelle)9
+Ufervegetation und im Bereich von Lebens(Fachstelle)
+räumen geschützter Pflanzen und Tiere
 1.2.4 Ausführung von Bodenrekultivierungen
 ALN
 (einschliesslich Geländeveränderungen)
@@ -551,7 +554,7 @@ ARV15
 1.4.1.6 – Archäologie
 ARV15
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 Baudirektion
 
@@ -565,7 +568,7 @@ Baudirektion
 
 Baudirektion
 ALN9
-ALN9
+ALN
 ALN
 ALN9
 
@@ -752,7 +755,7 @@ Abwasserreinigungsanlage oder durch Abtransport
 (Fachstelle)
 auf eine zentrale Abwasserreinigungsanlage
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 Baudirektion
 
@@ -971,7 +974,7 @@ Erdwärmenutzung (Erdsonden und Erdregister)
 
 Sondierbohrungen und Pumpversuche
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 Baudirektion
 
