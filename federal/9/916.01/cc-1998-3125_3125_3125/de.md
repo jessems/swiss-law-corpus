@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060401-de-pdf-a.pdf"
+version: "2006-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 11. April 2006)
+vom 7. Dezember 1998 (Stand am 23. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -395,10 +395,9 @@ stand einer Inlandleistung bilden.
 5 Ist die Einfuhr zum KZA an die Bedingung geknüpft, dass der Zollkontingent-
 
 anteilsinhaber die in einem bestimmten Mengenverhältnis stehende Inlandleistung
-im Verlauf der Kontingentsperiode erbringen muss, gilt für landwirtschaftliche
-
 20
 21
+
 22
 23
 
@@ -406,7 +405,10 @@ im Verlauf der Kontingentsperiode erbringen muss, gilt für landwirtschaftliche
 
 Fassung gemäss Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 5397).
-SR 611.01
+[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
+1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
+2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute die Finanzhaushaltverordnung
+vom 5. April 2006 (SR 611.01).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2005
 (AS 2003 5397).
 Eingefügt durch Ziff. I der V vom 26. Nov. 2003, in Kraft seit 1. Jan. 2004
@@ -416,6 +418,7 @@ Agrareinfuhrverordnung
 
 916.01
 
+im Verlauf der Kontingentsperiode erbringen muss, gilt für landwirtschaftliche
 Erzeugnisse bei der Einfuhr stets der KZA, auch wenn das Zollkontingent bereits
 ausgenützt ist.
 
@@ -5158,11 +5161,10 @@ Ziff. II der V vom 16. Okt. 2002 (AS 2002 3486), Ziff. II Abs. 1 der V vom
 Zusammenhang mit Abkommen vom 26. Oktober 2004 zwischen der Schweiz und der
 EG über landwirtschaftliche Verarbeitungserzeugnisse (AS 2005 503), Ziff. I der V vom
 10. Juni 2005 (AS 2005 2533), Ziff. I der V des BLW vom 27. Sept. 2005
-(AS 2005 4697), Ziff. II Abs. 1 der V vom 23. Nov. 2005 (AS 2005 5539), Ziff. I der
-V des EVD vom 1. März 2006 (AS 2006 803) sowie Anhang Ziff. 5 der V vom
-1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und weiterer Erlasse
-im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide, in Kraft seit
-1. April 2006 (AS 2006 867).
+(AS 2005 4697), Ziff. II Abs. 1 der V vom 23. Nov. 2005 (AS 2005 5539), Anhang
+Ziff. 5 der V vom 1. März 2006 über die Änderung der Anhänge zum Zolltarifgesetz und
+weiterer Erlasse im Zusammenhang mit dem Wegfall der Denaturierung von Brotgetreide
+(AS 2006 867) sowie Ziff. I der V des EVD vom 12. Mai 2006 (AS 2006 1993) .
 
 41
 
@@ -6032,34 +6034,39 @@ Kartoffeln, inklusive Saatkartoffeln,
 sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
 
+14.1
+14.1.1
+14.1.2
+14.2
+
+40
+41
+
+Vorübergehende Erhöhung des Zollkontingentes für 200640
+Vorübergehende Erhöhung des Zollkontingentes für 200641
+Kartoffelprodukte
+
 0701.1010
 9010
 0701.9010
 
 18 250
 
+0701.9010
+
+8 800
+
 0710.1010
 9021
 0712.9021
 1105.1011
-2011
-2001.9031
-2004.1012
 
 4 000
-
-14.1
-14.1.1
-14.2
-
-40
-
-Vorübergehende Erhöhung des Zollkontingentes für 200640
-Kartoffelprodukte
 
 5 000
 
 gültig ab 8. März 2006
+gültig ab 15. Mai 2006
 
 49
 
@@ -6086,6 +6093,9 @@ Zollkontingentes
 
 [1]
 
+2011
+2001. 9031
+2004. 1012
 1013
 1092
 1093
@@ -6148,9 +6158,6 @@ Zollkontingentes
 9020
 9021
 9090
-0704. 1010
-1011
-1020
 
 166 076
 [2]
@@ -6174,6 +6181,9 @@ Zollkontingentes
 
 [1]
 
+0704. 1010
+1011
+1020
 1021
 1090
 1091
@@ -6225,9 +6235,6 @@ Zollkontingentes
 2931
 2940
 2941
-2950
-2951
-2960
 
 51
 
@@ -6250,6 +6257,9 @@ Zollkontingentes
 
 [1]
 
+2950
+2951
+2960
 2961
 2970
 2971
@@ -6302,9 +6312,6 @@ ex
 2010
 2011
 2090
-3010
-3011
-4010
 
 52
 
@@ -6327,6 +6334,9 @@ Zollkontingentes
 
 [1]
 
+3010
+3011
+4010
 4011
 4020
 4021
@@ -6758,7 +6768,7 @@ Kasein
 
 Landwirtschaft
 
-Anhang 541
+Anhang 542
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht für Einfuhren
@@ -6797,7 +6807,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-41
+42
 
 58
 
@@ -6832,7 +6842,7 @@ in Kraft seit 1. März 2002 (RS 631.251.1).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 642
+Anhang 643
 (Art. 26)
 
 Einfuhren im Reisendenverkehr
@@ -6868,7 +6878,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-42
+43
 
 insgesamt 0,5 kg
 
@@ -6894,7 +6904,7 @@ in Kraft seit 1. März 2002 (RS 631.251.1).
 
 Landwirtschaft
 
-Anhang 743
+Anhang 744
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze
@@ -6971,7 +6981,7 @@ mit Einheitsdokument
 
 Die Gebühr wird je einzelne verzollte Warenpartie erhoben.
 
-43
+44
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 23. Nov. 2005 (AS 2005 5539). Bereinigt
 gemäss Anhang Ziff. 5 der V vom 1. März 2006 über die Änderung der Anhänge zum
@@ -6983,7 +6993,7 @@ Denaturierung von Brotgetreide, in Kraft seit 1. April 2006 (AS 2006 867).
 Agrareinfuhrverordnung
 
 916.01
-Anhang 844
+Anhang 845
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -6994,7 +7004,7 @@ Tarifnummer
 0105. 1200
 0105. 9200
 
-44
+45
 
 Warenbezeichnung
 

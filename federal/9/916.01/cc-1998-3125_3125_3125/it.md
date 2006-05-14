@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordinanza del 7 dicembre 1998 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060401-it-pdf-a.pdf"
+version: "2006-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 7 dicembre 1998 (Stato 11 aprile 2006)
+del 7 dicembre 1998 (Stato 23 maggio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 5, 24 capoverso 1, 177 e 185
@@ -388,10 +388,10 @@ incaricato della vigilanza.
 4 Un prodotto agricolo indigeno può essere oggetto una sola volta di una prestazione
 
 all’interno del Paese.
-
 19
 20
 21
+
 22
 23
 
@@ -400,7 +400,9 @@ all’interno del Paese.
 RS 632.110.411
 Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5397).
-RS 611.01
+[RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
+2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295
+art. 76]. Vedi ora l'O del 5 apr. 2006 (RS 611.01).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2005 (RU 2003 5397).
 Introdotto dal n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 5397).
 
@@ -5260,10 +5262,9 @@ modifica della tariffa doganale allegata alla L sulla tariffa delle dogane e alt
 correlazione con l’Acc. del 26 ott. 2004 fra la Svizzera e la CE concernenti i prodotti
 agricoli trasformati (RU 2005 503), il n. I dell’O del 10 giu. 2005 (RU 2005 2533), i n. I
 dell’O del UFAG del 27 set. 2005 (RU 2005 4697), dal n. II cpv. 1 dell’O del
-23 nov. 2005 (RU 2005 5539), dal n. I dell’O del DFE del 1° mar. 2006 (RU 2006 803) e
-dal n. 5 dell’all. all’O del 1° mar. 2006 concernente la modifica degli allegati alla legge
-sulla tariffa delle dogane e di altri atti legislativi nell’ambito della soppressione della
-denaturazione di cereali panificabili, in vigore dal 1° apr. 2006 (RU 2006 867).
+23 nov. 2005 (RU 2005 5539), dal n. 5 dell’all. all’O del 1° mar. 2006 concernente la modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito
+della soppressione della denaturazione di cereali panificabili (RU 2006 867) e dal n. I
+dell'O del DFE del 12 mag. 2006 (RU 2006 1993).
 
 916.01
 
@@ -6144,11 +6145,26 @@ Patate, comprese patate da semina e prodotti
 a base di patate, di cui:
 Patate, comprese patate da semina
 
+14.1
+14.1.1
+14.1.2
+14.2
+
+Aumento temporaneo del contingente doganale
+per il 200640
+Aumento temporaneo del contingente doganale
+per il 200641
+Prodotti a base di patate
+
 0701. 1010
 9010
 0701. 9010
 
 18 250
+
+0701. 9010
+
+8 800
 
 0710. 1010
 9021
@@ -6171,21 +6187,14 @@ Patate, comprese patate da semina
 
 4 000
 
-14.1
-14.1.1
-14.2
-
-Aumento temporaneo del contingente doganale
-per il 200640
-Prodotti a base di patate
-
 [1] In corsivo e grassetto le indicazioni che divergono dalla tariffa generale
-
 40
+41
 
 48
 
-Valido dall’8 mar. 2006.
+valido dall’8 marzo 2006
+valido dal 15 maggio 2006
 
 5 000
 
@@ -6275,7 +6284,6 @@ doganale
 9070
 9071
 9080
-9081
 
 166.076
 [2]
@@ -6292,10 +6300,12 @@ doganale
 Agricoltura
 
 Prodotto
-[1]
 
 Voce/i
 di tariffa
+
+[1]
+
 [1]
 
 0705.
@@ -6309,6 +6319,7 @@ doganale
 (tonnellate)
 [1]
 
+9081
 1111
 1118
 1120
@@ -6914,7 +6925,7 @@ Caseina
 
 Agricoltura
 
-Allegato 541
+Allegato 542
 (art. 26)
 
 Eccezioni all’obbligo di detenere un permesso generale
@@ -6948,7 +6959,7 @@ Uve fresche per la torchiatura
 Succo d’uva, anche diluito con acqua o gassato
 Vino naturale bianco o rosso
 
-41
+42
 
 56
 
@@ -6984,7 +6995,7 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Importazione di prodotti agricoli
 
-Allegato 642
+Allegato 643
 (art. 26)
 
 Importazioni di merci per uso privato nel traffico viaggiatori
@@ -7019,7 +7030,7 @@ senza aggiunta di alcole; sidro di mele o di pere
 Vini naturali rossi e bianchi, importati da persone di età
 superiore ai 17 anni
 
-42
+43
 
 complessivamente
 
@@ -7059,7 +7070,7 @@ in vigore dal 1° mar. 2002 (RS 631.251.1).
 
 Agricoltura
 
-Allegato 743
+Allegato 744
 (art. 29)
 
 Elenco delle aliquote di tassa applicabili al traffico merci
@@ -7141,7 +7152,7 @@ unico
 
 La tassa viene riscossa per ogni singolo lotto sdoganato.
 
-43
+44
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 23 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5539). Aggiornato dal n. 5 dell’all. all’O del 1° mar. 2006 concernente la modifica degli allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito
@@ -7154,7 +7165,7 @@ della soppressione della denaturazione di cereali panificabili, in vigore dal 1�
 
 Importazione di prodotti agricoli
 
-Allegato 844
+Allegato 845
 (art. 1 cpv. 1)
 
 Altri prodotti agricoli che soggiacciono all’obbligo del PGI
@@ -7164,7 +7175,7 @@ Voce di tariffa
 0105. 1200
 0105. 9200
 
-44
+45
 
 Designazione delle merci
 
