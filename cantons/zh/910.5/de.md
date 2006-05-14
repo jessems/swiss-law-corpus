@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "910.5"
 title: "Verordnung über die Beiträge an die Umstellung von Landwirtschaftsbetrieben auf biologische Bewirtschaftungsweise"
 lang: "de"
-version: "2000-06-01"
-source: "https://www.lexfind.ch/tolv/121482/de"
+version: "2006-05-15"
+source: "https://www.lexfind.ch/tolv/121485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21960"
 format: "pdf"
 ---
@@ -23,11 +23,11 @@ gestützt auf §§ 168 b und 168 c des Landwirtschaftsgesetzes vom 2. September 
 beschliesst:
 
 A. Beitragsobjekte
-§ 1. Betriebe gemäss § 168 c des Landwirtschaftsgesetzes sind Landwirtlandwirtschaftliche Gewerbe im Sinne von Art. 7 des Bundesgesetzes schaftsbetriebe
+§ 1. 1 Betriebe gemäss § 168 c des Landwirtschaftsgesetzes sind Landwirtlandwirtschaftliche Gewerbe im Sinne von Art. 7 des Bundesgesetzes schaftsbetriebe
 über das bäuerliche Bodenrecht vom 4. Oktober 19913, die ein Selbstbewirtschafter auf eigene Rechnung führt.
-Ausserhalb des Kantonsgebiets bewirtschaftete Parzellen werden
+2 Ausserhalb des Kantonsgebiets bewirtschaftete Parzellen werden
 bei der Ermittlung der Arbeitszeit mitgezählt.
-Betriebsgemeinschaften und Tierhaltungsgemeinschaften können
+3 Betriebsgemeinschaften und Tierhaltungsgemeinschaften können
 als ein Betrieb gemeldet werden.8
 § 2.8 Der Betrieb ist vom Beginn der Umstellung an gemäss der ProduktionsVerordnung über die biologische Landwirtschaft und die entsprechende grundsätze
 Kennzeichnung der pflanzlichen Erzeugnisse und Lebensmittel vom
@@ -36,11 +36,11 @@ Kennzeichnung der pflanzlichen Erzeugnisse und Lebensmittel vom
 B. Beiträge
 § 3. Die Beiträge setzen sich zusammen aus einem Flächen- und Art der Beiträge
 einem Betriebsbeitrag. Beide werden als Jahresbeiträge ausbezahlt.
-§ 4. Der Flächenbeitrag beträgt pro Are und Jahr Fr. 5 für Acker- Flächenbeitrag
+§ 4. 1 Der Flächenbeitrag beträgt pro Are und Jahr Fr. 5 für Acker- Flächenbeitrag
 bauflächen, Fr. 2 für Futterbauflächen (Natur- und Kunstwiesen) und
 Fr. 18 für Spezialkulturen. Überschreitet die anrechenbare Betriebsfläche 30 ha oder übersteigt der Tierbestand den Wert von 45 GVE,
 werden die vorstehenden Ansätze gemäss Art. 20 Abs. 1 der Direktzahlungsverordnung (DZV)4 abgestuft.7
-1.7.00 - 29
+1. 10. 06 - 54
 
 1
 
@@ -48,16 +48,17 @@ werden die vorstehenden Ansätze gemäss Art. 20 Abs. 1 der Direktzahlungsverord
 
 Biologische Bewirtschaftung, Umstellungsbeiträge – V
 
-Spezialkulturen sind Obst-, Gemüse-, Reben-, Beeren- und Kräuterkulturen.
+2 Spezialkulturen sind Obst-, Gemüse-, Reben-, Beeren- und Kräuterkulturen.
+
 Massgebende
 Fläche
 
-§ 5. Der Flächenbeitrag wird nach der Betriebsfläche gemäss § 9
+§ 5. 1 Der Flächenbeitrag wird nach der Betriebsfläche gemäss § 9
 berechnet. Ausserhalb des Kantonsgebiets bewirtschaftete Parzellen
 werden nicht mitgezählt. Eine Flächenvergrösserung um mindestens
 0,5 Hektaren vor oder während des ersten Beitragsjahres wird für das
 zweite Beitragsjahr berücksichtigt.
-Pachtgrundstücke werden zur Betriebsfläche gezählt, wenn sie
+2 Pachtgrundstücke werden zur Betriebsfläche gezählt, wenn sie
 vertraglich über die Umstellungsdauer hinaus gesichert sind.8
 § 6. Der Betriebsbeitrag beträgt Fr. 2000 pro Jahr.
 
@@ -66,15 +67,16 @@ Betriebsbeitrag
 C. Beitragsempfänger
 Bewirtschafter
 
-§ 7.8 Die Beiträge werden dem Bewirtschafter ausgerichtet.
-Er muss über die nötigen Kenntnisse im biologischen Landbau
+§ 7.8 1 Die Beiträge werden dem Bewirtschafter ausgerichtet.
+2 Er muss über die nötigen Kenntnisse im biologischen Landbau
 verfügen und seinen zivilrechtlichen Wohnsitz im Kanton haben.
 
 D. Verfahren
 Zuständigkeit
 
-§ 8. Der Vollzug dieser Verordnung obliegt dem Amt für Landschaft und Natur6, soweit durch Gesetz oder Verordnung nichts anderes bestimmt ist.
-Die Volkswirtschaftsdirektion kann die in dieser Verordnung umschriebenen Aufgaben privaten Organisationen übertragen.
+§ 8. 1 Der Vollzug dieser Verordnung obliegt dem Amt für Landschaft und Natur6, soweit durch Gesetz oder Verordnung nichts anderes bestimmt ist.
+2 Die Baudirektion10 kann die in dieser Verordnung umschriebenen
+Aufgaben privaten Organisationen übertragen.
 
 Beitragsgesuch
 
@@ -82,8 +84,8 @@ Beitragsgesuch
 kantonalen Beratungsstelle für biologischen Landbau an der Landwirtschaftlichen Schule Strickhof (Beratungsstelle) einzureichen. Sie
 legt in Zusammenarbeit mit dem Gesuchsteller und der Zentralstelle
 für Ackerbau ein Betriebsdossier an. Dazu gehören:
-a) ein Verzeichnis der Parzellen und Parzellenteile des Umstellungsbetriebs mit den genauen Flächenangaben und einem Übersichtsplan;
-b)8 eine vom Gesuchsteller unterzeichnete Erklärung, in der er sich
+a. ein Verzeichnis der Parzellen und Parzellenteile des Umstellungsbetriebs mit den genauen Flächenangaben und einem Übersichtsplan;
+b.8 eine vom Gesuchsteller unterzeichnete Erklärung, in der er sich
 verpflichtet, die im Verzeichnis aufgeführten Parzellen und Parzellenteile während mindestens sechs Jahren gemäss Bio-Verordnung zu bewirtschaften und seinen Betrieb durch eine anerkannte
 Zertifizierungsstelle kontrollieren zu lassen;
 
@@ -93,37 +95,37 @@ Biologische Bewirtschaftung, Umstellungsbeiträge – V
 
 910.5
 
-c)8 die Kopien allfälliger Pacht-, Betriebsgemeinschafts- und Tierhaltergemeinschaftsverträge;
-d) der Nachweis des Gesuchstellers über seine Kenntnisse im biologischen Landbau.
-§ 10. Nach Prüfung des Gesuchs stellt die Beratungsstelle die Antrag
+c.8 die Kopien allfälliger Pacht-, Betriebsgemeinschafts- und Tierhaltergemeinschaftsverträge;
+d. der Nachweis des Gesuchstellers über seine Kenntnisse im biologischen Landbau.
+§ 10. 1 Nach Prüfung des Gesuchs stellt die Beratungsstelle die Antrag
 Unterlagen mit einem begründeten Antrag dem Amt für Landschaft
 und Natur6 zu.
-Die Beitragsverfügung führt die vom Bewirtschafter gemäss § 9
+2 Die Beitragsverfügung führt die vom Bewirtschafter gemäss § 9
 lit. b eingegangene Verpflichtung als Bedingung auf.
-§ 11. Die Beratungsstelle legt im Einvernehmen mit dem Ge- Umstellungssuchsteller das Datum der Umstellungseinleitung fest. Es fällt in der periode
+§ 11. 1 Die Beratungsstelle legt im Einvernehmen mit dem Ge- Umstellungssuchsteller das Datum der Umstellungseinleitung fest. Es fällt in der periode
 Regel mit einem Vegetationsbeginn zusammen.
-Dauert die Umstellung länger als zwei Jahre, bestimmt das Amt für
-Landschaft und Natur6 auf Antrag der Beratungsstelle und nach Absprache mit dem Gesuchsteller, für welche beiden Jahre die Beiträge
-ausgerichtet werden.
-. . .9
+2 Dauert die Umstellung länger als zwei Jahre, bestimmt das Amt
+für Landschaft und Natur6 auf Antrag der Beratungsstelle und nach
+Absprache mit dem Gesuchsteller, für welche beiden Jahre die Beiträge ausgerichtet werden.
+3 . . .9
 § 12. Die Umstellung wird von der Beratungsstelle begleitet und Kontrollen
 überwacht. Die Vollzugsorgane haben nach der Umstellungseinleitung
 Zutritt zu allen Ökonomiegebäuden und bewirtschafteten Parzellen
 des Umstellungsbetriebs. Auf Verlangen ist ihnen Einblick in die
 Betriebsunterlagen zu gewähren.
-§ 13. Die erste Beitragsauszahlung erfolgt ein Jahr nach der Um- Beitragsauszahlung
-stellungseinleitung, die zweite nach erfolgter Umstellung.
-§ 14. Der Bewirtschafter hat die Beiträge zurückzuerstatten, Beitragswenn er die mit der Beitragszusicherung verknüpften Bedingungen rückerstattung
+§ 13. Die erste Beitragsauszahlung erfolgt ein Jahr nach der Beitragsauszahlung
+Umstellungseinleitung, die zweite nach erfolgter Umstellung.
+§ 14. 1 Der Bewirtschafter hat die Beiträge zurückzuerstatten, Beitragswenn er die mit der Beitragszusicherung verknüpften Bedingungen rückerstattung
 oder Auflagen nicht einhält oder die Kontrollen gemäss § 12 vereitelt
 oder namhaft erschwert.
-Auf die Rückerstattung kann aus wichtigen Gründen, namentlich
+2 Auf die Rückerstattung kann aus wichtigen Gründen, namentlich
 wenn der Bewirtschafter am Nichteinhalten der Bedingungen oder
 Auflagen kein Verschulden trägt, ganz oder teilweise verzichtet werden.
 
 E. Schlussbestimmungen
-§ 15. Betriebe, welche die Umstellung auf biologischen Landbau Übergangszwischen dem 1. Januar 1990 und dem Erlass dieser Verordnung einge- bestimmung
-leitet haben, können bis Ende 1993 ein Beitragsgesuch stellen.
-1.7.00 - 29
+§ 15. 1 Betriebe, welche die Umstellung auf biologischen Land- Übergangsbau zwischen dem 1. Januar 1990 und dem Erlass dieser Verordnung bestimmung
+eingeleitet haben, können bis Ende 1993 ein Beitragsgesuch stellen.
+1. 10. 06 - 54
 
 3
 
@@ -131,10 +133,11 @@ leitet haben, können bis Ende 1993 ein Beitragsgesuch stellen.
 
 Biologische Bewirtschaftung, Umstellungsbeiträge – V
 
-Nach einer Betriebskontrolle stellt die Beratungsstelle dem Amt
+2 Nach einer Betriebskontrolle stellt die Beratungsstelle dem Amt
 für Landschaft und Natur6 begründeten Antrag. Ist die Umstellung
 bereits abgeschlossen, wird die Gesamtsumme der Jahresbeiträge als
 einmalige Zahlung ausgerichtet.
+
 § 16. Diese Verordnung tritt auf den 1. November 1993 in Kraft.
 
 Inkrafttreten
@@ -142,7 +145,7 @@ Inkrafttreten
 1
 
 OS 52, 559.
-910.1.
+LS 910.1.
 3 SR 211.412.11.
 4 SR 910.131.
 5 SR 910.18.
@@ -153,6 +156,8 @@ OS 52, 559.
 8 Fassung gemäss RRB vom 3. Mai 2000 (OS 56, 91). In Kraft seit 1. Juni 2000.
 9 Aufgehoben durch RRB vom 3. Mai 2000 (OS 56, 91). In Kraft seit 1. Juni
 2000.
+10 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
+seit 15. Mai 2006.
 2
 
 4
