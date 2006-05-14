@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.13"
 title: "Verordnung zum Schutze der einheimischen Tier- und Pflanzenwelt"
 lang: "de"
-version: "1998-08-01"
-source: "https://zh.odat.ch/cc/702.13-022.html"
+version: "2006-05-15"
+source: "https://zh.odat.ch/cc/702.13-054.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22595"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,7 +22,7 @@ verordnet:
 
 ###### § 1[^4]
 
-Alle Massnahmen, die eine Reduktion, Beseitigung oder Veränderung der den geschützten Tieren und Pflanzen als Nahrungsquellen, Brut- und Nistgelegenheiten dienenden Biotope wie Tümpel, Sumpfgebiete, Riede, Hecken und Feldgehölze bezwecken, bedürfen einer Bewilligung der Volkswirtschaftsdirektion.
+Alle Massnahmen, die eine Reduktion, Beseitigung oder Veränderung der den geschützten Tieren und Pflanzen als Nahrungsquellen, Brut- und Nistgelegenheiten dienenden Biotope wie Tümpel, Sumpfgebiete, Riede, Hecken und Feldgehölze bezwecken, bedürfen einer Bewilligung der Baudirektion[^5].
 
 ###### § 2
 
@@ -30,27 +30,27 @@ Die Weinbergschnecke (Helix pomatia) wird im Sinne von Art. 24 der Vollziehungsv
 
 ###### § 3[^4]
 
-Für die Erteilung von Ausnahmebewilligungen gemäss Art. 22 Abs. 1 und 2 des Bundesgesetzes über den Natur- und Heimatschutz ist die Volkswirtschaftsdirektion zuständig.
+Für die Erteilung von Ausnahmebewilligungen gemäss Art. 22 Abs. 1 und 2 des Bundesgesetzes über den Natur- und Heimatschutz ist die Baudirektion[^5] zuständig.
 
 ###### § 4
 
-Den Lehrkräften an öffentlichen und privaten Schulen ist für Forschungs- und Lehrzwecke die Haltung einer kleinen Zahl von Amphibien ohne besondere Bewilligung gestattet.
+<sup>1</sup> Den Lehrkräften an öffentlichen und privaten Schulen ist für Forschungs- und Lehrzwecke die Haltung einer kleinen Zahl von Amphibien ohne besondere Bewilligung gestattet.
 
-Durch die Entnahme von Amphibien darf der Bestand am Fangort nicht gefährdet werden.
+<sup>2</sup> Durch die Entnahme von Amphibien darf der Bestand am Fangort nicht gefährdet werden.
 
 ###### § 5
 
-Personen, die ein ernsthaftes naturkundliches Interesse geltend machen können, ist auf Zusehen hin die Haltung einiger einheimischer an ihrem Fangort nicht seltener Amphibien sowie die Entnahme einer geringen Menge von Frosch- und Krötenlaich und weniger Kaulquappen ohne besondere Bewilligung gestattet.
+<sup>1</sup> Personen, die ein ernsthaftes naturkundliches Interesse geltend machen können, ist auf Zusehen hin die Haltung einiger einheimischer an ihrem Fangort nicht seltener Amphibien sowie die Entnahme einer geringen Menge von Frosch- und Krötenlaich und weniger Kaulquappen ohne besondere Bewilligung gestattet.
 
-Für die Amphibienhaltung ist das Merkblatt der Pro Natura Zürich zur Haltung von Amphibien in Aquarien und Terrarien massgebend.[^4]
+<sup>2</sup> Für die Amphibienhaltung ist das Merkblatt der Pro Natura Zürich zur Haltung von Amphibien in Aquarien und Terrarien massgebend.[^4]
 
-Die gefangenen Tiere sind am Fangort wieder auszusetzen.
+<sup>3</sup> Die gefangenen Tiere sind am Fangort wieder auszusetzen.
 
 ###### § 6
 
-Übertretungen der Vorschriften dieser Verordnung sowie der darauf gestützten Verfügung werden mit Haft oder Busse bestraft.
+<sup>1</sup> Übertretungen der Vorschriften dieser Verordnung sowie der darauf gestützten Verfügung werden mit Haft oder Busse bestraft.
 
-Ausserdem kann die Volkswirtschaftsdirektion die Wiederherstellung des früheren Zustandes verlangen und im Widersetzungsfalle die notwendigen Massnahmen auf Kosten des Fehlbaren durchführen lassen.[^4]
+<sup>2</sup> Ausserdem kann die Baudirektion[^5] die Wiederherstellung des früheren Zustandes verlangen und im Widersetzungsfalle die notwendigen Massnahmen auf Kosten des Fehlbaren durchführen lassen.[^4]
 
 ###### § 7
 
@@ -60,3 +60,4 @@ Diese Verordnung tritt nach ihrer Veröffentlichung im Amtsblatt in Kraft.
 [^2]: SR 451.
 [^3]: SR 451.1.
 [^4]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 635). In Kraft seit 1. August 1998.
+[^5]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
