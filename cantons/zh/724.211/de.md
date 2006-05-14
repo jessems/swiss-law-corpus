@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.211"
 title: "Konzessionsverordnung zum Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/124372/de"
+version: "2006-05-15"
+source: "https://www.lexfind.ch/tolv/124376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22342"
 format: "pdf"
 ---
@@ -19,35 +19,35 @@ zum Wasserwirtschaftsgesetz
 I. Allgemeines
 § 1. Einer Konzession zur Nutzung öffentlicher Gewässer bedürfen Konzessionspflicht
 namentlich:
-a) die Entnahme von Grund- und Oberflächenwasser
+a. die Entnahme von Grund- und Oberflächenwasser
 – für die Wasserversorgung,
 – zu Wärme- und Kühlzwecken,
 – zu industriellen und gewerblichen Brauchzwecken,
 – zur Bewässerung und
 – zur Speisung von Weihern;
-b) die Wasserkraftnutzung;
-c) die Inanspruchnahme von Gewässern durch Bauten und Anlagen;
-d) die Materialentnahme aus Gewässern und
-e) die Erstellung von Bauten und Anlagen im Grundwasserleiter.
-§ 2. Als Gemeingebrauch an öffentlichen Gewässern gilt:
+b. die Wasserkraftnutzung;
+c. die Inanspruchnahme von Gewässern durch Bauten und Anlagen;
+d. die Materialentnahme aus Gewässern und
+e. die Erstellung von Bauten und Anlagen im Grundwasserleiter.
+§ 2. 1 Als Gemeingebrauch an öffentlichen Gewässern gilt:
 Gemeingebrauch
-a) das Schöpfen von Wasser mit einfachen Einrichtungen;
-b) das Tränken von Haustieren;
-c) die Schifffahrt und das Baden, soweit die polizeiliche Ordnung es
+a. das Schöpfen von Wasser mit einfachen Einrichtungen;
+b. das Tränken von Haustieren;
+c. die Schifffahrt und das Baden, soweit die polizeiliche Ordnung es
 zulässt.
-Andere Nutzungen bedürfen einer Konzession oder einer wasserbaupolizeilichen Bewilligung.
-§ 3. Dem Gesuch ist je nach Art und Umfang des Projektes im Gesuchsunterlagen
+2 Andere Nutzungen bedürfen einer Konzession oder einer wasserbaupolizeilichen Bewilligung.
+§ 3. 1 Dem Gesuch ist je nach Art und Umfang des Projektes im Gesuchsunterlagen
 Doppel beizufügen:
-a) Technischer Bericht mit genauer Beschreibung der projektierten
+a. Technischer Bericht mit genauer Beschreibung der projektierten
 Anlage und ihrer Auswirkungen auf das Gewässer und seine Umgebung;
-b) Grundbuchplankopie mit Projekteintrag sowie bei ausgedehnten
-Anlagen zusätzlich ein Übersichtsplan im Massstab 1: 5000;
-c) Längen- und Querprofile des Gewässers, soweit dieses von der
-Anlage beeinflusst wird, sowie allfälliger Kanalanlagen. Die Querprofile sind im Massstab 1:50 oder 1: 100, die Längenprofile in der
+b. Grundbuchplankopie mit Projekteintrag sowie bei ausgedehnten
+Anlagen zusätzlich ein Übersichtsplan im Massstab 1:5000;
+c. Längen- und Querprofile des Gewässers, soweit dieses von der
+Anlage beeinflusst wird, sowie allfälliger Kanalanlagen. Die Querprofile sind im Massstab 1: 50 oder 1: 100, die Längenprofile in der
 Längenausdehnung im Massstab der Grundbuchplankopie und in
 der Höhenausdehnung im Massstab der Querprofile zu erstellen;
 
-1. 4. 05 - 48
+1. 10. 06 - 54
 
 1
 
@@ -55,21 +55,21 @@ der Höhenausdehnung im Massstab der Querprofile zu erstellen;
 
 Konzessionsverordnung zum Wasserwirtschaftsgesetz
 
-d) Detailpläne für Stauanlagen, Schleusen, Fassungs- und Rückgabebauwerke, Grundablässe, Bauten und Anlagen im Gewässer und
-dergleichen im Massstab 1: 20 bis 1: 100;
-e) Kreislaufschemata mit Angaben über Steuerungs-, Überwachungsund Sicherheitseinrichtungen;
-f) Geologische und hydrologische Gutachten und Berichte über Sondierungen und Pumpversuche, soweit diese zur Beurteilung des
+d. Detailpläne für Stauanlagen, Schleusen, Fassungs- und Rückgabebauwerke, Grundablässe, Bauten und Anlagen im Gewässer und
+dergleichen im Massstab 1:20 bis 1:100;
+e. Kreislaufschemata mit Angaben über Steuerungs-, Überwachungsund Sicherheitseinrichtungen;
+f. Geologische und hydrologische Gutachten und Berichte über Sondierungen und Pumpversuche, soweit diese zur Beurteilung des
 Vorhabens erforderlich sind;
-g) Schutzzonengutachten, -pläne und -reglemente bei Gesuchen um
+g. Schutzzonengutachten, -pläne und -reglemente bei Gesuchen um
 Trinkwassernutzung.
-Die Unterlagen sind von Sachverständigen anzufertigen.
+2 Die Unterlagen sind von Sachverständigen anzufertigen.
 Höhenangaben
 
-§ 4. In den Längen- und Querprofilen sind die höchsten, mittleren und tiefsten Wasserstände einzuzeichnen. Die Höhen sind bezogen
+§ 4. 1 In den Längen- und Querprofilen sind die höchsten, mittleren und tiefsten Wasserstände einzuzeichnen. Die Höhen sind bezogen
 auf den neuen Schweizer Horizont (RPN = 373,60 m ü. M.) anzugeben.
-Die Höhenvermessungen sind an das eidg. Präzisionsnivellement
+2 Die Höhenvermessungen sind an das eidg. Präzisionsnivellement
 anzuschliessen. Wo dies nur mit unverhältnismässigem Aufwand möglich ist, kann die Höhenbestimmung auch auf andere Weise erfolgen.
-In den Plänen ist der Ausgangspunkt der Höhenvermessung anzugeben. Wo keine Grundbuchvermessung vorliegt, ist an Stelle der Grundbuchplankopie ein Situationsplan im Massstab 1: 500 oder 1:1000 einzureichen.
+In den Plänen ist der Ausgangspunkt der Höhenvermessung anzugeben. Wo keine Grundbuchvermessung vorliegt, ist an Stelle der Grundbuchplankopie ein Situationsplan im Massstab 1:500 oder 1: 1000 einzureichen.
 
 Besondere Fälle
 
@@ -92,7 +92,7 @@ Gewässer.
 Vorprüfung
 und Planauflage
 
-§ 7. Die Baudirektion unterzieht die eingegangenen Gesuche
+§ 7. 1 Die Baudirektion unterzieht die eingegangenen Gesuche
 einer Vorprüfung in formeller und materieller Hinsicht. Sie klärt insbesondere ab, ob keine öffentlichen Interessen gemäss § 2 Wasserwirtschaftsgesetz3 oder fischereirechtliche Gründe entgegenstehen.
 
 2
@@ -101,42 +101,43 @@ Konzessionsverordnung zum Wasserwirtschaftsgesetz
 
 724.211
 
-Sie veranlasst die Gesuchsteller allenfalls zur Leistung einer
+2 Sie veranlasst die Gesuchsteller allenfalls zur Leistung einer
 Sicherheit gemäss § 45 des Gesetzes und zur Ergänzung der eingereichten Unterlagen. Darauf übermittelt sie das Gesuch mit den erforderlichen Unterlagen den betroffenen Gemeinden zur öffentlichen
 Bekanntmachung und Auflage sowie zur Vernehmlassung zum Vorhaben und zu Einsprachen Dritter.
+
 § 8. Für Einrichtungen, welche nur auf Zusehen hin und unter Erneuerungen
 Vorbehalt der Rechte Dritter bewilligt wurden, kann bei Konzessions- von
 Konzessionen
 erneuerungen eine Ausschreibung unterbleiben.
 auf Zusehen
-§ 9. Vorhaben von untergeordneter Bedeutung im Sinne von § 39 Vorhaben von
-des Gesetzes, bei denen eine öffentliche Auflage unterbleiben kann, untergeordneter
+§ 9. 1 Vorhaben von untergeordneter Bedeutung im Sinne von Vorhaben von
+§ 39 des Gesetzes, bei denen eine öffentliche Auflage unterbleiben untergeordneter
 Bedeutung
-sind namentlich:
-a) Wasserentnahmen aus dem Grundwasser von weniger als 50 l/min;
-b) Wasserentnahmen aus Oberflächengewässern von weniger als
+kann, sind namentlich:
+a. Wasserentnahmen aus dem Grundwasser von weniger als 50 l/min;
+b. Wasserentnahmen aus Oberflächengewässern von weniger als
 1000 l/min;
-c) Inanspruchnahme von Oberflächengewässern durch Bauten und
+c. Inanspruchnahme von Oberflächengewässern durch Bauten und
 Anlagen zu Nutzungen von weniger als drei Monaten Dauer oder
 wenn die der allgemeinen Nutzung entzogene Fläche weniger als
 100 m2 beträgt;
-d) Materialentnahmen von weniger als 20 000 m3;
-e) Erstellen von Bauten bis auf den langjährigen mittleren Grundwasserspiegel;
-f) Nutzung von Oberflächenwasser zu Wärme- und Kältezwecken bis
+d. Materialentnahmen von weniger als 20 000 m3;
+e. Erstellen von Bauten bis auf den langjährigen mittleren Grundwasserspiegel;
+f. Nutzung von Oberflächenwasser zu Wärme- und Kältezwecken bis
 800 kW.
-Voraussetzung für die Durchführung des vereinfachten Verfahrens
-ist zudem, dass die Interessen Dritter offensichtlich nicht berührt werden.
-§ 10. Einsprachen gegen das Gesuch wegen Verletzung öffent- Einsprachen
+2 Voraussetzung für die Durchführung des vereinfachten Verfahrens ist zudem, dass die Interessen Dritter offensichtlich nicht berührt
+werden.
+§ 10. 1 Einsprachen gegen das Gesuch wegen Verletzung öffent- Einsprachen
 licher oder privater Interessen werden an einer Lokalverhandlung
 unter Leitung des Amtes für Abfall, Wasser, Energie und Luft8 behandelt. Den Gesuchstellern kann auch ausserhalb der Lokalverhandlung
 eine Frist zur gütlichen Erledigung von Einsprachen eingeräumt werden.
-Das Einspracheverfahren wird durch schriftliche Zustimmung zur
+2 Das Einspracheverfahren wird durch schriftliche Zustimmung zur
 gütlichen Einigung der Beteiligten oder im Rahmen des Entscheides
 über das Gesuch beendet.
-Das Amt behandelt das Gesuch, sobald die schriftliche Erklärung
+3 Das Amt behandelt das Gesuch, sobald die schriftliche Erklärung
 der beteiligten zum Ausgang des Einspracheverfahrens vorliegt.
 
-1. 4. 05 - 48
+1. 10. 06 - 54
 
 3
 
@@ -151,46 +152,46 @@ Naturschutzrecht
 
 § 11.8 Die Bewilligungen nach dem Fischereirecht und dem
 Naturschutzrecht sind in der Konzession enthalten. Stehen einem Vorhaben ausschliesslich Gründe der Fischerei oder des Naturschutzes
-entgegen, verweigert die Volkswirtschaftsdirektion die Bewilligung
-mit besonderer Verfügung. Bis rechtskräftig darüber entschieden ist,
-bleibt das Konzessionsverfahren sistiert.
+entgegen, verweigert die Baudirektion10 die Bewilligung mit besonderer Verfügung. Bis rechtskräftig darüber entschieden ist, bleibt das
+Konzessionsverfahren sistiert.
 
 Konzessionsurkunde
 
-§ 12. Bei Erteilung des Nutzungsrechts erhält der Berechtigte
+§ 12. 1 Bei Erteilung des Nutzungsrechts erhält der Berechtigte
 eine Konzessionsurkunde mit folgenden Angaben:
-a) Beschreibung der Anlage;
-b) Dauer der Konzession;
-c) Art und Umfang der Konzession;
-d) Nebenbestimmungen im öffentlichen Interesse und Ausführungsbestimmungen;
-e) Gebühren;
-f) Fristen für die Bauvollendung bzw. Inbetriebnahme der Anlage.
-Die Urkunde kann zusätzlich enthalten:
-a) Subjektivdingliche Verbindung mit dem Eigentum an einem bestimmten Grundstück;
-b) Vorbehalte zur Konzession;
-c) Fristen für die Einreichung von weiteren Plänen;
-d) Sicherheitsleistungen;
-e) Bestimmungen über den Heimfall der Anlage;
-f) Bestimmungen über den Rückkauf der Anlage;
-g) Bestimmungen über den Widerruf der Konzession;
-h) Verpflichtungen der Berechtigten und Massnahmen bei Stillegung
+a. Beschreibung der Anlage;
+b. Dauer der Konzession;
+c. Art und Umfang der Konzession;
+d. Nebenbestimmungen im öffentlichen Interesse und Ausführungsbestimmungen;
+e. Gebühren;
+f. Fristen für die Bauvollendung bzw. Inbetriebnahme der Anlage.
+2 Die Urkunde kann zusätzlich enthalten:
+a. Subjektivdingliche Verbindung mit dem Eigentum an einem bestimmten Grundstück;
+b. Vorbehalte zur Konzession;
+c. Fristen für die Einreichung von weiteren Plänen;
+d. Sicherheitsleistungen;
+e. Bestimmungen über den Heimfall der Anlage;
+f. Bestimmungen über den Rückkauf der Anlage;
+g. Bestimmungen über den Widerruf der Konzession;
+h. Verpflichtungen der Berechtigten und Massnahmen bei Stillegung
 des Werkes.
-Ein Exemplar der Gesuchsunterlagen geht an die Berechtigten
+3 Ein Exemplar der Gesuchsunterlagen geht an die Berechtigten
 zurück, ein zweites wird im Archiv des Amtes für Abfall, Wasser,
 Energie und Luft8 aufbewahrt.
 
 Konzessionsdauer
 
-§ 13. Konzessionen werden in der Regel auf folgende Dauer zuzüglich einer angemessenen Baufrist erteilt:
-a) Entnahmen von Grund- und Oberflächenwasser
+§ 13. 1 Konzessionen werden in der Regel auf folgende Dauer
+zuzüglich einer angemessenen Baufrist erteilt:
+a. Entnahmen von Grund- und Oberflächenwasser
 (ausgenommen lit. b)
 15–40 Jahre;
-b) Nutzung von Grund- und Oberflächenwasser
+b. Nutzung von Grund- und Oberflächenwasser
 zu Wärme- und Kühlzwecken
 15 Jahre;
-c) Wasserkraftnutzung
+c. Wasserkraftnutzung
 40–60 Jahre;
-d) Inanspruchnahmen von Gewässern
+d. Inanspruchnahmen von Gewässern
 15–40 Jahre.
 
 4
@@ -199,37 +200,39 @@ Konzessionsverordnung zum Wasserwirtschaftsgesetz
 
 724.211
 
-Sind für die Nutzung hohe Investitionskosten erforderlich und sind
-die Auswirkungen der Nutzungen auf das Gewässer für längere Zeit
-überschaubar, kann die Dauer bis auf 80 Jahre festgesetzt werden.
+2 Sind für die Nutzung hohe Investitionskosten erforderlich und
+sind die Auswirkungen der Nutzungen auf das Gewässer für längere
+Zeit überschaubar, kann die Dauer bis auf 80 Jahre festgesetzt werden.
 Dauernde Eingriffe in Grundwasserleiter, Inanspruchnahmen von
 Oberflächengewässern für Auffüllungen und Ufermauern sowie für
 Strassenbauvorhaben und Leitungen im Sinne von § 76 Abs. 2 des
 Gesetzes werden nicht befristet.
-§ 14. Das Amt für Abfall, Wasser, Energie und Luft8 kontrolliert Ausführungsdie vollendete Anlage. Es kann auch Dritte mit der Kontrolle beauf- kontrolle
-tragen. Aufwendige Kontrollen werden den Berechtigten verrechnet.
-Bei Wasserkraftanlagen wird auf Kosten der Berechtigten ein genaues
-Nivellement durch einen Geometer mit Anschluss an das eidg. Präzisionsnivellement durchgeführt. Unbedeutende Abweichungen vom
-genehmigten Projekt sind ohne weiteres in die Archivpläne einzutragen.
-Werden erhebliche Abweichungen festgestellt, so ist entweder der
-konzessionsgemässe Zustand herzustellen oder es ist für die Veränderung, wenn sie zulässig erscheint, ein neues Konzessionsgesuch einzureichen. Vorbehalten bleibt § 48 des Gesetzes.
-§ 15. Die Nutzungskonzessionen werden mit den Hauptdaten in Wasserrechtseinem Verzeichnis aufgeführt. Soweit sie für mehr als 5 Jahre verliehen verzeichnis
+
+§ 14. 1 Das Amt für Abfall, Wasser, Energie und Luft8 kontrol- Ausführungsliert die vollendete Anlage. Es kann auch Dritte mit der Kontrolle kontrolle
+beauftragen. Aufwendige Kontrollen werden den Berechtigten verrechnet. Bei Wasserkraftanlagen wird auf Kosten der Berechtigten ein
+genaues Nivellement durch einen Geometer mit Anschluss an das
+eidg. Präzisionsnivellement durchgeführt. Unbedeutende Abweichungen vom genehmigten Projekt sind ohne weiteres in die Archivpläne
+einzutragen.
+2 Werden erhebliche Abweichungen festgestellt, so ist entweder
+der konzessionsgemässe Zustand herzustellen oder es ist für die Veränderung, wenn sie zulässig erscheint, ein neues Konzessionsgesuch
+einzureichen. Vorbehalten bleibt § 48 des Gesetzes.
+§ 15. 1 Die Nutzungskonzessionen werden mit den Hauptdaten in Wasserrechtseinem Verzeichnis aufgeführt. Soweit sie für mehr als 5 Jahre verliehen verzeichnis
 worden sind, werden sie in Übersichtsplänen vermerkt.
-Die Hauptdaten des Wasserrechtsverzeichnisses sind öffentlich
+2 Die Hauptdaten des Wasserrechtsverzeichnisses sind öffentlich
 und werden nach Bedarf publiziert.
-Einsicht in die Wasserrechtsakten haben nur Personen, die ein
+3 Einsicht in die Wasserrechtsakten haben nur Personen, die ein
 schutzwürdiges Interesse nachweisen können.
-Die Einsichtnahme muss in den Amtsräumen erfolgen und ist bei
+4 Die Einsichtnahme muss in den Amtsräumen erfolgen und ist bei
 erheblichem Aufwand gebührenpflichtig.
 
 III. Besondere Bestimmungen
 1. Wasserkraftnutzung
-§ 16. Der Regierungsrat entscheidet über Konzessionsgesuche Zuständigkeit
+§ 16. 1 Der Regierungsrat entscheidet über Konzessionsgesuche Zuständigkeit
 für Anlagen von mehr als 300 kW Bruttoleistung innerhalb des Kantonsgebietes und nimmt zuhanden der Behörden anderer Kantone
 bzw. der Bundesbehörden Stellung zu Vorhaben an Gewässern, die im
 Gebiet mehrerer Kantone liegen oder die Landesgrenze bilden.
 
-1. 4. 05 - 48
+1. 10. 06 - 54
 
 5
 
@@ -237,17 +240,20 @@ Gebiet mehrerer Kantone liegen oder die Landesgrenze bilden.
 
 Konzessionsverordnung zum Wasserwirtschaftsgesetz
 
-Zur Feststellung und Bereinigung von ehehaften Rechten, für die
+2 Zur Feststellung und Bereinigung von ehehaften Rechten, für die
 noch keine Konzession vorliegt, führt die Baudirektion nach Bedarf
 ein Aufgebotsverfahren mit Publikation im Amtsblatt durch.
+
 Nutzungserweiterungen
 
-§ 17. Wird die Bruttoleistung einer bestehenden Wasserkraftnutzung um weniger als 20% erhöht, wird eine Zusatzkonzession erteilt.
-Die bisherige Berechtigung bleibt bezüglich Befristung und Zinspflicht bestehen.
-Beträgt die Nutzungssteigerung mindestens 20% der bisherigen
+§ 17. 1 Wird die Bruttoleistung einer bestehenden Wasserkraftnutzung um weniger als 20% erhöht, wird eine Zusatzkonzession
+erteilt. Die bisherige Berechtigung bleibt bezüglich Befristung und
+Zinspflicht bestehen.
+2 Beträgt die Nutzungssteigerung mindestens 20% der bisherigen
 Bruttoleistung, wird eine neue Konzession erteilt, wobei die bisherigen
 Rechte erlöschen.
-Vorbehalten bleiben die Bestimmungen von § 58 Abs. 4 des Gesetzes.
+3 Vorbehalten bleiben die Bestimmungen von § 58 Abs. 4 des
+Gesetzes.
 
 Plangenehmigungsverfahren nach
 Bundesrecht
@@ -261,15 +267,16 @@ kann im Plangenehmigungsverfahren nur Einsprache erhoben werden, wenn die konzes
 Bestehende
 Rechte
 
-§ 19. Grundwassernutzungsanlagen bleiben im ursprünglichen
+§ 19. 1 Grundwassernutzungsanlagen bleiben im ursprünglichen
 Umfang unbefristet, wenn sie
-a) vor dem 2. Februar 1919 im Sinne von § 137bis EG zum ZGB2 an
+a. vor dem 2. Februar 1919 im Sinne von § 137bis EG zum ZGB2 an
 Grundwasservorkommen mit einer mittleren Stärke von mehr als
 300 l/min erstellt, im Aufgebotsverfahren vom 18. Februar 1920
 angemeldet und seither ständig genutzt wurden oder wenn sie
-b) vor dem 1. Januar 1968 im Sinne von § 45 des Wassergesetzes (Fassung vom 2. Juli 1967)4 in Grundwasservorkommen bis 300 l/min
+b. vor dem 1. Januar 1968 im Sinne von § 45 des Wassergesetzes (Fassung vom 2. Juli 1967)4 in Grundwasservorkommen bis 300 l/min
 mittlere Stärke erstellt und seither ständig genutzt wurden.
-Umbauten und Nutzungsänderungen unterstehen den neuen Bestimmungen. Für wesentliche Erweiterungen und für die Erhöhung
+2 Umbauten und Nutzungsänderungen unterstehen den neuen
+Bestimmungen. Für wesentliche Erweiterungen und für die Erhöhung
 der Förderleistung um mindestens 20% wird eine neue Konzession
 erteilt, wobei die bisherigen Rechte erlöschen.
 
@@ -282,28 +289,29 @@ Konzessionsverordnung zum Wasserwirtschaftsgesetz
 § 20. Für grössere Grundwassernutzungen sind Voruntersuchun- Voruntergen unter Beizug von ausgewiesenen Fachleuten und im Einverneh- suchungen
 men mit dem Amt für Abfall, Wasser, Energie und Luft8 durchzuführen. Dabei sind insbesondere auch die sachlich erforderlichen
 Abklärungen für die Ausscheidung allfälliger Schutzzonen um Trinkwasserfassungen vorzunehmen.
-§ 21. Die Berechtigten sind verpflichtet, die Grundwasserspiegel Messungen
-und Wasserentnahmemengen nach den Weisungen des Amtes für und UnterAbfall, Wasser, Energie und Luft8 zu erheben und die Daten dem Kan- suchungen
+§ 21. 1 Die Berechtigten sind verpflichtet, die Grundwasserspie- Messungen
+gel und Wasserentnahmemengen nach den Weisungen des Amtes für und UnterAbfall, Wasser, Energie und Luft8 zu erheben und die Daten dem Kan- suchungen
 ton zur Verfügung zu stellen.
-Das Amt kann verlangen, dass auf Kosten der Berechtigten und in
+2 Das Amt kann verlangen, dass auf Kosten der Berechtigten und in
 Ergänzung zur Lebensmittelüberwachung periodisch bakteriologische
 und chemische Untersuchungen des Wassers durchzuführen sind.
 
 3. Eingriffe in den Grundwasserleiter
 § 22. Nutzbare Grundwasservorkommen dürfen durch Bauten Grundsatz
 nicht dauernd geschmälert werden.
-§ 23. Bauten und Anlagen dürfen in der Regel den langjährigen Bauten
+§ 23. 1 Bauten und Anlagen dürfen in der Regel den langjährigen Bauten
 und Anlagen
 mittleren Grundwasserspiegel nicht unterschreiten.
-im GrundAusnahmen können gewährt werden, wenn öffentliche Interessen wasserleiter
+im Grund2 Ausnahmen können gewährt werden, wenn öffentliche Interessen
+wasserleiter
 überwiegen oder wenn gleichwertige Ersatzleistungen erbracht werden.
 
 4. Wasserentnahmen aus Fliessgewässern
-§ 24.9 Gesuche für Wasserentnahmen aus Fliessgewässern bis 60 l/s EntnahmeAbflussmenge Q347 ohne Rückgabe werden nach Art. 30 lit. a des Bun- grenze
-desgesetzes über den Schutz der Gewässer6 beurteilt.
-Gesuche für Wasserentnahmen aus Fliessgewässern bis 60 l/s Abflussmenge Q347 mit Rückgabe werden nach Art. 30 lit. b des Bundesgesetzes über den Schutz der Gewässer6 beurteilt, wobei eine angemessene Restwassermenge festzusetzen ist.
+§ 24.9 1 Gesuche für Wasserentnahmen aus Fliessgewässern bis Entnahme60 l/s Abflussmenge Q347 ohne Rückgabe werden nach Art. 30 lit. a des grenze
+Bundesgesetzes über den Schutz der Gewässer6 beurteilt.
+2 Gesuche für Wasserentnahmen aus Fliessgewässern bis 60 l/s Abflussmenge Q347 mit Rückgabe werden nach Art. 30 lit. b des Bundesgesetzes über den Schutz der Gewässer6 beurteilt, wobei eine angemessene Restwassermenge festzusetzen ist.
 
-1. 4. 05 - 48
+1. 10. 06 - 54
 
 7
 
@@ -344,9 +352,9 @@ gleichen Zeitpunkt werden aufgehoben: . . .7
 1
 
 OS 52, 276.
-230.
-3 724.11.
-4 724.11; OS 42, 738.
+LS 230.
+3 LS 724.11.
+4 LS 724.11; OS 42, 738.
 5 SR 721.80.
 6 SR 814.20.
 7 Text siehe OS 52, 276.
@@ -354,6 +362,8 @@ OS 52, 276.
 1999.
 9 Fassung gemäss RRB vom 4. Januar 2005 (OS 60, 28). In Kraft seit 1. Februar
 2005.
+10 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
+seit 15. Mai 2006.
 2
 
 8
