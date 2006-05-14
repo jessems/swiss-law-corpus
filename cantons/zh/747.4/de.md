@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "747.4"
 title: "Verordnung über das Stationieren von Schiffen"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/747.4-053.html"
+version: "2006-05-15"
+source: "https://zh.odat.ch/cc/747.4-054.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22026"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -50,11 +50,11 @@ Die Errichtung von Stationierungsanlagen bedarf einer Konzession der Baudirektio
 
 <sup>1</sup> Das Verfahren richtet sich nach den Bestimmungen des Wasserwirtschaftsgesetzes und der Konzessionsverordnung. Gesuche sind mit den erforderlichen Unterlagen der Baudirektion einzureichen.
 
-<sup>2</sup> Die Baudirektion holt die Stellungnahmen der Gemeinde, der Sicherheitsdirektion[^2] und der öffentlichen Schiffahrt ein und setzt sich mit der Volkswirtschaftsdirektion[^3] ins Einvernehmen.
+<sup>2</sup> Die Baudirektion holt die Stellungnahmen der Gemeinde, der Sicherheitsdirektion und der öffentlichen Schifffahrt ein.[^2]
 
 ###### § 7 Gebührenpflicht
 
-Für die Beanspruchung des öffentlichen Gewässergebietes durch Stationierungsanlagen wird vom Konzessionär eine Gebühr gemäss der Gebührenverordnung zum Wasserwirtschaftsgesetz[^4] erhoben.
+Für die Beanspruchung des öffentlichen Gewässergebietes durch Stationierungsanlagen wird vom Konzessionär eine Gebühr gemäss der Gebührenverordnung zum Wasserwirtschaftsgesetz[^3] erhoben.
 
 ###### § 8 Übertragung
 
@@ -124,10 +124,9 @@ Der Baudirektion obliegt die Aufsicht über das Stationierungswesen.
 
 <sup>1</sup> Die Verordnung tritt am 1. Januar 1993 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über das Stationieren von Schiffen vom 23. April 1980 aufgehoben.
 
-<sup>2</sup> § 12 ist bis zum 31. Dezember 1993 von der Inkraftsetzung ausgenommen. Während dieser Übergangszeit bleibt § 14 der Verordnung über das Stationieren von Schiffen vom 23. April 1980[^5] in Kraft.
+<sup>2</sup> § 12 ist bis zum 31. Dezember 1993 von der Inkraftsetzung ausgenommen. Während dieser Übergangszeit bleibt § 14 der Verordnung über das Stationieren von Schiffen vom 23. April 1980[^4] in Kraft.
 
 [^1]: OS 52, 265.
-[^2]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
-[^3]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 641). In Kraft seit 1. August 1998.
-[^4]: LS 724.21.
-[^5]: Vgl. GS V, 662.
+[^2]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 321; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^3]: LS 724.21.
+[^4]: Vgl. GS V, 662.
