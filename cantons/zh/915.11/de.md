@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "915.11"
 title: "Landwirtschaftliche Bildungsverordnung"
 lang: "de"
-version: "2000-01-01"
-source: "https://zh.odat.ch/cc/915.11-027.html"
+version: "2006-05-15"
+source: "https://zh.odat.ch/cc/915.11-054.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21787"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,28 +32,28 @@ Eine Zusammenarbeit mit ausserkantonalen Schulen, Beratungsdiensten und Amtsstel
 
 ###### § 4 Versuche
 
-Die Volkswirtschaftsdirektion kann zum Zweck der Verbesserung der Ausbildung und Beratung zeitlich befristete Schulversuche anordnen und zeitlich befristete oder regional begrenzte neue Beratungskonzepte in Kraft setzen.
+Die Baudirektion[^2] kann zum Zweck der Verbesserung der Ausbildung und Beratung zeitlich befristete Schulversuche anordnen und zeitlich befristete oder regional begrenzte neue Beratungskonzepte in Kraft setzen.
 
 # II. Zuständigkeiten und Organisation
 
 ###### § 5 Vollzug
 
-Der Vollzug dieser Verordnung obliegt dem Amt für Landschaft und Natur (Amt), soweit durch Gesetz und Verordnung nichts anderes bestimmt ist.
+<sup>1</sup> Der Vollzug dieser Verordnung obliegt dem Amt für Landschaft und Natur (Amt), soweit durch Gesetz und Verordnung nichts anderes bestimmt ist.
 
-Der Volkswirtschaftsdirektion bleiben vorbehalten:
+<sup>2</sup> Der Baudirektion[^2] bleiben vorbehalten:
 
-- a) die Festlegung der Ausbildungsprogramme im Rahmen der Bundesgesetzgebung,
-- b) die Übertragung von Vollzugsaufgaben an Berufsverbände oder andere Organisationen mit landwirtschaftlicher Zielsetzung.
+- a. die Festlegung der Ausbildungsprogramme im Rahmen der Bundesgesetzgebung,
+- b. die Übertragung von Vollzugsaufgaben an Berufsverbände oder andere Organisationen mit landwirtschaftlicher Zielsetzung.
 
 ###### § 6 Bildungskommission
 
-Der Regierungsrat wählt auf seine Amtsdauer eine aus höchstens 19 Mitgliedern bestehende landwirtschaftliche Bildungskommission und bestimmt den Vorsitz.
+<sup>1</sup> Der Regierungsrat wählt auf seine Amtsdauer eine aus höchstens 19 Mitgliedern bestehende landwirtschaftliche Bildungskommission und bestimmt den Vorsitz.
 
-Die Kommission ist Beratungs- und Aufsichtsorgan. Sie wird beim Entscheid über grundlegende Berufsbildungs- und Beratungsfragen einbezogen. Aufsichtsschwerpunkte sind die Lehr- und Anlehrverhältnisse und der Schulbetrieb. Im Einzelnen richten sich ihre Aufgaben, Befugnisse und Mitwirkungsrechte nach einem von der Volkswirtschaftsdirektion zu erlassenden Reglement.
+<sup>2</sup> Die Kommission ist Beratungs- und Aufsichtsorgan. Sie wird beim Entscheid über grundlegende Berufsbildungs- und Beratungsfragen einbezogen. Aufsichtsschwerpunkte sind die Lehr- und Anlehrverhältnisse und der Schulbetrieb. Im Einzelnen richten sich ihre Aufgaben, Befugnisse und Mitwirkungsrechte nach einem von der Baudirektion[^2] zu erlassenden Reglement.
 
-Der Kommission oder einem Kommissionsausschuss fallen die Aufgaben gemäss Art. 119 Abs. 3 des eidgenössischen Landwirtschaftsgesetzes[^2] zu.
+<sup>3</sup> Der Kommission oder einem Kommissionsausschuss fallen die Aufgaben gemäss Art. 119 Abs. 3 des eidgenössischen Landwirtschaftsgesetzes[^3] zu.
 
-Mit Zustimmung des Amts kann die Kommission für ihre Aufsichtstätigkeit Sachverständige einsetzen.
+<sup>4</sup> Mit Zustimmung des Amts kann die Kommission für ihre Aufsichtstätigkeit Sachverständige einsetzen.
 
 ###### § 7 Lehrerkonferenz
 
@@ -75,7 +75,7 @@ Das Amt erteilt Auskünfte über Lehre, Aus- und Weiterbildung und dokumentiert 
 
 ###### § 10 Lehrverträge
 
-Lehrverträge sind auf einem von der Volkswirtschaftsdirektion genehmigten Formular abzuschliessen.
+Lehrverträge sind auf einem von der Baudirektion[^2] genehmigten Formular abzuschliessen.
 
 ###### § 11 Lehrmeisterkurse
 
@@ -83,9 +83,9 @@ Das Amt führt die Aus- und Weiterbildungskurse für Lehrmeisterinnen und Lehrme
 
 ###### § 12 Ausbildungsprogramme; Schul- und Hausordnung
 
-Die Ausbildungsprogramme strukturieren die Lehrgänge und legen die zur Erreichung der Ausbildungsziele nötigen Stundenzahlen für die einzelnen Fächer fest.
+<sup>1</sup> Die Ausbildungsprogramme strukturieren die Lehrgänge und legen die zur Erreichung der Ausbildungsziele nötigen Stundenzahlen für die einzelnen Fächer fest.
 
-Die Schul- und Hausordnung regelt insbesondere das Disziplinar- und Absenzenwesen.
+<sup>2</sup> Die Schul- und Hausordnung regelt insbesondere das Disziplinar- und Absenzenwesen.
 
 ###### § 13 Schuljahr; Schulort
 
@@ -93,9 +93,9 @@ Das Amt legt den Schuljahresbeginn und die Ferientermine fest und bestimmt den S
 
 ###### § 14 Aufnahme; Probezeit
 
-Das Amt entscheidet über die Zulassung zu den Lehrgängen. Personen, die die einzelnen Voraussetzungen nicht erfüllen, können als Hospitantin oder Hospitant zugelassen werden.
+<sup>1</sup> Das Amt entscheidet über die Zulassung zu den Lehrgängen. Personen, die die einzelnen Voraussetzungen nicht erfüllen, können als Hospitantin oder Hospitant zugelassen werden.
 
-Die definitive Zulassung zu einem Lehrgang kann vom Bestehen einer Probezeit abhängig gemacht werden.
+<sup>2</sup> Die definitive Zulassung zu einem Lehrgang kann vom Bestehen einer Probezeit abhängig gemacht werden.
 
 ###### § 15 Zeugnisse; Promotion
 
@@ -123,7 +123,9 @@ Für Personen mit einer abgeschlossenen nicht landwirtschaftlichen Ausbildung k�
 
 ###### § 20 Delegation; Verhältnis zur allgemeinen Berufsrichtung
 
-In den landwirtschaftlichen Spezialberufen kann die Volkswirtschaftsdirektion Organisation und Durchführung der Berufslehre und der Lehrabschlussprüfungen den entsprechenden Vereinen und Berufsverbänden übertragen.
+In den landwirtschaftlichen Spezialberufen kann die Baudirektion[^2]
+
+Organisation und Durchführung der Berufslehre und der Lehrabschlussprüfungen den entsprechenden Vereinen und Berufsverbänden übertragen.
 
 ## 4. Berufslehre für Hauswirtschafterinnen und Hauswirtschafter mit Schwerpunkt Landwirtschaft
 
@@ -135,17 +137,17 @@ Die Berufslehre wird auf anerkannten Lehrbetrieben absolviert und durch den Beru
 
 ###### § 22 Verhältnis zur Berufslehre
 
-Lehrgänge für Anlehrlinge haben individualisierte, vorwiegend praktische Ausbildungsziele.
+<sup>1</sup> Lehrgänge für Anlehrlinge haben individualisierte, vorwiegend praktische Ausbildungsziele.
 
-Der Anlehrunterricht wird in Kleinklassen angeboten.
+<sup>2</sup> Der Anlehrunterricht wird in Kleinklassen angeboten.
 
-Unterrichtsbesuch, Schulbericht, Abschlusskontrolle und Mitwirkung von Prüfungsorganen werden in einem Reglement geregelt. Fehlen besondere Vorschriften, sind die Bestimmungen über die Berufslehre sinngemäss anzuwenden.
+<sup>3</sup> Unterrichtsbesuch, Schulbericht, Abschlusskontrolle und Mitwirkung von Prüfungsorganen werden in einem Reglement geregelt. Fehlen besondere Vorschriften, sind die Bestimmungen über die Berufslehre sinngemäss anzuwenden.
 
 ## 6. Berufsmittelschule
 
 ###### § 23 Schultyp
 
-Es wird eine Berufsmittelschule geführt, die in die Berufs- oder Landwirtschaftsschule integriert sein oder in besonderen Kursen nach der Lehrabschlussprüfung angeboten werden kann. Sie schliesst mit einer eidgenössischen Berufsmaturität ab. Aufnahmebedingungen und Lehrplan richten sich nach Art. 33 ff. der Verordnung über die landwirtschaftliche Berufsbildung vom 13. Dezember 1993[^3].
+Es wird eine Berufsmittelschule geführt, die in die Berufs- oder Landwirtschaftsschule integriert sein oder in besonderen Kursen nach der Lehrabschlussprüfung angeboten werden kann. Sie schliesst mit einer eidgenössischen Berufsmaturität ab. Aufnahmebedingungen und Lehrplan richten sich nach Art. 33 ff. der Verordnung über die landwirtschaftliche Berufsbildung vom 13. Dezember 1993[^4].
 
 # V. Strukturierte Weiterbildung
 
@@ -161,9 +163,9 @@ Nach Massgabe der Nachfrage wird ein möglichst vielfältiges Spektrum von Weite
 
 ###### § 26 Allgemeines
 
-Die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung steht allen in der Landwirtschaft tätigen Personen offen. Sie kann auch von Amtsstellen, landwirtschaftlichen Selbsthilfeorganisationen und weiteren Dritten in Anspruch genommen werden.
+<sup>1</sup> Die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung steht allen in der Landwirtschaft tätigen Personen offen. Sie kann auch von Amtsstellen, landwirtschaftlichen Selbsthilfeorganisationen und weiteren Dritten in Anspruch genommen werden.
 
-Mit Zustimmung der Volkswirtschaftsdirektion können Organisation und Durchführung der Beratung privaten Institutionen, Unternehmen oder Einzelpersonen übertragen werden. Die Abteilung sorgt für die Qualitäts- und Effizienzkontrolle.
+<sup>2</sup> Mit Zustimmung der Baudirektion[^2] können Organisation und Durchführung der Beratung privaten Institutionen, Unternehmen oder Einzelpersonen übertragen werden. Die Abteilung sorgt für die Qualitäts- und Effizienzkontrolle.
 
 ###### § 27 Beratungsformen
 
@@ -176,5 +178,6 @@ Die Beratung wird je nach Zielpublikum und Beratungsinhalt in verschiedenen Form
 Diese Verordnung tritt am 1. Januar 2000 in Kraft. Auf diesen Zeitpunkt wird die Kantonale Verordnung über die landwirtschaftliche Berufsbildung vom 28. November 1979 aufgehoben.
 
 [^1]: OS 55, 583.
-[^2]: SR 910.1.
-[^3]: SR 915.1.
+[^2]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^3]: SR 910.1.
+[^4]: SR 915.1.
