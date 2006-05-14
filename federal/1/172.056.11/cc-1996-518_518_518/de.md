@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/518_518_518"
 title: "Verordnung vom 11. Dezember 1995 über das öffentliche Beschaffungswesen (VöB)"
 short: "VöB"
 lang: "de"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20020601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20020601-de-pdf-a.pdf"
+version: "2006-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20060515/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20060515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,18 +16,19 @@ Verordnung
 172.056.11
 
 (VoeB)
-vom 11. Dezember 1995 (Stand am 16. Juli 2002)
+vom 11. Dezember 1995 (Stand am 9. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absätze 2 und 3, 7 Absatz 2, 10 Absatz 3, 13 Absätze 2
 und 3, 17, 19 Absatz 2, 20 Absatz 2, 24 Absatz 1 und 35 Absatz 1 des
 Bundesgesetzes vom 16. Dezember 19941 über das öffentliche Beschaffungswesen
 (Gesetz),
-auf die Artikel 45 und 61 Absatz 1 des Verwaltungsorganisationsgesetzes2,
+auf die Artikel 45 und 61 Absatz 1 des Verwaltungsorganisationsgesetzes vom
+19. September 19782,
 ...3
 ...4
 auf Artikel 39 Absatz 2 des ETH-Gesetzes vom 4. Oktober 19915
-auf Artikel 71 Absatz 7 des Alkoholgesetzes6,
+auf Artikel 71 Absatz 7 des Alkoholgesetzes vom 21. Juni 19326,
 in Ausführung der Artikel 3 und 8 des Abkommens vom 21. Juni 19997 zwischen der
 Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über
 bestimmte Aspekte des öffentlichen Beschaffungswesens (bilaterales Abkommen) und
@@ -45,10 +46,6 @@ a.
 
 die Vergabe öffentlicher Aufträge nach dem Gesetz;
 
-b.
-
-die übrigen Beschaffungen des Bundes;
-
 AS 1996 518
 1
 SR 172.056.1
@@ -57,7 +54,8 @@ SR 172.056.1
 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
 Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1.
-AS 1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz (SR 172.010).
+AS 1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz
+vom 21. März 1997 (SR 172.010).
 3
 Lemma aufgehoben durch Ziff. II 5 der V vom 1. Dez. 1997 (AS 1997 2779).
 4
@@ -78,9 +76,13 @@ Ziff. I der V vom 15. Mai 2002 (AS 2002 1759).
 
 172.056.11
 
-c.
-
 Weisungen an die Verwaltung
+
+b.
+
+die übrigen Beschaffungen des Bundes;
+
+c.
 
 den Planungs- und den Gesamtleistungswettbewerb.
 
@@ -97,15 +99,15 @@ besonderes oder ausschliessliches Recht zu besitzen.11
 
 Aufträge nach dem 3. Kapitel dieser Verordnung und nicht für die Schweizerischen
 Bundesbahnen (SBB) und die anderen unter dem beherrschenden Einfluss des Bundes stehenden Betreiber von Eisenbahnanlagen für deren Tätigkeiten, die nicht unter
-das bilaterale Abkommen und das EFTA-Übereinkommen fallen, soweit diese Auftraggeberinnen:12
+das bilaterale Abkommen und das EFTA-Übereinkommen fallen, soweit diese
+Auftraggeberinnen:12
 a.
 
 ihre Tätigkeit in Konkurrenz mit Dritten ausüben;
 
 b.
 
-den Auftragsgegenstand an Dritte weiterveräussern oder vermieten, ohne
-dafür ein besonderes oder ausschliessliches Recht zu besitzen.13
+den Auftragsgegenstand an Dritte weiterveräussern oder vermieten, ohne dafür ein besonderes oder ausschliessliches Recht zu besitzen.13
 
 Art. 2a14
 
@@ -129,6 +131,8 @@ Rechte besitzen, die ihnen von einer zuständigen Behörde erteilt wurden.
 
 2 Tätigkeiten im Sinne von Absatz 1 sind:
 
+a.
+
 10
 11
 12
@@ -137,15 +141,8 @@ Rechte besitzen, die ihnen von einer zuständigen Behörde erteilt wurden.
 
 2
 
-a.
-
 das Bereitstellen oder das Betreiben öffentlicher Fernmeldenetze oder das
 Erbringen eines öffentlichen Fernmeldedienstes;
-
-b.
-
-der Bau und der Betrieb von Eisenbahnanlagen durch die SBB, durch die
-Unternehmen, bei denen sie die Aktienmehrheit besitzen, oder durch andere
 
 Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 (AS 2002 886).
@@ -161,9 +158,13 @@ Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 
 172.056.11
 
-unter dem beherrschenden Einfluss des Bundes stehende Betreiber von
-Eisenbahnanlagen; ausgenommen sind alle Tätigkeiten dieser Unternehmen,
+b.
+
+der Bau und der Betrieb von Eisenbahnanlagen durch die SBB, durch die
+Unternehmen, bei denen sie die Aktienmehrheit besitzen, oder durch andere
+unter dem beherrschenden Einfluss des Bundes stehende Betreiber von Eisenbahnanlagen; ausgenommen sind alle Tätigkeiten dieser Unternehmen,
 die nicht unmittelbar etwas mit dem Bereich Verkehr zu tun haben;
+
 c.
 
 das Zurverfügungstellen oder das Betreiben von Festnetzen zur Erbringung
@@ -200,15 +201,14 @@ e.
 
 nehmen mit dem Eidgenössischen Finanzdepartement und nach Konsultation der
 Kommission «Beschaffungswesen Bund – Kantone» periodisch den Vorgaben des
-Übereinkommens vom 15. April 1994 über das öffentliche Beschaffungswesen15
-und des bilateralen Abkommens an.
+Übereinkommens vom 15. April 199415 über das öffentliche Beschaffungswesen
+(GATT-Übereinkommen) und des bilateralen Abkommens an.
 Art. 2b16
 
 Befreiung von der Unterstellung unter das öffentliche
 Beschaffungsrecht
 
 1 Wenn unter den Auftraggeberinnen im Sinne von Artikel 2a Wettbewerb herrscht,
-
 befreit das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (Departement) den Tätigkeitsbereich ganz oder teilweise von der Unterstellung unter das öffentliche Beschaffungsrecht.
 2 Das Departement konsultiert zuerst die Wettbewerbskommission, die Kantone und
 
@@ -226,7 +226,6 @@ Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 3
 
 172.056.11
-
 Art. 2c17
 
 Weisungen an die Verwaltung
@@ -240,9 +239,8 @@ Art. 3
 Dienstleistungen und Bauleistungen
 
 1 Als Dienstleistungen gelten die in Anhang 1 aufgeführten Leistungen.
-2 Als Bauleistungen gelten die in Anhang 2 aufgeführten Hoch- und Tiefbauarbei-
+2 Als Bauleistungen gelten die in Anhang 2 aufgeführten Hoch- und Tiefbauarbeiten.
 
-ten.
 Art. 4
 
 Grundsatz
@@ -275,15 +273,17 @@ b.
 Dritte, denen sie Aufträge weitergeben, vertraglich verpflichten, die Verfahrensgrundsätze nach Artikel 8 Absatz 1 Buchstaben b und c des Gesetzes
 einzuhalten.
 
-2 Die
+2 Die spezialgesetzlichen Vollzugsbehörden kontrollieren die Einhaltung der Ar-
 
-spezialgesetzlichen Vollzugsbehörden kontrollieren die Einhaltung der
-Arbeitsschutzbestimmungen. Die Auftraggeberin kann diese Behörden vor dem
-Zuschlag konsultieren.
-3 Die Auftraggeberin kann im Bereich der Arbeitsbedingungen Kontrollen veranlassen. Sie kann die Aufgabe einer spezialgesetzlichen Aufsichtsbehörde oder einer
+beitsschutzbestimmungen. Die Auftraggeberin kann diese Behörden vor dem Zuschlag konsultieren.
+3 Die Auftraggeberin kann im Bereich der Arbeitsbedingungen Kontrollen veranlas-
+
+sen. Sie kann die Aufgabe einer spezialgesetzlichen Aufsichtsbehörde oder einer
 anderen geeigneten Instanz übertragen, insbesondere paritätischen Kontrollorganen,
 die aufgrund von Gesamtarbeitsverträgen gebildet worden sind.
-4 Sie kann im Bereich der Gleichbehandlung von Frau und Mann Kontrollen veranlassen. Sie kann die Aufgabe insbesondere dem Eidgenössischen, den kantonalen
+4 Sie kann im Bereich der Gleichbehandlung von Frau und Mann Kontrollen veran-
+
+lassen. Sie kann die Aufgabe insbesondere dem Eidgenössischen, den kantonalen
 oder den kommunalen Gleichstellungsbüros übertragen.
 
 17
@@ -320,14 +320,12 @@ Art. 9
 Überprüfung der Eignung
 (Art. 9)
 
-1 Die
+1 Die Auftraggeberin kann für die Überprüfung der Eignung der Anbieter und An-
 
-Auftraggeberin kann für die Überprüfung der Eignung der Anbieter und
-Anbieterinnen insbesondere die in Anhang 3 genannten Unterlagen erheben und einsehen.
-
+bieterinnen insbesondere die in Anhang 3 genannten Unterlagen erheben und einsehen.
 2 Sie trägt bei der Bezeichnung der notwendigen Nachweise Art und Umfang des
-Auftrages Rechnung.
 
+Auftrages Rechnung.
 Art. 10
 
 Prüfungssystem
@@ -343,8 +341,9 @@ nungskriterien und die erforderlichen Nachweise. Sie gibt an, wie lange das Verz
 
 geberin auf die jährliche Veröffentlichung verzichten. Sie muss diesen Verzicht in
 der ersten Veröffentlichung ankündigen.
-4 Wird ein Verzeichnis abgeschafft, so teilt sie dies den darin aufgeführten Anbietern und Anbieterinnen mit.
+4 Wird ein Verzeichnis abgeschafft, so teilt sie dies den darin aufgeführten Anbietern
 
+und Anbieterinnen mit.
 18
 
 Die Klammerverweise beziehen sich auf den durch die Verordnungsbestimmung
@@ -354,7 +353,6 @@ entsprechende Gesetzesartikel nicht im Verordnungstext erwähnt ist.
 5
 
 172.056.11
-
 Art. 11
 
 Weisungen an die Verwaltung
@@ -411,7 +409,8 @@ erfüllt weder ein Anbieter noch eine Anbieterin die Eignungskriterien.
 b.
 
 Es werden im offenen oder selektiven Verfahren ausschliesslich Angebote
-eingereicht, die aufeinander abgestimmt sind oder die nicht den wesentlichen Anforderungen der Ausschreibung entsprechen.
+eingereicht, die aufeinander abgestimmt sind oder die nicht den wesentlichen
+Anforderungen der Ausschreibung entsprechen.
 
 c.
 
@@ -463,10 +462,9 @@ k.
 
 Die Auftraggeberin kann Güter im Rahmen einer günstigen, zeitlich befristeten Gelegenheit zu einem Preis beschaffen, der erheblich unter den üblichen Preisen liegt (insbesondere bei Liquidationsverkäufen).
 
-2 Die
+2 Die Auftraggeberin erstellt über jeden freihändig vergebenen Auftrag einen Be-
 
-Auftraggeberin erstellt über jeden freihändig vergebenen Auftrag einen
-Bericht. Dieser enthält:
+richt. Dieser enthält:
 a.
 
 den Namen der Auftraggeberin;
@@ -522,8 +520,8 @@ Ausschreibung
 
 1 Die Ausschreibung enthält die im Anhang 4 aufgeführten Angaben.
 2 Die Zusammenfassung der Ausschreibung nach Artikel 24 Absatz 4 des Gesetzes
-enthält folgende Angaben:
 
+enthält folgende Angaben:
 a.
 
 die geforderte Leistung;
@@ -543,8 +541,8 @@ schreibung im gleichen Publikationsorgan wie die ursprüngliche Ausschreibung.
 
 Angaben geliefert, so muss sie diese Angaben auch allen anderen so frühzeitig mitteilen, dass diese die Zusatzinformation in ihren Eingaben berücksichtigen können.
 5 Die Ausschreibung in Form einer Gesamtpublikation nach Artikel 18 Absatz 2 des
-Gesetzes enthält:
 
+Gesetzes enthält:
 a.
 
 alle Angaben nach Anhang 4, soweit diese verfügbar sind, mindestens aber
@@ -555,8 +553,8 @@ b.
 eine Einladung an die Anbieterinnen und Anbieter, ihr Interesse anzumelden.
 
 6 Die Ausschreibung im Rahmen eines Prüfungssystems nach Artikel 18 Absatz 2
-des Gesetzes enthält zusätzlich zu den Angaben nach Artikel 10 Absatz 2:
 
+des Gesetzes enthält zusätzlich zu den Angaben nach Artikel 10 Absatz 2:
 a.
 
 die geforderte Leistung;
@@ -565,9 +563,9 @@ b.
 
 die Einladung zur Teilnahme am Verfahren.
 
-7 Die Auftraggeberin bringt einen Hinweis an, wonach der Auftrag unter das Über-
+7 Die Auftraggeberin bringt einen Hinweis an, wonach der Auftrag unter das GATT-
 
-einkommen vom 15. April 199419 über das öffentliche Beschaffungswesen (GATTÜbereinkommen) fällt.
+Übereinkommen19 fällt.
 Art. 17
 
 Ausschreibungsunterlagen
@@ -576,8 +574,12 @@ Ausschreibungsunterlagen
 
 Auftraggeberin erstellt Ausschreibungsunterlagen, soweit der Auftrag dies
 erfordert.
-2 Sie stellt den Anbietern und Anbieterinnen die Ausschreibungsunterlagen auf
-Verlangen zu. Sie teilt ihnen gleichzeitig mit, wo Modelle, Muster und umfangreiche Dokumentationen eingesehen oder abgeholt werden können.
+
+2 Sie
+
+stellt den Anbietern und Anbieterinnen die Ausschreibungsunterlagen auf
+Verlangen zu. Sie teilt ihnen gleichzeitig mit, wo Modelle, Muster und umfangreiche
+Dokumentationen eingesehen oder abgeholt werden können.
 
 19
 
@@ -620,6 +622,7 @@ Monate nicht übersteigen.
 
 kann in den Ausschreibungsunterlagen bestimmen, ab welchem Zeitpunkt
 Anfragen zu diesen Unterlagen nicht mehr beantwortet werden.
+
 4 Sind für die Vergabe eines Auftrages im offenen Verfahren keine Ausschreibungs-
 
 unterlagen notwendig, so bestimmt die Auftraggeberin, welche Angaben nach den
@@ -634,9 +637,7 @@ Fristen
 Einreichung der Angebote so fest, dass alle Anbieterinnen und Anbieter genügend
 Zeit zur Prüfung der Unterlagen und zur Ausarbeitung des Antrags oder des Angebots haben. Sie trägt dabei insbesondere der Komplexität des Auftrages und der
 Anzahl von Unteraufträgen Rechnung.
-2 Verlängert sie die Frist für einen Anbieter oder eine Anbieterin, so gilt die Frist-
-
-verlängerung auch für alle anderen. Die Verlängerung ist diesen gleichzeitig und
+2 Verlängert sie die Frist für einen Anbieter oder eine Anbieterin, so gilt die Fristverlängerung auch für alle anderen. Die Verlängerung ist diesen gleichzeitig und
 rechtzeitig bekanntzugeben.
 3 Es gelten folgende Minimalfristen:
 
@@ -652,7 +653,6 @@ im selektiven Verfahren für die Einreichung des Antrags auf Teilnahme
 Einladung.
 
 4 Unter den Voraussetzungen von Artikel XI Ziffer 3 des GATT-Übereinkommens20
-
 kann die Auftraggeberin die Frist zur Abgabe von Angeboten herabsetzen. Die Frist
 beträgt jedoch in der Regel mindestens 24 Tage und darf keinesfalls weniger als
 zehn Tage betragen.
@@ -663,7 +663,6 @@ SR 0.632.231.422
 9
 
 172.056.11
-
 Art. 20
 
 Weisungen an die Verwaltung
@@ -696,8 +695,8 @@ bot für die zu beschaffenden Leistungen.
 Angebote für Varianten einzureichen. Die Auftraggeberin kann diese Möglichkeit in
 der Ausschreibung jedoch beschränken oder ausschliessen.
 3 Die Auftraggeberin kann bei Teilangeboten auf ein Gesamtangebot verzichten. Sie
-kündigt dies in der Ausschreibung an.
 
+kündigt dies in der Ausschreibung an.
 Art. 23
 
 Vergütungsanspruch
@@ -807,7 +806,6 @@ eingereicht haben.
 11
 
 172.056.11
-
 Art. 28
 
 Weisungen an die Verwaltung
@@ -881,11 +879,16 @@ Art. 31
 
 (Art. 25)
 
-1 Die Auftraggeberinnen, die dem Gesetz unterstehen, erstellen zuhanden des Bun-
+1 Die Auftraggeberinnen, die dem Gesetz unterstehen, erstellen zuhanden des seco21
 
-desamtes für Aussenwirtschaft eine Statistik über ihre Beschaffungen.
+eine Statistik über ihre Beschaffungen.
+21
 
 12
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 Öffentliches Beschaffungswesen - V
 
@@ -908,15 +911,17 @@ vergeben wurden, aufgegliedert in die Kategorien nach Buchstabe b;
 
 d.
 
-die Anzahl und den Gesamtwert der Aufträge, die aufgrund der Ausnahmeregelungen des GATT-Übereinkommens21 nicht nach dessen Bestimmungen
+die Anzahl und den Gesamtwert der Aufträge, die aufgrund der Ausnahmeregelungen des GATT-Übereinkommens22 nicht nach dessen Bestimmungen
 vergeben wurden.
 
-3 Die Post- und Automobildienste der Schweizerischen Post müssen im Bereich
+3 Die Post- und Automobildienste der Schweizerischen Post müssen im Bereich nach
 
-nach Artikel 2 Absatz 1 Buchstabe d des Gesetzes zur Ermittlung des Gesamtwertes
-nach Absatz 2 Buchstabe a nur die Aufträge über den Schwellenwerten berücksichtigen.22
-4 Das Bundesamt für Aussenwirtschaft errechnet die Gesamtzahlen, erstellt die Statistiken nach Artikel XIX Ziffer 5 des GATT-Übereinkommens und schlüsselt diese
-nach den Annexen 2 und 3 des GATT-Übereinkommens auf.
+Artikel 2 Absatz 1 Buchstabe d des Gesetzes zur Ermittlung des Gesamtwertes nach
+Absatz 2 Buchstabe a nur die Aufträge über den Schwellenwerten berücksichtigen.23
+4 Das seco errechnet die Gesamtzahlen, erstellt die Statistiken nach Artikel XIX
+
+Ziffer 5 des GATT-Übereinkommens und schlüsselt diese nach den Annexen 2 und
+3 des GATT-Übereinkommens auf.
 
 3. Kapitel: Übrige Beschaffungen
 1. Abschnitt: Allgemeine Bestimmungen
@@ -925,18 +930,18 @@ Art. 32
 Geltungsbereich
 
 Den Bestimmungen dieses Kapitels unterstehen:
-a.23 die allgemeine Bundesverwaltung, die Eidgenössische Alkoholverwaltung,
+a.24 die allgemeine Bundesverwaltung, die Eidgenössische Alkoholverwaltung,
 der Bereich der Eidgenössischen Technischen Hochschulen, die Post- und
 die Automobildienste der Schweizerischen Post sowie die Auftraggeberinnen nach Artikel 2a für Aufträge, die:
 1. unter den Schwellenwerten nach Artikel 6 des Gesetzes oder nach Artikel 2a Absatz 3 dieser Verordnung liegen, oder
 2. aus anderen Gründen nicht unter das Gesetz fallen.
-b.24 die Rüstungsbetriebe für öffentliche Aufträge, die der Verordnung, nicht
+b.25 die Rüstungsbetriebe für öffentliche Aufträge, die der Verordnung, nicht
 aber dem Gesetz unterliegen, sowie die SBB.
 
-21
 22
 23
 24
+25
 
 SR 0.632.231.422
 Fassung gemäss Ziff. II 5 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
@@ -949,7 +954,6 @@ Fassung gemäss Ziff. II 5 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 13
 
 172.056.11
-
 Art. 33
 
 Weisungen an die Verwaltung
@@ -961,10 +965,13 @@ Gegenrecht
 Anbieterinnen nur insoweit berücksichtigt werden, als schweizerischen Anbietern
 und Anbieterinnen im betreffenden Staat Gegenrecht gewährt wird.
 2 Vom Gegenrechtsprinzip ausgenommen sind die Beschaffungen im Rahmen des
-Alpentransit-Beschlusses vom 4. Oktober 199125.
-3 Das Bundesamt für Aussenwirtschaft informiert die Beschaffungsstellen periodisch
 
-darüber, inwieweit die Staaten Gegenrecht gewähren. Es beantwortet zudem entsprechende Anfragen von Seiten der Anbieter und Anbieterinnen.
+Alpentransit-Beschlusses vom 4. Oktober 199126.
+3 Das
+
+seco informiert die Beschaffungsstellen periodisch darüber, inwieweit die
+Staaten Gegenrecht gewähren. Es beantwortet zudem entsprechende Anfragen von
+Seiten der Anbieter und Anbieterinnen.
 
 2. Abschnitt: Vergabeverfahren
 Art. 34
@@ -976,21 +983,20 @@ Verfahrensarten und Wahl des Verfahrens
 nen, selektiven oder unter bestimmten Voraussetzungen im Einladungsverfahren
 oder im freihändigen Verfahren vergeben.
 2 Für die Vergaben im offenen oder selektiven Verfahren gelten die Bestimmungen
+
 des Gesetzes und die Bestimmungen des 2. Kapitels dieser Verordnung mit Ausnahme des 3. Abschnittes und des Artikels 16 Absatz 7.
 3
 
 Für die Vergaben der Automobildienste der Schweizerischen Post und der SBB im
 offenen oder selektiven Verfahren gelten die Artikel 18 Absatz 2 des Gesetzes und
-Artikel 16 Absätze 5 und 6 dieser Verordnung.26
-
+Artikel 16 Absätze 5 und 6 dieser Verordnung.27
 Art. 35
 
 Einladungsverfahren
 
-1 Im
+1 Im Einladungsverfahren bestimmt die Auftraggeberin, welche Anbieter und Anbie-
 
-Einladungsverfahren bestimmt die Auftraggeberin, welche Anbieter und
-Anbieterinnen sie ohne Ausschreibung direkt zur Angebotsabgabe einladen will.
+terinnen sie ohne Ausschreibung direkt zur Angebotsabgabe einladen will.
 2 Sie muss wenn möglich mindestens drei Angebote einholen.
 3 Im Einladungsverfahren können vergeben werden:
 
@@ -1003,12 +1009,12 @@ b.
 Liefer- und Dienstleistungsaufträge, die den Schwellenwert nach Artikel 6
 Absatz 1 Buchstaben a und b des Gesetzes nicht erreichen;
 
-c.27 die Liefer- und Dienstleistungsaufträge der Automobildienste der Schweizerischen Post, die den Schwellenwert nach Artikel 6 Absatz 1 Buchstabe d
+c.28 die Liefer- und Dienstleistungsaufträge der Automobildienste der Schweizerischen Post, die den Schwellenwert nach Artikel 6 Absatz 1 Buchstabe d
 des Gesetzes nicht erreichen;
 
-25
 26
 27
+28
 
 14
 
@@ -1022,31 +1028,30 @@ Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 
 172.056.11
 
-d.28 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe a, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe a nicht
+d.29 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe a, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe a nicht
 erreichen;
-e.29 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe b, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe b nicht
+e.30 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe b, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe b nicht
 erreichen;
-f.30 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe c, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe c nicht
+f.31 die Liefer- und Dienstleistungsaufträge nach Artikel 2a Absatz 2 Buchstabe c, die den Schwellenwert nach Artikel 2a Absatz 3 Buchstabe c nicht
 erreichen;
-g.31 die Bauaufträge, deren Wert 2 Millionen Franken nicht erreicht;
-h.32 die Bauaufträge nach Artikel 14.
+g.32 die Bauaufträge, deren Wert 2 Millionen Franken nicht erreicht;
+h.33 die Bauaufträge nach Artikel 14.
 Art. 36
 
 Freihändiges Verfahren
 
 1 Die freihändige Vergabe richtet sich nach Artikel 13 Absatz 1.
-2 Im weiteren können Auftraggeberinnen einen Auftrag direkt und ohne Ausschrei-
+2 Im Weiteren können Auftraggeberinnen einen Auftrag direkt und ohne Ausschrei-
 
 bung vergeben, wenn:
-a.33 der Auftrag im Rahmen von Artikel 3 Absatz 1 Buchstaben a–d und
-Absatz 2 des Gesetzes vergeben wird;
+a.34 der Auftrag im Rahmen von Artikel 3 Absatz 1 Buchstaben a–d und Absatz 2 des Gesetzes vergeben wird;
 
-28
 29
 30
 31
 32
 33
+34
 
 b.
 
@@ -1059,8 +1064,7 @@ erreicht;
 
 d.
 
-aufgrund unvorhersehbarer Ereignisse zur Ausführung oder Abrundung
-eines zuvor im Wettbewerb vergebenen Güter- oder Dienstleistungsauftrages
+aufgrund unvorhersehbarer Ereignisse zur Ausführung oder Abrundung eines zuvor im Wettbewerb vergebenen Güter- oder Dienstleistungsauftrages
 zusätzliche Leistungen notwendig werden, deren Trennung vom ursprünglichen Auftrag aus technischen oder wirtschaftlichen Gründen für die Auftraggeberin mit erheblichen Schwierigkeiten verbunden wäre. Der Wert der
 zusätzlichen Leistung darf höchstens die Hälfte des Werts des ursprünglichen Auftrages ausmachen;
 
@@ -1088,7 +1092,9 @@ Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 
 Weisungen an die Verwaltung
 
-schreibung für das Grundprojekt darauf hingewiesen, dass für solche Aufträge das freihändige Vergabeverfahren angewendet werden kann.
+schreibung für das Grundprojekt darauf hingewiesen, dass für solche Aufträge das freihändige Vergabeverfahren angewendet werden kann;
+f.35 es sich um einen Auftrag nach Artikel 3 Absatz 1 Buchstabe e des Gesetzes
+handelt und das freihändige Verfahren zum Erhalt von inländischen Unternehmen, die für die Landesverteidigung wichtig sind, unerlässlich ist.
 Art. 37
 
 Zuschlagskriterien
@@ -1116,9 +1122,9 @@ Zweck
 
 luation verschiedener Lösungen, insbesondere in konzeptioneller, gestalterischer,
 ökologischer, wirtschaftlicher oder technischer Hinsicht.
-2 Die Bestimmungen der übrigen Kapitel dieser Verordnung gelten insoweit, als die-
+2 Die Bestimmungen der übrigen Kapitel dieser Verordnung gelten insoweit, als
 
-se denjenigen dieses Kapitels nicht widersprechen.
+diese denjenigen dieses Kapitels nicht widersprechen.
 Art. 41
 
 Verhältnis zu verbandsrechtlichen Wettbewerbsbestimmungen
@@ -1135,9 +1141,19 @@ Wettbewerbsarten
 vorschlägen:
 a.
 
+35
+
+16
+
 zu allgemein umschriebenen und abgegrenzten Aufgaben (Ideenwettbewerb);
 
+Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1667).
+
+Öffentliches Beschaffungswesen - V
+
 b.
+
+172.056.11
 
 zu klar umschriebenen Aufgaben und zur Ermittlung von geeigneten Vertragspartnern und Vertragspartnerinnen, welche diese Lösungen teilweise
 oder ganz realisieren (Projektwettbewerb).
@@ -1146,14 +1162,7 @@ oder ganz realisieren (Projektwettbewerb).
 
 vorschlägen zu klar umschriebenen Aufgaben sowie zur Vergabe der Realisierung
 dieser Lösung.
-
-16
-
-Öffentliches Beschaffungswesen - V
-
 Art. 43
-
-172.056.11
 
 Anzuwendendes Verfahren
 
@@ -1186,10 +1195,8 @@ geschätzten Wert des zu vergebenden Auftrages.
 
 2 Die Auftraggeberin setzt eine angemessene Gesamtpreissumme fest. Sie orientiert
 
-sich dabei an den in entsprechenden Verbandsverfahren üblichen Preis- und
-Ankaufssummen, der Wettbewerbsart, der geforderten Wettbewerbsleistung, der
-erwarteten Teilnehmerzahl, allfälligen festen Entschädigungen an die Wettbewerbsteilnehmer und Wettbewerbsteilnehmerinnen und einem in Aussicht gestellten
-weiteren planerischen Auftrag oder Zuschlag.
+sich dabei an den in entsprechenden Verbandsverfahren üblichen Preis- und Ankaufssummen, der Wettbewerbsart, der geforderten Wettbewerbsleistung, der erwarteten Teilnehmerzahl, allfälligen festen Entschädigungen an die Wettbewerbsteilnehmer und Wettbewerbsteilnehmerinnen und einem in Aussicht gestellten weiteren
+planerischen Auftrag oder Zuschlag.
 Art. 45
 
 Vorbereitung
@@ -1200,8 +1207,9 @@ zur Beratung hinzu.
 2 Diese Fachleute müssen mit dem Wettbewerbswesen vertraut und so qualifiziert
 
 sein, dass sie die Auftraggeberin kompetent beraten können.
-3 Sie beraten die Auftraggeberin während des ganzen Wettbewerbsverfahrens, insbesondere bei der:
+3 Sie beraten die Auftraggeberin während des ganzen Wettbewerbsverfahrens, insbe-
 
+sondere bei der:
 a.
 
 Wahl des geeigneten Verfahrens;
@@ -1214,6 +1222,12 @@ c.
 
 Ausarbeitung des Wettbewerbsprogramms;
 
+17
+
+172.056.11
+
+Weisungen an die Verwaltung
+
 d.
 
 Auswahl der Mitglieder des Preisgerichts und allfälliger Sachverständiger;
@@ -1225,14 +1239,7 @@ Selektionierung der Wettbewerbsteilnehmer und -teilnehmerinnen.
 4 Sie dürfen als stimmberechtigte Mitglieder im Preisgericht Einsitz nehmen, soweit
 
 sie nicht mit der Vorprüfung nach Artikel 49 betraut waren.
-
-17
-
-172.056.11
-
 Art. 46
-
-Weisungen an die Verwaltung
 
 Ausschreibung
 
@@ -1253,9 +1260,8 @@ Anonymität
 2 Die Auftraggeberin sichert die Anonymität, bis das Preisgericht die Wettbewerbs-
 
 beiträge beurteilt, rangiert und die Preise zugesprochen sowie allenfalls eine Empfehlung für das weitere Vorgehen abgegeben hat.
-3 Teilnehmer
+3 Teilnehmer und Teilnehmerinnen, die gegen das Anonymitätsgebot verstossen,
 
-und Teilnehmerinnen, die gegen das Anonymitätsgebot verstossen,
 werden vom Wettbewerb ausgeschlossen.
 Art. 49
 
@@ -1279,21 +1285,19 @@ b.
 weiteren von der Auftraggeberin frei bestimmten Personen.
 
 2 Die Mehrheit der Mitglieder des Preisgerichts muss aus Fachleuten bestehen.
-3 Das Preisgericht kann zur Begutachtung von Spezialfragen jederzeit Sachverständige beiziehen.
+3 Das Preisgericht kann zur Begutachtung von Spezialfragen jederzeit Sachverstän-
+
+dige beiziehen.
 4 Die Mitglieder des Preisgerichts sowie die beigezogenen Sachverständigen müssen
+
 von den am Wettbewerb teilnehmenden Anbietern und Anbieterinnen unabhängig
-sein. Die Ausstandsgründe nach den Artikel 22 und 23 des Bundesrechtspflegegesetzes34 gelten analog. Mindestens die Hälfte der Fachpreisrichter und Fachpreisrichterinnen muss zudem von der Auftraggeberin unabhängig sein.
-
-34
-
-18
-
-SR 173.110
+sein. Die Ausstandsgründe nach den Artikel 22 und 23 des Bundesrechtspflegege18
 
 Öffentliches Beschaffungswesen - V
 
 172.056.11
 
+setzes vom 16. Dezember 194336 gelten analog. Mindestens die Hälfte der Fachpreisrichter und Fachpreisrichterinnen muss zudem von der Auftraggeberin unabhängig sein.
 5 Die Zusammensetzung des Preisgerichts samt Ersatzleuten sowie die von Anfang
 
 an beigezogenen Sachverständigen werden im Wettbewerbsprogramm bekanntgegeben.
@@ -1330,9 +1334,8 @@ b.
 diese Möglichkeit im Wettbewerbsprogramm ausdrücklich festgelegt wurde.
 
 3 Es darf Preise nur für programmkonforme Wettbewerbsarbeiten vergeben.
-4 Preise dürfen nicht durch Aufträge oder Entschädigungen nach Artikel 55 abgegol-
+4 Preise dürfen nicht durch Aufträge oder Entschädigungen nach Artikel 55 abgegolten werden.
 
-ten werden.
 Art. 53
 
 Empfehlung des Preisgerichts
@@ -1345,7 +1348,17 @@ Urheberrecht
 
 In allen Wettbewerbsverfahren verbleibt das Urheberrecht an den Wettbewerbsarbeiten bei den Teilnehmern und Teilnehmerinnen. Die eingereichten Unterlagen der
 mit Preisen und Ankäufen ausgezeichneten Wettbewerbsarbeiten gehen ins Eigentum der Auftraggeberin über.
+
+36
+
+SR 173.110
+
+19
+
+172.056.11
 Art. 55
+
+Weisungen an die Verwaltung
 
 Ansprüche aus den Wettbewerben
 
@@ -1354,12 +1367,6 @@ Ansprüche aus den Wettbewerben
 a.
 
 eines Ideenwettbewerbs hat keinen Anspruch auf einen weiteren planerischen Auftrag;
-
-19
-
-172.056.11
-
-Weisungen an die Verwaltung
 
 b.
 
@@ -1383,9 +1390,9 @@ die Auftraggeberin den Wettbewerbsbeitrag weiterverwendet, ohne dass sie
 dem Urheber oder der Urheberin einen weiteren planerischen Auftrag erteilt.
 
 3 Beschliesst die Auftraggeberin nach dem Preisentscheid, auf eine Realisierung des
+
 Vorhabens definitiv zu verzichten, so entfällt der Abgeltungsanspruch nach Absatz 2. Kommt sie innerhalb von zehn Jahren auf ihren Beschluss zurück, so kann
 der Anspruch nach Absatz 2 wieder geltend gemacht werden.
-
 Art. 56
 
 Abgeltungsmodalitäten
@@ -1398,7 +1405,7 @@ Veröffentlichung
 Die Auftraggeberin teilt sämtlichen Teilnehmern und Teilnehmerinnen den Entscheid des Preisgerichts schriftlich mit und sorgt für eine angemessene Veröffentlichung des Wettbewerbsergebnisses in der Presse. Sie stellt die Wettbewerbsbeiträge
 mit der Veröffentlichung des Entscheides öffentlich aus.
 
-5. Kapitel: Organisation, Zuständigkeit und Überwachungsbehörde35
+5. Kapitel: Organisation, Zuständigkeit und Überwachungsbehörde37
 1. Abschnitt: Allgemeine Bestimmungen
 Art. 58
 
@@ -1407,11 +1414,8 @@ Rahmentarife und Musterverträge
 1 Die Auftraggeberin orientiert sich für Dienstleistungsaufträge nach Anhang 1 an
 
 bestehenden Musterverträgen und Rahmentarifen des Bundes.
-2 Übersteigen vereinbarte Preise für Dienstleistungen nach Anhang 1 die im Rah-
 
-mentarif enthaltenen Höchstansätze, so bedarf der Vertrag der Zustimmung des Eidgenössischen Finanzdepartementes oder der von ihm bezeichneten Stelle.
-
-35
+37
 
 20
 
@@ -1422,16 +1426,19 @@ Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 
 172.056.11
 
+2 Übersteigen vereinbarte Preise für Dienstleistungen nach Anhang 1 die im Rah-
+
+mentarif enthaltenen Höchstansätze, so bedarf der Vertrag der Zustimmung des Eidgenössischen Finanzdepartementes oder der von ihm bezeichneten Stelle.
 3 Die Post- und Automobildienste der Schweizerischen Post und die SBB erstellen
 
-Musterverträge und Rahmentarife für ihren Zuständigkeitsbereich. Dabei berücksichtigen sie die Musterverträge und Rahmentarife des Bundes.36
+Musterverträge und Rahmentarife für ihren Zuständigkeitsbereich. Dabei berücksichtigen sie die Musterverträge und Rahmentarife des Bundes.38
 Art. 59
 
 Einsatz der Mittel
 
 Die Auftraggeberin darf erst Verpflichtungen eingehen, wenn die erforderlichen
 Kredite gesprochen sind.
-Art. 59a37
+Art. 59a39
 
 Aufbewahrung der Unterlagen
 
@@ -1455,22 +1462,19 @@ beschafft. Das Beschaffungsstellenverzeichnis regelt die Ausnahmen.
 
 Eidgenössische Finanzdepartement bezeichnet die Beschaffungsstellen im
 Beschaffungsstellenverzeichnis der Bundesverwaltung und legt deren Zuständigkeiten fest. Es kann in diesem Verzeichnis auch Aufgaben weiterer Stellen, insbesondere der Koordinations-, Lager- und Lieferstellen, regeln, wenn dies für die Beschaffung von Gütern erforderlich ist.
-4 Ist ein Departement oder die Bundeskanzlei mit der Bezeichnung der Beschaffungsstellen nach Absatz 3 nicht einverstanden, so kann es die Frage dem Bundesrat
+
+4 Ist ein Departement oder die Bundeskanzlei mit der Bezeichnung der Beschaf-
+
+fungsstellen nach Absatz 3 nicht einverstanden, so kann es die Frage dem Bundesrat
 zum Entscheid unterbreiten.
 5
 
 Die Post- und Automobildienste der Schweizerischen Post und die SBB sind für
-die Bezeichnung ihrer Beschaffungsstellen allein zuständig.38
+die Bezeichnung ihrer Beschaffungsstellen allein zuständig.40
 
-Art. 61
-
-Aufgaben der Beschaffungsstelle
-
-1 Die Beschaffungsstelle erfüllt insbesondere folgende Aufgaben:
-
-36
-37
 38
+39
+40
 
 Fassung gemäss Ziff. II 5 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2779).
@@ -1482,8 +1486,13 @@ Fassung gemäss Ziff. II 5 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 21
 
 172.056.11
+Art. 61
 
 Weisungen an die Verwaltung
+
+Aufgaben der Beschaffungsstelle
+
+1 Die Beschaffungsstelle erfüllt insbesondere folgende Aufgaben:
 
 a.
 
@@ -1510,7 +1519,7 @@ keit, der Ökologie und der Sparsamkeit. Sie muss die Geschäftsabwicklung zusam
 Sekretariat der Delegation der Bau- und Liegenschaftsorgane der Bundesverwaltung
 (DBLO) sowie der Koordination der Bau- und Liegenschaftsorgane des Bundes
 (KBOB) oder dem Sekretariat der Beschaffungskommission des Bundes (BKB).
-Diese unterrichten die Wettbewerbskommission.39
+Diese unterrichten die Wettbewerbskommission.41
 Art. 62
 
 Aufgaben der Bedarfsstelle
@@ -1529,8 +1538,11 @@ Art. 63
 Verfahren bei Differenzen zwischen der Beschaffungsstelle
 und der Bedarfsstelle
 
-1 Ist die Beschaffungsstelle mit der Bedarfsmeldung nicht einverstanden, so orientiert sie die Bedarfsstelle unverzüglich.
+1 Ist die Beschaffungsstelle mit der Bedarfsmeldung nicht einverstanden, so orien-
+
+tiert sie die Bedarfsstelle unverzüglich.
 2 Können sich Beschaffungs- und Bedarfsstelle nicht einigen, so entscheidet der
+
 Departementsvorsteher oder die Departementsvorsteherin oder der Bundeskanzler
 oder die Bundeskanzlerin.
 3 Gehören die beiden Stellen nicht dem gleichen Departement oder der Bundeskanz-
@@ -1541,11 +1553,11 @@ lei an, so entscheidet das Eidgenössische Finanzdepartement.
 Beschaffungsreduktionen, die auf Kreditkürzungen zurückgehen, sind die
 Absätze 1–3 ebenfalls anwendbar.
 
-39
+41
 
 22
 
-Fassung gemäss Anhang Ziff. 2 der V vom 14. Dez. 1998 über das Immobilienmanage-ment und die Logistik des Bundes (SR 172.010.21).
+Fassung gemäss Anhang Ziff. 2 der V vom 14. Dez. 1998 über das Immobilienmanagement und die Logistik des Bundes (SR 172.010.21).
 
 Öffentliches Beschaffungswesen - V
 
@@ -1554,7 +1566,7 @@ Fassung gemäss Anhang Ziff. 2 der V vom 14. Dez. 1998 über das Immobilienmanag
 5
 
 Die Post- und Automobildienste der Schweizerischen Post und die SBB regeln das
-Verfahren bei Meinungsverschiedenheiten zwischen Beschaffungs- und Bedarfsstelle selbst.40
+Verfahren bei Meinungsverschiedenheiten zwischen Beschaffungs- und Bedarfsstelle selbst.42
 
 3. Abschnitt: Zuständigkeiten
 Art. 64
@@ -1567,11 +1579,11 @@ ordentliche Bundesverwaltung das Eidgenössische Finanzdepartement zuständig; i
 allen übrigen Fällen sind die jeweiligen Auftraggeberinnen zuständig, sofern sie
 gestützt auf das Gesetz Aufträge vergeben. Das Eidgenössische Finanzdepartement
 konsultiert vorgängig die Dienststelle, die für den vom Schadenersatzbegehren
-betroffenen Bereich zuständig ist.41
+betroffenen Bereich zuständig ist.43
 2 Die Eidgenössische Zollverwaltung ist in ihrem Geschäftsbereich zuständig für
 
 Verfügungen über Ansprüche unter 10 000 Franken.
-Art. 6542
+Art. 6544
 
 Koordination im Baubereich
 
@@ -1580,14 +1592,8 @@ Koordination im Baubereich
 trägen nach Anhang 1 Ziffern 11–13 ist die DBLO oder die KBOB für ihre jeweiligen Mitglieder.
 2 Im Rahmen der Ziele, Aufgaben und Zuständigkeiten der DBLO und der KBOB
 
-nach den Artikeln 11 und 13 der Verordnung vom 14. Dezember 199843 über das
+nach den Artikeln 11 und 13 der Verordnung vom 14. Dezember 199845 über das
 Immobilienmanagement und die Logistik des Bundes haben sie insbesondere folgende Aufgaben:
-
-40
-41
-42
-43
-
 a.
 
 Sie beraten die Auftraggeberinnen bei der Durchführung von Verfahren.
@@ -1600,6 +1606,19 @@ c.
 
 Sie fördern die Aus- und Weiterbildung der Personen, die mit der Auftragsvergabe betraut sind.
 
+Art. 66
+
+Beschaffungskommission des Bundes
+
+1 Die BKB besteht aus einem oder einer Vorsitzenden und höchstens 15 Mitgliedern.
+
+Diese rekrutieren sich aus der allgemeinen Bundesverwaltung, der Schweizerischen
+
+42
+43
+44
+45
+
 Fassung gemäss Ziff. II 5 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2779).
 Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
@@ -1611,17 +1630,13 @@ SR 172.010.21
 
 172.056.11
 
-Art. 66
-
 Weisungen an die Verwaltung
 
-Beschaffungskommission des Bundes
+Post, den SBB und dem ETH-Rat.46 Der oder die Delegierte für die Informatikstrategie des Bundes ist ständiges Mitglied der BKB.47
+2 Die Mitglieder der BKB werden auf Antrag des Eidgenössischen Finanzdeparte-
 
-1 Die BKB besteht aus einem oder einer Vorsitzenden und höchstens 15 Mitglie-
-
-dern. Diese rekrutieren sich aus der allgemeinen Bundesverwaltung, der Schweizerischen Post, den SBB und dem ETH-Rat.44 Der oder die Delegierte für die Informatikstrategie des Bundes ist ständiges Mitglied der BKB.45
-2 Die Mitglieder der BKB werden auf Antrag des Eidgenössischen Finanzdepartements vom Bundesrat gewählt.
-3 Das Sekretariat der BKB wird vom Bundesamt für Bauten und Logistik geführt.46
+ments vom Bundesrat gewählt.
+3 Das Sekretariat der BKB wird vom Bundesamt für Bauten und Logistik geführt.48
 
 Art. 67
 
@@ -1648,8 +1663,7 @@ die Rahmentarife.
 
 d.
 
-Sie sorgt für die Weiterbildung der Personen, die für die Beschaffungen
-zuständig sind.
+Sie sorgt für die Weiterbildung der Personen, die für die Beschaffungen zuständig sind.
 
 e.
 
@@ -1658,7 +1672,7 @@ Sie sorgt für die Koordination unter den Auftraggeberinnen.
 3 Die Post- und die Automobildienste der Schweizerischen Post und die SBB sind in
 
 ihrem Zuständigkeitsbereich für die Aufgabenerfüllung nach Absatz 2 Buchstaben b,
-c und e allein zuständig.47
+c und e allein zuständig.49
 Art. 68
 
 Fachausschüsse
@@ -1666,31 +1680,36 @@ Fachausschüsse
 1 Die BKB kann Fachausschüsse einsetzen und ihnen Aufgaben aus ihrem Bereich
 
 zur Vorberatung oder zur selbständigen Erledigung übertragen.
+2 Der Informatikrat stellt einen ständigen Fachausschuss der BKB dar. Ihm obliegt
 
-44
-45
+die selbstständige Betreuung des Informatik-Dienstleistungsbereichs. Sein Aufgabenbereich und seine Zusammensetzung richten sich nach der Bundesinformatikverordnung vom 23. Februar 200050.51
+
 46
 47
+48
+49
+50
+51
 
 24
 
 Fassung des zweiten Satzes gemäss Ziff. II 5 der V vom 1. Dez. 1997, in Kraft seit
 1. Jan. 1998 (AS 1997 2779).
 Fassung des Satzes gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom
-23. Febr. 2000, in Kraft seit 1. April 2000 (SR 172.010.58).
+23. Febr. 2000, in Kraft seit 1. April 2000 [AS 2000 1227].
 Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 (AS 2002 886).
 Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 (AS 2002 886).
+[AS 2000 1227. AS 2003 3687 Anhang Ziff. I]. Siehe heute die Bundesinformatikverordnung vom 26. Sept. 2003 (SR 172.010.58).
+Fassung gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom 23. Febr. 2000,
+in Kraft seit 1. April 2000 [AS 2000 1227].
 
 Öffentliches Beschaffungswesen - V
 
 172.056.11
 
-2 Der Informatikrat stellt einen ständigen Fachausschuss der BKB dar. Ihm obliegt
-die selbstständige Betreuung des Informatik-Dienstleistungsbereichs. Sein Aufgabenbereich und seine Zusammensetzung richten sich nach der Bundesinformatikverordnung vom 23. Februar 200048.49
-
-4. Abschnitt:50 Überwachungsbehörde
+4. Abschnitt:52 Überwachungsbehörde
 Art. 68a
 
 Kommission
@@ -1706,15 +1725,13 @@ Aufgaben
 
 a.
 
-Ausarbeitung der Position der Schweiz in internationalen Gremien des
-öffentlichen Beschaffungswesens zu Handen des Bundesrates und Beratung
+Ausarbeitung der Position der Schweiz in internationalen Gremien des öffentlichen Beschaffungswesens zu Handen des Bundesrates und Beratung
 der Schweizer Delegationen bei internationalen Verhandlungen;
 
 b.
 
-Förderung des Informations- und Erfahrungsaustausches zwischen den
-zuständigen Stellen des Bundes und der Kantone und Ausarbeitung von
-Empfehlungen im Hinblick auf die Umsetzung internationaler Verpflichtungen in Schweizer Recht;
+Förderung des Informations- und Erfahrungsaustausches zwischen den zuständigen Stellen des Bundes und der Kantone und Ausarbeitung von Empfehlungen im Hinblick auf die Umsetzung internationaler Verpflichtungen in
+Schweizer Recht;
 
 c.
 
@@ -1725,8 +1742,7 @@ Pflege der Beziehungen zu ausländischen Überwachungsbehörden im Rahmen der in
 die ihre Mitglieder ernannt haben, wahr:
 a.
 
-sie erteilt Ratschläge und vermittelt in Einzelfällen bei Streitigkeiten im
-Zusammenhang mit Geschäften gemäss Absatz 1;
+sie erteilt Ratschläge und vermittelt in Einzelfällen bei Streitigkeiten im Zusammenhang mit Geschäften gemäss Absatz 1;
 
 b.
 
@@ -1738,22 +1754,6 @@ wurde,
 3 Bei der Wahrnehmung ihrer Aufgaben kann die Kommission selber Gutachten
 
 erstellen oder Sachverständige damit beauftragen.
-48
-49
-50
-
-SR 172.010.58
-Fassung gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom 23. Febr. 2000,
-in Kraft seit 1. April 2000 (SR 172.010.58).
-Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
-(AS 2002 886).
-
-25
-
-172.056.11
-
-Weisungen an die Verwaltung
-
 4 Die Kommission hat kein Recht auf Akteneinsicht.
 
 Art. 68c
@@ -1762,7 +1762,18 @@ Geschäftsreglement
 
 Die Kommission gibt sich ein Geschäftsreglement, das vom Bundesrat und der
 zuständigen Stelle der Kantone genehmigt werden muss.
+
+52
+
+Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
+(AS 2002 886).
+
+25
+
+172.056.11
 Art. 68d
+
+Weisungen an die Verwaltung
 
 Finanzierung und Vergütungen
 
@@ -1770,7 +1781,9 @@ Finanzierung und Vergütungen
 
 nen Sachverständigen, vorbehältlich einer gleichwertigen Kostenbeteiligung durch
 die Kantone.
-2 Die Departemente übernehmen die Untersuchungskosten, die von der auftragserteilenden Behörde verursacht wurden, die ihrer Überwachung unterstellt sind.
+2 Die Departemente übernehmen die Untersuchungskosten, die von der auftrags-
+
+erteilenden Behörde verursacht wurden, die ihrer Überwachung unterstellt sind.
 3 Die Vertreter des Bundes in der Kommission haben keinen Vergütungsanspruch.
 
 6. Kapitel: Schlussbestimmungen
@@ -1790,64 +1803,64 @@ Art. 71
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-
-51
-52
-
-26
-
 a.
 
-die Submissionsverordnung vom 31. März 197151;
+die Submissionsverordnung vom 31. März 197153;
 
 b.
 
-die Einkaufsverordnung vom 8. Dezember 197552.
-
-[AS 1971 677, 1983 1518, 1993 2524]
-[AS 1975 2373, 1988 1206, 1993 2525]
-
-Öffentliches Beschaffungswesen - V
+die Einkaufsverordnung vom 8. Dezember 197554.
 
 Art. 72
 
-172.056.11
-
 Änderung bisherigen Rechts
 
-1. Verordnung vom 3. Februar 199353 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen:
+1. Verordnung vom 3. Februar 199355 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen:
 Anhang 1
 Finanzdepartement
 hinzufügen:
-...54
-2. Verordnung vom 1. Oktober 197355 über die Entschädigung für Kommissionsmitglieder, Experten und Beauftragte:
-Artikel 2
-Aufgehoben
-Art. 72a56
-
-Übergangsbestimmungen zur Änderung vom 16. Oktober 2001
-
-1 Nach dem neuen Recht richten sich die Vergabeverfahren, die nach dem Inkraft-
-
-treten dieser Änderung durchgeführt werden, und die Vergabeverfahren, die nach
-dem Inkrafttreten dieser Änderung ohne Ausschreibung durchgeführt werden und
-über die zuvor noch kein Vertrag abgeschlossen wurde.
-2 Die übrigen Vergabeverfahren richten sich nach dem alten Recht und sind für die
-Berechnung der Schwellenwerte nicht massgebend.
-
-Art. 73
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1996 in Kraft.
+...56
 
 53
 54
 55
 56
 
+26
+
+[AS 1971 677, 1983 1518, 1993 2524]
+[AS 1975 2373, 1988 1206, 1993 2525]
 SR 173.31
 Text eingefügt in der genannten V.
+
+Öffentliches Beschaffungswesen - V
+
+172.056.11
+
+2. Verordnung vom 1. Oktober 197357 über die Entschädigung für Kommissionsmitglieder, Experten und Beauftragte:
+Artikel 2
+Aufgehoben
+Art. 72a58
+
+Übergangsbestimmungen zur Änderung vom 30. November 2001
+
+1 Nach dem neuen Recht richten sich die Vergabeverfahren, die nach dem Inkrafttre-
+
+ten dieser Änderung durchgeführt werden, und die Vergabeverfahren, die nach dem
+Inkrafttreten dieser Änderung ohne Ausschreibung durchgeführt werden und über
+die zuvor noch kein Vertrag abgeschlossen wurde.
+2 Die übrigen Vergabeverfahren richten sich nach dem alten Recht und sind für die
+
+Berechnung der Schwellenwerte nicht massgebend.
+Art. 73
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1996 in Kraft.
+
+57
+58
+
 [AS 1973 1559, 1989 50. AS 1996 1651 Art. 21 Bst. b]
 Eingefügt durch Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Juni 2002
 (AS 2002 886).
@@ -1870,8 +1883,7 @@ Produkteklassifikation
 
 Instandhaltung (Wartung, Inspektion, Instandsetzung)
 
-6112, 6122, 633,
-886
+6112, 6122, 633, 886
 
 2.
 
@@ -1931,7 +1943,7 @@ Markt- und Meinungsforschung
 
 10. Unternehmungsberatung und verbundene Tätigkeiten
 
-865, 86657
+865, 86659
 
 11. Architektur, Stadt- und Landschaftsplanung
 
@@ -1950,11 +1962,18 @@ Erarbeitung von Lösungsvorschlägen)
 
 867
 
-57
+14. Technische Beratung und Planung, integrierte
+technische Leistungen, zugehörige wissenschaftliche
+und technische Beratung, technische Versuche und
+Analysen, soweit nicht Bauvorhaben betreffend
+
+867
+
+59
 
 28
 
-Ohne Schiedsgerichts- und Schlichtungsleistungen
+Ohne Schiedsgerichts- und Schlichtungsleistungen.
 
 172.056.11
 
@@ -1963,13 +1982,6 @@ Ohne Schiedsgerichts- und Schlichtungsleistungen
 Zentrale
 Produkteklassifikation
 (CPC) Referenz-Nr.
-
-14. Technische Beratung und Planung, integrierte
-technische Leistungen, zugehörige wissenschaftliche
-und technische Beratung, technische Versuche und
-Analysen, soweit nicht Bauvorhaben betreffend
-
-867
 
 15. Werbung, Information und Public Relations
 
@@ -2039,7 +2051,6 @@ Produkteklassifikation
 Öffentliches Beschaffungswesen - V
 
 172.056.11
-
 Anhang 3
 (Art. 9)
 
@@ -2063,8 +2074,8 @@ Erklärung betreffend einsetzbare Personalkapazität und Ausstattung im Hinblick
 5.
 
 Studiennachweise und Bescheinigungen über die berufliche Befähigung der
-Mitarbeiter und Mitarbeiterinnen des Unternehmens und/oder von dessen
-Führungskräften, insbesondere aber der für die Ausführung des zu vergebenden Auftrages vorgesehenen verantwortlichen Personen
+Mitarbeiter und Mitarbeiterinnen des Unternehmens und/oder von dessen Führungskräften, insbesondere aber der für die Ausführung des zu vergebenden
+Auftrages vorgesehenen verantwortlichen Personen
 
 6.
 
@@ -2091,8 +2102,7 @@ Bescheinigung über das Vorliegen eines anerkannten Qualitätsmanagementsystems
 
 11.
 
-Bilanzen oder Bilanzauszüge des Unternehmens für die letzten drei
-Geschäftsjahre vor der Ausschreibung
+Bilanzen oder Bilanzauszüge des Unternehmens für die letzten drei Geschäftsjahre vor der Ausschreibung
 
 12.
 
@@ -2168,7 +2178,6 @@ die Ausführung des Auftrages notwendig ist
 6.
 
 a.
-
 b.
 
 Ort und Frist für die Einreichung des Antrages auf Einladung zur Angebotsabgabe, des Antrages auf Qualifikation zur Aufnahme in ein Verzeichnis oder der Einreichung von Angeboten
@@ -2204,7 +2213,7 @@ Miete oder Miet-Kauf respektive für mehr als eine dieser Formen einholt
 
 13.
 
-Hinweis darauf, ob es sich um eine Ausschreibung nach GATT-Übereinkommen58 handelt oder nicht
+Hinweis darauf, ob es sich um eine Ausschreibung nach GATT-Übereinkommen60 handelt oder nicht
 
 14.
 
@@ -2214,7 +2223,7 @@ Die Zuschlagskriterien, falls keine Ausschreibungsunterlagen abgegeben werden
 
 Gegebenenfalls die Absicht, Verhandlungen zu führen
 
-58
+60
 
 32
 
@@ -2223,7 +2232,6 @@ SR 0.632.231.422
 Öffentliches Beschaffungswesen - V
 
 172.056.11
-
 Anhang 5
 (Art. 18 Abs. 1 Bst. a)
 
@@ -2267,10 +2275,10 @@ Die Währung, in der die Zahlung geleistet wird, sowie die Zahlungsbedingungen
 9.
 
 Allfällige Voraussetzungen, unter denen Angebote aus Ländern eingereicht
-werden können, die nicht Vertragspartei des GATT-Übereinkommens59 sind,
+werden können, die nicht Vertragspartei des GATT-Übereinkommens61 sind,
 sich aber an die Bestimmungen von Artikel XII des Übereinkommens halten
 
-59
+61
 
 SR 0.632.231.422
 

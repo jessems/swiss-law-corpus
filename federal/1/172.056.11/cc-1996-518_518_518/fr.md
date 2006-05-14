@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/518_518_518"
 title: "Ordonnance du 11 décembre 1995 sur les marchés publics (OMP)"
 short: "OMP"
 lang: "fr"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20020601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20020601-fr-pdf-a.pdf"
+version: "2006-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20060515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20060515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,24 +16,61 @@ sur les marchés publics
 172.056.11
 
 (OMP)
-du 11 décembre 1995 (Etat le 16 juillet 2002)
+du 11 décembre 1995 (Etat le 9 mai 2006)
 
 Le Conseil fédéral suisse,
-vu les art. 2, al. 2 et 3, 7, al. 2, 10, al. 3, 13, al. 2 et 3, 17, 19, al. 2, 20, al. 2, 24,
-al. 1, et 35, al. 1, de la loi fédérale du 16 décembre 19941 sur les marchés publics
-(loi);
-vu les art. 45 et 61, al. 1, de la loi sur l’organisation de l’administration2;
+vu les art. 2, al. 2 et 3, 7, al. 2, 10, al. 3, 13, al. 2 et 3, 17, 19, al. 2, 20, al. 2,
+24, al. 1, et 35, al. 1, de la loi fédérale du 16 décembre 1994 sur les marchés publics
+(loi)1,
+vu les art. 45 et 61, al. 1, de la loi 19 septembre 1978 sur l’organisation
+de l’administration2,
 ...3
 ...4
-vu l’art. 39, al. 2, de la loi fédérale du 4 octobre 19915 sur les écoles polytechniques
-fédérales;
+vu l’art. 39, al. 2, de la loi fédérale du 4 octobre 1991 sur les écoles polytechniques
+fédérales5,
+vu l'art. 71, al. 7 de la loi fédérale du 21 juin 1932 sur l'alcool6
 vu les art. 3 et 8 de l’Accord du 21 juin 1999 entre la Communauté européenne et
 la Confédération suisse sur certains aspects relatifs aux marchés publics
-(accord bilatéral)6 et l’art. 3 de l’annexe R à la Convention du 4 janvier 1960
-instituant l’Association européenne de libre échange (convention de l’AELE)7,8
+(accord bilatéral)7 et l’art. 3 de l’annexe R à la Convention du 4 janvier 1960
+instituant l’Association européenne de libre échange (convention de l’AELE)8,9
 arrête:
 
-Chapitre premier: Dispositions générales
+RO 1996 518
+1
+RS 172.056.1
+2
+[RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
+1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581
+appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe ch. 1,
+1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].
+Voir actuellement «la LF du 21 mars 1997 sur l’organisation du gouvernement et de
+l’administration» (RS 172.010).
+3
+Troisième élément abrogé par le ch. II 5 de l’O du 1er déc. 1997 (RO 1997 2779).
+4
+Quatrième élément abrogé par le ch. II 4 de l’O du 25 nov. 1998 (RO 1999 704).
+5
+RS 414.110
+6
+RS 680
+7
+RS 0.172.052.68
+8
+RS 0.632.31
+9
+Dernier élément introduit par le ch. I de l’O du 30 nov. 2001 (RO 2002 886). Nouvelle
+teneur selon le ch. I de l’O du 15 mai 2002 (RO 2002 1759).
+
+1
+
+172.056.11
+
+Règlement pour l’administration
+
+Chapitre 1
+
+Dispositions générales
+
 Art. 1
 
 Objet
@@ -51,49 +88,20 @@ c.
 
 le concours de projets et le concours portant sur les études et la réalisation.
 
-RO 1996 518
-1
-RS 172.056.1
-2
-[RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
-1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
-581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er 5050 annexe
-ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].
-Voir actuellement «la LF du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration» (RS 172.010).
-3
-Troisième élément abrogé par le ch. II 5 de l’O du 1er déc. 1997 (RO 1997 2779).
-4
-Quatrième élément abrogé par le ch. II 4 de l’O du 25 nov. 1998 (RO 1999 704).
-5
-RS 414.110
-6
-RS 0.172.052.68
-7
-RS 0.632.31
-8
-Dernier élément introduit par le ch. I de l'O du 30 nov. 2001 (RO 2002 886). Nouvelle
-teneur selon le ch. I de l'O du 15 mai 2002 (RO 2002 1759).
-
-1
-
-172.056.11
-
 Art. 2
-
-Règlement pour l’administration
 
 Champ d’application
 
-1 La présente ordonnance s’applique aux adjudicateurs soumis à la loi.9
+1 La présente ordonnance s’applique aux adjudicateurs soumis à la loi.10
 2 Elle ne s’applique pas aux services des automobiles de La Poste Suisse au sens de
-l’art. 2, al. 1, let. d, de la loi, lorsque ces services adjugent des marchés pour en vendre ou en louer l’objet à des tiers, sans être titulaires d’un droit spécial ou exclusif.10
+
+l’art. 2, al. 1, let. d, de la loi, lorsque ces services adjugent des marchés pour en vendre ou en louer l’objet à des tiers, sans être titulaires d’un droit spécial ou exclusif.11
 3 Elle ne s’applique pas aux services postaux et aux services des automobiles de La
+
 Poste Suisse dans le cas des marchés au sens du chap. 3 de la présente ordonnance,
 ni aux Chemins de fer fédéraux (CFF) et aux autres opérateurs ferroviaires sous
 l’influence dominante de la Confédération pour leurs activités ne relevant pas de
-l’accord bilatéral et de la convention de l’AELE, lorsque ces adjudicateurs:11
-
+l’accord bilatéral et de la convention de l’AELE, lorsque ces adjudicateurs:12
 a.
 
 exercent leur activité en concurrence avec des tiers;
@@ -101,15 +109,24 @@ exercent leur activité en concurrence avec des tiers;
 b.
 
 revendent ou louent à des tiers l’objet du marché, sans être titulaires d’un
-droit spécial ou exclusif.12
+droit spécial ou exclusif.13
 
-Art. 2a13
+Art. 2a14
 
 Adjudicateurs et activités soumis à la loi
 
 1 Sont soumis à la loi fédérale sur les marchés publics, selon l’art. 2, al. 2, de ladite
 
 loi, pour certaines activités et au-delà de certains seuils, les adjudicateurs suivants:
+
+10
+11
+12
+13
+14
+
+2
+
 a.
 
 les organisations de droit public ou de droit privé sous l’influence dominante
@@ -122,15 +139,21 @@ les organisations de droit privé assurant un service public sur l’ensemble du
 territoire suisse et bénéficiant de droits exclusifs ou spéciaux délivrés par
 une autorité compétente.
 
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le
+1er juin 2002 (RO 2002 886).
+Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+Nouvelle teneur selon le ch. I de l’O du 15 mai 2002 (RO 2002 1759).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le
+1er juin 2002 (RO 2002 886).
+Introduit par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+
+Marchés publics - O
+
+172.056.11
+
 2 Les activités visés à l’al. 1 sont les suivantes:
-
-9
-10
-11
-12
-13
-
-2
 
 a.
 
@@ -139,25 +162,9 @@ la mise à disposition ou l’exploitation des réseaux publics de télécommuni
 b.
 
 la construction ou l’exploitation d’installations ferroviaires par les CFF, par
-les entreprises dont ils détiennent la majorité, ou par d’autres opérateurs ferroviaires sous l’influence dominante de la Confédération; font exception
-toutes les activités de ces entreprises n’ayant pas de relation directe avec le
-secteur des transports;
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le
-1er juin 2002 (RO 2002 886).
-Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-Nouvelle teneur selon le ch. I de l'O du 15 mai 2002 (RO 2002 1759).
-Nouvelle teneur selon le ch. I de l'O du 30 nov. 2001, en vigueur depuis le
-1er juin 2002 (RO 2002 886).
-Introduit par le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-
-Marchés publics - O
+les entreprises dont ils détiennent la majorité, ou par d’autres opérateurs ferroviaires sous l’influence dominante de la Confédération; font exception toutes les activités de ces entreprises n’ayant pas de relation directe avec le secteur des transports;
 
 c.
-
-172.056.11
 
 la mise à disposition ou l’exploitation de réseaux fixes destinés à fournir un
 service public dans le domaine de la production, du transport ou de la distribution d’électricité, et l’alimentation de ces réseaux en électricité.
@@ -192,29 +199,24 @@ e.
 
 Commission «Marchés publics Confédération – cantons», le Secrétariat d’Etat à
 l’économie (seco) adapte périodiquement ces valeurs seuils aux dispositions de
-l’accord du 15 avril 1994 sur les marchés publics14 et de l’accord bilatéral.
-Art. 2b15
+l’accord du 15 avril 1994 sur les marchés publics (Accord du GATT)15 et de
+l’accord bilatéral.
+Art. 2b16
 
 Exemption du droit des marchés publics
 
 1 Lorsque les adjudicateurs visés à l’art. 2a sont en situation de concurrence, le Dé-
 
 partement fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) exempte le secteur ou le secteur partiel du droit des marchés publics.
-2 Il consulte au préalable la Commission de la concurrence, les cantons et les milieux économiques concernés. La Commission de la concurrence peut publier son
-expertise.
+2 Il consulte au préalable la Commission de la concurrence, les cantons et les milieux
+
+économiques concernés. La Commission de la concurrence peut publier son expertise.
 3 Le DETEC règle les détails dans une ordonnance.
 
-Adjudication commune
-Art. 2c16
-Si plusieurs adjudicateurs soumis au droit fédéral et au droit cantonal font une adjudication en commun, le droit applicable est celui de l’adjudicateur principal.
-
-14
 15
 16
 
 RS 0.632.231.422
-Introduit par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
 Introduit par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 886).
 
@@ -222,15 +224,19 @@ Introduit par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2
 
 172.056.11
 
-Art. 3
-
 Règlement pour l’administration
+
+Art. 2c17
+Adjudication commune
+Si plusieurs adjudicateurs soumis au droit fédéral et au droit cantonal font une adjudication en commun, le droit applicable est celui de l’adjudicateur principal.
+Art. 3
 
 Services et travaux de construction
 
 1 Par services, on entend les prestations énumérées dans l’annexe 1.
-2 Par travaux de construction, on entend les prestations directement liées à l’édification de bâtiments ou d’ouvrages de génie civil énumérées dans l’annexe 2.
+2 Par travaux de construction, on entend les prestations directement liées à l’édifica-
 
+tion de bâtiments ou d’ouvrages de génie civil énumérées dans l’annexe 2.
 Art. 4
 
 Principe
@@ -256,8 +262,7 @@ respect des conditions de travail
 
 a.
 
-doivent observer les principes mentionnés à l’art. 8, al. 1, let. b et c, de la
-loi;
+doivent observer les principes mentionnés à l’art. 8, al. 1, let. b et c, de la loi;
 
 b.
 
@@ -267,40 +272,49 @@ doivent obliger par contrat leurs sous-traitants à observer les principes menti
 
 le respect des dispositions relatives à la protection des travailleurs. L’adjudicateur
 peut consulter lesdites autorités avant d’adjuger le marché.
-3 L’adjudicateur peut effectuer ou faire effectuer des contrôles en matière de conditions de travail. Il peut confier cette tâche à une autorité de surveillance prévue par
-la législation sur le droit du travail ou à une autre instance compétente, notamment à
-un organe de contrôle paritaire créé en vertu d’une convention collective.
+3 L’adjudicateur peut effectuer ou faire effectuer des contrôles en matière de condi-
+
+tions de travail. Il peut confier cette tâche à une autorité de surveillance prévue par la
+législation sur le droit du travail ou à une autre instance compétente, notamment à un
+organe de contrôle paritaire créé en vertu d’une convention collective.
 4 L’adjudicateur peut effectuer ou faire effectuer des contrôles en matière d’égalité
+
 de traitement entre hommes et femmes. Il peut notamment confier cette tâche aux
 bureaux fédéral, cantonaux ou communaux de l’égalité.
 5 Pour assurer le respect des principes mentionnés à l’art. 8 de la loi, l’adjudicateur
-
 inclut des peines conventionnelles dans le contrat.
+
+17
+
+4
+
+Introduit par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+
+Marchés publics - O
+
 Art. 7
+
+172.056.11
 
 Conditions de travail
 
 On entend par conditions de travail celles qui figurent dans les conventions collectives et les contrats-types de travail ou, lorsque ceux-ci font défaut, les conditions de
 travail habituelles dans la région et dans la profession.
-
-4
-
-Marchés publics - O
-
 Art. 8
 
-172.056.11
-
 Publications
-(art. 2417)
+(art. 2418)
 
 Les publications paraîtront dans la Feuille officielle suisse du commerce et dans les
 organes prévus par les accords internationaux.
 
-Chapitre 2: Adjudication de marchés dans le cadre de la loi
-Section 1: Conditions de participation
+Chapitre 2
+Section 1
 Art. 9
 
+Adjudication de marchés dans le cadre de la loi
+Conditions de participation
 Evaluation de la qualification
 (art. 9)
 
@@ -318,11 +332,12 @@ Système de contrôle
 
 publie. Chaque année, il répète cette publication et celle de la liste.
 2 Il mentionne dans la publication le but de la liste, les critères de qualification à
+
 remplir et les preuves à fournir. Il indique la durée de validité de la liste et la procédure utilisée pour la mettre à jour.
 3 Il peut renoncer à la publication annuelle si le système de contrôle ne doit pas res-
 
-ter en vigueur plus de trois ans. S’il opte pour cette solution, il doit l’indiquer dans
-la première publication.
+ter en vigueur plus de trois ans. S’il opte pour cette solution, il doit l’indiquer dans la
+première publication.
 4 Lorsqu’il supprime une liste, il en informe les soumissionnaires qui y figurent.
 
 Art. 11
@@ -333,13 +348,9 @@ Inscription sur une liste
 
 L’adjudicateur examine la demande dans un délai raisonnable.
 2 L’adjudicateur communique l’inscription par écrit. S’il refuse l’inscription, il rend
-une décision qu’il notifie au soumissionnaire.
-3 Il peut radier un soumissionnaire d’une liste s’il a des doutes justifiés quant à sa
-qualification. S’il procède à la radiation, il rend une décision qu’il notifie au soumissionnaire.
-4 Le fait de figurer sur une liste ne donne pas au soumissionnaire le droit de présen-
 
-ter une offre ou d’obtenir un marché.
-17
+une décision qu’il notifie au soumissionnaire.
+18
 
 Les références entre parenthèses se rapportent à l’article de la LF sur les marchés publics
 sur lequel se fonde la disposition de l’ordonnance. Elles sont indiquées seulement lorsque
@@ -352,17 +363,30 @@ proprement dites.
 
 Règlement pour l’administration
 
-Section 2: Procédures d’adjudication
+3 Il peut radier un soumissionnaire d’une liste s’il a des doutes justifiés quant à sa
+qualification. S’il procède à la radiation, il rend une décision qu’il notifie au soumissionnaire.
+4 Le fait de figurer sur une liste ne donne pas au soumissionnaire le droit de présen-
+
+ter une offre ou d’obtenir un marché.
+
+Section 2
+
+Procédures d’adjudication
+
 Art. 12
 
 Procédure sélective
 (art. 15)
 
-1 A condition que le nombre de soumissionnaires qualifiés le permette, l’adjudicateur doit en inviter au moins trois à présenter une offre.
-2 L’adjudicateur qui tient une liste peut choisir sur celle-ci les soumissionnaires qu’il
-désire inviter à présenter une offre.
-3 L’adjudicateur doit également permettre aux soumissionnaires ne figurant pas encore sur la liste de participer à la procédure d’adjudication pour autant que leur inscription sur cette liste ne retarde pas l’achat.
+1 A condition que le nombre de soumissionnaires qualifiés le permette, l’adjudica-
 
+teur doit en inviter au moins trois à présenter une offre.
+2 L’adjudicateur qui tient une liste peut choisir sur celle-ci les soumissionnaires qu’il
+
+désire inviter à présenter une offre.
+3 L’adjudicateur doit également permettre aux soumissionnaires ne figurant pas en-
+
+core sur la liste de participer à la procédure d’adjudication pour autant que leur inscription sur cette liste ne retarde pas l’achat.
 Art. 13
 
 Procédure de gré à gré
@@ -403,6 +427,10 @@ sous le régime de la libre concurrence, le fait de séparer ces prestations du
 marché initial pour des motifs techniques ou économiques entraînant pour
 l’adjudicateur des difficultés importantes. La valeur des prestations supplémentaires ne doit pas dépasser la moitié de la valeur du marché initial;
 
+Marchés publics - O
+
+172.056.11
+
 f.
 
 les prestations destinées à remplacer, à compléter ou à accroître des prestations déjà fournies doivent être achetées auprès du soumissionnaire initial
@@ -413,11 +441,7 @@ g.
 l’adjudicateur achète des biens nouveaux (prototypes) ou des services d’un
 nouveau genre qui ont été produits ou mis au point à sa demande dans le cadre d’un marché de recherche, d’expérimentation, d’étude ou de développement original;
 
-Marchés publics - O
-
 h.
-
-172.056.11
 
 l’adjudicateur adjuge un nouveau marché de construction lié à un marché de
 base similaire adjugé selon la procédure ouverte ou sélective. Il a mentionné
@@ -435,8 +459,8 @@ usuels à la faveur d’une offre avantageuse limitée dans le temps (notamment
 dans le cas de liquidations).
 
 2 L’adjudicateur rédige un rapport sur chaque marché adjugé de gré à gré. Le rapport
-mentionnera:
 
+mentionnera:
 a.
 
 le nom de l’adjudicateur;
@@ -479,13 +503,19 @@ b.
 
 dans le cas des contrats d’une durée indéterminée, la valeur du contrat s’obtient en multipliant l’acompte mensuel par 48.
 
+7
+
+172.056.11
 Art. 16
+
+Règlement pour l’administration
 
 Appel d’offres
 
 1 L’appel d’offres contiendra les indications mentionnées dans l’annexe 4.
-2 Le résumé de l’appel d’offres au sens de l’art. 24, al. 4, de la loi contiendra les indications suivantes:
+2 Le résumé de l’appel d’offres au sens de l’art. 24, al. 4, de la loi contiendra les in-
 
+dications suivantes:
 a.
 
 la description de la prestation demandée;
@@ -494,23 +524,20 @@ b.
 
 le délai imparti pour présenter la demande de participation à la procédure ou
 pour présenter l’offre;
-7
-
-172.056.11
 
 c.
-
-Règlement pour l’administration
 
 l’adresse où peuvent être demandés les documents concernant l’appel d’offres.
 
 3 L’adjudicateur publie les modifications ou la répétition de l’appel d’offres dans le
+
 même organe que l’appel d’offres initial.
 4 Si l’adjudicateur a fourni des renseignements supplémentaires importants à un
+
 soumissionnaire, il doit les communiquer suffisamment tôt à tous les autres soumissionnaires afin que ceux-ci puissent en tenir compte dans leur offre.
 5 L’appel d’offres sous la forme d’une publication groupée au sens de l’art. 18, al. 2,
-de la loi contiendra:
 
+de la loi contiendra:
 a.
 
 toutes les indications mentionnées dans l’annexe 4, pour autant qu’elles
@@ -531,9 +558,8 @@ b.
 
 l’invitation à participer à la procédure.
 
-7 L’adjudicateur indiquera que le marché est soumis à l’Accord du 15 avril 1994 sur
+7 L’adjudicateur indiquera que le marché est soumis à l’Accord du GATT19.
 
-les marchés publics18 (Accord du GATT).
 Art. 17
 
 Documents concernant l’appel d’offres
@@ -542,6 +568,7 @@ Documents concernant l’appel d’offres
 
 où le marché le requiert.
 2 Il envoie les documents concernant l’appel d’offres aux soumissionnaires qui en
+
 font la demande. Il leur indique à cette occasion où il est possible de consulter ou
 d’obtenir des modèles, des échantillons et les documents trop volumineux pour être
 reproduits.
@@ -549,15 +576,22 @@ reproduits.
 
 cernant l’appel d’offres, pour autant que les renseignements supplémentaires fournis
 ne favorisent pas illicitement le soumissionnaire.
+
+19
+
+8
+
+RS 0.632.231.422
+
+Marchés publics - O
+
 Art. 18
+
+172.056.11
 
 Contenu des documents concernant l’appel d’offres
 
 1 Les documents concernant l’appel d’offres contiendront:
-
-18
-
-8
 
 a.
 
@@ -572,18 +606,15 @@ c.
 les conditions générales ou les conditions particulières au sens de l’art. 29,
 al. 3, fixées par l’adjudicateur et applicables au marché.
 
-RS 0.632.231.422
+2 L’adjudicateur fixe dans les documents concernant l’appel d’offres la durée pen-
 
-Marchés publics - O
-
-172.056.11
-
-2 L’adjudicateur fixe dans les documents concernant l’appel d’offres la durée pendant laquelle l’offre a force obligatoire. Cette durée n’excédera pas six mois.
+dant laquelle l’offre a force obligatoire. Cette durée n’excédera pas six mois.
 3 L’adjudicateur peut fixer dans les documents concernant l’appel d’offres la date à
+
 partir de laquelle il ne sera plus répondu aux questions relatives à ces documents.
 4 Lorsqu’aucun document concernant l’appel d’offres n’est nécessaire pour adjuger
-un marché selon la procédure ouverte, l’adjudicateur choisit les indications énumérées dans les al. 1 et 2 qu’il ajoutera au texte de l’appel d’offres.
 
+un marché selon la procédure ouverte, l’adjudicateur choisit les indications énumérées dans les al. 1 et 2 qu’il ajoutera au texte de l’appel d’offres.
 Art. 19
 
 Délais
@@ -596,6 +627,7 @@ pour étudier les documents et rédiger leur demande de participation ou leur of
 tient notamment compte de la complexité du marché et du nombre des marchés de
 sous-traitance.
 2 S’il prolonge le délai pour un soumissionnaire, il doit aussi le faire pour les autres.
+
 Ces derniers doivent être informés de la prolongation à temps et simultanément.
 3 Les délais minimums sont les suivants:
 
@@ -610,10 +642,11 @@ dans le cas de la procédure sélective, 25 jours à partir de la publication po
 présenter une demande de participation et 40 jours à partir de l’invitation
 pour présenter une offre.
 
-4 L’adjudicateur peut écourter le délai imparti pour présenter une offre si les conditions prévues à l’art. XI, ch. 3, de l’Accord du GATT19 sont réunies. Ce délai sera,
+4 L’adjudicateur peut écourter le délai imparti pour présenter une offre si les condi-
+
+tions prévues à l’art. XI, ch. 3, de l’Accord du GATT20 sont réunies. Ce délai sera,
 en règle générale, de 24 jours au minimum; il ne devra en aucun cas être inférieur à
 dix jours.
-
 Art. 20
 
 Renonciation à la demande d’offres écrites
@@ -621,26 +654,26 @@ Renonciation à la demande d’offres écrites
 
 L’adjudicateur qui veut acheter des biens sur un marché de produits de base peut
 renoncer à demander des offres écrites.
-Art. 21
-
-Communautés de soumissionnaires et statut juridique
-
-1 Les communautés de soumissionnaires sont en principe admises. Dans des cas par-
-
-ticuliers justifiés, l’adjudicateur peut cependant restreindre ou exclure cette possibilité dans l’appel d’offres.
-2 Lorsque l’exécution correcte d’un marché requiert un statut juridique précis, l’adjudicateur peut exiger que celui-ci soit créé avant l’adjudication.
-
-19
+20
 
 RS 0.632.231.422
 
 9
 
 172.056.11
-
-Art. 22
+Art. 21
 
 Règlement pour l’administration
+
+Communautés de soumissionnaires et statut juridique
+
+1 Les communautés de soumissionnaires sont en principe admises. Dans des cas par-
+
+ticuliers justifiés, l’adjudicateur peut cependant restreindre ou exclure cette possibilité dans l’appel d’offres.
+2 Lorsque l’exécution correcte d’un marché requiert un statut juridique précis, l’ad-
+
+judicateur peut exiger que celui-ci soit créé avant l’adjudication.
+Art. 22
 
 Variantes et offres partielles
 
@@ -661,8 +694,9 @@ Droit à une indemnité
 1 Les soumissionnaires n’ont en principe droit à aucune indemnité pour l’élaboration
 
 de leur offre.
-2 Des exceptions peuvent être faites, notamment pour des travaux d’étude préliminaires. L’adjudicateur mentionne ces exceptions dans l’appel d’offres.
+2 Des exceptions peuvent être faites, notamment pour des travaux d’étude prélimi-
 
+naires. L’adjudicateur mentionne ces exceptions dans l’appel d’offres.
 Art. 24
 
 Ouverture des offres
@@ -674,6 +708,9 @@ ont été présentées dans le délai imparti et les ouvrent.
 2 Dans le cas de la procédure ouverte ou sélective d’adjudication de marchés de
 
 construction, les offres sont ouvertes conformément aux règles suivantes:
+
+10
+
 a.
 
 au moins deux représentants de l’adjudicateur ouvrent conjointement, à la
@@ -689,7 +726,11 @@ ils établissent un procès-verbal de l’ouverture des offres, dans lequel figu
 4. le prix total de chaque offre,
 5. les variantes figurant dans les offres.
 
+Marchés publics - O
+
 Art. 25
+
+172.056.11
 
 Révision et examen des offres
 
@@ -702,12 +743,6 @@ Négociations
 
 la loi est remplie, l’adjudicateur peut, en se fondant sur les critères d’adjudication,
 choisir les soumissionnaires avec lesquels il engagera des négociations.
-10
-
-Marchés publics - O
-
-172.056.11
-
 2 Dans la mesure du possible, l’adjudicateur prend en considération au moins trois
 
 soumissionnaires et leur communique par écrit ce qui suit:
@@ -749,14 +784,14 @@ Division du marché
 1 L’adjudicateur peut diviser le marché en plusieurs marchés partiels ou l’adjuger en
 
 bloc à plusieurs soumissionnaires. S’il entend recourir à cette procédure, il le mentionne dans l’appel d’offres.
-2 Les soumissionnaires n’ayant présenté qu’une offre globale ne sont pas tenus d’accepter un marché partiel ou une collaboration.
+2 Les soumissionnaires n’ayant présenté qu’une offre globale ne sont pas tenus d’ac-
 
+cepter un marché partiel ou une collaboration.
 Art. 28
 
 Publication des résultats de l’adjudication
 
-Au plus tard 72 jours après l’adjudication, l’adjudicateur publie les résultats de
-celle-ci en indiquant:
+Au plus tard 72 jours après l’adjudication, l’adjudicateur publie les résultats de celleci en indiquant:
 a.
 
 le type de procédure d’adjudication utilisé;
@@ -773,14 +808,19 @@ d.
 
 la date de l’adjudication;
 
+11
+
+172.056.11
+
+Règlement pour l’administration
+
 e.
 
 le nom et l’adresse du soumissionnaire retenu;
 
 f.
 
-la valeur de l’offre retenue ou la valeur la plus élevée et la plus basse des
-offres examinées dans le cadre de la procédure d’adjudication.
+la valeur de l’offre retenue ou la valeur la plus élevée et la plus basse des offres examinées dans le cadre de la procédure d’adjudication.
 
 Art. 29
 
@@ -792,13 +832,7 @@ renoncer à demander des offres écrites.
 3 Il applique en principe ses conditions générales, sauf si la nature du marché exige
 
 l’application de conditions particulières.
-11
-
-172.056.11
-
 Art. 30
-
-Règlement pour l’administration
 
 Interruption, répétition et renouvellement de la procédure
 d’adjudication
@@ -819,15 +853,22 @@ il y a lieu de s’attendre à des offres plus avantageuses suite à une modific
 
 une modification importante au projet.
 
-Section 3: Statistiques
+Section 3
+
+Statistiques
+
 Art. 31
 
 (art. 25)
 
-1 Les adjudicateurs soumis à la loi établissent à l’intention de l’Office fédéral des
+1 Les adjudicateurs soumis à la loi établissent à l’intention du seco21 les statistiques
 
-affaires économiques extérieures les statistiques afférentes aux marchés adjugés.
+afférentes aux marchés adjugés.
 2 Ils indiquent ce qui suit dans ces statistiques:
+
+21
+
+12
 
 a.
 
@@ -843,50 +884,48 @@ c.
 
 le nombre et la valeur totale des marchés adjugés selon la procédure de gré à
 gré, ventilés en fonction des catégories mentionnées à la lettre b;
+La désignation de l'unité administrative a été adaptée en application de l'art. 16 al. 3 de l'O
+du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
+cette modification dans tout le présent texte.
+
+Marchés publics - O
 
 d.
 
+172.056.11
+
 le nombre et la valeur totale des marchés adjugés selon d’autres règles que
-celles de l’Accord du GATT20, conformément aux dérogations prévues dans
+celles de l’Accord du GATT22, conformément aux dérogations prévues dans
 ledit accord.
 
 3 Pour déterminer la valeur totale au sens de l’al. 2, let. a, les services postaux et les
 
 services des automobiles de La Poste Suisse doivent, dans le domaine mentionné à
-l’art. 2, al. 1, let. d, de la loi, prendre en compte uniquement les marchés dont la valeur est supérieure aux valeurs seuils.21
-4 L’Office fédéral des affaires économiques extérieures calcule les chiffres totaux,
+l’art. 2, al. 1, let. d, de la loi, prendre en compte uniquement les marchés dont la valeur est supérieure aux valeurs seuils.23
+4 Le seco calcule les chiffres totaux, établit les statistiques conformément à l’art.
 
-établit les statistiques conformément à l’art. XIX, ch. 5, de l’Accord du GATT et les
-ventile en se fondant sur les annexes 2 et 3 dudit accord.
+XIX, ch. 5, de l’Accord du GATT et les ventile en se fondant sur les annexes 2 et 3
+dudit accord.
 
-20
-21
+Chapitre 3
+Section 1
 
-12
+Autres marchés
+Dispositions générales
 
-RS 0.632.231.422
-Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-
-Marchés publics - O
-
-172.056.11
-
-Chapitre 3: Autres marchés
-Section 1: Dispositions générales
 Art. 32
 
 Champ d’application
 
 Sont soumis aux dispositions du présent chapitre:
-a.22 l’administration générale de la Confédération, la Régie fédérale des alcools,
+a.24 l’administration générale de la Confédération, la Régie fédérale des alcools,
 le domaine des Ecoles polytechniques fédérales, les services postaux, les
 services des automobiles de La Poste Suisse et les adjudicateurs au sens de
 l’art. 2a, pour les marchés:
 1. dont la valeur est inférieure aux seuils fixés à l’art. 6 de la loi et à
 l’art. 2a, al. 3, de la présente ordonnance,
 2. qui ne tombent pas sous le coup de la loi pour d’autres motifs;
-b.23 les entreprises d’armement, pour les marchés publics soumis à la présente
+b.25 les entreprises d’armement, pour les marchés publics soumis à la présente
 ordonnance mais pas à la loi, ainsi que les CFF.
 Art. 33
 
@@ -894,33 +933,22 @@ Réciprocité
 
 1 En ce qui concerne les marchés au sens du présent chapitre, les soumissionnaires
 
-d’un Etat étranger ne doivent être pris en considération que si cet Etat accorde la
-réciprocité aux soumissionnaires suisses.
+d’un Etat étranger ne doivent être pris en considération que si cet Etat accorde la réciprocité aux soumissionnaires suisses.
 2 Ne sont pas soumis au principe de la réciprocité les marchés adjugés dans le cadre
 
-de l’arrêté du 4 octobre 199124 sur le transit alpin.
-3 L’Office fédéral des affaires économiques extérieures indique périodiquement aux
+de l’arrêté du 4 octobre 1991 sur le transit alpin26.
+3 Le seco indique périodiquement aux services d’achat dans quelle mesure les Etats
 
-services d’achat dans quelle mesure les Etats accordent la réciprocité. Il répond aux
-questions des soumissionnaires à ce sujet.
-
-Section 2: Procédures d’adjudication
-Art. 34
-
-Types de procédures et choix de la procédure
-
-1 L’adjudicateur peut adjuger un marché public au sens du présent chapitre selon la
-
-procédure ouverte ou sélective ou, sous certaines conditions, selon la procédure invitant à soumissionner ou selon la procédure de gré à gré.
-2 Sont applicables aux marchés adjugés selon la procédure ouverte ou sélective les
-
-dispositions de la loi et celles du chap. 2 de la présente ordonnance, à l’exception de
-la section 3 et de l’art. 16, al. 7.
-
+accordent la réciprocité. Il répond aux questions des soumissionnaires à ce sujet.
 22
 23
 24
+25
+26
 
+RS 0.632.231.422
+Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
 Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 886).
 Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
@@ -933,10 +961,25 @@ RS 742.104
 
 Règlement pour l’administration
 
-3 Sont applicables aux marchés adjugés selon la procédure ouverte ou sélective par
+Section 2
 
+Procédures d’adjudication
+
+Art. 34
+
+Types de procédures et choix de la procédure
+
+1 L’adjudicateur peut adjuger un marché public au sens du présent chapitre selon la
+
+procédure ouverte ou sélective ou, sous certaines conditions, selon la procédure invitant à soumissionner ou selon la procédure de gré à gré.
+2 Sont applicables aux marchés adjugés selon la procédure ouverte ou sélective les
+
+dispositions de la loi et celles du chap. 2 de la présente ordonnance, à l’exception de
+la section 3 et de l’art. 16, al. 7.
+3 Sont applicables aux marchés adjugés selon la procédure ouverte ou sélective par
 les services des automobiles de La Poste Suisse et par les CFF, l’art. 18, al. 2, de la
-loi et l’art. 16, al. 5 et 6, de la présente ordonnance.25
+loi et l’art. 16, al. 5 et 6, de la présente ordonnance.27
+
 Art. 35
 
 Procédure invitant à soumissionner
@@ -954,29 +997,18 @@ les marchés énumérés à l’art. 3, al. 1, let. e, de la loi;
 b.
 
 les marchés de fournitures et de services dont la valeur n’atteint pas le seuil
-fixé à l’art. 6, al. 1a, let. a et b, de la loi;
+fixé à l’art. 6, al. 1, let. a et b, de la loi;
 
-c.26 les marchés de fournitures et de services des services des automobiles de La
-Poste Suisse, dont la valeur n’atteint pas le seuil fixé à l’art. 6, al. 1, let. d,
-de la loi;
-d.27 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. a,
-dont la valeur n’atteint pas le seuil fixé à l’art. 2a, al. 3, let. a;
-e.28 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. b,
+c.28 les marchés de fournitures et de services des services des automobiles de La
+Poste Suisse, dont la valeur n’atteint pas le seuil fixé à l’art. 6, al. 1, let. d, de
+la loi;
+d.29 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. a, dont
+la valeur n’atteint pas le seuil fixé à l’art. 2a, al. 3, let. a;
+e.30 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. b,
 dont la valeur n’atteint pas le seuil fixé à l’art. 2a, al. 3 let. b;
-f.29 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. c,
-dont la valeur n’atteint pas le seuil fixé à l’art. 2a, al. 3, let. c;
-g.30 les marchés de construction dont la valeur n’atteint pas 2 millions de francs;
-h.31 les marchés de construction au sens de l’art. 14.
-Art. 36
+f.31 les marchés de fournitures et de services au sens de l’art. 2a, al. 2, let. c, dont
+la valeur n’atteint pas le seuil fixé à l’art. 2a, al. 3, let. c;
 
-Procédure de gré à gré
-
-1 L’adjudication de gré à gré est régie par les dispositions de l’art. 13, al. 1.
-2 L’adjudicateur peut en outre adjuger un marché directement, sans lancer d’appel
-d’offres, si l’une des conditions suivantes est remplie:
-
-25
-26
 27
 28
 29
@@ -987,24 +1019,30 @@ d’offres, si l’une des conditions suivantes est remplie:
 
 Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
 1er janv. 1998 (RO 1997 2779).
-Nouvelle teneur selon le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 886).
 Abrogée par le ch. II 5 de l’O du 1er déc. 1997 (RO 1997 2779). Nouvelle teneur selon le
-ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002 (RO 2002 886).
-Nouvelle teneur selon le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002 (RO 2002 886).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 886).
-Nouvelle teneur selon le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-Introduite par le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-Introduite par le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 886).
 
 Marchés publics - O
 
 172.056.11
 
-a.32 le marché est adjugé dans les limites définies à l’art. 3, al. 1, let. a à d, et
+g.32 les marchés de construction dont la valeur n’atteint pas 2 millions de francs;
+h.33 les marchés de construction au sens de l’art. 14.
+Art. 36
+
+Procédure de gré à gré
+
+1 L’adjudication de gré à gré est régie par les dispositions de l’art. 13, al. 1.
+2 L’adjudicateur peut en outre adjuger un marché directement, sans lancer d’appel
+
+d’offres, si l’une des conditions suivantes est remplie:
+a.34 le marché est adjugé dans les limites définies à l’art. 3, al. 1, let. a à d, et
 al. 2, de la loi;
 b.
 
@@ -1020,16 +1058,17 @@ d.
 
 des événements imprévisibles font que des prestations supplémentaires sont
 nécessaires pour exécuter ou compléter un marché de fournitures ou de services adjugé sous le régime de la libre concurrence, le fait de séparer ces
-prestations du marché initial pour des motifs techniques ou économiques
-entraînant pour l’adjudicateur des difficultés importantes. La valeur des
-prestations supplémentaires ne doit pas dépasser la moitié de la valeur du
-marché initial;
+prestations du marché initial pour des motifs techniques ou économiques entraînant pour l’adjudicateur des difficultés importantes. La valeur des prestations supplémentaires ne doit pas dépasser la moitié de la valeur du marché
+initial;
 
 e.
 
 il s’agit d’un nouveau marché de fournitures ou de services lié à un marché
-de base similaire adjugé selon la procédure ouverte ou sélective. L’adjudicateur a mentionné dans l’appel d’offres relatif au projet de base qu’il est possible de recourir à la procédure de gré à gré pour de tels marchés.
+de base similaire adjugé selon la procédure ouverte ou sélective. L’adjudicateur a mentionné dans l’appel d’offres relatif au projet de base qu’il est possible de recourir à la procédure de gré à gré pour de tels marchés;
 
+f.35 il s’agit d’un marché selon l’art. 3, al. 1, let. e, de la loi, la procédure de gré à
+gré pour le maintien, dans le pays, d’entreprises importantes pour la défense
+nationale étant indispensable.
 Art. 37
 
 Critères d’adjudication
@@ -1042,14 +1081,32 @@ Art. 38
 Conclusion du contrat
 
 La conclusion du contrat est régie par les dispositions de l’art. 29.
+32
+33
+34
+35
+
+Introduite par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+Introduite par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+Introduite par le ch. I de l'O du 26 avril 2006 (RO 2006 1667).
+
+15
+
+172.056.11
 Art. 39
+
+Règlement pour l’administration
 
 Décisions en matière d’adjudication
 
 Les décisions prises conformément aux procédures d’adjudication prévues dans le
 présent chapitre ne sont pas sujettes à recours.
 
-Chapitre 4:
+Chapitre 4
 Concours de projets et concours portant sur les études et la réalisation
 Art. 40
 
@@ -1058,20 +1115,9 @@ Objectif
 1 Les concours de projets et les concours portant sur les études et la réalisation per-
 
 mettent à l’adjudicateur d’évaluer diverses solutions, notamment sous l’angle conceptuel, structurel, écologique, économique ou technique.
+2 Les dispositions des autres chapitres de la présente ordonnance s’appliquent à con-
 
-32
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-
-15
-
-172.056.11
-
-Règlement pour l’administration
-
-2 Les dispositions des autres chapitres de la présente ordonnance s’appliquent à condition qu’elles ne soient pas contraires à celles du présent chapitre.
-
+dition qu’elles ne soient pas contraires à celles du présent chapitre.
 Art. 41
 
 Relation avec les règles d’organisations professionnelles applicables
@@ -1098,8 +1144,9 @@ b.
 pour des tâches clairement définies et pour l’identification de partenaires
 qualifiés qui concrétiseront en partie ou totalement ces propositions de solutions (concours de projets proprement dit).
 
-2 Les concours portant sur les études et la réalisation visent à susciter des propositions en vue de la réalisation de tâches clairement définies et à permettre l’adjudication des activités liées à ces tâches.
+2 Les concours portant sur les études et la réalisation visent à susciter des proposi-
 
+tions en vue de la réalisation de tâches clairement définies et à permettre l’adjudication des activités liées à ces tâches.
 Art. 43
 
 Procédure applicable
@@ -1112,7 +1159,14 @@ et la réalisation de constructions.
 2 Lorsque le seuil en question n’est pas atteint, le concours peut être réalisé selon la
 
 procédure invitant à soumissionner.
+
+16
+
+Marchés publics - O
+
 Art. 44
+
+172.056.11
 
 Valeur des concours
 
@@ -1134,16 +1188,9 @@ dans le cas du concours portant sur les études et la réalisation, de la somme
 totale des prix et de la valeur estimée du marché à adjuger.
 
 2 L’adjudicateur fixe une somme raisonnable pour le total des prix. Ce faisant, il
+
 tient compte du montant des prix et des mentions figurant habituellement dans les
-réglementations des organisations professionnelles, du genre de concours, des pres-
-
-16
-
-Marchés publics - O
-
-172.056.11
-
-tations exigées des participants, du nombre de participants escompté, d’éventuelles
+réglementations des organisations professionnelles, du genre de concours, des prestations exigées des participants, du nombre de participants escompté, d’éventuelles
 indemnités fixes destinées aux participants ainsi que d’un marché d’étude supplémentaire ou d’une adjudication en perspective.
 Art. 45
 
@@ -1193,7 +1240,13 @@ Encouragement de la relève
 Dans le cas des concours de projets lancés selon la procédure sélective, il peut être
 prévu dans l’appel d’offres qu’une partie des soumissionnaires invités à présenter un
 projet soient de jeunes spécialistes de la branche.
+
+17
+
+172.056.11
 Art. 48
+
+Règlement pour l’administration
 
 Anonymat
 
@@ -1211,14 +1264,7 @@ Examen préalable
 
 L’adjudicateur ou des spécialistes qu’il a mandatés effectuent un examen technique
 préalable, sans jugement de valeur, des projets présentés, avant que le jury les juge.
-
-17
-
-172.056.11
-
 Art. 50
-
-Règlement pour l’administration
 
 Jury
 
@@ -1234,9 +1280,12 @@ d’autres personnes que l’adjudicateur choisit librement.
 
 2 La majorité des membres du jury doivent être des spécialistes.
 3 Pour l’examen de questions particulières, le jury peut recourir à des experts.
-4 Les membres du jury et les experts auxquels il est fait appel doivent être indépendants des soumissionnaires participant au concours. Les motifs de récusation inscrits
-aux art. 22 et 23 de la loi fédérale d’organisation judiciaire33 sont applicables par
-analogie. Au moins la moitié des juges spécialisés doivent par ailleurs être indépendants de l’adjudicateur.
+4 Les membres du jury et les experts auxquels il est fait appel doivent être indépen-
+
+dants des soumissionnaires participant au concours. Les motifs de récusation inscrits
+aux art. 22 et 23 de la loi fédérale d’organisation judiciaire du 16 décembre 194336
+sont applicables par analogie. Au moins la moitié des juges spécialisés doivent par
+ailleurs être indépendants de l’adjudicateur.
 5 Les membres du jury, les suppléants ainsi que les experts auxquels il est fait appel
 
 dès le début seront mentionnés dans le programme du concours.
@@ -1248,11 +1297,24 @@ Tâches du jury
 
 du classement et de l’attribution des prix.
 2 Il émet en outre une recommandation à l’intention de l’adjudicateur concernant
+
 l’adjudication d’un marché d’étude supplémentaire, une adjudication ou la suite des
 opérations.
-3 Il peut attribuer des mentions si le montant maximal et les conditions de ces mentions figurent expressément dans le programme du concours.
+3 Il peut attribuer des mentions si le montant maximal et les conditions de ces men-
+
+tions figurent expressément dans le programme du concours.
+
+36
+
+18
+
+RS 173.110
+
+Marchés publics - O
 
 Art. 52
+
+172.056.11
 
 Classement et prix
 
@@ -1277,17 +1339,6 @@ Recommandation du jury
 
 L’adjudicateur est en principe tenu de suivre la recommandation du jury au sens de
 l’art. 51, al. 2. Il peut toutefois se libérer à titre exceptionnel de cette obligation
-
-33
-
-18
-
-RS 173.110
-
-Marchés publics - O
-
-172.056.11
-
 moyennant le versement d’une indemnité au sens de l’art. 55, al. 2, et le lancement
 d’une nouvelle procédure.
 Art. 54
@@ -1334,7 +1385,12 @@ l’adjudicateur utilise le projet sans adjuger un marché d’étude supplémen
 
 est tombée, à réaliser le projet, le droit à l’indemnité au sens de l’al. 2 devient caduc.
 Dans le cas où l’adjudicateur revient sur sa décision avant dix ans, le droit en question peut à nouveau être revendiqué.
+19
+
+172.056.11
 Art. 56
+
+Règlement pour l’administration
 
 Modalités d’indemnisation
 
@@ -1347,14 +1403,12 @@ L’adjudicateur communique par écrit la décision du jury à tous les particip
 publie les résultats du concours de manière appropriée dans la presse. Il présente les
 projets au public dès la publication de la décision.
 
-19
+Chapitre 5
+Section 1
 
-172.056.11
+Organisation, compétences et autorité de surveillance37
+Dispositions générales
 
-Règlement pour l’administration
-
-Chapitre 5: Organisation, compétences et autorité de surveillance34
-Section 1: Dispositions générales
 Art. 58
 
 Echelle des tarifs et contrats-types
@@ -1367,23 +1421,43 @@ forme aux contrats-types et à l’échelle des tarifs de la Confédération.
 aux valeurs maximales figurant dans l’échelle des tarifs, le contrat doit être approuvé
 par le Département fédéral des finances ou par un service désigné par ce département.
 3 Les services postaux et les services des automobiles de La Poste Suisse et les CFF
-établissent, dans leur domaine, les contrats-types et les échelles des tarifs applicables. A cet effet, ils tiennent compte des contrats-types et des échelles des tarifs de la
-Confédération.35
 
+établissent, dans leur domaine, les contrats-types et les échelles des tarifs applicables. A cet effet, ils tiennent compte des contrats-types et des échelles des tarifs de la
+Confédération.38
 Art. 59
 
 Utilisation des fonds
 
 L’adjudicateur ne peut engager des dépenses que si les crédits nécessaires sont disponibles.
+Art. 59a39
 Conservation des dossiers
-Art. 59a36
 L’adjudicateur conserve tous les documents relatifs aux procédures de passation des
 marchés pendant au moins trois ans à partir de la notification de l’adjudication.
 
-Section 2: Organisation des achats de biens
+37
+38
+39
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+Introduit par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+
+Marchés publics - O
+
+Section 2
+
+Organisation des achats de biens
+
 Art. 60
 
 Centralisation des achats de biens
+
+172.056.11
 
 1 En matière d’achats de biens, on distingue les utilisateurs (services demandeurs) et
 
@@ -1395,24 +1469,6 @@ de manière centralisée. Le Répertoire des services d’achat de l’administr
 
 dans le Répertoire des services d’achat de l’administration fédérale et définit leurs
 compétences. Il peut également fixer dans ce répertoire les tâches d’autres services,
-
-34
-35
-36
-
-20
-
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-Introduit par le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-
-Marchés publics - O
-
-172.056.11
-
 notamment celles des services de coordination, de stockage et de livraison, dans la
 mesure où cela est nécessaire pour acheter les biens.
 4 Lorsqu’un département ou la Chancellerie fédérale conteste la désignation des ser-
@@ -1420,7 +1476,7 @@ mesure où cela est nécessaire pour acheter les biens.
 vices d’achat au sens de l’al. 3, il ou elle peut demander au Conseil fédéral de prendre une décision.
 5 Les services postaux et les services des automobiles de La Poste Suisse et les CFF
 
-sont seuls compétents pour désigner leurs services d’achat.37
+sont seuls compétents pour désigner leurs services d’achat.40
 Art. 61
 
 Tâches des services d’achat
@@ -1447,13 +1503,27 @@ ils contrôlent de manière adéquate les commandes et les délais.
 2 Ils remplissent leurs tâches en s’inspirant des principes de la rigueur, de l’emploi
 
 efficace et ménager des fonds et de l’écologie. Ils doivent être en mesure de présenter de manière cohérente et claire les affaires en cours.
-3 Lorsqu’ils estiment que la libre concurrence est notablement entravée, ils en informent d’une part le secrétariat de la Délégation des services de la construction et des
+3 Lorsqu’ils estiment que la libre concurrence est notablement entravée, ils en infor-
+
+ment d’une part le secrétariat de la Délégation des services de la construction et des
 immeubles de l’administration fédérale (DSCI), et d’autre part la Coordination des
 services fédéraux de la construction et des immeubles (CSFC) ou le secrétariat de la
 Commission des achats de la Confédération (CA). Les organismes concernés avisent
-la Commission de la concurrence.38
+la Commission de la concurrence.41
+40
+41
 
+Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 déc. 1998 concernant la gestion de
+l’immobilier et la logistique de la Confédération (RS 172.010.21).
+
+21
+
+172.056.11
 Art. 62
+
+Règlement pour l’administration
 
 Tâches des services demandeurs
 
@@ -1467,28 +1537,16 @@ aux meilleures conditions.
 3 Ils groupent dans la mesure du possible les besoins portant sur des biens identiques
 
 ou similaires.
-
-37
-38
-
-Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 déc. 1998 concernant la gestion de
-l’immobilier et la logistique de la Confédération (RS 172.010.21).
-
-21
-
-172.056.11
-
 Art. 63
-
-Règlement pour l’administration
 
 Procédure en cas de différend entre le service d’achat et le service
 demandeur
 
-1 Lorsque le service d’achat conteste les besoins communiqués, il informe sans tarder le service demandeur.
+1 Lorsque le service d’achat conteste les besoins communiqués, il informe sans tar-
+
+der le service demandeur.
 2 Lorsque le service d’achat et le service demandeur ne parviennent pas à s’entendre,
+
 le chef du département ou le chancelier de la Confédération tranche.
 3 Lorsque les deux services ne relèvent pas du même département ou de la Chancel-
 
@@ -1499,9 +1557,12 @@ lerie fédérale, le Département fédéral des finances tranche.
 5 Les services postaux et les services des automobiles de La Poste Suisse et les CFF
 
 fixent de manière autonome la procédure applicable au règlement de différends entre
-le service d’achat et le service demandeur.39
+le service d’achat et le service demandeur.42
 
-Section 3: Compétences
+Section 3
+
+Compétences
+
 Art. 64
 
 Décisions concernant les demandes de dommages-intérêts
@@ -1511,10 +1572,26 @@ Décisions concernant les demandes de dommages-intérêts
 loi, pour statuer sur les demandes touchant l’administration fédérale ordinaire; dans
 tous autres cas, la compétence appartient aux adjudicateurs concernés, dans la mesure où ils passent des marchés en se fondant sur la loi. Le Département fédéral des
 finances se prononce après avoir consulté le service dont relève le domaine concerné
-par la demande.40
-2 L’Administration fédérale des douanes statue sur les demandes touchant son domaine et portant sur des sommes inférieures à 10 000 francs.
+par la demande.43
+2 L’Administration fédérale des douanes statue sur les demandes touchant son do-
 
-Art. 6541
+maine et portant sur des sommes inférieures à 10 000 francs.
+
+42
+43
+
+22
+
+Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+
+Marchés publics - O
+
+Art. 6544
+
+172.056.11
 
 Coordination en matière de construction
 
@@ -1524,27 +1601,7 @@ services au sens de l’annexe 1, ch. 11 à 13, pour leurs membres respectifs.
 2 Dans le cadre des objectifs, des tâches et des compétences de la DSCI et de la
 
 CSFC, définis aux art. 10 et 13 de l’ordonnance du 14 décembre 1998 concernant la
-gestion de l’immobilier et la logistique de la Confédération42, elles assument notamment les tâches suivantes:
-
-39
-40
-41
-42
-
-22
-
-Nouvelle teneur selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-Nouvelle teneur selon le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 déc. 1998 concernant la gestion de
-l’immobilier et la logistique de la Confédération (RS 172.010.21).
-RS 172.010.21
-
-Marchés publics - O
-
-172.056.11
-
+gestion de l’immobilier et la logistique de la Confédération45, elles assument notamment les tâches suivantes:
 a.
 
 elles conseillent les adjudicateurs en matière de procédure;
@@ -1565,21 +1622,29 @@ Commission des achats de la Confédération
 1 La CA se compose d’un président et de quinze membres au plus. Ceux-ci sont
 
 choisis au sein de l’administration générale de la Confédération, de La Poste Suisse,
-des CFF et du Conseil des EPF.43 Le délégué à la stratégie informatique de la Confédération est membre permanent de la CA.44
+des CFF et du Conseil des EPF.46 Le délégué à la stratégie informatique de la Confédération est membre permanent de la CA.47
 2 Le Conseil fédéral nomme les membres de la CA sur proposition du Département
-fédéral des finances.
-3 L'Office fédéral des constructions et de la logistique assure le secrétariat de la
 
-CA.45
+fédéral des finances.
+3 L’Office fédéral des constructions et de la logistique assure le secrétariat de la
+
+CA.48
 Art. 67
 
 Coordination en matière de biens et de services
 
 1 La CA coordonne les marchés de fournitures et les marchés de services mentionnés
 
-à l’annexe 1, exception faite des ch. 11 à 13, dans la mesure où ceux-ci concernent
-le domaine des constructions.
+à l’annexe 1, exception faite des ch. 11 à 13, dans la mesure où ceux-ci concernent le
+domaine des constructions.
 2 Elle assume notamment les tâches suivantes:
+
+44
+45
+46
+47
+
+48
 
 a.
 
@@ -1593,6 +1658,22 @@ commercial et de la libre concurrence;
 c.
 
 elle élabore les contrats-types, les conditions générales et les échelles des tarifs;
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 déc. 1998 concernant la gestion de
+l’immobilier et la logistique de la Confédération (RS 172.010.21).
+RS 172.010.21
+Nouvelle teneur de la phrase selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe à l’O du 23 fév. 2000 sur
+l’informatique dans l’administration fédérale, en vigueur depuis le 1er avril 2000
+[RO 2000 1227].
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+
+23
+
+172.056.11
+
+Règlement pour l’administration
 
 d.
 
@@ -1606,31 +1687,8 @@ elle assure la coordination entre les adjudicateurs.
 3 Les services postaux et les services des automobiles de La Poste Suisse et les CFF
 
 sont seuls compétents, dans leur domaine, pour accomplir les tâches énumérées à
-l’al. 2, let. b, c et e.46
-
-43
-44
-
-45
-46
-
-Nouvelle teneur de la phrase selon le ch. II 5 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-Nouvelle teneur de la phrase selon le ch. II 4 de l’annexe à l’O du 23 fév. 2000 sur
-l’informatique dans l’administration fédérale, en vigueur depuis le 1er avril 2000
-(RS 172.010.58).
-Nouvelle teneur selon le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-Nouvelle teneur selon le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-
-23
-
-172.056.11
-
+l’al. 2, let. b, c et e.49
 Art. 68
-
-Règlement pour l’administration
 
 Groupes de spécialistes
 
@@ -1640,9 +1698,12 @@ mens préalables ou de remplir de manière autonome des tâches relevant de son 
 2 Le Conseil de l’informatique est un groupe spécialisé permanent de la CA. Il gère
 
 de manière autonome le secteur des services informatiques. Ses tâches et sa composition sont régies par l’ordonnance du 23 février 2000 sur l’informatique dans
-l’administration fédérale (OIAF)47.48
+l’administration fédérale (OIAF)50.51
 
-Section 4:49 Autorité de surveillance
+Section 452
+
+Autorité de surveillance
+
 Art. 68a
 
 Commission
@@ -1654,6 +1715,13 @@ Art. 68b
 Tâches
 
 1 Les tâches de la commission sont les suivantes:
+
+49
+50
+51
+52
+
+24
 
 a.
 
@@ -1668,14 +1736,21 @@ c.
 
 soigner les contacts avec les autorités de surveillance étrangères, dans le cadre des accords internationaux en matière de marchés publics.
 
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+[RO 2000 1227. RO 2003 3687 annexe ch. I 1]. Voir actuellement l'O du 26 sept. 2003
+(RS 172.010.58).
+Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 23 fév. 2000 sur l’informatique dans
+l’administration fédérale, en vigueur depuis le 1er avril 2000 [RO 2000 1227].
+Introduite par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 886).
+
+Marchés publics - O
+
+172.056.11
+
 2 La commission, accomplit les tâches suivantes, sans instructions des autorités qui
 nomment ses membres:
-
-47
-48
-49
-
-24
 
 a.
 
@@ -1689,19 +1764,7 @@ elle peut déposer une plainte pour violation d’obligations internationales au
 2. à la demande d’une autorité étrangère, si l’adjudicateur ne remédie pas
 à la situation.
 
-RS 172.010.58
-Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 23 fév. 2000 sur l’informatique
-dans l’administration fédérale, en vigueur depuis le 1er avril 2000 (RS 172.010.58).
-Introduite par le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 886).
-
-Marchés publics - O
-
-172.056.11
-
-3 Dans l’exercice de ses tâches, la commission peut procéder elle-même à des exper-
-
-tises ou en faire effectuer par des experts.
+3 Dans l’exercice de ses tâches, la commission peut procéder elle-même à des expertises ou en faire effectuer par des experts.
 4 Elle ne dispose pas du droit de consulter les dossiers.
 
 Art. 68c
@@ -1717,13 +1780,17 @@ Financement et indemnités
 1 Le seco prend en charge la totalité des frais du secrétariat; il assume également les
 
 frais des experts externes, sous réserve d’une participation équivalente des cantons.
-2 Les départements prennent en charge les frais d’instruction occasionnés par les
-autorités d’adjudication qui sont soumises à leur surveillance.
+2 Les départements prennent en charge les frais d’instruction occasionnés par les au-
+
+torités d’adjudication qui sont soumises à leur surveillance.
 3 Les représentants de la Confédération au sein de la commission n’ont droit à au-
 
 cune indemnité.
 
-Chapitre 6: Dispositions finales
+Chapitre 6
+
+Dispositions finales
+
 Art. 69
 
 Surveillance
@@ -1734,48 +1801,41 @@ Art. 70
 Exécution
 
 Le Département fédéral des finances est chargé de l’exécution de la présente ordonnance.
-Art. 71
-
-Abrogation du droit en vigueur
-
-Sont abrogées:
-
-50
-51
-
-a.
-
-l’ordonnance du 31 mars 197150 sur les soumissions;
-
-b.
-
-l’ordonnance du 8 décembre 197551 sur les achats.
-
-[RO 1971 673, 1983 1518, 1993 2524]
-[RO 1975 2373, 1976 504, 1988 1206, 1993 2525]
 
 25
 
 172.056.11
-
-Art. 72
+Art. 71
 
 Règlement pour l’administration
 
+Abrogation du droit en vigueur
+
+Sont abrogées:
+a.
+
+l’ordonnance du 31 mars 197153 sur les soumissions;
+
+b.
+
+l’ordonnance du 8 décembre 197554 sur les achats.
+
+Art. 72
+
 Modification du droit en vigueur
 
-1. Ordonnance du 3 février 199352 concernant l’organisation et la procédure des
-commissions fédérales de recours et d’arbitrage:
+1. Ordonnance du 3 février 1993 concernant l’organisation et la procédure des
+commissions fédérales de recours et d’arbitrage55:
 Annexe 1
 Département fédéral des finances
 ...
-2. Ordonnance du 1er octobre 197353 sur les indemnités versées aux membres des
-commissions, aux experts et aux personnes chargées d’assumer un autre mandat:
+2. Ordonnance du 1er octobre 1973 sur les indemnités versées aux membres des
+commissions, aux experts et aux personnes chargées d’assumer un autre mandat56:
 Art. 2
 Abrogé
-Art. 72a54
+Art. 72a57
 
-Dispositions transitoires de la modification du 16 octobre 2001
+Dispositions transitoires de la modification du 30 novembre 2001
 
 1 Les procédures pour lesquelles l’appel d’offres s’effectue après l’entrée en vigueur
 
@@ -1790,20 +1850,24 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1996.
 
-52
 53
 54
+55
+56
+57
 
 26
 
+[RO 1971 673, 1983 1518, 1993 2524]
+[RO 1975 2373, 1976 504, 1988 1206, 1993 2525]
 RS 173.31. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
 [RO 1973 1559, 1989 50. RO 1996 1651 art. 21 let. b]
-Introduit par le ch. I de l'O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
+Introduit par le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 886).
 
-Marchés publics - O
-
 172.056.11
+
+Marchés publics - O
 
 Annexe 1
 (art. 3, al. 1)
@@ -1818,78 +1882,92 @@ no de référence
 
 Entretien au sens large (entretien, inspection, réparations)
 
+6112, 6122,
+633, 886
+
 2.
 
 Transports terrestres, y compris les transports d’argent et les
 services de courrier, à l’exclusion du trafic postal et du transport ferroviaire
+
+712
+(sauf 71235),
+7512, 87304
+
+3.
+
 Transport aérien: transport de voyageurs et de marchandises,
 à l’exclusion des transports de courrier
+
+73
+(sauf 7321)
+
+4.
+
 Transport de courrier par voie terrestre ou par avion
 (à l’exclusion du transport ferroviaire)
-Télécommunications (à l’exclusion des services de téléphonie vocale, de télex, de radiotéléphonie, de radiomessagerie et de télécommunication par satellite)
+
+71235, 7321
+
+5.
+
+Télécommunications (à l’exclusion des services de téléphonie
+vocale, de télex, de radiotéléphonie, de radiomessagerie et de
+télécommunication par satellite)
+
+752
+(sauf 7524,
+7525, 7526)
+
+6.
+
 Services en matière d’assurance et services bancaires,
 à l’exclusion des services financiers relatifs à l’émission,
 à la vente, à l’achat ou au transfert de titres ou d’autres
 instruments financiers, ainsi que des services fournis par des
 banques centrales
-Services informatiques et services connexes
-Services comptables, d’audit et de tenue de livres
-Etudes de marché et sondages
-Conseil en gestion et services connexes
-Architecture, aménagement urbain et architecture paysagère
-Conseils et études techniques, services techniques intégrés,
-conseils afférents à caractère scientifique et technique, essais
-techniques et analyses concernant des projets de construction
-Travaux d’étude (adjudication de marchés identiques à
-plusieurs soumissionnaires en vue d’obtenir différentes
-propositions de solutions)
-Conseils et études techniques, services techniques intégrés,
-conseils afférents à caractère scientifique et technique, essais
-et analyses techniques pour autant qu’ils ne concernent pas
-des projets de construction
 
-3.
-4.
-5.
-
-6.
-
-7.
-8.
-9.
-10.
-11.
-12.
-
-13.
-
-14.
-
-*
-
-6112, 6122,
-633, 886
-712
-(sauf 71235),
-7512, 87304
-73
-(sauf 7321)
-71235, 7321
-752
-(sauf 7524,
-7525, 7526)
 811, 812, 814
 
+7.
+
+Services informatiques et services connexes
+
 84
+
+8.
+
+Services comptables, d’audit et de tenue de livres
+
 862
+
+9.
+
+Etudes de marché et sondages
+
 864
+
+10. Conseil en gestion et services connexes
+
 865, 866*
-867
-867
+
+11. Architecture, aménagement urbain et architecture paysagère
 
 867
 
+12. Conseils et études techniques, services techniques intégrés,
+conseils afférents à caractère scientifique et technique, essais
+techniques et analyses concernant des projets de construction
+
 867
+
+13. Travaux d’étude (adjudication de marchés identiques à
+plusieurs soumissionnaires en vue d’obtenir différentes
+propositions de solutions)
+
+867
+
+*
 
 A l’exclusion des services d’arbitrage et de conciliation.
 
@@ -1904,6 +1982,10 @@ centrale des
 produits (CPC),
 no de référence
 
+14. Conseils et études techniques, services techniques intégrés,
+conseils afférents à caractère scientifique et technique, essais
+et analyses techniques pour autant qu’ils ne concernent pas
+des projets de construction
 15. Publicité, information et relations publiques
 16. Nettoyage de bâtiments et gestion de propriétés
 17. Edition et impression
@@ -1912,15 +1994,17 @@ usées; services d’assainissement et services analogues
 
 28
 
+867
+
 871
 874, 82201 à
 82206
 88442
 94
 
-Marchés publics - O
-
 172.056.11
+
+Marchés publics - O
 
 Annexe 2
 (art. 3, al. 2)
@@ -2052,7 +2136,6 @@ Preuve du paiement des cotisations sociales et des impôts
 Marchés publics - O
 
 172.056.11
-
 Annexe 4
 (art. 16, 1 et 5)
 
@@ -2120,12 +2203,13 @@ Prix des documents concernant l’appel d’offres et modalités de paiement
 
 12.
 
-Forme du marché faisant l’objet de l’appel d’offres: achat, crédit-bail, location ou location-vente ou combinaison de ces formes
+Forme du marché faisant l’objet de l’appel d’offres: achat, crédit-bail, location
+ou location-vente ou combinaison de ces formes
 
 13.
 
 Mention indiquant si l’appel d’offres est conforme aux règles de l’Accord du
-GATT55 ou non
+GATT58 ou non
 
 14.
 
@@ -2135,7 +2219,7 @@ Critères d’adjudication dans les cas où il n’est pas remis de documents co
 
 Le cas échéant, intention d’engager des négociations
 
-55
+58
 
 RS 0.632.231.422
 
@@ -2179,9 +2263,8 @@ des offres
 
 7.
 
-Eléments de coûts, tels que frais de transport, d’assurance et d’inspection,
-droits de douane et autres droits liés à l’importation, pris en considération pour
-évaluer les prix mentionnés dans l’offre
+Eléments de coûts, tels que frais de transport, d’assurance et d’inspection, droits
+de douane et autres droits liés à l’importation, pris en considération pour évaluer les prix mentionnés dans l’offre
 
 8.
 
@@ -2189,10 +2272,10 @@ Monnaie du paiement et modalités de paiement
 
 9.
 
-Eventuelles conditions relatives à la présentation d’offres provenant de pays
-qui ne sont pas parties de l’Accord du GATT56 mais qui se conforment aux dispositions de l’art. XII de celui-ci
+Eventuelles conditions relatives à la présentation d’offres provenant de pays qui
+ne sont pas parties de l’Accord du GATT59 mais qui se conforment aux dispositions de l’art. XII de celui-ci
 
-56
+59
 
 RS 0.632.231.422
 
@@ -2201,7 +2284,6 @@ RS 0.632.231.422
 Marchés publics - O
 
 172.056.11
-
 Annexe 6
 (art. 43, al. 1)
 

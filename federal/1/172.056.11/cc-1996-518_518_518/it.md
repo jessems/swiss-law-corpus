@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/518_518_518"
 title: "Ordinanza dell'11 dicembre 1995 sugli acquisti pubblici (OAPub)"
 short: "OAPub"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20020601-it-pdf-a.pdf"
+version: "2006-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/518_518_518/20060515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-518_518_518-20060515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,18 +16,19 @@ sugli acquisti pubblici
 172.056.11
 
 (OAPub)
-dell’11 dicembre 1995 (Stato 16 luglio 2002)
+dell’11 dicembre 1995 (Stato 9 maggio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoversi 2 e 3, 7 capoverso 2, 10 capoverso 3, 13 capoversi 2 e 3,
 17, 19 capoverso 2, 20 capoverso 2, 24 capoverso 1 e 35 capoverso 1 della legge
 federale del 16 dicembre 19941 sugli acquisti pubblici (legge);
-visti gli articoli 45 e 61 capoverso 1 della legge sull’organizzazione dell’amministrazione2;
+visti gli articoli 45 e 61 capoverso 1 della legge del 19 settembre 19782
+sull’organizzazione dell’amministrazione;
 ...3
 ... 4
 visto l’articolo 39 capoverso 2 della legge federale del 4 ottobre 19915
 sui politecnici federali;
-visto l’articolo 71 capoverso 7 della legge sulle bevande distillate6;
+visto l’articolo 71 capoverso 7 della legge del 21 giugno 19326 sulle bevande distillate;
 visti gli articoli 3 e 8 dell’Accordo del 21 giugno 19997 tra la Comunità europea e la
 Confederazione Svizzera su alcuni aspetti relativi agli appalti pubblici (Accordo
 bilaterale) e l’articolo 3 dell’allegato R alla Convenzione del 4 gennaio 19608
@@ -44,18 +45,14 @@ a.
 
 l’aggiudicazione di commesse pubbliche conformemente alla legge;
 
-b.
-
-gli altri acquisti della Confederazione;
-
 RU 1996 518
 1
 RS 172.056.1
 2
 [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
-1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510 581
-all. n. 2, 1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n.
-11486 1498 all. n. 1. RU 1997 2022 art. 63]. Vedi ora la L del 21 mar. 1997
+1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510 581 all.
+n. 2, 1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 11486
+1498 all. n. 1. RU 1997 2022 art. 63]. Vedi ora la L del 21 mar. 1997
 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010).
 3
 Terzo comma abrogato giusta il n. II 5 dell’O del 1° dic. 1997 (RU 1997 2779).
@@ -77,9 +74,13 @@ giusta il n. I dell’O del 15 mag. 2002 (RU 2002 1759).
 
 172.056.11
 
-c.
-
 Regolamenti per l’amministrazione
+
+b.
+
+gli altri acquisti della Confederazione;
+
+c.
 
 i concorsi di progetti e quelli relativi allo studio e alla realizzazione di
 un’opera.
@@ -92,8 +93,10 @@ Campo d’applicazione
 2 Essa
 
 non si applica ai servizi automobilistici della Posta Svizzera secondo
-l’articolo 2 capoverso 1 lettera d della legge, se le commesse sono aggiudicate al fine di rivendere o locare a terzi l’oggetto della commessa, senza disporre a tale scopo
-di un diritto speciale o esclusivo.11
+l’articolo 2 capoverso 1 lettera d della legge, se le commesse sono aggiudicate al
+fine di rivendere o locare a terzi l’oggetto della commessa, senza disporre a tale
+scopo di un diritto speciale o esclusivo.11
+
 3 Essa non si applica ai servizi postali e automobilistici della Posta Svizzera per
 
 commesse di cui al capitolo 3 della presente ordinanza, né alle Ferrovie federali
@@ -119,8 +122,7 @@ e oltre certe soglie, i committenti seguenti:
 a.
 
 le organizzazioni di diritto pubblico o privato sotto l’influenza predominante
-della Confederazione, segnatamente le organizzazioni delle quali la Confederazione detiene la maggioranza del capitale o delle azioni, o delle quali
-oltre la metà dei membri della direzione o dell’organo di sorveglianza sono
+della Confederazione, segnatamente le organizzazioni delle quali la Confederazione detiene la maggioranza del capitale o delle azioni, o delle quali oltre la metà dei membri della direzione o dell’organo di sorveglianza sono
 rappresentanti della Confederazione;
 
 b.
@@ -131,6 +133,8 @@ concessi da un’autorità competente.
 
 2 Le attività di cui al capoverso 1 sono:
 
+a.
+
 10
 11
 12
@@ -139,14 +143,7 @@ concessi da un’autorità competente.
 
 2
 
-a.
-
 la messa a disposizione o la gestione delle reti di telecomunicazioni pubbliche o la fornitura di un servizio di telecomunicazioni pubblico;
-
-b.
-
-la costruzione o l’esercizio di impianti ferroviari da parte delle FFS, delle
-imprese di cui detengono la maggioranza e da parte di altri operatori ferroviari sotto l’influenza predominante della Confederazione; fanno eccezione
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002
 (RU 2002 886).
@@ -161,29 +158,30 @@ O sugli acquisti pubblici
 
 172.056.11
 
+b.
+
+la costruzione o l’esercizio di impianti ferroviari da parte delle FFS, delle
+imprese di cui detengono la maggioranza e da parte di altri operatori ferroviari sotto l’influenza predominante della Confederazione; fanno eccezione
 tutte le attività di queste imprese che non sono in rapporto diretto con il settore dei trasporti;
+
 c.
 
-la messa a disposizione o la gestione di reti fisse destinate a fornire un servizio al pubblico nel campo della produzione, del trasporto o della distribuzione di energia elettrica o l’approvvigionamento di queste reti in energia
-elettrica.
+la messa a disposizione o la gestione di reti fisse destinate a fornire un servizio al pubblico nel campo della produzione, del trasporto o della distribuzione di energia elettrica o l’approvvigionamento di queste reti in energia elettrica.
 
 3 I valori soglia di cui al capoverso 1 sono i seguenti (valore stimato della commessa
 
 pubblica da aggiudicare, esclusa l’imposta sul valore aggiunto):
 a.
 
-960 000 franchi per commesse di forniture e servizi di cui al capoverso 2
-lettera a;
+960 000 franchi per commesse di forniture e servizi di cui al capoverso 2 lettera a;
 
 b.
 
-640 000 franchi per commesse di forniture e servizi di cui al capoverso 2
-lettera b;
+640 000 franchi per commesse di forniture e servizi di cui al capoverso 2 lettera b;
 
 c.
 
-766 000 franchi per commesse di forniture e servizi di cui al capoverso 2
-lettera c;
+766 000 franchi per commesse di forniture e servizi di cui al capoverso 2 lettera c;
 
 d.
 
@@ -196,29 +194,26 @@ e.
 4 D’intesa con il Dipartimento federale delle finanze (DFF) e dopo consultazione
 
 della commissione «Acquisti pubblici Confederazione - Cantoni», il Segretariato di
-Stato dell’economia (Seco) adegua periodicamente detti valori soglia alle disposizioni dell’Accordo del 15 aprile 199415 sugli appalti pubblici e dell’Accordo bilaterale.
+Stato dell’economia (Seco) adegua periodicamente detti valori soglia alle disposizioni dell’Accordo del 15 aprile 199415 sugli appalti pubblici (Accordo GATT) e
+dell’Accordo bilaterale.
 Art. 2b16
 
 Esclusione dall’assoggettamento al diritto sugli appalti pubblici
 
 1 Quando i committenti di cui all’articolo 2a sono in concorrenza il Dipartimento
 
-federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento) esenta il settore o il settore parziale dall’assoggettamento al diritto sugli appalti pubblici.
+federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento) esenta il settore o il settore parziale dall’assoggettamento al diritto sugli
+appalti pubblici.
 2 Esso consulta previamente la Commissione della concorrenza, i Cantoni e le cer-
 
 chie economiche interessate. La Commissione della concorrenza può pubblicare la
 sua perizia.
 3 Il Dipartimento disciplina i dettagli in un’ordinanza.
 
-Aggiudicazione comune
 Art. 2c17
+Aggiudicazione comune
 Se più committenti sottoposti al diritto federale e al diritto cantonale procedono a
 un’aggiudicazione in comune, è applicabile il diritto del committente principale.
-Art. 3
-
-Prestazioni di servizi e prestazioni edili
-
-1 Per prestazioni di servizi si intendono quelle menzionate nell’allegato 1.
 15
 16
 17
@@ -230,11 +225,17 @@ Introdotto dal n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002 (RU 2
 3
 
 172.056.11
+Art. 3
 
 Regolamenti per l’amministrazione
 
-2 Per prestazioni edili si intendono i lavori edilizi e di genio civile menzionati nell’allegato 2.
+Prestazioni di servizi e prestazioni edili
 
+1 Per prestazioni di servizi si intendono quelle menzionate nell’allegato 1.
+2 Per
+
+prestazioni edili si intendono i lavori edilizi e di genio civile menzionati
+nell’allegato 2.
 Art. 4
 
 Principio
@@ -278,8 +279,8 @@ virtù di contratti collettivi di lavoro.
 donna. Può affidare questo compito segnatamente all’ufficio federale, cantonale o
 comunale per la parità dei sessi.
 5 Per attuare i principi procedurali di cui all’articolo 8 della legge, il committente
-prevede nel contratto pene convenzionali.
 
+prevede nel contratto pene convenzionali.
 Art. 7
 
 Condizioni di lavoro
@@ -299,7 +300,8 @@ Art. 8
 Organi di pubblicazione
 (art. 24) 18
 
-Le pubblicazioni avvengono nel Foglio ufficiale svizzero di commercio e negli organi di pubblicazione previsti dagli accordi internazionali.
+Le pubblicazioni avvengono nel Foglio ufficiale svizzero di commercio e negli
+organi di pubblicazione previsti dagli accordi internazionali.
 
 Capitolo 2: Acquisti nel campo d’applicazione della legge
 Sezione 1: Condizioni di partecipazione
@@ -312,23 +314,24 @@ Esame dell’idoneità
 
 nare segnatamente i documenti menzionati nell’allegato 3.
 2 Nell’indicare i documenti necessari, esso tiene conto del genere e dell’entità della
-commessa.
 
+commessa.
 Art. 10
 
 Sistema di verifica
 
-1 Se il committente predispone un sistema di verifica secondo l’articolo 10 della leg-
+1 Se il committente predispone un sistema di verifica secondo l’articolo 10 della
 
-ge, è tenuto a pubblicarlo. Ripete ogni anno la pubblicazione, unitamente agli elenchi.
-2 Esso menziona nella pubblicazione lo scopo dell’elenco, i criteri d’idoneità e i do-
+legge, è tenuto a pubblicarlo. Ripete ogni anno la pubblicazione, unitamente agli
+elenchi.
+2 Esso menziona nella pubblicazione lo scopo dell’elenco, i criteri d’idoneità e i
+documenti necessari. Indica la durata di validità dell’elenco e la procedura secondo
+cui viene aggiornato.
+3 Se il sistema di verifica è valido per tre anni al massimo, il committente può rinun-
 
-cumenti necessari. Indica la durata di validità dell’elenco e la procedura secondo cui
-viene aggiornato.
-3 Se il sistema di verifica è valido per tre anni al massimo, il committente può rinunciare alla pubblicazione annuale. Deve annunciare questa rinuncia nella prima pubblicazione.
-4 Se un elenco viene abolito, il committente lo comunica agli offerenti ivi menzio-
+ciare alla pubblicazione annuale. Deve annunciare questa rinuncia nella prima pubblicazione.
+4 Se un elenco viene abolito, il committente lo comunica agli offerenti ivi menzionati.
 
-nati.
 Art. 11
 
 Iscrizione nell’elenco
@@ -336,16 +339,16 @@ Iscrizione nell’elenco
 1 Gli offerenti possono chiedere in ogni momento di essere iscritti nell’elenco. Il
 
 committente esamina la domanda entro un termine adeguato.
-2 Esso comunica l’iscrizione per scritto. Se respinge l’iscrizione, lo notifica all’offerente mediante decisione.
+2 Esso comunica l’iscrizione per scritto. Se respinge l’iscrizione, lo notifica all’offe-
+
+rente mediante decisione.
 3 Il committente può sempre stralciare dall’elenco alcuni offerenti, se nutre dubbi
 
-giustificati quanto alla loro idoneità. Lo stralcio dall’elenco è notificato agli offerenti mediante decisione.
-
+giustificati quanto alla loro idoneità. Lo stralcio dall’elenco è notificato agli offerenti
+mediante decisione.
 18
 
-I rimandi tra parentesi si riferiscono agli articoli della legge federale sugli acquisti
-pubblici che la disposizione dell’ordinanza esegue. Essi figurano soltanto per disposizioni
-meramente esecutive in cui il relativo articolo di legge non è menzionato nel testo
+I rimandi tra parentesi si riferiscono agli articoli della legge federale sugli acquisti pubblici che la disposizione dell’ordinanza esegue. Essi figurano soltanto per disposizioni meramente esecutive in cui il relativo articolo di legge non è menzionato nel testo
 dell’ordinanza.
 
 5
@@ -355,6 +358,7 @@ dell’ordinanza.
 Regolamenti per l’amministrazione
 
 4 L’iscrizione in un elenco non dà diritto all’offerente di presentare un’offerta o di
+
 ricevere una commessa.
 
 Sezione 2: Procedura di aggiudicazione
@@ -364,12 +368,15 @@ Procedura selettiva
 (art. 15)
 
 1 Il committente deve invitare almeno tre offerenti a presentare un’offerta, sempre
+
 che vi siano altrettanti partecipanti qualificati.
 2 I committenti che tengono un elenco possono selezionare dallo stesso gli offerenti
+
 che intendono invitare a presentare un’offerta.
 3 Essi devono far partecipare alla procedura di aggiudicazione anche gli offerenti che
 
-non figurano ancora nell’elenco, sempre che l’acquisto non sia differito a causa dell’iscrizione nello stesso.
+non figurano ancora nell’elenco, sempre che l’acquisto non sia differito a causa
+dell’iscrizione nello stesso.
 Art. 13
 
 Aggiudicazione mediante trattativa privata
@@ -404,8 +411,10 @@ non possono essere eseguite né una procedura libera né una selettiva;
 e.
 
 a causa di eventi imprevedibili, per eseguire o integrare una commessa edile
-aggiudicata in precedenza in condizioni di concorrenza si rendono necessarie prestazioni edili supplementari la cui separazione dalla commessa iniziale
-originerebbe al committente notevoli difficoltà di ordine economico e tecnico. Il valore della prestazione edile supplementare può ammontare al massimo alla metà del valore della commessa iniziale;
+aggiudicata in precedenza in condizioni di concorrenza si rendono necessarie
+prestazioni edili supplementari la cui separazione dalla commessa iniziale originerebbe al committente notevoli difficoltà di ordine economico e tecnico.
+Il valore della prestazione edile supplementare può ammontare al massimo
+alla metà del valore della commessa iniziale;
 
 f.
 
@@ -433,8 +442,7 @@ il committente acquista beni ad una borsa merci;
 
 k.
 
-il committente può acquistare beni, nell’ambito di una promozione conveniente e limitata nel tempo, ad un prezzo notevolmente inferiore a quello
-usuale (segnatamente nelle vendite di liquidazione).
+il committente può acquistare beni, nell’ambito di una promozione conveniente e limitata nel tempo, ad un prezzo notevolmente inferiore a quello usuale (segnatamente nelle vendite di liquidazione).
 
 2 Il committente allestisce un rapporto per ogni commessa aggiudicata mediante
 
@@ -460,9 +468,10 @@ Art. 14
 
 Clausola bagatellare
 
-1 Se nell’ambito della realizzazione di un’opera edile il committente aggiudica di-
+1 Se nell’ambito della realizzazione di un’opera edile il committente aggiudica diver-
 
-verse commesse edili, il cui valore raggiunge, singolarmente, i due milioni di franchi, queste commesse sottostanno in ogni caso alla legge.
+se commesse edili, il cui valore raggiunge, singolarmente, i due milioni di franchi,
+queste commesse sottostanno in ogni caso alla legge.
 2 Il committente non è tenuto ad aggiudicare secondo le disposizioni della legge le
 
 commesse edili il cui valore non raggiunge, singolarmente, i due milioni di franchi.
@@ -487,8 +496,8 @@ Bando
 
 1 Nel bando figurano le indicazioni previste nell’allegato 4.
 2 Nel riassunto del bando di cui all’articolo 24 capoverso 4 della legge figurano le
-seguenti indicazioni:
 
+seguenti indicazioni:
 a.
 
 la prestazione richiesta;
@@ -497,23 +506,25 @@ b.
 
 il termine per la richiesta di partecipazione alla procedura o per la presentazione dell’offerta;
 
-c.
-
-l’indirizzo a cui può essere richiesta la documentazione del bando.
 7
 
 172.056.11
+c.
 
 Regolamenti per l’amministrazione
 
-3 Il committente pubblica eventuali modifiche o ripubblica il bando nello stesso organo in cui è avvenuta la pubblicazione del bando iniziale.
+l’indirizzo a cui può essere richiesta la documentazione del bando.
+
+3 Il committente pubblica eventuali modifiche o ripubblica il bando nello stesso
+
+organo in cui è avvenuta la pubblicazione del bando iniziale.
 4 Il committente che fornisce ad un offerente importanti indicazioni supplementari
 
 deve comunicarle tempestivamente anche a tutti gli altri offerenti in modo che ne
 possano tener conto nell’elaborazione della loro offerta.
 5 Nel bando sotto forma di pubblicazione globale di cui all’articolo 18 capoverso 2
-della legge figurano:
 
+della legge figurano:
 a.
 
 tutte le indicazioni menzionate nell’allegato 4, sempre che siano disponibili,
@@ -534,9 +545,8 @@ b.
 
 l’invito a partecipare alla procedura.
 
-7 Il committente fa notare che la commessa sottostà all’Accordo del 15 aprile 199419
+7 Il committente fa notare che la commessa sottostà all’Accordo GATT19.
 
-sugli appalti pubblici (Accordo GATT).
 Art. 17
 
 Documentazione del bando
@@ -545,10 +555,12 @@ Documentazione del bando
 
 messa.
 2 Esso trasmette agli offerenti, su richiesta, la documentazione del bando. In pari
-tempo comunica loro dove possono esaminare o ottenere i modelli, i campioni e documentazioni di una certa entità.
-3 Il committente risponde senza indugio a domande riguardanti la documentazione
-del bando, sempre che queste informazioni supplementari non procurino all’offerente vantaggi illeciti.
 
+tempo comunica loro dove possono esaminare o ottenere i modelli, i campioni e
+documentazioni di una certa entità.
+3 Il committente risponde senza indugio a domande riguardanti la documentazione
+
+del bando, sempre che queste informazioni supplementari non procurino all’offerente vantaggi illeciti.
 Art. 18
 
 Contenuto della documentazione del bando
@@ -567,8 +579,11 @@ c.
 
 le condizioni generali del contratto o le condizioni particolari del committente ai sensi dell’articolo 29 capoverso 3, valide per la commessa.
 
-2 Nella documentazione del bando, il committente stabilisce inoltre per quanto tempo gli offerenti sono vincolati alla loro offerta. Questa durata non deve superare i sei
-mesi.
+2 Nella
+
+documentazione del bando, il committente stabilisce inoltre per quanto
+tempo gli offerenti sono vincolati alla loro offerta. Questa durata non deve superare i
+sei mesi.
 
 19
 
@@ -594,7 +609,8 @@ Termini
 1 Il committente fissa i termini per le domande di partecipazione o per la presenta-
 
 zione delle offerte in modo che tutti gli offerenti dispongano di sufficiente tempo per
-esaminare la documentazione ed elaborare la domanda o l’offerta. Tiene conto segnatamente della complessità della commessa e del numero di sotto-commesse.
+esaminare la documentazione ed elaborare la domanda o l’offerta. Tiene conto
+segnatamente della complessità della commessa e del numero di sotto-commesse.
 2 Se il committente proroga il termine per un offerente, tale proroga vale anche per
 
 tutti gli altri. La proroga dev’essere comunicata a tutti contemporaneamente e tempestivamente.
@@ -608,12 +624,13 @@ nella procedura libera;
 b.
 
 25 giorni a contare dalla pubblicazione, per la presentazione della domanda
-di partecipazione e 40 giorni a contare dall’invito, per la presentazione dell’offerta nella procedura selettiva.
+di partecipazione e 40 giorni a contare dall’invito, per la presentazione
+dell’offerta nella procedura selettiva.
 
 4 Tenuto conto delle condizioni dell’articolo XI numero 3 dell’Accordo GATT20, il
+
 committente può ridurre il termine per la presentazione delle offerte. Tuttavia, per
 principio il termine dev’essere almeno di 24 giorni e in nessun caso può essere inferiore a 10 giorni.
-
 Art. 20
 
 Rinuncia all’offerta scritta
@@ -628,9 +645,9 @@ Consorzi di offerenti e forma giuridica
 1 I consorzi di offerenti sono di principio ammessi. In singoli casi motivati, il com-
 
 mittente può tuttavia limitare o escludere questa possibilità nel bando.
-2 Se, per una corretta esecuzione della commessa, è necessaria una determinata for-
+2 Se, per una corretta esecuzione della commessa, è necessaria una determinata
 
-ma giuridica, il committente può esigere che questa sia costituita prima dell’aggiudicazione.
+forma giuridica, il committente può esigere che questa sia costituita prima dell’aggiudicazione.
 
 20
 
@@ -639,7 +656,6 @@ RS 0.632.231.422
 9
 
 172.056.11
-
 Art. 22
 
 Regolamenti per l’amministrazione
@@ -662,10 +678,9 @@ Indennità
 1 Gli offerenti non hanno diritto di principio ad alcuna indennità per l’elaborazione
 
 dell’offerta.
-2 Sono possibili eccezioni segnatamente per prestazioni
+2 Sono
 
-preliminari di studio. Il
-
+possibili eccezioni segnatamente per prestazioni preliminari di studio. Il
 committente deve indicare questa eccezione nel bando.
 Art. 24
 
@@ -676,8 +691,8 @@ Apertura delle offerte
 servizi, due rappresentanti del committente aprono le offerte dopo aver verificato se
 sono state inoltrate tempestivamente.
 2 Nella procedura libera o selettiva per l’aggiudicazione di commesse edili, le offerte
-
 sono aperte osservando le seguenti regole:
+
 a.
 
 almeno due rappresentanti del committente aprono insieme le offerte tempestive nel momento e nel luogo stabilito nella documentazione del bando;
@@ -695,7 +710,8 @@ Art. 25
 
 Rettifica ed esame delle offerte
 
-Il committente rettifica le offerte dal profilo tecnico e contabile, affinché siano oggettivamente comparabili, e le esamina in base ai criteri d’idoneità.
+Il committente rettifica le offerte dal profilo tecnico e contabile, affinché siano
+oggettivamente comparabili, e le esamina in base ai criteri d’idoneità.
 Art. 26
 
 Trattative
@@ -739,8 +755,9 @@ c.
 i risultati delle trattative.
 
 4 Il verbale dev’essere firmato da tutti i presenti.
-5 Fino all’aggiudicazione, il committente non può comunicare agli offerenti interessati alcuna informazione su offerte della concorrenza.
+5 Fino all’aggiudicazione, il committente non può comunicare agli offerenti interes-
 
+sati alcuna informazione su offerte della concorrenza.
 Art. 27
 
 Suddivisione della commessa
@@ -749,8 +766,8 @@ Suddivisione della commessa
 
 commesse parziali oppure aggiudicarla integralmente a più offerenti. Questa intenzione dev’essere indicata nel bando.
 2 Gli offerenti che hanno presentato solo un’offerta globale non sono obbligati ad
-accettare una commessa parziale o una collaborazione.
 
+accettare una commessa parziale o una collaborazione.
 Art. 28
 
 Pubblicazione dell’aggiudicazione
@@ -795,7 +812,6 @@ caso in cui la natura dell’affare richieda la negoziazione di condizioni parti
 11
 
 172.056.11
-
 Art. 30
 
 Regolamenti per l’amministrazione
@@ -823,9 +839,9 @@ Art. 31
 
 (art. 25)
 
-1 I committenti sottoposti alla legge allestiscono, a destinazione dell’Ufficio federale
+1 I committenti sottoposti alla legge allestiscono, a destinazione del Seco21, una
 
-dell’economia esterna, una statistica dei loro acquisti.
+statistica dei loro acquisti.
 2 Essi indicano nelle loro statistiche:
 
 a.
@@ -840,26 +856,31 @@ classificazione omogeneo in categorie di beni, servizi e prestazioni edili;
 
 c.
 
-il numero e il valore complessivo delle commesse aggiudicate mediante
-trattativa privata, suddivise nelle categorie menzionate nella lettera b;
+il numero e il valore complessivo delle commesse aggiudicate mediante trattativa privata, suddivise nelle categorie menzionate nella lettera b;
 
 d.
 
 il numero e il valore complessivo delle commesse che, in virtù di normative
-eccezionali dell’Accordo GATT21, non sono state aggiudicate conformemente alle disposizioni ivi contenute.
+eccezionali dell’Accordo GATT22, non sono state aggiudicate conformemente alle disposizioni ivi contenute.
 
-3 Per determinare il valore complessivo di cui al capoverso 2 lettera a, i servizi postali e automobilistici della Posta Svizzera devono tener conto, nell’ambito
+3 Per determinare il valore complessivo di cui al capoverso 2 lettera a, i servizi
+
+postali e automobilistici della Posta Svizzera devono tener conto, nell’ambito
 dell’articolo 2 capoverso 1 lettera d della legge, soltanto delle commesse superiori ai
-valori soglia.22
-4 L’Ufficio federale dell’economia esterna calcola i valori complessivi, allestisce le
-statistiche secondo gli articoli XIX numero 5 dell’Accordo GATT e le suddivide
-conformemente agli allegati 2 e 3 dell’Accordo GATT.
+valori soglia.23
+4 Il Seco calcola i valori complessivi, allestisce le statistiche secondo gli articoli XIX
+numero 5 dell’Accordo GATT e le suddivide conformemente agli allegati 2 e 3
+dell’Accordo GATT.
 
 21
+
 22
+23
 
 12
 
+La designazione dell’unità amministrativa è stata adattata in applicazione dell'16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 RS 0.632.231.422
 Nuovo testo giusta il n. II 5 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
@@ -875,12 +896,13 @@ Art. 32
 Campo d’applicazione
 
 Alle disposizioni del presente capitolo sottostanno:
-a. 23 l’Amministrazione generale della Confederazione, la Regia federale degli alcool, il settore dei Politecnici federali, i servizi postali e automobilistici della
-Posta Svizzera nonché i committenti di cui all’articolo 2a per commesse:
+a. 24 l’Amministrazione generale della Confederazione, la Regia federale degli
+alcool, il settore dei Politecnici federali, i servizi postali e automobilistici
+della Posta Svizzera nonché i committenti di cui all’articolo 2a per commesse:
 1. inferiori ai valori soglia di cui all’articolo 6 della legge e all’articolo 2a
 capoverso 3 della presente ordinanza,
 2. non sottoposte alla legge per altri motivi.
-b.24 le aziende d’armamento, per commesse pubbliche che sottostanno alla presente ordinanza ma non alla legge, nonché le FFS.
+b.25 le aziende d’armamento, per commesse pubbliche che sottostanno alla presente ordinanza ma non alla legge, nonché le FFS.
 Art. 33
 
 Reciprocità
@@ -889,9 +911,11 @@ Reciprocità
 
 renti esteri a condizione che il loro Stato accordi la reciprocità agli offerenti svizzeri.
 2 Il principio di reciprocità non si applica agli acquisti nell’ambito del decreto del
-4 ottobre 199125 sul transito alpino.
-3 L’Ufficio federale dell’economia esterna informa periodicamente i servizi d’acquisto sul diritto di reciprocità concesso dagli Stati esteri. Risponde inoltre a domande
-in tal senso da parte degli offerenti.
+
+4 ottobre 199126 sul transito alpino.
+3 Il Seco informa periodicamente i servizi d’acquisto sul diritto di reciprocità con-
+
+cesso dagli Stati esteri. Risponde inoltre a domande in tal senso da parte degli offerenti.
 
 Sezione 2: Procedura di aggiudicazione
 Art. 34
@@ -903,12 +927,13 @@ Tipi di procedure e scelta della procedura
 tolo nell’ambito di una procedura libera, selettiva oppure, a determinate condizioni,
 di una procedura mediante invito o trattativa privata.
 2 Alle aggiudicazioni nell’ambito della procedura libera o selettiva si applicano le
+
 disposizioni della legge e le disposizioni del capitolo 2 della presente ordinanza, ad
 eccezione della sezione 3 e dell’articolo 16 capoverso 7.
 
-23
 24
 25
+26
 
 Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002
 (RU 2002 886).
@@ -923,9 +948,9 @@ RS 742.104
 Regolamenti per l’amministrazione
 
 3 Alle aggiudicazioni dei servizi automobilistici della Posta Svizzera e delle FFS
-nell’ambito della procedura libera o selettiva si applicano l’articolo 18 capoverso 2
-della legge e l’articolo 16 capoversi 5 e 6 della presente ordinanza.26
 
+nell’ambito della procedura libera o selettiva si applicano l’articolo 18 capoverso 2
+della legge e l’articolo 16 capoversi 5 e 6 della presente ordinanza.27
 Art. 35
 
 Procedura mediante invito
@@ -945,16 +970,16 @@ b.
 le commesse di forniture e servizi che non raggiungono il valore soglia di
 cui all’articolo 6 capoverso 1 lettere a e b della legge;
 
-c.27 le commesse di forniture e servizi dei servizi automobilistici della Posta
+c.28 le commesse di forniture e servizi dei servizi automobilistici della Posta
 Svizzera che non raggiungono il valore soglia di cui all’articolo 6 capoverso 1 lettera d della legge;
-d.28 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera a che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
+d.29 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera a che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
 lettera a;
-e.29 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera b che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
+e.30 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera b che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
 lettera b;
-f.30 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera c che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
+f.31 le commesse di forniture e servizi ai sensi dell’articolo 2a capoverso 2 lettera c che non raggiungono il valore soglia di cui all’articolo 2a capoverso 3
 lettera c;
-g.31 le commesse edili il cui valore non raggiunge 2 milioni di franchi;
-h.32 le commesse edili di cui all’articolo 14.
+g.32 le commesse edili il cui valore non raggiunge 2 milioni di franchi;
+h.33 le commesse edili di cui all’articolo 14.
 Art. 36
 
 Procedura mediante trattativa privata
@@ -963,13 +988,13 @@ Procedura mediante trattativa privata
 
 verso 1.
 
-26
 27
 28
 29
 30
 31
 32
+33
 
 14
 
@@ -993,8 +1018,8 @@ O sugli acquisti pubblici
 2 Inoltre, i committenti possono aggiudicare una commessa direttamente e senza
 
 bando di concorso se:
-a.33 la commessa è aggiudicata nell’ambito dell’articolo 3 capoverso 1 lettere a–
-d e capoverso 2 della legge;
+a.34 la commessa è aggiudicata nell’ambito dell’articolo 3 capoverso 1 lettere
+a–d e capoverso 2 della legge;
 b.
 
 si tratta di una commessa edile inferiore a 100 000 franchi;
@@ -1006,14 +1031,20 @@ si tratta di una commessa di forniture o servizi inferiore a 50 000 franchi;
 d.
 
 a causa di eventi imprevedibili, per eseguire o integrare una commessa edile
-aggiudicata in precedenza in condizioni di concorrenza si rendono necessarie prestazioni edili supplementari la cui separazione dalla commessa iniziale
-originerebbe al committente notevoli difficoltà di ordine tecnico o economico. Il valore della prestazione edile supplementare può ammontare al massimo alla metà del valore della commessa iniziale;
+aggiudicata in precedenza in condizioni di concorrenza si rendono necessarie
+prestazioni edili supplementari la cui separazione dalla commessa iniziale originerebbe al committente notevoli difficoltà di ordine tecnico o economico.
+Il valore della prestazione edile supplementare può ammontare al massimo
+alla metà del valore della commessa iniziale;
 
 e.
 
-si tratta di una nuova commessa di beni e servizi che si riferisce ad una commessa di base dello stesso tipo aggiudicata in una procedura libera o selettiva e il committente ha indicato nel bando relativo al progetto di base che,
-per simili commesse, si può applicare la procedura d’aggiudicazione mediante trattativa privata.
+si tratta di una nuova commessa di beni e servizi che si riferisce ad una commessa di base dello stesso tipo aggiudicata in una procedura libera o selettiva
+e il committente ha indicato nel bando relativo al progetto di base che, per
+simili commesse, si può applicare la procedura d’aggiudicazione mediante
+trattativa privata;
 
+f.35 si tratta di una commessa di cui all’articolo 3 capoverso 1 lettera e della
+legge e la procedura mediante trattativa privata è indispensabile per preservare imprese indigene importanti per la difesa nazionale.
 Art. 37
 
 Criteri di aggiudicazione
@@ -1029,7 +1060,22 @@ Art. 39
 
 Decisioni di aggiudicazione
 
-Le decisioni emanate nell’ambito di una procedura di aggiudicazione conformemente al presente capitolo non34 sono impugnabili.
+Le decisioni emanate nell’ambito di una procedura di aggiudicazione conformemente al presente capitolo non36 sono impugnabili.
+
+34
+35
+36
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002
+(RU 2002 886).
+Introdotta dal n. I dell’O del 26 apr. 2006 (RU 2006 1667).
+RU 1997 2432
+
+15
+
+172.056.11
+
+Regolamenti per l’amministrazione
 
 Capitolo 4: Concorsi di progetti e concorsi di studio e realizzazione
 Art. 40
@@ -1041,27 +1087,15 @@ Scopo
 committente per valutare soluzioni diverse, segnatamente dal profilo concettuale,
 strutturale, ecologico, economico o tecnico.
 2 Le disposizioni degli altri capitoli della presente ordinanza sono applicabili nella
-
 misura in cui non contraddicono quelle del presente capitolo.
-33
-34
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002
-(RU 2002 886).
-RU 1997 2432
-
-15
-
-172.056.11
 
 Art. 41
-
-Regolamenti per l’amministrazione
 
 Relazione con disposizioni in materia di concorso emanate
 da organizzazioni professionali
 
-Il committente disciplina nel singolo caso la procedura di concorso. Esso può rimandare completamente o in parte a relative disposizioni di organizzazioni di categoria, sempre che simili disposizioni non contraddicano quelle della presente ordinanza.
+Il committente disciplina nel singolo caso la procedura di concorso. Esso può rimandare completamente o in parte a relative disposizioni di organizzazioni di categoria,
+sempre che simili disposizioni non contraddicano quelle della presente ordinanza.
 Art. 42
 
 Tipi di concorso
@@ -1075,30 +1109,34 @@ compiti descritti e delimitati genericamente (concorso di idee);
 
 b.
 
-compiti descritti in modo chiaro e intesi a trovare contraenti adeguati che
-realizzino completamente o in parte le soluzioni proposte (concorso di progetti in senso stretto).
+compiti descritti in modo chiaro e intesi a trovare contraenti adeguati che realizzino completamente o in parte le soluzioni proposte (concorso di progetti
+in senso stretto).
 
 2 I concorsi di studio e realizzazione sono intesi a raccogliere proposte di soluzione
+
 riguardanti compiti descritti chiaramente nonché ad appaltare la realizzazione della
 soluzione proposta.
-
 Art. 43
 
 Procedura applicabile
 
-1 I concorsi di progetti e quelli di studio e realizzazione devono essere indetti nel-
+1I
 
-l’ambito di una procedura libera o selettiva, sempre che il loro valore raggiunga il
-valore soglia determinante secondo l’articolo 6 capoverso 1 della legge o, nel caso
-di concorsi di studio e realizzazione nel settore edile, i 2 milioni di franchi.
+concorsi di progetti e quelli di studio e realizzazione devono essere indetti
+nell’ambito di una procedura libera o selettiva, sempre che il loro valore raggiunga il
+valore soglia determinante secondo l’articolo 6 capoverso 1 della legge o, nel caso di
+concorsi di studio e realizzazione nel settore edile, i 2 milioni di franchi.
+
 2 Se questi valori soglia non sono raggiunti, si può procedere al concorso secondo la
-procedura mediante invito.
 
+procedura mediante invito.
 Art. 44
 
 Valore del concorso
 
 1 Il valore del concorso ammonta:
+
+16
 
 a.
 
@@ -1109,21 +1147,20 @@ b.
 alla somma globale del premio e al valore stimato dell’ulteriore lavoro di
 studio definito nel programma di concorso, nel caso del concorso di progetti;
 
+O sugli acquisti pubblici
+
 c.
+
+172.056.11
 
 alla somma globale del premio e al valore stimato della commessa da aggiudicare, nel caso del concorso di studio e realizzazione.
 
 2 Il committente fissa una somma adeguata per il premio globale. A tal fine tiene
-conto degli importi relativi al premio e all’acquisto dei progetti, usuali nei regolamenti delle organizzazioni professionali, del tipo di concorso, della prestazione richiesta ai partecipanti, del numero di partecipanti atteso, di eventuali indennità fisse
-per i partecipanti nonché di ulteriori commesse o mandati di studio previsti.
 
-16
-
-O sugli acquisti pubblici
-
+conto degli importi relativi al premio e all’acquisto dei progetti, usuali nei regolamenti delle organizzazioni professionali, del tipo di concorso, della prestazione
+richiesta ai partecipanti, del numero di partecipanti atteso, di eventuali indennità
+fisse per i partecipanti nonché di ulteriori commesse o mandati di studio previsti.
 Art. 45
-
-172.056.11
 
 Preparazione
 
@@ -1154,9 +1191,9 @@ e.
 
 la selezione dei partecipanti al concorso.
 
-4 Gli specialisti possono far parte della giuria in qualità di membri con diritto di vo-
+4 Gli specialisti possono far parte della giuria in qualità di membri con diritto di
 
-to, sempre che non siano stati incaricati dell’esame preliminare di cui all’articolo 49.
+voto, sempre che non siano stati incaricati dell’esame preliminare di cui all’articolo 49.
 Art. 46
 
 Bando
@@ -1174,24 +1211,24 @@ Art. 48
 Anonimato
 
 1 I lavori in concorso devono essere presentati anonimamente.
-2 Il committente assicura l’anonimato finché la giuria giudica e classifica i lavori, assegna i premi nonché, eventualmente, emette una raccomandazione per il seguito
+2 Il committente assicura l’anonimato finché la giuria giudica e classifica i lavori,
+
+assegna i premi nonché, eventualmente, emette una raccomandazione per il seguito
 della procedura.
 3 I partecipanti che infrangono l’obbligo dell’anonimato sono esclusi dal concorso.
 
+17
+
+172.056.11
 Art. 49
+
+Regolamenti per l’amministrazione
 
 Esame preliminare
 
 Prima che la giuria valuti i progetti presentati, il committente o gli specialisti da esso
 incaricati eseguono un esame tecnico preliminare, senza giudizio di valore.
-
-17
-
-172.056.11
-
 Art. 50
-
-Regolamenti per l’amministrazione
 
 Giuria
 
@@ -1213,8 +1250,9 @@ ti.
 4 I membri della giuria nonché gli esperti cui fa capo devono essere indipendenti dai
 
 partecipanti al concorso. I motivi di astensione e ricusazione di cui agli articoli 22 e
-23 della legge federale sull’organizzazione giudiziaria35 si applicano per analogia.
-Almeno la metà dei membri specializzati dev’essere inoltre indipendente dal committente.
+23 della legge federale del 16 dicembre 194337 sull’organizzazione giudiziaria si
+applicano per analogia. Almeno la metà dei membri specializzati dev’essere inoltre
+indipendente dal committente.
 5 La composizione della giuria, inclusi i sostituti, nonché gli esperti cui si fa capo sin
 
 dall’inizio devono essere resi noti nel programma di concorso.
@@ -1222,23 +1260,24 @@ Art. 51
 
 Compiti della giuria
 
-1 La giuria approva il programma di concorso e giudica i lavori presentati. Essa de-
+1 La giuria approva il programma di concorso e giudica i lavori presentati. Essa
 
-cide sulla classificazione e l’assegnazione dei premi.
+decide sulla classificazione e l’assegnazione dei premi.
 2 La giuria formula inoltre una raccomandazione a destinazione del committente per
+
 l’attribuzione di un’ulteriore commessa di studio, di un appalto o per il seguito della
 procedura.
 3 Può decidere l’acquisto del lavoro presentato se la somma massima e le condizioni
-d’acquisto sono espressamente fissate nel programma di concorso.
 
+d’acquisto sono espressamente fissate nel programma di concorso.
 Art. 52
 
 Classifica e premi
 
 1 La giuria procede ad una classifica dei lavori in concorso formalmente in regola.
 2 Nell’ambito di concorsi di studio e realizzazione, essa può anche classificare lavori
-che si scostano in alcuni punti essenziali dalle disposizioni del programma, se:
 
+che si scostano in alcuni punti essenziali dalle disposizioni del programma, se:
 a.
 
 lo decide all’unanimità; e
@@ -1248,15 +1287,8 @@ b.
 tale possibilità è espressamente prevista nel programma di concorso.
 
 3 La giuria può assegnare premi solo a lavori conformi al programma.
-4 I premi non possono essere attribuiti sotto forma di commesse o indennità giusta
 
-l’articolo 55.
-Art. 53
-
-Raccomandazione della giuria
-
-In linea di massima, il committente è vincolato alla raccomandazione della giuria secondo l’articolo 51 capoverso 2. In casi eccezionali, può scostarsene versando
-35
+37
 
 18
 
@@ -1266,6 +1298,15 @@ O sugli acquisti pubblici
 
 172.056.11
 
+4 I premi non possono essere attribuiti sotto forma di commesse o indennità giusta
+
+l’articolo 55.
+Art. 53
+
+Raccomandazione della giuria
+
+In linea di massima, il committente è vincolato alla raccomandazione della giuria
+secondo l’articolo 51 capoverso 2. In casi eccezionali, può scostarsene versando
 un’indennità secondo l’articolo 55 capoverso 2 ed avviando una nuova procedura di
 concorso.
 Art. 54
@@ -1308,9 +1349,10 @@ il committente utilizza il lavoro in concorso senza assegnare all’autore un
 altro mandato di studio.
 
 3 Se, dopo la decisione in merito al premio, il committente decide definitivamente di
-
 rinunciare alla realizzazione del progetto, il diritto all’indennità di cui al capoverso 2
-decade. Se nei dieci anni seguenti ritorna sulla sua decisione, il diritto di cui al capoverso 2 può essere nuovamente fatto valere.
+decade. Se nei dieci anni seguenti ritorna sulla sua decisione, il diritto di cui al
+capoverso 2 può essere nuovamente fatto valere.
+
 Art. 56
 
 Modalità d’indennizzo
@@ -1330,7 +1372,7 @@ assicura un’adeguata diffusione nella stampa dei risultati del concorso. Con l
 
 Regolamenti per l’amministrazione
 
-Capitolo 5: Organizzazione, competenza e autorità di sorveglianza36
+Capitolo 5: Organizzazione, competenza e autorità di sorveglianza38
 Sezione 1: Disposizioni generali
 Art. 58
 
@@ -1341,17 +1383,18 @@ Tariffe quadro e contratti tipo
 tente si conforma ai contratti tipo e alle tariffe quadro della Confederazione.
 2 Se i prezzi convenuti per i servizi menzionati nell’allegato 1 superano i valori mas-
 
-simi contenuti nella tariffa quadro, il contratto necessita dell’approvazione del Dipartimento federale delle finanze o dell’ufficio da questo designato.
+simi contenuti nella tariffa quadro, il contratto necessita dell’approvazione del
+Dipartimento federale delle finanze o dell’ufficio da questo designato.
 3 I servizi postali e automobilistici della Posta Svizzera e le FFS elaborano contratti
-tipo e tariffe quadro per quanto riguarda il loro settore di competenze. A tale scopo
-tengono conto dei contratti tipo e delle tariffe quadro della Confederazione.37
 
+tipo e tariffe quadro per quanto riguarda il loro settore di competenze. A tale scopo
+tengono conto dei contratti tipo e delle tariffe quadro della Confederazione.39
 Art. 59
 
 Impiego dei fondi
 
 Il committente può assumere impegni solo se sono disponibili i crediti necessari.
-Art. 59a38
+Art. 59a40
 
 Conservazione dei documenti
 
@@ -1363,9 +1406,9 @@ Art. 60
 
 Centralizzazione degli acquisti di beni
 
-1 Nell’ambito degli acquisti di beni, si distingue tra l’utente (servizio richiedente) e
+1 Nell’ambito degli acquisti di beni, si distingue tra l’utente (servizio richiedente) e il
 
-il committente che effettua l’acquisto (servizio d’acquisto).
+committente che effettua l’acquisto (servizio d’acquisto).
 2 Beni dello stesso tipo sono acquistati di regola da uno stesso servizio centrale d’ac-
 
 quisto. L’elenco dei servizi d’acquisto dell’Amministrazione federale disciplina le
@@ -1378,10 +1421,9 @@ segnatamente dei servizi di coordinamento, di deposito e di fornitura.
 4 Se un dipartimento o la Cancelleria federale non è d’accordo circa la designazione
 
 dei servizi d’acquisto di cui al capoverso 3, il Dipartimento delle finanze può sottoporre la questione, per decisione, al Consiglio federale.
-
-36
-37
 38
+39
+40
 
 20
 
@@ -1395,8 +1437,9 @@ O sugli acquisti pubblici
 
 172.056.11
 
-5 I servizi postali e automobilistici della Posta Svizzera e le FFS designano autonomamente i loro servizi d’acquisto.39
+5 I servizi postali e automobilistici della Posta Svizzera e le FFS designano autono-
 
+mamente i loro servizi d’acquisto.41
 Art. 61
 
 Compiti del servizio d’acquisto
@@ -1405,8 +1448,7 @@ Compiti del servizio d’acquisto
 
 a.
 
-osserva costantemente la situazione del mercato e le innovazioni nel suo
-settore di competenze ai fini della centralizzazione degli acquisti di beni;
+osserva costantemente la situazione del mercato e le innovazioni nel suo settore di competenze ai fini della centralizzazione degli acquisti di beni;
 
 b.
 
@@ -1420,13 +1462,16 @@ d.
 
 tiene un controllo delle ordinazioni e dei termini, adeguato alle sue possibilità.
 
-2 Il servizio d’acquisto adempie i suoi compiti in base ai principi del rigore,
-dell’economicità, dell’ecologia e della parsimonia. Deve essere in grado di presentare in modo coerente e chiaro le operazioni in corso.
-3 Se ritiene che la libera concorrenza sia notevolmente ostacolata, lo comunica al se-
+2 Il servizio d’acquisto adempie i suoi compiti in base ai principi del rigore, dell’eco-
 
-gretariato della Delegazione degli organi delle costruzioni e degli immobili dell’Amministrazione federale (DOCI), nonché al Coordinamento degli organi delle
+nomicità, dell’ecologia e della parsimonia. Deve essere in grado di presentare in
+modo coerente e chiaro le operazioni in corso.
+3 Se ritiene che la libera concorrenza sia notevolmente ostacolata, lo comunica al
+
+segretariato della Delegazione degli organi delle costruzioni e degli immobili
+dell’Amministrazione federale (DOCI), nonché al Coordinamento degli organi delle
 costruzioni e degli immobili della Confederazione (COCIC) o al segretariato della
-Commissione degli acquisti della Confederazione (CA). Questi avvisano la Commissione della concorrenza.40
+Commissione degli acquisti della Confederazione (CA). Questi avvisano la Commissione della concorrenza.42
 Art. 62
 
 Compiti del servizio richiedente
@@ -1446,12 +1491,12 @@ Art. 63
 Procedura in caso di divergenze tra servizio d’acquisto
 e servizio richiedente
 
-1 Se contesta il fabbisogno comunicato, il servizio d’acquisto ne informa senza in-
+1 Se contesta il fabbisogno comunicato, il servizio d’acquisto ne informa senza
 
-dugio il servizio richiedente.
+indugio il servizio richiedente.
 
-39
-40
+41
+42
 
 Nuovo testo giusta il n. II dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
@@ -1465,28 +1510,34 @@ logistica della Confederazione (RS 172.010.21).
 Regolamenti per l’amministrazione
 
 2 Se il servizio d’acquisto e il servizio richiedente non riescono ad accordarsi, decide
+
 il capo del dipartimento o il cancelliere della Confederazione.
 3 Se i servizi non fanno parte dello stesso dipartimento o della Cancelleria federale,
+
 decide il Dipartimento federale delle finanze.
-4 Per quanto riguarda i ridimensionamenti degli acquisti, dovuti a riduzioni dei crediti, sono parimenti applicabili i capoversi 1 a 3.
-5 I servizi postali e automobilistici della Posta Svizzera e le FFS disciplinano autonomamente la procedura in caso di disaccordo tra il servizio d’acquisto e il servizio
-richiedente.41
+4 Per quanto riguarda i ridimensionamenti degli acquisti, dovuti a riduzioni dei cre-
+
+diti, sono parimenti applicabili i capoversi 1 a 3.
+5 I servizi postali e automobilistici della Posta Svizzera e le FFS disciplinano auto-
+
+nomamente la procedura in caso di disaccordo tra il servizio d’acquisto e il servizio
+richiedente.43
 
 Sezione 3: Competenze
 Art. 64
 
 Decisioni riguardanti richieste di risarcimento dei danni
 
-1 Il Dipartimento federale delle finanze è competente per decidere sulle domande se-
+1 Il Dipartimento federale delle finanze è competente per decidere sulle domande
 
-condo l’articolo 35 capoverso 1 della legge relativa all’amministrazione ordinaria
+secondo l’articolo 35 capoverso 1 della legge relativa all’amministrazione ordinaria
 della Confederazione; negli altri casi sono competenti i committenti interessati,
 sempre che aggiudichino commesse secondo la legge. Il Dipartimento federale delle
-finanze si pronuncia previa consultazione del servizio nella cui sfera d’attività rientra il fatto su cui si fonda la richiesta.42
+finanze si pronuncia previa consultazione del servizio nella cui sfera d’attività rientra il fatto su cui si fonda la richiesta.44
 2 L’Amministrazione federale delle dogane decide nel suo settore di competenze su
-richieste inferiori a 10 000 franchi.
 
-Art. 6543
+richieste inferiori a 10 000 franchi.
+Art. 6545
 
 Coordinamento nel settore edile
 
@@ -1496,12 +1547,12 @@ commesse edili nonché di quelle di servizi menzionate nell’allegato 1 numeri 
 a 13.
 2 Nel quadro dei loro obiettivi, compiti e competenze secondo gli articoli 11 e 13 dell’or-
 
-dinanza del 14 dicembre 199844 sulla gestione immobiliare e la logistica dell’Amministrazione federale, la DOCI e il COCIC hanno segnatamente i seguenti compiti:
+dinanza del 14 dicembre 199846 sulla gestione immobiliare e la logistica dell’Amministrazione federale, la DOCI e il COCIC hanno segnatamente i seguenti compiti:
 
-41
-42
 43
 44
+45
+46
 
 22
 
@@ -1537,14 +1588,14 @@ Commissione degli acquisti della Confederazione
 1 La CA si compone di un presidente e di 15 membri al massimo scelti in seno
 
 all’Amministrazione generale della Confederazione, alla Posta Svizzera, alle FFS e
-al Consiglio dei PF.45 Il delegato per la strategia informatica della Confederazione è
-membro permanente della CA.46
+al Consiglio dei PF.47 Il delegato per la strategia informatica della Confederazione è
+membro permanente della CA.48
 2 I membri della CA sono designati dal Consiglio federale su proposta del Diparti-
 
 mento federale delle finanze.
-3 Il segretariato della CA è gestito dall’Ufficio federale delle costruzioni e della logi-
+3 Il segretariato della CA è gestito dall’Ufficio federale delle costruzioni e della
 
-stica.47
+logistica.49
 Art. 67
 
 Coordinamento nel settore dei beni e dei servizi
@@ -1580,7 +1631,7 @@ assicura il coordinamento tra i committenti.
 3 I servizi postali e automobilistici della Posta Svizzera e le FFS eseguono autono-
 
 mamente, nel loro settore di competenze, i compiti di cui al capoverso 2 lettere b, c
-ed e.48
+ed e.50
 Art. 68
 
 Comitati di esperti
@@ -1590,17 +1641,18 @@ Comitati di esperti
 zioni proprie affinché forniscano una consulenza preliminare in merito o li eseguano
 autonomamente.
 2 Il Consiglio informatico è un comitato permanente di specialisti della CA. Gli
+
 spetta la gestione autonoma del settore dei servizi informatici. I suoi compiti e la sua
 
-45
-46
 47
 48
+49
+50
 
 Nuovo testo giusta il n. II 5 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
 (RU 1997 2779).
 Nuovo testo del per. giusta il n. II 4 dell’all. dell’O del 23 feb. 2000 sull’informatica
-nell’Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
+nell’Amministrazione federale, in vigore dal 1° apr. 2000 [RU 2000 1227].
 Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002
 (RU 2002 886).
 Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002
@@ -1612,9 +1664,9 @@ Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 200
 
 Regolamenti per l’amministrazione
 
-composizione sono disciplinati nell’ordinanza del 23 febbraio 200049 sull’informatica nell’Amministrazione federale (OIAF).50
+composizione sono disciplinati nell’ordinanza del 23 febbraio 200051 sull’informatica nell’Amministrazione federale (OIAF).52
 
-Sezione 4:51 Autorità di sorveglianza
+Sezione 4:53 Autorità di sorveglianza
 Art. 68a
 
 Commissione
@@ -1657,6 +1709,7 @@ federale o cantonale:
 alla situazione.
 
 3 Nell’esercizio dei suoi compiti la Commissione può procedere essa stessa a perizie
+
 o farne allestire da periti.
 4 Essa non ha diritto di consultare i documenti.
 
@@ -1665,15 +1718,15 @@ Art. 68c
 Regolamento
 
 La Commissione emana un regolamento interno che è approvato dal Consiglio federale e dall’organo cantonale competente.
-49
-50
 51
+52
+53
 
 24
 
-RS 172.010.58
+[RU 2000 1227. RU 2003 3687 all. n. I]. Vedi ora l'O del 26 sett. 2003 (RS 172.010.58)
 Nuovo testo giusta il n. II 4 dell’all. dell’O del 23 feb. 2000 sull’informatica
-nell’Amministrazione federale, in vigore dal 1° apr. 2000 (RS 172.010.58).
+nell’Amministrazione federale, in vigore dal 1° apr. 2000 [RU 2000 1227].
 Introdotta dal n. I dell’O del 30 nov. 2001, in vigore dal 1° giu. 2002 (RU 2002 886).
 
 O sugli acquisti pubblici
@@ -1705,7 +1758,8 @@ Art. 70
 
 Esecuzione
 
-Il Dipartimento federale delle finanze è incaricato dell’esecuzione della presente ordinanza.
+Il Dipartimento federale delle finanze è incaricato dell’esecuzione della presente
+ordinanza.
 Art. 71
 
 Diritto previgente: abrogazione
@@ -1713,27 +1767,27 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 31 marzo 197152 sugli appalti;
+l’ordinanza del 31 marzo 197154 sugli appalti;
 
 b.
 
-l’ordinanza dell’8 dicembre 197553 sugli acquisti.
+l’ordinanza dell’8 dicembre 197555 sugli acquisti.
 
 Art. 72
 
 Modificazione del diritto vigente
 
-1. Ordinanza del 3 febbraio 199354 concernente l’organizzazione e la procedura
-delle commissioni federali di ricorso e arbitrato:
+1. Ordinanza del 3 febbraio 199356 concernente l’organizzazione e la procedura delle
+commissioni federali di ricorso e arbitrato:
 Allegato 1
 Dipartimento federale delle finanze
 Aggiungere:
-...55
+...57
 
-52
-53
 54
 55
+56
+57
 
 [RU 1971 673 1052, 1983 1518, 1993 2524]
 [RU 1975 2373, 1988 1206, 1993 2525]
@@ -1746,29 +1800,29 @@ Testo inserito nell’O menzionata.
 
 Regolamenti per l’amministrazione
 
-2. Ordinanza del 1° ottobre 197356 sulle indennità ai membri delle commissioni, ai
+2. Ordinanza del 1° ottobre 197358 sulle indennità ai membri delle commissioni, ai
 periti e agli incaricati:
 Articolo 2
 Abrogato
-Art. 72a57
+Art. 72a59
 
-Disposizioni transitorie della modifica del 16 ottobre 2001
+Disposizioni transitorie della modifica del 30 novembre 2001
 
 1 Le procedure per le quali il bando si effettua dopo l’entrata in vigore della presente
 
 modifica e le commesse appaltate senza bando dopo l’entrata in vigore della presente modifica, ma per le quali nessun contratto è stato concluso prima di questa
 data, sono disciplinate dal nuovo diritto.
 2 Le altre procedure sono rette dal diritto anteriore e non sono determinanti per il
-calcolo dei valori soglia.
 
+calcolo dei valori soglia.
 Art. 73
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-56
-57
+58
+59
 
 26
 
@@ -1855,7 +1909,7 @@ Ricerca di mercato e sondaggi
 
 10. Consulenza aziendale e relative attività
 
-865, 86658
+865, 86660
 
 11. Architettura, pianificazione urbana e paesaggistica
 
@@ -1880,7 +1934,7 @@ progetti edili
 
 867
 
-58
+60
 
 Ad eccezione dei servizi d’arbitrato e di conciliazione.
 
@@ -1992,12 +2046,13 @@ Estratto del registro delle esecuzioni
 
 3.
 
-Dichiarazione sul numero e sulla funzione delle persone occupate nell’azienda nei tre anni precedenti il bando
+Dichiarazione sul numero e sulla funzione delle persone occupate nell’azienda
+nei tre anni precedenti il bando
 
 4.
 
-Dichiarazione riguardante le capacità in personale e i mezzi tecnici in vista
-del mandato da aggiudicare
+Dichiarazione riguardante le capacità in personale e i mezzi tecnici in vista del
+mandato da aggiudicare
 
 5.
 
@@ -2037,7 +2092,8 @@ Dichiarazione sulla cifra d’affari globale dell’azienda riferita ai tre anni
 
 13.
 
-Dichiarazioni bancarie che garantiscono l’erogazione dei crediti in caso di assegnazione della commessa
+Dichiarazioni bancarie che garantiscono l’erogazione dei crediti in caso di
+assegnazione della commessa
 
 14.
 
@@ -2049,7 +2105,8 @@ Per le persone giuridiche, ultimo rapporto dell’organo di revisione
 
 16.
 
-Estratto del casellario giudiziale dei quadri dirigenziali e delle persone che saranno responsabili dell’esecuzione della commessa
+Estratto del casellario giudiziale dei quadri dirigenziali e delle persone che
+saranno responsabili dell’esecuzione della commessa
 
 17.
 
@@ -2060,7 +2117,6 @@ Prova dell’avvenuto pagamento dei contributi sociali e delle imposte
 O sugli acquisti pubblici
 
 172.056.11
-
 Allegato 4
 (art. 16 cpv. 1 e 5)
 
@@ -2101,7 +2157,8 @@ necessaria per l’esecuzione della commessa
 a.
 b.
 
-Luogo e termine per la presentazione della domanda a seguito di un invito per l’inoltro dell’offerta, della domanda di qualificazione ai fini
+Luogo e termine per la presentazione della domanda a seguito di un
+invito per l’inoltro dell’offerta, della domanda di qualificazione ai fini
 dell’iscrizione in un elenco o dell’inoltro di offerte
 Lingua o lingue delle domande o offerte
 
@@ -2134,7 +2191,7 @@ Forme ammesse dal committente: compra-vendita, leasing, locazione o nolovendita,
 13.
 
 Indicazione in cui si precisa se il bando è conforme o meno all’Accordo
-GATT59
+GATT61
 
 14.
 
@@ -2145,7 +2202,7 @@ bando
 
 Eventuale intenzione di condurre trattative
 
-59
+61
 
 RS 0.632.231.422
 
@@ -2198,10 +2255,10 @@ Valuta e condizioni di pagamento
 9.
 
 Eventuali condizioni d’ammissione di offerte di altri Paesi che non sono parte
-all’Accordo GATT60, ma che osservano le disposizioni dell’articolo XII
+all’Accordo GATT62, ma che osservano le disposizioni dell’articolo XII
 dell’Accordo
 
-60
+62
 
 RS 0.632.231.422
 
@@ -2210,7 +2267,6 @@ RS 0.632.231.422
 O sugli acquisti pubblici
 
 172.056.11
-
 Allegato 6
 (art. 43 cpv. 1)
 
@@ -2266,7 +2322,8 @@ Indicazione in cui si precisa se la decisione della giuria vincola il committent
 
 10. Importo globale dei premi
 11. Indicazione in cui si precisa se i partecipanti hanno diritto a un’indennità fissa
-12. Genere e entità delle altre commesse o degli altri mandati di studio che dovranno essere aggiudicati conformemente al programma di concorso
+12. Genere e entità delle altre commesse o degli altri mandati di studio che
+dovranno essere aggiudicati conformemente al programma di concorso
 13. Indirizzo presso cui richiedere il programma di concorso
 
 33
