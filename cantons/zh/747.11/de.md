@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "747.11"
 title: "Verordnung über die Schifffahrt auf zürcherischen Gewässern"
 lang: "de"
-version: "2006-05-01"
-source: "https://zh.odat.ch/cc/747.11-053.html"
+version: "2006-05-15"
+source: "https://zh.odat.ch/cc/747.11-054.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21752"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,14 +26,14 @@ beschliesst:
 
 Diese Verordnung regelt die Schifffahrt auf den zürcherischen Gewässern, soweit nicht internationale Vereinbarungen und darauf beruhende Vorschriften (Rhein), Bundesrecht und interkantonale Vorschriften (Zürichsee) unmittelbar Anwendung finden.
 
-###### § 2 Direktion für Soziales und Sicherheit
+###### § 2 Sicherheitheitsdirektion
 
 <sup>1</sup> Soweit nichts anderes bestimmt ist, obliegt der Vollzug des Schifffahrtsrechtes der Sicherheitsdirektion[^4].
 
 <sup>2</sup> Ihr obliegt insbesondere:
 
 - a. der Entzug von Ausweisen für Schiffsführer und Besatzung sowie die Verwarnung in leichten Fällen,
-- b. [^5] die Bewilligung von Versuchsfahrten und von nautischen Veranstaltungen, wobei sie die Ufergemeinde, die Volkswirtschaftsdirektion und die öffentlichen Schifffahrtsunternehmen, deren Kurslinien im Bereich der Veranstaltung liegen, anhört.
+- b. [^5] die Bewilligung von Versuchsfahrten und von nautischen Veranstaltungen, wobei sie die Ufergemeinde, die Baudirektion[^6] und die öffentlichen Schifffahrtsunternehmen, deren Kurslinien im Bereich der Veranstaltung liegen, anhört.
 
 ###### § 3 Kantonale Schifffahrtskontrolle
 
@@ -50,7 +50,7 @@ Der kantonalen Schifffahrtskontrolle obliegt insbesondere:
 
 ###### § 4 Ufergemeinden
 
-<sup>1</sup> Den Ufergemeinden obliegt es, nach Massgabe von Art. 6 des Bundesgesetzes über die Binnenschifffahrt[^6] festgefahrene, gesunkene oder betriebsuntaugliche Schiffe und andere Gegenstände, welche die Schifffahrt behindern oder gefährden, zu entfernen. Sie können dazu die kantonale Seepolizei anfordern.
+<sup>1</sup> Den Ufergemeinden obliegt es, nach Massgabe von Art. 6 des Bundesgesetzes über die Binnenschifffahrt[^7] festgefahrene, gesunkene oder betriebsuntaugliche Schiffe und andere Gegenstände, welche die Schifffahrt behindern oder gefährden, zu entfernen. Sie können dazu die kantonale Seepolizei anfordern.
 
 <sup>2</sup> Im Übrigen obliegt ihnen der Vollzug der Schifffahrtsvorschriften in polizeilicher Hinsicht, soweit diese Aufgaben nicht vom Kanton wahrgenommen werden.
 
@@ -58,7 +58,7 @@ Der kantonalen Schifffahrtskontrolle obliegt insbesondere:
 
 <sup>1</sup> Der Stadt Zürich obliegt zudem:
 
-- a. [^7]
+- a. [^8]
 - b. [^5] die Bewilligung von nautischen Veranstaltungen auf ihrem Gebiet, wobei sie die öffentlichen Schifffahrtsunternehmen, deren Kurslinien im Bereich der Veranstaltung liegen, anhört.
 
 <sup>2</sup> Sie bezieht für ihre Amtshandlungen Gebühren nach dieser Verordnung.
@@ -119,7 +119,7 @@ Die Sicherheitsdirektion[^4] bestimmt die Stellen und Signale, die nachts durch 
 
 ###### § 14 Anwendbares Recht und Zuständigkeit
 
-<sup>1</sup> Für Sturmwarnung und Seerettung auf dem Greifensee und dem Pfäffikersee finden die interkantonalen Vorschriften für den Zürichsee[^8] sinngemäss Anwendung.
+<sup>1</sup> Für Sturmwarnung und Seerettung auf dem Greifensee und dem Pfäffikersee finden die interkantonalen Vorschriften für den Zürichsee[^9] sinngemäss Anwendung.
 
 <sup>2</sup> Die kantonale Seepolizei organisiert den öffentlichen Sturmwarndienst für den Zürichsee, den Greifensee und den Pfäffikersee.
 
@@ -149,9 +149,9 @@ Jede Ufergemeinde bezeichnet eine Kontrollstelle, welche mindestens einmal jähr
 
 ###### § 20 f. Übrige Gemeinden
 
-Für die Gemeinden an den übrigen Gewässern, die nicht zur Führung eines Seerettungsdienstes verpflichtet sind, bleibt § 74 des Gemeindegesetzes[^9] vorbehalten.
+Für die Gemeinden an den übrigen Gewässern, die nicht zur Führung eines Seerettungsdienstes verpflichtet sind, bleibt § 74 des Gemeindegesetzes[^10] vorbehalten.
 
-§§ 21–25.[^10]
+§§ 21–25.[^11]
 
 # V. Seegfrörni
 
@@ -187,7 +187,7 @@ Das Fahren mit Wasserski oder ähnlichen Geräten ist verboten.
 
 <sup>1</sup> Zur Schonung der Ufervegetation, der Fisch- und Vogelbrut sowie der Ufer muss mit Schiffen auf den fliessenden Gewässern nach Möglichkeit in der Mitte zwischen den Ufern gefahren werden. Ist das Fahren in Ufernähe unumgänglich, ist schädigender Wellenschlag zu vermeiden.
 
-<sup>2</sup> Das Fahren mit Schiffen mit Maschinenantrieb sowie deren Stationieren bedürfen auf den fliessenden Gewässern mit Ausnahme der Limmat oberhalb der Münsterbrücke in Zürich einer Bewilligung der Volkswirtschaftsdirektion.[^5]
+<sup>2</sup> Das Fahren mit Schiffen mit Maschinenantrieb sowie deren Stationieren bedürfen auf den fliessenden Gewässern mit Ausnahme der Limmat oberhalb der Münsterbrücke in Zürich einer Bewilligung der Baudirektion[^6].[^5]
 
 ###### § 31 b. Auf stehenden Gewässern
 
@@ -195,7 +195,7 @@ Das Fahren mit Schiffen und Schwimmkörpern jeder Art sowie deren Stationieren b
 
 ###### § 32 Vorbehalt für Schutzgebiete
 
-Für die Gewässer in den Schutzgebieten[^11] bleiben die Sondervorschriften des Kantons und der Gemeinden vorbehalten.
+Für die Gewässer in den Schutzgebieten[^12] bleiben die Sondervorschriften des Kantons und der Gemeinden vorbehalten.
 
 ## 2. Besondere Beschränkungen für den Greifensee, den Pfäffikersee und den Türlersee
 
@@ -234,7 +234,7 @@ Wenn besondere Verhältnisse, namentlich öffentliche Interessen, es rechtfertig
 
 *Gebührentarif*
 
-| § 39.<sup>[^12]</sup> <sup>1</sup>Es werden folgende Gebühren erhoben: |  |
+| § 39.<sup>[^13]</sup> <sup>1</sup>Es werden folgende Gebühren erhoben: |  |
 |---|---|
 | a. Führer- und Schiffsausweise |  |
 | Ausfertigung | Fr. 40 bis Fr. 70 |
@@ -255,11 +255,11 @@ Wenn besondere Verhältnisse, namentlich öffentliche Interessen, es rechtfertig
 
 <sup>2</sup> Wer einem Aufgebot zur Schiffsführer- oder Schiffsprüfung auf den festgesetzten Termin nicht Folge leisten kann und dies der aufbietenden Amtsstelle nicht eine Woche zuvor mitteilt, hat die volle Gebühr zu entrichten.
 
-###### § 40[^12] Besondere Untersuchungen
+###### § 40[^13] Besondere Untersuchungen
 
 Für die Prüfung von Schiffen in der Werft oder an Land wird neben der ordentlichen Gebühr ein Zuschlag von Fr. 30 bis Fr. 80 je angebrochene halbe Stunde zusätzlichen Zeitaufwandes, einschliesslich Reisezeit sowie allfälliger Kosten, erhoben.
 
-###### § 41[^12] Andere Amtshandlungen
+###### § 41[^13] Andere Amtshandlungen
 
 Für weitere Amtshandlungen auf Grund der eidgenössischen, interkantonalen und kantonalen Schifffahrtsvorschriften können Gebühren bis Fr. 1500 erhoben werden.
 
@@ -273,7 +273,7 @@ Für weitere Amtshandlungen auf Grund der eidgenössischen, interkantonalen und 
 
 ###### § 43 Schleppangelfischerei
 
-Auf Schiffe, auf denen die Schleppangelfischerei ausgeübt wird, ist Art. 53 Abs. 1 lit. a der eidgenössischen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^13] nicht anwendbar.
+Auf Schiffe, auf denen die Schleppangelfischerei ausgeübt wird, ist Art. 53 Abs. 1 lit. a der eidgenössischen Verordnung über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978[^14] nicht anwendbar.
 
 ###### § 44[^5] Ausländische Schiffe
 
@@ -284,7 +284,7 @@ Die Bewilligung zur Inbetriebnahme von Schiffen mit ausländischem Standort auf 
 Zur Untersuchung und Beurteilung von Übertretungen der eidgenössischen, interkantonalen und kantonalen Vorschriften über die Schifffahrt auf zürcherischen Gewässern sind zuständig:
 
 - a. für das Gebiet der Stadt Zürich das Polizeirichteramt im Rahmen seiner Strafbefugnis,
-- b. in allen übrigen Fällen die Statthalterämter unter Vorbehalt von § 335 der Strafprozessordnung[^14].
+- b. in allen übrigen Fällen die Statthalterämter unter Vorbehalt von § 335 der Strafprozessordnung[^15].
 
 # IX. Schlussbestimmungen
 
@@ -295,7 +295,7 @@ Die nachstehenden Verordnungen werden aufgehoben:
 - a. die Vollziehungsverordnung zur Interkantonalen Vereinbarung über die Schifffahrt auf dem Zürichsee und dem Walensee vom 22. Dezember 1966;
 - b. die Verordnung über die Schifffahrt auf dem Greifensee, dem Pfäffikersee, den Kleinseen und den fliessenden Gewässern vom 7. Dezember 1967.
 
-###### § 47[^15] Änderung bisherigen Rechts
+###### § 47[^16] Änderung bisherigen Rechts
 
 Die Verordnung über die Schifffahrt auf dem Rhein vom 10. Juni 1971 wird wie folgt geändert: . . .
 
@@ -310,13 +310,14 @@ Die Verordnung über die Schifffahrt auf dem Rhein vom 10. Juni 1971 wird wie fo
 [^3]: LS 700.1.
 [^4]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
 [^5]: Fassung gemäss RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
-[^6]: SR 747.201.
-[^7]: Aufgehoben durch RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
-[^8]: LS 747.2.
-[^9]: LS 131.1.
-[^10]: Aufgehoben durch RRB vom 5. März 1997 (OS 54, 87). In Kraft seit 1. April 1997.
-[^11]: In Schutzgebieten, die auf kantonalen Verordnungen beruhen, befinden sich zurzeit folgende Gewässer: Der Greifensee, der Türlersee, der Hüttnersee, der Pfäffikersee, die Katzenseen, das Neeracherried, die Altläufe der Limmat im Naturschutzreservat Dietikon, der Lützelsee, der Seeweidsee und das Uetzikerried, die Weiher im Eigental, die Altläufe der Glatt. Weitere Kleinseen und Weiher sind durch Gemeindebeschlüsse unter Schutz gestellt.
-[^12]: Fassung gemäss RRB vom 18. Dezember 2002 (OS 57, 399). In Kraft seit 1. April 2003.
-[^13]: SR 747.201.1.
-[^14]: LS 321.
-[^15]: Gegenstandslos durch Aufhebung der Rheinschifffahrtsverordnung auf 18. September 1991 (OS 51, 804).
+[^6]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^7]: SR 747.201.
+[^8]: Aufgehoben durch RRB vom 21. März 2001 (OS 56, 515). In Kraft seit 1. April 2001.
+[^9]: LS 747.2.
+[^10]: LS 131.1.
+[^11]: Aufgehoben durch RRB vom 5. März 1997 (OS 54, 87). In Kraft seit 1. April 1997.
+[^12]: In Schutzgebieten, die auf kantonalen Verordnungen beruhen, befinden sich zurzeit folgende Gewässer: Der Greifensee, der Türlersee, der Hüttnersee, der Pfäffikersee, die Katzenseen, das Neeracherried, die Altläufe der Limmat im Naturschutzreservat Dietikon, der Lützelsee, der Seeweidsee und das Uetzikerried, die Weiher im Eigental, die Altläufe der Glatt. Weitere Kleinseen und Weiher sind durch Gemeindebeschlüsse unter Schutz gestellt.
+[^13]: Fassung gemäss RRB vom 18. Dezember 2002 (OS 57, 399). In Kraft seit 1. April 2003.
+[^14]: SR 747.201.1.
+[^15]: LS 321.
+[^16]: Gegenstandslos durch Aufhebung der Rheinschifffahrtsverordnung auf 18. September 1991 (OS 51, 804).
