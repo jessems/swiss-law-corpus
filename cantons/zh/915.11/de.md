@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "915.11"
 title: "Landwirtschaftliche Bildungsverordnung"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/120379/de"
+version: "2006-05-15"
+source: "https://www.lexfind.ch/tolv/120380/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21787"
 format: "pdf"
 ---
@@ -28,21 +28,23 @@ Landwirtschaft zu stellen und die wirtschaftlichen, sozialen und ökologischen I
 Zusammentungsdiensten und Amtsstellen ist anzustreben.
 arbeit
 
-§ 4. Die Volkswirtschaftsdirektion kann zum Zweck der Verbes- Versuche
-serung der Ausbildung und Beratung zeitlich befristete Schulversuche
-anordnen und zeitlich befristete oder regional begrenzte neue Beratungskonzepte in Kraft setzen.
+4
+
+§ 4. Die Baudirektion kann zum Zweck der Verbesserung der Versuche
+Ausbildung und Beratung zeitlich befristete Schulversuche anordnen
+und zeitlich befristete oder regional begrenzte neue Beratungskonzepte in Kraft setzen.
 
 II. Zuständigkeiten und Organisation
-§ 5. Der Vollzug dieser Verordnung obliegt dem Amt für Land- Vollzug
+§ 5. 1 Der Vollzug dieser Verordnung obliegt dem Amt für Land- Vollzug
 schaft und Natur (Amt), soweit durch Gesetz und Verordnung nichts
 anderes bestimmt ist.
-Der Volkswirtschaftsdirektion bleiben vorbehalten:
-a) die Festlegung der Ausbildungsprogramme im Rahmen der Bundesgesetzgebung,
-b) die Übertragung von Vollzugsaufgaben an Berufsverbände oder
+2 Der Baudirektion4 bleiben vorbehalten:
+a. die Festlegung der Ausbildungsprogramme im Rahmen der Bundesgesetzgebung,
+b. die Übertragung von Vollzugsaufgaben an Berufsverbände oder
 andere Organisationen mit landwirtschaftlicher Zielsetzung.
-§ 6. Der Regierungsrat wählt auf seine Amtsdauer eine aus höchs- Bildungstens 19 Mitgliedern bestehende landwirtschaftliche Bildungskommis- kommission
-sion und bestimmt den Vorsitz.
-1.1.00 - 27
+§ 6. 1 Der Regierungsrat wählt auf seine Amtsdauer eine aus Bildungshöchstens 19 Mitgliedern bestehende landwirtschaftliche Bildungs- kommission
+kommission und bestimmt den Vorsitz.
+1. 10. 06 - 54
 
 1
 
@@ -50,13 +52,13 @@ sion und bestimmt den Vorsitz.
 
 Landwirtschaftliche Bildungsverordnung (LBV)
 
-Die Kommission ist Beratungs- und Aufsichtsorgan. Sie wird beim
-Entscheid über grundlegende Berufsbildungs- und Beratungsfragen
-einbezogen. Aufsichtsschwerpunkte sind die Lehr- und Anlehrverhältnisse und der Schulbetrieb. Im Einzelnen richten sich ihre Aufgaben,
-Befugnisse und Mitwirkungsrechte nach einem von der Volkswirtschaftsdirektion zu erlassenden Reglement.
-Der Kommission oder einem Kommissionsausschuss fallen die
+2 Die Kommission ist Beratungs- und Aufsichtsorgan. Sie wird
+beim Entscheid über grundlegende Berufsbildungs- und Beratungsfragen einbezogen. Aufsichtsschwerpunkte sind die Lehr- und Anlehrverhältnisse und der Schulbetrieb. Im Einzelnen richten sich ihre Aufgaben, Befugnisse und Mitwirkungsrechte nach einem von der
+Baudirektion4 zu erlassenden Reglement.
+3 Der Kommission oder einem Kommissionsausschuss fallen die
 Aufgaben gemäss Art. 119 Abs. 3 des eidgenössischen Landwirtschaftsgesetzes2 zu.
-Mit Zustimmung des Amts kann die Kommission für ihre Aufsichtstätigkeit Sachverständige einsetzen.
+4 Mit Zustimmung des Amts kann die Kommission für ihre Aufsichtstätigkeit Sachverständige einsetzen.
+
 Lehrerkonferenz
 
 § 7. Der Lehrerkonferenz gehören die für den betreffenden
@@ -82,7 +84,7 @@ IV. Berufliche Grundausbildung
 beruflichen Unterricht
 Lehrverträge
 
-§ 10. Lehrverträge sind auf einem von der Volkswirtschaftsdirektion genehmigten Formular abzuschliessen.
+§ 10. Lehrverträge sind auf einem von der Baudirektion4 genehmigten Formular abzuschliessen.
 
 Lehrmeisterkurse
 
@@ -97,18 +99,18 @@ Landwirtschaftliche Bildungsverordnung (LBV)
 
 915.11
 
-§ 12. Die Ausbildungsprogramme strukturieren die Lehrgänge Ausbildungsund legen die zur Erreichung der Ausbildungsziele nötigen Stunden- programme;
+§ 12. 1 Die Ausbildungsprogramme strukturieren die Lehrgänge Ausbildungsund legen die zur Erreichung der Ausbildungsziele nötigen Stunden- programme;
 Schul- und
 zahlen für die einzelnen Fächer fest.
 Hausordnung
-Die Schul- und Hausordnung regelt insbesondere das Disziplinarund Absenzenwesen.
+2 Die Schul- und Hausordnung regelt insbesondere das Disziplinarund Absenzenwesen.
 § 13. Das Amt legt den Schuljahresbeginn und die Ferientermine Schuljahr;
 Schulort
 fest und bestimmt den Schulort.
-§ 14. Das Amt entscheidet über die Zulassung zu den Lehr- Aufnahme;
+§ 14. 1 Das Amt entscheidet über die Zulassung zu den Lehr- Aufnahme;
 gängen. Personen, die die einzelnen Voraussetzungen nicht erfüllen, Probezeit
 können als Hospitantin oder Hospitant zugelassen werden.
-Die definitive Zulassung zu einem Lehrgang kann vom Bestehen
+2 Die definitive Zulassung zu einem Lehrgang kann vom Bestehen
 einer Probezeit abhängig gemacht werden.
 § 15. Die Lehrerkonferenz bewertet die Leistungen der Schüle- Zeugnisse;
 rinnen und Schüler in Semester- oder Jahreszeugnissen. Sie entschei- Promotion
@@ -126,13 +128,13 @@ wirtschaftsschule ergänzt.
 gänge angeboten werden.
 
 3. Berufslehre in den landwirtschaftlichen Spezialberufen
-§ 20. In den landwirtschaftlichen Spezialberufen kann die Volks- Delegation;
-wirtschaftsdirektion Organisation und Durchführung der Berufslehre Verhältnis zur
-und der Lehrabschlussprüfungen den entsprechenden Vereinen und allgemeinen
+§ 20. In den landwirtschaftlichen Spezialberufen kann die Bau- Delegation;
+direktion4 Organisation und Durchführung der Berufslehre und der Verhältnis zur
+Lehrabschlussprüfungen den entsprechenden Vereinen und Berufs- allgemeinen
 Berufsrichtung
-Berufsverbänden übertragen.
+verbänden übertragen.
 
-1.1.00 - 27
+1. 10. 06 - 54
 
 3
 
@@ -152,9 +154,9 @@ ergänzt.
 Verhältnis
 zur Berufslehre
 
-§ 22. Lehrgänge für Anlehrlinge haben individualisierte, vorwiegend praktische Ausbildungsziele.
-Der Anlehrunterricht wird in Kleinklassen angeboten.
-Unterrichtsbesuch, Schulbericht, Abschlusskontrolle und Mitwirkung von Prüfungsorganen werden in einem Reglement geregelt. Fehlen besondere Vorschriften, sind die Bestimmungen über die Berufslehre sinngemäss anzuwenden.
+§ 22. 1 Lehrgänge für Anlehrlinge haben individualisierte, vorwiegend praktische Ausbildungsziele.
+2 Der Anlehrunterricht wird in Kleinklassen angeboten.
+3 Unterrichtsbesuch, Schulbericht, Abschlusskontrolle und Mitwirkung von Prüfungsorganen werden in einem Reglement geregelt. Fehlen besondere Vorschriften, sind die Bestimmungen über die Berufslehre sinngemäss anzuwenden.
 
 6. Berufsmittelschule
 Schultyp
@@ -186,18 +188,20 @@ Landwirtschaftliche Bildungsverordnung (LBV)
 915.11
 
 VI. Beratung
-§ 26. Die landwirtschaftliche und bäuerlich-hauswirtschaftliche Allgemeines
+§ 26. 1 Die landwirtschaftliche und bäuerlich-hauswirtschaftliche Allgemeines
 Beratung steht allen in der Landwirtschaft tätigen Personen offen. Sie
 kann auch von Amtsstellen, landwirtschaftlichen Selbsthilfeorganisationen und weiteren Dritten in Anspruch genommen werden.
-Mit Zustimmung der Volkswirtschaftsdirektion können Organisation und Durchführung der Beratung privaten Institutionen, Unternehmen oder Einzelpersonen übertragen werden. Die Abteilung sorgt
-für die Qualitäts- und Effizienzkontrolle.
+2 Mit Zustimmung der Baudirektion4 können Organisation und
+Durchführung der Beratung privaten Institutionen, Unternehmen
+oder Einzelpersonen übertragen werden. Die Abteilung sorgt für die
+Qualitäts- und Effizienzkontrolle.
 § 27. Die Beratung wird je nach Zielpublikum und Beratungs- Beratungsinhalt in verschiedenen Formen angeboten: Einzelberatung, Gruppen- formen
 beratung, Weiterbildungskurse, Kurzauskünfte, Gutachten, Projekte,
 Plattformaufgaben, Fachpublikationen, Versuche und Vollzugsaufgaben auf Grund gesetzlicher oder behördlicher Aufträge.
 
 VII. Schlussbestimmung
-§ 28. Diese Verordnung tritt am 1. Januar 2000 in Kraft. Auf die- Inkrafttreten;
-sen Zeitpunkt wird die Kantonale Verordnung über die landwirt- Aufhebung bisherigen Rechts
+§ 28. Diese Verordnung tritt am 1. Januar 2000 in Kraft. Auf Inkrafttreten;
+diesen Zeitpunkt wird die Kantonale Verordnung über die landwirt- Aufhebung bisherigen Rechts
 schaftliche Berufsbildung vom 28. November 1979 aufgehoben.
 
 1
@@ -205,8 +209,10 @@ schaftliche Berufsbildung vom 28. November 1979 aufgehoben.
 OS 55, 583.
 SR 910.1.
 3 SR 915.1.
+4 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
+seit 15. Mai 2006.
 2
 
-1.1.00 - 27
+1. 10. 06 - 54
 
 5
