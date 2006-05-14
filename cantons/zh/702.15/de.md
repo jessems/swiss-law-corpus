@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.15"
 title: "Verordnung zum Schutz der wildwachsenden Pilze"
 lang: "de"
-version: "1998-08-01"
-source: "https://zh.odat.ch/cc/702.15-022.html"
+version: "2006-05-15"
+source: "https://zh.odat.ch/cc/702.15-054.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22811"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,25 +26,25 @@ Pilze im Sinne dieser Verordnung sind die Schlauchpilze (Ascomycetes) und die St
 
 ###### § 2 Grundsatz
 
-Es dürfen nur dem Sammler bekannte Pilze gesammelt werden.
+<sup>1</sup> Es dürfen nur dem Sammler bekannte Pilze gesammelt werden.
 
-Das mutwillige Zerstören von Pilzen ist verboten.
+<sup>2</sup> Das mutwillige Zerstören von Pilzen ist verboten.
 
 ###### § 3[^3] Pilzschutzgebiete
 
-Die Volkswirtschaftsdirektion kann besondere Pilzschutzgebiete bezeichnen.
+Die Baudirektion[^4] kann besondere Pilzschutzgebiete bezeichnen.
 
 ###### § 4[^3] Artenschutz
 
-Die Volkswirtschaftsdirektion kann einzelne, besonders gefährdete Pilzarten unter vollständigen Schutz stellen.
+Die Baudirektion[^4] kann einzelne, besonders gefährdete Pilzarten unter vollständigen Schutz stellen.
 
 ###### § 5 Sammelbeschränkung
 
-Eine Person darf im Tag nicht mehr als ein Kilo Pilze sammeln.
+<sup>1</sup> Eine Person darf im Tag nicht mehr als ein Kilo Pilze sammeln.
 
-In der Zeit vom ersten bis zum zehnten Tag jeden Monats dürfen keine Pilze gesammelt werden.
+<sup>2</sup> In der Zeit vom ersten bis zum zehnten Tag jeden Monats dürfen keine Pilze gesammelt werden.
 
-Die Volkswirtschaftsdirektion kann unter sichernden Bedingungen Ausnahmen gestatten.[^3]
+<sup>3</sup> Die Baudirektion[^4] kann unter sichernden Bedingungen Ausnahmen gestatten.[^3]
 
 ###### § 6 Strafbestimmung
 
@@ -57,3 +57,4 @@ Diese Verordnung tritt am 1. Juni 1983 in Kraft.
 [^1]: OS 48, 723.
 [^2]: SR 451.
 [^3]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 636). In Kraft seit 1. August 1998.
+[^4]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
