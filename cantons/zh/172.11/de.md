@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Beschluss des Regierungsrates über die Geschäftsverteilung unter den Direktionen"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/123502/de"
+version: "2006-05-15"
+source: "https://www.lexfind.ch/tolv/123506/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -71,7 +71,7 @@ b. Aufsicht über die Bezirksgefängnisse und über die Straf- und Arbeitserzieh
 c. Anordnung des Vollzugs von Strafen und Massnahmen, bedingte
 Entlassung, Schutzaufsicht,
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 1
 
@@ -179,7 +179,7 @@ dere:
 2. Staatsrechnung und Voranschlag,
 3. Aufnahme von Fremdmitteln,
 4. staatliche Beteiligungen an Unternehmungen, soweit nicht andere Direktionen zuständig sind,
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 3
 
@@ -212,12 +212,13 @@ Volkswirtschaftsdirektion
 insbesondere:
 1.14 Industrie, Gewerbe und Handel (ausgenommen Handelsregister), insbesondere Arbeitnehmerschutz, Arbeitszeit, Ruhetage,
 Ferien, Einigungswesen, Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen,
-2. Gewerbliches, kaufmännisches und landwirtschaftliches Bildungswesen,
+2.26 Gewerbliches und kaufmännisches Bildungswesen,
 3. Börsen- und Kreditwesen, Darleiher, Darlehens- und Kreditvermittler, Erteilung der Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (§ 44 Ziffer 13 EG zum ZGB3),
 4. Arbeitsnachweis und Arbeitsmarkt, Arbeitslosenversicherung
 und Arbeitslosenfürsorge,
 5. Krisenbekämpfung und Arbeitsbeschaffung, Anpassung der öffentlichen Bautätigkeit an die Wirtschaftslage,
-6.14 öffentlicher Verkehr und Koordination Gesamtverkehr,
+6.24 Gesamtverkehr sowie die Verkehrssysteme öffentlicher Verkehr
+und Strassenverkehr,
 
 4
 
@@ -225,21 +226,19 @@ RRB über die Geschäftsverteilung unter den Direktionen
 
 172.11
 
-7.14 Landwirtschaft, insbesondere landwirtschaftliche Schulen und
-Haushaltungsschulen, bäuerlicher Grundbesitz, Flurwesen, Tierzucht, Milchwirtschaft (soweit nicht die Gesundheitsdirektion
-zuständig ist), Obst- und Weinbau, Staatskeller,
+7.25
 8.18
 9.18
-10. Forstwesen und Staatsforstverwaltung,
-11. Meliorationswesen,
+10.25
+11.25
 12.15
 13. Kriegswirtschaft, soweit nicht andere Direktionen zuständig sind,
 14.15
 15. Förderung des Wohnungsbaus,
 16.14 Luftverkehr, Flughafen (einschliesslich Tiefbau),
-17.13 Naturschutz,
-18.13 Fischerei, Jagd und Vogelschutz,
-19.13 Bodenschutz,
+17.25
+18.25
+19.25
 20.20 Gefahrgutbeauftragtenwesen.
 § 8.14 In den Geschäftskreis der Gesundheitsdirektion fallen ins- Gesundheitsdirektion
 besondere:
@@ -262,7 +261,7 @@ und Kliniken der Veterinärmedizinischen Fakultät), Viehhandel, Tierseuchen, Ti
 von Hochschulprofessuren, die mit Kliniken verbunden sind.
 § 9.18
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 5
 
@@ -291,11 +290,8 @@ l. Aufsicht über die Schulgemeinden nach Massgabe der Gesetzgebung
 3. Aufsicht über die kommunalen und privaten Erziehungsanstalten,
 4.9 Förderung von Wissenschaft und Bildung,
 5.8
-Baudirektion
-
 § 11.14 In den Geschäftskreis der Baudirektion fallen insbesondere:
-1. Bau und Unterhalt von Strassen und Brücken, Strassenpolizei
-(soweit nicht die Direktion der Polizei zuständig ist),
+1.24 Bau, Betrieb und Unterhalt von Strassen,
 2. Wasserbau, Gewässernutzung, Gewässerschutz (soweit nicht die
 Direktion des Gesundheitswesens zuständig ist),
 3. Oberaufsicht über den öffentlichen Grund,
@@ -307,17 +303,28 @@ letzteres nicht andere Direktionen zuständig sind,
 7. Erstellung und Unterhalt technischer Anlagen,
 8.14 Raumplanung, Ortsbild- und Landschaftsschutz, Denkmalpflege,
 Archäologie,
+9.14 Energie und allgemeine Lufthygiene, soweit nicht für besondere
+Bereiche andere Direktionen zuständig sind,
+
+Baudirektion
+
 6
 
 RRB über die Geschäftsverteilung unter den Direktionen
 
 172.11
 
-9.14 Energie und allgemeine Lufthygiene, soweit nicht für besondere
-Bereiche andere Direktionen zuständig sind,
 10. Aufsicht über das Hauspersonal der staatlichen Verwaltungsgebäude,
 11.13 Vermessungswesen, Änderung der Kantonsgrenzen,
-12.13 Geographisches Informationssystem (GIS).
+12.13 Geographisches Informationssystem (GIS),
+13.26 Landwirtschaft, inbesondere landwirtschaftliche Schulen und
+Haushaltungsschulen sowie das landwirtschaftliche Bildungswesen, bäuerlicher Grundbesitz, Flurwesen, Tierzucht, Milchwirtschaft (soweit nicht die Gesundheitsdirektion zuständig ist),
+Obst- und Weinbau,
+14.23 Forstwesen und Staatsforstverwaltung,
+15.23 Meliorationswesen,
+16.23 Naturschutz,
+17.23 Fischerei, Jagd und Vogelschutz,
+18.23 Bodenschutz.
 § 12. In den Geschäftskreis der Staatskanzlei fallen insbesondere: Staatskanzlei
 1. Sekretariat des Regierungsrates,
 2. Herausgabe des Amtsblattes und der Gesetzessammlung,
@@ -338,35 +345,38 @@ LS 172.1.
 5 SR 220.
 6 SR 311.0.
 7 SR 312.5.
-8 Aufgehoben durch RRB vom 14. Juni 1995 (OS 53, 203). In Kraft seit 1. Juli
+2
+
+1. 10. 06 - 54
+
+7
+
+172.11
+8
+
+RRB über die Geschäftsverteilung unter den Direktionen
+
+Aufgehoben durch RRB vom 14. Juni 1995 (OS 53, 203). In Kraft seit 1. Juli
 1995.
 9 Fassung gemäss RRB vom 14. Juni 1995 (OS 53, 203). In Kraft seit 1. Juli 1995.
 10 Aufgehoben durch RRB vom 18. Dezember 1996 (OS 54, 15). In Kraft seit
 1. Januar 1997.
 11 Eingefügt durch RRB vom 18. Dezember 1996 (OS 54, 15). In Kraft seit
 1. Januar 1997.
-2
-
-1. 7. 06 - 53
-
-7
-
-172.11
-12
-
-RRB über die Geschäftsverteilung unter den Direktionen
-
-Aufgehoben durch RRB vom 27. August 1997 (OS 54, 190).
-Eingefügt durch RRB vom 8. Juli 1998 (OS 54, 625). In Kraft seit 1. August
+12 Aufgehoben durch RRB vom 27. August 1997 (OS 54, 190). In Kraft seit
+1. Januar 1998.
+13 Eingefügt durch RRB vom 8. Juli 1998 (OS 54, 625). In Kraft seit 1. August
 1998.
 14 Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 625). In Kraft seit 1. August
 1998.
-15 Aufgehoben durch RRB vom 8. Juli 1998 (OS 54, 625).
+15 Aufgehoben durch RRB vom 8. Juli 1998 (OS 54, 625). In Kraft seit 1. August
+1998.
 16 Eingefügt durch RRB vom 9. Dezember 1998 (OS 54, 915). In Kraft seit
 1. Januar 1999.
 17 Fassung gemäss RRB vom 9. Dezember 1998 (OS 54, 915). In Kraft seit
 1. Januar 1999.
-18 Aufgehoben durch RRB vom 9. Dezember 1998 (OS 54, 915).
+18 Aufgehoben durch RRB vom 9. Dezember 1998 (OS 54, 915). In Kraft seit
+1. Januar 1999.
 19 Eingefügt durch RRB vom 22. Dezember 1999 (OS 56, 1). In Kraft seit
 1. Januar 2000.
 20 Eingefügt durch RRB vom 18. September 2002 (OS 57, 281). In Kraft seit
@@ -375,6 +385,13 @@ Eingefügt durch RRB vom 8. Juli 1998 (OS 54, 625). In Kraft seit 1. August
 1. Januar 2005.
 22 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
-13
+23 Eingefügt durch RRB vom 10. Mai 2006 (OS 61, 140). In Kraft seit 15. Mai
+2006.
+24 Fassung gemäss RRB vom 10. Mai 2006 (OS 61, 140). In Kraft seit 15. Mai
+2006.
+25 Aufgehoben durch RRB vom 10. Mai 2006 (OS 61, 140). In Kraft seit 15. Mai
+2006.
+26 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 316; ABl 2006, 1062). In Kraft
+seit 15. Mai 2006.
 
 8
