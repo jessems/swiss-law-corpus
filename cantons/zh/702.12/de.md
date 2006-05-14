@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.12"
 title: "Verordnung über den Pflanzenschutz"
 lang: "de"
-version: "1998-08-01"
-source: "https://zh.odat.ch/cc/702.12-022.html"
+version: "2006-05-15"
+source: "https://zh.odat.ch/cc/702.12-054.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22748"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -99,9 +99,9 @@ Das Ausgraben, Pflücken und Abschneiden von mehr als fünf Exemplaren anderer w
 
 ###### § 6
 
-Das Inverkehrbringen von geschützten Pflanzen oder Pflanzenteilen ist untersagt.
+<sup>1</sup> Das Inverkehrbringen von geschützten Pflanzen oder Pflanzenteilen ist untersagt.
 
-Wer Pflanzen oder Pflanzenteile geschützter Arten in Verkehr bringt, hat deren Herkunft auf Verlangen der Aufsichtsorgane nachzuweisen.
+<sup>2</sup> Wer Pflanzen oder Pflanzenteile geschützter Arten in Verkehr bringt, hat deren Herkunft auf Verlangen der Aufsichtsorgane nachzuweisen.
 
 ###### § 7
 
@@ -121,16 +121,15 @@ Der Vollzug dieser Verordnung obliegt dem Polizei- und Forstpersonal.
 
 ###### § 11[^3]
 
-Die Volkswirtschaftsdirektion kann in begründeten Einzelfällen Ausnahmen von dieser Verordnung gewähren.
+Die Baudirektion[^4] kann in begründeten Einzelfällen Ausnahmen von dieser Verordnung gewähren.
 
 ###### § 12
 
-Die Verordnung tritt nach ihrer Veröffentlichung im kantonalen Amtsblatt in Kraft.
+<sup>1</sup> Die Verordnung tritt nach ihrer Veröffentlichung im kantonalen Amtsblatt in Kraft.
 
-Die Verordnung betreffend den Pflanzenschutz vom 29. Januar 1921 wird auf den gleichen Zeitpunkt aufgehoben.
-
-<sup>230</sup>
+<sup>2</sup> Die Verordnung betreffend den Pflanzenschutz vom 29. Januar 1921 wird auf den gleichen Zeitpunkt aufgehoben.
 
 [^1]: OS 41, 940 und GS V, 182.
-[^2]: .
+[^2]: LS 230.
 [^3]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 634). In Kraft seit 1. August 1998.
+[^4]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
