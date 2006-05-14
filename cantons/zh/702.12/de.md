@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.12"
 title: "Verordnung über den Pflanzenschutz"
 lang: "de"
-version: "1998-08-01"
-source: "https://www.lexfind.ch/tolv/127344/de"
+version: "2006-05-15"
+source: "https://www.lexfind.ch/tolv/127346/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22748"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ gestützt auf § 182 Abs. 1 und 2 des Einführungsgesetzes zum Schweizerischen Z
 verordnet:
 § 1. Die Verordnung findet Anwendung auf alle wildwachsenden
 Pflanzen im Gebiet des Kantons Zürich oder Teile wildwachsender
-Pflanzen, die aus dem Kanton stammen oder in diesen eingeführt worden sind.
+Pflanzen, die aus dem Kanton stammen oder in diesen eingeführt
+worden sind.
 § 2. Nicht unter die Verordnung fallen Pflanzen oder Pflanzenteile, die nachweislich aus nichtgeschützten Beständen anderer Kantone oder des Auslandes oder aus Kulturen stammen, sowie das
 Gewinnen von Zweigen geschützter Bäume und Sträucher, die rechtmässig gefällt oder geschnitten wurden.
 § 3. Jede Beeinträchtigung oder Verminderung des Bestandes,
@@ -41,7 +42,7 @@ Saxifraga
 Daphne
 Chimaphila umbellata
 Rhododendron
-1.10.98 - 22
+1. 10. 06 - 54
 
 Rohrkolben, «Kanonenputzer»
 Türkenbund
@@ -153,8 +154,8 @@ Verordnung über den Pflanzenschutz
 fünf Exemplaren anderer wildwachsender Pflanzen ist gestattet, wenn
 dadurch der Bestand der betreffenden Art am fraglichen Standort
 nicht gefährdet wird.
-§ 6. Das Inverkehrbringen von geschützten Pflanzen oder Pflanzenteilen ist untersagt.
-Wer Pflanzen oder Pflanzenteile geschützter Arten in Verkehr
+§ 6. 1 Das Inverkehrbringen von geschützten Pflanzen oder Pflanzenteilen ist untersagt.
+2 Wer Pflanzen oder Pflanzenteile geschützter Arten in Verkehr
 bringt, hat deren Herkunft auf Verlangen der Aufsichtsorgane nachzuweisen.
 § 7. Die fachgerechte land- und forstwirtschaftliche Bewirtschaftung des Bodens sowie die Unterhaltsarbeiten an Gewässern werden
 durch die Bestimmungen dieser Verordnung nicht berührt. Bei diesen
@@ -163,22 +164,25 @@ Arbeiten sind die geschützten Pflanzen nach Möglichkeit zu schonen.
 an Waldrändern, in Waldblössen und in Rietgebieten ist in der Zeit
 vom 1. Februar bis 30. November verboten.
 § 9. Übertretungen dieser Verordnung werden mit Busse bis
-Fr. 1000 bestraft. Handelte der Fehlbare mit Bereicherungsabsicht, beträgt die Busse nicht unter Fr. 50.
+Fr. 1000 bestraft. Handelte der Fehlbare mit Bereicherungsabsicht,
+beträgt die Busse nicht unter Fr. 50.
 § 10. Der Vollzug dieser Verordnung obliegt dem Polizei- und
 Forstpersonal.
-§ 11.3 Die Volkswirtschaftsdirektion kann in begründeten Einzelfällen Ausnahmen von dieser Verordnung gewähren.
-§ 12. Die Verordnung tritt nach ihrer Veröffentlichung im kantonalen Amtsblatt in Kraft.
-Die Verordnung betreffend den Pflanzenschutz vom 29. Januar
+§ 11.3 Die Baudirektion4 kann in begründeten Einzelfällen Ausnahmen von dieser Verordnung gewähren.
+§ 12. 1 Die Verordnung tritt nach ihrer Veröffentlichung im kantonalen Amtsblatt in Kraft.
+2 Die Verordnung betreffend den Pflanzenschutz vom 29. Januar
 1921 wird auf den gleichen Zeitpunkt aufgehoben.
 
 1
 
 OS 41, 940 und GS V, 182.
-230.
+LS 230.
 3 Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 634). In Kraft seit 1. August
 1998.
+4 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
+seit 15. Mai 2006.
 2
 
-1.10.98 - 22
+1. 10. 06 - 54
 
 3
