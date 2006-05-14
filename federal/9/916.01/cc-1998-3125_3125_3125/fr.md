@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060401-fr-pdf-a.pdf"
+version: "2006-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 11 avril 2006)
+du 7 décembre 1998 (Etat le 23 mai 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
@@ -409,10 +409,10 @@ ordonnances spécifiques par produit.
 
 correspondent aux critères de qualité des maisons ou des organisations chargées, par
 l’office, d’effectuer les contrôles.
-
 18
 19
 20
+
 21
 22
 
@@ -421,7 +421,9 @@ l’office, d’effectuer les contrôles.
 RS 632.110.411
 Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 5397).
-RS 611.01
+[RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
+annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
+RO 2006 1295 art. 76]. Voir actuellement l'O du 5 avril 2006 (RS 611.01).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2005
 (RO 2003 5397).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
@@ -747,7 +749,7 @@ sur les produits agricoles transformés (RO 2005 503), le ch. I de l’O du 10 j
 (RO 2005 2533), le ch. 2 de l’annexe à l’O du 23 nov. 2005 sur la modification du tarif
 des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes législatifs
 traitant du sucre candi (RO 2005 5447), le ch. II al. 1 de l’O du 23 nov. 2005
-(RO 2005 5539) et le ch. I de l'O de l'OFAG du 24 mars 2006 (RO 2006 1133).
+(RO 2005 5539) et le ch. I de l’O de l’OFAG du 24 mars 2006 (RO 2006 1133).
 
 916.01
 
@@ -5367,12 +5369,10 @@ le ch. I de l’O du 8 mars 2002 (RO 2002 1482), le ch. II des O du 26 juin 2002
 (RO 2003 5397), le ch. 5 de l’annexe à l’O du 22 déc. 2004 sur la modification du tarif
 des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en
 relation avec l’accord du 26 octobre 2004 entre la Suisse et la CE sur les produits
-agricoles transformés (RO 2005 503), le ch. I de l’O du 10 juin 2005 (RO 2005 2533), le
-ch. I de l’O de l’OFAG du 27 sept. 2005 (RO 2005 4697), le ch. II al. 1 de l’O du 23 nov.
-2005 (RO 2005 5539), le ch. I de l’O du DFE du 1er mars 2006 (RO 2006 803) et le ch. 5
-de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi sur le tarif des douanes
-et d’autres actes législatifs en relation avec la suppression de la dénaturation de blé
-panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
+agricoles transformés (RO 2005 503, 2006 1665), le ch. I de l’O du 10 juin 2005 (RO
+2005 2533), le ch. I de l’O de l’OFAG du 27 sept. 2005 (RO 2005 4697), le ch. II al. 1 de
+l’O du 23 nov. 2005 (RO 2005 5539), le ch. 5 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression de la dénaturation de blé panifiable (RO 2006 867) et le ch. I de l'O du
+DFE du 12 mai 2006 (RO 2006 1993).
 
 41
 
@@ -6239,6 +6239,8 @@ Pommes de terre, y compris plants de pommes de
 terre
 Augmentation temporaire du contingent tarifaire
 pour 200640
+Augmentation temporaire du contingent tarifaire
+pour 200641
 Produits à base de pommes de terre
 
 0701. 1010
@@ -6246,6 +6248,10 @@ Produits à base de pommes de terre
 0701. 9010
 
 18 250
+
+0701 9010
+
+8 800
 
 0710. 1010
 9021
@@ -6270,16 +6276,18 @@ Produits à base de pommes de terre
 
 14.1
 14.1.1
+14.1.2
 14.2
 
 5 000
 
 [1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
 gras
-
 40
+41
 
 valable à partir du 8 mars 2006
+valable à partir du 15 mai 2006
 
 49
 
@@ -6707,20 +6715,7 @@ Fruits pour la cidrerie et la distillation
 
 21
 
-Produits à base de fruits à pépins
-(en équivalents de fruits à pépins)
-
-29
-
-Pectine, non destinée à être amidifiée,
-hydrolysée, saponifiée, standardisée;
-contingent tarifaire autonome
-
 31
-
-Produits à base de fruits à pépins
-(en équivalents de fruits à pépins);
-contingent tarifaire autonome
 
 54
 
@@ -6733,6 +6728,9 @@ tarifaire
 2011
 
 172
+
+Produits à base de fruits à pépins
+(en équivalents de fruits à pépins)
 
 2009. 7111
 7121
@@ -6753,17 +6751,19 @@ tarifaire
 
 244
 
-ex 1302. 2019
-ex
-2029
-
-240
+Produits à base de fruits à pépins
+(en équivalents de fruits à pépins);
+contingent tarifaire autonome
 
 2009. 7111
 7121
 7910
 8028
 8031
+8041
+9011
+9031
+9041
 
 3100
 
@@ -6792,10 +6792,6 @@ tarifaire
 (tonnes)
 [1]
 
-8041
-9011
-9031
-9041
 9051
 9071
 9081
@@ -6974,7 +6970,7 @@ Caséine
 Importations agricoles
 
 916.01
-Annexe 541
+Annexe 542
 (art. 26)
 
 Exceptions au régime du permis général d’importation
@@ -7016,7 +7012,7 @@ Vins naturels, rouges et blancs
 
 20 kg
 
-41
+42
 
 20 kg
 20 kg
@@ -7049,7 +7045,7 @@ en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
 Agriculture
 
-Annexe 642
+Annexe 643
 (art. 26)
 
 Importations pour l’usage privé dans le trafic des voyageurs
@@ -7085,7 +7081,7 @@ cidre de pommes et cidre de poires
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-42
+43
 
 58
 
@@ -7125,7 +7121,7 @@ voyageurs, en vigueur depuis le 1er mars 2002 (RS 631.251.1).
 
 Importations agricoles
 
-Annexe 743
+Annexe 744
 (art. 29)
 
 Tarif des émoluments
@@ -7214,7 +7210,7 @@ document unique
 
 L’émolument est perçu sur chaque lot de marchandises dédouané
 
-43
+44
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 23 nov. 2005 (RO 2005 5539).
 Mise à jour selon le ch. 5 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la
@@ -7227,7 +7223,7 @@ dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 8
 
 Agriculture
 
-Annexe 844
+Annexe 845
 (art. 1, al. 1)
 
 Autres produits agricoles soumis au régime
@@ -7238,7 +7234,7 @@ Numéro du tarif
 0105. 1200
 0105. 9200
 
-44
+45
 
 60
 
