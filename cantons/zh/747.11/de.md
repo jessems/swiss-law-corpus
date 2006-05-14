@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "747.11"
 title: "Verordnung über die Schifffahrt auf zürcherischen Gewässern"
 lang: "de"
-version: "2006-05-01"
-source: "https://www.lexfind.ch/tolv/120138/de"
+version: "2006-05-15"
+source: "https://www.lexfind.ch/tolv/120139/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21752"
 format: "pdf"
 ---
@@ -25,15 +25,14 @@ I. Geltungsbereich und Zuständigkeit
 § 1. Diese Verordnung regelt die Schifffahrt auf den zürche- Geltungsbereich
 rischen Gewässern, soweit nicht internationale Vereinbarungen und
 darauf beruhende Vorschriften (Rhein), Bundesrecht und interkantonale Vorschriften (Zürichsee) unmittelbar Anwendung finden.
-§ 2. 1 Soweit nichts anderes bestimmt ist, obliegt der Vollzug des Direktion
-für Soziales
+§ 2. 1 Soweit nichts anderes bestimmt ist, obliegt der Vollzug des Sicherheitheitsdirektion15
 Schifffahrtsrechtes der Sicherheitsdirektion15.
-und Sicherheit
 2 Ihr obliegt insbesondere:
 a. der Entzug von Ausweisen für Schiffsführer und Besatzung sowie
 die Verwarnung in leichten Fällen,
-b.12 die Bewilligung von Versuchsfahrten und von nautischen Veranstaltungen, wobei sie die Ufergemeinde, die Volkswirtschaftsdirektion und die öffentlichen Schifffahrtsunternehmen, deren
-Kurslinien im Bereich der Veranstaltung liegen, anhört.
+b.12 die Bewilligung von Versuchsfahrten und von nautischen Veranstaltungen, wobei sie die Ufergemeinde, die Baudirektion16 und
+die öffentlichen Schifffahrtsunternehmen, deren Kurslinien im
+Bereich der Veranstaltung liegen, anhört.
 § 3. Der kantonalen Schifffahrtskontrolle obliegt insbesondere: Kantonale
 a. die Durchführung der Führerprüfungen sowie die Erteilung der Schifffahrtskontrolle
 Ausweise für Schiffsführer und Besatzungen,
@@ -45,7 +44,7 @@ e. die Bewilligung von Transporten mit Schiffen oder Verbänden,
 welche die Verkehrsvorschriften nicht einhalten können, sowie von
 schwimmenden Anlagen und von Schiffen oder Schwimmkörpern
 ohne Schiffsausweis,
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 1
 
@@ -150,7 +149,7 @@ Signale und Anzeigen sind Sache der Sicherheitsdirektion15, soweit Anzeigen
 dies nicht gemäss § 1 des Einführungsgesetzes zum Bundesgesetz über
 die Binnenschifffahrt5 den Ufergemeinden, den öffentlichen Schifffahrtsunternehmen oder anderen Interessierten obliegt.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 3
 
@@ -247,7 +246,7 @@ Geschwindigkeit gegenüber dem Ufer massgebend.
 Schiffe der Polizei, des Rettungsdienstes und der staatlichen Fischereiaufseher, soweit es die dienstlichen Bedürfnisse erfordern.
 § 29. Das Fahren mit Wasserski oder ähnlichen Geräten ist ver- Wasserskifahren
 boten.
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 5
 
@@ -263,7 +262,7 @@ nach Möglichkeit in der Mitte zwischen den Ufern gefahren werden.
 Ist das Fahren in Ufernähe unumgänglich, ist schädigender Wellenschlag zu vermeiden.
 2 Das Fahren mit Schiffen mit Maschinenantrieb sowie deren Stationieren bedürfen auf den fliessenden Gewässern mit Ausnahme der
 Limmat oberhalb der Münsterbrücke in Zürich einer Bewilligung der
-Volkswirtschaftsdirektion.12
+Baudirektion16.12
 
 b. Auf stehenden Gewässern
 
@@ -361,7 +360,7 @@ den festgesetzten Termin nicht Folge leisten kann und dies der aufbietenden Amts
 wird neben der ordentlichen Gebühr ein Zuschlag von Fr. 30 bis Fr. 80 Untersuchungen
 je angebrochene halbe Stunde zusätzlichen Zeitaufwandes, einschliesslich Reisezeit sowie allfälliger Kosten, erhoben.
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 7
 
@@ -458,8 +457,10 @@ Uetzikerried, die Weiher im Eigental, die Altläufe der Glatt. Weitere Kleinseen
 1. April 2003.
 15 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
 seit 1. Mai 2006.
+16 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
+seit 15. Mai 2006.
 2
 
-1. 7. 06 - 53
+1. 10. 06 - 54
 
 9
