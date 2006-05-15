@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protocole de Kyoto du 11 décembre 1997 à la Convention-cadre des Nations Unies sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2005-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050826-fr-pdf-a.pdf"
+version: "2006-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20060516/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20060516-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 9 juillet 2003
 Entré en vigueur pour la Suisse le 16 février 2005
 
-(Etat le 25 octobre 2005)
+(Etat le 2 août 2006)
 
 Les Parties au présent Protocole,
 Etant Parties à la Convention-cadre des Nations Unies sur les changements climatiques (ci-après dénommée la «Convention»),
@@ -160,13 +160,10 @@ l’évolution du climat, des conseils fournis par l’Organe subsidiaire de con
 des Parties. Cette décision vaut pour la deuxième période d’engagement et pour les
 périodes suivantes. Une Partie peut l’appliquer à ces activités anthropiques supplémentaires lors de la première période d’engagement pour autant que ces activités
 aient eu lieu depuis 1990.
-5. Les Parties visées à l’annexe I qui sont en transition vers une économie de marché et dont l’année ou la période de référence a été fixée conformément à la décision 9/CP.2, adoptée par la Conférence des Parties à sa deuxième session, remplissent leurs engagements au titre du présent article en se fondant sur l’année ou la
-période de référence. Toute autre Partie visée à l’annexe I qui est en transition vers
-une économie de marché et qui n’a pas encore établi sa communication initiale en
-application de l’art. 12 de la Convention peut aussi notifier à la Conférence des Parties agissant comme réunion des Parties au présent Protocole son intention de retenir
-une année ou une période de référence historique autre que 1990 pour remplir ses
-engagements au titre du présent article. La Conférence des Parties agissant comme
-réunion des Parties au présent Protocole se prononce sur l’acceptation de cette notification.
+5. Les Parties visées à l’annexe I qui sont en transition vers une économie de marché et dont l’année ou la période de référence a été fixée conformément à la décision 9/CP.2, adoptée par la Conférence des Parties à sa deuxième session, remplissent leurs engagements au titre du présent article en se fondant sur l’année ou la période de référence. Toute autre Partie visée à l’annexe I qui est en transition vers une
+économie de marché et qui n’a pas encore établi sa communication initiale en application de l’art. 12 de la Convention peut aussi notifier à la Conférence des Parties
+agissant comme réunion des Parties au présent Protocole son intention de retenir une
+année ou une période de référence historique autre que 1990 pour remplir ses engagements au titre du présent article. La Conférence des Parties agissant comme réunion des Parties au présent Protocole se prononce sur l’acceptation de cette notification.
 
 4
 
@@ -1136,13 +1133,7 @@ Ukraine*
 
 Pays en transition vers une économie de marché.
 
-25
-
-0.814.011
-
-Protection de l'équilibre écologique
-
-Champ d’application le 26 août 2005
+Champ d'application le 16 mai 20064
 Etats parties
 
 Ratification
@@ -1159,8 +1150,10 @@ Arménie
 Autriche
 Azerbaïdjan
 Bahamas
+Bahreïn
 Bangladesh
 Barbade
+Bélarus
 Belgique
 Belize
 Bénin
@@ -1172,8 +1165,136 @@ Bulgarie
 Burkina Faso
 Burundi
 Cambodge
+
+31 juillet
+1er avril
+16 février
+31 mai
+3 novembre
+31 janvier
+28 septembre
+25 avril
+31 mai
+28 septembre
+9 avril
+31 janvier
+22 octobre
+7 août
+26 août
+31 mai
+26 septembre
+25 février
+26 août
+30 novembre
+8 août
+23 août
+15 août
+31 mars
+18 octobre
+22 août
+
+4
+
+Entrée en vigueur
+
+2002 A
+2005 A
+2005 A
+2002
+1998
+2005 A
+2001
+2003 A
+2002
+2000 A
+1999 A
+2006 A
+2001 A
+2000 A
+2005 A
+2002
+2003 A
+2002 A
+2002 A
+1999
+2003 A
+2002
+2002
+2005 A
+2001 A
+2002 A
+
+16 février
+30 juin
+17 mai
+16 février
+16 février
+1er mai
+16 février
+16 février
+16 février
+16 février
+16 février
+1er mai
+16 février
+16 février
+24 novembre
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+29 juin
+16 février
+16 février
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2006
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
+25
+
+0.814.011
+
+Protection de l'équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
 Cameroun
 Canada
+Cap-Vert
 Chili
 Chinea
 Hong Kong
@@ -1190,33 +1311,36 @@ Danemarkb
 Djibouti
 Dominique
 Egypte
+El Salvador
+Emirats arabes unis
+Equateur
+Erythrée
+Espagne
+Estonie
+Ethiopie
+Fidji
+Finlande
+France*
+Gambie
+Géorgie
+Ghana
+Grèce
+Grenade
+Guatemala
+Guinée
+Guinée équatoriale
+Guinée-Bissau
+Guyana
+Haïti
+Honduras
+Hongrie
+Iles Cook
+Iles Marshall
+Iles Salomon
 
-31 juillet
-1er avril
-16 février
-31 mai
-3 novembre
-31 janvier
-28 septembre
-25 avril
-31 mai
-28 septembre
-9 avril
-22 octobre
-7 août
-31 mai
-26 septembre
-25 février
-26 août
-30 novembre
-8 août
-23 août
-15 août
-31 mars
-18 octobre
-22 août
 28 août
 17 décembre
+10 février
 26 août
 30 août
 8 avril
@@ -1224,31 +1348,8 @@ Egypte
 30 novembre
 
 2002 A
-2005 A
-2005 A
 2002
-1998
-2005 A
-2001
-2003 A
-2002
-2000 A
-1999 A
-2001 A
-2000 A
-2002
-2003 A
-2002 A
-2002 A
-1999
-2003 A
-2002
-2002
-2005 A
-2001 A
-2002 A
-2002 A
-2002
+2006 A
 2002
 2002
 2003
@@ -1256,31 +1357,8 @@ Egypte
 2001 A
 
 16 février
-30 juin
-17 mai
 16 février
-16 février
-1er mai
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-29 juin
-16 février
-16 février
-16 février
-16 février
+11 mai
 16 février
 16 février
 16 février
@@ -1289,30 +1367,7 @@ Egypte
 
 2005
 2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
+2006
 2005
 2005
 2005
@@ -1329,6 +1384,32 @@ Egypte
 12 mars
 25 janvier
 12 janvier
+30 novembre
+26 janvier
+13 janvier
+28 juillet
+31 mai
+14 octobre
+14 avril
+17 septembre
+31 mai
+31 mai
+1er juin
+16 juin
+30 mai
+31 mai
+6 août
+5 octobre
+7 septembre
+16 août
+18 novembre
+5 août
+6 juillet
+19 juillet
+21 août
+27 août
+11 août
+13 mars
 
 2002
 2005 A
@@ -1340,6 +1421,32 @@ Egypte
 2002 A
 2005 A
 2005
+1998
+2005 A
+2000
+2005 A
+2002
+2002
+2005 A
+1998
+2002
+2002
+2001 A
+1999 A
+2003 A
+2002
+2002 A
+1999
+2000 A
+2000 A
+2005 A
+2003 A
+2005 A
+2000
+2002 A
+2001
+2003
+2003
 
 16 février
 21 juin
@@ -1351,10 +1458,62 @@ Egypte
 16 février
 25 avril
 12 avril
+16 février
+26 avril
+16 février
+26 octobre
+16 février
+16 février
+13 juillet
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+4 octobre
+16 février
+16 février
+16 février
+16 février
+16 février
 
 2005
 2005
 2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2006
 2005
 2005
 2005
@@ -1376,31 +1535,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-El Salvador
-Emirats arabes unis
-Equateur
-Erythrée
-Espagne
-Estonie
-Ethiopie
-Fidji
-Finlande
-France*
-Gambie
-Géorgie
-Ghana
-Grèce
-Grenade
-Guatemala
-Guinée
-Guinée équatoriale
-Guyana
-Haïti
-Honduras
-Hongrie
-Iles Cook
-Iles Marshall
-Iles Salomon
 Inde
 Indonésie
 Iran
@@ -1421,32 +1555,32 @@ Lettonie
 Libéria
 Liechtenstein
 Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Malaisie
+Malawi
+Maldives
+Mali
+Malte
+Maroc
+Maurice
+Mauritanie
+Mexique
+Micronésie
+Moldova
+Monaco
+Mongolie
+Mozambique
+Myanmar
+Namibie
+Nauru*
+Népal
+Nicaragua
+Niger
+Nigéria
+Nioué
 
-30 novembre
-26 janvier
-13 janvier
-28 juillet
-31 mai
-14 octobre
-14 avril
-17 septembre
-31 mai
-31 mai
-1er juin
-16 juin
-30 mai
-31 mai
-6 août
-5 octobre
-7 septembre
-16 août
-5 août
-6 juillet
-19 juillet
-21 août
-27 août
-11 août
-13 mars
 26 août
 3 décembre
 22 août
@@ -1467,80 +1601,80 @@ Lituanie
 5 novembre
 3 décembre
 3 janvier
+31 mai
+18 novembre
+24 septembre
+4 septembre
+26 octobre
+30 décembre
+28 mars
+11 novembre
+25 janvier
+9 mai
+22 juillet
+7 septembre
+21 juin
+22 avril
+27 février
+15 décembre
+18 janvier
+13 août
+4 septembre
+16 août
+16 septembre
+18 novembre
+30 septembre
+10 décembre
+6 mai
 
 Entrée en vigueur
 
-1998
-2005 A
-2000
+2002 A
+2004
 2005 A
 2002
+2002 A
+2004
 2002
+1999 A
+2002
+2003 A
 2005 A
-1998
+2003 A
+2000 A
+2005 A
+2003 A
+2000 A
 2002
+2002 A
+2004
+2003
+2002
+2004 A
+2003 A
 2002
 2001 A
-1999 A
-2003 A
+1998
 2002
+2001
 2002 A
-1999
-2000 A
-2000 A
-2003 A
+2001 A
 2005 A
 2000
-2002 A
-2001
-2003
-2003
-2002 A
-2004
-2005 A
-2002
-2002 A
-2004
-2002
+1999
+2003 A
+2006
 1999 A
-2002
-2003 A
 2005 A
 2003 A
-2000 A
-2005 A
 2003 A
-2000 A
-2002
-2002 A
+2001 A
+2005 A
+1999
 2004
-2003
+2004 A
+1999
 
-16 février
-26 avril
-16 février
-26 octobre
-16 février
-16 février
-13 juillet
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-4 octobre
-16 février
-16 février
-16 février
-16 février
-16 février
 16 février
 3 mars
 20 novembre
@@ -1561,6 +1695,31 @@ Entrée en vigueur
 16 février
 3 mars
 16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+20 octobre
+16 février
+16 février
+16 février
+28 mai
+16 février
+18 avril
+16 février
+16 février
+16 février
+15 décembre
+16 février
+16 février
+10 mars
+16 février
 
 2005
 2005
@@ -1596,7 +1755,7 @@ Entrée en vigueur
 2005
 2005
 2005
-2005
+2006
 2005
 2005
 2005
@@ -1618,29 +1777,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Luxembourg
-Macédoine
-Madagascar
-Malaisie
-Malawi
-Maldives
-Mali
-Malte
-Maroc
-Maurice
-Mauritanie
-Mexique
-Micronésie
-Moldova
-Mongolie
-Mozambique
-Myanmar
-Namibie
-Nauru*
-Nicaragua
-Niger
-Nigéria
-Nioué
 Norvège
 Nouvelle-Zélandec
 Oman
@@ -1661,32 +1797,32 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
+Guernesey
+Ile de Man
 Russie*
 Rwanda
+Sainte-Lucie
+Saint-Vincent-et-les Grenadines
+Samoa
+Sénégal
+Seychelles
+Singapour
+Slovaquie
+Slovénie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Swaziland
+Syrie
+Tanzanie
+Thaïlande
+Togo
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Tuvalu
 
-31 mai
-18 novembre
-24 septembre
-4 septembre
-26 octobre
-30 décembre
-28 mars
-11 novembre
-25 janvier
-9 mai
-22 juillet
-7 septembre
-21 juin
-22 avril
-15 décembre
-18 janvier
-13 août
-4 septembre
-16 août
-18 novembre
-30 septembre
-10 décembre
-6 mai
 30 mai
 19 décembre
 19 janvier
@@ -1706,37 +1842,37 @@ Rwanda
 12 février
 15 novembre
 19 mars
-31 mai
+11 novembre
+4 avril
+4 avril
 18 novembre
 22 juillet
+20 août
+31 décembre
+27 novembre
+20 juillet
+22 juillet
+12 avril
+31 mai
+2 août
+2 novembre
+3 septembre
+31 mai
+9 juillet
+13 janvier
+27 janvier
+26 août
+28 août
+2 juillet
+28 janvier
+22 janvier
+11 janvier
+16 novembre
 
 28
 
 Entrée en vigueur
 
-2002
-2004 A
-2003 A
-2002
-2001 A
-1998
-2002
-2001
-2002 A
-2001 A
-2005 A
-2000
-1999
-2003 A
-1999 A
-2005 A
-2003 A
-2003 A
-2001 A
-1999
-2004
-2004 A
-1999
 2002
 2002
 2005 A
@@ -1756,33 +1892,33 @@ Entrée en vigueur
 2002 A
 2001
 2001
-2002
+1111
+2006
+2006
 2004
 2004 A
+2003
+2004
+2000
+2001 A
+2002
+2006 A
+2002
+2002
+2004 A
+2002 A
+2002
+2003
+2006 A
+2006 A
+2002 A
+2002
+2004 A
+1999
+2003 A
+1999
+1998
 
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-20 octobre
-16 février
-16 février
-16 février
-16 février
-18 avril
-16 février
-16 février
-16 février
-16 février
-16 février
-10 mars
-16 février
 16 février
 16 février
 19 avril
@@ -1802,6 +1938,29 @@ Entrée en vigueur
 16 février
 16 février
 16 février
+11 novembre
+4 avril
+4 avril
+16 février
+16 février
+16 février
+31 mars
+16 février
+16 février
+16 février
+11 juillet
+16 février
+16 février
+16 février
+16 février
+16 février
+16 février
+13 avril
+27 avril
+16 février
+16 février
+16 février
+16 février
 16 février
 16 février
 16 février
@@ -1825,6 +1984,9 @@ Entrée en vigueur
 2005
 2005
 2005
+1111
+2006
+2006
 2005
 2005
 2005
@@ -1832,18 +1994,15 @@ Entrée en vigueur
 2005
 2005
 2005
+2006
 2005
 2005
 2005
 2005
 2005
 2005
-2005
-2005
-2005
-2005
-2005
-2005
+2006
+2006
 2005
 2005
 2005
@@ -1861,24 +2020,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Sainte-Lucie
-Saint-Vincent-et-les Grenadines
-Samoa
-Sénégal
-Seychelles
-Slovaquie
-Slovénie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Tanzanie
-Thaïlande
-Togo
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Tuvalu
 Ukraine
 Uruguay
 Vanuatu
@@ -1886,24 +2027,6 @@ Venezuela
 Vietnam
 Yémen
 
-20 août
-31 décembre
-27 novembre
-20 juillet
-22 juillet
-31 mai
-2 août
-2 novembre
-3 septembre
-31 mai
-9 juillet
-26 août
-28 août
-2 juillet
-28 janvier
-22 janvier
-11 janvier
-16 novembre
 12 avril
 5 février
 17 juillet
@@ -1920,24 +2043,6 @@ d
 
 Entrée en vigueur
 
-2003
-2004
-2000
-2001 A
-2002
-2002
-2002
-2004 A
-2002 A
-2002
-2003
-2002 A
-2002
-2004 A
-1999
-2003 A
-1999
-1998
 2004
 2001
 2001 A
@@ -1945,24 +2050,6 @@ Entrée en vigueur
 2002
 2004 A
 
-16 février
-31 mars
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
-16 février
 16 février
 16 février
 16 février
@@ -1976,35 +2063,17 @@ Entrée en vigueur
 2005
 2005
 2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Le Protocole ne s’applique pas à Macao, Région administrative spéciale (RAS) de la
+Le Protocole ne s'applique pas à Macao, Région administrative spéciale (RAS) de la
 République populaire de Chine.
-Le Protocole ne s’applique pas aux Iles Féroé.
-Le Protocole ne s’applique pas aux Tokélaou.
-Le Protocole s’applique au Royaume en Europe.
+Le Protocole ne s'applique pas aux Iles Féroé.
+Le Protocole ne s'applique pas aux Tokélaou.
+Le Protocole s'applique au Royaume en Europe.
 
 29
 

@@ -4,8 +4,8 @@ sr: "0.814.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/802"
 title: "Protokoll von Kyoto vom 11. Dezember 1997 zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (mit Anhängen)"
 lang: "de"
-version: "2005-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20050826/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20050826-de-pdf-a.pdf"
+version: "2006-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/802/20060516/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-802-20060516-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Juli 2003
 Inkrafttreten für die Schweiz am 16. Februar 2005
 
-(Stand am 25. Oktober 2005)
+(Stand am 2. August 2006)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Rahmenübereinkommens der Vereinten Nationen über
@@ -195,9 +195,9 @@ Vertragsparteien des Protokolls dienende Konferenz der Vertragsparteien entschei
 in Anhang I aufgeführten Vertragsparteien, die sich im Übergang zur Marktwirtschaft befinden, von der als Tagung der Vertragsparteien dieses Protokolls dienenden Konferenz der Vertragsparteien bei der Erfüllung ihrer Verpflichtungen aus dem
 Protokoll mit Ausnahme derjenigen, die in diesem Artikel genannt sind, ein gewisses Mass an Flexibilität gewährt.
 7. In dem ersten Verpflichtungszeitraum für eine quantifizierte Emissionsbegrenzung und -reduktion von 2008 bis 2012 entspricht die jeder in Anhang I aufgeführten Vertragspartei zugeteilte Menge dem für sie in Anhang B niedergelegten
-Prozentanteil ihrer gesamten anthropogenen Emissionen der in Anhang A aufgeführten Treibhausgase in Kohlendioxidäquivalenten im Jahr 1990 oder dem nach
-Absatz 5 bestimmten Basisjahr oder Basiszeitraum, multipliziert mit fünf. Diejenigen in Anhang I aufgeführten Vertragsparteien, für die Landnutzungsänderungen
-und Forstwirtschaft 1990 eine Nettoquelle von Treibhausgasemissionen darstellten,
+Prozentanteil ihrer gesamten anthropogenen Emissionen der in Anhang A aufgeführten Treibhausgase in Kohlendioxidäquivalenten im Jahr 1990 oder dem nach Absatz 5 bestimmten Basisjahr oder Basiszeitraum, multipliziert mit fünf. Diejenigen in
+Anhang I aufgeführten Vertragsparteien, für die Landnutzungsänderungen und
+Forstwirtschaft 1990 eine Nettoquelle von Treibhausgasemissionen darstellten,
 beziehen in ihr Emissionsbasisjahr 1990 oder ihren entsprechenden Emissionsbasiszeitraum die gesamten anthropogenen Emissionen aus Quellen in Kohlendioxidäquivalenten abzüglich des Abbaus solcher Emissionen durch Senken im Jahr 1990
 durch Landnutzungsänderungen ein, um die ihnen zugeteilte Menge zu berechnen.
 8. Jede in Anhang I aufgeführte Vertragspartei kann für die in Absatz 7 bezeichnete
@@ -233,13 +233,11 @@ und/oder die Auswirkungen von Gegenmassnahmen auf die in jenen Absätzen
 genannten Vertragsparteien so gering wie möglich zu halten. Zu den zu prüfenden
 Fragen gehören die Schaffung von Finanzierung, die Versicherung und die Weitergabe von Technologie.
 Art. 4
-1. Ist zwischen in Anhang I aufgeführten Vertragsparteien eine Vereinbarung
-getroffen worden, ihre Verpflichtungen nach Artikel 3 gemeinsam zu erfüllen, so
-wird angenommen, dass sie diese Verpflichtungen erfüllt haben, sofern die
-Gesamtmenge ihrer zusammengefassten anthropogenen Emissionen der in Anhang
-A aufgeführten Treibhausgase in Kohlendioxidäquivalenten die ihnen zugeteilten
-Mengen, berechnet auf der Grundlage ihrer in Anhang B niedergelegten quantifizierten Emissionsbegrenzungs- und -reduktionsverpflichtungen und in Übereinstimmung mit Artikel 3, nicht überschreitet. Das jeder der Parteien der Vereinbarung
-zugeteilte Emissionsniveau wird in der Vereinbarung festgelegt.
+1. Ist zwischen in Anhang I aufgeführten Vertragsparteien eine Vereinbarung getroffen worden, ihre Verpflichtungen nach Artikel 3 gemeinsam zu erfüllen, so wird
+angenommen, dass sie diese Verpflichtungen erfüllt haben, sofern die Gesamtmenge
+ihrer zusammengefassten anthropogenen Emissionen der in Anhang A aufgeführten
+Treibhausgase in Kohlendioxidäquivalenten die ihnen zugeteilten Mengen, berechnet auf der Grundlage ihrer in Anhang B niedergelegten quantifizierten Emissionsbegrenzungs- und -reduktionsverpflichtungen und in Übereinstimmung mit Artikel 3, nicht überschreitet. Das jeder der Parteien der Vereinbarung zugeteilte
+Emissionsniveau wird in der Vereinbarung festgelegt.
 2. Die Parteien einer solchen Vereinbarung notifizieren dem Sekretariat die Bedingungen der Vereinbarung am Tag der Hinterlegung ihrer Ratifikations-, Annahme-,
 Genehmigungs- oder Beitrittsurkunden zu diesem Protokoll. Das Sekretariat unterrichtet seinerseits die Vertragsparteien und Unterzeichner des Übereinkommens über
 die Bedingungen der Vereinbarung.
@@ -307,9 +305,8 @@ nach dieser Überarbeitung beschlossenen Verpflichtungszeitraum betreffen.
 Art. 6
 1. Zur Erfüllung ihrer Verpflichtungen nach Artikel 3 kann jede in Anhang I aufgeführte Vertragspartei Emissionsreduktionseinheiten, die sich aus Projekten zur
 Reduktion der anthropogenen Emissionen von Treibhausgasen aus Quellen oder zur
-Verstärkung des anthropogenen Abbaus solcher Gase durch Senken in jedem
-Bereich der Wirtschaft ergeben, jeder anderen in Anhang I aufgeführten Vertragspartei übertragen oder von jeder anderen in Anhang I aufgeführten Vertragspartei
-erwerben, sofern
+Verstärkung des anthropogenen Abbaus solcher Gase durch Senken in jedem Bereich der Wirtschaft ergeben, jeder anderen in Anhang I aufgeführten Vertragspartei
+übertragen oder von jeder anderen in Anhang I aufgeführten Vertragspartei erwerben, sofern
 a)
 
 ein derartiges Projekt von den beteiligten Vertragsparteien gebilligt worden
@@ -461,9 +458,7 @@ einer angemessenen Anpassung an die Klimaänderungen vorgesehen sind;
 i) diese Programme würden unter anderem den Energie-, den Verkehrsund den Industriebereich sowie die Landwirtschaft, die Forstwirtschaft
 und die Abfallwirtschaft betreffen. Ausserdem würden Anpassungstechnologien und Methoden zur Verbesserung der Raumplanung die
 Anpassung an Klimaänderungen verbessern;
-ii) die in Anhang I aufgeführten Vertragsparteien legen nach Artikel 7
-Informationen über im Rahmen dieses Protokolls eingeleitete Massnahmen einschliesslich nationaler Programme vor, und die anderen
-Vertragsparteien bemühen sich, in ihre nationalen Mitteilungen nach
+ii) die in Anhang I aufgeführten Vertragsparteien legen nach Artikel 7 Informationen über im Rahmen dieses Protokolls eingeleitete Massnahmen einschliesslich nationaler Programme vor, und die anderen Vertragsparteien bemühen sich, in ihre nationalen Mitteilungen nach
 Bedarf auch Informationen über Programme aufzunehmen, die Massnahmen enthalten, welche nach Ansicht der Vertragspartei zur Bekämpfung der Klimaänderungen und ihrer nachteiligen Auswirkungen beitragen, einschliesslich der Bekämpfung der Zunahme von Treibhausgasemissionen, der Verstärkung von Senken und des Abbaus durch
 Senken, des Aufbaus von Kapazitäten sowie Anpassungsmassnahmen;
 
@@ -605,8 +600,7 @@ Vertragsparteien stellt sicher, dass ein Teil der Erlöse aus zertifizierten Pro
 nachteiligen Auswirkungen der Klimaänderungen besonders anfälligen Vertragsparteien, die Entwicklungsländer sind, dabei zu unterstützen, die Anpassungskosten zu
 tragen.
 9. Die Teilnahme an dem Mechanismus für umweltverträgliche Entwicklung,
-einschliesslich der in Absatz 3 Buchstabe a genannten Massnahmen und des
-Erwerbs zertifizierter Emissionsreduktionen, steht privaten und/oder öffentlichen
+einschliesslich der in Absatz 3 Buchstabe a genannten Massnahmen und des Erwerbs zertifizierter Emissionsreduktionen, steht privaten und/oder öffentlichen
 Einrichtungen offen und unterliegt den vom Exekutivrat des Mechanismus für
 umweltverträgliche Entwicklung erteilten Massgaben.
 10. Zertifizierte Emissionsreduktionen, die in der Zeit zwischen dem Jahr 2000 und
@@ -644,10 +638,8 @@ b)
 
 sie prüft im Hinblick auf das Ziel des Übereinkommens, die bei seiner
 Durchführung gewonnenen Erfahrungen und die Weiterentwicklung der
-wissenschaftlichen und technologischen Kenntnisse in regelmässigen
-Abständen die Verpflichtungen der Vertragsparteien auf Grund dieses Protokolls unter gebührender Berücksichtigung aller nach Artikel 4 Absatz 2
-Buchstabe d und Artikel 7 Absatz 2 des Übereinkommens notwendigen Überprüfungen und prüft und beschliesst in dieser Hinsicht regelmässige
-Berichte über die Durchführung des Protokolls;
+wissenschaftlichen und technologischen Kenntnisse in regelmässigen Abständen die Verpflichtungen der Vertragsparteien auf Grund dieses Protokolls unter gebührender Berücksichtigung aller nach Artikel 4 Absatz 2
+Buchstabe d und Artikel 7 Absatz 2 des Übereinkommens notwendigen Überprüfungen und prüft und beschliesst in dieser Hinsicht regelmässige Berichte über die Durchführung des Protokolls;
 
 c)
 
@@ -673,8 +665,7 @@ Schutz des ökologischen Gleichgewichts
 
 f)
 
-sie gibt Empfehlungen zu allen für die Durchführung dieses Protokolls
-erforderlichen Angelegenheiten ab;
+sie gibt Empfehlungen zu allen für die Durchführung dieses Protokolls erforderlichen Angelegenheiten ab;
 
 g)
 
@@ -729,8 +720,7 @@ nahme von Beobachtern unterliegen der in Absatz 5 bezeichneten Geschäftsordnung
 Art. 14
 1. Das nach Artikel 8 des Übereinkommens eingesetzte Sekretariat dient als Sekretariat dieses Protokolls.
 2. Artikel 8 Absatz 2 des Übereinkommens über die Aufgaben des Sekretariats und
-Artikel 8 Absatz 3 des Übereinkommens über die für sein ordnungsgemässes Arbeiten zu treffenden Vorkehrungen finden sinngemäss auf dieses Protokoll Anwendung. Das Sekretariat erfüllt darüber hinaus die ihm auf Grund des Protokolls
-zugewiesenen Aufgaben.
+Artikel 8 Absatz 3 des Übereinkommens über die für sein ordnungsgemässes Arbeiten zu treffenden Vorkehrungen finden sinngemäss auf dieses Protokoll Anwendung. Das Sekretariat erfüllt darüber hinaus die ihm auf Grund des Protokolls zugewiesenen Aufgaben.
 Art. 15
 1. Das Nebenorgan für wissenschaftliche und technologische Beratung und das
 Nebenorgan für die Durchführung des Übereinkommens, die nach den Artikeln 9
@@ -808,8 +798,7 @@ Materialien wissenschaftlicher, technischer, verfahrensmässiger oder verwaltung
 und Änderungen von Anhängen des Protokolls vorschlagen.
 3. Anhänge dieses Protokolls und Änderungen von Anhängen des Protokolls werden auf einer ordentlichen Tagung der als Tagung der Vertragsparteien des Protokolls dienenden Konferenz der Vertragsparteien beschlossen. Der Wortlaut eines
 vorgeschlagenen Anhangs oder die Änderung eines Anhangs wird den Vertragsparteien mindestens sechs Monate vor der Sitzung, auf der der Anhang oder die Änderung eines Anhangs zur Beschlussfassung vorgeschlagen wird, vom Sekretariat
-übermittelt. Das Sekretariat übermittelt den Wortlaut eines vorgeschlagenen
-Anhangs oder die Änderung eines Anhangs auch den Vertragsparteien und Unterzeichnern des Übereinkommens und zur Kenntnisnahme dem Verwahrer.
+übermittelt. Das Sekretariat übermittelt den Wortlaut eines vorgeschlagenen Anhangs oder die Änderung eines Anhangs auch den Vertragsparteien und Unterzeichnern des Übereinkommens und zur Kenntnisnahme dem Verwahrer.
 4. Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens über einen vorgeschlagenen Anhang oder die Änderung eines Anhangs. Sind
 alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so
 wird als letztes Mittel der Anhang oder die Änderung eines Anhangs mit Dreiviertelmehrheit der auf der Sitzung anwesenden und abstimmenden Vertragsparteien
@@ -881,8 +870,7 @@ dieses Protokolls mitgeteilt wird.
 3. Für jeden Staat oder für jede Organisation der regionalen Wirtschaftsintegration,
 die nach Erfüllung der in Absatz 1 vorgesehenen Bedingungen für das Inkrafttreten
 dieses Protokoll ratifiziert, annimmt, genehmigt oder ihm beitritt, tritt das Protokoll
-am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der Ratifikations-,
-Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
+am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung der Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
 4. Für die Zwecke dieses Artikels zählt eine von einer Organisation der regionalen
 Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von
 den Mitgliedstaaten der Organisation hinterlegten Urkunden.
@@ -1149,7 +1137,7 @@ Länder, die sich im Übergang zur Marktwirtschaft befinden.
 
 Klimaänderungen - Prot. von Kyoto
 
-Geltungsbereich am 26. August 2005
+Geltungsbereich am 16. Mai 20065
 Vertragsstaaten
 
 Ratifikation
@@ -1167,8 +1155,10 @@ Armenien
 Aserbaidschan
 Äthiopien
 Bahamas
+Bahrain
 Bangladesch
 Barbados
+Belarus
 Belgien
 Belize
 Benin
@@ -1195,11 +1185,6 @@ Eritrea
 Estland
 Europäische Gemeinschaft
 (EG/EU/EWG)*
-Fidschi
-Finnland
-Frankreich*
-Gambia
-Georgien
 
 12. Januar
 2005
@@ -1218,14 +1203,17 @@ Georgien
 2005 B
 9. April
 1999 B
+31. Januar
+2006 B
 22. Oktober 2001 B
 7. August
 2000 B
+26. August
+2005 B
 31. Mai
 2002
 26. September 2003 B
-25. Februar
-2002 B
+25. Februar 2002 B
 26. August
 2002 B
 30. November 1999
@@ -1254,8 +1242,7 @@ Georgien
 2002
 25. Januar
 2005 B
-12. Februar
-2002 B
+12. Februar 2002 B
 12. März
 2002 B
 13. Januar
@@ -1275,8 +1262,10 @@ Georgien
 16. Februar
 31. Juli
 16. Februar
+1. Mai
 16. Februar
 16. Februar
+24. November
 16. Februar
 16. Februar
 16. Februar
@@ -1312,6 +1301,8 @@ Georgien
 2005
 2005
 2005
+2006
+2005
 2005
 2005
 2005
@@ -1340,30 +1331,18 @@ Georgien
 2005
 
 31. Mai
-2002
-17. September 1998
-31. Mai
-2002
-31. Mai
-2002
-1. Juni
-2001 B
-16. Juni
-1999 B
 
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
 16. Februar
 
 2005
-2005
-2005
-2005
-2005
-2005
+
+5
+
+2002
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 27
 
 0.814.011
@@ -1377,11 +1356,17 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Fidschi
+Finnland
+Frankreich*
+Gambia
+Georgien
 Ghana
 Grenada
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -1399,6 +1384,7 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
+Kap Verde
 Katar
 Kenia
 Kirgisistan
@@ -1415,14 +1401,16 @@ Lettland
 Liberia
 Liechtenstein
 Litauen
-Luxemburg
-Madagaskar
-Malawi
-Malaysia
-Malediven
-Mali
-Malta
 
+17. September 1998
+31. Mai
+2002
+31. Mai
+2002
+1. Juni
+2001 B
+16. Juni
+1999 B
 30. Mai
 2003 B
 6. August
@@ -1431,6 +1419,7 @@ Malta
 2002
 5. Oktober 1999
 7. September 2000 B
+18. November 2005 B
 5. August
 2003 B
 6. Juli
@@ -1462,6 +1451,8 @@ Malta
 28. August
 2002 B
 17. Dezember 2002
+10. Februar
+2006 B
 11. Januar
 2005 B
 25. Februar
@@ -1488,16 +1479,6 @@ Malta
 3. Dezember 2004
 3. Januar
 2003
-31. Mai
-2002
-24. September 2003 B
-26. Oktober
-2001 B
-4. September 2002
-30. Dezember 1998
-28. März
-2002
-11. November 2001
 
 16. Februar
 2005
@@ -1509,6 +1490,18 @@ Malta
 2005
 16. Februar
 2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2005
+16. Februar
+2006
 16. Februar
 2005
 4. Oktober
@@ -1542,6 +1535,8 @@ Malta
 2005
 16. Februar
 2005
+11. Mai
+2006
 11. April
 2005
 26. Mai
@@ -1574,20 +1569,6 @@ Malta
 2005
 16. Februar
 2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
-16. Februar
-2005
 
 28
 
@@ -1602,6 +1583,13 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Luxemburg
+Madagaskar
+Malawi
+Malaysia
+Malediven
+Mali
+Malta
 Marokko
 Marshallinseln
 Mauretanien
@@ -1610,11 +1598,13 @@ Mazedonien
 Mexiko
 Mikronesien
 Moldau
+Monaco
 Mongolei
 Mosambik
 Myanmar
 Namibia
 Nauru*
+Nepal
 Neuseelandc
 Nicaragua
 Niederlanded
@@ -1638,16 +1628,17 @@ Rumänien
 Russland*
 St. Lucia
 St. Vincent und die Grenadinen
-Salomoninseln
-Samoa
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Seychellen
-Slowakei
-Slowenien
 
+31. Mai
+2002
+24. September 2003 B
+26. Oktober
+2001 B
+4. September 2002
+30. Dezember 1998
+28. März
+2002
+11. November 2001
 25. Januar
 2002 B
 11. August
@@ -1662,6 +1653,8 @@ Slowenien
 1999
 22. April
 2003 B
+27. Februar
+2006
 15. Dezember 1999 B
 18. Januar
 2005 B
@@ -1670,6 +1663,7 @@ Slowenien
 4. September 2003 B
 16. August
 2001 B
+16. September 2005 B
 19. Dezember 2002
 18. November 1999
 31. Mai
@@ -1706,24 +1700,14 @@ Slowenien
 20. August
 2003
 31. Dezember 2004
-13. März
-2003
-27. November 2000
-31. Januar
-2005 B
-31. Mai
-2002
-9. Juli
-2003
-20. Juli
-2001 B
-22. Juli
-2002
-31. Mai
-2002
-2. August
-2002
 
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
 16. Februar
 16. Februar
 20. Oktober
@@ -1732,11 +1716,13 @@ Slowenien
 16. Februar
 16. Februar
 16. Februar
+28. Mai
 16. Februar
 18. April
 16. Februar
 16. Februar
 16. Februar
+15. Dezember
 16. Februar
 16. Februar
 16. Februar
@@ -1760,15 +1746,6 @@ Slowenien
 16. Februar
 16. Februar
 31. März
-16. Februar
-16. Februar
-1. Mai
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
-16. Februar
 
 2005
 2005
@@ -1785,7 +1762,7 @@ Slowenien
 2005
 2005
 2005
-2005
+2006
 2005
 2005
 2005
@@ -1828,10 +1805,22 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Salomoninseln
+Samoa
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Seychellen
+Singapur
+Slowakei
+Slowenien
 Spanien
 Sri Lanka
 Sudan
 Südafrika
+Swasiland
+Syrien
 Tansania
 Thailand
 Togo
@@ -1849,15 +1838,39 @@ Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigtes Königreich
+Guernsey
+Insel Man
 Vietnam
-Zypern
 
+13. März
+2003
+27. November 2000
+31. Januar
+2005 B
+31. Mai
+2002
+9. Juli
+2003
+20. Juli
+2001 B
+22. Juli
+2002
+12. April
+2006 B
+31. Mai
+2002
+2. August
+2002
 31. Mai
 2002
 3. September 2002 B
 2. November 2004 B
 31. Juli
 2002 B
+13. Januar
+2006 B
+27. Januar
+2006 B
 26. August
 2002 B
 28. August
@@ -1890,14 +1903,28 @@ Zypern
 2005 B
 31. Mai
 2002
+4. April
+2006
+4. April
+2006
 25. September 2002
-16. Juli
-1999 B
 
 16. Februar
 16. Februar
+1. Mai
 16. Februar
 16. Februar
+16. Februar
+16. Februar
+11. Juli
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+16. Februar
+13. April
+27. April
 16. Februar
 16. Februar
 16. Februar
@@ -1915,8 +1942,61 @@ Zypern
 19. Mai
 26. April
 16. Februar
+4. April
+4. April
 16. Februar
-16. Februar
+
+30
+
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2006
+2005
+2005
+2005
+2005
+2005
+2005
+2006
+2006
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2005
+2006
+2006
+2005
+
+0.814.011
+
+Klimaänderungen - Prot. von Kyoto
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Zypern
+
+16. Juli
 
 *
 
@@ -1925,7 +2005,13 @@ b
 c
 d
 
-30
+In-Kraft-Treten
+
+1999 B
+
+16. Februar
+
+2005
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
@@ -1938,26 +2024,10 @@ Das Protokoll gilt nicht für die Färöer.
 Das Protokoll gilt nicht für Tokelau.
 Das Protokoll findet Anwendung auf das Königreich in Europa.
 
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
-2005
+31
+
+0.814.011
+
+32
+
+Schutz des ökologischen Gleichgewichts
