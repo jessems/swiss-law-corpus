@@ -3,20 +3,21 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/187558/de"
+version: "2006-05-16"
+source: "https://www.lexfind.ch/tolv/187560/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 1
 
 424
 
 Standeskommissionsbeschluss
 zum Schulgesetz
-vom 16. August 2005
+vom 16. August 20051
+
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 38 und 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
 3 und 11 der Schulverordnung vom 21. Juni 2004 (SchV),
@@ -41,20 +42,18 @@ Art. 2
 1
 
 Für die Lehrkräfte gelten nach Kategorie und Stufen unterteilte Besoldungsskalen.
-Bei der Festlegung der Besoldungsskalen werden das Ausbildungsniveau, die Ausbildungsdauer, das Verhältnis von Unterrichtszeit und unterrichtsfreier Arbeitszeit
-sowie die Verhältnisse in den übrigen, namentlich in den benachbarten Kantonen,
-berücksichtigt.
+Bei der Festlegung der Besoldungsskalen werden das Ausbildungsniveau, die
+Ausbildungsdauer, das Verhältnis von Unterrichtszeit und unterrichtsfreier
+Arbeitszeit sowie die Verhältnisse in den übrigen, namentlich in den benachbarten
+Kantonen, berücksichtigt.
 2
 
 Für die Turn- und Sportlehrkräfte mit Fachdiplom ETH, Universität oder Fachhochschule gilt die Besoldung der Sekundarstufe l.
 3
 
 Fachlehrkräfte, welche die nötige Qualifikation zum Unterrichten der entsprechenden Stufe vorweisen, erhalten das Gehalt der Stufe, in welcher sie unterrichten. Das
-Schulamt stellt die Qualifikation in der Regel anhand der Ausbildungsabschlüsse
-bzw. der Diplome fest.
-4
 
-Die Hausaufgabenhilfen sowie die Lehrkräfte für den Deutschunterricht für Fremdsprachige werden nach den Ansätzen gemäss Tabelle entschädigt. Die Schulgemeinden können weitere Punkte mittels Arbeitsvertrag regeln. Die Ansätze für Förderlehrkräfte und die Legasthenietherapeutinnen werden im Arbeitsvertrag geregelt.
+1 Mit Revision vom 16. Mai 2006.
 
 Besoldung
 
@@ -62,6 +61,11 @@ Besoldung
 
 2
 
+Schulamt stellt die Qualifikation in der Regel anhand der Ausbildungsabschlüsse
+bzw. der Diplome fest.
+4
+
+Die Hausaufgabenhilfen sowie die Lehrkräfte für den Deutschunterricht für Fremdsprachige werden nach den Ansätzen gemäss Tabelle entschädigt. Die Schulgemeinden können weitere Punkte mittels Arbeitsvertrag regeln. Die Ansätze für Förderlehrkräfte und die Legasthenietherapeutinnen werden im Arbeitsvertrag geregelt.
 Art. 3
 Zuständigkeit
 
@@ -103,13 +107,13 @@ grossen Schülerzahlen
 
 Lehrkräfte, die vorübergehend Klassen mit Beständen über den Normen von Art. 12
 SchV führen, erhalten für diese Zeit eine Zulage in der Höhe von Fr. 1'920.--.
-Art. 7
 
 Anrechnung der
 Dienstjahre
 
 1
 
+Art. 7
 Für die Einstufung in die Gehaltsskalen zählen die Jahre der Lehrtätigkeit. Bei
 Dienstantritt im ersten Schulsemester wird das betreffende Schuljahr voll als Dienstjahr angerechnet. Bei Dienstantritt während des 2. Schulsemesters wird der Rest
 dieses Schuljahres nicht mehr als Dienstjahr angerechnet. Erst das nachfolgende
@@ -122,17 +126,18 @@ Die Stufenerhöhung wird gewährt ab einem Pensum von 50 %. Bei Pensen unter
 
 Bei Neuanstellungen werden in der Regel nur Tätigkeiten im Schulbereich voll als
 Dienstjahre angerechnet. Ausnahmsweise kann der Schulrat mit Einverständnis des
-Schulamtes Tätigkeiten im erzieherischen Bereich oder in Bereichen, die in besonderem Masse für die Schule dienlich sein können (z.B. Kindererziehung), zu 25 %
-an den Dienstjahren anrechnen.
-4
+Schulamtes Tätigkeiten im erzieherischen Bereich oder in Bereichen, die in beson-
 
-Sind die Leistungen einer Lehrkraft ungenügend, kann der Schulrat nach Rücksprache mit dem Schulamt bzw. auf dessen Antrag eine Stufenerhöhung verweigern.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 3
 
 424
 
+derem Masse für die Schule dienlich sein können (z.B. Kindererziehung), zu 25 %
+an den Dienstjahren anrechnen.
+4
+
+Sind die Leistungen einer Lehrkraft ungenügend, kann der Schulrat nach Rücksprache mit dem Schulamt bzw. auf dessen Antrag eine Stufenerhöhung verweigern.
 Art. 8
 1
 
@@ -144,6 +149,7 @@ Treueprämie
 2
 
 Nach 15, 25, 35 Dienstjahren beträgt die Treueprämie die Hälfte des 14. Monatslohnes.
+
 3
 
 Die Treueprämien werden an Lehrkräfte ausbezahlt, sofern sie seit mindestens
@@ -164,21 +170,7 @@ des halben Monatsgehaltes nach Abs. 1 dieses Artikels bewilligen.
 7
 
 Ein Urlaub muss ein halbes Jahr im voraus beim Schulrat anbegehrt werden.
-Art. 9
-
-1
-
-Wer Studenten in der Lehrerausbildung für ein Praktikum resp. Vikariat mit der Erlaubnis des Schulamtes betreut, hat Anspruch auf eine Überstundenentschädigung
-in der Höhe von Fr. 50.- pro effektiven Schultag. Zusätzlich besteht Anspruch auf
-den Ersatz der Spesen für den Besuch von Informations- und Besprechungstagen
-für Praktikumsleiter. Für die Spesen gelten die Ansätze wie für die Lehrerfortbildung.
-
-Entschädigung
-Praktikumsleitung
-
-2
-
-Die Entschädigungen werden vom Kanton übernommen.
+Art. 91
 Art. 10
 
 1
@@ -198,6 +190,15 @@ Art. 11
 
 Der Wochenlohn beträgt für alle Lehrkräfte nach Art. 10 dieses Beschlusses 1/46
 des genannten Jahresgehaltes.
+
+1 Aufgehoben durch StKB vom 16. Mai 2006.
+
+Lohn bei Teilpensen
+
+424
+
+4
+
 2
 
 Für Teilpensen wird der anteilsmässige Lohn gemäss Pflichtstundenzahl der entsprechenden Stufe ausgerichtet.
@@ -209,13 +210,6 @@ dieses Beschlusses ausbezahlt.
 
 Mit den erwähnten Ansätzen sind die gesetzlich vorgeschriebenen Ferienanteile
 abgegolten. In der Lohnabrechnung ist der Ferienanteil separat auszuweisen.
-
-Lohn bei Teilpensen
-
-424
-
-4
-
 5
 
 Dauert die Stellvertretung mehr als drei Monate werden Monatsgehälter nach den
@@ -275,23 +269,24 @@ Bei Dienstleistungen in den Formationen und im Zivilschutz besteht ein Anspruch 
 
 Bei den übrigen Dienstleistungen sowie dem Zivildienst wird der Lohnanteil in
 folgender Höhe ausbezahlt:
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+5
+
 Verheiratete Lehrkräfte
-90 %
 Ledige Lehrkräfte mit nachgewiesenen Unterstützungspflichten
-90 %
 Ledige Lehrkräfte
+
+424
+
+90 %
+90 %
 70 %
 
 2
 
 Bei freiwilligen Dienstleistungen besteht kein Anspruch auf die Ausrichtung des
 Lohnes.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-5
-
-424
-
 3
 
 Die Entschädigungen der Erwerbsersatzordnung fallen dem Arbeitgeber zu, soweit
@@ -299,8 +294,8 @@ sie die Lohnfortzahlungen während der Dienstzeit nicht übersteigen. Dies gilt 
 für die freie Zeit, Ruhetage, Ferien und bezahlten Urlaub.
 Art. 17
 Bezahlter Urlaub wird in folgenden Fällen gewährt:
-− Eigene Heirat
 2 Tage
+− Eigene Heirat
 − Teilnahme an der Hochzeit von Kindern, Geschwistern, Eltern
 und Patenkindern, sofern die Hochzeit auf einen Arbeitstag fällt
 1 Tag
@@ -342,9 +337,6 @@ Art. 19
 
 Die Schulgemeinden versichern die Lehrkräfte gegen die Folgen von Unfällen gemäss Bundesgesetz vom 20. März 1981 über die Unfallversicherung (UVG) und
 schliessen eine Krankentaggeldversicherung ab.
-
-Versicherungen/Prämienanteile
-
 2
 
 Die Lehrkräfte zahlen die Hälfte an die Prämien der Nichtbetriebsunfallversicherung
@@ -353,24 +345,31 @@ des AHV-pflichtigen Gehaltes.
 
 Sofern die Schulgemeinde für die Lehrkräfte eine Krankentaggeldversicherung mit
 Leistungen in der Höhe von 80 % abgeschlossen hat, zahlen die Lehrkräfte die Hälfte an die Prämien des AHV-pflichtigen Gehaltes.
-Art. 20
-Die berufliche Vorsorge richtet sich nach den Bestimmungen über die Kantonale
-Versicherungskasse. Überpensen können nicht versichert werden.
 
-Berufliche Vorsorge
+Versicherungen/Prämienanteile
 
 424
 
 6
 
+Art. 20
+Berufliche Vorsorge
+
+Die berufliche Vorsorge richtet sich nach den Bestimmungen über die Kantonale
+Versicherungskasse. Überpensen können nicht versichert werden.
 B. Arbeitszeit der Lehrkräfte
 Art. 21
+
 Gesamtarbeitszeit
 
 Die jährliche Gesamtarbeitszeit für Lehrkräfte aller Schulstufen umfasst die vergleichbare Arbeitszeit der öffentlichen Verwaltung, nämlich:
-a) 42 Stunden pro Woche
-b) vier Wochen Ferien
-c) fünf Wochen ab dem 50. Altersjahr. Die Abgeltung der 5. Ferienwoche ab dem
+a)
+b)
+c)
+
+42 Stunden pro Woche
+vier Wochen Ferien
+fünf Wochen ab dem 50. Altersjahr. Die Abgeltung der 5. Ferienwoche ab dem
 50. Altersjahr erfolgt mit Altersentlastung ab dem 57. Altersjahr in Form von
 zwei Wochenlektionen.
 Art. 22
@@ -378,8 +377,11 @@ Art. 22
 Definition
 
 Die Arbeitszeit gliedert sich in zwei Hauptelemente:
-a) die Unterrichtszeit,
-b) die unterrichtsfreie Arbeitszeit.
+a)
+b)
+
+die Unterrichtszeit,
+die unterrichtsfreie Arbeitszeit.
 Art. 23
 
 Unterrichtszeit
@@ -392,6 +394,15 @@ b)
 c)
 d)
 
+e)
+
+f)
+
+g)
+h)
+i)
+2
+
 Kindergarten
 20 Lektionen à 60 Minuten
 Handarbeits- und Hauswirtschaftslehrkräfte
@@ -401,49 +412,60 @@ Primarlehrkräfte
 31 Lektionen à 45 Minuten
 resp. 30 Lekt. + 1 Lektion
 für Klassenlehrer
-e) Reallehrkräfte
+Reallehrkräfte
 29 Lektionen à 45 Minuten
 resp. 28 Lekt. + 1 Lektion
 für Klassenlehrer
-f) Sekundarlehrkräfte
+Sekundarlehrkräfte
 29 Lektionen à 45 Minuten
 resp. 28 Lekt. + 1 Lektion
 für Klassenlehrer
-g) Kleinklassen
+Kleinklassen
 gemäss der entsprechenden Stufe
-h) Schulische Heilpädagogen
+Schulische Heilpädagogen
 29 Lektionen à 45 Minuten
-i) Lehrkräfte des Sports
+Lehrkräfte des Sports
 29 Lektionen à 45 Minuten
-2
 
 Die Überwachung der Einhaltung der Unterrichtszeit obliegt dem Schulrat. Er befindet über die Kompensation ausgefallener Lektionen.
-Art. 24
-Unterrichtsfreie
-Zeit
 
-1
-
-Die unterrichtsfreie Arbeitszeit enthält folgende Elemente:
-
-a) Unterrichtsplanung: Jahresplanung, Semester- und/oder Quartalsplanung sowie
-Lektionsplanung
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
 7
 
 424
 
-b) Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von
+Art. 24
+1
+
+Die unterrichtsfreie Arbeitszeit enthält folgende Elemente:
+
+a)
+b)
+
+c)
+
+d)
+e)
+f)
+g)
+h)
+
+Unterrichtsplanung: Jahresplanung, Semester- und/oder Quartalsplanung sowie
+Lektionsplanung
+Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von
 Materialien, Vorbereitung und Organisation von Projekten, Schulreisen, Sporttagen usw.
-c) Betreuung und Beratung von Schülern, Zusammenarbeit mit den Eltern, Schülergespräche, Einzelberatung, Elterngespräche
+Betreuung und Beratung von Schülern, Zusammenarbeit mit den Eltern, Schülergespräche, Einzelberatung, Elterngespräche
 Zusammenarbeit mit den Schulbehörden und den schulischen Diensten
-d) Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung
-e) Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.
-f) Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in Arbeitsgruppen
-g) Die für die jeweilige Stufe notwendige Präsenz in den Pausen, vor und nach der
+Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung
+Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.
+Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in Arbeitsgruppen
+Die für die jeweilige Stufe notwendige Präsenz in den Pausen, vor und nach der
 Unterrichtszeit
-h) Die durch das Schulamt organisierte, obligatorische Weiterbildung
+Die durch das Schulamt organisierte, obligatorische Weiterbildung
+
+Unterrichtsfreie
+Zeit
+
 2
 
 Die unterrichtsfreie Arbeitszeit kann dort, wo es sich um individuelle und klassenbezogene Aufgaben handelt, im Rahmen des Berufsethos in eigener Verantwortung
@@ -469,7 +491,8 @@ Betreuung von gemeinschaftlichen Arbeitsräumen
 
 2
 
-Der Schulrat erlässt für die Sonderaufgaben Pflichtenhefte. Er kann diese Aufgaben mit einer Zulage oder einer entsprechenden Pensenreduktion entschädigen.
+Der Schulrat erlässt für die Sonderaufgaben Pflichtenhefte. Er kann diese Aufgaben
+mit einer Zulage oder einer entsprechenden Pensenreduktion entschädigen.
 Art. 26
 1
 
@@ -486,8 +509,14 @@ Weiterbildungsveranstaltungen
 
 8
 
+Art. 26a1
+Praktikumsleitung
+
+Wer Studenten in der Lehrerausbildung für ein Praktikum betreut, bedarf hiezu der
+vorgängigen Erlaubnis des Schulamtes. Der Kanton übernimmt keine Entschädigungen.
 C. Pensionierung
 Art. 27
+
 Ordentlicher
 Übertritt
 
@@ -512,24 +541,32 @@ Art. 29
 
 1
 
-Lehrkräfte, die bis zum Inkrafttreten dieses Beschlusses eine Familienzulage erhalten haben, aber gemäss Art. 4 Abs. 2 dieses Beschlusses hiezu nicht mehr berec htigt sind, erhalten noch während zwei Jahren die bisherige Familienzulage (Fr.
+Lehrkräfte, die bis zum Inkrafttreten dieses Beschlusses eine Familienzulage erhalten haben, aber gemäss Art. 4 Abs. 2 dieses Beschlusses hiezu nicht mehr berechtigt sind, erhalten noch während zwei Jahren die bisherige Familienzulage (Fr.
 2'907.--). Ab 1. August 2007 bis 31. Juli 2009 erhalten sie die Hälfte (Fr. 1'453.50).
 2
 
 Für Lehrkräfte, die vor Inkrafttreten dieses Beschlusses ein Dienstaltersgeschenk
 erhalten haben, wird der Art. 8 dieses Beschlusses wie folgt angewendet:
-- Dienstaltersgeschenk vor 1 Jahr
 20 % der Treueprämie gemäss Art. 8
-- Dienstaltersgeschenk vor 2 Jahren
+- Dienstaltersgeschenk vor 1 Jahr
 40 % der Treueprämie gemäss Art. 8
-- Dienstaltersgeschenk vor 3 Jahren
+- Dienstaltersgeschenk vor 2 Jahren
 60 % der Treueprämie gemäss Art. 8
-- Dienstaltersgeschenk vor 4 Jahren
+- Dienstaltersgeschenk vor 3 Jahren
 80 % der Treueprämie gemäss Art. 8
+- Dienstaltersgeschenk vor 4 Jahren
 3
 
 Lehrkräfte, die vor Auszahlung der nächsten Treueprämie nach bisherigem Recht
 einen Anspruch auf ein Dienstaltersgeschenk gehabt hätten, erhalten
+
+1 Eingefügt durch StKB vom 16. Mai 2006
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+9
+
+424
+
 -
 
 20 % der Treueprämie, wenn der Anspruch auf das Dienstaltersgeschenk ein
@@ -542,12 +579,6 @@ Jahre vor der nächsten Treueprämie entstanden wäre;
 Jahre vor der nächsten Treueprämie entstanden wäre.
 Die anteilige Treueprämie wird in jenem Jahr ausbezahlt, in dem nach bisherigem
 Recht das Dienstaltersgeschenk zur Auszahlung gekommen wäre.
-
-Gesetzessammlung Appenzell I. Rh. – 55. Nachtrag – Dezember 2005
-9
-
-424
-
 Art. 30
 1
 
@@ -567,7 +598,7 @@ Inkrafttreten
 
 10
 
-Besoldungstabelle für Lehrkräfte für das Jahr 2005
+Besoldungstabelle für Lehrkräfte für das Jahr 2006
 Stufe
 
 1
@@ -603,136 +634,461 @@ Stufe
 
 KG
 
+56'341
+56'341
+58'338
+60'337
+62'310
+64'309
+66'295
+68'181
+70'069
+71'967
+73'855
+75'728
+76'937
+78'122
+79'318
+80'514
+81'698
+82'896
+84'078
+85'275
+85'275
+85'275
+85'275
+85'275
+85'275
+85'275
+85'275
+86'373
+87'470
+88'568
+
 Primar
 HA/HW
 
-55'451
-55'451
-57'417
-59'383
-61'325
-63'293
-65'248
-67'104
-68'962
-70'829
-72'688
-74'532
-75'722
-76'888
-78'064
-79'242
-80'407
-81'586
-82'750
-83'928
-83'928
-83'928
-83'928
-83'928
-83'928
-83'928
-83'928
-85'008
-86'088
-87'169
+Sek I
 
-66'625
-66'625
-68'988
-71'352
-73'685
-76'048
-78'396
-80'627
-82'859
-85'103
-87'336
-90'351
-90'982
-92'382
-93'797
-95'212
-96'612
-98'027
-99'426
-100'842
-100'842
-100'842
-100'842
-100'842
-100'842
-100'842
-100'842
-102'139
-103'438
-104'735
+67'695
+67'695
+70'096
+72'498
+74'867
+77'269
+79'655
+81'922
+84'190
+86'470
+88'738
+91'801
+92'442
+93'865
+95'303
+96'740
+98'163
+99'601
+101'022
+102'461
+102'461
+102'461
+102'461
+102'461
+102'461
+102'461
+102'461
+103'779
+105'098
+106'417
 
-Sek
-Kleinklassen
+84'190
+84'190
+87'774
+91'345
+94'946
+98'518
+102'104
+104'862
+107'617
+110'345
+113'099
+115'840
+116'746
+117'664
+118'582
+119'487
+120'390
+121'294
+123'101
+123'101
+123'101
+123'101
+123'101
+123'101
+123'101
+123'101
+123'101
+123'814
+124'554
+125'266
 
-Deutschunterricht
-f. Fremdsprachige
-
-Schul. Heilp.
-Sport
-
-1 Jahreslektion
-
-82'859
-82'859
-86'387
-89'902
-93'446
-96'961
-100'491
-103'204
-105'917
-108'601
-111'312
-114'010
-114'901
-115'805
-116'709
-117'599
-118'487
-119'378
-120'268
-121'157
-121'157
-121'157
-121'157
-121'157
-121'157
-121'157
-121'157
-121'857
-122'586
-123'286
-
-2'176.10
-2'176.10
-2'216.90
-2'258.10
-2'315.15
-2'372.65
-2'430.15
-2'487.25
-2'544.70
-2'602.20
-2'659.30
-2'703.35
-2'741.25
-2'766.15
-2'790.30
-2'815.05
-2'839.90
-2'864.40
-2'888.85
-2'911.70
+SHP
 
 Stunden- oder Lektionenansätze für
 -Hausaufgabenhilfen
-Fr. 32.-pro Stunde
--Lehrkräfte für Deutschunterricht für Fremdsprachige Fr. 53.65 bis 71.75 pro Lektion
-In diesen Ansätzen ist die Ferienentschädigung mitenthalten. Lehrkräfte für Deutschunterricht für Fremdsprachige mit Pensen von 6 und mehr Lektionen pro Woche können im Monatsgehalt gemäss Tabelle entschädigt werden.
+pro Stunde Fr. 32.50
+In diesen Ansätzen ist die Ferienentschädigung mitenthalten.
+HA/HW Primarstufe
+HA/HW Sekundarstufe
+
+= Gehalt wie Primarlehrkräfte
+= Gehalt wie Sekundarlehrkräfte, jedoch abzüglich 10 %.
+
+Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+
+424
+
+11
+
+Besoldung für Deutschlehrkräfte für das Jahr 2006
+Dienstj. Lektionenansatz
+inkl. Ferien-
+
+exkl. Ferien-
+
+Jahresgehalt Monatsgehalt Jahresgehalt Jahresgehalt Jahresgehalt
+exkl. 13. Geh.
+
+exkl. 13. Geh.
+
+inkl. 13. Geh.
+
+entschädigung entschädigung
+
+bei 1 Lektion
+
+bei 1 Lektion
+
+exkl. 13. Geh.
+
+inkl. 13. Geh.
+
+1
+
+53.96
+
+49.81
+
+62'958.85
+
+5'246.55
+
+68'205.15
+
+2'030.95
+
+2'200.20
+
+2
+
+53.96
+
+49.81
+
+62'958.85
+
+5'246.55
+
+68'205.15
+
+2'030.95
+
+2'200.20
+
+3
+
+54.97
+
+50.74
+
+64'137.30
+
+5'344.80
+
+69'482.40
+
+2'068.95
+
+2'241.35
+
+4
+
+56.00
+
+51.69
+
+65'339.10
+
+5'444.95
+
+70'784.35
+
+2'107.70
+
+2'283.35
+
+5
+
+57.40
+
+52.98
+
+66'972.55
+
+5'581.05
+
+72'553.65
+
+2'160.40
+
+2'340.45
+
+6
+
+58.83
+
+54.30
+
+68'641.05
+
+5'720.10
+
+74'361.30
+
+2'214.25
+
+2'398.75
+
+7
+
+60.25
+
+55.62
+
+70'297.85
+
+5'858.15
+
+76'155.95
+
+2'267.65
+
+2'456.60
+
+8
+
+61.67
+
+56.93
+
+71'954.65
+
+5'996.20
+
+77'950.60
+
+2'321.10
+
+2'514.55
+
+9
+
+63.10
+
+58.25
+
+73'623.15
+
+6'135.25
+
+79'758.25
+
+2'374.95
+
+2'572.85
+
+10
+
+64.52
+
+59.56
+
+75'279.95
+
+6'273.35
+
+81'553.55
+
+2'428.40
+
+2'630.75
+
+11
+
+65.94
+
+60.87
+
+76'936.75
+
+6'411.40
+
+83'348.20
+
+2'481.85
+
+2'688.65
+
+12
+
+67.03
+
+61.87
+
+78'208.55
+
+6'517.40
+
+84'726.20
+
+2'522.85
+
+2'733.10
+
+13
+
+67.97
+
+62.74
+
+79'305.30
+
+6'608.80
+
+85'914.40
+
+2'558.25
+
+2'771.45
+
+14
+
+68.58
+
+63.30
+
+80'017.05
+
+6'668.10
+
+86'685.30
+
+2'581.20
+
+2'796.30
+
+15
+
+69.19
+
+63.87
+
+80'728.75
+
+6'727.40
+
+87'456.20
+
+2'604.15
+
+2'821.15
+
+16
+
+69.80
+
+64.43
+
+81'440.50
+
+6'786.70
+
+88'227.10
+
+2'627.10
+
+2'846.05
+
+17
+
+70.42
+
+65.00
+
+82'163.90
+
+6'847.00
+
+89'011.00
+
+2'650.45
+
+2'871.30
+
+18
+
+71.00
+
+65.54
+
+82'840.60
+
+6'903.40
+
+89'744.20
+
+2'672.30
+
+2'895.00
+
+19
+
+71.70
+
+66.18
+
+83'657.35
+
+6'971.45
+
+90'628.85
+
+2'698.60
+
+2'923.50
+
+20
+
+72.20
+
+66.65
+
+84'240.75
+
+7'020.05
+
+91'260.65
+
+2'717.45
+
+2'943.90
