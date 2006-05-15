@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d'application du code pénal et d'autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2003-07-12"
-source: "https://www.lexfind.ch/tolv/170210/fr"
+version: "2006-05-16"
+source: "https://www.lexfind.ch/tolv/170211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -107,12 +107,12 @@ Art. 7 Juridiction pour enfants et adolescents
 Le directeur du service de protection de la jeunesse et le Tribunal de la jeunesse connaissent des infractions commises respectivement par les enfants et les adolescents.
 
 Chapitre II(1) Autres autorités
-Art. 8 (11) Chef du département de justice, police et sécurité
+Art. 8 (11) Chef du département des institutions (17)
 1 (16)
 2 (16)
-3 Le chef du département de justice, police et sécurité est compétent pour statuer sur la libération conditionnelle (art. 38, code pénal) des personnes condamnées à la réclusion pour
-trois ans au plus ou à l'emprisonnement.
-4 Dans les cas visés par l'alinéa précédent, le chef du département de justice, police et sécurité est également compétent pour :
+3 Le chef du département des institutions (17) est compétent pour statuer sur la libération conditionnelle (art. 38, code pénal) des personnes condamnées à la réclusion pour trois ans
+au plus ou à l'emprisonnement.
+4 Dans les cas visés par l'alinéa précédent, le chef du département des institutions (17) est également compétent pour :
 a) fixer les conditions de la libération et les règles de conduite à imposer aux personnes libérées (art. 38, ch. 2 et 3, code pénal);
 b) prendre les décisions concernant l'expulsion (art. 55, ch. 2 et 3, code pénal);
 c) exercer, soit directement soit par l'intermédiaire de l'autorité de surveillance du patronage, le contrôle de la conduite des détenus libérés;
@@ -120,8 +120,8 @@ d) ordonner la réintégration des libérés conditionnellement (art. 38, ch. 4,
 chiffre 4, du code pénal.
 Art. 8A (11) Commission de libération conditionnelle
 1 La commission de libération conditionnelle est l'autorité compétente pour statuer sur la libération conditionnelle des délinquants d'habitude (art. 42, 45, code pénal), des jeunes
-adultes (art. 100 ter, code pénal), des personnes condamnées à la réclusion pour plus de trois ans (art. 38, code pénal) et, à la demande du chef du département de justice, police et
-sécurité, sur celle des condamnés à d'autres peines.
+adultes (art. 100 ter, code pénal), des personnes condamnées à la réclusion pour plus de trois ans (art. 38, code pénal) et, à la demande du chef du département des institutions, (17)
+sur celle des condamnés à d'autres peines.
 2 Dans les cas visés par l'alinéa précédent, la commission de libération conditionnelle est également compétente pour :
 a) fixer les conditions de la libération et les règles de conduite à imposer aux personnes libérées (art. 38, ch. 2 et 3, 42, ch. 4, 45, ch. 2 et 3, et 100 ter, code pénal);
 b) prendre les décisions concernant l'expulsion (art. 55, ch. 2 et 3, code pénal);
@@ -163,10 +163,8 @@ industrie ou un commerce (art. 54, code pénal) et celle relative à l'interdict
 e) pour décider du transfert des jeunes adultes condamnés dans un établissement particulier (art. 100 bis, ch. 4, code pénal);
 f) pour autoriser un acte de procédure à faire dans le canton pour une autorité ou un tribunal d'un autre canton (art. 355, code pénal);
 g) pour prendre toutes mesures utiles dans les cas d'extradition intercantonale ou internationale;
-h) pour désigner les médecins spécialisés autorisés à donner leur avis conformément à l'article 120 du code pénal, et pour désigner l'autorité compétente pour recevoir les avis
-prévus à ce même article 120;
-i) pour exercer la direction de l'office du casier judiciaire (art. 359, code pénal) et pour ordonner la radiation des condamnations prononcées avec sursis (art. 41, ch. 4, et 49, ch.
-4, al. 2, code pénal).
+h) pour exercer la direction de l'office du casier judiciaire (art. 359, code pénal) et pour ordonner la radiation des condamnations prononcées avec sursis (art. 41, ch. 4, et 49, ch.
+4, al. 2, code pénal).(18)
 Art. 14 Délégation de pouvoir
 Le Conseil d'Etat peut déléguer ses pouvoirs à l'un de ses départements.
 Art. 15 Grand Conseil
@@ -190,11 +188,11 @@ b) ordonner la mise en liberté provisoire avec ou sans caution (art. 51, al. 5,
 c) prolonger la détention préventive (art. 57, al. 2, DPA);
 d) veiller à ce que la détention préventive soit exécutée régulièrement (art. 53, al. 1, DPA).
 Art. 21(1) Appel
-
 Conformément aux dispositions du code de procédure pénale, les jugements du Tribunal de police peuvent être portés en appel devant la Cour de justice (art. 80, al. 1, DPA). Est
+
 réservé l'article 80, alinéa 1, DPA.
 Art. 22(1) Exécution des peines et mesures
-Le département de justice, police et sécurité pourvoit à l'exécution des peines et mesures (art. 90, al. 2, DPA).
+Le département des institutions (17) pourvoit à l'exécution des peines et mesures (art. 90, al. 2, DPA).
 Art. 23(1) Indemnisation
 1 La Cour de justice statue en instance unique sur les demandes d'indemnité en application de l'article 101, DPA. La demande est formée par une requête déposée en double
 exemplaire au greffe.
@@ -230,7 +228,7 @@ Procès-verbal d'extradition simplifiée
 2 Il est compétent pour dresser le procès-verbal d'extradition simplifiée (art. 54, al. 1, EIMP). Dans ce cas, le juge d'instruction informe préalablement la personne poursuivie des
 conditions d'extradition simplifiée, ainsi que de ses droits de recours, d'obtenir l'assistance judiciaire et de se faire assister d'un mandataire.(14)
 Art. 30(4) Exécution de l'extradition
-Le département de justice, police et sécurité exécute la décision d'extradition (art. 57, al. 1, EIMP).
+Le département des institutions (17) exécute la décision d'extradition (art. 57, al. 1, EIMP).
 
 Chapitre III(4) Entraide judiciaire
 Art. 31(14) Compétences
@@ -405,6 +403,12 @@ n.t. : intitulé de la loi, 1
 18.08.2001
 12.07.2003
 
+28.02.2006
+17.03.2006
+
+28.02.2006
+16.05.2006
+
 Modifications :
 
 8A) 8
@@ -414,7 +418,8 @@ titre VI (25
 49)) titre IV-V (25-48);
 n.t. : intitulé de la loi, 1
 5. n.t. : 5
-6. n. : 2/2 (sous-note), 6/d; n.t. : 2 (note);
+6. n. : 2/2 (sous-note), 6/d;
+n.t. : 2 (note);
 a. : 3
 7. n. : 5/2
 8. n.t. : 4 ch. 24; a. : 4 ch. 22-23
@@ -428,9 +433,10 @@ n.t. : 25, 29/2 (sous-note), 31, 32/1 (note), 33-34, chap. IV du titre IV, 43/1,
 a. : 48
 15. n. : 5/1d; n.t. : 2
 16. n. : (d. : titre VI
+titre VII) titre VI, 48A-48B;
 n.t. : 1/1;
 a. : 8/1-2
+17. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (8, 8A, 22, 30)
+18. a. : 13/h (d. : 13/i
 
-titre VII) titre VI, 48A-48B;
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+13/h)
