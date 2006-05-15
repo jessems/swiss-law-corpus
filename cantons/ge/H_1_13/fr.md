@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 lang: "fr"
-version: "2004-03-13"
-source: "https://www.lexfind.ch/tolv/171682/fr"
+version: "2006-05-16"
+source: "https://www.lexfind.ch/tolv/171685/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31059"
 format: "pdf"
 ---
 
 Loi sur la Fondation des parkings(1)
+(LFPark)
 
 H 1 13
 
@@ -47,7 +48,7 @@ a) l'octroi éventuel d'un appui financier de l'Etat alloué par le Grand Consei
 de dotations en capital;
 b) ses recettes d'exploitation et le rendement de son capital;
 c) le produit net des taxes provenant des macarons est versé à la fondation pour la construction et l'exploitation de parcs de stationnement destinés aux habitants et aux parcs
-relais (P+R) (loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987, H 1 05, art. 7A);
+relais (P+R) (loi d'application de la législation fédérale sur la circulation routière, du 18 décembre 1987, art. 7A);
 d) les dons, legs et subventions accordés par des tiers.
 Art. 8 Garantie des emprunts
 1 Le Conseil d'Etat est autorisé à garantir les emprunts de la fondation.
@@ -77,7 +78,7 @@ a) le Conseil de fondation;
 b) l'organe de contrôle.
 Art. 13 Conseil de fondation
 La fondation est gérée par un Conseil de fondation formé de :
-a) 3 représentants de l'Etat, dont le conseiller d'Etat chargé du département de l'intérieur, de l'agriculture et de l'environnement, désignés par le Conseil d'Etat;
+a) 3 représentants de l'Etat, dont le conseiller d'Etat chargé du département du territoire, (2) désignés par le Conseil d'Etat;
 b) 2 représentants du Conseil administratif de la Ville de Genève, désignés par ce conseil;
 c) 1 représentant de l'association des communes genevoises, désigné par celle-ci;
 d) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
@@ -92,9 +93,9 @@ Art. 14 Durée du mandat
 1 Quel que soit leur mode de nomination les membres du Conseil de fondation sont nommés pour 4 ans et sont immédiatement rééligibles. Ils demeurent toutefois en fonction jusqu'à la
 première séance du nouveau Conseil de fondation, convoqué par le Conseil d'Etat.
 2 Le mandat de conseiller d'Etat et celui de conseiller administratif délégués prennent fin à l'expiration de leur charge publique.
-3 La limite d'âge est celle fixée par la loi concernant les membres des commissions officielles, du 24 septembre 1965 (A 2 20). Cette disposition ne s'applique pas au mandat de
-conseiller d'Etat et de conseiller administratif délégués.
 
+3 La limite d'âge est celle fixée par la loi concernant les membres des commissions officielles, du 24 septembre 1965. Cette disposition ne s'applique pas au mandat de conseiller d'Etat
+et de conseiller administratif délégués.
 4 En cas de décès, de démission ou d'exclusion d'un membre du Conseil de fondation, il est pourvu à son remplacement pour la période restant en cours jusqu'au renouvellement du
 conseil.
 Art. 15 Indemnités
@@ -108,15 +109,16 @@ société fiduciaire ou à des experts-comptables agréés étrangers à la gest
 2 L'organe de contrôle établit chaque année un rapport écrit qui est soumis au Conseil de fondation. Il est tenu d'assister à la réunion du Conseil de fondation au cours de laquelle son
 rapport est examiné.
 Art. 18 Comptabilité
-1 La fondation est soumise, en ce qui concerne la comptabilité, à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993 (D 1 05).
+1 La fondation est soumise, en ce qui concerne la comptabilité, à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993.
 2 Elle tient une comptabilité adaptée à sa nature et à l'étendue de ses activités.
 3 Les comptes de la fondation doivent contenir de manière distincte l'ensemble des charges financières et des amortissements de ses ouvrages et de ceux qui lui sont confiés par l'Etat.
 4 La présentation des comptes doit notamment permettre d'identifier les charges et revenus par activité et/ou par type d'ouvrage.
 Art. 19 Surveillance
 La fondation est placée sous la surveillance du Conseil d'Etat. Le budget d'exploitation et de construction, le bilan, les comptes et le rapport de gestion, acceptés par la fondation, sont
 soumis chaque année à son approbation.
-Art. 20 Rapport au Grand Conseil
-Le Conseil d'Etat soumet chaque année un rapport sur la gestion et la situation financière de la fondation à l'approbation du Grand Conseil.
+Art. 20(3) Rapport au Grand Conseil
+Le Conseil d'Etat soumet à l'approbation du Grand Conseil, chaque année, au plus tard le 30 septembre, un rapport sur la gestion et les comptes de la fondation de l'année
+précédente.
 Art. 21 Personnel
 1 Les employés sont liés à la fondation par un rapport de droit public.
 2 Le Conseil de fondation établit le statut du personnel et fixe les traitements, après consultation dudit personnel.
@@ -132,7 +134,7 @@ Art. 24 Liquidation
 1 La liquidation est opérée par le Conseil d'Etat.
 2 Les biens restants disponibles après paiement de tout le passif seront remis à l'Etat.
 Art. 25 Clause abrogatoire
-La loi sur la fondation pour la construction et l'exploitation des parcs de stationnement, du 25 octobre 1968 (PA 315.00), est abrogée.
+La loi sur la fondation pour la construction et l'exploitation des parcs de stationnement, du 25 octobre 1968, est abrogée.
 Art. 26 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
 
@@ -156,9 +158,15 @@ Entrée en vigueur
 
 13.03.2004
 
+28.02.2006
+16.03.2006
+
+28.02.2006
+16.05.2006
+
 Modifications :
 1. n. : 13A-13B;
 n.t. : intitulé de la loi;
 a. : 13/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : rectification selon 7C/1, B 2 05 (13)
+3. n.t. : 20
