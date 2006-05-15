@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "L 1 05"
 title: "Loi sur le domaine public"
 lang: "fr"
-version: "2003-01-11"
-source: "https://www.lexfind.ch/tolv/169908/fr"
+version: "2006-05-16"
+source: "https://www.lexfind.ch/tolv/169912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30891"
 format: "pdf"
 ---
 
 Loi sur le domaine public
+(LDPu)
 
 L 1 05
 
@@ -85,8 +86,8 @@ Art. 19 Retrait et révocation
 3 Elles sont révocables sans indemnité si le bénéficiaire ne se conforme pas aux dispositions légales ou aux conditions fixées.
 Art. 20(2) Refus
 Une nouvelle permission ou concession peut être refusée à tout requérant qui ne s'est pas conformé aux prescriptions légales ou techniques régissant les permissions ou concessions
-qui lui avaient été accordées ou octroyées antérieurement.
 
+qui lui avaient été accordées ou octroyées antérieurement.
 Art. 21 Expropriation et révocation
 1 Sous réserve des conditions auxquelles elles sont soumises, les concessions ne peuvent être retirées ou restreintes avant leur expiration que par voie d'expropriation.
 2 Elles sont toutefois révocables par l'autorité qui les a octroyées si le bénéficiaire ne se conforme pas aux dispositions légales ou aux conditions fixées.
@@ -95,7 +96,7 @@ Les demandes de concession de la compétence du Grand Conseil sont soumises à u
 Art. 23(2) Droits réservés
 Les permissions et les concessions ne sont accordées ou octroyées que sous réserve des droits privés des tiers et aux risques et périls des bénéficiaires.
 
-Chapitre V Dispositions finales
+Chapitre V Dispositions finales et transitoires
 Art. 24 Règlement
 1 Le Conseil d'Etat peut fixer par voie de règlement les modalités d'exécution de la présente loi.
 2 Il peut également réglementer l'usage commun du domaine public.
@@ -108,13 +109,13 @@ règlements d'application.
 ou occupations du domaine public, tels que les constructions, et les installations sur les eaux publiques, l'aménagement et la construction de digues, ports, enrochements, brise-lames,
 jetées, éperons, escaliers, débarcadères, passerelles, terrasses, abris, garages, slips, glissières, palissades, grilles séparatives, mâts, installations d'éclairage, l'utilisation des eaux
 publiques pour des activités commerciales ou sportives tels que louage de bateaux exigeant un usage accru du domaine public, ski nautique, places d'amarrage (y compris corpsmorts) ou de dépôt sur les eaux publiques ou sur terre lorsqu'il y a empiétement sur le domaine public.
-3 Les taxes d'amarrage des bateaux sont fixées dans la loi sur la navigation dans les eaux genevoises.
+3 Les redevances pour l'amarrage et le dépôt des bateaux sont fixées dans la loi sur la navigation dans les eaux genevoises. (7)
 4 Les règlements d'application fixent le détail des taxes et redevances dans le cadre des montants prévus ci-dessus.
 5 Le produit des émoluments, des taxes et redevances provenant des autorisations, concessions et permissions appartient aux communes, s'il s'agit du domaine public communal et à
 l'Etat dans tous les autres cas.
 6 Le requérant et le propriétaire de l'ouvrage empiétant sur le domaine public ou l'utilisateur de ce dernier sont responsables solidairement du paiement des émoluments, taxes et
 redevances.
-Art. 27(2) Disposition transitoire
+Art. 27(2) Dispositions transitoires
 En dérogation à l'article 18, les permissions ou concessions accordées ou octroyées antérieurement à la présente loi ne sont transmissibles qu'avec l'autorisation de l'autorité
 compétente en vertu de ladite loi, sous réserve des dispositions contractuelles en matière de concession.
 Art. 28 Clause abrogatoire
@@ -146,11 +147,13 @@ Entrée en vigueur
 09.06.2000
 06.04.2001
 15.11.2002
+17.03.2006
 
 28.06.1997
 20.10.2000
 02.06.2001
 11.01.2003
+16.05.2006
 
 Modifications :
 1. n.t. : 10/2
@@ -160,5 +163,4 @@ a. : 14
 4. n. : 16/2
 5. a. : 15/2
 6. n.t. : 7, 26
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. n.t. : 26/3
