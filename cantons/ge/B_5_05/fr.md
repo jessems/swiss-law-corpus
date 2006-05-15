@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05"
 title: "Loi générale relative au personnel de l'administration cantonale et des établissements publics médicaux"
 lang: "fr"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/174217/fr"
+version: "2006-05-16"
+source: "https://www.lexfind.ch/tolv/174218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31310"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 1 Champ d'application
 de la République et canton de Genève, du 24 mai 1847.
 2 La présente loi s'applique également au personnel des établissements publics médicaux. Demeurent réservées les dispositions particulières applicables au personnel médical
 énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux.
-3 De même, la présente loi s'applique au personnel de l'Office cantonal des assurances sociales et des établissements qu'il regroupe. (5)
+3 De même, la présente loi s'applique au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général. (6)
 4 Les fonctions qui relèvent des lois :
 a) sur l'instruction publique, du 6 novembre 1940;
 b) sur l'université, du 26 mai 1973;
@@ -39,10 +39,10 @@ font l'objet d'une réglementation particulière. (5)
 Art. 2 (3) But - Autorité compétente
 1 La présente loi définit les droits et devoirs des membres du personnel de la fonction publique qui lui sont assujettis.
 2 Les membres du personnel de l'administration cantonale relèvent de l'autorité du Conseil d'Etat.
-3 Les membres du personnel de chaque établissement public médical relèvent de l'autorité du conseil d'administration.
+3 Les membres du personnel de chaque établissement public médical ainsi que les membres du personnel de l'Hospice général relèvent de l'autorité du conseil d'administration. (6)
 4 Sont réservées les exceptions résultant de la présente loi.
 Art. 2A (3) Principes généraux
-Les principes suivants s'appliquent dans l'administration cantonale et les établissements publics médicaux :
+Les principes suivants s'appliquent dans l'administration cantonale, les établissements publics médicaux ainsi qu'à l'Hospice général : (6)
 a) créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou
 indirecte fondée sur une caractéristique personnelle, notamment l'origine, le sexe, l'orientation sexuelle, le handicap ou les particularités physiques, les convictions religieuses ou
 politiques;
@@ -81,7 +81,7 @@ conformément à la loi d'application de la loi fédérale sur l'égalité entre
 2 Les dispositions de la loi d'application de la loi cantonale sur l'égalité entre femmes et hommes, du 28 mai 1998, sont applicables pour le surplus.
 3 En cas de non-conciliation, le demandeur peut recourir au Tribunal administratif dans les 30 jours qui suivent l'échec de la tentative de conciliation.
 Art. 3 Fonctions permanentes et non permanentes - Rapports de service
-1 Existent au sein de l'administration cantonale et des établissements publics médicaux des fonctions permanentes et des fonctions non permanentes.
+1 Existent au sein de l'administration cantonale, des établissements publics médicaux et de l'Hospice général des fonctions permanentes et des fonctions non permanentes. (6)
 2 Sont permanentes les fonctions exercées par le personnel régulier, fonctionnaires ou employés, pour assurer l'accomplissement des tâches dévolues de façon durable à
 l'administration ou aux établissements.
 3 Sont non permanentes les fonctions exercées par les auxiliaires et les agents spécialisés pour permettre l'accomplissement de tâches dévolues occasionnellement à l'administration
@@ -94,8 +94,8 @@ Art. 5 Fonctionnaire
 Est un fonctionnaire le membre du personnel régulier ainsi nommé pour une durée indéterminée après avoir accompli comme employé une période probatoire.
 Art. 6 Employé
 1 Est un employé le membre du personnel régulier qui accomplit une période probatoire.
-2 Le Conseil d'Etat, le conseil d'administration ou la commission administrative arrête la durée et les modalités de la période probatoire.
 
+2 Le Conseil d'Etat, le conseil d'administration ou la commission administrative arrête la durée et les modalités de la période probatoire.
 Art. 7 Auxiliaire
 1 Est un auxiliaire le membre du personnel engagé en cette qualité pour une durée déterminée ou indéterminée aux fins d'assumer des travaux temporaires.
 2 Toutefois, la relation de service ne peut excéder une durée maximale de 3 ans. Cette limite ne s'applique pas à l'auxiliaire accomplissant des tâches intermittentes et de très courte
@@ -116,7 +116,8 @@ mesure où la loi sur l'information du public et l'accès aux documents, du 5 oc
 5 L'autorité supérieure habilitée à lever le secret de fonction au sens de l'article 320, chiffre 2 du code pénal est :
 a) le Conseil d'Etat, soit pour lui le conseiller d'Etat en charge du département dont dépend le membre du personnel concerné, pour les membres du personnel administratif,
 technique et manuel de l'administration cantonale;
-b) le conseil d'administration des établissements publics médicaux, soit pour lui son président, pour les membres du personnel des établissements publics médicaux.
+b) le conseil d'administration des établissements publics médicaux ou de l'Hospice général, soit pour lui son président, pour les membres du personnel des établissements
+publics médicaux ou de l'Hospice général.(6)
 
 Titre II Rapports de service
 Art. 10 Autorité de nomination et d'engagement
@@ -176,9 +177,9 @@ Chapitre II Fin des rapports de service
 Section 1 Généralités
 Art. 17 Autorité compétente
 1 Le Conseil d'Etat ou le conseil d'administration est l'autorité compétente pour prononcer la fin des rapports de service.
+
 2 Le Conseil d'Etat peut déléguer cette compétence à l'office du personnel, agissant d'entente avec un département, ou aux services administratifs et financiers du département de
 l'instruction publique, pour toutes les catégories de membres du personnel n'ayant pas qualité de fonctionnaire.
-
 3 Le conseil d'administration peut déléguer cette compétence à la direction générale de l'établissement pour toutes les catégories de membres du personnel n'ayant pas qualité de
 fonctionnaire.
 Art. 18 Non-licenciement d'une femme enceinte
@@ -261,7 +262,6 @@ Art. 29 Coordination avec d'autres procédures administrative, civile et pénale
 dispositions des articles 16, 21 et 27, sans préjudice de la décision de l'autorité judiciaire civile ou pénale saisie.
 
 Section 2 Contentieux
-
 Art. 30 Recours contre une sanction disciplinaire
 1 Le membre du personnel régulier qui fait l'objet d'un avertissement ou d'un blâme peut porter l'affaire dans un délai de 10 jours devant le chef du département ou le directeur général
 de l'établissement.
@@ -326,13 +326,15 @@ Entrée en vigueur
 01.03.2002
 01.08.2003
 
+17.03.2006
+
+16.05.2006
+
 Modifications :
 1. n. : 31A
 2. n. : 2A
 3. n. : 2A-2C; n.t. : 2
 4. n. : 9A
 5. n. : (d. : 1/3
-
 1/4) 1/3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+6. n.t. : 1/3, 2/3, 2A phr. 1, 3/1, 9A/5b
