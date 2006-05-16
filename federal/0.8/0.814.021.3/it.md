@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 17 settembre 1997"
 lang: "it"
-version: "2005-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20051110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20051110-it-pdf-a.pdf"
+version: "2006-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20060517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20060517-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 14 marzo 2006)
+(Stato 22 agosto 2006)
 
 Art. 1
 
@@ -38,12 +38,12 @@ interdirà l’esportazione della sostanza controllata di cui in Allegato E vers
 Stati che non sono Parte al presente Protocollo.
 C. Articolo 4 paragrafi 5–7
 Nei paragrafi 5–7 dell’articolo 4 del Protocollo, le parole: e del gruppo II
-dell’Allegato C saranno sostituite da: e del gruppo II dell’Allegato C e dell’Allegato
-E
+dell’Allegato C saranno sostituite da: e del gruppo II dell’Allegato C e dell’Allegato E
 D. Articolo 4 paragrafo 8
-Nel paragrafo 8 dell’articolo 4 del Protocollo, le parole: l’articolo 2G saranno
-sostituite da: gli articoli 2G e 2H
-
+Nel paragrafo 8 dell’articolo 4 del Protocollo, le parole: l’articolo 2G saranno sostituite da: gli articoli 2G e 2H
+E. Articolo 4A Controllo del commercio con le Parti
+Al Protocollo va aggiunto il seguente articolo 4A:
+1. Qualora, dopo la data di dismissione ad essa applicabile per una sostanza controllata, una Parte, nonostante abbia adottato tutte le misure possibili per ottemperare
 RU 2003 3288; FF 2002 906
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
@@ -56,14 +56,9 @@ RS 0.814.021
 1
 
 0.814.021.3
-E. Articolo 4A
 
 Protezione dell’equilibrio ecologico
 
-Controllo del commercio con le Parti
-
-Al Protocollo va aggiunto il seguente articolo 4A:
-1. Qualora, dopo la data di dismissione ad essa applicabile per una sostanza controllata, una Parte, nonostante abbia adottato tutte le misure possibili per ottemperare
 agli obblighi di cui al Protocollo, non sia in grado di sospendere la produzione di
 quella sostanza per consumo interno, diverso dagli usi che le Parti hanno convenuto
 essere usi di primaria importanza, vieterà l’esportazione di quantità usate, riciclate e
@@ -71,10 +66,7 @@ recuperate di quella sostanza, per scopi diversi dalla distruzione.
 2. Il paragrafo 1 del presente articolo si applica senza pregiudicare il contenuto
 dell’articolo 11 della Convenzione e la procedura di non ottemperanza messa a punto
 ai sensi dell’articolo 8 del Protocollo.
-F. Articolo 4B
-
-Autorizzazioni
-
+F. Articolo 4B Autorizzazioni
 Al Protocollo va aggiunto il seguente articolo 4B:
 1. Ogni Parte, entro il 1° gennaio 2000 o entro tre mesi dalla data di entrata in vigore
 del presente articolo per essa a seconda della data posteriore, creerà ed attuerà un
@@ -106,6 +98,9 @@ Entrata in vigore
 stati depositati almeno venti strumenti di ratifica, accettazione, approvazione o
 adesione da parte di Stati o organizzazioni regionali di integrazione economica che
 sono Parti contraenti al Protocollo di Montreal sulle sostanze che riducono lo strato di
+ozono. Se per tale data questa condizione non è soddisfatta, l’emendamento entra in
+vigore il novantanovesimo giorno successivo a quello in cui la condizione è soddisfatta.
+
 2
 
 Sostanze che impoveriscono lo strato d’ozono –
@@ -113,8 +108,6 @@ Emendamento al Prot. di Montreal del 17 set. 1997
 
 0.814.021.3
 
-ozono. Se per tale data questa condizione non è soddisfatta, l’emendamento entra in
-vigore il novantanovesimo giorno successivo a quello in cui la condizione è soddisfatta.
 2. Ai fini del paragrafo 1, gli strumenti depositati dalle organizzazioni regionali di
 integrazione economica non sono aggiunti al computo di quelli depositati dagli Stati
 membri di tale organizzazione.
@@ -130,7 +123,7 @@ approvazione.
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 10 novembre 2005
+Campo d'applicazione il 17 maggio 20064
 Stati partecipanti
 
 Ratifica
@@ -166,19 +159,16 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
+Costa Rica
 Croazia
 Cuba
 Danimarcaa
+Dominica
 Egitto
 El Salvador
 Emirati Arabi Uniti
 Eritrea
 Estonia
-Finlandia
-Francia
-Gabon
-Georgia
-Germania
 
 17 giugno
 10 febbraio
@@ -210,19 +200,18 @@ Germania
 23 marzo
 13 dicembre
 19 agosto
+1° dicembre
 8 settembre
 12 settembre
 24 settembre
+7 marzo
 20 luglio
 8 dicembre
 16 febbraio
 5 luglio
 11 aprile
-18 giugno
-25 luglio
-4 dicembre
-12 luglio
-5 gennaio
+
+4
 
 4
 
@@ -258,19 +247,16 @@ Entrata in vigore
 2005 A
 2001 A
 1998
+2005
 2000
 2005
 2003
+2006 A
 2000
 2000 A
 2005 A
 2005 A
 2003 A
-2001
-2003
-2000 A
-2000 A
-1999
 
 15 settembre
 10 maggio
@@ -302,19 +288,16 @@ Entrata in vigore
 21 giugno
 13 marzo
 10 novembre
+1° marzo
 7 dicembre
 11 dicembre
 23 dicembre
+5 giugno
 18 ottobre
 8 marzo
 17 maggio
 3 ottobre
 10 luglio
-16 settembre
-23 ottobre
-4 marzo
-10 ottobre
-10 novembre
 
 2004
 2000
@@ -346,19 +329,19 @@ Entrata in vigore
 2005
 2002
 1999
+2006
 2000
 2005
 2003
+2006
 2000
 2001
 2005
 2005
 2003
-2001
-2003
-2001
-2000
-1999
+
+Una versione del campo d'applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.814.021.3
 
@@ -370,17 +353,24 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Finlandia
+Francia
+Gabon
+Georgia
+Germania
 Ghana
 Giamaica
 Giappone
 Gibuti
 Giordania
+Grecia
 Grenada
 Guatemala
 Guinea-Bissau
 Guyana
 Haiti
 India
+Indonesia
 Iran
 Irlanda
 Islanda
@@ -407,25 +397,25 @@ Malta
 Mauritania
 Maurizio
 Micronesia
-Moldova
-Monaco
-Mongolia
-Nauru
-Niger
-Nigeria
-Niue
 
+18 giugno
+25 luglio
+4 dicembre
+12 luglio
+5 gennaio
 8 agosto
 24 settembre
 30 agosto
 30 luglio
 3 febbraio
+27 gennaio
 20 maggio
 21 gennaio
 12 novembre
 23 luglio
 29 marzo
 3 marzo
+26 gennaio
 17 ottobre
 6 ottobre
 8 febbraio
@@ -452,27 +442,27 @@ Niue
 22 luglio
 24 marzo
 27 novembre
-24 maggio
-26 luglio
-28 marzo
-10 settembre
-8 ottobre
-27 settembre
-22 dicembre
 
 Entrata in vigore
 
+2001
+2003
+2000 A
+2000 A
+1999
 2005 A
 2003 A
 2002
 1999 A
 1999
+2006
 1999 A
 2002 A
 2002 A
 1999
 2000 A
 2003 A
+2006
 2001
 2005
 2000
@@ -499,25 +489,25 @@ Entrata in vigore
 2005
 2003
 2001 A
-2005 A
-2001
-2002
-2004 A
-1999
-2001
-2003 A
 
+16 settembre
+23 ottobre
+4 marzo
+10 ottobre
+10 novembre
 6 novembre
 23 dicembre
 28 novembre
 10 novembre
 10 novembre
+27 aprile
 10 novembre
 21 aprile
 10 febbraio
 10 novembre
 27 giugno
 1° giugno
+26 aprile
 15 gennaio
 4 gennaio
 8 maggio
@@ -544,25 +534,25 @@ Entrata in vigore
 20 ottobre
 22 giugno
 25 febbraio
-22 agosto
-24 ottobre
-26 giugno
-9 dicembre
-6 gennaio
-26 dicembre
-21 marzo
 
+2001
+2003
+2001
+2000
+1999
 2005
 2003
 2002
 1999
 1999
+2006
 1999
 2002
 2003
 1999
 2000
 2003
+2006
 2002
 2006
 2000
@@ -589,13 +579,6 @@ Entrata in vigore
 2005
 2003
 2002
-2005
-2001
-2002
-2004
-2000
-2001
-2004
 5
 
 0.814.021.3
@@ -607,6 +590,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Moldova
+Monaco
+Mongolia
+Nauru
+Niger
+Nigeria
+Niue
 Norvegia
 Nuova Zelanda
 Tokelau
@@ -622,6 +612,7 @@ Regno Unito
 Repubblica Ceca
 Romania
 Ruanda
+Russia
 Saint Kitts e Nevis
 Saint Lucia
 Salomone, Isole
@@ -629,7 +620,7 @@ Samoa
 São Tomé e Príncipe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -641,18 +632,17 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Suriname
 Svezia
 Svizzera
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Tuvalu
-Uganda
 
+24 maggio
+26 luglio
+28 marzo
+10 settembre
+8 ottobre
+27 settembre
+22 dicembre
 30 dicembre
 3 giugno
 3 giugno
@@ -668,6 +658,7 @@ Uganda
 5 novembre
 21 maggio
 7 gennaio
+14 dicembre
 25 febbraio
 24 agosto
 17 agosto
@@ -687,22 +678,21 @@ Uganda
 1° ottobre
 11 novembre
 18 maggio
+29 marzo
 12 luglio
 28 agosto
-6 dicembre
-23 giugno
-26 novembre
-26 novembre
-10 giugno
-19 ottobre
-24 ottobre
-31 agosto
-23 novembre
 
 6
 
 Entrata in vigore
 
+2005 A
+2001
+2002
+2004 A
+1999
+2001
+2003 A
 1998
 1999
 1999
@@ -718,6 +708,7 @@ Entrata in vigore
 1999
 2001
 2004 A
+2005
 1999
 1999 A
 1999 A
@@ -737,18 +728,17 @@ Entrata in vigore
 2003
 2004 A
 2004 A
+2006 A
 1999
 2002
-2002
-2003
-2001
-2003
-1999
-1999
-2003
-2000
-1999 A
 
+22 agosto
+24 ottobre
+26 giugno
+9 dicembre
+6 gennaio
+26 dicembre
+21 marzo
 10 novembre
 10 novembre
 10 novembre
@@ -764,6 +754,7 @@ Entrata in vigore
 3 febbraio
 19 agosto
 6 aprile
+14 marzo
 10 novembre
 22 novembre
 15 novembre
@@ -783,18 +774,17 @@ Entrata in vigore
 30 dicembre
 9 febbraio
 16 agosto
+27 giugno
 10 novembre
 26 novembre
-6 marzo
-22 settembre
-24 febbraio
-24 febbraio
-10 novembre
-17 gennaio
-24 gennaio
-29 novembre
-21 febbraio
 
+2005
+2001
+2002
+2004
+2000
+2001
+2004
 1999
 1999
 1999
@@ -810,6 +800,7 @@ Entrata in vigore
 2000
 2001
 2004
+2006
 1999
 1999
 1999
@@ -829,17 +820,9 @@ Entrata in vigore
 2003
 2005
 2004
+2006
 1999
 2002
-2003
-2003
-2002
-2004
-1999
-2000
-2004
-2000
-2000
 
 0.814.021.3
 
@@ -851,12 +834,32 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Swaziland
+Tanzania
+Thailandia
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Tuvalu
+Uganda
 Ungheria
 Uruguay
 Venezuela
 Vietnam
 Yemen
 
+16 dicembre
+6 dicembre
+23 giugno
+26 novembre
+26 novembre
+10 giugno
+19 ottobre
+24 ottobre
+31 agosto
+23 novembre
 26 luglio
 16 febbraio
 13 maggio
@@ -867,18 +870,48 @@ a
 
 Entrata in vigore
 
+2005 A
+2002
+2003
+2001
+2003
+1999
+1999
+2003
+2000
+1999 A
 1999
 2000 A
 2002
 2004
 2001 A
 
+16 marzo
+6 marzo
+22 settembre
+24 febbraio
+24 febbraio
+10 novembre
+17 gennaio
+24 gennaio
+29 novembre
+21 febbraio
 10 novembre
 16 maggio
 11 agosto
 3 marzo
 22 luglio
 
+2006
+2003
+2003
+2002
+2004
+1999
+2000
+2004
+2000
+2000
 1999
 2000
 2002
