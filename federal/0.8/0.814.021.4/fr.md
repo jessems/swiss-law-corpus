@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2005-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20051111/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20051111-fr-pdf-a.pdf"
+version: "2006-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20060517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20060517-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 14 mars 2006)
+(Etat le 25 juillet 2006)
 
 Art. 1
 
@@ -37,15 +37,12 @@ C. Art. 2F, par. 8
 Après le par. 7 de l’art. 2F du Protocole, ajouter le paragraphe suivant:
 8. Pendant la période de douze mois commençant le 1er janvier 2004, et, ensuite
 pendant chaque période de douze mois, chaque Partie produisant une ou plusieurs de
-ces substances veille à ce que son niveau calculé de production des substances
-réglementées au Groupe I de l’Annexe C n’excède pas, annuellement, la moyenne
-de:
+ces substances veille à ce que son niveau calculé de production des substances réglementées au Groupe I de l’Annexe C n’excède pas, annuellement, la moyenne de:
 –
 
 la somme de son niveau calculé de consommation en 1989 des substances
 réglementées du Groupe I de l’Annexe C; 2,8 % de son niveau calculé de
-consommation en 1989 des substances réglementées du Groupe I de
-l’Annexe A;
+consommation en 1989 des substances réglementées du Groupe I de l’Annexe A;
 
 –
 
@@ -170,8 +167,7 @@ Art. 3
 
 Entrée en vigueur
 
-1. Le présent Amendement entre en vigueur le 1er janvier 2001, sous réserve du
-dépôt, à cette date, d’au moins 20 instruments de ratification, d’acceptation ou
+1. Le présent Amendement entre en vigueur le 1er janvier 2001, sous réserve du dépôt, à cette date, d’au moins 20 instruments de ratification, d’acceptation ou
 d’approbation de l’Amendement par des Etats ou des organisations régionales
 d’intégration économique qui sont Parties au Protocole de Montréal relatif à des
 substances qui appauvrissent la couche d’ozone. Si, à cette date, cette condition n’a
@@ -197,21 +193,20 @@ RO 2004 1567
 
 Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
 
-Champ d’application le 11 novembre 2005
+Champ d'application le 17 mai 20065
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
-Allemagne
 Afghanistan
 Afrique du Sud
+Allemagne
 Australie
 Autriche
 Bahamas
 Barbade
+Belgique
 Bhoutan
 Brésil
 Bulgarie
@@ -229,7 +224,8 @@ Corée (Nord)
 Corée (Sud)
 Croatie
 Cuba
-Danemark a
+Danemarka
+Dominique
 Emirats arabes unis
 Erythrée
 Espagne
@@ -239,22 +235,18 @@ Finlande
 France
 Gabon
 Ghana
+Grèce
 Grenade
 Guatemala
-Guinée-Bissau
-Hongrie
-Iles Cook
-Iles Marshall
-Inde
-Irlande
 
-28 octobre
 17 juin
 11 novembre
+28 octobre
 17 août
 23 septembre
 16 mars
 10 décembre
+6 avril
 23 août
 30 juin
 15 avril
@@ -264,13 +256,14 @@ Irlande
 3 mai
 2 septembre
 
+2004 A
+2004 A
 2002
-2004 A
-2004 A
 2005
 2004
 2005
 2002 A
+2006
 2004 A
 2004
 2002 A
@@ -280,37 +273,32 @@ Irlande
 2000
 2004
 
+15 septembre 2004
+9 février
+2005
 26 janvier
-15 septembre
-9 février
-15 novembre
-22 décembre
+2003
+15 novembre 2005
+22 décembre 2004
 14 juin
+2005
 10 mars
-21 novembre
-28 septembre
+2003
+5 juillet
+2006
+21 novembre 2004
+28 septembre 2004
 14 juillet
+2002
 9 février
-25 février
-25 février
-25 février
-1er décembre
-
 2003
-2004
-2005
-2005
-2004
-2005
-2003
-2004
-2004
+25 février
 2002
-2003
+25 février
 2002
+25 février
 2002
-2002
-2004
+1er décembre 2004
 
 25 mars
 2 décembre
@@ -321,6 +309,7 @@ Irlande
 25 avril
 12 septembre
 24 septembre
+7 mars
 16 février
 5 juillet
 19 février
@@ -330,14 +319,9 @@ Irlande
 25 juillet
 4 décembre
 8 août
+27 janvier
 12 janvier
 21 janvier
-12 novembre
-23 avril
-22 décembre
-19 mai
-3 mars
-6 octobre
 
 2002
 2002 A
@@ -348,6 +332,7 @@ Irlande
 2002
 2005
 2003
+2006 A
 2005 A
 2005 A
 2002
@@ -357,14 +342,9 @@ Irlande
 2003
 2000 A
 2005 A
+2006
 2004 A
 2002 A
-2002 A
-2002
-2003 A
-2004 A
-2003 A
-2005
 
 23 juin
 2 mars
@@ -375,6 +355,7 @@ Irlande
 24 juillet
 11 décembre
 23 décembre
+5 juin
 17 mai
 3 octobre
 20 mai
@@ -384,14 +365,13 @@ Irlande
 23 octobre
 25 février
 6 novembre
+27 avril
 11 avril
 21 avril
-10 février
-22 juillet
-21 mars
-17 août
-1er juin
-4 janvier
+
+5
+
+Entrée en vigueur
 
 2002
 2003
@@ -402,23 +382,23 @@ Irlande
 2002
 2005
 2003
-2005
-2005
-2002
-2004
-2003
-2002
-2003
-2002
-2005
-2004
-2002
-2003
-2002
-2004
-2004
-0203
 2006
+2005
+2005
+2002
+2004
+2003
+2002
+2003
+2002
+2005
+2006
+2004
+2002
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html)
+
 5
 
 0.814.021.4
@@ -430,6 +410,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Guinée-Bissau
+Hongrie
+Iles Cook
+Iles Marshall
+Inde
+Indonésie
+Irlande
 Islande
 Israël
 Italie
@@ -464,18 +451,18 @@ Pakistan
 Palaos
 Panama
 Pays-Bas*
+Pologne
 République tchèque
+Roumanie
 Royaume-Uni
-Rwanda
-Sainte-Lucie
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie-et-Monténégro
-Seychelles
-Sierra Leone
-Slovaquie
 
+12 novembre
+23 avril
+22 décembre
+19 mai
+3 mars
+26 janvier
+6 octobre
 31 mars
 15 avril
 22 octobre
@@ -510,158 +497,143 @@ Slovaquie
 29 mai
 5 décembre
 13 novembre
+13 avril
 9 mai
+17 novembre
 12 octobre
-7 janvier
-12 décembre
-4 octobre
-19 novembre
-8 octobre
-22 mars
-26 août
-29 août
-22 mai
 
 6
 
 Entrée en vigueur
 
-2004
-2004
-2004
+2002 A
+2002
 2003 A
-2002
-2001
-2005
 2004 A
-2004
-2004 A
-2003
-2004
-2001
-2002 A
-2002 A
-2001
-2002 A
-2004
-2003
-2003
-2001 A
-2003
-2004 A
-2005
-2004
 2003 A
-2001
-2001
-2001
-2005
-2005
-2001 A
-2001
-2001
-2001
-2001
-2004 A
-2001
-2001
-2001 A
-2003
-2005 A
-2002 A
-2001 A
-2002
-
-29 juin
-14 juillet
-20 janvier
-23 décembre
-28 novembre
-25 février
-3 janvier
-7 novembre
-7 octobre
-28 février
-22 mars
-15 juin
-25 février
-21 août
-16 avril
-25 février
-2 décembre
-23 juin
-21 mars
-22 juin
-25 février
-2 juillet
-9 décembre
-23 novembre
-22 août
-21 mars
-27 février
-25 février
-25 février
-19 avril
-1er décembre
-25 février
-5 mars
-25 février
-25 février
-25 février
-6 avril
-12 mars
-25 février
-25 février
-6 janvier
-20 juin
-24 novembre
-25 février
-20 août
-
-2004
-2004
-2005
-2003
-2002
-2002
 2006
-2004
-2004
 2005
 2004
 2004
-2002
-2002
-2002
-2002
-2002
 2004
-2004
-2003
+2003 A
 2002
+2001
+2005
+2004 A
+2004
+2004 A
 2003
 2004
+2001
+2002 A
+2002 A
+2001
+2002 A
+2004
+2003
+2003
+2001 A
+2003
+2004 A
 2005
 2004
-2004
-2002
-2002
-2002
+2003 A
+2001
+2001
+2001
 2005
 2005
-2002
-2002
-2002
-2002
-2002
-2004
-2002
-2002
-2002
-2004
+2001 A
+2001
+2001
+2006
+2001
 2005
+2001
+
+10 février
+2003
+22 juillet
 2002
+21 mars
+2004
+17 août
+2004
+1er juin
+0203
+26 avril
+2006
+4 janvier
+2006
+29 juin
+2004
+14 juillet
+2004
+20 janvier
+2005
+23 décembre 2003
+28 novembre 2002
+25 février
 2002
+3 janvier
+2006
+7 novembre 2004
+7 octobre
+2004
+28 février
+2005
+22 mars
+2004
+15 juin
+2004
+25 février
+2002
+21 août
+2002
+16 avril
+2002
+25 février
+2002
+2 décembre 2002
+23 juin
+2004
+21 mars
+2004
+22 juin
+2003
+25 février
+2002
+2 juillet
+2003
+9 décembre 2004
+23 novembre 2005
+22 août
+2004
+21 mars
+2004
+27 février
+2002
+25 février
+2002
+25 février
+2002
+19 avril
+2005
+1er décembre 2005
+25 février
+2002
+5 mars
+2002
+25 février
+2002
+12 juillet
+2006
+25 février
+2002
+15 février
+2006
+25 février
 2002
 
 0.814.021.4
@@ -673,12 +645,24 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Russie
+Rwanda
+Sainte-Lucie
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
+Slovaquie
 Slovénie
 Somalie
 Soudan
 Sri Lanka
 Suède
 Suisse
+Suriname
+Swaziland
 Tanzanie
 Togo
 Tonga
@@ -689,12 +673,24 @@ Tuvalu
 Uruguay
 Vietnam
 
+14 décembre
+7 janvier
+12 décembre
+4 octobre
+19 novembre
+8 octobre
+22 mars
+26 août
+29 août
+22 mai
 23 janvier
 1er août
 18 mai
 27 novembre
 28 mars
 28 août
+29 mars
+16 décembre
 6 décembre
 26 novembre
 26 novembre
@@ -711,12 +707,24 @@ a
 
 Entrée en vigueur
 
+2005
+2004 A
+2001
+2001
+2001 A
+2003
+2005 A
+2002 A
+2001 A
+2002
 2003
 2001 A
 2004 A
 2002
 2002
 2002
+2006 A
+2005 A
 2002
 2001
 2003
@@ -727,12 +735,24 @@ Entrée en vigueur
 2003 A
 2004
 
+14 mars
+6 avril
+12 mars
+25 février
+25 février
+6 janvier
+20 juin
+24 novembre
+25 février
+20 août
 23 avril
 25 février
 16 août
 25 février
 26 juin
 26 novembre
+27 juin
+16 mars
 6 mars
 25 février
 24 février
@@ -743,12 +763,24 @@ Entrée en vigueur
 8 décembre
 3 mars
 
+2006
+2004
+2002
+2002
+2002
+2004
+2005
+2002
+2002
+2002
 2003
 2002
 2004
 2003
 2002
 2002
+2006
+2006
 2003
 2002
 2004
@@ -759,10 +791,10 @@ Entrée en vigueur
 2003
 2005
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Déclarations.
+Les déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront
+être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/
+ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 L'amendement ne s'applique pas aux Iles Féroé.
 

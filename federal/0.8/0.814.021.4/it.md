@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 3 dicembre 1999"
 lang: "it"
-version: "2005-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20051111/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20051111-it-pdf-a.pdf"
+version: "2006-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20060517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20060517-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,15 +20,15 @@ Approvato dall’Assemblea federale il 6 giugno 20022
 Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
 Entrato in vigore per la Svizzera il 26 novembre 2002
 
-(Stato 14 marzo 2006)
+(Stato 25 luglio 2006)
 
 Art. 1
 
 Emendamento
 
 A. Articolo 2 paragrafo 5
-Al paragrafo 5 dell’articolo 2 del Protocollo3, le parole: articoli che vanno da 2A a
-2E saranno sostituite da: articoli che vanno da 2A a 2F
+Al paragrafo 5 dell’articolo 2 del Protocollo3, le parole: articoli che vanno da 2A a 2E
+saranno sostituite da: articoli che vanno da 2A a 2F
 B. Articolo 2 paragrafi 8 a) e 11
 Al paragrafo 8 lettera a) e al paragrafo 11 dell’articolo 2 del Protocollo, le parole:
 articoli che vanno da 2A a 2H saranno sostituite da: articoli che vanno da 2A a 2I
@@ -66,7 +66,7 @@ RS 0.814.021
 
 0.814.021.4
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 D. Articolo 2I
 Dopo l’articolo 2H del Protocollo va inserito il seguente articolo:
@@ -99,8 +99,8 @@ aderenti al Protocollo.
 Parte vieta l’esportazione delle sostanze controllate appartenenti al gruppo III
 dell’Allegato C verso gli Stati che non sono Parte al Protocollo.
 H. Articolo 4 paragrafi 5 a 7
-Ai paragrafi da 5 a 7 dell’articolo 4 del Protocollo, le parole: Allegati A e B, gruppo
-II degli Allegati C ed E sono sostituite da: Allegati A, B, C, ed E
+Ai paragrafi da 5 a 7 dell’articolo 4 del Protocollo, le parole: Allegati A e B, gruppo II
+degli Allegati C ed E sono sostituite da: Allegati A, B, C, ed E
 I. Articolo 4 paragrafo 8
 Al paragrafo 8 dell’articolo 4 del Protocollo, le parole: articoli che vanno da 2A a 2E,
 articoli 2G e 2H sono sostituite da: articoli che vanno da 2A a 2I
@@ -109,7 +109,7 @@ Al paragrafo 4 dell’articolo 5 del Protocollo, le parole: articoli che vanno d
 sono sostituite da: articoli che vanno da 2A a 2I
 2
 
-Sostanze che impoveriscono lo strato d’ozono–
+Sostanze che impoveriscono lo strato d’ozono –
 Emendamento al Protocollo di Montreal del 3 dicembre 1999
 
 0.814.021.4
@@ -137,8 +137,8 @@ Ogni Parte fornisce al Segretariato le statistiche dei quantitativi annui delle 
 controllate di cui all’Allegato E utilizzate a fini di quarantena e nelle operazioni di
 pre-imbarco.
 P. Articolo 10
-Al paragrafo 1 dell’articolo 10 del Protocollo, le parole: articoli che vanno da 2A a
-2E saranno sostituite da: articoli che vanno da 2A a 2E e articolo 2I
+Al paragrafo 1 dell’articolo 10 del Protocollo, le parole: articoli che vanno da 2A a 2E
+saranno sostituite da: articoli che vanno da 2A a 2E e articolo 2I
 Q. Articolo 17
 All’articolo 17 del Protocollo, le parole: articoli che vanno da 2A a 2H saranno
 sostituite da: articoli che vanno da 2A a 2I
@@ -168,7 +168,7 @@ CH2BrCl
 0.814.021.4
 Art. 2
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Collegamenti con l’emendamento del 1997
 
@@ -185,30 +185,24 @@ stati depositati almeno venti strumenti di ratifica, accettazione o approvazione
 stesso da parte di Stati o organizzazioni regionali d’integrazione economica che sono
 Parti contraenti al Protocollo di Montreal sulle sostanze che riducono lo strato di
 ozono. Se per tale data questa condizione non è soddisfatta, l’emendamento entra in
-vigore il novantesimo giorno successivo a quello in cui la condizione è soddisfatta.4
+vigore il novantanovesimo giorno successivo a quello in cui la condizione è soddisfatta.
 2. Ai fini del paragrafo 1, gli strumenti depositati dalle organizzazioni regionali
 d’integrazione economica non sono aggiunti al computo di quelli depositati dagli Stati
 membri di tale organizzazione.
 3. Una volta entrato in vigore ai sensi del paragrafo 1, per tutte le altre Parti al
-Protocollo il presente strumento entra in vigore il novantesimo giorno successivo al
-deposito da parte di queste ultime del relativo strumento di ratifica, accettazione o
-approvazione.5
+Protocollo il presente strumento entra in vigore il novantanovesimo giorno successivo
+al deposito da parte di queste ultime del relativo strumento di ratifica, accettazione o
+approvazione.
 (Seguono le firme)
 
 4
-5
 
-4
-
-RU 2006 847
-RU 2006 847
-
-Sostanze che impoveriscono lo strato d’ozono–
+Sostanze che impoveriscono lo strato d’ozono –
 Emendamento al Protocollo di Montreal del 3 dicembre 1999
 
 0.814.021.4
 
-Campo d’applicazione il 11 novembre 2005
+Campo d’applicazione il 17 maggio 20064
 Stati partecipanti
 
 Ratifica
@@ -219,6 +213,7 @@ Australia
 Austria
 Bahamas
 Barbados
+Belgio
 Bhutan
 Brasile
 Bulgaria
@@ -236,6 +231,7 @@ Corea (Sud)
 Croazia
 Cuba
 Danimarcaa
+Dominica
 Emirati Arabi Uniti
 Eritrea
 Estonia
@@ -247,21 +243,17 @@ Ghana
 Giamaica
 Giappone
 Giordania
+Grecia
 Grenada
 Guatemala
 Guinea-Bissau
-India
-Irlanda
-Islanda
-Isole Cook
-Isole Marshall
-Israele
 
 17 giugno
 17 agosto
 23 settembre
 16 marzo
 10 dicembre
+6 aprile
 23 agosto
 30 giugno
 15 aprile
@@ -279,6 +271,7 @@ Israele
 25 aprile
 12 settembre
 24 settembre
+7 marzo
 16 febbraio
 5 luglio
 22 dicembre
@@ -290,15 +283,12 @@ Israele
 24 settembre
 30 agosto
 1° febbraio
+27 gennaio
 12 gennaio
 21 gennaio
 12 novembre
-3 marzo
-6 ottobre
-31 marzo
-22 dicembre
-19 maggio
-15 aprile
+
+4
 
 Entrata in vigore
 
@@ -307,6 +297,7 @@ Entrata in vigore
 2004
 2005
 2002 A
+2006
 2004 A
 2004
 2002 A
@@ -324,6 +315,7 @@ Entrata in vigore
 2002
 2005
 2003
+2006 A
 2005 A
 2005 A
 2003
@@ -335,21 +327,17 @@ Entrata in vigore
 2003 A
 2002
 2001
+2006
 2004 A
 2002 A
 2002 A
-2003 A
-2005
-2004
-2003 A
-2004 A
-2004
 
 15 settembre
 15 novembre
 22 dicembre
 14 giugno
 10 marzo
+5 luglio
 21 novembre
 28 settembre
 14 luglio
@@ -367,6 +355,7 @@ Entrata in vigore
 24 luglio
 11 dicembre
 23 dicembre
+5 giugno
 17 maggio
 3 ottobre
 21 marzo
@@ -378,69 +367,72 @@ Entrata in vigore
 23 dicembre
 28 novembre
 25 febbraio
+27 aprile
 11 aprile
 21 aprile
 10 febbraio
-1° giugno
-4 gennaio
-29 giugno
-21 marzo
-17 agosto
-14 luglio
 
 2004
 2005
 2004
 2005
 2003
-2004
-2004
-2002
-2003
-2002
-2002
-2002
-2004
-2003
-2002
-2002
-2005
-2002
-2004
-2002
-2005
-2003
-2005
-2005
-2004
-2002
-2003
-2002
-2003
-2005
-2003
-2002
-2002
-2004
-2002
-2003
-0203
 2006
 2004
 2004
+2002
+2003
+2002
+2002
+2002
 2004
+2003
+2002
+2002
+2005
+2002
 2004
+2002
+2005
+2003
+2006
+2005
+2005
+2004
+2002
+2003
+2002
+2003
+2005
+2003
+2002
+2002
+2006
+2004
+2002
+2003
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 5
 
 0.814.021.4
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+India
+Indonesia
+Irlanda
+Islanda
+Isole Cook
+Isole Marshall
+Israele
 Italia
 Kirghizistan
 Kiribati
@@ -470,23 +462,23 @@ Paesi Bassi*
 Pakistan
 Palau
 Panama
+Polonia
 Regno Unito
 Repubblica Ceca
+Romania
 Ruanda
+Russia
 Saint Lucia
 Samoa
-Seicelle
-Senegal
-Serbia e Montenegro
-Sierra Leone
-Slovacchia
-Slovenia
-Somalia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
+São Tomé e Príncipe
 
+3 marzo
+26 gennaio
+6 ottobre
+31 marzo
+22 dicembre
+19 maggio
+15 aprile
 22 ottobre
 5 ottobre
 9 agosto
@@ -516,27 +508,27 @@ Sudafrica
 2 settembre
 29 maggio
 5 dicembre
+13 aprile
 12 ottobre
 9 maggio
+17 novembre
 7 gennaio
+14 dicembre
 12 dicembre
 4 ottobre
-26 agosto
-8 ottobre
-22 marzo
-29 agosto
-22 maggio
-23 gennaio
-1° agosto
-19 febbraio
-27 novembre
-1° ottobre
-11 novembre
+19 novembre
 
 6
 
 Entrata in vigore
 
+2003 A
+2006
+2005
+2004
+2003 A
+2004 A
+2004
 2004
 2005
 2004 A
@@ -566,23 +558,23 @@ Entrata in vigore
 2005
 2001 A
 2001
+2006
 2001
 2001
+2005
 2004 A
+2005
 2001
 2001
-2002 A
-2003
-2005 A
 2001 A
-2002
-2003
-2001 A
-2002
-2002
-2003
-2004 A
 
+1° giugno
+26 aprile
+4 gennaio
+29 giugno
+21 marzo
+17 agosto
+14 luglio
 20 gennaio
 3 gennaio
 7 novembre
@@ -612,23 +604,23 @@ Entrata in vigore
 1° dicembre
 25 febbraio
 5 marzo
+12 luglio
 25 febbraio
 25 febbraio
+15 febbraio
 6 aprile
+14 marzo
 12 marzo
 25 febbraio
-24 novembre
-6 gennaio
-20 giugno
 25 febbraio
-20 agosto
-23 aprile
-25 febbraio
-20 maggio
-25 febbraio
-30 dicembre
-9 febbraio
 
+0203
+2006
+2006
+2004
+2004
+2004
+2004
 2005
 2006
 2004
@@ -658,24 +650,17 @@ Entrata in vigore
 2005
 2002
 2002
+2006
 2002
 2002
+2006
 2004
+2006
 2002
 2002
 2002
-2004
-2005
-2002
-2002
-2003
-2002
-2002
-2003
-2003
-2005
 
-Sostanze che impoveriscono lo strato d’ozono–
+Sostanze che impoveriscono lo strato d’ozono –
 Emendamento al Protocollo di Montreal del 3 dicembre 1999
 
 Stati partecipanti
@@ -683,10 +668,22 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Slovacchia
+Slovenia
+Somalia
+Spagna
+Sri Lanka
+Stati Uniti
+Sudafrica
 Sudan
+Suriname
 Svezia
 Svizzera
-São Tomé e Príncipe
+Swaziland
 Tanzania
 Togo
 Tonga
@@ -698,10 +695,22 @@ Ungheria
 Uruguay
 Vietnam
 
+26 agosto
+8 ottobre
+22 marzo
+29 agosto
+22 maggio
+23 gennaio
+1° agosto
+19 febbraio
+27 novembre
+1° ottobre
+11 novembre
 18 maggio
+29 marzo
 28 marzo
 28 agosto
-19 novembre
+16 dicembre
 6 dicembre
 26 novembre
 26 novembre
@@ -713,14 +722,30 @@ Vietnam
 9 settembre
 3 dicembre
 
+*
+
+a
+
 0.814.021.4
 
 Entrata in vigore
 
-2004 A
-2002
-2002
+2002 A
+2003
+2005 A
 2001 A
+2002
+2003
+2001 A
+2002
+2002
+2003
+2004 A
+2004 A
+2006 A
+2002
+2002
+2005 A
 2002
 2001
 2003
@@ -732,10 +757,22 @@ Entrata in vigore
 2003 A
 2004
 
+24 novembre
+6 gennaio
+20 giugno
+25 febbraio
+20 agosto
+23 aprile
+25 febbraio
+20 maggio
+25 febbraio
+30 dicembre
+9 febbraio
 16 agosto
+27 giugno
 26 giugno
 26 novembre
-25 febbraio
+16 marzo
 6 marzo
 25 febbraio
 24 febbraio
@@ -747,10 +784,22 @@ Entrata in vigore
 8 dicembre
 3 marzo
 
+2002
 2004
+2005
 2002
 2002
+2003
 2002
+2002
+2003
+2003
+2005
+2004
+2006
+2002
+2002
+2006
 2003
 2002
 2004
@@ -762,12 +811,12 @@ Entrata in vigore
 2003
 2005
 
-* Dichiarazioni.
+Dichiarazioni.
 Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
+consultare sul Sito internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
 od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
 internazionali, 3003 Berna.
-a L'emendamento non vale per le Isole Färöer.
+L'emendamento non vale per le Isole Färöer.
 
 7
 
@@ -775,4 +824,4 @@ a L'emendamento non vale per le Isole Färöer.
 
 8
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
