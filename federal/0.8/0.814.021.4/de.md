@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2005-11-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20051111/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20051111-de-pdf-a.pdf"
+version: "2006-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20060517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20060517-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 14. März 2006)
+(Stand am 25. Juli 2006)
 
 Art. 1
 
@@ -41,19 +41,16 @@ geregelten Stoffe in Gruppe I der Anlage C jährlich im Durchschnitt
 –
 
 die Summe aus dem berechneten Umfang ihres Verbrauchs der geregelten
-Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten
-Umfangs ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage A
-von 1989, sowie
+Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten Umfangs ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage A von
+1989, sowie
 
 –
 
 die Summe aus dem berechneten Umfang ihrer Produktion der geregelten
-Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten
-Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A
-von 1989 nicht übersteigt.
+Stoffe in Gruppe I der Anlage C von 1989 und 2,8 v.H. des berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage A von
+1989 nicht übersteigt.
 
-Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5
-Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer
+Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer
 Produktion diese Grenze um bis zu 15 v.H. des berechneten Umfangs ihrer Produktion der geregelten Stoffe in Gruppe I der Anlage C, wie vorstehend definiert, übersteigen.
 AS 2003 3294; BBl 2002 947
 1
@@ -193,7 +190,7 @@ Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
 
 0.814.021.4
 
-Geltungsbereich am 11. November 2005
+Geltungsbereich am 17. Mai 20064
 Vertragsstaaten
 
 Ratifikation
@@ -205,6 +202,7 @@ Afghanistan
 Australien
 Bahamas
 Barbados
+Belgien
 Bhutan
 Brasilien
 Bulgarien
@@ -214,6 +212,7 @@ Chile
 Cook-Inseln
 Dänemarka
 Deutschland
+Dominica
 Eritrea
 Estland
 Europäische Gemeinschaft
@@ -223,9 +222,11 @@ Frankreich
 Gabun
 Ghana
 Grenada
+Griechenland
 Guatemala
 Guinea-Bissau
 Indien
+Indonesien
 Irland
 Island
 Israel
@@ -237,13 +238,6 @@ Kanada
 Kirgisistan
 Kiribati
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
-Korea (Süd-)
-Kroatien
-Kuba
-Lettland
 
 17. Juni
 2004 B
@@ -252,6 +246,8 @@ Lettland
 16. März
 2005
 10. Dezember 2002 B
+6. April
+2006
 23. August
 2004 B
 30. Juni
@@ -259,14 +255,14 @@ Lettland
 15. April
 2002 B
 11. November 2002
-18. Oktober
-2001
+18. Oktober 2001
 3. Mai
 2000
 22. Dezember 2003 B
 24. September 2003
-28. Oktober
-2002
+28. Oktober 2002
+7. März
+2006 B
 5. Juli
 2005 B
 22. Dezember 2003
@@ -277,6 +273,8 @@ Lettland
 2005
 10. März
 2003
+5. Juli
+2006
 21. November 2004
 28. September 2004
 14. Juli
@@ -292,6 +290,8 @@ Lettland
 23. Dezember 2003
 26. Januar
 2003
+5. Juni
+2006
 3. Oktober
 2005
 21. März
@@ -308,19 +308,21 @@ Lettland
 2005 B
 12. Januar
 2004 B
+27. Januar
+2006
 21. Januar
 2002 B
 12. November 2002 B
 3. März
 2003 B
-6. Oktober
-2005
+26. Januar
+2006
+6. Oktober 2005
 31. März
 2004
 15. April
 2004
-22. Oktober
-2004
+22. Oktober 2004
 24. September 2003 B
 30. August
 2002
@@ -328,23 +330,10 @@ Lettland
 2001
 9. Februar
 2001
-5. Oktober
-2005
+5. Oktober 2005
 9. August
 2004 B
 2. Dezember 2002 B
-19. Oktober
-2001 B
-23. März
-2005 B
-13. Dezember 2001 B
-9. Januar
-2004
-25. April
-2002
-12. September 2005
-9. Juli
-2004
 
 23. Juni
 2002
@@ -357,12 +346,16 @@ Lettland
 6. November 2005
 11. April
 2004
+27. April
+2006
 21. April
 2002
 10. Februar
 2003
 1. Juni
 0203
+26. April
+2006
 4. Januar
 2006
 29. Juni
@@ -382,19 +375,12 @@ Lettland
 7. November 2004
 2. März
 2003
-25. Februar
-2002
-21. Juni
-2005
-13. März
-2002
-8. April
-2004
-24. Juli
-2002
-11. Dezember 2005
-7. Oktober
-2004
+
+4
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 5
 
 0.814.021.4
@@ -408,6 +394,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
+Korea (Süd-)
+Kroatien
+Kuba
+Lettland
 Liberia
 Liechtenstein
 Litauen
@@ -435,25 +428,29 @@ Oman
 Pakistan
 Palau
 Panama
+Polen
 Ruanda
+Rumänien
+Russland
 St. Lucia
 Samoa
 São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
-Seychellen
-Sierra Leone
-Slowakei
-Slowenien
-Somalia
-Spanien
-Sri Lanka
-Südafrika
-Sudan
-Tansania
+Serbien
 
+19. Oktober 2001 B
+23. März
+2005 B
+13. Dezember 2001 B
+9. Januar
+2004
+25. April
+2002
+12. September 2005
+9. Juli
+2004
 30. November 2004 B
 23. Dezember 2003
 17. März
@@ -462,8 +459,7 @@ Tansania
 2001
 16. Januar
 2002 B
-26. Oktober
-2001
+26. Oktober 2001
 3. September 2002 B
 25. März
 2004
@@ -496,38 +492,36 @@ Tansania
 29. Mai
 2001 B
 5. Dezember 2001
+13. April
+2006
 7. Januar
 2004 B
+17. November 2005
+14. Dezember 2005
 12. Dezember 2001
-4. Oktober
-2001
+4. Oktober 2001
 19. November 2001 B
 28. März
 2002
 28. August
 2002
-8. Oktober
-2003
+8. Oktober 2003
 22. März
 2005 B
-26. August
-2002 B
-29. August
-2001 B
-22. Mai
-2002
-23. Januar
-2003
-1. August
-2001 B
-19. Februar
-2002
-27. November 2002
-11. November 2004 B
-18. Mai
-2004 B
-6. Dezember 2002
 
+25. Februar
+2002
+21. Juni
+2005
+13. März
+2002
+8. April
+2004
+24. Juli
+2002
+11. Dezember 2005
+7. Oktober
+2004
 28. Februar
 2005
 22. März
@@ -577,8 +571,14 @@ Tansania
 2002
 5. März
 2002
+12. Juli
+2006
 6. April
 2004
+15. Februar
+2006
+14. März
+2006
 12. März
 2002
 25. Februar
@@ -592,6 +592,86 @@ Tansania
 2004
 20. Juni
 2005
+
+6
+
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
+
+0.814.021.4
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Seychellen
+Sierra Leone
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+Südafrika
+Sudan
+Suriname
+Swasiland
+Tansania
+Togo
+Tonga
+Trinidad und Tobago
+Tschechische Republik
+Tunesien
+Türkei
+Tuvalu
+Ungarn
+Uruguay
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Vietnam
+Zypern
+
+26. August
+2002 B
+29. August
+2001 B
+22. Mai
+2002
+23. Januar
+2003
+1. August
+2001 B
+19. Februar
+2002
+27. November 2002
+11. November 2004 B
+18. Mai
+2004 B
+29. März
+2006 B
+16. Dezember 2005 B
+6. Dezember 2002
+26. November 2001
+26. November 2003
+29. Oktober 2003
+9. Mai
+2001
+16. Mai
+2005 B
+24. Oktober 2003
+4. Oktober 2004
+23. April
+2002
+9. September 2003 B
+16. Februar
+2005 B
+1. Oktober 2003
+12. Oktober 2001
+3. Dezember 2004
+2. September 2004
+
 24. November 2002
 25. Februar
 2002
@@ -609,61 +689,12 @@ Tansania
 2005
 16. August
 2004
+27. Juni
+2006
+16. März
+2006
 6. März
 2003
-
-6
-
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1999 des Prot.
-
-0.814.021.4
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
-Tunesien
-Türkei
-Tuvalu
-Ungarn
-Uruguay
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich
-Vietnam
-Zypern
-
-26. November 2001
-26. November 2003
-29. Oktober
-2003
-9. Mai
-2001
-16. Mai
-2005 B
-24. Oktober
-2003
-4. Oktober
-2004
-23. April
-2002
-9. September 2003 B
-16. Februar
-2005 B
-1. Oktober
-2003
-12. Oktober
-2001
-3. Dezember 2004
-2. September 2004
-
 25. Februar
 2002
 24. Februar
