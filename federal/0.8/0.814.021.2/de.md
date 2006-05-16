@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 25. November 1992"
 lang: "de"
-version: "2005-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20050527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20050527-de-pdf-a.pdf"
+version: "2006-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20060517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20060517-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 15. Dezember 1996
 
-(Stand am 14. Juni 2005)
+(Stand am 2. August 2006)
 
 Art. 1
 
@@ -47,6 +47,7 @@ sofern der gesamte berechnete Umfang des zusammengefassten Verbrauchs der
 betreffenden Vertragsparteien, die in Artikel 2F festgelegten Verbrauchsgrenzen
 nicht übersteigt. Eine solche Übertragung des Verbrauchs wird dem Sekretariat von
 jeder der betroffenen Vertragsparteien unter Angabe der Bedingungen der Übertragung und des Zeitraums, für den sie gelten soll, notifiziert.
+
 AS 2002 2793; BBl 1996 I 541
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -107,8 +108,6 @@ jährlich 10 v.H. der in Absatz 1 genannten Summe nicht übersteigt.
 der am 1. Januar 2020 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage C
 jährlich 0,5 v.H. der in Absatz 1 genannten Summe nicht übersteigt.
-6. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
-der am 1. Januar 2030 beginnt, und in jedem Zwölfmonatszeitraum danach der
 
 2
 
@@ -116,6 +115,8 @@ Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
 0.814.021.2
 
+6. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
+der am 1. Januar 2030 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage C
 Null nicht übersteigt.
 7. Vom 1. Januar 1996 an wird sich jede Vertragspartei bemühen, dafür zu sorgen,
@@ -160,18 +161,18 @@ während derselben Zeiträume dafür, dass der berechnete Umfang ihrer Produktio
 dieses Stoffes jährlich denjenigen von 1991 nicht übersteigt. Zur Befriedigung der
 grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um
 bis zu 10 v.H. desjenigen von 1991 übersteigen. Der berechnete Umfang des
-Verbrauchs und der Produktion nach diesem Artikel schliesst nicht die Mengen ein,
 3
 
 0.814.021.2
 
 Schutz des ökologischen Gleichgewichts
 
+Verbrauchs und der Produktion nach diesem Artikel schliesst nicht die Mengen ein,
 die von der Vertragspartei in Quarantänefällen und vor dem Transport verwendet
 werden.
 J. Artikel 3
 In Artikel 3 des Protokolls werden die Worte «2A bis 2E» durch die Worte «2A bis
-2H» und die Worte «oder Anlage B» jedesmal, wenn dieser Ausdruck vorkommt,
+2H» und die Worte «oder Anlage B» jedes Mal, wenn dieser Ausdruck vorkommt,
 durch die Worte «, Anlage B, Anlage C oder Anlage E» ersetzt.
 K. Artikel 4 Absatz 1ter
 Nach Artikel 4 Absatz 1bis des Protokolls wird folgender Absatz eingefügt:
@@ -196,7 +197,8 @@ mit geregelten Stoffen in Gruppe II der Anlage C hergestellt werden, jedoch kein
 solchen Stoffe enthalten, aus Staaten, die nicht Vertragsparteien des Protokolls sind,
 zu verbieten oder zu beschränken. Wenn dies für durchführbar befunden wird,
 erarbeiten die Vertragsparteien nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer Anlage eine Liste solcher Erzeugnisse. Vertragsparteien,
-die gegen die Anlage nicht Einspruch nach diesen Verfahren eingelegt haben, ver4
+die gegen die Anlage nicht Einspruch nach diesen Verfahren eingelegt haben, verbieten oder beschränken innerhalb eines Jahres nach Inkrafttreten der Anlage die
+4
 
 4
 
@@ -206,7 +208,6 @@ Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
 0.814.021.2
 
-bieten oder beschränken innerhalb eines Jahres nach Inkrafttreten der Anlage die
 Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls
 sind.
 O. Artikel 4 Absätze 5, 6 und 7
@@ -240,7 +241,8 @@ Artikels, der Bewertungen nach Artikel 6 und aller anderen zweckdienlichen Infor
 Artikel 2 Absatz 9 dargelegten Verfahren
 a)
 
-in bezug auf Artikel 2F Absätze 1 bis 6 das Bezugsjahr, die Ausgangsmengen, die Regelungszeitpläne und die Auslauffristen für den Verbrauch der
+in Bezug auf Artikel 2F Absätze 1 bis 6 das Bezugsjahr, die Ausgangsmengen, die Regelungszeitpläne und die Auslauffristen für den Verbrauch der
+geregelten Stoffe in Gruppe I der Anlage C, die auf die in Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung finden;
 
 5
 
@@ -248,18 +250,15 @@ in bezug auf Artikel 2F Absätze 1 bis 6 das Bezugsjahr, die Ausgangsmengen, die
 
 Schutz des ökologischen Gleichgewichts
 
-geregelten Stoffe in Gruppe I der Anlage C, die auf die in Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung finden;
 b)
 
-in bezug auf Artikel 2G, die Auslauffrist für die Produktion und den
+in Bezug auf Artikel 2G, die Auslauffrist für die Produktion und den
 Verbrauch der geregelten Stoffe in Gruppe II der Anlage C, die auf die in
 Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung findet, und
 
 c)
 
-in bezug auf Artikel 2H das Bezugsjahr, die Ausgangsmengen und die Regelungszeitpläne für die Produktion und den Verbrauch des geregelten Stoffes
-in Anlage E, die auf die in Absatz 1 des vorliegenden Artikels bezeichneten
-Vertragsparteien Anwendung finden.
+in Bezug auf Artikel 2H das Bezugsjahr, die Ausgangsmengen und die Regelungszeitpläne für die Produktion und den Verbrauch des geregelten Stoffes in Anlage E, die auf die in Absatz 1 des vorliegenden Artikels bezeichneten Vertragsparteien Anwendung finden.
 
 T. Artikel 5 Absatz 4
 In Artikel 5 Absatz 4 des Protokolls werden die Worte «Artikeln 2A bis 2E» durch
@@ -286,21 +285,24 @@ Tag, an dem die in dem Protokoll für die Stoffe in den Anlagen B, C beziehungsw
 Daten über ihre Produktion, ihre Einfuhren und ihre Ausfuhren jedes der geregelten
 Stoffe
 –
-6
 
 in den Anlagen B und C für das Jahr 1989,
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
-
 –
-
-0.814.021.2
 
 in Anlage E für das Jahr 1991
 
 oder, wenn solche Daten nicht vorliegen, bestmögliche Schätzungen.
-3. Jede Vertragspartei übermittelt dem Sekretariat statistische Daten über ihre jährliche Produktion (im Sinne des Artikels 1 Nummer 5) jedes der in den Anlagen A, B,
-C und E geregelten Stoffe sowie gesondert für jeden Stoff über
+
+6
+
+Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+
+0.814.021.2
+
+3. Jede Vertragspartei übermittelt dem Sekretariat statistische Daten über ihre
+jährliche Produktion (im Sinne des Artikels 1 Nummer 5) jedes der in den Anlagen
+A, B, C und E geregelten Stoffe sowie gesondert für jeden Stoff über
 –
 
 Mengen, die als Ausgangsmaterial zur Herstellung anderer Stoffe verwendet
@@ -313,7 +315,7 @@ Mengen, die durch von den Vertragsparteien genehmigte Verfahren vernichtet wurde
 –
 
 Einfuhren aus sowie Ausfuhren nach Vertragsparteien und Nichtvertragsparteien für das Jahr, in dem die Bestimmungen betreffend die Stoffe in den
-Anlagen A, B, C beziehungsweise E für diese Vertragspartei in Kraft getreten sind, sowie für jedes darauffolgende Jahr. Die Daten werden spätestens
+Anlagen A, B, C beziehungsweise E für diese Vertragspartei in Kraft getreten sind, sowie für jedes darauf folgende Jahr. Die Daten werden spätestens
 neun Monate nach Ablauf des Jahres übermittelt, auf das sie sich beziehen.
 
 Y. Artikel 7 Absatz 3bis
@@ -334,6 +336,9 @@ festgelegten Regelungsmassnahmen» folgende Worte eingefügt: «sowie aller in d
 Artikeln 2F bis 2H festgelegten Regelungsmassnahmen, die nach Artikel 5 Absatz 1bis beschlossen worden sind,».
 CC. Artikel 11 Absatz 4 Buchstabe g
 In Artikel 11 Absatz 4 Buchstabe g des Protokolls werden folgende Worte gestrichen: «und die Lage im Hinblick auf Übergangsstoffe».
+DD. Artikel 17
+In Artikel 17 des Protokolls werden die Worte «2A bis 2E» durch folgende Worte
+ersetzt: «2A bis 2H».
 
 7
 
@@ -341,15 +346,6 @@ In Artikel 11 Absatz 4 Buchstabe g des Protokolls werden folgende Worte gestrich
 
 Schutz des ökologischen Gleichgewichts
 
-DD. Artikel 17
-In Artikel 17 des Protokolls werden die Worte «2A bis 2E» durch folgende Worte
-ersetzt: «2A bis 2H».
-
-8
-
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
-
-0.814.021.2
 EE. Anlagen
 
 1. Anlage C
@@ -421,29 +417,29 @@ Ozonabbaupotential*
 0,04
 0,055
 0,02
-0,01 – 0,04
-0,02 – 0,08
-0,02 – 0,06
+0,01 –0,04
+0,02 –0,08
+0,02 –0,06
 0,02
-0,02 – 0,04
+0,02 –0,04
 0,022
-0,007– 0,05
-0,008– 0,05
-0,02 – 0,06
-0,005– 0,07
+0,007–0,05
+0,008–0,05
+0,02 –0,06
+0,005–0,07
 0,11
-0,008– 0,07
+0,008–0,07
 0,065
-0,003– 0,005
-0,015– 0,07
-0,01 – 0,09
-0,01 – 0,08
-0,01 – 0,09
-0,02 – 0,07
+0,003–0,005
+0,015–0,07
+0,01 –0,09
+0,01 –0,08
+0,01 –0,09
+0,02 –0,07
 0,025
 0,033
-0,02 – 0,10
-0,05 – 0,09
+0,02 –0,10
+0,05 –0,09
 
 Gruppe I
 CHFCl2
@@ -476,6 +472,8 @@ C3H2FCl5
 
 **
 
+8
+
 Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
 Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
 Ozonabbaupotentiale wurden durch Berechnungen auf der Grundlage von
@@ -487,11 +485,9 @@ Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
 Bezeichnet die wirtschaftlich bedeutendsten Stoffe samt Ozonabbaupotentialwerten, die
 für die Zwecke des Protokolls verwendet werden sollen.
 
-9
+Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
 0.814.021.2
-
-Schutz des ökologischen Gleichgewichts
 
 Gruppe
 
@@ -546,20 +542,20 @@ C3H6FCl
 9
 5
 
-0,008– 0,10
-0,007– 0,23
-0,01 – 0,28
-0,03 – 0,52
-0,004– 0,09
-0,005– 0,13
-0,007– 0,12
-0,009– 0,14
-0,001– 0,01
-0,005– 0,04
-0,003– 0,03
-0,002– 0,02
-0,002– 0,02
-0,001– 0,03
+0,008–0,10
+0,007–0,23
+0,01 –0,28
+0,03 –0,52
+0,004–0,09
+0,005–0,13
+0,007–0,12
+0,009–0,14
+0,001–0,01
+0,005–0,04
+0,003–0,03
+0,002–0,02
+0,002–0,02
+0,001–0,03
 
 1
 1
@@ -586,24 +582,24 @@ C3H6FCl
 1,00
 0,74
 0,73
-0,3 – 0,8
-0,5 – 1,8
-0,4 – 1,6
-0,7 – 1,2
-0,1 – 1,1
-0,2 – 1,5
-0,7 – 1,6
-0,1 – 1,7
-0,2 – 1,1
-0,07 – 0,1
-0,3 – 1,5
-0,2 – 1,9
-0,3 – 1,8
-0,5 – 2,2
-0,9 – 2,0
-0,7 – 3,3
-0,1 – 1,9
-0,2 – 2,1
+0,3 –0,8
+0,5 –1,8
+0,4 –1,6
+0,7 –1,2
+0,1 –1,1
+0,2 –1,5
+0,7 –1,6
+0,1 –1,7
+0,2 –1,1
+0,07–0,1
+0,3 –1,5
+0,2 –1,9
+0,3 –1,8
+0,5 –2,2
+0,9 –2,0
+0,7 –3,3
+0,1 –1,9
+0,2 –2,1
 
 Gruppe II
 CHFBr2
@@ -629,8 +625,6 @@ C3H2FBr5
 C3H2F2Br4
 *
 
-10
-
 (R 22B1)
 
 Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
@@ -642,7 +636,11 @@ Isomeren. Der obere Wert ist eine Schätzung des Ozonabbaupotentials des Isomers
 dem höchsten Ozonabbaupotential, und der untere Wert ist eine Schätzung des
 Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+9
+
+0.814.021.2
+
+Schutz des ökologischen Gleichgewichts
 
 Gruppe
 
@@ -662,8 +660,6 @@ C3H5FBr2
 C3H5F2Br
 C3H6FBr
 *
-
-0.814.021.2
 
 Anzahl der Isomere
 
@@ -686,16 +682,16 @@ Ozonabbaupotential*
 0,2 – 5,6
 0,3 – 7,5
 0,9 –14
-0,08 – 1,9
+0,08– 1,9
 0,1 – 3,1
 0,1 – 2,5
 0,3 – 4,4
-0,03 – 0,3
+0,03– 0,3
 0,1 – 1,0
-0,07 – 0,8
-0,04 – 0,4
-0,07 – 0,8
-0,02 – 0,7
+0,07– 0,8
+0,04– 0,4
+0,07– 0,8
+0,02– 0,7
 
 Ist für das Ozonabbaupotential ein Bereich angegeben, so wird der höchste Wert dieses
 Bereichs für die Zwecke des Protokolls verwendet. Die als Einzelwerte angegebenen
@@ -714,7 +710,7 @@ Gruppe
 
 Stoff
 
-Ozonabbaupotcntial
+Ozonabbaupotential
 
 CH3Br
 
@@ -733,12 +729,13 @@ Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde zu dieser Änderun
 hinterlegen, ohne eine solche Urkunde zu der auf der zweiten Tagung der Vertragsparteien am 29. Juni 1990 in London angenommenen Änderung zuvor hinterlegt zu
 haben oder gleichzeitig zu hinterlegen.
 
-11
+10
 
-0.814.021.2
+Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+
 Art. 3
 
-Schutz des ökologischen Gleichgewichts
+0.814.021.2
 
 Inkrafttreten
 
@@ -751,19 +748,20 @@ zu dem sie erfüllt worden ist.
 Wirtschaftsintegration hinterlegte Urkunde nicht als zusätzliche Urkunde zu den von
 den Mitgliedstaaten der betreffenden Organisation hinterlegten Urkunden.
 3. Nach Inkrafttreten dieser Änderung gemäss Absatz 1 tritt sie für jede andere
-Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in Kraft.
+Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde in
+Kraft.
 
 5
 
-12
-
 SR 0.814.021
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+11
 
 0.814.021.2
 
-Geltungsbereich am 27. Mai 2005
+Schutz des ökologischen Gleichgewichts
+
+Geltungsbereich am 17. Mai 20066
 Vertragsstaaten
 
 Ratifikation
@@ -803,15 +801,13 @@ Costa Rica
 Côte d’Ivoire
 Dänemark*
 Deutschland
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
+Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EWG/EU)
-Fidschi
-Finnland
 
 17. Juni
 2004 B
@@ -870,11 +866,15 @@ Finnland
 2003
 21. Dezember 1993
 28. Dezember 1993
+7. März
+2006 B
 24. Dezember 2001 B
 30. Juli
 1999 B
 24. November 1993 B
 8. Dezember 2000 B
+5. Juli
+2005 B
 12. April
 1999
 
@@ -933,6 +933,8 @@ Finnland
 1994
 14. Juni
 1994
+5. Juni
+2006
 24. März
 2002
 28. Oktober
@@ -941,35 +943,26 @@ Finnland
 1994
 8. März
 2001
+3. Oktober
+2005
 11. Juli
 1999
 
-20. November 1995
-17. Mai
-2000 B
-16. November 1993
+6
 
-18. Februar
-15. August
-14. Juni
+12
 
-1996
-2000
-1994
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
-13
-
-0.814.021.2
-
-Schutz des ökologischen Gleichgewichts
+Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-
-In-Kraft-Treten
-
+Europäische Gemeinschaft
+(EG/EWG/EU)
+Fidschi
+Finnland
 Frankreich
 Gabun
 Georgien
@@ -1011,10 +1004,18 @@ Kuwait
 Lettland
 Libanon
 Liberia
-Libyen
-Liechtenstein
-Litauen
 
+0.814.021.2
+
+Ratifikation
+Beitritt (B)
+
+In-Kraft-Treten
+
+20. November 1995
+17. Mai
+2000 B
+16. November 1993
 3. Januar
 1996
 4. Dezember 2000 B
@@ -1087,11 +1088,13 @@ Litauen
 2000 B
 15. Januar
 1996 B
-24. September 2004 B
-22. November 1996 B
-3. Februar
-1998
 
+18. Februar
+1996
+15. August
+2000
+14. Juni
+1994
 2. April
 1996
 4. März
@@ -1167,17 +1170,11 @@ Litauen
 2000
 14. April
 1996
-23. Dezember 2004
-20. Februar
-1997
-4. Mai
-1998
-
-14
-
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+13
 
 0.814.021.2
+
+Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
@@ -1186,6 +1183,9 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+Libyen
+Liechtenstein
+Litauen
 Luxemburg
 Madagaskar
 Malawi
@@ -1195,6 +1195,7 @@ Mali
 Malta
 Marokko
 Marshallinseln
+Mauretanien
 Mauritius
 Mazedonien
 Mexiko
@@ -1226,10 +1227,12 @@ Polen
 Portugal
 Ruanda
 Rumänien
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
+Russland
 
+24. September 2004 B
+22. November 1996 B
+3. Februar
+1998
 9. Mai
 1994
 16. Januar
@@ -1245,6 +1248,8 @@ St. Vincent und die Grenadinen
 28. Dezember 1995 B
 24. Mai
 1993 B
+22. Juli
+2005
 30. November 1993
 9. November 1998
 16. September 1994
@@ -1295,12 +1300,13 @@ St. Vincent und die Grenadinen
 7. Januar
 2004 B
 28. November 2000
-8. Juli
-1998 B
-24. August
-1999 B
-2. Dezember 1996 B
+14. Dezember 2005
 
+23. Dezember 2004
+20. Februar
+1997
+4. Mai
+1998
 7. August
 1994
 16. April
@@ -1318,6 +1324,8 @@ St. Vincent und die Grenadinen
 1996
 14. Juni
 1994
+20. Oktober
+2005
 14. Juni
 1994
 7. Februar
@@ -1369,17 +1377,14 @@ St. Vincent und die Grenadinen
 2004
 26. Februar
 2001
-6. Oktober
-1998
-22. November 1999
-2. März
-1997
+14. März
+2006
 
-15
+14
+
+Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
 
 0.814.021.2
-
-Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
@@ -1388,6 +1393,9 @@ Beitritt (B)
 
 In-Kraft-Treten
 
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Salomon-Inseln
 Samoa
 Sao Tome und Principe
@@ -1395,7 +1403,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1407,6 +1415,8 @@ Spanien
 Sri Lanka
 Südafrika
 Sudan
+Suriname
+Swasiland
 Syrien
 Tansania
 Thailand
@@ -1427,11 +1437,12 @@ Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
-Vereinigtes Königreich*
-Britische Jungferninseln
-Guernsey
-Jersey
 
+8. Juli
+1998 B
+24. August
+1999 B
+2. Dezember 1996 B
 17. August
 1999 B
 4. Oktober
@@ -1466,6 +1477,9 @@ Jersey
 2001 B
 2. Januar
 2002 B
+29. März
+2006 B
+16. Dezember 2005 B
 30. November 1999 B
 6. Dezember 2002
 1. Dezember 1995
@@ -1497,15 +1511,12 @@ Jersey
 2005
 2. März
 1994
-4. Januar
-1995
-30. Oktober
-1995
-4. Januar
-1995
-4. Januar
-1995
 
+6. Oktober
+1998
+22. November 1999
+2. März
+1997
 15. November 1999
 2. Januar
 2002
@@ -1537,6 +1548,10 @@ Jersey
 2001
 2. April
 2002
+27. Juni
+2006
+16. März
+2006
 28. Februar
 2000
 6. März
@@ -1574,42 +1589,58 @@ Jersey
 2005
 14. Juni
 1994
-4. April
-1995
-30. Oktober
-1995
-4. April
-1995
-4. April
-1995
 
-16
+15
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+0.814.021.2
+
+Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Vereinigtes Königreich*
+Britische Jungferninseln
+Guernsey
+Jersey
 Vietnam
 Zypern
 
+4. Januar
+30. Oktober
+4. Januar
+4. Januar
 26. Januar
 2. Juni
 
 *
 
-0.814.021.2
+a
+
+16
 
 In-Kraft-Treten
 
+1995
+1995
+1995
+1995
 1994 B
 2003
 
+4. April
+30. Oktober
+4. April
+4. April
 14. Juni
 31. August
 
+1995
+1995
+1995
+1995
 1994
 2003
 
@@ -1617,11 +1648,7 @@ Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-
-17
-
-0.814.021.2
-
-18
-
-Schutz des ökologischen Gleichgewichts
+Vom 4. April 1995 bis zum 30. Juni 1997 war die Änderung auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
+1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist die Änderung seit dem
+1. Juli 1997 auch in der SAR Hongkong anwendbar.
