@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 25 novembre 1992"
 lang: "it"
-version: "2005-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20050527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20050527-it-pdf-a.pdf"
+version: "2006-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20060517/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20060517-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale l’11 giugno 19962
 Ratificato con strumento depositato dalla Svizzera il 16 settembre 1996
 Entrato in vigore per la Svizzera il 15 dicembre 1996
 
-(Stato 14 giugno 2005)
+(Stato 2 agosto 2006)
 
 Art. 1
 
@@ -36,16 +36,15 @@ Nel paragrafo 5 dell’articolo 2 del protocollo aggiungere, dopo le parole «ar
 vanno da 2A a 2E», il seguente testo: «e all’articolo 2H».
 D. Articolo 2 paragrafo 5bis
 Inserire il seguente paragrafo dopo il paragrafo 5 dell’articolo 2 del protocollo:
-«5bis. Qualsiasi Parte che non opera nel quadro del paragrafo 1 dell’articolo 5 può, per
-uno o più periodi di controllo, trasferire ad un’altra Parte che non operi nel quadro del
-paragrafo 1 dell’articolo 5 una quota del suo livello di produzione calcolato indicato
-all’articolo 2F, purché il livello calcolato di consumo delle sostanze controllate del
-gruppo I dell’allegato A della Parte che trasferisce la quota del suo
-livello calcolato di consumo non abbia ecceduto 0,25 kg pro capite nel 1989 e il
-totale combinato dei livelli calcolati di consumo delle parti interessate non superino i
-limiti di consumo stabiliti all’articolo 2F. Ciascuna delle Parti interessate dovrà
-notificare al segretariato tale trasferimento di produzione, specificando le condizioni e
-la durata del medesimo.»
+«5bis. Qualsiasi Parte che non opera nel quadro del paragrafo 1 dell’articolo 5 può,
+per uno o più periodi di controllo, trasferire ad un’altra Parte che non operi nel quadro
+del paragrafo 1 dell’articolo 5 una quota del suo livello di produzione calcolato
+indicato all’articolo 2F, purché il livello calcolato di consumo delle sostanze controllate del gruppo I dell’allegato A della Parte che trasferisce la quota del suo livello
+calcolato di consumo non abbia ecceduto 0,25 kg pro capite nel 1989 e il totale
+combinato dei livelli calcolati di consumo delle parti interessate non superino i limiti
+di consumo stabiliti all’articolo 2F. Ciascuna delle Parti interessate dovrà notificare al
+segretariato tale trasferimento di produzione, specificando le condizioni e la durata
+del medesimo.»
 
 RU 2002 2793; FF 1996 I 469
 1
@@ -112,7 +111,7 @@ zero.
 
 2
 
-Sostanze che riducono lo strato di ozono Emendamento del protocollo di Montreal del 16 settembre 1987
+Sostanze che riducono lo strato di ozono Emendamento del prot. di Montreal del 16 set. 1987
 
 0.814.021.2
 
@@ -147,9 +146,9 @@ Ciascuna Parte contraente fa sì che, durante il periodo di 12 mesi a partire da
 consumo delle sostanze controllate del gruppo II dell’allegato C non superi il valore
 zero. Ciascuna Parte che produce tali sostanze fa sì che, durante gli stessi periodi, il
 suo livello calcolato di produzione delle sostanze non superi il valore zero. Il presente
-paragrafo si applica tranne nel caso in cui le Parti decidano di permettere il
-livello di produzione o di consumo necessario agli usi che esse abbiano convenuto di
-ritenere essenziali.»
+paragrafo si applica tranne nel caso in cui le Parti decidano di permettere il livello di
+produzione o di consumo necessario agli usi che esse abbiano convenuto di ritenere
+essenziali.»
 I. Articolo 2H: Bromuro di metile
 Inserire il seguente articolo dopo l’articolo 2G del protocollo:
 «Art. 2H
@@ -187,8 +186,7 @@ L. Articolo 4 paragrafo 2ter
 Inserire il seguente paragrafo dopo il paragrafo 2bis dell’articolo 4 del protocollo:
 «2ter. Ciascuna Parte contraente vieta, a partire da un anno dopo l’entrata in vigore del
 presente paragrafo, l’esportazione delle sostanze controllate del gruppo II
-dell’allegato C verso qualsiasi Stato che non sia Parte contraente del presente
-protocollo.»
+dell’allegato C verso qualsiasi Stato che non sia Parte contraente del presente protocollo.»
 M. Articolo 4 paragrafo 3ter
 Inserire il seguente paragrafo dopo il paragrafo 3bis dell’articolo 4 del protocollo:
 «3ter. Entro tre anni dalla data di entrata in vigore del presente paragrafo e secondo le
@@ -201,19 +199,19 @@ N. Articolo 4 paragrafo 4ter
 Inserire il seguente paragrafo dopo il paragrafo 4bis dell’articolo 4 del protocollo:
 «4ter. Entro cinque anni dalla data di entrata in vigore del presente paragrafo, le Parti
 contraenti decidono della possibilità di vietare o di limitare le importazioni, provenienti da Stati che non siano Parti contraenti del presente protocollo, di prodotti
-fabbricati con sostanze controllate del gruppo II dell’allegato C, ma che non
-contengono tali sostanze. Se tale possibilità è accertata le Parti contraenti redigono in
-un allegato un elenco di questi prodotti, come previsto dalle procedure di cui all’articolo 10 della convenzione. Le Parti contraenti che non si sono opposte all’allegato
-conformemente a tali procedure vietano o limitano, entro un anno dall’entrata in
-vigore dell’allegato, l’importazione di questi prodotti provenienti da qualsiasi Stato
-che non sia Parte contraente del presente protocollo.»
+fabbricati con sostanze controllate del gruppo II dell’allegato C, ma che non contengono tali sostanze. Se tale possibilità è accertata le Parti contraenti redigono in un
+allegato un elenco di questi prodotti, come previsto dalle procedure di cui all’articolo
+10 della convenzione. Le Parti contraenti che non si sono opposte all’allegato conformemente a tali procedure vietano o limitano, entro un anno dall’entrata in vigore
+dell’allegato, l’importazione di questi prodotti provenienti da qualsiasi Stato che non
+sia Parte contraente del presente protocollo.»
+
 4
 
 4
 
 RS 0.814.02
 
-Sostanze che riducono lo strato di ozono Emendamento del protocollo di Montreal del 16 settembre 1987
+Sostanze che riducono lo strato di ozono Emendamento del prot. di Montreal del 16 set. 1987
 
 0.814.021.2
 
@@ -264,17 +262,15 @@ applichi alle Parti che operano ai sensi del paragrafo 1 del presente articolo;
 c)
 
 in relazione all’articolo 2H: quale anno di base, quali livelli iniziali e quali
-programmi di controllo per il consumo e la produzione della sostanza
-controllata dell’allegato E si applichino alle Parti che operano ai sensi del
-paragrafo 1 del presente articolo.»
+programmi di controllo per il consumo e la produzione della sostanza controllata dell’allegato E si applichino alle Parti che operano ai sensi del paragrafo 1 del presente articolo.»
 
 T. Articolo 5 paragrafo 4
 Nel paragrafo 4 dell’articolo 5 del protocollo sostituire le parole «da 2A a 2E» con il
 seguente testo: «da 2A a 2H».
 U. Articolo 5 paragrafo 5
 Nel paragrafo 5 dell’articolo 5 del protocollo, dopo le parole «che vanno da 2A a 2E»,
-aggiungere il seguente testo: «, e in eventuali misure di controllo di cui agli
-articoli da 2F a 2H decise conformemente al paragrafo 1bis del presente articolo.»
+aggiungere il seguente testo: «, e in eventuali misure di controllo di cui agli articoli da
+2F a 2H decise conformemente al paragrafo 1bis del presente articolo.»
 V. Articolo 5 paragrafo 6
 Nel paragrafo 6 dell’articolo 5 del protocollo, dopo le parole «degli obblighi di cui
 agli articoli che vanno da 2A a 2E», aggiungere il seguente testo: «, o uno o la totalità
@@ -288,8 +284,7 @@ con il seguente testo: «negli articoli da 2A a 2H».
 X. Articolo 7 paragrafi 2 e 3
 Sostituire i paragrafi 2 e 3 dell’articolo 7 del protocollo con il seguente testo:
 «2. Ciascuna Parte contraente comunica al segretariato dati statistici sulla propria
-produzione, le proprie importazioni ed esportazioni di ciascuna delle sostanze
-controllate:
+produzione, le proprie importazioni ed esportazioni di ciascuna delle sostanze controllate:
 –
 
 degli allegati B e C, per l’anno 1989,
@@ -302,15 +297,14 @@ o la migliore stima possibile dei suddetti dati effettivi qualora non siano disp
 dati aggiornati, entro un termine di tre mesi dalla data alla quale le disposizioni
 enunciate nel protocollo sono entrate in vigore per tale Parte contraente, per quanto
 riguarda le sostanze degli allegati B, C ed E rispettivamente.
-
+3. Ciascuna Parte contraente comunica al segretariato dati statistici sulla sua produzione annuale (come definito all’art. 1 par. 5) di ciascuna delle sostanze controllate
+elencate negli allegati A, B, C ed E e, separatamente, per ciascuna sostanza:
 6
 
-Sostanze che riducono lo strato di ozono Emendamento del protocollo di Montreal del 16 settembre 1987
+Sostanze che riducono lo strato di ozono Emendamento del prot. di Montreal del 16 set. 1987
 
 0.814.021.2
 
-3. Ciascuna Parte contraente comunica al segretariato dati statistici sulla sua produzione annuale (come definito all’art. 1 par. 5) di ciascuna delle sostanze controllate
-elencate negli allegati A, B, C ed E e, separatamente, per ciascuna sostanza:
 –
 
 sulle quantità utilizzate come materie prime,
@@ -333,8 +327,8 @@ Inserire il seguente paragrafo dopo il paragrafo 3 dell’articolo 7 del protoco
 importazioni ed esportazioni annuali di ciascuna delle sostanze controllate elencate
 nel gruppo II dell’allegato A e nel gruppo I dell’allegato C che sono state riciclate.»
 Z. Articolo 7 paragrafo 4
-Nel paragrafo 4 dell’articolo 7 del protocollo sostituire le parole «ai paragrafi 1, 2
-e 3» con il seguente testo: «ai paragrafi 1, 2, 3 e 3bis».
+Nel paragrafo 4 dell’articolo 7 del protocollo sostituire le parole «ai paragrafi 1, 2 e 3»
+con il seguente testo: «ai paragrafi 1, 2, 3 e 3bis».
 AA. Articolo 9 paragrafo 1 lettera a)
 Sopprimere le seguenti parole del paragrafo 1 lettera a) dell’articolo 9 del protocollo:
 «e di quelle di transizione».
@@ -346,8 +340,8 @@ CC. Articolo 11 paragrafo 4 lettera g)
 Sopprimere il seguente testo del paragrafo 4 lettera g) dell’articolo 11 del protocollo:
 «e la situazione relativa alle sostanze di transizione».
 DD. Articolo 17
-All’articolo 17 del protocollo sostituire alle parole «da 2A a 2E» le parole «da 2A
-a 2H».
+All’articolo 17 del protocollo sostituire alle parole «da 2A a 2E» le parole «da 2A a
+2H».
 
 7
 
@@ -426,28 +420,28 @@ dell’ozono*
 0,04
 0,055
 0,02
-0,01 – 0,04
-0,02 – 0,08
-0,02 – 0,06
+0,01 –0,04
+0,02 –0,08
+0,02 –0,06
 0,02
-0,02 – 0,04
+0,02 –0,04
 0,022
-0,007– 0,05
-0,008– 0,05
-0,02 – 0,06
-0,005– 0,07
+0,007–0,05
+0,008–0,05
+0,02 –0,06
+0,005–0,07
 0,11
-0,008– 0,07
+0,008–0,07
 0,065
-0.003– 0.005
-0.015– 0.07
-0.01 – 0.09
-0.01 – 0.08
-0.01 – 0.09
-0.02 – 0.07
+0.003–0.005
+0.015–0.07
+0.01 –0.09
+0.01 –0.08
+0.01 –0.09
+0.02 –0.07
 0.025
 0.033
-0.02 – 0.10
+0.02 –0.10
 
 Gruppo I
 CHFCI2
@@ -491,9 +485,9 @@ PRO più basso.
 Indica le sostanze più interessanti dal punto di vista commerciale e i relativi valori di PRO
 che debbono essere utilizzati ai fini del presente protocollo.
 
-Sostanze che riducono lo strato di ozono Emendamento del protocollo di Montreal del 16 settembre 1987
-
 0.814.021.2
+
+Sostanze che riducono lo strato di ozono Emendamento del prot. di Montreal del 16 set. 1987
 
 Gruppo
 
@@ -553,21 +547,21 @@ C3H6FCI
 9
 5
 
-0.05 – 0.09
-0.008– 0.10
-0.007– 0.23
-0.01 – 0.28
-0.03 – 0.52
-0.004– 0.09
-0.005– 0.13
-0.007– 0.12
-0.009– 0.14
-0.001– 0.01
-0.005– 0.04
-0.003– 0.03
-0.002– 0.02
-0.002– 0.02
-0.001– 0.03
+0.05 –0.09
+0.008–0.10
+0.007–0.23
+0.01 –0.28
+0.03 –0.52
+0.004–0.09
+0.005–0.13
+0.007–0.12
+0.009–0.14
+0.001–0.01
+0.005–0.04
+0.003–0.03
+0.002–0.02
+0.002–0.02
+0.001–0.03
 
 1
 1
@@ -592,22 +586,22 @@ C3H6FCI
 1.00
 0.74
 0.73
-0.3 – 0.8
-0.5 – 1.8
-0.4 – 1.6
-0.7 – 1.2
-0.1 – 1.1
-0.2 – 1.5
-0.7 – 1.6
-0.1 – 1.7
-0.2 – 1.1
-0.07 – 0.1
-0.3 – 1.5
-0.2 – 1.9
-0.3 – 1.8
-0.5 – 2.2
-0.9 – 2.0
-0.7 – 3.3
+0.3 –0.8
+0.5 –1.8
+0.4 –1.6
+0.7 –1.2
+0.1 –1.1
+0.2 –1.5
+0.7 –1.6
+0.1 –1.7
+0.2 –1.1
+0.07–0.1
+0.3 –1.5
+0.2 –1.9
+0.3 –1.8
+0.5 –2.2
+0.9 –2.0
+0.7 –3.3
 
 Gruppo II
 CHFBr2
@@ -696,27 +690,27 @@ dell’ozono*
 0.2 – 5.6
 0.3 – 7.5
 0.9 –14
-0.08 – 1.9
+0.08– 1.9
 0.1 – 3.1
 0.1 – 2.5
 0.3 – 4.4
-0.03 – 0.3
+0.03– 0.3
 0.1 – 1.0
-0.07 – 0.8
-0.04 – 0.4
-0.07 – 0.8
-0.02 – 0.7
+0.07– 0.8
+0.04– 0.4
+0.07– 0.8
+0.02– 0.7
 
 Quando viene indicata una forcella per il PRO (potenziale di riduzione dell’ozono), deve
-essere usato, ai fini del presente prot. , il valore più alto della forcella. I PRO elencati come
+essere usato, ai fini del presente prot., il valore più alto della forcella. I PRO elencati come
 valore singolo sono stati determinati in base a calcoli fondati su misurazioni di laboratorio.
 Quelli elencati come forcella sono basati su rame e sono meno sicuri. La forcella si riferisce
 ad un gruppo isomerico. II valore superiore è la stima del PRO dell’isomero con il PRO più
 alto e il valore più basso o la stima del PRO dell’isomero con il PRO più basso.
 
-Sostanze che riducono lo strato di ozono Emendamento del protocollo di Montreal del 16 settembre 1987
-
 0.814.021.2
+
+Sostanze che riducono lo strato di ozono Emendamento del prot. di Montreal del 16 set. 1987
 
 2. Allegato E
 Aggiungere il seguente allegato al protocollo:
@@ -772,7 +766,7 @@ RS 0.814.021
 
 Protezione dell'equilibrio ecologico
 
-Campo d'applicazione il 27 maggio 2005
+Campo d’applicazione il 17 maggio 20066
 Stati partecipanti
 
 Ratifica
@@ -808,7 +802,7 @@ Capo Verde
 Ciad
 Cile
 Cina*
-Hong Kong
+Hong Konga
 Macao
 Cipro
 Colombia
@@ -818,8 +812,6 @@ Comunità europea
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
-Corea (Sud)
-Costa Rica
 
 17 giugno
 31 maggio
@@ -969,49 +961,52 @@ Costa Rica
 19 ottobre
 30 novembre
 17 giugno
-2 dicembre
-11 novembre
 
 1995
 2001 A
 1994 A
 1999 A
-1994
-1998
 
 18 febbraio
 17 gennaio
 28 febbraio
 15 settembre
-2 marzo
-9 febbraio
 
 1996
 2002
 1995
 1999
-1995
-1999
+
+6
 
 12
 
 Entrata in vigore
 
-Sostanze che riducono lo strato di ozono Emendamento del protocollo di Montreal del 16 settembre 1987
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
+0.814.021.2
+
+Sostanze che riducono lo strato di ozono Emendamento del prot. di Montreal del 16 set. 1987
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Corea (Sud)
+Costa Rica
 Côte d’Ivoire
 Croazia
 Cuba
 Danimarca*
+Dominica
 Ecuador
 Egitto
 El Salvador
 Emirati Arabi Uniti
+Eritrea
 Estonia
 Figi
 Filippine
@@ -1042,20 +1037,19 @@ Israele
 Italia
 Kenya
 Kirghizistan
-Kiribati
-Kuwait
-Lettonia
-Libano
-Liberia
 
+2 dicembre
+11 novembre
 8 ottobre
 11 febbraio
 19 ottobre
 21 dicembre
+7 marzo
 24 novembre
 28 giugno
 8 dicembre
 16 febbraio
+5 luglio
 12 aprile
 17 maggio
 15 giugno
@@ -1086,24 +1080,21 @@ Liberia
 4 gennaio
 27 settembre
 13 maggio
-9 agosto
-22 luglio
-2 novembre
-31 luglio
-15 gennaio
-
-0.814.021.2
 
 Entrata in vigore
 
+1994
+1998
 2003
 1997
 1998
 1993
+2006 A
 1993 A
 1994
 2000 A
 2005
+2005 A
 1999
 2000 A
 2001
@@ -1134,20 +1125,19 @@ Entrata in vigore
 1995
 1994
 2003
-2004 A
-1994 A
-1998 A
-2000 A
-1996 A
 
+2 marzo
+9 febbraio
 6 gennaio
 12 maggio
 17 gennaio
 14 giugno
+5 giugno
 14 giugno
 26 settembre
 8 marzo
 17 maggio
+3 ottobre
 11 luglio
 15 agosto
 13 settembre
@@ -1178,19 +1168,18 @@ Entrata in vigore
 4 aprile
 26 dicembre
 11 agosto
-7 novembre
-20 ottobre
-31 gennaio
-29 ottobre
-14 aprile
 
+1995
+1999
 2004
 1997
 1999
 1994
+2006
 1994
 1994
 2001
+2005
 2005
 1999
 2000
@@ -1222,11 +1211,6 @@ Entrata in vigore
 1995
 1994
 2003
-2004
-1994
-1999
-2000
-1996
 
 13
 
@@ -1239,6 +1223,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kiribati
+Kuwait
+Lettonia
+Libano
+Liberia
 Libia
 Liechtenstein
 Lituania
@@ -1252,6 +1241,7 @@ Mali
 Malta
 Marocco
 Marshall, Isole
+Mauritania
 Maurizio
 Messico
 Micronesia
@@ -1271,19 +1261,17 @@ Tokelau
 Oman
 Paesi Bassi*
 Pakistan
-Palaos
+Palau
 Panama
 Papua Nuova Guinea
 Paraguay
 Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito*
-Guernesey
-Isole Vergini britanniche
-Jersey
 
+9 agosto
+22 luglio
+2 novembre
+31 luglio
+15 gennaio
 24 settembre
 22 novembre
 3 febbraio
@@ -1297,6 +1285,7 @@ Jersey
 22 dicembre
 28 dicembre
 24 maggio
+22 luglio
 30 novembre
 16 settembre
 27 novembre
@@ -1321,18 +1310,16 @@ Jersey
 7 ottobre
 27 aprile
 7 giugno
-2 ottobre
-24 febbraio
-22 gennaio
-4 gennaio
-4 gennaio
-30 ottobre
-4 gennaio
 
 14
 
 Entrata in vigore
 
+2004 A
+1994 A
+1998 A
+2000 A
+1996 A
 2004 A
 1996 A
 1998
@@ -1346,6 +1333,7 @@ Entrata in vigore
 2003 A
 1995 A
 1993 A
+2005
 1993
 1994
 2001 A
@@ -1370,14 +1358,12 @@ Entrata in vigore
 2003 A
 2001
 1999 A
-1996 A
-1998
-1996 A
-1995
-1995
-1995
-1995
 
+7 novembre
+20 ottobre
+31 gennaio
+29 ottobre
+14 aprile
 23 dicembre
 20 febbraio
 4 maggio
@@ -1391,6 +1377,7 @@ Entrata in vigore
 21 marzo
 27 marzo
 14 giugno
+20 ottobre
 14 giugno
 15 dicembre
 25 febbraio
@@ -1415,14 +1402,12 @@ Entrata in vigore
 5 gennaio
 26 luglio
 5 settembre
-31 dicembre
-25 maggio
-21 aprile
-4 aprile
-4 aprile
-30 ottobre
-4 aprile
 
+2004
+1994
+1999
+2000
+1996
 2004
 1997
 1998
@@ -1436,6 +1421,7 @@ Entrata in vigore
 2004
 1996
 1994
+2005
 1994
 1994
 2002
@@ -1460,34 +1446,37 @@ Entrata in vigore
 2004
 2001
 1999
-1997
-1998
-1996
-1995
-1995
-1995
-1995
 
-Sostanze che riducono lo strato di ozono Emendamento del protocollo di Montreal del 16 settembre 1987
+0.814.021.2
+
+Sostanze che riducono lo strato di ozono Emendamento del prot. di Montreal del 16 set. 1987
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Polonia
+Portogallo
+Qatar
+Regno Unito*
+Guernesey
+Isole Vergini britanniche
+Jersey
 Repubblica Ceca
 Repubblica Dominicana
 Romania
 Ruanda
+Russia
 Saint Kitts e Nevis
+Saint Lucia
 Salomone, Isole
 Samoa
 San Vincenzo e Grenadine
-Santa-Lucia
 Sao Tomé e Principe
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Sierra Leone
 Singapore
 Siria
@@ -1499,34 +1488,34 @@ Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
+Suriname
 Svezia
 Svizzera
+Swaziland
 Tanzania
 Thailandia
 Togo
 Tonga
 Trinidad e Tobago
 Tunisia
-Turchia
-Tuvalu
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam
 
+2 ottobre
+24 febbraio
+22 gennaio
+4 gennaio
+4 gennaio
+30 ottobre
+4 gennaio
 18 dicembre
 24 dicembre
 28 novembre
 7 gennaio
+14 dicembre
 8 luglio
+24 agosto
 17 agosto
 4 ottobre
 2 dicembre
-24 agosto
 19 novembre
 27 maggio
 12 agosto
@@ -1542,38 +1531,36 @@ Vietnam
 2 marzo
 13 marzo
 2 gennaio
+29 marzo
 9 agosto
 16 settembre
+16 dicembre
 6 dicembre
 1° dicembre
 6 luglio
 26 novembre
 10 giugno
 2 febbraio
-10 novembre
-31 agosto
-4 aprile
-22 novembre
-17 maggio
-3 luglio
-10 giugno
-21 novembre
-10 dicembre
-26 gennaio
-
-0.814.021.2
 
 Entrata in vigore
 
 1996 A
+1998
+1996 A
+1995
+1995
+1995
+1995
+1996 A
 2001 A
 2000
 2004 A
+2005
 1998 A
+1999 A
 1999 A
 2001
 1996 A
-1999 A
 2001 A
 1993
 1999 A
@@ -1589,34 +1576,34 @@ Entrata in vigore
 1994
 2001 A
 2002 A
+2006 A
 1993
 1996
+2005 A
 2002
 1995
 1998
 2003
 1999
 1995 A
-1995
-2000
-2002
-1999 A
-1994 A
-1997 A
-1998 A
-1994
-1997
-1994 A
 
+31 dicembre
+25 maggio
+21 aprile
+4 aprile
+4 aprile
+30 ottobre
+4 aprile
 18 marzo
 24 marzo
 26 febbraio
 6 aprile
+14 marzo
 6 ottobre
+22 novembre
 15 novembre
 2 gennaio
 2 marzo
-22 novembre
 17 febbraio
 14 giugno
 10 novembre
@@ -1632,34 +1619,34 @@ Entrata in vigore
 14 giugno
 11 giugno
 2 aprile
+27 giugno
 14 giugno
 15 dicembre
+16 marzo
 6 marzo
 29 febbraio
 4 ottobre
 24 febbraio
 8 settembre
 3 maggio
-8 febbraio
-29 novembre
-3 luglio
-20 febbraio
-15 agosto
-1° ottobre
-8 settembre
-19 febbraio
-10 marzo
-14 giugno
 
+1997
+1998
+1996
+1995
+1995
+1995
+1995
 1997
 2002
 2001
 2004
+2006
 1998
+1999
 1999
 2002
 1997
-1999
 2002
 1994
 1999
@@ -1675,24 +1662,16 @@ Entrata in vigore
 1994
 2001
 2002
+2006
 1994
 1996
+2006
 2003
 1996
 1998
 2004
 1999
 1995
-1996
-2000
-2002
-2000
-1994
-1997
-1998
-1995
-1998
-1994
 
 15
 
@@ -1705,29 +1684,84 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Turchia
+Tuvalu
+Ucraina
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
 Yemen
 Zimbabwe
 
+10 novembre
+31 agosto
+4 aprile
+22 novembre
+17 maggio
+3 luglio
+10 giugno
+21 novembre
+10 dicembre
+26 gennaio
 23 aprile
 3 giugno
 
 *
 
-16
-
 Entrata in vigore
 
+1995
+2000
+2002
+1999 A
+1994 A
+1997 A
+1998 A
+1994
+1997
+1994 A
 2001 A
 1994
 
+8 febbraio
+29 novembre
+3 luglio
+20 febbraio
+15 agosto
+1° ottobre
+8 settembre
+19 febbraio
+10 marzo
+14 giugno
 22 luglio
 1° settembre
 
+1996
+2000
+2002
+2000
+1994
+1997
+1998
+1995
+1998
+1994
 2001
 1994
 
 Riserve e dichiarazioni.
 Le dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
+consultare sul sito internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/
 od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
 internazionali, 3003 Berna.
+a Dal 4 apr. 1995 al 30 giu. 1997, l'emendamento era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 6 giu. 1997, l'emendamento è applicabile anche alla RAS
+Hong Kong dal 1° lug. 1997.
+
+16
