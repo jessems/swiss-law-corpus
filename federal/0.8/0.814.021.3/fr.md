@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 17 septembre 1997"
 lang: "fr"
-version: "2005-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20051110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20051110-fr-pdf-a.pdf"
+version: "2006-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20060517/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20060517-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entré en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 14 mars 2006)
+(Etat le 22 août 2006)
 
 Art. 1
 
@@ -42,8 +42,15 @@ Aux par. 5 à 7 de l’art. 4 du Protocole, remplacer: du Groupe II de l’annex
 du Groupe II de l’annexe C et à l’annexe E
 D. Art. 4, par. 8
 Au par. 8 de l’art. 4 du Protocole, remplacer: de l’art. 2G par: des art. 2G et 2H
+E. Art. 4A
 
-RO 2003 3288; FF 2002 906
+Réglementation des échanges commerciaux avec les Parties
+
+L’article ci-après est ajouté au Protocole en tant qu’art. 4A:
+1. Lorsque, après la date d’élimination qui lui est applicable pour une substance
+réglementée donnée, une Partie n’est pas en mesure, bien qu’ayant pris toutes les
+mesures pratiques pour s’acquitter de ses obligations en vertu du Protocole, de
+mettre un terme à la production de ladite substance destinée à la consommation intérieure, aux fins d’utilisations autres que celles que les Parties ont décidé de considéRO 2003 3288; FF 2002 906
 1
 RO 2003 3287
 2
@@ -52,17 +59,10 @@ RS 0.814.021
 1
 
 0.814.021.3
-E. Art. 4A
 
 Protection de l'équilibre écologique
 
-Réglementation des échanges commerciaux avec les Parties
-
-L’article ci-après est ajouté au Protocole en tant qu’art. 4A:
-1. Lorsque, après la date d’élimination qui lui est applicable pour une substance
-réglementée donnée, une Partie n’est pas en mesure, bien qu’ayant pris toutes les
-mesures pratiques pour s’acquitter de ses obligations en vertu du Protocole, de
-mettre un terme à la production de ladite substance destinée à la consommation intérieure, aux fins d’utilisations autres que celles que les Parties ont décidé de considérer comme essentielles, ladite Partie interdit l’exportation de quantités utilisées,
+rer comme essentielles, ladite Partie interdit l’exportation de quantités utilisées,
 recyclées et régénérées de ladite substance lorsque ces quantités sont destinées à
 d’autres fins que la destruction.
 2. Le par. 1 du présent article s’applique sous réserve de l’application de l’art. 11 de
@@ -71,18 +71,19 @@ F. Art. 4B
 
 Autorisation
 
-L’article ci-après est ajouté au Protocole en tant qu’art. 4B:
+L’article ci-après est ajouté au Protocole en tant qu’art. B:
 1. Chaque Partie met en place et en oeuvre, le 1er janvier 2000 au plus tard ou dans
 un délai de trois mois à compter de la date d’entrée en vigueur du présent article en
 ce qui la concerne, la date la plus éloignée étant retenue, un système d’autorisation
 des importations et des exportations de substances réglementées nouvelles, utilisées,
 recyclées et régénérées des annexes A à E.
 2. Nonobstant les dispositions du par. 1 du présent article, chaque Partie visée au
-par. 1 de l’art. 5 qui décide qu’elle n’est pas en mesure de mettre en place et en oeuvre un système d’autorisation des importations et des exportations des substances
+par. 1 de l’art. 5 qui décide qu’elle n’est pas en mesure de mettre en place et en œuvre un système d’autorisation des importations et des exportations des substances
 réglementées des annexes C et E peut reporter au 1er janvier 2005 et au 1er janvier
 2002, respectivement, l’adoption de ces mesures.
-3. Chaque Partie, dans un délai de trois mois à compter de la date d’entrée en vigueur du système d’autorisation, fait rapport au Secrétariat sur la mise en place et le
-fonctionnement dudit système.
+3. Chaque Partie, dans un délai de trois mois à compter de la date d’entrée en
+vigueur du système d’autorisation, fait rapport au Secrétariat sur la mise en place et
+le fonctionnement dudit système.
 4. Le Secrétariat établit et diffuse périodiquement à toutes les Parties la liste des
 Parties ayant fait rapport sur leur système d’autorisation et communique cette information au Comité d’application aux fins d’examen de recommandations appropriées
 aux Parties.
@@ -90,31 +91,35 @@ Art. 2
 
 Rapport avec l’amendement de 1992
 
-Aucun Etat ni aucune organisation régionale d’intégration économique ne peut déposer un instrument de ratification, d’acceptation et d’approbation du présent amendement ou d’adhésion audit amendement s’il n’a, au préalable ou simultanément,
-déposé un instrument de ratification, d’acceptation et d’approbation de
+Aucun Etat ni aucune organisation régionale d’intégration économique ne peut
+déposer un instrument de ratification, d’acceptation et d’approbation du présent
+amendement ou d’adhésion audit amendement s’il n’a, au préalable ou simultanément, déposé un instrument de ratification, d’acceptation et d’approbation de
 l’Amendement adopté par la quatrième Réunion des Parties à Copenhague, le
 25 novembre 1992, ou d’adhésion audit Amendement.
-
-2
-
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 17 sept. 1997
-
 Art. 3
-
-0.814.021.3
 
 Entrée en vigueur
 
-1. Le présent Amendement entre en vigueur le 1er janvier 1999, sous réserve du dépôt à cette date d’au moins 20 instruments de ratification, d’acceptation ou
+1. Le présent Amendement entre en vigueur le 1er janvier 1999, sous réserve du
+dépôt à cette date d’au moins 20 instruments de ratification, d’acceptation ou
 d’approbation de l’Amendement ou d’adhésion à l’Amendement par des Etats ou
 des organisations régionales d’intégration économique Parties au Protocole de
 Montréal relatif à des substances qui appauvrissent la couche d’ozone. Si à cette date
 ces conditions n’ont pas été remplies, le présent Amendement entre en vigueur le
 quatre-vingt-dixième jour suivant la date à laquelle ces conditions ont été remplies.
-2. Aux fins du par. 1, aucun desdits instruments déposés par une organisation régionale d’intégration économique ne doit être considéré comme un instrument venant s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
+2
+
+Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
+
+0.814.021.3
+
+2. Aux fins du par. 1, aucun desdits instruments déposés par une organisation
+régionale d’intégration économique ne doit être considéré comme un instrument
+venant s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
 3. Postérieurement à l’entrée en vigueur du présent Amendement, comme cela est
 prévu au par. 1, l’Amendement entre en vigueur pour toute autre Partie au Protocole
-le quatre-vingt-dixième jour à compter de la date du dépôt de son instrument de ratification, d’acceptation ou d’approbation.
+le quatre-vingt-dixième jour à compter de la date du dépôt de son instrument de
+ratification, d’acceptation ou d’approbation.
 (Suivent les signatures)
 
 3
@@ -123,7 +128,7 @@ le quatre-vingt-dixième jour à compter de la date du dépôt de son instrument
 
 Protection de l'équilibre écologique
 
-Champ d’application le 10 novembre 2005
+Champ d’application le 17 mai 20063
 Etats parties
 
 Ratification
@@ -161,17 +166,14 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
+Costa Rica
 Croatie
 Cuba
-Danemark a
+Danemarka
 Djibouti
+Dominique
 Egypte
 El Salvador
-Emirats arabes unis
-Erythrée
-Espagne
-Estonie
-Etats-Unis
 
 17 juin
 11 novembre
@@ -283,17 +285,14 @@ Etats-Unis
 23 mars
 13 décembre
 19 août
+1er décembre
 8 septembre
 12 septembre
 24 septembre
 30 juillet
+7 mars
 20 juillet
 8 décembre
-16 février
-5 juillet
-11 mai
-11 avril
-1er octobre
 
 2000
 2002 A
@@ -301,17 +300,14 @@ Etats-Unis
 2005 A
 2001 A
 1998
+2005
 2000
 2005
 2003
 1999 A
+2006 A
 2000
 2000 A
-2005 A
-2005 A
-1999
-2003 A
-2003
 
 15 février
 2 mars
@@ -319,17 +315,14 @@ Etats-Unis
 21 juin
 13 mars
 10 novembre
+1er mars
 7 décembre
 11 décembre
 23 décembre
 10 novembre
+5 juin
 18 octobre
 8 mars
-17 mai
-3 octobre
-10 novembre
-10 juillet
-30 décembre
 
 2001
 2003
@@ -337,36 +330,44 @@ Etats-Unis
 2005
 2002
 1999
+2006
 2000
 2005
 2003
 1999
+2006
 2000
 2001
-2005
-2005
-1999
-2003
-2003
+
+3
 
 4
 
 Entrée en vigueur
 
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 0.814.021.3
 
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 17 sept. 1997
+Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Emirats arabes unis
+Erythrée
+Espagne
+Estonie
+Etats-Unis
 Finlande
 France
 Gabon
 Géorgie
 Ghana
+Grèce
 Grenade
 Guatemala
 Guinée-Bissau
@@ -377,6 +378,7 @@ Iles Cook
 Iles Marshall
 Iles Salomon
 Inde
+Indonésie
 Iran
 Irlande
 Islande
@@ -399,19 +401,18 @@ Macédoine
 Madagascar
 Malaisie
 Maldives
-Mali
-Malte
-Maurice
-Mauritanie
-Micronésie
-Moldova
-Monaco
 
+16 février
+5 juillet
+11 mai
+11 avril
+1er octobre
 18 juin
 25 juillet
 4 décembre
 12 juillet
 8 août
+27 janvier
 20 mai
 21 janvier
 12 novembre
@@ -422,6 +423,7 @@ Monaco
 27 janvier
 17 août
 3 mars
+26 janvier
 17 octobre
 6 octobre
 8 février
@@ -444,21 +446,20 @@ Monaco
 16 janvier
 26 octobre
 27 septembre
-7 mars
-22 décembre
-24 mars
-22 juillet
-27 novembre
-24 mai
-26 juillet
 
 Entrée en vigueur
 
+2005 A
+2005 A
+1999
+2003 A
+2003
 2001
 2003
 2000 A
 2000 A
 2005 A
+2006
 1999 A
 2002 A
 2002 A
@@ -469,6 +470,7 @@ Entrée en vigueur
 2003 A
 1999 A
 2003 A
+2006
 2001
 2005
 2000
@@ -491,19 +493,18 @@ Entrée en vigueur
 2002 A
 2001
 2001
-2003
-2003
-2003
-2005
-2001 A
-2005 A
-2001
 
+17 mai
+3 octobre
+10 novembre
+10 juillet
+30 décembre
 16 septembre
 23 octobre
 4 mars
 10 octobre
 6 novembre
+27 avril
 10 novembre
 21 avril
 10 février
@@ -514,6 +515,7 @@ Entrée en vigueur
 27 avril
 15 novembre
 1er juin
+26 avril
 15 janvier
 4 janvier
 8 mai
@@ -536,19 +538,18 @@ Entrée en vigueur
 16 avril
 24 janvier
 26 décembre
-5 juin
-21 mars
-22 juin
-20 octobre
-25 février
-22 août
-24 octobre
 
+2005
+2005
+1999
+2003
+2003
 2001
 2003
 2001
 2000
 2005
+2006
 1999
 2002
 2003
@@ -559,6 +560,7 @@ Entrée en vigueur
 2003
 1999
 2003
+2006
 2002
 2006
 2000
@@ -581,13 +583,6 @@ Entrée en vigueur
 2002
 2002
 2001
-2003
-2004
-2003
-2005
-2002
-2005
-2001
 5
 
 0.814.021.3
@@ -599,6 +594,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mali
+Malte
+Maurice
+Mauritanie
+Micronésie
+Moldova
+Monaco
 Mongolie
 Nauru
 Niger
@@ -619,13 +621,14 @@ Portugal
 République tchèque
 Roumanie
 Royaume-Uni
+Russie
 Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Samoa
 Sao Tomé-et-Principe
 Sénégal
-Serbie-et-Monténégro
+Serbie
 Seychelles
 Sierra Leone
 Singapour
@@ -636,15 +639,14 @@ Soudan
 Sri Lanka
 Suède
 Suisse
-Syrie
-Tanzanie
-Tchad
-Thaïlande
-Togo
-Tonga
-Trinité-et-Tobago
-Tunisie
 
+7 mars
+22 décembre
+24 mars
+22 juillet
+27 novembre
+24 mai
+26 juillet
 28 mars
 10 septembre
 8 octobre
@@ -665,6 +667,7 @@ Tunisie
 5 novembre
 21 mai
 12 octobre
+14 décembre
 7 janvier
 24 août
 25 février
@@ -682,19 +685,18 @@ Tunisie
 20 août
 12 juillet
 28 août
-30 novembre
-6 décembre
-30 mai
-23 juin
-26 novembre
-26 novembre
-10 juin
-19 octobre
 
 6
 
 Entrée en vigueur
 
+2003
+2003
+2003
+2005
+2001 A
+2005 A
+2001
 2002
 2004 A
 1999
@@ -715,6 +717,7 @@ Entrée en vigueur
 1999
 2001
 2001
+2005
 2004 A
 1999 A
 1999
@@ -732,15 +735,14 @@ Entrée en vigueur
 1999 A
 1999
 2002
-1999 A
-2002
-2001
-2003
-2001
-2003
-1999
-1999
 
+5 juin
+21 mars
+22 juin
+20 octobre
+25 février
+22 août
+24 octobre
 26 juin
 9 décembre
 6 janvier
@@ -761,6 +763,7 @@ Entrée en vigueur
 3 février
 19 août
 10 janvier
+14 mars
 6 avril
 22 novembre
 10 novembre
@@ -778,70 +781,72 @@ Entrée en vigueur
 18 novembre
 10 novembre
 26 novembre
-28 février
-6 mars
-28 août
-22 septembre
-24 février
-24 février
-10 novembre
-17 janvier
 
-2002
-2004
-2000
-2001
-2004
-1999
-1999
-1999
-2005
-2000
-2005
-2001
-1999
-2001
-2000
-2000
-2004
-2000
-2001
-2002
-2004
-1999
-1999
-2002
-2002
-1999
-2005
-2002
-2001
-2000
-2000
-2000
-2001
-2004
-1999
-1999
-2002
-2000
 2003
-2001
+2004
 2003
+2005
+2002
+2005
+2001
 2002
 2004
-1999
 2000
+2001
+2004
+1999
+1999
+1999
+2005
+2000
+2005
+2001
+1999
+2001
+2000
+2000
+2004
+2000
+2001
+2002
+2006
+2004
+1999
+1999
+2002
+2002
+1999
+2005
+2002
+2001
+2000
+2000
+2000
+2001
+2004
+1999
+1999
+2002
 
 0.814.021.3
 
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 17 sept. 1997
+Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Suriname
+Swaziland
+Syrie
+Tanzanie
+Tchad
+Thaïlande
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
 Turquie
 Tuvalu
 Uruguay
@@ -849,6 +854,16 @@ Venezuela
 Vietnam
 Yémen
 
+29 mars
+16 décembre
+30 novembre
+6 décembre
+30 mai
+23 juin
+26 novembre
+26 novembre
+10 juin
+19 octobre
 24 octobre
 31 août
 16 février
@@ -860,6 +875,16 @@ a
 
 Entrée en vigueur
 
+2006 A
+2005 A
+1999 A
+2002
+2001
+2003
+2001
+2003
+1999
+1999
 2003
 2000
 2000 A
@@ -867,6 +892,16 @@ Entrée en vigueur
 2004
 2001 A
 
+27 juin
+16 mars
+28 février
+6 mars
+28 août
+22 septembre
+24 février
+24 février
+10 novembre
+17 janvier
 24 janvier
 29 novembre
 16 mai
@@ -874,6 +909,16 @@ Entrée en vigueur
 3 mars
 22 juillet
 
+2006
+2006
+2000
+2003
+2001
+2003
+2002
+2004
+1999
+2000
 2004
 2000
 2000
@@ -881,7 +926,7 @@ Entrée en vigueur
 2005
 2001
 
-L'amendement ne s'applique pas aux Iles Féroé.
+L’amendement ne s’applique pas aux Iles Féroé.
 
 7
 

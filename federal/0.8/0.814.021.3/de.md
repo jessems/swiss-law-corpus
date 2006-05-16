@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
 lang: "de"
-version: "2005-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20051110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20051110-de-pdf-a.pdf"
+version: "2006-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20060517/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20060517-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 14. März 2006)
+(Stand am 22. August 2006)
 
 Art. 1
 
@@ -31,24 +31,23 @@ Nach Artikel 4 Absatz 1ter des Protokolls3 wird folgender Absatz eingefügt:
 1quater. Innerhalb eines Jahres nach Inkrafttreten dieses Absatzes verbietet jede
 Vertragspartei die Einfuhr des geregelten Stoffes in Anlage E aus jedem Staat, der
 nicht Vertragspartei des Protokolls ist.
-B. Artikel 4 Absatz 2quater
+B. Artikel 4 Absatz2quater
 Nach Artikel 4 Absatz 2ter des Protokolls wird folgender Absatz eingefügt:
 2quater. Vom Ablauf eines Jahres nach Inkrafttreten dieses Absatzes an verbietet jede
 Vertragspartei die Ausfuhr des geregelten Stoffes in Anlage E in jeden Staat, der
 nicht Vertragspartei des Protokolls ist.
 C. Artikel 4 Absätze 5 bis 7
 In Artikel 4 Absätze 5 bis 7 des Protokolls werden die Worte und Gruppe II der
-Anlage C durch folgende Worte ersetzt: , Gruppe II der Anlage C und Anlage E
+Anlage C durch folgende Worte ersetzt:, Gruppe II der Anlage C und Anlage E
 D. Artikel 4 Absatz 8
 In Artikel 4 Absatz 8 des Protokolls werden die Worte Artikel 2G durch folgende
 Worte ersetzt: Artikel 2G und 2H
-E. Artikel 4A
-
-Regelung des Handels mit den Vertragsparteien
-
+E. Artikel 4A Regelung des Handels mit den Vertragsparteien
 Folgender Artikel wird als Artikel 4A in das Protokoll eingefügt:
 1. Ist eine Vertragspartei, obwohl sie alle durchführbaren Schritte zur Erfüllung
 ihrer Verpflichtung aus dem Protokoll unternommen hat, nach Ablauf der für sie
+geltenden Auslauffrist für einen geregelten Stoff nicht in der Lage, die Produktion
+dieses Stoffes für den nationalen Verbrauch ausser für die Erfüllung von Zwecken,
 AS 2003 3288; BBl 2002 947
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -64,17 +63,13 @@ SR 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
-geltenden Auslauffrist für einen geregelten Stoff nicht in der Lage, die Produktion
-dieses Stoffes für den nationalen Verbrauch ausser für die Erfüllung von Zwecken,
 die von den Vertragsparteien einvernehmlich als wesentlich erachtet worden sind,
-einzustellen, so verbietet sie die Ausfuhr gebrauchter, wiederverwerteter und zurückgewonnener Mengen dieses Stoffes, sofern die Ausfuhr nicht zum Zweck der
+einzustellen, so verbietet sie die Ausfuhr gebrauchter, wiederverwerteter und
+zurückgewonnener Mengen dieses Stoffes, sofern die Ausfuhr nicht zum Zweck der
 Vernichtung geschieht.
 2. Absatz 1 dieses Artikels gilt unbeschadet der Wirkungsweise des Artikels 11 des
 Übereinkommens und des nach Artikel 8 des Protokolls entwickelten Nichteinhaltungsverfahrens.
-F. Artikel 4B
-
-Lizenzerteilung
-
+F. Artikel 4B Lizenzerteilung
 Folgender Artikel wird als Artikel 4B in das Protokoll eingefügt:
 1. Jede Vertragspartei richtet bis zum 1. Januar 2000 oder innerhalb von drei Monaten ab dem Zeitpunkt, zu dem dieser Artikel für sie in Kraft tritt, je nachdem welcher
 Zeitpunkt der spätere ist, ein System zur Lizenzerteilung für die Einfuhr und Ausfuhr von neuen, gebrauchten, wiederverwerteten und zurückgewonnenen geregelten
@@ -104,13 +99,14 @@ Inkrafttreten
 1. Diese Änderung tritt am 1. Januar 1999 in Kraft, sofern mindestens zwanzig
 Ratifikations-, Annahme- oder Genehmigungsurkunden zu der Änderung von Staaten oder Organisationen der regionalen Wirtschaftsintegration hinterlegt sind, die
 Vertragsparteien des Montrealer Protokolls über Stoffe, die zu einem Abbau der
+Ozonschicht führen, sind. Ist diese Bedingung bis zu dem genannten Tag nicht
+
 2
 
 Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
 
 0.814.021.3
 
-Ozonschicht führen, sind. Ist diese Bedingung bis zu dem genannten Tag nicht
 erfüllt, so tritt die Änderung am neunzigsten Tag nach dem Zeitpunkt in Kraft, zu
 dem sie erfüllt worden ist.
 2. Für die Zwecke des Absatzes 1 zählt eine von einer Organisation der regionalen
@@ -126,7 +122,7 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 10. November 2005
+Geltungsbereich am 17. Mai 20064
 Vertragsstaaten
 
 Ratifikation
@@ -154,8 +150,10 @@ Burkina Faso
 Burundi
 Chile
 Cook-Inseln
+Costa Rica
 Dänemarka
 Deutschland
+Dominica
 Dschibuti
 El Salvador
 Eritrea
@@ -168,15 +166,7 @@ Gabun
 Georgien
 Ghana
 Grenada
-Guatemala
-Guinea-Bissau
-Guyana
-Haiti
-Indien
-Iran
-Irland
-Island
-Israel
+Griechenland
 
 17. Juni
 2004 B
@@ -213,9 +203,12 @@ Israel
 17. Juni
 1998
 22. Dezember 2003 B
+1. Dezember 2005
 24. September 2003
 5. Januar
 1999
+7. März
+2006 B
 30. Juli
 1999 B
 8. Dezember 2000 B
@@ -255,8 +248,12 @@ Israel
 10. November 1999
 23. März
 2004
+1. März
+2006
 23. Dezember 2003
 10. November 1999
+5. Juni
+2006
 10. November 1999
 8. März
 2001
@@ -277,23 +274,8 @@ Israel
 2005 B
 20. Mai
 1999 B
-21. Januar
-2002 B
-12. November 2002 B
-23. Juli
-1999
-29. März
-2000 B
-3. März
-2003 B
-17. Oktober
-2001
-6. Oktober
-2005
-8. Februar
-2000
-28. Mai
-2003
+27. Januar
+2006
 
 15. Februar
 2001
@@ -306,25 +288,15 @@ Israel
 2000
 6. November 2005
 10. November 1999
-21. April
-2002
-10. Februar
-2003
-10. November 1999
-27. Juni
-2000
-1. Juni
-2003
-15. Januar
-2002
-4. Januar
+27. April
 2006
-8. Mai
-2000
-26. August
-2003
 
 4
+
+4
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
 
@@ -337,6 +309,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Guatemala
+Guinea-Bissau
+Guyana
+Haiti
+Indien
+Indonesien
+Iran
+Irland
+Island
+Israel
 Italien
 Jamaika
 Japan
@@ -372,17 +354,24 @@ Mauretanien
 Mauritius
 Mazedonien
 Mikronesien
-Moldau
-Monaco
-Mongolei
-Nauru
-Neuseeland
-Tokelau
-Niederlande
-Niger
-Nigeria
-Niue
 
+21. Januar
+2002 B
+12. November 2002 B
+23. Juli
+1999
+29. März
+2000 B
+3. März
+2003 B
+26. Januar
+2006
+17. Oktober 2001
+6. Oktober 2005
+8. Februar
+2000
+28. Mai
+2003
 1. Mai
 2001
 24. September 2003 B
@@ -405,8 +394,7 @@ Niue
 16. Juni
 2003 B
 2. Dezember 2002 B
-19. Oktober
-2001 B
+19. Oktober 2001 B
 23. März
 2005 B
 13. Dezember 2001 B
@@ -428,8 +416,7 @@ Niue
 1999
 16. Januar
 2002 B
-26. Oktober
-2001
+26. Oktober 2001
 27. September 2001
 7. März
 2003
@@ -443,24 +430,26 @@ Niue
 31. August
 1999 B
 27. November 2001 B
-24. Mai
-2005 B
-26. Juli
-2001
-28. März
-2002
-10. September 2004 B
-3. Juni
-1999
-3. Juni
-1999
-21. Februar
-2000
-8. Oktober
-1999
-27. September 2001
-22. Dezember 2003 B
 
+21. April
+2002
+10. Februar
+2003
+10. November 1999
+27. Juni
+2000
+1. Juni
+2003
+26. April
+2006
+15. Januar
+2002
+4. Januar
+2006
+8. Mai
+2000
+26. August
+2003
 30. Juli
 2001
 23. Dezember 2003
@@ -517,22 +506,6 @@ Niue
 29. November 1999
 25. Februar
 2002
-22. August
-2005
-24. Oktober
-2001
-26. Juni
-2002
-9. Dezember 2004
-10. November 1999
-10. November 1999
-21. Mai
-2000
-6. Januar
-2000
-26. Dezember 2001
-21. März
-2004
 5
 
 0.814.021.3
@@ -546,6 +519,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Moldau
+Monaco
+Mongolei
+Nauru
+Neuseeland
+Tokelau
+Niederlande
+Niger
+Nigeria
+Niue
 Norwegen
 Oman
 Österreich
@@ -557,15 +540,14 @@ Polen
 Portugal
 Ruanda
 Rumänien
-St. Kitts und Nevis
-St. Lucia
+Russland
 Salomoninseln
 Samoa
 São Tomé und Príncipe
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Seychellen
 Sierra Leone
 Singapur
@@ -574,24 +556,29 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
 Südafrika
 Sudan
-Syrien
-Tansania
-Thailand
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien
-Türkei
-Tuvalu
-Uganda
-Ungarn
-Uruguay
-Venezuela
+Suriname
+Swasiland
 
+24. Mai
+2005 B
+26. Juli
+2001
+28. März
+2002
+10. September 2004 B
+3. Juni
+1999
+3. Juni
+1999
+21. Februar
+2000
+8. Oktober 1999
+27. September 2001
+22. Dezember 2003 B
 30. Dezember 1998
 19. Januar
 2005
@@ -605,16 +592,12 @@ Venezuela
 27. April
 2001
 6. Dezember 1999
-3. Oktober
-2003
+3. Oktober 2003
 7. Januar
 2004 B
 21. Mai
 2001
-25. Februar
-1999
-24. August
-1999 B
+14. Dezember 2005
 17. August
 1999 B
 4. Oktober
@@ -641,9 +624,119 @@ Venezuela
 1999
 20. August
 1999 B
+25. Februar
+1999
+24. August
+1999 B
 11. November 2004 B
 18. Mai
 2004 B
+29. März
+2006 B
+16. Dezember 2005 B
+
+22. August
+2005
+24. Oktober
+2001
+26. Juni
+2002
+9. Dezember 2004
+10. November 1999
+10. November 1999
+21. Mai
+2000
+6. Januar
+2000
+26. Dezember 2001
+21. März
+2004
+10. November 1999
+19. April
+2005
+5. November 2000
+1. Dezember 2005
+27. August
+2001
+10. November 1999
+26. Juli
+2001
+5. März
+2000
+1. Januar
+2004
+6. April
+2004
+19. August
+2001
+14. März
+2006
+15. November 1999
+2. Januar
+2002
+17. Februar
+2002
+10. November 1999
+26. November 2002
+10. November 1999
+20. Juni
+2005
+24. November 2002
+27. November 2001
+21. Dezember 2000
+1. Februar
+2000
+13. Februar
+2000
+30. Oktober
+2001
+10. November 1999
+18. November 1999
+10. November 1999
+22. November 1999
+9. Februar
+2005
+16. August
+2004
+27. Juni
+2006
+16. März
+2006
+
+6
+
+Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
+
+0.814.021.3
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Syrien
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Tuvalu
+Uganda
+Ungarn
+Uruguay
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich
+Vietnam
+Zypern
+
 30. November 1999 B
 6. Dezember 2002
 23. Juni
@@ -668,52 +761,16 @@ Venezuela
 2000 B
 13. Mai
 2002
+16. Februar
+2005 B
+1. Oktober
+2003
+12. Oktober
+2001
+3. Dezember 2004
+2. Juni
+2003
 
-10. November 1999
-19. April
-2005
-5. November 2000
-1. Dezember 2005
-27. August
-2001
-10. November 1999
-26. Juli
-2001
-5. März
-2000
-1. Januar
-2004
-6. April
-2004
-19. August
-2001
-10. November 1999
-22. November 1999
-15. November 1999
-2. Januar
-2002
-17. Februar
-2002
-10. November 1999
-26. November 2002
-10. November 1999
-20. Juni
-2005
-24. November 2002
-27. November 2001
-21. Dezember 2000
-1. Februar
-2000
-13. Februar
-2000
-30. Oktober
-2001
-10. November 1999
-18. November 1999
-9. Februar
-2005
-16. August
-2004
 28. Februar
 2000
 6. März
@@ -740,36 +797,6 @@ Venezuela
 2000
 11. August
 2002
-
-6
-
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
-
-0.814.021.3
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich
-Vietnam
-Zypern
-
-16. Februar
-2005 B
-1. Oktober
-2003
-12. Oktober
-2001
-3. Dezember 2004
-2. Juni
-2003
-
 17. Mai
 2005
 30. Dezember 2003
