@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Verordnung vom 25. Mai 2005 über Massnahmen gegenüber dem Sudan"
 lang: "de"
-version: "2005-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20050526/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20050526-de-pdf-a.pdf"
+version: "2006-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20060518/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20060518-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.18
 
-vom 25. Mai 2005 (Stand am 31. Mai 2005)
+vom 25. Mai 2005 (Stand am 23. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -200,12 +200,21 @@ Diese Verordnung tritt am 26. Mai 2005 in Kraft.
 
 Aussenhandel
 
-Anhang
+Anhang5
 (Art. 2 Abs. 1 und 4 Abs. 1)
 
-Natürliche Personen, Unternehmen und Organisationen, gegen
-die sich die Massnahmen nach den Artikeln 2 und 4 richten
-Dieser Anhang enthält zurzeit keine Einträge, da das zuständige Sanktionskomitee
-des UNO-Sicherheitsrates noch keine Namensliste veröffentlicht hat.
+Natürliche Personen, Unternehmen und Organisationen,
+gegen die sich die Massnahmen nach den
+Artikeln 2 und 4 richten
+Major General Gaffar Mohamed Elhassan (Commander of the Western Military
+Region for the Sudanese Armed Forces)
+Sheikh Musa Hilal (Paramount Chief of the Jalul Tribe in North Darfur)
+Adam Yacub Shant (Sudanese Liberation Army Commander)
+Gabril Abdul Kareem Badri (National Movement for Reform and Development
+Field Commander)
+
+5
 
 4
+
+Fassung gemäss Ziff. I der V des EVD vom 10. Mai 2006 (AS 2006 2001).
