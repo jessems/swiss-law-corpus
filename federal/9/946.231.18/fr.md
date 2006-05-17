@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordonnance du 25 mai 2005 instituant des mesures à l'encontre du Soudan"
 lang: "fr"
-version: "2005-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20050526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20050526-fr-pdf-a.pdf"
+version: "2006-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20060518/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20060518-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Soudan
 
 946.231.18
 
-du 25 mai 2005 (Etat le 31 mai 2005)
+du 25 mai 2005 (Etat le 23 mai 2005)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -206,12 +206,20 @@ La présente ordonnance entre en vigueur le 26 mai 2005.
 
 Commerce extérieur
 
-Annexe
+Annexe5
 (art. 2, al. 1, et art. 4, al. 1)
 
-Personnes physiques, entreprises et entités soumises aux
-mesures de coercition selon les art. 2 et 4
-Cette annexe ne contient pas d’inscriptions étant donné que le comité de sanctions
-compétent du Conseil de sécurité n’a pas encore publié de liste de noms.
+Personnes physiques, entreprises et entités soumises aux mesures
+de coercition prévues aux art. 2 et 4
+Major General Gaffar Mohamed Elhassan (Commander of the Western Military
+Region for the Sudanese Armed Forces)
+Sheikh Musa Hilal (Paramount Chief of the Jalul Tribe in North Darfur)
+Adam Yacub Shant (Sudanese Liberation Army Commander)
+Gabril Abdul Kareem Badri (National Movement for Reform and Development
+Field Commander)
+
+5
 
 4
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 10 mai 2006 (RO 2006 2001).
