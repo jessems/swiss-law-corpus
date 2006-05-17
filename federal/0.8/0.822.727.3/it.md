@@ -4,14 +4,13 @@ sr: "0.822.727.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224"
 title: "Convenzione n. 173 del 25 giugno 1992 concernente la protezione dei crediti dei lavoratori in caso d'insolvenza del loro datore di lavoro"
 lang: "it"
-version: "2001-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224/20010927/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2224_2224_2224-20010927-it-pdf-a.pdf"
+version: "2006-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2224_2224_2224/20060518/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2224_2224_2224-20060518-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.822.727.3
+Traduzione1
 
 Convenzione n. 173
 concernente la protezione dei crediti
@@ -19,10 +18,10 @@ dei lavoratori in caso d’insolvenza
 del loro datore di lavoro
 Conclusa a Ginevra il 25 giugno 1992
 Approvata dall’Assemblea federale il 1° dicembre 19942
-Istrumento di ratificatazione depositato dalla Svizzera il 16 giugno 1995
+Istrumento di ratificazione depositato dalla Svizzera il 16 giugno 1995
 Entrata in vigore per la Svizzera il 16 giugno 1996
 
-(Stato 26 marzo 2002)
+(Stato 25 luglio 2006)
 
 La Conferenza dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -33,20 +32,22 @@ notando che, dall’adozione della convenzione sulla protezione del salario, 194
 stata data una maggiore importanza al risanamento finanziario delle imprese insolvibili e che, tenuto conto delle conseguenze sociali ed economiche dell’insolvenza,
 dovrebbero essere fatti sforzi, nella misura del possibile, per risanare finanziariamente le imprese e salvaguardare l’impiego;
 notando che, dall’adozione di dette norme, la legislazione e la pratica di numerosi
-Membri hanno subìto importanti sviluppi nel senso di un miglioramento della protezione dei crediti dei lavoratori in caso d’insolvenza del loro datore di lavoro e considerando che sarebbe opportuna l’adozione, da parte della Conferenza, di nuove
+Membri hanno subìto importanti sviluppi nel senso di un miglioramento della protezione dei crediti dei lavoratori in caso d’insolvenza del loro datore di lavoro e
+considerando che sarebbe opportuna l’adozione, da parte della Conferenza, di nuove
 norme relative ai crediti dei lavoratori;
 dopo aver deciso di adottare diverse proposte relative alla protezione dei crediti dei
 lavoratori in caso d’insolvenza del loro datore di lavoro, questione che costituisce il
 quarto punto all’ordine del giorno della sessione;
 dopo aver deciso che queste proposte assumerebbero la forma di una convenzione
 internazionale,
-adotta, questo ventitreesimo giorno di giugno millenovecentonovantadue, la convenzione qui appresso, che sarà denominata Convenzione sulla protezione dei crediti dei lavoratori in caso d’insolvenza del loro datore di lavoro, 1992.
-
+adotta, questo ventitreesimo giorno di giugno millenovecentonovantadue, la convenzione qui appresso, che sarà denominata Convenzione sulla protezione dei crediti
+dei lavoratori in caso d’insolvenza del loro datore di lavoro, 1992.
 RU 1996 2224; FF 1994 III 433
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta
 2
-RU 1996 2223
+Art. 1 cpv. 1 del DF del 1° dic. 1994 (RU 1996 2223).
 3
 RS 0.832.27
 
@@ -78,24 +79,21 @@ Questa scelta deve essere indicata in una dichiarazione che accompagna la ratifi
 II o della parte III della presente convenzione può, in seguito, con una dichiarazione
 comunicata al Direttore generale dell’Ufficio internazionale del Lavoro, estendere la
 sua accettazione all’altra parte.
-3. Qualsiasi Membro che accetta gli obblighi delle due parti della presente convenzione può, previa consultazione delle organizzazioni più rappresentative dei datori
-di lavoro e dei lavoratori, limitare l’applicazione della parte III a determinate categorie di lavoratori e a determinati settori economici; questa limitazione deve essere
-specificata nella dichiarazione d’accettazione.
+3. Qualsiasi Membro che accetta gli obblighi delle due parti della presente convenzione può, previa consultazione delle organizzazioni più rappresentative dei datori di
+lavoro e dei lavoratori, limitare l’applicazione della parte III a determinate categorie
+di lavoratori e a determinati settori economici; questa limitazione deve essere specificata nella dichiarazione d’accettazione.
+
+2
+
+Protezione dei crediti dei lavoratori in caso d’insolvenza
+del loro datore di lavoro - Conv. n.173
+
+0.822.727.3
+
 4. Qualsiasi Membro che ha limitato la sua accettazione degli obblighi della parte
 III, giusta il paragrafo precedente, deve, nel primo rapporto che sottopone conformemente all’articolo 22 della Costituzione dell’Organizzazione internazionale del
 Lavoro4, dare le ragioni per le quali ha limitato la sua accettazione. Nei rapporti
 ulteriori, deve fornire informazioni relative all’eventuale estensione della protezione
-4
-
-2
-
-RS 0.820.1
-
-Protezione dei crediti dei lavoratori in caso d’insolvenza
-del loro datore di lavoro - Convenzione n.173
-
-0.822.727.3
-
 che risulta dalla parte III della convenzione ad altre categorie di lavoratori o ad altri
 settori economici.
 5. Qualsiasi Membro che ha accettato gli obblighi delle parti II e III della presente
@@ -118,17 +116,10 @@ quella risultante dalla convenzione.
 3. Qualsiasi Membro che si prevale delle eccezioni previste nel paragrafo precedente deve, nei suoi rapporti ai sensi dell’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro5, fornire informazioni sulle eccezioni e darne le
 ragioni.
 
-Parte II
-Protezione dei crediti dei lavoratori per mezzo di un privilegio
-Crediti protetti
-Art. 5
-In caso d’insolvenza di un datore di lavoro, i crediti dei lavoratori derivanti dal loro
-impiego devono essere protetti da un privilegio, in modo che siano pagati tramite gli
-attivi del datore di lavoro insolvente prima che i creditori non privilegiati possano
-farsi pagare la loro quota.
-
+4
 5
 
+RS 0.820.1
 RS 0.820.1
 
 3
@@ -137,6 +128,14 @@ RS 0.820.1
 
 Tutela dei lavoratori
 
+Parte II
+Protezione dei crediti dei lavoratori per mezzo di un privilegio
+Crediti protetti
+Art. 5
+In caso d’insolvenza di un datore di lavoro, i crediti dei lavoratori derivanti dal loro
+impiego devono essere protetti da un privilegio, in modo che siano pagati tramite gli
+attivi del datore di lavoro insolvente prima che i creditori non privilegiati possano
+farsi pagare la loro quota.
 Art. 6
 Il privilegio deve vertere almeno sui crediti dei lavoratori:
 a)
@@ -168,16 +167,17 @@ essere adeguato nella misura necessaria per mantenerne il valore.
 Rango del privilegio
 Art. 8
 1. La legislazione nazionale deve situare i crediti dei lavoratori a un rango di privilegio più elevato di quello della maggior parte degli altri crediti privilegiati e in particolare di quelli dello Stato e della sicurezza sociale.
-2. Tuttavia, quando sono protetti da un’istituzione di garanzia conformemente alla
-parte III della presente convenzione, i crediti dei lavoratori possono essere situati a
-un rango di privilegio meno elevato di quelli dello Stato e della sicurezza sociale.
 
 4
 
 Protezione dei crediti dei lavoratori in caso d’insolvenza
-del loro datore di lavoro - Convenzione n.173
+del loro datore di lavoro - Conv. n.173
 
 0.822.727.3
+
+2. Tuttavia, quando sono protetti da un’istituzione di garanzia conformemente alla
+parte III della presente convenzione, i crediti dei lavoratori possono essere situati a
+un rango di privilegio meno elevato di quelli dello Stato e della sicurezza sociale.
 
 Parte III
 Protezione dei crediti dei lavoratori per mezzo di un’istituzione
@@ -206,8 +206,14 @@ i crediti relativi ai salari di un periodo determinato, non inferiore a otto set
 b)
 
 i crediti relativi ai congedi pagati dovuti a causa del lavoro effettuato durante
-un periodo determinato, non inferiore a sei mesi, precedente l’insolvenza o
-la cessazione del rapporto d’impiego;
+un periodo determinato, non inferiore a sei mesi, precedente l’insolvenza o la
+cessazione del rapporto d’impiego;
+
+5
+
+0.822.727.3
+
+Tutela dei lavoratori
 
 c)
 
@@ -216,14 +222,8 @@ cessazione del rapporto d’impiego;
 
 d)
 
-le indennità di partenza dovute ai lavoratori in occasione della cessazione
-del loro rapporto d’impiego.
-
-5
-
-0.822.727.3
-
-Tutela dei lavoratori
+le indennità di partenza dovute ai lavoratori in occasione della cessazione del
+loro rapporto d’impiego.
 
 Art. 13
 1. I crediti dei lavoratori protetti in virtù di questa parte della convenzione possono
@@ -248,21 +248,21 @@ dopo la data in cui la sua ratifica è stata registrata.
 Art. 17
 1. Qualsiasi Membro che ha ratificato la presente convenzione può denunciarla alla
 scadenza di un periodo di dieci anni dopo che è stata messa inizialmente in vigore,
-con un atto comunicato al Direttore generale dell’Ufficio internazionale del Lavoro
-e da lui registrato. La denuncia ha effetto soltanto un anno dopo essere stata registrata.
-2. Qualsiasi Membro che ha ratificato la presente convenzione, il quale, entro il
-termine di un anno dopo la scadenza del periodo di dieci anni menzionato nel paragrafo precedente, non fa uso della facoltà di denuncia prevista dal presente articolo è
-vincolato per un nuovo periodo di dieci anni e, in seguito, può denunciare la
-presente convenzione alla scadenza di ogni periodo di dieci anni nelle condizioni
-previste nel presente articolo.
+con un atto comunicato al Direttore generale dell’Ufficio internazionale del Lavoro e
+da lui registrato. La denuncia ha effetto soltanto un anno dopo essere stata registrata.
 
 6
 
 Protezione dei crediti dei lavoratori in caso d’insolvenza
-del loro datore di lavoro - Convenzione n.173
+del loro datore di lavoro - Conv. n.173
 
 0.822.727.3
 
+2. Qualsiasi Membro che ha ratificato la presente convenzione, il quale, entro il
+termine di un anno dopo la scadenza del periodo di dieci anni menzionato nel paragrafo precedente, non fa uso della facoltà di denuncia prevista dal presente articolo è
+vincolato per un nuovo periodo di dieci anni e, in seguito, può denunciare la presente
+convenzione alla scadenza di ogni periodo di dieci anni nelle condizioni previste nel
+presente articolo.
 Art. 18
 1. Il Direttore generale dell’Ufficio internazionale del Lavoro notifica a tutti i
 Membri dell’Organizzazione internazionale del Lavoro la registrazione di tutte le
@@ -273,12 +273,16 @@ dell’Organizzazione sulla data d’entrata in vigore della presente convenzion
 Art. 19
 Il Direttore generale dell’Ufficio internazionale del Lavoro comunica al Segretario
 generale delle Nazioni Unite, ai fini della registrazione, conformemente all’articolo
-102 della Carta delle Nazioni Unite, informazioni complete in merito a tutte le ratifiche e a tutti gli atti di denuncia che ha registrato conformemente agli articoli precedenti.
+102 della Carta delle Nazioni Unite6, informazioni complete in merito a tutte le ratifiche e a tutti gli atti di denuncia che ha registrato conformemente agli articoli precedenti.
 Art. 20
-Ogni volta che lo ritenga necessario, il Consiglio d’amministrazione dell’Ufficio internazionale del Lavoro presenta alla Conferenza generale un rapporto sull’applicazione della presente convenzione ed esamina se sia il caso d’iscrivere all’ordine del
-giorno della Conferenza la sua revisione totale o parziale.
+Ogni volta che lo ritenga necessario, il Consiglio d’amministrazione dell’Ufficio
+internazionale del Lavoro presenta alla Conferenza generale un rapporto sull’applicazione della presente convenzione ed esamina se sia il caso d’iscrivere
+all’ordine del giorno della Conferenza la sua revisione totale o parziale.
 Art. 21
 1. Nel caso in cui la Conferenza adotti una nuova convenzione che rivede totalmente o parzialmente la presente e a meno che la nuova convenzione disponga diversamente:
+
+6
+
 a)
 
 la ratifica da parte di un Membro della nuova convenzione riveduta,
@@ -291,13 +295,7 @@ b)
 a partire dalla data dell’entrata in vigore della nuova convenzione riveduta,
 la presente convenzione cesserebbe di essere aperta alla ratifica dei Membri.
 
-2. La presente convenzione resterebbe in ogni caso in vigore nella sua forma e
-tenore per i Membri che l’avessero ratificata e che non ratificassero la convenzione
-riveduta.
-Art. 22
-Le versioni francese e inglese della presente convenzione fanno egualmente fede.
-
-(Seguono le firme)
+RS 0.120
 
 7
 
@@ -305,119 +303,145 @@ Le versioni francese e inglese della presente convenzione fanno egualmente fede.
 
 Tutela dei lavoratori
 
-Campo d’applicazione della Convenzione il 27 settembre 2001
+2. La presente convenzione resterebbe in ogni caso in vigore nella sua forma e
+tenore per i Membri che l’avessero ratificata e che non ratificassero la convenzione
+riveduta.
+Art. 22
+Le versioni francese e inglese della presente convenzione fanno egualmente fede.
+(Seguono le firme)
+
+8
+
+0.822.727.3
+
+Protezione dei crediti dei lavoratori in caso d’insolvenza
+del loro datore di lavoro - Conv. n.173
+
+Campo d'applicazione il 18 maggio 20067
 Stati partecipanti
 
 Ratifica
 
-Austria*
+Albania*
+Armenia*
 Australia*
+Austria*
 Botswana*
+Bulgaria*
 Burkina Faso*
+Ciad*
 Finlandia*
+Lettonia*
 Lituania*
 Madagascar*
 Messico*
 Slovacchia*
+Slovenia*
 Spagna*
 Svizzera*
+Ucraina*
 Zambia*
 
+3 febbraio
+18 maggio
+8 giugno
 20 dicembre
-n8.giugno
 5 giugno
+28 settembre
 11 febbraio
-20.giugno
-26.settembre
+15 dicembre
+20 giugno
+22 febbraio
+26 settembre
 3 giugno
-24.settembre
 24 settembre
-16.maggio
-16.giugno
+24 settembre
+8 maggio
+16 maggio
+16 giugno
+1° marzo
 25 maggio
 
 *
 
 Entrata in vigore
 
+2005
+2005
+1994
 1996
-1994
 1997
+2004
 1999
+2000
 1994
+2002
 1994
 1998
 1993
 1998
+2001
 1995
 1995
+2006
 1998
 
+3 febbraio
+18 maggio
+8 giugno
 20 dicembre
-n8.giugno
 5 giugno
+28 settembre
 11 febbraio
-20.giugno
-26.settembre
+15 dicembre
+20 giugno
+22 febbraio
+26 settembre
 3 giugno
-n8.giugno
+8 giugno
 24 settembre
-16.maggio
-16.giugno
+8 maggio
+16 maggio
+16 giugno
+1° marzo
 25 maggio
 
+2006
+2006
+1995
 1997
-1995
 1998
+2005
 2000
+2001
 1995
+2003
 1995
 1999
 1995
 1999
+2002
 1996
 1996
+2007
 1999
 
-Dichiarazioni, vedi qui di seguito.
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
+nella RU. I testi francese e inglese si possono consultare sul sito internet dell’Organizzazione internazionale del lavoro: http://www.ilo.org/ilolex/french/convdisp1.htm od
+ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
+internazionali, 3003 Berna.
 
 Dichiarazioni
-Austria
-Conformemente all’articolo 3 paragrafo 1, il Governo austriaco ha accettato gli obblighi della parte II.
-Australia
-Stessa dichiarazione dell’Austria.
-Botswana
-Stessa dichiarazione dell’Austria.
-Burkina Faso
-Stessa dichiarazione dell’Austria.
-Finlandia
-Stessa dichiarazione dell’Austria.
-Lituania
-Stessa dichiarazione dell’Austria.
-Madagascar
-Stessa dichiarazione dell’Austria.
-Messico
-Stessa dichiarazione dell’Austria.
-8
-
-Protezione dei crediti dei lavoratori in caso d’insolvenza
-del loro datore di lavoro - Convenzione n.173
-
-0.822.727.3
-
-Slovacchia
-Stessa dichiarazione dell’Austria.
-Spagna
-La Spagna ha accettato gli obblighi delle parti II (ad eccezione del personale
-dell’amministrazione pubblica) e III (ad eccezione dei domestici).
-Svizzera6
+Svizzera8
 La ratifica è corredata da una dichiarazione, secondo la quale la Svizzera accetta le
 parti II e III della convenzione e intende fare uso della possibilità d’esclusione prevista dall’articolo 4 paragrafi 2 e 3 della Convenzione.
-Zambia
-Stessa dichiarazione dell’Austria.
 
-6
+7
+8
 
+Una versione del campo d'applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 Art. 1 cpv. 2 del DF del 1° dic. 1994 (RU 1996 2223).
 
 9
