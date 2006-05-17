@@ -4,15 +4,15 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan"
 lang: "it"
-version: "2005-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20050526/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20050526-it-pdf-a.pdf"
+version: "2006-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20060518/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-371-20060518-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.18
 Ordinanza
 che istituisce provvedimenti nei confronti del Sudan
-del 25 maggio 2005 (Stato 31 maggio 2005)
+del 25 maggio 2005 (Stato 23 maggio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -202,13 +202,21 @@ Commercio con l'estero
 
 Provvedimenti nei confronti del Sudan
 
-Allegato
+Allegato5
 (art. 2 cpv. 1 e 4 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni soggette ai
-provvedimenti di cui agli articoli 2 e 4
-Al momento il presente allegato non contiene iscrizioni poiché il comitato competente per le sanzioni del Consiglio di sicurezza delle Nazioni Unite non ha ancora
-pubblicato un elenco nominativo.
+Persone fisiche, imprese e organizzazioni interessate
+dai provvedimenti di cui agli art. 2 e 4
+Major General Gaffar Mohamed Elhassan (Commander of the Western Military
+Region for the Sudanese Armed Forces)
+Sheikh Musa Hilal (Paramount Chief of the Jalul Tribe in North Darfur)
+Adam Yacub Shant (Sudanese Liberation Army Commander)
+Gabril Abdul Kareem Badri (National Movement for Reform and Development Field
+Commander)
+
+5
+
+Nuovo testo giusta in n. I dell'O del DFE del 10 mag. 2006 (RU 2006 2001).
 
 5
 
