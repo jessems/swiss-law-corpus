@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.120"
 title: "Verordnung über die Gebühren der Baubewilligungsbehörden"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/16179/de"
+version: "2006-05-21"
+source: "https://www.lexfind.ch/tolv/16182/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3766"
 format: "pdf"
 ---
@@ -21,23 +21,48 @@ Bau- und Planungsgesetzes vom 17. November 19991) und auf das Gesetz vom 9. Mär
 
 I. Allgemeine Bestimmungen
 1. Zweck
-§ 1. Für die Prüfung der Baubegehren und die Kontrolle der Bauten
+§ 1.3) Für die Prüfung der Baubegehren und die Kontrolle der Bauten
 und Anlagen durch das Bauinspektorat und die anderen Behörden
 werden Entscheidgebühren erhoben. Die Gebühren werden in der
 Regel bei der Eröffnung des Entscheides fällig.
 2
 Die Gebühren werden für private wie öffentliche Bauten und Anlagen erhoben.
 3
-Die Gebühreneinnahmen werden auf das Jahresende den mitwirkenden Instanzen entsprechend den bearbeiteten Baubegehren gutgeschrieben.
+Soweit im Rahmen des Baubewilligungsverfahrens über weitere Bewilligungen oder Anträge zu entscheiden ist, bleibt die Erhebung von
+zusätzlichen Gebühren gemäss anderen Gebührenverordnungen vorbehalten.
+4
+Das Bauinspektorat rechnet mit den mitwirkenden Behörden für die
+im Rahmen des Baubewilligungsverfahrens erbrachten Leistungen
+entsprechend den bearbeiteten Baubegehren ab.
 2. Bemessungsregeln
-§ 2. Wenn nichts anderes bestimmt ist, werden die durch Gebührenrahmen begrenzten Gebühren nach Zeitaufwand berechnet.
+§ 2.4) Wenn nichts anderes bestimmt ist, werden die durch Gebührenrahmen begrenzten Gebühren nach Zeitaufwand berechnet.
 2
 Die Stundenansätze für die nach Zeitaufwand zu berechnenden Gebühren betragen:
-– Amtsleiterinnen und Amtsleiter . . . . . . . . . . . . . . . . . . . . Fr. 160.–,
-– Leiterinnen und Leiter von Abteilungen und Fachstellen Fr. 130.–,
-– Sachbearbeiterinnen und Sachbearbeiter . . . . . . . . . . . . . Fr. 110.–,
-– Sekretariatsarbeiten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 85.–.
+– Amtsleiterinnen und Amtsleiter . . . . . . . . . . . . . . . . . . . . Fr. 165.–,
+– Leiterinnen und Leiter von Abteilungen und Fachstellen . Fr. 135.–,
+– Sachbearbeiterinnen und Sachbearbeiter . . . . . . . . . . . . . Fr. 115.–,
+– Sekretariatsarbeiten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 90.–.
+
+1)
+
+SG 730.100.
+SG 153.800.
+§ 1: Abs. 3 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006);
+Abs. 4 beigefügt durch denselben RRB.
+4)
+§ 2 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+2)
+3)
+
+1
+1. 10. 2006 74
+
+730.120
+
+Hochbauten
+
 3
+
 Für notwendige Arbeiten zwischen abends 19 Uhr und morgens
 7 Uhr sowie an Samstagen, Sonn- und Feiertagen wird auf den Stundenansätzen ein Zuschlag von 50% erhoben.
 4
@@ -47,18 +72,6 @@ Die Bewilligungsbehörde kann die Gebührenhöhe unter Berücksichtigung des Int
 6
 Wo nicht die tatsächlichen Kosten als Bemessungsgrundlage dienen,
 sind alle Gebühren auf die nächsten zehn Franken aufzurunden.
-1)
-2)
-
-SG 730.100.
-SG 153.800.
-
-1
-1. 1. 2003 63
-
-730.120
-
-Hochbauten
 
 II. Gebühren
 a. publikation der baubegehren
@@ -82,8 +95,19 @@ schriftliches Gesuch hin rückerstattet werden.
 4
 Eigenarbeiten der Bauberechtigten sind zu den üblichen Marktpreisen in die Erstellungskosten einzubeziehen.
 2. Baubegehren ohne bestimmte Erstellungskosten
-§ 5. Für die Prüfung von Baubegehren ohne bestimmte Erstellungskosten wie Nutzungsänderungen ohne bauliche Massnahmen wird zur
-Festsetzung der Prüfgebühr für jede mitwirkende Behörde eine pauschale Gebühr von Fr. 250.– erhoben.
+§ 5.5) Für die Prüfung von Baubegehren ohne bestimmte Erstellungskosten wie Nutzungsänderungen ohne bauliche Massnahmen wird die
+Entscheidgebühr pauschal auf Fr. 100.– festgesetzt.
+
+5)
+
+2
+
+§ 5 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+
+Baugebühren: V
+
+730.120
+
 3. Baubegehren für Reklamen
 § 6. Für die Prüfung von Baubegehren für Reklamen wird die Prüfgebühr nach der Werbefläche (F) festgesetzt. Die Prüfgebühr wird
 gemäss der Tabelle im Anhang nach folgender Formel ermittelt:
@@ -97,13 +121,6 @@ Für die Prüfung von Baubegehren für Fremdreklamen wird die Entscheidgebühr v
 4
 Die Faktoren für Leucht- und Fremdreklamen sind entsprechend
 dem Baubegehren zu kumulieren.
-
-2
-
-Baugebühren: V
-
-730.120
-
 4. Nichteintreten und Rückzug
 § 7. Tritt die Bewilligungsbehörde auf das Begehren nach Einleitung
 des Zulassungs- oder des Prüfverfahrens nicht ein oder wird es zurückgezogen, wird die Prüfgebühr wie folgt ermässigt:
@@ -117,36 +134,38 @@ Tabelle im Anhang um folgenden Faktor ermässigt:
 –––––– .
 Log(E)
 2
-Bei Abweisungen von Baubegehren ohne bestimmte Erstellungskosten oder Reklamen wird die Prüfgebühr halbiert.
+Bei Abweisungen von Baubegehren für Reklamen wird die Prüfgebühr halbiert.6)
 6. Verlängerungen
-§ 9. Für die Verlängerung der Geltungsdauer einer Baubewilligung
-oder einer provisorischen Bewilligung für Bauten und Anlagen mit bestimmten Erstellungskosten (E) wird die Entscheidgebühr gemäss der
-Tabelle im Anhang nach folgender Formel berechnet:
-0,1 × Log(E)5.
-2
-Bei Verlängerungen von Baubegehren für Bauten und Anlagen ohne
-bestimmte Erstellungskosten oder Reklamen wird die Entscheidgebühr halbiert.
+§ 9.7)
 7. Vorentscheide aufgrund genereller Baubegehren
-§ 10. Für die Prüfung genereller Baubegehren wird für jede mitwirkende Behörde eine pauschale Prüfgebühr von Fr. 250.– erhoben.
-8. Zuschläge
-§ 11. Für die Behandlung von nachträglichen Baubegehren wird ein
-Zuschlag von 100% auf die Prüf- und Kontrollgebühr erhoben.
-2
-Für die Prüfung von Ausnahmebegehren wird ein Zuschlag von 20%
-auf die Prüfgebühr erhoben.
-3
-Für jede Änderung von Baubegehren (Planaustausch) wird ein Zuschlag von 10% bis 30% auf die Prüfgebühr erhoben.
-4
-Für jeden Zwischenbericht und Nachforderungen von Unterlagen
-wird ein Zuschlag von 20% auf die Prüfgebühr erhoben.
+§ 10.8) Für die Prüfung genereller Baubegehren wird die Entscheidgebühr pauschal auf Fr. 100.– festgesetzt.
+
+6)
+
+§ 8 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 9 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+8)
+§ 10 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+7)
 
 3
-1. 1. 2003 63
+1. 10. 2006 74
 
 730.120
 
 Hochbauten
 
+8. Zuschläge
+§ 11.9) Für die Behandlung von nachträglichen Baubegehren wird ein
+Zuschlag von 100% auf die Prüf- und Kontrollgebühr erhoben.
+2
+Für die Prüfung von Ausnahmebegehren wird ein Zuschlag von 20%
+auf die Prüfgebühr erhoben.
+3
+Für jede Änderung von Baubegehren (Planaustausch) kann ein Zuschlag von bis zu 30% auf die Prüfgebühr erhoben werden.
+4
+Für jeden Zwischenbericht und Nachforderungen von Unterlagen
+kann ein Zuschlag von bis zu 30% auf die Prüfgebühr erhoben werden.
 9. Umweltverträglichkeitsprüfung
 § 12. Die Gebühren für Umweltverträglichkeitsprüfungen und ihre
 Vorverfahren (Prüfung der Voruntersuchung, des Pflichtenheftes usw.)
@@ -167,15 +186,18 @@ c. kontrollen
 2
 Wird auf die Ausführung der Baute verzichtet, so wird die Kontrollgebühr auf schriftliches Gesuch hin zurückerstattet.
 2. Kontrollen im Meldeverfahren
-§ 15. Für die Kontrollen im Meldeverfahren wird eine Kontrollgebühr von Fr. 100.– bis Fr. 5000.– erhoben. Bei Gerüsten wird die Kontrollgebühr entsprechend der eingerüsteten Fläche erhoben.
+§ 15.10) Für die Kontrollen im Meldeverfahren wird eine Kontrollgebühr von Fr. 100.– bis Fr. 5000.– erhoben
 2
 Werden die Bauten und Anlagen nur stichprobenweise kontrolliert,
 wird auf eine Kontrollgebühr verzichtet.
-3. Nachkontrollen
-§ 16. Nachkontrollen sind gebührenpflichtig.
-d. ergänzende bestimmungen
-1. Baupolizeiliche Verfügungen
-§ 17. Für behördliche Verfügungen, die nicht unter eine andere Bestimmung fallen, wird eine Gebühr von Fr. 100.– bis Fr. 5000.– erhoben.
+
+9)
+
+§ 11 Abs. 3 und 4 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
+2006).
+10)
+§ 15 Abs. 1 Satz 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5.
+2006).
 
 4
 
@@ -183,32 +205,39 @@ Baugebühren: V
 
 730.120
 
+3. Nachkontrollen
+§ 16. Nachkontrollen sind gebührenpflichtig.
+
+d. ergänzende bestimmungen
+1. Baupolizeiliche Verfügungen
+§ 17. Für behördliche Verfügungen, die nicht unter eine andere Bestimmung fallen, wird eine Gebühr von Fr. 100.– bis Fr. 5000.– erhoben.
 2. Verzeigungen
 § 18. Die Gebühren für Verzeigungen betragen Fr. 100.– bis
 Fr. 5000.– und werden im Urteil festgesetzt.
 3. Kanzlei- und Schreibgebühren
 § 19. Porti und Spesen werden gemäss den tatsächlichen Kosten erhoben.
 2
-Für die Herstellung von Kopien werden folgende Gebühren erhoben:
-Schwarzweiss:
-– Format A4
-Fr. 1.– pro Seite
-bis 10 Seiten
-gratis
-– Format A3
-Fr. 2.– pro Seite
-bis 5 Seiten
-gratis
-Farbig:
-– Format A4
-Fr. 5.– pro Seite
+Kopien können auf dem vom Bauinspektorat bezeichneten Gerät in
+Selbstbedienung unentgeltlich erstellt werden. Für die Herstellung von
+Kopien durch Mitarbeiterinnen und Mitarbeiter des Bauinspektorats
+bemisst sich die Gebühr nach dem Stundenaufwand.11)
 3
 Für jede Mahnung wird eine Gebühr von Fr. 50.– erhoben.
+4. Ausleihe von Bauplänen
+§ 20.12) Die Ausleihe von Bauplänen beim Bauinspektorat erfolgt unentgeltlich. Werden die Pläne nicht bis zum Ablauf der Ausleihfrist zurückgegeben, so wird nach Ablauf der in der Mahnung angesetzten
+Nachfrist eine Gebühr von Fr. 500.– pro Plan erhoben.
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2003 wirksam. Die Verordnung vom 16. Februar 1993 über die Gebühren der
 Baubewilligungsbehörden ist aufgehoben.
 
+11)
+12)
+
+§ 19 Abs. 2 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 20 samt 4. Titel eingefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5.
+2006).
+
 5
-1. 1. 2003 63
+1. 10. 2006 74
 
 730.120
 
@@ -434,7 +463,7 @@ Fr.
 12 500.–
 
 7
-1. 1. 2003 63
+1. 10. 2006 74
 
 730.120
 
