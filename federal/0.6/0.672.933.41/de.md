@@ -4,8 +4,8 @@ sr: "0.672.933.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/799"
 title: "Abkommen vom 11. Juni 2002 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Estland zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Prot.)"
 lang: "de"
-version: "2004-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/799/20040712/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-799-20040712-de-pdf-a.pdf"
+version: "2006-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/799/20060521/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-799-20060521-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 11. Juni 2002
 Von der Bundesversammlung genehmigt am 9. Dezember 20021
 In Kraft getreten durch Notenaustausch am 12. Juli 2004
 
-(Stand am 21. Dezember 2004)
+(Stand am 11. Juli 2006)
 
 Der Schweizerische Bundesrat
 und
@@ -54,12 +54,6 @@ in Estland:
 die Steuer vom Einkommen (tulumaks)
 (im Folgenden als «estnische Steuer» bezeichnet);
 
-b)
-
-in der Schweiz:
-die von Bund, Kantonen und Gemeinden erhobenen Steuern
-(i) vom Einkommen (Gesamteinkommen, Erwerbseinkommen, Vermögensertrag, Geschäftsertrag, Kapitalgewinn und andere Einkünfte); und
-
 AS 2004 5179; BBl 2002 7036
 1
 AS 2004 5177
@@ -67,13 +61,18 @@ AS 2004 5177
 1
 
 0.672.933.41
+b)
 
 Doppelbesteuerung
 
+in der Schweiz:
+die von Bund, Kantonen und Gemeinden erhobenen Steuern
+(i) vom Einkommen (Gesamteinkommen, Erwerbseinkommen, Vermögensertrag, Geschäftsertrag, Kapitalgewinn und andere Einkünfte); und
 (ii) vom Vermögen (Gesamtvermögen, bewegliches und unbewegliches
 Vermögen, Geschäftsvermögen, Kapital und Reserven und andere
 Vermögensteile)
 (im Folgenden als «schweizerische Steuer» bezeichnet).
+
 4. Das Abkommen gilt auch für alle Steuern gleicher oder im Wesentlichen ähnlicher Art, die nach der Unterzeichnung des Abkommens neben den bestehenden
 Steuern oder an deren Stelle erhoben werden. Die zuständigen Behörden der Vertragsstaaten teilen einander die in ihren Steuergesetzen eingetretenen wesentlichen
 Änderungen mit.
@@ -128,14 +127,14 @@ h)
 
 bedeutet der Ausdruck «zuständige Behörde»
 (i) in Estland der Finanzminister oder sein bevollmächtigter Vertreter;
-(ii) in der Schweiz der Direktor der Eidgenössischen Steuerverwaltung oder
-sein bevollmächtigter Vertreter;
 
 Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
 
-i)
-
 0.672.933.41
+
+(ii) in der Schweiz der Direktor der Eidgenössischen Steuerverwaltung oder
+sein bevollmächtigter Vertreter;
+i)
 
 bedeutet der Ausdruck «Staatsangehöriger»
 (i) jede natürliche Person, welche die Staatsangehörigkeit eines Vertragsstaates besitzt;
@@ -182,15 +181,16 @@ besitzt die Person die Staatsangehörigkeit beider Vertragsstaaten oder keines
 der Vertragsstaaten, so regeln die zuständigen Behörden der Vertragsstaaten
 die Frage in gegenseitigem Einvernehmen.
 
-3. Ist nach Absatz 1 eine andere als eine natürliche Person in beiden Vertragsstaaten
-ansässig, so bemühen sich die zuständigen Behörden der Vertragsstaaten, die Frage
-in gegenseitigem Einvernehmen zu regeln und die Art der Anwendung des Abkommens auf diese Person festzulegen.
 3
 
 0.672.933.41
-Art. 5
 
 Doppelbesteuerung
+
+3. Ist nach Absatz 1 eine andere als eine natürliche Person in beiden Vertragsstaaten
+ansässig, so bemühen sich die zuständigen Behörden der Vertragsstaaten, die Frage
+in gegenseitigem Einvernehmen zu regeln und die Art der Anwendung des Abkommens auf diese Person festzulegen.
+Art. 5
 
 Betriebstätte
 
@@ -226,6 +226,9 @@ andere Stätte der Ausbeutung von Bodenschätzen.
 Überwachungstätigkeit ist nur dann eine Betriebstätte, wenn ihre Dauer neun Monate überschreitet.
 4. Ungeachtet der vorstehenden Bestimmungen dieses Artikels gelten nicht als
 Betriebstätten:
+
+4
+
 a)
 
 Einrichtungen, die ausschliesslich zur Lagerung, Ausstellung oder Auslieferung von Gütern oder Waren des Unternehmens benutzt werden;
@@ -256,17 +259,15 @@ eine feste Geschäftseinrichtung, die ausschliesslich zu dem Zweck unterhalten w
 auszuüben, vorausgesetzt, dass die sich daraus ergebende Gesamttätigkeit
 der festen Geschäftseinrichtung vorbereitender Art ist oder eine Hilfstätigkeit darstellt.
 
+Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
+
+0.672.933.41
+
 5. Ist eine Person – mit Ausnahme eines unabhängigen Vertreters im Sinne des
 Absatzes 6 – für ein Unternehmen tätig und besitzt sie in einem Vertragsstaat die
 Vollmacht, im Namen des Unternehmens Verträge abzuschliessen, und übt sie die
 Vollmacht dort gewöhnlich aus, so wird das Unternehmen ungeachtet der Absätze 1
 und 2 so behandelt, als habe es in diesem Staat für alle von der Person für das
-4
-
-Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
-
-0.672.933.41
-
 Unternehmen ausgeübten Tätigkeiten eine Betriebstätte, es sei denn, diese Tätigkeiten beschränken sich auf die in Absatz 4 genannten Tätigkeiten, die, würden sie
 durch eine feste Geschäftseinrichtung ausgeübt, diese Einrichtung nach dem genannten Absatz nicht zu einer Betriebstätte machten.
 6. Ein Unternehmen wird nicht schon deshalb so behandelt, als habe es eine
@@ -298,18 +299,17 @@ Verpachtung sowie jeder anderen Art der Nutzung unbeweglichen Vermögens.
 4. Die Absätze 1 und 3 gelten auch für Einkünfte aus unbeweglichem Vermögen
 eines Unternehmens und für Einkünfte aus unbeweglichem Vermögen, das der
 Ausübung einer selbständigen Arbeit dient.
+5
+
+0.672.933.41
 Art. 7
+
+Doppelbesteuerung
 
 Unternehmensgewinne
 
 1. Gewinne eines Unternehmens eines Vertragsstaats können nur in diesem Staat
 besteuert werden, es sei denn, das Unternehmen übt seine Tätigkeit im anderen
-5
-
-0.672.933.41
-
-Doppelbesteuerung
-
 Vertragsstaat durch eine dort gelegene Betriebstätte aus. Übt das Unternehmen seine
 Tätigkeit auf diese Weise aus, so können die Gewinne des Unternehmens im anderen Staat besteuert werden, jedoch nur insoweit, als sie dieser Betriebstätte zugerechnet werden können.
 2. Übt ein Unternehmen eines Vertragsstaates seine Tätigkeit im anderen Vertragsstaat durch eine dort gelegene Betriebstätte aus, so werden vorbehaltlich des Absatzes 3 in jedem Vertragsstaat dieser Betriebstätte die Gewinne zugerechnet, die sie
@@ -338,24 +338,25 @@ Seeschifffahrt und Luftfahrt
 besteuert werden.
 2. Absatz 1 gilt auch für Gewinne aus der Beteiligung an einem Pool, einer
 Betriebsgemeinschaft oder einer internationalen Betriebsstelle.
+
+6
+
+Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
+
 Art. 9
+
+0.672.933.41
 
 Verbundene Unternehmen
 
 1. Wenn
 a)
 
-6
-
 ein Unternehmen eines Vertragsstaats unmittelbar oder mittelbar an der
 Geschäftsleitung, der Kontrolle oder dem Kapital eines Unternehmens des
 anderen Vertragsstaates beteiligt ist oder
 
-Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
-
 b)
-
-0.672.933.41
 
 dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der
 Kontrolle oder dem Kapital eines Unternehmens eines Vertragsstaates und
@@ -395,6 +396,13 @@ b)
 
 Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in Bezug auf die
 Gewinne, aus denen die Dividenden gezahlt werden.
+
+7
+
+0.672.933.41
+
+Doppelbesteuerung
+
 3. Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte
 aus Aktien oder anderen Rechten – ausgenommen Forderungen – mit Gewinnbeteiligung sowie aus sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach
 dem Steuerrecht des Staates, in dem die ausschüttende Gesellschaft ansässig ist, den
@@ -403,12 +411,6 @@ Einkünften aus Aktien gleichgestellt sind.
 ansässige nutzungsberechtigte Empfänger der Dividenden im anderen Vertragsstaat,
 in dem die die Dividenden zahlende Gesellschaft ansässig ist, eine gewerbliche
 Tätigkeit durch eine dort gelegene Betriebstätte oder eine selbständige Arbeit durch
-7
-
-0.672.933.41
-
-Doppelbesteuerung
-
 eine dort gelegene feste Einrichtung ausübt und die Beteiligung, für die die Dividenden gezahlt werden, tatsächlich zu dieser Betriebstätte oder festen Einrichtung
 gehört. In diesem Fall ist Artikel 7 beziehungsweise Artikel l4 anzuwenden.
 5. Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die von der
@@ -449,24 +451,28 @@ c)
 Zinsen, die aus einem Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige Person für ein Darlehen gezahlt werden, das vom anderen Vertragsstaat, von einer seiner politischen Unterabteilungen oder lokalen
 Körperschaften oder von einer für diesen anderen Staat, diese politische
 Unterabteilung oder lokale Körperschaft handelnden Einrichtung gewährt,
-garantiert oder versichert wurde, können nur in diesem anderen Staat besteuert werden;
-
-d)
-
-Zinsen, die aus einem Vertragsstaat stammen, können nur im anderen Vertragsstaat besteuert werden, wenn
-(i) der Empfänger im anderen Staat ansässig ist, und
-(ii) dieser Empfänger ein Unternehmen des anderen Staates und Nutzungsberechtigter der Zinsen ist, und
 
 Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
 
 0.672.933.41
 
+garantiert oder versichert wurde, können nur in diesem anderen Staat besteuert werden;
+d)
+
+Zinsen, die aus einem Vertragsstaat stammen, können nur im anderen Vertragsstaat besteuert werden, wenn
+(i) der Empfänger im anderen Staat ansässig ist, und
+(ii) dieser Empfänger ein Unternehmen des anderen Staates und Nutzungsberechtigter der Zinsen ist, und
 (iii) die Zinsen für eine Schuld gezahlt werden, die im Zusammenhang mit
 dem Verkauf von Waren oder von gewerblichen, kaufmännischen oder
 wissenschaftlichen Ausrüstungen auf Kredit durch dieses Unternehmen
 an ein Unternehmen des erstgenannten Staates steht, es sei denn, der
 Verkauf oder die Schuld wird zwischen verbundenen Personen getätigt
 beziehungsweise eingegangen.
+
+e)2 Zinsen, die aus einem Vertragsstaat stammen und für ein Darlehen jeder Art
+gezahlt werden, das einem Unternehmen dieses Staates von einer Bank des
+anderen Vertragsstaates gewährt wird, können nur in diesem anderen Staat
+besteuert werden.
 4. Der in diesem Artikel verwendete Ausdruck «Zinsen» bedeutet Einkünfte aus
 Forderungen jeder Art, auch wenn die Forderungen durch Pfandrechte an Grundstücken gesichert oder mit einer Beteiligung am Gewinn des Schuldners ausgestattet
 sind, und insbesondere Einkünfte aus öffentlichen Anleihen und aus Obligationen
@@ -487,6 +493,17 @@ oder die feste Einrichtung liegt.
 7. Bestehen zwischen dem Schuldner und dem Nutzungsberechtigten oder zwischen
 jedem von ihnen und einem Dritten besondere Beziehungen und übersteigen deshalb
 die Zinsen, gemessen an der zugrunde liegenden Forderung, den Betrag, den Schuldner und Nutzungsberechtigter ohne diese Beziehungen vereinbart hätten, so wird
+2
+
+Eingefügt durch Notenaustausch vom 12./31. Mai 2006, in Kraft seit 21. Mai 2006,
+mit Wirkung ab 1. Januar 2005 (AS 2006 2793).
+
+9
+
+0.672.933.41
+
+Doppelbesteuerung
+
 dieser Artikel nur auf den letzteren Betrag angewendet. In diesem Fall kann der
 übersteigende Betrag nach dem Recht eines jeden Vertragsstaates und unter Berücksichtigung der anderen Bestimmungen dieses Abkommens besteuert werden.
 Art. 12
@@ -499,13 +516,6 @@ werden.
 2. Diese Lizenzgebühren können jedoch auch im Vertragsstaat, aus dem sie stammen, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn
 der Nutzungsberechtigte der Lizenzgebühren eine im andern Vertragsstaat ansässige
 Person ist, nicht übersteigen:
-
-9
-
-0.672.933.41
-
-Doppelbesteuerung
-
 a)
 
 5 Prozent des Bruttobetrags der für die Benutzung von industriellen, kaufmännischen oder wissenschaftlichen Ausrüstungen gezahlten Lizenzgebühren;
@@ -535,6 +545,12 @@ Einrichtung liegt.
 jedem von ihnen und einem Dritten besondere Beziehungen und übersteigen deshalb
 die Lizenzgebühren, gemessen an der zugrunde liegenden Leistung, den Betrag, den
 Schuldner und Nutzungsberechtigter ohne diese Beziehungen vereinbart hätten, so
+10
+
+Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
+
+0.672.933.41
+
 wird dieser Artikel nur auf den letzteren Betrag angewendet. In diesem Fall kann der
 übersteigende Betrag nach dem Recht eines jeden Vertragsstaates und unter Berücksichtigung der anderen Bestimmungen dieses Abkommens besteuert werden.
 Art. 13
@@ -546,12 +562,6 @@ der Veräusserung unbeweglichen Vermögens im Sinne des Artikels 6 bezieht, das
 im anderen Vertragsstaat liegt, können im anderen Staat besteuert werden.
 2. Gewinne aus der Veräusserung beweglichen Vermögens, das Betriebsvermögen
 einer Betriebstätte ist, die ein Unternehmen eines Vertragsstaats im anderen Vertragsstaat hat, oder das zu einer festen Einrichtung gehört, die einer in einem Vertragsstaat ansässigen Person für die Ausübung einer selbständigen Arbeit im anderen
-10
-
-Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
-
-0.672.933.41
-
 Vertragsstaat zur Verfügung steht, einschliesslich derartiger Gewinne, die bei der
 Veräusserung einer solchen Betriebstätte (allein oder mit dem übrigen Unternehmen) oder einer solchen festen Einrichtung erzielt werden, können im anderen Staat
 besteuert werden.
@@ -583,9 +593,15 @@ b)
 die Person hält sich innerhalb eines Zeitraums von 12 Monaten, der während
 des betreffenden Steuerjahres beginnt oder endet, insgesamt länger als
 183 Tage im anderen Vertragsstaat auf; in diesem Fall kann im anderen
+
+11
+
+0.672.933.41
+
+Doppelbesteuerung
+
 Vertragsstaat nur derjenige Teil der Einkünfte besteuert werden, der aus der
 dort ausgeübten Tätigkeit stammt.
-
 2. Der Ausdruck «freier Beruf» umfasst insbesondere die selbständig ausgeübte
 wissenschaftliche, literarische, künstlerische, erzieherische oder unterrichtende
 Tätigkeit sowie die selbständige Tätigkeit der Ärzte, Rechtsanwälte, Ingenieure,
@@ -599,12 +615,6 @@ Vergütungen, die eine in einem Vertragsstaat ansässige Person aus unselbständ
 Arbeit bezieht, nur in diesem Staat besteuert werden, es sei denn, die Arbeit wird im
 anderen Vertragsstaat ausgeübt. Wird die Arbeit dort ausgeübt, so können die dafür
 bezogenen Vergütungen im anderen Staat besteuert werden.
-11
-
-0.672.933.41
-
-Doppelbesteuerung
-
 2. Ungeachtet des Absatzes 1 können Vergütungen, die eine in einem Vertragsstaat
 ansässige Person für eine im anderen Vertragsstaat ausgeübte unselbständige Arbeit
 bezieht, nur im erstgenannten Staat besteuert werden, wenn
@@ -639,7 +649,13 @@ Künstler und Sportler
 
 1. Ungeachtet der Artikel 14 und 15 können Einkünfte, die eine in einem Vertragsstaat ansässige Person als Künstler, wie Bühnen-, Film-, Rundfunk- und Fernsehkünstler sowie Musiker, oder als Sportler aus ihrer im anderen Vertragsstaat persönlich ausgeübten Tätigkeit bezieht, im anderen Staat besteuert werden.
 2. Fliessen Einkünfte aus einer von einem Künstler oder Sportler in dieser Eigenschaft persönlich ausgeübten Tätigkeit nicht dem Künstler oder Sportler selbst,
-sondern einer anderen Person zu, so können diese Einkünfte ungeachtet der Artikel 7, 14 und 15 in dem Vertragsstaat besteuert werden, in dem der Künstler oder
+sondern einer anderen Person zu, so können diese Einkünfte ungeachtet der Arti12
+
+Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
+
+0.672.933.41
+
+kel 7, 14 und 15 in dem Vertragsstaat besteuert werden, in dem der Künstler oder
 Sportler seine Tätigkeit ausübt.
 3. Die Absätze 1 und 2 gelten nicht für Einkünfte aus Tätigkeiten von Künstlern
 oder Sportlern, wenn diese Einkünfte in erheblichem Umfang direkt oder indirekt
@@ -650,14 +666,7 @@ Art. 18
 Ruhegehälter
 
 Vorbehaltlich des Artikels 19 Absatz 2 können Ruhegehälter und ähnliche Vergütungen, die einer in einem Vertragsstaat ansässigen Person für frühere unselbständige Arbeit gezahlt werden, nur in diesem Staat besteuert werden.
-
-12
-
-Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
-
 Art. 19
-
-0.672.933.41
 
 Öffentlicher Dienst
 
@@ -701,6 +710,12 @@ Studenten
 Zahlungen, die ein Student, Lehrling oder Praktikant, der sich in einem Vertragsstaat
 ausschliesslich zum Studium oder zur Ausbildung aufhält und der im anderen Vertragsstaat ansässig ist oder dort unmittelbar vor der Einreise in den erstgenannten
 Staat ansässig war, für seinen Unterhalt, sein Studium oder seine Ausbildung erhält,
+13
+
+0.672.933.41
+
+Doppelbesteuerung
+
 dürfen im erstgenannten Staat nicht besteuert werden, sofern diese Zahlungen aus
 Quellen ausserhalb dieses Staates stammen.
 Art. 21
@@ -713,12 +728,6 @@ in diesem Staat besteuert werden.
 Sinne des Artikels 6 Absatz 2 nicht anzuwenden, wenn der in einem Vertragsstaat
 ansässige Empfänger im anderen Vertragsstaat eine gewerbliche Tätigkeit durch
 eine dort gelegene Betriebstätte oder eine selbständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und die Rechte oder Vermögenswerte, für die die
-13
-
-0.672.933.41
-
-Doppelbesteuerung
-
 Einkünfte gezahlt werden, tatsächlich zu dieser Betriebstätte oder festen Einrichtung
 gehören. In diesem Fall ist Artikel 7 beziehungsweise Artikel 14 anzuwenden.
 Art. 22
@@ -745,6 +754,8 @@ Vermeidung der Doppelbesteuerung
 1. In Estland wird die Doppelbesteuerung wie folgt vermieden:
 a)
 
+14
+
 Bezieht eine in Estland ansässige Person Einkünfte oder hat sie Vermögen
 und können diese Einkünfte oder dieses Vermögen nach diesem Abkommen
 in der Schweiz besteuert werden, so rechnet Estland, sofern sein eigenes
@@ -753,14 +764,16 @@ Steuerrecht keine günstigere Bestimmung enthält,
 an, der der in der Schweiz gezahlten Steuer vom Einkommen entspricht;
 (ii) auf die vom Vermögen dieser Person zu erhebende Steuer den Betrag
 an, der der in der Schweiz gezahlten Steuer vom Vermögen entspricht.
+
+Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
+
+0.672.933.41
+
 Der anzurechnende Betrag darf jedoch in beiden Fällen den Teil der vor der
 Anrechnung ermittelten estnischen Steuer vom Einkommen oder vom Vermögen nicht übersteigen, der auf die Einkünfte, die in der Schweiz besteuert
 werden können, oder auf das Vermögen, das dort besteuert werden kann,
 entfällt.
-
 b)
-
-14
 
 Erhält eine in Estland ansässige Gesellschaft Dividenden von einer in der
 Schweiz ansässigen Gesellschaft und verfügt sie über mindestens 10 Prozent
@@ -768,10 +781,6 @@ der stimmberechtigten Anteile dieser Gesellschaft, schliesst die in der
 Schweiz gezahlte Steuer für Zwecke des Buchstabens a) nicht nur die auf
 den Dividenden gezahlte Steuer ein, sondern auch den entsprechenden
 Anteil der Steuern auf den Gewinnen der Gesellschaft, aus denen die Dividenden gezahlt wurden.
-
-Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
-
-0.672.933.41
 
 2. In der Schweiz wird die Doppelbesteuerung wie folgt vermieden:
 a)
@@ -802,11 +811,16 @@ Die Schweiz wird gemäss den Vorschriften über die Durchführung von zwischenst
 
 c)
 
-Art. 24
-
 Eine in der Schweiz ansässige Gesellschaft, die Dividenden von einer in Estland ansässigen Gesellschaft bezieht, geniesst bei der Erhebung der schweizerischen Steuer auf diesen Dividenden die gleichen Vergünstigungen, die
 ihr zustehen würden, wenn die die Dividenden zahlende Gesellschaft in der
 Schweiz ansässig wäre.
+15
+
+0.672.933.41
+Art. 24
+
+Doppelbesteuerung
+
 Gleichbehandlung
 
 1. Staatsangehörige eines Vertragsstaates dürfen im anderen Vertragsstaat keiner
@@ -817,13 +831,7 @@ unterworfen werden können. Diese Bestimmung gilt ungeachtet des Artikels 1 auch
 für Personen, die in keinem Vertragsstaat ansässig sind.
 2. Die Besteuerung einer Betriebstätte, die ein Unternehmen eines Vertragsstaates
 im anderen Vertragsstaat hat, darf im anderen Staat nicht ungünstiger sein als die
-Besteuerung von Unternehmen des anderen Staates, die die gleiche Tätigkeit aus15
-
-0.672.933.41
-
-Doppelbesteuerung
-
-üben. Diese Bestimmung ist nicht so auszulegen, als verpflichte sie einen Vertragsstaat, den im anderen Vertragsstaat ansässigen Personen Steuerfreibeträge,
+Besteuerung von Unternehmen des anderen Staates, die die gleiche Tätigkeit ausüben. Diese Bestimmung ist nicht so auszulegen, als verpflichte sie einen Vertragsstaat, den im anderen Vertragsstaat ansässigen Personen Steuerfreibeträge,
 -vergünstigungen und -ermässigungen auf Grund des Personenstandes oder der
 Familienlasten zu gewähren, die er seinen ansässigen Personen gewährt.
 3. Sofern nicht Artikel 9 Absatz 1, Artikel 11 Absatz 7 oder Artikel 12 Absatz 6
@@ -848,18 +856,17 @@ diesem Abkommen nicht entspricht, so kann sie unbeschadet der nach dem innerstaa
 Artikel 24 Absatz 1 erfasst wird, der zuständigen Behörde des Vertragsstaates unterbreiten, dessen Staatsangehörigkeit sie besitzt. Der Fall muss innerhalb von drei
 Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer
 dem Abkommen nicht entsprechenden Besteuerung führt.
-2. Hält die zuständige Behörde die Einwendung für begründet und ist sie selbst
-nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaates so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird.
-3. Die zuständigen Behörden der Vertragsstaaten werden sich bemühen, Schwierigkeiten oder Zweifel, die bei der Auslegung oder Anwendung des Abkommens
-entstehen, in gegenseitigem Einvernehmen zu beseitigen. Sie können auch gemeinsam darüber beraten, wie eine Doppelbesteuerung in Fällen vermieden werden kann,
-die im Abkommen nicht behandelt sind.
-
 16
 
 Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
 
 0.672.933.41
 
+2. Hält die zuständige Behörde die Einwendung für begründet und ist sie selbst
+nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaates so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird.
+3. Die zuständigen Behörden der Vertragsstaaten werden sich bemühen, Schwierigkeiten oder Zweifel, die bei der Auslegung oder Anwendung des Abkommens
+entstehen, in gegenseitigem Einvernehmen zu beseitigen. Sie können auch gemeinsam darüber beraten, wie eine Doppelbesteuerung in Fällen vermieden werden kann,
+die im Abkommen nicht behandelt sind.
 4. Die zuständigen Behörden der Vertragsstaaten können zur Herbeiführung einer
 Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren und
 sich auch in einer gemeinsamen Kommission, in der sie selbst oder ihre Vertreter
@@ -891,6 +898,13 @@ Regeln des Völkerrechts oder auf Grund besonderer Vereinbarungen zustehen.
 2. Ungeachtet des Artikels 4 gilt eine natürliche Person, die Mitglied einer diplomatischen Mission, einer konsularischen Vertretung oder einer ständigen Vertretung
 eines Vertragsstaates ist, die im anderen Vertragsstaat oder in einem dritten Staat
 gelegen ist, für Zwecke dieses Abkommens als im Entsendestaat ansässig, wenn sie
+
+17
+
+0.672.933.41
+
+Doppelbesteuerung
+
 a)
 
 nach dem Völkerrecht im Empfangsstaat mit Einkünften aus Quellen ausserhalb dieses Staates oder mit ausserhalb dieses Staates gelegenem Vermögen
@@ -907,13 +921,7 @@ Beamten und für Personen, die Mitglieder einer diplomatischen Mission, einer
 konsularischen Vertretung oder einer ständigen Vertretung eines dritten Staates sind
 und die sich in einem Vertragsstaat aufhalten und in keinem der Vertragsstaaten für
 die Zwecke der Steuern vom Einkommen oder Vermögen als ansässig gelten.
-
-17
-
-0.672.933.41
 Art. 28
-
-Doppelbesteuerung
 
 Inkrafttreten
 
@@ -940,6 +948,9 @@ Kündigung
 
 Dieses Abkommen bleibt in Kraft, solange es nicht von einem Vertragsstaat gekündigt wird. Jeder Vertragsstaat kann das Abkommen auf diplomatischem Weg unter
 Einhaltung einer Frist von mindestens sechs Monaten zum Ende eines Kalenderjahres kündigen. In diesem Fall findet das Abkommen nicht mehr Anwendung:
+
+18
+
 a)
 
 hinsichtlich der an der Quelle erhobenen Steuern auf Einkünfte, die am oder
@@ -950,6 +961,10 @@ b)
 
 hinsichtlich der übrigen Steuern vom Einkommen und der Steuern vom
 Vermögen auf Steuerjahre, die am oder nach dem 1. Januar des auf die Kündigung folgenden Kalenderjahres beginnen.
+
+Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
+
+0.672.933.41
 
 Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
 dieses Abkommen unterschrieben.
@@ -965,11 +980,11 @@ Urs Ursprung
 
 Mart Laanemäe
 
-18
-
-Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
+19
 
 0.672.933.41
+
+Doppelbesteuerung
 
 Protokoll
 Der Schweizerische Bundesrat
@@ -995,6 +1010,8 @@ bedeutet, welche unmittelbar mit der Geschäftstätigkeit der Betriebstätte zus
 4. Zu Artikel 11
 a)
 
+20
+
 Sollte Estland mit Bezug auf Artikel 11 Absätze 2 und 3 in einem nach der
 Unterzeichnung dieses Abkommens mit einem Drittstaat, der im Zeitpunkt
 der Unterzeichnung dieses Abkommens Mitglied der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung ist, unterzeichneten Abkommen zur Vermeidung der Doppelbesteuerung oder in einer nach diesem
@@ -1002,11 +1019,11 @@ Datum unterzeichneten Änderung eines solchen Abkommens für Zinsen,
 welche für ein von einer Bank gewährtes Darlehen jeder Art oder für eine
 Schuld im Zusammenhang mit dem Verkauf von Waren oder gewerblichen,
 kaufmännischen oder wissenschaftlichen Ausrüstungen auf Kredit durch ein
-Unternehmen an ein anderes, mit dem verkaufenden Unternehmen verbundenes Unternehmen gezahlt werden, eine Steuerbefreiung oder eine Besteuerung zu einem niedrigeren als dem in Absatz 2 festgelegten Satz vereinba19
+Unternehmen an ein anderes, mit dem verkaufenden Unternehmen verbundenes Unternehmen gezahlt werden, eine Steuerbefreiung oder eine Besteuerung zu einem niedrigeren als dem in Absatz 2 festgelegten Satz vereinba-
+
+Steuern vom Einkommen und vom Vermögen – Abk. mit Estland
 
 0.672.933.41
-
-Doppelbesteuerung
 
 ren, besteht Einvernehmen darüber, dass diese Steuerbefreiung oder diese
 Besteuerung zu einem niedrigeren Satz automatisch auf dieses Abkommen
@@ -1050,5 +1067,10 @@ Regierung der Republik Estland:
 Urs Ursprung
 
 Mart Laanemäe
+21
 
-20
+0.672.933.41
+
+22
+
+Doppelbesteuerung
