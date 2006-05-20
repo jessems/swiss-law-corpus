@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "739.500"
 title: "Verordnung betreffend die Ausleihe von Bauakten"
 lang: "de"
-version: "2004-11-28"
-source: "https://www.lexfind.ch/tolv/19182/de"
+version: "2006-05-21"
+source: "https://www.lexfind.ch/tolv/19183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4452"
 format: "pdf"
 ---
@@ -18,14 +18,10 @@ Vom 20. Oktober 1981
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Gesetz
 über die Verwaltungsgebühren vom 9. März 19721) und auf § 9 Abs. 3
 des Gesetzes über das Archivwesen vom 11. September 19962), beschliesst:3)
-§ 1. Die beim Bauinspektorat und beim Staatsarchiv aufbewahrten
-Baupläne und statischen Berechnungen können von den Eigentümern
-der Bauten und ihren Bevollmächtigten, Fassadenpläne auch von bauwilligen Nachbarn und ihren Architekten ausgeliehen oder eingesehen
-werden.
-2
-Die Ausleihe von Originalakten kann ohne Angabe von Gründen
-verweigert werden. In diesem Fall werden Kopien abgegeben.
-§ 2.4) Die Ausleihegebühr beträgt Fr. 20.– pro Aktenstück. Ausserdem ist für je fünf Aktenstücke ein Pfandgeld von Fr. 200.– zu hinterlegen. Bei umfangreichen Dossiers können pauschale Gebühren und
+§ 1.4) Die beim Staatsarchiv aufbewahrten Baupläne und statischen
+Berechnungen können von den Eigentümern der Bauten und ihren Bevollmächtigten, Fassadenpläne auch von bauwilligen Nachbarn und
+ihren Architekten ausgeliehen oder eingesehen werden.
+§ 2.5) Die Ausleihegebühr beträgt Fr. 20.– pro Aktenstück. Ausserdem ist für je fünf Aktenstücke ein Pfandgeld von Fr. 200.– zu hinterlegen. Bei umfangreichen Dossiers können pauschale Gebühren und
 Pfandgelder festgesetzt werden.
 2
 Für die Einsichtnahme in Bauakten an Ort und Stelle wird eine Pauschalgebühr von Fr. 20.– erhoben.
@@ -36,7 +32,7 @@ Pauschale von Fr. 30.– je Auftrag in Rechnung gestellt.
 § 3. Die Ausleihefrist beträgt in der Regel sechs Monate. Bei Bedarf
 sind die Akten vorher innerhalb von fünf Tagen zurückzugeben, auf
 Verlangen Privater jedoch frühestens einen Monat nach der Ausleihe.
-Säumige Entleiher werden gegen eine Gebühr von Fr. 20.– gemahnt.5)
+Säumige Entleiher werden gegen eine Gebühr von Fr. 20.– gemahnt.6)
 2
 Die Ausleihefrist kann auf Antrag verlängert werden. In diesem Fall
 sind die Gebühren erneut zu entrichten.
@@ -53,11 +49,14 @@ SG 153.600.
 Ingress, § 2 sowie § 3 Abs. 1 in der Fassung des RRB vom 23. 11. 2004 (wirksam
 seit 28. 11. 2004).
 4)
-§ 2: Siehe Fussnote 3.
+§ 1 in der Fassung von Abschn. II des RRB vom 16. 5. 2006 (wirksam seit 21. 5.
+2006).
 5)
+§ 2: Siehe Fussnote 3.
+6)
 § 3 Abs. 1: Siehe Fussnote 3.
 2)
 3)
 
 1
-1. 1. 2005 69
+1. 10. 2006 74
