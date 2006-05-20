@@ -4,8 +4,8 @@ sr: "0.672.933.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/799"
 title: "Convention du 11 juin 2002 entre le Conseil fédéral suisse et le Gouvernement de la République d'Estonie en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.)"
 lang: "fr"
-version: "2004-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/799/20040712/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-799-20040712-fr-pdf-a.pdf"
+version: "2006-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/799/20060521/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-799-20060521-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Conclue le 11 juin 2002
 Approuvée par l’Assemblée fédérale le 9 décembre 20022
 Entrée en vigueur par échange de notes le 12 juillet 2004
 
-(Etat le 21 décembre 2004)
+(Etat le 11 juillet 2006)
 
 Le Conseil fédéral suisse
 et
@@ -59,7 +59,7 @@ les impôts fédéraux, cantonaux et communaux
 
 RO 2004 5179; FF 2002 6552
 1
-Le texte original allemand est publié, sous le même chiffre, dans l'édition allemande du
+Le texte original allemand est publié, sous le même chiffre, dans l’édition allemande du
 présent recueil.
 2
 RO 2004 5177
@@ -94,9 +94,7 @@ l. Au sens de la présente Convention, à moins que le contexte n’exige une in
 
 a)
 
-le terme «Estonie» désigne la République d’Estonie et, utilisé au sens
-géographique, le territoire d’Estonie ainsi que les zones adjacentes aux eaux
-territoriales estoniennes sur lesquelles l’Estonie peut exercer sa souveraineté
+le terme «Estonie» désigne la République d’Estonie et, utilisé au sens géographique, le territoire d’Estonie ainsi que les zones adjacentes aux eaux territoriales estoniennes sur lesquelles l’Estonie peut exercer sa souveraineté
 selon son droit interne et en conformité avec le droit international sur le sol
 et le sous-sol marins ainsi que leurs ressources naturelles;
 
@@ -127,8 +125,7 @@ l’autre Etat contractant;
 
 g)
 
-l’expression «trafic international» désigne tout transport effectué par un
-navire ou un aéronef exploité par une entreprise d’un Etat contractant, sauf
+l’expression «trafic international» désigne tout transport effectué par un navire ou un aéronef exploité par une entreprise d’un Etat contractant, sauf
 lorsque le navire ou l’aéronef n’est exploité qu’entre des points situés dans
 l’autre Etat contractant;
 
@@ -263,8 +260,7 @@ d’exercer des activités analogues qui ont un caractère préparatoire ou auxi
 
 f)
 
-une installation fixe d’affaires est utilisée aux seules fins de l’exercice
-cumulé d’activités mentionnées aux al. a) à e), à condition que l’activité
+une installation fixe d’affaires est utilisée aux seules fins de l’exercice cumulé d’activités mentionnées aux al. a) à e), à condition que l’activité
 d’ensemble de l’installation fixe d’affaires résultant de ce cumul garde un
 caractère préparatoire ou auxiliaire.
 
@@ -302,12 +298,14 @@ Revenus immobiliers
 1. Les revenus qu’un résident d’un Etat contractant tire de biens immobiliers
 (y compris les revenus des exploitations agricoles ou forestières) situés dans l’autre
 Etat contractant, sont imposables dans cet autre Etat.
-2. L’expression «biens immobiliers» a le sens que lui attribue le droit de l’Etat contractant où les biens considérés sont situés. L’expression comprend en tous cas les
-accessoires, le cheptel mort ou vif des exploitations agricoles et forestières, les droits
-auxquels s’appliquent les dispositions du droit privé concernant la propriété
+2. L’expression «biens immobiliers» a le sens que lui attribue le droit de l’Etat
+contractant où les biens considérés sont situés. L’expression comprend en tous cas
+les accessoires, le cheptel mort ou vif des exploitations agricoles et forestières, les
+droits auxquels s’appliquent les dispositions du droit privé concernant la propriété
 foncière, les droits formateurs ou les droits analogues régissant l’achat des biens
 immobiliers, l’usufruit des biens immobiliers et les droits à des paiements variables
-ou fixes pour l’exploitation ou la concession de l’exploitation de gisements minéraux, sources et autres ressources naturelles. Les navires et aéronefs ne sont pas considérés comme des biens immobiliers.
+ou fixes pour l’exploitation ou la concession de l’exploitation de gisements minéraux, sources et autres ressources naturelles. Les navires et aéronefs ne sont pas
+considérés comme des biens immobiliers.
 3. Les dispositions du par. 1 s’appliquent aux revenus provenant de l’exploitation
 directe, de la location ou de l’affermage, ainsi que de toute autre forme d’exploitation des biens immobiliers.
 4. Les dispositions des par. 1 et 3 s’appliquent également aux revenus provenant des
@@ -327,10 +325,7 @@ l’autre Etat mais uniquement dans la mesure où ils sont imputables à cet ét
 
 Double imposition
 
-2. Sous réserve des dispositions du par. 3, lorsqu’une entreprise d’un Etat
-contractant exerce son activité dans l’autre Etat contractant par l’intermédiaire d’un
-établissement stable qui y est situé, il est imputé, dans chaque Etat contractant, à cet
-établissement stable les bénéfices qu’il aurait pu réaliser s’il avait constitué une entreprise distincte exerçant des activités identiques ou analogues dans des conditions
+2. Sous réserve des dispositions du par. 3, lorsqu’une entreprise d’un Etat contractant exerce son activité dans l’autre Etat contractant par l’intermédiaire d’un établissement stable qui y est situé, il est imputé, dans chaque Etat contractant, à cet établissement stable les bénéfices qu’il aurait pu réaliser s’il avait constitué une entreprise distincte exerçant des activités identiques ou analogues dans des conditions
 identiques ou analogues et traitant en toute indépendance avec l’entreprise dont il
 constitue un établissement stable.
 3. Pour déterminer les bénéfices d’un établissement stable, sont admises en déduction les dépenses exposées aux fins poursuivies par cet établissement stable, y compris les dépenses de direction et les frais généraux d’administration ainsi exposés,
@@ -374,18 +369,15 @@ la direction, au contrôle ou au capital d’une entreprise de l’autre Etat co
 b)
 
 les mêmes personnes participent directement ou indirectement à la direction,
-au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une
-entreprise de l’autre Etat contractant,
+au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une entreprise de l’autre Etat contractant,
 
 Impôts sur le revenu et la fortune - Conv. avec l'Estonie
 
 0.672.933.41
 
-et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations
-commerciales ou financières, liées par des conditions convenues ou imposées, qui
-diffèrent de celles qui seraient convenues entre des entreprises indépendantes, les
-bénéfices qui, sans ces conditions, auraient été réalisés par l’une des entreprises mais
-n’ont pu l’être en fait à cause de ces conditions, peuvent être inclus dans les bénéfices de cette entreprise et imposés en conséquence.
+et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions convenues ou imposées, qui diffèrent de celles qui seraient convenues entre des entreprises indépendantes, les bénéfices qui, sans ces conditions, auraient été réalisés par l’une des entreprises mais n’ont
+pu l’être en fait à cause de ces conditions, peuvent être inclus dans les bénéfices de
+cette entreprise et imposés en conséquence.
 2. Lorsque des bénéfices sur lesquels une entreprise d’un Etat contractant a été imposée dans cet Etat sont également inclus dans les bénéfices d’une entreprise de
 l’autre Etat contractant et imposés en conséquence, et que les bénéfices ainsi inclus
 sont des bénéfices qui auraient été réalisés par cette entreprise de l’autre Etat si les
@@ -447,8 +439,7 @@ est un résident de l’autre Etat contractant, l’impôt ainsi établi ne peut
 a)
 
 les intérêts provenant d’un Etat contractant et payés pour un emprunt, des
-obligations ou d’autres engagements similaires de cet Etat, d’une de ses
-subdivisions politiques ou collectivités locales à un bénéficiaire résident de
+obligations ou d’autres engagements similaires de cet Etat, d’une de ses subdivisions politiques ou collectivités locales à un bénéficiaire résident de
 l’autre Etat contractant ne sont imposables que dans cet autre Etat;
 
 b)
@@ -469,24 +460,32 @@ d)
 les intérêts provenant d’un Etat contractant ne sont imposables que dans
 l’autre Etat contractant, si
 (i) le bénéficiaire est un résident de l’autre Etat, et
-(ii) ce bénéficiaire est une entreprise de l’autre Etat et est le bénéficiaire
-effectif des intérêts, et
+(ii) ce bénéficiaire est une entreprise de l’autre Etat et est le bénéficiaire effectif des intérêts, et
 (iii) les intérêts sont payés pour une dette qui est en relation avec la vente à
 crédit de marchandises ou d’équipements industriels, commerciaux ou
 scientifiques par cette entreprise à une entreprise du premier Etat mentionné, à moins que la vente ne soit conclue ou la dette contractée entre
-des personnes associées.
+des personnes associées;
 
-4. Le terme «intérêts» employé dans le présent article désigne les revenus des créances de toute nature, assorties ou non de garanties hypothécaires ou d’une clause de
-participation aux bénéfices du débiteur, et notamment les revenus des fonds publics
-et des obligations d’emprunts, y compris les primes et lots attachés à ces titres. Les
-pénalisations pour paiement tardif ne sont pas considérées comme des intérêts au
-sens du présent article.
+e)3 Les intérêts, provenant d’un Etat contractant et payés pour un prêt de toute
+nature accordé à une entreprise de cet Etat par une banque de l’autre Etat
+contractant, ne sont imposables que dans cet autre Etat.
+3
+
 8
+
+Introduite par l'échange de notes des 12/31 mai 2006, en vigueur depuis le 21 mai 2006,
+avec effet le 1er janv. 2005 (RO 2006 2793).
 
 Impôts sur le revenu et la fortune - Conv. avec l'Estonie
 
 0.672.933.41
 
+4. Le terme «intérêts» employé dans le présent article désigne les revenus des
+créances de toute nature, assorties ou non de garanties hypothécaires ou d’une clause
+de participation aux bénéfices du débiteur, et notamment les revenus des fonds
+publics et des obligations d’emprunts, y compris les primes et lots attachés à ces
+titres. Les pénalisations pour paiement tardif ne sont pas considérées comme des
+intérêts au sens du présent article.
 5. Les dispositions des par. 1, 2 et 3 ne s’appliquent pas lorsque le bénéficiaire effectif des intérêts, résident d’un Etat contractant, exerce dans l’autre Etat contractant
 d’où proviennent les intérêts, soit une activité industrielle ou commerciale par
 l’intermédiaire d’un établissement stable qui y est situé, soit une profession indépendante au moyen d’une base fixe qui y est située, et que la créance génératrice des
@@ -522,15 +521,14 @@ b)
 de toute nature payées pour l’usage ou la concession de l’usage d’un droit d’auteur
 sur une œuvre littéraire, artistique ou scientifique, y compris les films cinématographiques et les films ou enregistrements sur bande magnétique pour la radio et la télévision, d’un brevet, d’une marque de fabrique ou de commerce, d’un dessin ou
 d’un modèle, d’un plan, d’une formule ou d’un procédé secrets ou pour l’usage ou la
-concession de l’usage d’équipements industriels, commerciaux ou scientifiques et
-pour des informations ayant trait à une expérience acquise dans le domaine industriel, commercial ou scientifique.
-
 9
 
 0.672.933.41
 
 Double imposition
 
+concession de l’usage d’équipements industriels, commerciaux ou scientifiques et
+pour des informations ayant trait à une expérience acquise dans le domaine industriel, commercial ou scientifique.
 4. Les dispositions des par. 1 et 2 ne s’appliquent pas lorsque le bénéficiaire effectif
 des redevances, résident d’un Etat contractant, exerce dans l’autre Etat contractant
 d’où proviennent les redevances, soit une activité industrielle ou commerciale par
@@ -563,22 +561,22 @@ imposables que dans cet Etat.
 4. Les gains d’un résident d’un Etat contractant provenant de l’aliénation d’actions
 ou de droits similaires à une société dont l’actif est constitué entièrement ou principalement de biens immobiliers au sens de l’art. 6 qui sont situés dans l’autre Etat
 contractant sont imposables dans cet autre Etat contractant.
-5. Les gains provenant de l’aliénation de tous biens autres que ceux visés aux par. 1
-à 4 ne sont imposables que dans l’Etat contractant dont le cédant est un résident.
-
 10
 
 Impôts sur le revenu et la fortune - Conv. avec l'Estonie
 
-Art. 14
-
 0.672.933.41
+
+5. Les gains provenant de l’aliénation de tous biens autres que ceux visés aux par. 1
+à 4 ne sont imposables que dans l’Etat contractant dont le cédant est un résident.
+Art. 14
 
 Professions indépendantes
 
 1. Les revenus qu’un résident d’un Etat contractant tire d’une profession libérale ou
 d’autres activités de caractère indépendant ne sont imposables que dans cet Etat.
-Dans les cas où l’une des conditions suivantes est remplie, ces revenus peuvent également être imposés dans l’autre Etat:
+Dans les cas où l’une des conditions suivantes est remplie, ces revenus peuvent
+également être imposés dans l’autre Etat:
 a)
 
 ce résident dispose de façon habituelle dans l’autre Etat contractant d’une
@@ -611,8 +609,7 @@ le bénéficiaire séjourne dans l’autre Etat pendant une période ou des pér
 
 b)
 
-les rémunérations sont payées par un employeur ou pour le compte d’un
-employeur qui n’est pas un résident de l’autre Etat, et
+les rémunérations sont payées par un employeur ou pour le compte d’un employeur qui n’est pas un résident de l’autre Etat, et
 
 c)
 
@@ -645,10 +642,8 @@ contractant tire de ses activités personnelles exercées dans l’autre Etat co
 tant qu’artiste du spectacle, tel qu’un artiste de théâtre, de cinéma, de la radio ou de
 la télévision, ou qu’un musicien, ou en tant que sportif, sont imposables dans cet autre Etat.
 2. Lorsque les revenus d’activités qu’un artiste du spectacle ou un sportif exerce
-personnellement et en cette qualité sont attribués non pas à l’artiste ou au sportif
-luimême mais à une autre personne, ces revenus sont imposables, nonobstant les
-dispositions des art. 7, 14 et 15, dans l’Etat contractant où les activités de l’artiste ou
-du sportif sont exercées.
+personnellement et en cette qualité sont attribués non pas à l’artiste ou au sportif luimême mais à une autre personne, ces revenus sont imposables, nonobstant les dispositions des art. 7, 14 et 15, dans l’Etat contractant où les activités de l’artiste ou du
+sportif sont exercées.
 3. Les dispositions des par. 1 et 2 ne s’appliquent pas aux revenus des activités d’un
 artiste du spectacle ou d’un sportif lorsque ces revenus proviennent directement ou
 indirectement dans une large mesure de fonds publics de l’un ou des deux Etats
@@ -675,8 +670,7 @@ Toutefois, ces salaires, traitements et autres rémunérations similaires ne son
 imposables que dans l’autre Etat contractant si les services sont rendus dans
 cet Etat et si la personne physique est un résident de cet Etat qui:
 (i) possède la nationalité de cet Etat, ou
-(ii) n’est pas devenu un résident de cet Etat à seule fin de rendre les
-services.
+(ii) n’est pas devenu un résident de cet Etat à seule fin de rendre les services.
 
 12
 
@@ -686,9 +680,11 @@ Impôts sur le revenu et la fortune - Conv. avec l'Estonie
 
 2. a)
 
-Les pensions payées par un Etat contractant ou l’une de ses subdivisions politiques ou collectivités locales, soit directement soit par prélèvement sur des
-fonds qu’ils ont constitués, à une personne physique au titre de services rendus à cet Etat ou à cette subdivision ou collectivité, ne sont imposables que
-dans cet Etat.
+Les pensions payées par un Etat contractant ou l’une de ses subdivisions
+politiques ou collectivités locales, soit directement soit par prélèvement sur
+des fonds qu’ils ont constitués, à une personne physique au titre de services
+rendus à cet Etat ou à cette subdivision ou collectivité, ne sont imposables
+que dans cet Etat.
 
 b)
 
@@ -727,10 +723,9 @@ Fortune
 
 1. La fortune constituée par des biens immobiliers visés à l’art. 6, que possède un
 résident d’un Etat contractant et qui sont situés dans l’autre Etat contractant, est imposable dans cet autre Etat.
-2. La fortune constituée par des biens mobiliers qui font partie de l’actif d’un
-établissement stable qu’une entreprise d’un Etat contractant a dans l’autre Etat
-contractant, ou par des biens mobiliers qui appartiennent à une base fixe dont un résident d’un Etat contractant dispose dans l’autre Etat contractant pour l’exercice
-d’une profession indépendante, est imposable dans cet autre Etat.
+2. La fortune constituée par des biens mobiliers qui font partie de l’actif d’un établissement stable qu’une entreprise d’un Etat contractant a dans l’autre Etat contractant, ou par des biens mobiliers qui appartiennent à une base fixe dont un résident
+d’un Etat contractant dispose dans l’autre Etat contractant pour l’exercice d’une
+profession indépendante, est imposable dans cet autre Etat.
 13
 
 0.672.933.41
@@ -744,8 +739,7 @@ Art. 23
 
 Elimination des doubles impositions
 
-1. En ce qui concerne l’Estonie, la double imposition est évitée de la manière
-suivante:
+1. En ce qui concerne l’Estonie, la double imposition est évitée de la manière suivante:
 a)
 
 Lorsqu’un résident d’Estonie reçoit des revenus ou possède de la fortune
@@ -767,8 +761,7 @@ résidente de Suisse et qu’elle dispose d’au moins 10 pour cent des parts av
 droit de vote de cette société, l’impôt payé en Suisse inclut, pour l’application de la let. a), non seulement l’impôt payé sur les dividendes mais aussi
 la part correspondante des impôts sur les bénéfices de la société d’où proviennent les dividendes.
 
-2. En ce qui concerne la Suisse, la double imposition est évitée de la manière
-suivante:
+2. En ce qui concerne la Suisse, la double imposition est évitée de la manière suivante:
 
 14
 
@@ -807,10 +800,8 @@ c)
 
 Art. 24
 
-Une société qui est un résident de Suisse et reçoit des dividendes d’une
-société qui est un résident d’Estonie bénéficie, pour l’application de l’impôt
-suisse frappant ces dividendes, des mêmes avantages que ceux dont elle
-bénéficierait si la société qui paie les dividendes était un résident de Suisse.
+Une société qui est un résident de Suisse et reçoit des dividendes d’une société qui est un résident d’Estonie bénéficie, pour l’application de l’impôt
+suisse frappant ces dividendes, des mêmes avantages que ceux dont elle bénéficierait si la société qui paie les dividendes était un résident de Suisse.
 Non-discrimination
 
 1. Les nationaux d’un Etat contractant ne sont soumis dans l’autre Etat contractant à
@@ -908,9 +899,7 @@ pour la fortune située en dehors de cet Etat, et
 
 b)
 
-qu’elle soit soumise dans l’Etat accréditant aux mêmes obligations, en
-matière d’impôts sur l’ensemble de son revenu ou de sa fortune, que les
-résidents de cet Etat.
+qu’elle soit soumise dans l’Etat accréditant aux mêmes obligations, en matière d’impôts sur l’ensemble de son revenu ou de sa fortune, que les résidents de cet Etat.
 
 3. La présente Convention ne s’applique pas aux organisations internationales, à
 leurs organes ou à leurs fonctionnaires, ni aux personnes qui sont membres d’une

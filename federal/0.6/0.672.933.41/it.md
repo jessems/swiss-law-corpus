@@ -4,8 +4,8 @@ sr: "0.672.933.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/799"
 title: "Convenzione dell' 11 giugno 2002 tra il Consiglio federale svizzero e il Governo della Repubblica di Estonia per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio (con prot.)"
 lang: "it"
-version: "2004-07-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/799/20040712/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-799-20040712-it-pdf-a.pdf"
+version: "2006-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/799/20060521/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-799-20060521-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclusa l’11 giugno 2002
 Approvata dall’Assemblea federale il 9 dicembre 20022
 Entrata in vigore mediante scambio di note il 12 luglio 2004
 
-(Stato 21 dicembre 2004)
+(Stato 11 luglio 2006)
 
 Il Consiglio federale svizzero
 e
@@ -59,7 +59,7 @@ le imposte federali, cantonali e comunali
 
 RU 2004 5179; FF 2002 6278
 1
-Il testo originale tedesco è pubblicato sotto lo stesso numero nell'ediz. ted. della presente
+Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
 Raccolta.
 2
 RU 2004 5177
@@ -445,6 +445,9 @@ beneficiario effettivo degli interessi è un residente dell’altro Stato contra
 l’imposta così applicata non può eccedere il 10 per cento dell’ammontare lordo degli
 interessi.
 3. Nonostante le disposizioni del paragrafo 2 vale quanto segue:
+
+8
+
 a)
 
 gli interessi provenienti da uno Stato contraente a titolo di mutuo, riconoscimento di debito o impegno analogo di questo Stato o di una sua suddivisione politica o di un suo ente locale pagati a un beneficiario effettivo residente dell’altro Stato contraente sono imponibili solo in detto altro Stato;
@@ -470,16 +473,17 @@ nell’altro Stato contraente se
 (iii) gli interessi sono pagati per un debito in relazione alla vendita a credito
 da parte di tale impresa di merci o di un equipaggiamento industriale,
 commerciale o scientifico a un’impresa del primo Stato, a meno che le
-vendite o i debiti vengano effettuati rispettivamente contratti tra persone collegate.
-
-4. Ai fini del presente articolo il termine «interessi» designa i redditi provenienti da
-crediti di ogni natura, corredati o no di diritti di pegno o di una clausola di partecipa8
+vendite o i debiti vengano effettuati rispettivamente contratti tra persone collegate;
 
 Imposte sul reddito e sul patrimonio- Conv. con l'Estonia
 
 0.672.933.41
 
-zione agli utili del debitore, e segnatamente i redditi provenienti da prestiti pubblici
+e)3 gli interessi provenienti da uno Stato contraente e pagati per un mutuo di
+qualsiasi genere concesso a un’impresa di detto Stato da una banca dell’altro
+Stato contraente, sono imponibili solo in detto altro Stato.
+4. Ai fini del presente articolo il termine «interessi» designa i redditi provenienti da
+crediti di ogni natura, corredati o no di diritti di pegno o di una clausola di partecipazione agli utili del debitore, e segnatamente i redditi provenienti da prestiti pubblici
 e obbligazioni di prestiti, compresi i premi e altri frutti relativi a detti titoli. Le penali
 per pagamento tardivo non sono considerate interessi ai sensi del presente articolo.
 5. Le disposizioni dei paragrafi 1, 2 e 3 non si applicano nel caso in cui il beneficiario degli interessi, residente di uno Stato contraente, eserciti nell’altro Stato contraente dal quale provengono gli interessi, sia un’attività industriale o commerciale per
@@ -509,6 +513,9 @@ Stato contraente sono imponibili in questo altro Stato.
 2. Tuttavia, tali canoni possono essere tassati anche nello Stato contraente dal quale
 essi provengono e in conformità alla legislazione di detto Stato, ma, se il beneficiario effettivo dei canoni è un residente dell’altro Stato contraente, l’imposta così
 applicata non può eccedere:
+
+3
+
 a)
 
 il 5 per cento dell’ammontare lordo dei canoni pagati per l’uso di equipaggiamenti industriali, commerciali o scientifici;
@@ -516,6 +523,15 @@ il 5 per cento dell’ammontare lordo dei canoni pagati per l’uso di equipaggi
 b)
 
 il 10 per cento dell’ammontare lordo dei canoni, in tutti gli altri casi.
+
+Introdotta dallo scambio di note dei 21/31 mag. 2006, entrata in vigore il 21 mag. 2006
+con effetto al 1° gen. 2005 (RU 2006 2793).
+
+9
+
+0.672.933.41
+
+Doppie imposizioni
 
 3. Ai fini del presente articolo il termine «canoni» designa i compensi di qualsiasi
 natura corrisposti per l’uso o la concessione in uso di un diritto d’autore su opere
@@ -525,12 +541,6 @@ di brevetti, marchi di fabbrica o di commercio, disegni o modelli, progetti, for
 procedimenti segreti oppure per l’uso o la concessione in uso di equipaggiamenti
 industriali, commerciali o scientifici oppure per informazioni concernenti esperienze
 di carattere industriale, commerciale o scientifico.
-9
-
-0.672.933.41
-
-Doppie imposizioni
-
 4. Le disposizioni dei paragrafi 1 e 2 non si applicano nel caso in cui il beneficiario
 effettivo dei canoni, residente di uno Stato contraente, eserciti, nell’altro Stato
 contraente dal quale provengono i canoni, un’attività commerciale o industriale per
@@ -568,19 +578,19 @@ imponibili in detto altro Stato.
 3. Gli utili di un’impresa residente di uno Stato contraente derivanti dall’alienazione
 di navi o aeromobili impiegati nel traffico internazionale da detta impresa e di beni
 mobili adibiti al loro esercizio sono imponibili soltanto in questo Stato.
+10
+
+Imposte sul reddito e sul patrimonio- Conv. con l'Estonia
+
+0.672.933.41
+
 4. Gli utili che un residente di uno Stato contraente ritrae dall’alienazione di azioni
 o di diritti analoghi in una società, i cui beni sono costituiti esclusivamente o principalmente da beni immobili ai sensi dell’articolo 6 situati nell’altro Stato contraente,
 sono imponibili in questo altro Stato
 5. Gli utili derivanti dall’alienazione di ogni altro bene diverso da quelli indicati nei
 paragrafi 1–4 sono imponibili soltanto nello Stato contraente di cui l’alienante è
 residente.
-10
-
-Imposte sul reddito e sul patrimonio- Conv. con l'Estonia
-
 Art. 14
-
-0.672.933.41
 
 Professioni indipendenti
 
@@ -629,17 +639,16 @@ c)
 
 l’onere delle rimunerazioni non è sostenuto da una stabile organizzazione o
 da una base fissa che il datore di lavoro ha nell’altro Stato.
+11
+
+0.672.933.41
+
+Doppie imposizioni
 
 3. Nonostante le precedenti disposizioni del presente articolo, le rimunerazioni
 percepite in corrispettivo di un lavoro subordinato svolto a bordo di navi o aeromobili impiegati nel traffico internazionale da un’impresa di uno Stato contraente sono
 imponibili in questo Stato contraente.
-
-11
-
-0.672.933.41
 Art. 16
-
-Doppie imposizioni
 
 Compensi e gettoni di presenza
 
@@ -690,6 +699,12 @@ persona fisica sia un residente di detto Stato contraente e
 (ii) non sia divenuta residente di detto Stato al solo scopo di rendervi i
 servizi.
 
+12
+
+Imposte sul reddito e sul patrimonio- Conv. con l'Estonia
+
+0.672.933.41
+
 2. a)
 
 Le pensioni corrisposte da uno Stato contraente, da una sua suddivisione
@@ -698,13 +713,7 @@ fondi da esso costituiti, a una persona fisica in corrispettivo di servizi resi 
 tale Stato, suddivisione politica o ente locale, sono imponibili soltanto in
 questo Stato contraente.
 
-12
-
-Imposte sul reddito e sul patrimonio- Conv. con l'Estonia
-
 b)
-
-0.672.933.41
 
 Tuttavia, tali pensioni sono imponibili soltanto nell’altro Stato contraente
 qualora la persona fisica sia un residente di questo Stato e ne abbia la cittadinanza.
@@ -744,16 +753,17 @@ organizzazione che un’impresa di uno Stato contraente possiede nell’altro St
 contraente o da beni mobili appartenenti a una base fissa di cui un residente di uno
 Stato contraente dispone nell’altro Stato contraente per l’esercizio di una professione
 indipendente è imponibile in detto altro Stato.
+13
+
+0.672.933.41
+
+Doppie imposizioni
+
 3. Il patrimonio costituito da navi e da aeromobili impiegati nel traffico internazionale da un’impresa di uno Stato contraente, nonché da beni mobili adibiti al loro
 esercizio, è imponibile soltanto in detto Stato contraente.
 4. Ogni altro elemento del patrimonio di un residente di uno Stato contraente è
 imponibile soltanto in detto Stato.
-13
-
-0.672.933.41
 Art. 23
-
-Doppie imposizioni
 
 Eliminazione della doppia imposizione
 
@@ -800,17 +810,17 @@ la Svizzera accorda, su domanda del residente, uno sgravio, che può avere le
 seguenti forme:
 (i) computo dell’imposta pagata in Estonia, giusta le disposizioni degli
 articoli 10, 11 e 12, sull’imposta svizzera sul reddito di suddetto residente; l’ammontare computato non può tuttavia eccedere la frazione
+
+Imposte sul reddito e sul patrimonio- Conv. con l'Estonia
+
+0.672.933.41
+
 dell’imposta svizzera, calcolata prima del computo, corrispondente al
 reddito imponibile in Estonia; o
 (ii) riduzione forfettaria dell’imposta svizzera; o
 (iii) esenzione parziale dall’imposta svizzera dei dividendi, degli interessi o
 dei canoni di cui si tratta, pari almeno all’imposta prelevata in Estonia
 sull’ammontare lordo dei dividendi, degli interessi o dei canoni.
-
-Imposte sul reddito e sul patrimonio- Conv. con l'Estonia
-
-0.672.933.41
-
 La Svizzera determina il tipo di sgravio applicabile e disciplina la procedura
 conformemente alle prescrizioni svizzere sull’applicazione delle convenzioni internazionali stipulate dalla Confederazione Svizzera per evitare le
 doppie imposizioni.
@@ -846,6 +856,13 @@ quelli contratti nei confronti di un residente del primo Stato contraente.
 contraente, non sono assoggettate nel primo Stato ad alcuna imposizione o ad alcun
 obbligo ad essa relativo, diversi o più onerosi di quelli cui sono o potranno essere
 assoggettate altre imprese analoghe del primo Stato.
+
+15
+
+0.672.933.41
+
+Doppie imposizioni
+
 5. Le disposizioni del presente articolo si applicano, nonostante le disposizioni
 dell’articolo 2, alle imposte di ogni natura e denominazione.
 Art. 25
@@ -855,12 +872,6 @@ Procedura amichevole
 1. Quando ritiene che le misure adottate da uno o da entrambi gli Stati contraenti
 comportano o comporteranno per lei un’imposizione non conforme alla presente
 Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla
-15
-
-0.672.933.41
-
-Doppie imposizioni
-
 legislazione nazionale di tali Stati contraenti, sottoporre il suo caso all’autorità
 competente dello Stato contraente di cui è residente o, se il suo caso ricade
 nell’ambito di applicazione del paragrafo 1 dell’articolo 24, a quella dello Stato
@@ -894,7 +905,14 @@ scambiate informazioni suscettibili di rivelare segreti commerciali o d’affari
 dell’altro Stato contraente, ovvero contrarie alla sua sovranità, alla sua sicurezza o
 all’ordine pubblico oppure di fornire informazioni che non possano essere ottenute
 in base alla sua legislazione o a quella dello Stato contraente che le chiede.
+
+16
+
+Imposte sul reddito e sul patrimonio- Conv. con l'Estonia
+
 Art. 27
+
+0.672.933.41
 
 Membri di missioni diplomatiche e di rappresentanze consolari
 
@@ -904,13 +922,6 @@ virtù delle regole generali del diritto internazionale o di accordi particolari
 2. Nonostante le disposizioni dell’articolo 4, ogni persona fisica che è membro di
 una missione diplomatica, di una rappresentanza consolare o di una delegazione
 permanente di uno Stato contraente situata nell’altro Stato contraente o in uno Stato
-
-16
-
-Imposte sul reddito e sul patrimonio- Conv. con l'Estonia
-
-0.672.933.41
-
 terzo, è considerata residente dello Stato accreditante ai fini della presente Convenzione, a condizione che:
 a)
 
@@ -959,18 +970,16 @@ a)
 con riferimento alle imposte trattenute alla fonte, ai redditi conseguiti il, o
 dopo il, 1° gennaio dell’anno civile successivo a quello nel corso del quale è
 stata notificata la denuncia;
+17
 
+0.672.933.41
 b)
+
+Doppie imposizioni
 
 con riferimento alle rimanenti imposte sul reddito e sul patrimonio, agli anni
 fiscali che iniziano il, o dopo il, 1° gennaio dell’anno civile successivo a
 quello nel corso del quale è stata notificata la denuncia.
-
-17
-
-0.672.933.41
-
-Doppie imposizioni
 
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo, hanno firmato la
 presente Convenzione.
@@ -994,7 +1003,6 @@ Imposte sul reddito e sul patrimonio- Conv. con l'Estonia
 0.672.933.41
 
 Protocollo
-
 Il Consiglio federale svizzero
 e
 il Governo della Repubblica di Estonia,
@@ -1030,14 +1038,14 @@ inferiore rispetto a quella prevista dal paragrafo 2 per gli interessi pagati su
 un mutuo di qualsiasi natura garantito da una banca o su un debito in relazione alla vendita a credito di merci o di un equipaggiamento commerciale
 industriale o scientifico da parte di un’impresa ad un’altra impresa ad essa
 associata, resta inteso che tale esenzione d’imposta o tale imposizione a
+un’aliquota inferiore si applicherà automaticamente alla presente Convenzione – come se ciò fosse stato stabilito nei paragrafi 2 o 3 – a partire dal
+giorno in cui le disposizioni di una tale Convenzione o di una tale modifica
 19
 
 0.672.933.41
 
 Doppie imposizioni
 
-un’aliquota inferiore si applicherà automaticamente alla presente Convenzione – come se ciò fosse stato stabilito nei paragrafi 2 o 3 – a partire dal
-giorno in cui le disposizioni di una tale Convenzione o di una tale modifica
 di Convenzione o della presente Convenzione saranno applicabili, a seconda
 dell’evento che subentra da ultimo.
 b)
