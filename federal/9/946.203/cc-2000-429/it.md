@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2006-02-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20060214/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20060214-it-pdf-a.pdf"
+version: "2006-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20060523/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20060523-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 14 febbraio 2006)
+del 2 ottobre 2000 (Stato 23 maggio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -283,8 +283,9 @@ politico o giuridico.
 
 6
 
-Nuovo testo giusta il n. I dell’O del DFE del 16 gen. 2006 (RU 2006 119). Vedi anche la
-mod. in RU 2006 375. Un testo aggiornato dell'all. 2 é pubblicato nella RU ogni sei mesi.
+Nuovo testo giusta il n. I dell’O del DFE del 16 gen. 2006 (RU 2006 119). Vedi anche le
+mod. del 3 feb. 2006 in RU 2006 375 e del 16 mag. 2006 in RU 2006 1995. Un testo
+aggiornato dell’all. 2 é pubblicato nella RU ogni sei mesi.
 Il testo completo dell’all. 2 nella sua ultima versione aggiornata e le modifiche
 successive possono essere ottenuti presso il Segretariato di Stato dell’economia (seco),
 Settore Politica dei controlli all’esportazione e sanzioni, Effingerstrasse 27, 3003 Berna.
@@ -2590,9 +2591,10 @@ Z352O
 Title: na Designation: na DOB: 20 May 1969 POB: Menzel Temine, Tunisia
 *Good quality a.k.a.: na Low quality a.k.a.: Abou Djarrah *Nationality: Afghan
 Passport no.: na National identification no.: na Address: Via Geromini 15, Cremona, Italy *Listed on: 12 Nov. 2003 *Other information: na
-
 181. *Name: 1: MOHAMMED 2: TUFAIL 3: na 4: na
 Title: na Designation: na DOB: na POB: na *Good quality a.k.a.: a) Tufail, S.M.
+b) Tuffail, Sheik Mohammed Low quality a.k.a.: na *Nationality: Pakistani Passport no.: na National identification no.: na Address: na *Listed on: 24 Dec. 2001
+*Other information: na
 56
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
@@ -2600,8 +2602,6 @@ Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
 946.203
 
-b) Tuffail, Sheik Mohammed Low quality a.k.a.: na *Nationality: Pakistani Passport no.: na National identification no.: na Address: na *Listed on: 24 Dec. 2001
-*Other information: na
 182. *Name: 1: AWEYS 2: DAHIR 3: UBEIDULLAHI 4: na
 Title: na Designation: na DOB: na POB: na *Good quality a.k.a.: na Low quality
 a.k.a.: na *Nationality: na Passport no.: na National identification no.: na
@@ -2635,13 +2635,6 @@ Title: na Designation: na DOB: 12 Sept. 1952 POB: USSR, Eastern Kazakhstan
 region, village of Vydriha *Good quality a.k.a.: na Low quality a.k.a.: AbdulMuslimovich *Nationality: Russian Federation Passport no.: Russian passport 43
 No. 1600453 National identification no.: na Address: formerly Russian Federation, Chechen Republic, Grozny, Derzhavina str., 281-59 *Listed on: 25 June 2003
 *Other information: na
-
-57
-
-946.203
-
-Commercio con l’estero
-
 188. *Name: 1: ABDUL RAHMAN 2: YASIN 3: na 4: na
 Title: na Designation: na DOB: 10 Apr. 1960 POB: Bloomington, Indiana U.S.A.
 *Good quality a.k.a.: a) Taha, Abdul Rahman S. b) Taher, Abdul Rahman S.
@@ -2649,6 +2642,12 @@ c) Yasin, Abdul Rahman Said d) Yasin, Aboud Low quality a.k.a.: na *Nationality:
 Jordan) b) MO887925 (Iraq) National identification: SSN 156-92-9858 (U.S.A.)
 Address: na *Listed on: 17 Oct. 2001 *Other information: Abdul Rahman Yasin
 is in Iraq.
+57
+
+946.203
+
+Commercio con l’estero
+
 189. *Name: 1: MUKHLIS 2: YUNOS 3: na 4: na
 Title: na Designation: na DOB: a) 7 July 1966 b) Approximately 7 July 1966
 POB: Estimated to be in Lanao del Sur, Philippines *Good quality a.k.a.:
@@ -2682,13 +2681,6 @@ D. Elenco di enti appartenenti o associati all’organizzazione
 1. *Name: ABU SAYYAF GROUP
 *A.k.a.: Al Harakat Al Islamiyya F.k.a.: na Address: na *Listed on: 6 Oct. 2001
 *Other information: na
-58
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 2. *Name: AFGHAN SUPPORT COMMITTEE (ASC)
 *A.k.a.: a) Lajnat ul Masa Eidatul Afghaniab b) Jamiat Ayat-ur-Rhas al Islamiac
 c) Jamiat Ihya ul Turath al Islamia d) Ahya ul Turas F.k.a.: na *Address: a) Headquarters – G.T. Road (probably Grand Trunk Road), near Pushtoon Garhi Pabbi,
@@ -2696,6 +2688,13 @@ Peshawar, Pakistan b) Cheprahar Hadda, Mia Omar Sabaqah School, Jalabad,
 Afghanistan *Listed on: 11 Jan. 2002 *Other information: na
 3. *Name: THE AID ORGANIZATION OF THE ULEMA, PAKISTAN
 *A.k.a.: a) Al Rashid Trust b) Al Rasheed Trust c) Al-Rasheed Trust d) Al-Rashid
+58
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 Trust F.k.a.: na *Address: a) Kitab Ghar, Darul Ifta Wal Irshad, Nazimabad No. 4,
 Karachi, Pakistan, Phone 6683301; Phone 0300-8209199; Fax 6623814 b) 302b-40,
 Good Earth Court, Opposite Pia Planitarium, Block 13a, Gulshan -I Iqbal, Karachi;
@@ -2728,13 +2727,6 @@ on: 9 Nov. 2001 *Other information: na
 9. *Name: AL-BARAKAAT BANK
 *A.k.a.: na F.k.a.: na *Address: Mogadishu, Somalia *Listed on: 9 Nov. 2001
 *Other information: na
-
-59
-
-946.203
-
-Commercio con l’estero
-
 10. *Name: AL-BARAKAAT WIRING SERVICE
 *A.k.a.: na F.k.a.: na *Address: 2940 Pillsbury Avenue, Suite 4, Minneapolis,
 Minnesota 55408 *Listed on: 9 Nov. 2001 *Other information: na
@@ -2744,6 +2736,12 @@ b) Bossaso, Somalia *Listed on: 9 Nov. 2001 *Other information: na
 12. *Name: AL-BARAKAT FINANCE GROUP
 *A.k.a.: na F.k.a.: na *Address: a) Dubai, UAE b) Mogadishu, Somalia *Listed
 on: 9 Nov. 2001 *Other information: na
+59
+
+946.203
+
+Commercio con l’estero
+
 13. *Name: AL-BARAKAT FINANCIAL HOLDING CO.
 *A.k.a.: na F.k.a.: na *Address: a) Dubai, UAE b) Mogadishu, Somalia *Listed
 on: 9 Nov. 2001 *Other information: na
@@ -2774,14 +2772,6 @@ Muhameda Hadzijahica #42, Sarajevo, BiH *Listed on: 11 May 2004 (amended on
 19. *Name: AL-HAMATI SWEETS BAKERIES
 *A.k.a.: na F.k.a.: na *Address: Al-Mukallah, Hadhramawt Governorate, Yemen
 *Listed on: 17 Oct. 2001 *Other information: na
-
-60
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 20. *Name: AL-HARAMAIN & AL MASJED AL-AQSA CHARITY
 FOUNDATION
 *A.k.a.: a) Al Haramain Al Masjed Al Aqsa b) Al Haramayn Al Masjid Al Aqsa
@@ -2795,6 +2785,13 @@ information: na
 22. *Name: AL-HARAMAIN: ALBANIA BRANCH
 *A.k.a.: na F.k.a.: na *Address: Irfan Tomini Street, #58, Tirana, Albania *Listed
 on: 6 July 2004 *Other information: na
+60
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 23. *Name: AL-HARAMAIN: BANGLADESH BRANCH
 *A.k.a.: na F.k.a.: na *Address: House 1, Road 1, S-6, Uttara, Dhaka, Bangladesh
 *Listed on: 6 July 2004 *Other information: na
@@ -2822,13 +2819,6 @@ information: na
 30. *Name: AL-HARAMAIN ISLAMIC FOUNDATION
 *A.k.a.: na F.k.a.: na *Address: Somalia *Listed on: 13 Mar. 2002 *Other
 information: na
-
-61
-
-946.203
-
-Commercio con l’estero
-
 31. *Name: AL-HARAMAIN: THE NETHERLANDS BRANCH
 *A.k.a.: Stichting Al Haramain Humanitarian Aid F.k.a.: na *Address: Jan Hanzenstraat 114, 1053SV, Amsterdam, The Netherlands *Listed on: 6 July 2004
 *Other information: na
@@ -2841,6 +2831,13 @@ b) Tanga c) Singida *Listed on: 26 Jan. 2004 *Other information: na
 34. *Name: AL-ITIHAAD AL-ISLAMIYA / AIAI
 *A.k.a.: na F.k.a.: na *Address: na *Listed on: 6 Oct. 2001 *Other information:
 na
+
+61
+
+946.203
+
+Commercio con l’estero
+
 35. *Name: AL-JIHAD/ EGYPTIAN ISLAMIC MOVEMENT
 *A.k.a.: a) Egyptian Al-Jihad b) Egyptian Islamic Jihad c) Jihad Group d) New
 Jihad F.k.a.: na *Address: na *Listed on: 6 Oct. 2001 *Other information: na
@@ -2867,14 +2864,6 @@ Jalalabad, Kabul, Kandahar, Mazar Sherif. Also operations in Kosovo, Chechnya.
 b) By The Shrine Next To The Gas Station, Jamal Street, Ta’iz, Yemen c) Al-Arudh
 Square, Khur Maksar, Aden, Yemen d) Al-Nasr Street, Doha, Qatar *Listed on:
 17 Oct. 2001 *Other information: na
-
-62
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 40. *Name: ANSAR AL-ISLAM
 *A.k.a.: a) Devotees of Islam b) Jund al-Islam c) Soldiers of Islam d) Kurdistan
 Supporters of Islam e) Supporters of Islam in Kurdistan f) Followers of Islam in
@@ -2891,6 +2880,14 @@ Armé F.k.a.: na *Address: na *Listed on: 6 Oct. 2001 *Other information: na
 43. *Name: ASBAT AL-ANSAR
 A.k.a.: na F.k.a.: na *Address: na *Listed on: 6 Oct. 2001 *Other information:
 na
+
+62
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 44. *Name: BA TAQWA FOR COMMERCE AND REAL ESTATE COMPANY
 LIMITED
 A.k.a.: Hochburg AG F.k.a.: na *Address: a) Vaduz, Liechtenstein b) formerly c/o
@@ -2914,13 +2911,6 @@ Somalia *Listed on: 9 Nov. 2001 *Other information: na
 50. Name: BARAKAAT INTERNATIONAL FOUNDATION
 *A.k.a.: na F.k.a.: na *Address: a) Box 4036, Spanga, Stockholm, Sweden
 b) Rinkebytorget 1, 04 Spanga, Sweden *Listed on: 9 Nov. 2001 *Other information: na
-
-63
-
-946.203
-
-Commercio con l’estero
-
 51. *Name: BARAKAAT INTERNATIONAL, INC.
 *A.k.a.: na F.k.a.: na *Address: 1929 South 5th Street, Suite 205, Minneapolis,
 Minnesota *Listed on: 9 Nov. 2001 *Other information: na
@@ -2935,6 +2925,13 @@ Aamin, Somalia l) Guureeye, Somalia m) Najax, Somalia n) Carafaat, Somalia
 54. *Name: BARAKAAT TELECOMMUNICATIONS CO. SOMALIA, LTD.
 *A.k.a.: na F.k.a.: na *Address: P.O. Box 3313, Dubai, UAE *Listed on: 9 Nov.
 2001 *Other information: na
+
+63
+
+946.203
+
+Commercio con l’estero
+
 55. *Name: BARAKAAT WIRE TRANSFER COMPANY
 *A.k.a.: na F.k.a.: na *Address: 4419 South Brandon Street, Seattle, Washington
 *Listed on: 9 Nov. 2001 *Other information: na
@@ -2962,13 +2959,6 @@ on: 9 Nov. 2001 *Other information: na
 on: 9 Nov. 2001 *Other information: na
 63. *Name: BARAKAT TELECOMMUNICATIONS COMPANY LIMITED
 *A.k.a.: BTELCO F.k.a.: na *Address: a) Bakara Market, Dar Salaam Building,
-64
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 Mogadishu, Somalia b) Last known address The Netherlands *Listed on: 9 Nov.
 2001 *Other information: na
 64. *Name: BARAKA TRADING COMPANY
@@ -2983,6 +2973,13 @@ Mogadishu, Somalia b) Last known address The Netherlands *Listed on: 9 Nov.
 at) 9838 S. Roberts Road, Suite 1W, Palos Hills, Illinois, 60465 U.S.A. d) (Formerly
 located at) 20-24 Branford Place, Suite 705, Newark, New Jersey, 07102 U.S.A.
 e) Bashir Safar Ugli 69, Baku, Azerbaijan f) 69 Boshir Safaroglu St., Baku, Azerbaijan g) Sarajevo, Bosnia-Herzegovina h) Zenica, Bosnia-Herzegovina i) (Last known
+64
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 address) 3 King Street, South Waterloo, Ontario, N2J 3Z6 Canada j) (Last known
 address) P.O. Box 1508 Station 1, Mississauga, Ontario, L4Y 4G2 Canada k) (Last
 known address) 2465 Cawthra Rd., #203, Mississauga, Ontario, L5A 3P2 Canada
@@ -3009,13 +3006,7 @@ Ontario, N2J 1P5 Canada *Listed on: 21 Nov. 2002 *Other information: na
 *A.k.a.: a) BIF-Bosnia b) Bosnian Ideal Future F.k.a.: na *Address: a) Salke
 Lagumdzije 12, 71000 Sarajevo, Bosnia-Herzegovina b) Hadzije Mazica Put 16F,
 72000 Zenica, Bosnia-Herzegovina c) Sehidska Street, Breza, Bosnia-Herzegovina
-d) Kanal 1, 72000 Zenica, Bosnia-Herzegovina e) Hamze Celenke 35, Ilidza, Sara65
-
-946.203
-
-Commercio con l’estero
-
-jevo, Bosnia-Herzegovina *Listed on: 21 Nov. 2002 *Other information: Doing
+d) Kanal 1, 72000 Zenica, Bosnia-Herzegovina e) Hamze Celenke 35, Ilidza, Sarajevo, Bosnia-Herzegovina *Listed on: 21 Nov. 2002 *Other information: Doing
 business as BECF Charitable Educational Center, Benevolence Educational Center
 69. *Name: DJAMAT HOUMAT DAAWA SALAFIA (DHDS)
 *A.k.a.: El-Ahouel F.k.a.: na *Address: na Listed on: 11 Nov. 2003 (amended on
@@ -3029,6 +3020,12 @@ Party of Allah F.k.a.: na *Address: na *Listed on: 11 Sept. 2002 *Other informat
 (SEMONDE) c) Fondation Secours Mondial – Belgique a.s.b.l. d) Fondation
 Secours Mondial vzw e) FSM f) Stichting Wereldhulp – Belgie, v.z.w. g) Fondation
 Secours Mondial – Kosova h) Fondation Secours Mondial «World Relief» F.k.a.:
+65
+
+946.203
+
+Commercio con l’estero
+
 na *Address: a) 9935 South 76th Avenue, Unit 1, Bridgeview, Illinois 60455,
 U.S.A. b) P.O. Box 1406, Bridgeview, Illinois 60455, U.S.A. c) 49 rue du Lazaret,
 67100 Strasebourg, France d) Vaatjesstraat, 29, 2580 Putte, Belgium e) Rue des
@@ -3057,13 +3054,6 @@ information: na
 *Other information: na
 75. *Name: HOTEL NASCO
 *A.k.a.: Nasco Business Residence Center SAS Di Nasreddin Ahmed Idris EC
-66
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 F.k.a.: na *Address: Corso Sempione 69, 20149 Milan, Italy *Listed on: 3 Sept.
 2002 (amended on 25 July 2005) *Other information: Fiscal Code: 01406430155
 V.A.T. Number: IT 01406430155
@@ -3079,6 +3069,13 @@ Battalion f) Islamic Peacekeeping International Brigade F.k.a.: na Address: na
 *A.k.a.: a) Jama’at al-Jihad b) Libyan Society c) Kazakh Jama’at d) Jamaat Mojahedin e) Jamiyat f) Jamiat al-Jihad al-Islami g) Dzhamaat Modzhakhedov h) Islamic
 Jihad Group of Uzbekistan i) al-Djihad al-Islami F.k.a.: na Address: na *Listed on:
 1 June 2005 *Other information: na
+66
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 79. *Name: ISLAMIC MOVEMENT OF UZBEKISTAN
 A.k.a.: IMU F.k.a.: na *Address: na *Listed on: 6 Oct. 2001 *Other information:
 na
@@ -3103,13 +3100,6 @@ Islamiyah e) Jama’ah Islamiyah F.k.a.: na *Address: na *Listed on: 25 Oct. 200
 Sungkar.
 84. *Name: LAJNAT AL DAAWA AL ISLAMIYA (LDI)
 *A.k.a.: na F.k.a.: na *Address: na *Listed on: 20 Feb. 2003 *Other information: na
-
-67
-
-946.203
-
-Commercio con l’estero
-
 85. *Name: LASHKAR-E-TAYYIBA
 *A.k.a.: a) Lashkar-e-Toiba; b) Lashkar-i-Taiba; c) al Mansoorian; d) al Mansooreen; e) Army of the Pure; f) Army of the Righteous; g) Army of the Pure and
 Righteous; h) Paasban-e-Kashmir; i) Paasban-i-Ahle-Hadith; j) Pasban-e-Kashmir;
@@ -3126,6 +3116,12 @@ na
 na
 89. *Name: MAMOUN DARKAZANLI IMPORT-EXPORT COMPANY
 *A.k.a.: a) Darkazanli Company b) Darkazanli Export-Import Sonderposten F.k.a.:
+67
+
+946.203
+
+Commercio con l’estero
+
 na *Address: Uhlenhorsterweg 34 11 Hamburg, Germany *Listed on: 6 Oct. 2001
 *Other information: na
 90. *Name: MIGA-MALAYSIAN SWISS, GULF AND AFRICAN CHAMBER
@@ -3149,14 +3145,6 @@ reg. *Listed on: 3 Sept. 2002 *Other information: na
 *A.k.a.: na F.k.a.: Al Taqwa Management Organization Sa *Address: Viale Stefano Franscini 22, Ch-6900 Lugano Ti, Switzerland *Listed on: 9 Nov. 2001
 (amended on 26 Nov. 2004) *Other information: Liquidated and deleted from
 Commercial Registry.
-
-68
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 95. *Name: NASCO NASREDDIN HOLDING A.S.
 *A.k.a.: na F.k.a.: na *Address: Zemin Kat, 219 Demirhane Caddesi, Zeytinburnu,
 Istanbul, Turkey *Listed on: 3 Sept. 2002 *Other information: na
@@ -3174,6 +3162,14 @@ NASREDDIN EC
 *A.k.a.: na F.k.a.: na *Address: Corso Sempione 69, 20149 Milan, Italy *Listed
 on: 3 Sept. 2002 *Other information: Fiscal Code: 03464040157 V.A.T. Number:
 IT 03464040157
+
+68
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 99. *Name: NASREDDIN FOUNDATION
 *A.k.a.: Nasreddin Stiftung F.k.a.: na *Address: C/o Rechta Treuhand-Anstalt,
 Vaduz, Liechtenstein *Listed on: 3 Sept. 2002 *Other information: na
@@ -3197,13 +3193,6 @@ Town, Lahore, Pakistan b) Wares Colony, Lahore, Pakistan *Listed on: 17 Oct.
 on: 9 Nov. 2001 *Other information: na
 105. *Name: REVIVAL OF ISLAMIC HERITAGE SOCIETY (RIHS)
 *A.k.a.: a) Jamiat Ihia Al-Turath Al-Islamiya b) Revival of Islamic Society Heritage on the African Continent c) Jamia Ihya ul Turath F.k.a.: na *Address:
-
-69
-
-946.203
-
-Commercio con l’estero
-
 a) Pakistan b) Afghanistan *Listed on: 11 Jan. 2002 *Other information: NOTE:
 Only the Pakistan and Afghanistan offices of this entity will be designated
 106. *Name: RIYADUS-SALIKHIN RECONNAISSANCE AND SABOTAGE
@@ -3220,6 +3209,13 @@ Minnesota *Listed on: 9 Nov. 2001 *Other information: na
 109. *Name: SOMALI INTERNET COMPANY
 *A.k.a.: na F.k.a.: na *Address: Mogadishu, Somalia *Listed on: 9 Nov. 2001
 *Other information: na
+
+69
+
+946.203
+
+Commercio con l’estero
+
 110. *Name: SOMALI NETWORK AB
 *A.k.a.: na F.k.a.: na *Address: Hallybybacken 15, 70 Spanga, Sweden *Listed
 on: 9 Nov. 2001 *Other information: na
@@ -3243,14 +3239,6 @@ on: 11 May 2004 *Other information: na
 na *Address: a) Jordan House No. 125, Street 54, Phase II Hayatabad, Peshawar,
 Pakistan b) Saudi Arabia c) Kuwait d) UAE *Listed on: 6 Oct. 2001 *Other
 information: na
-
-70
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 116. *Name: WALDENBERG AG
 *A.k.a.: na F.k.a.: a) Al Taqwa Trade, Property and Industry b) Al Taqwa Trade,
 Property and Industry Company Limited c) Al Taqwa Trade, Property and Industry
@@ -3265,6 +3253,13 @@ Italy *Listed on: 9 Nov. 2001 (revised on 4 Nov. 2003, amended on 26 Nov. 2004)
 *Listed on: 9 Nov. 2001 (amended on 26 Nov. 2004) *Other information: Company dissolved in October 2002, deleted from Company Registry as of November
 2002. Premises vacated November 2002.
 
+70
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 E. Persone e enti eliminati dall’elenco (6 persone e 11 enti)
 Taliban individuals:
 1. *Name: 1: RAHMATULLAH 2: SAFI 3: na 4: na
@@ -3272,7 +3267,6 @@ Title: General Designation: Taliban representative in Europe DOB: a) Approximate
 *Good quality a.k.a.: na Low quality a.k.a.: na *Nationality: Afghan Passport
 no.: na National identification no.: na Address: na *Removed from list on:
 24 Oct. 2005
-
 Taliban entities:
 1. *Name: DA AFGHANISTAN BANK
 *A.k.a.: a) Bank of Afghanistan b) Central Bank of Afghanistan c) The Afghan
@@ -3286,13 +3280,7 @@ NATIONAL BANK
 *A.k.a.: na F.k.a.: na *Address: New Delhi, India *Removed from list on: 15 Jan.
 2002
 4. *Name: ARIANA AFGHAN AIRLINES
-*A.k.a.: na F.k.a.: Bakhtar Afghan Airlines *Address: a) Afghan Authority Build71
-
-946.203
-
-Commercio con l’estero
-
-ing, P.O. Box 76, Ansari Watt, Kabul, Afghanistan b) Any other offices of Ariana
+*A.k.a.: na F.k.a.: Bakhtar Afghan Airlines *Address: a) Afghan Authority Building, P.O. Box 76, Ansari Watt, Kabul, Afghanistan b) Any other offices of Ariana
 Afghan Airlines *Removed from list on: 15 Jan. 2002
 5. *Name: AFGHAN EXPORT BANK
 *A.k.a.: na F.k.a.: na *Address: na *Removed from list on: 24 Jan. 2002
@@ -3309,6 +3297,12 @@ a) Jada Ibn Sina, Kabul, Afghanistan b) Any other offices of Banke Millie Afghan
 Al-Qaida individuals:
 1. *Name 1: LIBAN 2: HUSSEIN 3: na 4: na
 Title: na Designation: na DOB: na POB: na *Good quality a.k.a.: na Low quality
+71
+
+946.203
+
+Commercio con l’estero
+
 a.k.a.: na *Nationality: na Passport no.: na National identification no.: na
 Address: a) 925 Washington Street, Dorchester, Massachusetts b) 2019 Bank
 Street, Ontario, Ottawa, Canada *Removed from list on: 8 July 2002
@@ -3334,13 +3328,6 @@ a.k.a.: a) Emad Abdelhadie, born 27 Sept. 1976 in Alhamza b) Shadi Mohammed
 Mustafa Abdalla, born 27 Sept. 1976 in Irbid c) Shadi Abdallha, born 27 Sept. 1976
 in Irbid, Jordan d) Shadi Abdallah, born 27 Sept. 1976 in Irbid e) Emad Abdekhadie,
 born 27 Sept. 1976 in Athamse f) Zidan Emad Abdelhadie, born 27 Sept. 1976 in
-72
-
-Provvedimenti nei confronti delle persone e delle organizzazioni legate a
-Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
-
 Alhamza Low quality a.k.a.: a) (Used in Belgium) Shadi Mohammed Mostafa
 Hasan, born 27 Sept. 1976 in Beje, Iraq, Address: Rue de Pavie 42, 1000 Brussels,
 Belgium b) Zidan c) Zaidan d) Al Hut (English: the shark) e) Emad Al Sitawi
@@ -3357,6 +3344,14 @@ Al-Qaida entities:
 2. *Name: BARAKAT ENTERPRISE
 *A.k.a.: na F.k.a.: na *Address: 1762 Huy Road, Columbus, Ohio *Removed
 from list on: 26 Aug. 2002
+
+72
+
+Provvedimenti nei confronti delle persone e delle organizzazioni legate a
+Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
+
+946.203
+
 3. *Name: GLOBAL SERVICE INTERNATIONAL
 *A.k.a.: na F.k.a.: na *Address: 1929 5th Street, Suite 204, Minneapolis, Minnesota *Removed from list on: 26 Aug. 2002*A.k.a.: na F.k.a.: na *Address: 1929
 5th Street, Suite 204, Minneapolis, Minnesota *Removed from list on: 26 Aug.
