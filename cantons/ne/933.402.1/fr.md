@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.402.1"
 title: "Arrêté relatif à la création d'un fonds pour l'encouragement de la culture cinématographique"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/61111/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/61113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11559"
 format: "pdf"
 ---
@@ -18,10 +18,13 @@ Arrêté
 relatif à la création d'un fonds
 pour l'encouragement de la culture cinématographique
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu le décret autorisant les communes à percevoir une taxe spéciale du
-public assistant à des spectacles, représentations et autres manifestations
-publiques payantes, du 28 janvier 20031);
+vu le décret autorisant les communes à percevoir une taxe spéciale du public
+assistant à des spectacles, représentations et autres manifestations publiques
+payantes, du 28 janvier 20031);
 vu la loi sur le cinéma, du 28 janvier 20032);
 vu l'accord des communes concernées;
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
@@ -30,17 +33,23 @@ arrête:
 
 Création du fonds
 
-Article premier Un fonds pour l'encouragement de la culture
+Article premier Un
+fonds
+pour
+l'encouragement
+de
+la
+culture
 cinématographique est créé, conformément aux dispositions de la loi sur le
 cinéma, du 28 janvier 2003.
 
 Contribution
 cantonale
 
-Art. 2 La contribution cantonale au fonds pour l'encouragement de la
-culture cinématographique figure au budget annuel du Service des affaires
-culturelles. Elle est au moins équivalente à la contribution de l'ensemble des
-communes concernées. Elle est virée au fonds en début d'année.
+Art. 2 La contribution cantonale au fonds pour l'encouragement de la culture
+cinématographique figure au budget annuel du Service des affaires culturelles.
+Elle est au moins équivalente à la contribution de l'ensemble des communes
+concernées. Elle est virée au fonds en début d'année.
 
 Contribution des
 communes Taux de la
@@ -48,8 +57,8 @@ rétrocession des
 communes
 
 Art. 3 Le 20% du produit de la taxe perçue par les communes pour les
-représentations cinématographiques est versé au fonds cantonal cité à
-l'article premier du présent arrêté.
+représentations cinématographiques est versé au fonds cantonal cité à l'article
+premier du présent arrêté.
 
 Mode de calcul
 
@@ -57,9 +66,21 @@ Art. 4 Le montant de la rétrocession communale annuelle au fonds est
 déterminé sur la base des taxes perçues par les communes l'année
 précédente auprès des propriétaires de salles de cinéma.
 
-o
+Versement au
+fonds
 
-FO 2004 N 11
+Art. 5 La rétrocession communale au fonds intervient en juin de chaque
+année, pour la première fois en juin 2004, en tenant compte des taxes perçues
+par les communes durant l'année 2003 auprès des propriétaires de salles de
+cinéma.
+
+Entrée en vigueur
+
+Art. 6 Le présent arrêté entre en vigueur avec effet au 1er janvier 2004. Il sera
+publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+FO 2004 No 11
 1)
 RSN 636.10
 2)
@@ -68,23 +89,13 @@ RSN 933.40
 1
 
 933.402.1
-Versement au
-fonds
-
-Art. 5 La rétrocession communale au fonds intervient en juin de chaque
-année, pour la première fois en juin 2004, en tenant compte des taxes
-perçues par les communes durant l'année 2003 auprès des propriétaires de
-salles de cinéma.
-
-Entrée en vigueur
-
-Art. 6 Le présent arrêté entre en vigueur avec effet au 1er janvier 2004. Il
-sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
 Exécution
 
-Art. 7 Le Département de l'instruction publique et des affaires culturelles
-est chargé de l'application du présent arrêté.
+Art. 73) Le Département de l'éducation, de la culture et des sports est chargé
+de l'application du présent arrêté.
+
+3)
 
 2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
