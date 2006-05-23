@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "637.010"
 title: "Arrêté d'exécution de la loi d'introduction de la loi fédérale sur l'impôt fédéral direct"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/58270/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/58271/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11020"
 format: "pdf"
 ---
@@ -18,9 +18,12 @@ Arrêté
 d'exécution de la loi d'introduction
 de la loi fédérale sur l'impôt fédéral direct
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi d'introduction de la loi fédérale sur l'impôt fédéral direct, du
-22 mars 20001);
+vu la loi d'introduction de la loi fédérale sur l'impôt fédéral direct, du 22 mars
+20001);
 sur la proposition du conseiller d'Etat, chef du Département des finances et
 des affaires sociales,
 arrête:
@@ -30,14 +33,20 @@ cantonale de
 l'impôt fédéral
 direct
 
-1
-
-Article premier Le service des contributions est désigné comme
+Article premier 1Le service des contributions
 administration cantonale de l'impôt fédéral direct.
+
+est
+
+désigné
+
+comme
+
 2
 
-Sauf disposition contraire, il est l'organe cantonal d'exécution de la
-législation fédérale en matière d'impôt fédéral direct.
+Sauf disposition contraire, il est l'organe cantonal d'exécution de la législation
+fédérale en matière d'impôt fédéral direct.
+
 Taxation
 a) préparation
 
@@ -47,8 +56,8 @@ opérations de taxation.
 
 b) décision
 
-Art. 3 Les opérations de taxation sont effectuées par les autorités
-prévues par la loi sur les contributions directes, du 22 mars 2000.
+Art. 3 Les opérations de taxation sont effectuées par les autorités prévues
+par la loi sur les contributions directes, du 22 mars 2000.
 
 Réclamation
 
@@ -60,30 +69,28 @@ Perception
 Art. 5 L'impôt fédéral direct est perçu par le service financier avec le
 concours des communes.
 
-o
+Remise
 
-FO 2000 N 85
+Art. 6 1La demande en remise d'impôt doit être adressée au service financier,
+lequel statue à titre définitif sur les demandes dont le montant n'excède pas la
+somme fixée par le Département fédéral des finances.
+2
+
+Dans les cas d'impôt fédéral à la source, la demande doit être adressée
+conjointement avec la demande en remise déposée en matière d'impôts
+cantonal et communal, selon la procédure fixée par la loi sur les contributions
+directes, du 22 mars 2000.
+3
+
+Pour le surplus, la législation fédérale est applicable.
+
+FO 2000 No 85
 1)
 RSN 631.0
 
 1
 
 637.010
-Remise
-
-Art. 6 1La demande en remise d'impôt doit être adressée au service
-financier, lequel statue à titre définitif sur les demandes dont le montant
-n'excède pas la somme fixée par le Département fédéral des finances.
-2
-
-Dans les cas d'impôt fédéral à la source, la demande doit être adressée
-conjointement avec la demande en remise déposée en matière d'impôts
-cantonal et communal, selon la procédure fixée par la loi sur les
-contributions directes, du 22 mars 2000.
-3
-
-Pour le surplus, la législation fédérale est applicable.
-
 Répartition de
 l'impôt fédéral
 direct
@@ -93,15 +100,14 @@ entre la Confédération et les cantons.
 
 Abrogation
 
-Art. 8 L'arrêté d'exécution de la loi d'introduction de la loi fédérale sur
-2)
-l'impôt fédéral direct, du 21 novembre 1994 , est abrogé.
+Art. 8 L'arrêté d'exécution de la loi d'introduction de la loi fédérale sur l'impôt
+fédéral direct, du 21 novembre 19942), est abrogé.
 
 Dispositions
 finales
 
-Art. 9 1Le Département des finances et des affaires sociales est chargé
-de veiller à l'exécution du présent arrêté qui entrera en vigueur le 1er
+Art. 93) 1Le Département de la justice, de la sécurité et des finances est
+chargé de veiller à l'exécution du présent arrêté qui entrera en vigueur le 1er
 janvier 2001.
 2
 
@@ -109,7 +115,9 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 2)
+3)
 
 2
 
 FO 1994 N° 91
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
