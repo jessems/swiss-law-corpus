@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.420.11"
 title: "Arrêté concernant l'obtention du brevet d'aptitude pédagogique"
 lang: "fr"
-version: "1974-07-16"
-source: "https://www.lexfind.ch/tolv/62339/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/62341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11783"
 format: "pdf"
 ---
@@ -18,12 +18,15 @@ Arrêté
 concernant l'obtention du brevet
 d'aptitude pédagogique
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement primaire, du 18 novembre 19081);
 vu la loi sur l'enseignement secondaire, du 22 avril 19192);
-considérant la nécessité de définir la procédure permettant d'intégrer au
-corps enseignant neuchâtelois les instituteurs ou institutrices en
-provenance d'un autre canton ou de l'étranger;
+considérant la nécessité de définir la procédure permettant d'intégrer au corps
+enseignant neuchâtelois les instituteurs ou institutrices en provenance d'un
+autre canton ou de l'étranger;
 sur la proposition du conseiller d'Etat, chef du département de l'Instruction
 publique,
 arrête:
@@ -32,36 +35,26 @@ CHAPITRE PREMIER
 Dispositions générales
 But
 
-Article premier 1Le présent arrêté a pour but d'assurer l'intégration au
-corps enseignant neuchâtelois d'instituteurs ou d'institutrices en
-provenance d'un autre canton ou de l'étranger.
+Article premier 1Le présent arrêté a pour but d'assurer l'intégration au corps
+enseignant neuchâtelois d'instituteurs ou d'institutrices en provenance d'un
+autre canton ou de l'étranger.
 2
 
-Cette intégration s'obtient par la délivrance du brevet d'aptitude
-pédagogique.
+Cette intégration s'obtient par la délivrance du brevet d'aptitude pédagogique.
+
 Champ
 d'application
 
 Art. 2 Sont d'office candidates au brevet d'aptitude pédagogique les
-personnes visées à l'article premier et engagées en qualité d'auxiliaires
-dans une école publique primaire ou secondaire préprofessionnelle du
-canton.
+personnes visées à l'article premier et engagées en qualité d'auxiliaires dans
+une école publique primaire ou secondaire préprofessionnelle du canton.
 
-RLN V 741
-1)
-RSN 410.10; actuellement L du 28 mars 1984
-2)
-RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
-
-1
-
-410.420.11
 CHAPITRE 2
 Exigences
 Avis
 
-Art. 3 1Dès sa première année de fonction dans le canton, chaque
-candidat est avisé des exigences auxquelles il a à satisfaire.
+Art. 3 1Dès sa première année de fonction dans le canton, chaque candidat
+est avisé des exigences auxquelles il a à satisfaire.
 2
 
 Il reçoit communication d'un plan de préparation.
@@ -69,16 +62,27 @@ Il reçoit communication d'un plan de préparation.
 Nature des
 exigences
 
-Art. 4 Le plan de préparation est établi par le département de l'Instruction
-publique en fonction des connaissances que le candidat a de nos
-institutions, du plan d'études et de la méthodologie des diverses
+Art. 43) Le plan de préparation est établi par le département de l'éducation, de
+la culture et des sports en fonction des connaissances que le candidat a de
+nos institutions, du plan d'études et de la méthodologie des diverses
 disciplines.
 
+RLN V 741
+1)
+RSN 410.10; actuellement L du 28 mars 1984
+2)
+RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
+3)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+1
+
+410.420.11
 Art. 5 Selon les nécessités, le candidat peut être astreint:
-a) à suivre des cours organisés dans le cadre général du perfectionnement
-du corps enseignant;
-b) à participer à des cours spécifiques organisés le mercredi après-midi ou
-le samedi matin;
+a) à suivre des cours organisés dans le cadre général du perfectionnement du
+corps enseignant;
+b) à participer à des cours spécifiques organisés le mercredi après-midi ou le
+samedi matin;
 c) à effectuer un ou plusieurs stages dans des classes du canton.
 
 CHAPITRE 3
@@ -86,9 +90,8 @@ Contrôle
 Contrôle
 pédagogique
 
-Art. 6 Dans la direction de sa classe, le candidat est soumis, sans
-préavis, à un contrôle pédagogique de la part de l'inspection des écoles.
-
+Art. 6 Dans la direction de sa classe, le candidat est soumis, sans préavis, à
+un contrôle pédagogique de la part de l'inspection des écoles.
 Art. 7
 
 1
@@ -97,15 +100,12 @@ Le contrôle pédagogique s'étend sur une année scolaire complète.
 
 2
 
-Il commence dès que l'adaptation est jugée satisfaisante, mais au plus
-tard dès le début de la deuxième année scolaire d'activité.
+Il commence dès que l'adaptation est jugée satisfaisante, mais au plus tard
+dès le début de la deuxième année scolaire d'activité.
 3
 
 Il est basé sur des consignes précises.
 
-2
-
-410.420.11
 CHAPITRE 4
 Attribution du titre
 Attribution du titre
@@ -141,4 +141,4 @@ Publication
 Art. 11 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-3
+2
