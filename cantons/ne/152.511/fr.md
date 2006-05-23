@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/55291/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/55292/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10413"
 format: "pdf"
 ---
@@ -18,13 +18,14 @@ Règlement général
 d'application de la loi sur le statut
 de la fonction publique (RSt)
 
-Tiré à part
-du 1er janvier 2006
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
 sur la proposition des conseillers-ères d'Etat, chef-fes du Département des
-finances et des affaires sociales et du Département de l'instruction publique
-et des affaires culturelles,
+finances et des affaires sociales et du Département de l'instruction publique et
+des affaires culturelles,
 arrête:
 
 CHAPITRE PREMIER
@@ -32,16 +33,20 @@ Disposition générale
 Champ
 d'application
 
-Article premier2) 1Sous réserve d'autres dispositions légales ou
+Article premier2) 1Sous
+réserve
+d'autres
+dispositions
+légales
+ou
 réglementaires, le présent règlement est applicable aux fonctionnaires de
 l'administration cantonale.
 2
 
-Sont considérés comme fonctionnaires les membres du personnel
-désignés à l'article 3, lettres a et b, de la loi sur le statut de la fonction
-publique (ci-après: LSt), du 28 juin 1995, ainsi que les membres du
-personnel administratif des établissements cantonaux d'enseignement
-public.
+Sont considérés comme fonctionnaires les membres du personnel désignés à
+l'article 3, lettres a et b, de la loi sur le statut de la fonction publique (ci-après:
+LSt), du 28 juin 1995, ainsi que les membres du personnel administratif des
+établissements cantonaux d'enseignement public.
 
 CHAPITRE 2
 Création des rapports de service
@@ -53,52 +58,52 @@ privé
 
 Art. 2 Sauf disposition légale contraire, le service du personnel (ci-après:
 service des ressources humaines) est compétent pour procéder à
-l'engagement provisoire ainsi qu'à l'engagement par contrat de droit privé
-du personnel de l'administration cantonale et du personnel administratif des
+l'engagement provisoire ainsi qu'à l'engagement par contrat de droit privé du
+personnel de l'administration cantonale et du personnel administratif des
 établissements cantonaux d'enseignement public.
-o
-
-FO 2005 N 20
-1)
-RSN 152.510
-2)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-1
-
-152.511
 
 2. Police
 cantonale
 
-Art. 33) 1Le ou la commandant-e de la police cantonale est compétent-e
-pour procéder à l'engagement provisoire ainsi qu'à l'engagement par contrat
-de droit privé des membres de la gendarmerie, de ceux de la police de
-sûreté ainsi que des aspirant-e-s et des assistant-e-s de police.
+Art. 33) 1Le ou la commandant-e de la police cantonale est compétent-e pour
+procéder à l'engagement provisoire ainsi qu'à l'engagement par contrat de droit
+privé des membres de la gendarmerie, de ceux de la police de sûreté ainsi que
+des aspirant-e-s et des assistant-e-s de police.
 2
 
-Le service des ressources humaines est informé des engagements
-conclus.
+Le service des ressources humaines est informé des engagements conclus.
+
 b) enseignement
 
 Art. 44)
+FO 2005 No 20
+1)
+RSN 152.510
+2)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+3)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+4)
+Abrogé par A du 21 décembre 2005 (FO 2005 N° 100)
 
+1
+
+152.511
 Forme de
 l'engagement
 
-Art. 5 L'engagement provisoire ou la nomination est communiqué au
-candidat ou à la candidate retenu-e sous la forme d'une décision indiquant
-notamment la fonction, la date d'entrée en service, la classe de traitement
-et le traitement initial.
+Art. 5 L'engagement provisoire ou la nomination est communiqué au candidat
+ou à la candidate retenu-e sous la forme d'une décision indiquant notamment
+la fonction, la date d'entrée en service, la classe de traitement et le traitement
+initial.
 
 Dispositions
 particulières
 
 Art. 6 1Dans la règle, les parents ou alliés jusqu'au deuxième degré
 inclusivement, ainsi que les personnes unies par le mariage, les partenaires
-enregistrés ou les personnes vivant en ménage commun, ne sont pas
-engagés à des fonctions établissant entre eux des rapports de
-subordination immédiate.
+enregistrés ou les personnes vivant en ménage commun, ne sont pas engagés
+à des fonctions établissant entre eux des rapports de subordination immédiate.
 2
 
 Tant que dans un service une présence équitable des hommes et des
@@ -113,34 +118,21 @@ Offre publique
 d'emploi
 1. Supports
 
-Art. 75) 1L'offre publique d'emploi doit être publiée au moins une fois dans
-la Feuille officielle et dans les principaux quotidiens du canton.
+Art. 75) 1L'offre publique d'emploi doit être publiée au moins une fois dans la
+Feuille officielle et dans les principaux quotidiens du canton.
 2
 
 Elle est en outre diffusée sur le site internet de l'Etat.
 
 3
 
-La publication ou la diffusion peut être accompagnée ou remplacée par
-une information adéquate aux milieux intéressés.
+La publication ou la diffusion peut être accompagnée ou remplacée par une
+information adéquate aux milieux intéressés.
 4
 
 Le service des ressources humaines est seul compétent pour ordonner la
 publication ou la diffusion de l'offre publique d'emploi sous réserve de
 dispositions légales contraires.
-
-3)
-4)
-5)
-
-2
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-Abrogé par A du 21 décembre 2005 (FO 2005 N° 100)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-152.511
-
 2. Contenu
 
 Art. 8
@@ -150,10 +142,10 @@ Art. 8
 La publication ou la diffusion doivent:
 
 a) indiquer le poste vacant ou à repourvoir, sa nature, les activités qu'il
-implique, la date d'entrée en fonction, la formation professionnelle exigée
-et les autres conditions particulières éventuellement requises;
-b) accorder aux candidat-e-s un délai de 14 jours au moins dès la date de
-la première publication pour s'annoncer.
+implique, la date d'entrée en fonction, la formation professionnelle exigée et
+les autres conditions particulières éventuellement requises;
+b) accorder aux candidat-e-s un délai de 14 jours au moins dès la date de la
+première publication pour s'annoncer.
 2
 
 Lorsque le poste sera vraisemblablement pourvu par voie d'appel, l'offre
@@ -162,14 +154,21 @@ Mobilité
 professionnelle
 interne
 
-Art. 9 1La mobilité professionnelle interne des titulaires de fonctions
-publiques est encouragée, notamment par une information adéquate.
+Art. 9 1La mobilité professionnelle interne des titulaires de fonctions publiques
+est encouragée, notamment par une information adéquate.
 2
 
-Un bureau de la mobilité professionnelle interne est mis à la disposition
-des chef-fes de service et des titulaires de fonctions publiques afin de les
-aider dans leurs démarches de recrutement interne ou de mobilité interne.
+Un bureau de la mobilité professionnelle interne est mis à la disposition des
+chef-fes de service et des titulaires de fonctions publiques afin de les aider
+dans leurs démarches de recrutement interne ou de mobilité interne.
 
+5)
+
+2
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+
+152.511
 CHAPITRE 3
 Dispositions d'organisation
 Contrats de droit
@@ -177,24 +176,20 @@ privé: activité très
 partielle
 
 Art. 10 Est considérée comme très partielle au sens de l'article 7, alinéa 2,
-LSt toute activité dont l'horaire est inférieur au tiers de celui d'un poste à
-plein temps.
+LSt toute activité dont l'horaire est inférieur au tiers de celui d'un poste à plein
+temps.
 
-Communication de Art. 11 La communication de renseignements ou de documents
+Communication de Art. 11 La communication de renseignements ou de documents à l'intérieur
 renseignements
-l'intérieur de l'administration est autorisée lorsqu'elle est nécessaire
+de l'administration est autorisée lorsqu'elle est nécessaire à l'accomplissement
 ou de documents
-a) à l'intérieur de l'accomplissement du service.
+a) à l'intérieur de du service.
 l'administration
-
-à
-à
-
 b) à des tiers
 
 Art. 12 La communication de renseignements ou de documents à des tiers
-est régie par le règlement concernant la communication du Conseil d'Etat et
-de l'administration cantonale, du 26 mars 20016).
+est régie par le règlement concernant la communication du Conseil d'Etat et de
+l'administration cantonale, du 26 mars 20016).
 
 Absences
 
@@ -202,24 +197,15 @@ Art. 13 1En cas d'absence pour cause de maladie, d'accident, de service
 militaire et de protection civile ou pour tout autre cas de force majeure, les
 titulaires de fonctions publiques doivent immédiatement informer leur
 supérieur-e direct-e.
-
-6)
-
-RSN 152.100.10
-
-3
-
-152.511
 2
 
-Lorsque leur absence excède trois jours de travail consécutifs, les titulaires
-de fonctions publiques malades ou victimes d'accident doivent présenter un
+Lorsque leur absence excède trois jours de travail consécutifs, les titulaires de
+fonctions publiques malades ou victimes d'accident doivent présenter un
 certificat médical à leur supérieur-e direct-e.
 3
 
 En cas d'absence prolongée, ils ou elles doivent présenter chaque mois un
-nouveau certificat médical. L'avis du médecin cantonal ou d'un médecinconseil peut en tout temps être requis par le service des ressources
-humaines.
+nouveau certificat médical. L'avis du médecin cantonal ou d'un médecinconseil peut en tout temps être requis par le service des ressources humaines.
 4
 
 Le médecin cantonal et le médecin-conseil peuvent être récusés
@@ -232,11 +218,11 @@ qu'un abus du ou de la titulaire de fonction publique ne soit établi.
 Exercice d'une
 charge publique
 
-Art. 14 1Le ou la titulaire de fonction publique qui désire exercer une
-charge publique doit en informer son ou sa chef-fe de service, le cas
-échéant son ou sa chef-fe de département, en lui indiquant notamment
-l'organisme concerné, la charge visée et le temps approximatif nécessaire à
-l'exercice de cette dernière.
+Art. 14 1Le ou la titulaire de fonction publique qui désire exercer une charge
+publique doit en informer son ou sa chef-fe de service, le cas échéant son ou
+sa chef-fe de département, en lui indiquant notamment l'organisme concerné,
+la charge visée et le temps approximatif nécessaire à l'exercice de cette
+dernière.
 2
 
 Le service des ressources humaines reçoit communication des données
@@ -245,17 +231,27 @@ Aménagement du
 travail en cas de
 grossesse
 
-Art. 15 Durant les derniers mois de la grossesse, le ou la chef-fe de
-service peut accorder un assouplissement de l'horaire ou la possibilité
-d'effectuer une tâche différente.
+Art. 15 Durant les derniers mois de la grossesse, le ou la chef-fe de service
+peut accorder un assouplissement de l'horaire ou la possibilité d'effectuer une
+tâche différente.
 
 Mise à la retraite
 différée des
 femmes
 
-Art. 16 1Les femmes désireuses de poursuivre leur activité au-delà de
-l'âge fixé aux articles 38 et 39 LSt doivent en informer l'autorité de
-nomination six mois avant la date de leur mise à la retraite ordinaire.
+Art. 16 1Les femmes désireuses de poursuivre leur activité au-delà de l'âge
+fixé aux articles 38 et 39 LSt doivent en informer l'autorité de nomination six
+mois avant la date de leur mise à la retraite ordinaire.
+
+6)
+7)
+
+RSN 152.100.10
+RSN 152.130
+
+3
+
+152.511
 2
 
 La demande précise la durée prévisible du prolongement d'activité.
@@ -265,33 +261,25 @@ Allocation complémentaire
 Principe
 
 Art. 17 1Sauf disposition spéciale, le versement de l'allocation
-complémentaire est déterminé selon les mêmes critères que ceux arrêtés
-par les dispositions relatives aux allocations familiales.
-
-7)
-
-4
-
-RSN 152.130
-
-152.511
+complémentaire est déterminé selon les mêmes critères que ceux arrêtés par
+les dispositions relatives aux allocations familiales.
 2
 
 L'accomplissement d'une obligation d'assistance au sens de l'article 278,
-alinéa 2, du code civil suisse8) ne donne cependant pas droit au versement
-de l'allocation complémentaire.
+alinéa 2, du code civil suisse8) ne donne cependant pas droit au versement de
+l'allocation complémentaire.
 Formalités
 
 Art. 189) 1Pour bénéficier de l'allocation complémentaire, les titulaires de
 fonctions publiques doivent en faire la demande auprès du service des
-ressources humaines ou du service compétent dont ils ou elles dépendent.
-Ils ou elles sont informé-e-s de leur droit lors de l'engagement.
+ressources humaines ou du service compétent dont ils ou elles dépendent. Ils
+ou elles sont informé-e-s de leur droit lors de l'engagement.
 2
 
 Lorsqu'un ou une titulaire de fonction publique exerce une activité partielle
 auprès de plusieurs employeurs susceptibles de verser une allocation
-complémentaire de même nature que celle définie à l'article 58 de la loi, il
-ou elle est en outre tenu-e de communiquer à celui d'entre eux qui verse
+complémentaire de même nature que celle définie à l'article 58 de la loi, il ou
+elle est en outre tenu-e de communiquer à celui d'entre eux qui verse
 l'allocation familiale, l'identité de ses autres employeurs, ainsi que les taux
 d'activité déployée auprès de ceux-ci.
 3
@@ -303,8 +291,7 @@ nature à modifier la décision d'octroi.
 4
 
 En l'absence des données nécessaires au maintien ou à la calculation de
-l'allocation complémentaire, son versement peut être suspendu en tout
-temps.
+l'allocation complémentaire, son versement peut être suspendu en tout temps.
 Modalités du
 versement
 
@@ -316,44 +303,43 @@ familiale.
 
 Lorsqu'un ou une titulaire de fonction publique exerce une activité partielle
 auprès de plusieurs employeurs visés par le présent règlement, l'allocation
-complémentaire est versée par celui qui sert l'allocation familiale ou, à
-défaut, par celui auprès duquel s'exerce l'activité principale.
+complémentaire est versée par celui qui sert l'allocation familiale ou, à défaut,
+par celui auprès duquel s'exerce l'activité principale.
 
 CHAPITRE 5
 Prime de fidélité
 Principe
 
-Art. 20 1La prime de fidélité versée aux titulaires de fonctions publiques
-après vingt et trente ans d'activité est égale au treizième du traitement
-annuel, sans les allocations complémentaires et les allocations familiales.
+Art. 20 1La prime de fidélité versée aux titulaires de fonctions publiques après
+vingt et trente ans d'activité est égale au treizième du traitement annuel, sans
+les allocations complémentaires et les allocations familiales.
+2
 
+Elle s'élève à 6000 francs au minimum (IPC: novembre 2004) pour un poste
+complet. Les décisions prises par le Conseil d'Etat en vertu de l'article 56 LSt
+s'appliquent au montant minimal de la prime de fidélité.
 8)
 9)
+
+4
 
 RS 210
 Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 
-5
-
 152.511
-2
-
-Elle s'élève à 6000 francs au minimum (IPC: novembre 2004) pour un
-poste complet. Les décisions prises par le Conseil d'Etat en vertu de l'article
-56 LSt s'appliquent au montant minimal de la prime de fidélité.
 3
 
-Lorsque l'ayant droit n'a pas consacré tout son temps à sa fonction, la
-prime de fidélité est fixée proportionnellement au taux d'activité moyen des
-dix dernières années.
+Lorsque l'ayant droit n'a pas consacré tout son temps à sa fonction, la prime
+de fidélité est fixée proportionnellement au taux d'activité moyen des dix
+dernières années.
 Modalités
 d'application
 
-Art. 2110) 1Pour le calcul des années donnant droit à la prime de fidélité, il
-est tenu compte des années complètes d'activité ininterrompues passées
-au service de l'Etat, d'un établissement de l'Etat ou d'un établissement
-d'enseignement public, à partir de la date de l'engagement en une autre
-qualité que celle de stagiaire ou d'apprenti-e.
+Art. 2110) 1Pour le calcul des années donnant droit à la prime de fidélité, il est
+tenu compte des années complètes d'activité ininterrompues passées au
+service de l'Etat, d'un établissement de l'Etat ou d'un établissement
+d'enseignement public, à partir de la date de l'engagement en une autre qualité
+que celle de stagiaire ou d'apprenti-e.
 2
 
 Si un ou une titulaire de fonction publique a obtenu un congé pour se
@@ -363,82 +349,88 @@ d'enseignement public avant et après cet événement est considérée comme
 ininterrompue.
 3
 
-Le versement de la prime de fidélité est suspendu si l'autorité de
-nomination est saisie d'une procédure de renvoi pour justes motifs ou pour
-raison grave; à l'issue de la procédure, l'autorité qui a nommé fixe le
-principe, la date et les autres conditions du versement de la prime.
+Le versement de la prime de fidélité est suspendu si l'autorité de nomination
+est saisie d'une procédure de renvoi pour justes motifs ou pour raison grave; à
+l'issue de la procédure, l'autorité qui a nommé fixe le principe, la date et les
+autres conditions du versement de la prime.
 Supplément de
 vacances
 
 Art. 2211) 1Pour autant que la marche du service ne s'y oppose pas, un
-supplément de vacances payées de 20 jours peut être accordé en lieu et
-place de la prime de fidélité aux titulaires qui en font la demande avant
-l'échéance de la prime.
+supplément de vacances payées de 20 jours peut être accordé en lieu et place
+de la prime de fidélité aux titulaires qui en font la demande avant l'échéance de
+la prime.
 2
 
-Une transformation partielle de la prime de fidélité en jours de vacances
-peut également être accordée. Le cas échéant, le fractionnement doit
-correspondre au quart, à la moitié ou aux trois quarts de la prime. Si la
-prime dépasse le treizième du traitement annuel, la réduction ne s'opère
-que sur ce dernier montant.
+Une transformation partielle de la prime de fidélité en jours de vacances peut
+également être accordée. Le cas échéant, le fractionnement doit correspondre
+au quart, à la moitié ou aux trois quarts de la prime. Si la prime dépasse le
+treizième du traitement annuel, la réduction ne s'opère que sur ce dernier
+montant.
 
 CHAPITRE 6
 Déplacements
 Principe
 
-Art. 23 1Les titulaires de fonctions publiques doivent réduire leurs
+Art. 23 1Les titulaires de fonctions publiques
 déplacements de service au strict nécessaire.
 
-10)
-11)
+doivent
 
-6
+réduire
 
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+leurs
 
-152.511
 2
 
-Le ou la chef-fe de service veille à l'application de cette règle lors des
-travaux nécessitant un déplacement, notamment en groupant les travaux
-d'inspection et de contrôle.
+Le ou la chef-fe de service veille à l'application de cette règle lors des travaux
+nécessitant un déplacement, notamment en groupant les travaux d'inspection
+et de contrôle.
 3
 
-Sont réservées les dispositions particulières concernant la police
-cantonale.
+Sont réservées les dispositions particulières concernant la police cantonale.
+
 Limitation des frais Art. 24 1Les titulaires de fonctions publiques veillent à limiter leurs frais de
 et utilisation des
 déplacements.
 transports publics
 2
 
-Ils ou elles utilisent prioritairement les possibilités offertes par les
-entreprises de transport public.
+Ils ou elles utilisent prioritairement les possibilités offertes par les entreprises
+de transport public.
 Utilisation d'un
 véhicule privé
 
-Art. 25 L'utilisation d'un véhicule privé lors de déplacements
-professionnels doit faire l'objet d'une autorisation délivrée par le ou la cheffe de service.
+Art. 25 L'utilisation d'un véhicule privé lors de déplacements professionnels
+doit faire l'objet d'une autorisation délivrée par le ou la chef-fe de service.
 
+10)
+11)
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+
+5
+
+152.511
 Assurance
 
-Art. 26 1Le Conseil d'Etat contracte une assurance couvrant les
-dommages subis par des véhicules privés utilisés conformément à l'article
-25 lors d'un accident survenu pendant le service.
+Art. 26 1Le Conseil d'Etat contracte une assurance couvrant les dommages
+subis par des véhicules privés utilisés conformément à l'article 25 lors d'un
+accident survenu pendant le service.
 2
 
-Les clauses du contrat relatives à la franchise sont opposables au
-conducteur ou à la conductrice en cause.
+Les clauses du contrat relatives à la franchise sont opposables au conducteur
+ou à la conductrice en cause.
 Indemnités de
 transport, de
 subsistance et de
 logement
 
 Art. 27 Les titulaires de fonctions publiques appelé-e-s à se déplacer pour
-affaires de service hors du lieu habituel de leur travail ont droit à une
-indemnité couvrant leurs frais de transport, de subsistance et de logement,
-selon un tarif arrêté par le Conseil d'Etat.
+affaires de service hors du lieu habituel de leur travail ont droit à une indemnité
+couvrant leurs frais de transport, de subsistance et de logement, selon un tarif
+arrêté par le Conseil d'Etat.
 
 Directives du
 service des
@@ -463,12 +455,8 @@ congés payés ou non payés d'un à cinq jours dans des cas justifiés.
 Un congé payé est notamment accordé dans les cas suivants;
 
 a) en cas de mariage d'un titulaire de fonction publique: 3 jours;
-
-7
-
-152.511
-b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou
-allié du premier degré: 3 jours;
+b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou allié
+du premier degré: 3 jours;
 c) en cas de décès d'un parent ou allié du deuxième degré: 1 à 3 jours;
 d) en cas de naissance d'un enfant, pour le père: 3 jours;
 e) en cas de déménagement: 1 jour.
@@ -488,10 +476,9 @@ payés ou non payés de plus longue durée. Elle en fixe les modalités.
 Congé de
 maternité
 
-Art. 3213) 1Le congé de maternité d'une durée de quatre mois, soit 122
-jours, qui inclut les jours fériés qui y sont liés, est fixé par le ou la chef-fe de
-service. Celle-ci ou celui-ci prend en considération les propositions de
-l'intéressée.
+Art. 3213) 1Le congé de maternité d'une durée de quatre mois, soit 122 jours,
+qui inclut les jours fériés qui y sont liés, est fixé par le ou la chef-fe de service.
+Celle-ci ou celui-ci prend en considération les propositions de l'intéressée.
 2
 
 Le congé doit en tous les cas comprendre une période ininterrompue de 98
@@ -500,16 +487,25 @@ père.
 3
 
 Le solde du congé, soit 24 jours, peut être pris avant ou après
-l'accouchement, le cas échéant partagé avec le père ou échelonné pour
-autant que les exigences du service ne s'y opposent pas. L'ensemble du
-congé doit en tous les cas se répartir sur une période ininterrompue de 146
-jours maximum.
+l'accouchement, le cas échéant partagé avec le père ou échelonné pour autant
+que les exigences du service ne s'y opposent pas. L'ensemble du congé doit
+en tous les cas se répartir sur une période ininterrompue de 146 jours
+maximum.
+12)
+13)
+
+6
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+
+152.511
 4
 
 Sous réserve de celles qui sont dues à de graves complications médicales
 reconnues de cas en cas par le/la médecin cantonal-e, les absences pour
-cause de maladie survenant dans les 24 jours précédant l'accouchement
-sont imputées au congé de maternité lorsqu'elles sont dues à la grossesse.
+cause de maladie survenant dans les 24 jours précédant l'accouchement sont
+imputées au congé de maternité lorsqu'elles sont dues à la grossesse.
 Congé d'adoption
 
 Art. 33 1Le congé d'adoption, d'une durée de 2 mois et qui inclut les jours
@@ -523,25 +519,15 @@ Communication
 Art. 34 Le service des ressources humaines reçoit communication des
 congés accordés.
 
-12)
-13)
-
-8
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-152.511
-
 CHAPITRE 8
 Autres dispositions
 Logement de
 fonction
 
-Art. 35 1Lorsque l'occupation d'un logement déterminé est imposée à un
-ou une titulaire de fonction publique, le montant à payer est fixé dans
-chaque cas, lors de la nomination ou de l'engagement, par le Département
-des finances et des affaires sociales.
+Art. 3514) 1Lorsque l'occupation d'un logement déterminé est imposée à un ou
+une titulaire de fonction publique, le montant à payer est fixé dans chaque cas,
+lors de la nomination ou de l'engagement, par le Département de la justice, de
+la sécurité et des finances.
 2
 
 Ce montant peut être déduit du traitement à la fin de chaque mois.
@@ -564,8 +550,8 @@ CHAPITRE 9
 Dispositions finales
 Abrogation
 
-Art. 37 Le règlement général d'application de la loi sur le statut de la
-fonction publique, du 15 janvier 199614), est abrogé.
+Art. 37 Le règlement général d'application de la loi sur le statut de la fonction
+publique, du 15 janvier 199615), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -578,7 +564,9 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 14)
+15)
 
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 FO 1996 N° 5
 
-9
+7
