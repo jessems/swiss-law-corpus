@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.21"
 title: "Arrêté d'exécution de la loi sur les archives de l'Etat"
 lang: "fr"
-version: "1990-05-02"
-source: "https://www.lexfind.ch/tolv/55576/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/55578/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10473"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ mai
 Arrêté
 d'exécution de la loi sur les archives de l'Etat
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les archives de l'Etat, du 9 octobre 1989;
 sur la proposition des conseillers d'Etat, chefs des départements des
@@ -27,8 +30,8 @@ CHAPITRE PREMIER
 Dispositions générales
 Organisation
 
-Article premier 1Les archives de l'Etat relèvent du département de
-l'Instruction publique (ci-après: le département).
+Article premier1) 1Les archives de l'Etat relèvent du Département de
+l'éducation, de la culture et des sports (ci-après: le département).
 2
 
 Elles sont conservées, administrées et mises en valeur par le service des
@@ -61,14 +64,9 @@ Art. 3
 
 Le service a notamment les tâches suivantes:
 
-RLN XV 26
-
-1
-
-442.21
 a) collecter, classer et conserver les archives de l'Etat;
-b) délivrer aux administrations et aux particuliers des copies ou des
-extraits de documents;
+b) délivrer aux administrations et aux particuliers des copies ou des extraits de
+documents;
 c) surveiller les archives des différents services de l'Etat, des institutions
 paraétatiques ainsi que celles des communes;
 d) publier des documents historiques concernant le canton de Neuchâtel;
@@ -76,46 +74,42 @@ e) gérer une bibliothèque administrative et une bibliothèque consacrée à
 l'histoire.
 2
 
-Le service peut édicter des directives concernant le préarchivage,
-l'archivage, le tri et l'élimination de documents, ainsi que la consultation
-des archives.
-Archives
-parallèles
+Le service peut édicter des directives concernant le préarchivage, l'archivage,
+le tri et l'élimination de documents, ainsi que la consultation des archives.
+RLN XV 26
+1)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
-Art. 4 Il ne peut être constitué d'archives parallèles aux archives de l'Etat
-avec des documents originaux, des doubles ou des copies qui devraient
-être versés à celles-ci.
+1
+
+442.21
+Archives parallèles Art. 4
+
+Il ne peut être constitué d'archives parallèles aux archives de l'Etat
+avec des documents originaux, des doubles ou des copies qui devraient être
+versés à celles-ci.
 
 CHAPITRE 2
 Préarchivage
 Principe
 
-Art. 5 1La chancellerie, les départements et les unités administratives qui
-leur sont subordonnées, les autorités judiciaires et les institutions
-paraétatiques préarchivent les documents périmés nés de leur activité ou
-dont la garde leur est confiée, en particulier:
+Art. 5 1La chancellerie, les départements et les unités administratives qui leur
+sont subordonnées, les autorités judiciaires et les institutions paraétatiques
+préarchivent les documents périmés nés de leur activité ou dont la garde leur
+est confiée, en particulier:
 a) les documents ayant servi à l'élaboration des lois et règlements (avantprojets, projets, procès-verbaux, rapports, observations, etc.);
 b) les dossiers judiciaires et administratifs;
 c) les registres;
-d) les autres documents de valeur permanente destinés
-conservation durable, quel qu'en soit le support matériel.
-
-à
-
-une
-
+d) les autres documents de valeur permanente destinés à une conservation
+durable, quel qu'en soit le support matériel.
 2
 
 Ils assurent la sécurité et la conservation des documents préarchivés.
 
 3
 
-Les fichiers sont au surplus soumis à la loi cantonale sur la protection de
-la personnalité, du 14 décembre 1982, et à son règlement d'exécution.
-
-2
-
-442.21
+Les fichiers sont au surplus soumis à la loi cantonale sur la protection de la
+personnalité, du 14 décembre 1982, et à son règlement d'exécution.
 Durée
 
 Art. 6
@@ -130,10 +124,10 @@ En matière judiciaire, elle est de:
 
 a) 50 ans pour les registres et les jugements et procès-verbaux conservés
 hors des dossiers;
-b) 50 ans pour les dossiers des tribunaux civils, lorsque la cause touche à
-la sphère intime des personnes, des autorités de tutelle et des tribunaux
-pénaux, à l'exception des causes relevant du tribunal de police ou
-jugées par le président de l'autorité tutélaire;
+b) 50 ans pour les dossiers des tribunaux civils, lorsque la cause touche à la
+sphère intime des personnes, des autorités de tutelle et des tribunaux
+pénaux, à l'exception des causes relevant du tribunal de police ou jugées
+par le président de l'autorité tutélaire;
 c) 30 ans pour les dossiers des juges d'instruction;
 d) 15 ans pour les dossiers du ministère public, s'agissant des affaires
 suspendues;
@@ -153,13 +147,16 @@ Archives
 Versement aux
 archives de l'Etat
 
-Art. 8 Au terme de leur préarchivage, les documents conservés sont
-versés aux archives de l'Etat accompagnés d'un bordereau.
+2
 
+Art. 8 Au terme de leur préarchivage, les documents conservés sont versés
+aux archives de l'Etat accompagnés d'un bordereau.
+
+442.21
 Destruction
 
-Art. 9 1Les documents qui ne présentent pas d'intérêt, selon l'avis du
-service des archives, sont détruits.
+Art. 9 1Les documents qui ne présentent pas d'intérêt, selon l'avis du service
+des archives, sont détruits.
 2
 
 La destruction intervient de façon à protéger les intérêts publics et privés.
@@ -168,13 +165,9 @@ CHAPITRE 4
 Consultation
 Principe
 
-Art. 10 1Les documents versés aux archives de l'Etat peuvent être
-consultés en tout temps par l'autorité ou le service dont ils émanent, ainsi
-que par la personne qu'ils concernent.
-3
-
-442.21
-
+Art. 10 1Les documents versés aux archives de l'Etat peuvent être consultés
+en tout temps par l'autorité ou le service dont ils émanent, ainsi que par la
+personne qu'ils concernent.
 2
 
 Ils sont accessibles au public 35 ans après le terme de leur préarchivage.
@@ -186,19 +179,16 @@ documents susceptibles de mettre en péril des intérêts publics ou privés
 prépondérants.
 4
 
-Il peut en outre limiter la communication de documents originaux pour
-assurer leur sauvegarde ou pour des raisons touchant à l'organisation de
-ses activités.
+Il peut en outre limiter la communication de documents originaux pour assurer
+leur sauvegarde ou pour des raisons touchant à l'organisation de ses activités.
 Travaux
 scientifiques
 
-1
-
-Art. 11 Pour autant que des garanties suffisantes soient données en ci
-qui concerne la protection des intérêts publics et privés, le département
-peut autoriser la consultation de documents versés aux archives de l'Etat,
-à des fins purement scientifiques, avant l'expiration du délai de 35 ans
-prévu à l'article précédent.
+Art. 11 1Pour autant que des garanties suffisantes soient données en ci qui
+concerne la protection des intérêts publics et privés, le département peut
+autoriser la consultation de documents versés aux archives de l'Etat, à des fins
+purement scientifiques, avant l'expiration du délai de 35 ans prévu à l'article
+précédent.
 2
 
 La demande de consultation est adressée au service, qui la transmet au
@@ -216,9 +206,9 @@ nécessaires à l'exécution de leur tâche.
 
 Prêts
 
-Art. 14 Sous réserve de réciprocité, des documents peuvent être prêtés
-aux archives, bibliothèques et musées, ainsi qu'à d'autres institutions
-analogues offrant les garanties nécessaires, sous leur responsabilité.
+Art. 14 Sous réserve de réciprocité, des documents peuvent être prêtés aux
+archives, bibliothèques et musées, ainsi qu'à d'autres institutions analogues
+offrant les garanties nécessaires, sous leur responsabilité.
 
 Recherches pour
 des particuliers
@@ -228,109 +218,103 @@ compte de particuliers sans l'accord du département.
 
 Droit de copie
 
-Art. 16 Les auteurs de publications faites à partir de documents des
-archives sont tenus d'en indiquer la source et d'en déposer un exemplaire
-auprès du service.
+Art. 16 Les auteurs de publications faites à partir de documents des archives
+sont tenus d'en indiquer la source et d'en déposer un exemplaire auprès du
+service.
 
-4
-
-442.21
 CHAPITRE 5
 Dispositions spéciales
 Etat civil
 
-Art. 17 1En matière d'état civil, la délivrance d'extraits incombe aux
-officiers d'état civil des arrondissements concernés.
+Art. 17 1En matière d'état civil, la délivrance d'extraits incombe aux officiers
+d'état civil des arrondissements concernés.
+3
+
+442.21
 2
 
-Pour le surplus, les archives de l'état civil sont soumises à l'ordonnance
-er
-1)
-sur l'état civil, du 1 juin 1953 et au règlement sur l'état civil, du 14
-2)
-décembre 1987 .
-Archives
-notariales
+Pour le surplus, les archives de l'état civil sont soumises à l'ordonnance sur
+l'état civil, du 1er juin 19532) et au règlement sur l'état civil, du 14 décembre
+19873).
+Archives notariales Art. 18
 
-Art. 18 Les archives notariales sont constituées par les dépôts effectués
-conformément à la loi sur le notariat, du 27 février 19733) et son règlement
-d'exécution, du 29 mai 19734).
+Les archives notariales sont constituées par les dépôts effectués
+conformément à la loi sur le notariat, du 27 février 19734) et son règlement
+d'exécution, du 29 mai 19735).
 
 CHAPITRE 6
 Dispositions financières
 Emoluments
 
-Art. 19 1Les travaux effectués par le service pour l'administration
-cantonale sont gratuits.
+Art. 19 1Les travaux effectués par le service pour l'administration cantonale
+sont gratuits.
 2
 
-Les travaux effectués pour d'autres collectivités publiques ou des
-particuliers sont facturés sur les bases suivantes:
+Les travaux effectués pour d'autres collectivités publiques ou des particuliers
+sont facturés sur les bases suivantes:
 Fr.
 
-a) heure .....................
+a) heure .............................
 
 40.–
 
-b) Copie de documents
+b) Copie de documents .....
 
-20.–
-
-ou selon le tarif horaire lorsque le
+20.– ou selon le tarif horaire lorsque le
 document présente des difficultés
 paléographiques ou linguistiques;
 
-c) photocopie A4 .......
+c) photocopie A4 ...............
 
-1.–
+1.– l'exemplaire
 
-l'exemplaire
+d) photocopie A3 ...............
 
-d) photocopie A3 .......
-
-3.–
-
-l'exemplaire
+3.– l'exemplaire
 
 3
 
-Les renseignements fournis et les recherches effectuées par le service
-sont gratuits s'ils ne nécessitent pas plus d'un quart d'heure de travail.
+Les renseignements fournis et les recherches effectuées par le service sont
+gratuits s'ils ne nécessitent pas plus d'un quart d'heure de travail.
 
-1)
-2)
-3)
-4)
-
-RSN 211.112.1
-RSN 212.120; actuellement R du 5 juillet 2000 (FO 2000 N° 52)
-RLN IV 303; actuellement L du 26 août 1996 (RSN 166.10)
-RSN 166.101; actuellement R du 22 décembre 1997
-
-5
-
-442.21
 CHAPITRE 7
 Voies de recours
 Objet
 
 Art. 20 Les décisions du service peuvent faire l'objet d'un recours au
 département, puis au Tribunal administratif, conformément à la loi sur la
-procédure et la juridiction administratives, du 27 juin 19795).
+procédure et la juridiction administratives, du 27 juin 19796).
 
 CHAPITRE 8
 Dispositions finales
 Abrogation
 
 Art. 21 Les dispositions suivantes sont abrogées:
-6)
+a) règlement des archives de l'Etat, du 3 décembre 19657);
+b) règlement sur la conservation et l'élimination des documents judiciaires, du
+20 janvier 19708);
 
-a) règlement des archives de l'Etat, du 3 décembre 1965 ;
-b) règlement sur la conservation et l'élimination des documents judiciaires,
-du 20 janvier 19707);
-c) règlement pour la conservation, le tri et l'élimination d'archives dans les
+2)
+3)
+4)
+5)
+6)
+7)
 8)
-services de l'Etat, du 9 septembre 1981 .
+
+4
+
+RSN 211.112.1
+RSN 212.120; actuellement R du 5 juillet 2000 (FO 2000 N° 52)
+RLN IV 303; actuellement L du 26 août 1996 (RSN 166.10)
+RSN 166.101; actuellement R du 22 décembre 1997
+RSN 152.130
+RLN III 624
+Non publié
+
+442.21
+c) règlement pour la conservation, le tri et l'élimination d'archives dans les
+services de l'Etat, du 9 septembre 19819).
 Entrée en vigueur
 
 Art. 22
@@ -344,14 +328,8 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
-6)
-7)
-8)
+9)
 
-6
+Non publié
 
-RSN 152.130
-RLN III 624
-Non publié
-Non publié
+5
