@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.12"
 title: "Arrêté fixant la liste des cépages autorisés dans le vignoble neuchâtelois"
 lang: "fr"
-version: "2002-06-17"
-source: "https://www.lexfind.ch/tolv/56450/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/56451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10625"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ juin
 Arrêté
 fixant la liste des cépages
 autorisés dans le vignoble neuchâtelois
+
+Etat au
+24 mai 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la viticulture, du 30 juin 19761);
@@ -40,6 +43,15 @@ Pinot gris
 Sauvignon
 cépage rouge:
 Pinot noir
+Art. 2 Pour l'élaboration de vins de pays conformément à l'article 372, alinéa
+2, de l'ODAl, outre les cépages mentionnés à l'article premier, les cépages
+suivants sont autorisés:
+cépages blancs:
+Charmont
+Viognier
+cépages rouges:
+Gamaret
+Garanoir
 
 FO 2002 No 45
 1)
@@ -52,15 +64,6 @@ RS 817.02
 1
 
 916.120.12
-Art. 2 Pour l'élaboration de vins de pays conformément à l'article 372,
-alinéa 2, de l'ODAl, outre les cépages mentionnés à l'article premier, les
-cépages suivants sont autorisés:
-cépages blancs:
-Charmont
-Viognier
-cépages rouges:
-Gamaret
-Garanoir
 Art. 3 1La plantation d'autres cépages à titre d'essai doit faire l'objet d'une
 requête auprès du service de la viticulture qui peut délivrer une autorisation
 provisoire.
@@ -70,18 +73,23 @@ Les conditions de production font l'objet de directives du service.
 
 3
 
-Les cépages autorisés à titre d'essai n'ont droit ni à l'AOC ni à l'appellation
-de provenance "vin de pays".
-Art. 4 Le Département de l'économie publique est chargé de l'exécution du
-présent arrêté.
+Les cépages autorisés à titre d'essai n'ont droit ni à l'AOC ni à l'appellation de
+provenance "vin de pays".
+Art. 44) Le Département de l'économie est chargé de l'exécution du présent
+arrêté.
 Art. 5
-2
 
 1
 
 Le présent arrêté entre en vigueur immédiatement.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+4)
+
 2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
