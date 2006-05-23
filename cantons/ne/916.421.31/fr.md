@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.421.31"
 title: "Arrêté fixant le tarif des indemnités versées aux inspecteurs du bétail de districts"
 lang: "fr"
-version: "1999-07-01"
-source: "https://www.lexfind.ch/tolv/60080/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/60082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11370"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 fixant le tarif des indemnités versées
 aux inspecteurs du bétail de districts
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 15, alinéa 2, du règlement concernant la police sanitaire des
 animaux, du 31 mars 19991);
@@ -29,7 +32,7 @@ arrête:
 Article premier Les inspecteurs du bétail sont indemnisés selon le tarif
 suivant:
 1. Indemnité annuelle de fonction
-Par inspecteur ........................................................................
+Par inspecteur ...........................................................................
 
 Fr.
 
@@ -37,12 +40,12 @@ Fr.
 
 Cette indemnité est versée par le service vétérinaire.
 2. Estivage
-Contrôle des animaux, des documents d'accompagnement, des
-registres et des alpages:
-Par alpage jusqu'à 30 bêtes ...................................................
-Par alpage jusqu'à 100 bêtes .................................................
-Par alpage de plus de 100 bêtes ............................................
-Frais de déplacement forfaitaire .............................................
+Contrôle des animaux, des documents d'accompagnement, des registres et
+des alpages:
+Par alpage jusqu'à 30 bêtes .....................................................
+Par alpage jusqu'à 100 bêtes ...................................................
+Par alpage de plus de 100 bêtes ..............................................
+Frais de déplacement forfaitaire ...............................................
 
 25.–
 40.–
@@ -50,6 +53,20 @@ Frais de déplacement forfaitaire .............................................
 15.–
 
 Ces montants sont à la charge des amodiataires.
+3. Vacations
+Pour les travaux indemnisés en fonction du temps:
+Par journée ...............................................................................
+Par demi-journée ......................................................................
+Par heure ..................................................................................
+
+120.—
+60.—
+25.—
+
+4. Indemnité de déplacement
+Les indemnités de repas et de déplacement sont celles qui sont allouées au
+personnel de l'Etat.
+Art. 2 Le présent arrêté entre en vigueur le 1er juillet 1999.
 
 FO 1999 No 52
 1)
@@ -60,23 +77,12 @@ RSN 152.150
 1
 
 916.421.31
-3. Vacations
-Pour les travaux indemnisés en fonction du temps:
-Par journée .............................................................................
-Par demi-journée ....................................................................
-Par heure ................................................................................
+Art. 33) Le Département de l'économie est chargé de l'exécution du présent
+arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la
+législation neuchâteloise.
 
-120.—
-60.—
-25.—
-
-4. Indemnité de déplacement
-Les indemnités de repas et de déplacement sont celles qui sont
-allouées au personnel de l'Etat.
-Art. 2 Le présent arrêté entre en vigueur le 1er juillet 1999.
-
-Art. 3 Le Département de l'économie publique est chargé de l'exécution
-du présent arrêté qui sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+3)
 
 2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
