@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.243.2"
 title: "Règlement concernant le certificat cantonal d'opérateur en mécanique"
 lang: "fr"
-version: "1990-08-15"
-source: "https://www.lexfind.ch/tolv/53003/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/53004/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9969"
 format: "pdf"
 ---
@@ -18,10 +18,13 @@ Règlement
 concernant le certificat cantonal
 d'opérateur en mécanique
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 55 et 57 de l'ordonnance I, du 14 janvier 1966 1), de la loi sur
-le travail;
-vu la loi cantonale sur la formation professionnelle, du 23 juin 1981 2);
+vu les articles 55 et 57 de l'ordonnance I, du 14 janvier 19661), de la loi sur le
+travail;
+vu la loi cantonale sur la formation professionnelle, du 23 juin 19812);
 sur la proposition du conseiller d'Etat, chef du département de l'Instruction
 publique,
 arrête:
@@ -35,32 +38,44 @@ début et durée de
 l'apprentissage
 
 Article premier
-en mécanique.
+mécanique.
 
 1
 
-La dénomination officielle de la profession est: opérateur
+La dénomination officielle de la profession est: opérateur en
 
 2
 
-L'opérateur en mécanique confectionne des pièces de mécanique. Il
-fabrique des pièces de série ou unitaires. Il assume les opérations de
-réglage, de contrôle et d'entretien. Cette formation constitue un premier
-niveau de qualification qui rend possible un raccordement menant à un
-certificat fédéral de capacité dans le secteur de la mécanique.
-
+L'opérateur en mécanique confectionne des pièces de mécanique. Il fabrique
+des pièces de série ou unitaires. Il assume les opérations de réglage, de
+contrôle et d'entretien. Cette formation constitue un premier niveau de
+qualification qui rend possible un raccordement menant à un certificat fédéral
+de capacité dans le secteur de la mécanique.
 3
 
 L'apprentissage dure deux ans. Son début coïncide avec celui de l'année
-scolaire de l'école professionnelle fréquentée. Il peut être conduit en école
-de métiers.
-
+scolaire de l'école professionnelle fréquentée. Il peut être conduit en école de
+métiers.
 Exigences posées
 à l'entreprise
 
-Art. 2 1Les apprentis ne peuvent être formés que par des entreprises à
-même de dispenser une formation selon le programme fixé à l'article 5.
+Art. 2 1Les apprentis ne peuvent être formés que par des entreprises à même
+de dispenser une formation selon le programme fixé à l'article 5.
+2
 
+Les entreprises n'exerçant pas d'activité dans l'une des disciplines inscrites au
+programme de formation selon l'article 5 ne peuvent former des apprentis que
+si elles s'engagent à leur faire acquérir dans une autre entreprise les
+connaissances professionnelles et les techniques de cette discipline. Le nom
+de la seconde entreprise ainsi que la désignation et la durée de la formation
+complémentaire figureront dans le contrat d'apprentissage.
+3
+
+Sont habilités à former des apprentis:
+
+– les opérateurs en mécanique qualifiés et les conducteurs de machine-outils
+qualifiés ayant une pratique professionnelle d'une durée minimale de trois
+années après l'obtention du certificat;
 RLN XV 94
 1)
 RS 822.111
@@ -70,32 +85,15 @@ RLN VIII 30; actuellement L du 22 février 2005 (RS 414.10)
 1
 
 414.243.2
-2
-
-Les entreprises n'exerçant pas d'activité dans l'une des disciplines inscrites
-au programme de formation selon l'article 5 ne peuvent former des
-apprentis que si elles s'engagent à leur faire acquérir dans une autre
-entreprise les connaissances professionnelles et les techniques de cette
-discipline. Le nom de la seconde entreprise ainsi que la désignation et la
-durée de la formation complémentaire figureront dans le contrat
-d'apprentissage.
-
-3
-
-Sont habilités à former des apprentis:
-
-– les opérateurs en mécanique qualifiés et les conducteurs de machineoutils qualifiés ayant une pratique professionnelle d'une durée minimale
-de trois années après l'obtention du certificat;
 – les mécaniciens qualifiés, les mécaniciens de précision qualifiés, les
-ouvriers qualifiés des professions connexes de la métallurgie titulaires
-d'un certificat fédéral de capacité obtenu après un apprentissage de
-quatre années.
+ouvriers qualifiés des professions connexes de la métallurgie titulaires d'un
+certificat fédéral de capacité obtenu après un apprentissage de quatre
+années.
 4
 
 L'autorité cantonale décide de l'aptitude des entreprises à former des
 apprentis. Les dispositions générales de la loi concernant la formation des
 apprentis sont réservées.
-
 Nombre maximal
 d'apprentis
 
@@ -115,20 +113,16 @@ deux apprentis,
 si elle occupe en permanence au moins deux
 professionnels;
 
-un apprenti en sus
+Un apprenti en sus
 
-pour chaque
-professionnels
+pour chaque groupe supplémentaire de trois
+professionnels occupés en permanence dans
 l'entreprise.
-
-groupe supplémentaire de trois
-occupés en permanence dans
 
 2
 
-Sont réputés professionnels au sens de l'alinéa 1 les personnes qualifiées
-à l'article 2, alinéa 3.
-
+Sont réputés professionnels au sens de l'alinéa 1 les personnes qualifiées à
+l'article 2, alinéa 3.
 3
 
 L'entreprise veille à engager les apprentis à intervalles réguliers, afin de les
@@ -137,20 +131,15 @@ répartir de manière égale sur les années d'apprentissage.
 B. Programme de formation dans l'entreprise
 Dispositions
 
-2
-
-Art. 4 1L'entreprise assigne à l'apprenti, dès le début de l'apprentissage,
-un poste de travail convenable et met à sa disposition les installations et
-outils nécessaires. Le contrat d'apprentissage règle l'acquisition des outils
+Art. 43) 1L'entreprise assigne à l'apprenti, dès le début de l'apprentissage, un
+poste de travail convenable et met à sa disposition les installations et outils
+nécessaires. Le contrat d'apprentissage règle l'acquisition des outils
 personnels.
-
-414.243.2
 2
 
-L'apprenti prend exemple sur le maître d'apprentissage en ce qui concerne
-la bonne tenue, la propreté, l'ordre, l'application, la précision dans le travail
-et la conscience professionnelle.
-
+L'apprenti prend exemple sur le maître d'apprentissage en ce qui concerne la
+bonne tenue, la propreté, l'ordre, l'application, la précision dans le travail et la
+conscience professionnelle.
 3
 
 Afin de développer son habileté professionnelle, l'apprenti répète à certains
@@ -158,31 +147,33 @@ intervalles les mêmes travaux pratiques. On le forme de telle sorte qu'il soit
 capable, au terme de son apprentissage, de s'acquitter seul et en un temps
 convenable de tous les travaux pratiques énumérés dans le programme de
 formation.
-
 4
 
 L'apprenti est mis en garde, en temps utile, contre les risques d'accident et
 d'atteinte à la santé inhérents aux divers travaux. Il reçoit à son entrée en
-apprentissage les prescriptions et les recommandations y relatives, qui lui
-sont expliquées.
-
+apprentissage les prescriptions et les recommandations y relatives, qui lui sont
+expliquées.
 5
 
 Le maître d'apprentissage établit périodiquement, mais en règle générale
-chaque semestre, un rapport (le Service de la formation technique et
-professionnelle fournit sur demande les formules servant à consigner le
-rapport de formation) sur le niveau de formation de l'apprenti et s'entretient
-avec lui.
-
+chaque semestre, un rapport (le Service de la formation professionnelle fournit
+sur demande les formules servant à consigner le rapport de formation) sur le
+niveau de formation de l'apprenti et s'entretient avec lui.
 6
 
 L'article 5 du programme de formation énumère des activités qui selon les
-articles 54 et 55 de l'Ordonnance I concernant l'exécution de la loi fédérale
-sur le travail, sont interdites à des jeunes gens de moins de seize ans.
-L'exercice de ces activités est néanmoins autorisée par le présent
-règlement, dans le cadre de la formation professionnelle, en vertu de
-l'article 57 de la même ordonnance.
+articles 54 et 55 de l'Ordonnance I concernant l'exécution de la loi fédérale sur
+le travail, sont interdites à des jeunes gens de moins de seize ans. L'exercice
+de ces activités est néanmoins autorisée par le présent règlement, dans le
+3)
 
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+414.243.2
+cadre de la formation professionnelle, en vertu de l'article 57 de la même
+ordonnance.
 Travaux pratiques
 et connaissances
 professionnelles
@@ -190,25 +181,20 @@ professionnelles
 Art. 5 1Les objectifs généraux définissent dans leurs grandes lignes les
 connaissances et l'habileté manuelle exigées de l'apprenti au terme de
 chacune des étapes de sa formation. Les objectifs particuliers précisent les
-objectifs généraux. L'ordre des objectifs généraux et des objectifs
-particuliers mentionnés ci-après n'est pas obligatoire.
+objectifs généraux. L'ordre des objectifs généraux et des objectifs particuliers
+mentionnés ci-après n'est pas obligatoire.
 2
 
 Objectifs généraux:
 
-– manier de façon à éviter tout accident, les outils à main destinés à
-l'usinage du métal avec ou sans enlèvement de copeaux;
-– posséder les aptitudes et les connaissances fondamentales requises
-pour mesurer, pointer, scier et ébavurer;
-– posséder les aptitudes et les connaissances fondamentales requises
-pour utiliser et entretenir les machines-outils;
-– posséder les connaissances fondamentales sur les outils et les
-dispositifs auxiliaires de serrage et de guidage pour permettre une
-fabrication correcte;
-
-3
-
-414.243.2
+– manier de façon à éviter tout accident, les outils à main destinés à l'usinage
+du métal avec ou sans enlèvement de copeaux;
+– posséder les aptitudes et les connaissances fondamentales requises pour
+mesurer, pointer, scier et ébavurer;
+– posséder les aptitudes et les connaissances fondamentales requises pour
+utiliser et entretenir les machines-outils;
+– posséder les connaissances fondamentales sur les outils et les dispositifs
+auxiliaires de serrage et de guidage pour permettre une fabrication correcte;
 – appliquer les techniques et connaissances acquises en exécutant des
 travaux tirés du programme de formation et de la production.
 3
@@ -217,51 +203,50 @@ Objectifs particuliers pour chaque domaine:
 
 a) Formation de base pour la transformation des matériaux
 Généralités
-– Désigner correctement les outils, les dispositifs et les machines
-d'usage courant, les manier, les entretenir et les ranger selon les
-techniques de travail.
+– Désigner correctement les outils, les dispositifs et les machines d'usage
+courant, les manier, les entretenir et les ranger selon les techniques de
+travail.
 – Expliquer la structure, le fonctionnement, l'utilisation et l'entretien des
 outils, des dispositifs et des machines.
-– Citer les prescriptions en vigueur sur la prévention des accidents et
-s'y conformer; appliquer les mesures visant à prévenir les atteintes à
-la santé, les incendies ainsi que la détérioration de l'environnement.
+– Citer les prescriptions en vigueur sur la prévention des accidents et s'y
+conformer; appliquer les mesures visant à prévenir les atteintes à la
+santé, les incendies ainsi que la détérioration de l'environnement.
 Mesures et contrôles
 – Utiliser avec sûreté les outils de mesure et de contrôle qui servent à
-déterminer les longueurs, les formes, les positions, les angles, la
-planéité et la qualité des surfaces.
+déterminer les longueurs, les formes, les positions, les angles, la planéité
+et la qualité des surfaces.
 – Désigner et expliquer les outils de mesure et les moyens de contrôle.
 Traçage et marquage
-– Tracer et marquer à l'aide de l'équerre, de la règle, de la pointe à
-tracer, du compas, du pointeau et d'autres moyens auxiliaires
-appropriés des pièces brutes et des pièces usinées; déterminer des
-centres et des limites d'usinage.
+– Tracer et marquer à l'aide de l'équerre, de la règle, de la pointe à tracer,
+du compas, du pointeau et d'autres moyens auxiliaires appropriés des
+pièces brutes et des pièces usinées; déterminer des centres et des
+limites d'usinage.
 – Graver ou frapper des chiffres et des lettres.
 Usinage à la main avec et sans enlèvement de copeaux
 – Scier selon traçage des pièces de faible épaisseur.
 – Limer pour ébavurer et chanfreiner.
 – Fileter et tarauder à la main des filetages extérieurs et intérieurs.
 Traitement thermique
-– Expliquer les procédés de traitements thermiques, recuire et tremper.
-
-4
+3
 
 414.243.2
+– Expliquer les procédés de traitements thermiques, recuire et tremper.
 b) Formation sur machines-outils
 Généralités
 – Expliquer le maniement et l'entretien courant des machines outils.
 – Citer les mesures visant à prévenir les accidents et les appliquer.
-– Expliquer la structure et le mode opératoire des machines-outils et
-des outils de coupe, désigner les angles de coupe et les classer selon
-les matériaux à usiner.
+– Expliquer la structure et le mode opératoire des machines-outils et des
+outils de coupe, désigner les angles de coupe et les classer selon les
+matériaux à usiner.
 – Régler et entretenir les machines-outils et les dispositifs.
 – Régler et serrer les pièces à usiner.
 – Désigner, choisir, serrer et régler les outils.
-– Veiller au refroidissement suffisant des outils et des pièces à usiner et
-à l'évacuation des copeaux.
-– Choisir et régler selon les prescriptions la vitesse de coupe, l'avance
-et la profondeur du copeau.
-– Localiser les défauts causés par un emploi mal approprié des outils,
-des machines-outils et des dispositifs et les éliminer.
+– Veiller au refroidissement suffisant des outils et des pièces à usiner et à
+l'évacuation des copeaux.
+– Choisir et régler selon les prescriptions la vitesse de coupe, l'avance et la
+profondeur du copeau.
+– Localiser les défauts causés par un emploi mal approprié des outils, des
+machines-outils et des dispositifs et les éliminer.
 Perçage, lamage et alésage
 –
 –
@@ -284,19 +269,15 @@ Production simple.
 Tournage
 – Exécuter le tournage extérieur à l'aide de pinces de serrage, de
 mandrins et d'arbres d'usinage et d'entre-pointes (tourner cylindrique,
-tourner des surfaces planes et cylindriques, tourner des épaulements
-et des saignées).
+tourner des surfaces planes et cylindriques, tourner des épaulements et
+des saignées).
 – Exécuter le tournage intérieur à l'aide de pinces de serrage et de
 mandrins à mors (percer, aléser avec et sans épaulements, saigner).
 – Exécuter le tournage avec lunette fixe et lunette à suivre.
-
-5
-
-414.243.2
 – Exécuter le taillage de filetages intérieurs et extérieurs (métriques,
 Whitworth, trapézoïdaux simples et multiples, droits et gauches, etc.).
-– Exécuter le tournage de cônes extérieurs et intérieurs par
-déplacement du chariot porte-outils, l'ajustage de cônes.
+– Exécuter le tournage de cônes extérieurs et intérieurs par déplacement
+du chariot porte-outils, l'ajustage de cônes.
 – Exécuter du moletage.
 – Production simple.
 Fraisage
@@ -304,9 +285,11 @@ Fraisage
 faces intérieures horizontales et verticales, de rainures, de divisions et
 de profils.
 – Exécuter le fraisage de faces sous un angle déterminé.
-– Exécuter le fraisage sur plateau circulaire et le fraisage avec un
-diviseur.
+– Exécuter le fraisage sur plateau circulaire et le fraisage avec un diviseur.
 – Production simple.
+4
+
+414.243.2
 Rectifiage
 – Travailler avec une planeuse.
 – Travailler sur une rectifieuse extérieure et intérieure.
@@ -314,9 +297,9 @@ Rectifiage
 c) Formation à l'école professionnelle
 Généralités
 
-Art. 6 L'école professionnelle dispense l'enseignement obligatoire
+Art. 64) L'école professionnelle dispense l'enseignement obligatoire
 conformément au programme d'enseignement professionnel établi par le
-département de l'Instruction publique.
+Département de l'éducation, de la culture et des sports.
 
 CHAPITRE 2
 Conditions de promotion – Examen intermédiaire
@@ -332,11 +315,6 @@ année d'apprentissage.
 Cet examen comporte une partie théorique organisée par l'école
 professionnelle et une épreuve de pratique organisée par les maîtres
 d'apprentissage.
-
-6
-
-414.243.2
-
 3
 
 La note attribuée à la partie pratique est affectée du coefficient deux.
@@ -344,25 +322,23 @@ La note attribuée à la partie pratique est affectée du coefficient deux.
 4
 
 La note attribuée à la partie théorique est égale à la moyenne obtenue en
-prenant la note de l'examen des connaissances professionnelles (calculée
-au centième et arrondie au dixième) et de celle de l'école (calculée au
-centième et arrondie au dixième). La note de l'école correspond à la
-moyenne des notes semestrielles obtenues dans toutes les disciplines
-suivantes qui figurent dans le bulletin: mathématiques, dessin, technologie,
-connaissance des matériaux, commande numérique.
-
+prenant la note de l'examen des connaissances professionnelles (calculée au
+centième et arrondie au dixième) et de celle de l'école (calculée au centième et
+arrondie au dixième). La note de l'école correspond à la moyenne des notes
+semestrielles obtenues dans toutes les disciplines suivantes qui figurent dans
+le bulletin: mathématiques, dessin, technologie, connaissance des matériaux,
+commande numérique.
 5
 
-La culture générale est évaluée sur la base d'une moyenne annuelle
-résultant des moyennes semestrielles des notes obtenues dans les
-branches enseignées. Chaque branche est prise en considération. Cette
-moyenne se calcule au centième et est arrondie au dixième.
-
+La culture générale est évaluée sur la base d'une moyenne annuelle résultant
+des moyennes semestrielles des notes obtenues dans les branches
+enseignées. Chaque branche est prise en considération. Cette moyenne se
+calcule au centième et est arrondie au dixième.
 6
 
 La promotion en seconde année ne peut avoir lieu que si l'apprenti obtient
-une note de 4 au minimum pour l'épreuve pratique et une moyenne
-générale supérieur ou égale à 4.
+une note de 4 au minimum pour l'épreuve pratique et une moyenne générale
+supérieur ou égale à 4.
 
 CHAPITRE 3
 Examen de fin d'apprentissage
@@ -376,52 +352,51 @@ d'enseignement.
 
 Le canton organise l'examen.
 
+4)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+5
+
+414.243.2
 Déroulement
 
 Art. 9 1L'examen a lieu dans l'entreprise où s'est fait l'apprentissage, dans
-une autre entreprise qui s'y prête ou dans une école professionnelle.
-L'apprenti dispose d'un poste de travail et des installations nécessaires. En
-le convoquant à l'examen, on lui remettra un programme des examens et on
-lui indiquera les outils, le matériel et les moyens auxiliaires qu'il doit
-apporter.
+une autre entreprise qui s'y prête ou dans une école professionnelle. L'apprenti
+dispose d'un poste de travail et des installations nécessaires. En le
+convoquant à l'examen, on lui remettra un programme des examens et on lui
+indiquera les outils, le matériel et les moyens auxiliaires qu'il doit apporter.
 2
 
 L'apprenti ne prend connaissance des sujets d'examen qu'au début de
 l'épreuve, il reçoit au besoin les explications nécessaires. La documentation
-pour l'examen contiendra également les temps alloués aux travaux et qui
-sont déterminants pour leur appréciation. Avant que le travail ne
-commence, on avertira l'apprenti des conséquences que peut avoir pour lui
-un dépassement de ces temps.
-
-7
-
-414.243.2
+pour l'examen contiendra également les temps alloués aux travaux et qui sont
+déterminants pour leur appréciation. Avant que le travail ne commence, on
+avertira l'apprenti des conséquences que peut avoir pour lui un dépassement
+de ces temps.
 Experts
 
 Art. 10 1Le canton nomme les experts. La préférence est donnée aux
 personnes qui ont suivi un cours d'experts.
 2
 
-Afin de pouvoir porter un jugement objectif et complet sur les prestations
-du candidat, les experts veillent à ce que celui-ci dispose de suffisamment
-de temps pour exécuter les travaux prescrits. Ils informent que la note 1
-sera attribuée à tout travail non exécuté.
-
+Afin de pouvoir porter un jugement objectif et complet sur les prestations du
+candidat, les experts veillent à ce que celui-ci dispose de suffisamment de
+temps pour exécuter les travaux prescrits. Ils informent que la note 1 sera
+attribuée à tout travail non exécuté.
 3
 
-Un expert au moins surveille constamment et consciencieusement
-l'exécution des travaux d'examen. Il consigne par écrit ses observations sur
-le déroulement de l'épreuve.
-
+Un expert au moins surveille constamment et consciencieusement l'exécution
+des travaux d'examen. Il consigne par écrit ses observations sur le
+déroulement de l'épreuve.
 4
 
 Deux experts au moins apprécient les travaux exécutés et procèdent à
 l'examen oral des connaissances professionnelles.
-
 5
 
-Les experts examinent les candidats calmement et avec bienveillance.
-Leurs remarques doivent être objectives.
+Les experts examinent les candidats calmement et avec bienveillance. Leurs
+remarques doivent être objectives.
 
 B. Branches et matières d'examen
 Branches
@@ -433,39 +408,39 @@ Art. 11
 
 L'examen porte sur les branches suivantes:
 
-a) travaux pratiques ...................................................
+a) travaux pratiques ......................................................
 
 de 32 à 40 heures;
 
-b) connaissances professionnelles ............................
+b) connaissances professionnelles ...............................
 
 environ 6 heures;
 
-c) culture générale (selon le règlement du 1er juin 1978 concernant la
-branche de culture générale à l'examen de fin d'apprentissage des
-professions de l'industrie et de l'artisanat).
+er
+
+c) culture générale (selon le règlement du 1 juin 1978 concernant la branche
+de culture générale à l'examen de fin d'apprentissage des professions de
+l'industrie et de l'artisanat).
 2
 
 Les jours durant lesquels se déroulent les examens des travaux pratiques
 doivent être consécutifs.
-
 Matière d'examen
 
-Art. 12 Les exigences posées aux candidats lors de l'examen doivent
-rester dans les limites des objectifs généraux énumérés à l'article 5 et dans
-le programme d'enseignement professionnel. Les objectifs particuliers
-servent à fixer les sujets d'examen.
+Art. 12 Les exigences posées aux candidats lors de l'examen doivent rester
+dans les limites des objectifs généraux énumérés à l'article 5 et dans le
+programme d'enseignement professionnel. Les objectifs particuliers servent à
+fixer les sujets d'examen.
 a) Travaux pratiques
-L'apprenti exécute seul les travaux suivants correspondant à sa
-profession.
+L'apprenti exécute seul les travaux suivants correspondant à sa profession.
 Exécution de travaux d'usinage de pièces unitaires et de série.
 b) Connaissances professionnelles
 
-8
+6
 
 414.243.2
-L'examen se déroule oralement par écrit, selon le système des réponses
-au choix ou d'après une combinaison de ces trois formes. On utilise du
+L'examen se déroule oralement par écrit, selon le système des réponses au
+choix ou d'après une combinaison de ces trois formes. On utilise du
 matériel de démonstration.
 L'examen porte sur les domaines suivants:
 1. Bases de la production:
@@ -478,7 +453,6 @@ générales;
 3. Dessin (env. 3 h.):
 – croquis d'après modèle ou indications;
 – lecture de dessins.
-
 c) Appréciation des travaux et détermination des notes
 Appréciation des
 travaux
@@ -500,41 +474,36 @@ travailler du candidat:
 b) Branche: Connaissances professionnelles
 2
 
-Le résultat de l'examen s'exprime par une note de branche qui est calculée
-en prenant directement la moyenne des notes attribuées selon un système
-de points à chacune des questions posées ou qui résulte de l'estimation des
+Le résultat de l'examen s'exprime par une note de branche qui est calculée en
+prenant directement la moyenne des notes attribuées selon un système de
+points à chacune des questions posées ou qui résulte de l'estimation des
 points d'appréciations suivants:
-
 1. base de la production;
 2. connaissances professionnelles générales;
 3. dessin.
-
-9
-
-414.243.2
 3
 
 Les travaux pratiques doivent être si possible exécutés intégralement. Si le
 temps alloué pour l'exécution est dépassé, on tiendra compte du temps
 supplémentaire employé pour déterminer la note de branche.
-
 4
 
 Si une note de branche est calculée en prenant la moyenne des points
 attribués à toutes les questions, elle est décernée selon les critères fixés à
 l'article 14. Si cette même note résulte de l'estimation des points
 d'appréciation, les notes de ces points sont également attribuées
-conformément à l'article 14. Dans ce cas, la note de la branche est la
-moyenne des notes se rapportant aux différents points d'appréciation; elle
-est arrondie à une décimale près.
-
+conformément à l'article 14. Dans ce cas, la note de la branche est la moyenne
+des notes se rapportant aux différents points d'appréciation; elle est arrondie à
+une décimale près.
 5
 
-Si, pour déterminer la note se rapportant à un point d'appréciation, on fait
-au préalable usage de notes auxiliaires, celles-ci seront établies compte
-tenu de l'importance des travaux auxquels elles se réfèrent dans l'ensemble
-du point d'appréciation.
+Si, pour déterminer la note se rapportant à un point d'appréciation, on fait au
+préalable usage de notes auxiliaires, celles-ci seront établies compte tenu de
+l'importance des travaux auxquels elles se réfèrent dans l'ensemble du point
+d'appréciation.
+7
 
+414.243.2
 Notes
 
 Art. 14 1La valeur des travaux exécutés est indiquée par des notes
@@ -567,61 +536,59 @@ faible, incomplet
 très faible
 inutilisable ou non exécuté.
 
-Art. 15 1Une note globale indique le résultat de l'examen de fin
+Art. 15 1Une note globale indique le résultat de l'examen de
 d'apprentissage, elle se calcule d'après les notes de branches suivantes:
+
+fin
+
 – travaux pratiques (compte double);
 – connaissances professionnelles selon l'alinéa 4;
 – culture générale.
 2
 
-La note globale correspond à la somme des notes de branches, divisée par
-4; elle est arrondie à une décimale près.
-
+La note globale correspond à la somme des notes de branches, divisée par 4;
+elle est arrondie à une décimale près.
 3
 
 Le candidat a réussi l'examen si la note de travaux pratiques et la note
 globale qu'il a obtenues sont égales ou supérieures à 4.
-
 4
 
 La note de la branche connaissances professionnelles est égale à la
 moyenne obtenue en prenant la note de l'examen des connaissances
-
-10
-
-414.243.2
-professionnelles (calculée au centième et arrondie au dixième) et de celle
-de l'école (calculée au centième et arrondie au dixième). La note de l'école
-correspond à la moyenne des notes semestrielles obtenues en seconde
-année dans toutes les disciplines suivantes qui figurent dans le bulletin:
-mathématiques, dessin, technologie, connaissance des matériaux,
-commande numérique.
+professionnelles (calculée au centième et arrondie au dixième) et de celle de
+l'école (calculée au centième et arrondie au dixième). La note de l'école
+correspond à la moyenne des notes semestrielles obtenues en seconde année
+dans toutes les disciplines suivantes qui figurent dans le bulletin:
+mathématiques, dessin, technologie, connaissance des matériaux, commande
+numérique.
 Rapport des
 experts et feuille
 d'examen
 
 Art. 16 1Lorsqu'un candidat affirme ne pas avoir acquis certaines
 connaissances professionnelles fondamentales ni avoir été initié à des
-techniques de travail élémentaires, les experts ne tiennent pas compte de
-ses déclarations; ils les consignent toutefois dans leur rapport.
+techniques de travail élémentaires, les experts ne tiennent pas compte de ses
+déclarations; ils les consignent toutefois dans leur rapport.
 2
 
 Lorsque l'examen révèle des lacunes dans la formation professionnelle ou
 scolaire du candidat, les experts en font mention sur la feuille d'examen et y
 précisent leurs constatations.
-
 3
 
 Le rapport et la feuille d'examen sont signés par les experts et remis sans
 délai à l'autorité cantonale.
-
 Certificat de
 capacité
 
-Art. 17 Le candidat qui a réussi l'examen de fin d'apprentissage reçoit le
-certificat cantonal de capacité et est autorisé à porter l'appellation
-légalement protégée d' "opérateur en mécanique".
+8
 
+Art. 17 Le candidat qui a réussi l'examen de fin d'apprentissage reçoit le
+certificat cantonal de capacité et est autorisé à porter l'appellation légalement
+protégée d' "opérateur en mécanique".
+
+414.243.2
 CHAPITRE 4
 Dispositions financières
 Subventions
@@ -645,18 +612,14 @@ CHAPITRE 5
 Dispositions finales
 Voies de recours
 
-Art. 20 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours auprès du département de l'Instruction publique.
-11
-
-414.243.2
-
+Art. 205) 1Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
+des sports.
 2
 
 Le recours doit être adressé par écrit, dans les vingt jours, dès la
 communication de la décision.
-
-Le règlement du 17 août 1988 3), concernant le certificat cantonal
+Le règlement du 17 août 19886), concernant le certificat cantonal
 d'opérateur sur machines à commande numérique est abrogé.
 
 Abrogation du droit Art. 21
@@ -665,22 +628,24 @@ en vigueur
 Dispositions
 transitoires
 
-Art. 22 Les apprentis ayant commencé leur formation avant le 1er juillet
-1990 l'achèvent conformément à l'ancien règlement. Toutefois, s'ils le
-désirent, ils peuvent sur demande écrite terminer leur formation selon le
-présent règlement.
+Art. 22 Les apprentis ayant commencé leur formation avant le 1er juillet 1990
+l'achèvent conformément à l'ancien règlement. Toutefois, s'ils le désirent, ils
+peuvent sur demande écrite terminer leur formation selon le présent
+règlement.
 
 Entrée en vigueur
 
-Art. 23 1Le présent règlement entre en vigueur au début de l'année
-scolaire 1990–1991.
+Art. 23 1Le présent règlement entre en vigueur au début de l'année scolaire
+1990–1991.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
+5)
+6)
 
-12
-
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RLN XIII 444
+
+9
