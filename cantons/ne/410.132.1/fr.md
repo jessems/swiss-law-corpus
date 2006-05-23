@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.132.1"
 title: "Arrêté concernant les grilles horaires de la nouvelle maturité gymnasiale"
 lang: "fr"
-version: "1998-08-01"
-source: "https://www.lexfind.ch/tolv/62844/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/62845/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11929"
 format: "pdf"
 ---
@@ -18,19 +18,18 @@ Arrêté
 concernant les grilles horaires
 de la nouvelle maturité gymnasiale
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
 vu le règlement général des lycées cantonaux, du 13 mai 19971);
 vu l'ordonnance fédérale de reconnaissance des certificats de maturités
-2)
-cantonaux, du 15 février 1995 ;
-vu le règlement de reconnaissance des certificats de maturités cantonaux
-de la Conférence suisse des directeurs cantonaux de l'instruction publique,
-3)
-du 16 janvier 1995 ;
-4)
-
-vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 1984 ;
+cantonaux, du 15 février 19952);
+vu le règlement de reconnaissance des certificats de maturités cantonaux de la
+Conférence suisse des directeurs cantonaux de l'instruction publique, du 16
+janvier 19953);
+vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19844);
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
 publique et des affaires culturelles,
 arrête:
@@ -38,13 +37,17 @@ arrête:
 Article premier La grille cadre unique des lycées cantonaux est adoptée
 ainsi que les grilles des Lycées Denis-de-Rougemont, Blaise-Cendrars et
 Jean-Piaget.
-
 Art. 2 Les grilles ainsi que le commentaire explicatif font partie du présent
 arrêté et lui sont annexés.
-
 Art. 3 Les nouvelles grilles horaires sont introduites au début de l'année
 scolaire 1998–1999 au degré 9 de la scolarité obligatoire. Elles entrent
 progressivement en vigueur les années suivantes.
+Art. 45) 1Le Département de l'éducation, de la culture et des sports est chargé
+de l'application du présent arrêté.
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 FO 1997 No 51
 1)
@@ -55,29 +58,23 @@ RSN 413.11
 RSN 410.132
 4)
 RSN 410.131
+5)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 410.132.1
-Art. 4 1Le Département de l'instruction publique et des affaires culturelles
-est chargé de l'application du présent arrêté.
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
 GRILLES HORAIRES DES LYCEES NEUCHATELOIS
 Commentaires et explications
-
-1. Les grilles horaires des trois Lycées cantonaux s'inscrivent dans une
-grille cadre unique (GCU) destinée à garantir la cohérence et
-l'harmonisation des cursus prévus dans chacun des établissements.
+1. Les grilles horaires des trois Lycées cantonaux s'inscrivent dans une grille
+cadre unique (GCU) destinée à garantir la cohérence et l'harmonisation des
+cursus prévus dans chacun des établissements.
 2. Conformément à l'ORRM, ces grilles portent sur les quatre années de
 programme qui précèdent la maturité gymnasiale (niveau 9, intégré à
 l'Ecole secondaire, et niveaux 10, 11, 12 subséquents). La grille cadre
 (GCU) prévoit des fourchettes étroites, avec des valeurs de référence
-indiquées par une *, dans lesquelles se tiennent les grilles des Lycées.
-Le total général pour les élèves, dans les profils avec Mathématiques de
+indiquées par une *, dans lesquelles se tiennent les grilles des Lycées. Le
+total général pour les élèves, dans les profils avec Mathématiques de
 niveau 1, se situe entre 130 et 133 périodes.
 3. L'élève compose son programme en suivant:
 –
@@ -92,33 +89,18 @@ niveau 1, se situe entre 130 et 133 périodes.
 
 4. Cet ensemble est complété par un enseignement d'éducation physique,
 d'économie familiale (degré 9) et telle ou telle discipline propre au Lycée
-(par exemple l'informatique). Conformément à la réglementation suisse,
-la même discipline ne peut être retenue à la fois comme option
-spécifique et comme option complémentaire. De même, une langue
-étudiée comme DF ne peut être choisie en OS. Le choix de la musique
-ou des arts visuels comme OS exclut celui du sport comme OC.
+(par exemple l'informatique). Conformément à la réglementation suisse, la
+même discipline ne peut être retenue à la fois comme option spécifique et
+comme option complémentaire. De même, une langue étudiée comme DF
+ne peut être choisie en OS. Le choix de la musique ou des arts visuels
+comme OS exclut celui du sport comme OC.
 5. Le canton de Neuchâtel a élaboré une offre de formation qui prend
 largement en compte les possibilités prévues par la nouvelle maturité
-suisse. Dans la plupart des cas, il est possible de choisir entre deux
-niveaux de mathématiques (niveau 1 / niveau 2). Le tableau qui suit
-résume les choix possibles et les moments auxquels ils interviennent.
-
-2
-
-410.132.1
+suisse. Dans la plupart des cas, il est possible de choisir entre deux niveaux
+de mathématiques (niveau 1 / niveau 2). Le tableau qui suit résume les
+choix possibles et les moments auxquels ils interviennent.
 7 Disciplines
-
-1 Option
-
-1 Option
-
 fondamentales (DF)
-
-spécifique (OS)
-
-complémentaire
-(OC)
-
 1. Français
 2. Allemand ou italien
 3. Italien ou anglais
@@ -130,10 +112,18 @@ expérimentales
 chimie)
 6. Sciences humaines
 (philosophie, histoire,
-géographie, économie
-et droit)
+géographie,
+économie et droit)
 7. Arts visuels ou
 musique
+
+2
+
+1 Option
+spécifique (OS)
+
+1 Option
+complémentaire (OC)
 
 A choisir parmi
 
@@ -160,61 +150,52 @@ mathématiques
 e. Histoire
 f. Géographie
 g. Philosophie
-h. Economie et
-droit
+h. Economie et droit
 i. Sport
 
+410.132.1
 Les choix interviennent selon le calendrier suivant:
 DF
+degré 9:
+anglais/italien/grec
+
+degré 10:
+allemand/italien
+arts vis./musique
 
 OS
 
-degré 9:
-• anglais/italien/grec
-
-degré 9: 4 possibilités
-• latin
-• italien ou anglais
-ou espagnol
-• sci. expériment. +
-maths
-• sciences humaines
-
-degré 10:
-• allemand/italien
-• arts vis./musique
-
-degré 10:
-• selon tableau cidevant
-
 OC
 
+degré 9: 4 possibilités
+latin
+italien ou anglais
+ou espagnol
+sci. expériment. + maths
+sciences humaines
+degré 10:
+selon tableau ci-devant
+
 degré 11:
-• selon tableau cidevant
+selon tableau ci-devant
 
-6. Lorsqu'une même discipline est enseignée en discipline fondamentale
-(DF) et en option spécifique (OS), les heures disponibles en OS
-s'ajoutent à celles attribuées en DF. L'addition des périodes permet
-ainsi de prévoir, pour l'option, un programme distinct de celui de la
-discipline fondamentale.
+6. Lorsqu'une même discipline est enseignée en discipline fondamentale (DF)
+et en option spécifique (OS), les heures disponibles en OS s'ajoutent à
+celles attribuées en DF. L'addition des périodes permet ainsi de prévoir,
+pour l'option, un programme distinct de celui de la discipline fondamentale.
 7. Quant à elle, l'option complémentaire (OC) diversifie le programme ou le
-complète lorsque la discipline existe aussi en discipline fondamentale
-(DF).
+complète lorsque la discipline existe aussi en discipline fondamentale (DF).
 8. Sauf dans quelques cas de non-faisabilité, il n'y a pas de choix liés.
-Toutefois, l'allemand ne peut être abandonné au profit de l'italien (à
-partir du degré 10) que si l'élève peut attester d'une base dans cette
-langue ou si, moyennant un changement d'OS à l'entrée au Lycée, il a
-3
-
-410.132.1
-suivi une année d'italien au degré 9. Les incompatibilités réglementaires
-sont rappelés ci-devant (cf. point 4).
+Toutefois, l'allemand ne peut être abandonné au profit de l'italien (à partir du
+degré 10) que si l'élève peut attester d'une base dans cette langue ou si,
+moyennant un changement d'OS à l'entrée au Lycée, il a suivi une année
+d'italien au degré 9. Les incompatibilités réglementaires sont rappelés cidevant (cf. point 4).
 9. On notera enfin que, outre les quatre examens en français, allemand ou
-italien, maths et OS, un cinquième examen est imposé, au choix de
-l'élève, soit en troisième langue (italien, ou anglais, ou grec), soit dans
-l'OC retenue.
+italien, maths et OS, un cinquième examen est imposé, au choix de l'élève,
+soit en troisième langue (italien, ou anglais, ou grec), soit dans l'OC
+retenue.
 
-4
+3
 
 410.132.1
 GRILLE CADRE UNIQUE (GCU)
@@ -222,9 +203,7 @@ POUR LES LYCEES CANTONAUX NEUCHATELOIS
 
 GROUPES DE BRANCHES
 
-LANGUES
-
-MATHEMATIQUES
+9
 
 10
 
@@ -250,11 +229,10 @@ Français
 
 OUI
 
-18 ou 19*
-
 2
 
-Allemand / Italien
+Allemand /
+Italien
 
 4
 
@@ -266,6 +244,8 @@ Allemand / Italien
 
 OUI
 
+18 ou
+19*
 14
 
 3
@@ -273,24 +253,28 @@ OUI
 Lan. nat. 3 /
 Angl. / (Grec)
 
-3 (4)
+3
+(4)
 
 3 (4)
 
 3 (4)
 
-3 ou 4 (4)
+3 ou
+4 (4)
 
 (OUI)
 
-12* ou 13
-(16)
+12* ou
+13 (16)
 
 4
 
-Maths M ou (M+)
+Maths M ou
+(M+)
 
-4 (5)
+4
+(5)
 
 4 (5)
 
@@ -336,14 +320,14 @@ Physique
 
 2
 
+LANGUES
+
+MATHEMATIQUES
 &
 SCIENCES
-
-9
+EXPERIMENTALES
 
 5
-
-EXPERIMENTALES
 
 Histoire
 SCIENCES
@@ -356,13 +340,13 @@ Géographie
 
 3
 
-2
-
 3 ou 4*
 
-Economie – Droit
+Economie –
+Droit
 
-2 ou 3
+2 ou
+3
 
 3* ou 4
 
@@ -376,7 +360,8 @@ ARTS
 
 7
 
-Arts vis. / Musique
+Arts vis. /
+Musique
 
 1/1
 
@@ -389,30 +374,33 @@ SPECIFIQUE
 
 8
 
-Lat.; Lan. mod.;
-Sci / Eco / Phil / Art
+Lat.; Lan.
+mod.; Sci / Eco
+/ Phil / Art
 
-4; 4;
-4
+4;
+4; 4
+
+5; 4; 4
 
 5; 4; 4
 
 5; 4;
 4
 
-5; 4; 4
-
 OUI
 
 18-19*;
-16*-17;
+16*-17
 16
 
-OPTION COMPLEMENTAIRE
+OPTION COMPLEMENTAIR
+E
 
 9
 
-Selon Liste cantonale
+Selon Liste
+cantonale
 
 2
 
@@ -422,16 +410,8 @@ OUI
 
 4
 
-Education physique
-
-DISCIPLINES
-
-"Réserve" Ecole
-
-CANTONALES
-
-Economie familiale
-TOTAL ELEVE
+Education
+physique
 
 2
 
@@ -439,9 +419,9 @@ TOTAL ELEVE
 
 2
 
-30-40%
+3040%
 
-20-30%
+2030%
 
 7
 
@@ -450,7 +430,12 @@ TOTAL ELEVE
 TRAVAIL DE
 MATURITE
 
-% RRM
+4
+
+2
+
+%
+RRM
 
 6
 
@@ -462,43 +447,50 @@ MATURITE
 
 8* ou 9
 
-2
-2
+DISCIPLINES
 
-10-20%
-
-5-10%
-
-15-25%
+"Réserve"
+Ecole
 
 2
+
+CANTONALES
+
+Economie
+familiale
+
 2
+
+TOTAL ELEVE
 
 selon valeurs de références indiquées par*
 
-131 à 134
+2
+2
+131 à
+134
 
-5
+1020%
+
+510%
+
+1525%
 
 410.132.1
 GRILLE HORAIRE du LYCEE BLAISE–CENDRARS
+9
+
 GROUPES DE BRANCHES
 
 LANGUES
 
 MATHEMATIQUES
 
-10
-
-11
-
 12
 
 EXA
 
 Totaux
-
-1
 
 Français
 
@@ -516,7 +508,8 @@ oui
 
 2
 
-Allemand / Italien
+Allemand /
+Italien
 
 4
 
@@ -535,13 +528,17 @@ oui
 Lan. nat. 3 /
 Angl. / (Grec)
 
-3 (4)
+3
+(4)
 
-3 (4)
+3
+(4)
 
-3 (4)
+3
+(4)
 
-3 (4)
+3
+(4)
 
 (oui)
 
@@ -549,15 +546,20 @@ Angl. / (Grec)
 
 4
 
-Maths M ou (M+)
+Maths M ou
+(M+)
 
-4 (5)
+4
+(5)
 
-4 (6)
+4
+(6)
 
-4 (5)
+4
+(5)
 
-4 (5)
+4
+(5)
 
 oui
 
@@ -581,28 +583,32 @@ Physique
 
 1
 
-&
-
-SCIENCES
-
-9
-
 5
-
-EXPERIMENTALES
 
 Histoire
 SCIENCES
+HUMAINES
+
+11
+
+1
+
+&
+SCIENCES
+EXPERIMENTALES
+
+10
 
 6
-
-HUMAINES
 
 Géographie
 
 2
 3
 
+5
+4
+
 2
 
 2
@@ -614,22 +620,32 @@ Géographie
 2
 
 7
+
+3*
+
+Economie –
+Droit
+Philosophie
+
+4
+3
+
 4
 
-Economie – Droit
-
-3
 2
 
 2
-
 6
+
+ARTS
 
 7
 
-Arts vis. / Musique
+Arts vis. /
+Musique
 
-1/1
+1/
+1
 
 2
 
@@ -640,19 +656,22 @@ SPECIFIQUE
 
 8
 
-Lat.; Lan. mod.;
-Sci./Eco./Phil./Art
+Lat.; Lan.
+mod.;
+Sci./Eco./Phil./
+Art
 
-4; 4;
-4
+4;
+4; 4
 
-5; 4;
-4
+5;
+4; 4
 
-4; 4;
-4
+4;
+4; 4
 
-5; 4;
+5;
+4;
 4
 
 oui
@@ -675,56 +694,14 @@ cantonale
 
 4
 
-TRAV. DE MATU.
+TRAV. DE
+MATU.
+Educ.
+Physique
 
 2
 
 3*
-
-37,2; 37,8;
-37,8
-
-30-40%
-
-24,8; 25,2;
-25,2
-
-20-30%
-
-14,1; 14,3;
-14,3
-
-10-20%
-
-5; 5; 5
-
-5-10%
-
-19; 17,6;
-17,6
-
-15-25%
-
-4
-
-ARTS
-
-Educ. physique
-
-% RRM
-
-4
-
-3*
-
-Philosophie
-
-6
-
-5
-
-% selon
-OS
 
 2
 
@@ -738,38 +715,42 @@ OS
 
 DISCIPLINES
 
-"Réserve" Ecole
-
-1
-
-1
+"Réserve"
+Ecole
 
 CANTONALES
 
 Economie fam.
 
 2
-32
-32
-
-34
-33
-
-34
-34
-
-33
-32
-
-133
-131
-
-TOTAL ELEVE
 
 OS Latin
-OS Lan. moderne
-OS
-Sci/Eco/Phil/Art
+
+32
+
+34
+
+34
+
+33
+
+133
+
+OS Lan.
+moderne
+
+32
+
+33
+
+34
+
+32
+
+131
+
+OS Sci/Eco/
+Phil/Art
 avec Math +
 
 32
@@ -786,23 +767,64 @@ id.
 
 id.
 
-plus
++1
+
++1
+
++2
+
+TOTAL ELEVE
+
 1
 
-plus
+% selon
+OS
+
+%
+RRM
+
+37,2;
+37,8;
+37,8
+
+3040%
+
+24,8;
+25,2;
+25,2
+
+14,1;
+14,3;
+14,3
+
+2030%
+
+1020%
+
+5; 5; 5
+
+510%
+
+19; 17,6;
+17,6
+
+1525%
+
 1
-
-plus
 2
-
-2
-*Maths+ au degré 10
-prévoient 2h de géo
+*Maths+ au degré
+10
+prévoient 2h de
+géo
 et 2h d'éducation
 physique
 
+5
+
 410.132.1
+
 GRILLE HORAIRE du LYCEE DENIS–DE–ROUGEMONT
+
 GROUPES DE BRANCHES
 
 LANGUES
@@ -837,7 +859,8 @@ oui
 
 2
 
-Allemand / Italien
+Allemand /
+Italien
 
 4
 
@@ -856,11 +879,14 @@ oui
 Lan. nat. 3 /
 Angl. / (Grec)
 
-3 (4)
+3
+(4)
 
-3 (4)
+3
+(4)
 
-3 (4)
+3
+(4)
 
 3 (4)
 
@@ -870,13 +896,17 @@ Angl. / (Grec)
 
 4
 
-Maths M ou (M+)
+Maths M ou
+(M+)
 
-4 (5)
+4
+(5)
 
-4 (5)
+4
+(5)
 
-4 (5)
+4
+(5)
 
 4 (6)
 
@@ -919,31 +949,27 @@ Physique
 2
 
 &
-
 SCIENCES
+EXPERIMENTALES
 
 9
 
 5
 
-EXPERIMENTALES
-
 Histoire
 SCIENCES
+HUMAINES
 
 6
-
-HUMAINES
 
 Géographie
 
 3
 
-2
-
 4
 
-Economie – Droit
+Economie –
+Droit
 
 2
 
@@ -959,9 +985,11 @@ ARTS
 
 7
 
-Arts vis. / Musique
+Arts vis. /
+Musique
 
-1/1
+1/
+1
 
 2
 
@@ -973,15 +1001,17 @@ SPECIFIQUE
 8
 
 Lat.; Lan. mod.;
-Sci./Eco./Phil./Art
+Sci./Eco./Phil./
+Art
 
-4; 4;
-4
+4;
+4; 4
 
-4; 4;
-3
+4;
+4; 3
 
-5; 4;
+5;
+4;
 3*
 
 6; 5;
@@ -1021,121 +1051,145 @@ cantonale
 
 8
 
-0; 0;
-1
+0;
+0; 1
 
-1; 1;
-0
+1;
+1; 0
 
 Educ. physique
-
-2
-
 DISCIPLINES
-
-"Réserve" Ecole
-
 CANTONALES
-
-Economie fam.
-
-2
-32
-32
 
 TOTAL ELEVE
 
-OS Latin
-OS Lan. moderne
-OS
-Sci/Eco/Phil/Art
-avec Math +
+2
 
-% RRM
+"Réserve"
+Ecole
 
-36,9; 37,5;
+%
+RRM
+
+36,9;
+37,5;
 37,8
 
-30-40%
+3040%
 
-25,4; 25,8;
+25,4;
+25,8;
 26,1
 
-20-30%
+2030%
 
-13,1; 13,3;
+13,1;
+13,3;
 13,5
 
-10-20%
+1020%
 
-4,9; 5; 5
+4,9; 5;
+5
 
-5-10%
+510%
 
-19,7; 18,3;
+19,7;
+18,3;
 17,6
 
-15-25%
+1525%
 
 7
 
 3
 
-TRAV. DE MATU.
+TRAV. DE
+MATU.
 
-% selon
+6
+
+2
+
+%
+selon
 OS
 
 6
 
 1
 
+Economie fam.
+
 2
-34
-34
 
-34.5
-33.5
+2
 
-32.5
-31.5
-
-133
-131
+OS Latin
 
 32
 
 34
 
-31.5*
+34.
+5
 
-32.5*
+32.5
+
+133
+
+OS Lan.
+moderne
+
+32
+
+34
+
+33.
+5
+
+31.5
+
+131
+
+OS
+Sci/Eco/Phil/Art
+
+32
+
+34
+
+31.
+5*
+
+32.5
+*
 
 130
 
-id.
+avec Math +
 
-plus
-1
+Id.
 
-plus
-1
++1
 
-plus
-2
++1
 
-plus
-4
++2
 
-*en OS philosophie:
-5 périodes au degré
-11 (total 33,5) et
-4 périodes au degré
-12 (total 30,5)
++4
 
-7
+*en OS
+philosophie:
+5 périodes au
+degré 11
+(total 33,5) et
+4 périodes au
+degré12
+(total 30,5)
 
 410.132.1
+
 GRILLE HORAIRE du LYCEE JEAN–PIAGET
 GROUPES DE BRANCHES
 
@@ -1165,13 +1219,14 @@ Français
 
 5
 
-oui
+Oui
 
 19
 
 2
 
-Allemand / Italien
+Allemand /
+Italien
 
 4
 
@@ -1181,7 +1236,7 @@ Allemand / Italien
 
 3
 
-oui
+Oui
 
 14
 
@@ -1204,19 +1259,25 @@ Anglais
 
 4
 
-Maths M ou (M+)
+Maths M ou
+(M+)
 
-4 (5)
+4
+(5)
 
-4 (5)
+4
+(5)
 
-4 (5)
+4
+(5)
 
-4 (6)
+4
+(6)
 
-oui
+Oui
 
-16 (21)
+16
+(21)
 
 Biologie
 
@@ -1234,10 +1295,11 @@ Chimie
 
 2
 
-2; 2;
-1
+2;
+2; 1
 
-5; 5; 4
+5; 5;
+4
 
 Physique
 
@@ -1245,18 +1307,15 @@ Physique
 
 &
 SCIENCES
+EXPERIMENTALES
 
 9
 
 5
 
-EXPERIMENTALES
-
 Histoire
-SCIENCES
-
 6
-
+SCIENCES
 HUMAINES
 
 Géographie
@@ -1264,8 +1323,8 @@ Géographie
 2
 3
 
-2; 2;
-1
+2;
+2; 1
 
 2
 
@@ -1281,7 +1340,8 @@ Géographie
 
 4
 
-Economie – Droit
+Economie –
+Droit
 
 3
 
@@ -1297,7 +1357,8 @@ ARTS
 
 7
 
-Arts vis. / Musique
+Arts vis. /
+Musique
 
 1/1
 
@@ -1310,22 +1371,24 @@ SPECIFIQUE
 
 8
 
-Lat.; Lan. mod.;
-Sci./Eco./Phil./Art
+Lat.; Lan.
+mod.;
+Sci./Eco./Phil./
+Art
 
 4; 4;
 4
 
-4; 4;
-4
+4;
+4; 4
 
-5; 4;
-4
+5;
+4; 4
 
-6; 4;
-4
+6;
+4; 4
 
-oui
+Oui
 
 19; 16;
 16
@@ -1345,43 +1408,29 @@ cantonale
 
 4
 
-TRAV. DE MATU.
-
-Educ. physique
-
-8
-
-2
-
+TRAV. DE
+MATU.
+Educ.
+physique
 DISCIPLINES
-
-"Réserve" Ecole
-
 CANTONALES
-
-Economie fam.
-
-2
-32
-32
 
 TOTAL ELEVE
 
-OS Latin
-OS Lan. moderne
-OS
-Sci/Eco/Phil/Art
-avec Math +
+2
+
+"Réserve"
+Ecole
 
 2
 
 2
 
-0; 0;
-1
+0;
+0; 1
 
-0; 0;
-1
+0;
+0; 1
 
 6
 
@@ -1396,46 +1445,72 @@ avec Math +
 % selon
 OS
 
-% RRM
+%
+RRM
 
-37,1; 38;
+37,1;
+38;
 38,7
 
-30-40%
+3040%
 
 25; 25,6;
 24,4
 
-20-30%
+2030%
 
-13,7; 14,1;
+13,7;
+14,1;
 14,3
 
-10-20%
+1020%
 
 4,8; 5; 5
 
-5-10%
+510%
 
-19,4; 17,4;
+19,4;
+17,4;
 17,6
 
-15-25%
+1525%
 
-0; 0; 2
+0;
+0; 2
+
+Economie fam.
 
 2
+
+2
+
+OS Latin
+
 32
+
 32
 
 34
-33
 
 35*
-34
 
 133
+
+OS Lan.
+moderne
+
+32
+
+32
+
+33
+
+34
+
 131
+
+OS Sci/Eco/
+Phil/Art
 
 32
 
@@ -1446,21 +1521,23 @@ OS
 34
 
 131
+
+Avec Math +
 
 id.
 
-plus
-1
++1
 
-plus
-1
++1
 
-plus
-2
++2
 
-plus
-4
++4
 
-*OS latin prévoit
+*OS latin
+prévoit
 1h d'éducation
-physique au degré 12
+physique au
+degré 12
+
+7
