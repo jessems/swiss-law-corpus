@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "212.120"
 title: "Règlement sur l'état civil"
 lang: "fr"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/59067/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/59068/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11181"
 format: "pdf"
 ---
@@ -17,17 +17,18 @@ juillet
 Règlement
 sur l'état civil (REC)
 
-Tiré à part
-de juillet 2001
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 39 à 49 et 97 à 103 du code civil suisse1), ainsi que 52 et 54
-de son titre final;
+vu les articles 39 à 49 et 97 à 103 du code civil suisse1), ainsi que 52 et 54 de
+son titre final;
 vu l'ordonnance sur l'état civil (OEC), du 1er juin 19532);
 vu l'ordonnance sur les émoluments en matière d'état civil (OEEC), du 27
 octobre 19993);
 vu l'ordonnance sur l'acte d'origine, du 22 décembre 19804);
-sur la proposition de la conseillère d'Etat, cheffe du Département de la
-justice, de la santé et de la sécurité,
+sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
+de la santé et de la sécurité,
 arrête:
 
 CHAPITRE PREMIER
@@ -36,8 +37,8 @@ But et champ
 d'application
 
 Article premier Le présent arrêté a pour but de définir les modalités
-d'application des dispositions fédérales en matière d'état civil et actes
-d'origine dans le canton de Neuchâtel.
+d'application des dispositions fédérales en matière d'état civil et actes d'origine
+dans le canton de Neuchâtel.
 
 Langue officielle
 
@@ -45,22 +46,9 @@ Art. 2 La langue officielle des offices de l'état civil est le français.
 
 Emoluments
 
-Art. 3 Le tarif des émoluments est fixé par l'ordonnance sur les
-émoluments en matière d'état civil (OEEC), du 27 octobre 1999.
+Art. 3 Le tarif des émoluments est fixé par l'ordonnance sur les émoluments
+en matière d'état civil (OEEC), du 27 octobre 1999.
 
-FO 2000 No 52
-1)
-RS 210
-2)
-RS 211.112.1
-3)
-RS 172.042.110
-4)
-RS 143.12
-
-1
-
-212.120
 Heures d'ouverture Art. 4
 
 L'officier de l'état civil fixe les heures d'ouverture de son office
@@ -72,25 +60,40 @@ Section 1 – Autorités cantonales
 Autorité de
 surveillance
 
-Art. 5 1Le Département de la justice, de la santé et de la sécurité (ciaprès: le département) est l'autorité cantonale de surveillance. Ses tâches
-découlent de la législation fédérale.
+Art. 55) 1Le Département de la justice, de la sécurité et des finances (ci-après:
+le département) est l'autorité cantonale de surveillance. Ses tâches découlent
+de la législation fédérale.
+
+FO 2000 No 52
+1)
+RS 210
+2)
+RS 211.112.1
+3)
+RS 172.042.110
+4)
+RS 143.12
+5)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+1
+
+212.120
+2
 
 Recours
 
-2
+Les décisions des officiers de l'état civil peuvent faire l'objet d'un recours
+auprès de l'autorité cantonale de surveillance, celles de cette dernière auprès
+du Tribunal administratif.
 
 Suites pénales
 
 Art. 6 Les contraventions prévue à l'article 182 OEC sont poursuivies
-conformément aux dispositions du code de procédure pénale
-neuchâtelois5).
-
-Les décisions des officiers de l'état civil peuvent faire l'objet d'un recours
-auprès de l'autorité cantonale de surveillance, celles de cette dernière
-auprès du Tribunal administratif.
+conformément aux dispositions du code de procédure pénale neuchâtelois6).
 
 Section 2 – Arrondissements
-Art. 76) Le canton de Neuchâtel est divisé en 24 arrondissements de l'état
+Art. 77) Le canton de Neuchâtel est divisé en 24 arrondissements de l'état
 civil qui sont les suivants:
 District de
 Neuchâtel
@@ -101,8 +104,7 @@ Neuchâtel
 
 District de Boudry
 
-4. Boudry (Boudry, Cortaillod, Colombier, Auvernier, Peseux, CorcellesCormondrèche, Bôle, Rochefort, Brot-Dessous, Bevaix, Gorgier,
-Saint-Aubin-Sauges, Fresens, Montalchez, Vaumarcus).
+4. Boudry (Boudry, Cortaillod, Colombier, Auvernier, Peseux, CorcellesCormondrèche, Bôle, Rochefort, Brot-Dessous, Bevaix, Gorgier, SaintAubin-Sauges, Fresens, Montalchez, Vaumarcus).
 
 District du Val-deTravers
 
@@ -115,23 +117,15 @@ District du Val-deTravers
 11. Buttes;
 12. La Côte-aux-Fées;
 13. Saint-Sulpice;
-5)
-6)
-
-2
-
-RSN 322.0
-Teneur selon A du 16 mai 2001 (FO 2001 N° 37)
-
-212.120
 14. Les Verrières;
 15. Les Bayards.
+
 District du Val-deRuz
 
 16. Boudevilliers (Cernier, Chézard-Saint-Martin, Dombresson, Villiers, Le
 Pâquier, Savagnier, Fenin-Vilars-Saules, Fontaines, Engollon,
-Fontainemelon, Les Hauts-Geneveys, Boudevilliers, Valangin,
-Coffrane, Les Geneveys-sur-Coffrane, Montmollin).
+Fontainemelon, Les Hauts-Geneveys, Boudevilliers, Valangin, Coffrane,
+Les Geneveys-sur-Coffrane, Montmollin).
 
 District du Locle
 
@@ -153,71 +147,75 @@ des
 arrondissements
 
 Art. 8 Lorsque le taux d'occupation des officiers de l'état civil n'est plus
-adapté à la législation fédérale, ou pour d'autres raisons, le Conseil d'Etat
-peut procéder à des regroupements d'offices après avoir consulté les
-communes intéressées.
+adapté à la législation fédérale, ou pour d'autres raisons, le Conseil d'Etat peut
+procéder à des regroupements d'offices après avoir consulté les communes
+intéressées.
 
+6)
+7)
+
+2
+
+RSN 322.0
+Teneur selon A du 16 mai 2001 (FO 2001 N° 37)
+
+212.120
 Siège de
 l'arrondissement
 
 Art. 9 Lorsqu'un arrondissement de l'état civil comprend plusieurs
-communes, celles-ci fixent d'un commun accord le siège de
-l'arrondissement. Leur décision est soumise à l'approbation du Conseil
-d'Etat.
+communes, celles-ci fixent d'un commun accord le siège de l'arrondissement.
+Leur décision est soumise à l'approbation du Conseil d'Etat.
 
 Aménagement des Art. 10
 locaux
 
-La commune du siège de l'arrondissement est tenue de mettre à
-la disposition de l'officier d'état civil les locaux nécessaires et de pourvoir à
-leur aménagement en prenant les mesures de sécurité conformément à la
+La commune du siège de l'arrondissement est tenue de mettre à la
+disposition de l'officier d'état civil les locaux nécessaires et de pourvoir à leur
+aménagement en prenant les mesures de sécurité conformément à la
 législation fédérale.
 
 Section 3 – Officiers de l'état civil
 a) Nomination
 
 Art. 11 1Chaque arrondissement de l'état civil est dirigé par un officier de
-l'état civil, assisté d'un ou de plusieurs suppléants, tous nommés par le
-Conseil communal ou les Conseils communaux de l'arrondissement.
+l'état civil, assisté d'un ou de plusieurs suppléants, tous nommés par le Conseil
+communal ou les Conseils communaux de l'arrondissement.
 2
 
 Cette nomination est soumise à la ratification du Conseil d'Etat.
 
 b) Conditions
 
-Art. 12 Les conditions pour être nommé en qualité d'officier de l'état civil
-ou de suppléant sont régies par la législation fédérale.
-3
-
-212.120
+Art. 12 Les conditions pour être nommé en qualité d'officier de l'état civil ou
+de suppléant sont régies par la législation fédérale.
 
 Formation de base Art. 13
 
 1
 
-L'entrée en fonction d'un nouvel officier d'état civil ou d'un
-suppléant ne peut intervenir qu'après une formation arrêtée par l'autorité
-de surveillance.
+L'entrée en fonction d'un nouvel officier d'état civil ou d'un suppléant
+ne peut intervenir qu'après une formation arrêtée par l'autorité de surveillance.
+
+2
 
 Financement
 
-2
+Les frais de cette formation sont à la charge de la ou des communes de
+l'arrondissement du nouvel officier d'état civil ou du suppléant.
 
 Remplacement
 
 Art. 14 En cas d'empêchement de l'officier de l'état civil et du ou des
-suppléants, l'autorité de surveillance, sur proposition des Conseils
-communaux concernés, désigne un suppléant extraordinaire.
+suppléants, l'autorité de surveillance, sur proposition des Conseils communaux
+concernés, désigne un suppléant extraordinaire.
 
 Traitement
 
-Art. 15 Le traitement des officiers de l'état civil et de leurs suppléants est
-fixé par la ou les communes de l'arrondissement. En cas de contestation
-entre les communes d'un arrondissement sur la fixation de ces traitements,
-le Conseil d'Etat statue.
-
-Les frais de cette formation sont à la charge de la ou des communes de
-l'arrondissement du nouvel officier d'état civil ou du suppléant.
+Art. 15 Le traitement des officiers de l'état civil et de leurs suppléants est fixé
+par la ou les communes de l'arrondissement. En cas de contestation entre les
+communes d'un arrondissement sur la fixation de ces traitements, le Conseil
+d'Etat statue.
 
 CHAPITRE 3
 Section 1 – Devoirs de l'officier de l'état civil
@@ -230,37 +228,36 @@ l'autorité de surveillance.
 Formation
 continue
 
-Art. 17 1L'officier de l'état civil et les suppléants ont l'obligation d'assister
-aux cours qui sont organisés par l'autorité de surveillance.
+Art. 17 1L'officier de l'état civil et les suppléants ont l'obligation d'assister aux
+cours qui sont organisés par l'autorité de surveillance.
 2
 
 Les frais de déplacement sont à la charge des arrondissements.
 
 Sanctions
 
-Art. 18 L'officier de l'état civil ou le suppléant qui manque à ses devoirs
-ou qui se révèle incapable peut en tout temps être révoqué par le Conseil
-d'Etat sur proposition du département.
+Art. 18 L'officier de l'état civil ou le suppléant qui manque à ses devoirs ou
+qui se révèle incapable peut en tout temps être révoqué par le Conseil d'Etat
+sur proposition du département.
 
+3
+
+212.120
 Section 2 – Communications
 Aux services de
 l'Etat
 
-4
-
-Art. 19 Indépendamment des obligations qui lui sont imposées par la
+Art. 198) Indépendamment des obligations qui lui sont imposées par la
 législation fédérale, l'officier de l'état civil doit communiquer:
-
-212.120
 A. Dans les huit jours:
 1.
 
-Au Département des finances et affaires sociales, office des biens
-immobiliers et de succession, et au président du tribunal du district
-du lieu de domicile du défunt dans le canton, tous les décès
-survenus dans leur arrondissement, ainsi que ceux des personnes
-qui y possédaient leur domicile, mais qui sont décédées en dehors
-du canton ou à l'étranger.
+Au Département de la justice, de la sécurité et des finances, office des
+impôts immobiliers et de succession, et au président du tribunal du
+district du lieu de domicile du défunt dans le canton, tous les décès
+survenus dans leur arrondissement, ainsi que ceux des personnes qui y
+possédaient leur domicile, mais qui sont décédées en dehors du canton
+ou à l'étranger.
 
 2. Au préposé au contrôle des habitants, toutes les inscriptions se
 rapportant à des personnes domiciliées dans la commune.
@@ -269,12 +266,13 @@ B. Entre le 1er et le 10 de chaque mois:
 naissances, mariages et décès, ainsi que les certificats de décès du
 mois précédent.
 C. Selon les besoins:
-4. Aux archives cantonales, les communications des mentions
-marginales à porter sur les duplicatas des registres déjà déposés.
+4. Au service des archives de l’Etat de Neuchâtel, les communications des
+mentions marginales à porter sur les duplicatas des registres déjà
+déposés.
 Publications
 
-Art. 20 1La publication par la voie de la presse des naissances, des
-décès, ainsi que des célébrations de mariages est autorisée.
+Art. 20 1La publication par la voie de la presse des naissances, des décès,
+ainsi que des célébrations de mariages est autorisée.
 2
 
 Il n'est pas procédé à la publication:
@@ -294,39 +292,41 @@ Art. 21
 
 Chaque office de l'état civil est pourvu:
 
-1. d'un classeur destiné à recevoir les circulaires adressées aux officiers
-de l'état civil;
+1. d'un classeur destiné à recevoir les circulaires adressées aux officiers de
+l'état civil;
 Sceau
 
 2. d'un sceau portant l'écusson cantonal avec la légende "République et
 Canton de Neuchâtel, Etat civil...".
-5
-
-212.120
 2
 
-Le sceau doit être apposé sur tous les documents ayant un caractère
-officiel; il ne peut par contre pas être utilisé pour des pièces étrangères à
-l'état civil.
-
+Le sceau doit être apposé sur tous les documents ayant un caractère officiel;
+il ne peut par contre pas être utilisé pour des pièces étrangères à l'état civil.
 Mariage
 d'étrangers
 
 Art. 22 La procédure préparatoire du mariage des étrangers ne peut être
-close qu'après que le dossier constitué dans ce but a été soumis pour
-contrôle à l'autorité de surveillance, selon ses directives.
+close qu'après que le dossier constitué dans ce but a été soumis pour contrôle
+à l'autorité de surveillance, selon ses directives.
 
+8)
+
+4
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+212.120
 Livret de famille
 
-Art. 23 Le livret de famille doit être présenté à l'officier de l'état civil
-chaque fois qu'il y a lieu d'y inscrire un changement quelconque se
-rapportant à l'état civil.
+Art. 23 Le livret de famille doit être présenté à l'officier de l'état civil chaque
+fois qu'il y a lieu d'y inscrire un changement quelconque se rapportant à l'état
+civil.
 
 Enfant trouvé
 
-Art. 24 La personne qui trouve un enfant d'origine inconnue doit en
-informer immédiatement le Conseil communal de la commune sur le
-territoire de laquelle il a été trouvé.
+Art. 24 La personne qui trouve un enfant d'origine inconnue doit en informer
+immédiatement le Conseil communal de la commune sur le territoire de
+laquelle il a été trouvé.
 
 Archives
 cantonales
@@ -334,16 +334,15 @@ Mentions
 marginales
 
 Art. 25 L'archiviste cantonal et les fonctionnaires de son bureau opèrent,
-dans les registres dont ils ont la garde, les mentions marginales apposées
-par les officiers de l'état civil dans les registres originaux.
+dans les registres dont ils ont la garde, les mentions marginales apposées par
+les officiers de l'état civil dans les registres originaux.
 
 CHAPITRE 5
 Acte d'origine
 Autorité
 compétente
 
-Art. 26 L'acte d'origine est délivré par l'officier de l'état civil du lieu
-d'origine.
+Art. 26 L'acte d'origine est délivré par l'officier de l'état civil du lieu d'origine.
 
 Forme
 
@@ -364,14 +363,10 @@ Information
 
 2
 
-6
-
 Dans ce cas, l'officier de l'état civil choisi informe les officiers des autres
 communes d'origine de la délivrance de l'acte d'origine. Chacun d'eux
 mentionne dans son répertoire la date et l'arrondissement de l'état civil de
 délivrance.
-
-212.120
 
 Contenu
 
@@ -380,16 +375,16 @@ Contenu
 Procédure en cas
 de perte
 
-Art. 30 1En cas de perte d'un acte d'origine, avis doit en être donné par
-écrit à l'arrondissement de l'état civil qui l'a délivré.
+Art. 30 1En cas de perte d'un acte d'origine, avis doit en être donné par écrit à
+l'arrondissement de l'état civil qui l'a délivré.
 
 L'acte d'origine énonce toutes les communes d'origine du titulaire.
 
 2
 
-L'annulation de l'acte perdu sera publiée, aux frais du titulaire, dans la
-Feuille officielle de la République et Canton de Neuchâtel, par
-l'arrondissement de l'état civil de délivrance.
+L'annulation de l'acte perdu sera publiée, aux frais du titulaire, dans la Feuille
+officielle de la République et Canton de Neuchâtel, par l'arrondissement de
+l'état civil de délivrance.
 3
 
 La délivrance d'un nouvel acte d'origine ne peut avoir lieu qu'après cette
@@ -397,36 +392,42 @@ publication.
 
 CHAPITRE 6
 Traitement électronique des données
-Art. 31 1L'introduction du traitement électronique des données
-personnelles ainsi que le changement ou la modification du système de
-traitement pour la gestion de l'état civil sont soumis à l'autorisation de
-l'autorité de surveillance.
+Art. 319) 1L'introduction du traitement électronique des données personnelles
+ainsi que le changement ou la modification du système de traitement pour la
+gestion de l'état civil sont soumis à l'autorisation de l'autorité de surveillance.
+9)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+5
+
+212.120
 2
 
-L'installation des systèmes sera étudiée en collaboration avec le service
-cantonal du traitement de l'information.
+L'installation des systèmes sera étudiée en collaboration avec le service du
+traitement de l'information.
 
 CHAPITRE 7
 Dispositions finales
 Abrogations
 
 Art. 32 Sont abrogés:
-a) le règlement sur l'état civil, du 14 décembre 19877);
-b) l'arrêté relatif à l'établissement des actes d'origine, du 22 décembre
-19828).
+a) le règlement sur l'état civil, du 14 décembre 198710);
+b) l'arrêté relatif à l'établissement des actes d'origine, du 22 décembre 198211).
 
 Entrée en vigueur
 
-Art. 33 1Le présent règlement entrera en vigueur dès son approbation par
-la Confédération.
+Art. 33 1Le présent règlement entrera en vigueur dès son approbation par la
+Confédération.
 2
 
-Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de
-la législation neuchâteloise.
-7)
-8)
+Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
+législation neuchâteloise.
+
+10)
+11)
+
+6
 
 RLN VI 807
 RLN IX 117
-
-7
