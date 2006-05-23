@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.4"
 title: "Arrêté relatif à l'inventaire annuel des stocks de vins dans les encavages neuchâtelois"
 lang: "fr"
-version: "2003-12-17"
-source: "https://www.lexfind.ch/tolv/59111/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/59113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11187"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 relatif à l'inventaire annuel des stocks de vins
 dans les encavages neuchâtelois
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance sur le contrôle du commerce des vins, du 28 mai 19971);
 vu l'accord intercantonal d'exécution coordonnée du contrôle des vigneronsencaveurs de Suisse romande, du 9 mai 2003;
@@ -30,21 +33,22 @@ arrête:
 Inventaire fédéral
 a) principe
 
-Article premier 1Conformément à l'article 4 de l'ordonnance sur le
-contrôle du commerce des vins (ci-après: ordonnance fédérale), du 28 mai
-1997, quiconque exerce le commerce des vins doit établir un inventaire des
-stocks de ses produits, en indiquant les quantités pour chaque sorte de
-produit et pour chaque dénomination spécifique, de même que pour chaque
-millésime si le produit est mis en vente avec une telle indication.
+Article premier 1Conformément à l'article 4 de l'ordonnance sur le contrôle
+du commerce des vins (ci-après: ordonnance fédérale), du 28 mai 1997,
+quiconque exerce le commerce des vins doit établir un inventaire des stocks
+de ses produits, en indiquant les quantités pour chaque sorte de produit et
+pour chaque dénomination spécifique, de même que pour chaque millésime si
+le produit est mis en vente avec une telle indication.
 2
 
-L'inventaire doit être établi chaque année au 31 décembre, signé et envoyé
-à l'autorité de contrôle le 15 janvier suivant au plus tard.
+L'inventaire doit être établi chaque année au 31 décembre, signé et envoyé à
+l'autorité de contrôle le 15 janvier suivant au plus tard.
 3
 
 Pour les vignerons-encaveurs définis à l'article 5, lettre b, de l'ordonnance
 fédérale, qui sont soumis au contrôle cantonal équivalent, la déclaration des
 stocks au sens de l'article 3 du présent arrêté fait office d'inventaire légal.
+
 b) autorité de
 contrôle
 
@@ -55,23 +59,13 @@ viticulture.
 
 Pour les autres producteurs, l'autorité de contrôle est la direction de la
 Commission fédérale de contrôle du commerce des vins.
-
-o
-
-FO 2003 N 98
-1)
-RS 817.421
-
-1
-
-916.120.4
 Statistique
 cantonale
 a) principe
 
-Art. 3 1Tous les encaveurs de vendange neuchâteloise sont tenus
-d'effectuer le relevé des stocks de vins de Neuchâtel en leur possession au
-31 décembre de chaque année.
+Art. 3 1Tous les encaveurs de vendange neuchâteloise sont tenus d'effectuer
+le relevé des stocks de vins de Neuchâtel en leur possession au 31 décembre
+de chaque année.
 2
 
 Ils remplissent à cet effet un document ad hoc fourni par le service de la
@@ -80,6 +74,14 @@ viticulture.
 
 Le document, dûment rempli, est renvoyé au service de la viticulture le 15
 janvier suivant au plus tard.
+
+FO 2003 No 98
+1)
+RS 817.421
+
+1
+
+916.120.4
 4
 
 Cette déclaration des stocks ne remplace pas l'inventaire légal pour les
@@ -89,8 +91,8 @@ b) utilisation de la
 statistique
 cantonale
 
-Art. 4 1Le service de la viticulture établit une statistique globale qu'il
-transmet à l'Office fédéral de l'agriculture (OFAG).
+Art. 4 1Le service de la viticulture établit une statistique globale qu'il transmet
+à l'Office fédéral de l'agriculture (OFAG).
 2
 
 Il transmet également un état des stocks au secrétariat de l'interprofession
@@ -98,26 +100,33 @@ viti-vinicole neuchâteloise (IVN).
 3
 
 Les informations transmises à l'OFAG et à l'IVN ne comprennent que les
-quantités totales des vins disponibles au 31 décembre de chaque année
-dans le canton. Aucune donnée personnelle n'y est attachée.
+quantités totales des vins disponibles au 31 décembre de chaque année dans
+le canton. Aucune donnée personnelle n'y est attachée.
 Abrogation
 
-Art. 5 L'arrêté relatif au relevé annuel des stocks de vins dans les
-encavages neuchâtelois, du 7 décembre 19982), est abrogé.
+Art. 5 L'arrêté relatif au relevé annuel des stocks de vins dans les encavages
+neuchâtelois, du 7 décembre 19982), est abrogé.
 
 Exécution, entrée
 en vigueur et
 publication
 
-Art. 6 1Le Département de l'économie publique est chargé de l'exécution
-du présent arrêté.
+Art. 63)
+arrêté.
+
+1
+
+Le Département de l'économie est chargé de l'exécution du présent
+
 2
 
 Il entre immédiatement en vigueur, sera publié dans la Feuille officielle et
 inséré au Recueil de la législation neuchâteloise.
 
 2)
+3)
 
 2
 
 FO 1998 N° 95
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
