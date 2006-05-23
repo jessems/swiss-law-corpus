@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "864.201"
 title: "Arrêté concernant l'assurance des sapeurs-pompiers contre les accidents survenus et les maladies contractées au service de défense contre l'incendie"
 lang: "fr"
-version: "1982-04-28"
-source: "https://www.lexfind.ch/tolv/55113/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/55115/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10376"
 format: "pdf"
 ---
@@ -20,6 +20,9 @@ contre les accidents survenus
 et les maladies contractées
 au service de défense contre l'incendie
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le fonds cantonal des sapeurs-pompiers, du 26 avril 19001);
 vu la loi sur la police du feu, du 28 mai 19622);
@@ -27,21 +30,30 @@ sur la proposition du conseiller d'Etat, chef du département des Travaux
 publics,
 arrête:
 
-Article premier Chaque commune doit assurer les membres de son
-corps de sapeurs-pompiers contre les accidents survenus et les maladies
-contractées au service de défense contre l'incendie auprès de la Caisse de
-secours de la Société suisse des sapeurs-pompiers.
-Art. 2 1Chaque commune veille à l'accomplissement de toutes les
-formalités prescrites par les statuts et les règlements de la Société suisse
-des sapeurs-pompiers.
+Article premier Chaque commune doit assurer les membres de son corps de
+sapeurs-pompiers contre les accidents survenus et les maladies contractées
+au service de défense contre l'incendie auprès de la Caisse de secours de la
+Société suisse des sapeurs-pompiers.
+Art. 2 1Chaque commune veille à l'accomplissement de toutes les formalités
+prescrites par les statuts et les règlements de la Société suisse des sapeurspompiers.
 2
 
 Elle fait l'avance des cotisations dues à cette société et à sa Caisse de
 secours.
-Art. 33) 1Les conseils communaux adressent au département des Travaux
-publics, chaque année avant le 31 mars, un exemplaire de leur rapport
-relatif à l'année écoulée et la quittance des cotisations payées pour l'année
-courante.
+Art. 33) 1Les conseils communaux adressent au Département de la gestion du
+territoire, chaque année avant le 31 mars, un exemplaire de leur rapport relatif
+à l'année écoulée et la quittance des cotisations payées pour l'année courante.
+2
+
+Le montant de ces cotisations est remboursé par l'Etat, qui en débite le fonds
+cantonal des sapeurs-pompiers.
+Art. 44) 1Le Département de la gestion du territoire conclut une assuranceaccidents et maladie complémentaire, de manière que les prestations dont
+bénéficient dans l'une de ces éventualités les membres des corps de sapeurspompiers qui ne sont pas assurés auprès de la Caisse nationale suisse
+d'assurance en cas d'accidents soient comparables à celles qu'ils toucheraient
+s'ils étaient affiliés à cette caisse.
+2
+
+Les primes sont payées à l'aide du fonds cantonal des sapeurs-pompiers.
 
 RLN III 631
 1)
@@ -49,30 +61,22 @@ RSN 864.10
 2)
 RLN III 128; actuellement L du 7 février 1996 (RSN 861.10)
 3)
-Teneur selon A du 28 avril 1982 (RLN VIII 242)
+Teneur selon A du 28 avril 1982 (RLN VIII 242 et A du 24 mai 2006 (FO 2006 N° 39)
+4)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 864.201
-2
-
-Le montant de ces cotisations est remboursé par l'Etat, qui en débite le
-fonds cantonal des sapeurs-pompiers.
-Art. 4 1Le département des Travaux publics conclut une assuranceaccidents et maladie complémentaire, de manière que les prestations dont
-bénéficient dans l'une de ces éventualités les membres des corps de
-sapeurs-pompiers qui ne sont pas assurés auprès de la Caisse nationale
-suisse d'assurance en cas d'accidents soient comparables à celles qu'ils
-toucheraient s'ils étaient affiliés à cette caisse.
-2
-
-Les primes sont payées à l'aide du fonds cantonal des sapeurs-pompiers.
-
-Art. 5 L'arrêté d'exécution de la loi du 26 avril 1900 sur le fonds cantonal
-des sapeurs-pompiers, du 5 octobre 1900, est abrogé.
-
-Art. 6 Le département des Travaux publics est chargé de veiller à
+Art. 5 L'arrêté d'exécution de la loi du 26 avril 1900 sur le fonds cantonal des
+sapeurs-pompiers, du 5 octobre 1900, est abrogé.
+Art. 65) Le Département de la gestion du territoire est chargé de veiller à
 l'application du présent arrêté, qui entre immédiatement en vigueur, sera
 publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+5)
+
 2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
