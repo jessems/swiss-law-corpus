@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.410"
 title: "Règlement d'application de la loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2003-10-22"
-source: "https://www.lexfind.ch/tolv/59143/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/59144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11193"
 format: "pdf"
 ---
@@ -17,53 +17,46 @@ octobre
 Règlement d'application
 de la loi sur le fonds d'aide aux communes (RALFAC)
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le fonds d'aide aux communes (LFAC), du 3 décembre 20011);
-sur la proposition de la conseillère d'Etat, cheffe du Département des
-finances et des affaires sociales,
+sur la proposition de la conseillère d'Etat, cheffe du Département des finances
+et des affaires sociales,
 arrête:
+
 I. Généralités
 Département
 
-Article premier Le Département des finances et des affaires sociales (cidevant: le département) est chargé de l'application de la loi sur le fonds
+Article premier2) Le Département de la justice, de la sécurité et des finances
+(ci-devant: le département) est chargé de l'application de la loi sur le fonds
 d'aide aux communes (LFAC), du 3 décembre 2001 (ci-après: la loi).
 
 Engagements
 annuels
 
 Art. 2 1Le total des engagements d'un exercice annuel pour le fonds d'aide
-aux communes (ci-après: le fonds) doit si possible être limité à 10% du
-capital du fonds.
+aux communes (ci-après: le fonds) doit si possible être limité à 10% du capital
+du fonds.
 2
 
-Si ce capital est réduit à moins de 5 millions de francs, la limite ci-dessus
-est obligatoire.
+Si ce capital est réduit à moins de 5 millions de francs, la limite ci-dessus est
+obligatoire.
 Pondération des
 coefficients
 
 Art. 3 Les recettes fiscales mentionnées à l'article 10 de la loi, qui peuvent
 donner lieu à pondération du coefficient d'impôt, sont la taxe foncière
 communale et la contribution spéciale prévue par l'article 41 de la loi sur les
-communes (LCo), du 21 décembre 19642).
-II. Aides d'investissement
+communes (LCo), du 21 décembre 19643).
 
+II. Aides d'investissement
 Conditions fiscales Art. 4
 
 Le coefficient d'impôt communal minimal, nécessaire pour pouvoir
 bénéficier d'une aide d'investissement, est de 5 points plus élevé que le
-coefficient d'impôt moyen de l'ensemble des communes (art. 6, al. 2, de la
-loi).
-o
-
-FO 2003 N 82
-1)
-RSN 172.41
-2)
-RSN 171.1
-
-1
-
-172.410
+coefficient d'impôt moyen de l'ensemble des communes (art. 6, al. 2, de la loi).
 
 Dépôt de la
 demande
@@ -73,29 +66,35 @@ d'investissement doit en faire la demande au Conseil d'Etat.
 
 Contenu
 
-Art. 6 1La demande comprend une description
-l'investissement pour lequel l'aide est requise.
-
-détaillée
-
-de
-
+Art. 6 1La demande comprend une description détaillée de l'investissement
+pour lequel l'aide est requise.
 2
 
 Elle fait en outre état de toutes les subventions ordinaires, prêts ou aides
 externes, promis ou envisageables.
+FO 2003 No 82
+1)
+RSN 172.41
+2)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+3)
+RSN 171.1
+
+1
+
+172.410
 Examen de la
 demande
 
-Art. 7 1Le Conseil d'Etat communique la demande au département qui
-réunit la documentation nécessaire et présente un rapport à cet effet.
+Art. 7 1Le Conseil d'Etat communique la demande au département qui réunit
+la documentation nécessaire et présente un rapport à cet effet.
 2
 
-Le service des communes (ci-après: le service) est chargé d'établir ce
-rapport, qui traite notamment des points suivants:
-1. situation financière de la commune, comprenant les résultats du compte
-de fonctionnement des cinq derniers exercices, ainsi que des extraits du
-bilan, avec des indications comparatives;
+Le service des communes (ci-après: le service) est chargé d'établir ce rapport,
+qui traite notamment des points suivants:
+1. situation financière de la commune, comprenant les résultats du compte de
+fonctionnement des cinq derniers exercices, ainsi que des extraits du bilan,
+avec des indications comparatives;
 2. fiscalité et capacité contributive;
 3. indicateurs financiers sur trois exercices au minimum;
 4. aides antérieures du fonds;
@@ -103,12 +102,12 @@ bilan, avec des indications comparatives;
 6. nature et opportunité de l'investissement.
 Formes de l'aide
 
-Art. 8 1Le Conseil d'Etat, sur proposition du département, fixe le montant,
-la forme et les conditions éventuelles de l'aide.
+Art. 8 1Le Conseil d'Etat, sur proposition du département, fixe le montant, la
+forme et les conditions éventuelles de l'aide.
 2
 
-On entend par investissements rentabilisables, au sens de l'article 6, alinéa
-3, lettre a, de la loi, des investissements financés par des ventes à des
+On entend par investissements rentabilisables, au sens de l'article 6, alinéa 3,
+lettre a, de la loi, des investissements financés par des ventes à des
 particuliers (par exemple: eau, électricité, gaz, chauffage à distance).
 3
 
@@ -117,47 +116,46 @@ Les prêts sont généralement remboursables en vingt ans.
 Cas exceptionnels
 
 Art. 9 1Une aide peut exceptionnellement être allouée à une ou plusieurs
-communes dont la situation financière et fiscale ne satisfait pas aux
-exigences de la loi si cette aide est de nature à consolider ou à améliorer la
-position d'une ou plusieurs communes en situation financière difficile.
+communes dont la situation financière et fiscale ne satisfait pas aux exigences
+de la loi si cette aide est de nature à consolider ou à améliorer la position d'une
+ou plusieurs communes en situation financière difficile.
 2
 
-Une aide d'assainissement du bilan, accompagnée éventuellement d'un
-prêt de trésorerie, peut en outre être exceptionnellement accordée à une
-2
+Une aide d'assainissement du bilan, accompagnée éventuellement d'un prêt
+de trésorerie, peut en outre être exceptionnellement accordée à une commune
+en situation de déficit structurel, dont la fortune nette s'amenuise fortement et
+qui décide une augmentation sensible de son coefficient d'impôt.
 
-172.410
-commune en situation de déficit structurel, dont la fortune nette s'amenuise
-fortement et qui décide une augmentation sensible de son coefficient
-d'impôt.
 III. Aides de fonctionnement
 Conditions fiscales Art. 10
 
 Le coefficient d'impôt communal minimal, nécessaire pour pouvoir
 bénéficier d'une aide de fonctionnement, est de 25 points plus élevé que le
-coefficient d'impôt moyen de l'ensemble des communes (art. 7, al. 2, de la
-loi).
+coefficient d'impôt moyen de l'ensemble des communes (art. 7, al. 2, de la loi).
 
 Autres conditions
 
 Art. 11 Le Conseil d'Etat peut lier l'octroi d'aides de fonctionnement à des
 conditions telles que l'obligation, pour la commune, de faire approuver ses
-investissements par le département ou de prendre des mesures d'économie
-de fonctionnement.
+investissements par le département ou de prendre des mesures d'économie de
+fonctionnement.
 
 Demande et
 formes de l'aide
 
 Art. 12
+2
 
 1
 
 Les articles 5 à 7 du présent règlement s'appliquent par analogie.
 
+L'aide est accordée en principe sous forme d'un subside, le prêt sans intérêt
+intervenant à titre complémentaire.
+
 2
 
-L'aide est accordée en principe sous forme d'un subside, le prêt sans
-intérêt intervenant à titre complémentaire.
+172.410
 IV. Aides d'encouragement
 Aides
 d'encouragement:
@@ -167,9 +165,9 @@ Art. 13 1Les aides d'encouragement peuvent être accordées à toutes les
 communes.
 2
 
-Les aides à la collaboration intercommunale concernent des
-investissements réalisés en commun par plusieurs communes, qui
-permettent une efficacité accrue ou des économies.
+Les aides à la collaboration intercommunale concernent des investissements
+réalisés en commun par plusieurs communes, qui permettent une efficacité
+accrue ou des économies.
 3
 
 Exceptionnellement, elles peuvent concerner des dépenses
@@ -194,22 +192,18 @@ par l'Etat.
 2
 
 Celles concernant les investissements sont octroyées sur requête des
-Conseils communaux concernés, sous forme d'un subside fixé en
-proportion de l'investissement à charge de chaque commune.
-3
-
-172.410
-
+Conseils communaux concernés, sous forme d'un subside fixé en proportion
+de l'investissement à charge de chaque commune.
 3
 
 Celles concernant les dépenses de fonctionnement sont octroyées sur
-proposition d'un ou de plusieurs départements et doivent, d'une part,
-respecter les conditions figurant à l'alinéa 1 ci-devant et, d'autre part, tenir
-compte de la situation financière et fiscale des communes bénéficiaires.
+proposition d'un ou de plusieurs départements et doivent, d'une part, respecter
+les conditions figurant à l'alinéa 1 ci-devant et, d'autre part, tenir compte de la
+situation financière et fiscale des communes bénéficiaires.
 Aides à la fusion
 
-Art. 15 Les aides à la fusion de communes sont accordées, sur requête
-des Conseils communaux concernés, sous forme de subsides.
+Art. 15 Les aides à la fusion de communes sont accordées, sur requête des
+Conseils communaux concernés, sous forme de subsides.
 
 Frais d'étude
 
@@ -220,10 +214,9 @@ Calcul du subside
 d'aide à la fusion
 
 Art. 17 1Le subside octroyé pour la fusion est calculé en multipliant, pour
-chacune des communes fusionnées, le montant de 400 francs par le chiffre
-de leur population, pondéré par le coefficient d'impôt relatif moyen et
-l'inverse du revenu fiscal relatif moyen de l'ensemble des communes
-fusionnées.
+chacune des communes fusionnées, le montant de 400 francs par le chiffre de
+leur population, pondéré par le coefficient d'impôt relatif moyen et l'inverse du
+revenu fiscal relatif moyen de l'ensemble des communes fusionnées.
 2
 
 Le chiffre de la population ainsi que le coefficient d'impôt relatif moyen et le
@@ -232,45 +225,46 @@ préalable rendue par le Conseil d'Etat en application de l'article 21 ci-après
 3
 
 Exceptionnellement, le Conseil d'Etat peut allouer un subside supérieur au
-montant par habitant fixé à l'alinéa premier, s'agissant de communes dans
-une situation financière difficile malgré un coefficient d'impôt élevé.
+montant par habitant fixé à l'alinéa premier, s'agissant de communes dans une
+situation financière difficile malgré un coefficient d'impôt élevé.
 Plafond d'aide
 
 Art. 18 1Lorsque la population d'une des communes qui fusionnent est
-supérieure à 2500 habitants, la part du subside de cette commune se
-calcule sur une population de 2500 habitants.
+supérieure à 2500 habitants, la part du subside de cette commune se calcule
+sur une population de 2500 habitants.
 2
 
 Un plafond plus élevé, de 5000 habitants au maximum, peut
 exceptionnellement être admis pour des communes de plus de 10.000
 habitants.
+
+3
+
+172.410
 Aide en cas de
 fusions
 successives
 
-Art. 19 En cas de fusions successives, les anciennes communes qui ont
-été prises en considération pour le calcul d'un premier subside ne le seront
-plus pour le calcul du ou des subsides complémentaires.
+Art. 19 En cas de fusions successives, les anciennes communes qui ont été
+prises en considération pour le calcul d'un premier subside ne le seront plus
+pour le calcul du ou des subsides complémentaires.
 
 Convention de
 fusion
 
-Art. 20 Les communes qui envisagent une fusion adoptent une convention
-de fusion qui comprend au moins les indications suivantes:
+Art. 20 Les communes qui envisagent une fusion adoptent une convention de
+fusion qui comprend au moins les indications suivantes:
 a) noms des anciennes communes et nom de la commune fusionnée;
 b) date de la fusion;
-
-4
-
-172.410
 c) composition et mode d'élection des autorités de la commune fusionnée;
 d) budget prévisionnel de la commune fusionnée et coefficient d'impôt;
 e) transfert de tous les biens à la commune fusionnée;
 f) liquidation ou reprise des participations des anciennes communes à des
-entités extracommunales (syndicats intercommunaux, sociétés
-anonymes, etc.);
+entités extracommunales (syndicats intercommunaux, sociétés anonymes,
+etc.);
 g) acquisition du droit de cité de la commune fusionnée par les citoyens des
 anciennes communes.
+
 Procédure de
 fusion
 
@@ -279,8 +273,8 @@ Conseil d'Etat un projet de convention selon le modèle défini à l'article 20,
 signé par tous les Conseils communaux.
 2
 
-Sur proposition du département, le Conseil d'Etat rend une décision
-préalable, fixant notamment le montant de l'aide d'encouragement.
+Sur proposition du département, le Conseil d'Etat rend une décision préalable,
+fixant notamment le montant de l'aide d'encouragement.
 3
 
 Le projet de convention, éventuellement amendé, est ensuite soumis aux
@@ -292,35 +286,37 @@ La fusion exige l'accord de toutes les communes intéressées.
 
 5
 
-Une fois acquis l'accord de celles-ci, la convention de fusion est transmise
-au Conseil d'Etat, pour sanction.
+Une fois acquis l'accord de celles-ci, la convention de fusion est transmise au
+Conseil d'Etat, pour sanction.
 6
 
 La sanction n'intervient qu'après l'approbation de la fusion par le Grand
-Conseil, au travers d'une loi modifiant l'article 2 LCo (Tableau des
-communes), soumise au référendum facultatif.
+Conseil, au travers d'une loi modifiant l'article 2 LCo (Tableau des communes),
+soumise au référendum facultatif.
 Versement du
 subside
 
-Art. 22 Le subside d'aide à la fusion est versé dans l'année qui suit
-l'entrée en vigueur de la fusion.
-V. Dispositions finales
+Art. 22 Le subside d'aide à la fusion est versé dans l'année qui suit l'entrée
+en vigueur de la fusion.
 
+V. Dispositions finales
 Abrogation
 
 Art. 23 Sont abrogés:
 – le règlement d'exécution de la loi concernant la création et l'utilisation du
 fonds de compensation destiné à venir en aide aux communes dont la
-situation financière est difficile, du 8 février 19523),
-– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 20024).
-3)
+situation financière est difficile, du 8 février 19524),
+– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 20025).
+
+4)
+5)
+
+4
 
 RLN II 354
-
-5
+Non publié
 
 172.410
-
 Exécution
 
 Art. 24 Le département est chargé de l'application du présent règlement.
@@ -338,8 +334,4 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-
-6
-
-Non publié
+5
