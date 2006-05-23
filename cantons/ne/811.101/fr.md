@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.101"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce"
 lang: "fr"
-version: "1999-01-01"
-source: "https://www.lexfind.ch/tolv/59289/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/59291/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11222"
 format: "pdf"
 ---
@@ -18,157 +18,141 @@ Règlement d'exécution
 de la loi d'introduction de la loi fédérale sur le travail
 dans l'industrie, l'artisanat et le commerce
 
-Tiré à part
-de janvier 1999
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce,
-du 13 mars 19641), (appelée ci-après: loi fédérale) et ses ordonnances
-d'application;
-vu la loi cantonale d'introduction de la loi fédérale sur le travail dans
-l'industrie, l'artisanat et le commerce, du 22 février 19662);
+vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13
+mars 19641), (appelée ci-après: loi fédérale) et ses ordonnances d'application;
+vu la loi cantonale d'introduction de la loi fédérale sur le travail dans l'industrie,
+l'artisanat et le commerce, du 22 février 19662);
 sur la proposition du conseiller d'Etat, chef du département de l'Industrie,
 arrête:
 
 I. Autorités compétentes
-1. Département de l'Industrie
-1
-
-Article premier Le département de l'Industrie est chargé de veiller à
+1. Département de l'économie3)
+Article premier4) 1Le Département de l'économie est chargé de veiller à
 l'application des lois fédérale et cantonale sur le travail.
 2
 
-Sous réserve des dispositions contraires du présent règlement, il exerce
-les compétences déléguées au canton par la loi fédérale.
+Sous réserve des dispositions contraires du présent règlement, il exerce les
+compétences déléguées au canton par la loi fédérale.
 
-2. Inspection cantonale du travail
-Art. 23) 1Pour l'accomplissement de sa tâche, le département de
-l'Industrie dispose des services de l'inspection cantonale du travail.
+2. Service de l’inspection et de la santé au travail5)
+Art. 26) 1Pour l'accomplissement de sa tâche, le département de l'économie
+dispose du service de l'inspection et de la santé au travail (ci-après: le
+service).
 2
 
-L'inspection cantonale du travail est chargée notamment de:
+Le service est chargé notamment de:
 
-RLN IX 199
-1)
-RS 822.11
-2)
-RSN 811.10
-3)
-Nouvelle teneur selon A du 23 juin 1986 (RLN XI 490) et A du 8 octobre 1990
-(RLN XV 184)
-
-1
-
-811.101
-a) requérir de l'Office fédéral de l'industrie, des arts et métiers et du travail
-l'assujettissement total ou partiel des entreprises industrielles à la loi
-fédérale;
+a) requérir du Secrétariat d’Etat à l’économie (seco) l'assujettissement total ou
+partiel des entreprises industrielles à la loi fédérale;
 b) se prononcer en cas de doute sur l'applicabilité de la loi fédérale à des
 entreprises non industrielles ou à certains travailleurs occupés dans une
 entreprise industrielle ou non industrielle;
 c) tenir le registre cantonal des entreprises industrielles et informer les
 communes des inscriptions qui les concernent;
 d) assurer le contrôle des entreprises assujetties à la loi fédérale;
-e) recevoir et contrôler les règlements d'entreprises et les modifications qui
-y sont apportées;
-f) accorder l'autorisation de prolonger la durée du travail ou d'observer un
-horaire spécial lorsque la loi fédérale en attribue la compétence au
-canton;
-g) autoriser les entreprises soumises à la loi fédérale à employer des
-jeunes gens âgés de moins de 15 ans;
-h) approuver les plans de construction ou de transformation de locaux
-d'une entreprise industrielle;
-i) accorder aux entreprises industrielles l'autorisation d'ouvrir leurs locaux
-à l'exploitation et, le cas échéant, reconnaître des locaux dont les plans
-n'ont pas été préalablement approuvés.
-3
-
-Le département de l'Economie publique dispose des services de
-l'inspection cantonale du travail et fait appel au service neuchâtelois de
-médecine du travail et d'hygiène industrielle.
-
-3. Autres services cantonaux
+RLN IX 199
+1)
+RS 822.11
+2)
+RSN 811.10
+3)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 4)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+5)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+6)
+Nouvelle teneur selon A du 23 juin 1986 (RLN XI 490), A du 8 octobre 1990 (RLN XV 184) et
+A du 24 mai 2006 (FO 2006 N° 39)
 
-Art. 3 L'inspection cantonale du travail peut solliciter la collaboration des
-autres services de l'administration cantonale, notamment du service
-cantonal de la protection de l'environnement, de la police cantonale, de la
-police sanitaire et des polices des constructions et du feu.
-
-4)
-
-2
-
-Teneur selon A du 8 octobre 1990 (RLN XV 184)
+1
 
 811.101
+e) recevoir et contrôler les règlements d'entreprises et les modifications qui y
+sont apportées;
+f) accorder l'autorisation de prolonger la durée du travail ou d'observer un
+horaire spécial lorsque la loi fédérale en attribue la compétence au canton;
+g) autoriser les entreprises soumises à la loi fédérale à employer des jeunes
+gens âgés de moins de 15 ans;
+h) approuver les plans de construction ou de transformation de locaux d'une
+entreprise industrielle;
+i) accorder aux entreprises industrielles l'autorisation d'ouvrir leurs locaux à
+l'exploitation et, le cas échéant, reconnaître des locaux dont les plans n'ont
+pas été préalablement approuvés.
+
+3. Autres services cantonaux
+Art. 37) Le service peut solliciter la collaboration des autres services de
+l'administration cantonale.
+
 4. Communes
-
-Art. 4 Le département de l'Industrie peut charger les communes de
+Art. 48) Le Département de l'économie peut charger les communes de
 certaines tâches déterminées.
-II. Procédure d'approbation des plans des
+
+II. Procédure d'approbation des plans des constructions ou de
 transformation des entreprises industrielles
-
-constructions
-
-ou
-
-de
-
-Art. 5 1Les demandes d'approbation des plans de construction ou de
+Art. 59) 1Les demandes d'approbation des plans de construction ou de
 transformation d'installations industrielles, ainsi que les documents qui s'y
-rapportent, notamment la formule "Etat descriptif", doivent être adressées
-en deux exemplaires à l'inspection cantonale du travail.
+rapportent, notamment la formule "Etat descriptif", doivent être adressées en
+deux exemplaires au service.
 2
 
-L'inspection cantonale du travail communique un double de sa décision au
-Conseil communal, à la Caisse nationale suisse d'assurance en cas
-d'accidents et à l'Inspection fédérale du travail.
+Le service communique un double de sa décision au Conseil communal, à la
+Suva et à l'Inspection fédérale du travail.
 3
 
 Aucun permis ne peut être délivré par le Conseil communal compétent en
-vertu de la législation cantonale sur les constructions, tant et aussi
-longtemps que l'inspection cantonale du travail n'a pas approuvé les plans
-conformément à la loi fédérale.
-III. Autorisations d'exploiter délivrées à des entreprises industrielles
-1
+vertu de la législation cantonale sur les constructions, tant et aussi longtemps
+que le service n'a pas approuvé les plans conformément à la loi fédérale.
 
-Art. 6 Les demandes d'autorisation d'exploiter une entreprise industrielle
-doivent être adressées à l'inspection cantonale du travail.
+III. Autorisations d'exploiter délivrées à des entreprises industrielles
+Art. 610) 1Les demandes d'autorisation d'exploiter une entreprise industrielle
+doivent être adressées au service.
 2
 
-L'autorisation est délivrée par l'inspection cantonale du travail après
-consultation de l'Inspection fédérale du travail; un double de cette décision
-est communiqué au Conseil communal, à la Caisse nationale suisse
-d'assurance en cas d'accidents et à l'Inspection fédérale du travail.
+L'autorisation est délivrée par le service après consultation de l'Inspection
+fédérale du travail; un double de cette décision est communiqué au Conseil
+communal, à la Suva et à l'Inspection fédérale du travail.
 3
 
-Tant et aussi longtemps que cette décision n'a pas été prise, aucun
-permis d'occupation ne peut être délivré par le Conseil communal, en vertu
-de la législation cantonale sur les constructions.
-IV. Installations des entreprises non industrielles
-Art. 7 1Toute demande de permis de construction formulée par une
-entreprise non industrielle qui est assujettie à la loi fédérale doit être
-transmise pour préavis à l'inspection cantonale du travail:
+Tant et aussi longtemps que cette décision n'a pas été prise, aucun permis
+d'occupation ne peut être délivré par le Conseil communal, en vertu de la
+législation cantonale sur les constructions.
+7)
 
-3
+Teneur selon A du 8 octobre 1990 (RLN XV 184) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+9)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+10)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+8)
+
+2
 
 811.101
-a) par le Conseil communal si ce dernier a été dispensé par le Conseil
-d'Etat de la procédure d'approbation des plans par la loi cantonale sur
-5)
-les constructions, du 12 février 1957 ;
-b) par le département des Travaux publics, dans les autres cas.
+IV. Installations des entreprises non industrielles
+Art. 711) 1Toute demande de permis de construction formulée par une
+entreprise non industrielle qui est assujettie à la loi fédérale doit être transmise
+pour préavis au service:
+a) par le Conseil communal si ce dernier a été dispensé par le Conseil d'Etat
+de la procédure d'approbation des plans par la loi cantonale sur les
+constructions, du 12 février 195712);
+b) par le Département de la gestion du territoire, dans les autres cas.
 2
 
-Pour protéger la vie et la santé des travailleurs, l'inspection cantonale du
-travail peut exiger que des mesures soient prises en application des
-dispositions de la loi fédérale. Les remarques formulées par l'inspection
-cantonale du travail feront partie intégrante du permis de construire délivré
-par le Conseil communal.
+Pour protéger la vie et la santé des travailleurs, le service peut exiger que des
+mesures soient prises en application des dispositions de la loi fédérale. Les
+remarques formulées par le service feront partie intégrante du permis de
+construire délivré par le Conseil communal.
+
 V. Emploi de jeunes gens âgés de moins de 15 ans
-Art. 8 1Les entreprises soumises à la loi fédérale ne peuvent employer
-des jeunes gens ou des jeunes filles âgés de moins de quinze ans sans
-l'autorisation de l'inspection cantonale du travail.
+Art. 813) 1Les entreprises soumises à la loi fédérale ne peuvent employer des
+jeunes gens ou des jeunes filles âgés de moins de quinze ans sans
+l'autorisation du service.
 2
 
 Les demandes d'autorisation de cette nature doivent être présentées par
@@ -176,37 +160,51 @@ l'employeur et accompagnées du consentement écrit du détenteur de la
 puissance paternelle.
 3
 
-S'il y a lieu, l'inspection cantonale du travail prend l'avis des autorités
-scolaires.
-VI. Dénonciations
+S'il y a lieu, le service prend l'avis des autorités scolaires.
 
-Art. 9 Toute infraction à une disposition de la législation fédérale ou
-cantonale à une décision administrative s'y rapportant doit être signalée à
-l'inspection cantonale du travail, qui décide la suite qu'il convient de lui
-donner.
+VI. Dénonciations
+Art. 914) Toute infraction à une disposition de la législation fédérale ou
+cantonale à une décision administrative s'y rapportant doit être signalée au
+service, qui décide la suite qu'il convient de lui donner.
+
 VII. Recours
-Art. 10 1Les décisions de l'inspection cantonale du travail peuvent faire
-l'objet d'un recours au département de l'Industrie.
+Art. 1015) 1Les décisions du service peuvent faire l'objet d'un recours au
+Département de l'économie.
 2
 
-Les décisions du département de l'Industrie peuvent faire l'objet d'un
-recours au Tribunal administratif.
-
-5)
-
-4
-
-RLN II 638; actuellement L du 25 mars 1996 (RSN 720.0)
-
-811.101
+Les décisions du Département de l'économie peuvent faire l'objet d'un recours
+au Tribunal administratif.
 3
 
 La loi sur la procédure et la juridiction administratives est applicable sous
-réserve de l'article 56 de la loi fédérale sur le travail dans l'industrie,
-l'artisanat et le commerce6).
-VIII. Emoluments
+réserve de l'article 56 de la loi fédérale sur le travail dans l'industrie, l'artisanat
+et le commerce16).
 
-Art. 11
+11)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RLN II 638; actuellement L du 25 mars 1996 (RSN 720.0)
+13)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+14)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+15)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+16)
+RS 822.11
+12)
+
+3
+
+811.101
+VIII. Emoluments
+Art. 1117)
+
+1
+
+Les émoluments suivants sont perçus:
+Fr.
+
 a)
 
 b)
@@ -215,46 +213,44 @@ c)
 d)
 e)
 
-7)
-
-1
-
-Les émoluments suivants sont perçus:
-Fr.
-
 Fr.
 
 approbation des plans de construction ou de
 transformation d'une entreprise industrielle
 (les expertises techniques, les examens
 supplémentaires sont en principe facturés en
-sus) ............................................................... de
+sus) .................................................................
+
+de
 
 60.– à
 
 1.200.–
 
-autorisation
-d'exploiter
-une
-entreprise
+autorisation d'exploiter une entreprise
 industrielle (si plusieurs inspections sont
-nécessaires, l'émolument peut être majoré en
-conséquence) ............................................... de
+nécessaires, l'émolument peut être majoré
+en conséquence) ............................................
+
+de
 
 60.– à
 
 600.–
 
 autorisation de prolonger la durée du travail
-et d'observer un horaire spécial .................... de
+et d'observer un horaire spécial .....................
+
+de
 
 30.– à
 
 200.–
 
 autorisation d'installer et d'exploiter des
-récipients soumis au contrôle obligatoire ...... de
+récipients soumis au contrôle obligatoire .......
+
+de
 
 40.– à
 
@@ -262,7 +258,9 @@ récipients soumis au contrôle obligatoire ...... de
 
 autres cas, expertises, préparation de
 dossiers, selon l'importance des travaux
-demandés ..................................................... de
+demandés .......................................................
+
+de
 
 20.– à
 
@@ -270,63 +268,39 @@ demandés ..................................................... de
 
 2
 
-Dans les cas prévus sous lettres a et b, l'émolument est fixé en fonction
-de l'importance et de la nature de l'entreprise et de ses installations; dans
-les autres cas, l'émolument est fixé en fonction de l'ampleur de la
-demande ou du travail occasionné à l'administration cantonale.
+Dans les cas prévus sous lettres a et b, l'émolument est fixé en fonction de
+l'importance et de la nature de l'entreprise et de ses installations; dans les
+autres cas, l'émolument est fixé en fonction de l'ampleur de la demande ou du
+travail occasionné à l'administration cantonale.
+
 IX. Dispositions transitoires et finales
 1. Textes restant en vigueur
-
-Art. 12 En application de l'article 73, alinéa 4, de la loi fédérale, les
-arrêtés suivants restent notamment en vigueur:
-
-6)
-7)
-
-RS 822.11
-er
-Teneur selon A du 1 février 1999 (FO 1999 N° 10)
-
-5
-
-811.101
-a) l'arrêté autorisant les magasins de cigares de La Chaux-de-Fonds à
-rester ouverts le dimanche dès la première heure jusqu'à midi, du 2
-septembre 1930;
-b) l'arrêté portant fermeture des salons de coiffure le dimanche à
-Cortaillod, du 3 avril 1934;
-c) l'arrêté portant fermeture le dimanche des salons de coiffure de Bevaix,
-du 23 avril 1934.
+Art. 1218)
 
 2. Texte modifié
-
-Art. 13 L'article 27 de l'arrêté concernant l'institution d'un office de
-conciliation en matière de conflit de travail, du 9 avril 19188), est abrogé et
-remplacé par la disposition suivante:
-Art. 27 Sont passibles de l'amende jusqu'à 2000 francs ou des
-arrêts jusqu'à quinze jours:
-1. toute infraction aux dispositions du présent arrêté;
-2. toute inexécution d'une décision de l'office de conciliation ou
-l'arbitrage.
+Art. 1319)
 
 3. Texte abrogé
-
 Art. 14 Le règlement d'exécution de la loi fédérale sur le travail dans
-9)
-l'industrie, l'artisanat et le commerce, du 22 avril 1966 , est abrogé.
+l'industrie, l'artisanat et le commerce, du 22 avril 196620), est abrogé.
 
 4. Exécution
-Art. 15 1Le département de l'Industrie est chargé de l'application du
+Art. 1521) 1Le Département de l'économie est chargé de l'application du
 présent règlement, qui entre en vigueur le 1er avril 1983.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+17)
 
-8)
-9)
-
-6
-
-RSN 810.40
+Teneur selon A du 1er février 1999 (FO 1999 N° 10)
+Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+19)
+Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+20)
 RLN III 706
+21)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+18)
+
+4
