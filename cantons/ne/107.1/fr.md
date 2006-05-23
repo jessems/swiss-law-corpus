@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "107.1"
 title: "Arrêté portant adhésion du canton de Neuchâtel à la Conférence TransJurassienne"
 lang: "fr"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/62150/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/62151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11748"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ mai
 Arrêté
 portant adhésion du canton de Neuchâtel
 à la Conférence TransJurassienne
+
+Etat au
+24 mai 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil portant adhésion du canton de Neuchâtel à
@@ -35,17 +38,16 @@ de Vaud, de Neuchâtel et du Jura et les partenaires français énumérés
 dans la convention mentionnée ci-après.
 Art. 2 Le Conseil d'Etat approuve le règlement intérieur de la Conférence
 TransJurassienne.
-Art. 3 Le Conseil d'Etat délègue au chef du Département de l'économie
-publique la compétence de le représenter lors de la signature de la
-convention instituant la Conférence TransJurassienne, le 1er juillet 2002, à
-Pontarlier.
+Art. 33) Le Conseil d'Etat délègue au chef du Département de l'économie
+la compétence de le représenter lors de la signature de la convention
+instituant la Conférence TransJurassienne, le 1er juillet 2002, à Pontarlier.
 
-o
-
-FO 2002 N 60
+FO 2002 No 60
 1)
 RSN 107
 2)
 RSN 101
+3)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
