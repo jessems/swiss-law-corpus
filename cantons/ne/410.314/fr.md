@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.314"
 title: "Arrêté relatif à la charge horaire des élèves et à la répartition des branches dans l'enseignement primaire"
 lang: "fr"
-version: "1990-05-16"
-source: "https://www.lexfind.ch/tolv/57724/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/57726/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10927"
 format: "pdf"
 ---
@@ -19,6 +19,9 @@ relatif à la charge horaire des élèves
 et à la répartition des branches
 dans l'enseignement primaire
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
 vu le préavis du Conseil scolaire, du 22 novembre 1989;
@@ -26,23 +29,18 @@ sur la proposition du conseiller d'Etat, chef du département de l'Instruction
 publique,
 arrête:
 
-1
-
-Article premier La charge horaire des élèves et la répartition des
-branches dans l'enseignement primaire (grille-horaire), du 16 mai 1990,
-sont adoptées.
+Article premier 1La charge horaire des élèves et la répartition des branches
+dans l'enseignement primaire (grille-horaire), du 16 mai 1990, sont adoptées.
 2
 
 La grille-horaire fait partie intégrante du présent arrêté.
 
-Art. 2 L'enseignement est assuré selon les principes des plans d'études
-des écoles de la Suisse romande des degrés 1 à 4 et 5 à 6 adoptés les 22
-septembre 19722), pour les degrés 1 à 4, et 30 octobre 19793), pour les
-degrés 5 et 6.
-
-Art. 3 Le département de l'Instruction publique est chargé d'arrêter les
-modalités d'application.
-
+Art. 2 L'enseignement est assuré selon les principes des plans d'études des
+écoles de la Suisse romande des degrés 1 à 4 et 5 à 6 adoptés les 22
+septembre 19722), pour les degrés 1 à 4, et 30 octobre 19793), pour les degrés
+5 et 6.
+Art. 34) Le Département de l'éducation, de la culture et des sports est chargé
+d'arrêter les modalités d'application.
 Art. 4 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
@@ -53,5 +51,7 @@ RSN 410.10
 RSN 410.311
 3)
 RSN 410.312
+4)
+Teneur selon A du 24 mai 2006
 
 1
