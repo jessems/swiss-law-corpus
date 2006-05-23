@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.423"
 title: "Règlement concernant la police sanitaire des abeilles"
 lang: "fr"
-version: "1999-03-01"
-source: "https://www.lexfind.ch/tolv/56919/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/56920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10777"
 format: "pdf"
 ---
@@ -17,31 +17,36 @@ novembre
 Règlement
 concernant la police sanitaire des abeilles
 
-Tiré à part
-de mars 1999
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les mesures à prendre pour combattre les épizooties,
-du 1er juillet 19661);
+vu la loi fédérale sur les mesures à prendre pour combattre les épizooties, du
+1er juillet 19661);
 vu l'ordonnance relative à la loi fédérale sur les mesures à prendre pour
-2)
-combattre les épizooties, du 15 décembre 1967 ;
+combattre les épizooties, du 15 décembre 19672);
 vu le préavis du vétérinaire cantonal;
-sur la proposition du conseiller d'Etat, chef du Département de
-l'Agriculture,
+sur la proposition du conseiller d'Etat, chef du Département de l'Agriculture,
 arrête:
 
 I. Organisation
 Article premier3) La lutte contre les maladies des abeilles soumises à
-déclaration obligatoire est organisée par le Département de l'économie
-publique (ci-après: le département) et le service vétérinaire cantonal (ciaprès: le service).
-
+déclaration obligatoire est organisée par le Département de l'économie (ciaprès: le département) et le service vétérinaire cantonal (ci-après: le service).
 Art. 2 Un inspecteur cantonal des ruchers et un adjoint secondent le
 vétérinaire cantonal dans la lutte contre les maladies des abeilles.
-Art. 34) Le territoire du canton est divisé en cercles d'inspection des
-ruchers. Le département fixe les limites des différents cercles d'inspection.
-
+Art. 34) Le territoire du canton est divisé en cercles d'inspection des ruchers.
+Le département fixe les limites des différents cercles d'inspection.
 Art. 4 Dans chaque cercle d'inspection, la surveillance est exercée par un
 inspecteur et un ou plusieurs suppléants.
+Art. 55) L'inspecteur cantonal, les inspecteurs et leurs suppléants sont
+nommés et révoqués par le département.
+2
+
+Ils peuvent remplir leurs fonctions jusqu'à l'âge de 65 ans révolus.
+
+Art. 66) 1Le service vétérinaire et l'inspecteur cantonal des ruchers organisent
+en collaboration avec la section apicole les cours d'instruction et de
+perfectionnement des inspecteurs des ruchers et de leurs suppléants,
 
 RLN IV 428
 1)
@@ -49,25 +54,17 @@ RS 916.40
 2)
 RS 916.401
 3)
-o
-Teneur selon A du 3 juillet 1996 (FO 1996 N 50)
+Teneur selon A du 3 juillet 1996 (FO 1996 No 50) et A du 24 mai 2006 (FO 2006 N° 39)
 4)
-o
-Teneur selon A du 3 juillet 1996 (FO 1996 N 50)
+Teneur selon A du 3 juillet 1996 (FO 1996 No 50)
+5)
+Teneur selon R du 31 mars 1999 (FO 1999 N° 27)
+6)
+Teneur selon A du 3 juillet 1996 (FO 1996 No 50)
 
 1
 
 916.423
-
-Art. 55) L'inspecteur cantonal, les inspecteurs et leurs suppléants sont
-nommés et révoqués par le département.
-2
-
-Ils peuvent remplir leurs fonctions jusqu'à l'âge de 65 ans révolus.
-
-Art. 66) 1Le service vétérinaire et l'inspecteur cantonal des ruchers
-organisent en collaboration avec la section apicole les cours d'instruction et
-de perfectionnement des inspecteurs des ruchers et de leurs suppléants,
 conformément à l'article 310, alinéa 1, de l'ordonnance sur les épizooties
 (OFE), du 27 juin 19957).
 2
@@ -78,94 +75,72 @@ cantons.
 
 Les inspecteurs et leurs suppléants sont tenus de participer aux cours
 d'instruction et de perfectionnement organisés à leur intention.
-
-Art. 7 Les inspecteurs des ruchers et leurs suppléants sont les
-collaborateurs de l'inspecteur cantonal; ils travaillent sous ses ordres et
-selon un cahier des charges. En cas de nécessité, ils peuvent être appelés
-à collaborer dans d'autres cercles d'inspection.
+Art. 7 Les inspecteurs des ruchers et leurs suppléants sont les collaborateurs
+de l'inspecteur cantonal; ils travaillent sous ses ordres et selon un cahier des
+charges. En cas de nécessité, ils peuvent être appelés à collaborer dans
+d'autres cercles d'inspection.
 Art. 8 1Les inspecteurs et leurs suppléants ont en tout temps le droit de
 pénétrer dans les ruchers et locaux pour l'accomplissement de leur activité
 officielle.
 2
 
-Si l'inspection ne peut avoir lieu par suite de l'absence de l'apiculteur ou
-de son représentant alors qu'il a été régulièrement convoqué, une nouvelle
-visite aura lieu aux frais de l'apiculteur.
-Art. 98) Un numéro d'ordre sera attribué à chaque rucher. L'apiculteur doit
-le faire figurer bien en vue; le service pourra disposer des ruchers sans
-numéro.
+Si l'inspection ne peut avoir lieu par suite de l'absence de l'apiculteur ou de
+son représentant alors qu'il a été régulièrement convoqué, une nouvelle visite
+aura lieu aux frais de l'apiculteur.
+Art. 98) Un numéro d'ordre sera attribué à chaque rucher. L'apiculteur doit le
+faire figurer bien en vue; le service pourra disposer des ruchers sans numéro.
 Art. 10 Les ruchers seront recensés le 1er novembre de chaque année. A
-cette date, les apiculteurs doivent déclarer leur cheptel à l'inspecteur du
-cercle.
+cette date, les apiculteurs doivent déclarer leur cheptel à l'inspecteur du cercle.
 
-5)
-6)
+II. Mesures de lutte
+Art. 11 Tout propriétaire, détenteur ou gardien de ruches d'abeilles, a
+l'obligation d'annoncer immédiatement à son inspecteur toute colonie
+suspecte, malade ou périe.
+Art. 12 Les inspecteurs procèdent au contrôle des ruchers en cas de
+maladie, de suspicion ou dans le cadre des mesures préventives ordonnées
+par l'inspecteur cantonal.
+Art. 13 Les ruches doivent être telles qu'elles permettent un examen détaillé
+du couvain.
+Art. 14 Les ruches non habitées ou contenant des colonies péries doivent
+être fermées.
+Art. 15 Le matériel doit être propre et au besoin désinfecté.
+Art. 16 Les déchets (miel, cire, résidus, etc., et leurs emballages) ne doivent
+pas être laissés à portée des abeilles.
+
 7)
 8)
 
 2
 
-Teneur selon R du 31 mars 1999 (FO 1999 N° 27)
-Teneur selon A du 3 juillet 1996 (FO 1996 No 50)
 RS 916.401
-o
-Teneur selon A du 3 juillet 1996 (FO 1996 N 50)
+Teneur selon A du 3 juillet 1996 (FO 1996 No 50)
 
 916.423
-II. Mesures de lutte
-
-Art. 11 Tout propriétaire, détenteur ou gardien de ruches d'abeilles, a
-l'obligation d'annoncer immédiatement à son inspecteur toute colonie
-suspecte, malade ou périe.
-
-Art. 12 Les inspecteurs procèdent au contrôle des ruchers en cas de
-maladie, de suspicion ou dans le cadre des mesures préventives
-ordonnées par l'inspecteur cantonal.
-
-Art. 13 Les ruches doivent être telles qu'elles permettent un examen
-détaillé du couvain.
-
-Art. 14 Les ruches non habitées ou contenant des colonies péries doivent
-être fermées.
-
-Art. 15 Le matériel doit être propre et au besoin désinfecté.
-
-Art. 16 Les déchets (miel, cire, résidus, etc., et leurs emballages) ne
-doivent pas être laissés à portée des abeilles.
-1
-
-Art. 17 L'emploi d'antibiotiques et de sulfamidés doit être préalablement
+Art. 17 1L'emploi d'antibiotiques et de sulfamidés doit être préalablement
 autorisé par le vétérinaire cantonal ou l'inspecteur cantonal qui fixent les
 conditions d'emploi.
 2
 
 Demeurent réservées les directives de la Station apicole du Liebefeld.
 
-Art. 18 Les essaims d'origine inconnue sont isolés et annoncés à
-l'inspecteur pour contrôle du couvain, Ils ne seront incorporés dans un
-rucher que si les résultats des examens sont négatifs. Dans les zones
-séquestrées, ces essaims seront détruits sans délai.
-
+Art. 18 Les essaims d'origine inconnue sont isolés et annoncés à l'inspecteur
+pour contrôle du couvain, Ils ne seront incorporés dans un rucher que si les
+résultats des examens sont négatifs. Dans les zones séquestrées, ces
+essaims seront détruits sans délai.
 Art. 19 La pose de pièges destinés à attirer des essaims est interdite.
 
-3
-
-916.423
 III. Trafic d'abeilles, de produits et matériel apicole.
 Art. 209) 1Les détenteurs de colonies d'abeilles doivent tenir un registre de
 contrôle où apparaissent toutes les variations d'effectifs.
 2
 
-Ils communiquent les déplacements d'abeilles impliquant un changement
-du lieu de stationnement à l'inspecteur des ruchers du cercle de
-destination. Les colonies en provenance de l'extérieur du canton doivent
-en outre être annoncées à l'inspecteur cantonal.
+Ils communiquent les déplacements d'abeilles impliquant un changement du
+lieu de stationnement à l'inspecteur des ruchers du cercle de destination. Les
+colonies en provenance de l'extérieur du canton doivent en outre être
+annoncées à l'inspecteur cantonal.
 Art. 2110)
 Art. 2211)
-
-Art. 23
-
-12)
+Art. 2312)
 
 IV. Dispositions financières
 Art. 2413) Les inspecteurs sont indemnisés pour leurs vacations et leurs
@@ -179,14 +154,13 @@ L'indemnité s'élève à 90% de la valeur estimative.
 
 3
 
-Les indemnités sont supprimées ou réduites si le propriétaire est en tout
-ou en partie cause de l'apparition ou de l'extension de la maladie et s'il ne
-s'est pas strictement conformé aux ordres de l'autorité de police sanitaire.
+Les indemnités sont supprimées ou réduites si le propriétaire est en tout ou
+en partie cause de l'apparition ou de l'extension de la maladie et s'il ne s'est
+pas strictement conformé aux ordres de l'autorité de police sanitaire.
 4
 
 L'Etat prend en charge les frais d'analyse concernant les maladies à
 combattre mentionnées à l'article 4 OFE.
-
 9)
 
 Teneur selon R du 31 mars 1999 (FO 1999 N° 27)
@@ -196,37 +170,33 @@ Abrogé par R du 31 mars 1999 (FO 1999 N° 27)
 12)
 Abrogé par R du 31 mars 1999 (FO 1999 N° 27)
 13)
-o
-Teneur selon A du 3 juillet 1996 (FO 1996 N 50)
+Teneur selon A du 3 juillet 1996 (FO 1996 No 50)
 14)
-o
-Teneur selon A du 3 juillet 1996 (FO 1996 N 50)
+Teneur selon A du 3 juillet 1996 (FO 1996 No 50)
 10)
 
-4
+3
 
 916.423
-Art. 26 1Les propriétaires sont tenus d'observer en tous points les
-instructions reçues et de prêter leur concours ou celui de leur personnel à
-l'exécution des mesures ordonnées.
+Art. 26 1Les propriétaires sont tenus d'observer en tous points les instructions
+reçues et de prêter leur concours ou celui de leur personnel à l'exécution des
+mesures ordonnées.
 2
 
 En cas d'inobservation de cette règle, les agents sanitaires prennent les
 mesures édictées par les circonstances aux frais du propriétaire.
 
 V. Dispositions pénales et finales
-
 Art. 27 Celui qui enfreint les dispositions du présent règlement sera puni
-conformément aux articles 47 à 52 de la loi fédérale sur les épizooties, du
-1er juillet 1966.
-
+conformément aux articles 47 à 52 de la loi fédérale sur les épizooties, du 1er
+juillet 1966.
 Art. 28 Le présent règlement abroge le règlement d'application de la loi
-cantonale concernant la lutte contre les maladies des abeilles, du 11
-février 1957, et toutes dispositions contraires.
+cantonale concernant la lutte contre les maladies des abeilles, du 11 février
+1957, et toutes dispositions contraires.
+Art. 29 Le présent règlement entrera en vigueur après son approbation par
+l'autorité fédérale compétente. Il fera l'objet d'un avis dans la Feuille officielle et
+sera inséré au Recueil de la législation neuchâteloise.
 
-Art. 29 Le présent règlement entrera en vigueur après son approbation
-par l'autorité fédérale compétente. Il fera l'objet d'un avis dans la Feuille
-officielle et sera inséré au Recueil de la législation neuchâteloise.
 Règlement approuvé par le Conseil fédéral le 3 août 1971.
 
-5
+4
