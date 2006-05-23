@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "824.1"
 title: "Arrêté d'exécution de la loi d'introduction de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)"
 lang: "fr"
-version: "1993-10-27"
-source: "https://www.lexfind.ch/tolv/61605/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/61606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11641"
 format: "pdf"
 ---
@@ -19,6 +19,9 @@ de la loi d'introduction de la loi fédérale
 sur la prévoyance professionnelle vieillesse,
 survivants et invalidité (LPP)
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et
 invalidité, du 25 juin 19821);
@@ -30,114 +33,146 @@ arrête:
 Autorité de
 surveillance
 
-Article premier Sous réserve des exceptions prévues par le droit fédéral,
-le secrétariat du Département de l'économie publique tient le registre
-cantonal de la prévoyance professionnelle et exerce la surveillance sur les
-institutions de prévoyance qui ont leur siège dans le canton. Il prend les
-décisions qu'implique l'application de la LPP et des autres dispositions du
-droit fédéral et cantonal en la matière.
+Article premier3) Sous réserve des exceptions prévues par le droit fédéral,
+l’office de surveillance tient le registre cantonal de la prévoyance
+professionnelle et exerce la surveillance sur les institutions de prévoyance qui
+ont leur siège dans le canton. Il prend les décisions qu'implique l'application de
+la LPP et des autres dispositions du droit fédéral et cantonal en la matière.
 
 Comptes et
 rapport
 
-Art. 2 Les comptes, le rapport des institutions de prévoyance et la rapport
-des organes de contrôle sont adressés au secrétariat du Département de
-l'économie publique au plus tard six mois après la fin de l'exercice
-comptable lorsqu'il s'agit d'institutions enregistrées et neuf mois pour les
-autres.
+Art. 24) Les comptes, le rapport des institutions de prévoyance et la rapport
+des organes de contrôle sont adressés à l’office de surveillance au plus tard
+six mois après la fin de l'exercice comptable lorsqu'il s'agit d'institutions
+enregistrées et neuf mois pour les autres.
 
 Placement de la
 fortune
 
-Art. 3 1Les institutions de prévoyance non enregistrées placent leur
-fortune en respectant les normes et les limites fixées dans la législation
-fédérale pour les institutions de prévoyance enregistrées.
+Art. 3 1Les institutions de prévoyance non enregistrées placent leur fortune
+en respectant les normes et les limites fixées dans la législation fédérale pour
+les institutions de prévoyance enregistrées.
 2
 
 Cependant, pour les institutions de prévoyance patronales ne percevant
-aucune cotisation d'affiliés, n'est pas soumise aux dispositions fédérales la
-part de la fortune correspondant aux versements de l'entreprise fondatrice
+aucune cotisation d'affiliés, n'est pas soumise aux dispositions fédérales la part
+de la fortune correspondant aux versements de l'entreprise fondatrice et
+restant placée dans cette entreprise. Cas échéant, l'intérêt minimum de ces
+dépôts doit être égal à celui des hypothèques en premier rang.
+Obligation
+d'informer
+
+Art. 4 1Lorsque des contributions réglementaires n'ont pas été versées,
+l'institution de prévoyance, enregistrée ou non, doit en informer son autorité de
+surveillance dans un délai de trois mois à partir de la date d'échéance
+contractuelle.
+2
+
+Avant d'effectuer de nouveaux placements sans garantie chez l'employeur,
+lorsqu'il n'est pas clairement établi que les placements envisagés ne
 FO 1993 No 85
 1)
 RS 831.40
 2)
 RSN 824.0
+3)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+4)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 824.1
-et restant placée dans cette entreprise. Cas échéant, l'intérêt minimum de
-ces dépôts doit être égal à celui des hypothèques en premier rang.
-Obligation
-d'informer
-
-Art. 4 1Lorsque des contributions réglementaires n'ont pas été versées,
-l'institution de prévoyance, enregistrée ou non, doit en informer son
-autorité de surveillance dans un délai de trois mois à partir de la date
-d'échéance contractuelle.
-2
-
-Avant d'effectuer de nouveaux placements sans garantie chez
-l'employeur, lorsqu'il n'est pas clairement établi que les placements
-envisagés ne concernent pas uniquement les moyens qui peuvent être
-placés de cette façon en vertu de l'article 57, alinéas 1 et 2, OPP2,
-l'institution de prévoyance doit informer son autorité de surveillance des
-nouveaux placements en les justifiant de manière suffisante.
+concernent pas uniquement les moyens qui peuvent être placés de cette façon
+en vertu de l'article 57, alinéas 1 et 2, OPP2, l'institution de prévoyance doit
+informer son autorité de surveillance des nouveaux placements en les justifiant
+de manière suffisante.
 3
 
 L'institution de prévoyance doit informer son organe de contrôle des
 communications au sens des alinéas 1 et 2 du présent article.
 Emoluments
 
-Art. 5 1Le secrétariat du Département de l'économie publique perçoit des
-institutions de prévoyance les émoluments suivants:
-Fr.
-
+Art. 55) 1L’office de surveillance perçoit des institutions de prévoyance les
+émoluments suivants:
 Fr.
 
 1. Emolument annuel pour l'exercice de la
-surveillance ....................................................... de 200.– à 1.000.–
+surveillance ........................................................
+
+Fr.
+
+de
+
+200.– à
+
+1.000.–
+
+de
+
+500.– à
+
+1.000.–
+
 2. Emolument unique en cas de:
-a) enregistrement .............................................
-
-de 500.– à 1.000.–
-
+a) enregistrement ..............................................
 b) modification ou radiation d'une mention au
-registre de la prévoyance professionnelle ....
+registre de la prévoyance professionnelle .....
 
 300.–
 
-c) établissement et remise d'un extrait du
-registre de la prévoyance professionnelle ....
+c) établissement et remise d'un extrait du registre
+de la prévoyance professionnelle ..................
 
 50.–
 
 d) approbation du rapport final d'une institution
 radiée du registre de la prévoyance
-professionnelle ............................................. de 200.– à 1.000.–
-e) approbation de la modification des statuts
-d'une institution de prévoyance .................... de 100.– à 1.000.–
-f) constatations de la dissolution d'une
-fondation de prévoyance ............................. de 200.– à 1.500.–
-g) autre décision ...............................................
+professionnelle ..............................................
+
+de
+
+200.– à
+
+1.000.–
+
+e) approbation de la modification des statuts d'une
+institution de prévoyance ..............................
+de
+
+100.– à
+
+1.000.–
+
+f) constatations de la dissolution d'une fondation
+de prévoyance ...............................................
+
+de
+
+200.– à
+
+1.500.–
+
+g) autre décision ................................................
+
+de
+
+100.– à
+
+1.000.–
 
 2
 
-de 100.– à 1.000.–
-
-824.1
-2
-
-Lorsqu'un émolument comprend un minimum et un maximum, il est fixé
-dans chaque cas en tenant compte de l'importance du travail fourni par
-l'administration cantonale, du nombre de salariés concernés et du montant
-de la fortune de l'institution de prévoyance débitrice.
+Lorsqu'un émolument comprend un minimum et un maximum, il est fixé dans
+chaque cas en tenant compte de l'importance du travail fourni par
+l'administration cantonale, du nombre de salariés concernés et du montant de
+la fortune de l'institution de prévoyance débitrice.
 Abrogation
 
-Art. 6 Le présent arrêté abroge l'arrêté d'exécution de la loi d'introduction
-de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et
-3)
-invalidité (LPP), du 25 novembre 1987 .
+Art. 6 Le présent arrêté abroge l'arrêté d'exécution de la loi d'introduction de
+la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et
+invalidité (LPP), du 25 novembre 19876).
 
 Dispositions
 finales
@@ -153,8 +188,10 @@ Le présent arrêté entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-3)
+5)
+6)
 
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RLN XIII 102
-
-3
