@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "401.10"
 title: "Règlement d'application de la loi sur l'école enfantine"
 lang: "fr"
-version: "2003-07-07"
-source: "https://www.lexfind.ch/tolv/55009/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/55010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10351"
 format: "pdf"
 ---
@@ -17,9 +17,12 @@ juillet
 Règlement d'application
 de la loi sur l'école enfantine
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'école enfantine, du 17 octobre 19831), notamment révisée en
-date du 21 juin 2000;
+vu la loi sur l'école enfantine, du 17 octobre 19831), notamment révisée en date
+du 21 juin 2000;
 vu la loi sur les communes, du 21 décembre 19642);
 vu la loi concernant les autorités scolaires, du 18 octobre 19833);
 vu la loi sur l'organisation scolaire, du 28 mars 19844);
@@ -41,12 +44,21 @@ obligatoire.
 
 Appellation
 
-Art. 2 L'enseignement préscolaire est assumé par l'école enfantine
-publique (ci-après: école enfantine).
+Art. 2 L'enseignement préscolaire est assumé par l'école enfantine publique
+(ci-après: école enfantine).
 
-o
+Statut
 
-FO 2003 N 52
+Art. 3 La fréquentation de l'école enfantine est facultative et gratuite.
+L'enseignement qui y est dispensé est laïc.
+
+Enseignement
+privé
+
+Art. 4 L'Etat ne reconnaît ni ne subventionne l'enseignement préscolaire
+privé.
+
+FO 2003 No 52
 1)
 RSN 401.1
 2)
@@ -63,24 +75,14 @@ RSN 152.510
 1
 
 401.10
-Statut
-
-Art. 3 La fréquentation de l'école enfantine est facultative et gratuite.
-L'enseignement qui y est dispensé est laïc.
-
-Enseignement
-privé
-
-Art. 4 L'Etat ne reconnaît ni ne subventionne l'enseignement préscolaire
-privé.
-
 CHAPITRE 2
 Autorités
 Autorités
 
-Art. 5 Les autorités chargées de l'école enfantine sont:
+Art. 57) Les autorités chargées de l'école enfantine sont:
 a) au niveau cantonal:
-– le Département de l'instruction publique et des affaires culturelles (ciaprès: le département);
+– le Département de l'éducation, de la culture et des sports (ci-après: le
+département);
 b) au niveau communal:
 – en règle générale, la commission scolaire;
 – à titre exceptionnel, le Conseil communal assisté d'une commission
@@ -97,9 +99,9 @@ l'enseignement obligatoire et à l'inspection de l'école enfantine.
 Commission
 cantonale
 
-Art. 7 Le département consulte le Conseil scolaire institué par la loi
-concernant les autorités scolaires qui exerce pour l'école enfantine les
-mêmes compétences que pour la scolarité obligatoire.
+Art. 78) Le département consulte le conseil scolaire institué par la loi
+concernant les autorités scolaires qui exerce pour l'école enfantine les mêmes
+compétences que pour la scolarité obligatoire.
 
 Autorité
 communale
@@ -120,17 +122,12 @@ Organisation
 Structure
 communale
 
-2
-
 Art. 9
+2
 
 1
 
 Chaque commune dispose d'une école enfantine.
-
-401.10
-
-2
 
 Des communes
 intercommunale.
@@ -149,8 +146,8 @@ enfantine
 
 3
 
-Des mesures particulières peuvent être prises, avec l'accord du
-département, dans les communes à faible densité de population.
+Des mesures particulières peuvent être prises, avec l'accord du département,
+dans les communes à faible densité de population.
 Organisation des
 classes
 
@@ -168,16 +165,25 @@ Art. 11 1En principe, l'effectif d'une classe de 1re année d'école enfantine
 homogène comprend de 10 à 16 élèves.
 2
 
-En principe, l'effectif d'une classe de 2e année d'école enfantine comprend
-de 10 à 22 élèves.
+En principe, l'effectif d'une classe de 2e année d'école enfantine comprend de
+10 à 22 élèves.
+7)
+8)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+401.10
 3
 
 En principe, une classe enfantine hétérogène doit comprendre une majorité
 d'enfants de 2e année.
 4
 
-Un appui pédagogique est organisé en faveur des classes dont l'effectif et
-la composition le justifient.
+Un appui pédagogique est organisé en faveur des classes dont l'effectif et la
+composition le justifient.
 5
 
 Le département peut accorder une dérogation momentanée.
@@ -195,39 +201,30 @@ Art. 13 1Les enfants âgés de quatre ans révolus au 31 août peuvent être
 admis dans une classe de 1re année enfantine.
 2
 
-Les enfants âgés de cinq ans révolus au 31 août peuvent être admis dans
-une classe de 2e année enfantine.
+Les enfants âgés de cinq ans révolus au 31 août peuvent être admis dans une
+classe de 2e année enfantine.
 Fréquentation
 
 Art. 14 Les parents qui inscrivent leur enfant à l'école enfantine sont tenus
 d'assurer la régularité de sa fréquentation.
 
-3
-
-401.10
-
-Art. 15 L'entrée anticipée en classe de 1re année enfantine n'est pas
-admise.
-
 Admission
-re
-anticipée en 1
+anticipée en 1re
 année enfantine
-e
-
-Avancement en 2
+Avancement en 2e
 année enfantine
 
+Art. 15 L'entrée anticipée en classe de 1re année enfantine n'est pas admise.
 Art. 16 1L'avancement en cours d'année de 1re en 2e année enfantine peut
-être admis pour les élèves atteignant l'âge de 5 ans entre le 1er septembre
-et le 31 août de l'année suivante.
+être admis pour les élèves atteignant l'âge de 5 ans entre le 1er septembre et le
+31 août de l'année suivante.
 2
 
 Les enfants ayant 4 ans révolus au 31 août entrent en 1re année enfantine.
 Dans la perspective d'une demande d'anticipation de la scolarisation (en 1re
 année primaire), les enfants concernés fréquentent d'abord la 1re année
-enfantine, au minimum jusqu'aux vacances automnales, voire, le cas
-échéant, jusqu'aux vacances de Noël.
+enfantine, au minimum jusqu'aux vacances automnales, voire, le cas échéant,
+jusqu'aux vacances de Noël.
 3
 
 La décision d'avancement en 2e année enfantine est prise par l'autorité
@@ -237,15 +234,15 @@ Anticipation en
 scolarité
 obligatoire
 
-Art. 17 L'avancement de ces élèves, de 1re en 2e année enfantine, ne
-préjuge pas de leur entrée anticipée en scolarité obligatoire.
+Art. 17 L'avancement de ces élèves, de 1re en 2e année enfantine, ne préjuge
+pas de leur entrée anticipée en scolarité obligatoire.
 
 Report de la
 scolarisation
 obligatoire
 
-Art. 18 Le report de l'entrée à l'école enfantine est examiné de cas en cas.
-Il ne préjuge pas d'un report de la scolarisation obligatoire.
+Art. 18 Le report de l'entrée à l'école enfantine est examiné de cas en cas. Il
+ne préjuge pas d'un report de la scolarisation obligatoire.
 
 Répétition
 
@@ -253,13 +250,16 @@ Art. 19 1En cas de nécessité, un enfant peut répéter la deuxième année
 d'école enfantine.
 2
 
-Dans chaque cas, les parents sont informés des conséquences d'une
-entrée différée en scolarité obligatoire.
+Dans chaque cas, les parents sont informés des conséquences d'une entrée
+différée en scolarité obligatoire.
 Année scolaire
 
 Art. 20 L'organisation de l'année scolaire est identique à celle qui est fixée
 pour l'école primaire.
 
+3
+
+401.10
 Horaire
 hebdomadaire
 
@@ -269,13 +269,10 @@ Art. 21 En principe, l'horaire hebdomadaire est organisé:
 
 Programme
 
-4
-
 Art. 22 Les activités de l'école enfantine sont définies par le document
 "Objectifs et activités préscolaires" adopté par la Conférence des directeurs
 cantonaux de l'instruction publique (CIIP-SR+TI), le 11 juin 1992.
 
-401.10
 Services
 parascolaires
 
@@ -287,8 +284,8 @@ CHAPITRE 5
 Personnel enseignant
 Statut
 
-Art. 24 Le statut du personnel enseignant est déterminé par la loi sur le
-statut de la fonction publique, du 28 juin 1995.
+Art. 24 Le statut du personnel enseignant est déterminé par la loi sur le statut
+de la fonction publique, du 28 juin 1995.
 
 Titre légal
 
@@ -300,15 +297,15 @@ CHAPITRE 6
 Dispositions financières
 Subventionnement Art. 26
 
-Sous réserve des dispositions qui suivent, les subventions
-cantonales en matière d'école enfantine sont fondées sur les articles 45 à
-61 de la loi sur l'organisation scolaire, du 28 mars 1984.
+Sous réserve des dispositions qui suivent, les subventions cantonales
+en matière d'école enfantine sont fondées sur les articles 45 à 61 de la loi sur
+l'organisation scolaire, du 28 mars 1984.
 
 Prorata d'horaire
 
-Art. 27 Lorsque l'horaire hebdomadaire d'une classe enfantine est réduit,
-les subventions sont calculées proportionnellement à un horaire
-hebdomadaire de 25 périodes.
+Art. 27 Lorsque l'horaire hebdomadaire d'une classe enfantine est réduit, les
+subventions sont calculées proportionnellement à un horaire hebdomadaire de
+25 périodes.
 
 CHAPITRE 7
 Dispositions transitoires et finales
@@ -320,21 +317,16 @@ enfantine fonctionnant sur 2 ans.
 
 Abrogation
 
-Art. 29 Le présent règlement abroge et remplace le
-d'application de la loi sur l'école enfantine, du 16 janvier 20027).
+Art. 29 Le présent règlement abroge et remplace le règlement d'application
+de la loi sur l'école enfantine, du 16 janvier 20029).
 
-7)
-
-règlement
-
-FO 2002 No 6
-
-5
-
-401.10
 Publication
 
-6
+Art. 30 Le présent règlement est publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
 
-Art. 30 Le présent règlement est publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
+9)
+
+4
+
+FO 2002 No 6
