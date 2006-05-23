@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.20"
 title: "Règlement concernant les commissions de salubrité publique et la police sanitaire"
 lang: "fr"
-version: "2001-06-01"
-source: "https://www.lexfind.ch/tolv/59245/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/59246/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11213"
 format: "pdf"
 ---
@@ -18,28 +18,27 @@ Règlement
 concernant les commissions de salubrité publique
 et la police sanitaire
 
-Tiré à part
-de juin 2001
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
 vu la loi sur les communes, du 21 décembre 19642);
 vu la loi sur les constructions, du 25 mars 19963);
 vu la loi sur les établissements publics, du 1er février 19934);
 vu la loi sur la police du commerce, du 30 septembre 19915);
-sur la proposition de la conseillère d'Etat, cheffe du Département de la
-justice, de la santé et de la sécurité,
-
+sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
+de la santé et de la sécurité,
 arrête:
 
 CHAPITRE PREMIER
 Dispositions générales
 Organisation
 
-Article premier 1La commission locale de salubrité publique (ci-après: la
-commission) exerce son activité avec le concours des autorités
-communales, sous la surveillance du Département de la justice, de la santé
-et de la sécurité (ci-après: le département), du service de la santé publique
-(ci-après: le service) et en collaboration avec les services compétents.
+Article premier6) 1La commission locale de salubrité publique (ci-après: la
+commission) exerce son activité avec le concours des autorités communales,
+sous la surveillance du Département de la santé et des affaires sociales (ciaprès: le département), du service de la santé publique (ci-après: le service) et
+en collaboration avec les services compétents.
 2
 
 Le département établit des directives d'application.
@@ -48,10 +47,23 @@ Le département établit des directives d'application.
 
 La commission peut déléguer des compétences d'exécution à un ou des
 inspecteurs communaux ou intercommunaux de la police sanitaire.
+Titres et fonctions
 
-o
+Art. 2 Les titres et fonctions cités dans le présent règlement s'entendent aussi
+bien au masculin qu'au féminin.
 
-FO 2001 N 33
+Nomination et
+composition
+
+Art. 3 1La nomination des membres de la commission a lieu conformément à
+l'article 19 de la loi de santé, du 6 février 1995.
+2
+
+La commission, nommée au début de chaque période administrative, se
+compose d'au moins trois membres dont un conseiller communal qui la
+préside.
+
+FO 2001 No 33
 1)
 RSN 800.1
 2)
@@ -62,51 +74,32 @@ RSN 720.0
 RSN 933.10
 5)
 RSN 941.01
+6)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 800.20
-Titres et fonctions
-
-Art. 2 Les titres et fonctions cités dans le présent règlement s'entendent
-aussi bien au masculin qu'au féminin.
-
-Nomination et
-composition
-
-Art. 3 1La nomination des membres de la commission
-conformément à l'article 19 de la loi de santé, du 6 février 1995.
-
-a
-
-lieu
-
-2
-
-La commission, nommée au début de chaque période administrative, se
-compose d'au moins trois membres dont un conseiller communal qui la
-préside.
 Présidence et
 secrétariat
 
-Art. 46) 1Le président de la commission est chargé de la convocation de
-celle-ci. Il fixe l'ordre du jour des séances, dirige les débats.
+Art. 47) 1Le président de la commission est chargé de la convocation de celleci. Il fixe l'ordre du jour des séances, dirige les débats.
 2
 
-Le secrétaire est désigné par la commission; il rédige les procès-verbaux
-ainsi que le rapport annuel prévu à l'article 7 du présent règlement.
+Le secrétaire est désigné par la commission; il rédige les procès-verbaux ainsi
+que le rapport annuel prévu à l'article 7 du présent règlement.
 3
 
-La commission est engagée par la signature du président et du secrétaire
-ou de leurs remplaçants.
+La commission est engagée par la signature du président et du secrétaire ou
+de leurs remplaçants.
 Séances
 
 Art. 5 1La commission se réunit au moins deux fois par an, dont l'une pour
 adopter son rapport annuel.
 2
 
-Elle se réunit en outre chaque fois que le président le juge nécessaire, ou
-que le tiers de ses membres le demandent.
+Elle se réunit en outre chaque fois que le président le juge nécessaire, ou que
+le tiers de ses membres le demandent.
 
 CHAPITRE 2
 Tâches et attributions
@@ -115,25 +108,16 @@ En général
 Art. 6 1La commission veille à l'hygiène et à la salubrité publique sur le
 territoire communal. Elle procède à l'inspection des bâtiments et autres lieux
 ouverts au public, ainsi que, selon les besoins, à celle des habitations et de
-leurs alentours, y compris les dépendances, locaux et installations
-avoisinants.
+leurs alentours, y compris les dépendances, locaux et installations avoisinants.
 2
 
-Elle examine toutes les questions relatives à la santé et à l'hygiène
-publiques, prend à ce sujet les mesures qui s'imposent et saisit, s'il y a lieu,
-les autorités compétentes.
+Elle examine toutes les questions relatives à la santé et à l'hygiène publiques,
+prend à ce sujet les mesures qui s'imposent et saisit, s'il y a lieu, les autorités
+compétentes.
 3
 
 Elle applique les directives du département et s'appuie sur les normes et
 recommandations émanant des organismes spécialisés.
-
-6)
-
-2
-
-Teneur selon A du 18 juin 2001 (FO 2001 N°45)
-
-800.20
 Rapport annuel
 
 Art. 7 1La commission adresse jusqu'au 31 janvier, un rapport annuel au
@@ -145,43 +129,47 @@ Un formulaire élaboré par le service en établit le contenu minimum.
 Domaines
 d'intervention
 
-Art. 8 1La commission examine, au point de vue de la santé, de la
-salubrité et de l'hygiène, les plans des nouvelles constructions et des
-transformations ou rénovations d'immeubles.
+Art. 8 1La commission examine, au point de vue de la santé, de la salubrité et
+de l'hygiène, les plans des nouvelles constructions et des transformations ou
+rénovations d'immeubles.
 2
 
 Elle donne son préavis à l'autorité communale sur l'emplacement de toutes
 installations industrielles, artisanales, de détention d'animaux.
 3
 
-Elle intervient directement ou signale aux services compétents les
-anomalies constatées dans les domaines suivants:
+Elle intervient directement ou signale aux services compétents les anomalies
+constatées dans les domaines suivants:
 1. eaux usées;
 2. eaux superficielles, souterraines;
 3. eau de boisson dans les immeubles non reliés au réseau public de
 distribution;
-4. déchets ménagers, industriels, d'artisanat, de chantier, agricoles et
-déchets générés par les animaux, cadavres;
+4. déchets ménagers, industriels, d'artisanat, de chantier, agricoles et déchets
+générés par les animaux, cadavres;
 5. lieux de détention et d'élevage d'animaux;
 6. animaux et insectes nuisibles, parasites;
+7)
+
+2
+
+Teneur selon A du 18 juin 2001 (FO 2001 N° 45)
+
+800.20
 7. locaux ou objets nécessitant des opérations de désinfection ou de
 désinfestation;
 8. cimetières;
 9. nuisances industrielles, artisanales et autres;
-10. écoles, homes, pensions, locaux d'hébergement, établissements
-publics et commerciaux, établissements d'abattage, WC publics,
-ateliers et établissements industriels, emplacements destinés au sport,
-aux bains et aux soins corporels;
+10.écoles, homes, pensions, locaux d'hébergement, établissements publics et
+commerciaux, établissements d'abattage, WC publics, ateliers et
+établissements industriels, emplacements destinés au sport, aux bains et
+aux soins corporels;
 11. immeubles, habitations et ateliers;
-12. toxiques et substances dangereuses pour l'environnement, en
-particulier dans les ateliers et établissements industriels et dans les
-exploitations agricoles;
-13. bruit;
-14. prévention des intoxications par les cueillettes privées de champignons.
-3
 
-800.20
-
+12.toxiques et substances dangereuses pour l'environnement, en particulier
+dans les ateliers et établissements industriels et dans les exploitations
+agricoles;
+13.bruit;
+14.prévention des intoxications par les cueillettes privées de champignons.
 4
 
 Dans les situations relevant du droit fédéral ou d'autres dispositions
@@ -192,9 +180,9 @@ Inspections
 1. D'office
 a) principe
 
-Art. 97) 1La commission doit, selon les nécessités, procéder à une
-inspection des immeubles et de leurs abords. Elle doit notamment inspecter
-les bâtiments ou locaux mentionnés à l'article 8, alinéa 3, chiffres 10 et 11.
+Art. 98) 1La commission doit, selon les nécessités, procéder à une inspection
+des immeubles et de leurs abords. Elle doit notamment inspecter les bâtiments
+ou locaux mentionnés à l'article 8, alinéa 3, chiffres 10 et 11.
 2
 
 La commission n'a pas l'obligation d'aviser au préalable les propriétaires ou
@@ -203,15 +191,15 @@ b) personnes
 chargées des
 inspections
 
-Art. 10 Les membres de la commission, à défaut d'un inspecteur attitré de
-la salubrité publique, procèdent eux-mêmes à la visite. Ils peuvent être
+Art. 10 Les membres de la commission, à défaut d'un inspecteur attitré de la
+salubrité publique, procèdent eux-mêmes à la visite. Ils peuvent être
 accompagnés d'experts.
 
 c) objet des
 inspections
 
-Art. 11 1La commission s'assure que les dispositions des articles 8, 10 et
-12 à 19 de la loi sur les constructions (LConstr), du 25 mars 1996, sont
+Art. 11 1La commission s'assure que les dispositions des articles 8, 10 et 12
+à 19 de la loi sur les constructions (LConstr), du 25 mars 1996, sont
 observées.
 2
 
@@ -226,10 +214,17 @@ d'un tiers
 a) requête
 
 Art. 12 Toute personne peut s'adresser à la commission pour lui faire
-constater soit dans un immeuble, soit dans le voisinage de ce dernier un
-état de fait qui lui paraît dangereux pour la santé, la sécurité ou la salubrité
+constater soit dans un immeuble, soit dans le voisinage de ce dernier un état
+de fait qui lui paraît dangereux pour la santé, la sécurité ou la salubrité
 publique.
 
+8)
+
+Teneur selon A du 18 juin 2001 (FO 2001 N° 45)
+
+3
+
+800.20
 b) visites et
 mesures
 
@@ -240,20 +235,12 @@ des lieux.
 
 Dans les cas litigieux, la visite doit se faire en présence du locataire et du
 propriétaire ou de son représentant.
-7)
-
-4
-
-Teneur selon A du 18 juin 2001 (FO 2001 N°45)
-
-800.20
-
 3
 
 En cas de suspicion de danger pour la santé, la sécurité ou la salubrité
 publique et notamment après convocation écrite et absences répétées des
-personnes citées, la commission peut pénétrer de force dans les locaux.
-Elle peut faire appel à la force publique.
+personnes citées, la commission peut pénétrer de force dans les locaux. Elle
+peut faire appel à la force publique.
 Rapport écrit et
 ordre sanitaire
 
@@ -264,82 +251,85 @@ Instructions et
 demandes des
 autorités
 
-Art. 15 La commission est tenue de donner suite, dans les plus brefs
-délais, aux instructions et aux demandes d'enquêtes ou de renseignements
-qui émanent de l'autorité communale, du service ou d'autres instances
-publiques compétentes.
+Art. 15 La commission est tenue de donner suite, dans les plus brefs délais,
+aux instructions et aux demandes d'enquêtes ou de renseignements qui
+émanent de l'autorité communale, du service ou d'autres instances publiques
+compétentes.
 
 CHAPITRE 4
 Ordres sanitaires et exécution
 Notification des
 ordres sanitaires
 
-Art. 16 1Les ordres sanitaires sont notifiés par écrit au propriétaire ou à
-son représentant, le cas échéant au locataire responsable de l'état
-d'insalubrité, de désordre ou de malpropreté constaté par les membres de
-la commission ou par les inspecteurs.
+Art. 16 1Les ordres sanitaires sont notifiés par écrit au propriétaire ou à son
+représentant, le cas échéant au locataire responsable de l'état d'insalubrité, de
+désordre ou de malpropreté constaté par les membres de la commission ou
+par les inspecteurs.
 2
 
-Dans ses ordres sanitaires, la commission indique d'une manière précise
-les réparations ou les améliorations à effectuer; elle peut en outre, dans les
-cas d'insalubrité avérés, interdire l'occupation des locaux, leur utilisation et
-leur exploitation.
+Dans ses ordres sanitaires, la commission indique d'une manière précise les
+réparations ou les améliorations à effectuer; elle peut en outre, dans les cas
+d'insalubrité avérés, interdire l'occupation des locaux, leur utilisation et leur
+exploitation.
 3
 
 Les ordres sanitaires sont signés par le président et le secrétaire de la
 commission.
 4
 
-Le propriétaire ou son représentant reçoit une copie des ordres donnés à
-son locataire.
+Le propriétaire ou son représentant reçoit une copie des ordres donnés à son
+locataire.
 5
 
 La commission peut facturer des frais pour ses interventions.
 
 Délai d'exécution
 
-Art. 17 1Les ordres sanitaires fixent un délai convenable pour leur
-exécution.
+Art. 17
+
+1
+
+Les ordres sanitaires fixent un délai convenable pour leur exécution.
+
 2
 
 En cas d'urgence, notamment pour assurer la sécurité des personnes, des
 animaux et des biens, la commission peut prendre des mesures
-provisionnelles sans que le propriétaire soit entendu au préalable et sans
-délai d'exécution.
-
-5
-
-800.20
+provisionnelles sans que le propriétaire soit entendu au préalable et sans délai
+d'exécution.
 Opposition
 
 Art. 18 1Le propriétaire, le cas échéant le locataire, peut former opposition
-auprès de la commission dans un délai de vingt jours dès réception de
-l'ordre sanitaire.
+auprès de la commission dans un délai de vingt jours dès réception de l'ordre
+sanitaire.
 2
 
 Dans les cas d'urgence, l'opposition n'a pas d'effet suspensif.
 
 Décision
 
+4
+
 Art. 19 Les oppositions font l'objet d'une décision de la commission,
 susceptible de recours.
 
+800.20
 Contrôle de
 l'exécution
 
 Art. 20 1A l'expiration du délai fixé pour l'exécution de ses ordres sanitaires
-ou de ses décisions entrées en force, la commission procède à une
-nouvelle visite.
+ou de ses décisions entrées en force, la commission procède à une nouvelle
+visite.
 2
 
-Lorsque les ordres sanitaires n'ont pas été exécutés, un ultime délai peut
-être accordé si le retard est excusable.
+Lorsque les ordres sanitaires n'ont pas été exécutés, un ultime délai peut être
+accordé si le retard est excusable.
 Exécution par
 substitution
 
 Art. 21 La commission peut décider de faire exécuter les décisions entrées
-en force aux frais du contrevenant, si ce dernier n'obtempère pas dans le
-délai qui lui a été imparti.
+en force aux frais du contrevenant, si ce dernier n'obtempère pas dans le délai
+qui lui a été imparti.
 
 Frais
 
@@ -352,28 +342,19 @@ Cette décision est sujette à recours.
 Droit réservé
 
 Art. 23 Sont réservées les compétences du Conseil communal relevant de
-l'application de la loi sur les constructions, du 25 mars 1996, et de la loi sur
-la police du feu, du 7 février 1996.
+l'application de la loi sur les constructions, du 25 mars 1996, et de la loi sur la
+police du feu, du 7 février 1996.
 
 CHAPITRE 5
 Voies de droit et dispositions pénales
 Recours
 
-Art. 248) Dans les vingt jours qui suivent leur réception, les décisions
-rendues par la commission en application des articles 19, 21 et 22 du
-présent règlement peuvent faire l'objet d'un recours auprès du département,
-puis au Tribunal administratif conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19799).
+Art. 249) Dans les vingt jours qui suivent leur réception, les décisions rendues
+par la commission en application des articles 19, 21 et 22 du présent
+règlement peuvent faire l'objet d'un recours auprès du département, puis au
+Tribunal administratif conformément à la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197910).
 
-8)
-9)
-
-6
-
-Teneur selon A du 18 juin 2001 (FO 2001 N°45)
-RSN 152.130
-
-800.20
 Dispositions
 pénales
 
@@ -385,7 +366,7 @@ Dispositions finales
 Abrogation
 
 Art. 26 Le règlement concernant les commissions locales de salubrité
-publique, du 29 janvier 196010), est abrogé.
+publique, du 29 janvier 196011), est abrogé.
 
 Entrée en vigueur
 
@@ -396,8 +377,12 @@ règlement qui entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+9)
+
+Teneur selon A du 18 juin 2001 (FO 2001 N° 45)
+RSN 152.130
+11)
+RLN II 828
 10)
 
-RLN II 828
-
-7
+5
