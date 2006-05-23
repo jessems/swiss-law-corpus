@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.31"
 title: "Règlement d'exécution de la loi cantonale sur la protection de la personnalité"
 lang: "fr"
-version: "1990-04-01"
-source: "https://www.lexfind.ch/tolv/60385/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/60388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11428"
 format: "pdf"
 ---
@@ -18,8 +18,9 @@ Règlement d'exécution
 de la loi cantonale sur la protection
 de la personnalité
 
-Tiré à part
-d'avril 1990
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la protection de la personnalité, du 14 décembre
 19821);
@@ -59,13 +60,6 @@ Art. 4 L'utilisateur est celui qui consulte des données exploitées par un
 tiers ou auquel des données sont régulièrement communiquées par un
 exploitant.
 
-RLN XIII 419
-1)
-RSN 150.30
-
-1
-
-150.31
 Gestionnaire
 
 Art. 5 Le gestionnaire est celui qui dispose d'une installation susceptible
@@ -78,13 +72,18 @@ données
 Art. 6 Le fournisseur de données est l'exploitant qui communique des
 données à un autre exploitant ou à un utilisateur.
 
+RLN XIII 419
+1)
+RSN 150.30
+
+1
+
+150.31
 CHAPITRE 2
 Déclaration de traitement de données
 Principe
 
-1
-
-Art. 7 Le traitement des données doit faire l'objet d'une déclaration
+Art. 7 1Le traitement des données doit faire l'objet d'une déclaration
 préalable.
 2
 
@@ -92,8 +91,8 @@ La déclaration est établie par l'exploitant ainsi que par l'utilisateur en cas
 de consultation systématique de données traitées.
 3
 
-Le fichier dont la gestion est confiée à une personne ou une institution
-non soumise à la loi doit également être déclaré.
+Le fichier dont la gestion est confiée à une personne ou une institution non
+soumise à la loi doit également être déclaré.
 Modification
 
 Art. 8 Une nouvelle déclaration doit être en cas de changement d'un
@@ -102,27 +101,23 @@ Art. 8 Une nouvelle déclaration doit être en cas de changement d'un
 Exception
 
 Art. 9 Ne doivent pas être déclarés les fichiers:
-a) utilisés à des fins statistiques ou de recherche exclusivement
-scientifique et ne contenant aucun nom de personnes ou d'entreprises;
-b) publiés ou ouverts au public sur la base d'une disposition légale ou
-d'une décision du Conseil d'Etat.
+a) utilisés à des fins statistiques ou de recherche exclusivement scientifique
+et ne contenant aucun nom de personnes ou d'entreprises;
+b) publiés ou ouverts au public sur la base d'une disposition légale ou d'une
+décision du Conseil d'Etat.
 
 Canton
 
-Art. 10 1La déclaration est adressée au Conseil d'Etat lorsqu'elle
+Art. 102) 1La déclaration est adressée au Conseil d'Etat lorsqu'elle
 concerne les fichiers des services de l'administration cantonale,
 d'institutions intercommunales ou d'institutions au sens de l'article premier,
 alinéa 2, lettre c, de la loi cantonale sur la protection de la personnalité, du
 14 décembre 1982.
 2
 
-Le département des Finances est chargé de procéder au contrôle formel
-des déclarations, puis d'en transmettre l'original à l'autorité de surveillance
-et une copie à la chancellerie d'Etat.
-
-2
-
-150.31
+Le Département de la justice, de la sécurité et des finances est chargé de
+procéder au contrôle formel des déclarations, puis d'en transmettre l'original
+à l'autorité de surveillance et une copie à la chancellerie d'Etat.
 Communes
 
 Art. 11 1La déclaration est adressée au Conseil communal lorsqu'elle
@@ -141,15 +136,22 @@ public.
 Publication
 
 Art. 13 Le nom de l'exploitant, le nom du fichier et la date de sa
-déclaration sont publiés dans la Feuille officielle par la chancellerie d'Etat
-ou l'administration communale.
+déclaration sont publiés dans la Feuille officielle par la chancellerie d'Etat ou
+l'administration communale.
 
+2)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+150.31
 Suppression de
 données
 
-Art. 14 1Les données qui ne sont plus nécessaires à l'accomplissement
-de tâches de l'administration ou de l'institution qui les traite sont détruites
-ou remises au service des archives de l'Etat.
+Art. 14 1Les données qui ne sont plus nécessaires à l'accomplissement de
+tâches de l'administration ou de l'institution qui les traite sont détruites ou
+remises au service des archives de l'Etat.
 2
 
 Tous les utilisateurs et le service des archives de l'Etat sont consultés
@@ -157,7 +159,7 @@ avant la destruction des données.
 Destruction des
 fichiers
 
-Art. 15 1Les fichiers qui ne sont plus nécessaires à l'exécution de tâches
+Art. 153) 1Les fichiers qui ne sont plus nécessaires à l'exécution de tâches
 de l'administration ou de l'institution qui les exploite sont détruits ou remis
 au service des archives de l'Etat.
 2
@@ -167,11 +169,12 @@ avant la destruction du fichier.
 3
 
 La destruction du fichier ou son archivage sont communiqués au
-département des Finances ou à l'administration communale, qui fait
-procéder à l'annulation de la déclaration et à la modification des registres.
+Département de la justice, de la sécurité et des finances ou à
+l'administration communale, qui fait procéder à l'annulation de la déclaration
+et à la modification des registres.
 Archivage
 
-Art. 16
+Art. 164)
 
 1
 
@@ -179,27 +182,20 @@ La durée de l'archivage est indiquée dans la déclaration.
 
 2
 
-Le département des Finances peut prescrire des délais de conservation
-dans les services de l'administration de certaines catégories de données.
+Le Département de la justice, de la sécurité et des finances peut prescrire
+des délais de conservation dans les services de l'administration de
+certaines catégories de données.
 3
 
 Les données de valeur permanente sont soumises aux règles concernant
 les archives de l'Etat.
 
-3
-
-150.31
 CHAPITRE 3
 Accès aux données et rectification
 Consultation
 
-2)
-
-1
-
-Art. 17
-La personne qui désire consulter des données la concernant
-doit s'adresser à l'exploitant du fichier concerné.
+Art. 175) 1La personne qui désire consulter des données la concernant doit
+s'adresser à l'exploitant du fichier concerné.
 2
 
 En principe, elle présente sa demande oralement, et les informations
@@ -207,21 +203,30 @@ requises lui sont immédiatement communiquées.
 Restrictions
 a) Procédure
 
-3)
-
-1
-
-Art. 18
-Si l'exploitant envisage de limiter, de suspendre ou de refuser la
+Art. 186) 1Si l'exploitant envisage de limiter, de suspendre ou de refuser la
 communication, il en informe l'intéressé et l'invite à présenter sa demande
 par écrit.
 2
 
 Avant de statuer, l'exploitant peut procéder aux recherches et contrôles
 qu'il juge nécessaires.
+
+3)
+4)
+5)
+6)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 4 avril 1990 (RLN XV 16)
+Teneur selon A du 4 avril 1990 (RLN XV 16)
+
+3
+
+150.31
 b) Décision
 
-Art. 18a4) 1La décision qui limite, suspend ou refuse la communication est
+Art. 18a7) 1La décision qui limite, suspend ou refuse la communication est
 notifiée par écrit à la personne intéressée, sommairement motivée, avec
 l'indication des voie et délai de recours.
 2
@@ -231,44 +236,27 @@ la loi.
 Rectification
 a) Principe
 
-Art. 195) Chacun peut demander à l'exploitant que les données le
+Art. 198) Chacun peut demander à l'exploitant que les données le
 concernant soient rectifiées, complétées ou effacées, conformément à
 l'article 18 de la loi.
 
 b) Procédure
 
-Art. 19a6) 1Si l'exploitant envisage de rejeter la demande tendant à la
+Art. 19a9) 1Si l'exploitant envisage de rejeter la demande tendant à la
 rectification, au complément ou à la suppression de données, il en informe
 l'intéressé et l'invite à présenter sa demande par écrit.
 2
 
 Dans sa demande, l'intéressé indique les données qu'il entend faire
-rectifier et les moyens de preuve permettant de rendre l'inexactitude de
-ces données vraisemblable.
+rectifier et les moyens de preuve permettant de rendre l'inexactitude de ces
+données vraisemblable.
 3
 
 Avant de statuer, l'exploitant peut procéder aux recherches et contrôles
 qu'il juge nécessaires.
-
-2)
-3)
-4)
-5)
-6)
-
-4
-
-Teneur selon A du 4 avril 1990 (RLN XV 16)
-Teneur selon A du 4 avril 1990 (RLN XV 16)
-Introduit par A du 4 avril 1990 (RLN XV 16)
-Teneur selon A du 4 avril 1990 (RLN XV 16)
-Introduit par A du 4 avril 1990 (RLN XV 16)
-
-150.31
-
 c) Décision
 
-Art. 19b7) La décision qui refuse de rectifier, compléter ou effacer des
+Art. 19b10) La décision qui refuse de rectifier, compléter ou effacer des
 données est notifiée par écrit à la personne intéressée, sommairement
 motivée, avec l'indication des voie et délai de recours.
 
@@ -277,8 +265,8 @@ Responsabilité
 Principe
 
 Art. 20 1Les exploitants, les gestionnaires et les utilisateurs doivent
-s'assurer que les données sont traitées conformément à la loi et au
-présent règlement.
+s'assurer que les données sont traitées conformément à la loi et au présent
+règlement.
 2
 
 Ils prennent notamment toutes mesures utiles pour:
@@ -288,30 +276,37 @@ d'incendie, de détérioration, de vol;
 b) empêcher l'accès à l'installation aux personnes non autorisées;
 c) éviter toute erreur dans la transmission des informations;
 d) empêcher la consultation illicite des données;
-e) interdire la manipulation des installations à des personnes non
-habilitées;
+e) interdire la manipulation des installations à des personnes non habilitées;
 f) assurer l'intégrité des données et leur sauvegarde;
 g) assurer l'archivage éventuel des données.
+
+7)
+
+Introduit par A du 4 avril 1990 (RLN XV 16)
+Teneur selon A du 4 avril 1990 (RLN XV 16)
+9)
+Introduit par A du 4 avril 1990 (RLN XV 16)
+10)
+Introduit par A du 4 avril 1990 (RLN XV 16)
+8)
+
+4
+
+150.31
+
 Gestionnaire tiers
 
-Art. 21 Lorsque les données sont traitées par un gestionnaire qui n'est
-pas soumis à la loi, l'exploitant lui impose contractuellement une
-responsabilité et des conditions de traitement au moins équivalentes à
-celles qu'il aurait à observer sil était soumis à la loi.
+Art. 21 Lorsque les données sont traitées par un gestionnaire qui n'est pas
+soumis à la loi, l'exploitant lui impose contractuellement une responsabilité
+et des conditions de traitement au moins équivalentes à celles qu'il aurait à
+observer sil était soumis à la loi.
 
 CHAPITRE 5
 Transmission des données
 Principe
 
-Art. 22 1La transmission des données n'est admissible que dans les
-limites de la loi et selon les termes de la déclaration.
-7)
-
-Introduit par A du 4 avril 1990 (RLN XV 16)
-
-5
-
-150.31
+Art. 22 1La transmission des données n'est admissible que dans les limites
+de la loi et selon les termes de la déclaration.
 2
 
 Elle peut toujours avoir lieu avec l'accord de l'intéressé.
@@ -340,9 +335,7 @@ aux communes, à la personne ou à l'institution soumise à la loi dont relève
 le fichier concerné.
 Listes répétitives
 
-1
-
-Art. 24 Des listes répétitives de données peuvent être transmises aux
+Art. 24 1Des listes répétitives de données peuvent être transmises aux
 conditions suivantes:
 a) seuls les nom, prénom, adresse, date de naissance, sexe et profession
 peuvent être communiqués;
@@ -357,22 +350,21 @@ soumises à la loi.
 
 Les demandes sont transmises pour préavis à la commune, à la personne
 ou à l'institution soumise à la loi dont relève le fichier concerné.
-Commercialisation Art. 25
+Commercialisation
 
-La compétence du Conseil d'Etat d'autoriser la commercialisation
+Art. 25 La compétence du Conseil d'Etat d'autoriser la commercialisation
 de renseignements est réservée.
+
+5
+
+150.31
 
 Obligations du
 bénéficiaire
 
-6
-
-Art. 26 1Les données transmises ne peuvent être utilisées que dans le
-but pour lequel la transmission a été autorisée.
-
-150.31
+Art. 26 1Les données transmises ne peuvent être utilisées que dans le but
+pour lequel la transmission a été autorisée.
 2
-
 Pour le surplus, il est interdit de les retransmettre à des tiers.
 
 Suppression de la
@@ -390,13 +382,13 @@ CHAPITRE 6
 Autorité de surveillance
 Accès aux fichiers
 
-Art. 29 1Les membres de l'autorité de surveillance ont accès en tout
-temps à l'ensemble des fichiers.
+Art. 29 1Les membres de l'autorité de surveillance ont accès en tout temps
+à l'ensemble des fichiers.
 2
-
 Ils n'ont toutefois accès aux données médicales de caractère privé qu'en
 cas de nécessité et en avisant le médecin intéressé du motif de la
 consultation.
+
 Secrétariat
 
 Art. 30 Le secrétariat de l'autorité est assuré par le greffe du juge qui la
@@ -413,32 +405,25 @@ faire l'objet d'une déclaration au plus tard le 31 décembre 1988.
 Abrogation
 
 Art. 32 Le règlement d'exécution de la loi cantonale sur la protection de la
-8)
-personnalité, du 23 juin 1986 , est abrogé.
+personnalité, du 23 juin 198611), est abrogé.
 
 Département
 compétent
 
-Art. 33 Le département des Finances est chargé de l'application du
-présent règlement.
+Art. 3312) Le Département de la justice, de la sécurité et des finances est
+chargé de l'application du présent règlement.
 
 Entrée en vigueur
 
-Art. 34
-8)
-
-1
-
-Le présent règlement entre immédiatement en vigueur.
-
-RLN XI 480
-
-7
-
-150.31
+Art. 34 1Le présent règlement entre immédiatement en vigueur.
 2
-
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8
+11)
+12)
+
+6
+
+RLN XI 480
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
