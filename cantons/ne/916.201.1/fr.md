@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.201.1"
 title: "Arrêté concernant les mesures de lutte contre les campagnols terrestres devenant envahissants ou calamiteux"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/57981/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/57983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10972"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 concernant les mesures de lutte
 contre les campagnols terrestres
 devenant envahissants ou calamiteux
+
+Etat au
+24 mai 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 22 et 23 de la loi sur la promotion de l'agriculture, du 23 juin
@@ -41,8 +44,8 @@ Autorité
 compétente
 
 Art. 2 L'office phytosanitaire du service de l'économie agricole (ci-après:
-l'office) est l'autorité chargée de l'organisation et de la surveillance de la
-lutte collective.
+l'office) est l'autorité chargée de l'organisation et de la surveillance de la lutte
+collective.
 
 Constatation du
 caractère
@@ -53,24 +56,13 @@ Art. 3 L'office décide de la mise sur pied d'une lutte collective s'il constate
 que la prolifération des campagnols prend ou peut prendre un caractère
 envahissant ou calamiteux.
 
-o
-
-FO 2002 N 95
-1)
-RSN 910.1
-2)
-RSN 916.201
-
-1
-
-916.201.1
 Périmètre
 d'intervention
 a) délimitation
 
-Art. 4 1L'office délimite le ou les périmètres d'intervention après avoir
-entendu les exploitants dont les parcelles sont touchées et informe les
-communes concernées.
+Art. 4 1L'office délimite le ou les périmètres d'intervention après avoir entendu
+les exploitants dont les parcelles sont touchées et informe les communes
+concernées.
 2
 
 La délimitation du périmètre d'intervention tient compte des risques de
@@ -80,6 +72,15 @@ b) modification
 Art. 5 Le périmètre d'intervention peut être modifié si la lutte contre le
 caractère envahissant ou calamiteux des campagnols le nécessite.
 
+FO 2002 No 95
+1)
+RSN 910.1
+2)
+RSN 916.201
+
+1
+
+916.201.1
 c) inclusion de
 parcelles non
 agricoles
@@ -95,24 +96,24 @@ parcelles comprises dans le périmètre d'intervention.
 
 Avis
 
-Art. 8 L'office avise par écrit les exploitants des parcelles comprises dans
-le périmètre d'intervention de leurs obligations et des conséquences d'une
+Art. 8 L'office avise par écrit les exploitants des parcelles comprises dans le
+périmètre d'intervention de leurs obligations et des conséquences d'une
 inexécution partielle ou totale des mesures de lutte.
 
 Lutte
 a) moyens
 
-Art. 9 1La lutte collective est effectuée notamment à l'aide de piégeages et
-de moyens chimiques.
+Art. 9 1La lutte collective est effectuée notamment à l'aide de piégeages et de
+moyens chimiques.
 2
 
-Les appâts rodenticides sont soumis à autorisation conformément aux
-articles 13 à 15 du règlement concernant la protection des végétaux, du 17
-décembre 1997.
+Les appâts rodenticides sont soumis à autorisation conformément aux articles
+13 à 15 du règlement concernant la protection des végétaux, du 17 décembre
+1997.
 b) activités
 
-Art. 10 1Un passage d'observation et une activité de lutte sont accomplis
-lors de chaque phase de lutte collective.
+Art. 10 1Un passage d'observation et une activité de lutte sont accomplis lors
+de chaque phase de lutte collective.
 2
 
 Les passages d'observation et les activités de lutte sont enregistrés sur un
@@ -120,8 +121,8 @@ formulaire officiel remis par l'office qui servira de base pour le calcul de la
 participation financière de la ou des communes.
 3
 
-Ce formulaire est retourné à l'office pour reconnaissance des frais au plus
-tard le 1er décembre de chaque année.
+Ce formulaire est retourné à l'office pour reconnaissance des frais au plus tard
+le 1er décembre de chaque année.
 c) exécution
 
 Art. 11 Les mesures de lutte collective ordonnées par l'office dans le
@@ -131,41 +132,42 @@ d) phases
 
 Art. 12 La lutte collective se réalise en deux phases distinctes:
 a) la lutte hivernale et printanière entre le 1er décembre et le 31 mai;
-
-2
-
-916.201.1
 b) la lutte estivale et automnale entre le 1er juin et le 30 novembre.
+
 e) période
 
 Art. 13 La lutte collective doit être effectuée sur une période de six ans.
 
 f) fin
 
-Art. 14 1Six mois avant l'échéance de la période de lutte, l'office examine
-la densité de la population des campagnols dans le périmètre de lutte et
-dans les secteurs adjacents.
+Art. 14 1Six mois avant l'échéance de la période de lutte, l'office examine la
+densité de la population des campagnols dans le périmètre de lutte et dans les
+secteurs adjacents.
 2
 
 Après avoir entendu les exploitants de parcelles situées dans le périmètre
-d'intervention et informé la ou les communes concernées, il décide s'il y a
-lieu de maintenir ou non la lutte.
+d'intervention et informé la ou les communes concernées, il décide s'il y a lieu
+de maintenir ou non la lutte.
 Groupement des
 exploitants
 
-Art. 15 1Les exploitants de parcelles situées dans un périmètre
-d'intervention peuvent se grouper et s'organiser pour faciliter l'exécution en
-commun des mesures de lutte collective.
+Art. 15 1Les exploitants de parcelles situées dans un périmètre d'intervention
+peuvent se grouper et s'organiser pour faciliter l'exécution en commun des
+mesures de lutte collective.
 2
 
-Ils doivent informer l'office de leur organisation en lui transmettant la liste
-des membres du groupement.
+Ils doivent informer l'office de leur organisation en lui transmettant la liste des
+membres du groupement.
+
+2
+
+916.201.1
 Protection de
 l'environnement
 
-Art. 16 1Les mesures de lutte collective doivent être exécutées au moyen
-de procédés qui ne portent atteinte ni aux animaux domestiques, ni à la
-faune sauvage.
+Art. 16 1Les mesures de lutte collective doivent être exécutées au moyen de
+procédés qui ne portent atteinte ni aux animaux domestiques, ni à la faune
+sauvage.
 2
 
 Les dispositions en matière de protection de l'environnement et de la faune
@@ -189,47 +191,40 @@ frais de matériel, de main-d'œuvre et de produits rodenticides.
 
 b) frais reconnus
 
-Art. 20 1L'office contrôle les formulaires remis pour chaque parcelle
-comprise dans un périmètre d'intervention et détermine les frais reconnus.
+Art. 20 1L'office contrôle les formulaires remis pour chaque parcelle comprise
+dans un périmètre d'intervention et détermine les frais reconnus.
 2
 
 Le montant des frais reconnus ne dépasse pas:
 
 a) 55 francs par hectare annuellement pour le piégeage;
 b) 50 francs par hectare annuellement pour les autres types de lutte.
-
-3
-
-916.201.1
-
 c) répartition
 aa) Etat
 
 Art. 21 L'Etat prend à sa charge les frais administratifs (circulaires,
-formulaires, cartes topographiques, etc.) ainsi que les travaux de contrôle et
-de surveillance des mesures imposées.
+formulaires, cartes topographiques, etc.) ainsi que les travaux de contrôle et de
+surveillance des mesures imposées.
 
 bb) communes
 
-Art. 22 1Les frais reconnus de la lutte collective par parcelle comprise
-dans un périmètre d'intervention sont à la charge de la commune ou des
-communes concernées au prorata des surfaces incluses dans le périmètre
-d'intervention.
+Art. 22 1Les frais reconnus de la lutte collective par parcelle comprise dans
+un périmètre d'intervention sont à la charge de la commune ou des communes
+concernées au prorata des surfaces incluses dans le périmètre d'intervention.
 2
 
 Une commune peut prévoir une participation des exploitants concernés
 jusqu'à 50% des dépenses engagées.
 Voies de recours
 
-Art. 23 Les décisions de l'office peuvent faire l'objet d'un recours auprès
-du Département de l’économie publique, puis au Tribunal administratif,
-conformément à la loi sur la procédure et la juridiction administratives, du 27
-juin 19793).
+Art. 233) Les décisions de l'office peuvent faire l'objet d'un recours auprès du
+Département de l’économie, puis au Tribunal administratif, conformément à la
+loi sur la procédure et la juridiction administratives, du 27 juin 19794).
 
 Exécution
 
-Art. 24 Le Département de l'économie publique est chargé de l'exécution
-du présent arrêté.
+Art. 245) Le Département de l'économie est chargé de l'exécution du présent
+arrêté.
 
 Entrée en vigueur
 et publication
@@ -246,7 +241,11 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 3)
+4)
+5)
 
-4
-
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RSN 152.130
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+3
