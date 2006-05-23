@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.633.302"
 title: "Arrêté fixant la classification de fonction des maîtres d'éducation physique et sportive (EPS) en possession d'un titre universitaire ou HES"
 lang: "fr"
-version: "2003-08-15"
-source: "https://www.lexfind.ch/tolv/54932/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/54934/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10330"
 format: "pdf"
 ---
@@ -19,6 +19,9 @@ fixant la classification de fonction
 des maîtres d'éducation physique et sportive (EPS)
 en possession d'un titre universitaire ou HES
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
 vu la loi sur la Haute école pédagogique (HEP-BEJUNE), du 21 juin 20002);
@@ -27,24 +30,30 @@ vu le règlement concernant les traitements de la fonction publique, du
 vu le règlement d'application, pour le personnel des établissements
 d'enseignement public, de la loi concernant le statut général du personnel
 relevant du budget de l'Etat, du 14 juillet 19824);
-vu la conception générale concernant la formation des enseignants
-d'éducation physique et de sport de l'Office fédéral du sport, de février
-2003,
-sur la proposition des conseillers d'Etat, chefs du Département des finances
-et des affaires sociales et du Département de l'instruction publique et des
-affaires culturelles,
+vu la conception générale concernant la formation des enseignants d'éducation
+physique et de sport de l'Office fédéral du sport, de février 2003,
+sur la proposition des conseillers d'Etat, chefs du Département des finances et
+des affaires sociales et du Département de l'instruction publique et des affaires
+culturelles,
 arrête:
 
-Article premier Les maîtres d'éducation physique et sportive (EPS),
-titulaires d'une licence universitaire en sciences du sport ou d'un titre
-équivalent reconnu par une université suisse, au bénéfice d'une formation
-pédagogique acquise dans une HEP et reconnue par la Conférence suisse
-des directeurs cantonaux de l'instruction publique, sont colloqués dans les
-classes de traitement suivantes:
-a) 9a-8a-7a, indice 30, pour l'enseignement aux degrés primaire et
-secondaire 1;
+Article premier Les maîtres d'éducation physique et sportive (EPS), titulaires
+d'une licence universitaire en sciences du sport ou d'un titre équivalent
+reconnu par une université suisse, au bénéfice d'une formation pédagogique
+acquise dans une HEP et reconnue par la Conférence suisse des directeurs
+cantonaux de l'instruction publique, sont colloqués dans les classes de
+traitement suivantes:
+a) 9a-8a-7a, indice 30, pour l'enseignement aux degrés primaire et secondaire
+1;
 b) 7a-6a-5a, indice 30, pour l'enseignement aux degrés secondaire 2 et
 professionnel.
+Art. 2 Les maîtres d'EPS, titulaires d'un diplôme délivré par la HES fédérale
+de sport de Macolin ou d'un titre équivalent, au bénéfice d'une formation
+pédagogique reconnue, sont colloqués dans les classes de traitement
+suivantes:
+a) 9a-8a-7a, indice 30, pour l'enseignement aux degrés primaire et secondaire
+1;
+b) 7a-6a-5a, indice 30, pour l'enseignement dans les écoles professionnelles.
 FO 2004 No 49
 1)
 RSN 152.510
@@ -58,35 +67,17 @@ RSN 152.513.0
 1
 
 416.633.302
-
-Art. 2 Les maîtres d'EPS, titulaires d'un diplôme délivré par la HES
-fédérale de sport de Macolin ou d'un titre équivalent, au bénéfice d'une
-formation pédagogique reconnue, sont colloqués dans les classes de
-traitement suivantes:
-a) 9a-8a-7a, indice 30, pour l'enseignement aux degrés primaire et
-secondaire 1;
-b) 7a-6a-5a, indice
-professionnelles.
-
-30,
-
-pour
-
-l'enseignement
-
-dans
-
-les
-
-écoles
-
-Art. 3 1Le Département des finances et des affaires sociales et le
-Département de l'instruction publique et des affaires culturelles sont
-chargés de l'exécution du présent arrêté qui entre en vigueur avec effet
-rétroactif à la rentrée scolaire d'août 2003.
+Art. 35) 1Le Département de la justice, de la sécurité et des finances et le
+Département de l’éducation, de la culture et des sports sont chargés de
+l'exécution du présent arrêté qui entre en vigueur avec effet rétroactif à la
+rentrée scolaire d'août 2003.
 2
 
-Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil
-de la législation neuchâteloise.
+Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de
+la législation neuchâteloise.
+
+5)
 
 2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
