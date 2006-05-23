@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.192"
 title: "Règlement de la Cité des étudiants"
 lang: "fr"
-version: "2004-05-05"
-source: "https://www.lexfind.ch/tolv/61879/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/61881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11694"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ mai
 
 Règlement
 de la Cité universitaire
+
+Etat au
+24 mai 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 74 de la loi sur l'Université, du 5 novembre 20021);
@@ -47,25 +50,26 @@ Art. 2 Une commission de gestion de la Cité universitaire de Neuchâtel (ciapr�
 Composition et
 fonctionnement
 
-Art. 3 1La commission est nommée par le Conseil d'Etat au début de
+Art. 32) 1La commission est nommée par le Conseil d'Etat au début de
 chaque période législative.
 2
 
 Elle est composée de neuf membres représentant l'Etat, l'Université et les
 utilisateurs, à savoir:
 a) un représentant du service de la formation universitaire;
-
+b) un représentant du service des bâtiments;
+c) un représentant du service financier;
+d) un représentant du service de la gérance des immeubles;
+e) un représentant du rectorat désigné par le recteur;
 FO 2004 No 36
 1)
 RSN 416.10
+2)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 416.192
-b) un représentant du service de l'intendance des bâtiments;
-c) un représentant du service financier;
-d) un représentant du service de la gérance des immeubles;
-e) un représentant du rectorat désigné par le recteur;
 f) un représentant du corps professoral ou du corps intermédiaire proposé
 par leurs pairs;
 g) un représentant du Conseil de l'Université proposé par celui-ci;
@@ -103,11 +107,6 @@ celui de la Cité;
 e) elle se prononce sur les demandes d'achats d'équipement;
 f) elle donne son préavis sur les éventuels projets de construction;
 g) elle adopte le budget présenté par le mandataire;
-
-2
-
-416.192
-
 h) elle gère la subvention accordée par l'Etat au mandataire;
 i) elle ratifie le prix de location des chambres et celui des menus proposés
 par le mandataire;
@@ -115,13 +114,21 @@ j) elle se prononce sur les conflits surgis entre le mandataire et les
 utilisateurs, les procédures légales étant réservées;
 k) elle fournit un rapport annuel à l'intention du Conseil d'Etat;
 l) elle peut solliciter des avis d'experts et confier des mandats.
+
 Comité de
 direction
 
-Art. 5 1Un comité de direction composé du président de la commission,
-d'un représentant du Département des finances et des affaires sociales et
-du représentant du rectorat règle les affaires courantes et informe la
-commission des décisions importantes qu'il a prises.
+Art. 53) 1Un comité de direction composé du président de la commission,
+d'un représentant du Département de la justice, de la sécurité et des
+3)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+416.192
+finances et du représentant du rectorat règle les affaires courantes et
+informe la commission des décisions importantes qu'il a prises.
 2
 
 Il est présidé par le président de la commission.
@@ -150,14 +157,13 @@ la Cité universitaire.
 
 Réclamations
 
-Art. 7 1Les réclamations contre les décisions du comité sont portées
+Art. 74) 1Les réclamations contre les décisions du comité sont portées
 devant la commission.
 2
 
 Les décisions de la commission peuvent faire l'objet d'un recours auprès
-du Département de l'instruction publique et des affaires culturelles puis au
-Tribunal administratif, selon la loi sur la procédure et la juridiction
-administratives.
+du Département de l'éducation, de la culture et des sports puis au Tribunal
+administratif, selon la loi sur la procédure et la juridiction administratives.
 Entrée en vigueur
 
 Art. 8
@@ -166,16 +172,17 @@ Art. 8
 
 Le présent règlement entre en vigueur immédiatement.
 
-3
-
-416.192
 2
 
 Les droits et obligations de l'ancienne fondation sont repris par la
 commission.
 Publication
 
-4
-
 Art. 9 Le présent règlement fera l'objet d'une publication dans la Feuille
 officielle et sera inséré au Recueil de la législation neuchâteloise.
+
+4)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+3
