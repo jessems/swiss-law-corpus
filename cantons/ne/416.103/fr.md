@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.103"
 title: "Arrêté concernant la rémunération des chargés de cours et des chargés d'enseignement de l'Université"
 lang: "fr"
-version: "1995-08-30"
-source: "https://www.lexfind.ch/tolv/58659/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/58660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11089"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ juin
 Arrêté
 concernant la rémunération des chargés de cours
 et des chargés d'enseignement de l'Université
+
+Etat au
+24 mai 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'Université, du 17 juin 19631);
@@ -31,18 +34,20 @@ Article premier4) Les chargés de cours nommés par le Conseil d'Etat pour
 assurer un enseignement régulier sont rétribués à raison de 10.800 francs à
 12.200 francs l'heure hebdomadaire annuelle.
 Art. 25) Les chargés d'enseignement nommés par le Département de
-l'instruction publique et des affaires culturelles pour un enseignement
-temporaire sont rétribués à raison de 9000 francs l'heure hebdomadaire
-annuelle.
-
-Art. 3 Le Département de l'instruction publique et des affaires culturelles est
-chargé de l'application du présent arrêté. Il règle les cas spéciaux.
-
+l'éducation, de la culture et des sports pour un enseignement temporaire sont
+rétribués à raison de 9000 francs l'heure hebdomadaire annuelle.
+Art. 36) Le Département de l'éducation, de la culture et des sports est chargé
+de l'application du présent arrêté. Il règle les cas spéciaux.
 Art. 4
 
 1
 
 Le présent arrêté est applicable à partir du 1er octobre 1993.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 FO 1993 No 49
 1)
@@ -54,14 +59,8 @@ RLN III 556; actuellement R du 10 septembre 1997 (RSN 416.101)
 4)
 Teneur selon A du 30 août 1995 (FO 1995 No 76)
 5)
-Teneur selon A du 30 août 1995 (FO 1995 N° 76)
+Teneur selon A du 30 août 1995 (FO 1995 N° 76) et A du 24 mai 2006 (FO 2006 N° 39)
+6)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
-
-152.510
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-2
