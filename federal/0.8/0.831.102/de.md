@@ -4,24 +4,23 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Übereinkommen Nr. 102 vom 28. Juni 1952 über die Mindestnormen der Sozialen Sicherheit (mit Anhang)"
 lang: "de"
-version: "2002-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20020121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20020121-de-pdf-a.pdf"
+version: "2006-05-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20060524/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20060524-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
-Übereinkommen Nr. 102
-über die Mindestnormen der Sozialen Sicherheit
-
 0.831.102
 
+Übereinkommen Nr. 102
+über die Mindestnormen der Sozialen Sicherheit
 Angenommen in Genf am 28. Juni 1952
 Von der Bundesversammlung genehmigt am 23. Juni 19772
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Oktober 1977
 In Kraft getreten für die Schweiz am 18. Oktober 1978
 
-(Stand am 20. August 2002)
+(Stand am 25. Juli 2006)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrat des Internationalen Arbeitsamtes nach Genf einberufen
@@ -32,8 +31,8 @@ der Sozialen Sicherheit, eine Frage, die zum fünften Gegenstand ihrer Tagesordn
 gehört, und
 dabei bestimmt, dass diese Anträge die Form eines internationalen Übereinkommens
 erhalten sollen.
-Die Konferenz nimmt heute, am 28. Juni 1952, das folgende Übereinkommen an,
-das als Übereinkommen über Soziale Sicherheit (Mindestnormen), 1952, bezeichnet
+Die Konferenz nimmt heute, am 28. Juni 1952, das folgende Übereinkommen an, das
+als Übereinkommen über Soziale Sicherheit (Mindestnormen), 1952, bezeichnet
 wird.
 
 Teil I
@@ -51,8 +50,7 @@ des Mitglieds und der Ausdruck «Einwohner» eine Person, die ihren gewöhnliche
 
 c)
 
-bedeutet der Ausdruck «Ehefrau» eine Ehefrau, für deren Unterhalt der
-Ehemann sorgt,
+bedeutet der Ausdruck «Ehefrau» eine Ehefrau, für deren Unterhalt der Ehemann sorgt,
 
 d)
 
@@ -61,7 +59,8 @@ zur Zeit seines Todes gesorgt hat,
 
 AS 1978 1626; BBl 1976 III 1317
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 2 des BB vom 23. Juni 1977 (AS 1978 1491)
 
@@ -114,12 +113,11 @@ jeder Ausnahme, die es für sich in Anspruch genommen hat, mitteilen, dass
 
 a)
 
-die Gründe hierfür weiterbestehen oder
+die Gründe hierfür weiter bestehen oder
 
 b)
 
-es von einem bestimmten Zeitpunkt an darauf verzichtet, die Ausnahme
-weiter in Anspruch zu nehmen.
+es von einem bestimmten Zeitpunkt an darauf verzichtet, die Ausnahme weiter in Anspruch zu nehmen.
 
 SR 0.820.1
 
@@ -131,7 +129,8 @@ Art. 4
 1. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat, kann in der Folge dem
 Generaldirektor des Internationalen Arbeitsamtes mitteilen, dass es die Verpflichtungen aus dem Übereinkommen für einen oder mehrere der Teile II bis X, die in
 seiner Ratifikation nicht bereits angegeben waren, übernimmt.
-2. Die Verpflichtungen nach Absatz 1 dieses Artikels gelten als Bestandteil der Ratifikation und haben vom Zeitpunkt ihrer Mitteilung an die Wirkung einer Ratifikation.
+2. Die Verpflichtungen nach Absatz 1 dieses Artikels gelten als Bestandteil der
+Ratifikation und haben vom Zeitpunkt ihrer Mitteilung an die Wirkung einer Ratifikation.
 Art. 5
 Ist ein Mitglied für die Anwendung eines der durch seine Ratifikation erfassten Teile
 II bis X dieses Übereinkommens gehalten, vorgeschriebene Personengruppen zu
@@ -162,7 +161,8 @@ Teil II
 Ärztliche Betreuung4
 Art. 7
 Jedes Mitglied, für das dieser Teil des Übereinkommens gilt, hat den geschützten
-Personen im Fall eines Zustandes, der ärztliche Betreuung vorbeugender oder heilender Art erfordert, Leistungen nach den Bestimmungen der folgenden Artikel dieses Teils zu gewährleisten.
+Personen im Fall eines Zustandes, der ärztliche Betreuung vorbeugender oder heilender Art erfordert, Leistungen nach den Bestimmungen der folgenden Artikel
+dieses Teils zu gewährleisten.
 
 4
 
@@ -210,8 +210,8 @@ a)
 im Fall eines Krankheitszustandes
 i) Betreuung durch praktische Ärzte einschliesslich der Hausbesuche,
 ii) Betreuung durch Fachärzte in Krankenhäusern in Form von stationärer
-oder ambulanter Behandlung und Betreuung durch Fachärzte, soweit
-sie ausserhalb der Krankenhäuser gewährt werden kann,
+oder ambulanter Behandlung und Betreuung durch Fachärzte, soweit sie
+ausserhalb der Krankenhäuser gewährt werden kann,
 iii) Gewährung der hauptsächlichen Arzneien und Heilmittel auf Grund der
 Verordnung eines Arztes oder einer anderen zur Behandlung zugelassenen Person,
 iv) Krankenhauspflege, wenn erforderlich,
@@ -223,9 +223,9 @@ i) Betreuung vor, während und nach der Niederkunft durch Ärzte oder
 durch geprüfte Hebammen,
 ii) Krankenhauspflege, wenn erforderlich.
 
-2. Der Leistungsempfänger oder der für ihn Unterhaltspflichtige kann gehalten werden, sich an den Kosten der im Fall eines Krankheitszustandes gewährten ärztlichen
-Betreuung zu beteiligen; bei der Regelung einer solchen Beteiligung sind Härten zu
-vermeiden.
+2. Der Leistungsempfänger oder der für ihn Unterhaltspflichtige kann gehalten
+werden, sich an den Kosten der im Fall eines Krankheitszustandes gewährten ärztlichen Betreuung zu beteiligen; bei der Regelung einer solchen Beteiligung sind
+Härten zu vermeiden.
 
 4
 
@@ -234,7 +234,9 @@ Mindestnormen der Sozialen Sicherheit
 0.831.102
 
 3. Die nach diesem Artikel zu gewährenden Leistungen haben darauf abzuzielen,
-die Gesundheit der geschützten Personen sowie deren Arbeitsfähigkeit und Fähigkeit zur Besorgung ihrer persönlichen Angelegenheiten zu erhalten, wiederherzustellen oder zu bessern.
+die Gesundheit der geschützten Personen sowie deren Arbeitsfähigkeit und Fähigkeit
+zur Besorgung ihrer persönlichen Angelegenheiten zu erhalten, wiederherzustellen
+oder zu bessern.
 4. Die Regierungsstellen oder Einrichtungen, welche die Leistungen gewähren,
 haben die geschützten Personen mit den als geeignet erscheinenden Mitteln dazu
 anzuhalten, von den Stellen des allgemeinen Gesundheitsdienstes Gebrauch zu
@@ -242,7 +244,8 @@ machen, die von den Behörden oder anderen behördlich anerkannten Organen zu
 ihrer Verfügung gestellt werden.
 Art. 11
 Die in Artikel 10 bezeichneten Leistungen sind im gedeckten Fall mindestens den
-geschützten Personen zu gewährleisten, wenn sie oder die für sie Unterhaltspflichtigen eine zur Vermeidung von Missbräuchen als notwendig erachtete Wartezeit erfüllt haben.
+geschützten Personen zu gewährleisten, wenn sie oder die für sie Unterhaltspflichtigen eine zur Vermeidung von Missbräuchen als notwendig erachtete Wartezeit
+erfüllt haben.
 Art. 12
 1. Die in Artikel 10 bezeichneten Leistungen sind während der ganzen Dauer des
 gedeckten Falls zu gewähren, jedoch kann die Dauer der Leistungen im Fall eines
@@ -250,7 +253,8 @@ Krankheitszustandes auf 26 Wochen in jedem Einzelfall begrenzt werden; die Leist
 es sind Massnahmen zu treffen, damit die genannte Höchstdauer für vorgeschriebene
 Krankheiten, die anerkanntermassen eine längere Betreuung erfordern, ausgedehnt
 werden kann.
-2. Ist eine Erklärung nach Artikel 3 abgegeben worden, so kann die Dauer der Leistungen auf 13 Wochen in jedem Einzelfall begrenzt werden.
+2. Ist eine Erklärung nach Artikel 3 abgegeben worden, so kann die Dauer der
+Leistungen auf 13 Wochen in jedem Einzelfall begrenzt werden.
 
 Teil III
 Krankengeld5
@@ -297,33 +301,35 @@ Personen bilden.
 
 Art. 16
 1. Sind Gruppen von Arbeitnehmern oder Gruppen der erwerbstätigen Bevölkerung
-geschützt, so hat die Leistung in einer regelmässig wiederkehrenden Zahlung zu bestehen, die nach den Bestimmungen des Artikels 65 oder des Artikels 66 berechnet
-wird.
-2. Sind alle Einwohner geschützt, deren Mittel während der Dauer des Falls vorgeschriebene Grenzen nicht übersteigen, so hat die Leistung in einer regelmässig wiederkehrenden Zahlung zu bestehen, die nach den Bestimmungen des Artikels 67 berechnet wird.
+geschützt, so hat die Leistung in einer regelmässig wiederkehrenden Zahlung zu
+bestehen, die nach den Bestimmungen des Artikels 65 oder des Artikels 66 berechnet wird.
+2. Sind alle Einwohner geschützt, deren Mittel während der Dauer des Falls vorgeschriebene Grenzen nicht übersteigen, so hat die Leistung in einer regelmässig
+wiederkehrenden Zahlung zu bestehen, die nach den Bestimmungen des Artikels 67
+berechnet wird.
 Art. 17
 Die in Artikel 16 bezeichnete Leistung ist im gedeckten Fall mindestens den geschützten Personen zu gewährleisten, die eine zur Vermeidung von Missbräuchen
 als notwendig erachtete Wartezeit erfüllt haben.
 Art. 18
 1. Die in Artikel 16 bezeichnete Leistung ist während der ganzen Dauer des Falls zu
 gewähren, jedoch kann die Dauer der Leistung auf 26 Wochen in jedem Krankheitsfall begrenzt werden, wobei die Leistung für die ersten drei Tage des Verdienstentgangs unterbleiben kann.
-2. Ist eine Erklärung nach Artikel 3 abgegeben worden, so kann die Dauer der Leistung begrenzt werden
+2. Ist eine Erklärung nach Artikel 3 abgegeben worden, so kann die Dauer der
+Leistung begrenzt werden
+a)
 
 6
-
-a)
 
 auf eine Zeitspanne, die so zu bemessen ist, dass die Gesamtzahl der Tage,
 für die das Krankengeld im Lauf eines Jahres gewährt wird, nicht geringer
 ist als das Zehnfache der Durchschnittszahl der in demselben Jahr geschützten Personen, oder
 
+Mindestnormen der Sozialen Sicherheit
+
 b)
+
+0.831.102
 
 auf 13 Wochen in jedem Krankheitsfall, wobei die Leistung für die ersten
 drei Tage des Verdienstentgangs unterbleiben kann.
-
-Mindestnormen der Sozialen Sicherheit
-
-0.831.102
 
 Teil IV
 Leistungen bei Arbeitslosigkeit6
@@ -332,7 +338,8 @@ Jedes Mitglied, für das dieser Teil des Übereinkommens gilt, hat den geschütz
 Personen Leistungen bei Arbeitslosigkeit nach den Bestimmungen der folgenden
 Artikel dieses Teils zu gewährleisten.
 Art. 20
-Der gedeckte Fall hat den Verdienstentgang im Sinne der innerstaatlichen Gesetzgebung zu umfassen, der sich daraus ergibt, dass eine geschützte Person, welche arbeitsfähig und arbeitsbereit ist, keine zumutbare Beschäftigung zu erlangen vermag.
+Der gedeckte Fall hat den Verdienstentgang im Sinne der innerstaatlichen Gesetzgebung zu umfassen, der sich daraus ergibt, dass eine geschützte Person, welche
+arbeitsfähig und arbeitsbereit ist, keine zumutbare Beschäftigung zu erlangen vermag.
 Art. 21
 Der Kreis der geschützten Personen hat zu umfassen
 a)
@@ -349,14 +356,15 @@ c)
 
 wenn eine Erklärung nach Artikel 3 abgegeben worden ist, vorgeschriebene
 Gruppen von Arbeitnehmern, die insgesamt mindestens 50 vom Hundert
-aller Arbeitnehmer in gewerblichen Betrieben mit mindestens 20 beschäftigten Personen bilden.
+aller Arbeitnehmer in gewerblichen Betrieben mit mindestens 20
+beschäftigten Personen bilden.
 
 Art. 22
-1. Sind Gruppen von Arbeitnehmern geschützt, so hat die Leistung in einer regelmässig wiederkehrenden Zahlung zu bestehen, die nach den Bestimmungen des Artikels 65 oder des Artikels 66 berechnet wird.
-2. Sind alle Einwohner geschützt, deren Mittel während der Dauer des Falls vorgeschriebene Grenzen nicht übersteigen, so hat die Leistung in einer regelmässig wiederkehrenden Zahlung zu bestehen, die nach den Bestimmungen des Artikels 67 berechnet wird.
-Art. 23
-Die in Artikel 22 bezeichnete Leistung ist im gedeckten Fall mindestens den geschützten Personen zu gewährleisten, die eine zur Vermeidung von Missbräuchen
-als notwendig erachtete Wartezeit erfüllt haben.
+1. Sind Gruppen von Arbeitnehmern geschützt, so hat die Leistung in einer regelmässig wiederkehrenden Zahlung zu bestehen, die nach den Bestimmungen des
+Artikels 65 oder des Artikels 66 berechnet wird.
+2. Sind alle Einwohner geschützt, deren Mittel während der Dauer des Falls vorgeschriebene Grenzen nicht übersteigen, so hat die Leistung in einer regelmässig
+wiederkehrenden Zahlung zu bestehen, die nach den Bestimmungen des Artikels 67
+berechnet wird.
 
 6
 
@@ -368,6 +376,9 @@ Dieser Teil findet für die Schweiz keine Anwendung (AS 1978 1491 Art. 1 Abs. 2)
 
 Alters- und Hinterlassenenversicherung
 
+Art. 23
+Die in Artikel 22 bezeichnete Leistung ist im gedeckten Fall mindestens den geschützten Personen zu gewährleisten, die eine zur Vermeidung von Missbräuchen
+als notwendig erachtete Wartezeit erfüllt haben.
 Art. 24
 1. Die in Artikel 22 bezeichnete Leistung ist während der ganzen Dauer des Falls zu
 gewähren, jedoch kann die Leistungsdauer begrenzt werden,
@@ -383,11 +394,13 @@ Falls vorgeschriebene Grenzen nicht übersteigen, auf 26 Wochen innerhalb
 einer Zeitspanne von 12 Monaten.
 
 2. Sieht die innerstaatliche Gesetzgebung eine Abstufung der Leistungsdauer nach
-der Beitragsdauer oder nach den vorher innerhalb einer vorgeschriebenen Zeitspanne empfangenen Leistungen vor, so gelten die Bedingungen in Absatz 1a) als
-erfüllt, wenn die durchschnittliche Leistungsdauer mindestens 13 Wochen innerhalb
-einer Zeitspanne von 12 Monaten beträgt.
-3. Die Leistung kann während einer Karenzzeit, die in jedem Falle des Verdienstentgangs auf die ersten sieben Tage festgesetzt ist, unterbleiben, wobei die Tage der
-Arbeitslosigkeit vor und nach einer vorübergehenden Beschäftigung, die nicht länger als eine vorgeschriebene Zeit dauert, als Teil desselben Falls des Verdienstentgangs gelten.
+der Beitragsdauer oder nach den vorher innerhalb einer vorgeschriebenen Zeitspanne
+empfangenen Leistungen vor, so gelten die Bedingungen in Absatz 1a) als erfüllt,
+wenn die durchschnittliche Leistungsdauer mindestens 13 Wochen innerhalb einer
+Zeitspanne von 12 Monaten beträgt.
+3. Die Leistung kann während einer Karenzzeit, die in jedem Falle des Verdienstentgangs auf die ersten sieben Tage festgesetzt ist, unterbleiben, wobei die
+Tage der Arbeitslosigkeit vor und nach einer vorübergehenden Beschäftigung, die
+nicht länger als eine vorgeschriebene Zeit dauert, als Teil desselben Falls des Verdienstentgangs gelten.
 4. Für Saisonarbeiter können Leistungsdauer und Karenzzeit den Beschäftigungsbedingungen angepasst werden.
 
 Teil V
@@ -401,6 +414,13 @@ Art. 26
 2. Das vorgeschriebene Alter darf 65 Jahre nicht übersteigen, jedoch kann von der
 zuständigen Stelle ein höheres Alter unter Berücksichtigung der Arbeitsfähigkeit
 betagter Personen in dem betreffenden Land festgesetzt werden.
+
+8
+
+Mindestnormen der Sozialen Sicherheit
+
+0.831.102
+
 3. Die innerstaatliche Gesetzgebung kann bestimmen, dass die Leistung ruht, falls
 die Person, die Anspruch darauf hätte, eine Erwerbstätigkeit der vorgeschriebenen
 Art ausübt, oder dass die auf Beiträgen beruhende Leistung gekürzt wird, wenn der
@@ -408,12 +428,6 @@ Verdienst des Leistungsempfängers einen vorgeschriebenen Betrag übersteigt, un
 dass die nicht auf Beiträgen beruhende Leistung gekürzt wird, wenn der Verdienst
 des Leistungsempfängers oder seine sonstigen Mittel oder beide zusammen einen
 vorgeschriebenen Betrag übersteigen.
-8
-
-Mindestnormen der Sozialen Sicherheit
-
-0.831.102
-
 Art. 27
 Der Kreis der geschützten Personen hat zu umfassen
 a)
@@ -438,7 +452,8 @@ Gruppen von Arbeitnehmern, die insgesamt mindestens 50 vom Hundert
 aller Arbeitnehmer in gewerblichen Betrieben mit mindestens 20 beschäftigten Personen bilden.
 
 Art. 28
-Die Leistung hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die berechnet wird
+Die Leistung hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die
+berechnet wird
 a)
 
 nach den Bestimmungen des Artikels 65 oder des Artikels 66, wenn Gruppen von Arbeitnehmern oder Gruppen der erwerbstätigen Bevölkerung geschützt sind,
@@ -450,14 +465,20 @@ sind, deren Mittel während der Dauer des Falls vorgeschriebene Grenzen
 nicht übersteigen.
 
 Art. 29
-1. Die in Artikel 28 bezeichnete Leistung ist im gedeckten Fall mindestens zu gewährleisten
+1. Die in Artikel 28 bezeichnete Leistung ist im gedeckten Fall mindestens zu
+gewährleisten
 a)
 
 einer geschützten Person, die vor Eintritt des Falls nach vorgeschriebener
 Regelung eine Wartezeit erfüllt hat, die in einer Beitrags- oder Beschäftigungszeit von 30 Jahren oder einer Wohnsitzzeit von 20 Jahren bestehen
 kann,
 
+9
+
+0.831.102
 b)
+
+Alters- und Hinterlassenenversicherung
 
 wenn grundsätzlich alle erwerbstätigen Personen geschützt sind, einer geschützten Person, die eine vorgeschriebene Beitragszeit zurückgelegt hat und
 für die während ihres Arbeitslebens eine vorgeschriebene jährliche Durchschnittszahl von Beiträgen entrichtet worden ist.
@@ -470,27 +491,28 @@ einer geschützten Person, die vor Eintritt des Falls nach vorgeschriebener
 Regelung eine Wartezeit von 15 Beitrags- oder Beschäftigungsjahren erfüllt
 hat,
 
-9
-
-0.831.102
 b)
-
-Alters- und Hinterlassenenversicherung
 
 wenn grundsätzlich alle erwerbstätigen Personen geschützt sind, einer geschützten Person, die eine vorgeschriebene Beitragszeit zurückgelegt hat und
 für die während ihres Arbeitslebens die Hälfte einer vorgeschriebenen jährlichen Durchschnittszahl von Beiträgen nach den Bestimmungen von Absatz
 1b) dieses Artikels entrichtet worden ist.
 
 3. Die Bedingungen in Absatz 1 dieses Artikels sind als erfüllt anzusehen, wenn
-eine Leistung, die nach den Bestimmungen des Teils XI berechnet ist, jedoch um 10
-Einheiten unter dem in der Tabelle zu Teil XI für den Typus des Leistungsempfängers angegebenen Hundertsatz liegt, mindestens jeder geschützten Person gewährleistet wird, die nach vorgeschriebener Regelung 10 Beitrags- oder Beschäftigungsjahre oder 5 Wohnsitzjahre zurückgelegt hat.
+eine Leistung, die nach den Bestimmungen des Teils XI berechnet ist, jedoch um
+10 Einheiten unter dem in der Tabelle zu Teil XI für den Typus des
+Leistungsempfängers angegebenen Hundertsatz liegt, mindestens jeder geschützten
+Person gewährleistet wird, die nach vorgeschriebener Regelung 10 Beitrags- oder
+Beschäftigungsjahre oder 5 Wohnsitzjahre zurückgelegt hat.
 4. Der in der Tabelle zu Teil XI angegebene Hundertsatz kann im entsprechenden
 Verhältnis gekürzt werden, wenn die Wartezeit für die dem gekürzten Hundertsatz
-entsprechende Leistung 10 Beitrags- oder Beschäftigungsjahre übersteigt, aber geringer als 30 Beitrags- oder Beschäftigungsjahre ist. Übersteigt diese Wartezeit 15
+entsprechende Leistung 10 Beitrags- oder Beschäftigungsjahre übersteigt, aber
+geringer als 30 Beitrags- oder Beschäftigungsjahre ist. Übersteigt diese Wartezeit 15
 Jahre, so ist eine gekürzte Leistung nach Absatz 2 dieses Artikels zu gewähren.
 5. Hängt die in den Absätzen 1, 3 oder 4 dieses Artikels bezeichnete Leistung von
-einer Mindestbeitrags- oder Mindestbeschäftigungszeit ab, so ist eine gekürzte Leistung unter vorgeschriebenen Voraussetzungen auch einer geschützten Person zu
-gewährleisten, die einzig wegen ihres vorgeschrittenen Alters im Zeitpunkt des Inkrafttretens der die Anwendung dieses Teils gestattenden Bestimmungen die nach
+einer Mindestbeitrags- oder Mindestbeschäftigungszeit ab, so ist eine gekürzte
+Leistung unter vorgeschriebenen Voraussetzungen auch einer geschützten Person zu
+gewährleisten, die einzig wegen ihres vorgeschrittenen Alters im Zeitpunkt des
+Inkrafttretens der die Anwendung dieses Teils gestattenden Bestimmungen die nach
 Absatz 2 dieses Artikels vorgeschriebenen Voraussetzungen nicht erfüllt. Dies gilt
 jedoch nicht, wenn eine Leistung nach den Bestimmungen der Absätze 1, 3 oder 4
 dieses Artikels einer solchen Person in einem höheren als dem Normalalter gewährt
@@ -499,20 +521,20 @@ Art. 30
 Die in den Artikeln 28 und 29 bezeichneten Leistungen sind während der ganzen
 Dauer des Falls zu gewähren.
 
-Teil VI
-Leistungen bei Arbeitsunfällen und Berufskrankheiten
-Art. 31
-Jedes Mitglied, für das dieser Teil des Übereinkommens gilt, hat den geschützten
-Personen Leistungen bei Arbeitsunfällen und Berufskrankheiten nach den Bestimmungen der folgenden Artikel dieses Teils zu gewährleisten.
-
 10
 
 Mindestnormen der Sozialen Sicherheit
 
 0.831.102
 
+Teil VI
+Leistungen bei Arbeitsunfällen und Berufskrankheiten
+Art. 31
+Jedes Mitglied, für das dieser Teil des Übereinkommens gilt, hat den geschützten
+Personen Leistungen bei Arbeitsunfällen und Berufskrankheiten nach den Bestimmungen der folgenden Artikel dieses Teils zu gewährleisten.
 Art. 32
-Die gedeckten Fälle haben, wenn sie auf Arbeitsunfällen oder vorgeschriebenen Berufskrankheiten beruhen, folgendes zu umfassen:
+Die gedeckten Fälle haben, wenn sie auf Arbeitsunfällen oder vorgeschriebenen
+Berufskrankheiten beruhen, folgendes zu umfassen:
 a)
 
 Krankheitszustand,
@@ -523,8 +545,8 @@ Arbeitsunfähigkeit, die sich aus einem Krankheitszustand ergibt und Verdiensten
 
 c)
 
-gänzlicher Verlust der Erwerbsfähigkeit oder teilweiser Verlust der Erwerbsfähigkeit über einen vorgeschriebenen Grad hinaus, wenn dieser gänzliche oder teilweise Verlust voraussichtlich dauernd ist, oder entsprechende
-Minderung der körperlichen Leistungsfähigkeit,
+gänzlicher Verlust der Erwerbsfähigkeit oder teilweiser Verlust der Erwerbsfähigkeit über einen vorgeschriebenen Grad hinaus, wenn dieser gänzliche
+oder teilweise Verlust voraussichtlich dauernd ist, oder entsprechende Minderung der körperlichen Leistungsfähigkeit,
 
 d)
 
@@ -550,6 +572,13 @@ aller Arbeitnehmer in gewerblichen Betrieben mit mindestens 20 beschäftigten Pe
 Art. 34
 1. Im Fall eines Krankheitszustandes haben die Leistungen in ärztlicher Betreuung
 nach den Bestimmungen der Absätze 2 und 3 dieses Artikels zu bestehen.
+
+11
+
+0.831.102
+
+Alters- und Hinterlassenenversicherung
+
 2. Die ärztliche Betreuung hat zu umfassen
 a)
 
@@ -567,12 +596,6 @@ in einer anderen Pflegestätte,
 d)
 
 Unterbringung in einem Krankenhaus, einem Erholungsheim, einer Heilanstalt oder einer anderen Pflegestätte,
-
-11
-
-0.831.102
-
-Alters- und Hinterlassenenversicherung
 
 e)
 
@@ -603,7 +626,8 @@ d)
 
 Krankenhauspflege, wenn erforderlich.
 
-4. Die nach den vorstehenden Absätzen gewährte ärztliche Betreuung hat darauf abzuzielen, die Gesundheit der geschützten Person sowie deren Arbeitsfähigkeit und
+4. Die nach den vorstehenden Absätzen gewährte ärztliche Betreuung hat darauf
+abzuzielen, die Gesundheit der geschützten Person sowie deren Arbeitsfähigkeit und
 Fähigkeit zur Besorgung ihrer persönlichen Angelegenheiten zu erhalten, wiederherzustellen oder zu bessern.
 Art. 35
 1. Die Regierungsstellen oder Einrichtungen, welche die ärztliche Betreuung gewähren, haben, wenn dies angezeigt ist, mit den Stellen des allgemeinen Dienstes für
@@ -613,20 +637,18 @@ wieder für eine geeignete Tätigkeit zu befähigen.
 treffen.
 Art. 36
 1. Bei Arbeitsunfähigkeit, gänzlichem und voraussichtlich dauerndem Verlust der
-Erwerbsfähigkeit oder einer entsprechenden Minderung der körperlichen Leistungsfähigkeit oder beim Tode des Unterhaltspflichtigen hat die Leistung in einer
-regelmässig wiederkehrenden Zahlung zu bestehen, die nach den Bestimmungen des
-Artikels 65 oder des Artikels 66 berechnet wird.
-2. Bei teilweisem und voraussichtlich dauerndem Verlust der Erwerbsfähigkeit oder
-einer entsprechenden Minderung der körperlichen Leistungsfähigkeit hat die geschuldete Leistung in einer regelmässig wiederkehrenden Zahlung zu bestehen, die
-in einem angemessenen Verhältnis zu der Leistung steht, die für gänzlichen Verlust
-der Erwerbsfähigkeit oder eine entsprechende Minderung der körperlichen Leistungsfähigkeit vorgesehen ist.
-
-12
+Erwerbsfähigkeit oder einer entsprechenden Minderung der körperlichen Leistungs12
 
 Mindestnormen der Sozialen Sicherheit
 
 0.831.102
 
+fähigkeit oder beim Tode des Unterhaltspflichtigen hat die Leistung in einer regelmässig wiederkehrenden Zahlung zu bestehen, die nach den Bestimmungen des
+Artikels 65 oder des Artikels 66 berechnet wird.
+2. Bei teilweisem und voraussichtlich dauerndem Verlust der Erwerbsfähigkeit oder
+einer entsprechenden Minderung der körperlichen Leistungsfähigkeit hat die geschuldete Leistung in einer regelmässig wiederkehrenden Zahlung zu bestehen, die
+in einem angemessenen Verhältnis zu der Leistung steht, die für gänzlichen Verlust
+der Erwerbsfähigkeit oder eine entsprechende Minderung der körperlichen Leistungsfähigkeit vorgesehen ist.
 3. Die regelmässig wiederkehrenden Zahlungen können in eine einmalige Abfindung umgewandelt werden, wenn
 a)
 
@@ -637,9 +659,12 @@ b)
 die zuständige Stelle die Gewähr hat, dass die einmalige Abfindung in geeigneter Weise verwendet wird.
 
 Art. 37
-Die in den Artikeln 34 und 36 bezeichneten Leistungen sind im gedeckten Fall mindestens den geschützten Personen zu gewährleisten, die im Zeitpunkt des Unfalls
+Die in den Artikeln 34 und 36 bezeichneten Leistungen sind im gedeckten Fall
+mindestens den geschützten Personen zu gewährleisten, die im Zeitpunkt des Unfalls
 oder in dem Zeitpunkt, in dem sie sich die Berufskrankheit zugezogen haben, im
-Gebiet des Mitglieds beschäftigt waren, und bei regelmässig wiederkehrenden Zahlungen infolge des Todes des Unterhaltspflichtigen seiner Witwe und seinen Kindern.
+Gebiet des Mitglieds beschäftigt waren, und bei regelmässig wiederkehrenden
+Zahlungen infolge des Todes des Unterhaltspflichtigen seiner Witwe und seinen
+Kindern.
 Art. 38
 Die in den Artikeln 34 und 36 bezeichneten Leistungen sind während der ganzen
 Dauer des Falls zu gewähren; jedoch kann in jedem Fall eines Verdienstentgangs die
@@ -653,6 +678,13 @@ Personen Familienleistungen nach den Bestimmungen der folgenden Artikel dieses
 Teils zu gewährleisten.
 Art. 40
 Der gedeckte Fall hat in der Pflicht zum Unterhalt von Kindern, wie dies vorgeschrieben ist, zu bestehen.
+
+13
+
+0.831.102
+
+Alters- und Hinterlassenenversicherung
+
 Art. 41
 Der Kreis der geschützten Personen hat zu umfassen
 a)
@@ -670,12 +702,7 @@ c)
 alle Einwohner, deren Mittel während der Dauer des Falls vorgeschriebene
 Grenzen nicht übersteigen, oder,
 
-13
-
-0.831.102
 d)
-
-Alters- und Hinterlassenenversicherung
 
 wenn eine Erklärung nach Artikel 3 abgegeben worden ist, vorgeschriebene
 Gruppen von Arbeitnehmern, die insgesamt mindestens 50 vom Hundert
@@ -703,7 +730,8 @@ zu gewährleisten, die innerhalb einer vorgeschriebenen Zeitspanne eine Wartezei
 erfüllt hat, die entweder in drei Beitrags- oder Beschäftigungsmonaten oder in einem
 Wohnsitzjahr bestehen kann, je nachdem was vorgeschrieben ist.
 Art. 44
-Der Gesamtwert der Leistungen, die nach Artikel 42 den geschützten Personen gewährt werden, hat zu betragen
+Der Gesamtwert der Leistungen, die nach Artikel 42 den geschützten Personen
+gewährt werden, hat zu betragen
 a)
 
 3 vom Hundert des nach den Bestimmungen des Artikels 66 festgesetzten
@@ -732,7 +760,8 @@ Jedes Mitglied, für das dieser Teil des Übereinkommens gilt, hat den geschütz
 Personen Leistungen bei Mutterschaft nach den Bestimmungen der folgenden Artikel dieses Teils zu gewährleisten.
 Art. 47
 Der gedeckte Fall hat die Schwangerschaft und die Niederkunft sowie ihre Folgen
-und den sich daraus ergebenden Verdienstentgang im Sinne der innerstaatlichen Gesetzgebung zu umfassen.
+und den sich daraus ergebenden Verdienstentgang im Sinne der innerstaatlichen
+Gesetzgebung zu umfassen.
 Art. 48
 Der Kreis der geschützten Personen hat zu umfassen
 a)
@@ -757,8 +786,8 @@ vom Hundert aller Arbeitnehmer in gewerblichen Betrieben mit mindestens
 20 beschäftigten Personen bilden, und für ärztliche Leistungen bei Mutterschaft auch die Ehefrauen der Männer dieser Gruppen.
 
 Art. 49
-1. Bei Schwangerschaft, Niederkunft sowie ihren Folgen haben die ärztlichen Leistungen bei Mutterschaft ärztliche Betreuung nach den Bestimmungen der Absätze 2
-und 3 dieses Artikels zu umfassen.
+1. Bei Schwangerschaft, Niederkunft sowie ihren Folgen haben die ärztlichen
+Leistungen bei Mutterschaft ärztliche Betreuung nach den Bestimmungen der Absätze 2 und 3 dieses Artikels zu umfassen.
 2. Die ärztliche Betreuung hat mindestens zu umfassen
 
 7
@@ -782,7 +811,8 @@ Alters- und Hinterlassenenversicherung
 
 3. Die in Absatz 2 dieses Artikels bezeichnete ärztliche Betreuung hat darauf
 abzuzielen, die Gesundheit der geschützten Frau sowie deren Arbeitsfähigkeit und
-Fähigkeit zur Besorgung ihrer persönlichen Angelegenheiten zu erhalten, wiederherzustellen oder zu bessern.
+Fähigkeit zur Besorgung ihrer persönlichen Angelegenheiten zu erhalten,
+wiederherzustellen oder zu bessern.
 4. Die Regierungsstellen oder Einrichtungen, welche die ärztlichen Leistungen bei
 Mutterschaft gewähren, haben die geschützten Frauen mit den als geeignet erscheinenden Mitteln dazu anzuhalten, von den Stellen des allgemeinen Gesundheitsdienstes Gebrauch zu machen, die von den Behörden oder anderen behördlich anerkannten Organen zu ihrer Verfügung gestellt werden.
 Art. 50
@@ -820,7 +850,7 @@ Mindestnormen der Sozialen Sicherheit
 
 Art. 54
 Der gedeckte Fall hat einen vorgeschriebenen Grad der Unfähigkeit zur Ausübung
-einer Erwerbstätigkeit zu umfassen, sofern diese Unfähigkeit voraussichtlich dauernd ist oder nach Wegfall des Krankengeldes weiterbesteht.
+einer Erwerbstätigkeit zu umfassen, sofern diese Unfähigkeit voraussichtlich dauernd ist oder nach Wegfall des Krankengeldes weiter besteht.
 Art. 55
 Der Kreis der geschützten Personen hat zu umfassen
 a)
@@ -845,7 +875,8 @@ Gruppen von Arbeitnehmern, die insgesamt mindestens 50 vom Hundert
 aller Arbeitnehmer in gewerblichen Betrieben mit mindestens 20 beschäftigten Personen bilden.
 
 Art. 56
-Die Leistung hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die berechnet wird
+Die Leistung hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die
+berechnet wird
 a)
 
 nach den Bestimmungen des Artikels 65 oder des Artikels 66, wenn Gruppen von Arbeitnehmern oder Gruppen der erwerbstätigen Bevölkerung geschützt sind,
@@ -857,7 +888,8 @@ sind, deren Mittel während der Dauer des Falls vorgeschriebene Grenzen
 nicht übersteigen.
 
 Art. 57
-1. Die in Artikel 56 bezeichnete Leistung ist im gedeckten Fall mindestens zu gewährleisten
+1. Die in Artikel 56 bezeichnete Leistung ist im gedeckten Fall mindestens zu
+gewährleisten
 a)
 
 einer geschützten Person, die vor Eintritt des Falls nach vorgeschriebener
@@ -892,27 +924,30 @@ dieses Artikels entrichtet worden ist.
 
 3. Die Bedingungen in Absatz 1 dieses Artikels gelten als erfüllt, wenn eine Leistung, die nach den Bestimmungen des Teils XI berechnet ist, jedoch um 10 Einheiten unter dem in der Tabelle zu Teil XI für den Typus des Leistungsempfängers
 angegebenen Hundertsatz liegt, mindestens jeder geschützten Person gewährleistet
-wird, die nach vorgeschriebener Regelung 5 Beitrags- oder Beschäftigungsjahre
-oder 5 Wohnsitzjahre zurückgelegt hat.
+wird, die nach vorgeschriebener Regelung 5 Beitrags- oder Beschäftigungsjahre oder
+5 Wohnsitzjahre zurückgelegt hat.
 4. Der in der Tabelle zu Teil XI angegebene Hundertsatz kann im entsprechenden
 Verhältnis gekürzt werden, wenn die Wartezeit für die dem gekürzten Hundertsatz
-entsprechende Leistung 5 Beitrags- oder Beschäftigungsjahre übersteigt, jedoch geringer als 15 Beitrags- oder Beschäftigungsjahre ist. Eine gekürzte Leistung ist nach
-Absatz 2 dieses Artikels zu gewähren.
+entsprechende Leistung 5 Beitrags- oder Beschäftigungsjahre übersteigt, jedoch
+geringer als 15 Beitrags- oder Beschäftigungsjahre ist. Eine gekürzte Leistung ist
+nach Absatz 2 dieses Artikels zu gewähren.
 Art. 58
 Die in den Artikeln 56 und 57 bezeichneten Leistungen sind während der ganzen
-Dauer des Falls zu gewähren oder so lange, bis sie durch eine Leistung bei Alter ersetzt werden.
+Dauer des Falls zu gewähren oder so lange, bis sie durch eine Leistung bei Alter
+ersetzt werden.
 
 Teil X
 Leistungen an Hinterbliebene
 Art. 59
 Jedes Mitglied, für das dieser Teil des Übereinkommens gilt, hat den geschützten
-Personen Leistungen an Hinterbliebene nach den Bestimmungen der folgenden Artikel dieses Teils zu gewährleisten.
+Personen Leistungen an Hinterbliebene nach den Bestimmungen der folgenden
+Artikel dieses Teils zu gewährleisten.
 Art. 60
 1. Der gedeckte Fall hat den Verlust der Unterhaltsmittel zu umfassen, den die
 Witwe oder die Kinder infolge des Todes des Unterhaltspflichtigen erleiden; für die
 Witwe kann der Leistungsanspruch davon abhängig gemacht werden, dass sie nach
-der innerstaatlichen Gesetzgebung als unfähig gilt, selbst für ihren Unterhalt zu sorgen.
-
+der innerstaatlichen Gesetzgebung als unfähig gilt, selbst für ihren Unterhalt zu
+sorgen.
 18
 
 Mindestnormen der Sozialen Sicherheit
@@ -953,7 +988,8 @@ und Kinder von Unterhaltspflichtigen in vorgeschriebenen Gruppen von Arbeitnehme
 in gewerblichen Betrieben mit mindestens 20 beschäftigten Personen bilden.
 
 Art. 62
-Die Leistung hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die berechnet wird
+Die Leistung hat in einer regelmässig wiederkehrenden Zahlung zu bestehen, die
+berechnet wird
 a)
 
 nach den Bestimmungen des Artikels 65 oder des Artikels 66, wenn Gruppen von Arbeitnehmern oder Gruppen der erwerbstätigen Bevölkerung geschützt sind,
@@ -965,22 +1001,24 @@ sind, deren Mittel während der Dauer des Falls vorgeschriebene Grenzen
 nicht übersteigen.
 
 Art. 63
-1. Die in Artikel 62 bezeichnete Leistung ist im gedeckten Fall mindestens zu gewährleisten
+1. Die in Artikel 62 bezeichnete Leistung ist im gedeckten Fall mindestens zu
+gewährleisten
+
+19
+
+0.831.102
+
+Alters- und Hinterlassenenversicherung
+
 a)
 
 einer geschützten Person, falls der für sie Unterhaltspflichtige nach vorgeschriebener Regelung eine Wartezeit erfüllt hat, die in einer Beitrags- oder
 Beschäftigungszeit von 15 Jahren oder einer Wohnsitzzeit von 10 Jahren bestehen kann,
 
-19
-
-0.831.102
 b)
 
-Alters- und Hinterlassenenversicherung
-
 wenn grundsätzlich die Ehefrauen und Kinder aller erwerbstätigen Personen
-geschützt sind, einer geschützten Person, falls der für sie Unterhaltspflichtige eine Wartezeit von 3 Beitragsjahren erfüllt hat und für ihn während seines Arbeitslebens eine vorgeschriebene jährliche Durchschnittszahl von
-Beiträgen entrichtet worden ist.
+geschützt sind, einer geschützten Person, falls der für sie Unterhaltspflichtige eine Wartezeit von 3 Beitragsjahren erfüllt hat und für ihn während seines Arbeitslebens eine vorgeschriebene jährliche Durchschnittszahl von Beiträgen entrichtet worden ist.
 
 2. Hängt die in Absatz 1 bezeichnete Leistung von einer Mindestbeitrags- oder
 Mindestbeschäftigungszeit ab, so ist eine gekürzte Leistung mindestens zu gewährleisten
@@ -999,8 +1037,9 @@ angegebenen Hundertsatz liegt, mindestens jeder geschützten Person gewährleist
 wird und der für sie Unterhaltspflichtige nach vorgeschriebener Regelung 5 Beitrags- oder Beschäftigungsjahre oder 5 Wohnsitzjahre zurückgelegt hat.
 4. Der in der Tabelle zu Teil XI angegebene Hundertsatz kann im entsprechenden
 Verhältnis gekürzt werden, wenn die Wartezeit für die dem gekürzten Hundertsatz
-entsprechende Leistung 5 Beitrags- oder Beschäftigungsjahre übersteigt, jedoch geringer als 15 Beitrags- oder Beschäftigungsjahre ist. Eine gekürzte Leistung ist nach
-Absatz 2 dieses Artikels zu gewähren.
+entsprechende Leistung 5 Beitrags- oder Beschäftigungsjahre übersteigt, jedoch
+geringer als 15 Beitrags- oder Beschäftigungsjahre ist. Eine gekürzte Leistung ist
+nach Absatz 2 dieses Artikels zu gewähren.
 5. Für den Leistungsanspruch einer kinderlosen Witwe, die als unfähig gilt, selbst
 für ihren Unterhalt zu sorgen, kann eine Mindestdauer der Ehe vorgeschrieben
 werden.
@@ -1024,11 +1063,11 @@ Leistungsempfängers mindestens den in der Tabelle vorgesehenen Hundertsatz der
 Gesamtsumme aus dem früheren Verdienst des Leistungsempfängers oder des für
 ihn Unterhaltspflichtigen und den Betrag der Familienzulagen zu erreichen, die einer
 geschützten Person mit gleichen Familienlasten, wie sie der Typus des Leistungsempfängers hat, zu zahlen sind.
-2. Der frühere Verdienst des Leistungsempfängers oder des für ihn Unterhaltspflichtigen ist nach vorgeschriebener Regelung zu berechnen; sind die geschützten
-Personen oder die für sie Unterhaltspflichtigen in Verdienstklassen eingeteilt, so
-kann der frühere Verdienst nach den Grundverdiensten der Klassen, zu denen sie
-gehörten, berechnet werden.
-3. Für den Leistungsbetrag oder für den bei der Berechnung dieses Betrages zugrundegelegten Verdienst kann eine Höchstgrenze vorgeschrieben werden, vorausgesetzt, dass dabei den Bestimmungen von Absatz 1 dieses Artikels entsprochen
+2. Der frühere Verdienst des Leistungsempfängers oder des für ihn Unterhaltspflichtigen ist nach vorgeschriebener Regelung zu berechnen; sind die geschützten Personen oder die für sie Unterhaltspflichtigen in Verdienstklassen eingeteilt, so kann der
+frühere Verdienst nach den Grundverdiensten der Klassen, zu denen sie gehörten,
+berechnet werden.
+3. Für den Leistungsbetrag oder für den bei der Berechnung dieses Betrages
+zugrunde gelegten Verdienst kann eine Höchstgrenze vorgeschrieben werden, vorausgesetzt, dass dabei den Bestimmungen von Absatz 1 dieses Artikels entsprochen
 wird, wenn der frühere Verdienst des Leistungsempfängers oder des für ihn Unterhaltspflichtigen nicht höher ist als der Lohn eines gelernten männlichen Arbeiters.
 4. Der frühere Verdienst des Leistungsempfängers oder des für ihn Unterhaltspflichtigen, der Lohn des gelernten männlichen Arbeiters, die Leistung und die Familienzulagen sind auf derselben zeitlichen Grundlage zu berechnen.
 5. Für die übrigen Leistungsempfänger hat die Leistung in einem angemessenen
@@ -1045,10 +1084,9 @@ der Typus des gelernten Arbeiters nach den Bestimmungen des nachstehenden Absatz
 
 c)
 
-eine Person, deren Verdienst nicht niedriger ist als der Verdienst von 75
-vom Hundert aller geschützten Personen, wobei dieser Verdienst auf der
-Grundlage jährlicher oder kürzerer Zeitspannen ermittelt wird, je nachdem
-was vorgeschrieben ist, oder
+eine Person, deren Verdienst nicht niedriger ist als der Verdienst von 75 vom
+Hundert aller geschützten Personen, wobei dieser Verdienst auf der Grundlage jährlicher oder kürzerer Zeitspannen ermittelt wird, je nachdem was
+vorgeschrieben ist, oder
 
 d)
 
@@ -1056,14 +1094,15 @@ eine Person, deren Verdienst ebenso hoch ist wie 125 vom Hundert des
 Durchschnittsverdienstes aller geschützten Personen.
 
 7. Als Typus des gelernten Arbeiters im Sinne von b) des vorstehenden Absatzes
-hat eine Person zu gelten, die in der Hauptgruppe mit der grössten Zahl für den betreffenden Fall geschützter erwerbstätiger männlicher Personen oder von Unterhaltspflichtigen der geschützten Personen innerhalb der Abteilung beschäftigt ist,
+hat eine Person zu gelten, die in der Hauptgruppe mit der grössten Zahl für den
+betreffenden Fall geschützter erwerbstätiger männlicher Personen oder von Unterhaltspflichtigen der geschützten Personen innerhalb der Abteilung beschäftigt ist, die
 21
 
 0.831.102
 
 Alters- und Hinterlassenenversicherung
 
-die ihrerseits die grösste Zahl solcher Personen oder Unterhaltspflichtiger umfasst;
+ihrerseits die grösste Zahl solcher Personen oder Unterhaltspflichtiger umfasst;
 hierfür wird die Internationale Systematik der wirtschaftlichen Tätigkeiten zugrunde
 gelegt, die vom Wirtschafts- und Sozialrat der Organisation der Vereinten Nationen
 auf seiner siebenten Tagung am 27. August 1948 angenommen wurde und im Anhang zu diesem Übereinkommen wiedergegeben ist, unter Berücksichtigung aller
@@ -1077,7 +1116,9 @@ Arbeitszeit zu ermitteln unter Einbeziehung etwaiger Teuerungszulagen; haben die
 Lohnsätze eine nach Gebieten unterschiedliche Höhe und findet Absatz 8 dieses
 Artikels keine Anwendung, so ist der mittlere Lohn zugrunde zu legen.
 10. Die Beträge der laufenden regelmässig wiederkehrenden Zahlungen bei Alter,
-bei Arbeitsunfällen und Berufskrankheiten (mit Ausnahme derjenigen bei Arbeitsunfähigkeit), bei Invalidität und bei Tod des Unterhaltspflichtigen sind nach namhaften Änderungen in der allgemeinen Verdiensthöhe, die sich aus namhaften Änderungen in den Lebenshaltungskosten ergeben, zu überprüfen.
+bei Arbeitsunfällen und Berufskrankheiten (mit Ausnahme derjenigen bei Arbeitsunfähigkeit), bei Invalidität und bei Tod des Unterhaltspflichtigen sind nach namhaften
+Änderungen in der allgemeinen Verdiensthöhe, die sich aus namhaften Änderungen
+in den Lebenshaltungskosten ergeben, zu überprüfen.
 Art. 66
 1. Bei einer regelmässig wiederkehrenden Zahlung, auf welche dieser Artikel Anwendung findet, ist der Leistungsbetrag, erhöht um den Betrag der während der
 Dauer des Falls zu zahlenden Familienzulagen, wie folgt zu bemessen. Er hat für
@@ -1105,8 +1146,9 @@ Mindestnormen der Sozialen Sicherheit
 0.831.102
 
 5. Als Typus des ungelernten Arbeiters im Sinne von b) des vorstehenden Absatzes
-hat eine Person zu gelten, die in der Hauptgruppe mit der grössten Zahl für den betreffenden Fall geschützter erwerbstätiger männlicher Personen oder von Unterhaltspflichtigen der geschützten Personen innerhalb der Abteilung beschäftigt ist,
-die ihrerseits die grösste Zahl solcher Personen oder Unterhaltspflichtiger umfasst;
+hat eine Person zu gelten, die in der Hauptgruppe mit der grössten Zahl für den
+betreffenden Fall geschützter erwerbstätiger männlicher Personen oder von Unterhaltspflichtigen der geschützten Personen innerhalb der Abteilung beschäftigt ist, die
+ihrerseits die grösste Zahl solcher Personen oder Unterhaltspflichtiger umfasst;
 hierfür wird die Internationale Systematik der wirtschaftlichen Tätigkeiten zugrunde
 gelegt, die vom Wirtschafts- und Sozialrat der Organisation der Vereinten Nationen
 auf seiner siebenten Tagung am 27. August 1948 angenommen wurde und im Anhang zu diesem Übereinkommen wiedergegeben ist, unter Berücksichtigung aller
@@ -1119,9 +1161,7 @@ auf der Grundlage der Lohnsätze für die durch Gesamtarbeitsverträge oder gege
 findet Absatz 6 dieses Artikels keine Anwendung, so ist der mittlere Lohn zugrunde
 zu legen.
 8. Die Beträge der laufenden regelmässig wiederkehrenden Zahlungen bei Alter, bei
-Arbeitsunfällen und Berufskrankheiten (mit Ausnahme derjenigen bei Arbeitsunfähigkeit), bei Invalidität und bei Tod des Unterhaltspflichtigen sind nach namhaften
-Änderungen in der allgemeinen Verdiensthöhe, die sich aus namhaften Änderungen
-in den Lebenshaltungskosten ergeben, zu überprüfen.
+Arbeitsunfällen und Berufskrankheiten (mit Ausnahme derjenigen bei Arbeitsunfähigkeit), bei Invalidität und bei Tod des Unterhaltspflichtigen sind nach namhaften Änderungen in der allgemeinen Verdiensthöhe, die sich aus namhaften Änderungen in den Lebenshaltungskosten ergeben, zu überprüfen.
 Art. 67
 Bei einer regelmässig wiederkehrenden Zahlung, auf welche dieser Artikel Anwendung findet, gilt folgendes:
 a)
@@ -1156,8 +1196,8 @@ i) Artikel 15 b) für Teil III,
 ii) Artikel 27 b) für Teil V,
 iii) Artikel 55 b) für Teil IX,
 iv) Artikel 61 b) für Teil X.
-
 Tabelle zu Teil XI
+
 Regelmässig wiederkehrende Zahlungen an die Typen der Leistungsempfänger
 Teil
 
@@ -1214,9 +1254,15 @@ Gleichbehandlung von Einwohnern, die nicht die Staatsangehörigkeit
 des Wohnsitzlandes besitzen
 Art. 68
 1. Einwohnern, die nicht die Staatsangehörigkeit des Wohnsitzlandes besitzen, sind
-die gleichen Rechte einzuräumen wie Einwohnern mit der Staatsangehörigkeit dieses Landes. Für Nichtstaatsangehörige oder ausserhalb des Gebietes des Mitglieds
-geborene Staatsangehörige können jedoch Sonderbestimmungen vorgeschrieben
-werden, soweit es sich um ganz oder überwiegend aus öffentlichen Mitteln finanzierte Leistungen oder Leistungsteile sowie um Übergangsregelungen handelt.
+die gleichen Rechte einzuräumen wie Einwohnern mit der Staatsangehörigkeit
+dieses Landes. Für Nichtstaatsangehörige oder ausserhalb des Gebietes des Mitglieds geborene Staatsangehörige können jedoch Sonderbestimmungen vorgeschrieben werden, soweit es sich um ganz oder überwiegend aus öffentlichen Mitteln
+finanzierte Leistungen oder Leistungsteile sowie um Übergangsregelungen handelt.
+2. Bei den auf Beiträgen beruhenden Systemen der Sozialen Sicherheit, deren
+Schutz sich auf die Arbeitnehmer erstreckt, sind den geschützten Personen, die
+Staatsangehörige eines anderen Mitglieds sind, das die Verpflichtungen aus dem
+entsprechenden Teil des Übereinkommens übernommen hat, in Bezug auf diesen
+Teil die gleichen Rechte wie den Staatsangehörigen des betreffenden Mitglieds
+einzuräumen. Die Anwendung dieses Absatzes kann jedoch vom Bestehen eines
 
 24
 
@@ -1224,11 +1270,8 @@ Mindestnormen der Sozialen Sicherheit
 
 0.831.102
 
-2. Bei den auf Beiträgen beruhenden Systemen der Sozialen Sicherheit, deren
-Schutz sich auf die Arbeitnehmer erstreckt, sind den geschützten Personen, die
-Staatsangehörige eines anderen Mitglieds sind, das die Verpflichtungen aus dem
-entsprechenden Teil des Übereinkommens übernommen hat, in bezug auf diesen
-Teil die gleichen Rechte wie den Staatsangehörigen des betreffenden Mitglieds einzuräumen. Die Anwendung dieses Absatzes kann jedoch vom Bestehen eines zweiseitigen oder mehrseitigen Gegenseitigkeitsabkommens abhängig gemacht werden.
+zweiseitigen oder mehrseitigen Gegenseitigkeitsabkommens abhängig gemacht
+werden.
 
 Teil XIII
 Gemeinsame Bestimmungen
@@ -1249,9 +1292,9 @@ der Unterschied den unterhaltsberechtigten Angehörigen des Leistungsempfängers
 
 c)
 
-solange die betreffende Person eine andere Geldleistung der Sozialen Sicherheit mit Ausnahme einer Familienleistung bezieht, ferner, solange sie für
-denselben Fall von dritter Seite entschädigt wird, wobei jedoch der ruhende
-Leistungsteil die andere Leistung oder die von dritter Seite gewährte Entschädigung nicht übersteigen darf,
+solange die betreffende Person eine andere Geldleistung der Sozialen Sicherheit mit Ausnahme einer Familienleistung bezieht, ferner, solange sie
+für denselben Fall von dritter Seite entschädigt wird, wobei jedoch der ruhende Leistungsteil die andere Leistung oder die von dritter Seite gewährte
+Entschädigung nicht übersteigen darf,
 
 d)
 
@@ -1271,20 +1314,13 @@ g)
 
 in entsprechenden Fällen, wenn die betreffende Person es unterlässt, von den
 ihr zur Verfügung gestellten Einrichtungen des ärztlichen Dienstes oder des
-Dienstes für die berufliche Nach- und Umschulung Gebrauch zu machen
-oder die für die Nachprüfung des Bestehens des Falls oder für das Verhalten
+Dienstes für die berufliche Nach- und Umschulung Gebrauch zu machen oder die für die Nachprüfung des Bestehens des Falls oder für das Verhalten
 der Leistungsempfänger vorgeschriebene Regelung nicht befolgt,
 
 h)
 
 bei Leistungen im Fall der Arbeitslosigkeit, wenn die betreffende Person es
 unterlässt, von den ihr zur Verfügung gestellten Einrichtungen der Arbeitsvermittlung Gebrauch zu machen,
-
-25
-
-0.831.102
-
-Alters- und Hinterlassenenversicherung
 
 i)
 
@@ -1294,6 +1330,12 @@ j)
 
 bei Leistungen an Hinterbliebene, solange eine Witwe mit einem Mann in
 eheähnlicher Gemeinschaft lebt.
+
+25
+
+0.831.102
+
+Alters- und Hinterlassenenversicherung
 
 Art. 70
 1. Jedem Antragsteller ist das Recht einzuräumen, ein Rechtsmittel einzulegen, falls
@@ -1308,18 +1350,26 @@ zu unterbreiten.
 vertreten sind, so braucht kein Recht auf Rechtsmittel eingeräumt zu werden.
 Art. 71
 1. Die Aufwendungen für die nach diesem Übereinkommen gewährten Leistungen
-und die Kosten für ihre Verwaltung sind gemeinschaftlich durch Beiträge oder Steuern oder aus beiden Quellen zusammen zu bestreiten, und zwar so, dass Härten für
-Minderbemittelte vermieden werden und der wirtschaftlichen Lage des Mitglieds
+und die Kosten für ihre Verwaltung sind gemeinschaftlich durch Beiträge oder
+Steuern oder aus beiden Quellen zusammen zu bestreiten, und zwar so, dass Härten
+für Minderbemittelte vermieden werden und der wirtschaftlichen Lage des Mitglieds
 und der geschützten Personengruppen Rechnung getragen wird.
 2. Die Gesamtsumme der von den geschützten Arbeitnehmern aufzubringenden
 Beiträge darf 50 vom Hundert der Gesamtsumme der für den Schutz der Arbeitnehmer und ihrer Ehefrauen und Kinder bestimmten Mittel nicht übersteigen. Zur Feststellung, ob diese Bedingung erfüllt ist, können alle von dem Mitglied nach dem
 Übereinkommen gewährten Leistungen mit Ausnahme der Familienleistungen und,
 sofern hierfür ein besonderer Zweig besteht, der Leistungen bei Arbeitsunfällen und
 Berufskrankheiten berücksichtigt werden.
-3. Das Mitglied hat die allgemeine Verantwortung für die Gewährung der nach diesem Übereinkommen vorgesehenen Leistungen zu übernehmen und alle hierfür
+3. Das Mitglied hat die allgemeine Verantwortung für die Gewährung der nach
+diesem Übereinkommen vorgesehenen Leistungen zu übernehmen und alle hierfür
 notwendigen Massnahmen zu treffen; es hat, wenn erforderlich, dafür zu sorgen,
 dass die notwendigen versicherungstechnischen Untersuchungen und Berechnungen
 über das finanzielle Gleichgewicht regelmässig und auf alle Fälle vor jeder Änderung der Leistungen, der Beitragssätze oder der zur Deckung der in Betracht kommenden Fälle in Anspruch genommenen Steuern durchgeführt werden.
+Art. 72
+1. Wird die Verwaltung nicht von einer nach Weisungen der Behörden tätigen
+Einrichtung oder von einer einem Parlament verantwortlichen Regierungsstelle
+wahrgenommen, so sind unter den vorgeschriebenen Voraussetzungen Vertreter der
+geschützten Personen an der Verwaltung zu beteiligen oder ihr in beratender Eigenschaft beizuordnen; die innerstaatliche Gesetzgebung kann auch die Mitwirkung von
+Vertretern der Arbeitgeber und der Behörden vorsehen.
 
 26
 
@@ -1327,9 +1377,6 @@ Mindestnormen der Sozialen Sicherheit
 
 0.831.102
 
-Art. 72
-1. Wird die Verwaltung nicht von einer nach Weisungen der Behörden tätigen Einrichtung oder von einer einem Parlament verantwortlichen Regierungsstelle wahrgenommen, so sind unter den vorgeschriebenen Voraussetzungen Vertreter der geschützten Personen an der Verwaltung zu beteiligen oder ihr in beratender Eigenschaft beizuordnen; die innerstaatliche Gesetzgebung kann auch die Mitwirkung von
-Vertretern der Arbeitgeber und der Behörden vorsehen.
 2. Das Mitglied hat die allgemeine Verantwortung für die einwandfreie Verwaltung
 der Einrichtungen und Dienste zu übernehmen, die bei der Durchführung dieses
 Übereinkommens mitwirken.
@@ -1358,13 +1405,6 @@ Gegenstände bezieht, eine dahingehende Bestimmung, so verlieren die Bestimmunge
 werden, gegenüber jedem Mitglied, welches das neue Übereinkommen ratifiziert
 hat, ihre Wirksamkeit von dem Zeitpunkt an, in dem das neue Übereinkommen für
 das betreffende Mitglied in Kraft tritt.
-
-27
-
-0.831.102
-
-Alters- und Hinterlassenenversicherung
-
 Art. 76
 1. Jedes Mitglied, das dieses Übereinkommen ratifiziert, verpflichtet sich, in dem
 Jahresbericht, den es nach Artikel 22 der Verfassung der Internationalen Arbeitsorganisation über die Anwendung dieses Übereinkommens vorzulegen hat,
@@ -1375,21 +1415,27 @@ vollständige Auskünfte über die Gesetzgebung, durch welche die Bestimmungen d
 b)
 
 Nachweise darüber zu erbringen, dass es die in den folgenden Bestimmungen bezeichneten statistischen Erfordernisse erfüllt hat:
-i) Artikel 9 a), b), c) oder d); 15 a), b) oder d); 21 a) oder c); 27 a), b)
-oder d); 33 a) oder b); 41 a), b) oder (d); 48 a), b) oder c); 55 a), b) oder
-d); 61 a), b) oder d) in bezug auf die Zahl der geschützten Personen,
-ii) Artikel 44, 65, 66 oder 67 in bezug auf die Leistungssätze,
-iii) Artikel 18 Absatz 2 a) in bezug auf die Dauer des Krankengeldes,
-iv) Artikel 24 Absatz 2 in bezug auf die Dauer der Leistungen bei Arbeitslosigkeit,
-v) Artikel 71 Absatz 2 in bezug auf den Anteil der Mittel, die aus Beiträgen der geschützten Arbeitnehmer stammen.
+i) Artikel 9 a), b), c) oder d); 15 a), b) oder d); 21 a) oder c); 27 a), b) oder
+d); 33 a) oder b); 41 a), b) oder (d); 48 a), b) oder c); 55 a), b) oder d);
+61 a), b) oder d) in Bezug auf die Zahl der geschützten Personen,
+ii) Artikel 44, 65, 66 oder 67 in Bezug auf die Leistungssätze,
+27
 
+0.831.102
+
+Alters- und Hinterlassenenversicherung
+
+iii) Artikel 18 Absatz 2 a) in Bezug auf die Dauer des Krankengeldes,
+iv) Artikel 24 Absatz 2 in Bezug auf die Dauer der Leistungen bei Arbeitslosigkeit,
+v) Artikel 71 Absatz 2 in Bezug auf den Anteil der Mittel, die aus Beiträgen der geschützten Arbeitnehmer stammen.
 Diese Nachweise haben in ihrer Darstellung soweit wie möglich den vom Verwaltungsrat des Internationalen Arbeitsamtes zur Erzielung einer grösseren Einheitlichkeit gemachten Vorschlägen zu entsprechen.
 2. Jedes Mitglied, das dieses Übereinkommen ratifiziert, berichtet dem Generaldirektor des Internationalen Arbeitsamtes in angemessenen Zeitabständen entsprechend den Beschlüssen des Verwaltungsrates über den Stand seiner Gesetzgebung
-und Praxis hinsichtlich jedes der Teile II bis X des Übereinkommens, die nicht bereits in seiner Ratifikation oder in einer nach Artikel 4 zu einem späteren Zeitpunkt
-gemachten Mitteilung angegeben worden sind.
+und Praxis hinsichtlich jedes der Teile II bis X des Übereinkommens, die nicht
+bereits in seiner Ratifikation oder in einer nach Artikel 4 zu einem späteren Zeitpunkt gemachten Mitteilung angegeben worden sind.
 Art. 77
 1. Dieses Übereinkommen findet keine Anwendung auf Schiffsleute und Seefischer;
-Bestimmungen über den Schutz der Schiffsleute und der Seefischer sind von der Internationalen Arbeitskonferenz im Übereinkommen über die Soziale Sicherheit der
+Bestimmungen über den Schutz der Schiffsleute und der Seefischer sind von der
+Internationalen Arbeitskonferenz im Übereinkommen über die Soziale Sicherheit der
 Schiffsleute, 1946, und im Übereinkommen über Altersrenten der Schiffsleute,
 1946, getroffen worden.
 2. Bei Berechnung des Hundertsatzes der Arbeitnehmer oder Einwohner, die nach
@@ -1397,26 +1443,29 @@ irgendeinem der von der Ratifikation erfassten Teile II bis X geschützt sind, k
 ein Mitglied die Schiffsleute und die Seefischer von der Zahl der Arbeitnehmer, der
 erwerbstätigen Bevölkerung oder der Einwohner ausnehmen.
 
-28
-
-Mindestnormen der Sozialen Sicherheit
-
-0.831.102
-
 Teil XV
 Schlussbestimmungen
 Art. 78
 Die förmlichen Ratifikationen dieses Übereinkommens sind dem Generaldirektor
 des Internationalen Arbeitsamtes zur Eintragung mitzuteilen.
 Art. 79
-1. Dieses Übereinkommen bindet nur diejenigen Mitglieder der Internationalen Arbeitsorganisation, deren Ratifikation durch den Generaldirektor eingetragen ist.
+1. Dieses Übereinkommen bindet nur diejenigen Mitglieder der Internationalen
+Arbeitsorganisation, deren Ratifikation durch den Generaldirektor eingetragen ist.
 2. Es tritt in Kraft zwölf Monate nachdem die Ratifikationen zweier Mitglieder
 durch den Generaldirektor eingetragen worden sind.
 3. In der Folge tritt dieses Übereinkommen für jedes Mitglied zwölf Monate nach
 der Eintragung seiner Ratifikation in Kraft.
+
+28
+
+Mindestnormen der Sozialen Sicherheit
+
+0.831.102
+
 Art. 80
 1. In den dem Generaldirektor des Internationalen Arbeitsamtes nach Artikel 35
-Absatz 2 der Verfassung der Internationalen Arbeitsorganisation übermittelten Erklärungen hat das beteiligte Mitglied die Gebiete bekanntzugeben,
+Absatz 2 der Verfassung der Internationalen Arbeitsorganisation übermittelten
+Erklärungen hat das beteiligte Mitglied die Gebiete bekanntzugeben,
 a)
 
 für die es die Verpflichtung zur unveränderten Durchführung der Bestimmungen des Übereinkommens oder einzelner Teile des Übereinkommens
@@ -1434,7 +1483,7 @@ in denen das Übereinkommen nicht durchgeführt werden kann, und in diesem Fall 
 d)
 
 für die es sich die Entscheidung bis zu einer weiteren Prüfung der Lage in
-bezug auf die betreffenden Gebiete vorbehält.
+Bezug auf die betreffenden Gebiete vorbehält.
 
 2. Die Verpflichtungen nach Absatz 1a) und b) dieses Artikels gelten als Bestandteil
 der Ratifikation und haben die Wirkung einer solchen.
@@ -1445,13 +1494,6 @@ ganz oder teilweise zurückziehen.
 durch die der Inhalt jeder früheren Erklärung in sonstiger Weise abgeändert und die
 in dem betreffenden Zeitpunkt in bestimmten Gebieten bestehende Lage angegeben
 wird.
-
-29
-
-0.831.102
-
-Alters- und Hinterlassenenversicherung
-
 Art. 81
 1. In den dem Generaldirektor des Internationalen Arbeitsamtes nach Artikel 35
 Absätze 4 und 5 der Verfassung der Internationalen Arbeitsorganisation übermittelten Erklärungen ist anzugeben, ob das Übereinkommen oder die Teile, auf die sich
@@ -1460,17 +1502,25 @@ durchgeführt werden; besagt die Erklärung, dass die Durchführung des Überein
 dieser Abweichungen anzugeben.
 2. Das beteiligte Mitglied, die beteiligten Mitglieder oder die beteiligte internationale Behörde können jederzeit durch eine spätere Erklärung auf das Recht der Inanspruchnahme jeder in einer früheren Erklärung mitgeteilten Abweichung ganz oder
 teilweise verzichten.
-3. Das beteiligte Mitglied, die beteiligten Mitglieder oder die beteiligte internationale Behörde können dem Generaldirektor zu jedem Zeitpunkt, in dem dieses Übereinkommen nach Artikel 82 gekündigt werden kann, eine Erklärung übermitteln,
-durch die der Inhalt jeder früheren Erklärung in sonstiger Weise abgeändert und die
-in dem betreffenden Zeitpunkt bestehende Lage in bezug auf die Durchführung dieses Übereinkommens angegeben wird.
+3. Das beteiligte Mitglied, die beteiligten Mitglieder oder die beteiligte internationale Behörde können dem Generaldirektor zu jedem Zeitpunkt, in dem dieses Übereinkommen nach Artikel 82 gekündigt werden kann, eine Erklärung übermitteln, durch
+die der Inhalt jeder früheren Erklärung in sonstiger Weise abgeändert und die in dem
+betreffenden Zeitpunkt bestehende Lage in Bezug auf die Durchführung dieses
+Übereinkommens angegeben wird.
+29
+
+0.831.102
+
+Alters- und Hinterlassenenversicherung
+
 Art. 82
 1. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat, kann das Übereinkommen oder einen oder mehrere der Teile II bis X nach Ablauf von zehn Jahren,
-gerechnet von dem Tag, an dem es zum erstenmal in Kraft getreten ist, durch Anzeige an den Generaldirektor des Internationalen Arbeitsamtes kündigen. Die Kündigung wird von diesem eingetragen, Ihre Wirkung tritt erst ein Jahr nach der Eintragung ein.
+gerechnet von dem Tag, an dem es zum ersten Mal in Kraft getreten ist, durch Anzeige an den Generaldirektor des Internationalen Arbeitsamtes kündigen. Die Kündigung wird von diesem eingetragen, Ihre Wirkung tritt erst ein Jahr nach der Eintragung ein.
 2. Jedes Mitglied, das dieses Übereinkommen ratifiziert hat und innerhalb eines
 Jahres nach Ablauf des im vorigen Absatz genannten Zeitraumes von zehn Jahren
 von dem in diesem Artikel vorgesehenen Kündigungsrecht keinen Gebrauch macht,
 bleibt für einen weiteren Zeitraum von zehn Jahren gebunden. In der Folge kann es
-dieses Übereinkommen oder einen oder mehrere der Teile II bis X jeweils nach Ablauf eines Zeitraumes von zehn Jahren nach Massgabe dieses Artikels kündigen.
+dieses Übereinkommen oder einen oder mehrere der Teile II bis X jeweils nach
+Ablauf eines Zeitraumes von zehn Jahren nach Massgabe dieses Artikels kündigen.
 Art. 83
 1. Der Generaldirektor des Internationalen Arbeitsamtes gibt allen Mitgliedern der
 Internationalen Arbeitsorganisation Kenntnis von der Eintragung aller Ratifikationen, Erklärungen und Kündigungen, die ihm von den Mitgliedern der Organisation
@@ -1478,25 +1528,27 @@ mitgeteilt werden.
 2. Der Generaldirektor wird die Mitglieder der Organisation, wenn er ihnen von der
 Eintragung der zweiten Ratifikation, die ihm mitgeteilt wird, Kenntnis gibt, auf den
 Zeitpunkt aufmerksam machen, in dem dieses Übereinkommen in Kraft tritt.
+Art. 84
+Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der
+Vereinten Nationen8 vollständige Auskünfte über alle von ihm nach Massgabe der
+vorausgehenden Artikel eingetragenen Ratifikationen, Erklärungen und Kündigungen.
+Art. 85
+Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
+Art. 86
+1. Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende
+Übereinkommen ganz oder teilweise abändert, und sieht das neue Übereinkommen
+nichts anderes vor, so gelten folgende Bestimmungen:
+
+8
 
 30
+
+SR 0.120
 
 Mindestnormen der Sozialen Sicherheit
 
 0.831.102
 
-Art. 84
-Der Generaldirektor des Internationalen Arbeitsamtes übermittelt dem Generalsekretär der Vereinten Nationen zwecks Eintragung nach Artikel 102 der Charta der
-Vereinten Nationen vollständige Auskünfte über alle von ihm nach Massgabe der
-vorausgehenden Artikel eingetragenen Ratifikationen, Erklärungen und Kündigungen.
-Art. 85
-Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtet, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses
-Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder
-teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
-Art. 86
-1. Nimmt die Konferenz ein neues Übereinkommen an, welches das vorliegende
-Übereinkommen ganz oder teilweise abändert, und sieht das neue Übereinkommen
-nichts anderes vor, so gelten folgende Bestimmungen:
 a)
 
 Die Ratifikation des neugefassten Übereinkommens durch ein Mitglied
@@ -1564,8 +1616,7 @@ Holz- und Korkindustrie (mit Ausnahme der Möbelindustrie)
 Möbelindustrie und Schreinerei
 Papierindustrie und Papierwarenindustrie
 Druck- und Verlagsgewerbe und verwandte Gewerbe
-Lederindustrie und Lederwarenindustrie (mit Ausnahme der
-Schuherzeugung)
+Lederindustrie und Lederwarenindustrie (mit Ausnahme der Schuherzeugung)
 Kautschukindustrie
 Chemische Industrie
 Industrie der Erdöl- und Kohlenderivate
@@ -1599,6 +1650,7 @@ Abteilungen 2–3. Verarbeitende Industrien:
 37.
 38.
 39.
+
 32
 
 Mindestnormen der Sozialen Sicherheit
@@ -1616,6 +1668,7 @@ Abteilung 5. Elektrizität, Gas, Wasser und sanitäre Anlagen:
 
 Elektrizität, Gas, Dampf
 Wasserversorgung und sanitäre Anlagen
+Abteilung 6. Handel, Banken, Versicherungen, Immobiliengeschäfte:
 
 61.
 62.
@@ -1626,6 +1679,7 @@ Gross- und Einzelhandel
 Banken und andere Finanzinstitute
 Versicherungen
 Immobiliengeschäfte
+Abteilung 7. Transportwesen, Lagerung und Verkehrswesen:
 
 71.
 72.
@@ -1634,12 +1688,8 @@ Immobiliengeschäfte
 Transportwesen
 Lagerung
 Verkehrswesen
-
-Abteilung 6. Handel, Banken, Versicherungen, Immobiliengeschäfte:
-
-Abteilung 7. Transportwesen, Lagerung und Verkehrswesen:
-
 Abteilung 8. Dienstleistungen:
+
 81.
 82.
 83.
@@ -1661,7 +1711,7 @@ Ungenügend umschriebene Tätigkeiten
 
 Alters- und Hinterlassenenversicherung
 
-Geltungsbereich des Übereinkommens am 21. Januar 2002
+Geltungsbereich am 24. Mai 20069
 Vertragsstaaten
 
 Ratifikation
@@ -1682,7 +1732,6 @@ Island
 Israel
 Italien
 Japan
-Jugoslawien
 Kongo (Kinshasa)
 Kroatien
 Libyen
@@ -1695,10 +1744,12 @@ Niger
 Norwegen
 Österreich
 Peru
+Polen
 Portugal
 Schweden
 Schweiz*
 Senegal
+Serbien
 Slowakei
 Slowenien
 Spanien
@@ -1706,8 +1757,6 @@ Tschechische Republik
 Türkei
 Venezuela
 Vereinigtes Königreich
-Insel Man
-Zypern
 
 11. Juli
 26. November
@@ -1724,7 +1773,6 @@ Zypern
 16. Dezember
 8. Juni
 2. Februar
-20. Dezember
 3. April
 8. Oktober
 19. Juni
@@ -1737,25 +1785,23 @@ Zypern
 30. September
 4. November
 23. August
+3. Dezember
 17. März
 12. August
 18. Oktober
 22. Oktober
+24. November
 1. Januar
-9. Juni
+29. Mai
 29. Juni
 1. Januar
 29. Januar
 5. November
 27. April
-22. September
-3. September
 
-*
+9
 
 34
-
-Vorbehalte und Erklärungen siehe hiernach.
 
 In-Kraft-Treten
 
@@ -1774,7 +1820,6 @@ In-Kraft-Treten
 1955
 1956
 1976
-1954
 1987
 1991 N
 1975
@@ -1787,10 +1832,12 @@ In-Kraft-Treten
 1954
 1969
 1961
+2003
 1994
 1953
 1977
 1962
+2000 N
 1993 N
 1992 N
 1988
@@ -1798,8 +1845,6 @@ In-Kraft-Treten
 1975
 1982
 1954
-1960
-1991
 
 11. Juli
 26. November
@@ -1816,7 +1861,6 @@ In-Kraft-Treten
 16. Dezember
 8. Juni
 2. Februar
-20. Dezember
 3. April
 8. Oktober
 19. Juni
@@ -1829,19 +1873,19 @@ In-Kraft-Treten
 30. September
 4. November
 23. August
+3. Dezember
 17. März
 27. April
 18. Oktober
 22. Oktober
+20. Dezember
 1. Januar
-9. Juni
+29. Mai
 29. Juni
 1. Januar
 29. Januar
 5. November
 27. April
-22. September
-3. September
 
 1973
 1960
@@ -1858,7 +1902,6 @@ In-Kraft-Treten
 1956
 1957
 1977
-1955
 1988
 1991
 1976
@@ -1871,10 +1914,12 @@ In-Kraft-Treten
 1955
 1970
 1962
+2004
 1995
 1955
 1978
 1963
+1955
 1993
 1992
 1989
@@ -1882,12 +1927,39 @@ In-Kraft-Treten
 1976
 1983
 1955
-1960
-1992
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
+0.831.102
 
 Mindestnormen der Sozialen Sicherheit
 
-0.831.102
+Vertragsstaaten
+
+Ratifikation
+Nachfolgeerklärung (N)
+
+Insel Man
+Zypern
+
+22. September
+3. September
+
+*
+
+In-Kraft-Treten
+
+1960
+1991
+
+22. September
+3. September
+
+1960
+1992
+
+Vorbehalte und Erklärungen siehe hiernach.
 
 Vorbehalte und Erklärungen
 Bolivien
