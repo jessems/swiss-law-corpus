@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.100.1"
 title: "Règlement concernant la formation d'auxiliaire en espace de vie enfantine aboutissant à l'obtention d'une attestation cantonale"
 lang: "fr"
-version: "2003-10-22"
-source: "https://www.lexfind.ch/tolv/188496/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/188497/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32617"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Règlement
 concernant la formation d'auxiliaire en espace de vie
 enfantine aboutissant à l'obtention d'une attestation
 cantonale
+
+Etat au
+24 mai 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 23 juin 19811);
@@ -36,8 +39,8 @@ Champ
 d'application
 
 Article premier La formation d'auxiliaire en espace de vie enfantine (ciaprès: auxiliaire en EVE) n'est destinée qu'aux personnes sans formation
-reconnue qui exercent une activité professionnelle au moment de l'entrée
-en vigueur de la loi, soit le 1er janvier 2002, dans une institution de la petite
+reconnue qui exercent une activité professionnelle au moment de l'entrée en
+vigueur de la loi, soit le 1er janvier 2002, dans une institution de la petite
 enfance du canton.
 
 But
@@ -48,17 +51,6 @@ d'auxiliaire en EVE. L'évaluation a pour objectif de vérifier si la personne e
 formation a les capacités et connaissances nécessaires pour exercer son
 activité professionnelle selon les dispositions légales et réglementaires
 neuchâteloises.
-FO 2003 No 82
-1)
-RSN 414.10
-2)
-RSN 400.1
-3)
-RSN 400.10
-
-1
-
-400.100.1
 
 Egalité entre
 hommes et
@@ -73,18 +65,28 @@ Durée de la
 formation
 
 Art. 4 La formation d'auxiliaire en EVE dure 2 ans.
+FO 2003 No 82
+1)
+RSN 414.10
+2)
+RSN 400.1
+3)
+RSN 400.10
 
+1
+
+400.100.1
 Formation par
 modules
 
-Art. 5 L'enseignement de la formation d'auxiliaire en EVE est dispensé sur
-la base d'une structure modulaire.
+Art. 5 L'enseignement de la formation d'auxiliaire en EVE est dispensé sur la
+base d'une structure modulaire.
 
 Stage
 
-Art. 6 En fin de formation, la personne en formation effectue un stage
-d'une semaine dans une structure faisant partie du plan d'équipement
-cantonal des structures d'accueil de la petite enfance.
+Art. 6 En fin de formation, la personne en formation effectue un stage d'une
+semaine dans une structure faisant partie du plan d'équipement cantonal des
+structures d'accueil de la petite enfance.
 
 Principes
 d'évaluation
@@ -95,9 +97,9 @@ performances et ses lacunes ainsi que sur les moyens de combler ces
 dernières. Cette évaluation formative ne fait pas l'objet de ce règlement.
 2
 
-La personne en formation fait également l'objet d'une évaluation
-sommative, laquelle vérifie l'atteinte des objectifs. Les modalités
-d'application en sont précisées dans un document spécifique.
+La personne en formation fait également l'objet d'une évaluation sommative,
+laquelle vérifie l'atteinte des objectifs. Les modalités d'application en sont
+précisées dans un document spécifique.
 Système
 d'évaluation
 
@@ -120,34 +122,32 @@ l'entretien, la direction décide:
 1. soit d'admettre la personne en formation en 2e année pour autant qu'elle:
 a) suive une seconde fois le module dont la matière n'a pas été acquise
 et/ou
-
-2
-
-400.100.1
-
 b) accepte des mesures d'accompagnement et de soutien spécifiques
 durant la 2e année;
-2. soit de constater une situation d'échec avérée et de mettre fin au
-processus de formation.
+2. soit de constater une situation d'échec avérée et de mettre fin au processus
+de formation.
 2
 
-Le service des mineurs et des tutelles ainsi que l'office de la petite enfance
-en sont informés.
+Le service des mineurs et des tutelles ainsi que l'office de la petite enfance en
+sont informés.
 
 TITRE III
 Certification finale
 Conditions de
 réussite
 
-Art. 10 La personne en formation obtient une attestation de formation
-quand elle répond aux conditions cumulatives suivantes:
+Art. 10 La personne en formation obtient une attestation de formation quand
+elle répond aux conditions cumulatives suivantes:
 a) tous les travaux exigés durant la formation ont été présentés et évalués
 positivement;
 b) l'évaluation du rapport de stage doit être positive;
-c) sauf raisons exceptionnelles et avec autorisation de la direction, le
-nombre d'absences durant toute la formation ne dépasse pas 10% du
-nombre d'heures de cours, soit 40 heures.
+c) sauf raisons exceptionnelles et avec autorisation de la direction, le nombre
+d'absences durant toute la formation ne dépasse pas 10% du nombre
+d'heures de cours, soit 40 heures.
 
+2
+
+400.100.1
 Echec
 
 Art. 11 1En cas d'évaluation négative du rapport de stage (non acquis), la
@@ -157,17 +157,14 @@ a) rapport à compléter;
 b) rapport à refaire.
 2
 
-Si après avoir dû compléter ou refaire son rapport, la personne en
-formation n'obtient pas un résultat suffisant, elle est en situation d'échec, ce
-qui signifie l'arrêt de sa formation.
+Si après avoir dû compléter ou refaire son rapport, la personne en formation
+n'obtient pas un résultat suffisant, elle est en situation d'échec, ce qui signifie
+l'arrêt de sa formation.
 Attestation
 
 Art. 12 Les personnes en formation qui ont rempli toutes les conditions de
 réussite reçoivent une attestation cantonale d'auxiliaire en EVE.
 
-3
-
-400.100.1
 TITRE IV
 Dispositions finales
 Recours
@@ -186,12 +183,15 @@ Au surplus, la procédure de recours est régie par la législation cantonale.
 
 Entrée en vigueur
 
-Art. 14 1Le Département de l'instruction publique et des affaires culturelles
-est chargé de l'application du présent règlement qui entre en vigueur avec
-effet immédiat.
+Art. 144) 1Le Département de la santé et des affaires sociales est chargé de
+l'application du présent règlement qui entre en vigueur avec effet immédiat.
 2
 
-Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de
-la législation neuchâteloise.
+Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
+législation neuchâteloise.
 
-4
+4)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+3
