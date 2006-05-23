@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "807.301"
 title: "Règlement concernant la protection des patients hospitalisés en milieu psychiatrique"
 lang: "fr"
-version: "2004-05-01"
-source: "https://www.lexfind.ch/tolv/59850/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/59851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11328"
 format: "pdf"
 ---
@@ -18,28 +18,31 @@ Règlement
 concernant la protection des patients hospitalisés
 en milieu psychiatrique (RPP)
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
-vu le règlement sur l'autorisation et la surveillance des institutions, du 21
-août 20022);
-vu la loi d’application des dispositions du code civil sur la privation de liberté
-à des fins d’assistance, du 4 février 19813);
+vu le règlement sur l'autorisation et la surveillance des institutions, du 21 août
+20022);
+vu la loi d’application des dispositions du code civil sur la privation de liberté à
+des fins d’assistance, du 4 février 19813);
 sur le préavis favorable du Conseil de santé, du 25 septembre 2003;
-sur la proposition de la conseillère d'Etat, cheffe du Département de la
-justice, de la santé et de la sécurité,
+sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
+de la santé et de la sécurité,
 arrête:
 
 CHAPITRE PREMIER
 Dispositions générales
 But
 
-Article premier 1Le présent règlement a pour but la protection des
-patients hospitalisés en milieu psychiatrique, la sauvegarde de leurs
-intérêts, le respect de leur dignité et de leurs droits individuels.
+Article premier 1Le présent règlement a pour but la protection des patients
+hospitalisés en milieu psychiatrique, la sauvegarde de leurs intérêts, le respect
+de leur dignité et de leurs droits individuels.
 2
 
-A cet effet, il définit les conditions d'admissibilité des mesures restreignant
-la liberté personnelle des patients hospitalisés et limite leur usage.
+A cet effet, il définit les conditions d'admissibilité des mesures restreignant la
+liberté personnelle des patients hospitalisés et limite leur usage.
 3
 
 Il institue un contrôle des conditions de séjour en hôpital psychiatrique.
@@ -48,20 +51,8 @@ Champ
 d'application
 
 Art. 2 1Le présent règlement s'applique aux personnes résidant ou de
-passage dans le canton, dont l'état de santé requiert des soins dans un
-hôpital psychiatrique.
-
-FO 2004 No 39
-1)
-RSN 800.1
-2)
-RSN 800.100.01
-3)
-RSN 213.32
-
-1
-
-807.301
+passage dans le canton, dont l'état de santé requiert des soins dans un hôpital
+psychiatrique.
 2
 
 Il s'applique également aux institutions psychiatriques telles que définies à
@@ -80,6 +71,17 @@ La commission est composée de trois membres soit:
 – le médecin cantonal;
 – un magistrat ou un juriste;
 – un représentant des patients.
+FO 2004 No 39
+1)
+RSN 800.1
+2)
+RSN 800.100.01
+3)
+RSN 213.32
+
+1
+
+807.301
 2
 
 Le médecin cantonal ou son suppléant préside la commission.
@@ -102,10 +104,10 @@ sur le droit des patients.
 Elle s'assure en particulier que l'institution satisfait aux exigences posées à
 l'article 23 LS en matière d'information, en tenant compte des spécificités
 propres aux différentes unités de soins. A cet égard, la commission vérifie
-régulièrement, mais aussi chaque fois qu'elle en a l'occasion, que les
-patients ont été bien informés, notamment de leurs droits, des règles en
-vigueur dans l'institution, de l'existence et du rôle de la commission comme
-des visites que celle-ci effectue périodiquement.
+régulièrement, mais aussi chaque fois qu'elle en a l'occasion, que les patients
+ont été bien informés, notamment de leurs droits, des règles en vigueur dans
+l'institution, de l'existence et du rôle de la commission comme des visites que
+celle-ci effectue périodiquement.
 3
 
 Elle émet des directives réglementant l'usage des mesures restreignant la
@@ -113,23 +115,19 @@ liberté personnelle des patients.
 4
 
 Elle contrôle le fonctionnement de l'organe de gestion des plaintes propre à
-l'institution, prévu aux articles 6, alinéa 2, et 13 du règlement sur
-l'autorisation d'exploitation et la surveillance des institutions, du 21 août
-2002 (ci-après: RASI).
+l'institution, prévu aux articles 6, alinéa 2, et 13 du règlement sur l'autorisation
+d'exploitation et la surveillance des institutions, du 21 août 2002 (ci-après:
+RASI).
 5
 
-Quand elle le juge nécessaire, la commission peut faire appel à des
-experts.
+Quand elle le juge nécessaire, la commission peut faire appel à des experts.
+
 6
 
-Lorsqu'elle constate des irrégularités, la commission ordonne à l'institution
-d'y remédier dans les meilleurs délais. En cas de manquements graves ou
-répétés, elle transmet le dossier à l'autorité de surveillance prévue par
-l'article 2 RASI.
-2
-
-807.301
-
+Lorsqu'elle constate des irrégularités, la commission ordonne à l'institution d'y
+remédier dans les meilleurs délais. En cas de manquements graves ou
+répétés, elle transmet le dossier à l'autorité de surveillance prévue par l'article
+2 RASI.
 Obligations des
 institutions
 psychiatriques
@@ -142,14 +140,13 @@ personnelle qui font l'objet d'un protocole écrit.
 2
 
 Les institutions adressent chaque année un rapport à la commission la
-renseignant sur le type de prises en charge offertes et leurs conséquences
-sur les libertés individuelles des patients.
+renseignant sur le type de prises en charge offertes et leurs conséquences sur
+les libertés individuelles des patients.
 3
 
-La commission reçoit deux fois par an un relevé des plaintes étant
-parvenues à l'organe de gestion des plaintes interne à l'institution avec
-mention des suites y relatives. Elle peut en tout temps consulter les
-dossiers de cette instance.
+La commission reçoit deux fois par an un relevé des plaintes étant parvenues
+à l'organe de gestion des plaintes interne à l'institution avec mention des suites
+y relatives. Elle peut en tout temps consulter les dossiers de cette instance.
 Fonctionnement;
 visite trimestrielle
 et inopinée
@@ -165,11 +162,14 @@ cantonal peut consulter le dossier médical.
 
 La commission peut procéder à d'autres visites annoncées ou inopinées.
 
+2
+
+807.301
 Auditions
 
-Art. 8 1Lors des visites, la commission procède aux auditions des patients
-qui le désirent en présence, le cas échéant, d’une tierce personne qu’ils
-auraient spécialement désignée pour les assister à cette occasion.
+Art. 8 1Lors des visites, la commission procède aux auditions des patients qui
+le désirent en présence, le cas échéant, d’une tierce personne qu’ils auraient
+spécialement désignée pour les assister à cette occasion.
 2
 
 En dehors des visites annoncées, le président de la commission peut
@@ -187,12 +187,8 @@ Libertés
 fondamentales et
 droits des patients
 
-Art. 10 Les libertés fondamentales et les droits des patients sont garantis
-aux patients hospitalisés en milieu psychiatrique.
-
-3
-
-807.301
+Art. 10 Les libertés fondamentales et les droits des patients sont garantis aux
+patients hospitalisés en milieu psychiatrique.
 
 Section 2: Mesures restreignant la liberté personnelle
 Principe
@@ -205,19 +201,19 @@ Exceptions
 Art. 12 1A titre exceptionnel, notamment en cas d'urgence, le médecin
 responsable peut imposer au patient, pour une durée limitée, des mesures
 coercitives strictement nécessaires si:
-a) son comportement présente un danger grave pour sa sécurité, sa santé
-ou celles d'autres personnes;
+a) son comportement présente un danger grave pour sa sécurité, sa santé ou
+celles d'autres personnes;
 b) d'autres mesures moins restrictives ont échoué ou n'existent pas;
-c) la mesure est nécessaire à son traitement et non seulement à sa prise
-en charge.
+c) la mesure est nécessaire à son traitement et non seulement à sa prise en
+charge.
 2
 
-La surveillance du patient est renforcée pendant toute la durée de la
-mesure.
+La surveillance du patient est renforcée pendant toute la durée de la mesure.
+
 3
 
-Le patient détermine lui-même le cercle des personnes qui doit être averti
-des mesures prises à son encontre.
+Le patient détermine lui-même le cercle des personnes qui doit être averti des
+mesures prises à son encontre.
 Réévaluations
 
 Art. 13 Le bien-fondé de la mesure doit faire l'objet de réévaluations aussi
@@ -229,25 +225,25 @@ Art. 14 1Les mesures restreignant la liberté personnelle doivent faire l'objet
 d'un protocole écrit, versé au dossier du patient.
 2
 
-Le protocole mentionne, au minimum, le type de restrictions, leurs buts,
-leur durée ainsi que le nom du médecin qui les a ordonnées comme celui
-de la personne qui les a appliquées.
+Le protocole mentionne, au minimum, le type de restrictions, leurs buts, leur
+durée ainsi que le nom du médecin qui les a ordonnées comme celui de la
+personne qui les a appliquées.
 3
 
 Il contient également le résultat des réévaluations.
 
+3
+
+807.301
 Section 3: Procédure spécifique aux mesures restreignant la liberté
 personnelle
 Saisine de la
 commission
 
-4
-
-Art. 15 Le patient, son représentant légal, la personne qu'il a désignée
-pour le représenter ou l’un de ses proches peuvent en tout temps saisir la
+Art. 15 Le patient, son représentant légal, la personne qu'il a désignée pour
+le représenter ou l’un de ses proches peuvent en tout temps saisir la
 commission pour contester une mesure restreignant la liberté personnelle.
 
-807.301
 Procédure
 
 Art. 16 1La commission ou, sur délégation, l'un de ses membres, procède
@@ -258,25 +254,34 @@ Le patient peut être assisté par la personne de son choix.
 
 Décision
 
-Art. 17 1La commission examine la mesure restreignant la liberté
+Art. 174) 1La commission examine la
 personnelle et rend une décision rapide.
+
+mesure
+
+restreignant
+
+la
+
+liberté
+
 2
 
 La décision est notifiée au patient et à l'institution.
 
 3
 
-La décision rendue par la commission peut faire l'objet d'un recours auprès
-du Département de la justice, de la santé et de la sécurité. Le recours est
-ouvert au seul patient, à l'exclusion de l'institution.
+La décision rendue par la commission peut faire l'objet d'un recours auprès du
+Département de la santé et des affaires sociales. Le recours est ouvert au seul
+patient, à l'exclusion de l'institution.
 
 CHAPITRE 4
 Admissions et sorties
 Section 1: Admissions
 Principe
 
-Art. 18 L'admission dans un hôpital psychiatrique au sens de l'article 100
-de la loi de santé peut être demandée:
+Art. 18 L'admission dans un hôpital psychiatrique au sens de l'article 100 de
+la loi de santé peut être demandée:
 a) par le patient lui-même;
 b) par un médecin;
 c) par l'autorité tutélaire;
@@ -298,14 +303,18 @@ médical établi par un médecin qui ne soit ni parent, ni tuteur de la personne
 nécessitant des soins.
 2
 
-Le certificat médical d'admission doit être établi par le médecin au plus tard
-10 jours après l'examen de la personne. Sa validité n'excède pas 10 jours.
+Le certificat médical d'admission doit être établi par le médecin au plus tard 10
+jours après l'examen de la personne. Sa validité n'excède pas 10 jours.
 3
 
-Sauf exception, les médecins de l'établissement d'accueil ne peuvent
-délivrer un certificat médical d'admission.
+Sauf exception, les médecins de l'établissement d'accueil ne peuvent délivrer
+un certificat médical d'admission.
 
-5
+4)
+
+4
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 807.301
 Section 2: Types d'admission
@@ -326,60 +335,61 @@ son état actuel justifie une hospitalisation en milieu psychiatrique.
 Admission non
 volontaire
 
-Art. 23 1L'admission contre le gré du patient ne peut avoir lieu sans
-certificat médical.
+Art. 23 1L'admission contre le gré du patient ne peut avoir lieu sans certificat
+médical.
 2
 
 Le médecin qui établit la demande d'admission doit annoncer le cas à
 l'autorité tutélaire du domicile du patient dans les 48 heures au plus tard.
 3
 
-Le patient doit être informé par l'institution, sans délai et par écrit, de son
-droit d'en appeler à l'autorité tutélaire.
+Le patient doit être informé par l'institution, sans délai et par écrit, de son droit
+d'en appeler à l'autorité tutélaire.
 Autres admissions
 a) privation de
 liberté à des
 fins d'assistance
 
 Art. 24 1Les hospitalisations dans un hôpital psychiatrique ordonnées par
-l'autorité tutélaire en application des articles 397a et suivants CC doivent
-être fondées sur un certificat médical.
+l'autorité tutélaire en application des articles 397a et suivants CC doivent être
+fondées sur un certificat médical.
 2
 
-Le patient hospitalisé doit être informé par l'institution, sans délai et par
-écrit, de son droit d'en appeler à l'autorité tutélaire.
+Le patient hospitalisé doit être informé par l'institution, sans délai et par écrit,
+de son droit d'en appeler à l'autorité tutélaire.
+
 b) internement
-Art. 25 1Les hospitalisations en milieu psychiatrique des délinquants
+Art. 25 1Les hospitalisations en milieu psychiatrique des délinquants internés
 psychiatrique
-internés ou placés selon les articles 43 et 44 CP sont requises par l'autorité
+ou placés selon les articles 43 et 44 CP sont requises par l'autorité d'exécution
 découlant des
-articles 43 et 44 d'exécution des mesures pénales.
+articles 43 et 44 des mesures pénales.
 CP
 2
 
-L'autorisation de la commission de libération ou, selon la nature de la
-mesure, du médecin cantonal est nécessaire pour accorder un congé, une
-libération à l'essai ou une sortie.
+L'autorisation de la commission de libération ou, selon la nature de la mesure,
+du médecin cantonal est nécessaire pour accorder un congé, une libération à
+l'essai ou une sortie.
+
 Principe
 
-Art. 26 1Sous réserve des dispositions particulières prévues par les
-articles 397a et suivants CC et 43 et 44 CP, le séjour cesse le jour même
-sur demande du patient.
+Art. 26 1Sous réserve des dispositions particulières prévues par les articles
+397a et suivants CC et 43 et 44 CP, le séjour cesse le jour même sur
+demande du patient.
 2
 
 Le médecin responsable de l'institution informe le médecin traitant ou celui
 ayant rédigé le certificat médical d'admission de la sortie du patient.
 3
 
-La sortie doit faire l'objet d'une mention écrite au registre de l'hôpital. Celleci doit indiquer au minimum l'état du patient à la sortie, le médecin traitant
-6
-
-807.301
-ou l'institution assurant la suite du traitement lorsque l'indication d'un suivi
+La sortie doit faire l'objet d'une mention écrite au registre de l'hôpital. Celle-ci
+doit indiquer au minimum l'état du patient à la sortie, le médecin traitant ou
+l'institution assurant la suite du traitement lorsque l'indication d'un suivi
 ambulatoire à la sortie a été posée.
 Refus
 
-Art. 27 1Le médecin responsable refuse la sortie lorsqu'il estime que celleci n'est pas indiquée en raison de l'état de santé du patient.
+Art. 27 1Le médecin responsable refuse la sortie lorsqu'il estime que celle-ci
+n'est pas indiquée en raison de l'état de santé du patient.
 2
 
 Ce refus est motivé par écrit et transmis sans délai au patient ainsi qu'à
@@ -388,25 +398,27 @@ Autorité tutélaire
 
 Art. 28 1Le patient peut en tout temps adresser à l'autorité tutélaire une
 demande visant à mettre fin à l'hospitalisation.
+5
+
+807.301
 2
 
-La procédure est fixée par la loi d'application des dispositions du code civil
-sur la privation de liberté à des fins d'assistance, du 4 février 1981.
+La procédure est fixée par la loi d'application des dispositions du code civil sur
+la privation de liberté à des fins d'assistance, du 4 février 1981.
 
 CHAPITRE 5
 Voies de droit
 Procédure
 
-Art. 29 Sous réserve des lois spéciales, la procédure est régie par la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19794).
+Art. 29 Sous réserve des lois spéciales, la procédure est régie par la loi sur la
+procédure et la juridiction administratives (LPJA), du 27 juin 19795).
 
 CHAPITRE 6
 Dispositions finales
 Abrogation
 
-Art. 30 Le règlement d'exécution de la loi sur la protection et la
-surveillance des personnes atteintes d'affections mentales, du 5 janvier
-19375), est abrogé.
+Art. 30 Le règlement d'exécution de la loi sur la protection et la surveillance
+des personnes atteintes d'affections mentales, du 5 janvier 19376), est abrogé.
 
 Entrée en vigueur
 
@@ -421,10 +433,10 @@ Le présent règlement entre en vigueur avec effet au 1er mai 2004.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
 5)
+6)
+
+6
 
 RSN 152.130
 RLN I 663
-
-7
