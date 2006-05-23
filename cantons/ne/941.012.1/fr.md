@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.012.1"
 title: "Arrêté désignant l'autorité compétente en matière de crédit à la consommation"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/56740/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/56742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10748"
 format: "pdf"
 ---
@@ -18,12 +18,15 @@ Arrêté
 désignant l'autorité compétente
 en matière de crédit à la consommation
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le crédit à la consommation (LCC), du 23 mars 20011);
 vu l'ordonnance relative à la loi fédérale sur le crédit à la consommation
 (OLCC), du 6 novembre 20022);
-vu l'article 11 de la loi sur l'organisation du Conseil d'Etat et de
-l'administration cantonale, du 22 mars 19833);
+vu l'article 11 de la loi sur l'organisation du Conseil d'Etat et de l'administration
+cantonale, du 22 mars 19833);
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
 arrête:
@@ -39,13 +42,13 @@ Il est chargé de son application.
 
 Exécution
 
-Art. 2 1Le Département de l'économie publique est chargé de l'exécution
-du présent arrêté.
+Art. 24) Le Département de l'économie est chargé de l'exécution du présent
+arrêté.
 
 Abrogation
 
-Art. 3 Les articles 12 à 12c du règlement d'exécution de la loi sur la police
-du commerce, du 4 novembre 19924), sont abrogés.
+Art. 3 Les articles 12 à 12c du règlement d'exécution de la loi sur la police du
+commerce, du 4 novembre 19925), sont abrogés.
 
 Entrée en vigueur
 et publication
@@ -69,6 +72,8 @@ RS 221.214.11
 3)
 RSN 152.100
 4)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+5)
 RSN 941.010
 
 1
