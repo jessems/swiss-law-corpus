@@ -4,14 +4,15 @@ sr: "0.831.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626"
 title: "Convenzione n. 102 del 28 giugno 1952 concernente le norme minime della sicurezza sociale (con All.)"
 lang: "it"
-version: "2002-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20020121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20020121-it-pdf-a.pdf"
+version: "2006-05-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1626_1626_1626/20060524/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1626_1626_1626-20060524-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
 0.831.102
+
 Convenzione n. 102
 concernente le norme minime della sicurezza sociale
 Conchiusa a Ginevra il 28 giugno 1952
@@ -19,12 +20,14 @@ Approvata dall’Assemblea federale il 23 giugno 19772
 Ratificata dalla Svizzera con strumento depositato il 18 ottobre 1977
 Entrata in vigore per la Svizzera il 18 ottobre 1978
 
-(Stato 20 agosto 2002)
+(Stato 25 luglio 2006)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 Convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale
 del Lavoro e ivi adunatasi il 4 giugno 1952, nella sua trentacinquesima sessione,
-Dopo aver deciso di adottare diverse proposte inerenti alle norme minime della sicurezza sociale, oggetto compreso nel quinto punto dell’ordine del giorno della sessione,
+Dopo aver deciso di adottare diverse proposte inerenti alle norme minime della
+sicurezza sociale, oggetto compreso nel quinto punto dell’ordine del giorno della
+sessione,
 Dopo aver deciso che dette proposte dovranno assumere la forma di una convenzione internazionale,
 adotta, questo ventottesimo giorno di giugno millenovecentocinquantadue la convenzione seguente, denominata convenzione concernente la sicurezza sociale (norme
 minime), 1952:
@@ -49,17 +52,13 @@ il termine «moglie» designa una moglie a carico del marito;
 
 d)
 
-il termine «vedova» designa una donna che era a carico del coniuge al momento della morte di costui;
-
-e)
-
-il termine «figlio» designa un fanciullo al di sotto dell’età in cui è prosciolto
-dall’obbligo scolastico oppure un fanciullo d’età inferiore ai quindici anni,
-secondo quanto è prescritto;
+il termine «vedova» designa una donna che era a carico del coniuge al
+momento della morte di costui;
 
 RU 1978 1626; FF 1976 III 1313
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 Art. 1 cpv. 2 del DF del 23 giugno 1977 (RU 1978 1491).
 
@@ -67,9 +66,15 @@ Art. 1 cpv. 2 del DF del 23 giugno 1977 (RU 1978 1491).
 
 0.831.102
 
-f)
-
 Assicurazione per la vecchiaia e i superstiti
+
+e)
+
+il termine «figlio» designa un fanciullo al di sotto dell’età in cui è prosciolto
+dall’obbligo scolastico oppure un fanciullo d’età inferiore ai quindici anni,
+secondo quanto è prescritto;
+
+f)
 
 il termine «stage» designa sia un periodo di contribuzione, sia un periodo di
 impiego, sia un periodo di residenza, sia una combinazione qualsiasi di questi periodi, secondo quanto è prescritto.
@@ -95,13 +100,18 @@ quali accetta gli obblighi procedenti dalla convenzione.
 
 Art. 3
 1. Un Membro, la cui evoluzione nel settore economico e medicale non è ancora
-sufficiente, può, se l’autorità competente lo desidera e fintanto che lo reputa necessario, riservarsi il diritto, mediante una dichiarazione allegata alla sua ratificazione,
-di procedere alle deroghe temporanee di cui ai seguenti articoli: 9 d); 12 (2); 15 d);
-18 (2); 21 e); 27 d); 33 b); 34 (3); 41 d); 48 c); 55 d) e 61 d).
+sufficiente, può, se l’autorità competente lo desidera e fintanto che lo reputa necessario, riservarsi il diritto, mediante una dichiarazione allegata alla sua ratificazione, di
+procedere alle deroghe temporanee di cui ai seguenti articoli: 9 d); 12 (2); 15 d); 18
+(2); 21 e); 27 d); 33 b); 34 (3); 41 d); 48 c); 55 d) e 61 d).
 2. Qualsiasi Membro che ha espresso una dichiarazione conformemente al paragrafo
 1 del presente articolo indica, nel rapporto annuo sull’applicazione della presente
 convenzione, da presentare giusta l’articolo 22 della Costituzione3 dell’Organizzazione internazionale del Lavoro, riguardo a ciascuna deroga di cui si è riservato il
 diritto:
+
+3
+
+2
+
 a)
 
 sia che i motivi giustificanti la deroga continuano a sussistere;
@@ -109,6 +119,12 @@ sia che i motivi giustificanti la deroga continuano a sussistere;
 b)
 
 sia che rinuncia ad avvalersi della deroga a contare da una data determinata.
+
+RS 0.820.1
+
+Norme minime della sicurezza sociale - Convenzione
+
+0.831.102
 
 Art. 4
 1. Qualsiasi Membro che ha ratificato la presente convenzione può successivamente
@@ -118,20 +134,11 @@ specificata nella ratificazione, oppure parecchie di esse.
 2. Gli obblighi previsti nel paragrafo 1 del presente articolo sono considerati parte
 integrante della ratificazione di cui esplicheranno effetti identici a contare dalla data
 della loro notificazione.
-3
-
-2
-
-RS 0.820.1
-
-Norme minime della sicurezza sociale - Convenzione
-
-0.831.102
-
 Art. 5
 Un Membro, qualora, per l’applicazione di una delle parti da II a X incluse nella
-ratificazione, sia tenuto a proteggere categorie prescritte di persone costituenti complessivamente almeno un’aliquota determinata di salariati o residenti, si assicura,
-prima di obbligarsi ad applicare la detta Parte, che l’aliquota corrispondente sia raggiunta.
+ratificazione, sia tenuto a proteggere categorie prescritte di persone costituenti
+complessivamente almeno un’aliquota determinata di salariati o residenti, si assicura, prima di obbligarsi ad applicare la detta Parte, che l’aliquota corrispondente sia
+raggiunta.
 Art. 6
 Per l’applicazione delle parti II, III, IV, V, VIII (per quanto concerne le cure mediche), IX e X della presente convenzione, un Membro può tener conto della protezione risultante da assicurazioni che, in virtù della legislazione nazionale, non sono
 obbligatorie per le persone protette, se tali assicurazioni:
@@ -155,21 +162,9 @@ Art. 7
 Qualsiasi Membro, per il quale è in vigore la presente parte della convenzione, deve
 garantire prestazioni alle persone protette, se il loro stato esige cure mediche profilattiche o curative, conformemente agli articoli seguenti di detta parte.
 Art. 8
-L’evento coperto comprende qualsiasi stato morboso, indipendentemente dalla causa, la gravidanza, il parto e le loro conseguenze.
-Art. 9
-La cerchia delle persone protette comprende:
-
+L’evento coperto comprende qualsiasi stato morboso, indipendentemente dalla
+causa, la gravidanza, il parto e le loro conseguenze.
 4
-
-a)
-
-sia categorie prescritte di salariati, costituenti complessivamente almeno il
-50 per cento dell’insieme dei salariati, come anche le mogli e i figli dei lavoratori di queste categorie;
-
-b)
-
-sia categorie prescritte della popolazione attiva, costituenti complessivamente almeno il 20 per cento dell’insieme dei residenti, come anche le mogli
-e i figli dei membri di queste categorie;
 
 Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1 cpv. 2).
 
@@ -179,6 +174,18 @@ Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1 cpv. 2).
 
 Assicurazione per la vecchiaia e i superstiti
 
+Art. 9
+La cerchia delle persone protette comprende:
+a)
+
+sia categorie prescritte di salariati, costituenti complessivamente almeno il
+50 per cento dell’insieme dei salariati, come anche le mogli e i figli dei lavoratori di queste categorie;
+
+b)
+
+sia categorie prescritte della popolazione attiva, costituenti complessivamente almeno il 20 per cento dell’insieme dei residenti, come anche le mogli e i
+figli dei membri di queste categorie;
+
 c)
 
 sia categorie prescritte di residenti, costituenti complessivamente almeno il
@@ -186,9 +193,8 @@ sia categorie prescritte di residenti, costituenti complessivamente almeno il
 
 d)
 
-sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
-cento dell’insieme dei salariati operanti nelle aziende industriali che occupano almeno 20 persone, come anche le mogli e i figli dei salariati di queste
-categorie.
+sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per cento dell’insieme dei salariati operanti nelle aziende industriali che occupano
+almeno 20 persone, come anche le mogli e i figli dei salariati di queste categorie.
 
 Art. 10
 1. Le prestazioni comprendono almeno:
@@ -198,7 +204,8 @@ in caso di stato morboso:
 i) le cure generiche di medicina generale, comprese le visite a domicilio;
 ii) le cure di specialisti fornite in ospedali a persone ivi ricoverate o no, e
 le cure di specialisti che possono essere fornite fuori degli ospedali;
-iii) la fornitura di prodotti farmaceutici essenziali su prescrizione di un medico o di altro generico qualificato;
+iii) la fornitura di prodotti farmaceutici essenziali su prescrizione di un
+medico o di altro generico qualificato;
 iv) e il ricovero quando è necessario; e
 
 b)
@@ -217,6 +224,13 @@ idoneità a lavorare e a far fronte ai bisogni personali.
 incoraggiare le persone protette, con ogni mezzo considerato opportuno, a ricorrere
 ai servizi sanitari generali messi a loro disposizione dalle autorità pubbliche o da
 altri enti riconosciuti dalle autorità pubbliche.
+
+4
+
+Norme minime della sicurezza sociale - Convenzione
+
+0.831.102
+
 Art. 11
 Le prestazioni di cui all’articolo 10 devono, per l’evento coperto, essere garantite
 almeno alle persone protette, se quest’ultime o il loro sostegno di famiglia hanno
@@ -226,12 +240,6 @@ Art. 12
 dell’evento coperto, tenuto però conto che in caso di stato morboso la durata delle
 prestazioni può essere limitata a 26 settimane per caso; nondimeno le prestazioni
 mediche non possono essere sospese fintanto che è pagata un’indennità di malattia e
-4
-
-Norme minime della sicurezza sociale - Convenzione
-
-0.831.102
-
 devono essere prese disposizioni per prolungare il limite suddetto, qualora trattisi di
 malattie previste nella legislazione nazionale, per le quali sia riconosciuta la necessità di cure prolungate.
 2. Se è stata fatta una dichiarazione in applicazione dell’articolo 3, la durata delle
@@ -248,6 +256,9 @@ L’evento coperto comprende l’incapacità al lavoro risultante da uno stato m
 cagionante la sospensione del guadagno, secondo la legislazione nazionale.
 Art. 15
 La cerchia delle persone protette comprende:
+
+5
+
 a)
 
 sia categorie prescritte di salariati, costituenti complessivamente almeno il
@@ -261,10 +272,16 @@ c)
 
 sia tutti i residenti le cui risorse, durante l’evento, non eccedono i limiti prescritti conformemente alle disposizioni dell’articolo 67;
 
+Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1o cpv. 2).
+
+5
+
+0.831.102
 d)
 
-sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
-cento dell’insieme dei salariati operanti in aziende industriali che occupano
+Assicurazione per la vecchiaia e i superstiti
+
+sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per cento dell’insieme dei salariati operanti in aziende industriali che occupano
 almeno 20 persone.
 
 Art. 16
@@ -272,19 +289,9 @@ Art. 16
 la prestazione è pari al pagamento periodico, calcolato conformemente alle disposizioni dell’articolo 65 o dell’articolo 66.
 2. Se sono protetti tutti i residenti, le cui risorse durante l’evento non eccedono i
 limiti prescritti, la prestazione è pari ad un pagamento periodico, calcolato conformemente alle disposizioni dell’articolo 67.
-
-5
-
-Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1o cpv. 2).
-
-5
-
-0.831.102
-
-Assicurazione per la vecchiaia e i superstiti
-
 Art. 17
-La prestazione di cui all’articolo 16 deve, per l’evento coperto, essere garantita almeno alle persone protette che hanno compiuto uno «stage» considerato necessario
+La prestazione di cui all’articolo 16 deve, per l’evento coperto, essere garantita
+almeno alle persone protette che hanno compiuto uno «stage» considerato necessario
 per evitare gli abusi.
 Art. 18
 1. La prestazione di cui all’articolo 16 è accordata per tutta la durata dell’evento,
@@ -295,8 +302,8 @@ giorni di sospensione del guadagno.
 prestazione può essere limitata:
 a)
 
-sia a un periodo tale che il numero complessivo di giorni, per i quali è accordata l’indennità di malattia nel corso di un anno, non sia inferiore a 10
-volte il numero medio delle persone protette durante lo stesso anno;
+sia a un periodo tale che il numero complessivo di giorni, per i quali è accordata l’indennità di malattia nel corso di un anno, non sia inferiore a 10 volte
+il numero medio delle persone protette durante lo stesso anno;
 
 b)
 
@@ -306,18 +313,25 @@ Parte IV
 Prestazioni di disoccupazione6
 Art. 19
 Qualsiasi Membro, per il quale è vigente la presente parte della convenzione, deve
-garantire alle persone protette la concessione di prestazioni di disoccupazione, conformemente agli articoli seguenti di detta parte.
+garantire alle persone protette la concessione di prestazioni di disoccupazione,
+conformemente agli articoli seguenti di detta parte.
+
+6
+
+6
+
+Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1o cpv. 2).
+
+Norme minime della sicurezza sociale - Convenzione
+
+0.831.102
+
 Art. 20
 L’evento coperto comprende la sospensione del guadagno, secondo la legislazione
 nazionale, dovuta all’impossibilità di ottenere un impiego adeguato nel caso di una
 persona protetta capace di lavorare e disponibile al lavoro.
 Art. 21
 La cerchia delle persone protette comprende:
-
-6
-
-6
-
 a)
 
 sia categorie prescritte di salariati, costituenti complessivamente almeno il
@@ -327,13 +341,7 @@ b)
 
 sia tutti i residenti, le cui risorse, durante l’evento, non eccedono i limiti prescritti, conformemente alle disposizioni dell’articolo 67;
 
-Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1o cpv. 2).
-
-Norme minime della sicurezza sociale - Convenzione
-
 c)
-
-0.831.102
 
 sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
 cento dell’insieme dei salariati operanti in aziende industriali che occupano
@@ -358,23 +366,24 @@ un periodo di 12 mesi;
 b)
 
 qualora siano protetti tutti i residenti, le cui risorse, durante l’evento, non
-eccedono i limiti prescritti, a 26 settimane nel corso di un periodo di 12
-mesi.
+eccedono i limiti prescritti, a 26 settimane nel corso di un periodo di
+12 mesi.
 
-2. Nel caso in cui la durata della prestazione fosse graduata, in virtù della legislazione nazionale, secondo la durata della contribuzione o secondo le prestazioni anteriormente conseguite nel corso di un perido prescritto, le disposizioni dell’alinea a)
-del paragrafo 1 sono considerate soddisfatte, se la durata media della prestazione
+2. Nel caso in cui la durata della prestazione fosse graduata, in virtù della legislazione nazionale, secondo la durata della contribuzione o secondo le prestazioni
+anteriormente conseguite nel corso di un perido prescritto, le disposizioni dell’alinea
+a) del paragrafo 1 sono considerate soddisfatte, se la durata media della prestazione
 comprende almeno 13 settimane nel corso di un periodo di 12 mesi.
-3. La prestazione può essere omessa durante un periodo di attesa stabilito ai 7 primi
-giorni, in ogni caso di sospensione del guadagno, contando i giorni di disoccupazione prima e dopo un impiego temporaneo non eccedente una durata prescritta,
-come facenti parte del medesimo caso di sospensione del guadagno.
-4. Ove trattisi di stagionali, la durata della prestazione e il periodo di attesa possono
-essere adeguati alle condizioni di impiego.
-
 7
 
 0.831.102
 
 Assicurazione per la vecchiaia e i superstiti
+
+3. La prestazione può essere omessa durante un periodo di attesa stabilito ai 7 primi
+giorni, in ogni caso di sospensione del guadagno, contando i giorni di disoccupazione prima e dopo un impiego temporaneo non eccedente una durata prescritta,
+come facenti parte del medesimo caso di sospensione del guadagno.
+4. Ove trattisi di stagionali, la durata della prestazione e il periodo di attesa possono
+essere adeguati alle condizioni di impiego.
 
 Parte V
 Prestazioni di vecchiaia
@@ -383,13 +392,17 @@ Qualsiasi Membro, per il quale è vigente la presente parte della convenzione de
 garantire alle persone protette la concessione di prestazioni di vecchiaia, conformemente agli articoli seguenti di detta parte.
 Art. 26
 1. L’evento coperto è costituito dalla sopravvivenza oltre un’età prescritta.
-2. L’età prescritta non deve superare 65 anni. Nondimeno, un’età superiore può essere stabilita dalle autorità competenti, tenuto conto della capacità al lavoro delle
+2. L’età prescritta non deve superare 65 anni. Nondimeno, un’età superiore può
+essere stabilita dalle autorità competenti, tenuto conto della capacità al lavoro delle
 persone anziane nel Paese di cui si tratta.
 3. La legislazione nazionale può sospendere le prestazioni, se la persona che ne
 avrebbe avuto diritto esercita determinate attività rimunerate prescritte, o può ridurre
 le prestazioni contributive, qualora il guadagno del beneficiario ecceda un ammontare prescritto, e le prestazioni non contributive, qualora il guadagno del beneficiario, ovvero le sue altre risorse, o ambedue, eccedano un ammontare prescritto.
 Art. 27
 La cerchia delle persone protette comprende:
+
+8
+
 a)
 
 sia categorie prescritte di salariati, costituenti complessivamente almeno il
@@ -405,15 +418,15 @@ sia tutti i residenti le cui risorse, durante l’evento, non eccedono i limiti 
 
 d)
 
-sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
-cento dell’insieme dei salariati, operanti in aziende industriali che occupano
+sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per cento dell’insieme dei salariati, operanti in aziende industriali che occupano
 almeno 20 persone.
+
+Norme minime della sicurezza sociale - Convenzione
+
+0.831.102
 
 Art. 28
 La prestazione è pari a un pagamento periodico calcolato come segue:
-
-8
-
 a)
 
 conformemente alle disposizioni dell’articolo 65 o dell’articolo 66, se sono
@@ -422,10 +435,6 @@ protette categorie di salariati o categorie della popolazione attiva;
 b)
 
 conformemente alle disposizioni dell’articolo 67, se sono protetti tutti i residenti, le cui risorse, durante l’evento, non eccedono i limiti prescritti.
-
-Norme minime della sicurezza sociale - Convenzione
-
-0.831.102
 
 Art. 29
 1. La prestazione di cui all’articolo 28 deve, per l’evento coperto, essere garantita
@@ -437,9 +446,8 @@ norme prescritte, uno «stage» che può consistere sia in trenta anni di contri
 
 b)
 
-quando, di norma, siano protette tutte le persone attive, a una persona protetta che abbia compiuto uno «stage» prescritto di contribuzione e a nome
-della quale sono stati versati, nel corso del periodo attivo della sua vita, dei
-contributi il cui numero annuo medio raggiunge una cifra prescritta.
+quando, di norma, siano protette tutte le persone attive, a una persona protetta che abbia compiuto uno «stage» prescritto di contribuzione e a nome della
+quale sono stati versati, nel corso del periodo attivo della sua vita, dei contributi il cui numero annuo medio raggiunge una cifra prescritta.
 
 2. Se la concessione della prestazione di cui al paragrafo 1 è subordinata al compimento di un periodo minimo di contribuzione o di impiego, una prestazione ridotta è
 garantita almeno:
@@ -459,27 +467,26 @@ medio annuo di contributi prescritti, cui si riferisce l’alinea b) del paragra
 3. Le disposizioni del paragrafo 1 del presente articolo sono considerate soddisfatte
 qualora una prestazione, calcolata conformemente alla parte XI, ma secondo
 un’aliquota inferiore di 10 unità a quella indicata nella tavola allegata a detta parte
-per il beneficiario-tipo, sia garantita almeno a ogni persona protetta che abbia compiuto, secondo le norme prescritte, sia 10 anni di contribuzione o di impiego, sia 5
-anni di residenza.
+per il beneficiario-tipo, sia garantita almeno a ogni persona protetta che abbia compiuto, secondo le norme prescritte, sia 10 anni di contribuzione o di impiego, sia
+5 anni di residenza.
 4. Una riduzione proporzionale dell’aliquota indicata nella tavola allegata alla parte
-XI può essere eseguita qualora lo «stage» per la prestazione corrispondente all’aliquota ridotta sia superiore a 10 anni di contribuzione o di impiego, ma inferiore a 30
-anni di contribuzione o di impiego. Se il suddetto «stage» è superiore a 15 anni, è
+XI può essere eseguita qualora lo «stage» per la prestazione corrispondente all’aliquota ridotta sia superiore a 10 anni di contribuzione o di impiego, ma inferiore a
+30 anni di contribuzione o di impiego. Se il suddetto «stage» è superiore a 15 anni, è
 concessa una prestazione ridotta conformemente al paragrafo 2 del presente articolo.
 5. Se la concessione della prestazione indicata nei paragrafi 1, 3 o 4 del presente
 articolo è subordinata al compimento di un periodo minimo di contribuzione o di
 impiego, una prestazione ridotta deve essere garantita, alle condizioni prescritte, a
 una persona protetta, la quale, meramente per l’età avanzata, raggiunta nel momento
-in cui le disposizioni che permettono l’applicazione della presente parte della convenzione sono entrate in vigore, non ha potuto soddisfare le condizioni prescritte
-conformemente al paragrafo 2 del presente articolo, a meno che una prestazione
-conforme alle disposizioni dei paragrafi 1, 3 o 4 del presente articolo sia concessa a
-tale persona a un’età maggiore di quella normale.
-
 9
 
 0.831.102
 
 Assicurazione per la vecchiaia e i superstiti
 
+in cui le disposizioni che permettono l’applicazione della presente parte della convenzione sono entrate in vigore, non ha potuto soddisfare le condizioni prescritte
+conformemente al paragrafo 2 del presente articolo, a meno che una prestazione
+conforme alle disposizioni dei paragrafi 1, 3 o 4 del presente articolo sia concessa a
+tale persona a un’età maggiore di quella normale.
 Art. 30
 Le prestazioni indicate negli articoli 28 e 29 sono concesse per tutta la durata
 dell’evento.
@@ -514,28 +521,28 @@ legislazione nazionale, che essa sia incapace di provvedere ai propri bisogni.
 
 Art. 33
 La cerchia delle persone protette comprende:
+a)
 
 10
-
-a)
 
 sia categorie prescritte di salariati, costituenti complessivamente almeno il
 50 per cento dell’insieme dei salariati e, per le prestazioni concesse nel caso
 di morte del sostegno di famiglia, parimente le mogli e i figli dei salariati di
 queste categorie;
 
+Norme minime della sicurezza sociale - Convenzione
+
 b)
+
+0.831.102
 
 sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
 cento dell’insieme dei salariati operanti nelle aziende industriali che occupano almeno 20 persone e, per le prestazioni concesse nel caso di morte del
 sostegno di famiglia, parimente le mogli e i figli dei salariati di queste categorie.
 
-Norme minime della sicurezza sociale - Convenzione
-
-0.831.102
-
 Art. 34
-1. Per quanto concerne uno stato morboso, le prestazioni comprendono le cure mediche indicate nei paragrafi 2 e 3 del presente articolo.
+1. Per quanto concerne uno stato morboso, le prestazioni comprendono le cure
+mediche indicate nei paragrafi 2 e 3 del presente articolo.
 2. Le cure mediche comprendono:
 a)
 
@@ -572,7 +579,8 @@ le cure generiche di medicina generale, comprese le visite a domicilio:
 
 b)
 
-le cure di specialisti fornite negli ospedali, a persone ricoverate o no e le cure di specialisti che possono essere fornite fuori degli ospedali;
+le cure di specialisti fornite negli ospedali, a persone ricoverate o no e le cure
+di specialisti che possono essere fornite fuori degli ospedali;
 
 c)
 
@@ -583,23 +591,25 @@ d)
 
 il ricovero quando è necessario.
 
-4. Le cure mediche fornite conformemente ai paragrafi precedenti sono intese a preservare, a ristabilire o a migliorare la salute della persona protetta, come anche la sua
-idoneità a lavorare e a far fronte ai bisogni personali.
+4. Le cure mediche fornite conformemente ai paragrafi precedenti sono intese a
+preservare, a ristabilire o a migliorare la salute della persona protetta, come anche la
+sua idoneità a lavorare e a far fronte ai bisogni personali.
 Art. 35
 1. I dipartimenti governativi o le istituzioni incaricati dell’amministrazione di cure
 mediche cooperano, ove occorra, con i servizi generali di rieducazione professionale, allo scopo di riciclare le persone di ridotta capacità lavorativa.
-2. La legislazione nazionale può autorizzare detti dipartimenti o dette istituzioni ad
-adottare provvedimenti intesi alla riqualificazione professionale delle persone di
-ridotte capacità lavorativa.
-Art. 36
-1. Quanto all’incapacità al lavoro o alla perdita totale della capacità al guadagno,
-qualora sia probabile che siffatta perdita risulterà permanente, oppure a una diminuzione corrispondente dell’integrità fisica ovvero al decesso del sostegno di famiglia,
+
 11
 
 0.831.102
 
 Assicurazione per la vecchiaia e i superstiti
 
+2. La legislazione nazionale può autorizzare detti dipartimenti o dette istituzioni ad
+adottare provvedimenti intesi alla riqualificazione professionale delle persone di
+ridotte capacità lavorativa.
+Art. 36
+1. Quanto all’incapacità al lavoro o alla perdita totale della capacità al guadagno,
+qualora sia probabile che siffatta perdita risulterà permanente, oppure a una diminuzione corrispondente dell’integrità fisica ovvero al decesso del sostegno di famiglia,
 la prestazione è pari al pagamento periodico calcolato conformemente alle disposizioni dell’articolo 65 o dell’articolo 66.
 2. In caso di perdita parziale della capacità al guadagno, se appare probabile che
 questa perdita risulterà permanente, oppure in caso di una diminuzione corrispondente dell’integrità fisica, la prestazione, quando è dovuta, è pari al pagamento
@@ -631,20 +641,21 @@ Art. 39
 Qualsiasi Membro, per il quale è vigente la presente parte della convenzione, deve
 garantire alle persone protette la concessione di assegni familiari, conformemente
 agli articoli seguenti di detta Parte.
+
+12
+
+Norme minime della sicurezza sociale - Convenzione
+
+0.831.102
+
 Art. 40
 L’evento coperto è il mantenimento dei figli secondo quanto prescritto.
 Art. 41
 La cerchia delle persone protette comprende:
 a)
 
-12
-
 sia categorie prescritte di salariati, costituenti complessivamente almeno il
 50 per cento dell’insieme dei salariati;
-
-Norme minime della sicurezza sociale - Convenzione
-
-0.831.102
 
 b)
 
@@ -656,8 +667,7 @@ sia tutti i residenti le cui risorse, durante l’evento, non eccedono i limiti 
 
 d)
 
-sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
-cento dell’insieme dei salariati operanti in aziende industriali che occupano
+sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per cento dell’insieme dei salariati operanti in aziende industriali che occupano
 almeno 20 persone.
 
 Art. 42
@@ -692,15 +702,15 @@ b)
 
 sia l’1,5 per cento del salario suddetto, moltiplicato per il numero complessivo dei figli di tutti i residenti.
 
-Art. 45
-Le prestazioni, se consistono in un pagamento periodico, sono concesse per tutta la
-durata dell’evento.
-
 13
 
 0.831.102
 
 Assicurazione per la vecchiaia e i superstiti
+
+Art. 45
+Le prestazioni, se consistono in un pagamento periodico, sono concesse per tutta la
+durata dell’evento.
 
 Parte VIII
 Prestazioni di maternità7
@@ -722,7 +732,8 @@ degli appartenenti a queste stesse categorie;
 b)
 
 sia tutte le donne appartenenti a categorie prescritte della popolazione attiva,
-costituenti complessivamente almeno il 20 per cento dell’insieme dei residenti e, per quanto concerne le prestazioni mediche in caso di maternità, anche le mogli degli appartenenti a queste stesse categorie;
+costituenti complessivamente almeno il 20 per cento dell’insieme dei residenti e, per quanto concerne le prestazioni mediche in caso di maternità,
+anche le mogli degli appartenenti a queste stesse categorie;
 
 c)
 
@@ -733,12 +744,18 @@ queste stesse categorie.
 
 Art. 49
 1. Per quanto concerne la gravidanza, il parto e le loro conseguenze le prestazioni
-medicali di maternità comprendono le cure mediche di cui ai paragrafi 2 e 3 del presente articolo.
+medicali di maternità comprendono le cure mediche di cui ai paragrafi 2 e 3 del
+presente articolo.
 2. Le cure mediche comprendono almeno:
-
 7
 
 14
+
+Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1 cpv. 2).
+
+Norme minime della sicurezza sociale - Convenzione
+
+0.831.102
 
 a)
 
@@ -749,16 +766,10 @@ b)
 
 il ricovero quando è necessario.
 
-Questa parte non è applicata dalla Svizzera (RU 1978 1491 art. 1 cpv. 2).
-
-Norme minime della sicurezza sociale - Convenzione
-
-0.831.102
-
 3. Le cure mediche di cui al paragrafo 2 del presente articolo sono intese a preservare, ristabilire o migliorare le condizioni di salute della donna protetta, come anche la
 sua capacità a lavorare e a far fronte ai bisogni personali.
-4. I dipartimenti governativi o le istituzioni che concedono le prestazioni mediche
-in caso di maternità incoraggiano le donne protette, con tutti i mezzi che possono
+4. I dipartimenti governativi o le istituzioni che concedono le prestazioni mediche in
+caso di maternità incoraggiano le donne protette, con tutti i mezzi che possono
 essere considerati opportuni, a ricorrere ai servizi sanitari generali messi a loro disposizione dalle autorità pubbliche o da altri organismi riconosciuti dalle autorità
 pubbliche.
 Art. 50
@@ -770,12 +781,13 @@ medio sia conforme alle disposizioni suddette.
 Art. 51
 Le prestazioni di cui agli articoli 49 e 50 devono, durante l’evento coperto, essere
 garantite almeno a una donna appartenente alle categorie protette, che abbia compiuto uno «stage» considerato necessario per evitare gli abusi; le prestazioni di cui
-all’articolo 49 sono garantite anche alle mogli degli appartenenti alle categorie protette, qualora quest’ultimi abbiano compiuto lo «stage» previsto.
+all’articolo 49 sono garantite anche alle mogli degli appartenenti alle categorie
+protette, qualora quest’ultimi abbiano compiuto lo «stage» previsto.
 Art. 52
 Le prestazioni di cui agli articoli 49 e 50 devono essere concesse per tutta la durata
-dell’evento coperto; nondimeno, i pagamenti periodici possono essere limitati a 12
-settimane, a meno che non sia imposto o autorizzato dalla legislazione nazionale un
-periodo più lungo di astensione dal lavoro, nel cui caso i pagamenti non possono
+dell’evento coperto; nondimeno, i pagamenti periodici possono essere limitati a
+12 settimane, a meno che non sia imposto o autorizzato dalla legislazione nazionale
+un periodo più lungo di astensione dal lavoro, nel cui caso i pagamenti non possono
 essere limitati a un periodo di durata inferiore.
 
 Parte IX
@@ -783,15 +795,16 @@ Prestazioni di invalidità
 Art. 53
 Qualsiasi Membro, per il quale è vigente la presente parte della convenzione, deve
 garantire alle persone protette la concessione di prestazioni di invalidità, conformemente agli articoli seguenti di detta parte.
-Art. 54
-L’evento coperto consiste nell’inabilità a esercitare, ad un grado prescritto, un’attività professionale, sempreché sia probabile che detta inabilità sarà permanente o
-sussisti dopo la cessazione dell’indennità di malattia.
+
 15
 
 0.831.102
 
 Assicurazione per la vecchiaia e i superstiti
 
+Art. 54
+L’evento coperto consiste nell’inabilità a esercitare, ad un grado prescritto, un’attività professionale, sempreché sia probabile che detta inabilità sarà permanente o
+sussisti dopo la cessazione dell’indennità di malattia.
 Art. 55
 La cerchia delle persone protette comprende:
 a)
@@ -809,8 +822,7 @@ sia tutti i residenti, le cui risorse, durante l’evento, non eccedono i limiti
 
 d)
 
-sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per
-cento dell’insieme dei salariati, operanti in aziende industriali che occupano
+sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, categorie prescritte di salariati, costituenti complessivamente almeno il 50 per cento dell’insieme dei salariati, operanti in aziende industriali che occupano
 almeno 20 persone.
 
 Art. 56
@@ -833,20 +845,23 @@ norme prescritte, uno «stage» che può consistere sia in 15 anni di contribuzi
 
 b)
 
-quando, di norma, sono protette tutte le persone attive, a una persona protetta che abbia compiuto uno «stage» di 3 anni di contribuzione e a nome
-della quale siano stati versati, nel corso del periodo attivo della sua vita, dei
-contributi il cui numero medio annuo raggiunge una cifra prescritta.
+quando, di norma, sono protette tutte le persone attive, a una persona protetta
+che abbia compiuto uno «stage» di 3 anni di contribuzione e a nome della
+quale siano stati versati, nel corso del periodo attivo della sua vita, dei contributi il cui numero medio annuo raggiunge una cifra prescritta.
 
 2. Se la concessione della prestazione di cui al paragrafo 1 è subordinata al compimento di un periodo minimo di contribuzione o di impiego è garantita una prestazione ridotta almeno:
+a)
 
 16
-
-a)
 
 a una persona protetta che abbia compiuto, prima dell’evento, secondo le
 norme prescritte, uno «stage» di 5 anni di contribuzione o di impiego;
 
+Norme minime della sicurezza sociale - Convenzione
+
 b)
+
+0.831.102
 
 se, di norma sono protette tutte le persone attive, a una persona protetta che
 abbia compiuto uno «stage» di 3 anni di contribuzione e a nome della quale
@@ -854,17 +869,13 @@ abbia compiuto uno «stage» di 3 anni di contribuzione e a nome della quale
 medio annuo di contributi prescritti, cui si riferisce l’alinea b) del paragrafo
 1 del presente articolo.
 
-Norme minime della sicurezza sociale - Convenzione
-
-0.831.102
-
 3. Le disposizioni del paragrafo 1 del presente articolo sono considerate soddisfatte,
 qualora una prestazione, calcolata conformemente alla parte XI, ma secondo
 un’aliquota inferiore di 10 unità a quella indicata nella tavola allegata a questa parte
 per il beneficiario-tipo, sia garantita almeno a ogni persona protetta che abbia compiuto, secondo le norme prescritte, 5 anni di contribuzione, di impiego o di residenza.
 4. Una riduzione proporzionale dell’aliquota indicata nella tavola allegata alla parte
-XI può essere eseguita qualora lo «stage» per la prestazione corrispondente all’aliquota ridotta sia superiore a 5 anni di contribuzione o di impiego, ma inferiore a 15
-anni di contribuzione o di impiego. Una prestazione ridotta è concessa conformemente al paragrafo 2 del presente articolo.
+XI può essere eseguita qualora lo «stage» per la prestazione corrispondente all’aliquota ridotta sia superiore a 5 anni di contribuzione o di impiego, ma inferiore a
+15 anni di contribuzione o di impiego. Una prestazione ridotta è concessa conformemente al paragrafo 2 del presente articolo.
 Art. 58
 Le prestazioni di cui agli articoli 56 e 57 devono essere concesse per tutta la durata
 dell’evento o fino alla loro sostituzione mediante una prestazione di vecchiaia.
@@ -877,17 +888,12 @@ garantire alle persone protette la concessione di prestazioni riservate ai super
 conformemente agli articoli seguenti di detta parte.
 Art. 60
 1. L’evento coperto comprende la perdita di mezzi d’esistenza subita dalla vedova o
-dai figli a cagione della morte del sostegno di famiglia; nel caso della vedova, il diritto alla prestazione può anche essere subordinato alla presunzione, conformemente
-alla legislazione nazionale, che essa sia incapace di provvedere ai propri bisogni.
+dai figli a cagione della morte del sostegno di famiglia; nel caso della vedova, il
+diritto alla prestazione può anche essere subordinato alla presunzione, conformemente alla legislazione nazionale, che essa sia incapace di provvedere ai propri
+bisogni.
 2. La legislazione nazionale può sospendere la prestazione se la persona che ne
 avrebbe avuto diritto esercita determinate attività rimunerate prescritte, o può ridurre
 le prestazioni contributive, qualora il guadagno del beneficiario ecceda un ammontare prescritto, e le prestazioni non contributive, qualora il guadagno del beneficiario, ovvero le sue altre risorse, o ambedue, eccedano un ammontare prescritto.
-Art. 61
-La cerchia delle persone protette comprende:
-a)
-
-sia le mogli e i figli del sostegno di famiglia appartenenti a categorie prescritte di salariati, costituenti complessivamente almeno il 50 per cento
-dell’insieme dei salariati;
 
 17
 
@@ -895,10 +901,17 @@ dell’insieme dei salariati;
 
 Assicurazione per la vecchiaia e i superstiti
 
+Art. 61
+La cerchia delle persone protette comprende:
+a)
+
+sia le mogli e i figli del sostegno di famiglia appartenenti a categorie prescritte di salariati, costituenti complessivamente almeno il 50 per cento
+dell’insieme dei salariati;
+
 b)
 
-sia le mogli e i figli del sostegno di famiglia appartenenti a categorie prescritte della popolazione attiva, costituenti complessivamente almeno il 20
-per cento dell’insieme dei residenti;
+sia le mogli e i figli del sostegno di famiglia appartenenti a categorie prescritte della popolazione attiva, costituenti complessivamente almeno il
+20 per cento dell’insieme dei residenti;
 
 c)
 
@@ -909,8 +922,7 @@ eccedono i limiti prescritti conformemente alle disposizioni dell’articolo 67;
 d)
 
 sia, se è stata fatta una dichiarazione in applicazione dell’articolo 3, le mogli
-e i figli del sostegno di famiglia appartenenti a categorie prescritte di salariati costituenti complessivamente almeno il 50 per cento dell’insieme dei
-salariati operanti in aziende industriali che occupano almeno 20 persone.
+e i figli del sostegno di famiglia appartenenti a categorie prescritte di salariati costituenti complessivamente almeno il 50 per cento dell’insieme dei salariati operanti in aziende industriali che occupano almeno 20 persone.
 
 Art. 62
 La prestazione è un pagamento periodico calcolato come segue:
@@ -939,6 +951,9 @@ sostegno di famiglia, nel corso del periodo attivo della sua vita, dei contribut
 
 2. Se la concessione della prestazione di cui al capoverso 1 è subordinata al compimento di un periodo minimo di contribuzione o di impiego, una prestazione ridotta è
 garantita almeno:
+
+18
+
 a)
 
 a una persona protetta il cui sostegno di famiglia ha compiuto, secondo le
@@ -947,20 +962,18 @@ norme prescritte, uno «stage» di 5 anni di contribuzione o di impiego;
 b)
 
 se, di norma, sono protette le mogli e i figli di tutte le persone attive, a una
-persona protetta il cui sostegno di famiglia abbia compiuto uno «stage» di 3
-anni di contribuzione, a condizione che sia stata versata, in nome di questo
-sostegno di famiglia, nel corso del periodo attivo della sua vita, la metà del
-numero medio annuo di contributi prescritto, cui si riferisce l’alinea b) del
-paragrafo 1 del presente articolo.
-
-3. Le disposizioni del paragrafo 1 del presente articolo sono considerate soddisfatte
-qualora una prestazione, calcolata conformemente alla parte XI, ma secondo un’ali18
+persona protetta il cui sostegno di famiglia abbia compiuto uno «stage» di
 
 Norme minime della sicurezza sociale - Convenzione
 
 0.831.102
 
-quota inferiore di 10 unità a quella indicata nella tavola allegata a detta parte per il
+3 anni di contribuzione, a condizione che sia stata versata, in nome di questo
+sostegno di famiglia, nel corso del periodo attivo della sua vita, la metà del
+numero medio annuo di contributi prescritto, cui si riferisce l’alinea b) del
+paragrafo 1 del presente articolo.
+3. Le disposizioni del paragrafo 1 del presente articolo sono considerate soddisfatte
+qualora una prestazione, calcolata conformemente alla parte XI, ma secondo un’aliquota inferiore di 10 unità a quella indicata nella tavola allegata a detta parte per il
 beneficiario-tipo, sia garantita almeno a ogni persona protetta il cui sostegno di
 famiglia ha compiuto, secondo le norme prescritte, 5 anni di contribuzione, di impiego o di residenza.
 4. Una riduzione proporzionale dell’aliquota indicata nella tavola allegata alla parte
@@ -984,23 +997,25 @@ parte, almeno uguale, per l’evento in questione, alla percentuale indicata in 
 tavola in rapporto al totale del guadagno precedente del beneficiario o del suo sostegno di famiglia e dell’importo degli assegni familiari pagati a una persona protetta
 avente gli stessi oneri familiari del beneficiario-tipo.
 2. Il guadagno precedente del beneficiario o del suo sostegno di famiglia è calcolato
-conformemente alle norme prescritte e, se le persone protette o i loro sostegni di famiglia sono suddivisi in classi secondo i loro guadagni, il guadagno precedente può
-essere calcolato secondo i guadagni di base delle classi cui hanno appartenuto.
+conformemente alle norme prescritte e, se le persone protette o i loro sostegni di
+famiglia sono suddivisi in classi secondo i loro guadagni, il guadagno precedente
+può essere calcolato secondo i guadagni di base delle classi cui hanno appartenuto.
 3. Può essere prescritto un limite massimo per l’ammontare della prestazione o per
 il guadagno computato per il calcolo della prestazione, purché il limite massimo sia
-stabilito in modo che le disposizioni del paragrafo 1 del presente articolo siano soddisfatte, qualora il guadagno precedente del beneficiario o del suo sostegno di famiglia sia inferiore o uguale al salario di un operaio qualificato di sesso maschile.
-4. Il guadagno precedente del beneficiario o del suo sostegno di famiglia, il salario
-dell’operaio qualificato di sesso maschile, la prestazione e gli assegni familiari sono
-calcolati sugli stessi tempi di base.
-5. Per gli altri beneficiari, la prestazione è stabilita in modo da essere in ragionevole
-rapporto con quella del beneficiario-tipo.
-
+stabilito in modo che le disposizioni del paragrafo 1 del presente articolo siano
+soddisfatte, qualora il guadagno precedente del beneficiario o del suo sostegno di
+famiglia sia inferiore o uguale al salario di un operaio qualificato di sesso maschile.
 19
 
 0.831.102
 
 Assicurazione per la vecchiaia e i superstiti
 
+4. Il guadagno precedente del beneficiario o del suo sostegno di famiglia, il salario
+dell’operaio qualificato di sesso maschile, la prestazione e gli assegni familiari sono
+calcolati sugli stessi tempi di base.
+5. Per gli altri beneficiari, la prestazione è stabilita in modo da essere in ragionevole
+rapporto con quella del beneficiario-tipo.
 6. Per l’applicazione del presente articolo l’operaio qualificato di sesso maschile è
 a)
 
@@ -1014,7 +1029,8 @@ paragrafo seguente;
 c)
 
 sia una persona il cui guadagno è uguale o superiore ai guadagni del 75 per
-cento di tutte le persone protette, tenuto conto che questi guadagni sono determinati su una base annua o sulla base di un periodo più breve, secondo
+cento di tutte le persone protette, tenuto conto che questi guadagni sono
+determinati su una base annua o sulla base di un periodo più breve, secondo
 quanto prescritto;
 
 d)
@@ -1030,29 +1046,29 @@ settima sessione del 27 agosto 1948, che è riprodotta in allegato alla presente
 convenzione, tenuto conto di ogni modificazione eventuale.
 8. Se le prestazioni variano da una regione all’altra, un operaio qualificato di sesso
 maschile può essere scelto in ciascuna delle regioni, conformemente alle disposizioni dei paragrafi 6 e 7 del presente articolo.
-9. Il salario dell’operaio qualificato di sesso maschile è determinato in base al salario per un numero normale di ore di lavoro fissato, sia in convenzioni collettive, sia,
-ove occorra, dalla legislazione nazionale o in virtù di quest’ultima, sia per consuetudine, ivi comprese eventuali indennità di rincaro; se i salari così determinati variano
-da una regione all’altra e se il paragrafo 8 del presente articolo non è applicato, è
-considerato il salario medio.
+9. Il salario dell’operaio qualificato di sesso maschile è determinato in base al
+salario per un numero normale di ore di lavoro fissato, sia in convenzioni collettive,
+sia, ove occorra, dalla legislazione nazionale o in virtù di quest’ultima, sia per consuetudine, ivi comprese eventuali indennità di rincaro; se i salari così determinati
+variano da una regione all’altra e se il paragrafo 8 del presente articolo non è applicato, è considerato il salario medio.
 10. L’ammontare dei pagamenti periodici in corso, assegnati per la vecchiaia, per
-gli infortuni sul lavoro e le malattie professionali (ad eccezione di quelli che coprono l’incapacità al lavoro), per l’invalidità e per il decesso del sostegno di famiglia
-sono riesaminati non appena si verificano variazioni sensibili del livello generale dei
+gli infortuni sul lavoro e le malattie professionali (ad eccezione di quelli che coprono
+l’incapacità al lavoro), per l’invalidità e per il decesso del sostegno di famiglia sono
+riesaminati non appena si verificano variazioni sensibili del livello generale dei
 guadagni, risultanti da oscillazioni sensibili del costo della vita.
 Art. 66
 1. Per ogni pagamento periodico cui si applica il presente articolo, l’ammontare
 della prestazione, aumentato della somma degli assegni familiari pagati durante
-l’evento, deve essere, per il beneficiario-tipo di cui alla tavola allegata alla presente
-parte, almeno uguale, per l’evento in questione, alla percentuale indicata in detta
-tavola in rapporto al totale del salario di un operaio non qualificato, adulto, di sesso
-maschile, e dell’importo degli assegni familiari pagati a una persona protetta avente
-gli stessi oneri familiari del beneficiario-tipo.
-
 20
 
 Norme minime della sicurezza sociale - Convenzione
 
 0.831.102
 
+l’evento, deve essere, per il beneficiario-tipo di cui alla tavola allegata alla presente
+parte, almeno uguale, per l’evento in questione, alla percentuale indicata in detta
+tavola in rapporto al totale del salario di un operaio non qualificato, adulto, di sesso
+maschile, e dell’importo degli assegni familiari pagati a una persona protetta avente
+gli stessi oneri familiari del beneficiario-tipo.
 2. Il salario dell’operaio non qualificato, adulto, di sesso maschile, la prestazione e
 gli assegni familiari sono calcolati sugli stessi tempi di base.
 3. Per gli altri beneficiari, la prestazione è stabilita in modo da essere in ragionevole
@@ -1070,11 +1086,13 @@ sia un manovale-tipo, definito conformemente alle disposizioni del paragrafo
 seguente.
 
 5. Il manovale-tipo per l’applicazione dell’alinea b) del paragrafo precedente è
-scelto nella classe occupante il maggior numero di persone di sesso maschile, protette per l’evento considerato, oppure di sostegni di famiglia delle persone protette,
-nel ramo che occupa il maggior numero di queste persone protette o di questi sostegni di famiglia; al riguardo, è utilizzata la classificazione internazionale tipo per industrie di tutti i rami dell’attività economica, adottata dal Consiglio economico e
-sociale dell’Organizzazione delle Nazioni Unite nella sua settima sessione del 27
-agosto 1948, che è riprodotta in allegato alla presente convenzione, tenuto conto di
-ogni eventuale modificazione.
+scelto nella classe occupante il maggior numero di persone di sesso maschile, protette per l’evento considerato, oppure di sostegni di famiglia delle persone protette, nel
+ramo che occupa il maggior numero di queste persone protette o di questi sostegni di
+famiglia; al riguardo, è utilizzata la classificazione internazionale tipo per industrie
+di tutti i rami dell’attività economica, adottata dal Consiglio economico e sociale
+dell’Organizzazione delle Nazioni Unite nella sua settima sessione del 27 agosto
+1948, che è riprodotta in allegato alla presente convenzione, tenuto conto di ogni
+eventuale modificazione.
 6. Se le prestazioni variano da una regione all’altra, un operaio non qualificato,
 adulto, di sesso maschile può essere scelto in ciascuna delle regioni, conformemente
 alle disposizioni dei paragrafi 4 e 5 del presente articolo.
@@ -1089,6 +1107,13 @@ sono riesaminati non appena si verificano variazioni sensibili del livello gener
 guadagni, risultanti da oscillazioni sensibili del costo della vita.
 Art. 67
 Per ogni pagamento periodico cui si applica il presente articolo:
+
+21
+
+0.831.102
+
+Assicurazione per la vecchiaia e i superstiti
+
 a)
 
 l’ammontare della prestazione deve essere stabilito secondo una scala prescritta, o secondo una scala stabilita dalle autorità pubbliche competenti,
@@ -1100,22 +1125,20 @@ l’ammontare della prestazione può essere ridotto soltanto nella misura in cui
 le altre risorse della famiglia del beneficiario superino importi sostanziali,
 prescritti o fissati dalle autorità pubbliche competenti, conformemente alle
 norme prescritte;
-21
-
-0.831.102
-
-Assicurazione per la vecchiaia e i superstiti
 
 c)
 
 il totale della prestazione e delle altre risorse, previa deduzione degli importi
-sostanziali di cui all’alinea b), deve essere sufficiente per assicurare, alla famiglia del beneficiario, condizioni di vita sane e confortevoli e non deve essere inferiore all’ammontare della prestazione calcolata conformemente alle
-disposizioni dell’articolo 66;
+sostanziali di cui all’alinea b), deve essere sufficiente per assicurare, alla
+famiglia del beneficiario, condizioni di vita sane e confortevoli e non deve
+essere inferiore all’ammontare della prestazione calcolata conformemente
+alle disposizioni dell’articolo 66;
 
 d)
 
 le disposizioni dell’alinea c) sono considerate soddisfacenti se l’ammontare
-totale delle prestazioni pagate in virtù della parte in questione supera di almeno il 30 per cento l’importo complessivo delle prestazioni che si otterrebbe applicando le disposizioni dell’articolo 66 e le disposizioni:
+totale delle prestazioni pagate in virtù della parte in questione supera di
+almeno il 30 per cento l’importo complessivo delle prestazioni che si otterrebbe applicando le disposizioni dell’articolo 66 e le disposizioni:
 i) dell’alinea b) dell’articolo 15 per la parte III;
 ii) dell’alinea b) dell’articolo 27 per la parte V;
 iii) dell’alinea b) dell’articolo 55 per la parte IX;
@@ -1177,6 +1200,12 @@ VIII
 IX
 X
 
+22
+
+Norme minime della sicurezza sociale - Convenzione
+
+0.831.102
+
 Parte XII
 Parità di trattamento dei residenti non cittadini
 Art. 68
@@ -1187,13 +1216,6 @@ disposizioni particolari per i non cittadini e i cittadini nati fuori del territ
 Membro.
 2. Nei sistemi contributivi di sicurezza sociale, la cui protezione si estende ai salariati, le persone protette che sono cittadini di un altro Membro, il quale ha accettato
 gli obblighi risultanti dalla parte corrispondente della convenzione, devono avere,
-
-22
-
-Norme minime della sicurezza sociale - Convenzione
-
-0.831.102
-
 riguardo a detta parte, gli stessi diritti dei cittadini del Membro interessato. Nondimeno, l’applicazione del presente paragrafo può essere subordinata all’esistenza di
 un accordo bilaterale o multilaterale di reciprocità.
 
@@ -1209,8 +1231,9 @@ fintanto che l’interessato non si trovi sul territorio del Membro;
 
 b)
 
-fintanto che l’interessato è mantenuto a spese pubbliche o a spese di una
-istituzione o di un servizio di previdenza sociale; nondimeno, se la prestazione supera il costo di questo sostentamento, la differenza deve essere assegnata alle persone che sono a carico del beneficiario;
+fintanto che l’interessato è mantenuto a spese pubbliche o a spese di una istituzione o di un servizio di previdenza sociale; nondimeno, se la prestazione
+supera il costo di questo sostentamento, la differenza deve essere assegnata
+alle persone che sono a carico del beneficiario;
 
 c)
 
@@ -1236,9 +1259,15 @@ qualora l’evento sia stato provocato intenzionalmente dall’interessato;
 g)
 
 in determinati casi, qualora l’interessato ometta di utilizzare i servizi medicali o i servizi di riabilitazione a sua disposizione ovvero non ottemperi le
+
+23
+
+0.831.102
+
+Assicurazione per la vecchiaia e i superstiti
+
 norme prescritte per verificare l’esistenza dell’evento o per la con dotta dei
 beneficiari di prestazioni;
-
 h)
 
 per quanto concerne la prestazione di disoccupazione, qualora l’interessato
@@ -1254,12 +1283,6 @@ j)
 
 per quanto concerne la prestazione di superstiti, fintanto che la vedova vive
 in concubinaggio.
-
-23
-
-0.831.102
-
-Assicurazione per la vecchiaia e i superstiti
 
 Art. 70
 1. Al richiedente deve essere conferito il diritto di appellarsi in caso di diniego della
@@ -1282,9 +1305,19 @@ il 50 per cento del totale delle risorse dedicate alla protezione dei salariati,
 mogli e dei loro figli. Per determinare se questa condizione è soddisfatta, può essere
 tenuto conto di tutte le prestazioni concesse dal Membro in applicazione della convenzione, ad eccezione degli assegni familiari e delle prestazioni in caso di infortuni
 sul lavoro e di malattie professionali, se quest’ultime competono a un settore particolare.
-3. Il Membro deve assumere una responsabilità generale per quanto concerne il servizio delle prestazioni concesse in applicazione della presente convenzione e prendere ogni necessario provvedimento per conseguire questo scopo; esso deve, se del
-caso, assicurarsi che siano svolti periodicamente, in ogni caso prima di qualsiasi
-modificazione delle prestazioni, del saggio di contribuzione o delle imposte destinate alla copertura degli eventi in questione, gli studi e i calcoli attuariali necessari,
+3. Il Membro deve assumere una responsabilità generale per quanto concerne il
+servizio delle prestazioni concesse in applicazione della presente convenzione e
+prendere ogni necessario provvedimento per conseguire questo scopo; esso deve, se
+del caso, assicurarsi che siano svolti periodicamente, in ogni caso prima di qualsiasi
+modificazione delle prestazioni, del saggio di contribuzione o delle imposte destina-
+
+24
+
+Norme minime della sicurezza sociale - Convenzione
+
+0.831.102
+
+te alla copertura degli eventi in questione, gli studi e i calcoli attuariali necessari,
 relativi all’equilibrio finanziario.
 Art. 72
 1. Se l’amministrazione non è assicurata da un’istituzione disciplinata dalle autorità
@@ -1293,13 +1326,6 @@ rappresentanti delle persone protette devono partecipare all’amministrazione o
 parte come consulenti alle condizioni prescritte; la legislazione nazionale può pure
 prevedere la partecipazione di rappresentanti dei datori di lavoro e delle autorità
 pubbliche.
-
-24
-
-Norme minime della sicurezza sociale - Convenzione
-
-0.831.102
-
 2. Il Membro deve assumere una responsabilità generale per la buona gestione delle
 istituzioni e dei servizi che contribuiscono all’applicazione della presente convenzione.
 
@@ -1314,9 +1340,8 @@ agli eventi sopravvenuti prima dell’entrata in vigore della parte corrisponden
 b)
 
 alle prestazioni concesse per eventi sopravvenuti dopo l’entrata in vigore
-della parte corrispondente della convenzione per il Membro interessato,
-nella misura in cui i diritti a tali prestazioni procedano da periodi anteriori
-alla data della suddetta entrata in vigore.
+della parte corrispondente della convenzione per il Membro interessato, nella
+misura in cui i diritti a tali prestazioni procedano da periodi anteriori alla data della suddetta entrata in vigore.
 
 Art. 74
 La presente convenzione non deve essere considerata un atto di revisione di una
@@ -1327,8 +1352,15 @@ Conferenza e inerente a una o a parecchie materie trattate nella presente conven
 nuova convenzione, cesserebbero di applicarsi a qualsiasi Membro avente ratificato
 quest’ultima, a contare dalla data della sua entrata in vigore per il Membro interessato.
 Art. 76
-I. Qualsiasi Membro che ratifica la presente convenzione si obbliga a fornire, nel
-rapporto annuo che dovrà presentare in applicazione della convenzione, conformemente all’articolo 22 della Costituzione dell’Organizzazione internazionale del Lavoro:
+1. Qualsiasi Membro che ratifica la presente convenzione si obbliga a fornire, nel
+rapporto annuo che dovrà presentare in applicazione della convenzione, conforme25
+
+0.831.102
+
+Assicurazione per la vecchiaia e i superstiti
+
+mente all’articolo 22 della Costituzione dell’Organizzazione internazionale del
+Lavoro:
 a)
 
 informazioni complete sulla legislazione che attua le disposizioni convenzionali;
@@ -1341,30 +1373,35 @@ i) agli articoli 9 a), b), c) o d); 15 a), b) o d); 21 a) o c); 27 a), b) o d);
 riguardo al numero delle persone protette;
 ii) agli articoli 44, 65, 66 o 67 per quanto concerne gli ammontari delle
 prestazioni;
-25
-
-0.831.102
-
-Assicurazione per la vecchiaia e i superstiti
-
 iii) all’alinea a) del paragrafo 2 dell’articolo 18 per quanto riguarda la durata dell’indennità di malattia;
 iv) al paragrafo 2 dell’articolo 24 per quanto concerne la durata delle prestazioni di disoccupazione;
 v) al paragrafo 2 dell’articolo 71 per quanto concerne la proporzione delle
 risorse provenienti dai contributi assicurativi dei salariati protetti;
-queste prove devono essere fornite, riguardo alla loro presentazione, per quanto possibile in conformità dei suggerimenti fatti dal Consiglio d’amministrazione dell’Ufficio internazionale del Lavoro, a scopo di maggiore uniformità.
+
+queste prove devono essere fornite, riguardo alla loro presentazione, per quanto
+possibile in conformità dei suggerimenti fatti dal Consiglio d’amministrazione
+dell’Ufficio internazionale del Lavoro, a scopo di maggiore uniformità.
 2. Qualsiasi Membro che ratifica la presente convenzione, invia al Direttore generale dell’Ufficio internazionale del Lavoro, ad intervalli adeguati secondo quanto
 decide il Consiglio d’amministrazione, dei rapporti sullo stato della sua legislazione
 e della sua prassi concernenti le disposizioni di ciascuna delle parti da II a X della
-convenzione, che non sono già state specificate nella ratificazione del Membro di
-cui si tratta o in una notificazione successiva fatta in applicazione dell’articolo 4.
+convenzione, che non sono già state specificate nella ratificazione del Membro di cui
+si tratta o in una notificazione successiva fatta in applicazione dell’articolo 4.
 Art. 77
-1. La presente convenzione non si applica ai marinai, nè ai marinai pescatori; per la
-protezione dei marinai e dei marinai pescatori, la Conferenza internazionale del Lavoro ha adottato pertinenti disposizioni nella convenzione sulla sicurezza sociale
+1. La presente convenzione non si applica ai marinai, né ai marinai pescatori; per la
+protezione dei marinai e dei marinai pescatori, la Conferenza internazionale del
+Lavoro ha adottato pertinenti disposizioni nella convenzione sulla sicurezza sociale
 della gente di mare, 1946, e nelle convenzioni sulle pensioni della gente di mare,
 1946.
-2. Un Membro può escludere i marinai e i marinai pescatori dal numero sia dei salariati, sia delle persone della popolazione attiva, sia dei residenti, computati per il
+2. Un Membro può escludere i marinai e i marinai pescatori dal numero sia dei
+salariati, sia delle persone della popolazione attiva, sia dei residenti, computati per il
 calcolo dell’aliquota dei salariati o dei residenti che sono protetti in applicazione di
 una qualsiasi delle parti da II a X compresa nella ratificazione.
+
+26
+
+Norme minime della sicurezza sociale - Convenzione
+
+0.831.102
 
 Parte XV
 Disposizioni finali
@@ -1376,13 +1413,6 @@ Art. 79
 2. Essa entrerà in vigore dodici mesi dopo che le ratificazioni di due Membri saranno state registrate dal Direttore generale.
 3. Successivamente, la presente convenzione entrerà in vigore per ciascun Membro
 dodici mesi dopo la data in cui sarà stata registrata la sua ratificazione.
-
-26
-
-Norme minime della sicurezza sociale - Convenzione
-
-0.831.102
-
 Art. 80
 1. Le dichiarazioni comunicate al Direttore generale dell’Ufficio internazionale del
 Lavoro, conformemente al paragrafo 2 dell’articolo 35 della Costituzione dell’Organizzazione internazionale del Lavoro, devono indicare:
@@ -1398,29 +1428,20 @@ dette modificazioni;
 
 c)
 
-i territori cui non si applica la presente convenzione e, in questo caso, i motivi per cui essa è inapplicabile;
+i territori cui non si applica la presente convenzione e, in questo caso, i
+motivi per cui essa è inapplicabile;
 
 d)
 
 i territori per i quali esso riserva la decisione in attesa di un esame più esaustivo della situazione.
 
-2. Gli obblighi menzionati negli alinea a) e b) del primo paragrafo del presente articolo sono considerati parti integranti della ratifica e ne avranno i medesimi effetti.
-3. Ciascun Membro può rinunciare, mediante una nuova dichiarazione, integralmente o parzialmente, alle riserve contenute nella sua dichiarazione precedente in
-virtù degli alinea b), c) e d) del primo paragrafo del presente articolo.
-4. Ciascun Membro può, durante i periodi nel corso dei quali la presente convenzione può essere disdetta conformemente alle disposizioni dell’articolo 82, comunicare al Direttore generale una nuova dichiarazione modificante sotto ogni aspetto i
-termini di qualsiasi dichiarazione precedente e indicante la situazione in territori
-determinati.
-Art. 81
-1. Le dichiarazioni comunicate al Direttore generale dell’Ufficio internazionale del
-Lavoro, conformemente ai paragrafi 4 e 5 dell’articolo 35 della Costituzione dell’Organizzazione internazionale del Lavoro, devono indicare se le disposizioni della
-convenzione o delle parti cui esse si riferiscono siano applicate nel territorio con o
-senza modificazioni; la dichiarazione, se indica che le disposizioni della convenzione o di talune sue parti si applicano con riserva di modificazione, deve specificare la
-natura di dette modificizioni.
-2. Il Membro o i Membri ovvero l’autorità internazionale interessati possono rinunciare interamente o parzialmente, mediante una dichiarazione successiva, al diritto di
-avvalersi di una modificazione indicata in una dichiarazione anteriore.
-3. Il Membro o i Membri o l’autorità internazionale interessati possono, durante i
-periodi nel corso dei quali la convenzione può essere disdetta conformemente alle
-disposizioni dell’articolo 82, comunicare al Direttore generale una nuova dichiarazione modificante sotto ogni aspetto i termini di una dichiarazione precedente e indicante la situazione riguardo all’applicazione della presente convenzione.
+2. Gli obblighi menzionati negli alinea a) e b) del primo paragrafo del presente
+articolo sono considerati parti integranti della ratifica e ne avranno i medesimi
+effetti.
+3. Ciascun Membro può rinunciare, mediante una nuova dichiarazione, integralmente o parzialmente, alle riserve contenute nella sua dichiarazione precedente in virtù
+degli alinea b), c) e d) del primo paragrafo del presente articolo.
+4. Ciascun Membro può, durante i periodi nel corso dei quali la presente convenzione può essere disdetta conformemente alle disposizioni dell’articolo 82, comunicare
+al Direttore generale una nuova dichiarazione modificante sotto ogni aspetto i termini di qualsiasi dichiarazione precedente e indicante la situazione in territori determinati.
 
 27
 
@@ -1428,22 +1449,45 @@ disposizioni dell’articolo 82, comunicare al Direttore generale una nuova dich
 
 Assicurazione per la vecchiaia e i superstiti
 
+Art. 81
+1. Le dichiarazioni comunicate al Direttore generale dell’Ufficio internazionale del
+Lavoro, conformemente ai paragrafi 4 e 5 dell’articolo 35 della Costituzione
+dell’Organizzazione internazionale del Lavoro, devono indicare se le disposizioni
+della convenzione o delle parti cui esse si riferiscono siano applicate nel territorio
+con o senza modificazioni; la dichiarazione, se indica che le disposizioni della
+convenzione o di talune sue parti si applicano con riserva di modificazione, deve
+specificare la natura di dette modificazioni.
+2. Il Membro o i Membri ovvero l’autorità internazionale interessati possono rinunciare interamente o parzialmente, mediante una dichiarazione successiva, al diritto di
+avvalersi di una modificazione indicata in una dichiarazione anteriore.
+3. Il Membro o i Membri o l’autorità internazionale interessati possono, durante i
+periodi nel corso dei quali la convenzione può essere disdetta conformemente alle
+disposizioni dell’articolo 82, comunicare al Direttore generale una nuova dichiarazione modificante sotto ogni aspetto i termini di una dichiarazione precedente e
+indicante la situazione riguardo all’applicazione della presente convenzione.
 Art. 82
 1. Ciascun Membro che ha ratificato la presente convenzione può, alla scadenza di
 un periodo di dieci anni dopo la data dell’entrata in vigore iniziale della convenzione, disdire la convenzione o una sua parte da II a X, oppure parecchie fra di esse,
 mediante un atto comunicato al Direttore generale dell’Ufficio internazionale del
 Lavoro e registrato dal medesimo. La disdetta ha effetto soltanto un anno dopo la
 registrazione.
-2. Ciascun Membro che ha ratificato la presente convenzione il quale, entro il termine di un anno dopo la scadenza dei periodo decennale menzionato nel paragrafo
-precedente, non farà uso della facoltà di disdetta prevista nel presente articolo, rimane vincolato per un nuovo periodo decennale e, successivamente, potrà disdire la
-convenzione o una delle sue parti da II a X, oppure parecchie fra di esse, alla scadenza di ogni periodo decennale, nelle condizioni previste nel presente articolo.
+2. Ciascun Membro che ha ratificato la presente convenzione il quale, entro il
+termine di un anno dopo la scadenza dei periodo decennale menzionato nel paragrafo precedente, non farà uso della facoltà di disdetta prevista nel presente articolo,
+rimane vincolato per un nuovo periodo decennale e, successivamente, potrà disdire
+la convenzione o una delle sue parti da II a X, oppure parecchie fra di esse, alla
+scadenza di ogni periodo decennale, nelle condizioni previste nel presente articolo.
 Art. 83
 1. Il Direttore generale dell’Ufficio internazionale del Lavoro notificherà a tutti i
-Membri dell’Organizzazione internazionale del Lavoro la registrazione di ogni ratificazione, dichiarazione e disdetta comunicatagli, dai Membri dell’Organizzazione.
+Membri dell’Organizzazione internazionale del Lavoro la registrazione di ogni
+ratificazione, dichiarazione e disdetta comunicatagli, dai Membri dell’Organizzazione.
 2. Notificando ai Membri dell’Organizzazione la registrazione della seconda ratificazione comunicatagli, il Direttore generale avvertirà i Membri dell’Organizzazione
 riguardo alla data in cui la presente convenzione entrerà in vigore.
 Art. 84
-Il Direttore generale dell’Ufficio internazionale del Lavoro comunicherà al Segretario generale delle Nazioni Unite, a scopo di registrazione, conformemente all’articolo 102 della Carta delle Nazioni Unite, informazioni complete riguardo a ogni
+Il Direttore generale dell’Ufficio internazionale del Lavoro comunicherà al Segretario generale delle Nazioni Unite, a scopo di registrazione, conformemente all’ar28
+
+Norme minime della sicurezza sociale - Convenzione
+
+0.831.102
+
+ticolo 102 della Carta delle Nazioni Unite8, informazioni complete riguardo a ogni
 ratificazione, dichiarazione o atto di disdetta, registrati conformemente agli articoli
 precedenti.
 Art. 85
@@ -1451,20 +1495,15 @@ Ogni qualvolta lo giudica necessario, il Consiglio d’amministrazione dell’Uf
 internazionale del Lavoro presenterà alla Conferenza generale un rapporto sull’applicazione della presente convenzione ed esaminerà l’opportunità d’iscrivere
 all’ordine del giorno della Conferenza la questione della sua revisione totale o parziale.
 Art. 86
-1. Nel caso in cui la Conferenza adottasse una nuova convenzione di revisione totale o parziale della presente convenzione e a meno che la nuova convenzione non
+1. Nel caso in cui la Conferenza adottasse una nuova convenzione di revisione
+totale o parziale della presente convenzione e a meno che la nuova convenzione non
 disponga altrimenti:
 a)
 
-28
-
 la ratificazione, da parte di un Membro, della nuova convenzione di revisione provocherebbe di pieno diritto, nonostante l’articolo 82 precedente, la
-
-Norme minime della sicurezza sociale - Convenzione
-
-0.831.102
-
 disdetta immediata della presente convenzione, con riserva che la nuova
 convenzione di revisione sia entrata in vigore;
+
 b)
 
 a contare dalla data dell’entrata in vigore della nuova convenzione di revisione, la presente convenzione cesserebbe di essere aperta alla ratificazione
@@ -1474,6 +1513,10 @@ dei Membri.
 suo tenore, per i Membri che l’avessero ratificata e che non ratificassero la convenzione di revisione.
 Art. 87
 I tenori francese e inglese del testo della presente convenzione fanno parimente fede.
+
+8
+
+RS 0.120
 
 29
 
@@ -1617,11 +1660,12 @@ Attività non descritta adeguatamente
 
 Assicurazione per la vecchiaia e i superstiti
 
-Campo d’applicazione della Convenzione il 21 gennaio 2002
+Campo d'applicazione il 24 maggio 20069
 Stati partecipanti
 
 Ratifica
-Dichiarazione di successione (S)
+Dichiarazione di
+successione (S)
 
 Austria
 Barbados
@@ -1642,7 +1686,6 @@ Irlanda
 Islanda
 Israele
 Italia
-Jugoslavia
 Libia
 Lussemburgo
 Macedonia
@@ -1652,18 +1695,17 @@ Niger
 Norvegia
 Paesi Bassi
 Perù
+Polonia
 Portogallo
 Regno Unito
 Isola di Man
 Repubblica Ceca
 Senegal
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Svezia
-Svizzera*
-Turchia
-Venezuela
 
 4 novembre
 11 luglio
@@ -1684,7 +1726,6 @@ Venezuela
 20 febbraio
 16 dicembre
 8 giugno
-20 dicembre
 19 giugno
 31 agosto
 17 novembre
@@ -1694,18 +1735,19 @@ Venezuela
 30 settembre
 11 ottobre
 23 agosto
+3 dicembre
 17 marzo
 27 aprile
 22 settembre
 1° gennaio
 22 ottobre
+24 novembre
 1° gennaio
-9 giugno
+29 maggio
 29 giugno
 12 agosto
-18 ottobre
-29 gennaio
-5 novembre
+
+9
 
 32
 
@@ -1730,7 +1772,6 @@ Entrata in vigore
 1961
 1955
 1956
-1954
 1975
 1964
 1991 S
@@ -1740,18 +1781,17 @@ Entrata in vigore
 1954
 1962
 1961
+2003
 1994
 1954
 1960
 1993 S
 1962
+2000 S
 1993 S
 1992 S
 1988
 1953
-1977
-1975
-1982
 
 4 novembre
 11 luglio
@@ -1772,7 +1812,6 @@ Entrata in vigore
 20 febbraio
 16 dicembre
 8 giugno
-20 dicembre
 19 giugno
 31 agosto
 17 novembre
@@ -1782,18 +1821,17 @@ Entrata in vigore
 30 settembre
 11 ottobre
 23 agosto
+3 dicembre
 17 marzo
 27 aprile
 22 settembre
 1° gennaio
 22 ottobre
+20 dicembre
 1° gennaio
-9 giugno
+29 maggio
 29 giugno
 27 aprile
-18 ottobre
-29 gennaio
-5 novembre
 
 1970
 1973
@@ -1814,7 +1852,6 @@ Entrata in vigore
 1962
 1956
 1957
-1955
 1976
 1965
 1991
@@ -1824,26 +1861,56 @@ Entrata in vigore
 1955
 1963
 1962
+2004
 1995
 1955
 1960
 1993
 1963
+1955
 1993
 1992
 1989
 1955
+
+Una versione del campo d'applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
+0.831.102
+
+Norme minime della sicurezza sociale - Convenzione
+
+Stati partecipanti
+
+Ratifica
+Dichiarazione di
+successione (S)
+
+Svizzera*
+Turchia
+Venezuela
+
+18 ottobre
+29 gennaio
+5 novembre
+
+*
+
+Entrata in vigore
+
+1977
+1975
+1982
+
+18 ottobre
+29 gennaio
+5 novembre
+
 1978
 1976
 1983
 
-Norme minime della sicurezza sociale - Convenzione
-
-*
-
-0.831.102
-
-Riserve e dichiarazioni vedi qui appresso
+Riserve e dichiarazioni, vedi qui appresso.
 
 Riserve e dichiarazioni
 Bolivia
