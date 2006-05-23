@@ -3,43 +3,39 @@ jurisdiction: "NE"
 number: "104.1"
 title: "Arrêté concernant l'adoption du tracé de la limite cantonale dans le lac de Neuchâtel"
 lang: "fr"
-version: "1995-02-22"
-source: "https://www.lexfind.ch/tolv/61877/fr"
+version: "2006-05-24"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/104.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11693"
-format: "pdf"
+format: "portal-html"
 ---
 
-104.1
-22
-février
-1995
+22 février 1995
 
-Arrêté
-concernant l'adoption du tracé de la limite
+Arrêté concernant l'adoption du tracé de la limite
+
 cantonale dans le lac de Neuchâtel
 
+[^1]
+
+*Etat au<br>24 mai 2006*
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu un rapport du service des mensurations cadastrales, du 13 septembre
-1994;
-sur la proposition du conseiller d'Etat, chef du Département de la gestion
-du territoire,
+
+vu un rapport du service des mensurations cadastrales, du 13 septembre 1994;
+
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du territoire,
+
 arrête:
 
-Article premier Le tracé de la limite cantonale dans le lac de Neuchâtel,
-tel qu'il figure sur le plan au 1:50.000 dressé à Lausanne en août 1983, est
-approuvé. Ledit plan est déposé au service des mensurations cadastrales.
+###### Article premier[^2]
 
-Art. 2
+Le tracé de la limite cantonale dans le lac de Neuchâtel, tel qu'il figure sur le plan au 1:50.000 dressé à Lausanne en août 1983, est approuvé. Ledit plan est déposé au service du cadastre et de la géomatique.
 
-1
+###### Art. 2
 
-Le présent arrêté entre en vigueur avec effet immédiat.
+<sup>1</sup> Le présent arrêté entre en vigueur avec effet immédiat.
 
-2
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-FO 1995 N° 17
-
-1
+[^1]: FO 1995 N° 17
+[^2]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
