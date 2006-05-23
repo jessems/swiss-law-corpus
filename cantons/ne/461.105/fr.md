@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.105"
 title: "Arrêté concernant la protection de la flore"
 lang: "fr"
-version: "1965-07-13"
-source: "https://www.lexfind.ch/tolv/59281/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/59283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11220"
 format: "pdf"
 ---
@@ -17,18 +17,20 @@ juillet
 Arrêté
 concernant la protection de la flore
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la protection de la faune et de la flore, du 24 février
 19641);
-vu le préavis de la commission neuchâteloise pour la protection de la
-nature;
-sur la proposition des conseillers d'Etat, chefs des départements de Police
-et de l'Agriculture,
+vu le préavis de la commission neuchâteloise pour la protection de la nature;
+sur la proposition des conseillers d'Etat, chefs des départements de Police et
+de l'Agriculture,
 arrête:
 
 Article premier 1Il est interdit de cueillir, expédier, transporter, mettre en
-vente, aliéner, acquérir, receler ou aider à écouler plus de dix exemplaires
-à la fois des plantes suivantes:
+vente, aliéner, acquérir, receler ou aider à écouler plus de dix exemplaires à la
+fois des plantes suivantes:
 Petit lis des rochers
 Lis martagon
 Fritillaire
@@ -65,13 +67,6 @@ Gentiana verna, Kochiana, Clusii
 
 Il est interdit de déraciner les plantes mentionnées dans le présent article.
 
-RLN III 600
-1)
-RSN 461.10; actuellement L du 22 juin 1994
-
-1
-
-461.105
 Art. 2 Il est interdit de cueillir, déraciner, expédier, transporter, mettre en
 vente, aliéner, acquérir, receler ou aider à écouler les plantes suivantes:
 Langue de cerf
@@ -83,6 +78,24 @@ Iris des rochers
 Iris d'eau
 Sabot de Vénus
 Ophrys (tous les)
+
+Phyllitis Scolopendrium
+Ceterach officinarum
+Allium Victorialis
+Lilium bulbiferum croceum
+Tulipa silvestris
+Iris germanica
+Iris Pseudacorus
+Cypripedium Calceolus
+Ophrys sp.
+
+RLN III 600
+1)
+RSN 461.10; actuellement L du 22 juin 1994
+
+1
+
+461.105
 Homme pendu
 Orchis bouc
 Orchis vanillé (goutte de sang)
@@ -110,15 +123,6 @@ Aster des Alpes
 Arnica
 Laitue des lieux secs
 
-Phyllitis Scolopendrium
-Ceterach officinarum
-Allium Victorialis
-Lilium bulbiferum croceum
-Tulipa silvestris
-Iris germanica
-Iris Pseudacorus
-Cypripedium Calceolus
-Ophrys sp.
 Aceras anthopophorum
 Loroglossum hircinum
 Nigritella nigra
@@ -138,8 +142,7 @@ Primula farinosa
 Androsace lactea
 Menyanthes trifoliata
 Swertia perennis
-Lithospermum
-purpureocoeruleum
+Lithospermum purpureocoeruleum
 Linaria alpina
 Pinguicula alpina et vulgaris
 Kentranthus angustifolius
@@ -147,71 +150,72 @@ Aster alpinus
 Arnicamontana
 Lactuca perennis
 
-Art. 3 Toute personne se trouvant en possession de plantes mentionnées
-à l'article 2 ou de plus de dix exemplaires d'une des plantes mentionnées à
+Art. 3 Toute personne se trouvant en possession de plantes mentionnées à
+l'article 2 ou de plus de dix exemplaires d'une des plantes mentionnées à
 l'article premier est réputée avoir contrevenu aux dispositions du présent
 arrêté, à moins qu'elle puisse établir qu'il s'agit de plantes cultivées ou
 importées sur le territoire neuchâtelois.
-
-2
-
-461.105
-Art. 4 1Les agents des polices cantonale et communales, le personnel
-forestier, les fonctionnaires de l'inspection cantonale de la chasse et de la
-pêche, les gardes-chasse auxiliaires, les gardes-pêche auxiliaires et les
-gardes des réserves naturelles de faune ou de flore sont chargés de veiller
-à l'application du présent arrêté.
+Art. 42) 1Les agents des polices cantonale et communales, le personnel
+forestier, les fonctionnaires du service de la faune, les gardes-chasse
+auxiliaires, les gardes-pêche auxiliaires et les gardes des réserves naturelles
+de faune ou de flore sont chargés de veiller à l'application du présent arrêté.
 2
 
 Ils sont tenus de prendre toutes mesures utiles pour établir les faits
 constitutifs d'un délit, identifier les délinquants et les dénoncer par voie de
-service au département de l'Agriculture et au ministère public.
+service au Département de la gestion du territoire (ci-après: le département) et
+au ministère public.
 3
 
 Ils ont notamment le droit en tout temps et à toute heure:
 
 a) d'examiner le contenu des sacs de montagne, des gibecières, des
-sacoches et des autres objets destinés à recevoir des plantes, ainsi que
-le contenu des véhicules;
+sacoches et des autres objets destinés à recevoir des plantes, ainsi que le
+contenu des véhicules;
 b) de séquestrer les plantes qui ont donné lieu à une infraction aux
 dispositions du présent arrêté.
-1
 
-Art. 5 Le département de l'Agriculture peut charger certains membres de
-sociétés ayant pour but la protection de la nature de veiller à l'application
-du présent arrêté.
+2)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+461.105
+Art. 53) 1Le département peut charger certains membres de sociétés ayant
+pour but la protection de la nature de veiller à l'application du présent arrêté.
 2
 
 Les intéressés reçoivent une carte de légitimation, dont la possession leur
 confère les droits et les obligations prévus à l'article 4.
-Art. 6 1Dans l'intérêt de la science ou de l'enseignement, le département
-de l'Agriculture peut autoriser des dérogations aux dispositions du présent
-arrêté.
+Art. 64) 1Dans l'intérêt de la science ou de l'enseignement, le département
+peut autoriser des dérogations aux dispositions du présent arrêté.
 2
 
-Le département de l'Agriculture est l'autorité cantonale compétente pour
-2)
-appliquer la législation fédérale relative à la protection de la flore .
-Art. 7 Les dispositions générales du code pénal neuchâtelois3) et les
-dispositions pénales de l'article 3 de la loi concernant la protection de la
-faune et de la flore, du 24 février 19644) sont applicables.
-
+Le département est l'autorité cantonale compétente pour appliquer la
+législation fédérale relative à la protection de la flore5).
+Art. 7 Les dispositions générales du code pénal neuchâtelois6) et les
+dispositions pénales de l'article 3 de la loi concernant la protection de la faune
+et de la flore, du 24 février 19647) sont applicables.
 Art. 8 L'arrêté concernant la protection de la flore neuchâteloise, du 7 mai
 1943, est abrogé.
+Art. 98) Le département de la gestion du territoire est chargé de veiller à
+l'exécution du présent arrêté, qui entre immédiatement en vigueur; il sera
+publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
-2)
 3)
 4)
+5)
+6)
+7)
+8)
 
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Introduit par A du 3 février 1967
 RSN 312.0
 RSN 461.10; actuellement L du 22 juin 1994
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
-
-461.105
-Art. 9 Le département de l'Agriculture est chargé de veiller à l'exécution
-du présent arrêté, qui entre immédiatement en vigueur; il sera publié dans
-la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
-
-4
