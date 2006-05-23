@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.541"
 title: "Arrêté concernant l'éducation routière"
 lang: "fr"
-version: "1981-07-01"
-source: "https://www.lexfind.ch/tolv/62315/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/62317/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11777"
 format: "pdf"
 ---
@@ -17,30 +17,28 @@ avril
 Arrêté
 concernant l'éducation routière
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la législation fédérale sur la circulation routière1);
 vu la loi sur l'enseignement primaire, du 18 novembre 19082);
 vu la loi sur l'enseignement secondaire, du 22 avril 19193);
-4)
-
-vu la loi sur la formation professionnelle, du 17 mai 1938 ;
-sur la proposition des conseillers d'Etat, chefs des départements de Police
-et de l'Instruction publique,
+vu la loi sur la formation professionnelle, du 17 mai 19384);
+sur la proposition des conseillers d'Etat, chefs des départements de Police et
+de l'Instruction publique,
 arrête:
 
 But
 
-Article premier Le présent arrêté fixe les principes de l'éducation routière
-et assure les mesures de coordination nécessaires.
+Article premier Le présent arrêté fixe les principes de l'éducation routière et
+assure les mesures de coordination nécessaires.
 
 Définition
 
-Art. 2 L'éducation routière comprend l'ensemble des mesures visant à
+Art. 2 1L'éducation routière comprend l'ensemble des mesures visant à
 donner aux enfants une instruction théorique et pratique destinée à les
 protéger contre les dangers de la route.
-
-1
-
 2
 
 L'éducation routière complète les programmes d'enseignement des écoles
@@ -54,22 +52,8 @@ obligatoire.
 
 Responsabilité
 
-Art. 4 1Le département de l'Instruction publique est chargé de la
-responsabilité générale de l'éducation routière.
-
-RLN VII 1088
-1)
-RS 741
-2)
-RSN 410.10; actuellement L du 28 mars 1984
-3)
-RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
-4)
-RLN I 694; actuellement L du 22 février 2005 (RSN 414.10)
-
-1
-
-410.541
+Art. 45) 1Le Département de l'éducation, de la culture et des sports est chargé
+de la responsabilité générale de l'éducation routière.
 2
 
 A cet effet, il collabore avec:
@@ -86,103 +70,124 @@ cantonale
 d'éducation
 routière
 
-Art. 5 Au début de chaque période administrative, le Conseil d'Etat
-nomme la commission cantonale d'éducation routière.
+Art. 5 Au début de chaque période administrative, le Conseil d'Etat nomme la
+commission cantonale d'éducation routière.
 
+RLN VII 1088
+1)
+RS 741
+2)
+RSN 410.10; actuellement L du 28 mars 1984
+3)
+RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
+4)
+RLN I 694; actuellement L du 22 février 2005 (RSN 414.10)
+5)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+1
+
+410.541
 Composition
 
-Art. 6
+Art. 66)
 
 1
 
 La commission comprend:
 
-– deux représentants du département de l'Instruction publique, dont l'un
-assure la présidence;
+– deux représentants du Département de l'éducation, de la culture et des
+sports, dont l'un assure la présidence;
 – les commandants de la gendarmerie et des polices des villes;
-– un représentant du service cantonal des automobiles;
+– un représentant du service des automobiles et de la navigation;
 – trois directeurs d'école primaire ou secondaire;
 – quatre membres du corps enseignant proposés par les associations
 professionnelles;
 – quatre représentants des associations d'automobilistes.
 2
 
-Le département de l'Instruction publique assure le secrétariat de la
-commission.
+Le Département de l'éducation, de la culture et des sports assure le
+secrétariat de la commission.
 Compétences
 
-Art. 7 1La commission se prononce sur toute question concernant
-l'éducation routière.
+Art. 7 1La commission se prononce sur toute question concernant l'éducation
+routière.
 2
 
 Elle a notamment les compétences suivantes:
 
 – établir le plan des campagnes d'éducation routière;
-– donner son préavis sur les mesures éducatives à prendre et sur les
-moyens d'enseignement à utiliser.
+– donner son préavis sur les mesures éducatives à prendre et sur les moyens
+d'enseignement à utiliser.
 Commission
 technique
 
-2
+Art. 87) Au début de chaque période administrative, le Département de
+l'éducation, de la culture et des sports nomme une commission technique
+relevant de la commission cantonale d'éducation routière.
 
-Art. 8 Au début de chaque période administrative, le département de
-l'Instruction publique nomme une commission technique relevant de la
-commission cantonale d'éducation routière.
-
-410.541
 Composition
 
-Art. 9 La commission technique comprend:
-– un représentant du département de l'Instruction publique qui en assure
-la présidence;
-– les moniteurs d'éducation routière de la gendarmerie et des polices
-locales des villes.
+Art. 98) La commission technique comprend:
+– un représentant du Département de l'éducation, de la culture et des sports
+qui en assure la présidence;
+– les moniteurs d'éducation routière de la gendarmerie et des polices locales
+des villes.
 
 Compétences
 
-Art. 10 La commission technique traite les problèmes
-d'éducation routière et met en application les décisions prises.
+Art. 10 La commission technique traite les problèmes pratiques d'éducation
+routière et met en application les décisions prises.
 
 Indemnités
 
 Art. 11 Les membres des commissions ont droit, cas échéant, aux
-indemnités de séance et de déplacement conformément aux dispositions
-en vigueur pour les commissions cantonales.
+indemnités de séance et de déplacement conformément aux dispositions en
+vigueur pour les commissions cantonales.
 
 Moniteurs
 
-Art. 12 Les moniteurs d'éducation routière
-rattachés au corps de police dont ils relèvent.
+Art. 12 Les moniteurs d'éducation routière restent organiquement rattachés
+au corps de police dont ils relèvent.
 
 Finances
 
-Art. 13 1Une rubrique particulière pour l'éducation routière est ouverte au
-budget du département de l'Instruction publique.
-
-restent
-
-pratiques
-
-organiquement
+Art. 139) 1Une rubrique particulière pour l'éducation routière est ouverte au
+budget du Département de l'éducation, de la culture et des sports.
+6)
+7)
+8)
+9)
 
 2
 
-Le montant budgeté sert notamment à financer les frais de campagnes de
-la brigade scolaire de la gendarmerie et les frais généraux de matériel
-didactique.
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+410.541
+2
+
+Le montant budgeté sert notamment à financer les frais de campagnes de la
+brigade scolaire de la gendarmerie et les frais généraux de matériel didactique.
 3
 
 Les traitements des moniteurs sont pris en charge par les corps de police
 auxquels ils appartiennent.
 Application
 
-Art. 14 Les départements de Police et de l'instruction publique sont
-chargés de l'application du présent arrêté qui entre en vigueur le 1er juillet
-1981.
+Art. 1410) Le Département de la justice, de la sécurité et des finances et le
+Département de l'éducation, de la culture et des sports sont chargés de
+l'application du présent arrêté qui entre en vigueur le 1er juillet 1981.
 
 Publication
 
 Art. 15 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
+
+10)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
