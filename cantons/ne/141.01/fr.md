@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "141.01"
 title: "Règlement d'exécution de la loi sur les droits politiques"
 lang: "fr"
-version: "2003-02-21"
-source: "https://www.lexfind.ch/tolv/57285/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/57287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10839"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ février
 
 Règlement d'exécution
 de la loi sur les droits politiques (RELDP)
+
+Etat au
+24 mai 2006
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les droits politiques, du 17 octobre 19841);
@@ -38,8 +41,8 @@ c) le sexe;
 d) l'adresse;
 e) la date du dépôt des papiers de légitimation dans la commune et dans le
 canton;
-f) la mention des matières (fédérale, cantonale, communale) dans
-lesquelles l'électrice ou l'électeur a des droits politiques;
+f) la mention des matières (fédérale, cantonale, communale) dans lesquelles
+l'électrice ou l'électeur a des droits politiques;
 g) la mention d'électrice ou d'électeur suisse de l'étranger.
 
 2. Corrections du
@@ -48,20 +51,10 @@ registre
 Art. 2 1La personne qui estime devoir être inscrite ou avoir été radiée à tort
 peut demander en tout temps au Conseil communal d'ajouter son nom au
 registre.
-
-o
-
-FO 2003 N 16
-1)
-RSN 141
-
-1
-
-141.01
 2
 
-Tout électrice ou électeur qui estime qu'une personne a été inscrite à tort
-peut demander en tout temps au Conseil communal de la radier du registre.
+Tout électrice ou électeur qui estime qu'une personne a été inscrite à tort peut
+demander en tout temps au Conseil communal de la radier du registre.
 3
 
 La personne dont l'inscription est contestée est entendue.
@@ -74,36 +67,43 @@ Registre central
 1. Composition du
 registre
 
-Art. 3 Le registre central contient au moins, pour chaque électrice et
-électeur, les données prévues à l'article premier, à l'exception de sa lettre e.
+Art. 3 Le registre central contient au moins, pour chaque électrice et électeur,
+les données prévues à l'article premier, à l'exception de sa lettre e.
 
 2. Corrections du
 registre
 
 Art. 4 1Les dispositions de l'article 2 sont applicables à la correction du
 registre.
+FO 2003 No 16
+1)
+RSN 141
+
+1
+
+141.01
 2
 
-Les corrections du registre doivent être apportées jusqu'au mardi qui
-précède le scrutin à 17 h 00.
+Les corrections du registre doivent être apportées jusqu'au mardi qui précède
+le scrutin à 17 h 00.
 3
 
-Aucune correction ne peut plus être apportée au registre jusqu'à la clôture
-du scrutin.
+Aucune correction ne peut plus être apportée au registre jusqu'à la clôture du
+scrutin.
 3. Modifications
 du registre
 
-Art. 5 1Pour les scrutins fédéraux, les modifications du registre sont prises
-en compte jusqu'au mardi qui précède le scrutin à 17 h 00.
+Art. 5 1Pour les scrutins fédéraux, les modifications du registre sont prises en
+compte jusqu'au mardi qui précède le scrutin à 17 h 00.
 2
 
-Aucune modification ne peut plus être apportée au registre jusqu'à la
-clôture du scrutin.
+Aucune modification ne peut plus être apportée au registre jusqu'à la clôture
+du scrutin.
 Communication
 des cas
 d'interdiction
 
-Art. 6 Le Département de la justice, de la santé et de la sécurité
+Art. 62) Le Département de la justice, de la sécurité et des finances
 communique au Conseil communal les noms des personnes interdites pour
 cause de maladie mentale ou de faiblesse d'esprit, lesquelles ne sont pas
 électrices.
@@ -119,7 +119,7 @@ font la demande et prouvent qu'elles sont capables de discernement.
 2. Département
 compétent
 
-Art. 8 Le Département de la justice, de la santé et de la sécurité (ci-après:
+Art. 83) Le Département de la justice, de la sécurité et des finances (ci-après:
 le département) est le département compétent pour rendre les décisions de
 réintégration des personnes interdites dans le corps électoral.
 
@@ -132,36 +132,46 @@ discernement de la personne interdite.
 
 Le département instruit la demande et statue.
 
-2
-
-141.01
-
 4. Voies de droit
 
-Art. 10 1La décision du département peut faire l'objet d'un recours au
-Tribunal administratif.
+Art. 10 1La décision du département peut faire l'objet d'un recours au Tribunal
+administratif.
 2
 
 La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19792).
+administratives (LPJA), du 27 juin 19794).
 
 CHAPITRE 2
 Scrutin
 Instructions
 administratives
 
-Art. 11 1La chancellerie d'Etat adresse des instructions aux
-administrations communales et aux bureaux électoraux et de dépouillement
-sur la manière de procéder.
+Art. 11 1La chancellerie d'Etat adresse des instructions aux administrations
+communales et aux bureaux électoraux et de dépouillement sur la manière de
+procéder.
 2
 
-Pour les votations et élections communales, la chancellerie d'Etat établit
-des directives en matière de présentation des bulletins de vote et des
-bulletins électoraux afin de permettre notamment une mise sous pli
-centralisée et le dépouillement par des moyens de traitement électronique
-de données.
-Matériel de vote et Art. 12 1Le Conseil communal veille à ce que les locaux de vote soient
+Pour les votations et élections communales, la chancellerie d'Etat établit des
+directives en matière de présentation des bulletins de vote et des bulletins
+électoraux afin de permettre notamment une mise sous pli centralisée et le
+dépouillement par des moyens de traitement électronique de données.
+
+2)
+3)
+4)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 152.130
+
+141.01
+Matériel de vote et Art. 12 1Le Conseil communal veille à ce que les locaux de
 des locaux de vote pourvus de tout le matériel nécessaire pour les scrutins.
+
+vote soient
+
 2
 
 Sont indispensables:
@@ -171,10 +181,10 @@ b) une urne destinée à recevoir les enveloppes de vote timbrées.
 3
 
 Le Conseil communal veille à ce que les bulletins de vote et les bulletins
-électoraux, les enveloppes de vote, la documentation relative au scrutin
-ainsi que le nombre nécessaire d'exemplaires des dispositions légales en
-matière de scrutin soient à disposition du bureau de vote dans les locaux de
-vote, avec les formules de procès-verbal.
+électoraux, les enveloppes de vote, la documentation relative au scrutin ainsi
+que le nombre nécessaire d'exemplaires des dispositions légales en matière
+de scrutin soient à disposition du bureau de vote dans les locaux de vote, avec
+les formules de procès-verbal.
 Carte de vote et
 duplicata
 
@@ -182,27 +192,17 @@ Art. 13 Le bureau de vote ne délivre pas de carte de vote ou de duplicata.
 
 Frais postaux
 
-Art. 14 La contribution financière équitable due par les communes ou par
-les syndicats intercommunaux pour les scrutins communaux et les scrutins
-des syndicats intercommunaux est fixée à 60% des frais postaux qu'ils
-génèrent si aucun objet fédéral ou cantonal n'est soumis au scrutin.
+Art. 14 La contribution financière équitable due par les communes ou par les
+syndicats intercommunaux pour les scrutins communaux et les scrutins des
+syndicats intercommunaux est fixée à 60% des frais postaux qu'ils génèrent si
+aucun objet fédéral ou cantonal n'est soumis au scrutin.
 
-2)
-
-RSN 152.130
-
-3
-
-141.01
 Heures
 d'ouverture du
 scrutin
-
-Art. 15 Le scrutin doit être ouvert le dimanche de 10 h 00 à 12 h 00 au
-moins.
-
 Police du scrutin
 
+Art. 15 Le scrutin doit être ouvert le dimanche de 10 h 00 à 12 h 00 au moins.
 Art. 16 1La présidente ou le président de chaque bureau de vote exerce la
 police des opérations auxquelles il préside.
 2
@@ -217,11 +217,8 @@ persistent à donner les signes d'approbation ou d'improbation ou à troubler
 l'ordre, de quelque manière que ce soit.
 4
 
-Les mesures prises sont consignées au procès-verbal et
-contrevenantes et les contrevenants dénoncés au ministère public.
-
-les
-
+Les mesures prises sont consignées au procès-verbal et les contrevenantes
+et les contrevenants dénoncés au ministère public.
 5
 
 En cas de besoin, la présidente ou le président fait appel aux organes de la
@@ -239,18 +236,21 @@ recueillir son vote qui est remis au bureau électoral pour être déposé dans
 l'urne.
 2
 
-L'électrice ou l'électeur que des infirmités empêchent d'accomplir lui-même
-les actes nécessaires à l'exercice de son droit de vote peut se faire assister,
-à son domicile ou au local de vote, par deux membres au moins du bureau
-électoral.
+L'électrice ou l'électeur que des infirmités empêchent d'accomplir lui-même les
+actes nécessaires à l'exercice de son droit de vote peut se faire assister, à son
+domicile ou au local de vote, par deux membres au moins du bureau électoral.
 3
 
-La présidente ou le président du bureau électoral procède aux
-désignations nécessaires.
+La présidente ou le président du bureau électoral procède aux désignations
+nécessaires.
 Duplicata
 
 Art. 18 1Le duplicata d'une carte de vote est une nouvelle carte de vote
 imprimée spécialement avec un nouveau numéro.
+
+3
+
+141.01
 2
 
 Il est imprimé par la commune.
@@ -261,17 +261,13 @@ Il remplace et annule la carte de vote perdue ou contenant des indications
 erronées.
 4
 
-Le duplicata n'est délivré qu'à la condition que l'électrice ou l'électeur n'ait
-pas encore exercé son droit de vote.
-
-4
-
-141.01
+Le duplicata n'est délivré qu'à la condition que l'électrice ou l'électeur n'ait pas
+encore exercé son droit de vote.
 5
 
 L'électrice ou l'électeur peut obtenir, sur présentation d'un document
-d'identité, un duplicata auprès de sa commune de domicile pendant les
-heures d’ouverture des guichets.
+d'identité, un duplicata auprès de sa commune de domicile pendant les heures
+d’ouverture des guichets.
 
 CHAPITRE 3
 Gestion communale des votes par correspondance
@@ -279,21 +275,21 @@ Ouverture de
 l'enveloppe de
 transmission
 
-Art. 19 1Le Conseil communal est responsable de l'ouverture des
-enveloppes de transmission du vote par correspondance.
+Art. 19 1Le Conseil communal est responsable de l'ouverture des enveloppes
+de transmission du vote par correspondance.
 2
 
-Les enveloppes de vote accompagnées d'une carte de vote ne contenant
-pas la signature et/ou la date de naissance ne sont pas prises en compte.
+Les enveloppes de vote accompagnées d'une carte de vote ne contenant pas
+la signature et/ou la date de naissance ne sont pas prises en compte.
 3
 
-Ces enveloppes sont mises en paquet distinct et transmises au président
-ou à la présidente du bureau de dépouillement.
+Ces enveloppes sont mises en paquet distinct et transmises au président ou à
+la présidente du bureau de dépouillement.
 4
 
-Le Conseil communal prend toutes les mesures nécessaires pour
-permettre aux chancelleries communales ou aux administratrices et
-administrateurs communaux d'effectuer cette tâche en toute sécurité.
+Le Conseil communal prend toutes les mesures nécessaires pour permettre
+aux chancelleries communales ou aux administratrices et administrateurs
+communaux d'effectuer cette tâche en toute sécurité.
 Conservation
 
 Art. 20 1Le matériel de vote contenu dans les enveloppes de transmission
@@ -305,13 +301,12 @@ vote.
 Urne du vote par
 correspondance
 
-Art. 21 1Les votes par correspondance sont déposés dans une urne
-spéciale distincte des urnes des locaux de vote.
+Art. 21 1Les votes par correspondance sont déposés dans une urne spéciale
+distincte des urnes des locaux de vote.
 2
 
 Dès l'ouverture du scrutin et jusqu'aux opérations de dépouillement, la
-conservation de l'urne doit se faire dans des conditions de sécurité
-adéquates.
+conservation de l'urne doit se faire dans des conditions de sécurité adéquates.
 3
 
 L'urne ne peut être entreposée dans l'un des locaux de vote.
@@ -326,31 +321,30 @@ Bureaux
 identiques
 
 Art. 22 1La demande d'autorisation de désigner les mêmes personnes en
-qualité de membre du bureau électoral et du bureau de dépouillement doit
-
-5
-
-141.01
-être adressée au Conseil d'Etat au plus tard dix jours après la publication de
-l'arrêté de convocation des électrices et des électeurs.
+qualité de membre du bureau électoral et du bureau de dépouillement doit être
+adressée au Conseil d'Etat au plus tard dix jours après la publication de l'arrêté
+de convocation des électrices et des électeurs.
 2
 
-Aucune autorisation ne sera donnée pour les élections fédérales,
-cantonales et communales.
+Aucune autorisation ne sera donnée pour les élections fédérales, cantonales
+et communales.
 Participation de
 l'administration
 communale
 
+4
+
 Art. 23 Un membre au moins de l'administration communale ayant les
 connaissances nécessaires doit faire partie du bureau de dépouillement.
 
+141.01
 Dispense de
 participer aux
 bureaux
 
 Art. 24 1Les personnes empêchées de participer aux bureaux doivent
-adresser une demande motivée de dispense au Conseil communal au
-moins dix jours avant la date du scrutin, accompagnée de justificatifs.
+adresser une demande motivée de dispense au Conseil communal au moins
+dix jours avant la date du scrutin, accompagnée de justificatifs.
 2
 
 Seuls des motifs impérieux sont pris en considération.
@@ -359,8 +353,7 @@ Pluralité des
 locaux de vote
 
 Art. 25 1Lorsqu'il y a plusieurs locaux de vote dans une commune, la
-présidente ou le président du bureau général dirige le scrutin au local
-principal.
+présidente ou le président du bureau général dirige le scrutin au local principal.
 2
 
 Pour chaque local de vote, un membre du bureau est chargé de diriger les
@@ -373,14 +366,14 @@ avant le commencement des opérations dans le local de vote qui leur est
 attribué.
 2
 
-La présidente ou le président du local principal, respectivement le membre
-qui assume cette fonction dans les autres locaux, informe les membres sur
-le déroulement des opérations et leurs tâches respectives.
+La présidente ou le président du local principal, respectivement le membre qui
+assume cette fonction dans les autres locaux, informe les membres sur le
+déroulement des opérations et leurs tâches respectives.
 Organisation du
 bureau électoral
 
-Art. 27 1Le bureau électoral ou ses sections, s'il y a plusieurs locaux de
-vote, peuvent se diviser en groupes pour la direction et la surveillance des
+Art. 27 1Le bureau électoral ou ses sections, s'il y a plusieurs locaux de vote,
+peuvent se diviser en groupes pour la direction et la surveillance des
 opérations.
 2
 
@@ -395,10 +388,6 @@ votes au bureau de vote et pour les votes recueillis à domicile.
 Les urnes font l'objet d'une surveillance appropriée déterminée par la
 présidente ou le président du local principal ou le membre qui assume cette
 fonction dans les autres locaux.
-
-6
-
-141.01
 Apposition des
 scellés
 
@@ -417,20 +406,26 @@ précises et déclare clos le scrutin.
 Il est interdit de voter, une fois cette clôture prononcée.
 
 Information du
-Art. 31 Le Conseil communal peut réunir les membres des bureaux avant
-Conseil communal le jour du scrutin pour leur donner des instructions.
+Conseil communal
+
+Art. 31 Le Conseil communal peut réunir les membres des bureaux avant le
+jour du scrutin pour leur donner des instructions.
 
 Réunion des
 bureaux de
 dépouillement
 
-Art. 32 1Les membres du bureau de dépouillement se réunissent au local
-de dépouillement à l'heure fixée par la commune pour pouvoir commencer
-les opérations de dépouillement de l'urne des votes par correspondance.
+Art. 32 1Les membres du bureau de dépouillement se réunissent au local de
+dépouillement à l'heure fixée par la commune pour pouvoir commencer les
+opérations de dépouillement de l'urne des votes par correspondance.
 2
 
 La présidente ou le président informe les membres sur le déroulement des
 opérations et leurs tâches respectives.
+
+5
+
+141.01
 Publicité du
 dépouillement
 
@@ -444,42 +439,38 @@ Transfert des
 urnes
 
 Art. 34 1L'urne des votes par correspondance est transférée, scellée et
-accompagnée par deux membres du bureau, dans le local de dépouillement
-à l'heure fixée pour le dépouillement.
+accompagnée par deux membres du bureau, dans le local de dépouillement à
+l'heure fixée pour le dépouillement.
 2
 
 Les urnes provenant des locaux de vote sont transférées, scellées et
-accompagnées par deux membres du bureau, dans le local de
-dépouillement dès la clôture du scrutin.
+accompagnées par deux membres du bureau, dans le local de dépouillement
+dès la clôture du scrutin.
 3
 
-Avant que le dépouillement des urnes provenant des locaux de vote ne
-puisse commencer, le bureau de dépouillement descelle ces urnes et
-mélange leur contenu à celui de l'urne du local principal.
-Dépouillement des Art. 35 Le dépouillement des votes par correspondance intervenant avant
+Avant que le dépouillement des urnes provenant des locaux de vote ne puisse
+commencer, le bureau de dépouillement descelle ces urnes et mélange leur
+contenu à celui de l'urne du local principal.
+Dépouillement des Art. 35 Le dépouillement des votes par correspondance intervenant avant la
 votes par
-la clôture du scrutin doit se faire au local de dépouillement.
+clôture du scrutin doit se faire au local de dépouillement.
 correspondance
 1. Lieu
-
-7
-
-141.01
 2. Mesures de
 sécurité
 
-Art. 36 1La présidente ou le président prend toutes les mesures de
-sécurité pour garantir la confidentialité du scrutin et exclure toute manœuvre
-pouvant l'influencer.
+Art. 36 1La présidente ou le président prend toutes les mesures de sécurité
+pour garantir la confidentialité du scrutin et exclure toute manœuvre pouvant
+l'influencer.
 2
 
 Elle ou il fait notamment en sorte que:
 
 a) toutes communications individuelles avec l'extérieur depuis le local de
 dépouillement soient rendues impossibles;
-b) les membres ne puissent sortir du local de dépouillement avant la clôture
-du scrutin, sous réserve d'exceptions dont il ou elle règle les modalités
-de cas en cas.
+b) les membres ne puissent sortir du local de dépouillement avant la clôture du
+scrutin, sous réserve d'exceptions dont il ou elle règle les modalités de cas
+en cas.
 3
 
 Après la mise en place de ces mesures de sécurité, le dépouillement des
@@ -491,9 +482,9 @@ Art. 37 1Les enveloppes non timbrées qui se trouvent dans les urnes sont
 écartées et ne sont pas prises en compte.
 2
 
-Les bulletins électoraux ou de vote non contenus dans une enveloppe de
-vote ainsi que tous autres documents étrangers au vote trouvés dans les
-urnes sont également écartés et ne sont pas pris en compte.
+Les bulletins électoraux ou de vote non contenus dans une enveloppe de vote
+ainsi que tous autres documents étrangers au vote trouvés dans les urnes sont
+également écartés et ne sont pas pris en compte.
 3
 
 Après ce contrôle, il est procédé au dépouillement des enveloppes de vote.
@@ -512,11 +503,14 @@ Art. 39 Sauf instruction contraire de la chancellerie d'Etat, le dépouillement
 commence, en cas de scrutins multiples, par les objets fédéraux, puis
 cantonaux et enfin communaux.
 
+6
+
+141.01
 Procédure de
 dépouillement
 
-Art. 40 1Dans le dépouillement des bulletins, on commence par déterminer
-le nombre total de ceux-ci pour chacune des votations ou élections.
+Art. 40 1Dans le dépouillement des bulletins, on commence par déterminer le
+nombre total de ceux-ci pour chacune des votations ou élections.
 2
 
 Les bulletins sont ensuite divisés en trois groupes:
@@ -526,63 +520,57 @@ b) les bulletins nuls;
 c) les bulletins valables.
 3
 
-Les bulletins douteux sont soumis au bureau de dépouillement, qui décide
-de leur sort à la majorité de ses membres présents.
-
-8
-
-141.01
+Les bulletins douteux sont soumis au bureau de dépouillement, qui décide de
+leur sort à la majorité de ses membres présents.
 Détermination des
 résultats
 
-Art. 41 Le bureau de dépouillement procède ensuite à la détermination
-des résultats.
+Art. 41 Le bureau de dépouillement procède ensuite à la détermination des
+résultats.
 
 Procès-verbal
 
-Art. 42 1Le bureau établit le procès-verbal du scrutin, en deux
-exemplaires, sur la formule officielle établie par la chancellerie d'Etat.
+Art. 42 1Le bureau établit le procès-verbal du scrutin, en deux exemplaires,
+sur la formule officielle établie par la chancellerie d'Etat.
 2
 
 En matière fédérale, le procès-verbal est dressé en trois exemplaires.
 
 3
 
-Le procès-verbal est signé par tous les membres des bureaux électoral et
-de dépouillement.
+Le procès-verbal est signé par tous les membres des bureaux électoral et de
+dépouillement.
 4
 
-Si des membres des bureaux ont des remarques à formuler sur le contenu
-du procès-verbal, ils peuvent les y faire consigner.
+Si des membres des bureaux ont des remarques à formuler sur le contenu du
+procès-verbal, ils peuvent les y faire consigner.
 5
 
-Sont mentionnées au procès-verbal les observations des bureaux relatives
-au droit de vote de certains électeurs ou certaines électrices et aux
-autorisations de sortir du local de dépouillement, ainsi que les décisions
-relatives à la validité des bulletins douteux, le tout accompagné d'une brève
-motivation.
+Sont mentionnées au procès-verbal les observations des bureaux relatives au
+droit de vote de certains électeurs ou certaines électrices et aux autorisations
+de sortir du local de dépouillement, ainsi que les décisions relatives à la
+validité des bulletins douteux, le tout accompagné d'une brève motivation.
 6
 
 Le procès-verbal énonce en outre:
 
 a) la date et l'objet du scrutin;
 b) les noms des membres du bureau;
-c) les résultats des opérations conformément à la loi sur les droits
-politiques;
+c) les résultats des opérations conformément à la loi sur les droits politiques;
 d) les noms des membres des bureaux qui ont fait défaut ou qui se sont
 éloignés sans autorisation.
 Dénonciation
 
 Art. 43 La chancellerie d'Etat est chargée de dénoncer les infractions
-signalées dans les procès-verbaux ou parvenues à sa connaissance par
-tout autre moyen.
+signalées dans les procès-verbaux ou parvenues à sa connaissance par tout
+autre moyen.
 
 Transmission des
 résultats
 
 Art. 44 1Le bureau de dépouillement transmet les résultats du scrutin à la
-chancellerie d'Etat par Intranet, dans la mesure où la commune est reliée
-au Nœud cantonal, dès que le dépouillement est terminé.
+chancellerie d'Etat par Intranet, dans la mesure où la commune est reliée au
+Nœud cantonal, dès que le dépouillement est terminé.
 2
 
 Les résultats du scrutin sont transmis téléphoniquement par le bureau de
@@ -590,17 +578,17 @@ dépouillement pour les autres communes.
 Transmission du
 matériel de vote
 
-Art. 45 1Le bureau de dépouillement adresse immédiatement un
-exemplaire du procès-verbal du scrutin à la chancellerie d'Etat, deux en
-matière fédérale, avec les annexes s'il y a lieu.
-
-9
-
-141.01
+Art. 45 1Le bureau de dépouillement adresse immédiatement un exemplaire
+du procès-verbal du scrutin à la chancellerie d'Etat, deux en matière fédérale,
+avec les annexes s'il y a lieu.
 2
 
 Un exemplaire du procès-verbal du scrutin est remis au Conseil communal
 pour être versé aux archives communales.
+
+7
+
+141.01
 3
 
 Le Conseil communal adresse sans délai à la chancellerie d'Etat, sous pli
@@ -608,10 +596,9 @@ scellé, les bulletins de vote ainsi que les bulletins électoraux agrafés aux
 enveloppes de vote.
 4
 
-Les communes conservent les cartes de vote et les enveloppes de vote
-non prises en compte jusqu'à l'expiration du délai de recours et elles
-peuvent ensuite les détruire, avec l'accord préalable de la chancellerie
-d'Etat.
+Les communes conservent les cartes de vote et les enveloppes de vote non
+prises en compte jusqu'à l'expiration du délai de recours et elles peuvent
+ensuite les détruire, avec l'accord préalable de la chancellerie d'Etat.
 5
 
 Les communes peuvent détruire immédiatement les enveloppes de
@@ -619,8 +606,8 @@ transmission.
 6
 
 Les bulletins blancs et ceux qui ont été déclarés nuls, ainsi que les
-enveloppes les concernant, sont mis en paquets distincts pour chaque
-scrutin et pourvus d'une indication appropriée.
+enveloppes les concernant, sont mis en paquets distincts pour chaque scrutin
+et pourvus d'une indication appropriée.
 
 CHAPITRE 5
 Elections
@@ -630,52 +617,70 @@ Contenu de la liste Art. 46
 
 Chaque liste doit contenir:
 
-a) la dénomination dont l'usage exclusif et durable a été obtenu
+a) la dénomination
 préalablement;
+
+dont
+
+l'usage
+
+exclusif
+
+et
+
+durable
+
+a
+
+été
+
+obtenu
+
 b) les noms, prénoms, année de naissance, origine, profession et adresse
 exacte des candidats;
 c) le cas échéant, l'indication de l'apparentement.
 2
 
-Le Conseil communal valide les listes avant leur dépôt à la chancellerie
-d'Etat.
+Le Conseil communal valide les listes avant leur dépôt à la chancellerie d'Etat.
+
 Contenu des
 bulletins
 électoraux
 
-Art. 47 1Les bulletins électoraux reproduisant des listes doivent contenir
-au moins:
-a) la dénomination et le numéro d'ordre attribués par la chancellerie d'Etat
-ou le Conseil communal;
+Art. 47
+moins:
+
+1
+
+Les bulletins électoraux reproduisant des listes doivent contenir au
+
+a) la dénomination et le numéro d'ordre attribués par la chancellerie d'Etat ou
+le Conseil communal;
 b) s'il y a lieu l'indication de l'apparentement;
 c) les noms et prénoms des candidats.
 2
 
 Les bulletins manuscrits sont écrits en entier de la main de l'électrice ou de
 l'électeur sur une feuille de papier dont le recto et le verso sont vierges.
-10
-
-141.01
-
 Affichage
 
-Art. 48 Le Conseil communal attribue les panneaux d'affichage, en
-nombre égal et dans des situations comparables, à chaque parti ou
-groupement d'électrices ou d'électeurs ayant déposé une liste.
+Art. 48 Le Conseil communal attribue les panneaux d'affichage, en nombre
+égal et dans des situations comparables, à chaque parti ou groupement
+d'électrices ou d'électeurs ayant déposé une liste.
 
 Bulletins
 identiques
 
-Art. 49 Les bulletins qui, sur le même objet, figurent à plusieurs
-exemplaires dans une enveloppe, sont identiques s'ils portent les noms des
-mêmes candidats, quel que soit leur ordre ou la dénomination du bulletin.
+Art. 49 Les bulletins qui, sur le même objet, figurent à plusieurs exemplaires
+dans une enveloppe, sont identiques s'ils portent les noms des mêmes
+candidats, quel que soit leur ordre ou la dénomination du bulletin.
 
 Commission
 chargée du tirage
 au sort
 
-Art. 50 1La chancellerie d'Etat procède à la désignation des trois membres
-de la commission chargée du tirage au sort.
+Art. 50 1La chancellerie d'Etat procède à la désignation des trois membres de
+la commission chargée du tirage au sort.
 2
 
 Elle les choisit parmi les membres du bureau du Grand Conseil sortant.
@@ -685,19 +690,22 @@ Elle les choisit parmi les membres du bureau du Grand Conseil sortant.
 Au besoin, la commission se réunit pour procéder au tirage au sort dès que
 les contrôles de vérification sont terminés.
 
+8
+
+141.01
 CHAPITRE 6
 Initiative, référendum et motion populaire
 Renseignements
 
-Art. 51 La chancellerie d'Etat et les communes renseignent les électrices
-et les électeurs qui en font la demande sur leurs droits et obligations en
-matière d'initiative, de référendum et de motion populaire.
+Art. 51 La chancellerie d'Etat et les communes renseignent les électrices et
+les électeurs qui en font la demande sur leurs droits et obligations en matière
+d'initiative, de référendum et de motion populaire.
 
 Certificat de dépôt
 
-Art. 52 Le certificat de dépôt de signatures pour attestation auprès du
-Conseil communal indique la date du dépôt, l'identité du déposant ou de la
-déposante et le nombre provisoire des signatures.
+Art. 52 Le certificat de dépôt de signatures pour attestation auprès du Conseil
+communal indique la date du dépôt, l'identité du déposant ou de la déposante
+et le nombre provisoire des signatures.
 
 Refus de
 l'attestation
@@ -714,13 +722,8 @@ g) absence de signature manuscrite;
 h) date de naissance erronée.
 2
 
-L'administration communale indique sur chaque liste le nombre de
-signatures valables et le nombre des signatures nulles. L'attestation est
-datée et signée.
-11
-
-141.01
-
+L'administration communale indique sur chaque liste le nombre de signatures
+valables et le nombre des signatures nulles. L'attestation est datée et signée.
 Elimination des
 défauts de
 l'attestation
@@ -745,8 +748,12 @@ restituées ni consultées.
 
 Initiative et contreprojet
 
-Art. 56 Lorsqu'une initiative et un contre-projet sont soumis ensemble au
-vote du peuple, les questions sont posées de la façon suivante:
+Art. 56 Lorsqu'une initiative et un contre-projet sont soumis ensemble au vote
+du peuple, les questions sont posées de la façon suivante:
+
+9
+
+141.01
 
 Réponse "oui" ou "non"
 1. Acceptez-vous l'initiative populaire
@@ -758,35 +765,37 @@ Grand Conseil * "..................................." ?
 ( * le cas échéant, le contre-projet du
 Conseil général)
 
-12
-
-141.01
-
 Initiative
 
 Contre-projet
 
 3. Question subsidiaire:
 Si le peuple accepte à la fois
-l'initiative et le contre-projet,
-est-ce l'initiative ou le contreprojet qui doit entrer en
-vigueur?
-Exprimez votre choix en
-mettant une croix dans la
-case qui convient ainsi:
+l'initiative et le contre-projet, estce l'initiative ou le contre-projet
+qui doit entrer en vigueur?
+Exprimez votre choix en mettant
+une croix dans la case qui
+convient ainsi:
 
-ATTENTION: Vous pouvez répondre par "oui" ou par "non" aux questions 1
-et 2. Toutefois, vous ne devez cocher qu'une seule case à la
-question 3, faute de quoi l'on considérerait que vous n'avez
-pas répondu à cette question.
+ATTENTION: Vous pouvez répondre par "oui" ou par "non" aux questions 1 et
+2. Toutefois, vous ne devez cocher qu'une seule case à la
+question 3, faute de quoi l'on considérerait que vous n'avez pas
+répondu à cette question.
 
 CHAPITRE 7
 Dispositions finales
 Abrogation
 
-Art. 57 Le règlement d'exécution de la loi sur les droits politiques, du 15
-mai 19853), est abrogé.
+Art. 57 Le règlement d'exécution de la loi sur les droits politiques, du 15 mai
+19855), est abrogé.
 
+5)
+
+10
+
+RLN XI 123
+
+141.01
 Approbation
 
 Art. 58 Le présent règlement doit être approuvé par la Confédération.
@@ -803,90 +812,186 @@ neuchâteloise.
 
 Règlement approuvé par la Confédération le 21 février 2003.
 
-3)
-
-RLN XI 123
-
-13
+11
 
 141.01
 Règlement d'exécution de la loi sur les droits politiques
-
 TABLE DES MATIERES
+
 Article
-CHAPITRE PREMIER – Registres des électrices et des électeurs
-Registre électoral communal
-1. Composition du registre ....................................................................... 1
-2. Corrections du registre ........................................................................ 2
+
+CHAPITRE 1
+
+Registres des électrices et des électeurs
+
+Registre électoral communal ................................................................
+1. Composition du registre ...................................................................
+2. Corrections du registre ....................................................................
 Registre central
-1. Composition du registre ....................................................................... 3
-2. Corrections du registre ........................................................................ 4
-3. Modifications du registre ...................................................................... 5
-Communication des cas d'interdiction ...................................................... 6
-Réintégration par suite d'interdiction
-1. Principe ............................................................................................... 7
-2. Département compétent ...................................................................... 8
-3. Procédure ............................................................................................ 9
-4. Voies de droit ...................................................................................... 10
-CHAPITRE 2 – Scrutin
-Instructions administratives ..................................................................... 11
-Matériel de vote et des locaux de vote .................................................... 12
-Carte de vote et duplicata ........................................................................ 13
-Frais postaux ........................................................................................... 14
-Heures d'ouverture du scrutin .................................................................. 15
-Police du scrutin ...................................................................................... 16
-Vote des personnes âgées, malades ou handicapées ............................. 17
-Duplicata ................................................................................................. 18
-CHAPITRE 3 – Gestion communale des votes par correspondance
-Ouverture de l'enveloppe de transmission ............................................... 19
-Conservation ........................................................................................... 20
-Urne du vote par correspondance ........................................................... 21
-CHAPITRE 4 – Fonctionnement des bureaux électoraux et de
-dépouillement
-Bureaux identiques .................................................................................. 22
-Participation de l'administration communale ............................................ 23
-Dispense de participer aux bureaux ........................................................ 24
-Pluralité des locaux de vote ..................................................................... 25
-Réunion du bureau électoral .................................................................... 26
-Organisation du bureau électoral ............................................................. 27
-Urnes ...................................................................................................... 28
-Apposition des scellés ............................................................................. 29
-Clôture du scrutin .................................................................................... 30
-Information du Conseil communal ........................................................... 31
+1.Composition du registre .....................................................................
+2. Corrections du registre ....................................................................
+3. Modifications du registre ..................................................................
+Communication des cas d'interdiction ..................................................
+Réintégration par suite d'interdiction ....................................................
+1. Principe ............................................................................................
+2. Département compétent ..................................................................
+3. Procédure ........................................................................................
+4. Voies de droit ...................................................................................
+
+CHAPITRE 2
+
+11
+12
+13
 14
+15
+16
+17
+18
+
+19
+20
+21
+
+Fonctionnement des bureaux électoraux et
+de dépouillement
+
+Bureaux identiques ...............................................................................
+Participation de l'administration communale ........................................
+Dispense de participer aux bureaux .....................................................
+Pluralité des locaux de vote ..................................................................
+Réunion du bureau électoral ................................................................
+Organisation du bureau électoral .........................................................
+Urnes ....................................................................................................
+Apposition des scellés ..........................................................................
+Clôture du scrutin .................................................................................
+Information du Conseil communal ........................................................
+Réunion des bureaux de dépouillement ...............................................
+Publicité du dépouillement ....................................................................
+
+12
+
+7
+8
+9
+10
+
+Gestion communale des votes par
+correspondance
+
+Ouverture de l'enveloppe de transmission ...........................................
+Conservation ........................................................................................
+Urne du vote par correspondance ........................................................
+
+CHAPITRE 4
+
+3
+4
+5
+6
+
+Scrutin
+
+Instructions administratives ..................................................................
+Matériel de vote et des locaux de vote .................................................
+Carte de vote et duplicata .....................................................................
+Frais postaux ........................................................................................
+Heures d'ouverture du scrutin ..............................................................
+Police du scrutin ...................................................................................
+Vote des personnes âgées, malades ou handicapées .........................
+Duplicata ...............................................................................................
+
+CHAPITRE 3
+
+1
+2
+
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
 
 141.01
-Réunion des bureaux de dépouillement ................................................... 32
-Publicité du dépouillement ....................................................................... 33
-Transfert des urnes ................................................................................. 34
+Transfert des urnes ..............................................................................
 Dépouillement des votes par correspondance
-1. Lieu ..................................................................................................... 35
-2. Mesures de sécurité ............................................................................ 36
-Non-prise en compte d'un vote ................................................................ 37
-Local de dépouillement ............................................................................ 38
-Ordre du dépouillement ........................................................................... 39
-Procédure de dépouillement .................................................................... 40
-Détermination des résultats ..................................................................... 41
-Procès-verbal .......................................................................................... 42
-Dénonciation ........................................................................................... 43
-Transmission des résultats ...................................................................... 44
-Transmission du matériel de vote ............................................................ 45
-CHAPITRE 5 – Elections
-Contenu de la liste ................................................................................... 46
-Contenu des bulletins électoraux ............................................................. 47
-Affichage ................................................................................................. 48
-Bulletins identiques ................................................................................. 49
-Commission chargée du tirage au sort .................................................... 50
-CHAPITRE 6 – Initiative, référendum et motion populaire
-Renseignements ..................................................................................... 51
-Certificat de dépôt ................................................................................... 52
-Refus de l'attestation ............................................................................... 53
-Elimination des défauts de l'attestation .................................................... 54
-Listes de signatures ................................................................................. 55
-Initiative et contre-projet .......................................................................... 56
-CHAPITRE 7 – Dispositions finales
-Abrogation ...............................................................................................57
-Approbation .............................................................................................58
-Entrée en vigueur et publication ..............................................................59
+1. Lieu ..................................................................................................
+2. Mesures de sécurité ........................................................................
+Non-prise en compte d'un vote .............................................................
+Local de dépouillement .........................................................................
+Ordre du dépouillement ........................................................................
+Procédure de dépouillement .................................................................
+Détermination des résultats ..................................................................
+Procès-verbal .......................................................................................
+Dénonciation .........................................................................................
+Transmission des résultats ...................................................................
+Transmission du matériel de vote .........................................................
 
-15
+CHAPITRE 5
+
+46
+47
+48
+49
+50
+
+Initiative, référendum et motion populaire
+
+Renseignements ...................................................................................
+Certificat de dépôt ................................................................................
+Refus de l'attestation ............................................................................
+Elimination des défauts de l'attestation ................................................
+Listes de signatures ..............................................................................
+Initiative et contre-projet .......................................................................
+
+CHAPITRE 7
+
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+
+Elections
+
+Contenu de la liste ................................................................................
+Contenu des bulletins électoraux .........................................................
+Affichage ...............................................................................................
+Bulletins identiques ...............................................................................
+Commission chargée du tirage au sort .................................................
+
+CHAPITRE 6
+
+34
+
+51
+52
+53
+54
+55
+56
+
+Dispositions finales
+
+Abrogation ............................................................................................
+Approbation ..........................................................................................
+Entrée en vigueur et publication ...........................................................
+
+57
+58
+59
+
+13
