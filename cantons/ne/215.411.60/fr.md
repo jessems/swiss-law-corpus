@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.60"
 title: "Arrêté concernant le tarif des émoluments fixes du registre foncier"
 lang: "fr"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/61561/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/61563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11632"
 format: "pdf"
 ---
@@ -18,13 +18,16 @@ Arrêté
 concernant le tarif des émoluments fixes
 du registre foncier
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 954 du code civil suisse (CC)1) et 104 de la loi cantonale
 concernant l'introduction du code civil suisse, du 22 mars 19102);
-vu la loi concernant le tarif des émoluments du registre foncier, du
-25 janvier 19883);
-sur la proposition de la conseillère d'Etat, cheffe du Département de la
-justice, de la santé et de la sécurité,
+vu la loi concernant le tarif des émoluments du registre foncier, du 25 janvier
+19883);
+sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
+de la santé et de la sécurité,
 arrête:
 
 CHAPITRE PREMIER
@@ -32,24 +35,36 @@ Dispositions générales
 Principe
 
 Article premier 1Les offices du registre foncier et le service du registre
-foncier prélèvent les émoluments fixes arrêtés par le présent tarif. Ils y
-ajoutent le montant des débours.
+foncier prélèvent les émoluments fixes arrêtés par le présent tarif. Ils y ajoutent
+le montant des débours.
 2
 
 Les émoluments et les débours sont dus par le requérant.
 
 Perception
 
-Art. 2 1Les émoluments fixes et les débours sont perçus par le
-conservateur qui en inscrit le montant, soit au pied du double de la
-réquisition d'inscription qui sera remise au requérant, soit sur l'expédition de
-l'acte. Une facture est établie.
+Art. 2 1Les émoluments fixes et les débours sont perçus par le conservateur
+qui en inscrit le montant, soit au pied du double de la réquisition d'inscription
+qui sera remise au requérant, soit sur l'expédition de l'acte. Une facture est
+établie.
 2
 
 Le conservateur délivre les actes, les extraits, les attestations ou tout autre
 document au requérant. Le paiement des émoluments et débours s'effectue
 dans les 30 jours. A défaut, les articles 80, alinéa 2, de la loi fédérale sur la
-poursuite pour dettes et la faillite (LP), du 11 avril 18894), 4 du présent
+poursuite pour dettes et la faillite (LP), du 11 avril 18894), 4 du présent arrêté et
+6 de la loi concernant le tarif des émoluments du registre foncier, du 25 janvier
+1988, sont applicables.
+Calcul
+
+Art. 3 Si un acte entraîne plusieurs opérations soumises chacune à un
+émolument ou si un acte tombe sous le coup de plusieurs dispositions du
+présent tarif, il y a cumul des différents émoluments.
+
+Article 80 LP
+
+Art. 4 Les décisions fixant les émoluments prévus par le présent tarif valent
+titre exécutoire au sens de l'article 80, alinéa 2, LP.
 FO 2005 No 15
 1)
 RS 210
@@ -63,39 +78,26 @@ RS 281.1
 1
 
 215.411.60
-arrêté et 6 de la loi concernant le tarif des émoluments du registre foncier,
-du 25 janvier 1988, sont applicables.
-Calcul
-
-Art. 3 Si un acte entraîne plusieurs opérations soumises chacune à un
-émolument ou si un acte tombe sous le coup de plusieurs dispositions du
-présent tarif, il y a cumul des différents émoluments.
-
-Article 80 LP
-
-Art. 4 Les décisions fixant les émoluments prévus par le présent tarif
-valent titre exécutoire au sens de l'article 80, alinéa 2, LP.
-
 Exonération
 
 Art. 5 Aucun émolument n'est perçu:
-a) pour les inscriptions, radiations ou reports déterminés par les
-améliorations du sol ou par des échanges de terrains en vue d'arrondir
-une exploitation agricole (art. 954, al. 2, CC);
+a) pour les inscriptions, radiations ou reports déterminés par les améliorations
+du sol ou par des échanges de terrains en vue d'arrondir une exploitation
+agricole (art. 954, al. 2, CC);
 b) pour les extraits délivrés pour de telles opérations;
 c) pour les attestations relatives à des réquisitions faites conformément à
-l'article 63 de la loi sur les améliorations structurelles dans l'agriculture,
-du 10 novembre 1999;
+l'article 63 de la loi sur les améliorations structurelles dans l'agriculture, du
+10 novembre 1999;
 d) lorsque les frais sont à la charge de l'Etat de Neuchâtel.
 
 Contestation
 
-Art. 6 Toute décision prise en application du présent arrêté peut faire
-l'objet d'un recours au Département de la justice, de la santé et de la
-sécurité, autorité de surveillance du registre foncier, puis au Tribunal
-administratif, conformément à la loi sur l'organisation du Conseil d'Etat et de
-l'administration cantonale, du 22 mars 19835), et à la loi sur la procédure et
-la juridiction administratives, du 27 juin 19796).
+Art. 65) Toute décision prise en application du présent arrêté peut faire l'objet
+d'un recours au Département de la gestion du territoire, autorité de surveillance
+du registre foncier, puis au Tribunal administratif, conformément à la loi sur
+l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
+19836), et à la loi sur la procédure et la juridiction administratives, du 27 juin
+19797).
 
 Champ
 d'application
@@ -110,22 +112,13 @@ Extrait
 Art. 8 Pour tout extrait du registre foncier, il est dû:
 Fr.
 a) jusqu'à 20 immeubles, par immeuble ..........................................
-5)
-6)
-
-2
-
-RSN 152.100
-RSN 152.130
-
-20.–
-
-215.411.60
 b) par immeuble supplémentaire ......................................................
+
 Autre document
 
 Art. 9
 
+20.–
 10.–
 
 1
@@ -145,9 +138,9 @@ c) par page transmise par fax ..................................................
 2.–
 
 d) les renseignements en série, au sens de l'article 970 CC, extraits
-de la base de données sont soumis à un émolument par
-immeuble de ................................................................................
-minimum .....................................................................................
+de la base de données sont soumis à un émolument par immeuble
+de ................................................................................................
+minimum ......................................................................................
 
 2.–
 30.–
@@ -155,16 +148,28 @@ minimum ........................................................................
 e) l'article 10 est applicable aux cas non expressément prévus.
 2
 
-Les diverses copies d'écrans de la base de données du registre foncier
-sont destinées à la gestion des droits réels pour les besoins internes et ne
-peuvent pas être utilisées pour les besoins externes.
+Les diverses copies d'écrans de la base de données du registre foncier sont
+destinées à la gestion des droits réels pour les besoins internes et ne peuvent
+pas être utilisées pour les besoins externes.
+
+5)
+6)
+7)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 152.100
+RSN 152.130
+
+215.411.60
 Renseignement,
 recherche
 
 Art. 10 1Les renseignements fournis ou les recherches effectuées
 par les offices du registre foncier ainsi que les cas où aucun
 émolument proportionnel n'est perçu sont facturés selon le temps
-consacré, à raison du tarif horaire de ...............................................
+consacré, à raison du tarif horaire de ..............................................
 
 80.–
 
@@ -175,13 +180,13 @@ prévus à l'article 30.
 3
 
 La présente disposition ne s'applique pas aux extractions de données
-provenant de la base de données également soumise aux émoluments
-prévus à l'article 30.
+provenant de la base de données également soumise aux émoluments prévus
+à l'article 30.
 Emolument de
 chancellerie
 
-Art. 11 Pour tout acte nécessitant des corrections après son
-dépôt au registre foncier, il est dû un émolument forfaitaire de .........
+Art. 11 Pour tout acte nécessitant des corrections après son dépôt
+au registre foncier, il est dû un émolument forfaitaire de .................
 
 Création de droit
 
@@ -194,7 +199,7 @@ Art. 12
 Pour tout droit créé, il est dû:
 
 a) par titulaire de droit, pour une fiche personnelle nouvellement
-créée ou modifiée.........................................................................
+créée ou modifiée ........................................................................
 
 2.–
 
@@ -206,54 +211,49 @@ immeuble .......................................................................
 c) pour toute servitude (par objet), charge foncière, mention ou
 annotation:
 – pour le premier immeuble .......................................................
+– pour chacun des suivants ou par bénéficiaire ........................
 
 70.–
-3
-
-215.411.60
-– pour chacun des suivants ou par bénéficiaire .........................
-
 10.–
 
-d) pour la constitution d'un rang conventionnel ................................
+d) pour la constitution d'un rang conventionnel ...............................
 
 10.–
 
 e) pour la constitution d'un gage immobilier, gage complémentaire,
-augmentation de capital, novation et duplicata, par immeuble .....
-à cet émolument s'ajoutent ceux prévus aux articles 22, 23 et 24
+augmentation de capital, novation et duplicata, par immeuble ...
 
 2.–
 
+à cet émolument s'ajoutent ceux prévus aux articles 22, 23 et 24
 2
 
 Création d'un
 immeuble
 
-Pour la constitution d'un gage complémentaire sans augmentation
-du montant de la créance garantie, il est perçu en plus ...................
+Pour la constitution d'un gage complémentaire sans augmentation du
+montant de la créance garantie, il est perçu en plus .......................
 
 50.–
 
 Art. 13 1Par suite de division ou de réunion d'immeubles, il est dû
-par immeuble nouveau .....................................................................
+par immeuble nouveau ....................................................................
 
 10.–
 
 2
 
-L'article 14 est applicable à la propriété par étages et aux parts de
-copropriété ordinaires immatriculées.
+L'article 14 est applicable à la propriété par étages et aux parts de copropriété
+ordinaires immatriculées.
 Propriété par
-Art. 14 1Il est perçu pour l'examen d'un acte constitutif ou
+Art. 14 1Il est perçu pour l'examen d'un acte constitutif ou modificatif
 étages,
-modificatif de propriété par étages, et/ou de copropriété, un
+de propriété par étages, et/ou de copropriété, un émolument fixe de
 copropriété et part
-émolument fixe de ............................................................................
 de copropriété
+En outre, il est perçu un émolument fixe par unité ou par part de
 ordinaire
 
-En outre, il est perçu un émolument fixe par unité ou par part de
 copropriété immatriculée de .............................................................
 
 140.–
@@ -261,39 +261,42 @@ copropriété immatriculée de .................................................
 
 2
 
-Pour l'inscription du nom de l'administrateur de la PPE, il est dû un
-émolument fixe de ............................................................................
-
-20.–
-
 Modification dans
 la titularité d'un
 immeuble
 a) sans transfert
 de propriété
 
-Art. 15 Pour toute modification dans la titularité d'un immeuble,
-sans transfert de propriété, il est dû ..................................................
+Pour l'inscription du nom de l'administrateur de la PPE, il est dû un
+émolument fixe de ............................................................................
+
+20.–
+
+Art. 15 Pour toute modification dans la titularité d'un immeuble, sans
+transfert de propriété, il est dû .........................................................
 
 30.–
 
-ainsi que par immeuble ....................................................................
+ainsi que par immeuble ...................................................................
 
 10.–
 
+3
+
+215.411.60
 b) avec transfert
 de propriété
 (succession)
 
-Art. 16 1Pour le transfert de propriété résultant de l'ouverture
-d'une succession, il est dû, par immeuble .........................................
+Art. 16 1Pour le transfert de propriété résultant de l'ouverture d'une
+succession, il est dû, par immeuble .................................................
 
 10.–
 
 2
 
-Pour l'inscription du nom de l'exécuteur testamentaire ou autre, il
-est dû un émolument fixe de .............................................................
+Pour l'inscription du nom de l'exécuteur testamentaire ou autre, il est
+dû un émolument fixe de .................................................................
 
 20.–
 
@@ -301,8 +304,8 @@ Modification du
 descriptif d'un
 immeuble
 
-Art. 17 Pour la modification du descriptif d'un immeuble, il est dû
-par immeuble ...................................................................................
+Art. 17 Pour la modification du descriptif d'un immeuble, il est dû par
+immeuble ........................................................................................
 
 10.–
 
@@ -311,15 +314,12 @@ rapport de droit,
 division, réunion,
 report
 
-Art. 18 1Pour toute modification d'un rapport de droit et le report
-des servitudes, des annotations ou des mentions et de rangs
-conventionnels, il est dû par immeuble et par bénéficiaire ...............
+Art. 18 1Pour toute modification d'un rapport de droit et le report des
+servitudes, des annotations ou des mentions et de rangs
+conventionnels, il est dû par immeuble et par bénéficiaire ..............
 
 10.–
 
-4
-
-215.411.60
 2
 
 L'émolument est dû autant de fois qu'il y a d'objets.
@@ -337,25 +337,25 @@ application des
 articles 743 et 744
 CC
 
-Art. 19 Pour la modification de chacune des inscriptions prévues
-à l'article 12, alinéa 1, lettre c, il est dû par immeuble ......................
+Art. 19 Pour la modification de chacune des inscriptions prévues à
+l'article 12, alinéa 1, lettre c, il est dû par immeuble ........................
 
 10.–
 
 Art. 20 Pour l'immatriculation d'une servitude en droit distinct et
 permanent, d'une concession hydraulique ou d'une mine, lorsque la
 valeur n'est pas indiquée dans l'acte et qu'il n'y a pas d'estimation
-cadastrale, l'émolument proportionnel est remplacé par un
-émolument fixe de ...........................................................................
+cadastrale, l'émolument proportionnel est remplacé par un émolument
+fixe de ..............................................................................................
 
 170.–
 
-Art. 21 1Pour le report, la modification ou la suppression des servitudes
-lors de l'établissement d'un plan cadastral, conformément aux articles 743
-et 744 CC, il est dû par servitude et par objet:
-a) pour le premier immeuble ............................................................
-b) pour chacun des suivants ............................................................
-c) minimum (plan de cadastration, etc.) ...........................................
+Art. 21 1Pour le report, la modification ou la suppression des servitudes lors
+de l'établissement d'un plan cadastral, conformément aux articles 743 et 744
+CC, il est dû par servitude et par objet:
+a) pour le premier immeuble ...........................................................
+b) pour chacun des suivants ...........................................................
+c) minimum (plan de cadastration, etc.) ..........................................
 
 30.–
 10.–
@@ -365,7 +365,7 @@ c) minimum (plan de cadastration, etc.) ........................................
 
 30.–
 
-Pour la révision d'un dossier de servitudes, il est dû par dossier .....
+Pour la révision d'un dossier de servitudes, il est dû par dossier ...
 
 3
 
@@ -376,7 +376,7 @@ Gage immobilier,
 d'une cédule
 hypothécaire
 
-Art. 22 Pour l'établissement d'une cédule hypothécaire, il est dû ...
+Art. 22 Pour l'établissement d'une cédule hypothécaire, il est dû
 
 Division, réunion
 ou novation de
@@ -384,14 +384,14 @@ cédules
 hypothécaires
 
 Art. 23 1Pour le remplacement d'une cédule hypothécaire par
-d'autres cédules hypothécaires, sans augmentation du montant de
-la créance, sous forme de division du titre ou par novation de la
-cédule hypothécaire primitive, pour la réunion de cédules, il est dû
-un émolument de ..............................................................................
+d'autres cédules hypothécaires, sans augmentation du montant de la
+créance, sous forme de division du titre ou par novation de la cédule
+hypothécaire primitive, pour la réunion de cédules, il est dû un
+émolument de ..................................................................................
 par nouveau titre, à l'exclusion d'un émolument ad valorem.
 2
 
-Il est en outre dû un émolument de .................................................
+Il est en outre dû un émolument de ................................................
 par titre radié.
 
 160.–
@@ -402,8 +402,13 @@ par titre radié.
 Duplicata d'un titre Art. 24
 
 Pour l'établissement d'un duplicata d'une cédule
-hypothécaire, il est dû ........................................................................ 130.–
+hypothécaire, il est dû ...................................................................... .
 
+4
+
+130.–
+
+215.411.60
 Indication
 concernant les
 gages immobiliers
@@ -411,68 +416,62 @@ gages immobiliers
 Art. 25 1Pour toute indication de parité de rang ou de postposition,
 pour toute annotation du profit des cases libres, constitution d'une
 case réservée, toute inscription de cession, subrogation, rang
-conventionnel, réduction du capital, modification du taux de l'intérêt
-ou des conditions du titre et, en règle générale, toute indication
-5
-
-215.411.60
-quelconque concernant les gages immobiliers, il est dû ....................
-
-25.–
-
-ainsi qu'un émolument de .................................................................
+conventionnel, réduction du capital, modification du taux de l'intérêt ou
+des conditions du titre et, en règle générale, toute indication
+quelconque concernant les gages immobiliers, il est dû .................
+ainsi qu'un émolument de ................................................................
 par immeuble résultant d'un plan de mutation.
 
+25.–
 6.–
 
 2
 
+Pour toute indication de nantissement ou d'identité du porteur du
+titre, il est dû ....................................................................................
 Attestation
 d'inscription
 
+Art. 26 La première attestation d'une inscription faite dans le registre
+foncier est gratuite, chaque attestation supplémentaire est soumise à
+un émolument de .............................................................................
+
 Radiations
 
-Pour toute indication de nantissement ou d'identité du porteur du
-titre, il est dû .....................................................................................
+Art. 27
 
 20.–
 
-Art. 26 La première attestation d'une inscription faite dans le
-registre foncier est gratuite, chaque attestation supplémentaire est
-soumise à un émolument de .............................................................
-
 8.–
-
-Art. 27
 
 1
 
 Pour tout droit radié, il est dû:
 
-a) par immeuble ...............................................................................
+a) par immeuble ..............................................................................
 
 10.–
 
 b) pour les servitudes (par objet), annotations, charges foncières,
-mentions et rangs conventionnels, par immeuble ........................
+mentions et rangs conventionnels, par immeuble ......................
 
 10.–
 
 c) pour les gages immobiliers ou pour une indication mentionnée à
 l'article 25, à l'exclusion des nantissements ou d'indication de
-l'identité du porteur du titre et du rang conventionnel par
-immeuble ou par indication ..........................................................
-avec un minimum de ....................................................................
+l'identité du porteur du titre et du rang conventionnel par immeuble
+ou par indication .........................................................................
+avec un minimum de ...................................................................
 
 6.–
 25.–
 
 d) pour les nantissements ou l'indication de l'identité du porteur du
-titre et autres ................................................................................
+titre et autres ...............................................................................
 
 20.–
 
-e) par administrateur de PPE, exécuteur testamentaire ou autres ....
+e) par administrateur de PPE, exécuteur testamentaire ou autres .
 
 10.–
 
@@ -488,14 +487,14 @@ saisie unique
 
 Art. 28 Pour toute lettre, avis ou communication écrite ou
 électronique, pour la rédaction d'une réquisition, attestation
-d'inscription au journal des réquisitions ou pour toute autre pièce
-que le conservateur pourrait être appelé à établir, il est dû ...............
+d'inscription au journal des réquisitions ou pour toute autre pièce que
+le conservateur pourrait être appelé à établir, il est dû ....................
 
 25.–
 
 Art. 29 1Pour toute opération à la charge du propriétaire qui suit la
-saisie des données, il est dû par immeuble, un émolument de .........
-maximum...........................................................................................
+saisie des données, il est dû par immeuble, un émolument de .......
+Maximum .........................................................................................
 
 10.–
 40.–
@@ -507,28 +506,27 @@ Cet émolument n'est perçu qu'une seule fois par immeuble.
 Droit d'accès (par
 Internet) en ligne
 
-6
-
-Art. 30 1Le droit d'accès en ligne à la base de données du registre foncier
-est sujet à la tarification suivante:
-
-215.411.60
-a) par requête relative au nom du propriétaire ..................................
+Art. 30 1Le droit d'accès en ligne à la base de données du registre foncier est
+sujet à la tarification suivante:
+a) par requête relative au nom du propriétaire ................................
 
 1.–
 
 b) par requête relative à un numéro d'immeuble:
-– pour les notaires (accès à tous les droits inscrits) ........................
+– pour les notaires (accès à tous les droits inscrits) .................
 
 3.–
 
+5
+
+215.411.60
 – pour les autres titulaires faisant valoir un intérêt légitime (accès
-à tous les droits inscrits) ...............................................................
+à tous les droits inscrits) .........................................................
 
 10.–
 
 – pour les autres titulaires faisant valoir un intérêt légitime (accès
-sans les gages immobiliers) .........................................................
+sans les gages immobiliers) ...................................................
 
 5.–
 
@@ -536,8 +534,8 @@ c) Les services et offices de l'administration cantonale ainsi que les
 communes sont exempts de frais.
 2
 
-Le service du registre foncier effectue la facturation deux fois par année, à
-fin juin et fin décembre.
+Le service du registre foncier effectue la facturation deux fois par année, à fin
+juin et fin décembre.
 Service et offices
 du registre foncier
 
@@ -547,46 +545,38 @@ service et les offices du registre foncier peuvent percevoir un émolument de
 2
 
 Pour les prestations que le service fournit dans le cadre des opérations
-géométriques subventionnées ou non par les pouvoirs publics, en
-application des articles 56, 63 à 66 de la loi sur les améliorations
-structurelles dans l'agriculture, du 10 novembre 19997), et 4, 58 à 62 du
-règlement d'exécution de la loi sur les améliorations structurelles dans
-l'agriculture, du 19 janvier 20008), il est perçu:
-a) remaniement et réunion parcellaire, par propriétaire ....................
+géométriques subventionnées ou non par les pouvoirs publics, en application
+des articles 56, 63 à 66 de la loi sur les améliorations structurelles dans
+l'agriculture, du 10 novembre 19998), et 4, 58 à 62 du règlement d'exécution de
+la loi sur les améliorations structurelles dans l'agriculture, du 19 janvier 20009),
+il est perçu:
+a) remaniement et réunion parcellaire, par propriétaire ..................
 
 500.–
 
-b) adductions d'eau, par propriétaire ................................................
+b) adductions d'eau, par propriétaire ..............................................
 
 200.–
 
-c) autres syndicats, par propriétaire .................................................
+c) autres syndicats, par propriétaire ................................................
 
 100.–
 
 d) remaniements parcellaires contractuels:
-– par propriétaire ............................................................................
-– par consentement de titulaires de droits .......................................
+– par propriétaire .......................................................................
+
+50.–
+
+– par consentement de titulaires de droits ................................
+
+50.–
+
 – pour la suppression et la création de biens-fonds, et le report de
 droits, les émoluments prévus par le présent tarif sont perçus.
-
-50.–
-50.–
-
 3
 
 Pour les tâches qui lui sont confiées, le service perçoit en outre les
 émoluments prévus par le présent tarif.
-
-7)
-8)
-
-RSN 913.1
-RSN 913.10
-
-7
-
-215.411.60
 Introduction du
 registre foncier
 fédéral
@@ -598,30 +588,38 @@ fédéral sont à la charge de l'Etat, sous réserve de l'article 33.
 b) émolument
 
 Art. 33 Chaque propriétaire paie un émolument de:
-
-Opérations
-soumises à des
-émoluments
-spéciaux
-
-a) par bien-fonds ..............................................................................
+a) par bien-fonds .............................................................................
 
 5.–
 
 b) par bien-fonds pour chaque annotation, servitude et mention
 modifiée ou radiée lors de la procédure d'introduction du registre
-foncier fédéral ..............................................................................
+foncier fédéral .............................................................................
 
 5.–
 
-c) par gage immobilier .....................................................................
+c) par gage immobilier ....................................................................
 comprenant l'édition d'un nouveau titre hypothécaire
 
 3.–
 
-minimum de ......................................................................................
+minimum de ................................................................................
 
 10.–
+
+8)
+9)
+
+6
+
+RSN 913.1
+RSN 913.10
+
+215.411.60
+Opérations
+soumises à des
+émoluments
+spéciaux
 
 Art. 34 1Toutes les opérations en relation directe avec l'introduction du
 registre foncier fédéral sont régies par les articles 32 et 33.
@@ -629,35 +627,40 @@ registre foncier fédéral sont régies par les articles 32 et 33.
 
 En revanche, les opérations nécessaires à la rectification d'inscriptions
 inexactes ou incomplètes, dont les particuliers sont responsables et qu'ils
-auraient dû réparer, même dans le cadre du registre cantonal, sont à la
-charge des intéressés en ce qui concerne les émoluments et les frais.
+auraient dû réparer, même dans le cadre du registre cantonal, sont à la charge
+des intéressés en ce qui concerne les émoluments et les frais.
 
 CHAPITRE 3
 Dispositions finales
 Abrogation
 
-Art. 35 L'arrêté concernant le tarif des émoluments fixes du registre
-foncier, du 18 septembre 20029), est abrogé.
+Art. 35 L'arrêté concernant le tarif des émoluments fixes du registre foncier,
+du 18 septembre 200210), est abrogé.
 
 Entrée en vigueur
 et publication
 
-Art. 36 1Le présent arrêté entre en vigueur avec effet rétroactif au
-1er février 2005.
+Art. 36
+2005.
+
+1
+
+Le présent arrêté entre en vigueur avec effet rétroactif au 1er février
+
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
-
-8
+10)
 
 FO 2002 N° 71
 
+7
+
 215.411.60
 
-ARRÊTÉ CONCERNANT LE TARIF DES ÉMOLUMENTS FIXES
+ARRETE CONCERNANT LE TARIF DES EMOLUMENTS FIXES
 DU REGISTRE FONCIER
 TABLE DES MATIERES
 Articles
@@ -665,87 +668,97 @@ Articles
 CHAPITRE 1
 
 Dispositions générales
-Principe ................................................................
-1
-Perception .........................................................
-2
-Calcul .........................................................................................
-3
-Article 80 LP ................................................................ 4
-Exonération ................................................................ 5
-Contestation ......................................................
-6
-Champ d'application ................................................................
-7
+Principe ....................................................................
+Perception ................................................................
+Calcul .......................................................................
+Article 80 LP .............................................................
+Exonération ..............................................................
+Contestation .............................................................
+Champ d'application .................................................
 
 CHAPITRE 2
 
 Emoluments
-Extrait ........................................................................................
-8
-Autre document ................................................................9
-Renseignement, recherche ........................................................
-10
-Emolument de chancellerie ........................................................
-11
-Création de droit ................................................................
-12
-Création d'un immeuble .............................................................
-13
+Extrait .......................................................................
+Autre document ........................................................
+Renseignement, recherche ......................................
+Emolument de chancellerie ......................................
+Création de droit .......................................................
+Création d'un immeuble ............................................
 Propriété par étages, copropriété et part de
-copropriété ordinaire ................................................................
-14
+copropriété ordinaire ................................................
 Modification dans la titularité d'un immeuble
-a) sans transfert de propriété ................................
-15
-b) avec transfert de propriété (succession) ................................
-16
-Modification du descriptif d'un immeuble ................................
-17
-Modification de rapport de droit, division,
-réunion, report ................................................................18
-Modification ................................................................ 19
-Droit distinct et permanent .........................................................
-20
-Report, modification ou suppression de
-servitudes, application des articles 743 et 744
-CC .............................................................................................
-21
+a) sans transfert de propriété ...................................
+b) avec transfert de propriété (succession) ..............
+Modification du descriptif d'un immeuble ..................
+Modification de rapport de droit, division, réunion,
+report ........................................................................
+Modification ..............................................................
+Droit distinct et permanent .......................................
+Report, modification ou suppression de servitudes,
+application des articles 743 et 744 CC .....................
 Gage immobilier, établissement d’une cédule
-hypothécaire ................................................................ 22
+hypothécaire .............................................................
 Division, réunion ou novation de cédules
-hypothécaires ................................................................23
-Duplicata d’un titre ................................................................
-24
-Indication concernant les gages immobiliers ..............................
-25
-Attestation d’inscription ..............................................................
-26
-Radiations ................................................................ 27
-Lettre, avis ou communication ................................
-28
-Emolument de saisie unique ................................
-29
-Droit d'accès (par Internet) en ligne ................................30
-Service et offices du registre foncier ................................
-31
-9
-
-215.411.60
+hypothécaires ...........................................................
+Duplicata d’un titre ....................................................
+Indication concernant les gages immobiliers ............
+Attestation d’inscription ............................................
+Radiations ................................................................
+Lettre, avis ou communication ..................................
+Emolument de saisie unique .....................................
+Droit d'accès (par Internet) en ligne .........................
+Service et offices du registre foncier ........................
 Introduction du registre foncier fédéral
-a) principe ................................................................ 32
-b) émolument ................................................................33
-Opérations soumises à des émoluments
-spéciaux ................................................................
+a) principe ................................................................
+b) émolument ...........................................................
+Opérations soumises à des émoluments spéciaux ..
+
+8
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
 34
 
+215.411.60
 CHAPITRE 3
 
 Dispositions finales
 Abrogation ................................................................
-Entrée en vigueur et publication ................................
-
-10
+Entrée en vigueur et publication ...............................
 
 35
 36
+
+9
