@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.80"
 title: "Règlement d'exécution de la loi sur les subventions"
 lang: "fr"
-version: "2003-02-05"
-source: "https://www.lexfind.ch/tolv/54834/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/54836/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10316"
 format: "pdf"
 ---
@@ -17,10 +17,13 @@ février
 Règlement d'exécution
 de la loi sur les subventions (RELSub)
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les subventions, du 1er février 19991);
-sur la proposition de la conseillère d'Etat, cheffe du Département des
-finances et des affaires sociales,
+sur la proposition de la conseillère d'Etat, cheffe du Département des finances
+et des affaires sociales,
 arrête:
 
 CHAPITRE PREMIER
@@ -28,7 +31,8 @@ Organisation
 Département
 compétent
 
-Article premier 1Le Département des finances et des affaires sociales (ciaprès: le département) est chargé de l'application de la loi sur les
+Article premier2) 1Le Département de la justice, de la sécurité et des finances
+(ci-après: le département) est chargé de l'application de la loi sur les
 subventions, du 1er février 1999.
 2
 
@@ -45,8 +49,21 @@ CHAPITRE 2
 Inventaire des subventions
 Inventaire
 
-Art. 3 1Le service juridique dresse l'inventaire des subventions par
+Art. 3 1Le service
 département.
+
+juridique
+
+dresse
+
+l'inventaire
+
+des
+
+subventions
+
+par
+
 2
 
 Cet inventaire doit contenir:
@@ -54,23 +71,24 @@ Cet inventaire doit contenir:
 a) la description de la subvention;
 b) l'indication de sa base légale;
 c) l'indication de sa catégorie (indemnité ou aide financière).
-FO 2003 No 12
-1)
-RSN 601.8
-
-1
-
-601.80
-
 3
 
-Chaque département est tenu de communiquer au service juridique tous
-les renseignements nécessaires à l'établissement de l'inventaire.
+Chaque département est tenu de communiquer au service juridique tous les
+renseignements nécessaires à l'établissement de l'inventaire.
 Publication
 
 Art. 4 L'inventaire est publié dans la Feuille officielle et sur Internet
 périodiquement, mais au moins une fois par législature.
 
+FO 2003 No 12
+1)
+RSN 601.8
+2)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+1
+
+601.80
 CHAPITRE 3
 Principes applicables en matière de législation
 Conformité à la loi
@@ -100,8 +118,8 @@ apprentis.
 
 Catégorie
 
-Art. 7 La catégorie de la subvention est déterminée par l'inventaire si elle
-ne l'est pas déjà dans la disposition légale qui la prévoit.
+Art. 7 La catégorie de la subvention est déterminée par l'inventaire si elle ne
+l'est pas déjà dans la disposition légale qui la prévoit.
 
 Choix des
 subventions
@@ -109,61 +127,59 @@ subventions
 
 Art. 8 1Dans le choix des subventions, la préférence est donnée au
 cautionnement, puis au prêt sans intérêt, au prêt à taux d'intérêt réduit, aux
-prestations en nature ou aux services accordés à titre gracieux ou à
-d'autres conditions favorables.
+prestations en nature ou aux services accordés à titre gracieux ou à d'autres
+conditions favorables.
 2
 
 La subvention à fonds perdus n'est octroyée que lorsqu'il apparaît que les
 autres formes de subventions ne suffisent pas ou sont inadéquates.
-
-2
-
-601.80
 2. Subvention
 forfaitaire et
 subvention
 globale
 
-Art. 9 1La subvention forfaitaire liée à un projet ou à un programme ainsi
-que la subvention globale assortie d'un mandat de prestations doivent être
-utilisées en priorité dans les actes législatifs.
+Art. 9 1La subvention forfaitaire liée à un projet ou à un programme ainsi que
+la subvention globale assortie d'un mandat de prestations doivent être utilisées
+en priorité dans les actes législatifs.
 2
 
-La subvention proportionnelle à la dépense ou la prise en charge de
-déficits ne peut être prévue que si les subventions mentionnées à l'alinéa 1
-ne permettent pas de répondre aux principes de l'opportunité, de la
-subsidiarité, de l'efficacité ou de l'économie.
+La subvention proportionnelle à la dépense ou la prise en charge de déficits
+ne peut être prévue que si les subventions mentionnées à l'alinéa 1 ne
+permettent pas de répondre aux principes de l'opportunité, de la subsidiarité,
+de l'efficacité ou de l'économie.
 Contrôle de la
 législation
 
-Art. 10 1Le département coordonne le contrôle de la législation applicable
-en matière de subventions.
+Art. 10 1Le département coordonne le contrôle de la législation applicable en
+matière de subventions.
 2
 
-Il soumet à cet effet à l'approbation du Conseil d'Etat une méthodologie,
-une organisation et une planification appropriées.
+Il soumet à cet effet à l'approbation du Conseil d'Etat une méthodologie, une
+organisation et une planification appropriées.
 3
 
 Les départements concernés sont chargés d'effectuer les contrôles.
 
 4
 
-Ils examinent en priorité les dispositions légales qui prévoient des
-subventions proportionnelles à la dépense ou des prises en charge de
-déficits.
+Ils examinent en priorité les dispositions légales qui prévoient des subventions
+proportionnelles à la dépense ou des prises en charge de déficits.
 5
 
 Les départements concernés proposent au Conseil d'Etat les modifications
-législatives nécessaires pour adapter la législation aux principes de la loi
-sur les subventions.
+législatives nécessaires pour adapter la législation aux principes de la loi sur
+les subventions.
 
+2
+
+601.80
 CHAPITRE 4
 Octroi des subventions
 Autorité
 compétente
 
-Art. 11 L'autorité compétente en matière d'octroi de subventions est celle
-qui est habilitée, aux termes des dispositions légales spéciales, à recevoir la
+Art. 11 L'autorité compétente en matière d'octroi de subventions est celle qui
+est habilitée, aux termes des dispositions légales spéciales, à recevoir la
 demande de subventions.
 
 Collaborations
@@ -179,20 +195,17 @@ découlant des dispositions de la loi spéciale qui la régissent.
 3
 
 Si les lois spéciales le permettent, l'autorité compétente fixe le taux de
-subventionnement de manière à favoriser les collaborations
-intercommunales ou régionales.
+subventionnement de manière à favoriser les collaborations intercommunales
+ou régionales.
 Collaborations
 entre institutions
 ou tiers
 
 Art. 13 1L'autorité compétente peut refuser l'octroi d'une subvention pour
-l'accomplissement de tâches prescrites par le droit cantonal ou de tâches
-3
-
-601.80
-de droit public déléguées par l'Etat, tant qu'une collaboration entre
-partenaires publics ou privés, répondant à un intérêt public et qui permet
-une efficacité accrue ou des économies, n'est pas effective.
+l'accomplissement de tâches prescrites par le droit cantonal ou de tâches de
+droit public déléguées par l'Etat, tant qu'une collaboration entre partenaires
+publics ou privés, répondant à un intérêt public et qui permet une efficacité
+accrue ou des économies, n'est pas effective.
 2
 
 L'article 12, alinéas 2 et 3, est applicable par analogie.
@@ -208,8 +221,8 @@ des subventions
 
 Art. 15 1Lorsque le crédit budgétaire alloué à un domaine de
 subventionnement se révèle insuffisant, le département concerné établit un
-ordre de priorité pour le traitement des demandes, l'octroi et le versement
-des subventions.
+ordre de priorité pour le traitement des demandes, l'octroi et le versement des
+subventions.
 2
 
 Il le soumet au Conseil d'Etat pour approbation.
@@ -226,42 +239,38 @@ couverture du déficit dans le cadre des subventions à l'exploitation.
 2
 
 Les modalités d'utilisation de cette enveloppe budgétaire sont définies par
-l'autorité compétente après consultation du ou de la bénéficiaire et doivent
-être ratifiées par le Conseil d'Etat.
+l'autorité compétente après consultation du ou de la bénéficiaire et doivent être
+ratifiées par le Conseil d'Etat.
 3
 
 Elles doivent notamment porter sur le montant et la nature de l'enveloppe
 budgétaire.
 4
 
-L'enveloppe budgétaire doit être liée à un mandat de prestations
-définissant clairement les objectifs à atteindre et prévoyant les dispositions
-financières à prendre lorsqu'elle n'est pas entièrement utilisée ou dépassée.
+L'enveloppe budgétaire doit être liée à un mandat de prestations définissant
+clairement les objectifs à atteindre et prévoyant les dispositions financières à
+prendre lorsqu'elle n'est pas entièrement utilisée ou dépassée.
 Obligation de
 collaborer et de
 renseigner
 
-Art. 17 1L'obligation de renseigner et de collaborer, selon l'article 28 de la
-loi, ne donne pas lieu à indemnisation.
+Art. 17 1L'obligation de renseigner et de collaborer, selon l'article 28 de la loi,
+ne donne pas lieu à indemnisation.
+
+3
+
+601.80
 2
 
 Le traitement des données personnelles est régi par la loi cantonale sur la
-protection de la personnalité, du 14 décembre 19822).
+protection de la personnalité, du 14 décembre 19823).
 3
 
 L'autorité compétente ne peut exiger, de la part des personnes soumises à
-obligation de renseigner et de collaborer, des informations qui tombent sous
-le coup du secret de fonction, du secret professionnel ou du devoir de
-discrétion imposé par la profession que dans la mesure où l'application de
-la loi sur les subventions requiert ces informations.
-
-2)
-
-4
-
-RSN 150.30
-
-601.80
+obligation de renseigner et de collaborer, des informations qui tombent sous le
+coup du secret de fonction, du secret professionnel ou du devoir de discrétion
+imposé par la profession que dans la mesure où l'application de la loi sur les
+subventions requiert ces informations.
 Organe de
 révision
 
@@ -269,8 +278,8 @@ Art. 18 1L'organe de révision doit avoir les qualifications nécessaires à
 l'accomplissement de son mandat.
 2
 
-Selon l'importance des institutions subventionnées, l'organe de révision
-doit posséder des qualifications professionnelles propres aux réviseurs
+Selon l'importance des institutions subventionnées, l'organe de révision doit
+posséder des qualifications professionnelles propres aux réviseurs
 particulièrement qualifiés.
 Intérêt moratoire
 
@@ -281,8 +290,8 @@ Dispositions transitoires et finales
 Inventaire
 
 Art. 20 Dans les six mois à compter de l'entrée en vigueur du présent
-règlement, le service juridique dresse l'inventaire arrêté au 31 décembre
-2002 et le fait publier.
+règlement, le service juridique dresse l'inventaire arrêté au 31 décembre 2002
+et le fait publier.
 
 Entrée en vigueur
 et publication
@@ -298,4 +307,8 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5
+3)
+
+4
+
+RSN 150.30
