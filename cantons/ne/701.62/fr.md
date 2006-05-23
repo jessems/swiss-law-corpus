@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.62"
 title: "Arrêté concernant l'adoption du plan directeur cantonal des chemins pour piétons et des chemins de randonnée pédestre"
 lang: "fr"
-version: "1991-07-03"
-source: "https://www.lexfind.ch/tolv/53335/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/53337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10034"
 format: "pdf"
 ---
@@ -19,21 +19,22 @@ concernant l'adoption du plan directeur cantonal
 des chemins pour piétons et des chemins de randonnée
 pédestre
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les chemins pour piétons et les chemins de
-randonnée pédestre (LCPR), du 4 octobre 19851);
+vu la loi fédérale sur les chemins pour piétons et les chemins de randonnée
+pédestre (LCPR), du 4 octobre 19851);
 vu la loi d'introduction de la loi fédérale sur les chemins pour piétons et les
-2)
-chemins de randonnée pédestre (LILCPR), du 25 janvier 1989 ;
+chemins de randonnée pédestre (LILCPR), du 25 janvier 19892);
 sur la proposition du conseiller d'Etat, chef du département de l'Agriculture,
 arrête:
 
-Article premier Le plan directeur cantonal des chemins pour piétons et
-des chemins de randonnée pédestre est adopté.
-
-Art. 2 Le département de l'Agriculture est chargé de sa gestion.
-Art. 3 1Le département de l'Agriculture est chargé de l'application du
-présent arrêté qui entre immédiatement en vigueur.
+Article premier Le plan directeur cantonal des chemins pour piétons et des
+chemins de randonnée pédestre est adopté.
+Art. 23) Le Département de l'économie est chargé de sa gestion.
+Art. 34) 1Le Département de l'économie est chargé de l'application du présent
+arrêté qui entre immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -44,5 +45,9 @@ RLN XVI 11
 RS 704
 2)
 RSN 701.6
+3)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+4)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
