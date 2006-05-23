@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.316"
 title: "Arrêté modifiant le plan d'études de l'enseignement secondaire inférieur"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/56768/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/56770/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10754"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 modifiant le plan d'études de l'enseignement secondaire
 inférieur
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires, du 18 octobre 19831);
 vu les exigences de la nouvelle maturité gymnasiale, du 15 février 19952);
@@ -27,15 +30,13 @@ sur la proposition du conseiller d'Etat, chef du Département de l'instruction
 publique et des affaires culturelles,
 arrête:
 
-Article premier Le plan d'études (charge horaire des élèves et répartition
-des disciplines dans l'enseignement secondaire, degré inférieur), du
-24 janvier 2001, est modifié selon la grille horaire figurant en annexe du
-présent arrêté.
+Article premier Le plan d'études (charge horaire des élèves et répartition des
+disciplines dans l'enseignement secondaire, degré inférieur), du 24 janvier
+2001, est modifié selon la grille horaire figurant en annexe du présent arrêté.
 Art. 2 Le plan d'études entrera en vigueur dès l'année scolaire 2005-2006,
 pour le degré 8 MA.
-Art. 3 1Le Département de l'instruction publique et des affaires culturelles
-est chargé de l'application du présent arrêté, qui abroge celui du 24 janvier
-20014).
+Art. 34) 1Le Département de l'éducation, de la culture et des sports est chargé
+de l'application du présent arrêté, qui abroge celui du 24 janvier 20015).
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -49,6 +50,8 @@ RSN 410.132.1
 3)
 RSN 410.131.0
 4)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+5)
 FO 2001 N° 8
 
 1
@@ -64,14 +67,18 @@ Disciplines
 
 7e
 
-8e
-
-9e
-
 OR
 
 MA
 
+8e
+MO
+
+PP
+
+MA
+
+9e
 MO
 
 PP
@@ -82,11 +89,7 @@ MO
 
 PP
 
-MA
-
-MO
-
-PP
+Français
 
 FRA
 
@@ -142,6 +145,12 @@ ANG
 
 3
 
+5
+
+5
+
+2
+
 Mathématiques
 
 MAT
@@ -149,18 +158,6 @@ MAT
 5
 
 5
-
-5
-
-6
-
-5
-
-5
-
-6
-
-4
 
 5
 
@@ -178,27 +175,9 @@ BIO
 
 2
 
-1
-
-1
-
-1
-
 Sciences
 
 SCE
-
-2
-
-2
-
-2
-
-2
-
-2
-
-2
 
 Histoire
 
@@ -212,12 +191,6 @@ HIS
 
 2
 
-2
-
-1
-
-1
-
 Géographie
 
 GEO
@@ -230,43 +203,73 @@ GEO
 
 1
 
-2
-
-2
-
-2
-
 Langues et cultures de
 l'Antiquité
-
-LCA
-
 Séminaire éducation
 civique
-
-SEC
-
-3
-
-3
-
-3
-
 Informatique
 
-INF
+LCA
 
 Education visuelle et
 artistique
 Activités manuelles
 
-EVA
+3
+
+2
+
+2
+
+2
 
 2
 
 1
 
+1
+
 2
+
+2
+
+2
+
+4
+
+5
+
+6
+
+1
+
+1
+
+1
+
+2
+
+2
+
+2
+
+3
+
+3
+
+3
+
+1
+
+2
+
+2
+
+2
+
+SEC
+INF
+EVA
 
 2
 
@@ -298,34 +301,23 @@ EMU
 
 2
 
-3
-
-3
-
-3
-
-2
-
-2
-
-Français
-
-2
-
-3
-
 Economie familiale
 
 EFA
 
 Education physique et
 sportive
+Options tronc commun
 
 EPS
 
 3
 
-Options tronc commun
+3
+
+3
+
+3
 
 OTC
 
@@ -334,16 +326,7 @@ OTC
 Répétitoire
 
 REP
-
-Activité complémentaire
-à option
-
-ACO
-
-Mathématiques niveau 2
-(1)
-
-MATH+
+2
 
 2
 
@@ -385,6 +368,15 @@ MATH+
 2
 
 1
+
+Activité complémentaire à ACO
+option
+Mathématiques niveau 2
+(1)
+
+6
+
+MATH+
 
 1
 
@@ -393,11 +385,12 @@ MATH+
 CHOIX DF
 (2)
 Grec
-ou anglais ou italien (3)
 
 GRE
 
 4
+
+ou anglais ou italien (3)
 
 ANG/ITA
 
@@ -430,20 +423,21 @@ Sciences humaines
 OSH
 
 4
-30
 
 Activités compl.
 facultatives
 
 ACO
 
-31
+30
 
 31
 
-32
+31
 
 2
+
+32
 
 31
 2
