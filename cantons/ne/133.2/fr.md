@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "133.2"
 title: "Arrêté d'application de la législation fédérale en matière d'établissement des documents d'identité"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/60801/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/60802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11508"
 format: "pdf"
 ---
@@ -18,43 +18,66 @@ Arrêté
 d'application de la législation fédérale
 en matière d'établissement des documents d'identité
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’article 4, alinéa 1, et l’article 5, alinéa 1, de la loi fédérale sur les
 documents d’identité des ressortissants suisses (loi sur les documents
 d’identité, LDI), du 22 juin 20011);
 vu l’ordonnance sur les documents d'identité des ressortissants suisses
 (ordonnance sur les documents d'identité, OLDI), du 20 septembre 20022);
-vu l’arrangement, du 6 novembre 2002, proposé par l’office de la population
-et des migrations du canton de Berne concernant l’établissement de
-passeports provisoires;
-sur la proposition de la conseillère d'Etat, cheffe du Département des
-finances et des affaires sociales,
+vu l’arrangement, du 6 novembre 2002, proposé par l’office de la population et
+des migrations du canton de Berne concernant l’établissement de passeports
+provisoires;
+sur la proposition de la conseillère d'Etat, cheffe du Département des finances
+et des affaires sociales,
 arrête:
 
 Compétences
 
-Article premier 1L’office cantonal des documents d’identité (ODI) (ciaprès: l’office cantonal) est l’autorité d’établissement des documents
-d’identité (passeports et cartes d’identité) des ressortissants suisses.
+Article premier 1L’office cantonal des documents d’identité (ODI) (ci-après:
+l’office cantonal) est l’autorité d’établissement des documents d’identité
+(passeports et cartes d’identité) des ressortissants suisses.
 2
 
 L’office de la population et des migrations du canton de Berne est l’autorité
-d’établissement de passeports provisoires pour le canton de Neuchâtel,
-selon les modalités définies dans l’arrangement, du 6 novembre 2002, du
-canton de Berne.
+d’établissement de passeports provisoires pour le canton de Neuchâtel, selon
+les modalités définies dans l’arrangement, du 6 novembre 2002, du canton de
+Berne.
 3
 
 Les communes sont les autorités chargées de recevoir et de transmettre la
 demande.
 Emoluments
 
-Art. 2 Les émoluments de base et les suppléments pour d’autres
-prestations prévus par l’annexe 2 de l’OLDI s’appliquent. Les suppléments
-facultatifs sont facturés par le canton ou la commune exclusivement lorsque
-le temps requis dépasse une demi-heure par cas.
+Art. 2 Les émoluments de base et les suppléments pour d’autres prestations
+prévus par l’annexe 2 de l’OLDI s’appliquent. Les suppléments facultatifs sont
+facturés par le canton ou la commune exclusivement lorsque le temps requis
+dépasse une demi-heure par cas.
 
-o
+Répartition de
+l'émolument
 
-FO 2002 N 95
+Art. 3 1La répartition de la part cantonale de l’émolument, selon l’annexe 3 de
+l’OLDI, entre l’Etat et la commune, est fixée comme suit:
+carte d’identité et passeport ordinaire
+
+canton
+
+commune
+
+50%
+
+50%
+
+2
+
+La répartition des émoluments lors de prestations fournies par l’office de la
+population et des migrations du canton de Berne est déterminée selon la
+convention passée avec ce canton.
+
+FO 2002 No 95
 1)
 RS 143.1
 2)
@@ -63,24 +86,6 @@ RS 143.11
 1
 
 133.2
-Répartition de
-l'émolument
-
-Art. 3 1La répartition de la part cantonale de l’émolument, selon l’annexe 3
-de l’OLDI, entre l’Etat et la commune, est fixée comme suit:
-carte d’identité et passeport ordinaire
-
-canton
-50%
-
-commune
-50%
-
-2
-
-La répartition des émoluments lors de prestations fournies par l’office de la
-population et des migrations du canton de Berne est déterminée selon la
-convention passée avec ce canton.
 Encaissement
 
 Art. 4 1Au moment d’une demande de document d’identité, la commune
@@ -94,30 +99,30 @@ requérant(e) correspondent au tarif postal pour un envoi en recommandé
 3
 
 La commune fixe le montant des frais de port à percevoir pour l’envoi des
-formules de demandes à l’autorité d’établissement. Des envois groupés
-sont autorisés. Les formules sont de préférence transmises en
-recommandé, ou au minimum en courrier prioritaire.
+formules de demandes à l’autorité d’établissement. Des envois groupés sont
+autorisés. Les formules sont de préférence transmises en recommandé, ou au
+minimum en courrier prioritaire.
 Imputation des
 coûts en cas
 d'erreur
 
 Art. 5 Les erreurs nécessitant de présenter une nouvelle demande ou des
-recherches supplémentaires sont imputées (émoluments et frais de port)
-selon la responsabilité au/à la requérant(e), à la commune ou au canton, en
-tenant compte du principe de proportionnalité. L’office cantonal et la
-commune se mettent d’accord sur une répartition adéquate des coûts.
+recherches supplémentaires sont imputées (émoluments et frais de port) selon
+la responsabilité au/à la requérant(e), à la commune ou au canton, en tenant
+compte du principe de proportionnalité. L’office cantonal et la commune se
+mettent d’accord sur une répartition adéquate des coûts.
 
 Facturation
 
 Art. 6 1L’office cantonal adresse mensuellement une facture aux autorités
-chargées de transmettre la demande pour les documents établis. Lorsque
-les montants à percevoir sont trop peu importants compte tenu des frais
+chargées de transmettre la demande pour les documents établis. Lorsque les
+montants à percevoir sont trop peu importants compte tenu des frais
 administratifs engendrés, il peut choisir une facturation trimestrielle ou
 semestrielle.
 2
 
-La commune doit s’acquitter du montant dans les 30 jours. Elle signale
-dans un délai de cinq jours à l’office cantonal toute donnée erronée. Les
+La commune doit s’acquitter du montant dans les 30 jours. Elle signale dans
+un délai de cinq jours à l’office cantonal toute donnée erronée. Les
 rectifications sont portées dans le décompte du mois suivant.
 3
 
@@ -126,15 +131,11 @@ prestations aux communes sur une base mensuelle, selon les modalités
 définies dans l’arrangement, du 6 novembre 2002, du canton de Berne.
 Annonce de perte
 
-Art. 7 1Toute personne qui perd un document d’identité doit annoncer
-aussi rapidement que possible cette perte au poste de police le plus proche.
+Art. 7 1Toute personne qui perd un document d’identité doit annoncer aussi
+rapidement que possible cette perte au poste de police le plus proche.
 2
 
 L’autorité de police compétente établit un avis de perte.
-
-2
-
-133.2
 
 3
 
@@ -143,15 +144,15 @@ dispose pas d’une telle connexion, elle annonce la perte au service de
 documentation et de signalement de la police cantonale.
 Abrogation
 
-Art. 8 L’arrêté concernant les passeports, du 14 avril 19823), l’arrêté fixant
-les émoluments concernant les passeports, du 15 septembre 19994), et
-l’arrêté d’application de l’ordonnance fédérale relative à la carte d’identité
-suisse, du 15 mars 19995), sont abrogés.
+Art. 8 L’arrêté concernant les passeports, du 14 avril 19823), l’arrêté fixant les
+émoluments concernant les passeports, du 15 septembre 19994), et l’arrêté
+d’application de l’ordonnance fédérale relative à la carte d’identité suisse, du
+15 mars 19995), sont abrogés.
 
 Exécution
 
-Art. 9 Le Département des finances et des affaires sociales est chargé de
-l’exécution du présent arrêté.
+Art. 96) Le Département de la justice, de la sécurité et des finances est
+chargé de l’exécution du présent arrêté.
 
 Entrée en vigueur
 
@@ -165,13 +166,14 @@ Le présent arrêté entre en vigueur le 1er janvier 2003.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
 3)
 4)
 5)
+6)
+
+2
 
 RLN VIII 237
 FO 1999 N° 73
 FO 1999 N° 22
-
-3
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
