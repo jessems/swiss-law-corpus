@@ -1,246 +1,750 @@
 ---
 jurisdiction: "NE"
 number: "806.15"
-title: "Arrêté fixant les émoluments et les contributions perçus par le laboratoire cantonale"
+title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2003-02-01"
-source: "https://www.lexfind.ch/tolv/55380/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/55384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
 
 806.15
-22
+24
 janvier
-2003
+2007
 
 Arrêté
-fixant les émoluments et les contributions
-perçus par le laboratoire cantonal
+fixant les émoluments perçus par le service de la
+consommation et des affaires vétérinaires (SCAV)
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
-vu l’ordonnance concernant les émoluments perçus pour le contrôle des
-denrées alimentaires (Oémol), du 1er mars 19952);
-vu les articles 14, 18 et 19 de la loi d’application de la loi fédérale sur les
-denrées alimentaires et les objets usuels, du 28 juin 19953);
-vu les articles 77 et 78 de l’ordonnance sur les toxiques, du 19 septembre
-19834);
-vu l’article 6 du règlement d’exécution de la législation fédérale sur le
-commerce des toxiques, du 20 mai 19775);
-vu l’article 5 de l’arrêté d’exécution de l’ordonnance sur les substances
-dangereuses pour l’environnement, du 13 janvier 19886);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie
-publique,
+vu l'ordonnance sur les denrées alimentaires et les objets usuels (ODAlOUs),
+du 23 novembre 20052);
+vu l’ordonnance du DFI sur l'exécution de la législation sur les denrées
+alimentaires, du 23 novembre 20053);
+vu la loi d'application de la loi fédérale sur les denrées alimentaires et les
+objets usuels, du 28 juin 19954);
+vu l'ordonnance sur les émoluments de vérification, du 23 novembre 20055);
+vu la loi fédérale sur la protection des animaux (LPA), du 9 mars 19786);
+vu la loi d'introduction sur la législation fédérale sur la protection des animaux,
+du 26 mars 19847);
+vu le règlement concernant la police sanitaire des animaux, du 31 mars 19998);
+vu la loi sur la taxe et la police des chiens, du 11 février 19979);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
-
-Contrôle des
-toxiques
-
-Article premier Les émoluments perçus par le laboratoire cantonal dans
-le cadre de l’application de la législation sur le commerce des toxiques sont
-fixés comme suit:
-Fr.
-
-–
-–
-–
-–
-–
-–
-
-délivrance d'une autorisation générale A ................................
-délivrance d'une autorisation générale B ................................
-délivrance d'une autorisation générale C ................................
-délivrance d'une autorisation générale D ................................
-délivrance d'une autorisation générale E ................................
-délivrance d'un livret de toxiques ...............................................
-
-400.–
-400.–
-350.–
-350.–
-100.–
-90.–
-
-FO 2003 N° 8
-1)
-RS 817.06
-2)
-RS 817.51
-3)
-RSN 806.0
-4)
-RS 814.801
-5)
-RSN 805.50
-6)
-RSN 461.06
-
-1
-
-806.15
-–
-–
-–
-–
-Contrôle officiel
-des denrées
-alimentaires
-
-Contrôle des
-substances
-dangereuses pour
-l’environnement
-
-délivrance d'une fiche toxique ....................................................
-5.–
-modification d'une autorisation générale ................................
-80.–
-modification d'un livret de toxiques .............................................
-60.–
-contrôles spéciaux ............................................................ 100.– à 600.–
-
-Art. 2 Les émoluments perçus par le laboratoire cantonal dans le cadre de
-l’application de la législation sur les denrées alimentaires et les objets
-usuels sont fixés comme suit:
-– frais d'analyse
-
-Selon les tarifs pour le contrôle officiel des
-denrées alimentaires de l’Association des
-chimistes cantonaux de Suisse, mais au
-maximum 6000 francs par échantillon.
-
-– frais de prélèvement
-
-Selon les tarifs pour le contrôle officiel des
-denrées alimentaires de l’Association des
-chimistes cantonaux de Suisse, mais au
-maximum 200 francs par prélèvement.
-
-– frais d'inspection
-
-Selon les tarifs pour le contrôle officiel des
-denrées alimentaires de l’Association des
-chimistes cantonaux de Suisse, mais au
-maximum 1000 francs par inspection.
-
-– autres prestations
-
-L’émolument est calculé en fonction du temps
-consacré selon le tarif horaire prévu à l’article 5
-du présent arrêté.
-
-– autres frais
-
-Les frais administratifs, frais de travail et de
-déplacement sont facturés en plus selon les
-tarifs prévus aux articles 4, 5 et 6 du présent
-arrêté.
-
-Art. 3 Les émoluments perçus par le laboratoire cantonal dans le cadre de
-l’application de la législation sur les substances dangereuses pour
-l’environnement sont identiques à ceux perçus pour le contrôle officiel des
-denrées alimentaires.
-
-Frais administratifs Art. 4
-
-Les frais administratifs sont fixés comme suit:
-Fr.
-
-–
-–
-–
-–
-–
-–
-
-2
-
-certificat pour l’exportation ......................................................
-50.—
-copie signée d’un certificat pour l’exportation ..........................
-10.—
-contestation lors d'inspection ..................................................
-70.—
-contestation lors d'analyse de marchandise ............................
-50.—
-photocopie par page ...............................................................
-0,20
-frais de port, de téléphone, de fax, etc. .......................... montant effectif
-
-806.15
 
 Tarif horaire
 
-Art. 5 Pour les travaux facturés en fonction du temps consacré, le tarif
-horaire est fixé comme suit:
-Fr.
+Article premier Les prestations des collaborateurs sont fixées selon le tarif
+suivant:
+–
+–
+–
+–
 
-– chimiste cantonal et chimiste cantonal adjoint ..............................
-– collaborateur(trice) scientifique, inspecteur(trice) cantonal ...........
-– autre personnel.............................................................................
+Emoluments
 
-150.–
-125.–
-100.–
+chimiste cantonal, vétérinaire cantonal et leurs adjoints Fr. 170.– / heure
+vétérinaire officiel et collaborateurs scientifiques
+Fr. 150.– / heure
+inspecteurs, contrôleurs et autres collaborateurs
+Fr. 110.– / heure
+selon
+l'ordonnance
+sur les
+vérificateurs en métrologie
+émoluments de vérification,
+du 23 novembre 2005
 
-Frais de
-déplacement
+Art. 2 Le service de la consommation et des affaires vétérinaires (SCAV)
+perçoit les émoluments suivants:
 
-Art. 6 Pour les déplacements par le personnel en véhicule privé ou de
-service, le tarif kilométrique facturé est de 1 franc par kilomètre.
-
-Participation des
-communes au
-contrôle des
-denrées
-alimentaires
-
-Art. 7 Le taux de participation financière des communes prévu à l’article
-18, alinéa 3, de la loi d’application de la loi fédérale sur les denrées
-alimentaires est fixé à 3 francs par habitant par année.
-
-Analyses et autres Art. 8 1Les émoluments perçus par le laboratoire cantonal dans le cadre
-prestations pour
-des prestations pour des tiers sont identiques à ceux perçus pour le
-des tiers
-
-contrôle officiel des denrées alimentaires.
-2
-
-En dérogation à l’alinéa 1 ci-devant:
-
-– Lorsqu’un consommateur présente à l’analyse une marchandise dont il
-doute sérieusement de la qualité, le laboratoire cantonal décide des
-analyses à effectuer et facture un émolument compris entre 30 et 100
-francs. Une appréciation globale est communiquée, sans le détail des
-résultats d’analyse.
-– Les émoluments peuvent être diminués d’au maximum 50% pour les
-prestations effectuées pour des associations de consommateurs, des
-institutions reconnues d’utilité publique ou dans d’autres situations
-particulières.
-Abrogation du
-droit en vigueur
-
-Art. 9 L'arrêté fixant les émoluments et les contributions perçus par le
-laboratoire cantonal, du 30 août 19957), est abrogé.
-
-Entrée en vigueur
-
-Art. 10
+FO 2007 No 8
+1)
+RS 817.0
+2)
+RS 817.02
+3)
+RS 817.025.21
+4)
+RSN 806.0
+5)
+RS 941.298.1
+6)
+RS 455
+7)
+RSN 465.0
+8)
+RSN 916.421
+9)
+RSN 636.20
 
 1
 
-Le présent arrêté entre en vigueur le 1er février 2003.
+806.15
+1.
 
+Sécurité alimentaire
+
+1.1.
+
+Contrôles des animaux avant et après l'abattage
+
+1.2.
+
+Contrôles ayant donné lieu à contestation, prestations spéciales et
+autres contrôles qui ne sont pas effectués d’office et qui occasionnent
+un surcroît de travail dépassant le cadre des contrôles ordinaires:
+selon les tarifs pour le contrôle officiel
+– frais d'analyse
+
+– frais de prélèvement
+
+– frais d'inspection
+
+1.3
+
+2
+
+selon arrêté spécial
+
+des denrées alimentaires de
+l’Association des chimistes cantonaux
+de Suisse et selon le tarif spécial pour
+les analyses vétérinaires, mais au
+maximum 6000 francs par échantillon
+selon les tarifs pour le contrôle officiel
+des denrées alimentaires de
+l’Association des chimistes cantonaux
+de Suisse et selon le tarif horaire pour
+les vétérinaires officiels, mais au
+maximum 200 francs par prélèvement
+selon le tarif horaire (art. 1), mais au
+maximum 4000 francs par inspection
+
+– frais administratifs
+– frais de déplacement
+
+Fr.
+Fr.
+
+30.–
+1.– / km
+
+Autorisations
+– autorisation d'exploitation d'un abattoir
+
+Fr. 300.– à 1000.–
+
+2.
+
+Santé animale
+
+2.1.
+
+Contrôles ayant donné lieu à contestation, prestations spéciales et
+autres contrôles qui ne sont pas effectués d’office et qui occasionnent
+un surcroît de travail dépassant le cadre des contrôles ordinaires:
+– frais d'analyse
+selon tarif spécial
+– frais de prélèvement et de port
+Fr.
+50.–
+– frais d'inspection
+selon le tarif horaire (art. 1)
+– frais administratifs
+Fr.
+30.–
+– frais de déplacement
+Fr.
+1.– / km
+
+2.2.
+
+Autorisations:
+– autorisation pour l'affouragement de déchets
+au bétail
+– autorisation de pratiquer l'insémination
+artificielle
+– autorisation pour pareur d'onglons
+– renouvellement annuel
+– autorisation d'organiser une exposition ou un
+marché de bétail
+– autorisation de pratiquer la transhumance
+– autorisation d'exploitation d'un centre
+collecteur de sous-produits animaux
+– autres autorisations
+
+3.
+
+Protection des animaux
+
+3.1
+
+Examen d'une demande d'expériences sur
+animaux
+
+Fr.
+
+150.–
+
+Fr.
+Fr.
+Fr.
+
+100.–
+60.–
+20.–
+
+Fr.
+Fr.
+
+60.– à 200.–
+100.–
+
+Fr.
+Fr.
+
+300.– à 600.–
+60.– à 200.–
+
+Fr.
+
+250.–
+
+806.15
+3.2
+
+3.3.
+
+3.4
+
+3.5.
+
+Rédaction d'une décision administrative:
+– frais d'enquête et de traitement
+– frais administratifs
+– frais de déplacement
+
+selon le tarif horaire (art. 1)
+Fr.
+30.–
+Fr.
+1.– / km
+
+Autorisations:
+– autorisation de détenir des animaux sauvages
+– autorisation d'exploiter un commerce
+zoologique
+– autorisation d'exploiter un parc zoologique
+– autorisation d'organiser une exposition
+d'animaux
+– autorisation de faire de la publicité au moyen
+d'animaux
+– autorisations diverses
+Contrôles:
+– contrôle et renouvellement de l'autorisation de
+détention d'animaux sauvages
+– contrôle d'un commerce d'animaux sans vente
+de médicaments vétérinaires
+– contrôle d'un commerce d'animaux avec vente
+de médicaments vétérinaires
+– frais administratifs
+– frais de déplacement
+– contrôles divers
+Animaux trouvés:
+– frais d'enquête et de traitement
+– frais administratifs
+– frais de déplacement
+– émolument téléphonique
+
+Fr.
+
+100.–
+
+Fr.
+Fr.
+
+200.–
+300.– à 500.–
+
+Fr.
+
+100.–
+
+Fr.
+Fr.
+
+100.–
+100.– à 300.–
+
+Fr.
+
+50.–
+
+Fr.
+
+70.–
+
+Fr.
+Fr.
+Fr.
+Fr.
+
+120.–
+30.–
+1.– / km
+50.– à 300.–
+
+selon le tarif horaire (art. 1)
+Fr.
+30.–
+Fr.
+1.– / km
+Fr.
+2,30 / minute
+
+4.
+
+Vérifications métrologiques
+
+4.1.
+
+Émoluments de vérification
+
+4.2.
+4.2.1.
+
+Débours:
+Pour le déplacement et le transport du matériel
+lors du contrôle des instruments de pesage,
+forfaitairement:
+Pour la première balance (si plusieurs balances
+doivent être vérifiées, la balance ayant la plus
+grande capacité fait référence pour l'application
+du tarif):
+– jusqu'à 5 kg
+Fr.
+12.– plus de 5 kg jusqu'à 20 kg
+Fr.
+15.– plus de 20 kg jusqu'à 50 kg
+Fr.
+25.– plus de 50 kg jusqu'à 100 kg
+Fr.
+30.– plus de 100 kg jusqu'à 200 kg
+Fr.
+40.– plus de 200 kg jusqu'à 500 kg
+Fr.
+50.– plus de 500 kg jusqu'à 1000 kg
+Fr.
+75.– plus de 1000 kg jusqu'à 2000 kg
+Fr.
+90.– plus de 2000 kg jusqu'à 3000 kg
+Fr.
+110.– plus de 3000 kg
+selon le tarif horaire (art. 1)
+
+selon l'ordonnance sur les
+émoluments de vérification,
+du 23 novembre 2005
+
+3
+
+806.15
+et pour chaque balance supplémentaire:
+– jusqu'à 200 kg
+– plus de 200 kg jusqu'à 1000 kg
+– plus de 1000 kg jusqu'à 3000 kg
+– plus de 3000 kg
+4.2.2.
+
+4.3.3
+
+Pour le déplacement et le transport du matériel
+lors du contrôle des stations essence:
+– par station et
+– par pistolet
+– pour une colonne 2 temps
+Pour le déplacement, le transport du matériel et
+l'emploi des gaz de référence et d'étalonnage
+ainsi que l'utilisation de l'appareil mesureur de
+filtres gris lors du contrôle des appareils
+mesureurs des gaz d'échappement:
+– pour le premier appareil
+– par appareil supplémentaire
+– pour les gaz de référence et d'étalonnage
+– pour l'utilisation de l'appareil mesureur de
+filtres gris
+
+Fr.
+Fr.
+Fr.
+
+50.5.18.-
+
+Fr.
+Fr.
+Fr.
+
+50.20.45.-
+
+selon le tarif METAS
+
+4.3.4.
+
+Pour l'utilisation de la jauge étalon de 2000 litres:
+– par vérification
+Fr.
+120.– pour son déplacement
+selon le tarif horaire (art. 1)
+
+4.3.5.
+
+Pour l'utilisation de la jauge étalon de 60 litres:
+– par vérification
+
+4.3.6.
+
+Pour tous autres travaux, instruments et
+matériels nécessaires à la vérification:
+a. travaux
+b. frais de déplacement
+
+Fr.
+
+30.-
+
+selon le tarif horaire (art. 1)
+Fr.
+1.– / km
+
+4.3.7
+
+Certificats de vérification et de contrôle
+
+5.
+
+Police des chiens
+
+5.1
+
+Intervention en cas d'agression et autres
+interventions en relation avec la dangerosité des
+chiens:
+– frais d'intervention
+selon le tarif horaire (art. 1)
+– frais de déplacement
+Fr.
+1.– / km
+
+5.2.
+
+Rédaction d'une décision administrative:
+– frais d'enquête et de traitement
+– frais administratifs
+– frais de déplacement
+
+selon le tarif horaire (art. 1)
+Fr.
+30.–
+Fr.
+1.– / km
+
+Eaux de baignade
+– diverses expertises
+– frais administratifs
+– frais de déplacement
+
+selon le tarif horaire (art. 1)
+Fr.
+30.–
+Fr.
+1.– / km
+
+6.
+
+4
+
+6.20.40.selon le tarif horaire (art. 1)
+
+Fr.
+
+7.
+
+Affaires vétérinaires
+
+7.1.
+
+Contrôles:
+– contrôle d'une pharmacie privée de vétérinaire
+
+Fr.
+
+60.-
+
+150.–
+
+806.15
+– contrôle de la remise de médicaments
+vétérinaires à des apiculteurs
+
+Fr.
+
+70.–
+
+7.2.
+
+Contrôles ayant donné lieu à contestation et
+contrôles spéciaux ayant occasionné plus de
+travail que les contrôles habituels:
+– frais de prélèvement et de port
+Fr.
+50.–
+– frais d'analyse
+selon tarif spécial
+– frais de traitement
+selon le tarif horaire (art. 1)
+– frais administratifs
+Fr.
+30.–
+– frais de déplacement
+Fr.
+1.– / km
+
+7.3.
+
+Autorisations:
+– autorisation de pratiquer en qualité de
+médecin-vétérinaire
+– autorisation de pratiquer en qualité d'assistant
+avec diplôme étranger non reconnu équivalent
+– autorisation de pratiquer en qualité de
+professionnel paravétérinaire
+– prolongation ou renouvellement d'une
+autorisation de pratiquer
+– autorisation de pratiquer plus de deux ans en
+qualité d'assistant auprès du même cabinet
+vétérinaire
+– retrait d'une autorisation de pratiquer
+– autorisation d'ouvrir et d'exploiter une
+pharmacie privée de vétérinaire
+– autorisation de remise de médicaments
+vétérinaires à des apiculteurs
+
+Fr.
+
+400.– à 600.–
+
+Fr.
+
+150.–
+
+Fr.
+
+100.– à 300.–
+
+Fr.
+
+100.–
+
+Fr.
+Fr.
+
+100.–
+200.– à 500.–
+
+Fr.
+
+300.– à 800.–
+
+Fr.
+
+100.– à 300.–
+
+Fr.
+
+15.– la pièce
+
+7.4.
+
+Blocs d'ordonnances vétérinaires:
+
+8.
+
+Importation
+
+8.1
+
+Mise en quarantaine annuelle pour l'importation
+de volaille, y compris les frais administratifs
+
+Fr.
+
+180.–
+
+Mise en quarantaine pour l'importation d'autres
+oiseaux:
+a. le mille
+b. mais au minimum
+c. frais administratifs
+
+Fr.
+Fr.
+Fr.
+
+10.60.30.-
+
+Importation d'animaux vivants nécessitant des
+mesures de surveillance:
+a. le premier animal
+b. les animaux suivants
+c. frais administratifs
+
+Fr.
+Fr.
+Fr.
+
+60.–
+10.–
+30.–
+
+8.2.
+
+8.3.
+
+8.4.
+
+Contrôle vétérinaire officiel en cas d'importation:
+a. frais de traitement
+selon le tarif horaire (art. 1)
+b. frais administratifs
+Fr.
+30.–
+c. frais de déplacement
+Fr.
+1.– / km
+d. frais de prélèvement et de port
+Fr.
+50.–
+e. frais d'analyse
+selon tarif spécial
+
+5
+
+806.15
+9.
+
+Exportation:
+
+9.1
+
+établissement d'un pré-certificat pour
+l'exportation de bovins
+
+Fr.
+
+16.-
+
+9.2
+
+établissement d'un certificat pour l'exportation
+
+Fr.
+
+60.-
+
+9.3
+
+copie signée d'un certificat pour l'exportation
+
+Fr.
+
+10.-
+
+9.4
+
+validation d'un certificat pour l'exportation
+
+Fr.
+
+30.-
+
+9.5
+
+contrôle vétérinaire officiel en cas d'exportation, y
+compris établissement d'un certificat TRACES:
+a. frais de traitement
+selon le tarif horaire (art. 1)
+b. frais administratifs
+Fr.
+30.c. frais de déplacement
+Fr.
+1.– / km
+d. frais de prélèvement et de port
+Fr.
+50.–
+e. frais d'analyse
+selon tarif spécial
+
+10.
+
+Divers mandats pour tiers
+– frais d'analyse
+
+– frais d'expertise
+– frais administratifs
+– frais de déplacement
+Réductions
+
+selon les tarifs pour le contrôle officiel des
+denrées alimentaires de l’Association des
+chimistes cantonaux de Suisse et selon le
+tarif spécial pour les analyses vétérinaires
+
+selon le tarif horaire (art. 1)
+Fr.
+30.–
+Fr.
+1.– / km
+
+Art. 3 Les émoluments fixés aux articles 1 et 2 peuvent être réduits selon les
+règles suivantes:
+– Lorsqu'un consommateur présente à l'analyse une marchandise dont il
+doute sérieusement de la qualité, le service décide des analyses à effectuer
+et facture un émolument compris entre 30 et 100 francs. Une appréciation
+globale est communiquée, sans le détail des résultats d'analyse.
+– Une réduction de 50% des émoluments peut être octroyée lors de
+prestations effectuées pour des associations de consommateurs, des
+institutions reconnues d'utilité publique ou dans d'autres situations
+particulières.
+
+Abrogation du droit Art. 4
+en vigueur
+
+Sont abrogées les dispositions légales suivantes:
+
+- l'arrêté fixant les émoluments et les contributions perçus par le laboratoire
+cantonal, du 22 janvier 20031);
+- l'arrêté concernant les émoluments perçus par le service vétérinaire
+cantonal, du 12 novembre 20032);
+
+- le règlement concernant l'office de vérification en métrologie, du 23
+décembre 19983).
+Entrée en vigueur
+
+Art. 5 1Le présent arrêté entre en vigueur le 1er janvier 2007.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+1)
+2)
+3)
 
-7)
+6
 
-FO 1995 N° 67
-
-3
+FO 2003 N° 8
+FO 2003 N° 88
+FO 1999 N° 1
