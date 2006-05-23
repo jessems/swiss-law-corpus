@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "162.611"
 title: "Arrêté concernant le statut des magistrats de l'ordre judiciaire"
 lang: "fr"
-version: "1985-10-14"
-source: "https://www.lexfind.ch/tolv/55527/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/55528/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10464"
 format: "pdf"
 ---
@@ -18,35 +18,41 @@ Arrêté
 concernant le statut des magistrats
 de l'ordre judiciaire
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'organisation judiciaire, du 27 juin 19791);
-sur la proposition des conseillers d'Etat, chefs des départements de
-Justice et des Finances,
+sur la proposition des conseillers d'Etat, chefs des départements de Justice et
+des Finances,
 arrête:
 
 1. Congés pour
-Article premier 1En cas d'accident, de maladie ou de service militaire, les
 cause
-d'accident, de magistrats de l'ordre judiciaire doivent immédiatement avertir le
-maladie ou de département de Justice et l'office du personnel de l'Etat.
+d'accident, de
+maladie ou de
 service militaire
+
+Article premier2) 1En cas d'accident, de maladie ou de service militaire, les
+magistrats de l'ordre judiciaire doivent immédiatement avertir le Département
+de la justice, de la sécurité et des finances et le service des ressources
+humaines.
 2
 
-Après cinq jours ouvrables d'absence consécutifs pour cause de maladie
-ou d'accident, les magistrats de l'ordre judiciaire doivent présenter un
-certificat médical à l'office du personnel de l'Etat.
+Après cinq jours ouvrables d'absence consécutifs pour cause de maladie ou
+d'accident, les magistrats de l'ordre judiciaire doivent présenter un certificat
+médical au service des ressources humaines.
 3
 
 Ils peuvent être tenus en tout temps, sous peine de la suppression de leur
 traitement, de se faire examiner aux frais de l'Etat par un médecin désigné,
-d'office ou à la demande de l'office du personnel de l'Etat, par le Tribunal
+d'office ou à la demande du service des ressources humaines, par le Tribunal
 cantonal.
 4
 
-S'ils ont des motifs sérieux d'agir de la sorte, ils peuvent récuser le
-médecin chargé de les examiner, cela dans les dix jours à compter de celui
-où l'identité leur en est communiquée; dans cette éventualité, le Tribunal
-cantonal statue.
+S'ils ont des motifs sérieux d'agir de la sorte, ils peuvent récuser le médecin
+chargé de les examiner, cela dans les dix jours à compter de celui où l'identité
+leur en est communiquée; dans cette éventualité, le Tribunal cantonal statue.
 5
 
 Le présent article est applicable par analogie en cas de grossesse d'un
@@ -57,89 +63,83 @@ moteur privé
 
 Art. 2 1Les magistrats de l'ordre judiciaire peuvent utiliser un véhicule à
 moteur privé dans l'exercice de leurs fonctions.
-
-RLN VII 731
-1)
-RSN 161.1
-
-1
-
-162.611
 2
 
 Sous réserve des effets de l'assurance casco conclue par l'Etat, tout
 dommage se produisant à l'occasion de l'utilisation d'un véhicule à moteur
-privé pour le service de l'Etat est à la charge du magistrat intéressé ou du
-tiers responsable, même si aucune faute ne peut être imputée au premier
-nommé.
+privé pour le service de l'Etat est à la charge du magistrat intéressé ou du tiers
+responsable, même si aucune faute ne peut être imputée au premier nommé.
 3. Indemnités de
 déplacements
 
-1
-
-Art. 3 Les magistrats de l'ordre judiciaire ont droit aux indemnités de
+Art. 33) 1Les magistrats de l'ordre judiciaire ont droit aux indemnités de
 déplacements fixées pour les fonctionnaires supérieurs.
 2
 
-Sous peine de péremption, ils doivent présenter les décomptes de leurs
-frais de transport et de subsistance au département de Justice au plus tard
-dans les deux mois à compter du déplacement.
-3
-
-Après avoir approuvé ces décomptes, le département de Justice les
-transmet au service du contrôle des finances de l'Etat.
-4. Vacances
-
+Sous peine de péremption, ils doivent présenter les décomptes de leurs frais
+de transport et de subsistance au Département de la justice, de la sécurité et
+des finances au plus tard dans les deux mois à compter du déplacement.
+RLN VII 731
+1)
+RSN 161.1
 2)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+3)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
-Art. 4
-Les magistrats de l'ordre judiciaire ont droit à des vacances
-payées:
+162.611
+3
+
+Après avoir approuvé ces décomptes, le Département de la justice, de la
+sécurité et des finances les transmet au service des ressources humaines.
+4. Vacances
+
+Art. 44)
+
+1
+
+Les magistrats de l'ordre judiciaire ont droit à des vacances payées:
+
 a) en général: pendant 25 jours ouvrables par année civile;
-b) s'ils ont atteint l'âge de 60 ans: pendant 30 jours ouvrables par année
-civile.
+b) s'ils ont atteint l'âge de 60 ans: pendant 30 jours ouvrables par année civile.
 2
 
-La durée des vacances est fixée sur la base du service accompli au cours
-des douze mois qui précèdent le 1er juillet de chaque année.
+La durée des vacances est fixée sur la base du service accompli au cours des
+douze mois qui précèdent le 1er juillet de chaque année.
 3
 
 L'âge déterminant est celui du 1er juillet de l'année civile en cours.
 
 4
 
-Les magistrats qui commencent ou qui quittent le service de l'Etat au
-cours d'une année calculée conformément au présent article ont droit, pour
-cette année-là, à un nombre de jours de vacances proportionnel au
-nombre de mois d'activité ou, à leur demande, à une indemnité égale au
-traitement et aux allocations correspondants.
+Les magistrats qui commencent ou qui quittent le service de l'Etat au cours
+d'une année calculée conformément au présent article ont droit, pour cette
+année-là, à un nombre de jours de vacances proportionnel au nombre de mois
+d'activité ou, à leur demande, à une indemnité égale au traitement et aux
+allocations correspondants.
 5
 
-Les dispositions concernant la réduction des vacances des fonctionnaires
-de l'Etat absents pour cause de service militaire ou pour un autre motif
-sont au surplus applicables.
+Les dispositions concernant la réduction des vacances des fonctionnaires de
+l'Etat absents pour cause de service militaire ou pour un autre motif sont au
+surplus applicables.
 5. Entrée en
 vigueur
 
+6. Exécution
+
 Art. 5 Le présent arrêté entre en vigueur:
 a) avec effet au 1er janvier 1980, dans le cas de l'article 4;
-er
-b) avec effet au 1 juillet 1980, dans les autres cas.
+b) avec effet au 1er juillet 1980, dans les autres cas.
+Art. 65) Le Département de la justice, de la sécurité et des finances est
+chargé de l'application du présent arrêté, qui sera publié dans la Feuille
+officielle et inséré au Recueil de la législation neuchâteloise.
 
-2)
+4)
+5)
 
 2
 
 Teneur selon A du 14 octobre 1985 (RLN XI 235)
-
-162.611
-
-6. Exécution
-
-Art. 6 Les départements de Justice et des Finances sont chargés de
-l'application du présent arrêté, qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
-
-3
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
