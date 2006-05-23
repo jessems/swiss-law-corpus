@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.012"
 title: "Arrêté désignant les autorités compétentes en matière de commerce itinérant"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/62654/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/62655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11858"
 format: "pdf"
 ---
@@ -18,21 +18,23 @@ Arrêté
 désignant les autorités compétentes
 en matière de commerce itinérant
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le commerce itinérant, du 23 mars 20011);
 vu l'ordonnance sur le commerce itinérant, du 4 septembre 20022);
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale,
-du 22 mars 19833);
+vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+22 mars 19833);
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
 arrête:
-
 Autorité cantonale
 compétente
 
-Article premier 1Le service du commerce et des patentes (SCP) est
-l'autorité cantonale compétente au sens de la législation fédérale sur le
-commerce itinérant.
+Article premier 1Le service du commerce et des patentes (SCP) est l'autorité
+cantonale compétente au sens de la législation fédérale sur le commerce
+itinérant.
 2
 
 Il est chargé de son application.
@@ -47,34 +49,19 @@ Ils procèdent d'office ou sur réquisition du SCP à tous les contrôles et
 vérifications nécessaires.
 Exécution
 
-Art. 3 Le Département de l'économie publique est chargé de l'exécution du
-présent arrêté.
+Art. 34) Le Département de l'économie est chargé de l'exécution du présent
+arrêté.
 
 Abrogation
 
-Art. 4 Le règlement concernant le commerce ambulant ou temporaire, du
-4 novembre 19924), est abrogé dès l'entrée en vigueur du présent arrêté.
-
-FO 2003 No 4
-1)
-RS 943.1
-2)
-RS 943.11
-3)
-RSN 152.100
-4)
-RLN XVI 551
-
-1
-
-941.012
+Art. 4 Le règlement concernant le commerce ambulant ou temporaire, du 4
+novembre 19925), est abrogé dès l'entrée en vigueur du présent arrêté.
 
 Entrée en vigueur
 et publication
 
 Art. 5 1Le présent
 au 1er janvier 2003.
-2
 
 arrêté
 
@@ -90,7 +77,21 @@ effet
 
 rétroactif
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2
+FO 2003 No 4
+1)
+RS 943.1
+2)
+RS 943.11
+3)
+RSN 152.100
+4)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+5)
+RLN XVI 551
+
+1
