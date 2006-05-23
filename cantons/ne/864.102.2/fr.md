@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "864.102.2"
 title: "Arrêté concernant les indemnités versées lors des cours pour sapeurs-pompiers et des inspections"
 lang: "fr"
-version: "2004-03-29"
-source: "https://www.lexfind.ch/tolv/56391/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/56393/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10613"
 format: "pdf"
 ---
@@ -18,13 +18,16 @@ Arrêté
 concernant les indemnités versées lors des cours
 pour sapeurs-pompiers et des inspections
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du feu (LPF), du 7 février 19961);
 vu l'article 3 de l'arrêté concernant le financement des mesures de défense
-contre l'incendie et les éléments naturels, de lutte contre les hydrocarbures,
-les produits chimiques et la radioactivité, du 11 avril 20012);
-sur la proposition de la conseillère d'Etat, cheffe du Département de la
-justice, de la santé et de la sécurité,
+contre l'incendie et les éléments naturels, de lutte contre les hydrocarbures, les
+produits chimiques et la radioactivité, du 11 avril 20012);
+sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
+de la santé et de la sécurité,
 arrête:
 
 Article premier Les indemnités versées lors des cours fédéraux et
@@ -35,11 +38,11 @@ Fr.
 
 Chef de discipline et instructeur ..............................................
 Machiniste, chauffeur, chef du matériel ..................................
-Elève aux cours fédéraux .......................................................
-Personnel auxiliaire ................................................................
+Elève aux cours fédéraux ........................................................
+Personnel auxiliaire .................................................................
 Participant à la journée des commandants .............................
-Instructeurs en perfectionnement ...........................................
-Elève aux cours cantonaux ....................................................
+Instructeurs en perfectionnement ............................................
+Elève aux cours cantonaux .....................................................
 
 200.–
 150.–
@@ -52,10 +55,26 @@ Elève aux cours cantonaux ....................................................
 – Les cours préparatoires sont soldés selon le même barème. Si un jour
 complet n'est pas effectué (au moins 8 heures), la solde est réduite de
 moitié.
+b) Travaux de préparation
+Forfait par jour de cours (non compris cours préparatoires):
 
-o
+Fr.
 
-FO 2004 N 26
+Chef de discipline ....................................................................
+
+100.–
+
+– Préparation de documents pour les besoins didactiques du cours:
+Fr.
+
+Forfait ......................................................................................
+
+200.–
+
+Ce forfait est uniquement versé aux personnes qui ne remplissent pas la
+fonction de chef de discipline.
+
+FO 2004 No 26
 1)
 RSN 861.10
 2)
@@ -64,79 +83,57 @@ RSN 864.12
 1
 
 864.102.2
-b) Travaux de préparation
-Forfait par jour de cours (non compris cours préparatoires):
-
-Fr.
-
-Chef de discipline ...................................................................
-
-100.–
-
-– Préparation de documents pour les besoins didactiques du cours:
-Fr.
-
-Forfait .....................................................................................
-
-200.–
-
-Ce forfait est uniquement versé aux personnes qui ne remplissent pas
-la fonction de chef de discipline.
 c) Conférenciers
-– Par conférencier, pour autant qu'il ne fasse pas partie de l'état-major
-du cours, pour une ou plusieurs conférences:
+– Par conférencier, pour autant qu'il ne fasse pas partie de l'état-major du
+cours, pour une ou plusieurs conférences:
 Fr.
 
-Forfait .....................................................................................
+Forfait ......................................................................................
 
 100.–
 
 d) Déplacements
 – L'indemnité de déplacement est versée pour chaque jour de cours, y
-compris les cours préparatoires. Le trajet est compté depuis le
-domicile jusqu'au lieu du cours, aller-retour. Un déplacement est
-également compté pour les conférenciers.
+compris les cours préparatoires. Le trajet est compté depuis le domicile
+jusqu'au lieu du cours, aller-retour. Un déplacement est également
+compté pour les conférenciers.
 Fr.
 
-Par kilomètre ..........................................................................
+Par kilomètre ...........................................................................
 
 0,69
 
-– Pour chaque cours, une tabelle des kilomètres est établie par le
-service de la sécurité civile et militaire sur la base de la tabelle
-officielle de l'Etat.
+– Pour chaque cours, une tabelle des kilomètres est établie par le service
+de la sécurité civile et militaire sur la base de la tabelle officielle de l'Etat.
 e) Subsistance
-– Les repas sont composés d'un plat du jour accompagné d'un dessert
-et de boissons non alcoolisées.
+– Les repas sont composés d'un plat du jour accompagné d'un dessert et
+de boissons non alcoolisées.
 – Au centre d'instruction, les prix et la composition des repas sont fixés
-selon le contrat passé avec le gérant du restaurant situé dans le
-même bâtiment que le centre d'instruction.
+selon le contrat passé avec le gérant du restaurant situé dans le même
+bâtiment que le centre d'instruction.
 – En dehors du centre d'instruction, les prix des repas sont fixés comme
 suit:
 Fr.
 
-Repas de midi ........................................................................
-Repas du soir .........................................................................
+Repas de midi .........................................................................
+Repas du soir ..........................................................................
 Repas du soir pour l'état-major du cours ................................
-Collation .................................................................................
-2
+Collation ..................................................................................
 
 25.–
 20.–
 30.–
 8.–
 
-864.102.2
 – Lors de chaque cours, un souper facultatif, à la charge du cours, peut
 être organisé à l'intention des participants.
 f) Véhicules
-– L'utilisation des véhicules des corps de sapeurs-pompiers et des
-centres de secours est indemnisée sur la base d'un forfait par jour
-d'utilisation:
+– L'utilisation des véhicules des corps de sapeurs-pompiers et des centres
+de secours est indemnisée sur la base d'un forfait par jour d'utilisation:
 Fr.
 
-Véhicule lourd ........................................................................
-Véhicule léger ........................................................................
+Véhicule lourd .........................................................................
+Véhicule léger .........................................................................
 
 100.–
 50.–
@@ -145,7 +142,7 @@ Véhicule léger ...............................................................
 élève, pour les besoins du service:
 Fr.
 
-Par kilomètre ..........................................................................
+Par kilomètre ...........................................................................
 
 0,69
 
@@ -154,13 +151,16 @@ g) Locaux
 – Aucune indemnité n'est versée pour l'utilisation de locaux appartenant
 aux corps de sapeurs-pompiers et aux centres de secours.
 – L'utilisation de locaux privés est indemnisée selon les frais effectifs.
+
+2
+
+864.102.2
 h) Matériel
 – Aucune indemnité n'est versée pour l'utilisation d'engins et de matériel
-appartenant aux corps de sapeurs-pompiers et aux centres de
-secours, ainsi que pour les dommages causés à l'équipement et
-l'habillement.
-– L'utilisation d'engins et de matériel privés est indemnisée selon les
-frais effectifs.
+appartenant aux corps de sapeurs-pompiers et aux centres de secours,
+ainsi que pour les dommages causés à l'équipement et l'habillement.
+– L'utilisation d'engins et de matériel privés est indemnisée selon les frais
+effectifs.
 – Le matériel de consommation tel que mousse, poudre, produits
 absorbants, etc. est remboursé selon les frais effectifs.
 – Les coûts de réparation pour du matériel endommagé pendant une
@@ -170,15 +170,11 @@ de la maison du feu sont les suivantes:
 a) Solde
 Fr.
 
-– 1 soirée ..................................................................................
+– 1 soirée ...................................................................................
+– ½ jour ......................................................................................
+– 1 jour .......................................................................................
 
 100.–
-3
-
-864.102.2
-– ½ jour .....................................................................................
-– 1 jour ......................................................................................
-
 140.–
 200.–
 
@@ -187,30 +183,29 @@ b) Déplacements
 centre d'instruction de Couvet, aller-retour.
 Fr.
 
-Par kilomètre ..........................................................................
+Par kilomètre ...........................................................................
 
 0,69
 
 – La tabelle officielle de l'Etat fait office de référence.
-Art. 3 Les indemnités versées aux inspecteurs désignés par le
-Département de la justice, de la santé et de la sécurité, lors des inspections
-des corps de sapeurs-pompiers et des centres de secours sont les
-suivantes:
+Art. 33) Les indemnités versées aux inspecteurs désignés par le Département
+de la justice, de la sécurité et des finances, lors des inspections des corps de
+sapeurs-pompiers et des centres de secours sont les suivantes:
 a) Indemnités
 Fr.
 
-– Par inspection ........................................................................
+– Par inspection .........................................................................
 – Inspection principale ...............................................................
 
 100.–
 200.–
 
 b) Déplacements
-– L'indemnité de déplacement est comptée depuis le domicile jusqu'au
-lieu de l'inspection, aller-retour.
+– L'indemnité de déplacement est comptée depuis le domicile jusqu'au lieu
+de l'inspection, aller-retour.
 Fr.
 
-Par kilomètre ..........................................................................
+Par kilomètre ...........................................................................
 
 0,69
 
@@ -219,22 +214,26 @@ Art. 4 Aucune indemnité mentionnée dans le présent arrêté ne peut être
 versée aux fonctionnaires du service de la sécurité civile et militaire.
 Art. 5 En cas de carences relevées lors de l'inspection principale, les frais
 d'une inspection complémentaire seront facturés au corps de sapeurspompiers concerné.
-Art. 6 L'arrêté concernant les indemnités versées lors des cours pour
-sapeurs-pompiers et des inspections, du 27 août 19973), est abrogé.
-
 3)
 
-4
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
-FO 1997 N° 66
+3
 
 864.102.2
-Art. 7 1Le Département de la justice, de la santé et de la sécurité est
-chargé de l'application du présent arrêté qui entre immédiatement en
-vigueur.
+Art. 6 L'arrêté concernant les indemnités versées lors des cours pour
+sapeurs-pompiers et des inspections, du 27 août 19974), est abrogé.
+Art. 75) 1Le Département de la justice, de la sécurité et des finances est
+chargé de l'application du présent arrêté qui entre immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5
+4)
+5)
+
+4
+
+FO 1997 N° 66
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
