@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.350"
 title: "Arrêté concernant les expériences pédagogiques dans les écoles publiques"
 lang: "fr"
-version: "1973-12-21"
-source: "https://www.lexfind.ch/tolv/62372/fr"
+version: "2006-05-24"
+source: "https://www.lexfind.ch/tolv/62373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11789"
 format: "pdf"
 ---
@@ -18,20 +18,19 @@ Arrêté
 concernant les expériences pédagogiques
 dans les écoles publiques
 
+Etat au
+24 mai 2006
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement primaire, du 18 novembre 19081);
-vu la loi sur l'enseignement secondaire, du 22 avril 19192), révisée
-notamment le 10 décembre 1962;
-3)
-
-vu la loi sur la formation professionnelle, du 17 mai 1938 , révisée
-notamment le 16 décembre 1970;
+vu la loi sur l'enseignement secondaire, du 22 avril 19192), révisée notamment
+le 10 décembre 1962;
+vu la loi sur la formation professionnelle, du 17 mai 19383), révisée notamment
+le 16 décembre 1970;
 vu la loi portant adhésion au concordat intercantonal sur la coordination
-4)
-scolaire, du 16 décembre 1970 ;
-vu le rapport du Conseil d'Etat au Grand Conseil sur la coordination
-scolaire et les tendances nouvelles de l'enseignement, du 13 novembre
-1970;
+scolaire, du 16 décembre 19704);
+vu le rapport du Conseil d'Etat au Grand Conseil sur la coordination scolaire et
+les tendances nouvelles de l'enseignement, du 13 novembre 1970;
 sur la proposition du conseiller d'Etat, chef du département de l'Instruction
 publique,
 arrête:
@@ -43,17 +42,29 @@ pédagogique, sous forme d'expériences, dans la mesure où elle est
 compatible avec les intérêts de l'élève.
 2
 
-Est considéré comme expérience pédagogique, au sens du présent
-arrêté, tout enseignement qui conduit à déroger au plan d'études prescrit,
-à utiliser des moyens d'enseignement non reconnus ou à modifier
-sensiblement les rapports usuels entre maître et élèves.
+Est considéré comme expérience pédagogique, au sens du présent arrêté,
+tout enseignement qui conduit à déroger au plan d'études prescrit, à utiliser
+des moyens d'enseignement non reconnus ou à modifier sensiblement les
+rapports usuels entre maître et élèves.
 Organisation
 
-1
+Art. 2 1Le présent arrêté fixe les conditions dans lesquelles des expériences
+pédagogiques peuvent être entreprises dans les écoles publiques.
+2
 
-Art. 2 Le présent arrêté fixe les conditions dans lesquelles des
-expériences pédagogiques peuvent être entreprises dans les écoles
-publiques.
+A cet effet, il énonce la procédure que les autorités scolaires doivent suivre
+pour obtenir l'autorisation d'organiser de telles expériences.
+Initiative
+
+Art. 35) L'initiative peut émaner du Département de l'éducation, de la culture
+et des sports (ci-après: le département), de commissions scolaires, de
+directions d'école ou de membres du corps enseignant.
+
+Cadre des
+expériences
+
+Art. 4 1Les expériences doivent être organisées dans le cadre général de la
+législation scolaire en vigueur.
 RLN V 521
 1)
 RSN 410.10; actuellement L du 28 mars 1984
@@ -63,85 +74,62 @@ RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
 RLN I 694; actuellement L du 22 février 2005 (RSN 414.10)
 4)
 RSN 410.180
+5)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 410.350
-
 2
 
-A cet effet, il énonce la procédure que les autorités scolaires doivent
-suivre pour obtenir l'autorisation d'organiser de telles expériences.
-Initiative
-
-Art. 3 L'initiative peut émaner du département de l'Instruction publique, de
-commissions scolaires, de directions d'école ou de membres du corps
-enseignant.
-
-Cadre des
-expériences
-
-Art. 4 1Les expériences doivent être organisées dans le cadre général de
-la législation scolaire en vigueur.
-2
-
-Elles ne doivent pas mettre en cause les mesures de coordination scolaire
-sur les plans suisse et romand.
+Elles ne doivent pas mettre en cause les mesures de coordination scolaire sur
+les plans suisse et romand.
 Réserve
 
-Art. 5 Les expériences qui pourraient compromettre le déroulement
-ultérieur des études ou troubler l'activité des classes ne sont pas
-autorisées.
+Art. 5 Les expériences qui pourraient compromettre le déroulement ultérieur
+des études ou troubler l'activité des classes ne sont pas autorisées.
 
 Procédure
 
-Art. 6 Les propositions d'expériences doivent être transmises pour
-examen au département de l'Instruction publique, munies, s'il y a lieu, des
-préavis de la commission scolaire et de la direction d'école; ces demandes
-sont adressées jusqu'au 31 octobre de l'exercice civil précédant l'année
-scolaire au cours de laquelle il est prévu de procéder à l'expérience.
-
-1
-
+Art. 66) 1Les propositions d'expériences doivent être transmises pour examen
+au département, munies, s'il y a lieu, des préavis de la commission scolaire et
+de la direction d'école; ces demandes sont adressées jusqu'au 31 octobre de
+l'exercice civil précédant l'année scolaire au cours de laquelle il est prévu de
+procéder à l'expérience.
 2
 
-Les propositions mentionnent le but et la durée de l'expérience, les
-classes dans lesquelles il est prévu de l'appliquer, les noms des maîtres
-intéressés, le programme de travail détaillé et donnent, le cas échéant, des
-informations sur les modalités financières de l'opération.
+Les propositions mentionnent le but et la durée de l'expérience, les classes
+dans lesquelles il est prévu de l'appliquer, les noms des maîtres intéressés, le
+programme de travail détaillé et donnent, le cas échéant, des informations sur
+les modalités financières de l'opération.
 Conditions de
 réalisation
 
-Art. 7 1Après avoir consulté les organes intéressés, le département de
-l'Instruction publique fixe les conditions de réalisation et d'évaluation de
-l'expérience.
+Art. 77) 1Après avoir consulté les organes intéressés, le département fixe les
+conditions de réalisation et d'évaluation de l'expérience.
 2
 
-Il veille à ce que les autorités scolaires assument l'information des parents
-et obtiennent, le cas échéant, leur approbation.
+Il veille à ce que les autorités scolaires assument l'information des parents et
+obtiennent, le cas échéant, leur approbation.
 3
 
-Au besoin, il peut astreindre les maîtres intéressés à compléter leur
-formation professionnelle.
+Au besoin, il peut astreindre les maîtres intéressés à compléter leur formation
+professionnelle.
 Contrôle des
 expériences
 
+Art. 88) 1Le département peut confier le contrôle d'une expérience à la
+direction de l'école, voire à la commission scolaire si la réforme envisagée a
+des incidences sur la gestion de l'école.
 2
 
-Art. 8 1Le département de l'Instruction publique peut confier le contrôle
-d'une expérience à la direction de l'école, voire à la commission scolaire si
-la réforme envisagée a des incidences sur la gestion de l'école.
-
-410.350
-2
-
-Il peut également désigner des experts chargés d'apprécier en tout temps
-le déroulement de l'expérience.
+Il peut également désigner des experts chargés d'apprécier en tout temps le
+déroulement de l'expérience.
 Rapport
 
-Art. 9 1A la fin de l'année scolaire ou plus tôt s'il l'estime nécessaire,
-l'organe de contrôle désigné rend compte au département de l'Instruction
-publique du déroulement de l'expérience et présente ses conclusions.
+Art. 99) 1A la fin de l'année scolaire ou plus tôt s'il l'estime nécessaire,
+l'organe de contrôle désigné rend compte au département du déroulement de
+l'expérience et présente ses conclusions.
 2
 
 La commission scolaire est dans tous les cas informée des conclusions du
@@ -155,9 +143,20 @@ habituelles relatives au subventionnement des écoles publiques par l'Etat.
 Entrée en vigueur
 et publication
 
-Art. 11 Le département de l'Instruction publique est chargé de
-l'application du présent arrêté, qui entre immédiatement en vigueur. Il sera
-publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Art. 1110) Le département est chargé de l'application du présent arrêté, qui
+entre immédiatement en vigueur. Il sera publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
 
-3
+6)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+8)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+9)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+10)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+7)
+
+2
