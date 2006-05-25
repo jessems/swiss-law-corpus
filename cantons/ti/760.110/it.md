@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "760.110"
 title: "Regolamento della legge cantonale di applicazione alla legislazione federale sulla circolazione stradale"
 lang: "it"
-version: "2006-02-14"
-source: "https://www.lexfind.ch/tolv/117073/it"
+version: "2006-05-26"
+source: "https://www.lexfind.ch/tolv/117076/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21314"
 format: "pdf"
 ---
@@ -81,10 +81,12 @@ l)
 ad ordinare l’assoggettamento all’obbligo dell’assicurazione per le aziende dell’industria dei veicoli a
 motore in cui si trovano regolarmente veicoli a motore atti a circolare, ma non muniti della licenza di
 circolazione (art. 27 cpv. 2 OAV).
+m) la Sezione della circolazione, Uﬃcio amministrativo, è competente a rilasciare, riﬁutare, revocare i
+contrassegni di parcheggio per persone disabili (art. 20a cpv. 5 ONC).5)
 2
 La Sezione della circolazione può delegare ai Municipi, nell’ambito del rilascio della licenza per allievo
 conducente, la competenza a veriﬁcare e confermare l’identità del richiedente secondo l’art. 11 OAC. In tal
-caso i Comuni sono autorizzati a prelevare una tassa di fr. 10.--.5)
+caso i Comuni sono autorizzati a prelevare una tassa di fr. 10.--.6)
 Sezione della circolazione
 Ufficio tecnico
 Art. 3
@@ -134,8 +136,6 @@ dubbi;
 2. perizie mediche, psicotecniche, psichiatriche o altre specialistiche atte a stabilire, in casi dubbi, il
 grado di idoneità alla guida dei conducenti o di coloro i quali richiedono la licenza di condurre;
 3. l’insegnamento delle norme della circolazione giusta l’art. 40 segg. OAC;
-4. la conﬁsca e la distruzione degli apparecchi e dispositivi che ostacolano, perturbano e vaniﬁcano i
-controlli ufficiali della circolazione stradale (art. 57 b LCS);
 
 c)
 d)
@@ -146,6 +146,8 @@ f)
 g)
 h)
 
+4. la conﬁsca e la distruzione degli apparecchi e dispositivi che ostacolano, perturbano e vaniﬁcano i
+controlli ufficiali della circolazione stradale (art. 57 b LCS);
 5. il sequestro dei documenti di cui alla lett. a) cifra 1 e 2 del presente articolo;
 a presentare le osservazioni alle autorità competenti in caso di ricorso;
 a trasmettere:
@@ -156,7 +158,7 @@ veicoli;
 a richiedere agli organi di polizia complementi, supplementi d’inchiesta o rapporti informativi;
 ad istruire e decidere le contravvenzioni e le denunce previste in materia di circolazione, di polizia
 ferroviaria, di tassa sul traﬃco pesante commisurata alle prestazioni e di durata del lavoro e del riposo
-dei conducenti professionali, salvo nei casi di competenza delle autorità giudiziarie;6)
+dei conducenti professionali, salvo nei casi di competenza delle autorità giudiziarie;7)
 ad istruire e decidere le contravvenzioni e le denunce previste per l’uso illecito di un fondo a scopo di
 posteggio di veicoli;
 a vigilare sulle modalità d’insegnamento delle norme della circolazione.
@@ -171,7 +173,7 @@ b) a sequestrare sul posto le licenze di condurre o di circolazione con relative
 sottoscrivere il divieto di circolazione su territorio svizzero alle persone in possesso della licenza di
 condurre straniera ﬁno a decisione contraria da parte dell’autorità amministrativa e a trasmettere le
 licenze ed i relativi rapporti, entro 5 giorni, alla Sezione, Uﬃcio giuridico (art. 54 LCS, 38, 39, 111 e
-segg. OAC).7)
+segg. OAC).8)
 c)
 a rilasciare le licenze e le targhe di controllo temporanee per i veicoli a motore o i rimorchi,
 conformemente all’art. 20 e seguenti OAV nonché le licenze per i veicoli di riserva giusta l’art. 67 cpv. 4
@@ -217,17 +219,18 @@ Polizie comunali
 1
 Art. 6
 Le polizie comunali esercitano le funzioni loro espressamente delegate dal Dipartimento delle
+
 istituzioni, in particolare:
 a)
 eﬀettuazione dei controlli della circolazione previsti dagli art. 130 e segg. dell’OAC, come pure dei
-
 controlli sulla strada secondo l’art. 23 cpv. 2 dell’Ordinanza per gli autisti (OLR1);
+b)
 constatazione delle infrazioni alle norme della circolazione e perseguimento secondo la procedura
 disciplinare, rispettivamente denuncia alla Sezione della circolazione, Uﬃcio giuridico, se la procedura
 disciplinare non è applicabile o se il contravventore non ha eﬀettuato il pagamento nei termini di legge,
 come pure l’incasso dei relativi depositi cauzionali previsti dall’art. 17 LACS;
 c) eﬀettuazione dell’esame preliminare dell’alito per l’accertamento dello stato di ebrietà rispettivamente
-constatazione e perseguimento dell’infrazione di guida in stato di ebrietà semplice sino allo 0.79‰;8)
+constatazione e perseguimento dell’infrazione di guida in stato di ebrietà semplice sino allo 0.79‰;9)
 d) salvaguardia delle tracce in caso di incidenti della circolazione;
 e) constatazione di incidenti della circolazione per i quali non si procede all’accertamento dei fatti;
 f) accertamento dei fatti in caso di incidente con soli danni materiali;
@@ -240,8 +243,8 @@ sequestro degli apparecchi e dispositivi che ostacolano, perturbano o rendono in
 uﬃciali della circolazione stradale e loro messa a disposizione della Sezione della circolazione, Uﬃcio
 giuridico;
 i) esecuzione degli esami teorici di conducente di ciclomotori;
-l) effettuazione del collaudo dei ciclomotori;9)
-m) sequestro dei ciclomotori e distruzione delle parti manomesse e non conformi alle prescrizioni legali; 10)
+l) effettuazione del collaudo dei ciclomotori;10)
+m) sequestro dei ciclomotori e distruzione delle parti manomesse e non conformi alle prescrizioni legali; 11)
 n)
 citazione per il controllo dei veicoli in caso di difettosità minori e notiﬁcazione alla Sezione della
 circolazione, Uﬃcio tecnico, per l’esame successivo, di veicoli che hanno subito danni importanti o che
@@ -251,11 +254,9 @@ o) ogni altra funzione, nei limiti della legge, se richiesta dalle circostanze.
 2
 La delega a svolgere i compiti previsti dal cpv. 1, deve essere richiesta dal Municipio interessato al
 Dipartimento delle istituzioni, il quale ne fissa le condizioni.
-b)
-
-Ausiliari di polizia11)
+Ausiliari di polizia12)
 1
-Art. 712)
+Art. 713)
 Gli ausiliari di polizia sono competenti a notiﬁcare alla polizia comunale da cui dipendono o alla
 Sezione della circolazione, Uﬃcio giuridico, le denunce per infrazioni rilevate nel caso di veicoli in
 stazionamento.
@@ -288,23 +289,23 @@ Il Dipartimento delle istituzioni può autorizzare il delegato a trattenere l’
 contravvenzioni incassate in via disciplinare e corrispondere allo stesso, in caso di avvio della procedura
 ordinaria, a titolo di rimborso spese, un importo ﬁssato nell’atto di delega, compreso tra fr. 40.-- e fr. 60.-per ogni multa.
 TITOLO II
+
 Capitolo I
 Licenze di circolazione e targhe
-
 Attribuzione
 a) Persone morali
 Art. 10
 La licenza di circolazione è rilasciata alle persone morali o alle unioni di persone, solo se
 presentano l’estratto d’iscrizione nel registro di commercio o un altro atto ufficiale.
 b) stranieri
-Art. 1113)
+Art. 1114)
 La licenza di circolazione per l’immatricolazione deﬁnitiva è rilasciata ai detentori provenienti
 dall’estero solo se in possesso di un permesso di domicilio o di dimora annuale.
 Notifica di messa fuori circolazione
-Art. 1214) Il detentore o il proprietario di un veicolo a motore deve fare annullare la licenza di circolazione
+Art. 1215) Il detentore o il proprietario di un veicolo a motore deve fare annullare la licenza di circolazione
 e l’eventuale duplicato giusta l’art. 81 cpv. 1 OAC.
 Furto e smarrimento
-Art. 1315) In caso di furto e di smarrimento delle targhe, il detentore deve denunciare al più presto il fatto
+Art. 1316) In caso di furto e di smarrimento delle targhe, il detentore deve denunciare al più presto il fatto
 alla polizia cantonale.
 Formato delle targhe
 1
@@ -313,8 +314,8 @@ Il formato è stabilito nei limiti previsti dalle norme federali in materia.
 2
 Le targhe posteriori degli autoveicoli, rimorchi, veicoli da lavoro veicoli speciali, le targhe professionali e
 provvisorie sono disponibili su richiesta sia nel formato lungo (lunghezza 50 cm - altezza 11 cm) sia nel
-formato alto (lunghezza 30 cm - altezza 16 cm).16)
-3 17)
+formato alto (lunghezza 30 cm - altezza 16 cm).17)
+3 18)
 …
 Assegnazione targhe tramite asta
 1
@@ -322,16 +323,16 @@ Art. 15
 Determinati numeri di targa possono essere messi all’asta ed assegnati al miglior offerente.
 2
 I numeri di targa così acquistati possono essere ceduti unicamente al coniuge, ai genitori e ai ﬁgli; per le
-persone giuridiche agli organi delle stesse.18)
+persone giuridiche agli organi delle stesse.19)
 3
 La Sezione della circolazione emana apposite direttive.
 Capitolo II
 Licenze e targhe di controllo temporanee
 Attribuzione
-Art. 1619)
+Art. 1620)
 Le licenze temporanee per i veicoli a motore o i rimorchi, ad eccezione dei veicoli destinati
 all’esportazione, sono concesse conformemente all’art. 20 segg. OAV a persone con domicilio in Svizzera.
-Art. 17-18 …20)
+Art. 17-18 …21)
 Imposte di circolazione e tasse
 Art. 19
 L’imposta di circolazione e le tasse vengono prelevate conformemente al Regolamento di
@@ -352,11 +353,10 @@ c) data del trasporto, luogo di carico e di scarico;
 d) merce da trasportare;
 e)
 dimensioni e peso del trasporto (lunghezza, larghezza, altezza, peso del veicolo e/o del rimorchio a
+
 vuoto, peso del convoglio, pressione sugli assi, velocità massima autorizzata, sbalzo anteriore e
 posteriore).
-
 2Il permesso può essere chiesto per un solo viaggio o per più viaggi. In quest’ultimo caso dev’essere pure
-
 indicato il numero complessivo dei viaggi che si intendono effettuare e le date in cui avranno luogo.
 Scorta della polizia
 Art. 22
@@ -366,7 +366,7 @@ secondo il Decreto esecutivo concernente le tasse per le prestazioni della poliz
 Capitolo IV
 Segnaletica stradale
 In generale
-Art. 2321) L’area del supporto e del coordinamento della Divisione delle costruzioni è competente:
+Art. 2322) L’area del supporto e del coordinamento della Divisione delle costruzioni è competente:
 a) ad approvare, mediante decisione formale, la segnaletica verticale ed orizzontale sia essa provvisoria e
 definitiva, riservato l’art. 5 cifra 4 LACS;
 b)
@@ -416,61 +416,69 @@ per la moderazione del traffico e dei passaggi pedonali, sono a carico dei rispe
 3Le spese per l’acquisto, la posa e la manutenzione della segnaletica verticale e orizzontale concernente le
 opere di moderazione del traffico e dei passaggi pedonali, su strade cantonali all’interno degli abitati, sono a
 carico dei comuni.
+
 Capitolo V
-
-Permessi speciali di parcheggio
+Contrassegni di parcheggio per persone disabili23)
 Titolare
-1La Sezione della circolazione, Uﬃcio amministrativo, è competente a rilasciare, riﬁutare,
+1
 Art. 30
-revocare i permessi speciali di parcheggio ai disabili.
-2Esistono due tipi di permesso speciale di parcheggio per disabili:
-tipo “A” (di colore bianco);
-tipo “B” (di colore verde).
-3Il permesso speciale può essere munito di condizioni.
-4Per disabili si intendono persone gravemente impedite nella loro libertà di movimento in seguito a un
-danno alla salute, segnatamente i ciechi o i menomati ﬁsici che necessitano per i loro spostamenti di
-apparecchiature speciali (sedia a rotelle, ecc.).
-Permesso tipo “A”
+Le persone disabili e le organizzazioni che le trasportano frequentemente possono beneﬁciare
+di facilitazioni di parcheggio. A tale scopo esse devono richiedere il rilascio dell’apposito contrassegno di
+parcheggio.24)
+2
+Per persone disabili s’intendono coloro che, a causa di una netta riduzione della capacità deambulatoria,
+non possono - in modo permanente o per un periodo temporaneo di almeno sei mesi - spostarsi a piedi su
+una distanza superiore a 200 metri circa oppure necessitano per i loro spostamenti di mezzi ausiliari
+speciali.25)
+3 26)
+…
+4 27)
+…
 Art. 31
-Il permesso speciale di tipo “A” (di colore bianco) consente al titolare di:
-a) utilizzare i parcheggi particolarmente riservati ai disabili (art. 65 cpv. 5 OSStr);
-b) utilizzare un posteggio a tempo limitato o in zona blu, 4 ore oltre il tempo concesso;
-c) parcheggiare il veicolo in un posteggio a pagamento, 4 ore oltre l’orario ﬁssato, senza versamento di
-un’ulteriore tassa;
-d)
-parcheggiare in luoghi normalmente vietati, senza costituire tuttavia pericolo o intralcio per la
-circolazione e se non vi siano posti di parcheggio nelle immediate vicinanze; il parcheggio è in
-particolare vietato nei luoghi contrassegnati da un divieto di fermata.
-Permesso tipo “B”
 Art. 32
-Il permesso speciale di tipo “B” (di colore verde) consente al titolare di:
-a) utilizzare un posteggio a tempo limitato o in zona blu, 4 ore oltre il tempo concesso;
-b) parcheggiare il veicolo in un posteggio a pagamento, 4 ore oltre l’orario ﬁssato, senza versamento di
-un’ulteriore tassa;
-c)
-parcheggiare in luoghi normalmente vietati, senza costituire tuttavia pericolo o intralcio per la
-circolazione e se non vi siano posti di parcheggio nelle immediate vicinanze; il parcheggio è in
-particolare vietato nei luoghi contrassegnati da un divieto di fermata.
-Certificato medico
-1Il permesso speciale deve essere chiesto allegando l’apposito certiﬁcato medico compilato,
-Art. 33
-dopo verifica dello stato di salute, da un medico delegato.
-2Il medico delegato si attiene, per la compilazione dell’apposito certiﬁcato medico, alle istruzioni del Medico
-cantonale.
-Validità
-Art. 3422) Il permesso speciale, che deve essere esposto all’interno della vettura in modo ben visibile, è
-gratuito e la sua validità è iscritta sul documento. Il periodo di validità è determinato dalla natura
-dell’infermità, in ogni caso non supera cinque anni.
-Revoca
-Art. 35
 
-In caso di abuso il permesso può essere ritirato e revocato.
+…28)
+…29)
+
+Certificato medico
+1
+Art. 3330)
+Il contrassegno di parcheggio deve essere richiesto tramite istanza scritta e motivata
+allegando l’apposito certificato medico compilato dopo verifica dello stato di salute.
+2
+Il medico cantonale preavvisa i casi dubbi e, ove necessario, stabilisce direttive per la compilazione del
+certificato medico.
+Validità e durata31)
+1
+Art. 3432)
+Il contrassegno di parcheggio non è trasmissibile. Esso è valido unicamente nella misura in cui
+sia utilizzato dal disabile medesimo o nel periodo in cui egli è trasportato o accompagnato.
+2
+Il contrassegno deve essere apposto in modo ben visibile dietro il parabrezza del veicolo unitamente al
+disco orario. Esso è gratuito e la sua durata è iscritta sul documento. Il periodo di durata è determinato dalla
+natura dell’infermità e non supera in ogni caso i cinque anni.
+Diritti33)
+1
+Art. 3534)
+Il contrassegno di parcheggio consente al titolare di parcheggiare:
+a. per due ore al massimo in aree con un segnale o una demarcazione indicante il divieto di parcheggio;
+b. per sei ore al massimo oltre il tempo consentito senza versamento di un’ulteriore tassa;
+c. per due ore al massimo nelle zone d’incontro, anche al di fuori delle aree contrassegnate dagli appositi
+segnali o demarcazioni; nelle zone pedonali vale la stessa autorizzazione a condizione che siano
+consentite eccezioni al divieto d’accesso nella zona,
+purché non si crei pericolo o intralcio per la circolazione e non vi siano posti di parcheggio liberi senza limiti
+di tempo nelle immediate vicinanze.
+2
+Il contrassegno non è valido nelle zone di parcheggio gestite da privati.
+Revoca35)
+Art. 3636)
+
+In caso di abuso il permesso può essere revocato.
 
 Controllo tecnico
-Art. 36
-Se il disabile è parimenti conducente, deve presentare il proprio veicolo ad un controllo tecnico
-presso la Sezione della circolazione, Uﬃcio tecnico, in modo da veriﬁcare l’adeguatezza dell’attrezzatura
-speciale in relazione alla sua invalidità.
+Art. 36a37) Se il disabile è parimenti conducente, deve presentarsi con il proprio veicolo ad un controllo
+tecnico presso la Sezione della circolazione, Uﬃcio tecnico, in modo da veriﬁcare l’adeguatezza
+dell’attrezzatura speciale in relazione alla sua invalidità.
 Capitolo VI
 Manifestazioni sportive
 Richiesta
@@ -481,8 +489,8 @@ dopo aver sentito il parere della polizia cantonale, dei Municipi interessati e,
 di altre autorità.
 2La domanda deve essere presentata alla Sezione della circolazione, Uﬃcio amministrativo, entro il termine
 di:
-6 mesi per le manifestazioni motoristiche
 
+6 mesi per le manifestazioni motoristiche
 2 mesi per le altre manifestazioni
 dalla data prescelta.
 Responsabilità
@@ -603,8 +611,8 @@ dell’interessato.
 2Può essere stabilita una diversa ripartizione dei costi per giustificati motivi.
 TITOLO IV
 Disposizioni finali
-Disposizioni transitorie
 
+Disposizioni transitorie
 1Le deleghe, rilasciate dal Dipartimento delle istituzioni alle polizie comunali, secondo l’art. 5
 Art. 55
 RLACS del 26 novembre 1985, rimangono valide ﬁno all’emanazione delle nuove decisioni di delega
@@ -612,7 +620,6 @@ conformemente all’art. 6 del presente regolamento.
 2I permessi speciali di parcheggio per disabili rilasciati dalla Sezione della circolazione secondo l’art. 28
 RLACS del 26 novembre 1985, rimangono validi ﬁno all’emanazione di nuovi permessi conformemente
 all’art. 30 del presente regolamento.
-
 Disposizioni abrogative
 Art. 56
 Sono abrogati il Regolamento della legge cantonale di applicazione alla legislazione federale
@@ -621,7 +628,7 @@ del 22 novembre 1994.
 Entrata in vigore
 Art. 57
 Il presente regolamento è pubblicato nel Bollettino Uﬃciale delle leggi e degli atti esecutivi del
-Cantone Ticino ed entra immediatamente in vigore.23)
+Cantone Ticino ed entra immediatamente in vigore.38)
 
 Pubblicato nel BU 1999, 76.
 
@@ -642,19 +649,19 @@ Cifra 1 modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 
 5)
 
-Cpv. introdotto dal R 18.3.2003; in vigore dal 1.4.2003 - BU 2003, 120.
+Lett. introdotta dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
 
 6)
 
-Lett. modificata dal R 2.3.2004; in vigore dall’ 1.5.2004 - BU 2004, 145.
+Cpv. introdotto dal R 18.3.2003; in vigore dal 1.4.2003 - BU 2003, 120.
 
 7)
 
-Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+Lett. modificata dal R 2.3.2004; in vigore dall’ 1.5.2004 - BU 2004, 145.
 
 8)
 
-Lett. modificata dal R 14.2.2006; in vigore dal 17.2.2006 - BU 2006, 68.
+Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 
 9)
 
@@ -666,11 +673,11 @@ Lett. modificata dal R 14.2.2006; in vigore dal 17.2.2006 - BU 2006, 68.
 
 11)
 
-Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+Lett. modificata dal R 14.2.2006; in vigore dal 17.2.2006 - BU 2006, 68.
 
 12)
 
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 
 13)
 
@@ -686,32 +693,91 @@ Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 
 16)
 
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 
 17)
 
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 
 18)
 
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 
 19)
 
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 
 20)
 
-Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 
 21)
 
-Art. modificato dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 193.
+Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
 
 22)
 
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 361.
+Art. modificato dal R 10.6.2005; in vigore dal 17.6.2005 - BU 2005, 193.
 
 23)
+
+Titolo modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+24)
+
+Cpv. modificati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+25)
+
+Cpv. modificati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+26)
+
+Cpv. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+27)
+
+Cpv. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+28)
+
+Art. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+29)
+
+Art. abrogati dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+30)
+
+Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+31)
+
+Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+32)
+Art. modiﬁcato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175; precedente modiﬁca:
+BU 2003, 361.
+33)
+
+Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+34)
+
+Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+35)
+
+Nota marginale modificata dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+36)
+
+Art. modificato dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+37)
+
+Art. introdotto dal R 23.5.2006; in vigore dal 26.5.2006 - BU 2006, 175.
+
+38)
 
 Entrata in vigore: 5 marzo 1999 - BU 1999, 76.
