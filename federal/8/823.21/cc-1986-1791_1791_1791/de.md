@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Verordnung vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO)"
 short: "BVO"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20060401-de-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20060529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 823.21
 
 (BVO)
-vom 6. Oktober 1986 (Stand am 28. März 2006)
+vom 6. Oktober 1986 (Stand am 23. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 4 und 25 Absatz 1 des Bundesgesetzes vom
@@ -1413,43 +1413,47 @@ ausnahmsweise vor Ablauf der Frist verlängern.
 2. Abschnitt:
 Kontrolle der Bewilligungen durch das BFM
 Art. 47103
-1 Das BFM führt nach der Verordnung vom 23. November 1994104 über das Zentrale
+1 Das BFM führt nach der Verordnung vom 12. April 2006104 über das Zentrale
 
-Ausländerregister (ZAR) eine automatisierte Kontrolle der Einreiseentscheide und
-Aufenthaltsbewilligungen durch.
-2 Es kontrolliert namentlich die Einhaltung der Höchstzahlen.105
+Migrationsinformationssystem (ZEMIS-Verordnung) eine automatisierte Kontrolle
+der Einreiseentscheide und Aufenthaltsbewilligungen durch.105
+2 Es kontrolliert namentlich die Einhaltung der Höchstzahlen.106
 3 Die Zusicherung der Aufenthaltsbewilligung sowie die Ermächtigung zur Visum-
 
-erteilung müssen über das ZAR ausgestellt werden.106
+erteilung müssen über ZEMIS ausgestellt werden.107
 4 Die Zusicherung der Aufenthaltsbewilligung ist nur gültig, wenn sie auf einem
 
-vom BFM bezeichneten Sicherheitspapier ausgedruckt wird.107
+vom BFM bezeichneten Sicherheitspapier ausgedruckt wird.108
 
 3. Abschnitt: Auskunftspflicht
 Art. 48
 1 Gesuchsteller, die Bewilligungen für Ausländer beantragen, müssen den eidgenös-
 
 sischen und kantonalen Behörden auf Verlangen Einblick in ihre Bücher und Korrespondenzen gewähren.
-2 Die Behörden können im Einvernehmen mit dem Gesuchsteller auf dessen Kosten
-
-die nötigen Untersuchungen durch Sachverständige vornehmen lassen.
 
 103
 104
 105
 
 Fassung gemäss Ziff. I der V vom 25. Okt. 1995 (AS 1995 4869).
-SR 142.215
-Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
+SR 142.513
+Fassung gemäss Anhang 3 Ziff. 12 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
+106 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
-106 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
-107 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
+107 Fassung gemäss Anhang 3 Ziff. 12 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
+108 Fassung gemäss Ziff. I der V vom 22. Okt. 1997 (AS 1997 2410).
 
 20
 
 Begrenzung der Zahl der Ausländer
 
 823.21
+
+2 Die Behörden können im Einvernehmen mit dem Gesuchsteller auf dessen Kosten
+
+die nötigen Untersuchungen durch Sachverständige vornehmen lassen.
 
 4. Abschnitt: Zuständigkeiten der Arbeitsmarktbehörden
 Art. 49
@@ -1458,11 +1462,11 @@ Kantonale Arbeitsmarktbehörden
 
 1 Die kantonalen Arbeitsmarktbehörden sind zuständig für:
 
-a.108 Verfügungen zu Lasten der Höchstzahlen des Kantons für Jahresaufenthalter
+a.109 Verfügungen zu Lasten der Höchstzahlen des Kantons für Jahresaufenthalter
 (Art. 14) und Kurzaufenthalter (Art. 20);
-a.bis ...109
-a.ter ...110
-b.111 die Festlegung der Höchstzahl pro Betrieb von Cabaret-Tänzerinnen (Art. 20
+a.bis ...110
+a.ter ...111
+b.112 die Festlegung der Höchstzahl pro Betrieb von Cabaret-Tänzerinnen (Art. 20
 Abs. 4) im Einvernehmen mit den kantonalen Fremdenpolizeibehörden;
 c.
 
@@ -1491,12 +1495,12 @@ Art. 50
 
 BFM
 
-Das BFM ist zuständig für:112
-a.113 die Genehmigung der Höchstzahlen pro Betrieb von Cabaret-Tänzerinnen
+Das BFM ist zuständig für:113
+a.114 die Genehmigung der Höchstzahlen pro Betrieb von Cabaret-Tänzerinnen
 (Art. 20 Abs. 4);
-b.114 Verfügungen zu Lasten der Höchstzahlen für Stagiaires (Art. 22);
+b.115 Verfügungen zu Lasten der Höchstzahlen für Stagiaires (Art. 22);
+c.
 
-108
 109
 110
 111
@@ -1505,12 +1509,6 @@ b.114 Verfügungen zu Lasten der Höchstzahlen für Stagiaires (Art. 22);
 114
 115
 116
-
-c.
-
-...115
-
-d.
 
 ...116
 
@@ -1527,22 +1525,24 @@ Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
 Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
-Aufgehoben durch Ziff. I der V vom 16. Okt. 1991 (AS 1991 2236).
 
 21
 
 823.21
+d.
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-e.117 Verfügungen über die Verlängerung von Stagiairesbewilligungen (Art. 22
+...117
+
+e.118 Verfügungen über die Verlängerung von Stagiairesbewilligungen (Art. 22
 und 25 Abs. 5);
 f.
 
-...118
+...119
 
-g.119 den Entscheid über die Erwerbstätigkeit (Art. 41 Abs. 2);
-h.–i. ...120
+g.120 den Entscheid über die Erwerbstätigkeit (Art. 41 Abs. 2);
+h.–i. ...121
 
 5. Abschnitt: Zuständigkeiten der Ausländerbehörden
 Art. 51
@@ -1550,13 +1550,13 @@ Art. 51
 Kantonale Fremdenpolizeibehörden
 
 Die kantonalen Fremdenpolizeibehörden sind zuständig für die Erteilung und Verlängerung von Bewilligungen. Erwerbstätigen Ausländern erteilen sie Bewilligungen
-erst nach dem Vorentscheid oder der Stellungnahme der Arbeitsmarktbehörde. Vorbehalten bleibt die Zustimmung des BFM.121
+erst nach dem Vorentscheid oder der Stellungnahme der Arbeitsmarktbehörde. Vorbehalten bleibt die Zustimmung des BFM.122
 Art. 52
 
 BFM
 
 Das BFM ist zuständig für:
-a.122 Ausnahmen von der zahlenmässigen Begrenzung nach Artikel 13 Buchstaben b, f und l;
+a.123 Ausnahmen von der zahlenmässigen Begrenzung nach Artikel 13 Buchstaben b, f und l;
 b.
 
 die Zustimmung zu erstmaligen Aufenthaltsbewilligungen und Verlängerungen für
@@ -1572,16 +1572,17 @@ die Kontrolle der Bewilligungen (Art. 47).
 6. Kapitel: Rechtsschutz
 Art. 53
 1 Gegen Verfügungen nach dieser Verordnung kann Beschwerde geführt werden.
-
 117
 118
 119
 120
 121
 122
+123
 
 22
 
+Aufgehoben durch Ziff. I der V vom 16. Okt. 1991 (AS 1991 2236).
 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
 Aufgehoben durch Ziff. I der V vom 23. Mai 2001 (AS 2002 1769).
@@ -1597,12 +1598,12 @@ Begrenzung der Zahl der Ausländer
 
 2 Erstinstanzliche Verfügungen des BFM können an das Eidgenössische Justiz- und
 
-Polizeidepartement weitergezogen werden.123
+Polizeidepartement weitergezogen werden.124
 3 Das Verfahren der kantonalen Behörden richtet sich nach kantonalem Recht. Das
 
 Verfahren der Bundesbehörden richtet sich nach dem Verwaltungsverfahrensgesetz
-vom 20. Dezember 1968124 und dem Bundesrechtspflegegesetz vom 16. Dezember
-1943125.
+vom 20. Dezember 1968125 und dem Bundesrechtspflegegesetz vom 16. Dezember
+1943126.
 4 Auch der Arbeitgeber ist zur Beschwerde berechtigt.
 
 7. Kapitel: Strafbestimmungen; Sanktionen
@@ -1626,7 +1627,7 @@ gung beschäftigt wurden, fallen zulasten des Arbeitgebers. Kommt dieser seiner
 Verpflichtung nicht nach und muss die verfügende Behörde die Kosten vorschiessen, bleibt der Rückgriff auf ihn vorbehalten.
 
 8. Kapitel: Schlussbestimmungen
-Art. 56126
+Art. 56127
 
 Aufsicht
 
@@ -1639,13 +1640,13 @@ Aufhebung und Änderung bisherigen Rechts
 
 1.
 
-123
 124
 125
 126
 127
+128
 
-Verordnung des Bundesrates vom 26. Oktober 1983127 über die Begrenzung
+Verordnung des Bundesrates vom 26. Oktober 1983128 über die Begrenzung
 der Zahl der erwerbstätigen Ausländer;
 
 Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 860).
@@ -1662,20 +1663,20 @@ Arbeitsmarkt und Arbeitsbeschaffung
 
 2.
 
-Verordnung des EVD vom 26. Oktober 1983128 über die Begrenzung der
+Verordnung des EVD vom 26. Oktober 1983129 über die Begrenzung der
 Zahl der erwerbstätigen Ausländer;
 
 3.
 
-Verordnung des EJPD vom 26. Oktober 1983129 über die Begrenzung der
+Verordnung des EJPD vom 26. Oktober 1983130 über die Begrenzung der
 Zahl der Ausländer;
 
 4.
 
-Verfügung des EJPD vom 21. März 1949130 über den Stellenwechsel ausländischer Arbeitskräfte;
+Verfügung des EJPD vom 21. März 1949131 über den Stellenwechsel ausländischer Arbeitskräfte;
 
-5.131 Bundesratsbeschluss vom 17. Mai 1949132 über den Widerruf von Aufenthaltsbewilligungen von ausländischen Arbeitskräften.
-2 Die Vollziehungsverordnung vom 1. März 1949133 zum ANAG wird wie folgt
+5.132 Bundesratsbeschluss vom 17. Mai 1949133 über den Widerruf von Aufenthaltsbewilligungen von ausländischen Arbeitskräften.
+2 Die Vollziehungsverordnung vom 1. März 1949134 zum ANAG wird wie folgt
 
 geändert:
 Streichung eines Begriffs
@@ -1687,10 +1688,10 @@ Aufgehoben
 Art. 13 Abs. 4
 ...
 Art. 18 Abs. 7 sowie 24 Abs. 1 und 2
-Aufgehoben.134
+Aufgehoben.135
 3 ...
 
-Art. 58135
+Art. 58136
 
 Übergangsbestimmungen
 
@@ -1698,10 +1699,7 @@ Art. 58135
 
 USA, Kanada, Australien und Neuseeland in Verbindung mit Artikel 8 Absatz 3bis
 zum Inkrafttreten entsprechender bilateraler Regelungen erteilt werden.
-2 Ab Unterzeichnung des Zusatzprotokolls vom 25. Oktober 2004136 zum Freizügig-
 
-keitsabkommen bis zu dessen Inkrafttreten, längstens bis 31. Oktober 2006, kann für
-128
 129
 130
 131
@@ -1709,6 +1707,9 @@ keitsabkommen bis zu dessen Inkrafttreten, längstens bis 31. Oktober 2006, kann
 133
 134
 135
+136
+
+24
 
 [AS 1983 1463]
 [AS 1983 1438, 1984 1192]
@@ -1719,16 +1720,16 @@ SR 142.201. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass
 Fassung gemäss Ziff. I der V vom 18. Okt. 1989 (AS 1989 2234).
 Fassung gemäss Ziff. I der V vom 23. Mai 2001, in Kraft seit 1. Juni 2002
 (AS 2002 1769).
-136 BBl 2004 5943
-
-24
 
 823.21
 
 Begrenzung der Zahl der Ausländer
 
+2 Ab Unterzeichnung des Zusatzprotokolls vom 25. Oktober 2004137 zum Freizügig-
+
+keitsabkommen bis zu dessen Inkrafttreten, längstens bis 31. Oktober 2006, kann für
 die Erteilung von Bewilligungen für Kurzaufenthalter nach Artikel 20 an Staatsangehörige von Estland, Lettland, Litauen, Malta, Polen, Slowenien, Ungarn, Zypern, der Slowakischen und der Tschechischen Republik von den Voraussetzungen
-von Artikel 8 Absatz 3 abgewichen werden, sofern in einzelnen Branchen ein ausgewiesener Bedarf besteht. In diesen Fällen findet die Ausnahme von den Höchstzahlen nach Artikel 13 Buchstabe d keine Anwendung.137
+von Artikel 8 Absatz 3 abgewichen werden, sofern in einzelnen Branchen ein ausgewiesener Bedarf besteht. In diesen Fällen findet die Ausnahme von den Höchstzahlen nach Artikel 13 Buchstabe d keine Anwendung.138
 3 Für Angehörige der in Absatz 2 genannten Staaten gelten besondere Höchstzahlen
 
 für den Bund:
@@ -1742,7 +1743,7 @@ b.
 
 Bewilligungen für Kurzaufenthalter (Art. 21):
 
-2500.138
+2500.139
 
 Art. 59
 
@@ -1751,10 +1752,12 @@ Inkrafttreten
 Diese Verordnung tritt am 1. November 1986 in Kraft.
 
 137
+138
 
+BBl 2004 5943
 Eingefügt durch Ziff. I der V vom 20. Okt. 2004 (AS 2004 4389). Fassung gemäss Ziff. I
 der V vom 26. Okt. 2005 (AS 2005 4841).
-138 Eingefügt durch Ziff. I der V vom 20. Okt. 2004 (AS 2004 4389).
+139 Eingefügt durch Ziff. I der V vom 20. Okt. 2004 (AS 2004 4389).
 
 25
 
@@ -1762,7 +1765,7 @@ der V vom 26. Okt. 2005 (AS 2005 4841).
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-Anhang 1139
+Anhang 1140
 (Art. 14 und 15)
 1 Die Höchstzahlen für erstmalige Jahresbewilligungen, die zu einer Erwerbstätig-
 
@@ -1830,7 +1833,7 @@ Jura
 Höchstzahl für den Bund: 2000
 
 2 Die Höchstzahlen gelten für die Zeit vom 1. November 2005 bis 31. Oktober 2006.
-3 Die durch die Änderung vom 20. Oktober 2004140 der Verordnung des Bundesrates
+3 Die durch die Änderung vom 20. Oktober 2004141 der Verordnung des Bundesrates
 
 freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
 4 Für Staatsangehörige von Estland, Lettland, Litauen, Malta, Polen, Slowenien,
@@ -1838,8 +1841,8 @@ freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin bea
 Ungarn, Zypern, der Slowakischen und der Tschechischen Republik gelten die
 besonderen Höchstzahlen von Artikel 58 Absatz 3.
 
-139
 140
+141
 
 26
 
@@ -1850,7 +1853,7 @@ AS 2004 4389
 
 Begrenzung der Zahl der Ausländer
 
-Anhang 2141
+Anhang 2142
 (Art. 20 und 21)
 1 Die Höchstzahlen der Bewilligungen für Kurzaufenthalter werden insgesamt auf
 
@@ -1918,7 +1921,7 @@ Jura
 Höchstzahl für den Bund: 2500
 
 2 Die Höchstzahlen gelten für die Zeit vom 1. November 2005 bis 31. Oktober 2006.
-3 Die durch die Änderung vom 20. Oktober 2004142 der Verordnung des Bundesrates
+3 Die durch die Änderung vom 20. Oktober 2004143 der Verordnung des Bundesrates
 
 freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht werden. Sie werden der Höchstzahl des Bundes (Abs. 1 Bst. b) angerechnet.
 4 Für Staatsangehörige von Estland, Lettland, Litauen, Malta, Polen, Slowenien,
@@ -1926,8 +1929,8 @@ freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin bea
 Ungarn, Zypern, der Slowakischen und der Tschechischen Republik gelten die
 besonderen Höchstzahlen von Artikel 58 Absatz 3.
 
-141
 142
+143
 
 Fassung gemäss Ziff. II der V vom 26. Okt. 2005 (AS 2005 4841).
 AS 2004 4389
@@ -1938,9 +1941,9 @@ AS 2004 4389
 
 Arbeitsmarkt und Arbeitsbeschaffung
 
-Anhang 3143
+Anhang 3144
 
-143
+144
 
 28
 
