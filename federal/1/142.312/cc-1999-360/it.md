@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordinanza 2 dell' 11 agosto 1999 sull'asilo relativa alle questioni finanziarie (Ordinanza 2 sull'asilo, OAsi 2)"
 short: "OAsi 2"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20060401-it-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20060529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alle questioni finanziarie
 142.312
 
 (Ordinanza 2 sull’asilo, OAsi 2)
-dell’11 agosto 1999 (Stato 28 marzo 2006)
+dell’11 agosto 1999 (Stato 23 maggio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (legge),
@@ -113,8 +113,8 @@ questi:
 
 2
 
-La designazione dell’unità amministrativa è stata adattata in applcazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applcazione dell’art.
+16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 142.312
 
@@ -483,18 +483,21 @@ d.
 
 la prova di un’autorizzazione di soggiorno in uno Stato terzo.
 
-2 Le persone il cui luogo di dimora è registrato come ignoto nel sistema automatiz-
+2 Le persone il cui luogo di dimora è registrato come ignoto nel Sistema d’infor-
 
-zato di registrazione delle persone (AUPER) hanno presumibilmente lasciato definitivamente la Svizzera. Il termine di prescrizione ai sensi dell’articolo 87 capoverso 2
+mazione centrale sulla migrazione (SIMIC) hanno presumibilmente lasciato definitivamente la Svizzera. Il termine di prescrizione ai sensi dell’articolo 87 capoverso 2
 della legge inizia a decorrere. Un eventuale saldo attivo rimane sul conto fintanto
 che la partenza sia stata comprovata o il soggiorno in Svizzera sia regolato dalle
-autorità di polizia degli stranieri.
+autorità di polizia degli stranieri.14
 
 13
+14
 
 8
 
 RS 142.20
+Nuovo testo giusta il n. 4 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 
 142.312
 
@@ -558,7 +561,7 @@ dimora, segnatamente in caso di matrimonio; o
 c.
 
 fino a dieci giorni dal passaggio in giudicato della decisione di non entrata
-nel merito e di allontanamento per le persone giusta l’articolo 44a della legge, le quali sono state assegnate a un Cantone.14
+nel merito e di allontanamento per le persone giusta l’articolo 44a della legge, le quali sono state assegnate a un Cantone.15
 
 2 Per le persone bisognose di protezione titolari di un permesso di dimora, la Confe-
 
@@ -566,7 +569,7 @@ derazione rimborsa la metà delle spese fino al rilascio del permesso di domicil
 al più tardi, fino al giorno in cui un tale permesso potrebbe essere rilasciato in virtù
 dell’articolo 74 capoverso 3 della legge.
 
-14
+15
 
 Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1657).
 
@@ -667,7 +670,7 @@ in quanto bambini soli o adolescenti non accompagnati, sono accolti in Svizzera 
 
 2 Per i rifugiati accolti prima dell’entrata in vigore della Convenzione del 28 luglio
 
-195115 relativa allo statuto dei rifugiati, la Confederazione partecipa alle spese
+195116 relativa allo statuto dei rifugiati, la Confederazione partecipa alle spese
 d’assistenza conformemente agli accordi esistenti.
 3 Sono considerati anziani ai sensi del capoverso 1 lettera b le persone che hanno
 
@@ -688,7 +691,7 @@ somma forfettaria. Sono fatti salvi gli articoli 25 e 33. La somma forfettaria p
 spese di collocamento ammonta:
 a.
 
-15
+16
 
 a franchi 11,60 al giorno per i richiedenti l’asilo e le persone bisognose di
 protezione non titolari di un permesso di dimora. Essa si compone di un
@@ -714,7 +717,7 @@ spese accessorie o di ripristino.
 2 Alla fine di ogni anno, l’Ufficio federale adegua, per l’anno civile seguente, la
 
 somma forfetaria secondo i principi seguenti:
-a.16 la somma forfetaria relativa alla locazione ammonta, allo stato del saggio
+a.17 la somma forfetaria relativa alla locazione ammonta, allo stato del saggio
 ipotecario del 33/4 per cento e allo stato dell’indice nazionale dei prezzi al
 consumo di 104.4 punti (stato dell’indice: 31 maggio 1999), a franchi 8.40
 per richiedenti l’asilo e persone bisognose di protezione non titolari di un
@@ -749,7 +752,7 @@ Basilea Città
 Berna
 Friburgo
 Ginevra
-16
+17
 
 12
 
@@ -867,12 +870,12 @@ Cittadinanza. Domicilio. Dimora
 2 L’Ufficio federale fissa le somme forfettarie giornaliere per minorenni, giovani
 
 adulti e maggiorenni per ogni Cantone alla fine di ogni anno per l’anno civile
-seguente.17 Il calcolo si fonda su:
-a.18 i premi medi dell’assicurazione obbligatoria delle cure medico-sanitarie
+seguente.18 Il calcolo si fonda su:
+a.19 i premi medi dell’assicurazione obbligatoria delle cure medico-sanitarie
 pubblicati annualmente dall’Ufficio federale della sanità pubblica;
 b.
 
-gli importi integrali della franchigia minima e delle aliquote percentuali giusta l’articolo 64 della legge federale del 18 marzo 199419 sull’assicurazione
+gli importi integrali della franchigia minima e delle aliquote percentuali giusta l’articolo 64 della legge federale del 18 marzo 199420 sull’assicurazione
 malattie (LAMal).
 
 3 Fintanto che la Confederazione rimborsa ai Cantoni i premi delle casse malati
@@ -894,7 +897,7 @@ l’articolo 41 capoverso 4 LAMal.
 
 conformemente al capoverso 4, la Confederazione gli rimborsa la somma forfettaria
 giornaliera per tutti i giorni dei mesi iniziati per tutte le categorie d’età. Inoltre,
-invece della somma forfettaria per giovani adulti, il Cantone riceve quella per maggiorenni.20
+invece della somma forfettaria per giovani adulti, il Cantone riceve quella per maggiorenni.21
 Art. 27
 
 Rifugiati e persone bisognose di protezione titolari di un permesso
@@ -903,14 +906,14 @@ di dimora
 1 Per rifugiati e persone bisognose di protezione titolari di un permesso di dimora,
 
 l’Ufficio federale rimborsa ai Cantoni gli importi integrali della franchigia minima e
-delle aliquote percentuali ai sensi dell’articolo 64 LAMal21. I premi dell’assicurazione obbligatoria delle cure medico-sanitarie non sono presi a carico.
+delle aliquote percentuali ai sensi dell’articolo 64 LAMal22. I premi dell’assicurazione obbligatoria delle cure medico-sanitarie non sono presi a carico.
 2 I costi dell’ulteriore assistenza medica necessaria sono rimborsati giusta l’articolo 28.
 
-17
 18
 19
 20
 21
+22
 
 14
 
@@ -918,7 +921,7 @@ Nuovo testo del per. giusta il n. I dell’O del 4 dic. 2000 (RU 2001 113).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5007).
 RS 832.10
 Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2001 113).
-RS 831.10
+RS 832.10
 
 142.312
 
@@ -937,8 +940,8 @@ a.
 
 le necessarie prestazioni mediche in natura;
 
-b.22 l’istruzione scolastica speciale secondo l’articolo 19 della LAI23;
-c.24 l’assegno per grandi invalidi ai minorenni conformemente agli articoli 42
+b.23 l’istruzione scolastica speciale secondo l’articolo 19 della LAI24;
+c.25 l’assegno per grandi invalidi ai minorenni conformemente agli articoli 42
 a 42ter LAI;
 d.
 
@@ -964,7 +967,7 @@ sociali in questione;
 d.
 
 differenze tariffali in seguito a cure effettuate in un altro Cantone giusta
-l’articolo 41 capoverso 3 LAMal25;
+l’articolo 41 capoverso 3 LAMal26;
 
 e.
 
@@ -991,12 +994,12 @@ scolastico. L’Ufficio federale rimborsa ai Cantoni i costi derivanti dagli ono
 pareri, anche se le spese di cura sono inferiori a 2000 franchi.
 6 L’Ufficio federale rimborsa le spese relative alla visita sanitaria di confine giusta
 
-l’articolo 33 della legge del 18 dicembre 197026 sulle epidemie per i richiedenti
-22
+l’articolo 33 della legge del 18 dicembre 197027 sulle epidemie per i richiedenti
 23
 24
 25
 26
+27
 
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5007).
 RS 831.20
@@ -1024,8 +1027,9 @@ di protezione non titolari di un permesso di dimora
 1 La
 
 Confederazione rimborsa trimestralmente a ogni Cantone per l’assistenza
-sociale di richiedenti l’asilo e persone bisognose di protezione senza permesso di
-dimora un sussidio di base di 77 874 franchi e un importo K secondo la formula:
+sociale di richiedenti l’asilo e persone bisognose di protezione non titolari di un
+permesso di dimora un sussidio di base di 77 874 franchi e un importo K secondo la
+formula:
 B× Z Y
 ×
 W
@@ -1044,10 +1048,9 @@ Z
 
 =
 
-numero di nuovi richiedenti l’asilo e di nuove persone bisognose
-di protezione, calcolato in base alle nuove entrate registrate
-nell’AUPER, al termine del trimestre in questione e dei tre trimestri
-precedenti;
+numero di nuovi richiedenti l’asilo e di nuove persone bisognose di
+protezione, calcolato in base alle nuove entrate registrate nel SIMIC, al
+termine del trimestre in questione e dei tre trimestri precedenti;
 
 W
 
@@ -1059,7 +1062,7 @@ Y
 
 =
 
-chiave di ripartizione determinante giusta l’articolo 27 della legge.27
+chiave di ripartizione determinante giusta l’articolo 27 della legge.28
 
 2 Se il numero delle nuove entrate per trimestre (Z) scende al di sotto di 22 000,
 
@@ -1068,7 +1071,7 @@ non raggiungano l’80 per cento della previsione di base (W). La formula in que
 caso è:
 K = B×
 
-Y 28
+Y 29
 100
 
 3 Se il numero delle nuove entrate per trimestre (Z) scende sotto l’80 per cento della
@@ -1077,7 +1080,7 @@ previsione di base (W) di 22 000 unità, l’importo di base (B) per tale trimes
 proporzionalmente decurtato. La formula in questo caso è:
 K = B×
 
-(Z + 0,2W) Y 29
+(Z + 0,2W) Y 30
 ×
 W
 100
@@ -1085,13 +1088,14 @@ W
 4 Il sussidio di base nonché l’importo di base B giusta il capoverso 1 si basano
 
 sull’indice nazionale dei prezzi al consumo di 107.4 punti (stato dell’indice: 31 ott.
-27
 28
 29
+30
 
 16
 
-Nuovo testo giusta il n. I dell’O del 6 nov. 2002 (RU 2002 4131).
+Nuovo testo giusta il n. 4 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 Nuovo testo giusta il n. I dell’O del 16 feb. 2000 (RU 2000 662).
 Nuovo testo giusta il n. I dell’O del 16 feb. 2000 (RU 2000 662).
 
@@ -1100,7 +1104,7 @@ Nuovo testo giusta il n. I dell’O del 16 feb. 2000 (RU 2000 662).
 O 2 sull'asilo
 
 2001). L’Ufficio federale li adegua a tale indice alla fine di ogni anno per l’anno
-civile seguente.30
+civile seguente.31
 5 L’Ufficio federale partecipa al perfezionamento professionale specifico del perso-
 
 nale di soccorso. A tal fine esso preventiva l’1 per cento dell’importo annuale (K)
@@ -1108,7 +1112,7 @@ giusta il capoverso 1.
 6 In situazioni straordinarie l’Ufficio federale può ridurre i sussidi per le spese di
 
 servizio sociale. È segnatamente il caso se le nuove entrate superano le 42 000
-unità.31
+unità.32
 Art. 30
 
 Spese amministrative per richiedenti l’asilo e persone bisognose
@@ -1117,25 +1121,36 @@ di protezione non titolari di un permesso di dimora
 1 Sono considerate spese amministrative gli esborsi dei Cantoni causati dall’esecu-
 
 zione della legge e che non sono indennizzati secondo disposizioni speciali.
-2 La Confederazione partecipa a tali spese versando annualmente una somma forfet-
+2 La Confederazione partecipa a tali spese versando annualmente un importo forfeta-
 
-taria. Tale somma è calcolata in base alla formula G x P, ove s’intende:
-P = somma forfettaria unica per persona;
-G = nuovo numero di persone attribuite ai Cantoni conformemente all’AUPER.32
+rio. Tale importo è calcolato in base alla formula G × P, ove s’intende:
+P
+
+=
+
+importo forfetario unico per persona;
+
+G
+
+=
+
+nuovo numero di persone attribuite ai Cantoni conformemente al
+SIMIC.33
+
 3 L’importo forfetario previsto dal capoverso 2 variabile P ammonta a 830.40 franchi
 sulla base dell’indice nazionale dei prezzi al consumo di 107.4 punti (stato
 dell’indice: 31 ottobre 2001; base 1993 = 100). L’Ufficio federale lo adegua a tale
-indice alla fine di ogni anno per l’anno civile seguente.33
+indice alla fine di ogni anno per l’anno civile seguente.34
 
-Art. 3134
+Art. 3135
 
 Spese di servizio sociale e di amministrazione per rifugiati
 (art. 88 cpv. 3)
 
 1 La Confederazione versa trimestralmente a ogni Cantone per le spese di servizio
 
-sociale e amministrazione a favore dei rifugiati fino al rilascio del permesso di domicilio, ma al più tardi fino al giorno in cui nasce un diritto in virtù dell’articolo 60
-capoverso 2 della legge, un importo K secondo la formula:
+sociale e amministrazione a favore dei rifugiati fino al rilascio del permesso di
+domicilio, ma al più tardi fino al giorno in cui nasce un diritto in virtù dell’articolo 60 capoverso 2 della legge, un importo K secondo la formula:
 (M + N) (O + P)
 +
 × Fr. 587.40
@@ -1146,28 +1161,29 @@ K=
 
 Nella formula s’intendono:
 
-30
 31
 32
 33
 34
+35
 
 M
 
 =
 
-numero di rifugiati l’ultimo giorno del trimestre precedente secondo
-il Registro centrale degli stranieri (RCS);
+numero di rifugiati l’ultimo giorno del trimestre precedente secondo il
+SIMIC;
 
 N
 
 =
 
-numero di rifugiati l’ultimo giorno del trimestre secondo il RCS;
+numero di rifugiati l’ultimo giorno del trimestre secondo il SIMIC;
 
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002 (RU 2002 4131).
 Nuovo testo giusta il n. I dell’O del 16 feb. 2000 (RU 2000 662).
-Nuovo testo giusta il n. I dell’O del 24 mar. 2004 (RU 2004 1657).
+Nuovo testo giusta il n. 4 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5007). Vedi anche le disp. fin.
 di detta modificazione alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del 6 nov. 2002 (RU 2002 4131).
@@ -1182,15 +1198,15 @@ O
 
 =
 
-numero dei rifugiati ammessi provvisoriamente l’ultimo giorno
-del trimestre precedente secondo l’AUPER;
+numero dei rifugiati ammessi provvisoriamente l’ultimo giorno del
+trimestre precedente secondo il SIMIC;
 
 P
 
 =
 
-numero dei rifugiati ammessi provvisoriamente l’ultimo giorno
-del trimestre secondo l’AUPER.
+numero dei rifugiati ammessi provvisoriamente l’ultimo giorno del
+trimestre secondo il SIMIC.36
 
 2 L’importo forfetario secondo il capoverso 1 si basa sull’indice nazionale dei prezzi
 
@@ -1241,19 +1257,22 @@ Spese di costruzione e d’acquisto
 
 1 Sono considerate spese di costruzione e d’acquisto i costi necessari per:
 
+a.
+36
+
 18
 
-a.
-
 l’acquisto di edifici, a esclusione dei costi per i terreni;
-
-b.
-
-l’urbanizzazione dei fondi;
+Nuovo testo giusta il n. 4 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 
 142.312
 
 O 2 sull'asilo
+
+b.
+
+l’urbanizzazione dei fondi;
 
 c.
 
@@ -1393,7 +1412,7 @@ comunità e non hanno scopo lucrativo. Essi ampliano le competenze sociali e pro
 d’occupazione.
 2 Ai partecipanti può essere concesso un indennizzo. Esso non deve rappresentare un
 
-salario determinante ai sensi dell’articolo 5 della LAVS35.
+salario determinante ai sensi dell’articolo 5 della LAVS37.
 Art. 42
 
 Competenza
@@ -1430,7 +1449,7 @@ prendono a carico persone traumatizzate.
 2 Il sussidio della Confederazione si prefigge in particolare di promuovere l’attività
 
 didattica e di ricerca nell’ambito dell’assistenza speciale alle persone traumatizzate.
-35
+37
 
 RS 831.10
 
@@ -1441,7 +1460,7 @@ RS 831.10
 Cittadinanza. Domicilio. Dimora
 
 La concessione di un sussidio federale presuppone che, ai sensi delle disposizioni
-della LAMal36, il beneficiario sia autorizzato a fornire prestazioni nelle relative istituzioni.
+della LAMal38, il beneficiario sia autorizzato a fornire prestazioni nelle relative istituzioni.
 
 Sezione 3: Integrazione
 (art. 91 cpv. 4)
@@ -1474,7 +1493,7 @@ informandolo che può presentare opposizione all’Ufficio federale entro 30 gio
 professionale, segnatamente oneri salariali, assegni per il periodo di introduzione,
 misure di perfezionamento, di riqualificazione e d’integrazione. È fatto salvo l’articolo 22 capoverso 1.
 
-36
+38
 
 22
 
@@ -1678,7 +1697,7 @@ Cittadinanza. Domicilio. Dimora
 
 2 straniero è tenuto a pagare con i mezzi di cui dispone le spese di partenza. In ogni
 caso gli è lasciato un importo corrispondente all’indennità di viaggio ai sensi
-dell’articolo 59 capoverso 1 lettera b.37
+dell’articolo 59 capoverso 1 lettera b.39
 
 Art. 56
 
@@ -1695,7 +1714,7 @@ spese effettive.
 
 ogni caso occorre optare per la variante più vantaggiosa purché essa sia
 adeguata alle circostanze (stato di salute, disposizioni applicabili per il transito attraverso Stati terzi e disposizioni per l’ammissione nel Paese di destinazione).
-Art. 5738
+Art. 5740
 
 Acquisizione di documenti di viaggio
 
@@ -1713,7 +1732,7 @@ classe) per recarsi dal suo luogo di domicilio alla più vicina rappresentanza
 consolare competente del pertinente Stato situata sul territorio svizzero,
 sempre che gli sia richiesto di comparire personalmente.
 
-Art. 5839
+Art. 5841
 
 Spese per l’accompagnamento
 
@@ -1721,9 +1740,9 @@ Spese per l’accompagnamento
 
 La Confederazione versa un importo forfettario di 200 franchi per ogni accompagnatore quando:
 
-37
-38
 39
+40
+41
 
 26
 
@@ -1778,7 +1797,7 @@ forfettario, deve dapprima ottenere il consenso dell’Ufficio federale.
 
 Cantone, in particolare in seguito a ordini giudiziari di comparizione, a spostamento
 in un altro alloggio o a invito a comparire intimato da un servizio cantonale.
-Art. 58a40
+Art. 58a42
 
 Spese per accertare l’identità
 
@@ -1790,8 +1809,8 @@ consenso. Si applicano le tariffe vigenti per le prestazioni nell’ambito della
 
 Confederazione versa al Cantone competente per l’esecuzione dell’allontanamento un importo forfettario di 300 franchi, se la persona obbligata a partire
 deve pernottare nella località dell’accertamento dell’identità. Tale importo forfettario comprende la partecipazione alle spese per la carcerazione giusta l’articolo 15
-capoverso 1 dell’ordinanza dell’11 agosto 199941 concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
-Art. 5942
+capoverso 1 dell’ordinanza dell’11 agosto 199943 concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
+Art. 5944
 1
 
 Spese rimborsabili
@@ -1799,9 +1818,9 @@ Spese rimborsabili
 La Confederazione rimborsa le spese per:
 a.
 
-40
-41
 42
+43
+44
 
 il tragitto più economico e razionale tra il luogo di domicilio in Svizzera e un
 aeroporto internazionale situato nel Paese d’origine o di provenienza, ovvero
@@ -1834,7 +1853,7 @@ d.
 
 ogni necessario pernottamento nell’apposito reparto del carcere dell’aeroporto mediante un importo forfettario di 300 franchi. Tale importo forfettario
 comprende la partecipazione alle spese per la carcerazione giusta l’articolo
-15 capoverso 1 dell’ordinanza dell’11 agosto 199943 concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri;
+15 capoverso 1 dell’ordinanza dell’11 agosto 199945 concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri;
 
 e.
 
@@ -1854,7 +1873,7 @@ federale può aumentare il rimborso delle spese di viaggio fino a
 5 L’Ufficio federale disciplina le modalità per quanto riguarda l’ordinazione dei titoli
 
 di viaggio e la scelta dell’itinerario.
-Art. 6044
+Art. 6046
 Art. 61
 
 Controllo
@@ -1866,8 +1885,8 @@ informazioni o giustificativi suppletivi.
 
 ganizzazione insufficiente della partenza o di mancata osservanza delle presenti prescrizioni.
 
-43
-44
+45
+46
 
 28
 
@@ -1902,14 +1921,14 @@ Beneficiari
 
 Beneficiari delle prestazioni d’aiuto al ritorno sono persone le cui condizioni di
 residenza sono regolate ai sensi della legge o delle disposizioni sull’ammissione
-provvisoria della LDDS45.
+provvisoria della LDDS47.
 Art. 64
 
 Limitazioni
 
-1 Sono escluse dall’aiuto finanziario al ritorno le persone:46
+1 Sono escluse dall’aiuto finanziario al ritorno le persone:48
 
-a.47 oggetto di una decisione di non entrata nel merito e di una decisione di
+a.49 oggetto di una decisione di non entrata nel merito e di una decisione di
 allontanamento passate in giudicato;
 b.
 
@@ -1924,14 +1943,14 @@ che si sono comportate in modo palesemente abusivo, segnatamente se essi:
 3. non accettano un impiego ragionevole;
 4. impiegano illecitamente le prestazioni assistenziali;
 
-d.48 che manifestamente dispongono di sufficienti mezzi finanziari o di importanti valori patrimoniali.
-2 ...49
+d.50 che manifestamente dispongono di sufficienti mezzi finanziari o di importanti valori patrimoniali.
+2 ...51
 3 La riscossione di prestazioni dell’aiuto al ritorno non deve ritardare la partenza.
-45
-46
 47
 48
 49
+50
+51
 
 RS 142.20
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
@@ -1947,7 +1966,7 @@ Abrogato dal n. I dell’O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 
 
 Cittadinanza. Domicilio. Dimora
 
-4 ...50
+4 ...52
 
 Sezione 2: Progetti in Svizzera finalizzati al ritorno
 (art. 93 cpv. 1 lett. a)
@@ -2001,7 +2020,7 @@ Sussidi federali
 versa sussidi federali sotto forma di una somma forfettaria ai consultori per il ritorno
 giusta l’articolo 66 capoverso 1. Per il calcolo della somma forfettaria è di regola
 determinante la chiave di riparto di cui all’articolo 21 dell’ordinanza 1 sull’asilo
-50
+52
 
 30
 
@@ -2011,7 +2030,7 @@ Abrogato dal n. I dell’O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 
 
 O 2 sull'asilo
 
-dell’11 agosto 199951. Ai Cantoni con un’aliquota di ripartizione fino all’1,6 per
+dell’11 agosto 199953. Ai Cantoni con un’aliquota di ripartizione fino all’1,6 per
 cento è concesso un importo forfettario minimo che permetta la gestione di un consultorio per il ritorno.
 2 Su domanda, l’Ufficio federale può versare sussidi federali sotto forma di una
 
@@ -2052,7 +2071,7 @@ da pagamenti parziali fino all’80 per cento delle spese garantite.
 
 scopo del programma o del progetto. In seguito l’Ufficio federale provvede al versamento del pagamento residuo.
 
-51
+53
 
 RS 142.311
 
@@ -2193,7 +2212,7 @@ namento e dell’esecuzione dei compiti che sono attribuiti alle organizzazioni 
 Cittadinanza. Domicilio. Dimora
 
 ai rifugiati autorizzate (istituzioni di soccorso) di cui all’articolo 24 dell’ordinanza 1
-sull’asilo dell’11 agosto 199952.
+sull’asilo dell’11 agosto 199954.
 2 Le istituzioni di soccorso sono competenti in merito all’assunzione, all’istruzione e
 
 al controllo dei loro rappresentanti.
@@ -2218,7 +2237,7 @@ Art. 81
 
 Diritto previgente: abrogazione
 
-L’ordinanza 2 del 22 maggio 199153 sull’asilo è abrogata.
+L’ordinanza 2 del 22 maggio 199155 sull’asilo è abrogata.
 Art. 82
 
 Disposizioni transitorie
@@ -2246,8 +2265,8 @@ capoverso 3, 31 capoverso 1 sono adeguati la prima volta il 1° gennaio 2001.
 5 La somma forfettaria per spese di collocamento per richiedenti l’asilo e persone
 
 bisognose di protezione non titolari di un permesso di dimora ai sensi dell’articolo
-52
-53
+54
+55
 
 34
 
@@ -2312,7 +2331,7 @@ Entrata in vigore
 41 a 43.
 2 Gli articoli 41 a 43 entrano in vigore il 1° gennaio 2001.
 
-Disposizioni finali della modifica del 24 marzo 200454
+Disposizioni finali della modifica del 24 marzo 200456
 La Confederazione versa ai Cantoni le somme forfettarie per le spese d’aiuto sociale
 secondo l’articolo 88 capoverso 1 lettera a della legge per le persone oggetto di una
 decisione di non entrata nel merito ai sensi degli articoli 32–34 e di una decisione
@@ -2320,18 +2339,18 @@ d’allontanamento ai sensi dell’articolo 44 della legge, passate in giudicato
 dell’entrata in vigore della presente modifica d’ordinanza, fino al massimo alla
 scadenza del termine di partenza. Se la Confederazione ha garantito ai Cantoni un
 ulteriore rimborso delle spese d’aiuto sociale nel quadro del sostegno all’esecuzione
-ai sensi dell’articolo 22a LDDS55, versa loro le somme forfettarie secondo l’articolo 88 capoverso 1 lettera a della legge per nove mesi al massimo dall’entrata in
+ai sensi dell’articolo 22a LDDS57, versa loro le somme forfettarie secondo l’articolo 88 capoverso 1 lettera a della legge per nove mesi al massimo dall’entrata in
 vigore della presente modifica di ordinanza. Questo a condizione che i Cantoni
 abbiano inoltrato la domanda di sostegno all’esecuzione, compresa l’assunzione
 delle spese, entro la fine del mese dall’entrata in vigore della presente ordinanza.
 
-Disposizioni finali della modifica del 3 dicembre 200456
+Disposizioni finali della modifica del 3 dicembre 200458
 Ai sensi dell’articolo 30 capoverso 3 l’importo forfetario per il 2005 è adeguato al
 rincaro sulla base dell’indice nazionale dei prezzi al consumo del 31 ottobre 2004.
 
-54
-55
 56
+57
+58
 
 36
 
