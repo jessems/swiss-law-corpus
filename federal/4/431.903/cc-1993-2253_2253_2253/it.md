@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20040801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20040801-it-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20060529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul Registro delle imprese e degli stabilimenti
 
 431.903
 
-del 30 giugno 1993 (Stato 13 luglio 2004)
+del 30 giugno 1993 (Stato 23 maggio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 10 capoverso 3 della legge del 9 ottobre 19921
@@ -182,7 +182,8 @@ Fonti
 I dati registrati nel RIS provengono dalle seguenti fonti:
 a.
 
-inchieste sulle nuove imprese giusta l’ordinanza del 30 giugno 199314 sull’esecuzione di rilevazioni statistiche federali;
+inchieste sulle nuove imprese giusta l’ordinanza del 30 giugno 199314
+sull’esecuzione di rilevazioni statistiche federali;
 
 b.
 
@@ -354,8 +355,10 @@ a.
 l’Ufficio federale;
 
 b.30 Segretariato di Stato dell’economia (Seco);
-c.31 l’Ufficio federale dell’immigrazione, dell’integrazione e dell’emigrazione
-(IMES);
+c.
+
+Ufficio federale della migrazione (UFM)31;
+
 d.
 
 l’Ufficio federale delle assicurazioni sociali (UFAS);
@@ -385,9 +388,9 @@ Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 199
 (RU 1996 2274).
 Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000
 (RU 2000 1735).
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 4a dell’O
-del 15 giu. 1998 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è
-stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
+17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato
+tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 25 giu. 2003, in vigore dal 1° ago. 2003
 (RU 2003 1989).
 
@@ -410,7 +413,7 @@ m.36 Regia federale degli alcool (RFA);
 a.38 Seco;
 b.
 
-IMES;
+UFM;
 
 c.
 
@@ -433,6 +436,7 @@ k.43 Istituto di virologia e d’immunoprofilassi (IVI);
 l.44 UCA;
 m.45 Uffici cantonali di veterinaria (UCV);
 n.46 RFA;
+o.47 Amministrazione federale delle dogane (AFD);
 
 33
 34
@@ -448,6 +452,7 @@ n.46 RFA;
 44
 45
 46
+47
 
 6
 
@@ -471,12 +476,12 @@ Introdotto dal n. I dell’O del 27 giu. 1995, in vigore dal 1° ago. 1995 (RU 1
 Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
 Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
 Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
+Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
 
 Registro delle imprese e degli stabilimenti
 
 431.903
 
-o.47 Amministrazione federale delle dogane (AFD);
 p.48 Casse di compensazione cantonali (CCC);
 q.49 Casse di compensazione professionali (CCP);
 r.50 Banca Nazionale Svizzera (BNS);
@@ -504,7 +509,6 @@ servizi statistici dei Cantoni e dei Comuni, nonché agli altri servizi che svol
 compiti della Confederazione è gratuita.
 3 Il calcolo degli emolumenti è effettuato conformemente all’ordinanza del 30 giugno 199353 sugli emolumenti per le prestazioni di servizi statistici delle unità amministrative della Confederazione.
 
-47
 48
 49
 50
@@ -512,7 +516,6 @@ compiti della Confederazione è gratuita.
 52
 53
 
-Introdotta dal n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 Introdotta dal n. I dell’O del 15 giu. 2001 , in vigore dal 1° ago. 2001 (RU 2001 1703).
@@ -603,7 +606,6 @@ CCC
 CCP
 CD
 IVI
-IMES
 INSAI
 RFA
 Seco
@@ -617,6 +619,7 @@ UFAG
 UFAFP
 UFAS
 UFE
+UFM
 UST
 UFV
 UFU
@@ -631,8 +634,6 @@ Casse di compensazione cantonali
 Casse di compensazione professionali
 Casse di disoccupazione (riconosciute)
 Istituto di virologia e d’immunoprofilassi
-Ufficio federale dell’immigrazione, dell’integrazione e
-dell’emigrazione
 Istituto nazionale svizzero di assicurazione contro gli infortuni
 Regia federale degli alcool
 Segretariato di Stato dell’economia
@@ -647,14 +648,15 @@ Ufficio federale dell’agricoltura
 Ufficio federale dell’ambiente, delle foreste e del paesaggio
 Ufficio federale delle assicurazioni sociali
 Ufficio federale dell’energia
+Ufficio federale della migrazione
 Ufficio federale di statistica
 Ufficio federale di veterinaria
 Ufficio federale per l’uguaglianza fra donna e uomo
 Sistema AGIS – Sistema d’informazione della politica agricola
 (UFAG)
 
-Nuovo testo giusta n. II dell’O del 23 giu. 2004, in vigore dal 1° ago. 2004
-(RU 2004 3373).
+Nuovo testo giusta il n. I dell’O del 23 giu. 2004 (RU 2004 3373). Aggiornato dal n. 10
+dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 
 9
 
@@ -683,7 +685,7 @@ Statistica
 …
 Sistema COLSTA – mediazione di posti di lavoro e statistica del
 mercato del lavoro (seco)
-Sistema RCS – Registro centrale degli stranieri (IMES)
+Sistema SIMIC d’informazione centrale sulla migrazione (UFM)
 Sistema rifiuti speciali (UFAFP)
 Sistema del registro IVA (AFC)
 Sistema STOLIS (AFC)
@@ -827,7 +829,7 @@ A,D
 
 A,D
 
-IMES
+UFM
 
 A
 
@@ -1316,7 +1318,7 @@ A,D
 
 A,D
 
-IMES
+UFM
 
 A
 
