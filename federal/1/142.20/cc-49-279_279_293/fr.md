@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/49/279_279_293"
 title: "Loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers (LSEE)"
 short: "LSEE"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/279_279_293/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-49-279_279_293-20060401-fr-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/49/279_279_293/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-49-279_279_293-20060529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le séjour et l’établissement des étrangers
 142.20
 
 (LSEE)1
-du 26 mars 1931 (Etat le 28 mars 2006)
+du 26 mars 1931 (Etat le 23 mai 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 69ter de la constitution2;3
@@ -34,7 +34,7 @@ membres de leur famille et aux travailleurs détachés que si l’Accord du
 21 juin 1999 entre, d’une part, la Confédération suisse et, d’autre part, la
 Communauté européenne et ses Etats membres sur la libre circulation des
 personnes (accord sur la libre circulation des personnes)9, dans la version du
-protocole du 26 octobre 2004 relatif à l'extension de l'accord sur la libre cir-
+protocole du 26 octobre 2004 relatif à l’extension de l’accord sur la libre cir-
 
 RS 1 113
 1
@@ -62,10 +62,9 @@ du 14 déc. 2001 relative aux dispositions concernant la libre circulation des p
 de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002
 (RO 2002 685 700; FF 2001 4729).
 8
-Nouvelle teneur selon l'art. 2 ch. 1 de l'AF du 17 déc. 2004 portant approbation et mise en
-œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la
-CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux
-Etats membres de la CE et portant approbation de la révision des mesures
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 17 déc. 2004 portant approbation et mise
+en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et
+la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures
 d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le
 1er avril 2006 (RO 2006 979 994; FF 2004 5523 6187)
 9
@@ -671,9 +670,9 @@ Nouvelle teneur selon le ch. I de la LF du 18 mars 1994 sur les mesures de contr
 matière de droit des étrangers, en vigueur depuis le 1er fév. 1995 (RO 1995 146 152;
 FF 1994 I 301).
 Introduit par le ch. I de la LF du 20 juin 1986 (RO 1987 1665; FF 1986 I 1).
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de la LF du 18 mars 1994 sur les mesures de contrainte en
 matière de droit des étrangers, en vigueur depuis le 1er fév. 1995 (RO 1995 146 152;
 FF 1994 I 301).
@@ -1186,141 +1185,33 @@ l’intérêt de la personne concernée.
 digitales et de le photographier lors de l’examen des conditions d’entrée en Suisse et
 lors de procédures de police des étrangers. Le Conseil fédéral édicte les dispositions
 d’exécution.
-Art. 22d
-1 L’Office fédéral des migrations tient, en collaboration avec les services fédéraux
-
-mentionnés à l’art. 22e et avec la participation des cantons, un registre automatisé
-des étrangers (Registre central des étrangers).
-2 Le Registre central des étrangers sert à rationaliser les travaux, à effectuer les con-
-
-trôles prescrits par la législation sur les étrangers, à établir des statistiques sur les
-étrangers et, dans certains cas, à faciliter l’assistance administrative.
-3 De plus, le Registre central des étrangers sert à l’élaboration et au contrôle automatisé des visas. Un fichier spécifique de données relatives aux visas est géré dans
-ce but. Des données sensibles, notamment relatives au renvoi, à l’interdiction
-d’entrer en Suisse et à l’expulsion sont traitées.
-
-Art. 22e
-1 L’Office fédéral des migrations peut accorder aux autorités ci-après un accès direct
-
-par procédure d’appel aux données personnelles du Registre central des étrangers,
-pour autant que cela soit indispensable à l’accomplissement de leurs tâches légales.
-Ces autorités sont:87
-
-87
-
-18
-
-Nouvelle teneur selon le ch. I 1 de l’O du 3 nov. 2004 relative à l’adaptation de
-dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur
-depuis le 1er janv. 2005 (RO 2004 4655).
-
-Séjour et établissement des étrangers - LF
-
-142.20
-
-a.
-
-les autorités cantonales et communales de police des étrangers, dans
-l’accomplissement des tâches qui leur incombent en vertu de la présente loi;
-
-b.
-
-les représentations suisses à l’étranger, dans le cadre de l’examen des demandes de visa;
-
-c.
-
-les autorités fédérales, cantonales et communales compétentes en matière
-d’emploi, dans l’accomplissement des tâches qui leur incombent en vertu de
-l’ordonnance du 6 octobre 1986 limitant le nombre des étrangers88;
-
-d.89 la Commission suisse de recours en matière d’asile dans l’accomplissement
-des tâches qui lui incombent en vertu de la loi du 26 juin 1998 sur l’asile90 et
-de la présente loi;
-
-88
-89
-
-90
-91
-92
-
-e.
-
-le Service des recours du Département fédéral de justice et police, dans le
-cadre du traitement des recours, conformément à la présente loi;
-
-f.
-
-les postes-frontière, dans le cadre des contrôles d’identité et de l’établissement des visas d’exception;
-
-g.
-
-les autorités cantonales et communales de police, dans l’accomplissement
-des contrôles qui leur incombent en vertu de la présente loi et dans le cadre
-des enquêtes de police de sûreté et de police criminelle visant à identifier les
-personnes;
-
-h.
-
-la Caisse suisse de compensation, dans le cadre de l’examen des demandes
-d’employés étrangers ayant quitté la Suisse et du calcul des prestations qui
-leur sont dues;
-
-i.
-
-les autorités fédérales compétentes dans les domaines de la sûreté intérieure
-et de la police:
-1. ...91
-2. exclusivement à des fins d’identification des personnes, dans l’accomplissement des tâches qui leur incombent dans le domaine de l’échange
-international et intercantonal des informations de police;
-3. exclusivement à des fins d’identification des personnes: dans le cadre
-des procédures d’extradition, de l’entraide judiciaire et de l’assistance
-administrative, de la délégation de la poursuite et de la répression d’une
-infraction, ainsi que du contrôle des entrées RIPOL prévu dans
-l’ordonnance du 19 juin 1995 sur le système de recherches informatisées de police92 (RIPOL);
-4. dans le cadre de la gestion de la police politique des étrangers, notamment en ce qui concerne les interdictions d’entrée et les expulsions en
-vue de sauvegarder la sûreté intérieure et extérieure de la Suisse;
-RS 823.21
-Nouvelle teneur selon le ch. I 1 de l’O du 3 nov. 2004 relative à l’adaptation de
-dispositions légales à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur
-depuis le 1er janv. 2005 (RO 2004 4655).
-RS 142.31
-Abrogé par le ch. IV 2 de la LF du 24 mars 2000 sur la création et l’adaptation de bases
-légales concernant le traitement de données personnelles (RO 2000 1891; FF 1999 8381).
-RS 172.213.61
-
-19
-
-142.20
-
-Droit de cité. Etablissement. Séjour
-
-5.
-
-exclusivement à des fins d’identification des personnes, dans le cadre
-des enquêtes de la police de sûreté et de la police judiciaire.
-
-2 En règle générale, les données de tiers non concernés ne doivent pas être commu-
-
-niquées aux autorités citées à l’al. 1 et ne doivent en aucun cas être traitées par elles.
-3 Le Conseil fédéral édicte des dispositions d’exécution concernant l’organisation et
-
-l’exploitation du Registre central des étrangers, les données à saisir, l’accès aux
-données, les autorisations de traitement, la durée de conservation, l’archivage et la
-destruction des données.
+Art. 22d et 22e87
 Art. 22f
 L’Office fédéral des migrations exploite, en collaboration avec le Service des recours du Département fédéral de justice et police et les autorités cantonales et communales de police des étrangers, un système de gestion électronique des dossiers
 personnels, de l’information et de la documentation. Ce système a pour but de simplifier les opérations de procédure nécessaires à l’accomplissement des tâches incombant aux autorités en vertu de la présente loi et permet un accès rapide et aisé à
 la documentation.
 Art. 22g
 Les recours se fondant sur les dispositions de la présente section sont régis par
-l’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données93.
+l’art. 25 de la loi fédérale du 19 juin 1992 sur la protection des données88.
 
-Section 494
+87
+88
+
+18
+
+Abrogés par l'art. 18 ch. 1 de la LF du 20 juin 2003 sur le système d'information commun
+au domaine des étrangers et de l'asile, avec effet au 29 mai 2006 (RS 142.51).
+RS 235.1
+
+Séjour et établissement des étrangers - LF
+
+Section 489
+
+142.20
 
 Dispositions pénales
 
-Art. 2395
+Art. 2390
 1 Celui qui établit de faux papiers de légitimation destinés à être employés dans le
 
 domaine de la police des étrangers, ou qui en falsifie d’authentiques, ou celui qui
@@ -1333,33 +1224,17 @@ celui qui, en Suisse ou à l’étranger, facilite ou aide à préparer une entr
 sera puni de l’emprisonnement jusqu’à six mois. A cette peine pourra être ajoutée
 une amende de 10 000 francs au plus. Dans les cas de peu de gravité, la peine peut
 consister en une amende seulement.
-
-93
-94
-95
-
-20
-
-RS 235.1
-Anciennement section 3.
-Nouvelle teneur selon l’art. 1 de la LF du 8 oct. 1948, en vigueur depuis le
-21 mars 1949 (RO 1949 I 225 231; FF 1948 I 1277).
-
-Séjour et établissement des étrangers - LF
-
-142.20
-
-2 Celui qui, pour se procurer ou procurer à un tiers un enrichissement96 illégitime,
+2 Celui qui, pour se procurer ou procurer à un tiers un enrichissement91 illégitime,
 aura facilité ou aidé à préparer l’entrée ou le séjour illégal d’un étranger dans le
 pays, sera puni de l’emprisonnement et de l’amende jusqu’à 100 000 francs. La
 même peine est applicable au délinquant agissant sans dessein d’enrichissement
 mais dans le cadre d’un groupe ou d’une association de personnes, formé dans le but
-de commettre de tels actes de manière continue.97
+de commettre de tels actes de manière continue.92
 3 En cas de refoulement immédiat, il pourra être fait abstraction de toute peine pour
 
 entrée illégale. Celui qui se réfugie en Suisse n’est pas punissable si le genre et la
 gravité des poursuites auxquelles il est exposé justifient le passage illégal de la frontière; celui qui lui prête assistance n’est également pas punissable si ses mobiles sont
-honorables.98
+honorables.93
 4 Celui qui, intentionnellement, aura occupé des étrangers non autorisés à travailler
 
 en Suisse sera, en plus d’une éventuelle sanction en application de l’al. 1, puni pour
@@ -1367,75 +1242,91 @@ chaque cas d’étranger employé illégalement d’une amende jusqu’à 5000 f
 Celui qui aura agi par négligence sera puni d’une amende jusqu’à 3000 francs. Dans
 les cas de très peu de gravité, il peut être fait abstraction de toute peine. Lorsque
 l’auteur a agi par cupidité, le juge peut infliger des amendes d’un montant supérieur
-à ces maximums.99
-5 Celui qui, ayant agi intentionnellement, aura déjà fait l’objet d’un jugement exécu-
+à ces maximums.94
 
-toire selon l’al. 4 et qui, en l’espace de cinq ans, occupera de nouveau un étranger
-illégalement, pourra être puni, en plus de l’amende, de l’emprisonnement jusqu’à six
-mois ou des arrêts.100
-6 Les autres infractions aux prescriptions sur la police des étrangers ou aux décisions
+89
+90
+91
+92
+93
+94
 
-des autorités compétentes seront punies de l’amende jusqu’à 2000 francs; dans les
-cas de très peu de gravité, il pourra être fait abstraction de toute peine.101
-Art. 23a102
-Quiconque n’observe pas les mesures ordonnées en vertu de l’art. 13e sera puni
-d’une peine d’emprisonnement d’un an au plus des arrêts, s’il s’avère que l’exécution du renvoi ou de l’expulsion est impossible pour des raisons juridiques ou
-matérielles.
-
-96
-97
-
+Anciennement section 3.
+Nouvelle teneur selon l’art. 1 de la LF du 8 oct. 1948, en vigueur depuis le
+21 mars 1949 (RO 1949 I 225 231; FF 1948 I 1277).
 Rectifié par la Commission de rédaction de l’Ass. féd. [art. 33 LREC – RO 1974 1051].
 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1987, en vigueur depuis le 1er mars 1988
 (RO 1988 332 333: FF 1986 III 233).
-98
 Nouvelle teneur selon le ch. I de la LF du 9 oct. 1987, en vigueur depuis le 1er mars 1988
 (RO 1988 332 333: FF 1986 III 233).
-99
 Introduit par le ch. I de la LF du 9 oct. 1987, en vigueur depuis le 1er mars 1988
 (RO 1988 332 333; FF 1986 III 233).
-100 Introduit par le ch. I de la LF du 9 oct. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 332 333; FF 1986 III 233).
-101 Introduit par le ch. I de la LF du 9 oct. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 332 333; FF 1986 III 233).
-102 Introduit par le ch. I de la LF du 18 mars 1994 sur les mesures de contrainte en matière de
-droit des étrangers, en vigueur depuis le 1er fév. 1995 (RO 1995 146 152; FF 1994 I 301).
 
-21
+19
 
 142.20
 
 Droit de cité. Etablissement. Séjour
 
-Art. 24103
-1 La poursuite et le jugement des infractions prévues aux art. 23 et 23a sont du ressort des cantons.104 La partie générale du code pénal suisse du 21 décembre 1937105
+5 Celui qui, ayant agi intentionnellement, aura déjà fait l’objet d’un jugement exécu-
+
+toire selon l’al. 4 et qui, en l’espace de cinq ans, occupera de nouveau un étranger
+illégalement, pourra être puni, en plus de l’amende, de l’emprisonnement jusqu’à six
+mois ou des arrêts.95
+6 Les autres infractions aux prescriptions sur la police des étrangers ou aux décisions
+
+des autorités compétentes seront punies de l’amende jusqu’à 2000 francs; dans les
+cas de très peu de gravité, il pourra être fait abstraction de toute peine.96
+Art. 23a97
+Quiconque n’observe pas les mesures ordonnées en vertu de l’art. 13e sera puni
+d’une peine d’emprisonnement d’un an au plus des arrêts, s’il s’avère que l’exécution du renvoi ou de l’expulsion est impossible pour des raisons juridiques ou
+matérielles.
+Art. 2498
+1 La poursuite et le jugement des infractions prévues aux art. 23 et 23a sont du ressort des cantons.99 La partie générale du code pénal suisse du 21 décembre 1937100
 est applicable. Lorsqu’une infraction a été commise dans plusieurs cantons, le canton compétent pour exercer les poursuites est le premier qui les a commencées.
 2 Dans les cas de peu de gravité, et sur preuve d’indigence, les amendes pourront
 
 être remises par le gouvernement cantonal.
-3 ...106
+3 ...101
 
-Art. 24a107
+Art. 24a102
 Sur instruction de l’Office fédéral des migrations, les représentations suisses à
 l’étranger, les postes-frontière et les autorités cantonales compétentes peuvent confisquer ou saisir des documents de voyage faux ou falsifiés, ou les documents authentiques utilisés abusivement et les remettre à l’ayant droit le cas échéant. La confiscation dans le cadre d’une procédure pénale est réservée.
 
-Section 5108 Dispositions transitoires et finales
+95
+
+Introduit par le ch. I de la LF du 9 oct. 1987, en vigueur depuis le 1er mars 1988
+(RO 1988 332 333; FF 1986 III 233).
+96
+Introduit par le ch. I de la LF du 9 oct. 1987, en vigueur depuis le 1er mars 1988
+(RO 1988 332 333; FF 1986 III 233).
+97
+Introduit par le ch. I de la LF du 18 mars 1994 sur les mesures de contrainte en matière de
+droit des étrangers, en vigueur depuis le 1er fév. 1995 (RO 1995 146 152; FF 1994 I 301).
+98
+Nouvelle teneur selon l’art. 1 de la LF du 8 oct. 1948, en vigueur depuis le
+21 mars 1949 (RO 1949 I 225 231; FF 1948 I 1277).
+99
+Nouvelle teneur selon le ch. I de la LF du 18 mars 1994 sur les mesures de contrainte en
+matière de droit des étrangers, en vigueur depuis le 1er fév. 1995 (RO 1995 146 152;
+FF 1994 I 301).
+100 RS 311.0
+101 Abrogé par le ch. I de la LF du 9 oct. 1987 (RO 1988 332; FF 1986 III 233).
+102 Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er oct. 1999
+(RO 1999 1111 2253; FF 1996 II 1).
+
+20
+
+Séjour et établissement des étrangers - LF
+
+142.20
+
+Section 5103 Dispositions transitoires et finales
 Art. 25
 1 Le Conseil fédéral exerce la haute surveillance sur l’application des prescriptions
 
 fédérales relatives à la police des étrangers. 11 édicte les dispositions nécessaires à
 l’exécution de la présente loi. Il est en particulier autorisé à régler les objets suivants:
-
-103
-104
-
-105
-106
-107
-108
-
-22
-
 a.
 
 l’entrée et la sortie des étrangers, le contrôle à la frontière et le petit trafic
@@ -1456,22 +1347,7 @@ la collaboration des autorités de police des étrangers avec d’autres autorit
 notamment les offices de placement, ainsi que les attributions du Secrétariat
 d’Etat à l’Economie dans ses relations avec les offices cantonaux de placement, en ce qui concerne le marché du travail;
 
-Nouvelle teneur selon l’art. 1 de la LF du 8 oct. 1948, en vigueur depuis le
-21 mars 1949 (RO 1949 I 225 231; FF 1948 I 1277).
-Nouvelle teneur selon le ch. I de la LF du 18 mars 1994 sur les mesures de contrainte en
-matière de droit des étrangers, en vigueur depuis le 1er fév. 1995 (RO 1995 146 152;
-FF 1994 I 301).
-RS 311.0
-Abrogé par le ch. I de la LF du 9 oct. 1987 (RO 1988 332; FF 1986 III 233).
-Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er oct. 1999
-(RO 1999 1111 2253; FF 1996 II 1).
-Anciennement section 4.
-
-Séjour et établissement des étrangers - LF
-
-142.20
-
-e.109 la compétence ou l’instruction donnée aux autorités de police des étrangers
+e.104 la compétence ou l’instruction donnée aux autorités de police des étrangers
 d’accorder à titre révocable l’autorisation de séjour pour les ouvriers ou employés saisonniers. Exceptionnellement, cette compétence s’étend à d’autres
 travailleurs lorsque la situation du marché du travail est instable et que les
 autorisations de longue durée doivent cependant pouvoir être accordées;
@@ -1480,22 +1356,42 @@ f.
 le traitement spécial à appliquer, dans le domaine de la police des étrangers,
 aux représentants d’Etats étrangers ou aux membres d’organismes internationaux;
 
-g.110 les conditions auxquelles l’autorisation d’établissement peut être accordée
+g.105 les conditions auxquelles l’autorisation d’établissement peut être accordée
 aux étrangers dépourvus de pièce de légitimation nationale reconnue et valable;
-h.111 l’entrée et la sortie de groupes d’enfants étrangers venus en Suisse, sous
+h.106 l’entrée et la sortie de groupes d’enfants étrangers venus en Suisse, sous
 l’égide d’oeuvres de secours, pour s’y reposer ou s’y soigner, et la façon
 dont les conditions de résidence de ces enfants doivent être réglées;
-i.112 l’institution d’une commission consultative pour les questions liées aux
+i.107 l’institution d’une commission consultative pour les questions liées aux
 étrangers, composée de Suisses et d’étrangers, et la désignation des tâches
 dévolues à celle-ci.
+
+103
+104
+
+Anciennement section 4.
+Nouvelle teneur selon l’art. 1 de la LF du 8 oct. 1948, en vigueur depuis le
+21 mars 1949 (RO 1949 I 225 231; FF 1948 I 1277).
+105 Introduit par l’art. 2 de la LF du 8 oct. 1948, en vigueur depuis le 21 mars 1949
+(RO 1949 I 225 231; FF 1948 I 1277).
+106 Introduit par l’art. 2 de la LF du 8 oct. 1948, en vigueur depuis le 21 mars 1949
+(RO 1949 I 225 231; FF 1948 I 1277).
+107 Introduite par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er oct. 1999
+(RO 1999 1111 2253; FF 1996 II 1).
+
+21
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
 2 Le Conseil fédéral peut édicter, sur l’établissement, des dispositions dérogeant aux
 
 prescriptions de la présente loi pour les ressortissants d’Etats qui traitent les ressortissants suisses d’une manière moins favorable que la Suisse ne traite les leurs.
 3 Les cantons édictent les dispositions nécessaires à l’exécution de la présente loi sur
 
 leur territoire; ils désignent les autorités compétentes, dont ils fixent les droits et les
-obligations. ...113
-Art. 25a114
+obligations. ...108
+Art. 25a109
 1 La Confédération peut verser des subventions pour l’intégration sociale des étran-
 
 gers; en règle générale, ces subventions ne sont accordées que si les cantons, les
@@ -1507,39 +1403,14 @@ commission consultative instituée par le Conseil fédéral conformément à
 l’art. 25, al. 1, let. i, est habilitée à proposer le versement de subventions et à se prononcer sur les demandes de subventions.
 
 3 L’Assemblée fédérale fixe au budget le montant maximal annuel.
-109
-110
-111
-112
-113
-114
 
-Nouvelle teneur selon l’art. 1 de la LF du 8 oct. 1948, en vigueur depuis le
-21 mars 1949 (RO 1949 I 225 231; FF 1948 I 1277).
-Introduit par l’art. 2 de la LF du 8 oct. 1948, en vigueur depuis le 21 mars 1949
-(RO 1949 I 225 231; FF 1948 I 1277).
-Introduit par l’art. 2 de la LF du 8 oct. 1948, en vigueur depuis le 21 mars 1949
-(RO 1949 I 225 231; FF 1948 I 1277).
-Introduite par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er oct. 1999
-(RO 1999 1111 2253; FF 1996 II 1).
-2e phrase abrogée par le ch. II 11 de la LF du 15 déc. 1989 relative à l’approbation d’actes
-législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
-Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er oct. 1999
-(RO 1999 1111 2253; FF 1996 II 1).
-
-23
-
-142.20
-
-Droit de cité. Etablissement. Séjour
-
-Art. 25b115
+Art. 25b110
 1 Le Conseil fédéral peut conclure avec des Etats étrangers des conventions en
 
 matière de visas, des conventions sur la réadmission et le transit de personnes séjournant illégalement en Suisse, des conventions sur l’établissement de leurs ressortissants en Suisse ainsi que des accords sur la formation et le perfectionnement professionnels (accords sur les stagiaires).
 1bis Dans le cadre de conventions de réadmission et de transit, le Conseil fédéral peut
 régler le transit sous escorte policière et le statut juridique des agents d’escorte des
-parties contractantes.116
+parties contractantes.111
 2 Le Département fédéral de justice et police peut, en accord avec le Département
 
 fédéral des affaires étrangères, conclure avec des autorités étrangères compétentes
@@ -1550,14 +1421,30 @@ sur les modalités d’exécution des accords de réadmission et de transit.
 fédérales intéressées, conclure avec des autorités étrangères compétentes en matière
 d’emploi des conventions concernant les modalités d’exécution des accords sur les
 stagiaires.
-Art. 25c117
+
+108
+
+2e phrase abrogée par le ch. II 11 de la LF du 15 déc. 1989 relative à l’approbation d’actes
+législatifs des cantons par la Confédération (RO 1991 362; FF 1988 II 1293).
+109 Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er oct. 1999
+(RO 1999 1111 2253; FF 1996 II 1).
+110 Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er mars 1999
+(RO 1999 1111 1117; FF 1996 II 1).
+111 Introduit par le ch. I de la LF du 22 avril 1999, en vigueur depuis le 1er oct. 1999
+(RO 1999 2411 2412; FF 1999 1311).
+
+22
+
+Séjour et établissement des étrangers - LF
+
+142.20
+
+Art. 25c112
 1 Les autorités compétentes peuvent, en vue de l’application des accords de réadmis-
 
 sion et de transit cités à l’art. 25b, communiquer les données personnelles nécessaires à des Etats qui ne disposent pas d’un système de protection des données équivalent au système suisse.
 2 Peuvent être communiquées à l’autre Etat contractant, en vue de la réadmission de
 ses propres ressortissants, les données suivantes:
-
-115
 
 a.
 
@@ -1570,20 +1457,6 @@ les indications relatives au passeport ou à d’autres documents d’identité;
 c.
 
 les autres données permettant d’établir l’identité de la personne.
-
-Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er mars 1999
-(RO 1999 1111 1117; FF 1996 II 1).
-116 Introduit par le ch. I de la LF du 22 avril 1999, en vigueur depuis le 1er oct. 1999
-(RO 1999 2411 2412; FF 1999 1311).
-117 Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er mars 1999
-(RO 1999 1111 1117; FF 1996 II 1). Voir aussi l’al. 2 des disp. fin. de cette modification
-à la fin de la présente loi.
-
-24
-
-Séjour et établissement des étrangers - LF
-
-142.20
 
 3 Peuvent être communiquées à l’autre Etat contractant, en vue du transit de ressor-
 
@@ -1606,40 +1479,42 @@ prendre le cas échéant, ainsi que les autorités compétentes.
 Art. 26
 1 La présente loi abroge l’ordonnance sur le contrôle des étrangers du 29 novembre
 
-1921118, ainsi que toutes les dispositions qui lui sont contraires.
+1921113, ainsi que toutes les dispositions qui lui sont contraires.
 2 Les autorisations de séjour ou d’établissement dont la durée n’est pas limitée ou ne
 
 l’est que pour les besoins du contrôle, qui ne sont pas conditionnelles et dont les
 bénéficiaires ne sont plus soumis au contrôle fédéral, se transforment en autorisations d’établissement selon la présente loi. Toutes les autres autorisations existantes
-se transforment en autorisations de séjour.119
+se transforment en autorisations de séjour.114
 3 Les autres décisions en force lors de l’entrée en vigueur de la présente loi demeu-
 
 rent valables; pour les interdictions et les restrictions d’entrée, le délai prévu à
 l’art. 13, al, 1 et 2, part du jour de l’entrée en vigueur de la loi.
 4 Les dispositions pénales de la présente loi sont applicables aux infractions commises avant son entrée en vigueur, lorsque ces dispositions sont plus favorables à
 l’auteur que les anciennes.
-5 Les dispositions de la présente loi sont applicables aux procédures en cours lors de
-son entrée en vigueur; toutefois, l’autorité qui a commencé une procédure peut
-l’achever, même si en vertu de la présente loi elle n’était plus compétente.
-6 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1er janvier 1934120
+112
 
-118
-119
-
-[RO 37 829, 41 774, 44 828]
-Nouvelle teneur selon le ch. I de la LF du 20 juin 1986, en vigueur depuis le
+Introduit par le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1er mars 1999
+(RO 1999 1111 1117; FF 1996 II 1). Voir aussi l’al. 2 des disp. fin. de cette modification
+à la fin de la présente loi.
+113 [RO 37 829, 41 774, 44 828]
+114 Nouvelle teneur selon le ch. I de la LF du 20 juin 1986, en vigueur depuis le
 1er janv. 1988 (RO 1987 1665 1668; FF 1986 I 1).
-120 ACF du 5 mai 1933 (RO 49 288).
 
-25
+23
 
 142.20
 
 Droit de cité. Etablissement. Séjour
 
-Dispositions finales de la modification du 18 mars 1994121
+5 Les dispositions de la présente loi sont applicables aux procédures en cours lors de
+son entrée en vigueur; toutefois, l’autorité qui a commencé une procédure peut
+l’achever, même si en vertu de la présente loi elle n’était plus compétente.
+6 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
+
+Date de l’entrée en vigueur: 1er janvier 1934115
+
+Dispositions finales de la modification du 18 mars 1994116
 Art. 1
 
 Exécution
@@ -1664,7 +1539,7 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Dispositions finales de la modification du 26 juin 1998122
+Dispositions finales de la modification du 26 juin 1998117
 1 Le Département fédéral de justice et police reste compétent pour les recours pen-
 
 dants à l’entrée en vigueur de la présente modification de loi.
@@ -1672,22 +1547,39 @@ dants à l’entrée en vigueur de la présente modification de loi.
 
 l’entrée en vigueur de la présente modification de loi.
 
-Disposition finale de la modification du 19 décembre 2003123
+Disposition finale de la modification du 19 décembre 2003118
+
+115
+116
+117
+118
+
+24
+
+ACF du 5 mai 1933 (RO 49 288).
+RO 1995 146; FF 1994 I 301
+RO 1999 1111; FF 1996 II 1
+RO 2004 1633; FF 2003 5091
+
+Séjour et établissement des étrangers - LF
+
+142.20
+
 La Confédération peut verser aux cantons un forfait selon l’art. 14f, al. 2, de la présente loi lorsqu’une décision de non-entrée en matière prise en vertu des art. 32 à 34
 et une décision de renvoi prise en vertu de l’art. 44 de la loi du 26 juin 1998 sur
-l’asile124 sont devenues exécutoires avant l’entrée en vigueur de la présente loi. Les
+l’asile119 sont devenues exécutoires avant l’entrée en vigueur de la présente loi. Les
 forfaits peuvent être versés pendant neuf mois au maximum après l’entrée en vigueur de la présente loi; cette règle ne concerne pas les personnes pour lesquelles
 l’Office fédéral des migrations fournit aux cantons un soutien pour l’exécution du
 renvoi jusqu’à l’entrée en vigueur de la présente loi.
 
-121
-122
-123
-124
+119
+
+RS 142.31
+
+25
+
+142.20
 
 26
 
-RO 1995 146; FF 1994 I 301
-RO 1999 1111; FF 1996 II 1
-RO 2004 1633; FF 2003 5091
-RS 142.31
+Droit de cité. Etablissement. Séjour
