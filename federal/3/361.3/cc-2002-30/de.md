@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/30"
 title: "Verordnung vom 21. November 2001 über die Bearbeitung biometrischer erkennungsdienstlicher Daten"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20060401-de-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20060529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 361.3
 
-vom 21. November 2001 (Stand am 28. März 2006)
+vom 21. November 2001 (Stand am 23. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 351septies Absatz 3 des Strafgesetzbuches1
@@ -238,30 +238,26 @@ d.
 
 Fingerabdrücke, die Asylbewerbern aufgrund der Asylgesetzgebung abgenommen wurden;
 
-e.
-
-Zweifingerabdrücke, die Ausländern aufgrund der Ausländergesetzgebung
-abgenommen wurden, sofern die betroffene Person:
 3
 
 361.3
 
 Polizeikoordination und Dienstleistungen
 
-1.
-2.
-3.
-4.
-5.7
+e.
+
+Zweifingerabdrücke, die Ausländern aufgrund der Ausländergesetzgebung
+abgenommen wurden, sofern die betroffene Person:
+1. sich mit einem gefälschten oder verfälschten Identitäts- oder Reisedokument ausweist,
+2. das vorgewiesene Identitäts- oder Reisedokument nicht rechtmässig
+besitzt,
+3. sich beim Grenzübertritt weigert oder nicht in der Lage ist, die Identität
+zu belegen,
+4. gefälschte oder verfälschte Belege einreicht,
+5.7 illegal in die Schweiz einreist.
+
 Art. 9
 
-sich mit einem gefälschten oder verfälschten Identitäts- oder Reisedokument ausweist,
-das vorgewiesene Identitäts- oder Reisedokument nicht rechtmässig
-besitzt,
-sich beim Grenzübertritt weigert oder nicht in der Lage ist, die Identität
-zu belegen,
-gefälschte oder verfälschte Belege einreicht,
-illegal in die Schweiz einreist.
 Zugriff des BFF
 
 Die Mitarbeitenden des für die Identifikation zuständigen Dienstes des BFM8 können AFIS zum Ausdruck von Fingerabdruckbogen von Asylsuchenden benützen.
@@ -278,16 +274,14 @@ Die Datensicherheit richtet sich nach Artikel 20 der Verordnung vom 14. Juni 199
 zum Bundesgesetz über den Datenschutz und den Empfehlungen des Informatikstrategieorgans Bund.
 
 3. Abschnitt: Datenbearbeitung in anderen Informationssystemen
-Art. 12
+Art. 1210
 1 Die Prozesskontrollnummer und die entsprechenden Personendaten oder Tatortan-
 
-gaben werden im informatisierten Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) des Bundesamtes, im automatisierten Personenregistratursystem
-(AUPER) oder im Zentralen Ausländerregister (ZAR) des BFM bearbeitet.10
+gaben werden im informatisierten Personennachweis-, Aktennachweis- und Verwaltungssystem (IPAS) des Bundesamtes oder im Zentralen Migrationsinformationssystem (ZEMIS) des BFM bearbeitet.
 2 Die
 
 Prozesskontrollnummer wird vom für die Führung des AFIS zuständigen
-Dienst mit den weiteren Personen- oder Spurendaten des IPAS, AUPER oder ZAR
-verknüpft.
+Dienst mit den weiteren Personen- oder Spurendaten des IPAS oder ZEMIS verknüpft.
 
 7
 8
@@ -302,8 +296,8 @@ Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Text vorgenommen.
 SR 235.11
-Fassung gemäss Anhang Ziff. 11 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4813).
+Fassung gemäss Anhang 3 Ziff. 7 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
 
 Bearbeitung erkennungsdienstlicher Daten
 
@@ -317,9 +311,6 @@ Datenbekanntgabe
 1 Bei der Bekanntgabe des Ergebnisses nach Artikel 3 Buchstabe e teilt das Bundes-
 
 amt folgende Daten mit:
-
-11
-
 a.
 
 aus IPAS:
@@ -340,9 +331,7 @@ aus IPAS:
 15. Massnahmen,
 16.11 Vergleiche von Fingerabdrücken, Spuren oder DNA-Profilen mit positiven Identifikationen («Hits»).
 
-b.
-
-aus AUPER:
+b.12 aus ZEMIS:
 1. Personennummer,
 2. Namen,
 3. Vornamen,
@@ -351,16 +340,14 @@ aus AUPER:
 6. Staatsangehörigkeit,
 7. Aliasnamen,
 8. Prozesskontrollnummer,
-9. Zuteilungskanton.
+9. Zuteilungskanton (Asylbereich),
 
-c.
+11
+12
 
-aus ZAR:
-1. Personennummer,
-2. Namen,
-3. Vornamen,
-4. Geburtsdatum,
 Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 957).
+Fassung gemäss Anhang 3 Ziff. 7 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
 
 5
 
@@ -368,15 +355,10 @@ Eingefügt durch Ziff. I der V vom 10. März 2006 (AS 2006 957).
 
 Polizeikoordination und Dienstleistungen
 
-5.
-6.
-7.
-8.
+10. Behörde, Ort und Datum der Fingerabdruckabnahme (Ausländerbereich).
+c.
 
-Geschlecht,
-Staatsangehörigkeit,
-Prozesskontrollnummer,
-Behörde, Ort und Datum der Fingerabdruckabnahme.
+...13
 
 2 Stimmen
 
@@ -404,7 +386,7 @@ b.
 
 nach dem Tod der betroffenen Person;
 
-c.12
+c.14
 
 spätestens nach 30 Jahren; wenn das DNA-Profil der Person zur selben Zeit
 erstellt worden ist, in der ihre Fingerabdrücke abgenommen worden sind und
@@ -435,11 +417,14 @@ Bundesamt löscht Zehnfinger- und Handballenabdrücke auf Gesuch der
 betroffenen Person:
 a.
 
-12
+13
+14
 
 6
 
 sobald das betreffende Verfahren mit einem rechtskräftigen Freispruch abgeschlossen worden ist;
+Aufgehoben durch Anhang 3 Ziff. 7 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
 Fassung gemäss Ziff. I der V vom 10. März 2006 (AS 2006 957).
 
 Bearbeitung erkennungsdienstlicher Daten
@@ -482,7 +467,7 @@ Löschung der Daten im Asyl- und Ausländerbereich
 
 1 Die Löschung der Daten von Personen aus dem Asylbereich richtet sich nach Arti-
 
-kel 99 des Asylgesetzes vom 26. Juni 199813.
+kel 99 des Asylgesetzes vom 26. Juni 199815.
 2 Die
 
 Zweifingerabdrücke nach Artikel 8 Buchstabe e werden nach zwei Jahren
@@ -493,18 +478,18 @@ Art. 18
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 198614 über den Erkennungsdienst wird aufgehoben.
+Die Verordnung vom 1. Dezember 198616 über den Erkennungsdienst wird aufgehoben.
 Art. 19
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 14. Januar 199815 über Einreise und Anmeldung von Ausländerinnen und Ausländern wird wie folgt geändert:
+Die Verordnung vom 14. Januar 199817 über Einreise und Anmeldung von Ausländerinnen und Ausländern wird wie folgt geändert:
 Art. 9a
 ...
 
-13
-14
 15
+16
+17
 
 SR 142.31
 [AS 1986 2346, 1990 1591 Ziff. I 5 1879, 1992 1618 Anhang Ziff. 6, 1993 1962 Art. 36

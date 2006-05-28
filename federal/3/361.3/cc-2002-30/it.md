@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/30"
 title: "Ordinanza del 21 novembre 2001 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20060401-it-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20060529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sul trattamento dei dati segnaletici
 
 361.3
 
-del 21 novembre 2001 (Stato 28 marzo 2006)
+del 21 novembre 2001 (Stato 23 maggio 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 351septies capoverso 3 del Codice penale1;
@@ -288,16 +288,14 @@ relativa alla legge federale sulla protezione dei dati e dalle raccomandazioni
 dall’Organo di strategia informatica della Confederazione.
 
 Sezione 3: Trattamento dei dati in altri sistemi d’informazione
-Art. 12
+Art. 1210
 1 Il numero di controllo e i dati personali corrispondenti oppure le informazioni sul
 
-luogo del reato sono trattati nel sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli (IPAS) dell’Ufficio, nel sistema automatizzato di
-registrazione delle persone (AUPER) o nel registro centrale degli stranieri (RCS)
-dell’UFM.10
+luogo del reato sono trattati nel sistema informatizzato di gestione e indice informatizzato delle persone e dei fascicoli (IPAS) dell’Ufficio e nel Sistema d’informazione centrale sulla migrazione (SIMIC) dell’UFM.
 2 Il numero di controllo è collegato dal servizio competente della gestione dell’AFIS
 
 agli altri dati personali o relativi agli indizi rilevati sul luogo del reato contenuti
-nell’IPAS, nell’AUPER o nel RCS.
+nell’IPAS o nel SIMIC.
 
 7
 8
@@ -308,11 +306,12 @@ nell’IPAS, nell’AUPER o nel RCS.
 4
 
 Introdotto dal n. I dell’O del 12 mag. 2004 (RU 2004 2577).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art.
+16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
+modificazione è stato tenuto conto in tutto il presente testo.
 RS 235.11
-Nuovo testo giusta il n. 11 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4813).
+Nuovo testo giusta il n. 7 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 
 Trattamento dei dati segnaletici
 
@@ -326,9 +325,6 @@ Comunicazione dei dati
 1 Al momento della comunicazione del risultato del confronto ai sensi dell’articolo 3
 
 lettera e, l’Ufficio comunica i seguenti dati:
-
-11
-
 a.
 
 dall’IPAS:
@@ -349,9 +345,7 @@ dall’IPAS:
 15. misure,
 16.11confronti d’impronte, di tracce o di profili del DNA con le identificazioni positive già effettuate («hit»);
 
-b.
-
-dall’AUPER:
+b.12 dal SIMIC:
 1. numero personale,
 2. cognomi,
 3. nomi,
@@ -360,32 +354,25 @@ dall’AUPER:
 6. nazionalità,
 7. appellativo,
 8. numero di controllo del processo,
-9. cantone di attribuzione;
+9. Cantone di attribuzione (settore dell’asilo)
+10. autorità, luogo e data del rilevamento delle impronte digitali (settore
+degli stranieri).
 
-c.
+11
+12
 
-dal RCS:
-1. numero personale,
-2. cognomi,
-3. nomi,
-4. data di nascita,
 Introdotto dal n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 957).
+Nuovo testo giusta il n. 7 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 
 5
 
 361.3
+c.
 
 Coordinamento e prestazioni di servizio della polizia
 
-5.
-6.
-7.
-8.
-
-sesso,
-nazionalità,
-numero di controllo del processo,
-autorità, luogo e data del rilevamento delle impronte digitali.
+...13
 
 2 Se le impronte digitali rilevate da servizi di polizia stranieri coincidono con quelle
 
@@ -412,7 +399,7 @@ b.
 
 dopo la morte della persona in oggetto;
 
-c.12 al più tardi dopo 30 anni; se, contemporaneamente al rilevamento delle
+c.14 al più tardi dopo 30 anni; se, contemporaneamente al rilevamento delle
 impronte digitali, per una persona è stato allestito un profilo del DNA e
 quest’ultimo è conservato per più di 30 anni, le impronte digitali e il profilo
 del DNA sono cancellati simultaneamente.
@@ -438,23 +425,28 @@ Domanda di cancellazione dei dati nell’ambito della polizia
 1 L’Ufficio cancella le impronte delle dieci dita e quelle palmari su domanda della
 
 persona implicata:
-a.
 
-12
+13
+14
 
 6
 
+a.
+
 non appena si è concluso il procedimento per assoluzione passata in giudicato;
+
+b.
+
+un anno dopo la sospensione del procedimento;
+
+Abrogata dal n. 7 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema d’informazione
+centrale sulla migrazione, con effetto dal 29 mag. 2006 (RS 142.513).
 Nuovo testo giusta il n. I dell’O del 10 mar. 2006, in vigore dal 1° apr. 2006
 (RU 2006 957).
 
 Trattamento dei dati segnaletici
 
 361.3
-
-b.
-
-un anno dopo la sospensione del procedimento;
 
 c.
 
@@ -490,7 +482,7 @@ Cancellazione dei dati nell’ambito dell’asilo e degli stranieri
 1 La
 
 cancellazione dei dati di persone nell’ambito dell’asilo avviene secondo
-l’articolo 99 della legge del 26 giugno 199813 sull’asilo.
+l’articolo 99 della legge del 26 giugno 199815 sull’asilo.
 
 2 Le impronte di due dita secondo l’articolo 8 lettera e sono cancellate dopo due
 
@@ -501,19 +493,23 @@ Art. 18
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 1° dicembre 198614 sul sevizio d’identificazione è abrogata.
+L’ordinanza del 1° dicembre 198616 sul sevizio d’identificazione è abrogata.
 Art. 19
 
 Modifica del diritto in vigore
 
-L’ordinanza del 14 gennaio 199815 concernente l’entrata e la notificazione degli
+L’ordinanza del 14 gennaio 199817 concernente l’entrata e la notificazione degli
 stranieri è modificata come segue:
 Art. 9a
 ...
+Art. 20
 
-13
-14
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2002.
 15
+16
+17
 
 RS 142.31
 [RU 1986 2346, 1990 1591 I n. 5 1879, 1992 1618 all. n. 6, 1993 1962 art. 36 n. 8,
@@ -523,12 +519,7 @@ RS 142.211. La modificazione qui appresso è inserita nell’O menzionata.
 7
 
 361.3
-Art. 20
-
-Coordinamento e prestazioni di servizio della polizia
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2002.
 
 8
+
+Coordinamento e prestazioni di servizio della polizia
