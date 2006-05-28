@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/784_784_784"
 title: "Ordonnance du 20 mai 1987 sur les émoluments perçus en application de la loi fédérale sur le séjour et l'établissement des étrangers (Tarif des émoluments LSEE, Oem-LSEE)"
 short: "Oem-LSEE"
 lang: "fr"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/784_784_784/20040601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-784_784_784-20040601-fr-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/784_784_784/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-784_784_784-20060529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ sur le séjour et l’établissement des étrangers
 142.241
 
 (Tarif des taxes LSEE)
-du 20 mai 1987 (Etat le 30 mars 2004)
+du 20 mai 1987 (Etat le 23 mai 2006)
 
 Le Conseil fédéral suisse,
-vu l’art. 25, al. 1, let. c, de la loi fédérale du 26 mars 19311
-sur le séjour et l’établissement des étrangers (loi),
+vu l’art. 25, al. 1, let. c, de la loi fédérale du 26 mars 1931 sur le séjour et
+l’établissement des étrangers1 (loi),
 arrête:
 
 Section 1
@@ -32,9 +32,8 @@ Art. 12
 
 Champ d’application
 
-La présente ordonnance fixe les taxes requises pour les prestations fournies en
-application de la loi et de l’accord du 21 juin 1999 entre la Communauté européenne
-et ses Etats membres3, d’une part, et la Confédération suisse d’autre part, sur la libre
+La présente ordonnance fixe les taxes requises pour les prestations fournies en application de la loi et de l’accord du 21 juin 1999 entre la Communauté européenne et
+ses Etats membres3, d’une part, et la Confédération suisse d’autre part, sur la libre
 circulation des personnes, ainsi que de l’accord du 21 juin 2001 amendant la
 Convention instituant l’AELE4.
 Art. 2
@@ -168,9 +167,9 @@ Art. 9
 Recouvrement
 
 1 Les taxes et débours peuvent être perçus d’avance ou contre remboursement.
-2 A l’étranger, ces émoluments sont en règle générale payables dans la monnaie
+2 A l’étranger, ces émoluments sont en règle générale payables dans la monnaie locale. Le cours de change est fixé par les représentations diplomatiques et consulaires
+suisses selon les instructions du Département fédéral des affaires étrangères.
 
-locale. Le cours de change est fixé par les représentations diplomatiques et consulaires suisses selon les instructions du Département fédéral des affaires étrangères.
 Art. 10
 
 Réduction ou remise de taxes
@@ -203,7 +202,8 @@ d’une autorisation
 
 65
 
-pour l’autorisation de séjour de courte durée, de séjour ou pour frontalier, ou son renouvellement
+pour l’autorisation de séjour de courte durée, de séjour ou pour
+frontalier, ou son renouvellement
 
 65
 
@@ -296,17 +296,20 @@ n.9 pour les confirmations d’annonce des travailleurs détachés
 
 o.10
 
+25
+
 pour la confirmation de l’annonce d’un travailleur ou d’un indépendant
 
-2511
+11
 
 1bis Pour les enfants célibataires de moins de 18 ans, la taxe selon l’al. 1, let. i, j et k,
+
 s’élève à 12 fr. 50, pour les autres cas à 30 francs au plus.12
 2 Les cantons peuvent fixer eux-mêmes les taxes pour d’autres décisions de police
 
 des étrangers, pour des prestations de service de même que pour les décisions des
 offices cantonaux de l’emploi prises en application de l’ordonnance du 6 octobre
-198613 limitant le nombre des étrangers.
+1986 limitant le nombre des étrangers13.
 3 Des taxes peuvent être prélevées pour des décisions de refus. Leur montant est cal-
 
 culé en fonction du travail effectif fourni et ne peut, en règle générale, dépasser les
@@ -314,8 +317,7 @@ montants maximums prévus à l’al. 1.
 4 Pour la gestion d’un dépôt de garantie, les cantons peuvent percevoir, par année,
 
 une taxe s’élevant à un demi pour cent au plus du montant de la somme versée, mais
-au maximum 26 francs. Une taxe d’un montant n’excédant pas celui de la taxe
-annuelle de gestion peut être perçue pour le décompte final.
+au maximum 26 francs. Une taxe d’un montant n’excédant pas celui de la taxe annuelle de gestion peut être perçue pour le décompte final.
 5 Pour les prestations fournies à plus de douze personnes réunies, une taxe de groupe
 
 uniforme est perçue. Elle s’élève au plus au montant correspondant à douze taxes
@@ -361,20 +363,21 @@ Art. 1318
 
 Taxes fédérales
 
-1 Les taxes perçues par l’Office fédéral de l’immigration, de l’intégration et de
+1 Les taxes perçues par l’Office fédéral des migrations19 s’élèvent à:
 
-l’émigration19 s’élèvent à:
 a.
+
+b.21
+
+Fr.
 
 pour l’approbation d’une autorisation à l’année ou d’une autorisation
 de séjour de courte durée selon l’art. 42, al. 5, de l’ordonnance du
 6 octobre 1986 limitant le nombre des étrangers20
 
-Fr.
-
 80
 
-b.21 pour la suspension provisoire d’une interdiction d’entrée
+pour la suspension provisoire d’une interdiction d’entrée
 
 100
 
@@ -382,11 +385,12 @@ c.22 pour la levée anticipée d’une interdiction d’entrée
 
 100
 
-2 Pour le traitement des données dans le Registre central des étrangers, la taxe est
+2 Pour le traitement des données dans le système d’information central sur la migra-
 
-comprise dans les tarifs selon l’art. 12; l’Office fédéral de l’immigration, de l’intégration et de l’émigration la prélève directement auprès des cantons. Elle s’élève à
-10 francs au plus par étranger. L’Office fédéral de l’immigration, de l’intégration et
-de l’émigration calcule la taxe sur les bases suivantes:
+tion (SYMIC), la taxe est comprise dans les tarifs selon l’art. 12; l’Office fédéral des
+migrations la prélève directement auprès des cantons.23 Elle s’élève à 10 francs au
+plus par étranger. L’Office fédéral des migrations calcule la taxe sur les bases suivantes:
+a.
 
 15
 16
@@ -397,18 +401,9 @@ de l’émigration calcule la taxe sur les bases suivantes:
 20
 21
 22
-
-a.
+23
 
 les effectifs de la population résidante de nationalité étrangère au 31 décembre de l’année précédente et au 31 août de l’année courante, et
-
-b.
-
-les frais annuels de l’Office fédéral de l’immigration, de l’intégration et de
-l’émigration pour la constitution, l’exploitation et l’amortissement du
-Registre central des étrangers et pour l’exécution des dispositions de la
-LSEE, pour autant qu’aucune taxe spéciale ne soit prévue à cet effet dans la
-présente ordonnance.
 
 RS 0.142.112.681
 RS 0.632.31
@@ -416,38 +411,44 @@ Introduit par le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 
 (RO 2002 3985).
 Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3985).
-La désignation de l’unité administrative a été adaptée selon l’art. 4a de l’O du
-15 juin 1998 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
-modification dans tout le présent texte.
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
 RS 823.21
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4331).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4331).
+Nouvelle teneur selon le ch. 3 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 
 5
 
 142.241
-Art. 14
 
 Droit de cité. Etablissement. Séjour
 
+b.24 les frais annuels de l’Office fédéral des migrations pour la constitution,
+l’exploitation et l’amortissement du SYMIC et pour l’exécution des dispositions de la loi, pour autant qu’aucune taxe spéciale ne soit prévue à cet effet
+dans la présente ordonnance.
+Art. 14
+
 Taxes dues par l’employeur
 
-1 Les
+1 Les taxes perçues pour les décisions de l’Office fédéral des migrations en matière
 
-taxes perçues pour les décisions de l’Office fédéral de l’immigration, de
-l’intégration et de l’émigration en matière de marché du travail sont fixées conformément à l’art. 13 de l’ordonnance du 10 septembre 196923 sur les frais et indemnités en procédure administrative.24
+de marché du travail sont fixées conformément à l’art. 13 de l’ordonnance du
+10 septembre 1969 sur les frais et indemnités en procédure administrative25.26
 2 Les taxes, prélevées pour les décisions prises en application de l’ordonnance du
 
-6 octobre 198625 sur la limitation du nombre des étrangers et qui s’adressent à
-l’employeur, sont à la charge de ce dernier.26
+6 octobre 1986 sur la limitation du nombre des étrangers27 et qui s’adressent à
+l’employeur, sont à la charge de ce dernier.28
 
 Section 4
 
 Taxes pour la délivrance des visas
 
-Art. 1527
+Art. 1529
 
 Taxes
 
@@ -455,61 +456,49 @@ Taxes
 
 a.
 
-Francs
+Fr.
 
 pour une demande de visa traitée par une représentation diplomatique ou consulaire suisse
 
-55.–
+55
 
 lorsque le visa est délivré pour une durée de validité supérieure à
 six mois
 
-165.–
+165
 au plus
 
 b.
 
 pour un visa délivré par un poste frontière suisse
 
-90.–
-
 c.
 
-pour un visa délivré par l’Office fédéral de l’immigration, de
-l’intégration et de l’émigration ou par la police cantonale des
-étrangers
+pour un visa délivré par l’Office fédéral des migrations ou par la
+police cantonale des étrangers
 
-45.–
+90
 
+45
 d.
 
-pour la modification d’un visa valable
-
-45.–
-au plus28
-
-2 La taxe perçue pour un visa collectif est réduite:
-
-a.29 de la moitié, lorsque les bénéficiaires voyagent ensemble avec un passeport
-collectif ou un passeport de famille. La taxe s’élève à 350 francs au plus;
-b.
-
-du quart, lorsque les bénéficiaires voyagent avec un document de voyage
-individuel ou que le visa est établi sur une feuille séparée.
-
-3 Lorsque la délivrance d’un visa entraîne un surcroît de travail important, la taxe
-
-selon l’al. 1, let. b, peut être majorée de cinquante pour cent au plus.
-23
 24
 25
 26
 27
 28
 29
+30
 
 6
 
+pour la modification d’un visa valable
+
+45
+au plus.30
+
+Nouvelle teneur selon le ch. 3 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 RS 172.041.0
 Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 847).
 RS 823.21
@@ -519,30 +508,43 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1e
 (RO 1995 5266).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4331).
-Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4331).
 
 Séjour et établissement des étrangers. Taxes
 
 142.241
 
+2 La taxe perçue pour un visa collectif est réduite:
+
+a.31 de la moitié, lorsque les bénéficiaires voyagent ensemble avec un passeport
+collectif ou un passeport de famille. La taxe s’élève à 350 francs au plus;
+b.
+
+du quart, lorsque les bénéficiaires voyagent avec un document de voyage
+individuel ou que le visa est établi sur une feuille séparée.
+
+3 Lorsque la délivrance d’un visa entraîne un surcroît de travail important, la taxe
+
+selon l’al. 1, let. b, peut être majorée de cinquante pour cent au plus.
 4 Lorsqu’un visa est délivré par une autorité cantonale, la moitié de la taxe est versée
 
-à l’Office fédéral de l’immigration, de l’intégration et de l’émigration.30
-5 L’office fédéral de l’immigration, de l’intégration et de l’émigration peut prélever
+à l’Office fédéral des migrations.32
+5 L’office fédéral des migrations peut prélever une taxe lorsqu’il refuse un visa en
 
-une taxe lorsqu’il refuse un visa en rendant une décision formelle. La taxe est calculée en fonction du travail effectué. Les montants maximums prévus aux al. 1 et 2
-ne seront, en général, pas dépassés.31
+rendant une décision formelle. La taxe est calculée en fonction du travail effectué.
+Les montants maximums prévus aux al. 1 et 2 ne seront, en général, pas dépassés.33
 Art. 16
 
 Visas délivrés gratuitement
 
 1 Les visas sont délivrés gratuitement aux étrangers suivants:
 
+31
+32
+33
+
 a.
 
-enfants de moins de 16 ans qui sont inscrits dans le passeport de leurs
-parents et voyagent avec eux;
+enfants de moins de 16 ans qui sont inscrits dans le passeport de leurs parents et voyagent avec eux;
 
 b.
 
@@ -576,26 +578,12 @@ h.
 
 visiteurs de la Foire suisse d’échantillons, du Salon international de l’automobile, du Comptoir suisse et de la Foire suisse de l’agriculture et de l’industrie laitière (OLMA);
 
-i.32 membres du Comité olympique;
-k.33 conjoint étranger d’un ressortissant suisse.
-2 L’Office fédéral de l’immigration, de l’intégration et de l’émigration peut, cas par
-
-cas, réduire ou supprimer les taxes lorsque des intérêts nationaux ou la réciprocité le
-justifient.
-
-30
-31
-32
-33
-
+Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4331).
 Nouvelle teneur selon le ch. I de l’O du 19 nov. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4331).
 Introduit par l’art. 30 de l’O du 14 janv. 1998 concernant l’entrée et la déclaration
 d’arrivée des étrangers (RS 142.211).
-Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5266).
-Introduite par le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
-(RO 1995 5266).
 
 7
 
@@ -603,6 +591,11 @@ Introduite par le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv.
 
 Droit de cité. Etablissement. Séjour
 
+i.34 membres du Comité olympique;
+k.35 conjoint étranger d’un ressortissant suisse.
+2 L’Office fédéral des migrations peut, cas par cas, réduire ou supprimer les taxes
+
+lorsque des intérêts nationaux ou la réciprocité le justifient.
 3 Après entente avec le Département fédéral des affaires étrangères, il est possible
 d’assujettir à la taxe à la taxe les titulaires de passeports officiels lorsque ces derniers
 ont été
@@ -624,7 +617,8 @@ Art. 17
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 avril 198334 sur les taxes perçues en application de la loi fédérale sur le séjour et l’établissement des étrangers est abrogée.
+L’ordonnance du 20 avril 1983 sur les taxes perçues en application de la loi fédérale
+sur le séjour et l’établissement des étrangers36 est abrogée.
 Art. 18
 
 Entrée en vigueur
@@ -632,7 +626,13 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juillet 1987.
 
 34
+35
+36
 
 8
 
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5266).
+Introduite par le ch. I de l’O du 22 nov. 1995, en vigueur depuis le 1er janv. 1996
+(RO 1995 5266).
 [RO 1983 537, 1986 1791 art. 57 al. 3]
