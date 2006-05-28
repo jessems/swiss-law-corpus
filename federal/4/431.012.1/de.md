@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Verordnung vom 30. Juni 1993 über die Durchführung von statistischen Erhebungen des Bundes (Statistikerhebungsverordnung)"
 lang: "de"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20050801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20050801-de-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20060529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die Durchführung von statistischen Erhebungen
 des Bundes
-vom 30. Juni 1993 (Stand am 26. Juli 2005)
+vom 30. Juni 1993 (Stand am 23. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5 Absatz 1 und 6 Absatz 1 des Bundesstatistikgesetzes
@@ -348,7 +348,7 @@ Hochschul- und Forschungsbereich;
 [AS 1992 1849]
 [AS 1988 1108]
 [AS 1990 1663]
-In der AS nicht veröffentlicht
+In der AS nicht veröffentlicht.
 [AS 1991 1472]
 
 5
@@ -428,15 +428,17 @@ Keine
 29
 
 Bereinigt gemäss Ziff. I der V vom 29. Juni 1994 (AS 1994 1580), vom 27. Juni 1995
-(AS 1995 3490), vom 26. Juni 1996 (AS 1996 2258), Anhang Ziff. 2 der Mineralölsteuerverordnung vom 20. Nov. 1996 (SR 641.611), Ziff. I der V vom 16. Juni 1997
-(AS 1997 1529), Ziff. II 23 der V vom 1. Dez. 1997 (AS 1997 2779), Ziff. I der V vom
-8. Juni 1998 (AS 1998 1750), Ziff. II 12 der V vom 25. Nov. 1998 (AS 1999 704),
-Ziff. I der V vom 7. Juni 1999 (AS 1999 2117), Anhang Ziff. II 9 der Bundesinformatikverordnung vom 23. Febr. 2000 [AS 2000 1227], Ziff. I der V vom 13. Juni 2000
-(AS 2000 1723), vom 18. Okt. 2000 (AS 2000 2619), vom 15. Juni 2001 (AS 2001 1695),
-Ziff. II der V vom 14. Juni 2002 (AS 2002 2067), Ziff. I der V vom 25. Juni 2003
-(AS 2003 1955), vom 24. März 2004 (AS 2004 2015), vom 23. Juni 2004 (AS 2004 3319)
-und vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3355).
-Die Bezeichnung der Verwaltungseinheiten wurde gemäss Art. 16 Abs. 3 der
+(AS 1995 3490), vom 26. Juni 1996 (AS 1996 2258), Anhang Ziff. 2 der Mineralölsteuerverordnung vom 20. Nov. 1996 (SR 641.611), Ziff. I der V vom 16. Juni 1997 (AS 1997
+1529), Ziff. II 23 der V vom 1. Dez. 1997 (AS 1997 2779), Ziff. I der V vom 8. Juni 1998
+(AS 1998 1750), Ziff. II 12 der V vom 25. Nov. 1998 (AS 1999 704), Ziff. I der V vom
+7. Juni 1999 (AS 1999 2117), Anhang Ziff. II 9 der Bundesinformatikverordnung vom
+23. Febr. 2000 [AS 2000 1227], Ziff. I der V vom 13. Juni 2000 (AS 2000 1723), vom
+18. Okt. 2000 (AS 2000 2619), vom 15. Juni 2001 (AS 2001 1695), Ziff. II der V vom
+14. Juni 2002 (AS 2002 2067), Ziff. I der V vom 25. Juni 2003 (AS 2003 1955), vom
+24. März 2004 (AS 2004 2015), vom 23. Juni 2004 (AS 2004 3319), vom 22. Juni 2005
+(AS 2005 3355) sowie Anhang 3 Ziff. 8 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
+Die Bezeichnung der Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Erlass vorgenommen.
 
@@ -1138,8 +1140,8 @@ Haushaltsmitglieder
 Art der Erhebung und Erhebungsmethode:
 
 Stichprobe von Personen aus dem
-zentralen Ausländerregister (ZAR),
-telefonische Befragung
+Zentralen Migrationsinformationssystem (ZEMIS), telefonische
+Befragung
 
 Befragte:
 
@@ -3457,8 +3459,9 @@ vom 3. Juli 2002 über die Kostenermittlung und die Leistungserfassung in der Kr
 
 66
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Text vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 Durchführung von statistischen Erhebungen des Bundes
 
@@ -3997,7 +4000,8 @@ Keine
 
 76
 
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 
 Durchführung von statistischen Erhebungen des Bundes
 

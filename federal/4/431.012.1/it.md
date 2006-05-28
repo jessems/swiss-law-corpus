@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20050801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20050801-it-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20060529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’esecuzione di rilevazioni statistiche federali
 
 431.012.1
 
-del 30 giugno 1993 (Stato 26 luglio 2005)
+del 30 giugno 1993 (Stato 23 maggio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1 e 6 capoverso 1 della legge del 9 ottobre 19921
@@ -438,12 +438,13 @@ dell’O dell’8 giu. 1998 (RU 1998 1750), il n. II 12 dell’O del 25 nov. 199
 (RU 1999 704), il n. I dell’O del 7 giu. 1999 (RU 1999 2117), il n. II 9 dell’all. dell’O del
 23 feb. 2000 sull’informatica nell’Amministrazione federale [RU 2000 1227], il n. I delle
 O del 13 giu. 2000 (RU 2000 1723), del 18 ott. 2000 (RU 2000 2619), del 15 giu. 2001
-(RU 2001 1695), il n. II dell’O del 14 giu. 2002 (RU 2002 2067), il n. I delleO del
+(RU 2001 1695), il n. II dell’O del 14 giu. 2002 (RU 2002 2067), il n. I delle O del
 25 giu. 2003 (RU 2003 1955), del 24 mar. 2004 (RU 2004 2015), del 23 giu. 2004 (RU
-2004 3319) e del 22 giu. 2005, in vigore dal 1° ago. 2005 (RU 2005 3355).
-La designazione delle unità amministrative è stata adattata giusta l’art. 16 cpv. 3 dell’O
-del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è
-stato tenuto conto in tutto il presente testo.
+2004 3319), del 22 giu. 2005 2005 (RU 2005 3355), il n. 8 dell'all. 3 all'O del 12 apr.
+2006 concernente il sistema d’informazione centrale sulla migrazione, in vigore dal 29
+mag. 2006 (RS 142.513).
+La designazione delle unità amministrative è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 7
 
@@ -1137,9 +1138,9 @@ economia domestica
 
 Tipo e metodo di rilevazione:
 
-Campione di persone estratto dal Registro
-centrale degli stranieri (RCS), sondaggio
-telefonico
+Campione di persone estratto dal Sistema
+d’informazione centrale sulla migrazione
+(SIMIC), sondaggio telefonico
 
 Fonte dei dati:
 
@@ -3984,8 +3985,8 @@ Nessuna
 
 76
 
-La designazione dell’unità amministrativa è stata adattata giusta l’art. 16 cpv. 3 dell’O del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 431.012.1
 

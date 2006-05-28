@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques)"
 lang: "fr"
-version: "2005-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20050801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20050801-fr-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20060529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des relevés statistiques fédéraux
 
 431.012.1
 
-du 30 juin 1993 (Etat le 26 juillet 2005)
+du 30 juin 1993 (Etat le 23 mai 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 5, al. 1, et 6, al. 1, de la loi fédérale du 9 octobre 1992
@@ -448,11 +448,12 @@ l’O du 23 fév. 2000 sur l’informatique dans l’administration fédérale [
 le ch. I des O du 13 juin 2000 (RO 2000 1723), du 18 oct. 2000 (RO 2000 2619),
 du 15 juin 2001 (RO 2001 1695), le ch. II de l’O du 14 juin 2002 (RO 2002 2067),
 le ch. I des O du 25 juin 2003 (RO 2003 1955), du 24 mars 2004 (RO 2004 2015),
-du 23 juin 2004 (RO 2004 3319) et du 22 juin 2005, en vigueur depuis le 1er août 2005
-(RO 2005 3355).
-La désignation des unités administratives a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette
-modification dans tout le présent texte.
+du 23 juin 2004 (RO 2004 3319), du 22 juin 2005 (RO 2005 3355) et le ch. 8 de l'annexe
+3 à l’O du 12 avril 2006 sur le système d’information central sur la migration, en vigueur
+depuis le 29 mai 2006 (RS 142.513).
+La désignation des unités administratives a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
 
 7
 
@@ -1132,24 +1133,23 @@ Organe responsable de l’enquête:
 Définition de l’enquête:
 
 Office fédéral de la statistique
-Enquête suisse sur la population
+Enquête suisse auprès de la population
 active – sondage auprès des étrangers
 
 Objet de l’enquête:
 
-statut sur le marché du travail, indicateurs
-de la population active, recherche d’emploi,
+Statut sur le marché du travail, indicateurs de
+la population active, recherche d’emploi,
 formation continue, travail non rémunéré,
 migrations, autres caractéristiques sociodémographiques et économiques permettant
-de définir les conditions de vie d’une
-personne donnée et des membres de son
-ménage
+de définir les conditions de vie d’une personne donnée et des membres de son ménage
 
 Type et méthode d’enquête:
 
-sondage effectué par téléphone auprès des
-personnes inscrites dans le Registre central
-des étrangers (RCE)
+Sondage effectué par téléphone auprès des
+personnes inscrites dans le système
+d’information central sur la migration
+(SYMIC))
 
 Milieux interrogés:
 
@@ -3986,8 +3986,8 @@ aucune
 
 76
 
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles (RS 170.512.1).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 431.012.1
 
