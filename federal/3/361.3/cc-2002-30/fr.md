@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/30"
 title: "Ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20060401-fr-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/30/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-30-20060529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur le traitement des données signalétiques
 
 361.3
 
-du 21 novembre 2001 (Etat le 28 mars 2006)
+du 21 novembre 2001 (Etat le 23 mai 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 351septies, al. 3, du code pénal1,
@@ -146,7 +146,7 @@ g.
 
 les services d’identification compétents des autorités de police cantonales.
 
-Nouvelle teneur selon le ch. I de l'O du 10 mars 2006 (RO 2006 957).
+Nouvelle teneur selon le ch. I de l’O du 10 mars 2006 (RO 2006 957).
 Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4813).
 Abrogée par le ch. 11 de l’annexe à l’O du 3 nov. 2004, avec effet au 1er janv. 2005
@@ -287,12 +287,7 @@ Sécurité des données
 La sécurité des données est régie par l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données9 et par les recommandations de
 l’Unité de stratégie informatique de la Confédération.
 
-Section 3
-Traitement des données dans d’autres systèmes d’information
-Art. 12
-1 Le numéro de contrôle du processus, ainsi que les données personnelles correspon-
-
-dantes ou les informations sur le lieux de délits, sont traités dans le système informa7
+7
 8
 
 9
@@ -309,13 +304,17 @@ Traitement des données signalétiques
 
 361.3
 
-tisé de gestion et d’indexation de dossiers et de personnes (IPAS) de l’office, dans le
-système d’enregistrement automatisé des personnes (AUPER) ou dans le Registre
-central des étrangers (RCE) de l’ODM.10
+Section 3
+Traitement des données dans d’autres systèmes d’information
+Art. 1210
+1 Le numéro de contrôle du processus, ainsi que les données personnelles correspon-
+
+dantes ou les informations sur le lieux de délits, sont traités dans le système informatisé de gestion et d’indexation de dossiers et de personnes (IPAS) de l’office ou dans
+le système d’information central sur la migration (SYMIC) de l’ODM.
 2 Le service chargé de la gestion d’AFIS relie le numéro de contrôle du processus
 
-aux autres données personnelles ou relatives à une trace contenues dans IPAS,
-AUPER ou RCE.
+aux autres données personnelles ou relatives à une trace contenues dans IPAS ou
+SYMIC.
 
 Section 4
 
@@ -328,11 +327,10 @@ Communication des données
 1 Lors de la communication du résultat de la comparaison au sens de l’art. 3, let. e,
 
 l’office fournit les données suivantes:
+a.
 
 10
 11
-
-a.
 
 issues de IPAS:
 1. noms,
@@ -352,18 +350,9 @@ issues de IPAS:
 15. mesures,
 16.11 comparaisons d’empreintes, de traces ou de profils d’ADN avec identification positive déjà effectuées («hits»).
 
-b.
-
-issues de AUPER:
-1. numéro personnel,
-2. noms,
-3. prénoms,
-4. date de naissance,
-5. sexe,
-
-Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4813).
-Introduit par le ch. I de l'O du 10 mars 2006 (RO 2006 957).
+Nouvelle teneur selon le ch. 7 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+Introduit par le ch. I de l’O du 10 mars 2006 (RO 2006 957).
 
 5
 
@@ -371,26 +360,21 @@ Introduit par le ch. I de l'O du 10 mars 2006 (RO 2006 957).
 
 Coordination et prestation de service de la police
 
-6.
-7.
-8.
-9.
-c.
-
-nationalité,
-nom d’emprunt,
-numéro de contrôle du processus,
-canton auquel le requérant a été attribué.
-
-issues du RCE:
+b.12 issues du SYMIC:
 1. numéro personnel,
 2. noms,
 3. prénoms,
 4. date de naissance,
 5. sexe,
 6. nationalité,
-7. numéro de contrôle du processus,
-8. autorité, lieu et date du relevé des empreintes digitales.
+7. nom d’emprunt,
+8. numéro de contrôle du processus,
+9. canton auquel le requérant a été attribué (domaine de l’asile)
+10. autorité, lieu et date du relevé des empreintes digitales (domaine des
+étrangers).
+c.
+
+...13
 
 2 Lorsque des empreintes digitales relevées par des services de police étrangers con-
 
@@ -421,14 +405,29 @@ b.
 
 après le décès de la personne concernée;
 
-c.12 au plus tard après 30 ans; si un profil d’ADN a été prélevé sur la personne en
+c.14
+
+au plus tard après 30 ans; si un profil d’ADN a été prélevé sur la personne en
 même temps que les empreintes digitales et si le profil d’ADN est conservé
 plus de 30 ans, les empreintes et le profil d’ADN sont effacés simultanément.
+
 2 L’office efface des traces relevées sur les lieux de délits:
 
 12
+13
+14
 
 6
+
+Nouvelle teneur selon le ch. 7 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+Abrogée par le ch. 7 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+d’information central sur la migration, avec effet au 29 mai 2006 (RS 142.513).
+Nouvelle teneur selon le ch. I de l’O du 10 mars 2006 (RO 2006 957).
+
+Traitement des données signalétiques
+
+361.3
 
 a.
 
@@ -439,12 +438,6 @@ il s’est avéré qu’elle ne pouvait être l’auteur du délit;
 b.
 
 après 30 ans, excepté les traces de crimes imprescriptibles.
-
-Nouvelle teneur selon le ch. I de l'O du 10 mars 2006 (RO 2006 957).
-
-Traitement des données signalétiques
-
-361.3
 
 3 Les données sont effacées au plus tard après 50 ans.
 4 Lors de l’effacement des empreintes des dix doigts et des empreintes palmaires, les
@@ -498,10 +491,10 @@ Effacement des données dans le domaine de l’asile et des étrangers
 
 1 L’effacement de données de personnes du domaine de l’asile est régi par l’art. 99
 
-de la loi du 26 juin 1998 sur l’asile13.
+de la loi du 26 juin 1998 sur l’asile15.
 2 Les empreintes des deux doigts visées à l’art. 8, let. e, sont effacées après deux ans.
 
-13
+15
 
 RS 142.31
 
@@ -519,14 +512,14 @@ Art. 18
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 1er décembre 1986 concernant le Service d’identification14 est
+L’ordonnance du 1er décembre 1986 concernant le Service d’identification16 est
 abrogée.
 Art. 19
 
 Modification du droit en vigueur
 
 L’ordonnance du 14 janvier 1998 concernant l’entrée et la déclaration d’arrivée des
-étrangers15 est modifiée comme suit:
+étrangers17 est modifiée comme suit:
 Art. 9a
 ...
 Art. 20
@@ -535,8 +528,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-14
-15
+16
+17
 
 8
 
