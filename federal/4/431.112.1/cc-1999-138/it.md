@@ -4,17 +4,15 @@ sr: "431.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/138"
 title: "Ordinanza del 13 gennaio 1999 sul censimento federale della popolazione del 2000"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/138/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-138-20050101-it-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/138/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-138-20060529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+431.112.1
 Ordinanza
 sul censimento federale della popolazione del 2000
-
-431.112.1
-
-del 13 gennaio 1999 (Stato 7 dicembre 2004)
+del 13 gennaio 1999 (Stato 23 maggio 2006)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 26 giugno 19981 sul censimento federale
@@ -1061,10 +1059,11 @@ parte dell’Ufficio federale
 
 1 Per completare i moduli di rilevazione e i documenti ausiliari, l’Ufficio federale può
 
-riprendere dati contenuti nel proprio Registro delle imprese e degli stabilimenti (RIS),
-nel Registro centrale degli stranieri (RCS) e nel sistema automatizzato di registrazione
-delle persone (AUPER) dell’Ufficio federale della migrazione.7 Se i dati mancanti
-non possono essere completati in tal modo, ma sono indispensabili per
+riprendere dati contenuti nel proprio Registro delle imprese e degli stabilimenti (RIS)
+e nel Sistema d’informazione centrale sulla migrazione (SIMIC) dell’Ufficio federale
+della migrazione.7 Se i dati mancanti non possono essere completati in tal modo, ma
+sono indispensabili per un’elaborazione corretta, l’Ufficio federale chiede queste
+informazioni ai Comuni o alle persone tenute a informare.
 5
 6
 7
@@ -1072,8 +1071,8 @@ non possono essere completati in tal modo, ma sono indispensabili per
 RS 172.010.58
 Nuovo testo giusta il n. II 3 dell’all. all’O del 26 set. 2003 sull’informatica
 nell’amministrazione federale (RS 172.010.58).
-Nuovo testo giusta il n. 12 dell’all. all’O del 3 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 4813).
+Nuovo testo giusta il n. 9 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 
 13
 
@@ -1081,11 +1080,8 @@ Nuovo testo giusta il n. 12 dell’all. all’O del 3 nov. 2004, in vigore dal 1
 
 Statistica
 
-un’elaborazione corretta, l’Ufficio federale chiede queste informazioni ai Comuni o
-alle persone tenute a informare.
-2 L’Ufficio federale può utilizzare le seguenti caratteristiche contenute nel RCS e
+2 L’Ufficio federale può utilizzare le seguenti caratteristiche contenute nel SIMIC:8
 
-nell’AUPER:
 a.
 
 cognome e nome delle persone interrogate;
@@ -1094,10 +1090,7 @@ b.
 
 indirizzo;
 
-c.
-
-Comune di domicilio (disponibile sono nel RCS);
-
+c.9 Comune di domicilio (disponibile solo nel SIMIC);
 d.
 
 data di nascita;
@@ -1159,20 +1152,29 @@ domande del pubblico.
 
 Sezione 3: Garanzia della protezione dei dati
 Art. 28
-1 Le
 
 Segreto d’ufficio e obbligo di diligenza
 
+1 Le
+
 persone incaricate di compiti nell’ambito della rilevazione strutturale della
 Svizzera sottostanno al segreto d’ufficio e devono mantenere il segreto nei confronti
-di terzi su tutte le informazioni ottenute durante la rilevazione e sui dati, contenuti nei
+
+8
+9
 
 14
+
+Nuovo testo giusta il n. 9 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
+Nuovo testo giusta il n. 9 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 
 Censimento federale della popolazione del 2000 - O
 
 431.112.1
 
+di terzi su tutte le informazioni ottenute durante la rilevazione e sui dati, contenuti nei
 moduli di rilevazione e nei documenti ausiliari, concernenti singole persone fisiche o
 giuridiche.
 2 L’obbligo di mantenere il segreto vale anche nei confronti di altre autorità. È
@@ -1226,15 +1228,15 @@ numero UST del Comune;
 b.
 
 numero del circondario di censimento;
-
-c.
-
-numero dell’edificio;
 15
 
 431.112.1
 
 Statistica
+
+c.
+
+numero dell’edificio;
 
 d.
 
@@ -1318,7 +1320,6 @@ federale degli edifici e delle abitazioni
 
 rilevazione strutturale della Svizzera per l’allestimento di un registro federale degli
 edifici e delle abitazioni:
-
 16
 
 Censimento federale della popolazione del 2000 - O
@@ -1485,14 +1486,14 @@ controllo.
 4 A livello federale, questo controllo è esercitato dall’incaricato federale della prote-
 
 zione dei dati conformemente alla legge federale del 19 giugno 1992 sulla protezione
-dei dati8.
+dei dati10.
 Art. 36
 
 Compiti degli organi di controllo
 
 1 Gli organi di controllo svolgono i seguenti compiti di protezione dei dati:
 
-8
+10
 
 18
 
@@ -1539,13 +1540,14 @@ Ripartizione dei costi
 
 1 La Confederazione si assume i costi derivanti dalla campagna d’informazione da
 
-essa organizzata, dalla stampa dei documenti di rilevazione, dalla rilevazione di controllo, dalla registrazione e dallo spoglio dei moduli di rilevazione nonché dall’elaborazione e dalla pubblicazione dei risultati da parte dell’Ufficio federale.
+essa organizzata, dalla stampa dei documenti di rilevazione, dalla rilevazione di controllo, dalla registrazione e dallo spoglio dei moduli di rilevazione nonché
+dall’elaborazione e dalla pubblicazione dei risultati da parte dell’Ufficio federale.
 2 Contribuisce alle spese per la partecipazione ai corsi d’istruzione federali e cantonali.
 3 Si assume le spese per la rilevazione delle coordinate degli edifici.
-4 I Cantoni si assumono i costi derivanti dalla rilevazione sul proprio territorio e dal-
+4 I Cantoni si assumono i costi derivanti dalla rilevazione sul proprio territorio e
 
-l’indennizzo degli organi che vi partecipano. La partecipazione dei Comuni ai costi è
-retta dal diritto cantonale.
+dall’indennizzo degli organi che vi partecipano. La partecipazione dei Comuni ai costi
+è retta dal diritto cantonale.
 5 I costi delle rilevazioni supplementari sono a carico delle autorità che le ordinano.
 
 Art. 38
@@ -1613,7 +1615,7 @@ Art. 41
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 ottobre 19889 sul censimento federale della popolazione 1990 è
+L’ordinanza del 26 ottobre 198811 sul censimento federale della popolazione 1990 è
 abrogata.
 Art. 42
 
@@ -1621,7 +1623,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 1999.
 
-9
+11
 
 20
 

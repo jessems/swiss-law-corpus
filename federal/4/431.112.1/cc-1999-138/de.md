@@ -4,8 +4,8 @@ sr: "431.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/138"
 title: "Verordnung vom 13. Januar 1999 über die eidgenössische Volkszählung 2000"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/138/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-138-20050101-de-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/138/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-138-20060529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 431.112.1
 
-vom 13. Januar 1999 (Stand am 7. Dezember 2004)
+vom 13. Januar 1999 (Stand am 23. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 26. Juni 19981 über die eidgenössische
@@ -1075,15 +1075,12 @@ durch das Bundesamt
 1 Das
 
 Bundesamt kann zur Vervollständigung der Erhebungs- und Hilfspapiere
-Daten aus seinem Betriebs- und Unternehmensregister, aus dem Zentralen Ausländerregister (ZAR) und aus dem automatisierten Personenregistratursystem (AUPER)
-des Bundesamtes für Migration übernehmen.7 Können fehlende Angaben auf diesem
-Weg nicht ergänzt werden und ist Vollständigkeit für die korrekte Auswertung
-notwendig, so holt das Bundesamt diese Informationen bei der Gemeinde oder den
-Auskunftspflichtigen ein.
+Daten aus seinem Betriebs- und Unternehmensregister und aus dem Zentralen
+Migrationsinformationssystem (ZEMIS) des Bundesamtes für Migration übernehmen.7 Können fehlende Angaben auf diesem Weg nicht ergänzt werden und ist
+Vollständigkeit für die korrekte Auswertung notwendig, so holt das Bundesamt
+diese Informationen bei der Gemeinde oder den Auskunftspflichtigen ein.
+2 Das Bundesamt kann die folgenden Merkmale aus ZEMIS verwenden:8
 
-2 Das Bundesamt kann die folgenden Merkmale aus dem ZAR und dem AUPER
-
-verwenden:
 a.
 
 Name und Vorname der Befragten;
@@ -1092,10 +1089,7 @@ b.
 
 Adresse;
 
-c.
-
-Niederlassungsgemeinde (nur im ZAR vorhanden);
-
+c.9 Niederlassungsgemeinde (nur in ZEMIS vorhanden);
 d.
 
 Geburtsdatum;
@@ -1146,18 +1140,26 @@ Auswertung und Veröffentlichung der Ergebnisse
 
 1 Das Bundesamt wertet die Daten aus und veröffentlicht sie im Rahmen seines
 
-Auswertungs- und Publikationsprogramms. Die wichtigsten Ergebnisse werden laufend veröffentlicht. Alle Ergebnisse werden der Öffentlichkeit auf geeigneten Datenträgern zugänglich gemacht.
+Auswertungs- und Publikationsprogramms. Die wichtigsten Ergebnisse werden lau-
+
 7
+8
+9
 
 14
 
-Fassung gemäss Anhang Ziff. 12 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4813).
+Fassung gemäss Anhang 3 Ziff. 9 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
+Fassung gemäss Anhang 3 Ziff. 9 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
+Fassung gemäss Anhang 3 Ziff. 9 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
 
 Eidgenössische Volkszählung 2000 − V
 
 431.112.1
 
+fend veröffentlicht. Alle Ergebnisse werden der Öffentlichkeit auf geeigneten Datenträgern zugänglich gemacht.
 2 Das
 
 Bundesamt erstellt ein wissenschaftliches Analyseprogramm und arbeitet
@@ -1212,14 +1214,13 @@ Bundesamtes für Statistik verwendet werden.
 
 Personenbezeichnungen dienen der Vollständigkeitskontrolle der Erhebung
 sowie der Bestimmung von Erhebungsmerkmalen. Sie dürfen zu diesem Zwecke
-vorübergehend gespeichert und zwischen den an der Erhebung beteiligten Stellen
-
 15
 
 431.112.1
 
 Statistik
 
+vorübergehend gespeichert und zwischen den an der Erhebung beteiligten Stellen
 übermittelt, aber weder an Dritte weitergegeben noch sonstwie verwendet werden.
 Nach dem Abschluss der gemeindeweisen Aufarbeitung sind sie zu löschen.
 Art. 30
@@ -1305,15 +1306,16 @@ der Angehörigen dieses Personals.
 
 bung beendet sein. Allfällige für die Korrektur und Nachführung der Register erstellte Kopien von Erhebungspapieren, andere Unterlagen oder elektronische Dateien
 sind zu vernichten.
-5 Die ordnungsgemässe Vernichtung ist dem kantonalen Kontrollorgan schriftlich zu
 
-bestätigen.
 16
 
 Eidgenössische Volkszählung 2000 − V
 
 431.112.1
 
+5 Die ordnungsgemässe Vernichtung ist dem kantonalen Kontrollorgan schriftlich zu
+
+bestätigen.
 6 Die Verwendung der in die Einwohnerregister übernommenen Merkmale richtet
 
 sich nach den massgebenden Bestimmungen der Kantone und Gemeinden.
@@ -1410,7 +1412,6 @@ Vernichtung der Erhebungspapiere
 
 Das Bundesamt vernichtet die Erhebungspapiere, sobald Erfassung und Kontrolle
 der Daten abgeschlossen sind.
-
 17
 
 431.112.1
@@ -1496,7 +1497,7 @@ Eidgenössische Volkszählung 2000 − V
 
 4 Auf Bundesebene wird diese Kontrolle durch den eidgenössischen Datenschutz-
 
-beauftragten nach dem Bundesgesetz über den Datenschutz8 ausgeübt.
+beauftragten nach dem Bundesgesetz über den Datenschutz10 ausgeübt.
 Art. 36
 
 Aufgaben der Kontrollorgane
@@ -1555,7 +1556,7 @@ richtet sich nach dem kantonalen Recht.
 
 sen.
 
-8
+10
 
 SR 235.1
 
@@ -1633,7 +1634,7 @@ Art. 41
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Oktober 19889 über die Eidgenössische Volkszählung
+Die Verordnung vom 26. Oktober 198811 über die Eidgenössische Volkszählung
 1990 wird aufgehoben.
 Art. 42
 
@@ -1641,7 +1642,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 1999 in Kraft.
 
-9
+11
 
 [AS 1988 1915; SR 235.11 Art. 36 Ziff. 5]
 
