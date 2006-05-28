@@ -4,15 +4,15 @@ sr: "431.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/138"
 title: "Ordonnance du 13 janvier 1999 sur le recensement fédéral de la population de l'an 2000"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/138/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-138-20050101-fr-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/138/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-138-20060529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 431.112.1
 Ordonnance
 sur le recensement fédéral de la population de l’an 2000
-du 13 janvier 1999 (Etat le 7 décembre 2004)
+du 13 janvier 1999 (Etat le 23 mai 2006)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 26 juin 1998 sur le recensement fédéral de la population1;
@@ -1099,13 +1099,15 @@ Art. 26
 Complètement des documents d’enquête et des documents
 auxiliaires par l’office fédéral
 
-1 Pour compléter les documents d’enquête et les documents auxiliaires, l’office fédé-
+1 Pour
 
-ral est autorisé à reprendre des données de son REE, du Registre central des étrangers (RCE) et du système d’enregistrement automatisé des personnes (AUPER) de
-l’Office fédéral des migrations.7 Si les données manquantes ne peuvent pas être
+compléter les documents d’enquête et les documents auxiliaires, l’office
+fédéral est autorisé à reprendre des données de son REE et du système d’information
+central sur la migration (SYMIC).7 Si les données manquantes ne peuvent pas être
 obtenues de cette manière et si elles se révèlent indispensables à une exploitation
 correcte, l’office fédéral demande ces informations aux communes ou aux personnes tenues de renseigner.
-2 L’office fédéral peut utiliser les caractères suivants du RCE et de l’AUPER:
+
+2 L’office fédéral peut utiliser les caractères suivants du SYMIC:8
 
 a.
 
@@ -1115,10 +1117,7 @@ b.
 
 adresse;
 
-c.
-
-commune d’établissement (ne figure que dans le RCE);
-
+c.9 commune d’établissement (ne figure que dans le SYMIC);
 d.
 
 date de naissance;
@@ -1150,20 +1149,26 @@ nom et adresse de l’établissement ou de l’école, numéro REE.
 3 Pour compléter les documents d’enquête des membres du personnel d’organisa-
 
 tions internationales qui sont domiciliés en Suisse et des membres de leurs familles,
-l’office fédéral peut tirer du registre ORDIPRO du DFAE les caractères suivants, en
-plus de ceux mentionnés à l’art. 18, al. 5 et 6:
 
 7
+8
+9
 
 14
 
-Nouvelle teneur selon le ch. 12 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4813).
+Nouvelle teneur selon le ch. 9 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+Nouvelle teneur selon le ch. 9 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+Nouvelle teneur selon le ch. 9 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 
 Recensement fédéral de la population – O
 
 431.112.1
 
+l’office fédéral peut tirer du registre ORDIPRO du DFAE les caractères suivants, en
+plus de ceux mentionnés à l’art. 18, al. 5 et 6:
 a.
 
 profession;
@@ -1220,20 +1225,19 @@ matériel en lieu sûr.
 formés par écrit du fait que le présent article s’applique à toutes les personnes qui
 recueillent ou traitent des informations confidentielles en relation avec le relevé
 structurel. Les centres de services s’engagent à prendre les mesures organisationnelles qui s’imposent.
+
+15
+
+431.112.1
 Art. 29
+
+Statistique
 
 Utilisation des caractères, garantie de l’anonymat
 
 1 Les caractères principaux, les caractères auxiliaires et les désignations de person-
 
 nes peuvent être mémorisés et exploités à des fins ne se rapportant pas à des personnes. Les art. 30 et 31 demeurent réservés.
-
-15
-
-431.112.1
-
-Statistique
-
 2 Les caractères auxiliaires sont utilisés pour contrôler l’exhaustivité et la complé-
 
 tude du relevé et pour déterminer certains caractères principaux. A cette fin, ils peuvent être mémorisés temporairement et échangés entre les services participant au
@@ -1307,12 +1311,15 @@ l.
 date de naissance;
 
 m. sexe;
+n.
 
 16
 
-n.
-
 état civil et année de sa dernière modification;
+
+Recensement fédéral de la population – O
+
+431.112.1
 
 o.
 
@@ -1322,10 +1329,6 @@ suisse;
 p.
 
 pour les étrangers, le type d’autorisation.
-
-Recensement fédéral de la population – O
-
-431.112.1
 
 2 Les cantons ou les communes qui confient à des centres de services les contrôles
 
@@ -1401,7 +1404,12 @@ k.
 
 installation centrale de fourniture d’eau chaude (oui/non);
 
+17
+
+431.112.1
 l.
+
+Statistique
 
 agents énergétiques utilisés pour la production d’eau chaude;
 
@@ -1409,11 +1417,6 @@ m. numéro de logement;
 n.
 
 étage auquel se situe le logement;
-17
-
-431.112.1
-
-Statistique
 
 o.
 
@@ -1489,6 +1492,10 @@ davantage désagrégées, les données par commune et par unité infracommunale 
 
 18
 
+Recensement fédéral de la population – O
+
+431.112.1
+
 a.
 
 la population selon l’âge, le sexe, l’état civil, la nationalité et la langue;
@@ -1496,8 +1503,6 @@ la population selon l’âge, le sexe, l’état civil, la nationalité et la la
 b.
 
 le nombre d’actifs occupés par secteur;
-
-Recensement fédéral de la population – O
 
 c.
 
@@ -1508,8 +1513,6 @@ d.
 les navetteurs selon le moyen de transport et la destination.
 
 Art. 35
-
-431.112.1
 
 Organes de contrôle compétents
 
@@ -1525,7 +1528,7 @@ demande de l’office fédéral, c’est à l’organe cantonal de contrôle qu�
 3 Les organes de contrôle agissent de manière indépendante, sans instructions.
 4 Au niveau fédéral, ce contrôle est exercé par le Préposé fédéral à la protection des
 
-données conformément à la loi fédérale du 19 juin 1992 sur la protection des données8.
+données conformément à la loi fédérale du 19 juin 1992 sur la protection des données10.
 Art. 36
 
 Tâches des organes de contrôle
@@ -1561,8 +1564,7 @@ pénales peuvent être engagées.
 4 Toutes les personnes et tous les services chargés de l’exécution du relevé sont
 
 tenus de collaborer avec les organes de contrôle.
-
-8
+10
 
 RS 235.1
 
@@ -1667,14 +1669,14 @@ Art. 41
 Abrogation du droit en vigueur
 
 L’ordonnance du 26 octobre 1988 sur le recensement fédéral de la population de
-19909 est abrogée.
+199011 est abrogée.
 Art. 42
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 1999.
 
-9
+11
 
 [RO 1988 1915, 1993 1962 art. 36 ch. 5]
 
