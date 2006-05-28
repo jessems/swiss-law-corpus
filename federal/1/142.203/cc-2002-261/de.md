@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20060401-de-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20060529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft und deren Mitgliedstaaten sowie unter
 den Mitgliedstaaten der Europäischen Freihandelsassoziation
 (Verordnung über die Einführung des freien Personenverkehrs, VEP)
-vom 22. Mai 2002 (Stand am 28. März 2006)
+vom 22. Mai 2002 (Stand am 23. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 18 Absatz 4 und 25 Absatz 1 des Bundesgesetzes vom
@@ -109,7 +109,7 @@ Freizügigkeitsabkommens und des EFTA-Übereinkommens nicht.13
 
 2
 
-Alle 25 Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Prot. vom 26. Oktober 2004
+Alle 25 Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Prot. vom 26. Okt. 2004
 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten,
 sofern nicht anders bezeichnet.
 Im Verhältnis Schweiz-Liechtenstein gilt das Prot. vom 21. Juni 2001, welches integraler
@@ -179,9 +179,9 @@ Schweiz abgeschlossenen Niederlassungsvereinbarungen.
 17
 18
 
-Neue Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Prot. vom 26. Oktober 2004
-über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten
-ohne Malta und Zypern.
+Neue Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Prot. vom 26. Okt. 2004 über
+die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten ohne
+Malta und Zypern.
 Eingefügt durch Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006
 (AS 2006 923).
 Die Grenzzonen bestimmen sich nach den mit den Nachbarstaaten abgeschlossenen
@@ -260,9 +260,9 @@ Einführung des freien Personenverkehrs
 
 Arbeitnehmerinnen und Arbeiter (EntsG) sowie in Artikel 6 der Verordnung vom
 21. Mai 200324 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (EntsV) vorgesehen sind.25
-2 Für die Meldungen der Kantone und Gemeinden gilt Artikel 4 der ZAR-Verord-
+2 Für die Meldungen der Kantone und Gemeinden gilt Artikel 5 der ZEMIS-Ver-
 
-nung vom 23. November 199426.
+ordnung vom 12. April 200626.27
 3 Grenzgängerinnen
 
 und Grenzgänger haben einen Stellenwechsel bei der am
@@ -296,7 +296,7 @@ Art. 11
 
 Höchstzahlen
 
-1 Das Bundesamt für Migration (BFM)27 teilt die Höchstzahlen nach Artikel 10 des
+1 Das Bundesamt für Migration (BFM)28 teilt die Höchstzahlen nach Artikel 10 des
 
 Freizügigkeitsabkommens und nach Artikel 10 des Anhanges K des EFTAÜbereinkommens als unverbindliche Richtgrössen zwischen den Kantonen und dem
 Bund auf.
@@ -309,11 +309,14 @@ lichen Bedürfnissen während der ganzen Kontingentsperiode Rechnung getragen.
 25
 26
 27
+28
 
 SR 823.201
 Fassung gemäss Ziff. I der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004
 (AS 2004 1569).
-SR 142.215
+SR 142.513
+Fassung gemäss Anhang 3 Ziff. 2 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
 wurde im ganzen Erlass vorgenommen.
@@ -331,7 +334,7 @@ sowie Art. 13 Anhang K EFTA-Übereinkommen)
 
 1 Ausnahmen von den Höchstzahlen richten sich nach den Artikeln 12 Absatz 2 und
 
-13 BVO28.
+13 BVO29.
 2 Aufenthaltsbewilligungen EG/EFTA, die gestützt auf Artikel 27 Absatz 3 Buch-
 
 stabe a Anhang I des Freizügigkeitsabkommens oder Artikel 26 Absatz 3 Buchstabe
@@ -339,36 +342,36 @@ a Anhang K – Anlage 1 des EFTA-Übereinkommens erteilt werden, sind von den
 Höchstzahlen ausgenommen.
 3 EG- und EFTA-Angehörige, die als Doktorandinnen und Doktoranden oder Post-
 
-doktorandinnen und Postdoktoranden an einer schweizerischen Universität, Hochoder Fachhochschule erwerbstätig sind, bleiben auch beim Stellen- oder Berufswechsel von den Höchstzahlen ausgenommen.29
+doktorandinnen und Postdoktoranden an einer schweizerischen Universität, Hochoder Fachhochschule erwerbstätig sind, bleiben auch beim Stellen- oder Berufswechsel von den Höchstzahlen ausgenommen.30
 4 Liechtensteinische Landesbürger sind von den Höchstzahlen gemäss Artikel 10 des
 
-Anhangs K des EFTA-Übereinkommens ausgenommen.30
+Anhangs K des EFTA-Übereinkommens ausgenommen.31
 5 Angehörige
 
 der neuen EG-Mitgliedstaaten können ohne Anrechnung an die
 Höchstzahlen für Kurzaufenthalter bis zu vier Monaten zugelassen werden, wenn sie
 die Qualifikationsvoraussetzungen von Artikel 8 Absätze 2 und 3 BVO erfüllen.
 Wenn sie diese Qualifikationsvoraussetzungen nicht erfüllen, können sie unter
-Anrechnung an die Höchstzahlen31 für Kurzaufenthalter zugelassen werden.32
+Anrechnung an die Höchstzahlen32 für Kurzaufenthalter zugelassen werden.33
 
 5. Abschnitt: Erbringung von grenzüberschreitenden Dienstleistungen
-Art. 1333
+Art. 1334
 
 Dienstleistungen im Rahmen eines Dienstleistungsabkommens
 (Art. 5 Freizügigkeitsabkommen und Art. 5 Anhang K EFTA-Übereinkommen)
 
-Personen, die grenzüberschreitende Dienstleistungen im Rahmen eines Dienstleistungsabkommens zwischen der Schweiz und der EG34 oder der EFTA erbringen,
+Personen, die grenzüberschreitende Dienstleistungen im Rahmen eines Dienstleistungsabkommens zwischen der Schweiz und der EG35 oder der EFTA erbringen,
 benötigen bis zu einem Aufenthalt von 90 Arbeitstagen im Kalenderjahr keine
 Kurzaufenthaltsbewilligung EG/EFTA. Übersteigt die Dauer der Dienstleistung
 90 Arbeitstage, erhalten sie für die Dauer der Dienstleistung eine Kurzaufenthaltsoder Aufenthaltsbewilligung EG/EFTA.
 
-28
 29
 30
 31
 32
 33
 34
+35
 
 6
 
@@ -387,7 +390,7 @@ Mitgliedstaaten im Zeitpunkt der Unterzeichnung des Freizügigkeitsabkommens vom
 
 Einführung des freien Personenverkehrs
 
-Art. 1435
+Art. 1436
 
 142.203
 
@@ -405,7 +408,7 @@ Hauptniederlassung im Gebiet der neuen EG-Mitgliedstaaten hat, in die Schweiz
 entsandt werden, benötigen eine Kurzaufenthaltsbewilligung EG/EFTA, wenn sie
 Dienstleistungen im Gartenbau, Bauwesen und zugehörigen Branchen, Sicherheitsgewerbe oder in der betrieblichen und industriellen Reinigung erbringen. Die Bewilligung wird erteilt, wenn der Vorrang der inländischen Arbeitskräfte, die Kontrolle
 der Lohn- und Arbeitsbedingungen sowie die Qualifikationsvoraussetzungen nach
-Artikel 8 Absatz 3 BVO36 eingehalten werden.
+Artikel 8 Absatz 3 BVO37 eingehalten werden.
 Art. 15
 
 Dienstleistungen über 90 Arbeitstagen
@@ -416,8 +419,8 @@ EFTA-Übereinkommen)
 
 tung 90 Arbeitstage, kann EG- und EFTA-Angehörigen eine Kurzaufenthalts- oder
 eine Aufenthaltsbewilligung EG/EFTA nach Artikel 4 für die Dauer der Dienstleistung erteilt werden.
-2 Für die Zulassung kommen die Bestimmungen des ANAG, der ANAV37 sowie der
-BVO38 zur Anwendung.39
+2 Für die Zulassung kommen die Bestimmungen des ANAG, der ANAV38 sowie der
+BVO39 zur Anwendung.40
 
 6. Abschnitt: Aufenthalt ohne Erwerbstätigkeit
 Art. 16
@@ -427,13 +430,13 @@ Finanzielle Mittel
 
 1 Die finanziellen Mittel von EG- und EFTA-Angehörigen sowie ihren Familienangehörigen sind ausreichend, wenn sie die Fürsorgeleistungen übersteigen, die
 einem schweizerischen Antragsteller oder einer schweizerischen Antragstellerin und
-allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situation nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien)40 gewährt werden.
-35
+allenfalls seinen oder ihren Familienangehörigen aufgrund der persönlichen Situation nach Massgabe der Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien)41 gewährt werden.
 36
 37
 38
 39
 40
+41
 
 Fassung gemäss Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006
 (AS 2006 923).
@@ -456,7 +459,7 @@ Bürgerrecht. Niederlassung. Aufenthalt
 finanziellen Mittel sind für rentenberechtigte EG- und EFTA-Angehörige
 sowie ihre Familienangehörigen ausreichend, wenn sie den Betrag übersteigen, der
 einen schweizerischen Antragsteller oder eine schweizerische Antragstellerin und
-allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistungen nach dem Bundesgesetz vom 19. März 196541 über Ergänzungsleistungen zur
+allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistungen nach dem Bundesgesetz vom 19. März 196542 über Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung berechtigt.
 Art. 17
 
@@ -503,7 +506,7 @@ Bewilligungserteilung aus wichtigen Gründen
 Sind die Voraussetzungen für eine Zulassung zu einem Aufenthalt ohne Erwerbstätigkeit nach dem Freizügigkeitsabkommen oder dem EFTA-Übereinkommen nicht
 erfüllt, so können Aufenthaltsbewilligungen EG/EFTA erteilt werden, wenn wichtige Gründe es gebieten.
 
-41
+42
 
 8
 
@@ -513,7 +516,7 @@ Einführung des freien Personenverkehrs
 
 142.203
 
-7. Abschnitt:42
+7. Abschnitt:43
 Aufnahme einer Erwerbstätigkeit durch Familienangehörige
 Art. 21
 1 Für Familienangehörige von Angehörigen der neuen EG-Mitgliedstaaten gelten bei
@@ -560,7 +563,7 @@ Die von den zuständigen Behörden des Bundes oder der Kantone jeweils verfügte
 Entfernungs- oder Fernhaltemassnahmen nach den Artikeln 9–13 ANAG gelten für
 das ganze Gebiet der Schweiz.
 
-42
+43
 
 Aufgehoben durch Ziff. I der V vom 18. Febr. 2004 (AS 2004 1569). Fassung gemäss
 Ziff. I der V vom 2. Nov. 2005, in Kraft seit 1. April 2006 (AS 2006 923).
@@ -586,7 +589,7 @@ Zuständigkeit
 
 Bewilligungen nach dieser Verordnung werden von den zuständigen kantonalen
 Behörden erteilt.
-Art. 2743
+Art. 2744
 
 Vorentscheid zu Bewilligungen
 
@@ -599,7 +602,7 @@ Art. 28
 Kontrolle der Bewilligungen
 
 Die Kontrolle der Bewilligungen von EG- und EFTA-Angehörigen durch das BFM
-richtet sich nach den Artikeln 18 ANAG und 47 BVO44.
+richtet sich nach den Artikeln 18 ANAG und 47 BVO45.
 Art. 29
 
 Zuständigkeit des BFM
@@ -618,11 +621,11 @@ c.
 
 die Kontrolle der Bewilligungen nach Artikel 28.
 
-Art. 3045
+Art. 3046
 
-43
 44
 45
+46
 
 10
 
@@ -639,13 +642,13 @@ Einführung des freien Personenverkehrs
 Art. 31
 1 Das Verfahren der Bundesbehörden richtet sich nach dem Verwaltungsverfah-
 
-rensgesetz vom 20. Dezember 196846 und dem Bundesrechtspflegegesetz vom
-16. Dezember 194347.
+rensgesetz vom 20. Dezember 196847 und dem Bundesrechtspflegegesetz vom
+16. Dezember 194348.
 2 Das Verfahren der kantonalen Behörden richtet sich nach kantonalem Recht.
 
 12. Abschnitt: Administrative Sanktionen
 Art. 32
-Die administrativen Sanktionen richten sich nach Artikel 55 BVO48.
+Die administrativen Sanktionen richten sich nach Artikel 55 BVO49.
 
 13. Abschnitt: Vollzug
 Art. 33
@@ -653,16 +656,16 @@ Das BFM beaufsichtigt den Vollzug dieser Verordnung.
 
 14. Abschnitt: Aufhebung bisherigen Rechts
 Art. 34
-Die Verordnung vom 23. Mai 200149 über die Einführung des freien Personenverkehrs wird aufgehoben.
+Die Verordnung vom 23. Mai 200150 über die Einführung des freien Personenverkehrs wird aufgehoben.
 
 15. Abschnitt: Änderung bisherigen Rechts
 Art. 35
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-46
 47
 48
 49
+50
 
 SR 172.021
 SR 173.110
@@ -675,41 +678,24 @@ SR 823.21
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-1. Verordnung vom 19. Januar 196550 über die Zusicherung
+1. Verordnung vom 19. Januar 196551 über die Zusicherung
 der Aufenthaltsbewilligung zum Stellenantritt
 Art. 1 Abs. 2 und 3
 ...
-2. Die Vollziehungsverordnung vom 1. März 194951 zum Bundesgesetz
+2. Die Vollziehungsverordnung vom 1. März 194952 zum Bundesgesetz
 über Aufenthalt und Niederlassung der Ausländer
 Art. 2 Abs. 6 zweiter Satz
 ...
-
-3. Verordnung vom 23. November 199452 über das Zentrale Ausländerregister
+3. Verordnung vom 23. November 199453 über das Zentrale Ausländerregister
 Art. 2 Abs. 1 Bst. a
 ...
 Art. 4 Abs. 1 Bst. e
 ...
-4. Arbeitslosenversicherungsverordnung vom 31. August 198353
+4. Arbeitslosenversicherungsverordnung vom 31. August 198354
 Art. 20a
 ...
 Art. 119 Abs. 1 Bst. f
 ...
-
-50
-51
-52
-53
-
-12
-
-SR 142.261. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 142.201. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 142.215. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 837.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Einführung des freien Personenverkehrs
-
-142.203
 
 16. Abschnitt: Übergangsbestimmungen
 Art. 36
@@ -717,7 +703,26 @@ Art. 36
 Bewilligungen nach bisherigem Recht
 (Art. 10 Freizügigkeitsabkommen und Art. 10 Anhang K EFTA-Übereinkommen)
 
-1 Die nach bisherigem Recht ausgestellten Bewilligungen bleiben bis zum Ablaufdatum gültig.
+1 Die nach bisherigem Recht ausgestellten Bewilligungen bleiben bis zum Ablauf-
+
+datum gültig.
+51
+52
+53
+54
+
+12
+
+SR 142.261. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 142.201. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+[AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2003 1380 Art. 18 Ziff. 1,
+2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321. AS 2006 1945 Art. 23]
+SR 837.02. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+Einführung des freien Personenverkehrs
+
+142.203
+
 2 Die Rechte und Pflichten der betroffenen Personen richten sich nach dem Frei-
 
 zügigkeitsabkommen oder dem EFTA-Übereinkommen.
@@ -734,7 +739,7 @@ Art. 38
 sowie Art. 10 Anhang K EFTA-Übereinkommen und Art. 25–32 Anhang K - Anlage 1
 EFTA-Übereinkommen)
 
-1 ...54
+1 ...55
 2 Die
 
 im Freizügigkeitsabkommen und im EFTA-Übereinkommen vorgesehenen
@@ -746,14 +751,14 @@ während der ersten fünf Jahre ab Inkrafttreten dieser Verordnung.
 
 abkommens auf die neuen EG-Mitgliedstaaten vorgesehenen Regelungen im Zusammenhang mit dem Vorrang der inländischen Arbeitskräfte, der Kontrolle der
 Lohn- und Arbeitsbedingungen und den aufsteigenden Kontingenten finden bis am
-30. April 2011 Anwendung.55
+30. April 2011 Anwendung.56
 
 17. Abschnitt: Inkrafttreten
 Art. 39
 Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 
-54
 55
+56
 
 Aufgehoben durch Ziff. I der V vom 18. Febr. 2004, mit Wirkung seit 1. Juni 2004
 (AS 2004 1569).
