@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20050101-fr-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20060529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au traitement de données personnelles
 142.314
 
 (Ordonnance 3 sur l’asile, OA 3)
-du 11 août 1999 (Etat le 7 décembre 2004)
+du 11 août 1999 (Etat le 23 mai 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (loi),
@@ -29,14 +29,7 @@ Traitement des données personnelles
 1 L’Office fédéral des migrations3 (office fédéral) exploite les systèmes d’infor-
 
 mation suivants dans le cadre de l’exécution de ses tâches légales:
-a.
-
-le Système d’enregistrement automatisé des personnes (AUPER);
-
-b.4
-
-le Système d’information et de documentation sur l’asile (Artis);
-
+a. et b ... 4
 c.
 
 l’administration des prêts;
@@ -75,24 +68,24 @@ sur les pays d’origine des requérants d’asile. Elle ne comprend aucune donn
 publique contient des noms de personnes, il est rendu anonyme avant d’être saisi
 dans la banque de données. Tous les collaborateurs de l’office fédéral et de la Commission suisse de recours en matière d’asile (CRA) ont accès aux données. L’office
 fédéral peut rendre accessibles, par une procédure d’appel, les informations contenues dans Artis:
+
 RO 1999 2351
 1
 RS 142.31
 2
 Les renvois en dessous des titres médians portent sur les articles de la loi.
 3
-La désignation de l’unité administrative a été adaptée selon l’art. 16 al. 3 de l’O du
-17 nov. 2004 sur les publications officielles.
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles.
 4
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2001 (RO 2001 1752).
+Abrogées par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 5
 Abrogée par le ch. I de l’O du 3 juillet 2001 (RO 2001 1752).
 6
 Introduite par le ch. I de l’O du 3 juillet 2001 (RO 2001 1752).
 7
 Introduite par le ch. I de l’O du 3 juillet 2001 (RO 2001 1752).
-
-1
 
 142.314
 
@@ -158,7 +151,7 @@ Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2001 1752).
 
 142.314
 
-O 3 sur l’asile
+O 3 sur l'asile
 
 Art. 2
 
@@ -206,7 +199,9 @@ Lorsque la demande émane d’une personne détenue dans une prison, l’office 
 peut, pour des raisons techniques liées à l’instruction, copier les empreintes digitales
 dont dispose le Département fédéral de justice et police et les intégrer dans son
 recueil.
-3 L’office fédéral peut charger des entreprises privées de relever les empreintes digitales dans les centres d’enregistrement dans la mesure où elles peuvent garantir
+3 L’office fédéral peut charger des entreprises privées de relever les empreintes digi-
+
+tales dans les centres d’enregistrement dans la mesure où elles peuvent garantir
 qu’elles appliqueront les dispositions relatives à la protection des données. Les
 empreintes digitales et les données personnelles les accompagnant peuvent être
 transmises électroniquement.
@@ -226,105 +221,7 @@ Droit de cité. Etablissement. Séjour
 (INTERPOL) concordent avec celles enregistrées par l’office fédéral, ce dernier
 décide, en vertu de l’art. 97, al. 1, de la loi, s’il est licite de transmettre les résultats à
 des autorités étrangères.
-Art. 6
-
-Système d’enregistrement automatisé des personnes
-(art. 100)
-
-1 L’office fédéral est maître du système d’enregistrement AUPER.
-2 Les données relatives aux personnes et aux affaires sont centralisées par l’office
-
-fédéral. Seule l’adresse des personnes qui se trouvent en Suisse en vertu de la loi est
-saisie par les autorités cantonales de la police des étrangers.
-3 Les autorités cantonales prennent en charge les frais d’acquisition et d’exploitation
-
-de leurs appareils. La Confédération finance l’installation et l’utilisation d’une ligne
-jusqu’au point de raccordement central (distributeur principal) dans le canton. Les
-cantons assument les frais d’installation et d’exploitation des lignes secondaires
-nécessaires sur leur territoire.
-4 Les stations de données prévues pour l’utilisation externe à la Confédération doi-
-
-vent satisfaire aux prescriptions techniques de la Confédération. L’office fédéral fixe
-les détails.
-Art. 7
-
-Contenu de l’AUPER
-(art. 100)
-
-1 L’AUPER contient les données suivantes:
-
-a.
-
-noms (prénoms, noms d’emprunt, noms et prénoms des parents);
-
-b.
-
-date de naissance;
-
-c.
-
-sexe;
-
-d.
-
-nationalité;
-
-e.
-
-état civil;
-
-f.
-
-numéro personnel et numéro de dossier, catégorie de dossier;
-
-g.
-
-adresses en Suisse et à l’étranger;
-
-h.
-
-religion;
-
-i.
-
-appartenance ethnique;
-
-j.
-
-pièces d’identité;
-
-k.
-
-données relatives à la gestion de l’affaire (stade de la procédure, canton
-d’attribution, entrée en force, etc.);
-
-l.
-
-données nécessaires à l’établissement de documents (nom et adresse de
-l’employeur, n REE).
-
-2 Les annexes 1 et 2 comprennent le catalogue des données, ainsi que l’autorisation
-
-d’accès aux données et l’autorisation de traitement des données.
-
-4
-
-142.314
-
-O 3 sur l’asile
-
-3 Lorsque les cantons délèguent à des tiers des tâches qui leur incombent en vertu de
-
-la loi sur l’asile, l’office fédéral peut communiquer à ces tiers, par une procédure
-d’appel ou d’une autre façon, les données saisies dans AUPER et visées à l’al. 1,
-let. a à g, j, k, l. Les cantons veillent à ce que les tiers auxquelles ces tâches ont été
-déléguées respectent les dispositions cantonales en matière de protection des données.12
-Art. 8
-
-Communication de données émanant de l’AUPER
-(art. 101)
-
-L’office fédéral s’assure tous les ans que les conditions d’accès à l’AUPER, accordés conformément à l’art. 101 de la loi, sont toujours valables.
+Art. 6 à 812
 Art. 9
 
 Communication dans des cas particuliers
@@ -348,33 +245,8 @@ l’objectif défini en la matière par la loi.
 2 La communication de listes comportant des données personnelles à des particuliers
 
 n’est pas autorisée.
-Art. 11
-
-Droits des personnes concernées
-
-1 Les droits des personnes concernées, notamment le droit d’accès, et ceux de recti-
-
-fier et de supprimer des données, sont régis par les dispositions de la loi fédérale du
-19 juin 1992 sur la protection des données13.
-2 Les données inexactes doivent être corrigées d’office. Si la personne concernée
-
-contrevient à ses devoirs et provoque la saisie de données incorrectes, les frais de
-rectification peuvent lui être facturés jusqu’à un montant maximum de 1500 francs.
-3 Si une personne concernée veut faire valoir des droits, elle doit justifier de son
-
-identité et présenter une demande écrite à l’office fédéral.
-12
-13
-
-Introduit par le ch. I de l’O du 3 juillet 2001 (RO 2001 1752).
-RS 235.1
-
-5
-
-142.314
+Art. 1113
 Art. 12
-
-Droit de cité. Etablissement. Séjour
 
 Sécurité des données
 
@@ -382,20 +254,30 @@ Sécurité des données
 
 conformément aux dispositions sur la protection des données pour prévenir la perte,
 la falsification, la destruction et le traitement non autorisé des données.
-2 L’accès au système AUPER fait l’objet d’un journal; il est protégé au moyen des
-
-profils d’utilisateurs et des mots de passe. Les données sont chiffrées avant d’être
-transmises.
+2 ... 14
 3 Lors du transport ou de la transmission des données personnelles, il y a lieu de
 
 s’assurer qu’il n’est pas possible de les lire, de les copier, de les modifier ou de les
 effacer sans autorisation.
-4 Les autorités directement raccordées au système AUPER prennent des mesures
+12
+13
+14
 
-efficaces pour interdire aux tiers non autorisés l’accès aux locaux.
-5 Les données et programmes AUPER doivent pouvoir être reconstitués s’ils ont été
+4
 
-détruits, dérobés ou perdus.
+Abrogés par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+Abrogé par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+Abrogé par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+
+142.314
+
+O 3 sur l'asile
+
+4 et 5 ... 15
+
 Art. 13
 
 Archivage
@@ -405,12 +287,7 @@ Art. 14
 
 Statistiques, planification et recherche
 
-1 D’entente avec l’Office fédéral de la statistique, l’office fédéral établit périodique-
-
-ment des statistiques, dans le cadre de la loi, en se fondant sur les données saisies
-dans le système AUPER. Les statistiques doivent être traitées de façon à exclure tout
-rapprochement avec les personnes concernées. Les statistiques les plus importantes
-sont publiées.
+1 ... 16
 2 L’office fédéral peut communiquer aux autorités, aux universités et à leurs instituts
 
 ainsi qu’à des organisations privées des données personnelles à des fins relevant de
@@ -424,999 +301,28 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
+15
+16
+
+Abrogés par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+Abrogé par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+
+5
+
+142.314
+
+Droit de cité. Etablissement. Séjour
+
+Annexes 1 et 217
+
+17
+
 6
 
-142.314
-
-O 3 sur l’asile
-
-Annexe 114
-
-Légende
-Niveaux d’accès:
-A
-B
-B1
-Vide
-
-Interroger
-Traiter
-Traiter afin d’établir les livrets N, F et S
-Pas d’accès
-
-Unités organisationnelles:
-ODM
-
-Office fédéral des migrations
-
-– I
-– II
-– III
-– IV
-– V
-– VI
-CC
-CRA
-SR
-OFP
-DP IV
-CDF
-POLET
-POCA
-OCF
-OCIAMT
-Assistance
-
-Gestionnaire du système
-Enregistrement, saisie de données AUPER
-Collaborateurs des centres d’enregistrement, bureau d’attribution
-Section identification
-Collaborateurs, cadres, tierces personnes chargées de tâches Sirück
-Collaborateurs chargés d’établir des livrets N, F et S
-Centre de calcul du DFJP, Services AFIS
-Commission suisse de recours en matière d’asile
-Service de recours du DFJP
-Office fédéral de la police
-Direction politique, Division IV, du DFAE
-Contrôle fédéral des finances
-Police cantonale des étrangers
-Police cantonale
-Organes fédéraux et cantonaux de contrôle à la frontière
-Office cantonal de l’industrie, des arts et du métier et du travail
-Office cantonal de l’assistance
-
-14
-
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4813).
-
-7
-
-8
-
-Données personnelles
-Nom(s)
-Prénom(s)
-Nom(s) et prénom(s) des parents
-Nom(s) d’emprunt
-Date de naissance
-Sexe
-Nationalité
-Nationalité de naissance
-Etat civil
-Numéro personnel
-Numéro et catégorie de dossier
-Adresses en Suisse
-Adresses à l’étranger
-Religion
-Appartenance ethnique
-Pièces d’identité
-
-(art. 101, al. 1, de la loi)
-
-Catalogue de données AUPER
-
-Droit de cité. Etablissement. Séjour
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-B
-B
-B
-B
-
-II
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-B
-B
-B
-B
-
-III
-
-ODM + CC + POLET
-I
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-IV
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-V
-
-B1
-B1
-A
-A
-B1
-A
-B1
-A
-A
-B1
-B1
-B1
-A
-A
-A
-A
-
-VI
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-A
-A
-A
-A
-
-POLET
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-OFP
-
-Externes
-CC/
-CRA
-Services SR
-AFIS
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-DP IV
-(DFAE)
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-CFE
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-POCA
-OCF
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-OCIAMT
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-Assistance
-
-142.314
-
-9
-
-Gestion des affaires
-Type de l’affaire
-Numéro de l’affaire
-Coll. comp. de l’ODM
-Etat de la procédure
-Priorité
-Nom et adresse des personnes concernées
-Canton d’attribution
-No de référence de la police des étrangers
-No de référence de l’assistance
-Date de l’entrée de l’affaire
-Date du règlement de l’affaire
-Entrée en force
-Délais
-Nom du centre et adresse
-Numéro de contrôle de processus, lieu et date
-du relevé des empreintes digitales
-Moyens financiers propres
-Garantie des coûts
-Date de l’entrée du recours
-
-O 3 sur l'asile
-
-B
-B
-B
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-II
-
-B
-B
-A
-
-B
-B
-A
-A
-A
-A
-B
-B
-B
-B
-B
-A
-A
-A
-
-III
-
-ODM + CC + POLET
-I
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-
-IV
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-V
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-B1
-A
-B1
-B1
-A
-A
-A
-
-VI
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-B
-A
-A
-A
-A
-A
-B
-
-POLET
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-OFP
-
-Externes
-CC/
-CRA
-Services SR
-AFIS
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-DP IV
-(DFAE)
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-CFE
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-OCIAMT
-
-A
-A
-A
-A
-A
-
-POCA
-OCF
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-Assistance
-
-142.314
-
-B
-B
-
-Etablissement des livrets N, F + S
-Activité
-Nom et adresse de l’employeur, no REE
-
-10
-
-B
-B
-A
-A
-
-B
-B
-
-II
-
-A
-A
-
-A
-B
-
-III
-
-ODM + CC + POLET
-I
-
-Date du règlement du recours
-Langue maternelle
-
-Droit de cité. Etablissement. Séjour
-
-A
-A
-
-A
-A
-
-IV
-
-A
-A
-
-A
-A
-
-V
-
-B1
-B1
-
-A
-A
-
-VI
-
-B
-B
-
-A
-A
-
-POLET
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-OFP
-
-Externes
-CC/
-CRA
-Services SR
-AFIS
-
-A
-A
-
-A
-A
-
-DP IV
-(DFAE)
-
-A
-A
-
-A
-A
-
-CFE
-
-A
-
-A
-
-POCA
-OCF
-
-A
-A
-
-A
-
-OCIAMT
-
-A
-A
-
-A
-A
-
-Assistance
-
-142.314
-
-142.314
-
-O 3 sur l'asile
-
-Annexe 215
-
-Catalogue de données AUPER
-(Art. 101, al. 2, de la loi)
-OFS
-
-OSAR
-
-Poste
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-
-B
-B
-B
-B
-
-B
-B
-
-B
-B
-B
-B
-
-Données personnelles
-Nom(s)
-Prénom(s)
-Nom(s) et prénom(s) des parents
-Nom(s) d’emprunt
-Date de naissance
-Sexe
-Nationalité
-Nationalité de naissance
-Etat civil
-Numéro personnel
-Numéro et catégorie de dossier
-Adresses en Suisse
-Adresses à l’étranger
-Religion
-Appartenance ethnique
-Pièces d’identité
-
-B
-B
-
-B
-B
-B
-
-Gestion des affaires
-Type de l’affaire
-Numéro de l’affaire
-Coll. comp. de l’ODM
-Etat de la procédure
-Priorité
-Nom et adresse des personnes concernées
-Canton d’attribution
-No de référence de la police des étrangers
-No de référence de l’assistance
-Date de l’entrée de l’affaire
-Date du règlement de l’affaire
-Entrée en force
-Délais
-Nom du centre et adresse
-Numéro de contrôle de processus, lieu et date
-du relevé des empreintes digitales
-Moyens financiers propres
-15
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-
-B
-
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 3 nov. 2004, en vigueur depuis le
-1er janv. 2005 (RO 2004 4813).
-
-11
-
-142.314
-
-Droit de cité. Etablissement. Séjour
-
-OFS
-
-Garantie des coûts
-
-B
-
-Date de l’entrée du recours
-Date du règlement du recours
-Langue maternelle
-
-B
-B
-B
-
-OSAR
-
-Poste
-
-Etablissement des livrets N, F + S/Sirück
-Activité
-Nom et adresse de l’employeur, n REE
-Début et fin de l’activité professionnelle
-
-12
-
-B
-B
-B
-
-B
-B
+Abrogées par le ch. 5 de l'annexe 3 à l'O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 
 142.314
 
@@ -1425,7 +331,7 @@ O 3 sur l'asile
 Annexe 3
 
 Modification du droit en vigueur
-L’ordonnance AUPER du 18 novembre 199216 est modifiée
+L’ordonnance AUPER du 18 novembre 199218 est modifiée
 comme il suit:
 Préambule
 ...
@@ -1448,12 +354,12 @@ Abrogés
 Art. 18
 ...
 
-16
+18
 
 RS 142.315. Les modifications mentionnées ci-dessous sont insérées dans ladite
 ordonnance.
 
-13
+7
 
 142.314
 Annexe 1
@@ -1461,6 +367,6 @@ Annexe 1
 Annexe 2
 Abrogée
 
-14
+8
 
 Droit de cité. Etablissement. Séjour

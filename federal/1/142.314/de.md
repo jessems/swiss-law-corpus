@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20050101-de-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20060529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-142.314
 Asylverordnung 3
 über die Bearbeitung von Personendaten
+
+142.314
+
 (Asylverordnung 3, AsylV 3)
-vom 11. August 1999 (Stand am 7. Dezember 2004)
+vom 11. August 1999 (Stand am 23. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (Gesetz),
@@ -27,14 +29,7 @@ Bearbeiten von Personendaten
 1 Das Bundesamt für Migration3 (Bundesamt) betreibt zur Erfüllung seiner Auf-
 
 gaben gemäss Gesetz folgende Informationssysteme:
-a.
-
-Automatisiertes Personenregistratursystem (AUPER);
-
-b.4
-
-Informations- und Dokumentationssystem Asyl (Artis);
-
+a.–b. ...4
 c.
 
 Geschäftsverwaltung Darlehen;
@@ -51,7 +46,10 @@ f.
 
 Geschäftsverwaltung Fürsorgekosten;
 
-g.5 ...
+g.
+
+...5
+
 h.
 
 Datenbank Medizinalfälle;
@@ -68,18 +66,21 @@ Datenbank LINGUA.
 
 länder der Asylsuchenden gesammelt. Es werden keine besonders schützenswerten
 Personendaten und Persönlichkeitsprofile gespeichert. Enthält ein nicht aus öffentlicher Quelle stammendes Dokument Personennamen, so werden diese vor dem
-
+Einlesen in das System anonymisiert. Zugriff auf die Daten haben alle Mitarbeiterinnen und Mitarbeiter des Bundesamtes und der Schweizerischen Asylrekurskommission (ARK). Das Bundesamt kann die in Artis gespeicherten Informationen
+folgenden Behörden mittels Abrufverfahren zugänglich machen:
 AS 1999 2351
 1
 SR 142.31
 2
-Die Hinweise nach den Sachüberschriften beziehen sich auf die entsprechenden Artikel
-im Gesetz.
+Die Hinweise nach den Sachüberschriften beziehen sich auf die entsprechenden Art. im
+Gesetz.
 3
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Erlass vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Erlass vorgenommen.
 4
-Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
 5
 Aufgehoben durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
 6
@@ -87,14 +88,10 @@ Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
 7
 Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
 
-1
-
 142.314
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Einlesen in das System anonymisiert. Zugriff auf die Daten haben alle Mitarbeiterinnen und Mitarbeiter des Bundesamtes und der Schweizerischen Asylrekurskommission (ARK). Das Bundesamt kann die in Artis gespeicherten Informationen
-folgenden Behörden mittels Abrufverfahren zugänglich machen:
 a.
 
 den kantonalen Fremdenpolizeibehörden;
@@ -143,24 +140,26 @@ Daten haben die Mitarbeiterinnen und Mitarbeiter des Bundesamtes, die mit der
 Kontrolle und Auswertung der individuellen Rückkehrhilfe befasst sind.10
 10 In der Datenbank LINGUA werden die Namen der Experten sowie der Asylsuchenden, von denen ein LINGUA-Gutachten erstellt wird, gespeichert; der Inhalt
 der Gutachten befindet sich nicht in der Datenbank. Zugriff auf die Daten haben die
+Mitarbeiterinnen und Mitarbeiter des Bundesamtes, die in der Fachstelle LINGUA
+beschäftigt sind.11
 
 8
 9
 10
+11
 
 2
 
 Fassung gemäss Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
 Aufgehoben durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
 Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
+Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
 
 Asylverordnung 3
 
-142.314
-
-Mitarbeiterinnen und Mitarbeiter des Bundesamtes, die in der Fachstelle LINGUA
-beschäftigt sind.11
 Art. 2
+
+142.314
 
 Verbot der Datenbekanntgabe
 (Art. 97 Abs. 1)
@@ -203,17 +202,6 @@ Polizeidepartement aus untersuchungstechnischen Gründen vorhandenen Fingerabdru
 3 Das Bundesamt kann private Unternehmen mit der Erstellung der Fingerabdruck-
 
 bogen in den Empfangsstellen beauftragen, sofern diese die Einhaltung der Datenschutzbestimmungen garantieren können. Die Fingerabdruckbogen und die dazugehörenden Personalien können elektronisch übermittelt werden.
-
-11
-
-Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
-
-3
-
-142.314
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 4 Das Bundesamt stellt Kopien seiner Fingerabdruckbogen und Fotos den ermitteln-
 
 den Polizeistellen zur Verfügung, wenn dies für die Aufklärung von strafbaren
@@ -222,102 +210,15 @@ Zustimmung des Bundesamtes an ausländische Behörden weitergeleitet werden.
 5 Stimmen Fingerabdruckbogen ausländischer Polizeistellen (INTERPOL) mit den-
 
 jenigen des Bundesamtes überein, so entscheidet dieses nach Artikel 97 Absatz 1 des
-Gesetzes, ob die Weiterleitung der Ergebnisse an ausländische Behörden zulässig
-ist.
-Art. 6
-
-Automatisiertes Personenregistratursystem
-(Art. 100)
-
-1 Das Bundesamt ist Inhaber des Registratursystems AUPER.
-2 Die Personen- und Geschäftsdaten werden zentral beim Bundesamt erfasst. Nur die
-
-Adresse der Personen, die sich nach dem Gesetz in der Schweiz befinden, wird
-durch die kantonalen Fremdenpolizeibehörden erfasst.
-3 Die kantonalen Behörden übernehmen die Anschaffungs- und Betriebskosten ihrer
-
-Geräte. Der Bund finanziert die Erschliessung und den Betrieb einer Datenleitung zu
-einem zentralen Anschlusspunkt (Hauptverteiler) im Kanton. Die Kantone übernehmen die Installations- und Betriebskosten für die Feinverteilung innerhalb der
-Kantone.
-4 Die für den bundesexternen Gebrauch vorgesehenen Datenstationen müssen den
-
-technischen Vorschriften des Bundes entsprechen. Das Bundesamt legt die Einzelheiten fest.
-Art. 7
-
-Inhalt des AUPER
-(Art. 100)
-
-1 Das AUPER enthält folgende Daten:
-
-4
-
-a.
-
-Namen (Vornamen, Aliasnamen, Namen und Vornamen der Eltern);
-
-b.
-
-Geburtsdatum;
-
-c.
-
-Geschlecht;
-
-d.
-
-Staatsangehörigkeit;
-
-e.
-
-Zivilstand;
-
-f.
-
-Personen- und Dossiernummer, Dossierkategorie;
-
-g.
-
-Adressen im In- und Ausland;
-
-h.
-
-Religion;
-
-i.
-
-ethnische Zugehörigkeit;
-
-j.
-
-Ausweispapiere;
-
-k.
-
-Geschäftsverwaltungsdaten (Verfahrensstand, zugewiesener Kanton, Rechtskraft usw.);
-
-Asylverordnung 3
-
-l.
+3
 
 142.314
 
-Daten für die Ausweiserstellung (Name und Adresse Arbeitgeber, BURNr.).
+Bürgerrecht. Niederlassung. Aufenthalt
 
-2 Der Datenkatalog sowie die Berechtigung für den Zugriff auf die Daten und für
-
-deren Bearbeitung sind in den Anhängen 1 und 2 enthalten.
-3 Beauftragen die Kantone Dritte mit der Erfüllung von Aufgaben nach dem Asyl-
-
-gesetz, kann das Bundesamt die gemäss Absatz 1 Buchstaben a–g, j, k und l im
-AUPER gespeicherten Daten diesen durch ein Abrufverfahren oder in anderer Weise
-bekannt geben. Die Kantone sorgen dafür, dass die beauftragten Dritten die kantonalen Datenschutzbestimmungen einhalten.12
-Art. 8
-
-Datenbekanntgabe aus AUPER
-(Art. 101)
-
-Das Bundesamt überprüft jährlich, ob die Voraussetzungen für die nach Artikel 101
-des Gesetzes gewährten Zugriffe auf AUPER weiterhin bestehen.
+Gesetzes, ob die Weiterleitung der Ergebnisse an ausländische Behörden zulässig
+ist.
+Art. 6–812
 Art. 9
 
 Bekanntgabe im Einzelfall
@@ -344,33 +245,7 @@ durch die ersuchende Behörde mit dem Bearbeitungszweck nach dem Gesetz vereinba
 
 2 Die Abgabe von Listen mit Personendaten an Privatpersonen ist nicht zulässig.
 
-Art. 11
-
-Rechte der Betroffenen
-
-1 Die Rechte der betroffenen Personen, insbesondere das Auskunfts-, Berichtigungs-
-
-und Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
-19. Juni 199213 über den Datenschutz.
-2 Unrichtige Daten sind von Amtes wegen zu berichtigen. Wurde die Erfassung
-
-unrichtiger Daten von der betroffenen Person pflichtwidrig verursacht, können ihr
-12
-13
-
-Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2001 1752).
-SR 235.1
-
-5
-
-142.314
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-die Kosten für die Berichtigung bis maximal 1500 Franken in Rechnung gestellt
-werden.
-3 Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch beim Bundesamt einzureichen.
-
+Art. 1113
 Art. 12
 
 Datensicherheit
@@ -378,19 +253,33 @@ Datensicherheit
 1 Das Bundesamt trifft die nach den datenschutzrechtlichen Bestimmungen ange-
 
 messenen organisatorischen und technischen Massnahmen gegen Verlust, Verfälschung, Zerstörung und unbefugtes Bearbeiten der Daten.
-2 Der Zugriff auf AUPER wird protokolliert und mit individuellen Benutzerprofilen
-
-und Passwörtern gesichert. Die Daten werden chiffriert übermittelt.
+2 ...14
 3 Beim Transport oder bei der Weitergabe von Personendaten ist sicherzustellen,
 
 dass diese nicht unbefugt gelesen, kopiert, verändert oder gelöscht werden können.
-4 Die Behörden mit direkten Anschlüssen ans AUPER sichern die Arbeitsräume
+4–5 ...15
 
-wirksam gegen den Zutritt unbefugter Personen.
-5 Die Daten und Programme des AUPER müssen nach einer Zerstörung, Entwen-
+12
+13
+14
+15
 
-dung oder einem Verlust wiederhergestellt werden können.
+4
+
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
+
+Asylverordnung 3
+
 Art. 13
+
+142.314
 
 Archivierung
 
@@ -401,10 +290,7 @@ Art. 14
 
 Statistik, Planung und Forschung
 
-1 Das Bundesamt erstellt im Rahmen des Asylgesetzes und im Einvernehmen mit
-
-dem Bundesamt für Statistik periodisch Statistiken auf Grund der im AUPER erfassten Daten. Die Statistiken dürfen keine Rückschlüsse auf die Betroffenen zulassen.
-Die wichtigsten Statistiken werden veröffentlicht.
+1 ...16
 2 Das
 
 Bundesamt kann Personendaten zu Forschungs- oder Planungszwecken
@@ -419,994 +305,25 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
+16
+
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
+
+5
+
+142.314
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+Anhänge 1 und 217
+
+17
+
 6
 
-Asylverordnung 3
-
-142.314
-Anhang 114
-(Ziff. II / 5 Anhang 1)
-
-Zeichenerklärung
-Zugriffsstufen:
-A:
-B:
-B1
-Leer:
-
-Anfragen
-Bearbeiten
-Bearbeiten zum Zweck der Ausstellung der Ausweise N, F und S
-Kein Zugriff
-
-Organisationseinheiten
-ARK
-BAP
-BD
-
-Asylrekurskommission
-Bundesamt für Polizeiwesen
-Beschwerdedienst EJPD
-
-BFM:
-– I
-– II
-– III
-– IV
-– V
-– VI
-
-Bundesamt für Migration
-Systemadministrator
-Registratur, Sachdatenerfassung AUPER
-Empfangsstellenmitarbeiter, Verteilbüro
-Sektion Identifikation
-Sachbearbeiter, Kader, mit Sirück-Aufgaben beauftragte Dritte
-Sachbearbeiter die mit der Ausstellung der Ausweise N, F und S
-beauftragt sind
-Eidg. Finanzkontrolle
-Kantonale Fremdenpolizei
-Kantonale Fürsorgebehörden
-Grenzkontrollorgane des Bundes und der Kantone
-Kantonspolizei
-Kantonale Arbeitsämter
-Politische Direktion, Abteilung IV, des EDA
-Rechenzentrum EJPD, AFIS-Services
-
-EFK
-Frepo
-Fürsorge
-Grepo
-Kapo
-KIGA
-PA IV
-RZ
-
-14
-
-Fassung gemäss Anhang Ziff. 5 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4813).
-
-7
-
-8
-
-Personalien
-Name(n)
-Vorname(n)
-Name(n) und Vorname(n) der Eltern
-Aliasname(n)
-Geburtsdatum
-Geschlecht
-Staatsangehörigkeit
-Geburtsnation
-Zivilstand
-Personennummer
-Dossiernummer- und Kategorie
-Adressen im Inland
-Adressen im Ausland
-Religion
-Ethnische Zugehörigkeit
-Ausweispapiere
-
-(Art. 101 Abs. 1 des Gesetzes)
-
-AUPER-Datenkatalog
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-V
-
-VI
-
-Frepo
-
-RZ/AFIS
-Services
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B1
-B1
-A
-A
-B1
-A
-B1
-A
-A
-B1
-B1
-B1
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-ARK
-BD
-
-IV
-
-Externe
-
-III
-
-I
-
-II
-
-BFM, RZ+Frepo
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-BAP
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-PA IV
-(EDA)
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-EFK
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-Kapo
-Grepo
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-KIGA
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-Fürsorge
-
-142.314
-
-9
-
-Geschäftsverwaltung
-Art des Geschäfts
-Nummer des Geschäfts
-Zuständiger SB BFM
-Stand des Verfahrens
-Priorität
-Name und Adresse von Beteiligten
-Zugewiesener Kanton
-Referenz-Nr. Fremdenpolizei
-Referenz-Nr. Fürsorge
-Datum Geschäftseröffnung
-Datum Geschäftserledigung
-Rechtskraft
-Fristen
-Zentrenname und Adresse
-Prozesskontrollnummer, Ort und
-Datum der Fingerabdruckabnahme
-Eigenmittel
-Garantieerklärung
-Datum Beschwerdeeingang
-Datum Beschwerdeerledigung
-Muttersprache
-
-Asylverordnung 3
-
-V
-
-VI
-
-Frepo
-
-RZ/AFIS
-Services
-
-B
-B
-B
-B
-A
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-
-B
-B
-A
-A
-B
-
-B
-B
-A
-A
-A
-A
-B
-B
-B
-B
-B
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-B1
-A
-B1
-B1
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-B
-A
-A
-A
-A
-A
-B
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-ARK
-BD
-
-IV
-
-Externe
-
-III
-
-I
-
-II
-
-BFM, RZ+Frepo
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-BAP
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-PA IV
-(EDA)
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-EFK
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-KIGA
-
-A
-A
-A
-A
-A
-
-Kapo
-Grepo
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-Fürsorge
-
-142.314
-
-10
-
-Ausweiserstellung N, F+S
-Tätigkeit
-Name und Adresse Arbeitgeber,
-BUR-Nr.
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-V
-
-VI
-
-Frepo
-
-RZ/AFIS
-Services
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B1
-B1
-
-B
-B
-
-A
-A
-
-A
-A
-
-ARK
-BD
-
-IV
-
-Externe
-
-III
-
-I
-
-II
-
-BFM, RZ+Frepo
-BAP
-
-A
-A
-
-PA IV
-(EDA)
-
-A
-A
-
-EFK
-
-A
-
-Kapo
-Grepo
-
-A
-A
-
-KIGA
-
-A
-A
-
-Fürsorge
-
-142.314
-
-142.314
-
-Asylverordnung 3
-
-Anhang 215
-(Ziff. II / 5 Anhang 2)
-
-AUPER–Datenkatalog
-(Art. 101 Abs. 2 des Gesetzes)
-BFS
-
-SFH
-
-Post
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-
-B
-B
-B
-B
-
-B
-B
-
-Personalien
-Name(n)
-Vorname(n)
-Name(n) und Vorname(n) der Eltern
-Aliasname(n)
-Geburtsdatum
-Geschlecht
-Staatsangehörigkeit
-Geburtsnation
-Zivilstand
-Personennummer
-Dossiernummer- und Kategorie
-Adressen im Inland
-Adressen im Ausland
-Religion
-Ethnische Zugehörigkeit
-Ausweispapiere
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-
-Geschäftsverwaltung
-Art des Geschäfts
-Nummer des Geschäfts
-Zuständiger SB BFM
-Stand des Verfahrens
-Priorität
-Name und Adresse von Beteiligten
-Zugewiesener Kanton
-Referenz-Nr. Fremdenpolizei
-Referenz-Nr. Fürsorge
-Datum Geschäftseröffnung
-Datum Geschäftserledigung
-Rechtskraft
-Fristen
-Zentrenname und Adresse
-
-15
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-
-Fassung gemäss Anhang Ziff. 5 der V vom 3. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4813).
-
-11
-
-142.314
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-BFS
-
-Prozesskontrollnummer, Ort und Datum
-der Fingerabdruckabnahme
-Eigenmittel
-Garantieerklärung
-Datum Beschwerdeeingang
-Datum Beschwerdeerledigung
-Muttersprache
-
-SFH
-
-Post
-
-B
-B
-B
-B
-B
-
-Ausweiserstellung N, F+S/Sirück
-Tätigkeit
-Name und Adresse Arbeitgeber, BUR-Nr.
-Anfang und Ende der Erwerbstätigkeit
-
-12
-
-B
-B
-B
-
-B
-B
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (SR 142.513).
 
 142.314
 
@@ -1415,7 +332,7 @@ Asylverordnung 3
 Anhang 3
 
 Änderung bisherigen Rechts
-Die AUPER-Verordnung vom 18. November 199216 wird wie folgt
+Die AUPER-Verordnung vom 18. November 199218 wird wie folgt
 geändert:
 Ingress
 ...
@@ -1438,11 +355,11 @@ Aufgehoben
 Art. 18
 ...
 
-16
+18
 
 SR 142.315. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
-13
+7
 
 142.314
 Anhang 1
@@ -1450,6 +367,6 @@ Anhang 1
 Anhang 2
 Aufgehoben
 
-14
+8
 
 Bürgerrecht. Niederlassung. Aufenthalt
