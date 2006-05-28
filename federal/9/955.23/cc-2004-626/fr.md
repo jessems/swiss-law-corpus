@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordonnance du 25 août 2004 sur le Bureau de communication en matière de blanchiment d'argent (OBCBA)"
 short: "OBCBA"
 lang: "fr"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20041001-fr-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20060529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de blanchiment d’argent
 955.23
 
 (OBCBA)
-du 25 août 2004 (Etat le 21 septembre 2004)
+du 25 août 2004 (Etat le 23 mai 2006)
 
 Le Conseil fédéral suisse,
 vu la loi du 10 octobre 1997 sur le blanchiment d’argent (LBA)1,
@@ -228,10 +228,7 @@ a.
 
 système de recherches informatisées de police RIPOL;
 
-b.
-
-système d’enregistrement automatisé des personnes AUPER;
-
+b.5 système d’information central sur la migration (SYMIC);
 c.
 
 système informatisé de gestion et d’indexation de dossiers et de personnes
@@ -247,12 +244,10 @@ casier judiciaire informatisé VOSTRA.
 
 2 Le maître du fichier peut l’autoriser à accéder à d’autres données.
 
-Art. 6
+5
 
-Recherche d’informations
-
-Pour accomplir ses tâches légales, le bureau peut se procurer des informations selon
-l’art. 3, let. a à e, LOC.
+Nouvelle teneur selon le ch. 14 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
 
 3
 
@@ -260,6 +255,12 @@ l’art. 3, let. a à e, LOC.
 
 Blanchiment d'argent
 
+Art. 6
+
+Recherche d’informations
+
+Pour accomplir ses tâches légales, le bureau peut se procurer des informations selon
+l’art. 3, let. a à e, LOC.
 Art. 7
 
 Collaboration avec les autorités et les offices
@@ -322,16 +323,18 @@ Information des autorités de surveillance
 
 les et l’autorité de contrôle en matière de lutte contre le blanchiment d’argent de la
 suite donnée à l’affaire si celles-ci ont procédé à une dénonciation au bureau conformément à l’art. 2, let. b à d.
-2 Lorsque le bureau constate qu’un intermédiaire financier n’a pas observé ses obli-
-
-gations de diligence ou ses obligations en cas de soupçon de blanchiment d’argent, il
-peut, conformément à l’art. 29, al. 1, LBA, transmettre spontanément à l’autorité de
-surveillance compétente les informations suivantes:
 
 4
 
 Bureau de communication
 
+955.23
+
+2 Lorsque le bureau constate qu’un intermédiaire financier n’a pas observé ses obli-
+
+gations de diligence ou ses obligations en cas de soupçon de blanchiment d’argent, il
+peut, conformément à l’art. 29, al. 1, LBA, transmettre spontanément à l’autorité de
+surveillance compétente les informations suivantes:
 a.
 
 le nom de l’intermédiaire financier qui a effectué la communication;
@@ -351,8 +354,6 @@ la nature et le type de l’inobservation;
 e.
 
 l’autorité de poursuite pénale saisie.
-
-955.23
 
 3 Il peut informer l’autorité de poursuite pénale compétente saisie.
 
@@ -408,6 +409,13 @@ de l’autorité de contrôle en matière de lutte contre le blanchiment d’arg
 
 personnes mentionnées dans la demande, le bureau dirige l’autorité requérante vers
 l’autorité suisse pour l’obtention de nouvelles informations.
+
+5
+
+955.23
+
+Blanchiment d'argent
+
 Art. 13
 
 Autorités étrangères
@@ -416,13 +424,6 @@ Autorités étrangères
 
 besoin, qu’il ne s’agisse pas de données de l’entraide judiciaire internationale et que
 sa demande d’entraide administrative soit motivée, le bureau peut échanger des données personnelles et des informations avec:
-
-5
-
-955.23
-
-Blanchiment d'argent
-
 a.
 
 des autorités étrangères analogues, pour autant que les conditions prévues à
@@ -499,6 +500,10 @@ e.
 des annonces selon les art. 4 et 8, al. 1, LOC, pour autant qu’elles servent à
 remplir les tâches légales du bureau;
 
+Bureau de communication
+
+955.23
+
 f.
 
 des listes de personnes et de sociétés annexées à des résolutions du Conseil
@@ -515,11 +520,7 @@ h.
 
 des résultats des propres recherches du bureau.
 
-Bureau de communication
-
 Art. 16
-
-955.23
 
 Données traitées
 
@@ -553,7 +554,7 @@ b.
 
 les personnes et les sociétés faisant l’objet de soupçons fondés d’appartenir à
 une organisation criminelle au sens de l’art. 260ter ou de financer un acte
-selon l’art. 260quinquies CP5 ou de lui apporter leur soutien;
+selon l’art. 260quinquies CP6 ou de lui apporter leur soutien;
 
 c.
 
@@ -578,12 +579,18 @@ Structure
 1 La structure du système d’information GEWA est modulaire. Elle se compose des
 
 éléments suivants:
-
-5
-
 a.
+6
 
 gestion des communications et des dénonciations (gestion des cas);
+
+RS 311.0
+
+7
+
+955.23
+
+Blanchiment d'argent
 
 b.
 
@@ -609,14 +616,6 @@ g.
 
 évaluation;
 
-RS 311.0
-
-7
-
-955.23
-
-Blanchiment d'argent
-
 h.
 
 journalisation;
@@ -635,8 +634,8 @@ Sécurité des données et journalisation
 
 1 La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi
 
-fédérale sur la protection des données6 et l’ordonnance du 26 septembre 2003 sur
-l’informatique dans l’administration fédérale7.
+fédérale sur la protection des données7 et l’ordonnance du 26 septembre 2003 sur
+l’informatique dans l’administration fédérale8.
 2 L’Office fédéral de la police fixe, dans un règlement de traitement des données, les
 
 mesures organisationnelles et techniques à prendre pour éviter le traitement non
@@ -648,8 +647,8 @@ Accès à GEWA
 
 1 Ont accès à GEWA par procédure d’appel:
 
-6
 7
+8
 
 8
 
@@ -677,6 +676,13 @@ d.
 la Commission fédérale des banques pour contrôler le respect des obligations de diligence et des obligations en cas de soupçon de blanchiment
 d’argent des intermédiaires financiers selon l’art. 2, al. 2, let. a, b et d, LBA;
 
+RS 235.11
+RS 172.010.58
+
+Bureau de communication
+
+955.23
+
 e.
 
 la Commission fédérale des maisons de jeu pour contrôler le respect des
@@ -687,13 +693,6 @@ f.
 
 l’Office fédéral des assurances privés pour contrôler le respect des obligations de diligence et des obligations en cas de soupçon de blanchiment
 d’argent des intermédiaires financiers selon l’art. 2, al. 2, let. c, LBA;
-
-RS 235.11
-RS 172.010.58
-
-Bureau de communication
-
-955.23
 
 g.
 
@@ -755,16 +754,15 @@ c.
 des suites données aux communications et aux dénonciations, qui indique le
 nombre et l’issue judiciaire des dénonciations transmises aux autorités de
 poursuite pénale.
-
-2 Le bureau publie un rapport annuel décrivant l’évolution de la lutte contre le blan-
-
-chiment d’argent et le financement du terrorisme en Suisse.
-
 9
 
 955.23
 
 Blanchiment d'argent
+
+2 Le bureau publie un rapport annuel décrivant l’évolution de la lutte contre le blan-
+
+chiment d’argent et le financement du terrorisme en Suisse.
 
 Chapitre 6
 
@@ -830,7 +828,7 @@ Art. 29
 Remise des données et des documents aux Archives fédérales
 
 La remise des données et des documents du bureau aux Archives fédérale est régie
-par la loi fédérale du 26 juin 1998 sur l’archivage8 et ses ordonnances d’exécution9.
+par la loi fédérale du 26 juin 1998 sur l’archivage9 et ses ordonnances d’exécution10.
 
 Chapitre 7
 
@@ -840,7 +838,7 @@ Art. 30
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent10 est abrogée.
+L’ordonnance du 16 mars 1998 sur le Bureau de communication en matière de blanchiment d’argent11 est abrogée.
 Art. 31
 
 Entrée en vigueur
@@ -848,9 +846,9 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er octobre 2004 et a effet jusqu’au
 31 décembre 2006.
 
-8
 9
 10
+11
 
 RS 152.1
 RS 152.11/.22

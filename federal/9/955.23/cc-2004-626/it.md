@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordinanza del 25 agosto 2004 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD)"
 short: "OURD"
 lang: "it"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20041001-it-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20060529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di riciclaggio di denaro
 955.23
 
 (OURD)
-del 25 agosto 2004 (Stato 21 settembre 2004)
+del 25 agosto 2004 (Stato 23 maggio 2006)
 
 Il Consiglio federale svizzero,
 vista la legge del 10 ottobre 19971 sul riciclaggio di denaro (LRD);
@@ -216,10 +216,7 @@ a.
 
 sistema di ricerca informatizzato di persone e oggetti RIPOL;
 
-b.
-
-sistema automatizzato di registrazione delle persone AUPER;
-
+b.5 Sistema d’informazione centrale sulla migrazione (SIMIC);
 c.
 
 sistema informatizzato di gestione e indice informatizzato delle persone e dei
@@ -236,12 +233,11 @@ casellario giudiziale informatizzato VOSTRA.
 2 Il titolare della collezione di dati può autorizzare l’Ufficio di comunicazione ad
 
 accedere ad altri dati.
-Art. 6
 
-Ricerca di informazioni
+5
 
-Per adempiere i suoi compiti legali, l’Ufficio di comunicazione può procurarsi le
-informazioni di cui all’articolo 3 lettere a–e LUC.
+Nuovo testo giusta il n. 14 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
 
 3
 
@@ -249,6 +245,12 @@ informazioni di cui all’articolo 3 lettere a–e LUC.
 
 Riciclaggio di denaro
 
+Art. 6
+
+Ricerca di informazioni
+
+Per adempiere i suoi compiti legali, l’Ufficio di comunicazione può procurarsi le
+informazioni di cui all’articolo 3 lettere a–e LUC.
 Art. 7
 
 Collaborazione con le autorità e gli uffici
@@ -308,8 +310,6 @@ Informazione delle autorità di vigilanza
 1 L’Ufficio di comunicazione può informare le autorità di vigilanza designate dalle
 
 leggi specifiche e l’autorità di controllo per la lotta contro il riciclaggio di denaro sui
-passi intrapresi se le denunce ai sensi dell’articolo 2 lettere b–d sono sporte da tali
-autorità.
 
 4
 
@@ -317,6 +317,8 @@ Ufficio di comunicazione
 
 955.23
 
+passi intrapresi se le denunce ai sensi dell’articolo 2 lettere b–d sono sporte da tali
+autorità.
 2 Se constata che un intermediario finanziario non ha osservato i suoi obblighi di
 
 diligenza o i suoi obblighi in caso di sospetto di riciclaggio di denaro, l’Ufficio di
@@ -536,7 +538,7 @@ b.
 
 le persone e le società, nei riguardi delle quali esiste il sospetto fondato di
 appartenenza a un’organizzazione criminale ai sensi dell’articolo 260ter
-oppure di finanziamento del terrorismo ai sensi dell’articolo 260quinquies CP5;
+oppure di finanziamento del terrorismo ai sensi dell’articolo 260quinquies CP6;
 
 c.
 
@@ -555,7 +557,7 @@ Codificazione
 
 La trasmissione dei dati del GEWA è codificata dall’inizio alla fine.
 
-5
+6
 
 RS 311.0
 
@@ -612,9 +614,9 @@ Art. 19
 
 Sicurezza dei dati e aggiornamento
 
-1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 19936 relativa alla legge
+1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 19937 relativa alla legge
 
-federale sulla protezione dei dati e dall’ordinanza del 26 settembre 20037 sull’informatica nell’Amministrazione federale.
+federale sulla protezione dei dati e dall’ordinanza del 26 settembre 20038 sull’informatica nell’Amministrazione federale.
 2 L’Ufficio federale di polizia stabilisce in un regolamento di trattamento dei dati le
 
 misure tecniche e organizzative intese a impedire il trattamento non autorizzato dei
@@ -625,8 +627,8 @@ Accesso al GEWA
 
 1 Hanno accesso al GEWA mediante una procedura di richiamo on line:
 
-6
 7
+8
 
 8
 
@@ -752,12 +754,14 @@ Art. 25
 
 Comunicazione di dati
 
-1 All’atto di ogni comunicazione di dati, i destinatari devono essere informati sul-
+1 All’atto
 
-l’affidabilità e sull’attualità dei dati del GEWA. Essi possono utilizzare i dati soltanto
-allo scopo per il quale sono stati loro trasmessi. Devono essere messi a conoscenza
-delle restrizioni d’uso e del fatto che l’Ufficio di comunicazione si riserva il diritto di
-informarsi sull’impiego di tali dati.
+di ogni comunicazione di dati, i destinatari devono essere informati
+sull’affidabilità e sull’attualità dei dati del GEWA. Essi possono utilizzare i dati
+soltanto allo scopo per il quale sono stati loro trasmessi. Devono essere messi a
+conoscenza delle restrizioni d’uso e del fatto che l’Ufficio di comunicazione si riserva
+il diritto di informarsi sull’impiego di tali dati.
+
 2 Se i dati sono trasmessi ad autorità nazionali o straniere, l’Ufficio di comunicazione
 
 indica, mediante una formulazione sempre identica, che i dati trasmessi hanno
@@ -802,24 +806,24 @@ Art. 29
 Consegna di dati e documenti all’Archivio federale
 
 La consegna di dati e documenti dell’Ufficio di comunicazione all’Archivio federale
-è disciplinata dalla legge federale del 26 giugno 1998 8 sull’archiviazione e dalle
-relative ordinanze d’esecuzione9.
+è disciplinata dalla legge federale del 26 giugno 1998 9 sull’archiviazione e dalle
+relative ordinanze d’esecuzione10.
 
 Capitolo 7: Disposizioni finali
 Art. 30
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 16 marzo 199810 sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
+L’ordinanza del 16 marzo 199811 sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
 Art. 31
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2004 con effetto sino al 31 dicembre 2006.
 
-8
 9
 10
+11
 
 RS 152.1
 RS 152.11/.22
