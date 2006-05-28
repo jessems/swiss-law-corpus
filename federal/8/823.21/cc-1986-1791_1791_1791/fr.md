@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordonnance du 6 octobre 1986 limitant le nombre des étrangers (OLE)"
 short: "OLE"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20060401-fr-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20060529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20060529-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ limitant le nombre des étrangers
 823.21
 
 (OLE)
-du 6 octobre 1986 (Etat le 28 mars 2006)
+du 6 octobre 1986 (Etat le 23 mai 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 18, al. 4, et 25, al. 1, de la loi fédérale du 26 mars 1931
@@ -1466,38 +1466,33 @@ nominative pendant sa période de validité, la décision est caduque.
 
 prolonger avant l’échéance la durée de validité d’une décision.
 
-Section 2
-
-Contrôle des autorisations par l’ODM
-
-Art. 47111
-1 L’ODM effectue, conformément à l’ordonnance du 23 novembre 1994 sur le Re-
-
-gistre central des étrangers (RCE)112, un contrôle automatisé des décisions d’entrée
-et des autorisations de séjour.
 109
 110
-111
-112
 
 20
 
 Nouvelle teneur selon le ch. I de l’O du 16 oct. 1991 (RO 1991 2236).
 Abrogés par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
-RS 142.215
 
 Limitation du nombre des étrangers
 
+Section 2
+
 823.21
 
-2 Il contrôle notamment l’observation des nombres maximums.113
+Contrôle des autorisations par l’ODM
+
+Art. 47111
+1 L’ODM effectue, conformément à l’ordonnance du 12 avril 2006 sur le système
+
+d’information central sur la migration (ordonnance SYMIC)112, un contrôle automatisé des décisions d’entrée et des autorisations de séjour.113
+2 Il contrôle notamment l’observation des nombres maximums.114
 3 L’assurance d’autorisation de séjour et l’autorisation habilitant à délivrer un visa,
 
-doivent être établis à l’aide du RCE.114
+doivent être établies à l’aide du SYMIC.115
 4 L’assurance d’autorisation de séjour n’est valable que si elle a été établie sur un
 
-papier de sécurité agréé par l’ODM.115
+papier de sécurité agréé par l’ODM.116
 
 Section 3
 
@@ -1521,24 +1516,44 @@ Art. 49
 
 Offices cantonaux de l’emploi
 
-1 Les autorités cantonales du marché du travail sont compétentes en matière de:116
+1 Les autorités cantonales du marché du travail sont compétentes en matière de:117
 
-a.117 décisions imputables sur les nombres maximums du canton touchant les autorisations à l’année (art. 14) et les autorisations de séjour de courte durée
+a.118 décisions imputables sur les nombres maximums du canton touchant les autorisations à l’année (art. 14) et les autorisations de séjour de courte durée
 (art. 20);
-a.bis ...118
-a.ter ...119
-b.120 fixation par établissement du nombre maximum de danseuses de cabaret,
-d’entente avec les autorités cantonales de police des étrangers (art. 20, al. 4);
 
+111
+112
 113
 114
 115
 116
 117
 118
-119
-120
 
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 1995 (RO 1995 4869).
+RS 142.513
+Nouvelle teneur selon le ch. 12 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 1769).
+Nouvelle teneur selon le ch. 12 de l'annexe 3 à l’O du 12 avril 2006 sur le système
+d’information central sur la migration, en vigueur depuis le 29 mai 2006 (RS 142.513).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2410).
+Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 1769).
+Introduite par le ch. I de l’O du 18 oct. 1989 (RO 1989 2234). Nouvelle teneur selon
+le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002 (RO 2002 1769).
+
+21
+
+823.21
+
+Marché du travail et possibilités de travail
+
+a.bis ...119
+a.ter ...120
+b.121 fixation par établissement du nombre maximum de danseuses de cabaret,
+d’entente avec les autorités cantonales de police des étrangers (art. 20, al. 4);
 c.
 
 décisions relatives à la notion d’activité lucrative (art. 41);
@@ -1546,26 +1561,6 @@ décisions relatives à la notion d’activité lucrative (art. 41);
 d.
 
 décisions préalables à l’octroi d’autorisations (art. 42);
-
-Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 1769).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2410).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 1997 (RO 1997 2410).
-Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 1769).
-Introduite par le ch. I de l’O du 18 oct. 1989 (RO 1989 2234). Nouvelle teneur selon
-le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002 (RO 2002 1769).
-Anciennement let. a. Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
-Introduite par le ch. I de l’O du 24 oct. 1990 (RO 1990 1720). Abrogée par le ch. I de l’O
-du 23 mai 2001 (RO 2002 1769).
-Abrogée par le ch. I de l’O du 21 oct. 1992 (RO 1992 2040). Nouvelle teneur selon le ch. I
-de l’O du 25 oct. 1995 (RO 1995 4869).
-
-21
-
-823.21
-
-Marché du travail et possibilités de travail
 
 e.
 
@@ -1586,26 +1581,59 @@ Art. 50
 
 ODM
 
-L’ODM est compétent dans les domaines suivants:121
-a.122 approbation de nombres maximums par établissement de danseuses de cabaret (art. 20, al. 4);
-b.123 décisions en matière d’autorisations imputables sur les nombres maximums
+L’ODM est compétent dans les domaines suivants:122
+a.123 approbation de nombres maximums par établissement de danseuses de cabaret (art. 20, al. 4);
+b.124 décisions en matière d’autorisations imputables sur les nombres maximums
 en faveur des stagiaires (art. 22);
 c.
 
-...124
+...125
 
 d.
 
-...125
+...126
 
-e.126 décisions relatives à la prolongation d’autorisations pour stagiaires (art. 22 et
+e.127 décisions relatives à la prolongation d’autorisations pour stagiaires (art. 22 et
 25, al. 5);
 f.
 
-...127
+119
+120
+121
+122
+123
+124
+125
+126
+127
+128
 
-g.128 décisions relatives à la notion d’activité lucrative (art. 41, al. 2);
-h. et i. ...129
+22
+
+...128
+
+Anciennement let. a. Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
+Introduite par le ch. I de l’O du 24 oct. 1990 (RO 1990 1720). Abrogée par le ch. I de l’O
+du 23 mai 2001 (RO 2002 1769).
+Abrogée par le ch. I de l’O du 21 oct. 1992 (RO 1992 2040). Nouvelle teneur selon le ch. I
+de l’O du 25 oct. 1995 (RO 1995 4869).
+Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
+Abrogée par le ch. I de l’O du 21 avril 1993 (RO 1993 1460). Nouvelle teneur selon le
+ch. I de l’O du 25 fév. 1998 (RO 1998 860).
+Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 1769).
+Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
+Abrogée par le ch. I de l’O du 16 oct. 1991 (RO 1991 2236).
+Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
+(RO 2002 1769).
+Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
+
+Limitation du nombre des étrangers
+
+823.21
+
+g.129 décisions relatives à la notion d’activité lucrative (art. 41, al. 2);
+h. et i. ...130
 
 Section 5
 
@@ -1618,44 +1646,13 @@ Autorités cantonales de police des étrangers
 Les autorités cantonales de police des étrangers sont compétentes en matière d’octroi
 et de prolongation d’autorisations. Elles ne peuvent délivrer des autorisations à des
 étrangers exerçant une activité lucrative qu’au vu de la décision préalable ou de
-l’avis de l’office de l’emploi. Est réservée l’approbation de l’ODM.130
-121
-122
-123
-124
-125
-126
-127
-128
-129
-130
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
-Abrogée par le ch. I de l’O du 21 avril 1993 (RO 1993 1460). Nouvelle teneur selon le
-ch. I de l’O du 25 fév. 1998 (RO 1998 860).
-Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 1769).
-Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
-Abrogée par le ch. I de l’O du 16 oct. 1991 (RO 1991 2236).
-Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
-(RO 2002 1769).
-Abrogée par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
-Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
-Abrogées par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
-
-Limitation du nombre des étrangers
-
+l’avis de l’office de l’emploi. Est réservée l’approbation de l’ODM.131
 Art. 52
-
-823.21
 
 ODM
 
 L’ODM est compétent en matière:
-a.131 d’exceptions aux mesures de limitation du nombre des étrangers selon
+a.132 d’exceptions aux mesures de limitation du nombre des étrangers selon
 l’art. 13, let. b, f, et l;
 b.
 
@@ -1680,26 +1677,31 @@ Art. 53
 ordonnance.
 2 Le Département fédéral de justice et police est autorité de recours pour les déci-
 
-sions de première instance de l’ODM.132
-3 La procédure des autorités cantonales est régie par le droit cantonal. La procédure
+sions de première instance de l’ODM.133
 
-des autorités fédérales est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative133 et la loi fédérale d’organisation judiciaire du 16 décembre
-1943134.
-4 L’employeur a également qualité pour recourir.
-
+129
+130
 131
+132
 
+Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
+Abrogées par le ch. I de l’O du 23 mai 2001 (RO 2002 1769).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
 Nouvelle teneur selon le ch. I de l’O du 23 mai 2001, en vigueur depuis le 1er juin 2002
 (RO 2002 1769).
-132 Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
-133 RS 172.021
-134 RS 173.110
+133 Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
 
 23
 
 823.21
 
 Marché du travail et possibilités de travail
+
+3 La procédure des autorités cantonales est régie par le droit cantonal. La procédure
+
+des autorités fédérales est régie par la loi fédérale du 20 décembre 1968 sur la procédure administrative134 et la loi fédérale d’organisation judiciaire du 16 décembre
+1943135.
+4 L’employeur a également qualité pour recourir.
 
 Chapitre 7
 
@@ -1730,7 +1732,7 @@ Chapitre 8
 
 Dispositions finales
 
-Art. 56135
+Art. 56136
 
 Surveillance
 
@@ -1741,6 +1743,7 @@ Abrogation et modification du droit en vigueur
 
 1 Sont abrogées:
 
+134
 135
 136
 137
@@ -1750,36 +1753,37 @@ Abrogation et modification du droit en vigueur
 
 1.
 
-l’ordonnance du 26 octobre 1983136 limitant le nombre des étrangers qui
+l’ordonnance du 26 octobre 1983137 limitant le nombre des étrangers qui
 exercent une activité lucrative;
 
 2.
 
-l’ordonnance du Département fédéral de l’économie du 26 octobre 1983137
+l’ordonnance du Département fédéral de l’économie du 26 octobre 1983138
 limitant le nombre des étrangers qui exercent une activité lucrative;
+
+RS 172.021
+RS 173.110
+Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
+[RO 1983 1446, 1985 1590, 1986 4 ch. I 7]
+[RO 1983 1463]
+
+Limitation du nombre des étrangers
+
+823.21
 
 3.
 
 l’ordonnance du Département fédéral de justice et police du 26 octobre
-1983138 limitant le nombre des étrangers;
-
-Nouvelle teneur selon le ch. I de l’O du 25 fév. 1998 (RO 1998 860).
-[RO 1983 1446, 1985 1590, 1986 4 ch. I 7]
-[RO 1983 1463]
-[RO 1983 1438, 1984 1192]
-
-Limitation du nombre des étrangers
+1983139 limitant le nombre des étrangers;
 
 4.
 
-823.21
-
-l’ordonnance du Département fédéral de justice et police du 21 mars 1949139
+l’ordonnance du Département fédéral de justice et police du 21 mars 1949140
 concernant le changement de place des travailleurs étrangers.
 
-5.140 l’arrêté du Conseil fédéral du 17 mai 1949 141 concernant la révocabilité des
+5.141 l’arrêté du Conseil fédéral du 17 mai 1949 142 concernant la révocabilité des
 autorisations de séjour accordées aux travailleurs étrangers.
-2 Le règlement d’exécution du 1er mars 1949142 de la LSEE est modifié comme il
+2 Le règlement d’exécution du 1er mars 1949143 de la LSEE est modifié comme il
 suit:
 
 Suppression d’une expression
@@ -1790,10 +1794,10 @@ Abrogé
 Art. 13, al. 4
 ...
 Art. 18, al. 7, et 24, al. 1 et 2
-Abrogés143
-3 ...144
+Abrogés144
+3 ...145
 
-Art. 58145
+Art. 58146
 
 Dispositions transitoires
 
@@ -1801,13 +1805,9 @@ Dispositions transitoires
 
 pair en provenance des Etats-Unis, du Canada, d’Australie et de Nouvelle-Zélande,
 en relation avec l’art 8, al. 3, jusqu’à l’entrée en vigueur des réglementations bilatérales pertinentes.
-2 Entre la date de la signature du protocole additionnel du 25 octobre 2004146 à
+2 Entre la date de la signature du protocole additionnel du 25 octobre 2004147 à
 
 l’accord sur la libre circulation des personnes et son entrée en vigueur, mais au plus
-jusqu’au 31 octobre 2006, une autorisation de séjour de courte durée selon l’art. 20
-peut être octroyée aux ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de
-Pologne, de Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République
-tchèque par dérogation aux conditions visées à l’art. 8, al. 3, pour autant qu’il existe
 139
 140
 141
@@ -1816,7 +1816,9 @@ tchèque par dérogation aux conditions visées à l’art. 8, al. 3, pour autan
 144
 145
 146
+147
 
+[RO 1983 1438, 1984 1192]
 [RO 1972 204, 1984 ch. I 4]
 Introduit par le ch. I de l’O du 18 oct. 1989 (RO 1989 2234).
 [RO 1949 456]
@@ -1834,8 +1836,12 @@ FF 2004 5573
 
 Marché du travail et possibilités de travail
 
+jusqu’au 31 octobre 2006, une autorisation de séjour de courte durée selon l’art. 20
+peut être octroyée aux ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de
+Pologne, de Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République
+tchèque par dérogation aux conditions visées à l’art. 8, al. 3, pour autant qu’il existe
 un besoin avéré dans les différentes branches. Dans ces cas, les exceptions aux
-nombres maximums prévues à l’art. 13, let. d, ne s’appliquent pas.147
+nombres maximums prévues à l’art. 13, let. d, ne s’appliquent pas.148
 3 Les ressortissants des Etats mentionnés à l’al. 2 sont soumis à des nombres maxi-
 
 mums fédéraux spéciaux:
@@ -1849,7 +1855,7 @@ b.
 
 autorisation de courte durée (art. 21):
 
-2500.148
+2500.149
 
 Art. 59
 
@@ -1857,11 +1863,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er novembre 1986.
 
-147
+148
 
 Introduit par le ch. I de l’O du 20 oct. 2004 (RO 2004 4389). Nouvelle teneur selon le
 ch. I de l’O du 26 oct. 2005 (RO 2005 4841).
-148 Introduit par le ch. I de l’O du 20 oct. 2004 (RO 2004 4389).
+149 Introduit par le ch. I de l’O du 20 oct. 2004 (RO 2004 4389).
 
 26
 
@@ -1869,7 +1875,7 @@ ch. I de l’O du 26 oct. 2005 (RO 2005 4841).
 
 Limitation du nombre des étrangers
 
-Appendice 1149
+Appendice 1150
 (art. 14 et 15)
 1 Le nombre maximum des autorisations à l’année initiales permettant d’exercer une
 
@@ -1939,15 +1945,15 @@ Nombre maximum pour la Confédération: 2000
 2 Les nombres maximums sont valables du 1er novembre 2005 au 31 octobre 2006.
 3 S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
 
-modification du 20 octobre 2004150 de l’ordonnance du Conseil fédéral pourront être
+modification du 20 octobre 2004151 de l’ordonnance du Conseil fédéral pourront être
 utilisés ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
 4 Les ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de Pologne, de
 
 Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République tchèque sont
 soumis aux nombres maximums spéciaux visés à l’art. 58, al. 3.
 
-149
 150
+151
 
 Nouvelle teneur selon le ch. II de l’O du 26 oct. 2005 (RO 2005 4841).
 RO 2004 4389
@@ -1958,7 +1964,7 @@ RO 2004 4389
 
 Marché du travail et possibilités de travail
 
-Appendice 2151
+Appendice 2152
 (art. 20 et 21)
 1 Le nombre maximum des autorisations pour des séjours de courte durée est fixé
 
@@ -2028,15 +2034,15 @@ Nombre maximum pour la Confédération: 2500
 2 Les nombres maximums sont valables du 1er novembre 2005 au 31 octobre 2006.
 3 S’ils ne sont pas encore épuisés, les nombres maximums fixés conformément à la
 
-modification du 20 octobre 2004152 de l’ordonnance du Conseil fédéral pourront être
+modification du 20 octobre 2004153 de l’ordonnance du Conseil fédéral pourront être
 utilisés ultérieurement. Ils seront imputés sur le nombre maximum de la Confédération (al. 1, let. b).
 4 Les ressortissants d’Estonie, de Lettonie, de Lituanie, de Malte, de Pologne, de
 
 Slovénie, de Hongrie, de Chypre, de Slovaquie et de la République tchèque sont
 soumis aux nombres maximums spéciaux visés à l’art. 58, al. 3.
 
-151
 152
+153
 
 28
 
@@ -2046,10 +2052,10 @@ RO 2004 4389
 Limitation du nombre des étrangers
 
 823.21
-Appendice 3153
+Appendice 3154
 (art. 20 et 21)
 
-153
+154
 
 Abrogée par le ch. II al. 2 de l’O du 23 mai 2001 (RO 2002 1769).
 

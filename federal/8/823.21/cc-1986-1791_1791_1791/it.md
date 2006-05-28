@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791"
 title: "Ordinanza del 6 ottobre 1986 che limita l'effettivo degli stranieri (OLS)"
 short: "OLS"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20060401-it-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1791_1791_1791/20060529/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1791_1791_1791-20060529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ che limita l’effettivo degli stranieri
 823.21
 
 (OLS)
-del 6 ottobre 1986 (Stato 28 marzo 2006)
+del 6 ottobre 1986 (Stato 23 maggio 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 18 capoverso 4 e 25 capoverso 1 della legge federale del
@@ -1417,14 +1417,16 @@ rogare eccezionalmente prima della scadenza la validità di una decisione110.
 Sezione 2:
 Controllo dei permessi da parte dell’UFM
 Art. 47111
-1 L’UFM effettua, conformemente all’ordinanza del 23 novembre 1994112 sul Registro centrale degli stranieri (RCS), un controllo automatizzato delle decisioni d’entrata e dei permessi di dimora.
-2 Controlla segnatamente il rispetto dei contingenti massimi.113
+1 L’UFM effettua, conformemente all’ordinanza del 12 aprile 2006112 concernente il
+sistema d’informazione centrale sulla migrazione (ordinanza SIMIC), un controllo
+automatizzato delle decisioni d’entrata e dei permessi di dimora.113
+2 Controlla segnatamente il rispetto dei contingenti massimi.114
 3 L’assicurazione di rilascio di un permesso di dimora e l’autorizzazione a rilasciare
 
-un visto devono essere allestite con l’ausilio del RCS.114
+un visto devono essere allestite con l’ausilio del SIMIC.115
 4 L’assicurazione di rilascio di un permesso di dimora è valida soltanto se allestita su
 
-carta di sicurezza approvata dall’UFM.115
+carta di sicurezza approvata dall’UFM.116
 
 Sezione 3: Obbligo di informare le autorità
 Art. 48
@@ -1442,9 +1444,8 @@ Autorità preposte al mercato del lavoro
 
 1 Le autorità cantonali preposte al mercato del lavoro sono competenti per:
 
-a.116 le decisioni relative ai permessi computati sui contingenti cantonali per
+a.117 le decisioni relative ai permessi computati sui contingenti cantonali per
 dimoranti annuali (art. 14) e dimoranti temporanei (art. 20);
-
 110
 111
 112
@@ -1452,13 +1453,14 @@ dimoranti annuali (art. 14) e dimoranti temporanei (art. 20);
 
 RU 1987 518
 Nuovo testo giusta il n. I dell’O del 25 ott. 1995 (RU 1995 4869).
-RS 142.215
-Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
+RS 142.513
+Nuovo testo giusta il n. 12 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
+114 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
 (RU 2002 1769).
-114 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2410).
-115 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2410).
-116 Introdotta dal n. I dell’O del 18 ott. 1989 (RU 1989 2234). Nuovo testo giusta il n. I dell’O
-del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002 1769).
+115 Nuovo testo giusta il n. 12 dell'all. 3 all'O del 12 apr. 2006 concernente il sistema
+d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RS 142.513).
+116 Nuovo testo giusta il n. I dell’O del 22 ott. 1997 (RU 1997 2410).
 
 20
 
@@ -1466,9 +1468,9 @@ Limitazione dell'effettivo degli stranieri – O
 
 823.21
 
-a.bis ...117
-a.ter ...118
-b.119 la fissazione per locale dei contingenti per le ballerine di cabaret, d’intesa
+a.bis ...118
+a.ter ...119
+b.120 la fissazione per locale dei contingenti per le ballerine di cabaret, d’intesa
 con le autorità cantonali di polizia degli stranieri (art. 20 cpv. 4);
 c.
 
@@ -1497,26 +1499,25 @@ Art. 50
 
 UFM
 
-L’UFM è competente per:120
-a.121 l’approvazione dei contingenti per locale di ballerine di cabaret (art. 20
+L’UFM è competente per:121
+a.122 l’approvazione dei contingenti per locale di ballerine di cabaret (art. 20
 cpv. 4);
-b.122 le decisioni relative ai permessi computati sui contingenti massimi per praticanti (art. 22);
+b.123 le decisioni relative ai permessi computati sui contingenti massimi per praticanti (art. 22);
 c.
-
-...123
-
-d.
 
 ...124
 
-e.125 le decisioni sulla proroga di permessi per praticanti (art. 22 e 25 cpv. 5);
+d.
+
+...125
+
+e.126 le decisioni sulla proroga di permessi per praticanti (art. 22 e 25 cpv. 5);
 f.
 
-...126
+...127
 
-g.127 le decisioni sulla nozione di attività lucrativa (art. 41 cpv. 2);
-h. e i. ...128
-
+g.128 le decisioni sulla nozione di attività lucrativa (art. 41 cpv. 2);
+h. e i. ...129
 117
 118
 119
@@ -1529,7 +1530,10 @@ h. e i. ...128
 126
 127
 128
+129
 
+Introdotta dal n. I dell’O del 18 ott. 1989 (RU 1989 2234). Nuovo testo giusta il n. I dell’O
+del 23 mag. 2001, in vigore dal 1° giu. 2002 (RU 2002 1769).
 Lett. a originaria. Abrogata dal n. I dell’O del 23 mag. 2001 (RU 2002 1769).
 Introdotta dal n. I dell’O del 24 ott. 1990 (RU 1990 1720). Abrogata dal n. I dell’O del
 23 mag. 2001 (RU 2002 1769).
@@ -1560,13 +1564,13 @@ Art. 51
 Autorità cantonali di polizia degli stranieri
 
 Le autorità cantonali di polizia degli stranieri sono competenti per il rilascio e la proroga dei permessi. Possono rilasciare permessi a stranieri che esercitano un’attività
-lucrativa unicamente dopo aver avuto la decisione di massimi o il preavviso dell’autorità preposta al mercato del lavoro. È salva l’approvazione dell’UFM.129
+lucrativa unicamente dopo aver avuto la decisione di massimi o il preavviso dell’autorità preposta al mercato del lavoro. È salva l’approvazione dell’UFM.130
 Art. 52
 
 UFM
 
 L’UFM è competente per:
-a.130 le deroghe alle misure limitative giusta l’articolo 13 lettere b, f, ed l;
+a.131 le deroghe alle misure limitative giusta l’articolo 13 lettere b, f, ed l;
 b.
 
 l’approvazione per permessi annuali rilasciati la prima volta e le proroghe
@@ -1588,23 +1592,23 @@ Art. 53
 ricorso.
 2 L’autorità di ricorso per le decisioni di prima istanza dell’UFM è il Dipartimento
 
-federale di giustizia e polizia.131
+federale di giustizia e polizia.132
 3 La procedura delle autorità cantonali è retta dal diritto cantonale. La procedura
 
-delle autorità federali è retta dalla legge federale del 20 dicembre 1968132 sulla
-procedura amministrativa e dalla legge federale del 16 dicembre 1943133
+delle autorità federali è retta dalla legge federale del 20 dicembre 1968133 sulla
+procedura amministrativa e dalla legge federale del 16 dicembre 1943134
 sull’organizzazione giudiziaria.
 4 Anche il datore di lavoro ha diritto di ricorrere.
 
-129
 130
+131
 
 Nuovo testo del per. giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
 (RU 2002 1769).
-131 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
-132 RS 172.021
-133 RS 173.110
+132 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
+133 RS 172.021
+134 RS 173.110
 
 22
 
@@ -1634,7 +1638,7 @@ zioni.
 carico del datore di lavoro. Ove questi non si conformi all’obbligo, l’autorità competente, se anticipa le spese, ha diritto di regresso verso il datore di lavoro.
 
 Capitolo 8: Disposizioni finali
-Art. 56134
+Art. 56135
 
 Vigilanza
 
@@ -1645,30 +1649,30 @@ Abrogazione e modificazioni
 
 1 Sono abrogati:
 
-134
 135
 136
 137
 138
+139
 
 1.
 
-L’ordinanza del 26 ottobre 1983135 che limita l’effettivo degli stranieri esercitanti un’attività lucrativa;
+L’ordinanza del 26 ottobre 1983136 che limita l’effettivo degli stranieri esercitanti un’attività lucrativa;
 
 2.
 
-L’ordinanza del Dipartimento federale dell’economia del 26 ottobre 1983136
+L’ordinanza del Dipartimento federale dell’economia del 26 ottobre 1983137
 che limita l’effettivo degli stranieri esercitanti un’attività lucrativa;
 
 3.
 
 L’ordinanza del Dipartimento federale di giustizia e polizia del 26 ottobre
-1983137 che limita l’effettivo degli stranieri;
+1983138 che limita l’effettivo degli stranieri;
 
 4.
 
 L’ordinanza del Dipartimento federale di giustizia e polizia del 21 marzo
-1949138 concernente il cambiamento di posto dei lavoratori stranieri;
+1949139 concernente il cambiamento di posto dei lavoratori stranieri;
 
 Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 [RU 1983 1446, 1985 1590, 1986 4 n. I 7]
@@ -1682,8 +1686,8 @@ Nuovo testo giusta il n. I dell’O del 25 feb. 1998 (RU 1998 860).
 
 Mercato del lavoro e occasioni di lavoro
 
-5.139 Il decreto del Consiglio federale del 17 maggio 1949140 concernente la revocabilità dei permessi di dimora concessi ai lavoratori stranieri.
-2 L’ordinanza d’esecuzione del 1° marzo 1949141 della LDDS è modificata come
+5.140 Il decreto del Consiglio federale del 17 maggio 1949141 concernente la revocabilità dei permessi di dimora concessi ai lavoratori stranieri.
+2 L’ordinanza d’esecuzione del 1° marzo 1949142 della LDDS è modificata come
 
 segue:
 Soppressione di un termine
@@ -1695,10 +1699,10 @@ Abrogato
 Art. 13 cpv. 4
 ...
 Art. 18 cpv. 7 e art. 24 cpv. 1 e 2
-Abrogati142
-3...143
+Abrogati143
+3...144
 
-Art. 58144
+Art. 58145
 
 Disposizioni transitorie
 
@@ -1707,16 +1711,16 @@ Disposizioni transitorie
 Nuova Zelanda possono essere rilasciati permessi giusta l’articolo 20 capoverso 1 in
 combinazione con l’articolo 8 capoverso 3 fino all’entrata in vigore delle pertinenti
 regolamentazioni bilaterali.
-2 Dopo la firma del protocollo aggiuntivo del 25 ottobre 2004145 all’Accordo sulla
+2 Dopo la firma del protocollo aggiuntivo del 25 ottobre 2004146 all’Accordo sulla
 libera circolazione delle persone e fino all’entrata in vigore dello stesso, ma al massimo fino al 31 ottobre 2006, per il rilascio di permessi di breve durata giusta
 l’articolo 20 a cittadini di Cipro, Estonia, Lettonia, Lituania, Malta, Polonia, Repubblica ceca, Repubblica slovacca, Slovenia e Ungheria può essere derogato ai presupposti di cui all’articolo 8 capoverso 3, purché in singoli settori sussista un dimostrato
-fabbisogno di manodopera. In questi casi non è applicabile l’esclusione dal contingente giusta l’articolo 13 lettera d.146
-139
+fabbisogno di manodopera. In questi casi non è applicabile l’esclusione dal contingente giusta l’articolo 13 lettera d.147
 140
 141
 142
 143
 144
+145
 
 Introdotto dal n. I dell’O del 18 ott. 1989 (RU 1989 2234).
 [RU 1949 458]
@@ -1725,8 +1729,8 @@ Nuovo testo giusta il n. I dell’O del 18 ott. 1989 (RU 1989 2234).
 Abrogato dal n. I dell’O del 21 apr. 1993 (RU 1993 1460).
 Nuovo testo giusta il n. I dell’O del 23 mag. 2001, in vigore dal 1° giu. 2002
 (RU 2002 1769).
-145 FF 2004 5253
-146 Introdotto dal n. I dell’O del 20 ott. 2004 (RU 2004 4389). Nuovo testo giusta il n. I
+146 FF 2004 5253
+147 Introdotto dal n. I dell’O del 20 ott. 2004 (RU 2004 4389). Nuovo testo giusta il n. I
 dell’O del 26 ott. 2005 (RU 2005 4841).
 
 24
@@ -1748,7 +1752,7 @@ b.
 
 permessi di breve durata (art. 21):
 
-2500.147
+2500.148
 
 Art. 59
 
@@ -1756,7 +1760,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 1986.
 
-147
+148
 
 Introdotto dal n. I dell’O del 20 ott. 2004 (RU 2004 4389).
 
@@ -1766,7 +1770,7 @@ Introdotto dal n. I dell’O del 20 ott. 2004 (RU 2004 4389).
 
 Mercato del lavoro e occasioni di lavoro
 
-Allegato 1148
+Allegato 1149
 (art. 14 e 15)
 1 I contingenti dei permessi annuali iniziali per l’esercizio di un’attività lucrativa
 
@@ -1833,7 +1837,7 @@ b.
 Contingente a disposizione della Confederazione: 2000
 
 2 I contingenti sono validi dal 1° novembre 2005 al 31 ottobre 2006.
-3 I contingenti liberati in virtù della modifica del 20 ottobre 2004149 dell’ordinanza
+3 I contingenti liberati in virtù della modifica del 20 ottobre 2004150 dell’ordinanza
 
 del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
 Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
@@ -1842,8 +1846,8 @@ Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
 ceca, Repubblica slovacca, Slovenia e Ungheria vigono i contingenti speciali di cui
 all’articolo 58 capoverso 3.
 
-148
 149
+150
 
 26
 
@@ -1854,7 +1858,7 @@ RU 2004 4389
 
 Limitazione dell'effettivo degli stranieri – O
 
-Allegato 2150
+Allegato 2151
 (art. 20 e 21)
 1 I contingenti dei permessi per dimoranti temporanei sono stabiliti complessiva-
 
@@ -1921,7 +1925,7 @@ b.
 Contingente a disposizione della Confederazione: 2500
 
 2 I contingenti sono validi dal 1° novembre 2005 al 31 ottobre 2006.
-3 I contingenti liberati in virtù della modifica del 20 ottobre 2004151 dell’ordinanza
+3 I contingenti liberati in virtù della modifica del 20 ottobre 2004152 dell’ordinanza
 
 del Consiglio federale, ma non ancora esauriti, possono continuare a essere utilizzati.
 Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
@@ -1930,8 +1934,8 @@ Essi sono computati sul contingente della Confederazione (cpv. 1 lett. b).
 ceca, Repubblica slovacca, Slovenia e Ungheria vigono i contingenti speciali di cui
 all’articolo 58 capoverso 3.
 
-150
 151
+152
 
 Nuovo testo giusta il n. II dell’O del 26 ott. 2005 (RU 2005 4841).
 RU 2004 4389
@@ -1942,10 +1946,10 @@ RU 2004 4389
 
 Mercato del lavoro e occasioni di lavoro
 
-Allegato 3152
+Allegato 3153
 (art. 20 e 21)
 
-152
+153
 
 28
 
