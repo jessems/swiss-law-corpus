@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Verordnung vom 25. August 2004 über die Meldestelle für Geldwäscherei (MGwV)"
 short: "MGwV"
 lang: "de"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20041001-de-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20060529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 955.23
 
 (MGwV)
-vom 25. August 2004 (Stand am 21. September 2004)
+vom 25. August 2004 (Stand am 23. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Geldwäschereigesetz vom 10. Oktober 19971 (GwG)
@@ -83,8 +83,9 @@ Geldwäscherei, des organisierten Verbrechens und der Terrorismusfinanzierung (G
 
 f.
 
-wertet sie die Daten über die Geldwäscherei, das organisierte Verbrchen und
-die Terrorismusfinanzierung aus und erstellt dazu eine anonymisierte Statistik.
+wertet sie die Daten über die Geldwäscherei, das organisierte Verbrechen
+und die Terrorismusfinanzierung aus und erstellt dazu eine anonymisierte
+Statistik.
 
 2. Kapitel: Bearbeitung von Meldungen und Anzeigen
 1. Abschnitt: Registrierung
@@ -191,7 +192,7 @@ die Meldestelle die verschiedenen Geschäftsverbindungen separat behandeln.
 3 Die Meldestelle bestätigt den Eingang einer Meldung oder Anzeige unverzüglich
 
 und gibt die Frist an, während der die Vermögenssperre nach Artikel 10 Absatz 2
-GwG aufrecht erhalten bleibt.
+GwG aufrechterhalten bleibt.
 
 2. Abschnitt: Überprüfung und Abklärungen
 Art. 5
@@ -207,10 +208,7 @@ a.
 
 automatisiertes Fahndungssystem RIPOL;
 
-b.
-
-automatisiertes Personenregistratursystem AUPER;
-
+b.5 Zentrales Migrationsinformationssystem (ZEMIS);
 c.
 
 informatisiertes Personennachweis-, Aktennachweis- und Verwaltungssystem IPAS;
@@ -226,19 +224,24 @@ vollautomatisiertes Strafregister VOSTRA.
 2 Der Inhaber der Datensammlung kann die Meldestelle ermächtigen, auf weitere
 
 Daten zuzugreifen.
+
+5
+
+Fassung gemäss Anhang 3 Ziff. 14 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
+
+3
+
+955.23
 Art. 6
+
+Geldwäscherei
 
 Informationsbeschaffung
 
 Zur Erfüllung ihrer gesetzlichen Aufgaben kann die Meldestelle sich die in Artikel 3
 Buchstaben a–e ZentG aufgelisteten Informationen beschaffen.
-
-3
-
-955.23
 Art. 7
-
-Geldwäscherei
 
 Zusammenarbeit mit Behörden und Ämtern
 
@@ -294,13 +297,6 @@ richten, sofern keine besonderen Umstände dagegensprechen.
 
 die Angelegenheit einer Strafverfolgungsbehörde übertragen worden ist,
 dürfen dem Finanzintermediär ohne deren vorausgehende Einwilligung keine Informationen weitergeben werden.
-Art. 10
-
-Benachrichtigung der Aufsichtsbehörden
-
-1 Die Meldestelle kann die spezialgesetzlichen Aufsichtsbehörden und die Kontroll-
-
-stelle für die Bekämpfung der Geldwäscherei über die eingeleiteten Schritte unterrichten, wenn die Anzeige im Sinne von Artikel 2 Buchstaben b–d von ihnen ausging.
 
 4
 
@@ -308,11 +304,18 @@ stelle für die Bekämpfung der Geldwäscherei über die eingeleiteten Schritte 
 
 Meldestelle
 
+Art. 10
+
+Benachrichtigung der Aufsichtsbehörden
+
+1 Die Meldestelle kann die spezialgesetzlichen Aufsichtsbehörden und die Kontroll-
+
+stelle für die Bekämpfung der Geldwäscherei über die eingeleiteten Schritte unterrichten, wenn die Anzeige im Sinne von Artikel 2 Buchstaben b–d von ihnen ausging.
 2 Stellt die Meldestelle fest, dass ein Finanzintermediär seine Sorgfaltspflicht oder
 
 seine Pflichten bei Geldwäschereiverdacht verletzt hat, so kann sie nach Artikel 29
 Absatz 1 GwG der zuständigen Aufsichtsbehörde unaufgefordert die folgenden
-Informationen bekanntgeben:
+Informationen bekannt geben:
 a.
 
 Name des Finanzintermediärs, der die Meldung gemacht hat;
@@ -380,17 +383,16 @@ spezialgesetzliche Aufsichtsbehörden nach Artikel 12 GwG;
 d.
 
 Kontrollstelle für die Bekämpfung der Geldwäscherei.
+5
+
+955.23
+
+Geldwäscherei
 
 2 Hat die Meldestelle Kenntnis, dass bereits eine Strafverfolgungsbehörde gegen im
 
 entsprechenden Ersuchen erwähnte Personen ermittelt, so verweist sie die ersuchende Behörde für weitere Informationen an diese Strafverfolgungsbehörde.
-
-5
-
-955.23
 Art. 13
-
-Geldwäscherei
 
 Ausländische Behörden
 
@@ -468,14 +470,14 @@ d.
 Mitteilungen von Strafverfolgungsbehörden des Bundes und der Kantone
 nach Artikel 29 Absatz 2 GwG;
 
+955.23
+
+Meldestelle
+
 e.
 
 Mitteilungen, die nach den Artikeln 4 und 8 Absatz 1 ZentG erstattet werden, sofern diese der Erfüllung der gesetzlichen Aufgaben der Meldestelle
 dienen;
-
-955.23
-
-Meldestelle
 
 f.
 
@@ -523,7 +525,7 @@ b.
 
 Personen und Gesellschaften, gegen die der begründete Verdacht besteht,
 dass sie einer kriminellen Organisation im Sinne von Artikel 260ter angehören oder die Finanzierung des Terrorismus im Sinne von Artikel 260quinquies
-StGB5 unterstützen;
+StGB6 unterstützen;
 
 c.
 
@@ -540,7 +542,7 @@ Chiffrierung
 
 Die Übertragung von Daten des GEWA muss während des gesamten Übertragungsvorganges in chiffrierter Form erfolgen.
 
-5
+6
 
 SR 311.0
 
@@ -599,9 +601,9 @@ Art. 19
 
 Datensicherheit und Protokollierung
 
-1 Für die Datensicherheit gelten die Verordnung vom 14. Juni 19936 zum Bundes-
+1 Für die Datensicherheit gelten die Verordnung vom 14. Juni 19937 zum Bundes-
 
-gesetz über den Datenschutz und die Bundesinformatikverordnung vom 26. September 20037.
+gesetz über den Datenschutz und die Bundesinformatikverordnung vom 26. September 20038.
 2 Das Bundesamt für Polizei regelt in einem Datenbearbeitungsreglement die orga-
 
 nisatorischen und technischen Massnahmen, die unbefugtes Bearbeiten der Daten
@@ -612,15 +614,15 @@ Zugriff auf das GEWA
 
 1 Zugriff auf das GEWA haben mittels eines Online-Abrufverfahrens:
 
-6
 7
+8
 
 8
 
 a.
 
 die Polizei- und Strafverfolgungsbehörden des Bundes und der Kantone,
-deren gesetzliche Aufgabe der Kampf gegen die Geldwäscherei, das organisierte Verbrechen und die Terrorismusfinanzierung ist: im im Rahmen von
+deren gesetzliche Aufgabe der Kampf gegen die Geldwäscherei, das organisierte Verbrechen und die Terrorismusfinanzierung ist: im Rahmen von
 Voruntersuchungen und von gerichtspolizeilichen Ermittlungen;
 
 b.
@@ -776,7 +778,7 @@ einzeln gelöscht.
 
 Meldestelle
 
-2 Ist eine Personen unter mehreren Einträgen erfasst, löscht die Meldestelle lediglich
+2 Ist eine Person unter mehreren Einträgen erfasst, löscht die Meldestelle lediglich
 
 diejenigen Daten, deren Aufbewahrungsfrist abgelaufen ist. Die personenbezogenen
 Daten werden gleichzeitig mit dem letzten die Person betreffenden Eintrag gelöscht.
@@ -785,15 +787,15 @@ Art. 29
 Übergabe der Daten und der Dokumente an das Bundesarchiv
 
 Die Ablieferung von Daten und Unterlagen der Meldestelle an das Bundesarchiv
-richtet sich nach dem Archivierungsgesetz vom 26. Juni 19988 und nach seinen
-Ausführungsvorschriften9.
+richtet sich nach dem Archivierungsgesetz vom 26. Juni 19989 und nach seinen
+Ausführungsvorschriften10.
 
 7. Kapitel: Schlussbestimmungen
 Art. 30
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 16. März 199810 über die Meldestelle für Geldwäscherei wird
+Die Verordnung vom 16. März 199811 über die Meldestelle für Geldwäscherei wird
 aufgehoben.
 Art. 31
 
@@ -802,9 +804,9 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Oktober 2004 in Kraft und gilt bis zum 31. Dezember
 2006.
 
-8
 9
 10
+11
 
 SR 152.1
 SR 152.11/.22
@@ -1007,14 +1009,15 @@ Name
 
 Vorname
 
-4.
-
-Geburtsdatum
 13
 
 955.23
 
 Geldwäscherei
+
+4.
+
+Geburtsdatum
 
 5.
 
@@ -3134,7 +3137,7 @@ Geldwäscherei
 Bundesamt für Polizei, Meldestelle für Geldwäscherei
 Bundesamt für Polizei, Bundeskriminalpolizei
 Bundesamt für Polizei, Dienst für Analyse und Prävention
-Bundesamt für Polizei, Datenschutzberaterr
+Bundesamt für Polizei, Datenschutzberater
 Bundesanwaltschaft
 Eidgenössisches Untersuchungsrichteramt
 Eidgenössische Bankenkommission
