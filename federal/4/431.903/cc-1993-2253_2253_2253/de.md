@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV)"
 short: "BURV"
 lang: "de"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20040801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20040801-de-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20060529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 
 431.903
 
-vom 30. Juni 1993 (Stand am 13. Juli 2004)
+vom 30. Juni 1993 (Stand am 23. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 19921,
@@ -119,7 +119,7 @@ für die Landwirtschaftsbetriebe: die Zahl der Grossvieheinheiten, Angaben
 über die Bodennutzung, den Beruf und das Alter des Betriebsleiters;
 
 m.2 für die öffentlichen Forstbetriebe: die Waldfläche.
-3 Im weiteren können von den Unternehmen und Betrieben folgende Daten aufge-
+3 Im Weiteren können von den Unternehmen und Betrieben folgende Daten aufge-
 
 nommen werden:
 a.
@@ -311,13 +311,12 @@ Weitergabe der Daten zu statistischen Zwecken
 
 Organen sowie den Kantonen und Gemeinden die Durchführung von statistischen
 Arbeiten zu ermöglichen, kann das Bundesamt nach Artikel 19 des Bundesstatistikgesetzes vom 9. Oktober 1992 die im BUR registrierten Daten, mit Ausnahme des
-Umsatzes, bekanntgeben.
+Umsatzes, bekannt geben.
 2 Das
 
 Bundesamt kann Name, Adresse, BUR-Nummer, Art der wirtschaftlichen
 Tätigkeit, Grössenklasse, Zugehörigkeit zu Produktions- und Planungszonen,
-Gebäudekoordinaten, Unternehmensstruktur sowie die Rechtsform von Unternehmen und Betrieben, Amtsstellen und Privaten nach Artikel 19 des Bundesstatistikgesetzes vom 9. Oktober 1992 bekanntgeben.13
-
+Gebäudekoordinaten, Unternehmensstruktur sowie die Rechtsform von Unternehmen und Betrieben, Amtsstellen und Privaten nach Artikel 19 des Bundesstatistikgesetzes vom 9. Oktober 1992 bekannt geben.13
 Art. 1014
 
 Weitergabe der Daten zu anderen Zwecken
@@ -382,7 +381,7 @@ Staatssekretariat für Wirtschaft (seco);
 
 c.
 
-Bundesamt für Zuwanderung, Integration und Auswanderung (IMES)17;
+Bundesamt für Migration (BFM)17;
 
 d.
 
@@ -420,8 +419,9 @@ m.23 Eidgenössische Alkoholverwaltung (EAV).
 SR 235.1
 Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1735).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde
-im ganzen Erlass vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Erlass vorgenommen.
 Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
 Fassung gemäss Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003
 (AS 2003 1989).
@@ -445,7 +445,7 @@ Statistik
 a.24 seco;
 b.
 
-IMES;
+BFM;
 
 c.
 
@@ -474,7 +474,7 @@ n.32 EAV;
 o.33 Eidgenössische Zollverwaltung (EZV);
 p.34 Kantonale Ausgleichskassen (KAK);
 q.35 Verbandsausgleichskassen (VAK);
-
+r.36 Schweizerische Nationalbank (SNB);
 24
 25
 26
@@ -487,6 +487,7 @@ q.35 Verbandsausgleichskassen (VAK);
 33
 34
 35
+36
 
 6
 
@@ -514,12 +515,13 @@ Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1735).
 Eingefügt durch Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
 (AS 2000 1735).
+Eingefügt durch Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
+(AS 2001 1703).
 
 Betriebs- und Unternehmensregister
 
 431.903
 
-r.36 Schweizerische Nationalbank (SNB);
 s.37 Eidgenössisches Büro für die Gleichstellung von Frau und Mann (EBG).
 3 Der Umfang des Zugriffs und der Berechtigung zur Datenbearbeitung im einzelnen
 
@@ -559,15 +561,21 @@ Löschungsrecht, richten sich nach den Bestimmungen des Bundesgesetzes vom
 
 2 Unrichtige Daten sind zu berichtigen.
 
-36
+Art. 1541
+
+Datensicherheit
+
+Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni
+199342 zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 26. September 200343.
 37
 38
 39
 
 40
+41
+42
+43
 
-Eingefügt durch Ziff. I der V vom 15. Juni 2001, in Kraft seit 1. Aug. 2001
-(AS 2001 1703).
 Eingefügt durch Ziff. I der V vom 25. Juni 2003, in Kraft seit 1. Aug. 2003
 (AS 2003 1989).
 Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
@@ -576,19 +584,17 @@ Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000
 Art. 23]. Siehe heute die V vom 25. Juni 2003 über die Gebühren und Entschädigungen
 für statistische Dienstleistungen von Verwaltungseinheiten des Bundes (SR 431.09).
 SR 235.1
+Fassung gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom 26. Sept. 2003
+(SR 172.010.58).
+SR 235.11
+SR 172.010.58
 
 7
 
 431.903
-Art. 1541
+Art. 16
 
 Statistik
-
-Datensicherheit
-
-Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni
-199342 zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 26. September 200343.
-Art. 16
 
 Strafbestimmungen
 
@@ -608,23 +614,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. August 1993 in Kraft.
 
-41
-42
-43
 44
 
 8
 
-Fassung gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom 26. Sept. 2003
-(SR 172.010.58).
-SR 235.11
-SR 172.010.58
 [AS 1988 2187, 1990 521]
-
-431.903
 
 Betriebs- und Unternehmensregister
 
+431.903
 Anhang45
 (Art. 5, 9, 10)
 
@@ -638,6 +636,7 @@ Wirtschaftssektoren
 In der jeweiligen Sprache alphabetisch aufgenommen:
 ALK
 BFE
+BFM
 BFS
 BLW
 BSV
@@ -648,7 +647,6 @@ EAV
 EBG
 ESTV
 EZV
-IMES
 IVI
 KAK
 KAS
@@ -667,6 +665,7 @@ WAA
 
 Anerkannte Arbeitslosenkassen
 Bundesamt für Energie
+Bundesamt für Migration
 Bundesamt für Statistik
 Bundesamt für Landwirtschaft
 Bundesamt für Sozialversicherung
@@ -678,7 +677,6 @@ Eidgenössische Alkoholverwaltung
 Eidgenössisches Büro für die Gleichstellung von Frau und Mann
 Eidgenössische Steuerverwaltung
 Eidgenössische Zollverwaltung
-Bundesamt für Zuwanderung, Integration und Auswanderung
 Institut für Viruskrankheiten und Immunprophylaxe
 Kantonale Ausgleichskassen
 Statistische Ämter (kantonale und kommunale)
@@ -694,8 +692,8 @@ System AGIS Agrarpolitisches Informationssystem (BLW)
 …
 System AVAM Arbeitsvermittlung und Arbeitsmarktstatistik (seco)
 
-Fassung gemäss Ziff. II der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
-(AS 2004 3373).
+Fassung gemäss Ziff. II der V vom 23. Juni 2004 (AS 2004 3373). Bereinigt gemäss
+Anhang 3 Ziff. 10 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
 
 9
 
@@ -719,7 +717,7 @@ D
 
 Statistik
 
-System ZAR Zentrales Ausländerregister (IMES)
+System ZEMIS Zentrales Migrationsinformationssystem (BFM)
 System Sonderabfälle (BUWAL)
 System Mehrwertsteuer-Register (ESTV)
 System STOLIS (ESTV)
@@ -864,7 +862,7 @@ A,D
 
 A,D
 
-IMES
+BFM
 
 A
 
@@ -1294,7 +1292,8 @@ des Registers
 
 Elektronische Adresse
 Gebäudekoordinaten
-Zugehörigkeit zu Produktionsund Planungszonen
+Zugehörigkeit zu Produktions- und
+Planungszonen
 Zahl der Lehrlinge
 Institutioneller Sektor
 Struktur der Unternehmen
@@ -1355,7 +1354,7 @@ A,D
 
 A,D
 
-IMES
+BFM
 
 A
 
@@ -1472,7 +1471,8 @@ des Registers
 
 Elektronische Adresse
 Gebäudekoordinaten
-Zugehörigkeit zu Produktionsund Planungszonen
+Zugehörigkeit zu Produktions- und
+Planungszonen
 Zahl der Lehrlinge
 Institutioneller Sektor
 Struktur der Unternehmen
