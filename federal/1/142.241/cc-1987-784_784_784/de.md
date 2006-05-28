@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/784_784_784"
 title: "Verordnung vom 20. Mai 1987 über die Gebühren zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer (Gebührenverordnung ANAG, GebV-ANAG)"
 short: "GebV-ANAG"
 lang: "de"
-version: "2004-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/784_784_784/20040601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-784_784_784-20040601-de-pdf-a.pdf"
+version: "2006-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/784_784_784/20060529/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-784_784_784-20060529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verordnung
 142.241
 
 (Gebührenverordnung ANAG)
-vom 20. Mai 1987 (Stand am 30. März 2004)
+vom 20. Mai 1987 (Stand am 23. Mai 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 1 Buchstabe c des Bundesgesetzes
@@ -319,7 +319,8 @@ zwölf Einzelgebühren.14
 
 4
 
-Eingefügt durch Art. 18 Ziff. 2 der V vom 21. Mai 2003 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.201).
+Eingefügt durch Art. 18 Ziff. 2 der V vom 21. Mai 2003 über die in die Schweiz
+entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (SR 823.201).
 Eingefügt durch Ziff. II 4 der V vom 18. Febr. 2004, in Kraft seit 1. Juni 2004
 (AS 2004 1569).
 Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
@@ -344,32 +345,31 @@ Art. 1318
 
 Bundesgebühren
 
-1 Die
-
-Gebühren des Bundesamtes für Zuwanderung, Integration und Auswanderung19 betragen:
-Fr.
+1 Die Gebühren des Bundesamtes für Migration19 betragen:
 
 a.
+
+Fr.
 
 für die Zustimmung zu einer Jahresbewilligung und zu einer Kurzaufenthalterbewilligung nach Artikel 42 Absatz 5 der Verordnung
 vom 6. Oktober 198620 über die Begrenzung der Zahl der Ausländer
 
-b.21
+80
 
-für die vorübergehende Einstellung einer Einreisesperre
+b.21 für die vorübergehende Einstellung einer Einreisesperre
+
+100
 
 c.22 für die vorzeitige Aufhebung einer Einreisesperre
 
-80
-100
 100
 
-2 Die
+2 Die Gebühr für Datenbearbeitungen im Zentralen Migrationsinformationssystem
 
-Gebühr für Datenbearbeitungen im Zentralen Ausländerregister ist in den
-Gebührensätzen nach Artikel 12 enthalten und wird vom Bundesamt für Zuwanderung, Integration und Auswanderung direkt bei den Kantonen erhoben. Sie beträgt
-höchstens 10 Franken pro Ausländer. Für die Berechnung der Gebühr durch das
-Bundesamt für Zuwanderung, Integration und Auswanderung sind massgebend:
+(ZEMIS) ist in den Gebührensätzen nach Artikel 12 enthalten und wird vom Bundesamt für Migration direkt bei den Kantonen erhoben.23 Sie beträgt höchstens 10
+Franken pro Ausländer. Für die Berechnung der Gebühr durch das Bundesamt für
+Migration sind massgebend:
+a.
 
 15
 16
@@ -380,17 +380,10 @@ Bundesamt für Zuwanderung, Integration und Auswanderung sind massgebend:
 20
 21
 22
-
-a.
+23
 
 die Bestände der ausländischen Wohnbevölkerung am 31. Dezember des
 Vorjahres und am 31. August des laufenden Jahres; und
-
-b.
-
-die jährlichen Kosten des Bundesamtes für Zuwanderung, Integration und
-Auswanderung für den Aufbau, den Betrieb und die Amortisation des Zentralen Ausländerregisters und für den Vollzug der Vorschriften des ANAG,
-sofern dafür keine besondere Gebühr nach dieser Verordnung vorgesehen ist.
 
 SR 0.142.112.681
 SR 0.632.31
@@ -398,35 +391,41 @@ Eingefügt durch Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3985).
 Fassung gemäss Ziff. I der V vom 20. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3985).
-Die Bezeichnung der Verwaltungseinheit wurde gemäss Art. 4a der Publikationsverordnung vom 15. Juni 1998 (SR 170.512.1) angepasst. Die Anpassung wurde im
-ganzen Erlass vorgenommen.
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 SR 823.21
 Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4331).
 Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4331).
+Fassung gemäss Anhang 3 Ziff. 3 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
 
 5
 
 142.241
-Art. 14
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+b.24 Die jährlichen Kosten des Bundesamtes für Migration für den Aufbau, den
+Betrieb und die Amortisation von ZEMIS und für den Vollzug der Vorschriften des Gesetzes, sofern dafür keine besondere Gebühr nach dieser Verordnung vorgesehen ist.
+Art. 14
+
 Gebühren für Arbeitgeber
 
-1 Die arbeitsmarktlichen Gebühren für Verfügungen des Bundesamtes für Zuwande-
+1 Die arbeitsmarktlichen Gebühren für Verfügungen des Bundesamtes für Migration
 
-rung, Integration und Auswanderung richten sich nach Artikel 13 der Verordnung
-vom 10. September 196923 über Kosten und Entschädigungen im Verwaltungsverfahren.24
+richten sich nach Artikel 13 der Verordnung vom 10. September 196925 über Kosten
+und Entschädigungen im Verwaltungsverfahren.26
 2 Gebühren
 
 für Verfügungen, die gestützt auf die Verordnung vom 6. Oktober
-198625 über die Begrenzung der Zahl der Ausländer ergehen und die sich an den
-Arbeitgeber richten, sind von diesem zu tragen.26
+198627 über die Begrenzung der Zahl der Ausländer ergehen und die sich an den
+Arbeitgeber richten, sind von diesem zu tragen.28
 
 4. Abschnitt: Visumgebühren
-Art. 1527
+Art. 1529
 
 Gebühren
 
@@ -434,62 +433,51 @@ Gebühren
 
 a.
 
-Fr.
-
 für einen von einer diplomatischen oder konsularischen Vertretung
 bearbeiteten Visumantrag
+
+Fr.
 
 55
 
 wenn das Visum mit einer Benützungsfrist von mehr als sechs
 Monaten ausgestellt wird
-bis
-
-165
-
+bis 165
 b.
 
 für ein von den schweizerischen Grenzposten erteiltes Visum
 
-90
-
 c.
 
-für ein vom Bundesamt für Zuwanderung, Integration und Auswanderung oder von der kantonalen Fremdenpolizei ausgestelltes
-Visum
+für ein vom Bundesamt für Migration oder von der kantonalen
+Fremdenpolizei ausgestelltes Visum
 
 d.
 
 für die Abänderung eines gültigen Visums
 
-bis
-
+bis 90
 45
-bis 4528
+bis 4530
 
 2 Bei einem Kollektivvisum wird die Gebühr herabgesetzt:
 
-a.29 um die Hälfte, wenn die Begünstigten mit einem Kollektivpass oder mit
+a.31 um die Hälfte, wenn die Begünstigten mit einem Kollektivpass oder mit
 einem Familienpass gemeinsam reisen. Die Gebühr beträgt höchstens
 350 Franken;
-b.
-
-um ein Viertel, wenn die Begünstigten mit individuellen Reisedokumenten
-reisen und das Visum auf einem separaten Blatt ausgestellt wird.
-
-3 Bei erheblichem Mehraufwand kann die Gebühr nach Absatz 1 Buchstabe b um
-
-höchstens die Hälfte erhöht werden.
-23
 24
 25
 26
 27
 28
 29
+30
+31
 
 6
 
+Fassung gemäss Anhang 3 Ziff. 3 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, in Kraft seit 29. Mai 2006 (SR 142.513).
 SR 172.041.0
 Fassung gemäss Ziff. I der V vom 25. Febr. 1998 (AS 1998 847).
 SR 823.21
@@ -504,21 +492,32 @@ Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
 
 Gebührenverordnung ANAG
 
+b.
+
 142.241
 
+um ein Viertel, wenn die Begünstigten mit individuellen Reisedokumenten
+reisen und das Visum auf einem separaten Blatt ausgestellt wird.
+
+3 Bei erheblichem Mehraufwand kann die Gebühr nach Absatz 1 Buchstabe b um
+
+höchstens die Hälfte erhöht werden.
 4 Erteilt eine kantonale Behörde ein Visum, so überweist sie die Hälfte der Gebühr
 
-dem Bundesamt für Zuwanderung, Integration und Auswanderung.30
-5 Für ablehnende, förmliche Visumentscheide kann das Bundesamt für Zuwande-
+dem Bundesamt für Migration.32
+5 Für ablehnende, förmliche Visumentscheide kann das Bundesamt für Migration
 
-rung, Integration und Auswanderung eine Gebühr erheben. Deren Höhe bemisst sich
-nach dem effektiven Aufwand; die Höchstbeträge nach den Absätzen 1 und 2 dürfen
-in der Regel nicht überschritten werden.31
+eine Gebühr erheben. Deren Höhe bemisst sich nach dem effektiven Aufwand; die
+Höchstbeträge nach den Absätzen 1 und 2 dürfen in der Regel nicht überschritten
+werden.33
 Art. 16
 
 Gebührenfreie Visumerteilung
 
 1 Folgenden Ausländern wird das Visum gebührenfrei erteilt:
+
+32
+33
 
 a.
 
@@ -560,25 +559,10 @@ h.
 Besuchern der Schweizer Mustermesse, des Internationalen AutomobilSalons, des Comptoir Suisse, der Ostschweizerischen Land- und Milchwirtschaftlichen Ausstellung (Olma) sowie der Schweizer Messe für Land- und
 Milchwirtschaft;
 
-i.32 Mitgliedern des Olympischen Komitees;
-k.33 ausländischen Ehegatten von Schweizern oder Schweizerinnen.
-2 Das Bundesamt für Zuwanderung, Integration und Auswanderung kann in Einzel-
-
-fällen die Visumgebühr herabsetzen oder erlassen, wenn gesamtschweizerische
-Interessen oder Gründe des Gegenrechts dies rechtfertigen.
-30
-31
-32
-33
-
 Fassung gemäss Ziff. I der V vom 19. Nov. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4331).
 Eingefügt durch Art. 30 der V vom 14. Jan. 1998 über Einreise und Anmeldung von
 Ausländerinnen und Ausländer (SR 142.211).
-Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5266).
-Eingefügt durch Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 5266).
 
 7
 
@@ -586,6 +570,12 @@ Eingefügt durch Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+i.34 Mitgliedern des Olympischen Komitees;
+k.35 ausländischen Ehegatten von Schweizern oder Schweizerinnen.
+2 Das Bundesamt für Migration kann in Einzelfällen die Visumgebühr herabsetzen
+
+oder erlassen, wenn gesamtschweizerische Interessen oder Gründe des Gegenrechts
+dies rechtfertigen.
 3 Es kann im Einvernehmen mit dem Eidgenössischen Departement für auswärtige
 
 Angelegenheiten Inhaber eines offiziellen Reisepasses gebührenpflichtig erklären,
@@ -604,7 +594,7 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. April 198334 über die Gebühren zum Bundesgesetz über
+Die Verordnung vom 20. April 198336 über die Gebühren zum Bundesgesetz über
 Aufenthalt und Niederlassung der Ausländer wird aufgehoben.
 Art. 18
 
@@ -613,7 +603,13 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Juli 1987 in Kraft.
 
 34
+35
+36
 
 8
 
+Fassung gemäss Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5266).
+Eingefügt durch Ziff. I der V vom 22. Nov. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 5266).
 [AS 1983 537; AS 1986 1791 Art. 57 Abs. 3]
