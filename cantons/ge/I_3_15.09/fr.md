@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 3 15.09"
 title: "Règlement sur l'utilisation de la part des bénéfices du Sport-Toto attribuée au canton"
 lang: "fr"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/177958/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177962/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31660"
 format: "pdf"
 ---
 
 Règlement sur l'utilisation de la part des
 bénéfices du Sport-Toto attribuée au canton
+(RPBST)
 
 I 3 15.09
 
@@ -32,7 +33,7 @@ Art. 1 Destination des fonds
 
 Chapitre II Organisation
 Art. 2 Commission cantonale du Sport-Toto
-1 Rattachée administrativement au département de l'intérieur, de l'agriculture et de l'environnement (ci-après : département), la commission cantonale du Sport-Toto (ci-après :
+1 Rattachée administrativement au département des constructions et des technologies de l'information (1) (ci-après : département), la commission cantonale du Sport-Toto (ci-après :
 commission) est l'organe consultatif du Conseil d'Etat pour la répartition et l'utilisation des fonds.
 2 Elle est composée d'un président et de 10 membres au maximum, représentant les milieux sportifs du canton. Elle dispose d'un secrétariat.
 3 Elle est nommée par le Conseil d'Etat au début de chaque législature, sur proposition du chef du département.
@@ -53,7 +54,7 @@ b) la part du bénéfice revenant au canton au sens de l'article 24 des statuts.
 Art. 6 Couverture des taxes et frais
 1 La contribution définie à l'article 5, alinéa 2, lettre a, ainsi que les 4% au maximum de la part du bénéfice revenant au canton, figurant au budget de fonctionnement de l'Etat, sert à
 couvrir :
-a) la taxe de concession revenant au département de justice, police et sécurité;
+a) la taxe de concession revenant au département des constructions et des technologies de l'information; (1)
 b) les indemnités et frais dus au président et aux membres de la commission;
 c) les frais de secrétariat;
 d) les autres frais administratifs.
@@ -92,8 +93,8 @@ rapportent sont réalisés dans un délai de deux années au maximum;
 d) les demandes dont elle propose le refus, avec indication des motifs.
 Art. 13 Décision finale
 La décision finale sur la répartition des fonds appartient au Conseil d'Etat.
-Art. 14 Contrôle ultérieur de l'emploi des fonds
 
+Art. 14 Contrôle ultérieur de l'emploi des fonds
 1 Le secrétariat contrôle l'emploi des sommes allouées. A cet effet, il fixe un délai aux bénéficiaires pour la présentation des justificatifs.
 2 Les bénéficiaires de subventions qui se dérobent à cette obligation ou qui ne justifient pas valablement l'utilisation des fonds qu'ils ont reçus peuvent perdre tout droit à des répartitions
 futures. Le remboursement des subventions peut être exigé.
@@ -109,14 +110,19 @@ Intitulé
 
 I 3 15.09
 
-R sur l'utilisation de la part des bénéfices du Sport-Toto attribuée au canton
-
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+R sur l’utilisation de la part des bénéfices du Sport-Toto attribuée au canton
 
 Date d'adoption
-02.10.1995
 
 Entrée en vigueur
+
+02.10.1995
+
 01.01.1996
+
+30.05.2006
+
+30.05.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2, 6)
