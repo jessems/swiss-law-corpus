@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24.01"
 title: "Règlement d'exécution de la loi sur la vente à l'emporter des boissons alcooliques"
 lang: "fr"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/177192/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31579"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'article 17 de la loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004 (ci-après la loi),
 arrête :
 Art. 1 Département compétent
-Le département de justice, police et sécurité (ci-après le département) est chargé de l'application des dispositions concernant la vente à l'emporter de boissons alcooliques.
+Le département de l'économie et de la santé (1) (ci-après le département) est chargé de l'application des dispositions concernant la vente à l'emporter de boissons alcooliques.
 Art. 2 Requête
 1 Celui qui requiert une autorisation de vente à l'emporter de boissons alcooliques au sens de l'article 5 de la loi doit déposer, au moins deux mois à l'avance, une requête en bonne et
 due forme au moyen de la formule adéquate édictée par le service des autorisations et patentes.
@@ -62,12 +62,17 @@ I 2 24.01
 
 R d'exécution de la loi la vente à l'emporter des boissons alcooliques
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-26.01.2005
 
 Entrée en vigueur
+
+26.01.2005
+
 01.02.2005
+
+30.05.2006
+
+30.05.2006
+
+Modification :
+1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
