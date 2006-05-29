@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05.03"
 title: "Règlement concernant les spectacles et les divertissements ainsi que la perception du droit des pauvres"
 lang: "fr"
-version: "2003-02-20"
-source: "https://www.lexfind.ch/tolv/172688/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/172690/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31168"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ arrête :
 Titre I Dispositions concernant les spectacles et les divertissements
 Chapitre I Généralités
 Art. 1 Autorités compétentes
-1 Le département de justice, police et sécurité (ci-après : département) est chargé de l'application du présent règlement, sous réserve des compétences expressément accordées par la
-loi au département de l'instruction publique.
+1 Le département de l'économie et de la santé (9) (ci-après : département) est chargé de l'application du présent règlement, sous réserve des compétences expressément accordées
+par la loi au département de l'instruction publique.
 2 Le département, soit le service des autorisations et patentes, reçoit et instruit les requêtes :
 1° d'autorisation d'exploiter un salon de jeu (art. 8 de la loi);
 2° d'autorisation d'organiser un spectacle ou un divertissement public (art. 1, al. 1, lettre b, et 17 de la loi);
@@ -86,7 +86,7 @@ b) un extrait du casier judiciaire central (art. 9, lettre c, de la loi);
 c) le contrat de bail relatif aux locaux s'il n'en est lui-même propriétaire (art. 9, lettre d, de la loi);
 d) l'accord du propriétaire du fonds de commerce s'il n'en est lui-même propriétaire (art. 9, lettre d, de la loi);
 e) un extrait du registre du commerce s'il y est inscrit (art. 11, al. 1, de la loi);
-f) des plans - uniquement en cas de création, d'agrandissement ou de transformation - en 3 exemplaires, au 1:100, clairs, précis et cotés de l'ensemble du salon de jeux, avec
+f) des plans – uniquement en cas de création, d'agrandissement ou de transformation – en 3 exemplaires, au 1:100, clairs, précis et cotés de l'ensemble du salon de jeux, avec
 l'indication de l'affectation des différents locaux (salle de jeux, buvette éventuelle, sanitaires, vestiaires et hall d'entrée).
 Art. 6 (7) Contrôle des conditions d'octroi
 L'autorité compétente au sens de l'article 1 du présent règlement contrôle les pièces produites et vérifie que les conditions légales soient remplies.
@@ -121,7 +121,7 @@ l'organisateur doit immédiatement en informer le département ou, en cas d'urge
 troubles graves de l'ordre public, soit de la sécurité, de la santé, de la moralité et de la tranquillité publique ainsi que de la bonne foi en affaires (art. 18, al. 1, de la loi).
 Art. 14 Lieux de déroulement
 Les spectacles et les divertissements qui ne se déroulent pas dans une salle autorisée au sens de la loi ne peuvent être autorisés que si les locaux ou les installations ont été agréés
-par le département de l'aménagement, de l'équipement et du logement (art. 19, al. 1 et 2, de la loi).
+par le département des constructions et des technologies de l'information(9) (art. 19, al. 1 et 2, de la loi).
 Art. 15 Heures limites pour l'admission des mineurs
 1 Les mineurs de moins de 16 ans non accompagnés d'une personne majeure ayant autorité sur eux ne sont pas admis au-delà de 24 h dans les spectacles et les divertissements.
 2 Les mineurs de moins de 18 ans non accompagnés d'une personne majeure ayant autorité sur eux ne sont pas admis au-delà de 2 h dans les spectacles et les divertissements.
@@ -292,8 +292,10 @@ Entrée en vigueur
 31.12.2002
 
 12.02.2003
+30.05.2006
 
 20.02.2003
+30.05.2006
 
 Modifications :
 1. n.t. : 16/2-3
@@ -305,5 +307,6 @@ Modifications :
 7. n.t. : 1/2, 1/4, 1/5a, 2/c, 6-7, 16/2-3, chap. I du titre II, 28, chap. II du titre II, 29-32, chap. III du titre II, 40-41;
 a. : 4°-5° cons., 2/b, 3/1b, 5/2, 9, 10/5, 27/b, 33-39, 42-43
 8. n.t. : 12/1; a. : chap. III du titre I, 11
+9. n.t. : rectification selon 7C/1, B 2 05 (1, 14)
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
