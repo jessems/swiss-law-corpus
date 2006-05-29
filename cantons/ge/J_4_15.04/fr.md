@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 15.04"
 title: "Règlement sur les collectes"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/177219/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177220/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31582"
 format: "pdf"
 ---
@@ -31,11 +31,11 @@ l'association;
 d) les appels de fonds effectués soit au moyen de listes de souscriptions déposées dans des établissements ouverts au public, soit au moyen de souscriptions ouvertes dans les
 journaux ou publications, soit par l'envoi de chèques postaux.
 Art. 3 Autorisation préalable
-1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de justice, police et sécurité.
+1 Nul ne peut organiser ou exploiter une collecte sans l'autorisation préalable du département de l'économie et de la santé (7) (ci-après : le département).
 2 Seules peuvent être autorisées les collectes organisées dans un but de bienfaisance ou d'utilité publique.
 3 Les collectes organisées en faveur de particuliers sont interdites.
 Art. 4 Requête
-1 Toute demande doit être adressée au département de justice, police et sécurité un mois au moins avant l'ouverture de la collecte. Elle doit indiquer :
+1 Toute demande doit être adressée au département (7) un mois au moins avant l'ouverture de la collecte. Elle doit indiquer :
 a) l'oeuvre bénéficiaire qui doit avoir son siège ou un établissement stable dans le canton depuis 3 ans au moins; (5)
 b) le nom d'une personne physique désignée comme responsable, domiciliée effectivement et régulièrement sur le canton depuis 3 ans au moins;
 c) la destination de la collecte;
@@ -46,7 +46,7 @@ g) sa durée et l'époque prévue;
 h) le plan de la collecte, son budget et le projet de répartition des fonds recueillis;
 i) les comptes rendus financiers de l'oeuvre pour l'année précédente, notamment le détail des recettes et des dépenses.
 2 La requête est signée du bénéficiaire et de l'exploitant.
-3 Le département de justice, police et sécurité peut exiger tous autres renseignements qu'il juge utiles.
+3 Le département (7) peut exiger tous autres renseignements qu'il juge utiles.
 Art. 5 Refus et retrait
 1 L'autorisation peut être refusée, notamment :
 a) si le but de bienfaisance et d'intérêt public n'est pas évident;
@@ -60,28 +60,27 @@ prises en considération;
 g) si, eu égard aux circonstances, il n'apparaît pas opportun d'augmenter le nombre des collectes.
 2 L'autorisation est retirée lorsque des faits, qui en auraient empêché l'octroi, surviennent ou se révèlent postérieurement ou lorsque les conditions fixées ne sont pas observées.
 Art. 6 Octroi
-1 Le département de justice, police et sécurité accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le bénéficiaire.
+1 Le département (7) accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le bénéficiaire.
 2 En règle générale, la durée d'une collecte restreinte est de quinze jours; elle est d'un mois au plus pour les autres collectes.
 3 Les collectes ne doivent être effectuées que les jours ouvrables de 8 h à 12 h et de 14 h à 19 h.
 Art. 7 Publicité
 Les autorisations sont publiées dans la Feuille d'avis officielle, accompagnées du plan de la collecte ainsi que des conditions fixées.
 Art. 8 Reddition des comptes
-1 Dans le délai fixé par le département de justice, police et sécurité, l'exploitant remet les carnets officiels au département de justice, police et sécurité en vue de contrôle et
-d'annulation, ainsi qu'un compte rendu financier complet et un rapport sur l'exécution de la collecte.
+1 Dans le délai fixé par le département (7), l'exploitant remet les carnets officiels au département (7) en vue de contrôle et d'annulation, ainsi qu'un compte rendu financier complet et un
+rapport sur l'exécution de la collecte.
 2 La production de tous documents justificatifs peut être exigée.
 3 Un émolument de 1% est perçu pour l'Etat sur la somme globale recueillie.
 4 Les résultats de la collecte et le montant des frais sont publiés dans la Feuille d'avis officielle.
 Art. 9 Vente d'insignes
-1 L'offre sur la voie publique ou à domicile d'insignes (1) ou d'objets analogues est soumise à l'autorisation préalable du département de justice, police et sécurité.
+1 L'offre sur la voie publique ou à domicile d'insignes (1) ou d'objets analogues est soumise à l'autorisation préalable du département. (7)
 2 Cette autorisation n'est accordée qu'aux oeuvres poursuivant un but de bienfaisance ou d'utilité publique.
 3 Une vente d'insignes(2) ne peut pas être organisée par une oeuvre la même année qu'une collecte.
 4 Les dispositions des articles 4 (à l'exception de la lettre e), 5, 7, 8 et 11 sont applicables.
 Art. 10 Autorisation
-1 Le département de justice, police et sécurité accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le bénéficiaire.
+1 Le département (7) accorde l'autorisation et en fixe les conditions en appréciant librement le but recherché par le bénéficiaire.
 2 En règle générale, l'autorisation est limitée à deux jours au maximum.
 Art. 11 Exploitant
-1 Celui qui veut professionnellement se livrer à titre onéreux et pour le compte d'autrui à l'exploitation de collectes doit obtenir, au préalable, une autorisation du département de justice,
-police et sécurité.
+1 Celui qui veut professionnellement se livrer à titre onéreux et pour le compte d'autrui à l'exploitation de collectes doit obtenir, au préalable, une autorisation du département. (7)
 2 L'autorisation est accordée aux personnes majeures jouissant de leurs droits civiques, justifiant par des documents officiels d'une bonne réputation et offrant les garanties financières
 suffisantes.
 3 Les étrangers au canton doivent être au bénéfice d'un permis d'établissement justifiant d'un domicile régulier sur le canton depuis trois ans au moins.
@@ -89,13 +88,13 @@ suffisantes.
 5 Elle est retirée si les faits qui en auraient empêché l'octroi surviennent ou se révèlent postérieurement, si l'intéressé fait l'objet de plaintes à l'occasion d'une collecte ou s'il n'en
 observe pas les conditions.
 Art. 12(1) Collecteurs
-1 Celui qui veut être engagé comme collecteur doit être au bénéfice d'une autorisation du département de justice, police et sécurité.
+1 Celui qui veut être engagé comme collecteur doit être au bénéfice d'une autorisation du département. (7)
 2 L'autorisation est accordée aux personnes domiciliées sur le canton et jouissant d'une bonne réputation. Elle est personnelle et non transmissible et doit être présentée à toute
 réquisition.
 3 Le prix de la carte de collecteur est fixé à 1 F et sa validité à cinq ans. Elle peut être retirée en tout temps.
 4 Le collecteur doit être muni d'un carnet officiel.
-
 Art. 13 Concours d'enfants
+
 1 Celui qui désire faire appel, pour une vente d'insignes ou d'objets analogues, (2) au concours d'enfants en âge de scolarité obligatoire, doit en obtenir l'autorisation du département de
 l'instruction publique. La participation de fillettes n'est pas autorisée.
 2 Les modalités de la vente doivent être approuvées par le département de l'instruction publique.
@@ -141,11 +140,13 @@ Entrée en vigueur
 01.06.1971
 07.11.1990
 22.12.1993
+30.05.2006
 
 29.04.1969
 21.06.1971
 15.11.1990
 01.01.1994
+30.05.2006
 
 Modifications :
 1. n.t. : 12
@@ -155,5 +156,4 @@ Création du RSG
 4. n.t. : 14
 5. n.t. : 4/1a
 6. n.t. : dénomination du département (3/1, 4/1, 4/3, 6/1, 8/1, 9/1, 10/1, 11/1, 12/1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (3, 4, 6, 8, 9, 10, 11, 12)
