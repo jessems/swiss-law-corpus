@@ -3,14 +3,14 @@ jurisdiction: "GE"
 number: "K 1 70.02"
 title: "Règlement d'application transitoire de la loi fédérale sur la protection de l'environnement"
 lang: "fr"
-version: "2003-07-03"
-source: "https://www.lexfind.ch/tolv/177120/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177122/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31572"
 format: "pdf"
 ---
 
-Règlement d'application transitoire de la loi
-fédérale sur la protection de l'environnement
+Règlement d’application transitoire de la loi
+fédérale sur la protection de l’environnement
 
 K 1 70.02
 
@@ -18,16 +18,16 @@ Tableau historique
 du 1 er juillet 1987
 (Entrée en vigueur : 1 er août 1987)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983, notamment son article 42, et ses ordonnances d'application,
+Le CONSEIL D’ETAT de la République et canton de Genève,
+vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, notamment son article 42, et ses ordonnances d’application,
 arrête :
 
 Chapitre I Généralités
 Art. 1 But
-L'application de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983 (ci-après : loi fédérale), dans le canton est régie par les dispositions du présent règlement.
+L’application de la loi fédérale sur la protection de l’environnement, du 7 octobre 1983 (ci-après : loi fédérale), dans le canton est régie par les dispositions du présent règlement.
 Art. 2 Autorité
-Le présent règlement désigne les départements et les services qui en dépendent ayant la charge, en qualité d'autorités compétentes, de l'application de la loi et de ses ordonnances. A
-défaut d'une telle désignation, l'autorité compétente est le Conseil d'Etat.
+Le présent règlement désigne les départements et les services qui en dépendent ayant la charge, en qualité d’autorités compétentes, de l’application de la loi et de ses ordonnances. A
+défaut d’une telle désignation, l’autorité compétente est le Conseil d’Etat.
 
 Chapitre II(12)
 [Art. 3, 4, 5] (12)
@@ -48,51 +48,50 @@ Chapitre VII(17)
 [Art. 20, 21, 22, 23, 24, 25] (17)
 
 Chapitre VIII Déchets
-(Application des articles 30 et 31 de la loi fédérale, du 7 octobre 1983, et de l'ordonnance sur les mouvements de déchets spéciaux, du 12 novembre 1986.)
+(Application des articles 30 et 31 de la loi fédérale, du 7 octobre 1983, et de l’ordonnance sur les mouvements de déchets spéciaux, du 12 novembre 1986.)
 Art. 26 Compétence
-1 La direction de l'assainissement et des exploitations est l'autorité compétente pour appliquer les articles 30 à 32 de la loi fédérale et l'ordonnance sur les mouvements de déchets
+1 La direction de l’assainissement et des exploitations est l’autorité compétente pour appliquer les articles 30 à 32 de la loi fédérale et l’ordonnance sur les mouvements de déchets
 spéciaux, du 12 novembre 1986.
-2 Le service de géologie surveille toutefois le remblayage des gravières dans le but d'éviter la mise en dépôt de déchets polluants, en vertu de l'article 35 du règlement concernant les
+2 Le service de géologie surveille toutefois le remblayage des gravières dans le but d’éviter la mise en dépôt de déchets polluants, en vertu de l’article 35 du règlement concernant les
 gravières et exploitations assimilées, du 7 septembre 1977.
 
-Chapitre IX Application de l'ordonnance sur les polluants du sol
+Chapitre IX Application de l’ordonnance sur les polluants du sol
 Art. 27(8) Surveillance
-La surveillance, l'observation de l'évaluation de la charge au sol en polluants sont du ressort du laboratoire cantonal d'agronomie.
+La surveillance, l’observation de l’évaluation de la charge au sol en polluants sont du ressort du laboratoire cantonal d’agronomie.
 Art. 28 Observation
-1 Le laboratoire cantonal d'agronomie est compétent pour observer l'efficacité des mesures prises. (8)
-2 Il collabore avec le service de l'écotoxicologue cantonal. (12)
+1 Le laboratoire cantonal d’agronomie est compétent pour observer l’efficacité des mesures prises. (8)
+2 Il collabore avec le service de l’écotoxicologue cantonal. (12)
 Art. 29 Mesures
-Les mesures au sens de l'article 6 de l'ordonnance sur les polluants du sol, du 9 juin 1986, sont édictées par le Conseil d'Etat sur préavis de la commission chargée de les élaborer.
+Les mesures au sens de l’article 6 de l’ordonnance sur les polluants du sol, du 9 juin 1986, sont édictées par le Conseil d’Etat sur préavis de la commission chargée de les élaborer.
 Art. 30 Commission
-1 Le Conseil d'Etat nomme la commission.
+1 Le Conseil d’Etat nomme la commission.
 2 Elle est composée comme suit pour la zone agricole et les denrées alimentaires :
 a) 1 représentant du service du chimiste cantonal; (12)
-b) 1 représentant de la direction de l'assainissement et des exploitations; (12)
-c) 1 représentant du service de l'agriculture;
-d) 1 représentant du laboratoire cantonal d'agronomie; (8)
-e) 1 représentant du service des forêts, de la protection de la nature et du paysage; (20)
-f) 1 représentant du service de l'écotoxicologue cantonal. (12)
-3 Elle est composée, pour les zones industrielles et urbaines, par les services susmentionnés, avec un représentant de l'office cantonal de l'inspection et des relations du travail, sans
+b) 1 représentant de la direction de l’assainissement et des exploitations; (12)
+c) 1 représentant du service de l’agriculture;
+d) 1 représentant du laboratoire cantonal d’agronomie; (8)
+e) 1 représentant du domaine de la nature et du paysage; (22)
+f) 1 représentant du service de l’écotoxicologue cantonal. (12)
+3 Elle est composée, pour les zones industrielles et urbaines, par les services susmentionnés, avec un représentant de l’office cantonal de l’inspection et des relations du travail, sans
 représentant du service du chimiste cantonal.(12)
 
 Chapitre X Enquêtes, informations et analyses
 Art. 31(12) Enquêtes
-Si le présent règlement n'en dispose pas autrement, le département de l'intérieur, de l'agriculture et de l'environnement est compétent pour contrôler et surveiller le respect des normes
-édictées par les ordonnances.
+Si le présent règlement n’en dispose pas autrement, le département du territoire (21) est compétent pour contrôler et surveiller le respect des normes édictées par les ordonnances.
 Art. 32(12) Informations et conseils
-Sous réserve de l'information donnée par les services et départements désignés dans le présent règlement, dans le cadre de leurs compétences propres, le service de l'écotoxicologue
-cantonal est chargé de renseigner le public sur la protection de l'environnement en général et sur l'état des nuisances qui le grève. Il est également chargé de conseiller les particuliers
-au sens de l'article 6, alinéa 2, de la loi fédérale.
+Sous réserve de l’information donnée par les services et départements désignés dans le présent règlement, dans le cadre de leurs compétences propres, le service de l’écotoxicologue
+cantonal est chargé de renseigner le public sur la protection de l’environnement en général et sur l’état des nuisances qui le grève. Il est également chargé de conseiller les particuliers
+au sens de l’article 6, alinéa 2, de la loi fédérale.
 Art. 33 Analyses
-1 Le service de l'écotoxicologue cantonal est l'autorité scientifique chargée d'examiner si les valeurs fixées par la législation sont respectées. (12)
-2 Il effectue les analyses que lui demandent les services chargés d'appliquer la loi, en plus de celles dont il est déjà chargé.
+1 Le service de l’écotoxicologue cantonal est l’autorité scientifique chargée d’examiner si les valeurs fixées par la législation sont respectées. (12)
+2 Il effectue les analyses que lui demandent les services chargés d’appliquer la loi, en plus de celles dont il est déjà chargé.
 
 Chapitre XI(12)
 Art. 34(12)
 
 Chapitre XII Dispositions finales
 Art. 35 Clause abrogatoire
-Le règlement d'application transitoire de la loi fédérale sur la protection de l'environnement, du 27 mars 1985, est abrogé.
+Le règlement d’application transitoire de la loi fédérale sur la protection de l’environnement, du 27 mars 1985, est abrogé.
 Art. 36 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er août 1987.
 
@@ -102,7 +101,7 @@ Intitulé
 
 K 1 70.02
 
-R d'application transitoire de la loi fédérale sur la protection de l'environnement
+R d’application transitoire de la loi fédérale sur la protection de l’environnement
 
 Date d'adoption
 
@@ -155,10 +154,14 @@ Entrée en vigueur
 19.06.2002
 12.02.2003
 25.06.2003
+28.02.2006
+30.05.2006
 
 01.08.2002
 20.02.2003
 03.07.2003
+28.02.2006
+30.05.2006
 
 Modifications :
 1. n.t. : 7/1
@@ -185,5 +188,5 @@ a. : chap. II (3-5), chap. XI, 34
 18. a. : 8-18
 19. a. : chap. VI, 19
 20. n.t. : 30/2e
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+21. n.t. : rectification selon 7C/1, B 2 05 (31)
+22. n.t. : rectification selon 7C/1, B 2 05 (30/2e)
