@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 15.08"
 title: "Règlement concernant la commission cantonale consultative pour l'étude, l'adaptation, la coordination des mesures à prendre pour lutter contre les accidents d'hydrocarbures et autres produits nocifs"
 lang: "fr"
-version: "1994-04-21"
-source: "https://www.lexfind.ch/tolv/177729/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31632"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ consultative pour l'étude, l'adaptation, la
 coordination des mesures à prendre pour lutter
 contre les accidents d'hydrocarbures et autres
 produits nocifs
+(RComHydr)
 
 M 5 15.08
 
@@ -33,14 +34,14 @@ Attributions
 
 2 La commission est consultative.
 3 Elle prépare les directives techniques cantonales, les plans d'alarme et d'intervention nécessaires à la lutte contre les accidents d'hydrocarbures et autres produits nocifs.
-4 Elle propose au département de justice, police et sécurité les mesures propres à la lutte contre les accidents d'hydrocarbures et autres produits nocifs. A cet effet, elle peut aussi faire
-appel à des experts n'appartenant pas à la commission. (6)
+4 Elle propose au département des constructions et des technologies de l'information (7) les mesures propres à la lutte contre les accidents d'hydrocarbures et autres produits nocifs. A
+cet effet, elle peut aussi faire appel à des experts n'appartenant pas à la commission.(6)
 Art. 2 Composition
 La commission est composée :
 a) de l'inspecteur cantonal du service du feu;
 b) du chef du service d'incendie et de secours de la Ville de Genève;
 c) d'un représentant de l'Association des communes genevoises;
-d) du chef de la division de la protection des eaux du département de l'aménagement, de l'équipement et du logement;
+d) du chef de la division du domaine de l'eau du département du territoire; (7)
 e) du chef du service des contrôles de pollution;
 f) du chef du service de la voirie et nettoiement du canton;
 g) du chef du service de la voirie de la Ville;
@@ -56,8 +57,8 @@ Intitulé
 
 M 5 15.08
 
-R concernant la commission cantonale consultative pour l'étude, l'adaptation, la coordination des mesures à
-prendre pour lutter contre les accidents d'hydrocarbures et autres produits nocifs
+R concernant la commission cantonale consultative pour l’étude, l’adaptation, la coordination des mesures à
+prendre pour lutter contre les accidents d’hydrocarbures et autres produits nocifs
 
 Date
 d'adoption
@@ -75,6 +76,7 @@ vigueur
 14.12.1992
 22.12.1993
 13.04.1994
+30.05.2006
 
 20.11.1986
 07.07.1988
@@ -82,6 +84,7 @@ vigueur
 24.12.1992
 01.01.1994
 21.04.1994
+30.05.2006
 
 Modifications :
 1. n.t. : 2°cons.
@@ -90,5 +93,4 @@ Modifications :
 4. n.t. : 1°cons.
 5. n.t. : dénomination du département (2/d)
 6. n.t. : 1/4
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. n.t. : rectification selon 7C/1, B 2 05 (1, 2)
