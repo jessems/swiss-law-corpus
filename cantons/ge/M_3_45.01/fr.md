@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45.01"
 title: "Règlement d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens"
 lang: "fr"
-version: "2004-12-14"
-source: "https://www.lexfind.ch/tolv/169715/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/169717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
@@ -19,20 +19,20 @@ Tableau historique
 du 6 décembre 2004
 (Entrée en vigueur : 14 décembre 2004)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ETAT de la République et canton de Genève,
 vu la loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 1 er octobre 2003 (ci-après la loi),
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 L'office vétérinaire cantonal (ci-après l'office) et le service des forêts, de la protection de la nature et du paysage, rattachés au département de l'intérieur, de l'agriculture et de
-l'environnement (ci-après le département), sont compétents pour l'application de la loi et du présent règlement.
+1 L'office vétérinaire cantonal (ci-après l'office) et le domaine de la nature et du paysage (2), (ci-après le service) rattachés au département du territoire (1) (ci-après le département),
+sont compétents pour l'application de la loi et du présent règlement.
 2 Ils collaborent, en particulier, avec le service de l'agriculture, la police cantonale et les agents de sécurité municipaux.
 Art. 2 Commission consultative en matière de gestion des chiens
 1 La commission consultative en matière de gestion des chiens, prévue à l'article 22 de la loi (ci-après la commission), est composée de 12 membres, nommés par le Conseil d'Etat
 avant le 30 juin de l'année suivant le début de la législature et comprend :
 a) le vétérinaire cantonal qui la préside;
-b) un représentant du service des forêts, de la protection de la nature et du paysage;
+b) un représentant du domaine de la nature et du paysage; (2)
 c) un représentant de la brigade des chiens de la police;
 d) un représentant de l'Association des communes genevoises;
 e) un représentant de la Ville de Genève;
@@ -109,10 +109,9 @@ h) les places de jeux pour enfants, ainsi que les pataugeoires;
 i) les pelouses, massifs de fleurs et plantations des promenades, jardins et parcs publics.
 2 Les chiens ne sont pas non plus admis :
 a) dans les réserves naturelles et forestières, ainsi que dans les secteurs mis à ban;
-b) sur les berges et dans l'eau, pendant les mois d'octobre à mars, pour ne pas déranger les oiseaux d'eau, dans le périmètre de la réserve d'oiseaux d'eau et de migrateurs
+b) sur les berges et dans l'eau, pendant les mois d’octobre à mars, pour ne pas déranger les oiseaux d'eau, dans le périmètre de la réserve d'oiseaux d'eau et de migrateurs
 d'importance internationale, comprenant la rade et le cours du Rhône, ainsi que dans les vallons de la Laire et de l'Allondon, conformément à la signalisation mise en place par le
-département. Dans la mesure où les objectifs de protection ne sont pas remis en cause, le service des forêts, de la protection de la nature et du paysage, peut lever ces
-restrictions en tout ou partie;
+département. Dans la mesure où les objectifs de protection ne sont pas remis en cause, le domaine de la nature et du paysage,(2) peut lever ces restrictions en tout ou partie;
 c) dans toutes les cultures.
 3 Sont réservées les dispositions relatives aux personnes dont le déplacement nécessite l'utilisation d'un chien-guide.
 4 Des dérogations peuvent être accordées, à titre exceptionnel, par l'autorité compétente, ou le maître des lieux, et le département en est informé.
@@ -124,9 +123,9 @@ b) dans les promenades et quais-promenades, jardins et parcs publics, ainsi que 
 c) à l'aéroport de Genève-Cointrin;
 d) sur les chemins autorisés dans le site protégé du Moulin-de-Vert;
 e) à l'intérieur du périmètre de la réserve d'oiseaux d'eau et de migrateurs d'importance internationale, mentionnée à l'article 11, alinéa 2, lettre b du présent règlement. Dans la
-mesure où les objectifs de protection ne sont pas remis en cause, le service des forêts, de la protection de la nature et du paysage peut lever ces restrictions en tout ou partie;
-f) en forêt, du 1 er avril au 15 juillet, ainsi que lorsque le détenteur ne possède pas la stricte maîtrise de son animal. Le service des forêts, de la protection de la nature et du
-paysage peut désigner des secteurs et fixer des conditions, en vue d'assouplir cette obligation;
+mesure où les objectifs de protection ne sont pas remis en cause, le domaine de la nature et du paysage (2) peut lever ces restrictions en tout ou partie;
+f) en forêt, du 1 er avril au 15 juillet, ainsi que lorsque le détenteur ne possède pas la stricte maîtrise de son animal. Le domaine de la nature et du paysage (2) peut désigner des
+secteurs et fixer des conditions, en vue d'assouplir cette obligation;
 g) dans les installations de camping.
 2 Le département et les communes, par l'intermédiaire de leur exécutif, après consultation de la commission, sont habilités à désigner, en fonction des besoins, d'autres accès autorisés
 sous conditions.
@@ -135,7 +134,7 @@ Art. 13 Accès libres
 2 Le département, les communes par l'intermédiaire de leur exécutif, ainsi que les agriculteurs qui en font la demande, sont habilités à désigner de nouveaux espaces de liberté,
 lesquels sont soumis au préavis de la commission et dont la mise en œuvre requiert l'approbation du service de l'agriculture.
 3 Après consultation de l'exécutif des communes concernées, ces espaces font l'objet d'un arrêté annuel du Conseil d'Etat et sont représentés sur un plan mis à disposition du public
-auprès de l'office, du service des forêts, de la protection de la nature et du paysage, du service de l'agriculture, ainsi que dans les administrations communales.
+auprès de l'office, du domaine de la nature et du paysage,(2) du service de l'agriculture, ainsi que dans les administrations communales.
 4 Les frais d'installation et d'entretien des espaces mis à disposition par des particuliers, peuvent être pris en charge par le canton et les communes concernées.
 
 Chapitre V Nuisances canines
@@ -184,12 +183,20 @@ M 3 45.01
 
 R d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-06.12.2004
 
 Entrée en vigueur
+
+06.12.2004
+
 14.12.2004
+
+28.02.2006
+30.05.2006
+
+28.02.2006
+30.05.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/1, 2/1b, 11/2b, 12/1e-f, 13/3)
