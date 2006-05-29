@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "B 4 05.22"
 title: "Règlement de l'office du personnel"
 lang: "fr"
-version: "1998-04-30"
-source: "https://www.lexfind.ch/tolv/176470/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/176474/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31517"
 format: "pdf"
 ---
 
 Règlement de l'office du personnel
+(ROPE)
 
 B 4 05.22
 
@@ -60,13 +61,12 @@ Art. 6
 1 Les lettres f, g et j de l'article 3 et les articles 4 et 5 du présent règlement ne s'appliquent pas :
 a) au corps enseignant du département de l'instruction publique;
 b) aux préparateurs des laboratoires du département de l'instruction publique;
-c) aux assistants du département de l'instruction publique et du département de l'action sociale et de la santé; (4)
+c) aux assistants du département de l'instruction publique; (6)
 d) au personnel du corps de police et de la prison;
-e) au personnel ouvrier du département de l'aménagement, de l'équipement et du logement, du département de l'économie, de l'emploi et des affaires extérieures (aéroport) et du
-département des affaires militaires (arsenal);
-f) aux aides-concierges engagés temporairement par le département de l'aménagement, de l'équipement et du logement;
+e) au personnel ouvrier du département des constructions et des technologies de l'information et du département du territoire; (6)
+f) aux aides-concierges engagés temporairement par le département des constructions et des technologies de l'information; (6)
 g) (5)
-h) aux chômeurs engagés temporairement par l'office cantonal de l'emploi ou par le département de l'économie, de l'emploi et des affaires extérieures.
+h) aux chômeurs engagés temporairement par l'office cantonal de l'emploi. (6)
 2 Pour les fonctionnaires et employés désignés dans le présent article, l'office du personnel n'agit que comme organe consultatif et que sur demande des départements intéressés.
 Art. 7
 Toute mutation ou tout changement survenant dans la situation du personnel dont le traitement est mandaté par l'office du personnel doit être signalé à ce dernier par le département
@@ -82,7 +82,7 @@ Intitulé
 
 B 4 05.22
 
-R de l'office du personnel
+R de l’office du personnel
 
 Date d'adoption
 14.03.1952
@@ -90,7 +90,7 @@ Date d'adoption
 Entrée en vigueur
 19.03.1952
 
-Modifications et commentaire:
+Modifications et commentaire :
 a. ad 3/l-m : mise à jour dès la 1ère éd. du RSG
 Création du RSG
 1. n.t. : dénomination du département (6/1e)
@@ -98,8 +98,7 @@ Création du RSG
 3. n.t. : 6/1h
 4. n.t. : dénomination du département (1, 3/l, 6/1c, 6/1e, 6/1f, 6/1g)
 5. a. : 6/1g
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+6. n.t. : rectification selon 7C/1, B 2 05 (6)
 
 30.12.195801.04.1959
 27.02.1974
@@ -107,9 +106,11 @@ Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogatio
 10.12.1990
 22.12.1993
 22.04.1998
+30.05.2006
 
 07.03.1974
 30.12.1989
 20.12.1990
 01.01.1994
 30.04.1998
+30.05.2006
