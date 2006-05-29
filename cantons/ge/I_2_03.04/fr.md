@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03.04"
 title: "Règlement concernant l'installation et l'exploitation d'appareils distributeurs automatiques de marchandises"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/170708/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/170709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30975"
 format: "pdf"
 ---
@@ -28,8 +28,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorisation de construire
-1 Lorsque l'installation d'un appareil nécessite la transformation ou la création d'un local ou d'un emplacement, l'autorisation du département de l'aménagement, de l'équipement et du
-logement doit être demandée.
+1 Lorsque l'installation d'un appareil nécessite la transformation ou la création d'un local ou d'un emplacement, l'autorisation du département des constructions et des technologies de
+l'information(10) doit être demandée.
 2 Des aménagements propres à éviter que les emballages vides ne soient jetés sur la voie publique sont exigés.
 Art. 2 Autorisation de vente
 Les marchandises ne peuvent être mises en vente sans l'accord du chimiste cantonal, du vétérinaire cantonal ou de toute autre autorité compétente.
@@ -42,7 +42,7 @@ Art. 5 Police des denrées alimentaires
 Les marchandises distribuées doivent être conformes aux lois et règlements relatifs à la police des denrées alimentaires.
 Art. 5A (3) Tranquillité publique
 1 L'exploitation des appareils peut être interdite lorsqu'elle trouble la tranquillité publique et le repos des habitants.
-2 Le département de justice, police et sécurité est compétent pour ordonner cette mesure.
+2 Le département de l'économie et de la santé (10) est compétent pour ordonner cette mesure.
 Art. 6 Contrôles
 1 Les fonctionnaires compétents peuvent en tout temps contrôler les appareils et prélever des échantillons.
 2 Le règlement du 24 octobre 1952 relatif au contrôle des appareils automatiques est applicable aux distributeurs de marchandises.
@@ -111,6 +111,7 @@ Entrée en vigueur
 05.07.1989
 13.02.1991
 22.12.1993
+30.05.2006
 
 07.05.1961
 24.09.1966
@@ -121,6 +122,7 @@ Entrée en vigueur
 13.07.1989
 21.02.1991
 01.01.1994
+30.05.2006
 
 Modifications :
 1. n.t. : 2°cons.
@@ -132,5 +134,4 @@ Modifications :
 7. a. : 13
 8. n. : 10/6
 9. n.t. : dénomination du département (1/1, 5A/2)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+10. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1, 5A)
