@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 3 25.01"
 title: "Règlement d'application de la loi sur l'aéroport international de Genève"
 lang: "fr"
-version: "1994-02-15"
-source: "https://www.lexfind.ch/tolv/176040/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/176044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31473"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ arrête :
 
 Chapitre I Généralités
 Art. 1 Surveillance
-Conformément à l'article 5 de la loi, l'établissement est placé sous la haute surveillance et le contrôle du Conseil d'Etat qui délègue à cet effet le département de l'économie, de l'emploi
-et des affaires extérieures.
+Conformément à l'article 5 de la loi, l'établissement est placé sous la haute surveillance et le contrôle du Conseil d'Etat qui délègue à cet effet le département de la solidarité et de
+l'emploi.(2)
 Art. 2 Droit de superficie
 1 Tout nouveau droit de superficie accordé par l'Etat de Genève dans le périmètre de la zone aéroportuaire doit être en relation avec la mission de l'établissement, au sens de l'article 2
 de la loi.
@@ -39,7 +39,7 @@ c) un règlement interne sur le fonctionnement de l'établissement;
 d) le statut du personnel, après concertation avec la commission consultative du personnel.
 Art. 4 Mode d'élection des représentants du personnel du conseil d'administration
 1 Le scrutin destiné à élire les 2 représentants du personnel au sein du conseil d'administration se déroule conformément aux dispositions prévues à l'article 7, alinéas 3 à 5, de la loi.
-2 Le service des votations et élections de la chancellerie d'Etat dirige l'organisation de ce scrutin.
+2 Le service des votations et élections (2) dirige l'organisation de ce scrutin.
 
 Chapitre II Commission consultative pour la lutte contre les nuisances dues au trafic aérien
 Art. 5 Mandat des membres de la commission
@@ -58,7 +58,7 @@ Les membres et les experts permanents reçoivent un jeton de présence par séan
 Art. 10 Renvoi
 Pour le surplus, la loi concernant les membres des commissions officielles, du 24 septembre 1965, est applicable.
 
-Chapitre III Dispositions transitoires et finales
+Chapitre III Dispositions finales et transitoires
 Art. 11 Dispositions transitoires
 Mandat des administrateurs
 
@@ -86,7 +86,7 @@ Intitulé
 
 H 3 25.01
 
-R d'application de la loi sur l'aéroport international de Genève
+R d’application de la loi sur l’aéroport international de Genève
 
 Date d'adoption
 
@@ -97,10 +97,11 @@ Entrée en vigueur
 01.01.1994
 
 05.12.1994
+30.05.2006
 
 15.12.1994
+30.05.2006
 
-Modification :
+Modifications :
 1. a. : 14
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : rectification selon 7C/1, B 2 05 (1, 4/2)
