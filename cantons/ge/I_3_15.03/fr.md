@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.03"
 title: "Règlement d'exécution de la loi fédérale sur les loteries et les paris professionnels"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/174007/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/174008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31294"
 format: "pdf"
 ---
@@ -37,16 +37,16 @@ prix pour une large part du hasard ou de circonstances inconnues du participant;
 c) l'installation et l'exploitation d'appareils de vente ou de jeu qui ne distribuent ni argent ni objets en tenant lieu, si l'acquisition, la nature ou la valeur du prix promis en échange
 d'un versement ou lors de la conclusion d'un contrat dépendent pour une large part du hasard.
 Art. 2 Requête
-1 L'autorisation doit être demandée par écrit au département de justice, police et sécurité. La requête doit indiquer :
+1 L'autorisation doit être demandée par écrit au département de l'économie et de la santé (11) (ci-après : le département) La requête doit indiquer :
 a) le nom du ou des organisateurs responsables;
 b) le but auquel est affecté le produit de l'entreprise;
 c) le plan détaillé de celle-ci comprenant notamment le nombre total et le prix des billets, le nombre total et la valeur des lots, la valeur du lot le plus élevé, ainsi que des
 indications précises sur l'organisation et le tirage;
 d) la durée de l'exploitation.
-2 Le département de justice, police et sécurité peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le contrôle effectif d'un officier ministériel et la
-consignation préalable des lots et l'expertise de ceux-ci aux frais des organisateurs.
+2 Le département (11) peut, en tout temps, demander d'autres justifications et exiger des garanties, telles que le contrôle effectif d'un officier ministériel et la consignation préalable des
+lots et l'expertise de ceux-ci aux frais des organisateurs.
 Art. 3
-L'exploitation, dans le canton, d'une loterie organisée et autorisée dans un autre canton ne peut se faire sans l'autorisation du département de justice, police et sécurité.
+L'exploitation, dans le canton, d'une loterie organisée et autorisée dans un autre canton ne peut se faire sans l'autorisation du département. (11)
 Art. 4 Opérations pouvant être autorisées
 Peuvent seules être autorisées, à l'exclusion de toutes opérations à caractère commercial ou professionnel :
 a) les loteries (tombolas) organisées par des groupements régulièrement constitués, à l'occasion d'une réunion récréative, lorsque l'émission et le tirage des billets, ainsi que la
@@ -69,9 +69,8 @@ e) lorsque le requérant a déjà obtenu une autorisation plusieurs années de s
 produit d'autres loteries ou d'opérations analogues, ou encore s'il procède régulièrement à un appel au public par le moyen d'une collecte à domicile, d'une vente sur la voie
 publique ou d'un appel par l'envoi de chèques postaux ou de lettres.
 Art. 7 Autorisation retirée
-L'autorisation peut être retirée si, postérieurement à sa délivrance, le département de justice, police et sécurité apprend qu'il existe à la charge des organisateurs des faits qui, s'ils
-avaient été connus en temps utile, leur auraient fait refuser cette autorisation ou si les prescriptions légales relatives aux loteries ou les conditions fixées par le département ne sont pas
-observées.
+L'autorisation peut être retirée si, postérieurement à sa délivrance, le département (11) apprend qu'il existe à la charge des organisateurs des faits qui, s'ils avaient été connus en temps
+utile, leur auraient fait refuser cette autorisation ou si les prescriptions légales relatives aux loteries ou les conditions fixées par le département ne sont pas observées.
 Art. 8 (4)
 Art. 9 Billet-prime
 Il est interdit à quiconque, et notamment à tout commerçant, de remettre à sa clientèle, à titre de prime ou de toute autre manière analogue, des billets ou fractions de billets d'une
@@ -83,21 +82,21 @@ b) la vente et l'étalage des billets sur la voie publique. Toutefois cette dern
 Art. 11(9) Tombolas
 1 Tout organisateur de tombola dite notamment « roue de bonne fortune », « margotton », « bobino » est tenu d'annoncer préalablement au public le numéro de la série qui va être
 tirée.
-2 Lorsqu'il s'agit de tombolas américaines ou d'attractions nécessitant l'emploi d'enveloppes, celles-ci doivent être présentées au moins 15 jours à l'avance au département de justice,
-police et sécurité, service du droit des pauvres. Ne sont admissibles que les enveloppes vides, non transparentes, d'un format et d'une couleur identiques.
-3 Pour pouvoir être offerte ou vendue, chaque enveloppe doit porter le timbre officiel du département de justice, police et sécurité, la date de la manifestation et le prix.
+2 Lorsqu'il s'agit de tombolas américaines ou d'attractions nécessitant l'emploi d'enveloppes, celles-ci doivent être présentées au moins 15 jours à l'avance au département, service des
+autorisations et patentes.(11) Ne sont admissibles que les enveloppes vides, non transparentes, d'un format et d'une couleur identiques.
+3 Pour pouvoir être offerte ou vendue, chaque enveloppe doit porter le timbre officiel du département, (11) la date de la manifestation et le prix.
 4 L'offre ou la vente d'enveloppes ouvertes ou mal fermées est interdite.
 Art. 12(9) Emolument
 Pour une autorisation de tombola ou de loterie, il est perçu d'avance un émolument de 1% de la valeur d'émission, avec minimum de 30 F.
 Art. 13 Tirage, publication
-1 Le tirage est public. Il ne peut avoir lieu qu'à une date agréée d'avance par le département de justice, police et sécurité et avec le concours d'un fonctionnaire délégué à cet effet. Ce
-dernier consigne dans un rapport toutes les opérations du tirage.
+1 Le tirage est public. Il ne peut avoir lieu qu'à une date agréée d'avance par le département (11) et avec le concours d'un fonctionnaire délégué à cet effet. Ce dernier consigne dans un
+rapport toutes les opérations du tirage.
 2 Le résultat de ce dernier doit être publié dans la Feuille d'avis officielle, dans un délai maximum de 15 jours.
 3 Cette publication doit indiquer que les lots deviennent caducs et sont utilisés au profit de l'oeuvre à laquelle est destinée la loterie, s'ils ne sont pas réclamés dans un délai de 6 mois.
 4 Un émolument de 25 F à 50 F par heure ou fraction d'heure est perçu lorsque le tirage est effectué après 24 heures. (6)
 Art. 14 Comptes
 
-Le ou les organisateurs responsables doivent adresser au département de justice, police et sécurité un rapport détaillé et rendre compte du résultat de la loterie dans le délai fixé.
+Le ou les organisateurs responsables doivent adresser au département (11) un rapport détaillé et rendre compte du résultat de la loterie dans le délai fixé.
 
 Chapitre II(4) Lotos
 Art. 15(4) Lotos
@@ -109,7 +108,7 @@ b) les associations au sens des articles 60 à 79 du code civil constituées dep
 2° aucune autorisation n'est accordée pendant le mois de décembre,
 3° le loto ne peut être exploité que dans des locaux situés dans la commune, le quartier ou l'agglomération où se trouve le siège de la société,
 4° seuls les lots en nature sont admis,
-5° seules peuvent être utilisées les séries de cartons fournies par le département de justice, police et sécurité,
+5° seules peuvent être utilisées les séries de cartons fournies par le département, (11)
 6° le prix maximum des cartons est fixé à 2 F. Toutefois 5 séries à 5 F peuvent être autorisées par loto.
 2 Aucune autorisation ne peut être délivrée aux sociétés d'épargne, de contemporains, aux amicales, « cagnottes » ou autres groupements analogues.
 
@@ -198,6 +197,10 @@ Entrée en vigueur
 14.10.1993
 01.01.1994
 
+30.05.2006
+
+30.05.2006
+
 Modifications :
 1. n.t. : chap. V
 Création du RSG
@@ -214,5 +217,4 @@ a. : 8
 9. n.t. : 11-12
 10. n.t. : dénomination du département
 (2/1 phr. 1, 2/2, 3, 7, 11/2-3, 13/1, 14, 15/1b 5°, 21)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+11. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2, 3, 7, 11, 13, 14, 15)
