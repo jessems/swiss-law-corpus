@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 30.01"
 title: "Règlement d'exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 lang: "fr"
-version: "2005-05-15"
-source: "https://www.lexfind.ch/tolv/171825/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/171826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31077"
 format: "pdf"
 ---
@@ -28,12 +28,12 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Département compétent
-1 Le département de justice, police et sécurité (ci-après : le département) est chargé de l'application des dispositions de la loi. Il exerce la surveillance des activités autorisées.
+1 Le département de l'économie et de la santé (1) (ci-après : le département) est chargé de l'application des dispositions de la loi. Il exerce la surveillance des activités autorisées.
 2 Le département prend les mesures nécessaires pour assurer le respect des buts fixés par la loi, notamment afin de préserver l'intérêt du public à disposer de services de transport de
 personnes sûrs, performants, bien organisés et favorisant l'image de Genève.
-3 Le département coordonne ses activités avec celles du département de l'intérieur, de l'agriculture et de l'environnement, chargé de l'application de la législation fédérale sur les
-transports de voyageurs, notamment l'ordonnance fédérale sur les concessions pour le transport des voyageurs. Les départements concernés veillent à ce que les transporteurs
-puissent, en s'adressant à un seul service de l'administration, requérir les autorisations nécessaires à la même activité.
+3 Le département coordonne ses activités avec celles du département du territoire (1), chargé de l'application de la législation fédérale sur les transports de voyageurs, notamment
+l'ordonnance fédérale sur les concessions pour le transport des voyageurs. Les départements concernés veillent à ce que les transporteurs puissent, en s'adressant à un seul service
+de l'administration, requérir les autorisations nécessaires à la même activité.
 Art. 2 Champ d'application
 1 Le département renseigne les milieux concernés sur le champ d'application de la loi, afin d'éviter que des transporteurs exercent sur le territoire du canton de Genève une activité
 soumise au champ d'application de la loi sans autorisation. Il renseigne également dans la mesure utile les autorités compétentes des autres cantons et des départements français
@@ -175,12 +175,12 @@ Art. 13 Accès aux zones ou aux rues dans lesquelles la circulation est restrein
 1 L'accès aux zones ou aux rues dans lesquelles la circulation est restreinte est réservé aux taxis de service public.
 2 L'autorisation d'accès, tant durant la journée que durant la nuit, leur est donnée selon le statut de chaque zone ou rue et est signalée de cas en cas.
 3 La signalisation d'un accès autorisé aux taxis n'autorise pas l'accès aux taxis de service privé.
-4 Le département chargé de l'application de la loi et le département de l'intérieur, de l'agriculture et de l'environnement, accordent aux exploitants de limousines, après concertation
-avec les milieux professionnels intéressés, l'accès aux zones ou rues dans lesquelles la circulation est restreinte et dont l'usage apparaît nécessaire à un bon exercice de leur service.
+4 Le département chargé de l'application de la loi et le département du territoire, (1) accordent aux exploitants de limousines, après concertation avec les milieux professionnels
+intéressés, l'accès aux zones ou rues dans lesquelles la circulation est restreinte et dont l'usage apparaît nécessaire à un bon exercice de leur service.
 Art. 14 Emplacements pour déposer et prendre en charge des clients
-1 Après consultation des milieux professionnels intéressés, le département aménage, en concertation avec le département de l'intérieur, de l'agriculture et de l'environnement, l'accès et
-un emplacement afin de permettre aux limousines de déposer et de prendre en charge des clients en des lieux particulièrement fréquentés, notamment à proximité de la gare de
-Cornavin ainsi que de Palexpo ou à proximité des rues marchandes du centre ville.
+1 Après consultation des milieux professionnels intéressés, le département aménage, en concertation avec le département du territoire, (1) l'accès et un emplacement afin de permettre
+aux limousines de déposer et de prendre en charge des clients en des lieux particulièrement fréquentés, notamment à proximité de la gare de Cornavin ainsi que de Palexpo ou à
+proximité des rues marchandes du centre ville.
 2 Les chauffeurs doivent transporter des passagers ou pouvoir justifier en tout temps d'une commande préalable pour accéder à l'emplacement.
 3 Ces places sont suffisamment éloignées des stations de taxis de service public afin qu'aucune confusion ne puisse être faite.
 Art. 15 Stationnement et arrêt sur la voie publique
@@ -204,9 +204,9 @@ incommodantes. Si le client n'exprime pas de lui-même et spontanément un choix
 les cas prévus à l'article 47, alinéa 4.
 5 Si un taxi en tête de station n'est pas équipé pour transporter des enfants en respect de la législation fédérale, il veille autant que possible à ce que les clients qui se sont adressés à
 lui puissent disposer d'un taxi muni de l'équipement nécessaire.
-6 Le département de l'intérieur, de l'agriculture et de l'environnement, après concertation avec le département chargé de l'application de la loi et après consultation des milieux
-professionnels intéressés, détermine les lieux, le nombre et la grandeur des stations réservées sur la voie publique aux taxis de service public. Il est tenu compte du nombre maximal
-de permis de service public fixé par le département.
+6 Le département du territoire, (1) après concertation avec le département chargé de l'application de la loi et après consultation des milieux professionnels intéressés, détermine les
+lieux, le nombre et la grandeur des stations réservées sur la voie publique aux taxis de service public. Il est tenu compte du nombre maximal de permis de service public fixé par le
+département.
 Art. 17 Commande au vol et maraudage
 1 Les chauffeurs de taxis de service public qui circulent à une vitesse adaptée à l'allure normale du trafic et qui se font héler par un client peuvent prendre celui-ci en charge.
 2 Il est strictement interdit aux chauffeurs de taxis de service privé de circuler dans le dessein de rechercher des clients. Ils doivent rejoindre leur place de stationnement privée après
@@ -357,9 +357,9 @@ panneau d'identification n'est autorisé que si celui-ci porte exclusivement le 
 cas d'infraction, les articles 44 à 47 de la loi sont applicables.
 8 L'autorisation ne permet pas de prendre en charge ou de déposer des clients en d'autres points du canton de Genève que l'aéroport international de Genève.
 Art. 28 Emplacement pour les taxis de service privé et limousines et pour les véhicules d'autres cantons et français
-1 Le département de l'intérieur, de l'agriculture et de l'environnement, en concertation avec le département chargé de l'application de la loi, et après consultation des milieux
-professionnels, peut mettre à disposition des taxis de service privé, des limousines et des taxis au bénéfice de l'autorisation délivrée en vertu de l'article 27, des places de stationnement
-qui leur sont réservées dans le site de l'aéroport.
+1 Le département du territoire, (1) en concertation avec le département chargé de l'application de la loi, et après consultation des milieux professionnels, peut mettre à disposition des
+taxis de service privé, des limousines et des taxis au bénéfice de l'autorisation délivrée en vertu de l'article 27, des places de stationnement qui leur sont réservées dans le site de
+l'aéroport.
 2 Ces places sont suffisamment éloignées des stations de taxis de service public afin qu'aucune confusion ne puisse être faite.
 3 L'accès aux places de stationnement peut être soumis à un moyen électronique de contrôle et au paiement d'un émolument.
 4 L'usage de ces places est strictement limité à déposer un client ou au temps nécessaire à remplir les formalités au guichet ainsi qu'à attendre et prendre en charge le client ayant
@@ -999,13 +999,16 @@ Date d'adoption Entrée en vigueur
 
 H 1 30.01
 
-R d’exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de
+R d'exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de
 voitures automobiles) (RTaxis)
 
 04.05.2005
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 15.05.2005
+
+30.05.2006
+
+30.05.2006
+
+Modifications :
+1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1, 13, 14, 16, 28)
