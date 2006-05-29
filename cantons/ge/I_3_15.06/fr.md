@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.06"
 title: "Règlement instituant un organe cantonal de répartition du produit de la Loterie suisse romande"
 lang: "fr"
-version: "1998-03-01"
-source: "https://www.lexfind.ch/tolv/177497/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177501/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31611"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement instituant un organe cantonal de
 répartition du produit de la Loterie suisse
 romande
+(RORPL)
 
 I 3 15.06
 
@@ -20,7 +21,7 @@ du 26 novembre 1997
 (Entrée en vigueur : 1 er mars 1998)
 
 Le CONSEIL D'ETAT de la République et canton de Genève
-vu l'article 5, alinéa 5, de la 8 e convention relative à la Loterie de la Suisse romande, du 4 avril 1979,
+vu l'article 5, alinéa 5, de la 8 e convention relative à la Loterie de la Suisse romande, du 4 avril 1979;
 vu les statuts de la Société de la Loterie de la Suisse romande, du 10 décembre 1987,
 arrête :
 Art. 1 Constitution
@@ -31,8 +32,7 @@ Art. 2 Fonction
 2 Il représente le canton de Genève au sein des sociétaires de la société de la Loterie de la Suisse romande (ci-après : Loterie romande) dans la limite des sièges attribués.
 Art. 3 Composition
 1 L'organe de répartition est composé de 11 membres, désignés par le Conseil d'Etat, choisis en raison de leur connaissance des activités concernées par la Loterie romande.
-2 Le département de l'action sociale et de la santé et le département de justice, police et sécurité proposent un ou plusieurs membres parmi leurs collaborateurs en fonction ou
-retraités.
+2 Le département de la solidarité et de l'emploi (1) et le département des institutions (1) proposent un ou plusieurs membres parmi leurs collaborateurs en fonction ou retraités.
 Art. 4 Présidence de l'organe et délégation au comité de la Loterie romande
 1 Le Conseil d'Etat désigne au sein de l'organe :
 a) le président de l'organe de répartition;
@@ -58,12 +58,17 @@ I 3 15.06
 
 R instituant un organe cantonal de répartition du produit de la Loterie suisse romande
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-26.11.1997
 
 Entrée en vigueur
+
+26.11.1997
+
 01.03.1998
+
+30.05.2006
+
+30.05.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (3)
