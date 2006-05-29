@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06.01"
 title: "Règlement d'application de la loi sur la pêche"
 lang: "fr"
-version: "2004-01-15"
-source: "https://www.lexfind.ch/tolv/175624/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/175628/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31441"
 format: "pdf"
 ---
@@ -24,8 +24,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l'intérieur, de l'agriculture et de l'environnement (ci-après : département) est chargé de l'application des dispositions de la loi sur la pêche.
-2 Il délègue au service des forêts, de la protection de la nature et du paysage (ci-après : service) la charge de l'application des dispositions du présent règlement.
+1 Le département du territoire (3) (ci-après : département) est chargé de l'application des dispositions de la loi sur la pêche.
+2 Il délègue au domaine de la nature et du paysage (4) (ci-après : service) la charge de l'application des dispositions du présent règlement.
 Art. 2 Champ d'application
 1 Le présent règlement s'applique aux cours d'eau, retenues et étangs du canton, publics et privés.
 2 Pour le lac Léman, ces dispositions ne s'appliquent que dans la mesure où elles ne sont pas contraires aux conventions internationales et intercantonales conclues.
@@ -400,7 +400,7 @@ vigueur
 
 M 4 06.01
 
-R d'application de la loi sur la pêche
+R d’application de la loi sur la pêche
 
 15.12.1999
 
@@ -411,6 +411,12 @@ R d'application de la loi sur la pêche
 
 30.01.2003
 15.01.2004
+
+28.02.2006
+30.05.2006
+
+28.02.2006
+30.05.2006
 
 a. ad 20/2a : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)25,
@@ -424,5 +430,5 @@ Modifications :
 2. n. : 17/4-5, 23/3;
 n.t. : 6/1-2, 6/5, 7/3, 8-9, 10/1, 13/2e, 13/4a 3°, 13/4d, 14/2-3, 14/7, 15/2a-b, 17/3, 18-19, 21a-c, 23/1a 2°-3°, 23/1a 6°, 23/1c, 23/1f, 27 (note), 38/1;
 a. : 23/1a 7°
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
+4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
