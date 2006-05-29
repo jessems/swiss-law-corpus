@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 2 12.01"
 title: "Règlement d'exécution de la loi sur les agents intermédiaires"
 lang: "fr"
-version: "1996-03-23"
-source: "https://www.lexfind.ch/tolv/175267/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/175271/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
 format: "pdf"
 ---
 
 Règlement d'exécution de la loi sur les agents
 intermédiaires(7)
+(RAInt)
 
 I 2 12.01
 
@@ -19,7 +20,7 @@ du 31 octobre 1950
 (Entrée en vigueur : 5 novembre 1950)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 18 de la loi sur les agents intermédiaires, du 20 mai 1950 (ci-après : loi), (7)
+vu l'article 18 de la loi sur les agents intermédiaires, du 20 mai 1950 (ci‑après : loi), (7)
 arrête :
 Art. 1 Demande d'autorisation
 1 Quiconque désire exercer l'une des professions définies par la loi sur les agents intermédiaires doit adresser sa requête, sur papier timbré, au Conseil d'Etat. Le requérant doit y
@@ -44,14 +45,14 @@ Art. 6 Emoluments
 1 Il est perçu pour toute autorisation délivrée un émolument fixé par le règlement sur les émoluments de l'administration cantonale, du 15 septembre 1975. (5)
 2 L'émolument est réduit à 5 F s'il s'agit d'un changement d'adresse ou de qualités.
 Art. 7 Agents d'affaires
-1 Les agents d'affaires dûment autorisés qui désirent user de la faculté que leur donne l'article 9 de la loi doivent en informer préalablement et par écrit le département de justice, police
-et sécurité.
+1 Les agents d'affaires dûment autorisés qui désirent user de la faculté que leur donne l'article 9 de la loi doivent en informer préalablement et par écrit le département des
+institutions(11) (ci-après : le département).
 2 Ils figurent sur le tableau officiel des agents en fonds de commerce dressé par le Conseil d'Etat et sont soumis, en tant qu'agents intermédiaires, à toutes les prescriptions applicables
 à ceux-ci.
 3 Si le cautionnement fourni par eux comme agents d'affaires satisfait à tous égards aux exigences de la loi sur les agents intermédiaires, ils sont dispensés de fournir des garanties
 supplémentaires. Ce cautionnement garantit dans ce cas, en plus de leur gestion comme agents d'affaires, celle en tant qu'agents intermédiaires.
 Art. 8 Garanties
-Le département de justice, police et sécurité, agissant par délégation du Conseil d'Etat, est l'autorité compétente pour exercer les attributions prévues à l'article 8 de la loi.
+Le département, (11) agissant par délégation du Conseil d'Etat, est l'autorité compétente pour exercer les attributions prévues à l'article 8 de la loi.
 Art. 9 Annulation de l'autorisation
 L'autorisation est annulée d'office en cas de décès du titulaire ou lorsque ce dernier n'exerce plus la profession d'agent intermédiaire.
 Art. 10 Publications
@@ -69,15 +70,15 @@ pour pouvoir apprécier exactement la valeur et l'importance de l'affaire (notam
 d'affaires et autorisations administratives nécessaires).
 2 Il est tenu d'en donner connaissance, en entier, dès le début des pourparlers, à tout acquéreur.
 Art. 14
-1 Le département de justice, police et sécurité et, le cas échéant, la commission de surveillance des agents en fonds de commerce, ont le droit d'exiger de l'agent intermédiaire tous
-renseignements sur son activité et les affaires dont il est chargé.
+1 Le département (11) et, le cas échéant, la commission de surveillance des agents en fonds de commerce, ont le droit d'exiger de l'agent intermédiaire tous renseignements sur son
+activité et les affaires dont il est chargé.
 2 Ces autorités peuvent prendre connaissance en tout temps du registre des opérations et des dossiers tenus par les agents intermédiaires; leurs mandataires sont tenus au secret de
 fonction (art. 320 CPS).
 Art. 15 Taxation
 1 Tout différend quant aux honoraires, provisions, commissions, déboursés ou émoluments réclamés par un agent intermédiaire peut faire l'objet d'une demande de taxation adressée
-au département de justice, police et sécurité.
-2 Celui-ci transmet la demande à une commission de taxation de 3 membres, composée d'un juge au Tribunal de première instance, qui la préside, d'un représentant du département
-de justice, police et sécurité et d'un représentant de la profession entrant en considération (agents en fonds de commerce, agents de renseignements).(4)
+au département(11).
+2 Celui-ci transmet la demande à une commission de taxation de 3 membres, composée d'un juge au Tribunal de première instance, qui la préside, d'un représentant du
+département(11) et d'un représentant de la profession entrant en considération (agents en fonds de commerce, agents de renseignements). (4)
 3 La commission est nommée tous les quatre (2) ans par le Conseil d'Etat. Elle juge en dernier ressort après avoir entendu les parties.
 Art. 16 Carte de légitimation des agents de renseignements
 1 Les agents de renseignements et leurs employés doivent être en possession d'une carte de légitimation qu'ils sont tenus de présenter spontanément à toute personne à laquelle ils
@@ -87,22 +88,22 @@ contenir aucune expression qui puisse laisser supposer qu'il appartient à la po
 3 La carte de légitimation est délivrée par la chancellerie d'Etat contre un émolument fixé par le règlement sur les émoluments de l'administration cantonale, du 15 septembre 1975. (8)
 4 En cas de décès du titulaire, ou si celui-ci cesse son activité, la carte doit être immédiatement restituée à la chancellerie d'Etat.
 Art. 17
-Les agents de renseignements ont l'obligation de communiquer au département de justice, police et sécurité l'état civil complet des personnes qu'ils emploient, ainsi que tout
-changement survenu dans leur personnel.
-Art. 18 Renseignements fournis aux détectives privés par l'administration
+Les agents de renseignements ont l'obligation de communiquer au département (11) l'état civil complet des personnes qu'ils emploient, ainsi que tout changement survenu dans leur
 
+personnel.
+Art. 18 Renseignements fournis aux détectives privés par l'administration
 1 Les départements sont autorisés à fournir aux détectives privés, pour les besoins de leur activité professionnelle, moyennant finance, des renseignements d'ordre administratif. Ils ne
 peuvent cependant le faire lorsqu'il s'agit de renseignements secrets (art. 320 CPS) ou lorsqu'il peut en résulter un préjudice quelconque pour des tiers.
 2 En cas d'abus, cette faculté est supprimée temporairement ou définitivement, sans préjudice des sanctions administratives ou pénales pouvant en découler (art. 16 de la loi).
 Art. 19 Commission de surveillance des agents en fonds de commerce
-Tous les quatre ans (2), les agents en fonds de commerce sont convoqués en temps utile par le département de justice, police et sécurité pour élire deux membres titulaires et un
-suppléant de la commission de surveillance (art. 10 de la loi).
+Tous les quatre ans (2), les agents en fonds de commerce sont convoqués en temps utile par le département (11) pour élire deux membres titulaires et un suppléant de la commission
+de surveillance (art. 10 de la loi).
 Art. 20
 1 Ne sont électeurs et éligibles que les agents en fonds de commerce et les agents d'affaires inscrits sur le tableau officiel dressé par le Conseil d'Etat.
 2 L'élection a lieu au bulletin secret. Sont élus ceux qui obtiennent le plus grand nombre de voix. En cas d'égalité, le candidat le plus âgé l'emporte.
 Art. 21
-Un bureau électoral est constitué par le département de justice, police et sécurité. Il se compose d'un représentant de ce département, qui préside l'élection, et de deux adjoints choisis
-parmi les agents en fonds de commerce.
+Un bureau électoral est constitué par le département (11). Il se compose d'un représentant de ce département, qui préside l'élection, et de deux adjoints choisis parmi les agents en
+fonds de commerce.
 Art. 22
 Ce bureau tranche tous les cas litigieux. Il dresse un procès-verbal de ses opérations et le transmet dans les 48 heures, dès la clôture du scrutin, au Conseil d'Etat, en indiquant, dans
 l'ordre de leur nomination, les candidats élus.
@@ -110,11 +111,11 @@ Art. 23
 1 Les réclamations qui peuvent s'élever au sujet de l'élection doivent être adressées au Conseil d'Etat. (3)
 2 Le Conseil d'Etat statue sur la validité de l'élection et sur toute réclamation y relative.
 3 Il n'en prononce la nullité que si l'inobservation des conditions et formes prescrites, ou les irrégularités constatées, ont pu influer sur le résultat définitif de l'élection. Dans ce cas, il
-invite le département de justice, police et sécurité à procéder à une nouvelle élection.
+invite le département (11) à procéder à une nouvelle élection.
 Art. 24
 Les mêmes règles et formes sont applicables, en cas de vacance, aux élections complémentaires.
 Art. 25
-Le département de justice, police et sécurité est chargé du secrétariat de la commission de surveillance et de la tenue des procès-verbaux de ses séances.
+Le département(11) est chargé du secrétariat de la commission de surveillance et de la tenue des procès-verbaux de ses séances.
 
 RSG
 
@@ -122,13 +123,39 @@ Intitulé
 
 I 2 12.01
 
-R d'exécution de la loi sur les agents intermédiaires
+R d’exécution de la loi sur les agents intermédiaires
 
 Date d'adoption
-31.10.1950
 
 Entrée en vigueur
+
+31.10.1950
+
 05.11.1950
+
+—
+15.10.1957
+22.04.1969
+02.06.1970
+15.09.1975
+12.12.1983
+09.07.1986
+08.03.1993
+22.12.1993
+26.01.1996
+30.05.2006
+
+28.06.1951
+01.12.1957
+29.04.1969
+11.06.1970
+01.01.1976
+22.12.1983
+17.07.1986
+18.03.1993
+01.01.1994
+23.03.1996
+30.05.2006
 
 Modifications :
 1. d.t. : 26 devenu sans objet
@@ -141,26 +168,4 @@ Modifications :
 8. n.t. : 16/3
 9. n.t. : dénomination du département (7/1, 8, 14/1, 15/1-2, 17, 19, 21, 23/3, 25)
 10. n.t. : 1/1d
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
-15.10.1957
-22.04.1969
-02.06.1970
-15.09.1975
-12.12.1983
-09.07.1986
-08.03.1993
-22.12.1993
-26.01.1996
-
-28.06.1951
-01.12.1957
-29.04.1969
-11.06.1970
-01.01.1976
-22.12.1983
-17.07.1986
-18.03.1993
-01.01.1994
-23.03.1996
+11. n.t. : rectification selon 7C/1, B 2 05 (7, 8, 14, 15, 17, 19, 21, 23, 25)
