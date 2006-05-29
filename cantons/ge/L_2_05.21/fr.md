@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.21"
 title: "Règlement relatif aux taxes d'épuration et d'écoulement des eaux"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/174751/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/174752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31356"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ arrête :
 
 Chapitre I Autorité compétente
 Art. 1 Autorité compétente
-1 Le département de l'intérieur, de l'agriculture et de l'environnement (ci-après : département) est l'autorité compétente chargée de l'application du présent règlement. (2)
+1 Le département du territoire (13) (ci-après : département) est l'autorité compétente chargée de l'application du présent règlement. (2)
 2 Il statue sur toute contestation relative à la taxe annuelle d'épuration ou à la taxe d'écoulement.
 
 Chapitre II Taxe annuelle d'épuration
@@ -76,7 +76,7 @@ c) 6 000 F par m3 /h pour les débits de plus de 50 m 3 /h.
 2 Cette taxe peut être multipliée par un coefficient supérieur à l'unité si la nature et le degré de pollution des eaux résiduaires le justifient. Les frais d'expertise permettant de déterminer
 ce coefficient sont à la charge du requérant. Ce coefficient tient compte de l'équivalence-habitant de l'eau résiduaire industrielle considérée.
 3 Pour les élevages industriels équipés d'une station de prétraitement, la taxe d'épuration est calculée à raison de 300 F par unité de gros bétail. Le nombre d'unités de gros bétail est
-déterminé conformément aux dispositions du règlement sur les eaux résiduaires d'origine agricole, du 7 décembre 1973.
+déterminé conformément aux directives fédérales et à celles des associations professionnelles.(12)
 Art. 9 Taxe d'écoulement pour les autres bâtiments
 Pour les autres bâtiments, la taxe d'écoulement est fixée comme suit :
 a) pour les écoles, 40 F par élève;
@@ -92,11 +92,11 @@ Art. 10 Taxe d'écoulement pour les constructions ne comportant pas d'eaux usée
 Pour ces constructions, la taxe d'écoulement est fixée comme suit :
 a) pour les hangars, dépôts ou autres, 10 F par m 2 de surface construite;
 b) pour les parkings excédant 5 places, 10 F par m 2 de surface construite. La surface prise en considération est définie par l'aire de projection de la construction. Un abattement
-du montant de la taxe est accordé pour les parkings réalisés avec des matériaux perméables; le calcul est établi selon les directives du département de l'aménagement, de
-l'équipement et du logement, au prorata de la surface concernée;
+du montant de la taxe est accordé pour les parkings réalisés avec des matériaux perméables; le calcul est établi selon les directives du département des constructions et des
+technologies de l'information, au prorata de la surface concernée;
 
 c) pour les serres, 10 F par m 2 de surface construite. Un abattement du montant de la taxe est accordé pour les serres équipées d'une installation de rétention des eaux
-pluviales; le calcul est établi, selon les directives du département de l'aménagement, de l'équipement et du logement, au prorata du débit évacué au réseau.
+pluviales; le calcul est établi, selon les directives du département des constructions et des technologies de l'information, au prorata du débit évacué au réseau.
 Art. 11 Taxe complémentaire
 En cas de changement d'affectation ou d'agrandissement de la surface construite, il est perçu une taxe complémentaire calculée proportionnellement à l'augmentation de la surface
 brute d'habitation, de plancher ou de la surface brute construite et pour les eaux résiduaires en fonction de leur quantité, conformément aux articles 7 à 10.
@@ -135,6 +135,8 @@ Entrée en vigueur
 18.09.2002
 22.10.2003
 20.10.2004
+15.03.2006
+30.05.2006
 
 01.01.1994
 21.04.1994
@@ -147,6 +149,8 @@ Entrée en vigueur
 01.01.2003
 01.01.2004
 01.01.2005
+23.03.2006
+30.05.2006
 
 Modifications :
 1. n.t. : dénomination du département (1/1, 10/b)
@@ -160,5 +164,5 @@ Modifications :
 9. n.t. : 2/1
 10. n.t. : 2/1
 11. n.t. : 2/1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+12. n.t. : 8/3
+13. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
