@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 30.01"
 title: "Règlement d'exécution de la loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/174931/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/174932/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31371"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'article 21 de la loi sur les ventes volontaires aux enchères publiques, du 24 juin 1983 (ci-après : la loi),
 arrête :
 Art. 1 Autorisation
-1 L'huissier requis de prêter son ministère pour une vente volontaire aux enchères publiques établit la demande d'autorisation à l'adresse du département de justice, police et sécurité
-(ci-après : le département) sur la formule délivrée par ce dernier.
+1 L'huissier requis de prêter son ministère pour une vente volontaire aux enchères publiques établit la demande d'autorisation à l'adresse du département de l'économie et de la
+santé(3) (ci-après : le département) sur la formule délivrée par ce dernier.
 2 Il joint à la requête les documents et attestations établissant qu'aucun des motifs prévus à l'article 3, alinéa 2, de la loi ne s'oppose à la vente, notamment les attestations de l'office
 des poursuites, de l'office des faillites, de la justice de paix, et, en cas de vente d'armes, une copie de l'annonce faite aux services de la police.
 Art. 2 Vente d'armes et de munitions
@@ -445,12 +445,13 @@ Entrée en vigueur
 
 03.12.1984
 22.12.1993
+30.05.2006
 
 13.12.1984
 01.01.1994
+30.05.2006
 
 Modifications :
 1. n.t. : 17/5
 2. n.t. : dénomination du département (1/1)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
