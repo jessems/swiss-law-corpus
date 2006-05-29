@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2004-10-26"
-source: "https://www.lexfind.ch/tolv/176531/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/176533/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -49,17 +49,17 @@ b) les emprises qui doivent être cédées gratuitement au domaine public;
 c) les conduites d'eau et d'énergie ainsi que les systèmes d'assainissement des eaux usées et pluviales nouveaux ou existants, établis en coordination avec la planification
 pouvant résulter d'autres instruments. Sont également prévus, le cas échéant, les secteurs contraignants de gestion des eaux pluviales, conformément au plan général
 d'évacuation des eaux de la commune.
-3 Les plans localisés de quartier de quartier mentionnent expressément le contenu de l'alinéa 5 ci-après. Ils indiquent, le cas échéant :
-a) les bâtiments déclarés maintenus en raison de leur intérêts, l'article 90, alinéa 1, de la loi sur les construction et installations diverses, du 14 avril 1988, étant applicable par
+3 Les plans localisés de quartier mentionnent expressément le contenu de l'alinéa 5 ci-après. Ils indiquent, le cas échéant :
+a) les bâtiments déclarés maintenus en raison de leur intérêt, l'article 90, alinéa 1, de la loi sur les construction et installations diverses, du 14 avril 1988, étant applicable par
 analogie aux travaux exécutés dans ces immeubles, sous réserve de cas d'intérêts public;
-b) les remaniements parcellaire nécessaire à la réalisation du plan;
+b) les remaniements parcellaires nécessaires à la réalisation du plan;
 c) les bâtiments dont la démolition est prévue et les arbres à abattre. (24)
 Effets
 
 4 Les projets de construction établis selon les normes d'une zone de développement doivent être conformes aux plans localisés de quartier adoptés en application de l'article 2.
-Toutefois, lors du contrôle de conformité des requêtes en autorisation de construire avec le plan localisé de quartier, le département peut admettre que le projet s'écarte du plan dans la
-mesure où la mise au point technique du dossier ou un autre motif d'intérêt général le justifie. Il en va de même pour la réalisation des éléments d'équipement de base visés à l'alinéa 2,
-lettre c. (23)
+Toutefois, lors du contrôle de conformité des requêtes en autorisation de construire avec le plan localisé de quartier, le département des constructions et des technologies de
+l'information(25) peut admettre que le projet s'écarte du plan dans la mesure où la mise au point technique du dossier ou un autre motif d'intérêt général le justifie. Il en va de même
+pour la réalisation des éléments d'équipement de base visés à l'alinéa 2, lettre c.(23)
 5 Le haut standard énergétique, reconnu comme tel par le service compétent, d'une construction prévue par un plan localisé de quartier constitue un motif d'intérêt général justifiant que
 le projet de construction s'écarte de ce plan. Dans cette hypothèse, la surface de plancher constructible peut excéder de 10% au maximum celle qui résulterait de la stricte application
 du plan.(24)
@@ -71,16 +71,16 @@ leur profit, selon les modalités prévues par les articles 30 et suivants de ce
 Délais pour équiper
 
 7 Dans un délai de deux ans à compter du dépôt d'une demande définitive d'autorisation de construire fondée sur un plan localisé de quartier entré définitivement en force, la commune
-intéressée est tenue d'adopter les crédits destinés au financement des travaux nécessaires à la réalisation des équipements prévus par ce plan. Le département informe
-immédiatement la commune du dépôt d'une telle demande d'autorisation. Ce délai est toutefois suspendu en cas de référendum municipal ou de recours dirigé contre le crédit
-municipal destiné à financer les travaux d'équipement.(24)
-8 A l'issue du délai visé à l'alinéa précédent, si l'instruction de la demande d'autorisation est terminée et s'il se déclare prêt à délivrer l'autorisation sollicitée, le département, d'office ou
-sur requête des propriétaires, demande à la commune de s'engager à commencer les travaux nécessaires à la réalisation des équipements prévus par le plan localisé de quartier au
-plus tard à l'ouverture du chantier. Ceux-ci, une fois commencés, doivent être poursuivis sans interruption.(24)
+intéressée est tenue d'adopter les crédits destinés au financement des travaux nécessaires à la réalisation des équipements prévus par ce plan. Le département des constructions et
+des technologies de l'information(25) informe immédiatement la commune du dépôt d'une telle demande d'autorisation. Ce délai est toutefois suspendu en cas de référendum municipal
+ou de recours dirigé contre le crédit municipal destiné à financer les travaux d'équipement.(24)
+8 A l'issue du délai visé à l'alinéa précédent, si l'instruction de la demande d'autorisation est terminée et s'il se déclare prêt à délivrer l'autorisation sollicitée, le département des
+constructions et des technologies de l'information,(25) d'office ou sur requête des propriétaires, demande à la commune de s'engager à commencer les travaux nécessaires à la
+réalisation des équipements prévus par le plan localisé de quartier au plus tard à l'ouverture du chantier. Ceux-ci, une fois commencés, doivent être poursuivis sans interruption.(24)
 9 La commune dispose d'un délai d'un mois pour produire l'engagement visé à l'alinéa précédent. (24)
-10 A défaut, les propriétaires peuvent demander au département de mettre la commune défaillante en demeure de les réaliser. Si la sommation demeure sans suite, les propriétaires
-peuvent demander au département, soit de procéder d'office aux travaux prévus par la loi sur les routes, du 28 avril 1967, ou la loi sur les eaux, du 5 juillet 1961, soit de leur permettre
-d'équiper eux-mêmes leurs terrains selon les plans approuvés par ledit département.(24)
+10 A défaut, les propriétaires peuvent demander au département des constructions et des technologies de l'information (25) de mettre la commune défaillante en demeure de les
+réaliser. Si la sommation demeure sans suite, les propriétaires peuvent demander au département, soit de procéder d'office aux travaux prévus par la loi sur les routes, du 28 avril
+1967, ou la loi sur les eaux, du 5 juillet 1961, soit de leur permettre d'équiper eux-mêmes leurs terrains selon les plans approuvés par ledit département. (24)
 11 Dans les deux cas prévus à l'alinéa 10, les propriétaires peuvent faire l'avance des frais nécessaires; ces frais sont répartis en proportion des surfaces brutes de plancher
 constructibles dont chaque parcelle dispose selon le plan. Dans un délai d'un an à compter de l'achèvement des travaux d'équipement à charge de la commune, celle-ci rembourse aux
 propriétaires la totalité de leurs avances de frais, y compris les intérêts. Dans ce cas, la taxe d'équipement prévue à l'article 4 est exigible sitôt le remboursement effectué.(24)
@@ -103,6 +103,7 @@ remaniement parcellaire. Le règlement annexé au plan localisé de quartier peu
 entre les propriétaires concernés ou sur la base d'un accord conclu entre eux. (20)
 Art. 5 (10) Besoins d'intérêt général
 1 En exécution de l'article 2, alinéa 1, lettre b, la délivrance de l'autorisation de construire est subordonnée à la condition que :
+
 Logements destinés à la location
 
 a) les bâtiments d'habitation locatifs répondent par le nombre, le type et les loyers des logements prévus à un besoin prépondérant d'intérêt général;
@@ -121,9 +122,10 @@ d) les garanties appropriées, assurant le respect des restrictions dont l'autor
 département des finances. (15) Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l'objet d'un nouvel agrément.
 3 Les prix et les loyers des bâtiments visés sous alinéa 1, lettres a et b, sont soumis au contrôle de l'Etat pendant une durée de 10 ans dès la date d'entrée moyenne dans les
 logements ou locaux, selon les modalités prévues au chapitre VI (art. 42 à 48) de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.
-Art. 5A (14) Elaboration du projet de plan localisé de quartier par le département
-1 Le projet de plan localisé de quartier est élaboré par le département de sa propre initiative ou sur demande du Conseil d'Etat ou d'une commune; il est mis au point par le
-département, en collaboration avec la commune et la commission d'urbanisme, sur la base d'un avant-projet étudié par le département, la commune ou des particuliers.
+Art. 5A (14) Elaboration du projet de plan localisé de quartier par le département du territoire (25)
+1 Le projet de plan localisé de quartier est élaboré par le département du territoire (25) (ci-après : le département) de sa propre initiative ou sur demande du Conseil d'Etat ou d'une
+commune; il est mis au point par le département, en collaboration avec la commune et la commission d'urbanisme, sur la base d'un avant-projet étudié par le département, la commune
+ou des particuliers.
 Elaboration du projet de plan localisé de quartier par la commune
 
 2 Les communes peuvent également solliciter en tout temps du Conseil d'Etat l'adoption, la modification ou l'abrogation d'un plan localisé de quartier concernant leur territoire. A cet
@@ -198,7 +200,7 @@ surfaces de plancher, réalisables selon ce plan, soient destinées à l'édific
 protection des locataires, du 4 décembre 1977. La déclaration d'utilité publique s'applique uniquement à la levée des servitudes de restriction à bâtir.
 Art. 7 (11) Recours
 Les modalités de recours prévues par les articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du
-département de l'aménagement, de l'équipement et du logement prises sur la base de la présente loi.
+département des constructions et des technologies de l'information(25) prises sur la base de la présente loi.
 Art. 8 (2) Restrictions de droit public
 Les immeubles soumis aux dispositions de la présente loi sont grevés, conformément aux prescriptions réglementaires, des restrictions de droit public y relatives et des hypothèques
 légales garantissant le paiement des prestations dues et des amendes encourues; mention et inscriptions en sont faites au registre foncier.
@@ -207,9 +209,9 @@ Tout contrevenant aux dispositions légales et réglementaires ou aux conditions
 revient total de l'immeuble tel qu'il a été prévu par le plan financier.
 Art. 10(2) Règlement
 Le Conseil d'Etat édicte, par voie réglementaire, les dispositions d'exécution et institue les procédures nécessaires en vue d'assurer l'application de la présente loi.
+
 Art. 11(8) Disposition finale
 1 La zone de développement 3 formant le « périmètre de développement de l'agglomération urbaine genevoise », créée par la loi du 29 juin 1957, demeure inchangée.
-
 2 Sous réserve des dispositions de la présente loi, les normes de la 3 e zone de construction, au sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont
 applicables aux terrains compris dans cette zone, dont les limites sont fixées par le plan ci-annexé, qui est déposé aux archives d'Etat.(11)
 Art. 12(20) Disposition transitoire
@@ -286,6 +288,10 @@ Entrée en vigueur
 29.05.2004
 26.10.2004
 
+30.05.2006
+
+30.05.2006
+
 Modifications :
 1. n.t. : 1, 7
 2. n. : 8-10; n.t. : 5
@@ -315,14 +321,13 @@ n.t. : 6/1-4, 6/7-8, 6/10
 n.t. : (d. : 6/11
 22. n.t. : 2/2, 6/13; a. : 2A
 23. n.t. : 3/4
-24. n. : (d. : 3/5-11
-n.t. : 3/3, 3/11-12
 
 6/14-15);
 6/13), 6/4-12
 
-3/6-12) 3/5, (d. : 12/1
-
+24. n. : (d. : 3/5-11
+3/6-12) 3/5,
+(d. : 12/1
 12/2) 12/1;
-
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
+n.t. : 3/3, 3/11-12
+25. n.t. : rectification selon 7C/1, B 2 05 (3, 5A, 7)
