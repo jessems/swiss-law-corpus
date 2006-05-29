@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 60"
 title: "Loi sur l'application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "2004-05-29"
-source: "https://www.lexfind.ch/tolv/172331/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/172335/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31136"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Loi sur l'application de la loi fédérale sur les
 chemins pour piétons et les chemins de
 randonnée pédestre
+(LaLCPR)
 
 L 1 60
 
@@ -31,7 +32,7 @@ chemins de randonnée pédestre, afin de créer des réseaux cohérents et attra
 2 Elle règle la procédure d'établissement et de modification des plans fixant les réseaux des chemins pour piétons et des chemins de randonnée pédestre, fixe leurs effets ainsi que les
 mesures d'aménagement et de conservation des réseaux.
 Art. 2 Autorité compétente
-Le département de l'aménagement, de l'équipement et du logement (ci-après : le département) est chargé de l'application de la présente loi.
+Le département du territoire (2) (ci-après : le département) est chargé de l'application de la présente loi.
 Art. 3 Définitions
 1 Les chemins pour piétons se trouvent, en général, à l'intérieur des agglomérations. Ils visent à faciliter les déplacements à pied. Ils comprennent les chemins pour piétons proprement
 dits, les zones piétonnes, les rues résidentielles ou autres voies du même type, ainsi que les promenades dans les parcs publics. Ils desservent et relient notamment les zones
@@ -90,6 +91,7 @@ Art. 11 Effets juridiques
 2 Les autorités garantissent, dans le cadre de la législation en vigueur, une libre circulation des piétons sur ces chemins et prennent les mesures juridiques et techniques propres à
 assurer la continuité et le confort des chemins pour piétons ou de randonnée pédestre et en particulier leurs raccordements. Le cas échéant, elles intègrent notamment le tracé des
 chemins pour piétons et de randonnée pédestre fixés par les plans directeurs dans les plans d'affectation au sens de l'article 13 de la loi d'application de la loi fédérale sur
+
 l'aménagement du territoire, du 4 juin 1987.
 
 Chapitre II Plans localisés de chemin pédestre
@@ -112,9 +114,11 @@ Art. 14 Effets juridiques
 2 Les chemins pour piétons ou de randonnée pédestre, à créer ou dont l'accès n'est pas garanti au public, figurant dans un plan localisé de chemin pédestre ou un autre plan
 d'affectation au sens de l'article 13 de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987, sont déclarés d'utilité publique et leur établissement, maintien
 et remplacement peuvent être assurés par voie d'expropriation selon la loi sur l'expropriation pour cause d'utilité publique, du 10 juin 1933. Lorsque la commune concernée entend
-exercer son droit d'expropriation, elle soumet le projet d'expropriation au département qui procède conformément aux articles 32 et suivants de cette loi.
+exercer son droit d'expropriation, elle soumet le projet d'expropriation au département des constructions et des technologies de l'information(2) qui procède conformément aux articles
+32 et suivants de cette loi.
 3 L'article 13B de la loi d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987, est applicable. (1)
-4 Les restrictions à la propriété foncière en faveur du public peuvent faire l'objet de mentions au registre foncier à la demande du département.
+4 Les restrictions à la propriété foncière en faveur du public peuvent faire l'objet de mentions au registre foncier à la demande du département des constructions et des technologies de
+l'information.(2)
 
 Titre III Réalisation, entretien, signalisation des chemins, coordination avec les mesures de circulation et
 remplacement
@@ -129,16 +133,16 @@ leur signalisation. Les propriétaires fonciers ont l'obligation de tolérer sur
 4 En zone de développement, la réalisation et l'entretien des chemins pour piétons et de randonnée pédestre sur fonds privés incombent toutefois, en principe, aux propriétaires de ces
 fonds.
 Art. 16 Coordination avec les mesures de circulation
-Les plans adoptés en vertu de la présente loi seront pris en compte par le département de l'intérieur, de l'agriculture et de l'environnement pour l'établissement de mesures concernant
-la circulation, notamment en matière de modération du trafic.
+Les plans adoptés en vertu de la présente loi seront pris en compte par le département (2) pour l'établissement de mesures concernant la circulation, notamment en matière de
+modération du trafic.
 Art. 17 Remplacement des chemins
 Le département impose le remplacement du chemin touché aux frais de l'auteur de l'atteinte lorsque les conditions posées par la législation fédérale sont remplies.
 Art. 18 Subsides de l'Etat
 Lorsque l'intérêt de l'ouvrage envisagé dépasse un cadre strictement communal, le Conseil d'Etat peut proposer au Grand Conseil de financer sa réalisation en tenant compte de la
 situation financière de la commune concernée.
 
-Titre IV Dispositions finales
-Art. 19 Disposition transitoire
+Titre IV Dispositions finales et transitoires
+Art. 19 Dispositions transitoires
 Les communes disposent d'un délai de 3 ans au maximum à compter de l'entrée en vigueur de la présente loi pour élaborer leur projet de plan directeur fixant le réseau des chemins
 pour piétons situés et à créer sur leur territoire, conformément à l'article 5.
 
@@ -148,7 +152,7 @@ Intitulé
 
 L 1 60
 
-L sur l'application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée
+L sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée
 pédestre
 
 Date d'adoption
@@ -160,10 +164,11 @@ Entrée en vigueur
 06.02.1999
 
 01.04.2004
+30.05.2006
 
 29.05.2004
+30.05.2006
 
-Modification :
+Modifications :
 1. n.t. : 14/3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : rectification selon 7C/1, B 2 05 (2, 14, 16)
