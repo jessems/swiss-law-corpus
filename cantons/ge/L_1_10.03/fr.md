@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.03"
 title: "Règlement concernant la classification des voies publiques"
 lang: "fr"
-version: "1999-11-04"
-source: "https://www.lexfind.ch/tolv/171777/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/171778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31070"
 format: "pdf"
 ---
@@ -1186,8 +1186,7 @@ Veyrier
 (Partie route de l'Uche), de la route de Veyrier (RC 26) au chemin des Marais (RCP 1).
 
 Art. 4 Carte
-La carte établie le 31 janvier 1997, annexe à la loi (art. 96, al. 2), peut être consultée et achetée au département de l'aménagement, de l'équipement et du logement, service de
-l'information du territoire.
+La carte établie le 31 janvier 1997, annexe à la loi (art. 96, al. 2), peut être consultée et achetée au département du territoire (1), service de l'information du territoire.
 Art. 5 Clause abrogatoire
 Le règlement concernant la classification des voies publiques, du 13 avril 1988, est abrogé.
 
@@ -1199,12 +1198,17 @@ L 1 10.03
 
 R concernant la classification des voies publiques
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-27.10.1999
 
 Entrée en vigueur
+
+27.10.1999
+
 04.11.1999
+
+30.05.2006
+
+30.05.2006
+
+Modification :
+1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4)
