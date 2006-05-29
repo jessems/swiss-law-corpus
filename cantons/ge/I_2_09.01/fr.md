@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 09.01"
 title: "Règlement d'exécution de la loi sur le commerce des objets usagés ou de seconde main"
 lang: "fr"
-version: "1997-11-20"
-source: "https://www.lexfind.ch/tolv/171847/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/171848/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31078"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Le CONSEIL D'ETAT de la République et canton de Genève,
 vu l'article 15 de la loi sur le commerce d'objets usagés ou de seconde main, du 16 juin 1988 (ci-après : loi),
 arrête :
 Art. 1 Département compétent
-Le département de justice, police et sécurité (ci-après : département) est chargé de l'application des dispositions sur le commerce d'objets usagés ou de seconde main.
+Le département de l'économie et de la santé (5) (ci-après : département) est chargé de l'application des dispositions sur le commerce d'objets usagés ou de seconde main.
 Art. 2 Foires et activités caritatives temporaires
 Sont considérées comme temporaires les foires et les activités caritatives dont la durée n'excède pas 7 jours.
 Art. 3 Pièce à produire
@@ -70,16 +70,17 @@ Entrée en vigueur
 31.03.1993
 22.12.1993
 12.11.1997
+30.05.2006
 
 15.10.1992
 08.04.1993
 01.01.1994
 20.11.1997
+30.05.2006
 
 Modifications :
 1. n. : 5/4; n.t. : 8/1
 2. n. : 5/5
 3. n.t. : dénomination du département (1)
 4. n.t. : 5/4
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+5. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
