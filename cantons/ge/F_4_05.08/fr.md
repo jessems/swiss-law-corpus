@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.08"
 title: "Règlement fixant le tarif des émoluments applicables aux interventions effectuées par l'inspection cantonale du service du feu"
 lang: "fr"
-version: "1996-02-08"
-source: "https://www.lexfind.ch/tolv/170487/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/170492/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30950"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement fixant le tarif des émoluments
 applicables aux interventions effectuées par
 l'inspection cantonale du service du feu
+(REmFeu)
 
 F 4 05.08
 
@@ -26,37 +27,27 @@ vu l'article 10 de la loi sur le ramonage et les contrôles spécifiques des ém
 arrête :
 Art. 1 (2) Tarif applicable
 Le tarif applicable par l'inspection cantonale du service du feu (ci-après : inspection) pour ses interventions est le suivant :
-a)
-
-intervention de l'inspecteur cantonal et de ses adjoints,
+a) intervention de l'inspecteur cantonal et de ses adjoints,
 par heure :
-
-b)
-
-par heure :
-c)
-
-95 F
-
-intervention d'un instructeur,
-par heure :
-
-e)
-
-135 F
-
-intervention d'un inspecteur,
-par heure :
-
-d)
 
 160 F
 
-intervention d'un chef de section,
+b) intervention d'un chef de section,
+par heure :
+
+135 F
+
+c) intervention d'un inspecteur,
+par heure :
 
 95 F
 
-travaux de secrétariat,
+d) intervention d'un instructeur,
+par heure :
+
+95 F
+
+e) travaux de secrétariat,
 par heure :
 
 80 F
@@ -72,8 +63,8 @@ Art. 3A (2) Cours d'instruction des équipes d'entreprises
 2 Un émolument supplémentaire est facturé à l'entreprise dont le personnel astreint ne s'est pas présenté au cours d'instruction; il correspond au minimum au montant du prix demandé
 pour le cours.
 Art. 4 (2) Remboursement de frais
-Le département de justice, police et sécurité peut exiger des entreprises, des responsables ou des propriétaires d'établissements ou d'installations, le remboursement de tout ou partie
-des frais engagés pour des cours d'instruction, des travaux d'études, expertises, notamment, non prévus dans le présent règlement.
+Le département des constructions et des technologies de l'information (4) peut exiger des entreprises, des responsables ou des propriétaires d'établissements ou d'installations, le
+remboursement de tout ou partie des frais engagés pour des cours d'instruction, des travaux d'études, expertises, notamment, non prévus dans le présent règlement.
 
 RSG
 
@@ -85,7 +76,7 @@ Entrée en vigueur
 
 F 4 05.08
 
-R fixant le tarif des émoluments applicables aux interventions effectuées par l'inspection cantonale
+R fixant le tarif des émoluments applicables aux interventions effectuées par l’inspection cantonale
 du service du feu
 
 21.01.1991
@@ -95,14 +86,15 @@ du service du feu
 04.05.1992
 27.07.1994
 31.01.1996
+30.05.2006
 
 14.05.1992
 04.08.1994
 08.02.1996
+30.05.2006
 
 Modifications :
 1. n.t. : 4
 2. n. : 3°cons., 3A; n.t. : 1, 4
 3. n.t. : 3/1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : rectification selon 7C/1, B 2 05 (4)
