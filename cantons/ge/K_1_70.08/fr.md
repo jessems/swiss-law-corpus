@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.08"
 title: "Règlement sur la protection de l'air"
 lang: "fr"
-version: "2002-08-01"
-source: "https://www.lexfind.ch/tolv/173064/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/173065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31202"
 format: "pdf"
 ---
@@ -159,7 +159,7 @@ Internet de l'Etat.
 Art. 20 Commission de suivi
 Une commission est chargée du suivi du plan de mesures. Elle est composée comme suit :
 a) un représentant du service cantonal de protection de l'air;
-b) un représentant de l'office des transports et de la circulation;
+b) un représentant de l'office cantonal de la mobilité; (1)
 c) un représentant du secteur de protection de l'environnement des entreprises de l'office cantonal de l'inspection et des relations du travail;
 d) un représentant de l'inspection cantonale du feu et de la sécurité;
 e) un représentant du service cantonal de l'énergie;
@@ -183,8 +183,8 @@ Chapitre V Procédures administratives
 Section 1 Mesures administratives et sanctions
 Art. 23 Mesures administratives
 1 Les autorités compétentes notifient aux intéressés les mesures nécessaires à l'application de la législation fédérale et du présent règlement.
-2 Elles fixent un délai pour leur exécution, à moins qu'elles n'invoquent un danger imminent.
 
+2 Elles fixent un délai pour leur exécution, à moins qu'elles n'invoquent un danger imminent.
 Art. 24 Travaux d'office
 1 En cas d'urgence, et afin d'assurer la mise en oeuvre du présent règlement et la législation fédérale dont il émane, les autorités compétentes peuvent entreprendre d'office les
 mesures qui n'ont pas été exécutées dans les 24 heures qui suivent leur notification.
@@ -230,12 +230,17 @@ K 1 70.08
 
 R sur la protection de l'air
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-19.06.2002
 
 Entrée en vigueur
+
+19.06.2002
+
 01.08.2002
+
+30.05.2006
+
+30.05.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (20/b)
