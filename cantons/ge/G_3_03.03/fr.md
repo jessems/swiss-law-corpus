@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 03.03"
 title: "Règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)"
 lang: "fr"
-version: "2003-02-01"
-source: "https://www.lexfind.ch/tolv/173449/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/173451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31240"
 format: "pdf"
 ---
@@ -34,13 +34,13 @@ protéger la population, les infrastructures et les bases de la vie.
 2 Il complète les dispositions légales et réglementaires relatives aux divers types de risque et d'intervention et s'y substitue s'il y a lieu.
 Art. 2 Organes permanents
 1 La mise en œuvre du présent règlement relève :
-a) d'une délégation du Conseil d'Etat (ci-après : la délégation) composée du chef du département de justice, police et sécurité (président), du chef du département des affaires
-militaires, du chef du département de l'action sociale et de la santé et du chancelier d'Etat;
+a) d'une délégation du Conseil d'Etat (ci-après : la délégation) composée du chef du département des institutions (1) (président), du chef du département du territoire, (1) du chef
+du département de l'économie et de la santé,(1) du chef du département des constructions et des technologies de l'information (1) et du chancelier d'Etat;
 b) d'une commission exécutive composée du chef de la police (président), du directeur de la sécurité civile (vice-président), du chef d'état-major de la police, du commandant du
 service d'incendie et de secours de la Ville de Genève (ci-après : le service d'incendie et de secours), du commandant du service de sécurité de l'aéroport, du chef de la brigade
 sanitaire cantonale, du directeur de la division des exploitations et de l'intervention de l'environnement, d'un représentant de l'Association des communes genevoises et d'un
-officier de liaison de la division territoriale 1; le président de la commission exécutive peut en outre y associer des responsables des cellules mentionnées à l'article 14 du présent
-règlement.
+officier de liaison de la Région(1) territoriale 1; le président de la commission exécutive peut en outre y associer des responsables des cellules mentionnées à l'article 14 du
+présent règlement.
 2 La police assure les moyens humains et logistiques qui ne relèvent pas d'une autre entité en vue de la mise en œuvre du présent règlement, en particulier l'ensemble des
 communications.
 Art. 3 Principe de fonctionnement
@@ -96,8 +96,8 @@ l'observation des mesures prises.
 Art. 10 Itinéraires
 La police fixe et assure les itinéraires prioritaires pour la circulation des moyens d'intervention.
 Art. 11 Compagnie de sapeurs-pompiers
-1 Lorsqu'une compagnie de sapeurs-pompiers est engagée, l'officier qui la commande collabore avec le commandant du service d'incendie et de secours.
 
+1 Lorsqu'une compagnie de sapeurs-pompiers est engagée, l'officier qui la commande collabore avec le commandant du service d'incendie et de secours.
 2 Au moment où un sinistre est circonscrit, qu'il ne reste qu'à en maîtriser les derniers effets et que le service d'incendie et de secours peut se désengager, l'officier des sapeurspompiers en reprend la responsabilité ou, à défaut, celle-ci est remplie par le chef du service spécialisé pour le genre du sinistre.
 Art. 12 Appui sanitaire
 Lorsque des éléments d'intervention sanitaires supplémentaires sont appelés sur place, ils collaborent avec le chef de la brigade sanitaire cantonale ou son remplaçant et se
@@ -181,8 +181,8 @@ Art. 23 Cellule presse/information
 1 Elle est chargée de l'information à l'intention du public et des médias, en liaison avec le chef de l'information de la chancellerie d'Etat, selon les directives de l'autorité politique et du
 chef de l'état-major des opérations.
 2 Le responsable de cette cellule est l'officier de presse de la police ou son remplaçant.
-Art. 24 Cellule réseaux fixes
 
+Art. 24 Cellule réseaux fixes
 1 Elle est chargée, lorsque les réseaux d'eau, de gaz, de chauffage à distance ou d'électricité sont menacés ou perturbés :
 a) d'analyser la situation;
 b) de proposer des mesures de restriction éventuelles;
@@ -247,8 +247,8 @@ Art. 34 Dispositions financières
 l'établissement public autonome dont sont issus les responsables de cellules.
 3 Toutes les autres dépenses de fonctionnement et d'investissement spécifiquement nécessaires à la mise sur pied du dispositif, tels que mandats, formation et participation à des
 exercices de personnes non rattachées à des corps d'intervention, équipements particuliers, font l'objet d'un centre de responsabilité budgétaire spécifique, géré par la police, qui est
-inscrit sous le département de justice, police et sécurité. Le cas échéant, des imputations internes en provenance de ce centre de responsabilité équilibrent les dépenses de
-fonctionnement ou d'investissement relevant du présent alinéa qui sont inscrites sous d'autres centres de responsabilité.
+inscrit sous le département des institutions.(1) Le cas échéant, des imputations internes en provenance de ce centre de responsabilité équilibrent les dépenses de fonctionnement ou
+d'investissement relevant du présent alinéa qui sont inscrites sous d'autres centres de responsabilité.
 Art. 35 Protection atomique-biologique-chimique coordonnée
 1 La commission exécutive, sous le contrôle de la délégation, veille à la préparation de directives avec plans d'urgence pour la protection atomique-biologique-chimique coordonnée, à
 l'intention du Conseil d'Etat.
@@ -269,8 +269,8 @@ La commission exécutive, sous le contrôle de la délégation, est chargée de 
 
 Chapitre IV Dispositions finales et transitoires
 Art. 37 Clause abrogatoire
-1 Le règlement concernant l'intervention, les secours et l'information lors de sinistre, du 13 avril 1988, est abrogé.
 
+1 Le règlement concernant l'intervention, les secours et l'information lors de sinistre, du 13 avril 1988, est abrogé.
 2 Le règlement concernant la protection atomique et chimique coordonnée, du 5 mai 1982, est abrogé.
 3 Le règlement relatif à l'état-major cantonal de crise, du 11 août 1993, est abrogé.
 4 Le règlement d'application de la loi sur le service sanitaire coordonné, du 30 septembre 1981, est abrogé.
@@ -285,12 +285,20 @@ G 3 03.03
 
 R sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris)
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-22.01.2003
 
 Entrée en vigueur
+
+22.01.2003
+
 01.02.2003
+
+30.05.2006
+
+30.05.2006
+
+Modifications :
+
+1. n.t. : rectification selon 7C/1, B 2 05 (2, 34)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
