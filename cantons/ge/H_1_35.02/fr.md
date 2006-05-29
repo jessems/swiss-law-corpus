@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 35.02"
 title: "Règlement concernant le service des fiacres"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/174286/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/174288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31317"
 format: "pdf"
 ---
@@ -22,19 +22,19 @@ arrête :
 
 Chapitre I(5) Autorisations
 Art. 1 (5) Octroi
-Est soumis au présent règlement et doit être au bénéfice d'une autorisation du département de justice, police et sécurité (ci-après : département) celui qui utilise la voie publique pour y
-faire stationner des voitures hippomobiles affectées au transport professionnel de personnes (fiacres).
+Est soumis au présent règlement et doit être au bénéfice d'une autorisation du département de l'économie et de la santé (7) (ci-après : département) celui qui utilise la voie publique pour
+y faire stationner des voitures hippomobiles affectées au transport professionnel de personnes (fiacres).
 Art. 2 (5) Bénéficiaires
-L'autorisation n'est accordée - sous réserve de l'article 5 - qu'aux personnes jouissant des droits civils, produisant un certificat de bonne vie et moeurs, possédant les qualités
-nécessaires pour assurer la capacité d'exploitation et justifiant d'installations reconnues suffisantes. L'intéressé doit être au bénéfice - sauf les ressortissants genevois - d'une attestation
-ou d'un permis d'établissement et d'un domicile régulier de 3 ans au moins dans le canton.
+L'autorisation n'est accordée – sous réserve de l'article 5 – qu'aux personnes jouissant des droits civils, produisant un certificat de bonne vie et moeurs, possédant les qualités
+nécessaires pour assurer la capacité d'exploitation et justifiant d'installations reconnues suffisantes. L'intéressé doit être au bénéfice – sauf les ressortissants genevois – d'une
+attestation ou d'un permis d'établissement et d'un domicile régulier de 3 ans au moins dans le canton.
 Art. 3 (5) Personnes morales
 L'autorisation peut être accordée à une personne morale pour autant qu'un représentant légal de la société remplisse les conditions de l'article 2.
 Art. 4 (5) Transfert
 Les autorisations sont personnelles. Une exploitation de fiacres ne peut être transférée sans l'accord du département.
 Art. 5 Nombre des fiacres
-Le nombre des fiacres est fonction du nombre maximum des emplacements sur la voie publique qui leur sont réservés par le département de l'intérieur, de l'agriculture et de
-l'environnement, en tenant compte des exigences de la circulation, de la place disponible et des besoins du public.
+Le nombre des fiacres est fonction du nombre maximum des emplacements sur la voie publique qui leur sont réservés par le département du territoire, (7) en tenant compte des
+exigences de la circulation, de la place disponible et des besoins du public.
 
 Chapitre II Véhicules et chevaux
 Art. 6 Fiacres
@@ -57,7 +57,7 @@ désigné par le département. L'examen médical porte notamment sur la vue, l'o
 nécessaire, le titulaire d'un permis de conduire spécial peut être soumis à un examen médical;
 b) justifiant d'une connaissance approfondie du cheval, de la topographie et des principaux monuments et sites de la ville et du canton, ainsi que des lois et règlements sur la
 circulation;
-c) produisant - sauf pour les ressortissants genevois - une attestation ou un permis d'établissement et justifiant d'un domicile régulier de 3 ans au moins dans le canton. (3)
+c) produisant – sauf pour les ressortissants genevois – une attestation ou un permis d'établissement et justifiant d'un domicile régulier de 3 ans au moins dans le canton. (3)
 Art. 9 (5) Emolument
 L'autorisation de mener est personnelle. A l'occasion de son établissement, il est perçu un émolument de 40 F. Elle doit être renouvelée tous les 3 ans et la taxe de renouvellement est
 de 20 F.
@@ -96,8 +96,7 @@ Le cocher peut refuser de transporter des bagages d'un poids supérieur à 75 kg
 
 Chapitre V Stations publiques
 Art. 19 Stationnement
-Les fiacres ne peuvent stationner que sur les emplacements qui leur sont réservés par le département de l'intérieur, de l'agriculture et de l'environnement (art. 5) et signalés par des
-écriteaux « Fiacres ».
+Les fiacres ne peuvent stationner que sur les emplacements qui leur sont réservés par le département du territoire (7) (art. 5) et signalés par des écriteaux « Fiacres ».
 Art. 20
 Les cochers rangent leur fiacre sur les places de stationnement dans la direction fixée par le département et dans l'ordre de leur arrivée à la station; ils répondent, dans cet ordre, aux
 demandes des clients.
@@ -164,6 +163,7 @@ Entrée en vigueur
 18.07.1990
 27.03.1991
 22.12.1993
+30.05.2006
 
 07.02.1964
 27.06.1968
@@ -171,6 +171,7 @@ Entrée en vigueur
 26.07.1990
 06.04.1991
 01.01.1994
+30.05.2006
 
 Modifications :
 1. n.t. : 23
@@ -179,5 +180,4 @@ Modifications :
 4. n.t. : 6/2, 9-10, 17, 23
 5. n.t. : chap. I, 1-4, 6/5, 8 phr.1, 9-10, 25, 27
 6. n.t. : dénomination du département (1)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. n.t. : rectification selon 7C/1, B 2 05 (1, 5, 19)
