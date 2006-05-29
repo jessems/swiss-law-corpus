@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 05.01"
 title: "Règlement d'application de la loi sur la faune"
 lang: "fr"
-version: "2004-12-14"
-source: "https://www.lexfind.ch/tolv/178206/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/178207/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31683"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Art. 1 Définitions
 environnement.
 2 La protection de la faune ne doit pas mettre en danger les personnes et les biens.
 Art. 2 (1) Autorité compétente
-Le service des forêts, de la protection de la nature et du paysage (ci-après : le service) est chargé de l'exécution du présent règlement.
+Le domaine de la nature et du paysage (2) (ci-après : le service) est chargé de l'exécution du présent règlement.
 Art. 3 Statistiques, inventaires, marques
 1 Il est tenu une statistique des animaux tués ou capturés.
 2 Le service peut confier des mandats à des bureaux spécialisés ou à des groupements compétents pour dresser les inventaires de populations animales.
@@ -298,14 +298,15 @@ Entrée en vigueur
 27.10.1999
 25.08.2004
 06.12.200447
+30.05.200652
 
 04.11.1999
 02.09.2004
 14.12.2004
+30.05.2006
 
 Modifications :
 1. n.t. : 2; a. : chap. VI, 29
 2. n.t. : 17/2
 3. n.t. : 9/3, 14
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : rectification selon 7C/1, B 2 05 (2)
