@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.10"
 title: "Règlement sur la protection contre le bruit et les vibrations"
 lang: "fr"
-version: "2005-05-05"
-source: "https://www.lexfind.ch/tolv/174181/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/174182/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31308"
 format: "pdf"
 ---
@@ -56,8 +56,8 @@ a) les pièces des habitations, à l'exclusion des cuisines sans partie habitabl
 b) les locaux d'exploitations dans lesquels des personnes séjournent régulièrement durant une période prolongée; en sont exclus les locaux destinés à la garde d'animaux de
 rente et les locaux où le bruit inhérent à l'exploitation est considérable.
 Art. 4 Service spécialisé en matière de protection contre le bruit et les rayonnements non ionisants
-1 Le service cantonal de protection contre le bruit et les rayonnements non ionisants du département de l'intérieur, de l'agriculture et de l'environnement est le service spécialisé en
-matière de protection contre le bruit et les rayonnements non ionisants. Le service :
+1 Le service cantonal de protection contre le bruit et les rayonnements non ionisants du département du territoire (2) est le service spécialisé en matière de protection contre le bruit et
+les rayonnements non ionisants. Le service :
 a) élabore le plan de mesures de protection contre le bruit en vue de son adoption par le Conseil d'Etat (art. 12 LaLPE);
 b) élabore les cadastres du bruit;
 c) émet les préavis requis dans la législation visée par le présent règlement;
@@ -66,7 +66,7 @@ OPB;
 e) vérifie sur demande des autorités compétentes les expertises confiées à un bureau spécialisé;
 f) peut procéder à des contrôles ou expertises notamment sur demande de particuliers;
 g) contrôle les immissions émanant d'installations dont l'autorisation relève de la compétence d'autorités fédérales (aéroport, lignes ferroviaires, etc.). (1)
-2 En application du principe de prévention et de l'article 15 de la loi fédérale, après avoir consulté le département de l'action sociale et de la santé, le service peut fixer des valeurs
+2 En application du principe de prévention et de l'article 15 de la loi fédérale, après avoir consulté le département de l'économie et de la santé, le service peut fixer des valeurs
 admissibles indicatives pour les nuisances sonores pour lesquelles le Conseil fédéral n'a pas édicté de valeurs limites d'immissions.
 3 Le service peut être consulté par les communes au sujet de l'octroi d'autorisations pour des procédés de réclame au sens de l'article 21 du règlement d'application de la loi sur les
 procédés de réclame, du 11 octobre 2000.
@@ -75,8 +75,8 @@ mesure où cette compétence n'est pas dévolue à une autre autorité.
 
 Chapitre II Coordination en matière de protection contre les nuisances sonores
 Art. 5 Commission cantonale de protection contre le bruit
-1 La commission cantonale de protection contre le bruit est rattachée au département de l'intérieur, de l'agriculture et de l'environnement. Sa composition, ses compétences et son
-mode de fonctionnement sont fixés par le règlement instituant une commission cantonale de protection contre le bruit, du 20 août 2002.
+1 La commission cantonale de protection contre le bruit est rattachée au département du territoire. (2) Sa composition, ses compétences et son mode de fonctionnement sont fixés par
+le règlement instituant une commission cantonale de protection contre le bruit, du 20 août 2002.
 Art. 6 Commission de suivi des projets d'assainissement du bruit des routes
 1 Le Conseil d'Etat institue une commission interdépartementale pour le suivi des projets d'assainissement du bruit des routes.
 2 Cette commission est chargée :
@@ -92,7 +92,7 @@ b) la direction du génie civil;
 c) la direction de la police des constructions;
 d) la direction du patrimoine et des sites;
 e) la direction de l'aménagement;
-g) l'office des transports et de la circulation;
+g) l'office cantonal de la mobilité; (2)
 h) la direction générale de la santé;
 i) les transports publics genevois;
 j) la gendarmerie;
@@ -149,14 +149,14 @@ d) les mesures prévues pour respecter les valeurs limites d'immissions conform�
 Art. 12 Protection contre le bruit produit par des installations de tir civiles et militaires
 1 La police des constructions prend toutes les décisions nécessaires à l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations
 produites par des installations de tir civiles.
-2 Le département des affaires militaires est compétent pour l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations produites
-par des installations de tir militaires.
+2 Le département du territoire est compétent pour l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations produites par des
+installations de tir militaires.
 Art. 13 Protection contre le bruit des installations sportives ou de loisirs en plein air
 La police des constructions est l'autorité compétente pour l'exécution de l'ordonnance sur la protection contre le bruit quand il s'agit de nuisances sonores et de vibrations produites par
 des installations sportives et de loisirs en plein air.
 Art. 14 Protection contre le bruit des routes
 1 La direction du génie civil prend les décisions nécessaires à l'exécution de l'ordonnance sur la protection contre le bruit lorsqu'il s'agit de nuisances sonores et de vibrations produites
-par le trafic routier. L'office des transports et de la circulation est consulté à chaque fois que cela est nécessaire.
+par le trafic routier. L'office cantonal de la mobilité(2) est consulté à chaque fois que cela est nécessaire.
 2 Elle assure la coordination de l'assainissement des routes nationales, cantonales et communales ainsi que la gestion des subventions fédérales. Elle élabore les plans pluriannuels
 d'assainissement et les communique à l'office fédéral des routes selon le calendrier fixé par l'ordonnance sur la protection contre le bruit.
 3 L'élaboration et la réalisation des projets d'assainissement incombent au détenteur de l'installation routière.
@@ -183,7 +183,7 @@ technique ou qui relève du comportement inapproprié du conducteur.
 
 Chapitre VI Nuisances sonores liées à des manifestations
 Art. 17 Protection contre le bruit lors de manifestations sportives ou de loisirs en plein air
-1 Le département de justice, police et sécurité est l'autorité compétente pour l'exécution de l'ordonnance son et laser, lors de manifestations sportives et de loisirs en plein air.
+1 Le département des institutions (2) est l'autorité compétente pour l'exécution de l'ordonnance son et laser, lors de manifestations sportives et de loisirs en plein air.
 2 En cas de nécessité, il requiert le préavis du service cantonal de protection contre le bruit et les rayonnements non ionisants.
 3 Les contrôles d'exposition du public aux nuisances sonores, lors de manifestations en plein air, sont effectués par la gendarmerie. Celle-ci peut faire appel au service cantonal de
 protection contre le bruit et les rayonnements non ionisants afin que celui-ci procède à des contrôles ou des expertises.
@@ -231,10 +231,12 @@ Entrée en vigueur
 
 05.05.2005
 
+30.05.2006
+
+30.05.2006
+
 Modifications :
 
 1. n. : 7/3g, (d. : 9/2
-
 9/3) 9/2; n.t. : 4/1g
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4, 5, 6, 14, 17)
