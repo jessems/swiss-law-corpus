@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.15"
 title: "Règlement applicable à certains sites protégés et aux réserves naturelles"
 lang: "fr"
-version: "1999-11-04"
-source: "https://www.lexfind.ch/tolv/172223/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/172224/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31123"
 format: "pdf"
 ---
@@ -26,9 +26,9 @@ arrête :
 Chapitre I Généralités
 Art. 1 But
 Le présent règlement fixe, sous réserve de dispositions particulières du plan de site adopté par le Conseil d'Etat, le régime applicable aux sites protégés dont la surveillance incombe au
-département de l'intérieur, de l'agriculture et de l'environnement (ci-après : département).
+département du territoire(4) (ci-après : département).
 Art. 2 Surveillance
-1 Le service des forêts, de la protection de la nature et du paysage veille au respect du présent règlement. (3)
+1 Le domaine de la nature et du paysage (5) veille au respect du présent règlement. (3)
 2 Les compétences de la gendarmerie sont réservées.
 Art. 2A (3) Commission consultative
 La commission consultative de la diversité biologique, instituée par la loi du 20 mai 1999, est consultée quant à la gestion des sites protégés et réserves naturelles.
@@ -87,8 +87,8 @@ naturelle dont ils assument la gestion.
 
 Chapitre IV Mesures, sanctions et recours
 Art. 19 Sanctions
-Les articles 50 à 61 de la loi sont applicables en cas de violation des dispositions du présent règlement ou des ordres de l'autorité compétente.
 
+Les articles 50 à 61 de la loi sont applicables en cas de violation des dispositions du présent règlement ou des ordres de l'autorité compétente.
 Art. 20 Voies de recours
 Les articles 62 et 63 de la loi sont applicables aux décisions de l'autorité compétente prises en application du présent règlement.
 
@@ -118,14 +118,18 @@ Entrée en vigueur
 20.12.1989
 22.12.1993
 27.10.1999
+28.02.2006
+30.05.2006
 
 30.12.1989
 01.01.1994
 04.11.1999
+28.02.2006
+30.05.2006
 
 Modifications :
 1. n.t. : dénomination du département (1)
 2. n.t. : dénomination du département (1)
 3. n. : 2A; n.t. : 2/1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
+5. n.t. : rectification selon 7C/1, B 2 05 (2/1)
