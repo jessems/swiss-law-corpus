@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24"
 title: "Loi sur la vente à l'emporter des boissons alcooliques"
 lang: "fr"
-version: "2005-02-01"
-source: "https://www.lexfind.ch/tolv/177056/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177057/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31564"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ b) dans les commerces de vente et de location de cassettes vidéo.
 2 La vente de boissons distillées à des mineurs est strictement interdite (art. 41, al. 1, lettre i, de la loi fédérale sur l'alcool).
 3 La vente de boissons fermentées à des mineurs de moins de 16 ans est strictement interdite (art. 37a de l'ordonnance fédérale sur les denrées alimentaires).
 Art. 5 Autorisation
-1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de justice, police et sécurité (ci-après le
+1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de l'économie et de la santé (1) (ci-après le
 département).
 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
 Art. 6 Conditions personnelles
@@ -122,12 +122,17 @@ I 2 24
 
 L sur la vente à l'emporter des boissons alcooliques
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-22.01.2004
 
 Entrée en vigueur
+
+22.01.2004
+
 01.02.2005
+
+30.05.2006
+
+30.05.2006
+
+Modification :
+1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (5)
