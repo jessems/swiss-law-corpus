@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/178303/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/178307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31691"
 format: "pdf"
 ---
 
 Loi instituant une commission consultative de la
 diversité biologique
+(LCCDB)
 
 M 5 38
 
@@ -60,14 +61,14 @@ h) 1 représentant des pêcheurs, proposé par la commission de la pêche.
 Art. 5 Vice-présidence et secrétariat
 1 La commission désigne un vice-président, choisi parmi ses membres, qui supplée le président en l'absence de ce dernier.
 2 Elle organise librement son bureau, dont elle fixe les attributions.
-3 Le service des forêts, de la protection de la nature et du paysage assiste aux séances de la commission et des sous-commissions avec voix consultative. Il assure le secrétariat de la
-commission.
+3 Le domaine de la nature et du paysage (1) assiste aux séances de la commission et des sous-commissions avec voix consultative. Il assure le secrétariat de la commission.
 Art. 6 Fonctionnement
 1 La commission se réunit aussi souvent que nécessaire, mais, en principe, 5 fois par an, sur convocation de son président.
 2 Elle peut faire appel à des experts, en cas de besoin, notamment au vétérinaire cantonal.
 3 Elle tient un procès-verbal de ses séances.
 4 Les préavis relatifs aux mesures régulatrices de la faune, visés à l'article 3, alinéa 2, lettre a, de la présente loi, mentionnent expressément la position adoptée par les membres de la
-commission constitutionnelle de la faune. Avec cette mention, ils valent préavis au sens de l'article 178A, alinéa 2, de la constitution genevoise.
+commission constitutionnelle de la faune. Avec cette mention, ils valent préavis au sens de l'article 178A, alinéa 2, de la constitution de la République et canton de Genève, du 24 mai
+1847.
 5 La commission établit un rapport sur ses activités à la fin de chaque législature, qu'elle soumet au Conseil d'Etat.
 6 Le Conseil d'Etat transmet ce rapport au Grand Conseil, qui en prend acte après l'avoir étudié.
 Art. 7 Sous-commissions
@@ -97,12 +98,17 @@ M 5 38
 
 L instituant une commission consultative de la diversité biologique
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-20.05.1999
 
 Entrée en vigueur
+
+20.05.1999
+
 01.01.2000
+
+30.05.2006
+
+30.05.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (5)
