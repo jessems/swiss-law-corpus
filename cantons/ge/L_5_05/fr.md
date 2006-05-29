@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2004-10-26"
-source: "https://www.lexfind.ch/tolv/171230/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/171232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -58,9 +58,9 @@ construire.(33)
 démolition, ils ne peuvent commencer avant l'entrée en force de l'autorisation s'y rapportant.(33)
 
 Art. 2 Demande d'autorisation
-1 Les demandes d'autorisation sont adressées au département chargé de l'aménagement, de l'équipement et
+1 Les demandes d'autorisation sont adressées au département chargé des constructions et des technologies
 
-du logement (ci-après : département).
+de l'information(37) (ci-après : département).
 2 Le règlement d'application détermine les pièces qui doivent être déposées par le demandeur et les indications
 que celui-ci doit fournir concernant les objets destinés à occuper le sous-sol de façon permanente.
 3 Les plans et autres documents joints à toute demande d'autorisation publiée dans la Feuille d'avis officielle
@@ -163,8 +163,8 @@ cette publication et la fin de la procédure, y compris une éventuelle instance
 délivrées par le département en relation avec l'autorisation principale et nécessaires à la réalisation du projet,
 telles les autorisations de démolir ou de transformer, est prolongée jusqu'à l'échéance de validité reportée de
 l'autorisation de construire. Le présent alinéa s'applique par analogie aux autorisations énergétiques et aux
-autorisations d'abattage d'arbres délivrées par le département de l'intérieur, de l'agriculture et de
-l'environnement en relation avec une autorisation de construire.(30)
+autorisations d'abattage d'arbres délivrées par le département du territoire(37) en relation avec une
+autorisation de construire.(30)
 Prolongation
 
 7 Lorsque la demande en est présentée un mois au moins avant l'échéance du délai fixé à l'alinéa précédent, le
@@ -301,17 +301,20 @@ b) le caractère des constructions et du quartier intéressé justifie cette mes
 2 Le département peut de même imposer l'obligation d'atteindre la hauteur prescrite.
 
 3 Le département peut, après consultation de la commission d'architecture, autoriser un dépassement du
-gabarit prescrit par la loi, lorsque le vide d'étage est réduit jusqu'à 2,40 m.
-4 Le département de l'aménagement, de l'équipement et du logement peut, après consultation de la
 
-commission d'architecture, autoriser un dépassement du gabarit prescrit par la loi lorsque les constructions
-prévues :
+gabarit prescrit par la loi, lorsque le vide d'étage est réduit jusqu'à 2,40 m. L'article 4, alinéa 1, de la loi sur les
+commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
+
+4 Le département(37) peut, après consultation de la commission d'architecture, autoriser un dépassement du
+gabarit prescrit par la loi lorsque les constructions prévues :
 a) sont édifiées sur des terrains dont la surface libre est suffisante pour préserver les voisins des
 inconvénients que pourrait impliquer le supplément de hauteur;
 b) n'excèdent pas l'indice d'utilisation du sol qui résulterait de la stricte application de la loi;
 c) ne nuisent pas à l'harmonie de la silhouette de l'agglomération ni à la perception de sa topographie;
 d) se justifient par leur aspect esthétique et leur destination et sont compatibles avec le caractère,
 l'harmonie et l'aménagement du quartier.
+L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est
+réservé.(36)
 5 Lorsque, dans les 3 premières zones, les locaux en rez-de-chaussée sont habitables, le département
 autorise des constructions dépassant la hauteur maximum du gabarit à condition :
 a) que ce supplément de hauteur n'excède pas 1 m;
@@ -351,9 +354,9 @@ nouveau délai de six mois dès réception du rapport du Conseil d'Etat, le Gran
 dérogations accordées.
 
 Art. 13 Autres dérogations
+
 Les conditions des dérogations quant à la destination des constructions et aux constructions en limite de zone
 ou dans les hameaux situés en zone agricole sont fixées conformément aux articles 22, 25 et 27 de la loi
-
 d'application de la loi fédérale sur l'aménagement du territoire, du 4 juin 1987.
 
 Chapitre IV Conditions spéciales de l'autorisation
@@ -419,7 +422,8 @@ de façade dont la hauteur est définie à l'article 19.
 Art. 19 Dimensions du gabarit
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m
 les 5 quarts de la distance fixée entre alignements
-
+(H ≤ 5 D + 3).
+4
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux
 
 dispositions de l'article 21 (H ≤ 5 D + 3).
@@ -428,10 +432,13 @@ dispositions de l'article 21 (H ≤ 5 D + 3).
 dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des
 voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur
 les zones de développement, du 29 juin 1957 (H ≤ 24).(7)
+
 4 Lorsqu'en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la
 
 hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun
 cas dépasser 18 m
+(H ≤ 5 D + 3 ≤ 18).
+3
 
 Section 2 Rapport des constructions avec les limites de propriétés
 Art. 20 Constructions à la limite de propriétés
@@ -445,7 +452,8 @@ Art. 21 Distances aux limites de propriétés
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette
 
 construction et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m
-
+(D ≥ H − 3 ).
+5
 2 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à
 partir du point où la toiture de ces constructions rejoint la façade.
 3 Sous réserve des dispositions des articles 20, 42 et 43, la distance entre une construction et une limite de
@@ -461,6 +469,8 @@ a) d'achever un aménagement ou un groupe d'immeubles dont la construction a ét
 
 b) d'édifier, de manière ininterrompue, un groupe de bâtiments contigus sur une seule parcelle ou sur des
 parcelles formant un ensemble.
+L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est
+réservé.(36)
 
 Chapitre II Deuxième zone
 Section 1 Gabarit de hauteur des constructions
@@ -493,15 +503,16 @@ Art. 25 Distances aux limites de propriétés
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette
 
 construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m
-
+(D ≥ H − 3 ).
+2
 2 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à
+
 partir du point où la toiture de ces constructions rejoint la façade.
 3 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de
 propriété ne peut en aucun cas être inférieure à 4 m (D ≤ 4).(7)
 4 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.
 
 Chapitre III Troisième zone
-
 Section 1 Gabarit de hauteur des constructions
 Art. 26 Gabarits
 1 Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale
@@ -510,10 +521,12 @@ de façade dont la hauteur est définie à l'article 27.
 Art. 27 Dimensions du gabarit
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m
 les trois quarts de la distance fixée entre les alignements
-
+(H ≤ 3 D + 3).
+4
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux
 dispositions de l'article 29
-
+(H ≤ 5 D + 3).
+3
 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m; restent toutefois réservées les
 
 dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des
@@ -540,7 +553,8 @@ Art. 29 Distances aux limites de propriétés
 
 construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3
 m
-
+(D ≥ 3 [H − 3]).
+5
 2 Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de
 propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(7)
 3 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.
@@ -557,14 +571,16 @@ Section 1 Gabarit de hauteur des constructions
 Art. 31 Gabarits
 1 Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale
 de façade dont la hauteur est définie à l'article 32.
+
 2 Le même gabarit doit être appliqué à toutes les faces d'une construction, à l'exception des murs en attente.
 Art. 32 Dimensions du gabarit
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la
 distance fixée entre alignements
-
+(H ≤ 1 D).
+2
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux
-dispositions de l'article 34 (H ≤ D).
 
+dispositions de l'article 34 (H ≤ D).
 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone
 rurale; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier
 au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9
@@ -588,12 +604,14 @@ maximum de 10 ans.
 4 Lorsque d'anciennes constructions sont rebâties dans des bourgs et villages déjà formés, le département
 
 peut, après consultation de la commission d'architecture, déroger aux dispositions du présent article, pourvu
-qu'il n'en résulte pas d'inconvénient quant à la salubrité des habitations et à l'aspect des localités.
+qu'il n'en résulte pas d'inconvénient quant à la salubrité des habitations et à l'aspect des localités. L'article 4,
+alinéa 1, de la loi sur les commissions d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
 Art. 34 Distances aux limites de propriétés
 1 Lorsqu'une construction n'est pas édifiée à la limite de propriétés privées, la distance entre cette
 
 construction et la limite doit être au moins égale à la hauteur du gabarit (D ≥ H).
 2 Sous réserve des dispositions des articles 33, 42 et 43, la distance entre une construction et une limite de
+
 propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(7)
 3 Les alinéas 4 et 5 de l'article 21 sont applicables pour le surplus.
 
@@ -627,6 +645,7 @@ Lorsqu'une construction, sans être à angle de rues, a des façades sur des rue
 hauteur de la ligne verticale du gabarit est fixée par les dimensions de la rue la plus large.
 Art. 39 Saillies
 Le règlement d'application fixe les dimensions et la nature des saillies dont la construction peut être autorisée
+
 en dehors de la façade ou du gabarit de toiture.
 Art. 40 Distances sur rue
 1 Les distances entre constructions séparées par une voie publique ou privée sont déterminées par les
@@ -640,7 +659,6 @@ localités, du 9 mars 1929, et de la loi générale sur les zones de développem
 Section 2 Constructions sur cour et constructions basses ou de peu
 d'importance
 Art. 41 Cours couvertes
-
 Il est interdit de couvrir les cours au-dessus des jours des pièces habitables.
 Art. 42(3) Constructions basses sur cour(7)
 1 Des constructions basses peuvent être édifiées sur cour en 1re zone aux conditions fixées par le règlement
@@ -699,9 +717,8 @@ Le champ visuel d'une baie doit s'étendre en outre sur toute la hauteur et tout
 
 Section 7 Dispositions intérieures des constructions
 Art. 49 Vides d'étages
-1 Les vides d'étages (soit hauteur entre planchers et plafonds) ne peuvent être inférieurs à 3 m pour les rez-
+1 Les vides d'étages (soit hauteur entre planchers et plafonds) ne peuvent être inférieurs à 3 m pour les rezde-chaussée et 2,60 m pour tous les autres étages, sauf en 4e zone rurale où ils peuvent être ramenés à
 
-de-chaussée et 2,60 m pour tous les autres étages, sauf en 4e zone rurale où ils peuvent être ramenés à
 2,50 m.
 2 Pour les pièces dont le plafond suit la pente de la toiture, la surface habitable est comptée en plein lorsque le
 
@@ -717,7 +734,6 @@ publique.(3)
 5 Toutefois, lorsqu'il en résulte un avantage prépondérant pour la construction et que le caractère architectural
 d'une rue n'en est pas affecté, notamment par une rupture de l'harmonie d'une série de bâtiments contigus, le
 département peut réduire le vide d'étage jusqu'à 2,40 m aux fins de construction de logements. Cette
-
 disposition est également applicable aux combles.(3)
 Art. 50 Locaux de travail
 Le règlement d'application détermine les conditions que doivent remplir les laboratoires-cuisines et les locaux
@@ -775,11 +791,13 @@ du site.
 Art. 59 Rapport des surfaces
 1 La surface de la construction, exprimée en m2 de plancher, ne doit pas excéder 20% de la surface de la
 parcelle. Cette surface peut être portée à 22% lorsque la construction est de haut standard énergétique,
-reconnue comme telle par le service compétent.
-2 Par surface de plancher prise en considération dans le calcul du rapport des surfaces, il faut entendre la
+reconnue comme telle par le service compétent.(35)
 
+2 Par surface de plancher prise en considération dans le calcul du rapport des surfaces, il faut entendre la
 surface brute de plancher de la totalité de la construction hors sol.(3)
+
 3 Lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère, l'harmonie et
+
 l'aménagement du quartier, le département peut renoncer à prendre en considération dans le calcul du rapport
 des surfaces, la surface de plancher :
 a) des combles, lorsque le vide d'étages est inférieur à 2,40 m par rapport au niveau supérieur de la
@@ -794,15 +812,13 @@ a) peut autoriser, après consultation de la commune et de la commission d'archi
 construction en ordre contigu dont la surface de plancher habitable n'excède pas 25% de la surface du
 terrain, 27,5% lorsque la construction est de haut standard énergétique, reconnue comme telle par le
 service compétent;
-
 b) peut autoriser exceptionnellement, avec l'accord de la commune, exprimé sous la forme d'une
 délibération municipale, et après consultation de la commission d'architecture, un projet de construction
-en ordre contigu ou sous forme d'habitat groupé dont la surface de plancher habitable n'excède pas
+en ordre contigu ou sous forme d'habitat groupe dont la surface de plancher habitable n'excède pas
 40% de la surface du terrain, 44% lorsque la construction est de haut standard énergétique, reconnue
 comme telle par le service compétent. Si le projet de construction est instruit sous forme de demande
 préalable, les préavis et la délibération municipale font expressément mention de la possibilité
 d'augmenter le taux d'utilisation du sol lorsque la construction est de haut standard énergétique.(35)
-
 5 L'application de l'alinéa 4 peut être subordonnée à des conditions analogues à celles prescrites par l'article 5
 de la loi générale sur les zones de développement, du 29 juin 1957.
 6 Lorsque plusieurs constructions sont érigées sur la même parcelle ou lorsqu'une construction comprend
@@ -836,7 +852,8 @@ Art. 61 Dimensions du gabarit
 l'article 62.
 2 Toutefois, à front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la
 moitié de la distance fixée entre alignements
-
+(H ≤ 1 D).
+2
 3 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux
 
 dispositions de l'article 69 (H ≤ D).
@@ -849,6 +866,7 @@ Art. 62 Nombre de niveaux habitables
 compris, est limité à :
 
 a) 1 niveau lorsque la surface au sol de la construction est inférieure à 80 m2 ;
+
 b) 2 niveaux lorsque la surface au sol de la construction est au moins égale à 80 m2;
 c) 3 niveaux lorsque la surface au sol de la construction est supérieure à 180 m2 .
 
@@ -858,6 +876,7 @@ d'architecture, être ramenée à 70 m2 si cette réduction ne nuit pas à l'est
 Art. 63 Calcul du gabarit
 1 La hauteur de la ligne verticale du gabarit se mesure, pour chaque construction, à partir du niveau moyen du
 sol adjacent.
+
 2 Sur les voies en pente, la façade d'une construction d'une longueur supérieure à 25 m est divisée en
 
 sections de 25 m au maximum et la hauteur de la ligne verticale du gabarit se mesure séparément pour
@@ -875,7 +894,6 @@ peuvent être éclairés par des jours verticaux (lucarnes), sous réserve des d
 Art. 65 Saillies
 Le règlement d'application fixe les dimensions et la nature des saillies dont la construction peut être autorisée
 en dehors de la façade ou au-dessus du toit et de la terrasse.
-
 Art. 66 Distances sur rue
 1 Les distances entre constructions séparées par une voie publique ou privée sont déterminées par les
 
@@ -940,6 +958,7 @@ Art. 73 Calcul des vues droites
 Le champ visuel d'une baie doit s'étendre en outre sur toute la hauteur et toute la largeur de cette baie.
 
 Section 5 Constructions sur cour
+
 Art. 74 Cours couvertes
 Il est interdit de couvrir les cours au-dessus des jours des pièces habitables.
 
@@ -955,7 +974,6 @@ b) la conservation de cette construction présente un intérêt esthétique ou h
 c) son maintien est compatible avec l'aménagement de la région considérée;
 d) des espaces libres suffisants sont assurés;
 e) il n'en résulte pas d'inconvénient pour la salubrité des habitations et pour le voisinage.
-
 3 Le département peut accorder des dérogations pour des constructions édifiées en ordre contigu ou sous
 forme d'habitat groupé.(15)
 
@@ -1018,6 +1036,7 @@ Chapitre IX Zones protégées
 Section 1 Vieille-Ville et secteur sud des anciennes fortifications
 Art. 83 Principe
 1 L'aménagement et le caractère architectural original des quartiers de la Vieille-Ville et du secteur sud des
+
 anciennes fortifications doivent être préservés.
 Dérogations
 
@@ -1038,10 +1057,10 @@ objets soumis à la vue du public.
 Art. 84 Dispositions applicables
 Sous réserve des dispositions spéciales de la présente section, les dispositions générales de la loi sont
 applicables à la zone de la Vieille-Ville et du secteur sud des anciennes fortifications.
-Art. 85 Préavis
-1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toitures sont soumis aux
-préavis de la commission d'architecture et de la commission des monuments, de la nature et des sites.
-2 Ces préavis sont motivés.
+Art. 85(36) Préavis
+1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toiture sont soumis, pour
+préavis, à la commission des monuments, de la nature et des sites.
+2 Ce préavis est motivé.
 Art. 86 Alignements
 En règle générale, les alignements sur rue sont maintenus.
 Art. 87 Gabarit des constructions
@@ -1087,27 +1106,27 @@ Dérogation
 2 Une dérogation quant au nombre de niveaux peut être accordée par le département si l'esthétique de
 l'ensemble le justifie.
 
-Art. 93 Préavis
+Art. 93(36) Préavis
 1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toitures concernant des
 
-immeubles visés à l'article 89 sont soumis aux préavis de la commission d'architecture et de la commission
-des monuments, de la nature et des sites.
-2 Les commissions formulent leurs préavis après s'être renseignées sur les servitudes et les dispositions qui
-
-ont régi l'aménagement initial du quartier, de la rue et des constructions au XIXe siècle et au début du XXe
-siècle.
+immeubles visés à l'article 89 sont soumis, pour préavis, à la commission des monuments, de la nature et des
+sites.
+2 La commission formule son préavis après s'être renseignée sur les servitudes et les dispositions qui ont régi
+l'aménagement initial du quartier, de la rue et des constructions au XIXe siècle et au début du XXe siècle.
 
 Section 2B(14) Secteur Rôtisserie-Pélisserie
+
 Art. 93A(14) Normes spéciales
 1 Dans le secteur Rôtisserie-Pélisserie, il ne peut être édifié qu'un ensemble de bâtiments comprenant des
 
 habitations, ainsi que des locaux à usage administratif et un garage collectif souterrain, dont les modalités
 d'exploitation sont fixées par le Conseil d'Etat.
 2 Les constructions doivent s'harmoniser avec celles de la zone protégée de la Vieille-Ville et du secteur sud
+
 des anciennes fortifications selon l'article 83, ainsi qu'avec la salle de spectacle existante de l'Alhambra. Des
 liaisons entre la basse et la haute ville doivent être aménagées.
-3 Les demandes d'autorisation sont soumises aux préavis de la commission d'architecture et de la
-commission des monuments, de la nature et des sites. Ces préavis sont motivés.
+3 Les demandes d'autorisation sont soumises, pour préavis, à la commission des monuments, de la nature et
+des sites. Ce préavis est motivé.(36)
 
 Art. 93B(14) Dispositions applicables
 Sous réserve de l'article 93A, les dispositions des articles 18 à 21 et 35 à 57 sont applicables au secteur
@@ -1173,7 +1192,9 @@ Art. 101 Distances aux limites de propriétés
 1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés
 privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en
 aucun cas inférieure à 4 m
+(D ≥ 2 H ≥ 4).
 
+3
 2 Toutefois, le département peut, sur préavis de la commission du vieux Carouge, accorder des dérogations à
 l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les
 conditions sont fixées par voie de règlement.
@@ -1186,7 +1207,6 @@ m.
 3 En vue de maintenir les structures existantes, le département peut accorder des dérogations aux
 dispositions des alinéas précédents : demeurent réservées les conditions fixées par voie de règlement.
 Art. 103 Aménagements et assainissement des îlots
-
 1 En vue :
 
 a) de permettre un aménagement rationnel;
@@ -1209,9 +1229,10 @@ Section 4 Villages protégés
 Art. 105 Limites de zone
 Sous réserve des dispositions de l'article 15 de la loi d'application de la loi fédérale sur l'aménagement du
 territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de
-détail adoptés par le Conseil d'Etat sur préavis du département de l'intérieur, de l'agriculture et de
-l'environnement, de la commune intéressée, de la commission d'urbanisme et de la commission des
-monuments, de la nature et des sites.
+détail adoptés par le Conseil d'Etat sur préavis du département du territoire(37), de la commune intéressée,
+
+de la commission d'urbanisme et de la commission des monuments, de la nature et des sites.
+
 Art. 106 Dispositions spéciales
 1 Dans les villages protégés, le département, sur préavis de la commune et de la commission des
 
@@ -1251,6 +1272,7 @@ graves pour l'environnement, le voisinage ou la circulation. Elles doivent en ou
 fonctionnement des transports publics.
 2 Le département peut demander au requérant de produire un rapport d'impact établissant que le projet
 répond aux exigences précitées.
+
 3 L'édification d'un garage collectif en excavation peut être imposée par le département à l'occasion de la
 construction d'un immeuble d'habitation ou d'activités professionnelles, notamment s'il en résulte une
 amélioration sensible de l'environnement ou de la circulation.
@@ -1268,8 +1290,7 @@ constructions provisoires, ceci pour autant que les aménagements en faveur des 
 n'entraînent pas de frais disproportionnés.
 3 Dans les nouveaux immeubles de logements bénéficiant de l'aide des pouvoirs publics, mis au bénéfice des
 normes de la zone de développement, il peut être exigé qu'un certain nombre de logements soient conçus
-pour des utilisateurs handicapés notamment pour des personnes qui se déplacent en fauteuil roulant ou
-
+pour des utilisateurs handicapés – notamment pour des personnes qui se déplacent en fauteuil roulant – ou
 soient facilement adaptables à leurs besoins.
 4 En outre, le département peut ordonner l'adaptation de bâtiments ou d'installations existants, plus
 
@@ -1284,6 +1305,7 @@ Dans ce dernier cas, le département statue sur préavis de la commission d'arch
 sont de son ressort, de la commission des monuments, de la nature et des sites.
 Art. 110 Exploitations rurales
 1 Les étables et écuries, les clapiers, les poulaillers et les constructions assimilées peuvent être autorisés en 4e
+
 zone rurale.
 2 Les porcheries ne peuvent être autorisées qu'en zone agricole, sous réserve des dispositions applicables en
 matière de protection des eaux.
@@ -1334,6 +1356,7 @@ département.
 
 sur le ramonage et les contrôles spécifiques des émanations de fumées, afin de déterminer notamment si elles
 respectent les prescriptions de sécurité et de rendement thermique optimal.
+
 Art. 116(30) Dispositions spéciales
 Au surplus, les dispositions de la loi sur l'énergie, du 18 septembre 1986, sont réservées.
 [Art. 117, 118, 119](30)
@@ -1370,7 +1393,7 @@ Les propriétaires sont responsables, dans l'application de la présente loi et 
 sécurité et de la salubrité des constructions et installations.
 Art. 123 Eau de puits
 L'eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département
-de l'action sociale et de la santé.(12)
+de l'économie et de la santé.(37)
 Art. 124 Contrôle
 Le département compétent contrôle la propreté des réservoirs d'eau, la qualité de l'eau des puits et des
 fontaines alimentées par des sources.
@@ -1412,8 +1435,8 @@ Art. 128 Stockage des résidus
 1 Tout immeuble destiné à l'habitation ou au travail doit être pourvu de locaux réservés à la remise de
 
 conteneurs. Ces locaux doivent en principe être dimensionnés de manière à permettre un tri et une collecte
-sélective des déchets.(25)
 
+sélective des déchets.(25)
 2 Les dimensions des locaux sont fonction de la surface habitable, de la destination de l'immeuble, du volume
 des conteneurs et du mode de conditionnement des résidus.
 3 Les locaux doivent être conçus de manière à permettre un maniement aisé des conteneurs. Ils doivent
@@ -1429,7 +1452,6 @@ b) l'évacuation;
 c) le retrait du permis d'occupation;
 d) l'interdiction d'utiliser ou d'exploiter;
 e) la remise en état, la réparation, la modification, la suppression ou la démolition.
-
 Art. 130 Cas d'application
 Ces mesures peuvent être ordonnées par le département lorsque l'état d'une construction, d'une installation
 ou d'une autre chose n'est pas conforme aux prescriptions de la présente loi, des règlements qu'elle prévoit
@@ -1439,7 +1461,7 @@ Les propriétaires ou leurs mandataires, les entrepreneurs et les usagers sont t
 mesures ordonnées par le département en application des articles 129 et 130 de la présente loi.
 Art. 132 Procédure
 1 Le département notifie aux intéressés, par lettre recommandée, les mesures qu'il ordonne. Il fixe un délai
-pour leur exécution, à moins qu'il n'invoque l'urgence.
+pour leur exécution, à moins qu‘il n'invoque l'urgence.
 2 Ces mesures sont dispensées de la procédure d'autorisation. Le département peut toutefois exiger la
 présentation des pièces prévues à l'article 2.
 
@@ -1575,9 +1597,9 @@ construction, d'urbanisme et d'hygiène publique.
 président de section à tour de rôle.
 6 Les causes de récusation des membres sont les mêmes que celles fixées pour les juges par les articles 85 à
 92 et 94 de la loi sur l'organisation judiciaire, du 22 novembre 1941. Le président de chaque section ou, s'il
+
 est lui-même en cause, le président de l'autre section, statue sur ces demandes de récusation.
 7 La commission dispose du secrétariat nécessaire.
-
 Art. 144 Fonctionnement
 1 Les 2 sections exercent les mêmes compétences. Elles se répartissent entre elles l'instruction des recours.
 2 Chaque section rend sa décision au nom de la commission de recours.
@@ -1595,7 +1617,6 @@ de la commune
 
 intervenir en procédure dans un délai de 30 jours dès réception de l'avis du dépôt d'un recours contre le refus
 d'une autorisation.
-
 des associations
 
 3 Les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts,
@@ -1657,6 +1678,7 @@ Art. 152 Remaniements parcellaires
 Les entreprises de remembrement foncier doivent se conformer, lors de la répartition des parcelles, aux
 alignements fixés par les plans d'aménagement et d'extension et respecter les distances fixées par la présente
 loi.
+
 Art. 153 Restrictions du droit de propriété
 1 Les restrictions du droit de propriété résultant de l'application de la présente loi peuvent faire l'objet d'une
 
@@ -1917,8 +1939,18 @@ a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II
 
 26.10.2004
 
+36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3
+
+17.02.2006
+
+29.04.2006
+
+37. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11, 105, 123)
+
+30.05.2006
+
+30.05.2006
+
 21. n. : 108/2, (d. : 121/2
 
 121/3) 121/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
