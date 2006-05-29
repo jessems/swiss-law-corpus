@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 05"
 title: "Loi sur la faune"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/177168/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177169/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31577"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Art. 4 Restrictions
 Demeurent réservées les dispositions en matière de police des épizooties.
 Art. 5 Autorité compétente
 1 La haute surveillance appartient au Conseil d'Etat.
-2 Le département de l'intérieur, de l'agriculture et de l'environnement (ci-après : le département) est l'autorité compétente pour l'application de la présente loi. (2)
+2 Le département du territoire (4) (ci-après : le département) est l'autorité compétente pour l'application de la présente loi. (2)
 
 Chapitre II Protection des espèces animales
 Art. 6 Etendue de la protection
@@ -117,8 +117,7 @@ Art. 19 Taxidermistes
 Art. 20 Prélèvements
 Le ramassage d'oeufs d'espèces de la faune indigène est prohibé. Demeurent réservés les prélèvements à but scientifique préalablement autorisés.
 Art. 21(2) Animaux blessés ou tués
-Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, au service des forêts, de la protection de la nature
-et du paysage (ci-après : le service) ou à l'office vétérinaire cantonal.
+Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, au domaine de la nature et du paysage (5) (ciaprès : le service) ou à l'office vétérinaire cantonal.
 
 Chapitre V Dégâts à la propriété
 Art. 22 Prévention
@@ -236,14 +235,18 @@ Entrée en vigueur
 28.04.1994
 20.05.1999
 11.06.1999
+28.02.2006
+30.05.2006
 
 25.06.1994
 01.01.2000
 01.01.2000
+28.02.2006
+30.05.2006
 
 Modifications :
 1. n.t. : dénomination du département (5/2)
 2. n.t. : 5/2, 21, 34, 37/3, 38/1; a. : 35-36
-3. n.t. : chap. IX, a. : 44
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : chap. IX; a. : 44
+4. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (5)
+5. n.t. : rectification selon 7C/1, B 2 05 (21)
