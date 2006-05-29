@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 2 36.01"
 title: "Règlement d'application de la loi instituant le dépôt légal"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/169953/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/169957/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30895"
 format: "pdf"
 ---
 
 Règlement d'application de la loi instituant le
 dépôt légal
+(RIDL)
 
 I 2 36.01
 
@@ -25,14 +26,15 @@ vu l'accord conclu avec le Conseil administratif de la Ville de Genève, le 25 f
 vu la proposition de la bibliothèque publique et universitaire d'exempter certaines publications du dépôt légal, en date du 6 janvier 1969,
 arrête :
 Art. 1 Régie du dépôt
-La régie du dépôt légal est exercée par la bibliothèque publique et universitaire (ci-après : BPU).
+La régie du dépôt légal est exercée par la bibliothèque de Genève.
 Art. 2 Exemptions
 1 Sont exemptés du dépôt légal :
 a) les imprimés énumérés aux lettres a à f de l'article 2 de la loi;
 b) les autres imprimés non destinés au public;
 c) les publications pour les institutions internationales.
 2 Les réimpressions pures et simples d'ouvrages sont exemptées du dépôt légal, à condition que la personne qui y est tenue prouve qu'un ouvrage totalement identique, à la qualité et
-au format du papier près, a déjà fait l'objet d'un dépôt volontaire à la BPU ou d'un dépôt légal à Genève, soit sous l'empire de l'ancien régime du dépôt légal, soit sous celui de la loi.
+au format du papier près, a déjà fait l'objet d'un dépôt volontaire à la bibliothèque de Genève ou d'un dépôt légal à Genève, soit sous l'empire de l'ancien régime du dépôt légal, soit
+sous celui de la loi.
 Art. 3 Editeurs établis
 1 Tout éditeur établi dans le canton doit tenir, au jour le jour, un fichier de tous les livres et brochures qu'il édite à ses frais, à compte d'auteur ou autrement.
 2 Les fiches nécessaires doivent comporter des rubriques destinées à recevoir pour chaque ouvrage :
@@ -44,8 +46,8 @@ d) le titre de l'ouvrage;
 e) les nombres de pages et d'illustrations hors texte, ainsi que le format en centimètres; si l'ouvrage comprend plusieurs volumes, ces indications sont données pour chacun
 d'eux;
 f) le chiffre de tirage;
-g) la date de remise de l'ouvrage à la BPU, à moins que l'éditeur n'entende se prévaloir des articles 2, lettre f, ou 4 de la loi;
-h) la date à laquelle il déclare l'ouvrage à la BPU et le motif de l'absence de dépôt, au cas où l'éditeur s'est prévalu des articles 2, lettre f, ou 4 de la loi.
+g) la date de remise de l'ouvrage à la bibliothèque de Genève, à moins que l'éditeur n'entende se prévaloir des articles 2, lettre f, ou 4 de la loi;
+h) la date à laquelle il déclare l'ouvrage à la bibliothèque de Genève et le motif de l'absence de dépôt, au cas où l'éditeur s'est prévalu des articles 2, lettre f, ou 4 de la loi.
 3 Ce fichier classé par numéro d'ordre est tenu au siège social de l'éditeur.
 Art. 4 Editeurs non établis
 1 Tout éditeur établi hors du canton est soumis pour ceux de ses ouvrages portant mention d'un lieu d'édition sis dans le canton à l'obligation prévue à l'article 3, alinéa 2.
@@ -66,14 +68,15 @@ d) le titre de l'imprimé;
 e) les nombres de pages et d'illustrations hors texte, ainsi que le format en centimètres ou, si l'imprimé affecte une forme autre que celle des livres ou brochures, telle, par
 exemple, celle d'un dépliant, toutes indications utiles; si l'imprimé comprend plusieurs volumes, ces indications sont données pour chacun d'eux;
 f) le chiffre de tirage;
-g) la date de remise de l'imprimé à la BPU, à moins que l'imprimeur n'entende se prévaloir des articles 2, lettre f, ou 4 de la loi, ou que l'ouvrage ne soit commandé par un auteuréditeur au sens de l'article 5;
+g) la date de remise de l'imprimé à la bibliothèque de Genève, à moins que l'imprimeur n'entende se prévaloir des articles 2, lettre f, ou 4 de la loi, ou que l'ouvrage ne soit
+commandé par un auteur-éditeur au sens de l'article 5;
 h) toutes autres observations idoines.
 Art. 7 Périodiques à éditions multiples
 1 Seule doit être déposée la dernière édition des périodiques qui en comportent plusieurs dont la teneur n'est pas entièrement identique.
 2 Les éditions spéciales doivent cependant toujours être déposées.
 Art. 8 Ouvrages de luxe ou à tirages restreints
 1 La personne qui dépose gratuitement un exemplaire d'un ouvrage de luxe, ou tiré à moins de 250 exemplaires, en l'accompagnant des fiches prévues à l'article 10, est affranchie de
-toute autre obligation à l'égard de la BPU, notamment de celle de fournir un autre exemplaire au prix coûtant.
+toute autre obligation à l'égard de la bibliothèque de Genève, notamment de celle de fournir un autre exemplaire au prix coûtant.
 2 Est réputé ouvrage de luxe celui dont le prix coûtant dépasse 50 F, soit 200 F au prix de vente au public. En cas de hausse des frais d'impression prévus par le tarif minimum de la
 Société suisse des maîtres imprimeurs, le montant de 50 F, de même que celui de 200 F est augmenté proportionnellement à la majoration survenue par rapport au tarif en vigueur le
 1 er janvier 1969.
@@ -91,28 +94,28 @@ pour l'autre partie à l'étranger, sont soumis aux obligations prévues aux art
 Art. 10 Dépôt
 1 Le dépôt doit être effectué au plus tard le 15 du mois suivant la date prévue aux articles 3, 4, 5 ou 6. Les auteurs visés à l'article 5, alinéa 1, doivent effectuer le dépôt dans les 30
 jours de la mise en circulation de leur ouvrage.
-2 Le dépôt consiste dans la remise à la BPU même ou dans l'envoi à celle-ci par la poste d'un exemplaire totalement identique aux autres exemplaires produits.
+2 Le dépôt consiste dans la remise à la bibliothèque de Genève même ou dans l'envoi à celle-ci par la poste d'un exemplaire totalement identique aux autres exemplaires produits.
 3 Quand une édition comporte des tirages sur papiers différents, l'ouvrage déposé doit être l'un de ceux tirés sur le papier le plus ordinaire, à moins qu'il n'en existe un sur un papier
 plus luxueux dont le prix coûtant ne dépasse pas les limites prescrites aux articles 8 ou 9. S'il existe des exemplaires numérotés et non numérotés, l'exemplaire déposé doit appartenir à
+
 cette dernière catégorie. Quand l'édition comporte des ouvrages reliés et des ouvrages brochés, l'exemplaire déposé doit appartenir à cette dernière catégorie.
 4 Tout imprimé déposé doit être accompagné d'une fiche en double exemplaire du modèle réglementaire comportant, selon le cas, les indications figurant à l'article 3, alinéa 2, lettres a
-
 à g, ou à l'article 6, alinéa 2, lettres a à g, ainsi que le nom du déposant.
 5 Dans le cas d'ouvrages anonymes ou parus sous pseudonymes, le déposant doit indiquer le nom réel de l'auteur si ce dernier n'a pas exigé qu'il le tienne secret.
 Art. 11 Récépissé
-1 La BPU timbre les fiches qu'elle reçoit et en rend ou retourne un exemplaire par poste au déposant.
+1 La bibliothèque de Genève timbre les fiches qu'elle reçoit et en rend ou retourne un exemplaire par poste au déposant.
 2 Le déposant doit conserver pendant 5 ans les fiches timbrées, classées par ordre numérique.
 Art. 12 Contrôle
-1 Les préposés de la BPU sont habilités à consulter en tout temps les fichiers prévus aux articles 3 à 6 et à se faire présenter les fiches timbrées.
-2 En cas de différence entre le fichier et la collection des fiches timbrées, ils établissent un rapport à l'intention du département de l'intérieur, de l'agriculture et de l'environnement.
+1 Les préposés de la bibliothèque de Genève sont habilités à consulter en tout temps les fichiers prévus aux articles 3 à 6 et à se faire présenter les fiches timbrées.
+2 En cas de différence entre le fichier et la collection des fiches timbrées, ils établissent un rapport à l'intention du département des institutions. (3)
 Art. 13 Mise en demeure; achat
-1 Dès que la BPU a connaissance de la parution d'un imprimé qui n'a pas été déposé, en contravention de la loi, ou d'un imprimé susceptible d'être exempté du dépôt, mais pour lequel
-les fiches prescrites n'ont pas été déposées, elle réclame cet imprimé à l'éditeur, auteur ou imprimeur à qui la loi prescrit le dépôt.
-2 Si dans un délai de 16 jours à compter du rappel l'imprimé n'a pas été déposé, la BPU peut en faire l'acquisition aux frais du contrevenant.
+1 Dès que la bibliothèque de Genève a connaissance de la parution d'un imprimé qui n'a pas été déposé, en contravention de la loi, ou d'un imprimé susceptible d'être exempté du
+dépôt, mais pour lequel les fiches prescrites n'ont pas été déposées, elle réclame cet imprimé à l'éditeur, auteur ou imprimeur à qui la loi prescrit le dépôt.
+2 Si dans un délai de 16 jours à compter du rappel l'imprimé n'a pas été déposé, la bibliothèque de Genève peut en faire l'acquisition aux frais du contrevenant.
 3 L'Etat recouvre ces frais conformément à l'article 365 de la loi générale sur les contributions publiques.
 Art. 14 Dispositions pénales
 1 Les auteurs des infractions à la loi et au règlement, notamment ceux qui ne déposent pas un imprimé dans le délai prévu, sont passibles des peines de police.
-2 Les contraventions sont prononcées par le chef du département de l'intérieur, de l'agriculture et de l'environnement, sauf recours au Tribunal de police.
+2 Les contraventions sont prononcées par le chef du département des institutions, (3) sauf recours au Tribunal de police.
 3 Dans les cas graves, le chef du département transmet les rapports au procureur général aux fins de poursuite.
 Art. 15 Entrée en vigueur
 La loi du 19 mai 1967 instituant le dépôt légal et le présent règlement entrent en vigueur le 1 er avril 1969.
@@ -123,7 +126,7 @@ Intitulé
 
 I 2 36.01
 
-R d'application de la loi instituant le dépôt légal
+R d’application de la loi instituant le dépôt légal
 
 Date d'adoption
 
@@ -135,12 +138,13 @@ Entrée en vigueur
 
 20.12.1989
 22.12.1993
+30.05.2006
 
 30.12.1989
 01.01.1994
+30.05.2006
 
 Modifications :
 1. n.t. : dénomination du département (12/2)
 2. n.t. : dénomination du département (12/2, 14/2)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : rectification selon 7C/1, B 2 05 (12, 14)
