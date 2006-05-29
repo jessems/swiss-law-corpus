@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 21.02"
 title: "Règlement d'application de l'ordonnance fédérale sur l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/178513/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/178515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31713"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ vu l'ordonnance fédérale sur l'activité à titre professionnel de mandataire 
 l'étranger ou s'y rendant, du 10 novembre 1999 (ci-après : ordonnance),
 arrête :
 Art. 1 Autorité compétente
-1 Le département de justice, police et sécurité (ci-après : département), en collaboration avec le service des autorisations et patentes et les services de police, est chargé de
+1 Le département de l'économie et de la santé (1) (ci-après : département), en collaboration avec le service des autorisations et patentes et les services de police, est chargé de
 l'application de l'ordonnance et du présent règlement ainsi que de la surveillance, de l'activité à titre professionnel de mandataire visant à la conclusion d'un mariage ou à l'établissement
 d'un partenariat stable entre des personnes venant de l'étranger ou s'y rendant.
 2 Le département, soit le service des autorisations et patentes, est chargé :
@@ -66,15 +66,18 @@ Intitulé
 
 E 1 21.02
 
-R d'application de l'ordonnance fédérale sur l'activité à titre professionnel de mandataire visant à la conclusion
-d'un mariage ou à l'établissement d'un partenariat stable entre des personnes venant de l'étranger ou s'y
+R d’application de l’ordonnance fédérale sur l’activité à titre professionnel de mandataire visant à la conclusion
+d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de l’étranger ou s’y
 rendant
-
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
 
 Date
 Entrée en
 d'adoption vigueur
 15.12.1999 01.01.2000
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+
+30.05.2006 30.05.2006
