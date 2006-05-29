@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 05.01"
 title: "Règlement d'exécution de la loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2002-11-14"
-source: "https://www.lexfind.ch/tolv/175423/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/175427/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31423"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'exécution de la loi sur la forme, la
 publication et la promulgation des actes
 officiels(2)
+(RFPP)
 
 B 2 05.01
 
@@ -98,8 +99,8 @@ ou
 vu l'acceptation par le Conseil général, en date du .............. de la loi constitutionnelle (ou de la loi) ci-dessus;
 ou
 vu l'urgence;
-et
 
+et
 (en cas de non-publication du texte vu son étendue)
 vu l'article 13, alinéa 3, de la loi du 8 décembre 1956 sur la forme, la publication et la promulgation des actes officiels,
 Arrête:
@@ -113,8 +114,8 @@ Panneaux
 Art. 12 Obligation pour les communes
 Les communes sont tenues de procéder à l'affichage des actes et avis officiels.
 Art. 13 Emplacement
-Les panneaux sont placés aux endroits choisis par les communes d'entente avec le département de l'aménagement, de l'équipement et du logement et, s'il y a lieu, avec le
-département des affaires militaires et la chancellerie d'Etat.
+Les panneaux sont placés aux endroits choisis par les communes d'entente avec le département des constructions et des technologies de l'information (5) et, s'il y a lieu, avec le
+département du territoire(5) et la chancellerie d'Etat.
 Art. 14 Frais
 Les frais d'établissement et d'entretien des panneaux ainsi que les frais d'affichage sont à la charge des communes.
 Art. 15 Publications officielles
@@ -154,7 +155,7 @@ Intitulé
 
 B 2 05.01
 
-R d'exécution de la loi sur la forme, la publication et la promulgation des actes officiels
+R d’exécution de la loi sur la forme, la publication et la promulgation des actes officiels
 
 Date d'adoption
 
@@ -168,16 +169,17 @@ Entrée en vigueur
 17.05.1989
 22.12.1993
 06.11.2002
+30.05.2006
 
 06.05.1960
 25.05.1989
 01.01.1994
 14.11.2002
+30.05.2006
 
 Modifications :
 1. n.t. : 6/a-b, 8 phr. 1, 10 phr. 1, 10 in fine
 2. n. : 5A-5C; n.t. : intitulé du règlement
 3. n.t. : dénomination du département (13)
 4. n.t. : 5A; a. : 5B-5C
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+5. n.t. : rectification selon 7C/1, B 2 05 (13)
