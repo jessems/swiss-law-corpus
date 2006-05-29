@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d'application de la loi sur les forêts"
 lang: "fr"
-version: "2004-12-14"
-source: "https://www.lexfind.ch/tolv/175164/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/175165/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -22,8 +22,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département de l'intérieur, de l'agriculture et de l'environnement (ci-après : le département) est l'autorité compétente pour l'application de la loi sur les forêts, du 20 mai 1999 (ciaprès : la loi).
-2 Il agit par l'intermédiaire de l'inspecteur cantonal des forêts (ci-après : l'inspecteur), rattaché au service des forêts, de la protection de la nature et du paysage (ci-après : le service).
+1 Le département du territoire (3) (ci-après : le département) est l'autorité compétente pour l'application de la loi sur les forêts, du 20 mai 1999 (ci-après : la loi).
+2 Il agit par l'intermédiaire de l'inspecteur cantonal des forêts (ci-après : l'inspecteur), rattaché au domaine de la nature et du paysage (4) (ci-après : le service).
 3 Le département est assisté dans sa tâche par la commission consultative de la diversité biologique, instituée par la loi instituant une commission consultative de la diversité
 biologique, du 20 mai 1999 (ci-après : la commission).
 Art. 2 Secteurs forestiers
@@ -91,8 +91,8 @@ Art. 15 Validité des autorisations de défrichement
 1 Les autorisations de défrichement sont caduques si les travaux ne sont pas entrepris dans les deux ans qui suivent leur publication dans la Feuille d'avis officielle. En cas de recours,
 le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale.
 2 Lorsque la demande en est présentée un mois au moins avant l'échéance du délai fixé à l'alinéa 1, le département peut prolonger d'une année la validité des autorisations de
-
 défrichement.
+
 3 Sous réserve de circonstances exceptionnelles, les autorisations ne peuvent être prolongées que deux fois. La décision refusant une deuxième prolongation n'est pas susceptible de
 recours.
 4 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle; elle n'est pas susceptible de recours.
@@ -100,8 +100,8 @@ recours.
 
 Section 3 Constructions
 Art. 16 Constructions
-Les constructions visées aux articles 11, 13, 14 et 15 de la loi relèvent de la compétence du département de l'aménagement, de l'équipement et du logement, et sont soumises à la
-procédure prévue par la loi sur les constructions et les installations diverses, du 14 avril 1988.
+Les constructions visées aux articles 11, 13, 14 et 15 de la loi relèvent de la compétence du département des constructions et des technologies de l'information, (3) et sont soumises à
+la procédure prévue par la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
 Chapitre III Protection des forêts
 Art. 17 Clairières
@@ -173,8 +173,8 @@ de plans sectoriels forestiers.
 Art. 30 Plans de gestion forestiers
 1 Les plans de gestion forestiers, élaborés conformément aux directives du service, fixent :
 a) les objectifs à moyen terme, dans le cadre des buts assignés par le plan directeur, en tenant compte des données issues du dernier inventaire forestier établi au niveau
-
 cantonal, ainsi que du concept des réserves en forêt;
+
 b) les programmes d'aménagement en matière de dessertes et d'équipements récréatifs;
 c) les surfaces affectées à la régénération des massifs, en particulier à celles des chênaies;
 d) le programme des travaux sylvicoles.
@@ -285,12 +285,16 @@ Entrée en vigueur
 
 14.02.2001
 06.12.200447
+28.02.200651
+30.05.200652
 
 01.07.2001
 14.12.2004
+28.02.2006
+30.05.2006
 
 Modifications :
 1. n.t. : 40/2
 2. n.t. : 21/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1, 16)
+4. n.t. : rectification selon 7C/1, B 2 05 (1/2)
