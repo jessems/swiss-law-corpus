@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "I 2 14.0"
 title: "Loi concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/172929/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/172934/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31190"
 format: "pdf"
 ---
 
 Loi concernant le concordat sur les entreprises
 de sécurité
+(L-CES)
 
 I 2 14.0
 
@@ -29,7 +30,7 @@ Art. 1 (1) Adhésion
 1 Le Conseil d'Etat est autorisé, au nom de la République et canton de Genève, à adhérer au concordat sur les entreprises de sécurité, du 18 octobre 1996.
 2 Il est autorisé à adhérer à la convention portant révision du concordat, du 3 juillet 2003.
 Art. 2 Compétence
-Le département de justice, police et sécurité (ci-après : le département) est chargé des relations avec les cantons concordataires.
+Le département des institutions (2) (ci-après : le département) est chargé des relations avec les cantons concordataires.
 
 Chapitre II Dispositions particulières
 Art. 3 (1)
@@ -58,8 +59,8 @@ l'obligation de restituer leur carte de légitimation au département dans un d�
 leur infliger une amende administrative en appliquant, par analogie, l'article 4 de la présente loi.
 Modifications du 11 juin 2004
 
-1 Les procédures administratives et judiciaires pendantes à l'entrée en vigueur de la convention du 3 juillet 2003 portant révision du concordat sont régies par le nouveau droit.
-2 Les attestations d'aptitude et les éventuelles autorisations déjà délivrées par les autorités compétentes aux maîtres-chiens sur la base de l'ancien droit sont reconnues comme
+2 Les procédures administratives et judiciaires pendantes à l'entrée en vigueur de la convention du 3 juillet 2003 portant révision du concordat sont régies par le nouveau droit.
+3 Les attestations d'aptitude et les éventuelles autorisations déjà délivrées par les autorités compétentes aux maîtres-chiens sur la base de l'ancien droit sont reconnues comme
 équivalentes aux autorisations prévues par l'article 10A introduit par la convention. Le nouveau droit concordataire s'applique à l'échéance des attestations et des autorisations délivrées
 sur la base de l'ancien droit.
 
@@ -80,10 +81,11 @@ Entrée en vigueur
 01.05.2000
 
 11.06.2004
+30.05.2006
 
 01.09.2004
+30.05.2006
 
 Modifications :
 1. n.t. : 1°-3°cons., 1, 4/1a-b, 8; a. : 3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : rectification selon 7C/1, B 2 05 (2)
