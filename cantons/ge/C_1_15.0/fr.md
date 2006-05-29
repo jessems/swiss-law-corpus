@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 15.0"
 title: "Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études"
 lang: "fr"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/172005/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/172006/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31099"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ février 1993.
 Art. 2 Exécution
 1 Le Conseil d'Etat ainsi que les départements dans l'exercice des compétences que leur confèrent les lois et règlements sont chargés de l'exécution de l'accord, dont le texte est
 annexé à la présente loi, des règlements de reconnaissance et des décisions qui en découlent.
-2 Le conseiller ou la conseillère d'Etat en charge du département de l'instruction publique, respectivement de l'action sociale et de la santé, exerce le droit que lui attribue l'article 4,
-respectivement 5, du présent accord, après approbation des autres départements concernés.
+2 Le conseiller ou la conseillère d'Etat en charge du département de l'instruction publique, respectivement de la solidarité et de l'emploi et de l'économie et de la santé, (1) exerce le droit
+que lui attribue l'article 4, respectivement 5, du présent accord, après approbation des autres départements concernés.
 Art. 3 (a)
 Art. 4 Entrée en vigueur
 La présente loi entre en vigueur conformément à l'article 14 de l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993.
@@ -49,10 +49,10 @@ Date d'adoption
 
 Modification et commentaire :
 a. ad 3 : (modification à une autre loi)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2)
 
 24.06.199401.01.1995
+30.05.200630.05.2006
 
 Entrée en vigueur
 01.01.1995
