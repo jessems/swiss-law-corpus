@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/170848/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/170850/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Section 1 Dispositions générales
 Art. 10(161) Imposition des époux
 1 (203)
 [2 à 7 ] (210)
-8
+8 (211)
 Art. 11(204)
 Art. 12(203)
 [Art. 13, 14, 15] (204)
@@ -50,7 +50,7 @@ Art. 17(203)
 [Art. 18, 19, 20] (206)
 [Art. 21, 22, 23] (207)
 [Art. 24, 25, 26, 27, 28, 29] (206)
-[Art. 30, 31, 32,33] (207)
+[Art. 30, 31, 32, 33] (207)
 [Art. 34, 35, 36, 37, 38, 39, 40, 41, 42] (205)
 Art. 43(207)
 [Art. 44, 45, 46, 47, 48, 49, 50, 51] (205)
@@ -208,6 +208,11 @@ Art. 87(155) Perception
 1 Il n'est pas perçu de centimes additionnels.
 2 L'impôt est perçu par l'Etat, qui en verse 15% à la commune dans laquelle est situé l'immeuble. (193)
 3 Si l'immeuble se trouve sur le territoire de plusieurs communes, la part leur revenant est répartie proportionnellement au gain imposable réalisé dans chaque commune.
+4 L'attribution à la commune selon les alinéas 2 et 3 est supprimée pour la période du 1 er janvier 2006 au 31 décembre 2007. Le 15% de l'impôt perçu durant cette période est versée
+par l'Etat au fonds d'équipement communal; ce dernier en est crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(217)
+5 Les alinéas 2 et 3 restent applicables pour tous les montants perçus sur la base de bordereaux notifiés jusqu'au 31 décembre 2005, y compris leur rectification éventuelle postérieure
+à cette date. L'alinéa 4, 2e phrase, est applicable pour tous les montants perçus sur la base de bordereaux notifiés et éventuellement rectifiés du 1er janvier 2006 au 31 décembre
+2007.(217)
 [Art. 88, 89, 90, 91] (207)
 
 Titre III(b) Droits de succession, d'enregistrement et de timbre
@@ -289,7 +294,6 @@ Art. 98 Déclaration estimative
 Lorsque, dans un acte ou jugement soumis au droit proportionnel, les sommes et valeurs ne sont pas déterminées, les parties doivent y suppléer, avant l'enregistrement, par une
 déclaration estimative signée et mise à la suite de l'acte ou du jugement.
 Art. 99 Réserve d'usufruit
-
 La réserve de l'usufruit faite au profit du vendeur ou du donateur ne donne lieu à aucune diminution de droits sur la transmission.
 Art. 100 Expertise
 1 Si le capital, la valeur ou le prix énoncé dans un acte soumis au droit proportionnel ou dans une déclaration de succession paraît inférieur au prix réel ou à la valeur vénale, le
@@ -613,6 +617,7 @@ b) du retour légal ou conventionnel effectué au profit du donateur, par le dé
 Art. 117 (61) En général
 1 Les adjudications, ventes, apports et tous autres actes civils et judiciaires translatifs, à titre onéreux, de la propriété ou de l'usufruit de biens immeubles situés dans le canton, sont
 soumis au droit de 3%, sauf les exceptions mentionnées dans les articles suivants.
+
 Affectation partielle
 
 2 Le tiers du droit est affecté au fonds d'équipement communal. Ce dernier en est crédité à la fin de chaque trimestre civil.
@@ -620,7 +625,6 @@ Art. 118 Créanciers hypothécaires
 1 Le droit sur les apports ou abandons d'immeubles faits par un débiteur à ses créanciers hypothécaires, pour constituer une société, n'est exigible qu'à l'expiration de la cinquième
 année.
 2 En cas d'aliénation avant l'expiration de ce délai, le droit est perçu sur la valeur de l'aliénation; si cette aliénation n'est que partielle, le droit est perçu sur la différence à l'expiration de
-
 la cinquième année.
 Art. 119 Cessions d'immeubles à une veuve en paiement de ses reprises
 L'acte par lequel, après le décès d'un mari, des immeubles dépendant de sa succession sont cédés à la veuve, en paiement et jusqu'à concurrence de ses reprises matrimoniales, par
@@ -692,12 +696,12 @@ Art. 138 Non-perception du droit de quittance
 Il n'est perçu aucun droit particulier sur la quittance donnée par le vendeur, ni sur l'obligation contractée par l'acquéreur de payer le prix à des termes fixés, lorsqu'elles se trouvent
 renfermées dans l'acte même de vente.
 Art. 139 Cessions de biens entre époux séparés judiciairement
+
 Il n'est perçu qu'un droit fixe de 1 F sur l'acte par lequel un des époux, séparé judiciairement d'avec l'autre, lui cède des biens en paiement, et jusqu'à concurrence de ses droits.
 Art. 140 Cession de biens par un débiteur à ses créanciers
 Il n'est dû qu'un droit fixe de 1 F sur l'acte par lequel un débiteur fait cession de tous ses biens à la masse de ses créanciers.
 
 § 5 Partages
-
 Art. 141 Partage entre cohéritiers et époux communs en biens
 1 L'acte de partage des biens transmis par décès entre héritiers, en pleine propriété ou en nue-propriété, ainsi qu'entre époux communs en biens, est soumis à un droit de 1‰ de la
 valeur des biens compris au partage, et au minimum de 10 F.
@@ -778,13 +782,13 @@ la rente est garantie par une inscription de gage immobilier (art. 195).
 Art. 160 Exemptions
 Il n'est perçu aucun droit particulier lorsque la rente viagère est constituée en paiement du prix de vente ou de soulte dans les cas prévus par les articles 117, 131, 142 et 143, et
 lorsqu'elle est constituée par l'acte même de vente, partage ou échange, sous réserve de ce qui est dit à l'article 141.
+
 Art. 161 Rente perpétuelle
 Quelle que soit l'énonciation de l'acte constitutif d'une rente perpétuelle, le capital ne peut être inférieur à vingt fois la rente stipulée pour une année.
 
 § 11 Cautionnements
 Art. 162 Droit fixe
 Tout cautionnement, même garanti par une constitution d'hypothèque, est soumis à un droit fixe de 1 F lorsque l'obligation principale résulte d'un titre enregistré. Dans le cas contraire, le
-
 droit afférent au titre constitutif de la dette est perçu en sus du droit de 1 F.
 
 § 12 Actes portant ouverture de crédit
@@ -867,13 +871,13 @@ fermages;
 c) à un droit de 5 F, tous les autres jugements.
 Art. 179 Jugements sur appel
 Les jugements sur appel non compris dans les dispositions de l'article 176 sont soumis aux droits suivants, savoir :
+
 a) à un droit de 5 F :
 1° ceux sur requête en matière civile;
 2° ceux sur les jugements en dernier ressort des tribunaux civils et des justices de paix dans les cas où la loi en permet l'appel;
 3° ceux sur les jugements compris sous la lettre b de l'article 178;
 4° ceux sur les jugements de justice de paix pénale;
 b) à un droit de 15 F, tous les autres jugements.
-
 Art. 180 Rescision d'une vente
 Tout jugement portant rescision d'une vente prononcée pour cause de nullité, lésion ou non-paiement du prix est soumis à un droit fixe de 5 F.
 Art. 181 Pensions alimentaires inférieures à 1 200 F
@@ -956,13 +960,13 @@ p) les reconnaissances et les quittances délivrées par la caisse des consignat
 q) les cautionnements pour mise en liberté provisoire de prévenus;
 r) les procès-verbaux d'apposition d'affiches mentionnés à l'article 508, alinéa 2, de la loi de procédure civile; (157)
 s) les certificats délivrés par les greffiers constatant le dépôt au greffe d'actes, extraits d'actes ou autres pièces dans les cas prévus par la loi;
+
 t) les pièces officielles concernant la poursuite pour dettes et la faillite;
 u) les actes de signification, actes d'ajournement et d'appel, citations et assignations, faits par le ministère d'un huissier ou par voie postale;
 v) tous les autres cas spécialement prévus par des lois ou des règlements.
 
 Sous-section 4 Actes passés hors du canton
 Art. 199 Principe
-
 Nul acte passé hors du canton ne peut être rappelé dans un acte soumis à l'enregistrement, sans avoir été enregistré, excepté dans une procuration, dans un acte portant décharge de
 mandat ou dans un inventaire.
 Art. 200 Exception
@@ -1045,13 +1049,13 @@ Art. 216 Déclaration d'absence
 1 Les héritiers présomptifs d'une personne déclarée absente doivent déposer la déclaration de ses biens dans les trois mois à partir du jour où le jugement qui a déclaré l'absence est
 passé en force de chose jugée.
 2 Le délai pour le paiement des droits est d'un mois en sus.
+
 Art. 217 Obligation de déposer la déclaration
 1 Lors même qu'il résulte de l'état d'une succession qu'elle n'est passible d'aucun droit, la déclaration ne doit pas moins en être faite dans les délais prescrits par l'article 214, sous
 peine d'une amende de 5 F.
 2 Les liquidateurs de successions liquidées d'office et les curateurs chargés d'administrer des successions sont tenus de déposer les déclarations, même s'il n'y a aucun excédent
 d'actif.
 3 Dans le cas de liquidation officielle d'une succession (art. 593 et suivants du code civil), les ayants droit qui entrent en possession de l'actif sont, avec le liquidateur, solidairement
-
 débiteurs des droits, à concurrence toutefois du montant dont ils entrent en possession, évalué en application des dispositions de la présente loi, sans déduction des droits dont ils
 peuvent être grevés à quelque titre que ce soit.
 4 Dans le cas de liquidation d'une succession insolvable (art. 597 du code civil) par l'office des faillites, les ayants droit qui entrent en possession de l'actif sont solidairement débiteurs
@@ -1136,12 +1140,12 @@ b) ceux des notaires dans celui de 10 jours, sauf les inventaires qui peuvent ê
 Greffiers
 
 c) ceux des greffiers dans le délai de 15 jours.
+
 Art. 232 Testaments
 Les testaments déposés en mains du juge de paix, des notaires ou reçus par eux ne sont enregistrés qu'après le décès des testateurs.
 Art. 233 Computation des délais
 1 Dans tous les délais fixés par le présente loi, le jour de la date de l'acte n'est point compté.
 2 Si le dernier jour du délai est un dimanche ou un jour de fête légale, il n'est également pas compté.
-
 Art. 234 Vacations
 Les délais courent à partir de chaque vacation pour les inventaires, les ventes de meubles et les procès-verbaux.
 
@@ -1218,13 +1222,13 @@ Dispositions à cause de mort
 Art. 254 Déclaration préalable des ventes aux enchères
 L'officier judiciaire chargé de la vente aux enchères de biens meubles doit préalablement en faire la déclaration au bureau de l'enregistrement, sous peine de 40 F d'amende.
 Art. 255 Responsabilité des notaires en cas de mutation immobilière
+
 1 Les notaires ne doivent rédiger aucun acte de mutation immobilière sans que la quittance des impôts des années échues et, s'il y a lieu, des droits de succession afférents à
 l'immeuble dont on requiert la mutation leur ait été présentée, à peine d'être personnellement responsables desdits droits et impôts.
 2 Cette disposition n'est pas applicable aux impôts et droits de succession antérieurs au 1 er janvier 1885.
 
 § 2 Dispositions relatives aux officiers de l'état civil
 Art. 256 Communication obligatoire des décès
-
 Les fonctionnaires chargés de la tenue des registres de l'état civil doivent transmettre dès leur communication, à l'administration de l'enregistrement ainsi qu'à la justice de paix, un état
 des décès survenus dans leur commune. En cas de retard ou d'omission, ils encourent une amende de 10 F.
 
@@ -1280,7 +1284,7 @@ trente jours dès la notification qui lui en est faite par lettre ordinaire.
 
 Section 4 Avances et recouvrement des frais de justice et des amendes
 Art. 266 Avance des frais
-Le département des institutions (215) fait l'avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département des institutions (216) fait l'avance des frais de justice en matière criminelle, correctionnelle et de police.
 Art. 267 Recouvrement
 Il est chargé du recouvrement de ces mêmes frais, ainsi que de celui des confiscations et des amendes prononcées par les tribunaux du canton.
 Art. 268 Poursuites
@@ -1308,12 +1312,15 @@ Hauteur Largeur Superficie
 
 Petit papier (la demi-feuille)
 
-24 cm
-
 2,50 F
 
 Moyen papier (la demi-feuille) 29,7 cm 21 cm
 
+24 cm
+
+18 cm
+
+432 cm 2
 623,7 cm2
 
 3,00 F
@@ -1335,10 +1342,6 @@ Moyen papier (la feuille)
 42 cm
 
 1260 cm2
-
-18 cm
-
-432 cm 2
 
 6,00 F
 
@@ -1430,12 +1433,12 @@ Art. 288 Conseil d'Etat, pouvoir de transiger
 Le Conseil d'Etat est autorisé à transiger sur la quotité des amendes encourues pour droits d'enregistrement, de succession et de timbre.
 
 Titre IV Centimes additionnels cantonaux
+
 Art. 289 Fixation annuelle
 Chaque année, la loi budgétaire décrète s'il y a lieu de percevoir des centimes additionnels au profit de l'Etat; elle détermine sur quels impôts et sur quelles taxes ils doivent être perçus
 et en fixe la quotité.
 
 2e partie Impôts communaux
-
 Titre I Dispositions générales
 Art. 291 Droit fiscal des communes
 Lorsque les recettes d'une commune, provenant de ses propres biens, des allocations ou des répartitions qui lui sont faites par l'Etat sur des taxes ou impôts, ou de ses autres
@@ -1523,11 +1526,11 @@ Le taux des centimes additionnels imposés par les communes est fixé par elles,
 Art. 299 Répartition par le canton
 1 La répartition entre les communes intéressées des impôts cantonaux sur lesquels les centimes additionnels communaux sont applicables est faite par le département.
 2 Cette répartition doit être soumise à chaque commune intéressée et au contribuable.
+
 3 En cas de désaccord entre les communes intéressées ou avec le contribuable, le différend est tranché par le chef du département, sauf recours au Conseil d'Etat. (88)
 Art. 300 Perception par le canton
 1 La perception des centimes additionnels communaux est faite par le département, en même temps que celle des impôts cantonaux auxquels ils sont afférents.
 2 Le département doit verser mensuellement à chaque commune le montant des centimes additionnels lui revenant.
-
 Art. 300A(168) Informations
 Le département transmet chaque année aux communes des informations nécessaires à l'élaboration de leur budget prévisionnel, notamment la production de l'impôt par tranches de
 revenus.
@@ -1702,12 +1705,12 @@ a) dans les communes de plus de 10 000 habitants, 2 membres sont nommés par le 
 b) dans les autres communes, 1 membre est nommé par le Conseil d'Etat, 1 par le conseil administratif ou le maire et ses adjoints et 3 par le conseil municipal.
 5 Les commissaires peuvent être pris en dehors de ces autorités, mais ils doivent être choisis parmi les citoyens éligibles au conseil municipal. Le mandat de celui qui cesse d'être
 éligible dans la commune prend fin après un délai de 3 mois.
+
 6 Les membres sont nommés aussitôt après l'élection du conseil municipal. Ils désignent leur président et leur secrétaire lors de leur première séance.
 7 Il est pourvu aux vacances qui peuvent survenir. Le commissaire nommé en remplacement d'un autre n'est élu que pour la période pendant laquelle le membre qu'il remplace devait
-exercer ses fonction.
+exercer ses fonctions.
 Art. 313 (150) Secret fiscal et devoirs de fonction
 1 Les membres de l'autorité de taxation prêtent, devant le conseil administratif, le maire ou un de ses adjoints, le serment de remplir leurs fonctions avec zèle et impartialité et de garder
-
 le secret le plus absolu sur toutes les déclarations, documents, opérations et communications dont ils ont eu connaissance.
 2 Toutefois, l'autorité communale de taxation est autorisée à communiquer les renseignements nécessaires à l'application de la loi sur le tourisme, du 24 juin 1993, respectivement et
 exclusivement au personnel de l'autorité de perception des taxes de séjour et de tourisme.(181)
@@ -1777,11 +1780,11 @@ Titre V(210)
 [Art. 351, 352, 353, 354, 355, 356, 357, 358, 359](210)
 
 Titre VI Perception et prescription
+
 Art. 360 (190) Echéance
 1 L'impôt est échu dès la notification de la décision de taxation.
 2 Le terme d'échéance est maintenu même si le contribuable a déposé une réclamation ou un recours contre la taxation.
 Art. 361 (190) Autorité et modalités de perception
-
 1 Tous les impôts cantonaux et communaux sont perçus par le département, qui prend les mesures nécessaires pour que les bordereaux de perception soient remis gratuitement et
 sous enveloppe fermée à chaque contribuable.
 2 Il doit être fourni aux contribuables la faculté de payer leurs impôts au moyen de chèques postaux.
@@ -1835,11 +1838,13 @@ force a droit au remboursement du trop perçu.
 l'année qui suit la période fiscale s'il s'agit de retenues à la source.
 3 Le montant résultant de la différence entre le total des acomptes provisionnels versés et l'impôt définitif, inférieur au total des acomptes provisionnels, porte intérêt dès le premier jour
 qui suit la période fiscale.
-Art. 368 (210)
-Art. 369 (210)
+[Art. 368, 369] (210)
 Art. 370 Répartition aux communes et frais à leur charge
 1 Les impôts, taxes et centimes additionnels perçus par l'Etat pour le compte des communes sont répartis entre celles-ci et l'Etat par le département conformément à la loi.
 2 Les communes participent aux frais de perception jusqu'à concurrence de 3% du montant perçu chaque année. (108)
+3 En dérogation à l'alinéa 2, les communes participent aux frais de perception, pour la période du 1 er janvier 2006 au 31 décembre 2007, à concurrence de 4,5% du montant perçu
+chaque année. Durant la même période, le tiers des revenus découlant de cette participation des communes est versé par l'Etat au fonds d'équipement communal; ce dernier en est
+crédité une fois l'an, au bouclement annuel des comptes de l'Etat.(217)
 Art. 371 (190) Hypothèque légale sans inscription
 1 L'impôt immobilier complémentaire pour 2 années échues et l'année courante, ainsi que l'impôt sur les bénéfices et gains immobiliers sont au bénéfice d'une hypothèque légale sans
 inscription (art. 836 du code civil) dans les termes prévus par l'article 80 de la loi d'application du code civil et du code des obligations.
@@ -1853,13 +1858,13 @@ b) exiger des sûretés en tout temps et même avant que le montant de l'impôt 
 elle est immédiatement exécutoire. Dans la procédure de poursuite, elle produit les mêmes effets qu'un jugement exécutoire. La demande de sûretés est assimilée à
 l'ordonnance de séquestre, au sens de l'article 274 de la loi fédérale sur la poursuite pour dettes et la faillite. Le séquestre est opéré par l'office des poursuites compétent.(199)
 2 L'opposition à l'ordonnance de séquestre, prévue à l'article 278 de la loi fédérale sur la poursuite pour dettes et la faillite est irrecevable. (199)
+
 Art. 371B(190) Radiation au registre du commerce
 Une personne morale ne peut être radiée au registre du commerce que lorsque l'autorité fiscale cantonale compétente communique à l'office cantonal du registre du commerce que les
 impôts dus sont payés ou qu'ils ont fait l'objet de sûretés.
 
 Titre VII Recouvrement d'avances
 Art. 372 Recouvrement d'avances
-
 1 Le recouvrement des frais faits par l'Etat, pour travaux exécutés d'office pour le compte de particuliers, en vertu des lois en vigueur, est poursuivi contre la partie d'après le mode fixé
 par le recouvrement des contributions directes.
 2 Les frais faits d'office par les communes pour l'entretien ou la correction des chemins privés sont privilégiés sur l'immeuble et recouvrés conformément à l'article 365.
@@ -1915,7 +1920,7 @@ d) les personnes régulièrement assistées au sens de la loi sur l'assistance p
 e) (103)
 f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 h) les catégories de chômeurs désignées par le Conseil d'Etat.
-Art. 378 (212) Recouvrement
+Art. 378 (213) Recouvrement
 La taxe est recouvrée par l'administration fiscale.
 
 Titre II(159)
@@ -1936,6 +1941,7 @@ entamé restant dû.
 6 Il ne peut être perçu sur cet impôt aucun centime additionnel au profit de l'Etat.
 Art. 392 Marque de contrôle
 1 Tout chien doit porter à son collier une marque officielle de contrôle, annuelle et numérotée. Cette marque est délivrée par le département des finances. (184) Elle est distincte d'une
+
 année à l'autre.
 2 Tout propriétaire ou tout détenteur de chien a l'obligation de le munir de cette marque, même lorsque la propriété ou la détention ne commence qu'au cours de l'année.
 3 Tout contrevenant au présent article est passible des pénalités prévues à l'article 395.
@@ -1943,15 +1949,14 @@ Art. 393 Date du paiement
 1 L'impôt doit être payé avant la fin de chaque année pour l'année suivante.
 2 Dans le courant de décembre, les possesseurs de chiens sont informés par un avis publié dans la Feuille d'avis officielle et un avis affiché dans tout le canton, de l'époque de
 paiement de l'impôt, du délai dans lequel il doit être effectué et du lieu où doit s'opérer le retrait des marques numérotées.
-
-Art. 394 (211) Puce électronique
+Art. 394 (212) Puce électronique
 Tout chien doit être porteur, pour être identifié, d'une puce électronique compatible avec les systèmes de lecture en vigueur en Suisse.
 Art. 395 Fourrière
 1 Tout chien qui n'est pas porteur, à l'expiration du délai de paiement, de la puce électronique et de la marque est saisi, mis en fourrière et séquestré si, dans un délai de 6 jours, son
-propriétaire ne le réclame pas.(211)
+propriétaire ne le réclame pas.(212)
 2 Le Conseil d'Etat est autorisé à réduire ce délai de réclamation si les circonstances l'exigent.
 3 La restitution du chien n'a lieu que sur le vu du récépissé de l'impôt et du paiement d'une amende qui peut s'élever à trois fois le montant de l'impôt.
-4 Cette amende est perçue par le département des institutions (215).
+4 Cette amende est perçue par le département des institutions. (216)
 Art. 396 Sanctions
 1 Le propriétaire ou le détenteur dont le chien porte une marque appartenant à un tiers est passible des peines de police.
 Disparition de la marque
@@ -2004,7 +2009,7 @@ L'impôt est dû par le détenteur du cyclomoteur.
 Art. 403 Exclusion des centimes additionnels
 Il n'est perçu aucun centime additionnel sur l'impôt prévu par le présent titre.
 Art. 404 (166) Perception
-L'impôt est perçu par le département des institutions (215) à l'occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L'impôt est perçu par le département des institutions (216) à l'occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 Art. 405 (166) Montant
 Le montant de l'impôt est de 10 F.
 Art. 406 (166) Dégrèvement
@@ -2022,12 +2027,12 @@ relatives aux rappels d'impôts, aux pénalités, aux réclamations et aux recou
 Art. 410 (60)
 
 Titre VI(60) Impôts sur les véhicules à moteur et sur leurs remorques
+
 Chapitre I Principe
 Art. 411 Assiette
 Il est perçu un impôt annuel sur les véhicules à moteur et sur leurs remorques qui utilisent la voie publique.
 Art. 412 (166)
 Art. 413 Débiteur
-
 L'impôt est dû par le détenteur du véhicule à moteur ou de la remorque.
 Art. 414 (209) Perception
 Le Conseil d'Etat désigne le service chargé de la perception de l'impôt.
@@ -2175,6 +2180,7 @@ Art. 425 Divisibilité
 l'impôt effectivement perçu ne peut être inférieur au montant afférent à 30 jours. De même, il n'est pas accordé de dégrèvement d'un montant inférieur à celui de l'impôt dû pour 30
 jours.
 2 L'impôt dont le montant annuel est inférieur à 18 F est divisible à raison de ½ par semestre.
+
 3 L'article 105, alinéa 2, de la loi fédérale sur la circulation routière, du 19 décembre 1958, est réservé.
 Art. 426 (209) Exonération
 1 Sont exonérés de l'impôt les véhicules immatriculés au nom de la Confédération et de l'Etat.
@@ -2182,7 +2188,6 @@ Art. 426 (209) Exonération
 a) les véhicules spécialement aménagés de personnes infirmes dépourvues de ressources financières suffisantes;
 b) les véhicules des forains;
 c) les véhicules de faible consommation ou peu polluants, pour une durée maximum de 3 ans depuis leur première immatriculation.
-
 Art. 427 Plaques interchangeables
 Lorsqu'un jeu de plaques de contrôle interchangeables est délivré pour plusieurs véhicules qui n'utilisent jamais simultanément la voie publique, l'impôt n'est perçu que sur celui de ces
 véhicules qui est le plus fortement taxé.
@@ -2194,7 +2199,7 @@ Art. 429 (209) Non-paiement de l'impôt
 2 Lorsqu'à l'échéance du rappel, l'impôt n'a pas été payé, le service des automobiles prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des
 sanctions pénales prévues par la loi.
 3 Demeure réservée la voie de la poursuite. Le rappel d'impôt est assimilé à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
-Art. 430 (209) Réclamation - Recours
+Art. 430 (209) Réclamation – Recours
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification.
 2 Le contribuable peut s'opposer à la décision sur réclamation du service notificateur en s'adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la
 commission cantonale de recours.
@@ -2228,17 +2233,8 @@ bateau à rames et embarcations assimilées
 b)
 
 bateau à moteur (hors-bord ou fixe) :
-1°
-
-jusqu'à 6 kW de puissance effective
-
-35 F
-
-2°
-
-en sus par kW ou fraction de kW
-
-6F
+1° jusqu'à 6 kW de puissance effective
+2° en sus par kW ou fraction de kW
 
 c)
 
@@ -2248,53 +2244,41 @@ d)
 
 bateau à voile de plus de 15 m 2 de surface vélique :
 
+e)
+
+35 F
+6F
 35 F
 
-1°
-
-jusqu'à 5 mètres de longueur
+1° jusqu'à 5 mètres de longueur
 
 50 F
 
-2°
-
-plus de 5 mètres et jusqu'à 8,5 mètres
+2° plus de 5 mètres et jusqu'à 8,5 mètres
 
 85 F
 
-3°
-
-plus de 8,5 mètres et jusqu'à 10,5 mètres
+3° plus de 8,5 mètres et jusqu'à 10,5 mètres
 
 125 F
 
-4°
+4° plus de 10,5 mètres : en sus par mètre ou fraction de
+mètre
 
-plus de 10,5 mètres : en sus par mètre ou fraction de mètre
+35 F
 
-e)
+chaland, barques à marchandises, engins de travail et assimilés :
+1° jusqu'à 10 tonnes
+2° en sus par tonne ou fraction de tonne
 
 f)
 
 20 F
 
-35 F
-
-chaland, barques à marchandises, engins de travail et assimilés :
-1°
-
-jusqu'à 10 tonnes
-
-95 F
-
-2°
-
-en sus par tonne ou fraction de tonne
-
-5F
-
 plaque professionnelle
 
+95 F
+5F
 150 F
 
 Art. 435 (115) Exemption, réduction de l'impôt
@@ -2308,11 +2292,11 @@ police, sans préjudice des sanctions pénales prévues par la loi.
 3 Demeure réservée la voie de la poursuite. Le rappel d'impôt est assimilé à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
 Art. 437 (115) Remboursement de l'impôt
 Dans le cas de force majeure, l'impôt peut être remboursé pour la période non utilisée.
-Art. 437A(209) Réclamation - Recours
+Art. 437A(209) Réclamation – Recours
 1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification.
+
 2 Le contribuable peut s'opposer à la décision sur réclamation du service notificateur en s'adressant, dans les 30 jours à compter de la notification de la décision attaquée, à la
 commission cantonale de recours.
-
 Art. 437B(209) Prescription
 La perception et le remboursement d'impôt se prescrivent dans un délai de 5 ans, non compris l'année courante.
 Art. 437C(209) Dispositions d'exécution
@@ -2331,35 +2315,35 @@ b) 30% à l'Etat, pour être affecté à des activités et à des entreprises en
 (56)
 
 Art. 444 Objet et perception
-1 Cette taxe est due sur les loteries et les tombolas de tout genre ainsi que sur les jeux divers, à l'exclusion des jeux provenant de l'exploitation des casinos B. (214)
+1 Cette taxe est due sur les loteries et les tombolas de tout genre ainsi que sur les jeux divers, à l'exclusion des jeux provenant de l'exploitation des casinos B. (215)
 2 Elle est perçue par l'entreprise ou les organisateurs responsables pour le compte de l'Etat; elle est immédiatement exigible.
-3 Le département de l'économie et de la santé (215) surveille et dirige la perception de la taxe. Il prend toutes mesures nécessaires pour le contrôle des recettes. (159)
+3 Le département de l'économie et de la santé (216) surveille et dirige la perception de la taxe. Il prend toutes mesures nécessaires pour le contrôle des recettes. (159)
 4 Cette taxe n'est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont organisés par des sociétés locales, sans but lucratif, ou caritatives
 constituées, en principe, depuis 2 ans. Le règlement d'application fixe le détail.(208)
 5 Elle n'est pas non plus perçue sur la part dont le produit net est versé à des oeuvres de bienfaisance. (208)
-Art. 445 (214) Taux
+Art. 445 (215) Taux
 La taxe s'élève à 13% de la recette brute versée par l'ensemble des joueurs ou autres participants.
 [Art. 446, 447] (208)
 Art. 448 (159) Autorisation
 1 Quiconque organise pour son compte ou pour le compte d'autrui une activité soumise au droit des pauvres est tenu de se munir préalablement d'une autorisation du département de
-l'économie et de la santé(215), de faire contrôler par ce dernier tous les billets, de lui fournir les renseignements ou justifications jugés nécessaires, notamment en ce qui concerne les
-requêtes, de percevoir le droit des pauvres légalement dû et d'en opérer le versement au département de l'économie et de la santé(215) dans le délai fixé. (208)
+l'économie et de la santé(216), de faire contrôler par ce dernier tous les billets, de lui fournir les renseignements ou justifications jugés nécessaires, notamment en ce qui concerne les
+requêtes, de percevoir le droit des pauvres légalement dû et d'en opérer le versement au département de l'économie et de la santé(216) dans le délai fixé. (208)
 2 Si les organisateurs n'ont pas accompli ces formalités dans le délai fixé, s'ils ne les ont accomplies qu'en partie ou s'ils ont refusé de fournir les renseignements et justifications
-demandés, ils peuvent être taxés d'office par le département de l'économie et de la santé (215), d'après les indications dont il dispose, cela sans préjudice des mesures administratives
+demandés, ils peuvent être taxés d'office par le département de l'économie et de la santé (216), d'après les indications dont il dispose, cela sans préjudice des mesures administratives
 ou pénales dont ils peuvent être l'objet.
 3 S'il le juge nécessaire, le département peut exiger le dépôt préalable de sûretés.
 Art. 449 (201)
 Art. 450 Sanctions
 1 Les contrevenants aux dispositions du présent titre ou de ses règlements d'exécution et ceux qui, de quelque manière que ce soit, entravent ou tentent d'entraver le contrôle du droit
-des pauvres, notamment en refusant de fournir au département de l'économie et de la santé (215) ou à ses représentants les renseignements nécessaires, ou fournissent des
+des pauvres, notamment en refusant de fournir au département de l'économie et de la santé (216) ou à ses représentants les renseignements nécessaires, ou fournissent des
 renseignements incomplets ou inexacts, sont passibles de peines de police.(159)
 2 Ceux qui, sciemment, frustrent ou tentent de frustrer en totalité ou en partie le droit des pauvres sont passibles de l'emprisonnement jusqu'à un an et de l'amende jusqu'à 10 000 F, ou
 de l'une de ces deux peines seulement, sans préjudice du paiement des droits éludés.
 Art. 451 Tribunal compétent
 Le Tribunal de police connaît des infractions prévues par l'article 450 de la présente loi.
 Art. 452 (159) Mesures administratives
-Indépendamment des sanctions pénales ci-dessus, le département de l'économie et de la santé (215) peut ordonner la fermeture temporaire ou définitive de tout établissement qui
-refuse, soit de percevoir le droit des pauvres, soit de le verser dans sa totalité au département de l'économie et de la santé(215) dans le délai fixé, ou qui a contrevenu à réitérées
+Indépendamment des sanctions pénales ci-dessus, le département de l'économie et de la santé (216) peut ordonner la fermeture temporaire ou définitive de tout établissement qui
+refuse, soit de percevoir le droit des pauvres, soit de le verser dans sa totalité au département de l'économie et de la santé(216) dans le délai fixé, ou qui a contrevenu à réitérées
 reprises aux dispositions du présent titre ou de ses règlements d'exécution.
 Art. 453 (159)
 Art. 454 (208)
@@ -2388,7 +2372,6 @@ certaines d'entre elles.
 la dernière augmentation légale ultérieure du montant de la contribution en cause.
 
 Extrait des dispositions transitoires de la modification du 16 octobre 1986
-
 Art. 4 Dispositions transitoires
 1 (sans objet à ce jour)
 2 Les prestations périodiques provenant de la prévoyance professionnelle, reçues jusqu'au 31 décembre 2001, ne sont imposables qu'à concurrence de :
@@ -2975,11 +2958,15 @@ a. : 424/2
 210. n. : 350/4, 367/5;
 n.t. : 310B, 310D/2, 315/1, 316, 318C, troisième partie, titre IV de la troisième partie, 409;
 a. : 10/2-7, titre I de la troisième partie, 319-331A, titre II de la troisième partie, 332-339, titre III de la troisième partie, 340-345A, 346-349, titre V de la troisième partie, 351359, 368-369
-211. n.t. : 394, 395/1
-212. n.t. : 378
-213. n.t. : 445
-214. n.t. : 444/1, 445
-215. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (266, 395, 404, 444, 448, 450, 452)
+211. a. : 10/8
+212. n.t. : 394, 395/1
+213. n.t. : 378
+214. n.t. : 445
+215. n.t. : 444/1, 445
+216. n.t. : rectification selon 7C/1, B 2 05 (266, 395, 404, 444, 448, 450, 452)
+217. n. : 87/4-5, 370/3
+
+LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
 
 30.11.1989 01.01.1990
 25.01.1990 01.08.1990
@@ -3034,8 +3021,10 @@ a. : 10/2-7, titre I de la troisième partie, 319-331A, titre II de la troisièm
 
 04.10.2001 01.01.2002
 
+27.06.2003 01.01.2006
 01.10.2003 29.11.2003
 24.10.2003 10.06.2004
 12.03.2004 15.05.2004
 17.12.2004 01.01.2005
 30.05.2006 30.05.2006
+08.06.2006 01.01.2006
