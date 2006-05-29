@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 25.03"
 title: "Règlement relatif à la protection de la flore"
 lang: "fr"
-version: "1995-11-23"
-source: "https://www.lexfind.ch/tolv/189772/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/189773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32789"
 format: "pdf"
 ---
@@ -418,7 +418,7 @@ Tulipe sauvage
 Dérogations
 
 2 A des fins scientifiques, pédagogiques et de conservation dûment motivées, des autorisations pour la cueillette ou la déplantation d'espèces sauvages protégées peuvent être
-accordées par le service de la protection de la nature et des paysages du département de l'intérieur, de l'agriculture et de l'environnement (ci-après : le service).
+accordées par le domaine de la nature et du paysage (2) (ci-après : le service) du département du territoire. (1)
 Art. 2 Protection partielle
 La cuillette de toute autre espèce sauvage est limitée à la quantité pouvant être tenue dans une main.
 Art. 3 Introduction
@@ -500,12 +500,12 @@ Iridaceae
 PYR Pyrolaceae
 Définitions
 
-- Espèce sauvage : toute espèce qui pousse de manière naturelle, sans le soutien de l'homme dans l'aire considérée, par opposition à une espèce cultivée.
-- Espèce indigène : une espèce est indigène de l'aire considérée, si celle-ci est comprise toute ou en partie dans l'aire de distribution naturelle de l'espèce, par opposition à une espèce
+• Espèce sauvage : toute espèce qui pousse de manière naturelle, sans le soutien de l'homme dans l'aire considérée, par opposition à une espèce cultivée.
+• Espèce indigène : une espèce est indigène de l'aire considérée, si celle-ci est comprise toute ou en partie dans l'aire de distribution naturelle de l'espèce, par opposition à une espèce
 exotique.
-- Espèce éteinte : espèce indigène ayant disparu de l'aire considérée ou n'ayant pas été observée depuis dix ans.
-- Introduction : plantation d'une espèce non indigène, importée dans l'aire considérée.
-- Réintroduction: plantation d'une espèce indigène éteinte dans l'aire considérée.
+• Espèce éteinte : espèce indigène ayant disparu de l'aire considérée ou n'ayant pas été observée depuis dix ans.
+• Introduction : plantation d'une espèce non indigène, importée dans l'aire considérée.
+• Réintroduction: plantation d'une espèce indigène éteinte dans l'aire considérée.
 
 RSG
 
@@ -515,12 +515,20 @@ M 5 25.03
 
 R relatif à la protection de la flore
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-15.11.1995
 
 Entrée en vigueur
+
+15.11.1995
+
 23.11.1995
+
+28.02.2006
+30.05.2006
+
+28.02.2006
+30.05.2006
+
+Modifications :
+1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/2)
