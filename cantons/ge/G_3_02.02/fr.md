@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 02.02"
 title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2004-11-25"
-source: "https://www.lexfind.ch/tolv/177808/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ du 17 novembre 2004
 (Entrée en vigueur : 25 novembre 2004)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur l'approvisionnement économique du pays, du 8 octobre 1982 (LAP - RS 531);
-vu l'ordonnance du Conseil fédéral sur l'organisation et les tâches de l'approvisionnement du pays, du 6 juillet 1983 (ordonnance d'organisation de l'approvisionnement du pays - RS
+vu la loi fédérale sur l'approvisionnement économique du pays, du 8 octobre 1982 (LAP – RS 531);
+vu l'ordonnance du Conseil fédéral sur l'organisation et les tâches de l'approvisionnement du pays, du 6 juillet 1983 (ordonnance d'organisation de l'approvisionnement du pays – RS
 531.11),
 arrête :
 
@@ -30,10 +30,9 @@ Le présent règlement a pour but d'appliquer dans le canton de Genève les mesu
 
 Chapitre II Office cantonal
 Art. 2 Organisation
-1 Il est institué un office cantonal pour l'approvisionnement économique du pays (ci-après l'office cantonal) qui dépend du département de l'économie, de l'emploi et des affaires
-extérieures.
+1 Il est institué un office cantonal pour l'approvisionnement économique du pays (ci-après l'office cantonal) qui dépend du département de l'économie et de la santé (1).
 2 L'office cantonal est dirigé par le délégué cantonal à l'approvisionnement économique du pays (ci-après le délégué cantonal), à défaut par son remplaçant, qui dépendent du chef du
-département de l'économie, de l'emploi et des affaires extérieures.
+département de l'économie et de la santé.(1)
 3 Le délégué cantonal dirige l'organisation de l'approvisionnement économique du pays, en collaboration avec les services de l'administration cantonale ainsi que les communes qui
 sont engagés dans les processus de réglementation et de rationnement, en particulier :
 a) le service des automobiles et de la navigation;
@@ -78,12 +77,19 @@ G 3 02.02
 
 R d'application de la loi fédérale sur l'approvisionnement économique du pays
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-17.11.2004
 
 Entrée en vigueur
+
+17.11.2004
+
 25.11.2004
+
+30.05.2006
+
+30.05.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (2)
+
+Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
