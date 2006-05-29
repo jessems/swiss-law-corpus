@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.04"
 title: "Règlement sur l'utilisation des eaux superficielles et souterraines"
 lang: "fr"
-version: "2003-03-13"
-source: "https://www.lexfind.ch/tolv/176238/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/176240/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31496"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 5 mars 2003
 (Entrée en vigueur : 6 mars 2003)
 
-Le CONSEIL D'ETAT de la République et canton de Genève,
+Le CONSEIL D’ETAT de la République et canton de Genève,
 vu les articles 1 et suivants de la loi sur le domaine public, du 24 juin 1961; vu les articles 1 et 30 à 42 de la loi sur les eaux, du 5 juillet 1961,
 arrête :
 
@@ -26,8 +26,7 @@ Chapitre I Autorisation ou concession
 Section 1 Requête
 Art. 1 Requête obligatoire
 1 Nul ne peut procéder au pompage, au captage et à la dérivation de l'eau dans les nappes superficielles ou souterraines du domaine public ou privé, dans les cours d'eau, les étangs,
-les fossés et les réseaux de drainage, sans avoir adressé une requête auprès du département de l'intérieur, de l'agriculture et de l'environnement (ci-après : le département) et obtenu
-une autorisation ou une concession.
+les fossés et les réseaux de drainage, sans avoir adressé une requête auprès du département du territoire(2) (ci-après : le département) et obtenu une autorisation ou une concession.
 2 Nul ne peut non plus procéder à des sondages, exécuter une construction ou des travaux, d'une part atteignant le niveau maximum des eaux souterraines du domaine public, d'autre
 part situés dans des zones où la nappe est dépourvue de protection, sans avoir adressé une requête auprès du département et obtenu une autorisation ou une concession.
 3 Demeurent réservés les prélèvements d'eau dans la nappe phréatique qui font l'objet d'une procédure en autorisation au sens de la loi sur les gravières et exploitations assimilées, du
@@ -49,9 +48,8 @@ transmis au département dans un délai maximum de trois ans après la réalisat
 blocage ou une serrure.
 4 Les forages destinés à l'utilisation géothermique (pompe à chaleur) doivent être déclarés par l'entreprise exécutante au département 48 heures au moins avant le début des travaux.
 Les forages font l'objet d'un suivi et d'un rapport géologique décrivant les terrains traversés, transmis au département, dès la mise en fonction de l'installation.
-Art. 4 Préavis
-1 Toute requête d'autorisation ou de concession est soumise pour préavis à la commission cantonale de protection des eaux.
-2 Les requêtes sont soumises au service de protection de la consommation lorsque les eaux sont destinées à la consommation ou si les travaux prévus sont de nature à modifier la
+Art. 4 (1) Préavis
+Les requêtes sont soumises au service de protection de la consommation lorsque les eaux sont destinées à la consommation ou si les travaux prévus sont de nature à modifier la
 qualité des eaux souterraines exploitées pour la fourniture d'eau potable.
 Art. 5 Travaux et constructions atteignant les nappes d'eau souterraines
 Lorsqu'il apparaît que les travaux ou constructions faisant l'objet de la requête peuvent nuire à la qualité des eaux souterraines, aux possibilités naturelles d'écoulement ou provoquer
@@ -93,8 +91,8 @@ Art. 12 Autorisation provisoire
 2 Dès la délivrance de l'autorisation provisoire, le requérant dispose alors d'un délai de 30 jours pour déposer une demande en bonne et due forme, conformément au présent
 règlement.
 Art. 13 Durée de l'autorisation
-
 1 L'autorisation est valable une année.
+
 2 Celle-ci est tacitement renouvelée d'année en année, sauf dénonciation écrite par l'une des parties au moins un mois avant l'échéance du délai.
 Art. 14 Refus
 1 L'autorisation peut être refusée lorsque la qualité biologique ou hygiénique de l'eau ou le débit du cours d'eau est jugé insuffisant ou que le prélèvement peut avoir un impact négatif
@@ -113,9 +111,8 @@ département.
 2 Une fois concédé, le droit d'utilisation ne peut être retiré avant l'expiration de la concession, sauf si les installations n'offrent plus les garanties nécessaires à la protection des nappes
 ou sauf pour cause d'utilité publique et moyennant indemnité.
 Art. 17 Suspension
-1 Le département, sur préavis de la commission cantonale de protection des eaux, suspend immédiatement et pour une durée indéterminée une autorisation ou concession lorsque la
-qualité biologique ou hygiénique de l'eau et (ou) le débit du cours d'eau sont jugés insuffisants ou en cas de conditions naturelles défavorables de la nappe souterraine, tel qu'un
-abaissement important du niveau de la nappe.
+1 Le département suspend immédiatement et pour une durée indéterminée une autorisation ou une concession lorsque la qualité biologique ou hygiénique de l'eau et (ou) le débit du
+cours d'eau sont jugés insuffisants ou en cas de conditions naturelles défavorables de la nappe souterraine, tel qu'un abaissement important du niveau de la nappe. (1)
 2 Si la durée de la suspension est inférieure à un mois, celle-ci n'entraîne aucun remboursement de taxe de la part du département.
 3 Si, par suite de conditions naturelles défavorables, le département prend des mesures de restrictions dans des installations faisant l'objet d'une concession, pour assurer en premier
 lieu la distribution d'eau potable, ces restrictions ne peuvent donner droit à une indemnité.
@@ -148,12 +145,10 @@ b) pour l'utilisation hydrothermique et les autres utilisations des eaux superfi
 devant dans tous les cas pas être inférieur à 100 F;
 c) pour le captage des eaux du domaine public, à raison de 2 centimes par m 3 d'eau pompée.
 2 S'agissant de captages d'eau destinée à être traitée en vue de la production d'eau potable, aucune redevance n'est perçue.
-Art. 23 Mode de calcul de l'émolument administratif
-L'émolument administratif est calculé :
-a) pour l'utilisation de l'eau comme force hydraulique à raison de 5 F par KW installé mais au minimum 5 000 F;
-b) pour l'utilisation hydrothermique ou les autres utilisations des eaux superficielles à raison de 2,20 F par litre/minute de capacité de la pompe;
-c) pour les autorisations de pompage dans les eaux souterraines du domaine public et privé à raison de 200 F par puits;
-d) pour les concessions de pompage dans les nappes souterraines du domaine public à raison de 2 000 F par puits.
+Art. 23(1) Emolument administratif
+1 L’émolument administratif varie entre 100 F et 500 000 F. Il est calculé en fonction de la complexité du dossier et de l’ampleur du travail occasionné.
+2 Pour les procédures d’ampleur inhabituelle, de difficulté particulière, à caractère urgent, ou lorsque la prestation présente un intérêt financier particulier pour le requérant, il peut être
+perçu un supplément d’au maximum 50% du tarif ordinaire des émoluments en application du principe de la couverture des frais.
 Art. 24 Financement spécial de la nappe du Genevois
 1 La nappe du Genevois fait l'objet d'opérations de réalimentation artificielle.
 2 Il est constitué un financement spécial qui assure la couverture des coûts de réalimentation artificielle au moyen d'une taxe spéciale, laquelle est adaptée chaque année en fonction
@@ -174,9 +169,9 @@ Art. 27 Application
 Les redevances annuelles prévues par le présent règlement sont applicables aux autorisations et aux concessions délivrées antérieurement à son entrée en vigueur.
 
 Chapitre III Contrôle
-
 Art. 28 Registre des droits d'eau
 Le département tient un registre des autorisations et concessions délivrées qui est accessible au public.
+
 Art. 29 Secteurs de protection des eaux
 En dehors des zones de protection des captages et des zones réservées à la réalimentation artificielle des nappes (zone S), le canton est divisé en trois secteurs de protection des
 eaux (secteurs Au, Ao et B). Ces secteurs sont définis par la carte de protection des eaux qui fait partie intégrante du présent règlement. Cette carte est également prise en
@@ -204,12 +199,20 @@ L 2 05.04
 
 R sur l'utilisation des eaux superficielles et souterraines
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-05.03.2003
 
 Entrée en vigueur
+
+05.03.2003
+
 13.03.2003
+
+15.03.2006
+30.05.2006
+
+23.03.2006
+30.05.2006
+
+Modifications :
+1. n.t. : 4, 17/1, 23
+2. n.t. : rectification selon 7C/1, B 2 05 (1)
