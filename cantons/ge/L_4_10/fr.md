@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 lang: "fr"
-version: "2004-05-15"
-source: "https://www.lexfind.ch/tolv/178281/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/178284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31689"
 format: "pdf"
 ---
 
 Loi sur la protection générale des rives du lac
+(LPRLac)
 
 L 4 10
 
@@ -36,8 +37,9 @@ Art. 3 Rapport de surface
 alinéa 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988, n'est donc pas applicable.
 2 L'octroi d'une autorisation de construire portant sur un bâtiment nouveau projeté à l'intérieur du périmètre à protéger peut être subordonné à l'accord du propriétaire que la partie de sa
 parcelle bordant le lac fasse l'objet d'aménagements permettant de restituer le milieu naturel lorsque celui-ci a disparu au profit d'enrochements ou de murs dont le maintien dans leur
-état actuel ne se justifie pas et dont la suppression ou la modification n'entraîne pas un coût disproportionné. Le département de l'aménagement, de l'équipement et du logement peut,
-toutefois, renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n'est pas applicable à l'octroi d'une autorisation portant sur une construction de peu d'importance.
+état actuel ne se justifie pas et dont la suppression ou la modification n'entraîne pas un coût disproportionné. Le département des constructions et des technologies de l'information(4)
+(ci-après : le département) peut, toutefois, renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n'est pas applicable à l'octroi d'une autorisation portant sur une
+construction de peu d'importance.
 Art. 4 Plans de site
 Le Conseil d'Etat peut établir, au fur et à mesure des besoins, et plus particulièrement à l'intérieur des secteurs figurant à cet effet sur les plans visés à l'article 2, des plans de site au
 sens de l'article 38 de la loi sur la protection des monuments, de la nature et des sites.
@@ -46,9 +48,8 @@ Les dispositions de l'article 26 de la loi sur les eaux, du 5 juillet 1961, sont
 Art. 6 Constructions lacustres
 1 Aucune construction lacustre, telle que mur, digue, remblai, hangar, ne peut être édifiée sur les parties immergées des parcelles riveraines du lac.
 2 S'il n'en résulte pas d'atteinte au site, le département peut cependant autoriser des installations en rapport avec l'utilisation du lac ou des ouvrages de protection contre l'érosion.
-3 La législation sur le domaine public, ainsi que l'application de la loi fédérale sur la pêche, du 14 décembre 1973, sont réservées. A ce titre, le département de l'intérieur, de
-l'agriculture et de l'environnement, assisté de la commission consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même
-qu'à celle des lieux propices au frai.(2)
+3 La législation sur le domaine public, ainsi que l'application de la loi fédérale sur la pêche, du 14 décembre 1973, sont réservées. A ce titre, le département du territoire, (4) assisté de
+la commission consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même qu'à celle des lieux propices au frai.(2)
 Art. 7 Normes de construction
 1 Les constructions situées en 5 e zone ne peuvent en principe comporter que deux niveaux avec toiture plate ou un niveau avec toiture habitable. Le nombre de niveaux est déterminé
 sur la façade côté lac.
@@ -65,9 +66,8 @@ a) 1,50 m pour les murs, palissades à partir du niveau du terrain naturel;
 b) 2 m pour les haies.
 2 Afin de ménager les vues, les clôtures visées à l'alinéa 1, lettre a, doivent être discontinues.
 Art. 11 Frondaisons
-Le cadre végétal existant doit être sauvegardé. Au besoin, le service des forêts, de la protection de la nature et du paysage peut demander qu'il soit adapté. (2) Les plantations
-nouvelles doivent s'intégrer au site tout en ménageant les vues. Un plan d'aménagements paysagers doit être joint à la requête d'autorisation de construire en cas de modification de
-l'état extérieur des lieux.
+Le cadre végétal existant doit être sauvegardé. Au besoin, le domaine de la nature et du paysage (4) peut demander qu'il soit adapté. (2) Les plantations nouvelles doivent s'intégrer au
+site tout en ménageant les vues. Un plan d'aménagements paysagers doit être joint à la requête d'autorisation de construire en cas de modification de l'état extérieur des lieux.
 Art. 12 Morcellement
 Toute division parcellaire peut être subordonnée au dépôt d'une demande préalable d'autorisation de construire indiquant notamment :
 a) les destinations, implantations, gabarits et volumes des constructions;
@@ -76,8 +76,8 @@ c) les aménagements extérieurs tels que voies d'accès et places de parc;
 d) le calcul du rapport des surfaces.
 Art. 13 Dérogation
 Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11 de la présente loi
-après consultation de la commune, de la commission des monuments, de la nature et des sites, le cas échéant du service des forêts, de la protection de la nature et du paysage et de
-la commission consultative de la diversité biologique.(2)
+après consultation de la commune, de la commission des monuments, de la nature et des sites, le cas échéant du domaine de la nature et du paysage (4) et de la commission
+consultative de la diversité biologique.(2)
 Art. 14 Restrictions du droit de propriété
 Les restrictions du droit de propriété résultant de l'application de la présente loi peuvent faire l'objet d'une mention au registre foncier.
 Art. 15 Voies de recours
@@ -103,14 +103,15 @@ Entrée en vigueur
 28.04.1994
 20.05.1999
 12.03.2004
+30.05.2006
 
 25.06.1994
 01.01.2000
 15.05.2004
+30.05.2006
 
 Modifications :
 1. n.t. : dénomination du département (2/1, 3/2, 6/3)
 2. n.t. : 6/3, 11 phr. 2, 13
 3. n.t. : 2/1
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 11, 13)
