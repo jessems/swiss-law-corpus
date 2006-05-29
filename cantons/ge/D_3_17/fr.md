@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/175727/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/175728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -106,8 +106,7 @@ perte de gain et de prestations fédérales et cantonales complémentaires à l'
 d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
 e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
 f) au personnel du registre foncier et de la direction cantonale de la mensuration officielle;
-g) au personnel de l'office cantonal de la statistique du département de l'économie, de l'emploi et des affaires extérieures chargé de l'élaboration des statistiques fiscales
-cantonales;
+g) au personnel de l'office cantonal de la statistique chargé de l'élaboration des statistiques fiscales cantonales; (1)
 h) à la commission cantonale de recours en matière d'impôts cantonaux et communaux et à la commission cantonale de recours en matière d'impôt fédéral direct pour
 l'instruction des cas dont elles sont saisies;
 i) au personnel de l'Hospice général chargé de l'application de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994, et de la loi sur
@@ -268,8 +267,8 @@ autres renseignements jugés nécessaires pour déterminer la situation et la va
 2 Il doit notamment fournir au département la formule pour les nouvelles constructions, le questionnaire pour déterminer la valeur locative, un état locatif annuel pour chaque immeuble
 locatif, toutes pièces justifiant les loyers encaissés et toutes autres pièces nécessaires propres à justifier une déduction prévue par la législation fiscale.
 Art. 31 Collaboration ultérieure du contribuable
-
 1 Le contribuable doit faire tout ce qui est nécessaire pour assurer une taxation complète et exacte.
+
 2 Sur demande du département, il doit notamment fournir des renseignements oraux ou écrits, présenter ses livres comptables, les pièces justificatives et autres attestations ainsi que
 les pièces concernant ses relations d'affaires.
 3 Les personnes physiques qui exercent une activité lucrative indépendante et les personnes morales doivent conserver pendant dix ans les documents et pièces justificatives en
@@ -353,8 +352,8 @@ Art. 42 Compétence du département
 Art. 43 Décision
 1 Le département prend, après instruction, une décision sur la réclamation. Il peut déterminer à nouveau tous les éléments de l'impôt et, après avoir entendu le contribuable, également
 modifier la taxation au désavantage de celui-ci.
-
 2 La décision doit être motivée et notifiée par écrit au contribuable.
+
 3 La procédure de réclamation est gratuite. Toutefois, tout ou partie des frais entraînés par des mesures d'instruction peuvent être mis à la charge du contribuable ou de toute autre
 personne astreinte à fournir des renseignements, lorsque ceux-ci ont rendu nécessaires ces mesures d'instruction par un manquement coupable aux obligations de procédure.
 
@@ -659,12 +658,18 @@ D 3 17
 
 L de procédure fiscale
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
-Date d'adoption
 04.10.2001
 
-Entrée en vigueur
+Date d'adoption
+
 01.01.2002
+
+Entrée en vigueur
+
+1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (12)
+
+30.05.2006
+
+30.05.2006
+
+Modification :
