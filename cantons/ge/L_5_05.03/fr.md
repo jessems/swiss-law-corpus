@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.03"
 title: "Règlement sur les chantiers"
 lang: "fr"
-version: "2002-09-12"
-source: "https://www.lexfind.ch/tolv/177147/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31576"
 format: "pdf"
 ---
@@ -63,25 +63,25 @@ Art. 4 Avis et contrôle préalables
 1 Afin d'en permettre le contrôle, aucun chantier ne peut être ouvert et aucun échafaudage ne peut être
 dressé avant d'avoir été annoncé à l'inspection(9) des chantiers sur une formule ad hoc fournie par
 l'administration.
-2 Selon la nature et l'importance des travaux, le département de l'aménagement, de l'équipement et du
+2 Selon la nature et l'importance des travaux, le département des constructions et des technologies de
 
-logement peut exiger de toute personne astreinte à annoncer l'ouverture d'un chantier le dépôt d'une caution
-ou la remise de garanties d'ordre réel, dont il détermine la nature et le montant.
+l'information(23) (ci-après : le département) peut exiger de toute personne astreinte à annoncer l'ouverture
+d'un chantier le dépôt d'une caution ou la remise de garanties d'ordre réel, dont il détermine la nature et le
+montant.
 3 Il est interdit d'utiliser un échafaudage ou tout autre système de protection qui n'a pas, au préalable, été
 
 déclaré conforme aux exigences du présent règlement par une personne qualifiée de l'entreprise qui l'a monté
 et par l'inspection des chantiers.(15)
 Art. 5(5) Commission de prévention des accidents
 1 Il est institué une commission consultative de prévention des accidents (ci-après : commission) composée
-de représentants du département de l'aménagement, de l'équipement et du logement et de délégués
-patronaux et ouvriers.(17)
 
+de représentants du département(23) et de délégués patronaux et ouvriers.(17)
 2 Le rôle de cette commission est d'organiser des conférences ainsi que la propagande pour la sécurité des
-
 chantiers et de faire toutes propositions sur la réglementation en la matière, compte tenu de l'évolution des
 conditions de travail.
-3 La commission est présidée par un représentant du département de l'aménagement, de l'équipement et du
-logement; ce département en assure également le secrétariat.(17)
+3 La commission est présidée par un représentant du département;(23) ce département en assure
+
+également le secrétariat.(17)
 4 La commission se réunit en principe une fois par mois et chaque fois qu'une organisation professionnelle
 représentative d'employeurs ou de travailleurs en fait la demande.(15)
 
@@ -170,24 +170,22 @@ Interruption du travail
 
 2 Les mêmes précautions doivent être prises avant toute interruption prolongée du travail.
 Art. 16(15) Panneau d'affichage
-Un panneau d'affichage à l'usage exclusif du département de l'aménagement, de l'équipement et du logement
-et de la commission consultative de prévention des accidents contenant toutes les indications nécessaires
-concernant la sécurité des travailleurs et la signalisation de sécurité appropriée doit être placé sur tout chantier
-de plus de 10 ouvriers.
+
+Un panneau d'affichage à l'usage exclusif du département(23) et de la commission consultative de prévention
+des accidents contenant toutes les indications nécessaires concernant la sécurité des travailleurs et la
+signalisation de sécurité appropriée doit être placé sur tout chantier de plus de 10 ouvriers.
 Art. 17 Signalisation
 1 Toutes les mesures de sécurité dictées par les circonstances doivent être prises pour la signalisation des
 chantiers.
-2 La pose de signaux de circulation doit se faire selon les indications du département de l'intérieur, de
-l'agriculture et de l'environnement.(17)
+2 La pose de signaux de circulation doit se faire selon les indications du département du territoire.(23)
 
 Art. 18 Occupation du domaine public ou privé(11)
-1 Le département de l'aménagement, de l'équipement et du logement et les communes sont compétents
-pour délivrer les autorisations d'occuper le domaine public.(17)
+1 Le département(23) et les communes sont compétents pour délivrer les autorisations d'occuper le domaine
+public.(17)
+2 Sont réservées les dispositions du règlement fixant le tarif des empiétements sur ou sous le domaine public,
 
-2 Sont réservées les dispositions du règlement général concernant les travaux et les empiétements sur ou
-sous le domaine public, du 21 décembre 1988.(14)
+du 21 décembre 1988.(22)
 3 Toute occupation du domaine public doit faire l'objet d'un examen préalable sur place.(11)
-
 4 Il en est de même pour le domaine privé lorsque l'inspection des chantiers le juge utile.(11)
 
 Section 2 Hygiène et protection de la santé(19)
@@ -251,7 +249,6 @@ locaux et installations sanitaires mis à disposition et de leur accès.
 
 Section 3 Prescriptions aux ouvriers
 Art. 22 Obligations des ouvriers
-
 1 Dans leur intérêt et celui de leurs camarades, les ouvriers doivent prendre les mesures qui leur sont
 
 prescrites pour éviter les accidents, connaître et utiliser les moyens de protection mis à leur disposition et
@@ -331,8 +328,8 @@ Art. 30D(6) Surveillance et contrôle
 
 contrôles nécessaires et ordonne toutes mesures utiles en tenant compte de l'état de la technique en matière
 de lutte contre le bruit. Elle signale à l'autorité compétente les cas d'exposition des travailleurs à un niveau
-
 élevé de bruit.(15)
+
 2 Très exceptionnellement, notamment lorsque l'urgence des travaux et la sécurité publique l'exigent,
 
 l'inspection(9) des chantiers peut déroger aux prescriptions de la présente section.
@@ -355,8 +352,6 @@ résistance équivalente.(19)
 droit de la perche.
 4 Les lattes de couvreur, lambourdes, cordes et câbles sont interdits dans la construction des gardecorps.(15)
 
-Image sans description
-
 Art. 32 Excavations
 1 Toute excavation pouvant offrir un danger doit être couverte de façon sûre ou solidement clôturée.
 2 Lorsqu'une fouille longe un trottoir, un chabaury solidement fixé doit être placé côté piétons.(17)
@@ -367,8 +362,6 @@ Art. 33 Différence de niveau des sols et ouvertures dans un plancher (voir croq
 d'éclairage ou de ventilation, doit être entourée d'un garde-corps réglementaire ou recouverte d'un platelage
 jointif solidement fixé. A l'intérieur des bâtiments, un garde-corps doit être installé lorsque lessols présentent
 des différences de niveau de plus de 50 cm.(19)
-
-Image sans description
 
 Montage de l'ascenseur
 
@@ -415,8 +408,6 @@ paysage, juillet 2000).
 3 Le dégagement de poussière doit être réduit au minimum en utilisant un dispositif d'aspiration des
 poussières, surtout lors des travaux de ravalement de façade. Dans certains cas, d'autres mesures
 appropriées doivent être prises telles que le recours à des bâches, à des filets, ou à l'arrosage.
-
-Image sans description
 
 Art. 41 Lunettes
 1 Le port de lunettes de protection est obligatoire lors de tous travaux dangereux pour les yeux, notamment
@@ -468,8 +459,6 @@ Tout travail sur un balcon, une tablette de fenêtre ou un palier d'escalier doi
 réglementaire. On peut remplacer les protections du pont de travail en plaçant des filières horizontales en
 nombre suffisant.
 
-Image sans description
-
 Art. 47(4) Ouvertures en façade
 Dans un chantier, tout contre-cœur, muret ou parapet inférieur à 1 m de hauteur doit être complété par une
 protection appropriée.
@@ -496,14 +485,9 @@ longueur (échelles de couvreur) et fortement amarrées.
 4 Les montants des échelles doubles doivent être reliés afin d'éviter tout écartement accidentel. Cette liaison
 ne peut se faire que par une corde, un câble ou une sangle.(1)
 
-Image sans description
-
 5 Les échelles doivent être disposées de façon à ne pouvoir ni glisser, ni basculer, ni se renverser. Elles doivent
 dépasser le niveau desservi de 1 m(10) au moins ou être prolongées par un montant de même hauteur
-
 formant main courante.(1)
-
-Image sans description
 
 Art. 50 Echelles d'échafaudage
 1 Les échelles d'accès aux ponts d'un échafaudage doivent chevaucher et un palier de protection doit être
@@ -833,10 +817,9 @@ La distance entre les ponts d'un échafaudage et la façade ne peut excéder 30 
 réglementaire soit installé.
 Art. 113 Appareils spéciaux (voir croquis)
 1 Des appareils spéciaux se fixant aux tablettes de fenêtres peuvent être employés à condition d'être agréés
-par le département de l'aménagement, de l'équipement et du logement, pour la peinture des façades,
-berceaux, corniches ou plafonds et pour la réparation ou la peinture extérieure des stores et volets.
+par le département,(23) pour la peinture des façades, berceaux, corniches ou plafonds et pour la réparation
+ou la peinture extérieure des stores et volets.
 2 Il est strictement interdit de fixer ces appareils aux barres d'appui ou aux barrière.
-
 Art. 114 Protection des trottoirs
 1 Lorsque l'inspection(9) des chantiers ou l'autorité de police compétente exige des ponts de protection sur
 
@@ -904,8 +887,8 @@ montants de 60 cm.
 § 1 Echafaudages légers à consoles
 Art. 130 Nature des consoles
 Les consoles de planches clouées sont interdites. Seules les consoles métalliques d'un type agréé par le
-département de l'aménagement, de l'équipement et du logement sont admises.
-Art. 131 Disposition - Dimensions
+département(23) sont admises.
+Art. 131 Disposition – Dimensions
 1 Le matériel utilisé doit avoir la disposition et les dimensions suivantes (voir croquis) :
 Perches :
 
@@ -913,9 +896,11 @@ Intervalle maximum : 3 m
 Diamètre minimum,mesuréauniveaududernier pont : 8 cm
 
 Longrines :
-Ponts :
 
 Intervalle maximum : 6 m
+
+Ponts :
+
 Intervalle maximum : 2 m
 Largeur minimum : 60 cm
 Distance maximum de la façade : 30 cm
@@ -993,7 +978,7 @@ appuis (consoles, boulins) et les dépasser de 20 cm au moins.
 § 2 Echafaudages à boulins(19)
 Art. 137 Destination
 Cet échafaudage peut être utilisé en lieu et place de celui à consoles pour des travaux du même genre.
-Art. 138 Disposition - Dimensions
+Art. 138 Disposition – Dimensions
 1 Le matériel utilisé doit avoir la disposition et les dimensions suivantes :
 Perches :
 
@@ -1086,7 +1071,7 @@ Art. 139 Ancrages
 Art. 140 Destination
 Les échafaudages mobiles ne sont autorisés que pour l'exécution de travaux légers, notamment : peinture,
 pose d'enduits, d'enseignes, installations diverses.
-Art. 141 Rigidité - Stabilité - Solidité
+Art. 141 Rigidité – Stabilité – Solidité
 1 L'ossature des échafaudages mobiles doit être conçue, assemblée et contreventée de façon telle que la
 rigidité, la stabilité et la solidité de l'ensemble soient assurées, notamment par la mise en place
 éventuelled'ancrages, de stabilisateurs et de freins sur les roues.(19)
@@ -1138,7 +1123,7 @@ consciencieuse.
 3 Au surplus, les dispositions figurant au chapitre 4 de l'ordonnance sur les travaux de construction sont
 applicables.(19)
 
-Art. 148(19) Disposition - Dimensions
+Art. 148(19) Disposition – Dimensions
 Si l'échafaudage est employé pour des travaux exigeant la construction d'un échafaudage très lourd ou lourd,
 le matériel utilisé doit avoir la disposition et les dimensions suivantes :
 Ponts :
@@ -1257,7 +1242,7 @@ prévue et des longueurs des bras de leviers.
 5 Les contrepoids doivent être vérifiés chaque jour avant la reprise du travail par la direction du chantier ou par
 une personne qualifiée désignée par elle.
 
-Art. 158 Plancher - Garde-corps
+Art. 158 Plancher – Garde-corps
 1 Le plancher du pont de recette doit être constitué par des plateaux jointifs.
 
 2 La plateforme doit être munie sur les trois côtés exposés au vide de garde-corps spéciaux.
@@ -1288,8 +1273,8 @@ l'inspection des chantiers.(19)
 Art. 164 Appareils de sécurité
 Toute personne occupée sur une plateforme mobile ou procédant à sa suspension doit être assurée par un
 appareil de sécurité arrêtant automatiquement la chute. Cet appareil doit être agréé par la CNA.
-[Art. 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178,
-179, 180, 181, 182, 183, 184, 185](19)
+[Art. 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175,
+176, 177, 178, 179, 180, 181, 182, 183, 184, 185](19)
 
 Chapitre IV Travaux de terrassement
 Section 1 Généralités
@@ -1312,9 +1297,11 @@ installation spéciale de lavage pourvue d'un système d'écoulement adéquat pe
 Mesures de signalisation et nettoiement des chaussées souillées, débouchés sur la voie publique
 et cheminement des véhicules
 
-6 Le département de l'intérieur, de l'agriculture et de l'environnement est compétent pour ordonner, de cas en
-cas, les mesures nécessaires à la signalisation et au nettoiement des chaussées souillées, aux débouchés des
-chantiers sur la voie publique et au cheminement des véhicules lourds.(15)
+6 Le département du territoire(23) est compétent pour ordonner, de cas en cas, les mesures nécessaires à la
+
+signalisation et au nettoiement des chaussées souillées, aux débouchés des chantiers sur la voie publique et au
+cheminement des véhicules lourds.(15)
+
 Art. 187 Boisage (voir croquis)
 1 Toute paroi d'excavation d'une profondeur de 1,50 m et plus doit être boisée lorsqu'il n'est pas possible
 
@@ -1333,7 +1320,7 @@ Art. 188 Largeur obligatoire
 1 Les excavations à boiser doivent avoir une largeur telle que le boisage puisse s'y effectuer dans des
 conditions normales.
 2 Cette largeur doit atteindre au minimum :
--
+—
 
 jusqu'à
 
@@ -1651,8 +1638,9 @@ Art. 234 Machines nouvelles
 L'inspection(9) des chantiers peut subordonner la conduite d'un engin à moteur d'un type nouveau à la
 possession d'un titre de capacité et d'un permis.
 
-Art. 235(15) Permis
-Les conditions d'octroi d'un permis sont les suivantes :
+Art. 235(22) Conditions d'octroi et émoluments
+1 Les conditions d'octroi d'un permis sont les suivantes :
+
 a) permis de machiniste :
 participation régulière aux cours spéciaux,
 réussite des examens théoriques;
@@ -1670,33 +1658,44 @@ permis depuis une année au moins, et jusqu'à l'examen pratique,
 réussite de l'examen pratique,
 participation régulière aux cours spéciaux,
 réussite des examens théoriques.
+
+2 L'inspection des chantiers perçoit, au moment du dépôt du dossier de candidature, un émolument de :
+
+a) 80 F pour l'octroi d'un permis de machiniste, si le candidat est au bénéfice d'un diplôme reconnu par
+l'inspection des chantiers;
+b) 115 F pour l'octroi d'un permis de machiniste, si le candidat n'est pas au bénéfice d'un diplôme
+reconnu par l'inspection des chantiers;
+c) 260 F pour l'octroi d'un permis de conducteur d'engins de terrassement;
+d) 240 F pour l'octroi d'un permis de conducteur d'engins de levage.(22)
+
+3 L'émolument pour la délivrance d'un duplicata du permis s'élève à 20 F.(22)
+
 Art. 236 Commission des cours
 1 Les cours spéciaux que doivent suivre les candidats à un titre de capacité sont organisés par une
 
-commission consultative présidée par le chef ou un représentant du département de l'aménagement, de
-l'équipement et du logement et composée de :
-- un représentant du département de l'aménagement, de l'équipement et du logement;
-- un expert spécialisé désigné par le département de l'aménagement, de l'équipement et du logement;
-- un représentant de l'institution chargée des cours;
-- quatre délégués patronaux;
-- quatre délégués ouvriers.(19)
+commission consultative présidée par le chef ou un représentant du département(23) et composée de :
+– un représentant du département;(23)
+– un expert spécialisé désigné par le département;(23)
+– un représentant de l'institution chargée des cours;
+– quatre délégués patronaux;
+– quatre délégués ouvriers.(19)
+
 2 Cette commission se réunit avant la période des cours et se prononce sur leur organisation générale.
 Art. 237 Sous-commission
 1 La commission des cours est secondée par une sous-commission composée :
+– du représentant du département;(23)
+– du représentant de l'institution chargée des cours;
+– de l'expert spécialiste;
+– d'un délégué patronal pris dans la commission;
+– d'un délégué ouvrier pris dans la commission.(17)
 
-- du représentant du département de l'aménagement, de l'équipement et du logement;
-- du représentant de l'institution chargée des cours;
-- de l'expert spécialiste;
-- d'un délégué patronal pris dans la commission;
-- d'un délégué ouvrier pris dans la commission.(17)
+2 Cette sous-commission est présidée par le représentant du département.(23) Elle établit le programme des
 
-2 Cette sous-commission est présidée par le représentant du département de l'aménagement, de
-
-l'équipement et du logement. Elle établit le programme des cours, en fixe les modalités d'application et tranche
-les cas d'espèce.(17)
+cours, en fixe les modalités d'application et tranche les cas d'espèce.(17)
 3 Elle peut proposer d'accorder l'équivalence partielle ou totale à d'autres titres de capacité.
 Art. 238
 1 (15)
+
 2 Le permis n'est valable que pour la conduite des engins de la catégorie pour laquelle il est délivré.
 Art. 239 Délivrance
 1 Un permis ne peut être délivré aux personnes qui :
@@ -1704,6 +1703,7 @@ Art. 239 Délivrance
 a) n'ont pas atteint l'âge de dix-huit ans;
 b) sont incapables de discernement ou qui sont atteintes d'une infirmité physique ou mentale les
 empêchant de conduire sûrement;
+
 c) sont adonnées à la boisson;
 d) paraissent pour d'autres raisons dépourvues des qualités nécessaires.
 
@@ -1787,13 +1787,13 @@ Art. 249 Contrepoids
 
 prescriptions du fournisseur. Un coffrage ou tout autre moyen approprié doit prévenir tout déplacement ou
 enlèvement des matériaux mobiles servant de contrepoids.
+
 2 Un plan de répartition des contrepoids et du ballast peut en outre être exigé.
 Art. 250(15) Freins
 Les organes de levage des grues doivent être munis de dispositifs de freinage appropriés permettant d'arrêter
 la charge dans n'importe quelle position. Il en est de même lorsque les pelles à câbles sont utilisées comme
 engins de levage. En cas de panne, les freins doivent entrer en action aussi bien automatiquement que par
 l'action du conducteur.
-
 Art. 251 Grues hors service
 1 Pour éviter toute conséquence dangereuse de l'action du vent sur les grues hors service, des ancrages
 
@@ -1867,8 +1867,8 @@ Art. 258 Echelles et garde-corps
 jusqu'au sommet du mât.
 2 Si les roulements des poulies de la flèche ne sont pas à rouleaux ou à billes, un garde-corps unilatéral doit
 être placé jusqu'à l'extrémité de la flèche.
-
 Art. 259 Poste de commande
+
 Il est interdit au conducteur d'une grue de se tenir ailleurs qu'à un endroit spécialement aménagé pour la
 conduite.
 Art. 260 Chemin de roulement
@@ -1905,15 +1905,16 @@ Art. 265(19)
 
 § 4 Hélicoptères(15)
 Art. 266(15) Avis à l'autorité
-1 La police doit être avisée et l'inspection des chantiers et l'OTC doivent être préalablement consultés en cas
-d'utilisation d'un hélicoptère pour le transport de charges dans le cadre de l'activité du bâtiment ou du génie
-civil.
+1 La police doit être avisée et l'inspection des chantiers et l'office cantonal de la mobilité(23) doivent être
+préalablement consultés en cas d'utilisation d'un hélicoptère pour le transport de charges dans le cadre de
+l'activité du bâtiment ou du génie civil.
 Engagement
 
 2 L'engagement d'un hélicoptère ne peut faire l'objet d'un préavis favorable de l'inspection des chantiers et
-d'une autorisation du département de justice, police et sécurité que s'il n'existe pas d'autres moyens
-techniques adéquats pour effectuer ledit transport ou si le prix de revient de ceux-ci est manifestement
-disproportionné compte tenu des travaux à effectuer.(17)
+
+d'une autorisation du département des institutions(23) que s'il n'existe pas d'autres moyens techniques
+adéquats pour effectuer ledit transport ou si le prix de revient de ceux-ci est manifestement disproportionné
+compte tenu des travaux à effectuer.(17)
 Chute d'installations
 
 3 L'intervenant doit s'assurer que tout risque de chute d'installations ou de matériaux est éliminé, notamment
@@ -1945,13 +1946,13 @@ Tous les accès au monte-charge situés plus haut que le rez-de-chaussée doiven
 mobiles, de 1 m de hauteur. Celles-ci doivent être en retrait et ne peuvent être ouvertes que pour l'entrée ou
 la sortie des charges.
 Art. 272 Appui de sécurité
+
 Les monte-charge dont la plate-forme n'est pas tournante doivent être munis à chaque station d'un dispositif
 automatique (appui de sécurité) qui empêche la descente inopinée de la plate-forme.
 
 Section 5 Treuils électriques ou à moteur thermique(19)
 Art. 273(19) Poste de conduite
 Le poste de conduite occupé par le machiniste doit se trouver à proximité immédiate du treuil électrique ou à
-
 moteur thermique.
 Art. 274(19) Prise d'alimentation
 Toute prise d'alimentation de treuils électriques doit être obligatoirement équipée de détrompeur homologué
@@ -1959,8 +1960,8 @@ CEN.
 [Art. 275, 276](19)
 
 Section 6(19)
-[Art. 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288,
-289, 290](19)
+[Art. 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287,
+288, 289, 290](19)
 
 Section 7 Engins de terrassement, de chargement, de manutention et de
 transport
@@ -2013,6 +2014,7 @@ Les silos doivent être calculés et construits pour leurs charges maximums.
 Art. 303 Dégagement des matériaux bloqués
 Le dégagement des matériaux bloqués dans les silos ne doit se faire que de la plate-forme supérieure, au
 moyen d'outils suffisamment longs, notamment tringles, ringards, perches. Ces outils doivent toujours être à
+
 disposition à proximité.
 Art. 304 Interdiction de pénétrer
 1 Il est interdit de pénétrer à l'intérieur de silos chargés.
@@ -2020,7 +2022,6 @@ Art. 304 Interdiction de pénétrer
 2 Tout silo chargé doit porter un écriteau bien visible mentionnant l'interdiction d'y pénétrer.
 
 3 Cependant, en cas de nécessité absolue, le chef de chantier peut autoriser d'y pénétrer en sa présence et en
-
 prenant les mesures suivantes :
 a) la trémie du silo doit rester fermée pendant toute la durée du travail;
 b) l'exécutant doit être assuré par une corde et surveillé par un second ouvrier.
@@ -2044,7 +2045,9 @@ Art. 308 Essais de résistance
 
 compromettre leur solidité.(15)
 2 L'inspection(9) des chantiers peut exiger en tout temps des essais de résistance des câbles et des cordages
+
 par un laboratoire agréé.
+
 Art. 309 Câbles inutilisables
 Il est interdit d'utiliser un câble qui présente soit :
 10 fils rompus sur une longueur égale à 30 fois le diamètre du câble;
@@ -2083,6 +2086,7 @@ câble.
 Art. 317 Vérification
 Tout câble qui a été soumis à une chaleur excessive (incendie, contact avec une ligne à haute tension) doit
 être vérifié avec soin avant d'être réutilisé.
+
 Art. 318 Graissage
 1 Avant son emploi, tout câble doit être graissé avec un produit lubrifiant neutre.(19)
 2 Tout lubrifiant ou goudron susceptible de se durcir est proscrit.
@@ -2160,26 +2164,25 @@ Toute électrisation ou accident dû à l'électricité et survenu sur un chanti
 téléphone à l'office de contrôle des Services industriels de Genève.
 
 Chapitre VIII Explosifs et liquides inflammables
-Art. 328 Explosifs
-1 L'utilisation d'explosifs est subordonnée à une autorisation du département de justice, police et
 
-sécurité.(17)
+Art. 328 Explosifs
+1 L'utilisation d'explosifs est subordonnée à une autorisation du département des institutions.(23)
+
 2 Les formules de demande d'autorisation peuvent être obtenues dans les postes de gendarmerie.
 Liquides inflammables
 
-3 Le dépôt et l'utilisation de liquides inflammables sont subordonnés à une autorisation du département de
-l'aménagement, de l'équipement et du logement.(17)
-
+3 Le dépôt et l'utilisation de liquides inflammables sont subordonnés à une autorisation du département.(23)
 Art. 329(12) Prescriptions fédérales et cantonales
-Les prescriptions édictées par le Conseil fédéral dans son ordonnance sur les substances explosibles, du 26
-mars 1980, et le règlement d'application de la loi fédérale sur les substances explosibles, du 25 novembre
-1987, doivent être observées.
+Les prescriptions édictées par le Conseil fédéral dans son ordonnance sur les substances explosibles, du 27
+novembre 2000(23), et le règlement d'application de la loi fédérale sur les substances explosibles, du 25
+novembre 1987, doivent être observées.
 
 Chapitre IX Contrôles et sanctions
 Art. 330 Inspection
-1 Le personnel assermenté des départements de l'aménagement, de l'équipement et du logement et de
-justice, police et sécurité a le droit d'inspecter en tout temps les chantiers et de constater et signaler les
-infractions au présent règlement.(17)
+1 Le personnel assermenté des départements des constructions et des technologies de l'information et des
+
+institutions(23) a le droit d'inspecter en tout temps les chantiers et de constater et signaler les infractions au
+présent règlement.(17)
 Saisie
 
 2 Il a le droit de saisir tout objet afin d'assurer la mise hors service de machines ou de choses défectueuses ou
@@ -2193,10 +2196,11 @@ Art. 332 Suspension des travaux
 l'inspection(9) des chantiers si la sécurité des ouvriers ou du public est compromise par un manque de
 précautions.
 2 Si la durée de cette interdiction doit se prolonger au-delà de 48 heures, elle est ordonnée par arrêté du
-département de l'aménagement, de l'équipement et du logement.(17)
+département.(23)
 
 Art. 333 Accident de chantier
 1 Tout accident de chantier qui provoque un décès ou appelle l'intervention d'un médecin ou l'évacuation d'un
+
 blessé doit être immédiatement annoncé par téléphone à la police et à l'inspection(9) des chantiers.
 2 Aucune modification ne doit être apportée à l'état des lieux avant que l'enquête et les constatations
 techniques aient pu être faites, sous réserve des mesures destinées à porter secours aux victimes.
@@ -2209,8 +2213,9 @@ constructions et les installations diverses.
 
 Chapitre X Dispositions finales
 Art. 335(17) Application et entrée en vigueur
-Le département de l'aménagement, de l'équipement et du logement est chargé de l'application du présent
-règlement qui entre vigueur le 1er octobre 1958.
+
+Le département des constructions et des technologies de l'information(23) est chargé de l'application du
+présent règlement qui entre vigueur le 1 er octobre 1958.
 Art. 336 Clause abrogatoire
 Sont abrogées toutes dispositions contraires au présent règlement et notamment :
 a) le règlement concernant les précautions à prendre pour éviter les accidents sur les chantiers de
@@ -2410,191 +2415,15 @@ a. : 43/4, section 6 du chap. II, 76-91, paragraphes 1-2 de la section 2 du chap
 
 12.09.2002
 
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+22. n. : 235/2, 235/3; n.t. : 18/2
 
-Intitulé
+16.11.2005
 
-Date
-d'adoption
+01.01.2006
 
-Entrée en
-vigueur
+23. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 16, 17, 18, 113, 130, 186, 236, 237, 266,
+328, 329, 330, 332, 335)
 
-R sur les chantiers
+30.05.2006
 
-30.07.1958
-
-01.10.1958
-
-1. n. : 92/2;
-n.t. : 11, 55/1c, 59, 60/2, 73, 93 phr. 1, 93/a, 102/3, 152;
-
-15.07.1959
-
-19.07.1959
-
-2. n.t. : 329
-
-18.09.1959
-
-25.09.1959
-
-3. n.t. : 1°cons.
-
-16.06.1961
-
-07.05.1961
-
-4. n. : 20/1d, 240/4;
-n.t. : 20/1a, 47, 62/2, 65/2, 92-93, 118;
-a. : 5, 66, 94, 241
-
-20.02.1962
-
-23.02.1962
-
-5. n. : 5
-
-07.02.1964
-
-12.02.1964
-
-6. n. : section 4 du chap. I (30B-30D);
-n. : 30A
-
-15.12.1970
-
-29.12.1970
-01.03.1971
-
-7. n.t. : 18/2
-
-18.12.1974
-
-01.01.1975
-
-8. n. : 30D/3
-
-31.03.1976
-
-08.04.1976
-
-9. n. : 61/3, 62/3, 66;
-n.t. : 20/1a, 20/1d, 62/2, 75;
-Le terme « inspectorat » est modifié par « inspection » aux articles : 3/2-4, 4/1, 6/1, 28,
-30D/2, 51/2, 55/1c phr. 2, 63 phr. 1, 69, 102/1, 114/1, 146/1, 147/1, 157/1, 159, 163/1,
-170/3, 172/1, 178/2, 179, 208, 215/2, 219/2, 227/2, 234, 248/2, 260/1, 270/2, 308/2,
-332/1, 333/1
-
-13.04.1976
-
-24.04.1976
-
-10. n.t. : 49/5 phr. 2, 196
-
-22.12.1976
-
-30.12.1976
-
-11. n. : 7/2, 18/3-4, 25/3, 30A/d, 94, 96/5, 116/3, 141/2-3, 145/2, 184/2, 186/3, 218/4,
-333/3;
-n.t. : 9, 17/2, 18 (note), 22/3, 48, 50/2, 59, 62/3, 65/3, 109/1, 114/2, 116/1-2, 202/3,
-215/1, 230, 270/1 (croquis), 329
-
-17.11.1982
-
-25.11.1982
-
-12. n.t. : 329
-
-30.03.1988
-
-07.04.1988
-
-13. n.t. : 1°cons.
-
-20.06.1988
-
-30.06.1988
-
-14. n.t. : 18/2
-
-19.04.1989
-
-27.04.1989
-
-15. n. : 21A, 34/2, 60/3, 96/6, 186/4-6, 247/3,
-254/5, § 4 de la section 3 du chap. V;
-n.t. : 1/2, 4/3, 5/4, 7/1, 9, 11-12, 16, 19-21, 30/2, 30A/d, 30D/1, 31/4, 33/2, 40, 43/3, 46,
-52/2, 54, 55 (croquis), 56/1, 68, 115/1, 190/1, 233/1, 235, section 3 du chap. V, 246/3, 250,
-251/2-3, 252/1, 253/4, § 3 de la section 3 du chap. V, 265-266, chap. VI, 305, 306/1, 307,
-308/1;
-a. : 238/1, 246/4
-
-30.11.1992
-
-10.12.1992
-
-RSG
-
-L 5 05.03
-
-Modifications :
-
-a. : 49/4 (d. : 49/5-6
-
-49/4-5), 93/f
-
-16. n.t. : dénomination du département (4/2, 16, 113/1, 130, 166/1, 167-168, 186/6)
-
-22.12.1993
-
-01.01.1994
-
-17. n. : 32/2, 43/4, 60/3 (note) 62/1 (note), 62/4, 63 (note), 67/2, 114/4, 221/2;
-n.t. : 5/1, 5/3, 12, 17/2, 18/1, section 4 du chap. I, 33/2, 43/3, 56/3, 60/1-2 (note), 61/1-3
-(note), 72, 94, 116/2, 146/3, 186/4, 204/b, 205/2, 209/1, 219/1, 226, 236/1, 237/1-2,
-251/3, 266/2, 328/1, 328/3, 330/1, 332/2, 335
-
-11.09.1996
-
-19.09.1996
-
-18. n. : 327A;
-n.t. : 320/1, 321, 324/1-2, 325, 326/1, 327/1;
-a. : 322-323
-
-03.03.1999
-
-11.03.1999
-
-19. n. : 10/7-8, 98/3, 133/3, 138/3-5, 147/3, 215/3;
-n.t. : 1, 7, 10 (note), 12, 14, section 2 du chap. I (note), 20/1c, 26, section 4 du chap. I
-(note), 30A-30C, 31/2, 33 (note), 33/1, 37/1, 40, 41/1, 43/2, 43/3c, 44/1, 51/1, 52/1,
-56/1, 56/3, section 4 du chap. II (note), 61/2, 63, 69, 70/1, 72-75, 92-94, 96/1, 99 (note),
-99/1, 101/1, 108, 109 (note), 109/1, 111 (note), 111/2, 111/5, 114/4, 116/2, section 2 du
-chap. III, 119, section 3 du chap. III, 127, 129, 131/1, paragraphe 2 de la section 4 du chap. III,
-138/1, 141/1-2, 142/1, 144, 146/2, 147 (note), 148-149, 151, 163/1, 186/3, 187/1, 196,
-200, 204 (note), 209/1, 213/1, 218/1, 219/2, 227/1, 233/1a, 233/c, 233/2, 236/1, 242/1,
-251/2, 254/3, section 5 du chap. V, 273-274, 305, 318/1;
-a. : 43/4, section 6 du chap. II, 76-91, paragraphes 1-2 de la section 2 du chap. III, 120-126,
-128, 162, 164/2-3, 165-185, 186/4, 198, paragraphe 3 de la section 3 du chap. V, 265,
-275-290, 319
-
-13.12.2000
-
-01.01.2001
-
-20. n.t. : 233/1c
-
-11.04.2001
-
-21.04.2001
-
-21. n. : 7/4; n.t. : 1/2, 49/2
-
-03.09.2002
-
-12.09.2002
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+30.05.2006
