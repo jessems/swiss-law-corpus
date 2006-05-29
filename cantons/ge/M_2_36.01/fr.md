@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 36.01"
 title: "Règlement d'application de la loi ouvrant un crédit d'investissement et un crédit de fonctionnement au titre de mesures d'urgence en faveur de l'agriculture"
 lang: "fr"
-version: "2002-11-07"
-source: "https://www.lexfind.ch/tolv/171505/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/171510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31044"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement d'application de la loi ouvrant un
 crédit d'investissement et un crédit de
 fonctionnement au titre de mesures d'urgence en
 faveur de l'agriculture
+(RCMUA)
 
 M 2 36.01
 
@@ -25,30 +26,24 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l'intérieur, de l'agriculture et de l'environnement (ci-après le département) est l'autorité compétente pour l'application de la loi ouvrant un crédit d'investissement et
-un crédit de fonctionnement au titre de mesures d'urgence en faveur de l'agriculture (ci-après la loi), du 27 juin 2002.
-2 Il agit par l'intermédiaire du service de l'agriculture (ci-après le service).
+1 Le département du territoire (1) (ci-après : le département) est l'autorité compétente pour l'application de la loi ouvrant un crédit d'investissement et un crédit de fonctionnement au titre
+de mesures d'urgence en faveur de l'agriculture (ci-après : la loi), du 27 juin 2002.
+2 Il agit par l'intermédiaire du service de l'agriculture (ci-après : le service).
 3 Les diverses commissions instituées en matière d'agriculture assistent le service dans sa tâche.
 Art. 2 Champ d'application
 Les mesures d'urgence concernent la viticulture, le désendettement, la promotion des produits agricoles genevois, ainsi que la construction et la mise en conformité d'installations de
 détention d'animaux de rente.
 Art. 3 Répartition des montants
 1 Le montant global de 11 600 000 F prévu à l'article 4 de la loi est réparti de la manière suivante :
-a)
-
-viticulture
+a) viticulture
 
 6 000 000 F
 
-b)
-
-désendettement
+b) désendettement
 
 3 000 000 F
 
-c)
-
-promotion
+c) promotion
 
 2 600 000 F
 
@@ -67,8 +62,8 @@ Art. 5 Surfaces
 Conformément à l'article 1, alinéa 5, de l'ordonnance pour le maintien du vignoble, les requêtes portant sur des surfaces viticoles inférieures à 500 m 2 ne sont pas prises en
 considération.
 Art. 6 Caractéristiques des vignes prises en considération
-1 Les vignes concernées par les primes à l'arrachage sont définies à l'article 1 de l'ordonnance fédérale sur la viticulture et l'importation de vin, du 7 décembre 1998 (ci-après
-l'ordonnance sur le vin), et à l'article 7, alinéa 1, de la loi sur la viticulture, du 17 mars 2000 (ci-après la loi sur la viticulture).
+1 Les vignes concernées par les primes à l'arrachage sont définies à l'article 1 de l'ordonnance fédérale sur la viticulture et l'importation de vin, du 7 décembre 1998 (ci-après :
+l'ordonnance sur le vin), et à l'article 7, alinéa 1, de la loi sur la viticulture, du 17 mars 2000 (ci-après : la loi sur la viticulture).
 2 Ces vignes doivent être situées sur le territoire du canton de Genève, être incluses dans le cadastre viticole à destination vinicole commerciale et être situées en dehors d'une zone à
 bâtir.
 3 Elles doivent être peu propices à la culture de la vigne, soit ne pas répondre aux critères énoncés aux articles 2, alinéa 2, de l'ordonnance sur le vin, et 10 du règlement d'application
@@ -146,24 +141,15 @@ d'application de la loi sur la viticulture, du 25 juillet 2001.
 3 La reconstitution ne peut se réaliser ni avec la variété arrachée, ni avec du Chasselas, ni avec du Riesling/Sylvaner.
 Art. 21 Montants des primes
 1 Les montants des primes de reconversion sont les suivants :
-a)
-
-pentes inférieures à 30%
+a) pentes inférieures à 30%
 
 23 000 F par hectare;
 
-b)
-
-pentes entre 30 et 50%
+b) pentes entre 30 et 50%
 
 30 500 F par hectare;
 
-c)
-
-pentes supérieures à 50%
-
-38 000 F par hectare.
-
+c) pentes supérieures à 50% 38 000 F par hectare.
 2 Une indemnité complémentaire de 2 000 F par hectare et par an est versée pour chaque année supplémentaire sans plantation, mais à raison de 3 ans au maximum.
 3 Les vignes pouvant prétendre à l'appellation d'origine Genève, au sens de l'article 69, alinéa 2, du règlement sur les vins genevois, du 28 juin 2000, donnent droit à une prime réduite
 de 25%.
@@ -202,8 +188,8 @@ La commission peut rejeter les requêtes, notamment si elle considère que :
 a) l'embarras financier est dû à des causes sans relation avec l'exploitation d'un domaine agricole sur territoire suisse;
 b) l'octroi du prêt ne permet pas d'envisager la viabilité à long terme de l'exploitation;
 c) l'exploitation n'est pas gérée rationnellement;
-d) la charge que représente l'endettement après l'octroi du prêt est excessive.
 
+d) la charge que représente l'endettement après l'octroi du prêt est excessive.
 Art. 29 Conditions et charges
 1 La décision d'octroi du prêt peut être assortie de conditions et de charges.
 2 En cas de non-respect de ces dernières, le remboursement total ou partiel du prêt peut être exigé.
@@ -224,8 +210,8 @@ Art. 33 Requêtes
 1 Les requérants doivent déposer leur requête auprès du service, jusqu'au 31 mai 2004.
 2 Seules sont prises en compte les requêtes accompagnées d'un projet concret et précis, ainsi que d'un budget et d'un plan de financement.
 Art. 34 Autorités compétentes
-Il appartient au service, en étroite collaboration avec l'office de promotion des produits agricoles de Genève, rattaché au département de l'économie, de l'emploi et des affaires
-extérieures, d'examiner les requêtes et de se prononcer sur ces dernières.
+Il appartient au service, en étroite collaboration avec la Fondation Office pour la Promotion des produits agricoles Genève (2), d'examiner les requêtes et de se prononcer sur ces
+dernières.
 Art. 35 Montant
 Le service fixe le montant de l'aide financière en fonction de l'importance du projet et de son intérêt pour l'agriculture genevoise.
 Art. 36 Critères de prise en compte des requêtes
@@ -273,17 +259,25 @@ Intitulé
 
 M 2 36.01
 
-R d'application de la loi ouvrant un crédit d'investissement et un crédit de fonctionnement au titre de
-mesures d'urgence en faveur de l'agriculture
-
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+R d’application de la loi ouvrant un crédit d’investissement et un crédit de fonctionnement au titre de
+mesures d’urgence en faveur de l’agriculture
 
 Date
 d'adoption
-30.10.2002
 
 Entrée en
 vigueur
+
+30.10.2002
+
 07.11.2002
+
+28.02.2006
+30.05.2006
+
+28.02.2006
+30.05.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1, 34)
+2. n.t. : rectification selon 7C/1, B 2 05 (34)
