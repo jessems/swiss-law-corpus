@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d'exécution de la loi d'application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2004-05-06"
-source: "https://www.lexfind.ch/tolv/170908/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/170911/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
@@ -26,10 +26,11 @@ arrête :
 
 Chapitre I Autorités compétentes
 Art. 1(9) Autorités compétentes
-1 Le département de l'intérieur, de l'agriculture et de l'environnement (ci-après le département) est l'autorité
+1 Le département du territoire(13) (ci-après département) est l'autorité d'exécution de la loi fédérale sur la
 
-d'exécution de la loi fédérale sur la circulation routière, du 19 décembre 1958, et de ses dispositions
-d'application, pour autant que la législation fédérale ou cantonale ne désigne pas une autre autorité.
+circulation routière, du 19 décembre 1958, et de ses dispositions d'application, pour autant que la législation
+fédérale ou cantonale ne désigne pas une autre autorité.(12)
+
 2 Le département est également l'autorité compétente pour accorder toutes autorisations ou prendre toutes
 
 décisions ne concernant pas les conducteurs et les véhicules au sens de l'article 9 de la loi d'application de la
@@ -42,8 +43,8 @@ sens de l'article 3 de la loi.
 4 Toutefois, le département est l'autorité compétente pour les mesures temporaires de chantier, y incluses
 celles ne dépassant pas huit jours. Il est également habilité, en sus de la police, à dénoncer les chauffeurs de
 camions qui commettent des infractions liées aux chantiers.
-5 Le département de justice, police et sécurité est l'autorité d'exécution des articles 9 à 12 de la loi
-d'application de la législation fédérale sur la circulation routière, du 30 janvier 1989.
+5 Le département des institutions(13) est l'autorité d'exécution des articles 9 à 12 de la loi d'application de la
+législation fédérale sur la circulation routière, du 30 janvier 1989.(12)
 
 Chapitre II Réglementation locale du trafic
 Art. 2 Enquête publique
@@ -53,11 +54,10 @@ locale du trafic faisant l'objet d'une enquête publique peuvent être consulté
 2 Le département peut également prévoir la consultation de ces dossiers auprès de l'autorité administrative de
 la commune de site.
 
-Art. 3 Préavis du département de l'économie, de l'emploi et des affaires extérieures
-Le préavis du département de l'économie, de l'emploi et des affaires extérieures, au sens de l'article 5, alinéa
-2, de la loi se fonde sur une analyse des conséquences économiques de la réglementation envisagée et doit
-tenir compte, notamment, de l'accessibilité du public dans les zones d'intense activité commerciale prises en
-considération.
+Art. 3(12) Préavis du département de l'économie et de la santé(13)
+Le préavis du département de l'économie et de la santé,(13) au sens de l'article 5, alinéa 2, de la loi se fonde
+sur une analyse des conséquences économiques de la réglementation envisagée et doit tenir compte,
+notamment, de l'accessibilité du public dans les zones d'intense activité commerciale prises en considération.
 Art. 4 Coordination
 Lorsqu'un projet de réglementation locale du trafic implique des aménagements de voirie ou d'autres
 modifications des lieux, le département ainsi que les autres départements intéressés coordonnent les
@@ -72,14 +72,14 @@ Calame, place Neuve, rue de la Croix-Rouge, rue de l'Athénée,boulevard Emile-J
 pont et quai du Mont-Blanc, rue des Alpes;
 b) 1,50 F en dehors de la zone définie à la lettre a et à l'intérieur de la zone délimitée par les rues et
 places de la ville de Genève, énumérées ci-après, y compris dans celles-ci : quai du Mont-Blanc, quai
-Wilson, avenue de France, avenue Giuseppe-Motta, rue Hoffmann, avenue Wendt, place des Charmilles,
-avenue d'Aïre, avenue de l'Ain sur la rive droite du lac et du Rhône, rue Hans-Wildorf, rue FrançoisDussaud, route des Acacias, rue des Epinettes, rue des Mouettes, quai du Cheval-Blanc du numéro 3 à la
-route des Acacias sur la rive gauche du Rhône et de l'Arve, route de Vessy, route du Bout-du-Monde,
-avenue Louis-Aubert, chemin Rieu, avenue de l'Amandolier, route de Chêne, avenue Godefroy, avenue de
-la Gare-des-Eaux-Vives, chemin Frank-Thomas, route de Frontenex, avenue William-Favre, rue des
+Wilson, avenue de France, route de Ferney, chemin Briquet, chemin Moïse-Duboule, chemin du Pommier,
+chemin des Coudriers, avenue Louis-Casai, avenue Edmond-Vaucher, avenue Henri-Golay, avenue de
+l'Ain sur la rive droite du lac et du Rhône, rue Hans-Wildorf, rue François-Dussaud, route des Acacias, rue
+des Epinettes, rue des Mouettes, quai du Cheval-Blanc du numéro 3 à la route des Acacias sur la rive
+gauche du Rhône et de l'Arve, route de Vessy, route du Bout-du-Monde, avenue Louis-Aubert, chemin
+Rieu, avenue de l'Amandolier, route de Chêne, avenue Godefroy, avenue de la Gare-des-Eaux-Vives,
 
-Eaux-Vives, quai Gustave-Ador jusqu'à la place de Traînantsur la rive droite de l'Arve et la rive gauche du
-Rhône et du lac;(11)
+chemin Frank-Thomas, route de Frontenex, avenue William-Favre, rue des Eaux-Vives, quai GustaveAdor jusqu'à la place de Traînantsur la rive droite de l'Arve et la rive gauche du Rhône et du lac;(12)
 c) 1 F en dehors de la zone définie aux lettres a et b et dans tout le reste du canton.
 
 Art. 6 Heures de pointe
@@ -96,13 +96,14 @@ Le département perçoit un émolument de 50 à 250 F pour les frais de procédu
 en application de l'article 8 de la loi.
 Chapitre IIA(6) Zones de parcage
 
-Art. 7A(9) Secteurs
+Art. 7A(12) Secteurs
 1 Dans les secteurs délimités par le plan annexé, la réglementation locale du trafic limite la durée du parcage
-des véhicules automobiles sur la voie publique, au moins du lundi au vendredi et de 9 h. à 17 h., à l'exception
-des voitures automobiles des résidents.
+des véhicules automobiles sur la voie publique, au moins du lundi au vendredi et de 9 h à 17 h, à l'exception
+des voitures automobiles des résidents ou identifiées par un macaron multizones.
 2 A l'extérieur des secteurs délimités par le plan annexé, une réglementation locale du trafic édictée par le
 département en collaboration avec les communes concernées peut limiter la durée du parcage des voitures
-automobiles sur la voie publique, à l'exception de celles des résidents.
+automobiles sur la voie publique, à l'exception de celles des résidents ou identifiées par un macaron
+multizones.
 
 Art. 7B(9) Ayants droit
 Sont considérées comme voitures automobiles des résidents :
@@ -110,8 +111,9 @@ a) les voitures automobiles dont le titulaire du permis de circulation a son dom
 et y réside effectivement (habitants);
 b) les voitures automobiles utilisées professionnellement pour l'exercice d'une activité établie dans le
 secteur, jusqu'à deux véhicules par exploitation. Le département, sur préavis du département de
-l'économie, de l'emploi et des affaires extérieures, peut, dans des cas dûment justifiés, admettre un
-nombre supplémentaire de voitures automobiles par exploitation.
+l'économie et de la santé,(13) peut, dans des cas dûment justifiés, admettre un nombre supplémentaire
+de voitures automobiles par exploitation.(12)
+
 Art. 7C(9) Macarons
 1 Les voitures automobiles des résidents sont identifiées par un macaron placé bien en vue sous le pare-brise
 qui comporte le numéro d'immatriculation, la désignation du secteur et la date de fin de validité de cette
@@ -138,6 +140,14 @@ remboursée.
 Art. 7F(6) Disposition pénale
 La contrefaçon, la falsification, l'obtention d'un macaron non conforme aux conditions du présent règlement
 ou sa non-restitution lorsque les conditions de sa délivrance ne sont plus remplies sont punissables.
+Art. 7G(12) Macaron multizones
+1 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) multizones sont disponibles pour toutes
+
+personnes en faisant la demande.
+2 Si les informations indiquées au moment du stationnement sur le macaron sont ambiguës, les macarons ne
+donnent droit à aucune dérogation aux règles générales de stationnement en zone bleue.
+3 Les macarons multizones peuvent être obtenus contre paiement d'une taxe de 10 F, par macaron.
+4 Les articles 7C, alinéa 4, 7D et 7F sont réservés.
 
 Chapitre III Utilisation de la voie publique
 Art. 8 Enlèvement de véhicules
@@ -156,19 +166,25 @@ Art. 9(8) Caravanes et autres remorques
 
 publiques des communes de Genève, Avully, Bellevue, Bernex, Carouge, Chêne-Bourg, Grand-Saconnex,
 Lancy, Meyrin, Onex, Pregny-Chambésy, Thônex, Satigny et Vernier n'est autorisé que pour une durée ne
-
 dépassant pas 24 heures, dimanches et jours fériés non compris.(11)
+
 2 Demeure réservée toute durée inférieure de parcage prescrite en application de la législation fédérale sur la
 circulation routière et dûment signalée.
 
 Chapitre IIIA(3) Conducteurs et véhicules
 Art. 9A(3) Tarifs des leçons de conduite obligatoires
 1 Le prix perçu par un moniteur ou une école de conduite pour les leçons de conduite obligatoires ne peut
-
 excéder :
-a) pour le cours de sensibilisation aux problèmes du trafic routier (8 h) : chacune des quatre doubles
-leçons 52 F(5)
-b) pour l'instruction pratique de base pour motocyclistes (8 h) : chacune des quatre doubles leçons
+
+a) pour le cours de sensibilisation aux problèmes du trafic routier (8 h) : chacune des quatre
+doubles leçons
+
+F(5)
+
+52
+
+b) pour l'instruction pratique de base pour motocyclistes (8 h) : chacune des quatre doubles
+leçons
 
 F(5)
 
@@ -221,6 +237,7 @@ routière. La commune de site a qualité pour recourir.
 Chapitre VI Disposition pénale
 Art. 13 Disposition pénale
 1 Les contrevenants aux dispositions du présent règlement sont passibles des peines de police.
+
 2 La complicité est punissable.
 
 Chapitre VII Dispositions finales et transitoires
@@ -230,7 +247,6 @@ Art. 15 Entrée en vigueur
 Le présent règlement entre en vigueur le 15 février 1989.
 Art. 16 Dispositions transitoires
 1 Les nouvelles taxes de parcage (parcomètres) mentionnées à l'article 5 entrent en vigueur au fur et à
-
 mesure de la pose de nouveaux parcomètres ou de la transformation de ceux déjà en service.
 2 Dans l'intervalle, les taxes de parcage (parcomètres) sont, dans tout le canton, de :
 a) 0,60 F pour 1 heure;
@@ -249,7 +265,7 @@ Modification du 17 décembre 2003
 
 jusqu'au terme de la législature en cours. Le Conseil des déplacements débute son mandat dès la nomination
 de ses membres.(10)
-ANNEXE (11): Plan des secteurs de stationnement (art. 7A)
+Annexe(12)
 
 Date
 d'adoption
@@ -329,6 +345,19 @@ chap. V, 12
 28.04.2004
 
 06.05.2004
+
+12. n. : 7G;
+n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe
+
+29.03.2006
+
+06.04.2006
+
+13. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1, 3, 7B)
+
+30.05.2006
+
+30.05.2006
 
 RSG
 
