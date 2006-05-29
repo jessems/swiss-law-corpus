@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2003-02-14"
-source: "https://www.lexfind.ch/tolv/174571/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/174573/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -540,7 +540,7 @@ de personne (bip), de postes mobiles (technologie DECT), de klaxons ou par une i
 
 - Recherche de personne (bip) : fréquence alarme, critère « intervention » fonctionnement 2 minutes au
 minimum.
-- Postes mobiles DECT : fréquence alarme, critère « intervention » fonctionnement jusqu'à la quittance
+− Postes mobiles DECT : fréquence alarme, critère « intervention » fonctionnement jusqu'à la quittance
 manuelle de l'alarme sur le poste mobile.
 - Klaxons : son continu d'une durée de 30 secondes.
 - Sonorisation : uniquement depuis un local occupé en permanence pendant les heures d'exploitation,
@@ -554,9 +554,9 @@ Evacuation
 Ces moyens peuvent être :
 - un message parlé, enregistré et diffusé par haut-parleurs;
 - des trompes, klaxons;
-- des gongs;
+− des gongs;
 - la recherche de personne (bip), fréquence alarme: critère « évacuation »;
-- les postes mobiles (technologie DECT), fréquence alarme : critère « évacuation »
+− les postes mobiles (technologie DECT), fréquence alarme : critère « évacuation »
 - des appareils téléphoniques.
 Ils sont appropriés au genre de l'établissement. Le message parlé, enregistré et diffusé par haut-parleurs est,
 en principe, utilisé pour s'adresser au public, à la clientèle et aux visiteurs. Selon les besoins, ils peuvent être
@@ -637,11 +637,11 @@ de projection, etc.).
 Selon l'importance du bâtiment, plusieurs emplacements de commande peuvent être demandés.
 Pour les établissements scolaires le ou les dispositifs de commande doivent se trouver aux emplacements
 suivants :
-- dans le bureau ou la classe du maître ou de la maîtresse principal-e;
-- dans la salle des maîtres;
-- dans l'appartement ou la loge du concierge;
-- dans la cabine de l'aula, (accessible en tout temps) ou de la salle polyvalente;
-- dans la cuisine lorsque cette dernière est utilisée par les cuisines scolaires.
+− dans le bureau ou la classe du maître ou de la maîtresse principal-e;
+− dans la salle des maîtres;
+− dans l'appartement ou la loge du concierge;
+− dans la cabine de l'aula, (accessible en tout temps) ou de la salle polyvalente;
+− dans la cuisine lorsque cette dernière est utilisée par les cuisines scolaires.
 Un voyant lumineux doit confirmer la mise en fonction de l'installation.
 L'alarme est sans limite de temps, sauf cas particuliers réglés avec la sécurité civile. L'arrêt doit être manuel et
 indépendant de la mise en fonction. Cet arrêt doit pouvoir être effectué sur la centrale et depuis un autre
@@ -842,7 +842,7 @@ Le personnel assurant le service de garde doit avoir une bonne connaissance des 
 Une garde doit être obligatoirement commandée :
 - pour les « scènes complètes » (> 150 m2) définie dans la norme de l'AEAI (art. 129);
 
-- lorsque les « petites scènes » (< 100 m2) et les « moyennes scènes » (< 150 m2 ) définies dans la
+− lorsque les « petites scènes » (< 100 m2 ) et les « moyennes scènes » (< 150 m2) définies dans la
 norme AEAI (art. 42, alinéa 3 et art. 121) ne correspondent pas aux critères de construction de cette
 dernière;
 - lors d'expositions importantes;
@@ -986,14 +986,15 @@ Les expositions, kermesses et manifestations similaires publiques ou privées pr
 l'intérieur de bâtiments ainsi que sous des tentes sont soumises notamment aux législations suivantes :
 - loi fédérale sur le commerce itinérant du 23 mars 2001 et l'ordonnance fédérale sur le commerce
 itinérant du 4 septembre 2002;
-- lois et règlements d'application du département de justice, police et sécurité;
+- lois et règlements d'application du département de l'économie et de la santé;(10)
+
 - prescriptions de la Ville de Genève et des communes en ce qui concerne l'empiétement sur le domaine
 public;
 - loi sur les constructions et installations diverses, du 14 avril 1988;
 - règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978,
 ainsi que ses directives;
-- règlement d'application de la loi fédérale sur les substances explosibles (matières explosives, engins
 
+- règlement d'application de la loi fédérale sur les substances explosibles (matières explosives, engins
 pyrotechniques et substances facilement inflammables à risque d'explosion), du 25 novembre 1987;
 - loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers, du 25 janvier
 1990;
@@ -1069,8 +1070,8 @@ Les cheminements d'évacuation sont signalés et les organisateurs désignent un
 collaborateurs pour conduire la foule à l'extérieur.
 La décision d'évacuer est de la compétence des organisateurs.
 6.10. Divers
-Les expositions périodiques de grande importance peuvent faire l'objet de directives complémentaires aux
 
+Les expositions périodiques de grande importance peuvent faire l'objet de directives complémentaires aux
 présentes prescriptions.
 
 Directive No 7(9) Prévention et sécurité incendie
@@ -1200,6 +1201,12 @@ sur décision du DJPS
 
 14.02.2003
 
+10. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (directive n°6)
+
+30.05.2006
+
+30.05.2006
+
 RSG
 
 Intitulé
@@ -1211,5 +1218,3 @@ Modifications :
 1. n. : (d. : 15/2
 
 24/7-10) 24/6;
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
