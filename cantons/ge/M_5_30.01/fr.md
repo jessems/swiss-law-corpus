@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 30.01"
 title: "Règlement d'exécution de la loi visant à encourager l'implantation, la sauvegarde et l'entretien des surfaces de compensation écologique"
 lang: "fr"
-version: "2002-02-28"
-source: "https://www.lexfind.ch/tolv/174382/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/174386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31326"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement d'exécution de la loi visant à
 encourager l'implantation, la sauvegarde et
 l'entretien des surfaces de compensation
 écologique
+(RECE)
 
 M 5 30.01
 
@@ -25,15 +26,16 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorités compétentes
-1 Le département de l'intérieur, de l'agriculture et de l'environnement (ci-après le département), soit, pour lui, le service de l'agriculture (ci-après le service) est chargé de l'application
-de la loi visant à encourager l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique, du 19 mai 1995 (ci-après la loi), ainsi que du présent règlement.
-2 Le service collabore avec le service des forêts, de la protection de la nature et du paysage du département, en particulier pour l'examen des demandes et les contrôles relatifs à
-l'application de l'ordonnance fédérale sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture, du 4 avril 2001 (ciaprès l'ordonnance sur la qualité écologique).
-3 Le service sollicite le préavis de la commission consultative prévue à l'article 10 de la loi (ci-après la commission), lorsque la demande qui lui est soumise concerne des surfaces de
-compensation écologique non définies, admises par le service (art. 4, lettre g, du présent règlement), ainsi que pour l'approbation de réseaux et de projets agro-environnementaux (art.
-16 du présent règlement).
+1 Le département du territoire (1) (ci-après : le département), soit, pour lui, le service de l'agriculture (ci-après : le service) est chargé de l'application de la loi visant à encourager
+l'implantation, la sauvegarde et l'entretien de surfaces de compensation écologique, du 19 mai 1995 (ci-après : la loi), ainsi que du présent règlement.
+2 Le service collabore avec le domaine de la nature et du paysage (2) du département, en particulier pour l'examen des demandes et les contrôles relatifs à l'application de l'ordonnance
+fédérale sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture, du 4 avril 2001 (ci-après : l'ordonnance sur la
+qualité écologique).
+3 Le service sollicite le préavis de la commission consultative prévue à l'article 10 de la loi (ci-après : la commission), lorsque la demande qui lui est soumise concerne des surfaces de
+compensation écologique non définies, admises par le service (art. 4, lettre g, du présent règlement), ainsi que pour l'approbation de réseaux et de projets agro-environnementaux
+(art. 16 du présent règlement).
 Art. 2 Bénéficiaires
-Les exploitants qui désirent bénéficier des contributions doivent répondre aux définitions et critères fixés par l'ordonnance fédérale sur les paiements directs, du 7 décembre 1998 (ciaprès l'ordonnance), en matière de compensation écologique.
+Les exploitants qui désirent bénéficier des contributions doivent répondre aux définitions et critères fixés par l'ordonnance fédérale sur les paiements directs, du 7 décembre 1998 (ciaprès : l'ordonnance), en matière de compensation écologique.
 Art. 3 Exclusion des contributions
 Les contributions peuvent être réduites ou supprimées pour les surfaces ou parties de surfaces :
 a) fortement envahies par des plantes à problèmes;
@@ -87,8 +89,8 @@ jachères, et pour autant qu'une surface herbagère non traitée et non engraiss
 Art. 14 Autres surfaces de compensation écologique
 1 D'autres surfaces de compensation écologique, telles que surfaces rudérales, talus, dépressions inondées temporairement, surfaces labourées sans culture, peuvent bénéficier de
 contributions.
-2 Les demandes relatives à ces surfaces particulières font l'objet d'une décision du service.
 
+2 Les demandes relatives à ces surfaces particulières font l'objet d'une décision du service.
 Art. 15 Coûts d'implantation
 Les coûts relatifs à l'implantation de surfaces de compensation écologique peuvent faire l'objet d'un remboursement total ou partiel.
 
@@ -128,13 +130,19 @@ Date d'adoption Entrée en vigueur
 
 M 5 30.01
 
-R d'exécution de la loi visant à encourager l'implantation, la sauvegarde et l'entretien des surfaces de
+R d’exécution de la loi visant à encourager l’implantation, la sauvegarde et l’entretien des surfaces de
 compensation écologique
 
 20.02.2002
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 28.02.2002
+
+28.02.2006
+30.05.2006
+
+28.02.2006
+30.05.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1)
+2. n.t. : rectification selon 7C/1, B 2 05 (1/2)
