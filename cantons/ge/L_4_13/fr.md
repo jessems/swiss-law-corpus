@@ -3,13 +3,14 @@ jurisdiction: "GE"
 number: "L 4 13"
 title: "Loi sur la protection générale des rives du Rhône"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/174268/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/174272/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31315"
 format: "pdf"
 ---
 
 Loi sur la protection générale des rives du Rhône
+(LPRRhône)
 
 L 4 13
 
@@ -39,17 +40,17 @@ sites et de la commission consultative de la diversité biologique être réalis
 3 La réalisation de certains ouvrages utiles à la protection contre l'érosion demeure réservée. Il en est de même pour l'extraction de gravier dans des périmètres agréés par le Conseil
 d'Etat ou pour l'extension des secteurs boisés, mais pour autant que celles-ci n'entrent pas en contradiction avec le but de la présente loi et qu'elles ne portent pas une atteinte
 permanente au site.
-Art. 5 Navigation
+Art. 5 (3) Navigation
 Le Conseil d'Etat peut prendre des mesures de restriction concernant la navigation à moteur sur le Rhône en complément à celles prévues par la loi sur la navigation dans les eaux
-genevoises, du 26 novembre 1987.
+genevoises, du 17 mars 2006.
 Art. 6 Mesures sectorielles
 Les mesures sectorielles de protection, telles que plans de site ou règlements spéciaux applicables à l'intérieur du périmètre défini à l'article 2 sont réservées.
 Art. 7 Recours
 1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours dirigés contre les décisions du
-département de l'aménagement, de l'équipement et du logement prises en application de la présente loi et de ses dispositions d'exécution.
-2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l'aménagement, de l'équipement et du logement. Ont également qualité pour recourir
-les communes et les associations d'importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude de questions relatives à l'aménagement du territoire et à la
-protection de l'environnement, des monuments, de la nature et des sites.
+département des constructions et des technologies de l'information(4) (ci-après : le département) prises en application de la présente loi et de ses dispositions d'exécution.
+2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département. (4) Ont également qualité pour recourir les communes et les associations d'importance
+cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude de questions relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments,
+de la nature et des sites.
 
 RSG
 
@@ -69,12 +70,16 @@ Entrée en vigueur
 
 28.04.1994
 20.05.1999
+17.03.2006
+30.05.2006
 
 25.06.1994
 01.01.2000
+16.05.2006
+30.05.2006
 
 Modifications :
 1. n.t. : dénomination du département (7/1-2)
 2. n.t. : 4/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : 5
+4. n.t. : rectification selon 7C/1, B 2 05 (7)
