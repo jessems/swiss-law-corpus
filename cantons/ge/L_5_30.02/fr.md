@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 30.02"
 title: "Règlement d'application de la loi fédérale sur les substances explosibles (matières explosives, engins pyrotechniques et substances facilement inflammables à risque d'explosion)"
 lang: "fr"
-version: "2001-03-01"
-source: "https://www.lexfind.ch/tolv/171404/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/171406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31033"
 format: "pdf"
 ---
@@ -22,20 +22,19 @@ du 25 novembre 1987 (a)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
 vu les articles 42, alinéa 2, et 44, de la loi fédérale sur les substances explosibles, du 25 mars 1977;
-vu l'ordonnance sur les substances explosibles, du 26 mars 1980;
+vu l'ordonnance sur les substances explosibles, du 27 novembre 2000; (4)
 vu l'article 151 de la loi sur les constructions et les installations diverses, du 14 avril 1988; (1)
 vu l'article 37, alinéa 1, chiffres 7° et 11°, de la loi pénale genevoise, du 20 septembre 1941,
 arrête :
 
 Titre I Compétences
 Art. 1 Champ d'application
-1 Le département de justice, police et sécurité (ci-après : département) est chargé de l'application de la loi fédérale sur les substances explosibles, du 25 mars 1977, sous réserve des
-compétences attribuées expressément au département de l'aménagement, de l'équipement et du logement.(3)
+1 Le département des institutions (4) (ci-après : le département) est chargé de l'application de la loi fédérale sur les substances explosibles, du 25 mars 1977, sous réserve des
+compétences attribuées expressément au département des constructions et des technologies de l'information.(4)
 2 En application de l'article 3 de la loi fédérale sur les substances explosibles, il faut entendre par commerce des matières explosives et des engins pyrotechniques, toutes les
 opérations relatives aux matières explosives et les engins pyrotechniques, en particulier le fait d'en fabriquer, entreposer, détenir, importer, fournir, acquérir, utiliser et détruire.
-3 Sont réservées les compétences du département de l'économie, de l'emploi et des affaires extérieures, soit pour lui l'office cantonale de l'inspection et des relations du travail et le
-médecin inspecteur du travail, en matière de protection des travailleurs dans les entreprises soumises à la loi fédérale sur le travail, du 13 mars 1964, ainsi que la loi fédérale sur
-l'assurance-accidents, du 20 mars 1981.
+3 Sont réservées les compétences du département de la solidarité et de l'emploi (4), soit pour lui l'office cantonal de l'inspection et des relations du travail (4), en matière de protection
+des travailleurs dans les entreprises soumises à la loi fédérale sur le travail, du 13 mars 1964, ainsi que la loi fédérale sur l'assurance-accidents, du 20 mars 1981.
 
 Titre II Commerce des matières explosives et des engins pyrotechniques
 Chapitre I Dispositions générales
@@ -47,13 +46,13 @@ détention, l'utilisation, la saisie et la destruction des matières explosives 
 a) délivrer, retirer ou révoquer les autorisations de vente et les permis d'acquisition, ainsi que pour retirer les permis d'emploi;
 b) prescrire toute mesure en matière de protection des tiers;
 c) séquestrer, le cas échéant, les matières explosives et les engins pyrotechniques, sous réserve des compétences des autorités pénales.
-4 L'emplacement et toute transformation des entrepôts de vente ou des magasins des utilisateurs doivent être approuvés par le département de l'aménagement, de l'équipement et du
-logement avant le début des travaux. (3)
+4 L'emplacement et toute transformation des entrepôts de vente ou des magasins des utilisateurs doivent être approuvés par le département des constructions et des technologies (4)
+de l'information avant le début des travaux.
 
 Chapitre II Matières explosives
 Art. 3 Poudre de guerre à l'état foisonné
-1 Le département de justice, police et sécurité est compétent pour délivrer les autorisations de vendre de la poudre de guerre à l'état foisonné et pour en surveiller la détention. La
-quantité, par vente et par acquéreur, ne peut dépasser 500 g.
+1 Le département des institutions (4) est compétent pour délivrer les autorisations de vendre de la poudre de guerre à l'état foisonné et pour en surveiller la détention. La quantité, par
+vente et par acquéreur, ne peut dépasser 500 g.
 2 L'approbation de l'intendance fédérale du matériel de guerre est réservée.
 Art. 4 Permis d'emploi
 1 Les travaux à l'explosif sont exécutés par des personnes titulaires d'un permis d'emploi ou sous leur responsabilité.
@@ -62,10 +61,10 @@ Sont réservées les prescriptions de l'ordonnance sur l'emploi de matières exp
 et du travail.
 3 A défaut, cette tâche est confiée à une commission d'examen nommée par le Conseil d'Etat.
 Art. 5 Autorisations exceptionnelles pour certaines manifestations
-1 Le département de justice, police et sécurité peut, à titre exceptionnel, autoriser l'emploi de la poudre de guerre pour la commémoration d'événements historiques ou à l'occasion de
-certaines manifestations analogues.
-2 Le requérant doit être assuré en responsabilité civile et faire assurer ses auxiliaires contre les accidents. En outre, le département de justice, police et sécurité peut, dans l'intérêt de
-la sécurité publique, subordonner son autorisation à certaines conditions.
+1 Le département des institutions (4) peut, à titre exceptionnel, autoriser l'emploi de la poudre de guerre pour la commémoration d'événements historiques ou à l'occasion de certaines
+manifestations analogues.
+2 Le requérant doit être assuré en responsabilité civile et faire assurer ses auxiliaires contre les accidents. En outre, le département des institutions (4) peut, dans l'intérêt de la sécurité
+publique, subordonner son autorisation à certaines conditions.
 Art. 6 Interdiction
 Vente aux mineurs
 
@@ -94,8 +93,8 @@ c) à l'intérieur de parkings souterrains;
 d) sous forme de self-service, à l'exception d'engins comportant un emballage hermétique et ininflammable;
 e) par voie postale.(3)
 4 Dans les locaux de vente, le stock en poids brut ne doit pas dépasser 30 kg. La marchandise est logée dans des récipients ou tiroirs fermés à clé et inaccessibles au public. Seules
-
 des pièces factices sont exposées. Une interdiction de fumer doit être affichée de façon visible.
+
 Art. 10 Interdiction de vente aux mineurs
 1 Il est interdit :
 a) de vendre ou de remettre à des mineurs âgés de moins de 18 ans des engins pyrotechniques destinés à l'usage professionnel, ainsi que de grandes pièces d'artifice;
@@ -189,11 +188,14 @@ vigueur
 01.01.1994
 01.03.2001
 
+30.05.2006
+
+30.05.2006
+
 a. approuvé par le Conseil fédéral le 18.01.1988
 Modifications :
 1. n.t. : 3°cons.
 2. n.t. : dénomination du département (1/1, 2/4, 3/1, 5/1-2, 8/3, 11-12)
 3. n.t. : 1/1, 2/4, 8, 9/3, 11-12, titre IV, chap. I du titre IV, 41, chap. II du titre IV;
 a. : titre III, 17-39, 40, 44
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : rectification selon 7C/1, B 2 05 (2° cons., 1, 2, 3, 5)
