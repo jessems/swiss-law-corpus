@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.21"
 title: "Règlement relatif à la protection et à la surveillance de la région du Moulin-de-Vert"
 lang: "fr"
-version: "1999-11-04"
-source: "https://www.lexfind.ch/tolv/169842/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/169843/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30887"
 format: "pdf"
 ---
@@ -23,8 +23,8 @@ vu l'article 37, chiffres 2° et 47° de la loi pénale genevoise, du 20 septemb
 arrête :
 Art. 1 Champ d'application
 1 La région du Moulin-de-Vert, sur le territoire de la commune de Cartigny, est déclarée site protégé; son centre est déclaré réserve naturelle.
-2 Le périmètre respectif du site et de la réserve naturelle est délimité sur le plan n° 70.10.10, dressé par le département de l'intérieur, de l'agriculture et de l'environnement (ci-après :
-département) le 28 octobre 1970, qui demeure ci-annexé comme partie intégrante du présent règlement.
+2 Le périmètre respectif du site et de la réserve naturelle est délimité sur le plan n° 70.10.10, dressé par le département du territoire (5) (ci-après : département) le 28 octobre 1970, qui
+demeure ci-annexé comme partie intégrante du présent règlement.
 Art. 2 Protection
 1 Tout acte susceptible soit d'endommager ou de souiller les lieux, soit de nuire à la flore ou à la faune est interdit.
 2 Il est notamment interdit :
@@ -44,7 +44,7 @@ Art. 3 Exceptions
 1 Demeurent toutefois autorisées :
 a) la pêche dans l'ancien lit du Rhône, à la condition que le pêcheur ne pénètre pas dans l'eau et n'utilise pas d'embarcations;
 b) (1)
-c) au besoin, la régulation de la population animale par le service des forêts, de la protection de la nature et du paysage (ci-après : le service). (4)
+c) au besoin, la régulation de la population animale par le domaine de la nature et du paysage (6) (ci-après : le service). (4)
 2 Le service peut autoriser des personnes qualifiées à pénétrer dans la réserve naturelle pour y faire des observations scientifiques. (4)
 Art. 4 (4) Surveillance
 Le service est chargé, sans préjudice des compétences de la gendarmerie, de veiller à l'observation des dispositions des articles 2 et 3, ainsi que de signaler à l'autorité compétente les
@@ -75,16 +75,20 @@ Entrée en vigueur
 20.12.1989
 22.12.1993
 27.10.1999
+28.02.2006
+30.05.2006
 
 08.08.1974
 30.12.1989
 01.01.1994
 04.11.1999
+28.02.2006
+30.05.2006
 
 Modifications :
 1. a. : 3/1b
 2. n.t. : dénomination du département (1/2)
 3. n.t. : dénomination du département (1/2)
 4. n.t. : 3/1c, 3/2, 4-5
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+5. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
+6. n.t. : rectification selon 7C/1, B 2 05 (3/1c)
