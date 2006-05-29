@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 1 15"
 title: "Loi d'application de la loi fédérale sur les routes nationales"
 lang: "fr"
-version: "1994-06-25"
-source: "https://www.lexfind.ch/tolv/175971/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/175974/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31468"
 format: "pdf"
 ---
 
 Loi d'application de la loi fédérale sur les routes
 nationales
+(LaLRN)
 
 L 1 15
 
@@ -24,7 +25,7 @@ décrète ce qui suit :
 
 Chapitre I Autorités et organes d'exécution
 Art. 1 Compétences
-Dans le cadre de l'application de la loi fédérale, le département de l'aménagement, de l'équipement et du logement (ci-après : département) est chargé :
+Dans le cadre de l'application de la loi fédérale, le département des constructions et des technologies de l'information (3) (ci-après : département) est chargé :
 a) de surveiller la construction et l'entretien des routes nationales;
 b) d'élaborer l'avis du canton au Département fédéral de l'intérieur en vue de la création de zones réservées (art. 14, al. 1, de la loi fédérale);
 c) d'élaborer les propositions relatives au plan directeur et aux projets généraux destinés au service fédéral des routes et des digues et de collaborer avec ce service à la mise au
@@ -37,7 +38,7 @@ h) de décider - ou de requérir dans les cas réservés à la compétence de l'
 i) d'adjuger les travaux de construction, de transformation et d'entretien;
 j) de prendre les mesures de protection nécessaires pendant la construction;
 k) d'examiner les mesures nécessaires contre les nuisances engendrées par les routes nationales;
-l) de décider, d'entente avec le département de l'intérieur, de l'agriculture et de l'environnement, l'ouverture des routes nationales à la circulation;
+l) de décider, d'entente avec le département du territoire, (3) l'ouverture des routes nationales à la circulation;
 m) de statuer, sous réserve de l'approbation du Département fédéral de l'intérieur, sur les demandes d'autorisation de construire à l'intérieur des zones réservées et des
 alignements.
 
@@ -97,8 +98,8 @@ b) dans les 5 ans qui suivent le jour où la restriction de la propriété a pri
 Chapitre III Acquisition de terrains et mesures en vue de l'utilisation du sol
 Art. 8 Acquisition de terrains
 Le département acquiert les terrains nécessaires à la construction des routes nationales selon les modes prévus par la loi fédérale.
-Art. 9 Procédure de remembrement
 
+Art. 9 Procédure de remembrement
 1 La procédure de remembrement s'effectue notamment sous forme de réunions ou de remaniements parcellaires, selon les prescriptions fédérales ou cantonales applicables.
 2 S'il y a lieu d'envisager des remaniements parcellaires de biens-fonds agricoles, les avant-projets de remaniement doivent être établis en même temps que les projets routiers
 généraux. La loi sur les améliorations foncières, du 5 juin 1987, (1) leur est applicable. Demeure réservée l'approbation des autorités fédérales prévue par la loi fédérale.
@@ -121,7 +122,7 @@ Chapitre V Financement
 Art. 13 Part cantonale
 Les crédits nécessaires au financement de la part cantonale à la construction des routes nationales sont inscrits au budget de l'Etat.
 
-Chapitre VI Dispositions finales
+Chapitre VI Dispositions finales et transitoires
 Art. 14 Dispositions transitoires
 En dérogation à l'article 4, alinéa 6, le Grand Conseil formule sous forme de loi le préavis du canton relatif au projet général de la route nationale 1a, section 8, tronçons « Frontière
 française de Saint-Julien, voies CFF-SNCF Genève-La Plaine » (selon projet mis à l'enquête publique du 16 juin au 15 juillet 1975), et « Jonction de Perly-Voie centrale » (selon projet
@@ -133,7 +134,7 @@ Intitulé
 
 L 1 15
 
-L d'application de la loi fédérale sur les routes nationales
+L d’application de la loi fédérale sur les routes nationales
 
 Date d'adoption
 
@@ -145,12 +146,13 @@ Entrée en vigueur
 
 05.06.1987
 28.04.1994
+30.05.2006
 
 01.08.1987
 25.06.1994
+30.05.2006
 
 Modifications :
 1. n.t. : 9/2
 2. n.t. : dénomination du département (1 phr. 1, 1/l)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : rectification selon 7C/1, B 2 05 (1)
