@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 2 10.02"
 title: "Règlement d'application des dispositions fédérales sur la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "1997-11-13"
-source: "https://www.lexfind.ch/tolv/176105/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/176108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31478"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'application des dispositions
 fédérales sur la protection des biens culturels en
 cas de conflit armé
+(RaPBC)
 
 G 2 10.02
 
@@ -27,8 +28,8 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 (4) Autorité compétente
-Le département de justice, police et sécurité (ci-après : le département) est chargé de l'application des dispositions fédérales sur la protection des biens culturels en cas de conflit
-armé.
+Le département des constructions et des technologies de l'information (5) (ci‑après : le département) est chargé de l'application des dispositions fédérales sur la protection des biens
+culturels en cas de conflit armé.
 Art. 2 Organes
 Le département dispose :
 a) d'une commission pour la protection des biens culturels en cas de conflit armé (ci-après : commission);
@@ -39,16 +40,15 @@ Art. 4 Composition
 Font partie de la commission nommée par le département :
 a) le chef de l'office, qui la préside;
 b) son adjoint;
-c) un représentant du département de l'aménagement, de l'équipement et du logement désigné par ce département; (4)
-d) l'archiviste d'Etat;
-e) un représentant de la Ville de Genève désigné par le conseil administratif;
-f) un représentant des musées de la Ville de Genève désigné par le conseil administratif;
-g) un représentant des bibliothèques de la Ville de Genève désigné par le conseil administratif;
-h) un représentant des communes genevoises désigné par l'Association des communes genevoises.
+c) l'archiviste d'Etat;(5)
+d) un représentant de la Ville de Genève désigné par le conseil administratif; (5)
+e) un représentant des musées de la Ville de Genève désigné par le conseil administratif; (5)
+f) un représentant des bibliothèques de la Ville de Genève désigné par le conseil administratif; (5)
+g) un représentant des communes genevoises désigné par l'Association des communes genevoises. (5)
 Art. 5 Secrétariat
 Le secrétariat de la commission est assuré par l'office.
 Art. 6 (4) Organe d'exécution
-L'office, rattaché au service cantonal de la protection civile, est l'organe d'exécution du département.
+L'office, rattaché au service cantonal de la sécurité civile (5), est l'organe d'exécution du département.
 
 Chapitre II Tâches du canton, des communes et des particuliers
 Art. 7 Tâches du canton
@@ -95,6 +95,7 @@ c) préparation de l'évacuation des biens meubles désignés.
 
 Chapitre III Frais
 Art. 10(4) Répartition
+
 1 La répartition des frais est définie par le règlement d'exécution de la loi d'application des dispositions fédérales sur la protection civile, du 22 janvier 1997.
 2 Les demandes de subventions doivent être adressées à l'office.
 
@@ -102,7 +103,7 @@ Chapitre IV Exécution d'office
 Art. 11 Carence
 En cas de carence des intéressés, le département est compétent pour ordonner d'office et à leurs frais l'exécution des mesures prescrites.
 
-Chapitre V Disposition finale
+Chapitre V Dispositions finales et transitoires
 Art. 12 Recours
 1 Le service cantonal de la protection civile statue en dernier ressort sur les recours concernant la procédure d'incorporation, de libération et d'exclusion, conformément à l'article 12,
 alinéa 1 de la loi d'application des dispositions fédérales sur la protection civile, du 23 mai 1996.(4)
@@ -114,7 +115,7 @@ Intitulé
 
 G 2 10.02
 
-R d'application des dispositions fédérales sur la protection des biens culturels en cas de conflit
+R d’application des dispositions fédérales sur la protection des biens culturels en cas de conflit
 armé
 
 Date d'adoption
@@ -135,6 +136,10 @@ Entrée en vigueur
 01.01.1994
 13.11.1997
 
+30.05.2006
+
+30.05.2006
+
 Modifications :
 1. n.t. : 12/1
 2. n.t. : dénomination du département (1)
@@ -145,5 +150,4 @@ Modifications :
 n.t. : 1, 2/b, 4/c, 6, 7/c 1° phr. 1,
 7/c 2° phr. 5, 8/b 7°, 9/1b 2°, 10, 12/1;
 a. : 7/c 1° phr. 2-3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+5. n.t. : rectification selon 7C/1, B 2 05 (1, 4, 6)
