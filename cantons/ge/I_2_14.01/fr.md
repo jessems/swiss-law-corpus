@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.01"
 title: "Règlement concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/177094/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177095/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31570"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Chapitre I Champ d'application et autorités compétentes
 Art. 1 Champ d'application
 Le présent règlement arrête les dispositions d'application du concordat et de la loi.
 Art. 2 Département
-1 Le département de justice, police et sécurité (ci-après : le département) est chargé de l'application du concordat et de la loi.
+1 Le département des institutions (2) (ci-après : le département) est chargé de l'application du concordat et de la loi.
 2 Il prend toutes les décisions et les mesures qui ne sont pas attribuées par le présent règlement à une autre autorité. Il est notamment compétent pour :
 a) nommer les membres de la commission d'examen pour les entreprises de sécurité (art. 8, al. 2, du concordat);
 b) nommer les membres de la commission d'examen pour les tests d'aptitude des conducteurs de chiens (art. 10A, al. 2 et 3, du concordat); (1)
@@ -176,9 +176,12 @@ Entrée en vigueur
 
 01.09.2004
 
+30.05.2006
+
+30.05.2006
+
 Modifications :
 1. n. : 2/2d, 3/e;
 n.t. : 1°-3°cons., 2/2b, 3/a, 4, 7, 13/1;
 a. : 6, 8-9, 11
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2)
