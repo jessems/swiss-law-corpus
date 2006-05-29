@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12"
 title: "Loi sur les agents intermédiaires"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/176080/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/176081/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31476"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ Art. 1 Champ d'application
 1 La présente loi est applicable aux agents intermédiaires exerçant l'une ou l'autre des professions suivantes et répondant aux définitions de la présente loi :
 a) agents en fonds de commerce;
 b) agents de renseignements (agents de renseignements commerciaux et détectives privés).
-2 Le Conseil d'Etat dresse le tableau officiel de chacune de ces professions et veille à ce qu'il soit constamment tenu à jour et publié chaque année par les soins du département de
-justice, police et sécurité (ci-après : département).
+2 Le Conseil d'Etat dresse le tableau officiel de chacune de ces professions et veille à ce qu'il soit constamment tenu à jour et publié chaque année par les soins du département des
+institutions(7) (ci-après : département).
 Art. 2 Principe de l'autorisation
 1 Nul ne peut exercer, dans le canton de Genève, l'une des professions d'agents intermédiaires, mentionnées à l'article 1, sans être au bénéfice d'une autorisation préalable délivrée
 par le Conseil d'Etat.
@@ -49,7 +49,7 @@ Art. 5 Protection des agents intermédiaires autorisés
 1 Celui qui, n'étant pas inscrit au tableau officiel d'une des professions d'agents intermédiaires mentionnées à l'article premier :
 a) usurpe un titre désignant l'une de ces professions;
 b) exerce en fait ou fait croire qu'il exerce l'une de ces professions;
-c) emploie, notamment dans des annonces, circulaires, en-têtes de lettres, enseignes ou de toute autre façon, des terme tendant à faire croire qu'il exerce l'une de ces
+c) emploie, notamment dans des annonces, circulaires, en-têtes de lettres, enseignes ou de toute autre façon, des termes tendant à faire croire qu'il exerce l'une de ces
 professions,
 est passible de peines de police, c'est-à-dire des arrêts jusqu'à trois mois et de l'amende jusqu'à 20 000 F, ou de l'une de ces peines seulement.
 2 Le juge peut ordonner la publication du jugement aux frais du condamné, dans la Feuille d'avis officielle.
@@ -140,10 +140,28 @@ I 2 12
 L sur les agents intermédiaires
 
 Date d'adoption
-20.05.1950
 
 Entrée en vigueur
+
+20.05.1950
+
 28.06.1950
+
+—
+16.05.1958
+06.12.1968
+29.05.1970
+28.04.1994
+11.06.1999
+30.05.2006
+
+28.06.1951
+23.05.1958
+01.03.1969
+21.06.1971
+25.06.1994
+01.01.2000
+30.05.2006
 
 Modifications :
 1. d.t. : 19 devenu sans objet
@@ -152,18 +170,4 @@ Modifications :
 4. n. : 12A, 16A
 5. n.t. : dénomination du département (1/2, 16A)
 6. n.t. : 17/2; a. : 12A, 16A
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
-16.05.1958
-06.12.1968
-29.05.1970
-28.04.1994
-11.06.1999
-
-28.06.1951
-23.05.1958
-01.03.1969
-21.06.1971
-25.06.1994
-01.01.2000
+7. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
