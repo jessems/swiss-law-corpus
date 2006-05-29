@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 45"
 title: "Loi sur les conditions d'élevage, d'éducation et de détention des chiens"
 lang: "fr"
-version: "2003-11-29"
-source: "https://www.lexfind.ch/tolv/173156/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/173157/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31214"
 format: "pdf"
 ---
@@ -27,8 +27,8 @@ Art. 1 But
 La présente loi a pour but de régir, en application de la loi fédérale, les conditions d'élevage, d'éducation et de détention des chiens, en vue de garantir le bien-être de ces derniers et
 d'assurer la sécurité, la salubrité et la tranquillité publiques, de même que le respect de l'environnement, des cultures agricoles, de la faune et des biens.
 Art. 2 Autorités compétentes
-Le département en charge de l'environnement et de l'agriculture (ci-après : le département) est compétent pour l'application de la présente loi, en collaboration avec le département en
-charge de la police et les communes.
+Le département du territoire (1) (ci-après : le département) est compétent pour l'application de la présente loi, en collaboration avec le département en charge de la police et les
+communes.
 
 Chapitre II Elevage, commerce et courtage
 Art. 3 Elevage
@@ -73,8 +73,8 @@ Art. 11 Obligations du détenteur
 1 Tout détenteur de chien est tenu de prendre les précautions nécessaires afin qu'il ne puisse pas lui échapper ou nuire au public ou aux animaux.
 2 Il doit, en particulier, veiller à l'empêcher de mordre, menacer ou poursuivre le public - en particulier les enfants et les personnes âgées - ou les autres animaux.
 Art. 12 Annonce obligatoire
-Il appartient au département de justice, police et sécurité, de même qu'aux communes, au corps médical et aux vétérinaires, d'annoncer au département les cas de blessures dues à
-des morsures de chiens qui parviennent à leur connaissance.
+Il appartient au département des institutions (1), de même qu'aux communes, au corps médical et aux vétérinaires, d'annoncer au département les cas de blessures dues à des
+morsures de chiens qui parviennent à leur connaissance.
 
 Section 2 Chiens dangereux
 Art. 13 Définition
@@ -174,12 +174,17 @@ M 3 45
 
 L sur les conditions d'élevage, d'éducation et de détention des chiens
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-01.10.2003
 
 Entrée en vigueur
+
+01.10.2003
+
 29.11.2003
+
+30.05.2006
+
+30.05.2006
+
+Modifications :
+1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2, 12)
