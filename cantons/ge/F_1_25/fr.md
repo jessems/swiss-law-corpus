@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2002-03-01"
-source: "https://www.lexfind.ch/tolv/170795/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/170796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -48,11 +48,11 @@ Art. 1B (2) Durée de conservation des données
 Les données personnelles ne doivent être conservées que pour le temps nécessaire à l'accomplissement par la police de ses tâches.
 Art. 2 Consultation des dossiers
 1 Les dossiers de police ne peuvent être remis en communication qu'aux fonctionnaires de police, qui doivent les consulter sur place, c'est-à-dire dans les locaux de la sûreté, au
-conseiller d'Etat chargé du département de justice, police et sécurité, au secrétaire général et aux secrétaires adjoints de ce département.
+conseiller d'Etat chargé du département des institutions, (9) au secrétaire général et aux secrétaires adjoints de ce département.
 2 Ils peuvent aussi être communiqués au procureur général, aux procureurs, aux substituts, aux juges d'instruction, aux juges juristes présidant le Tribunal de la jeunesse, au juge des
 enfants, ainsi qu'au président de la Chambre d'accusation dans le cas prévu à l'article 1, alinéa 4.(4)
-3 Le département de justice, police et sécurité, sur préavis du chef de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et
-police ainsi que d'autorités de police ou judiciaires pénales d'autres cantons ou d'un Etat étranger.
+3 Le département des institutions, (9) sur préavis du chef de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi
+que d'autorités de police ou judiciaires pénales d'autres cantons ou d'un Etat étranger.
 Art. 3 Formalités
 1 Toute demande de consultation ou de communication d'un dossier doit être faite par écrit. Quiconque reçoit un dossier en communication est tenu de signer un récépissé, qui tient lieu
 de fiche de contrôle.
@@ -95,13 +95,13 @@ par la communication des renseignements contenus dans les dossiers et fichiers d
 Chapitre II Communication des renseignements
 Art. 4 Communication des renseignements
 1 Le service des dossiers est autorisé à renseigner par écrit les administrations suivantes :
-a) la chancellerie d'Etat pour les recours en grâce au Grand Conseil ou lors de perte de passeport;
+a) le service du Grand Conseil pour les recours en grâce au Grand Conseil; (10)
 b) le service chargé des naturalisations;
 c) la direction de l'office cantonal de la population; (5)
 d) la direction du service des automobiles;
-e) le service pénitentiaire;
-f) le département militaire cantonal en exécution des prescriptions légales fédérales;
+e) l'office pénitentiaire (10);
 
+f) le service des affaires militaires cantonal (10) en exécution des prescriptions légales fédérales;
 g) le service de l'Etat chargé des enquêtes pour les candidats à certaines fonctions publiques ou à certains emplois dans des institutions publiques;
 h) les communes genevoises pour les naturalisations;
 i) le service de la protection de la jeunesse et le tuteur général en vue de l'application du code civil.
@@ -114,7 +114,7 @@ agréés préalablement par le chef de la police.
 Art. 6 Communication à d'autres autorités
 1 Est réservé au chef de la police et au chef de la sûreté le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires
 pénales d'un autre canton ou d'un Etat étranger.
-2 Le conseiller d'Etat chargé du département de justice, police et sécurité examine toutes demandes de renseignements provenant d'autres autorités et y donne suite si nécessaire.
+2 Le conseiller d'Etat chargé du département des institutions (9) examine toutes demandes de renseignements provenant d'autres autorités et y donne suite si nécessaire.
 3 La transmission à l'étranger de données personnelles en vue de prévenir des infractions n'est autorisée que si, au vu des circonstances réelles, la commission d'un crime ou d'un délit
 est très probable.(2)
 4 Des renseignements ne peuvent être transmis à des Etats étrangers que s'ils respectent les prescriptions d'Interpol en matière de protection des données, notamment quant à
@@ -209,6 +209,8 @@ Entrée en vigueur
 28.04.1994
 11.06.1999
 05.10.2001
+28.02.2006
+30.05.2006
 
 11.02.1989
 25.01.1992
@@ -216,6 +218,8 @@ Entrée en vigueur
 25.06.1994
 01.01.2000
 01.03.2002
+28.02.2006
+30.05.2006
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -229,5 +233,5 @@ n.t. : 1
 6. n.t. : dénomination du département (2/1, 2/3, 6/2)
 7. a. : 16
 8. n.t. : 17
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+9. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (2)
+10. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4)
