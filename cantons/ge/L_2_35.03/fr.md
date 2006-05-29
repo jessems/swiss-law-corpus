@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 35.03"
 title: "Règlement concernant l'élection de 4 membres du conseil d'administration des Services industriels de Genève par le personnel de cet établissement"
 lang: "fr"
-version: "1998-10-22"
-source: "https://www.lexfind.ch/tolv/172993/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/172999/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31195"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement concernant l'élection de 4 membres
 du conseil d'administration des Services
 industriels de Genève par le personnel de cet
 établissement
+(RCASIP)
 
 L 2 35.03
 
@@ -21,7 +22,7 @@ du 14 octobre 1998
 (Entrée en vigueur : 22 octobre 1998)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'article 159 de la constitution genevoise;
+vu l'article 159 de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu l'article 6 de la loi sur l'organisation des Services industriels de Genève, du 5 octobre 1973;
 vu les dispositions de la loi sur l'exercice des droits politiques, du 15 octobre 1982, concernant l'application du système proportionnel à l'élection du Conseil national, à l'exception de la
 disposition concernant le cumul,
@@ -38,14 +39,14 @@ Les membres désignés par le personnel doivent être choisis au sein du personn
 Art. 5 Droit de vote
 Ont le droit de vote les employés et ouvriers engagés à titre régulier, qui sont assurés ou déposants auprès de la caisse d'assurance.
 Art. 6 Liste des candidats et signatures
-Les listes de candidats doivent être déposées au secrétariat général des Services industriels de Genève au plus tard 15 jours avant le scrutin, accompagnées de la signature de
-15membres du personnel.
+Les listes de candidats doivent être déposées au secrétariat général des Services industriels de Genève au plus tard 15 jours avant le scrutin, accompagnées de la signature de 15
+membres du personnel.
 Art. 7 Exercice de l'élection
 L'élection s'effectue, au moyen du matériel expédié préalablement à chaque électeur, soit par correspondance soit dans des locaux de vote mis en place à l'intérieur de l'établissement.
 Art. 8 Election tacite
 Les élections sont tacites si le nombre de candidats est égal au nombre de postes à pourvoir.
 Art. 9 Procédure
-L'organisation de ces élections est placée sous la responsabilité du service des votations et élections de la chancellerie d'Etat.
+L'organisation de ces élections est placée sous la responsabilité du service des votations et élections. (1)
 Art. 10 Clause abrogatoire
 Le règlement concernant l'élection de 3 membres du conseil d'administration des Services industriels de Genève par le personnel de cet établissement, du 22 août 1984, est abrogé.
 
@@ -53,16 +54,21 @@ RSG
 L 2 35.03
 
 Intitulé
-R concernant l'élection de 4 membres du conseil d'administration des Services industriels de Genève
+R concernant l’élection de 4 membres du conseil d’administration des Services industriels de Genève
 par le personnel de cet établissement
-
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
 
 Date
 d'adoption
-14.10.1998
 
 Entrée en vigueur
+
+14.10.1998
+
 22.10.1998
+
+30.05.2006
+
+30.05.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (9)
