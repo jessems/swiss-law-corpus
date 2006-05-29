@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.08"
 title: "Règlement relatif à la mise à ban temporaire d'emplacements dignes d'intérêt au titre de la protection de la nature"
 lang: "fr"
-version: "2003-07-03"
-source: "https://www.lexfind.ch/tolv/172669/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/172673/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31166"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement relatif à la mise à ban
 temporaire d'emplacements dignes
 d'intérêt au titre de la protection de la
 nature
+(RMABT)
 
 L 4 05.08
 
@@ -34,8 +35,8 @@ L'interdiction ne doit pas dépasser la période nécessaire à assurer la repro
 végétale qui, sans cette protection, serait irréalisable ou gravement compromise, ou à assurer le transfert de
 ces mêmes espèces.
 Art. 4(3) Application
-Les agents du service des forêts, de la protection de la nature et du paysage sont chargés de l'application du
-présent règlement.
+
+Les agents du domaine de la nature et du paysage(4) sont chargés de l'application du présent règlement.
 Art. 5(1) Commission consultative
 La commission consultative de la diversité biologique, instituée par la loi du 20 mai 1999, est consultée quant
 aux périodes de mises à ban.
@@ -70,15 +71,19 @@ vigueur
 
 03.07.2003
 
+4. n.t. : rectification 7C/1, B 2 05 (4)
+
+30.05.2006
+
+30.05.2006
+
 RSG
 
 L 4 05.08
 
 Intitulé
 
-R relatif à la mise à ban temporaire d'emplacements
-dignes d'intérêt au titre de la protection de la nature
+R relatif à la mise à ban temporaire d’emplacements
+dignes d’intérêt au titre de la protection de la nature
 
 Modifications :
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
