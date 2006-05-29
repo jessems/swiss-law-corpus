@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 70"
 title: "Loi sur la création d'un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie"
 lang: "fr"
-version: "1999-11-20"
-source: "https://www.lexfind.ch/tolv/178408/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/178412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31703"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Loi sur la création d'un fonds destiné à la lutte
 contre la drogue et à la prévention de la
 toxicomanie
+(LFLD)
 
 E 4 70
 
@@ -29,10 +30,10 @@ a) provenant de confiscations ou de dévolutions en rapport avec le trafic de st
 b) dues et versées à la caisse de l'Etat après exécution d'accords de partage conclus avec des autorités étrangères;
 c) à concurrence de 3 000 000 F au maximum.
 Art. 3 Affectation et utilisation
-1 Le département de l'action sociale et de la santé est chargé de la gestion de la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention
+1 Le département de la solidarité et de l'emploi (3) est chargé de la gestion de la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention
 de la toxicomanie et dont l'utilité concerne la population genevoise.
-2 Le département de l'économie, de l'emploi et des affaires extérieures est chargé de la gestion de l'autre moitié du fonds qui doit être affectée à des organisations non
-gouvernementales œuvrant dans le cadre de la coopération au développement dans le tiers monde.(1)
+2 Le département des institutions (2) est chargé de la gestion de l'autre moitié du fonds qui doit être affectée à des organisations non gouvernementales œuvrant dans le cadre de la
+coopération au développement dans le tiers monde. (1)
 Art. 4 Surveillance
 Le Conseil d'Etat prend les dispositions nécessaires pour contrôler la gestion du fonds.
 Art. 5 Entrée en vigueur
@@ -44,7 +45,7 @@ Intitulé
 
 E 4 70
 
-L sur la création d'un fonds destiné à la lutte contre la drogue et à la prévention de la
+L sur la création d’un fonds destiné à la lutte contre la drogue et à la prévention de la
 toxicomanie
 
 Date d'adoption
@@ -56,10 +57,14 @@ Entrée en vigueur
 01.01.1995
 
 24.09.1999
+28.02.2006
+30.05.2006
 
 20.11.1999
+28.02.2006
+30.05.2006
 
-Modification :
+Modifications :
 1. n.t. : 3/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+2. n.t. : rectification selon 7C/1, B 2 05 (3)
+3. n.t. : rectification selon 7C/1, B 2 05 (3)
