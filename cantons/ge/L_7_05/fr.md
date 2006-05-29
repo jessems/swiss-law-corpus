@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 7 05"
 title: "Loi sur l'expropriation pour cause d'utilité publique"
 lang: "fr"
-version: "2003-01-25"
-source: "https://www.lexfind.ch/tolv/177708/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177712/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31630"
 format: "pdf"
 ---
 
 Loi sur l'expropriation pour cause d'utilité
 publique(2)
+(LEx-GE)
 
 L 7 05
 
@@ -19,7 +20,7 @@ du 10 juin 1933
 (Entrée en vigueur : 22 juillet 1933)
 
 Le GRAND CONSEIL de la République et canton de Genève,
-vu l'article 6 de la constitution genevoise,
+vu l'article 6 de la constitution de la République et canton de Genève, du 24 mai 1847,
 décrète ce qui suit :
 
 Titre I Droit d'expropriation
@@ -187,7 +188,7 @@ procéder à l'estimation des indemnités d'expropriation, notamment lorsqu'il e
 
 Art. 25 Examen du projet par le Conseil d'Etat
 1 Le projet est soumis au Conseil d'Etat :
-a) par le département chargé de l'aménagement, de l'équipement et du logement (ci-après : département), en ce qui concerne les travaux ou opérations d'aménagement qui sont
+a) par le département des constructions et des technologies de l'information (20) (ci-après : département), en ce qui concerne les travaux ou opérations d'aménagement qui sont
 dans l'intérêt de l'Etat;
 b) par le département, en ce qui concerne les travaux ou opérations d'aménagement qui sont dans l'intérêt d'une commune, à la requête de la commune intéressée, à moins
 qu'une loi n'en dispose autrement;
@@ -269,8 +270,8 @@ connaissance des affaires immobilières.(8)
 a) 2 membres suppléants au moins pour le 1 er arrondissement;
 b) un membre suppléant au moins pour chacun des 2 autres arrondissements. (4)
 3 Les membres suppléants, en cas d'empêchement ou de récusation des titulaires, sont appelés à siéger par le président, mais la commission doit toujours comprendre un membre
-nommé par le Tribunal administratif(8) et un membre nommé par le Conseil d'Etat.
 
+nommé par le Tribunal administratif(8) et un membre nommé par le Conseil d'Etat.
 4 Dans le cas où aucun membre suppléant n'est à même de siéger, il est procédé à la nomination d'un suppléant ad hoc.
 Art. 40 Serment et récusations
 1 Les membres titulaires et les membres suppléants de la commission font, avant d'entrer en fonctions, devant le Tribunal administratif (8) siégeant en audience publique, la promesse
@@ -349,8 +350,8 @@ Art. 55 Clôture de l'instruction et des débats
 2 A la demande de l'une des parties, le président peut, s'il le juge utile en raison de la complexité des questions à résoudre, décider que les parties sont admises à plaider.
 Art. 56 Défaut de comparution des parties
 La commission procède même en l'absence des parties dûment convoquées.
-Art. 57 Décision
 
+Art. 57 Décision
 Délibération
 
 1 La commission décide à la majorité des voix.
@@ -432,9 +433,9 @@ Principe
 
 1 Lorsqu'il y a urgence pour des motifs d'utilité publique de passer à l'exécution du projet qui donne lieu à expropriation, l'expropriant peut être autorisé à prendre possession de tout ou
 partie des biens expropriés ou à exercer par anticipation, avant le moment du transfert de propriété, les droits que l'expropriation a pour but de lui conférer.
+
 2 La constatation de l'urgence est de la compétence du Conseil d'Etat. Toutes les personnes dont les immeubles ou les droits sont atteints par l'expropriation sont entendues au
 préalable. L'arrêté leur est notifié par le département par lettre recommandée.
-
 Art. 81B(1) Conditions
 La prise de possession ne peut avoir lieu que lorsque :
 a) la loi déclarant d'utilité publique l'expropriation des terrains ou des droits nécessaires à l'exécution du projet est entrée en vigueur;
@@ -502,7 +503,7 @@ Intitulé
 
 L 7 05
 
-L sur l'expropriation pour cause d'utilité publique
+L sur l’expropriation pour cause d’utilité publique
 
 Date d'adoption
 
@@ -547,6 +548,7 @@ Entrée en vigueur
 25.09.1997
 11.06.1999
 29.11.2002
+30.05.2006
 
 29.04.1972
 29.06.1974
@@ -559,6 +561,7 @@ Entrée en vigueur
 22.11.1997
 01.01.2000
 25.01.2003
+30.05.2006
 
 Modifications :
 1. n. : 81A-81E
@@ -588,5 +591,4 @@ a. : 43/2
 17. n.t. : 31/2a, 62/a
 18. n. : 43/2; n.t. : 31/2, 62
 19. n.t. : 75/3
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+20. n.t. : rectification selon 7C/1, B 2 05 (25)
