@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.08"
 title: "Règlement concernant la circulation des véhicules automobiles et des cyclomoteurs dans les forêts, sites protégés, secteurs mis à ban et les cultures"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/172568/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/172572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31155"
 format: "pdf"
 ---
@@ -13,6 +13,7 @@ Règlement concernant la circulation des
 véhicules automobiles et des cyclomoteurs dans
 les forêts, sites protégés, secteurs mis à ban et
 les cultures
+(RCVF)
 
 M 5 10.08
 
@@ -31,7 +32,7 @@ b) dans les sites protégés;
 c) dans les secteurs mis à ban;
 d) dans les cultures.
 Art. 2 Autorité compétente
-Le département de l'intérieur, de l'agriculture et de l'environnement (ci-après : département) est chargé de l'application du présent règlement.
+Le département du territoire (3) (ci-après : département) est chargé de l'application du présent règlement.
 Art. 3 Interdiction de circuler
 1 La circulation des véhicules automobiles et des cyclomoteurs est interdite en dehors de la voie publique dans les zones mentionnées à l'article 1.
 Travaux forestiers et agricoles
@@ -45,8 +46,8 @@ Le stationnement n'est admis que sur les emplacements réservés à cet effet.
 Art. 5 Chemins fermés à la circulation
 Les chemins barrés par un portail sont interdits à la circulation.
 Art. 6 Contrôle
-Les agents du service des forêts, de la faune et de la protection de la nature, indépendamment de la gendarmerie, contrôlent l'application du présent règlement. Ils dénoncent toute
-violation de ses dispositions.
+Les agents du domaine de la nature et du paysage, (4) indépendamment de la gendarmerie, contrôlent l'application du présent règlement. Ils dénoncent toute violation de ses
+dispositions.
 Art. 7 Sanctions
 Les articles 50 à 61 de la loi sont applicables.
 Art. 8 Voies de recours
@@ -73,12 +74,16 @@ vigueur
 
 20.12.1989
 22.12.1993
+28.02.2006
+30.05.2006
 
 30.12.1989
 01.01.1994
+28.02.2006
+30.05.2006
 
 Modifications :
 1. n.t. : dénomination du département (2)
 2. n.t. : dénomination du département (2)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : rectification selon 7C/1, B 2 05 (2)
+4. n.t. : rectification selon 7C/1, B 2 05 (6)
