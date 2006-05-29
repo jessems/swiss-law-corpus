@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25.01"
 title: "Règlement d'application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2000-07-13"
-source: "https://www.lexfind.ch/tolv/175072/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/175076/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31383"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'application de la loi sur les
 renseignements et les dossiers de police et la
 délivrance des certificats de bonne vie et mœurs
+(RCBVM)
 
 F 1 25.01
 
@@ -20,18 +21,18 @@ du 12 décembre 1977
 (Entrée en vigueur : 1 er janvier 1978)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs (ci-après : loi),
+vu la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs, du 29 septembre 1977 (ci-après : loi),
 arrête :
 
 Chapitre I Communication des renseignements
 Art. 1 Service des passeports et de la nationalité
 En cas de perte ou de vol de passeport, le service des passeports et de la nationalité est autorisé à recevoir des renseignements du service des dossiers afin de pouvoir se conformer
 aux articles 8 et 9 de l'ordonnance du Conseil fédéral relative aux passeports, du 17 juillet 1959.
-Art. 2 Service des automobiles
-La direction du service des automobiles est autorisée à recevoir des renseignements du service des dossiers afin de pouvoir faire application des dispositions de la loi fédérale sur la
-circulation routière, du 19 décembre 1958, plus particulièrement de ses articles 14 et 16.
+Art. 2 Service des automobiles et de la navigation
+La direction du service des automobiles et de la navigation est autorisée à recevoir des renseignements du service des dossiers afin de pouvoir faire application des dispositions de la
+loi fédérale sur la circulation routière, du 19 décembre 1958, plus particulièrement de ses articles 14 et 16.
 Art. 3 Département militaire cantonal
-Le département militaire cantonal, autorisé à recevoir des renseignements du service des dossiers selon l'article 4, alinéa 1, lettre f, de la loi, les communique aux autorités et
+Le service des affaires militaires cantonal (5), autorisé à recevoir des renseignements du service des dossiers selon l'article 4, alinéa 1, lettre f, de la loi, les communique aux autorités et
 commandements militaires qui, en vertu des prescriptions légales fédérales, sont tenus de prendre des renseignements conformément notamment aux dispositions de l'ordonnance du
 département militaire fédéral concernant les demandes de renseignements sur les militaires, du 15 juillet 1965.
 Art. 4 Services de l'Etat chargés des enquêtes
@@ -72,7 +73,7 @@ Date d'adoption Entrée en vigueur
 
 F 1 25.01
 
-R d'application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats
+R d’application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats
 de bonne vie et moeurs
 
 12.12.1977
@@ -83,16 +84,17 @@ de bonne vie et moeurs
 22.12.1982
 24.04.1991
 05.07.2000
+30.05.2006
 
 25.09.1980
 11.01.1983
 02.05.1991
 13.07.2000
+30.05.2006
 
 Modifications :
 1. n.t. : 6/1
 2. n.t. : 6
 3. n.t. : 4 phr. 1, 4/g-i
 4. n.t. : 4 phr. 1, 4/f
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+5. n.t. : rectification selon 7C/1, B 2 05 (3)
