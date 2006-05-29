@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 1 30.01"
 title: "Règlement d'application de la loi d'application de la loi fédérale sur l'aménagement du territoire"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/176990/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/176994/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31559"
 format: "pdf"
 ---
 
 Règlement d'application de la loi d'application de
 la loi fédérale sur l'aménagement du territoire
+(RaLAT)
 
 L 1 30.01
 
@@ -26,9 +27,8 @@ Surfaces d'assolement
 Art. 1 Plan
 Un plan fixant le relevé des surfaces d'assolement du canton est établi en conformité aux articles 16 à 20 de l'ordonnance fédérale sur l'aménagement du territoire, du 2 octobre 1989.
 Art. 2 (1) Procédure
-1 Le projet de plan fixant le relevé des surfaces d'assolement est dressé par le département de l'aménagement, de l'équipement et du logement (ci-après : département), après
-consultation du département de l'intérieur, de l'agriculture et de l'environnement. Il est soumis à une enquête publique de 30 jours annoncée par voie de publication dans la Feuille d'avis
-officielle et d'affichage dans les communes concernées.
+1 Le projet de plan fixant le relevé des surfaces d'assolement est dressé par le département du territoire (3) (ci-après : département). Il est soumis à une enquête publique de 30 jours
+annoncée par voie de publication dans la Feuille d'avis officielle et d'affichage dans les communes concernées.
 Enquête publique
 
 2 Pendant la durée de l'enquête publique, toute personne intéressée peut prendre connaissance du projet de plan des surfaces d'assolement à la mairie ou au département et adresser
@@ -48,7 +48,7 @@ Intitulé
 
 L 1 30.01
 
-R d'application de la loi d'application de la loi fédérale sur l'aménagement du territoire
+R d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire
 
 Date d'adoption
 
@@ -60,12 +60,13 @@ Entrée en vigueur
 
 15.09.1993
 22.12.1993
+30.05.2006
 
 25.09.1993
 01.01.1994
+30.05.2006
 
 Modifications :
 1. n.t. : 2
 2. n.t. : dénomination du département (2/1)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+3. n.t. : rectification selon 7C/1, B 2 05 (2)
