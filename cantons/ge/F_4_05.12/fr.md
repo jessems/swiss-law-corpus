@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.12"
 title: "Règlement destiné à favoriser l'acquisition d'extincteurs avec une participation financière de l'Etat"
 lang: "fr"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/171502/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/171504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31043"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Chapitre I Dispositions générales
 Art. 1 But
 L'Etat favorise la prévention des incendies en participant à l'acquisition d'extincteurs.
 Art. 2 Autorité
-1 Le département de justice, police et sécurité (ci-après : département) est l'autorité compétente pour appliquer le présent règlement. (4)
+1 Le département des constructions et des technologies de l'information (6) (ci-après : département) est l'autorité compétente pour appliquer le présent règlement. (4)
 2 Il dispose du concours de l'inspection cantonale du service du feu.
 Art. 3 Financement
 Le financement est assuré par une contribution des compagnies d'assurance-incendie aux frais de la défense contre l'incendie.
@@ -72,7 +72,7 @@ Intitulé
 
 F 4 05.12
 
-R destiné à favoriser l'acquisition d'extincteurs avec une participation financière de l'Etat
+R destiné à favoriser l’acquisition d’extincteurs avec une participation financière de l’Etat
 
 Date d'adoption
 
@@ -87,12 +87,14 @@ Entrée en vigueur
 29.03.1995
 03.03.1999
 23.07.2003
+30.05.2006
 
 30.12.1989
 13.12.1990
 06.04.1995
 11.03.1999
 01.08.2003
+30.05.2006
 
 Modifications :
 1. n.t. : dénomination du département (2/1)
@@ -100,5 +102,6 @@ Modifications :
 3. n.t. : 2/1, 4/1, 5, 9/2
 4. n.t. : 2/1, 4/1, 9/2; a. : chap. III, 10
 5. a. : 8
+6. n.t. : rectification selon 7C/1, B 2 05 (2)
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
