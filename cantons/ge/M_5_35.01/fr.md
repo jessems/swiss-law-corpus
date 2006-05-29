@@ -1,17 +1,18 @@
 ---
 jurisdiction: "GE"
 number: "M 5 35.01"
-title: "Règlement d'application de la loi sur l'organisation du service des forêts, de la faune et de la protection de la nature"
+title: "Règlement d'application de la loi sur l'organisation du domaine de la nature et du paysage"
 lang: "fr"
-version: "2003-07-03"
-source: "https://www.lexfind.ch/tolv/174800/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/174804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31361"
 format: "pdf"
 ---
 
 Règlement d'application de la loi sur
-l'organisation du service des forêts, de la faune et
-de la protection de la nature
+l'organisation du domaine de la nature et du
+paysage(2)
+(RODNP)
 
 M 5 35.01
 
@@ -20,13 +21,12 @@ du 25 juin 2003
 (Entrée en vigueur : 3 juillet 2003)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi sur l'organisation du service des forêts, de la faune et de la protection de la nature, du 22 avril 1977 (ci-après la loi),
+vu la loi sur l'organisation du domaine de la nature et du paysage, (2) du 22 avril 1977 (ci-après : la loi),
 arrête :
 
 Chapitre I Compétences
 Art. 1 Autorité compétente
-1 Le service des forêts, de la protection de la nature et du paysage (ci-après le service) est rattaché au département de l'intérieur, de l'agriculture et de l'environnement (ci-après le
-département).
+1 Le domaine de la nature et du paysage (2) (ci-après : le service) est rattaché au département du territoire (1) (ci-après : le département).
 2 Conformément à l'article 1 de la loi, le service a notamment pour tâche d'exécuter, sur le territoire du canton de Genève, la législation fédérale, ainsi que les dispositions cantonales
 d'application, relatives :
 a) aux forêts;
@@ -120,8 +120,8 @@ véhicule privé. Les équipes forestières et d'entretien disposent de véhicul
 3 Les véhicules doivent répondre aux exigences professionnelles et aux normes de sécurité les plus récentes.
 Art. 20 Indemnités
 1 Les agents du corps des gardes, les équipes forestières et d'entretien, et, le cas échéant, les agents techniques bénéficient d'une indemnité forfaitaire pour inconvénients de service
-calculée selon le système prévu par le règlement fixant le statut des membres du personnel exerçant des fonctions manuelles aux départements de l'aménagement, de l'équipement et
-du logement et de l'intérieur, de l'agriculture et de l'environnement, du 21 juin 1976.
+calculée selon le système prévu par le règlement fixant le statut des membres du personnel exerçant des fonctions manuelles aux départements des constructions et des technologies
+de l'information(1) et du territoire,(1) du 21 juin 1976.
 2 Le personnel du service habilité à utiliser un véhicule privé est mis au bénéfice des indemnités prévues par le règlement fixant les indemnités pour l'utilisation des voitures automobiles
 ou motocycles, propriété particulière de membres du personnel de l'administration cantonale, du 8 novembre 1966.
 3 Les repas que le personnel du service est obligé de prendre à l'extérieur du domicile sont indemnisés selon les dispositions du règlement fixant les indemnités de déplacement aux
@@ -144,18 +144,24 @@ RSG
 
 Intitulé
 
-Date d'adoption
-
 M 5 35.01
 
-R d'application de la loi sur l'organisation du service des forêts, de la faune et de la protection de la
-nature
+R d’application de la loi sur l’organisation du domaine de la nature et du paysage
+
+Date d'adoption
+
+Entrée en vigueur
 
 25.06.2003
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
-Entrée en vigueur
 03.07.2003
+
+28.02.2006
+30.05.2006
+
+28.02.2006
+30.05.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (1, 20)
+2. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1°cons., 1/1 )
