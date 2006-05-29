@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 45"
 title: "Loi générale sur les zones de développement industriel"
 lang: "fr"
-version: "2001-06-02"
-source: "https://www.lexfind.ch/tolv/178116/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/178118/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31675"
 format: "pdf"
 ---
@@ -55,10 +55,10 @@ loi générale sur les zones de développement, du 29 juin 1957;
 b) des conditions particulières applicables au projet présenté, dont le prix du terrain agréé sur la base des prix admis dans la zone concernée.
 Constructions et installations de peu d'importance
 
-2 Si la demande porte sur une construction ou une installation de peu d'importance ou provisoire, le département peut délivrer d'emblée l'autorisation de construire après en avoir, si
-nécessaire, fixé les conditions particulières.(6)
+2 Si la demande porte sur une construction ou une installation de peu d'importance ou provisoire, le département des constructions et des technologies de l'information (7) (ci-après : le
+département) peut délivrer d'emblée l'autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
 Art. 5 (1) Elaboration et approbation des plans et règlements
-1 Le département de l'aménagement, de l'équipement et du logement établit ou fait établir les projets de plan et règlement directeurs, ou les plans localisés de quartier.
+1 Le département du territoire (7) établit ou fait établir les projets de plan et règlement directeurs, ou les plans localisés de quartier.
 2 L'adoption, la modification et l'abrogation des plans et règlement visés à l'alinéa 1 sont soumises à la procédure définie à l'article 6 de la loi générale sur les zones de développement,
 du 29 juin 1957, qui leur est applicable par analogie.
 Art. 6 Participation aux frais
@@ -143,7 +143,7 @@ Les articles 140 et 141 de la loi sur les constructions et les installations div
 et des amendes résultant de bordereaux ou décisions définitifs fondés sur la présente loi.
 Art. 17 Garanties et hypothèque légale
 1 Les restrictions au droit de la propriété découlant de la présente loi et de ses dispositions d'exécution existent sans inscription au registre foncier. Toutefois, il peut en être fait mention
-sur la seule réquisition du département de l'aménagement, de l'équipement et du logement dès l'approbation des plans et règlements directeurs par le Conseil d'Etat.
+sur la seule réquisition du département(7) dès l'approbation des plans et règlements directeurs par le Conseil d'Etat.
 2 Le paiement des taxes d'équipement, des frais résultant des mesures d'office, des amendes et autres prestations prévues par la présente loi ou ses dispositions d'exécution est
 garanti par une hypothèque légale. L'article 142 de la loi sur les constructions et les installations diverses est applicable par analogie.(2)
 Art. 18 Recours
@@ -179,6 +179,7 @@ Entrée en vigueur
 28.04.1994
 10.10.1996
 06.04.2001
+30.05.2006
 
 16.04.1988
 11.06.1988
@@ -186,6 +187,7 @@ Entrée en vigueur
 25.06.1994
 07.12.1996
 02.06.2001
+30.05.2006
 
 Modifications :
 1. n.t. : 2, 4-5, 8/a
@@ -194,5 +196,4 @@ Modifications :
 4. n.t. : dénomination du département (5/1, 17/1)
 5. n.t. : 7 phr. 1
 6. n. : 4/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+7. n.t. : rectification selon 7C/1, B 2 05 (4, 5, 17)
