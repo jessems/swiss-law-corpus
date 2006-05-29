@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 4 19"
 title: "Loi sur la protection générale et l'aménagement des rives de la Versoix"
 lang: "fr"
-version: "2004-01-31"
-source: "https://www.lexfind.ch/tolv/170729/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/170733/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30977"
 format: "pdf"
 ---
 
 Loi sur la protection générale et l'aménagement
 des rives de la Versoix
+(LPRVers)
 
 L 4 19
 
@@ -64,12 +65,11 @@ Les requêtes en autorisation de construire font l'objet d'un préavis, notammen
 commission consultative de la diversité biologique. Dans le périmètre des zones dangereuses dues aux crues délimitées par le plan visé à l'article 2, alinéa 1, la délivrance des
 autorisations de construire peut être subordonnée à des mesures de protection contre les dangers dus aux crues ou à des mesures d'assainissement du site.
 Art. 8 Terres agricoles
-Sauf dérogation accordée par le département de l'intérieur, de l'agriculture, de l'environnement ou convention particulière conclue entre ce département et les exploitants, les terrains
-sis en zone agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture
-respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
+Sauf dérogation accordée par le département du territoire (1) ou convention particulière conclue entre ce département et les exploitants, les terrains sis en zone agricole, compris à
+l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture respectueuse de
+l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
 Art. 9 Frondaisons
-Le cadre végétal doit être sauvegardé. Au besoin, le service des forêts, de la protection de la nature et du paysage peut demander qu'il soit adapté ou complété par des plantations
-d'essences locales.
+Le cadre végétal doit être sauvegardé. Au besoin, le domaine de la nature et du paysage (1) peut demander qu'il soit adapté ou complété par des plantations d'essences locales.
 Art. 10 Zones alluviales
 1 La zone alluviale située dans les secteurs Nos 3, 4 et 5 est régie par les dispositions de l'ordonnance sur la protection des zones alluviales d'importance nationale, du 28 octobre
 1992 (Les Gravines OZA 115).
@@ -77,17 +77,17 @@ Art. 10 Zones alluviales
 3 L'espace de divagation situé dans les secteurs Nos 1 et 2 constitue un espace naturel de liberté pour la rivière. Seules peuvent y être érigées les installations dont l'emplacement est
 imposé par leur destination et qui assurent la sécurité des personnes face aux effets dommageables de l'eau ou qui servent un autre intérêt public prépondérant.
 Art. 11 Zones dangereuses
-1 La zone de danger dû aux crues est régie par les dispositions de l'ordonnance sur l'aménagement des cours d'eau, du 2 novembre 1994 (OACE) et la loi sur les eaux, du 5 juillet
+1 La zone de danger dû aux crues est régie par les dispositions de l'ordonnance sur l'aménagement des cours d'eau, du 2 novembre 1994 (OACE), et la loi sur les eaux, du 5 juillet
 1961.
 2 La zone de glissement est régie par l'article 71A de la loi d'application du code civil et du code des obligations, du 7 mai 1981.
 Art. 12 Restriction du droit de propriété
 Les restrictions du droit de propriété résultant de l'application de la présente loi peuvent faire l'objet d'une mention au registre foncier.
 Art. 13 Recours
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département
-prises en application de la présente loi et de ses dispositions d'exécution.
-2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l'aménagement, de l'équipement et du logement. Ont également qualité pour recourir
-les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à
-l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
+1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département des
+constructions et des technologies de l'information (1) prises en application de la présente loi et de ses dispositions d'exécution.
+2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département des constructions et des technologies de l'information. (1) Ont également qualité pour
+recourir les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions
+relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
 Art. 14 Oppositions
 Les oppositions à la création d'une zone à protéger formées par : la commune de Collex-Bossy, M. et M me René et Danièle Buchmann, M. et M me Michel et Suzy Mezzena ainsi que
 M. Christian Salzmann, Mme Fabienne Brunet, M. et M me Jean-François et Christiane Cohanier, représentés par M e Pierre-Louis Manfrini, avocat, la société Usine Electrique Jean
@@ -95,8 +95,8 @@ Estier SA, la société Sarkos SA et M. Robert Louis Détraz, tous représentés
 Böhler, avocat, MM. Jean-Philippe et Jean Cartier, Mme Helen Maria Eberstark et M. Antonio Mistro, M. et M me Roland et Nathalie Muller, M. et M me Peter et Marinette Doble, tous
 représentés par Me Jean-Marc Siegrist, avocat, sont rejetées, dans la mesure où elles sont recevables, voire devenues sans objet, pour les motifs exposés dans le rapport de la
 commission chargée de l'étude de la présente loi.
-Art. 15 Plan
 
+Art. 15 Plan
 Un exemplaire du plan N o 29206-A-514-541 visé à l'article 2, certifié conforme par la présidence du Grand Conseil est déposé en annexe, aux archives de l'Etat.
 
 RSG
@@ -105,14 +105,19 @@ Intitulé
 
 L 4 19
 
-L sur la protection générale et l'aménagement des rives de la Versoix
-
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+L sur la protection générale et l’aménagement des rives de la Versoix
 
 Date d'adoption
-05.12.2003
 
 Entrée en vigueur
+
+05.12.2003
+
 31.01.2004
+
+30.05.2006
+
+30.05.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 13)
