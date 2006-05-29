@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l'hébergement"
 lang: "fr"
-version: "2001-09-01"
-source: "https://www.lexfind.ch/tolv/173295/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/173296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31228"
 format: "pdf"
 ---
@@ -51,8 +51,8 @@ sont détenues ainsi que du personnel de ces établissements.
 
 Chapitre II Autorisation d'exploiter
 Art. 4 Principe
-1 L'exploitation de tout établissement régi par la présente loi est soumise à l'obtention préalable d'une autorisation d'exploiter délivrée par le département de justice, police et sécurité
-(ci-après : le département).
+1 L'exploitation de tout établissement régi par la présente loi est soumise à l'obtention préalable d'une autorisation d'exploiter délivrée par le département de l'économie et de la
+santé(10) (ci-après : le département).
 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d'établissement, changement d'exploitant ou modification
 des conditions de l'autorisation antérieure.
 3 Elle doit également être requise pour l'exploitation, sur domaine public ou privé, d'une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un
@@ -597,17 +597,20 @@ Entrée en vigueur
 27.01.1989
 04.12.1992
 07.10.1993
-03.12.1993
 
 01.04.1989
 01.09.1993
 16.12.1993
+
+03.12.1993
+
 29.01.1994
 
 Modifications :
 1. n.t. : 3/1c
 2. n. : 49A; n.t. : 74/3
-3. n. : 29/3; n.t. : 17/1F-G, 18/F-G, 29/2, 37, 61/1, 64/1, 71/1b
+3. n. : 29/3;
+n.t. : 17/1F-G, 18/F-G, 29/2, 37, 61/1, 64/1, 71/1b
 4. n. : 85/7;
 n.t. : 43, 48;
 n. : 4/3, 8A, 20A;
@@ -618,8 +621,7 @@ a. : section 1 du chap. V du titre II (39-47), section 2 du chap. V du titre II,
 7. n.t. : 3/1d
 8. a. : titre VII, 80-81
 9. n.t. : 3/1a
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+10. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4)
 
 01.01.1997
 
@@ -628,9 +630,11 @@ Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogatio
 03.10.1997
 11.06.1999
 11.05.2001
+30.05.2006
 
 25.06.1994
 01.01.1996
 01.01.1998
 01.01.2000
 01.09.2001
+30.05.2006
