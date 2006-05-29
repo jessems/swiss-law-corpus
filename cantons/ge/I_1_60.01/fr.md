@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 60.01"
 title: "Règlement d'application de la loi sur le tourisme"
 lang: "fr"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/177620/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31620"
 format: "pdf"
 ---
@@ -24,18 +24,18 @@ arrête :
 
 Titre I Autorités
 Art. 1 Autorité compétente
-L'autorité compétente en matière de tourisme est le département de l'économie, de l'emploi et des affaires extérieures.
+L'autorité compétente en matière de tourisme est le département de l'économie et de la santé. (9)
 Art. 2 Organes de perception
 1 Le département des finances, soit pour lui l'administration fiscale cantonale, est chargé de percevoir la taxe de séjour, la taxe hôtelière et la taxe d'encouragement au tourisme (art. 8,
 20 et 25 de la loi).
-2 Le département de justice, police et sécurité, soit pour lui le service des autorisations et patentes, est chargé de percevoir la taxe additionnelle aux autorisations d'exploiter délivrées
-aux établissements publics (art. 22, al. 1, lettres a et b, de la loi), ainsi que la taxe additionnelle aux patentes pour les distributeurs automatiques basés sur le jeu d'argent (art. 22, al. 1,
-lettre c, de la loi).(3)
+2 Le département de l'économie et de la santé (9), soit pour lui le service des autorisations et patentes, est chargé de percevoir la taxe additionnelle aux autorisations d'exploiter
+délivrées aux établissements publics (art. 22, al. 1, lettres a et b, de la loi), ainsi que la taxe additionnelle aux patentes pour les distributeurs automatiques basés sur le jeu d'argent (art.
+22, al. 1, lettre c, de la loi).(3)
 3 (3)
-4 Le département de justice, police et sécurité, soit pour lui le service des automobiles et de la navigation, est chargé de percevoir la taxe additionnelle à l'impôt sur les véhicules à
-moteur (art. 23 de la loi).
-5 Le département de l'aménagement, de l'équipement et du logement, pour le domaine public cantonal, et les autorités communales compétentes, pour le domaine public communal,
-sont chargés de percevoir la taxe additionnelle afférente aux permissions d'occupation à titre précaire du domaine public (art. 22, alinéa 1, lettre d de la loi).
+4 Le département des institutions, (9) soit pour lui le service des automobiles et de la navigation, est chargé de percevoir la taxe additionnelle à l'impôt sur les véhicules à moteur (art.
+23 de la loi).
+5 Le département des constructions et des technologies de l'information, (9) pour le domaine public cantonal, et les autorités communales compétentes, pour le domaine public
+communal, sont chargés de percevoir la taxe additionnelle afférente aux permissions d'occupation à titre précaire du domaine public (art. 22, alinéa 1, lettre d de la loi).
 
 Titre II Organismes en charge du tourisme
 Chapitre I Fondation pour le tourisme
@@ -466,7 +466,7 @@ Art. 30 Rôle des débiteurs
 Les autorités de perception établissent les rôles des débiteurs des différentes taxes perçues.
 Art. 31 Collaboration
 1 Les autorités de perception collaborent entre elles pour l'établissement et la mise à jour des rôles de débiteurs de taxes.
-2 Le département de justice, police et sécurité remet au département des finances tous les renseignements nécessaires à la création et à la mise à jour des rôles des débiteurs de
+2 Le département de l'économie et de la santé (9) remet au département des finances tous les renseignements nécessaires à la création et à la mise à jour des rôles des débiteurs de
 taxes au sens des articles 15, alinéa 1, 20 et 25 de la loi. Il fournit notamment un duplicata de toutes les nouvelles autorisations d'exploiter délivrées après l'entrée en vigueur de la loi
 pour les catégories d'établissements voués à l'hébergement énumérés à l'article 51 de la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.
 3 En vue de la perception de la taxe d'encouragement au tourisme, les autorités communales de taxation en matière de taxe professionnelle transmettent au département des finances
@@ -549,6 +549,7 @@ Entrée en vigueur
 16.02.2000
 22.11.2000
 21.11.2001
+30.05.2006
 
 16.02.1995
 20.11.1997
@@ -557,6 +558,7 @@ Entrée en vigueur
 01.07.2000
 01.01.2001
 01.01.2002
+30.05.2006
 
 Modifications :
 1. n. : 12/6, 36A;
@@ -569,5 +571,4 @@ n.t. : 8, 12/2-3, 13/2-3, 14, 16/1 phr. 1, 24,
 6. n.t. : 14/2, section 1 du chap. III du titre IV, 16/1a-c, 17/3, 19/2, 20/3, 26/2-4
 7. n.t. : 14/1-2, 26/2-4; a. : 38/1
 8. n.t. : 14/1-2, 26/2-4
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+9. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1, 2, 31)
