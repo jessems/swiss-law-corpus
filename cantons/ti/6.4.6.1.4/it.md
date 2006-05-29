@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2005-12-20"
-source: "https://www.lexfind.ch/tolv/123819/it"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/123822/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -65,11 +65,6 @@ medico-sanitarie (assicurazione di base) per trasporti eﬀettuati da enti membr
 Ticinese Servizi Autoambulanze (FCTSA), Breganzona - 10 dicembre 2002 (BU 2002, 453).
 DE conc. l’accordo tariﬀale con le Organizzazioni di cure e di aiuto a domicilio sussidiate e non sussidiate
 operanti nel Cantone Ticino - 11 febbraio 2003 (BU 2003, 126).
-DE conc. la convenzione e i relativi allegati riguardanti le degenze per cure psichiatriche ospedaliere presso
-la Clinica psichiatrica cantonale (CPC) - 21 gennaio 2003 (BU 2003, 197).
-DE conc. la convenzione e i relativi allegati riguardanti le cure mediche, psichiatriche, psicoterapeutiche,
-farmaceutiche e infermieristiche ambulatoriali presso il Centro abitativo ricreativo e di lavoro (CARL)
-dell’Organizzazione sociopsichiatrica cantonale (OSC) - 21 gennaio 2003 (BU 2003, 201).
 DE conc. la convenzione sottoscritta tra l’Associazione logopedisti della Svizzera italiana (ALOSI), Lumino e
 santésuisse Ticino, Bellinzona - 24 giugno 2003 (BU 2003, 251).
 DE conc. la Convenzione e i relativi allegati, così come l’accordo per il periodo 1° luglio 2000 - 31 dicembre
@@ -94,18 +89,16 @@ Cantone Ticino (OMCT), Rivera e santésuisse Ticino, Bellinzona - 23 dicembre 20
 DE conc. l’accordo cantonale di adesione al TarMed tra l’Ente ospedaliero cantonale (EOC), Bellinzona e
 santésuisse Ticino, Bellinzona, e relativa adesione dell’Organizzazione sociopsichiatrica cantonale (OSC),
 Mendrisio - 23 dicembre 2003 (BU 2003, 498); modifica: 3 febbraio 2004 (BU 2004, 52 e 73).
-
 DE conc. il valore iniziale del punto TarMed per le prestazioni ambulatoriali presso le cliniche private facenti
 parte dell’Associazione cliniche private ticinesi (ACPT) - 23 dicembre 2003 (BU 2004, 2); modiﬁca: 3
 febbraio 2004 (BU 2004, 51).
 DE conc. l’accordo tariﬀale sottoscritto tra la Conferenza cantonale dei servizi di assistenza e cura a
 domicilio (CCSACD) e santésuisse Ticino, Bellinzona - 23 dicembre 2003 (BU 2004, 87).
+
 DE conc. il valore iniziale del punto TarMed per le prestazioni ambulatoriali presso il Cardiocentro Ticino
 (CCT) - 26 maggio 2004 (BU 2004, 237).
 DE conc. la convenzione sottoscritta tra il LAS Laboratorio di analisi speciali chimico-cliniche SA,
 Breganzona e santésuisse Ticino, Bellinzona - 4 maggio 2004 (BU 2004, 265).
-DE conc. l’accordo addizionale sottoscritto tra il Centro Sociosanitario di Vallemaggia, Cevio e santésuisse
-Ticino, Bellinzona - 4 maggio 2004 (BU 2004, 267).
 DE conc. la convenzione e i relativi allegati sottoscritti tra il Consorzio Casa per persone anziane Santa
 Lucia, Arzo e santésuisse Ticino, Bellinzona - 26 maggio 2004 (BU 2004, 283).
 DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti del Centro diurno terapeutico, e i
@@ -140,7 +133,6 @@ DE conc. l’accordo tariﬀale sottoscritto tra il Centro Sociosanitario Casa a
 santésuisse Ticino, Belinzona - 5 luglio 2005 (BU 2005, 286).
 DE conc. la convenzione per la retribuzione delle prestazioni ambulatoriali eseguite presso gli istituti
 dell’Ente ospedaliero cantonale (EOC) ad eccezione di quanto previsto nell’accordo cantonale TarMed,
-
 sottoscritta tra l’EOC e santésuisse Ticino, Bellinzona - 5 luglio 2005 (BU 2005, 291).
 DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Luganese, sede di Moncucco, Lugano e santésuisse
 Ticino, Bellinzona - 5 luglio 2005 (BU 2005, 295).
@@ -148,6 +140,7 @@ DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Luganese SA, sede di
 santésuisse Ticino, Bellinzona - 5 luglio 2005 (BU 2005, 299).
 DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Viarnetto SA, Pregassona e santésuisse Ticino,
 Bellinzona - 5 luglio 2005 (BU 2005, 300).
+
 DE conc. l’accordo tariﬀale sottoscritto tra la Clinica Sant’Anna, Sorengo e santésuisse Ticino, Bellinzona 5 luglio 2005 (BU 2005, 302).
 DE conc. l’accordo tariﬀale sottoscritto tra la Ars Medica Clinic, Gravesano e santésuisse Ticino, Bellinzona
 - 5 luglio 2005 (BU 2005, 307).
@@ -157,5 +150,17 @@ DE conc. la convenzione stipulata tra l’Ente ospedaliero cantonale (EOC) e san
 fatturazione secondo APDRG - 25 ottobre 2005 (BU 2005, 428).
 DE conc. l’accordo tariﬀale sottoscritto tra la Humaine Clinica Santa Chiara SA, Locarno, e santésuisse - 20
 dicembre 2005 (BU 2006, 63).
+DE conc. la convenzione e i relativi allegati per degenze presso la Clinica psichiatrica cantonale
+dell’Organizzazione sociopsichiatrica cantonale, Mendrisio - 30 maggio 2006 (BU 2006, 235).
+DE conc. la convenzione e i relativi allegati per la retribuzione delle prestazioni eseguite presso il Centro
+abitativo ricreativo e di lavoro (CARL) dell’Organizzazione sociopsichiatrica cantonale, Mendrisio - 30
+maggio 2006 (BU 2006, 241).
+DE conc. l’accordo addizionale sottoscritto tra l’Associazione Valmaggese Casa anziani, Centro
+sociosanitario di Vallemaggia, Cevio e santésuisse, per il reparto denominato ad alto contenuto sanitario 30 maggio 2006 (BU 2006, 245).
+DE conc. la convenzione per le cure ambulatoriali prestate agli ospiti del Centro diurno terapeutico, e i
+relativi allegati, sottoscritti tra la Casa per anziani Greina, Bellinzona e santésuisse - 30 maggio 2006 (BU
+2006, 248).
+DE conc. l’accordo addizionale sottoscritto tra il Consorzio Casa per persone anziane Santa Lucia, Arzo e
+santésuisse, per il reparto denominato ad alto contenuto sanitario - 30 maggio 2006 (BU 2006, 253).
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto all’Uﬃcio
 della legislazione e delle pari opportunità a Bellinzona - tel. 091/814.30.10.
