@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.05"
 title: "Règlement d'application de l'ordonnance fédérale relative à l'étude de l'impact sur l'environnement"
 lang: "fr"
-version: "2004-12-21"
-source: "https://www.lexfind.ch/tolv/177596/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/177599/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31618"
 format: "pdf"
 ---
@@ -154,7 +154,7 @@ Art. 18 Suivi des études de l'impact sur l'environnement
 L'autorité compétente s'assure, postérieurement à la mise en service de l'installation, que les mesures d'accompagnement nécessaires à la réalisation du projet ont été réalisées. Au
 besoin, et sur préavis du service spécialisé, elle ordonne les mesures nécessaires.
 
-Chapitre V Dispositions finales
+Chapitre V Dispositions finales et transitoires
 Art. 19 Clause abrogatoire
 L'article 6 (chapitre III) du règlement transitoire de la loi fédérale sur la protection de l'environnement, du 1 er juillet 1987, est abrogé.
 Art. 20 Entrée en vigueur
@@ -179,37 +179,41 @@ Autorité compétente
 
 Fédérale
 
-Contact avec l'autorité fédérale : DAEL,
-direction du génie civil
+Contact avec l'autorité
+fédérale : DCTI, direction du
+génie civil(2)
 
-11.2 * Routes principales qui ont été construites avec Procédure en deux étapes : plan d'aménagement routier (art. 8, loi sur les routes),
-l'aide de la Confédération (art. 12, LF du 22 mars puis approbation (art. 7, loi sur les routes
-1985 concernant l'utilisation du produit des droits
-d'entrée sur les carburants)
+11.2 * Routes principales qui ont été construites avec l'aide Procédure en deux étapes : plan d'aménagement routier (art. 8, loi sur les routes), puis
+de la Confédération (art. 12, LF du 22 mars 1985
+approbation (art. 7, loi sur les routes
+concernant l'utilisation du produit des droits d'entrée
+sur les carburants)
 
-DAEL, direction du génie civil
-(1ere étape), direction de la police des
+DCTI, direction du génie civil
+(1re étape), direction de la
 
-11.3 Autres route à grand débit et autres routes
-principales
+11.3 Autres route à grand débit et autres routes principales Procédure en deux étapes : plan d'aménagement routier (art. 8, loi sur les routes), puis
+approbation (art. 7, loi sur les routes
 
-DAEL, direction du génie civil
-(1ere étape), direction de la police des
+DCTI, direction du génie civil
+(1re étape), direction de la
 
-Procédure en deux étapes : plan d'aménagement routier (art. 8, loi sur les routes),
-puis approbation (art. 7, loi sur les routes
+police des constructions
+(2e étape)(2)
 
-constructions (2e étape)
-
-constructions (2e étape)
-11.4 Parcs de stationnement (terrain ou bâtiment) pour Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les DAEL, direction de l'aménagement
-plus de 300 voitures.
-zones de développement, art. 3, loi sur l'extension des voies de communications)
-(1ere étape), direction de la police des
-puis autorisation de construire, soit demande préalable puis demande définitive en
-constructions (2e étape); ou direction de
-autorisation de construire (art. 5 et 3 LCI)
-la police des constructions
+police des constructions
+(2e étape)(2)
+11.4 Parcs de stationnement (terrain ou bâtiment) pour plus Procédure en deux étapes : soit plan localisé de quartier (art. 3, loi générale sur les zones Conseil d'Etat, DT, direction
+de 300 voitures.
+de développement, art. 3, loi sur l'extension des voies de communications) puis
+et aménagement (1 re étape),
+autorisation de construire, soit demande préalable puis demande définitive en autorisation DCTI, direction de la police
+de construire (art. 5 et 3 LCI)
+des constructions (2e étape);
+ou
+DCTI, direction de la police
+des constructions (1re et 2 e
+étapes)(2)
 12
 
 Trafic ferroviaire
@@ -218,34 +222,33 @@ N°
 
 Type d'installation
 
+12.1 Nouvelles lignes de chemin de fer (art. 4, LF du 20 mars 1998 sur les Chemins de fer fédéraux et art. 5 et 6, LF du 20 décembre 1957
+sur les chemins de fer)
+
 Procédure Autorité compétente
 décisive
-
-12.1 Nouvelles lignes de chemin de fer (art. 4, LF du 20 mars 1998 sur les Chemins de fer fédéraux et art. 5 et 6, LF du 20 décembre
-1957 sur les chemins de fer)
-
 Fédérale
 
-Contact avec l'autorité fédérale :
-DIAE, office des transports et de
-la circulation(1)
+Contact avec l'autorité
+fédérale : DT, office
+cantonal de la mobilité(2)
 
-12.2 Autres installations destinées exclusivement ou essentiellement au trafic ferroviaire (y compris extension de lignes
-Fédérale
-existantes)I. Lorsque le devis excède 40 millions de francs (sauf installations de sécurité) ouII. Lorsqu'elles sont assimilables à l'un
-des types d'installation mentionnés dans la présente annexe
+12.2 Autres installations destinées exclusivement ou essentiellement au trafic ferroviaire (y compris extension de lignes existantes) I. Lorsque Fédérale
+le devis excède 40 millions de francs (sauf installations de sécurité) ouII. Lorsqu'elles sont assimilables à l'un des types d'installation
+mentionnés dans la présente annexe
 
-Contact avec l'autorité fédérale :
-DIAE, office des transports et de
-la circulation(1)
+Contact avec l'autorité
+fédérale : DT, office
 
-12.3 Voies de raccordement (art. 2 LF du 5 octobre 1990 sur les voies de raccordement ferroviaire) lorsque le devis excède 40 millions
-(sauf installations de sécurité)
+12.3 Voies de raccordement (art. 2 LF du 5 octobre 1990 sur les voies de raccordement ferroviaire) lorsque le devis excède 40 millions (sauf Fédérale
+installations de sécurité)
 
-Contact avec l'autorité fédérale :
-DIAE, office des transports et de
-la circulation(1)
+Contact avec l'autorité
+fédérale : DT, office
 
+cantonal de la mobilité(2)
+
+cantonal de la mobilité(2)
 13
 
 Navigation
@@ -256,8 +259,6 @@ Type d'installation
 
 Procédure décisive
 
-Fédérale
-
 Autorité compétente
 
 13.1 Installation portuaire pour les bateaux des
@@ -265,8 +266,8 @@ entreprises publiques de navigation
 
 Fédérale
 
-Contact avec l'autorité fédérale : DAEL, direction
-de la police des constructions
+Contact avec l'autorité fédérale : DCTI, direction de
+la police des constructions(2)
 
 13.2 Ports industriels avec installations fixes de
 chargement et de déchargement
@@ -274,7 +275,7 @@ chargement et de déchargement
 Procédure en deux étapes : demande préalable, puis demande définitive
 en autorisation de construire (art. 5 et 3 LCI)
 
-DAEL, direction de la police des constructions
+DCTI, direction de la police des constructions (2)
 
 13.3 Port de plaisance avec plus de 100 places
 d'amarrage
@@ -282,14 +283,14 @@ d'amarrage
 Procédure en deux étapes : demande préalable, puis demande définitive
 en autorisation de construire (art. 5 et 3 LCI)
 
-DAEL, direction de la police des constructions
+DCTI, direction de la police des constructions (2)
 
 13.4 Voies navigables
 
 Fédérale
 
-Contact avec l'autorité fédérale : DAEL, direction
-de la police des constructions
+Contact avec l'autorité fédérale : DCTI, direction de
+la police des constructions(2)
 
 14
 
@@ -306,19 +307,19 @@ Autorité compétente
 
 Fédérale
 
-Contact avec l'autorité fédérale : DAEL, direction de la police des
-constructions
+Contact avec l'autorité fédérale : DCTI, direction de la police des
+constructions(2)
 
 14.2 Champs d'aviation (héliports exceptés) avec plus de 15 000 mouvements par Fédérale
 an
 
-Contact avec l'autorité fédérale : DAEL, direction de la police des
-constructions
+Contact avec l'autorité fédérale : DCTI, direction de la police des
+constructions(2)
 
 14.3 Héliports avec plus de 1000 mouvements par an
 
-Contact avec l'autorité fédérale : DAEL, direction de la police des
-constructions
+Contact avec l'autorité fédérale : DCTI, direction de la police des
+constructions(2)
 
 14.1 Aéroports
 
@@ -333,33 +334,37 @@ N°
 
 Type d'installation
 
-21.1 Installations destinées à la production d'énergie nucléaire et
-installations destinées à la production de combustibles
-
 Procédure décisive
 
 Autorité compétente
 
-Fédérale
+21.1 Installations destinées à la production d'énergie nucléaire et Fédérale
+installations destinées à la production de combustibles
 
 Contact avec l'autorité fédérale : Conseil d'Etat
 
-21.2 * Installations thermiques destinées à la production d'énergie, Autorisation de construire
-d'une puissance supérieure à 100 MWth
+21.2 * Installations thermiques destinées à la production
+d'énergie, d'une puissance supérieure à 100 MWth
 
-DAEL, direction de la police des constructions
+Autorisation de construire
+
+DCTI, direction de la police des constructions (2)
 
 21.3 * Centrales à accumulation et centrales au fil de l'eau ainsi
+que centrales à pompage-turbinage d'une puissance à 3
+MW
+
 Procédure en deux étapes : concession (art. 31, loi sur les
-que centrales à pompage-turbinage d'une puissance à 3 MW eaux, art. 16, loi sur le domaine public), puis autorisation de
+eaux, art. 16, loi sur le domaine public), puis autorisation de
 construire
 
-Conseil d'Etat (DIAE, direction du domaine de
+Conseil d'Etat, DT, direction du domaine de l'eau, puis
+DCTI, direction de la police des constructions (2e
+étape)(2)
 
-21.4 Installation géothermique (y compris celles qui exploitent la
-Permission (art. 46, loi sur les eaux)
-chaleur des eaux souterraines) d'une puissance supérieure à
-5 MW
+21.4 Installation géothermique (y compris celles qui exploitent la Permission (art. 46, loi sur les eaux)
+chaleur des eaux souterraines) d'une puissance supérieure
+à 5 MW
 
 Conseil d'Etat
 
@@ -368,16 +373,21 @@ charbon
 
 Autorisation de construire
 
-DAEL, direction de la police des constructions
+DCTI, direction de la police des constructions (2)
 
 21.6 * Raffineries de pétrole
 
 Autorisation de construire
 
-DAEL, direction de la police des constructions
+DCTI, direction de la police des constructions (2)
 
-21.7 Installations destinées à l'extraction de pétrole, du gaz naturel Concession (art. 3, loi sur les mines)
-ou du charbon
+21.7 Installations destinées à l'extraction de pétrole, du gaz
+naturel ou du charbon
+
+Concession (art. 3, loi sur les mines)
+
+Conseil d'Etat, DT, service cantonal de géologie (2)
+
 22
 
 Transport et stockage d'énergie
@@ -386,41 +396,33 @@ N°
 
 Type d'installation
 
-l'eau), direction de la police des constructions (2 e
-étape)(1)
-
-Conseil d'Etat, DIAE, service cantonal de géologie
-
 Procédure
 décisive
 
+22.1 Conduites au sens de l'article 1 er LF du 4 octobre 1963 sur les installations de transport par conduite de combustibles Fédérale
+ou carburant liquides ou gazeux, lorsque leur construction et leur exploitation sont soumises à concession
+
 Autorité compétente
-
-Fédérale
-
-Contact avec l'autorité fédérale : DAEL,
-direction de la police des constructions
+Contact avec l'autorité fédérale : DCTI,
+direction de la police des constructions(2)
 
 22.2 Lignes aériennes à haute tension et câbles à haute tension enterrés, dimensionnés pour 220 kV ou plus
 
 Fédérale
 
-Contact avec l'autorité fédérale : DAEL,
-direction de la police des constructions
+Contact avec l'autorité fédérale : DCTI,
+direction de la police des constructions(2)
 
 22.3 Réservoirs destinés au stockage de gaz, de combustibles ou de carburants, d'une capacité supérieure, en conditions
 normales, à 50 000 m 3 de gaz ou 5000 m 3 de liquide
 
-Autorisation DAEL, direction de la police des
-de construire constructions
+Autorisation DCTI, direction de la police des
+de construire constructions(2)
 
 22.4 Entrepôts à charbon d'une capacité supérieure à 50 000 m 3
 
-Autorisation DAEL, direction de la police des
-de construire constructions
-
-22.1 Conduites au sens de l'article 1 er LF du 4 octobre 1963 sur les installations de transport par conduite de combustibles
-ou carburant liquides ou gazeux, lorsque leur construction et leur exploitation sont soumises à concession
+Autorisation DCTI, direction de la police des
+de construire constructions(2)
 
 3 CONSTRUCTIONS HYDRAULIQUES
 30
@@ -437,30 +439,32 @@ Autorité
 compétente
 
 30.1 Ouvrages de régularisation du niveau ou de l'écoulement des eaux Concession (art. 13, Acte intercantonal concernant la correction et la régularisation de
-Conseil d'Etat
-de lacs naturels d'une superficie moyenne supérieure à 0,5 km2 , et l'écoulement des eaux du lac Léman entre les cantons de Genève, de Vaud et du Valais, (DIAE, direction
-art. 4, règlement sur la manoeuvre de l'ouvrage de régularisation du niveau du lac Léman du domaine de
+de lacs naturels d'une superficie moyenne supérieure à 0,5 km2 , et l'écoulement des eaux du lac Léman entre les cantons de Genève, de Vaud et du Valais,
+art. 4, règlement sur la manoeuvre de l'ouvrage de régularisation du niveau du lac Léman
 prescriptions relatives au fonctionnement
 à Genève)
-l'eau)(1)
+
+Conseil d'Etat
+(DT, direction du
+domaine de
+l'eau)(2)
+
 30.2 Mesures d'aménagement hydraulique, telles que : endiguements,
-corrections, construction d'installations de rétention des matériaux
-charriés ou des crues, lorsque le devis excède 15 millions de
-francs
-
 Approbation (art. 14, loi sur les eaux)
+corrections, construction d'installations de rétention des matériaux
+charriés ou des crues, lorsque le devis excède 15 millions de francs
 
-DAEL, direction
+DCTI, direction
 de la police des
-constructions
+constructions(2)
 
 30.3 Déchargements de plus de 10 000m3 de matériaux dans des lacs
 
 Autorisation (art. 28, lettre c, loi sur les eaux)
 
-DAEL, direction
+DCTI, direction
 de la police des
-constructions
+constructions(2)
 
 30.4 Extraction de plus de 50 000 m 3 par an de gravier, de sable ou
 
@@ -499,32 +503,34 @@ fédérale : Conseil d'Etat
 Autorisation d'exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DIAE, service cantonal de
-gestion des déchets
+DT, service cantonal de
+gestion des déchets(2)
 
 40.4 Décharges contrôlées pour matériaux inertes d'un volume de plus de 500 000 m 3
 
 Plan d'extraction (art. 6, loi sur les gravières) ou
 subsidiairement autorisation d'exploiter une gravière
 
-DIAE, service cantonal de
-géologie
+DT, service cantonal de
+géologie (2)
+
+40.1 Entrepôts destinés au stockage définitif de déchets radioactifs
 
 40.5 Décharges contrôlées bioactives
 
 Autorisation d'exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DIAE, service cantonal de
-gestion des déchets
+DT, service cantonal de
+gestion des déchets(2)
 
 40.6 Décharges contrôlées pour résidus stabilisés
 
 Autorisation d'exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DIAE, service cantonal de
-gestion des déchets
+DT, service cantonal de
+gestion des déchets(2)
 
 40.7 Installations destinées au tri, au traitement, au recyclage ou à l'incinération de déchets,
 d'une capacité supérieure à 1000 t par an
@@ -532,8 +538,8 @@ d'une capacité supérieure à 1000 t par an
 Autorisation d'exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DIAE, service cantonal de
-gestion des déchets
+DT, service cantonal de
+gestion des déchets(2)
 
 40.8 Entrepôts provisoires pour plus de 1000 t de déchets spéciaux sous forme liquide ou
 plus de 5000 t de déchets spéciaux sous forme solide ou boueuse
@@ -541,16 +547,16 @@ plus de 5000 t de déchets spéciaux sous forme solide ou boueuse
 Autorisation d'exploiter (art. 19, loi sur la gestion des
 déchets)
 
-DIAE, service cantonal de
-gestion des déchets
+DT, service cantonal de
+gestion des déchets(2)
 
-40.1 Entrepôts destinés au stockage définitif de déchets radioactifs
+40.9 Installations d'épuration des eaux usées d'une capacité supérieure à 20 000
+équivalents-habitants
 
-40.9 Installations d'épuration des eaux usées d'une capacité supérieure à 20 000 équivalents- Autorisation de construire
-habitants
+Autorisation de construire
 
-DAEL, direction de la
-police des constructions
+DCTI, direction de la police
+des constructions (2)
 
 5 CONSTRUCTIONS ET INSTALLATIONS MILITAIRES
 50
@@ -570,38 +576,38 @@ Autorité compétente
 
 Fédérale
 
-Contact avec l'autorité fédérale : DAEL, direction de la
-police des constructions
+Contact avec l'autorité fédérale : DCTI, direction de la police
+des constructions (2)
 
 50.2 Parcs des automobiles de l'armée
 
 Fédérale
 
-Contact avec l'autorité fédérale : DAEL, direction de la
-police des constructions
+Contact avec l'autorité fédérale : DCTI, direction de la police
+des constructions (2)
 
 50.3 Aérodromes militaires
 
 Fédérale
 
-Contact avec l'autorité fédérale : DAEL, direction de la
-police des constructions
+Contact avec l'autorité fédérale : DCTI, direction de la police
+des constructions (2)
 
 50.4 Installations appartenant à l'armée et qui sont assimilables à l'un des types d'installation
 mentionnés dans la présente annexe
 
 Fédérale
 
-Contact avec l'autorité fédérale : DAEL, direction de la
-police des constructions
+Contact avec l'autorité fédérale : DCTI, direction de la police
+des constructions (2)
 
 50.5 Installations de tir à 300 m avec plus de 15 cibles
 
 Autorisation de
 construire
 
-Contact avec l'autorité fédérale : DAEL, direction de la
-police des constructions
+Contact avec l'autorité fédérale : DCTI, direction de la police
+des constructions (2)
 
 6 SPORT, TOURISME ET LOISIRS
 60
@@ -620,61 +626,52 @@ Autorité compétente
 
 Fédérale
 
-Contact avec l'autorité fédérale : DIAE,
-office des transports et de la circulation(1)
+Contact avec l'autorité fédérale : DT, office
+cantonal de la mobilité(2)
 
 60.2 Pistes pour véhicules motorisés destinées à des Procédure en deux étapes : plan localisé de quartier (art. 3, loi générale sur les
+DCTI, direction de l'aménagement
 manifestations sportives
-zones de développement, art. 3, loi sur l'extension des voies de communications),
+zones de développement, art. 3, loi sur l'extension des voies de communications), (1re étape), direction de la police des
 puis autorisation de construire
-
-DAEL, direction de l'aménagement
-(1ere étape), direction de la police des
-
+constructions (2e étape)(2)
 60.3 Pistes skiables
 
--
+—
 
--
+—
 
 60.4 Canons à neige, si la surface destinée à être
 enneigée est supérieure à 5 ha
 
--
+—
 
--
+—
 
 60.5 Stade comprenant des tribunes fixes pour plus
 de 20 000 spectateurs
 
 Procédure en deux étapes : plan localisé de quartier (art. 3, loi générale sur les
-zones de développement, art. 3, loi sur l'extension des voies de communications),
+DT, direction de l'aménagement (1 re étape),
+zones de développement, art. 3, loi sur l'extension des voies de communications), DCTI, direction de la police des
 puis autorisation de construire
-
-DAEL, direction de l'aménagement
-(1ere étape), direction de la police des
+constructions (2e étape)(2)
 
 60.6 Parcs d'attractions d'une superficie supérieure à Procédure en deux étapes : plan localisé de quartier (art. 3, loi générale sur les
-zones de développement, art. 3, loi sur l'extension des voies de communications),
-75 000 m 2 ou d'une capacité de plus de 4000
-puis autorisation de construire
+DT, direction de l'aménagement (1 re étape),
+75 000 m 2 ou d'une capacité de plus de 4000 zones de développement, art. 3, loi sur l'extension des voies de communications), DCTI, direction de la police des
+puis
+autorisation
+de
+construire
 visiteurs par jour
-
-DAEL, direction de l'aménagement
-(1ere étape), direction de la police des
-
+constructions (2e étape)(2)
 60.7 Terrain de golf de neuf trous et plus
-
-DAEL, direction de la police des
-constructions
 
 Autorisation de construire
 
-constructions (2e étape)
-
-constructions (2e étape)
-
-constructions (2e étape)
+DCTI, direction de la police des
+constructions(2)
 
 7 INDUSTRIE
 70
@@ -691,123 +688,110 @@ compétente
 
 70.1 * Usines d'aluminium
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
 70.2 Aciéries
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
 70.3 Usines de métaux non ferreux
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
 70.4 Installations destinées au prétraitement et à la fonte de ferraille et de vieux métaux
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
-70.5 Installations pour la synthèse des produits chimiques, d'une surface d'exploitation supérieure à 5000 m 2 ou d'une capacité de production supérieure Autorisation DAEL,
+70.5 Installations pour la synthèse des produits chimiques, d'une surface d'exploitation supérieure à 5000 m 2 ou d'une capacité de production
+supérieure à 1000 t an
+
+Autorisation DCTI, direction
 de
-direction de
-à 1000 t an
-construire la police des
-constructions
+de la police des
+construire constructions(2)
+
 70.6 Installations pour la transformation des produits chimiques, d'une surface d'exploitation supérieure à 5000 m 2 ou d'une capacité de production
 supérieure à 1000 t an
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
 70.7 Entrepôts destinés au stockage des produits chimiques, d'une capacité utile supérieure à 1000 t
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
 70.8 Fabriques d'explosifs et fabriques de munitions
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
 70.9 Abattoirs et boucheries en gros d'une capacité de production supérieure à 5000 t par an
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
 70.10 Cimenteries
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
 70.11 Verreries d'une capacité de production supérieure à 30 000 t par an
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
 70.12 Fabriques de cellulose d'une capacité de production supérieure à 50 000 t par an
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
 70.13 Installations destinées à l'extraction et à la transformation de l'amiante et de matériaux contenant de l'amiante
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
 70.14 Usines fabriquant des panneaux d'aggloméré
 
-Autorisation DAEL,
+Autorisation DCTI, direction
 de
-direction de
-construire la police des
-constructions
+de la police des
+construire constructions(2)
 
-70.15 Installations dont le débit massique de gaz non épurés (en cas de non fonctionnement du système d'épuration des fumées) dépasse, en situation
-Autorisation DAEL,
-d'exploitation à pleine charge, les limites d'émissions prévues par l'ordonnance sur la protection de l'air de :a) plus de vingt fois pour les substances de
-direction de
-consignées au chiffre 5 de l'annexe 1, oub) plus de cent fois pour les autres substances consignées dans l'annexe 1
-construire la police des
-constructions
-
+70.15 Installations dont le débit massique de gaz non épurés (en cas de non fonctionnement du système d'épuration des fumées) dépasse, en situation Autorisation DCTI, direction
+d'exploitation à pleine charge, les limites d'émissions prévues par l'ordonnance sur la protection de l'air de :a) plus de vingt fois pour les
+de
+de la police des
+substances consignées au chiffre 5 de l'annexe 1, oub) plus de cent fois pour les autres substances consignées dans l'annexe 1
+construire constructions(2)
 8 AUTRES INSTALLATIONS
 80
 
@@ -819,89 +803,104 @@ Type d'installation
 
 Procédure décisive
 
-Autorité compétente
+Autorité
+compétente
 
-80.1 Améliorations foncières générales, c'est-à-dire remaniements parcellaires touchant
+80.1 Améliorations foncières générales, c'est-à-dire remaniements parcellaires touchant plus de
 Approbation (loi sur les améliorations foncières)
-plus de 400 ha de terrain, ou accompagnés de mesures techniques à des fins
-agricoles, telles l'irrigation ou le drainage de terres agricoles d'une superficie
-supérieure à 20 ha, ou accompagnées de modifications de terrain supérieures à 5 ha,
-ainsi que projets généraux de desserte agricole concernant une zone supérieure à
-400 ha
+400 ha de terrain, ou accompagnés de mesures techniques à des fins agricoles, telles
+l'irrigation ou le drainage de terres agricoles d'une superficie supérieure à 20 ha, ou
+accompagnées de modifications de terrain supérieures à 5 ha, ainsi que projets généraux de
+desserte agricole concernant une zone supérieure à 400 ha
 
-Conseil d'Etat (DIAE, service
-de l'agriculture)
+Conseil d'Etat
+(DT, service de
+l'agriculture)(2)
 
-80.2 Projets généraux de remaniement parcellaire forestier et projets généraux de
-desserte forestière concernant une zone supérieure à 400 ha (selon le périmètre
-délimité dans l'étude préliminaire)
+80.2 Projets généraux de remaniement parcellaire forestier et projets généraux de desserte
+forestière concernant une zone supérieure à 400 ha (selon le périmètre délimité dans l'étude
+préliminaire)
 
 Approbation (loi sur les améliorations foncières)
 
-Conseil d'Etat (DIAE, service
-de l'agriculture)
+Conseil d'Etat
+(DT, service de
+l'agriculture)(2)
 
-80.3 Gravières, sablières, carrières et autres exploitations d'extraction de matériaux non
-utilisés à des productions d'énergie, d'un volume global d'exploitation supérieur à
-300 000 m3
+80.3 Gravières, sablières, carrières et autres exploitations d'extraction de matériaux non utilisés à
+des productions d'énergie, d'un volume global d'exploitation supérieur à 300 000 m 3
 
-Plan d'extraction (art. 6, loi sur les gravières et exploitations DIAE, service cantonal de
+Plan d'extraction (art. 6, loi sur les gravières et exploitations
 assimilées)
-géologie
 
-80.4 Installations destinées à l'élevage d'animaux de rente, comprenant plus de : I. 125
-Autorisation de construire
-places pour le gros bétail (étables d'alpage exceptées) ouII. 100 places pour les
-veaux à l'engrais ouIII. 75 places pour les truies mères ou IV. 500 places pour porcs à
-l'engrais ouV. 6000 places pour poules pondeuses ouVI. 6000 places pour poulets à
-l'engrais ouVII. 1500 places pour dindes à l'engrais
+DT, service
+cantonal de
+géologie (2)
 
-DAEL, direction de la police
-des constructions
+80.4 Installations destinées à l'élevage d'animaux de rente, comprenant plus de : I. 125 places pour Autorisation de construire
+le gros bétail (étables d'alpage exceptées) ouII. 100 places pour les veaux à l'engrais
+ouIII. 75 places pour les truies mères ou IV. 500 places pour porcs à l'engrais ou V. 6000
+places pour poules pondeuses ouVI. 6000 places pour poulets à l'engrais ou VII. 1500 places
+pour dindes à l'engrais
+
+DCTI, direction
+de la police des
+constructions(2)
 
 80.5 Centres commerciaux d'une surface de vente supérieure à 5000 m 2
 
-DAEL, direction de
-l'aménagement (1 ere étape),
+Conseil d'Etat,
+DT, direction de
+l'aménagement
+(1re étape),
 
-Procédure en deux étapes : soit plan localisé de quartier
-(art. 3, loi générale sur les zones de développement, art. 3,
-loi sur l'extension des voies de communications) puis
-autorisation de construire, soit demande préalable puis
-demande définitive en autorisation de construire (art. 5 et 3
-LCI)
+Procédure en deux étapes : soit plan localisé de quartier (art. 3,
+loi générale sur les zones de développement, art. 3, loi sur
+l'extension des voies de communications) puis autorisation de
+construire, soit demande préalable puis demande définitive en
+autorisation de construire (art. 5 et 3 LCI)
 
-direction de la police des
-constructions (2e étape), ou
-direction de la police des
+DCTI direction
+de la police des
 constructions
+(2e étape), ou
+DCTI, direction
+de la police des
+constructions
+(1re et
+2 e étapes)
 
-80.6 Places de transbordement des marchandises et centres de distribution, disposant
-d'une surface de stockage supérieure à 20 000 m 2
+80.6 Places de transbordement des marchandises et centres de distribution, disposant d'une
+surface de stockage supérieure à 20 000 m2
 
-Procédure en deux étapes : demande préalable, puis
-DAEL, direction de la police
-demande définitive en autorisation de construire (art. 5 et 3 des constructions
-LCI)
+Procédure en deux étapes : demande préalable, puis demande
+définitive en autorisation de construire (art. 5 et 3 LCI)
 
-80.7 Installations fixes de radiocommunications (uniquement les équipements de
-transmission) d'une puissance de 500 kW ou plus
+DCTI, direction
+de la police des
+constructions(2)
+
+80.7 Installations fixes de radiocommunications (uniquement les équipements de transmission)
+d'une puissance de 500 kW ou plus
 
 Autorisation de construire
 
-DAEL, direction de la police
-des constructions
+DCTI, direction
+de la police des
+constructions(2)
 
-80.8 Entreprises dans lesquelles une activité impliquant des organismes génétiquement
-modifiés ou pathogènes des classes 3 ou 4 au sens de l'ordonnance fédérale du 25
-août 1999 sur l'utilisation confinées doit être réalisée
+80.8 Entreprises dans lesquelles une activité impliquant des organismes génétiquement modifiés
+ou pathogènes des classes 3 ou 4 au sens de l'ordonnance fédérale du 25 août 1999 sur
+l'utilisation confinées doit être réalisée
 
-Approbation des plans (art. 3 Loi d'application de la loi
-fédérale sur le travail)
+Approbation des plans (art. 3 Loi d'application de la loi fédérale
+sur le travail)
 
-DEEE, office cantonal de
-l'inspection et des relations
-du travail
+DSE, office
+cantonal de
+l'inspection et
+des relations du
+travail (2)
 
 RSG
 
@@ -922,12 +921,13 @@ Entrée en vigueur
 02.03.2001
 11.04.2001
 13.12.2004
+30.05.2006
 
+—
 01.01.2002
 21.12.2004
+30.05.2006
 
 Modifications et commentaires
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
--
