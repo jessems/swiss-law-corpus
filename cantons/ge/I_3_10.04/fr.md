@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 10.04"
 title: "Règlement relatif au contrôle des appareils automatiques"
 lang: "fr"
-version: "1994-01-01"
-source: "https://www.lexfind.ch/tolv/171499/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/171500/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31042"
 format: "pdf"
 ---
@@ -32,8 +32,8 @@ b) pour les jeux électriques, les règles rédigées en français, sauf les cas
 partie;(3)
 c) les conditions requises pour obtenir le cas échéant une ou plusieurs parties gratuites. (3)
 Art. 3 (3)
-1 Tout transfert d'un appareil automatique, d'un lieu d'exploitation dans un autre, doit être immédiatement communiqué au département de justice, police et sécurité qui le mentionne sur
-la patente et perçoit un émolument de 5 F pour chaque opération.
+1 Tout transfert d'un appareil automatique, d'un lieu d'exploitation dans un autre, doit être immédiatement communiqué au département de l'économie et de la santé (9) qui le mentionne
+sur la patente et perçoit un émolument de 5 F pour chaque opération.
 2 L'exploitant qui veut effectuer un échange de jeux entre deux établissements, pour lesquels il possède déjà les patentes, est dispensé de cette obligation.
 Art. 3A (3)
 Sont réservées les dispositions relatives à la perception du droit des pauvres sur les appareils de jeux autorisés. En cas de non-paiement de cette taxe, la patente peut être
@@ -53,28 +53,30 @@ I 3 10.04
 
 R relatif au contrôle des appareils automatiques
 
+24.10.1952
+
 Date d'adoption
+
+01.01.1953
 
 Entrée en vigueur
 
-24.10.1952
-
-01.01.1953
+1. n.t. : 3/1
+2. n.t. :1°cons.
+3. n. : 2/c, 3A-3B; n.t. : 1/2, 2/b, 3
+4. n.t. : dénomination du département (3/1)
+5. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (3)
 
 11.07.1979
 12.12.1983
 30.09.1991
 22.12.1993
+30.05.2006
 
 19.07.1979
 01.01.1984
 10.10.1991
 01.01.1994
+30.05.2006
 
 Modifications :
-1. n.t. : 3/1
-2. n.t. :1°cons.
-3. n. : 2/c, 3A-3B; n.t. : 1/2, 2/b, 3
-4. n.t. : dénomination du département (3/1)
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
