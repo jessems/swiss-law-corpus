@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 05"
 title: "Loi sur les spectacles et les divertissements"
 lang: "fr"
-version: "2003-08-23"
-source: "https://www.lexfind.ch/tolv/175857/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/175861/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31460"
 format: "pdf"
 ---
@@ -54,7 +54,8 @@ de 16 ans.
 
 Chapitre II Salons de jeux
 Art. 8 Principe
-1 L'exploitation d'un salon de jeux est soumise à l'obtention préalable d'une autorisation d'exploiter, délivrée par le département de justice, police et sécurité (ci-après : le département).
+1 L'exploitation d'un salon de jeux est soumise à l'obtention préalable d'une autorisation d'exploiter, délivrée par le département de l'économie et de la santé (4) (ci-après : le
+département).
 2 Cette autorisation doit être requise lors de chaque création, agrandissement ou transformation, changement d'exploitant ou lors de toute autre modification des conditions stipulées
 dans l'autorisation en vigueur.
 Art. 9 Conditions personnelles
@@ -103,10 +104,10 @@ troubles graves de l'ordre public.
 2 Le département de l'instruction publique peut fixer une limite d'âge ou d'autres conditions à l'admission de mineurs lorsqu'un spectacle ou un divertissement est susceptible de porter
 atteinte à leur développement physique ou psychique. Sont réservées les dispositions relatives au cinéma et aux bals.
 Art. 19 Lieu de déroulement
-1 Les spectacles et les divertissements se déroulent dans une salle autorisée, au sens de la présente loi, ou, à défaut, dans une salle agréée par le département de l'aménagement, de
-l'équipement et du logement.
+1 Les spectacles et les divertissements se déroulent dans une salle autorisée, au sens de la présente loi, ou, à défaut, dans une salle agréée par le département des constructions et
+des technologies de l'information.(4)
 2 Les spectacles peuvent également avoir lieu dans des installations particulières, telles que stades, chapiteaux ou estrades élevées en plein air, à condition qu'elles aient été agréées
-par le département de l'aménagement, de l'équipement et du logement.
+par le département des constructions et des technologies de l'information.(4)
 3 Le département peut exiger que les lieux de spectacles ou de divertissements disposent d'une dotation en personnel suffisante pour assurer une prévention efficace des incendies et
 soient au bénéfice d'une assurance-responsabilité civile offrant une couverture adéquate.
 Art. 20 Heures d'exploitation
@@ -264,11 +265,14 @@ Entrée en vigueur
 01.01.2000
 23.08.2003
 
+30.05.2006
+
+30.05.2006
+
 Modifications :
 1. n.t. : dénomination du département (8/1, 19/1-2)
 2. a. : titre VI, 39-40
 3. n. : 33A;
 n.t. : 9/a, 17, 22/1, 33/1, 38, 41;
 a. : chap. III du titre II, 16, 32
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+4. n.t. : rectification selon 7C/1, B 2 05 (8, 19)
