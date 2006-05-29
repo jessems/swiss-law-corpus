@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "J 5 03.06"
 title: "Règlement instituant une commission cantonale de la famille"
 lang: "fr"
-version: "2000-09-01"
-source: "https://www.lexfind.ch/tolv/176920/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/176923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31553"
 format: "pdf"
 ---
 
 Règlement instituant une commission cantonale
 de la famille
+(RComFam)
 
 J 5 03.06
 
@@ -33,12 +34,11 @@ d) de donner des avis et de formuler des propositions sur toutes les questions g
 Art. 3 Composition
 1 La commission se compose de la manière suivante :
 a) 1 président n'appartenant pas aux cadres de l'administration cantonale genevoise;
-b) 5 représentants de l'administration cantonale, soit :
-- 1 représentant du département des finances,
+b) 4 représentants de l'administration cantonale, (2) soit :
 - 1 représentant du département de l'instruction publique,
-- 1 représentant du département de justice, police et sécurité,
-- 1 représentant du département de l'aménagement, de l'équipement et du logement,
-- 1 représentant du département de l'action sociale et de la santé;
+- 1 représentant du département des institutions, (2)
+- 1 représentant du département des constructions et des technologies de l'information, (2)
+- 1 représentant du département de la solidarité et de l'emploi; (2)
 c) 3 représentants de l'Association des communes genevoises, dont 1 désigné par la Ville de Genève;
 d) 6 représentants des associations privées travaillant dans le domaine de la politique familiale;
 e) 3 experts actifs dans les domaines de l'éducation, de la santé, de l'économie ou de la sociologie familiale.
@@ -54,7 +54,7 @@ consultative.
 Art. 5 Rapports
 La commission présente un rapport annuel et, en cas de besoin, des rapports particuliers au Conseil d'Etat, spontanément ou sur mandat.
 Art. 6 Budget
-Le budget de fonctionnement de la commission est inscrit au budget du département de l'action sociale et de la santé.
+Le budget de fonctionnement de la commission est inscrit au budget du département de la solidarité et de l'emploi. (2)
 Art. 7 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2000.
 Art. 8 Disposition transitoire
@@ -68,12 +68,20 @@ J 5 03.06
 
 R instituant une commission cantonale de la famille
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date d'adoption
-26.07.2000
 
 Entrée en vigueur
+
+26.07.2000
+
 01.09.2000
+
+01.03.2006
+30.05.2006
+
+09.03.2006
+30.05.2006
+
+Modifications :
+1. n.t. : 3/1b, 6
+2. n.t. : rectification selon 7C/1, B 2 05 (3, 6)
