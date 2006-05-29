@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 60.02"
 title: "Règlement instituant des mesures d'application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "1995-01-19"
-source: "https://www.lexfind.ch/tolv/171337/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/171341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31026"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement instituant des mesures d'application
 de la loi fédérale sur les chemins pour piétons et
 les chemins de randonnée pédestre
+(RaLCPR)
 
 L 1 60.02
 
@@ -25,8 +26,8 @@ leurs gouvernements, de désigner les services qui s'occupent des chemins pour p
 chemins,
 arrête :
 Article unique
-1 La direction de l'aménagement du département de l'aménagement, de l'équipement et du logement est le service technique compétent pour s'occuper, au sens de l'article 13 de la loi
-fédérale sur les chemins de randonnée pédestre, du 4 octobre 1985, des chemins pour piétons et des chemins de randonnée pédestre.
+1 La direction de l'aménagement du département du territoire (1) est le service technique compétent pour s'occuper, au sens de l'article 13 de la loi fédérale sur les chemins de
+randonnée pédestre, du 4 octobre 1985, des chemins pour piétons et des chemins de randonnée pédestre.
 2 En attendant l'entrée en vigueur des plans prescrits par la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, sont reconnus comme assujettis
 provisoirement à cette loi les réseaux de chemins pour piétons et de randonnée pédestre sis sur le territoire du canton de Genève et désignés par les cartes suivantes :
 a) 260 / Saint-Cergue; La Dôle-La Côte FSTP 1:50 000 (1985/1989);
@@ -40,13 +41,16 @@ Date d'adoption Entrée en vigueur
 
 L 1 60.02
 
-R instituant des mesures d'application de la loi fédérale sur les chemins pour piétons et les chemins
+R instituant des mesures d’application de la loi fédérale sur les chemins pour piétons et les chemins
 de randonnée pédestre
 
 11.01.1995
 
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 19.01.1995
+
+30.05.2006
+
+30.05.2006
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (article unique)
