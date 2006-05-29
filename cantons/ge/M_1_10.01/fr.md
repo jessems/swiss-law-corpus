@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "M 1 10.01"
 title: "Règlement d'exécution de la loi d'application de la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/169551/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/169554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30866"
 format: "pdf"
 ---
 
 Règlement d'exécution de la loi d'application de
 la loi fédérale sur le droit foncier rural
+(RaLDFR)
 
 M 1 10.01
 
@@ -22,9 +23,9 @@ Le CONSEIL D'ETAT de la République et canton de Genève,
 arrête :
 
 Chapitre I Autorités compétentes
-Art. 1 Département de l'intérieur, de l'agriculture et de l'environnement
-Le département de l'intérieur, de l'agriculture et de l'environnement, soit pour lui le service de l'agriculture (ci-après : le service), est désigné en qualité d'autorité cantonale de
-surveillance, pour l'application de la législation sur le droit foncier rural.
+Art. 1 Département du territoire(5)
+Le département du territoire,(5) soit pour lui le service de l'agriculture (ci‑après : le service), est désigné en qualité d'autorité cantonale de surveillance, pour l'application de la législation
+sur le droit foncier rural.
 Art. 2 Commission foncière agricole
 1 La commission foncière agricole (ci-après : la commission) est composée de :
 Composition
@@ -45,7 +46,7 @@ Art. 3 Compétences du géomètre
 l'article 86, alinéa 1, lettre a, de la loi fédérale sur le droit foncier rural, du 4 octobre 1991 (ci-après : loi fédérale).
 2 Les tableaux de mutation sont déposés auprès du service. Les dossiers relevant de la compétence de la commission sont transmis à cette dernière.
 3 Le géomètre indique la zone dans laquelle l'immeuble concerné est situé.
-4 En cas de doute, il requiert la délivrance de l'attestation nécessaire auprès du département de l'aménagement, de l'équipement et du logement.
+4 En cas de doute, il requiert la délivrance de l'attestation nécessaire auprès de la division de l'aménagement du territoire. (5)
 Art. 4 Décision de la commission
 La commission adresse sa décision au géomètre et en transmet une copie au service.
 
@@ -55,7 +56,7 @@ Art. 5 Compétences du notaire
 alinéa 1, lettre a, de la loi fédérale.
 2 Il transmet le dossier au secrétariat de la commission.
 3 Il atteste que l'immeuble concerné est situé en zone agricole.
-4 En cas de doute, il requiert la délivrance de l'attestation nécessaire auprès du département de l'aménagement, de l'équipement et du logement.
+4 En cas de doute, il requiert la délivrance de l'attestation nécessaire auprès de la division de l'aménagement du territoire. (5)
 5 Si le notaire peut attester, au vu des pièces déposées à son étude, que l'acquéreur est au bénéfice des exceptions précisées à l'article 62 de la loi fédérale, il dépose son acte au
 registre foncier sans requérir d'autorisation.
 Art. 6 Contenu du dossier
@@ -92,9 +93,9 @@ soumis ou n'est pas soumis à la loi fédérale.
 Art. 10A(2) Immeubles situés en zone de développement
 1 Le notaire peut constater qu'une transaction portant sur un immeuble situé en zone de développement, dont la zone ordinaire est agricole, n'est pas assujettie à la loi :
 a) si l'immeuble est bâti;
+
 b) s'il est au bénéfice d'une autorisation de construire entrée en force;
 c) s'il est inclus dans un plan localisé de quartier ou d'autres plans d'affectation approuvés par le Conseil d'Etat et entrés en force.
-
 2 Le notaire doit, le cas échéant, fournir une des pièces probantes nécessaires, soit l'attestation que l'immeuble est bâti, une copie de l'autorisation de construire ou l'attestation que le
 plan visé sous lettre c de l'alinéa 1 a été approuvé et est entré en force.
 3 Si l'immeuble est bâti, il doit également attester qu'il ne fait pas partie d'une entreprise agricole.
@@ -121,7 +122,7 @@ Intitulé
 
 M 1 10.01
 
-R d'exécution de la loi d'application de la loi fédérale sur le droit foncier rural
+R d’exécution de la loi d’application de la loi fédérale sur le droit foncier rural
 
 Date d'adoption
 
@@ -134,17 +135,19 @@ Entrée en vigueur
 14.03.1994
 11.10.1995
 29.11.1995
-06.12.2004
+06.12.200447
+30.05.200652
+53
 
 24.03.1994
 17.10.1995
 21.09.1996
 01.01.2005
+30.05.2006
 
 Modifications :
 1. n.t. : 2/2
 2. n. : 10A
 3. n.t. : 2/1d
 4. n.t. : 2/1a
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+5. n.t. : rectification selon 7C/1, B 2 05 (1, 3, 5)
