@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03"
 title: "Loi sur l'exercice des professions ou industries permanentes, ambulantes et temporaires"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/174415/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/174417/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31330"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Art. 3
 
 Chapitre II Professions ambulantes et temporaires
 Art. 4 (11)
-L'exercice de toute profession ambulante ou temporaire est assujetti à l'obtention préalable d'une patente délivrée par le département de justice, police et sécurité (ci-après : le
+L'exercice de toute profession ambulante ou temporaire est assujetti à l'obtention préalable d'une patente délivrée par le département de l'économie et de la santé (12) (ci-après : le
 département).
 
 Section 1 Professions ambulantes
@@ -97,8 +97,8 @@ Art. 9
 en ce qui concerne la durée des patentes.
 2 C'est sous réserve des réductions de prix qui peuvent être accordées par le département, pour cause de maladie prolongée ou autre cas de force majeure dûment établie.
 3 Les communes fixent les conditions et les prix de location des emplacements concédés pour les étalages qui peuvent être exigés par elles à leur profit, indépendamment du prix
-réclamé par le canton pour la délivrance de la patente.
 
+réclamé par le canton pour la délivrance de la patente.
 Art. 10
 1 Les personnes dont le commerce consiste en marchandises figurant dans plus d'une catégorie du tableau ci-après paient la taxe pour la catégorie la plus élevée.
 2 Toutes les marchandises non comprises dans cette énumération sont placées par assimilation dans la catégorie dont elles se rapprochent le plus.
@@ -197,13 +197,13 @@ pour 1 semestre
 
 400 F
 
-pour 1 année
-
-700 F
-
 IIIe classe :
 
 IVe classe :
+
+pour 1 année
+
+700 F
 
 par mois
 
@@ -362,7 +362,7 @@ jour
 
 30 F
 
-»
+Par
 
 semaine
 
@@ -372,7 +372,7 @@ semaine
 
 40 F
 
-»
+Par
 
 mois
 
@@ -382,7 +382,7 @@ mois
 
 80 F
 
-»
+Par
 
 trimestre
 
@@ -392,7 +392,7 @@ trimestre
 
 150 F
 
-»
+Par
 
 semestre
 
@@ -407,21 +407,21 @@ semestre
 police, sans préjudice des dispositions prévues à l'article 14 (retrait de la patente).
 
 Section 3 Artistes ambulants, forains et camelots
-
 Art. 23(4)
 Première classe: Troupes d'opéras, troupes lyriques, troupes dramatiques, cirques d'un diamètre de 20 mètres et plus, trottoirs roulants, carrousels à tunnel, carrousels sur rails,
 montagnes russes, toboggans, carrousels à aéroplanes ou à chaînettes de plus 40 places, carrousels huit, ménageries de plus de 20 mètres de façade :
+Par
+
 jour
 
 12
 
 à
 
-300 F
-
-»
-
 Par
+Par
+
+300 F
 
 semaine
 
@@ -430,8 +430,6 @@ semaine
 à
 
 800 F
-
-»
 
 mois
 
@@ -455,7 +453,7 @@ jour
 
 150 F
 
-»
+Par
 
 semaine
 
@@ -465,7 +463,7 @@ semaine
 
 450 F
 
-»
+Par
 
 mois
 
@@ -489,7 +487,7 @@ jour
 
 75 F
 
-»
+Par
 
 semaine
 
@@ -499,7 +497,7 @@ semaine
 
 225 F
 
-»
+Par
 
 mois
 
@@ -560,6 +558,7 @@ département. Ce délai peut être abrégé quand les marchandises séquestrées
 Chapitre VII Dispositions finales
 Art. 39(4)
 Sont réservées les dispositions des lois et règlements, tant fédéraux que cantonaux, qui sont contraires à celles énoncées par la présente loi.
+
 Art. 40(4)
 Le Conseil d'Etat est autorisé à édicter les règlements nécessaires à l'application de la présente loi.
 
@@ -606,8 +605,10 @@ Entrée en vigueur
 25.06.1994
 
 11.06.1999
+30.05.2006
 
 01.01.2000
+30.05.2006
 
 Modifications :
 1. n.t. : 22/2, 23
@@ -624,5 +625,6 @@ Création du RSG
 10. n.t. : dénomination du département (1/1,
 4 phr. 1)
 11. n.t. : 4
+12. n.t. : rectification selon 7C/1, B 2 05 (4)
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
