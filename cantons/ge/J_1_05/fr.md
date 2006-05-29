@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2004-05-15"
-source: "https://www.lexfind.ch/tolv/175289/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/175290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ décrète ce qui suit :
 
 Chapitre I Dispositions générales
 Art. 1 But et champ d'application
-1 La présente loi définit le rôle du département de l'économie, de l'emploi et des affaires extérieures (ci-après : le département) dans les domaines suivants :
+1 La présente loi définit le rôle du département de la solidarité et de l'emploi (1) (ci-après : le département) dans les domaines suivants :
 a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 b) la protection de l'environnement en relation avec l'activité des entreprises en matière de contrôle des émissions gazeuses et sonores de leurs installations, la gestion des
 risques industriels, ainsi que l'utilisation des organismes en milieu confiné;
@@ -376,18 +376,23 @@ J 1 05
 
 L sur l'inspection et les relations du travail (LIRT)
 
-(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (b) Modification à la loi sur le service de l'emploi et la location de
-services,
-du 18 septembre 1992
-Modification : néant
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
-
 Date
 d'adoption
-12.03.2004
 
 Entrée en
 vigueur
+
+12.03.2004
+
 15.05.2004
 01.06.2004
+
+30.05.2006
+
+30.05.2006
+
+(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (b) Modification à la loi sur le service de l'emploi et la location de
+services,
+du 18 septembre 1992
+Modification :
+1. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (1)
