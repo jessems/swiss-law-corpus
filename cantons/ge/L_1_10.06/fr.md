@@ -3,14 +3,15 @@ jurisdiction: "GE"
 number: "L 1 10.06"
 title: "Règlement sur la désignation des artères et la numérotation des bâtiments"
 lang: "fr"
-version: "1998-03-01"
-source: "https://www.lexfind.ch/tolv/169965/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/169969/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30896"
 format: "pdf"
 ---
 
 Règlement sur la désignation des artères et la
 numérotation des bâtiments
+(RANB)
 
 L 1 10.06
 
@@ -27,8 +28,7 @@ Art. 1 Compétences
 Le Conseil d'Etat arrête la dénomination de toutes les voies publiques et privées du canton sur proposition de la commune intéressée et préavis de la commission cantonale de
 nomenclature.
 Art. 1A (9) Commission de nomenclature
-1 Il est constitué une commission cantonale de nomenclature dont les membres sont nommés par le département de l'intérieur, de l'agriculture et de l'environnement (ci-après : le
-département).
+1 Il est constitué une commission cantonale de nomenclature dont les membres sont nommés par le département du territoire (10) (ci-après : le département).
 Attribution
 
 2 Les membres de cette commission sont chargés de donner un préavis en matière de désignation de toutes les voies publiques et privées du canton.
@@ -36,8 +36,8 @@ Attribution
 Art. 1B (9) Composition
 1 La commission comprend sept membres, dont l'un assure la présidence.
 2 Elle est composée de :
-a) trois représentants du département, soit deux de la direction cantonale de la mensuration officielle et un des archives d'Etat;
-b) un représentant du département de l'aménagement, de l'équipement et du logement;
+a) trois représentants du département, soit deux de la direction cantonale de la mensuration officielle et un de la direction de l'aménagement du territoire; (10)
+b) un représentant des archives d'Etat; (10)
 c) un représentant de l'association des communes genevoises;
 d) un représentant de la Ville de Genève;
 e) un historien.
@@ -98,8 +98,8 @@ Art. 9 (2) Modèle de plaque
 1 Les plaques de numérotation doivent être conformes au modèle agréé par le département.
 2 Ce modèle est en fonte d'aluminium, fond bleu ultramarin, dimensions 120 × 180 mm pour un ou deux chiffres, 120 × 250 mm pour trois chiffres, chiffres aluminium naturel, caractère
 antique bâton (en relief), épaisseur des chiffres 5 mm, hauteur 80 mm.
-3 Dans le cas de plaques de numérotation non conformes au modèle agréé par le département, ce dernier peut, 30 jours après en avoir averti les propriétaires par lettre recommandée,
 
+3 Dans le cas de plaques de numérotation non conformes au modèle agréé par le département, ce dernier peut, 30 jours après en avoir averti les propriétaires par lettre recommandée,
 ordonner la modification d'office aux frais du propriétaire, sous réserve des sanctions prévues aux articles 85 et 91 de la loi.(4)
 Dérogation
 
@@ -125,6 +125,7 @@ peuvent lui transmettre par écrit leurs observations.
 2 Toutes modifications de noms d'artères ou de numérotation de bâtiments sont publiées dans la Feuille d'avis officielle, au minimum 3 mois avant l'introduction de la modification.
 3 Sur demande écrite, les services publics et les personnes privées intéressées peuvent obtenir les documents relatifs à ces modifications selon le tarif prévu à l'article 15.
 4 Photocopie de la publication 2 F
+
 Art. 15(5) Extraits de plan de dénomination et de numérotation
 Des extraits de plan de dénomination et de numérotation peuvent être retirés auprès de la direction cantonale de la mensuration officielle, au tarif suivant :
 Format
@@ -192,12 +193,14 @@ Entrée en vigueur
 24.02.1993
 22.12.1993
 07.01.1998
+30.05.2006
 
 26.11.1987
 30.12.1989
 25.05.1993
 01.01.1994
 01.03.1998
+30.05.2006
 
 Modifications :
 1. n.t. : 1/2
@@ -210,5 +213,4 @@ Modifications :
 7. n.t. : 1/2
 8. n.t. : dénomination du département (1/2)
 9. n. : 1A-1B; n.t. : 2/2; a. : 1/2
-
-Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
+10. n.t. : rectification selon 7C/1, B 2 05 (1A, 1B)
