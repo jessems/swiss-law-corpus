@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur l'orientation, la formation professionnelle et le travail des jeunes gens"
 lang: "fr"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/176377/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/176378/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -33,9 +33,9 @@ Art. 2 (19) Autorité
 compétent chargé de l'exécution de la loi et des dispositions de la loi fédérale. Le département est responsable de tout ce qui a trait à l'enseignement professionnel dans les écoles
 publiques.
 2 Sont réservées les compétences dévolues par la loi à d'autres autorités ou aux associations professionnelles.
-Art. 3 (21) Office d'orientation et de formation professionnelle
-1 Par délégation du département, l'office d'orientation et de formation professionnelle (ci-après : office) est chargé, en collaboration avec les services de l'Etat, de l'application des
-dispositions de la présente loi.
+Art. 3 (21) Office pour l'orientation, la formation professionnelle et continue
+1 Par délégation du département, l'office pour l'orientation, la formation professionnelle et continue (ci-après : office) est chargé, en collaboration avec les services de l'Etat, de
+l'application des dispositions de la présente loi.
 2 Sont réservées les compétences dévolues par la loi au service des allocations d'études et d'apprentissage ainsi qu'à l'office cantonal de l'inspection et des relations du travail.
 
 2e partie Dispositions d'application de la loi fédérale sur la formation professionnelle et de la loi fédérale
@@ -45,7 +45,7 @@ Art. 4 Collaborations
 Pour assurer l'orientation professionnelle, conçue comme une aide continue aux jeunes gens et aux adultes, et pour faciliter la réalisation du choix des études ou d'une profession,
 l'office collabore notamment avec :
 a) les détenteurs de l'autorité parentale;
-b) les départements de l'économie, de l'emploi et des affaires extérieures et de l'action sociale et de la santé; (19)
+b) les départements de l'économie et de la santé et de la solidarité et de l'emploi; (19)
 c) les associations professionnelles et les entreprises;
 d) les instances intercantonales et fédérales compétentes. (19)
 Art. 5 Conseillers et conseillères d'orientation et personnes chargées de l'information professionnelle
@@ -532,8 +532,8 @@ Sont astreints à la cotisation, au sens de l'article 88, alinéa 1, lettre a, l
 conformément aux articles 23, alinéa 1, et 27 de la loi sur les allocations familiales, du 1 er mars 1996 (ci-après loi sur les allocations familiales).
 Art. 88B(3) Fixation de la cotisation
 1 La cotisation est fixée chaque année par le Conseil d'Etat, en francs, par salarié.
-2 Sont considérées comme salariés, au sens de l'alinéa 1, toutes les personnes occupées par un employeur visé à l'article 88A, alinéa 1, au mois de décembre de l'année déterminante
-pour le calcul du montant de la compensation prévue par l'article 34 de la loi sur les allocations familiales.(16)
+2 Sont considérés comme salariés, au sens de l'alinéa 1, toutes les personnes occupées par un employeur visé à l'article 88A, alinéa 1, au mois de décembre de l'année précédant la
+fixation de la cotisation par le Conseil d'Etat.(26)
 3 Les modalités nécessaires pour la détermination de l'effectif des salariés occupés par les employeurs astreints au paiement de la cotisation sont fixées par le règlement.
 Art. 88C(3) Organes chargés de la perception
 1 La cotisation est perçue par les caisses d'allocations familiales regroupant les employeurs visés à l'article 88A. (16)
@@ -550,9 +550,8 @@ Art. 88E (3) Recours et force exécutoire des décisions
 1 Les décisions prises en application de l'article 88D, lettres a, b et d, peuvent faire l'objet d'un recours auprès du Tribunal cantonal des assurances sociales. (25)
 2 Le délai de recours est de 30 jours à compter de la notification de la décision.
 3 (16)
-4 Sont assimilées à un jugement exécutoire, au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, les décisions prises par :
-a) les caisses d'allocations familiales qui n'ont pas fait l'objet d'un recours dans les 30 jours suivant leur notification;
-b) (25)
+4 Sont assimilées à un jugement exécutoire, au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, les décisions prises par les caisses
+d'allocations familiales qui n'ont pas fait l'objet d'un recours dans les 30 jours suivant leur notification.(25)
 Art. 88F(3) Couverture des frais de perception
 1 Les frais administratifs de perception sont inclus dans la cotisation.
 2 Les organes chargés de la perception facturent les frais effectifs à l'administration du fonds.
@@ -580,8 +579,8 @@ fédérale sur l'assurance-invalidité, du 19 juin 1959.
 2 Il peut notamment mettre à leur disposition le corps enseignant et les locaux nécessaires.
 3 Un règlement fixe le montant des subventions, les autres mesures d'encouragement ainsi que les conditions et la procédure de leur octroi.
 Art. 94 Cours spéciaux
-
 1 Le département peut organiser des cours spéciaux :
+
 a) en complément des programmes normaux de l'enseignement professionnel;
 b) pour les apprentis dont les résultats scolaires sont insuffisants;
 c) pour la formation des jeunes gens inadaptés;
@@ -673,8 +672,8 @@ L'allocation d'apprentissage de base est remplacée par une allocation augmenté
 a) lorsque les revenus du répondant de l'apprenti n'atteignent pas 85% de la limite du revenu déterminant;
 b) lorsque l'apprenti ne vit pas chez son répondant;
 c) lorsqu'il est orphelin de père et de mère,
-
 les conditions d'octroi et le montant de l'allocation augmentée sont fixés par le règlement.
+
 Art. 104 (16)
 Art. 105 Allocation spéciale
 1 Sur demande motivée, le service des allocations d'études et d'apprentissage (ci-après : service) peut accorder une allocation spéciale d'apprentissage :
@@ -753,8 +752,8 @@ Art. 118 Montant
 1 Le montant de l'allocation est fixé conformément à l'article 101, alinéa 2. Cette allocation totale est diminuée de 60% du revenu brut de l'allocataire après déduction d'une franchise de
 20 760 F(10) sur ce revenu. Cette franchise est augmentée de 7 460 F (10) par personne du groupe familial supplémentaire. Cette somme est portée à 10 200 F (10) pour le conjoint qui
 n'est pas au bénéfice d'une allocation de formation. L'article 98, alinéa 5, lettre c, est applicable par analogie.(7)
-
 2 Le montant maximal des allocations et prêts accordés ne peut être supérieur à 19 880 F (9) par an.
+
 3 Le montant des exonérations et remboursements de taxes ainsi que des prêts est calculé dans chaque cas par le service, compte tenu des autres aides financières qui peuvent être
 accordées.(19)
 4 Le service sollicite au besoin, avec l'accord de l'intéressé, les institutions qui encouragent le perfectionnement professionnel. (19)
@@ -832,7 +831,6 @@ b) faciliter l'insertion des jeunes gens dans le monde du travail, notamment par
 2 L'office cantonal de l'inspection et des relations du travail prend les dispositions tendant à :
 a) assurer aux jeunes gens des mesures de protection à l'engagement;
 b) contrôler les conditions de travail des jeunes gens conformément aux dispositions cantonales et fédérales de protection des travailleurs et travailleuses, applicables aux jeunes
-
 gens.
 
 Chapitre II Dispositions spéciales de protection
@@ -915,9 +913,9 @@ continue des adultes, ainsi que de protection du travail des jeunes gens.(14)
 des arts et de la culture.(21)
 3 Le Conseil central interprofessionnel est composé de 42 membres et d'un nombre égal de suppléants nommés pour 4 ans par le Conseil d'Etat, soit :
 a) 14 représentants des associations professionnelles d'employeurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation,
-
 siégeant avec voix délibérative;
 b) 14 représentants des associations professionnelles de travailleurs, proposés par celles-ci, en priorité désignés parmi des personnes émanant des milieux de formation,
+
 siégeant avec voix délibérative;
 c) 14 représentants de l'Etat choisis au sein des départements et des établissements de droit public concernés, siégeant avec voix consultative. (21)
 Art. 136 (21) Bureau et secrétariat
@@ -1004,8 +1002,8 @@ c) exercer la profession depuis 3 ans au moins ou l'avoir exercée pendant 10 an
 d) ne pas avoir cessé de l'exercer depuis plus de 10 ans;
 e) ne pas être âgés de plus de 70 ans.
 3 Le département peut accorder des dérogations.
-
 4 En cas de démission, de décès ou d'empêchement durable, l'office procède au remplacement d'un membre pour la fin de la période administrative en cours, sur proposition de
+
 l'association professionnelle intéressée.
 5 Les membres des commissions d'apprentissage sont tenus de garder le secret de fonction, conformément à l'article 3 de la loi concernant les membres des commissions officielles,
 du 24 septembre 1965.
@@ -1083,8 +1081,8 @@ Art. 159 Règlements d'exécution
 Le Conseil d'Etat édicte les règlements d'exécution de la présente loi.
 
 Chapitre IV Dispositions finales
-
 Art. 160 Clause abrogatoire
+
 La loi sur l'orientation, la formation professionnelle et le travail des jeunes gens, du 15 mars 1969, est abrogée.
 Art. 161 Entrée en vigueur
 La présente loi entre en vigueur le 1 er septembre 1985.
@@ -1147,6 +1145,7 @@ a. : 88D/b ( d. : 88D/c-f
 17. a. : 126/2
 29.05.1997
 18. a. : 109/2
+—
 19. n. : 4/d, 153A-153B;
 20.02.1998
 n.t. : 2-3, 4/b, 5/1, 29/1, 44/2, 45, 51/2-4, 54/1, 83/3, 86/a, 86/i, 94/1, 105/1-2, 106/1, 108/2, 111, 115/1, 118/3-4, 119/1, 119A/1, 122, 123/2, 124/5, 129, 130/1, 133-134,
@@ -1164,6 +1163,10 @@ n.t. : 3, 75/2, 86 phr. 1, 115/1, 135/2-3, 136, 137/1b, 137/1d, 137/f
 28.06.2002
 25. n.t. : 88E/1; a. : 88E/4b
 14.11.2002
+26. n.t. : 88B/2
+07.10.2005
+27. n.t. : rectification de la dénomination du département selon 7C/1, B 2 05 (4)
+30.05.2006
 
 01.09.1986
 01.09.1987
@@ -1183,8 +1186,6 @@ n.t. : 3, 75/2, 86 phr. 1, 115/1, 135/2-3, 136, 137/1b, 137/1d, 137/f
 
 Modifications :
 
-LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrogation), d.t. (disposition transitoire).
-
 01.01.1997
 
 01.01.1998
@@ -1197,3 +1198,5 @@ LÃ©gende: n. (nouveau), n.t. (nouvelle teneur), d. (dÃ©placement), a. (abrog
 01.01.2002
 01.09.2002
 01.08.2003
+10.12.2005
+30.05.2006
