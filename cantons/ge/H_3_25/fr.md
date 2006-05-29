@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 3 25"
 title: "Loi sur l'aéroport international de Genève"
 lang: "fr"
-version: "1999-07-31"
-source: "https://www.lexfind.ch/tolv/174775/fr"
+version: "2006-05-30"
+source: "https://www.lexfind.ch/tolv/174777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31358"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ l'établissement en vue de son activité.
 Droit de superficie et de propriété par étage
 
 2 Les droits de superficie et de propriété par étage régulièrement consentis par l'Etat à des tiers sont réservés.
-Biens mobiliers - Fonds d'adaptation et de renouvellement
+Biens mobiliers – Fonds d'adaptation et de renouvellement
 
 3 Les biens mobiliers, ainsi que le capital net du fonds d'adaptation et de renouvellement, tels qu'arrêtés au jour de l'entrée en vigueur de la loi, sont transférés à l'établissement.
 
@@ -101,7 +101,7 @@ devoirs de leur fonction.
 Art. 11 Révocation
 Quel que soit le mode de nomination, le Conseil d'Etat peut en tout temps révoquer un membre du conseil d'administration pour justes motifs. Est notamment considéré comme tel le fait
 que, pendant la durée de ses fonctions, le membre du conseil d'administration s'est rendu coupable d'un acte grave, a manqué à ses devoirs ou est devenu incapable de bien gérer.
-Art. 12 Président, vice-présidents - Rémunération - Secrétariat
+Art. 12 Président, vice-présidents – Rémunération – Secrétariat
 1 Le président et le premier vice-président du conseil d'administration sont nommés par le Conseil d'Etat. Le conseil d'administration élit le deuxième vice-président; sa désignation est
 soumise à l'approbation du Conseil d'Etat.
 
@@ -198,16 +198,16 @@ survolant le canton, conformément à l'article 93 de l'ordonnance fédérale su
 Art. 25 Composition
 1 La commission se compose :
 a) du directeur général de l'aéroport et du chef de service chargé des questions d'environnement;
-b) d'un représentant du département de l'économie, de l'emploi et des affaires extérieures;
+b) d'un représentant du département de la solidarité et de l'emploi; (5)
 c) d'un représentant du département de l'aménagement, de l'équipement et du logement;
-d) d'un représentant de l'office cantonal de l'environnement;
+d) d'un représentant du département du territoire; (5)
 e) de cinq représentants des communes genevoises sur le territoire desquelles s'étendent les zones de bruit de l'aéroport international de Genève, proposés par l'Association des
 communes genevoises;
 f) d'un représentant des communes françaises concernées, proposé par la sous-préfecture de Gex;
 g) de deux représentants des associations de protection de l'environnement;
 h) d'un représentant des riverains de l'aéroport international de Genève;
-i) du directeur régional de « Swisscontrol », services de la navigation aérienne;
-j) d'un représentant de Swissair et d'un représentant des compagnies aériennes étrangères utilisant l'aéroport;
+i) du représentant des services de la navigation aérienne; (5)
+j) d'un représentant des compagnies aériennes utilisant l'aéroport; (5)
 k) d'un professionnel de la navigation aérienne (pilote de ligne);
 l) d'un représentant de l'aviation générale;
 m) d'un architecte ou ingénieur acousticien.
@@ -252,8 +252,8 @@ Art. 35 En général
 L'établissement tient une comptabilité selon les normes comptables internationales (IAS). (3)
 Art. 36 Charges financières
 1 En contrepartie de la mise à disposition par l'Etat des biens immobiliers et équipements lui appartenant en vue de l'exploitation de l'aéroport, l'établissement assure la charge des frais
-financiers, soit les intérêts et amortissements encourus par l'Etat à leur sujet, y compris - conformément aux obligations résultant de l'article 40 - les indemnités que l'Etat serait appelé à
-payer à des riverains de l'aéroport en raison des nuisances qu'ils pourraient subir du fait de l'exploitation de ce dernier.(4)
+financiers, soit les intérêts et amortissements encourus par l'Etat à leur sujet, y compris – conformément aux obligations résultant de l'article 40 – les indemnités que l'Etat serait appelé
+à payer à des riverains de l'aéroport en raison des nuisances qu'ils pourraient subir du fait de l'exploitation de ce dernier.(4)
 2 De même, l'établissement assume l'amortissement de ses biens propres.
 Art. 37 Réserve générale
 1 Le 50% au plus du solde le cas échéant disponible, après paiement des charges mentionnées à l'article 36, est attribué à la réserve générale de l'établissement.
@@ -275,8 +275,8 @@ Art. 41 Transfert du personnel
 Droits acquis du personnel
 
 1 Le personnel travaillant à l'aéroport de Cointrin au sein du département de l'économie, de l'emploi et des affaires extérieures au moment de l'entrée en vigueur de la présente loi est
-transféré de plein droit à l'établissement, avec les droits économiques et les conditions de travail acquis au moment du transfert.
 
+transféré de plein droit à l'établissement, avec les droits économiques et les conditions de travail acquis au moment du transfert.
 Opposition au transfert
 
 2 Si un membre du personnel s'oppose expressément à son transfert, pour un motif reconnu valable, l'office du personnel de l'Etat s'efforce de le replacer aux meilleures conditions
@@ -294,7 +294,7 @@ Intitulé
 
 H 3 25
 
-L sur l'aéroport international de Genève
+L sur l’aéroport international de Genève
 
 Date d'adoption
 
@@ -308,6 +308,7 @@ Entrée en vigueur
 19.12.1997
 17.12.199827.02.1999
 10.06.199931.07.1999
+30.05.200630.05.2006
 
 25.06.1994
 07.02.1997
@@ -317,5 +318,6 @@ Modifications :
 2. n.t. : 7/1a, 7/1h, 7/2
 3. n.t. : 35
 4. n.t. : 36/1
+5. n.t. : rectification selon 7C/1, B 2 05 (25)
 
 Légende: n. (nouveau), n.t. (nouvelle teneur), d. (déplacement), a. (abrogation), d.t. (disposition transitoire).
