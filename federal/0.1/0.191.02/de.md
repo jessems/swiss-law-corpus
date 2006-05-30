@@ -4,8 +4,8 @@ sr: "0.191.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/887_927_843"
 title: "Wiener Übereinkommen vom 24. April 1963 über konsularische Beziehungen"
 lang: "de"
-version: "2004-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20040212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20040212-de-pdf-a.pdf"
+version: "2006-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20060531/de/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20060531-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,12 +20,12 @@ Von der Bundesversammlung genehmigt am 18. Dezember 19642
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Mai 1965
 In Kraft getreten für die Schweiz am 19. März 1967
 
-(Stand am 16. März 2004)
+(Stand am 22. August 2006)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk dessen, dass zwischen den Völkern von alters her konsularische Beziehungen aufgenommen worden sind,
 in Anbetracht der in der Satzung der Vereinten Nationen verkündeten Ziele und
-Grundsätze in bezug auf die souveräne Gleichheit der Staaten, die Wahrung des
+Grundsätze in Bezug auf die souveräne Gleichheit der Staaten, die Wahrung des
 Weltfriedens und der internationalen Sicherheit sowie auf die Förderung freundschaftlicher Beziehungen zwischen den Nationen,
 in der Erwägung, dass die Konferenz der Vereinten Nationen über die diplomatischen Beziehungen und Immunitäten das Wiener Übereinkommen über diplomatische Beziehungen3 angenommen hat, das am 18. April 1961 zur Unterzeichnung
 aufgelegt worden ist,
@@ -127,7 +127,7 @@ Wiener Übereink.
 0.191.02
 
 Kapitel I.
-Konsularische Beziehungen im allgemeinen
+Konsularische Beziehungen im Allgemeinen
 Abschnitt I.
 Aufnahme und Pflege konsularischer Beziehungen
 Art. 2
@@ -227,8 +227,7 @@ gerichtliche und aussergerichtliche Urkunden zu übermitteln und Rechtshilfeersu
 k.
 
 die in den Gesetzen und sonstigen Rechtsvorschriften des Entsendestaats
-vorgesehenen Rechte zur Kontrolle und Aufsicht über die See- und Binnenschiffe, welche die Staatszugehörigkeit des Entsendestaats besitzen, und
-über die in diesem Staat registrierten Luftfahrzeuge sowie über die Besatzungen dieser Schiffe und Luftfahrzeuge auszuüben;
+vorgesehenen Rechte zur Kontrolle und Aufsicht über die See- und Binnenschiffe, welche die Staatszugehörigkeit des Entsendestaats besitzen, und über die in diesem Staat registrierten Luftfahrzeuge sowie über die Besatzungen dieser Schiffe und Luftfahrzeuge auszuüben;
 
 l.
 
@@ -364,8 +363,8 @@ Chef des konsularischen Postens tätig sein.
 diplomatische Mission des Entsendestaats oder, wenn es eine solche im Empfangsstaat nicht gibt, der Chef des konsularischen Postens oder, wenn dieser verhindert
 ist, eine zuständige Behörde des Entsendestaats dem Ministerium für Auswärtige
 Angelegenheiten des Empfangsstaats oder der von diesem Ministerium bezeichneten
-Behörde. In der Regel hat diese Notifizierung im voraus zu erfolgen. Der Empfangsstaat kann es von seiner Zustimmung abhängig machen, ob er als Verweser eine
-Person zulassen will, die weder ein diplomatischer Vertreter noch ein Konsularbeamter des Entsendestaats im Empfangsstaat ist.
+Behörde. In der Regel hat diese Notifizierung im Voraus zu erfolgen. Der Empfangsstaat kann es von seiner Zustimmung abhängig machen, ob er als Verweser
+eine Person zulassen will, die weder ein diplomatischer Vertreter noch ein Konsularbeamter des Entsendestaats im Empfangsstaat ist.
 3. Die zuständigen Behörden des Empfangsstaats haben dem Verweser des konsularischen Postens Beistand und Schutz zu gewähren. Während seiner Amtsführung
 wird dieses Übereinkommen auf ihn in gleicher Weise wie auf den Chef des betreffenden konsularischen Postens angewendet. Jedoch braucht der Empfangsstaat dem
 Verweser diejenigen Erleichterungen, Vorrechte und Immunitäten nicht zu gewähren, die der Chef des konsularischen Postens nur auf Grund von Voraussetzungen
@@ -466,14 +465,14 @@ Staatsangehörigkeit der Konsularbeamten
 
 1. Die Konsularbeamten sollen grundsätzlich Angehörige des Entsendestaats sein.
 2. Angehörige des Empfangsstaats dürfen nur mit dessen ausdrücklicher Zustimmung zu Konsularbeamten ernannt werden; die Zustimmung kann jederzeit widerrufen werden.
-3. Der Empfangsstaat kann sich das gleiche Recht in bezug auf Angehörige eines
+3. Der Empfangsstaat kann sich das gleiche Recht in Bezug auf Angehörige eines
 dritten Staates vorbehalten, die nicht gleichzeitig Angehörige des Entsendestaats
 sind.
 Art. 23
 
 Erklärung zur persona non grata
 
-1. Der Empfangsstaat kann dem Entsendestaat jederzeit notifizieren, dass ein Konsularbeamterpersona non grata oder dass ein anderes Mitglied des konsularischen
+1. Der Empfangsstaat kann dem Entsendestaat jederzeit notifizieren, dass ein Konsularbeamter persona non grata oder dass ein anderes Mitglied des konsularischen
 Personals ihm nicht genehm ist. In diesen Fällen hat der Entsendestaat die betreffende Person entweder abzuberufen oder ihre dienstliche Tätigkeit beim konsularischen
 Posten zu beenden.
 2. Weigert sich der Entsendestaat oder unterlässt er es innerhalb einer angemessenen Frist, seinen Verpflichtungen auf Grund der Ziffer 1 nachzukommen, so kann
@@ -481,7 +480,7 @@ der Empfangsstaat entweder der betreffenden Person das Exequatur entziehen oder
 sie nicht weiterhin als Mitglied des konsularischen Personals betrachten.
 3. Eine zum Mitglied eines konsularischen Postens ernannte Person kann als nicht
 genehm erklärt werden, bevor sie im Hoheitsgebiet des Empfangsstaats eintrifft
-oder, wenn sie sich bereits dort befindete, bevor sie ihr Amt auf dem konsularischen
+oder, wenn sie sich bereits dort befindet, bevor sie ihr Amt auf dem konsularischen
 Posten antritt. In diesen Fällen hat der Entsendestaat die Ernennung rückgängig zu
 machen.
 4. In den Ziffern 1 und 3 genannten Fällen ist der Empfangsstaat nicht verpflichtet,
@@ -521,7 +520,7 @@ d.
 
 die Anstellung und die Entlassung von im Empfangsstaat ansässigen Personen als Mitglied des konsularischen Postens oder als Mitglied des Privatpersonals mit Anspruch auf Vorrechte und Immunitäten.
 
-2. Die Ankunft und die endgültige Abreise sind nach Möglichkeit im voraus zu
+2. Die Ankunft und die endgültige Abreise sind nach Möglichkeit im Voraus zu
 notifizieren.
 
 Abschnitt II.
@@ -742,7 +741,7 @@ Art. 36
 
 Verkehr mit Angehörigen des Entsendestaats
 
-1. Um die Wahrnehmung konsularischer Aufgaben in bezug auf Angehörige des
+1. Um die Wahrnehmung konsularischer Aufgaben in Bezug auf Angehörige des
 Entsendestaats zu erleichtern, gilt folgendes:
 
 14
@@ -924,7 +923,7 @@ verzichten.
 Empfangsstaat schriftlich mitgeteilt werden.
 3. Strengt ein Konsularbeamter oder ein Konsularangestellter in einer Sache, in der
 er nach Massgabe des Artikels 43 Immunität von der Gerichtsbarkeit geniessen
-würde, ein Gerichtsverfahren an, so kann er sich in bezug auf eine Widerklage, die
+würde, ein Gerichtsverfahren an, so kann er sich in Bezug auf eine Widerklage, die
 mit der Hauptklage in unmittelbarem Zusammenhang steht, nicht auf die Immunität
 von der Gerichtsbarkeit berufen.
 
@@ -944,7 +943,7 @@ der Aufenthaltsbewilligung
 
 1. Konsularbeamte und Konsularangestellte sowie die mit ihnen im gemeinsamen
 Haushalt lebenden Familienmitglieder sind von allen in den Gesetzen und sonstigen
-Rechtsvorschriften des Empfangsstaates vorgesehenen Verpflichtungen in bezug auf
+Rechtsvorschriften des Empfangsstaates vorgesehenen Verpflichtungen in Bezug auf
 die Anmeldepflicht für Ausländer und die Aufenthaltsbewilligung befreit.
 2. Ziffer 1 gilt jedoch weder für Konsularangestellte, die nicht ständig Bedienstete
 des Entsendestaats sind oder die eine private Erwerbstätigkeit im Empfangsstaat
@@ -953,7 +952,7 @@ Art. 47
 
 Befreiung von der Arbeitsbewilligung
 
-1. Mitglieder des konsularischen Postens sind in bezug auf ihre Dienste für den
+1. Mitglieder des konsularischen Postens sind in Bezug auf ihre Dienste für den
 Entsendestaat von allen in den Gesetzen und sonstigen Rechtsvorschriften des Empfangsstaats vorgesehen Verpflichtungen hinsichtlich der Arbeitsbewilligung für
 ausländische Arbeitskräfte befreit.
 2. Mitglieder des Privatpersonals der Konsularbeamten und der Konsularangestellten sind, wenn sie im Empfangsstaat keine andere private Erwerbstätigkeit ausüben,
@@ -963,7 +962,7 @@ Art. 48
 Befreiung vom System der sozialen Sicherheit
 
 1. Vorbehaltlich der Ziffer 3 sind die Mitglieder des konsularischen Postens in
-bezug auf ihre Dienste für den Entsendestaat und die mit ihnen im gemeinsamen
+Bezug auf ihre Dienste für den Entsendestaat und die mit ihnen im gemeinsamen
 Haushalt lebenden Familienangehörigen von den im Empfangsstaat geltenden Vorschriften über soziale Sicherheit befreit.
 2. Die in Ziffer 1 vorgesehene Befreiung gilt auch für die Mitglieder des Privatpersonals, die ausschliesslich bei Mitgliedern des konsularischen Postens beschäftigt
 sind, sofern sie
@@ -1045,7 +1044,7 @@ Gegenstände für den persönlichen Gebrauch des Konsularbeamten und der
 mit ihm im gemeinsamen Haushalt lebenden Familienmitglieder, einschliesslich der für seine Einrichtung vorgesehenen Gegenstände. Die zum
 Verbrauch bestimmten Gegenstände dürfen die für die unmittelbare Verwendung durch die Beteiligten erforderlichen Mengen nicht überschreiten.
 
-2. Konsularangestellte geniessen die in Ziffer 1 vorgesehenen Vorrechte und Befreiungen in bezug auf Gegenstände, die anlässlich ihrer Ersteinrichtung eingeführt
+2. Konsularangestellte geniessen die in Ziffer 1 vorgesehenen Vorrechte und Befreiungen in Bezug auf Gegenstände, die anlässlich ihrer Ersteinrichtung eingeführt
 werden.
 
 19
@@ -1121,9 +1120,9 @@ dem Haushalt oder dem Privatpersonal eines Mitglieds des konsularischen Postens
 hinfällig; beabsichtigen sie jedoch, innerhalb einer angemessenen Frist aus dem
 Empfangsstaat auszureisen, so bleiben ihre Vorrechte und Immunitäten bis zu ihrer
 Ausreise bestehen.
-4. In bezug auf die von einem Konsularbeamten oder einem Konsularangestellten in
-Ausübung seiner dienstlichen Tätigkeit vorgenommenen Handlungen bleibt jedoch
-die Immunität von der Gerichtsbarkeit auf unbegrenzte Zeit bestehen.
+4. In Bezug auf die von einem Konsularbeamten oder einem Konsularangestellten
+in Ausübung seiner dienstlichen Tätigkeit vorgenommenen Handlungen bleibt
+jedoch die Immunität von der Gerichtsbarkeit auf unbegrenzte Zeit bestehen.
 5. Stirbt ein Mitglied des konsularischen Postens, so geniessen die mit ihm im
 gemeinsamen Haushalt lebenden Familienangehörigen weiterhin die ihnen zustehenden Vorrechte und Immunitäten bis zu ihrer Ausreise aus dem Empfangstaat
 oder bis zum Ablauf einer hierfür gewährten angemessenen Frist, je nachdem,
@@ -1144,12 +1143,12 @@ wenn sie getrennt von ihm reisen, um sich zu ihm zu begeben oder in den Entsende
 2. Unter den Voraussetzungen der Ziffer 1 dürfen dritte Staaten auch die Reise
 anderer Mitglieder des konsularischen Postens oder der mit ihnen im gemeinsamen
 Haushalt lebenden Familienangehörigen durch ihr Hoheitsgebiet nicht behindern.
-3. Dritte Staaten gewähren in bezug auf die amtliche Korrespondenz und sonstige
+3. Dritte Staaten gewähren in Bezug auf die amtliche Korrespondenz und sonstige
 amtliche Mitteilungen im Durchgangsverkehr, einschliesslich verschlüsselter Nachrichten, die gleiche Freiheit und den gleichen Schutz, die der Empfangsstaat auf
-Grund dieses Übereinkommens zu gewähren verpflichtet ist. Konsularischen Kurieren, denen erforderlichenfalls ein Sichtvermerk erteilt worden ist, und konsularischem Kuriergepäck im Durchgangsverkehr gewähren sie die gleiche Unverletztlichkeit und den gleichen Schutz, die der Empfangsstaat auf Grund dieses
+Grund dieses Übereinkommens zu gewähren verpflichtet ist. Konsularischen Kurieren, denen erforderlichenfalls ein Sichtvermerk erteilt worden ist, und konsularischem Kuriergepäck im Durchgangsverkehr gewähren sie die gleiche Unverletzlichkeit und den gleichen Schutz, die der Empfangsstaat auf Grund dieses
 Übereinkommens zu gewähren verpflichtet ist.
 4. Die Verpflichtungen dritter Staaten auf Grund der Ziffern 1, 2 und 3 gelten
-gegenüber den in jenen Ziffern bezeichneten Personen sowie in bezug auf amtliche
+gegenüber den in jenen Ziffern bezeichneten Personen sowie in Bezug auf amtliche
 21
 
 0.191.02
@@ -1164,8 +1163,7 @@ Beachtung der Gesetze und sonstigen Rechtsvorschriften
 des Empfangsstaates
 
 1. Alle Personen, die Vorrechte und Immunitäten geniessen, sind unbeschadet
-derselben verpflichtet, die Gesetze und sonstigen Rechtsvorschriften des Empfangsstaates zu beachten. Sie sind ferner verpflichtet, sich nicht in dessen innere
-Angelegenheiten einzumischen.
+derselben verpflichtet, die Gesetze und sonstigen Rechtsvorschriften des Empfangsstaates zu beachten. Sie sind ferner verpflichtet, sich nicht in dessen innere Angelegenheiten einzumischen.
 2. Die konsularischen Räumlichkeiten dürfen nicht in einer Weise benützt werden,
 die mit der Wahrnehmung der konsularischen Aufgaben unvereinbar ist.
 3. Ziffer 2 schliesst die Möglichkeit nicht aus, dass Büros anderer Institutionen oder
@@ -1176,7 +1174,7 @@ Art. 56
 Haftpflichtversicherung
 
 Die Mitglieder des konsularischen Postens haben allen Verpflichtungen nachzukommen, die in den Gesetzen und sonstigen Rechtsvorschriften des Empfangsstaats
-in bezug auf die Haftpflichtversicherung für die von ihnen benützten Land-, Wasseroder Luftfahrzeuge vorgesehen sind.
+in Bezug auf die Haftpflichtversicherung für die von ihnen benützten Land-, Wasseroder Luftfahrzeuge vorgesehen sind.
 Art. 57
 
 Sonderbestimmungen über private Erwerbstätigkeit
@@ -1293,7 +1291,7 @@ Befreiung von der Anmeldepflicht für Ausländer und der Aufenthaltsbewilligung
 
 Honorar-Konsularbeamte mit Ausnahme jener, die im Empfangsstaat einen freien
 Beruf oder eine gewerbliche Tätigkeit ausüben, welche auf persönlichen Gewinn
-gerichtet sind, geniessen Befreiung von allen in den Gesetzen und sonstigen Rechtsvorschriften des Empfangsstaats vorgesehenen Verpflichtungen in bezug auf die
+gerichtet sind, geniessen Befreiung von allen in den Gesetzen und sonstigen Rechtsvorschriften des Empfangsstaats vorgesehenen Verpflichtungen in Bezug auf die
 Anmeldepflicht für Ausländer und die Aufenthaltsbewilligung.
 
 24
@@ -1368,7 +1366,7 @@ die dort ständig ansässig sind
 
 1. Soweit der Empfangsstaat nicht zusätzliche Erleichterungen, Vorrechte und
 Immunitäten gewährt, geniessen Konsularbeamte, die Angehörige des Empfangsstaats oder dort ständig ansässig sind, lediglich Immunität von der Gerichtsbarkeit
-und persönliche Unverletzlichkeit in bezug auf ihre in Wahrnehmung ihrer Aufgaben vorgenommenen Amtshandlungen sowie das in Artikel 44 Ziffer 3 vorgesehene
+und persönliche Unverletzlichkeit in Bezug auf ihre in Wahrnehmung ihrer Aufgaben vorgenommenen Amtshandlungen sowie das in Artikel 44 Ziffer 3 vorgesehene
 Vorrecht. Hinsichtlich dieser Konsularbeamten ist der Empfangsstaat ferner durch
 die in Artikel 42 festgelegte Verpflichtung gebunden. Wird gegen einen solchen
 Konsularbeamten ein Strafverfahren eingeleitet, so ist dieses, ausser wenn der Betroffene festgenommen oder inhaftiert ist, in einer Weise zu führen, welche die
@@ -1489,7 +1487,7 @@ Geschehen zu Wien am vierundzwanzigsten April neunzehnhundertdreiundsechzig.
 
 Wiener Übereink.
 
-Geltungsbereich des Übereinkommens am 12. Februar 2004
+Geltungsbereich des Übereinkommens am 31. Mai 20065
 Vertragsstaaten
 
 Ratifikation
@@ -1535,8 +1533,6 @@ Eritrea
 Estland
 Fidschi*
 Finnland* **
-Frankreich* **
-Gabun
 
 21. Juni
 4. Oktober
@@ -1577,8 +1573,8 @@ Gabun
 21. Oktober
 28. April
 2. Juli
-31. Dezember
-23. Februar
+
+5
 
 In-Kraft-Treten
 
@@ -1621,8 +1617,6 @@ In-Kraft-Treten
 1991 B
 1972 B
 1980
-1970
-1965
 
 19. März
 3. November
@@ -1663,8 +1657,6 @@ In-Kraft-Treten
 20. November
 28. Mai
 1. August
-30. Januar
-19. März
 
 1967
 1991
@@ -1705,8 +1697,9 @@ In-Kraft-Treten
 1991
 1972
 1980
-1971
-1967
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 29
 
@@ -1720,6 +1713,8 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Frankreich**
+Gabun
 Georgien
 Ghana
 Grenada
@@ -1741,6 +1736,7 @@ Jamaika
 Japan
 Jemen*
 Jordanien
+Kambodscha
 Kamerun
 Kanada
 Kap Verde
@@ -1761,9 +1757,9 @@ Lesotho*
 Lettland
 Libanon
 Liberia
-Libyen
-Liechtenstein
 
+31. Dezember
+23. Februar
 12. Juli
 4. Oktober
 2. September
@@ -1785,6 +1781,7 @@ Liechtenstein
 3. Oktober
 10. April
 7. März
+10. März
 22. Mai
 18. Juli
 30. Juli
@@ -1805,13 +1802,13 @@ Liechtenstein
 13. Februar
 20. März
 28. August
-4. September
-18. Mai
 
 30
 
 In-Kraft-Treten
 
+1970
+1965
 1993 B
 1963
 1992 B
@@ -1833,6 +1830,7 @@ In-Kraft-Treten
 1983 B
 1986 B
 1973 B
+2006 B
 1967
 1974 B
 1979 B
@@ -1853,9 +1851,9 @@ In-Kraft-Treten
 1992 B
 1975
 1984
-1998 B
-1966
 
+30. Januar
+19. März
 11. August
 19. März
 2. Oktober
@@ -1877,6 +1875,7 @@ In-Kraft-Treten
 2. November
 10. Mai
 6. April
+9. April
 21. Juni
 17. August
 29. August
@@ -1897,9 +1896,9 @@ In-Kraft-Treten
 14. März
 19. April
 27. September
-4. Oktober
-19. März
 
+1971
+1967
 1993
 1967
 1992
@@ -1921,6 +1920,7 @@ In-Kraft-Treten
 1983
 1986
 1973
+2006
 1967
 1974
 1979
@@ -1941,8 +1941,6 @@ In-Kraft-Treten
 1992
 1975
 1984
-1998
-1967
 
 0.191.02
 
@@ -1954,6 +1952,8 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Libyen
+Liechtenstein
 Litauen
 Luxemburg
 Madagaskar
@@ -1970,6 +1970,7 @@ Mazedonien
 Mexiko*
 Mikronesien
 Moldau
+Monaco
 Mongolei
 Mosambik
 Myanmar*
@@ -1995,9 +1996,9 @@ Polen
 Portugal*
 Ruanda
 Rumänien
-Russland
-Samoa
 
+4. September
+18. Mai
 15. Januar
 8. März
 17. Februar
@@ -2014,6 +2015,7 @@ Samoa
 16. Juni
 29. April
 26. Januar
+4. Oktober
 14. März
 18. April
 2. Januar
@@ -2039,11 +2041,11 @@ Samoa
 13. September
 31. Mai
 24. Februar
-15. März
-26. Oktober
 
 In-Kraft-Treten
 
+1998 B
+1966
 1992 B
 1972
 1967 B
@@ -2060,6 +2062,7 @@ In-Kraft-Treten
 1965
 1991 B
 1993 B
+2005 B
 1989 B
 1983 B
 1997 B
@@ -2085,9 +2088,9 @@ In-Kraft-Treten
 1972 B
 1974 B
 1972 B
-1989 B
-1987 B
 
+4. Oktober
+19. März
 14. Februar
 7. April
 19. März
@@ -2104,6 +2107,7 @@ In-Kraft-Treten
 19. März
 29. Mai
 25. Februar
+3. November
 13. April
 18. Mai
 1. Februar
@@ -2129,9 +2133,9 @@ In-Kraft-Treten
 13. Oktober
 30. Juni
 25. März
-14. April
-25. November
 
+1998
+1967
 1992
 1972
 1967
@@ -2148,6 +2152,7 @@ In-Kraft-Treten
 1967
 1991
 1993
+2005
 1989
 1983
 1997
@@ -2173,9 +2178,6 @@ In-Kraft-Treten
 1972
 1974
 1972
-1989
-1987
-
 31
 
 0.191.02
@@ -2188,9 +2190,13 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Russland
+15. März
 St. Lucia
 27. August
 St. Vincent und die Grenadinen 27. April
+Samoa
+26. Oktober
 São Tomé und Príncipe
 3. Mai
 Saudi-Arabien*
@@ -2201,12 +2207,14 @@ Schweiz
 3. Mai
 Senegal
 29. April
-Serbien und Montenegro
+Serbien
 12. März
 Seychellen
 29. Mai
 Simbabwe
 13. Mai
+Singapur
+1. April
 Slowakei*
 28. Mai
 Slowenien
@@ -2215,6 +2223,8 @@ Somalia
 29. März
 Spanien
 3. Februar
+Sri Lanka
+4. Mai
 Südafrika
 21. August
 Sudan
@@ -2229,13 +2239,15 @@ Tansania
 18. April
 Thailand*
 15. April
+Timor-Leste
+30. Januar
 Togo
 26. September
 Tonga
 7. Januar
 Trinidad und Tobago
 19. Oktober
-Tschechische Republik
+Tschechische Republik*
 22. Februar
 Tunesien
 8. Juli
@@ -2260,22 +2272,15 @@ Venezuela
 Vereinigte Arabische Emirate 24. Februar
 Vereinigte Staaten**
 24. November
-Vereinigtes Königreich*
-9. Mai
-Anguilla
-9. Mai
-Gebiete unter territorialer
-Souveränität des Vereinigten Königreichs
-9. Mai
-St. Christoph und Nevis
-9. Mai
-(St. Kitts und Nevis)
+
 32
 
 In-Kraft-Treten
 
+1989 B
 1986 N
 1999 N
+1987 B
 1983 B
 1988 B
 1974
@@ -2284,10 +2289,12 @@ In-Kraft-Treten
 2001 N
 1979 B
 1991 B
+2005 B
 1993 N
 1992 N
 1968 B
 1970 B
+2006 B
 1989 B
 1995 B
 1980 B
@@ -2295,6 +2302,7 @@ In-Kraft-Treten
 1996 B
 1977 B
 1999 B
+2004 B
 1983 B
 1972 B
 1965 B
@@ -2311,11 +2319,11 @@ In-Kraft-Treten
 1965
 1977 B
 1969
-1972
-1972
 
+14. April
 22. Februar
 27. Oktober
+25. November
 2. Juni
 29. Juli
 18. April
@@ -2324,10 +2332,12 @@ In-Kraft-Treten
 27. April
 28. Juni
 12. Juni
+1. Mai
 1. Januar
 25. Juni
 28. April
 5. März
+3. Juni
 20. September
 22. April
 11. Oktober
@@ -2335,6 +2345,7 @@ In-Kraft-Treten
 5. Juni
 18. Mai
 15. Mai
+29. Februar
 26. Oktober
 6. Februar
 19. März
@@ -2351,11 +2362,11 @@ In-Kraft-Treten
 19. März
 26. März
 24. Dezember
-8. Juni
-8. Juni
 
+1989
 1979
 1979
+1987
 1983
 1988
 1974
@@ -2364,10 +2375,12 @@ In-Kraft-Treten
 1992
 1979
 1991
+2005
 1993
 1991
 1968
 1970
+2006
 1989
 1995
 1980
@@ -2375,6 +2388,7 @@ In-Kraft-Treten
 1996
 1977
 1999
+2004
 1983
 1972
 1967
@@ -2391,20 +2405,6 @@ In-Kraft-Treten
 1967
 1977
 1969
-1972
-1972
-
-1972
-
-8. Juni
-
-1972
-
-1972
-
-8. Juni
-
-1972
 
 0.191.02
 
@@ -2416,28 +2416,54 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vereinigtes Königreich*
+9. Mai
+Anguilla
+9. Mai
+Gebiete unter territorialer
+Souveränität des Vereinigten Königreichs
+9. Mai
+St. Christoph und Nevis
+(St. Kitts und Nevis)
+9. Mai
 Vietnam*
-Zypern
-
 8. September
+Zypern
 14. April
-
 *
 **
 
 In-Kraft-Treten
 
+1972
+1972
+
+8. Juni
+8. Juni
+
+1972
+1972
+
+1972
+
+8. Juni
+
+1972
+
+1972
 1992 B
 1976 B
 
+8. Juni
 8. Oktober
 14. Mai
 
+1972
 1992
 1976
 
-Vorbehalte und Erklärungen siehe hiernach.
-Einwendungen siehe hiernach.
+Vorbehalte und Erklärungen.
+Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,

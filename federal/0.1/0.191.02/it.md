@@ -4,8 +4,8 @@ sr: "0.191.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/887_927_843"
 title: "Convenzione di Vienna del 24 aprile 1963 sulle relazioni consolari"
 lang: "it"
-version: "2004-02-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20040212/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20040212-it-pdf-a.pdf"
+version: "2006-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/887_927_843/20060531/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-887_927_843-20060531-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Approvata dall’Assemblea federale il 18 dicembre 19642
 Istrumento di ratificazione depositato dalla Svizzera il 3 maggio 1965
 Entrata in vigore per la Svizzera il 19 marzo 1967
 
-(Stato 16 marzo 2004)
+(Stato 22 agosto 2006)
 
 Gli Stati parti alla presente Convenzione,
 memori che, da un tempo remoto, si sono stabilite relazioni consolari tra i popoli,
@@ -54,8 +54,7 @@ l’esercizio delle funzioni consolari;
 RU 1968 843; FF 1964 II 1849
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente
-Raccolta.
+presente Raccolta.
 2
 RU 1968 841
 3
@@ -1107,11 +1106,10 @@ membri della detta famiglia o del detto personale privato.
 3. Cessando le funzioni d’un membro del posto consolare, i suoi privilegi e le sue
 immunità, come anche quelli dei membri della sua famiglia viventi nella sua comunione domestica o dei membri del suo personale privato, cessano ordinariamente al
 primo dei momenti seguenti: al momento in cui la persona considerata lascia il
-territorio dello Stato di residenza, oppure al decorso d’un termine ragionevole
-accordatole a tale scopo, ma sussistono fino a questo momento, anche in caso di
-conflitto armato. 1 privilegi e le immunità delle persone indicate nel paragrafo 2 del
-presente articolo cessano non appena esse cessino d’appartenere alla comunione
-domestica o d’essere al servizio d’un membro del posto consolare, rimanendo inteso
+territorio dello Stato di residenza, oppure al decorso d’un termine ragionevole accordatole a tale scopo, ma sussistono fino a questo momento, anche in caso di conflitto
+armato. 1 privilegi e le immunità delle persone indicate nel paragrafo 2 del presente
+articolo cessano non appena esse cessino d’appartenere alla comunione domestica o
+
 19
 
 0.191.02
@@ -1491,7 +1489,7 @@ Fatto a Vienna, il ventiquattro aprile milienovecentosessantatre.
 
 Convenzione di Vienna
 
-Campo d'applicazione della Convenzione il 12 febbraio 2004
+Campo d'applicazione il 31 maggio 20066
 Stati partecipanti
 
 Ratifica
@@ -1524,6 +1522,7 @@ Bosnia e Erzegovina
 Brasile
 Bulgaria*
 Burkina Faso
+Cambogia
 Camerun
 Canada
 Capo Verde
@@ -1535,8 +1534,6 @@ Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
-Croazia
-Cuba
 
 4 ottobre
 14 aprile
@@ -1563,6 +1560,7 @@ Cuba
 11 maggio
 11 luglio
 11 agosto
+10 marzo
 22 maggio
 18 luglio
 30 luglio
@@ -1574,8 +1572,8 @@ Cuba
 8 agosto
 7 marzo
 29 dicembre
-12 ottobre
-15 ottobre
+
+6
 
 Entrata in vigore
 
@@ -1604,6 +1602,7 @@ Entrata in vigore
 1967
 1989 A
 1964
+2006 A
 1967
 1974 A
 1979 A
@@ -1615,86 +1614,78 @@ Entrata in vigore
 1984 A
 1977 A
 1966
-1992 S
-1965
 
-3 novembre
+3 novembre 1991
 19 marzo
+1967
 2 agosto
-21 dicembre
-1° novembre
-29 luglio
-6 aprile
-23 luglio
-14 marzo
-12 luglio
-12 settembre
-10 luglio
-17 ottobre
-26 marzo
-10 giugno
-20 aprile
-9 ottobre
-30 dicembre
-27 maggio
-27 agosto
-22 ottobre
-6 marzo
-10 giugno
-10 agosto
-19 marzo
-21 giugno
-17 agosto
-29 agosto
-8 febbraio
-1° agosto
-14 maggio
-6 ottobre
-14 agosto
-7 settembre
-6 aprile
-19 marzo
-8 ottobre
-19 marzo
-
-1991
-1967
 1996
-1990
-1981
+21 dicembre 1990
+1° novembre 1981
+29 luglio
 1988
+6 aprile
 1967
+23 luglio
 1993
+14 marzo
 1973
+12 luglio
 1969
-1992
+12 settembre 1992
+10 luglio
 1973
+17 ottobre
 1992
+26 marzo
 1971
+10 giugno
 1992
+20 aprile
 1989
+9 ottobre
 1970
-2000
+30 dicembre 2000
+27 maggio
 1979
+27 agosto
 1981
+22 ottobre
 1970
+6 marzo
 1992
+10 giugno
 1967
+10 agosto
 1989
+19 marzo
 1967
+9 aprile
+2006
+21 giugno
 1967
+17 agosto
 1974
+29 agosto
 1979
+8 febbraio
 1968
+1° agosto
 1979
+14 maggio
 1976
+6 ottobre
 1972
+14 agosto
 1976
-1984
+7 settembre 1984
+6 aprile
 1977
+19 marzo
 1967
-1991
-1967
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 27
 
@@ -1709,6 +1700,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Croazia
+Cuba
 Danimarca* **
 Dominica
 Ecuador
@@ -1743,14 +1736,15 @@ Iran
 Iraq
 Irlanda
 Islanda*
+Isole Marshall
 Italia*
 Kazakstan
 Kenya
 Kirghizistan
 Kiribati
-Kuwait
-Laos
 
+12 ottobre
+15 ottobre
 15 novembre
 24 novembre
 11 marzo
@@ -1785,18 +1779,19 @@ Laos
 14 gennaio
 10 maggio
 1° giugno
+9 agosto
 25 giugno
 5 gennaio
 1° luglio
 7 ottobre
 2 aprile
-31 luglio
-9 agosto
 
 28
 
 Entrata in vigore
 
+1992 S
+1965
 1972
 1987 S
 1965
@@ -1831,14 +1826,15 @@ Entrata in vigore
 1970 A
 1967
 1978 A
+1991 A
 1969
 1994 A
 1965 A
 1994 A
 1982 S
-1975
-1973 A
 
+8 ottobre
+19 marzo
 15 dicembre
 3 novembre
 19 marzo
@@ -1873,14 +1869,15 @@ Entrata in vigore
 13 febbraio
 9 giugno
 1° luglio
+8 settembre
 25 luglio
 4 febbraio
 19 marzo
 6 novembre
 12 luglio
-30 agosto
-8 settembre
 
+1991
+1967
 1972
 1978
 1967
@@ -1915,13 +1912,12 @@ Entrata in vigore
 1970
 1967
 1978
+1991
 1969
 1994
 1967
 1994
 1979
-1975
-1973
 
 0.191.02
 
@@ -1934,6 +1930,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kuwait
+Laos
 Lesotho*
 Lettonia
 Libano
@@ -1950,12 +1948,12 @@ Maldive
 Mali
 Malta*
 Marocco*
-Marshall, Isole
 Mauritania
 Maurizio
 Messico*
 Micronesia
 Moldova
+Monaco
 Mongolia
 Mozambico
 Myanmar*
@@ -1974,8 +1972,9 @@ Pakistan
 Panama
 Papua Nuova Guinea
 Paraguay
-Perù
 
+31 luglio
+9 agosto
 26 luglio
 13 febbraio
 20 marzo
@@ -1992,12 +1991,12 @@ Perù
 28 marzo
 10 dicembre
 23 febbraio
-9 agosto
 21 luglio
 13 maggio
 16 giugno
 29 aprile
 26 gennaio
+4 ottobre
 14 marzo
 18 aprile
 2 gennaio
@@ -2016,10 +2015,11 @@ Perù
 28 agosto
 4 dicembre
 23 dicembre
-17 febbraio
 
 Entrata in vigore
 
+1975
+1973 A
 1972 A
 1992 A
 1975
@@ -2036,12 +2036,12 @@ Entrata in vigore
 1968 A
 1997 A
 1977 A
-1991 A
 2000 A
 1970 A
 1965
 1991 A
 1993 A
+2005 A
 1989 A
 1983 A
 1997 A
@@ -2060,8 +2060,9 @@ Entrata in vigore
 1967
 1975 S
 1969 A
-1978
 
+30 agosto
+8 settembre
 25 agosto
 14 marzo
 19 aprile
@@ -2078,12 +2079,12 @@ Entrata in vigore
 27 aprile
 9 gennaio
 25 marzo
-8 settembre
 20 agosto
 12 giugno
 19 marzo
 29 maggio
 25 febbraio
+3 novembre
 13 aprile
 18 maggio
 1° febbraio
@@ -2102,8 +2103,9 @@ Entrata in vigore
 27 settembre
 16 settembre
 22 gennaio
-19 marzo
 
+1975
+1973
 1972
 1992
 1975
@@ -2120,12 +2122,12 @@ Entrata in vigore
 1968
 1998
 1977
-1991
 2000
 1970
 1967
 1991
 1993
+2005
 1989
 1983
 1997
@@ -2144,7 +2146,6 @@ Entrata in vigore
 1967
 1975
 1970
-1978
 
 29
 
@@ -2159,23 +2160,23 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Perù
+17 febbraio
 Polonia
 13 ottobre
-Portogallo
+Portogallo*
 13 settembre
-Qatar*
 4 novembre
+Qatar*
 Regno Unito*
 9 maggio
 Anguilla
 9 maggio
-San Cristoforo e Nevis
-(Saint-Kitts e Nevis)
+San Cristoforo e Nevis (SaintKitts e Nevis)
 9 maggio
-Territori sotto la sovranità
-territoriale del Regno Unito
+Territori sotto la sovranità territoriale del Regno Unito
 9 maggio
-Repubblica Ceca
+Repubblica Ceca*
 22 febbraio
 Repubblica Dominicana
 4 marzo
@@ -2199,8 +2200,10 @@ Seicelle
 29 maggio
 Senegal
 29 aprile
-Serbia e Montenegro
+Serbia
 12 marzo
+Singapore
+1° aprile
 Siria*
 13 ottobre
 Slovacchia*
@@ -2211,6 +2214,8 @@ Somalia
 29 marzo
 Spagna
 3 febbraio
+Sri Lanka
+4 maggio
 Stati Uniti**
 24 novembre
 Sudafrica
@@ -2229,31 +2234,32 @@ Tanzania
 18 aprile
 Thailandia*
 15 aprile
+Timor-Leste
+30 gennaio
 Togo
 26 settembre
 Tonga
 7 gennaio
-Trinidad e Tobago
-19 ottobre
-Tunisia
-8 luglio
 
 30
 
 Entrata in vigore
 
+1978
 1981
 1972 A
 1998 A
 1972
 1972
 
+19 marzo
 12 novembre
 13 ottobre
 4 dicembre
 8 giugno
 8 giugno
 
+1978
 1981
 1972
 1998
@@ -2280,11 +2286,13 @@ Entrata in vigore
 1979 A
 1966 A
 2001 S
+2005 A
 1978 A
 1993 S
 1992 S
 1968 A
 1970 A
+2006 A
 1969
 1989 A
 1995 A
@@ -2294,10 +2302,9 @@ Entrata in vigore
 1996 A
 1977 A
 1999 A
+2004 A
 1983 A
 1972 A
-1965 A
-1964 A
 
 8 giugno
 1° gennaio
@@ -2313,11 +2320,13 @@ Entrata in vigore
 28 giugno
 19 marzo
 27 aprile
+1° maggio
 12 novembre
 1° gennaio
 25 giugno
 28 aprile
 5 marzo
+3 giugno
 24 dicembre
 20 settembre
 22 aprile
@@ -2327,10 +2336,9 @@ Entrata in vigore
 5 giugno
 18 maggio
 15 maggio
+29 febbraio
 26 ottobre
 6 febbraio
-19 marzo
-19 marzo
 
 1972
 1993
@@ -2346,11 +2354,13 @@ Entrata in vigore
 1979
 1967
 1992
+2005
 1978
 1993
 1991
 1968
 1970
+2006
 1969
 1989
 1995
@@ -2360,10 +2370,9 @@ Entrata in vigore
 1996
 1977
 1999
+2004
 1983
 1972
-1967
-1967
 
 0.191.02
 
@@ -2376,6 +2385,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Trinidad e Tobago
+Tunisia
 Turchia
 Turkmenistan
 Tuvalu
@@ -2389,6 +2400,8 @@ Vietnam*
 Yemen*
 Zimbabwe
 
+19 ottobre
+8 luglio
 19 febbraio
 25 settembre
 15 settembre
@@ -2402,11 +2415,10 @@ Zimbabwe
 10 aprile
 13 maggio
 
-*
-**
-
 Entrata in vigore
 
+1965 A
+1964 A
 1976 A
 1996 A
 1982 S
@@ -2420,6 +2432,8 @@ Entrata in vigore
 1986 A
 1991 A
 
+19 marzo
+19 marzo
 20 marzo
 25 ottobre
 23 ottobre
@@ -2433,6 +2447,8 @@ Entrata in vigore
 10 maggio
 12 giugno
 
+1967
+1967
 1976
 1996
 1978
@@ -2446,12 +2462,11 @@ Entrata in vigore
 1986
 1991
 
-Riserve e dichiarazioni vedi qui appresso
-Obiezioni vedi qui appresso
-Le Riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi francesi e
-inglesi si potevano consultare sul Sito Internet della Organizzazione della Nazioni Unite:
-http://untreaty.un.org/od ottenere alla Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
+* Riserve e dichiarazioni.
+** Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
+Sezione trattati internazionali, 3003 Berna.
 
 31
 
