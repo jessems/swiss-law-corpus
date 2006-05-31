@@ -3,110 +3,79 @@ jurisdiction: "OW"
 number: "783.113"
 title: "Ausführungsbestimmungen über die Ausscheidung von Grundwasserschutzarealen"
 lang: "de"
-version: "1992-04-01"
-source: "https://www.lexfind.ch/tolv/68011/de"
+version: "2006-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/783.113/versions/744/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13258"
-format: "pdf"
+format: "lexwork"
 ---
 
 783.113
-Ausführungsbestimmungen
-über die Ausscheidung von Grundwasserschutzarealen
-vom 31. März 19921
+
+Ausführungsbestimmungen<br>über die Ausscheidung von Grundwasserschutzarealen
+
+vom 08.05.2006 (Stand 01.06.2006)
 
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 31 Absatz 1 des Bundesgesetzes über den Schutz
-der Gewässer gegen Verunreinigung (GSchG) vom 8. Oktober 19712, sowie
-gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 19683
-und Artikel 24 Absatz 2 der Vollziehungsverordnung zum eidgenössischen
-Gewässerschutzgesetz vom 27. Februar 19764,
+
+in Ausführung von Artikel 21 Absatz 1 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991[^1],
+
+gestützt auf Artikel 2 Absatz 1 Buchstabe c der Vollziehungsverordnung zum Bundesgesetz über den Schutz der Gewässer (kantonale Gewässerschutzverordnung) vom 16. März 2006[^2],
+
 beschliesst:
-Art. 1
 
-Grundsatz
+###### Art. 1 Zuständigkeiten
 
-Für die künftige Nutzung und für die künftige künstliche Anreicherung von
-Grundwasser sind die notwendigen Grundwasserschutzareale zu errichten
-(Art. 31 Abs. 1 GSchG).
-Art. 2
+<sup>1</sup> Die Einwohnergemeinden:
 
-Zuständigkeit
+- a. führen für Grundwasserschutzareale das Planauflageverfahren durch;
+- b. stimmen ihre Zonenpläne und Baureglemente auf die Schutzarealreglemente ab;
+- c. sind im Planauflageverfahren betreffend Gewässerschutzareale auf ihrem Gemeindegebiet einsprachebefugt.
 
-1
+<sup>2</sup> Das Amt für Landwirtschaft und Umwelt:
 
-Das Amt für Umweltschutz leitet das Verfahren zur Ausscheidung von
-Grundwasserschutzarealen für die auf dem Kantonsgebiet sich befindenden
-Grundwasservorkommen hinsichtlich deren künftige Nutzung und künstliche
-Anreicherung.
+- a. leitet das Verfahren zur Ausscheidung von Grundwasserschutzarealen ein;
+- b. holt vor dem Planauflageverfahren eine Stellungnahme der betroffenen Einwohnergemeinden ein.
 
-2
+<sup>3</sup> Das Volkswirtschaftsdepartement erteilt das Einverständnis für den Verzicht auf das Planauflageverfahren.
 
-Das Amt für Umweltschutz holt vor dem Planauflageverfahren eine
-Stellungnahme der betroffenen Einwohner- bzw. Bezirksgemeinden ein.
+<sup>4</sup> Der Regierungsrat erlässt die Grundwasserschutzareale.
 
-3
+###### Art. 2 Planauflageverfahren
 
-Die Einwohner- bzw. Bezirksgemeinden führen für Grundwasserschutzareale das Planauflageverfahren durch. Sie stimmen ihre Zonenpläne
-und Baureglemente auf die Grundwasserschutzarealreglemente ab.
+<sup>1</sup> In der Regel ist ein öffentlich-rechtliches Planauflageverfahren durchzuführen. Dieses Verfahren richtet sich, soweit in diesen Ausführungsbestimmungen nichts anderes geregelt ist, sinngemäss nach Art. 4 und 5 der Verordnung zum Baugesetz[^3]. Die Auflage der Grundwasserschutzareal-Unterlagen (Schutzarealplan und Schutzarealreglement) ist von derjenigen Einwohnergemeinde durchzuführen, auf deren Gebiet sich das künftige Grundwasserschutzareal befindet. Liegt das Grundwasserschutzareal auf verschiedenen Gemeindegebieten, so ist das Planauflageverfahren in jeder der betroffenen Gemeinden durchzuführen. Nach Ablauf der Auflagefrist leitet die Gemeinde die aufgelegten Unterlagen zusammen mit den allfälligen Einsprachen und der gemeinderätlichen Stellungnahme hiezu an den Regierungsrat weiter, welcher allfällige Einsprachen behandelt und die Grundwasserschutzareale erlässt.
 
-4
+<sup>2</sup> Wenn es die Grundeigentumsverhältnisse innerhalb des Grundwasserschutzareals gestatten, die notwendigen Nutzungsbeschränkungen zwischen dem Kanton und den Eigentümern oder Eigentümerinnen der durch das Grundwasserschutzareal belasteten Grundstücke vertraglich zu regeln und im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung anzumerken, kann im Einverständnis mit dem Volkswirtschaftsdepartement auf die öffentliche Auflage verzichtet werden.
 
-Das Amt für Umweltschutz ist zuständig für die Grundbuchanmeldung der
-Eigentumsbeschränkungen (Nutzungsbeschränkungen) als Anmerkung.
+###### Art. 3 Grundbuchliche Behandlung
 
-5
+<sup>1</sup> Die sich aus den Grundwasserschutzarealen ergebenden öffentlich-rechtlichen Eigentumsbeschränkungen (Nutzungsbeschränkungen) werden im Grundbuch bei den betroffenen Grundstücken angemerkt.
 
-Nach Abschluss des Auflageverfahrens behandelt der Regierungsrat
-allfällige Einsprachen und erlässt die Grundwasserschutzareale.
+###### Art. 4 Aufhebung bisherigen Rechts
 
-6
+<sup>1</sup> Die Ausführungsbestimmungen über die Ausscheidung von Grundwasserschutzarealen vom 31. März 1992[^4] werden aufgehoben.
 
-Den Einwohner- bzw. Bezirksgemeinden, auf deren Gebiet das Gewässerschutzareal liegt, steht die Einsprachebefugnis zu.
-Art. 3
+###### Art. 5 Inkrafttreten
 
-Planauflageverfahren
+<sup>1</sup> Diese Ausführungsbestimmungen treten unter Vorbehalt der Genehmigung durch den Bund am 1. Juni 2006 in Kraft.
 
-1
+<sup>2</sup> Art. 3 dieser Ausführungsbestimmungen bedarf der Genehmigung durch den Bund.[^5]
 
-In der Regel ist ein öffentlich-rechtliches Planauflageverfahren durchzuführen. Dieses Verfahren richtet sich sinngemäss nach der Vollziehungsverordnung zum Baugesetz5. Die Auflage der Grundwasserschutzarealunterlagen (Grundwasserschutzarealplan und Grundwasserschutzarealreglement) ist von derjenigen Einwohner- bzw. Bezirksgemeinde durchzuführen, auf deren Gebiet sich das künftige Grundwasserschutzareal
-befindet. Liegt das Grundwasserschutzareal auf verschiedenen Gemeindegebieten, so ist das Planauflageverfahren in jeder der betroffenen
-Gemeinden durchzuführen. Nach Ablauf der Auflagefrist leitet die Gemeinde
-die aufgelegten Unterlagen zusammen mit den allfälligen Einsprachen und
-der gemeinderätlichen Stellungnahme hiezu an den Regierungsrat weiter.
-2
+OGS 2006, 43
 
-Wenn es die Grundeigentumsverhältnisse innerhalb des Grundwasserschutzareals gestatten, die notwendigen Nutzungsbeschränkungen zwischen dem Kanton und den Eigentümern der durch das Grundwasserschutzareal belasteten Grundstücken vertraglich zu regeln und im
+# Änderungstabelle - Nach Beschluss
 
-AB über die Ausscheidung von Grundwasserschutzarealen
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 08.05.2006 | 01.06.2006 | Erlass | Erstfassung | OGS 2006, 43 |
 
-783.113
+# Änderungstabelle - Nach Artikel
 
-Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung anzumerken,
-kann im Einverständnis mit dem Justizdepartement auf die öffentliche
-Auflage verzichtet werden.
-Art. 4
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.05.2006 | 01.06.2006 | Erstfassung | OGS 2006, 43 |
 
-Grundbuchliche Behandlung
-
-Die sich aus den Grundwasserschutzarealen ergebenden öffentlichrechtlichen Eigentumsbeschränkungen (Nutzungsbeschränkungen) werden
-im Grundbuch bei den betroffenen Grundstücken gestützt auf Artikel 38 der
-Vollziehungsverordnung zum Gewässerschutzgesetz6 angemerkt.
-Art. 5
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten am 1. April 1992 in Kraft.
-
-1
-2
-3
-4
-5
-6
-
-LB XXII, 44
-AS 1972, 950
-LB XIII, 1
-LB XV, 328, und XVIII, 125
-LB XIII, 364
-LB XV, 328, und XVIII, 125
+[^1]: SR 814.20
+[^2]: GDB 783.11
+[^3]: GDB 710.11
+[^4]: OGS 1993, 17
+[^5]: Art. 962 ZGB; vom Eidgenössischen Justiz- und Polizeidepartement Art. 2 und 3 genehmigt am 12. Juni 2006
