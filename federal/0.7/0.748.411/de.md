@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2005-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20050905/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20050905-de-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20060601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20060601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 30. August 2005)
+(Stand am 22. August 2006)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des bedeutenden Beitrags, den das am 12. Oktober 19293 in Warschau unterzeichnete Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (im Folgenden als «Warschauer Abkommen»
@@ -40,7 +40,8 @@ sind wie folgt übereingekommen:
 
 AS 2005 4395; BBl 2004 2893
 1
-Übersetzung des französischen Originaltexts (RO 2005 4395).
+Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
+dieser Sammlung.
 2
 AS 2005 4393
 3
@@ -73,7 +74,7 @@ vorgesehen ist, selbst wenn dieser Staat kein Vertragsstaat ist. Die Beförderun
 zwischen zwei Orten innerhalb des Hoheitsgebiets nur eines Vertragsstaats ohne
 eine Zwischenlandung im Hoheitsgebiet eines anderen Staates gilt nicht als internationale Beförderung im Sinne dieses Übereinkommens.
 
-3 Ist eine Beförderung von mehreren aufeinanderfolgenden Luftfrachtführern auszu-
+3 Ist eine Beförderung von mehreren aufeinander folgenden Luftfrachtführern auszu-
 
 führen, so gilt sie, gleichviel ob der Beförderungsvertrag in der Form eines einzigen
 Vertrags oder einer Reihe von Verträgen geschlossen worden ist, bei der Anwendung dieses Übereinkommens als eine einzige Beförderung, sofern sie von den
@@ -827,7 +828,7 @@ Reisenden oder den Absender handelnden Person einen diesem Übereinkommen
 unterliegenden Beförderungsvertrag geschlossen hat und eine andere Person (im
 Folgenden als «ausführender Luftfrachtführer» bezeichnet) aufgrund einer Vereinbarung mit dem vertraglichen Luftfrachtführer berechtigt ist, die Beförderung ganz
 oder zum Teil auszuführen, ohne dass es sich hinsichtlich dieses Teiles um eine
-aufeinanderfolgende Beförderung im Sinne dieses Übereinkommens handelt. Die
+aufeinander folgende Beförderung im Sinne dieses Übereinkommens handelt. Die
 Berechtigung wird bis zum Beweis des Gegenteils vermutet.
 Art. 40
 
@@ -1176,13 +1177,13 @@ des Protokolls von Guatemala-Stadt und der Protokolle von Montreal übermittelt.
 
 Luftfahrt
 
-Geltungsbereich am 15. Juli 2005
+Geltungsbereich am 1. Juni 20068
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -1192,6 +1193,7 @@ Belgien*
 Belize
 Benin
 Botsuana
+Brasilien
 Bulgarien
 Chinaa
 Macau
@@ -1215,17 +1217,14 @@ Kap Verde
 Katar*
 Kenia
 Kolumbien
+Kuba
 Kuwait
 Lettland
 Libanon
 Litauen*
 Luxemburg*
+Malediven
 Malta
-Mazedonien
-Mexiko
-Monaco
-Mongolei
-Namibia
 
 24. Februar
 2005 B
@@ -1243,6 +1242,8 @@ Namibia
 2004
 28. März
 2001 B
+19. Mai
+2006
 10. November 2003 B
 1. Juni
 2005
@@ -1266,6 +1267,8 @@ Namibia
 29. Mai
 2004
 4. November 2003
+18. Juli
+2006
 9. Januar
 2004
 31. Juli
@@ -1307,6 +1310,8 @@ Namibia
 2002
 28. März
 2003
+14. Oktober
+2005
 11. Juni
 2002
 17. Dezember 2004 B
@@ -1315,16 +1320,10 @@ Namibia
 30. November 2004
 29. April
 2004
+31. Oktober
+2005 B
 5. Mai
 2004
-15. Mai
-2000 B
-20. November 2000
-18. August
-2004
-5. Oktober
-2004 B
-27. September 2001
 
 28. Juni
 2004
@@ -1351,6 +1350,7 @@ Namibia
 2005
 4. November 2003
 4. November 2003
+13. Dezember 2005
 4. November 2003
 15. Februar
 2005
@@ -1360,29 +1360,34 @@ Namibia
 2005
 28. Juni
 2004
+30. Dezember 2005
 4. Juli
 2004
-4. November 2003
-4. November 2003
-17. Oktober
-2004
-4. Dezember 2004
-4. November 2003
+
+8
 
 22
 
-Vereinheitlichung bestimmter Vorschriften über die Beförderung
-im internationalen Luftverkehr – Übereink.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 0.748.411
+
+Vereinheitlichung bestimmter Vorschriften über die Beförderung
+im internationalen Luftverkehr – Übereink.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Mazedonien
+Mexiko
+Monaco
+Mongolei
+Namibia
 Neuseeland
 Tokelau
 Niederlande*
@@ -1392,25 +1397,35 @@ Norwegen
 Panama
 Paraguay
 Peru
+Polen
 Portugal
 Rumänien
+St. Vincent und die Grenadinen
 Saudi-Arabien
 Schweden
 Schweiz
 Slowakei
 Slowenien
 Spanien*
-St. Vincent und die Grenadinen
 Syrien
 Tansania
 Tonga
 Tschechische Republik*
 Ungarn
+Vanuatu
 Vereinigte Arabische Emirate
 Vereinigte Staaten*
 Vereinigtes Königreich
 Zypern
 
+15. Mai
+2000 B
+20. November 2000
+18. August
+2004
+5. Oktober
+2004 B
+27. September 2001
 18. November 2002
 18. November 2002
 29. April
@@ -1426,10 +1441,14 @@ Zypern
 2001
 11. April
 2002
+17. Januar
+2006
 28. Februar
 2003
 20. März
 2001
+29. März
+2004 B
 15. Oktober
 2003
 29. April
@@ -1442,8 +1461,6 @@ Zypern
 2002
 29. April
 2004
-29. März
-2004 B
 18. Juli
 2002 B
 11. Februar
@@ -1451,6 +1468,7 @@ Zypern
 20. November 2003 B
 16. November 2000
 8. November 2004 B
+9. November 2005 B
 7. Juli
 2000 B
 5. September 2003
@@ -1460,6 +1478,12 @@ Zypern
 
 4. November 2003
 4. November 2003
+17. Oktober
+2004
+4. Dezember 2004
+4. November 2003
+4. November 2003
+4. November 2003
 28. Juni
 2004
 4. November 2003
@@ -1470,8 +1494,12 @@ Zypern
 4. November 2003
 4. November 2003
 4. November 2003
+18. März
+2006
 4. November 2003
 4. November 2003
+28. Mai
+2004
 14. Dezember 2003
 28. Juni
 2004
@@ -1480,8 +1508,6 @@ Zypern
 4. November 2003
 28. Juni
 2004
-28. Mai
-2004
 4. November 2003
 4. November 2003
 19. Januar
@@ -1489,6 +1515,8 @@ Zypern
 4. November 2003
 7. Januar
 2005
+8. Januar
+2006
 4. November 2003
 4. November 2003
 28. Juni
