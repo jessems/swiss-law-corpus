@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Verordnung des BLW vom 7. Dezember 1998 über den Sortenkatalog für Getreide, Kartoffeln, Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben (Sortenkatalog-Verordnung)"
 lang: "de"
-version: "2005-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20050610/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20050610-de-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20060601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20060601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLW
 über den Sortenkatalog für Getreide, Kartoffeln,
 Futterpflanzen, Öl- und Faserpflanzen sowie Betarüben1
 (Sortenkatalog-Verordnung)
-vom 7. Dezember 1998 (Stand am 7. Juni 2005)
+vom 7. Dezember 1998 (Stand am 13. Juni 2006)
 
 Das Bundesamt für Landwirtschaft,
 gestützt auf Artikel 4 Absatz 3 der Saatgut-Verordnung vom 7. Dezember 19982,
@@ -48,7 +48,7 @@ Sortenkatalog für Betarüben
 Der Sortenkatalog im Anhang 5 enthält Betarübensorten, deren Saatgut in Verkehr
 gebracht werden kann.
 
-AS 1998 3125
+AS 1999 429
 1
 Fassung gemäss Ziff. I der V des BLW vom 18. Febr. 2000 (AS 2000 626).
 2
@@ -137,7 +137,6 @@ Sallust
 Wintergerste:
 Antonia
 Baretta
-Djebel
 Estérel
 Hiberna
 Jasmin
@@ -149,7 +148,6 @@ Plaisant
 
 1999
 1995
-1998
 1997
 1995
 1996
@@ -162,7 +160,6 @@ Plaisant
 zweizeilig
 zweizeilig
 mehrzeilig
-mehrzeilig
 zweizeilig
 zweizeilig
 mehrzeilig
@@ -173,7 +170,6 @@ mehrzeilig
 
 131
 129
-134
 131
 11
 120
@@ -214,7 +210,7 @@ zweizeilig
 
 6
 
-Fassung gemäss Ziff. I der V des BLW vom 30. Mai 2005 (AS 2005 2299).
+Fassung gemäss Ziff. I der V des BLW vom 16. Mai 2006 (AS 2006 2291).
 
 3
 
@@ -234,14 +230,11 @@ Verantwortliche für die Erhaltungszüchtung
 4. Roggen/Secale cereale L.
 Winterroggen:
 Matador
-Oktavian2
 Picasso
 
 2002
-1996
 2000
 
-102
 102
 84
 
@@ -262,11 +255,14 @@ Ataro
 Boval
 Camino
 Drifter
-Eiger
+Eiger2
+Fluela
 Galaxie
-Habicht
+Habicht2
 Levis
+Logia
 Lona
+MAA.48
 Muveran
 Orsino
 Pegassos
@@ -298,10 +294,13 @@ Zinal
 1993
 2002
 1980
+2006
 1991
 1998
 1997
+2006
 1994
+2006
 2004
 1997
 1998
@@ -331,10 +330,13 @@ Zinal
 41
 152
 41
+41
 27
 151
 41
 41
+41
+158
 41
 41
 121
@@ -370,8 +372,8 @@ Aletsch
 Balmi
 Carasso
 Fiorina
-Frisal
-Golin
+Frisal2
+Golin2
 Greina
 Lona
 Molera
@@ -542,6 +544,7 @@ S.M.
 S.M.
 K.M.
 S.M.
+S.M.
 K.M./S.M.
 K.M.
 K.M.
@@ -568,6 +571,7 @@ S
 N
 N
 S
+N
 N
 N
 N
@@ -630,6 +634,7 @@ mittelfrüh
 mittelfrüh
 mittelspät
 mittelfrüh
+früh
 mittelspät
 früh
 mittelfrüh
@@ -653,8 +658,8 @@ früh
 132
 
 10. Mais/Zea mays L.
-Abondance
-Accu Anjou 246
+Abondance2
+Accu Anjou 2462
 Alibi Anjou 230
 Attribut
 Banguy
@@ -668,12 +673,12 @@ Banguy
 Benicia
 Birko
 Cecilia
-Diplomat
+Diplomat2
 Eurostar
 Fjord
 Gavott
 Goldenso
-Goldion
+Goldion2
 Goldmeru
 Goldville
 Helix1
@@ -708,20 +713,22 @@ LG 2275
 1998
 2000
 
+Maeva
 Magister
-Meribel
-Monopol
+Meribel2
+Monopol2
 Oldham
-Olivin
-Pernel
+Olivin2
+Pernel2
 PR35P12
 PR39G12
 Romario
 Swissgold
 Symphony1
 Tassilo
-Turini
+Turini2
 
+2006
 1993
 2003
 1997
@@ -754,7 +761,7 @@ Nördlich der Alpen als Hauptkultur geprüfte Sorten
 S:
 Südlich der Alpen als Hauptkultur geprüfte Sorten
 gestrichen; handelbar bis 1. Juni 2007
-gestrichen; handelbar bis 1. Juni 2006
+gestrichen; handelbar bis 1. Juni 2008
 
 107
 116
@@ -776,6 +783,7 @@ gestrichen; handelbar bis 1. Juni 2006
 83
 83
 83
+41
 163
 78
 78
@@ -808,10 +816,16 @@ Verantwortliche für die Erhaltungszüchtung
 Winterweizen:
 –
 Sommerweizen:
+Cornera
 Quantum
+Turelli
 
+2006
 1998
+2006
 
+41
+41
 41
 
 2. Triticale/X Triticosecale Wittm.
@@ -842,11 +856,14 @@ Granador
 41
 
 2005
+2006
 
+41
 41
 
 3. Mais/Zea mays L.
 DSP 5008C13
+DSP 2550D2
 
 7
 
@@ -1018,28 +1035,28 @@ Kita
 1992
 1992
 Listra1
+Roznovsky
+1998
 Streaker
 1992
 
 181
 182
-21
-
-Flecht-Straussgras/Agrostis stolonifera L.
-Roznovsky
-1998
-
 183
+21
 
 Wiesenfuchsschwanz/Alopecurus pratensis L.
 Alko
 1988
+Alopex
+2006
 Lipex
 1996
 Vulpera
 1988
 
 184
+162
 182
 162
 
@@ -1059,7 +1076,7 @@ Tualitin1
 183
 186
 
-Horntrespe/Bromus catharicus Vahl
+Horntrespe/Bromus catharticus Vahl
 Meribel
 1996
 
@@ -1083,9 +1100,8 @@ Amba
 1983
 Barexcel
 2004
-1
 1970
-Floreal
+Floreal1
 Loke
 1986
 Oberweihst
@@ -1104,7 +1120,7 @@ Rapido
 198
 199
 
-Fassung gemäss Ziff. I der V des BLW vom 30. Mai 2005 (AS 2005 2299).
+Fassung gemäss Ziff. I der V des BLW vom 16. Mai 2006 (AS 2006 2291).
 
 9
 
@@ -1142,8 +1158,6 @@ Intensiv
 1997
 Lidacta
 1978
-NL 13
-1997
 Pizza
 1986
 Prato
@@ -1157,7 +1171,6 @@ Prato
 116
 195
 182
-196
 194
 196
 
@@ -1185,8 +1198,8 @@ Pastelle
 1986
 Roa1
 1
-1991
 Stef
+1991
 
 21
 193
@@ -1216,6 +1229,8 @@ Darimo
 1993
 Merifest
 1993
+Pardus
+2006
 Pradel
 1998
 Predix
@@ -1233,6 +1248,7 @@ Stella
 184
 194
 202
+162
 196
 196
 196
@@ -1290,7 +1306,6 @@ Italienisches Raigras:
 Abercomo
 Alces
 Axis
-Barlizzy2
 Caballo
 Caribu
 Ellire
@@ -1306,7 +1321,6 @@ Zebu
 1995
 2000
 1990
-2000
 1995
 2005
 1985
@@ -1322,7 +1336,6 @@ Zebu
 191
 162
 162
-193
 187
 162
 162
@@ -1392,10 +1405,9 @@ Vitesse
 
 Englisches Raigras/Lolium perenne L.
 Frühe Sorten:
-Aberkite2
 Anaconda
 Arion
-Aruga2
+Artesia
 Arvella
 Arvicola
 Aubisque
@@ -1408,10 +1420,9 @@ Merlinda
 Respect
 Salamandra
 
-2001
 1996
 1991
-2001
+2006
 2001
 1996
 1996
@@ -1424,7 +1435,6 @@ Salamandra
 1996
 2001
 
-191
 194
 162
 162
@@ -1457,9 +1467,7 @@ Barmetra
 Calibra
 Elgon
 Fetione
-Meltra2
 Missouri
-Nutria2
 Pandora
 Pastoral
 Premium
@@ -1473,9 +1481,7 @@ Vercade
 2001
 1996
 2001
-1978
 1996
-1991
 1996
 1996
 2001
@@ -1493,9 +1499,7 @@ Verantwortliche für die Erhaltungszüchtung
 192
 194
 194
-202
 192
-21
 202
 116
 21
@@ -1605,6 +1609,12 @@ Tommy
 182
 194
 
+Goldhafer/Trisetum flavescens L.
+Trisett
+1992
+
+184
+
 12
 
 916.151.6
@@ -1617,13 +1627,7 @@ Registrierung
 
 Bemerkungen
 
-Goldhafer/Trisetum flavescens L.
-Trisett
-1992
-
 Verantwortliche für die Erhaltungszüchtung
-
-184
 
 2. Leguminosen/Leguminosae
 Hornschotenklee/Lotus corniculatus L.
@@ -1633,9 +1637,8 @@ Frilo
 1998
 Lotar
 1998
-1
 1992
-Odenwälder
+Odenwälder1
 Polom
 1998
 
@@ -1661,8 +1664,6 @@ Lutop
 Luzerne/Medicago sativa L.
 Alize
 1985
-2001
-Barallix2
 Cannelle
 2001
 Capri
@@ -1696,7 +1697,6 @@ Vanda
 Vela
 1981
 
-193
 193
 116
 35
@@ -1751,6 +1751,14 @@ DSP 22
 1997
 Eiffel
 1996
+Faust
+2000
+Florette
+2000
+Inovert
+2000
+Javlo
+2000
 
 214
 215
@@ -1762,6 +1770,10 @@ Eiffel
 86
 41
 216
+216
+86
+134
+35
 
 13
 
@@ -1773,10 +1785,6 @@ Sortenbezeichnung
 
 Registrierung
 
-Faust
-Florette
-Inovert
-Javlo
 Laser
 Lumina
 Major
@@ -1784,10 +1792,6 @@ Marbella
 Nitouche
 Profi
 
-2000
-2000
-2000
-2000
 2000
 2000
 2000
@@ -1827,10 +1831,6 @@ Winner
 
 Verantwortliche für die Erhaltungszüchtung
 
-216
-86
-134
-35
 214
 21
 134
@@ -1920,16 +1920,25 @@ Kvarta
 1984
 Maro
 1998
-1994
 Piroschka1
+1994
 Rotra
 1980
+Sigord
+1998
+Tedi
+1998
+Titus
+1993
 
 227
 183
 228
 229
 202
+207
+193
+184
 
 14
 
@@ -1941,21 +1950,9 @@ Sortenbezeichnung
 
 Registrierung
 
-Sigord
-Tedi
-Titus
-
-1998
-1998
-1993
-
 Bemerkungen
 
 Verantwortliche für die Erhaltungszüchtung
-
-207
-193
-184
 
 Weissklee/Trifolium repens L.
 Mittel- bis kleinblättrige Sorten:
@@ -1991,7 +1988,6 @@ Apis
 Bombus
 Gigante Lodigiano
 Merit
-N.F.G.-Gigant2
 Regal
 Seminole
 Szarvasi 41
@@ -2001,7 +1997,6 @@ Szarvasi 41
 162
 198
 230
-182
 231
 232
 233
@@ -2011,7 +2006,6 @@ Szarvasi 41
 2000
 1970
 1987
-1978
 1987
 1995
 1995
@@ -2051,11 +2045,11 @@ Aribo
 1995
 Caspar
 1995
-1
 1995
-Geo
-Herz-Freya1
+Geo1
+1
 1953
+Herz-Freya
 1
 Lofabo
 1995
@@ -2070,44 +2064,25 @@ Victor
 84
 21
 
-15
-
-916.151.6
-
-Sortenbezeichnung
-
-Vermehrungsmaterial und Pflanzgut
-
-Registrierung
-
-Bemerkungen
-
-Verantwortliche für die Erhaltungszüchtung
-
 3. Andere Arten von Futterpflanzen
 Kohlrübe, Futterraps/Brassica napus L. var. napobrassica (L.) Rchb.
 Colano
 1999
 228
-1999
-147
-Delton2
 Futterkohl/
 Brassica oleracea L. convar. Acephala (DC) Alef var. medullosa Thell + var. viridis L.
 Nokonova
 2000
 78
 1
-2
-
-16
 
 gestrichen; handelbar bis 1. Juni 2007
-gestrichen; handelbar bis 1. Juni 2006
+
+15
 
 916.151.6
 
-Sortenkatalog-Verordnung
+Vermehrungsmaterial und Pflanzgut
 
 Anhang 49
 (Art. 4)
@@ -2161,7 +2136,7 @@ Sortenbezeichnung
 
 THC-Gehalt
 Verantwortliche für die Erhaltungszüchtung
-(∆ 9-Tetrahydrocannabinol)
+(Δ 9-Tetrahydrocannabinol)
 
 168
 169
@@ -2237,7 +2212,7 @@ Vanessa
 
 3. Raps/Brassica napus L. (partim)
 Elektra
-MSP06
+Splendor
 
 2001
 2005
@@ -2251,18 +2226,19 @@ Saturna
 
 9
 
+16
+
 2000
 
 224
 
 gestrichen; handelbar bis 1. Juni 2007
-Fassung gemäss Ziff. I der V des BLW vom 30. Mai 2005 (AS 2005 2299).
 
-17
+Fassung gemäss Ziff. I der V des BLW vom 16. Mai 2006 (AS 2006 2291).
 
 916.151.6
 
-Vermehrungsmaterial und Pflanzgut
+Sortenkatalog-Verordnung
 
 Anhang 510
 (Art. 4a)
@@ -2282,8 +2258,6 @@ Risana
 
 10
 
-18
-
 2001
 2004
 2000
@@ -2297,9 +2271,12 @@ Risana
 Eingefügt durch Ziff. II der V des BLW vom 18. Febr. 2000 (AS 2000 626). Fassung
 gemäss Ziff. II Abs. 1 der V des BLW vom 19. Mai 2004 (AS 2004 2711).
 
-Sortenkatalog-Verordnung
+17
 
 916.151.6
+
+Vermehrungsmaterial und Pflanzgut
+
 Anhang 611
 (Art. 4b)
 
@@ -2336,7 +2313,7 @@ Betrieb Realta, Rothenbrunnen, CH
 Böhm Nordkartoffel, Böhlendorf, DE
 Bretagne Plants, Hanvec, FR
 C. Meijer B.V., ZG Kruiningen, NL
-Cebeco Zaden BV, Vlijmen, NL
+Innoseeds BV, Vlijmen, NL
 Ciba Geigy Semences S.A., Rueil-Malmaison Cedex, FR
 Ciba-Geigy AG, Basel, CH
 Coop de Pau, Lescar, FR
@@ -2376,7 +2353,6 @@ Novartis Seeds SA, Lombez, FR
 Offereins H., Norg, NL
 PBI, UK-Cambridge CB2 ZLQ, GB
 Petersen P. H. (Inst. Asmus Sören Petersen), Lundsgaard, DE
-Pflanzenzucht Saka GbR, Hamburg, DE
 
 54
 55
@@ -2404,22 +2380,20 @@ Pflanzenzucht Saka GbR, Hamburg, DE
 97
 101
 102
-103
 11
 
+18
+
 Eingefügt durch Ziff. II Abs. 2 der V des BLW vom 19. Mai 2004 (AS 2004 2711).
-Fassung gemäss Ziff. I der V des BLW vom 30. Mai 2005 (AS 2005 2299).
+Fassung gemäss Ziff. I der V des BLW vom 16. Mai 2006 (AS 2006 2291).
 
-19
-
-916.151.6
-
-Vermehrungsmaterial und Pflanzgut
+Sortenkatalog-Verordnung
 
 Nr.
 
 Verantwortlich für die Erhaltungszüchtung
 
+103
 106
 107
 108
@@ -2476,8 +2450,8 @@ Verantwortlich für die Erhaltungszüchtung
 175
 176
 177
-178
 
+Pflanzenzucht Saka GbR, Hamburg, DE
 Pioneer Genetique SARL, Oucques, FR
 Pioneer Hi-Bred, Freiburg Munzingen, DE
 Pioneer Hi-Bred International, Des Moines, IA, US
@@ -2505,7 +2479,7 @@ Uniplanta Saatzucht KG, Brunnen, DE
 Unisigma, Froissy, FR
 Verneuil Recherche / Semunion, Verneuil l’Etang, FR
 Zelder BV, Gennep, NL
-Cebeco Zaden BV, Lelystad, NL
+InnoseedsBV, Lelystad, NL
 Karl Schmidt, Landau, DE
 Lochow-Petkus GmbH, Northeim, DE
 Nickerson GmbH, Lehrte-Arpke, DE
@@ -2534,18 +2508,20 @@ Hempflax BV, Oude Pekela, NL
 Syngenta Seeds AB, Landskrona, SE
 Dairyland Seed Co, Sloughhouse, CA, US
 IG Saatzucht GmbH & Co KG, Biendorf, DE
-IG Saatzucht GmbH & Co KG, Bocksee, DE
-
-20
-
-Sortenkatalog-Verordnung
 
 916.151.6
+
+19
+
+916.151.6
+
+Vermehrungsmaterial und Pflanzgut
 
 Nr.
 
 Verantwortlich für die Erhaltungszüchtung
 
+178
 179
 180
 181
@@ -2602,8 +2578,8 @@ Verantwortlich für die Erhaltungszüchtung
 232
 233
 234
-235
 
+IG Saatzucht GmbH & Co KG, Bocksee, DE
 Advanta France, Nerac, FR
 Van der Have France S.a.r.l., Lectoure, FR
 ZNRO, PL
@@ -2632,7 +2608,7 @@ Boreal Kasvinjalostus Oy Boreal Plant Breeding, Jokioinen, FI
 Frøsenteret Hellerud, SNV, Skjetten, NO
 Carneau Frères S.A., Orchies, FR
 AMFO, FR
-VURV – Piest’any, Piest’any, SK
+VURV – Piest’any, SK
 SICA Caussade Semences, Caussade, FR
 Ernst Schmidt, Marktbreit, DE
 Agricultural Institute, Osijek, HU
@@ -2660,18 +2636,16 @@ Alabama Agricultural Experiment Station, Auburn, US
 Sacramento Valleymilling CO., Orbend, US
 Szarvas Research Institute, Szarvas, HU
 Agrogen, Troubsko, CZ
-Saatzucht M. Herz, DE
 
-21
+20
 
-916.151.6
-
-Vermehrungsmaterial und Pflanzgut
+Sortenkatalog-Verordnung
 
 Nr.
 
 Verantwortlich für die Erhaltungszüchtung
 
+235
 236
 237
 238
@@ -2699,7 +2673,11 @@ Verantwortlich für die Erhaltungszüchtung
 261
 262
 263
+264
+265
+266
 
+Saatzucht M. Herz, DE
 CFIAHPD, CA
 Asgrow Seed Co., Kalamazoo, Michigan, US
 Dekalb France C/O RAGT, Rodez Cedex 9, FR
@@ -2727,5 +2705,16 @@ AG Reliant Genetics, Chathan / Ontarion, CA
 Saatzucht Donau, Probstdorf, AT
 Barenbrug Research, Wolfheze, NL
 DvP, Melle, BE
+Genossenschaft Getreidesammelstelle Hüntwangen, Hüntwangen, CH
+Prof. Dr. Wilhelm Jahn-Deesbach, Giessen, DE
+Saaten-Zentrum Schöndorf, Weimar/Thür., DE
+
+916.151.6
+
+21
+
+916.151.6
 
 22
+
+Vermehrungsmaterial und Pflanzgut
