@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.900"
 title: "Verordnung betreffend die Anstellung juristischer Volontäre in der Verwaltung und an den Gerichten des Kantons Basel-Stadt"
 lang: "de"
-version: "2003-09-21"
-source: "https://www.lexfind.ch/tolv/14976/de"
+version: "2006-06-01"
+source: "https://www.lexfind.ch/tolv/14978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3554"
 format: "pdf"
 ---
@@ -41,14 +41,14 @@ Ingress in der Fassung des RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
 2)
 
 1
-1. 10. 2003 65
+1. 10. 2006 74
 
 162.900
 
 Staatspersonal: Dienstverhältnis
 
 Dauer der Anstellung
-§ 4.4a) Es werden unterschieden:
+§ 4.5) Es werden unterschieden:
 a) Volontariate in der Verwaltung und an den Gerichten; sie dauern
 in der Regel drei Monate, wobei eine Verlängerung auf maximal
 sechs Monate möglich ist.
@@ -59,8 +59,9 @@ Dauer des Volontariats beim GBA einen Monat.
 Das Anstellungsverhältnis erlischt ohne weiteres nach Ablauf der
 drei- bzw. viermonatigen Frist oder nach Ablauf der für die Verlängerung vereinbarten Frist.
 Entschädigung
-§ 5.5) Die juristischen Volontäre erhalten monatlich eine Entschädigung von Fr. 2600.– brutto. Darin inbegriffen ist der Anspruch pro rata
-temporis auf den 13. Monatslohn.
+§ 5.6) Die Entschädigung richtet sich nach den generellen Ansätzen
+für Praktika/Volontariate nach abgeschlossenem Studium gemäss den
+gültigen Lohntabellen.
 Zulagen
 § 6. Den juristischen Volontären werden bei Vorliegen der entsprechenden Voraussetzungen die dem Staatspersonal zustehenden Haushalts- und Kinderzulagen ausgerichtet.
 Ferien
@@ -75,12 +76,12 @@ Volontäre oder ledige mit Unterstützungspflicht 75% der Entschädigung.
 2
 Diese Entschädigungen werden maximal für die Dauer eines Wiederholungskurses entrichtet.
 
-4a)
+5)
 
 § 4: Abs. 1 lit. a in der Fassung des RRB vom 16. 9. 2003 (wirksam seit 21. 9.
 2003); Abs. 1 lit. b durch denselben RRB aufgehoben und ersetzt durch die bisherige lit. c.
-5)
-§ 5 in der Fassung des RRB vom 7. 12. 1999 (wirksam seit 1. 1. 2000).
+6)
+§ 5 in der Fassung des RRB vom 23. 5. 2006 (wirksam seit 1. 6. 2006).
 
 2
 
@@ -93,15 +94,15 @@ Vorsorge
 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 vom 25. Juni 1982 (BVG) bei der Pensionskasse des Basler Staatspersonals zu versichern.
 Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den
-1. April 1988 wirksam.6) Gleichzeitig werden das Reglement über den
+1. April 1988 wirksam.7) Gleichzeitig werden das Reglement über den
 Vorbereitungsdienst auf den Gerichten vom 10. Februar 1955 und das
 Reglement über den Vorbereitungsdienst beim Grundbuchamt und bei
 der Staatsanwaltschaft sowie bei andern staatlichen Verwaltungen vom
 21. Juni 1927 aufgehoben.
 
-6)
+7)
 
 Publiziert am 23. 4. 1988.
 
 3
-1. 10. 2003 65
+1. 10. 2006 74
