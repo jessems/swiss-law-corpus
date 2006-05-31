@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2006-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060515-fr-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20060601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20060601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 23 mai 2006)
+du 7 décembre 1998 (Etat le 6 juin 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du
@@ -423,7 +423,7 @@ Nouvelle teneur selon le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1e
 (RO 2003 5397).
 [RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
 annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
-RO 2006 1295 art. 76]. Voir actuellement l'O du 5 avril 2006 (RS 611.01).
+RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2005
 (RO 2003 5397).
 Introduit par le ch. I de l’O du 26 nov. 2003, en vigueur depuis le 1er janv. 2004
@@ -749,7 +749,7 @@ sur les produits agricoles transformés (RO 2005 503), le ch. I de l’O du 10 j
 (RO 2005 2533), le ch. 2 de l’annexe à l’O du 23 nov. 2005 sur la modification du tarif
 des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes législatifs
 traitant du sucre candi (RO 2005 5447), le ch. II al. 1 de l’O du 23 nov. 2005
-(RO 2005 5539) et le ch. I de l’O de l’OFAG du 24 mars 2006 (RO 2006 1133).
+(RO 2005 5539) et le ch. I de l’O de l’OFAG du 23 mai 2006 (RO 2006 2097).
 
 916.01
 
@@ -2013,7 +2013,7 @@ douane
 0.95
 28.35
 25.00
-28.00
+30.00 *
 26.00
 38.00
 38.00
@@ -2028,8 +2028,8 @@ douane
 42.85
 10.35
 22.00
-19.00 *
-21.00 *
+19.00
+21.00
 
 Numéro
 du tarif
@@ -2103,18 +2103,18 @@ douane
 0.35
 2.00
 19.00
-10.50 *
-7.50 *
+12.25 *
+8.75 *
 7.00
 14.00
-20.00 *
-20.00 *
-22.00
-8.50 *
-17.00 *
+20.00
+20.00
+24.00 *
+9.50 *
+19.00 *
 1.45
 49.00
-21.00
+19.00 *
 0.95
 3.35
 0.40
@@ -2122,16 +2122,16 @@ douane
 16.00
 22.00
 0.75
-25.00
+27.00 *
 30.00
-26.00 *
-29.00
-10.00
-26.00 *
+26.00
+31.00 *
+12.00 *
+26.00
 33.00
-26.00 *
+26.00
 37.00
-24.00 *
+25.00 *
 8.00
 33.00
 96.65
@@ -2199,7 +2199,7 @@ douane
 [1]
 
 0.00
-21.00
+19.00 *
 1.25
 2.00
 19.00
@@ -2216,22 +2216,22 @@ douane
 12.00
 14.00
 1.00
-2.00 *
-2.00 *
-2.20
-0.50 *
-2.55 *
+2.00
+2.00
+2.40 *
+0.55 *
+2.85 *
 45.90
 0.85
-2.10
+1.90 *
 8.00
-5.00
+7.00 *
 0.95
 3.00
 0.50
 2.20
-26.00 *
-23.00
+26.00
+22.00 *
 4.85
 4.85
 10.35
@@ -2246,8 +2246,8 @@ douane
 31.00
 14.00
 19.00
-20.00 *
-22.00 *
+20.00
+22.00
 
 Numéro
 du tarif
@@ -2308,7 +2308,7 @@ douane
 [1]
 
 15.00
-21.00
+19.00 *
 20.00
 0.35
 1.90
@@ -2321,17 +2321,17 @@ douane
 4.85
 20.00
 16.00
-10.50 *
-7.50 *
+12.25 *
+8.75 *
 14.00
 11.90
 46.00
 61.00
 56.50
-3.90 *
+4.35 *
 48.00
 8.00
-5.25
+4.75 *
 0.95
 3.35
 0.95
@@ -2339,20 +2339,20 @@ douane
 0.10
 62.00
 0.95
-23.00 *
-9.00
-26.00 *
+23.00
+11.00 *
 26.00
+25.00 *
 22.00
 33.00
-29.00
-25.00
-26.00 *
-25.00
-25.00 *
-26.00 *
-74.10
 31.00 *
+25.00
+28.00 *
+25.00
+25.00
+28.00 *
+74.10
+31.00
 16.00
 0.00
 0.00
@@ -2430,7 +2430,7 @@ douane
 0.00
 5.00
 6.00
-18.90
+19.70 *
 16.00
 0.10
 62.65
@@ -2438,28 +2438,28 @@ douane
 0.10
 50.70
 5.00
-0.10
-60.80
+0.70 *
+61.35 *
 5.00
-0.10
-60.80
+0.70 *
+61.35 *
 3.00
-0.10 *
-66.45 *
+1.00 *
+67.45 *
 8.00
 1.15
 29.00
 16.00
-0.10
-72.40
+0.60 *
+72.85 *
 3.00
-0.10
-36.25
+0.85 *
+36.95 *
 12.00
-0.10
-50.70
+0.65 *
+51.30 *
 18.00
-0.10
+0.55 *
 8.00
 2.20
 12.00
@@ -2471,14 +2471,14 @@ douane
 31.00
 0.00
 19.00
-5.00
+8.00 *
 0.00
 15.00
 0.00
 0.00
 0.00
 0.00
-21.00
+24.00 *
 15.00
 0.00
 0.00
@@ -2550,37 +2550,37 @@ douane
 10.35
 10.35
 10.35
-14.00 *
-0.10
+16.00 *
+0.90 *
 0.10
 0.10
 57.55
 0.10
 0.10
 43.45
-0.10
-0.10
-53.60
-0.10
-0.10
-53.60
-0.10 *
-0.10 *
-59.10 *
+0.75 *
+0.75 *
+54.20 *
+0.75 *
+0.75 *
+54.20 *
+1.10 *
+1.10 *
+60.20 *
 1.25
 1.25
 21.80
-0.10
-0.10
-65.15
-0.10
-0.10
-29.00
-0.10
-0.10
-43.45
-0.10
-0.10
+0.65 *
+0.65 *
+65.65 *
+0.90 *
+0.90 *
+29.75 *
+0.70 *
+0.70 *
+44.10 *
+0.60 *
+0.60 *
 12.00
 23.00
 16.00
@@ -2671,39 +2671,39 @@ douane
 0.00
 3.00
 5.00
-0.10
-0.10
+0.90 *
+0.90 *
 51.70
 18.00
 0.10
 83.95
-6.00 *
+8.00 *
 0.10
-53.60
+54.20 *
 11.00
-0.10
-53.60
+0.65 *
+54.20 *
 11.00
-0.10
-59.10 *
+0.65 *
+60.00 *
 9.00
-0.10 *
+1.10 *
 62.20
 5.00
 0.10
-65.15
+65.65 *
 14.00
-0.10
-29.00
+0.55 *
+29.75 *
 5.00
-0.10
-57.90
+0.80 *
+58.45 *
 12.00
-0.10
-72.80
-16.00 *
+0.70 *
+73.25 *
+18.00 *
 1.20
-0.00 *
+0.00
 17.00
 9.00
 15.00
@@ -2792,37 +2792,37 @@ douane
 6.35
 6.35
 10.35
-24.70
-1.40 *
+25.50 *
+1.60 *
 44.35
 0.10
 0.10
 78.15
 0.10
 0.10
-46.35
-0.10
-0.10
-46.35
-0.10
-0.10
-50.25 *
-0.10 *
-0.10 *
+47.00 *
+0.70 *
+0.70 *
+47.00 *
+0.70 *
+0.70 *
+51.25 *
+1.20 *
+1.20 *
 55.05
 0.10
 0.10
-57.90
-0.10
-0.10
-21.80
-0.10
-0.10
-50.70
-0.10
-0.10
-65.55
-16.00 *
+58.45 *
+0.60 *
+0.60 *
+22.60 *
+0.85 *
+0.85 *
+51.30 *
+0.75 *
+0.75 *
+66.05 *
+18.00 *
 22.00
 8.00
 0.00
@@ -2833,7 +2833,7 @@ douane
 12.00
 9.00
 0.00
-15.00 *
+20.00 *
 2.00
 27.00
 15.00
@@ -2875,20 +2875,13 @@ douane
 0.00
 15.00
 19.00
-12.00 *
-13.00 *
+14.00 *
+15.00 *
 15.00
-0.00 *
+0.00
 20.00
 20.00
 17.00
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
 
 Numéro
 du tarif
@@ -2905,17 +2898,24 @@ du tarif
 3505.1010
 3823.1210
 
+Droit de
+douane
+[1]
+
 17.00
 15.00
 15.00
 0.00
 10.00
-12.00
+14.00 *
 16.00
 13.00
 0.00
 0.00
 17.00
+
+Numéro
+du tarif
 
 2301.1011
 2302.2011
@@ -2938,9 +2938,9 @@ douane
 15.00
 19.00
 1.00
-12.00
-2.00
 14.00 *
+2.00
+12.00 *
 172.00
 22.00
 14.00
@@ -2967,9 +2967,9 @@ douane
 17.00
 0.00
 14.00
-5.00 *
 8.00 *
-7.00 *
+8.00
+7.00
 10.00
 20.00
 28.00
@@ -5371,7 +5371,7 @@ des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres acte
 relation avec l’accord du 26 octobre 2004 entre la Suisse et la CE sur les produits
 agricoles transformés (RO 2005 503, 2006 1665), le ch. I de l’O du 10 juin 2005 (RO
 2005 2533), le ch. I de l’O de l’OFAG du 27 sept. 2005 (RO 2005 4697), le ch. II al. 1 de
-l’O du 23 nov. 2005 (RO 2005 5539), le ch. 5 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression de la dénaturation de blé panifiable (RO 2006 867) et le ch. I de l'O du
+l’O du 23 nov. 2005 (RO 2005 5539), le ch. 5 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression de la dénaturation de blé panifiable (RO 2006 867) et le ch. I de l’O du
 DFE du 12 mai 2006 (RO 2006 1993).
 
 41
