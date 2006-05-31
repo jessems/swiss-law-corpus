@@ -1,237 +1,728 @@
 ---
 jurisdiction: "VD"
 number: "417.51.1"
-title: "RÈGLEMENT d'application de la loi du 26 novembre 1990 sur le financement des institutions et organismes pour personnes handicapées adultes"
+title: "RÈGLEMENT d'application de la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes handicapées --> 850.61.1"
 lang: "fr"
-version: "1992-03-13"
-source: "https://www.lexfind.ch/tolv/92263/fr"
+version: "2006-06-01"
+source: "https://www.lexfind.ch/tolv/92265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18459"
 format: "pdf"
 ---
 
 417.51.1
 RÈGLEMENT
-d'application de la loi du 26 novembre 1990 sur le financement des institutions et organismes pour personnes
-handicapées adultes
-(RLFHA)
-du 13 mars 1992 (état: 01.04.2004)
+d'application de la loi du 10 février 2004 sur les mesures
+d'aide et d'intégration des personnes handicapées
+(RLAIH)
+du 24 mai 2006 (état: 01.06.2006)
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 26 novembre 1990 sur le financement des institutions et organismes
-pour personnes handicapées adultes A
-vu le préavis du Département de la prévoyance sociale et des assurances B
+vu la loi du 10 février 2004 sur les mesures d'aide et d'intégration des personnes
+handicapées (LAIH) A
+vu le préavis du Département de la santé et de l'action sociale
 arrête
 
+Chapitre I
 Art. 1
+
+Dispositions générales
+Champ d'application
+
 1
 
-La loi sur le financement des institutions et organismes pour personnes handicapées adultes (ci-après: la loi) A est appliquée par le Département de la prévoyance
-sociale et des assurances B (ci-après: le département), Service de prévoyance et
-d'aide sociales, conformément aux dispositions qui suivent.
+Le présent règlement fixe dans le détail les modalités d'application de la loi sur
+les mesures d'aide et d'intégration pour personnes handicapées (ci-après : la loi) A,
+en précisant notamment la nature, les conditions et le financement des prestations
+prévues par cette loi, ainsi que leur surveillance par le Département en charge des
+affaires sociales (ci-après : le département).
 
-TITRE I
+2
+
+Les dispositions légales de droit fédéral en la matière sont réservées.
+
+Chapitre II
+
+Prestations et fournisseurs de prestations
+
+SECTION I
+
+STRUCTURES D'ACCUEIL
+
 Art. 2
 
-GÉNÉRALITÉS
-Définition
+Bénéficiaires (LAIH, art. 8, al. 2)
 
 1
 
-On entend par structures appropriées celles qui assurent la satisfaction des besoins des usagers au niveau du personnel, de l'organisation et de l'équipement matériel. Ces besoins concernent notamment l'hébergement, l'activité, l'animation et
-l'encadrement des usagers.
+Les mineurs handicapés de 17 ans révolus peuvent bénéficier des prestations financières de l'Etat, s'ils sont placés dans des structures d'adultes et que, selon toute
+vraisemblance, leur placement se prolongera au-delà de la majorité.
+2
 
-TITRE II
-Art. 3
-1
-
-ORGANISATION
-Reconnaissance
-
-Pour évaluer le besoin, au sens de l'article 7, lettre a) de la loi A, le département:
+Les personnes handicapées ou en grandes difficultés sociales qui atteignent l'âge
+de la retraite alors qu'elles sont hébergées dans une structure d'accueil au sens des
 
 417.51.1
--
 
+R. d'applic. LAIH
+
+articles 7 ss de la loi A, peuvent continuer à bénéficier des prestations financières
+de l'Etat.
+3
+
+Les personnes handicapées ou en grandes difficultés sociales qui ont déjà atteint
+l'âge AVS peuvent, exceptionnellement et sur accord préalable du département,
+être hébergées dans une structure d'accueil au sens des articles 7 ss de la loi et bénéficier des prestations financières de l'Etat, s'il est avéré qu'il n'existe pas de structures pour personnes âgées fournissant des prestations identiques.
+Art. 3
+
+Appartements protégés et accueil temporaire (LAIH, art. 14)
+
+1
+
+L'appartement protégé est un logement indépendant destiné à des personnes dont
+le niveau d'autonomie le permet. Il est placé sous la responsabilité d'une institution
+spécialisée ou d'une petite institution qui assume l'encadrement socio-éducatif approprié du bénéficiaire.
+2
+
+L'accueil temporaire est un hébergement de durée limitée, assumé par une institution spécialisée ou par une petite institution, assorti d'un encadrement socio-éducatif approprié.
+
+SECTION II
 Art. 4
 1
 
-R. d'applic. LFHA
+INSERTION SOCIALE ET PROFESSIONNELLE
+Mesures d'insertion
 
-procède à une estimation des prestations à fournir et du nombre de leurs
-bénéficiaires potentiels;
-s'assure que la structure dont la reconnaissance est demandée ne fait pas
-double emploi avec d'autres institutions ou organismes déjà existants tout
-en préservant la diversité des prises en charge.
-Convention
+Sont notamment considérées comme mesures d'insertion :
+a.
+b.
+c.
+d.
 
-Les conventions visées à l'article 8 de la loi A règlent notamment:
+Art. 5
+
+les mesures d'insertion en entreprise telles qu'énoncées à l'article 6 du
+présent règlement;
+les mesures de réadaptation;
+les mesures de reclassement professionnel;
+les mesures d'insertion sociale telles que :
+le conseil aux personnes handicapées ou en grandes difficultés sociales;
+le financement d'une alternative au placement résidentiel;
+le financement d'actions de socialisation.
+Ateliers protégés (LAIH, art. 17)
+
+1
+
+Les ateliers protégés sont destinés aux personnes majeures, handicapées ou en
+grandes difficultés sociales, qui n'ont pas atteint l'âge de la retraite et qui peuvent
+tirer bénéfice des activités offertes.
+
+2
+
+Les personnes handicapées ou en grandes difficultés sociales qui atteignent l'âge
+de la retraite alors qu'elles sont en atelier protégé peuvent continuer à bénéficier
+des prestations financières de l'Etat.
+
+3
+
+Les personnes handicapées ou en grandes difficultés sociales qui ont déjà atteint
+l'âge de la retraite peuvent, sur accord préalable du département, bénéficier des
+
+Formation des handicapés
+
+417.51.1
+
+prestations de l'Etat, s'il est avéré que cette mesure est nécessaire et qu'il n'existe
+pas de structures offrant des prestations identiques aux personnes âgées. Le département est informé annuellement du nombre de bénéficiaires.
+4
+
+Une évaluation du bien-fondé de la mesure peut être requise par le département à
+l'atelier concerné.
+Art. 6
+
+Mesures d'insertion en entreprise (LAIH, art. 19)
+
+1
+
+Le département peut proposer des mesures d'insertion en entreprise aux personnes handicapées.
+2
+
+Sont notamment considérées comme mesures d'insertion en entreprise :
+-
+
+la prise en charge financière de la formation;
+
+-
+
+le soutien et l'accompagnement lors de la recherche d'emploi et de la réalisation du placement;
+
+-
+
+les mesures d'accompagnement en entreprise et de maintien en emploi;
+
+-
+
+les indemnités accordées aux entreprises;
+
+-
+
+l'octroi d'indemnités si la personne perçoit, en raison de son handicap, un
+salaire inférieur au revenu d'insertion et que les prestations d'assurance
+sociale ne permettent pas d'atteindre ce montant minimum. La demande
+d'indemnisation doit être présentée préalablement chaque année au département.
+
+3
+
+Le département peut déléguer la délivrance de ces prestations à un organisme en
+milieu ouvert, un atelier protégé ou une institution.
+Art. 7
+
+1
+
+2
+
+3
+
+Procédure
+
+La demande de mesures d'insertion est déposée auprès du département par :
+-
+
+la personne handicapée ou son représentant légal;
+
+-
+
+l'atelier protégé;
+
+-
+
+l'organisme en charge du dossier;
+
+-
+
+l'entreprise.
+
+La demande argumentée doit notamment préciser :
+-
+
+la nature de la mesure;
+
+-
+
+les moyens qu'elle implique (modalités et ressources);
+
+-
+
+le coût;
+
+-
+
+la durée.
+
+Le département coordonne son action avec le Département de l'économie, Service
+de l'emploi.
+
+417.51.1
+Art. 8
+1
+
+R. d'applic. LAIH
+
+Bénéficiaires
+
+Peuvent notamment bénéficier des mesures d'insertion en entreprise :
+a.
+b.
+
+c.
+d.
+
+les personnes au bénéfice d'une rente de l'assurance invalidité;
+les personnes handicapées nécessitant un complément de formation au
+terme d'un reclassement professionnel assuré par l'assurance invalidité ou
+celles nécessitant une deuxième formation non assurée par l'assurance invalidité;
+les personnes handicapées pouvant être intégrées professionnellement
+moyennant un service de suite spécialisé ou un parrainage assuré par un
+collègue non handicapé;
+les personnes présentant un taux d'invalidité trop faible pour ouvrir un
+droit à une rente ou celles ne remplissant pas les conditions de l'assurance
+invalidité.
+
+Chapitre III
+Art. 9
+
+Compétences du département
+
+Autorisation d'exploiter (LAIH, art. 24)
+
+1
+
+La demande d'autorisation d'exploiter une institution spécialisée, une petite institution ou un atelier protégé doit être présentée par écrit au département.
+2
+
+L'autorisation d'exploiter est octroyée au conseil de fondation ou au comité de
+l'association et à la direction. Elle est délivrée pour une durée de 5 ans.
+3
+
+La première autorisation est délivrée à titre provisoire pour une durée de trois ans.
+
+4
+
+Les directives du département précisent les pièces justificatives à fournir.
+
+Art. 10
+1
+
+La demande d'autorisation doit notamment contenir :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+
+Art. 11
+1
+
+Conditions d'octroi générales
+le but
+la ou les catégorie(s) de bénéficiaires et leur description;
+la capacité d'accueil;
+les prestations fournies;
+les conditions financières;
+l'organisation de la structure;
+les informations sur la constitution juridique;
+la dotation et les qualifications de la direction et du personnel.
+Conditions financières
+
+Le fournisseur de prestations doit démontrer sa viabilité financière, cas échéant
+grâce à l'octroi de subventions.
+
+Formation des handicapés
+
+417.51.1
+
+2
+
+Lors de la 1ère demande d'autorisation, l'institution doit établir un budget prévisionnel sur trois ans.
+Art. 12
+
+1
+
+Critères de qualité
+
+Le département fixe des critères de qualité qui portent notamment sur :
+
+a.
+l'accompagnement quotidien des bénéficiaires;
+b.
+la dotation et la qualification du personnel;
+c.
+l'organisation de l'institution;
+d.
+la qualité de la vie sociale et culturelle;
+e.
+le respect de l'identité de la personne;
+f.
+l'accès aux soins médicaux, dentaires et pharmaceutiques;
+g.
+le service hôtelier.
+2
+Ces critères doivent être respectés par le fournisseur de prestations et par son personnel, le cas échéant dans le délai imparti par le département.
+Art. 13
+
+Renouvellement de l'autorisation
+
+1
+
+Le renouvellement de l'autorisation d'exploiter doit faire l'objet d'une demande
+présentée par la structure dans un délai de 6 mois précédant l'échéance de l'autorisation en vigueur.
+2
+
+Le département précise les informations qui doivent lui être fournies pour le renouvellement de l'autorisation.
+3
+
+Tout changement de direction, toute modification de la capacité d'accueil, toute
+modification du but et tout projet de transformation ou d'aménagement nouveau,
+doit faire l'objet d'une demande préalable auprès du département.
+Art. 14
+
+Séparation des pouvoirs
+
+1
+
+Les fonctions de membre d'un organe de haute direction des fournisseurs de prestations constitués en fondation ou association, par exemple du conseil de fondation
+ou du comité d'association, et de membre de la direction de la structure ne sont pas
+compatibles.
+Art. 15
+
+1
+
+Reconnaissance (LAIH, art. 25)
+
+Avant de reconnaître une structure, le département :
+a.
+b.
+
+procède à une estimation des prestations à fournir par le fournisseur de
+prestations et du nombre de bénéficiaires potentiels;
+s'assure qu'il ne fait pas double emploi avec d'autres institutions, organismes en milieu ouvert ou ateliers protégés déjà existants, tout en préservant la diversité des prises en charge;
+
+417.51.1
+c.
+
+R. d'applic. LAIH
+
+s'assure qu'il peut s'intégrer, le cas échéant, dans la planification cantonale des besoins.
+
+Chapitre IV
+Art. 16
+
+Surveillance
+
+Surveillance des prestations
+
+1
+
+Le département, par le Service de prévoyance et d'aide sociales (ci-après : le
+SPAS), surveille les fournisseurs de prestations et s'assure de la qualité des prestations délivrées aux bénéficiaires.
+
+2
+
+Le département peut être représenté au sein du comité de direction, à sa demande
+ou à celle de la direction de la structure.
+
+3
+Il peut confier des tâches de surveillance à des organismes ou personnes externes
+et qualifiés à cet égard.
+
+Art. 17
+1
+
+La surveillance du fournisseur de prestations porte notamment sur :
+-
+
+-
+
+-
+
+Art. 18
+1
+
+Objet de la surveillance
+l'organisation de la structure et de sa direction;
+l'effectif, la qualification et les compétences de la direction et du personnel;
+les conditions d'admission et de sortie du bénéficiaire, la documentation
+du suivi, les modes de communication interne et de collaboration entre
+fournisseur de prestations et bénéficiaire, ainsi que l'évaluation de sa satisfaction;
+le cadre de vie, les équipements et les installations assurant la sécurité du
+bénéficiaire, son autonomie et un confort suffisant et répondant aux besoins spécifiques qui résultent de son âge ou de son état de santé psychique et physique; les concepts socio-éducatifs et les programmes
+d'intervention individualisés;
+le respect des droits du bénéficiaire et la prévention de toute forme de
+maltraitance (mauvais traitements);
+le respect de l'application des directives du département en matière de
+mesures de contrainte en institution spécialisée;
+la politique de prévention sanitaire, l'accès aux soins médicaux et l'alimentation;
+la politique relative aux contacts sociaux, les rapports avec les proches et
+le représentant légal, le respect de la vie affective et spirituelle et les possibilités de travail.
+Surveillance financière
+
+Le département contrôle et vérifie l'application des directives relatives aux institutions vaudoises subventionnées, notamment au niveau de la comptabilité, de la
+
+Formation des handicapés
+
+417.51.1
+
+présentation des comptes et du budget et de l'utilisation des subventions conforme
+à leur but.
+Art. 19
+
+Modalités de la surveillance (LAIH, art. 27)
+
+1
+
+Les contrôles du SPAS sont réguliers. Chaque structure d'accueil est visitée au
+moins une fois par an.
+
+2
+
+Le SPAS est habilité à procéder sans préavis à l'inspection des structures d'accueil, notamment lorsque l'efficacité du contrôle en dépend.
+3
+
+Il dispose d'un libre accès aux locaux, aux documents liés à l'organisation de la
+structure d'accueil, aux renseignements sur les qualifications du personnel et aux
+dossiers des bénéficiaires, sous réserve des dispositions fédérales et cantonales sur
+la protection des données. Il peut entendre le personnel ainsi que les bénéficiaires.
+
+4
+
+Si la présence de la direction est requise lors de l'inspection, le SPAS l'en informe
+au préalable.
+
+5
+
+Le SPAS assure le suivi des inspections et prévoit à cet effet des interventions planifiées. En cas de besoin, il émet des recommandations, détermine des objectifs
+d'amélioration et exige des mesures correctrices, en impartissant des délais.
+6
+
+Des dysfonctionnements graves ou répétés sont signalés au chef du département,
+qui prend les mesures nécessaires.
+7
+
+Le département précise par voie de directives, les modalités de surveillance et les
+exigences de qualité.
+Art. 20
+
+Obligation de renseigner (LAIH, art. 31)
+
+1
+
+La direction et le personnel des fournisseurs de prestations sont tenus d'informer
+le SPAS dans les meilleurs délais lorsqu'un événement grave survient dans le cadre
+de la prise en charge des bénéficiaires.
+Art. 21
+
+Autres mesures (LAIH, art.56)
+
+1
+
+Le département est habilité à prendre toutes les mesures administratives nécessaires pour assurer un fonctionnement de la structure conforme aux exigences légales
+et réglementaires.
+
+2
+
+Le département peut retirer aux responsables en cause, temporairement ou définitivement, l'autorisation d'exploiter leur établissement.
+
+417.51.1
+
+R. d'applic. LAIH
+
+Chapitre V
+Art. 22
+
+Mesures financières
+Aide individuelle (LAIH, art. 32)
+
+1
+
+Les bénéficiaires peuvent déposer auprès du département une demande d'aide individuelle qui doit comprendre un tableau des dépenses et des ressources (fortune
+et revenu).
+2
+
+Dans sa demande de subside, le bénéficiaire autorise le département à vérifier
+l'exactitude des données fournies. La confidentialité des données est garantie.
+
+3
+
+Le montant de l'aide et les conditions et modalités d'octroi sont fixés dans les directives.
+Art. 23
+
+Octroi de la subvention pour les institutions spécialisées, les ateliers protégés et les organismes en milieu ouvert (LAIH, art. 33
+et 53)
+
+1
+
+L'Etat peut octroyer une subvention à l'institution spécialisée, l'organisme en milieu ouvert et l'atelier protégé si, malgré une gestion adéquate et le respect des directives en vigueur, l'exercice comptable est déficitaire.
+2
+La demande de subvention est adressée au département et doit être accompagnée
+des comptes annuels et du bilan ainsi que de documents annexes tels que fiches de
+salaire du personnel et nombre de personnes handicapées accueillies.
+3
+
+La demande doit être présentée chaque année.
+
+4
+
+La subvention cantonale est subsidiaire à la subvention de l'assurance invalidité
+et à toute autre forme de financement, à l'exception des dons.
+5
+
+Le montant de l'aide et les conditions et modalités d'octroi sont fixés dans les directives.
+Art. 24
+
+Contribution personnelle (LAIH, art. 39)
+
+1
+
+La contribution personnelle, est calculée en tenant compte des éléments suivants,
+sous déduction d'un montant fixé par le département pour les dépenses personnelles de l'intéressé :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+un pourcentage du salaire selon le barème établi par le département;
+rente assurance invalidité/vieillesse;
+totalité des prestations complémentaires;
+allocation d'impotence au prorata des journées de présence;
+autres rentes;
+forfait éventuel des caisses maladie;
+montant correspondant à celui déduit par les prestations complémentaires
+en raison de la fortune mobilière;
+
+Formation des handicapés
+
+2
+
+417.51.1
+
+h.
+totalité des autres ressources.
+Les directives précisent les modalités de calcul en cas de fortune immobilière.
+
+3
+
+La contribution personnelle s'élève au maximum au montant du prix de revient
+journalier.
+
+4
+
+Le montant pour frais personnels et besoins inhérents à la personne est déterminé
+par les directives émises par le département.
+Art. 25
+
+1
+
+Calcul du prix journalier (LAIH, art. 40)
+
+Pour le calcul du prix de revient journalier sont pris en considération :
 a.
 b.
 c.
 d.
 e.
 
-Art. 5
+Art. 26
 
-la mission de l'institution ou de l'organisme;
-les prestations offertes et le type de clientèle;
-la dotation en personnel ainsi que sa qualification et sa classification;
-les principes de financement;
-le contrôle financier.
-Surveillance
+un excédent des charges reconnues qui se détermine sur la base d'un budget d'exploitation présenté conformément aux directives et précédant
+l'année considérée;
+d'un rendement de la fortune. Si celui-ci est manifestement faible le département applique le taux hypothécaire moyen;
+des ressources propres de l'institution qui comprennent notamment les
+remboursements du personnel (alimentation, loyer, etc.) et les recettes diverses (à l'exception des legs, dons et collectes);
+d'autres contributions dont notamment les subventions fédérales, les allocations d'impotence, les contributions des caisses maladie;
+un taux d'occupation calculé sur la base des capacités de la structure, de
+sa spécificité et de sa clientèle.
+Accord tarifaire (LAIH, art. 41)
 
 1
 
-Le département s'assure de la qualité des prestations offertes aux usagers des institutions et organismes. Entrent notamment dans ces prestations:
-1.
-2.
-3.
-
-la dotation, la qualification, les possibilités de formation et de perfectionnement du personnel d'encadrement;
-l'accompagnement quotidien des usagers;
-le service hôtelier.
-
-Art. 6
-1
-
-Le département contrôle la conformité des comptes au budget négocié et vérifie
-l'application des directives relatives aux équipements subventionnés.
+Le département se détermine sur le tarif des placements des petites institutions et
+autres milieux d'accueil lorsqu'il participe au financement.
 2
 
-L'institution ou l'organisme a l'obligation de recevoir en tout temps une délégation du département ou un organe de contrôle mandaté par lui pour prendre connaissance de la comptabilité.
-Art. 7
+Sont notamment pris en compte les frais hôteliers, le temps consacré à la personne, les prestations fournies et la spécificité de la structure d'accueil, selon les directives du département.
+
+Chapitre VI
+Art. 27
+
+Subvention et aide individuelle
+
+Subvention à l'investissement
 
 1
 
-Autorisation
+Les projets d'achat, de construction, d'agrandissement, de rénovation, d'adaptation, de transformation et d'équipement doivent être soumis au département et établis selon ses directives en la matière.
+Art. 28
 
-L'autorisation d'exploiter précise notamment:
--
-
-la durée de l'autorisation;
-la capacité maximum d'accueil;
-l'obligation de soumettre au département tout changement de direction,
-toute modification de la capacité d'accueil et tout projet de transformation
-ou d'aménagement nouveau.
-
-Art. 8
 1
 
-La procédure à suivre est la suivante:
+Avances
+
+Le département peut accorder des avances. Ces avances sont remboursables. Elles
+peuvent être compensées par le montant de l'aide ou de la subvention finalement
+accordée.
+
+417.51.1
+Art. 29
+
+R. d'applic. LAIH
+
+Placement hors canton (LAIH, art. 47)
+
+1
+
+Le placement hors canton est notamment justifié lorsque les structures cantonales
+ne permettent pas de répondre aux besoins du bénéficiaire ou s'avèrent moins
+adaptées ou lorsque le placement est approprié au vue des liens étroits que celui-ci
+entretient hors canton.
+Art. 30
+
+Obligation de remboursement (LAIH, art. 48)
+
+1
+
+Les modalités de remboursement de l'aide individuelle sont fixées par le biais
+d'une déclaration d'engagement de la personne débitrice, et tiennent compte de sa
+situation particulière.
+
+2
+
+Les modalités portent notamment sur la périodicité et le montant remboursé.
+
+Chapitre VII
+Art. 31
+
+Financement d'autres mesures
+
+Aide à l'insertion sociale et professionnelle (LAIH, art. 52)
+
+1
+
+Le département peut apporter une aide financière à la structure d'accueil, l'atelier
+protégé et l'organisme en milieu ouvert qui répondent aux critères des articles 24
+ss de la loi A.
+2
+Il peut notamment financer les mesures d'accompagnement et d'encadrement de
+la personne insérée ainsi que les mesures de sensibilisation de l'entreprise.
+3
+
+L'aide financière est fournie à la structure d'accueil, l'atelier protégé et l'organisme en milieu ouvert qui effectue le cas échéant le versement en mains de l'entreprise et de la personne handicapée.
+
+4
+Le montant de l'aide et les conditions et modalités d'octroi son fixés dans les directives.
+
+Art. 32
+
+Rétribution de la personne
+
+1
+
+Le département peut contribuer à la rétribution de la personne en atelier protégé,
+en organisme en milieu ouvert ou en entreprise.
+
+Chapitre VIII
+Art. 33
+1
+
+Dispositions finales et sanctions
+
+Sanctions (LAIH, art. 56)
+
+Le département ordonne la fermeture des autres milieux d'accueil lorsque ceuxci ne donnent pas suite aux injonctions ou si, après vérification par le département,
+il apparaît que le problème n'est pas résolu.
 
 Formation des handicapés
 
-417.51.1
-
--
-
-une demande d'autorisation d'exploiter doit être présentée au département;
-
--
-
-les informations à joindre doivent être conformes aux «directives du département sur les demandes d'autorisation d'exploiter».
-
-TITRE III
-Art. 9
-
-MESURES FINANCIÈRES
-Subventions aux investissements
-
-1
-
-Les projets d'achat, de construction, d'agrandissement, de rénovation, d'adaptation, de transformation et d'équipement soumis au département doivent être établis
-selon ses directives en la matière.
-Art. 10
-
-Subventions à l'exploitation
-
-1
-
-L'excédent des charges reconnues se détermine sur la base d'un budget d'exploitation présenté jusqu'au 30 avril précédant l'année considérée.
-Art. 11
-
-Institutions
-
-1
-
-En règle générale, une négociation portant sur les charges fixes et variables intervient entre le département et l'institution afin d'établir le budget d'exploitation.
-Art. 12
-1
-
-Le calcul des subventions à l'exploitation s'établit sur la base du prix de revient
-brut journalier, sous déduction des recettes propres de l'institution et des contributions individuelles des pensionnaires, multiplié par le nombre de journées considérées. Les directives du département donnent le détail du mode de calcul.
-Art. 13
-
-Contributions individuelles
-
-1
-
-La contribution individuelle, qui s'élève au maximum au montant du prix de revient journalier, est calculée en tenant compte des éléments suivants:
-1.
-
-rente assurance-invalidité/vieillesse;
-
-2.
-
-totalité des prestations complémentaires;
-
-3.
-
-allocation d'impotence au prorata des journées de présence;
-
-4.
-
-autres rentes;
-
-5.
-
-forfait éventuel des caisses-maladie;
-
-6.
-
-un pourcentage du salaire selon le barème établi par le département;
-
-7.
-
-1/15e par année de la part de la fortune mobilière supérieure à
-Fr. 25 000.-;
-
-8.
-
-totalité des autres ressources.
+Art. 34
 
 417.51.1
 
-R. d'applic. LFHA
-
-2
-
-De ces ressources est déduit un montant fixé par le département pour les dépenses
-personnelles de l'intéressé.
-3
-
-Pour les personnes ayant une fortune immobilière, une garantie hypothécaire sera
-constituée.
-
-4
-
-Pour les personnes sans ressource, l'aide sociale intervient.
-
-Art. 14
-
-Organismes en milieu ouvert
+Abrogation
 
 1
 
-La subvention aux organismes en milieu ouvert est subsidiaire aux autres subventions (Confédération, communes, etc.) et se calcule sur la base d'un budget selon
-les directives du département.
+Le règlement du 13 mars 1992 d'application de la loi du 26 novembre 1990 sur le
+financement des institutions et organismes pour personnes handicapées adultes est
+abrogé.
+Art. 35
 
-TITRE IV
-Art. 15
 1
 
-DISPOSITION FINALE
 Entrée en vigueur
 
-Le Département de la prévoyance sociale et des assurances A est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
+Le département est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juin 2006.
