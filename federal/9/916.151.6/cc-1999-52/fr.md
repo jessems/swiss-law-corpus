@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/52"
 title: "Ordonnance de l'OFAG du 7 décembre 1998 sur le catalogue des variétés de céréales, de pommes de terre, de plantes fourragères, de plantes oléagineuses et à fibres ainsi que de betteraves (Ordonnance sur le catalogue des variétés)"
 lang: "fr"
-version: "2005-06-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20050610/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20050610-fr-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/52/20060601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-52-20060601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur le catalogue des variétés de céréales, de pommes de terre,
 de plantes fourragères, de plantes oléagineuses et à fibres
 ainsi que de betteraves1
 (Ordonnance sur le catalogue des variétés)
-du 7 décembre 1998 (Etat le 7 juin 2005)
+du 7 décembre 1998 (Etat le 13 juin 2006)
 
 L’Office fédéral de l’agriculture,
 vu l’art. 4, al. 3, de l’ordonnance du 7 décembre 1998 sur les semences2,
@@ -52,7 +52,7 @@ Catalogue des variétés de betteraves
 Le catalogue des variétés de l’annexe 5 contient les variétés de betteraves dont les
 semences peuvent être mises en circulation.
 
-RO 1998 3125
+RO 1999 429
 Nouvelle teneur du titre selon le ch. I de l’O de l’OFAG du 18 fév. 2000 (RO 2000 626).
 RS 916.151
 Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 fév. 2000 (RO 2000 626).
@@ -112,7 +112,7 @@ Avoine à grain jaune
 Avoine à grain jaune
 Avoine à grain jaune
 Avoine à grain blanc
-avoine à grain nu
+Avoine à grain nu
 
 155
 134
@@ -124,7 +124,6 @@ avoine à grain nu
 
 1999
 1995
-1998
 1997
 1995
 1996
@@ -137,7 +136,6 @@ avoine à grain nu
 2 rangs
 2 rangs
 6 rangs
-6 rangs
 2 rangs
 2 rangs
 6 rangs
@@ -148,7 +146,6 @@ avoine à grain nu
 
 131
 129
-134
 131
 11
 120
@@ -207,7 +204,6 @@ Sallust
 Orge d’automne:
 Antonia
 Baretta
-Djebel
 Estérel
 Hiberna
 Jasmin
@@ -219,7 +215,7 @@ Plaisant
 
 6
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 30 mai 2005 (RO 2005 2299).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 mai 2006 (RO 2006 2291).
 
 3
 
@@ -239,14 +235,11 @@ Responsable de la sélection conservatrice
 4. Seigle/Secale cereale L.
 Seigle d’automne:
 Matador
-Oktavian2
 Picasso
 
 2002
-1996
 2000
 
-102
 102
 84
 
@@ -267,11 +260,14 @@ Ataro
 Boval
 Camino
 Drifter
-Eiger
+Eiger2
+Fluela
 Galaxie
-Habicht
+Habicht2
 Levis
+Logia
 Lona
+MAA.48
 Muveran
 Orsino
 Pegassos
@@ -303,10 +299,13 @@ Zinal
 1993
 2002
 1980
+2006
 1991
 1998
 1997
+2006
 1994
+2006
 2004
 1997
 1998
@@ -336,10 +335,13 @@ Zinal
 41
 152
 41
+41
 27
 151
 41
 41
+41
+158
 41
 41
 121
@@ -375,8 +377,8 @@ Aletsch
 Balmi
 Carasso
 Fiorina
-Frisal
-Golin
+Frisal2
+Golin2
 Greina
 Lona
 Molera
@@ -549,6 +551,7 @@ M.E.
 M.E.
 M.G.
 M.E.
+M.E.
 M.G./M.E.
 M.G.
 M.G.
@@ -575,6 +578,7 @@ S
 N
 N
 S
+N
 N
 N
 N
@@ -616,8 +620,8 @@ N
 132
 
 10. Maïs/Zea mays L.
-Abondance
-Accu Anjou 246
+Abondance2
+Accu Anjou 2462
 Alibi Anjou 230
 Attribut
 Banguy
@@ -631,12 +635,12 @@ Banguy
 Benicia
 Birko
 Cecilia
-Diplomat
+Diplomat2
 Eurostar
 Fjord
 Gavott
 Goldenso
-Goldion
+Goldion2
 Goldmeru
 Goldville
 Helix1
@@ -671,20 +675,22 @@ LG 2275
 1998
 2000
 
+Maeva
 Magister
-Meribel
-Monopol
+Meribel2
+Monopol2
 Oldham
-Olivin
-Pernel
+Olivin2
+Pernel2
 PR35P12
 PR39G12
 Romario
 Swissgold
 Symphony1
 Tassilo
-Turini
+Turini2
 
+2006
 1993
 2003
 1997
@@ -738,6 +744,7 @@ mi-précoce
 mi-précoce
 mi-tardive
 mi-précoce
+précoce
 mi-tardive
 précoce
 mi-précoce
@@ -774,6 +781,7 @@ précoce
 83
 83
 83
+41
 163
 78
 78
@@ -797,7 +805,7 @@ aptitude à la culture principale testée au nord des Alpes
 S:
 aptitude à la culture principale testée au sud des Alpes
 Retirée: commercialisable jusqu’au 1er juin 2007
-Retirée: commercialisable jusqu’au 1er juin 2006
+Retirée: commercialisable jusqu’au 1er juin 2008
 
 916.151.6
 
@@ -816,10 +824,16 @@ Responsable de la sélection conservatrice
 Blé d’automne:
 –
 Blé de printemps:
+Cornera
 Quantum
+Turelli
 
+2006
 1998
+2006
 
+41
+41
 41
 
 2. Triticale/X Triticosecale Wittm.
@@ -850,11 +864,14 @@ Granador
 41
 
 2005
+2006
 
+41
 41
 
 3. Maïs/Zea mays L.
 DSP 5008C13
+DSP 2550D2
 
 7
 
@@ -1026,28 +1043,28 @@ Kita
 1992
 1992
 Listra1
+Roznovsky
+1998
 Streaker
 1992
 
 181
 182
-21
-
-Agrostide stolonifère/Agrostis stolonifera L.
-Roznovsky
-1998
-
 183
+21
 
 Vulpin des prés/Alopecurus pratensis L.
 Alko
 1988
+Alopex
+2006
 Lipex
 1996
 Vulpera
 1988
 
 184
+162
 182
 162
 
@@ -1060,15 +1077,15 @@ Grano1
 Median
 1998
 1
-1992
 Tualitin
+1992
 
 184
 185
 183
 186
 
-Bromus catharicus Vahl
+Bromus catharticus Vahl
 Meribel
 1996
 
@@ -1092,14 +1109,17 @@ Amba
 1983
 Barexcel
 2004
-Floreal1
+1
 1970
+Floreal
 Loke
 1986
 Oberweihst
 1976
 Padania
 1997
+Rapido
+1991
 8
 
 192
@@ -1108,8 +1128,9 @@ Padania
 139
 197
 198
+199
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 30 mai 2005 (RO 2005 2299).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 mai 2006 (RO 2006 2291).
 
 9
 
@@ -1122,21 +1143,15 @@ de la variété
 
 Enregistrement
 
-Remarques
-
-Responsable de la sélection conservatrice
-
-Rapido
-
-1991
-
-199
-
 Reda
 Trebina1
 
 1976
 1991
+
+Remarques
+
+Responsable de la sélection conservatrice
 
 162
 200
@@ -1149,8 +1164,8 @@ Accord
 Baraula
 1970
 1
-1983
 Dorise
+1983
 Foly
 2005
 Greenly
@@ -1159,8 +1174,6 @@ Intensiv
 1997
 Lidacta
 1978
-NL 13
-1997
 Pizza
 1986
 Prato
@@ -1174,7 +1187,6 @@ Prato
 116
 195
 182
-196
 194
 196
 
@@ -1232,6 +1244,8 @@ Darimo
 1993
 Merifest
 1993
+Pardus
+2006
 Pradel
 1998
 Predix
@@ -1249,6 +1263,7 @@ Stella
 184
 194
 202
+162
 196
 196
 196
@@ -1272,6 +1287,8 @@ Roland
 Runo
 Tamara
 1998
+Terhi
+1998
 
 193
 193
@@ -1280,6 +1297,7 @@ Tamara
 184
 181
 183
+203
 
 10
 
@@ -1294,14 +1312,13 @@ Enregistrement
 
 Remarques
 
-Terhi
-1998
+Responsable de la sélection conservatrice
+
 Lolium multiflorum Lam.
 Ray-grass d’Italie:
 Abercomo
 Alces
 Axis
-Barlizzy2
 Caballo
 Caribu
 Ellire
@@ -1314,14 +1331,9 @@ Rangifer
 Vicugna
 Zebu
 
-Responsable de la sélection conservatrice
-
-203
-
 1995
 2000
 1990
-2000
 1995
 2005
 1985
@@ -1337,7 +1349,6 @@ Responsable de la sélection conservatrice
 191
 162
 162
-193
 187
 162
 162
@@ -1407,10 +1418,9 @@ Vitesse
 
 Ray-grass anglais/Lolium perenne L.
 Variétés précoces:
-Aberkite2
 Anaconda
 Arion
-Aruga2
+Artesia
 Arvella
 Arvicola
 Aubisque
@@ -1421,11 +1431,11 @@ Lacerta
 Lipresso
 Merlinda
 Respect
+Salamandra
 
-2001
 1996
 1991
-2001
+2006
 2001
 1996
 1996
@@ -1436,8 +1446,8 @@ Respect
 2001
 1991
 1996
+2001
 
-191
 194
 162
 162
@@ -1451,6 +1461,7 @@ Respect
 182
 202
 21
+162
 
 11
 
@@ -1463,16 +1474,6 @@ de la variété
 
 Enregistrement
 
-Remarques
-
-Responsable de la sélection conservatrice
-
-Salamandra
-
-2001
-
-162
-
 Variétés tardives:
 Acento
 Alligator
@@ -1480,9 +1481,7 @@ Barmetra
 Calibra
 Elgon
 Fetione
-Meltra2
 Missouri
-Nutria2
 Pandora
 Pastoral
 Premium
@@ -1496,9 +1495,7 @@ Vercade
 2001
 1996
 2001
-1978
 1996
-1991
 1996
 1996
 2001
@@ -1506,15 +1503,17 @@ Vercade
 1996
 2001
 
+Remarques
+
+Responsable de la sélection conservatrice
+
 147
 162
 193
 192
 194
 194
-202
 192
-21
 202
 116
 21
@@ -1624,6 +1623,12 @@ Tommy
 182
 194
 
+Avoine jaunâtre/Trisetum flavescens L.
+Trisett
+1992
+
+184
+
 12
 
 916.151.6
@@ -1637,13 +1642,7 @@ Enregistrement
 
 Remarques
 
-Avoine jaunâtre/Trisetum flavescens L.
-Trisett
-1992
-
 Responsable de la sélection conservatrice
-
-184
 
 2. Légumineuses/Leguminosae
 Lotier corniculé/Lotus corniculatus
@@ -1653,8 +1652,9 @@ Frilo
 1998
 Lotar
 1998
+1
 1992
-Odenwälder1
+Odenwälder
 Polom
 1998
 
@@ -1679,8 +1679,6 @@ Lutop1
 Luzerne/Medicago sativa L.
 Alize
 1985
-2001
-Barallix2
 Cannelle
 2001
 Capri
@@ -1714,7 +1712,6 @@ Vanda
 Vela
 1981
 
-193
 193
 116
 35
@@ -1767,6 +1764,14 @@ Decor
 2000
 DSP 22
 1997
+Eiffel
+1996
+Faust
+2000
+Florette
+2000
+Inovert
+2000
 
 214
 215
@@ -1777,6 +1782,10 @@ DSP 22
 35
 86
 41
+216
+216
+86
+134
 
 13
 
@@ -1789,10 +1798,6 @@ de la variété
 
 Enregistrement
 
-Eiffel
-Faust
-Florette
-Inovert
 Javlo
 Laser
 Lumina
@@ -1801,10 +1806,6 @@ Marbella
 Nitouche
 Profi
 
-1996
-2000
-2000
-2000
 2000
 2000
 2000
@@ -1817,10 +1818,6 @@ Remarques
 
 Responsable de la sélection conservatrice
 
-216
-216
-86
-134
 35
 214
 21
@@ -1934,13 +1931,25 @@ Kvarta
 1984
 Maro
 1998
-Piroschka1
 1994
+Piroschka1
+Rotra
+1980
+Sigord
+1998
+Tedi
+1998
+Titus
+1993
 
 227
 183
 228
 229
+202
+207
+193
+184
 
 14
 
@@ -1953,24 +1962,9 @@ de la variété
 
 Enregistrement
 
-Rotra
-Sigord
-Tedi
-Titus
-
-1980
-1998
-1998
-1993
-
 Remarques
 
 Responsable de la sélection conservatrice
-
-202
-207
-193
-184
 
 Trèfle blanc/Trifolium repens L.
 Variétés à feuilles petites à moyennes:
@@ -2011,9 +2005,6 @@ Gigante Lodigiano
 1970
 Merit
 1987
-2
-1978
-N.F.G.-Gigant
 Regal
 1987
 Seminole
@@ -2027,7 +2018,6 @@ Szarvasi 4
 162
 198
 230
-182
 231
 232
 233
@@ -2066,8 +2056,8 @@ Caspar
 1995
 1995
 Geo1
-1953
 Herz-Freya1
+1953
 Lofabo1
 1995
 Victor
@@ -2081,45 +2071,25 @@ Victor
 84
 21
 
-15
-
-916.151.6
-
-Dénomination
-de la variété
-
-Agriculture
-
-Enregistrement
-
-Remarques
-
-Responsable de la sélection conservatrice
-
 3. Autres espèces de plantes fourragères
 Chou navet, rutabaga/Brassica napus L. var. napobrassica (L.) Rchb.
 Colano
 1999
 228
-1999
-147
-Delton2
 Chou fourrager/
 Brassica oleracea L. convar. Acephala (DC) Alef var. medullosa Thell + var. viridis L.
 Nokonova
 2000
 78
 1
-2
-
-16
 
 Retirée: commercialisable jusqu’au 1er juin 2007
-Retirée: commercialisable jusqu’au 1er juin 2006
+
+15
 
 916.151.6
 
-Catalogue des variétés
+Agriculture
 
 Annexe 49
 (art. 4)
@@ -2161,7 +2131,7 @@ Dénomination de la variété
 
 Responsable de la sélection conservatrice
 Teneur en THC
-(∆ 9-Tetrahydrocannabinol)
+(Δ 9-Tetrahydrocannabinol)
 
 < 0,3 %
 < 0,3 %
@@ -2250,9 +2220,7 @@ Vanessa
 
 3. Colza/Brassica napus L. (partim)
 Elektra
-MSP06
-
-9
+Splendor
 
 2001
 2005
@@ -2260,31 +2228,21 @@ MSP06
 239
 167
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 30 mai 2005 (RO 2005 2299).
-
-17
-
-916.151.6
-
-Dénomination de la variété
-
-Agriculture
-
-Enregistrement
-
-Responsable de la sélection conservatrice
-
 4. Navette/Brassica rapa L. var. silvestris (Lam.) Briggs
 Saturna
 1
 
-18
+9
+
+16
 
 2000
 
+224
+
 Retirée: commercialisable jusqu’au 1er juin 2007
 
-224
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 mai 2006 (RO 2006 2291).
 
 916.151.6
 
@@ -2321,7 +2279,7 @@ Risana
 Introduite par le ch. II de l’O de l’OFAG du 18 fév. 2000 (RO 2000 626). Nouvelle teneur
 selon le ch. II al. 1 de l’O de l’OFAG du 19 mai 2004 (RO 2004 2711).
 
-19
+17
 
 916.151.6
 
@@ -2363,7 +2321,7 @@ Betrieb Realta, Rothenbrunnen, CH
 Böhm Nordkartoffel, Böhlendorf, DE
 Bretagne Plants, Hanvec, FR
 C. Meijer B.V., ZG Kruiningen, NL
-Cebeco Zaden BV, Vlijmen, NL
+Innoseeds BV, Vlijmen, NL
 Ciba Geigy Semences S.A., Rueil-Malmaison Cedex, FR
 Ciba-Geigy AG, Basel, CH
 Coop de Pau, Lescar, FR
@@ -2432,10 +2390,10 @@ Petersen P. H. (Inst. Asmus Sören Petersen), Lundsgaard, DE
 102
 11
 
-20
+18
 
-Introduite par le ch. II al. 2 de l’O de l’OFAG du 19 mai 2004 (RO 2004 2711). Nouvelle
-teneur selon le ch. I de l'O de l'OFAG du 30 mai 2005 (RO 2005 2299).
+Introduite par le ch. II al. 1 de l’O de l’OFAG du 19 mai 2004 (RO 2004 2711). Nouvelle
+teneur selon le ch. I de l’O de l’OFAG du 16 mai 2006 (RO 2006 2291).
 
 Catalogue des variétés
 
@@ -2529,7 +2487,7 @@ Uniplanta Saatzucht KG, Brunnen, DE
 Unisigma, Froissy, FR
 Verneuil Recherche / Semunion, Verneuil l’Etang, FR
 Zelder BV, Gennep, NL
-Cebeco Zaden BV, Lelystad, NL
+Innoseeds BV, Lelystad, NL
 Karl Schmidt, Landau, DE
 Lochow-Petkus GmbH, Northeim, DE
 Nickerson GmbH, Lehrte-Arpke, DE
@@ -2561,7 +2519,7 @@ IG Saatzucht GmbH & Co KG, Biendorf, DE
 
 916.151.6
 
-21
+19
 
 916.151.6
 
@@ -2658,7 +2616,7 @@ Boreal Kasvinjalostus Oy Boreal Plant Breeding, Jokioinen, FI
 Frøsenteret Hellerud, SNV, Skjetten, NO
 Carneau Frères S.A., Orchies, FR
 AMFO, FR
-VURV – Piest’any, Piest’any, SK
+VURV – Piest’any, SK
 SICA Caussade Semences, Caussade, FR
 Ernst Schmidt, Marktbreit, DE
 Agricultural Institute, Osijek, HU
@@ -2687,7 +2645,7 @@ Sacramento Valleymilling CO., Orbend, US
 Szarvas Research Institute, Szarvas, HU
 Agrogen, Troubsko, CZ
 
-22
+20
 
 Catalogue des variétés
 
@@ -2723,6 +2681,9 @@ Responsable de la sélection conservatrice
 261
 262
 263
+264
+265
+266
 
 Saatzucht M. Herz, DE
 CFIAHPD, CA
@@ -2752,13 +2713,16 @@ AG Reliant Genetics, Chathan / Ontarion, CA
 Saatzucht Donau, Probstdorf, AT
 Barenbrug Research, Wolfheze, NL
 DvP, Melle, BE
+Genossenschaft Getreidesammelstelle Hüntwangen, Hüntwangen, CH
+Prof. Dr. Wilhelm Jahn-Deesbach, Giessen, DE
+Saaten-Zentrum Schöndorf, Weimar/Thür., DE
 
 916.151.6
 
-23
+21
 
 916.151.6
 
-24
+22
 
 Agriculture
