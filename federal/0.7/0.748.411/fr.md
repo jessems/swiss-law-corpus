@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2005-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20050905/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20050905-fr-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20060601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20060601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 20041
 Instrument de ratification déposé par la Suisse le 7 juillet 2005
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(Etat le 30 août 2005)
+(Etat le 22 août 2006)
 
 Les Etats parties à la présente Convention,
 reconnaissant l’importante contribution de la Convention pour l’unification de
@@ -1193,7 +1193,7 @@ et aux Protocoles de Montréal.
 
 Aviation
 
-Champ d’application le 15 juillet 2005
+Champ d’application le 1er juin 20067
 Etats parties
 
 Ratification
@@ -1209,6 +1209,7 @@ Belgique*
 Belize
 Bénin
 Botswana
+Brésil
 Bulgarie
 Cameroun
 Canada*
@@ -1219,6 +1220,7 @@ Chypre
 Colombie
 Communauté européenne
 (CE/UE/CEE)*
+Cuba
 Danemarkb
 Egypte
 Emirats arabes unis
@@ -1237,10 +1239,6 @@ Japon*
 Jordanie
 Kenya
 Koweït
-Lettonie
-Liban
-Lituanie*
-Luxembourg*
 
 20 octobre
 29 avril
@@ -1252,6 +1250,7 @@ Luxembourg*
 28 mai
 30 mars
 28 mars
+19 mai
 10 novembre
 5 septembre
 19 novembre
@@ -1271,6 +1270,7 @@ Luxembourg*
 1999
 2004
 2001 A
+2006
 2003 A
 2003
 2002
@@ -1290,6 +1290,7 @@ Luxembourg*
 4 novembre
 29 mai
 4 novembre
+18 juillet
 9 janvier
 4 novembre
 4 novembre
@@ -1309,6 +1310,7 @@ Luxembourg*
 2003
 2004
 2003
+2006
 2004
 2003
 2003
@@ -1319,6 +1321,7 @@ Luxembourg*
 2003
 
 29 avril
+14 octobre
 29 avril
 24 février
 7 juillet
@@ -1337,12 +1340,9 @@ Luxembourg*
 12 avril
 7 janvier
 11 juin
-17 décembre
-15 mars
-30 novembre
-29 avril
 
 2004
+2005
 2004
 2005 A
 2000 A
@@ -1361,12 +1361,9 @@ Luxembourg*
 2002
 2002
 2002
-2004 A
-2005 A
-2004
-2004
 
 28 juin
+13 décembre
 28 juin
 25 avril
 4 novembre
@@ -1385,12 +1382,9 @@ Luxembourg*
 4 novembre
 4 novembre
 4 novembre
-15 février
-14 mai
-29 janvier
-28 juin
 
 2004
+2005
 2004
 2005
 2003
@@ -1409,14 +1403,15 @@ Luxembourg*
 2003
 2003
 2003
-2005
-2005
-2005
-2004
+
+7
 
 22
 
 Entrée en vigueur
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 Unification de certaines règles relatives au transport aérien international - Conv.
 
@@ -1425,8 +1420,18 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Lettonie
+17 décembre
+Liban
+15 mars
+30 novembre
+Lituanie*
+Luxembourg*
+29 avril
 Macédoine
 15 mai
+Maldives
+31 octobre
 Malte
 5 mai
 Mexique
@@ -1453,6 +1458,8 @@ Pays-Bas*
 29 avril
 Pérou
 11 avril
+Pologne
+17 janvier
 Portugal
 28 février
 Qatar*
@@ -1478,6 +1485,8 @@ Tanzanie
 11 février
 Tonga
 20 novembre
+Vanuatu
+9 novembre
 *
 
 a
@@ -1487,7 +1496,12 @@ b
 
 Entrée en vigueur
 
+2004 A
+2005 A
+2004
+2004
 2000 A
+2005 A
 2004
 2000
 2004
@@ -1501,6 +1515,7 @@ Entrée en vigueur
 2001
 2004
 2002
+2006
 2003
 2004 A
 2000
@@ -1514,8 +1529,14 @@ Entrée en vigueur
 2002 A
 2003 A
 2003 A
+2005 A
 
+15 février
+14 mai
+29 janvier
+28 juin
 4 novembre
+30 décembre
 4 juillet
 4 novembre
 17 octobre
@@ -1529,6 +1550,7 @@ Entrée en vigueur
 4 novembre
 28 juin
 4 novembre
+18 mars
 4 novembre
 14 janvier
 4 novembre
@@ -1542,8 +1564,14 @@ Entrée en vigueur
 4 novembre
 4 novembre
 19 janvier
+8 janvier
 
+2005
+2005
+2005
+2004
 2003
+2005
 2004
 2003
 2004
@@ -1557,6 +1585,7 @@ Entrée en vigueur
 2003
 2004
 2003
+2006
 2003
 2005
 2003
@@ -1570,6 +1599,7 @@ Entrée en vigueur
 2003
 2003
 2004
+2006
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront

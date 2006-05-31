@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2005-09-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20050905/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20050905-it-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20060601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20060601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 17 dicembre 20042
 Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005
 Entrata in vigore per la Svizzera il 5 settembre 2005
 
-(Stato 30 agosto 2005)
+(Stato 22 agosto 2006)
 
 Gli Stati parte alla presente Convenzione,
 riconoscendo il significativo contributo che la Convenzione per l’unificazione di
@@ -1177,13 +1177,11 @@ Unificazione d'alcune norme sul trasporto aereo internazionale – Conv.
 
 0.748.411
 
-Campo di applicazione il 15 luglio 2005
+Campo d'applicazione il 1° giugno 20068
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-
-Entrata in vigore
 
 Albania
 Arabia Saudita
@@ -1194,6 +1192,7 @@ Belgio*
 Belize
 Benin
 Botswana
+Brasile
 Bulgaria
 Camerun
 Canada*
@@ -1202,8 +1201,8 @@ Cinaa
 Macao
 Cipro
 Colombia
-Comunità europea
-(CE/UE/CEE)*
+Comunità europea (CE/UE/CEE)*
+Cuba
 Danimarcab
 Egitto
 Emirati Arabi Uniti
@@ -1224,9 +1223,6 @@ Lettonia
 Libano
 Lituania*
 Lussemburgo*
-Macedonia
-Malta
-Messico
 
 20 ottobre
 15 ottobre
@@ -1237,6 +1233,7 @@ Messico
 28 maggio
 30 marzo
 28 marzo
+19 maggio
 10 novembre
 5 settembre
 19 novembre
@@ -1245,62 +1242,8 @@ Messico
 1° giugno
 20 novembre
 28 marzo
-
-2004 A
-2003
-2004 A
-2001 A
-2002 A
-2004
-1999
-2004
-2001 A
-2003 A
-2003
-2002
-2004 A
-2005
-2005
-2002 A
-2003
-
-19 dicembre
-14 dicembre
-28 giugno
-4 novembre
-4 novembre
-28 giugno
-4 novembre
-29 maggio
-4 novembre
-9 gennaio
-4 novembre
-4 novembre
-22 ottobre
-31 luglio
-31 luglio
-4 novembre
-4 novembre
-
-2004
-2003
-2004
-2003
-2003
-2004
-2003
-2004
-2003
-2004
-2003
-2003
-2004
-2005
-2005
-2003
-2003
-
 29 aprile
+14 ottobre
 29 aprile
 24 febbraio
 7 luglio
@@ -1321,11 +1264,31 @@ Messico
 15 marzo
 30 novembre
 29 aprile
-15 maggio
-5 maggio
-20 novembre
 
+8
+
+Entrata in vigore
+
+2004 A
+2003
+2004 A
+2001 A
+2002 A
 2004
+1999
+2004
+2001 A
+2006
+2003 A
+2003
+2002
+2004 A
+2005
+2005
+2002 A
+2003
+2004
+2005
 2004
 2005 A
 2000 A
@@ -1346,11 +1309,27 @@ Messico
 2005 A
 2004
 2004
-2000 A
-2004
-2000
 
+19 dicembre
+14 dicembre
 28 giugno
+4 novembre
+4 novembre
+28 giugno
+4 novembre
+29 maggio
+4 novembre
+18 luglio
+9 gennaio
+4 novembre
+4 novembre
+22 ottobre
+31 luglio
+31 luglio
+4 novembre
+4 novembre
+28 giugno
+13 dicembre
 28 giugno
 25 aprile
 4 novembre
@@ -1371,11 +1350,27 @@ Messico
 14 maggio
 29 gennaio
 28 giugno
-4 novembre
-4 luglio
-4 novembre
 
 2004
+2003
+2004
+2003
+2003
+2004
+2003
+2004
+2003
+2006
+2004
+2003
+2003
+2004
+2005
+2005
+2003
+2003
+2004
+2005
 2004
 2005
 2003
@@ -1396,9 +1391,9 @@ Messico
 2005
 2005
 2004
-2003
-2004
-2003
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 21
 
@@ -1411,6 +1406,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Macedonia
+Maldive
+Malta
+Messico
 Monaco
 Mongolia
 Namibia
@@ -1422,6 +1421,7 @@ Paesi Bassi*
 Panama
 Paraguay
 Perù
+Polonia
 Portogallo
 Qatar*
 Regno Unito
@@ -1438,7 +1438,12 @@ Svizzera
 Tanzania
 Tonga
 Ungheria
+Vanuatu
 
+15 maggio
+31 ottobre
+5 maggio
+20 novembre
 18 agosto
 5 ottobre
 27 settembre
@@ -1450,6 +1455,7 @@ Ungheria
 13 settembre
 29 marzo
 11 aprile
+17 gennaio
 28 febbraio
 15 novembre
 29 aprile
@@ -1466,6 +1472,7 @@ Ungheria
 11 febbraio
 20 novembre
 8 novembre
+9 novembre
 
 *
 
@@ -1476,6 +1483,10 @@ b
 
 Entrata in vigore
 
+2000 A
+2005 A
+2004
+2000
 2004
 2004 A
 2001
@@ -1487,6 +1498,7 @@ Entrata in vigore
 2002
 2001
 2002
+2006
 2003
 2004 A
 2004
@@ -1503,7 +1515,12 @@ Entrata in vigore
 2003 A
 2003 A
 2004 A
+2005 A
 
+4 novembre
+30 dicembre
+4 luglio
+4 novembre
 17 ottobre
 4 dicembre
 4 novembre
@@ -1515,6 +1532,7 @@ Entrata in vigore
 4 novembre
 4 novembre
 4 novembre
+18 marzo
 4 novembre
 14 gennaio
 28 giugno
@@ -1531,7 +1549,12 @@ Entrata in vigore
 4 novembre
 19 gennaio
 7 gennaio
+8 gennaio
 
+2003
+2005
+2004
+2003
 2004
 2004
 2003
@@ -1543,6 +1566,7 @@ Entrata in vigore
 2003
 2003
 2003
+2006
 2003
 2005
 2004
@@ -1559,6 +1583,7 @@ Entrata in vigore
 2003
 2004
 2005
+2006
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi si possono consultare
