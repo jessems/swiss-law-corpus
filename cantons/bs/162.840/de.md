@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.840"
 title: "Verordnung betreffend Praktikumsstellen für postgraduierte klinische Psychologinnen und Psychologen an den Spitälern des Kantons Basel-Stadt"
 lang: "de"
-version: "2000-07-01"
-source: "https://www.lexfind.ch/tolv/12343/de"
+version: "2006-06-01"
+source: "https://www.lexfind.ch/tolv/12344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3092"
 format: "pdf"
 ---
@@ -33,9 +33,9 @@ Anstellungsdauer
 § 4. Das Praktikum dauert in der Regel sechs Monate, wobei eine
 Verlängerung auf maximal ein Jahr möglich ist. Bei teilzeitlicher Anstellung verlängert sich die Praktikumsdauer entsprechend.
 Entschädigung
-§ 5. Die postgraduierten klinischen Psychologinnen und Psychologen erhalten monatlich eine Entschädigung gemäss Verordnung betreffend die Anstellung juristischer Volontäre in der Verwaltung und
-an den Gerichten des Kantons Basel-Stadt (Volontärsverordnung)
-vom 19. April 1988.
+§ 5.4) Die Entschädigung richtet sich nach den generellen Ansätzen
+für Praktika/Volontariate nach abgeschlossenem Studium gemäss den
+gültigen Lohntabellen.
 
 1)
 
@@ -43,10 +43,12 @@ SG 162.100.
 Ingress in der Fassung des RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
 3)
 § 1 Abs. 2 aufgehoben durch RRB vom 6. 6. 2000 (wirksam seit 1. 7. 2000).
+4)
+§ 5 in der Fassung des RRB vom 23. 5. 2006 (wirksam seit 1. 6. 2006).
 2)
 
 1
-1. 9. 2000 56
+1. 10. 2006 74
 
 162.840
 
@@ -70,9 +72,9 @@ Vorsorge
 Übergangsbestimmung
 § 10. Diese Verordnung wird bei einem laufenden Praktikum rückwirkend auf den Anstellungstermin wirksam.
 Inkrafttreten
-§ 11. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.4)
+§ 11. Diese Verordnung ist zu publizieren; sie wird sofort wirksam.5)
 
-4)
+5)
 
 2
 
