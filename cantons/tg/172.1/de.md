@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/87299/de"
+version: "2006-06-01"
+source: "https://www.lexfind.ch/tolv/87302/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ rechtzeitig an.
 
 Abwesenheiten
 
-1/2006
+2/2006
 
 1
 
@@ -113,7 +113,7 @@ oder Gegenstandslosigkeit, wird das Geschäft am Protokoll abgeschrieben.
 
 2
 
-1/2006
+2/2006
 
 Geschäftsreglement des Regierungsrates
 
@@ -173,7 +173,7 @@ zember 2003 (177.112), in Kraft gesetzt auf den 1. Juni 2004.
 
 3) Fassung gemäss R des Regierungsrates vom 21. Dezember 1993.
 
-1/2006
+2/2006
 
 3
 
@@ -237,7 +237,7 @@ Der Regierungsrat kann der Staatskanzlei weitere Aufgaben übertragen.
 
 4
 
-1/2006
+2/2006
 
 Geschäftsreglement des Regierungsrates
 
@@ -277,7 +277,7 @@ Inkrafttreten
 2) Jetzt Generalsekretäre.
 3) Aufhebung bisherigen Rechtes, ABl. 1990, Seite 6.
 
-1/2006
+2/2006
 
 5
 
@@ -295,14 +295,14 @@ Chef:
 Stellvertreter:
 
 Kaspar Schläpfer, Dr. iur.
-Bernhard Koch
+Jakob Stark, Dr. phil.
 
 Departement für Erziehung und Kultur (DEK)
 Chef:
 Stellvertreter:
 
+Jakob Stark, Dr. phil.
 Bernhard Koch
-Roland Eberle, dipl. Ing. Agr. ETH
 
 Departement für Justiz und Sicherheit (DJS)
 Chef:
@@ -322,14 +322,14 @@ Departement für Finanzen und Soziales (DFS)
 Chef:
 Stellvertreter:
 
-Roland Eberle, dipl. Ing. Agr. ETH
+Bernhard Koch
 Claudius Graf-Schelling, Dr. iur.
 
-1) Fassung gemäss RRB vom 17. Dezember 2002.
+1) Fassung gemäss RRB vom 1. März 2006, in Kraft gesetzt auf den 1. Juni 2006.
 
 6
 
-1/2006
+2/2006
 
 172.1
 
@@ -368,7 +368,7 @@ Thurgau.
 gemäss RRB vom 29. November 2005, in Kraft gesetzt auf den
 1. Januar 2006.
 
-1/2006
+2/2006
 
 7
 
@@ -407,4 +407,4 @@ Thurgauer Kantonalbank und der Spital Thurgau AG.
 
 8
 
-1/2006
+2/2006
