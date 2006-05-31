@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "174.11"
 title: "Ordonnance concernant l'adjudication des marchés publics"
 lang: "fr"
-version: "1999-06-01"
-source: "https://www.lexfind.ch/tolv/45665/fr"
+version: "2006-06-01"
+source: "https://www.lexfind.ch/tolv/45669/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8525"
 format: "pdf"
 ---
@@ -13,373 +13,381 @@ format: "pdf"
 
 Ordonnance
 concernant l'adjudication des marchés publics (OAMP)
-du 19 janvier 1999
+du 4 avril 2006
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 29 et 30 de la loi du 21 octobre 1998 concernant les marchés
-publics1) (dénommée ci-après : "loi"),
+publics (LMP)1),
 arrête :
 
 CHAPITRE PREMIER : Dispositions générales
 But
 
-Article premier La présente ordonnance vise à édicter les dispositions
-d'exécution de la loi sur les marchés publics.
-
-Champ
-d'application
-
-Art. 2 1 Les dispositions s'appliquent à l'attribution et à la conclusion de
-marchés publics de travaux, de fournitures et de services, de même qu'au
-concours de projets et au concours portant sur les études et la réalisation.
+Article premier 1 La présente ordonnance règle :
+a) la procédure d’adjudication des marchés publics de construction, de
+fournitures et de services;
+b) les modalités d’organisation des concours d’idées, des concours de
+projets et des concours portant sur les études et la réalisation.
 2
 
-Les dispositions fédérales régissant des marchés particuliers, notamment la
-construction des routes nationales, demeurent réservées.
+Demeurent réservées les dispositions fédérales régissant des marchés
+publics particuliers, notamment la construction et l’entretien des routes
+nationales.
 Terminologie
 
-Art. 3 Les termes qui désignent des personnes s'appliquent indistinctement
-aux femmes et aux hommes.
-CHAPITRE II : Délimitation des marchés publics
+Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
+personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-But
+Types de
+marchés
 
-Art. 4 1 Les dispositions du présent chapitre visent à définir le régime des
-marchés publics au sens de la loi en précisant les types de marchés, les
-seuils et les pouvoirs adjudicateurs qui y sont soumis ainsi que le cercle des
-soumissionnaires qui en bénéficient.
-2
-
-Elles précisent la délimitation entre les marchés OMC, les marchés simples
-et les petits marchés.
+Art. 3 Par marchés publics, on entend :
+a) les marchés de construction portant sur la réalisation de travaux de
+construction de bâtiments ou de génie civil;
+b) les marchés de fournitures portant sur l’acquisition de biens mobiliers,
+notamment sous forme d’achat, de crédit-bail ou leasing, de bail à loyer,
+de bail à ferme ou de location-vente;
+c) les marchés de services.
 
 1
 
 174.11
 
-SECTION 1 : Régime des marchés OMC
-Types de
-marchés
-
-Art. 5 1 Les marchés OMC comprennent les marchés suivants :
-a) les marchés de construction, c'est-à-dire un contrat entre un adjudicateur
-et un soumissionnaire portant sur la réalisation de travaux de construction
-de bâtiments ou de génie civil au sens du chiffre 51 de la Classification
-centrale des produits (liste CPC) selon annexe 1 à la présente
-ordonnance;
-b) les marchés de fournitures, c'est-à-dire un contrat entre un adjudicateur et
-un soumissionnaire portant sur l'acquisition de biens mobiliers, notamment
-sous forme d'achat, de crédit-bail (leasing), de bail à loyer, de bail à ferme
-ou de location-vente;
-c) les marchés de service, c'est-à-dire un contrat entre un adjudicateur et un
-soumissionnaire portant sur la fourniture d'une prestation selon annexe 2
-à la présente ordonnance.
-2
-
-Un ouvrage est le résultat de l'ensemble des travaux de construction de
-bâtiments ou de génie civil selon l'alinéa 1, lettre a.
-Seuils
-
-Art. 6 1 Est considéré comme marché OMC tout marché public dont la valeur
-atteint au moins les seuils suivants :
-a) 9,575 millions de francs2) pour les travaux de construction, sous réserve
-de la règle de l'alinéa 3;
-b) 766 000 francs2) pour les fournitures et les services dans les secteurs de
-l'eau, de l'énergie, des transports ou des télécommunications (ci-après :
-"secteurs EETT");
-c) 383 000 francs2) pour les fournitures et les services dans les autres
-secteurs (ci-après : "secteurs classiques").
-2
-
-Les montants des seuils ne comprennent pas la taxe sur la valeur ajoutée
-(TVA).
-3
-
-Les marchés partiels de construction d'un ouvrage qui n'atteignent pas
-séparément la valeur de deux millions de francs et, calculés ensemble, ne
-dépassent pas 20 % de la valeur totale de l'ouvrage ne sont pas soumis aux
-règles applicables aux marchés OMC.
-
-4
-
-Lorsque l'adjudicateur acquiert des biens ou des services sous forme
-d'achat, de crédit-bail (leasing) ou de location-vente, la valeur du marché se
-calcule comme suit :
-a) dans le cas de contrats d'une durée déterminée, la valeur correspond au
-total des acomptes;
-b) dans le cas de contrats d'une durée indéterminée, la valeur s'obtient en
-multipliant l'acompte mensuel par quarante-huit.
-2
-
-174.11
 Adjudicateurs
 
-Art. 7 1 Le régime des marchés OMC s'applique aux marchés publics passés
-par les adjudicateurs suivants :
-a) le Gouvernement, les départements et les unités de l'administration
-cantonal, y compris l'administration de la justice et les établissements non
-autonomes;
-b) les établissements autonomes de droit cantonal comme l'Etablissement
-d'assurance immobilière, la Caisse de compensation et le Centre de
-gestion hospitalière, y compris la Caisse de pensions pour autant qu'elle
-exécute sa mission publique;
-c) les entreprises de droit public ou privé ayant leur siège dans le Canton et
-les autres collectivités auxquelles l'Etat participe à titre majoritaire, y
-compris la Banque cantonale pour autant qu'elle exécute sa mission
-publique;
-d) les communes municipales, mixtes et bourgeoises, les sections de
-communes, les syndicats, associations et autres regroupements de
+Art. 4 1 Les règles régissant l’adjudication des marchés publics s’appliquent à
+tous les types de marchés passés par les adjudicateurs suivants :
+a) le Canton, soit le Gouvernement, les départements et toutes leurs unités
+administratives, y compris les autorités judiciaires;
+b) les établissements du Canton ainsi que les établissements ou institutions
+autonomes au sens du droit public cantonal, y compris la Caisse de
+pensions, à l'exclusion des cas où elle gère son patrimoine financier;
+c) les communes municipales, bourgeoises ou mixtes, les sections et les
+syndicats de communes, les associations et autres groupements de
 communes, ainsi que les établissements de droit public communal;
+d) les entreprises de droit public ou privé ainsi que les institutions ayant leur
+siège dans le Canton, lorsque les pouvoirs publics y participent à titre
+majoritaire ou en subventionnent le fonctionnement à plus de 50 %;
 e) les collectivités ecclésiastiques cantonales et leurs paroisses;
 f) les organismes ou entreprises ayant leur siège dans le Canton, quelle que
-soit leur forme juridique, opérant dans les secteurs EETT et qui sont
+soit leur forme juridique, opérant dans les secteurs de l'eau, de l'énergie,
+des transports ou des télécommunications (EETT) et qui sont
 majoritairement dominés par l'un des pouvoirs adjudicateurs énumérés
-sous lettres a à d, pour autant qu'ils exécutent, en Suisse, des tâches
-dans les secteurs EETT;
-g) d'autres organismes soumis à l'accord OMC ou à d'autres traités
-internationaux analogues.
+sous lettres a à d, pour autant qu'ils exécutent, en Suisse, des tâches dans
+les secteurs EETT;
+g) les autres adjudicateurs selon les traités internationaux en vigueur.
 2
 
-Le régime des marchés OMC s'applique également aux marchés dont le
-coût total est subventionné à plus de 50 % par les pouvoirs publics, soit la
-Confédération, le Canton et les communes. L'article 13 demeure réservé
-lorsque le coût total des marchés publics est subventionné à moins de 50 %
-par les pouvoirs publics.
+Sont en outre soumis aux règles régissant l’adjudication des marchés
+publics, les marchés dont le coût total est subventionné à plus de 50 % par
+des fonds publics.
 3
 
-En cas de doute ou de contestation, le Gouvernement détermine si un
-adjudicateur est soumis au régime des marchés OMC ou pas. Il rend une
-décision susceptible de recours.
-Cercle des
-soumissionnaires
-1. Principe
-
-Art. 8 Peuvent accéder aux marchés OMC les soumissionnaires ayant leur
-domicile ou siège :
-a) en Suisse;
-b) dans un état signataire de l'accord OMC;
-c) dans un autre état signataire d'un traité international analogue à l'accord
-OMC.
-
-3
-
-174.11
-
-2. Restrictions à
-la liberté d'accès
-au marché
-
-Art. 9 1 La liberté d'accès au marché de soumissionnaires externes au
-Canton ne peut être restreinte en fonction des prescriptions applicables au
-lieu de destination que si ces restrictions :
-a) s'appliquent de la même façon aux soumissionnaires locaux;
-b) sont indispensables à la préservation d'intérêts publics prépondérants;
-c) répondent au principe de la proportionnalité.
-2
-
-Par intérêts prépondérants, on entend en particulier :
-
-a) la protection de la vie et de la santé de l'être humain, des animaux et des
-végétaux;
-b) la protection de l'environnement;
-c) la loyauté des échanges commerciaux et la protection des
-consommateurs;
-d) la poursuite d'objectifs de politique sociale et énergétique;
-e) la garantie d'un niveau de formation suffisant pour les activités
-professionnelles soumises à autorisation.
-3
-
-Les restrictions à la liberté d'accès au marché répondent au principe de la
-proportionnalité notamment lorsque :
-a) la protection recherchée ne peut pas être obtenue au moyen des
-prescriptions applicables au lieu de provenance;
-b) il est tenu compte des attestations de sécurité ou des certificats déjà
-produits par l'offreur au lieu de provenance;
-c) le siège ou l'établissement au lieu de destination ne constitue pas une
-condition pour pouvoir y exercer une activité lucrative.
-4
-
-Les restrictions visées à l'alinéa 1 ne doivent en aucun cas constituer un
-obstacle déguisé aux échanges, destiné à favoriser les intérêts économiques
-locaux.
+La Banque cantonale jurassienne n’est pas assujettie à la législation sur les
+marchés publics.
 Exceptions
 
-Art. 10 1 Le régime des marchés OMC ne s'applique pas :
+Art. 5 1 Les règles régissant l’adjudication des marchés publics ne sont pas
+applicables :
 a) aux marchés passés avec des institutions pour handicapés, des œuvres
 de bienfaisance ou des établissements pénitentiaires;
 b) aux marchés passés dans le cadre de programmes agricoles ou d'aide
 alimentaire;
-c) aux marchés passés sur la base d'un traité international entre les états
-signataires de l'accord OMC ou la Suisse et d'autres états, qui se
-rapportent à un objet à réaliser et à supporter en commun;
+c) aux marchés passés sur la base d'un traité international, qui se rapportent
+à un objet à réaliser et à supporter en commun;
 d) aux marchés passés avec une organisation internationale sur la base
 d'une procédure spéciale;
 e) à l'acquisition d'armes, de munitions ou de matériel de guerre et à la
 réalisation d'infrastructures de combat et de commandement pour la
 défense générale et l'armée.
 
+2
+
+174.11
+2
+
+L'adjudicateur n'est pas tenu d'adjuger un marché selon les règles régissant
+l’adjudication des marchés publics :
+a) lorsque celui-ci risque de mettre en danger l'ordre et la sécurité publics;
+b) lorsque la protection de la santé et de la vie de personnes, d'animaux ou
+de plantes l'exige;
+c) lorsqu'il porte atteinte aux droits de la propriété intellectuelle.
+CHAPITRE II : Procédure d'adjudication
+SECTION 1 : Généralités
+Types de
+procédures
+
+Art. 6 1 Les marchés publics peuvent être adjugés selon la procédure
+ouverte, la procédure sélective, la procédure sur invitation ou la procédure de
+gré à gré.
+2
+
+L’adjudicateur peut également recourir à l’une des formes de concours
+prévues aux articles 72 et suivants.
+
+Choix de la
+procédure
+a) Principe
+
+Art. 7 Le choix de la procédure d’adjudication s’opère en fonction des seuils
+mentionnés par l’accord intercantonal sur les marchés publics (AIMP)2.
+
+b) Valeur du
+marché
+
+Art. 8 1 La valeur du marché englobe toute forme de rémunération. La taxe
+sur la valeur ajoutée (TVA) n’est pas prise en compte.
+2
+
+Les règles régissant l’adjudication des marchés publics ne doivent pas être
+contournées en divisant le marché.
+Exceptions
+
+Art. 9 1 Indépendamment de sa valeur, un marché peut être passé selon la
+procédure de gré à gré, si l'une des conditions suivantes est remplie :
+a) aucune offre n'est présentée dans le cadre de la procédure ouverte,
+sélective ou sur invitation ou aucun soumissionnaire ne répond aux
+critères d’aptitude;
+b) toutes les offres présentées dans le cadre de la procédure ouverte,
+sélective ou sur invitation ont été concertées ou ne satisfont pas aux
+exigences essentielles de l'appel d'offres;
+c) un seul soumissionnaire entre en considération en raison des particularités
+techniques ou artistiques du marché ou pour des motifs relevant du droit
+de la propriété intellectuelle, et il n'existe pas de solution de rechange
+adéquate;
+
+3
+
+174.11
+d) les principes fondamentaux tels que confidentialité, secrets professionnels
+ou protection de la personnalité ne peuvent être garantis que de cette
+façon;
+e) en raison d'événements imprévisibles, l'urgence du marché est telle qu'il
+est impossible de suivre une procédure ouverte, sélective ou sur invitation;
+f) des événements imprévisibles font que des prestations supplémentaires
+sont nécessaires pour exécuter ou compléter un marché adjugé sous le
+régime de la libre concurrence et le fait de séparer ces prestations du
+marché initial pour des motifs techniques ou économiques entraîne pour
+l'adjudicateur des difficultés importantes; la valeur des marchés
+supplémentaires ne doit pas dépasser la moitié de la valeur du marché
+initial;
+g) les prestations destinées à remplacer, à compléter ou à accroître des
+prestations déjà fournies doivent être achetées auprès du soumissionnaire
+initial étant donné que l'interchangeabilité avec du matériel ou des services
+existants ne peut être garantie que de cette façon;
+h) l’adjudicateur adjuge un nouveau marché lié à un marché de base
+similaire adjugé selon la procédure ouverte, sélective ou sur invitation; il a
+mentionné dans l’appel d’offres relatif au projet de base qu’il est possible
+de recourir à la procédure de gré à gré pour de tels marchés;
+i) l'adjudicateur achète des biens nouveaux (prototypes) ou des services
+d'un nouveau genre qui ont été produits ou mis au point à sa demande
+dans le cadre d'un marché de recherche, d'expérimentation, d'étude ou de
+développement original;
+j) l’adjudicateur déclare par avance son intention d’adjuger le marché au
+lauréat d’un concours de projet ou portant sur les études et la réalisation;
+k) l'adjudicateur achète des biens sur un marché de produits de base;
+l) l'adjudicateur peut acheter des biens à un prix nettement inférieur aux prix
+usuels à la faveur d'une offre avantageuse limitée dans le temps,
+notamment dans le cas de liquidations.
+2
+
+L'adjudicateur rédige un rapport sur chaque marché soumis aux accords
+internationaux adjugé de gré à gré. Ce rapport mentionne :
+a) le nom de l'adjudicataire;
+b) la valeur et la nature du marché;
+c) le pays d'origine de la prestation;
+d) la disposition de l'alinéa 1 en vertu de laquelle le marché a été adjugé de
+gré à gré.
+
+Définitions
+a) Procédure
+ouverte
+
+Art. 10 1 En procédure ouverte, l’adjudicateur lance un appel d’offres public
+pour le marché prévu. Chaque soumissionnaire peut présenter une offre.
+2
+
+Les offres sont évaluées en fonction de critères d’aptitude, puis en fonction
+de critères d’adjudication.
+
 4
 
 174.11
 
+b) Procédure
+sélective
+
+Art. 11 1 En procédure sélective, l’adjudicateur lance un appel d’offres public
+pour le marché prévu. Chaque candidat peut présenter une demande de
+participation.
 2
 
-L'adjudicateur n'est pas tenu d'adjuger un marché selon les dispositions
-régissant les marchés OMC :
-f) lorsque celui-ci risque d'être contraire aux bonnes mœurs ou qu'il met en
-danger l'ordre et la sécurité publics;
-g) lorsque la protection de la santé et de la vie de personnes, d'animaux ou
-de plantes l'exige;
-h) lorsqu'il porte atteinte aux droits de la propriété intellectuelle.
-SECTION 2 : Régime des marchés simples
-Types de
-marchés
+L’adjudicateur décide, en fonction de critères d’aptitude, quels sont les
+candidats qui peuvent présenter une offre. Cette décision est communiquée à
+l’ensemble des candidats. Elle est sommairement motivée et indique la voie
+de recours.
+3
 
-Art. 11 Sont soumis au régime des marchés simples :
-a) les marchés portant sur des travaux de construction selon annexe 1;
-b) les marchés de fournitures portant sur l'acquisition de biens mobiliers,
-notamment sous forme d'achat, de crédit-bail (leasing), de bail à loyer, de
-bail à ferme ou de location-vente;
-c) les marchés portant sur des services ou d'autres prestations de toute
-nature.
+L’adjudicateur peut limiter le nombre de soumissionnaires s’il n’est pas
+compatible avec un déroulement rationnel de la procédure d’adjudication. Une
+concurrence réelle doit cependant être garantie.
+4
+
+Si l’adjudicateur entend limiter le nombre de soumissionnaires, il est tenu de
+l’annoncer dans l’appel d’offres ou dans les documents d’appel d’offres. Il doit
+parallèlement chiffrer cette limite et fixer les critères de sélection ainsi que leur
+pondération respective.
+c) Procédure sur
+invitation
+
+Art. 12 1 En procédure sur invitation, l’adjudicateur choisit les
+soumissionnaires qu’il entend inviter à lui remettre une offre, sans procéder
+préalablement à un appel d’offres public.
+2
+
+d) Procédure de
+gré à gré
+
+Dans la mesure du possible, il demande au minimum trois offres.
+
+Art. 13 En procédure de gré à gré, l’adjudicateur adjuge le marché
+directement à un soumissionnaire, sans procéder à un appel d’offres public.
+SECTION 2 : Marchés soumis aux accords internationaux
 
 Seuils
 
-Art. 12 1 Le régime des marchés simples s'applique aux marchés dont la
-valeur est inférieure aux seuils OMC (art. 6) et atteint au moins les seuils
-suivants :
-a) 500 000 francs2) pour les travaux de construction de gros-œuvre;
-b) 263 000 francs2) pour les travaux de construction de second-œuvre, les
-fournitures et les services énumérés à l'annexe 2.
-2
+Art. 14 Sont soumis aux accords internationaux, les marchés dont la valeur
+estimée (sans la taxe sur la valeur ajoutée) atteint au moins les seuils
+mentionnés en annexe 1a et 1b.
 
-Il s'applique également aux services non visés par l'annexe 2 dès que la
-valeur atteint 263 000 francs2).
-3
+Valeur du
+marché
+a) Marchés de
+construction
 
-Les montants des seuils ne comprennent pas la taxe sur la valeur ajoutée
-(TVA).
-4
-
-Lorsque l'adjudicateur acquiert des biens, des services ou d'autres
-prestations sous forme d'achat, de crédit-bail (leasing) ou de location-vente, la
-valeur du marché se calcule comme suit :
-a) dans le cas des contrats d'une durée déterminée, la valeur correspond au
-total des acomptes;
-b) dans les cas des contrats d'une durée indéterminée, la valeur s'obtient en
-multipliant l'acompte mensuel par quarante-huit.
-Pouvoirs
-adjudicateurs
-
-1
-Art. 13
-Le régime des marchés simples s'applique aux pouvoirs
-adjudicateurs énumérés à l'article 7, alinéa 1.
+Art. 15 1 Si la réalisation d’un ouvrage implique l’adjudication de plusieurs
+marchés de construction, la valeur totale des travaux de bâtiment et de génie
+civil est déterminante.
 
 5
 
 174.11
+
 2
 
-L'autorité cantonale qui accorde une subvention peut soumettre, par
-décision expresse, le bénéficiaire au régime des marchés simples pour autant
-que le montant total des subventions versées par les pouvoirs publics s'élève
-au moins à 25 % de la valeur du marché et que cette dernière atteigne au
-moins les seuils des marchés simples (art. 12).
+Les marchés de construction qui n’atteignent pas séparément la valeur de
+deux millions de francs et qui, additionnés, ne dépassent pas 20 % de la
+valeur totale de l’ouvrage, sont passés selon les dispositions applicables aux
+marchés publics non soumis aux traités internationaux (clause "de minimis").
+
+b) Marchés de
+fournitures et de
+services
+
+Art. 16 1 Si plusieurs marchés de fournitures ou de services identiques sont
+passés ou si un marché de fournitures ou de services est subdivisé en
+plusieurs marchés séparés de nature identique (lots), la valeur du marché est
+calculée :
+a) soit selon la valeur totale effective des marchés répétitifs passés au cours
+des douze derniers mois;
+b) soit selon la valeur estimée des marchés répétitifs au cours de l’exercice
+ou dans les douze mois qui suivent le premier marché.
+2
+
+Si un marché contient des options sur des marchés ultérieurs, la valeur
+globale est déterminante.
+
 3
 
-En cas de doute ou de contestation, le Gouvernement détermine si un
-adjudicateur est soumis au régime des marchés simples ou pas. Il rend une
-décision susceptible de recours.
+Pour les marchés de fournitures et de services sous forme de crédit-bail ou
+leasing, location ou location-vente, de même que pour les marchés qui ne
+prévoient pas expressément un prix total, la valeur du marché se calcule
+comme suit :
+a) dans le cas de marchés de durée déterminée, la valeur totale pour toute la
+durée du contrat, si celle-ci est inférieure ou égale à douze mois, ou la
+valeur totale, y compris la valeur résiduelle estimée, si leur durée dépasse
+douze mois;
+b) dans le cas de contrats de durée indéterminée, l'acompte mensuel
+multiplié par quarante-huit.
+Procédure
+applicable
+
+Art. 17 1 Les marchés soumis aux accords internationaux peuvent, au choix,
+être passés selon la procédure ouverte ou la procédure sélective.
+2
+
+Dans les cas prévus à l'article 9 ci-dessus, ils peuvent être passés,
+indépendamment de leur valeur, selon la procédure de gré à gré.
+
 Cercle des
 soumissionnaires
 
-Art. 14 1 Les soumissionnaires ayant leur domicile ou siège en Suisse
-peuvent accéder aux marchés simples.
-2
-
-Demeure réservée l'extension de l'accès à des soumissionnaires étrangers
-sur la base de traités ou accords internationaux.
-Restrictions
-
-Art. 15 Le régime des marchés simples ne s'applique pas dans les cas de
-restriction énumérés à l'article 9.
-SECTION 3 : Régime des petits marchés
-
-Types de
-marchés,
-adjudicateurs,
-seuils
-
-Art. 16 1 Le régime des petits marchés est réservé aux marchés publics de
-construction, de fournitures, de services et d'autres prestations passés par les
-pouvoirs adjudicateurs soumis au régime des marchés simples lorsque la
-valeur n'atteint pas les seuils minimaux, soit :
-a) 500 000 francs2) pour les travaux de gros-œuvre;
-b) 263 000 francs2) pour les travaux de second-œuvre, les fournitures et les
-services.
-2
-
-Les montants des seuils ne comprennent pas la taxe sur la valeur ajoutée
-(TVA).
-Cercle des
-candidats à
-l'attribution du
-marché
-
-Art. 17 Le cercle des candidats à l'attribution du marché n'est pas limité.
+Art. 18 Peuvent accéder aux marchés soumis aux accords internationaux,
+les soumissionnaires ou les candidats ayant leur siège ou leur établissement :
+a) en Suisse;
+b) dans un Etat signataire d’un accord international sur les marchés publics.
 
 6
 
 174.11
 
-CHAPITRE III : Procédures d'adjudication
-SECTION 1 : Généralités
-Principe
+SECTION 3 : Marchés non soumis aux accords internationaux
+Seuils
 
-Art. 18 1 Les marchés OMC et les marchés simples sont attribués selon la
-procédure ouverte, la procédure sélective ou de gré à gré.
+Art. 19 Les marchés dont la valeur estimée (sans la taxe sur la valeur
+ajoutée) n’atteint pas les seuils mentionnés en annexe 1a et 1b, sont adjugés
+en fonction des seuils mentionnés en annexe 2.
+
+Valeur du
+marché
+a) Marchés de
+construction
+
+Art. 20 1 Les marchés de construction de gros œuvre doivent être distingués
+des marchés de construction de second œuvre. Par gros œuvre, on entend
+tous les travaux nécessaires à la structure porteuse d’une construction. Les
+autres travaux relèvent du second œuvre.
 2
 
-Les petits marchés sont adjugés selon la procédure sur invitation ou de gré
-à gré.
-Devoirs de
-l'adjudicateur
+Si la réalisation d’un ouvrage implique l’adjudication de plusieurs marchés
+de construction, la valeur de chaque marché est déterminante pour le choix
+de la procédure.
+3
 
-Art. 19 Lors de la passation du marché, l'adjudicateur assume les devoirs
-suivants :
-a) il assure la non-discrimination et l'égalité de traitement entre
-soumissionnaires ;
-b) il établit et maintient des conditions de libre concurrence;
-c) il s'abstient de toute négociation après réception des offres rentrées à la
-suite de son appel d'offres;
-d) il respecte les règles de récusation imposées à l'autorité par le Code de
-procédure administrative3);
-e) il assure le traitement confidentiel des informations qui lui sont confiées
-par les soumissionnaires.
+Cette valeur est définie par l’ensemble des prestations comprises dans le
+code des frais de constructions (CFC) jusqu’à trois chiffres.
+b) Marchés de
+fournitures et de
+services
 
-Conditions à
-remplir par les
-soumissionnaires
+Art. 21 Les règles régissant le calcul de la valeur des marchés de fournitures
+et de services soumis aux accords internationaux sont applicables par
+analogie (art. 16).
 
-Art. 20 1 Tout soumissionnaire doit remplir au moins les conditions
-suivantes :
-a) déployer son activité principale en rapport avec les prestations
-demandées;
-b) être solvable et s'acquitter régulièrement des contributions publiques;
-c) être inscrit au registre du commerce;
-d) respecter la législation sur les conditions de travail au lieu de l'exécution
-de la prestation;
-e) respecter les dispositions des conventions collectives de travail ou, à
-défaut, les conditions de travail habituelles dans la région d'exécution et
-dans la profession;
-f) respecter l'égalité de traitement entre femmes et hommes.
+Procédure
+applicable
+a) Marchés
+simples
+
+Art. 22 Les marchés simples, au sens de l’annexe 2, sont passés selon la
+procédure ouverte ou la procédure sélective. Dans les cas particuliers prévus
+à l'article 9 ci-dessus, ils peuvent être passés, indépendamment de leur
+valeur, selon la procédure de gré à gré.
+
+b) Petits
+marchés
+
+Art. 23 1 Les petits marchés, au sens de l’annexe 2, sont passés selon la
+procédure sur invitation ou la procédure de gré à gré. Dans les cas
+particuliers prévus à l'article 9 ci-dessus, ils peuvent être passés,
+indépendamment de leur valeur, selon la procédure de gré à gré.
 2
 
-Lorsque la bonne exécution de la prestation l'exige, l'adjudicateur peut
-énoncer des critères d'aptitude particuliers dans son appel d'offres, en
-particulier les capacités financières, économiques, techniques et
-organisationnelles.
+Lorsqu’un marché est susceptible, en fonction de sa valeur, d’être passé
+selon la procédure de gré à gré, l’adjudicateur peut choisir, en lieu et place, la
+procédure sur invitation, la procédure ouverte ou la procédure sélective. Le
+cas échéant, il est tenu de respecter les règles correspondant au type de
+procédure choisi.
 
 7
 
@@ -387,277 +395,120 @@ organisationnelles.
 
 3
 
-Tout soumissionnaire doit permettre à l'adjudicateur de vérifier s'il possède
-les qualifications nécessaires à la participation à la procédure d'adjudication; il
-doit apporter, sur requête de l'adjudicateur, les preuves qu'il satisfait aux
-critères exigés.
-Evaluation de la
-qualification
+Lorsqu’un marché est susceptible, en fonction de sa valeur, d’être passé
+selon la procédure sur invitation, l’adjudicateur peut choisir, en lieu et place,
+la procédure ouverte ou la procédure sélective. Le cas échéant, il est tenu de
+respecter les règles correspondant au type de procédure choisi.
+Cercle des
+soumissionnaires
 
-Art. 21 1 Afin d'évaluer la qualification des soumissionnaires, l'adjudicateur
-peut se procurer et consulter les documents mentionnés à l'annexe 3.
+Art. 24
+Peuvent accéder aux marchés non soumis aux accords
+internationaux les soumissionnaires ou les candidats ayant leur siège ou leur
+établissement en Suisse.
+SECTION 4 : Appel d’offres
+
+Forme
+
+Art. 25 1 En procédure ouverte ou sélective, l’appel d’offres paraît dans le
+Journal officiel. Il est également publié dans le Système d’information sur les
+marchés publics en Suisse (site Internet : www.simap.ch). Seule la publication
+dans le Journal officiel fait foi.
 2
 
-Il choisit et désigne les documents à fournir en fonction de la nature et de
-l'importance du marché.
-Listes
-permanentes
-a) Principes
+En procédure sur invitation et de gré à gré, l’invitation à soumissionner se
+fait par communication directe. La procédure de gré à gré n’est soumise à
+aucune prescription de forme.
 
-Art. 22 1 Si le Gouvernement décide de tenir une liste permanente des
-soumissionnaires dont la qualification est reconnue, il publie chaque année
-les caractéristiques du système de contrôle. Il élabore la liste en collaboration
-avec les associations professionnelles concernées.
-2
+Marchés groupés
 
-La publication annuelle indique le but de la liste permanente, les critères de
-qualification à remplir et les preuves à fournir, de même que la durée de
-validité de la liste et les modalités de sa mise à jour.
-3
+Art. 26 Les marchés bien définis dans le temps peuvent faire l’objet d’une
+seule publication. Elle contient au moins les indications mentionnées à l’article
+27, l’obligation pour les soumissionnaires ou les candidats de faire part de
+leur intérêt ainsi que l’indication du lieu où les informations supplémentaires
+peuvent être obtenues.
 
-Le Gouvernement peut renoncer à la publication annuelle s'il a indiqué
-d'emblée que le système de contrôle ne restera pas en vigueur au-delà d'une
-durée de trois ans.
-4
+Indications
 
-Lorsque le Gouvernement supprime une liste, il en informe les
-soumissionnaires qui y figurent.
-b) Inscription sur
-une liste
-
-Art. 23 1 Un soumissionnaire peut demander en tout temps à être inscrit sur
-une liste.
-2
-
-Le Gouvernement ou le département désigné par lui communique
-l'inscription par écrit. S'il refuse l'inscription, il rend une décision qu'il notifie au
-soumissionnaire.
-3
-
-Il peut radier un soumissionnaire d'une liste s'il a des doutes justifiés quant à
-sa qualification. S'il procède à la radiation, il rend une décision qu'il notifie au
-soumissionnaire.
-4
-
-Le fait de figurer sur une liste ne donne pas au soumissionnaire le droit de
-présenter une offre ou d'obtenir un marché.
+Art. 27 L’appel d’offres contient au moins les indications suivantes :
+a) le nom et l'adresse de l'adjudicateur;
+b) le type de procédure;
+c) la mention, le cas échéant, que le marché est soumis aux accords
+internationaux;
+d) l'objet et l'importance du marché, y compris les options concernant des
+marchés complémentaires;
+e) le délai d'exécution et de livraison;
+f) la langue de la procédure;
+g) les informations sur les variantes et la durée du marché;
+h) le calendrier prévu pour la publication des travaux accessoires;
+i) les critères d’aptitude et les garanties financières, dans le cas où il n’est
+pas remis de documents d’appel d’offres;
+j) l’exclusion éventuelle ou la limitation des consortiums comme
+soumissionnaires;
 
 8
 
 174.11
+k) le lieu où les documents d’appel d’offres peuvent être obtenus et leur prix
+éventuel;
+l) le lieu et le délai de remise des offres ou des demandes de participation à
+une procédure sélective;
+m) la méthode de notation du prix et les autres critères d’adjudication par
+ordre d’importance en fonction de leur pondération respective, dans le cas
+où il n’est pas remis de documents d’appel d’offres;
+n) les voies de droit.
+Documents
+d'appel d'offres
 
-SECTION 2 : Marchés OMC et marchés simples
-Types de
-procédures
-d'adjudication
-
-Art. 24 1 Les marchés OMC et les marchés simples sont adjugés selon la
-procédure ouverte, la procédure sélective ou la procédure de gré à gré.
+Art. 28 1 Les documents d’appel d’offres doivent être adaptés aux exigences
+du marché.
 2
 
-En procédure ouverte, l'adjudicateur lance un appel d'offre public pour le
-marché prévu; chaque soumissionnaire peut présenter une offre.
+Ces documents indiquent au moins :
+
+a) le nom et l'adresse de l'adjudicateur;
+b) l'objet et l'importance du marché;
+c) le lieu où des renseignements complémentaires peuvent être demandés;
+d) l’obligation de faire usage de la langue de la procédure pour présenter une
+offre ou une demande de participation à une procédure sélective,
+respectivement de produire une traduction de tous les documents
+d’accompagnement dont la version originale n’est pas rédigée dans la
+langue de la procédure;
+e) les critères d’aptitude ainsi que les moyens de preuve à fournir par les
+soumissionnaires ou les candidats;
+f) le lieu et le délai de remise d’une offre ou d’une demande de participation
+à une procédure sélective;
+g) la durée de validité de l’offre;
+h) les conditions particulières relatives aux variantes, aux offres partielles
+ainsi qu’à la formation de lots;
+i) la méthode de notation du prix et les autres critères d’adjudication par
+ordre d’importance en fonction de leur pondération respective;
+j) les conditions de paiement;
+k) les voies de droit.
 3
 
-La procédure sélective passe par les étapes suivantes :
-
-a) l'adjudicateur lance un appel d'offres public;
-b) chaque candidat peut présenter une demande de participation;
-c) l'adjudicateur détermine en fonction des critères d'aptitude les candidats
-habilités à présenter une offre en qualité de soumissionnaire;
-d) il peut limiter le nombre de candidats, mais il en invite au moins trois à
-condition que le nombre de soumissionnaires qualifiés le permette.
+Les documents d'appel d'offres désignent en outre les entités qui fournissent
+des renseignements sur les dispositions de protection du travail, les
+conditions de travail applicables sur le lieu d'exécution des travaux, les
+contrats collectifs de travail, les contrats de travail et les conditions de travail
+ordinaires, ou en leur absence, les prescriptions usuelles de la branche.
 4
 
-En procédure de gré à gré, l'adjudicateur attribue le marché directement à
-un soumissionnaire sans procéder à un appel d'offres et sans publications.
-Choix de la
-procédure
-a) Procédure
-ouverte
-
-Art. 25 En principe, le marché est attribué par la voie de la procédure
-ouverte.
-
-b) Procédure
-sélective
-
-Art. 26 1 L'adjudicateur peut choisir la procédure sélective si les prestations à
-fournir exigent des connaissances, aptitudes ou capacités particulières.
-2
-
-Après avoir reçu les demandes de participation, l'adjudicateur désigne parmi
-les candidats, les soumissionnaires qualifiés qui peuvent présenter une offre.
-3
-
-Sont réputés qualifiés, en particulier, les soumissionnaires inscrits sur une
-liste permanente; les candidats non inscrits sur une telle liste doivent passer
-la procédure de qualification, pour autant qu'elle puisse être réalisée à temps,
-ou établir par d'autres moyens qu'ils possèdent les qualités requises.
-4
-
-Les demandes de participation à une procédure sélective peuvent être
-transmises par télégramme, télex ou téléfax.
-5
-
-Le nombre des soumissionnaires invités à présenter une offre peut être
-limité lorsque la réalisation rationnelle de la procédure d'adjudication l'exige;
-ce nombre est au moins de trois lorsqu'il existe assez de soumissionnaires
-qualifiés.
+L’adjudicateur communique les documents d’appel d’offres à toute personne
+intéressée qui en fait la demande.
 
 9
 
 174.11
 
-c) Procédure de
-gré à gré
-
-Art. 27 1 A titre exceptionnel l'adjudicateur peut adjuger un marché OMC ou
-un marché simple directement, sans lancer d'appel d'offres, si l'une des
-conditions suivantes est remplie :
-a) aucune offre n'est présentée dans le cadre de la procédure ouverte ou
-sélective ou aucun soumissionnaire ne répond aux critères de
-qualification;
-b) toutes les offres présentées dans le cadre de la procédure ouverte ou
-sélective ont été concertées ou ne satisfont pas aux exigences
-essentielles de l'appel d'offres;
-c) un seul soumissionnaire entre en considération en raison des
-particularités techniques ou artistiques du marché ou pour des motifs
-relevant du droit de la propriété intellectuelle, et il n'existe pas de solution
-de rechange adéquate;
-d) en raison d'événements imprévisibles, l'urgence du marché est telle qu'il
-est impossible de suivre une procédure ouverte ou sélective;
-e) des événements imprévisibles font que des prestations supplémentaires
-sont nécessaires pour exécuter ou compléter un marché de construction
-adjugé sous le régime de la libre concurrence; le fait de séparer ces
-prestations du marché initial pour des motifs techniques ou économiques
-entraîne pour l'adjudicateur des difficultés importantes. La valeur des
-prestations supplémentaires ne doit pas dépasser la moitié de la valeur du
-marché initial;
-f) les prestations destinées à remplacer, à compléter ou à accroître des
-prestations déjà fournies doivent être achetées auprès du soumissionnaire
-initial étant donné que l'interchangeabilité avec du matériel ou des
-services existants ne peut être garantie que de cette façon;
-g) l'adjudicateur achète des biens nouveaux (prototypes) ou des services
-d'un nouveau genre qui ont été produits ou mis au point à sa demande
-dans le cadre d'un marché de recherche, d'expérimentation, d'étude ou de
-développement original;
-h) l'adjudicateur adjuge un nouveau marché de construction lié à un marché
-de base similaire adjugé selon la procédure ouverte ou sélective. Il a
-mentionné dans l'appel d'offres relatif au projet de base qu'il est possible
-de recourir à la procédure de gré à gré pour de tels marchés;
-i) l'adjudicateur achète des biens sur un marché de produits de base;
-j) l'adjudicateur peut acheter des biens à un prix nettement inférieur aux prix
-usuels à la faveur d'une offre avantageuse limitée dans le temps,
-notamment dans le cas de liquidations.
-2
-
-L'adjudicateur rédige un rapport sur chaque marché adjugé de gré à gré; le
-rapport indique :
-a) le nom de l'adjudicataire;
-b) la valeur et la nature de la prestation achetée;
-c) le pays d'origine de la prestation;
-d) la disposition de l'alinéa 1, qui a justifié l'adjudication.
-
-10
-
-174.11
-Appel d'offres
-
-Art. 28 1 En procédure ouverte ou sélective, l'appel d'offres paraît au Journal
-officiel.
-2
-
-Si elle porte sur un marché OMC, la publication paraît également en résumé
-dans la Feuille officielle suisse du commerce (FOSC); le résumé indique :
-a) la désignation de la prestation demandée;
-b) le délai imparti pour présenter la demande de participation à la procédure
-ou pour présenter l'offre;
-c) l'adresse où peuvent être demandés les documents concernant l'appel
-d'offres.
-3
-
-En procédure de gré à gré, l'appel d'offres se fait par communication directe
-au candidat retenu; il n'est pas publié.
-Contenu de
-l'appel d'offres
-
-Art. 29 L'appel d'offres, qu'il soit publié ou communiqué directement contient
-au moins les indications suivantes :
-a) le nom et l'adresse de l'adjudicateur;
-b) le type de procédure;
-c) l'objet et l'importance du marché; des informations sur les variantes et les
-marchés permanents, la date de l'appel d'offres de travaux secondaires;
-d) le délai d'exécution et de livraison;
-e) la langue de la procédure de soumission;
-f) les exigences économiques et techniques ainsi que les garanties et
-informations financières;
-g) le service où des documents peuvent être obtenus et leur prix;
-h) le lieu et la date de l'envoi des offres ou de la demande de participation à
-la procédure;
-i) le cas échéant, l'indication que le marché est soumis à l'accord OMC.
-
-Documents
-d'appel d'offres
-a) Contenu
-
-Art. 30 1 L'adjudicateur élabore des documents concernant l'appel d'offres
-selon les exigences du marché.
-2
-
-Les documents d'appel d'offres indiquent au moins :
-
-a) le nom et l'adresse de l'adjudicateur;
-b) l'objet et l'importance du marché;
-c) le service où des renseignements supplémentaires peuvent être
-demandés;
-d) la langue des offres et documents;
-e) le lieu et la date de remise d'une offre;
-f) la durée de validité de l'offre;
-g) les exigences économiques et techniques ainsi que les garanties et
-informations financières;
-h) les conditions particulières relatives aux variantes, aux offres partielles et
-à la formation de lots;
-i) les critères d'adjudication dans l'ordre d'importance;
-11
-
-174.11
-j) les conditions de paiement et les modalités d'indexation des prix offerts.
-3
-
-Les documents d'appel d'offres désignent les services qui fournissent des
-renseignements sur les dispositions de protection du travail et les conditions
-de travail applicables sur le lieu d'exécution des travaux, des contrats
-collectifs de travail, des contrats de travail et les conditions de travail
-ordinaires, ou en leur absence, les prescriptions usuelles de la branche.
-b) Envoi et
-renseignement
-
-1
-Art. 31
-L'adjudicateur envoie les documents d'appel d'offres aux
-soumissionnaires qui en font la demande; il leur indique à cette occasion où il
-est possible de consulter ou d'obtenir des modèles, des échantillons et les
-documents trop volumineux pour être reproduits.
-2
-
-Il répond dans les plus brefs délais aux questions liées aux documents
-d'appel d'offres, pour autant que les renseignements supplémentaires fournis
-ne favorisent pas illicitement le soumissionnaire.
-3
-
-Si l'adjudicateur a fourni des renseignements supplémentaires importants à
-un soumissionnaire, il doit les communiquer suffisamment tôt à tous les autres
-soumissionnaires connus afin que ceux-ci puissent en tenir compte dans leur
-offre.
 Spécifications
 techniques
 
-Art. 32 1 Si l'adjudicateur utilise, dans les documents d'appel d'offres, des
-spécifications techniques, il veille à ce qu'elles décrivent pour l'essentiel la
-prestation demandée et qu'elles soient définies sur la base de normes
-internationales et, en leur absence, des normes techniques appliquées en
-Suisse.
+Art. 29 1 Si l'adjudicateur exige, dans les documents d'appel d'offres, des
+spécifications techniques, il veille à ce qu'elles décrivent les propriétés
+d’emploi du produit plutôt que sa conception et qu'elles soient définies sur la
+base de normes internationales et, en leur absence, des normes techniques
+appliquées en Suisse.
 2
 
 Il ne devra pas être exigé ou mentionné de marques de fabrique ou de
@@ -669,7 +520,8 @@ dans la documentation relative à l'appel d'offres.
 3
 
 Si un soumissionnaire s'écarte de ces normes, il doit démontrer
-l'équivalence de ces spécifications techniques.
+l'équivalence du produit qu'il propose.
+
 4
 
 L'adjudicateur s'abstient de solliciter ou d'accepter, d'une manière qui aurait
@@ -677,1013 +529,1157 @@ pour effet d'empêcher la concurrence, les avis pouvant être utilisés pour
 l'établissement des spécifications relatives à un marché déterminé, de la part
 d'une société qui pourrait avoir un intérêt commercial dans le marché.
 
-12
+Renseignements
 
-174.11
-
-Délais de remise
-des offres
-a) Règles
-
-Art. 33 1 Tout délai de remise des offres est uniforme et défini de manière à
-ce que personne ne soit discriminé. Lors de la fixation des délais, on tient
-notamment compte de la complexité du marché, de l'importance des marchés
-de sous-traitance ainsi que du temps nécessaire pour transmettre les
-demandes ou les offres.
+Art. 30 1 L’adjudicateur répond dans les plus brefs délais aux questions liées
+aux documents d'appel d'offres, dans la mesure où les renseignements
+supplémentaires fournis ne favorisent pas le soumissionnaire ou le candidat.
 2
 
-Si un marché OMC est mis en soumission, les délais ne peuvent être
-inférieurs à :
-a) 40 jours depuis l'appel d'offres pour la présentation d'une offre à
-procédure ouverte;
-b) 25 jours depuis l'appel d'offres pour une demande de participation à une
-procédure sélective sans listes permanentes. Le délai d'envoi d'une offre
-ne saurait être inférieur à 40 jours à compter de la publication de
-l'invitation à la remise d'offres;
-c) 40 jours depuis la première invitation à la remise d'offres pour la
-présentation d'une offre dans la procédure sélective avec utilisation de
-listes permanentes.
-3
+Les renseignements importants fournis à un soumissionnaire ou à un
+candidat doivent simultanément être communiqués aux autres.
 
-En cas de mise en soumission d'un marché simple, les délais ne peuvent
-être inférieurs à :
-a) 30 jours depuis l'appel d'offres pour la présentation d'une offre en
-procédure ouverte;
-b) 15 jours depuis l'appel d'offres pour une demande de participation à une
-procédure sélective sans listes permanentes. Le délai d'envoi d'une offre
-ne saurait être inférieur à 30 jours à compter de la publication de
-l'invitation à la remise d'offres;
-c) 30 jours à compter de la première invitation à la remise d'offres pour la
-présentation d'une offre dans la procédure sélective avec utilisation de
-listes permanentes.
-b) Exceptions
+Délais
+a) Principe
 
-Art. 34 Les délais de soumission prévus à l'article 33 peuvent être réduits
-dans les cas suivants :
+Art. 31 1 Les délais sont fixés de manière à éviter toute discrimination, en
+tenant compte de la complexité du marché, de l’importance des marchés de
+sous-traitance ainsi que du temps nécessaire pour transmettre les offres ou
+les demandes de participation.
+2
+
+La prolongation éventuelle d’un délai vaut pour tous les soumissionnaires ou
+tous les candidats. Le cas échéant, ils doivent être informés à temps et
+simultanément.
+
+b) Marchés
+soumis aux
+accords
+internationaux
+
+Art. 32 1 Pour les marchés soumis aux accords internationaux, les délais ne
+peuvent être inférieurs à :
+a) 40 jours depuis l’appel d’offres, pour la remise d’une offre en cas de
+procédure ouverte;
+
+10
+
+174.11
+b) 25 jours depuis l’appel d’offres, pour une demande de participation à une
+procédure sélective;
+c) 40 jours depuis l’invitation à présenter une offre, pour la remise d’une offre
+en cas de procédure sélective.
+2
+
+Ces délais peuvent être réduits dans les cas suivants :
+
 a) lorsqu'une annonce particulière est intervenue au préalable dans un délai
 de 40 jours jusqu'à un maximum de 12 mois, laquelle contient les
-indications de l'article 29 et la remarque que les soumissionnaires
-intéressés doivent s'annoncer au service désigné et peuvent y demander
+indications de l'article 27 et la remarque que les soumissionnaires
+intéressés doivent s'annoncer à l'entité désignée et peuvent y demander
 des renseignements supplémentaires; dans ce cas le délai peut être
 réduit, en règle générale à 24 jours, à condition qu'il reste suffisamment de
 temps pour élaborer une offre, mais en aucun cas à moins de 10 jours;
 b) s'il s'agit d'un second appel d'offres ou d'un autre appel d'offres de
 marchés de nature répétitive, jusqu'à 24 jours;
-c) dans des cas urgents qui rendent le respect des délais de l'article 33
-impraticable, mais le délai sera de 10 jours au moins;
+c) dans des cas urgents qui rendent le respect des délais selon l’alinéa 1
+impraticable, mais pas à moins de 10 jours.
+c) Marchés non
+soumis aux
+accords
+internationaux
 
-13
+Art. 33 1 Pour les marchés non soumis aux accords internationaux, les délais
+ne peuvent être inférieurs à :
+a) 20 jours depuis l'appel d'offres, pour la remise d'une offre en cas de
+procédure ouverte;
+b) 15 jours depuis l'appel d'offres, pour une demande de participation à une
+procédure sélective;
+c) 20 jours depuis l’invitation à présenter une offre, pour la remise d'une offre
+en cas de procédure sélective.
+2
+
+En procédure sur invitation ou de gré à gré, les délais ne peuvent en principe
+être inférieurs à 10 jours dès l’invitation à présenter une offre.
+Conditions de
+participation
+
+Art. 34 1 Tout soumissionnaire ou tout candidat doit remplir les conditions de
+participation fixées par la loi (art. 21, al. 2, LMP).
+2
+
+Indépendamment du type de procédure, l’adjudicateur peut préalablement
+demander aux soumissionnaires ou aux candidats un engagement stipulant
+que toutes les conditions de participation sont satisfaites et que les preuves
+requises lui seront transmises sur simple requête.
+3
+
+En règle générale, dans une procédure au cours de laquelle un engagement
+a été demandé conformément à l’alinéa 2, seuls les soumissionnaires qui ont
+des chances objectives d’obtenir l’adjudication du marché sont appelés à
+fournir les preuves requises.
+
+11
 
 174.11
-d) dans le cas de procédures sélectives avec utilisation de listes de
-soumissionnaires qualifiés, le délai est fixé par convention. En l'absence
-de convention, un délai doit être fixé, lequel permet d'adresser une offre;
-dans tous les cas, le délai sera de 10 jours au moins.
+
+SECTION 5 : Aptitude des soumissionnaires ou des candidats
+Critères
+d'aptitude
+a) Principe
+
+Art. 35 1 L’adjudicateur définit des critères objectifs et vérifiables pour évaluer
+l’aptitude des soumissionnaires ou des candidats.
+2
+
+Ces critères concernent en particulier les capacités professionnelles,
+financières, économiques, techniques et organisationnelles. Ils répondent en
+tous les cas aux exigences minimales fixées par la loi (art. 21, al. 3, LMP).
+
+b) Exceptions
+
+Art. 36 En procédure sur invitation ou de gré à gré, l’adjudicateur peut
+renoncer à définir des critères d’aptitude.
+
+Evaluation de
+l'aptitude
+
+Art. 37 Pour évaluer l’aptitude des soumissionnaires ou des candidats,
+l’adjudicateur peut notamment exiger les documents mentionnés en annexe 3.
+Il choisit et désigne les documents à fournir en fonction de la nature et de
+l’importance du marché.
+
+Listes
+permanentes
+
+Art. 38 Il n'est pas tenu de listes permanentes de soumissionnaires qualifiés
+au sens de l'article 22 de la loi concernant les marchés publics1).
+SECTION 6 : Offres et demandes de participation
+
+Envoi
+
+Art. 39 1 L’offre ou la demande de participation est faite par écrit et rédigée
+dans la langue de la procédure; elle est présentée sous pli fermé.
+2
+
+L’offre ou la demande de participation doit porter la signature originale ou
+authentifiée de son auteur et parvenir complète au lieu et dans le délai fixés
+par l’appel d’offres.
+3
+
+A l’échéance de ce délai, l’offre ou la demande de participation ne peut plus
+être modifiée.
+
 Communauté de
 soumissionnaires
+ou de candidats
 
-1
-Art. 35
-Les communautés de soumissionnaires, en particulier les
-consortiums, sont en principe admises. Dans des cas particuliers justifiés,
-l'adjudicateur peut cependant restreindre ou exclure cette possibilité dans
-l'appel d'offres.
-2
+Art. 40 1 Plusieurs soumissionnaires ou candidats peuvent en principe
+remettre une offre, respectivement une demande de participation, commune.
+Demeurent réservés les cas dans lesquels la constitution de communautés de
+soumissionnaires ou de candidats, en particulier de consortiums, a été exclue
+ou restreinte dans l’appel d’offres ou dans les documents d’appel d’offres.
 
-Lorsque l'exécution correcte d'un marché requiert un statut juridique précis,
-l'adjudicateur peut exiger que celui-ci soit créé avant l'adjudication.
-Entreprises
-générales, soustraitants
-
-Art. 36 1 L'adjudicateur peut demander des précisions sur la nature et
-l'importance des travaux qui doivent être sous-traités, de même que la
-communication du nom et du siège des entrepreneurs participant à l'exécution
-du marché.
-2
-
-Si l'adjudicateur passe un marché d'entreprise générale ou totale ou avec un
-entrepreneur qui fait appel à des sous-traitants, il établit ou garantit par
-contrat que tous les entrepreneurs participant à l'exécution du marché
-satisfont aux conditions posées par l'article 20.
-Variantes et
-offres partielles
-
-Art. 37 1 Dans l'appel d'offres, l'adjudicateur exige en principe une offre
-globale portant sur l'ensemble des prestations demandées.
-2
-
-Les soumissionnaires sont libres de présenter, en plus de l'offre globale, des
-offres supplémentaires concernant des variantes; l'adjudicateur peut
-cependant restreindre ou exclure cette possibilité dans l'appel d'offres.
-3
-
-Dans le cas d'offres partielles, l'adjudicateur peut renoncer à une offre
-globale; il mentionne cette possibilité dans l'appel d'offres.
-Droit à une
-indemnité
-
-Art. 38 1 Les soumissionnaires n'ont en principe droit à aucune indemnité
-pour l'élaboration de leur offre.
-2
-
-Des exceptions peuvent être faites, notamment pour des travaux d'études
-préliminaires. L'adjudicateur mentionne ces exceptions dans l'appel d'offres.
-Envoi des offres
-
-Art. 39 1 L'offre est présentée de manière complète par écrit; elle doit
-parvenir, directement ou par envoi postal recommandé, au destinataire
-mentionné dans l'appel d'offres.
-
-14
+12
 
 174.11
-
 2
 
-L'offre ne peut plus être modifiée à l'échéance du délai, sous réserve du
-pouvoir d'examen et de correction de l'adjudicateur.
-3
+Lorsque la bonne exécution d’un marché le requiert, l’adjudicateur peut
+exiger que les communautés de soumissionnaires aient un statut juridique
+précis avant l’adjudication.
+Sous-traitants,
+entreprises
+générales
+
+Art. 41 1 Les soumissionnaires doivent indiquer, lors du dépôt de leur offre, le
+type et la part des prestations qui doivent être sous-traitées, ainsi que le nom
+et le domicile ou le siège des sous-traitants participant à l’exécution du
+marché.
+2
+
+Lorsqu'une offre est déposée par une entreprise générale ou par une
+entreprise qui entend faire appel à des sous-traitants, l'adjudicateur s'assure
+que chaque entreprise susceptible de participer à l’exécution du marché, y
+compris, le cas échéant, ses sous-traitants, satisfait aux conditions de
+participation et aux critères d’aptitude fixés.
+Variantes
+
+Art. 42 1 Les soumissionnaires sont libres de présenter une ou plusieurs
+variantes parallèlement à leur offre, à moins que cette faculté n’ait été exclue
+ou restreinte dans l’appel d’offres ou dans les documents d’appel d’offres.
+2
+
+Dans l’hypothèse où sa présentation est autorisée, une variante n’est prise
+en considération que si :
+a) elle respecte les exigences impératives fixées dans les documents d’appel
+d’offres;
+b) ses
+caractéristiques
+sont
+fonctionnellement
+équivalentes
+aux
+spécifications techniques que doit obligatoirement respecter l’offre;
+c) son auteur dépose parallèlement, dans des documents séparés, une offre
+recevable.
+Offres partielles
+
+Art. 43 Sauf indication contraire, expressément mentionnée dans l’appel
+d’offres ou dans les documents d’appel d’offres, les soumissionnaires ne sont
+pas autorisés à remettre des offres ne concernant qu’une partie du marché.
+
+Indemnisation
+
+Art. 44 Sauf indication contraire, expressément mentionnée dans l’appel
+d’offres ou dans les documents d’appel d’offres, l’élaboration d’une offre ou
+d’une demande de participation ne donne droit à aucune indemnité.
 
 Ouverture des
 offres
 
-L'offre est rédigée dans la langue de la procédure de passation du marché.
-
-Art. 40 1 Les offres parvenues à l'adjudicateur dans les délais sont ouvertes
-en présence d'au moins deux représentants de l'adjudicateur.
+Art. 45 1 Les offres remises dans le délai sont ouvertes conjointement par
+deux représentants de l’adjudicateur.
 2
 
-L'ouverture des offres a lieu au moment et à l'endroit indiqués dans les
-documents d'appel d'offres.
-3
+En règle générale, l’ouverture des offres n’est pas publique.
 
-L'ouverture des offres fait l'objet d'un procès-verbal qui indique au moins les
-noms des personnes présentes, les noms des soumissionnaires, les dates de
-réception et les prix globaux des offres.
-4
-
-Tout soumissionnaire a le droit, sur demande, de consulter le procès-verbal
-d'ouverture des offres.
-Vérification des
-qualifications
-a) En général
-
-Art. 41 1 L'adjudicateur vérifie si les soumissionnaires remplissent les
-conditions générales (art. 20) et s'ils satisfont, le cas échéant, aux exigences
-particulières posées dans les documents d'appel d'offres.
-2
-
-En procédure sélective, la vérification s'opère lors de la réception des
-demandes de participation.
-3
-
-Sauf preuve du contraire, les soumissionnaires inscrits sur une liste
-reconnue sont censés être qualifiés.
-b) Conditions de
-travail et de
-salaire
-
-Art. 42 1 En matière de conditions de travail et de salaire, l'adjudicateur
-vérifie si les soumissionnaires respectent les conditions qui figurent dans les
-conventions collectives et les contrats-types de travail ou, lorsque ceux-ci font
-défaut, les conditions de travail habituelles dans la région et dans la
-profession.
-2
-
-L'adjudicateur peut consulter les documents énumérés à l'annexe 3; de
-même, il peut se renseigner auprès des commissions paritaires et d'autres
-organismes publics et privés qui connaissent les conditions de travail d'une
-profession, par exemple des organisations syndicales et patronales, des
-offices de travail, des bureaux de l'égalité, etc.
-c) Doute quant
-aux qualifications
-
-Art. 43 1 Si l'adjudicateur doute de la qualification d'un soumissionnaire, il
-l'en informe et exige des justifications ou attestations écrites pour autant que
-les délais de réalisation de la prestation demandée le permettent.
-15
+13
 
 174.11
-2
-
-Si le doute fondé subsiste après avoir examiné les arguments du
-soumissionnaire ou après avoir procédé aux vérifications réalisables dans les
-délais imposés, l'adjudicateur peut considérer que le soumissionnaire ne
-satisfait pas aux exigences.
-Exclusion
-
-Art. 44 1 L'adjudicateur peut exclure le soumissionnaire qui s'avère non
-qualifié pour fournir la prestation demandée, en particulier lorsque :
-a) il ne satisfait pas ou plus aux critères d'aptitude exigés;
-b) il a fourni de faux renseignements;
-c) il n'a pas payé ses impôts ou ses cotisations aux assurances sociales;
-d) il ne respecte pas les conditions de travail et de salaire du lieu d’exécution;
-e) il a conclu des ententes qui freinent ou empêchent une saine concurrence;
-f) il ne respecte pas, lors de la production, les prescriptions concernant la
-protection de l'environnement qui sont similaires à celles du lieu
-d'exécution de la prestation;
-g) il est impliqué dans une procédure de faillite;
-h) il a obtenu un concordat judiciaire ou extrajudiciaire;
-i) l'Etat possède des actes de défaut de biens contre lui;
-j) il a été condamné pénalement par un tribunal pour avoir commis une faute
-professionnelle;
-k) il n'a pas fourni des prestations satisfaisantes lors d'un marché récent.
-2
-
-Dans la procédure sélective avec utilisation de listes permanentes, il
-incombe à l'adjudicateur de démontrer qu'il a exclu un soumissionnaire inscrit
-sur une liste à juste titre.
 3
 
-Dans les autres procédures, il incombe au soumissionnaire de démontrer
-qu'il a été exclu à tort.
+Elle fait l’objet, en tous les cas, d’un procès-verbal contenant au moins les
+noms des deux représentants de l’adjudicateur, les noms des
+soumissionnaires, les dates de réception ainsi que les prix des offres,
+respectivement des éventuelles variantes et offres partielles.
+
+4
+
+Le procès-verbal d’ouverture des offres doit être porté à la connaissance des
+soumissionnaires au plus tard au moment de l’adjudication.
+
 Examen des
 offres
 
-Art. 45 1 L'adjudicateur examine les offres sur le plan technique et
-arithmétique selon des critères uniformes.
-2
-
-Il peut faire examiner les offres par un expert désigné par lui.
-
-3
-
-Les erreurs évidentes, telles que les erreurs de calcul et d'écriture, sont
-corrigées.
-4
-
-A la fin de l'examen, l'adjudicateur établit un tableau comparatif objectif des
-offres.
 Explications
 
-1
-Art. 46
-L'adjudicateur peut demander aux soumissionnaires des
-explications écrites relatives à leur offre.
+Art. 46 1 Les offres sont examinées sur le plan technique et arithmétique
+selon des critères uniformes. Des tiers peuvent être nommés comme experts.
 2
 
-Les explications orales sont transcrites par l'adjudicateur.
-16
+Les erreurs évidentes de calcul et d'écriture sont corrigées.
 
-174.11
 3
 
-En cas d'offre particulièrement basse, l'adjudicateur peut demander des
-renseignements au soumissionnaire afin de s'assurer qu'il remplit les
-conditions et qu'il est en mesure de fournir la prestation demandée.
+Un tableau comparatif objectif des offres est ensuite établi.
+
+1
+Art. 47
+L’adjudicateur peut demander aux soumissionnaires des
+explications relatives à leur aptitude et à leur offre.
+2
+
+Durée de validité
+
+Art. 48 1 Le soumissionnaire est lié par son offre pendant toute la durée fixée
+dans l’appel d’offres ou dans les documents d’appel d’offres.
+2
+
+Confidentialité
+
+Les explications orales sont transcrites par l’adjudicateur.
+
+Sauf indication contraire, la durée de validité d’une offre est de 90 jours.
+
+Art. 49 1 Les documents fournis par les soumissionnaires, en particulier les
+secrets d’affaires et de fabrication, sont traités de façon confidentielle.
+2
+
+L’adjudicateur ne peut faire usage ou transmettre ces documents à un tiers
+qu’avec l’accord des soumissionnaires concernés.
+
 Interdiction des
 négociations
 
-Art. 47 Les négociations entre l'adjudicateur et les soumissionnaires sur les
-prix, les remises de prix, rabais et escomptes ainsi que les modifications des
-prestations sont interdites.
+Art. 50
+Hormis en procédure de gré à gré, les négociations entre
+l’adjudicateur et les soumissionnaires sur les prix, les remises de prix et
+modifications de prestations sont interdites.
 
-Attribution du
-marché
+Motifs
+d'exclusion
+d'une offre
 
-Art. 48 1 L'adjudicateur attribue le marché au soumissionnaire ayant présenté
-l'offre économiquement la plus avantageuse.
+Art. 51 1 L’adjudicateur peut exclure un soumissionnaire qui, notamment :
+a) ne satisfait pas ou plus aux critères d’aptitude exigés;
+b) a sciemment fourni de faux renseignements;
+c) ne respecte pas les exigences essentielles de forme fixées dans les
+documents d’appel d’offres ou a modifié ces derniers;
+14
+
+174.11
+d) n’a pas payé ses impôts ou ses cotisations sociales;
+e) ne respecte pas les dispositions concernant les conditions de travail et la
+protection des travailleurs ou l’égalité de traitement entre femmes et
+hommes;
+f) a conclu des ententes qui contreviennent à une concurrence efficace ou y
+nuisent considérablement;
+g) a remis une offre comportant des prix anormalement bas non justifiés
+selon l’article 52;
+h) ne respecte pas les prescriptions concernant la protection de
+l’environnement qui sont comparables à celles du lieu de l’exécution;
+i) fait l’objet d’une procédure de faillite;
+j) a obtenu un concordat judiciaire ou extrajudiciaire;
+k) a été condamné pénalement pour avoir commis une faute professionnelle,
+tant que le jugement n’est pas radié du casier judiciaire, ou s’est vu
+interdire l’exercice de sa profession par une décision administrative ou
+judiciaire;
+l) n’a pas respecté les engagements pris dans des procédures d’adjudication
+pendant les trois ans précédents.
 2
 
-La relation entre le prix et les prestations sert de critère de base en vue du
-choix de l'offre.
+Une offre ne remplit pas les exigences essentielles de forme notamment si
+elle n’est pas remise dans le délai, si elle est incomplète ou si elle n’est pas
+ou pas valablement signée.
 3
 
-En dehors du prix, l'adjudicateur peut prendre en considération d'autres
-critères avantageux, notamment :
-a) la qualité de la prestation;
-b) la rentabilité de la réalisation;
-c) les coûts d'exploitation modérés;
-d) le respect des exigences posées par la protection de l'environnement;
-e) le fait de former des apprentis;
-f) la convenance des prestations offertes par rapport aux critères posés;
-g) la valeur technique ou esthétique de la réalisation;
-h) la créativité des solutions offertes;
-i) les délais d'exécution favorables.
-4
+Les conditions de travail sont celles fixées dans les conventions collectives
+et les contrats types de travail; en leur absence, ce sont les prescriptions
+usuelles de la branche professionnelle qui s’appliquent. Toutes les
+prescriptions en vigueur en Suisse sont réputées équivalentes.
+Offre
+anormalement
+basse
 
-Les marchés de biens largement standardisés peuvent être attribués
+Art. 52 1 Dans l’hypothèse où l’adjudicateur reçoit une offre anormalement
+plus basse que les autres, il doit s’assurer que le soumissionnaire concerné
+respecte toutes les conditions de l’appel d’offres et qu’il est en mesure de
+fournir la prestation demandée.
+2
+
+L’adjudicateur peut requérir toutes les précisions qu’il juge opportunes. Ces
+précisions portent notamment sur le respect des dispositions concernant la
+protection des travailleurs et les conditions de travail.
+Décision
+d'exclusion
+d'une offre
+
+Art. 53 1 L’exclusion d’une offre fait l’objet d’une décision.
+2
+
+Cette décision est communiquée par l’adjudicateur au soumissionnaire
+concerné au plus tard au moment de l’adjudication. Elle est sommairement
+motivée et indique la voie de recours.
+
+15
+
+174.11
+
+SECTION 7 : Adjudication du marché
+Principe
+
+Art. 54 1 L’adjudicateur évalue les offres au regard de leur prix et d’autres
+critères d’adjudication. Il adjuge le marché au soumissionnaire ayant présenté
+l’offre économiquement la plus avantageuse.
+2
+
+Lorsque deux soumissionnaires ou plus obtiennent un résultat équivalent et
+parviennent ainsi en tête du classement au terme de l’évaluation multicritère
+des offres, l’adjudicateur peut décider librement lequel d’entre eux obtiendra
+l’adjudication du marché.
+3
+
+Par exception, l’adjudication de biens largement standardisés peut intervenir
 exclusivement selon le critère du prix le plus bas.
+
+Critères
+d'adjudication
+
+Art. 55 1 En dehors du prix, les critères d’adjudication varient en fonction de
+la nature et de l’importance du marché. Peuvent notamment entrer en ligne de
+compte : la qualité, les délais, les références, la valeur technique, les coûts
+d’exploitation, le service après-vente, l’infrastructure nécessaire, la
+contribution à la composante sociale et à la composante environnementale du
+développement durable. D’autres critères peuvent être fixés s’ils sont justifiés
+par la nature et l’importance du marché.
+2
+
+L’engagement du soumissionnaire en faveur de la formation professionnelle
+ou la collaboration, par voie de sous-traitance, avec de jeunes professionnels
+de la branche concernée peuvent constituer des critères complémentaires
+permettant de départager deux offres équivalentes.
+3
+
+Tous les critères que l’adjudicateur souhaite prendre en considération pour
+déterminer l’offre économiquement la plus avantageuse doivent être définis et
+pondérés de manière cohérente dans l’appel d’offres ou dans les documents
+d’appel d’offres.
+
 Division du
 marché
 
-Art. 49 L'adjudicateur peut partager le marché en lots et les attribuer à
-plusieurs soumissionnaires pour autant qu'il se soit réservé expressément
-cette faculté dans les documents d'appel d'offres ou qu'il obtienne le
-consentement des soumissionnaires avant l'adjudication.
+Art. 56 L’adjudicateur ne peut partager le marché par lots et l’attribuer à
+plusieurs soumissionnaires que s’il s’en est réservé la faculté dans l’appel
+d’offres, respectivement dans les documents d’appel d’offres, ou s’il obtient
+leur accord avant l’adjudication.
 
-Publication de
-l'adjudication du
-marché OMC
+Interruption et
+répétition de la
+procédure
 
-Art. 50 1 A la suite de l'attribution d'un marché OMC, l'adjudicateur publie,
-dans un délai de septante-deux jours, un communiqué dans le Journal officiel
-qui indique :
-a) le type de la procédure utilisée;
-b) l'objet et l'importance du marché;
-c) le nom et l'adresse de l'adjudicateur;
-d) la date de l'adjudication;
-e) le nom et l'adresse de l'adjudicataire;
-f) la valeur de l'offre retenue ou la valeur de l'offre la plus élevée et la plus
-basse dont l'adjudicateur a tenu compte.
+Art. 57 1 L’adjudicateur peut décider d’interrompre la procédure et, au besoin,
+de la répéter pour des raisons importantes, notamment lorsque :
+a) aucune offre satisfaisant les exigences techniques et les critères définis
+dans l’appel d’offres ou les documents d’appel d’offres n’a été remise;
+
+16
+
+174.11
+b) en raison de modifications des conditions cadres ou marginales, des offres
+plus avantageuses sont attendues du fait de la disparition des distorsions
+de concurrence;
+c) les offres remises ne permettent pas de garantir une concurrence efficace,
+soit parce qu’une seule offre est recevable, soit parce qu’il n’y a que deux
+offres recevables et qu’un écart important de prix les sépare;
+d) toutes les offres remises dépassent le montant du crédit prévu ou octroyé
+pour la réalisation du marché;
+e) une modification importante du projet a été nécessaire.
+2
+
+Les décisions d’interruption et de répétition de la procédure sont
+communiquées sans délai par l’adjudicateur à tous les soumissionnaires.
+Elles sont sommairement motivées et indiquent la voie de recours.
+Décision
+d'adjudication
+
+Art. 58 1 La décision d’adjudication du marché, sommairement motivée, est
+communiquée par notification individuelle à tous les soumissionnaires.
+2
+
+Elle indique notamment le nom de l’adjudicataire, le montant de
+l’adjudication, les notes obtenues par l’adjudicataire et le destinataire de la
+décision, respectivement le classement de ce dernier, ainsi que la voie de
+recours.
+3
+
+Pour les marchés soumis aux accords internationaux, la décision
+d’adjudication fait en outre l’objet, dans un délai de 72 jours, d’un
+communiqué publié dans le Journal officiel ainsi que dans le Système
+d’information sur les marchés publics en Suisse (SIMAP.CH; site Internet :
+www.simap.ch). Ce communiqué contient au minimum les indications
+suivantes :
+a) le type de procédure utilisé;
+b) l’objet et l’importance du marché;
+c) le nom et l’adresse de l’adjudicateur;
+d) la date de l’adjudication;
+e) le nom et l’adresse de l’adjudicataire;
+f) le prix de l’offre retenue.
+Conclusion du
+contrat
+
+Art. 59 1 Aucun contrat ne peut être conclu avant l’expiration du délai de
+recours contre la décision d’adjudication ou, en cas de recours, avant le rejet,
+par le président de la Chambre administrative, d’une demande d’octroi de
+l’effet suspensif déposée conjointement à un recours.
+2
+
+Si une procédure de recours est pendante sans que l’effet suspensif ait été
+prononcé, l’adjudicateur peut passer contrat avec l’adjudicataire. Il en informe
+sans délai la Chambre administrative.
+
 17
 
 174.11
-2
 
-L'adjudicateur publie dans le même délai un résumé dans la Feuille officielle
-suisse du commerce (FOSC) qui contient les éléments figurant sous lettres b
-à e, de l'alinéa 1.
-Décisions
-
-Art. 51 1 Les actes qui touchent la position des soumissionnaires font l'objet
-de décisions, en particulier :
-a) l'attribution du marché au soumissionnaire dont l'offre a été retenue;
-b) l'appel d'offres du marché;
-c) l'appréciation de l'aptitude du soumissionnaire, notamment dans le cadre
-de la procédure sélective;
-d) les mutations inscrites aux listes permanentes;
-e) l'interruption, la répétition, le relancement ou la révocation de la procédure.
-2
-
-Les actes destinés à un soumissionnaire particulier sont brièvement motivés;
-la décision d'attribution du marché contient au moins les indications figurant à
-l'alinéa 1 de l'article 50.
-3
-
-Lorsque l'adjudicateur touche des subventions, le département dont relèvent
-les subventions veille à ce que l'adjudicateur respecte la procédure
-d'adjudication et rende des décisions conformes aux dispositions légales.
-4
-
-L'adjudicateur notifie les décisions aux soumissionnaires qui en sont
-touchés. Il les communique aux autorités concernées.
-5
-
-Les décisions rendues par l'adjudicateur indiquent la voie de recours.
-
-6
-
-L'adjudicateur peut révoquer la décision d'adjudication s'il s'avère, après
-coup, que le soumissionnaire choisi aurait dû être exclu de la procédure.
+SECTION 8 : Protection juridique
 Recours
 
-Art. 52 1 Les décisions de l'adjudicateur et les autres actes qui touchent à la
-position des soumissionnaires, en particulier le choix du type de la procédure
-d'adjudication sont sujets à recours à la Chambre administrative du Tribunal
-cantonal; la procédure d'opposition est exclue.
+Art. 60 1 Les décisions de l’adjudicateur peuvent faire l’objet d’un recours à la
+Chambre administrative du Tribunal cantonal. La procédure d’opposition est
+exclue.
 2
 
-Le délai de recours est de dix jours.
+Sous réserve des prescriptions particulières de la présente ordonnance, la
+procédure de recours est régie par le Code de procédure administrative3).
 
-3
+Décisions
+sujettes à
+recours
 
-Le recours n'a pas d'effet suspensif. La Chambre administrative peut
-accorder, d'office ou sur demande, l'effet suspensif au recours lorsque ce
-dernier paraît suffisamment fondé et qu'aucun intérêt public ou privé
-prépondérant ne s'y oppose.
-4
+Art. 61 Sont réputées décisions sujettes à recours :
 
-Pour le surplus, la procédure de recours est régie par les dispositions de
-l'AIMP et par le Code de procédure administrative.
+Délai de recours
+
+Art. 62 1 Le recours doit être déposé dans les 10 jours à compter du
+lendemain de la publication de l’appel d’offres, de la réception des documents
+d’appel d’offres ou de la notification d’une autre décision.
+
+a) l’appel d’offres;
+b) les documents d’appel d’offres;
+c) le choix des participants à la procédure sélective;
+d) l’exclusion de la procédure;
+e) l’interruption et la répétition de la procédure;
+f) l’adjudication;
+g) la révocation de l’adjudication.
+
+2
+
+Motifs de recours
+
+Il n'y a pas de féries judiciaires.
+
+Art. 63 1 Le recours peut être formé pour :
+a) violation du droit, y compris l’excès ou l’abus du pouvoir d’appréciation;
+b) constatation inexacte ou incomplète des faits pertinents.
+2
+
+Effet suspensif
+
+Le grief d’inopportunité ne peut pas être invoqué.
+
+Art. 64 1 Le recours n’a pas d’effet suspensif.
+2
+
+Le président de la Chambre administrative peut accorder, d’office ou sur
+demande, l’effet suspensif au recours, pour autant que celui-ci paraisse
+suffisamment fondé et qu’aucun intérêt public ou privé prépondérant ne s’y
+oppose.
 
 18
 
 174.11
-Conclusion du
-contrat
-a) Délai
 
-Art. 53 1 L'adjudicateur passe contrat avec le soumissionnaire dès que sa
-décision est exécutoire.
+Décision sur
+recours
+
+Art. 65 1 Si le contrat n’est pas encore conclu, la Chambre administrative
+peut soit statuer sur le fond, soit renvoyer la cause à l’adjudicateur dont elle
+annule la décision, au besoin avec des instructions impératives.
 2
 
-S'il passe contrat avant ce délai, l'adjudicateur perd tout droit à des
-dommages-intérêts à l'encontre du recourant qui aurait agi de manière
-abusive.
-b) Respect des
-dispositions de
-protection des
-travailleurs
+Si le contrat est déjà conclu et que le recours est jugé bien fondé, la
+Chambre administrative constate le caractère illicite de la décision.
+Dommagesintérêts
 
-Art. 54 1 L'adjudicateur inscrit dans le contrat que le soumissionnaire choisi a
-l'obligation :
-a) d'observer les dispositions de protection des travailleurs et les conditions
-de travail et de salaire (art. 42);
-b) d'astreindre par contrat ses sous-traitants à observer les dispositions de
-protection des travailleurs et les conditions de travail et de salaire (art. 42).
+Art. 66 L’adjudicateur répond, dans les limites fixées par l'article 28 de la loi
+concernant les marchés publics1), du dommage qu’il a causé en prenant une
+décision dont le caractère illicite a été constaté à l'issue de la procédure de
+recours.
+SECTION 9 : Surveillance et révocation de l'adjudication
+
+Surveillance de
+l'exécution du
+marché
+
+Art. 67 1 L’adjudicateur surveille l’exécution du marché adjugé.
 2
+
+Il s’assure que l’adjudicataire respecte les conditions de l’adjudication,
+notamment en ce qui concerne le respect des dispositions concernant la
+protection des travailleurs, les conditions de travail et l’égalité de traitement
+entre femmes et hommes.
+3
 
 Les autorités chargées d'appliquer le droit du travail contrôlent le respect
 des dispositions relatives à la protection des travailleurs. L'adjudicateur peut
 les consulter avant et après l'adjudication du marché.
-3
+4
 
 L'adjudicateur peut effectuer ou faire effectuer des contrôles en matière de
 conditions de travail. Il peut confier cette tâche à une autorité de surveillance
 ou à une autre instance compétente, notamment à un organe paritaire institué
 par une convention collective de travail.
-4
-
-L'adjudicateur peut effectuer ou faire effectuer des contrôles en matière
-d'égalité entre femmes et hommes. Il peut confier cette tâche à un bureau de
-l'égalité ou à un organisme similaire.
 5
 
-Le contrat réserve expressément les pouvoirs de surveillance et de contrôle
-énumérés aux alinéas 2 et 4.
-c) Peines
-conventionnelles
+L'adjudicateur peut effectuer ou faire effectuer des contrôles en matière
+d'égalité entre femmes et hommes. Il peut confier cette tâche au Bureau de
+l'égalité ou à un organisme similaire.
+Collaboration et
+renseignements
 
-Art. 55 Pour assurer le respect des conditions générales imposées aux
-soumissionnaires (art. 20), l'adjudicateur peut inscrire des peines
-conventionnelles dans le contrat.
+Art. 68 1 L’adjudicataire est tenu de collaborer avec l’adjudicateur ou l’organe
+de contrôle désigné par ce dernier en mettant ses dossiers à disposition et en
+fournissant sur demande tous renseignements utiles.
+2
 
-Interruption,
-répétition et
-relancement de
-la procédure
-
-Art. 56 1 L'adjudicateur peut interrompre, répéter ou relancer la procédure
-d'adjudication pour de justes motifs, en particulier :
-a) lorsque les offres reçues ne donnent pas satisfaction, notamment lorsqu'il
-y a entente sur les prix;
-b) lorsque les conditions de l'appel d'offres ont subi d'importantes
-modifications;
-lorsque
-les
-caractéristiques
-fondamentalement changé.
-
-des
-
-prestations
-
-demandées
-
-ont
+Il doit en outre lui garantir l’accès à ses établissements, installations ou
+autres locaux affectés à l’exécution du marché adjugé.
 
 19
 
 174.11
 
+Révocation de
+l'adjudication
+
+Art. 69 1 L’adjudicateur peut décider de révoquer l’adjudication si :
+a) l’adjudicataire ne respecte pas les conditions de l’adjudication lors de
+l’exécution du contrat;
+b) un des motifs d’exclusion énumérés à l’article 51 est découvert après
+l’adjudication.
 2
 
-L'adjudicateur communique rapidement la décision d'interruption, de
-répétition ou de relancement de la procédure aux soumissionnaires; il en
-indique les motifs.
-Statistiques des
-marchés OMC
+La décision de révocation de l’adjudication est communiquée à
+l’adjudicataire. Elle est sommairement motivée et indique la voie de recours.
 
-Art. 57 1 Pour autant qu'il s'agisse d'un marché OMC, l'adjudicateur
-communique au Bureau de la statistique une copie de la publication
-d'adjudication ou le constat que le marché OMC est soumis à une clause
-d'exception (art. 10).
+SECTION 10 : Statistiques et archivage
+Statistiques
+
+Art. 70 Sur demande de l’autorité intercantonale, les adjudicateurs tiennent
+une statistique annuelle des marchés soumis aux accords internationaux et la
+communiquent au Bureau de la statistique. Celui-ci la transmet à l’autorité
+intercantonale à l’intention de la Confédération.
+
+Archivage
+
+Art. 71 1 Les adjudicateurs conservent les dossiers relatifs aux marchés
+publics durant trois ans au moins à compter de la fin de la procédure
+d’adjudication.
 2
 
-Le Bureau de la statistique établit annuellement une liste des marchés OMC
-adjugés dans le Canton qui contient les indications suivantes :
-a) la valeur estimée des marchés OMC adjugés, globalement et par
-catégorie d'adjudicateurs;
-b) la valeur estimée des marchés OMC adjugés, par type de marchés;
-c) la valeur globale des marchés OMC passés de gré à gré;
-d) la valeur des marchés attribués en vertu d'une exception prévue par
-l'accord OMC;
-e) d'autres indications exigées par l'accord OMC.
-3
+Ces dossiers comprennent :
 
-Le Bureau de la statistique adresse les statistiques annuelles des marchés
-OMC à la Confédération.
-Statistiques des
-marchés simples
+a) l’appel d’offres;
+b) les documents d’appel d’offres;
+c) le procès-verbal d’ouverture des offres;
+d) la correspondance relative à la procédure;
+e) les décisions prises;
+f) l’offre retenue;
+g) les rapports relatifs aux marchés publics soumis aux accords
+internationaux et adjugés selon la procédure de gré à gré (art. 9, al. 2).
+CHAPITRE III : Règles particulières applicables aux concours
+Principes
 
-Art. 58 1 L'adjudicateur d'un marché simple communique une copie de sa
-décision d'adjudication ou d'attribution de gré à gré au Bureau de la
-statistique.
-2
-
-Le Bureau de la statistique établit les statistiques annuelles conformément
-aux exigences posées par les organes de l'AIMP et selon les directives du
-Gouvernement.
-SECTION 3 : Petits marchés
-Procédure
-d'attribution
-a) Types de
-procédure
-
-Art. 59 1 Les petits marchés sont attribués selon la procédure d'invitation ou
-par voie de l'attribution de gré à gré; ils ne font pas l'objet de publications.
-2
-
-La procédure d'invitation est applicable :
-
-a) aux travaux de construction de gros-œuvre dont la valeur se situe entre
-100 000 et moins de 500 000 francs2);
-b) aux travaux de construction de second-œuvre, aux fournitures, aux
-services et aux autres prestations dont la valeur se situe entre 50 000 et
-263 000 francs2).
+Art. 72 1 L’adjudicateur a la faculté d’organiser un concours lorsque le choix
+d’un projet nécessite une évaluation préalable de diverses solutions,
+notamment sous l’angle conceptuel, structurel, écologique, économique ou
+technique.
 
 20
 
 174.11
 
+2
+
+La procédure de concours doit être définie dans les limites fixées par la
+présente ordonnance. Pour le surplus, l’adjudicateur peut se référer aux
+normes adoptées par les organisations professionnelles concernées,
+notamment le règlement des concours d’architecture et d’ingénierie
+(règlement SIA 142).
+Genres de
+concours
+
+Art. 73 1 Les concours se répartissent en concours d’études et concours
+portant sur les études et la réalisation.
+2
+
+Les concours d’étude comprennent :
+
+a) les concours d’idées, qui permettent d’obtenir des propositions de
+solutions pour des tâches décrites et délimitées de manière générale et
+dont la réalisation ne peut être envisagée immédiatement;
+b) les concours de projets, qui permettent d’obtenir des propositions de
+solutions pour des tâches clairement définies dont la réalisation est
+envisagée et d’identifier des partenaires qualifiés pour les concrétiser.
 3
 
-Les montants des seuils ne comprennent pas la taxe sur la valeur ajoutée
-(TVA).
-4
+Les concours portant sur les études et la réalisation visent à susciter des
+propositions en vue de la réalisation de tâches clairement définies et à
+permettre l’adjudication des activités liées à ces tâches.
+Procédures
+applicables
 
-Les marchés de valeur inférieure sont attribués de gré à gré.
-
-5
-
-L'adjudicateur peut choisir la voie de l'attribution en procédure ouverte en
-lieu et place de la procédure d'invitation; de même, il peut recourir à la
-procédure d'invitation en lieu et place de l'attribution de gré à gré.
-Choix des
-candidats à
-l'attribution du
-marché
-
-Art. 60 L'adjudicateur veille à ce que les candidats à l'attribution du marché
-remplissent au moins les conditions générales imposées aux
-soumissionnaires (art. 20).
-
-Attribution du
-marché
-a) Procédure
-d'invitation
-
-Art. 61 1 En procédure d'invitation, l'adjudicateur attribue le marché au
-candidat ayant présenté l'offre économiquement la plus avantageuse.
+Art. 74 1 Lorsqu’ils ont pour objet un marché public soumis à un accord
+international, les concours sont organisés selon les règles de la procédure
+ouverte ou sélective.
 2
 
-Les dispositions des articles 48 et 49 s'appliquent par analogie.
+Dans les autres cas, ils sont organisés, en fonction des seuils mentionnés en
+annexe 2, selon la procédure ouverte, la procédure sélective ou la procédure
+sur invitation.
+Valeur du
+concours
 
-3
-
-La décision d'attribution est communiquée aux candidats invités; elle est
-sujette à recours (art. 52).
-b) Attribution de
-gré à gré
-
-Art. 62 1 L'adjudicateur attribue le petit marché au candidat en lui proposant
-la conclusion du contrat sur la base de son offre.
-2
-
-Contrat
-
-L'attribution de gré à gré est sujette à recours (art. 52).
-
-Art. 63 Le contrat portant sur le petit marché respecte les conditions fixées
-aux articles 54 et 55.
-SECTION 4 : Conservation des pièces
-Art. 64 1 Tout adjudicateur est tenu de conserver les pièces relatives à la
-procédure d'adjudication pendant cinq ans à compter de la décision
-d'attribution.
-2
-
-Il les met à disposition des autorités cantonales qui demandent à les
-consulter.
+Art. 75 1 La valeur du concours se compose :
+a) dans le cas du concours d'idées, de la somme totale des prix;
+b) dans le cas du concours de projets proprement dit, de la somme totale des
+prix et de la valeur estimée, TVA non comprise, des travaux d'étude
+supplémentaires définis dans le programme du concours;
+c) dans le cas du concours portant sur les études et la réalisation, de la
+somme totale des prix et de la valeur estimée, TVA non comprise, du
+marché à adjuger.
 
 21
 
 174.11
 
-CHAPITRE IV : Concours d'idées, concours de projets et concours
-portant sur les études et la réalisation
-But, droit
-applicable
-
-Art. 65 1 Les concours d'idées, les concours de projets et les concours
-portant sur les études et la réalisation permettent à l'adjudicateur d'évaluer
-diverses solutions, notamment sous l'angle conceptuel, structurel, écologique,
-économique, technique, ainsi que l'aptitude des prestataires.
-2
-
-Les dispositions relatives aux marchés de service sont applicables aux
-concours d'idées et de projets, celles relatives aux marchés de construction
-aux concours portant sur les études et la réalisation.
-3
-
-Pour le surplus, les dispositions des autres sections de la présente
-ordonnance s'appliquent à titre supplétif.
-Règles
-d'organisations
-professionnelles
-applicables en
-matière de
-concours
-
-Art. 66 L'adjudicateur définit la procédure de concours selon les cas. Ce
-faisant, il peut s'inspirer totalement ou partiellement des règles appliquées par
-les organisations professionnelles en la matière si ces règles ne sont pas
-contraires aux dispositions de la présente ordonnance.
-
-Genres de
-concours
-
-Art. 67 1 Les concours peuvent être organisés dans le but d'obtenir des
-propositions de solutions :
-a) pour des tâches décrites et délimitées de manière générale (concours
-d'idées);
-b) pour des tâches clairement définies et pour l'identification de partenaires
-qualifiés qui concrétiseront en partie ou totalement ces propositions de
-solutions (concours de projets).
-2
-
-Les concours peuvent viser à susciter des propositions en vue de la
-réalisation de tâches clairement définies et à permettre l'adjudication des
-activités liées à ces tâches (concours portant sur les études et la réalisation).
-Procédure
-applicable
-
-Art. 68 1 Le concours est lancé par un appel d'offres en procédure ouverte ou
-sélective si la valeur du concours atteint les seuils OMC (art. 6).
-2
-
-Lorsque les seuils OMC ne sont pas atteints, le concours peut être lancé par
-la voie de la procédure d'invitation.
-Valeur du
-concours
-
-Art. 69 1 La valeur du concours se compose :
-a) dans le cas du concours d'idées, de la somme totale des prix;
-b) dans le cas du concours de projets proprement dit, de la somme totale des
-prix et de la valeur estimée des travaux d'étude supplémentaires définis
-dans le programme du concours:
-22
-
-174.11
-c) dans le cas du concours portant sur les études et la réalisation, de la
-somme totale des prix et de la valeur estimée du marché à adjuger.
 2
 
 L'adjudicateur fixe une somme raisonnable pour le total des prix. Ce faisant,
-il tient compte du montant des prix et des mentions figurant habituellement
-dans les réglementations des organisation professionnelles, du genre de
+il tient compte du montant des prix et des mentions figurant dans les normes
+adoptées par les organisations professionnelles concernées, du genre de
 concours, des prestations exigées des participants, du nombre de participants
 escompté, d'éventuelles indemnités fixes destinées aux participants ainsi que
 d'un marché d'étude supplémentaire ou d'une adjudication en perspective.
-Autres règles du
+
+Travaux
+préparatoires
+
+Art. 76 1 Pour préparer le concours, l’adjudicateur peut recourir aux conseils
+de spécialistes externes, notamment en ce qui concerne :
+a) le choix de la procédure;
+b) l’élaboration du programme de concours;
+c) l’appel d’offres ou l’invitation à participer au concours;
+d) le choix des membres du jury;
+e) la sélection des participants au concours.
+2
+
+Ces spécialistes peuvent faire partie du jury pour autant qu’ils n’aient pas été
+chargés de l’éventuel examen préalable (art. 79).
+
+Programme du
 concours
 
-Art. 70 1 Pour le surplus, l'adjudicateur arrête les modalités du concours, en
-particulier :
-a) les travaux préparatoires et le recours aux services de spécialistes;
-b) la garantie de l'anonymat;
-c) l'examen préalable;
-d) la composition et les tâches du jury;
-e) les règles de classement et d'attribution des prix.
+Art. 77 1 L’adjudicateur formule le programme du concours de manière à
+permettre aux intéressés d’y participer en toute connaissance de cause.
 2
 
-Les règles des associations professionnelles sont applicables, notamment
-les règlements de la SIA, pour autant qu'elles ne dérogent pas à la présente
-ordonnance.
-Recommandation du jury
+Ce programme définit notamment :
 
-Art. 71 1 L'adjudicateur est en principe tenu de suivre la recommandation du
-jury.
+a) le genre de concours, son objet et les spécialités à traiter;
+b) la procédure choisie;
+c) les conditions de participation;
+d) le calendrier du déroulement du concours;
+e) la somme globale des prix;
+f) les critères et les modalités d’attribution des prix;
+g) la déclaration d’intention de l’adjudicateur relative à la suite qu’il entend
+donner au concours ainsi qu’à la nature et à l’ampleur du mandat
+envisagé;
+h) le nom des membres du jury et de leurs suppléants.
+Garantie de
+l'anonymat
+
+Art. 78 1 Les concours doivent se dérouler dans l’anonymat.
 2
 
-Il peut toutefois se libérer à titre exceptionnel de cette obligation moyennant
-le versement d'une indemnité et le lancement d'une nouvelle procédure.
-Droits d'auteur
+L’adjudicateur se porte garant de l’anonymat des propositions remises par
+les participants jusqu’à ce que le jury les ait évaluées et classées, ait attribué
+les prix et prononcé une recommandation pour la suite des opérations.
 
-Art. 72 Dans toutes les procédures de concours, les participants conservent
-leurs droits d'auteur sur les projets. Les documents accompagnant les projets
-récompensés par un prix ou une mention deviennent la propriété de
-l'adjudicateur.
+3
 
-Droits en matière
-de concours
+La proposition remise par un participant qui a enfreint la règle de l’anonymat
+doit être exclue.
+22
 
-Art. 73 1 Le lauréat :
-a) d'un concours d'idées n'a pas de droit sur un mandat de poursuite des
-études;
-b) d'un concours de projets a, dans la règle, le droit au mandat des
-prestations d'études;
-c) d'un concours portant sur les études et la réalisation reçoit, dans la règle,
-l'adjudication du marché.
+174.11
+
+Examen
+préalable
+
+Art. 79 1 L’adjudicateur peut procéder ou faire procéder à un examen des
+propositions remises par les participants avant de les soumettre au jury.
 2
 
-Les auteurs de projets pour les concours ont droit à une indemnité
-correspondant à un tiers du montant total des prix et mentions lorsque :
-a) l'adjudicateur, contrairement aux recommandations du jury, confie le
-mandat de poursuite des études ou adjuge la réalisation à un tiers;
+Cet examen préalable porte sur le respect des prescriptions du programme
+du concours. Son résultat est consigné, sans jugement de valeur, dans un
+procès-verbal qui est porté à la connaissance de l'adjudicateur et du jury.
+Jury
+a) Composition
+
+Art. 80 1 Le jury se compose :
+a) de professionnels qualifiés dans les domaines sur lesquels porte le
+concours;
+b) d’autres membres désignés librement par l’adjudicateur.
+2
+
+La majorité des membres du jury doit être formée de professionnels et la
+moitié au moins de ceux-ci doit être indépendante de l’adjudicateur.
+3
+
+Les membres du jury doivent s’abstenir de toute participation au concours,
+directe ou indirecte. Les motifs de récusation prévus par l’article 39 du Code
+de procédure administrative3) sont applicables par analogie.
+b) Tâches
+
+Art. 81 1 Le jury approuve le programme du concours.
+2
+
+Il juge les propositions remises par les participants, décide du classement
+ainsi que de l’attribution des prix et émet une recommandation pour la suite
+des opérations.
+3
+
+Il peut attribuer des mentions si le montant maximal et les conditions de ces
+mentions figurent dans le programme du concours.
+Classement et
+prix
+
+Art. 82 1 Le jury classe les propositions des participants qui correspondent
+aux dispositions du programme du concours et répartit les prix. Un premier
+prix est toujours attribué. Des prix ex æquo ne sont pas autorisés.
+2
+
+Des propositions remarquables, qui ont été écartées de la répartition des
+prix pour avoir contrevenu aux dispositions du programme du concours,
+peuvent faire l’objet de mentions.
+3
+
+Le jury peut intégrer dans son classement les propositions qui ont fait l'objet
+de mentions pour autant qu’il en décide ainsi à l’unanimité et que cette
+possibilité soit mentionnée dans le programme du concours.
+
 23
 
 174.11
-b) l'adjudicateur utilise le projet de concours sans attribuer le mandat à son
-auteur.
+
+Recommandation du jury
+
+Art. 83 1 L’adjudicateur est en principe tenu de suivre la recommandation du
+jury.
+2
+
+Il peut toutefois se libérer de cette obligation moyennant le versement d’une
+indemnité (art. 85, al. 2, lettre a).
+
+Droits d'auteur
+
+Art. 84 1 Dans toutes les procédures de concours, les participants conservent
+leurs droits d’auteur sur les propositions qu’ils ont remises.
+2
+
+Les documents relatifs aux propositions récompensées par un prix ou une
+mention deviennent propriété de l’adjudicateur.
+Prétentions
+découlant du
+concours
+
+Art. 85 1 Le lauréat :
+a) d’un concours d’idées n’a pas de droit sur un mandat de poursuite des
+études;
+b) d’un concours de projets peut, en principe, prétendre à l’adjudication du
+mandat tel qu’il est formulé dans le programme du concours;
+c) d’un concours portant sur les études et la réalisation peut, en principe,
+prétendre à l’adjudication du marché.
+2
+
+Une indemnité égale au tiers de la somme globale des prix et mentions doit
+être versée :
+a) au lauréat, lorsque l’adjudicateur, contrairement aux recommandations du
+jury, adjuge le mandat de poursuite des études ou le marché à un tiers;
+b) à l'auteur d'une proposition, lorsque l’adjudicateur utilise cette dernière
+sans adjuger le mandat de poursuite des études à son auteur.
+
 3
 
-En supposant que les deux situations se produisent, les indemnités prévues
-à l'alinéa 2 sont cumulées.
+Si les deux situations se produisent, les indemnités prévues à l’alinéa 2 sont
+cumulées.
+
 4
 
-Si l'adjudicateur renonce définitivement, après que la décision concernant le
-prix est tombée, à réaliser le projet, le droit à l'indemnité au sens de l'alinéa 2
-s'éteint. Si l'adjudicateur revient sur sa décision avant dix ans, le droit en
-question peut à nouveau être revendiqué.
-Modalités
-d'indemnisation
-
-Art. 74
-L'adjudicateur mentionne expressément
-d'indemnisation dans le programme du concours.
-
+Si l’adjudicateur renonce définitivement, après le verdict du jury, à réaliser le
+projet, le droit à l’indemnité au sens de l’alinéa 2 s’éteint. Si l’adjudicateur
+revient sur sa décision avant dix ans, le droit en question peut à nouveau être
+revendiqué.
 Publication
 
-Art. 75 1 L'adjudicateur communique par écrit la décision du jury à tous les
+Art. 86 1 L’adjudicateur communique par écrit la décision du jury à tous les
 participants et publie les résultats du concours de manière appropriée dans la
 presse.
 2
 
-les
-
-modalités
-
 Il présente les projets au public dès la publication de la décision.
 
-CHAPITRE V : Dispositions finales
-Adaptation des
-seuils
-
-Art. 76 Le Gouvernement adapte, par voie d'arrêté, le montant des seuils
-fixés dans la présente ordonnance à l'évolution du droit fédéral ou
-intercantonal.
-
-Abrogation
-
-Art. 77 Sont abrogées :
-a) l'ordonnance du 16 mai 1989 concernant l'adjudication des travaux
-financés par l'Etat;
-b) l'ordonnance du 26 février 1985 concernant le registre professionnel
-cantonal des bureaux d'architectes, d'ingénieurs et des autres bureaux
-d'études.
-
-Entrée en
-vigueur
-
-Art. 78 La présente ordonnance entre en vigueur le 1er juin 1999.
-Delémont, le 19 janvier 1999
-
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Jean-François Roth
-Le chancelier : Sigismond Jacquod
 24
 
 174.11
 
-Annexe 1
-(art. 5, al. 1, lettre a)
-Prestations directement liées à l'édification de bâtiments ou d'ouvrages
-de génie civil (travaux de construction soumis au régime des marchés
-OMC)
-Classification centrale
-des produits (CPC)
-n° de référence
-1.
+CHAPITRE IV : Dispositions transitoires et finales
+Publication
 
-Préparation des sites et des chantiers de
-construction
+Art. 87 Jusqu'à la mise en service dans le canton du Système d’information
+sur les marchés publics en Suisse (site Internet : www.simap.ch) :
+a) la publication prévue par l'article 25, alinéa 1, se fait uniquement dans le
+Journal officiel;
+b) la publication prévue à l'article 58, alinéa 3, se fait dans le Journal officiel
+et dans la Feuille officielle suisse du commerce.
 
-511
+Abrogation
 
-2.
+Art. 88 L’ordonnance du 19 janvier 1999 concernant l’adjudication des
+marchés publics (OAMP) est abrogée.
 
-Construction de bâtiments
+Entrée en
+vigueur
 
-512
+Art. 89 La présente ordonnance entre en vigueur le 1er juin 2006.
+Delémont, le 4 avril 2006
 
-3.
+AU NOM DU GOUVERNEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+La présidente : Elisabeth Baume-Schneider
+Le chancelier : Sigismond Jacquod
 
-Construction d'ouvrages de génie civil
+1)
+2)
+3)
 
-513
-
-4.
-
-Assemblage et construction d'ouvrages
-préfabriqués
-
-514
-
-5.
-
-Travaux d'entreprises de construction spécialisées
-
-515
-
-6.
-
-Pose d'installations
-
-516
-
-7.
-
-Second-œuvre et finition de bâtiments
-
-517
-
-8.
-
-Location et crédit-bail portant sur des
-équipements de construction ou de démolition,
-travaux du personnel compris
-
-518
+RSJU 174.1
+RSJU 174.01
+RSJU 175.1
 
 25
 
 174.11
 
-Annexe 2
-(art. 5, al. 1, lettre e)
-Services soumis au régime des marchés OMC
-Classification centrale
-des produits (CPC)
-n° de référence
-1.
+Annexe 1
+(art. 14)
+Valeurs-seuils selon les dispositions des traités
+internationaux
+a) Accord relatif aux marchés publics (OMC)
+Adjudicateurs
 
-Entretien au sens large (entretien, inspection,
-réparations)
+Cantons
 
-6112, 6122,
-633, 886
+Autorités/entreprises
+publiques dans les secteurs
+de l’eau, de l’énergie, des
+transports et des
+télécommunications
 
-2.
+Valeurs-seuils en CHF
+(valeurs-seuils en DTS)
+marchés de construction
+(valeur totale)
 
-Transports terrestres, y compris les transports
-d'argent et les services de courrier, à l'exclusion
-du trafic postal et du trafic ferroviaire
+marchés de fournitures
 
-712 (sauf
-71235), 7512,
-87304
+marchés de services
 
-3.
+9'575'000
+(5'000'000)
 
-Transport aérien : transport de voyageurs et de
-marchandises, à l'exclusion des transports de
-courrier
+383'000
+(200'000)
 
-73 (sauf 7321)
+383'000
+(200'000)
 
-4.
+9'575'000
+(5'000'000)
 
-Transport de courrier par voie terrestre ou par
-avion (à l'exclusion du transport ferroviaire)
+766'000
+(400'000)
 
-71235, 7321
+766'000
+(400'000)
 
-5.
+b) En vertu de l’accord entre la Communauté européenne et la
+Confédération, les adjudicateurs suivants sont également soumis
+aux dispositions des traités internationaux
+Valeurs-seuils en CHF
+(valeurs-seuils en Euro)
 
-Télécommunications (à l'exclusion des services
-de téléphonie vocale, de télex, de
-radiotéléphonie, de radiomessagerie et de
-télécommunication par satellite)
+Adjudicateurs
+marchés de construction
+(valeur totale)
 
-752 (sauf 7524,
-7525, 7526)
+marchés de fournitures
 
-6.
+marchés de services
 
-Services en matière d'assurance et services
-bancaires, à l'exclusion des services financiers
-relatifs à l'émission, à la vente, à l'achat ou au
-transfert de titres ou d'autres instruments
-financiers, ainsi que des services fournis par des
-banques centrales
+Communes
 
-811, 812, 814
+9'575'000
+(6'000'000)
 
-7.
+383'000
+(240'000)
 
-Services informatiques et services connexes
+383'000
+(240'000)
 
-84
+Entreprises privées
+disposant d’un droit spécial
+ou exclusif, dans les
+secteurs de l’eau, de
+l’énergie et des transports (y
+compris les téléphériques et
+les remonte-pentes)
 
-8.
+9'575'000
+(6'000'000)
 
-Services comptables, d'audit et de tenue de
-libres
+766'000
+(480'000)
 
-862
+766'000
+(480'000)
 
-9.
+Entreprises publiques ou
+privées ayant des droits
+spéciaux ou exclusifs dans le
+secteur du transport
+ferroviaire et dans le secteur
+énergétique
+(approvisionnement en gaz
+et en chaleur)
 
-Etudes de marché et sondages
+8’000'000
+(5'000'000)
 
-864
+640'000
+(400'000)
 
-10. Conseil en gestion et services connexes
+640'000
+(400'000)
 
-865, 8661)
+Entreprises publiques ou
+privées ayant des droits
+spéciaux ou exclusifs dans le
+secteur des
+télécommunications
+
+8’000'000
+(5'000'000)
+
+960'000
+(600'000)
+
+960'000
+(600'000)
 
 26
 
 174.11
-11. Architecture, aménagement urbain et
-architecture paysagère
 
-867
+Annexe 2
+(art. 19, art. 74, al. 2)
+Valeurs-seuils et procédures applicables aux marchés non
+soumis aux traités internationaux
+Champ
+d’application
 
-12. Conseils et études techniques, services
-techniques intégrés, conseils afférents à
-caractère scientifique et technique, essais
-techniques et analyses concernant des projets
-de construction
+Fournitures
+(valeurs-seuils en CHF)
 
-867
+Services
+(valeurs-seuils en CHF)
 
-13. Travaux d'étude (adjudication de marchés
-identiques à plusieurs soumissionnaires en vue
-d'obtenir différentes propositions de solutions)
+Constructions
+(valeurs-seuils en CHF)
+Second œuvre
 
-867
+Gros œuvre
 
-14. Conseils et études techniques, services
-techniques intégrés, conseils afférents à
-caractère scientifique et technique, essais et
-analyses techniques pour autant qu'ils ne
-concernent pas des projets de construction
+Petits marchés
+Procédure
+de gré à gré
 
-867
+jusqu’à 100’000
 
-15. Publicité, information et relations publiques
+jusqu’à 150’000
 
-871
+jusqu’à 150’000
 
-16. Nettoyage de bâtiments et gestion de propriétés
-17. Edition et impression
-18. Services d'enlèvement des ordures et
-d'élimination des eaux usées; services
-d'assainissement et services analogues
+jusqu’à 300’000
 
-874, 82201 à
-82206
-88442
-94
+Procédure
+sur invitation
+
+jusqu’à 250’000
+
+jusqu’à 250’000
+
+jusqu’à 250’000
+
+jusqu’à 500’000
+
+dès 250’000
+
+dès 250’000
+
+dès 250’000
+
+dès 500’000
+
+Marchés simples
+Procédure
+ouverte / sélective
 
 27
 
 174.11
 
 Annexe 3
-(art. 21, al. 1)
-Documents de qualification du soumissionnaire
-1. Extrait du registre du commerce
-2. Extrait du registre des poursuites et faillites
-3. Déclaration portant sur le nombre et la fonction des personnes occupées
-au sein de l'entreprise durant les trois années qui ont précédé l'appel
-d'offres
-4. Déclaration portant sur les ressources humaines et les moyens techniques
-dont les entreprises disposent pour exécuter le travail prévu
-5. Diplômes et certificats attestant les capacités professionnelles des
-collaborateurs de l'entreprise et, voire ou, de ses cadres dirigeants,
-notamment des responsables prévus pour l'exécution du marché
-6. Déclaration concernant l'obligation de respecter les conditions de travail
-7. Liste des principaux travaux exécutés durant les cinq années qui ont
-précédé l'appel d'offres
-8. Références auprès desquelles l'adjudicateur peut s'assurer de l'exécution
+(art. 37)
+Documents exigibles dans le cadre de l’évaluation de
+l’aptitude des soumissionnaires ou des candidats
+1.
+
+Déclaration portant sur le nombre et la fonction des personnes occupées
+par le soumissionnaire ou par le candidat durant les trois années qui ont
+précédé l’appel d’offres
+
+2.
+
+Déclaration portant sur les ressources humaines et les moyens
+techniques dont le soumissionnaire ou le candidat dispose pour exécuter
+les prestations mises en soumission
+
+3.
+
+Diplômes,
+certificats
+et
+documents
+attestant
+les
+capacités
+professionnelles ainsi que l’expérience des employés du soumissionnaire
+ou du candidat et, voire ou, de ses cadres dirigeants, notamment des
+responsables prévus pour l’exécution du marché
+
+4.
+
+Liste des principaux travaux exécutés durant les cinq années qui ont
+précédé l’appel d’offres
+
+5.
+
+Références auprès desquelles l’adjudicateur peut s’assurer de l’exécution
 conforme de ces travaux et obtenir notamment les renseignements
-suivants : coût des travaux; date et lieu de leur exécution; avis (de l'ancien
-adjudicateur) sur le bon déroulement des travaux et sur leur conformité
-avec les règles techniques reconnues
-9. Dans les cas des concours de projets, preuves de l'adéquation des
-prestations fournies dans le cadre de projets similaires, notamment en
-matière de formation, d'efficacité et de pratique
-10. Preuve de l'existence d'un mode reconnu de gestion de la qualité
-11. Bilans ou extraits des bilans de l'entreprise pour les trois exercices qui ont
-précédé l'appel d'offres
-12. Chiffre d'affaires total réalisé par l'entreprise durant les trois années qui
-ont précédé l'appel d'offres
-13. Attestation bancaire garantissant l'octroi des crédits nécessaires au
-soumissionnaire en cas d'adjudication du marché
-14. Garantie bancaire
-15. Dernier rapport de l'organe de révision dans le cas des personnes morales
-16. Extrait du casier judiciaire des dirigeants et des responsables prévus pour
-l'exécution du marché
-17. Preuve du paiement des cotisations sociales et des impôts
+suivants : coûts des travaux; date et lieu de leur exécution; avis (de
+l’ancien adjudicateur) sur le bon déroulement des travaux et sur leur
+conformité avec les règles techniques reconnues
+
+6.
+
+Preuve(s) de l’existence d’un mode reconnu de gestion de la qualité
+
+7.
+
+Preuve(s) de l’existence d’un concept santé et sécurité au travail
+
+8.
+
+Preuve(s) de l’existence d’un système de management et de gestion des
+risques compatible avec la composante environnementale du
+développement durable
+
+9.
+
+Bilans ou extraits de bilans du soumissionnaire ou du candidat pour les
+trois exercices qui ont précédé l’appel d’offres
+
+10. Chiffre d’affaires total réalisé par le soumissionnaire ou le candidat durant
+les trois années qui ont précédé l’appel d’offres
+11. Attestation bancaire garantissant l’octroi des crédits nécessaires au
+soumissionnaire en cas d’adjudication du marché
+12. Garantie bancaire
+13. En cas de concours de projets, preuve(s) de l’adéquation des prestations
+fournies dans le cadre de projets similaires, notamment en matière de
+formation, d’efficacité et de pratique
 
 28
-
-174.11
-
-1)
-2)
-
-3)
-4)
-
-RSJU 174.1
-Montant(s) sujet(s) à adaptation périodique; voir arrêtés du Gouvernement (RSJU
-174.111.01 et suivants)
-RSJU 175.1 (art. 39 à 43 CPA)
-A l'exclusion des services d'arbitrage et de conciliation
-
-29
