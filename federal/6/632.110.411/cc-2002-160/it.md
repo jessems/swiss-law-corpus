@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Ordinanza dell' 8 marzo 2002 concernente l'importazione e l'esportazione di formaggio tra la Svizzera e la Comunità europea (Ordinanza sul commercio di formaggio con la CE)"
 lang: "it"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20050601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20050601-it-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20060601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20060601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 concernente l’importazione e l’esportazione di formaggio
 tra la Svizzera e la Comunità europea
 (Ordinanza sul commercio di formaggio con la CE)
-dell’8 marzo 2002 (Stato 17 maggio 2005)
+dell’8 marzo 2002 (Stato 11 aprile 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 della legge del 29 aprile 19981 sull’agricoltura,
@@ -61,7 +61,7 @@ RS 946.201
 3
 RS 632.10
 4
-RS 632.10, allegato
+RS 632.10 allegato
 5
 RS 916.01
 
@@ -119,9 +119,8 @@ Art. 5 cpv. 3–6
 4 ...
 5 e 6 Abrogati
 
-Art. 7
-Abrogato
 6
+
 7
 8
 9
@@ -129,7 +128,9 @@ Abrogato
 
 2
 
-RS 0.632.401.3
+[RU 1998 1258]. Vedi ora il Prot. n. 3 del 28 apr. 2004 relativo alla definizione della
+nozione di «prodotti originari» e ai metodi di cooperazione amministrativa
+(RS 0.632.401.3).
 [RU 1996 1666, 1998 1534, 1999 1729, 2000 2588, 2001 3341]
 [RU 1978 1157]
 [RU 1995 3021, 1999 407 I5]
@@ -139,6 +140,8 @@ Commercio di formaggio con la CE
 
 632.110.411
 
+Art. 7
+Abrogato
 Allegato
 Abrogato
 Art. 7
@@ -342,7 +345,7 @@ di dazio
 
 ex 0406. 10 90 Mozzarella
 
-1050 t
+1150 t
 
 esente
 
@@ -356,7 +359,7 @@ grattugiati o in polvere
 ex 0406. 90 19 Formaggi a pasta molle (diversi da
 quelli menzionati nell’allegato 1)
 
-6350 t
+7850 t
 
 esente
 
@@ -385,17 +388,19 @@ fondere corrispondente alla
 descrizione dell’allegato 5 e
 dal Provolone)
 
-6600 t
+7500 t
 
 esente
 
 11
+
 12
 
 6
 
 Aggiornato dai n. I delle O del DFE del 2 mag. 2003 (RU 2003 1020), del 12 mar. 2004
-(RU 2004 1587) e del 5 apr. 2005, in vigore dal 1° giu. 2005 (RU 2005 2127).
+(RU 2004 1587), del 5 apr. 2005 (RU 2005 2127) e del 1° mar. 2006, in vigore dal
+1° giu. 2006 (RU 2006 1131).
 Compreso il contingente del Fontal giusta l’O del 7 dic. 1998 sull’importazione di
 prodotti agricoli, allegato 4 «Disciplinamento del mercato: latticini», contingente
 doganale 07.5 (RS 916.01).
