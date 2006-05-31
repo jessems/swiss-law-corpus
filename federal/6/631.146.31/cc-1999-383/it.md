@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060501-it-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 2 maggio 2006)
+del 20 settembre 1999 (Stato 27 giugno 2006)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -164,8 +164,8 @@ DFF del 21 giu. 2005 (RU 2005 2509), dai n. I delle O del DFF del 18 ago. 2005
 (RU 2005 4237), del 31 ago. 2005 (RU 2005 4567), del 28 set. 2005 (RU 2005 4729), del
 31 ott. 2005 (RU 2005 4955), del 30 nov. 2005 (RU 2005 5733) del 30 nov. 2005
 (RU 2005 5731), del 30 dic. 2005 (RU 2006 75), del 16 gen. 2006 (RU 2006 217),
-del 16 mar. 2006 (RU 2006 1073), del 31 mar. 2006 (RU 2006 1257) e del 19 apr. 2006
-(RU 2006 1431).
+del 16 mar. 2006 (RU 2006 1073), del 31 mar. 2006 (RU 2006 1257), del 19 apr. 2006
+(RU 2006 1431) e del 31 mag. 2006 (RU 2006 2405).
 RS 632.10, Allegato
 
 631.146.31
@@ -362,17 +362,18 @@ all’impegno circa l’uso.
 
 Impiego
 
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
 per la fabbricazione di
 confettura
 per la fabbricazione di
 liquori
 
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
 3.—
+2.—
 
 per la fabbricazione di
 liquori
@@ -406,8 +407,6 @@ boulgour, di couscous o
 di grano duro precotto
 
 11.—
-
-2.—
 
 3.—
 
@@ -581,6 +580,41 @@ per l’alimentazione
 umana, senza residui
 per il foraggiamento
 
+11.––
+
+per la fabbricazione
+di pasta
+per usi tecnici
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per la produzione di
+alcol o per usi tecnici
+
+48.—
+
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+
+40.—
+
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+per usi tecnici
+per l’alimentazione
+umana, senza residui
+per il foraggiamento
+
+10.—
+
 1008.
 
 1102.
@@ -628,46 +662,11 @@ favore
 Fr. / 100 kg
 peso lordo
 
-11.––
-
 12.50
 
 20.—
 20.—
 20.—
-
-per la fabbricazione
-di pasta
-per usi tecnici
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per la produzione di
-alcol o per usi tecnici
-
-48.—
-
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-
-40.—
-
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-per usi tecnici
-per l’alimentazione
-umana, senza residui
-per il foraggiamento
-
-10.—
 
 4.50
 40.—
@@ -811,7 +810,7 @@ triticale
 29 22 – – – di miglio
 
 29 22 – – – di miglio
-29 32
+29 32 – – – di orzo
 
 29 32 – – – di orzo
 29 99 – – – di altri cereali
@@ -890,7 +889,7 @@ per il foraggiamento
 40.—
 
 10.—
-15.60
+16.80
 
 10.—
 10.—
@@ -1398,7 +1397,8 @@ desacidificazione,
 decolorazione,
 deodorizzazione)
 1512.
-Oli di girasole, di cartamo o di cotone e per usi tecnici
+Oli di girasole, di cartamo o di cotone e
+per usi tecnici
 11 90 loro frazioni, anche raffinati, ma non
 19 18 modificati chimicamente
 19 19
@@ -2513,17 +2513,6 @@ spirale
 
 5404.
 
-Monofili (fili di elastomero) di
-10 00 poliuretano, greggi, imbianchiti od
-appannati in bianco
-5404.
-Monofili sintetici, della lunghezza di
-10 00 1,5 m al massimo, anche in fasci,
-misti con altre fibre
-5404.
-Lamelle di polipropilene fibrillate
-90 00
-
 per l’avvolgimento a
 spirale
 
@@ -2538,11 +2527,22 @@ e cinghie
 
 30.—
 
-5407.
-
 ricami industriali
 
 100.—
+
+Monofili (fili di elastomero) di
+10 00 poliuretano, greggi, imbianchiti od
+appannati in bianco
+5404.
+Monofili sintetici, della lunghezza di
+10 00 1,5 m al massimo, anche in fasci,
+misti con altre fibre
+5404.
+Lamelle di polipropilene fibrillate
+90 00
+
+5407.
 
 Tessuti di filati di filamenti sintetici,
 41 00 greggi, imbianchiti, appannati in bianco
@@ -2749,10 +2749,6 @@ ospedali e nelle cliniche
 
 40.––
 
-5. —
-
-40.––
-
 per la sfilacciatura o per
 la fabbricazione di
 strofinacci
@@ -2785,6 +2781,10 @@ l’agricoltura della voce
 di tariffa 8704
 
 10.—
+
+5. —
+
+40.––
 
 27.—
 

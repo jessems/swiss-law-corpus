@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060501-fr-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 2 mai 2006)
+du 20 septembre 1999 (Etat le 27 juin 2006)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -169,8 +169,8 @@ ch. II de l’O du DFF du 21 juin 2005 (RO 2005 2509), le ch. I des O du DFF du
 18 août 2005 (RO 2005 4237), du 31 août 2005 (RO 2005 4567), du 28 sept. 2005
 (RO 2005 4729), du 31 oct. 2005 (RO 2005 4955), du 30 nov. 2005 (RO 2005 5733), du
 30 nov. 2005 (RO 2005 5731), du 30 déc. 2005 (RO 2006 75), du 16 janv. 2006
-(RO 2006 217), du 16 mars 2006 (RO 2006 1073), du 31 mars 2006 (RO 2006 1257) et
-du 19 avril 2006 (RO 2006 1431).
+(RO 2006 217), du 16 mars 2006 (RO 2006 1073), du 31 mars 2006 (RO 2006 1257),
+du 19 avril 2006 (RO 2006 1431) et du 31 mai 2006 (RO 2006 2405).
 RS 632.10 annexe
 
 631.146.31
@@ -827,7 +827,7 @@ perlés
 29 22 – – – de millet
 
 29 22 – – – de millet
-29 32 – – – d’orge
+29 32 Autres grains travaillés d'orge
 
 29 32 – – – d’orge
 29 99 – – – d’autres céréales
@@ -909,7 +909,7 @@ avec résidus pour
 l’affouragement
 
 10.—
-15.60
+16.80
 
 10.—
 10.—
