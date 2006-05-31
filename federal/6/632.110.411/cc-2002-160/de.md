@@ -4,8 +4,8 @@ sr: "632.110.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/160"
 title: "Verordnung vom 8. März 2002 über die Ein- und Ausfuhr von Käse zwischen der Schweiz und der Europäischen Gemeinschaft (Verordnung über den Käsehandel mit der EG)"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20050601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20050601-de-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/160/20060601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-160-20060601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über die Ein- und Ausfuhr von Käse
 zwischen der Schweiz und der Europäischen Gemeinschaft
 (Verordnung über den Käsehandel mit der EG)
-vom 8. März 2002 (Stand am 17. Mai 2005)
+vom 8. März 2002 (Stand am 11. April 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 des Landwirtschaftsgesetzes vom 29. April 19981
@@ -120,10 +120,10 @@ folgt geändert:
 
 Art. 5 Abs. 3–6
 3 Aufgehoben
-4 ...
-5 und 6 Aufgehoben
+
 5
 6
+
 7
 8
 9
@@ -132,7 +132,9 @@ Art. 5 Abs. 3–6
 2
 
 SR 916.01
-SR 0.632.401.3
+[AS 1998 1258]. Siehe heute das Prot. Nr. 3 vom 28. April 2004 über die Bestimmung
+des Begriffs «Ursprungserzeugnisse» und über die Methoden der Zusammenarbeit der
+Verwaltungen (SR 0.632.401.3).
 [AS 1996 1666, 1998 1534, 1999 1729, 2000 2588, 2001 3341]
 [AS 1978 1157]
 [AS 1995 3021, 1999 407 Ziff. I 5]
@@ -141,6 +143,9 @@ SR 916.355.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten 
 Verordnung über den Käsehandel mit der EG
 
 632.110.411
+
+4 ...
+5 und 6 Aufgehoben
 
 Art. 7
 Aufgehoben
@@ -338,7 +343,7 @@ Zollansatz
 
 ex 0406. 10 90 Mozzarella
 
-1050 t
+1150 t
 
 frei
 
@@ -351,7 +356,7 @@ weder gerieben noch in Pulverform
 ex 0406. 90 19 Weichkäse
 (anderer als in Anhang 1 erwähnt)
 
-6350 t
+7850 t
 
 frei
 
@@ -376,7 +381,7 @@ frei
 123
 
 ex 0406. 90 91 Hart- und Halbhartkäse
-6600 t
+7500 t
 ex 0406. 90 99 (anderer als in Anhang 1 erwähnt, als Käse
 zum Schmelzen gemäss der Beschreibung
 in Anhang 5 und als Provolone)
@@ -386,8 +391,8 @@ frei
 11
 
 Bereinigt durch Ziff. I der V des EVD vom 2. Mai 2003 (AS 2003 1020), vom
-12. März 2004 (AS 2004 1587) und vom 5. April 2005, in Kraft seit 1. Juni 2005
-(AS 2005 2127).
+12. März 2004 (AS 2004 1587), vom 5. April 2005 (AS 2005 2127) sowie vom
+1. März 2006, in Kraft seit 1. Juni 2006 (AS 2006 1131).
 inkl. Fontalkontingent gemäss Agrareinfuhrverordnung vom 7. Dez. 1998, Anhang 4,
 Marktordnung Milchprodukte, Zollkontingent Nr. 07.5 (SR 916.01)
 
