@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG)"
 short: "RVOG"
 lang: "de"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20060501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20060501-de-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20060601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20060601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -613,8 +613,7 @@ Organisation der Bundesverwaltung
 arbeiterinnen.
 
 Zweites Kapitel: Die Departemente
-1. Abschnitt:
-Departementsvorsteher und Departementsvorsteherinnen
+1. Abschnitt: Departementsvorsteher und Departementsvorsteherinnen
 Art. 37
 
 Führung und Verantwortlichkeit
@@ -1122,25 +1121,23 @@ vor Antritt des Amtes angeordnet wurde, kann die Immunität nicht angerufen werd
 
 Bundeskanzlers oder der Bundeskanzlerin verweigert, so kann die Strafverfolgungsbehörde innert zehn Tagen bei der Bundesversammlung Beschwerde einlegen.
 
-Zweites Kapitel:24
-Genehmigung von kantonalem und interkantonalem Recht,
-Information über Verträge der Kantone mit dem Ausland
+Zweites Kapitel: Genehmigung kantonaler Erlasse24
 Art. 61b25
+1 Soweit ein Bundesgesetz es vorsieht, unterbreiten die Kantone dem Bund ihre
 
-Kantonales und interkantonales Recht
-
-1 Gesetze und Verordnungen der Kantone sind dem Bund zur Genehmigung zu
-
-unterbreiten, soweit ein Bundesgesetz oder ein allgemeinverbindlicher Bundesbeschluss es vorsieht. Die Genehmigung ist Voraussetzung der Gültigkeit.
+Gesetze und Verordnungen zur Genehmigung; die Genehmigung ist Voraussetzung
+der Gültigkeit.
+2 In nichtstreitigen Fällen erteilen die Departemente die Genehmigung.
 23
 24
 25
 
 Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
 seit 1. Dez. 2003 (SR 171.10).
-Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 289; BBl 1999 7922).
-Ursprünglich Art. 61a.
+Ursprünglich vor Art. 62. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit
+1. Juni 2006 (AS 2006 1265 1268; BBl 2004 7103).
+Ursprünglich Art. 62, anschliessend Art. 61a. Fassung gemäss Ziff. I des BG vom
+7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265 1268; BBl 2004 7103).
 
 17
 
@@ -1148,31 +1145,70 @@ Ursprünglich Art. 61a.
 
 Organisation der Bundesverwaltung
 
-2 Die Departemente erteilen die Genehmigung. In streitigen Fällen entscheidet der
+3 In streitigen Fällen entscheidet der Bundesrat. Er kann die Genehmigung auch mit
+Vorbehalt erteilen.
 
-Bundesrat; er kann die Genehmigung auch mit Vorbehalt erteilen.
-3 Zuständig zur Verweigerung der Genehmigung ist bei Gesetzen und Verordnungen
+Drittes Kapitel:
+Information über Verträge der Kantone unter sich
+oder mit dem Ausland26
+Art. 61c27
 
-der Bundesrat, bei Verträgen des interkantonalen Rechts die Bundesversammlung.
-Art. 62
+Informationspflicht
 
-Verträge der Kantone mit dem Ausland
+1 Die Kantone, die unter sich oder mit dem Ausland Verträge schliessen (Vertrags-
 
-1 Die Kantone informieren den Bund im Voraus über Verträge, die sie mit dem
+kantone), informieren den Bund. Über Verträge mit dem Ausland informieren sie den
+Bund vor deren Abschluss. Bund und Kantone suchen einvernehmliche Lösungen.
+2 Von der Informationspflicht ausgenommen sind Verträge, die:
 
-Ausland schliessen.
-2 Das zuständige Departement prüft, ob die Verträge dem Recht und den Interessen
+a.
 
-des Bundes sowie den Rechten anderer Kantone nicht zuwiderlaufen, und stellt im
-Fall einer Kollision dem Bundesrat Antrag, beim Kanton Einsprache zu erheben.
-Kann die Kollision nicht ausgeräumt werden, erhebt der Bundesrat Einsprache bei
-der Bundesversammlung.
-3 Die
+dem Vollzug von Verträgen dienen, über die der Bund informiert wurde;
 
-Bundesversammlung entscheidet über die Genehmigung der Verträge der
-Kantone mit dem Ausland, wenn der Bundesrat oder ein Kanton Einsprache erhebt.
+b.
 
-Zweites Kapitelbis:26 Konzentriertes Entscheidverfahren
+sich in erster Linie an die Behörden richten oder administrativ-technische
+Fragen regeln.
+
+Art. 6228
+
+Verfahren
+
+1 Der Bund orientiert über die Verträge, die ihm zur Kenntnis gebracht wurden, im
+
+Bundesblatt.
+2 Das zuständige Departement prüft, ob ein Vertrag dem Recht und den Interessen
+
+des Bundes nicht zuwiderläuft. Es teilt das Ergebnis dieser Prüfung innert zwei Monaten seit der Orientierung nach Absatz 1 den Vertragskantonen mit. Die am Vertrag
+nicht beteiligten Kantone (Drittkantone) teilen den Vertragskantonen ihre allfälligen
+Einwände innerhalb der gleichen Frist mit.
+3 Liegen Einwände vor, so streben das Departement und die Drittkantone eine ein-
+
+vernehmliche Lösung mit den Vertragskantonen an.
+4 Wird keine Einigung erzielt, so können der Bundesrat und die Drittkantone innert
+
+sechs Monaten seit der Orientierung nach Absatz 1 bei der Bundesversammlung
+Einsprache erheben.
+
+26
+27
+28
+
+18
+
+Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006
+(AS 2006 1265 1268; BBl 2004 7103).
+Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006
+(AS 2006 1265 1268; BBl 2004 7103).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999 (AS 2000 289; BBl 1999 7922).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006
+(AS 2006 1265 1268; BBl 2004 7103).
+
+Regierungs- und Verwaltungsorganisationsgesetz
+
+172.010
+
+Viertes Kapitel:29 Konzentriertes Entscheidverfahren
 Art. 62a
 
 Anhörung
@@ -1203,18 +1239,6 @@ weitere Behörden oder Fachleute beiziehen.
 3 Misslingt die Bereinigung, so entscheidet die Leitbehörde; bei wesentlichen Diffe-
 
 renzen zwischen Verwaltungseinheiten des gleichen Departements weist dieses die
-26
-
-18
-
-Eingefügt durch Ziff. I 1 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
-
-Regierungs- und Verwaltungsorganisationsgesetz
-
-172.010
-
 Leitbehörde an, wie zu entscheiden ist. Sind mehrere Departemente betroffen, so
 setzen diese sich ins Einvernehmen. In der Begründung des Entscheids sind die
 abweichenden Stellungnahmen aufzuführen.
@@ -1235,7 +1259,19 @@ genehmigt werden, Fristen fest, innert welchen der Entscheid zu treffen ist.
 Gesuchsteller unter Angabe der Gründe mit, wann der Entscheid getroffen werden
 kann.
 
-Zweites Kapitelter:27
+29
+
+Ursprünglich Zweites Kapitelbis. Eingefügt durch Ziff. I 1 des BG vom 18. Juni 1999 über
+die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000
+(AS 1999 3071 3124; BBl 1998 2591).
+
+19
+
+172.010
+
+Organisation der Bundesverwaltung
+
+Fünftes Kapitel:30
 Steuerbefreiung und Schutz des Eigentums des Bundes
 Art. 62d
 
@@ -1255,33 +1291,39 @@ Störung der öffentlichen Ordnung.
 
 für den Bund.
 
-Zweites Kapitel quater:28 Hausrecht
+Sechstes Kapitel:31 Hausrecht
 Art. 62f
 Der Bund übt das Hausrecht in seinen Gebäuden aus.
 
-27
-28
-
-Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
-seit 1. Dez. 2003 (SR 171.10).
-Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
-seit 1. Dez. 2003 (SR 171.10).
-
-19
-
-172.010
-
-Organisation der Bundesverwaltung
-
-Drittes Kapitel: Schlussbestimmungen
+Siebtes Kapitel:32 Schlussbestimmungen
 Art. 63
 
 Aufhebung des Verwaltungsorganisationsgesetzes
 
-Das Bundesgesetz vom 19. September 197829 über die Organisation und die
+Das Bundesgesetz vom 19. September 197833 über die Organisation und die
 Geschäftsführung des Bundesrates und der Bundesverwaltung (Verwaltungsorganisationsgesetz [VwOG]) wird aufgehoben.
-Art. 6430
-Art. 6531
+
+30
+31
+32
+33
+
+20
+
+Ursprünglich Zweites Kapitelter. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (SR 171.10).
+Ursprünglich Zweites Kapitelquater. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (SR 171.10).
+Ursprünglich Drittes Kapitel.
+[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808,
+1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
+Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
+Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1]
+
+Regierungs- und Verwaltungsorganisationsgesetz
+
+172.010
+
+Art. 6434
+Art. 6535
 Art. 66
 
 Referendum und Inkrafttreten
@@ -1289,38 +1331,33 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199732
+Datum des Inkrafttretens: 1. Oktober 199736
 
-29
+34
+35
+36
 
-30
-31
-32
-
-20
-
-[AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808,
-1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
-Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
-Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1]
 Aufgehoben durch Ziff. I des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts (AS 2003 187; BBl 2001 3845).
 Aufgehoben durch Art. 65 Ziff. 2 des Finanzhaushaltgesetzes vom 7. Okt. 2005,
 mit Wirkung seit 1. Mai 2006 (SR 611.0).
 BRB vom 3. Sept. 1997 (AS 1997 2035)
 
-Regierungs- und Verwaltungsorganisationsgesetz
+21
 
 172.010
+
+Organisation der Bundesverwaltung
+
 Anhang
 
 Änderung von anderen Bundesgesetzen
-1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196833
+1. Das Verwaltungsverfahrensgesetz vom 20. Dezember 196837
 wird wie folgt geändert:
 Art. 47a
 ...
 
-2. Das Finanzhaushaltgesetz vom 6. Oktober 198934
+2. Das Finanzhaushaltgesetz vom 6. Oktober 198938
 wird wie folgt geändert:
 Gliederungstitel vor Art. 37
 ...
@@ -1329,37 +1366,35 @@ Art. 37 Sachüberschrift
 Art. 38a
 ...
 
-3. Das Bundesgesetz vom 4. Oktober 197435 über Massnahmen
+3. Das Bundesgesetz vom 4. Oktober 197439 über Massnahmen
 zur Verbesserung des Bundeshaushaltes wird wie folgt geändert:
 Art. 2a Sachüberschrift und Abs. 2
 ...
 
-33
-34
+37
+38
 
-35
+39
+
+22
 
 SR 172.021. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 [AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
 Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
 Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]
+2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3. AS 2006 1275 Art. 64]
 SR 611.010. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 
-21
+Regierungs- und Verwaltungsorganisationsgesetz
 
 172.010
 
-Organisation der Bundesverwaltung
-
-4. Das Geschäftsverkehrsgesetz vom 23. März 196236
+4. Das Geschäftsverkehrsgesetz vom 23. März 196240
 wird wie folgt geändert:
 Art. 22quater
 ...
 
-36
-
-22
+40
 
 [AS 1962 773, 1966 1325, 1970 1253, 1972 241 1486, 1974 1051 Ziff. I, II 1,
 1978 688 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
@@ -1368,3 +1403,11 @@ Art. 22quater
 1997 753 Ziff. II 760 Art. 1, 1998 646 Ziff. I, II, 1418 2847 Anhang Ziff. 8, 1999 468,
 2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119.
 AS 2003 3543 Anhang Ziff. I 3]
+
+23
+
+172.010
+
+24
+
+Organisation der Bundesverwaltung

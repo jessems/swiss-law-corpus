@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA)"
 short: "LOGA"
 lang: "it"
-version: "2006-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20060501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20060501-it-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20060601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20060601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -723,7 +723,7 @@ loro assegnati.
 
 12
 
-Nuovo testo giusta l'art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della
+Nuovo testo giusta l’art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della
 Confederazione, in vigore dal 1° mag. 2006 (RS 611.0).
 
 11
@@ -1099,21 +1099,15 @@ dell’entrata in funzione.
 cancelliere della Confederazione è negato, l’autorità incaricata del procedimento
 penale può, entro dieci giorni, interporre ricorso all’Assemblea federale.
 
-Capitolo 2:24
-Approvazione del diritto cantonale e intercantonale,
-informazione sui trattati dei Cantoni con l’estero
+Capitolo 2: Approvazione di atti normativi cantonali24
 Art. 61b25
+1 Se una legge federale lo prevede, i Cantoni sottopongono alla Confederazione le
 
-Diritto cantonale e intercantonale
+loro leggi ed ordinanze per approvazione; l’approvazione è condizione di validità.
+2 Nei casi non controversi l’approvazione è data dai dipartimenti.
+3 Nei casi controversi decide il Consiglio federale. Esso può approvare anche con
 
-1 Le leggi e ordinanze dei Cantoni sottostanno all’approvazione della Confedera-
-
-zione se previsto da una legge federale o da un decreto federale di obbligatorietà
-generale. L’approvazione è condizione della validità.
-2 L’approvazione è accordata dai dipartimenti. Nei casi litigiosi, la decisione spetta
-al Consiglio federale, che può anche accordare un’approvazione con riserva.
-3 La competenza di rifiutare l’approvazione spetta al Consiglio federale per le leggi e
-le ordinanze e all’Assemblea federale per i trattati del diritto intercantonale.
+riserva.
 
 23
 24
@@ -1121,33 +1115,79 @@ le ordinanze e all’Assemblea federale per i trattati del diritto intercantonal
 
 Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
 1° dic. 2003 (RS 171.10).
-Nuovo testo giusta il n. I dell’O dell’8 ott. 1999, in vigore dal 1° gen. 2000
-(RU 2000 289; FF 1999 6784).
-Originario art. 61a.
+Originario avanti l’art. 62. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal
+1° giu. 2006 (RU 2006 1265 1268; FF 2004 6299).
+Originario art. 62, poi art 61a. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore
+dal 1° giu. 2006 (RU 2006 1265 1268; FF 2004 6299).
 
 17
 
 172.010
-Art. 62
 
 Organizzazione dell'Amministrazione federale
 
-Trattati dei Cantoni con l’estero
+Capitolo 3:
+Informazione sui trattati intercantonali e sui trattati dei Cantoni
+con l’estero26
+Art. 61c27
 
-1 Prima di concludere un trattato con l’estero, i Cantoni ne informano la Confedera-
+Obbligo di informare
 
-zione.
-2 Il dipartimento competente esamina se il trattato non contraddice il diritto federale
+1 I Cantoni che concludono trattati con altri Cantoni o con l’estero (Cantoni contra-
 
-e gli interessi della Confederazione nonché i diritti degli altri Cantoni e, in caso di
-conflitto, propone al Consiglio federale di sollevare reclamo presso il Cantone.
-Qualora il conflitto non possa essere composto, il Consiglio federale solleva opposizione dinanzi all’Assemblea federale.
-3 L’Assemblea
+enti) ne informano la Confederazione. Riguardo ai trattati con l’estero informano la
+Confederazione prima di concluderli. Confederazione e Cantoni cercano soluzioni
+definite di comune accordo.
+2 Sono eccettuati i trattati che:
 
-federale decide circa l’approvazione dei trattati dei Cantoni con
-l’estero, nel caso in cui il Consiglio federale o un Cantone sollevi reclamo.
+a.
 
-Capitolo 2bis:26 Accentramento delle procedure decisionali
+servono all’esecuzione di trattati già portati a conoscenza della Confederazione;
+
+b.
+
+sono soprattutto diretti alle autorità o disciplinano questioni tecnico-amministrative.
+
+Art. 6228
+
+Procedura
+
+1 La Confederazione pubblica nel Foglio federale ragguagli sui trattati portati a sua
+
+conoscenza.
+2 Il dipartimento competente esamina se un trattato non contraddice al diritto federa-
+
+le o agli interessi della Confederazione. Comunica il risultato dell’esame ai Cantoni
+contraenti entro due mesi dalla pubblicazione di cui al capoverso 1. I Cantoni non
+contraenti (Cantoni terzi) comunicano entro lo stesso termine le loro eventuali
+obiezioni ai Cantoni contraenti.
+3 In caso di obiezioni, il dipartimento e i Cantoni terzi cercano di pervenire a una
+
+soluzione definita di comune accordo con i Cantoni contraenti.
+4 Quando non si raggiunge un’intesa, il Consiglio federale e i Cantoni terzi possono
+
+sollevare reclamo presso l’Assemblea federale entro sei mesi dalla pubblicazione di
+cui al capoverso 1.
+
+26
+27
+28
+
+18
+
+Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006
+(RU 2006 1265 1268; FF 2004 6299).
+Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006
+(RU 2006 1265 1268; FF 2004 6299).
+Introdotto dal n. I della LF dell’8 ott. 1990 (RU 2000 289; FF 1999 6784). Nuovo testo
+giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265 1268;
+FF 2004 6299).
+
+Organizzazione del Governo e dell'Amministrazione
+
+172.010
+
+Capitolo 4:29 Accentramento delle procedure decisionali
 Art. 62a
 
 Consultazione
@@ -1182,19 +1222,6 @@ divergenze sostanziali tra unità amministrative di uno stesso dipartimento, que
 istruzioni all’autorità direttiva sulla decisione da prendere. Se sono interessati più
 dipartimenti, questi si accordano tra di loro. I pareri divergenti vanno riportati nella
 motivazione della decisione.
-
-26
-
-18
-
-Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-
-Organizzazione del Governo e dell'Amministrazione
-
-172.010
-
 4 Le autorità interessate possono emettere un parere autonomo a destinazione delle
 
 autorità di ricorso anche una volta esperita la procedura di eliminazione delle divergenze.
@@ -1209,7 +1236,19 @@ vazione dei piani di costruzione e degli impianti.
 
 richiedente indicandogli i motivi e il termine entro il quale la decisione sarà presa.
 
-Capitolo 2ter:27
+29
+
+Originario Cap. 2bis. Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071 3124; FF 1998 2029).
+
+19
+
+172.010
+
+Organizzazione dell'Amministrazione federale
+
+Capitolo 5:30
 Esenzione fiscale e protezione della proprietà della Confederazione
 Art. 62d
 
@@ -1229,32 +1268,40 @@ seguito a turbamenti dell’ordine pubblico.
 
 Confederazione.
 
-Capitolo 2quater:28 Diritto di polizia
+Capitolo 6:31 Diritto di polizia
 Art. 62f
 Il diritto di polizia negli edifici federali è esercitato dalla Confederazione.
 
-Capitolo 3: Disposizioni finali
+Capitolo 7:32 Disposizioni finali
 Art. 63
 
 Abrogazione della legge sull’organizzazione dell’amministrazione
 
-La legge federale del 19 settembre 197829 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale (Legge sull’organizzazione dell’amministrazione ) è abrogata.
-27
-28
+La legge federale del 19 settembre 197833 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale (Legge sull’organizzazione dell’amministrazione ) è abrogata.
 
-Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
-1° dic. 2003 (RS 171.10).
-Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
-1° dic. 2003 (RS 171.10).
+30
+31
+32
+33
 
-19
+20
+
+Originario Cap. 2ter. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento,
+in vigore dal 1° dic. 2003 (RS 171.10).
+Originario Cap. 2quater. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul
+Parlamento, in vigore dal 1° dic. 2003 (RS 171.10).
+Originario Cap. 3.
+[RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
+1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510,
+1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486
+1498 all. n. 1, 1997 2187 all. n. 2]
+
+Organizzazione del Governo e dell'Amministrazione
 
 172.010
 
-Organizzazione dell'Amministrazione federale
-
-Art. 6430
-Art. 6531
+Art. 6434
+Art. 6535
 Art. 66
 
 Referendum ed entrata in vigore
@@ -1262,61 +1309,17 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199732
+Data dell’entrata in vigore: 1° ottobre 199736
 
-29
+34
+35
+36
 
-30
-31
-32
-
-20
-
-[RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
-1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510,
-1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486
-1498 all. n. 1, 1997 2187 all. n. 2]
 Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni
 organizzative del diritto federale (RU 2003 187; FF 2001 3431).
-Abrogato dall'art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della Confederazione, con
-effetto dal 1° mag. 2006 (RS 611.0).
+Abrogato dall’art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della Confederazione,
+con effetto dal 1° mag. 2006 (RS 611.0).
 DCF del 3 set. 1997 (RU 1997 2035).
-
-Organizzazione del Governo e dell'Amministrazione
-
-172.010
-Allegato
-
-Modifica di altre leggi federali
-1. La legge federale sulla procedura amministrativa33
-è modificata come segue:
-Art. 47
-...
-
-2. La legge federale del 6 ott. 198934 sulle finanze della Confederazione
-è modificata come segue:
-Titolo prima dell’art. 37
-...
-Art. 37, titolo
-...
-Art. 38
-...
-
-3. La legge federale del 4 ottobre 197435 a sostegno di provvedimenti per
-migliorare le finanze federali è modificata come segue:
-Art. 2a, titolo e cpv. 2
-...
-
-33
-34
-
-35
-
-RS 172.021. La modificazione qui appresso è inserita nella LF menzionata.
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
-art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
-2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]
-RS 611.010. La modificazione qui appresso è inserita nella LF menzionata.
 
 21
 
@@ -1324,14 +1327,52 @@ RS 611.010. La modificazione qui appresso è inserita nella LF menzionata.
 
 Organizzazione dell'Amministrazione federale
 
-4. La legge del 23 marzo 196236 sui rapporti fra i Consigli
+Allegato
+
+Modifica di altre leggi federali
+1. La legge federale sulla procedura amministrativa37
+è modificata come segue:
+Art. 47
+...
+
+2. La legge federale del 6 ottobre 198938 sulle finanze della
+Confederazione è modificata come segue:
+Titolo prima dell’art. 37
+...
+Art. 37, titolo
+...
+Art. 38
+...
+
+3. La legge federale del 4 ottobre 197439 a sostegno di provvedimenti per
+migliorare le finanze federali è modificata come segue:
+Art. 2a, titolo e cpv. 2
+...
+
+37
+38
+
+39
+
+22
+
+RS 172.021. La modificazione qui appresso è inserita nella LF menzionata.
+[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11,
+1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2,
+2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143.
+RU 2006 1275 art. 64]
+RS 611.010. La modificazione qui appresso è inserita nella LF menzionata.
+
+Organizzazione del Governo e dell'Amministrazione
+
+172.010
+
+4. La legge del 23 marzo 196240 sui rapporti fra i Consigli
 è modificata come segue:
 Art. 22quater
 ...
 
-36
-
-22
+40
 
 [RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
 1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
@@ -1340,3 +1381,11 @@ Art. 22quater
 1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1,
 2002 3371 all. n. 1,2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002
 sul Parlamento (RS 171.10).
+
+23
+
+172.010
+
+24
+
+Organizzazione dell'Amministrazione federale
