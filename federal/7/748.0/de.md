@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Bundesgesetz vom 21. Dezember 1948 über die Luftfahrt (Luftfahrtgesetz, LFG)"
 short: "LFG"
 lang: "de"
-version: "2004-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20040901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20040901-de-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20060601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20060601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 748.0
 
 (Luftfahrtgesetz, LFG)1
-vom 21. Dezember 1948 (Stand am 24. August 2004)
+vom 21. Dezember 1948 (Stand am 23. Mai 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 36 und 37ter der Bundesverfassung2,3
@@ -110,16 +110,15 @@ Art. 3
 II. Bundesaufsicht
 1. Eidgenössische Behörden
 
-1 Der
+1 Der Bundesrat hat im Rahmen der Zuständigkeit des Bundes die
 
-Bundesrat hat die Aufsicht über die Luftfahrt im gesamten
-Gebiet der Schweizerischen Eidgenossenschaft. Er übt sie durch das
-Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation7 (Departement) aus.8
+Aufsicht über die Luftfahrt im gesamten Gebiet der Schweizerischen
+Eidgenossenschaft. Er übt sie durch das Eidgenössische Departement
+für Umwelt, Verkehr, Energie und Kommunikation (Departement) aus.
+Er kann sie internationalen Einrichtungen übertragen.7
+2 Für die unmittelbare Aufsicht wird beim Departement8 eine beson-
 
-2 Für die unmittelbare Aufsicht wird beim Departement9 eine beson-
-
-dere Abteilung, das Bundesamt10 , gebildet.
+dere Abteilung, das Bundesamt9, gebildet.
 3 Das Nähere bestimmt der Bundesrat; insbesondere setzt er die zu
 
 erhebenden Gebühren fest.
@@ -128,15 +127,13 @@ erhebenden Gebühren fest.
 7
 8
 9
-10
 
 2
 
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 3010 3024; BBl 1992 I 607).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Fassung des zweiten Satzes gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft
-seit 1. Jan. 1995 (AS 1994 3010 3024; BBl 1992 I 607).
+Fassung gemäss Ziff I des BG vom 16. Dez. 2005, in Kraft seit 1. Juni 2006
+(AS 2006 1989 1990; BBl 2005 3857).
 Bezeichnung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 3010 3024; BBl 1992 I 607). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Bezeichnung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
@@ -146,18 +143,22 @@ Bezeichnung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 
 Luftfahrtgesetz
 
-Art. 3a11
+Art. 3a10
 1a. Luftverkehrsabkommen
 
-Der Bundesrat kann mit ausländischen Staaten Vereinbarungen über
-den grenzüberschreitenden Luftverkehr abschliessen.
-Art. 3b12 13
+1 Der Bundesrat kann mit ausländischen Staaten Vereinbarungen über
 
+den grenzüberschreitenden Luftverkehr abschliessen.
+2 Er kann mit ausländischen Staaten oder internationalen Einrichtun-
+
+gen Vereinbarungen über die Flugsicherheit oder die Flugsicherung,
+einschliesslich der entsprechenden Aufsicht, abschliessen.11
+Art. 3b12 13
 1b. Zusammenarbeit mit ausländischen
 Behörden14
 
-Das Bundesamt15 kann im Rahmen seiner Befugnisse und im Einvernehmen mit den übrigen interessierten Bundesbehörden mit ausländischen Luftfahrtbehörden oder internationalen Organisationen Vereinbarungen über die technische Zusammenarbeit treffen, insbesondere
-über
+Das Bundesamt kann im Rahmen seiner Befugnisse und im Einvernehmen mit den übrigen interessierten Bundesbehörden mit ausländischen Luftfahrtbehörden oder internationalen Einrichtungen Vereinbarungen über die technische Zusammenarbeit treffen, insbesondere
+über:15
 a.
 
 die Aufsicht über Luftfahrtbetriebe;
@@ -190,24 +191,25 @@ Art. 5
 Luftfahrt eine Luftfahrtkommission von mindestens sieben Mitgliedern.
 2 Zusammensetzung, Zuständigkeit und Arbeitsweise dieser Kommission werden durch Verordnung geregelt.
 
+10
 11
 12
 13
 14
 15
-
 16
 
 Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 3010 3024; BBl 1992 I 607).
+Eingefügt durch Ziff I des BG vom 16. Dez. 2005, in Kraft seit 1. Juni 2006
+(AS 2006 1989 1990; BBl 2005 3857).
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1971, in Kraft seit 1. Jan. 1974
 (AS 1973 1738 1750; BBl 1971 I 266).
-Ursprünglich Art. 3bis
+Ursprünglich Art. 3bis.
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 3010 3024; BBl 1992 I 607).
-Ausdruck gemäss Ziff. I 13 des BG vom 18. Juni 1999 über die Koordination und
-Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071 3124;
-BBl 1998 2591).
+Fassung gemäss Ziff I des BG vom 16. Dez. 2005, in Kraft seit 1. Juni 2006
+(AS 2006 1989 1990; BBl 2005 3857).
 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Jan. 1995
 (AS 1994 3010 3024; BBl 1992 I 607).
 
@@ -369,8 +371,8 @@ Zweiter Abschnitt:
 Die Benützung des Luftraums und
 Sicherheitsmassnahmen24
 Art. 11a25
-I. Missbräuchliche Verwendung
-von Luftfahrzeugen
+I. Missbräuchliche Verwendung von
+Luftfahrzeugen
 
 1 Untersagt ist jede Benützung des schweizerischen Luftraums, die mit
 
@@ -1209,10 +1211,11 @@ Art. 37f72
 
 g. Einsprache
 
-1 Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes73
-oder des EntG74 Partei ist, kann während der Auflagefrist bei der
-Genehmigungsbehörde Einsprache erheben. Wer keine Einsprache
-erhebt, ist vom weiteren Verfahren ausgeschlossen.
+1 Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes vom
+
+20. Dezember 196873 oder des EntG74 Partei ist, kann während der
+Auflagefrist bei der Genehmigungsbehörde Einsprache erheben. Wer
+keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
 2 Bei Flughafenanlagen sind innerhalb der Auflagefrist auch sämtliche
 
 enteignungsrechtlichen Einwände sowie Begehren um Entschädigung
@@ -1761,7 +1764,7 @@ schweizerischem Hoheitsgebiet auch für öffentliche Flugplätze, Flugsicherungs
 gen zugunsten eines öffentlichen Flugplatzes im Inland sind durch den
 Flugplatzhalter in Zonenpläne aufzunehmen; die Regierungen der
 interessierten Kantone, das Bundesamt und das Bundesamt für
-Umwelt, Wald und Landschaft106 sind anzuhören.107
+Umwelt106 sind anzuhören.107
 
 102
 103
@@ -2754,7 +2757,8 @@ Die besonderen Bestimmungen des Verwaltungsstrafrechtsgesetzes157
 Art. 92
 
 III. Administrative Massnahmen
-1. Im allgemeinen
+1. Im
+allgemeinen
 
 Bei der Verletzung der Bestimmungen dieses Gesetzes oder der von
 den zuständigen Behörden gestützt darauf erlassenen Verordnungen
@@ -2769,7 +2773,8 @@ Erlaubnissen und Ausweisen;
 b.
 
 die Beschlagnahme von Luftfahrzeugen, deren weiterer
-Gebrauch die öffentliche Sicherheit gefährden würde oder deren missbräuchliche Verwendung zu befürchten ist.
+Gebrauch die öffentliche Sicherheit gefährden würde oder
+deren missbräuchliche Verwendung zu befürchten ist.
 
 Art. 93158
 2. Konzessionsentzug
@@ -2802,7 +2807,8 @@ Bestimmungen
 
 1 Auf die Übertretungen im Sinne von Artikel 91 werden die allgemei-
 
-nen Bestimmungen des Verwaltungsstrafrechtsgesetzes161 angewendet.
+nen Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März
+1974161 angewendet.
 2 Für die übrigen Widerhandlungen gelten die allgemeinen Bestim-
 
 mungen des Strafgesetzbuches162.
@@ -2871,7 +2877,8 @@ II. Gerichtsbarkeit
 unterstehen unter Vorbehalt von Absatz 2 der Bundesstrafgerichtsbarkeit.167
 2 Übertretungen im Sinne von Artikel 91 werden nach den Verfah-
 
-rensvorschriften des Verwaltungsstrafrechtsgesetzes168 durch das Bundesamt verfolgt und beurteilt.169
+rensvorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März
+1974168 durch das Bundesamt verfolgt und beurteilt.169
 3 Sind die strafbaren Handlungen an Bord ausländischer Luftfahrzeuge
 
 über der Schweiz oder an Bord schweizerischer Luftfahrzeuge ausserhalb der Schweiz verübt worden, so kann die für die Strafverfolgung
@@ -2894,10 +2901,11 @@ beschlagnahmen.173
 4 Ist Gefahr im Verzug, so steht dem Kommandanten das Recht zu,
 
 Verdächtige vorläufig festzunehmen.174
-5 Die Artikel 39, 40 und 45–52 des Verwaltungsstrafrechtsgesetzes175
+5 Die Artikel 39, 40 und 45–52 des Verwaltungsstrafrechtsgesetzes
 
-über die Vernehmung des Beschuldigten, die Einholung mündlicher
-Auskünfte, die Durchführung von Zwangsmassnahmen, die Beschlagnahme, Durchsuchung und vorläufige Festnahme gelten sinngemäss.176
+vom 22. März 1974175 über die Vernehmung des Beschuldigten, die
+Einholung mündlicher Auskünfte, die Durchführung von Zwangsmassnahmen, die Beschlagnahme, Durchsuchung und vorläufige
+Festnahme gelten sinngemäss.176
 
 167
 168
@@ -2935,7 +2943,7 @@ IV. Meldepflicht
 Alle Polizei- und Gerichtsstellen sind verpflichtet, dem Bundesamt
 jede strafbare Handlung zu melden, die zum Entzug von Bewilligungen, Erlaubnissen und Ausweisen im Sinne von Artikel 92 Anlass
 geben könnte.
-Art. 100bis 177
+Art. 100bis177
 
 V. Massnahmen
 zur Verhütung
@@ -2982,7 +2990,7 @@ in Kraft seit 1. Jan. 1998 (SR 783.1).
 
 Luftfahrt
 
-Art. 100ter 180
+Art. 100ter180
 VI. Feststellung
 der Angetrunkenheit u. dgl.
 
@@ -3191,7 +3199,8 @@ Art. 106
 III. Anwendung
 des Gesetzes auf
 Militärluftfahrzeuge
-1. Im allgemeinen
+1. Im
+allgemeinen
 
 1 Der Bund haftet für Schäden, die von einem schweizerischen Militär-
 
