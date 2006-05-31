@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/712_712_712"
 title: "Ordonnance du 24 mai 1978 sur les droits politiques (ODP)"
 short: "ODP"
 lang: "fr"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20030101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20030101-fr-pdf-a.pdf"
+version: "2006-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/712_712_712/20060601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-712_712_712-20060601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ sur les droits politiques
 
 161.11
 
-du 24 mai 1978 (Etat le 28 janvier 2003)
+du 24 mai 1978 (Etat le 25 avril 2006)
 
 Le Conseil fédéral suisse,
-vu l’art. 91, al. 1, de la loi fédérale du 17 décembre 19761 sur les droits politiques
-(loi, LDP),
+vu l’art. 91, al. 1, de la loi fédérale du 17 décembre 1976 sur les droits politiques
+(loi, LDP)1,
 arrête:
 
 Section 1
@@ -59,8 +59,7 @@ Dates des votations populaires fédérales
 a.
 
 le deuxième dimanche de février, les années où le dimanche de Pâques
-tombe après le 10 avril, et le quatrième dimanche avant Pâques les autres
-années;
+tombe après le 10 avril, et le quatrième dimanche avant Pâques les autres années;
 
 RO 1978 712
 1
@@ -78,7 +77,6 @@ Introduit par le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 
 1
 
 161.11
-
 b.
 
 Droits politiques
@@ -99,10 +97,11 @@ le dernier dimanche de novembre.
 cantons, propose au Conseil fédéral de déplacer telle ou telle date, ou de fixer des
 dates supplémentaires.
 3 Il n’y a pas de votation populaire fédérale au mois de septembre de l’année du
+
 renouvellement intégral du Conseil national.
 4 La Chancellerie fédérale publie au plus tard au mois de juin de chaque année les
-dates qui sont réservées pour les votations populaires fédérales de l’année qui suit.
 
+dates qui sont réservées pour les votations populaires fédérales de l’année qui suit.
 Art. 2b5
 
 Remise anticipée du matériel de vote
@@ -159,7 +158,9 @@ Communication des résultats officiels provisoires par les cantons
 
 droit cantonal (autorités des communes, cercles ou districts) de communiquer immédiatement, par téléphone, par téléfax ou par tout autre moyen électronique adéquat,
 les résultats du scrutin au service central cantonal appelé à les recueillir.6
-2 Le service central cantonal transmet les résultats officiels provisoires à la Chancellerie fédérale au plus tard jusqu’à 18 heures, de préférence par téléfax, télex ou, au
+2 Le service central cantonal transmet les résultats officiels provisoires à la Chancel-
+
+lerie fédérale au plus tard jusqu’à 18 heures, de préférence par téléfax, télex ou, au
 besoin, par téléphone.7
 3 ...8
 4 La communication des résultats du scrutin porte:
@@ -174,9 +175,7 @@ sur la participation au scrutin dans le canton, exprimée en pour-cent;
 
 c.
 
-en sus, lorsqu’il s’agit d’initiatives populaires accompagnées d’un contreprojet, sur le nombre total de voix inscrit pour les trois questions dans le
-procès-verbal sous la rubrique «sans réponse» et sur le nombre de voix
-recueillies, à la question subsidiaire, par l’initiative populaire et par le contre-projet.9
+en sus, lorsqu’il s’agit d’initiatives populaires accompagnées d’un contreprojet, sur le nombre total de voix inscrit pour les trois questions dans le procès-verbal sous la rubrique «sans réponse» et sur le nombre de voix recueillies, à la question subsidiaire, par l’initiative populaire et par le contreprojet.9
 
 Art. 6
 
@@ -215,7 +214,6 @@ Introduit par le ch. I de l’O du 14 juin 2002, en vigueur depuis le 1er août 
 3
 
 161.11
-
 Art. 711
 
 Droits politiques
@@ -258,13 +256,22 @@ Date limite du dépôt des listes de candidats
 de l’élection, le lundi, compris entre le 1er août et le 30 septembre, qui, pour lui,
 constituera la date limite du dépôt des listes de candidat et il lui fait savoir s’il a fixé
 à sept ou à quatorze jours le délai de mise au point des listes.
-2 Sont dispensés de cette obligation les cantons qui n’ont droit qu’à un siège au Conseil national et qui ne connaissent pas le système de l’élection tacite.15
+2 Sont dispensés de cette obligation les cantons qui n’ont droit qu’à un siège au Con-
 
+seil national et qui ne connaissent pas le système de l’élection tacite.15
+Art. 8b16
+
+Contenu et signature des listes de candidats
+
+1 Les listes de candidats doivent mentionner au minimum les indications figurant sur
+
+la formule type (annexe 3a).
 11
 12
 13
 14
 15
+16
 
 4
 
@@ -275,24 +282,18 @@ Anciennement art. 7.
 Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 Introduit par le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
 (RO 1997 761).
+Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 
 161.11
 
 Ordonnance
 
-Art. 8b16
-
-Contenu et signature des listes de candidats
-
-1 Les listes de candidats doivent mentionner au minimum les indications figurant sur
-
-la formule type (annexe 3a).
 2 En signant la liste de candidats (art. 24, al. 1, de la loi), le candidat ayant son domi-
 
 cile politique dans l’arrondissement déclare qu’il accepte en même temps sa candidature (art. 22, al. 3, de la loi).
 3 Le canton biffe immédiatement de toutes les listes le nom de l’électeur qui a signé
-plusieurs listes.17
 
+plusieurs listes.17
 Art. 8c18
 
 Listes de même dénomination
@@ -305,9 +306,9 @@ mination à condition que chacune se différencie des autres par une adjonction.
 si l’adjonction porte sur le sexe, l’âge, l’aile d’appartenance du groupement ou la
 région.
 3 Si l’adjonction ne porte pas sur la délimitation régionale des listes, le groupement
+
 désigne la liste de candidats qui servira de liste mère. Cette liste recueillera les suffrages complémentaires émanant de bulletins électoraux dont la dénomination est
 insuffisante.
-
 Art. 8d19
 
 Mise au point des listes de candidats
@@ -324,19 +325,24 @@ temps, elle procède au tirage au sort.
 
 tronique, dans les 72 heures qui suivent la réception de la liste, les biffages auxquels
 elle a procédé.21
-4 Le canton transmet une copie de chaque liste à la Chancellerie fédérale, au plus
+4 Le canton transmet une copie de chaque liste à la Chancellerie fédérale, au plus tard
 
-tard dans les 24 heures qui suivent l’expiration du délai de mise au point des listes. Il
+dans les 24 heures qui suivent l’expiration du délai de mise au point des listes. Il
 mentionne sur cette copie que la liste est définitivement établie.
+Art. 8e22
 
-16
+Déclarations d’apparentement et de sous-apparentement
+
+1 Les déclarations d’apparentement et de sous-apparentement doivent mentionner au
+
+minimum les indications figurant sur la formule type (annexe 3b).
 17
 18
 19
 20
 21
+22
 
-Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3200).
 Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
@@ -345,20 +351,14 @@ Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1
 (RO 1997 761).
 Nouvelle teneur selon le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3200).
+Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 
 5
 
 161.11
 
-Art. 8e22
-
 Droits politiques
 
-Déclarations d’apparentement et de sous-apparentement
-
-1 Les déclarations d’apparentement et de sous-apparentement doivent mentionner au
-
-minimum les indications figurant sur la formule type (annexe 3b).
 2 Le moment où l’office cantonal compétent reçoit les déclarations d’apparentement
 
 et de sous-apparentement détermine la validité des apparentements et des sous-apparentements.
@@ -374,7 +374,6 @@ et les formules qui les accompagnent, ainsi que les bulletins électoraux.
 
 bulletins électoraux doivent être empaquetés compte tenu de l’ordre dans
 lequel ils ont été dépouillés et expédiés sous plis scellés.
-
 Art. 10
 
 Répartition des sièges
@@ -408,26 +407,25 @@ Publication des résultats
 
 procès-verbal de l’élection, à l’exclusion de toute remarque et décision.23 Il indique
 les possibilités de recours selon l’art. 77 de la loi.
-
-22
-23
-
-6
-
-Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
-Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er oct. 1992
-(RO 1992 1658).
-
-161.11
-
-Ordonnance
-
 2 Il donne connaissance par écrit aux candidats élus et au Conseil fédéral des résul-
 
 tats provisoires de l’élection.
 3 Il transmet immédiatement à la Chancellerie fédérale une copie non signée du pro-
 
 cès-verbal de l’élection.24
+23
+24
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 31 août 1992, en vigueur depuis le 1er oct. 1992
+(RO 1992 1658).
+Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
+
+161.11
+
+Ordonnance
+
 Art. 14
 
 Transmission du procès-verbal de l’élection au Conseil fédéral
@@ -437,9 +435,9 @@ Transmission du procès-verbal de l’élection au Conseil fédéral
 Conseil fédéral le procès-verbal établi par le bureau électoral du canton en y joignant
 la feuille officielle et, le cas échéant, les recours accompagnés de son avis.
 2 Dans les dix jours qui suivent l’expiration du délai de recours, il remet à l’Office
-fédéral de statistique les formules 1 à 4 ainsi que tous les bulletins électoraux.25
-Ceux-ci doivent être empaquetés par commune.
 
+fédéral de la statistique les formules 1 à 4 ainsi que tous les bulletins électoraux.25
+Ceux-ci doivent être empaquetés par commune.
 Art. 1526
 
 Démission et substitution
@@ -467,13 +465,22 @@ par voie de circulaire des instructions complémentaires sur les communications 
 faire, sur la présentation, le tri et la mise au net des bulletins électoraux, sur la
 manière de remplir les formules et sur l’établissement des résultats par commune.
 
-24
+Section 429
+
+Référendum
+
+Art. 18
+
+Modèle de liste de signatures
+
+Des modèles de listes de signatures établis dans chacune des langues officielles peuvent être obtenus gratuitement auprès de la Chancellerie fédérale.
+
 25
 26
 27
 28
+29
 
-Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 Nouvelle teneur de la phrase selon le ch. I de l’O du 19 oct. 1994 (RO 1994 2423)
 Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
 (RO 1997 761).
@@ -481,6 +488,7 @@ Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1
 (RO 1997 761).
 Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
 (RO 1997 761).
+Voir les disp. fin. mod. 26. fév. 1997, à la fin de la présente ordonnance.
 
 7
 
@@ -488,12 +496,6 @@ Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1
 
 Droits politiques
 
-Section 429. Référendum
-Art. 18
-
-Modèle de liste de signatures
-
-Des modèles de listes de signatures établis dans chacune des langues officielles peuvent être obtenus gratuitement auprès de la Chancellerie fédérale.
 Art. 18a30
 
 Signature des électeurs incapables d’écrire
@@ -510,8 +512,8 @@ Attestation de la qualité d’électeur
 
 teurs le jour où la liste des signatures a été présentée pour attestation.
 2 Lorsque le service refuse l’attestation, il doit en indiquer le motif en recourant à
-l’une des formules suivantes:
 
+l’une des formules suivantes:
 a.
 
 Illisible;
@@ -536,19 +538,30 @@ f.
 
 N’est pas inscrit;
 
-g.31
-
-Absence de signature manuscrite;
-
+g.31 Absence de signature manuscrite;
 h.32 Date de naissance erronée.
 3 Le service indique sur chaque liste ou dans l’attestation collective le nombre des
+
 signatures valables et celui des signatures non valables.
 4 ...33
 5 La Chancellerie fédérale établit des instructions sur la délivrance de l’attestation
+
 collective selon l’art. 62, al. 4, de la loi.
 6 Le service sauvegarde le secret du vote.34
 
-29
+Art. 20
+
+Dépôt
+
+1 Les listes de signatures doivent être déposées à la Chancellerie fédérale et classées
+
+par canton.
+2 Lorsque
+
+le délai imparti pour la collecte des signatures expire un samedi, un
+dimanche ou un jour férié légal, la demande de référendum peut encore être déposée
+durant les heures de bureau du jour ouvrable suivant.
+
 30
 31
 32
@@ -557,7 +570,6 @@ collective selon l’art. 62, al. 4, de la loi.
 
 8
 
-Voir les disp. fin. mod. 26. fév. 1997, à la fin de la présente ordonnance.
 Introduit par le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
 (RO 1997 761).
 Introduite par le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
@@ -571,18 +583,6 @@ Introduit par le ch. I de l’O du 2 sept. 1987 (RO 1987 1126).
 
 Ordonnance
 
-Art. 20
-
-Dépôt
-
-1 Les listes de signatures doivent être déposées à la Chancellerie fédérale et classées
-
-par canton.
-2 Lorsque le délai
-
-imparti pour la collecte des signatures expire un samedi, un
-dimanche ou un jour férié légal, la demande de référendum peut encore être déposée
-durant les heures de bureau du jour ouvrable suivant.
 Art. 21
 
 Aboutissement
@@ -592,7 +592,10 @@ notamment que les listes de signatures répondent aux exigences légales et que
 l’attestation de la qualité d’électeur est présentée en bonne et due forme.
 Art. 2235
 
-Section 5.36 Initiative populaire
+Section 536
+
+Initiative populaire
+
 Art. 23
 
 Examen préliminaire
@@ -607,21 +610,26 @@ par la Chancellerie fédérale dès que les auteurs de l’initiative l’ont d�
 3 Tous les auteurs de l’initiative apposent leur signature manuscrite, attestant ainsi,
 
 envers la Chancellerie fédérale, qu’ils sont membres du comité d’initiative. La Chancellerie met gratuitement à disposition les formules appropriées.37
-3bis La Chancellerie fédérale biffe les derniers noms des listes de signatures qui com-
-
-prennent plus de noms que ne peut en compter le comité d’initiative.38
+3bis La Chancellerie fédérale biffe les derniers noms des listes de signatures qui comprennent plus de noms que ne peut en compter le comité d’initiative.38
 4 Dans sa décision rendue à la suite de l’examen préliminaire de l’initiative, la Chan-
 
 cellerie fédérale publie également les noms et adresses de tous les auteurs de l’initiative dans la Feuille fédérale. Si les auteurs souhaitent que leur initiative soit traduite
 en romanche, elle la fait traduire dans cette langue et publie la traduction dans la
 Feuille fédérale en allemand.39 40
+Art. 2441
+Art. 2542
+1 Avant que le Conseil fédéral ne fixe la date de la votation populaire, la Chancellerie
 
+fédérale envoie au comité d’initiative une déclaration de retrait accompagnée d’une
+liste à faire signer. Elle lui accorde un délai de dix jours pour remplir la déclaration
 35
 36
 37
 38
 39
 40
+41
+42
 
 Abrogé par le ch. I de l’O du 26 fév. 1997 (RO 1997 761).
 Voir les disp. fin. mod. 26. fév. 1997, à la fin de la présente ordonnance.
@@ -631,6 +639,9 @@ Introduit par le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril
 Phrase introduite par le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
 (RO 1997 761).
 Introduit par le ch. I de l’O du 27 sept. 1982 (RO 1982 1787).
+Abrogé par le ch. I de l’O du 26 fév. 1997 (RO 1997 761).
+Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
+(RO 1997 761).
 
 9
 
@@ -638,15 +649,11 @@ Introduit par le ch. I de l’O du 27 sept. 1982 (RO 1982 1787).
 
 Droits politiques
 
-Art. 2441
-Art. 2542
-1 Avant que le Conseil fédéral ne fixe la date de la votation populaire, la Chancelle-
-
-rie fédérale envoie au comité d’initiative une déclaration de retrait accompagnée
-d’une liste à faire signer. Elle lui accorde un délai de dix jours pour remplir la déclaration de retrait et pour la faire signer par le nombre requis de membres du comité.
-La déclaration de retrait doit correspondre au modèle qui figure à l’annexe 4 de la
+de retrait et pour la faire signer par le nombre requis de membres du comité. La
+déclaration de retrait doit correspondre au modèle qui figure à l’annexe 4 de la
 présente ordonnance.
 2 Le comité d’initiative doit envoyer à la Chancellerie fédérale la déclaration de
+
 retrait et la liste de signatures dans le délai imparti.
 3 La Chancellerie fédérale publie le retrait de l’initiative dans la Feuille fédérale.
 
@@ -656,7 +663,7 @@ Dispositions complémentaires
 
 Les dispositions de la section 4 s’appliquent par analogie aux initiatives populaires.
 
-Section 6.
+Section 6
 
 Relevés statistiques
 
@@ -664,7 +671,7 @@ Art. 27
 Le Conseil fédéral désigne les communes dans lesquelles le scrutin aura lieu séparément selon les sexes et les classes d’âge, et leur donne les instructions nécessaires
 par voie de circulaire.
 
-Section 6a.43 Essais pilotes de vote électronique
+Section 6a43 Essais pilotes de vote électronique
 Art. 27a
 
 Essais pilotes de vote électronique dans le cadre de votations
@@ -679,27 +686,17 @@ jour sur le territoire des communes désignées.
 3 Les cantons qui mènent des essais pilotes de vote électronique peuvent déroger,
 pour autant qu’il le faille, aux dispositions de la loi relatives au vote par correspondance et au vote aux urnes.
 4 Le vote par procuration est interdit.
-41
-42
-43
-
-10
-
-Abrogé par le ch. I de l’O du 26 fév. 1997 (RO 1997 761).
-Nouvelle teneur selon le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
-(RO 1997 761).
-Introduite par le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 3200).
-
-161.11
-
-Ordonnance
 
 Art. 27b
 
 Demande d’autorisation
 
 La demande d’autorisation d’un essai pilote de vote électronique doit:
+
+43
+
+10
+
 a.
 
 apporter la preuve que l’essai pilote pourra être mené conformément aux
@@ -708,6 +705,13 @@ prescriptions du droit fédéral;
 b.
 
 contenir les dispositions que le canton aura édictées à cet effet.
+
+Introduite par le ch. I de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 3200).
+
+161.11
+
+Ordonnance
 
 Art. 27c
 
@@ -754,8 +758,7 @@ l’expression sûre de la volonté des citoyens);
 
 d.
 
-qu’il sera impossible à des tiers de prendre connaissance de la teneur des
-suffrages (garantie du secret du vote);
+qu’il sera impossible à des tiers de prendre connaissance de la teneur des suffrages (garantie du secret du vote);
 
 e.
 
@@ -775,12 +778,6 @@ a.
 
 qu’il est impossible à des tiers de capter, de modifier ou de détourner systématiquement des codes d’accès, des droits d’accès ou des signatures électroniques;
 
-11
-
-161.11
-
-Droits politiques
-
 b.
 
 qu’il est impossible à des tiers de falsifier systématiquement des signatures
@@ -791,6 +788,12 @@ c.
 
 que les mesures de sécurité prévues excluent tout danger de fraude ciblée et
 systématique.
+
+11
+
+161.11
+
+Droits politiques
 
 3 Pour obtenir une autorisation du Conseil fédéral, le canton doit en outre démontrer
 
@@ -809,19 +812,21 @@ procédure ne doit pas les inciter à voter dans la précipitation ni de manièr
 qu’en envoyant leur suffrage par voie électronique ils prennent part valablement à un
 scrutin.
 3 Avant de voter, chacun d’entre eux doit confirmer qu’il a pu prendre connaissance
+
 du message visé à l’al. 2.
 4 Nul message à caractère manipulateur et systématique ne doit pouvoir s’afficher en
 
 surimpression pendant le déroulement du vote électronique sur l’appareil utilisé par
 l’électeur pour voter.
 5 Les personnes en train de voter doivent pouvoir corriger leur choix avant d’envoyer
+
 leur suffrage ou interrompre la procédure.
 6 L’appareil que l’électeur utilise pour voter doit lui signaler que son suffrage est
-parvenu à destination.
-7 Le codage des
 
-données transmises doit être conçu de sorte à empêcher toute
-comptabilisation d’un document électronique de vote qui aurait été modifié.
+parvenu à destination.
+7 Le codage des données transmises doit être conçu de sorte à empêcher toute comp-
+
+tabilisation d’un document électronique de vote qui aurait été modifié.
 Art. 27f
 
 Codage
@@ -831,6 +836,7 @@ Codage
 pétentes ne recevront que des suffrages électroniques ayant été rendus parfaitement
 anonymes et empêchant toute traçabilité.
 2 La transmission des documents électroniques de vote, le contrôle de la qualité
+
 d’électeur, la mention dans le registre des électeurs que la personne a voté, enfin le
 dépôt du suffrage dans l’urne électronique doivent être conçus et organisés de sorte
 qu’il ne soit possible à aucun moment d’identifier le vote d’un électeur.
@@ -839,18 +845,19 @@ qu’il ne soit possible à aucun moment d’identifier le vote d’un électeur
 dans l’appareil que l’électeur utilise pour voter. Ils doivent être transmis codés. La
 procédure de transmission doit rendre impossible tout espionnage ou décryptage,
 ciblé ou systématique, des documents électroniques de vote.
+4 Les données sur les personnes ayant voté ne doivent être décodées qu’à partir du
+
+moment où elles se trouvent sur le serveur des votations et élections, ce décodage
+visant notamment à vérifier que tout électeur n’a voté qu’une fois.
+5 Les suffrages exprimés ne doivent être décodés qu’au moment du dépouillement;
+
+dans l’intervalle, ils sont stockés sous forme codée dans l’urne électronique.
 12
 
 161.11
 
 Ordonnance
 
-4 Les données sur les personnes ayant voté ne doivent être décodées qu’à partir du
-moment où elles se trouvent sur le serveur des votations et élections, ce décodage
-visant notamment à vérifier que tout électeur n’a voté qu’une fois.
-5 Les suffrages exprimés ne doivent être décodés qu’au moment du dépouillement;
-
-dans l’intervalle, ils sont stockés sous forme codée dans l’urne électronique.
 Art. 27g
 
 Secret du vote
@@ -866,9 +873,9 @@ autres applications.
 l’un de ses composants doit être effectuée par au moins deux personnes, faire l’objet
 d’un procès-verbal et pouvoir être contrôlée par des représentants de l’autorité compétente.
 4 Toutes les mesures doivent être prises pour qu’aucune des informations qui sont
+
 nécessaires pendant le traitement électronique ne puisse servir à violer le secret du
 vote.
-
 Art. 27h
 
 Autres mesures pour assurer le secret du vote
@@ -878,15 +885,16 @@ Autres mesures pour assurer le secret du vote
 en cours ne peut être effectuée sur le serveur des votations et élections ni sur celui de
 l’urne électronique.
 2 Les suffrages exprimés doivent être stockés dans l’urne électronique de façon
+
 aléatoire. L’ordre dans lequel ils le sont ne doit pas permettre de reconstituer l’ordre
 dans lequel ils sont arrivés.
 3 Le mode d’emploi de l’appareil utilisé pour voter doit indiquer comment le suf-
 
 frage peut être effacé de toutes les mémoires dudit appareil.
 4 Le suffrage doit disparaître de l’écran de l’appareil que l’électeur a utilisé pour
+
 voter aussitôt qu’il a envoyé son suffrage. Le progiciel utilisé ne doit pas permettre
 que le suffrage transmis soit imprimé.
-
 Art. 27i
 
 Contrôle de la qualité d’électeur
@@ -898,6 +906,12 @@ Art. 27j
 Un citoyen, un vote
 
 Un électeur ne sera autorisé à voter que s’il est établi qu’il n’a pas déjà voté.
+Art. 27k
+
+Sauvegarde des suffrages électroniques
+
+Des mesures d’ordre technique doivent garantir qu’aucun suffrage ne sera définitivement perdu en cas de panne ou de dérangement du système. Le contrôle du déroulement de la procédure et le décompte des cartes de légitimation et des suffrages ne
+doivent pas être compromis.
 
 13
 
@@ -905,12 +919,6 @@ Un électeur ne sera autorisé à voter que s’il est établi qu’il n’a pas
 
 Droits politiques
 
-Art. 27k
-
-Sauvegarde des suffrages électroniques
-
-Des mesures d’ordre technique doivent garantir qu’aucun suffrage ne sera définitivement perdu en cas de panne ou de dérangement du système. Le contrôle du
-déroulement de la procédure et le décompte des cartes de légitimation et des suffrages ne doivent pas être compromis.
 Art. 27l
 
 Etat de la technique
@@ -923,9 +931,9 @@ fonction de l’état actuel de la technique.
 
 mer que toutes les mesures de sécurité requises ont été prises et que le système électronique mis en place pour le vote ou pour la votation fonctionne. Il doit en aller de
 même à chaque changement de système.
-3 L’urne électronique et le serveur des votations et élections doivent être protégés
-des attaques, quelles qu’elles soient et d’où qu’elles viennent. N’auront le droit
-d’accéder aux serveurs et aux données sur le vote que les personnes dûment autorisées, chargées:
+3 L’urne électronique et le serveur des votations et élections doivent être protégés des
+attaques, quelles qu’elles soient et d’où qu’elles viennent. N’auront le droit d’accéder
+aux serveurs et aux données sur le vote que les personnes dûment autorisées, chargées:
 
 a.
 
@@ -956,6 +964,7 @@ clôture du vote électronique et s’effectuer dans les conditions définies pa
 cantonal. Les suffrages électroniques sont ensuite décomptés. Des représentants des
 électeurs doivent pouvoir assister au dépouillement.
 3 Une fois décomptés, les suffrages électroniques sont ajoutés aux suffrages émis
+
 sous d’autres formes.
 4 Un registre doit être tenu sur le décompte des suffrages électroniques.
 
@@ -965,6 +974,12 @@ Recomptage en cas d’irrégularité
 
 En cas d’irrégularité, les votes électroniques fautifs doivent pouvoir être dénombrés
 et le recomptage des suffrages doit être possible.
+Art. 27o
+
+Etudes scientifiques
+
+La Chancellerie fédérale fixe les conditions générales (coût, objectifs) des enquêtes
+sur la typologie des personnes ayant pris part aux essais pilotes de vote électronique.
 
 14
 
@@ -972,12 +987,6 @@ et le recomptage des suffrages doit être possible.
 
 Ordonnance
 
-Art. 27o
-
-Etudes scientifiques
-
-La Chancellerie fédérale fixe les conditions générales (coût, objectifs) des enquêtes
-sur la typologie des personnes ayant pris part aux essais pilotes de vote électronique.
 Art. 27p
 
 Evaluation de l’efficacité du vote électronique
@@ -1007,16 +1016,22 @@ Dispositions finales
 
 Art. 2844
 
-Approbation des dispositions cantonales d’exécution
+Approbation des dispositions d’exécution cantonales
 
-Dans les cas non litigieux, les dispositions cantonales d’exécution de la législation
-fédérale sur les droits politiques sont approuvées par la Chancellerie fédérale.
+1 Les dispositions d’exécution cantonales de la législation fédérale soumises au réfé-
+
+rendum doivent être remises à la Chancellerie fédérale après la tenue de la votation
+populaire; celles qui sont sujettes au référendum doivent lui être remises à
+l’expiration du délai référendaire ou si la demande de référendum n’a pas abouti;
+celles qui sont soustraites au référendum doivent lui être remises après leur acceptation par l’autorité cantonale compétente.
+2 Dans les cas non litigieux, elles sont approuvées par la Chancellerie fédérale.
+
 Art. 28a45
 
 Modification du droit en vigueur
 
-L’ordonnance du 25 août 197646 sur les droits politiques des Suisses de l’étranger
-est modifiée comme il suit:
+L’ordonnance du 25 août 1976 sur les droits politiques des Suisses de l’étranger46 est
+modifiée comme il suit:
 Art. 4, al. 2
 ...
 
@@ -1024,8 +1039,8 @@ Art. 4, al. 2
 45
 46
 
-Introduit par le ch. I de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997
-(RO 1997 761).
+Introduit par le ch. I de l’O du 26 fév. 1997 (RO 1997 761). Nouvelle teneur selon le
+ch. III de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006 (RO 2006 1269).
 Anciennement art. 28.
 [RO 1976 1809, 1988 355. RO 1991 2391 art. 19]
 
@@ -1042,15 +1057,18 @@ Abrogation du droit en vigueur
 Sont abrogés:
 1.
 
-Le règlement du 2 mai 187947 concernant les demandes de votation populaire sur les lois et arrêtés fédéraux et de revision de la constitution fédérale;
+Le règlement du 2 mai 1879 concernant les demandes de votation populaire
+sur les lois et arrêtés fédéraux et de revision de la constitution fédérale47;
 
 2.
 
-L’ordonnance du 8 juillet 191948 pour l’exécution de la loi fédérale concernant l’élection du Conseil national;
+L’ordonnance du 8 juillet 1919 pour l’exécution de la loi fédérale concernant
+l’élection du Conseil national48;
 
 3.
 
-L’arrêté du Conseil fédéral du 10 décembre 194549 concernant la participation des militaires aux votations et élections fédérales, cantonales et communales.
+L’arrêté du Conseil fédéral du 10 décembre 1945 concernant la participation
+des militaires aux votations et élections fédérales, cantonales et communales49.
 
 Art. 30
 
@@ -1086,24 +1104,10 @@ Cantone ______________________________
 
 Datum
 Date
-Data ______________
-
-20
-
-______
+Data ______________ 20 _______
 5
 
 1
-
-8
-
-4
-
-(Art. 4, al. 1)
-
-Annexe 1a
-
-161.11
 
 17
 
@@ -1182,9 +1186,19 @@ no
 
 62
 
+8
+
+4
+
+(art. 4, al. 1)
+
+Annexe 1a
+
+161.11
+
 Vorlage
 Objet
-Oggetto __________________________________________________________________________________________________________________________
+Oggetto ___________________________________________________________________________________________________________________________
 
 Gemeinde
 Commune
@@ -1203,21 +1217,26 @@ Data __________________________
 
 1
 
-8
+14 15
 
-4
-
-(Art. 4, al. 1)
-
-Annexe 1b51
-
-161.11
+9
 
 18
 
-20 21
+51
+
+B
+
+A
 
 C
+
+Eingelangte
+Stimmzettel
+Bulletins
+rentrés
+Schede
+rientrate
 
 26 27
 
@@ -1229,18 +1248,10 @@ E
 
 F
 
-38 39
-
-entièreentièrement
-ment nuls
-blancs
-interameninteramen- te nulle
-te bianche
-
-44 45
-
 G
 
+ohne
+gültige
 Antwort
 sans
 réponse
@@ -1249,13 +1260,46 @@ senza
 risposta
 valida
 
+44 45
+
+en ligne de
+compte
+Schede
+computabili
+
+38 39
+
+völlig
+völlig
+leere
+ungültige
+entièreentièrement
+ment nuls
+blancs
+interainteramen- mente
+te bianche nulle
+
 50 51
 
 H
 
+Ja
+Oui
 Si
 
 =
+
+Ausser Betracht
+In Betracht Volksinitiative
+fallende Stimmzettel fallende
+Initiative populaire
+Bulletins n’entrant pas StimmInziativa popolare
+zettel
+en ligne de compte
+Schede non computa- Bulletins
+entrant
+bili
+
 56 57
 
 I
@@ -1294,11 +1338,11 @@ senza
 risposta
 valida
 
+=
+
 Gegenentwurf
 Contre-projet
 Controprogetto
-
-=
 
 N
 
@@ -1308,17 +1352,12 @@ No
 
 80 81
 
-Nouvelle teneur selon le ch. II de l'O du 26 fév. 1997, en vigueur depuis le 1er avril 1997 (RO 1997 761).
+Nouvelle teneur selon le ch. II de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997 (RO 1997 761).
 
-14 15
+20 21
 
-9
-
-51
-
-B
-
-hweizer
+davon
+Auslandschweizer
 dont
 Suisses de
 l’étranger
@@ -1326,38 +1365,9 @@ di cui
 residenti
 all’estero
 
-A
-
 Total
 Total
 Totale
-
-Eingelangte Ausser Betracht
-In Betracht Volksinitiative
-Stimmzettel fallende Stimmzettel fallende
-Initiative populaire
-Bulletins
-Bulletins n’entrant pas Stimmzettel Inziativa popolare
-rentrés
-en ligne de compte
-Bulletins
-Schede
-Schede non
-entrant
-rientrate
-computabili
-en ligne de
-compte
-davon
-völlig
-völlig
-ohne
-Ja
-Schede
-Auslandsc
-leere
-ungültige computabili gültige
-Oui
 
 Stimmberechtigte
 Electeurs inscrits
@@ -1379,16 +1389,17 @@ Q
 
 S
 
+116
+
 Total
 Total
 Totale
 
-104 105 110 111 116
+104 105 110 111
 
 R
 
-Volks
-Gegeninitiative entwurf
+VolksGegeninitiative entwurf
 Initiative Contrepopulaire projet
 Iniziativa Contropopolare progetto
 
@@ -1408,9 +1419,19 @@ Stichfrage
 Question subsidiaire
 Domanda sussidiaria risolutiva
 
+8
+
+4
+
+(art. 4, al. 1)
+
+Annexe 1b51
+
+161.11
+
 Vorlage
 Objet
-Oggetto __________________________________________________________________________________________________________________________
+Oggetto ___________________________________________________________________________________________________________________________
 
 Gemeinde
 Commune
@@ -1418,22 +1439,21 @@ Comune ______________________________
 
 Droits politiques
 
-19
-
-Ordonnance
-
-161.11
-
 1
 
-20
+Gemeinde
+Commune
+Comune _________________
+
+19
 
 52
 
 Total der
 eingegangenen Wahlzettel
 Total des bulletins rentrés
-Totale dei votanti
+Totale delle schede
+rientrate
 
 Leere Wahlzettel
 Bulletins blancs
@@ -1442,40 +1462,22 @@ Schede bianche
 Ungültige Wahlzettel
 Bulletins nuls
 Schede nulle
-
-1
-
-2
-
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
-9
-
-Unveränderte Wahlzettel/Bulletins non modifés/Schede invariate
-
-10
+Total der gültigen
+Wahlzettel
+Total des bulletins
+valables
+Totale delle schede
+valide
 
 Gültige Wahlzettel/
 
-Wahltag
-Jour du scrutin
-Giorno dell’elezione _____________
+1
 
-Anhang 252
+...
 
-161.11
+10
 
-Mise à jour selon le ch. I des O du 27 sept. 1982 (RO 1982 1787), du 9 juin 1986 (RO 1986 1059) et le ch. II de l'O du 14 juin 2002, en vigueur depuis le
+Mise à jour selon le ch. I des O du 27 sept. 1982 (RO 1982 1787), du 9 juin 1986 (RO 1986 1059) et le ch. II de l’O du 14 juin 2002, en vigueur depuis le
 1er août 2002 (RO 2002 1755).
 
 Total – Totale
@@ -1484,56 +1486,52 @@ Namen der
 Stimmenzähler
 Nom des scrutateurs
 Nomi degli scrutatori
-Total der gültigen
-Wahlzettel
-Total des bulletins
-valables
-Totale delle schede
-valide
 
-Gemeinde
+Wahltag
+Jour du scrutin
+Giorno dell’elezione _____________
+
+Annexe 252
+
+161.11
+
+Unveränderte Wahlzettel/Bulletins non modifiés/Schede invariate
+
 Wahlkreis, Kanton
-Commune
 Arrondissement électoral, canton
-Comune ________________ Circondario elettorale, cantone ___________________
+Circondario elettorale, cantone ____________________
 
-Erneuerungswahl von Mitgliedern des Nationalrates
-Election pour le renouvellement de membres du Conseil national
-Elezione per la rinnovazione dei membri del Consiglio nazionale
+Erneuerungswahl von
+Mitgliedern des Nationalrates
+Election pour le renouvellement de
+membres du Conseil national
+Elezione per il rinnovo dei _____ membri del Consiglio nazionale
 
 Formular
 Formule
 Modulo
 
-Droits politiques
+Ordonnance
 
-21
+20
 
 1
 
 2
 
-3
-
-4
-
-5
-
-6
-
-7
-
-8
-
 Veränderte Wahlzettel/Bulletins modifiés/Schede variate
 
 Bulletins valables/Schede valide
 
-Ordonnance
+Droits politiques
 
-9
+...
 
 10
+
+Wahlzettel ohne Parteibezeichnung
+Bulletins sans dénomination de parti
+Schede senza intestazione
 
 Für richtige Eintragung
 Der Vorstand des Gemeindewahlbüros:
@@ -1541,34 +1539,34 @@ Pour inscription conforme Au nom du bureau de vote communal:
 Per iscrizione conforme
 In nome dell’Ufficio elettorale comunale:
 
-Wahlzettel ohne Parteibezeichnung
-Bulletins sans dénomination de parti
-Schede senza intestazione
+3
 
-161.11
+Formular 1 rechter Teil / Formule 1 moitié droite / Modulo 1 parte destra
 
 161.11
 
 Droits politiques
 
+161.11
 Formular
 Formule
 Modulo
 
 Gemeinde
-Kanton
-Einlagebogen
 Commune
-Canton
-Feuille intercalaire
-Comune ____________ Cantone ___________ Foglio intercalare
+Comune ____________
 
 2
+
+Kanton
+Einlagebogen
+Canton
+Feuille intercalaire
+Cantone ___________ Foglio intercalare
 
 Wahltag
 Jour du scrutin
-Giorno dell’elezione _________________________
-2
+Giorno dell’elezione __________________________
 Liste Nr./No/Lista N.
 Bezeichnung
 Dénomination
@@ -1590,22 +1588,21 @@ Wahlzettel
 Bulletins modifiés
 Schede variate
 
-5
+2
 
-6 7
+5 6
 
 Total
 Totale
-
 90
+
 16 17
 
 23 24
 
 30 31-32
 
-Kandidaten- und Parteistimmen
-Suffrages nominatifs et de parti
+Kandidaten- und Parteistimmen/Suffrages nominatifs et de parti/
 Suffragi personali e di partito
 Kandidaten – Candidats – Candidati
 Art der Stimmen - Genre de suffrages –
@@ -1644,12 +1641,14 @@ Totale
 ...
 15
 16
+17
 
 01
 02
 ...
 15
 16
+17
 
 Für Listen mit mehr als 16 Kandidaten:
 (Übertrag)
@@ -1683,16 +1682,19 @@ Suffragi in bianco*
 
 *
 
-22
+21
 
 Die Zahl der leeren Stimmen ist nur einmal, und zwar auf dem Formular der letzten Liste anzugeben.
 Le nombre des suffrages blancs ne doit être indiqué qu’une seule fois sur la formule de la dernière liste.
-Il numero dei suffragi in bianco deve essere indicato un sola volta sul modulo dell’ultima lista.
+Il numero dei suffragi in bianco deve essere indicato una sola volta sul modulo dell’ultima lista.
+
+7
+
+Droits politiques
 
 161.11
 
-Ordonnance
-
+Formular 2 Rückseite / Formule 2 verso / Modulo 2 retro
 Kandidaten – Candidats – Candidati
 Art der Stimmen - Genre de suffrages –
 Genere dei suffragi
@@ -1733,7 +1735,6 @@ Totale
 30 31-32
 
 Übertrag – Report – Riporto
-17
 18
 19
 20
@@ -1753,7 +1754,6 @@ Totale
 34
 35
 
-17
 18
 19
 20
@@ -1799,17 +1799,27 @@ Suffragi in bianco*
 
 *
 
+22
+
 Die Zahl der leeren Stimmen ist nur einmal, und zwar auf dem Formular der letzten Liste anzugeben.
 Le nombre des suffrages blancs ne doit être indiqué qu’une seule fois sur la formule de la dernière liste.
-Il numero dei suffragi in bianco deve essere indicato une sola volta sur modulo dell’ultima lista.
-
-23
+Il numero dei suffragi in bianco deve essere indicato una sola volta sul modulo dell’ultima lista.
 
 3
 
-24
+23
 
 ...
+
+Übertrag/à reporter/da riportare
+
+Stimmen haben erhalten
+Ont obtenu des suffrages
+Hanno ottenuto voti
+
+Wahlkreis, Kanton
+Arrondissement électoral, canton
+Circondario elettorale, cantone ____________________
 
 1
 
@@ -1842,9 +1852,6 @@ Il numero dei suffragi in bianco deve essere indicato une sola volta sur modulo 
 38
 
 vom veränderten Wahlzettel Nr./du bulletin modifié No/della scheda variata N.
-
-____________
-
 39
 
 40
@@ -1867,48 +1874,46 @@ ____________
 
 48
 
-Liste Nr./No
-Lista N.
-
 49
 
 50
 
-Total
+Liste Nr./No
+Lista N.
 
-___________
+Total
+Totale
+
+______
 
 Wahltag
 Jour du scrutin
 Giorno dell’elezione _____________
 
-Erneuerungswahl von Mitgliedern des Nationalrates
-Election pour le renouvellement de membres du Conseil national
-Elezione per la rinnovazione dei membri del Consiglio nazionale
+Erneuerungswahl von
+Mitgliedern des Nationalrates
+membres du Conseil national
+Election pour le renouvellement de
+Elezione per il rinnovo dei _____ membri del Consiglio nazionale
 
 Gemeinde
-Wahlkreis, Kanton
 Commune
-Arrondissement électoral, canton
-Comune ________________ Circondario elettorale, cantone ___________________
-
-Übertrag/à reporter/da riportare
-
-Stimmen haben erhalten
-Ont obtenu des suffrages
-Hanno ottenuto voti
+Comune _________________
 
 Zählbogen Nr.
 Feuille de dépouillement No
+_________
 Foglio di conteggio N.
 
 Formular
 Formule
 Modulo
 
-Droits politiques
+Ordonnance
 
 Total/Totale
+
+1
 
 2
 
@@ -1920,7 +1925,7 @@ Total/Totale
 
 6
 
-25
+24
 
 7
 
@@ -1942,8 +1947,6 @@ Total/Totale
 
 vom veränderten Wahlzettel Nr./du bulletin modifié No/della scheda variata N.
 
-1
-
 Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
 Certificano l’esattezza del conteggio gli scrutatori:
@@ -1954,13 +1957,13 @@ Suffragi in bianco
 
 ...
 
-Übertrag/à reporter/da riportare
+Übertrag/Report/Riporto
 
 Stimmen haben erhalten
 Ont obtenu des suffrages
 Hanno ottenuto voti
 
-Ordonnance
+Droits politiques
 
 39
 
@@ -1987,255 +1990,263 @@ Ordonnance
 50
 
 Total
+Totale
+
+Formular 3 Rückseite / Formule 3 verso / Modulo 3 retro
 
 161.11
 
 3a
 
-26
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+Übertrag/à reporter/da riportare ⎟ ⎟ ⎟
+
+25
+
+...
 
 2
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 3
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 4
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 5
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 6
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 7
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 8
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 9
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 10
 
@@ -2243,622 +2254,619 @@ vom Zählbogen/de la feuille de dépouillement/dal foglio di conteggio
 
 1
 
-
-
-
-
-
-
-
-
-
-
-Übertrag/à reporter/da riportare   
-
-...
-
 Stimmen haben erhalten
 Ont obtenu des suffrages
 Hanno ottenuto voti
+
+Kanton
+Canton
+Cantone ______________________________________
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
 11
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 12
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 13
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 14
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 15
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 161.11
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 16
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 17
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 18
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 19
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+20
 
 Liste Nr./No
 Lista N.
 
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-20
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 Total
+Totale
 
-__________
+______
 
 Wahltag
 Jour du scrutin
 Giorno dell’elezione _____________
 
-Erneuerungswahl von Mitgliedern des Nationalrates
-Election pour le renouvellement de membres du Conseil national
-Elezione per la rinnovazione dei membri del Consiglio nazionale
+Erneuerungswahl von
+Mitgliedern des Nationalrates
+Election pour le renouvellement de
+membres du Conseil national
+Elezione per il rinnovo dei______ membri del Consiglio nazionale
 
 Gemeinde
-Kanton
 Commune
-Canton
-Comune ________________ Cantone _____________________________________
+Comune _________________
 
-Zusammenzug der Zählbogen.
+Zusammenzug der Zählbogen
 Récapitulation des feuilles de dépouillement
-Prospetto riassuntivo del foglio di conteggio
+Prospetto riassuntivo dei fogli di conteggio
 
 Formular
 Formule
 Modulo
 
-Droits politiques
+Ordonnance
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+Leere Stimmen/
+⎟⎟⎟
+Suffrages blancs/
+⎟⎟⎟
+Suffragi in bianco
+⎟⎟⎟
+Total/Totale ⎟ ⎟ ⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+3
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 4
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 5
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-27
+26
 
 Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
 Certificano l’esattezza del conteggio gli scrutatori:
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+...
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-3
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Übertrag/Report/Riporto
 
 2
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 6
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 7
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 8
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 9
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 10
 
@@ -2866,784 +2874,733 @@ vom Zählbogen/de la feuille de dépouillement/dal foglio di conteggio
 
 1
 
-Übertrag/à reporter/da riportare   
-
-
-
-
-
-
-
-
-
-
-
-
-...
-
-
-
-
-
-
-
-
-
-
-Leere Stimmen/
-
-Suffrages blancs/
-
-Suffragi in bianco
-
-Total/Totale   
-
 Stimmen haben erhalten
 Ont obtenu des suffrages
 Hanno ottenuto voti
 
-Ordonnance
+Droits politiques
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 11
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 12
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 13
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 14
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 15
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 16
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 17
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 18
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 19
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
+⎟⎟⎟
 
 20
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 Total
+Totale
+
+Formular 3a Rückseite / Formule 3a verso / Modulo 3a retro
 
 161.11
 
 3b
-Erneuerungswahl von Mitgliedern des Nationalrates
 
-Gemeinde
-Kanton
-Commune
-Canton
-Comune ________________ Cantone _____________________________________
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-28
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+Überrtrag/à reporter/da riportare ⎟ ⎟ ⎟ ⎟
 
-
-
-
-
-
-
-
-
-
+27
+
+...
 
 II
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 III
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 IV
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 V
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 VI
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 VII
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 VIII
 
-vom Zählbogen/de la feuille de dépouillement/dal foglio de conteggio
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+IX
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+X
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+XI
+
+von veränderten Wahlzetteln der Liste/des bulletins modifiés de la liste/dalle schede variate della lista
 
 I
-
-
-
-
-
-
-
-
-
-Überrtrag/à reporter/da riportare    
-
-...
 
 Stimmen haben erhalten
 Ont obtenu des suffrages
 Hanno ottenuto voti
 
-
-
-
-
-
-
-
-
-
+Kanton
+Canton
+Cantone ______________________________________
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-IX
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-X
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-XI
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 XII
 
 161.11
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 XIII
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 XIV
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 XV
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-ohne Be- Total
-zeichnung
-Totale
+ohne
+Bezeichnung
 sans
 en-tête
-senza intestazione
+senza
+intestazione
+
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+
+Total
+Totale
 
 Alle Listen
 Ensemble des listes
@@ -3653,522 +3610,503 @@ Wahltag
 Jour du scrutin
 Giorno dell’elezione _____________
 
+Erneuerungswahl von
+Mitgliedern des Nationalrates
+Election pour le renouvellement de
+membres du Conseil national
+Elezione per il rinnovo dei______ membri del Consiglio nazionale
+
+Gemeinde
+Commune
+Comune _________________
+
 Zusammenzug aller Listen.
-Election pour le renouvellement de membres du Conseil national
 Récapitulation de toutes les listes
-Prospetto riassuntivo di tutte le liste ____________ Elezione per la rinnovazione dei membri del Consiglio nazionale
+Prospetto riassuntivo di tutte le liste ________
 
 Formular
 Formule
 Modulo
 
-Droits politiques
+Ordonnance
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+Leere Stimmen/
+⎟⎟⎟⎟
+Suffrages blancs/
+⎟⎟⎟⎟
+Suffragi in bianco
+⎟⎟⎟⎟
+Total/Totale ⎟ ⎟ ⎟ ⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 III
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 IV
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 V
 
-29
+28
 
 Die Richtigkeit der Auszählung bezeugen die Stimmenzähler:
 Les scrutateurs certifient l’exactitude du dépouillement:
 Certificano l’esattezza del conteggio gli scrutatori:
 
-
-
-
-
-
-
-
-
-
-
-
-
+...
+
+Überrtrag/Report/Riporto
 
 II
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 VI
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 VII
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
-
-
-
-
-
-
-
-
-
-
-
-
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
 
 VIII
 
-vom Zählbogen/de la feuille de dépouillement/dal foglio di conteggio
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+IX
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+X
+
+161.11
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+XI
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+XII
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+XIII
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+XIV
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+XV
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+⎟⎟⎟⎟
+
+ohne
+Bezeichnung
+sans
+en-tête
+senza
+intestazione
+
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+⎟⎟⎟⎟⎟
+
+Total
+Totale
+
+Formular 3b Rückseite / Formule 3b verso / Modulo 3b retro
+
+von veränderten Wahlzetteln der Liste/des bulletins modifiés de la liste/dalle schede variate della lista
 
 I
-
-
-
-
-
-
-
-
-
-Leere Stimmen/
-
-Suffrages blancs/
-
-Suffragi in bianco
-
-Total/Totale    
-
-...
-
-Überrtrag/à reporter/da riportare
 
 Stimmen haben erhalten
 Ont obtenu des suffrages
 Hanno ottenuto voti
 
-Ordonnance
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-IX
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-X
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-XI
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-XII
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-XIII
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-XIV
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-XV
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-ohne Be- Total
-zeichnung
-Totale
-sans
-en-tête
-senza intestazione
-
-161.11
-
 Droits politiques
 
 161.11
+
+Ordonnance
+
 Formular
 Formule
 Modulo
@@ -4183,7 +4121,8 @@ Foglio principale
 
 Gemeinde
 Commune
-Comune ___________________________________________________
+Comune ____________________________________________________
+
 2
 
 5 6 7
@@ -4199,25 +4138,25 @@ Processo verbale
 Mitgliedern des Nationalrates
 de l’élection pour le renouvellement de
 membres du Conseil national
-dell’elezione per la rinnovazione di
+dell’elezione per il rinnovo dei
 ___________ membri del Consiglio nazionale
 Wahltag
 Jour du scrutin
 Giorno dell’elezione _________________________________________________________
 Zahl der Stimmberechtigten:
 Nombre des électeurs:
-Numero degli elettori
+Numero degli elettori:
 Männer
 Frauen
 Total
 Hommes
 Femmes
-Uomini ____________ Donne ______________ Totale _____________ (81)
+Uomini _____________ Donne ______________ Totale _____________ (81)
 davon Auslandschweizer
 dont Suisses de l’étranger
 di cui residenti all’estero
 _____________ (75)
-Zahl der stimmenden (eingelegte Wahlzettel)
+Zahl der Stimmenden (eingelegte Wahlzettel)
 Nombre des votants (bulletins déposés)
 Numero dei votanti
 _____________ (82)
@@ -4246,11 +4185,13 @@ Nombre des bulletins de vote sans dénomination de parti
 Numero delle schede senza intestazione
 _____________ (88)
 
-30
+29
+
+Droits politiques
 
 161.11
 
-Ordonnance
+Formular 4 Seite 2 / Formule 4 page 2 / Modulo 4 pagina 2
 
 Ergebnisse/Résultats/Risultati
 Bezeichnung der Liste
@@ -4260,43 +4201,38 @@ Denominazione della lista
 Zahl der
 Kandidatenstimmen
 
-Zahl der
-Zusatzstimmen
+Zahl der Zusatzstimmen
 
 Nombre des
 suffrages nominatifs
 
 Nombre des
-suffrages
-supplémentaires
+suffrages supplémentaires
 
 Numero dei suffragi
 personali
 
-Summe der
-Kandidaten- und
-Zusatzstimmen
+Summe der Kandidaten- und Zusatzstimmen
 (Parteistimmenzahl)
-
-Numero dei suffragi
-di complemento
-
 Total des suffrages
 nominatifs et des
-suffrages
-complémentaires
-(Nombre des suffrages
-de parti)
+suffrages complémentaires (Nombre des
+suffrages de parti)
+
+Numero dei
+suffragi di complemento
+
 Totale dei suffragi
 personali e dei suffragi
 di complemento
 (Numero dei voti di
 partito)
-
 10
 
 Liste Nr./No
 Lista N.
+
+...
 
 16 17
 
@@ -4326,7 +4262,6 @@ Lista N.
 09
 10
 
-16:
 17:
 18:
 19:
@@ -4337,7 +4272,6 @@ Lista N.
 24:
 25:
 
-16
 17
 18
 19
@@ -4348,8 +4282,6 @@ Lista N.
 24
 25
 
-...
-
 Total/Totale
 Zahl der leeren Stimmen
 Nombre des suffrages blancs/Numero dei suffragi in bianco
@@ -4357,7 +4289,7 @@ Summe der Kandidaten-, Zusatz- und leeren Stimmen
 Total des suffrages nominatifs, des suffrages complémentaires et
 des suffrages blancs
 Totale dei suffragi personali, dei suffragi di complemento e dei
-suffragi in bianco ..........................................................................
+suffragi in bianco ............................................................................
 
 96
 97
@@ -4368,17 +4300,20 @@ Anmerkung: Die Summe der Kandidaten-, Zusatz- und leeren Stimmen, geteilt durch
 die Zahl der vom Wahlkreis zu wählenden Vertreter, muss gleich sein der Zahl der gültigen
 Wahlzettel.
 Remarque: Le total des suffrages nominatifs, des suffrages complémentaires et des suffrages
-blancs doit, divisé par le nombre des députés à élire dans l’arrondissement,
-être égal au nombre des bulletins valables.
+blancs doit, divisé par le nombre des députés à élire dans l’arrondissement, être égal au
+nombre des bulletins valables.
 Avvertenza: Il totale dei suffragi personali, dei suffragi di complemento e dei suffragi
 in bianco diviso per il numero dei deputati da eleggere nel circondario, dev’essere uguale al
 numero delle schede valide.
 
-31
-
-Droits politiques
+30
 
 161.11
+
+Ordonnance
+
+Formular 4 Seite 3 / Formule 4 page 3 / Modulo 4 pagina 3
+
 Bemerkungen/Allfällige Entscheide
 Remarques/Décisions éventuelles
 Osservazioni/Eventuali decisioni
@@ -4390,25 +4325,25 @@ Der Vorstand des Gemeindewahlbüros:
 Pour le bureau électoral communal:
 Per l’ufficio elettorale comunale:
 
-32
+31
 
 161.11
 
-Ordonnance
+Droits politiques
 
 Formular
 Formule
 Modulo
 
-5
-
 Umschlagbogen
 Feuille principale
 Foglio principale
 
+5
+
 Wahlkreis, Kanton
 Arrondissement électoral, canton
-Circondario elettorale, cantone
+Circondario elettorale, cantone...................................................................................................
 
 Protokoll
 Procès-verbal
@@ -4417,25 +4352,22 @@ Processo verbale
 Mitgliedern des Nationalrates
 de l’élection pour le renouvellement de
 membres du Conseil national
-dell’elezione per la rinnovazione di
-........................ membri del Consiglio nazionale
+dell’elezione per il rinnovo dei
+......................... membri del Consiglio nazionale
 Wahltag
 Jour du scrutin
-Giorno dell’elezione ...................................................................................................................
+Giorno dell’elezione .....................................................................................................................
 Zahl der Stimmberechtigten:
 Nombre des électeurs:
 Numero degli elettori:
 Männer
 Hommes
-Uomini
 .........................................
+Uomini
 Frauen
 Femmes
-Donne
 .........................................
-
-Total/Totale ..........................................
-
+Donne
 Zahl der Stimmenden
 Nombre des votants
 Numero dei votanti
@@ -4449,34 +4381,33 @@ Zahl der gültigen Wahlzettel
 Nombre des bulletins valables
 Numero delle schede valide
 
-33
+32
 
-............................................
-............................................
-............................................
-............................................
-............................................
-............................................
+Total/Totale .........................................
 
-Liste Nr.
-Liste No
-Lista N.
+...............................................................................................
+...............................................................................................
+...............................................................................................
+...............................................................................................
 
-....................................................*
+..............................................
+..............................................
+..............................................
+..............................................
+..............................................
+..............................................
 
-.............................................
-.............................................
-.............................................
-.............................................
-.............................................
-.............................................
+..............................................
+..............................................
+..............................................
+..............................................
+..............................................
+..............................................
 
-.............................................
-.............................................
-.............................................
-.............................................
-.............................................
-.............................................
+Numero dei voti di partito delle
+liste congiunte n. .............................
+Gruppo di liste
+..................................................... *
 
 .............................................
 .............................................
@@ -4486,76 +4417,77 @@ Lista N.
 .............................................
 
 Numero dei voti di partito delle
-liste congiunte n. ...........................
+liste congiunte n. ............................
 Gruppo di liste
-....................................................*
+..................................................... *
 
-....................................................*
+..................................................... *
+
+..................................................... *
 
 Numero dei voti di partito delle
-Numero dei voti di partito delle
-liste congiunte n. ........................... liste congiunte n. ...........................
+liste congiunte n. ............................
 Gruppo di liste
-Gruppo di liste
-....................................................* ....................................................*
+.....................................................*
 
-....................................................*
+.....................................................*
 
-Nombre des suffrages de parti
-des listes conjointes Nos ................
-Groupes des listes:
-
-Parteistimmenzahlen der verbundenen Listen Nr. ............................
+Parteistimmenzahlen der verbundenen Listen Nr. .............................
 Listengruppe:
-....................................................*
+..................................................... *
 
 Nombre des suffrages de parti
 Nombre des suffrages de parti
-des listes conjointes Nos ................. des listes conjointes Nos ................
-Groupes des listes:
-Groupes des listes:
+des listes conjointes Nos ................. des listes conjointes Nos .................
+Groupe de listes:
+Groupe de listes:
 
-Parteistimmenzahlen der verbunParteistimmenzahlen der verbundenen Listen Nr. ............................ denen Listen Nr. ............................
+Parteistimmenzahlen der verbundenen Listen Nr. .............................
 Listengruppe:
+..................................................... *
+
+Nombre des suffrages de parti
+des listes conjointes Nos .................
+Groupe de listes:
+
+Parteistimmenzahlen der verbundenen Listen Nr. .............................
 Listengruppe:
-....................................................* ....................................................*
+.....................................................*
+
+Formular 5 Seite 2 / Formule 5 page 2 / Modulo 5 pagina 2
 
 161.11
 
-34
+33
 
-XXVI: ............................. ............................................ ............................................. ............................................. .............................................
-XXVII: ............................. ............................................ ............................................. ............................................. .............................................
-XXVIII: ............................. ............................................ ............................................. ............................................. .............................................
-XXIX: ............................. ............................................ ............................................. ............................................. .............................................
-XXX: ............................. ............................................ ............................................. ............................................. .............................................
+XXVI: ............................ ............................................ .............................................. .............................................. .............................................
+XXVII: ............................ ............................................ .............................................. .............................................. .............................................
+XXVIII ............................ ............................................ .............................................. .............................................. .............................................
+:
+XXIX: ............................ ............................................ .............................................. .............................................. .............................................
+XXX: ............................ ............................................ .............................................. .............................................. .............................................
 Zusammen/Total/Totale
-............................................ ............................................. ............................................. .............................................
+............................................ .............................................. .............................................. .............................................
 Zahl der leeren Einzelstimmen
 Nombre des suffrages blancs
 Numero dei voti non emessi
 * Anmerkung: In diesen Kolonnen sind die Parteistimmenzahlen der verbundenen Listen einzusetzen und zu addieren, jede Listengruppe in besonderer Kolonne.
 Remarque: Indiquer dans ces colonnes le nombre des suffrages de parti des listes conjointes et les additionner, chaque groupe de listes formant une colonne.
-Avvertenza In queste colonne devono essere indicati e sommati i numeri dei voti di partito delle liste congiunte; ciascun gruppo di liste forma una colonna.
+Avvertenza: In queste colonne devono essere indicati e sommati i numeri dei voti di partito delle liste congiunte; ciascun gruppo di liste forma una colonna.
 
 ...
+
+............................ ............................................
+............................ ............................................
+............................ ............................................
+............................ ............................................
+............................ ............................................
+............................ ............................................
 
 Numero dei voti di partito di tutte
 le liste
 
 Denominazione delle liste
-
-.............................
-.............................
-.............................
-.............................
-.............................
-.............................
-
-Nombre des suffrages de parti
-de toutes les listes
-
-Dénomination des listes
 
 I:
 II:
@@ -4564,18 +4496,28 @@ IV:
 V:
 VI:
 
+Nombre des suffrages de parti
+de toutes les listes
+
+Dénomination des listes
+
+Liste Nr.
+Liste No
+Lista N.
+
 Parteistimmenzahlen sämtlicher
 Listen
 
 Bezeichnung der Listen
 
-A. Gesamtstimmenzahlen/Totaux des suffrages/Totali del suffragi
+A. Gesamtstimmenzahlen/Totaux des suffrages/Totali dei suffragi
 
-Droits politiques
+Ordonnance
 
 161.11
+Formular 5 Seite 3 / Formule 5 page 3 / Modulo 5 pagina 3
 
-35
+34
 
 Die Richtigkeit des vorstehenden Protokolls bezeugt
 Certifient l’exactitude du procès-verbal ci-dessus
@@ -4587,43 +4529,40 @@ Der Vorstand des kantonalen Wahlbüros:
 Pour le bureau électoral cantonal:
 Per l’Ufficio elettorale cantonale:
 
-........................................................................................................................................................................................................................................
+...........................................................................................................................................................................................................................................
 
-........................................................................................................................................................................................................................................
+...........................................................................................................................................................................................................................................
 
-........................................................................................................................................................................................................................................
+...........................................................................................................................................................................................................................................
 
-........................................................................................................................................................................................................................................
+...........................................................................................................................................................................................................................................
 
-........................................................................................................................................................................................................................................
+...........................................................................................................................................................................................................................................
 
-........................................................................................................................................................................................................................................
+...........................................................................................................................................................................................................................................
 
 Bemerkungen/Remarques/Osservazioni
 
-Verteilungszahl/Qutient provisoire/Quoziente provisorio
+Verteilungszahl/Quotient provisoire/Quoziente provvisorio
 Anmerkung: Die Gesamtzahl der Parteistimmen aller Listen (Kandidaten- und Zusatzstimmen) wird durch die um 1 vermehrte Zahl der im Wahlkreis zu
-wählenden Vertreter (Mandate) geteilt. Die nächsthöhere ganze Zahl, die auf den so erhaltenen Quotient folgt, gilt als Verteilungszahl.
-Remarque: le nombre total des suffrages de parti de toutes les listes (suffrages nominatifs et suffrages complémentaires) est divisé par le nombre plus un des
+wählenden Vertreter (Mandate) geteilt. Die nächsthöhere ganze Zahl, die auf den so erhaltenen Quotienten folgt, gilt als Verteilungszahl.
+Remarque:Le nombre total des suffrages de parti de toutes les listes (suffrages nominatifs et suffrages complémentaires) est divisé par le nombre plus un des
 députés à élire dans l’arrondissement (mandats). Le nombre entier immédiatement supérieur au quotient ainsi obtenu constitue le quotient provisoire.
-Avvertenza: Il numero totale dei voti di partito di tutte le liste (suffragi personali e suffragi di complemento) viene diviso per il numero dei deputati da eleggersi nel
-circondario aumentati di uno. Il numero intiero immediatamente superiore al quoziente cosí ottenuto costituisce il quoziente elettorale provisoirio.
+Avvertenza: Il numero totale dei voti di partito di tutte le liste (suffragi personali e suffragi di complemento) viene diviso per il numero dei deputati da eleggersi
+nel circondario aumentati di uno. Il numero intiero immediatamente superiore al quoziente cosí ottenuto costituisce il quoziente elettorale provvisorio.
+
+........................................... : .................................. = .................. ...................................................................
 
 Gesamtstimmenzahl
 : Zahl der Mandate
-+1=Ergebnis
-Nombre total des suffrages : Nombre des mandats +1=Résultat
-Numero totale dei suffragi : Numero dei mandati +1=Risultato
-
-4nächsthöhere ganze Zahl
++1=Ergebnis nächsthöhere ganze Zahl
 =Verteilungszahl
-4nombre entier immédiatement supérieur =Quotient
-4numero intero immediatamente superiore =Quoziente
-........................................... : .................................. – .................. 4 ..................................................................
+Nombre total des suffrages : Nombre des mandats +1=Résultat nombre entier immédiatement supérieur =Quotient
+Numero totale dei suffragi : Numero dei mandati +1=Risultato numero intero immediatamente superiore =Quoziente
 
-Bestimmung der Verteilungszahl/Détermination de quotient provisoire/Determinazione del quoziente provvisoirio
+Bestimmung der Verteilungszahl/Détermination de quotient provisoire/Determinazione del quoziente provvisorio
 
-Ordonnance
+Droits politiques
 
 5a
 
@@ -4640,67 +4579,53 @@ Ordonnance
 ..............................
 ..............................
 
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
 
-36
+35
 
 Stimmenzahl
-Nombre de suffrages
-Numero di suffragi
+Nombre des suffrages
+Numero dei suffragi
 
 Liste oder Listengruppe
 Liste ou groupe des listes
-Liste o gruppo di liste
+Lista o gruppo di liste
 
 Erste Verteilung/Première répartition/Prima ripartizione
-
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-
-:
-:
-:
-
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-
 Verteilungszahl
 Quotient provisoire
 Quoziente provvisorio
 
+: ...............................
+: ...............................
+: ...............................
+: ...............................
+: ...............................
+: ...............................
+: ...............................
+: ...............................
+: ...............................
+: ...............................
+: ...............................
+: ...............................
+
+:
+:
+:
+
 B.
-Veteilung der Sitze auf die einzelnen Listen oder Listengruppen bei verbundenen Listen
+Verteilung der Sitze auf die einzelnen Listen oder Listengruppen bei verbundenen Listen
 Répartition des sièges entre les différentes listes ou groupes de listes, s’il s’agit de listes conjointes
 Ripartizione dei seggi tra le diverse liste o i gruppi di liste, se si tratta di liste congiunte
 
@@ -4708,21 +4633,21 @@ Formular
 Formule
 Modulo
 
-Droits politiques
+Ordonnance
 
-........................
-........................
-........................
-........................
-........................
-........................
-........................
-........................
-........................
-........................
-........................
-........................
-........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
+.........................
 
 Zusammen
 Total
@@ -4757,75 +4682,73 @@ I
 
 161.11
 
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
 
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+
+36
+
+161.11
 
 :
 :
 :
 
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
 
 Sitze der ersten Verteilung
 Sièges attribués lors de la première répartition
@@ -4854,15 +4777,11 @@ Seggi attribuiti nella prima ripartizione
 =
 =
 =
-=
-=
 
 =
 =
 =
 
-........................
-........................
 ........................
 ........................
 ........................
@@ -4887,92 +4806,94 @@ Quotient
 Quotient
 Quoziente
 
-37
+Formular 5a Seite 1 unten / Formule 5a page 1 en bas / Modulo 5a pagina 1 in basso
 
 Den höchsten Quotienten zeigt die Liste ......, Listengruppe ......, die infolgedessen einen weitern Sitz, somit ...... Sitze erhält.
 La liste ......, le groupe de listes ......, accuse le quotient le plus élevé; en conséquence, elle/il obtient un nouveau siège, soit ...... députés en tout.
-La lista no ......, il gruppo di liste ......, ha il quoziente maggiore; essa/o ottiene quindi un nouvo seggio, cioè ...... seggi in tutto.
+La lista no ......, il gruppo di liste ......, ha il quoziente maggiore; essa/o ottiene quindi un nuovo seggio, cioè ...... seggi in tutto.
 
 Stimmenzahl
-Nombre de suffrages
-Numero di suffragi
+Nombre des suffrages
+Numero dei suffragi
 
 Liste oder Listengruppe
 Liste ou groupe des listes
-Liste o gruppo di liste
+Lista o gruppo di liste
 
 Zweite Verteilung/Deuxième répartition/Seconda ripartizione
 
-Ordonnance
+Droits politiques
+
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+
+:
+:
+:
+
+37
 
 161.11
-
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-
-:
-:
-:
 
 ......................................................
 ......................................................
@@ -5053,97 +4974,95 @@ Quotient
 Quotient
 Quoziente
 
-38
+Formular 5a Seite 2 oben / Formule 5a page 2 en haut / Modulo 5a pagina 2 in alto
 
 Den höchsten Quotienten zeigt die Liste ......, Listengruppe ......, die infolgedessen einen weitern Sitz, somit ...... Sitze erhält.
 La liste ......, le groupe de listes ......, accuse le quotient le plus élevé; en conséquence, elle/il obtient un nouveau siège, soit ...... députés en tout.
-La lista no ......, il gruppo di liste ......, ha il quoziente maggiore; essa/o ottiene quindi un nouvo seggio, cioè ...... seggi in tutto.
+La lista no ......, il gruppo di liste ......, ha il quoziente maggiore; essa/o ottiene quindi un nuovo seggio, cioè ...... seggi in tutto.
 
 Stimmenzahl
-Nombre de suffrages
-Numero di suffragi
+Nombre des suffrages
+Numero dei suffragi
 
 Liste oder Listengruppe
 Liste ou groupe des listes
-Liste o gruppo di liste
+Lista o gruppo di liste
 
 Dritte Verteilung/Troisième répartition/Terza ripartizione
 
-Droits politiques
+Ordonnance
+
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+...............................
+
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+:
+
+:
+:
+:
+
+38
 
 161.11
 
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
-
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-:
-
-:
-:
-:
-
-......................................................
 ......................................................
 ......................................................
 ......................................................
@@ -5193,13 +5112,11 @@ Seggi attribuiti nelle tre prime ripartizioni
 =
 =
 =
-=
 
 =
 =
 =
 
-........................
 ........................
 ........................
 ........................
@@ -5225,51 +5142,49 @@ Quotient
 Quotient
 Quoziente
 
-39
+Formular 5a Seite 2 unten / Formule 5a page 2 en bas / Modulo 5a pagina 2 in basso
 
 Den höchsten Quotienten zeigt die Liste ......, Listengruppe ......, die infolgedessen einen weitern Sitz, somit ...... Sitze erhält.
 La liste ......, le groupe de listes ......, accuse le quotient le plus élevé; en conséquence, elle/il obtient un nouveau siège, soit ...... députés en tout.
-La lista no ......, il gruppo di liste ......, ha il quoziente maggiore; essa/o ottiene quindi un nouvo seggio, cioè ...... seggi in tutto.
+La lista no ......, il gruppo di liste ......, ha il quoziente maggiore; essa/o ottiene quindi un nuovo seggio, cioè ...... seggi in tutto.
 
 Stimmenzahl
-Nombre de suffrages
-Numero di suffragi
+Nombre des suffrages
+Numero dei suffragi
 
 Liste oder Listengruppe
 Liste ou groupe des listes
-Liste o gruppo di liste
+Lista o gruppo di liste
 
 Vierte Verteilung/Quatrième répartition/Quarta ripartizione
 
-Ordonnance
+Droits politiques
 
 161.11
 
-40
+39
 
 Verteilungszahl/Quotient provisoire/Quoziente provvisorio
 Anmerkung: Die Gesamtstimmenzahl der Listengruppe wird durch die um 1 vermehrte Zahl der von der Listengruppe erworbenen Sitze geteilt. Die nächsthöhere
 ganze Zahl, die auf den so erhaltenen Quotienten folgt, gilt als Verteilungszahl für die Listengruppe.
 Remarque: Le nombre total des suffrages du groupe de listes est divisé par le nombre plus un des sièges obtenus par le groupe de listes. Le nombre immédiatement
 supérieur au quotient ainsi obtenu constitue le quotient provisoire pour le groupe de listes.
-Avvertenza: Il numero totale dei suffragi del gruppo di liste viene diviso per il numero dei seggi ottenuti dal gruppo di liste aumentato di uno. Il numero intiero immediatamente superiore al quoziente cosí ottenuto costituisce il quoziente provvisorio per il gruppo di liste.
+Avvertenza: Il numero totale dei suffragi del gruppo di liste viene diviso per il numero dei seggi ottenuti dal gruppo di liste aumentato di uno. Il numero intero
+immediatamente superiore al quoziente cosí ottenuto costituisce il quoziente provvisorio per il gruppo di liste.
+
+........................................................................ : .......................................... = ..................  ..................................................................
 
 Gesamtstimmenzahl der Listengruppe
-: Zahl der erworbenenSitze +1=Ergebnis
-Nombre total des suffrages du groupe de listes : Nombre des sièges obtenus +1=Résultat
-Numero totale dei suffragi del gruppo di liste : Numero dei seggi ottenuti +1=Risultato
-
-161.11
+: Zahl der erworbenen Sitze +1=Ergebnis nächsthöhere ganze Zahl
+=Quotient
+Nombre total des suffrages du groupe de listes : Nombre des sièges obtenus +1=Résultat nombre entier immédiatement supérieur =Quotient
+Numero totale dei suffragi del gruppo di liste : Numero dei seggi ottenuti +1=Risultato numero intero immediatamente superiore =Quoziente
 
 Zahl der Sitze
 Nombre des sièges
-Numero dei seggi ............................
+Numero dei seggi ...........................
 
-4nächsthöhere ganze Zahl
-=Qutient
-4nombre entier immédiatement supérieur =Qutient
-4numero intero immediatamente superiore =Quoziente
-....................................................................... : .......................................... – .................. 4 ..................................................................
+Formular 5a Seite 3 oben / Formule 5a page 3 en haut / Modulo 5a pagina 3 in alto
 
 Bestimmung der Verteilungszahl/Détermination du quotient provisoire/Determinazione del quoziente provvisorio
 
@@ -5278,48 +5193,39 @@ Groupe de listes
 Gruppo di liste ...........................
 
 C.
-Veteilung der Sitze innerhalb der verbundenen Listen
+Verteilung der Sitze innerhalb der verbundenen Listen
 Répartition des sièges entre les listes conjointes
 Ripartizione dei seggi tra le liste congiunte
 
-Droits politiques
+Ordonnance
 
-..............................
-..............................
-..............................
-..............................
-..............................
+...............................
+...............................
+...............................
+...............................
+...............................
 
-..............................
-..............................
-..............................
-..............................
-..............................
+...............................
+...............................
+...............................
+...............................
+...............................
 
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
+...............................
+...............................
+...............................
+...............................
+...............................
 
-..............................
-..............................
-..............................
-..............................
-..............................
-..............................
+...............................
+...............................
+...............................
+...............................
+...............................
 
-:
-:
-:
-:
-:
-:
+40
 
-:
-:
-:
+161.11
 
 :
 :
@@ -5331,54 +5237,36 @@ Droits politiques
 :
 :
 
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
-......................................................
+:
+:
+:
+:
+:
+
+:
+:
+:
+
+.......................................................
+.......................................................
+.......................................................
+.......................................................
+.......................................................
 
 Sitze der ersten Verteilung
 Sièges attribués lors de la première répartition
-Seggi attributi nella prima ripartizione
+Seggi attribuiti nella prima ripartizione
 
-..............................
-..............................
-..............................
-..............................
-..............................
+...............................
+...............................
+...............................
+...............................
+...............................
 
 Verteilungszahl
 Quotient provisoire
 Quoziente provvisorio
 
-41
-
-Den höchsten Quotienten zeigt die Liste ......, die infolgedessen einen weitern Sitz, somit ...... Sitze erhält.
-La liste ......, accuse le quotient le plus élevé; en conséquence, elle obtient un nouveau siège, soit ...... députés en tout.
-La lista no ......, ha il quoziente maggiore; essa ottiene quindi un nouvo seggio, cioè ...... seggi in tutto.
-
-Stimmenzahl
-Nombre de suffrages
-Numero di suffragi
-
-Liste
-Lista
-
-Zweite Verteilung/Deuxième répartition/Seconda ripartizione
-
-Stimmenzahl
-Nombre de suffrages
-Numero di suffragi
-
-Liste
-Lista
-
-Erste Verteilung/Première répartition/Prima ripartizione
-
-Ordonnance
-
-=
 =
 =
 =
@@ -5389,7 +5277,6 @@ Ordonnance
 =
 =
 
-........................
 ........................
 ........................
 ........................
@@ -5430,19 +5317,43 @@ Numero dei seggi
 =
 =
 
-161.11
+Formular 5a Seite 3 unten / Formule 5a page 3 en bas / Modulo 5a pagina 3 in basso
+
+Den höchsten Quotienten zeigt die Liste ......, die infolgedessen einen weitern Sitz, somit ...... Sitze erhält.
+La liste ...... accuse le quotient le plus élevé; en conséquence, elle obtient un nouveau siège, soit ...... députés en tout.
+La lista no ...... ha il quoziente maggiore; essa ottiene quindi un nuovo seggio, cioè ...... seggi in tutto.
+
+Stimmenzahl
+Nombre des suffrages
+Numero dei suffragi
+
+Liste
+Lista
+
+Zweite Verteilung/Deuxième répartition/Seconda ripartizione
+
+Stimmenzahl
+Nombre des suffrages
+Numero dei suffragi
+
+Liste
+Lista
+
+Erste Verteilung/Première répartition/Prima ripartizione
+
+Droits politiques
 
 161.11
+
+Ordonnance
 
 Formular
 Formule
 Modulo
 
-Droits politiques
-
 5b
 
-D.Ergebnisse/Résultats/Risultati
+D. Ergebnisse/Résultats/Risultati
 
 Liste Nr./No
 Lista N.
@@ -5470,78 +5381,114 @@ Seggi .................................
 Gewählt sind die Kandidaten mit der höchsten Stimmenzahl:
 Sont élus les candidats ayant obtenu le plus grand nombre de suffrages:
 Sono eletti i candidati che hanno ottenuto il maggior numero di suffragi:
-1. ................................................................................... mit ............................ Stimmen
-2. ................................................................................... avec ............................ suffrages
-3. ................................................................................... con ............................ suffragi
-4. ................................................................................... »
-............................ »
-5. ................................................................................... »
-............................ »
-6. ................................................................................... »
-............................ »
-7. ................................................................................... »
-............................ »
-8. ................................................................................... »
-............................ »
-9. ................................................................................... »
-............................ »
-10. ................................................................................... »
-............................ »
+1. .................................................................................... mit ...........................
+2. .................................................................................... avec ...........................
+3. .................................................................................... con ...........................
+4. .................................................................................... »
+...........................
+5. .................................................................................... »
+...........................
+6. .................................................................................... »
+...........................
+7. .................................................................................... »
+...........................
+8. .................................................................................... »
+...........................
+9. .................................................................................... »
+...........................
+10. .................................................................................... »
+...........................
 ...
-16. ................................................................................... »
-............................ »
+16. .................................................................................... »
+...........................
 Nicht gewählt sind die Kandidaten:
 Ne sont pas élus les candidats suivants:
 Non sono eletti i seguenti candidati:
-1. ................................................................................... mit ............................ Stimmen
-2. ................................................................................... avec ............................ suffrages
-3. ................................................................................... con ............................ suffragi
-4. ................................................................................... »
-............................ »
-5. ................................................................................... »
-............................ »
-6. ................................................................................... »
-............................ »
-7. ................................................................................... »
-............................ »
-8. ................................................................................... »
-............................ »
-8. ................................................................................... »
-............................ »
-9. ................................................................................... »
-............................ »
-10. ................................................................................... »
-............................ »
-11. ................................................................................... »
-............................ »
-12. ................................................................................... »
-............................ »
+1. ....................................................................................
+2. ....................................................................................
+3. ....................................................................................
+4. ....................................................................................
+5. ....................................................................................
+6. ....................................................................................
+7. ....................................................................................
+8. ....................................................................................
+9. ....................................................................................
+10. ....................................................................................
+11. ....................................................................................
+12. ....................................................................................
 ...
-19. ................................................................................... »
-............................ »
+19. ....................................................................................
 Summe der Kandidatenstimmen
 Total des suffrages nominatifs
 Totale dei suffragi personali .............................................
 Zahl der Zusatzstimmen
 Nombre des suffrages complémentaires
 Numero dei suffragi di complemento ...............................
-
-............................
-
 Zusammen gleich der Parteistimmenzahl
 Total égal au nombre des suffrages de parti
 Totale uguale al numero dei voti di partito .......................
 
-............................
+mit ...........................
+avec ...........................
+con ...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
 
-42
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
 
-............................
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
+»
+
+........................... »
+
+...........................
+...........................
+...........................
+
+41
 
 161.11
 
-Ordonnance
+Droits politiques
 
+Formular 5b Seite 2 / Formule 5b page 2 / Modulo 5b pagina 2
 Liste Nr./No
 Lista N.
 ...........................
@@ -5562,181 +5509,251 @@ Seggi .................................
 Gewählt sind die Kandidaten mit der höchsten Stimmenzahl:
 Sont élus les candidats ayant obtenu le plus grand nombre de suffrages:
 Sono eletti i candidati che hanno ottenuto il maggior numero di suffragi:
-1. ................................................................................... mit ........................... Stimmen
-2. ................................................................................... avec ........................... suffrages
-3. ................................................................................... con ........................... suffragi
-4. ................................................................................... »
-........................... »
-5. ................................................................................... »
-........................... »
-6. ................................................................................... »
-........................... »
-7. ................................................................................... »
-........................... »
-8. ................................................................................... »
-........................... »
-9. ................................................................................... »
-........................... »
-10. ................................................................................... »
-........................... »
+1. .................................................................................... mit ............................
+2. .................................................................................... avec ............................
+3. .................................................................................... con ............................
+4. .................................................................................... »
+............................
+5. .................................................................................... »
+............................
+6. .................................................................................... »
+............................
+7. .................................................................................... »
+............................
+8. .................................................................................... »
+............................
+9. .................................................................................... »
+............................
+10. .................................................................................... »
+............................
 ...
-16. ................................................................................... »
-........................... »
+16. .................................................................................... »
+............................
 Nicht gewählt sind die Kandidaten:
 Ne sont pas élus les candidats suivants:
 Non sono eletti i seguenti candidati:
-1. ................................................................................... mit ........................... Stimmen
-2. ................................................................................... avec ........................... suffrages
-3. ................................................................................... con ........................... suffragi
-4. ................................................................................... »
-........................... »
-5. ................................................................................... »
-........................... »
-6. ................................................................................... »
-........................... »
-7. ................................................................................... »
-........................... »
-8. ................................................................................... »
-........................... »
-8. ................................................................................... »
-........................... »
-9. ................................................................................... »
-........................... »
-10. ................................................................................... »
-........................... »
-11. ................................................................................... »
-........................... »
-12. ................................................................................... »
-........................... »
+1. ....................................................................................
+2. ....................................................................................
+3. ....................................................................................
+4. ....................................................................................
+5. ....................................................................................
+6. ....................................................................................
+7. ....................................................................................
+8. ....................................................................................
+9. ....................................................................................
+10. ....................................................................................
+11. ....................................................................................
+12. ....................................................................................
 ...
-19. ................................................................................... »
-........................... »
+19. ....................................................................................
 Summe der Kandidatenstimmen
 Total des suffrages nominatifs
 Totale dei suffragi personali .............................................
 Zahl der Zusatzstimmen
 Nombre des suffrages complémentaires
 Numero dei suffragi di complemento ...............................
-
-...........................
-
 Zusammen gleich der Parteistimmenzahl
 Total égal au nombre des suffrages de parti
 Totale uguale al numero dei voti di partito ......................
 
+42
+
+mit ............................
+avec ............................
+con ............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
+
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
+»
+
+............................ »
+
+............................
+............................
+............................
+
+161.11
+
+Ordonnance
+
+Formular 5b Seite 3 / Formule 5b page 3 / Modulo 5b pagina 3
+Liste Nr./No
+Lista N.
 ...........................
 
+Bezeichnung
+Dénomination
+Denominazione .............................................................
+
+Parteistimmenzahl
+Nombre des suffrages de parti
+Numero dei voti di partito
+...........................
+
+Sitze
+Sièges
+Seggi .................................
+
+Gewählt sind die Kandidaten mit der höchsten Stimmenzahl:
+Sont élus les candidats ayant obtenu le plus grand nombre de suffrages:
+Sono eletti i candidati che hanno ottenuto il maggior numero di suffragi:
+1. .................................................................................... mit ...........................
+2. .................................................................................... avec ...........................
+3. .................................................................................... con ...........................
+4. .................................................................................... »
+...........................
+5. .................................................................................... »
+...........................
+6. .................................................................................... »
+...........................
+7. .................................................................................... »
+...........................
+8. .................................................................................... »
+...........................
+9. .................................................................................... »
+...........................
+10. .................................................................................... »
+...........................
+...
+16. .................................................................................... »
+...........................
+Nicht gewählt sind die Kandidaten:
+Ne sont pas élus les candidats suivants:
+Non sono eletti i seguenti candidati:
+1. ....................................................................................
+2. ....................................................................................
+3. ....................................................................................
+4. ....................................................................................
+5. ....................................................................................
+6. ....................................................................................
+7. ....................................................................................
+8. ....................................................................................
+9. ....................................................................................
+10. ....................................................................................
+11. ....................................................................................
+12. ....................................................................................
+...
+19. ....................................................................................
+Summe der Kandidatenstimmen
+Total des suffrages nominatifs
+Totale dei suffragi personali .............................................
+Zahl der Zusatzstimmen
+Nombre des suffrages complémentaires
+Numero dei suffragi di complemento ...............................
+Zusammen gleich der Parteistimmenzahl
+Total égal au nombre des suffrages de parti
+Totale uguale al numero dei voti di partito .......................
+
+mit ...........................
+avec ...........................
+con ...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+...........................
+»
+
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
+
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
+»
+
+........................... »
+
+...........................
+...........................
 ...........................
 
 43
 
 161.11
 
-Liste Nr./No
-Lista N.
-...........................
-
 Droits politiques
 
+Formular 5b Seite 4 / Formule 5b page 4 / Modulo 5b pagina 4
 Bezeichnung
+Liste Nr./No
 Dénomination
+Lista N.
+...........................
 Denominazione .............................................................
-
 Parteistimmenzahl
 Nombre des suffrages de parti
 Numero dei voti di partito
-...........................
-
-Sitze
-Sièges
-Seggi .................................
-
-Gewählt sind die Kandidaten mit der höchsten Stimmenzahl:
-Sont élus les candidats ayant obtenu le plus grand nombre de suffrages:
-Sono eletti i candidati che hanno ottenuto il maggior numero di suffragi:
-1. ................................................................................... mit ............................ Stimmen
-2. ................................................................................... avec ............................ suffrages
-3. ................................................................................... con ............................ suffragi
-4. ................................................................................... »
-............................ »
-5. ................................................................................... »
-............................ »
-6. ................................................................................... »
-............................ »
-7. ................................................................................... »
-............................ »
-8. ................................................................................... »
-............................ »
-9. ................................................................................... »
-............................ »
-10. ................................................................................... »
-............................ »
-...
-16. ................................................................................... »
-............................ »
-Nicht gewählt sind die Kandidaten:
-Ne sont pas élus les candidats suivants:
-Non sono eletti i seguenti candidati:
-1. ................................................................................... mit ............................ Stimmen
-2. ................................................................................... avec ............................ suffrages
-3. ................................................................................... con ............................ suffragi
-4. ................................................................................... »
-............................ »
-5. ................................................................................... »
-............................ »
-6. ................................................................................... »
-............................ »
-7. ................................................................................... »
-............................ »
-8. ................................................................................... »
-............................ »
-8. ................................................................................... »
-............................ »
-9. ................................................................................... »
-............................ »
-10. ................................................................................... »
-............................ »
-11. ................................................................................... »
-............................ »
-12. ................................................................................... »
-............................ »
-...
-19. ................................................................................... »
-............................ »
-Summe der Kandidatenstimmen
-Total des suffrages nominatifs
-Totale dei suffragi personali .............................................
-Zahl der Zusatzstimmen
-Nombre des suffrages complémentaires
-Numero dei suffragi di complemento ...............................
-
-............................
-
-Zusammen gleich der Parteistimmenzahl
-Total égal au nombre des suffrages de parti
-Totale uguale al numero dei voti di partito .......................
-
-............................
-
-44
-
-............................
-
-161.11
-
-Ordonnance
-
-Liste Nr./No
-Lista N.
-...........................
-
-Bezeichnung
-Dénomination
-Denominazione .............................................................
-
-Parteistimmenzahl
-Nombre des suffrages de parti
-Numero dei voti partito
 ............................
 
 Sitze
@@ -5746,80 +5763,113 @@ Seggi .................................
 Gewählt sind die Kandidaten mit der höchsten Stimmenzahl:
 Sont élus les candidats ayant obtenu le plus grand nombre de suffrages:
 Sono eletti i candidati che hanno ottenuto il maggior numero di suffragi:
-1. ................................................................................... mit ........................... Stimmen
-2. ................................................................................... avec ........................... suffrages
-3. ................................................................................... con ........................... suffragi
-4. ................................................................................... »
-........................... »
-5. ................................................................................... »
-........................... »
-6. ................................................................................... »
-........................... »
-7. ................................................................................... »
-........................... »
-8. ................................................................................... »
-........................... »
-9. ................................................................................... »
-........................... »
-10. ................................................................................... »
-........................... »
+1. .................................................................................... mit ............................
+2. .................................................................................... avec ............................
+3. .................................................................................... con ............................
+4. .................................................................................... »
+............................
+5. .................................................................................... »
+............................
+6. .................................................................................... »
+............................
+7. .................................................................................... »
+............................
+8. .................................................................................... »
+............................
+9. .................................................................................... »
+............................
+10. .................................................................................... »
+............................
 ...
-16. ................................................................................... »
-........................... »
+16. .................................................................................... »
+............................
 Nicht gewählt sind die Kandidaten:
 Ne sont pas élus les candidats suivants:
 Non sono eletti i seguenti candidati:
-1. ................................................................................... mit ........................... Stimmen
-2. ................................................................................... avec ........................... suffrages
-3. ................................................................................... con ........................... suffragi
-4. ................................................................................... »
-........................... »
-5. ................................................................................... »
-........................... »
-6. ................................................................................... »
-........................... »
-7. ................................................................................... »
-........................... »
-8. ................................................................................... »
-........................... »
-8. ................................................................................... »
-........................... »
-9. ................................................................................... »
-........................... »
-10. ................................................................................... »
-........................... »
-11. ................................................................................... »
-........................... »
+1. ....................................................................................
+2. ....................................................................................
+3. ....................................................................................
+4. ....................................................................................
+5. ....................................................................................
+6. ....................................................................................
+7. ....................................................................................
+8. ....................................................................................
+9. ....................................................................................
+10. ....................................................................................
+11. ....................................................................................
 ...
-19. ................................................................................... »
-........................... »
+19. ....................................................................................
 Summe der Kandidatenstimmen
 Total des suffrages nominatifs
 Totale dei suffragi personali .............................................
 Zahl der Zusatzstimmen
 Nombre des suffrages complémentaires
 Numero dei suffragi di complemento ...............................
-
-...........................
-
 Zusammen gleich der Parteistimmenzahl
 Total égal au nombre des suffrages de parti
 Totale uguale al numero dei voti di partito ......................
 
-...........................
+mit ............................
+avec ............................
+con ............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
+............................
+»
 
-...........................
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
 
-Bemerkungen:/Remarques:/Osservazioni: ..................................................................................
+Stimmen
+suffrages
+suffragi
+»
+»
+»
+»
+»
+»
+»
+»
+
+............................ »
+
+............................
+............................
+............................
+
+Bemerkungen/Remarques/Osservazioni: ......................................................................................
 Die Richtigkeit des vorstehenden Protokolls bezeugt
 Certifient l’exactitude du procès-verbal ci-dessus
 Certificano l’esattezza del presente processo verbale
 
+44
+
 Der Vorstand des kantonalesn Wahlbüros:
 Pour le bureau électoral cantonal:
-Per l’Ufficio elettorale cantonale: .................................
-
-45
+Per l’Ufficio elettorale cantonale: ..................................
 
 Anzahl Nationalratssitze/Nombre de sièges au Conseil national/Numero dei seggi
 
@@ -5875,19 +5925,23 @@ Contrôle
 Controllo
 (lasciare in bianco)
 
-46
+Annexe 3a53
+
+161.11
+
+45
 
 53
 
-Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423). Mise à jour selon le II de l'O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
+Introduit par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423). Mise à jour selon le II de l’O du 20 sept. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3200, 2003 234).
 
-* Unter dieser Rubrik sind eine Person, die den Wahlvorschlag vertritt, sowie deren Stellvertretung zu bezeichnen. Diese sind gegenüber den zuständigen Amtsstellen von Kanton und Bund
-berechtigt und verpflichtet, allenfalls nötige Erklärungen zur Bereinigung von Anständen oder Unklarheiten im Namen aller Unterzeichnenden rechtsverbindlich abzugeben (BPR Art. 25
-Abs. 2). Wo eine klare Bezeichnung fehlt, kommt diese Aufgabe der erst- und der zweitunterzeichnenden Person zu.
+* Unter dieser Rubrik sind eine Person, die den Wahlvorschlag vertritt, sowie deren Stellvertretung zu bezeichnen. Diese sind gegenüber den zuständigen Amtsstellen von Kanton und
+Bund berechtigt und verpflichtet, allenfalls nötige Erklärungen zur Bereinigung von Anständen oder Unklarheiten im Namen aller Unterzeichnenden rechtsverbindlich abzugeben (BPR
+Art. 25 Abs. 2). Wo eine klare Bezeichnung fehlt, kommt diese Aufgabe der erst- und der zweitunterzeichnenden Person zu.
 * Mentionner sous cette rubrique le nom du mandataire des signataires et celui de son suppléant. Ces deux personnes ont, vis-à-vis de l’office cantonal compétent et de la Confédération,
-le droit et l’obligation de donner s’il le faut, au nom des signataires de la liste et de manière à les lier juridiquement, toutes les indications permettant d’éliminer les difficultés qui pourraient
-se produire (art. 25, al. 2, LDP). Si ces mentions font défaut, cette tâche incombe au premier et au deuxième signataires.
+le droit et l’obligation de donner s’il le faut, au nom des signataires de la liste et de manière à les lier juridiquement, toutes les indications permettant d’éliminer les difficultés qui
+pourraient se produire (art. 25, al. 2, LDP). Si ces mentions font défaut, cette tâche incombe au premier et au deuxième signataires.
 * In questa rubrica devono essere designati il rappresentante e il suo sostituto che davanti agli uffici cantonali e federali competenti hanno il diritto e il dovere di fare validamente,
 in nome dei firmatari, le dichiarazioni necessarie a togliere le difficoltà che potessero sorgere (art. 25 cpv. 2 LDP). In caso di non chiara indicazione, per legge si riterrà rappresentante il
 primo firmatario e sostituto il secondo.
@@ -5902,24 +5956,24 @@ Name
 Nom
 Cognome
 
+Listennummer (wird vom Kanton zugeteilt)/Numéro de la liste (attribué par le canton)/Numero della lista (assegnato dal Cantone):
+
 3.
 
 Nr.
 N°
 No.
 
-Listennummer (wird vom Kanton zugeteilt)/Numéro de la liste (attribué par le canton)/Numero della lista (assegnato dal Cantone):
-
-2.
-
-Kandidaturen/Candidatures/Candidature
-
-Bezeichnung des Wahlvorschlags/Dénomination de la liste de candidats/ Designazione della proposta:
-
 Evtl. Präzisierung nach Alter, Geschlecht, Region oder Parteiflügel:
 Le cas échéant, adjonction de l’âge, du sexe, de la région ou de l’aile
 d’appartenance:
 Ev. specificazione di sesso, appartenenza di un gruppo, regione o età:
+
+2.
+
+Kandidaturen/Candidatures/Candidatura
+
+Bezeichnung des Wahlvorschlags/Dénomination de la liste de candidats/Designazione della proposta:
 
 1.
 
@@ -5927,46 +5981,53 @@ B
 
 A
 
-161.11
-
-Annexe 3a53
-
 Gesamterneuerungswahl des Nationalrates vom/Renouvellement intégral du Conseil national du/Rinnovo integrale del Consiglio nazionale del
 
 Kanton/Canton/Cantone
 
-Droits politiques
+Ordonnance
 
-47
+No.
+
+46
+
+*
 
 *
 
 *
 
-*
+Vorname
 
-......
+Nome
 
-Cognome
+Prénom
+
+Geburtsdatum (Tag/Monat/Jahr)
 
 Data di nascita (giorno/mese/anno)
 
+Date de naissance (jour/mois/année)
 Via
 
 Rue
+
+Strasse
+
+Nr.
 No.
 
 N°
-NPA
-
-NPA
 
 PLZ
+NPA
+
+NPA
+
+Wohnort
 Domicilio
 
 Lieu de domicile
-
-Wohnort
 Firma
 
 Signature
@@ -5984,7 +6045,9 @@ Contrôle (laisser en blanc)
 
 Kontrolle (leer lassen)
 
-161.11
+Anhang 3a Rückseite / Annexe 3a verso / Allegato 3a retro
+
+Droits politiques
 
 Falls sich die Partei im Parteiregister der Bundeskanzlei hat eintragen lassen, ist unter der Rubrik «Bemerkungen» zur Überprüfung die präzise Fundstelle im
 Internet anzugeben. Falls die Partei im Kanton einen einzigen Wahlvorschlag einreicht, genügen in diesem Falle die Unterschriften jener Personen,
@@ -5996,29 +6059,17 @@ Se il partito si è fatto iscrivere nel registro dei partiti della Cancelleria f
 Internet esatto. Se il partito presenta inoltre una sola proposta nel Cantone, basta la firma delle persone preposte alla presidenza e alla segreteria del partito
 cantonale; l’obbligo di far firmare la proposta da un numero minimo di elettori con domicilio politico nel circondario elettorale decade.
 
-Nome
-
-Date de naissance (jour/mois/année)
-
-Nr.
-
-No.
-
-Prénom
-
-Strasse
-
-Nom
+Cognome
 
 N°
 
-Geburtsdatum (Tag/Monat/Jahr)
+......
 
 Name
 
-Nr.
+Nom
 
-Vorname
+Nr.
 
 (Weitere) Unterzeichnerinnen und Unterzeichner des Wahlvorschlags
 (Autres) signataires de la liste
@@ -6026,13 +6077,12 @@ Vorname
 
 C
 
-Ordonnance
+161.11
 
 161.11
 
-Droits politiques
+Ordonnance
 
-Annexe 3b54
 Kanton
 Canton
 Cantone
@@ -6040,6 +6090,8 @@ Cantone
 Anzahl Nationalratssitze
 Nombre de sièges au Conseil national
 Numero dei seggi
+
+Annexe 3b54
 
 Gesamterneuerungswahl des Nationalrates vom
 Renouvellement intégral du Conseil national du
@@ -6091,27 +6143,29 @@ möglich unter Listen gleichen Namens, die sich einzig durch eine Präzisierung 
 Region, Geschlecht, Alter oder Flügel einer Gruppierung voneinander unterscheiden.
 * Le cas échéant, mentionner sous cette rubrique avec quelle(s) autre(s) liste(s) la présente
 liste est sous-apparentée. Le sous-apparentement n’est possible qu’entre listes de même
-dénomination qui ne se différencient les unes des autres que par l’adjonction de la région,
-du sexe, de l’âge ou de l’aile d’appartenance du groupement.
-* All’occorrenza, in questa rubrica, vanno indicate eventuali sotto-congiunzioni della
-presente lista. La sotto-congiunzione è permessa soltanto fra liste di uguale denominazione,
+dénomination qui ne se différencient les unes des autres que par l’adjonction de la région, du
+sexe, de l’âge ou de l’aile d’appartenance du groupement.
+* All’occorrenza, in questa rubrica, vanno indicate eventuali sotto-congiunzioni della presente
+lista. La sotto-congiunzione è permessa soltanto fra liste di uguale denominazione,
 differenziate unicamente da aggiunte intese a specificare il sesso, l’appartenenza ad un
 gruppo, la regione o l’età dei candidati.
+
 54
 
-48
+Introduite par le ch. I de l’O du 19 oct. 1994 (RO 1994 2423).
 
-Introduite par le ch. I de l'O du 19 oct. 1994 (RO 1994 2423).
+47
 
-Annexe 455
-(Art. 25 al. 1)
+(art. 25 al. 1)
 Modèle
 
-161.11
+Annexe 455
 
-Name/Nom/Nome
+Droits politiques
 
-Vorname/Prénom(s)/Cognome
+Name/Nom/Cognome
+
+Vorname/Prénom(s)/Nome
 
 Strasse/Rue/Via
 
@@ -6121,18 +6175,18 @@ PLZ/NPA/NPA
 
 Wohnort/Localité/Domicilio
 
-Unterschrift/Signature/
-Firma
+Unterschrift/Signature/Firma
 
 Datum/Date/Data
 
-49
+48
 
 55
 
-Introduite par le ch. II de l'O du 26 fév. 1997, en vigueur depuis le 1er avril 1997 (RO 1997 761).
+Introduite par le ch. II de l’O du 26 fév. 1997, en vigueur depuis le 1er avril 1997 (RO 1997 761).
 
-Mit den Originalunterschriften versehen bis spätestens am .............. (Datum des Poststempels) zurücksenden an:Schweizerische Bundeskanzlei, Sektion Politische Rechte, 3003 Bern.
+Mit den Originalunterschriften versehen bis spätestens am .............. (Datum des Poststempels) zurücksenden an: Schweizerische Bundeskanzlei, Sektion Politische
+Rechte, 3003 Bern.
 A renvoyer, muni des signatures, d’ici au ............ (le timbre postal faisant foi) à: Chancellerie fédérale, Section des droits politiques, 3003 Berne.
 Da rispedire con le firme originali, al più tardi entro il ............ (data del timbro postale), a: Cancelleria federale svizzera, Sezione dei diritti politici, 3003 Berna.
 
@@ -6148,21 +6202,17 @@ Da rispedire con le firme originali, al più tardi entro il ............ (data d
 
 Nr./No/N.
 
+Die unterzeichneten stimmberechtigten Schweizer Bürgerinnen und Bürger sind Mitglieder des rückzugsberechtigten Urheberkomitees der eidgenössischen Volksinitiative «...» (vgl. BBl ...) und bilden darin die absolute Mehrheit seiner derzeit noch stimmberechtigten Personen. Sie erklären gestützt auf die Artikel 68 Absatz 1
+Buchstabe e und 73 des Bundesgesetzes über die politischen Rechte (SR 161.1), dass sie die eidgenössische Volksinitiative «...» hiermit rechtsgültig und unwiderruflich zurückziehen:
+Les électeurs et les électrices suisses soussignés sont membres du comité d’initiative autorisé à retirer l’initiative populaire fédérale «...» (cf. FF ...). Ils constituent la
+majorité absolue des membres dudit comité ayant aujourd’hui encore le droit de vote. Ils déclarent, en application des art. 68, al. 1, let. e, et 73 de la loi fédérale sur
+les droits politiques (RS 161.1), retirer de manière irrévocable et comme le droit les y autorise l’initiative populaire fédérale «...»:
+I cittadini svizzeri sottoscritti sono membri del comitato promotore autorizzato a ritirare l’iniziativa popolare federale «...» (cfr. FF ...). Costituiscono la maggioranza
+assoluta dei membri di detto comitato aventi ancora diritto di voto. In virtù degli articoli 68 capoverso 1 lettera e nonché 73 della legge federale sui diritti politici
+(RS 161.1), dichiarano di ritirare validamente e definitivamente l’iniziativa popolare federale «...»:
+
 Eidgenössische Volksinitiative/Initiative populaire fédérale/Iniziativa popolare federale
 «...»
 Rückzugserklärung/Déclaration de retrait/Dichiarazione di ritiro
-Die unterzeichneten stimmberechtigten Schweizer Bürgerinnen und Bürger sind Mitglieder des rückzugsberechtigten Urheberkomitees der eidgenössischen
-Volksinitiative «...» (vgl. BBl ...) und bilden darin die absolute Mehrheit seiner derzeit noch stimmberechtigten Personen. Sie erklären gestützt auf die Artikel
-68 Absatz 1 Buchstabe e und 73 des Bundesgesetzes über die politischen Rechte (SR 161.1), dass sie die eidgenössische Volksinitiative «...» hiermit rechtsgültig und unwiderruflich zurückziehen:
-Les électeurs et les électrices suisses soussignés sont membres du comité d’initiative autorisé à retirer l’initiative populaire fédérale «...» (cf. FF ...). Ils constituent la majorité absolue des membres dudit comité ayant aujourd’hui encore le droit de vote. Ils déclarent, en application des art. 68, al. 1, let. e, et 73 de la loi
-fédérale sur les droits politiques (RS 161.1), retirer de manière irrévocable et comme le droit les y autorise l’initiative populaire fédérale «...».
-I cittadini svizzeri sottoscritti sono membri del comitato promotore autorizzato a ritirare l’iniziativa popolare federale «...» (cfr. FF ...). Costituiscono la
-maggioranza assoluta dei membri di detto comitato aventi ancora diritto di voto. In virtù degli articoli 68 capoverso 1 lettera e nonché 73 della legge federale
-sui diritti politici (RS 161.1), dichiarano di ritirare validamente e definitivamente l’iniziativa popolare federale «...»:
-
-Ordonnance
-
-50
 
 161.11
-Droits politiques
