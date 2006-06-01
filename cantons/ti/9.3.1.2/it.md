@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "9.3.1.2"
 title: "Regolamento sulle guardie della natura"
 lang: "it"
-version: "2003-07-04"
-source: "https://www.lexfind.ch/tolv/106157/it"
+version: "2006-06-02"
+source: "https://www.lexfind.ch/tolv/106176/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20214"
 format: "pdf"
 ---
@@ -18,140 +18,131 @@ DELLA REPUBBLICA E CANTONE TICINO
 v i s t i :
 -
 
-la Legge cantonale sulla protezione della natura del 12 dicembre 2001 ed in particolare l’ art. 30;
-il Regolamento sulla protezione della flora e della fauna del 1° luglio 1975 ed in particolare l’ art. 8;
+la Legge cantonale sulla protezione della natura del 12 dicembre 2001 ed in particolare
+l'art. 30;
+il Regolamento sulla protezione della ﬂora e della fauna del 1° luglio 1975 ed in
+particolare l'art. 8;
 d e c r e t a :
 
 Definizione
-1
+1Il corpo delle guardie della natura è costituito da persone che, a titolo volontario,
 Art. 1
-Il corpo delle guardie della natura è costituito da persone che, a titolo volontario, collaborano
-con il Dipartimento del territorio (in seguito: Dipartimento) nelle attività di sensibilizzazione della popolazione
-in merito alla tutela delle componenti naturali del Cantone.
-2
-Le guardie della natura (in seguito: Guardie) vigilano inoltre sull’ applicazione e sull’ osservanza delle
-disposizioni di legge e di regolamento concernenti la protezione della natura e del paesaggio.
+collaborano con il Dipartimento del territorio (in seguito: Dipartimento) nelle attività di
+sensibilizzazione della popolazione in merito alla tutela delle componenti naturali del Cantone.
+2Le
+guardie della natura (in seguito: Guardie) vigilano inoltre sull'applicazione e
+sull'osservanza delle disposizioni di legge e di regolamento concernenti la protezione della
+natura e del paesaggio.
 Requisiti
-1
+1Le Guardie devono adempiere i seguenti requisiti:
 Art. 2
-Le Guardie devono adempiere i seguenti requisiti:
-a) aver compiuto l’ età di diciotto anni;
-b) essere cittadini svizzeri domiciliati nel Cantone e godere dell’ esercizio dei diritti civili;
+a) aver compiuto l'età di diciotto anni;
+b) essere cittadini svizzeri domiciliati nel Cantone e godere dell'esercizio dei diritti civili;
 c) essere incensurati e di condotta irreprensibile.
-2
-Le persone interessate ad esercitare la mansione di guardia della natura si annunciano all’ Uﬃcio
-protezione della natura.
+2Le persone interessate ad esercitare la mansione di guardia della natura si annunciano
+all'Ufficio natura e paesaggio.[1]
 Designazione
-1
+1L e Guardie sono designate dal Dipartimento dopo aver seguito un corso di
 Art. 3
-Le Guardie sono designate dal Dipartimento dopo aver seguito un corso di formazione e
-superato un esame di idoneità. Esse prestano il giuramento o la promessa davanti al capo dello stesso.
-2
-Le Guardie ricevono una tessera di legittimazione della validità di tre anni. Il rinnovo della tessera è
-subordinato ad una veriﬁca da parte dell’ Uﬃcio protezione della natura delle attività svolte e dell’
-aggiornamento delle conoscenze in materia di protezione della natura e del paesaggio.
-Prestazioni dell’ Ufficio protezione della natura
-1
+formazione e superato un esame di idoneità. Esse prestano il giuramento o la promessa
+davanti al capo dello stesso.
+2Le guardie ricevono una tessera di legittimazione della validità di tre anni. Il rinnovo della
+tessera subordinato ad una veriﬁca da parte dell'Uﬃcio natura e paesaggio delle attività
+svolte e dell'aggiornamento delle conoscenze in materia di protezione della natura e del
+paesaggio.[2]
+Prestazioni dell'Ufficio protezione della natura
+1L'Uﬃcio natura e paesaggio organizza le attività delle Guardie in funzione delle
 Art. 4
-L’ Uﬃcio protezione della natura organizza le attività delle Guardie in funzione delle mansioni
-loro assegnate.
-2
-Esso provvede affinché le Guardie ricevano:
+mansioni a loro assegnate.[3]
+2Esso provvede affinché le Guardie ricevano:
 a) una tessera di legittimazione;
 b) buste affrancate per la corrispondenza;
 c) le leggi e i regolamenti necessari;
 d) materiale divulgativo su temi di tutela della natura e del paesaggio;
 e) le informazioni riguardanti le aree protette e i biotopi sorvegliati.
-3
-L’ Uﬃcio protezione della natura provvede all’ istruzione delle Guardie, in particolare organizzando
-giornate di formazione e di aggiornamento. La partecipazione ai corsi è obbligatoria.
-4
-Esso organizza inoltre almeno una giornata d’ incontro l’ anno tra tutte le Guardie.
+3L'Uﬃcio natura e paesaggio provvede all'istruzione delle guardie, in particolare organizzando
+giornate di formazione e di aggiornamento. La partecipazione ai corsi è obbligatoria.[4]
+4Esso organizza inoltre almeno una giornata d'incontro l'anno tra tutte le Guardie.
 Servizio
-1
+1L e guardie svolgono le loro attività sotto la direzione e per conto dell'Uﬃcio
 Art. 5
-Le Guardie svolgono le loro attività sotto la direzione e per conto dell’ Uﬃcio protezione della
-natura.
-2
-Le Guardie devono prestare almeno 50 ore di servizio all’ anno e partecipare ai corsi di formazione e di
-aggiornamento. Nell’ ambito delle loro mansioni si attengono al principio dell’ oggettività, della correttezza e
-del comportamento diligente. Le Guardie devono osservare il segreto professionale.
-3
-Nell’ esercizio dei loro compiti, le Guardie si legittimano con la tessera uﬃciale, che deve essere sempre
-presentata prima di ogni intervento.
-4
-Le Guardie svolgono la loro funzione gratuitamente. In casi particolari l’ Uﬃcio protezione della natura
-potrà riconoscere un rimborso per spese direttamente legate all’ attività svolta o all’ acquisto di materiale.
+natura e paesaggio.[5]
+2Le Guardie devono prestare almeno 50 ore di servizio all'anno e partecipare ai corsi di
+formazione e di aggiornamento. Nell'ambito delle loro mansioni si attengono al principio
+dell'oggettività, della correttezza e del comportamento diligente. Le Guardie devono osservare
+il segreto professionale.
+3Nell'esercizio dei loro compiti, le Guardie si legittimano con la tessera uﬃciale, che deve
 
-Nelle corrispondenze ufficiali le Guardie godono della franchigia di porto.
+essere sempre presentata prima di ogni intervento.
+4Le guardie svolgono la loro funzione gratuitamente. In casi particolari l'Uﬃcio natura e
+paesaggio potrà riconoscere un rimborso per spese direttamente legate all'attività svolta o
+all'acquisto di materiale.[6]
 Compiti
-1
+1L e Guardie sensibilizzano e informano la popolazione in merito al valore del
 Art. 6
-Le Guardie sensibilizzano e informano la popolazione in merito al valore del paesaggio e delle
-sue componenti naturali, sui motivi e le modalità della loro tutela, nonché sulle relative norme giuridiche.
-2
-Le Guardie eﬀettuano un servizio di sorveglianza territoriale e di controllo dello stato di conservazione dei
-biotopi e delle aree protette. Esse sono tenute a segnalare all’ Ufficio protezione della natura ogni intervento
-non conforme alla Legge.
-3
-Le Guardie vigilano sull’ applicazione delle norme riguardanti la protezione della ﬂora, della fauna e dei
-funghi, nonché sulle disposizioni concernenti la raccolta di rocce, minerali e fossili.
-4
-Nell’ ambito delle mansioni le Guardie possono collaborare con i comuni, con i servizi cantonali competenti
-in materia di foreste, protezione delle acque, caccia e pesca, nonché con la polizia cantonale e comunale.
+paesaggio e delle sue componenti naturali, sui motivi e le modalità della loro tutela, nonché
+sulle relative norme giuridiche.
+2Le guardie eﬀettuano un servizio di sorveglianza territoriale e di controllo dello stato di
+conservazione dei biotopi e delle aree protette. Esse sono tenute a segnalare all'Uﬃcio natura
+e paesaggio ogni intervento non conforme alla Legge.[7]
+3Le Guardie vigilano sull'applicazione delle norme riguardanti la protezione della ﬂora, della
+fauna e dei funghi, nonché sulle disposizioni concernenti la raccolta di rocce, minerali e fossili.
+4Nell'ambito delle mansioni le Guardie possono collaborare con i comuni, con i servizi
+cantonali competenti in materia di foreste, protezione delle acque, caccia e pesca, nonché con
+la polizia cantonale e comunale.
 Sorveglianza dei biotopi
-1
+1Ogni guardia è tenuta, salvo accordi particolari con l'Uﬃcio natura e paesaggio, a
 Art. 7
-Ogni guardia è tenuta, salvo accordi particolari con l’ Uﬃcio protezione della natura, a
-sorvegliare almeno due biotopi d’ importanza nazionale o cantonale.
-2
-I biotopi devono essere visitati regolarmente. Per ogni visita dovrà essere compilato un apposito
-formulario.
-3
-Le Guardie collaborano con i comuni per la tutela dei biotopi d’ importanza locale.
-Resoconto dell’ attività svolta
-1
+sorvegliare almeno due biotopi d'importanza nazionale o cantonale.[8]
+2I biotopi devono essere visitati regolarmente. Per ogni visita dovrà essere compilato un
+apposito formulario.
+3Le Guardie collaborano con i comuni per la tutela dei biotopi d'importanza locale.
+Resoconto dell'attività svolta
+1Le guardie sono tenute a rendere conto all'Uﬃcio natura e paesaggio dell'attività
 Art. 8
-Le Guardie sono tenute a rendere conto all’ Ufficio protezione della natura dell’ attività svolta.
-2
-Esse redigono un diario, indicando in forma schematica la data, il luogo, la durata e l’ esito di ogni
-intervento.
-3
-Le Guardie compilano un rapporto annuale, che, unitamente al diario, deve essere consegnato all’ Uﬃcio
-protezione della natura entro il 15 gennaio dell’ anno seguente.
+svolta.[9]
+2Esse redigono un diario, indicando in forma schematica la data, il luogo, la durata e l'esito di
+ogni intervento.
+3Le guardie compilano un rapporto annuale che, unitamente al diario, deve essere consegnato
+all'Ufficio natura e paesaggio entro il 15 gennaio dell'anno seguente.[10]
 Coordinatori regionali
-1
-Art. 9
-Il coordinamento delle attività su scala regionale può essere assunto da una guardia designata
-dall’ Ufficio protezione della natura.
-2
-Il coordinatore aiuta le Guardie nell’ esercizio dei loro compiti, crea occasioni di incontro e di formazione,
-funge da contatto con l’ Ufficio protezione della natura e anima il gruppo.
+1Il coordinamento delle attività su scala regionale può essere assunto da una
+Art. 9[11]
+guardia designata dall'Ufficio natura e paesaggio.
+2Il coordinatore aiuta le guardie nell'esercizio dei loro compiti, crea occasioni di incontro e di
+formazione, funge da contatto con l'Ufficio natura e paesaggio e anima il gruppo.
 Fine del rapporto di servizio
-1
+1Il mancato rinnovo della tessera di legittimazione comporta la ﬁne del rapporto di
 Art. 10
-Il mancato rinnovo della tessera di legittimazione comporta la fine del rapporto di servizio.
-2
-Ogni guardia può interrompere il rapporto di servizio inoltrando le proprie dimissioni all’ Uﬃcio protezione
-della natura. Il Dipartimento ratifica le dimissioni.
-3
-La guardia che non adempie coscienziosamente ai propri doveri o che contravviene alle disposizioni di
-legge e di regolamento può essere sospesa dalle sue funzioni dall’ Uﬃcio protezione della natura e
-destituita dal Dipartimento.
-4
-La cessazione del rapporto di servizio comporta l’ obbligo di restituzione della tessera di legittimazione e
-delle buste affrancate per la corrispondenza.
+servizio.
+2Ogni
+guardia può interrompere il rapporto di servizio inoltrando le proprie dimissioni
+all'Ufficio natura e paesaggio. Il Dipartimento ratifica le dimissioni.[12]
+3La guardia che non adempie coscienziosamente ai propri doveri o che contravviene alle
+disposizioni di Legge e di regolamento può essere sospesa dalle sue funzioni dall'Uﬃcio natura
+e paesaggio e destituita dal Dipartimento.[13]
+4La cessazione del rapporto di servizio comporta l'obbligo di restituzione della tessera di
+legittimazione e delle buste affrancate per la corrispondenza.
 Entrata in vigore
-1
+1Il presente regolamento entra in vigore con la sua pubblicazione nel Bollettino
 Art. 11
-Il presente regolamento entra in vigore con la sua pubblicazione nel Bollettino uﬃciale delle
-leggi e degli atti esecutivi.1)
-2
-È abrogato il regolamento sulle guardie volontarie della natura e del paesaggio del 21 giugno 1983.
-
+ufficiale delle leggi e degli atti esecutivi.[14]
+2È abrogato il regolamento sulle guardie volontarie della natura e del paesaggio del 21 giugno
+1983.
 Pubblicato nel BU 2003, 227.
 
-Note:
-1)
+[1] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[2] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[3] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
 
-Entrata in vigore: 4 luglio 2003 - BU 2003, 227.
+[4] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[5] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[6] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[7] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[8] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[9] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[10] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[11] Art. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[12] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[13] Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 180.
+[14] Entrata in vigore: 4 luglio 2003 - BU 2003, 227.
