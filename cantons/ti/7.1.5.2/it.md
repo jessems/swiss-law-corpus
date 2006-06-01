@@ -1,90 +1,101 @@
 ---
 jurisdiction: "TI"
 number: "7.1.5.2"
-title: "Regolamento per gli esami di tecnico qualificato ai sensi dell’ art. 8 LALPT e degli articoli da 3 a 6 RLALPT"
+title: "Regolamento per gli esami di tecnico qualificato ai sensi dell’art. 8 LALPT e degli articoli da 3 a 6 RLALPT"
 lang: "it"
-version: "1995-09-08"
-source: "https://www.lexfind.ch/tolv/110121/it"
+version: "2006-06-02"
+source: "https://www.lexfind.ch/tolv/110135/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20616"
 format: "pdf"
 ---
 
+7.1.5.2: R per gli esami di tecnico qualiﬁcato ai sensi dell’art. 8 LALPT e degli articoli da 3 a 6 RLALPT - 13
+aprile 1994
+
 7.1.5.2
 Regolamento
-per gli esami di tecnico qualificato ai sensi dell’ art. 8 LALPT
+per gli esami di tecnico qualificato ai sensi dell’art. 8 LALPT
 e degli articoli da 3 a 6 RLALPT
 (del 13 aprile 1994)
 IL CONSIGLIO DI STATO
-DELLA REPUBBLICA E CANTONE DEL TICINO
-richiamata la Legge cantonale d’ applicazione della legge federale sulla pianiﬁcazione del territorio del 23
-maggio 1990, in particolare l’ articolo 8;
+DELLA REPUBBLICA E CANTONE TICINO
+richiamata la Legge cantonale d’applicazione della legge federale sulla pianiﬁcazione del territorio del 23
+maggio 1990, in particolare l’articolo 8;
 richiamato il Regolamento della legge cantonale di applicazione della legge federale sulla pianiﬁcazione del
 territorio del 29 gennaio 1991, in particolare gli articoli 3, 4, 5 e 6,
 d e c r e t a :
-Avviso d’ esame
+Avviso d’esame
 Art. 1
-Le sessioni d’ esame per l’ abilitazione cantonale di tecnico qualiﬁcato ai sensi dell’ art. 8 LALPT
-sono annunciate con almeno 3 mesi d’ anticipo sul Foglio Ufficiale e agli interessati noti.
+Le sessioni d’esame per l’abilitazione cantonale di tecnico qualiﬁcato ai sensi dell’art. 8 LALPT
+sono annunciate con almeno 3 mesi d’anticipo sul Foglio Ufficiale e agli interessati noti.
 Iscrizione
-1I/le candidati/e devono annunciarsi in forma scritta presso il Segretariato della Commissione d’
 Art. 2
-esame, Divisione della pianificazione territoriale, Viale S. Franscini 17, 6500 Bellinzona.
-2Con l’ iscrizione i/le candidati/e devono indicare il tema di pianiﬁcazione locale all’ elaborazione del quale
-hanno partecipato attivamente, che presenteranno durante l’ esame pratico, e allegare un elenco dei lavori
-di pianificazione che costituiscono il loro bagaglio di esperienza pratica.1)
-3Contemporaneamente i/le candidati/e devono versare una tassa d’ esame di fr. 300.--.
-4L’ ammissione deﬁnitiva all’ esame è decisa dalla Commissione d’ esame a seguito di un colloquio
+
+1
+
+I/le candidati/e devono annunciarsi in forma scritta presso il Segretariato della Commissione
+[1]
+d’esame, Divisione dello sviluppo territoriale e della mobilità.
+2Con l’iscrizione i/le candidati/e devono indicare il tema di pianiﬁcazione locale all’elaborazione del quale
+hanno partecipato attivamente, che presenteranno durante l’esame pratico, e allegare un elenco dei lavori
+[2]
+di pianificazione che costituiscono il loro bagaglio di esperienza pratica.
+3Contemporaneamente i/le candidati/e devono versare una tassa d’esame di fr. 300.--.
+4L’ammissione deﬁnitiva all’esame è decisa dalla Commissione d’esame a seguito di un colloquio
 preliminare con una delegazione della stessa, la quale veriﬁca in particolare se i requisiti di cui al cpv. 2
-sono sufficienti.2)
+[3]
+sono sufficienti.
+
 Luogo
+[4]
 Art. 3
-Le sessioni d’ esame hanno luogo a Bellinzona, presso la sede della Sezione della pianiﬁcazione
-urbanistica.
+territoriale.
 Svolgimento
 Art. 4
 mezza.
 
-La prova d’ esame, che avviene in forma orale ed in lingua italiana, ha la durata di circa un’ ora e
+Le sessioni d’esame hanno luogo a Bellinzona, presso la sede della Sezione dello sviluppo
 
-Prova d’ esame
+La prova d’esame, che avviene in forma orale ed in lingua italiana, ha la durata di circa un’ora e
+
+Prova d’esame
 a) conoscenze teoriche
-1Nel corso della prima parte dell’ esame, il/la candidato/a deve rispondere alle domande
+1Nel corso della prima parte dell’esame, il/la candidato/a deve rispondere alle domande
 Art. 5
 formulate dai Commissari.
 2Le domande riguardano aspetti tecnici e giuridici della pianiﬁcazione del territorio, oltre a quelle basilari
 nozioni interdisciplinari indispensabili per operare in modo indipendente (Allegato 1 al Regolamento).
 b) esame pratico
-1Nella seconda parte dell’ esame il/la candidato/a deve esporre il tema pratico prescelto.
+1Nella seconda parte dell’esame il/la candidato/a deve esporre il tema pratico prescelto.
 Art. 6
 2La parte espositiva può durare 20 minuti al massimo, dopo di che il/la candidato/a è chiamato/a a
-rispondere a domande dei membri della Commissione sul tema presentato. Sarà posto l’ accento sull’
-argomentazione a sostegno delle proposte pianificatorie e sulla forma dell’ esposizione.
+rispondere a domande dei membri della Commissione sul tema presentato. Sarà posto l’accento
+sull’argomentazione a sostegno delle proposte pianificatorie e sulla forma dell’esposizione.
 3Il/la candidato/a può avvalersi di supporti didattici quali piani originali o “lucidi” per retroproiettore.
-4All’ inizio dell’ esame il/la candidato/a deve consegnare ai membri della Commissione la scaletta della
+4All’inizio dell’esame il/la candidato/a deve consegnare ai membri della Commissione la scaletta della
 relazione.
 Verbale
 Art. 7
 
-La Commissione redige un verbale riassuntivo di ogni prova d’ esame.
+La Commissione redige un verbale riassuntivo di ogni prova d’esame.
 
-Esito dell’ esame e validità
-1La Commissione esprime il proprio giudizio sull’ esito della prova all’ intenzione del Consiglio di
+Esito dell’esame e validità
+1La Commissione esprime il proprio giudizio sull’esito della prova all’intenzione del Consiglio di
 Art. 8
-
 Stato, il quale lo comunica al/alla candidato/a.
-2L’ abilitazione cantonale di tecnico qualificato ha validità illimitata. È riservato l’ art. 3 cpv. 3 del RLALPT.
+2L’abilitazione cantonale di tecnico qualificato ha validità illimitata. È riservato l’art. 3 cpv. 3 del RLALPT.
 Ripetizione della prova
-1È possibile ripetere al massimo una volta una prova d’ esame risultata insufficiente.
+1È possibile ripetere al massimo una volta una prova d’esame risultata insufficiente.
 Art. 9
 2La ripetizione può avvenire nella sessione successiva.
 Entrata in vigore
 Art. 10
 Il presente Regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra immediatamente in vigore.3)
-
+[5]
+entra immediatamente in vigore.
 Allegato 1
 (art. 5)
-Contenuto della prova d’ esame
+Contenuto della prova d’esame
 1.
 Esame teorico
 a.
@@ -112,15 +123,14 @@ La scelta del tema va comunicata con l’atto d’iscrizione all’esame.
 
 Pubblicato nel BU 1994, 118.
 
-Note:
-1)
+[1]
+[2]
+[3]
+[4]
+[5]
 
-Cpv. modificato dal R 6.9.1995; in vigore dall’ 8.9.1995 - BU 1995, 460.
-
-2)
-
-Cpv. introdotto dal R 6.9.1995; in vigore dall’ 8.9.1995 - BU 1995, 460.
-
-3)
-
+Cpv. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 179.
+Cpv. modificato dal R 6.9.1995; in vigore dall’8.9.1995 - BU 1995, 460.
+Cpv. introdotto dal R 6.9.1995; in vigore dall’8.9.1995 - BU 1995, 460.
+Art. modificato dal R 30.5.2006; in vigore dal 2.6.2006 - BU 2006, 179.
 Entrata in vigore: 19 aprile 1994 - BU 1994, 118.
