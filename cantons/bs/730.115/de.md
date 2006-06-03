@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/19212/de"
+version: "2006-06-04"
+source: "https://www.lexfind.ch/tolv/19214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "pdf"
 ---
@@ -34,91 +34,89 @@ II. Bauaufsicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 6
 
+III. Delegation der Zuständigkeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+6
+
 2. Kapitel: Arten der Bewilligungsverfahren . . . . . . . . . . . . . . . . . . . . . . . . .
 
-6
+7
 
-I. Vorabklärungsverfahren (§ 32 BPV) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+I. Generelle Baubegehren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-6
+7
 
 II. Ordentliches Bewilligungsverfahren (§ 30 BPV) . . . . . . . . . . . . . . . . . . . .
 1. Zulassungsverfahren (§ 40 BPV) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Einspracheverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-6
 7
-7
+8
+8
 
 III. Vereinfachtes Bewilligungsverfahren (§ 31 BPV) . . . . . . . . . . . . . . . . . . .
 1. Verfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Bauvorhaben im vereinfachten Bewilligungsverfahren . . . . . . . . . . . . . .
 
-7
-7
-7
+8
+8
+9
 
 IV. Meldeverfahren (§ 27 BPV) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-8
+10
 
 V. Bewilligungsfreie Bauten und Anlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-8
+11
 
 3. Kapitel: Baubewilligungsverfahren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-9
+12
 
 1. Abschnitt: Verfahrensbeteiligte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-9
+12
 
 I. Bauherrschaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-9
+12
 
 II. Projektverfasserin und Projektverfasser . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-9
+12
 
 III. Verantwortliche Fachperson . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10
+13
 
 IV. Grundeigentümerschaft . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10
+13
 
 2. Abschnitt: Verfahren der Baubewilligung . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10
+13
 
 I. Arten der Formulare . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10
+13
 
 II. Anzahl Gesuchsunterlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-10
-
-III. Notwendige Angaben und Unterlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1. Formular und Unterschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-a) Formular: Originale und Kopien . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-b) Notwendige Unterschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-11
-11
-11
-11
+13
 
 1
-1. 1. 2004 66
+1. 10. 2006 74
 
 730.115
 
 Hochbauten
 
+III. Notwendige Angaben und Unterlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+1. Formular und Unterschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+a) Formular: Originale und Kopien . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+b) Notwendige Unterschriften . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Situationsplan . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 a) Visierter Grundbuchplanauszug . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 b) Kopie des Situationsplanes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -133,41 +131,45 @@ d) Ausführungspläne . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 e) Statiknachweis, Erdbebenvorsorge . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 f) Anträge auf Ausnahmebewilligung (§ 80 BPG und § 25 BPV) . . . . . . .
 
-11
-11
-12
-12
-12
-12
-12
-12
-12
-13
-13
-13
-13
+14
+14
+14
+14
+14
+14
+15
+15
+15
+15
+15
+15
+15
+16
+16
+16
+16
 
 IV. Formvorschriften für Pläne . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-13
+16
 
 1. Format und Beschriftung der Pläne . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Darstellung der Bauteile in Plänen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 3. Notwendige Angaben in Plänen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-13
-14
-14
+16
+17
+17
 
 V. Einspracheverfahren und Publikation . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Publikation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Inhalt der Publikation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 3. Hinweisschild . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-14
-14
-15
-15
+18
+18
+18
+18
 
 VI. Akteneinsicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Während der Einsprachefrist . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -175,19 +177,19 @@ VI. Akteneinsicht . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 3. Akteneinsicht bei nicht publizierten Baubegehren . . . . . . . . . . . . . . . . . .
 4. Akteneinsicht in archivierte Bauakten . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-15
-15
-16
-16
-16
+19
+19
+19
+19
+20
 
 VII. Prüfung der Baubegehren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Zwischenberichte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Modell oder Aussteckung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-16
-16
-17
+20
+20
+20
 
 VIII. Bauentscheid und Einspracheentscheid . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Inhalt des Bauentscheides . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -198,26 +200,32 @@ b) Einspracheentscheid . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 4. Wirkung des Bauentscheides . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 5. Dauer der Gültigkeit des Bauentscheides . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-17
-17
-17
-17
-17
-18
-18
-18
+21
+21
+21
+21
+21
+21
+22
+22
 
 IX. Verlängerungen der Gültigkeitsdauer von Bauentscheiden . . . . . . . . . . .
 
-18
+22
 
 X. Verlängerungen von Provisorien . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-19
+22
+
+2
+
+Bau- und PlanungsV: Ausführungsbestimmungen
+
+730.115
 
 3. Abschnitt: Verfahren der Bauausführung . . . . . . . . . . . . . . . . . . . . . . . . .
 
-19
+23
 
 I. Ausführung der Bauten und Anlagen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Baubeginn und Abbrucharbeiten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -227,84 +235,76 @@ I. Ausführung der Bauten und Anlagen . . . . . . . . . . . . . . . . . . . . . 
 a) Baubeginn . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 b) Vollendung des Rohbaues . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 c) Vollendung der Baute oder Anlage . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-
-19
-19
-19
-19
-19
-19
-20
-20
-
-2
-
-Bau- und PlanungsV: Ausführungsbestimmungen
-
-730.115
-
 5. Absteckungen, Schnurgerüstkontrollen und Grenzangaben . . . . . . . . . .
 a) Grenzangaben des Grundbuch- und Vermessungsamtes . . . . . . . . . . .
 b) Absteckungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 c) Kontrollen des Grundbuch- und Vermessungsamtes . . . . . . . . . . . . . .
 
-20
-20
-20
-20
+23
+23
+23
+23
+23
+23
+23
+23
+24
+24
+24
+24
 
 II. Abnahmen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1. Durchführung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Freigabe . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-21
-21
-21
+25
+25
+25
 
 4. Kapitel: Definition materieller Vorschriften . . . . . . . . . . . . . . . . . . . . . . . .
 
-21
+25
 
 1. Abschnitt: Bebauung: Messung der Wandhöhe, natürlicher Boden . . . .
 
-21
+25
 
 2. Abschnitt: Reklamen: Eigen- und Fremdreklamen (§ 18 BPV) . . . . . . .
 
-22
+26
 
 3. Abschnitt: Bauweise und Ausstattung: Sicherheit . . . . . . . . . . . . . . . . . . .
 
-22
+26
 
 Anhang 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-23
+27
 
 Delegation der Kompetenz zur Bewilligung von Ausnahmen und zu weiteren Entscheiden (§ 25 Abs. 2 Bau- und Planungsverordnung) . . . . . . . . . .
 
-23
+27
 
 1. Abschnitt: Bau- und Planungsgesetz . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2. Abschnitt: Bau- und Planungsverordnung . . . . . . . . . . . . . . . . . . . . . . . . .
 3. Abschnitt: Bebauungspläne . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 4. Abschnitt: Parkplatzverordnung . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-23
-23
-24
-24
+27
+27
+28
+28
 
 Anhang 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-25
+29
 
 Folgende Vorhaben erfordern ein Kanalisationsbegehren . . . . . . . . . . . . . .
 
-25
+29
 
 3
-1. 1. 2004 66
+1. 10. 2006 74
 
 Bau- und PlanungsV: Ausführungsbestimmungen
 
@@ -343,8 +343,12 @@ g) es nimmt die Bauten und Anlagen zusammen mit den mitwirkenden Behörden ab, v
 Das Bauinspektorat verfügt, soweit es nach der Bau- und Planungsverordnung oder anderer Vorschrift dazu ermächtigt ist. Darüber hinaus hat das Baudepartement dem Bauinspektorat die Entscheidbefugnis in allen Fällen gemäss der Aufstellung in Anhang 1 delegiert (§ 25
 Abs. 2 BPV).
 
+1)
+
+SG 730.110.
+
 5
-1. 1. 2004 66
+1. 10. 2006 74
 
 730.115
 
@@ -354,6 +358,26 @@ ii. bauaufsicht
 § 3. Das Bauinspektorat überwacht die bestehenden Bauten und Anlagen mit Bezug auf deren Sicherheit und auf die Einhaltung der Baugesetzgebung. Es geht dabei Reklamationen Dritter im Zusammenhang mit dem baulichen Zustand von Bauten und Anlagen nach oder
 wird aufgrund eigener Kenntnisse und Feststellungen tätig.
 § 4. Das Bauinspektorat kontrolliert bei Veränderungen von Parzellen, ob die baurechtlichen Vorschriften eingehalten sind (§ 152 BPG).
+
+iii. delegation der zuständigkeit2)
+§ 4a.2) Das Bauinspektorat leitet das Verfahren für alle Vorhaben,
+welche auf Privatparzellen ausgeführt werden sollen oder welche bei
+Beanspruchung der Allmend der Nutzung der Privatparzellen dienen.
+2
+Die Zuständigkeit für alle Vorhaben, welche die Allmend beanspruchen oder welche bei Beanspruchung von Privatparzellen der Nutzung
+der Allmend dienen, wird an das Tiefbauamt delegiert (§ 34 Abs. 3
+BPV).
+
+2)
+
+6
+
+§ 4a samt III. Titel eingefügt durch Beschluss des Bauinspektorates vom 22. 5.
+2006 (wirksam seit 4. 6. 2006).
+
+Bau- und PlanungsV: Ausführungsbestimmungen
+
+730.115
 
 2. Kapitel: Arten der Bewilligungsverfahren
 § 5. Das Bauinspektorat führt entsprechend den Bauvorhaben die
@@ -365,26 +389,43 @@ c) vereinfachtes Bewilligungsverfahren (§ 31 BPV).
 Für kleinere Bauvorhaben ist das Meldeverfahren vorgesehen (§ 27
 BPV).
 
-i. vorabklärungsverfahren (§ 32 bpv)
-§ 6. Zur Abklärung von Grundsatzfragen oder wesentlichen Teilfragen für die Projektierung eines Vorhabens, dessen Realisierung eine
-Baubewilligung voraussetzt, kann ein Vorabklärungsverfahren durchgeführt werden.
+i. generelles baubegehren3)
+§ 6.3) Zur Abklärung von Grundsatzfragen oder wesentlichen Teilfragen für die Projektierung eines Vorhabens, dessen Realisierung eine
+Baubewilligung voraussetzt, kann ein generelles Baubegehren durchgeführt werden.
 2
-Das Vorabklärungsverfahren führt zu einem Vorentscheid, in dem
-die gestellten Fragen verbindlich beantwortet werden. Der Vorentscheid erlaubt noch keine Bauausführung, sondern dient nur als
-Grundlage für die weitere Projektierung des Vorhabens.
+Das generelle Baubegehren führt zu einem Vorentscheid, in dem die
+gestellten Fragen verbindlich beantwortet werden. Der Vorentscheid
+erlaubt noch keine Bauausführung, sondern dient nur als Grundlage
+für die weitere Projektierung des Vorhabens.
 3
 Mit Voranfragen können im Rahmen der Sprechstunden Auskünfte
 der Behörden eingeholt werden. Diese werden in der Regel mündlich
 erteilt.
 
 ii. ordentliches bewilligungsverfahren (§ 30 bpv)
-§ 7. Das ordentliche Bewilligungsverfahren besteht aus dem Prüfverfahren und dem Einspracheverfahren. Auf Anordnung des Bauinspektorates wird vorgängig ein Zulassungsverfahren durchgeführt.
+§ 7.4) Das ordentliche Bewilligungsverfahren besteht aus dem Prüfverfahren und dem Einspracheverfahren. Auf Anordnung des Bauinspektorates wird vorgängig ein Zulassungsverfahren durchgeführt.
+2
+Im ordentlichen Bewilligungsverfahren werden Bauten, Anlagen
+und Veränderungen, die wesentliche Aussenwirkungen entfalten,
+somit insbesondere die folgenden Vorhaben geprüft:
+a) Neu-, Auf- und Anbauten;
+b) Bauvorhaben, die einer Ausnahmebewilligung für das Bauen ausserhalb der Bauzone oder für die Beseitigung geschützter Vegetation bedürfen;
+c) der Abbruch von Häusern, die vorwiegend Wohnzwecken dienen,
+oder auf die das Denkmalschutzrecht Anwendung findet.
 
-6
+3)
 
-Bau- und PlanungsV: Ausführungsbestimmungen
+I. Titel vor § 6 sowie § 6 Abs. 1 und 2 in der Fassung des Beschlusses des Bauinspektorates vom 22. 5. 2006 (wirksam seit 4. 6. 2006).
+4)
+§ 7 Abs. 2 beigefügt durch Beschluss des Bauinspektorates vom 22. 5. 2006
+(wirksam seit 4. 6. 2006).
+
+7
+1. 10. 2006 74
 
 730.115
+
+Hochbauten
 
 1. Zulassungsverfahren (§ 40 BPV)
 § 8. Das Zulassungsverfahren dient der Abklärung von Grundsatzfragen oder wesentlichen Teilfragen, die für die Erteilung einer Bewilligung entscheidend sind. Es wird auf Anordnung des Bauinspektorates
@@ -412,56 +453,129 @@ Das Bauinspektorat verzichtet auf eine Publikation und auf ein Einspracheverfahr
 Interessen und keine Rechte Dritter berührt werden oder das schriftliche Einverständnis der zum Rekurs berechtigten Dritten vorliegt.
 3
 Eine Abnahme wird nur dann vorgenommen, wenn das Bauinspektorat dies im Bauentscheid ausdrücklich anordnet.
-2. Bauvorhaben im vereinfachten Bewilligungsverfahren
-§ 11. In Ergänzung zur Aufzählung in § 31 BPV werden insbesondere
-folgende Vorhaben im vereinfachten Bewilligungsverfahren geprüft:
-a) Velounterstände;
-b) Warenautomaten;
-c) Dachausbauten;
-d) Parkplätze;
-e) Wärmetechnische Gebäudesanierungen.
-
-7
-1. 1. 2004 66
-
-730.115
-
-Hochbauten
-
-iv. meldeverfahren (§ 27 bpv)
-§ 12. Bei Vorhaben, die der Meldepflicht unterstehen, prüft das Bauinspektorat, ob die Voraussetzungen für ein Meldeverfahren vorliegen.
-Das Meldeverfahren wird abgeschlossen mit
-a) der schriftlichen Mitteilung, dass dem Vorhaben nichts entgegenstehe;
-b) einer gleichlautenden Verfügung, in der Bedingungen und Auflagen festgesetzt werden;
-c) der Verfügung, dass die Voraussetzungen für das Meldeverfahren
-nicht erfüllt seien und für das Vorhaben ein Baubegehren einzureichen sei;
-d) der Verfügung, dass die Ausführung des Vorhabens verboten wird.
-2
-Vorhaben in der Stadt- und Dorfbild-Schutzzone sowie an Objekten
-im Denkmalverzeichnis werden der Basler Denkmalpflege, solche in
-der Stadt- und Dorfbild-Schonzone der Stadtbildkommission zur
-Kenntnis gebracht.
-3
-Als Provisorien gemäss § 27 Abs. 1 lit. b BPV gelten Vorhaben, die
-einmalig für die Dauer von maximal 6 Monaten erstellt werden. Bei
-einer Wiederholung ist ein entsprechendes Baubegehren einzureichen.
-4
-Zur ortsüblichen Gartengestaltung gemäss § 27 Abs. 1 lit. i BPV gehören auch Kinderspielgeräte, Plastiken und Kunstwerke, sofern sie
-das ortsübliche Mass nicht übersteigen.
-
-v. bewilligungsfreie bauten und anlagen
-§ 13. In Ergänzung zur Aufzählung in § 28 BPV sind die nachfolgenden Vorhaben bewilligungsfrei:
-a) Aufzüge und Hebezeuge im Innern von Gebäuden;
-b) der Einbau von Haushaltapparaten sowie Inneneinrichtungen
-nicht gewerblicher Art;
-c) Empfangsantennen;
-d) Fahnenmasten (nicht zu Reklamezwecken).
 
 8
 
 Bau- und PlanungsV: Ausführungsbestimmungen
 
 730.115
+
+2. Bauvorhaben im vereinfachten Bewilligungsverfahren
+§ 11.5) Im vereinfachten Bewilligungsverfahren werden Vorhaben
+ohne wesentliche Aussenwirkungen, somit insbesondere die folgenden
+Vorhaben geprüft:
+a) Bauten, Anlagen und Veränderungen innerhalb bestehender oder
+bewilligter Baukuben, wie Dachausbauten oder Änderung der
+Raumaufteilung;
+b) Veränderungen des Gebäudegrundrisses und des Baukubus durch
+vereinzelte Vordächer, Balkone, Nischen, Vor- und Rücksprünge,
+Aussenkamine, Lukarnen, Gauben, Dacheinschnitte und kleine
+technische Dachaufbauten;
+c) Veränderung oder Erstellung einzelner Fenster und Türen in der
+Fassade oder im Dach;
+d) Wärmetechnische Gebäudesanierungen;
+e) Zweckentfremdung einzelner Wohnungen;
+f) Freistehende Reklamen bis zu 1 m2 und an Gebäuden angebrachte
+Reklamen bis zu 12 m2;
+g) Offene, nicht gewerbliche Schwimmbäder;
+h) Stützmauern und Einfriedungsmauern über 1,20 m Höhe;
+i) Velounterstände und Kleinbauten in Vorgärten;
+k) Aushub und Terrainveränderungen bis 100 m2 und 1 m Höhe in
+Baumschutzgebieten.
+
+5)
+
+§§ 11, 12, 13, 44 und 54 in der Fassung des Beschlusses des Bauinspektorates
+vom 22. 5. 2006 (wirksam seit 4. 6. 2006).
+
+9
+1. 10. 2006 74
+
+730.115
+
+Hochbauten
+
+iv. meldeverfahren (§ 27 bpv)
+§ 12.6) Für folgende Vorhaben genügt eine Meldung an das Bauinspektorat:
+a) Beseitigung von Bauten und Anlagen, die nicht Gebäude oder
+Gebäudeteile sind;
+b) Geringfügige bauliche Änderungen im Gebäudeinneren, welche
+nicht zu einer Gefährdung der Brandsicherheit führen;
+c) Unterhaltsarbeiten an Fassaden, Fenstern, Türen und Dächern in
+der Stadt- und Dorfbild-Schutz- und Schonzone sowie an im
+Denkmalverzeichnis eingetragenen Bauten;
+d) Stützmauern und Einfriedungsmauern bis 1,20 m Höhe, die innerhalb des Baugebiets, jedoch nicht an Strassen und Wegen und nicht
+in Baumschutzgebieten liegen;
+e) Einfriedungen und Zäune innerhalb des Baugebiets, sofern nicht
+mehr als 40 cm hohe Mauern erstellt werden;
+f) Gartenhäuser, Geräteschuppen und Velounterstände bis zu einer
+Grundfläche von 10 m2 innerhalb des Baugebiets oder innerhalb
+bewilligter Familiengartenareale;
+g) Die einmalige Errichtung von Provisorien von weniger als 6 Monaten Dauer innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale;
+h) Das einmalige Erstellen von freistehenden Reklamen bis zu 1 m2
+und an Gebäuden angebrachten Reklamen bis zu 12 m2 für die maximale Dauer von 6 Monaten.
+2
+Bei Vorhaben, die der Meldepflicht unterstehen, prüft das Bauinspektorat, ob die Voraussetzungen für ein Meldeverfahren vorliegen.
+Das Meldeverfahren wird abgeschlossen mit
+a) der schriftlichen Mitteilung, dass dem Vorhaben nichts entgegenstehe;
+b) einer gleichlautenden Verfügung, in der Bedingungen und Auflagen festgesetzt werden;
+c) der Verfügung, dass die Voraussetzungen für das Meldeverfahren
+nicht erfüllt seien und für das Vorhaben ein Baubegehren einzureichen sei;
+d) der Verfügung, dass die Ausführung des Vorhabens verboten wird.
+3
+Die Meldeformulare sind dem Bauinspektorat einzureichen. Sind
+die Voraussetzungen des Meldeverfahrens erfüllt, werden Vorhaben in
+der Stadt- und Dorfbild-Schutzzone sowie an Objekten im Denkmalverzeichnis der Basler Denkmalpflege, solche in der Stadt- und Dorfbild-Schonzone der zuständigen Stadt- oder Ortsbildkommission zur
+direkten Erledigung zugewiesen.
+
+6)
+
+§ 12: Siehe Fussnote 5.
+
+10
+
+Bau- und PlanungsV: Ausführungsbestimmungen
+
+730.115
+
+v. bewilligungsfreie bauten und anlagen
+§ 13.7) Die nachfolgenden Vorhaben sind ohne Baubewilligung und
+Meldung an das Bauinspektorat zulässig:
+a) Firmenaufschriften und Eigenreklamen bis zu einer Fläche von
+0,50 m2 je Betrieb in den mit Ziffern bezeichneten Zonen und in
+der Zone für Nutzungen im öffentlichen Interesse;
+b) Sonnenkollektoren, welche den Richtlinien des Baudepartements
+entsprechen;
+c) Von den IWB auszuführende oder genehmigte Hausinstallationen
+sowie der Einbau von Haushaltapparaten und Inneneinrichtungen
+nicht gewerblicher Art;
+d) Aufzüge und Hebezeuge im Innern von Gebäuden;
+e) Empfangsantennen;
+f) Baubaracken, Bauplatzinstallationen, Baureklametafeln und Reklamen an Baugerüsten für die Dauer der Bauausführung;
+g) Nach aussen nicht in Erscheinung tretende Leitungen für Wasser
+und Energie und zur fernmeldetechnischen Übertragung von Information und von Radio- und Fernsehprogrammen;
+h) Beläge, Entwässerungen und Beleuchtungsanlagen von Strassen,
+Wegen und Plätzen;
+i) Kleinere Einbauten auf Strassen wie Schutzinseln und Verkehrsteiler, die den Strassenverkehr und den Zugang zu angrenzenden
+Liegenschaften nicht wesentlich erschweren;
+k) Trottoirabsenkungen und Trottoirüberfahrten;
+l) Bojen und Erdanker;
+m) Aushub und Terrainveränderungen bis 100 m2 oder 1,00 m Höhe;
+n) Ortsübliche Gartengestaltungen mit geringfügigen Terrainveränderungen, Wegen, Treppen, Brunnen, Sitzplätzen, Pergolen, Gartencheminées, Kinderspielgeräten, Sandkästen, Planschbecken,
+Plastiken und Kunstwerken;
+o) Kleinstbauten bis 1,00 m3 Rauminhalt;
+p) Fahnenmasten und Fahnen.
+
+7)
+
+§ 13: Siehe Fussnote 5.
+
+11
+1. 10. 2006 74
+
+730.115
+
+Hochbauten
 
 3. Kapitel: Baubewilligungsverfahren
 1. Abschnitt: Verfahrensbeteiligte
@@ -492,12 +606,11 @@ Bei einem Wechsel während des Bewilligungsverfahrens hat die neue
 Projektverfasserin oder der neue Projektverfasser das Baubegehrensformular sowie die Eingabepläne zu unterzeichnen. Ab dem Zeitpunkt
 der Unterschrift geht die damit verbundene Verantwortung auf die unterzeichnete Person über.
 
-9
-1. 1. 2004 66
+12
+
+Bau- und PlanungsV: Ausführungsbestimmungen
 
 730.115
-
-Hochbauten
 
 iii. verantwortliche fachperson
 § 16. Die Bauarbeiten sind durch eine einzige verantwortliche Fachperson zu leiten (§ 57 BPV). Die verantwortliche Fachperson trägt die
@@ -536,11 +649,12 @@ Zum Beschleunigen des Baubewilligungsverfahrens können in Absprache mit dem Bau
 Bei komplizierten Bauvorhaben, insbesondere solche mit Umweltverträglichkeitsprüfung, ist die Anzahl Gesuchsexemplare sowie der
 weiteren Unterlagen mit dem Bauinspektorat abzusprechen.
 
-10
-
-Bau- und PlanungsV: Ausführungsbestimmungen
+13
+1. 10. 2006 74
 
 730.115
+
+Hochbauten
 
 iii. notwendige angaben und unterlagen
 1. Formular und Unterschriften
@@ -551,11 +665,11 @@ in allen Gesuchsdossiers müssen vollständig ausgefüllt und unterzeichnet sein
 Ein Gesuchsdossier muss das Originalformular, einen Grundbuchplanauszug sowie die Pläne und Beilagen mit Originalunterschriften
 enthalten. Für die weiteren Gesuchsdossiers können Kopien verwendet werden.
 b) Notwendige Unterschriften
-§ 21. Das amtliche Formular ist von der Grundeigentümerschaft, der
-Bauherrschaft und der Projektverfasserin oder dem Projektverfasser,
-sämtliche weiteren Unterlagen müssen von der Bauherrschaft und der
-Projektverfasserin oder dem Projektverfasser unterzeichnet sein. Auf
-schriftliches Gesuch hin kann das Bauinspektorat Ausnahmen, namentlich für generelle Baubegehren, gewähren.
+§ 21.8) Das amtliche Formular ist von der Grundeigentümerschaft,
+der Bauherrschaft und der Projektverfasserin oder dem Projektverfasser, sämtliche weiteren Unterlagen müssen von der Projektverfasserin
+oder dem Projektverfasser unterzeichnet sein. Auf schriftliches Gesuch
+hin kann das Bauinspektorat Ausnahmen, namentlich für generelle
+Baubegehren, gewähren. Das Meldeformular ist nur von der Bauherrschaft zu unterzeichnen.
 2
 Besitzt die Bauherrschaft ein Baurecht an einem Grundstück, so ist
 die Unterschrift der Grundeigentümerschaft nicht erforderlich.
@@ -574,12 +688,16 @@ verzichten, wenn ein solcher für die Behandlung des Baubegehrens
 nicht notwendig ist. In diesen Fällen ist ein beliebiger Situationsplan
 beizulegen.
 
-11
-1. 1. 2004 66
+8)
+
+§ 21 Abs. 1 in der Fassung des Beschlusses des Bauinspektorates vom 22. 5.
+2006 (wirksam seit 4. 6. 2006).
+
+14
+
+Bau- und PlanungsV: Ausführungsbestimmungen
 
 730.115
-
-Hochbauten
 
 b) Kopie des Situationsplanes
 § 23. Jedes Gesuchsdossier muss eine Kopie des Situationsplanes enthalten, auf welchem das projektierte Bauvorhaben eingezeichnet und
@@ -620,11 +738,12 @@ b) Kanalisationsbegehren
 § 28. In den Fällen gemäss Anhang 2 ist dem Bauinspektorat zusammen mit dem Baubegehren ein Kanalisationsbegehren mit sämtlichen
 dafür notwendigen Unterlagen einzureichen.
 
-12
-
-Bau- und PlanungsV: Ausführungsbestimmungen
+15
+1. 10. 2006 74
 
 730.115
+
+Hochbauten
 
 c) Grundbuchauszüge und Zustimmung Berechtigter
 § 29. Wenn sich ein Bauvorhaben im Bereich einer Servitut oder
@@ -663,12 +782,11 @@ Ausführungspläne und andere Pläne, die nach der Bewilligung eines
 Bauvorhabens eingereicht werden, sind zusätzlich mit der Nummer
 und dem Datum des Bauentscheides zu bezeichnen.
 
-13
-1. 1. 2004 66
+16
+
+Bau- und PlanungsV: Ausführungsbestimmungen
 
 730.115
-
-Hochbauten
 
 2. Darstellung der Bauteile in Plänen
 § 34. Die Eingabepläne sind gemäss der SIA-Norm 400 darzustellen.
@@ -710,20 +828,19 @@ Umgebungsgestaltung (Wege, Parkplätze, Grünflächen) einzutragen.
 Für die Umgebungsgestaltung (Wege, Parkplätze, Grünflächen)
 kann auch ein separater Plan eingereicht werden.
 
-v. einspracheverfahren und publikation
-1. Publikation
-§ 37. Das Bauinspektorat publiziert die Baubegehren im Kantonsblatt, in der Basler Zeitung sowie im Internet. Bauvorhaben in den
-Landgemeinden werden zusätzlich in der Riehener Zeitung publiziert.
-2
-Massgeblich für die Dauer der Einsprachefrist ist die Publikation im
-Kantonsblatt.
-
-14
-
-Bau- und PlanungsV: Ausführungsbestimmungen
+17
+1. 10. 2006 74
 
 730.115
 
+Hochbauten
+
+v. einspracheverfahren und publikation
+1. Publikation
+§ 37.9) Das Bauinspektorat publiziert die Baubegehren im Kantonsblatt und im Internet.
+2
+Massgeblich für die Dauer der Einsprachefrist ist die Publikation im
+Kantonsblatt.
 2. Inhalt der Publikation
 § 38. Der Text der Publikation enthält folgende Bestandteile:
 a) Strasse und Hausnummer sowie Sektion und Parzellennummer;
@@ -747,6 +864,17 @@ Das Hinweisschild wird strassenseitig an der Adresse des Gebäudes
 angebracht, das vom publikationspflichtigen Bauvorhaben betroffen
 ist.
 
+9)
+
+§ 37 Abs. 1 in der Fassung des Beschlusses des Bauinspektorates vom 12. 7.
+2006 (wirksam seit 21. 5. 2006; publiziert am 19. 7. 2006).
+
+18
+
+Bau- und PlanungsV: Ausführungsbestimmungen
+
+730.115
+
 vi. akteneinsicht
 1. Während der Einsprachefrist
 § 41. Während der Einsprachefrist liegen die Akten am Schalter des
@@ -756,14 +884,6 @@ nehmen.
 Während der Einsprachefrist können auf Verlangen von allen aufliegenden Unterlagen und Plänen Kopien im Format A4 oder A3 abgegeben werden. Kopien in Sonderformaten werden nicht erstellt. Einzelne
 Kopien werden sofort erstellt und sind bar zu bezahlen. Umfangreiche
 Kopien erfolgen auf Bestellung und werden gegen Rechnung verschickt.
-
-15
-1. 1. 2004 66
-
-730.115
-
-Hochbauten
-
 2. Nach Ablauf der Einsprachefrist
 § 42. Nach Ablauf der Einsprachefrist haben die Verfahrensbeteiligten sowie die Einsprecherinnen und Einsprecher Anspruch auf Akteneinsicht. In die Stellungnahmen der mitwirkenden Behörden ist vor
 dem Entscheid nur den Verfahrensbeteiligten Einsicht zu geben. Kopien sind wie während der Auflagefrist möglich.
@@ -779,8 +899,27 @@ der Unterlagen in ein publiziertes und ein nicht publiziertes Baubegehren vorzun
 Andere Personen haben anhand eines Gesuches ihr Interesse an der
 Akteneinsicht detailliert darzulegen. Über die Gesuche entscheidet
 das Bauinspektorat im Einzelfall.
+
+19
+1. 10. 2006 74
+
+730.115
+
+Hochbauten
+
 4. Akteneinsicht in archivierte Bauakten
-§ 44. Bezüglich Einsicht, Ausleihe und Kopien von archivierten Bauakten gilt die Verordnung betreffend Ausleihe von Bauakten2).
+§ 44.10) Die beim Bauinspektorat aufbewahrten Baupläne können
+von den Eigentümerinnen oder Eigentümern der Bauten und ihren Bevollmächtigten, Fassadenpläne auch von bauwilligen Nachbarinnen
+oder Nachbarn und ihren Architektinnen oder Architekten ausgeliehen oder eingesehen werden.
+2
+Die Ausleihe von Originalakten kann ohne Angabe von Gründen
+verweigert werden. In diesem Fall werden Kopien abgegeben.
+3
+Die Ausleihefrist beträgt in der Regel sechs Monate. Bei Bedarf sind
+die Akten vor Ablauf der Ausleihfrist innerhalb von fünf Tagen zurückzugeben, auf Verlangen Privater jedoch frühestens einen Monat nach
+der Ausleihe. Die Ausleihefrist kann auf Antrag verlängert werden.
+4
+Für verlorene und beschädigte Akten ist Schadenersatz zu leisten.
 
 vii. prüfung der baubegehren
 1. Zwischenberichte
@@ -791,23 +930,20 @@ kann das Bauinspektorat der Projektverfasserin oder dem Projektverfasser in eine
 Die Projektverfasserin oder der Projektverfasser hat das Baubegehren innerhalb von drei Monaten zu ergänzen resp. zu überarbeiten.
 Geht innerhalb dieser Frist keine Stellungnahme ein, entscheidet das
 Bauinspektorat über das Baubegehren.
-
-1)
-2)
-
-SG 730.110.
-SG 739.500.
-
-16
-
-Bau- und PlanungsV: Ausführungsbestimmungen
-
-730.115
-
 2. Modell oder Aussteckung
 § 46. Das Bauinspektorat kann von sich aus oder auf Antrag einer
 mitwirkenden Behörde verlangen, dass ein Modell eingereicht und je
 nach Bedeutung des Bauvorhabens eine Profilierung erstellt wird.
+
+10)
+
+20
+
+§ 44: Siehe Fussnote 5.
+
+Bau- und PlanungsV: Ausführungsbestimmungen
+
+730.115
 
 viii. bauentscheid und einspracheentscheid
 1. Inhalt des Bauentscheides
@@ -830,35 +966,38 @@ Erfolgt während des Baubewilligungsverfahrens ein Planaustausch
 vorgängig beantwortet.
 3. Zustellung der Entscheide
 a) Bauentscheid
-§ 49. Wenn die Bauherrschaft im Baubegehren nicht ausdrücklich
-anderes bestimmt, wird die Gebührenrechnung der Bauherrschaft mit
-einer Kopie des Bauentscheides zugestellt.
+§ 49.11) Der Bauentscheid wird der Projektverfasserin oder dem
+Projektverfasser mit einem vollständigen Gesuchsdossier und den
+Anzeigeformularen zugestellt, wenn die Bauherrschaft im Baubegehren nicht ausdrücklich anders bestimmt.
 2
-Ein vollständiges Gesuchsdossier wird der Projektverfasserin oder
-dem Projektverfasser mit dem Bauentscheid und den Anzeigeformularen zugestellt.
+Der Einzahlungsschein für die Gebührenrechnung wird der Bauherrschaft mit einer Kopie des Bauentscheides zugestellt, wenn die Bauherrschaft im Baubegehren nicht ausdrücklich anderes bestimmt.
 3
 Ein vollständiges Gesuchsdossier mit den Originalplänen und Unterlagen bleibt bei den Akten des Bauinspektorates.
 4
 Wird mit dem Bauentscheid auch ein Entscheid über die Mehrwertabgabe getroffen, so ist der Bauentscheid zusätzlich der Grundeigentümerschaft sowie allen Berechtigten von selbständigen und dauernden
 Baurechten am Grundstück zu eröffnen.
+b) Einspracheentscheid
+§ 50. Der Einspracheentscheid und eine Ausfertigung des Bauentscheides werden den Einsprecherinnen und Einsprechern grundsätzlich persönlich zugestellt. Der Versand erfolgt gleichzeitig mit dem
+Bauentscheid.
 
-17
-1. 1. 2004 66
+11)
+
+§ 49 Abs. 1 und 2 in der Fassung des Beschlusses des Bauinspektorates vom
+22. 5. 2006 (wirksam seit 4. 6. 2006).
+
+21
+1. 10. 2006 74
 
 730.115
 
 Hochbauten
 
-b) Einspracheentscheid
-§ 50. Der Einspracheentscheid und eine Ausfertigung des Bauentscheides werden den Einsprecherinnen und Einsprechern grundsätzlich persönlich zugestellt. Der Versand erfolgt gleichzeitig mit dem
-Bauentscheid.
 § 51. Gehen gegen ein Bauvorhaben mehr als zwanzig Einsprachen
 ein, so wird das Dispositiv des Entscheides über die Einsprache publiziert. Es gelten hierfür die für die Publikation von Bauvorhaben aufgestellten Bestimmungen. Ein Hinweis im Gelände erfolgt jedoch nicht.
 2
-Der vollständige Einspracheentscheid mit Begründung liegt zusammen mit dem Bauentscheiddossier beim Bauinspektorat während
-10 Tagen zur Einsicht auf. Allen Einsprecherinnen und Einsprechern
-ist bei der Einsichtnahme am Schalter kostenlos ein Exemplar der aufliegenden Einsprachebeantwortung sowie des Bauentscheides in
-Kopie abzugeben.
+Der Einspracheentscheid und eine Ausfertigung des Bauentscheides
+werden den Einsprecherinnen und Einsprechern zugestellt. Die Zustellung der Mitteilung muss nicht nachgewiesen werden; für den
+Fristenlauf massgeblich ist das Datum der Publikation.12)
 § 52. Einsprachen, die mehrere Unterschriften aufweisen, gelten als
 eine Einsprache. Die Einsprachebeantwortung erfolgt nur an die Erstunterzeichnerin oder den Erstunterzeichner.
 4. Wirkung des Bauentscheides
@@ -866,28 +1005,33 @@ eine Einsprache. Die Einsprachebeantwortung erfolgt nur an die Erstunterzeichner
 2
 Die Bewilligung gilt auch für spätere Berechtigte, wenn nicht ausdrücklich anderes bestimmt ist.
 5. Dauer der Gültigkeit des Bauentscheides
-§ 54. Die Baubewilligung gilt für die Dauer eines Jahres. Das Jahr
-wird vom Datum des Bauentscheides an gerechnet. Wird gegen den
-Bauentscheid rekurriert, so beginnt das Jahr mit Eröffnung des Entscheides der Rekursinstanz, die das Verfahren abschliesst.
+§ 54.13) Die Baubewilligung gilt für die Dauer von drei Jahren. Die
+Gültigkeitsdauer wird vom Datum des Bauentscheides an gerechnet.
+Wird gegen den Bauentscheid rekurriert, so beginnt die Gültigkeitsdauer mit Eröffnung des Entscheides der Rekursinstanz, die das Verfahren abschliesst.
 
-ix. verlängerungen der gültigkeitsdauer von bauentscheiden
-§ 55. Für die Verlängerung der Gültigkeit einer Baubewilligung für
-maximal ein Jahr ist beim Bauinspektorat ein schriftliches Gesuch einzureichen (§ 54 BPV).
-2
-Das Bauinspektorat prüft, ob in der Zwischenzeit eine Änderung der
-Bewilligungsgrundlagen eingetreten ist. Eine Verlängerung kann nur
-einmal bewilligt werden.
-
-18
-
-Bau- und PlanungsV: Ausführungsbestimmungen
-
-730.115
+ix.14)
+§ 55.14)
 
 x. verlängerungen von provisorien
 § 56. Sollen Bauten und Anlagen, die nur als Provisorien bewilligt
 wurden, über die bewilligte Dauer hinaus bestehen bleiben, so muss die
 Bauherrschaft beim Bauinspektorat ein neues Baubegehren einreichen. Für dieses Baubegehren gelten die gleichen Verfahrensvorschriften, wie für das ursprüngliche.
+
+12)
+
+§ 51 Abs. 2 in der Fassung des Beschlusses des Bauinspektorates vom 22. 5.
+2006 (wirksam seit 4. 6. 2006).
+§ 54: Siehe Fussnote 5.
+14)
+§ 55 inkl. Titel aufgehoben durch Beschluss des Bauinspektorates vom 22. 5.
+2006 (wirksam seit 4. 6. 2006).
+13)
+
+22
+
+Bau- und PlanungsV: Ausführungsbestimmungen
+
+730.115
 
 3. Abschnitt: Verfahren der Bauausführung
 i. ausführung der bauten und anlagen
@@ -911,20 +1055,20 @@ Als Baubeginn ist dem Bauinspektorat schriftlich anzuzeigen:
 – bei nicht überbauten Grundstücken: der Beginn des Aushubes;
 – bei Umbauten: der Beginn der Aushub-, Abbruch- oder Umbauarbeiten;
 – bei Anlagen: der Beginn der Montagearbeiten.
-
-19
-1. 1. 2004 66
-
-730.115
-
-Hochbauten
-
 b) Vollendung des Rohbaues
 § 61. Die Vollendung des Rohbaues ist dem Bauinspektorat anzuzeigen, wenn das Gebäude wasserdicht eingedeckt ist und das Dachwasser
 definitiv oder provisorisch abgeleitet wird.
 c) Vollendung der Baute oder Anlage
 § 62. Die Vollendung der Baute oder Anlage ist dem Bauinspektorat
 anzuzeigen, wenn die Baute oder Anlage keine wesentlichen Sicherheitsmängel aufweist und den Anforderungen des Umwelt- und Gesundheitsschutzes entspricht.
+
+23
+1. 10. 2006 74
+
+730.115
+
+Hochbauten
+
 5. Absteckungen, Schnurgerüstkontrollen und Grenzangaben
 a) Grenzangaben des Grundbuch- und Vermessungsamtes
 § 63. Die verantwortliche Fachperson ordnet die Erstellung des für
@@ -948,17 +1092,16 @@ c) Kontrollen des Grundbuch- und Vermessungsamtes
 Die verantwortliche Fachperson hat das Grundbuch- und Vermessungsamt zu beauftragen, die Schnurgerüste für alle Gebäudeumfassungswände, die einen gesetzlich vorgeschriebenen Abstand von einer
 Grenze einhalten müssen, zu kontrollieren, sofern die Absteckung
 nicht durch das Grundbuch- und Vermessungsamt durchgeführt worden ist.
-
-20
-
-Bau- und PlanungsV: Ausführungsbestimmungen
-
-730.115
-
 § 66. Die Beseitigung von amtlichen Vermessungseinrichtungen wie
 Grenzsteinen, Grenzzeichen, Vermessungsfixpunkten erfolgt durch
 das Grundbuch- und Vermessungsamt aufgrund eines Auftrages der
 betroffenen Eigentümer.
+
+24
+
+Bau- und PlanungsV: Ausführungsbestimmungen
+
+730.115
 
 ii. abnahmen
 1. Durchführung
@@ -987,8 +1130,8 @@ Hinblick auf das Bauvorhaben verändert worden ist.
 3
 Abgrabungen an Gebäuden dürfen maximal ein Drittel der jeweiligen Fassadenlänge betragen.
 
-21
-1. 1. 2004 66
+25
+1. 10. 2006 74
 
 730.115
 
@@ -1020,7 +1163,7 @@ Genehmigung durch das Baudepartement. Sie werden am 1. Januar
 2004 wirksam.
 Vom Baudepartement genehmigt am 12. Dezember 2003.
 
-22
+26
 
 Bau- und PlanungsV: Ausführungsbestimmungen
 
@@ -1085,8 +1228,8 @@ Fremdreklamen in Vorgärten
 Abweichung von Vorschriften über die Lüftung
 Mehrwertabgabe bis zur Höhe von Fr. 50 000.–
 
-23
-1. 1. 2004 66
+27
+1. 10. 2006 74
 
 730.115
 
@@ -1131,7 +1274,7 @@ Basel (auf dem Gebiet der Landgemeinden zur Information)
 – Zur Ermittlung eines Bodenmehrwerts ist die Rechtsabteilung sowie
 die Bodenbewertungsstelle des JD beizuziehen.
 
-24
+28
 
 730.115
 
@@ -1284,38 +1427,38 @@ ind. o. gew. Nutzung)
 Veränderungen an
 AUE/ LE
 den Grundleitungen
-Sämtliche Verän–
-derungen an Entwässerungseinrichtungen
+–
+Sämtliche Veränderungen an Entwässerungseinrichtungen
 Installation/Umbau/ AUE/AA
 Umnutzung von Anlagen, Einrichtungen,
 Apparate für industrielle oder gewerbliche Zwecke
-Installation/Umbau
 AUE/AA
+Installation/Umbau
 Abwasservorbehandlungsanlagen (inkl.
 Abwasserinaktivierung)
-Installation/Umbau
 AUE/AA
+Installation/Umbau
 von medizinischen
 Einrichtungen (Arzt,
 Zahnarzt, Spitäler,
 Laboratorien etc.)
 Umschlag oder Lage- AUE/USI
 rung von Chemikalien, Dünge- oder Reinigungsmitteln
-Einbau kondensieAUE/AA
-rende Heizungsanlage
+AUE/AA
+Einbau kondensierende Heizungsanlage
 > 200 KW
 Bau eines Schwimm- AUE/AA
 bades
 Bauten mit Regenwasserversickerung,
 sofern die zu entwässernde Fläche
 > 50 m2–500 m2
-AUE/GW
 beträgt.
 AUE/GW
 > 500 m2 beträgt.
+AUE/GW
 
-25
-1. 1. 2004 66
+29
+1. 10. 2006 74
 
 730.115
 
@@ -1361,4 +1504,4 @@ AUE = Amt für Umwelt und Energie, LE = Liegenschaftsentwässerung,
 AA = Abt. Abwasser und Abfall, USI = Umweltsicherheit, GW = Grundwasser
 und Wassernutzung
 
-26
+30
