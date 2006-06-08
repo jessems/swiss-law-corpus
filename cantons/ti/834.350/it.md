@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "834.350"
 title: "Regolamento di applicazione dell’Ordinanza contro l’inquinamento atmosferico"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/124886/it"
+version: "2006-06-09"
+source: "https://www.lexfind.ch/tolv/124888/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22407"
 format: "pdf"
 ---
@@ -97,8 +97,8 @@ Autorizzazione
 1
 Art. 6
 Le autorità incaricate del controllo periodico degli impianti a combustione possono procedervi
-direttamente o aﬃdarne l’esecuzione a terzi i quali esercitano allora le competenze di cui agli artt. 4 lett. c,
-d, ed e 5 cpv. 2 lett. a, b, d.
+direttamente o aﬃdarne l’esecuzione a terzi i quali esercitano allora le competenze di cui agli art. 4 lett. c, d,
+ed e 5 cpv. 2 lett. a, b, d.
 2
 I controlli possono essere eseguiti unicamente da persone autorizzate dall’UPA.
 3
@@ -140,6 +140,18 @@ eventuali interventi connessi ai controlli;
 b)
 notiﬁcare al Municipio la messa in funzione di ogni impianto nuovo, le modiﬁche sostanziali degli
 impianti esistenti come pure tutti i dati necessari all’allestimento del catasto degli impianti.
+Titolo IIIa1)
+Esecuzione dei controlli periodici degli impianti di recupero dei vapori di benzina
+Art. 9a2)
+Il Dipartimento è autorizzato a stipulare accordi con privati per la delega dell’esecuzione di
+compiti relativi alla veriﬁca dell’applicazione delle prescrizioni federali e cantonali in materia di protezione
+dell’aria per quanto riguarda l’installazione e l’esercizio dei distributori di benzina.
+
+Art. 9b3)
+Per i sistemi di recupero dei vapori di benzina, per i controlli e la manutenzione che devono
+essere eseguiti periodicamente su questi sistemi nonché per la loro sorveglianza automatica fa stato il
+«Manuale per il controllo dei distributori di carburante con sistemi di recupero dei vapori di benzina»
+emesso dall’Ufficio federale dell’ambiente e le raccomandazioni del Cercl’Air.
 Titolo IV
 Fuochi all’aperto
 Divieto di fuochi all’aperto
@@ -149,7 +161,6 @@ L’accensione di fuochi all’aperto e l’incenerimento di scarti vegetali, ri
 di qualsiasi genere, sono vietati al di sotto della quota di 600 mslm.
 2
 Previa comunicazione al Municipio, al di sopra della quota di 600 mslm i riﬁuti naturali secchi prodotti sul
-
 posto e provenienti da boschi, campi, giardini e orti possono essere inceneriti all’aperto solo se generano
 poco fumo. Tale facoltà è esclusa nelle zone edificabili.
 3
@@ -171,8 +182,8 @@ la multa ﬁno al massimo di fr. 20'000.--. La procedura è regolata dagli art. 
 comunale.
 Entrata in vigore
 Art. 12
-Ottenuta l’approvazione federale, 1)il presente regolamento è pubblicato nel Bollettino uﬃciale
-delle leggi e degli atti esecutivi ed entra in vigore2)contemporaneamente alla Legge cantonale di
+Ottenuta l’approvazione federale, 4)il presente regolamento è pubblicato nel Bollettino uﬃciale
+delle leggi e degli atti esecutivi ed entra in vigore5)contemporaneamente alla Legge cantonale di
 applicazione della legge federale sulla protezione dell’ambiente (LaLPAmb) del 24 marzo 2004.
 
 Pubblicato nel BU 2005, 347.
@@ -180,8 +191,20 @@ Pubblicato nel BU 2005, 347.
 Note:
 1)
 
-Approvazione federale 28 settembre 2005 - BU 2005, 349.
+Titolo introdotto dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 184.
 
 2)
+
+Art. introdotto dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 184.
+
+3)
+
+Art. introdotto dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 184.
+
+4)
+
+Approvazione federale 28 settembre 2005 - BU 2005, 349.
+
+5)
 
 Entrata in vigore: 1.1.2006 - BU 2005, 341.
