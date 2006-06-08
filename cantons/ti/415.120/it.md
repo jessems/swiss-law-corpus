@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "415.120"
 title: "Regolamento sulla maturità professionale"
 lang: "it"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/112132/it"
+version: "2006-06-09"
+source: "https://www.lexfind.ch/tolv/112135/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20806"
 format: "pdf"
 ---
@@ -16,93 +16,94 @@ sulla maturità professionale
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti:
-la Legge federale sulla formazione professionale del 19 aprile 1978 1)e la relativa Ordinanza del 7
-novembre 19792);
-l’ Ordinanza sulla maturità professionale del 30 novembre 1998;
-i programmi-quadro d’ insegnamento per la preparazione alle maturità professionali;
+la Legge federale sulla formazione professionale del 13 dicembre 2002 e la relativa Ordinanza del 19
+novembre 2003;
+l’Ordinanza sulla maturità professionale del 30 novembre 1998;
 la Legge della scuola del 1° febbraio 1990;
 la Legge sulle scuole professionali del 2 ottobre 1996;
 ritenuto che le denominazioni personali e professionali usate nel presente regolamento si intendono al
-maschile e al femminile;
+maschile e al femminile;1)
 d e c r e t a :
 Capitolo I
 Disposizioni generali
-Campo d’ applicazione
+Campo d’applicazione
 Art. 1
 Il presente regolamento si applica ai corsi per il conseguimento della maturità professionale negli
-indirizzi stabiliti dall’ Ordinanza dell’ UFFT sulla maturità professionale del 30 novembre 1998 (OMP) e in
+indirizzi stabiliti dall’Ordinanza dell’UFFT sulla maturità professionale del 30 novembre 1998 (OMP) e in
 quelli di competenza cantonale.
 Direzione generale
 Art. 2
 La sovraintendenza amministrativa e la vigilanza didattica sulla maturità professionale è
-esercitata dal Dipartimento dell’ istruzione e della cultura (DIC)3)per il tramite della Divisione della
-formazione professionale (DFP), nel rispetto dell’ OMP e delle direttive dell’ UFFT.
+esercitata dal Dipartimento dell’istruzione e della cultura (DIC)2)per il tramite della Divisione della
+formazione professionale (DFP), nel rispetto dell’OMP e delle direttive dell’UFFT.
 Scuole che preparano alla maturità professionale
-Art. 3
+Art. 33)
 Possono essere istituiti corsi per il conseguimento della maturità professionale:
 a)
 nelle scuole professionali di grado secondario contemplate dalla Legge federale sulla formazione
-professionale del 19 aprile 1978 (LFP);
+professionale del 13 dicembre 2002 (LFPr);
 b) nelle scuole di grado secondario che preparano a professioni di competenza cantonale.
 Organizzazione dei corsi per professionisti qualificati
 1
-Art. 4
-Nei corsi per professionisti qualiﬁcati, la DFP può autorizzare un’ organizzazione dell’
-insegnamento per moduli.
+Art. 44)
+Nei corsi per professionisti qualiﬁcati, la DFP può autorizzare un’organizzazione
+dell’insegnamento per moduli.
 2
-Per i titolari di un diploma di scuola media di commercio (SMC), accanto alla pratica in azienda, può
-essere previsto un complemento di formazione di almeno 280 lezioni.
-Maturità professionale d’ indirizzo sociosanitario
+Per i titolari di un diploma di scuola media di commercio (SMC - ciclo diploma), accanto alla pratica in
+azienda, è previsto un complemento di formazione di almeno 280 lezioni.
 Art. 5
-Può essere conseguita la maturità professionale d’ indirizzo socio sanitario, riconosciuta a livello
-cantonale e disciplinata da specifico regolamento.
+
+…5)
+
 Tasse e materiale scolastico
 1
 Art. 6
 La frequenza dei corsi di maturità professionale per professionisti qualiﬁcati può prevedere il
 prelevamento di una tassa semestrale, il cui importo è fissato dalla DFP.
 2
-L’ acquisto del materiale scolastico personale come pure le spese di partecipazione a uscite di studio sono
+L’acquisto del materiale scolastico personale come pure le spese di partecipazione a uscite di studio sono
 a carico degli studenti e degli apprendisti.
 3
 La direzione della scuola può richiedere agli studenti e agli apprendisti il versamento di un deposito di
-garanzia; l’ importo non utilizzato viene restituito al termine della formazione.
+garanzia; l’importo non utilizzato viene restituito al termine della formazione.
 Capitolo II
 Ammissione e promozione
 Ammissione ai corsi di maturità
-
 professionale paralleli al tirocinio
 1
 Art. 7
 Sono ammessi ai corsi di maturità professionale nelle scuole medie professionali (SMP):
-a) i candidati che dispongono della licenza della scuola media con diritto d’ iscrizione alle scuole medie
+
+a)
+
+i candidati che dispongono della licenza della scuola media con diritto d’iscrizione alle scuole medie
 superiori;
 b)
-i candidati che dispongono della licenza dalla scuola media con al massimo un’ insuﬃcienza, non
+i candidati che dispongono della licenza dalla scuola media con al massimo un’insuﬃcienza, non
 inferiore al 3, e con almeno 4,5 di media nelle materie obbligatorie, ridotta di un decimo di punto per
 ogni corso attitudinale frequentato.
 2
 I candidati in difetto dei requisiti indicati al cpv. 1 devono superare un esame di ammissione.
 3
-L’ esame di ammissione comprende prove scritte in ognuna delle seguenti materie:
+L’esame di ammissione comprende prove scritte in ognuna delle seguenti materie:
 lingua italiana;
 lingua tedesca;
 matematica.
 4
-L’ esame di ammissione è superato quando la media dei risultati ottenuti nelle prove è uguale o superiore
-a 4 e vi è al massimo un’ insufficienza, non inferiore a 3.
+L’esame di ammissione è superato quando la media dei risultati ottenuti nelle prove è uguale o superiore a
+4 e vi è al massimo un’insufficienza, non inferiore a 3.
 5
-Il Consiglio di Stato può prevedere condizioni aggiuntive particolari per l’ ammissione alle scuole a tempo
-pieno, d’ arti e mestieri e d’ arte applicata.
-6La direzione della scuola decide l’ ammissione diretta ai semestri superiori per i candidati che sono in
-grado di provare di disporre di conoscenze e competenze almeno equipollenti a quelle previste dai rispettivi
-programmi d’ insegnamento semestrali.
-Iscrizione ai corsi di maturità professionale per professionisti
-qualificati4)
+Il Consiglio di Stato può prevedere condizioni aggiuntive particolari per l’ammissione alle scuole a tempo
+pieno, d’arti e mestieri e d’arte applicata.
+6La direzione della scuola decide l’ammissione diretta ai semestri superiori per i candidati che sono in grado
+di provare di disporre di conoscenze e competenze almeno equipollenti a quelle previste dai rispettivi
+programmi d’insegnamento semestrali.
+Iscrizione ai corsi di maturità
+professionale per professionisti qualificati6)
 1
-Art. 85)
+Art. 87)
 Per iscriversi ai corsi di maturità professionale per professionisti qualiﬁcati i candidati sono
-tenuti a presentare un dossier personale e a sostenere un colloquio di fronte a una commissione d' esame
+tenuti a presentare un dossier personale e a sostenere un colloquio di fronte a una commissione d'esame
 della sede scolastica di attribuzione o del settore di formazione.
 2
 La DFP stabilisce la forma e i contenuti del dossier personale, i termini di iscrizione ai corsi e la sede di
@@ -110,18 +111,28 @@ attribuzione del candidato.
 Ammissione ai corsi di maturità
 per professionisti qualificati
 1
-Art. 8a6)
-L’ ammissione ai corsi di maturità professionale per professionisti qualiﬁcati è decisa dalla
-commissione d’ esame della sede scolastica di attribuzione sulla base del dossier e dell’ esito del colloquio.
+Art. 8a8)
+L’ammissione ai corsi di maturità professionale per professionisti qualiﬁcati è decisa dalla
+commissione d’esame dello specifico indirizzo sulla base del dossier e dell’esito del colloquio.
 2
 Nei corsi di maturità professionale per professionisti qualiﬁcati della durata di due semestri, il primo
 semestre è considerato periodo di prova e il passaggio al secondo semestre avviene quando:
 a) la media delle note sia almeno uguale a 4;
 b) lo scarto delle note insufficienti per arrivare al 4 non superi complessivamente 2 punti.
-Promozione nelle scuole a tempo pieno, d’ arti
-e mestieri e d’ arte applicata
+3
+Ai candidati che dispongono del diploma rilasciato da una Scuola media di commercio è inoltre richiesto un
+periodo di pratica professionale di almeno 39 settimane.
+4
+L’attività svolta, le competenze, l’esperienza acquisita e la durata della pratica professionale devono
+essere documentati e conformi all’ordinanza di formazione di una professione pertinente all’indirizzo di
+maturità professionale scelto.
+5
+Per la maturità professionale di indirizzo commerciale, la pratica professionale si svolge parallelamente al
+corso per professionisti qualificati.
+Promozione nelle scuole a tempo pieno, d’arti
+e mestieri e d’arte applicata
 Art. 9
-Nelle scuole a tempo pieno, d’ arti e mestieri e d’ arte applicata la promozione può essere decisa
+Nelle scuole a tempo pieno, d’arti e mestieri e d’arte applicata la promozione può essere decisa
 annualmente. Possono inoltre essere applicate condizioni di promozione supplementari.
 Capitolo III
 Insegnamento
@@ -131,25 +142,25 @@ Art. 10
 La DFP approva i piani di studio e i modelli organizzativi per tutti gli indirizzi di maturità
 professionale.
 2
-La DFP può accordare alle scuole la facoltà di ampliare l’ offerta di materie complementari.
+La DFP può accordare alle scuole la facoltà di ampliare l’offerta di materie complementari.
 3
-Per tutti gli indirizzi di maturità professionale, l’ insegnamento comprende l’ elaborazione di un progetto
+Per tutti gli indirizzi di maturità professionale, l’insegnamento comprende l’elaborazione di un progetto
 interdisciplinare, che viene valutato sulla base di criteri stabiliti dalle direzioni scolastiche.
 4
-L’ insegnamento della civica e l’ educazione alla cittadinanza sono compresi nella materia Storia e
-istituzioni politiche.7)
+L’insegnamento della civica e l’educazione alla cittadinanza sono compresi nella materia Storia e istituzioni
+politiche.9)
 5
 La valutazione attestante il raggiungimento degli obiettivi è inserita nella materia Storia e istituzioni
 politiche.1)
+
 Obbligo di frequenza e dispensa dalle lezioni
 1
 Art. 11
 La frequenza alle lezioni previste nei programmi-quadro di maturità professionale è obbligatoria.
 2
-In caso di frequenza inferiore all’ 85% delle lezioni dispensate in una materia e nel corso di un anno
-scolastico, la DFP, su proposta della direzione della scuola, può escludere il candidato dai corsi o negargli l’
-
-accesso agli esami finali.8)
+In caso di frequenza inferiore all’85% delle lezioni dispensate in una materia e nel corso di un anno
+scolastico, la DFP, su proposta della direzione della scuola, può escludere il candidato dai corsi o negargli
+l’accesso agli esami finali.10)
 3
 Può essere dispensato dalla frequenza delle lezioni in una determinata materia chi dimostra di disporre di
 conoscenze e competenze almeno equipollenti a quelle previste dal programma-quadro.
@@ -159,34 +170,34 @@ del grado di conoscenza-competenza della materia oppure la partecipazione alle p
 valutazione.
 Capitolo IV
 Esami finali
-Materie d’ esame
+Materie d’esame
 1
-Art. 129)
+Art. 1211)
 Per tutti gli indirizzi di maturità professionale, le materie fondamentali esaminate sono:
 a) lingua italiana (esame scritto e orale);
 b) lingua tedesca (esame scritto e orale);
 c) lingua inglese (esame scritto e orale);
 d) matematica (esame scritto).
 2
-L’ esame di maturità professionale comprende inoltre:
+L’esame di maturità professionale comprende inoltre:
 a)
-per la maturità di indirizzo commerciale, l’ esame di economia politica/economia aziendale/diritto
+per la maturità di indirizzo commerciale, l’esame di economia politica/economia aziendale/diritto
 (esame scritto o orale).
-b) per la maturità di indirizzo artistico, tecnico e sociosanitario, a turno, negli anni dispari della sessione d’
-esame, storia e istituzioni politiche (esame orale) e, negli anni pari, economia politica/economia
+b) per la maturità di indirizzo artistico, tecnico e sociosanitario, a turno, negli anni dispari della sessione
+d’esame, storia e istituzioni politiche (esame orale) e, negli anni pari, economia politica/economia
 aziendale/diritto (esame scritto o orale).
 3
 Le materie specifiche di maturità professionale esaminate sono:
-a) per la maturità d’ indirizzo tecnico: fisica (esame scritto);
-b) per la maturità d’ indirizzo commerciale: contabilità analitica e finanziaria (esame scritto);
-c) per la maturità d’ indirizzo artistico: creazione, cultura e arte (esame scritto e orale);
+a) per la maturità d’indirizzo tecnico: fisica (esame scritto);
+b) per la maturità d’indirizzo commerciale: contabilità analitica e finanziaria (esame scritto);
+c) per la maturità d’indirizzo artistico: creazione, cultura e arte (esame scritto e orale);
 d)
-per la maturità d’ indirizzo sociosanitario, a turno negli anni pari della sessione d’ esame, scienze
+per la maturità d’indirizzo sociosanitario, a turno negli anni pari della sessione d’esame, scienze
 naturali (esame scritto e orale) e, negli anni dispari, scienze sociali (esame scritto e orale).
 4
-Per i modelli integrativi o additivi dei corsi di maturità, a seconda dell’ indirizzo professionale del tirocinio, la
-DFP può prescrivere l’ esame in una o più materie speciﬁche oppure, quando il modello organizzativo
-adottato lo richiede, autorizzare un’ altra alternanza delle materie esaminate a turno.
+Per i modelli integrativi o additivi dei corsi di maturità, a seconda dell’indirizzo professionale del tirocinio, la
+DFP può prescrivere l’esame in una o più materie speciﬁche oppure, quando il modello organizzativo
+adottato lo richiede, autorizzare un’altra alternanza delle materie esaminate a turno.
 Periodo degli esami
 1
 Art. 13
@@ -203,38 +214,38 @@ La dispensa dagli esami in determinate materie è accordata dalla DFP su propost
 direzione della scuola.
 Attestato federale di maturità professionale
 Art. 15
-L’ attestato federale di maturità professionale viene rilasciato dalla DFP.
+L’attestato federale di maturità professionale viene rilasciato dalla DFP.
 Insuccesso agli esami di maturità professionale
 1
 Art. 16
 Chi frequenta i corsi di maturità professionale durante il tirocinio (modello integrativo o additivo)
-negli indirizzi tecnico, artistico o artigianale e non supera l’ esame ﬁnale, ma soddisfa le altre condizioni
-previste dal rispettivo regolamento di tirocinio, per l’ ottenimento dell’ attestato di capacità è tenuto a
+negli indirizzi tecnico, artistico o artigianale e non supera l’esame ﬁnale, ma soddisfa le altre condizioni
+previste dal rispettivo regolamento di tirocinio, per l’ottenimento dell’attestato di capacità è tenuto a
 superare un esame sostitutivo di “Cultura generale”.
 2
-Gli esami sostitutivi di “Cultura generale” sono regolamentati dalla DFP; l’ organizzazione degli stessi
+Gli esami sostitutivi di “Cultura generale” sono regolamentati dalla DFP; l’organizzazione degli stessi
 compete alle direzioni scolastiche.
 3
-Chi frequenta i corsi di maturità professionale durante il tirocinio (modello integrativo o additivo) nell’
-indirizzo commerciale e non supera l’ esame ﬁnale, ma soddisfa le condizioni previste dal rispettivo
-regolamento di tirocinio ottiene l’ attestato, se del caso dopo aver superato i relativi esami integrativi.
+Chi frequenta i corsi di maturità professionale durante il tirocinio (modello integrativo o additivo)
+nell’indirizzo commerciale e non supera l’esame ﬁnale, ma soddisfa le condizioni previste dal rispettivo
+regolamento di tirocinio ottiene l’attestato, se del caso dopo aver superato i relativi esami integrativi.
 4
-I regolamenti interni delle scuole a tempo pieno, d’ arti e mestieri e d’ arte applicata stabiliscono le modalità
-di ottenimento dell’ attestato di capacità per i candidati che non superano l’ esame ﬁnale di maturità
+
+4
+
+I regolamenti interni delle scuole a tempo pieno, d’arti e mestieri e d’arte applicata stabiliscono le modalità
+di ottenimento dell’attestato di capacità per i candidati che non superano l’esame ﬁnale di maturità
 professionale.
 Azioni illecite durante gli esami
 1
-
-1
-
 Art. 17
 La direzione della scuola può escludere dagli esami, per una o più materie, i candidati colpevoli
 di azioni illecite durante le prove.
 2
-L’ esclusione da un esame comporta la ripetizione dello stesso che è predisposta dalla direzione della
-scuola d’ intesa con la DFP.
+L’esclusione da un esame comporta la ripetizione dello stesso che è predisposta dalla direzione della
+scuola d’intesa con la DFP.
 3
-In caso di azioni illecite giudicate gravi dalla direzione della scuola, l’ esclusione può comportare la
+In caso di azioni illecite giudicate gravi dalla direzione della scuola, l’esclusione può comportare la
 ripetizione degli esami in tutte le materie durante la sessione successiva.
 Capitolo V
 Organi della maturità professionale
@@ -243,7 +254,7 @@ Commissione cantonale di maturità professionale
 Art. 18
 La DFP designa una Commissione cantonale di maturità professionale (CCMP).
 2
-Alla CCMP compete l’ esame di tutte le questioni connesse con l’ applicazione del presente regolamento.
+Alla CCMP compete l’esame di tutte le questioni connesse con l’applicazione del presente regolamento.
 3
 La CCMP si compone dei capi degli Uﬃci di formazione interessati, di un rappresentante dei direttori dei
 corsi di maturità professionale di ogni indirizzo, del coordinatore cantonale ed è presieduta da un capoufficio
@@ -258,11 +269,11 @@ professionali superiori.
 Conferenza dei direttori delle scuole di
 maturità professionale
 1
-Art. 1910)
+Art. 1912)
 La DFP riunisce periodicamente la conferenza dei direttori delle scuole di maturità
 professionale.
 2
-La conferenza dei direttori delle scuole di maturità professionale coordina l' applicazione del presente
+La conferenza dei direttori delle scuole di maturità professionale coordina l'applicazione del presente
 regolamento e decide in materia di competenza delle scuole.
 Esperti di materia
 1
@@ -275,32 +286,32 @@ I compiti degli esperti di materia sono definiti dalla DFP su proposta della CCM
 Gli esperti di materia sono, di regola, docenti di scuola universitaria professionale.
 Gruppi di materia
 1
-Art. 2111)
+Art. 2113)
 Per ogni materia di maturità professionale viene costituito annualmente un gruppo formato da
 tutti i docenti di quella materia.
 2
 I gruppi di materia, presieduti dai rispettivi esperti e con la loro collaborazione, hanno il compito di
-preparare sussidi didattici, elaborare e coordinare i programmi d’ insegnamento e gli esami finali.
+preparare sussidi didattici, elaborare e coordinare i programmi d’insegnamento e gli esami finali.
 Capitolo VI
 Rimedi giuridici
 Ricorsi in materia di valutazione
 Art. 22
-Contro le decisioni in materia di valutazioni semestrali, ﬁnali o d’ esame è data facoltà di ricorso
+Contro le decisioni in materia di valutazioni semestrali, ﬁnali o d’esame è data facoltà di ricorso
 conformemente alla Legge della scuola.
 Capitolo VII
 Disposizioni transitorie
 Art. 23
 
-…12)
+…14)
 
-Art. 23a13) Le disposizioni dell’ art. 12 al cpv. 2 non si applicano ai maturandi che hanno iniziato la scuola
-professionale prima dell’ anno scolastico 2003/2004.
+Art. 23a15) Le disposizioni dell’art. 12 al cpv. 2 non si applicano ai maturandi che hanno iniziato la scuola
+professionale prima dell’anno scolastico 2003/2004.
+
 Capitolo VIII
 Disposizioni finali
 Entrata in vigore
 Art. 24
 Il presente regolamento unitamente al suo allegato di abrogazione di regolamento è pubblicato
-
 nel Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino ed entra immediatamente in vigore,
 con effetto retroattivo al 1° gennaio 2000.
 
@@ -309,49 +320,56 @@ Pubblicato nel BU 2000, 113.
 Note:
 1)
 
-Ora LF del 13.12.2002 sulla formazione professionale.
+Ingresso modificato dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 185.
 
 2)
-
-Ora ordinanza del 19.11.2003 sulla formazione professionale.
-
-3)
-Denominazione modiﬁcata in “Dipartimento dell’ educazione, della cultura e dello sport” DE del
+Denominazione modiﬁcata in “Dipartimento dell’educazione, della cultura e dello sport” DE del
 9.7.2002 in vigore dal 12.7.2002 - BU 2002, 195.
+3)
+
+Art. modificato dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 185.
+
 4)
+
+Art. modificato dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 185.
+
+5)
+
+Art. abrogato dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 185.
+
+6)
 
 Nota marginale modificata dal R 9.7.2002; in vigore dal 1.9.2002 - BU 2002, 204.
 
-5)
+7)
 Art. modiﬁcato dal R 11.5.2004; in vigore dal 1.9.2004 - BU 2004, 214; precedente modiﬁca: BU
 2002, 204.
-6)
-
-Art. introdotto dal R 9.7.2002; in vigore dal 1.9.2002 - BU 2002, 204.
-
-7)
+8)
+Art. modiﬁcato dal R 7.6.2006; in vigore dal 9.6.2006 - BU 2006, 185; precedente modiﬁca: BU
+2002, 204.
+9)
 
 Cpv. introdotto dal R 9.7.2002; in vigore dal 1.9.2002 - BU 2002, 204.
 
-8)
+10)
 
 Cpv. modificato dal R 9.7.2002; in vigore dal 1.9.2002 - BU 2002, 204.
 
-9)
+11)
 Art. modiﬁcato dal R 11.5.2004; in vigore dal 1.9.2004 - BU 2004, 214; precedente modiﬁca: BU
 2002, 204.
-10)
-
-Art. modificato dal R 11.5.2004; in vigore dal 1.9.2004 - BU 2004, 214.
-
-11)
-
-Art. modificato dal R 11.5.2004; in vigore dal 1.9.2004 - BU 2004, 214.
-
 12)
+
+Art. modificato dal R 11.5.2004; in vigore dal 1.9.2004 - BU 2004, 214.
+
+13)
+
+Art. modificato dal R 11.5.2004; in vigore dal 1.9.2004 - BU 2004, 214.
+
+14)
 
 Art. abrogato dal R 9.7.2002; in vigore dal 1.9.2002 - BU 2002, 204.
 
-13)
+15)
 
 Art. introdotto dal R 11.5.2004; in vigore dal 1.9.2004 - BU 2004, 214.
