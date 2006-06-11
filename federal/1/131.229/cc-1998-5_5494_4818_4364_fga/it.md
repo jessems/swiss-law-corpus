@@ -4,8 +4,8 @@ sr: "131.229"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga"
 title: "Costituzione della Repubblica e Cantone Ticino, del 14 dicembre 1997"
 lang: "it"
-version: "1998-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/19980101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-19980101-it-pdf-a.pdf"
+version: "2006-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/5_5494_4818_4364_fga/20060612/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-5_5494_4818_4364_fga-20060612-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ della Repubblica e Cantone Ticino
 
 131.229
 
-del 14 dicembre 19971 (Stato 30 marzo 1999)
+del 14 dicembre 1997 (Stato 11 luglio 2006)
 
 Preambolo
 Il popolo ticinese
@@ -37,7 +37,7 @@ Cantone Ticino
 italiane.
 2 Il Cantone è membro della Confederazione svizzera e la sua sovra-
 
-nità è limitata soltanto dalla Costituzione federale2.
+nità è limitata soltanto dalla Costituzione federale1.
 Art. 2
 Sovranità
 
@@ -53,13 +53,10 @@ Stemma
 Lo stemma del Cantone è il seguente:
 «Partito di rosso e di azzurro»
 
-1
-
-2
-
-Accettata nella votazione popolare del 14 dic. 1997 (Bollettino Ufficiale delle leggi e
-degli esecutivi del Cantone Ticino, BU 123 575). Garantita dall’AF il 3 mar. 1999
+Accettata nella votazione popolare del 14 dic. 1997 (Bollettino Ufficiale delle leggi e degli atti
+esecutivi del Cantone Ticino, BU 123 575). Garantita dall’AF il 3 mar. 1999
 (FF 1999 2230, 1998 4364).
+1
 RS 101
 
 1
@@ -80,7 +77,8 @@ benessere economico e salvaguarda la propria identità e i valori ambientali.
 Art. 5
 Capitale
 
-La capitale del Cantone è Bellinzona ove hanno sede il Gran Consiglio e il Consiglio di Stato.
+La capitale del Cantone è Bellinzona ove hanno sede il Gran Consiglio
+e il Consiglio di Stato.
 
 Titolo II: Diritti fondamentali e doveri
 Art. 6
@@ -105,17 +103,17 @@ lavoro di pari valore donne e uomini ricevono retribuzione
 uguale.
 
 4 Nella Costituzione, nelle leggi e nell’attività dello Stato le parole che
+
 si riferiscono all’uomo in genere intendono comprendere sia le donne
 sia gli uomini.
-
 Art. 8
 Diritti
 individuali
 
+2
+
 1 Ognuno ha il diritto di esprimere la propria personalità.
 2 Sono in particolare garantiti:
-
-2
 
 a)
 
@@ -187,12 +185,13 @@ zione sono inviolabili.
 
 tivi di sicurezza o limitato in qualsiasi modo nella libertà personale, se
 non nei casi e nelle forme previsti dalla legge.
-3 Chiunque è colpito da un provvedimento privativo della libertà per-
+3 Chiunque
 
-sonale in base ad un’accusa di carattere penale deve essere sentito da
-un magistrato entro il giorno successivo al provvedimento, ha diritto
-di essere assistito da un legale e di rivolgersi ad un tribunale.
+è colpito da un provvedimento privativo della libertà
+personale in base ad un’accusa di carattere penale deve essere sentito
+da un magistrato entro il giorno successivo al provvedimento, ha diritto di essere assistito da un legale e di rivolgersi ad un tribunale.
 Art. 10
+
 Protezione
 giuridica
 
@@ -200,7 +199,6 @@ giuridica
 
 nali d’eccezione sono vietati.
 2 Ognuno può agire in giudizio a tutela dei propri diritti; il diritto alla
-
 difesa è inviolabile.
 3 Ognuno ha il diritto all’assistenza giudiziaria, gratuita per i meno
 
@@ -254,14 +252,11 @@ a)
 
 ognuno possa sopperire ai suoi bisogni con un lavoro svolto in
 condizioni adeguate e con una retribuzione che gli assicuri un
-tenore di vita dignitoso, venga protetto dalle conseguenze
-della disoccupazione che non può essergli imputata e possa
-beneficiare di vacanze pagate;
+tenore di vita dignitoso, venga protetto dalle conseguenze della disoccupazione che non può essergli imputata e possa beneficiare di vacanze pagate;
 
 b)
 
-ognuno possa trovare un’abitazione adeguata a condizioni
-economicamente sopportabili;
+ognuno possa trovare un’abitazione adeguata a condizioni economicamente sopportabili;
 
 c)
 
@@ -293,14 +288,17 @@ sia promossa l’occupazione ed ognuno possa scegliere liberamente la sua profes
 
 h)
 
-ogni persona bisognosa di aiuto per ragioni di età, di infermità, di malattia o di handicap possa ricevere le cure necessarie e
+ogni persona bisognosa di aiuto per ragioni di età, di infermità,
+di malattia o di handicap possa ricevere le cure necessarie e
 disporre di un sufficiente sostegno;
 
 i)
 
 l’ambiente naturale sia protetto dagli effetti nocivi e pregiudizievoli e preservato per le generazioni future.
 
-2 Il Cantone facilita l’informazione e ne assicura il pluralismo e promuove l’espressione artistica e la ricerca scientifica.
+2 Il Cantone facilita l’informazione e ne assicura il pluralismo e pro-
+
+muove l’espressione artistica e la ricerca scientifica.
 
 Titolo IV: Organismi sociali
 Art. 15
@@ -310,9 +308,9 @@ Compiti pubblici
 
 corporazioni e istituzioni di diritto pubblico nei modi stabiliti dalla
 Costituzione e dalle leggi.
-2 Il Cantone promuove la collaborazione e la solidarietà fra i Comuni
+2 Il Cantone promuove la collaborazione e la solidarietà fra i Comuni e
 
-e favorisce uno sviluppo equilibrato fra le varie regioni.
+favorisce uno sviluppo equilibrato fra le varie regioni.
 Art. 16
 Comune
 1. garanzia
@@ -321,22 +319,24 @@ Comune
 residua
 
 1 Il Comune è un ente di diritto pubblico. La sua esistenza è garantita.
+
+2. organizzazione
+
+1 Il Comune ha quali organi l’Assemblea comunale e il Municipio; può
+
 2 Esso è autonomo nei limiti della Costituzione e delle leggi.
 3 A livello locale svolge i compiti pubblici generali che la legge non
 
 attribuisce né alla Confederazione né al Cantone.
 Art. 17
-
-2. organizzazione
-
-1 Il Comune ha quali organi l’Assemblea comunale e il Municipio;
-
-può istituire il Consiglio comunale secondo le norme previste dalla
-legge.
+istituire il Consiglio comunale secondo le norme previste dalla legge.
 2 L’Assemblea comunale è costituita dagli aventi diritto di voto in
+
 materia comunale.
 3 Il Municipio è l’organo che amministra e rappresenta il Comune.
-4 Il diritto di iniziativa e di referendum è garantito dove esiste il Consiglio comunale.
+4 Il diritto di iniziativa e di referendum è garantito dove esiste il Con-
+
+siglio comunale.
 
 5
 
@@ -344,11 +344,11 @@ materia comunale.
 
 Costituzioni cantonali
 
+Art. 18
 3. elezione
 
 1 I membri del Municipio e del Consiglio comunale sono eletti con
 
-Art. 18
 voto proporzionale per un periodo quadriennale.
 2 Il Municipio si compone di almeno tre membri compreso il Sindaco
 
@@ -359,9 +359,9 @@ intercomunale e
 consorzio di
 Comuni
 
-1 Per eseguire determinate attività di
+1 Per
 
-pubblico interesse, i Comuni
+eseguire determinate attività di pubblico interesse, i Comuni
 possono riunirsi in associazioni di diritto pubblico dotate di personalità giuridica oppure collaborare sotto ogni altra forma organizzativa
 di natura pubblica, mista o privata.
 
@@ -375,14 +375,15 @@ Comuni e dal Consiglio di Stato.
 Art. 20
 Fusione e divisione di Comuni
 
-1 I Comuni non possono modificare i loro confini, fondersi con altri
+1 I Comuni non possono fondersi con altri Comuni o dividersi senza il
 
-Comuni, dividersi senza il consenso dei loro cittadini e l’approvazione
-del Gran Consiglio.
+consenso dei loro cittadini e l’approvazione del Gran Consiglio.2
 2 Il Cantone favorisce la fusione dei Comuni.
-3 Il Gran Consiglio può decidere la fusione di due o più Comuni o la
+3 Il Gran Consiglio può decidere la fusione e la separazione dei Comuni, alle condizioni previste dalla legge.3
+4 Le rettifiche di confine e le cessioni di territorio di piccola entità
 
-modifica dei loro confini, alle condizioni previste dalla legge.
+sono convenute direttamente dai Comuni fatta salva la ratifica del
+Consiglio di Stato.4
 Art. 21
 Distretti
 
@@ -392,6 +393,24 @@ Vallemaggia, Bellinzona, Riviera, Blenio e Leventina.
 2 La legge ne determina l’estensione e i compiti, tenendo conto del
 
 territorio, della popolazione e del decentramento amministrativo e giudiziario.
+
+2
+3
+4
+
+6
+
+Accettato nella votazione popolare del 25 set. 2005. Garantito dall'AF il 12 giu. 2006
+(FF 2006 5653 art. 1 n. 5 2609).
+Accettato nella votazione popolare del 25 set. 2005. Garantito dall'AF il 12 giu. 2006
+(FF 2006 5653 art. 1 n. 5 2609).
+Accettato nella votazione popolare del 25 set. 2005. Garantito dall'AF il 12 giu. 2006
+(FF 2006 5653 art. 1 n. 5 2609).
+
+131.229
+
+Ticino
+
 Art. 22
 Patriziato
 
@@ -401,13 +420,6 @@ comune. Esso è autonomo nei limiti fissati dalla legge.
 2 Il Cantone favorisce la collaborazione del Patriziato con i Comuni e
 
 con altri enti per l’utilizzazione razionale dei beni patriziali nell’interesse comune.
-
-6
-
-131.229
-
-Ticino
-
 Art. 23
 Vigilanza
 
@@ -448,14 +460,21 @@ esercizio
 ciotto anni compiuti, in conformità della Costituzione e delle relative
 leggi.
 2 È escluso dai diritti politici l’interdetto per infermità o debolezza
-mentali e incapace di discernimento.
 
+mentali e incapace di discernimento.
 Art. 28
 2. diritto di voto
 
 1 Il diritto di voto è il diritto di partecipare alle votazioni ed elezioni
 
 cantonali e comunali.
+
+7
+
+131.229
+
+Costituzioni cantonali
+
 2 Esso comprende il diritto di sottoscrivere le domande di iniziativa, di
 
 referendum e di revoca del Consiglio di Stato.
@@ -466,15 +485,10 @@ Art. 29
 3. eleggibilità
 
 1 È eleggibile a membro di un’autorità cantonale chi ha il diritto di
+
 voto a livello federale.
-
-7
-
-131.229
-
-Costituzioni cantonali
-
 2 È eleggibile a membro di un’autorità comunale chi è domiciliato nel
+
 Comune.
 3 I motivi di esclusione sono stabiliti dalla legge.
 4 La legge stabilisce entro quali termini l’eletto non domiciliato nel
@@ -486,11 +500,12 @@ all’estero
 
 Il ticinese all’estero acquista i diritti politici a diciotto anni compiuti.
 La legge ne disciplina l’esercizio.
-Art. 31
 
 Segretezza
 
 1 Il segreto del voto è inviolabile.
+
+Art. 31
 2 La legge provvede a impedire il controllo per garantire la libertà del
 
 cittadino.
@@ -519,14 +534,17 @@ voto
 zione.
 2 L’esercizio del diritto di voto deve essere agevolato.
 
+8
+
+131.229
+
+Ticino
+
 Titolo VI: Elezioni, iniziativa popolare e referendum
 Art. 35
 Elezioni popolari 1 Sono eletti dal popolo in un unico circondario costituito dall’intero
 
 Cantone:
-
-8
-
 a)
 
 la Costituente;
@@ -546,10 +564,6 @@ i deputati al Consiglio degli Stati;
 e)
 
 i deputati al Consiglio nazionale.
-
-131.229
-
-Ticino
 
 2 Il giudice di pace è eletto dal popolo nel circondario elettorale corri-
 
@@ -603,15 +617,24 @@ g)
 
 i membri di sua competenza del Consiglio della magistratura;
 
-h)
-
-i giurati federali e cantonali.
-
+h)5 i giurati cantonali.
 2 Per le funzioni previste al cpv. 1, lett. da a) a f), l’elezione avviene
 
 previo concorso e dopo che una Commissione di esperti indipendenti,
 nominata dal Gran Consiglio, ha esaminato e preavvisato le nuove
 candidature.
+
+5
+
+Accettata nella votazione popolare del 25 set. 2005. Garantito dall'AF il 12 giu. 2006
+(FF 2006 5653 art. 1 n. 5 2609).
+
+9
+
+131.229
+
+Costituzioni cantonali
+
 Art. 37
 Iniziativa popolare legislativa
 1. principio
@@ -620,7 +643,6 @@ Iniziativa popolare legislativa
 
 sentare al Gran Consiglio una domanda di iniziativa in materia legislativa.
 2 Con la domanda di iniziativa si può proporre al Gran Consiglio
-
 l’accettazione, l’elaborazione, la modificazione o l’abrogazione di una
 legge o di un decreto legislativo.
 3 La raccolta delle firme deve avvenire entro sessanta giorni dalla data
@@ -633,18 +655,13 @@ Se il numero di firme è raggiunto, il Gran Consiglio esamina preliminarmente la
 conformità al diritto superiore, l’unità della forma e della materia e
 l’attuabilità entro un anno dalla pubblicazione nel Foglio ufficiale del
 risultato della domanda.
-9
 
-131.229
-
-Costituzioni cantonali
-
-Art. 39
 3. forma della
 domanda
 
 1 La domanda di iniziativa popolare può essere presentata in forma
 
+Art. 39
 elaborata o generica.
 2 Nel primo caso, se non è accolta dal Gran Consiglio, la domanda
 
@@ -662,18 +679,25 @@ progetto, i cittadini aventi diritto di voto devono decidere, in un’unica
 votazione, se preferiscono l’iniziativa o il controprogetto rispetto al
 diritto vigente; hanno pure la facoltà di accettare o respingere entrambe le proposte e di esprimere la loro preferenza nel caso in cui
 iniziativa e controprogetto vengano accettati.
-Art. 41
 
 Iniziativa
 legislativa dei
 Comuni
 
-1 Un quinto dei Comuni può, in ogni tempo, presentare al Gran Con-
+1 Un quinto dei Comuni può, in ogni tempo, presentare al Gran Consi-
 
-siglio una domanda di iniziativa in materia legislativa.
+Art. 41
+glio una domanda di iniziativa in materia legislativa.
 2 Per la forma della domanda e la procedura di voto valgono le dispo-
 
 sizioni relative all’iniziativa popolare.
+
+10
+
+131.229
+
+Ticino
+
 Art. 42
 Referendum
 facoltativo
@@ -704,14 +728,8 @@ d’urgenza
 
 dicati di natura urgente, entrano immediatamente in vigore se lo decide la maggioranza dei membri del Gran Consiglio.
 2 L’atto urgente perde la sua validità dopo un anno dalla sua entrata in
+
 vigore e non può essere rinnovato in via d’urgenza.
-
-10
-
-131.229
-
-Ticino
-
 Art. 44
 Revoca del
 Consiglio di
@@ -720,9 +738,11 @@ Stato
 1 Quindicimila cittadini aventi diritto di voto possono presentare al
 
 Gran Consiglio la domanda di revoca del Consiglio di Stato.
-2 La domanda di revoca non può essere presentata prima che sia tra-
+2 La
 
-scorso un anno né dopo trascorsi tre anni dall’elezione integrale.
+domanda di revoca non può essere presentata prima che sia
+trascorso un anno né dopo trascorsi tre anni dall’elezione integrale.
+
 3 La raccolta delle firme deve avvenire entro sessanta giorni dalla data
 
 di pubblicazione sul Foglio ufficiale della domanda di revoca.
@@ -731,18 +751,25 @@ Norme di
 applicazione
 
 La legge stabilisce le norme di applicazione in materia di votazioni ed
-elezioni, di iniziativa, di referendum e di revoca del Consiglio di Stato.
-Art. 46
+elezioni, di iniziativa, di referendum e di revoca del Consiglio di
+Stato.
 
 Votazione
 
 1 Le votazioni in materia di iniziativa, di referendum e di revoca del
 
+Art. 46
 Consiglio di Stato devono aver luogo entro sessanta giorni dalla pubblicazione nel Foglio ufficiale del risultato della domanda, rispettivamente dalla conclusione delle deliberazioni del Gran Consiglio.
 2 La votazione popolare deve aver luogo in ogni caso al più tardi entro
 
 due anni dalla pubblicazione nel Foglio ufficiale del risultato della
 domanda di iniziativa.
+
+11
+
+131.229
+
+Costituzioni cantonali
 
 Titolo VII:
 Relazioni con la Confederazione, i Cantoni
@@ -770,14 +797,8 @@ Cooperazione
 transfrontaliera
 
 Il Cantone agevola e promuove la cooperazione transfrontaliera.
-
-11
-
-131.229
-
-Costituzioni cantonali
-
 Art. 50
+
 Mandato alle
 autorità
 
@@ -802,16 +823,25 @@ Art. 53
 
 Organizzazione
 
+12
+
 La legge regola l’organizzazione dei tre poteri e i rapporti tra Gran
 Consiglio e Consiglio di Stato.
 
+131.229
+
+Ticino
+
+Art. 54
 Incompatibilità
 
 1 Nessuno può essere contemporaneamente Consigliere di Stato, de-
 
-Art. 54
-putato al Gran Consiglio, magistrato dell’ordine giudiziario. Il Giudice di pace può essere membro del Gran Consiglio.
-2 I Consiglieri di Stato e i magistrati dell’ordine giudiziario non possono essere contemporaneamente membri del Consiglio degli Stati o
+putato al Gran Consiglio, magistrato dell’ordine giudiziario. Il Giudice
+di pace può essere membro del Gran Consiglio.
+2 I Consiglieri di Stato e i magistrati dell’ordine giudiziario non pos-
+
+sono essere contemporaneamente membri del Consiglio degli Stati o
 del Consiglio nazionale, né membri di un Municipio. I Consiglieri di
 Stato non possono inoltre essere membri di un Consiglio comunale.
 3 La carica di deputato al Gran Consiglio è incompatibile con un im-
@@ -828,12 +858,6 @@ ricusa
 
 dipendenza o l’imparzialità sia compromessa.
 2 La legge regola i motivi di esclusione e di ricusa.
-
-12
-
-131.229
-
-Ticino
 
 Art. 56
 Informazione
@@ -861,6 +885,12 @@ Elezione
 porzionale con facoltà ai partiti di garantire la rappresentanza regionale.
 2 La legge ne disciplina le modalità.
 
+13
+
+131.229
+
+Costituzioni cantonali
+
 Art. 59
 Competenze
 
@@ -868,7 +898,8 @@ Competenze
 
 a)
 
-stabilisce la sua organizzazione e le modalità per le discussioni e le decisioni;
+stabilisce la sua organizzazione e le modalità per le discussioni
+e le decisioni;
 
 b)
 
@@ -902,18 +933,11 @@ leggi, dei decreti e dei regolamenti;
 
 i)
 
-autorizza o ratifica l’alienazione e la concessione dei beni
-cantonali, in quanto la legge non le demandi al Consiglio di
-Stato;
+autorizza o ratifica l’alienazione e la concessione dei beni cantonali, in quanto la legge non le demandi al Consiglio di Stato;
 
 l)
 
 fissa la retribuzione ai magistrati e ai dipendenti;
-13
-
-131.229
-
-Costituzioni cantonali
 
 m) procede alle nomine che gli sono attribuite dalla Costituzione
 e dalle leggi;
@@ -934,35 +958,42 @@ q)
 
 approva le convenzioni di diritto pubblico di carattere legislativo e quelle che comportano una spesa soggetta a referendum;
 
-r)
-
-esercita i diritti di convocazione straordinaria del Consiglio
-nazionale e del Consiglio degli Stati, di iniziativa e referendum che la Costituzione federale3 attribuisce al Cantone.
-
+r)6 esercita i diritti di iniziativa e referendum che la Costituzione
+federale attribuisce al Cantone.
 2 A ciascun membro del Gran Consiglio spetta il diritto di iniziativa in
 
 materia di revisione parziale della Costituzione e in materia legislativa.
 Art. 60
 Sedute
 
-1 Il Gran Consiglio è convocato dal Consiglio di Stato in seduta co-
+1 Il Gran Consiglio è convocato dal Consiglio di Stato in seduta costi-
 
-stitutiva entro trenta giorni dalla data dell’elezione.
-2Il presidente convoca il Gran Consiglio quando lo richiede il regolare
+tutiva entro trenta giorni dalla data dell’elezione.
+6
 
-svolgimento delle funzioni e quando lo domandano il Consiglio di
+14
+
+Accettata nella votazione popolare del 25 set. 2005. Garantito dall'AF il 12 giu. 2006
+(FF 2006 5653 art. 1 n. 5 2609).
+
+131.229
+
+Ticino
+
+2 Il presidente convoca il Gran Consiglio quando lo richiede il regolare svolgimento delle funzioni e quando lo domandano il Consiglio di
 Stato o almeno trenta deputati.
+
 Art. 61
 Presidenza
 
 Il Gran Consiglio nomina nel mese di maggio il presidente, che sta in
 carica un anno e non è immediatamente rieleggibile.
+Art. 62
 
 Deliberazioni
 
 1 Il Gran Consiglio può discutere e decidere solo se è presente la mag-
 
-Art. 62
 gioranza assoluta dei suoi membri.
 2 Per decidere la destituzione di un membro del Consiglio di Stato è
 
@@ -978,19 +1009,7 @@ deliberazione
 1 Se il Consiglio di Stato non ha dato l’adesione alla legge o al decreto
 
 Art. 64
-
-3
-
-14
-
-RS 101
-
 legislativo, il Gran Consiglio procede ad una seconda deliberazione.
-
-131.229
-
-Ticino
-
 2 Il Consiglio di Stato ha la facoltà di presentare le sue osservazioni
 
 entro un termine massimo di tre mesi.
@@ -1018,6 +1037,12 @@ risultante dalla divisione della somma dei voti validi ottenuti dai singoli grup
 3 Ad ogni gruppo sono assegnati tanti seggi quante volte il quoziente è
 
 contenuto nel totale dei suoi voti.
+15
+
+131.229
+
+Costituzioni cantonali
+
 4 I seggi restanti sono ripartiti dividendo il numero dei voti ottenuti da
 
 ogni gruppo per quello dei seggi già assegnatigli aumentato di uno,
@@ -1046,18 +1071,14 @@ Sedute
 
 Le sedute del Consiglio di Stato non sono pubbliche, salvo i casi previsti dalla legge.
 
-15
-
-131.229
-
-Costituzioni cantonali
-
-Art. 69
 Organizzazione
 
-1 Il Consiglio di Stato nomina annualmente tra i suoi membri un pre-
+1 Il
 
-sidente e un vicepresidente non immediatamente rieleggibili.
+Art. 69
+Consiglio di Stato nomina annualmente tra i suoi membri un
+presidente e un vicepresidente non immediatamente rieleggibili.
+
 2 Per ogni decisione del Consiglio di Stato occorre la maggioranza
 
 assoluta dei suoi membri; per ogni revoca, sospensione o modifica di
@@ -1065,12 +1086,15 @@ atti individuali e concreti occorre il voto concorde di almeno quattro
 membri.
 3 I Consiglieri di Stato non possono astenersi dal voto.
 4 Il Consiglio di Stato organizza ed esercita l’attività per mezzo dei
+
 Dipartimenti e delle altre istanze subordinate.
 5 La legge regola il diritto di ricorso contro le decisioni del Consiglio
 
 di Stato, dei Dipartimenti e delle altre istanze subordinate.
 Art. 70
 Competenze
+
+16
 
 Il Consiglio di Stato, riservati i diritti del popolo e del Gran Consiglio:
 a)
@@ -1081,6 +1105,10 @@ b)
 
 cura l’esecuzione delle leggi federali e cantonali e delle decisioni del Gran Consiglio; emana le necessarie norme mediante
 decreti esecutivi, regolamenti, risoluzioni o altre disposizioni;
+
+131.229
+
+Ticino
 
 c)
 
@@ -1119,15 +1147,9 @@ Art. 71
 Attività
 legislativa
 
-16
-
 1 Il Consiglio di Stato ha l’iniziativa per modificare la Costituzione e
+
 per presentare progetti di legge e di decreto legislativo.
-
-131.229
-
-Ticino
-
 2 Esso può avvalersi di periti o speciali commissioni e consultare i
 
 Comuni, i partiti politici ed altre organizzazioni. Chiunque può inoltrare osservazioni.
@@ -1150,16 +1172,23 @@ Tribunali
 
 essi non possono applicare norme cantonali che fossero contrarie al
 diritto federale o alla Costituzione cantonale.
+
+17
+
+131.229
+
+Costituzioni cantonali
+
 Art. 74
 Giurisdizione
 
 I tribunali hanno giurisdizione in materia civile, penale e amministrativa. A un tribunale possono essere affidate più giurisdizioni.
+Art. 75
 
 Tribunali civili
 
 1 La giurisdizione civile è esercitata:
 
-Art. 75
 a)
 
 dai Giudici di pace;
@@ -1193,13 +1222,6 @@ c)
 dal Magistrato dei minorenni.
 
 2 La legge disciplina la partecipazione dei giurati.
-
-17
-
-131.229
-
-Costituzioni cantonali
-
 3 La legge può attribuire a magistrati giudiziari ed altre autorità giudi-
 
 ziarie competenze per decisioni di prima istanza e ad autorità amministrative competenze in materia di multe.
@@ -1227,7 +1249,7 @@ dal Tribunale delle espropriazioni;
 
 e)
 
-dal Tribunale della pianificazione.
+...7
 
 2 Le decisioni di prima istanza possono essere affidate ad autorità
 
@@ -1235,6 +1257,18 @@ amministrative.
 3 La legge stabilisce l’autorità che decide i conflitti di competenza in
 
 materia di diritto amministrativo.
+
+7
+
+18
+
+Abrogata nella votazione popolare del 25 set. 2005. Garantito dall'AF il 12 giu. 2006
+(FF 2006 5653 art. 1 n. 5 2609).
+
+131.229
+
+Ticino
+
 Art. 78
 Inchieste
 giudiziarie e
@@ -1260,23 +1294,18 @@ requisiti
 La legge stabilisce l’organizzazione giudiziaria, le competenze, le
 procedure, i requisiti di formazione professionale e l’età massima per i
 magistrati.
-Art. 81
 
 Periodo di
 nomina ed
 elezione
 
-1 Il periodo di nomina dei magistrati è di sei anni.
+1 Il periodo di nomina dei magistrati è di dieci anni.8
+
+Art. 81
 2 I giudici di pace sono eletti con il sistema maggioritario nei circon-
 
 dari uninominali e con il sistema proporzionale negli altri casi.
 3 La legge regola le nomine di competenza del Gran Consiglio.
-
-18
-
-131.229
-
-Ticino
 
 Titolo IX: Revisione della Costituzione
 Art. 82
@@ -1295,11 +1324,22 @@ Art. 83
 Revisione totale:
 1. Proposta
 
+8
+
 1 La revisione totale della Costituzione può essere proposta:
 
 a)
 
 dal Consiglio di Stato;
+
+Accettato nella votazione popolare del 25 set. 2005. Garantito dall'AF il 12 giu. 2006
+(FF 2006 5653 art. 1 n. 5 2609).
+
+19
+
+131.229
+
+Costituzioni cantonali
 
 b)
 
@@ -1319,13 +1359,16 @@ Art. 84
 1 Quando la proposta è di iniziativa popolare o del Gran Consiglio i
 
 cittadini aventi diritto di voto devono preliminarmente decidere, in
-un’unica votazione, se vogliono la revisione totale e se il progetto deve essere elaborato dal Gran Consiglio oppure dalla Costituente.
+un’unica votazione, se vogliono la revisione totale e se il progetto
+deve essere elaborato dal Gran Consiglio oppure dalla Costituente.
 2 L’iniziativa popolare per la revisione totale può essere ritirata sino
+
 allo svolgimento della votazione preliminare.
 3 La Costituente viene eletta entro sei mesi nei modi stabiliti per la
 
 nomina del Gran Consiglio, con uguale numero di deputati, e resta in
-carica al massimo due anni.
+carica al massimo cinque anni.9
+
 4 Consiglio di Stato e Gran Consiglio applicano la procedura prevista
 
 per la legislazione cantonale.
@@ -1342,16 +1385,11 @@ del popolo
 
 di Stato o del Gran Consiglio avviene secondo la procedura prevista
 per la legislazione cantonale.
-2 La revisione parziale della Costituzione può essere chiesta da almeno diecimila cittadini aventi diritto di voto, secondo la procedura stabilita dalla legge.
+2 La revisione parziale della Costituzione può essere chiesta da almeno
 
-19
-
-131.229
-
-Costituzioni cantonali
-
+diecimila cittadini aventi diritto di voto, secondo la procedura stabilita
+dalla legge.
 3 La revisione parziale deve limitarsi ad un campo normativo unitario;
-
 può comprendere più disposizioni.
 4 La raccolta delle firme deve avvenire entro sessanta giorni dalla data
 
@@ -1359,12 +1397,23 @@ di pubblicazione nel Foglio ufficiale della domanda di iniziativa.
 Art. 86
 3. Ricevibilità
 
+9
+
+20
+
 Se il numero di firme è raggiunto, il Gran Consiglio esamina preliminarmente la ricevibilità della domanda di iniziativa, verificandone la
 conformità al diritto superiore, l’unità della forma e della materia e
 l’attuabilità entro un anno dalla pubblicazione nel Foglio ufficiale del
 risultato della domanda.
-Art. 87
 
+Accettato nella votazione popolare del 25 set. 2005. Garantito dall'AF il 12 giu. 2006
+(FF 2006 5653 art. 1 n. 5 2609).
+
+131.229
+
+Ticino
+
+Art. 87
 4. Forma della
 iniziativa popolare
 
@@ -1387,26 +1436,19 @@ controprogetto
 Se all’iniziativa popolare per la revisione parziale il Gran Consiglio
 contrappone un proprio progetto, i cittadini aventi diritto di voto devono decidere, in un’unica votazione, se preferiscono l’iniziativa o il
 controprogetto rispetto al diritto vigente; hanno pure la facoltà di accettare o respingere entrambe le proposte e di esprimere la loro preferenza nel caso in cui iniziativa e controprogetto vengano accettati.
-Art. 89
 
 Termini
 
 1 Nel caso di revisione totale, l’autorità designata deve allestire il pro-
 
+Art. 89
 getto entro cinque anni dalla pubblicazione nel Foglio ufficiale dei
 risultati della votazione preliminare.
 2 Nel caso di revisione parziale, il Gran Consiglio deve concludere le
 
-deliberazioni entro due anni dalla pubblicazione nel Foglio ufficiale
-del risultato della domanda d’iniziativa popolare o dalla presentazione
-del messaggio relativo del Consiglio di Stato.
-
-20
-
-131.229
-
-Ticino
-
+deliberazioni entro 18 mesi dalla pubblicazione nel Foglio ufficiale del
+risultato della domanda d’iniziativa popolare o dalla presentazione del
+messaggio relativo del Consiglio di Stato.10
 Art. 90
 Votazione
 
@@ -1415,13 +1457,23 @@ Votazione
 Costituzione deve aver luogo entro sessanta giorni dalla pubblicazione
 nel Foglio ufficiale del risultato della domanda.
 2 Le altre votazioni in materia di iniziativa costituzionale devono aver
-
 luogo entro sessanta giorni dalla conclusione delle deliberazioni del
 Gran Consiglio o della Costituente.
 3 La votazione sull’iniziativa per la revisione parziale deve aver luogo
 
 in ogni caso al più tardi entro due anni dalla pubblicazione nel Foglio
 ufficiale del risultato della domanda.
+
+10
+
+Accettato nella votazione popolare del 25 set. 2005. Garantito dall'AF il 12 giu. 2006
+(FF 2006 5653 art. 1 n. 5 2609).
+
+21
+
+131.229
+
+Costituzioni cantonali
 
 Titolo X: Norme transitorie e finali
 Art. 91
@@ -1440,9 +1492,9 @@ diritto attuale
 1 Il diritto in vigore mantiene la propria validità. Le norme material-
 
 mente contrarie alla Costituzione decadono.
-2 Le norme adottate secondo una procedura non più prevista dalla Co-
+2 Le norme adottate secondo una procedura non più prevista dalla
 
-stituzione rimangono in vigore. La loro modificazione soggiace alla
+Costituzione rimangono in vigore. La loro modificazione soggiace alla
 nuova procedura.
 Art. 93
 Nuovo diritto
@@ -1451,9 +1503,9 @@ Nuovo diritto
 
 cinque anni dall’entrata in vigore.
 2 Entro un anno dall’entrata in vigore della Costituzione il Consiglio
+
 di Stato informa il Gran Consiglio con un rapporto sulle necessarie
 modifiche legislative. Il Gran Consiglio lo discute.
-
 Art. 94
 Iniziative
 popolari e
@@ -1462,14 +1514,8 @@ facoltativi
 
 Iniziative depositate e referendum promossi contro leggi e decreti legislativi approvati prima dell’entrata in vigore della Costituzione sono
 regolati dal vecchio diritto.
-
-21
-
-131.229
-
-Costituzioni cantonali
-
 Art. 95
+
 Autorità e
 magistrati
 
@@ -1487,7 +1533,7 @@ I numeri indicano gli articoli e parti d’articolo della Costituzione
 Agenti dello Stato v. Dipendenti
 Amnistia 59o
 Amministrazione
-– esame ed approvazione dell'– 59g
+– esame ed approvazione dell’– 59g
 – competenza del Gran Consiglio 70d
 Assise vedi Tribunali
 Autorità
@@ -1578,12 +1624,12 @@ Costituzione cantonale
 – revisione parziale 85
 – revisione totale 83, 84
 – ricevibilità 86
+– votazione 90
 
 23
 
 131.229
 
-– votazione 90
 Costituzione federale
 – convocazione straordinaria 59r
 – sovranità del Cantone 1
@@ -1631,19 +1677,19 @@ Elezioni
 – del Municipio 18
 Esclusione
 – dai diritti politici 272
-– dall'ufficio 55
+– dall’ufficio 55
 Funzionari v. Dipendenti
 Giudice
 – diritto al – 101
 – di pace 35, 81
 – incompatibilità 54
 v. anche Tribunale (i)
+Garanzia
 
 24
 
 Costituzioni cantonali
 
-Garanzia
 – del Comune 16
 – dei diritti individuali 4, 8
 – di segretezza del voto 31
@@ -1671,7 +1717,7 @@ Incompatibilità
 Ineleggibilità 67
 Informazione
 – libertà di – 8c
-– facilitazione dell'– 142
+– facilitazione dell’– 142
 – sugli oggetti in votazione 34
 – sulle attività delle autorità 56
 Iniziativa
@@ -1684,7 +1730,7 @@ Iniziativa
 – ricevibilità 38
 – votazione 46
 Istruzione pubblica
-– garanzia dell'– 14f
+– garanzia dell’– 14f
 – formazione scolastica gratuita 132
 Libertà v. Diritti
 Magistrati
@@ -1698,10 +1744,10 @@ Magistrati
 v. anche Tribunali
 Municipio
 – competenze, composizione, elezione 18, 35
+– durata in carica 18
 
 Ticino
 
-– durata in carica 18
 – organizzazione del – 17
 Naturalizzazione cantonale v. Cittadinanza
 Nomine
@@ -1742,7 +1788,7 @@ Proporzionale, elezione del
 – Gran Consiglio 58
 – Magistrati giudicanti 81
 Protezione
-– dell'ambiente 14i
+– dell’ambiente 14i
 – del bambino 132
 – dei dati personali 8d
 – giuridica 10
