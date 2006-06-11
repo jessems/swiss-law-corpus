@@ -4,8 +4,8 @@ sr: "131.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/523_fga"
 title: "Constitution de la République et Canton de Neuchâtel, du 24 septembre 2000"
 lang: "fr"
-version: "2002-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20020101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20020101-fr-pdf-a.pdf"
+version: "2006-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20060612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20060612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ de la République et Canton de Neuchâtel
 
 131.233
 
-du 24 septembre 2000 (Etat le 16 octobre 2001)
+du 24 septembre 2000 (Etat le 11 juillet 2006)
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine,
@@ -52,12 +52,10 @@ Art. 3
 Armoiries
 du canton
 
-Les armoiries du canton sont:
-Tiercé en pal de sinople, d’argent et de gueules, une croisette du
-second au canton senestre du chef.
-
 Langue officielle
 
+Les armoiries du canton sont:
+Tiercé en pal de sinople, d’argent et de gueules, une croisette du second au canton senestre du chef.
 Art. 4
 La langue officielle du canton est le français.
 
@@ -108,8 +106,7 @@ création d’emplois;
 
 g.
 
-l’équilibre entre les régions, ainsi que la collaboration et la
-péréquation financière intercommunales;
+l’équilibre entre les régions, ainsi que la collaboration et la péréquation financière intercommunales;
 
 h.
 
@@ -150,6 +147,7 @@ q.
 la coopération intercantonale et internationale.
 
 2 Lorsqu’ils accomplissent leurs tâches et en cas de conflit d’intérêts,
+
 l’Etat et les communes privilégient les intérêts des générations futures.
 Ils prêtent une attention particulière aux exigences du développement
 durable et au maintien de la biodiversité.
@@ -168,7 +166,9 @@ publiques
 1 L’Etat et les communes répondent des dommages que leurs agents,
 
 dans l’exercice de leurs fonctions, causent sans droit à des tiers.
-2 La loi fixe les conditions auxquelles l’Etat et les communes répondent des dommages que leurs agents causent de manière licite.
+2 La loi fixe les conditions auxquelles l’Etat et les communes répon-
+
+dent des dommages que leurs agents causent de manière licite.
 
 Titre II
 Chapitre 1
@@ -195,9 +195,9 @@ sexe, de sa langue, de sa situation sociale, de son mode de vie, de ses
 convictions religieuses, philosophiques ou politiques ou du fait d’une
 déficience physique, mentale ou psychique.
 2 La femme et l’homme sont égaux en droit. Ils ont droit notamment à
+
 la même formation, à un salaire égal pour un travail de valeur égale,
 ainsi qu’à un accès égal à la fonction publique.
-
 Art. 9
 Protection
 de la bonne foi,
@@ -207,13 +207,13 @@ non-rétroactivité
 des lois
 
 1 Toute personne a le droit d’être protégée dans sa bonne foi et traitée
-sans arbitraire par les pouvoirs publics.
 
 Liberté
 personnelle
 
 1 La liberté personnelle est garantie.
 
+sans arbitraire par les pouvoirs publics.
 2 Sont interdites les lois rétroactives qui entraînent des charges sup-
 
 plémentaires pour les particuliers.
@@ -278,15 +278,17 @@ Liberté
 d’établissement
 
 Le libre choix du domicile et du lieu de séjour est garanti.
+
+Liberté religieuse
+
+1 Toute personne a le droit de choisir librement sa religion et ses con-
+
 Art. 16
-
-Liberté religieuse 1 Toute personne a le droit de choisir librement sa religion et ses con-
-
 victions philosophiques et de les professer individuellement ou collectivement.
 2 Toute personne a le droit d’appartenir à une communauté religieuse
+
 et d’accomplir un acte ou de suivre un enseignement religieux. Nul ne
 peut y être contraint.
-
 Art. 17
 Libertés de
 communication
@@ -295,8 +297,9 @@ et d’information
 4
 
 1 Toute personne a le droit de former son opinion, de l’exprimer et de
-la communiquer librement, par la parole, l’écrit, l’image, le geste ou
-de toute autre manière.
+
+la communiquer librement, par la parole, l’écrit, l’image, le geste ou de
+toute autre manière.
 
 131.233
 
@@ -337,6 +340,7 @@ Art. 21
 Droit de pétition
 
 1 Toute personne a le droit d’adresser une pétition aux autorités et de
+
 récolter des signatures à cet effet.
 2 Les
 
@@ -361,13 +365,12 @@ Liberté de la
 langue
 
 La liberté de la langue est garantie.
-Art. 25
 
 Propriété
 
 1 La propriété est garantie.
-2 En cas d’expropriation ou de restriction de la propriété équivalant à
-une expropriation, une pleine indemnité est due.
+
+Art. 25
 
 5
 
@@ -375,17 +378,20 @@ une expropriation, une pleine indemnité est due.
 
 Constitutions cantonales
 
+2 En cas d’expropriation ou de restriction de la propriété équivalant à
+
+une expropriation, une pleine indemnité est due.
 Art. 26
 Liberté
 économique
 
 1 La liberté économique est garantie.
-2 Sont en particulier garantis
+2 Sont
 
-le libre choix de la profession et de
+en particulier garantis le libre choix de la profession et de
 l’emploi ainsi que le libre exercice de l’activité économique.
-
 Art. 27
+
 Liberté syndicale 1 Les
 
 travailleuses et les travailleurs, les employeuses et les employeurs, ainsi que leurs organisations, ont le droit de se syndiquer
@@ -406,6 +412,7 @@ générales de
 procédure
 
 1 Toute personne partie à une procédure judiciaire ou administrative a
+
 droit à un traitement équitable de sa cause et à une décision rendue
 dans un délai raisonnable.
 2 Les parties ont, dans toute procédure, le droit d’être entendues, de
@@ -433,32 +440,38 @@ liberté
 1 Nul ne peut être privé de sa liberté si ce n’est dans les cas et selon les
 
 Art. 30
-formes prévus par la loi.
-2 Toute personne privée de liberté doit aussitôt être informée, dans une
-
-langue qu’elle comprend, des raisons de cette privation de liberté et
-des droits qui lui appartiennent.
 
 6
+
+formes prévus par la loi.
 
 131.233
 
 Neuchâtel
 
+2 Toute personne privée de liberté doit aussitôt être informée, dans une
+
+langue qu’elle comprend, des raisons de cette privation de liberté et
+des droits qui lui appartiennent.
 3 Toute personne arrêtée par la police doit être présentée à une autorité
+
 judiciaire dans le plus court délai. Si celle-ci maintient la détention, la
 personne détenue a le droit d’être jugée dans un délai raisonnable ou
 d’être libérée.
-4 Toute personne privée de liberté a le droit de faire contrôler la légalité de cette privation de liberté dans une procédure judiciaire simple et
+4 Toute personne privée de liberté a le droit de faire contrôler la léga-
+
+lité de cette privation de liberté dans une procédure judiciaire simple et
 rapide.
 5 Si la privation de liberté s’avère illégale ou injustifiée, l’Etat répare
-le préjudice subi.
 
+le préjudice subi.
 Art. 31
 Garanties
 pénales
 
-1 Toute personne est présumée innocente tant qu’elle n’a pas été condamnée par un jugement entré en force.
+1 Toute personne est présumée innocente tant qu’elle n’a pas été con-
+
+damnée par un jugement entré en force.
 2 Nul ne peut être condamné pour une action ou une omission qui
 
 n’était pas punissable au moment où elle a eu lieu, ni être poursuivi ou
@@ -503,14 +516,14 @@ Chapitre 2
 Buts et mandats sociaux
 
 Art. 34
-1 Dans les limites de leurs compétences et en complément de l’initiaFormation,
-travail, logement,
-tive et de la responsabilité des autres collectivités et des particuliers,
-protection
+Formation,
+travail, logement, protection
 sociale, famille
-l’Etat et les communes prennent des mesures permettant à toute per-
 
-sonne:
+1 Dans les limites de leurs compétences et en complément de l’initia-
+
+tive et de la responsabilité des autres collectivités et des particuliers,
+l’Etat et les communes prennent des mesures permettant à toute personne:
 a.
 
 de se former et de se perfectionner selon ses aptitudes et ses
@@ -531,10 +544,10 @@ de bénéficier de l’aide nécessaire lorsqu’elle se trouve dans le
 besoin notamment pour raison d’âge, de maladie ou de déficience physique, mentale ou psychique.
 
 2 L’Etat et les communes tiennent compte des intérêts de la famille. Ils
+
 veillent en particulier à la création de conditions qui favorisent la
 maternité et la paternité et qui permettent notamment de concilier la
 vie familiale et la vie professionnelle.
-
 Art. 35
 Réalisation de
 l’égalité entre
@@ -562,9 +575,9 @@ Le corps
 électoral
 
 1 Sont électrices ou électeurs en matière cantonale, s’ils sont âgés de
+
 dix-huit ans révolus et s’ils ne sont pas interdits pour cause de maladie
 mentale ou de faiblesse d’esprit:
-
 a.
 
 8
@@ -610,10 +623,10 @@ suisse
 système du scrutin majoritaire à deux tours. Le panachage est admis.
 Sont éligibles les électrices et les électeurs de nationalité suisse.
 3 L’élection a lieu tous les quatre ans, en même temps que celle de la
+
 députation au Conseil national suisse. Sont réservées les élections
 complémentaires pour le cas de vacance pendant la période de quatre
 ans.
-
 Art. 40
 Initiative
 populaire
@@ -626,7 +639,9 @@ les signatures doivent être réunies dans un délai de six mois.
 l’adoption, la modification ou l’abrogation d’un acte du Grand Conseil
 qui est lui-même exposé à un référendum populaire facultatif en vertu
 de l’art. 42, al. 2, let. a à c.
-3 L’initiative revêt la forme d’un projet rédigé ou celle d’une proposition générale. Elle doit respecter le principe de l’unité de la matière.
+3 L’initiative revêt la forme d’un projet rédigé ou celle d’une proposi-
+
+tion générale. Elle doit respecter le principe de l’unité de la matière.
 4 Sont réservées les dispositions sur la révision de la Constitution.
 
 Art. 41
@@ -634,27 +649,24 @@ Motion populaire
 
 Cent électrices ou électeurs peuvent adresser une motion au Grand
 Conseil. Le Grand Conseil traite la motion populaire comme l’initiative d’un de ses membres.
-
 9
 
 131.233
 
 Constitutions cantonales
 
+Art. 42
 Référendum
 populaire
 facultatif
 
 1 La faculté de demander le vote populaire appartient à 4500 électrices
 
-Art. 42
 ou électeurs, dont les signatures doivent être réunies dans un délai de
 quarante jours à compter de la publication de l’acte attaqué.
-2 La demande de vote populaire peut
+2 La demande de vote populaire peut avoir pour objet un acte du Grand
 
-avoir pour objet un acte du
-
-Grand Conseil parmi les suivants:
+Conseil parmi les suivants:
 a.
 
 les lois;
@@ -670,8 +682,7 @@ les décrets par lesquels le Grand Conseil adresse une initiative
 
 d.
 
-les avis que le Grand Conseil donne à l’autorité fédérale au
-sujet de l’implantation d’une installation atomique;
+les avis que le Grand Conseil donne à l’autorité fédérale au sujet de l’implantation d’une installation atomique;
 
 e.
 
@@ -697,8 +708,8 @@ déclarées urgentes par une décision prise à la majorité des deux tiers
 des membres du Grand Conseil qui prennent part au vote. Ces lois
 peuvent être mises en vigueur immédiatement. Leur durée d’application doit être limitée.
 2 Si le vote populaire est demandé, la loi devient caduque un an après
-qu’elle est entrée en vigueur, à moins qu’elle n’ait été, dans l’intervalle, acceptée par le peuple. La loi caduque ne peut pas être renouvelée selon la procédure de l’urgence.
 
+qu’elle est entrée en vigueur, à moins qu’elle n’ait été, dans l’intervalle, acceptée par le peuple. La loi caduque ne peut pas être renouvelée selon la procédure de l’urgence.
 Art. 44
 Référendum
 populaire
@@ -761,14 +772,13 @@ aussi déclarer éligibles au Conseil d’Etat et aux autorités judiciaires
 des personnes qui sont domiciliées dans un autre canton suisse.
 Art. 48
 
-Cas
+1 Nul ne peut être membre simultanément du Grand Conseil, du ConCas
 d’incompatibilité
-
-1 Nul ne peut être membre simultanément du Grand Conseil, du Con-
 
 seil d’Etat ou d’une autorité judiciaire. Toutefois, les membres non
 permanents d’une autorité judiciaire peuvent être membres du Grand
 Conseil.
+
 2 Les membres du personnel de l’administration cantonale ne peuvent
 
 être membres simultanément ni du Conseil d’Etat ni, sous réserve
@@ -783,11 +793,11 @@ d’Etat; la loi définit ces catégories.
 
 Constitutions cantonales
 
+Art. 49
 Récusation
 
 1 Les membres des autorités cantonales, de même que le personnel de
 
-Art. 49
 l’administration cantonale, doivent se récuser lorsque sont traitées des
 affaires qui les concernent personnellement.
 2 Les cas de récusation dans les procédures judiciaires ou administrati-
@@ -800,9 +810,9 @@ Immunité
 
 poursuivis pour les propos qu’ils tiennent devant le Grand Conseil ou
 l’un de ses organes.
-2 La loi peut en outre prévoir des dispositions spéciales sur la pour-
+2 La loi peut en outre prévoir des dispositions spéciales sur la poursuite
 
-suite pénale des membres du Conseil d’Etat et des tribunaux supérieurs.
+pénale des membres du Conseil d’Etat et des tribunaux supérieurs.
 Art. 51
 Devoir
 d’information
@@ -816,9 +826,7 @@ Nombre de
 membres et
 mode d’élection
 
-1 Le pouvoir législatif est attribué à un Grand Conseil de 115 mem-
-
-bres.
+1 Le pouvoir législatif est attribué à un Grand Conseil de 115 membres.
 2 Le Grand Conseil est élu par le peuple selon le système de la repré-
 
 sentation proportionnelle. La loi définit les circonscriptions électorales. Elle assure une représentation équitable des différentes parties du
@@ -827,7 +835,8 @@ territoire du canton.
 
 membres empêchés.
 Art. 53
-Durée de la législature
+Durée de la
+législature
 
 Le Grand Conseil est élu pour quatre ans et renouvelé intégralement.
 Ses membres sont rééligibles. La législature prend fin quand le Grand
@@ -871,6 +880,17 @@ rise le recours à l’emprunt et fixe la limite de l’endettement.
 
 domaine public, sauf les cas qui relèvent de la compétence exclusive
 du Conseil d’Etat.
+3 Doivent être votés à la majorité des trois cinquièmes des membres du
+
+Grand Conseil les lois et décrets qui entraînent de nouvelles dépenses
+importantes pour le canton, une diminution ou une augmentation
+importante de ses recettes fiscales. La loi définit les notions de dépense
+nouvelle importante, de diminution et d’augmentation importantes des
+recettes fiscales.1
+4 La même majorité est requise pour l’adoption de tout budget annuel
+
+dérogeant aux dispositions prévues par la loi en matière de limite de
+l’endettement.2
 Art. 58
 Planification
 
@@ -881,11 +901,25 @@ Art. 59
 Haute
 surveillance
 
+1
+2
+
 Le Grand Conseil exerce la haute surveillance sur l’activité du Conseil
 d’Etat et de l’administration. Il exerce également la haute surveillance
 sur la gestion du Tribunal cantonal.
-Art. 60
 
+Accepté en votation populaire du 5 juin 2005. Garanti par l'Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 6 2725).
+Accepté en votation populaire du 5 juin 2005. Garanti par l'Ass. féd. le 12 juin 2006
+(FF 2006 5853 art. 1 ch. 6 2725).
+
+13
+
+131.233
+
+Constitutions cantonales
+
+Art. 60
 Elections
 
 Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les exceptions prévues par la loi.
@@ -903,17 +937,12 @@ aux cantons;
 
 b.
 
-donne l’avis du canton prévu par la législation fédérale au
-sujet de l’implantation d’une installation atomique;
+donne l’avis du canton prévu par la législation fédérale au sujet
+de l’implantation d’une installation atomique;
 
 c.
 
 donne, s’il le veut, son avis lors d’autres consultations fédérales;
-13
-
-131.233
-
-Constitutions cantonales
 
 d.
 
@@ -931,8 +960,7 @@ décrète l’amnistie et accorde la grâce;
 
 g.
 
-tranche les conflits de compétence qui surgissent entre les
-autorités cantonales;
+tranche les conflits de compétence qui surgissent entre les autorités cantonales;
 
 h.
 
@@ -956,6 +984,7 @@ Art. 63
 Organes
 
 1 Le Grand Conseil élit chaque année sa présidente ou son président et
+
 forme un bureau.
 2 Les membres du Grand Conseil peuvent se constituer en groupes
 
@@ -964,6 +993,12 @@ politiques.
 
 tif des groupes, des commissions, qui ont en particulier pour tâche de
 préparer ses délibérations.
+14
+
+131.233
+
+Neuchâtel
+
 Art. 64
 Initiative
 
@@ -971,7 +1006,10 @@ Initiative
 
 appartient à chaque membre du Grand Conseil, ainsi
 qu’au bureau, aux groupes et aux commissions.
-2 L’initiative appartient également au Conseil d’Etat et à chaque commune.
+
+2 L’initiative appartient également au Conseil d’Etat et à chaque com-
+
+mune.
 3 Sont
 
 réservées les dispositions sur l’initiative populaire et sur la
@@ -981,13 +1019,8 @@ Art. 65
 Publicité des
 délibérations
 
-14
-
-Les délibérations du Grand Conseil sont publiques. La loi règle les exceptions.
-
-131.233
-
-Neuchâtel
+Les délibérations du Grand Conseil sont publiques. La loi règle les
+exceptions.
 
 Chapitre 3 Le Conseil d’Etat
 A. Composition
@@ -1026,33 +1059,32 @@ Législation
 1 Le Conseil d’Etat prépare, en règle générale, les projets de lois.
 2 Il édicte des ordonnances dans le cadre de la Constitution et des lois.
 
-Art. 70
-Traités
-
-1 Le Conseil d’Etat négocie, conclut et ratifie les traités internationaux
-
-et les traités intercantonaux.
-2 L’approbation du Grand Conseil est réservée, à moins qu’une loi ou
-
-un traité approuvé par le Grand Conseil n’en dispose autrement.
-3 Le Conseil d’Etat informe en temps utile le Grand Conseil de ses
-intentions en matière de politique extérieure et notamment des traités
-qu’il se propose de conclure. La loi prévoit les cas dans lesquels il
-consulte le Grand Conseil ou l’une de ses commissions.
-
 15
 
 131.233
 
 Constitutions cantonales
 
+Art. 70
+Traités
+
+1 Le Conseil d’Etat négocie, conclut et ratifie les traités internationaux
+et les traités intercantonaux.
+2 L’approbation du Grand Conseil est réservée, à moins qu’une loi ou
+
+un traité approuvé par le Grand Conseil n’en dispose autrement.
+3 Le Conseil d’Etat informe en temps utile le Grand Conseil de ses
+
+intentions en matière de politique extérieure et notamment des traités
+qu’il se propose de conclure. La loi prévoit les cas dans lesquels il
+consulte le Grand Conseil ou l’une de ses commissions.
 Art. 71
 Finances
 
 1 Le Conseil d’Etat prépare le projet de budget et présente les comptes.
 2 Il décide des dépenses ainsi que des acquisitions et des aliénations du
-
 domaine public dans les limites fixées par la loi.
+
 Art. 72
 Exécution
 
@@ -1068,6 +1100,8 @@ Art. 74
 
 Autres
 compétences
+
+16
 
 Le Conseil d’Etat:
 a.
@@ -1102,6 +1136,10 @@ g.
 
 exerce les autres compétences que lui attribuent les lois.
 
+131.233
+
+Neuchâtel
+
 Art. 75
 Pouvoirs
 exceptionnels en
@@ -1116,32 +1154,31 @@ prend toutes les mesures nécessaires pour protéger la population.
 
 peut se réunir.
 
-16
-
-131.233
-
-Neuchâtel
-
 C. Organisation
 Art. 76
 Autonomie du
 Conseil d’Etat
 
 1 Le Conseil d’Etat s’organise de manière autonome.
-2 Il élit chaque année sa présidente ou son président.
 
-Art. 77
 Administration
 cantonale et
 système
 départemental
 
 1 Le Conseil d’Etat dirige l’administration cantonale.
-2 L’administration cantonale est divisée en départements. Chaque
-membre du Conseil d’Etat dirige un ou plusieurs départements.
-3 Le Conseil d’Etat nomme le personnel de l’administration, qui est
-soumis à ses instructions et à sa surveillance.
 
+2 Il élit chaque année sa présidente ou son président.
+
+Art. 77
+2 L’administration
+
+cantonale est divisée en départements. Chaque
+membre du Conseil d’Etat dirige un ou plusieurs départements.
+
+3 Le Conseil d’Etat nomme le personnel de l’administration, qui est
+
+soumis à ses instructions et à sa surveillance.
 Art. 78
 Chancellerie
 d’Etat
@@ -1155,13 +1192,22 @@ Rapports entre le Grand Conseil et le Conseil d’Etat
 Art. 79
 Informations
 
-1 Le Grand Conseil et ses commissions ont le droit d’obtenir du Conseil d’Etat et de l’administration toutes les informations dont ils ont
+1 Le Grand Conseil et ses commissions ont le droit d’obtenir du Con-
+
+seil d’Etat et de l’administration toutes les informations dont ils ont
 besoin pour accomplir leurs tâches, notamment dans l’exercice de la
 haute surveillance. En cas de contestation, le Grand Conseil tranche
 après avoir entendu le Conseil d’Etat.
 2 Le droit individuel des membres du Grand Conseil à obtenir des
 
 informations est réglé par la loi.
+
+17
+
+131.233
+
+Constitutions cantonales
+
 Art. 80
 Programme de
 législature et
@@ -1170,18 +1216,11 @@ plan financier
 1 Dans la première année de la législature, le Conseil d’Etat présente
 
 au Grand Conseil un programme politique, dans lequel il annonce ce
-qu’il se propose de faire au cours de cette législature. Il accompagne
-ce programme d’un plan financier.
+qu’il se propose de faire au cours de cette législature. Il accompagne ce
+programme d’un plan financier.
 2 Le Grand Conseil prend connaissance du programme et du plan. Il en
 
 fait l’objet d’un débat.
-
-17
-
-131.233
-
-Constitutions cantonales
-
 Art. 81
 Motion et
 recommandation
@@ -1189,14 +1228,12 @@ recommandation
 1 Par la motion, le Grand Conseil peut enjoindre au Conseil d’Etat de
 
 lui adresser un rapport ou un projet.
-2 Par la recommandation, le Grand Conseil peut inviter
+2 Par la recommandation, le Grand Conseil peut inviter le Conseil
 
-le Conseil
 d’Etat à prendre une mesure qui relève de la compétence législative de
 celui-ci. La proposition de recommandation doit être signée par vingt
 membres du Grand Conseil.
 Art. 82
-
 Participation du
 Conseil d’Etat
 aux séances du
@@ -1240,22 +1277,22 @@ audiences,
 motivation des
 jugements
 
+18
+
 Les audiences des tribunaux sont publiques. Les jugements doivent
 être motivés par écrit. La loi règle les exceptions.
+
+131.233
+
+Neuchâtel
+
 Art. 86
-
 Droit applicable
-
-18
 
 Les tribunaux appliquent le droit fédéral et le droit cantonal. Ils
 n’appliquent pas les dispositions législatives ou réglementaires qui
 sont contraires à un droit supérieur. Sont réservées les règles du droit
 fédéral relatives à l’application des lois fédérales.
-
-131.233
-
-Neuchâtel
 
 Titre V
 Chapitre 1
@@ -1311,15 +1348,6 @@ des communes
 aucune fusion ni division de communes, non plus
 qu’aucune cession de territoire d’une commune à une autre, ne peut
 avoir lieu sans le consentement des communes touchées.
-Art. 92
-Collaboration
-intercommunale
-
-1 L’Etat encourage la collaboration intercommunale, sous forme de
-syndicats ou d’autres types de regroupements.
-2 La collaboration
-
-peut être imposée dans certains domaines, lorsqu’elle est nécessaire à l’accomplissement des tâches des communes.
 
 19
 
@@ -1327,12 +1355,23 @@ peut être imposée dans certains domaines, lorsqu’elle est nécessaire à l�
 
 Constitutions cantonales
 
+Art. 92
+Collaboration
+intercommunale
+
+1 L’Etat encourage la collaboration intercommunale, sous forme de
+
+syndicats ou d’autres types de regroupements.
+2 La
+
+collaboration peut être imposée dans certains domaines, lorsqu’elle est nécessaire à l’accomplissement des tâches des communes.
+
 3 Dans
 
 son fonctionnement, la collaboration intercommunale doit
 ménager les procédures démocratiques.
-
 Art. 93
+
 Pouvoir fiscal
 et péréquation
 financière
@@ -1349,36 +1388,40 @@ de l’autonomie
 des communes
 
 L’autonomie des communes est garantie dans les limites de la législation cantonale.
-Art. 95
 
 Organisation
 
 1 Chaque commune a un Conseil général, qui est l’autorité législative,
 
+Art. 95
 et un Conseil communal, qui est l’autorité exécutive.
 2 Les deux conseils sont élus pour quatre ans.
 3 Le Conseil général est élu par le peuple de la commune; l’élection se
+
 fait selon le système de la représentation proportionnelle, sauf les exceptions réglées par la loi.
 4 Pour le Conseil communal, la commune décide s’il est élu par le
+
 peuple ou par le Conseil général et fixe le système électoral.
 5 La loi détermine le corps électoral communal et règle la procédure
+
 électorale, de même que ce qui a trait à l’initiative et au référendum
 populaires.
-
 Art. 96
 Surveillance
 de l’Etat
 
 1 L’activité des autorités communales est soumise à la surveillance de
+
 l’Etat.
 2 La surveillance de l’Etat a pour objet de contrôler que l’activité des
+
 autorités communales est conforme au droit. La loi peut, dans certains
 domaines, étendre la surveillance de l’Etat au contrôle de l’opportunité
 des actes communaux.
 3 L’Etat peut se substituer aux autorités communales qui, après y avoir
+
 été dûment invitées, ne prendraient pas les mesures que la législation
 leur impose.
-
 20
 
 131.233
@@ -1390,18 +1433,21 @@ Etat, Eglises reconnues et autres communautés religieuses
 Art. 97
 Principes
 
-1 L’Etat tient compte de la dimension spirituelle de la personne
-humaine et de sa valeur pour la vie sociale.
+1 L’Etat tient compte de la dimension spirituelle de la personne hu-
+
+maine et de sa valeur pour la vie sociale.
 2 L’Etat est séparé des Eglises et des autres communautés religieuses.
+
 Il peut toutefois les reconnaître comme institutions d’intérêt public.
 3 L’indépendance des Eglises et des autres communautés religieuses
-est garantie.
 
+est garantie.
 Art. 98
 Eglises
 reconnues
 
 1 L’Etat reconnaît l’Eglise réformée évangélique, l’Eglise catholique
+
 romaine et l’Eglise catholique chrétienne du canton de Neuchâtel
 comme des institutions d’intérêt public représentant les traditions
 chrétiennes du pays.
@@ -1435,10 +1481,9 @@ Principes
 1 La Constitution peut être révisée en tout temps, totalement ou par-
 
 tiellement.
-2 La
+2 La révision partielle doit respecter le principe de l’unité de la ma-
 
-révision partielle doit respecter le principe de l’unité de la
-matière.
+tière.
 
 21
 
@@ -1464,11 +1509,9 @@ b.
 dans l’affirmative, si elle sera élaborée par une Assemblée
 constituante ou par le Grand Conseil.
 
-3 Si la révision doit être élaborée par
+3 Si la révision doit être élaborée par une Assemblée constituante,
 
-une Assemblée constituante,
 celle-ci est composée conformément à l’art. 52.
-
 Art. 102
 Révision
 partielle
@@ -1478,13 +1521,16 @@ partielle
 demandée par 6000 électrices ou électeurs agissant par la voie de
 l’initiative populaire.
 2 L’initiative populaire s’adresse au Grand Conseil. Elle revêt la forme
+
 d’un projet rédigé ou celle d’une proposition générale.
-3 Lorsque l’initiative revêt la forme d’un projet rédigé, le Grand Conseil la soumet au vote populaire et décide s’il en recommande
+3 Lorsque l’initiative revêt la forme d’un projet rédigé, le Grand Con-
+
+seil la soumet au vote populaire et décide s’il en recommande
 l’acceptation ou le rejet. Dans ce dernier cas, il peut lui opposer un
 contre-projet.
-4 Lorsque l’initiative
+4 Lorsque
 
-revêt la forme d’une proposition générale, le
+l’initiative revêt la forme d’une proposition générale, le
 Grand Conseil décide s’il l’approuve ou s’il la désapprouve. S’il
 l’approuve, il élabore la révision demandée. S’il la désapprouve, il la
 soumet à un vote populaire préalable, avec ou sans contre-projet. Si le
@@ -1523,8 +1569,8 @@ Abrogations
 Sont abrogés:
 a.
 
-la Constitution de la République et Canton de Neuchâtel, du
-21 novembre 1858;
+la Constitution de la République et Canton de Neuchâtel, du 21
+novembre 1858;
 
 b.
 
@@ -1532,9 +1578,7 @@ le décret concernant les couleurs cantonales, du 11 avril 1848;
 
 c.
 
-le décret constitutionnel concernant l’application de la loi
-fédérale sur l’utilisation pacifique de l’énergie atomique et la
-protection contre les radiations, du 29 janvier 1979.
+le décret constitutionnel concernant l’application de la loi fédérale sur l’utilisation pacifique de l’énergie atomique et la protection contre les radiations, du 29 janvier 1979.
 
 Art. 106
 Adaptations
@@ -1553,10 +1597,10 @@ Art. 107
 Entrée en
 vigueur
 
-1 La présente Constitution est soumise au vote du peuple.
-2 Le Grand Conseil fixe la date de son entrée en vigueur.1
+3
 
-1
+1 La présente Constitution est soumise au vote du peuple.
+2 Le Grand Conseil fixe la date de son entrée en vigueur.3
 
 Elle entre en vigueur le 1er janv. 2002 (Décret du Grand Conseil du 19 juin 2001).
 
@@ -1612,12 +1656,12 @@ Chancellerie d’Etat 78
 Chef-lieu 2
 Commissions
 – du Grand Conseil 633, 641
-– consultation du Conseil d'Etat 703
+– consultation du Conseil d’Etat 703
+– droit à l’information 791
 
 24
 
-– droit à l'information 791
-– participation du Conseil d'Etat 82
+– participation du Conseil d’Etat 82
 Communes
 – division du canton 14
 – tâches 5
@@ -1663,11 +1707,11 @@ Constitution
 – révision de la constitution cantonale
 100 à 104
 – adaptations formelles 106
+Contre-projet
+– du Grand Conseil 44, 102
 
 Neuchâtel
 
-Contre-projet
-– du Grand Conseil 44, 102
 Corps électoral 37
 Correspondance
 – droit 111
@@ -1719,13 +1763,12 @@ télécommunications 11
 – – de l’enfant 14
 – – liberté d’établissement 15
 – – liberté religieuse 16
-
-131.233
-
 – – liberté de communication et
 d’information 17
 – – à l’information 18
 – – liberté d’association 19
+
+131.233
 – – liberté de réunion et de manifestation 20
 – – de pétition 21
 – – liberté de l’enseignement et
@@ -1779,15 +1822,14 @@ Eligibilité
 Emploi
 – libre choix 262
 – création 51
-
-25
-
-131.233
-
 Emprunts
 – compétence du Grand Conseil 57
 Endettement
 – limite 57
+
+25
+
+131.233
 Energie
 – tâche de l’Etat 51
 Enfant
@@ -1838,15 +1880,15 @@ Grand Conseil
 – organisation 62 à 65
 – rapports avec le Conseil d’Etat 79 à 82
 – révision de la constitution 101 à 103
+Grève
+– droit 273
+Handicapés 36
+Immunité 50
 
 26
 
 Constitutions cantonales
 
-Grève
-– droit 273
-Handicapés 36
-Immunité 50
 Impôts
 – pouvoir fiscal, péréquation financière 51,
 93
@@ -1896,13 +1938,16 @@ Lois
 – législation 55, 69
 Mariage
 – droit 12
-
-Neuchâtel
-
 Majorité
 – votation finale de la constitution 104
 – des deux tiers du Grand Conseil, clause
 d’urgence 43
+
+Neuchâtel
+
+– des trois cinquièmes du Grand Conseil,
+nouvelle dépense, modification
+importantes de recettes fiscales 57
 Minorités
 – protection 5
 Motion
@@ -1952,10 +1997,9 @@ Procédure
 – exclusion du référendum 423
 Profession
 – libre choix 262
+Programme de législature 80
 
 131.233
-
-Programme de législature 80
 Proportionnalité
 – principe 33
 Propriété
@@ -1973,6 +2017,7 @@ Publicité
 – tribunaux 85
 Rapport
 – du Conseil d’Etat 81
+Recettes fiscales 573
 Recommandation
 – du Grand Conseil 812
 Récusation 49
@@ -2011,7 +2056,6 @@ Surveillance
 27
 
 131.233
-
 – par le Conseil d’Etat 73, 77
 – par le Tribunal cantonal 83
 – des autorités communales 96
