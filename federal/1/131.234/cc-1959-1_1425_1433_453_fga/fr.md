@@ -4,8 +4,8 @@ sr: "131.234"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga"
 title: "Constitution de la République et canton de Genève, du 24 mai 1847"
 lang: "fr"
-version: "2003-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20030924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20030924-fr-pdf-a.pdf"
+version: "2006-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20060612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20060612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ de la République et Canton de Genève
 
 131.234
 
-du 24 mai 1847 (Etat le 21 octobre 2003)
+du 24 mai 1847 (Etat le 11 juillet 2006)
 
 Le peuple genevois a décrété la constitution suivante1:
 
@@ -38,8 +38,8 @@ la loi
 
 1 Tous les Genevois sont égaux devant la loi.
 2 Le peuple genevois renonce à toute distinction de territoires et à toute
-
 inégalité de droits qui pourraient résulter soit de traités, soit d’une différence d’origine entre les citoyens du canton.
+
 Art. 2 A2
 Egalité
 entre hommes
@@ -101,19 +101,20 @@ de la propriété
 
 Art. 6
 2 Toutefois la loi peut exiger, dans l’intérêt de l’Etat ou d’une commune,
-l’aliénation d’une propriété immobilière, moyennant une juste et préalable indemnité. Dans ce cas, l’utilité publique ou communale est déclarée par le pouvoir législatif et l’indemnité fixée par les tribunaux.
 
+l’aliénation d’une propriété immobilière, moyennant une juste et préalable indemnité. Dans ce cas, l’utilité publique ou communale est déclarée par le pouvoir législatif et l’indemnité fixée par les tribunaux.
 Art. 7
 Confiscation
 
 La confiscation générale des biens ne peut être établie; le séquestre des
 biens des accusés et des condamnés contumaces ne peut avoir lieu.
-Art. 8
 
 Liberté de la
 presse
 
 1 La liberté de la presse est consacrée.
+
+Art. 8
 2 La loi réprime l’abus de cette liberté.
 3 La censure préalable ne peut être établie.
 4 Aucune mesure fiscale ne peut grever les publications de la presse.
@@ -141,13 +142,14 @@ d’établissement
 
 1 Le droit de libre établissement est garanti à tous les citoyens.
 2 Il en est de même de la liberté d’industrie, sous les modifications que
-la loi peut y apporter dans l’intérêt général.
 
+la loi peut y apporter dans l’intérêt général.
 Art. 10
 Liberté de
 l’enseignement
 
 1 La liberté d’enseignement est garantie à tous les Genevois, sous la
+
 réserve des dispositions prescrites par les lois dans l’intérêt de l’ordre
 public ou des bonnes moeurs.
 2 Les étrangers ne peuvent enseigner qu’après avoir obtenu une auto-
@@ -252,19 +254,22 @@ compétent pour convoquer et, au besoin, faire conduire devant lui une
 personne qu’il doit entendre.
 2 Le mandat prend fin dès que la personne convoquée a été entendue.
 3 L’ordre mentionne en quelle qualité la personne est convoquée ainsi
-que les conséquences du défaut de comparution.
 
+que les conséquences du défaut de comparution.
 Art. 15
 Mandat
 d’amener.
 Définition et
 conditions
 
-1 Le mandat d’amener est l’acte par lequel un magistrat ou un fonctionnaire compétent ordonne d’appréhender la personne prévenue d’un
+1 Le mandat d’amener est l’acte par lequel un magistrat ou un fonc-
+
+tionnaire compétent ordonne d’appréhender la personne prévenue d’un
 crime ou d’un délit et de la faire détenir provisoirement en vue d’un
 interrogatoire.
-2 Toute personne arrêtée en vertu d’un mandat d’amener doit être interrogée au plus vite par l’autorité qui a décerné le mandat.
+2 Toute personne arrêtée en vertu d’un mandat d’amener doit être in-
 
+terrogée au plus vite par l’autorité qui a décerné le mandat.
 8
 
 4
@@ -287,8 +292,8 @@ compétentes
 pour le décerner
 
 1 Sont compétents pour décerner des mandats d’amener contre celui
-qui est soupçonné d’un crime ou d’un délit:
 
+qui est soupçonné d’un crime ou d’un délit:
 a.
 
 Le procureur général;
@@ -315,11 +320,12 @@ Définition et
 conditions
 
 1 Le mandat d’arrêt est l’acte par lequel le juge d’instruction ordonne
+
 d’arrêter et de garder en détention une personne inculpée d’un crime
 ou d’un délit.
 2 Il ne peut être décerné que s’il existe contre l’inculpé des charges
-suffisantes et si, en outre, l’une des conditions suivantes est remplie:
 
+suffisantes et si, en outre, l’une des conditions suivantes est remplie:
 a.
 
 La gravité de l’infraction l’exige;
@@ -336,14 +342,13 @@ Art. 18
 Durée
 
 La durée du mandat d’arrêt est de huit jours, sauf prolongation autorisée par la Chambre d’accusation.
-Art. 19
 
 Forme des
 mandats
 
-1 Les
+1 Les mandats désignent aussi clairement que possible la personne
 
-mandats désignent aussi clairement que possible la personne
+Art. 19
 qu’ils visent et énoncent le fait pour lequel ils sont décernés. Ils sont
 datés et signés par l’autorité qui les décerne.
 2 Le mandat d’arrêt doit, en outre, citer la disposition légale réprimant
@@ -414,6 +419,7 @@ Le président de la commission du Grand Conseil ou du conseil
 municipal, ou celui de l’opération électorale.
 
 3 L’ordre d’arrestation désigne aussi clairement que possible la ou les
+
 personnes contre lesquelles il est décerné et le motif qui le justifie. Il
 est daté et signé par celui qui le décerne. Il tient lieu de mandat.
 
@@ -484,17 +490,19 @@ Mise en liberté
 Dès que les conditions posées à la délivrance d’un mandat d’arrêt ne
 sont plus réalisées, l’inculpé doit être mis en liberté sans sûretés ni
 caution.
-Art. 25
 
 Prolongation de
 la détention
 
 1 La Chambre d’accusation peut, à la demande du juge d’instruction,
+
+Art. 25
 ou du procureur général lorsque le dossier a déjà été communiqué au
 Ministère public, autoriser que la détention soit prolongée, lorsque les
 circonstances font apparaître cette mesure comme indispensable.
 L’inculpé doit être préalablement entendu.
 2 L’autorisation n’est valable que pour trois mois au maximum; elle
+
 peut être renouvelée dans les mêmes conditions.
 
 7
@@ -536,23 +544,28 @@ Art. 28
 Conditions
 
 1 Si la gravité de l’affaire et l’intérêt de l’instruction l’exigent, le juge
+
 d’instruction peut, par ordonnance motivée, communiquée aux parties
 immédiatement et par écrit, ordonner que l’inculpé soit mis au secret
 pendant huit jours au plus.
 2 La Chambre d’accusation peut, à la demande du juge d’instruction,
+
 autoriser que la mise au secret soit prolongée.
 3 L’autorisation est valable pour huit jours au maximum; elle peut être
-renouvelée dans les mêmes conditions.
 
+renouvelée dans les mêmes conditions.
 Art. 29
 Conséquences
 
 1 L’inculpé mis au secret ne peut communiquer avec personne, sauf
+
 conférer avec son conseil.
 2 La mise au secret suspend, d’office, l’information contradictoire et la
+
 consultation du dossier. La loi en définit les effets et les conditions à
 l’égard du procureur général et des conseils.
 3 L’inculpé n’assiste pas aux débats de la Chambre d’accusation, mais
+
 est amené devant elle avant qu’elle prenne sa décision et appelé à
 s’expliquer sur les mesures sollicitées par le Ministère public ou la défense, telles qu’elles lui sont exposées par le président de la Chambre
 d’accusation.
@@ -568,7 +581,9 @@ Art. 30
 Principe et
 autorité compétente
 
-1 Toutes les fois que, pour assurer l’instruction d’une procédure pénale, une visite domiciliaire ou une perquisition est indispensable, le
+1 Toutes les fois que, pour assurer l’instruction d’une procédure pé-
+
+nale, une visite domiciliaire ou une perquisition est indispensable, le
 juge d’instruction peut y procéder en tous lieux où la recherche de la
 vérité l’exige.
 2 Le juge d’instruction peut exceptionnellement déléguer par écrit le
@@ -629,6 +644,7 @@ Chambre
 d’accusation
 
 1 Les parties peuvent recourir à la Chambre d’accusation contre les
+
 décisions du juge d’instruction.
 2 Elles peuvent également recourir contre les décisions du procureur
 
@@ -638,7 +654,9 @@ Chapitre VIII. Peines et dommages-intérêts
 Art. 35
 Informalités
 
-1 Le fonctionnaire qui s’est rendu coupable d’inobservation des formalités prescrites pour les mandats d’amener et d’arrêt est passible de
+1 Le fonctionnaire qui s’est rendu coupable d’inobservation des for-
+
+malités prescrites pour les mandats d’amener et d’arrêt est passible de
 l’amende.
 2 Cette
 
@@ -684,8 +702,7 @@ par la loi
 La loi règle ce qui est relatif:
 a.
 
-Aux visites domiciliaires nécessaires à la sauvegarde de la
-santé et de la salubrité publique;
+Aux visites domiciliaires nécessaires à la sauvegarde de la santé et de la salubrité publique;
 
 b.
 
@@ -748,6 +765,23 @@ Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 
 Constitutions cantonales
 
 Art. 4212
+Droits de vote et
+de signer des
+initiatives et
+référendums en
+matière communale des
+étrangers
+
+1 Les
+
+ressortissants étrangers, ayant leur domicile légal en Suisse
+depuis 8 ans au moins, exercent les droits de voter et de signer des
+initiatives et des référendums en matière communale à leur lieu de
+domicile.
+
+2 Pour le surplus, les législations tant fédérale que cantonale en la
+
+matière s’appliquent.
 Art. 4313
 Privation
 
@@ -776,25 +810,16 @@ Conseil général
 
 Le corps électoral, agissant collectivement, forme le Conseil général; il
 ne délibère pas.
+Art. 47
 
 Compétences
 
 1 Le Conseil général nomme directement le pouvoir exécutif.
-
-Art. 47
 2 Il vote sur tous les changements et additions à la constitution, ainsi
 
 que sur les changements à la constitution fédérale16.
-Art. 48
-Votations et
-élections
-
-1 Dans toutes les votations et élections, l’électeur exerce son droit de
-
-vote dans la commune sur les registres électoraux de laquelle il est inscrit.
-2 Les élections cantonales ont lieu au scrutin secret et de liste.
-
 12
+
 13
 14
 15
@@ -803,7 +828,8 @@ vote dans la commune sur les registres électoraux de laquelle il est inscrit.
 12
 
 Abrogé en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137). Accepté en votation populaire du 24 avril
+2005. Garanti par l'Ass. féd. le 12 juin 2006 (FF 2006 5853 art. 1 ch. 7 2725).
 Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
 (FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
 Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
@@ -816,6 +842,14 @@ RS 101
 
 Genève
 
+Art. 48
+Votations et
+élections
+
+1 Dans toutes les votations et élections, l’électeur exerce son droit de
+
+vote dans la commune sur les registres électoraux de laquelle il est inscrit.
+2 Les élections cantonales ont lieu au scrutin secret et de liste.
 3 La récapitulation des votes se fait, en séance publique, dès le lende-
 
 main de l’opération électorale, par les soins de la chancellerie d’Etat et
@@ -830,14 +864,14 @@ Art. 4917
 Entrée
 en fonction.
 Elections
-complémentaires
-. Votations
+complémentaires. Votations
 
 1 Les députés au Grand Conseil, les membres du Conseil d’Etat, les
 
 magistrats du pouvoir judiciaire, les conseillers municipaux et les magistrats communaux entrent en fonction après avoir prêté serment. La
 prestation de serment a lieu au plus tard dans les trente jours qui suivent la date de leur élection, sauf en cas d’impossibilité justifiée.
 2 Les élections complémentaires doivent avoir lieu dans le plus bref
+
 délai.
 3 Les votations cantonales et communales doivent avoir lieu dans le
 
@@ -865,19 +899,14 @@ Art. 5019
 Candidats élus.
 Election tacite
 
+17
+18
+19
+
 1 Dans toutes les élections à système majoritaire, sont élus les candi-
 
 dats qui ont obtenu la majorité relative des suffrages, pourvu que cette
 majorité ne soit pas inférieure au tiers des bulletins valables.
-2 Si un second tour de scrutin est nécessaire pour compléter l’élection,
-
-il a lieu à la majorité relative.
-3 En cas d’égalité de suffrages, le candidat le plus âgé est élu. S’il y a
-
-égalité de suffrages entre candidats du même âge, c’est le sort qui décide.
-17
-18
-19
 
 Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
 (RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
@@ -892,6 +921,11 @@ Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juille
 
 Constitutions cantonales
 
+2 Si un second tour de scrutin est nécessaire pour compléter l’élection,
+il a lieu à la majorité relative.
+3 En cas d’égalité de suffrages, le candidat le plus âgé est élu. S’il y a
+
+égalité de suffrages entre candidats du même âge, c’est le sort qui décide.
 4 Si, dans une élection complémentaire, le nombre des candidats est
 
 égal à celui des sièges à pourvoir, le Conseil d’Etat proclame tous les
@@ -922,26 +956,16 @@ Chapitre I. Référendum cantonal
 Art. 5322
 Généralités
 
+20
+21
+22
+
+14
+
 Les lois votées par le Grand Conseil sont soumises à la sanction du
 peuple lorsque le référendum est demandé par 7000 électeurs au moins
 dans le cours des quarante jours qui suivent celui de la publication de
 ces lois et sous les réserves ci-après.
-Art. 53A23
-
-Référendum
-obligatoire en
-matière d’impôt
-
-20
-21
-22
-23
-
-14
-
-Les lois qui ont pour objet un nouvel impôt ou la modification du taux
-ou de l’assiette d’un impôt sont soumises obligatoirement à
-l’approbation du Conseil général (corps électoral).
 
 Accepté en votation populaire du 3 mai 1970 et entré en vigueur le 21 mai 1970
 (RG 156 116 128). Garanti par l’Ass. féd. le 17 déc. 1970 (FF 1970 II 1678 1369).
@@ -949,14 +973,21 @@ Accepté en votation populaire du 6 mars 1960 et entré en vigueur le 6 sept. 19
 (RG 146 52 67). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 231 I 1611).
 Accepté en votation populaire du 7 mars 1982. Garanti par l’Ass. féd. le 16 déc. 1982
 (FF 1982 III 1087 art. 1 ch. 4 725).
-Accepté en votation populaire du 2 déc. 2001. Garanti par l’Ass. féd. le 12 mars 2003
-(FF 2003 2572 art. 1 ch. 7, 2002 6213).
 
 131.234
 
 Genève
 
+Art. 53 A23
+Référendum
+obligatoire en
+matière d’impôt
+
+Les lois qui ont pour objet un nouvel impôt ou la modification du taux
+ou de l’assiette d’un impôt sont soumises obligatoirement à
+l’approbation du Conseil général (corps électoral).
 Art. 54
+
 Budget
 
 1 Le référendum ne peut s’exercer contre la loi annuelle sur les dépen-
@@ -991,23 +1022,19 @@ financier
 lois entraînant, pour le canton et pour un même objet, une dépense
 unique de plus de 125 000 francs ou une dépense annuelle de plus de
 60 000 francs.29
-2 En cas de référendum, ces lois sont soumises au vote populaire concurremment avec leur couverture financière.
+2 En cas de référendum, ces lois sont soumises au vote populaire con-
 
-Art. 5730
-Exclusion de
-l’urgence
-
+curremment avec leur couverture financière.
+23
 24
 25
 26
 27
 28
 29
-30
 
-L’urgence ne peut être prononcée par le Grand Conseil pour les lois
-prévues à l’article précédent, à l’exception des lois relatives à un emprunt.
-
+Accepté en votation populaire du 2 déc. 2001. Garanti par l’Ass. féd. le 12 mars 2003
+(FF 2003 2572 art. 1 ch. 7, 2002 6213).
 A savoir la loi annuelle sur les dépenses et les recettes.
 Accepté en votation populaire du 2 déc. 2001. Garanti par l’Ass. féd. le 12 mars 2003
 (FF 2003 2572 art. 1 ch. 7, 2002 6213).
@@ -1019,8 +1046,6 @@ Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 
 (RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
 Accepté en votation populaire du 2 fév. 1986. Garanti par l’Ass. féd. le 7 oct. 1986
 (FF 1986 III 389 art. 1 ch. 3, II 985).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
 
 15
 
@@ -1028,7 +1053,14 @@ Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 
 
 Constitutions cantonales
 
+Art. 5730
+Exclusion de
+l’urgence
+
+L’urgence ne peut être prononcée par le Grand Conseil pour les lois
+prévues à l’article précédent, à l’exception des lois relatives à un emprunt.
 Art. 5831
+
 Votation
 
 1 Dans le cas où le nombre de 7000 signatures valables exigé par la
@@ -1070,17 +1102,30 @@ e.
 
 2 Le référendum doit être demandé dans un délai de:
 
+a.
+
+30
 31
 32
 33
-34
 
 16
 
-a.
-
 Vingt et un jours après l’affichage de la délibération dans les
 communes de 1000 électeurs ou moins;
+
+Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
+(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
+Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
+(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
+Accepté en votation populaire du 6 mars 1960 et entré en vigueur le 6 sept. 1960
+(RG 146 52 67). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 231 I 1611).
+Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
+(RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
+
+131.234
+
+Genève
 
 b.
 
@@ -1090,19 +1135,6 @@ l’exception de la ville de Genève;
 c.
 
 Quarante jours après l’affichage pour la ville de Genève.34
-
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 6 mars 1960 et entré en vigueur le 6 sept. 1960
-(RG 146 52 67). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 231 I 1611).
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
-Accepté en votation populaire du 7 mars 1982. Garanti par l’Ass. féd. le 16 déc. 1982
-(FF 1982 III 1087 art. 1 ch. 4 725).
-
-131.234
-
-Genève
 
 Art. 60
 Budget
@@ -1120,12 +1152,12 @@ Clause d’urgence
 Le référendum ne peut s’exercer contre les délibérations ayant un caractère d’urgence exceptionnelle. La décision constatant le caractère
 d’urgence est de la compétence du conseil municipal, sous réserve de
 l’approbation du Conseil d’Etat.
-Art. 62
 
 Votation
 
 1 Dans le cas où le nombre des signatures exigé par la constitution est
 
+Art. 62
 atteint, le Conseil d’Etat soumet la délibération à la votation populaire.
 2 La délibération est adoptée lorsqu’elle est acceptée à la majorité ab-
 
@@ -1140,12 +1172,15 @@ Chapitre III. Initiative cantonale35
 Art. 6436
 Principe
 
+34
 35
 36
 
 10 000 électeurs disposent du droit de soumettre une proposition au
 Grand Conseil. Une clause de retrait total et sans réserve est obligatoire.
 
+Accepté en votation populaire du 7 mars 1982. Garanti par l’Ass. féd. le 16 déc. 1982
+(FF 1982 III 1087 art. 1 ch. 4 725).
 Nouvel intitulé accepté en votation populaire du 10 mai 1981. Garanti par l’Ass. féd.
 le 15 déc. 1981 (FF 1981 III 1097 art. 1 ch. 8 881).
 Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
@@ -1177,18 +1212,20 @@ législative
 
 L’initiative peut proposer un projet de loi rédigé de toutes pièces dans
 toutes les matières de la compétence des députés.
-Art. 6640
 
 Invalidation
 
 1 Le Grand Conseil déclare nulle l’initiative qui ne respecte pas l’unité
+
+Art. 6640
 de la forme ou du genre.
 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas
 
 l’unité de la matière, selon que ses différentes parties sont en ellesmêmes valides ou non; à défaut, il déclare l’initiative nulle.
-3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en
-elles-mêmes valides; à défaut, il déclare l’initiative nulle.
+3 Il déclare partiellement nulle l’initiative dont une partie est manifes-
 
+tement non conforme au droit si la ou les parties qui subsistent sont en
+elles-mêmes valides; à défaut, il déclare l’initiative nulle.
 Art. 6741
 Prise en
 considération
@@ -1251,6 +1288,7 @@ Art. 6843
 Vote des électeurs
 
 1 L’initiative refusée par le Grand Conseil est soumise à la votation
+
 populaire, pour autant qu’elle ne soit pas retirée. Il en va de même de
 l’initiative non encore traitée après l’écoulement du délai prescrit à
 l’article 67 A, lettre b ou c.
@@ -1267,9 +1305,12 @@ Chapitre IV. Initiative municipale44
 Art. 68 A45
 Principe
 
-1 Les électeurs d’une commune disposent du droit d’initiative en matière municipale sur les objets définis par la loi.
-2 L’initiative, adressée au conseil municipal, doit lui demander de délibérer sur un objet déterminé.
+1 Les électeurs d’une commune disposent du droit d’initiative en ma-
 
+tière municipale sur les objets définis par la loi.
+2 L’initiative, adressée au conseil municipal, doit lui demander de dé-
+
+libérer sur un objet déterminé.
 Art. 68 B46
 Modalités
 
@@ -1325,13 +1366,15 @@ Art. 68 C47
 Invalidation
 
 1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas
+
 l’unité de la forme ou du genre.
 2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas
 
 l’unité de la matière, selon que ses différentes parties sont en ellesmêmes valides ou non; à défaut, il déclare l’initiative nulle.
-3 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en
-elles-mêmes valides; à défaut, il déclare l’initiative nulle.
+3 Il déclare partiellement nulle l’initiative dont une partie est manifes-
 
+tement non conforme au droit si la ou les parties qui subsistent sont en
+elles-mêmes valides; à défaut, il déclare l’initiative nulle.
 Art. 68 D48
 Prise en considération
 
@@ -1385,6 +1428,7 @@ Art. 68 F50
 Vote des électeurs
 
 1 L’initiative refusée par le conseil municipal est soumise à la votation
+
 populaire, pour autant qu’elle ne soit pas retirée. Il en va de même de
 l’initiative non encore traitée après l’écoulement du délai prescrit à
 l’article 68 E, lettre b ou c.
@@ -1393,9 +1437,9 @@ l’article 68 E, lettre b ou c.
 tation populaire, pour autant que l’initiative ne soit pas retirée. Les
 électeurs se prononcent indépendamment sur chacune des deux questions, puis indiquent leur préférence en répondant à une question subsidiaire.
 3 Si les électeurs acceptent l’initiative ou son contre-projet, le conseil
+
 municipal est tenu d’adopter une délibération conforme dans un délai
 de douze mois.
-
 Art. 69
 Dispositions
 législatives
@@ -1470,8 +1514,8 @@ e.
 de magistrat du pouvoir judiciaire, à l’exception des juges suppléants et des juges prud’hommes.
 
 2 Les personnes concernées par l’alinéa 1 sont néanmoins éligibles
-mais doivent, après les élections, opter entre les deux mandats.
 
+mais doivent, après les élections, opter entre les deux mandats.
 Art. 75
 Validation de
 l’élection
@@ -1523,6 +1567,7 @@ Accepté en votation populaire du 29 nov. 1998. Garantie par l’Ass. féd. le 2
 Genève
 
 2 La loi détermine l’étendue de cette délégation et établit dans quelle
+
 forme s’exerce le droit de grâce.
 3 Le Grand Conseil reste seul compétent pour se prononcer sur une
 
@@ -1553,10 +1598,13 @@ Aliénation
 d’immeubles
 
 1 L’aliénation des immeubles qui sont propriété privée de l’Etat, de
+
 collectivités publiques, d’établissements publics, ou de fondations de
 droit public à des personnes morales ou physiques autres que des collectivités publiques, des établissements publics ou des fondations de
 droit public est soumise à l’approbation du Grand Conseil.
-2 Restent toutefois réservés à la compétence du Conseil d’Etat l’approbation de l’aliénation d’immeubles propriété des Services industriels, d’une commune ou d’une fondation de droit public communale,
+2 Restent toutefois réservés à la compétence du Conseil d’Etat l’ap-
+
+probation de l’aliénation d’immeubles propriété des Services industriels, d’une commune ou d’une fondation de droit public communale,
 ainsi que les échanges et les transferts effectués dans le cadre d’opérations d’aménagement du territoire, de remembrement foncier et de
 projets routiers ou de projets déclarés d’utilité publique.
 3 Reste réservée à la compétence de la Banque cantonale de Genève
@@ -1619,6 +1667,7 @@ Séances
 ordinaires
 
 1 La première séance de la législature a lieu dans un délai de 30 jours à
+
 compter de la date de l’élection du Grand Conseil.
 2 Pour les années suivantes, le Grand Conseil se réunit au moins deux
 
@@ -1642,8 +1691,9 @@ Art. 8660
 Séances
 extraordinaires
 
-1 Le Grand Conseil est convoqué en séance extraordinaire par son président:
+1 Le Grand Conseil est convoqué en séance extraordinaire par son pré-
 
+sident:
 a.
 
 soit après consultation du bureau;
@@ -1664,20 +1714,20 @@ Bureau
 
 Le Grand Conseil nomme parmi ses membres, pour une durée fixée
 par la loi, un président, deux vice-présidents et des secrétaires, de manière à ce que chaque groupe parlementaire soit représenté au bureau.
+Art. 88
 
 Commission
 législative
 
 1 Le
 
-Art. 88
 Grand Conseil nomme à chacun de ses renouvellements une
 commission législative, à laquelle les projets de loi demandés ou présentés individuellement par ses membres peuvent être renvoyés par le
 Grand Conseil.
 
 2 L’auteur d’une proposition est toujours admis dans la commission
-législative pour y délibérer sur sa proposition.
 
+législative pour y délibérer sur sa proposition.
 Art. 8963
 Initiative
 des membres
@@ -1760,6 +1810,7 @@ Nouvel examen
 Conseil d’Etat
 
 1 Dans le cas prévu par l’article précédent, le Conseil d’Etat peut,
+
 avant de promulguer le projet de loi, le représenter au Grand Conseil
 avec ses observations, dans le délai de six mois.
 2 Si, après en avoir délibéré de nouveau, le Grand Conseil adopte le
@@ -1799,12 +1850,13 @@ Dépense nouvelle
 
 nouvelle, ce projet doit prévoir la couverture financière de cette dépense par une recette correspondante.
 2 Tout projet de loi présenté par le Conseil d’Etat qui comporte une
+
 dépense nouvelle doit prévoir une recette correspondante si cette dépense excède 60 000 francs. La même disposition s’applique à un
 groupe de dépenses concernant un même objet dont le total excède
 60 000 francs.68
 3 L’emprunt ne peut être considéré comme recette au sens du présent
-article.
 
+article.
 Art. 97
 Couverture
 financière
@@ -1814,8 +1866,9 @@ financière
 couverture financière, si cette dépense excède 60 000 francs. La même
 disposition s’applique à un groupe de dépenses nouvelles concernant
 un même objet dont le total excède 60 000 francs.69
-2 L’emprunt ne peut en aucun cas être considéré comme une couverture financière.
+2 L’emprunt ne peut en aucun cas être considéré comme une couver-
 
+ture financière.
 Art. 9870
 Publicité des
 séances
@@ -1864,6 +1917,7 @@ Généralités
 
 Le pouvoir exécutif et l’administration générale du canton sont confiés
 à un Conseil d’Etat composé de 7 membres.
+Art. 10272
 
 Mode d’élection
 et durée
@@ -1871,7 +1925,6 @@ du mandat
 
 1 Le Conseil d’Etat est élu par le Conseil général en un seul collège,
 
-Art. 10272
 selon le système majoritaire.
 2 Le Conseil d’Etat est renouvelé intégralement tous les quatre ans.
 3 Les conseillers d’Etat sortant de charge sont immédiatement rééligi-
@@ -1890,12 +1943,19 @@ d’ordre familial
 
 Ne peuvent siéger ensemble au Conseil d’Etat des conjoints, des parents en ligne directe, des frères, des soeurs, des frères et soeurs, ainsi
 que des alliés au premier degré.
+Art. 10675
 
 Autres incompatibilités
 
+72
+73
+74
+75
+
+28
+
 1 La charge de conseiller d’Etat est incompatible:
 
-Art. 10675
 a.
 
 Avec toute autre fonction publique salariée;
@@ -1904,15 +1964,6 @@ b.
 
 Avec tout emploi rémunéré ou avec l’exercice d’une activité
 lucrative.
-
-2 L’entreprise dont le conseiller d’Etat est propriétaire, ou dans laquelle il exerce, soit directement, soit par personne interposée, une in-
-
-72
-73
-74
-75
-
-28
 
 Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
 (RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
@@ -1927,9 +1978,13 @@ Accepté en votation populaire du 8 déc. 1974. Garanti par l’Ass. féd. le 18
 
 Genève
 
-fluence prépondérante, ne peut être en relations d’affaires, directes ou
+2 L’entreprise dont le conseiller d’Etat est propriétaire, ou dans la-
+
+quelle il exerce, soit directement, soit par personne interposée, une influence prépondérante, ne peut être en relations d’affaires, directes ou
 indirectes, avec l’Etat.
-3 Les conseillers d’Etat peuvent cependant appartenir, à titre de délégués des pouvoirs publics, aux conseils d’institutions de droit public,
+3 Les conseillers d’Etat peuvent cependant appartenir, à titre de délé-
+
+gués des pouvoirs publics, aux conseils d’institutions de droit public,
 de sociétés ou de fondations auxquelles la Confédération, l’Etat ou les
 communes sont intéressés, au sens de l’article 762 du code des obligations76.
 4 Ils peuvent être également conseiller national ou conseiller aux Etats.
@@ -1946,8 +2001,8 @@ ou aux Etats sortants, puis aux plus anciens conseillers d’Etat. A ancienneté
 clamation de leur élection, renoncer à toute activité incompatible avec
 les prescriptions du présent article.
 7 Les fonctionnaires cantonaux ou municipaux élus conseillers d’Etat
-doivent être mis au bénéfice d’un congé pendant la durée de leur mandat.
 
+doivent être mis au bénéfice d’un congé pendant la durée de leur mandat.
 Art. 107
 Décorations
 et pensions
@@ -1986,8 +2041,9 @@ Constitutions cantonales
 pourvu au remplacement des membres du Conseil d’Etat. Le nouveau
 conseiller élu l’est pour le temps pendant lequel le conseiller qu’il
 remplace devait encore exercer ses fonctions.
-3 S’il ne survient qu’une seule vacance dans les trois mois qui précèdent le renouvellement du Conseil d’Etat, le siège n’est pas repourvu.
+3 S’il ne survient qu’une seule vacance dans les trois mois qui précè-
 
+dent le renouvellement du Conseil d’Etat, le siège n’est pas repourvu.
 Art. 11078
 Serment
 
@@ -2010,8 +2066,8 @@ fonction
 
 1 Le Conseil d’Etat entre en fonction sitôt après avoir prêté serment.
 2 Les conseillers d’Etat élus en vertu de l’article 109, 2e alinéa, entrent
-
 en fonction sitôt après avoir prêté serment devant le Grand Conseil.
+
 Art. 112
 Proclamation
 
@@ -2042,7 +2098,9 @@ Chapitre II. Organisation et attributions du Conseil d’Etat
 Art. 114
 Bureau
 
-1 Le Conseil d’Etat nomme chaque année parmi ses membres son président et son vice-président.
+1 Le Conseil d’Etat nomme chaque année parmi ses membres son pré-
+
+sident et son vice-président.
 2 Le président est rééligible qu’après un an d’intervalle.
 
 Art. 115
@@ -2059,12 +2117,14 @@ des lois
 
 Le Conseil d’Etat promulgue les lois; il est chargé de leur exécution et
 prend à cet effet les règlements et arrêtés nécessaires.
-Art. 117
 
 Budget et
 compte rendu
 
-1 Le Conseil d’Etat présente, chaque année, au Grand Conseil le budget des recettes et des dépenses.
+1 Le Conseil d’Etat présente, chaque année, au Grand Conseil le bud-
+
+Art. 117
+get des recettes et des dépenses.
 2 Il lui rend compte, chaque année, de l’administration et des finances,
 
 conformément aux articles 80 et 82.
@@ -2119,13 +2179,13 @@ temporaires
 
 Le Conseil d’Etat ne peut s’adjoindre comme comités auxiliaires que
 des commissions nommées temporairement.
-Art. 124
 
 Surveillance des
 tribunaux
 
 1 Sans préjudice des règles relatives à l’organisation intérieure et au
 
+Art. 124
 fonctionnement des tribunaux et sous réserve des compétences disciplinaires du Conseil supérieur de la magistrature, le Conseil d’Etat
 veille à ce que les tribunaux remplissent leurs fonctions avec exactitude.
 2 et 3 ...80
@@ -2181,12 +2241,13 @@ Lorsque le Conseil d’Etat appelle à un service actif extraordinaire de
 plus de quatre jours un corps de troupes supérieur à 300 hommes, il est
 tenu d’en rendre compte au Grand Conseil dans le terme de huit jours,
 à dater de celui où les troupes ont été appelées.
-Art. 128
 
 Relations
 extérieures
 
 1 Le Conseil d’Etat est chargé des relations extérieures dans les limites
+
+Art. 128
 de la constitution fédérale82.
 2 Dans tous les cas où le Grand Conseil est appelé à statuer sur les re-
 
@@ -2233,14 +2294,18 @@ Constitutions cantonales
 3 Un tribunal des conflits est institué pour trancher les questions de
 
 compétence entre une juridiction administrative, d’une part, et une juridiction civile ou pénale, d’autre part.84
-4 Il ne peut être établi en aucun cas des tribunaux temporaires exceptionnels.
+4 Il ne peut être établi en aucun cas des tribunaux temporaires excep-
 
+tionnels.
 Art. 13285
 Pouvoir
 judiciaire
 
-1 Les magistrats du pouvoir judiciaire, à l’exception des juges
+1 Les
+
+magistrats du pouvoir judiciaire, à l’exception des juges
 prud’hommes, sont élus par le Conseil général, en un seul collège, selon le système majoritaire.
+
 2 L’élection générale a lieu tous les six ans.
 3 Les magistrats sortant de charge sont immédiatement rééligibles.
 4 La loi règle tout ce qui concerne l’exécution du présent article, ainsi
@@ -2250,13 +2315,12 @@ Art. 13386
 Incompatibilités
 
 Les fonctions de juge, de procureur général, de procureur et de substitut sont incompatibles avec toute fonction administrative salariée.
+Art. 13487
 
 Publicité des
 audiences
 
 1 Les audiences des tribunaux sont publiques.
-
-Art. 13487
 2 Toutefois la loi peut restreindre cette publicité:
 
 a.
@@ -2270,7 +2334,9 @@ En matière pénale;
 2. pour les audiences devant la Chambre d’accusation,
 3. en cas de huis clos.
 
-3 La loi peut restreindre et même supprimer cette publicité aux audiences des tribunaux chargés de connaître des infractions commises par
+3 La loi peut restreindre et même supprimer cette publicité aux audien-
+
+ces des tribunaux chargés de connaître des infractions commises par
 des mineurs.
 
 84
@@ -2304,7 +2370,6 @@ soumis pendant la durée de leur charge à la surveillance d’un Conseil
 supérieur de la magistrature dont la composition et les compétences
 disciplinaires sont déterminées par la loi.
 2 Le Conseil supérieur de la magistrature veille au bon fonctionnement
-
 des tribunaux, et notamment à ce que les magistrats de l’ordre judiciaire exercent leur charge avec dignité.
 
 Chapitre II. Dispositions spéciales
@@ -2321,6 +2386,7 @@ Art. 137
 Jury
 
 1 L’institution du jury en matière criminelle est garantie par la présente
+
 constitution, sauf en ce qui concerne les tribunaux chargés de connaître des infractions commises par des mineurs.
 2 Les jurés sont pris parmi les citoyens suisses, sans distinction de
 
@@ -2369,25 +2435,31 @@ Art. 140
 Election
 
 1 La loi fixe le nombre de groupes professionnels représentés dans la
+
 juridiction des prud’hommes ainsi que le nombre de juges
 prud’hommes émanant de chaque groupe professionnel.
 2 Les juges prud’hommes sont élus pour une durée de six ans par le
+
 Grand Conseil, en nombre égal de prud’hommes employeurs et de
 prud’hommes salariés pour chaque groupe professionnel. Ils sont immédiatement rééligibles.
 3 Pour être élu, un juge prud’homme doit recueillir les deux tiers des
+
 voix exprimées. A défaut, les postes non repourvus font l’objet d’une
 élection par les employeurs et les salariés de chaque groupe professionnel, qui élisent séparément leurs prud’hommes, l’élection se faisant au scrutin de liste à la majorité relative.
-4 Les élections sont tacites s’il n’y a pas plus de candidats que de postes à repourvoir.
+4 Les élections sont tacites s’il n’y a pas plus de candidats que de pos-
+
+tes à repourvoir.
 5 Sont électeurs et éligibles les employeurs et les salariés de nationalité
+
 suisse, âgés de 18 ans révolus, ayant exercé pendant 1 an au moins leur
 activité professionnelle dans le canton. Sont également éligibles les
 employeurs et les salariés étrangers ayant exercé pendant 10 ans au
 moins leur activité professionnelle en Suisse, dont la dernière année au
 moins dans le canton.
 6 La loi règle les modalités d’élection ainsi que les conditions à remplir
+
 pour être élu comme juge employeur ou salarié. Elle fixe également
 l’organisation de la juridiction des prud’hommes (juridiction du travail).
-
 Art. 141 à 143
 
 92
@@ -2536,10 +2608,13 @@ Art. 15595
 
 Conseil administratif
 
-1 L’administration de la ville de Genève est confiée à un conseil administratif de 5 membres, nommé par le corps électoral de la ville de
+1 L’administration de la ville de Genève est confiée à un conseil ad-
+
+ministratif de 5 membres, nommé par le corps électoral de la ville de
 Genève réuni en un seul collège. Ce conseil administratif répartit ses
 fonctions entre ses membres.
 2 Les dispositions du chapitre I concernant l’éligibilité, l’élection, la
+
 durée des fonctions et la révocation des magistrats municipaux des autres communes sont applicables aux membres du conseil administratif
 de la ville.
 3 Les conseillers administratifs ont voix consultative dans le Conseil
@@ -2557,6 +2632,7 @@ Avec tout emploi rémunéré ou avec l’exercice d’une activité
 lucrative.
 
 5 L’entreprise dont le conseiller administratif est propriétaire, ou dans
+
 laquelle il exerce une influence sensible, ne peut être en relations
 d’affaires, directes ou indirectes, avec la Ville de Genève et les institutions qui en dépendent.
 6 Les conseillers administratifs peuvent cependant appartenir, à titre de
@@ -2565,6 +2641,7 @@ délégués de pouvoirs publics, aux conseils d’institutions de droit public, 
 ou les communes sont intéressés, au sens de l’article 762 du code des
 obligations96.
 7 Ils peuvent être également députés au Grand Conseil ou conseillers
+
 nationaux ou aux Etats. Toutefois, seuls deux d’entre eux au plus peuvent être députés au Grand Conseil et un seul conseiller national, et un
 seul conseiller aux Etats, le cumul de trois charges étant interdit.
 8 Si le nombre fixé à l’alinéa 7 est dépassé et à défaut de renonciation
@@ -2626,6 +2703,7 @@ par la loi : cette activité ne peut pas être sous-traitée à des tiers. Ils
 peuvent en outre développer des activités dans des domaines liés au
 but décrit ci-dessus, exercer leurs activités à l’extérieur du canton et
 fournir des prestations et des services en matière de télécommunications.99
+
 2 Leur siège est à Genève.
 3 Ils sont placés sous la surveillance du Conseil d’Etat.
 
@@ -2651,10 +2729,13 @@ Capital de
 dotation
 
 1 Un capital de dotation est affecté aux Services industriels. La loi en
+
 détermine le montant.
 2 Le capital de dotation porte intérêt annuellement au taux fixé par la
+
 loi.
 3 L’Etat de Genève participe à la constitution du capital de dotation
+
 pour 55 pour-cent, la Ville de Genève pour 30 pour-cent et les autres
 communes genevoises pour 15 pour-cent répartis entre elles en proportion pour chacune d’elles du chiffre de sa population comparé à
 celui de la population totale de ces communes.
@@ -2671,6 +2752,7 @@ Propriété.
 Responsabilité
 
 1 Les Services industriels sont propriétaires des biens et sont titulaires
+
 des droits affectés à leur but, sous réserve de l’usine des Cheneviers et
 du réseau primaire d’évacuation et du traitement des eaux polluées qui
 restent propriétés de l’Etat. Ils répondent personnellement et exclusivement de leurs dettes et engagements.102
@@ -2685,6 +2767,7 @@ domaine public
 et redevances
 
 1 Les Services industriels peuvent utiliser le domaine public genevois
+
 pour l’installation de leurs réseaux de transport et de distribution contre redevances annuelles.
 2 La loi précise les conditions de cette utilisation ainsi que le mode de
 
@@ -2711,21 +2794,17 @@ Art. 159104
 Organisation
 
 L’organisation des Services industriels est réglée dans la loi.
+Art. 160105
 
+1 Sont soumis à l’approbation du Grand Conseil:
 Pouvoirs
 d’approbation du
 Grand Conseil et
-du Conseil
+a. Les budgets annuels d’exploitation et d’investissement. Le rédu Conseil
+férendum ne peut s’exercer contre la loi y relative, ni prise
 d’Etat
 
-1 Sont soumis à l’approbation du Grand Conseil:
-
-Art. 160105
-a.
-
-Les budgets annuels d’exploitation et d’investissement. Le référendum ne peut s’exercer contre la loi y relative, ni prise
 dans son ensemble, ni dans l’une ou l’autre de ses rubriques;
-
 b.
 
 Le rapport annuel de gestion comportant le compte de profits
@@ -2807,10 +2886,12 @@ Objectif
 Moyens
 
 1 Le réseau routier des communes et du canton est conçu et organisé,
+
 dans les limites du droit fédéral, de manière à assurer un équilibre entre les divers modes de transport. Il doit répondre aux besoins de mobilité de la population, des entreprises et des visiteurs par une bonne
-accessibilité de l'agglomération urbaine et de l’ensemble du territoire
+accessibilité de l’agglomération urbaine et de l’ensemble du territoire
 cantonal.
 2 Le réseau routier des communes et du canton est conçu et organisé,
+
 dans les limites du droit fédéral, par les autorités cantonales de manière à assurer la meilleure fluidité possible du trafic privé, ainsi
 qu’une accessibilité optimale au centre ville en complémentarité avec
 les transports publics.
@@ -2843,7 +2924,6 @@ ment dans une perspective de complémentarité entre les différents modes de d�
 
 ports publics. Cet établissement est soumis à la surveillance du Conseil
 d’Etat.
-
 108
 
 Accepté en votation populaire du 2 juin 2002. Garantie par l’Ass. féd. le 24 sept. 2003
@@ -2875,8 +2955,12 @@ Art. 160 D112
 Principe.
 Moyens. Participation
 
-1 L’Etat veille à maintenir l’équilibre entre les exigences de la vie économique et sociale et la préservation du milieu naturel ainsi qu’à assurer un environnement sain et une bonne qualité de la vie.
-2 Il protège en particulier la faune, la flore, la forêt, les sites et le paysage. Il combat les nuisances et les pollutions affectant l’homme et son
+1 L’Etat veille à maintenir l’équilibre entre les exigences de la vie éco-
+
+nomique et sociale et la préservation du milieu naturel ainsi qu’à assurer un environnement sain et une bonne qualité de la vie.
+2 Il protège en particulier la faune, la flore, la forêt, les sites et le pay-
+
+sage. Il combat les nuisances et les pollutions affectant l’homme et son
 environnement, l’air, l’eau et le sol.
 3 Il favorise un usage rationnel et économe des ressources.
 4 Il se dote des moyens d’une politique d’ensemble, préventive et con-
@@ -2973,7 +3057,6 @@ Constitutions cantonales
 1.
 
 2.
-
 3.
 d.
 
@@ -3039,6 +3122,7 @@ Art. 161
 Généralités
 
 1 La loi règle l’organisation des établissements d’instruction publique
+
 qui sont en tout ou en partie à la charge de l’Etat.
 2 Ces établissements forment un ensemble qui comprend:
 
@@ -3063,6 +3147,7 @@ primaire
 commune doit être pourvu d’établissements pour
 l’instruction primaire et subvient, concurremment avec l’Etat, aux frais
 de leur création et de leur entretien.
+
 2 L’instruction est gratuite dans les écoles primaires.
 
 Art. 163
@@ -3076,11 +3161,14 @@ Art. 164
 Liberté des cultes
 
 1 La liberté des cultes est garantie.
-2 L’Etat et les communes ne salarient ni ne subventionnent aucun
+2 L’Etat
+
+et les communes ne salarient ni ne subventionnent aucun
+
 culte.
 3 Nul ne peut être tenu de contribuer par l’impôt aux dépenses d’un
-culte.
 
+culte.
 Art. 165
 Organisation
 des Eglises
@@ -3112,6 +3200,7 @@ passé gratuitement affectés au culte qui s’y exerçait avant le 1er janvier
 1909. La cojouissance ne peut avoir lieu que du consentement de la
 communauté occupante.
 2 Sous réserve de l’approbation du Conseil d’Etat, les communes ont la
+
 faculté de transférer la propriété de ces édifices aux représentants du
 culte qui les occupe, à charge par eux de les entretenir. Cette cession
 est gratuite et exempte des droits de mutation.
@@ -3130,6 +3219,7 @@ Art. 168116
 Principe et autorité responsable
 
 1 L’assistance publique est destinée à venir en aide aux personnes qui
+
 ont des difficultés sociales ou sont dépourvues des moyens nécessaires
 pour satisfaire leurs besoins vitaux et personnels indispensables.
 2 Elle est subsidiaire aux autres prestations sociales fédérales, canto-
@@ -3229,6 +3319,7 @@ Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 
 Constitutions cantonales
 
 2 L’activité de chacun de ces secteurs médicaux et les modalités de
+
 leur collaboration sont définies par la loi.
 3 Les établissements publics médicaux sont placés sous la direction
 
@@ -3238,12 +3329,12 @@ Art. 172123
 Institutions
 
 Les établissements publics médicaux sont ceux définis par la loi.
+Art. 173124
 
 Administration
 
 1 Chaque établissement public médical est administré par une commis-
 
-Art. 173124
 sion qui lui est propre; elle nomme et révoque les employés de
 l’établissement, sous réserve de l’approbation du Conseil d’Etat, lorsque la loi le prévoit.
 2 Chaque établissement conserve les biens qui lui sont propres; ces
@@ -3254,8 +3345,8 @@ séparés de ceux de l’Etat.
 
 déficit d’exploitation des établissements publics médicaux est
 couvert par une subvention portée chaque année au budget de l’Etat.
-
 Art. 174
+
 Dispositions
 législatives
 d’exécution
@@ -3267,14 +3358,17 @@ Art. 174 A125
 Organisation
 administrative
 
-1 L’administration de l’Etat de Genève et des communes doit être
+1 L’administration
+
+de l’Etat de Genève et des communes doit être
 fonctionnelle, efficace et structurée de manière à éviter des lenteurs,
 des travaux faits à double et, d’une manière générale, des dépenses
 sans relation avec le résultat recherché.
+
 2 A cet effet et chaque fois qu’il l’estime nécessaire, le Conseil d’Etat
+
 mandate une fiduciaire pour procéder à un audit général ou sectoriel
 afin de:
-
 a.
 
 123
@@ -3308,12 +3402,14 @@ d.
 déterminer si telle ou telle fonction de l’Etat pourrait être remplie à moindre frais par une entreprise privée.
 
 3 Les fonctionnaires sont libérés du secret de fonction à l’égard de la
+
 fiduciaire.
 4 A la remise de son rapport l’expert fait publier dans la Feuille d’avis
+
 officielle la date du dépôt de son rapport.
 5 Un audit général ou partiel peut également être ordonné par le Grand
-Conseil ou par une initiative populaire selon l’article 65 de la constitution.
 
+Conseil ou par une initiative populaire selon l’article 65 de la constitution.
 Dispositions transitoires
 Dans le mois qui suit l’adoption par le peuple de l’article
 174A, le Conseil d’Etat confie à une importante fiduciaire nationale le contrôle général de tous les services publics dépendant de l’Etat dans le cadre d’un audit global.
@@ -3322,12 +3418,12 @@ Fondations de
 droit public
 
 Aucune fondation de droit public ne peut être établie que par la loi.
-Art. 176
 
 Congrégations
 
 1 Aucune corporation, soit congrégation, ne peut s’établir dans le can-
 
+Art. 176
 ton, sans l’autorisation du Grand Conseil, qui statue après avoir entendu le préavis du Conseil d’Etat.
 2 Cette autorisation est toujours révocable.
 
@@ -3373,6 +3469,7 @@ Art. 178 A127
 Chasse
 
 1 La chasse aux mammifères et oiseaux est interdite sous toutes ses
+
 formes sur l’ensemble du territoire du canton de Genève.
 2 Le Conseil d’Etat peut, sur préavis d’une commission formée des
 
@@ -3469,28 +3566,22 @@ Abrogeant la loi constitutionnelle du 13 septembre 1919 pour
 l’élection par le peuple des députés au Conseil des Etats et la
 remplaçant par des dispositions nouvelles, du 9 mai 1931.
 
-53
-
-131.234
-
-Constitutions cantonales
-
 Art. 182129
 Dispositions
 transitoires
 
 129
 
-54
-
 L’abrogation de l’article 156, alinéa 2, n’entre en vigueur qu’au moment où la loi adoptée en application de l’article 125A, alinéa 3, a réglé les rapports entre l’Etat et la Ville de Genève concernant la délégation à cette dernière de pouvoirs de police limités.
 
 Accepté en votation populaire du 13 juin 1999. Garanti par l’Ass. féd. le 14 juin 2000
 (FF 2000 3419 art. 1 ch. 8, 1048).
 
+53
+
 131.234
 
-Genève
+Constitutions cantonales
 
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la Constitution
@@ -3507,8 +3598,7 @@ cf. fonctionnaires
 – liberté individuelle, violation de domicile 12 à 39
 – garantie du juge naturel 5
 – confiscation de biens 7
-– élection tacite des magistrats du
-pouvoir judiciaire et tribunaux de
+– élection tacite des magistrats du pouvoir judiciaire et tribunaux de
 prud’hommes 50
 – incompatibilité entre le Grand Conseil
 et l’ordre judiciaire 74
@@ -3538,6 +3628,8 @@ sur la liberté individuelle 181a
 Assistance publique
 – généralités 168 à 170 B
 – abrogation de l’organisation de 1898, disposition finale 181f
+
+54
 
 Budget
 – vote du budget, par le Grand Conseil 81
@@ -3585,9 +3677,9 @@ publique 1701
 – commission d’examen des comptes,
 Grand Conseil 80
 
-55
-
 131.234
+
+Genève
 
 – commission d’examen de l’administration
 de l’Etat, Grand Conseil 82
@@ -3611,9 +3703,8 @@ Comptes, rapports
 par le Grand Conseil 80
 – administration de l’Etat, examen par le
 Grand Conseil 82
-– présentation au Grand Conseil des
-comptes et du compte rendu sur
-l’administration 117
+– présentation au Grand Conseil des comptes et du compte rendu sur l’administration
+117
 Concordats, traités
 – compétence du Grand Conseil 99
 Confédération
@@ -3632,8 +3723,7 @@ Conseil d’Etat
 10
 – mandat d’amener, autorité compétente
 16
-– obligations lors d’un référendum
-cantonal 58
+– obligations lors d’un référendum cantonal 58
 – compétence lors d’un référendum
 communal 61 à 63
 – droits des conseillers d’Etat 90
@@ -3644,10 +3734,6 @@ lois etc. 92 à 96
 – direction de l’assistance publique 168
 – direction des établissements publics
 médicaux 1713, 1731
-
-56
-
-Constitutions cantonales
 
 – préavis lors d’une demande d’établissement d’une corporation religieuse 176
 – titres, décorations étrangers 178
@@ -3697,10 +3783,9 @@ Domicile
 – inviolabilité 12 à 39
 – généralités cf. établissement
 
+55
+
 131.234
-
-Genève
-
 Droits
 – politiques
 – droit de suffrage 40 à 45
@@ -3757,6 +3842,10 @@ Elections, nominations
 – députés de Genève au Conseil des Etats
 51
 
+56
+
+Constitutions cantonales
+
 – par le Grand Conseil
 – président, vice-présidents et secrétaires
 du Grand Conseil 87
@@ -3812,9 +3901,9 @@ Etablissements
 – d’instruction publique 161 à 163
 – d’assistance publique 168 à 170 B
 
-57
-
 131.234
+
+Genève
 
 – chargé de la gestion des services industriels 158
 – chargé de la gestion des transports publics
@@ -3839,6 +3928,7 @@ Etat
 – référendum contre une loi d’impôt 54a
 – surveillance par l’Etat cf. surveillance
 Etrangers
+– droits politiques en matière communale 42
 – droits politiques des naturalisés 40f
 – enseignement dispensé par des étrangers
 10
@@ -3865,12 +3955,8 @@ d’employés 119
 Fonction publique
 – éligibilité cf. éligibilité
 – durée du mandat
+
 – Grand Conseil 71
-
-58
-
-Constitutions cantonales
-
 – Conseil d’Etat 102
 – ordre judiciaire 132
 – conseils municipaux 147
@@ -3910,24 +3996,21 @@ Incompatibilités
 – magistratures exécutives et judiciaires
 74
 – Conseil d’Etat
-– fonction publique salariée, activité
-lucrative ou emploi rémunéré 106
+– fonction publique salariée, activité lucrative ou emploi rémunéré 106
 – titres et décorations étrangers 107
 – Conseil administratif (ville de Genève)
-– fonction publique salariée, activité
-lucrative ou emploi rémunéré 155
+– fonction publique salariée, activité lucrative ou emploi rémunéré 155
 – ordre judiciaire
 – fonction administrative salariée 133
 – abrogation de la loi constitutionnelle sur
 l’incompatibilité 181
 Indemnités
 – pour expropriation 6
-– pour arrestations ou détentions illégales 36
+
+57
 
 131.234
-
-Genève
-
+– pour arrestations ou détentions illégales 36
 – pour violation de domicile 37
 Initiative
 – cantonale 64 à 68
@@ -3976,8 +4059,12 @@ Majorité (système majoritaire)
 – lors d’un référendum communal 62
 – élection du Conseil d’Etat 102
 – élection des magistrats du pouvoir judiciaire 132
-– élection des prud’hommes 140
 
+58
+
+Constitutions cantonales
+
+– élection des prud’hommes 140
 – élection des conseils communaux 148
 – élection des conseils administratifs, maires
 et adjoints 152
@@ -4025,12 +4112,12 @@ Pouvoirs, autorités
 – Conseil d’Etat 101 à 129
 – ordre judiciaire 130 à 140
 – autorités communales 144 à 153
-– ville de Genève 154 à 160
-
-59
 
 131.234
 
+Genève
+
+– ville de Genève 154 à 160
 – séparation des pouvoirs cf. séparation
 – surveillance cf. surveillance
 – serment du Conseil d’Etat 110
@@ -4069,8 +4156,7 @@ Référendum
 – municipal 59 à 63
 – financier 54, 60
 – constitutionnel 47, 49
-– aboutissement d’une demande de
-référendum 49
+– aboutissement d’une demande de référendum 49
 – interdiction de la clause d’urgence 95
 – abrogation de la loi sur le référendum facultatif 181c
 – abrogation de la loi sur le référendum facultatif dans le domaine municipal 181
@@ -4078,10 +4164,6 @@ référendum 49
 Religion
 – généralités 164 à 167
 – enseignement religieux 163
-
-60
-
-Constitutions cantonales
 
 – congrégations religieuses, établissements
 176
@@ -4134,10 +4216,9 @@ Télécommunications
 Traités, concordats
 – compétence du Grand Conseil 99
 
+59
+
 131.234
-
-Genève
-
 Transport
 – garantie de la liberté du mode de - 160 A
 – transports privés 160 B
@@ -4150,21 +4231,18 @@ Tribunaux
 – ministère public 136
 – jury 137
 
+60
+
+Constitutions cantonales
+
 – surveillance 124
 – titres, décorations, etc. 178
 – droit au juge naturel 5
 Vote
+– droit des étrangers 42
 – droit de suffrage 41
 – privation 43
 – exercice du droit, Conseil général 46 à 52
 – élections cf. élections
 – votations cf. référendum
 – électeurs communaux 145, 148
-
-61
-
-131.234
-
-62
-
-Constitutions cantonales
