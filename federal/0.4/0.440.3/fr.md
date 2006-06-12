@@ -4,8 +4,8 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Statuts de décembre 1956 du Centre international d'études pour la conservation et la restauration des biens culturels"
 lang: "fr"
-version: "2003-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20031121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20031121-fr-pdf-a.pdf"
+version: "2006-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20060613/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20060613-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Instrument d’adhésion déposé par la Suisse le 27 mars 1959
 Entrés en vigueur pour la Suisse le 27 mars 1959
 Amendés par décision de l’Assemblée générale le 21 novembre 2003
 
-(Etat le 14 décembre 2004)
+(Etat le 22 août 2006)
 
 Art. 1
 
@@ -391,7 +391,7 @@ Les textes français et anglais des présents Statuts font également foi.
 Conservation et restauration des biens culturels - Statuts du
 Centre international d’études
 
-Champ d’application des statuts le 8 juin 2004
+Champ d’application le 13 juin 20061
 Etats parties
 
 Ratification
@@ -404,15 +404,19 @@ Andorre
 Angola
 Arabie Saoudite
 Argentine
+Arménie
 Australie
 Autriche
 Azerbaïdjan
 Barbade
+Bahreïn
 Belgique
 Bénin
+Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Cambodge
@@ -425,19 +429,12 @@ Colombie
 Congo (Brazzaville)
 Corée (Nord)
 Corée (Sud)
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
 Egypte
 Equateur
-Espagne
-Estonie
-Etats-Unis
-Ethiopie
-Finlande
-France
-Gabon
 
 18 décembre
 11 avril
@@ -447,15 +444,19 @@ Gabon
 4 juin
 19 janvier
 29 août
+5 avril
 26 juin
 20 mai
 4 janvier
 7 mars
+15 novembre
 7 juillet
 5 juin
+17 novembre
 19 juin
 3 janvier
 21 août
+24 novembre
 12 janvier
 4 janvier
 13 juin
@@ -474,13 +475,8 @@ Gabon
 27 décembre
 5 novembre
 21 avril
-23 avril
-10 janvier
-20 janvier
-5 décembre
-3 juillet
-29 septembre
-20 mars
+
+1
 
 Entrée en vigueur
 
@@ -492,15 +488,19 @@ Entrée en vigueur
 1992
 2000 A
 1988
+2004
 1975
 1957
 2002
 1985 A
+2005 A
 1959
 1986
+2004 A
 2000 A
 2002 A
 1964
+2005
 1960
 1988
 1961
@@ -519,13 +519,6 @@ Entrée en vigueur
 1972
 1959
 1980
-1958
-2001 A
-1971
-1975
-1981 A
-1964
-1961
 
 17 janvier
 11 avril
@@ -535,15 +528,19 @@ Entrée en vigueur
 4 juin
 18 février
 29 août
+5 mai
 26 juin
 10 mai
 3 février
 1er avril
+15 décembre
 7 juillet
 5 juin
+17 décembre
 19 juillet
 2 février
 21 août
+24 décembre
 12 janvier
 4 janvier
 13 juin
@@ -562,13 +559,6 @@ Entrée en vigueur
 1er janvier
 5 novembre
 21 avril
-10 mai
-9 février
-20 janvier
-5 décembre
-3 juillet
-29 septembre
-20 mars
 
 2004
 1962
@@ -578,15 +568,19 @@ Entrée en vigueur
 1992
 2000
 1988
+2004
 1975
 1958
 2002
 1985
+2005
 1959
 1986
+2004
 2000
 2002
 1964
+2005
 1960
 1988
 1961
@@ -605,13 +599,10 @@ Entrée en vigueur
 1973
 1959
 1980
-1958
-2001
-1971
-1975
-1981
-1964
-1961
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 9
 
 0.440.3
@@ -622,12 +613,18 @@ Etats parties
 
 Ratification
 
+Espagne
+Estonie
+Etats-Unis
+Ethiopie
+Finlande
+France
+Gabon
 Gambie
 Géorgie
 Ghana
 Grèce
 Guatemala
-Guinée
 Guyana
 Haïti
 Honduras
@@ -661,19 +658,19 @@ Namibie
 Népal
 Nicaragua
 Nigéria
-Norvège
-Nouvelle-Zélande
-Oman
-Pakistan
-Paraguay
-Pays-Bas
 
+23 avril
+10 janvier
+20 janvier
+5 décembre
+3 juillet
+29 septembre
+20 mars
 11 décembre
 23 novembre
 23 février
 17 mars
 18 septembre
-19 février
 16 septembre
 21 mai
 26 mai
@@ -707,23 +704,23 @@ Pays-Bas
 23 juin
 30 août
 12 décembre
-1er janvier
-19 mars
-13 novembre
-2 janvier
-21 juin
-16 avril
 
 10
 
 Entrée en vigueur
 
+1958
+2001 A
+1971
+1975
+1981 A
+1964
+1961
 1998
 2001 A
 1959
 1987
 1975
-1962
 1999 A
 1992
 1964
@@ -757,19 +754,19 @@ Entrée en vigueur
 1969
 1971
 1961
-1980
-1987
-2003 A
-1964
-1973
-1959
 
+10 mai
+9 février
+20 janvier
+5 décembre
+3 juillet
+29 septembre
+20 mars
 10 janvier
 23 décembre
 23 février
 17 mars
 18 septembre
-19 février
 16 octobre
 21 mai
 26 mai
@@ -803,19 +800,19 @@ Entrée en vigueur
 23 juin
 30 août
 12 décembre
-1er janvier
-19 mars
-13 décembre
-2 janvier
-21 juin
-16 avril
 
+1958
+2001
+1971
+1975
+1981
+1964
+1961
 1999
 2001
 1959
 1987
 1975
-1962
 1999
 1992
 1964
@@ -849,12 +846,6 @@ Entrée en vigueur
 1969
 1971
 1961
-1980
-1987
-2003
-1964
-1973
-1959
 
 0.440.3
 
@@ -865,6 +856,12 @@ Etats parties
 
 Ratification
 
+Norvège
+Nouvelle-Zélande
+Oman
+Pakistan
+Paraguay
+Pays-Bas
 Pérou
 Philippines
 Pologne
@@ -874,7 +871,9 @@ République tchèque
 Roumanie
 Royaume-Uni
 Russie
-Serbie-et-Monténégro
+Rwanda
+Sénégal
+Serbie
 Slovaquie
 Slovénie
 Somalie
@@ -883,8 +882,10 @@ Sri Lanka
 Suède
 Suisse
 Syrie
+Tanzanie
 Tchad
 Thaïlande
+Togo
 Tunisie
 Turquie
 Uruguay
@@ -893,6 +894,12 @@ Vietnam
 Zambie
 Zimbabwe
 
+1er janvier
+19 mars
+13 novembre
+2 janvier
+21 juin
+16 avril
 7 février
 15 décembre
 10 mai
@@ -902,6 +909,8 @@ Zimbabwe
 19 janvier
 4 janvier
 2 avril
+17 novembre
+16 décembre
 17 juin
 29 novembre
 28 février
@@ -911,8 +920,10 @@ Zimbabwe
 1er septembre
 27 mars
 5 novembre
+22 mars
 7 janvier
 8 février
+12 août
 21 mai
 7 janvier
 7 février
@@ -923,6 +934,12 @@ Zimbabwe
 
 Entrée en vigueur
 
+1980
+1987
+2003 A
+1964
+1973
+1959
 1962
 1983
 1958
@@ -932,6 +949,8 @@ Entrée en vigueur
 1960
 1968
 1991
+2004 A
+2005 A
 1959
 2000
 1996
@@ -941,8 +960,10 @@ Entrée en vigueur
 1969
 1959
 1959
+2004
 2000 A
 1967
+2005 A
 1969
 1969
 2002 A
@@ -951,6 +972,12 @@ Entrée en vigueur
 2003 A
 1993
 
+1er janvier
+19 mars
+13 décembre
+2 janvier
+21 juin
+16 avril
 7 février
 15 décembre
 10 mai
@@ -960,6 +987,8 @@ Entrée en vigueur
 19 janvier
 4 janvier
 2 avril
+17 décembre
+15 janvier
 17 juin
 29 décembre
 29 mars
@@ -969,8 +998,10 @@ Entrée en vigueur
 1er septembre
 27 mars
 5 novembre
+21 avril
 6 février
 8 février
+11 septembre
 21 mai
 7 janvier
 9 mars
@@ -979,6 +1010,12 @@ Entrée en vigueur
 12 septembre
 19 novembre
 
+1980
+1987
+2003
+1964
+1973
+1959
 1962
 1983
 1958
@@ -988,6 +1025,8 @@ Entrée en vigueur
 1960
 1968
 1991
+2004
+2006
 1959
 2000
 1996
@@ -997,8 +1036,10 @@ Entrée en vigueur
 1969
 1959
 1959
+2004
 2000
 1967
+2005
 1969
 1969
 2002
