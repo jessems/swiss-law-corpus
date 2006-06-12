@@ -4,8 +4,8 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Statuti del Centro internazionale di studi per la conservazione e il restauro di beni culturali del dicembre 1956"
 lang: "it"
-version: "2003-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20031121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20031121-it-pdf-a.pdf"
+version: "2006-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20060613/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20060613-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Istrumento d’adesione depositato dalla Svizzera il 27 marzo 1959
 Entrati in vigore per la Svizzera il 27 marzo 1959
 Emendati con decisione dell’Assemblea generale il 21 novembre 2003
 
-(Stato 14 dicembre 2004)
+(Stato 22 agosto 2006)
 
 Art. 1
 
@@ -55,7 +55,7 @@ dell’ICCROM e che, in seguito, cessa di essere membro dell’UNESCO, conserva
 tuttavia il suo statuto di membro dell’ICCROM.
 RU 1976 2153, 2004 4987
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 
 1
@@ -77,7 +77,7 @@ generale dell’UNESCO.
 4. Le adesioni effettuate alle condizioni previste dal paragrafo 2 del presente articolo
 diventano effettive 30 giorni dopo che il Direttore generale dell’UNESCO ha ricevuto
 la dichiarazione formale di adesione. Le adesioni effettuate alle condizioni previste
-dal paragrafo 3 del presente articolo diventano effetive il giorno della decisione da
+dal paragrafo 3 del presente articolo diventano effettive il giorno della decisione da
 parte dell’Assemblea generale di ammettere lo Stato membro in questione.
 5. Ogni Stato membro contribuisce al bilancio dell’ICCROM secondo una quota
 stabilita dall’Assemblea generale.
@@ -137,7 +137,7 @@ almeno un terzo degli Stati membri, oppure per decisione del Consiglio;
 4. Voto
 Fatte salve le disposizioni dell’articolo 9, ogni Stato membro dispone di un voto
 all’Assemblea generale. Le decisioni sono prese a maggioranza semplice degli Stati
-membri presenti e votanti, salvo disposizone contraria prevista dai presenti statuti o
+membri presenti e votanti, salvo disposizione contraria prevista dai presenti statuti o
 dal Regolamento interno dell’Assemblea.
 Art. 5
 
@@ -327,7 +327,7 @@ per il seguente esercizio biennale è comunicato agli Stati membri, con il progr
 di attività, almeno sessanta giorni prima della sessione dell’Assemblea generale nel
 corso della quale deve essere esaminato.
 (b) Il periodo di esercizio del bilancio dell’ICCROM si estende sui due anni civili che
-seguono la sessione ordinaria dell’Assemblea generale nel corso dela quale esso è
+seguono la sessione ordinaria dell’Assemblea generale nel corso della quale esso è
 stato adottato, salvo decisione contraria della stessa Assemblea generale.
 (c) I contributi degli Stati membri al bilancio biennale sono pagati sotto forma di due
 versamenti effettuati ognuno dei due anni menzionati sopra per un montante uguale;
@@ -425,10 +425,10 @@ Il testo francese e il testo inglese del presente statuto fanno parimenti fede.
 
 Conservazione e restauro dei beni culturali
 
-Campo d'applicazione degli statuti l'8 giugno 2004
+Campo d'applicazione il 13 giugno 20062
 Stati partecipanti
 
-Adesione
+Ratifica
 
 Albania
 Algeria
@@ -436,15 +436,19 @@ Andorra
 Angola
 Arabia Saudita
 Argentina
+Armenia
 Australia
 Austria
 Azerbaigian
+Bahrein
 Barbados
 Belgio
 Benin
+Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Cambogia
@@ -458,7 +462,7 @@ Colombia
 Congo (Brazzaville)
 Corea (Nord)
 Corea (Sud)
-Côte d’Ivoire
+Côte d'Ivoire
 Croazia
 Cuba
 Danimarca
@@ -466,13 +470,6 @@ Ecuador
 Egitto
 Estonia
 Etiopia
-Filippine
-Finlandia
-Francia
-Gabon
-Gambia
-Georgia
-Germania
 
 11 aprile
 18 gennaio
@@ -480,15 +477,19 @@ Germania
 4 giugno
 19 gennaio
 29 agosto
+5 aprile
 26 giugno
 20 maggio
 4 gennaio
+15 novembre
 7 marzo
 7 luglio
 5 giugno
+17 novembre
 19 giugno
 3 gennaio
 21 agosto
+24 novembre
 12 gennaio
 4 gennaio
 13 giugno
@@ -510,13 +511,8 @@ Germania
 5 novembre
 10 gennaio
 5 dicembre
-15 dicembre
-3 luglio
-29 settembre
-20 marzo
-11 dicembre
-23 novembre
-30 ottobre
+
+2
 
 Entrata in vigore
 
@@ -526,15 +522,19 @@ Entrata in vigore
 1992
 2000 A
 1988
+2004
 1975
 1957
 2002 B
+2005 A
 1985 A
 1959
 1986
+2004 A
 2000 A
 2002 A
 1964
+2005
 1960
 1988
 1961
@@ -556,13 +556,6 @@ Entrata in vigore
 1959
 2001 A
 1975
-1983
-1981 A
-1964
-1961
-1998
-2001 A
-1964
 
 11 aprile
 18 gennaio
@@ -570,15 +563,19 @@ Entrata in vigore
 4 giugno
 18 febbraio
 29 agosto
+5 maggio
 26 giugno
 10 maggio
 3 febbraio
+15 dicembre
 1° aprile
 7 luglio
 5 giugno
+17 dicembre
 19 luglio
 2 febbraio
 21 agosto
+24 dicembre
 12 gennaio
 4 gennaio
 13 giugno
@@ -600,13 +597,6 @@ Entrata in vigore
 5 novembre
 9 febbraio
 5 dicembre
-15 dicembre
-3 luglio
-29 settembre
-20 marzo
-10 gennaio
-23 dicembre
-30 ottobre
 
 1962
 1973
@@ -614,15 +604,19 @@ Entrata in vigore
 1992
 2000
 1988
+2004
 1975
 1958
 2002
+2005
 1985
 1959
 1986
+2004
 2000
 2002
 1964
+2005
 1960
 1988
 1961
@@ -644,13 +638,10 @@ Entrata in vigore
 1959
 2001
 1975
-1983
-1981
-1964
-1961
-1999
-2001
-1964
+
+Una versione del campo di applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 9
 
 0.440.3
@@ -659,14 +650,20 @@ Arti. Cultura
 
 Stati partecipanti
 
-Adesione
+Ratifica
 
+Filippine
+Finlandia
+Francia
+Gabon
+Gambia
+Georgia
+Germania
 Ghana
 Giappone
 Giordania
 Grecia
 Guatemala
-Guinea
 Guyana
 Haiti
 Honduras
@@ -698,22 +695,21 @@ Nepal
 Nicaragua
 Nigeria
 Norvegia
-Nuovo Zelanda
+Nuova Zelanda
 Oman
-Paesi Bassi
-Pakistan
-Paraguay
-Perù
-Polonia
-Portogallo
-Regno Unito
 
+15 dicembre
+3 luglio
+29 settembre
+20 marzo
+11 dicembre
+23 novembre
+30 ottobre
 23 febbraio
 19 dicembre
 10 luglio
 17 marzo
 18 settembre
-19 febbraio
 16 settembre
 21 maggio
 26 maggio
@@ -747,24 +743,23 @@ Regno Unito
 1° gennaio
 19 marzo
 13 novembre
-16 aprile
-2 gennaio
-21 giugno
-7 febbraio
-10 maggio
-14 settembre
-4 gennaio
 
 10
 
 Entrata in vigore
 
+1983
+1981 A
+1964
+1961
+1998
+2001 A
+1964
 1959
 1967
 1958
 1987
 1975
-1962
 1999 A
 1992
 1964
@@ -798,20 +793,19 @@ Entrata in vigore
 1980
 1987
 2003 A
-1959
-1964
-1973
-1962
-1958
-1967
-1968
 
+15 dicembre
+3 luglio
+29 settembre
+20 marzo
+10 gennaio
+23 dicembre
+30 ottobre
 23 febbraio
 19 dicembre
 10 luglio
 17 marzo
 18 settembre
-19 febbraio
 16 ottobre
 21 maggio
 26 maggio
@@ -845,20 +839,19 @@ Entrata in vigore
 1° gennaio
 19 marzo
 13 dicembre
-16 aprile
-2 gennaio
-21 giugno
-7 febbraio
-10 maggio
-14 settembre
-4 gennaio
 
+1983
+1981
+1964
+1961
+1999
+2001
+1964
 1959
 1967
 1958
 1987
 1975
-1962
 1999
 1992
 1964
@@ -892,13 +885,6 @@ Entrata in vigore
 1980
 1987
 2003
-1959
-1964
-1973
-1962
-1958
-1967
-1968
 
 0.440.3
 
@@ -906,25 +892,36 @@ Conservazione e restauro dei beni culturali
 
 Stati partecipanti
 
-Adesione
+Ratifica
 
-Rep. Dominicana
+Paesi Bassi
+Pakistan
+Paraguay
+Perù
+Polonia
+Portogallo
+Regno Unito
 Repubblica Ceca
+Repubblica Dominicana
 Romania
+Ruanda
 Russia
-Serbia e Montenegro
+Senegal
+Serbia
 Siria
 Slovacchia
 Slovenia
 Somalia
 Spagna
-Srilanka
+Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
 Svezia
 Svizzera
+Tanzania
 Thailandia
+Togo
 Tunisia
 Turchia
 Ungheria
@@ -934,10 +931,19 @@ Vietnam
 Zambia
 Zimbabwe
 
-11 marzo
+16 aprile
+2 gennaio
+21 giugno
+7 febbraio
+10 maggio
+14 settembre
+4 gennaio
 29 febbraio
+11 marzo
 19 gennaio
+17 novembre
 2 aprile
+16 dicembre
 17 giugno
 5 novembre
 29 novembre
@@ -950,7 +956,9 @@ Zimbabwe
 10 novembre
 1° settembre
 27 marzo
+22 marzo
 8 febbraio
+12 agosto
 21 maggio
 7 gennaio
 7 giugno
@@ -962,10 +970,19 @@ Zimbabwe
 
 Entrata in vigore
 
+1959
+1964
+1973
+1962
 1958
+1967
+1968
 1996
+1958
 1960
+2004 A
 1991
+2005 A
 1959
 1959
 2000
@@ -978,7 +995,9 @@ Entrata in vigore
 1960
 1969
 1959
+2004
 1967
+2005 A
 1969
 1969
 1993
@@ -988,10 +1007,19 @@ Entrata in vigore
 2003 A
 1993
 
+16 aprile
+2 gennaio
+21 giugno
+7 febbraio
 10 maggio
+14 settembre
+4 gennaio
 30 marzo
+10 maggio
 19 gennaio
+17 dicembre
 2 aprile
+15 gennaio
 17 giugno
 5 novembre
 29 dicembre
@@ -1004,7 +1032,9 @@ Entrata in vigore
 10 novembre
 1° settembre
 27 marzo
+21 aprile
 8 febbraio
+11 settembre
 21 maggio
 7 gennaio
 7 giugno
@@ -1014,12 +1044,21 @@ Entrata in vigore
 12 settembre
 19 novembre
 
-1958
-1996
-1960
-1991
 1959
-1969
+1964
+1973
+1962
+1958
+1967
+1968
+1996
+1958
+1960
+2004
+1991
+2006
+1959
+1959
 2000
 1996
 1979
@@ -1030,7 +1069,9 @@ Entrata in vigore
 1960
 1969
 1959
+2004
 1967
+2005
 1969
 1969
 1993
