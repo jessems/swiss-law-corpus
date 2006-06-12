@@ -4,8 +4,8 @@ sr: "0.440.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153"
 title: "Satzung der Internationalen Studienzentrale für die Erhaltung und Restaurierung von Kulturgut vom Dezember 1956"
 lang: "de"
-version: "2003-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20031121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20031121-de-pdf-a.pdf"
+version: "2006-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2153_2153_2153/20060613/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2153_2153_2153-20060613-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 27. März 1959
 In Kraft getreten für die Schweiz am 27. März 1959
 Geändert durch Beschluss der Generalversammlung am 24. April 1963
 
-(Stand am 14. Dezember 2004)
+(Stand am 22. August 2006)
 
 Art. 1
 
@@ -140,8 +140,7 @@ Der Rat
 Restauro und den unter Buchstabe i genannten nicht stimmberechtigten Mitgliedern.
 (b) Für die ersten dreissig Mitgliedstaaten gibt es zwölf gewählte Mitglieder und
 danach für jeweils fünf Mitgliedstaaten ein weiteres gewähltes Mitglied. Die
-Gesamtzahl der gewählten Mitglieder darf jedoch fünfundzwanzig nicht
-überschreiten.
+Gesamtzahl der gewählten Mitglieder darf jedoch fünfundzwanzig nicht überschreiten.
 (c) Die von der Generalversammlung gewählten Mitglieder müssen hochqualifizierte Sachverständige aus dem Bereich der Erhaltung und Restaurierung
 3
 
@@ -165,7 +164,7 @@ zur Hälfte der Mitglieder ein weiteres Mitglied auf vier Jahre gewählt.
 Generalversammlung, auf der sie gewählt wurden, bis zum Ende der Tagung
 in dem Jahr aus, in dem ihre Amtszeit abläuft.
 (f) Die Mitglieder des Rates können wiedergewählt werden, aber nur für zwei
-aufeinanderfolgende Amtszeiten.
+aufeinander folgende Amtszeiten.
 (g) Im Falle des Todes, der dauernden Verhinderung oder des Rücktritts eines
 gewählten Mitglieds des Rates wird der frei gewordene Sitz für den Rest der
 Amtszeit von dem Kandidaten eingenommen, der auf der letzten Tagung der
@@ -236,15 +235,16 @@ iii) einmal in der Zeit zwischen den in Ziffer i und ii genannten Tagungen;
 (b) tritt in Rom, Italien, zusammen, sofern die Generalversammlung oder der
 Rat selbst nichts anderes beschliesst;
 (c) gibt sich ein Geschäftsreglement;
-(d) wählt zu Beginn der ersten Sitzung nach einer ordentlichen Tagung der
-Generalversammlung einen Vorsitzenden und ein Büro, deren Amtszeit bis
-zum Ende der folgenden ordentlichen Tagung der Generalversammlung dauert;
+
 5
 
 0.440.3
 
 Kunst – Kultur
 
+(d) wählt zu Beginn der ersten Sitzung nach einer ordentlichen Tagung der
+Generalversammlung einen Vorsitzenden und ein Büro, deren Amtszeit bis
+zum Ende der folgenden ordentlichen Tagung der Generalversammlung dauert;
 (e) setzt die zur Ausübung seiner Aufgaben erforderlichen Ausschüsse ein.
 4. Abstimmung
 Die gewählten Mitglieder des Rates, der Vertreter des Generaldirektors der
@@ -276,19 +276,19 @@ Generalversammlung frei, so kann der Rat für die Zeit bis zum Abschluss der nä
 die Amtsbedingungen des Generaldirektors fest; sie werden in einem vom Vorsitzenden des Rates und dem neuen Generaldirektor unterschriebenen Vertrag festgehalten.
 (f) Der Generaldirektor arbeitet Vorschläge für geeignete Massnahmen der Generalversammlung und des Rates sowie den Entwurf des Tätigkeitsprogramms und des
 Voranschlags zuhanden des Rates aus. Der Generaldirektor ist für die effiziente und
-zweckmässige Ausführung des genehmigten Tätigkeitsprogramms gemäss den
-Beschlüssen der Generalversammlung und des Rates verantwortlich. Er verfasst
-regelmässig Berichte über die Tätigkeit der ICCROM und übermittelt diese den
-Mitgliedstaaten.
 
 6
 
 Internationale Studienzentrale für die Erhaltung
 und Restaurierung von Kulturgut
 
-Art. 7
-
 0.440.3
+
+zweckmässige Ausführung des genehmigten Tätigkeitsprogramms gemäss den
+Beschlüssen der Generalversammlung und des Rates verantwortlich. Er verfasst
+regelmässig Berichte über die Tätigkeit der ICCROM und übermittelt diese den
+Mitgliedstaaten.
+Art. 7
 
 Finanzen
 
@@ -319,15 +319,21 @@ Recht, Mitglieder des Rates vorzuschlagen, wenn der Gesamtbetrag seiner fällige
 und nicht gezahlten Beiträge an die ICCROM, unabhängig vom Kalenderjahr oder
 den Kalenderjahren, in denen die Beiträge fällig werden, die Summe seiner Beiträge
 für das laufende und das unmittelbar vorangegangene Kalenderjahr übersteigt. Hat
-ein Mitgliedstaat die fälligen Beiträge in vier aufeinanderfolgenden Kalenderjahren
+ein Mitgliedstaat die fälligen Beiträge in vier aufeinander folgenden Kalenderjahren
 nicht gezahlt, verliert er das Recht, Dienstleistungen der ICCROM in Anspruch zu
-nehmen. Hat ein Mitgliedstaat die fälligen Beiträge in sechs aufeinanderfolgenden
+nehmen. Hat ein Mitgliedstaat die fälligen Beiträge in sechs aufeinander folgenden
 Kalenderjahren nicht gezahlt, so gilt dies als Verzicht auf seine Mitgliedschaft. Die
 Generalversammlung kann dennoch einem Mitgliedstaat erlauben, die oben genannten Rechte einschliesslich des Rechts auf Inanspruchnahme der Dienstleistungen der
 ICCROM auszuüben oder seine Mitgliedschaft aufrechtzuerhalten, wenn sie sich
 davon überzeugt hat, dass der Mitgliedstaat wegen besonderer Umstände ausserhalb
 seiner Kontrolle nicht gezahlt hat.
+
+7
+
+0.440.3
 Art. 10
+
+Kunst – Kultur
 
 Austritt von Mitgliedstaaten
 
@@ -335,12 +341,6 @@ Jeder Mitgliedstaat kann nach Ablauf von zwei Jahren vom Tag seines Beitritts od
 seiner Aufnahme durch die Generalversammlung an jederzeit durch eine an den
 Generaldirektor der ICCROM gerichtete Mitteilung aus der ICCROM austreten. Der
 Austritt wird am 31. Dezember des auf das Jahr der Mitteilung folgenden Jahres
-7
-
-0.440.3
-
-Kunst – Kultur
-
 wirksam. Der Austritt lässt die Zahlungsverpflichtungen gegenüber der ICCROM
 unberührt, die am Tag des Wirksamwerdens des Austritts noch bestehen. Der Generaldirektor der ICCROM teilt dem Generaldirektor der UNESCO das Datum mit, an
 dem der Austritt eines Mitgliedstaats wirksam wird.
@@ -382,7 +382,6 @@ Massgebender Wortlaut
 
 Der englische und der französische Wortlaut dieser Satzung sind gleichermassen
 verbindlich.
-
 8
 
 0.440.3
@@ -390,10 +389,12 @@ verbindlich.
 Internationale Studienzentrale für die Erhaltung
 und Restaurierung von Kulturgut
 
-Geltungsbereich der Satzung am 8. Juni 2004
+Geltungsbereich am 13. Juni 20062
 Vertragsstaaten
 
 Ratifikation
+
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -401,15 +402,19 @@ Algerien
 Andorra
 Angola
 Argentinien
+Armenien
 Aserbaidschan
 Äthiopien
 Australien
+Bahrain
 Barbados
 Belgien
 Benin
+Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Chile
@@ -428,189 +433,155 @@ Georgien
 Ghana
 Griechenland
 Guatemala
-Guinea
 Guyana
 Haiti
 Honduras
-Indien
-Irak
-Iran
-Irland
-Israel
 
-5. November
+5. November 1959
 11. April
+1962
 18. Januar
+1973
 5. Mai
+1998
 4. Juni
+1992
 29. August
+1988
+5. April
+2004
 4. Januar
-5. Dezember
+2002 B
+5. Dezember 1975
 26. Juni
+1975
+15. November 2005 B
 7. März
-7. Juli
-5. Juni
-19. Juni
-3. Januar
-21. August
-12. Januar
-4. Januar
-3. Februar
-15. Mai
-17. Dezember
-27. Dezember
-30. Oktober
-11. März
-21. April
-10. Januar
-3. Juli
-29. September
-20. März
-11. Dezember
-23. November
-23. Februar
-17. März
-18. September
-19. Februar
-16. September
-21. Mai
-26. Mai
-2. Oktober
-9. Dezember
-18. Dezember
-22. Dezember
-1. Juni
-
-In-Kraft-Treten
-
-1959
-1962
-1973
-1998
-1992
-1988
-2002 B
-1975
-1975
 1985 B
-1959
-1986
-2000 B
-2002 B
-1964
-1960
-1988
-1981
-2000 B
-1985
-1972
-1964
-1958
-1980
-2001 B
-1981 B
-1964
-1961
-1998
-2001 B
-1959
-1987
-1975
-1962
-1999 B
-1992
-1964
-1961
-1961
-1972
-1986
-1958
-
-5. November
-11. April
-18. Januar
-4. Juni
-4. Juni
-29. August
-3. Februar
-5. Dezember
-26. Juni
-1. April
 7. Juli
+1959
 5. Juni
-19. Juli
-2. Februar
+1986
+17. November 2004 B
+19. Juni
+2000 B
+3. Januar
+2002 B
 21. August
+1964
+24. November 2005
 12. Januar
-4. Januar
-3. Februar
-14. Juni
-17. Dezember
-1. Januar
-30. Oktober
-10. Mai
-21. April
-9. Februar
-3. Juli
-29. September
-20. März
-10. Januar
-23. Dezember
-23. Februar
-17. März
-18. September
-19. Februar
-16. Oktober
-21. Mai
-26. Mai
-2. Oktober
-9. Dezember
-18. Dezember
-22. Dezember
-1. Juni
-
-1959
-1962
-1973
-1998
-1992
-1988
-2002
-1975
-1975
-1985
-1959
-1986
-2000
-2002
-1964
 1960
+4. Januar
 1988
+3. Februar
 1981
-2000
-1985
-1973
-1964
+15. Mai
+2000 B
+17. Dezember 1985
+27. Dezember 1972
+30. Oktober 1964
+11. März
 1958
+21. April
 1980
-2001
-1981
-1964
+10. Januar
+2001 B
+3. Juli
+1981 B
+29. September 1964
+20. März
 1961
-1999
-2001
+11. Dezember 1998
+23. November 2001 B
+23. Februar
 1959
+17. März
 1987
-1975
-1962
-1999
+18. September 1975
+16. September 1999 B
+21. Mai
 1992
+26. Mai
 1964
-1961
-1961
-1972
+
+5. November 1959
+11. April
+1962
+18. Januar
+1973
+4. Juni
+1998
+4. Juni
+1992
+29. August
+1988
+5. Mai
+2004
+3. Februar
+2002
+5. Dezember 1975
+26. Juni
+1975
+15. Dezember 2005
+1. April
+1985
+7. Juli
+1959
+5. Juni
 1986
+17. Dezember 2004
+19. Juli
+2000
+2. Februar
+2002
+21. August
+1964
+24. Dezember 2005
+12. Januar
+1960
+4. Januar
+1988
+3. Februar
+1981
+14. Juni
+2000
+17. Dezember 1985
+1. Januar
+1973
+30. Oktober
+1964
+10. Mai
 1958
+21. April
+1980
+9. Februar
+2001
+3. Juli
+1981
+29. September 1964
+20. März
+1961
+10. Januar
+1999
+23. Dezember 2001
+23. Februar
+1959
+17. März
+1987
+18. September 1975
+16. Oktober
+1999
+21. Mai
+1992
+26. Mai
+1964
+
+2
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 9
 
 0.440.3
@@ -621,6 +592,13 @@ Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
+Indien
+Irak
+Iran
+Irland
+Israel
 Italien
 Japan
 Jordanien
@@ -661,199 +639,161 @@ Oman
 Österreich
 Pakistan
 Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-Rumänien
 
+2. Oktober
+1961
+9. Dezember 1961
+18. Dezember 1972
+22. Dezember 1986
+1. Juni
+1958
 24. Oktober
-19. Dezember
+1960
+19. Dezember 1967
 10. Juli
+1958
 13. Juni
+1961
 4. Mai
-7. November
-16 September
+1995
+7. November 1978 B
+16 September 1998
 18. Mai
+1971
 19. März
-29. September
+1999 B
+29. September 1986
 22. Juli
+1968
 18. Oktober
+1993
 25. Juni
+1971
 27. März
+1962
 4. Juli
-1. September
+1958
+1. September 1959
 21. Oktober
-18. Dezember
-3. September
-4. November
+1991
+18. Dezember 1978
+3. September 1963
+4. November 1966
 9. Oktober
+1989
 24. August
+1965
 28. April
+1958
 29. Juni
+1998 B
 12. Oktober
+1993
 8. August
+1961
 30. Juni
-17. November
+2003 B
+17. November 2003 B
 5. Oktober
-2 November
+1987
+2 November 1998
 23. Juni
+1969
 19. März
+1987
 30. August
+1971
 16. April
-12. Dezember
+1959
+12. Dezember 1961
 1. Januar
-13. November
+1980
+13. November 2003 B
 20. Mai
+1957
 2. Januar
+1964
 21. Juni
-7. Februar
-15. Dezember
+1973
+
+2. Oktober
+1961
+9. Dezember 1961
+18. Dezember 1972
+22. Dezember 1986
+1. Juni
+1958
+24. Oktober
+1960
+19. Dezember 1967
+10. Juli
+1958
+13. Juni
+1961
+4. Mai
+1995
+7. November 1978
+16. Oktober
+1998
+18. Mai
+1971
+18. April
+1999
+29. September 1986
+22. Juli
+1968
+18. Oktober
+1993
+25. Juni
+1971
+27. März
+1962
+4. Juli
+1958
+1. September 1959
+21. Oktober
+1991
+18. Dezember 1978
+3. September 1963
+4. November 1966
+9. Oktober
+1989
+24. August
+1965
 10. Mai
-14. September
-19. Januar
+1958
+29. Juli
+1998
+12. Oktober
+1993
+8. August
+1961
+30. Juli
+2003
+17. Dezember 2003
+5. Oktober
+1987
+2. Dezember 1998
+23. Juni
+1969
+19. März
+1987
+30. August
+1971
+16. April
+1959
+12. Dezember 1961
+1. Januar
+1980
+13. Dezember 2003
+10. Mai
+1958
+2. Januar
+1964
+21. Juni
+1973
 
 10
-
-In-Kraft-Treten
-
-1960
-1967
-1958
-1961
-1995
-1978 B
-1998
-1971
-1999 B
-1986
-1968
-1993
-1971
-1962
-1958
-1959
-1991
-1978
-1963
-1966
-1989
-1965
-1958
-1998 B
-1993
-1961
-2003 B
-2003 B
-1987
-1998
-1969
-1987
-1971
-1959
-1961
-1980
-2003 B
-1957
-1964
-1973
-1962
-1983
-1958
-1967
-1960
-
-24. Oktober
-19. Dezember
-10. Juli
-13. Juni
-4. Mai
-7. November
-16. Oktober
-18. Mai
-18. April
-29. September
-22. Juli
-18. Oktober
-25. Juni
-27. März
-4. Juli
-1. September
-21. Oktober
-18. Dezember
-3. September
-4. November
-9. Oktober
-24. August
-10. Mai
-29. Juli
-12. Oktober
-8. August
-30. Juli
-17. Dezember
-5. Oktober
-2. Dezember
-23. Juni
-19. März
-30. August
-16. April
-12. Dezember
-1. Januar
-13. Dezember
-10. Mai
-2. Januar
-21. Juni
-7. Februar
-15. Dezember
-10. Mai
-14. September
-19. Januar
-
-1960
-1967
-1958
-1961
-1995
-1978
-1998
-1971
-1999
-1986
-1968
-1993
-1971
-1962
-1958
-1959
-1991
-1978
-1963
-1966
-1989
-1965
-1958
-1998
-1993
-1961
-2003
-2003
-1987
-1998
-1969
-1987
-1971
-1959
-1961
-1980
-2003
-1958
-1964
-1973
-1962
-1983
-1958
-1967
-1960
 
 0.440.3
 
@@ -864,12 +804,21 @@ Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
 Russland
 Sambia
 Saudi-Arabien
 Schweden
 Schweiz
-Serbien und Montenegro
+Senegal
+Serbien
 Simbabwe
 Slowakei
 Slowenien
@@ -879,7 +828,9 @@ Sri Lanka
 Südafrika
 Sudan
 Syrien
+Tansania
 Thailand
+Togo
 Tschad
 Tschechische Republik
 Tunesien
@@ -892,118 +843,126 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
-2. April
-13. August
-19. Januar
-1. September
-27. März
-17. Juni
-19. November
-29. November
-28. Februar
-2. März
-23. April
-9. September
-18. Dezember
-10. November
-5. November
-8. Februar
-7. Januar
-29. Februar
-21. Mai
-7. Januar
-7. Juni
 7. Februar
-29. November
-20. Januar
-4. Januar
-7. August
-6. Mai
-
-In-Kraft-Treten
-
-1991
-2003 B
-2000 B
-1969
-1959
-1959
-1993
-2000
-1996
-1979
+1962
+15. Dezember 1983
+10. Mai
 1958
-1958
-2003 B
+14. September 1967
+17. November 2004 B
+19. Januar
 1960
-1959
-1967
+2. April
+1991
+13. August
+2003 B
+19. Januar
 2000 B
+1. September 1969
+27. März
+1959
+16. Dezember 2005 B
+17. Juni
+1959
+19. November 1993
+29. November 2000
+28. Februar
 1996
+2. März
+1979
+23. April
+1958
+9. September 1958
+18. Dezember 2003 B
+10. November 1960
+5. November 1959
+22. März
+2004
+8. Februar
+1967
+12. August
+2005 B
+7. Januar
+2000 B
+29. Februar
+1996
+21. Mai
 1969
+7. Januar
 1969
+7. Juni
 1993
+7. Februar
 2002 B
-1989
+29. November 1989
+20. Januar
 1971
+4. Januar
 1968
+7. August
 1972
+6. Mai
 1963
 
-2. April
-12. September
-18. Februar
-1. September
-27. März
-17. Juni
-19. November
-29. Dezember
-29. März
-2. März
+7. Februar
+1962
+15. Dezember 1983
 10. Mai
-9. September
-17. Januar
-10. November
-5. November
-8. Februar
-6. Februar
-30. März
-21. Mai
-7. Januar
-7. Juni
-9. März
-29. November
-20. Januar
-4. Januar
-7. August
-6. Mai
-
-1991
-2003
-2000
-1969
-1959
-1959
-1993
-2000
-1996
-1979
 1958
-1958
-2004
+14. September 1967
+17. Dezember 2004
+19. Januar
 1960
-1959
-1967
+2. April
+1991
+12. September 2003
+18. Februar
 2000
+1. September 1969
+27. März
+1959
+15. Januar
+2006
+17. Juni
+1959
+19. November 1993
+29. Dezember 2000
+29. März
 1996
+2. März
+1979
+10. Mai
+1958
+9. September 1958
+17. Januar
+2004
+10. November 1960
+5. November 1959
+21. April
+2004
+8. Februar
+1967
+11. September 2005
+6. Februar
+2000
+30. März
+1996
+21. Mai
 1969
+7. Januar
 1969
+7. Juni
 1993
+9. März
 2002
-1989
+29. November 1989
+20. Januar
 1971
+4. Januar
 1968
+7. August
 1972
+6. Mai
 1963
 
 11
