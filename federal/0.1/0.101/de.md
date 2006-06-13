@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)"
 short: "EMRK"
 lang: "de"
-version: "2005-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20050323/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20050323-de-pdf-a.pdf"
+version: "2006-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20060614/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20060614-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 28. November 1974
 In Kraft getreten für die Schweiz am 28. November 1974
 Geändert durch das Protokoll Nr. 11 vom 11. Mai 19943
 
-(Stand am 26. April 2005)
+(Stand am 22. August 2006)
 
 Die Unterzeichnerregierungen, Mitglieder des Europarats in Anbetracht der Allgemeinen Erklärung der Menschenrechte, die am 10. Dezember
 1948 von der Generalversammlung der Vereinten Nationen verkündet worden ist;
@@ -89,8 +89,7 @@ Art. 3
 
 Verbot der Folter
 
-Niemand darf der Folter oder unmenschlicher oder erniedrigender Strafe oder
-Behandlung unterworfen werden.
+Niemand darf der Folter oder unmenschlicher oder erniedrigender Strafe oder Behandlung unterworfen werden.
 Art. 4
 
 Verbot der Sklaverei und der Zwangsarbeit
@@ -128,8 +127,7 @@ a)
 
 2
 
-rechtmässiger Freiheitsentzug nach Verurteilung durch ein zuständiges
-Gericht;
+rechtmässiger Freiheitsentzug nach Verurteilung durch ein zuständiges Gericht;
 
 0.101
 
@@ -202,8 +200,7 @@ ihrer Schuld als unschuldig.
 a)
 
 innerhalb möglichst kurzer Frist in einer ihr verständlichen Sprache in allen
-Einzelheiten über Art und Grund der gegen sie erhobenen Beschuldigung
-unterrichtet zu werden;
+Einzelheiten über Art und Grund der gegen sie erhobenen Beschuldigung unterrichtet zu werden;
 
 b)
 
@@ -396,8 +393,7 @@ Art. 23
 
 Amtszeit
 
-(1) Die Richter werden für sechs Jahre gewählt. Ihre Wiederwahl ist zulässig.
-Jedoch endet die Amtszeit der Hälfte der bei der ersten Wahl gewählten Richter nach
+(1) Die Richter werden für sechs Jahre gewählt. Ihre Wiederwahl ist zulässig. Jedoch endet die Amtszeit der Hälfte der bei der ersten Wahl gewählten Richter nach
 drei Jahren.
 7
 
@@ -496,8 +492,7 @@ Begründetheit
 (1) Ergeht keine Entscheidung nach Artikel 28, so entscheidet eine Kammer über
 die Zulässigkeit und Begründetheit der nach Artikel 34 erhobenen Individualbeschwerden.
 (2) Eine Kammer entscheidet über die Zulässigkeit und Begründetheit der nach Artikel 33 erhobenen Staatenbeschwerden.
-(3) Die Entscheidung über die Zulässigkeit ergeht gesondert, sofern nicht der
-Gerichtshof in Ausnahmefällen anders entscheidet.
+(3) Die Entscheidung über die Zulässigkeit ergeht gesondert, sofern nicht der Gerichtshof in Ausnahmefällen anders entscheidet.
 Art. 30
 
 Abgabe der Rechtssache an die Grosse Kammer
@@ -532,8 +527,7 @@ Zuständigkeit des Gerichtshofs
 (1) Die Zuständigkeit des Gerichtshofs umfasst alle die Auslegung und Anwendung
 dieser Konvention und der Protokolle dazu betreffenden Angelegenheiten, mit denen
 er nach den Artikeln 33, 34 und 47 befasst wird.
-(2) Besteht Streit über die Zuständigkeit des Gerichtshofs, so entscheidet der
-Gerichtshof.
+(2) Besteht Streit über die Zuständigkeit des Gerichtshofs, so entscheidet der Gerichtshof.
 Art. 33
 
 Staatenbeschwerden
@@ -565,9 +559,7 @@ anonym ist oder
 
 b)
 
-im Wesentlichen mit einer schon vorher vom Gerichtshof geprüften
-Beschwerde übereinstimmt oder schon einer anderen internationalen Untersuchungs- oder Vergleichsinstanz unterbreitet worden ist und keine neuen
-Tatsachen enthält.
+im Wesentlichen mit einer schon vorher vom Gerichtshof geprüften Beschwerde übereinstimmt oder schon einer anderen internationalen Untersuchungs- oder Vergleichsinstanz unterbreitet worden ist und keine neuen Tatsachen enthält.
 
 (3) Der Gerichtshof erklärt eine nach Artikel 34 erhobene Individualbeschwerde für
 unzulässig, wenn er sie für unvereinbar mit dieser Konvention oder den Protokollen
@@ -596,8 +588,8 @@ Art. 37
 
 Streichung von Beschwerden
 
-(1) Der Gerichtshof kann jederzeit während des Verfahrens entscheiden, eine
-Beschwerde in seinem Register zu streichen, wenn die Umstände Grund zur Annahme geben, dass
+(1) Der Gerichtshof kann jederzeit während des Verfahrens entscheiden, eine Beschwerde in seinem Register zu streichen, wenn die Umstände Grund zur Annahme
+geben, dass
 a)
 
 der Beschwerdeführer seine Beschwerde nicht weiterzuverfolgen beabsichtigt,
@@ -637,8 +629,7 @@ Art. 39
 Gütliche Einigung
 
 Im Fall einer gütlichen Einigung streicht der Gerichtshof durch eine Entscheidung,
-die sich auf eine kurze Angabe des Sachverhalts und der erzielten Lösung
-beschränkt, die Rechtssache in seinem Register.
+die sich auf eine kurze Angabe des Sachverhalts und der erzielten Lösung beschränkt, die Rechtssache in seinem Register.
 
 11
 
@@ -869,8 +860,7 @@ Menschenrechte und Grundfreiheiten
 das Inkrafttreten der Konvention, die Namen der Hohen Vertragsparteien, die sie
 ratifiziert haben, und jede spätere Hinterlegung einer Ratifikationsurkunde.
 Geschehen zu Rom am 4. November 1950 in englischer und französischer Sprache,
-wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
-Archiv des Europarats hinterlegt wird. Der Generalsekretär übermittelt allen Unterzeichnern beglaubigte Abschriften.
+wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär übermittelt allen Unterzeichnern beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
 16
@@ -879,7 +869,7 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär übermittelt allen U
 
 Konvention
 
-Geltungsbereich am 23. März 2005
+Geltungsbereich am 14. Juni 20067
 Vertragsstaaten
 
 Ratifikation
@@ -888,7 +878,7 @@ Albanien
 Andorra*
 Armenien*
 Aserbaidschan*
-Belgien*
+Belgien
 Bosnien und Herzegowina
 Bulgarien
 Dänemark
@@ -904,11 +894,12 @@ Italien
 Kroatien*
 Lettland*
 Liechtenstein*
-Litauen*
+Litauen
 Luxemburg
 Malta*
 Mazedonien
 Moldau*
+Monaco*
 Niederlande
 Niederländische Antillena
 Norwegen
@@ -920,14 +911,10 @@ Russland*
 San Marino*
 Schweden
 Schweiz
-Serbien und Montenegro*
+Serbien*
 Slowakei*
 Slowenien
 Spanien*
-Tschechische Republik*
-Türkei
-Ukraine*
-Ungarn
 
 2. Oktober
 22. Januar
@@ -954,6 +941,7 @@ Ungarn
 23. Januar
 10. April
 12. September
+30. November
 31. August
 1. Dezember
 15. Januar
@@ -969,10 +957,8 @@ Ungarn
 18. März
 28. Juni
 4. Oktober
-18. März
-18. Mai
-11. September
-5. November
+
+7
 
 In-Kraft-Treten
 
@@ -1001,6 +987,7 @@ In-Kraft-Treten
 1967
 1997
 1997
+2005
 1954
 1955
 1952
@@ -1016,10 +1003,6 @@ In-Kraft-Treten
 1992
 1994
 1979
-1992
-1954
-1997
-1992
 
 2. Oktober
 22. Januar
@@ -1046,6 +1029,7 @@ In-Kraft-Treten
 23. Januar
 10. April
 12. September
+30. November
 31. August
 31. Dezember
 3. September
@@ -1061,10 +1045,6 @@ In-Kraft-Treten
 1. Januar
 28. Juni
 4. Oktober
-1. Januar
-18. Mai
-11. September
-5. November
 
 1996
 1996
@@ -1091,6 +1071,7 @@ In-Kraft-Treten
 1967
 1997
 1997
+2005
 1954
 1955
 1953
@@ -1106,10 +1087,10 @@ In-Kraft-Treten
 1993
 1994
 1979
-1993
-1954
-1997
-1992
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 17
 
 0.101
@@ -1120,35 +1101,44 @@ Menschenrechte und Grundfreiheiten
 
 Ratifikation
 
+Tschechische Republik*
+18. März
+Türkei
+18. Mai
+Ukraine*
+11. September
+Ungarn
+5. November
 Vereinigtes Königreich*
 8. März
-Akrotiri und Dhekelia* a b 1. April
-Anguillaa c
+Akrotiri und Dhekeliaa c
+1. April
 23. Oktober
+Anguillaa b d
+Bermudasa b d
 23. Oktober
-Bermudasa c
 Britische Jungferninselna 23. Oktober
-Falklandinselna c
+23. Oktober
+Falklandinselna b e
+Gibraltara b e
+23. Oktober
+Guernseya b f
 23. Oktober
 23. Oktober
-Gibraltara c
-Guernseya c
+Insel Mana c
+Jerseya c
 23. Oktober
-Insel Mana b
+Kaimaninselna f
 23. Oktober
 23. Oktober
-Jerseya b
-Kaimaninselna
-23. Oktober
-Montserrata c
-23. Oktober
+Montserrata b d
 St. Helena und Nebengebiete (Ascension und Tristan
-da Cunha)a c
+da Cunha)a b d
 23. Oktober
 Südgeorgien und Südliche
 23. Oktober
-Sandwichinselna c
-Turks- und Caicosinselna 23. Oktober
+Sandwichinselna b e
+Turks- und Caicosinselna d 23. Oktober
 Zypern
 6. Oktober
 *
@@ -1156,11 +1146,18 @@ Zypern
 a
 b
 c
+d
+e
+f
 
 18
 
 In-Kraft-Treten
 
+1992
+1954
+1997
+1992
 1951
 2004
 1953
@@ -1174,6 +1171,10 @@ In-Kraft-Treten
 1953
 1953
 
+1. Januar
+18. Mai
+11. September
+5. November
 3. September
 1. Mai
 23. November
@@ -1187,6 +1188,10 @@ In-Kraft-Treten
 23. November
 23. November
 
+1993
+1954
+1997
+1992
 1953
 2004
 1953
@@ -1224,6 +1229,12 @@ und englischen Texte können auf der Internet-Seite des Europarates:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei der Direktion
 für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Anwendungserklärung nach Art. 56.
+Erklärung gemäss Art. 34 der Konvention.
 Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss den
-Artikeln 34 und 56 der Konvention.
-Erklärung gemäss Artikel 34 der Konvention.
+Art. 34 und 56 der Konvention.
+Erneuerung der Erklärung zur Anerkennung der Zuständigkeit des Gerichtshofs gemäss
+Art. 34 und Art. 56 Abs. 4 für 5 Jahre ab dem 14. Jan. 2006.
+Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss
+Art. 34 und 56 ab dem 14. Jan. 2006.
+Erklärung zur dauerhaften Anerkennung der Zuständigkeit des Gerichtshofs gemäss
+Art. 34 und 56 ab dem 23. Febr. 2006.
