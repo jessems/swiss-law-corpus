@@ -4,8 +4,8 @@ sr: "0.192.030"
 eli: "https://fedlex.data.admin.ch/eli/cc/1963/772_769_797"
 title: "Satzung des Europarates vom 5. Mai 1949"
 lang: "de"
-version: "2003-09-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/20030902/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-772_769_797-20030902-de-pdf-a.pdf"
+version: "2006-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1963/772_769_797/20060614/de/pdf-a/fedlex-data-admin-ch-eli-cc-1963-772_769_797-20060614-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 19. März 19632
 Schweizerische Beitrittsurkunde hinterlegt am 6. Mai 1963
 In Kraft getreten für die Schweiz am 6. Mai 1963
 
-(Stand am 28. Oktober 2003)
+(Stand am 20. Februar 2007)
 
 Die Regierungen des Königreichs Belgien, des Königreichs Dänemark, der
 Französischen Republik, der Republik Irland, der Italienischen Republik, des Grossherzogtums Luxemburg, des Königreichs der Niederlande, des Königreichs Norwegen, des Königreichs Schweden und des Vereinigten Königreichs von
@@ -106,9 +106,7 @@ Artikel 7 vorgesehenen Bestimmungen seinen Austritt zu erklären. Kommt es diese
 Aufforderung nicht nach, so kann das Komitee beschliessen, dass das Mitglied von
 einem vom Komitee bestimmten Zeitpunkt an dem Rat nicht mehr angehört.
 Art. 9
-Erfüllt ein Mitglied seine finanziellen Verpflichtungen nicht, so kann ihm das
-Ministerkomitee das Recht auf Vertretung im Komitee und in der Beratenden Versammlung entziehen, und zwar für so lange, als es seinen Verpflichtungen nicht
-nachkommt.
+Erfüllt ein Mitglied seine finanziellen Verpflichtungen nicht, so kann ihm das Ministerkomitee das Recht auf Vertretung im Komitee und in der Beratenden Versammlung entziehen, und zwar für so lange, als es seinen Verpflichtungen nicht nachkommt.
 
 Kapitel III
 Allgemeine Bestimmungen
@@ -190,8 +188,7 @@ Empfehlungen nach Artikel 15 (b);
 (iii) Fragen nach Artikel 21 (a) (i) und (b);
 (iv) Fragen nach Artikel 33;
 (v) Empfehlungen für die Änderung der Artikel 1 (d), 7, 15, 20 und 22; und
-(vi) alle sonstigen Fragen, für die das Komitee wegen ihrer Bedeutung durch
-eine unter den Voraussetzungen des nachstehenden Absatzes (d) angenommene Entschliessung gegebenenfalls die Einstimmigkeit vorschreibt.
+(vi) alle sonstigen Fragen, für die das Komitee wegen ihrer Bedeutung durch eine unter den Voraussetzungen des nachstehenden Absatzes (d) angenommene Entschliessung gegebenenfalls die Einstimmigkeit vorschreibt.
 (b) Fragen aus dem Bereich der Geschäftsordnung oder der Haushalts- oder Verwaltungsordnungen können den Gegenstand einer Entschliessung bilden, die mit einfacher Mehrheit der Stimmen aller Vertreter, die Anspruch auf einen Sitz im Ministerkomitee haben, gefasst wird.
 (c) Die in Anwendung der Artikel 4 und 5 gefassten Entschliessungen des Komitees
 bedürfen der Annahme durch eine Zweidrittelmehrheit aller Vertreter, die Anspruch
@@ -235,6 +232,7 @@ kann dazu Empfehlungen ausarbeiten.
 des vorstehenden Absatzes (a) und unter Berücksichtigung der Tätigkeit der anderen
 europäischen zwischenstaatlichen Organisationen, denen einige oder alle Mitglieder
 des Rates angehören, fest.
+
 3
 
 6
@@ -287,6 +285,8 @@ Art. 265
 Die Mitglieder haben Anrecht auf die nachstehend angegebene Zahl von Sitzen:
 Albanien
 Andorra
+Armenien
+Aserbaidschan
 Belgien
 Bosnien und Herzegowina
 Bulgarien
@@ -311,6 +311,8 @@ Republik Mazedonien»
 
 4
 2
+4
+6
 7
 5
 6
@@ -332,6 +334,7 @@ Republik Mazedonien»
 3
 
 Moldova
+Monaco
 Niederlande
 Norwegen
 Österreich
@@ -339,7 +342,7 @@ Polen
 Portugal
 Rumänien
 Russland
-Serbien und Montenegro
+Serbien
 San Marino
 Slowakei
 Slowenien
@@ -350,10 +353,12 @@ Tschechische Republik
 Türkei
 Ukraine
 Ungarn
-Vereinigtes Königreich Grossbritannien und Nordirland
+Vereinigtes Königreich
+Grossbritannien und Nordirland
 Zypern
 
 5
+2
 7
 5
 6
@@ -385,22 +390,23 @@ ergreifen können, unterliegen den einschlägigen Bestimmungen der Geschäftsord
 Art. 28
 a) Die Beratende Versammlung gibt sich ihre Geschäftsordnung. Sie wählt aus ihrer
 Mitte ihren Präsidenten, der bis zur Eröffnung der folgenden ordentlichen Sitzungsperiode im Amt bleibt.
-(b) Der Präsident leitet die Arbeiten, nimmt aber weder an den Aussprachen noch an
-der Abstimmung teil. Der Ersatzmann des Präsidenten ist befugt, an seiner Stelle an
-den Sitzungen teilzunehmen, das Wort zu ergreifen und abzustimmen.
 5
+
 6
 
 8
 
-Fassung genehmigt vom Ministerkomitee sowie von der Parlamentarischen Versammlung
-am 24. April 2002 und 3. April 2003 (AS 2003 3779).
+Fassung genehmigt vom Ministerkomitee am 14. Juni 2006 und von der Parlamentarischen Versammlung am 9. Juni 2006, in Kraft getreten für die Schweiz am 14. Juni 2006
+(AS 2007 423).
 Fassung vom Mai 1951.
 
 Satzung des Europarates
 
 0.192.030
 
+(b) Der Präsident leitet die Arbeiten, nimmt aber weder an den Aussprachen noch an
+der Abstimmung teil. Der Ersatzmann des Präsidenten ist befugt, an seiner Stelle an
+den Sitzungen teilzunehmen, das Wort zu ergreifen und abzustimmen.
 (c) Die Geschäftsordnung regelt insbesondere:
 (i)
 
@@ -431,16 +437,17 @@ Art. 31
 Die Beratungen über die dem Ministerkomitee zu unterbreitenden Vorschläge über
 die Aufnahme einer Frage auf die Tagesordnung der Beratenden Versammlung dürfen sich nach Abgrenzung des Gegenstandes der Frage nur auf die Gründe beziehen,
 die für oder gegen diese Aufnahme sprechen.
-Art. 32
-Die Beratende Versammlung tritt alljährlich zu einer ordentlichen Sitzungsperiode
-zusammen, deren Zeitpunkt und Dauer von der Versammlung so festgesetzt werden,
-dass jedes Zusammentreffen mit den Sitzungsperioden der Parlamente der Mitglieder und der Generalversammlung der Vereinten Nationen nach Möglichkeit vermieden wird. Die Dauer der ordentlichen Sitzungsperioden darf einen Monat nicht
+
 9
 
 0.192.030
 
 Internationale Organisationen
 
+Art. 32
+Die Beratende Versammlung tritt alljährlich zu einer ordentlichen Sitzungsperiode
+zusammen, deren Zeitpunkt und Dauer von der Versammlung so festgesetzt werden,
+dass jedes Zusammentreffen mit den Sitzungsperioden der Parlamente der Mitglieder und der Generalversammlung der Vereinten Nationen nach Möglichkeit vermieden wird. Die Dauer der ordentlichen Sitzungsperioden darf einen Monat nicht
 überschreiten, es sei denn, dass die Versammlung und das Ministerkomitee in beiderseitigem Einvernehmen etwas anderes beschliessen.
 Art. 33
 Die ordentlichen Sitzungsperioden der Beratenden Versammlung finden am Sitze
@@ -460,12 +467,7 @@ Art. 36
 (b) Der Generalsekretär und der stellvertretende Generalsekretär werden von der Beratenden Versammlung auf Empfehlung des Ministerkomitees ernannt.
 (c) Die übrigen Mitglieder des Sekretariats werden vom Generalsekretär nach Massgabe der Verwaltungsordnung ernannt.
 (d) Kein Mitglied des Sekretariats kann eine entgeltliche Stellung bei einer Regierung innehaben, Mitglied der Beratenden Versammlung oder eines nationalen Parlaments sein oder eine Tätigkeit ausüben, die mit seinen Pflichten unvereinbar ist.
-(e) Jeder Angehörige des Personals des Sekretariats hat in einer feierlichen Erklärung seine Treuepflicht gegenüber dem Europarat zu bekräftigen und zu geloben,
-dass er die Pflichten seiner Stellung gewissenhaft erfüllen wird, ohne sich dabei
-durch Erwägungen nationaler Art beeinflussen zu lassen, und dass er Weisungen im
-Zusammenhang mit der Erfüllung seiner Aufgaben von keiner Regierung und keiner
-anderen Behörde als dem Rat anfordern oder entgegennehmen und sich jeder Handlung enthalten wird, die mit seiner Stellung als eines internationalen, ausschliesslich
-dem Rat verantwortlichen Beamten unvereinbar ist. Der Generalsekretär und der
+
 7
 
 10
@@ -476,6 +478,12 @@ Satzung des Europarates
 
 0.192.030
 
+(e) Jeder Angehörige des Personals des Sekretariats hat in einer feierlichen Erklärung seine Treuepflicht gegenüber dem Europarat zu bekräftigen und zu geloben,
+dass er die Pflichten seiner Stellung gewissenhaft erfüllen wird, ohne sich dabei
+durch Erwägungen nationaler Art beeinflussen zu lassen, und dass er Weisungen im
+Zusammenhang mit der Erfüllung seiner Aufgaben von keiner Regierung und keiner
+anderen Behörde als dem Rat anfordern oder entgegennehmen und sich jeder Handlung enthalten wird, die mit seiner Stellung als eines internationalen, ausschliesslich
+dem Rat verantwortlichen Beamten unvereinbar ist. Der Generalsekretär und der
 stellvertretende Generalsekretär geben diese Erklärung vor dem Komitee ab; die
 übrigen Mitglieder des Personals geben die Erklärung vor dem Generalsekretär ab.
 (f) Jedes Mitglied hat den ausschliesslich internationalen Charakter der Aufgaben
@@ -500,6 +508,13 @@ der Haushaltsordnung dem Komitee zur Genehmigung unterbreitet.
 Versammlung, die geeignet sind, Ausgaben zu verursachen, welche den Betrag der
 im Haushalt für die Versammlung und ihre Arbeiten bereits bewilligten Kredite
 überschreiten.
+
+11
+
+0.192.030
+
+Internationale Organisationen
+
 (e)8 Der Generalsekretär unterbreitet dem Ministerkomitee ferner einen Voranschlag
 der Ausgaben, die mit der Durchführung jeder der dem Komitee vorgelegten Empfehlungen verbunden sind. Ein Beschluss, dessen Durchführung zusätzliche Ausgaben verursacht, gilt erst dann als vom Ministerkomitee angenommen, wenn dieses
 die daraus bezüglichen zusätzlichen Kostenvoranschläge genehmigt hat.
@@ -507,15 +522,6 @@ Art. 39
 Der Generalsekretär gibt alljährlich den Regierungen der Mitglieder die Höhe ihres
 Beitrages bekannt. Die Beiträge sind mit dem Tage dieser Bekanntgabe fällig; sie
 sind dem Generalsekretär innerhalb von sechs Monaten zu überweisen.
-8
-
-Eingefügt im Mai 1951.
-
-11
-
-0.192.030
-
-Internationale Organisationen
 
 Kapitel VIII
 Vorrechte und Immunitäten
@@ -539,18 +545,23 @@ unter den in Artikel 23 vorgesehenen Bedingungen, der Beratenden Versammlung
 unterbreitet werden.
 (b) Das Komitee empfiehlt die von ihm für wünschenswert erachteten Änderungen
 der Satzungen und sorgt für ihre Aufnahme in ein Protokoll.
+
+8
+
+12
+
+Eingefügt im Mai 1951.
+
+Satzung des Europarates
+
+0.192.030
+
 (c) Jedes Änderungsprotokoll tritt in Kraft, sobald es von zwei Dritteln der Mitglieder ratifiziert ist.
 (d) Unbeschadet der Bestimmungen der vorstehenden Absätze dieses Artikels treten
 die Änderungen der Artikel 23 bis 35, 38 und 39 nach ihrer jeweiligen Billigung
 durch das Komitee und die Versammlung mit dem Datum des vom Generalsekretär
 errichteten Sonderprotokolls, das den Regierungen der Mitglieder zu übersenden ist
 und die Billigung der genannten Änderungen beglaubigt, in Kraft. Die Bestimmungen dieses Absatzes können erst vom Schluss der zweiten ordentlichen Sitzungsperiode der Versammlung an Anwendung finden.
-
-12
-
-Satzung des Europarates
-
-0.192.030
 
 Kapitel X
 Schlussbestimmungen
@@ -575,16 +586,18 @@ diese übersendet beglaubigte Abschriften den anderen Unterzeichnerregierungen.
 
 Internationale Organisationen
 
-Geltungsbereich der Satzung am 2. September 2003
+Geltungsbereich am 20. Februar 2007
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Albanien
 Andorra
+Armenien
+Aserbaidschan
 Belgien
 Bosnien und Herzegowina
 Bulgarien
@@ -605,7 +618,8 @@ Litauen
 Luxemburg
 Malta
 Mazedonien
-Moldova
+Moldau
+Monaco
 Niederlande
 Norwegen
 Österreich
@@ -616,20 +630,21 @@ Russland
 San Marino
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
 Tschechische Republik
 Türkei
 Ukraine
-Ungarn
-Vereinigtes Königreich
-Zypern
 
 13. Juli
 1995 B
 10. November 1994 B
+25. Januar
+2001 B
+25. Januar
+2001 B
 8. August
 1949
 24. April
@@ -656,7 +671,8 @@ Zypern
 3. August
 1949
 6. November 1996 B
-10. Februar 1995 B
+10. Februar
+1995 B
 23. November 1978 B
 14. Mai
 1993 B
@@ -667,6 +683,8 @@ Zypern
 9. November 1995 B
 13. Juli
 1995 B
+5. Oktober
+2004 B
 5. August
 1949
 30. Juli
@@ -675,8 +693,10 @@ Zypern
 1956 B
 26. November 1991 B
 22. September 1976 B
-7. Oktober 1993 B
-28. Februar 1996 B
+7. Oktober
+1993 B
+28. Februar
+1996 B
 16. November 1988 B
 20. Juli
 1949
@@ -694,98 +714,117 @@ Zypern
 13. April
 1950 B
 9. November 1995 B
+
+13. Juli
+1995
+10. November 1994
+25. Januar
+2001
+25. Januar
+2001
+8. August
+1949
+24. April
+2002
+7. Mai
+1992
+3. August
+1949
+13. Juli
+1950
+14. Mai
+1993
+5. Mai
+1989
+4. August
+1949
+27. April
+1999
+28. November 1974
+3. August
+1949
+7. März
+1950
+3. August
+1949
+6. November 1996
+10. Februar
+1995
+23. November 1978
+14. Mai
+1993
+3. August
+1949
+29. April
+1965
+9. November 1995
+13. Juli
+1995
+5. Oktober
+2004
+5. August
+1949
+3. August
+1949
+16. April
+1956
+26. November 1991
+22. September 1976
+7. Oktober
+1993
+28. Februar
+1996
+16. November 1988
+3. August
+1949
+6. Mai
+1963
+3. April
+2003
+30. Juni
+1993
+14. Mai
+1993
+24. November 1977
+30. Juni
+1993
+13. April
+1950
+9. November 1995
+
+14
+
+0.192.030
+
+Satzung des Europarates
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Ungarn
+Vereinigtes Königreich
+Zypern
+
 6. November 1990 B
 26. Juli
 1949
 24. Mai
 1961 B
 
-13. Juli
-10. November
-8. August
-24. April
-7. Mai
+6. November 1990
 3. August
-13. Juli
-14. Mai
-5. Mai
-4. August
-27. April
-28. November
-3. August
-7. März
-3. August
-6. November
-10. Februar
-23. November
-14. Mai
-3. August
-29. April
-9. November
-13. Juli
-5. August
-3. August
-16. April
-26. November
-22. September
-7. Oktober
-28. Februar
-16. November
-3. August
-6. Mai
-3. April
-30. Juni
-14. Mai
-24. November
-30. Juni
-13. April
-9. November
-6. November
-3. August
+1949
 24. Mai
-
-14
-
-1995
-1994
-1949
-2002
-1992
-1949
-1950
-1993
-1989
-1949
-1999
-1974
-1949
-1950
-1949
-1996
-1995
-1978
-1993
-1949
-1965
-1995
-1995
-1949
-1949
-1956
-1991
-1976
-1993
-1996
-1988
-1949
-1963
-2003
-1993
-1993
-1977
-1993
-1950
-1995
-1990
-1949
 1961
+
+15
+
+0.192.030
+
+16
+
+Internationale Organisationen
