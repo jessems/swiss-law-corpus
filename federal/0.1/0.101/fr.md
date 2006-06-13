@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convention du 4 novembre 1950 de sauvegarde des droits de l'homme et des libertés fondamentales (CEDH)"
 short: "CEDH"
 lang: "fr"
-version: "2005-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20050323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20050323-fr-pdf-a.pdf"
+version: "2006-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20060614/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20060614-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 28 novembre 1974
 Entrée en vigueur pour la Suisse le 28 novembre 1974
 Amendée par le Protocole n° 11 du 11 mai 19943
 
-(Etat le 26 avril 2005)
+(Etat le 22 août 2006)
 
 Les Gouvernements signataires,
 Membres du Conseil de l’Europe,
@@ -853,130 +853,122 @@ certifiées conformes à tous les signataires.
 
 Droits de l'homme et libertés fondamentales
 
-Champ d’application le 23 mars 2005
+Champ d’application le 14 juin 20066
 Etats parties
 
 Ratification
 
+Entrée en vigueur
+
 Albanie
+Allemagne
+Andorre*
+Arménie*
+Autriche*
+Azerbaïdjan*
+Belgique
+Bosnie et Herzégovine
+Bulgarie
+Chypre
+Croatie*
+Danemark
+Espagne*
+Estonie*
+Finlande*
+France*
+Géorgie
+Grèce
+Hongrie
+Irlande*
+Islande
+Italie
+Lettonie
+Liechtenstein*
+Lituanie
+Luxembourg
+Macédoine
+Malte*
+Moldova*
+Monaco*
+Norvège
+Pays-Bas
+Antilles néerlandaises a
+Pologne
+Portugal*
+Roumanie
+Royaume-Uni*
+Akrotiri et Dhekelia* a b
+Anguillaa c d
+Bermudesa c d
+
 2 octobre
 1996
-Allemagne
 5 décembre 1952
-Andorre*
 22 janvier
 1996
-Arménie*
 26 avril
 2002
-Autriche*
 3 septembre 1958
-Azerbaïdjan*
 15 avril
 2002
-Belgique
 14 juin
 1955
-Bosnie et Herzégovine
 12 juillet
 2002
-Bulgarie
 7 septembre 1992
-Chypre
 6 octobre
 1962
-Croatie*
 5 novembre 1997
-Danemark
 13 avril
 1953
-Espagne*
 4 octobre
 1979
-Estonie*
 16 avril
 1996
-Finlande*
 10 mai
 1990
-France*
 3 mai
 1974
-Géorgie
 20 mai
 1999
-Grèce
 28 novembre 1974
-Hongrie
 5 novembre 1992
-Irlande*
 25 février
 1953
-Islande
 29 juin
 1953
-Italie
 26 octobre
 1955
-Lettonie
 27 juin
 1997
-Liechtenstein*
 8 septembre 1982
-Lituanie*
 20 juin
 1995
-Luxembourg
 3 septembre 1953
-Macédoine
 10 avril
 1997
-Malte*
 23 janvier
 1967
-Moldova*
 12 septembre 1997
-Norvège
+30 novembre 2005
 15 janvier
 1952
-Pays-Bas
 31 août
 1954
-Antilles néerlandaises a
 1er décembre 1955
-Pologne
 19 janvier
 1993
-Portugal*
 9 novembre 1978
-Roumanie
 20 juin
 1994
-Royaume-Uni*
 8 mars
 1951
-Akrotiri et Dhekelia* a b
 1er avril
 2004
-Anguillaa c
 23 octobre
 1953
-Bermudesa c
 23 octobre
 1953
-Géorgie du Sud et Iles Sandwich
-du Suda c
-23 octobre
-1953
-Gibraltara c
-23 octobre
-1953
-Guerneseya c
-23 octobre
-1953
-16
-
-Entrée en vigueur
 
 2 octobre
 3 septembre
@@ -1007,6 +999,7 @@ Entrée en vigueur
 10 avril
 23 janvier
 12 septembre
+30 novembre
 3 septembre
 31 août
 31 décembre
@@ -1017,6 +1010,10 @@ Entrée en vigueur
 1er mai
 23 novembre
 23 novembre
+
+6
+
+16
 
 1996
 1953
@@ -1047,6 +1044,7 @@ Entrée en vigueur
 1997
 1967
 1997
+2005
 1953
 1954
 1955
@@ -1058,13 +1056,8 @@ Entrée en vigueur
 1953
 1953
 
-23 novembre
-23 novembre
-23 novembre
-
-1953
-1953
-1953
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 0.101
 
@@ -1074,74 +1067,99 @@ Etats parties
 
 Ratification
 
+Géorgie du Sud et Iles Sandwich
+du Suda c e
+23 octobre
+Gibraltara c e
+23 octobre
+23 octobre
+Guerneseya c e
 Ile de Mana b
-Iles Caymana
+23 octobre
+Iles Caymana e
+23 octobre
+23 octobre
 Iles Falklanda c
-Iles Turques et Caïquesa
+Iles Turques et Caïquesa d
+23 octobre
 Iles Vierges britanniquesa
+23 octobre
+23 octobre
 Jerseya b
-Montserrata c
+Montserrata c d
+23 octobre
 Sainte-Hélène et dépendances
 (Ascension et Tristan da
-Cunha)a c
-Russie*
+Cunha)a c d
+23 octobre
 République tchèque*
-Saint-Marin*
-Serbie-et-Monténégro*
-Slovaquie*
-Slovénie
-Suède
-Suisse
-Turquie
-Ukraine*
-
-23 octobre
-23 octobre
-23 octobre
-23 octobre
-23 octobre
-23 octobre
-23 octobre
-
-1953
-1953
-1953
-1953
-1953
-1953
-1953
-
-23 novembre
-23 novembre
-23 novembre
-23 novembre
-23 novembre
-23 novembre
-23 novembre
-
-1953
-1953
-1953
-1953
-1953
-1953
-1953
-
-23 octobre
+18 mars
+Russie*
 5 mai
-18 mars
+Saint-Marin*
 22 mars
+Serbie*
 3 mars
+Slovaquie*
 18 mars
+Slovénie
 28 juin
+Suède
 4 février
+Suisse
 28 novembre
+Turquie
 18 mai
+Ukraine*
 11 septembre
+*
+
+a
+b
+c
+d
+
+e
+f
+
+Entrée en vigueur
 
 1953
-1998
+1953
+1953
+1953
+1953
+1953
+1953
+1953
+1953
+1953
+
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+
+1953
+1953
+1953
+1953
+1953
+1953
+1953
+1953
+1953
+1953
+
+1953
 1992
+1998
 1989
 2004
 1992
@@ -1152,8 +1170,8 @@ Ukraine*
 1997
 
 23 novembre
-5 mai
 1er janvier
+5 mai
 22 mars
 3 mars
 1er janvier
@@ -1164,8 +1182,8 @@ Ukraine*
 11 septembre
 
 1953
-1998
 1993
+1998
 1989
 2004
 1993
@@ -1175,22 +1193,20 @@ Ukraine*
 1954
 1997
 
-*
-
-a
-b
-c
-
-Entrée en vigueur
-
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
+http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 Renouvellement de la déclaration d’application au titre de l’art. 56.
 Déclaration permanente d’acceptation de la compétence de la Cour selon art. 34 et 56.
 Déclaration selon art. 34.
+Renouvellement de la déclaration d’acceptation de la compétence de la Cour selon art. 34
+et 56 al. 4 pour 5 ans à partir du 14 janv. 2006.
+Déclaration permanente d’acceptation de la compétence de la Cour selon art. 34 et 56
+à partir du 14 janv. 2006.
+Déclaration permanente d’acceptation de la compétence de la Cour selon art. 34 et 56
+à partir du 23 fév. 2006.
 
 17
 

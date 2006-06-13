@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151"
 title: "Convenzione del 4 novembre 1950 per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali (CEDU)"
 short: "CEDU"
 lang: "it"
-version: "2005-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20050323/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20050323-it-pdf-a.pdf"
+version: "2006-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151/20060614/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-2151_2151_2151-20060614-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 28 novembre 1974
 Entrata in vigore per la Svizzera il 28 novembre 1974
 Emendata dal protocollo n. 11 dell’11 maggio 19943
 
-(Stato 26 aprile 2005)
+(Stato 22 agosto 2006)
 
 I Governi firmatari, Membri del Consiglio dell’Europa,
 considerata la Dichiarazione Universale dei Diritti dell’uomo, proclamata dall’Assemblea delle Nazioni Unite il 10 dicembre 1948;
@@ -46,8 +46,9 @@ i diritti e le libertà definiti al titolo primo della presente Convenzione.
 RU 1974 2151; FF 1974 I 1008
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta. Il testo originale inglese può essere ottenuto presso l'UFCL, Vendita di
-pubblicazioni federali, 3003 Berna. (RU 1975 614).
+presente Raccolta. Il testo originale inglese può essere ottenuto presso l'Ufficio federale
+delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
+(RU 1975 614).
 2
 Art. 1 cpv. 1 lett. a del DF del 3 ott. 1974 (RU 1974 2148).
 3
@@ -848,24 +849,24 @@ tutti i firmatari.
 
 Diritti dell'uomo e libertà fondamentali
 
-Campo d'applicazione il 23 marzo 2005
+Campo d'applicazione il 14 giugno 20066
 Stati partecipanti
 
 Ratifica
 
 Albania
 2 ottobre
-Andorra*
 22 gennaio
+Andorra*
 Armenia*
 26 aprile
 Austria*
 3 settembre
-Azerbaigian*
 15 aprile
-Belgio*
+Azerbaigian*
+Belgio
 14 giugno
-Bosnia ed Erzegovina
+Bosnia e Erzegovina
 12 luglio
 Bulgaria
 7 settembre
@@ -875,12 +876,12 @@ Croazia*
 5 novembre
 Danimarca
 13 aprile
-Estonia*
 16 aprile
+Estonia*
 Finlandia*
 10 maggio
-Francia*
 3 maggio
+Francia*
 Georgia
 20 maggio
 Germania
@@ -897,7 +898,7 @@ Lettonia
 27 giugno
 Liechtenstein*
 8 settembre
-Lituania*
+Lituania
 20 giugno
 Lussemburgo
 3 settembre
@@ -907,11 +908,13 @@ Malta*
 23 gennaio
 Moldova*
 12 settembre
+Monaco*
+30 novembre
 Norvegia
 15 gennaio
 Paesi Bassi
 31 agosto
-Antille olandesia
+Antille olandesi a
 1° dicembre
 Polonia
 19 gennaio
@@ -919,26 +922,19 @@ Portogallo*
 9 novembre
 Regno Unito*
 8 marzo
-Akrotiri e Dhekeliaa b
+Akrotiri e Dhekeliaa c
 1° aprile
-Anguillaa c
+Anguillaa b d
 23 ottobre
-Bermudaa c
+Bermudaa b d
 23 ottobre
+Georgia del Sud e Isole Sandwich
+del Suda b e
 23 ottobre
-Falkland, Isolea c
-Georgia del Sud e Isole San23 ottobre
-dwich del Suda c
-Gibilterraa c
+Gibilterraa b e
 23 ottobre
-Guerneseya c
-23 ottobre
-Jerseya b
-23 ottobre
-Isola di Mana b
-23 ottobre
-Isole Caimanea
-23 ottobre
+6
+
 16
 
 Entrata in vigore
@@ -970,6 +966,7 @@ Entrata in vigore
 1997
 1967
 1997
+2005
 1952
 1954
 1955
@@ -977,7 +974,6 @@ Entrata in vigore
 1978
 1951
 2004
-1953
 1953
 1953
 
@@ -1008,6 +1004,7 @@ Entrata in vigore
 10 aprile
 23 gennaio
 12 settembre
+30 novembre
 3 settembre
 31 agosto
 31 dicembre
@@ -1015,7 +1012,6 @@ Entrata in vigore
 9 novembre
 3 settembre
 1° maggio
-23 novembre
 23 novembre
 23 novembre
 
@@ -1046,6 +1042,7 @@ Entrata in vigore
 1997
 1967
 1997
+2005
 1953
 1954
 1955
@@ -1055,28 +1052,18 @@ Entrata in vigore
 2004
 1953
 1953
-1953
 
-1953
-1953
-1953
-1953
 1953
 1953
 
 23 novembre
 23 novembre
-23 novembre
-23 novembre
-23 novembre
-23 novembre
 
 1953
 1953
-1953
-1953
-1953
-1953
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 0.101
 
@@ -1086,56 +1073,78 @@ Stati partecipanti
 
 Ratifica
 
-Isole Turche e Caicosa
+Guerneseya b f
+23 ottobre
+Isola di Mana c
+23 ottobre
+Isole Caimanea f
+23 ottobre
+23 ottobre
+Isole Falklanda b e
+Isole Turche e Caicosa d
+23 ottobre
 Isole Vergini britannichea
-Montserrata c
-Sant’Elena e dipendenze
-(Ascension e Tristan da
-Cunha)a c
+23 ottobre
+23 ottobre
+Jerseya c
+Montserrata b d
+23 ottobre
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)a b d 23 ottobre
 Repubblica Ceca*
-Romania
-Russia*
-San Marino*
-Serbia e Montenegro*
-Slovacchia*
-Slovenia*
-Spagna*
-Svezia*
-Svizzera
-Turchia
-Ucraina*
-Ungheria
-
-23 ottobre
-23 ottobre
-23 ottobre
-
-1953
-1953
-1953
-
-23 novembre
-23 novembre
-23 novembre
-
-1953
-1953
-1953
-
-23 ottobre
 18 marzo
+Romania
 20 giugno
+Russia*
 5 maggio
+San Marino*
 22 marzo
+Serbia*
 3 marzo
 18 marzo
+Slovacchia*
+Slovenia
 28 giugno
+Spagna*
 4 ottobre
+Svezia
 4 febbraio
+Svizzera
 28 novembre
+Turchia
 18 maggio
+Ucraina*
 11 settembre
+Ungheria
 5 novembre
+
+Entrata in vigore
+
+1953
+1953
+1953
+1953
+1953
+1953
+1953
+1953
+
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+23 novembre
+
+1953
+1953
+1953
+1953
+1953
+1953
+1953
+1953
 
 1953
 1992
@@ -1182,21 +1191,21 @@ Ungheria
 1997
 1992
 
-*
-
-a
-b
-c
-
-Entrata in vigore
-
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni, non sono pubblicate nella RU. I testi francese e inglese possono essere consultati sul sito internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Rinnovo della dichiarazione d’applicazione di cui all’art. 56.
-Dichiarazione d’accettazione permanente della competenza della Corte conformemente
-agli art. 34 e 56.
-Rinnovo della dichiarazione giusta l’art. 34.
+* Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
+essere consultati sul sito internet del Consiglio d’Europa:
+http://conventions.coe.int/Treaty/FR/v3DefaultFRE.asp oppure ottenuti presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Dichiarazione d'applicazione giusta l'art. 56.
+b Dichiarazione conforme all'art. 34.
+c Dichiarazione d'accettazione permanente della competenza della Corte conforme agli art. 34
+e 56.
+d Rinnovazione della dichiarazione d'accettazione della competenza della Corte conforme agli
+art. 34 et 56 par. 4 per cinque anni dal 14 gen. 2006
+e Dichiarazione d’accettazione permanente della competenza della Corte conforme agli
+art. 34 e 56, dal 14 gen. 2006.
+f Dichiarazione d’accettazione permanente della competenza della Corte conforme agli
+art. 34 e 56, dal 23 feb. 2006.
 
 17
 
