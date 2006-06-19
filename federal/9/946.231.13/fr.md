@@ -4,15 +4,15 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre de la Côte d'Ivoire"
 lang: "fr"
-version: "2006-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060307-fr-pdf-a.pdf"
+version: "2006-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060620-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.13
 Ordonnance
 instituant des mesures à l’encontre de la Côte d’Ivoire
-du 19 janvier 2005 (Etat le 7 mars 2006)
+du 19 janvier 2005 (Etat le 20 juin 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -57,8 +57,7 @@ et des agents humanitaires;
 d.
 
 pour des fournitures temporairement exportées vers la Côte d’Ivoire à
-l’intention des forces d’un État qui, conformément au droit international,
-facilite l’évacuation de ses nationaux.
+l’intention des forces d’un État qui, conformément au droit international, facilite l’évacuation de ses nationaux.
 
 4 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens3 et de la
 
@@ -118,8 +117,7 @@ effectuées par des instituts financiers;
 
 c.
 
-ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les
-immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
 
 d.
 
@@ -159,8 +157,7 @@ de transit selon l’art. 4.
 3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instructions du seco, les autorités compétentes prennent les mesures nécessai-
 
-res pour le gel des ressources économiques, p. ex. la mention d’un blocage du
-registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
+res pour le gel des ressources économiques, p. ex. la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
 Art. 6
 
 Déclaration obligatoire
@@ -183,9 +180,7 @@ Dispositions pénales
 LEmb.
 2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
 LEmb.
-3 Le seco poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut
-
-ordonner des saisies ou des confiscations.
+3 Le seco poursuit et juge les infractions au sens des art. 9 et 10 LEmb; il peut ordonner des saisies ou des confiscations.
 
 Section 3
 
@@ -196,39 +191,68 @@ La présente ordonnance entre en vigueur le 20 janvier 2005.
 
 3
 
+Djué
+N’goran
 Eugène
-Ngoran
-Kouadio
 
-Martin
-Kouakou
-
-DJUÉ
-
-FOFIE
+KOUADIO
 
 4
 
-ALIAS
+Place of Birth:
+Guibéroua (Gagnoa)
 
-01.01.1968
+Gbapé Zadi
+
+DESIGNATION/JUSTIFICATION
+
+Leader of COJEP
+(«Young Patriots»)
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+PD. AE/088 DH 12
+
+Leader of the UPLTCI (Union
+Passport:
+Date of Birth:
+01.01.1966 or 20.12.1969 04 LE 017521 issued on des patriotes pour la libération
+totale de la Côte d’Ivoire)
+10 February 2005 and
+Nationality:
+valid
+until
+10
+February
+Ivorian
+2008
+
+Address known in 2001:
+Yopougon Selmer, Bloc P
+170; also at Hotel Ivoire
+
+Nationality:
 Ivorian
 
-20.12.1969 or
-01.01.1966
-Ivorian
-
+Date of Birth:
 01.01.1972
-Ivorian
 
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 28 fév. 2006 (RO 2006 805).
+Génie de Kpo
+
+Général
+
+ALIAS
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 12 juin 2006 (RO 2006 2367).
 
 Charles
+Goudé
 
-BLÉ GOUDÉ
+BLÉ
 
 5
 
@@ -236,29 +260,53 @@ FIRST NAME
 
 LAST NAME
 
-No passport or I.D.
-in possession
-
-No passport or I.D.
-in possession
-
-PD. AE/088 DH 12
-
-PASSPORT/IDENTIFYING
-INFORMATION
-
 946.231.13
 Annexe5
 (art. 2, al. 1, et 4, al. 1)
 
+Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues aux art. 2 et 4
+
+Commerce extérieur
+
+Martin
+Kouakou
+
+FOFIE
+
+5
+
+FIRST NAME
+
+LAST NAME
+
+Mesures à l’encontre de la Côte d’Ivoire
+
+ALIAS
+
+Nationality:
+Ivorian
+
+Date of Birth:
+01.01.1968
+
+DATE OF BIRTH/PLACE
+OF BIRTH/NATIONALITY
+
+No passport or I.D.
+in possession
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
 Chief Corporal New Force
 Commandant, Korhogo Sector
 
-Leader of COJEP
-(«Young Patriots»)
-
 DESIGNATION/JUSTIFICATION
 
-Personnes physiques, entreprises et entités soumises aux mesures de coercition prévues aux art. 2 et 4
+946.231.13
+
+946.231.13
+
+6
 
 Commerce extérieur

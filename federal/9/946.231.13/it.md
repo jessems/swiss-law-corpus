@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Costa d'Avorio"
 lang: "it"
-version: "2006-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060307-it-pdf-a.pdf"
+version: "2006-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060620/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Costa d’Avorio
 
 946.231.13
 
-del 19 gennaio 2005 (Stato 7 marzo 2006)
+del 19 gennaio 2005 (Stato 20 giugno 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -190,39 +190,73 @@ La presente ordinanza entra in vigore il 20 gennaio 2005.
 
 3
 
+Djué
+N’goran
 Eugène
-Ngoran
-Kouadio
 
-Martin
-Kouakou
-
-DJUÉ
-
-FOFIE
+KOUADIO
 
 4
 
-ALIAS
+Place of Birth:
+Guibéroua (Gagnoa)
 
-01.01.1968
+Gbapé Zadi
+
+DESIGNATION/JUSTIFICATION
+
+Leader of COJEP
+(«Young Patriots»)
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+PD. AE/088 DH 12
+
+Allegato5
+(art. 2 cpv. 1 e 4 cpv. 1)
+
+946.231.13
+
+Leader of the UPLTCI (Union
+Passport:
+Date of Birth:
+01.01.1966 or 20.12.1969 04 LE 017521 issued on des patriotes pour la libération
+totale de la Côte d’Ivoire)
+10 February 2005 and
+Nationality:
+valid
+until
+10
+February
+Ivorian
+2008
+
+Address known in 2001:
+Yopougon Selmer, Bloc P
+170; also at Hotel Ivoire
+
+Nationality:
 Ivorian
 
-20.12.1969 or
-01.01.1966
-Ivorian
-
+Date of Birth:
 01.01.1972
-Ivorian
 
 DATE OF BIRTH/PLACE
 OF BIRTH/NATIONALITY
 
-Nuovo testo giusta il n. I dell'O del DFE del 28 feb. 2006 (RU 2006 805).
+Génie de Kpo
+
+Général
+
+ALIAS
+
+Nuovo testo giusta il n. I dell’O del DFE del 12 giu. 2006 (RU 2006 2367).
 
 Charles
+Goudé
 
-BLÉ GOUDÉ
+BLÉ
 
 5
 
@@ -230,30 +264,49 @@ FIRST NAME
 
 LAST NAME
 
-No passport or I.D.
-in possession
+Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
+
+Commercio con l'estero
+
+Martin
+Kouakou
+
+FOFIE
+
+5
+
+FIRST NAME
+
+LAST NAME
+
+ALIAS
+
+Provvedimenti nei confronti della Costa d’Avorio
+
+Nationality:
+Ivorian
+
+Date of Birth:
+01.01.1968
+
+DATE OF BIRTH/PLACE
+OF BIRTH/NATIONALITY
 
 No passport or I.D.
 in possession
-
-PD. AE/088 DH 12
 
 PASSPORT/IDENTIFYING
 INFORMATION
 
-Allegato5
-(art. 2 cpv. 1 e 4 cpv. 1)
-
-946.231.13
-
 Chief Corporal New Force
 Commandant, Korhogo Sector
 
-Leader of COJEP
-(«Young Patriots»)
-
 DESIGNATION/JUSTIFICATION
 
-Persone fisiche, imprese e organizzazioni interessate dai provvedimenti di cui agli art. 2 e 4
+946.231.13
+
+6
 
 Commercio con l'estero
+
+946.231.13
