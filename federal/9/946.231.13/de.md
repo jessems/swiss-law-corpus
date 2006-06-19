@@ -4,8 +4,8 @@ sr: "946.231.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/77"
 title: "Verordnung vom 19. Januar 2005 über Massnahmen gegenüber Côte d'Ivoire"
 lang: "de"
-version: "2006-03-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060307-de-pdf-a.pdf"
+version: "2006-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/77/20060620/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-77-20060620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.13
 
-vom 19. Januar 2005 (Stand am 7. März 2006)
+vom 19. Januar 2005 (Stand am 20. Juni 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -87,7 +87,7 @@ befinden, sind gesperrt.
 2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unter-
 
 nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
-Ressourcen sonstwie direkt oder indirekt zur Verfügung zu stellen.
+Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 3 Ausnahmsweise kann das seco nach Rücksprache mit den zuständigen Stellen des
 
 EDA und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zur Wahrung schweizerischer Interessen oder zur Vermeidung von Härtefällen bewilligen.
@@ -184,64 +184,23 @@ Diese Verordnung tritt am 20. Januar 2005 in Kraft.
 
 3
 
+Djué
+N’goran
 Eugène
-Ngoran
-Kouadio
 
-Martin
-Kouakou
-
-DJUÉ
-
-FOFIE
+KOUADIO
 
 4
 
-ALIAS
+Place of Birth:
+Guibéroua (Gagnoa)
 
-01.01.1968
-Ivorian
-
-20.12.1969 or
-01.01.1966
-Ivorian
-
-01.01.1972
-Ivorian
-
-DATE OF BIRTH/PLACE
-OF BIRTH/NATIONALITY
-
-Fassung gemäss Ziff. I der V des EVD vom 28. Febr. 2006 (AS 2006 805).
-
-Charles
-
-BLÉ GOUDÉ
-
-5
-
-FIRST NAME
-
-LAST NAME
-
-Natürliche Personen, Unternehmen und Organisationen,
-gegen die sich die Massnahmen nach den Artikeln 2 und 4 richten
-
-Aussenhandel
-
-No passport or I.D.
-in possession
-
-No passport or I.D.
-in possession
+Gbapé Zadi
 
 PD. AE/088 DH 12
 
 PASSPORT/IDENTIFYING
 INFORMATION
-
-Chief Corporal New Force
-Commandant, Korhogo Sector
 
 Leader of COJEP
 («Young Patriots»)
@@ -249,6 +208,96 @@ Leader of COJEP
 DESIGNATION/JUSTIFICATION
 
 Anhang5
-(Art. 2 Abs. 1 und 4 Abs. 1)
 
 946.231.13
+
+Date of Birth:
+Passport:
+Leader of the UPLTCI (Union
+01.01.1966 or 20.12.1969 04 LE 017521 issued on des patriotes pour la libération
+10 February 2005 and
+totale de la Côte d’Ivoire)
+Nationality:
+valid until 10 February
+Ivorian
+2008
+
+Address known in 2001:
+Yopougon Selmer, Bloc P
+170; also at Hotel Ivoire
+
+Nationality:
+Ivorian
+
+Date of Birth:
+01.01.1972
+
+DATE OF BIRTH/PLACE
+OF BIRTH/NATIONALITY
+
+Génie de Kpo
+
+Général
+
+ALIAS
+
+Fassung gemäss Ziff. I der V des EVD vom 12. Juni 2006 (AS 2006 2367).
+
+Charles
+Goudé
+
+BLÉ
+
+5
+
+FIRST NAME
+
+LAST NAME
+
+(Art. 2 Abs. 1 und 4 Abs. 1) Natürliche Personen, Unternehmen und Organisationen,
+gegen die sich die Massnahmen nach den Artikeln 2 und 4 richten
+
+Aussenhandel
+
+Martin
+Kouakou
+
+FOFIE
+
+5
+
+FIRST NAME
+
+LAST NAME
+
+Massnahmen gegenüber Côte d’Ivoire
+
+ALIAS
+
+Nationality:
+Ivorian
+
+Date of Birth:
+01.01.1968
+
+DATE OF BIRTH/PLACE
+OF BIRTH/NATIONALITY
+
+No passport or I.D.
+in possession
+
+PASSPORT/IDENTIFYING
+INFORMATION
+
+Chief Corporal New Force
+Commandant, Korhogo Sector
+
+DESIGNATION/JUSTIFICATION
+
+946.231.13
+
+946.231.13
+
+6
+
+Aussenhandel
