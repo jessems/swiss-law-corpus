@@ -4,14 +4,15 @@ sr: "0.211.221.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232"
 title: "Europäisches Übereinkommen vom 15. Oktober 1975 über die Rechtsstellung der unehelichen Kinder"
 lang: "de"
-version: "2003-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232/20030620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1232_1232_1232-20030620-de-pdf-a.pdf"
+version: "2006-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232/20060620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1232_1232_1232-20060620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
 0.211.221.131
+
 Europäisches Übereinkommen
 über die Rechtsstellung der unehelichen Kinder
 Abgeschlossen in Strassburg am 15. Oktober 1975
@@ -19,7 +20,7 @@ Von der Bundesversammlung genehmigt am 8. März 19782
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Mai 1978
 In Kraft getreten für die Schweiz am 11. August 1978
 
-(Stand am 12. August 2003)
+(Stand am 8. August 2006)
 
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen,
 in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herzustellen, insbesondere durch die Annahme gemeinsamer Vorschriften auf dem Gebiet des Rechts,
@@ -39,7 +40,6 @@ die zu diesem Zweck getroffenen Massnahmen zu notifizieren.
 Art. 2
 Die mütterliche Abstammung jedes unehelichen Kindes wird allein durch die Geburt
 des Kindes begründet.
-
 AS 1978 1232; BBl 1977 II 1523
 1
 Gemeinsame Übersetzung des französischen Originaltextes. Dieser findet sich unter der
@@ -62,7 +62,8 @@ sind, nur dann sein, wenn die Person, die das Kind anerkennen will oder anerkann
 hat, biologisch nicht sein Vater ist.
 Art. 5
 In gerichtlichen Verfahren, die sich auf die väterliche Abstammung beziehen, sind
-die wissenschaftlichen Beweismittel zuzulassen, durch welche die Vaterschaft nachgewiesen oder ausgeschlossen werden kann.
+die wissenschaftlichen Beweismittel zuzulassen, durch welche die Vaterschaft
+nachgewiesen oder ausgeschlossen werden kann.
 Art. 6
 1. Der Vater und die Mutter eines unehelichen Kindes haben diesem Kind gegenüber die gleiche Unterhaltspflicht wie gegenüber einem ehelichen Kind.
 2. Obliegt die Unterhaltspflicht gegenüber einem ehelichen Kind bestimmten Mitgliedern der Familie des Vaters oder der Mutter, so besteht diese Pflicht auch gegenüber einem unehelichen Kind.
@@ -73,7 +74,8 @@ werden.
 übertragen werden kann, bestimmt das innerstaatliche Recht.
 Art. 8
 Hat der Vater oder die Mutter eines unehelichen Kindes nicht die elterliche Gewalt
-oder die Obhut über das Kind, so kann dieser Elternteil in geeigneten Fällen ein Besuchsrecht erhalten.
+oder die Obhut über das Kind, so kann dieser Elternteil in geeigneten Fällen ein
+Besuchsrecht erhalten.
 Art. 9
 Ein uneheliches Kind hat die gleichen Rechte am Nachlass seines Vaters und seiner
 Mutter und an dem der Mitglieder ihrer Familien, wie wenn es ehelich wäre.
@@ -82,7 +84,7 @@ Durch die Eheschliessung zwischen dem Vater und der Mutter eines unehelichen
 Kindes erhält dieses die Rechtsstellung eines ehelichen Kindes.
 2
 
-Rechtsstellung der unehelichen Kinder – Europäisches Übereinkommen
+Rechtsstellung der unehelichen Kinder – Europäisches Übereink.
 
 0.211.221.131
 
@@ -100,7 +102,8 @@ Art. 13
 Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen anzuwenden ist.
 2. Jeder Staat kann bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung dieses Übereinkommen auf jedes weitere
 in der Erklärung bezeichnete Hoheitsgebiet ausdehnen, dessen internationale Beziehungen er wahrnimmt oder für das er Vereinbarungen treffen kann.
-3. Jede nach Absatz 2 abgegebene Erklärung kann für jedes darin bezeichnete Hoheitsgebiet gemäss Artikel 15 zurückgenommen werden.
+3. Jede nach Absatz 2 abgegebene Erklärung kann für jedes darin bezeichnete
+Hoheitsgebiet gemäss Artikel 15 zurückgenommen werden.
 Art. 14
 1. Jeder Staat kann bei der Unterzeichnung, bei der Hinterlegung seiner Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde oder bei der Abgabe einer
 Erklärung nach Artikel 13 Absatz 2 höchstens drei Vorbehalte zu den Bestimmungen der Artikel 2–10 machen.
@@ -124,15 +127,15 @@ Art. 15
 1. Jede Vertragspartei kann dieses Übereinkommen durch eine an den Generalsekretär des Europarats gerichtete Notifikation für sich kündigen.
 2. Die Kündigung wird sechs Monate nach Eingang der Notifikation beim Generalsekretär wirksam.
 Art. 16
-Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und jedem Staat, der diesem Übereinkommen beigetreten ist,
+Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Rates und
+jedem Staat, der diesem Übereinkommen beigetreten ist,
 a)
 
 jede Unterzeichnung;
 
 b)
 
-jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder
-Beitrittsurkunde;
+jede Hinterlegung einer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde;
 
 c)
 
@@ -172,21 +175,24 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 4
 
-Rechtsstellung der unehelichen Kinder – Europäisches Übereinkommen
+Rechtsstellung der unehelichen Kinder – Europäisches Übereink.
 
 0.211.221.131
 
-Geltungsbereich des Übereinkommen am 20. Juni 2003
+Geltungsbereich am 20. Juni 20063
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Aserbaidschan
 Dänemark*
 Georgien
 Griechenland
 Irland
+Lettland
 Liechtenstein*
 Litauen
 Luxemburg*
@@ -201,105 +207,101 @@ Schweden
 Schweiz
 Tschechische Republik*
 Vereinigtes Königreich*
-Insel Man*
 Zypern
 
 28. März
-18. Januar
-30. April
-15. Juni
-5. Oktober
-17. April
-17. April
-15. Oktober
-29. November
-14. März
-19. August
-28. Mai
-21. Juni
-7. Mai
-30. November
-8. Juni
-10. Mai
-7. März
-24. Februar
-
 2000 B
+18. Januar
 1979
+30. April
 2002
+15. Juni
 1988
+5. Oktober
 1988
+1. Juli
+2003
+17. April
 1997
+17. April
 1997
+15. Oktober
 1975
+29. November 2002
+14. März
 2002
-2002
+19. August
 1976
+28. Mai
 1980
+21. Juni
 1996
+7. Mai
 1982
-1992 B
+30. November 1992 B
+8. Juni
 1976
+10. Mai
 1978
+7. März
 2001
+24. Februar
 1981
-
 11. Juli
+1979
 
+29. Juni
+2000
+19. April
+1979
+31. Juli
+2002
+16. September 1988
+6. Januar
+1989
+2. Oktober
+2003
+18. Juli
+1997
+18. Juli
+1997
+1. April
+1982
+1. März
+2003
+15. Juni
+2002
+11. August
+1978
+29. August
+1980
+22. September 1996
+8. August
+1982
+1. März
+1993
+11. August
+1978
+11. August
+1978
+8. Juni
+2001
+25. Mai
+1981
+12. Oktober
 1979
 
 *
-
-In-Kraft-Treten
-
-29. Juni
-19. April
-31. Juli
-16. September
-6. Januar
-18. Juli
-18. Juli
-1. April
-1. März
-15. Juni
-11. August
-29. August
-22. September
-8. August
-1. März
-11. August
-11. August
-8. Juni
-25. Mai
-1. Januar
-12. Oktober
-
-2000
-1979
-2002
-1988
-1989
-1997
-1997
-1982
-2003
-2002
-1978
-1980
-1996
-1982
-1993
-1978
-1978
-2001
-1981
-1986
-1979
 
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internet-Seite des Europarates:
 http://conventions.coe.int/treaty/FR/cadreprincipal eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+3
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 5
 
