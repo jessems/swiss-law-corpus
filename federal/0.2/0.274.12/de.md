@@ -4,23 +4,22 @@ sr: "0.274.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/467_467_485"
 title: "Übereinkunft vom 1. März 1954 betreffend Zivilprozessrecht"
 lang: "de"
-version: "2003-08-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20030827/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20030827-de-pdf-a.pdf"
+version: "2006-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/467_467_485/20060620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-467_467_485-20060620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
-Übereinkunft betreffend Zivilprozessrecht2
-
 0.274.12
 
+Übereinkunft betreffend Zivilprozessrecht2
 Abgeschlossen in Den Haag den 1. März 1954
 Von der Bundesversammlung genehmigt am 5. März 19573
 Schweizerische Ratifikationsurkunde hinterlegt am 6. Mai 1957
 In Kraft getreten für die Schweiz am 5. Juli 19574
 
-(Stand am 9. September 2003)
+(Stand am 22. August 2006)
 
 Die Signatarstaaten dieser Übereinkunft,
 vom Wunsche geleitet, an der Übereinkunft vom 17. Juli 19055 betreffend Zivilprozessrecht die nach der Erfahrung gebotenen Verbesserungen vorzunehmen,
@@ -42,7 +41,6 @@ Jeder Vertragsstaat kann in einer an die andern Vertragsstaaten gerichteten Mitt
 Die vorstehenden Bestimmungen hindern nicht, dass sich zwei Vertragsstaaten über
 die Zulassung des unmittelbaren Geschäftsverkehrs zwischen ihren beiderseitigen
 Behörden verständigen.
-
 AS 1957 467; BBl 1956 II 285
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
@@ -87,7 +85,7 @@ der Zustellung ergibt.
 Der Empfangsschein oder die Bescheinigung ist auf eine der beiden Ausfertigungen
 zu setzen oder daran zu heften.
 Art. 6
-Die Bestimmungen der voraufgehenden Artikel schliessen nicht aus:
+Die Bestimmungen der vorausgehenden Artikel schliessen nicht aus:
 1.
 
 2
@@ -126,9 +124,9 @@ In Zivil- oder Handelssachen können die gerichtlichen Behörden eines Vertragss
 um innerhalb deren Geschäftskreises die Vornahme einer richterlichen Prozesshandlung oder anderer gerichtlicher Handlungen zu erbitten.
 Art. 9
 Die Ersuchungsschreiben werden durch den Konsul des ersuchenden Staates der von
-dem ersuchten Staate zu bezeichnenden Behörde übermittelt. Diese Behörde hat
-dem Konsul die Urkunde zu übersenden, aus der sich die Erledigung des Ersuchens
-oder der die Erledigung hindernde Umstand ergibt.
+dem ersuchten Staate zu bezeichnenden Behörde übermittelt. Diese Behörde hat dem
+Konsul die Urkunde zu übersenden, aus der sich die Erledigung des Ersuchens oder
+der die Erledigung hindernde Umstand ergibt.
 Alle Anstände, zu denen diese Übermittlung Anlass geben mag, werden auf diplomatischem Wege erledigt.
 Jeder Vertragsstaat kann durch eine an die andern Vertragsstaaten gerichtete Mitteilung verlangen, dass ihm die auf seinem Gebiete zu erledigenden Ersuchungsschreiben auf diplomatischem Wege übermittelt werden.
 
@@ -174,9 +172,9 @@ Im Falle der Unzuständigkeit der ersuchten Behörde ist das Ersuchungsschreiben
 von Amtes wegen an die zuständige Gerichtsbehörde desselben Staates unter Beobachtung der dafür nach dessen Gesetzgebung massgebenden Regeln abzugeben.
 Art. 13
 In allen Fällen, in denen das Ersuchen von der angegangenen Behörde nicht erledigt
-wird, hat diese die ersuchende Behörde unverzüglich hievon zu benachrichtigen,
-und zwar im Falle des Artikels 11 unter Angabe der Gründe, aus denen die Erledigung des Ersuchens abgelehnt, und im Falle des Artikels 12 unter Bezeichnung der
-Behörde, an die das Ersuchen abgegeben worden ist.
+wird, hat diese die ersuchende Behörde unverzüglich hievon zu benachrichtigen, und
+zwar im Falle des Artikels 11 unter Angabe der Gründe, aus denen die Erledigung
+des Ersuchens abgelehnt, und im Falle des Artikels 12 unter Bezeichnung der Behörde, an die das Ersuchen abgegeben worden ist.
 
 4
 
@@ -185,15 +183,17 @@ Zivilprozessrecht – Übereinkommen von 1954
 0.274.12
 
 Art. 14
-Die ein Ersuchen erledigende Gerichtsbehörde hat hinsichtlich der zu beobachtenden Formen des Verfahrens die Gesetze ihres Landes in Anwendung zu bringen.
+Die ein Ersuchen erledigende Gerichtsbehörde hat hinsichtlich der zu beobachtenden
+Formen des Verfahrens die Gesetze ihres Landes in Anwendung zu bringen.
 Jedoch ist dem Antrage der ersuchenden Behörde, dass nach einer besonderen Form
 verfahren werde, zu entsprechen, sofern diese Form der Gesetzgebung des ersuchten
 Staates nicht zuwiderläuft.
 Art. 15
 Durch die Bestimmungen der vorstehenden Artikel wird nicht ausgeschlossen, dass
-jeder Staat die Ersuchen unmittelbar durch seine diplomatischen oder konsularischen Vertreter erledigen lassen kann, wenn Abkommen zwischen den beteiligten
-Staaten dies zulassen oder wenn der Staat, auf dessen Gebiet das Ersuchen erledigt
-werden soll, nicht widerspricht.
+jeder Staat die Ersuchen unmittelbar durch seine diplomatischen oder konsularischen
+Vertreter erledigen lassen kann, wenn Abkommen zwischen den beteiligten Staaten
+dies zulassen oder wenn der Staat, auf dessen Gebiet das Ersuchen erledigt werden
+soll, nicht widerspricht.
 Art. 16
 Für die Erledigung von Ersuchen dürfen Gebühren oder Kosten irgendwelcher Art
 nicht erhoben werden.
@@ -251,7 +251,10 @@ ist, die, vorbehältlich anderweitiger Übereinkunft, durch einen diplomatischen
 
 Den Erfordernissen des Absatzes 2 Ziffern 1 und 2 wird genügt entweder durch eine
 Erklärung der zuständigen Behörde des ersuchenden Staates, dass die Entscheidung
-die Rechtskraft erlangt hat, oder durch die Vorlegung gehörig beglaubigter Urkunden, die dartun, dass die Entscheidung in Rechtskraft erwachsen ist. Die Zuständigkeit dieser Behörde ist, vorbehältlich anderweitiger Vereinbarung6, durch den höchsten Justizverwaltungsbeamten des ersuchenden Staates zu bescheinigen. Die Erklärung und die Bescheinigung, die soeben erwähnt worden sind, müssen nach Vorschrift des Absatzes 2 Ziffer 3 abgefasst und übersetzt sein.
+die Rechtskraft erlangt hat, oder durch die Vorlegung gehörig beglaubigter Urkunden, die dartun, dass die Entscheidung in Rechtskraft erwachsen ist. Die Zuständigkeit dieser Behörde ist, vorbehältlich anderweitiger Vereinbarung6, durch den
+höchsten Justizverwaltungsbeamten des ersuchenden Staates zu bescheinigen. Die
+Erklärung und die Bescheinigung, die soeben erwähnt worden sind, müssen nach
+Vorschrift des Absatzes 2 Ziffer 3 abgefasst und übersetzt sein.
 
 6
 
@@ -266,7 +269,8 @@ Zivilprozessrecht – Übereinkommen von 1954
 
 Die zum Entscheid über den Antrag auf Vollstreckbarerklärung zuständige Behörde
 bestimmt, sofern die Partei dies gleichzeitig beantragt, die Höhe der in Absatz 2
-Ziffer 3 erwähnten Bescheinigungs-, Übersetzungs- und Beglaubigungskosten. Diese Kosten gelten als Prozesskosten.
+Ziffer 3 erwähnten Bescheinigungs-, Übersetzungs- und Beglaubigungskosten. Diese
+Kosten gelten als Prozesskosten.
 
 IV. Armenrecht
 Art. 20
@@ -348,17 +352,15 @@ Art. 30
 Diese Übereinkunft findet auf das Mutterland jedes Vertragsstaates ohne weiteres
 Anwendung.
 Wünscht ein Vertragsstaat die Inkraftsetzung der Übereinkunft in allen oder einzelnen andern Gebieten, deren internationale Beziehungen er wahrnimmt, so hat er
-dies in einer Mitteilung bekanntzugeben, die beim niederländischen Ministerium für
-Auswärtige Angelegenheiten hinterlegt wird. Dieses übermittelt jedem der Vertragsstaaten auf diplomatischem Wege eine beglaubigte Abschrift.
+dies in einer Mitteilung bekannt zu geben, die beim niederländischen Ministerium
+für Auswärtige Angelegenheiten hinterlegt wird. Dieses übermittelt jedem der Vertragsstaaten auf diplomatischem Wege eine beglaubigte Abschrift.
 Die Übereinkunft tritt in Kraft für die Beziehungen zwischen den Staaten, die innerhalb von sechs Monaten nach dieser Mitteilung keine Einwendungen erheben, und
 jedem Gebiet, dessen internationale Beziehungen der betreffende Staat wahrnimmt
 und für welches die Mitteilung erfolgt ist.
 Art. 31
 Jeder Staat, der auf der siebenten Tagung der Konferenz nicht vertreten war, kann
 vorstehender Übereinkunft beitreten, es sei denn, dass ein oder mehrere Staaten, die
-die Übereinkunft ratifiziert haben, innerhalb einer Frist von sechs Monaten, nach-
-
-7
+die Übereinkunft ratifiziert haben, innerhalb einer Frist von sechs Monaten, nach7
 
 SR 0.274.11
 
@@ -392,8 +394,8 @@ Die Kündigung kann auf alle oder einzelne Gebiete, die in einer auf Grund des A
 Die Kündigung soll nur für den Staat wirksam sein, der sie erklärt hat. Für die übrigen Vertragsstaaten bleibt die Übereinkunft in Kraft.
 Zu Urkund dessen haben die Unterzeichneten, durch ihre Regierungen hierzu gehörig ermächtigt, die vorstehende Übereinkunft unterzeichnet.
 Geschehen in Den Haag, den 1. März 1954, in einer einzigen Ausfertigung, die im
-Archive der Regierung der Niederlande zu hinterlegen ist und wovon eine beglaubigte Abschrift auf diplomatischem Wege einem jeden der Staaten übergeben werden soll, die auf der siebenten Tagung der Haager Konferenz für internationales
-Privatrecht vertreten waren.
+Archive der Regierung der Niederlande zu hinterlegen ist und wovon eine beglaubigte Abschrift auf diplomatischem Wege einem jeden der Staaten übergeben werden
+soll, die auf der siebenten Tagung der Haager Konferenz für internationales Privatrecht vertreten waren.
 (Es folgen die Unterschriften)
 
 10
@@ -402,14 +404,15 @@ Privatrecht vertreten waren.
 
 Zivilprozessrecht – Übereinkommen von 1954
 
-Geltungsbereich der Übereinkunft am 27. August 2003
+Geltungsbereich am 20. Juni 20068
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-In-Kraft-Treten
+Inkrafttreten
 
 Ägypten
 Argentinien*
@@ -418,7 +421,7 @@ Belarus
 Belgien
 Bosnien und Herzegowina
 China*
-Macau
+Macau*
 Dänemark*
 Deutschland
 Finnland
@@ -437,192 +440,148 @@ Kirgisistan
 Kroatien*
 Lettland
 Libanon
+Litauen
 Luxemburg
 Marokko
 Mazedonien
 Moldau
-Niederlande*
+Niederlande
 Aruba
 Niederländische Antillen
 Norwegen
 Österreich
 Polen*
-Portugal*
-Portugiesische Ueberseegebiete
-Rumänien*
-Russland*
-Schweden
 
-18. September
-23. September
+18. September 1981 B
+23. September 1987 B
 6. Mai
-17. Mai
-24. April
-1. Oktober
-
-1981 B
-1987 B
 1996 B
+17. Mai
 1993 N
+24. April
 1958
-1993 N
+1. Oktober 1993 N
 
-16. November
+16. November 1981
 9. Juli
-29. Januar
-21. Dezember
-23. Juni
-6. März
-
-1981
 1988
+29. Januar
 1997
-1991
+21. Dezember 1991
+23. Juni
 1958
+6. März
 1992
 
-10. Dezember
-19. September
-2. November
+10. Dezember 1999
+19. September 1958
+2. November 1959
 8. Januar
+1957
 23. April
-28. Dezember
+1959
+28. Dezember 1960
 23. Juli
-28. Dezember
-28. Dezember
+1960
+28. Dezember 1960
+28. Dezember 1960
 23. Juli
-28. Dezember
+1960
+28. Dezember 1960
 23. Juli
+1960
 21. Juni
-11. Februar
-28. Mai
-22. November
-23. April
-15. Dezember
-9. November
-3. Juli
-17. Juli
-20. März
-4. Februar
-28. April
-29. Januar
-8. September
-21. Mai
-1. März
-12. Januar
-3. Juli 1967
-
-1999
-1958
-1959
-1957
-1959
-1960
-1960
-1960
-1960
-1960
-1960
-1960
 1968 B
+11. Februar
 1957
+28. Mai
 1970
-1996 B
+22. November 1996 B
+23. April
 1993 N
-1992 B
-1974 B
+15. Dezember 1992 B
+9. November 1974 B
+5. November 2002 B
+3. Juli
 1956
+17. Juli
 1972 B
+20. März
 1996 N
+4. Februar
 1993 B
+28. April
 1959
+29. Januar
 1986
-1967
+8. September 1967
+21. Mai
 1958
+1. März
 1956
+12. Januar
 1963 B
 
-20. Dezember
-18. November
+20. Dezember 1999
+18. November 1958
 1. Januar
-12. April
-22. Juni
-17. Juli
-25. Februar
-17. Juli
-17. Juli
-25. Februar
-17. Juli
-25. Februar
-19. August
-12. April
-26. Juli
-14. August
-8. Oktober
-12. September
-7. Januar
-12. April
-14. September
-17. September
-3. November
-27. Juni
-1. Januar
-2. April
-20. Juli
-12. April
-13. März
-31. August
-
-1999
-1958
 1960
+12. April
 1957
+22. Juni
 1959
+17. Juli
 1961
+25. Februar
 1961
+17. Juli
 1961
+17. Juli
 1961
+25. Februar
 1961
+17. Juli
 1961
+25. Februar
 1961
+19. August
 1968
+12. April
 1957
-1970
-1997
-1991
-1993
-1975
-1957
-1972
-1991
-1993
-1959
-1986
-1968
-1958
-1957
-1963
-1967
-
-25. September
-1. Dezember
-28. Mai
-21. Dezember
-
-1967
-1971 B
-1967 B
-1957
-
-23. April
-29. Januar
 26. Juli
-19. Februar
-
+1970
+14. August
+1997
+8. Oktober
+1991
+12. September 1993
+7. Januar
+1975
+17. Juli
+2003
+12. April
+1957
+14. September 1972
+17. September 1991
+3. November 1993
+27. Juni
+1959
+1. Januar
+1986
+2. April
 1968
-1972
-1967
+20. Juli
 1958
+12. April
+1957
+13. März
+1963
+
+8
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 11
 
 0.274.12
@@ -633,210 +592,101 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Portugal*
+Portugiesische Überseegebiete
+Rumänien*
+Russland*
+Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
-Surinam
+Suriname
 Tschechische Republik
-Türkei
+Türkei*
 Ukraine*
 Ungarn
 Usbekistan
 Vatikanstadt*
 Zypern*
 
-6. Mai
-26. April
-26. April
-8. Juni
-20. September
-10. Juli
-28. Januar
-13. Mai
-10. Juni
-21. Dezember
-5. März
-19. März
-27. April
-
-In-Kraft-Treten
-
-1957
-2001 N
-1993 N
-1992 N
-1961
-1977 B
-1993 N
-1973 B
-1999 N
-1965 B
-1996 B
+3. Juli 1967
+25. September 1967
+1. Dezember 1971 B
+28. Mai
 1967 B
+21. Dezember 1957
+6. Mai
+1957
+26. April
+2001 N
+26. April
+1993 N
+8. Juni
+1992 N
+20. September 1961
+10. Juli
+1977 B
+28. Januar
+1993 N
+13. Mai
+1973 B
+10. Juni
+1999 N
+21. Dezember 1965 B
+5. März
+1996 B
+19. März
+1967 B
+27. April
 2000 B
 
-5. Juli
-27. April
-1. Januar
-25. Juni
-19. November
-7. September
-1. Januar
-11. Juli
-24. August
-18. Februar
-2. Dezember
-17. Mai
-1. März
-
-1957
-1992
-1993
-1991
-1961
-1977
-1993
-1973
-1991
-1966
-1996
+31. August
 1967
+23. April
+1968
+29. Januar
+1972
+26. Juli
+1967
+19. Februar
+1958
+5. Juli
+1957
+27. April
+1992
+1. Januar
+1993
+25. Juni
+1991
+19. November 1961
+7. September 1977
+1. Januar
+1993
+11. Juli
+1973
+24. August
+1991
+18. Februar
+1966
+2. Dezember 1996
+17. Mai
+1967
+1. März
 2001
 
-* Vorbehalte und Erklärungen siehe hiernach.
-** Gemäss Art. 30 Abs. 3 findet die Übereinkunft keine Anwendung zwischen den
+*
 
-portugiesischen Überseegebieten einerseits und Polen und Russland andererseits.
-
-Vorbehalte und Erklärungen
-Argentinien
-Die Argentinische Republik vertritt die Auffassung, dass das Institut der Personalhaft in Zivil- und Handelssachen beim gegenwärtigen Stand des Völkerrechts im
-Widerspruch zu den von den Kulturvölkern anerkannten allgemeinen Grundsätzen
-(Art. 38 Abs. 1 Bst. c des Statuts des Internationalen Gerichtshofs) steht.
-China
-Das Übereinkommen betreffend Zivilprozessrecht, welches im jetzigen Zeitpunkt
-auf Macao anwendbar ist, wird ab dem 20. Dezember 1999 weiterhin auf die Besondere Verwaltungsregion Macao anwendbar sein, obschon China noch nicht Mitglied
-des Übereinkommens ist.
-Hinsichtlich der Bestimmungen des Artikels 15 des Übereinkommens werden die
-diplomatischen oder konsularischen Vertreter nicht ermächtigt sein, die Ersuchen
-unmittelbar bei Staatsangehörigen der Volksrepublik China oder eines Drittstaates in
-der Besonderen Verwaltungsregion Macao erledigen zu lassen.
-Dänemark
-Die Regierung Dänemarks erhebt dagegen Einspruch, dass auf ihrem Gebiete von
-der in Artikel 6 Absatz 1 Ziffer 3 sowie in Artikel 15 gewährten Möglichkeit Gebrauch gemacht werde, unmittelbar durch fremde diplomatische oder konsularische
-Vertreter die Zustellung gerichtlicher und aussergerichtlicher Schriftstücke und die
-Erledigung von Ersuchungsschreiben vorzunehmen.
 12
 
-Zivilprozessrecht – Übereinkommen von 1954
-
-0.274.12
-
-Kroatien
-Gemäss den Artikeln 1 und 9 der Übereinkunft wird ein Begehren durch den Konsul
-des ersuchenden Staates dem Justiz- und Verwaltungsministerium der Republik
-Kroatien übermittelt.
-Niederlande
-Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese
-Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb
-des Königreichs der Niederlande.
-Polen
-Artikel 1 Absatz 1: «Die Regierung der Volksrepublik Polen bezeichnet als zuständige Behörden zur Entgegennahme von Zustellungsbegehren für aus dem Ausland
-stammende Schriftstücke die Präsidenten der Woiodschaftsgerichte, in deren Bezirk
-der Empfänger des zuzustellenden Schriftstückes seinen Wohnsitz hat, unabhängig
-vom Wege, auf dem das Begehren übermittelt worden ist, sei es durch die konsularische Vertretung oder die Konsularsektion der diplomatischen Vertretung des Vertragsstaates.»
-Artikel 1 Absatz 3: «Die Regierung der Volksrepublik Polen macht keinen Gebrauch
-von der Bestimmung, wonach die Ersuchen um Vornahme der Zustellung von
-Schriftstücken durch polnische Gerichte auf diplomatischem Wege übermittelt werden müssen.»
-Artikel 6: «Die Regierung der Volksrepublik Polen lässt nicht zu, dass die Zustellung von Schriftstücken in den in Artikel 6 Ziffern 1-2 vorgesehenen Formen erfolgt; infolgedessen ist die Zustellung durch die Post oder direkt durch die Beteiligten über die Gerichtsvollzieher oder sonstigen Beamten in Polen nicht möglich.
-Jedoch räumt die Regierung der Volksrepublik Polen ein, dass unter der Voraussetzung des Gegenrechts eine Zustellung in der in Artikel 6 Ziffer 3 vorgesehenen
-Form erfolgt, wobei die Zustellung durch die diplomatische Vertretung oder die
-konsularischen Vertretungen der ersuchenden Staaten nur vorgenommen werden
-kann, wenn es sich um ihre in Polen sich aufhaltenden Angehörigen handelt und ohne Anwendung von Zwang erfolgt.»
-Artikel 9 Absatz 1: «Die Regierung der Volksrepublik Polen bezeichnet als zuständige Behörde zur Entgegennahme von ausländischen Ersuchungsschreiben – das Justizministerium.»
-Artikel 9 Absatz 3: «Die Regierung der Volksrepublik Polen macht keinen Gebrauch
-von der Bestimmung, wonach die von polnischen Gerichten zu erledigenden ausländischen Ersuchungsschreiben auf diplomatischem Wege übermittelt werden müssen.»
-
-13
-
-0.274.12
-
-Zivilrechtspflege
-
-Artikel 18: «Die Regierung der Volksrepublik Polen erklärt ihr Einverständnis gegenüber allen Signatarstaaten, dass die Anträge auf Vollstreckbarkeitserklärung von
-ausländischen Kostenentscheidungen, wie sie in Artikel 18 der Übereinkunft erwähnt sind, auch von den beteiligten Parteien selbst an die zuständigen polnischen
-Gerichte gerichtet werden.»
-Artikel 3 Absatz 2, Artikel 10 und Artikel 19: «Hinsichtlich der Sprache der Übersetzungen, die den Zustellungsbegehren und den zuzustellenden Schriftstücken (Artikel 3), den Ersuchungsschreiben (Artikel 10) und den Anträgen auf Vollstreckbarerklärung von Kostenentscheidungen sowie Schriftstücken, die mit diesen Begehren übermittelt werden (Artikel 19), beizufügen sind, erklärt die Regierung der
-Volksrepublik Polen, dass sie in erster Linie den im Übereinkommen festgelegten
-Grundsatz anwenden wird, d.h. dass sie sich der Sprache des ersuchten Staates bedienen wird. Um jedoch die Rechtsbeziehungen einfacher zu gestalten, hauptsächlich im Falle, dass die Zahl der Übersetzer für die polnische Sprache im ersuchenden
-Staat ungenügend sein sollte, erklärt sich die Regierung der Volksrepublik Polen
-unter der Voraussetzung des Gegenrechts bereit, sich der Sprache eines Drittstaates
-zu bedienen (Französisch oder Englisch).»
-Portugal
-Die portugiesische Regierung macht von der in Artikel 1 Absatz 3 und Artikel 9 Absatz 3 gewährten Möglichkeit Gebrauch.
-Rumänien
-Die rumänische Regierung bezeichnete ihr Justizministerium als zuständige Behörde
-zur Entgegennahme von: Zustellungsbegehren für ausländische Schriftstücke gemäss Artikel 1 Absatz 1 der Übereinkunft, Ersuchungsschreiben gemäss Artikel 9
-Absatz 1 sowie Anträge auf Bewilligung des Armenrechts gemäss Artikel 23 der
-Übereinkunft.
-Russland8
-Bezugnehmend auf die Artikel 1, 6, 9 und 15 der Übereinkunft erklärt die Regierung
-der Russischen Föderation, dass, in Übereinstimmung mit dem in der Russischen
-Föderation angewandten Verfahren, die gerichtlichen Schriftstücke, die von den zuständigen ausländischen Behörden ausgehen und für Personen bestimmt sind, die
-sich auf dem Gebiet der Russischen Föderation aufhalten, sowie die Ersuchungsschreiben der erwähnten zuständigen Behörden auf diplomatischem Weg dem Aussenministerium der Russischen Föderation zur Erledigung übermittelt werden müssen. Gemäss den in Artikel 6 letzter Absatz festgesetzten Voraussetzungen schliesst
-dieses Verfahren jedoch die Zustellung von Schriftstücken durch die ausländischen
-diplomatischen und konsularischen Missionen in der Russischen Föderation nicht
-aus, die bestimmt sind für Angehörige von Staaten, die von diesen Missionen vertreten werden.
-
-8
-
-14
-
-Neufassung der Erklärung der UdSSR (AS 1968 1724) durch die Russische Föderation.
-
-Zivilprozessrecht – Übereinkommen von 1954
-
-0.274.12
-
-Ukraine
-Die Ukraine hat ferner folgende Erklärung in Bezug auf die Artikel 1, 6, 9, und 15
-des Übereinkommens abgegeben:
-«(…) zu bestätigen, dass in Einklang mit dem in der Ukraine bestehenden Verfahren
-von ausländischen Justizbehörden ausgestellte und für die Zustellung an Personen
-mit Wohnsitz im Hoheitsgebiet der Ukraine bestimmte gerichtliche Schriftstücke
-sowie gerichtliche Anordnungen der genannten Justizbehörden den zuständigen
-ukrainischen Stellen auf diplomatische Wege durch das Ministerium für Auswärtige
-Angelegenheiten der Ukraine zur Erledigung übermittelt werden sollen. Dieses
-Verfahren schliesst es nicht aus, dass diplomatische und konsularische Missionen
-fremder Staaten in der Ukraine Angehörigen der von diesen Missionen vertretenen
-Staaten im Einklang mit Artikel 6 Absatz 2 des Übereinkommens Schriftstücke
-übermitteln.»
-Vatikanstadt
-Unter Bezugnahme auf Artikel 1 letzter Absatz erklärt der Staat der Vatikanstadt,
-dass die mit dem italienischen Staat, gestützt auf das Abkommen vom 6. September
-1932, getroffenen Vereinbarungen betreffend die Zustellung von Schriftstücken in
-Zivil- und Handelssachen ihre volle Wirksamkeit behalten sollen.
-Zypern
-Nach Artikel 32 des Übereinkommens behält sich die Republik Zypern das Recht
-vor, die Anwendung des Artikels 17 auf die Angehörigen der Vertragsstaaten zu beschränken, die in ihrem Hoheitsgebiet ihren gewöhnlichen Aufenthalt haben.
-Zypern erklärt, dass die zuständige Zentralbehörde gemäss den Bestimmungen der
-Übereinkunft die Folgende ist:
-Permanent Secretary
-Ministry of Justice and Public Order
-125 Athalassa Ave.
-Strovolos
-2024 Nicosia
-tel.: +357 (2) 805911 / 805928
-fax: +357 (2) 518356
-
-15
-
-0.274.12
-
-16
-
-Zivilrechtspflege
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Haager Konferenz:
+http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
