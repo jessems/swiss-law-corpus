@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "874.110"
 title: "Regolamento della Legge per le famiglie del 15 settembre 2003"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/116523/it"
+version: "2006-06-20"
+source: "https://www.lexfind.ch/tolv/116527/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21261"
 format: "pdf"
 ---
@@ -100,9 +100,7 @@ a) calcola il contributo di mantenimento a carico dei genitori;
 b)
 anticipa il compenso alla famiglia aﬃdataria (art. 24 della legge) e, nei casi particolari stabiliti dal
 regolamento, i contributi delle famiglie ai centri educativi;
-c)
-garantisce, per gli aﬃdamenti famigliari, la copertura dei costi di collocamento eccedenti le capacità
-finanziarie dei genitori;
+c) garantisce la copertura dei costi di collocamento eccedenti le capacità finanziarie dei genitori; 1)
 d) esercita nei confronti dei genitori il regresso per i contributi anticipati;
 e) rappresenta lo Stato dinnanzi alle autorità giudiziarie nel quadro delle azioni di regresso basate sull’art.
 294 CC.
@@ -213,12 +211,14 @@ una formata. Prima e dopo gli orari summenzionati e in presenza di un numero inf
 essere presente una sola persona, di regola, formata. In caso di emergenza deve sempre essere
 immediatamente raggiungibile una seconda persona dell’équipe educativa.
 b) Numero
-1Il rapporto numerico personale educativo/bambini presenti deve essere di:
+1
 Art. 15
+Il rapporto numerico personale educativo presente/bambini deve essere di (totale arrotondato
+per eccesso al prossimo numero intero):
 1 a 4 per bambini da 0 a 12 mesi;
 1 a 5 per bambini dai 13 ai 24 mesi;
 1 a 8 per bambini dai 2 ai 3 anni;
-1 a 12 per bambini dai 3 anni compiuti.
+1 a 12 per bambini dai 3 anni compiuti. 2)
 2Nel conteggio può essere computato, ogni due unità formate e con una frazione pari a 0.30 unità di
 personale, uno stagiaire o apprendista maggiorenni iscritti ad una scuola riconosciuta, che svolgono un
 periodo di formazione pratica di almeno 6 mesi a tempo pieno.
@@ -267,8 +267,8 @@ Art. 20
 disposizione dell’UFaG, all’atto della domanda di autorizzazione, tutti i dati necessari.
 2È obbligatoria un’adeguata copertura assicurativa di responsabilità civile per i danni cagionati dai bambini
 e dal personale.
-10. Carta dei servizi
 
+10. Carta dei servizi
 1Il nido dell’infanzia deve disporre di una carta dei servizi comunicata ai genitori, che permetta
 Art. 21
 loro di verificare direttamente il rispetto dei livelli di qualità e quantità delle prestazioni erogate.
@@ -277,7 +277,6 @@ a) la sintesi dei fini e principi fondamentali cui l’ente si ispira;
 b) l’informazione sulla struttura, sull’organizzazione e sulle prestazioni erogate;
 c) i fattori e livelli di qualità;
 d) le modalità di interazione dei genitori dell’utente con la struttura e le procedure di reclamo.
-
 II. Istanza
 1L’istanza di autorizzazione deve contenere tutte le informazioni previste dall’art. 14 OAMin.
 Art. 22
@@ -332,8 +331,8 @@ a) statuto;
 b) piano di finanziamento triennale;
 c)
 bilancio patrimoniale o bilancio di apertura e il rapporto di revisione relativi all’anno precedente,
-approvati dagli organi competenti previsti dallo statuto dell’ente;
 
+approvati dagli organi competenti previsti dallo statuto dell’ente;
 d) preventivo di spesa;
 e) lista attuale del numero e dell’età dei bambini ospitati;
 f) elenco aggiornato del personale, relativa qualifica e contratti di lavoro;
@@ -354,9 +353,10 @@ l’anno precedente.
 3Il sussidiamento cantonale e comunale dei nidi dell’infanzia non deve superare l’80% delle spese
 riconosciute di formazione, di aggiornamento e di supervisione, di materiale didattico e dei salari e degli
 oneri sociali del personale educativo.
-4La giornata di presenza ponderata è calcolata in base ad un tasso di occupazione stabilito annualmente
-dalla Divisione. Essa è computata a partire da un’occupazione minima di cinque ore. Un posto può produrre
-al massimo una giornata di presenza.
+4
+La giornata di presenza ponderata è calcolata in base ad un tasso di occupazione stabilito annualmente
+dalla Divisione. Essa è computata a partire da un’occupazione minima di quattro ore. Un posto può
+produrre al massimo una giornata di presenza.3)
 5I costi massimi riconosciuti relativi alle spese di formazione, di aggiornamento e di supervisione, del
 materiale didattico e ai salari del personale educativo nonché agli oneri sociali sono stabiliti tramite direttive
 della Divisione.
@@ -393,12 +393,13 @@ C. Impedimenti all’accoglimento diurno
 1Chi soggiace all’obbligo di annuncio deve soddisfare cumulativamente i seguenti presupposti e
 Art. 33
 quelli previsti dall’art. 5 OAMin:
-a) disporre di spazi differenziati e adeguati all’età e al numero dei minorenni;
 
+a)
 b)
 c)
 d)
 
+disporre di spazi differenziati e adeguati all’età e al numero dei minorenni;
 garantire adeguate condizioni igienico-sanitarie;
 disporre di arredamento e materiale didattico e ludico commisurato all’età dei minorenni accolti;
 disporre di adeguate misure di sicurezza secondo le indicazioni dell’Uﬃcio Svizzero per la prevenzione
@@ -463,12 +464,12 @@ riconosciuti, moltiplicati per l’aliquota (al massimo 40%).
 3I costi massimi riconosciuti relativi alle spese di formazione, di aggiornamento e di supervisione, del
 materiale didattico e ai salari nonché agli oneri sociali sono stabiliti tramite Direttive della Divisione.
 IV. Versamento
-Art. 39
 
 1Il sussidio versato a consuntivo corrisponde alle ore eﬀettive di accoglienza moltiplicate per il
-
+Art. 39
 contributo fisso orario, ritenuto che non può superare il contributo stabilito a preventivo.
 2L’UFaG può versare un adeguato acconto del sussidio.
+
 3. Centri che organizzano attività extrascolastiche
 A. Autorizzazione
 I. Obbligo
@@ -529,11 +530,12 @@ Art. 45
 retti da enti pubblici o privati che cumulativamente:
 a) sono autorizzati;
 b) dispongono di almeno 10 posti;
-c)
-dal lunedì al venerdì, esclusi i giorni festivi, rimangono aperti dalle ore 7:00 alle 19:00 al di fuori
 
+c)
+
+dal lunedì al venerdì, esclusi i giorni festivi, rimangono aperti dalle ore 7:00 alle 19:00 al di fuori
 dell’orario e del periodo scolastico;
-oﬀrono un servizio di refezione di qualità che soddisfa le norme igienico-sanitarie e le disposizioni in
+d) oﬀrono un servizio di refezione di qualità che soddisfa le norme igienico-sanitarie e le disposizioni in
 materia alimentare in vigore;
 e) presentano un piano di finanziamento di almeno tre anni e una situazione finanziaria sana;
 f) tengono conto degli interessi e delle esigenze delle famiglie;
@@ -541,8 +543,6 @@ g) hanno richiesto eventuali contributi previsti dalla legislazione federale in 
 h) presentano la documentazione completa richiesta dall’UFaG.
 2L’UFaG, in considerazione di esigenze e situazioni particolari, può eccezionalmente concedere deroghe ad
 uno o più dei suddetti requisiti.
-d)
-
 II. Istanza
 1L’istanza di sussidio per l’anno successivo deve essere presentata ogni anno entro il 15 ottobre
 Art. 46
@@ -597,7 +597,10 @@ Art. 50
 Sono riconosciuti i seguenti costi d’esercizio documentati:
 a) l’affitto del locale o dei locali adibiti all’attività;
 b) il materiale didattico e di consumo acquistato per le attività;
-c) i costi amministrativi necessari per l’organizzazione e la conduzione delle attività.
+
+c)
+
+i costi amministrativi necessari per l’organizzazione e la conduzione delle attività.
 
 Istanza
 1L’istanza per l’ottenimento dei contributi per l’anno successivo deve essere presentata ogni
@@ -659,13 +662,14 @@ Riconoscimento ai fini del sussidiamento
 Art. 57
 Per poter essere riconosciuti gli enti che oﬀrono prestazioni di servizio educativo devono
 rispettare, oltre alle condizioni poste dall’art. 26 della legge, i seguenti presupposti:
-a) intervenire secondo le modalità di cui all’art. 58;
 
+a)
 b)
 c)
 d)
 e)
 
+intervenire secondo le modalità di cui all’art. 58;
 presentare un piano delle prestazioni assicurate che deﬁnisce le categorie di utenti, gli obiettivi e le
 risorse necessarie per conseguirli;
 presentare un piano di finanziamento triennale e una situazione finanziaria sana;
@@ -726,12 +730,9 @@ mentre la designazione del coordinatore avviene di comune intesa.
 4A scadenze regolari il coordinatore veriﬁca l’andamento del progetto educativo rispetto agli obiettivi stabiliti
 e, se del caso, propone le modifiche necessarie secondo l’evoluzione delle circostanze.
 III. Convenzione
+
+1L’aﬃdamento di minorenni a terzi è oggetto di una convenzione scritta stipulata
 Art. 62
-
-1L’aﬃdamento
-
-di minorenni a terzi è oggetto di una convenzione scritta stipulata
-
 preventivamente tra il rappresentante legale del minorenne, l’autorità tutoria o giudiziaria da una parte e la
 famiglia affidataria o il Centro educativo dall’altra.
 2Tale convenzione disciplina i diritti e doveri delle parti e comprende in particolare:
@@ -746,8 +747,13 @@ d) chi prende le decisioni relative alla vita scolastica, alle prestazioni sanit
 alla frequentazione di attività extra-scolastiche e alle vacanze del minorenne;
 e) il disciplinamento delle relazioni personali;
 f) durata e possibilità di disdetta della convenzione stessa.
-3L’UFaM elabora una convenzione modello che viene messa a disposizione delle parti interessate e su
-richiesta collabora nella stipulazione della convenzione.
+3
+Quando l’esecuzione dell’aﬃdamento è urgente la stipulazione della convenzione deve avvenire entro un
+mese dall’affidamento.4)
+4
+L’UFaM elabora una convenzione modello che viene messa a disposizione delle parti interessate e su
+richiesta collabora nella stipulazione della convenzione.5)
+
 IV. Programma operativo
 Art. 63
 Entro tre mesi dall’aﬃdamento chi accoglie il minorenne elabora un programma operativo
@@ -791,12 +797,11 @@ Art. 67
 2L’anticipo di cui all’art. 24 della legge corrisponde agli importi di cui al cpv. 1 ed è versato dall’USSI,
 indipendentemente dal fatto che il collocamento sia stato deciso dal rappresentate legale del minorenne o
 da un’autorità tutoria o giudiziaria.
+
 2. Regresso
 a) Principio
-Art. 68
-
 1L’USSI è tenuto a far valere le pretese derivanti dall’obbligo di mantenimento previsto dal diritto
-
+Art. 68
 di famiglia e trasmesse all’ente pubblico, fatta eccezione per la parte che eccede le capacità ﬁnanziarie dei
 genitori.
 2Restano riservate le convenzioni internazionali e la legge federale del 24 giugno 1977 sulla competenza ad
@@ -855,10 +860,10 @@ Art. 76
 descrizione del posto.
 2Il Direttore e il personale devono essere idonei ai sensi dell’art. 15 OAMin.
 3Per quanto riguarda la formazione del Direttore e del personale e il numero di quest’ultimo fanno stato le
+
 disposizioni dell’Ordinanza federale sulle prestazioni della Confederazione nel campo dell’esecuzione e
 delle pene e delle misure del 29 ottobre 1986 (OPPM) e delle sue direttive.
 4Il centro educativo deve garantire una supervisione regolare al personale.
-
 c) Esigenze generali
 Art. 77
 Gli strumenti educativi e pedagogici a disposizione del centro educativo devono essere adeguati
@@ -919,10 +924,10 @@ b) il numero di posti riconosciuti;
 c) la durata del riconoscimento, che corrisponde alla durata del contratto di prestazione.
 2Il Centro educativo è tenuto a comunicare immediatamente all’UFaG ogni cambiamento inerente alle
 condizioni di riconoscimento.
+
 2. Sussidi per l’esercizio
 a) Determinazione del contributo globale
 aa) Costi
-
 1Possono rientrare nei costi computati ai ﬁni del calcolo del ﬁnanziamento degli enti solo i costi
 Art. 88
 funzionali al perseguimento dei provvedimenti di protezione attuati in ossequio delle disposizioni della legge
@@ -933,7 +938,6 @@ contratto di prestazione.
 ipotecari e gli ammortamenti ipotecari eﬀettivamente versati a terzi. Gli interessi ipotecari non possono
 essere superiori a quanto applicato dalla Banca dello Stato, mentre gli ammortamenti ﬁnanziari possono
 essere riconosciuti sino alla misura massima del 3% annuo sul valore iniziale.
-
 bb) Ricavi
 Art. 89
 Richiamato l’art. 31 lett. d) della legge, dei ricavi del Centro educativo computati per la
@@ -978,18 +982,18 @@ i requisiti previsti per i centri situati nel Cantone.
 2Se la legislazione dello Stato di sede prevede dei requisiti equivalenti a quelli cantonali, fa stato il
 riconoscimento di quell’autorità.
 4. Retta eccedente le capacità finanziarie dei genitori
-1La parte di retta che eccede le capacità ﬁnanziarie dei genitori è assunta dall’UFaG e versata al
+1
 Art. 94
-Centro educativo nell’ambito dell’adeguamento del contributo globale.
+La parte di retta che eccede le capacità ﬁnanziarie dei genitori è assunta dall'Uﬃcio del
+sostegno sociale e dell’inserimento e versata al Centro educativo.6)
 2Laddove il contributo al mantenimento a carico dei genitori non è ancora stato determinato mediante
 convenzione o sentenza o laddove s’intende ottenere una modiﬁca di tale importo l’UFaM accompagna i
 genitori nella procedura volta a stabilire il contributo di mantenimento a loro carico calcolato dall’USSI e
+
 cerca di far sottoscrivere agli obbligati un accordo circa l’ammontare dello stesso.
 3Se ciò non fosse possibile, l’USSI intenta la relativa azione civile dinnanzi all’autorità giudiziaria
 competente.
-
 4L’USSI può delegare a terzi le azioni di ricupero.
-
 Determinazione dell’importo a carico dei genitori
 Art. 95
 Si applica per analogia l’art. 70.
@@ -1045,10 +1049,10 @@ Il sussidiamento cantonale e comunale a favore delle prestazioni di coordinament
 di cui all’art. 7 cpv. 1 lett. b) della legge non deve superare il 90% delle spese riconosciute.
 TITOLO IV
 Disposizioni comuni relative al sussidiamento
+
 A. Costruzione
 I. Acquisto di terreni e di edifici
 1. Proposta preliminare
-
 1Prima di avviare la procedura di acquisto di terreni o di ediﬁci deve essere trasmessa al
 Art. 102
 Dipartimento una proposta preliminare con una relazione che ne indichi la zona di influenza e la tipologia.
@@ -1062,7 +1066,6 @@ d) estratto del registro fondiario;
 e) costo del sedime o dell’edificio;
 f) piano preliminare di finanziamento dell’acquisto;
 g) statuto o indicazioni sulla forma giuridica che si intende dare all’ente che gestirà la struttura.
-
 2. Documentazione
 Art. 103
 Ottenuto dal Dipartimento l’autorizzazione preliminare all’acquisto, l’ente promotore che intende
@@ -1110,19 +1113,18 @@ dalla concessione, ordina la restituzione del sussidio dedotto il 5% per ogni an
 B. Sussidi per l’esercizio
 I. Procedura
 1. Istanza e termini
+
 1Laddove il presente regolamento non prevede disposizioni particolari, l’UFaG o l’Uﬃcio degli
 Art. 109
 invalidi nel caso di minorenni invalidi stabiliscono le modalità di presentazione dell’istanza di riconoscimento
 o di sussidiamento e la documentazione necessaria, che va presentata:
-
-a)
-
-entro il 15 di ottobre per i dati necessari per la determinazione del contributo globale o dei contributi
+a) entro il 15 di ottobre per i dati necessari per la determinazione del contributo globale o dei contributi
 fissi dell’anno successivo;
 b) entro il 31 marzo per i dati necessari all’adeguamento dei contributi erogati.
 2I termini stabiliti dal presente regolamento sono perentori.
 3La restituzione in intero contro il lasso dei termini è data per i motivi e nel termine previsti dalla procedura
 civile.
+
 2. Decisione
 Art. 110
 Contro le decisioni di riconoscimento e di sussidiamento può essere interposto reclamo ai sensi
@@ -1170,29 +1172,34 @@ del personale dei nidi dell’infanzia deve essere raggiunta gradualmente entro 
 del presente regolamento.
 Contributi comunali al sussidiamento
 di cui all’art. 30 della legge
+1
 Art. 119
 I contributi comunali di cui all’art. 30 della legge, dedotti gli eventuali sconti, vengono riscossi
 per la prima volta nel 2007 per quello stesso anno, mentre si rinuncia alla riscossione dei contributi relativi
 all’anno di competenza 2006.
+2
+Fino al 1° gennaio 2008 tali contributi non comprendono la partecipazione ﬁnanziaria ai collocamenti di
+minorenni invalidi, che viene calcolata in virtù delle disposizioni previgenti.7)
+
 Carte dei servizi
 Art. 120 La Carta dei servizi deve essere adottata:
 a) entro un anno dall’entrata in vigore del regolamento per i nidi dell’infanzia;
 b) entro due anni per gli altri enti.
-
 Affidamento di minorenni a terzi
 1Gli aﬃdamenti di minorenni a terzi in corso al momento dell’entrata in vigore del regolamento
 Art. 121
 continuano ad essere seguiti dai servizi cantonali ed enti pubblici o privati designati in virtù delle
 disposizioni previgenti.
-2Le procedure relative agli aﬃdamenti di minorenni a terzi, le disposizioni relative all’anticipo delle rette e
+2
+Le procedure relative agli aﬃdamenti di minorenni a terzi, le disposizioni relative all’anticipo delle rette e
 dei compensi, e quelle relative all’assunzione da parte dello Stato dei costi di mantenimento eccedenti le
 capacità finanziarie dei genitori previste dal presente regolamento entrano in vigore:
-a) per gli affidi familiari il 1. settembre 2006;
-b) per i nuovi collocamenti nei centri educativi il 1. settembre 2006;
-c) per i collocamenti in corso nei centri educativi gradualmente a partire dal 1. settembre 2006 ed entro il
-1. settembre 2007;
-d) per i collocamenti nei centri per invalidi minorenni il 1. gennaio 2008.
-Sino a quel momento si applicano le disposizioni previgenti.
+a) per gli affidi familiari il 1° gennaio 2007;
+b) per i nuovi collocamenti nei centri educativi il 1° gennaio 2007;
+c) per i collocamenti in corso nei centri educativi gradualmente a partire dal 1° gennaio 2007 ed entro il 1°
+settembre 2007;
+d) per i collocamenti nei centri per invalidi minorenni il 1° gennaio 2008.
+Sino a quel momento si applicano le disposizioni previgenti. 8)
 Disposizioni abrogative
 Art. 122
 Con l’entrata in vigore del presente regolamento sono abrogati il regolamento concernente le
@@ -1205,3 +1212,36 @@ Il presente regolamento è pubblicato sul Bollettino uﬃciale delle leggi e deg
 entra in vigore il 1. gennaio 2006.
 
 Pubblicato nel BU 2005, 457.
+
+Note:
+1)
+
+Lett. modificata dal R 14.6.2006; in vigore dal 20.6.2006 - BU 2006, 191.
+
+2)
+
+Cpv. modificato dal R 14.6.2006; in vigore dal 20.6.2006 - BU 2006, 191.
+
+3)
+
+Cpv. modificato dal R 14.6.2006; in vigore dal 20.6.2006 - BU 2006, 191.
+
+4)
+
+Cpv. modificato dal R 14.6.2006; in vigore dal 20.6.2006 - BU 2006, 191.
+
+5)
+
+Cpv. introdotto dal R 14.6.2006; in vigore dal 20.6.2006 - BU 2006, 191.
+
+6)
+
+Cpv. modificato dal R 14.6.2006; in vigore dal 20.6.2006 - BU 2006, 191.
+
+7)
+
+Cpv. introdotto dal R 14.6.2006; in vigore dal 20.6.2006 - BU 2006, 191.
+
+8)
+
+Cpv. modificato dal R 14.6.2006; in vigore dal 20.6.2006 - BU 2006, 191.
