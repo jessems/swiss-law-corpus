@@ -4,31 +4,31 @@ sr: "0.211.221.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232"
 title: "Convenzione europea del 15 ottobre 1975 sullo statuto giuridico dei figli nati fuori matrimonio"
 lang: "it"
-version: "2003-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232/20030620/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1232_1232_1232-20030620-it-pdf-a.pdf"
+version: "2006-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232/20060620/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1232_1232_1232-20060620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione 1
 
-Convenzione europea sullo statuto giuridico
-dei figli nati fuori matrimonio
-
 0.211.221.131
 
+Convenzione europea sullo statuto giuridico
+dei figli nati fuori matrimonio
 Conchiusa a Strasburgo il 15 ottobre 1975
 Approvata dall’Assemblea federale l’8 marzo 19782
 Istrumento di ratificazione depositato dalla Svizzera il 10 maggio 1978
 Entrata in vigore per la Svizzera l’11 agosto 1978
 
-(Stato 12 agosto 2003)
+(Stato 8 agosto 2006)
 
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
 Considerato che lo scopo del Consiglio d’Europa è di attuare una più stretta unione
 tra i suoi Membri, segnatamente favorendo l’adozione di norme comuni nel campo
 giuridico;
-Costatato che in un gran numero di Stati membri sono stati compiuti sforzi per migliorare lo statuto giuridico dei figli nati fuori matrimonio riducendo le differenze tra
-lo statuto giuridico di questi figli e quello dei figli nati nel matrimonio, differenze
+Costatato che in un gran numero di Stati membri sono stati compiuti sforzi per
+migliorare lo statuto giuridico dei figli nati fuori matrimonio riducendo le differenze
+tra lo statuto giuridico di questi figli e quello dei figli nati nel matrimonio, differenze
 che sfavoriscono i primi sul piano giuridico e sociale;
 Considerato che in questo campo esistono ancora vaste disparità nelle legislazioni
 degli Stati membri;
@@ -38,7 +38,6 @@ Considerato tuttavia che è necessario procedere in tappe successive per quegli 
 che ritengono di non essere in grado di accettare immediatamente certe regole della
 presente Convenzione,
 Hanno convenuto quanto segue:
-
 Art. 1
 Ogni Parte Contraente si impegna a garantire la conformità della propria legislazione
 con le disposizioni della presente Convenzione e a notificare al Segretario Generale
@@ -49,7 +48,8 @@ della nascita.
 
 RU 1978 1232; FF 1977 II 1353
 1
-Il testo originale francese è pubblicato sotto lo stesso numero dell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero dell’ediz. franc. della
+presente Raccolta.
 2
 RU 1978 1231
 
@@ -111,7 +111,8 @@ Art. 12
 1. Il Comitato dei Ministri del Consiglio d’Europa, dopo l’entrata in vigore della
 presente Convenzione, potrà invitare ad aderirvi gli Stati non partecipi del Consiglio.
 2. L’adesione è attuata mediante il deposito, presso il Segretario Generale del
-Consiglio d’Europa, d’uno strumento d’adesione che avrà effetto tre mesi dopo essere stato depositato.
+Consiglio d’Europa, d’uno strumento d’adesione che avrà effetto tre mesi dopo
+essere stato depositato.
 Art. 13
 1. Ogni Stato può, all’atto della firma o del deposito dello strumento di ratificazione, d’accettazione, d’approvazione o d’adesione, designare il o i territori cui
 s’applica la presente Convenzione.
@@ -129,6 +130,7 @@ riserve al massimo circa i disposti degli articoli 2 a 10.
 Riserve generali non sono permesse; ciascuna riserva deve vertere su una sola disposizione.
 2. Ogni riserva ha effetto durante cinque anni a contare dall’entrata in vigore, per la
 Parte in questione, della presente Convenzione. La riserva potrà venir rinnovata, di
+
 3
 
 0.211.221.131
@@ -154,8 +156,7 @@ ogni firma;
 
 b)
 
-ogni deposito di strumento di ratificazione, accettazione, approvazione o
-adesione;
+ogni deposito di strumento di ratificazione, accettazione, approvazione o adesione;
 
 c)
 
@@ -199,7 +200,7 @@ Statuto giuridico dei figli nati fuori matrimonio – Convenzione europea
 
 0.211.221.131
 
-Campo di applicazione dell’accordo il 20 giugno 2003
+Campo d'applicazione il 20 giugno 20064
 Stati partecipanti
 
 Ratifica
@@ -212,6 +213,7 @@ Danimarca*
 Georgia
 Grecia
 Irlanda
+Lettonia
 Liechtenstein*
 Lituania
 Lussemburgo*
@@ -220,8 +222,7 @@ Moldova*
 Norvegia
 Polonia*
 Portogallo
-Regno Unito
-Isola di Man*
+Regno Unito*
 Repubblica Ceca*
 Romania*
 Svezia
@@ -234,6 +235,7 @@ Svizzera
 30 aprile
 15 giugno
 5 ottobre
+1° luglio
 17 aprile
 17 aprile
 1° aprile
@@ -243,6 +245,12 @@ Svizzera
 21 giugno
 7 maggio
 24 febbraio
+7 marzo
+30 novembre
+8 giugno
+10 maggio
+
+Entrata in vigore
 
 1980
 2000 A
@@ -251,6 +259,7 @@ Svizzera
 2002
 1988
 1988
+2003
 1997
 1997
 1982
@@ -260,20 +269,10 @@ Svizzera
 1996
 1982
 1981
-
-7 marzo
-30 novembre
-8 giugno
-10 maggio
-
 2001
 1992 A
 1976
 1978
-
-*
-
-Entrata in vigore
 
 29 agosto
 29 giugno
@@ -282,6 +281,7 @@ Entrata in vigore
 31 luglio
 16 settembre
 6 gennaio
+2 ottobre
 18 luglio
 18 luglio
 2 luglio
@@ -291,7 +291,6 @@ Entrata in vigore
 22 settembre
 8 agosto
 25 maggio
-1° gennaio
 8 giugno
 1° marzo
 11 agosto
@@ -304,6 +303,7 @@ Entrata in vigore
 2002
 1988
 1989
+2003
 1997
 1997
 1982
@@ -313,16 +313,23 @@ Entrata in vigore
 1996
 1982
 1981
-1986
 2001
 1993
 1978
 1978
 
+*
+
+Riserve e dichiarazioni.
 Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si possono
 consultare sul sito Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
-3003 Berna.
+http://conventions.coe.int/treaty/FR/cadreprincipal od ottenere presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+
+4
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 5
 

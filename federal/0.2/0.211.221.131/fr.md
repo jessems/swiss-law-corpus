@@ -4,25 +4,24 @@ sr: "0.211.221.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232"
 title: "Convention européenne du 15 octobre 1975 sur le statut juridique des enfants nés hors mariage"
 lang: "fr"
-version: "2003-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232/20030620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1232_1232_1232-20030620-fr-pdf-a.pdf"
+version: "2006-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1232_1232_1232/20060620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1232_1232_1232-20060620-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Texte original
 
+0.211.221.131
+
 Convention européenne
 sur le statut juridique
 des enfants nés hors mariage
-
-0.211.221.131
-
 Conclue à Strasbourg le 15 octobre 1975
 Approuvée par l’Assemblée fédérale le 8 mars 19781
 Instrument de ratification déposé par la Suisse le 10 mai 1978
 Entrée en vigueur pour la Suisse le 11 août 1978
 
-(Etat le 12 août 2003)
+(Etat le 8 août 2006)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
@@ -37,7 +36,6 @@ l’établissement de certaines règles communes concernant leur statut juridiqu
 Considérant cependant qu’il est nécessaire d’aménager des étapes progressives pour
 ceux des Etats qui estiment ne pas être en mesure d’adopter immédiatement certaines des règles de la présente Convention,
 Sont convenus de ce qui suit:
-
 Art. 1
 Chaque Partie Contractante s’engage à assurer la conformité de sa législation aux
 dispositions de la présente Convention et à notifier au Secrétaire Général du Conseil
@@ -45,7 +43,6 @@ de l’Europe les mesures prises à cette fin.
 Art. 2
 La filiation maternelle de tout enfant né hors mariage est établie du seul fait de la
 naissance de l’enfant.
-
 RO 1978 1232; FF 1977 II 1485
 1
 RO 1978 1231
@@ -62,17 +59,17 @@ par reconnaissance volontaire ou par décision juridictionnelle.
 Art. 4
 La reconnaissance volontaire de paternité ne peut faire l’objet d’une opposition ou
 d’une contestation, lorsque ces procédures sont prévues par la législation interne,
-que dans le cas où la personne qui veut reconnaître ou qui a reconnu l’enfant n’en
-est pas biologiquement le père.
+que dans le cas où la personne qui veut reconnaître ou qui a reconnu l’enfant n’en est
+pas biologiquement le père.
 Art. 5
 Dans les actions relatives à la filiation paternelle, les preuves scientifiques susceptibles d’établir ou d’écarter la paternité doivent être admises.
 Art. 6
 1. Les père et mère d’un enfant né hors mariage ont la même obligation d’entretien
 à l’égard de cet enfant que celle qui existe à l’égard de l’enfant né dans le mariage.
-2. Lorsque l’obligation d’entretien d’un enfant né dans le mariage incombe à certains membres de la famille du père ou de la mère, l’enfant né hors mariage bénéficie
-également de cette obligation.
+2. Lorsque l’obligation d’entretien d’un enfant né dans le mariage incombe à certains membres de la famille du père ou de la mère, l’enfant né hors mariage bénéficie également de cette obligation.
 Art. 7
-1. Lorsque la filiation d’un enfant né hors mariage est établie à l’égard des deux parents, l’autorité parentale ne peut être attribuée de plein droit au père seul.
+1. Lorsque la filiation d’un enfant né hors mariage est établie à l’égard des deux
+parents, l’autorité parentale ne peut être attribuée de plein droit au père seul.
 2. L’autorité parentale doit pouvoir être transférée; les cas de transfert relèvent de la
 législation interne.
 Art. 8
@@ -197,11 +194,13 @@ Fait à Strasbourg, le 15 octobre 1975, en français et en anglais, les deux tex
 copie certifiée conforme à chacun des Etats signataires et adhérents.
 (Suivent les signatures)
 
-Champ d’application la convention le 20 juin 2003
+Champ d'application le 20 juin 20062
 Etats parties
 
 Ratification
 Adhésion (A)
+
+Entrée en vigueur
 
 Autriche*
 Azerbaïdjan
@@ -210,18 +209,19 @@ Danemark*
 Géorgie
 Grèce
 Irlande
+Lettonie
 Liechtenstein*
-Lituanie
 Luxembourg*
+Lituanie
 Macédoine*
 Moldova*
 Norvège
 Pologne*
 Portugal
+République tchèque*
 Roumanie*
 Royaume-Uni*
-Ile de Man*
-République tchèque*
+Ile de Man
 Suède
 Suisse
 
@@ -232,16 +232,17 @@ Suisse
 30 avril
 15 juin
 5 octobre
-17 avril
+1er juillet
 17 avril
 1er avril
+17 avril
 29 novembre
 14 mars
 19 août
 21 juin
 7 mai
+7 mars
 30 novembre
-24 février
 
 1980
 2000 A
@@ -250,28 +251,17 @@ Suisse
 2002
 1988
 1988
-1997
+2003
 1997
 1982
+1997
 2002
 2002
 1976
 1996
 1982
-1992 A
-1981
-
-7 mars
-8 juin
-10 mai
-
 2001
-1976
-1978
-
-*
-
-Entrée en vigueur
+1992 A
 
 29 août
 29 juin
@@ -280,20 +270,17 @@ Entrée en vigueur
 31 juillet
 16 septembre
 6 janvier
-18 juillet
+2 octobre
 18 juillet
 2 juillet
+18 juillet
 1er mars
 15 juin
 11 août
 22 septembre
 8 août
-1er mars
-25 mai
-1er janvier
 8 juin
-11 août
-11 août
+1er mars
 
 1980
 2000
@@ -302,25 +289,43 @@ Entrée en vigueur
 2002
 1988
 1989
-1997
+2003
 1997
 1982
+1997
 2003
 2002
 1978
 1996
 1982
-1993
-1981
-1986
 2001
+1993
+
+8 juin
+10 mai
+
+1976
+1978
+
+1er janvier
+11 août
+11 août
+
+1986
 1978
 1978
+
+*
 
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
 pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
+
+2
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 5
 
