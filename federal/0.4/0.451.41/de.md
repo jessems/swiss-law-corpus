@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Übereinkommen vom 23. November 1972 zum Schutz des Kultur- und Naturgutes der Welt"
 lang: "de"
-version: "2004-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20040609/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20040609-de-pdf-a.pdf"
+version: "2006-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20060621/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20060621-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19752
 Schweizerische Ratifikationsurkunde hinterlegt am 17. September 1975
 In Kraft getreten für die Schweiz am 17. Dezember 1975
 
-(Stand am 24. August 2004)
+(Stand am 15. August 2006)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur, die vom 17. Oktober bis 21. November 1972 in Paris zu
@@ -43,9 +43,6 @@ es gehört, für alle Völker der Welt zukommt;
 in der Erwägung, dass Teile des Kultur- und Naturgutes von aussergewöhnlicher
 Bedeutung sind und daher als Bestandteil des Welterbes der ganzen Menschheit
 erhalten werden müssen;
-in der Erwägung, dass es angesichts der Grösse und Schwere der drohenden neuen
-Gefahren Aufgabe der internationalen Staatengemeinschaft als Gesamtheit ist, sich
-am Schutz des Kultur- und Naturgutes von aussergewöhnlichem universellem Wert
 
 AS 1975 2223; BBl 1974 II 549
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
@@ -60,6 +57,9 @@ Art. 1 Abs. 1 des BB vom 19. Juni 1975 (SR 451.41)
 
 Natur- und Heimatschutz
 
+in der Erwägung, dass es angesichts der Grösse und Schwere der drohenden neuen
+Gefahren Aufgabe der internationalen Staatengemeinschaft als Gesamtheit ist, sich
+am Schutz des Kultur- und Naturgutes von aussergewöhnlichem universellem Wert
 zu beteiligen, indem sie eine gemeinschaftliche Unterstützung gewährt, welche die
 Massnahmen des betreffenden Staates zwar nicht ersetzt, jedoch wirksam ergänzt;
 in der Erwägung, dass es zu diesem Zweck erforderlich ist, neue Bestimmungen in
@@ -87,7 +87,6 @@ Im Sinne dieses Übereinkommens gelten als «Naturgut»:
 – Teile der Natur, die aus physikalischen und biologischen Formationen oder
 Formationsgruppen bestehen, die in ästhetischer oder wissenschaftlicher Hinsicht von aussergewöhnlichem universellem Wert sind;
 – geologische und physiographische Formationen und genau abgegrenzte Gebiete, die den Lebensraum bedrohter Tier- und Pflanzenarten bilden, die in wissenschaftlicher Hinsicht oder im Hinblick auf ihre Erhaltung von aussergewöhnlichem universellem Wert sind;
-
 2
 
 Schutz des Kultur- und Naturgutes der Welt
@@ -175,7 +174,7 @@ Eigenschaft an den Sitzungen des Komitees teil.
 Art. 9
 1. Die Amtszeit der Mitgliedstaaten des Komitees für das Erbe der Welt beginnt mit
 Ablauf der ordentlichen Tagung der Generalkonferenz, auf der sie gewählt wurden,
-und endet mit Ablauf der dritten darauffolgenden ordentlichen Tagung.
+und endet mit Ablauf der dritten darauf folgenden ordentlichen Tagung.
 2. Die Amtszeit eines Drittels der bei der ersten Wahl bestellten Mitglieder endet
 jedoch mit Ablauf der ersten ordentlichen Tagung der Generalkonferenz nach der
 Tagung, auf der sie gewählt wurden; die Amtszeit eines weiteren Drittels der zur
@@ -406,17 +405,16 @@ Schutz des Kultur- und Naturgutes der Welt
 (c) Ausbildung von Personal und Fachkräften aller Ebenen auf dem Gebiet der
 Identifizierung, des Schutzes, der Erhaltung, der Erschliessung und der Wiederherstellung des Kultur- und Naturgutes;
 (d) Lieferung von Ausrüstungsgegenständen, die der betreffende Staat nicht besitzt oder nicht erwerben kann;
-(e) Darlehen mit niedrigem Zinssatz oder zinslose Darlehen, die langfristig
-zurückgezahlt werden können;
+(e) Darlehen mit niedrigem Zinssatz oder zinslose Darlehen, die langfristig zurückgezahlt werden können;
 (f) in Ausnahmefällen und aus besonderen Gründen Gewährung nicht rückzahlbarer Zuschüsse.
 Art. 23
 Das Komitee für das Erbe der Welt kann auch internationale Unterstützung für
 nationale oder regionale Zentren zur Ausbildung von Personal und Fachkräften aller
 Ebenen auf dem Gebiet der Identifizierung, des Schutzes, der Erhaltung, der Erschliessung und der Wiederherstellung des Kultur- und Naturgutes gewähren.
 Art. 24
-Einer grossangelegten internationalen Unterstützung müssen eingehende wissenschaftliche, wirtschaftliche und technische Untersuchungen vorausgehen. Diesen
+Einer gross angelegten internationalen Unterstützung müssen eingehende wissenschaftliche, wirtschaftliche und technische Untersuchungen vorausgehen. Diesen
 Untersuchungen müssen die fortschrittlichsten Verfahren für Schutz, Erhaltung,
-Erschliessung und Wiederherstellung des Natur- und Kulturgutes zugrundeliegen;
+Erschliessung und Wiederherstellung des Natur- und Kulturgutes zugrunde liegen;
 sie müssen den Zielen dieses Übereinkommens entsprechen. Die Untersuchungen
 müssen auch Mittel und Wege erkunden, die in dem betreffenden Staat vorhandenen
 Hilfsquellen rationell zu nutzen.
@@ -491,8 +489,6 @@ Durchführung in die Zuständigkeit des Bundes- oder Zentral-Gesetzgebungsorgans
 Durchführung in die Zuständigkeit eines einzelnen Gliedstaats, eines Landes, einer Provinz oder eines Kantons füllt, die nicht durch das Verfassungssystem des Bundes verpflichtet sind, gesetzgeberische Massnahmen zu treffen, unterrichtet die Bundesregierung die zuständigen Stellen dieser Staaten,
 Länder, Provinzen oder Kantone von den genannten Bestimmungen und
 empfiehlt ihnen ihre Annahme.
-Art. 35
-1. Jeder Vertragsstaat dieses Übereinkommens kann dieses kündigen.
 
 13
 
@@ -500,6 +496,8 @@ Art. 35
 
 Natur- und Heimatschutz
 
+Art. 35
+1. Jeder Vertragsstaat dieses Übereinkommens kann dieses kündigen.
 2. Die Kündigung wird durch eine Urkunde notifiziert, die beim Generaldirektor der
 Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur hinterlegt wird.
 3. Die Kündigung wird zwölf Monate nach Eingang der Kündigungsurkunde wirksam. Sie lässt die finanziellen Verpflichtungen des kündigenden Staates bis zu dem
@@ -520,7 +518,18 @@ oder zum Beitritt auf.
 Art. 38
 Auf Ersuchen des Generaldirektors der Organisation der Vereinten Nationen für
 Erziehung, Wissenschaft und Kultur wird dieses Übereinkommen nach Artikel 102
-der Charta der Vereinten Nationen beim Sekretariat der Vereinten Nationen registriert.
+der Charta der Vereinten Nationen3 beim Sekretariat der Vereinten Nationen registriert.
+
+3
+
+14
+
+SR 0.120
+
+Schutz des Kultur- und Naturgutes der Welt
+
+0.451.41
+
 Geschehen zu Paris am dreiundzwanzigsten November 1972 in zwei authentischen
 Ausfertigungen, die mit den Unterschriften des Präsidenten der 17. Tagung der
 Generalkonferenz und des Generaldirektors der Organisation der Vereinten Nationen
@@ -530,21 +539,24 @@ Nationen werden beglaubigte Abschriften übermittelt.
 Der Präsident der Generalkonferenz:
 Toru Haguiwara
 
-14
-
 Der Generaldirektor:
 René Maheu
 
+15
+
 0.451.41
 
-Schutz des Kultur- und Naturgutes der Welt
+Natur- und Heimatschutz
 
-Geltungsbereich des Übereinkommens am 9. Juni 2004
+Geltungsbereich am 21. Juni 20064
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -566,215 +578,177 @@ Belize
 Benin
 Bhutan
 Bolivien
-Brasilien
 Bosnien und Herzegowina
 Botsuana
-Bulgarien*
+Brasilien
+Bulgariena
 Burkina Faso
 Burundi
 Chile
 China
-Hongkonga
-Macaub
+Hongkongb
+Macauc
 Costa Rica
 Côte d'Ivoire
-Dänemark*
-Deutschland*
+Dänemarka
+Deutschlanda
 Dominica
 Dominikanische Republik
 Ecuador
-El Salvador
-Eritrea
-Estland
-Fidschi
-Finnland
 
 20. März
+1979
 7. Februar
+1974
 10. Juli
-24. Juni
-7. November
-1. November
-23. August
-5. September
-16. Dezember
-6. Juli
-22. August
-28. Mai
-3. August
-9. April
-12. Oktober
-24. Juli
-6. November
-14. Juni
-17. Oktober
-4. Oktober
-1. September
-12. Juli
-23. November
-7. März
-2. April
-19. Mai
-20. Februar
-12. Dezember
-9. Juni
-11. Oktober
-23. August
-9. Januar
-25. Juli
-23. August
-4. April
-12. Februar
-16. Juni
-8. Oktober
-24. Oktober
-27. Oktober
-21. November
-4. März
-
-In-Kraft-Treten
-
-1979
-1974
 1989
+24. Juni
 1974
-1991
-1983
+7. November 1991
+1. November 1983
+23. August
 1978
-1993 N
-1993
+5. September 1993 N
+16. Dezember 1993
+6. Juli
 1977
+22. August
 1974
+28. Mai
 1991
+3. August
 1983
+9. April
 2002
-1988
+12. Oktober 1988
+24. Juli
 1996
-1990
+6. November 1990
+14. Juni
 1982
-2001
+17. Oktober 2001
+4. Oktober
 1976
-1977
+12. Juli
 1993 N
-1998
+23. November 1998
+1. September 1977
+7. März
 1974
+2. April
 1987
+19. Mai
 1982
+20. Februar
 1980
-1985
+12. Dezember 1985
+9. Juni
 1997
+11. Oktober
 1999
+23. August
 1977
+9. Januar
 1981
+25. Juli
 1979
+23. August
 1976
+4. April
 1995
+12. Februar
 1985
+16. Juni
 1975
-1991
-2001
-1995
-1990
-1987
 
 20. Juni
-17. Dezember
+1979
+17. Dezember 1975
 10. Oktober
-17. Dezember
+1989
+17. Dezember 1975
 7. Februar
+1992
 1. Februar
-23. November
-21. Dezember
-16. März
-6. Oktober
-17. Dezember
-28. August
-3. November
-9. Juli
-12. Januar
-24. Oktober
-6. Februar
-14. September
-17. Januar
-4. Januar
-1. Dezember
-6. März
-23. Februar
-17. Dezember
-2. Juli
-19. August
-20. Mai
-12. März
-1. Juli
-20. Dezember
-23. November
-9. April
-25. Oktober
-23. November
-4. Juli
-12. Mai
-17. Dezember
-8. Januar
-24. Januar
-27. Januar
-21. Februar
-4. Juni
-
-1979
-1975
-1989
-1975
-1992
 1984
-1978
-1991
+23. November 1978
+21. Dezember 1991
+16. März
 1994
+6. Oktober
 1977
-1975
+17. Dezember 1975
+28. August
 1991
-1983
+3. November 1983
+9. Juli
 2002
+12. Januar
 1989
+24. Oktober
 1996
+6. Februar
 1991
-1982
+14. September 1982
+17. Januar
 2002
+4. Januar
 1977
-1977
+6. März
 1992
+23. Februar
 1999
-1975
+1. Dezember 1977
+17. Dezember 1975
+2. Juli
 1987
+19. August
 1982
+20. Mai
 1980
+12. März
 1986
+1. Juli
 1997
-1999
-1977
+20. Dezember 1999
+23. November 1977
+9. April
 1981
+25. Oktober
 1979
-1976
+23. November 1976
+4. Juli
 1995
+12. Mai
 1985
-1975
-1992
-2002
-1996
-1991
-1987
-15
+17. Dezember 1975
+
+4
+
+16
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 0.451.41
 
-Natur- und Heimatschutz
+Schutz des Kultur- und Naturgutes der Welt
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-Frankreich*
+Inkrafttreten
+
+El Salvador
+Eritrea
+Estland
+Fidschi
+Finnland
+Frankreicha
 Gabun
 Gambia
 Georgien
@@ -783,9 +757,10 @@ Grenada
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
-Heiliger Stuhl*
+Heiliger Stuhla
 Honduras
 Indien
 Indonesien
@@ -802,7 +777,7 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
-Kap Verde*
+Kap Verdea
 Kasachstan
 Katar
 Kenia
@@ -810,109 +785,83 @@ Kirgisistan
 Kolumbien
 Komoren
 Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Süd-)
-Kroatien
-Kuba
-Kuwait
-Laos
-Lettland
-Libanon
 
+8. Oktober
+1991
+24. Oktober
+2001
+27. Oktober
+1995
+21. November 1990
+4. März
+1987
 27. Juni
-30. Dezember
+1975
+30. Dezember 1986
 1. Juli
-4. November
+1987
+4. November 1992 N
 4. Juli
+1975
 13. August
-17. Juli
-16. Januar
-18. März
-20. Juni
-18. Januar
-7. Oktober
-8. Juni
-14. November
-6. Juli
-5. März
-26. Februar
-16. September
-19. Dezember
-6. Oktober
-23. Juni
-14. Juni
-30. Juni
-7. Oktober
-5. Mai
-28. November
-7. Dezember
-23. Juli
-28. April
-29. April
-12. September
-5. Juni
-3. Juli
-24. Mai
-27. September
-10. Dezember
-23. September
-14. September
-6. Juli
-24. März
-6. Juni
-20. März
-10. Januar
-3. Februar
-
-16
-
-In-Kraft-Treten
-
-1975
-1986
-1987
-1992 N
-1975
 1998
+17. Juli
 1981
+16. Januar
 1979
+18. März
 1979
+28. Januar
+2006 B
+20. Juni
 1977
+18. Januar
 1980
-1982 B
+7. Oktober 1982 B
+8. Juni
 1979
-1977
+14. November 1977
+6. Juli
 1989
+5. März
 1974
+26. Februar
 1975
-1991
-1995
-1999
+16. September 1991
+19. Dezember 1995
+6. Oktober 1999
+23. Juni
 1978
+14. Juni
 1983
+30. Juni
 1992
-1980
+7. Oktober 1980
+5. Mai
 1975
-1991
-1982
+28. November 1991
+7. Dezember 1982
+23. Juli
 1976
+28. April
 1988
+29. April
 1994
-1984 B
+12. September 1984 B
+5. Juni
 1991
+3. Juli
 1995
+24. Mai
 1983
-2000
-1987
-1974
-1988
-1992 N
-1981
-2002
-1987
-1995
-1983
+27. September 2000
+10. Dezember 1987
 
+8. Januar
+24. Januar
+27. Januar
+21. Februar
+4. Juni
 17. Dezember
 30. März
 1. Oktober
@@ -922,6 +871,7 @@ In-Kraft-Treten
 17. Oktober
 16. April
 18. Juni
+28. April
 20. September
 18. April
 7. Januar
@@ -949,15 +899,12 @@ In-Kraft-Treten
 24. August
 27. Dezember
 10. März
-17. Dezember
-14. Dezember
-8. Oktober
-24. Juni
-6. September
-20. Juni
-10. April
-3. Mai
 
+1992
+2002
+1996
+1991
+1987
 1975
 1987
 1987
@@ -967,6 +914,7 @@ In-Kraft-Treten
 1981
 1979
 1979
+2006
 1977
 1980
 1983
@@ -994,25 +942,31 @@ In-Kraft-Treten
 1983
 2000
 1988
-1975
-1988
-1991
-1981
-2002
-1987
-1995
-1983
+
+17
 
 0.451.41
 
-Schutz des Kultur- und Naturgutes der Welt
+Natur- und Heimatschutz
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Kongo (Kinshasa)
+Korea (Süd-)
+Kroatien
+Kuba
+Kuwait
+Laos
+Lesotho
+Lettland
+Libanon
 Liberia
 Libyen
 Litauen
@@ -1030,15 +984,15 @@ Mauritius
 Mazedonien
 Mexiko
 Mikronesien
-Moldauc
+Moldaua
 Monaco
 Mongolei
 Mosambik
 Myanmar
 Namibia
 Nepal
-Neuseeland*
-Cook-Inseln*
+Neuseelanda
+Cook-Inselna
 Nicaragua
 Niederlande
 Aruba
@@ -1046,110 +1000,87 @@ Niederländische Antillen
 Niger
 Nigeria
 Niue
-Norwegen
-Oman*
-Österreich
-Pakistan
-Palau
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen
 
-28. März
-13. Oktober
-31. März
-28. September
-19. Juli
-5. Januar
-7. Dezember
-22. Mai
-5. April
-14. Oktober
-28. Oktober
-24. April
-2. März
-19. September
-30. April
-23. Februar
-22. Juli
-23. September
-7. November
-2. Februar
-27. November
-29. April
-6. April
-20. Juni
-22. November
-22. November
-17. Dezember
-26. August
-22. März
-26. August
-23. Dezember
-23. Oktober
-23. Januar
-12. Mai
-6. Oktober
-18. Dezember
-23. Juli
-11. Juni
-3. März
-28. Juli
-27. April
-24. Februar
-19. September
-29. Juni
-
-In-Kraft-Treten
-
-2002
-1978
-1992
-1983
-1983
-1982
-1988
-1986
-1977
-1978
-1975
-2002
+23. September 1974
+14. September 1988
+6. Juli
+1992 N
+24. März
 1981
+6. Juni
+2002
+20. März
+1987
+25. November 2003 B
+10. Januar
 1995
-1997 N
-1984
+3. Februar
+1983
+28. März
 2002
-2002
-1978
-1990
+13. Oktober 1978
+31. März
+1992
+28. September 1983
+19. Juli
+1983
+5. Januar
 1982
-1994
-2000
-1978
-1984
-1984
-1979
-1992
-1993
-1992
-1974
-1974
-2001
+7. Dezember 1988
+22. Mai
+1986
+5. April
 1977
-1981
-1992
-1976
-2002
+14. Oktober
 1978
-1997
-1988
-1982
-1985
-1976
+28. Oktober
+1975
+24. April
+2002
+2. März
+1981
+19. September 1995
+30. April
+1997 N
+23. Februar
+1984
+22. Juli
+2002
+23. September 2002
+7. November 1978
+2. Februar
+1990
+27. November 1982
+29. April
+1994
+6. April
+2000
+20. Juni
+1978
+22. November 1984
+22. November 1984
+17. Dezember 1979
+26. August
+1992
+22. März
+1993
+26. August
+1992
+23. Dezember 1974
+23. Oktober
+1974
+23. Januar
+2001
 
+17. Dezember
+14. Dezember
+8. Oktober
+24. Juni
+6. September
+20. Juni
+25. Februar
+10. April
+3. Mai
 28. Juni
 13. Januar
 30. Juni
@@ -1183,18 +1114,18 @@ In-Kraft-Treten
 17. Dezember
 17. Dezember
 23. April
-12. August
-6. Januar
-18. März
-23. Oktober
-11. September
-3. Juni
-28. Oktober
-27. Juli
-24. Mai
-19. Dezember
-29. September
 
+18
+
+1975
+1988
+1991
+1981
+2002
+1987
+2004
+1995
+1983
 2002
 1979
 1992
@@ -1228,253 +1159,6 @@ In-Kraft-Treten
 1975
 1975
 2001
-1977
-1982
-1993
-1976
-2002
-1978
-1997
-1988
-1982
-1985
-1976
-17
-
-0.451.41
-
-Vertragsstaaten
-
-Natur- und Heimatschutz
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Portugal
-30. September
-Ruanda
-28. Dezember
-Rumänien
-16. Mai
-Russland
-12. Oktober
-Salomoninseln
-10. Juni
-Sambia
-4. Juni
-Samoa
-28. August
-San Marino
-18. Oktober
-Saudi-Arabien
-7. August
-Schweden
-22. Januar
-Schweiz
-17. September
-Senegal
-13. Februar
-Serbien und Montenegro
-11. September
-Seychellen
-9. April
-Simbabwe
-16. August
-Slowakei
-31. März
-Slowenien
-5. November
-Spanien
-4. Mai
-Sri Lanka
-6. Juni
-St. Kitts und Nevis
-10. Juli
-St. Lucia
-14. Oktober
-St. Vincent und die Grenadinen 3. Februar
-Südafrikac
-10. Juli
-Sudan
-6. Juni
-Suriname
-23. Oktober
-Syrien
-14. August
-Tadschikistan
-28. August
-Tansania
-2. August
-Thailand
-17. September
-Togo
-15. April
-Tschad
-23. Juni
-Tschechische Republik
-26. März
-Tunesien
-10. März
-Türkei
-16. März
-Turkmenistan
-30. September
-Uganda
-20. November
-Ukraine
-12. Oktober
-Ungarn
-15. Juli
-Uruguay
-9. März
-Usbekistan
-13. Januar
-Vanuatu
-13. Juni
-Venezuela
-30. Oktober
-Vereinigte Arabische Emirate 11. Mai
-Vereinigte Staaten*
-7. Dezember
-18
-
-In-Kraft-Treten
-
-1980
-2000
-1990
-1988
-1992
-1984
-2001 B
-1991
-1978
-1985
-1975
-1976
-2001 N
-1980
-1982
-1993 N
-1992 N
-1982
-1980
-1986
-1991
-2003
-1997
-1974
-1997
-1975
-1992 N
-1977
-1987
-1998
-1999
-1993 N
-1975
-1983
-1994 N
-1987
-1988
-1985
-1989
-1993 N
-2002
-1990
-2001
-1973
-
-30. Dezember
-28. März
-16. August
-12. Januar
-10. September
-4. September
-28. November
-18. Januar
-7. November
-22. April
-17. Dezember
-13. Mai
-27. April
-9. Juli
-16. November
-1. Januar
-25. Juni
-4. August
-6. September
-10. Oktober
-14. Januar
-3. Mai
-10. Oktober
-17. Dezember
-23. Januar
-17. Dezember
-21. Dezember
-2. November
-17. Dezember
-15. Juli
-23. September
-1. Januar
-17. Dezember
-16. Juni
-26. Dezember
-20. Februar
-12. Januar
-15. Oktober
-9. Juni
-21. Dezember
-13. September
-30. Januar
-11. August
-17. Dezember
-
-1980
-2001
-1990
-1989
-1992
-1984
-2001
-1992
-1978
-1985
-1975
-1976
-1992
-1980
-1982
-1993
-1991
-1982
-1980
-1986
-1992
-2003
-1997
-1975
-1998
-1975
-1991
-1977
-1987
-1998
-1999
-1993
-1975
-1983
-1991
-1988
-1989
-1985
-1989
-1991
-2002
-1991
-2001
-1975
 
 0.451.41
 
@@ -1484,131 +1168,198 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
-Vereinigtes Königreich
-29. Mai
-Akrotiri und Dhekelia
-29. Mai
-Anguilla
-29. Mai
-Bermudas
-29. Mai
-Britische Jungferninseln
-29. Mai
-Falkland-Inseln und abhängige Gebiete (Südgeorgien
-und Südliche SandwichInseln)
-29. Mai
-Gibraltar
-29. Mai
-Insel Man
-29. Mai
-Jerseyd
-29. Februar
-Kaimaninseln
-29. Mai
-Montserrat
-29. Mai
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn) 29. Mai
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-29. Mai
-Turks- und Caicosinseln
-29. Mai
-Vietnam
-19. Oktober
-Zentralafrikanische Republik 22. Dezember
-Zypern
-13. August
-*
-a
+Inkrafttreten
 
-b
+Norwegen
+Omana
+Österreich
+Pakistan
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Salomoninseln
+Sambia
+Samoa
+San Marino
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+Südafrikaa
+Sudan
+Suriname
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
 
-c
-d
-
-In-Kraft-Treten
-
-1984
-1984
-1984
-1984
-1984
-
-29. August
-29. August
-29. August
-29. August
-29. August
-
-1984
-1984
-1984
-1984
-1984
-
-1984
-1984
-1984
-1996
-1984
-1984
-
-29. August
-29. August
-29. August
-29. Mai
-29. August
-29. August
-
-1984
-1984
-1984
-1996
-1984
-1984
-
-1984
-
-29. August
-
-1984
-
-1984
-1984
-1987
-1980
-1975
-
-29. August
-29. August
-19. Januar
-22. März
-17. Dezember
-
-1984
-1984
-1988
+12. Mai
+1977
+6. Oktober
 1981
+18. Dezember 1992
+23. Juli
+1976
+11. Juni
+2002
+3. März
+1978
+28. Juli
+1997
+27. April
+1988
+24. Februar
+1982
+19. September 1985
+29. Juni
+1976
+30. September 1980
+28. Dezember 2000
+16. Mai
+1990
+12. Oktober
+1988
+10. Juli
+1986
+14. Oktober
+1991
+3. Februar
+2003
+10. Juni
+1992
+4. Juni
+1984
+28. August
+2001 B
+18. Oktober
+1991
+7. August
+1978
+22. Januar
+1985
+17. September 1975
+13. Februar
+1976
+11. September 2001 N
+9. April
+1980
+7. Januar
+2005
+16. August
+1982
+31. März
+1993 N
+5. November 1992 N
+4. Mai
+1982
+6. Juni
+1980
+10. Juli
+1997
+6. Juni
+1974
+23. Oktober
+1997
+30. November 2005 B
+14. August
 1975
+28. August
+1992 N
+2. August
+1977
+17. September 1987
 
-Vorbehalte und Erklärungen siehe hiernach.
-Vom 29. August 1984 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 9. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 30. Juli 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
-bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China.
-Auf Grund der chinesischen Erklärung vom 11. Oktober 1999 ist das Übereinkommen
-seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
-Dieser Vertragsstaat betrachtet sich durch die Bestimmungen des Artikels 16 Absatz 1
-des Übereinkommens nicht als gebunden.
-Am 8. Februar 1996 erklärt das Vereinigte Königreich dem Generaldirektor der
-UNESCO, dass das Übereinkommen auch für die Vogtei Jersey gilt. Gemäss Art. 33 des
-Übereinkommens tritt es am 29. Mai 1996 für die Vogtei Jersey in Kraft.
+12. August
+1977
+6. Januar
+1982
+18. März
+1993
+23. Oktober
+1976
+11. September 2002
+3. Juni
+1978
+28. Oktober
+1997
+27. Juli
+1988
+24. Mai
+1982
+19. Dezember 1985
+29. September 1976
+30. Dezember 1980
+28. März
+2001
+16. August
+1990
+12. Januar
+1989
+10. Oktober
+1986
+14. Januar
+1992
+3. Mai
+2003
+10. September 1992
+4. September 1984
+28. November 2001
+18. Januar
+1992
+7. November 1978
+22. April
+1985
+17. Dezember 1975
+13. Mai
+1976
+27. April
+1992
+9. Juli
+1980
+7. April
+2005
+16. November 1982
+1. Januar
+1993
+25. Juni
+1991
+4. August
+1982
+6. September 1980
+10. Oktober
+1997
+17. Dezember 1975
+23. Januar
+1998
+28. Februar
+2006
+17. Dezember 1975
+21. Dezember 1991
+2. November 1977
+17. Dezember 1987
 
 19
 
@@ -1616,31 +1367,238 @@ UNESCO, dass das Übereinkommen auch für die Vogtei Jersey gilt. Gemäss Art. 3
 
 Natur- und Heimatschutz
 
-Vorbehalte und Erklärungen
-Bulgarien
-Bulgarien ist durch die Bestimmungen von Artikel 16 Absatz 1 nicht gebunden.
-Dänemark
-Dänemark erklärt, an die Bestimmungen von Artikel 16 Absatz 1 nicht gebunden zu
-sein.
-Deutschland
-Die Bundesrepublik Deutschland ist durch die Bestimmungen von Artikel 16 Absatz
-1 des Übereinkommens nicht gebunden.
-Frankreich
-Die französische Regierung erklärt, durch die Bestimmungen von Artikel 16 Absatz
-1 nicht gebunden zu sein.
-Heiliger Stuhl
-Der Heilige Stuhl betrachtet sich durch die Bestimmungen von Artikel 16 Absatz 1
-des Übereinkommens nicht als gebunden.
-Kapverden
-Kapverden betrachtet sich durch die Bestimmungen von Artikel 16 Absatz 1 des
-Übereinkommens nicht als gebunden.
-Neuseeland
-Das Übereinkommen gilt auch für die Cook-Inseln und Niue.
-Oman
-Die Regierung des Sultanats Oman betrachtet sich durch die Bestimmungen von
-Artikel 16 Absatz 1 des Übereinkommens nicht als gebunden.
-Vereinigte Staaten von Amerika
-Die Vereinigten Staaten erklären, an die Bestimmungen von Artikel 16 (1) des
-Übereinkommens nicht gebunden zu sein.
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staatena
+Vereinigtes Königreich
+Akrotiri und Dhekelia
+Anguilla
+Bermudas
+Britische Jungferninseln
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und
+Südliche Sandwich-Inseln)
+Gibraltar
+Insel Man
+Jerseyd
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+Turks- und Caicosinseln
+Vietnam
+
+15. April
+1998
+3. Juni
+2004 B
+16. Februar
+2005
+23. Juni
+1999
+26. März
+1993 N
+10. März
+1975
+16. März
+1983
+30. September 1994 N
+20. November 1987
+12. Oktober
+1988
+15. Juli
+1985
+9. März
+1989
+13. Januar
+1993 N
+13. Juni
+2002
+30. Oktober
+1990
+11. Mai
+2001
+7. Dezember 1973
+29. Mai
+1984
+29. Mai
+1984
+29. Mai
+1984
+29. Mai
+1984
+29. Mai
+1984
+
+15. Juli
+1998
+3. September 2004
+16. Mai
+2005
+23. September 1999
+1. Januar
+1993
+17. Dezember 1975
+16. Juni
+1983
+26. Dezember 1991
+20. Februar
+1988
+12. Januar
+1989
+15. Oktober
+1985
+9. Juni
+1989
+21. Dezember 1991
+13. September 2002
+30. Januar
+1991
+11. August
+2001
+17. Dezember 1975
+29. August
+1984
+29. August
+1984
+29. August
+1984
+29. August
+1984
+29. August
+1984
+
+29. Mai
+29. Mai
+29. Mai
+29. Februar
+29. Mai
+29. Mai
+
+1984
+1984
+1984
+1996
+1984
+1984
+
+29. August
+29. August
+29. August
+29. Mai
+29. August
+29. August
+
+1984
+1984
+1984
+1996
+1984
+1984
+
+29. Mai
+
+1984
+
+29. August
+
+1984
+
+29. Mai
+29. Mai
+19. Oktober
+
+1984
+1984
+1987
+
+29. August
+29. August
+19. Januar
+
+1984
+1984
+1988
 
 20
+
+0.451.41
+
+Schutz des Kultur- und Naturgutes der Welt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Zentralafrikanische Republik
+Zypern
+
+22. Dezember 1980
+13. August
+1975
+
+22. März
+1981
+17. Dezember 1975
+
+a
+b
+
+c
+
+d
+
+Dieser Vertragsstaat betrachtet sich durch die Bestimmungen des Art. 16 Abs. 1 des
+Übereink. nicht als gebunden.
+Vom 29. Aug. 1984 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
+Volksrepublik China. Auf Grund der chinesischen Erklärung vom 9. Juni 1997 ist das
+Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Vom 30. Juli 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer
+Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
+Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
+der chinesischen Erklärung vom 11. Okt. 1999 ist das Übereink. seit dem 20. Dez. 1999
+auch in der SAR Macau anwendbar.
+Am 8. Febr. 1996 erklärt das Vereinigte Königreich dem Generaldirektor der UNESCO,
+dass das Übereink. auch für die Vogtei Jersey gilt. Gemäss Art. 33 des Übereink. tritt es
+am 29. Mai 1996 für die Vogtei Jersey in Kraft.
+
+21
+
+0.451.41
+
+22
+
+Natur- und Heimatschutz
