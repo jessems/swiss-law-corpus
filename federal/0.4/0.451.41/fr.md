@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Convention du 23 novembre 1972 pour la protection du patrimoine mondial culturel et naturel"
 lang: "fr"
-version: "2004-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20040609/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20040609-fr-pdf-a.pdf"
+version: "2006-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20060621/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20060621-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 19 juin 19751
 Instrument de ratification déposé par la Suisse le 17 septembre 1975
 Entrée en vigueur pour la Suisse le 17 décembre 1975
 
-(Etat le 24 août 2004)
+(Etat le 15 août 2006)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation, la
 science et la culture, réunie à Paris du 17 octobre au 21 novembre 1972, en sa
@@ -524,7 +524,7 @@ révision.
 ratification, à l’acceptation ou à l’adhésion, à partir de la date d’entrée en vigueur de
 la nouvelle convention portant révision.
 Art. 38
-Conformément à l’article 102 de la Charte des Nations Unies, la présente Convention sera enregistrée au Secrétariat des Nations Unies à la requête du Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la culture.
+Conformément à l’article 102 de la Charte des Nations Unies2, la présente Convention sera enregistrée au Secrétariat des Nations Unies à la requête du Directeur général de l’Organisation des Nations Unies pour l’éducation, la science et la culture.
 Fait à Paris, ce vingt-troisième jour de novembre 1972, en deux exemplaires authentiques portant la signature du Président de la Conférence générale, réunie en sa
 dix-septième session, et du Directeur général de l’Organisation des Nations Unies
 pour l’éducation, la science et la culture, qui seront déposés dans les archives de
@@ -540,13 +540,17 @@ Toru Haguiwara
 
 René Maheu
 
+2
+
 14
+
+RS 0.120
 
 0.451.41
 
 Protection du patrimoine mondial culturel et naturel
 
-Champ d’application de la convention le 9 juin 2004
+Champ d’application le 21 juin 20063
 Etats parties
 
 Ratification
@@ -558,7 +562,7 @@ Afghanistan
 Afrique du Suda
 Albanie
 Algérie
-Allemagne*
+Allemagnea
 Angola
 Antigua-et-Barbuda
 Arabie Saoudite
@@ -579,22 +583,17 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
-Bulgarie*
+Bulgariea
 Burkina Faso
 Burundi
 Cambodge
 Cameroun
 Canada
-Cap-Vert*
+Cap-Verta
 Chili
 Chine
 Hong Kongb
 Macaoc
-Chypre
-Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 20 mars
 10 juillet
@@ -632,11 +631,8 @@ Congo (Kinshasa)
 12 décembre
 9 juin
 11 octobre
-13 août
-24 mai
-27 septembre
-10 décembre
-23 septembre
+
+3
 
 Entrée en vigueur
 
@@ -676,11 +672,6 @@ Entrée en vigueur
 1985
 1997
 1999
-1975
-1983
-2000
-1987
-1974
 
 20 juin
 10 octobre
@@ -718,11 +709,6 @@ Entrée en vigueur
 12 mars
 1er juillet
 20 décembre
-17 décembre
-24 août
-27 décembre
-10 mars
-17 décembre
 
 1979
 1997
@@ -760,11 +746,10 @@ Entrée en vigueur
 1986
 1997
 1999
-1975
-1983
-2000
-1988
-1975
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 15
 
 0.451.41
@@ -778,12 +763,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Chypre
+Colombie
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
-Danemark*
+Danemarka
 Dominique
 Egypte
 El Salvador
@@ -792,11 +782,11 @@ Equateur
 Erythrée
 Espagne
 Estonie
-Etats-Unis*
+Etats-Unisa
 Ethiopie
 Fidji
 Finlande
-France*
+Francea
 Gabon
 Gambie
 Géorgie
@@ -805,6 +795,7 @@ Grèce
 Grenade
 Guatemala
 Guinée
+Guinée-Bissau
 Guyana
 Haïti
 Honduras
@@ -815,14 +806,12 @@ Indonésie
 Iran
 Iraq
 Irlande
-Islande
-Israël
-Italie
-Jamaïque
-Japon
-Jordanie
-Kazakhstan
 
+13 août
+24 mai
+27 septembre
+10 décembre
+23 septembre
 14 septembre
 23 août
 9 janvier
@@ -850,6 +839,7 @@ Kazakhstan
 13 août
 16 janvier
 18 mars
+28 janvier
 20 juin
 18 janvier
 8 juin
@@ -860,18 +850,16 @@ Kazakhstan
 26 février
 5 mars
 16 septembre
-19 décembre
-6 octobre
-23 juin
-14 juin
-30 juin
-5 mai
-29 avril
 
 16
 
 Entrée en vigueur
 
+1975
+1983
+2000
+1987
+1974
 1988
 1977
 1981
@@ -899,6 +887,7 @@ Entrée en vigueur
 1998
 1979
 1979
+2006
 1977
 1980
 1979
@@ -909,14 +898,12 @@ Entrée en vigueur
 1975
 1974
 1991
-1995
-1999
-1978
-1983
-1992
-1975
-1994
 
+17 décembre
+24 août
+27 décembre
+10 mars
+17 décembre
 14 décembre
 23 novembre
 9 avril
@@ -944,6 +931,7 @@ Entrée en vigueur
 13 novembre
 16 avril
 18 juin
+28 avril
 20 septembre
 18 avril
 8 septembre
@@ -954,14 +942,12 @@ Entrée en vigueur
 17 décembre
 17 décembre
 16 décembre
-19 mars
-6 janvier
-23 septembre
-14 septembre
-30 septembre
-17 décembre
-29 juillet
 
+1975
+1983
+2000
+1988
+1975
 1988
 1977
 1981
@@ -989,6 +975,7 @@ Entrée en vigueur
 1998
 1979
 1979
+2006
 1977
 1980
 1979
@@ -999,13 +986,6 @@ Entrée en vigueur
 1975
 1975
 1991
-1996
-2000
-1978
-1983
-1992
-1975
-1994
 
 0.451.41
 
@@ -1018,10 +998,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Islande
+Israël
+Italie
+Jamaïque
+Japon
+Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Koweït
 Laos
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -1051,22 +1039,19 @@ Nicaragua
 Niger
 Nigéria
 Nioué
-Norvège
-Nouvelle-Zélande
-Iles Cook
-Oman*
-Ouganda
-Ouzbékistan
-Pakistan
-Palaos
-Panama
-Papouasie-Nouvelle-Guinée
-Paraguay
 
+19 décembre
+6 octobre
+23 juin
+14 juin
+30 juin
+5 mai
+29 avril
 5 juin
 3 juillet
 6 juin
 20 mars
+25 novembre
 10 janvier
 3 février
 28 mars
@@ -1096,24 +1081,21 @@ Paraguay
 23 décembre
 23 octobre
 23 janvier
-12 mai
-22 novembre
-22 novembre
-6 octobre
-20 novembre
-13 janvier
-23 juillet
-11 juin
-3 mars
-28 juillet
-27 avril
 
 Entrée en vigueur
 
+1995
+1999
+1978
+1983
+1992
+1975
+1994
 1991
 1995
 2002
 1987
+2003 A
 1995
 1983
 2002
@@ -1143,22 +1125,19 @@ Entrée en vigueur
 1974
 1974
 2001
-1977
-1984
-1984
-1981
-1987
-1993 S
-1976
-2002
-1978
-1997
-1988
 
+19 mars
+6 janvier
+23 septembre
+14 septembre
+30 septembre
+17 décembre
+29 juillet
 5 septembre
 3 octobre
 6 septembre
 20 juin
+25 février
 10 avril
 3 mai
 28 juin
@@ -1188,22 +1167,19 @@ Entrée en vigueur
 17 décembre
 17 décembre
 23 avril
-12 août
-22 février
-22 février
-6 janvier
-20 février
-21 décembre
-23 octobre
-11 septembre
-3 juin
-28 octobre
-27 juillet
 
+1996
+2000
+1978
+1983
+1992
+1975
+1994
 1991
 1995
 2002
 1987
+2004
 1995
 1983
 2002
@@ -1233,17 +1209,7 @@ Entrée en vigueur
 1975
 1975
 2001
-1977
-1985
-1985
-1982
-1988
-1991
-1976
-2002
-1978
-1997
-1988
+
 17
 
 0.451.41
@@ -1257,6 +1223,28 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Norvège
+12 mai
+Nouvelle-Zélande
+22 novembre
+Iles Cook
+22 novembre
+Omana
+6 octobre
+Ouganda
+20 novembre
+Ouzbékistan
+13 janvier
+Pakistan
+23 juillet
+Palaos
+11 juin
+Panama
+3 mars
+Papouasie-Nouvelle-Guinée
+28 juillet
+Paraguay
+27 avril
 Pays-Bas
 Antilles néerlandaises
 26 août
@@ -1299,8 +1287,8 @@ Iles Falkland et dépendances
 Sandwich du Sud)
 29 mai
 Iles Pitcairn (Ducie, Oeno,
-29 mai
 Henderson et Pitcairn)
+29 mai
 Iles Turques et Caïques
 29 mai
 Iles Vierges britanniques
@@ -1312,34 +1300,46 @@ Montserrat
 Sainte-Hélène et dépendances (Ascension et Tristan
 da Cunha)
 29 mai
-Russie
-12 octobre
-Rwanda
-28 décembre
-Saint-Kitts-et-Nevis
-10 juillet
-Sainte-Lucie
-14 octobre
-Saint-Marin
-18 octobre
-Saint-Siège*
-7 octobre
-Saint-Vincent-et-les Grenadines 3 février
-Salomon, Iles
-10 juin
-Samoa
-28 août
-Sénégal
-13 février
-Serbie-et-Monténégro
-11 septembre
-Seychelles
-9 avril
-Slovaquie
-31 mars
+
 18
 
 Entrée en vigueur
+
+1977
+1984
+1984
+1981
+1987
+1993 S
+1976
+2002
+1978
+1997
+1988
+
+12 août
+22 février
+22 février
+6 janvier
+20 février
+21 décembre
+23 octobre
+11 septembre
+3 juin
+28 octobre
+27 juillet
+
+1977
+1985
+1985
+1982
+1988
+1991
+1976
+2002
+1978
+1997
+1988
 
 1992
 1993
@@ -1423,49 +1423,10 @@ Entrée en vigueur
 1984
 
 1984
-1988
-2000
-1986
-1991
-1991
-1982 A
-2003
-1992
-2001 A
-1976
-2001 S
-1980
-1993 S
 
 29 août
-12 janvier
-28 mars
-10 octobre
-14 janvier
-18 janvier
-7 janvier
-3 mai
-10 septembre
-28 novembre
-13 mai
-27 avril
-9 juillet
-1er janvier
 
 1984
-1989
-2001
-1986
-1992
-1992
-1983
-2003
-1992
-2001
-1976
-1992
-1980
-1993
 
 0.451.41
 
@@ -1478,76 +1439,111 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Slovénie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
-Syrie
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande
-Togo
-Tunisie
-Turkménistan
-Turquie
-Ukraine
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
-Yémen
-Zambie
-Zimbabwe
-
-5 novembre
-6 juin
-6 juin
-22 janvier
-17 septembre
-23 octobre
-14 août
-28 août
-2 août
-23 juin
-17 septembre
-15 avril
-10 mars
-30 septembre
-16 mars
+Russie
 12 octobre
-9 mars
-13 juin
-30 octobre
-19 octobre
+Rwanda
+28 décembre
+Saint-Kitts-et-Nevis
+10 juillet
+Sainte-Lucie
+14 octobre
+Saint-Marin
+18 octobre
+Saint-Siègea
 7 octobre
-4 juin
-16 août
-
-*
-a
-b
-
-c
-
-d
+Saint-Vincent-et-les Grenadines 3 février
+Salomon, Iles
+10 juin
+Samoa
+28 août
+Sénégal
+13 février
+Serbie-et-Monténégro
+11 septembre
+Seychelles
+9 avril
+Sierra Leone
+7 janvier
+Slovaquie
+31 mars
+Slovénie
+5 novembre
+Soudan
+6 juin
+Sri Lanka
+6 juin
+Suède
+22 janvier
+Suisse
+17 septembre
+Suriname
+23 octobre
+Swaziland
+30 novembre
+Syrie
+14 août
+Tadjikistan
+28 août
+Tanzanie
+2 août
+Tchad
+23 juin
+Thaïlande
+17 septembre
+Togo
+15 avril
+Tonga
+3 juin
+Trinité-et-Tobago
+16 février
+Tunisie
+10 mars
+Turkménistan
+30 septembre
+Turquie
+16 mars
+Ukraine
+12 octobre
+Uruguay
+9 mars
+Vanuatu
+13 juin
+Venezuela
+30 octobre
+Vietnam
+19 octobre
 
 Entrée en vigueur
 
+1988
+2000
+1986
+1991
+1991
+1982 A
+2003
+1992
+2001 A
+1976
+2001 S
+1980
+2005
+1993 S
 1992 S
 1974
 1980
 1985
 1975
 1997
+2005 A
 1975
 1992 S
 1977
 1999
 1987
 1998
+2004 A
+2005
 1975
 1994 S
 1983
@@ -1556,22 +1552,36 @@ Entrée en vigueur
 2002
 1990
 1987
-1980
-1984
-1982
 
+12 janvier
+28 mars
+10 octobre
+14 janvier
+18 janvier
+7 janvier
+3 mai
+10 septembre
+28 novembre
+13 mai
+27 avril
+9 juillet
+7 avril
+1er janvier
 25 juin
 17 décembre
 6 septembre
 22 avril
 17 décembre
 23 janvier
+28 février
 17 décembre
 21 décembre
 2 novembre
 23 septembre
 17 décembre
 15 juillet
+3 septembre
+16 mai
 17 décembre
 26 décembre
 16 juin
@@ -1580,22 +1590,36 @@ Entrée en vigueur
 13 septembre
 30 janvier
 19 janvier
-7 janvier
-4 septembre
-16 novembre
 
+1989
+2001
+1986
+1992
+1992
+1983
+2003
+1992
+2001
+1976
+1992
+1980
+2005
+1993
 1991
 1975
 1980
 1985
 1975
 1998
+2006
 1975
 1991
 1977
 1999
 1987
 1998
+2004
+2005
 1975
 1991
 1983
@@ -1604,11 +1628,51 @@ Entrée en vigueur
 2002
 1991
 1988
+
+19
+
+0.451.41
+
+Protection de la nature et du paysage
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Yémen
+Zambie
+Zimbabwe
+
+7 octobre
+4 juin
+16 août
+
+a
+b
+
+c
+
+d
+
+20
+
+Entrée en vigueur
+
+1980
+1984
+1982
+
+7 janvier
+4 septembre
+16 novembre
+
 1981
 1984
 1982
 
-Réserves et déclarations, voir ci-après.
 Cet Etat partie ne se considère pas lié par les dispositions de l’art. 16 par. 1
 de la Convention.
 Du 29 août 1984 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
@@ -1624,34 +1688,3 @@ applicable à la RAS Macao à partir du 20 déc. 1999.
 Le 8 fév. 1996, le Royaume-Uni déclare au directeur général de l’UNESCO que la
 convention s’applique également au Bailliage de Jersey. Selon l’art. 33 de la convention
 elle entre en vigueur pour le Bailliage de Jersey le 29 mai 1996.
-
-19
-
-0.451.41
-
-Protection de la nature et du paysage
-
-Réserves et déclarations
-Allemagne
-L’Allemagne ne sera pas liée par les dispositions de l’article 16, paragraphe 1, de la
-convention.
-Bulgarie
-La Bulgarie ne sera pas liée par les dispositions du paragraphe 1 de l’article 16.
-Cap-Vert
-Le Cap-Vert ne se considère pas lié par les dispositions de l’article 16, paragraphe 1,
-de la convention.
-Danemark
-Le Danemark déclare ne pas être lié par les dispositions de l’article 16, paragraphe 1,
-de la convention.
-Etats-Unis
-Les Etats-Unis déclarent ne pas être liés par les dispositions de l’article 16 (1) de la
-convention.
-France
-Le Gouvernement français déclare qu’il ne sera pas lié par les dispositions du paragraphe 1 de l’article 16.
-Oman
-Le Gouvernement du Sultanat d’Oman ne se considère pas lié par les dispositions de
-l’article 16, paragraphe 1, de la convention.
-Saint-Siège
-Le Saint-Siège ne se considère pas lié par les dispositions de l’article 16, paragraphe 1, de la convention.
-
-20
