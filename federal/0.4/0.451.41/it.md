@@ -4,8 +4,8 @@ sr: "0.451.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223"
 title: "Convenzione del 23 novembre 1972 per la protezione del patrimonio mondiale culturale e naturale"
 lang: "it"
-version: "2004-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20040609/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20040609-it-pdf-a.pdf"
+version: "2006-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2223_2223_2223/20060621/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2223_2223_2223-20060621-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 19 giugno 19752
 Istrumento di ratificazione depositato il 17 settembre 1975
 Entrata in vigore per la Svizzera il 17 dicembre 1975
 
-(Stato 24 agosto 2004)
+(Stato 15 agosto 2006)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura, riunita a Parigi dal 17 ottobre al 21 novembre 1972 in diciassettesima sessione,
@@ -37,10 +37,9 @@ tutelare si trova,
 Ricordando che l’Atto costitutivo dell’Organizzazione prevede che questa aiuterà il
 mantenimento, il progresso e la diffusione del sapere vegliando alla conservazione e
 protezione del patrimonio universale e raccomandando ai popoli interessati convenzioni internazionali a tal fine,
-Considerato che le convenzioni, raccomandazioni e risoluzioni internazionali
-esistenti in favore dei beni culturali e naturali dimostrano l’importanza, per tutti i
-popoli del mondo, della tutela di questi beni unici e insostituibili indipendentemente
-dal popolo cui appartengono,
+Considerato che le convenzioni, raccomandazioni e risoluzioni internazionali esistenti in favore dei beni culturali e naturali dimostrano l’importanza, per tutti i popoli
+del mondo, della tutela di questi beni unici e insostituibili indipendentemente dal
+popolo cui appartengono,
 Considerato che certi beni del patrimonio culturale naturale offrono un interesse
 eccezionale che esige la loro preservazione come elementi del patrimonio mondiale
 dell’umanità,
@@ -405,8 +404,7 @@ successiva degli Stati partecipi della Convenzione.
 i contributi degli Stati partecipi della presente Convenzione che hanno fatto la
 dichiarazione prevista nel paragrafo 2 del presente articolo devono essere pagati
 periodicamente, almeno ogni due anni, e non dovrebbero essere inferiori ai contributi
-ch’essi avrebbero dovuto pagare se fossero stati vincolati dalle disposizioni del
-paragrafo 1 del presente articolo.
+ch’essi avrebbero dovuto pagare se fossero stati vincolati dalle disposizioni del paragrafo 1 del presente articolo.
 5. Ogni Stato partecipe della Convenzione in mora nel pagamento del proprio contributo obbligatorio o volontario per quanto concerne l’anno in corso e l’anno civile
 immediatamente precedente non è eleggibile al Comitato del patrimonio mondiale,
 fermo restando che questa disposizione non s’applica alla prima elezione. Il mandato
@@ -424,8 +422,8 @@ cultura. Essi facilitano le collette fatte a tal fine dagli organismi menzionati
 
 V. Condizioni e modalità dell’assistenza internazionale
 Art. 19
-Ogni Stato partecipe della presente Convenzione può domandare un’assistenza internazionale in favore di beni del patrimonio culturale o naturale di valore universale
-eccezionale situati sul suo territorio. Deve allegare alla domanda gli elementi
+Ogni Stato partecipe della presente Convenzione può domandare un’assistenza
+internazionale in favore di beni del patrimonio culturale o naturale di valore universale eccezionale situati sul suo territorio. Deve allegare alla domanda gli elementi
 d’informazione e i documenti previsti nell’articolo 21 di cui dispone e di cui il
 Comitato ha bisogno per decidere.
 Art. 20
@@ -614,7 +612,7 @@ Protezione della natura e del paesaggio
 ratificazione, accettazione o adesione a contare dalla data dell’entrata in vigore della
 nuova convenzione di revisione.
 Art. 38
-Conformemente all’articolo 102 della Carta delle Nazioni Unite, la presente Convenzione sarà registrata presso la Segreteria delle Nazioni Unite a richiesta del
+Conformemente all’articolo 102 della Carta delle Nazioni Unite3, la presente Convenzione sarà registrata presso la Segreteria delle Nazioni Unite a richiesta del
 Direttore generale dell’Organizzazione delle Nazioni Unite per l’educazione, la
 scienza e la cultura.
 Fatto a Parigi, il ventitrè novembre 1972, in due esemplari autentici firmati dal
@@ -633,13 +631,17 @@ Toru Haguiwara
 
 René Maheu
 
+3
+
 14
+
+RS 0.120
 
 0.451.41
 
 Protezione del patrimonio mondiale culturale e naturale
 
-Campo d'applicazione della convenzione il 9 giugno 2004
+Campo d'applicazione il 21 giugno 20064
 Stati partecipanti
 
 Ratifica
@@ -667,27 +669,21 @@ Belize
 Benin
 Bhutan
 Bolivia
-Bosnia - Erzegovina
+Bosnia e Erzegovina
 Botswana
 Brasile
-Bulgaria*
+Bulgariaa
 Burkina Faso
 Burundi
 Cambogia
 Camerun
 Canada
-Capo Verde*
+Capo Verdea
 Ciad
 Cile
 Cina
-Hong Konga
-Macaob
-Cipro
-Colombia
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Sud)
+Hong Kongb
+Macaoc
 
 20 marzo
 10 luglio
@@ -724,12 +720,8 @@ Corea (Sud)
 12 dicembre
 9 giugno
 11 ottobre
-13 agosto
-24 maggio
-27 settembre
-10 dicembre
-23 settembre
-14 settembre
+
+4
 
 Entrata in vigore
 
@@ -768,12 +760,6 @@ Entrata in vigore
 1985
 1997
 1999
-1975
-1983
-2000
-1987
-1974
-1988
 
 20 giugno
 10 ottobre
@@ -810,12 +796,6 @@ Entrata in vigore
 12 marzo
 1° luglio
 20 dicembre
-17 dicembre
-24 agosto
-27 dicembre
-10 marzo
-17 dicembre
-14 dicembre
 
 1979
 1989
@@ -852,12 +832,10 @@ Entrata in vigore
 1986
 1997
 1999
-1975
-1983
-2000
-1988
-1975
-1988
+
+Una versione del campo d'applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 15
 
 0.451.41
@@ -871,11 +849,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cipro
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
-Danimarca*
+Danimarcaa
 Dominica
 Ecuador
 Egitto
@@ -887,11 +871,11 @@ Etiopia
 Figi
 Filippine
 Finlandia
-Francia*
+Franciaa
 Gabon
 Gambia
 Georgia
-Germania*
+Germaniaa
 Ghana
 Giamaica
 Giappone
@@ -900,22 +884,19 @@ Grecia
 Grenada
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
 India
 Indonesia
-Iran
-Iraq
-Irlanda
-Islanda
-Isole Marshall
-Israele
-Italia
-Kazakistan
-Kenya
-Kirghizistan
 
+13 agosto
+24 maggio
+27 settembre
+10 dicembre
+23 settembre
+14 settembre
 23 agosto
 9 gennaio
 6 luglio
@@ -945,26 +926,23 @@ Kirghizistan
 13 agosto
 16 gennaio
 18 marzo
+28 gennaio
 20 giugno
 18 gennaio
 8 giugno
 14 novembre
 6 luglio
-26 febbraio
-5 marzo
-16 settembre
-19 dicembre
-24 aprile
-6 ottobre
-23 giugno
-29 aprile
-5 giugno
-3 luglio
 
 16
 
 Entrata in vigore
 
+1975
+1983
+2000
+1987
+1974
+1988
 1977
 1981
 1992 S
@@ -994,22 +972,19 @@ Entrata in vigore
 1998
 1979
 1979
+2006 A
 1977
 1980
 1979
 1977
 1989
-1975
-1974
-1991
-1995
-2002
-1999
-1978
-1994
-1991
-1995
 
+17 dicembre
+24 agosto
+27 dicembre
+10 marzo
+17 dicembre
+14 dicembre
 23 novembre
 9 aprile
 8 ottobre
@@ -1039,22 +1014,19 @@ Entrata in vigore
 13 novembre
 16 aprile
 18 giugno
+28 aprile
 20 settembre
 18 aprile
 8 settembre
 14 febbraio
 6 ottobre
-17 dicembre
-17 dicembre
-16 dicembre
-19 marzo
-24 luglio
-6 gennaio
-23 settembre
-29 luglio
-5 settembre
-3 ottobre
 
+1975
+1983
+2000
+1988
+1975
+1988
 1977
 1981
 1991
@@ -1084,21 +1056,12 @@ Entrata in vigore
 1998
 1979
 1979
+2006
 1977
 1980
 1979
 1978
 1989
-1975
-1975
-1991
-1996
-2002
-2000
-1978
-1994
-1991
-1995
 
 0.451.41
 
@@ -1111,8 +1074,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Iran
+Iraq
+Irlanda
+Islanda
+Isole Marshall
+Israele
+Italia
+Kazakistan
+Kenya
+Kirghizistan
 Kuwait
 Laos
+Lesotho
 Lettonia
 Libano
 Liberia
@@ -1131,8 +1105,7 @@ Mauritania
 Maurizio
 Messico
 Micronesia
-Micronesia
-Moldovac
+Moldovaa
 Monaco
 Mongolia
 Mozambico
@@ -1142,22 +1115,20 @@ Nepal
 Nicaragua
 Niger
 Nigeria
-Niue
-Norvegia
-Nuova Zelanda
-Isole Cook
-Oman*
-Paesi Bassi
-Antille olandesi
-Aruba
-Pakistan
-Palau
-Panama
-Papua Nuova Guinea
-Paraguay
 
+26 febbraio
+5 marzo
+16 settembre
+19 dicembre
+24 aprile
+6 ottobre
+23 giugno
+29 aprile
+5 giugno
+3 luglio
 6 giugno
 20 marzo
+25 novembre
 10 gennaio
 3 febbraio
 28 marzo
@@ -1176,7 +1147,6 @@ Paraguay
 19 settembre
 23 febbraio
 22 luglio
-22 luglio
 23 settembre
 7 novembre
 2 febbraio
@@ -1187,24 +1157,22 @@ Paraguay
 17 dicembre
 23 dicembre
 23 ottobre
-23 gennaio
-12 maggio
-22 novembre
-22 novembre
-6 ottobre
-26 agosto
-26 agosto
-22 marzo
-23 luglio
-11 giugno
-3 marzo
-28 luglio
-27 aprile
 
 Entrata in vigore
 
+1975
+1974
+1991
+1995
+2002
+1999
+1978
+1994
+1991
+1995
 2002
 1987
+2003 A
 1995
 1983
 2002
@@ -1224,7 +1192,6 @@ Entrata in vigore
 1984
 2002
 2002
-2002
 1978
 1990
 1982
@@ -1234,22 +1201,20 @@ Entrata in vigore
 1979
 1974
 1974
-2001
-1977
-1984
-1984
-1981
-1992
-1992
-1993
-1976
-2002
-1978
-1997
-1988
 
+17 dicembre
+17 dicembre
+16 dicembre
+19 marzo
+24 luglio
+6 gennaio
+23 settembre
+29 luglio
+5 settembre
+3 ottobre
 6 settembre
 20 giugno
+25 febbraio
 10 aprile
 3 maggio
 28 giugno
@@ -1268,7 +1233,6 @@ Entrata in vigore
 19 dicembre
 23 maggio
 22 ottobre
-22 ottobre
 23 dicembre
 7 febbraio
 2 maggio
@@ -1279,22 +1243,20 @@ Entrata in vigore
 17 marzo
 17 dicembre
 17 dicembre
-23 aprile
-12 agosto
-22 febbraio
-22 febbraio
-6 gennaio
-26 novembre
-26 novembre
-16 dicembre
-23 ottobre
-11 settembre
-3 giugno
-28 ottobre
-27 luglio
 
+1975
+1975
+1991
+1996
+2002
+2000
+1978
+1994
+1991
+1995
 2002
 1987
+2004
 1995
 1983
 2002
@@ -1314,7 +1276,6 @@ Entrata in vigore
 1984
 2002
 2002
-2002
 1979
 1990
 1983
@@ -1324,19 +1285,7 @@ Entrata in vigore
 1980
 1975
 1975
-2001
-1977
-1985
-1985
-1982
-1992
-1992
-1992
-1976
-2002
-1978
-1997
-1988
+
 17
 
 0.451.41
@@ -1350,6 +1299,32 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Niue
+23 gennaio
+Norvegia
+12 maggio
+Nuova Zelanda
+22 novembre
+Isole Cook
+22 novembre
+Omana
+6 ottobre
+Paesi Bassi
+26 agosto
+Antille olandesi
+26 agosto
+Aruba
+22 marzo
+Pakistan
+23 luglio
+Palau
+11 giugno
+Panama
+3 marzo
+Papua Nuova Guinea
+28 luglio
+Paraguay
+27 aprile
 Perù
 24 febbraio
 Polonia
@@ -1384,7 +1359,7 @@ Jerseyd
 29 febbraio
 Montserrat
 29 maggio
-Sant'Elena e dipendenze
+Sant’Elena e dipendenze
 (Ascension e Tristan da
 Cunha)
 29 maggio
@@ -1399,42 +1374,24 @@ Romania
 16 maggio
 Ruanda
 28 dicembre
-Russia
-12 ottobre
-Saint Kitts e Nevis
-10 luglio
-Saint Lucia
-14 ottobre
-Saint Vincent e Grenadine
-3 febbraio
-Salomone, Isole
-10 giugno
-Samoa
-28 agosto
-San Marino
-18 ottobre
-Santa Sede*
-7 ottobre
-Seicelle
-9 aprile
-Senegal
-13 febbraio
-Serbia e Montenegro
-11 settembre
-Siria
-14 agosto
-Slovacchia
-31 marzo
-Slovenia
-5 novembre
-Spagna
-4 maggio
-Sri Lanka
-6 giugno
+
 18
 
 Entrata in vigore
 
+2001
+1977
+1984
+1984
+1981
+1992
+1992
+1993
+1976
+2002
+1978
+1997
+1988
 1982
 1976
 1980
@@ -1447,6 +1404,19 @@ Entrata in vigore
 1984
 1984
 
+23 aprile
+12 agosto
+22 febbraio
+22 febbraio
+6 gennaio
+26 novembre
+26 novembre
+16 dicembre
+23 ottobre
+11 settembre
+3 giugno
+28 ottobre
+27 luglio
 24 maggio
 29 settembre
 30 dicembre
@@ -1459,6 +1429,19 @@ Entrata in vigore
 29 agosto
 29 agosto
 
+2001
+1977
+1985
+1985
+1982
+1992
+1992
+1992
+1976
+2002
+1978
+1997
+1988
 1982
 1976
 1980
@@ -1501,22 +1484,6 @@ Entrata in vigore
 1985
 1990
 2000
-1988
-1986
-1991
-2003
-1992
-2001 A
-1991
-1982 A
-1980
-1976
-2001 S
-1975
-1993 S
-1992 S
-1982
-1980
 
 29 agosto
 22 marzo
@@ -1524,22 +1491,6 @@ Entrata in vigore
 12 maggio
 16 agosto
 28 marzo
-12 gennaio
-10 ottobre
-14 gennaio
-3 maggio
-10 settembre
-28 novembre
-18 gennaio
-7 gennaio
-9 luglio
-13 maggio
-27 aprile
-17 dicembre
-1° gennaio
-25 giugno
-4 agosto
-6 settembre
 
 1984
 1981
@@ -1547,22 +1498,6 @@ Entrata in vigore
 1985
 1990
 2001
-1989
-1986
-1992
-2003
-1992
-2001
-1992
-1983
-1980
-1976
-1992
-1975
-1993
-1991
-1982
-1980
 
 0.451.41
 
@@ -1575,16 +1510,36 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Stati Uniti*
-Sudafricac
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+San Marino
+Santa Sedea
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Siria
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
+Stati Unitia
+Sudafricaa
 Sudan
 Suriname
 Svezia
 Svizzera
+Swaziland
 Tagikistan
 Tanzania
 Thailandia
 Togo
+Tonga
+Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
@@ -1596,20 +1551,37 @@ Uzbekistan
 Vanuatu
 Venezuela
 Vietnam
-Yemen
-Zambia
-Zimbabwe
 
+12 ottobre
+10 luglio
+14 ottobre
+3 febbraio
+10 giugno
+28 agosto
+18 ottobre
+7 ottobre
+9 aprile
+13 febbraio
+11 settembre
+7 gennaio
+14 agosto
+31 marzo
+5 novembre
+4 maggio
+6 giugno
 7 dicembre
 10 luglio
 6 giugno
 23 ottobre
 22 gennaio
 17 settembre
+30 novembre
 28 agosto
 2 agosto
 17 settembre
 15 aprile
+3 giugno
+16 febbraio
 10 marzo
 16 marzo
 30 settembre
@@ -1621,22 +1593,39 @@ Zimbabwe
 13 giugno
 30 ottobre
 19 ottobre
-7 ottobre
-4 giugno
-16 agosto
 
 Entrata in vigore
 
+1988
+1986
+1991
+2003
+1992
+2001 A
+1991
+1982 A
+1980
+1976
+2001 S
+2005
+1975
+1993 S
+1992 S
+1982
+1980
 1973
 1997
 1974
 1997
 1985
 1975
+2005 A
 1992 S
 1977
 1987
 1998
+2004 A
+2005
 1975
 1983
 1994 S
@@ -1648,20 +1637,37 @@ Entrata in vigore
 2002
 1990
 1987
-1980
-1984
-1982
 
+12 gennaio
+10 ottobre
+14 gennaio
+3 maggio
+10 settembre
+28 novembre
+18 gennaio
+7 gennaio
+9 luglio
+13 maggio
+27 aprile
+7 aprile
+17 dicembre
+1° gennaio
+25 giugno
+4 agosto
+6 settembre
 17 dicembre
 10 ottobre
 17 dicembre
 23 gennaio
 22 aprile
 17 dicembre
+28 febbraio
 21 dicembre
 2 novembre
 17 dicembre
 15 luglio
+3 settembre
+16 maggio
 17 dicembre
 16 giugno
 26 dicembre
@@ -1673,20 +1679,37 @@ Entrata in vigore
 13 settembre
 30 gennaio
 19 gennaio
-7 gennaio
-4 settembre
-16 novembre
 
+1989
+1986
+1992
+2003
+1992
+2001
+1992
+1983
+1980
+1976
+1992
+2005
+1975
+1993
+1991
+1982
+1980
 1975
 1997
 1975
 1998
 1985
 1975
+2006
 1991
 1977
 1987
 1998
+2004
+2005
 1975
 1983
 1991
@@ -1698,28 +1721,6 @@ Entrata in vigore
 2002
 1991
 1988
-1981
-1984
-1982
-
-*
-
-Riserve e dichiarazioni, vedi qui appresso.
-Dal 29 ago. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
-virtù della dichiarazione cinese del 9 giu. 1997, la Conv. è applicabile anche alla RAS Hong
-Kong dal 1° lug. 1997.
-b Dal 30 lug. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione
-d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione
-amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
-cinese del 11 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
-c Questo Stato partecipante non si considera vincolato dalle disposizioni dell’art. 16 par. 1 della
-Conv.
-d L’8 feb. 1996 il Regno Unito dichiara al direttore generale dell’UNESCO che la Convenzione
-è applicabile anche al Baliaggio di Jersey. Conformemente all’art. 33 la Conv. entra in vigore
-per il Baliaggio di Jersey il 29 mag. 1996.
-a
 
 19
 
@@ -1727,27 +1728,50 @@ a
 
 Protezione della natura e del paesaggio
 
-Riserve e dichiarazioni
-Bulgaria
-Non sarà vincolata dal disposto in articolo 16 paragrafo 1.
-Capo Verde
-Capo Verde non si considera vincolato dalle disposizioni dell’articolo 16 paragrafo 1
-della convenzione.
-Danimarca
-La Danimarca dichiara di non essere vincolata dalle disposizioni dell’articolo 16
-paragrafo 1 della convenzione.
-Francia
-Il Governo dichiara che non si riterrà vincolato del disposto nel paragrafo 1 dell’articolo 16.
-Germania
-La Repubblica federale di Germania non sarà vincolata dai disposti dell’articolo 16
-paragrafo 1 della convenzione.
-Oman
-Il Governo del Sultanato d’Oman non si considera vincolato dalle disposizioni
-dell’articolo 16 paragrafo 1 della convenzione.
-Santa Sede
-La Santa Sede non si considera vincolata dalle disposizioni dell’articolo 16 paragrafo
-1 della convenzione.
-Stati Uniti
-Si dichiarano non vincolati dal disposto dell’articolo 16 (1).
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Yemen
+Zambia
+Zimbabwe
+
+7 ottobre
+4 giugno
+16 agosto
+
+a
+
+Entrata in vigore
+
+1980
+1984
+1982
+
+7 gennaio
+4 settembre
+16 novembre
+
+1981
+1984
+1982
+
+Questo Stato partecipante non si considera vincolato dalle disposizioni dell’art. 16 par. 1 della
+Conv.
+b Dal 29 ago. 1984 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è
+diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
+virtù della dichiarazione cinese del 9 giu. 1997, la Conv. è applicabile anche alla RAS Hong
+Kong dal 1° lug. 1997.
+c Dal 30 lug. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione
+d’estensione territoriale del Portogallo. Dal 20 dic. 1999 Macao è diventata una Regione
+amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione
+cinese del 11 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
+d L’8 feb. 1996 il Regno Unito dichiara al direttore generale dell’UNESCO che la Conv. è
+applicabile anche al Baliaggio di Jersey. Conformemente all’art. 33 la Conv. entra in vigore
+per il Baliaggio di Jersey il 29 mag. 1996.
 
 20
