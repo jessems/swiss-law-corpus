@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statut vom 31. Oktober 1951 der Haager Konferenz für internationales Privatrecht"
 lang: "de"
-version: "2003-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20030825/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20030825-de-pdf-a.pdf"
+version: "2006-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20060622/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20060622-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 5. März 19573
 Schweizerische Annahmeurkunde hinterlegt am 6. Mai 1957
 In Kraft getreten für die Schweiz am 6. Mai 1957
 
-(Stand am 25. November 2003)
+(Stand am 15. August 2006)
 
 Die Regierungen der nachstehend aufgeführten Staaten:
 Bundesrepublik Deutschland, Österreich, Belgien, Dänemark, Spanien, Finnland,
@@ -53,7 +53,7 @@ dieser Sammlung.
 2
 Das in der AS angegebene Datum des 1. März 1954 ist nicht richtig.
 3
-Art. 2 Abs. 1 des BB vom 5. März 1957 (AS 1957 465)
+Art. 2 Abs. 1 des BB vom 5. März 1957 (AS 1957 465).
 
 1
 
@@ -173,12 +173,15 @@ In der AS nicht veröffentlicht.
 
 Statut der Haager Konferenz
 
-Geltungsbereich des Statuts am 25. August 2003
+Geltungsbereich am 22. Juni 20066
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
 
 Ägypten
 Albanien
@@ -200,6 +203,7 @@ Frankreich
 Georgien
 Griechenland
 Irland
+Island
 Israel
 Italien
 Japan
@@ -215,187 +219,147 @@ Marokko
 Mazedonien
 Mexiko
 Monaco
-Neuseeland
-Niederlande
-Norwegen
-Österreich
-Panama
-Peru
-Polen
+Neuseelanda
 
 24. April
+1961
 4. Juni
+2002
 28. April
-1. November
+1972
+1. November 1973
 12. Juli
-1. September
+2001
+1. September 1953
 7. Juni
+2001
 23. Februar
+2001
 22. April
+1999
 25. April
+1986
 3. Juli
+1987
 18. August
+1999
 26. Februar
-14. Dezember
+1954
+14. Dezember 1955
 13. Mai
-2. Dezember
-20. April
-28. Mai
-26. August
-26. August
-24. September
-26. Juni
-27. Juni
-13. Juni
-7. Oktober
-20. August
-1. Oktober
-11. August
-12. März
-2. Oktober
-30. Januar
-6. September
-1. Dezember
-18. März
-8. August
-5. Februar
-25. September
-15. Juli
-16. September
-29. Mai
-29. Januar
-29. Mai
-
-In-Kraft-Treten
-
-1961
-2002
-1972
-1973
-2001
-1953
-2001
-2001
-1999
-1986
-1987
-1999
-1954
-1955
 1998
-1955
+2. Dezember 1955
+20. April
 1964
+28. Mai
 2001
+26. August
 1955
+26. August
 1955
-1964
+14. November 2003
+24. September 1964
+26. Juni
 1957
+27. Juni
 1957
+13. Juni
 2001
+7. Oktober
 1968
+20. August
 1997
+1. Oktober
 1995 N
+11. August
 1992
+12. März
 1956
+2. Oktober
 2002
+30. Januar
 1995
-1993
-1993 N
+6. September 1993
+1. Dezember 1993 N
+18. März
 1986
+8. August
 1996
+5. Februar
 2002
-1954
-1955
-1954
-2002
-2001
-1984
 
 24. April
-4. Juni
-28. April
-1. November
-12. Juli
-15. Juli
-7. Juni
-23. Februar
-22. April
-25. April
-3. Juli
-20. Dezember
-15. Juli
-14. Dezember
-13. Mai
-2. Dezember
-20. April
-28. Mai
-26. August
-26. August
-24. September
-26. Juni
-27. Juni
-13. Juni
-7. Oktober
-20. August
-12. Juni
-11. August
-12. März
-2. Oktober
-30. Januar
-6. September
-20. September
-18. März
-8. August
-5. Februar
-15. Juli
-15. Juli
-15. Juli
-29. Mai
-29. Januar
-29. Mai
-
 1961
+4. Juni
 2002
+28. April
 1972
-1973
+1. November 1973
+12. Juli
 2001
+15. Juli
 1955
+7. Juni
 2001
+23. Februar
 2001
+22. April
 1999
+25. April
 1986
+3. Juli
 1987
-1999
+20. Dezember 1999
+15. Juli
 1955
-1955
+14. Dezember 1955
+13. Mai
 1998
-1955
+2. Dezember 1955
+20. April
 1964
+28. Mai
 2001
+26. August
 1955
+26. August
 1955
-1964
+14. November 2003
+24. September 1964
+26. Juni
 1957
+27. Juni
 1957
+13. Juni
 2001
+7. Oktober
 1968
+20. August
 1997
+12. Juni
 1995
+11. August
 1992
+12. März
 1956
+2. Oktober
 2002
+30. Januar
 1995
-1993
-1993
+6. September 1993
+20. September 1993
+18. März
 1986
+8. August
 1996
+5. Februar
 2002
-1955
-1955
-1955
-2002
-2001
-1984
+
+6
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 5
 
 0.201
@@ -406,14 +370,26 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Niederlande
+Aruba
+Niederländische Antillen
+Norwegen
+Österreich
+Panama
+Paraguay
+Peru
+Polen
 Portugal
 Rumänien
 Russland
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
@@ -422,6 +398,7 @@ Südafrika
 Suriname
 Tschechische Republik
 Türkei
+Ukraine
 Ungarn
 Uruguay
 Venezuela
@@ -429,102 +406,117 @@ Vereinigte Staaten
 Vereinigtes Königreich
 Zypern
 
-8. Dezember
+25. September 1954
+29. Januar
+1986
+25. September 1954
+15. Juli
+1955
+16. September 1954
+29. Mai
+2002
+28. Juni
+2005
+29. Januar
+2001
+29. Mai
+1984
+8. Dezember 1953
 10. April
-6. Dezember
-9. Dezember
+1991
+6. Dezember 2001 B
+9. Dezember 1953
 6. Mai
+1957
 1. Juni
+2001 N
 1. Juni
-15. November
-8. Dezember
-27. September
+1993 N
+15. November 1992 N
+8. Dezember 1953
+27. September 2001
 14. Februar
+2002
 7. Oktober
+1977
 1. April
+1993 N
 26. August
+1955
+3. Dezember 2003
 6. Januar
+1987
 27. Juli
+1983
 25. Juli
+1979
 15. Oktober
+1964
 3. Januar
+1955
 8. Oktober
+1984
+
+15. Juli
+1955
+1. Januar
+1986
+15. Juli
+1955
+15. Juli
+1955
+15. Juli
+1955
+29. Mai
+2002
+28. Juni
+2005
+29. Januar
+2001
+29. Mai
+1984
+15. Juli
+1955
+10. April
+1991
+6. Dezember 2001
+15. Juli
+1955
+6. Mai
+1957
+26. April
+2001
+26. April
+1993
+18. Juni
+1992
+15. Juli
+1955
+27. September 2001
+14. Februar
+2002
+7. Oktober
+1977
+28. Januar
+1993
+26. August
+1955
+3. Dezember 2003
+6. Januar
+1987
+27. Juli
+1983
+25. Juli
+1979
+15. Oktober
+1964
+15. Juli
+1955
+8. Oktober
+1984
+
+a
 
 6
 
-In-Kraft-Treten
-
-1953
-1991
-2001 B
-1953
-1957
-2001 N
-1993 N
-1992 N
-1953
-2001
-2002
-1977
-1993 N
-1955
-1987
-1983
-1979
-1964
-1955
-1984
-
-15. Juli
-10. April
-6. Dezember
-15. Juli
-6. Mai
-26. April
-26. April
-18. Juni
-15. Juli
-27. September
-14. Februar
-7. Oktober
-28. Januar
-26. August
-6. Januar
-27. Juli
-25. Juli
-15. Oktober
-15. Juli
-8. Oktober
-
-1955
-1991
-2001
-1955
-1957
-2001
-1993
-1992
-1955
-2001
-2002
-1977
-1993
-1955
-1987
-1983
-1979
-1964
-1955
-1984
-
-Statut der Haager Konferenz
-
-0.201
-
-7
-
-0.201
-
-8
-
-Privatrecht – Organisationen
+Das Statut gilt nicht für Tokelau.
