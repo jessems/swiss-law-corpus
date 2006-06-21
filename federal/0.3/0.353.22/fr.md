@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convention internationale du 9 décembre 1999 pour la répression du financement du terrorisme (avec annexe)"
 lang: "fr"
-version: "2005-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20051117/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20051117-fr-pdf-a.pdf"
+version: "2006-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20060622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20060622-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 12 mars 20031
 Instrument de ratification déposé par la Suisse le 23 septembre 2003
 Entrée en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 28 février 2006)
+(Etat le 15 août 2006)
 
 Préambule
 Les Etats parties à la présente Convention,
@@ -704,7 +704,7 @@ RS 0.353.21
 
 Extradition
 
-Champ d'application le 17 novembre 2005
+Champ d’application le 22 juin 200612
 Etats parties
 
 Ratification
@@ -738,23 +738,20 @@ Brésil*
 Brunéi
 Bulgarie
 Burkina Faso
+Cambodge
+Cameroun
 Canada**
 Cap-Vert
 Chili*
+Chine*
+Hong Kong*
+Macao*
 Chypre*
 Colombie*
 Comores
 Congo (Kinshasa)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
-Cuba*
-Danemark* ** a
-Dominique
-Egypte*
-El Salvador*
-Emirats arabes unis*
-Equateur*
 
 24 septembre 2003 A
 1er mai
@@ -798,11 +795,20 @@ Equateur*
 15 avril
 2002
 1er octobre 2003 A
+12 décembre 2005
+6 février
+2006 A
 19 février
 2002
 10 mai
 2002
 10 novembre 2001
+19 avril
+2006
+19 avril
+2006
+19 avril
+2006
 30 novembre 2001
 14 septembre 2004
 25 septembre 2003
@@ -812,18 +818,6 @@ Equateur*
 2004
 24 janvier
 2003
-13 mars
-2002 A
-15 novembre 2001
-27 août
-2002
-24 septembre 2004 A
-1er mars
-2005
-15 mai
-2003 A
-23 septembre 2005 A
-9 décembre 2003
 
 24 octobre
 2003
@@ -872,12 +866,22 @@ Equateur*
 2002
 31 octobre
 2003
+11 janvier
+2006
+8 mars
+2006
 10 avril
 2002
 9 juin
 2002
 10 avril
 2002
+19 mai
+2006
+19 mai
+2006
+19 mai
+2006
 10 avril
 2002
 14 octobre
@@ -889,23 +893,13 @@ Equateur*
 2004
 23 février
 2003
-12 avril
-2002
-10 avril
-2002
-26 septembre 2002
-24 octobre
-2004
-31 mars
-2005
-14 juin
-2003
-23 octobre
-2005
-8 janvier
-2004
+
+12
 
 16
+
+Une version du champ d’application mise à jour est publiée sur le site web
+du DFAE (http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 0.353.22
 
@@ -916,8 +910,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Côte d’Ivoire
+Cuba*
+Danemark* ** a
+Djibouti
+Dominique
+Egypte*
+El Salvador*
+Emirats arabes unis*
+Equateur*
 Espagne* **
-Estonie* **
+Estonie **
 Etats-Unis* **
 Finlande**
 France* **
@@ -939,7 +942,7 @@ Islande*
 Israël*
 Italie**
 Jamaïque
-Japon
+Japon**
 Jordanie*
 Kazakhstan
 Kenya
@@ -952,16 +955,16 @@ Libye
 Liechtenstein
 Lituanie*
 Luxembourg*
-Macédoine*
-Madagascar
-Malawi
-Maldives
-Mali
-Malte
-Maroc
-Maurice*
-Mauritanie
 
+13 mars
+15 novembre
+27 août
+13 mars
+24 septembre
+1er mars
+15 mai
+23 septembre
+9 décembre
 9 avril
 22 mai
 26 juin
@@ -998,18 +1001,18 @@ Mauritanie
 9 juillet
 20 février
 5 novembre
-30 août
-24 septembre
-11 août
-20 avril
-28 mars
-11 novembre
-19 septembre
-14 décembre
-30 avril
 
 Entrée en vigueur
 
+2002 A
+2001
+2002
+2006
+2004 A
+2005
+2003 A
+2005 A
+2003
 2002
 2002
 2002
@@ -1046,16 +1049,24 @@ Entrée en vigueur
 2003
 2003 A
 2003
-2004
-2003
-2003 A
-2004 A
-2002
-2001
-2002
-2004
-2003 A
 
+12 avril
+2002
+10 avril
+2002
+26 septembre 2002
+12 avril
+2006
+24 octobre
+2004
+31 mars
+2005
+14 juin
+2003
+23 octobre
+2005
+8 janvier
+2004
 9 mai
 2002
 21 juin
@@ -1123,22 +1134,6 @@ Entrée en vigueur
 22 mars
 2003
 5 décembre 2003
-29 septembre 2004
-24 octobre
-2003
-10 septembre 2003
-20 mai
-2004
-27 mars
-2002
-10 avril
-2002
-19 octobre
-2002
-13 janvier
-2005
-30 mai
-2003
 17
 
 0.353.22
@@ -1150,6 +1145,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Macédoine*
+Madagascar
+Malawi
+Maldives
+Mali
+Malte
+Maroc
+Maurice*
+Mauritanie
 Mexique
 Micronésie
 Moldova*
@@ -1174,6 +1178,7 @@ Pérou
 Philippines*
 Pologne
 Portugal**
+République tchèque
 Roumanie*
 Royaume-Uni**
 Russie*
@@ -1182,20 +1187,19 @@ Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines*
 Samoa
+Sao Tomé-et-Principe
 Sénégal
 Serbie-et-Monténégro
-Seychelles
-Sierra Leone
-Singapour*
-Slovaquie*
-Slovénie
-Soudan
-Sri Lanka
-Suède**
-Suisse
-Swaziland
-Syrie*
 
+30 août
+24 septembre
+11 août
+20 avril
+28 mars
+11 novembre
+19 septembre
+14 décembre
+30 avril
 20 janvier
 23 septembre
 10 octobre
@@ -1220,6 +1224,7 @@ Syrie*
 7 janvier
 26 septembre
 18 octobre
+27 décembre
 9 janvier
 7 mars
 27 novembre
@@ -1228,24 +1233,23 @@ Syrie*
 12 mars
 28 mars
 27 septembre
+12 avril
 24 septembre
 10 octobre
-30 mars
-26 septembre
-30 décembre
-13 septembre
-23 septembre
-5 mai
-8 septembre
-6 juin
-23 septembre
-4 avril
-24 avril
 
 18
 
 Entrée en vigueur
 
+2004
+2003
+2003 A
+2004 A
+2002
+2001
+2002
+2004
+2003 A
 2003
 2002
 2002
@@ -1270,6 +1274,7 @@ Entrée en vigueur
 2004
 2003
 2002
+2005
 2003
 2001
 2002
@@ -1278,20 +1283,19 @@ Entrée en vigueur
 2002
 2002
 2002
+2006 A
 2004 A
 2002
-2004
-2003
-2002
-2002
-2004
-2003
-2000
-2002
-2003
-2003 A
-2005 A
 
+29 septembre
+24 octobre
+10 septembre
+20 mai
+27 mars
+10 avril
+19 octobre
+13 janvier
+30 mai
 19 février
 23 octobre
 9 novembre
@@ -1316,6 +1320,7 @@ Entrée en vigueur
 6 février
 26 octobre
 17 novembre
+26 janvier
 8 février
 10 avril
 27 décembre
@@ -1324,20 +1329,19 @@ Entrée en vigueur
 11 avril
 27 avril
 27 octobre
+12 mai
 24 octobre
 9 novembre
-29 avril
-26 octobre
-29 janvier
-13 octobre
-23 octobre
-4 juin
-10 avril
-6 juillet
-23 octobre
-4 mai
-24 mai
 
+2004
+2003
+2003
+2004
+2002
+2002
+2002
+2005
+2003
 2003
 2002
 2002
@@ -1362,6 +1366,7 @@ Entrée en vigueur
 2004
 2003
 2002
+2006
 2003
 2002
 2002
@@ -1370,19 +1375,9 @@ Entrée en vigueur
 2002
 2002
 2002
+2006
 2004
 2002
-2004
-2003
-2003
-2002
-2004
-2003
-2002
-2002
-2003
-2003
-2005
 
 0.353.22
 
@@ -1393,6 +1388,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Seychelles
+Sierra Leone
+Singapour*
+Slovaquie*
+Slovénie
+Soudan
+Sri Lanka
+Suède**
+Suisse
+Swaziland
+Syrie*
 Tadjikistan
 Tanzanie
 Thaïlande*
@@ -1407,6 +1413,17 @@ Vanuatu
 Venezuela*
 Vietnam*
 
+30 mars
+26 septembre
+30 décembre
+13 septembre
+23 septembre
+5 mai
+8 septembre
+6 juin
+23 septembre
+4 avril
+24 avril
 16 juillet
 22 janvier
 29 septembre
@@ -1431,6 +1448,17 @@ c
 Entrée en vigueur
 
 2004
+2003
+2002
+2002
+2004
+2003
+2000
+2002
+2003
+2003 A
+2005 A
+2004
 2003 A
 2004
 2003
@@ -1444,6 +1472,17 @@ Entrée en vigueur
 2003
 2002 A
 
+29 avril
+26 octobre
+29 janvier
+13 octobre
+23 octobre
+4 juin
+10 avril
+6 juillet
+23 octobre
+4 mai
+24 mai
 15 août
 21 février
 29 octobre
@@ -1460,6 +1499,17 @@ Entrée en vigueur
 
 2004
 2003
+2003
+2002
+2004
+2003
+2002
+2002
+2003
+2003
+2005
+2004
+2003
 2004
 2003
 2003
@@ -1474,12 +1524,12 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Objections.
-Les réserves, déclarations et objections. Les textes en français et en anglais pourront être
-consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-La convention ne s'applique pas aux îles Féroé et au Groenland.
-La convention ne s'applique pas aux Tokélau.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+La convention ne s’applique pas aux îles Féroé et au Groenland.
+La convention ne s’applique pas aux Tokélau.
 Pour le Royaume en Europe.
 
 19

@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage)"
 lang: "de"
-version: "2005-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20051117/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20051117-de-pdf-a.pdf"
+version: "2006-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20060622/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20060622-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Schweizerische Ratifikationsurkunde hinterlegt am 23. September 2003
 Für die Schweiz in Kraft getreten am 23. Oktober 2003
 
-(Stand am 28. Februar 2006)
+(Stand am 15. August 2006)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -727,7 +727,7 @@ SR 0.353.21
 
 Auslieferung
 
-Geltungsbereich am 17. November 2005
+Geltungsbereich am 22. Juni 200613
 Vertragsstaaten
 
 Ratifikation
@@ -761,23 +761,20 @@ Brunei
 Bulgarien
 Burkina Faso
 Chile*
+China*
+Hongkong*
+Macau*
 Cook-Inseln*
 Costa Rica
 Côte d'Ivoire
 Dänemark* ** a
 Deutschland**
 Dominica
+Dschibuti
 Ecuador*
 El Salvador*
-Estland* **
+Estland**
 Finnland**
-Frankreich* **
-Gabun
-Georgien*
-Ghana
-Grenada
-Griechenland
-Guatemala*
 
 24. September 2003 B
 1. März
@@ -821,6 +818,12 @@ Guatemala*
 1. Oktober
 2003 B
 10. November 2001
+19. April
+2006
+19. April
+2006
+19. April
+2006
 4. März
 2004
 24. Januar
@@ -832,23 +835,14 @@ Guatemala*
 17. Juni
 2004
 24. September 2004 B
+13. März
+2006
 9. Dezember 2003
 15. Mai
 2003 B
 22. Mai
 2002
 28. Juni
-2002
-7. Januar
-2002
-10. März
-2005
-27. September 2002
-6. September 2002
-13. Dezember 2001 B
-16. April
-2004
-12. Februar
 2002
 
 24. Oktober
@@ -898,6 +892,12 @@ Guatemala*
 2003
 10. April
 2002
+19. Mai
+2006
+19. Mai
+2006
+19. Mai
+2006
 3. April
 2004
 23. Februar
@@ -909,6 +909,8 @@ Guatemala*
 2004
 24. Oktober
 2004
+12. April
+2006
 8. Januar
 2004
 14. Juni
@@ -917,22 +919,13 @@ Guatemala*
 2002
 28. Juli
 2002
-10. April
-2002
-9. April
-2005
-27. Oktober
-2002
-6. Oktober
-2002
-10. April
-2002
-16. Mai
-2004
-10. April
-2002
+
+13
 
 16
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 0.353.22
 
@@ -945,16 +938,26 @@ Beitritt (B)
 
 Inkrafttreten
 
+Frankreich* **
+Gabun
+Georgien*
+Ghana
+Grenada
+Griechenland
+Guatemala*
 Guinea
 Honduras
 Indien
-Irland
+Indonesien*
+Irland**
 Island*
 Israel*
 Italien**
 Jamaika
-Japan
+Japan**
 Jordanien*
+Kambodscha
+Kamerun
 Kanada**
 Kap Verde
 Kasachstan
@@ -980,23 +983,26 @@ Mali
 Malta
 Marokko
 Marshallinseln
-Mauretanien
-Mauritius*
-Mazedonien*
-Mexiko
-Mikronesien
-Moldau*
-Monaco*
-Mongolei
-Mosambik*
-Nauru
 
+7. Januar
+2002
+10. März
+2005
+27. September 2002
+6. September 2002
+13. Dezember 2001 B
+16. April
+2004
+12. Februar
+2002
 14. Juli
 2003
 25. März
 2003
 22. April
 2003
+29. Juni
+2006
 30. Juni
 2005
 15. April
@@ -1010,6 +1016,9 @@ Nauru
 2002
 28. August
 2003
+12. Dezember 2005
+6. Februar
+2006
 19. Februar
 2002
 10. Mai
@@ -1050,30 +1059,29 @@ Nauru
 19. September 2002
 27. Januar
 2003 B
-30. April
-2003 B
-14. Dezember 2004
-30. August
-2004
-20. Januar
-2003
-23. September 2002
-10. Oktober
-2002
-10. November 2001
-25. Februar
-2004
-14. Januar
-2003
-24. Mai
-2005
 
+10. April
+2002
+9. April
+2005
+27. Oktober
+2002
+6. Oktober
+2002
+10. April
+2002
+16. Mai
+2004
+10. April
+2002
 13. August
 2003
 24. April
 2003
 22. Mai
 2003
+29. Juli
+2006
 30. Juli
 2005
 15. Mai
@@ -1087,6 +1095,10 @@ Nauru
 11. Juli
 2002
 27. September 2003
+11. Januar
+2006
+8. März
+2006
 10. April
 2002
 9. Juni
@@ -1132,6 +1144,135 @@ Nauru
 2002
 26. Februar
 2003
+17
+
+0.353.22
+
+Auslieferung
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Mauretanien
+Mauritius*
+Mazedonien*
+Mexiko
+Mikronesien
+Moldau*
+Monaco*
+Mongolei
+Mosambik*
+Nauru
+Neuseeland* b
+Nicaragua*
+Niederlande* ** c
+Aruba
+Niger
+Nigeria
+Norwegen* **
+Österreich**
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen*
+Polen**
+Portugal**
+Ruanda
+Rumänien*
+Russland*
+St. Kitts und Nevis
+St. Vincent und die Grenadinen*
+Samoa
+San Marino
+Schweden**
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Singapur*
+Slowakei*
+Slowenien
+Spanien* **
+Sri Lanka
+Südafrika
+
+30. April
+2003 B
+14. Dezember 2004
+30. August
+2004
+20. Januar
+2003
+23. September 2002
+10. Oktober
+2002
+10. November 2001
+25. Februar
+2004
+14. Januar
+2003
+24. Mai
+2005
+4. November 2002
+14. November 2002
+7. Februar
+2002
+23. März
+2005
+30. September 2004 B
+16. Juni
+2003
+15. Juli
+2002
+15. April
+2002
+14. November 2001 B
+3. Juli
+2002
+30. September 2003 B
+30. November 2004
+10. November 2001
+7. Januar
+2004
+26. September 2003
+18. Oktober
+2002
+13. Mai
+2002
+9. Januar
+2003
+27. November 2002
+16. November 2001
+28. März
+2002
+27. September 2002
+12. März
+2002
+6. Juni
+2002
+23. September 2003
+24. September 2004 B
+10. Oktober
+2002
+30. März
+2004
+26. September 2003
+30. Dezember 2002
+13. September 2002
+23. September 2004
+9. April
+2002
+8. September 2000
+1. Mai
+2003
+
 30. Mai
 2003
 13. Januar
@@ -1150,72 +1291,10 @@ Nauru
 2003
 23. Juni
 2005
-17
-
-0.353.22
-
-Auslieferung
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Neuseeland* b
-Nicaragua*
-Niederlandec
-Aruba
-Niger
-Nigeria
-Norwegen* **
-Österreich**
-Palau
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen*
-Polen
-Portugal**
-Ruanda
-Rumänien*
-Russland*
-St. Kitts und Nevis
-St. Vincent und die Grenadinen*
-Samoa
-San Marino
-Schweden**
-Schweiz
-Senegal
-Serbien und Montenegro
-Seychellen
-Sierra Leone
-Singapur*
-Slowakei*
-Slowenien
-Spanien* **
-Sri Lanka
-Südafrika
-Sudan
-Swasiland
-Syrien*
-Tadschikistan
-Tansania
-Thailand*
-Togo
-Tonga
-Tunesien*
-Türkei*
-
-4. November 2002
-14. November 2002
-
 4. Dezember 2002
 14. Dezember 2002
-1. Januar
-1999
+10. April
+2002
 23. März
 2005
 30. Oktober
@@ -1276,95 +1355,8 @@ Türkei*
 2002
 31. Mai
 2003
-4. Juni
-2003
-4. Mai
-2003
-24. Mai
-2005
-15. August
-2004
-21. Februar
-2003
-29. Oktober
-2004
-9. April
-2003
-8. Januar
-2003
-10. Juli
-2003
-28. Juli
-2002
 
 18
-
-23. März
-2005
-30. September 2004 B
-16. Juni
-2003
-15. Juli
-2002
-15. April
-2002
-14. November 2001 B
-3. Juli
-2002
-30. September 2003 B
-30. November 2004
-10. November 2001
-7. Januar
-2004
-26. September 2003
-18. Oktober
-2002
-13. Mai
-2002
-9. Januar
-2003
-27. November 2002
-16. November 2001
-28. März
-2002
-27. September 2002
-12. März
-2002
-6. Juni
-2002
-23. September 2003
-24. September 2004 B
-10. Oktober
-2002
-30. März
-2004
-26. September 2003
-30. Dezember 2002
-13. September 2002
-23. September 2004
-9. April
-2002
-8. September 2000
-1. Mai
-2003
-5. Mai
-2003
-4. April
-2003 B
-24. April
-2005 B
-16. Juli
-2004
-22. Januar
-2003 B
-29. September 2004
-10. März
-2003
-9. Dezember 2002 B
-10. Juni
-2003
-28. Juni
-2002
 
 0.353.22
 
@@ -1377,6 +1369,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sudan
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
+Thailand*
+Togo
+Tonga
+Tschechische Republik
+Tunesien*
+Türkei*
 Turkmenistan
 Uganda
 Ukraine
@@ -1391,6 +1394,25 @@ Vereinigtes Königreich**
 Vietnam*
 Zypern*
 
+5. Mai
+2003
+4. April
+2003 B
+24. April
+2005 B
+16. Juli
+2004
+22. Januar
+2003 B
+29. September 2004
+10. März
+2003
+9. Dezember 2002 B
+27. Dezember 2005
+10. Juni
+2003
+28. Juni
+2002
 7. Januar
 2005 B
 5. November 2003
@@ -1412,6 +1434,28 @@ Zypern*
 25. September 2002 B
 30. November 2001
 
+4. Juni
+2003
+4. Mai
+2003
+24. Mai
+2005
+15. August
+2004
+21. Februar
+2003
+29. Oktober
+2004
+9. April
+2003
+8. Januar
+2003
+26. Januar
+2006
+10. Juli
+2003
+28. Juli
+2002
 6. Februar
 2005
 5. Dezember 2003
