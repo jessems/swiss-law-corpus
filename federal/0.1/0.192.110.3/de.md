@@ -4,8 +4,8 @@ sr: "0.192.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/779_805_797"
 title: "Allgemeines Abkommen vom 2. September 1949 über die Vorrechte und Immunitäten des Europarates"
 lang: "de"
-version: "2003-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20031128/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20031128-de-pdf-a.pdf"
+version: "2006-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20060622/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20060622-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. September 19652
 Schweizerische Beitrittsurkunde hinterlegt am 29. November 1965
 In Kraft getreten für die Schweiz am 29. November 1965
 
-(Stand am 2. März 2004)
+(Stand am 15. August 2006)
 
 Die Regierungen des Königreichs Belgien, des Königreichs Dänemark, der Französischen Republik, des Königreichs Griechenland, der Irischen Republik, der Italienischen Republik, des Grossherzogtums Luxemburg, des Königreichs der Niederlande, des Königreichs Norwegen, des Königreichs Schweden, der Türkischen
 Republik und des Vereinigten Königreichs Grossbritannien und Nordirland;
@@ -98,8 +98,7 @@ eines Mitgliedes erhoben werden, insoweit zu berücksichtigen, als er der
 Auffassung ist, ihnen ohne Beeinträchtigung seiner Interessen stattgeben zu
 können.
 
-Vorrechte und Immunitäten des Europarates –
-Allgemeines Abkommen
+Vorrechte und Immunitäten des Europarates – Allgemeines Abk.
 
 0.192.110.3
 
@@ -135,7 +134,7 @@ Die Vertreter im Ministerkomitee geniessen während der Wahrnehmung ihrer Aufgab
 Immunitäten:
 a.
 
-Immunität von Festnahme oder Haft und von der Beschlagnahme ihres persönlichen Gepäcks und, in bezug auf Handlungen, die sie in amtlicher
+Immunität von Festnahme oder Haft und von der Beschlagnahme ihres persönlichen Gepäcks und, in Bezug auf Handlungen, die sie in amtlicher
 Eigenschaft vorgenommen haben, einschliesslich ihrer mündlichen und
 schriftlichen Äusserung Immunität von jeder Gerichtsbarkeit;
 
@@ -188,8 +187,7 @@ Delegationssekretäre.
 
 4
 
-Vorrechte und Immunitäten des Europarates –
-Allgemeines Abkommen
+Vorrechte und Immunitäten des Europarates – Allgemeines Abk.
 
 0.192.110.3
 
@@ -231,17 +229,17 @@ Diese Immunität gilt auch für ihre Reisen zum Tagungsort der Beratenden Versam
 Tat ertappt wird, und berührt ferner nicht das Recht der Versammlung, die Befreiung
 eines Vertreters oder Stellvertreters aufzuheben.
 
+Teil VI
+Beamte des Rates
+Art. 16
+Ausser den im nachstehenden Artikel 18 vorgesehenen Vorrechten und Immunitäten
+geniessen der Generalsekretär und der stellvertretende Generalsekretär für sich
 5
 
 0.192.110.3
 
 Internationale Organisationen
 
-Teil VI
-Beamte des Rates
-Art. 16
-Ausser den im nachstehenden Artikel 18 vorgesehenen Vorrechten und Immunitäten
-geniessen der Generalsekretär und der stellvertretende Generalsekretär für sich
 selbst, ihre Ehegatten und minderjährigen Kinder die Vorrechte, Immunitäten,
 Befreiungen und Erleichterungen, die nach dem Völkerrecht diplomatischen Vertretern gewährt werden.
 Art. 17
@@ -267,7 +265,7 @@ noch den Formalitäten der Registrierung der Ausländer unterworfen;
 
 d.
 
-geniessen in bezug auf Devisenerleichterungen dieselben Vorrechte wie die
+geniessen in Bezug auf Devisenerleichterungen dieselben Vorrechte wie die
 im vergleichbaren Rang stehenden Beamten der diplomatischen Missionen,
 die bei der betreffenden Regierung akkreditiert sind;
 
@@ -285,17 +283,16 @@ Art. 19
 Die Vorrechte, Immunitäten und Erleichterungen werden den Beamten im Interesse
 des Rates und nicht zu ihrem persönlichen Vorteil gewährt. Der Generalsekretär
 kann und muss die einem Beamten gewährte Immunität in allen Fällen aufheben, in
-6
-
-Vorrechte und Immunitäten des Europarates –
-Allgemeines Abkommen
-
-0.192.110.3
-
 denen nach seiner Auffassung die Immunität die normale Durchführung eines Gerichtsverfahrens verhindern würde, und in denen sie ohne Beeinträchtigung der
 Interessen des Rates aufgehoben werden kann. Für die Aufhebung der Immunität des
 Generalsekretärs und des stellvertretenden Generalsekretärs ist das Ministerkomitee
 zuständig.
+
+6
+
+Vorrechte und Immunitäten des Europarates – Allgemeines Abk.
+
+0.192.110.3
 
 Teil VII
 Zusatzabkommen
@@ -316,8 +313,6 @@ Art. 22
 Dieses Abkommen bedarf der Ratifizierung. Die Ratifikationsurkunden sind beim
 Generalsekretär des Europarates zu hinterlegen. Das Abkommen tritt in Kraft, sobald sieben Unterzeichnerstaaten ihre Ratifikationsurkunden hinterlegt haben.
 Bis zum Inkrafttreten des Abkommens gemäss dem vorstehenden Absatz vereinbaren die Unterzeichnerstaaten, um eine reibungslose Tätigkeit des Rates zu ermöglichen, dieses Abkommen alsbald nach seiner Unterzeichnung gemäss ihren verfassungsrechtlichen Bestimmungen vorläufig anzuwenden.
-Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
-dieses Allgemeine Abkommen unterschrieben.
 
 7
 
@@ -325,6 +320,8 @@ dieses Allgemeine Abkommen unterschrieben.
 
 Internationale Organisationen
 
+Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
+dieses Allgemeine Abkommen unterschrieben.
 Geschehen zu Paris am 2. September 1949 in französischer und englischer Sprache,
 wobei beide Fassungen gleichermassen verbindlich sind, in einem einzigen Exemplar, das in den Archiven des Europarates auf bewahrt wird. Der Generalsekretär
 übermittelt jeder Unterzeichnerregierung eine beglaubigte Ausfertigung.
@@ -334,14 +331,15 @@ wobei beide Fassungen gleichermassen verbindlich sind, in einem einzigen Exempla
 
 0.192.110.3
 
-Vorrechte und Immunitäten des Europarates –
-Allgemeines Abkommen
+Vorrechte und Immunitäten des Europarates – Allgemeines Abk.
 
-Geltungsbereich des Abkommens am 28. November 2003
+Geltungsbereich am 22. Juni 20064
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+
+Inkrafttreten
 
 Albanien
 Andorra
@@ -368,6 +366,7 @@ Luxemburg
 Malta
 Mazedonien
 Moldau
+Monaco
 Niederlande
 Norwegen
 Österreich
@@ -378,187 +377,150 @@ Russland
 San Marino
 Schweden
 Schweiz
+Serbien
 Slowakei
 Slowenien
 Spanien
-Tschechische Republik
-Türkei
-Ukraine
-Ungarn
 
 4. Juni
-24. November
+1998 B
+24. November 1998 B
 25. Juni
-16. Januar
-5. April
-3. Oktober
-7. Mai
-2. September
-10. September
-11. Januar
-16. November
-10. März
-25. Mai
-17. November
-21. September
-11. März
-7. Februar
-11. Oktober
-15. Januar
-16. Mai
-22. Juli
-10. September
-22. Januar
-10. April
-2. Oktober
-18. März
-1. Dezember
-9. Mai
-16. März
-6. Juli
-4. Oktober
-28. Februar
-22. März
-25. September
-29. November
-5. Dezember
-8. November
-23. Juni
-28. April
-7. Januar
-6. November
-6. November
-
-In-Kraft-Treten
-
-1998 B
-1998 B
 2001 B
+16. Januar
 2002 B
+5. April
 1951
+3. Oktober
 2003 B
+7. Mai
 1992 B
-1953
-1954 B
+2. September 1953
+10. September 1954 B
+11. Januar
 1995 B
-1989 B
+16. November 1989 B
+10. März
 1978
+25. Mai
 2000 B
-1953
-1967
+17. November 1953
+21. September 1967
+11. März
 1955 B
+7. Februar
 1952
+11. Oktober
 1997 B
+15. Januar
 1998 B
+16. Mai
 1979 B
+22. Juli
 1998 B
-1952
+10. September 1952
+22. Januar
 1969 B
+10. April
 1997 B
+2. Oktober
 1997 B
+30. November 2005 B
+18. März
 1950
-1949
+1. Dezember 1949
+9. Mai
 1957 B
+16. März
 1993 B
+6. Juli
 1982 B
+4. Oktober
 1994 B
+28. Februar
 1996 B
+22. März
 1989 B
-1950
-1965 B
-1996 B
-1994 B
+25. September 1950
+29. November 1965 B
+26. April
+2005 B
+5. Dezember 1996 B
+8. November 1994 B
+23. Juni
 1982 B
-1995 B
-1960
-1996 B
-1990 B
 
 4. Juni
-24. November
+1998
+24. November 1998
 25. Juni
-16. Januar
-10. September
-3. Oktober
-7. Mai
-2. September
-11. Juli
-11. Januar
-16. November
-10. März
-25. Mai
-17. November
-21. September
-11. Juli
-10. September
-11. Oktober
-15. Januar
-16. Mai
-22. Juli
-10. September
-22. Januar
-10. April
-2. Oktober
-10. September
-10. September
-9. Mai
-16. März
-6. Juli
-4. Oktober
-28. Februar
-22. März
-10. September
-29. November
-5. Dezember
-8. November
-23. Juni
-28. April
-7. Januar
-6. November
-6. November
-
-1998
-1998
 2001
+16. Januar
 2002
-1952
+10. September 1952
+3. Oktober
 2003
+7. Mai
 1992
-1953
+2. September 1953
+11. Juli
 1956
+11. Januar
 1995
-1989
+16. November 1989
+10. März
 1978
+25. Mai
 2000
-1953
-1967
+17. November 1953
+21. September 1967
+11. Juli
 1956
-1952
+10. September 1952
+11. Oktober
 1997
+15. Januar
 1998
+16. Mai
 1979
+22. Juli
 1998
-1952
+10. September 1952
+22. Januar
 1969
+10. April
 1997
+2. Oktober
 1997
-1952
-1952
+30. November 2005
+10. September 1952
+10. September 1952
+9. Mai
 1957
+16. März
 1993
+6. Juli
 1982
+4. Oktober
 1994
+28. Februar
 1996
+22. März
 1989
-1952
-1965
-1996
-1994
+10. September 1952
+29. November 1965
+26. April
+2005
+5. Dezember 1996
+8. November 1994
+23. Juni
 1982
-1995
-1960
-1996
-1990
+
+4
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 9
 
 0.192.110.3
@@ -570,21 +532,31 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
 Vereinigtes Königreich
 Zypern
 
-25. September
-30. November
+28. April
+1995 B
+7. Januar
+1960
+6. November 1996 B
+6. November 1990 B
+25. September 1950
+30. November 1967 B
+
+28. April
+1995
+7. Januar
+1960
+6. November 1996
+6. November 1990
+10. September 1952
+30. November 1967
 
 10
-
-In-Kraft-Treten
-
-1950
-1967 B
-
-10. September
-30. November
-
-1952
-1967

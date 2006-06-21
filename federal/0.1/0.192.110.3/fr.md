@@ -4,8 +4,8 @@ sr: "0.192.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/779_805_797"
 title: "Accord général du 2 septembre 1949 sur les privilèges et immunités du Conseil de l'Europe"
 lang: "fr"
-version: "2003-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20031128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20031128-fr-pdf-a.pdf"
+version: "2006-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20060622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20060622-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 20 septembre 19651
 Instrument d’adhésion déposé par la Suisse le 29 novembre 1965
 Entré en vigueur pour la Suisse le 29 novembre 1965
 
-(Etat le 2 mars 2004)
+(Etat le 15 août 2006)
 
 Les Gouvernements du Royaume de Belgique, du Royaume de Danemark, de la République Française, du Royaume de Grèce, de la République Irlandaise, de la République Italienne, du Grand-Duché de Luxembourg, du Royaume des Pays-Bas, du
 Royaume de Norvège, du Royaume de Suède, de la République Turque et du
@@ -214,7 +214,7 @@ Les représentants à l’Assemblée Consultative et leurs suppléants ne peuven
 l’exercice de leurs fonctions.
 Art. 15
 Pendant la durée des sessions de l’Assemblée Consultative, les représentants à
-l’Assemblée et leurs suppléants, qu'ils soient parlementaires ou non, bénéficient:
+l’Assemblée et leurs suppléants, qu’ils soient parlementaires ou non, bénéficient:
 a.
 
 Sur leur territoire national, des immunités reconnues aux membres du Parlement de leurs pays;
@@ -284,7 +284,7 @@ leurs fonctions.
 Art. 19
 Les privilèges, immunités et facilités sont accordés aux agents dans l’intérêt du
 Conseil et non à leur avantage personnel. Le Secrétaire Général peut et doit lever
-l’immunité accordée à un agent dans tous les cas où, à son avis, cette immunité empêcherait l'exercice normal d’une action de justice et pourrait être levée sans que
+l’immunité accordée à un agent dans tous les cas où, à son avis, cette immunité empêcherait l’exercice normal d’une action de justice et pourrait être levée sans que
 cette mesure portât préjudice aux intérêts du Conseil. A l’égard du Secrétaire Général et du Secrétaire Général adjoint, le Comité des Ministres a qualité pour prononcer
 la levée des immunités.
 
@@ -331,7 +331,7 @@ les signataires.
 
 Organisations internationales
 
-Champ d’application de l’accord le 28 novembre 2003
+Champ d’application le 22 juin 20063
 Etats parties
 
 Ratification
@@ -366,6 +366,7 @@ Luxembourg
 Macédoine
 Malte
 Moldova
+Monaco
 Norvège
 Pays-Bas
 Pologne
@@ -375,8 +376,7 @@ Roumanie
 Royaume-Uni
 Russie
 Saint-Marin
-Slovaquie
-Slovénie
+Serbie
 
 4 juin
 10 septembre
@@ -407,6 +407,7 @@ Slovénie
 10 avril
 22 janvier
 2 octobre
+30 novembre
 1er décembre
 18 mars
 16 mars
@@ -416,8 +417,9 @@ Slovénie
 25 septembre
 28 février
 22 mars
-5 décembre
-8 novembre
+26 avril
+
+3
 
 8
 
@@ -452,6 +454,7 @@ Entrée en vigueur
 1997 A
 1969 A
 1997 A
+2005 A
 1949
 1950
 1993 A
@@ -461,8 +464,7 @@ Entrée en vigueur
 1950
 1996 A
 1989 A
-1996 A
-1994 A
+2005 A
 
 4 juin
 11 juillet
@@ -493,6 +495,7 @@ Entrée en vigueur
 10 avril
 22 janvier
 2 octobre
+30 novembre
 10 septembre
 10 septembre
 16 mars
@@ -502,8 +505,10 @@ Entrée en vigueur
 10 septembre
 28 février
 22 mars
-5 décembre
-8 novembre
+26 avril
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 1998
 1956
@@ -534,6 +539,7 @@ Entrée en vigueur
 1997
 1969
 1997
+2005
 1952
 1952
 1993
@@ -543,8 +549,7 @@ Entrée en vigueur
 1952
 1996
 1989
-1996
-1994
+2005
 
 Privilèges et immunités du Conseil de l’Europe – Ac. général
 
@@ -553,11 +558,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Slovaquie
+Slovénie
 Suède
 Suisse
 Turquie
 Ukraine
 
+5 décembre
+8 novembre
 25 septembre
 29 novembre
 7 janvier
@@ -567,16 +576,22 @@ Ukraine
 
 Entrée en vigueur
 
+1996 A
+1994 A
 1950
 1965 A
 1960
 1996 A
 
+5 décembre
+8 novembre
 10 septembre
 29 novembre
 7 janvier
 6 novembre
 
+1996
+1994
 1952
 1965
 1960
