@@ -4,8 +4,8 @@ sr: "0.192.110.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/779_805_797"
 title: "Accordo generale del 2 settembre 1949 concernente i privilegi e le immunità del Consiglio d'Europa"
 lang: "it"
-version: "2003-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20031128/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20031128-it-pdf-a.pdf"
+version: "2006-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/779_805_797/20060622/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-779_805_797-20060622-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 20 settembre 19652
 Istrumento d’adesione depositato dalla Svizzera il 29 novembre 1965
 Entrato in vigore per la Svizzera il 29 novembre 1965
 
-(Stato 2 marzo 2004)
+(Stato 15 agosto 2006)
 
 I Governi del Regno di Belgio, del Regno di Danimarca, della Repubblica Francese,
 del Regno di Grecia, della Repubblica Irlandese, della Repubblica Italiana, del
@@ -47,8 +47,8 @@ scopo.
 
 RU 1966 795
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 1966 795
 3
@@ -187,11 +187,13 @@ senza nuocere allo scopo per cui è concessa.
 Art. 12
 a.
 
-Le disposizioni degli articoli 9, 10 e 11 non sono opponibili alle autorità dello Stato di cui la persona è cittadina oppure è o è stata rappresentante;
+Le disposizioni degli articoli 9, 10 e 11 non sono opponibili alle autorità
+dello Stato di cui la persona è cittadina oppure è o è stata rappresentante;
 
 b.
 
-è rappresentante secondo gli articoli 9, 10, 11 e 12a, ogni rappresentante, delegato aggiunto, consigliere, perito tecnico e segretario di delegazione.
+è rappresentante secondo gli articoli 9, 10, 11 e 12a, ogni rappresentante,
+delegato aggiunto, consigliere, perito tecnico e segretario di delegazione.
 
 Titolo V
 Rappresentanti all’Assemblea Consultiva
@@ -272,7 +274,8 @@ degli stranieri;
 
 d.
 
-godono, quanto alle agevolezze di cambio, dei privilegi concessi ai funzionari di grado equiparabile delle missioni diplomatiche accreditate presso il governo interessato;
+godono, quanto alle agevolezze di cambio, dei privilegi concessi ai funzionari di grado equiparabile delle missioni diplomatiche accreditate presso il
+governo interessato;
 
 e.
 
@@ -334,7 +337,7 @@ tutti i governi firmatari.
 
 Organizzazioni internazionali
 
-Campo di applicazione dell’accordo il 28 novembre 2003
+Campo d'applicazione il 22 giugno 20064
 Stati partecipanti
 
 Ratifica
@@ -367,6 +370,7 @@ Lussemburgo
 Macedonia
 Malta
 Moldova
+Monaco
 Norvegia
 Paesi Bassi
 Polonia
@@ -376,12 +380,9 @@ Repubblica Ceca
 Romania
 Russia
 San Marino
+Serbia
 Slovacchia
 Slovenia
-Spagna
-Svezia
-Svizzera
-Turchia
 
 4 giugno
 24 novembre
@@ -410,6 +411,7 @@ Turchia
 10 aprile
 22 gennaio
 2 ottobre
+30 novembre
 1° dicembre
 18 marzo
 16 marzo
@@ -419,12 +421,11 @@ Turchia
 4 ottobre
 28 febbraio
 22 marzo
+26 aprile
 5 dicembre
 8 novembre
-23 giugno
-25 settembre
-29 novembre
-7 gennaio
+
+4
 
 8
 
@@ -457,6 +458,7 @@ Entrata in vigore
 1997 A
 1969 A
 1997 A
+2005 A
 1949
 1950
 1993 A
@@ -466,12 +468,9 @@ Entrata in vigore
 1994 A
 1996 A
 1989 A
+2005 A
 1996 A
 1994 A
-1982 A
-1950
-1965 A
-1960
 
 4 giugno
 24 novembre
@@ -500,6 +499,7 @@ Entrata in vigore
 10 aprile
 22 gennaio
 2 ottobre
+30 novembre
 10 settembre
 10 settembre
 16 marzo
@@ -509,12 +509,9 @@ Entrata in vigore
 4 ottobre
 28 febbraio
 22 marzo
+26 aprile
 5 dicembre
 8 novembre
-23 giugno
-10 settembre
-29 novembre
-7 gennaio
 
 1998
 1998
@@ -543,6 +540,7 @@ Entrata in vigore
 1997
 1969
 1997
+2005
 1952
 1952
 1993
@@ -552,12 +550,12 @@ Entrata in vigore
 1994
 1996
 1989
+2005
 1996
 1994
-1982
-1952
-1965
-1960
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 Privilegi e immunità del Consiglio d’Europa – Accordo generale
 
@@ -566,9 +564,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Spagna
+Svezia
+Svizzera
+Turchia
 Ucraina
 Ungheria
 
+23 giugno
+25 settembre
+29 novembre
+7 gennaio
 6 novembre
 6 novembre
 
@@ -576,12 +582,24 @@ Ungheria
 
 Entrata in vigore
 
+1982 A
+1950
+1965 A
+1960
 1996 A
 1990 A
 
+23 giugno
+10 settembre
+29 novembre
+7 gennaio
 6 novembre
 6 novembre
 
+1982
+1952
+1965
+1960
 1996
 1990
 
