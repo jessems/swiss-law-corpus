@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statuto del 31 ottobre 1951 della Conferenza dell'Aia di diritto internazionale privato"
 lang: "it"
-version: "2003-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20030825/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20030825-it-pdf-a.pdf"
+version: "2006-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20060622/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20060622-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 5 marzo 19573
 Istrumento d’approvazione depositato dalla Svizzera il 6 maggio 1957
 Entrato in vigore per la Svizzera il 6 maggio 1957
 
-(Stato 25 novembre 2003)
+(Stato 15 agosto 2006)
 
 I Governi dei Paesi qui di seguito elencati:
 Austria, Belgio, Danimarca, Finlandia, Francia, Repubblica Federale di Germania,
@@ -46,8 +46,8 @@ dello Stato interessato.
 
 RU 1957 495; FF 1956 II 285 ediz. ted. 289 ediz. franc.
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 Nella RU: erroneamente, 1° marzo 1954.
 3
@@ -178,13 +178,15 @@ Non pubblicato nella RU.
 
 Statuto della Conferenza dell’Aia
 
-Campo d’applicazione dello statuto il 25 agosto 2003
+Campo d'applicazione il 22 giugno 20066
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
+
+Entrata in vigore
 
 Albania
 Argentina
@@ -213,6 +215,7 @@ Giappone
 Giordania
 Grecia
 Irlanda
+Islanda
 Israele
 Italia
 Lettonia
@@ -224,179 +227,153 @@ Marocco
 Messico
 Monaco
 Norvegia
-Nuova Zelanda
-Paesi Bassi
-Panama
 
 4 giugno
+2002
 28 aprile
-1° novembre
-16 settembre
+1972
+1° novembre 1973
+16 settembre 1954
 12 luglio
-1° settembre
+2001
+1° settembre 1953
 7 giugno
+2001
 23 febbraio
+2001
 22 aprile
+1999
 7 ottobre
+1968
 25 aprile
+1986
 3 luglio
+1987
 18 agosto
+1999
 8 ottobre
-20 agosto
-1° ottobre
-26 febbraio
-24 aprile
-13 maggio
-2 dicembre
-20 aprile
-28 maggio
-14 dicembre
-27 giugno
-13 giugno
-26 agosto
-26 agosto
-24 settembre
-26 giugno
-11 agosto
-12 marzo
-1° dicembre
-2 ottobre
-30 gennaio
-6 settembre
-18 marzo
-8 agosto
-15 luglio
-5 febbraio
-25 settembre
-29 maggio
-
-Entrata in vigore
-
-2002
-1972
-1973
-1954
-2001
-1953
-2001
-2001
-1999
-1968
-1986
-1987
-1999
 1984
+20 agosto
 1997
+1° ottobre
 1995 S
+26 febbraio
 1954
+24 aprile
 1961
+13 maggio
 1998
-1955
+2 dicembre 1955
+20 aprile
 1964
+28 maggio
 2001
-1955
+14 dicembre 1955
+27 giugno
 1957
+13 giugno
 2001
+26 agosto
 1955
+26 agosto
 1955
-1964
+14 novembre 2003
+24 settembre 1964
+26 giugno
 1957
+11 agosto
 1992
+12 marzo
 1956
-1993 S
+1° dicembre 1993 S
+2 ottobre
 2002
+30 gennaio
 1995
-1993
+6 settembre 1993
+18 marzo
 1986
+8 agosto
 1996
+15 luglio
 1955
-2002
-1954
-2002
 
 4 giugno
+2002
 28 aprile
-1° novembre
-15 luglio
-12 luglio
-15 luglio
-7 giugno
-23 febbraio
-22 aprile
-7 ottobre
-25 aprile
-3 luglio
-20 dicembre
-8 ottobre
-20 agosto
-12 giugno
-15 luglio
-24 aprile
-13 maggio
-2 dicembre
-20 aprile
-28 maggio
-14 dicembre
-27 giugno
-13 giugno
-26 agosto
-26 agosto
-24 settembre
-26 giugno
-11 agosto
-12 marzo
-20 settembre
-2 ottobre
-30 gennaio
-6 settembre
-18 marzo
-8 agosto
-15 luglio
-5 febbraio
-15 luglio
-29 maggio
-
-2002
 1972
-1973
+1° novembre 1973
+15 luglio
 1955
+12 luglio
 2001
+15 luglio
 1955
+7 giugno
 2001
+23 febbraio
 2001
+22 aprile
 1999
+7 ottobre
 1968
+25 aprile
 1986
+3 luglio
 1987
-1999
+20 dicembre 1999
+8 ottobre
 1984
+20 agosto
 1997
+12 giugno
 1995
+15 luglio
 1955
+24 aprile
 1961
+13 maggio
 1998
-1955
+2 dicembre 1955
+20 aprile
 1964
+28 maggio
 2001
-1955
+14 dicembre 1955
+27 giugno
 1957
+13 giugno
 2001
+26 agosto
 1955
+26 agosto
 1955
-1964
+14 novembre 2003
+24 settembre 1964
+26 giugno
 1957
+11 agosto
 1992
+12 marzo
 1956
-1993
+20 settembre 1993
+2 ottobre
 2002
+30 gennaio
 1995
-1993
+6 settembre 1993
+18 marzo
 1986
+8 agosto
 1996
+15 luglio
 1955
-2002
-1955
-2002
+
+6
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 5
 
 0.201
@@ -410,6 +387,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nuova Zelandaa
+Paesi Bassi
+Antille olandesi
+Aruba
+Panama
+Paraguay
 Perù
 Polonia
 Portogallo
@@ -417,7 +400,7 @@ Regno Unito
 Repubblica Ceca
 Romania
 Russia
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
@@ -428,10 +411,17 @@ Suriname
 Svezia
 Svizzera
 Turchia
+Ucraina
 Ungheria
 Uruguay
 Venezuela
 
+5 febbraio
+25 settembre
+25 settembre
+29 gennaio
+29 maggio
+28 giugno
 29 gennaio
 29 maggio
 8 dicembre
@@ -451,13 +441,24 @@ Venezuela
 6 maggio
 26 agosto
 6 gennaio
+6 gennaio
 27 luglio
 25 luglio
 
+a
+
 6
+
+Lo statuto non vale per Tokelau.
 
 Entrata in vigore
 
+2002
+1954
+1954
+1986
+2002
+2005
 2001
 1984
 1953
@@ -476,10 +477,17 @@ Entrata in vigore
 1953
 1957
 1955
+2003
 1987
 1983
 1979
 
+5 febbraio
+15 luglio
+15 luglio
+1° gennaio
+29 maggio
+28 giugno
 29 gennaio
 29 maggio
 15 luglio
@@ -498,10 +506,17 @@ Entrata in vigore
 15 luglio
 6 maggio
 26 agosto
+3 dicembre
 6 gennaio
 27 luglio
 25 luglio
 
+2002
+1955
+1955
+1986
+2002
+2005
 2001
 1984
 1955
@@ -520,6 +535,7 @@ Entrata in vigore
 1955
 1957
 1955
+2003
 1987
 1983
 1979

@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statut du 31 octobre 1951 de la Conférence de La Haye de droit international privé"
 lang: "fr"
-version: "2003-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20030825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20030825-fr-pdf-a.pdf"
+version: "2006-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20060622/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20060622-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 5 mars 19572
 Instrument d’acceptation déposé par la Suisse le 6 mai 1957
 Entré en vigueur pour la Suisse le 6 mai 1957
 
-(Etat le 25 novembre 2003)
+(Etat le 15 août 2006)
 
 Les Gouvernements des Pays ci-après énumérés:
 La République Fédérale d’Allemagne, l’Autriche, la Belgique, le Danemark,
@@ -169,7 +169,7 @@ Non publié au RO.
 
 Statut de la Conférence de La Haye
 
-Champ d’application du Statut le 25 août 2003
+Champ d’application le 22 juin 20065
 Etats parties
 
 Ratification
@@ -206,6 +206,7 @@ Géorgie
 Grèce
 Hongrie
 Irlande
+Islande
 Israël
 Italie
 Japon
@@ -215,10 +216,6 @@ Luxembourg
 Macédoine
 Malaisie
 Malte
-Maroc
-Mexique
-Monaco
-Norvège
 
 14 février
 4 juin
@@ -249,6 +246,7 @@ Norvège
 26 août
 6 janvier
 26 août
+14 novembre
 24 septembre
 26 juin
 27 juin
@@ -258,10 +256,8 @@ Norvège
 1er décembre
 2 octobre
 30 janvier
-6 septembre
-18 mars
-8 août
-15 juillet
+
+5
 
 Entrée en vigueur
 
@@ -294,6 +290,7 @@ Entrée en vigueur
 1955
 1987
 1955
+2003
 1964
 1957
 1957
@@ -303,10 +300,6 @@ Entrée en vigueur
 1993 S
 2002
 1995
-1993
-1986
-1996
-1955
 
 14 février
 4 juin
@@ -337,6 +330,7 @@ Entrée en vigueur
 26 août
 6 janvier
 26 août
+14 novembre
 24 septembre
 26 juin
 27 juin
@@ -346,10 +340,6 @@ Entrée en vigueur
 20 septembre
 2 octobre
 30 janvier
-6 septembre
-18 mars
-8 août
-15 juillet
 
 2002
 2002
@@ -380,6 +370,7 @@ Entrée en vigueur
 1955
 1987
 1955
+2003
 1964
 1957
 1957
@@ -389,10 +380,10 @@ Entrée en vigueur
 1993
 2002
 1995
-1993
-1986
-1996
-1955
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
 5
 
 0.201
@@ -406,9 +397,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Nouvelle-Zélande
+Maroc
+Mexique
+Monaco
+Norvège
+Nouvelle-Zélandea
 Panama
+Paraguay
 Pays-Bas
+Antilles néerlandaises
+Aruba
 Pérou
 Pologne
 Portugal
@@ -416,7 +414,7 @@ République tchèque
 Roumanie
 Royaume-Uni
 Russie
-Serbie-et-Monténégro
+Serbie
 Slovaquie
 Slovénie
 Sri Lanka
@@ -424,12 +422,20 @@ Suède
 Suisse
 Suriname
 Turquie
+Ukraine
 Uruguay
 Venezuela
 
+6 septembre
+18 mars
+8 août
+15 juillet
 5 février
 29 mai
+28 juin
 25 septembre
+25 septembre
+29 janvier
 29 janvier
 29 mai
 8 décembre
@@ -445,16 +451,28 @@ Venezuela
 6 mai
 7 octobre
 26 août
+3 décembre
 27 juillet
 25 juillet
 
+a
+
 6
+
+Le statut ne s’applique pas au Tokélaou.
 
 Entrée en vigueur
 
+1993
+1986
+1996
+1955
 2002
 2002
+2005
 1954
+1954
+1986
 2001
 1984
 1953
@@ -470,12 +488,20 @@ Entrée en vigueur
 1957
 1977
 1955
+2003
 1983
 1979
 
+6 septembre
+18 mars
+8 août
+15 juillet
 5 février
 29 mai
+28 juin
 15 juillet
+15 juillet
+1er janvier
 29 janvier
 29 mai
 15 juillet
@@ -491,12 +517,20 @@ Entrée en vigueur
 6 mai
 7 octobre
 26 août
+3 décembre
 27 juillet
 25 juillet
 
-2002
-2002
+1993
+1986
+1996
 1955
+2002
+2002
+2005
+1955
+1955
+1986
 2001
 1984
 1955
@@ -512,5 +546,6 @@ Entrée en vigueur
 1957
 1977
 1955
+2003
 1983
 1979
