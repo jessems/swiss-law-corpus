@@ -4,8 +4,8 @@ sr: "0.101.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598"
 title: "Protocollo n. 7 del 22 novembre 1984 alla Convenzione per la salvaguardia dei diritti dell'uomo e delle libertà fondamentali"
 lang: "it"
-version: "2003-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20031030/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20031030-it-pdf-a.pdf"
+version: "2006-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20060623/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20060623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 24 febbraio 1988
 Entrato in vigore per la Svizzera il 1° novembre 1988
 Emendato dal Protocollo n. 11 dell’11 maggio 19943
 
-(Stato 13 aprile 2004)
+(Stato 15 agosto 2006)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 Risoluti ad adottare ulteriori misure per assicurare la garanzia collettiva di taluni
@@ -208,14 +208,14 @@ invierà copia conforme a ciascuno Stato membro del Consiglio d’Europa.
 
 Prot. n. 7
 
-Campo di applicazione del protocollo 30 ottobre 2003
+Campo d'applicazione il 23 giugno 20065
 Stati partecipanti
 
 Ratifica
 
 Albaniaa
 Armenia
-Austria* a
+Austria*
 Azerbaigian*
 Bosnia e Erzegovina
 Bulgaria
@@ -232,17 +232,21 @@ Irlanda
 Islandaa
 Italia* a
 Lettoniaa
+Liechtenstein*
 Lituaniaa
 Lussemburgo* a
 Macedoniaa
 Malta
 Moldovaa
+Monaco*
 Norvegiaa
 Polonia
+Portogallo*
 Repubblica Cecab
 Romaniaa
-Russiaa
+Russia
 San Marino* a
+Serbia
 Slovacchiab
 Sloveniaa
 Svezia* a
@@ -267,21 +271,27 @@ Svizzera* a
 22 maggio
 7 novembre
 27 giugno
+8 febbraio
 20 giugno
 19 aprile
 10 aprile
 15 gennaio
 12 settembre
+30 novembre
 25 ottobre
 4 dicembre
+20 dicembre
 18 marzo
 20 giugno
 5 maggio
 22 marzo
+3 marzo
 18 marzo
 28 giugno
 8 novembre
 24 febbraio
+
+5
 
 Entrata in vigore
 
@@ -304,91 +314,82 @@ Entrata in vigore
 1987
 1991
 1997
+2005
 1995
 1989
 1997
 2003
 1997
+2005
 1988
 2002
+2004
 1992
 1994
 1998
 1989
+2004
 1992
 1994
 1985
 1988
 
-1° gennaio
+1° gennaio 1997
 1° luglio
-1° novembre
+2002
+1° novembre 1988
 1° luglio
+2002
 1° ottobre
-1° febbraio
-1° dicembre
-1° febbraio
-1° novembre
-2 settembre
-1° luglio
-1° agosto
-1° novembre
-1° luglio
-1° novembre
-1° novembre
-1° novembre
-1° febbraio
-1° settembre
-1° settembre
-1° luglio
-1° luglio
-1° aprile
-1° dicembre
-1° gennaio
-1° marzo
-1° gennaio
-1° settembre
-1° agosto
-1° giugno
-1° gennaio
-1° settembre
-1° novembre
-1° novembre
-
-1997
 2002
-1988
-2002
-2002
-2001
-2000
-1998
-1988
-1994
+1° febbraio 2001
+1° dicembre 2000
+1° febbraio 1998
+1° novembre 1988
+2 settembre 1994
+1° luglio
 1996
+1° agosto
 1990
-1988
+1° novembre 1988
+1° luglio
 2000
-1988
-2001
-1988
-1992
-1997
-1995
+1° novembre 1988
+1° novembre 2001
+1° novembre 1988
+1° febbraio 1992
+1° settembre 1997
+1° maggio
+2005
+1° settembre 1995
+1° luglio
 1989
+1° luglio
 1997
+1° aprile
 2003
-1997
-1989
+1° dicembre 1997
+1° febbraio 2006
+1° gennaio 1989
+1° marzo
 2003
-1993
-1994
+1° marzo
+2005
+1° gennaio 1993
+1° settembre 1994
+1° agosto
 1998
+1° giugno
 1989
-1993
-1994
-1988
-1988
+1° giugno
+2004
+1° gennaio 1993
+1° settembre 1994
+1° novembre 1988
+1° novembre 1988
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 5
 
@@ -417,41 +418,38 @@ Entrata in vigore
 1997
 1992
 
-1° dicembre
-1° febbraio
+1° dicembre 1997
+1° febbraio 1993
 
-1997
-1993
-
-Le riserve e dichiarazioni, ad eccezione delle riserve della Svizzera, non sono pubblicate
-nella RU. I testi francese e inglese si possono consultare sul sito Internet del Consiglio
-d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal o ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito internet del Consiglio
+d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Questo Stato estende agli art. 1 a 5 del Prot. n. 7 il riconoscimento del diritto di domanda
 individuale e della giurisdizione obbligatoria della Corte (art. 34 e 46 della Conv. per la
 Salvaguardia dei diritti dell'uomo e delle libertà fondamentali - RS 0.101) fino alla entrata
-in vigore del Prot. No. 11 (RS 0.101.09) il 1° novembre 1998.
+in vigore del Prot. No. 11 (RS 0.101.09) il 1° nov. 1998.
 18.03.1992: Data di deposito dello strumento di ratificazione della Repubblica federativa
 ceca e slovacca.
 
 Riserve
-Svizzera5
+Svizzera6
 Riserva relativa all’articolo 1:
-Qualora l’espulsione avvenga su decisione del Consiglio federale basata sull’articolo 70 della Costituzione federale6 per minaccia alla sicurezza interna od esterna della
+Qualora l’espulsione avvenga su decisione del Consiglio federale basata sull’articolo 70 della Costituzione federale7 per minaccia alla sicurezza interna od esterna della
 Svizzera, alla persona espulsa non saranno garantiti i diritti enunciati al capoverso 1
 neppure dopo l’esecuzione dell’espulsione.
 Riserva relativa all’articolo 5:
 Dopo l’entrata in vigore delle disposizioni rivedute del Codice civile svizzero del
-5 ottobre 19847, le disposizioni dell’articolo 5 del Protocollo addizionale no 7 saranno applicate con riserva, da un lato, delle disposizioni di diritto federale concernenti
-il cognome coniugale (art. 160 CC8 e 8a tit. fin. CC) e, d’altro lato, di quelle concernenti l’acquisto della cittadinanza (art. 161, 134 cpv. 1, 149 cpv. 1 CC e 8b tit. fin.
+5 ottobre 19848, le disposizioni dell’articolo 5 del Protocollo addizionale no 7 saranno applicate con riserva, da un lato, delle disposizioni di diritto federale concernenti
+il cognome coniugale (art. 160 CC9 e 8a tit. fin. CC) e, d’altro lato, di quelle concernenti l’acquisto della cittadinanza (art. 161, 134 cpv. 1, 149 cpv. 1 CC e 8b tit. fin.
 CC). Inoltre sono riservate talune disposizioni del diritto transitorio relative al
 regime matrimoniale (art. 9, 9a, 9c, 9d, 9e, 10 e 10a tit. fin. CC).
 
-5
 6
 7
 8
+9
 
 6
 

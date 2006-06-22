@@ -4,8 +4,8 @@ sr: "0.101.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598"
 title: "Protokoll Nr. 7 vom 22. November 1984 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten"
 lang: "de"
-version: "2003-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20031030/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20031030-de-pdf-a.pdf"
+version: "2006-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20060623/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20060623-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,14 +22,14 @@ Schweizerische Ratifikationsurkunde hinterlegt am 24. Februar 1988
 In Kraft getreten für die Schweiz am 1. November 1988
 Geändert durch das Protokoll Nr. 11 vom 11. Mai 19943
 
-(Stand am 13. April 2004)
+(Stand am 15. August 2006)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen entschlossen, weitere Massnahmen zur kollektiven Gewährleistung gewisser Rechte
 und Freiheiten durch die am 4. November 19504 in Rom unterzeichnete Konvention
 zum Schutz der Menschenrechte und Grundfreiheiten (im folgenden als "Konvention" bezeichnet) zu treffen haben folgendes vereinbart:
 Art. 1
 
-Verfahrensrechtliche Schutzvorschriften in bezug auf die Ausweisung ausländischer Personen
+Verfahrensrechtliche Schutzvorschriften in Bezug auf die Ausweisung ausländischer Personen
 
 (1) Eine ausländische Person, die sich rechtmässig im Hoheitsgebiet eines Staates
 aufhält, darf aus diesem nur aufgrund einer rechtmässig ergangenen Entscheidung
@@ -58,7 +58,8 @@ Rechtsmittel in Strafsachen
 das Urteil von einem übergeordneten Gericht nachprüfen zu lassen. Die Ausübung
 AS 1988 1598; BBl 1986 II 589
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der
+entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1988 1596
 3
@@ -85,7 +86,7 @@ Ist eine Person wegen einer Straftat rechtskräftig verurteilt und ist das Urtei
 aufgehoben oder die Person begnadigt worden, weil eine neue oder eine neu bekannt
 gewordene Tatsache schlüssig beweist, dass ein Fehlurteil vorlag, so muss sie, wenn
 sie aufgrund eines solchen Urteils eine Strafe verbüsst hat, entsprechend dem Gesetz
-oder der Übung des betreffenden Staates entschädigt werden, sofern nicht nachgewiesen wird, dass das nicht rechtzeitige Bekanntwerden der betreffenden Tatsache
+oder der Übung des betreffenden Staates entschädigt werden, sofern nicht nachgewiesen wird, dass das nicht rechtzeitige Bekannt werden der betreffenden Tatsache
 ganz oder teilweise ihr zuzuschreiben ist.
 Art. 4
 
@@ -118,13 +119,13 @@ Räumlicher Geltungsbereich
 
 0.101.07
 
-Protokoll Nr. 7
+Prot. Nr. 7
 
 (2) Jeder Staat kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Protokolls auf jedes weitere in der
 Erklärung bezeichnete Hoheitsgebiet erstrecken. Das Protokoll tritt für dieses
 Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von
 zwei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
-(3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in bezug auf jedes
+(3) Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
 darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen oder geändert werden. Die Rücknahme oder Änderung wird
 am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von zwei Monaten
 nach Eingang der Notifikation beim Generalsekretär folgt.
@@ -200,12 +201,14 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 0.101.07
 
-Protokoll Nr. 7
+Prot. Nr. 7
 
-Geltungsbereich des Protokolls am 30. Oktober 2003
+Geltungsbereich am 23. Juni 20065
 Vertragsstaaten
 
 Ratifikation
+
+Inkrafttreten
 
 Albaniena
 Armenien
@@ -224,188 +227,161 @@ Islanda
 Italien* a
 Kroatiena
 Lettlanda
+Liechtenstein*
 Litauena
 Luxemburg* a
 Malta
 Mazedoniena
 Moldaua
+Monaco*
 Norwegena
-Österreich* a
+Österreich*
 Polen
+Portugal*
 Rumäniena
-Russlanda
+Russland
 San Marino* a
 Schweden* a
 Schweiz* a
+Serbien
 Slowakeib
 Sloweniena
 Tschechische Republikb
 Ukrainea
-Ungarna
-Zypern
 
 2. Oktober
+1996
 26. April
+2002
 15. April
+2002
 12. Juli
-4. November
+2002
+4. November 2000
 18. August
-2. September
+1988
+2. September 1994
 16. April
+1996
 10. Mai
+1990
 17. Februar
+1986
 13. April
+2000
 29. Oktober
+1987
 3. August
+2001
 22. Mai
-7. November
-5. November
+1987
+7. November 1991
+5. November 1997
 27. Juni
+1997
+8. Februar
+2005
 20. Juni
+1995
 19. April
+1989
 15. Januar
+2003
 10. April
-12. September
+1997
+12. September 1997
+30. November 2005
 25. Oktober
+1988
 14. Mai
-4. Dezember
+1986
+4. Dezember 2002
+20. Dezember 2004
 20. Juni
+1994
 5. Mai
+1998
 22. März
-8. November
+1989
+8. November 1985
 24. Februar
+1988
+3. März
+2004
 18. März
+1992
 28. Juni
+1994
 18. März
-11. September
-5. November
-15. September
-
-*
-a
-
-b
-
-In-Kraft-Treten
-
-1996
-2002
-2002
-2002
-2000
-1988
-1994
-1996
-1990
-1986
-2000
-1987
-2001
-1987
-1991
-1997
-1997
-1995
-1989
-2003
-1997
-1997
-1988
-1986
-2002
-1994
-1998
-1989
-1985
-1988
 1992
-1994
-1992
-1997
-1992
-2000
+11. September 1997
 
 1. Januar
+1997
 1. Juli
+2002
 1. Juli
+2002
 1. Oktober
-1. Februar
-1. November
-2. September
-1. Juli
-1. August
-1. November
-1. Juli
-1. November
-1. November
-1. November
-1. Februar
-1. Februar
-1. September
-1. September
-1. Juli
-1. April
-1. Juli
-1. Dezember
-1. Januar
-1. November
-1. März
-1. September
-1. August
-1. Juni
-1. November
-1. November
-1. Januar
-1. September
-1. Januar
-1. Dezember
-1. Februar
-1. Dezember
-
-1997
 2002
-2002
-2002
+1. Februar
 2001
-1988
-1994
+1. November 1988
+2. September 1994
+1. Juli
 1996
+1. August
 1990
-1988
+1. November 1988
+1. Juli
 2000
-1988
-2001
-1988
+1. November 1988
+1. November 2001
+1. November 1988
+1. Februar
 1992
+1. Februar
 1998
-1997
-1995
+1. September 1997
+1. Mai
+2005
+1. September 1995
+1. Juli
 1989
+1. April
 2003
+1. Juli
 1997
-1997
+1. Dezember 1997
+1. Februar
+2006
+1. Januar
 1989
-1988
+1. November 1988
+1. März
 2003
-1994
+1. März
+2005
+1. September 1994
+1. August
 1998
+1. Juni
 1989
-1988
-1988
+1. November 1988
+1. November 1988
+1. Juni
+2004
+1. Januar
 1993
-1994
+1. September 1994
+1. Januar
 1993
-1997
-1993
-2000
+1. Dezember 1997
 
-Vorbehalte und Erklärungen siehe hiernach.
-Bis zum Inkrafttreten des Protokolls Nr. 11 (SR 0.101.09) am 1. Nov. 1998 dehnt dieser
-Staat die Anerkennung der Individualbeschwerde und der obligatorischen Gerichtsbarkeit
-des Gerichtshofes (Art. 34 und 46 der Konvention zum Schutze der Menschenrechte und
-Grundfreiheiten – SR 0.101) auf die Art. 1–5 des Prot. Nr. 7 aus.
-18. 3.1992: Datum der Hinterlegung der Ratifikationsurkunde durch die Tschechische
-und Slowakische Föderative Republik.
+5
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
 
 5
 
@@ -413,33 +389,62 @@ und Slowakische Föderative Republik.
 
 Menschenrechte und Grundfreiheiten
 
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Ungarna
+Zypern
+
+5. November 1992
+15. September 2000
+
+1. Februar
+1993
+1. Dezember 2000
+
+a
+
+b
+*
+
+Bis zum Inkrafttreten des Prot. Nr. 11 (SR 0.101.09) am 1. Nov. 1998 dehnt dieser Staat
+die Anerkennung der Individualbeschwerde und der obligatorischen Gerichtsbarkeit des
+Gerichtshofes (Art. 34 und 46 der Konvention zum Schutze der Menschenrechte und
+Grundfreiheiten - SR 0.101) auf die Art. 1 - 5 des Prot. Nr. 7 aus.
+18.03.1992: Datum der Hinterlegung der Ratifikationsurkunde durch die Tschechische
+und Slowakische Föderative Republik.
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
 Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS, mit Ausnahme der Schweiz,
-nicht veröffentlicht. Die französischen und englischen Texte können auf der InternetSeite des Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
-Schweiz5
+Schweiz6
 Vorbehalt zu Art. 1:
 Erfolgte die Ausweisung durch Beschluss des Bundesrates gestützt auf Artikel 70 der
-Bundesverfassung6 wegen Gefährdung der inneren und äusseren Sicherheit der
+Bundesverfassung7 wegen Gefährdung der inneren und äusseren Sicherheit der
 Schweiz, so werden den Betroffenen auch nach vollzogener Ausweisung keine
 Rechte nach Absatz 1 eingeräumt.
 Vorbehalt zu Art. 5:
 Die Anwendung der Bestimmungen des Artikels 5 des 7. Zusatzprotokolls nach
 Inkrafttreten der revidierten Bestimmungen des Zivilgesetzbuches vom 5. Oktober
-19847 erfolgt unter Vorbehalt einerseits der Regelung betreffend den Familiennamen
-(Art. 160 ZGB8 und Art. 8a SchlT ZGB) und anderseits der Regelung des Erwerbs
+19848 erfolgt unter Vorbehalt einerseits der Regelung betreffend den Familiennamen
+(Art. 160 ZGB9 und Art. 8a SchlT ZGB) und anderseits der Regelung des Erwerbs
 des Bürgerrechtes (Art. 161, 134 Abs. 1, 149 Abs. 1 ZGB und Art. 8b SchlT ZGB).
 Artikel 5 findet weiter Anwendung unter Vorbehalt gewisser Übergangsbestimmungen des Ehegüterrechts (Art. 9, 9a, 9c, 9d, 9e, 10 und 10a SchlT ZGB).
 
-5
 6
 7
 8
+9
 
 6
 
-Art. 1 Abs. 1 des BB vom 20. März 1987 (AS 1988 1596)
+Art. 1 Abs. 1 des BB vom 20. März 1987 (AS 1988 1596).
 SR 101
 SR 210; AS 1986 122
 SR 210
