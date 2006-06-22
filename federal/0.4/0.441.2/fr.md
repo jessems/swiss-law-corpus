@@ -4,8 +4,8 @@ sr: "0.441.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/382"
 title: "Charte européenne du 5 novembre 1992 des langues régionales ou minoritaires"
 lang: "fr"
-version: "1998-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/382/19980401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-382-19980401-fr-pdf-a.pdf"
+version: "2006-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/382/20060623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-382-20060623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 25 septembre 19971
 Instrument de ratification déposé par la Suisse le 23 décembre 1997
 Entrée en vigueur pour la Suisse le 1er avril 1998
 
-(Etat le 12 août 2003)
+(Etat le 5 septembre 2006)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Charte,
@@ -42,7 +42,8 @@ pas se faire au détriment des langues officielles et de la nécessité de les a
 conscients du fait que la protection et la promotion des langues régionales ou minoritaires dans les différents pays et régions d’Europe représentent une contribution
 importante à la construction d’une Europe fondée sur les principes de la démocratie
 et de la diversité culturelle, dans le cadre de la souveraineté nationale et de l’intégrité territoriale;
-compte tenu des conditions spécifiques et des traditions historiques propres à chaque région des pays d’Europe,
+compte tenu des conditions spécifiques et des traditions historiques propres à chaque
+région des pays d’Europe,
 sont convenus de ce qui suit:
 
 RO 2003 2507; FF 1997 I 1105
@@ -110,9 +111,9 @@ laquelle s’appliquent les paragraphes choisis conformément au par. 2 de l’a
 2. Toute Partie peut, à tout moment ultérieur, notifier au Secrétaire général qu’elle
 accepte les obligations découlant des dispositions de tout autre paragraphe de la
 Charte qui n’avait pas été spécifié dans son instrument de ratification, d’acceptation
-ou d’approbation, ou qu’elle appliquera le par. 1 du présent article à d’autres langues régionales ou minoritaires, ou à d’autres langues officielles moins répandues
-sur l’ensemble ou une partie de son territoire.
-
+ou d’approbation, ou qu’elle appliquera le par. 1 du présent article à d’autres langues
+régionales ou minoritaires, ou à d’autres langues officielles moins répandues sur
+l’ensemble ou une partie de son territoire.
 2
 
 Charte européenne des langues régionales ou minoritaires
@@ -127,18 +128,19 @@ Art. 4
 Statuts de protection existants
 
 1. Aucune des dispositions de la présente Charte ne peut être interprétée comme
-limitant ou dérogeant aux droits garantis par la Convention européenne des Droits
-de l’Homme.
+limitant ou dérogeant aux droits garantis par la Convention européenne des Droits de
+l’Homme.
 2. Les dispositions de la présente Charte ne portent pas atteinte aux dispositions
 plus favorables régissant la situation des langues régionales ou minoritaires, ou le
-statut juridique des personnes appartenant à des minorités, qui existent déjà dans
-une Partie ou sont prévues par des accords internationaux bilatéraux ou multilatéraux pertinents.
+statut juridique des personnes appartenant à des minorités, qui existent déjà dans une
+Partie ou sont prévues par des accords internationaux bilatéraux ou multilatéraux
+pertinents.
 Art. 5
 
 Obligations existantes
 
 Rien dans la présente Charte ne pourra être interprété comme impliquant le droit
-d’engager une quelconque activité ou d’accomplir une quelconque action contrevenant aux buts de la Charte des Nations Unies ou à d’autres obligations du droit international, y compris le principe de la souveraineté et de l’intégrité territoriale des
+d’engager une quelconque activité ou d’accomplir une quelconque action contrevenant aux buts de la Charte des Nations Unies4 ou à d’autres obligations du droit international, y compris le principe de la souveraineté et de l’intégrité territoriale des
 Etats.
 Art. 6
 
@@ -156,6 +158,9 @@ Objectifs et principes
 1. En matière de langues régionales ou minoritaires, dans les territoires dans lesquels ces langues sont pratiquées et selon la situation de chaque langue, les Parties
 fondent leur politique, leur législation et leur pratique sur les objectifs et principes
 suivants:
+
+4
+
 a)
 
 la reconnaissance des langues régionales ou minoritaires en tant qu’expression de la richesse culturelle;
@@ -163,19 +168,20 @@ la reconnaissance des langues régionales ou minoritaires en tant qu’expressio
 b)
 
 le respect de l’aire géographique de chaque langue régionale ou minoritaire,
-en faisant en sorte que les divisions administratives existant déjà ou nouvelles ne constituent pas un obstacle à la promotion de cette langue régionale
-ou minoritaire;
+en faisant en sorte que les divisions administratives existant déjà ou nouvelles ne constituent pas un obstacle à la promotion de cette langue régionale ou
+minoritaire;
 
-c)
-
-la nécessité d’une action résolue de promotion des langues régionales ou
-minoritaires, afin de les sauvegarder;
+RS 0.120
 
 3
 
 0.441.2
 
 Arts. Culture
+
+c)
+
+la nécessité d’une action résolue de promotion des langues régionales ou minoritaires, afin de les sauvegarder;
 
 d)
 
@@ -226,13 +232,13 @@ langues régionales ou minoritaires.
 5. Les Parties s’engagent à appliquer, mutatis mutandis, les principes énumérés aux
 par. 1 à 4 ci-dessus aux langues dépourvues de territoire. Cependant, dans le cas de
 ces langues, la nature et la portée des mesures à prendre pour donner effet à la présente Charte seront déterminées de manière souple, en tenant compte des besoins et
-des vœux, et en respectant les traditions et les caractéristiques des groupes qui pratiquent les langues en question.
-
 4
 
 Charte européenne des langues régionales ou minoritaires
 
 0.441.2
+
+des vœux, et en respectant les traditions et les caractéristiques des groupes qui pratiquent les langues en question.
 
 Partie III
 Mesures en faveur de l’emploi des langues régionales ou minoritaires
@@ -264,6 +270,14 @@ c)
 
 i)
 
+à prévoir un enseignement secondaire assuré dans les langues régionales ou minoritaires concernées; ou
+ii) à prévoir qu’une partie substantielle de l’enseignement secondaire soit
+assurée dans les langues régionales ou minoritaires; ou
+iii) à prévoir, dans le cadre de l’éducation secondaire, l’enseignement des
+langues régionales ou minoritaires comme partie intégrante du curriculum; ou
+iv) à appliquer l’une des mesures visées sous i à iii ci-dessus au moins aux
+élèves qui le souhaitent – ou, le cas échéant, dont les familles le souhaitent – en nombre jugé suffisant;
+
 d)
 
 i)
@@ -276,16 +290,9 @@ langues régionales ou minoritaires concernées fasse partie intégrante du
 curriculum; ou
 iv) à appliquer l’une des mesures visées sous i à iii ci-dessus au moins aux
 élèves dont les familles le souhaitent et dont le nombre est jugé suffisant;
-à prévoir un enseignement secondaire assuré dans les langues régionales ou minoritaires concernées; ou
-ii) à prévoir qu’une partie substantielle de l’enseignement secondaire soit
-assurée dans les langues régionales ou minoritaires; ou
-iii) à prévoir, dans le cadre de l’éducation secondaire, l’enseignement des
-langues régionales ou minoritaires comme partie intégrante du curriculum; ou
-iv) à appliquer l’une des mesures visées sous i à iii ci-dessus au moins aux
-élèves qui le souhaitent – ou, le cas échéant, dont les familles le souhaitent – en nombre jugé suffisant;
+
 à prévoir un enseignement technique et professionnel qui soit assuré
 dans les langues régionales ou minoritaires concernées; ou
-
 5
 
 0.441.2
@@ -315,14 +322,6 @@ f)
 
 i)
 
-à prendre des dispositions pour que soient donnés des cours d’éducation des adultes ou d’éducation permanente assurés principalement ou
-totalement dans les langues régionales ou minoritaires; ou
-ii) à proposer ces langues comme disciplines de l’éducation des adultes et
-de l’éducation permanente; ou
-iii) si les pouvoirs publics n’ont pas de compétence directe dans le domaine
-de l’éducation des adultes, à favoriser et/ou à encourager l’enseignement de ces langues dans le cadre de l’éducation des adultes et de
-l’éducation permanente;
-
 g)
 
 à prendre des dispositions pour assurer l’enseignement de l’histoire et de la
@@ -339,6 +338,14 @@ i)
 prises et les progrès réalisés dans l’établissement ou le développement de
 l’enseignement des langues régionales ou minoritaires, et à établir sur ces
 points des rapports périodiques qui seront rendus publics.
+
+à prendre des dispositions pour que soient donnés des cours d’éducation
+des adultes ou d’éducation permanente assurés principalement ou totalement dans les langues régionales ou minoritaires; ou
+ii) à proposer ces langues comme disciplines de l’éducation des adultes et
+de l’éducation permanente; ou
+iii) si les pouvoirs publics n’ont pas de compétence directe dans le domaine
+de l’éducation des adultes, à favoriser et/ou à encourager l’enseignement de ces langues dans le cadre de l’éducation des adultes et de
+l’éducation permanente;
 
 2. En matière d’enseignement et en ce qui concerne les territoires autres que ceux
 sur lesquels les langues régionales ou minoritaires sont traditionnellement pratiquées, les Parties s’engagent à autoriser, à encourager ou à mettre en place, si le
@@ -562,8 +569,7 @@ d’indépendance et d’autonomie des médias:
 a)
 
 dans la mesure où la radio et la télévision ont une mission de service public:
-i) à assurer la création d’au moins une station de radio et une chaîne de
-télévision dans les langues régionales ou minoritaires; ou
+i) à assurer la création d’au moins une station de radio et une chaîne de télévision dans les langues régionales ou minoritaires; ou
 ii) à encourager et/ou à faciliter la création d’au moins une station de radio
 et une chaîne de télévision dans les langues régionales ou minoritaires;
 ou
@@ -600,8 +606,8 @@ ii)
 f)
 
 i)
-
 ii)
+
 g)
 
 à encourager et/ou à faciliter la création et/ou le maintien d’au moins un
@@ -622,22 +628,23 @@ identique ou proche d’une langue régionale ou minoritaire, et à ne pas s’o
 retransmission d’émissions de radio et de télévision des pays voisins dans une telle
 langue. Elles s’engagent en outre à veiller à ce qu’aucune restriction à la liberté
 d’expression et à la libre circulation de l’information dans une langue pratiquée sous
-une forme identique ou proche d’une langue régionale ou minoritaire ne soit imposée à la presse écrite. L’exercice des libertés mentionnées ci-dessus, comportant des
-10
+une forme identique ou proche d’une langue régionale ou minoritaire ne soit impo10
 
 Charte européenne des langues régionales ou minoritaires
 
 0.441.2
 
+sée à la presse écrite. L’exercice des libertés mentionnées ci-dessus, comportant des
 devoirs et des responsabilités, peut être soumis à certaines formalités, conditions,
 restrictions ou sanctions prévues par la loi, qui constituent des mesures nécessaires,
-dans une société démocratique, à la sécurité nationale, à l’intégrité territoriale ou à
-la sûreté publique, à la défense de l’ordre et à la prévention du crime, à la protection
-de la santé ou de la morale, à la protection de la réputation ou des droits d’autrui,
-pour empêcher la divulgation d’informations confidentielles, ou pour garantir
-l’autorité et l’impartialité du pouvoir judiciaire.
-3. Les Parties s’engagent à veiller à ce que les intérêts des locuteurs de langues régionales ou minoritaires soient représentés ou pris en considération dans le cadre
-des structures éventuellement créées conformément à la loi, ayant pour tâche de garantir la liberté et la pluralité des médias.
+dans une société démocratique, à la sécurité nationale, à l’intégrité territoriale ou à la
+sûreté publique, à la défense de l’ordre et à la prévention du crime, à la protection de
+la santé ou de la morale, à la protection de la réputation ou des droits d’autrui, pour
+empêcher la divulgation d’informations confidentielles, ou pour garantir l’autorité et
+l’impartialité du pouvoir judiciaire.
+3. Les Parties s’engagent à veiller à ce que les intérêts des locuteurs de langues régionales ou minoritaires soient représentés ou pris en considération dans le cadre des
+structures éventuellement créées conformément à la loi, ayant pour tâche de garantir
+la liberté et la pluralité des médias.
 Art. 12
 
 Activités et équipements culturels
@@ -667,7 +674,8 @@ traduction, de doublage, de post-synchronisation et de sous-titrage;
 d)
 
 à veiller à ce que les organismes chargés d’entreprendre ou de soutenir diverses formes d’activités culturelles intègrent dans une mesure appropriée la
-connaissance et la pratique des langues et des cultures régionales ou minoritaires dans les opérations dont ils ont l’initiative ou auxquelles ils apportent un soutien;
+connaissance et la pratique des langues et des cultures régionales ou minoritaires dans les opérations dont ils ont l’initiative ou auxquelles ils apportent
+un soutien;
 
 e)
 
@@ -678,7 +686,6 @@ f)
 
 à favoriser la participation directe, en ce qui concerne les équipements et les
 programmes d’activités culturelles, de représentants des locuteurs de la langue régionale ou minoritaire;
-
 11
 
 0.441.2
@@ -700,8 +707,8 @@ administrative, commerciale, économique, sociale, technologique ou juridique ad
 autoriser, à encourager et/ou à prévoir, si le nombre des locuteurs d’une langue régionale ou minoritaire le justifie, des activités ou équipements culturels appropriés,
 conformément au paragraphe précédent.
 3. Les Parties s’engagent, dans leur politique culturelle à l’étranger, à donner une
-place appropriée aux langues régionales ou minoritaires et à la culture dont elles
-sont l’expression.
+place appropriée aux langues régionales ou minoritaires et à la culture dont elles sont
+l’expression.
 Art. 13
 
 Vie économique et sociale
@@ -800,18 +807,18 @@ prises en application des dispositions de la partie III qu’elles ont acceptée
 à l’égard de la Partie en question, les autres rapports à des intervalles de trois ans
 après le premier rapport.
 2. Les Parties rendront leurs rapports publics.
+
+13
+
+0.441.2
 Art. 16
+
+Arts. Culture
 
 Examen des rapports
 
 1. Les rapports présentés au Secrétaire général du Conseil de l’Europe en application de l’art. 15 seront examinés par un comité d’experts constitué conformément à
 l’art. 17.
-13
-
-0.441.2
-
-Arts. Culture
-
 2. Des organismes ou associations légalement établis dans une Partie pourront attirer l’attention du comité d’experts sur des questions relatives aux engagements pris
 par cette Partie en vertu de la partie III de la présente Charte. Après avoir consulté la
 Partie intéressée, le comité d’experts pourra tenir compte de ces informations dans la
@@ -845,17 +852,18 @@ Dispositions finales
 Art. 18
 La présente Charte est ouverte à la signature des Etats membres du Conseil de
 l’Europe. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire général de l’Europe.
-Art. 19
-1. La présente Charte entrera en vigueur le premier jour du mois qui suit
-l’expiration d’une période de trois mois après la date à laquelle cinq Etats membres
-du Conseil de l’Europe auront exprimé leur consentement à être liés par la Charte,
-conformément aux dispositions de l’art. 18.
+
 14
 
 Charte européenne des langues régionales ou minoritaires
 
 0.441.2
 
+Art. 19
+1. La présente Charte entrera en vigueur le premier jour du mois qui suit
+l’expiration d’une période de trois mois après la date à laquelle cinq Etats membres
+du Conseil de l’Europe auront exprimé leur consentement à être liés par la Charte,
+conformément aux dispositions de l’art. 18.
 2. Pour tout Etat membre qui exprimera ultérieurement son consentement à être lié
 par la Charte, celle-ci entrera en vigueur le premier jour du mois qui suit l’expiration
 d’une période de trois mois après la date du dépôt de l’instrument de ratification,
@@ -886,6 +894,11 @@ b)
 
 le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou
 d’adhésion;
+15
+
+0.441.2
+
+Arts. Culture
 
 c)
 
@@ -900,20 +913,15 @@ e)
 
 tout autre acte, notification ou communication ayant trait à la présente
 Charte.
-15
-
-0.441.2
-
-Arts. Culture
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Charte.
 Fait à Strasbourg, le 5 novembre 1992, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire général du Conseil de l’Europe en communiquera
 copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe et à
 tout Etat invité à adhérer à la présente Charte.
-Suivent les signatures
+(Suivent les signatures)
 
-Champ d’application de la charte le 22 mai 2003
+Champ d'application le 23 juin 20065
 Etats parties
 
 Ratification
@@ -928,13 +936,13 @@ Espagne*
 Finlande*
 Hongrie*
 Liechtenstein*
+Luxembourg
 Norvège*
 Pays-Bas* a
 Royaume-Uni* b
+Ile de Man*
+Serbie*
 Slovaquie*
-Slovénie*
-Suède*
-Suisse*
 
 16 septembre
 25 janvier
@@ -946,17 +954,15 @@ Suisse*
 9 novembre
 26 avril
 18 novembre
+22 juin
 10 novembre
 2 mai
 27 mars
+23 avril
+15 février
 5 septembre
-4 octobre
-9 février
-23 décembre
 
-*
-a
-b
+5
 
 16
 
@@ -972,63 +978,103 @@ Entrée en vigueur
 1994
 1995
 1997
+2005
 1993
 1996
 2001
+2003
+2006
 2001
-2000
-2000
-1997
 
 1er janvier
-1er mai
-1er octobre
-1er décembre
-1er mars
-1er janvier
-1er août
-1er mars
-1er mars
-1er mars
-1er mars
-1er mars
-1er juillet
-1er janvier
-1er janvier
-1er juin
-1er avril
-
-Réserves et déclarations, voir ci-après.
-Pour le Royaume en Europe.
-La Charte s’applique à la Grande-Bretagne et à l’Irlande du Nord.
-
 1999
+1er mai
 2002
+1er octobre 2001
+1er décembre 2002
+1er mars
+1998
+1er janvier
 2001
+1er août
+2001
+1er mars
+1998
+1er mars
+1998
+1er mars
+1998
+1er octobre
+2005
+1er mars
+1998
+1er mars
+1998
+1er juillet
+2001
+23 avril
+2003
+1er juin
+2006
+1er janvier
 2002
-1998
-2001
-2001
-1998
-1998
-1998
-1998
-1998
-2001
-2002
-2001
-2000
-1998
 
-Charte européenne des langues régionales ou minoritaires
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 0.441.2
 
-Réserves et déclarations4
+Charte européenne des langues régionales ou minoritaires
+
+Etats parties
+
+Ratification
+
+Slovénie*
+Suède*
+Suisse*
+Ukraine*
+
+4 octobre
+9 février
+23 décembre
+19 septembre
+
+*
+
+a
+b
+
+Entrée en vigueur
+
+2000
+2000
+1997
+2005
+
+1er janvier
+1er juin
+1er avril
+1er janvier
+
+2001
+2000
+1998
+2006
+
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+Pour le Royaume en Europe.
+La Charte s’applique à la Grande-Bretagne et à l’Irlande du Nord.
+
+Réserves et déclarations
 Suisse
 Le Conseil fédéral suisse déclare, conformément à l’art. 3, par. 1, de la Charte, que
-le romanche et l’italien sont, en Suisse, les langues officielles moins répandues auxquelles s’appliquent les paragraphes suivants, choisis conformément à l’art. 2, par.
-2, de la Charte:
+le romanche et l’italien sont, en Suisse, les langues officielles moins répandues auxquelles s’appliquent les paragraphes suivants, choisis conformément à l’art. 2, par. 2,
+de la Charte:
 a. Romanche
 Art. 8 (enseignement)
 Par. 1, al. a (iv), b (i), c (iii), d (iii), e (ii), f (iii), g, h, i
@@ -1050,18 +1096,6 @@ Par. 1, al. a, b, c, e, f, g, h
 Par. 2
 Par. 3
 Art. 13 (vie économique et sociale)
-Par. 1, al. d
-Par. 2, al. b
-Art. 14 (échanges transfrontaliers)
-Al. a
-Al. b.
-
-4
-
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 17
 
@@ -1069,6 +1103,11 @@ international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Arts. Culture
 
+Par. 1, al. d
+Par. 2, al. b
+Art. 14 (échanges transfrontaliers)
+Al. a
+Al. b.
 b. Italien
 Art. 8 (enseignement)
 Par. 1, al. a (i), a (iv), b (i), c (i), c (ii), d (i), d (iii), e (ii), f (i), f (iii), g, h, i
