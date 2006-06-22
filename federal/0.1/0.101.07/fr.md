@@ -4,8 +4,8 @@ sr: "0.101.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598"
 title: "Protocole n<sup>o</sup> 7 du 22 novembre 1984 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales"
 lang: "fr"
-version: "2003-10-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20031030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20031030-fr-pdf-a.pdf"
+version: "2006-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1598_1598_1598/20060623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1598_1598_1598-20060623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Instrument de ratification déposé par la Suisse le 24 février 1988
 Entré en vigueur pour la Suisse le 1er novembre 1988
 Amendé par le Protocole n° 11 du 11 mai 19942
 
-(Etat le 13 avril 2004)
+(Etat le 15 août 2006)
 
 Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
 Résolus à prendre de nouvelles mesures propres à assurer la garantie collective de
@@ -183,14 +183,14 @@ faisant également foi, en un seul exemplaire, qui sera déposé dans les archiv
 Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
 (Suivent les signatures)
 
-Champ d’application du protocole le 30 octobre 2003
+Champ d’application le 23 juin 20064
 Etats parties
 
 Ratification
 
 Albaniea
 Arménie
-Autriche* a
+Autriche*
 Azerbaïdjan*
 Bosnie et Herzégovine
 Bulgarie
@@ -203,9 +203,6 @@ Finlande
 France* a
 Géorgie
 Grèce
-Hongriea
-Irlande
-Islandea
 
 2 octobre
 26 avril
@@ -222,9 +219,8 @@ Islandea
 17 février
 13 avril
 29 octobre
-5 novembre
-3 août
-22 mai
+
+4
 
 4
 
@@ -244,9 +240,6 @@ Entrée en vigueur
 1990
 1986
 2000
-1987
-1992
-2001
 1987
 
 1er janvier
@@ -264,9 +257,9 @@ Entrée en vigueur
 1er novembre
 1er juillet
 1er novembre
-1er février
-1er novembre
-1er novembre
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 1997
 2002
@@ -283,9 +276,6 @@ Entrée en vigueur
 1988
 2000
 1988
-1993
-2001
-1988
 
 0.101.07
 
@@ -295,38 +285,52 @@ Etats parties
 
 Ratification
 
+Hongriea
+Irlande
+Islandea
 Italie* a
 Lettoniea
+Liechtenstein*
 Lituaniea
 Luxembourg* a
 Macédoinea
 Malte
 Moldovaa
+Monaco*
 Norvègea
 Pologne
+Portugal*
 République tchèqueb
 Roumaniea
-Russiea
+Russie
 Saint-Marin* a
+Serbie
 Slovaquieb
 Slovéniea
 Suède* a
 Suisse* a
 Ukrainea
 
+5 novembre
+3 août
+22 mai
 7 novembre
 27 juin
+8 février
 20 juin
 19 avril
 10 avril
 15 janvier
 12 septembre
+30 novembre
 25 octobre
 4 décembre
+20 décembre
 18 mars
 20 juin
 5 mai
 22 mars
+3 mars
 18 mars
 28 juin
 8 novembre
@@ -335,19 +339,26 @@ Ukrainea
 
 Entrée en vigueur
 
+1992
+2001
+1987
 1991
 1997
+2005
 1995
 1989
 1997
 2003
 1997
+2005
 1988
 2002
+2004
 1992
 1994
 1998
 1989
+2004
 1992
 1994
 1985
@@ -355,17 +366,24 @@ Entrée en vigueur
 1997
 
 1er février
+1er novembre
+1er novembre
+1er février
 1er septembre
+1er mai
 1er septembre
 1er juillet
 1er juillet
 1er avril
 1er décembre
+1er février
 1er janvier
+1er mars
 1er mars
 1er janvier
 1er septembre
 1er août
+1er juin
 1er juin
 1er janvier
 1er septembre
@@ -373,19 +391,26 @@ Entrée en vigueur
 1er novembre
 1er décembre
 
+1993
+2001
+1988
 1992
 1997
+2005
 1995
 1989
 1997
 2003
 1997
+2006
 1989
 2003
+2005
 1993
 1994
 1998
 1989
+2004
 1993
 1994
 1988
@@ -395,30 +420,14 @@ Entrée en vigueur
 *
 
 Réserves et déclarations, voir ci-après.
-Les réserves et déclarations, à l'exception des réserves de la Suisse, ne sont pas publiées
+Les réserves et déclarations, à l’exception des réserves de la Suisse, ne sont pas publiées
 au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-du Conseil de l’Europe: http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 a Cet Etat étend aux art. 1 à 5 du Prot. n° 7 la reconnaissance du droit de recours individuel et
 de la juridiction obligatoire de la Cour (art. 34 et 46 de la Conv. de sauvegarde des droits de
-l'homme et des libertés fondamentales - RS 0.101) jusqu'à l'entrée en vigueur du Prot. n° 11
+l’homme et des libertés fondamentales - RS 0.101) jusqu’à l’entrée en vigueur du Prot. n° 11
 (RS 0.101.09) le 1er nov. 1998.
-b 18.03.1992: Date du dépôt de l'instrument de ratification par la République fédérative tchèque et slovaque.
-
-Réserves
-Suisse4
-Réserve portant sur l’art. 1:
-Lorsque l’expulsion intervient à la suite d’une décision du Conseil fédéral fondée sur
-l’art. 70 de la Constitution5 pour menace de la sûreté intérieure ou extérieure de la
-Suisse, la personne concernée ne bénéficie pas des droits énumérés à l’al. 1, même
-après l’exécution de l’expulsion.
-
-4
-5
-
-Art. 1 al. 1 de l’AF du 20 mars 1987 (RO 1988 1596).
-RS 101
+b 18.03.1992: date du dépôt de l’instrument de ratification par la République fédérative tchèque et slovaque.
 
 5
 
@@ -426,18 +435,29 @@ RS 101
 
 Droits de l’homme et libertés fondamentales
 
+Réserves
+Suisse5
+Réserve portant sur l’art. 1:
+Lorsque l’expulsion intervient à la suite d’une décision du Conseil fédéral fondée sur
+l’art. 70 de la Constitution6 pour menace de la sûreté intérieure ou extérieure de la
+Suisse, la personne concernée ne bénéficie pas des droits énumérés à l’al. 1, même
+après l’exécution de l’expulsion.
 Réserve portant sur l’art. 5:
 Après l’entrée en vigueur des dispositions révisées du code civil suisse du 5 octobre
-19846, les dispositions de l’art. 5 du Protocole additionnel no 7 seront appliquées
+19847, les dispositions de l’art. 5 du Protocole additionnel no 7 seront appliquées
 sous réserve, d’une part, des dispositions du droit fédéral relatives au nom de famille
-(art. 160 CC7 et 8a tit. fin., CC) et, d’autre part, de celles relatives à l’acquisition du
+(art. 160 CC8 et 8a tit. fin., CC) et, d’autre part, de celles relatives à l’acquisition du
 droit de cité (art. 161, 134, al. 1, 149, al. 1, CC et 8b tit. fin., CC). En outre, sont réservées certaines dispositions du droit transitoire relatives au régime matrimonial
 (art. 9, 9a, 9c, 9d, 9e, 10 et 10a tit. fin., CC).
 
+5
 6
 7
+8
 
 6
 
+Art. 1 al. 1 de l’AF du 20 mars 1987 (RO 1988 1596).
+RS 101
 RS 210; RO 1986 122
 RS 210
