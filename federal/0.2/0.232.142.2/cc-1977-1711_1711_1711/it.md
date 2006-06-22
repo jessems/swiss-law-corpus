@@ -4,8 +4,8 @@ sr: "0.232.142.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1711_1711_1711"
 title: "Convenzione del 5 ottobre 1973 sulla concessione di brevetti europei (Convenzione sul brevetto europeo)"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1711_1711_1711/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1711_1711_1711-20060101-it-pdf-a.pdf"
+version: "2006-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1711_1711_1711/20060623/it/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1711_1711_1711-20060623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 29 novembre 19762
 Istrumento di ratificazione depositato dalla Svizzera il 20 aprile 1977
 Entrato in vigore per la Svizzera il 7 ottobre 1977
 
-(Stato 27 giugno 2007)
+(Stato 15 agosto 2005)
 
 Preambolo
 Gli Stati contraenti,
@@ -569,7 +569,7 @@ inoltre, esso si riunisce su iniziativa del suo Presidente o su richiesta di un 
 degli Stati contraenti.
 (4) Il Consiglio d’amministrazione delibera su un ordine del giorno determinato,
 conformemente al regolamento interno.
-(5) Ogni questione la cui iscrizione è richiesta da uno Stato contraente alle condizioni previste dal regolamento interno viene iscritta all’ordine del giorno provvisorio.
+(5) Ogni questione la cui iscrizione è richiesta da uno Stato contraente alle condizioni previste dal regolamento interno viene iscritta all'ordine del giorno provvisorio.
 Art. 30
 
 Partecipazione di osservatori
@@ -1251,7 +1251,7 @@ stabilita secondo le circostanze, dalle persone che hanno utilizzato, in questo 
 contraente, l’invenzione che forma oggetto della domanda di brevetto europeo, nelle
 15
 
-Nuovo testo del secondo per. giusta la Ris. del 13 dic. 1994, in vigore dal 1° gen. 1996
+Nuovo testo del secondo per. giusta la ris. del 13 dic. 1994, in vigore dal 1° gen. 1996
 (RU 1995 4187).
 
 21
@@ -1509,8 +1509,12 @@ Designazione degli Stati contraenti
 l’invenzione sia protetta devono essere designati nella richiesta di concessione del
 brevetto europeo.
 (2) La designazione di uno Stato contraente implica il pagamento della tassa di
-designazione. La tassa di designazione deve essere pagata entro un termine di sei
-mesi a decorrere dal giorno in cui nel Bollettino europeo dei brevetti è stata menzionata la pubblicazione del rapporto di ricerca europea.19
+designazione. La tassa di designazione deve essere pagata entro un termine di dodici
+mesi a decorrere dal deposito della domanda di brevetto europeo oppure, se una
+priorità è stata rivendicata, a decorrere dalla data di priorità; in questo secondo caso,
+il pagamento può essere effettuato ancora fino alla scadenza del termine di cui
+all’articolo 78, paragrafo 2, se questo termine scade dopo il termine di dodici mesi a
+decorrere dalla data di priorità.
 (3) La designazione di uno Stato contraente può essere ritirata fino alla concessione
 del brevetto europeo. Il ritiro della designazione di tutti gli Stati contraenti equivale
 al ritiro della domanda di brevetto europeo. Le tasse di designazione non sono rimborsate.
@@ -1551,26 +1555,23 @@ Unità dell’invenzione
 La domanda di brevetto europeo può concernere una sola invenzione ovvero più
 invenzioni tra le quali esista un legame tale che costituiscono un solo concetto
 inventivo generale.
-Art. 83
-
-Esposto dell’invenzione
-
-L’invenzione deve essere esposta nella domanda di brevetto europeo in modo sufficientemente chiaro e completo affinché un esperto del ramo possa attuarla.
 
 18
-19
 
 26
 
 RS 0.232.142.21
-Nuovo testo giusta l'art. 1 della Dec. del 5 dic. 1996, in vigore dal 1° lug. 1997
-(RU 2007 3673).
 
 Convenzione sul brevetto europeo
 
-Art. 84
+Art. 83
 
 0.232.142.2
+
+Esposto dell’invenzione
+
+L’invenzione deve essere esposta nella domanda di brevetto europeo in modo sufficientemente chiaro e completo affinché un esperto del ramo possa attuarla.
+Art. 84
 
 Rivendicazioni
 
@@ -1586,7 +1587,7 @@ Art. 86
 
 Tasse annuali per la domanda di brevetto europeo
 
-(1) Tasse annuali devono essere pagate all’Ufficio europeo dei brevetti, in conformità alle disposizioni del regolamento di esecuzione20, per le domande di brevetto
+(1) Tasse annuali devono essere pagate all’Ufficio europeo dei brevetti, in conformità alle disposizioni del regolamento di esecuzione19, per le domande di brevetto
 europeo. Queste tasse sono dovute per il terzo anno, computato a decorrere dal
 giorno di deposito, e per ciascuno degli anni seguenti.
 (2) Se il pagamento di una tassa annuale non è stato effettuato alla scadenza, questa
@@ -1605,18 +1606,14 @@ Art. 87
 Diritto di priorità
 
 (1) Chiunque ha regolarmente depositato, in o per uno degli Stati facenti parte della
-Convenzione di Parigi per la protezione della proprietà industriale21, una domanda di
+Convenzione di Parigi per la protezione della proprietà industriale20, una domanda di
 brevetto d’invenzione, di modello di utilità, di certificato di utilità o di certificato
 d’inventore, o il suo avente causa, fruisce durante dodici mesi a decorrere dalla
 prima domanda di un diritto di priorità per effettuare il deposito di una domanda di
 brevetto europeo per la medesima invenzione.
-(2) È riconosciuto come idoneo a far nascere il diritto di priorità qualsiasi deposito
-avente valore di deposito nazionale regolare a norma della legislazione nazionale
-dello Stato nel quale, è stato effettuato o di accordi bilaterali o plurilaterali, ivi
-compresa la presente convenzione.
 
+19
 20
-21
 
 RS 0.232.142.21
 RS 0.232.01/.04
@@ -1627,6 +1624,10 @@ RS 0.232.01/.04
 
 Proprietà industriale
 
+(2) È riconosciuto come idoneo a far nascere il diritto di priorità qualsiasi deposito
+avente valore di deposito nazionale regolare a norma della legislazione nazionale
+dello Stato nel quale, è stato effettuato o di accordi bilaterali o plurilaterali, ivi
+compresa la presente convenzione.
 (3) Per deposito nazionale regolare si deve intendere ogni deposito idoneo a stabilire la data alla quale la domanda è stata depositata, qualunque sia la sorte ulteriore di
 tale domanda.
 (4) È considerata come prima domanda, dalla cui data di deposito decorre il termine
@@ -1649,7 +1650,7 @@ deposito anteriore deve presentare una dichiarazione di priorità, una copia del
 domanda anteriore e, se la lingua di questa domanda non è una delle lingue ufficiali
 dell’Ufficio europeo dei brevetti, una traduzione della domanda anteriore in una di
 queste lingue ufficiali. La procedura per l’applicazione di queste disposizioni è
-prescritta dal regolamento di esecuzione22.
+prescritta dal regolamento di esecuzione21.
 (2) Priorità multiple possono essere rivendicate per una domanda di brevetto europeo anche se esse provengono da Stati diversi. Priorità multiple possono essere
 rivendicate, ove occorra, per una medesima rivendicazione. In caso di priorità multiple, i termini che hanno inizio con la data di priorità incominciano a decorrere dalla
 data della priorità più remota.
@@ -1658,9 +1659,8 @@ diritto di priorità copre soltanto gli elementi della domanda di brevetto europ
 contenuti nella o nelle domande la cui priorità è rivendicata.
 (4) Se taluni elementi dell’invenzione per i quali la priorità è rivendicata non
 appaiono nelle rivendicazioni formulate nella domanda anteriore, è sufficiente, per il
-riconoscimento della priorità, che il complesso dei documenti della domanda anteriore riveli in modo preciso detti elementi.
 
-22
+21
 
 28
 
@@ -1668,9 +1668,10 @@ RS 0.232.142.21
 
 Convenzione sul brevetto europeo
 
-Art. 89
-
 0.232.142.2
+
+riconoscimento della priorità, che il complesso dei documenti della domanda anteriore riveli in modo preciso detti elementi.
+Art. 89
 
 Effetti del diritto di priorità
 
@@ -1700,7 +1701,7 @@ se, nel caso di cui all’articolo 14, paragrafo 2, la traduzione della domanda 
 brevetto europeo nella lingua della procedura è stata presentata in tempo utile.
 
 (2) Se una data di deposito non può essere riconosciuta, la sezione di deposito
-invita il richiedente a rimediare, secondo le prescrizioni del regolamento di esecuzione23 , alle irregolarità costatate. Se il richiedente non rimedia in tempo utile a
+invita il richiedente a rimediare, secondo le prescrizioni del regolamento di esecuzione22 , alle irregolarità costatate. Se il richiedente non rimedia in tempo utile a
 queste irregolarità, la domanda non viene trattata quale domanda di brevetto europeo.
 (3) Se le tasse di deposito e di ricerca non sono state pagate in tempo utile o se, nel
 caso di cui all’articolo 14, paragrafo 2, la traduzione della domanda nella lingua
@@ -1715,8 +1716,8 @@ irregolarità
 se la domanda non è considerata ritirata a norma dell’articolo 90, paragrafo 3, la
 sezione di deposito esamina:
 
+22
 23
-24
 
 a)
 
@@ -1724,16 +1725,11 @@ se sono soddisfatte le esigenze dell’articolo 133, paragrafo 2;
 
 b)
 
-se la domanda soddisfa le condizioni formali previste dal regolamento di esecuzione24 per l’applicazione della presente disposizione;
+se la domanda soddisfa le condizioni formali previste dal regolamento di esecuzione23 per l’applicazione della presente disposizione;
 
 c)
 
 se l’estratto è stato presentato;
-
-d)
-
-se la richiesta di concessione del brevetto europeo soddisfa, per quanto
-concerne il suo contenuto, le disposizioni imperative del regolamento di
 
 RS 0.232.142.21
 RS 0.232.142.21
@@ -1741,11 +1737,15 @@ RS 0.232.142.21
 29
 
 0.232.142.2
+d)
 
 Proprietà industriale
 
+se la richiesta di concessione del brevetto europeo soddisfa, per quanto
+concerne il suo contenuto, le disposizioni imperative del regolamento di
 esecuzione e, se del caso, sono state soddisfatte le esigenze della presente
 convenzione relative alla rivendicazione di priorità;
+
 e)
 
 se le tasse di designazione sono state pagate;
@@ -1785,12 +1785,12 @@ Redazione del rapporto di ricerca europea
 (1) Se una data di deposito è stata riconosciuta a una domanda di brevetto europeo,
 e se la domanda non è considerata ritirata a norma dell’articolo 90, paragrafo 3, la
 divisione di ricerche redige il rapporto di ricerca europea nella forma prescritta dal
-regolamento di esecuzione25, fondandosi sulle rivendicazioni e tenendo debito conto
+regolamento di esecuzione24, fondandosi sulle rivendicazioni e tenendo debito conto
 della descrizione e, se del caso, dei disegni esistenti.
 (2) Subito dopo la sua redazione, il rapporto di ricerca europea è trasmesso al
 richiedente assieme alle copie di tutti i documenti citati.
 
-25
+24
 
 30
 
@@ -1837,12 +1837,12 @@ richiesta di esame se è accertato che le domande di brevetto europeo non posson
 essere istruite in tempo utile.
 (2) Se il Consiglio d’amministrazione proroga il termine, esso può decidere che i
 terzi saranno abilitati a presentare la richiesta di esame. In tal caso, esso inserisce nel
-regolamento di esecuzione26 i le disposizioni appropriate.
+regolamento di esecuzione25 i le disposizioni appropriate.
 (3) Ogni decisione del Consiglio d’amministrazione relativa alla proroga del termine concerne soltanto le domande di brevetto europeo depositate dopo la pubblicazione di questa decisione nella Gazzetta ufficiale dell’Ufficio europeo dei brevetti.
 (4) Se il Consiglio d’amministrazione proroga il termine, esso è tenuto a prendere
 provvedimenti per ristabilire il più rapidamente possibile il termine iniziale.
 
-26
+25
 
 RS 0.232.142.21
 
@@ -1861,7 +1861,7 @@ brevetti lo invita dopo la trasmissione del rapporto, a dichiarare, entro il ter
 esso gli assegna, se mantiene la sua domanda di brevetto europeo.
 (2) Se dall’esame risulta che la domanda di brevetto europeo o l’invenzione che ne
 forma l’oggetto non soddisfa le condizioni della convenzione, la divisione di esame
-invita il richiedente, nelle condizioni previste dal regolamento di esecuzione27 e ogni
+invita il richiedente, nelle condizioni previste dal regolamento di esecuzione26 e ogni
 qualvolta sia necessario, a presentare le sue deduzioni entro il termine che essa gli
 assegna.
 (3) Se, entro il termine assegnatogli, il richiedente non ottempera agli inviti che gli
@@ -1873,12 +1873,14 @@ Rigetto della domanda o concessione del brevetto
 
 (1) La divisione di esame respinge la domanda di brevetto europeo se ritiene che
 questa domanda o l’invenzione che ne forma l’oggetto non soddisfa le condizioni
-della presente convenzione, a meno che non siano previste dalla convenzione sanzioni diverse dal rigetto.
+della presente convenzione, a meno che non siano previste dalla convenzione
+sanzioni diverse dal rigetto.
 (2) Se la divisione di esame ritiene che la domanda di brevetto europeo e l’invenzione che ne forma l’oggetto soddisfano le condizioni della presente convenzione,
 essa decide di concedere il brevetto europeo per gli Stati designati a condizione che:
 a)
 
-sia accertato, conformemente alle disposizioni del regolamento di esecuzione28, l’accordo del richiedente sul testo in cui la divisione di esame intende concedere il brevetto europeo;
+sia accertato, conformemente alle disposizioni del regolamento di esecuzione27 , l’accordo del richiedente sul testo in cui la divisione di esame
+intende concedere il brevetto europeo;
 
 b)
 
@@ -1890,32 +1892,32 @@ siano state pagate le tasse annuali e, eventualmente, le soprattasse già
 esigibili.
 
 (3) Qualora le tasse di concessione del brevetto e di stampa del fascicolo del brevetto non siano state pagate in tempo utile, la domanda è considerata ritirata.
-(4) La decisione relativa alla concessione del brevetto europeo prende effetto soltanto dal giorno della pubblicazione nel Bollettino europeo dei brevetti della menzione
-di questa concessione. Questa menzione è pubblicata al più presto due mesi dopo
-l’inizio del termine di cui al paragrafo (2) lettera b).29
+(4) La decisione relativa alla concessione del brevetto europeo prende effetto
+soltanto dal giorno della pubblicazione nel Bollettino europeo dei brevetti della
+menzione di questa concessione. Questa menzione è pubblicata al più presto tre mesi
+dopo l’inizio del termine di cui al paragrafo 2, lettera b).
 (5) Il regolamento di esecuzione può disporre che il richiedente dovrà presentare
 una traduzione delle rivendicazioni che appaiono nel testo in cui la divisione di
 esame intende concedere il brevetto europeo, nelle due lingue ufficiali dell’Ufficio
+europeo dei brevetti diverse da quella della procedura. In questo caso, il termine di
+
+26
 27
-28
-29
 
 32
 
 RS 0.232.142.21
 RS 0.232.142.21
-Nuovo testo giusta l'art. 1 della Dec. del 27 ott. 2005, in vigore dal 1° gen. 2006
-(RU 2007 3674).
 
 Convenzione sul brevetto europeo
 
 0.232.142.2
 
-europeo dei brevetti diverse da quella della procedura. In questo caso, il termine di
-cui al paragrafo (4) non può essere inferiore a tre mesi. Se la traduzione non è presentata in tempo utile, la domanda e considerata ritirata.30
+cui al paragrafo 4 non può essere inferiore a cinque mesi. Se la traduzione non è
+presentata in tempo utile, la domanda e considerata ritirata.
 (6) Su domanda del richiedente, la menzione della concessione del brevetto europeo
 sarà pubblicata prima del termine previsto nel paragrafo 4 o 5. La domanda può
-essere formulata solo se saranno adempiute le esigenze di cui ai paragrafi 2 e 5.31
+essere formulata solo se saranno adempiute le esigenze di cui ai paragrafi 2 e 5.28
 Art. 98
 
 Pubblicazione del fascicolo del brevetto europeo
@@ -1950,30 +1952,27 @@ Art. 100
 Cause d’opposizione
 
 L’opposizione può essere fondata soltanto sui motivi in base ai quali:
-a)
 
-30
-31
+28
+
+a)
 
 l’oggetto del brevetto europeo non è brevettabile ai sensi degli articoli 52 a
 57;
-
-Nuovo testo giusta l'art. 1 della Dec. del 27 ott. 2005, in vigore dal 1° gen. 2006
-(RU 2007 3674).
-Introdotto dalla Dec. del 20 ott. 1995, in vigore dal 1° gen. 1996 (RU 1996 793).
-
-33
-
-0.232.142.2
-
-Proprietà industriale
 
 b)
 
 l’invenzione non è esposta, nel brevetto europeo, in modo sufficientemente
 chiaro e completo perché una persona del mestiere possa attuarla;
 
+Introdotto dalla Dec. del 20 ott. 1995, in vigore dal 1° gen. 1996 (RU 1996 793).
+
+33
+
+0.232.142.2
 c)
+
+Proprietà industriale
 
 l’oggetto del libretto europeo si estende oltre il contenuto della domanda
 quale è stata depositata oppure, se il brevetto è stato concesso in base ad una
@@ -1987,7 +1986,7 @@ Esame dell’opposizione
 opposizione di cui all’articolo 100 si oppongano al mantenimento del brevetto
 europeo.
 (2) Nel corso dell’esame dell’opposizione, che deve svolgersi conformemente alle
-disposizioni del regolamento di esecuzione32, la divisione di opposizione invita le
+disposizioni del regolamento di esecuzione29, la divisione di opposizione invita le
 parti, ogni qualvolta sia necessario, a presentare entro un termine da essa assegnato,
 le loro deduzioni sulle notificazioni da essa indirizzate o sulle comunicazioni fatte da
 altre parti.
@@ -2004,7 +2003,7 @@ e l’invenzione che ne forma l’oggetto soddisfano le condizioni della
 presente convenzione, essa decide di mantenere il brevetto così modificato, a condizione che:
 a)
 
-sia accertato, conformemente alle disposizioni del regolamento di esecuzione33 , l’accordo del titolare del brevetto sul testo in cui la divisione di
+sia accertato, conformemente alle disposizioni del regolamento di esecuzione30 , l’accordo del titolare del brevetto sul testo in cui la divisione di
 opposizione intende mantenere il brevetto, e che
 
 b)
@@ -2014,9 +2013,13 @@ tassa di stampa di un nuovo fascicolo del brevetto.
 
 (4) Qualora la tassa di stampa di un nuovo fascicolo del brevetto europeo non sia
 stata pagata in tempo utile, il brevetto è revocato.
+(5) Il regolamento di esecuzione può prevedere che il titolare del brevetto europeo
+dovrà presentare una traduzione delle rivendicazioni modificate nelle due lingue
+ufficiali dell’Ufficio europeo dei brevetti diversi da quella della procedura. Qualora
+la traduzione non sia presentata in tempo utile, il brevetto è revocato.
 
-32
-33
+29
+30
 
 34
 
@@ -2025,13 +2028,9 @@ RS 0.232.142.21
 
 Convenzione sul brevetto europeo
 
-0.232.142.2
-
-(5) Il regolamento di esecuzione può prevedere che il titolare del brevetto europeo
-dovrà presentare una traduzione delle rivendicazioni modificate nelle due lingue
-ufficiali dell’Ufficio europeo dei brevetti diversi da quella della procedura. Qualora
-la traduzione non sia presentata in tempo utile, il brevetto è revocato.
 Art. 103
+
+0.232.142.2
 
 Pubblicazione di un nuovo fascicolo del brevetto europeo
 
@@ -2044,7 +2043,7 @@ Art. 104
 Spese
 
 (1) Nella procedura di opposizione, ciascuna delle parti sopporta le proprie spese, a
-meno che la divisione di opposizione o la camera di ricorso non decida, conformemente al regolamento di esecuzione34 e nella misura in cui l’equità lo esiga, una diversa ripartizione delle spese causate da una procedura orale o da una istruzione
+meno che la divisione di opposizione o la camera di ricorso non decida, conformemente al regolamento di esecuzione31 e nella misura in cui l’equità lo esiga, una diversa ripartizione delle spese causate da una procedura orale o da una istruzione
 probatoria.
 (2) Su richiesta di parte, il cancelliere della divisione di opposizione fissa l’importo
 delle spese da rimborsare in virtù di una decisione di ripartizione. L’importo delle
@@ -2063,14 +2062,21 @@ Intervento del contraffattore presunto
 fornisca la prova che un’azione per contraffazione di questo brevetto gli è stata
 intentata può, scaduto il termine di opposizione, intervenire nella procedura di
 opposizione a condizione che presenti una dichiarazione d’intervento entro tre mesi
-a decorrere dalla data in cui l’azione per contraffazione è stata promossa. Questa
+a
+decorrere dalla data in cui l’azione per contraffazione è stata promossa. Questa
 disposizione si applica a qualsiasi terzo il quale provi che, ricevuta l’ingiunzione del
 titolare del brevetto di porre fine alla presunta contraffazione del brevetto, egli ha
 promosso contro il detto titolare un’azione per far costatare in via giudiziaria ch’egli
 non ha violato il brevetto.
+(2) La dichiarazione d’intervento deve essere presentata per iscritto e motivata. Essa
+ha effetto soltanto dopo il pagamento della tassa di opposizione. Adempiuta questa
+formalità, l’intervento è assimilato ad una opposizione, salve le disposizioni del
+regolamento di esecuzione32.
 
-34
+31
+32
 
+RS 0.232.142.21
 RS 0.232.142.21
 
 35
@@ -2078,10 +2084,6 @@ RS 0.232.142.21
 0.232.142.2
 
 Proprietà industriale
-
-(2) La dichiarazione d’intervento deve essere presentata per iscritto e motivata. Essa
-ha effetto soltanto dopo il pagamento della tassa di opposizione. Adempiuta questa
-formalità, l’intervento è assimilato ad una opposizione, salve le disposizioni del regolamento di esecuzione35.
 
 Parte sesta
 Procedura di ricorso
@@ -2119,18 +2121,7 @@ due mesi a decorrere dal giorno della notifica della decisione. Il ricorso è co
 presentato soltanto se la tassa di ricorso è stata pagata. Entro quattro mesi a
 decorrere dal giorno della notifica della decisione, il ricorso deve essere motivato in
 una memoria presentata per iscritto.
-
-35
-
-36
-
-RS 0.232.142.21
-
-Convenzione sul brevetto europeo
-
 Art. 109
-
-0.232.142.2
 
 Revisione pregiudiziale
 
@@ -2139,12 +2130,19 @@ fondato, essa deve rettificare la decisione. Questa disposizione non è applicab
 quando la procedura oppone il ricorrente ad un’altra parte.
 (2) Se la rettifica della decisione non è fatta entro un mese a decorrere dal ricevimento della memoria di motivazione, il ricorso deve essere deferito immediatamente
 alla commissione di ricorso, senza pronunciarsi sul merito.
+
+36
+
+Convenzione sul brevetto europeo
+
 Art. 110
+
+0.232.142.2
 
 Esame del ricorso
 
 (1) Se il ricorso è ricevibile, la commissione di ricorso esamina se esso è fondato.
-(2) Nel corso dell’esame del ricorso che deve svolgersi conformemente alle disposizioni del regolamento di esecuzione36, la commissione di ricorso invita le parti, ogni
+(2) Nel corso dell’esame del ricorso che deve svolgersi conformemente alle disposizioni del regolamento di esecuzione33, la commissione di ricorso invita le parti, ogni
 qualvolta sia necessario, a presentare, entro un termine da essa assegnato, le loro
 deduzioni sulle notificazioni da essa indirizzate o sulle comunicazioni fatte da altre
 parti.
@@ -2170,9 +2168,6 @@ Decisione o parere della Commissione allargata di ricorso
 
 (1) Per garantire l’applicazione uniforme del diritto ovvero se sorge una questione
 giuridica d’importanza fondamentale si presenta:
-
-36
-
 a)
 
 la commissione di ricorso, sia d’ufficio, sia a richiesta di parte, si rivolge nel
@@ -2186,6 +2181,13 @@ il Presidente dell’Ufficio europeo dei brevetti può sottoporre una questione
 di diritto alla Commissione allargata di ricorso qualora due commissioni di
 ricorso abbiano emesso decisioni divergenti su questa questione.
 
+(2) Nei casi di cui ai paragrafi 1, lettera a), le parti della procedura di ricorso sono
+parti della procedura dinanzi alla Commissione allargata di ricorso.
+(3) La decisione della Commissione allargata di ricorso contemplata al paragrafo 1,
+lettera a), vincola la camera di ricorso per il ricorso pendente.
+
+33
+
 RS 0.232.142.21
 
 37
@@ -2193,11 +2195,6 @@ RS 0.232.142.21
 0.232.142.2
 
 Proprietà industriale
-
-(2) Nei casi di cui ai paragrafi 1, lettera a), le parti della procedura di ricorso sono
-parti della procedura dinanzi alla Commissione allargata di ricorso.
-(3) La decisione della Commissione allargata di ricorso contemplata al paragrafo 1,
-lettera a), vincola la camera di ricorso per il ricorso pendente.
 
 Parte settima
 Disposizioni comuni
@@ -2238,13 +2235,6 @@ Procedura orale
 (1) Si ricorre alla procedura orale sia d’ufficio quando l’Ufficio europeo dei brevetti
 lo ritiene utile, sia a richiesta di una della parti della procedura. Tuttavia, l’Ufficio
 europeo dei brevetti può respingere la richiesta di ricorrere nuovamente alla procedura orale dinanzi al medesimo organo qualora le parti della procedura siano le stesse e i fatti della causa siano invariati.
-
-38
-
-Convenzione sul brevetto europeo
-
-0.232.142.2
-
 (2) Tuttavia, si ricorre ad una procedura orale dinanzi alla sezione di deposito, su
 domanda del richiedente, soltanto quando detta sezione la ritiene utile o quando essa
 intende respingere la domanda di brevetto europeo.
@@ -2252,6 +2242,13 @@ intende respingere la domanda di brevetto europeo.
 alla divisione giuridica non è pubblicata.
 (4) La procedura orale, ivi compresa la lettura della decisione, è pubblicata dinanzi
 alle commissioni di ricorso ed alla Commissione allargata di ricorso, dopo la
+
+38
+
+Convenzione sul brevetto europeo
+
+0.232.142.2
+
 pubblicazione della domanda di brevetto europeo, come pure dinanzi alle divisioni
 di opposizione, salvo decisione contraria dell’organo adito, qualora l’ammissione del
 pubblico potesse presentare, in particolare per una delle parti della procedura,
@@ -2310,6 +2307,12 @@ caso in cui allo scadere del termine assegnato dall’Ufficio europeo dei brevet
 citazione, la persona considerata non ha dato seguito a detta citazione, l’Ufficio
 europeo dei brevetti può, conformemente alle disposizioni dell’articolo 131, paragrafo 2, chiedere alle autorità giudiziarie competenti di raccogliere la deposizione della
 persona considerata.
+(5) Se una parte, un testimonio od un esperto ha deposto davanti all’Ufficio europeo
+dei brevetti, quest’ultimo può, se ritiene che sia opportuno raccogliere la deposizione
+sotto giuramento o sotto un’altra forma egualmente vincolante, chiedere alle autorità
+giudiziarie competenti dello Stato sul cui territorio la persona considerata
+risiede, di sentire nuovamente questa persona in queste condizioni.
+(6) L’Ufficio europeo dei brevetti, quando chiede ad un’autorità giudiziaria competente di raccogliere una deposizione, può domandarle di raccoglierla sotto giuramento, o altra forma egualmente vincolante, e di autorizzare uno dei membri dell’or-
 
 39
 
@@ -2317,12 +2320,7 @@ persona considerata.
 
 Proprietà industriale
 
-(5) Se una parte, un testimonio od un esperto ha deposto davanti all’Ufficio europeo
-dei brevetti, quest’ultimo può, se ritiene che sia opportuno raccogliere la deposizione
-sotto giuramento o sotto un’altra forma egualmente vincolante, chiedere alle autorità
-giudiziarie competenti dello Stato sul cui territorio la persona considerata
-risiede, di sentire nuovamente questa persona in queste condizioni.
-(6) L’Ufficio europeo dei brevetti, quando chiede ad un’autorità giudiziaria competente di raccogliere una deposizione, può domandarle di raccoglierla sotto giuramento, o altra forma egualmente vincolante, e di autorizzare uno dei membri dell’organo interessato ad assistere all’audizione della parte, del testimonio o dell’esperto
+gano interessato ad assistere all’audizione della parte, del testimonio o dell’esperto
 ed a interrogarlo, sia tramite detta autorità, sia direttamente.
 Art. 118
 
@@ -2345,12 +2343,7 @@ Art. 120
 
 Termini
 
-Il regolamento di esecuzione37 determina:
-
-37
-
-40
-
+Il regolamento di esecuzione34 determina:
 a)
 
 il modo di computare i termini come pure le condizioni alle quali essi
@@ -2363,13 +2356,7 @@ b)
 
 la durata minima e la durata massima dei termini assegnati dall’Ufficio europeo dei brevetti.
 
-RS 0.232.142.21
-
-Convenzione sul brevetto europeo
-
 Art. 121
-
-0.232.142.2
 
 Prosecuzione della procedura della domanda di brevetto europeo
 
@@ -2381,6 +2368,16 @@ il richiedente fa richiesta di prosecuzione della procedura relativa alla domand
 decorrere dalla data in cui la decisione di rigetto della domanda di brevetto europeo
 è stata notificata, o a decorrere dalla data in cui la comunicazione che la domanda è
 considerata come ritirata è stata notificata. L’atto omesso deve essere compiuto entro
+34
+
+40
+
+RS 0.232.142.21
+
+Convenzione sul brevetto europeo
+
+0.232.142.2
+
 detto termine. La richiesta è considerata presentata soltanto se la tassa di prosecuzione della procedura è stata pagata.
 (3) L’organo competente a deliberare sull’atto omesso decide in merito alla richiesta.
 Art. 122
@@ -2411,13 +2408,6 @@ abbia in buona fede incominciato a utilizzare in uno Stato contraente designato 
 fatto dei preparativi effettivi e seri per utilizzare l’invenzione che forma l’oggetto di
 una domanda di brevetto europeo pubblicata o di un brevetto europeo, può continuare a utilizzare il titolo gratuito per seguire questa invenzione nella sua azienda o
 per i bisogni della sua azienda.
-
-41
-
-0.232.142.2
-
-Proprietà industriale
-
 (7) Il presente articolo non pregiudica il diritto di uno Stato contraente di concedere
 la restitutio in integrum entro termini previsti in questa convenzione, che devono
 essere osservati nei riguardi delle autorità di questo Stato.
@@ -2426,7 +2416,18 @@ Art. 123
 Modifiche
 
 (1) Le condizioni nelle quali è possibile modificare una domanda di brevetto europeo o un brevetto europeo nel corso della procedura davanti all’Ufficio europeo dei
-brevetti, sono previste dal regolamento di esecuzione38. In ogni caso, il richiedente
+brevetti, sono previste dal regolamento di esecuzione35. In ogni caso, il richiedente
+
+35
+
+RS 0.232.142.21
+
+41
+
+0.232.142.2
+
+Proprietà industriale
+
 può, di propria iniziativa, modificare almeno una volta la descrizione, le rivendicazioni e i disegni.
 (2) Una domanda di brevetto europeo o un brevetto europeo non può essere modificato in modo che il suo oggetto si estenda oltre il contenuto della domanda quale è
 stata depositata.
@@ -2459,20 +2460,16 @@ delle tasse si estinguono quattro anni dopo la fine dell’anno civile nel corso
 il diritto ha avuto origine.
 (3) Il termine previsto al paragrafo 1 è interrotto da un invito a pagare la tassa e
 quello previsto al paragrafo 2 da una richiesta per iscritto tendente a far valere il
-38
-
-42
-
-RS 0.232.142.21
-
-Convenzione sul brevetto europeo
-
-0.232.142.2
-
 diritto. Il termine interrotto ricomincia a decorrere dal momento della sua interruzione; esso scade al più tardi sei anni dopo la fine dell’anno civile nel corso del
 quale esso aveva incominciato a decorrere inizialmente, a meno che un’azione legale
 sia stata promossa per far valere un diritto; in tal caso, il termine scade al più presto
 un anno dopo la data alla quale la decisione è passata in giudicato.
+
+42
+
+Convenzione sul brevetto europeo
+
+0.232.142.2
 
 Capitolo II
 Informazione del pubblico e degli organi ufficiali
@@ -2499,12 +2496,9 @@ domanda e senza il consenso del richiedente.
 (4) Dopo la pubblicazione della domanda di brevetto europeo, gli inserti di questa
 domanda e del brevetto concesso in base alla medesima possono, su richiesta, essere
 aperti alla consultazione pubblica, salve le retribuzioni previste dal regolamento di
-esecuzione39.
+esecuzione36.
 (5) L’Ufficio europeo dei brevetti può, già prima della pubblicazione della domanda
 di brevetto europeo, comunicare a terzi e pubblicare le indicazioni seguenti:
-
-39
-
 a)
 
 il numero della domanda di brevetto europeo;
@@ -2526,25 +2520,27 @@ e)
 
 gli Stati contraenti designati.
 
-RS 0.232.142.21
-
-43
-
-0.232.142.2
 Art. 129
-
-Proprietà industriale
 
 Pubblicazioni periodiche
 
 L’Ufficio europeo dei brevetti pubblica periodicamente:
 a)
 
+36
+
 un Bollettino europeo dei brevetti, contenente le iscrizioni riportate nel
 Registro europeo dei brevetti e tutte le altre indicazioni la cui pubblicazione
 è prescritta dalla presente convenzione;
 
+RS 0.232.142.21
+
+43
+
+0.232.142.2
 b)
+
+Proprietà industriale
 
 una Gazzetta ufficiale dell’Ufficio europeo dei brevetti, contenente le
 comunicazioni e le informazioni di carattere generale da parte del Presidente
@@ -2592,20 +2588,20 @@ consultare inserti, la consultazione non è soggetta alle restrizioni di cui all
 (2) Su rogatoria dell’Ufficio europeo dei brevetti, i tribunali o le altre autorità degli
 Stati contraenti procedono, per detto Ufficio e nei limiti della loro competenza, a
 istruzioni o ad altri atti giudiziali.
-
-44
-
-Convenzione sul brevetto europeo
-
 Art. 132
-
-0.232.142.2
 
 Scambio di pubblicazioni
 
 (1) L’Ufficio europeo dei brevetti e i servizi centrali della proprietà industriale degli
 Stati contraenti si scambiano, su richiesta per i loro propri bisogni e gratuitamente,
 uno o più esemplari delle rispettive pubblicazioni.
+
+44
+
+Convenzione sul brevetto europeo
+
+0.232.142.2
+
 (2) L’Ufficio europeo dei brevetti può concludere accordi concernenti lo scambio o
 l’invio di pubblicazioni.
 
@@ -2621,7 +2617,7 @@ un mandatario abilitato nelle procedure istituite dalla presente convenzione.
 di uno degli Stati contraenti devono essere rappresentati da un mandatario abilitato
 ad agire tramite il medesimo in ogni procedura istituita dalla presente convenzione,
 salvo per quanto concerne il deposito di una domanda di brevetto europeo; altre
-eccezioni possono essere previste dal regolamento di esecuzione40.
+eccezioni possono essere previste dal regolamento di esecuzione37.
 (3) Le persone fisiche e giuridiche domiciliate o aventi la loro sede sul territorio di
 uno degli Stati contraenti possono agire, in ogni procedura istituita dalla presente
 convenzione, tramite un loro impiegato che non ha bisogno di essere un mandatario
@@ -2638,9 +2634,6 @@ Mandatari abilitati
 presente convenzione può essere assunta soltanto da mandatari iscritti in una lista
 all’uopo compilata dall’Ufficio europeo dei brevetti.
 (2) Può essere iscritta nella lista dei mandatari abilitati qualsiasi persona fisica che:
-
-40
-
 a)
 
 possiede la cittadinanza di uno degli Stati contraenti;
@@ -2654,6 +2647,12 @@ c)
 
 ha superato l’esame europeo d’idoneità.
 
+(3) L’iscrizione è effettuata su presentazione di una richiesta accompagnata da attestati del servizio centrale della proprietà industriale comprovanti che le condizioni di
+cui al paragrafo 1 sono soddisfatte.
+(4) Le persone iscritte nella lista dei mandatari abilitati sono autorizzate ad agire in
+ogni procedura istituita dalla presente convenzione.
+37
+
 RS 0.232.142.21
 
 45
@@ -2662,15 +2661,11 @@ RS 0.232.142.21
 
 Proprietà industriale
 
-(3) L’iscrizione è effettuata su presentazione di una richiesta accompagnata da attestati del servizio centrale della proprietà industriale comprovanti che le condizioni di
-cui al paragrafo 1 sono soddisfatte.
-(4) Le persone iscritte nella lista dei mandatari abilitati sono autorizzate ad agire in
-ogni procedura istituita dalla presente convenzione.
 (5) Per l’esercizio della sua attività del mandatario abilitato ogni persona iscritta
 nella lista di cui al paragrafo 1 è autorizzata ad avere un domicilio professionale in
 uno Stato contraente nel quale si svolgono le procedure istituite, dalla presente
 convenzione, tenuto conto del protocollo sull’accentramento allegato alla presente
-convenzione41. Le autorità di questo Stato possono ritirare questa autorizzazione
+convenzione38. Le autorità di questo Stato possono ritirare questa autorizzazione
 soltanto in casi particolari e a norma della legislazione nazionale relativa all’ordine
 pubblico ed alla pubblica sicurezza. Il Presidente dell’Ufficio europeo dei brevetti
 deve essere consultato prima di prendere un tale provvedimento.
@@ -2707,15 +2702,9 @@ Richiesta di avviamento della procedura nazionale
 (1) Il servizio centrale della proprietà industriale di uno Stato contraente designato
 può avviare la procedura di concessione di un brevetto nazionale soltanto su richiesta del richiedente o del titolare di un brevetto europeo e nei casi seguenti:
 
-41
+38
 
 46
-
-Questo Prot. è pubblicato sotto il numero RS 0.232.142.24.
-
-Convenzione sul brevetto europeo
-
-0.232.142.2
 
 a)
 
@@ -2727,6 +2716,12 @@ b)
 negli altri casi previsti dalla legislazione nazionale in cui, a norma della
 presente convenzione, la domanda di brevetto europeo è respinta o ritirata o
 considerata come ritirata oppure il brevetto europeo è revocato.
+
+Questo Prot. è pubblicato sotto il numero RS 0.232.142.24.
+
+Convenzione sul brevetto europeo
+
+0.232.142.2
 
 (2) La richiesta deve essere presentata entro un termine di tre mesi a decorrere dal
 ritiro della domanda di brevetto o dalla notifica della comunicazione secondo la
@@ -2755,7 +2750,7 @@ Art. 137
 
 Condizioni formali della trasformazione
 
-(1) Una domanda di brevetto europeo trasmessa conformemente alle disposizioni
+(1) Una domanda di brevetto europeo trasmessa conformemente alle disposisizioni
 dell’articolo 136 non può, per quanto concerne la sua forma, essere assoggettata
 dalla legge nazionale a condizioni diverse da quelle previste dalla presente convenzione o a condizioni supplementari.
 (2) Il servizio centrale della proprietà industriale al quale la domanda è trasmessa
@@ -2764,16 +2759,17 @@ a)
 
 paghi la tassa nazionale di deposito;
 
-47
-
-0.232.142.2
 b)
-
-Proprietà industriale
 
 presenti, in una delle lingue ufficiali dello Stato considerato, una traduzione
 del testo originale della domanda di brevetto europeo come pure, ove occorra, una traduzione del testo, modificato nel corso della procedura dinanzi
 all’Ufficio europeo dei brevetti, in base al quale egli desidera che la procedura nazionale si svolga.
+
+47
+
+0.232.142.2
+
+Proprietà industriale
 
 Capitolo II
 Nullità e diritti anteriori
@@ -2825,16 +2821,15 @@ europeo che designa questo Stato contraente, come se questo brevetto europeo fos
 un brevetto nazionale.
 (3) Ogni Stato contraente ha facoltà di decidere se ed a quali condizioni possano
 essere cumulate le protezioni conferite ad un’invenzione esposta tanto in una
+domanda di brevetto europeo o in un brevetto europeo quanto in una domanda di
+brevetto nazionale o in un brevetto nazionale con la medesima data di deposito o, se
+una priorità è rivendicata, la medesima data di priorità.
 
 48
 
 Convenzione sul brevetto europeo
 
 0.232.142.2
-
-domanda di brevetto europeo o in un brevetto europeo quanto in una domanda di
-brevetto nazionale o in un brevetto nazionale con la medesima data di deposito o, se
-una priorità è rivendicata, la medesima data di priorità.
 
 Capitolo III
 Altre incidenze sul diritto nazionale
@@ -2878,19 +2873,19 @@ brevetti europeo.
 l’Ufficio europeo dei brevetti organi speciali, comuni agli Stati di questo gruppo. Il
 Presidente dell’Ufficio europeo dei brevetti assume la direzione di questi organi
 speciali; le disposizioni dell’articolo 10, paragrafi 2 e 3 sono applicabili.
-
-49
-
-0.232.142.2
 Art. 144
-
-Proprietà industriale
 
 Rappresentanza dinanzi agli organi speciali
 
 Il gruppo di Stati contraenti può prevedere norme speciali per la rappresentanza delle
 parti dinanzi agli organi di cui all’articolo 143, paragrafo 2.
+
+49
+
+0.232.142.2
 Art. 145
+
+Proprietà industriale
 
 Comitato ristretto del Consiglio d’amministrazione
 
@@ -2929,14 +2924,7 @@ previsto altre disposizioni.
 sempreché questi Stati contraenti siano designati, può essere trasferita oppure essere
 oggetto di cessione in garanzia o di esecuzione forzata soltanto per tutti gli Stati
 contraenti del gruppo e soltanto conformemente alle disposizioni dell’accordo particolare.
-
-50
-
-Convenzione sul brevetto europeo
-
 Art. 149
-
-0.232.142.2
 
 Designazione congiunta
 
@@ -2946,6 +2934,12 @@ più di detti Stati vale come designazione di tutti gli Stati.
 (2) Se l’Ufficio europeo dei brevetti è l’Ufficio designato ai sensi dell’articolo 153,
 paragrafo 1, il paragrafo 1 del presente articolo è applicabile se il richiedente indica
 nella domanda internazionale che egli intende ottenere un brevetto europeo per gli
+50
+
+Convenzione sul brevetto europeo
+
+0.232.142.2
+
 Stati del gruppo da lui designati o per uno solo di essi. La presente disposizione è
 parimenti applicabile quando il richiedente ha designato nella domanda internazionale uno Stato contraente di questo gruppo la cui legislazione prevede che una designazione di questo Stato ha gli effetti di una domanda di brevetto europeo.
 
@@ -2971,7 +2965,7 @@ del Trattato di Cooperazione.
 Ufficio eletto per una domanda internazionale, questa domanda è considerata essere
 una domanda di brevetto europeo.
 (4) I riferimenti fatti nella presente convenzione al Trattato di Cooperazione si
-estendono anche al regolamento di esecuzione42 di questo Trattato.
+estendono anche al regolamento di esecuzione39 di questo Trattato.
 Art. 151
 
 L’Ufficio europeo dei brevetti come Ufficio ricevente
@@ -2980,7 +2974,14 @@ L’Ufficio europeo dei brevetti come Ufficio ricevente
 dell’articolo 2 (xv) del Trattato di Cooperazione, qualora il richiedente sia cittadino
 di uno Stato contraente della presente convenzione per il quale il Trattato di Cooperazione è entrato in vigore; la presente disposizione è parimenti applicabile qualora il
 richiedente abbia il suo domicilio o la sua sede in questo Stato.
-42
+(2) L’Ufficio europeo dei brevetti può essere l’Ufficio ricevente anche qualora il
+richiedente sia cittadino di uno Stato che, pur non facendo parte della presente
+convenzione, fa parte del Trattato di Cooperazione ed ha concluso con
+l’Organizzazione un accordo secondo il quale, conformemente alle disposizioni di
+detto Trattato, l’Ufficio europeo dei brevetti funge da Ufficio ricevente in luogo e
+vece dell’ufficio nazionale; la presente disposizione è parimenti applicabile qualora
+il richiedente abbia il suo domicilio o la sua sede in questo Stato.
+39
 
 RS 0.232.141.11
 
@@ -2990,13 +2991,6 @@ RS 0.232.141.11
 
 Proprietà industriale
 
-(2) L’Ufficio europeo dei brevetti può essere l’Ufficio ricevente anche qualora il
-richiedente sia cittadino di uno Stato che, pur non facendo parte della presente
-convenzione, fa parte del Trattato di Cooperazione ed ha concluso con
-l’Organizzazione un accordo secondo il quale, conformemente alle disposizioni di
-detto Trattato, l’Ufficio europeo dei brevetti funge da Ufficio ricevente in luogo e
-vece dell’ufficio nazionale; la presente disposizione è parimenti applicabile qualora
-il richiedente abbia il suo domicilio o la sua sede in questo Stato.
 (3) Previo consenso del Consiglio d’amministrazione, l’Ufficio europeo dei brevetti
 può fungere da Ufficio ricevente anche per qualsiasi altro richiedente conformemente ad un accordo concluso tra l’Organizzazione e l’Ufficio internazionale
 dell’Organizzazione Mondiale della Proprietà Intellettuale.
@@ -3016,7 +3010,7 @@ entro i termini prescritti gli obblighi che, a norma del Trattato di Cooperazion
 incombono per la trasmissione delle domande internazionali.
 (3) Il deposito della domanda internazionale comporta il pagamento della tassa di
 trasmissione che deve essere versata entro un mese a contare dal deposito della
-domanda.43
+domanda.40
 Art. 153
 
 L’Ufficio europeo dei brevetti come Ufficio designato
@@ -3032,19 +3026,7 @@ designazione di questo Stato ha gli effetti di una domanda di brevetto europeo.
 (2) Quando l’Ufficio europeo dei brevetti funge da Ufficio designato, le divisioni di
 esame sono competenti a prendere le decisioni di cui all’articolo 25, paragrafo 2,
 lettera a), del Trattato di Cooperazione.
-
-43
-
-52
-
-Nuovo testo giusta l’art. 1 della Dec. del 21 dic. 1978, in vigore dal 1° mar. 1979
-(RU 1979 621).
-
-Convenzione sul brevetto europeo
-
 Art. 154
-
-0.232.142.2
 
 L’Ufficio europeo dei brevetti come amministrazione incaricata della
 ricerca internazionale
@@ -3053,6 +3035,18 @@ ricerca internazionale
 funge da amministrazione incaricata della ricerca internazionale, ai sensi del capitolo
 I del Trattato di Cooperazione, per i richiedenti che sono cittadini di uno Stato
 contraente per il quale il Trattato di Cooperazione è entrato in vigore; la presente
+
+40
+
+52
+
+Nuovo testo giusta l’art. 1 della Dec. del 21 dic. 1978, in vigore dal 1° mar. 1979
+(RU 1979 621).
+
+Convenzione sul brevetto europeo
+
+0.232.142.2
+
 disposizione è parimenti applicabile qualora il richiedente abbia il suo domicilio o la
 sua sede in questo Stato.
 (2) Previo consenso del Consiglio d’amministrazione, l’Ufficio europeo dei brevetti
@@ -3088,13 +3082,6 @@ d’amministrazione, la presente disposizione è applicabile anche quandora il r
 ancora entrato in vigore oppure abbia il suo domicilio o la sua sede in questo Stato,
 nella misura in cui detto richiedente fa parte delle persone alle quali l’Assemblea
 dell’Unione di cooperazione internazionale in materia di brevetti ha permesso,
-
-53
-
-0.232.142.2
-
-Proprietà industriale
-
 mediante decisione presa conformemente all’articolo 31, paragrafo 2, lettera b) di
 detto trattato, di presentare una domanda di esame preliminare internazionale.
 Art. 157
@@ -3104,6 +3091,13 @@ Rapporto di ricerca internazionale
 (1) Senza pregiudizio delle disposizioni dei paragrafi che seguono, il rapporto di
 ricerca internazionale previsto all’articolo 18 del Trattato di Cooperazione o una
 dichiarazione fatta in virtù dell’articolo 17, paragrafo 2, lettera a) di questo trattato e
+
+53
+
+0.232.142.2
+
+Proprietà industriale
+
 la loro pubblicazione a norma dell’articolo 21 del medesimo trattato sostituiscono il
 rapporto di ricerca europea e la menzione della sua pubblicazione nel Bollettino
 europeo dei brevetti.
@@ -3150,6 +3144,7 @@ paragrafo 1, del Trattato di Cooperazione.
 lingue ufficiali dell’Ufficio europeo dei brevetti, quest’ultima pubblica la domanda
 internazionale che gli è stata rimessa secondo il paragrafo 2. Salve le disposizioni
 dell’articolo 67, paragrafo 3, la protezione provvisoria di cui all’articolo 67, paragrafi 1 e 2, è conferita soltanto a decorrere dalla data di questa pubblicazione.
+
 54
 
 Convenzione sul brevetto europeo
@@ -3300,16 +3295,16 @@ Art. 164
 
 Regolamento di esecuzione e protocolli
 
-(1) Il regolamento di esecuzione44, il protocollo relativo al riconoscimento45, il
-protocollo relativo ai privilegi e alle immunità46, il protocollo relativo all’accentramento47 e il protocollo interpretativo dell’articolo 6948 costituiscono parte integrante
+(1) Il regolamento di esecuzione41, il protocollo relativo al riconoscimento42, il
+protocollo relativo ai privilegi e alle immunità43, il protocollo relativo all’accentramento44 e il protocollo interpretativo dell’articolo 6945 costituiscono parte integrante
 della presente convenzione.
 (2) In caso di divergenza tra il testo della presente convenzione e il testo del regolamento di esecuzione, fa fede il primo di tali testi.
 
+41
+42
+43
 44
 45
-46
-47
-48
 
 RS 0.232.142.21
 RS 0.232.142.22
@@ -3376,12 +3371,12 @@ che i brevetti europei hanno una durata inferiore a venti anni, conformemente al
 
 d)
 
-che non è vincolato dal protocollo relativo al riconoscimento49.
+che non è vincolato dal protocollo relativo al riconoscimento46.
 
 (3) Ogni riserva fatta da uno Stato contraente produce i suoi effetti durante un
 periodo di dieci anni al massimo a decorrere dall’entrata in vigore della presente
 convenzione. Tuttavia, qualora uno Stato contraente abbia fatto riserve secondo il
-49
+46
 
 58
 
@@ -3594,7 +3589,7 @@ Fatta a Monaco, il cinque ottobre millenovecentosettantatrè.
 
 Convenzione sul brevetto europeo
 
-Campo d’applicazione il 27 giugno 200750
+Campo d'applicazione il 23 giugno 200647
 Stati partecipanti
 
 Ratifica
@@ -3603,13 +3598,12 @@ Adesione (A)
 Austria*
 Belgio
 Bulgaria
-Ceca, Repubblica
 Cipro
 Danimarca*
 Estonia
 Finlandia
 Francia
-Dipartimenti e territori d’oltre
+Dipartimenti e territori d'oltre
 mare
 Germania
 Grecia*
@@ -3620,14 +3614,13 @@ Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
-Malta
 Monaco
 Paesi Bassi
-Antille olandesi
 Polonia
 Portogallo
 Regno Unito
 Isola di Man
+Repubblica Ceca
 Romania
 Slovacchia
 Slovenia
@@ -3640,7 +3633,6 @@ Ungheria
 27 febbraio
 14 luglio
 30 aprile
-30 aprile
 14 gennaio
 30 ottobre
 30 aprile
@@ -3650,7 +3642,6 @@ Ungheria
 1979
 1977
 2002 A
-2002 A
 1998 A
 1989
 2002 A
@@ -3659,7 +3650,6 @@ Ungheria
 
 1° maggio
 7 ottobre
-1° luglio
 1° luglio
 1° aprile
 1° gennaio
@@ -3677,14 +3667,13 @@ Ungheria
 21 gennaio
 3 settembre
 7 luglio
-1° dicembre
 27 settembre
 28 febbraio
-4 ottobre
 30 dicembre
 14 ottobre
 3 marzo
 3 marzo
+30 aprile
 12 dicembre
 17 aprile
 18 settembre
@@ -3704,14 +3693,13 @@ Ungheria
 1980
 2004 A
 1977
-2006 A
 1991
 1977
-2006 A
 2003 A
 1991 A
 1977
 1977
+2002 A
 2002 A
 2002 A
 2002 A
@@ -3738,13 +3726,9 @@ Ungheria
 1o dicembre 2004
 7 ottobre
 1977
-1° marzo
-2007
 1° dicembre 1991
 7 ottobre
 1977
-1° gennaio
-2007
 1o marzo
 2004
 1° gennaio 1992
@@ -3752,6 +3736,8 @@ Ungheria
 1977
 7 ottobre
 1977
+1° luglio
+2002
 1° marzo
 2003
 1° luglio
@@ -3768,13 +3754,12 @@ Ungheria
 
 *
 
-50
+47
 
 Entrata in vigore
 
 1979
 1977
-2002
 2002
 1998
 1990
@@ -3784,8 +3769,8 @@ Entrata in vigore
 
 Riserve e dichiarazioni, vedi qui appresso.
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/i/home/topics/intla/intrea/dbstv.html).
+Una versione aggiornata del campo di applicazione è pubblicata sul sito internet del
+DFAE (http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
 
 63
 
