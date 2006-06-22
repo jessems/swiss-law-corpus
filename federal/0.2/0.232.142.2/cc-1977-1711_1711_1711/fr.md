@@ -4,8 +4,8 @@ sr: "0.232.142.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1711_1711_1711"
 title: "Convention du 5 octobre 1973 sur la délivrance de brevets européens (Convention sur le brevet européen)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1711_1711_1711/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1711_1711_1711-20060101-fr-pdf-a.pdf"
+version: "2006-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1711_1711_1711/20060623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1977-1711_1711_1711-20060623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 29 novembre 19761
 Instrument de ratification déposé par la Suisse le 20 avril 1977
 Entrée en vigueur pour la Suisse le 7 octobre 1977
 
-(Etat le 27 juin 2007)
+(Etat le 15 août 2006)
 
 Préambule
 Les Etats contractants,
@@ -1447,9 +1447,9 @@ Désignation des Etats contractants
 
 (1) L’Etat contractant ou les Etats contractants dans lequel ou dans lesquels il est
 demandé que l’invention soit protégée doivent être désignés dans la requête en délivrance du brevet européen.
-(2) La désignation d’un Etat contractant donne lieu au paiement d’une taxe de
-désignation. Les taxes de désignation sont acquittées dans un délai de six mois à
-compter de la date à laquelle le Bulletin européen des brevets a mentionné la publication du rapport de recherche européenne.18
+(2) La désignation d’un Etat contractant donne lieu au paiement d’une taxe de désignation. La taxe de désignation est acquittée dans un délai de douze mois à compter
+du dépôt de la demande de brevet européen ou, si une priorité a été revendiquée, à
+compter de la date de priorité; dans ce second cas, le paiement peut encore être effectué jusqu’à l’expiration du délai prévu à l’article 78, paragraphe 2, si celui-ci expire après le délai de douze mois à compter de la date de priorité.
 (3) La désignation d’un Etat contractant peut être retirée jusqu’à la délivrance du
 brevet européen. Le retrait de la désignation de tous les Etats contractants est réputé
 être un retrait de la demande de brevet européen. Les taxes de désignation ne sont
@@ -1495,12 +1495,7 @@ Exposé de l’invention
 
 L’invention doit être exposée dans la demande de brevet européen de façon suffisamment claire et complète pour qu’un homme du métier puisse l’exécuter.
 
-18
-
 26
-
-Nouvelle teneur selon l'art. 1 de la D du 5 déc. 1996, en vigueur depuis le 1er juillet 1997
-(RO 2007 3673).
 
 Conv. sur le brevet européen
 
@@ -1524,7 +1519,7 @@ Art. 86
 Taxes annuelles pour la demande de brevet européen
 
 (1) Des taxes annuelles doivent, conformément aux dispositions du règlement
-d’exécution19, être payées à l’Office européen des brevets pour les demandes de
+d’exécution18, être payées à l’Office européen des brevets pour les demandes de
 brevet européen. Ces taxes sont dues pour la troisième année, calculée du jour anniversaire du dépôt de la demande, et pour chacune des années suivantes.
 (2) Lorsque le paiement d’une taxe annuelle n’a pas été effectué à l’échéance, cette
 taxe peut encore être valablement acquittée dans un délai de six mois à compter de
@@ -1541,15 +1536,15 @@ Art. 87
 
 Droit de priorité
 
-(1) Celui qui a régulièrement déposé, dans ou pour l’un des Etats partie à la Convention de Paris pour la protection de la propriété industrielle20, une demande de
+(1) Celui qui a régulièrement déposé, dans ou pour l’un des Etats partie à la Convention de Paris pour la protection de la propriété industrielle19, une demande de
 brevet d’invention, de modèle d’utilité, de certificat d’utilité ou de certificat d’inventeur, ou son ayant cause, jouit, pour effectuer le dépôt d’une demande de brevet européen pour la même invention, d’un droit de priorité pendant un délai de douze
 mois après le dépôt de la première demande.
 (2) Est reconnu comme donnant naissance au droit de priorité, tout dépôt ayant la
 valeur d’un dépôt national régulier en vertu de la législation nationale de l’Etat dans
 lequel il a été effectué ou d’accords bilatéraux ou multilatéraux, y compris la présente convention.
 
+18
 19
-20
 
 RS 0.232.142.21
 RS 0.232.01/.04
@@ -1580,7 +1575,7 @@ Revendication de priorité
 (1) Le demandeur d’un brevet européen qui veut se prévaloir de la priorité d’un dépôt antérieur est tenu de produire une déclaration de priorité, une copie de la demande antérieure accompagnée de sa traduction dans une des langues officielles de
 l’office européen des brevets si la langue de la demande antérieure n’est pas une des
 langues officielles de l’Office. La procédure pour l’application de ces dispositions
-est prescrite par le règlement d’exécution21.
+est prescrite par le règlement d’exécution20.
 (2) Des priorités multiples peuvent être revendiquées pour une demande de brevet
 européen même si elles proviennent d’Etats différents. Le cas échéant, des priorités
 multiples peuvent être revendiquées pour une même revendication. Si des priorités
@@ -1595,7 +1590,7 @@ figurent pas parmi les revendications formulées dans la demande antérieure, il
 pour que la priorité puisse être accordée, que l’ensemble des pièces de la demande
 antérieure révèle d’une façon précise lesdits éléments.
 
-21
+20
 
 28
 
@@ -1633,7 +1628,7 @@ c)
 si, dans le cas prévu à l’article 14, paragraphe 2, la traduction de la demande
 de brevet européen dans la langue de la procédure a été produite dans les délais.
 
-(2) Si une date de dépôt ne peut être accordée, la section de dépôt invite le demandeur à remédier, dans les conditions prévues par le règlement d’exécution22, aux
+(2) Si une date de dépôt ne peut être accordée, la section de dépôt invite le demandeur à remédier, dans les conditions prévues par le règlement d’exécution21, aux
 irrégularités constatées. S’il n’est pas remédié en temps utile à ces irrégularités, la
 demande n’est pas traitée en tant que demande de brevet européen.
 (3) Si les taxes de dépôt et de recherche n’ont pas été acquittées dans les délais ou si,
@@ -1647,8 +1642,8 @@ irrégularités
 demande n’est pas réputée retirée en vertu de l’article 90, paragraphe 3, la section de
 dépôt examine:
 
+21
 22
-23
 
 a)
 
@@ -1657,7 +1652,7 @@ s’il est satisfait aux exigences de l’article 133, paragraphe 2;
 b)
 
 si la demande satisfait aux conditions de forme prévues par le règlement
-d’exécution23 pour l’application de la présente disposition;
+d’exécution22 pour l’application de la présente disposition;
 
 c)
 
@@ -1716,7 +1711,7 @@ Etablissement du rapport de recherche européenne
 (1) Si une date de dépôt a été accordée à une demande de brevet européen, et si la
 demande n’est pas réputée retirée en vertu de l’article 90, paragraphe 3, la division
 de la recherche établit le rapport de recherche européenne dans la forme prescrite par
-le règlement d’exécution24, sur la base des revendications, en tenant dûment compte
+le règlement d’exécution23, sur la base des revendications, en tenant dûment compte
 de la description et, le cas échéant, des dessins existants.
 (2) Dès qu’il est établi, le rapport de recherche européenne est notifié au demandeur;
 il est accompagné de copies de tous les documents cités.
@@ -1726,7 +1721,7 @@ Publication de la demande de brevet européen
 
 (1) Toute demande de brevet européen est publiée dès que possible après l’expiration d’un délai de dix-huit mois à compter de la date de dépôt ou, si une priorité a été
 revendiquée, à compter de la date de cette priorité. Toutefois, elle peut être publiée
-24
+23
 
 30
 
@@ -1765,7 +1760,7 @@ Prorogation du délai de présentation de la requête en examen
 en examen s’il est établi que les demandes de brevet européen ne peuvent être instruites en temps utile.
 (2) Si le Conseil d’administration proroge le délai, il peut décider que les tiers seront
 habilités à présenter la requête en examen. En pareil cas, il arrête dans le règlement
-d’exécution25 les dispositions appropriées.
+d’exécution24 les dispositions appropriées.
 (3) Toute décision du Conseil d’administration relative à la prorogation du délai
 n’affecte que les demandes de brevet européen déposées après la publication de cette
 décision au Journal officiel de l’office européen des brevets.
@@ -1778,7 +1773,7 @@ Examen de la demande de brevet européen
 (1) Si le demandeur d’un brevet européen a présenté la requête en examen avant que
 le rapport de recherche européenne ne lui ait été notifié, il est, après la notification
 du rapport, invité par l’office européen des brevets à déclarer, dans le délai que celui-ci lui impartit, s’il maintient sa demande.
-25
+24
 
 RS 0.232.142.21
 
@@ -1790,7 +1785,7 @@ Propriété industrielle
 
 (2) S’il résulte de l’examen que la demande de brevet européen et l’invention qui en
 fait l’objet ne satisfont pas aux conditions prévues par la présente convention, la division d’examen invite le demandeur, dans les conditions prévues par le règlement
-d’exécution26 et aussi souvent qu’il est nécessaire, à présenter ses observations dans
+d’exécution25 et aussi souvent qu’il est nécessaire, à présenter ses observations dans
 le délai qu’elle lui impartit.
 (3) Si, dans le délai qui lui a été imparti, le demandeur ne défère pas aux invitations
 qui lui ont été adressées en vertu des paragraphes 1 ou 2, la demande est réputée retirée.
@@ -1805,7 +1800,7 @@ soient prévues par la convention.
 l’invention qui en fait l’objet satisfont aux conditions prévues par la présente convention, elle décide de délivrer le brevet européen pour les Etats désignés si,
 a)
 
-dans les conditions prévues par le règlement d’exécution27 , il est établi que
+dans les conditions prévues par le règlement d’exécution26 , il est établi que
 le demandeur est d’accord sur le texte dans lequel la division d’examen envisage de délivrer le brevet européen;
 
 b)
@@ -1821,37 +1816,31 @@ les taxes annuelles et, le cas échéant, les surtaxes déjà exigibles ont ét�
 pas été acquittées dans les délais, la demande est réputée retirée.
 (4) La décision relative à la délivrance du brevet européen ne prend effet qu’au jour
 de la publication au Bulletin européen des brevets de la mention de cette délivrance.
-Cette mention est publiée au plus tôt deux mois à compter du point de départ du
-délai visé au par. 2, let. b).28
+Cette mention est publiée au plus tôt trois mois à compter du point de départ du délai
+visé au paragraphe 2, lettre b).
 (5) Le règlement d’exécution peut prévoir que le demandeur produira une traduction
 des revendications figurant dans le texte dans lequel la division d’examen envisage
-de délivrer le brevet européen, dans les deux langues officielles de l’Office européen
-des brevets autres que celle de la procédure. Dans ce cas, le délai prévu au par. 4 ne
-peut être inférieur à trois mois. Si la traduction n’est pas produite dans les délais, la
-demande est réputée retirée.29
-
+de délivrer le brevet européen, dans les deux langues officielles de l’office européen
+des brevets autres que celle de la procédure. Dans ce cas, le délai prévu au paragraphe 4 ne peut être inférieur à cinq mois. Si la traduction n’est pas produite dans les
+délais, la demande est réputée retirée.
+(6) Sur requête du demandeur, la mention de la délivrance du brevet européen sera
+publiée avant l’expiration du délai prévu au paragraphe 4 ou 5. La requête ne peut
+être faite que si les exigences visées aux paragraphes 2 et 5 sont remplies.27
+25
 26
 27
-28
-29
 
 32
 
 RS 0.232.142.21
 RS 0.232.142.21
-Nouvelle teneur selon l'art. 1 de la D du 27 oct. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2007 3674).
-Nouvelle teneur selon l'art. 1 de la D du 27 oct. 2005, en vigueur depuis le 1er janv. 2006
-(RO 2007 3674).
+Introduit par la D du 20 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 793).
 
 Conv. sur le brevet européen
 
-0.232.142.2
-
-(6) Sur requête du demandeur, la mention de la délivrance du brevet européen sera
-publiée avant l’expiration du délai prévu au paragraphe 4 ou 5. La requête ne peut
-être faite que si les exigences visées aux paragraphes 2 et 5 sont remplies.30
 Art. 98
+
+0.232.142.2
 
 Publication du fascicule du brevet européen
 
@@ -1881,9 +1870,6 @@ Art. 100
 Motifs d’opposition
 
 L’opposition ne peut être fondée que sur les motifs selon lesquels:
-
-30
-
 a)
 
 l’objet du brevet européen n’est pas brevetable aux termes des articles 52 à
@@ -1898,25 +1884,22 @@ c)
 
 l’objet du brevet européen s’étend au-delà du contenu de la demande telle
 qu’elle a été déposée ou, si le brevet a été délivré sur la base d’une demande
-
-Introduit par la D du 20 oct. 1995, en vigueur depuis le 1er janv. 1996 (RO 1996 793).
+divisionnaire ou d’une nouvelle demande déposée en vertu de l’article 61,
+au-delà du contenu de la demande initiale telle qu’elle a été déposée.
 
 33
 
 0.232.142.2
+Art. 101
 
 Propriété industrielle
-
-divisionnaire ou d’une nouvelle demande déposée en vertu de l’article 61,
-au-delà du contenu de la demande initiale telle qu’elle a été déposée.
-Art. 101
 
 Examen de l’opposition
 
 (1) Si l’opposition est recevable, la division d’opposition examine si les motifs
 d’opposition visés à l’article 100 s’opposent au maintien du brevet européen.
 (2) Au cours de l’examen de l’opposition qui doit se dérouler conformément aux
-dispositions du règlement d’exécution31, la division d’opposition invite les parties,
+dispositions du règlement d’exécution28, la division d’opposition invite les parties,
 aussi souvent qu’il est nécessaire, à présenter, dans un délai qu’elle leur impartit,
 leurs observations sur les notifications qu’elle leur a adressées ou sur les communications qui émanent d’autres parties.
 Art. 102
@@ -1934,7 +1917,7 @@ l’invention qui en fait l’objet satisfont aux conditions de la présente con
 décide de maintenir le brevet tel qu’il a été modifié pour autant que:
 a)
 
-conformément aux dispositions du règlement d’exécution32 , il est établi que
+conformément aux dispositions du règlement d’exécution29 , il est établi que
 le titulaire du brevet est d’accord sur le texte dans lequel la division
 d’opposition envisage de maintenir le brevet, et que
 
@@ -1954,8 +1937,9 @@ Publication d’un nouveau fascicule du brevet européen
 Lorsque le brevet européen a été modifié en vertu de l’article 102, paragraphe 3,
 l’Office européen des brevets publie simultanément la mention de la décision concernant l’opposition et un nouveau fascicule du brevet européen contenant, dans la
 forme modifiée, la description, les revendications et, le cas échéant, les dessins.
-31
-32
+
+28
+29
 
 34
 
@@ -1971,7 +1955,7 @@ Art. 104
 Frais
 
 (1) Chacune des parties à la procédure d’opposition supporte les frais qu’elle a exposés, sauf décision de la division d’opposition ou de la chambre de recours, prise
-conformément au règlement d’exécution33, prescrivant, dans la mesure où l’équité
+conformément au règlement d’exécution30, prescrivant, dans la mesure où l’équité
 l’exige, une répartition différente des frais occasionnés par une procédure orale ou
 une mesure d’instruction.
 (2) Sur requête, le greffe de la division d’opposition fixe le montant des frais à rembourser en vertu d’une décision de répartition. Le montant des frais tels qu’ils ont été
@@ -1993,20 +1977,10 @@ Cette disposition s’applique à tout tiers qui apporte la preuve, qu’après 
 introduit à l’encontre dudit titulaire une action tendant à faire constater judiciairement qu’il n’est pas contrefacteur.
 (2) La déclaration d’intervention doit être présentée par écrit et motivée. Elle ne
 prend effet qu’après paiement de la taxe d’opposition. Après l’accomplissement de
-cette formalité, l’intervention est assimilée à une opposition, sous réserve des dispositions du règlement d’exécution34.
+cette formalité, l’intervention est assimilée à une opposition, sous réserve des dispositions du règlement d’exécution31.
 
-Sixième partie
-Procédure de recours
-Art. 106
-
-Décisions susceptibles de recours
-
-(1) Les décisions de la section de dépôt, des divisions d’examen, des divisions
-d’opposition et de la division juridique sont susceptibles de recours. Le recours a un
-effet suspensif.
-
-33
-34
+30
+31
 
 RS 0.232.142.21
 RS 0.232.142.21
@@ -2017,6 +1991,15 @@ RS 0.232.142.21
 
 Propriété industrielle
 
+Sixième partie
+Procédure de recours
+Art. 106
+
+Décisions susceptibles de recours
+
+(1) Les décisions de la section de dépôt, des divisions d’examen, des divisions
+d’opposition et de la division juridique sont susceptibles de recours. Le recours a un
+effet suspensif.
 (2) Un recours peut être formé contre la décision de la division d’opposition même
 s’il a été renoncé au brevet européen pour tous les Etats désignés ou si celui-ci s’est
 éteint pour tous ces Etats.
@@ -2049,26 +2032,23 @@ Révision préjudicielle
 et fondé, elle doit y faire droit. Cette disposition ne s’applique pas lorsque la procédure oppose celui qui a introduit le recours à une autre partie.
 (2) S’il n’est pas fait droit au recours dans un délai d’un mois après réception du
 mémoire exposant les motifs, le recours doit être immédiatement déféré à la chambre de recours, sans avis sur le fond.
+
+36
+
+Conv. sur le brevet européen
+
 Art. 110
+
+0.232.142.2
 
 Examen du recours
 
 (1) Si le recours est recevable, la chambre de recours examine s’il peut y être fait
 droit.
-(2) Au cours de l’examen du recours qui doit se dérouler conformément aux dispositions du règlement d’exécution35, la chambre de recours invite les parties, aussi
+(2) Au cours de l’examen du recours qui doit se dérouler conformément aux dispositions du règlement d’exécution32, la chambre de recours invite les parties, aussi
 souvent qu’il est nécessaire, à présenter, dans un délai qu’elle leur impartit, leurs
 observations sur les notifications qu’elle leur a adressées ou sur les communications
 qui émanent d’autres parties.
-35
-
-36
-
-RS 0.232.142.21
-
-Conv. sur le brevet européen
-
-0.232.142.2
-
 (3) Si, dans le délai qui lui a été imparti, le demandeur ne défère pas à cette invitation, la demande de brevet européen est réputée retirée, à moins que la décision faisant l’objet du recours n’ait été prise par la division juridique.
 Art. 111
 
@@ -2106,6 +2086,16 @@ sont parties à la procédure devant la Grande Chambre de recours.
 (3) La décision de la Grande Chambre de recours à laquelle il est fait référence au
 paragraphe 1, lettre a), lie la chambre de recours pour le recours en instance.
 
+32
+
+RS 0.232.142.21
+
+37
+
+0.232.142.2
+
+Propriété industrielle
+
 Septième partie
 Dispositions communes
 Chapitre I
@@ -2119,12 +2109,7 @@ des motifs au sujet desquels les parties ont pu prendre position.
 (2) L’office européen des brevets n’examine et ne prend de décision sur la demande
 de brevet européen ou le brevet européen que dans le texte proposé ou accepté par le
 demandeur ou par le titulaire du brevet.
-37
-
-0.232.142.2
 Art. 114
-
-Propriété industrielle
 
 Examen d’office
 
@@ -2154,6 +2139,13 @@ de la cause soient les mêmes.
 la section de dépôt que lorsque celle-ci le juge utile ou lorsqu’elle envisage de rejeter
 la demande de brevet européen.
 (3) La procédure orale devant la section de dépôt, les divisions d’examen et la division juridique n’est pas publique.
+
+38
+
+Conv. sur le brevet européen
+
+0.232.142.2
+
 (4) La procédure orale, y compris le prononcé de la décision, est publique devant les
 chambres de recours et la Grande Chambre de recours après la publication de la demande de brevet européen ainsi que devant les divisions d’opposition, sauf décision
 contraire de l’instance saisie, au cas où la publicité pourrait présenter, notamment
@@ -2165,9 +2157,6 @@ Instruction
 (1) Dans toute procédure devant une division d’examen, une division d’opposition,
 la division juridique ou une chambre de recours, les mesures d’instruction suivantes
 peuvent notamment être prises:
-
-38
-
 a)
 
 l’audition des parties;
@@ -2188,8 +2177,6 @@ e)
 
 l’expertise;
 
-Conv. sur le brevet européen
-
 f)
 
 la descente sur les lieux;
@@ -2197,8 +2184,6 @@ la descente sur les lieux;
 g)
 
 les déclarations écrites faites sous la foi du serment.
-
-0.232.142.2
 
 (2) La division d’examen, la division d’opposition et la chambre de recours peuvent
 charger un de leurs membres de procéder aux mesures d’instruction.
@@ -2223,6 +2208,13 @@ l’article 131, paragraphe 2, demander aux autorités judiciaires compétentes 
 (5) Si une partie, un témoin ou un expert dépose devant l’Office européen des brevets, ce dernier peut, s’il estime souhaitable que la déposition soit recueillie sous la
 foi du serment ou sous une autre forme également contraignante, demander aux autorités judiciaires compétentes de l’Etat sur le territoire duquel réside la personne
 concernée, de l’entendre à nouveau dans ces dernières conditions.
+
+39
+
+0.232.142.2
+
+Propriété industrielle
+
 (6) Lorsque l’Office européen des brevets demande à une autorité judiciaire compétente de recueillir une déposition, il peut lui demander de recueillir la déposition
 sous la foi du serment ou sous une autre forme également contraignante et d’autoriser un des membres de l’instance intéressée à assister à l’audition de la partie, du
 témoin ou de l’expert et à l’interroger, soit par l’entremise de ladite autorité, soit
@@ -2243,18 +2235,12 @@ Signification
 
 L’Office européen des brevets signifie d’office toutes les décisions et citations ainsi
 que les notifications qui font courir un délai ou dont la signification est prévue par
-d’autres dispositions de la présente convention ou prescrite par le Président de l’office européen des brevets. Les significations peuvent être faites, lorsque des circons39
-
-0.232.142.2
-
-Propriété industrielle
-
-tances exceptionnelles l’exigent, par l’intermédiaire des services centraux de la propriété industrielle des Etats contractants.
+d’autres dispositions de la présente convention ou prescrite par le Président de l’office européen des brevets. Les significations peuvent être faites, lorsque des circonstances exceptionnelles l’exigent, par l’intermédiaire des services centraux de la propriété industrielle des Etats contractants.
 Art. 120
 
 Délais
 
-Le règlement d’exécution36 détermine:
+Le règlement d’exécution33 détermine:
 a)
 
 le mode de calcul des délais ainsi que les conditions dans lesquelles ils peuvent être prorogés, soit parce que les bureaux de l’office européen des brevets ou des administrations visées à l’article 75, paragraphe 1, lettre b), ne
@@ -2274,6 +2260,16 @@ Poursuite de la procédure de la demande de brevet européen
 retirée faute de l’observation d’un délai imparti par l’Office européen des brevets,
 l’effet juridique prévu ne se produit pas ou, s’il s’est produit, se trouve annulé si le
 demandeur requiert la poursuite de la procédure relative à la demande.
+33
+
+40
+
+RS 0.232.142.21
+
+Conv. sur le brevet européen
+
+0.232.142.2
+
 (2) La requête doit être présentée par écrit dans un délai de deux mois à compter de
 la date à laquelle la décision de rejet de la demande de brevet européen a été signifiée, ou à compter de la date à laquelle la notification que la demande est réputée
 retirée a été signifiée. L’acte non accompli doit l’être dans ces délais. La requête
@@ -2294,16 +2290,6 @@ européen, la perte de tout autre droit ou celle d’un moyen de recours.
 la cessation de l’empêchement. L’acte non accompli doit l’être dans ce délai. La requête n’est recevable que dans un délai d’un an à compter de l’expiration du délai
 non observé. Dans le cas de non-paiement d’une taxe annuelle, le délai prévu à
 l’article 86, paragraphe 2, est déduit de la période d’une année.
-36
-
-40
-
-RS 0.232.142.21
-
-Conv. sur le brevet européen
-
-0.232.142.2
-
 (3) La requête doit être motivée et indiquer les faits et les justifications invoqués à
 son appui. Elle n’est réputée présentée qu’à la condition que la taxe de restitutio in
 integrum ait été acquittée.
@@ -2318,13 +2304,19 @@ publiée ou d’un brevet européen, peut, à titre gratuit, poursuivre cette ex
 dans son entreprise ou pour les besoins de son entreprise.
 (7) Le présent article n’affecte pas le droit pour un Etat contractant d’accorder la
 restitutio in integrum quant aux délais prévus par la présente convention et qui doivent être observés vis-à-vis des autorités de cet Etat.
+
+41
+
+0.232.142.2
 Art. 123
+
+Propriété industrielle
 
 Modifications
 
 (1) Les conditions dans lesquelles une demande de brevet européen ou un brevet
 européen, au cours de la procédure devant l’Office européen des brevets, peut être
-modifié sont prévues par le règlement d’exécution37. En tout état de cause, le demandeur peut, de sa propre initiative, modifier au moins une fois la description, les
+modifié sont prévues par le règlement d’exécution34. En tout état de cause, le demandeur peut, de sa propre initiative, modifier au moins une fois la description, les
 revendications et les dessins.
 (2) Une demande de brevet européen ou un brevet européen ne peut être modifié de
 manière que son objet s’étende au-delà du contenu de la demande telle qu’elle a été
@@ -2338,17 +2330,7 @@ Indications relatives aux demandes de brevet national
 (1) La division d’examen ou la chambre de recours peut inviter le demandeur à indiquer dans un délai qu’elle lui impartit, les pays dans lesquels il a déposé des demandes de brevet national pour tout ou partie de l’invention, objet de la demande de
 brevet européen, ainsi que le numéro desdites demandes.
 (2) Si, dans le délai qui lui a été imparti, le demandeur ne défère pas à cette invitation, la demande de brevet européen est réputée retirée.
-
-37
-
-RS 0.232.142.21
-
-41
-
-0.232.142.2
 Art. 125
-
-Propriété industrielle
 
 Référence aux principes généraux
 
@@ -2370,7 +2352,17 @@ une requête écrite en vue de faire valoir le droit. Ce délai recommence à co
 compter de la date de son interruption; il expire au plus tard au terme d’une période
 de six ans calculée à compter de la fin de l’année civile au cours de laquelle il a
 commencé à courir initialement, à moins qu’une action en justice n’ait été engagée
-pour faire valoir le droit; en pareil cas, le délai expire au plus tôt au terme d’une période d’une année calculée à compter de la date à laquelle la décision est passée en
+pour faire valoir le droit; en pareil cas, le délai expire au plus tôt au terme d’une pé34
+
+42
+
+RS 0.232.142.21
+
+Conv. sur le brevet européen
+
+0.232.142.2
+
+riode d’une année calculée à compter de la date à laquelle la décision est passée en
 force de chose jugée.
 
 Chapitre II
@@ -2392,20 +2384,16 @@ demande à son encontre peut consulter le dossier dès avant la publication de c
 demande et sans l’accord du demandeur.
 (3) Lorsqu’une demande divisionnaire ou une nouvelle demande de brevet européen
 déposée en vertu des dispositions de l’article 61, paragraphe 1, est publiée, toute
-
-42
-
-Conv. sur le brevet européen
-
-0.232.142.2
-
 personne peut consulter le dossier de la demande initiale avant la publication de
 cette demande et sans l’accord du demandeur.
 (4) Après la publication de la demande de brevet européen, les dossiers d’une telle
 demande et du brevet auquel elle a donné lieu peuvent, sur requête, être ouverts à
-l’inspection publique, sous réserve des restrictions prévues par le règlement d’exécution38.
+l’inspection publique, sous réserve des restrictions prévues par le règlement d’exécution35.
 (5) L’Office européen des brevets peut, avant même la publication de la demande de
 brevet européen, communiquer à des tiers et publier les indications suivantes:
+
+35
+
 a)
 
 le numéro de la demande de brevet européen;
@@ -2426,7 +2414,14 @@ e)
 
 la mention des Etats contractants désignés.
 
+RS 0.232.142.21
+
+43
+
+0.232.142.2
 Art. 129
+
+Propriété industrielle
 
 Publications périodiques
 
@@ -2452,9 +2447,6 @@ et aux brevets à la délivrance desquels elles ont donné lieu.
 (2) Les dispositions du paragraphe 1 sont applicables à l’échange d’informations, en
 vertu d’accords de travail, entre l’office européen des brevets, d’une part, et, d’autre
 part:
-
-38
-
 a)
 
 les services centraux de la propriété industrielle d’Etats qui ne sont pas parties à la présente convention;
@@ -2463,14 +2455,7 @@ b)
 
 toute organisation intergouvernementale chargée de la délivrance de brevets;
 
-RS 0.232.142.21
-
-43
-
-0.232.142.2
 c)
-
-Propriété industrielle
 
 toute autre organisation.
 
@@ -2486,6 +2471,13 @@ Coopération administrative et judiciaire
 (1) Sauf dispositions contraires de la présente convention ou des législations nationales, l’Office européen des brevets et les juridictions ou autres autorités compétentes des Etats contractants s’assistent mutuellement, sur demande, en se communiquant des informations ou des dossiers. Lorsque l’Office européen des brevets
 communique les dossiers aux juridictions, aux ministères publics ou aux services
 centraux de la propriété industrielle, la communication n’est pas soumise aux restrictions prévues à l’article 128.
+
+44
+
+Conv. sur le brevet européen
+
+0.232.142.2
+
 (2) Sur commissions rogatoires émanant de l’Office européens des brevets, les juridictions ou autres autorités compétentes des Etats contractants procèdent pour ledit
 Office et dans les limites de leur compétence, aux mesures d’instruction ou autres
 actes juridictionnels.
@@ -2508,15 +2500,8 @@ Principes généraux relatifs à la représentation
 (2) Les personnes physiques et morales qui n’ont ni domicile ni siège sur le territoire
 de l’un des Etats contractants doivent être représentées par un mandataire agréé, et
 agir par son entremise, dans toute procédure instituée par la présente convention,
-
-44
-
-Conv. sur le brevet européen
-
-0.232.142.2
-
 sauf pour le dépôt d’une demande de brevet européen; d’autres exceptions peuvent
-être prévues par le règlement d’exécution39.
+être prévues par le règlement d’exécution36.
 (3) Les personnes physiques et morales qui ont leur domicile ou leur siège sur le territoire de l’un des Etats contractants peuvent agir par l’entremise d’un employé dans
 toute procédure instituée par la présente convention; cet employé, qui doit disposer
 d’un pouvoir conformément aux dispositions du règlement d’exécution, n’est pas
@@ -2531,6 +2516,17 @@ Mandataires agréés
 
 (1) La représentation de personnes physiques ou morales dans les procédures instituées par la présente convention ne peut être assurée que par les mandataires agréés
 inscrits sur une liste tenue à cet effet par l’Office européen des brevets.
+
+36
+
+RS 0.232.142.21
+
+45
+
+0.232.142.2
+
+Propriété industrielle
+
 (2) Peut être inscrite sur la liste des mandataires agréés toute personne physique qui:
 a)
 
@@ -2551,27 +2547,20 @@ conditions visées au paragraphe 2 sont remplies.
 à agir dans toute procédure instituée par la présente convention.
 (5) Aux fins d’agir en qualité de mandataire agréé, toute personne inscrite sur la liste
 visée au paragraphe 1 est habilitée à avoir un domicile professionnel dans un Etat
-contractant dans lequel se déroulent les procédures instituées par la présente convention, compte tenu du protocole sur la centralisation annexé à la présente convention40. Les autorités de cet Etat ne peuvent retirer cette habilitation que dans des cas
+contractant dans lequel se déroulent les procédures instituées par la présente convention, compte tenu du protocole sur la centralisation annexé à la présente convention37. Les autorités de cet Etat ne peuvent retirer cette habilitation que dans des cas
 particuliers et en vertu de la législation nationale relative à l’ordre public et à la sécurité publique. Le Président de l’office européen des brevets doit être consulté
 avant qu’une telle mesure soit prise.
 (6) Dans des cas tenant à une situation particulière, le Président de l’office européen
 des brevets peut consentir une dérogation à la disposition du paragraphe 2, lettre a).
 (7) La représentation au même titre qu’un mandataire agréé dans les procédures instituées par la présente convention peut être assurée par tout avocat habilité à exercer
-sur le territoire de l’un des Etats contractants et y possédant son domicile profes39
-40
-
-RS 0.232.142.21
-Ce protocole est publié sous le no 0.232.142.24.
-
-45
-
-0.232.142.2
-
-Propriété industrielle
-
-sionnel, dans la mesure où il peut agir dans ledit Etat en qualité de mandataire en
+sur le territoire de l’un des Etats contractants et y possédant son domicile professionnel, dans la mesure où il peut agir dans ledit Etat en qualité de mandataire en
 matière de brevets d’invention. Les dispositions du paragraphe 5 sont applicables.
 (8) Le Conseil d’administration peut prendre des dispositions relatives:
+
+37
+
+46
+
 a)
 
 à la qualification et à la formation exigées pour l’admission à l’examen européen de qualification et à l’organisation des épreuves de cet examen;
@@ -2587,6 +2576,12 @@ c)
 
 au pouvoir disciplinaire de l’institut ou de l’Office européen des brevets sur
 ces personnes.
+
+Ce protocole est publié sous le no 0.232.142.24.
+
+Conv. sur le brevet européen
+
+0.232.142.2
 
 Huitième partie
 Incidences sur le droit national
@@ -2621,13 +2616,6 @@ de délivrance d’un brevet national sont mentionnés dans la requête. Cette r
 n’est réputée présentée qu’après le paiement de la taxe de transformation. L’Office
 européen des brevets transmet la requête aux services centraux de la propriété industrielle des Etats qui y sont mentionnés et y joint une copie du dossier de la demande
 de brevet européen ou une copie du dossier du brevet européen.
-
-46
-
-Conv. sur le brevet européen
-
-0.232.142.2
-
 (2) Toutefois, s’il a été signifié au demandeur que la demande de brevet européen est
 réputée retirée conformément à l’article 77, paragraphe 5, la requête doit être introduite auprès du service central national de la propriété industrielle auprès duquel ladite demande avait été déposée. Sous réserve des dispositions de la législation nationale relatives à la défense nationale, ce service transmet directement la requête à
 laquelle il joint une copie de la demande de brevet européen aux services centraux
@@ -2635,7 +2623,13 @@ des Etats contractants mentionnés par le requérant dans sa requête. La dispos
 faisant l’objet de l’article 66 cesse de produire ses effets si cette transmission n’est
 pas effectuée dans un délai de vingt mois à compter de la date du dépôt ou, si une
 priorité a été revendiquée, a compter de la date de priorité.
+
+47
+
+0.232.142.2
 Art. 137
+
+Propriété industrielle
 
 Conditions de forme de la transformation
 
@@ -2683,19 +2677,22 @@ la demande initiale telle qu’elle a été déposée;
 d)
 
 si la protection conférée par le brevet européen a été étendue;
-47
 
-0.232.142.2
 e)
-
-Propriété industrielle
 
 si le titulaire du brevet européen n’avait pas le droit de l’obtenir aux termes
 de l’article 60, paragraphe 1.
 
 (2) Si les motifs de nullité n’affectent le brevet européen qu’en partie, la nullité est
 prononcée sous la forme d’une limitation correspondante dudit brevet. Si la législation nationale l’admet, la limitation peut être effectuée sous la forme d’une modification des revendications, de la description ou des dessins.
+
+48
+
+Conv. sur le brevet européen
+
 Art. 139
+
+0.232.142.2
 
 Droits antérieurs et droits ayant pris naissance à la même date
 
@@ -2731,12 +2728,6 @@ les deux mois à compter de la date à laquelle la mention de la délivrance du 
 sous réserve d’être payées dans le délai mentionné. Il n’est perçu aucune surtaxe
 prévue au titre d’une réglementation nationale.
 
-48
-
-Conv. sur le brevet européen
-
-0.232.142.2
-
 Neuvième partie
 Accords particuliers
 Art. 142
@@ -2746,6 +2737,13 @@ Brevet unitaire
 (1) Tout groupe d’Etats contractants qui, dans un accord particulier, a disposé que
 les brevets européens délivrés pour ces Etats auront un caractère unitaire sur l’ensemble de leurs territoires, peut prévoir que les brevets européens ne pourront être
 délivrés que conjointement pour tous ces Etats.
+
+49
+
+0.232.142.2
+
+Propriété industrielle
+
 (2) Les dispositions de la présente partie sont applicables lorsqu’un groupe d’Etats
 contractants a fait usage de la faculté visée au paragraphe 1.
 Art. 143
@@ -2781,12 +2779,7 @@ qu’entraîne pour l’Organisation l’exécution de ces tâches. Si des insta
 ont été instituées au sein de l’Office européen des brevets pour l’exécution de ces
 tâches supplémentaires, le groupe d’Etats contractants prend à sa charge les dépenses de personnel, de locaux et de matériel imputables auxdites instances. Les articles
 39, paragraphes 3 et 4, 41 et 47 sont applicables.
-49
-
-0.232.142.2
 Art. 147
-
-Propriété industrielle
 
 Versements au titre des taxes de maintien en vigueur du brevet
 unitaire
@@ -2795,7 +2788,14 @@ Si le groupe d’Etats contractants a établi un barème unique pour les taxes a
 le pourcentage visé à l’article 39, paragraphe 1, est calculé sur ce barème unique; le
 minimum visé à l’article 39, paragraphe 1, est également un minimum en ce qui
 concerne le brevet unitaire. L’article 39, paragraphes 3 et 4, est applicable.
+
+50
+
+Conv. sur le brevet européen
+
 Art. 148
+
+0.232.142.2
 
 De la demande de brevet européen comme objet de propriété
 
@@ -2833,17 +2833,18 @@ peuvent faire l’objet de procédures devant l’office européen des brevets. 
 procédures, les dispositions dudit Traité et, à titre complémentaire, les dispositions
 de la présente convention sont applicables. Les dispositions du Traité de Coopération prévalent en cas de divergence. En particulier, pour une demande internationale,
 le délai dans lequel la requête en examen doit être présentée en application de
-50
-
-Conv. sur le brevet européen
-
-0.232.142.2
-
 l’article 94, paragraphe 2, de la présente convention ne vient pas à expiration avant
 le délai prescrit, selon 1 par l’article 22 ou par l’article 39 du Traité de Coopération.
 (3) Lorsque l’Office européen des brevets agit en qualité d’Office désigné ou d’Office élu pour une demande internationale, cette demande est réputée être une demande de brevet européen.
+
+51
+
+0.232.142.2
+
+Propriété industrielle
+
 (4) Dans la mesure où il est fait référence, dans la présente convention, au Traité de
-Coopération, cette référence s’étend également au règlement d’exécution41 de ce
+Coopération, cette référence s’étend également au règlement d’exécution38 de ce
 dernier.
 Art. 151
 
@@ -2872,21 +2873,24 @@ de l’Office européen des brevets. Toutefois, les dispositions de l’article 
 compétent, les Etats contractants prennent toutes les mesures appropriées pour garantir que les demandes soient transmises à l’Office européen des brevets en temps
 utile afin que celui-ci puisse satisfaire, dans les délais prescrits, aux obligations qui
 lui incombent aux termes du Traité de Coopération pour la transmission des demandes internationales.
-
-41
-
-RS 0.232.141.11
-
-51
-
-0.232.142.2
-
-Propriété industrielle
-
 (3) Le dépôt de la demande internationale donne lieu au paiement de la taxe de
 transmission qui doit être versée dans un délai d’un mois à compter du dépôt de la
-demande.42
+demande.39
+
+38
+39
+
+52
+
+RS 0.232.141.11
+Nouvelle teneur selon l’art. 1er de la D du 21 déc. 1978, en vigueur depuis le 1er mars
+1979 (RO 1979 621).
+
+Conv. sur le brevet européen
+
 Art. 153
+
+0.232.142.2
 
 L’Office européen des brevets, Office désigné
 
@@ -2916,21 +2920,17 @@ préliminaire international
 
 (1) L’Office européen des brevets agit en qualité d’administration chargée de l’examen préliminaire international, au sens du chapitre II du Traité de Coopération, pour
 les demandeurs ressortissants d’un Etat contractant à l’égard duquel ce chapitre est
-42
-
-52
-
-Nouvelle teneur selon l’art. 1er de la D du 21 déc. 1978, en vigueur depuis le 1er mars
-1979 (RO 1979 621).
-
-Conv. sur le brevet européen
-
-0.232.142.2
-
 entré en vigueur, sous réserve de la conclusion d’un accord entre l’organisation et le
 Bureau International de l’Organisation Mondiale de la Propriété Intellectuelle; la
 présente disposition est également applicable lorsque le demandeur a son domicile
 ou son siège dans cet Etat.
+
+53
+
+0.232.142.2
+
+Propriété industrielle
+
 (2) Sous réserve de l’accord préalable du Conseil d’administration, l’Office européen des brevets agit aussi pour tout autre demandeur en qualité d’administration
 chargée de l’examen préliminaire international conformément à un accord conclu
 entre l’organisation et le Bureau International de l’Organisation Mondiale de la Propriété Intellectuelle.
@@ -2973,13 +2973,6 @@ est réputée retirée.
 
 (3) Le Conseil d’administration peut décider des conditions dans lesquelles et de la
 mesure dans laquelle:
-
-53
-
-0.232.142.2
-
-Propriété industrielle
-
 a)
 
 il est renoncé au rapport complémentaire de recherche;
@@ -2990,7 +2983,13 @@ le montant de la taxe de recherche est réduit.
 
 (4) A tout moment, le Conseil d’administration peut rapporter les décisions prises en
 vertu du paragraphe 3.
+54
+
+Conv. sur le brevet européen
+
 Art. 158
+
+0.232.142.2
 
 Publication de la demande internationale et communication à
 l’Office européen des brevets
@@ -3020,14 +3019,7 @@ après l’entrée en vigueur de la présente convention est de quatre ans.
 (3) La durée du mandat de deux des membres élus du premier Bureau du Conseil
 d’administration institué après l’entrée en vigueur de la présente convention est de
 cinq et quatre ans respectivement.
-
-54
-
-Conv. sur le brevet européen
-
 Art. 160
-
-0.232.142.2
 
 Nominations d’agents durant une période transitoire
 
@@ -3036,6 +3028,13 @@ agents de l’Office européen des brevets, le Conseil d’administration et le 
 de l’Office européen des brevets, chacun dans le cadre de sa compétence, recrutent
 le personnel nécessaire et concluent à cet effet des contrats de durée limitée. Le
 Conseil d’administration peut établir des principes généraux concernant le recrutement.
+
+55
+
+0.232.142.2
+
+Propriété industrielle
+
 (2) Durant une période transitoire dont il fixe le terme, le Conseil d’administration
 peut, le Président de l’office européen des brevets entendu, nommer en qualité de
 membres de la Grande Chambre de recours ou des chambres de recours, des techniciens ou des juristes, appartenant aux juridictions nationales ou aux services nationaux des Etats contractants, qui peuvent continuer à assumer leurs fonctions au
@@ -3070,19 +3069,19 @@ doivent, en tout état de cause, faire l’objet d’un examen afin de détermin
 date de dépôt peut leur être accordée.
 (3) Si une décision a été prise en vertu du paragraphe 2, le Conseil d’administration
 ne peut ultérieurement limiter davantage l’instruction des demandes de brevet européen.
-
-55
-
-0.232.142.2
-
-Propriété industrielle
-
 (4) Si l’instruction d’une demande de brevet européen ne peut être poursuivie en
 raison des limitations apportées à la procédure en vertu du paragraphe 2, l’Office
 européen des brevets le notifie au demandeur et lui indique qu’il peut présenter une
 requête en transformation. Dès réception de cette notification, la demande de brevet
 européen est réputée retirée.
+
+56
+
+Conv. sur le brevet européen
+
 Art. 163
+
+0.232.142.2
 
 Mandataires agréés pendant une période transitoire
 
@@ -3128,15 +3127,16 @@ requérant remplissait les conditions visées au paragraphe 1, lettres b) et c).
 (6) Les personnes qui ont leur domicile professionnel ou le lieu de leur emploi sur le
 territoire d’un Etat qui a adhéré à la présente convention moins d’un an avant la date
 d’expiration de la période transitoire prévue au paragraphe 1 ou postérieurement à
-56
-
-Conv. sur le brevet européen
-
-0.232.142.2
-
 cette date, peuvent, dans les conditions prévues aux paragraphes 1 à 5, durant une
 période d’un an à compter de la date d’effet de l’adhésion dudit Etat, être inscrites
 sur la liste des mandataires agréés.
+
+57
+
+0.232.142.2
+
+Propriété industrielle
+
 (7) Après l’expiration de la période transitoire, et sans préjudice des me sures disciplinaires prises en application de l’article 134, paragraphe 8, lettre c), toute personne qui a été inscrite sur la liste des mandataires agréés pendant ladite période y
 demeure inscrite ou, sur requête, y est inscrite à nouveau, sous réserve de remplir la
 condition visée au paragraphe 1, lettre b).
@@ -3147,8 +3147,8 @@ Art. 164
 
 Règlement d’exécution et protocoles
 
-(1) Le règlement d’exécution43, le protocole sur la reconnaissance44, le protocole sur
-les privilèges et immunités45, le protocole sur la centralisation46 et le protocole interprétatif de l’article 6947 font partie intégrante de la présente convention.
+(1) Le règlement d’exécution40, le protocole sur la reconnaissance41, le protocole sur
+les privilèges et immunités42, le protocole sur la centralisation43 et le protocole interprétatif de l’article 6944 font partie intégrante de la présente convention.
 (2) En cas de divergence entre le texte de la présente convention et le texte du règlement d’exécution, le premier de ces textes fait foi.
 Art. 165
 
@@ -3174,11 +3174,14 @@ de tout autre Etat européen sur invitation du Conseil d’administration.
 
 (2) Tout Etat qui a été partie à la présente convention et qui a cessé de l’être en application de l’article 172, paragraphe 4, peut à nouveau devenir partie à la convention en y adhérant.
 (3) Les instruments d’adhésion sont déposés auprès du gouvernement de la République fédérale d’Allemagne.
+
+40
+41
+42
 43
 44
-45
-46
-47
+
+58
 
 RS 0.232.142.21
 RS 0.232.142.22
@@ -3186,12 +3189,11 @@ RS 0.192.110.923.2
 RS 0.232.142.24
 RS 0.232.142.25
 
-57
+Conv. sur le brevet européen
 
-0.232.142.2
 Art. 167
 
-Propriété industrielle
+0.232.142.2
 
 Réserves
 
@@ -3220,7 +3222,7 @@ que les brevets européens ont une durée inférieure à vingt ans, conformémen
 
 d)
 
-qu’il n’est pas lié par le protocole sur la reconnaissance48.
+qu’il n’est pas lié par le protocole sur la reconnaissance45.
 
 (3) Toute réserve faite par un Etat contractant produit ses effets pendant une période
 de dix ans au maximum à compter de l’entrée en vigueur de la présente convention.
@@ -3240,17 +3242,16 @@ réserve subsistent pendant toute la durée de ces brevets.
 produire ses effets à l’expiration de la période visée au paragraphe 3, première
 phrase, ou, si cette période a été étendue, au terme de la période d’extension.
 
-48
-
-58
+45
 
 RS 0.232.142.22
 
-Conv. sur le brevet européen
-
-Art. 168
+59
 
 0.232.142.2
+Art. 168
+
+Propriété industrielle
 
 Champ d’application territorial
 
@@ -3296,12 +3297,13 @@ Art. 171
 Durée de la convention
 
 La présente convention est conclue sans limitation de durée.
-59
+60
 
-0.232.142.2
+Conv. sur le brevet européen
+
 Art. 172
 
-Propriété industrielle
+0.232.142.2
 
 Révision
 
@@ -3343,11 +3345,11 @@ des brevets, en ce qui concerne ledit Etat, comme si la convention, telle qu’e
 en vigueur après cette date, lui était applicable.
 (3) Les dispositions du paragraphe 2 sont applicables aux brevets européens à
 l’égard desquels, à la date mentionnée audit paragraphe, une opposition est en instance ou le délai d’opposition n’est pas expire.
-60
-
-Conv. sur le brevet européen
+61
 
 0.232.142.2
+
+Propriété industrielle
 
 (4) Le présent article ne porte pas atteinte au droit d’un Etat qui a cessé d’être partie
 à la présente convention d’appliquer aux brevets européens les dispositions du texte
@@ -3384,6 +3386,9 @@ Transmissions et notifications
 (1) Le gouvernement de la République fédérale d’Allemagne établit des copies certifiées conformes de la présente convention et les transmet aux gouvernements des
 Etats signataires ou adhérents.
 (2) Le Gouvernement de la République fédérale d’Allemagne notifie aux gouvernements des Etats visés au paragraphe 1:
+
+62
+
 a)
 
 les signatures;
@@ -3406,12 +3411,11 @@ e)
 
 la date d’entrée en vigueur de la présente convention;
 
-61
-
 0.232.142.2
-f)
 
-Propriété industrielle
+Conv. sur le brevet européen
+
+f)
 
 toute dénonciation reçue en application des dispositions de l’article 174 et la
 date à laquelle la dénonciation prend effet.
@@ -3422,93 +3426,45 @@ pleins pouvoirs, reconnus en bonne et due forme, ont signé la présente convent
 Fait à Munich, le cinq octobre mil neuf-cent-soixante-treize.
 (Suivent les signatures)
 
-62
-
-0.232.142.2
-
-Conv. sur le brevet européen
-
-Champ d’application le 27 juin 200749
+Champ d'application le 23 juin 200646
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Allemagne
-7 juillet
 Autriche*
-27 février
 Belgique
-14 juillet
 Bulgarie
-30 avril
 Chypre
-14 janvier
-30 octobre
 Danemark*
 Espagne*
-24 juillet
 Estonie
-30 avril
 Finlande
-29 décembre
 France
-1er juillet
-Départements et territoires d’outre-mer
-1er juillet
+Départements et territoires d'outre-mer
 Grèce*
-24 juillet
 Hongrie
-28 octobre
 Irlande
-11 mai
 Islande
-31 août
 Italie
-29 septembre
 Lettonie
-5 avril
 Liechtenstein
-21 janvier
 Lituanie
-3 septembre
 Luxembourg
-7 juillet
-Malte
-1er décembre
 Monaco
-27 septembre
 Pays-Bas
-28 février
-Antilles néerlandaises
-4 octobre
-Pologne
-30 décembre
-Portugal
-14 octobre
-République tchèque
+
+7 juillet
+27 février
+14 juillet
 30 avril
-Roumanie
-12 décembre
-Royaume-Uni
-3 mars
-Ile de Man
-3 mars
-Slovaquie
-17 avril
-Slovénie
-18 septembre
-Suède
-17 février
-Suisse
-20 avril
-Turquie
-16 août
-*
-
-49
-
-Entrée en vigueur
+14 janvier
+30 octobre
+24 juillet
+30 avril
+29 décembre
+1er juillet
 
 1976
 1979
@@ -3532,16 +3488,18 @@ Entrée en vigueur
 1er mars
 7 octobre
 
-1977
-1979
-1977
-2002
-1998
-1990
-1986
-2002
-1996
-1977
+1er juillet
+24 juillet
+28 octobre
+11 mai
+31 août
+29 septembre
+5 avril
+21 janvier
+3 septembre
+7 juillet
+27 septembre
+28 février
 
 1977
 1986
@@ -3553,10 +3511,86 @@ Entrée en vigueur
 1980
 2004 A
 1977
-2006 A
 1991
 1977
-2006 A
+
+7 octobre
+1977
+1er octobre 1986
+1er janvier
+2003
+1er août
+1992
+1er novembre 2004
+1er décembre 1978
+1er juillet
+2005
+1er avril
+1980
+1er décembre 2004
+7 octobre
+1977
+1er décembre 1991
+7 octobre
+1977
+
+46
+
+Entrée en vigueur
+
+1977
+1979
+1977
+2002
+1998
+1990
+1986
+2002
+1996
+1977
+
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
+
+63
+
+0.232.142.2
+
+Propriété industrielle
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Pologne
+Portugal
+République tchèque
+Roumanie
+Royaume-Uni
+Ile de Man
+Slovaquie
+Slovénie
+Suède
+Suisse
+Turquie
+
+30 décembre
+14 octobre
+30 avril
+12 décembre
+3 mars
+3 mars
+17 avril
+18 septembre
+17 février
+20 avril
+16 août
+
+*
+
+Entrée en vigueur
+
 2003 A
 1991 A
 2002 A
@@ -3569,33 +3603,10 @@ Entrée en vigueur
 1977
 2000 A
 
-7 octobre
-1977
-1er octobre 1986
-1er janvier
-2003
-1992
-1er août
-1er novembre 2004
-1er décembre 1978
-2005
-1er juillet
-1er avril
-1980
-1er décembre 2004
-7 octobre
-1977
-1er mars
-2007
-1er décembre 1991
-7 octobre
-1977
-1er janvier
-2007
 1er mars
 2004
-1er janvier
 1992
+1er janvier
 1er juillet
 2002
 1er mars
@@ -3614,15 +3625,6 @@ Entrée en vigueur
 1er novembre 2000
 
 Réserves et déclarations, voir ci-après.
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
-
-63
-
-0.232.142.2
-
-Propriété industrielle
 
 Réserves et déclaration
 Autriche
