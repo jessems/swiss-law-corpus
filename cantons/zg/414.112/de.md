@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.112"
 title: "Verordnung über das Kantonale Gymnasium Menzingen"
 lang: "de"
-version: "2005-05-28"
-source: "https://www.lexfind.ch/tolv/106762/de"
+version: "2006-06-24"
+source: "https://www.lexfind.ch/tolv/106769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20275"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ BGS 412.113
 2)
 
 1
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.112
 §3
@@ -105,14 +105,14 @@ die kantonalen Schulen und nach der Schulordnung.
 § 10
 Beiträge
 1
-Die Rektorin bzw. der Rektor ist berechtigt, für folgende Bereiche Beiträge bzw. Gebühren zu verlangen:
+Die Rektorin bzw. der Rektor ist berechtigt, für folgende Bereiche Beiträge bzw. Gebühren zu verlangen:1)
 a) Schul- und Klassenlager;
-b) Arbeits- und Projektwochen;
-c) Schulreisen, Studienreisen und Exkursionen;
+b) Sprachaufenthalte;
+c) Arbeits- und Projektwochen; Schulreisen, Studienreisen und Exkursionen;
 d) Lehrmittel ab der 2. Klasse; für Lehrmittel, die in der obligatorischen
 Schulzeit abgegeben werden und in der nachobligatorischen noch Verwendung finden, kann ein Kostenbeitrag eingefordert werden;
 e) Materialien für einzelne Fächer (z. B. Taschenrechner, Fotokopien u. ä.);
-f) Film-, Theater-, Konzert- und Zirkusbesuche;
+f) Veranstaltungsbesuche;
 g) Kosten für zusätzliche Schulangebote.
 2
 Die Schulkommission legt Höchstansätze für die Beiträge an Schul- und
@@ -120,7 +120,6 @@ Klassenlager, Arbeits- und Projektwochen sowie Schul- und Studienreisen
 fest.
 3
 Die Direktion für Bildung und Kultur legt die Gebühren für die Abschlussprüfungen fest.
-
 3. Abschnitt
 Lehrpersonen
 § 11
@@ -132,8 +131,12 @@ Teilpensum von über 50 % angestellt.
 2
 Lehrbeauftragte auf unbestimmte Zeit werden von der Direktion für Bildung und Kultur auf unbestimmte Zeit mit einem zugesicherten Pensum von
 maximal 50 % angestellt.
+1)
+
+Fassung gemäss Änderung vom 20. Juni 2006 (GS 28, 713); in Kraft am 24. Juni 2006.
+
 3
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.112
 3
@@ -143,7 +146,7 @@ Musik, Angewandtes Gestalten, Hauswirtschaft und Informatik müssen Inhaber eine
 Lehrbeauftragte auf bestimmte Zeit werden von der Direktion für Bildung und Kultur mit einem befristeten Arbeitsvertrag angestellt. Er kann erneuert werden, darf jedoch insgesamt die Dauer von sechs Jahren nicht überschreiten. Einjährige Verträge sind ohne, zwei- und mehrjährige Verträge mit
 einer Kündigungsmöglichkeit auszustellen.
 5
-Stellvertreterinnen und Stellvertreter werden zur vorübergehenden Vertretung einer Lehperson während höchstens eines halben Jahres vom Rektorat angestellt. Die Direktion für Bildung und Kultur kann diese Frist einmal
+Stellvertreterinnen und Stellvertreter werden zur vorübergehenden Vertretung einer Lehrperson während höchstens eines halben Jahres vom Rektorat angestellt. Die Direktion für Bildung und Kultur kann diese Frist einmal
 erstrecken.
 
 § 12
@@ -211,7 +214,7 @@ o) entscheidet in allen Aufnahme-, Promotions-, Prüfungs-, Disziplin- und
 Absenzenfragen, soweit Gesetze, Verordnungen oder Reglemente diese
 Kompetenzen nicht anderen Instanzen zuweisen;
 5
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.112
 p) leitet das Schulsekretariat;
@@ -288,7 +291,7 @@ Klassenvertretung
 Jede Klasse wählt eine Klassenvertretung mit der Aufgabe, die Klasse
 gegenüber der Rektorin bzw. dem Rektor und den Lehrpersonen zu vertreten.
 7
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.112
 Schlussbestimmungen
