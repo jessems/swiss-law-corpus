@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis)"
 lang: "de"
-version: "2004-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20040428/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20040428-de-pdf-a.pdf"
+version: "2006-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20060626/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20060626-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19832
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Oktober 1983
 In Kraft getreten für die Schweiz am 1. Januar 1984
 
-(Stand am 24. August 2004)
+(Stand am 1. April 2008)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der festen Überzeugung, dass das Wohl des Kindes in allen Angelegenheiten des
@@ -39,7 +39,8 @@ Art. 1
 Ziel dieses Übereinkommens ist es,
 a)
 
-die sofortige Rückgabe widerrechtlich in einen Vertragsstaat verbrachter oder dort zurückgehaltener Kinder sicherzustellen, und
+die sofortige Rückgabe widerrechtlich in einen Vertragsstaat verbrachter
+oder dort zurückgehaltener Kinder sicherzustellen, und
 
 b)
 
@@ -56,7 +57,7 @@ AS 1983 1694; BBl 1983 I 101
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
-Art. 1 Bst. b des BB vom 21. Juni 1983 (AS 1983 1680)
+Art. 1 Bst. b des BB vom 21. Juni 1983 (AS 1983 1680).
 
 1
 
@@ -382,7 +383,7 @@ für das Auffinden des Kindes, Kosten der Rechtsvertretung des Antragstellers un
 Kosten für die Rückgabe des Kindes.
 Art. 27
 Ist offenkundig, dass die Voraussetzungen dieses Übereinkommens nicht erfüllt sind
-oder dass der Antrag sonstwie unbegründet ist, so ist eine zentrale Behörde nicht
+oder dass der Antrag sonst wie unbegründet ist, so ist eine zentrale Behörde nicht
 verpflichtet, den Antrag anzunehmen. In diesem Fall teilt die zentrale Behörde dem
 Antragsteller oder gegebenenfalls der zentralen Behörde, die ihr den Antrag übermittelt hat, umgehend ihre Gründe mit.
 Art. 28
@@ -399,7 +400,8 @@ Zivilrechtliche Aspekte internationaler Kindesentführung
 Art. 29
 Dieses Übereinkommen hindert Personen, Behörden oder sonstige Stellen, die eine
 Verletzung des Sorgerechts oder des Besuchsrechts im Sinn des Artikels 3 oder 21
-geltend machen, nicht daran, sich unmittelbar an die Gerichte oder Verwaltungsbehörden eines Vertragsstaats zu wenden, gleichviel ob dies in Anwendung des Übereinkommens oder unabhängig davon erfolgt.
+geltend machen, nicht daran, sich unmittelbar an die Gerichte oder Verwaltungsbehörden eines Vertragsstaats zu wenden, gleichviel ob dies in Anwendung des
+Übereinkommens oder unabhängig davon erfolgt.
 Art. 30
 Jeder Antrag, der nach diesem Übereinkommen an die zentralen Behörden oder
 unmittelbar an die Gerichte oder Verwaltungsbehörden eines Vertragsstaats gerichtet
@@ -468,8 +470,7 @@ Art. 38
 Jeder andere Staat kann dem Übereinkommen beitreten.
 Die Beitrittsurkunde wird beim Ministerium für Auswärtige Angelegenheiten des
 Königreichs der Niederlande hinterlegt.
-Das Übereinkommen tritt für den beitretenden Staat am ersten Tag des dritten
-Kalendermonats nach Hinterlegung seiner Beitrittsurkunde in Kraft.
+Das Übereinkommen tritt für den beitretenden Staat am ersten Tag des dritten Kalendermonats nach Hinterlegung seiner Beitrittsurkunde in Kraft.
 
 10
 
@@ -508,9 +509,6 @@ innerhalb des betreffenden Staates aufgeteilt sind, so hat die Unterzeichnung od
 Ratifikation, Annahme oder Genehmigung dieses Übereinkommens oder der Beitritt
 zu dem Übereinkommen oder die Abgabe einer Erklärung nach Artikel 40 keinen
 Einfluss auf die Aufteilung der Gewalt innerhalb dieses Staates.
-Art. 42
-Jeder Staat kann spätestens bei der Ratifikation, der Annahme, der Genehmigung
-oder dem Beitritt oder bei Abgabe einer Erklärung nach Artikel 39 oder 40 einen der
 
 11
 
@@ -518,6 +516,9 @@ oder dem Beitritt oder bei Abgabe einer Erklärung nach Artikel 39 oder 40 einen
 
 Personen-, Familien-, Erb- und Sachenrecht
 
+Art. 42
+Jeder Staat kann spätestens bei der Ratifikation, der Annahme, der Genehmigung
+oder dem Beitritt oder bei Abgabe einer Erklärung nach Artikel 39 oder 40 einen der
 in Artikel 24 und Artikel 26 Absatz 3 vorgesehenen Vorbehalte oder beide anbringen. Weitere Vorbehalte sind nicht zulässig.
 Jeder Staat kann einen von ihm angebrachten Vorbehalt jederzeit zurücknehmen.
 Die Rücknahme wird dem Ministerium für Auswärtige Angelegenheiten des Königreichs der Niederlande notifiziert.
@@ -554,17 +555,17 @@ beigetreten sind,
 
 12
 
+Zivilrechtliche Aspekte internationaler Kindesentführung
+
 1.
+
+0.211.230.02
 
 jede Unterzeichnung, Ratifikation, Annahme und Genehmigung nach Artikel 37;
 
 2.
 
 jeden Beitritt nach Artikel 38;
-
-Zivilrechtliche Aspekte internationaler Kindesentführung
-
-0.211.230.02
 
 3.
 
@@ -747,9 +748,10 @@ des Antragstellers
 
 16
 
-Z. B. beglaubigte Ausfertigung einer für die Sache erheblichen Entscheidung oder Vereinbarung über das Sorgerecht oder das Besuchsrecht; Bescheinigung oder eidesstattliche
-Erklärung (Affidavit) über das anzuwendende Recht; Auskunft über die soziale Lage des
-Kindes; Vollmacht für die zentrale Behörde, für den Antragsteller tätig zu werden.
+Z. B. beglaubigte Ausfertigung einer für die Sache erheblichen Entscheidung oder
+Vereinbarung über das Sorgerecht oder das Besuchsrecht; Bescheinigung oder eidesstattliche Erklärung (Affidavit) über das anzuwendende Recht; Auskunft über die soziale
+Lage des Kindes; Vollmacht für die zentrale Behörde, für den Antragsteller tätig zu
+werden.
 
 Zivilrechtliche Aspekte internationaler Kindesentführung
 
@@ -773,12 +775,13 @@ http://www.hcch.net/e/authorities/caabduct.html eingesehen werden.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich des Übereinkommens am 28. April 2004
+Geltungsbereich am 1. April 20086
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
 Argentinien
 Australien*
@@ -788,14 +791,16 @@ Belgien
 Belize* a
 Bosnien und Herzegowina
 Brasilien* a
+Bulgarien* a
 Burkina Fasoa
 Chile* a
-China
+China*
 Hongkong*
 Macau*
 Costa Ricaa
 Dänemark*
 Deutschland*
+Dominikanische Republika
 Ecuadora
 Estland* a
 Fidschia
@@ -812,14 +817,11 @@ Italien
 Kanada*
 Kolumbiena
 Kroatien
-Lettlanda
+Lettland* a
+Litauen* a
 Luxemburg*
 Maltaa
 Mauritius* a
-Mazedonien
-Mexikoa
-Monaco* a
-Neuseeland* a
 
 19. März
 29. Oktober
@@ -829,8 +831,15 @@ Neuseeland* a
 22. Juni
 1. Oktober
 19. Oktober
+20. Mai
 25. Mai
 23. Februar
+
+6
+
+18
+
+Inkrafttreten
 
 1991
 1986
@@ -840,6 +849,7 @@ Neuseeland* a
 1989 B
 1993 N
 1999 B
+2003 B
 1992 B
 1994 B
 
@@ -857,70 +867,59 @@ Neuseeland* a
 6. März
 1992
 1. November 2003
+1. März
+2005
 1. Oktober
 1994
 1. Oktober
 1994
 
 16. Juni
-26. November
-9. November
-17. April
-27. September
-22. Januar
-18. April
-16. März
-25. Mai
-16. September
-24. Juli
-19. März
-6. Februar
-20. Dezember
-16. Juli
-14. August
-4. September
-22. Februar
-2. Juni
-13. Dezember
-23. April
-15. November
-8. Oktober
-26. Oktober
-23. März
-23. September
-20. Juni
-12. November
-31. Mai
-
 1997
-1999
-1998 B
+26. November 1999
+9. November 1998 B
+17. April
 1991
-1990
+27. September 1990
+11. August
+2004 B
+22. Januar
 1992 B
+18. April
 2001 B
+16. März
 1999 B
+25. Mai
 1994
-1982
+16. September 1982
+24. Juli
 1997 B
+19. März
 1993
+6. Februar
 2002 B
-1993 B
+20. Dezember 1993 B
+16. Juli
 1991
+14. August
 1996 B
-1991
+4. September 1991
+22. Februar
 1995
+2. Juni
 1983
-1995 B
+13. Dezember 1995 B
+23. April
 1993 N
-2001 B
+15. November 2001 B
+5. Juni
+2002 B
+8. Oktober
 1986
+26. Oktober
 1999 B
+23. März
 1993 B
-1993 N
-1991 B
-1992 B
-1991 B
 
 1. September 1997
 20. Dezember 1999
@@ -929,6 +928,8 @@ Neuseeland* a
 1. Juli
 1991
 1. Dezember 1990
+1. April
+2008
 1. September 1992
 1. November 2003
 1. November 2003
@@ -953,47 +954,52 @@ Neuseeland* a
 1997
 1. Dezember 1991
 1. November 2003
+1. März
+2005
 1. Januar
 1987
 1. Februar
 2001
 1. Oktober
 1994
-1. Dezember 1991
-1. September 1992
-1. Oktober
-1994
-1. September 1992
 
-6
-
-18
-
-In-Kraft-Treten6
-
-Datum des In-Kraft-Tretens zwischen der Schweiz und diesem Staat.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 Zivilrechtliche Aspekte internationaler Kindesentführung
+
+0.211.230.02
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung (N)
+Nachfolgeerklärung
+(N)
 
+Inkrafttreten
+
+Mazedonien
+Mexikoa
+Moldau* a
+Monaco* a
+Montenegro
+Neuseeland* a
+Nicaraguab
 Niederlande*
 Norwegen*
 Österreich
 Panama* a
 Paraguaya
-Peru
-Polena
+Perua
+Polen* a
 Portugal
 Rumäniena
 St. Kitts und Nevis* a
+San Marino*
 Schweden*
 Schweiz
-Serbien und Montenegro
+Serbien
 Simbabwe* a
 Slowakei*
 Sloweniena
@@ -1001,102 +1007,84 @@ Spanien
 Sri Lanka* a
 Südafrika* a
 Thailand* a
-Tschechische Republik
+Tschechische Republik*
 Türkei*
 Turkmenistana
+Ukraine7
 Ungarna
 Uruguaya
 Usbekistan* a
 Venezuela*
 Vereinigte Staaten*
 Vereinigtes Königreich*
+Anguilla
 Bermudas
 Falklandinseln*
-Insel Man
-Kaimaninseln
-Montserrat
-Zyperna
 
-12. Juni
-9. Januar
-14. Juli
-2. Februar
-13. Mai
-28. Mai
-10. August
-29. September
-20. November
-31. Mai
-22. März
-11. Oktober
-26. April
-4. April
-7. November
-22. März
-16. Juni
-28. September
-8. Juli
-14. August
-15. Dezember
-31. Mai
-29. Dezember
-7. April
-16. November
-31. Mai
-16. Oktober
-29. April
-20. Mai
-21. Dezember
-26. März
-28. Juni
-8. Mai
-10. Dezember
-4. November
-
-*
-
-a
-
-0.211.230.02
-
-In-Kraft-Treten
-
-1990
-1989
-1988
-1994 B
+23. September 1993 N
+20. Juni
+1991 B
+10. April
 1998 B
-2001 B
-1992 B
-1983
-1992 B
-1994 B
+12. November 1992 B
+1. März
+2007 N
+31. Mai
+1991 B
+14. Dezember 2000 B
+12. Juni
+1990
+9. Januar
 1989
-1983
-2001 N
-1995 B
-2000
-1994 B
-1987
-2001 B
-1997 B
-2002 B
-1997
-2000
-1997 B
-1986 B
-1999 B
-1999 B
-1996
+14. Juli
 1988
-1986
-1998
-1998
-1991
-1998
-1998
+2. Februar
 1994 B
+13. Mai
+1998 B
+28. Mai
+2001 B
+10. August
+1992 B
+29. September 1983
+20. November 1992 B
+31. Mai
+1994 B
+14. Dezember 2006 B
+22. März
+1989
+11. Oktober
+1983
+26. April
+2001 N
+4. April
+1995 B
+7. November 2000
+22. März
+1994 B
+16. Juni
+1987
+28. September 2001 B
+8. Juli
+1997 B
+14. August
+2002 B
+15. Dezember 1997
+31. Mai
+2000
+29. Dezember 1997 B
 
+1. Dezember 1991
+1. September 1992
+1. März
+2005
+1. Oktober
+1994
+3. Juni
+2006
+1. September 1992
+1. April
+2008
 1. September 1990
 1. April
 1989
@@ -1114,6 +1102,8 @@ In-Kraft-Treten
 1994
 1. Mai
 1997
+1. April
+2008
 1. Juni
 1989
 1. Januar
@@ -1136,6 +1126,24 @@ In-Kraft-Treten
 2000
 1. Februar
 2001
+
+7. April
+1986 B
+16. November 1999 B
+31. Mai
+1999 B
+16. Oktober
+1996
+29. April
+1988
+20. Mai
+1986
+13. Juni
+2007
+21. Dezember 1998
+26. März
+1998
+
 1. September 1992
 1. Februar
 2001
@@ -1147,11 +1155,49 @@ In-Kraft-Treten
 1988
 1. August
 1986
+1. September 2007
 1. März
 1999
 1. Juni
 1998
+
+7
+
+In Anwendung von Art. 38 ist dieses Übereinkommen zwischen der Schweiz und der
+Ukraine noch nicht in Kraft getreten (AS 2008 2735).
+
+19
+
+0.211.230.02
+
+Personen-, Familien-, Erb- und Sachenrecht
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Inkrafttreten
+
+Insel Man
+Jersey
+Kaimaninseln
+Montserrat
+Zyperna
+
+28. Juni
+1991
+19. Dezember 2005
+8. Mai
+1998
+10. Dezember 1998
+4. November 1994 B
+
 1. September 1991
+1. März
+2006
 1. August
 1998
 1. März
@@ -1159,19 +1205,19 @@ In-Kraft-Treten
 1. Mai
 1997
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Haager Konferenz:
-www.hcch.net./f/status eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-In Anwendung von Artikel 38 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben.
-Eine Übersicht der Vertragsbeziehungen zwischen den einzelnen Vertragsstaaten kann
-auf der Internet- Seite der Haager Konferenz bezogen werden
-http://www.hcch.net/f/status/stat28f.html.
+*
 
-19
-
-0.211.230.02
+a
 
 20
 
-Personen-, Familien-, Erb- und Sachenrecht
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Haager Konferenz:
+http://hcch.e-vision.nl/index_fr.php?act=conventions.status&cid=24 eingesehen oder bei
+der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem
+beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt
+haben. Eine Übersicht der Vertragsbeziehungen zwischen den einzelnen Vertragsstaaten
+kann auf der Internet-Seite der Haager Konferenz eingesehen werden:
+http://www.hcch.net/upload/charts.htm
