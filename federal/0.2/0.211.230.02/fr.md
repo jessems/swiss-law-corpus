@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convention du 25 octobre 1980 sur les aspects civils de l'enlèvement international d'enfants (CLaH 80) (avec annexe et liste)"
 lang: "fr"
-version: "2004-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20040428/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20040428-fr-pdf-a.pdf"
+version: "2006-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20060626/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20060626-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19831
 Instrument de ratification déposé par la Suisse le 11 octobre 1983
 Entrée en vigueur pour la Suisse le 1er janvier 1984
 
-(Etat le 24 août 2004)
+(Etat le 1er avril 2008)
 
 Les Etats signataires de la présente
 Profondément convaincus que l’intérêt de l’enfant est d’une importance primordiale
@@ -108,7 +108,7 @@ l’Autorité centrale compétente au sein de cet Etat.
 
 2
 
-Aspects civils de l'enlèvement international d'enfants
+Aspects civils de l'enlèvement international d’enfants
 
 0.211.230.02
 
@@ -203,7 +203,7 @@ g.
 tout autre document utile.
 
 Art. 9
-Quand l’Autorité centrale qui est saisie d’une demande en vertu de l’article 8 a des
+Quand l’Autorité centrale qui est saisie d’une demande en vertu de l’art. 8 a des
 raisons de penser que l’enfant se trouve dans un autre Etat contractant, elle transmet
 la demande directement et sans délai à l’Autorité centrale de cet Etat contractant et
 en informe l’Autorité centrale requérante ou, le cas échéant, le demandeur.
@@ -213,12 +213,12 @@ Art. 11
 Les autorités judiciaires ou administratives de tout Etat contractant doivent procéder
 d’urgence en vue du retour de l’enfant.
 Lorsque l’autorité judiciaire ou administrative saisie n’a pas statué dans un délai de
-six semaines à partir de sa saisine, le demandeur ou l’Autorité centrale de l’Etat requis, de sa propre initiative ou sur requête de l’Autorité centrale de l’Etat requérant,
-peut demander une déclaration sur les raisons de ce retard. Si la réponse est reçue
-par l’Autorité centrale de l’Etat requis, cette Autorité doit la transmettre à l’Autorité
-centrale de l’Etat requérant ou, le cas échéant, au demandeur.
+six semaines à partir de sa saisine, le demandeur ou l’Autorité centrale de l’Etat
+requis, de sa propre initiative ou sur requête de l’Autorité centrale de l’Etat requérant, peut demander une déclaration sur les raisons de ce retard. Si la réponse est
+reçue par l’Autorité centrale de l’Etat requis, cette Autorité doit la transmettre à
+l’Autorité centrale de l’Etat requérant ou, le cas échéant, au demandeur.
 Art. 12
-Lorsqu’un enfant a été déplacé ou retenu illicitement au sens de l’article 3 et qu’une
+Lorsqu’un enfant a été déplacé ou retenu illicitement au sens de l’art. 3 et qu’une
 période de moins d’un an s’est écoulée à partir du déplacement ou du non-retour au
 moment de l’introduction de la demande devant l’autorité judiciaire ou administrative de l’Etat contractant où se trouve l’enfant, l’autorité saisie ordonne son retour
 immédiat.
@@ -227,7 +227,7 @@ d’un an prévue à l’alinéa précédent, doit aussi ordonner le retour de l
 moins qu’il ne soit établi que l’enfant s’est intégré dans son nouveau milieu.
 4
 
-Aspects civils de l'enlèvement international d'enfants
+Aspects civils de l'enlèvement international d’enfants
 
 0.211.230.02
 
@@ -255,15 +255,16 @@ centrale ou toute autre autorité compétente de l’Etat de la résidence habit
 l’enfant sur sa situation sociale.
 Art. 14
 Pour déterminer l’existence d’un déplacement ou d’un non-retour illicite au sens de
-l’article 3, l’autorité judiciaire ou administrative de l’Etat requis peut tenir compte
-directement du droit et des décisions judiciaires ou administratives reconnues formellement ou non dans l’Etat de la résidence habituelle de l’enfant, sans avoir recours aux procédures spécifiques sur la preuve de ce droit ou pour la reconnaissance
-des décisions étrangères qui seraient autrement applicables.
+l’art. 3, l’autorité judiciaire ou administrative de l’Etat requis peut tenir compte directement du droit et des décisions judiciaires ou administratives reconnues formellement ou non dans l’Etat de la résidence habituelle de l’enfant, sans avoir recours
+aux procédures spécifiques sur la preuve de ce droit ou pour la reconnaissance des
+décisions étrangères qui seraient autrement applicables.
 Art. 15
 Les autorités judiciaires ou administratives d’un Etat contractant peuvent, avant
-d’ordonner le retour de l’enfant, demander la production par le demandeur d’une décision ou d’une attestation émanant des autorités de l’Etat de la résidence habituelle
-de l’enfant constatant que le déplacement ou le non-retour était illicite au sens de
-l’article 3 de la Convention, dans la mesure où cette décision ou cette attestation
-peut être obtenue dans cet Etat. Les Autorités centrales des Etats contractants assistent dans la mesure du possible le demandeur pour obtenir une telle décision ou attestation.
+d’ordonner le retour de l’enfant, demander la production par le demandeur d’une
+décision ou d’une attestation émanant des autorités de l’Etat de la résidence habituelle de l’enfant constatant que le déplacement ou le non-retour était illicite au sens
+de l’art. 3 de la Convention, dans la mesure où cette décision ou cette attestation
+peut être obtenue dans cet Etat. Les Autorités centrales des Etats contractants assistent dans la mesure du possible le demandeur pour obtenir une telle décision ou
+attestation.
 
 5
 
@@ -273,7 +274,7 @@ Droit des personnes, de la famille et des successions. Droits réels
 
 Art. 16
 Après avoir été informées du déplacement illicite d’un enfant ou de son non-retour
-dans le cadre de l’article 3, les autorités judiciaires ou administratives de l’Etat contractant où l’enfant a été déplacé ou retenu ne pourront statuer sur le fond du droit de
+dans le cadre de l’art. 3, les autorités judiciaires ou administratives de l’Etat contractant où l’enfant a été déplacé ou retenu ne pourront statuer sur le fond du droit de
 garde jusqu’à ce qu’il soit établi que les conditions de la présente Convention pour
 un retour de l’enfant ne sont pas réunies, ou jusqu’à ce qu’une période raisonnable
 ne se soit écoulée sans qu’une demande en application de la Convention n’ait été
@@ -290,7 +291,7 @@ Art. 19
 Une décision sur le retour de l’enfant rendue dans le cadre de la Convention
 n’affecte pas le fond du droit de garde.
 Art. 20
-Le retour de l’enfant conformément aux dispositions de l’article 12 peut être refusé
+Le retour de l’enfant conformément aux dispositions de l’art. 12 peut être refusé
 quand il ne serait pas permis par les principes fondamentaux de l’Etat requis sur la
 sauvegarde des droits de l’homme et des libertés fondamentales.
 
@@ -300,14 +301,14 @@ Art. 21
 Une demande visant l’organisation ou la protection de l’exercice effectif d’un droit
 de visite peut être adressé à l’Autorité centrale d’un Etat contractant selon les mêmes
 modalités qu’une demande visant au retour de l’enfant.
-Les Autorités centrales sont liées par les obligations de coopération visées à l’article
-7 pour assurer l’exercice paisible du droit de visite et l’accomplissement de toute
+Les Autorités centrales sont liées par les obligations de coopération visées à l’art. 7
+pour assurer l’exercice paisible du droit de visite et l’accomplissement de toute
 condition à laquelle l’exercice de ce droit serait soumis, et pour que soient levés,
 dans toute la mesure du possible, les obstacles de nature à s’y opposer.
 
 6
 
-Aspects civils de l'enlèvement international d'enfants
+Aspects civils de l'enlèvement international d’enfants
 
 0.211.230.02
 
@@ -327,9 +328,7 @@ Art. 24
 Toute demande, communication ou autre document sont envoyés dans leur langue
 originale à l’Autorité centrale de l’Etat requis et accompagnés d’une traduction dans
 la langue officielle ou l’une des langues officielles de cet Etat ou, lorsque cette traduction est difficilement réalisable, d’une traduction en français ou en anglais.
-Toutefois, un Etat contractant pourra, en faisant la réserve prévue à l’article 42,
-s’opposer à l’utilisation soit du français, soit de l’anglais, dans toute demande,
-communication ou autre document adressés à son Autorité centrale.
+Toutefois, un Etat contractant pourra, en faisant la réserve prévue à l’art. 42, s’opposer à l’utilisation soit du français, soit de l’anglais, dans toute demande, communication ou autre document adressés à son Autorité centrale.
 Art. 25
 Les ressortissants d’un Etat contractant et les personnes qui résident habituellement
 dans cet Etat auront droit, pour tout ce qui concerne l’application de la Convention,
@@ -339,7 +338,10 @@ habituellement.
 Art. 26
 Chaque Autorité centrale supportera ses propres frais en appliquant la Convention.
 L’Autorité centrale et les autres services publics des Etats contractants n’imposeront
-aucun frais en relation avec les demandes introduites en application de la Convention. Notamment, ils ne peuvent réclamer du demandeur le paiement des frais et dépens du procès ou, éventuellement, des frais entraînés par la participation d’un avocat. Cependant, ils peuvent demander le paiement des dépenses causées ou qui seraient causées par les opérations liées au retour de l’enfant.
+aucun frais en relation avec les demandes introduites en application de la Convention. Notamment, ils ne peuvent réclamer du demandeur le paiement des frais et
+dépens du procès ou, éventuellement, des frais entraînés par la participation d’un
+avocat. Cependant, ils peuvent demander le paiement des dépenses causées ou qui
+seraient causées par les opérations liées au retour de l’enfant.
 
 7
 
@@ -347,24 +349,28 @@ aucun frais en relation avec les demandes introduites en application de la Conve
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Toutefois, un Etat contractant pourra, en faisant la réserve prévue à l’article 42, déclarer qu’il n’est tenu au paiement des frais visés à l’alinéa précédent, liés à la participation d’un avocat ou d’un conseiller juridique, ou aux frais de justice, que dans la
-mesure où ces coûts peuvent être couverts par son système d’assistance judiciaire et
-juridique.
+Toutefois, un Etat contractant pourra, en faisant la réserve prévue à l’art. 42, déclarer
+qu’il n’est tenu au paiement des frais visés à l’alinéa précédent, liés à la participation
+d’un avocat ou d’un conseiller juridique, ou aux frais de justice, que dans la mesure
+où ces coûts peuvent être couverts par son système d’assistance judiciaire et juridique.
 En ordonnant le retour de l’enfant ou en statuant sur le droit de visite dans le cadre
 de la Convention, l’autorité judiciaire ou administrative peut, le cas échéant, mettre à
 la charge de la personne qui a déplacé ou qui a retenu l’enfant, ou qui a empêché
-l’exercice du droit de visite, le paiement de tous frais nécessaires engagés par le demandeur ou en son nom, notamment des frais de voyage, des frais de représentation
-judiciaire du demandeur et de retour de l’enfant, ainsi que de tous les coûts et dépenses faits pour localiser l’enfant.
+l’exercice du droit de visite, le paiement de tous frais nécessaires engagés par le
+demandeur ou en son nom, notamment des frais de voyage, des frais de représentation judiciaire du demandeur et de retour de l’enfant, ainsi que de tous les coûts et
+dépenses faits pour localiser l’enfant.
 Art. 27
 Lorsqu’il est manifeste que les conditions requises par la Convention ne sont pas
 remplies ou que la demande n’est pas fondée, une Autorité centrale n’est pas tenue
 d’accepter une telle demande. En ce cas, elle informe immédiatement de ses motifs
 le demandeur ou, le cas échéant, l’Autorité centrale qui lui a transmis la demande.
 Art. 28
-Une Autorité centrale peut exiger que la demande soit accompagnée d’une autorisation par écrit lui donnant le pouvoir d’agir pour le compte du demandeur, ou de désigner un représentant habilité à agir en son nom.
+Une Autorité centrale peut exiger que la demande soit accompagnée d’une autorisation par écrit lui donnant le pouvoir d’agir pour le compte du demandeur, ou de
+désigner un représentant habilité à agir en son nom.
 Art. 29
 La Convention ne fait pas obstacle à la faculté pour la personne, l’institution ou l’organisme qui prétend qu’il y a eu une violation du droit de garde ou de visite au sens
-des articles 3 ou 21 de s’adresser directement aux autorités judiciaires ou administratives des Etats contractants, par application ou non des dispositions de la Convention.
+des art. 3 ou 21 de s’adresser directement aux autorités judiciaires ou administratives
+des Etats contractants, par application ou non des dispositions de la Convention.
 Art. 30
 Toute demande, soumise à l’Autorité centrale ou directement aux autorités judiciaires ou administratives d’un Etat contractant par application de la Convention, ainsi
 que tout document ou information qui y serait annexé ou fourni par une Autorité
@@ -379,7 +385,7 @@ a.
 
 toute référence à la résidence habituelle dans cet Etat vise la résidence habituelle dans une unité territoriale de cet Etat;
 
-Aspects civils de l'enlèvement international d'enfants
+Aspects civils de l'enlèvement international d’enfants
 
 b.
 
@@ -404,9 +410,8 @@ ou retenu illicitement ou pour organiser le droit de visite.
 Art. 35
 La Convention ne s’applique entre les Etats contractants qu’aux enlèvements ou aux
 non-retours illicites qui se sont produits après son entrée en vigueur dans ces Etats.
-Si une déclaration a été faite conformément aux articles 39 ou 40, la référence à un
-Etat contractant faite à l’alinéa précédent signifie l’unité ou les unités territoriales
-auxquelles la Convention s’applique.
+Si une déclaration a été faite conformément aux art. 39 ou 40, la référence à un Etat
+contractant faite à l’alinéa précédent signifie l’unité ou les unités territoriales auxquelles la Convention s’applique.
 Art. 36
 Rien dans la Convention n’empêche deux ou plusieurs Etats contractants, afin de
 limiter les restrictions auxquelles le retour de l’enfant peut être soumis, de convenir
@@ -454,7 +459,7 @@ pourra à tout moment modifier cette déclaration en faisant une nouvelle décla
 
 10
 
-Aspects civils de l'enlèvement international d'enfants
+Aspects civils de l'enlèvement international d’enfants
 
 0.211.230.02
 
@@ -463,11 +468,12 @@ des Pays-Bas et indiqueront expressément les unités territoriales auxquelles l
 Art. 41
 Lorsqu’un Etat contractant a un système de gouvernement en vertu duquel les pouvoirs exécutif, judiciaire et législatif sont partagés entre des Autorités centrales et
 d’autres autorités de cet Etat, la signature, la ratification, l’acceptation ou l’approbation de la Convention, ou l’adhésion à celle-ci, ou une déclaration faite en vertu de
-l’article 40, n’emportera aucune conséquence quant au partage interne des pouvoirs
+l’art. 40, n’emportera aucune conséquence quant au partage interne des pouvoirs
 dans cet Etat.
 Art. 42
 Tout Etat contractant pourra, au plus tard au moment de la ratification, de l’acceptation, de l’approbation ou de l’adhésion, ou au moment d’une déclaration faite en
-vertu des articles 39 ou 40, faire soit l’une, soit les deux réserves prévues aux articles 24 et 26, alinéa 3. Aucune autre réserve ne sera admise.
+vertu des art. 39 ou 40, faire soit l’une, soit les deux réserves prévues aux art. 24 et
+26, al. 3. Aucune autre réserve ne sera admise.
 Tout Etat pourra, à tout moment, retirer une réserve qu’il aura faite. Ce retrait sera
 notifié au Ministère des Affaires Etrangères du Royaume des Pays-Bas.
 L’effet de la réserve cessera le premier jour du troisième mois du calendrier après la
@@ -475,7 +481,7 @@ notification mentionnée à l’alinéa précédent.
 Art. 43
 La Convention entrera en vigueur le premier jour du troisième mois du calendrier
 après le dépôt du troisième instrument de ratification, d’acceptation, d’approbation
-ou d’adhésion prévu par les articles 37 et 38.
+ou d’adhésion prévu par les art. 37 et 38.
 Ensuite, la Convention entrera en vigueur:
 1.
 
@@ -485,12 +491,11 @@ instrument de ratification, d’acceptation, d’approbation ou d’adhésion;
 2.
 
 pour les territoires ou les unités territoriales auxquels la Convention a été
-étendue conformément à l’article 39 ou 40, le premier jour du troisième mois
+étendue conformément à l’art. 39 ou 40, le premier jour du troisième mois
 du calendrier après la notification visée dans ces articles.
 
 Art. 44
-La Convention aura une durée de cinq ans à partir de la date de son entrée en vigueur conformément à l’article 43, alinéa premier, même pour les Etats qui l’auront
-postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
+La Convention aura une durée de cinq ans à partir de la date de son entrée en vigueur conformément à l’art. 43, al. 1, même pour les Etats qui l’auront postérieurement ratifiée, acceptée ou approuvée ou qui y auront adhéré.
 La Convention sera renouvelée tacitement de cinq ans en cinq ans, sauf dénonciation.
 
 11
@@ -506,35 +511,35 @@ La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura 
 Art. 45
 Le Ministère des Affaires Etrangères du Royaume des Pays-Bas notifiera aux Etats
 Membres de la Conférence, ainsi qu’aux Etats qui auront adhéré conformément aux
-dispositions de l’article 38:
+dispositions de l’art. 38:
 1.
 
-les signatures, ratifications, acceptations et approbations visées à l’article 37;
+les signatures, ratifications, acceptations et approbations visées à l’art. 37;
 
 2.
 
-les adhésions visées à l’article 38;
+les adhésions visées à l’art. 38;
 
 3.
 
-la date à laquelle la Convention entrera en vigueur conformément aux dispositions de l’article 43;
+la date à laquelle la Convention entrera en vigueur conformément aux dispositions de l’art. 43;
 
 4.
 
-les extensions visées à l’article 39;
+les extensions visées à l’art. 39;
 
 5.
 
-les déclarations mentionnées aux articles 38 et 40;
+les déclarations mentionnées aux art. 38 et 40;
 
 6.
 
-les réserves prévues aux articles 24 et 26, alinéa 3, et le retrait des réserves
-prévu à l’article 42;
+les réserves prévues aux art. 24 et 26, al. 3, et le retrait des réserves prévu à
+l’art. 42;
 
 7.
 
-les dénonciations visées à l’article 44.
+les dénonciations visées à l’art. 44.
 
 En foi de quoi, les soussignés, dûment autorisés, ont signé la présente Convention.
 Fait à La Haye, le 25 octobre 1980, en français et en anglais, les deux textes faisant
@@ -545,7 +550,7 @@ de droit international privé lors de sa Quatorzième session.
 
 12
 
-Aspects civils de l'enlèvement international d'enfants
+Aspects civils de l'enlèvement international d’enfants
 
 0.211.230.02
 Annexe
@@ -609,7 +614,6 @@ nom et prénoms
 nationalité (si personne physique)
 profession (si personne physique)
 adresse
-passeport ou carte d’identité No (s’il y a lieu)
 
 13
 
@@ -617,6 +621,7 @@ passeport ou carte d’identité No (s’il y a lieu)
 
 Droit des personnes, de la famille et des successions. Droits réels
 
+passeport ou carte d’identité No (s’il y a lieu)
 relation avec l’enfant
 nom et adresse du conseiller juridique (s’il y a lieu)
 III.
@@ -658,16 +663,16 @@ L’enfant doit être remis à:
 nom et prénoms
 date et lieu de naissance
 adresse
-téléphone
 
 14
 
-Aspects civils de l'enlèvement international d'enfants
+Aspects civils de l'enlèvement international d’enfants
 
 b.
 
 0.211.230.02
 
+téléphone
 arrangements proposés pour le retour
 
 VIII. Autres observations
@@ -693,7 +698,7 @@ information sur la situation sociale de l’enfant; procuration conférée à l�
 
 Droit des personnes, de la famille et des successions. Droits réels
 
-Liste des autorités centrales chargées de satisfaire aux obligations de la convention selon l’article 64
+Liste des autorités centrales chargées de satisfaire aux obligations de la convention selon l’art. 64
 Suisse
 L’Office fédéral de justice du Département fédéral de justice et police
 
@@ -707,9 +712,9 @@ de la Haye: http://www.hcch.net/e/authorities/caabduct.html.
 
 0.211.230.02
 
-Aspects civils de l'enlèvement international d'enfants
+Aspects civils de l'enlèvement international d’enfants
 
-Champ d’application de la convention le 28 avril 2004
+Champ d’application le 1er avril 20085
 Etats parties
 
 Ratification
@@ -723,39 +728,37 @@ Argentine
 Australie*
 Autriche
 Bahamas a
-Belgique
 Bélarus* a
+Belgique
 Belize* a
 Bosnie et Herzégovine
 Brésil* a
-Burkina Faso a
+Bulgarie* a
+Burkina Fasoa
 Canada*
 Chili* a
-Chine
+Chine*
 Hong Kong*
 Macao*
-Chypre a
-Colombie a
-Costa Rica a
+Chyprea
+Colombiea
+Costa Ricaa
 Croatie
 Danemark*
-Equateur a
+Equateura
 Espagne
 Estonie* a
 Etats-Unis*
 Fidji a
 Finlande*
 France*
+Géorgie a
 Grèce*
 Guatemala* a
-Géorgie a
 Honduras* a
-Hongrie a
+Hongriea
 Irlande
 Islande* a
-Israël*
-Italie
-Lettonie* a
 
 8 juillet
 27 septembre
@@ -763,11 +766,12 @@ Lettonie* a
 29 octobre
 14 juillet
 1er octobre
-9 février
 12 janvier
+9 février
 22 juin
 1er octobre
 19 octobre
+20 mai
 25 mai
 2 juin
 23 février
@@ -778,44 +782,38 @@ Lettonie* a
 1986
 1988
 1993 A
-1999
 1998 A
+1999
 1989 A
 1993 S
 1999 A
+2003 A
 1992 A
 1983
 1994 A
 
 1er août
-1er décembre
-1er juin
-1er janvier
-1er octobre
-1er octobre
-1er mai
-1er février
-1er septembre
-6 mars
-1er novembre
-1er octobre
-1er décembre
-1er octobre
-
 1998
-1990
+1er décembre 1990
+1er juin
 1991
+1er janvier
 1987
-1988
-1994
-1999
+1er octobre 1988
+1er octobre 1994
+1er février
 2001
+1999
+1er mai
+1er septembre 1992
+6 mars
 1992
-1992
-2003
-1994
-1983
-1994
+1er novembre 2003
+1er mars
+2005
+1er octobre 1994
+1er décembre 1983
+1er octobre 1994
 
 16 juin
 26 novembre
@@ -831,16 +829,13 @@ Lettonie* a
 16 mars
 25 mai
 16 septembre
+24 juillet
 19 mars
 6 février
-24 juillet
 20 décembre
 7 avril
 16 juillet
 14 août
-4 septembre
-22 février
-15 novembre
 
 1997
 1999
@@ -856,72 +851,50 @@ Lettonie* a
 1999 A
 1994
 1982
+1997 A
 1993
 2002 A
-1997 A
 1993 A
 1986 A
 1991
 1996 A
-1991
-1995
-2001 A
 
-1er septembre
-20 décembre
+1er septembre 1997
+20 décembre 1999
 1er mai
+1997
 1er mai
+1997
 1er février
-1er décembre
-1er juillet
-1er septembre
-1er septembre
-1er novembre
-1er juillet
-1er novembre
-1er août
-1er décembre
-1er juin
-1er novembre
-1er novembre
-1er octobre
-1er septembre
-1er octobre
-1er mai
-1er décembre
-1er mai
-1er novembre
-
-1997
-1999
-1997
-1997
 2001
+1er décembre 1991
+1er juillet
 1991
-1991
-1992
-1987
-2003
+1er septembre 1992
+1er septembre 1987
+1er novembre 2003
+1er juillet
 1988
-2003
+1er novembre 2003
+1er août
 1994
-1983
+1er décembre 1983
+1er novembre 2003
+1er juin
 1993
-2003
-2003
-1994
-1992
-1991
+1er novembre 2003
+1er octobre 1994
+1er septembre 1992
+1er octobre 1991
+1er mai
 1997
-1991
-1995
-2003
 
 5
 
-Entrée en vigueur5
+Entrée en vigueur
 
-Date d’entrée en vigueur entre la Suisse et ce pays.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.dfae.admin.ch/traites).
 
 17
 
@@ -938,40 +911,56 @@ succession (S)
 
 Entrée en vigueur
 
+Israël*
+Italie
+Lettonie* a
+Lituanie* a
 Luxembourg*
 Macédoine
-Malte a
+Maltea
 Maurice* a
-Mexique a
+Mexiquea
+Moldova* a
 Monaco* a
+Monténégro
+Nicaraguaa
 Norvège*
 Nouvelle-Zélande* a
 Ouzbékistan* a
 Panama* a
 Paraguay a
 Pays-Bas*
-Pérou a
+Pérou
 Pologne* a
 Portugal
+République dominicainea
 République tchèque*
-Roumanie a
+Roumaniea
 Royaume-Uni*
+Anguilla
 Bermudes
 Ile de Man
 Iles Cayman
 Iles Falkland*
+Jersey
 Montserrat
 Saint-Kitts-et-Nevis* a
-Serbie-et-Monténégro
+Saint-Marin*
+Serbie
 Slovaquie*
-Slovénie a
+Slovéniea
 Sri Lanka* a
 Suède*
 Suisse
 Thaïlande* a
-Turkménistan a
-Turquie*
+Turkménistana b
 
+4 septembre 1991
+22 février
+1995
+15 novembre 2001 A
+5 juin
+2002 A
 8 octobre
 1986
 23 septembre 1993 S
@@ -981,7 +970,12 @@ Turquie*
 1993 A
 20 juin
 1991 A
+10 avril
+1998 A
 12 novembre 1992 A
+1er mars
+2007 S
+14 décembre 2000 A
 9 janvier
 1989
 31 mai
@@ -999,10 +993,14 @@ Turquie*
 10 août
 1992 A
 29 septembre 1983
+11 août
+2004 A
 15 décembre 1997
 20 novembre 1992 A
 20 mai
 1986
+13 juin
+2007
 21 décembre 1998
 28 juin
 1991
@@ -1010,9 +1008,11 @@ Turquie*
 1998
 26 mars
 1998
+19 décembre 2005
 10 décembre 1998
 31 mai
 1994 A
+14 décembre 2006 A
 26 avril
 2001 S
 7 novembre 2000
@@ -1026,82 +1026,80 @@ Turquie*
 14 août
 2002 A
 29 décembre 1997 A
-31 mai
-2000
 
-1er janvier
-1er décembre
-1er février
-1er octobre
-1er septembre
-1er octobre
-1er avril
-1er septembre
-1er février
-1er octobre
-1er novembre
-1er septembre
-1er novembre
-1er octobre
-1er décembre
-1er mars
-1er octobre
-1er août
-1er mars
-1er septembre
-1er août
-1er juin
-1er mars
+1er décembre 1991
 1er mai
-1er décembre
-1er février
-1er octobre
-1er novembre
-1er juin
+1995
+1er novembre 2003
+1er mars
+2005
 1er janvier
-1er novembre
+1987
+1er décembre 1991
 1er février
+2001
+1er octobre 1994
+1er septembre 1992
+1er mars
+2005
+1er octobre 1994
+3 juin
+2006
+1er avril
+2008
+1er avril
+1989
+1er septembre 1992
+1er février
+2001
+1er octobre 1994
+1er novembre 2003
+1er septembre 1990
 1er août
+2001
+1er octobre 1994
+1er décembre 1983
+1er avril
+2008
+1er mars
+1998
+1er octobre 1994
+1er août
+1986
+1er septembre 2007
+1er mars
+1999
+1er septembre 1991
+1er août
+1998
+1er juin
+1998
+1er mars
+2006
+1er mars
+1999
+1er mai
+1997
+1er avril
+2008
+1er décembre 1991
+1er février
+2001
+1er octobre 1994
+1er novembre 2003
+1er juin
+1989
+1er janvier
+1984
+1er novembre 2003
+1er février
+2001
 
 18
 
-1987
-1991
-2001
-1994
-1992
-1994
-1989
-1992
-2001
-1994
-2003
-1990
-2003
-1994
-1983
-1998
-1994
-1986
-1999
-1991
-1998
-1998
-1999
-1997
-1991
-2001
-1994
-2003
-1989
-1984
-2003
-2001
-2000
-
 0.211.230.02
 
-Aspects civils de l'enlèvement international d'enfants
+Aspects civils de l'enlèvement international d’enfants
 
 Etats parties
 
@@ -1110,19 +1108,23 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Uruguay a
+Turquie*
+Ukraine6
+Uruguaya
 Venezuela*
 Zimbabwe* a
+
+31 mai
+
+2000
+
+1er août
+
+2000
 
 16 novembre
 16 octobre
 4 avril
-
-*
-
-a
-
-Entrée en vigueur
 
 1999 A
 1996
@@ -1136,16 +1138,26 @@ Entrée en vigueur
 1997
 1997
 
-Réserves et déclarations, voir ci-après.
+*
+
+a
+
+6
+
+Entrée en vigueur
+
+Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
-www.hcch.net/f/status ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+http://.hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’Etat adhérant et
 les Etats contractants qui auront déclaré accepter cette adhésion. Un tableau concernant
 les rapports individuels d’entrée en vigueur entre les Etats parties à la convention est
-disponible à l’adresse du site Internet de la Conférence de la Haye
-http://www.hcch.net/f/status/stat28f.html.
+disponible à l’adresse du site Internet de la Conférence de la Haye http://hcch.evision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
+
+En vertu de l’art. 38 la convention n’est pas encore entrée en vigueur entre la Suisse et
+l’Ukraine (RO 2008 2735).
 
 19
 
