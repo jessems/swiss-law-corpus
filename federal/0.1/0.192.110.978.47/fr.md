@@ -4,8 +4,8 @@ sr: "0.192.110.978.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1691_1691_1691"
 title: "Protocole du 1<sup>er</sup> décembre 1981 sur les privilèges et immunités de l'Organisation internationale de télécommunications mobiles par satellites"
 lang: "fr"
-version: "2001-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1691_1691_1691/20010731/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1691_1691_1691-20010731-fr-pdf-a.pdf"
+version: "2006-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1691_1691_1691/20060628/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1691_1691_1691-20060628-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Texte original
 Protocole
 sur les privilèges et immunités
 de l’Organisation internationale de télécommunications
-mobiles par satellites1
+maritimes par satellites (INMARSAT)
 Conclu à Londres le 1er décembre 1981
 Instrument d’adhésion déposé par la Suisse le 23 avril 1992
 Entré en vigueur pour la Suisse le 23 mai 1992
@@ -24,13 +24,13 @@ Entré en vigueur pour la Suisse le 23 mai 1992
 (Etat le 22 août 2006)
 
 Les Etats parties au présent Protocole:
-Considérant la Convention portant création de l’Organisation internationale de
-télécommunications mobiles par satellites, ouverte à la signature à Londres le
-3 septembre 1976, telle que modifiée, et, notamment, l’art. 9, par. 6 de la Convention telle que modifiée,
-Notant que l’Organisation conclura un Accord de siège avec le Gouvernement du
-Royaume-Uni de Grande-Bretagne et d’Irlande du Nord le 15 avril 1999,
-Considérant que l’objet du présent Protocole est de faciliter la réalisation de
-l’objectif de l’Organisation et de garantir la bonne exécution de ses fonctions
+considérant la Convention portant création de l’Organisation internationale de télécommunications maritimes par satellites (INMARSAT) et l’Accord d’exploitation
+ouverts à la signature à Londres le 3 septembre 19761 et, notamment, les art. 25 et
+26, par. 4, de la Convention,
+notant qu’INMARSAT a conclu un Accord de siège avec le Gouvernement du
+Royaume-Uni de Grande-Bretagne et d’Irlande du Nord le 25 février 1980,
+considérant que l’objet du présent Protocole est de faciliter la réalisation de l’objectif
+d’INMARSAT et de garantir la bonne exécution de ses fonctions,
 sont convenus de ce qui suit:
 Art. 1
 
@@ -39,33 +39,35 @@ Utilisation de termes
 Aux fins du présent Protocole:
 a)
 
-le terme «Convention désigne la Convention portant création de l’Organisation internationale de télécommunications mobiles par satellites, y compris
-son Annexe, ouverte à la signature à Londres le 3 septembre 1976, telle que
-modifiée;
+le terme «Convention» désigne la Convention portant création de l’Organisation internationale de télécommunications maritimes par satellites
+(INMARSAT), y compris son Annexe, ouverte à la signature à Londres le
+3 septembre 1976;
 
 b)
+
+l’expression «Accord d’exploitation» désigne l’Accord d’exploitation relatif
+à l’Organisation internationale de télécommunications maritimes par satellites (INMARSAT), y compris son Annexe, ouvert à la signature à Londres le
+3 septembre 1976;
+
+c)
 
 l’expression «Partie à la Convention» désigne un Etat à l’égard duquel la
 Convention est entrée en vigueur;
 
-c)
-
-le terme «Organisation» désigne l’Organisation internationale de télécommunications mobiles par satellites;
-
 d)
 
 l’expression «Partie abritant le siège» désigne la Partie à la Convention sur
-le territoire de laquelle l’Organisation a établi son siège;
+le territoire de laquelle INMARSAT a établi son siège;
 
 e)
 
-l’expression «Partie au Protocole» désigne un Etat à l’égard duquel le présent Protocole, ou le présent Protocole tel que modifié, selon le cas, est en
-vigueur;
+le terme «Signataire» désigne soit une Partie au Protocole, soit un organisme
+désigné par une Partie au Protocole à l’égard de qui l’Accord d’exploitation
+est entré en vigueur;
 
 RO 1992 1691
 1
-Le présent prot. a été mis à jour par l'ac. de mod. du 25 sept. 1998, en vigueur pour la
-Suisse depuis le 31 juillet 2001 (RO 2007 4101).
+RS 0.784.607
 
 1
 
@@ -75,166 +77,185 @@ Organisations internationales
 
 f)
 
-l’expression «membre du personnel» désigne le Directeur et toute personne
-employée à temps complet par l’Organisation conformément au Statut du
-personnel de l’Organisation;
+l’expression «Partie au Protocole» désigne un Etat à l’égard duquel le présent Protocole est en vigueur;
 
 g)
 
-par «représentants» dans le cas des Parties au Protocole et de la Partie abritant le siège, il faut entendre les représentants à l’Organisation et dans chaque cas, il s’agit des chefs de délégation de leurs suppléants et de leurs
-conseillers;
+l’expression «membre du personnel» désigne le Directeur général et toute
+personne employée à temps complet par INMARSAT et soumise au Statut
+du personnel d’INMARSAT;
 
 h)
 
-le mot «archives» désigne l’ensemble des manuscrits, de la correspondance,
-des documents, des photographies, des films, des enregistrements optiques et
-magnétiques, des enregistrements de données, des représentations graphiques et des programmes d’ordinateurs appartenant à ou détenus par l’Organisation;
+par «représentants», dans le cas des Parties au Protocole, de la Partie abritant
+le siège et des Signataires, il faut entendre les représentants à INMARSAT
+et, dans chaque cas, il s’agit des chefs de délégation, de leurs suppléants et
+de leurs conseillers;
 
 i)
 
-l’expression «activités officielles» de l’Organisation désigne les activités
-menées par l’Organisation en application de son objectif tel qu’il est défini
-dans la Convention et comprend ses activités administratives;
+le mot «archives» désigne l’ensemble des manuscrits, de la correspondance,
+des documents, des photographies, des films, des enregistrements optiques et
+magnétiques, des enregistrements de données, des représentations graphiques et des programmes d’ordinateurs appartenant à INMARSAT ou détenus
+par INMARSAT;
 
 j)
 
-par «expert» on entend toute personne autre qu’un membre du personnel
-nommée pour exécuter une tâche précise pour l’Organisation, ou pour son
-compte et à ses frais;
+l’expression «activités officielles» d’INMARSAT désigne les activités menées par l’Organisation en application de son objectif tel qu’il est défini dans
+la Convention et comprend ses activités administratives;
 
 k)
 
-le terme «biens» s’entend de tout ce qui peut faire l’objet d’un droit de propriété y compris les droits contractuels.
+par «expert», on entend toute personne autre qu’un membre du personnel
+nommée pour exécuter une tâche précise pour INMARSAT, ou pour son
+compte, et à ses frais;
 
+1)
+
+l’expression «secteur spatial d’INMARSAT» désigne les satellites, ainsi que
+les installations et équipements de poursuite, de télémesure, de télécommande, de contrôle et de surveillance et les installations et équipements
+connexes nécessaires au fonctionnement de ces satellites dont INMARSAT
+est propriétaire ou locataire;
+
+m) le terme «biens» s’entend de tout ce qui peut faire l’objet d’un droit de propriété, y compris les droits contractuels.
 Art. 2
 
-Immunité de juridiction et d’exécution de l’Organisation
+Immunité de juridiction et d’exécution d’INMARSAT
 
-1) A moins qu’elle y ait renoncé expressément dans un cas particulier l’Organisation bénéficie de l’immunité de juridiction dans le cadre de ses activités officielles,
-sauf pour ce qui concerne:
-a)
-
-toute activité commerciale;
-
-b)
-
-une action civile intentée par un tiers pour les dommages résultant d’un
-accident causé par un véhicule automobile ou autre moyen de transport appartenant à l’Organisation ou circulant pour son compte ou une infraction
-aux règles de la circulation intéressant les moyens de transport précités;
-
-c)
-
-la saisie des salaires et émoluments y compris les sommes découlant de
-droits à pension dus par l’Organisation à un membre ou à un ancien membre
-du personnel en exécution d’une décision juridictionnelle définitive;
-
-d)
-
-une demande reconventionnelle directement liée à une action judiciaire
-intentée par l’Organisation.
-
-2) Nonobstant les dispositions du par. 1, aucune action ayant trait aux droits et
-obligations en vertu de la Convention ne peut être intentée contre l’Organisation
-devant les tribunaux des Parties au présent Protocole par les Parties à la Convention
-ou les personnes agissant pour le compte de celles-ci ou faisant valoir des droits
-cédés par celles-ci.
+1) A moins qu’elle y ait renoncé expressément dans un cas particulier, INMARSAT
+bénéficie de l’immunité de juridiction dans le cadre de ses activités officielles, sauf
+pour ce qui concerne:
 
 2
 
-Privilèges et immunités de l’Organisation internationale
-de télécommunications mobiles par satellites
-
-0.192.110.978.47
-
-3) Les biens de l’Organisation où qu’ils se trouvent et quel qu’en soit le détenteur,
-sont exempts de toute perquisition, contrainte, réquisition, saisie, confiscation,
-expropriation, mise sous séquestre ou de toute autre forme d’exécution administrative ou judiciaire, sauf lorsqu’il s’agit:
 a)
 
-d’une saisie ou exécution opérée en application d’une décision juridictionnelle définitive prononcée dans le cadre de l’une des actions qui peuvent être
-intentées contre l’Organisation en application du par. 1;
+ses activités commerciales;
 
 b)
 
-de toute mesure prise conformément à la législation de l’Etat intéressé lorsqu’elle est temporairement nécessaire à la prévention des accidents qui mettent en cause des véhicules automobiles ou autres moyens de transport
-appartenant à l’Organisation ou utilisés pour son compte ainsi qu’à l’enquête
-dont ces accidents font l’objet;
+une action civile intentée par un tiers pour les dommages résultant d’un accident causé par un véhicule automobile ou autre moyen de transport appartenant à INMARSAT ou circulant pour son compte, ou une infraction aux
+règles de la circulation intéressant les moyens de transport précités;
 
 c)
 
-d’une expropriation de biens immobiliers à des fins d’utilité publique, sous
-réserve du prompt versement d’une juste indemnité, à condition que ladite
-expropriation ne porte pas préjudice aux fonctions et activités de l’Organisation.
+la saisie des salaires et émoluments, y compris les sommes découlant de
+droits à pension, dus par INMARSAT à un membre ou à un ancien membre
+du personnel, en exécution d’une décision juridictionnelle définitive;
+
+d)
+
+une demande reconventionnelle directement liée à une action judiciaire intentée par INMARSAT.
+
+Privilèges et immunités d’INMARSAT
+
+0.192.110.978.47
+
+2) Nonobstant les dispositions du par. 1), aucune action ayant trait aux droits et
+obligations en vertu de la Convention ou de l’Accord d’exploitation ne peut être
+intentée contre INMARSAT devant les tribunaux des Parties au présent Protocole
+par les Parties à la Convention, les Signataires ou les personnes agissant pour le
+compte de ceux-ci, ou faisant valoir des droits cédés par ceux-ci.
+3) a)
+
+Le secteur spatial d’INNMARSAT, où qu’il se trouve et quel qu’en soit le
+détenteur, est exempt de toute perquisition, contrainte, réquisition, saisie,
+confiscation, expropriation, mise sous séquestre, ou de toute autre forme
+d’exécution administrative ou judiciaire;
+
+b)
+
+tous les autres biens d’INMARSAT, où qu’ils se trouvent et quel qu’en soit
+le détenteur, jouissent des immunités énoncées à l’al. a) du par. 3), sauf lorsqu’il s’agit:
+i) d’une saisie ou exécution opérée en application d’une décision juridictionnelle définitive prononcée dans le cadre de l’une des actions qui
+peuvent être intentées contre INMARSAT en application du par. 1);
+ii) de toute mesure prise conformément à la législation de l’Etat intéressé
+lorsqu’elle est temporairement nécessaire à la prévention des accidents
+qui mettent en cause des véhicules automobiles ou autres moyens de
+transport appartenant à INMARSAT ou utilisés pour son compte ainsi
+qu’à l’enquête dont ces accidents font l’objet;
+iii) d’une expropriation de biens immobiliers à des fins d’utilité publique,
+sous réserve du prompt versement d’une juste indemnité, à condition
+que ladite expropriation ne porte pas préjudice aux fonctions et activités
+d’INMARSAT.
 
 Art. 3
 
 Inviolabilité des archives
 
-Les archives de l’Organisation sont inviolables, où qu’elles se trouvent et quel qu’en
+Les archives d’INMARSAT sont inviolables, où qu’elles se trouvent et quel qu’en
 soit le détenteur.
 Art. 4
 
 Exonération de droits et impôts
 
-1) Dans le cadre de ses activités officielles, l’Organisation est exonérée de tout
-impôt national direct ainsi que de toutes autres taxes qui ne sont pas normalement
-incluses dans le prix des marchandises et des services. Ses biens et ses revenus
-bénéficient de la même exonération.
-2) Si, dans le cadre de ses activités officielles, l’Organisation acquiert des marchandises ou a recours à des services d’une valeur importante et si le prix de ces marchandises ou services comprend des taxes ou des droits, les Parties au Protocole
-prennent, chaque fois qu’il est possible, les mesures appropriées en vue de la remise
-ou du remboursement du montant de ces taxes ou droits.
-3) Les marchandises acquises par l’Organisation dans le cadre de ses activités
-officielles sont exonérées de toutes prohibitions et restrictions d’importation et
-d’exportation.
-4) Aucune exonération n’est accordée pour les taxes et droits qui représentent la
-rémunération de services particuliers rendus.
-5) Aucune exonération n’est accordée pour les biens acquis ou les services obtenus
-par l’Organisation pour l’avantage personnel des membres du secrétariat.
-6) Les marchandises exonérées en vertu des dispositions du présent article ne doivent pas être cédées, louées ou prêtées, à titre temporaire ou permanent, ni vendues,
-à moins que ce ne soit à des conditions agréées par la Partie au Protocole qui a
-accordé l’exonération.
+1) Dans le cadre de ses activités officielles, INMARSAT est exonérée de tout impôt
+national direct ainsi que de toutes autres taxes qui ne sont pas normalement incluses
+dans le prix des marchandises et des services. Ses biens et ses revenus bénéficient de
+la même exonération.
+2) Si, dans le cadre de ses activités officielles, INMARSAT acquiert des marchandises ou a recours à des services d’une valeur importante et si le prix de ces marchandises ou services comprend des taxes ou des droits, les Parties au Protocole prennent, chaque fois qu’il est possible, les mesures appropriées en vue de la remise ou
+du remboursement du montant de ces taxes ou droits.
+3) Dans le cadre de ses activités officielles, INMARSAT est exonérée de tout droit
+de douane, de toute autre taxe douanière et de tous autres frais connexes sur le
+secteur spatial INMARSAT et sur les matériels et installations intéressant le lancement de satellites destinés à faire partie du secteur spatial INMARSAT.
+
 3
 
 0.192.110.978.47
-Art. 5
 
 Organisations internationales
 
+4) Les marchandises acquises par INMARSAT dans le cadre de ses activités officielles sont exonérées de toutes prohibitions et restrictions d’importation et
+d’exportation.
+5) Aucune exonération n’est accordée pour les taxes et droits qui représentent la
+rémunération de services particuliers rendus.
+6) Aucune exonération n’est accordée pour les biens acquis ou les services obtenus
+par INMARSAT pour l’avantage personnel des membres du secrétariat.
+7) Les marchandises exonérées en vertu des dispositions du présent article ne doivent pas être cédées, louées ou prêtées, à titre temporaire ou permanent, ni vendues,
+à moins que ce ne soit à des conditions agréées par la Partie au Protocole qui a
+accordé l’exonération.
+8) Les versements effectués par INMARSAT au bénéfice des Signataires conformément à l’Accord d’exploitation sont exonérés de tout impôt national par toute
+Partie au Protocole autre que celle ayant désigné le Signataire.
+Art. 5
+
 Fonds, devises et valeurs
 
-L'Organisation peut recevoir et détenir des fonds, des devises ou des valeurs de toute
+INMARSAT peut recevoir et détenir des fonds, des devises ou des valeurs de toute
 nature et en disposer pour toutes ses activités officielles. Elle peut avoir des comptes
 en n’importe quelle monnaie dans la mesure nécessaire pour satisfaire ses obligations.
 Art. 6
 
 Communications officielles et publications
 
-1) Pour ses communications officielles et le transfert de tous ses documents, l'Organisation bénéficie, sur le territoire de chaque Partie au Protocole, d’un traitement au
-moins aussi favorable que celui qui est généralement accordé aux organisations
-intergouvernementales équivalentes en ce qui concerne les priorités, les tarifs et les
-taxes applicables au courrier et aux autres types de télécommunications, dans la
-mesure où un tel traitement est compatible avec tous autres accords internationaux
+1) Pour ses communications officielles et le transfert de tous ses documents,
+INMARSAT bénéficie, sur le territoire de chaque Partie au Protocole, d’un traitement au moins aussi favorable que celui qui est généralement accordé aux organisations intergouvernementales équivalentes en ce qui concerne les priorités, les tarifs
+et les taxes applicables au courrier et aux autres types de télécommunications, dans
+la mesure où un tel traitement est compatible avec tous autres accords internationaux
 auxquels la Partie au Protocole a accédé.
-2) Pour ses communications officielles, l'Organisation peut utiliser tous les moyens
+2) Pour ses communications officielles, INMARSAT peut utiliser tous les moyens
 appropriés de communication, et notamment employer des codes. Les Parties au
 Protocole n’imposent aucune restriction aux communications officielles. Aucune
 censure n’est exercée à l’égard de ces communications et publications.
-3) L'Organisation ne peut installer et utiliser d’émetteur radio qu’avec le consentement de la Partie au Protocole intéressée.
+3) INMARSAT ne peut installer et utiliser d’émetteur radio qu’avec le consentement de la Partie au Protocole intéressée.
 Art. 7
 
 Membres du personnel
 
-1) Les membres du personnel de l'Organisation:
+1) Les membres du personnel d’INMARSAT:
+a)
 
 4
 
-a)
+jouissent de l’immunité de juridiction, même après avoir cessé d’être au service d’INMARSAT, pour les actes, y compris les paroles et les écrits, accomplis par eux dans l’exercice de leurs fonctions officielles; cette immunité
+ne joue cependant ni dans le cas d’une infraction à la réglementation de la
 
-jouissent de l’immunité de juridiction, même après avoir cessé d’être au service de l'Organisation, pour les actes, y compris les paroles et les écrits,
-accomplis par eux dans l’exercice de leurs fonctions officielles; cette immunité ne joue cependant ni dans le cas d’une infraction à la réglementation de
-la circulation des véhicules commise par un membre du personnel, ni en cas
-de dommages causés par un véhicule automobile ou autre moyen de transport lui appartenant ou conduit par lui;
+Privilèges et immunités d’INMARSAT
 
+0.192.110.978.47
+
+circulation des véhicules commise par un membre du personnel, ni en cas de
+dommages causés par un véhicule automobile ou autre moyen de transport
+lui appartenant ou conduit par lui;
 b)
 
 sont exempts de toute obligation relative au service national, y compris le
@@ -244,7 +265,7 @@ leur ménage;
 c)
 
 jouissent de l’inviolabilité pour tous les documents officiels se rapportant à
-l’exercice de leurs fonctions dans le cadre des activités officielles de l'Organisation;
+l’exercice de leurs fonctions dans le cadre des activités officielles d’INMARSAT;
 
 d)
 
@@ -253,18 +274,11 @@ leur ménage, aux mesures restrictives relatives à l’immigration et aux forma
 
 e)
 
-bénéficient, en matière de contrôle des changes, du même traitement que
-celui accordé aux membres du personnel d’organisations intergouvernementales;
-
-Privilèges et immunités de l’Organisation internationale
-de télécommunications mobiles par satellites
-
-0.192.110.978.47
+bénéficient, en matière de contrôle des changes, du même traitement que celui accordé aux membres du personnel d’organisations intergouvernementales;
 
 f)
 
-jouissent, ainsi que les membres de leur famille faisant partie de leur
-ménage, des mêmes facilités de rapatriement que les membres du personnel
+jouissent, ainsi que les membres de leur famille faisant partie de leur ménage, des mêmes facilités de rapatriement que les membres du personnel
 d’organisations intergouvernementales en période de crise internationale;
 
 g)
@@ -273,30 +287,37 @@ jouissent du droit d’importer en franchise leur mobilier et leurs effets perso
 prise de fonctions dans l’Etat intéressé, du droit de les exporter en franchise
 lors de la cessation de leurs fonctions dans ledit Etat, conformément, dans
 l’un ou l’autre cas, aux lois et règlements adoptés par l’Etat intéressé. Toutefois, les marchandises qui ont été exonérées en vertu des dispositions du présent alinéa ne doivent pas être cédées, louées ou prêtées, à titre permanent ou
-temporaire, ou vendues, à moins que ce ne soit conformément aux lois et
-règlements précités.
+temporaire, ou vendues, à moins que ce ne soit conformément aux lois et règlements précités.
 
-2) Les traitements et émoluments versés aux membres du personnel par l'Organisation sont exonérés de l’impôt sur le revenu à compter de la date à laquelle les traitements de ces membres du personnel sont assujettis à un impôt prélevé par l'Organisation pour son propre compte. Les Parties au Protocole peuvent prendre ces
+2) Les traitements et émoluments versés aux membres du personnel par INMARSAT sont exonérés de l’impôt sur le revenu à compter de la date à laquelle les traitements de ces membres du personnel sont assujettis à un impôt prélevé par
+INMARSAT pour son propre compte. Les Parties au Protocole peuvent prendre ces
 traitements et émoluments en considération pour l’évaluation du montant de l’impôt
 à prélever sur des revenus émanant d’autres sources. Les Parties au Protocole ne sont
 pas tenues d’exonérer de l’impôt sur le revenu les pensions ou rentes versées aux
 anciens membres du personnel.
 3) A condition que les membres du personnel soient couverts par un régime de
-sécurité sociale propre à l’Organisation, l’Organisation et les membres de son personnel sont exonérés de toutes contributions obligatoires à des régimes nationaux de
+sécurité sociale propre à INMARSAT, INMARSAT et les membres de son personnel sont exonérés de toutes contributions obligatoires à des régimes nationaux de
 sécurité sociale. Cette exemption n’empêche pas une participation volontaire à un
 système national de sécurité sociale conformément à la législation de la Partie au
 Protocole intéressée; elle n’oblige pas davantage une Partie au Protocole à verser des
 prestations, en vertu d’un régime de sécurité sociale, aux membres du personnel qui
 sont exonérés en application des dispositions du présent paragraphe.
+
+5
+
+0.192.110.978.47
+
+Organisations internationales
+
 4) Les Parties au Protocole ne sont pas tenues d’accorder les privilèges et immunités
 visés aux al. b), d), e), f) et g) du par. 1) à leurs ressortissants ou aux personnes
 résidant à titre permanent sur leur territoire.
 Art. 8
 
-Le Directeur
+Le Directeur général
 
 1) Outre les privilèges et immunités accordés aux membres du personnel à l’art. 7,
-le Directeur:
+le Directeur général:
 a)
 
 jouit de l’immunité d’arrestation et de détention;
@@ -308,12 +329,7 @@ accordées aux agents diplomatiques, sauf en cas de dommages causés par un
 véhicule automobile ou autre moyen de transport lui appartenant ou conduit
 par lui;
 
-5
-
-0.192.110.978.47
 c)
-
-Organisations internationales
 
 jouit de l’immunité totale de juridiction pénale, sauf dans le cas d’une infraction aux règles de la circulation mettant en cause un véhicule automobile ou
 autre moyen de transport lui appartenant ou conduit par lui, sous réserve des
@@ -329,6 +345,9 @@ Représentants des Parties
 1) Les représentants des Parties au Protocole et les représentants de la Partie abritant
 le siège jouissent, durant l’exercice de leurs fonctions officielles, et au cours de leurs
 voyages à destination ou en provenance du lieu de réunion, des privilèges et immunités ci-après:
+
+6
+
 a)
 
 immunité contre toute forme d’arrestation et de détention provisoire;
@@ -337,8 +356,7 @@ b)
 
 immunité de juridiction, même après la fin de leur mission, en ce qui
 concerne les actes accomplis par eux dans l’exercice de leurs fonctions officielles y compris leurs paroles et écrits; toutefois, cette immunité ne
-s’applique ni dans le cas d’une infraction aux règles de la circulation commise par un représentant, ni en cas de dommages causés par un véhicule
-automobile ou autre moyen de transport lui appartenant ou conduit par lui;
+s’applique ni dans le cas d’une infraction aux règles de la circulation commise par un représentant, ni en cas de dommages causés par un véhicule automobile ou autre moyen de transport lui appartenant ou conduit par lui;
 
 c)
 
@@ -358,47 +376,73 @@ f)
 le même traitement en matière de contrôle douanier de leurs bagages personnels que celui accordé aux représentants de gouvernements étrangers lors de
 missions officielles temporaires.
 
+Privilèges et immunités d’INMARSAT
+
+0.192.110.978.47
+
 2) Les dispositions du par. 1) ne sont pas applicables aux relations entre une Partie
 au Protocole et ses représentants. En outre, les dispositions des al. a), d), e) et f) du
 par. 1) ne sont pas applicables aux relations entre une Partie au Protocole et ses
 ressortissants ou les personnes résidant à titre permanent sur son territoire.
 Art. 10
 
-Experts
+Représentants des Signataires
 
-1) Les experts, durant l’exercice de leurs fonctions officielles dans le cadre des
-activités de l'Organisation, et au cours de leurs voyages à destination ou en provenance du lieu de leur mission, jouissent des privilèges et immunités suivants:
+1) Les représentants des Signataires et les représentants du Signataire de la Partie
+abritant le siège jouissent, durant l’exercice de leurs fonctions officielles dans le
+cadre des activités d’INMARSAT et au cours de leurs voyages à destination ou en
+provenance du lieu de réunion, des privilèges et immunités ci-après:
 a)
 
-6
+immunité de juridiction, même après la fin de leur mission, en ce qui
+concerne les actes accomplis par eux dans l’exercice de leurs fonctions officielles, y compris leurs paroles et écrits; toutefois, cette immunité ne
+s’applique ni dans le cas d’une infraction aux règles de la circulation commise par un représentant, ni en cas de dommages causés par un véhicule automobile ou un autre moyen de transport lui appartenant ou conduit par lui;
 
-immunité de juridiction, même après la fin de leur mission, pour ce qui est
-des actes accomplis par eux pendant l’exercice de leurs fonctions officielles,
-y compris leurs paroles et écrits; toutefois, cette immunité ne s’applique ni
-
-Privilèges et immunités de l’Organisation internationale
-de télécommunications mobiles par satellites
-
-0.192.110.978.47
-
-dans le cas d’une infraction aux règles de la circulation commise par un
-expert, ni en cas de dommages causés par un véhicule automobile ou autre
-moyen de transport lui appartenant ou conduit par lui;
 b)
 
 inviolabilité de tous leurs documents officiels;
 
 c)
 
-le même traitement en ce qui concerne le contrôle des changes que celui
-accordé aux membres du personnel des organisations intergouvernementales;
+exemption, ainsi que les membres de leur famille faisant partie de leur ménage, des mesures restrictives à l’immigration et des formalités d’enregistrement des étrangers.
+
+2) Les dispositions du par. 1) ne sont pas applicables aux relations entre une Partie
+au Protocole et ses représentants. En outre, les dispositions de l’al. c) du par. 1) ne
+sont pas applicables aux relations entre une Partie au Protocole et ses ressortissants
+ou les personnes résidant à titre permanent sur son territoire.
+Art. 11
+
+Experts
+
+1) Les experts, durant l’exercice de leurs fonctions officielles dans le cadre des
+activités d’INMARSAT, et au cours de leurs voyages à destination ou en provenance
+du lieu de leur mission, jouissent des privilèges et immunités suivants:
+a)
+
+immunité de juridiction, même après la fin de leur mission, pour ce qui est
+des actes accomplis par eux pendant l’exercice de leurs fonctions officielles,
+y compris leurs paroles et écrits; toutefois, cette immunité ne s’applique ni
+dans le cas d’une infraction aux règles de la circulation commise par un expert, ni en cas de dommages causés par un véhicule automobile ou autre
+moyen de transport lui appartenant ou conduit par lui;
+
+b)
+
+inviolabilité de tous leurs documents officiels;
+
+c)
+
+le même traitement en ce qui concerne le contrôle des changes que celui accordé aux membres du personnel des organisations intergouvernementales;
 
 d)
 
-exemption, ainsi que les membres de leur famille faisant partie de leur
-ménage, des mesures restrictives à l’immigration et des formalités d’enregistrement des étrangers;
+exemption, ainsi que les membres de leur famille faisant partie de leur ménage, des mesures restrictives à l’immigration et des formalités d’enregistrement des étrangers;
 
+7
+
+0.192.110.978.47
 e)
+
+Organisations internationales
 
 les mêmes facilités en ce qui concerne leurs bagages personnels que celles
 accordées aux experts d’autres organisations intergouvernementales.
@@ -406,13 +450,13 @@ accordées aux experts d’autres organisations intergouvernementales.
 2) Les Parties au Protocole ne sont pas tenues d’accorder les privilèges et immunités
 visés aux al. c), d) et e) du par. 1) à leurs ressortissants ou aux personnes résidant à
 titre permanent sur leur territoire.
-Art. 11
+Art. 12
 
 Notification aux Parties des noms des fonctionnaires et des experts
 
-Le Directeur de l'Organisation porte au moins une fois par an à la connaissance des
-Parties au Protocole les noms et nationalités des membres du personnel et des experts auxquels s’appliquent les dispositions des art. 7), 8) et 11).
-Art. 12
+Le Directeur général d’INMARSAT porte au moins une fois par an à la connaissance des Parties au Protocole les noms et nationalités des membres du personnel et
+des experts auxquels s’appliquent les dispositions des art. 7), 8) et 11).
+Art. 13
 
 Levée des privilèges et immunités
 
@@ -425,49 +469,55 @@ levés sans compromettre les buts pour lesquels ils ont été accordés, lesdite
 ont le droit et le devoir de lever ces privilèges et immunités:
 a)
 
-les Parties au Protocole pour ce qui est de leurs représentants;
+les Parties au Protocole pour ce qui est de leurs représentants et des représentants de leurs Signataires;
 
 b)
 
-l’Assemblée, convoquée si nécessaire en session extraordinaire, pour ce qui
-est de l’Organisation ou du Directeur de l’Organisation;
+le Conseil pour ce qui est du Directeur général d’INMARSAT;
 
 c)
 
-le Directeur de l’Organisation pour ce qui est des fonctionnaires et des experts;
+le Directeur général d’INMARSAT pour ce qui est des fonctionnaires et des
+experts;
 
-Art. 13
+d)
+
+l’Assemblée, convoquée, le cas échéant, en session extraordinaire, pour ce
+qui est d’INMARSAT.
+
+Art. 14
 
 Assistance aux personnes
 
 Les Parties au Protocole prennent toutes les mesures appropriées pour faciliter
 l’entrée, le séjour et le départ des représentants, des membres du personnel et des
 experts.
-
-7
-
-0.192.110.978.47
-Art. 14
-
-Organisations internationales
+Art. 15
 
 Respect des lois et règlements
 
-L'Organisation et toutes les personnes jouissant des privilèges et immunités en vertu
+INMARSAT et toutes les personnes jouissant des privilèges et immunités en vertu
 du présent Protocole, sans préjudice de ses autres dispositions, observent les lois et
 règlements des Parties au Protocole intéressées et coopèrent à tout moment avec
 leurs autorités compétentes afin d’assurer le respect de leurs lois et règlements.
-Art. 15
+
+8
+
+Privilèges et immunités d’INMARSAT
+
+Art. 16
+
+0.192.110.978.47
 
 Précautions
 
 Toute Partie au Protocole garde le droit de prendre toutes les précautions nécessaires
 dans l’intérêt de sa propre sécurité.
-Art. 16
+Art. 17
 
 Règlements des différends
 
-Tout différend entre des Parties au Protocole ou entre l'Organisation et une Partie au
+Tout différend entre des Parties au Protocole ou entre INMARSAT et une Partie au
 Protocole ayant trait à l’interprétation ou à l’application du Protocole est réglé par
 voie de négociation ou autre procédure agréée de règlement. Si le différend n’est pas
 réglé dans un délai de douze (12) mois, les Parties intéressées peuvent, d’un commun accord, soumettre ce différend pour décision à un tribunal composé de trois
@@ -477,13 +527,13 @@ arbitres n’arrivent pas à se mettre d’accord sur le choix du troisième dan
 deux mois à partir de la date à laquelle ils ont été nommés, le troisième arbitre est
 choisi par le Président de la Cour internationale de Justice. Le tribunal a ses propres
 règles de procédure; ses décisions sont sans appel et lient les Parties au différend.
-Art. 17
+Art. 18
 
 Accords complémentaires
 
-L'Organisation peut conclure avec toute Partie au Protocole des accords complémentaires destinés à donner effet aux dispositions du présent Protocole à l’égard de
-ladite Partie en vue d’assurer la bonne marche de l'Organisation.
-Art. 18
+INMARSAT peut conclure avec toute Partie au Protocole des accords complémentaires destinés à donner effet aux dispositions du présent Protocole à l’égard de
+ladite Partie en vue d’assurer la bonne marche d’INMARSAT.
+Art. 19
 
 Signature, ratification et adhésion
 
@@ -508,27 +558,24 @@ adhésion.
 dépôt de l’instrument approprié auprès du Dépositaire.
 4) Des réserves au présent Protocole peuvent être faites conformément au droit
 international.
-
-8
-
-Privilèges et immunités de l’Organisation internationale
-de télécommunications mobiles par satellites
-
-Art. 19
-
-0.192.110.978.47
+Art. 20
 
 Entrée en vigueur et durée du Protocole
 
 1) Le Protocole entre en vigueur le trentième jour suivant la date à laquelle dix
-Parties à la Convention ont satisfait aux dispositions de l’art. 18, par. 2).
+Parties à la Convention ont satisfait aux dispositions de l’art. 19, par. 2).
 2) Le présent Protocole cesse d’être en vigueur si la Convention cesse d’être en
 vigueur.
-Art. 20
+9
+
+0.192.110.978.47
+Art. 21
+
+Organisations internationales
 
 Entrée en vigueur et durée à l’égard des Etats
 
-1) Le présent Protocole prend effet, à l’égard des Etats qui ont satisfait aux dispositions de l’art. 18, par. 2), après qu’il est entré en vigueur, le trentième jour suivant la
+1) Le présent Protocole prend effet, à l’égard des Etats qui ont satisfait aux dispositions de l’art. 19, par. 2), après qu’il est entré en vigueur, le trentième jour suivant la
 date de la signature ou du dépôt d’un instrument auprès du Dépositaire par l’Etat
 intéressé.
 2) Toute Partie au Protocole peut dénoncer le présent Protocole en adressant une
@@ -537,11 +584,11 @@ la date à laquelle le Dépositaire a reçu la notification ou à l’expiration
 période plus longue qui peut être spécifiée dans le préavis.
 3) Toute Partie au Protocole cesse d’être Partie au Protocole à la date à laquelle elle
 cesse d’être Partie à la Convention.
-Art. 21
+Art. 22
 
 Dépositaire
 
-1) Le Directeur de l’Organisation est le Dépositaire du présent Protocole.
+1) Le Directeur général d’INMARSAT est le Dépositaire du présent Protocole.
 2) Le Dépositaire informe en particulier toutes les Parties à la Convention au plus
 tôt:
 a)
@@ -569,36 +616,30 @@ de toutes autres communications ayant trait au présent Protocole.
 copie certifiée conforme de l’original au Secrétariat de l’Organisation des Nations
 Unies pour enregistrement et publication, conformément à l’art. 102 de la Charte des
 Nations Unies2.
-Art. 22
+Art. 23
 
 Textes faisant foi
 
 Le présent Protocole est établi en un seul exemplaire en langues française, anglaise,
-espagnole et russe, tous les textes faisant également foi, et déposé auprès du Directeur de l'Organisation qui en adresse une copie certifiée conforme à toutes les Parties
-à la Convention.
+espagnole et russe, tous les textes faisant également foi, et déposé auprès du Directeur général d’INMARSAT qui en adresse une copie certifiée conforme à toutes les
+Parties à la Convention.
+
 2
+
+10
 
 RS 0.120
 
-9
-
 0.192.110.978.47
 
-Organisations internationales
+Privilèges et immunités d’INMARSAT
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leurs gouvernements
 respectifs, ont signé le présent Protocole.
 Fait à Londres ce premier décembre mil neuf cent quatre-vingt-un.
 (Suivent les signatures)
 
-10
-
-0.192.110.978.47
-
-Privilèges et immunités de l’Organisation internationale
-de télécommunications mobiles par satellites
-
-Champ d’application le 28 juin 20063
+Champ d'application le 28 juin 20063
 Etats parties
 
 Ratification
@@ -636,16 +677,6 @@ Islande
 Italie*
 Koweït
 Lettonie
-Libéria
-Monaco
-Norvège
-Oman
-Pays-Bas*
-Antilles néerlandaises
-Aruba
-Pologne
-Portugal*
-Qatar
 
 9 novembre
 14 mars
@@ -674,16 +705,6 @@ Qatar
 28 novembre
 25 mars
 17 novembre
-25 novembre
-8 avril
-19 avril
-18 août
-14 juin
-14 juin
-14 juin
-29 janvier
-17 octobre
-14 mai
 
 9 décembre
 13 avril
@@ -712,16 +733,6 @@ Qatar
 28 décembre
 24 avril
 17 décembre
-30 juillet
-8 mai
-30 juillet
-17 septembre
-30 juillet
-30 juillet
-30 juillet
-28 février
-16 novembre
-13 juin
 
 3
 
@@ -752,16 +763,6 @@ Qatar
 1988 A
 1986
 1997 A
-1982 A
-1999 A
-1982 Si
-1986
-1983 A
-1983
-1983
-1987 A
-1995
-1992 A
 
 1984
 1988
@@ -790,19 +791,9 @@ Qatar
 1988
 1986
 1997
-1983
-1999
-1983
-1986
-1983
-1983
-1983
-1987
-1995
-1992
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
 
 11
 
@@ -820,6 +811,16 @@ réserve de ratification
 
 Entrée en vigueur
 
+Libéria
+Monaco
+Norvège
+Oman
+Pays-Bas*
+Antilles néerlandaises
+Aruba
+Pologne
+Portugal*
+Qatar
 Roumanie
 Russie
 Sri Lanka
@@ -827,6 +828,16 @@ Suède
 Suisse*
 Ukraine
 
+25 novembre
+8 avril
+19 avril
+18 août
+14 juin
+14 juin
+14 juin
+29 janvier
+17 octobre
+14 mai
 8 avril
 27 mai
 27 avril
@@ -834,6 +845,16 @@ Ukraine
 23 avril
 27 mai
 
+30 juillet
+8 mai
+30 juillet
+17 septembre
+30 juillet
+30 juillet
+30 juillet
+28 février
+16 novembre
+13 juin
 8 mai
 30 juillet
 30 juillet
@@ -843,6 +864,16 @@ Ukraine
 
 *
 
+1982 A
+1999 A
+1982 Si
+1986
+1983 A
+1983
+1983
+1987 A
+1995
+1992 A
 1992 A
 1982 Si
 1982 Si
@@ -850,6 +881,16 @@ Ukraine
 1992 A
 1982 Si
 
+1983
+1999
+1983
+1986
+1983
+1983
+1983
+1987
+1995
+1992
 1992
 1983
 1983
@@ -859,9 +900,8 @@ Ukraine
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en anglais pourront être consultés à l’adresse du site Internet
-l’Organisation maritime internationale (OMI): http://www.imo.org/ ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
+RO. Les textes en anglais pourront être consultés à l’adresse du site Internet l’Organisation maritime internationale (OMI): http://www.imo.org/ ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 
 Réserves et déclarations
