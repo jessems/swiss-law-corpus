@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres États (LOC)"
 short: "LOC"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20040401-fr-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20060701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ Loi fédérale
 sur les Offices centraux de police
 criminelle de la Confédération
 
-360
+360.
 
 (LOC1)
-du 7 octobre 1994 (Etat le 22 juillet 2003)
+du 7 octobre 1994 (Etat le 20 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 64bis et 85, ch. 7, de la constitution2;3
@@ -75,7 +75,7 @@ FF 1994 I 1125
 
 1
 
-360
+360.
 
 Coordination et prestation de service de la police
 
@@ -171,7 +171,7 @@ Offices centraux de police criminelle
 
 Art. 5
 
-360
+360.
 
 Agents de liaison
 
@@ -186,6 +186,7 @@ et de certains Etats tiers.
 enquêtes concernant des crimes et des délits pour lesquels la Suisse peut accorder
 l’entraide judiciaire.
 3 Le Conseil fédéral définit la mission des agents de liaison d’entente avec l’Etat de
+
 résidence.
 4 Le Conseil fédéral est habilité à convenir avec les autorités étrangères compétentes
 
@@ -239,7 +240,7 @@ faveur de la Confédération dans les domaines du crime organisé et de la crimi
 
 3
 
-360
+360.
 
 Coordination et prestation de service de la police
 
@@ -255,9 +256,9 @@ soupçons précis, ainsi que l’ouverture et le classement d’enquêtes relati
 affaires qui impliquent des organisations criminelles ou à l’une des infractions visées
 à l’art. 340bis du code pénal, pour lesquelles le procureur général de la Confédération
 peut ouvrir une enquête.11
-2 L’office central informe les autorités de poursuite pénale de la Confédération et des
+2 L’office central informe les autorités de poursuite pénale de la Confédération et
 
-cantons de tous les faits relatifs aux enquêtes annoncées.
+des cantons de tous les faits relatifs aux enquêtes annoncées.
 
 Section 3:
 Office central de lutte contre le trafic illicite des stupéfiants
@@ -270,9 +271,10 @@ Tâches
 de la Confédération, des cantons et des autres Etats dans la prévention et la lutte
 contre le trafic illicite des stupéfiants.
 2 Il peut être chargé dans le cadre de l’exécution de demandes d’entraide judiciaire
+
 avec recherche de preuves conformément aux dispositions de la loi fédérale du
 15 juin 1934 sur la procédure pénale12.
-3 ... 13
+3 ...13
 
 Art. 10
 
@@ -311,7 +313,7 @@ Art. 11
 
 Systèmes de traitement des données
 
-360
+360.
 
 1 Les Offices centraux de police criminelle de la Confédération gèrent un système
 
@@ -322,14 +324,12 @@ système, les données sont répertoriées en fonction de différentes catégori
 sens de la loi fédérale du 19 juin 199216 sur la protection des données (LPD) peuvent
 être exploitées, à condition et aussi longtemps qu’ils s’avèrent nécessaires à
 l’exécution des tâches incombant à celui-ci.
-3 Dans
+3 Dans le système de traitement des données, les informations recueillies avant
 
-le système de traitement des données, les informations recueillies avant
 l’ouverture d’une enquête de police judiciaire et les données de la police judiciaire
 de la Confédération et des cantons doivent être exploitées séparément. Ce système
 de traitement des données doit être géré séparément des autres systèmes de la police
 et de l’administration.
-
 4 Le traitement par l’office central de données personnelles résultant d’enquêtes
 
 pénales en cours est régi par le droit fédéral sur la protection des données.
@@ -375,7 +375,7 @@ RS 235.1
 
 5
 
-360
+360.
 
 Coordination et prestation de service de la police
 
@@ -394,24 +394,44 @@ de renseignements
 
 si cela est nécessaire pour ne pas compromettre l’aboutissement de la procédure
 pénale. Si des données sont recueillies à l’insu de la personne concernée, celle-ci
-doit en être informée ultérieurement, pour autant que ne s’y opposent pas des intérêts
-importants liés à la poursuite pénale et que cela n’entraîne pas un volume de travail
-excessif.
-2 Toute personne peut exiger du préposé fédéral à la protection des données qu’il
+doit en être informée ultérieurement, pour autant que ne s’y opposent pas des intérêts importants liés à la poursuite pénale et que cela n’entraîne pas un volume de
+travail excessif.
+2 Toute personne peut exiger du Préposé fédéral à la protection des données et à la
 
-vérifie si des données la concernant sont traitées conformément au droit par un
-office central. Le préposé fédéral à la protection des données communique au requérant une réponse au libellé, toujours identique, selon laquelle aucune donnée le concernant n’a été traitée illégalement, ou qu’il a adressé à l’office central la recommandation de remédier à une erreur commise dans le traitement des données.
+transparence17 qu’il vérifie si des données la concernant sont traitées conformément
+au droit par un office central. Le Préposé fédéral à la protection des données et à la
+transparence communique au requérant une réponse au libellé, toujours identique,
+selon laquelle aucune donnée le concernant n’a été traitée illégalement, ou qu’il a
+adressé à l’office central la recommandation de remédier à une erreur commise dans
+le traitement des données.
 3 Il ne peut être fait usage d’aucune voie de droit envers cette communication. La
 
-personne concernée peut cependant exiger que la Commission fédérale de la protection des données examine la communication du préposé fédéral à la protection des
-données ou les modalités d’exécution de la recommandation qu’il a émises. La
-Commission fédérale de la protection des données communique à la personne concernée une réponse au libellé toujours identique selon laquelle l’examen a eu lieu
-conformément au sens de la requête.
+personne concernée peut cependant exiger que la Commission fédérale de la protection des données et de la transparence18 examine la communication du Préposé
+fédéral à la protection des données et à la transparence ou les modalités d’exécution
+de la recommandation qu’il a émises. La Commission fédérale de la protection des
+données et de la transparence communique à la personne concernée une réponse au
+libellé toujours identique selon laquelle l’examen a eu lieu conformément au sens de
+la requête.
 4 Les personnes recensées ayant déposé une demande de renseignements sont ren-
 
 seignées dès lors que les intérêts liés à la procédure pénale n’exigent plus le secret,
 au plus tard lors de l’expiration de l’obligation de conserver les données, conformément à la loi sur la protection des données, pour autant que cela n’entraîne pas un
 volume de travail excessif.
+
+17
+
+18
+
+6
+
+Nouvelle dénomination selon le ch. 5 de l’annexe à la loi du 17 déc. 2004 sur la
+transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de
+cette modification dans tout le présent texte.
+Nouvelle dénomination selon le ch. 5 de l’annexe à la loi du 17 déc. 2004 sur la
+transparence, en vigueur depuis le 1er juillet 2006 (RS 152.3). Il a été tenu compte de
+cette modification dans tout le présent texte.
+
+Offices centraux de police criminelle
 
 Section 5
 
@@ -421,10 +441,9 @@ Art. 15
 
 Dispositions d’exécution
 
+360.
+
 Le Conseil fédéral règle par voie d’ordonnance:
-
-6
-
 a.
 
 les modalités de traitement des données par les offices centraux ainsi que la
@@ -439,26 +458,22 @@ c.
 
 la durée de l’archivage des données, le contrôle et les modalités de la protection des données.
 
-Offices centraux de police criminelle
-
 Art. 16
-
-360
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 mars 199517
+Date de l’entrée en vigueur: 15 mars 199519
 
-17
+19
 
 ACF du 22 fév. 1995 (RO 1995 880)
 
 7
 
-360
+360.
 
 8
 
