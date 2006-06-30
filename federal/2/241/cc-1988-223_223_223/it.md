@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
 title: "Legge federale del 19 dicembre 1986 contro la concorrenza sleale (LCSl)"
 short: "LCSl"
 lang: "it"
-version: "2003-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20030101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20030101-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/223_223_223/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-223_223_223-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ contro la concorrenza sleale
 241
 
 (LCSI)
-del 19 dicembre 1986 (Stato 10 dicembre 2002)
+del 19 dicembre 1986 (Stato 20 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 31bis capoverso 2, 31sexies, 64 e 64bis della Costituzione federale1;2
@@ -34,8 +34,8 @@ Art. 2
 
 Principio
 
-È sleale e illecito qualsiasi comportamento o pratica d’affari ingannevole, o altrimenti lesivo delle norme della buona fede, che influisce sui rapporti tra concorrenti
-o tra fornitori e clienti.
+È sleale e illecito qualsiasi comportamento o pratica d’affari ingannevole, o altrimenti lesivo delle norme della buona fede, che influisce sui rapporti tra concorrenti o
+tra fornitori e clienti.
 Art. 3
 
 Metodi sleali di pubblicità e di vendita e altri comportamenti illeciti
@@ -46,21 +46,15 @@ a.
 denigra altri, le sue merci, le sue opere, le sue prestazioni, i suoi prezzi o le
 sue relazioni d’affari con affermazioni inesatte, fallaci o inutilmente lesive;
 
-b.4 dà indicazioni inesatte o fallaci su se stesso, la propria ditta, la designazione
-della propria impresa, le proprie merci, opere, prestazioni o i loro prezzi, le
-
 RU 1988 223
 1
 [CS 1 3; RU 1981 1244]. Queste disposizioni corrispondono agli art. 95, 97, 122 e 123
 della Cost. federale del 18 apr. 1999 (RS 101).
 2
-Nuovo testo giusta il n. 14 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen.
-2001 (RS 272).
+Nuovo testo giusta il n. 14 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
+1° gen. 2001 (RS 272).
 3
-FF 1983 III 985
-4
-Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 1995 (RU 1995
-4086 4087; FF 1994 III 403).
+FF 1983 II 985
 
 1
 
@@ -68,6 +62,8 @@ Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 199
 
 Concorrenza sleale
 
+b.4 dà indicazioni inesatte o fallaci su se stesso, la propria ditta, la designazione
+della propria impresa, le proprie merci, opere, prestazioni o i loro prezzi, le
 proprie scorte, i propri metodi di vendita o le proprie relazioni d’affari
 oppure, con tali indicazioni, favorisce terzi nella concorrenza;
 c.
@@ -120,33 +116,31 @@ credito e il tasso annuo effettivo;
 m.7 offre o conclude, nell’ambito di un’attività d’affari, un contratto di credito al
 consumo o una vendita a rate anticipate, utilizzando moduli contrattuali che
 contengono indicazioni incomplete o inesatte sull’oggetto del contratto, il
-prezzo, le condizioni di pagamento, la durata del contratto, il diritto di
-revoca o di disdetta del cliente o sul diritto di costui al pagamento anticipato
-del debito residuo;
-n.8 omette, in pubblici annunci concernenti un credito al consumo (lett. k) o un
-credito al consumo volto a finanziare beni e servizi (lett. l), di segnalare che
+prezzo, le condizioni di pagamento, la durata del contratto, il diritto di revoca o di disdetta del cliente o sul diritto di costui al pagamento anticipato del
+debito residuo;
+4
 5
 6
 7
-8
 
 2
 
-Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in
-vigore dal 1° gen. 2003 (RS 221.214.1).
-Nuovo testo giusta il n. II 2 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in
-vigore dal 1° gen. 2003 (RS 221.214.1).
-Nuovo testo giusta il n. II 2 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in
-vigore dal 1° gen. 2003 (RS 221.214.1).
-Introdotta dal n. II 2 dell'all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore
-dal 1° gen. 2003 (RS 221.214.1).
+Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 1995
+(RU 1995 4086 4087; FF 1994 III 403).
+Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo,
+in vigore dal 1° gen. 2003 (RS 221.214.1).
+Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo,
+in vigore dal 1° gen. 2003 (RS 221.214.1).
+Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo,
+in vigore dal 1° gen. 2003 (RS 221.214.1).
 
 Concorrenza sleale – LF
 
 241
 
-la concessione del credito al consumo è vietata se causa un eccessivo
-indebitamento del consumatore.
+n.8 omette, in pubblici annunci concernenti un credito al consumo (lett. k) o un
+credito al consumo volto a finanziare beni e servizi (lett. l), di segnalare che
+la concessione del credito al consumo è vietata se causa un eccessivo indebitamento del consumatore.
 Art. 4
 
 Incitamento a violare o a rescindere un contratto
@@ -158,19 +152,63 @@ incita il cliente a rescindere un contratto per stipularne uno con lui;
 
 b.
 
-cerca di procurare un profitto a se stesso o ad altri concedendo od offrendo a
-lavoratori, mandatari o altri ausiliari di un terzo vantaggi cui essi non hanno
-diritto ed idonei ad indurre queste persone a violazioni dei loro doveri nell’ambito delle loro incombenze di servizio o d’affari;
+...9
 
 c.
 
 induce lavoratori, mandatari o altri ausiliari a rivelare o a spiare segreti di
 fabbrica o d’affari del loro datore di lavoro o del loro mandante;
 
-d.9 incita il compratore o creditato che ha concluso una vendita a rate anticipate
+d.10 incita il compratore o creditato che ha concluso una vendita a rate anticipate
 o un contratto di credito al consumo, a revocare il contratto oppure il compratore che ha concluso una vendita a rate anticipate, a disdirla, per stipulare
 il contratto con lui.
+Art. 4a11
+
+Corruzione attiva e passiva
+
+1 Agisce in modo sleale chiunque:
+
+a.
+
+offre, promette o procura un indebito vantaggio a un lavoratore, a un associato, a un mandatario o a un altro ausiliario di un terzo nel settore privato, a
+favore di lui o di terzi, per indurlo a commettere un atto o un’omissione in
+relazione con le sue attività di servizio o d’affari e contrastante coi doveri
+d’ufficio o sottostante al suo potere d’apprezzamento;
+
+b.
+
+in qualità di lavoratore, associato, mandatario o altro ausiliario di un terzo
+nel settore privato si fa promettere o accetta, per sé o per terzi, un indebito
+vantaggio per commettere un atto o un’omissione in relazione con le sue
+attività di servizio o d’affari e contrastante coi doveri d’ufficio o sottostante
+al suo potere d’apprezzamento.
+
+2 Non sono indebiti i vantaggi accettati contrattualmente dal terzo né quelli di esigua
+entità usuali nelle relazioni sociali.
+
+8
+9
+
+10
+11
+
+Introdotta dal n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in vigore
+dal 1° gen. 2003 (RS 221.214.1).
+Abrogata dal n. 1 dall'art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto
+svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot.
+aggiuntivo, con effetto dal 1° lug. 2006 (RU 2006 2371 2374; FF 2004 6189).
+Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo,
+in vigore dal 1° gen. 2003 (RS 221.214.1).
+Introdotto dal n. 1 dall'art. 2 del DF del 7 ott. 2005 che approva e traspone nel diritto
+svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot.
+aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371 2374; FF 2004 6189).
+
+3
+
+241
 Art. 5
+
+Concorrenza sleale
 
 Sfruttamento di una prestazione d’altri
 
@@ -196,8 +234,7 @@ Art. 6
 Violazione di segreti di fabbrica e di affari
 
 Agisce in modo sleale, segnatamente, chiunque sfrutta o comunica ad altri segreti di
-fabbrica o di affari che ha spiato o di cui è venuto a conoscenza in altro modo
-illecito.
+fabbrica o di affari che ha spiato o di cui è venuto a conoscenza in altro modo illecito.
 Art. 7
 
 Inosservanza di condizioni di lavoro
@@ -205,19 +242,7 @@ Inosservanza di condizioni di lavoro
 Agisce in modo sleale, segnatamente, chiunque non rispetta condizioni di lavoro
 imposte anche al concorrente da norme giuridiche o per contratto o conformi agli usi
 professionali o locali.
-
-9
-
-Nuovo testo giusta il n. II 2 dell’all. 2 alla LF del 23 mar. 2001 sul credito al consumo, in
-vigore dal 1° gen. 2003 (RS 221.214.1).
-
-3
-
-241
-
 Art. 8
-
-Concorrenza sleale
 
 Utilizzazione di condizioni commerciali abusive
 
@@ -238,9 +263,13 @@ Art. 9
 
 Principio
 
-1 Chi è leso o minacciato da concorrenza sleale nella clientela, nel credito, nella re-
+1 Chi è leso o minacciato da concorrenza sleale nella clientela, nel credito, nella
 
-putazione professionale, negli affari o in genere negli interessi economici può domandare al giudice:
+reputazione professionale, negli affari o in genere negli interessi economici può
+domandare al giudice:
+
+4
+
 a.
 
 di proibire una lesione imminente;
@@ -253,41 +282,37 @@ c.
 
 di accertare l’illiceità di una lesione che continua a produrre effetti molesti.
 
+Concorrenza sleale – LF
+
+241
+
 2 Può in particolare chiedere che una rettificazione o la sentenza sia comunicata a
 
 terzi o pubblicata.
-3 Può inoltre, giusta il Codice delle obbligazioni10, proporre azioni di risarcimento
+3 Può inoltre, giusta il Codice delle obbligazioni12, proporre azioni di risarcimento
 
 del danno, di riparazione morale e di consegna dell’utile conformemente alle disposizioni sulla gestione d’affari senza mandato.
 Art. 10
 
-Azioni di clienti, di organizzazioni e della Confederazione11
+Azioni di clienti, di organizzazioni e della Confederazione13
 
 1 Le azioni previste nell’articolo 9 possono pure essere proposte da clienti minacciati
+
 o lesi da concorrenza sleale nei loro interessi economici.
 2 Le azioni previste nell’articolo 9 capoversi 1 e 2 possono inoltre essere proposte
 
-da:12
+da:14
 a.
 
-associazioni professionali ed economiche autorizzate dai loro statuti a
-difendere gli interessi economici dei loro membri;
+associazioni professionali ed economiche autorizzate dai loro statuti a difendere gli interessi economici dei loro membri;
 
 b.
 
 organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori;
 
-c.13 la Confederazione, se essa ritiene necessario proteggere la reputazione della
-Svizzera all’estero e se le persone che hanno la legittimazione attiva
-risiedono all’estero.
-
-4
-
-Concorrenza sleale – LF
-
+c.15 la Confederazione, se essa ritiene necessario proteggere la reputazione della
+Svizzera all’estero e se le persone che hanno la legittimazione attiva risiedono all’estero.
 Art. 11
-
-241
 
 Azioni contro il datore di lavoro
 
@@ -297,13 +322,40 @@ nell’esercizio delle sue incombenze di servizio o d’affari, le azioni previs
 Sezione 3: Disposizioni di procedura
 Art. 12
 
-Connessione14
+Connessione16
 
-1 ...15
-2 Se è connessa con una controversia civile fondata su una legge federale che prevede un’istanza cantonale unica o altri fori, l’azione civile per concorrenza sleale può
-anche essere proposta in questa istanza o a questi fori. Se è prevista un’istanza
-cantonale unica, il ricorso per riforma al Tribunale federale è ammesso senza riguardo al valore litigioso.
+1 ...17
+2 Se è connessa con una controversia civile fondata su una legge federale che preve-
 
+de un’istanza cantonale unica o altri fori, l’azione civile per concorrenza sleale può
+anche essere proposta in questa istanza o a questi fori. Se è prevista un’istanza can-
+
+12
+13
+14
+15
+16
+17
+
+RS 220
+Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° ago. 1992
+(RU 1992 1514 1515; FF 1992 I 312).
+Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° ago. 1992
+(RU 1992 1514 1515; FF 1992 I 312).
+Introdotto dal n. I della LF del 20 mar. 1992, in vigore dal 1° ago. 1992
+(RU 1992 1514 1515; FF 1992 I 312).
+Nuovo testo giusta il n. 14 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
+1° gen. 2001 (RS 272).
+Abrogato dal n. 14 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
+
+5
+
+241
+
+Concorrenza sleale
+
+tonale unica, il ricorso per riforma al Tribunale federale è ammesso senza riguardo al
+valore litigioso.
 Art. 13
 
 Procedura di conciliazione o procedura giudiziaria semplice e rapida
@@ -312,53 +364,29 @@ Per le controversie concernenti la concorrenza sleale i Cantoni prevedono, fino 
 valore litigioso fissato dal Consiglio federale, una procedura di conciliazione o una
 procedura giudiziaria semplice e rapida. Questa procedura è applicabile anche alle
 controversie senza un valore litigioso.
-Art. 13a16 Inversione dell’onere della prova
-1 Il giudice può esigere dall’inserzionista la prova dell’esattezza materiale delle allegazioni di fatto contenute nella pubblicità se, tenuto conto degli interessi legittimi
-dell’inserzionista e di ogni altra parte nel procedimento, tale esigenza sembra
-appropriata nel singolo caso.
+Art. 13a18
+
+Inversione dell’onere della prova
+
+1 Il giudice può esigere dall’inserzionista la prova dell’esattezza materiale delle alle-
+
+gazioni di fatto contenute nella pubblicità se, tenuto conto degli interessi legittimi
+dell’inserzionista e di ogni altra parte nel procedimento, tale esigenza sembra appropriata nel singolo caso.
 2 Il giudice può considerare inesatte le allegazioni di fatto se le prove richieste non
 
 sono prodotte oppure sono valutate insufficienti.
-
-10
-11
-12
-13
-14
-15
-16
-
-RS 220
-Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° ago. 1992 (RU 1992
-1514 1515; FF 1992 I 312).
-Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° ago. 1992 (RU 1992
-1514 1515; FF 1992 I 312).
-Introdotto dal n. I della LF del 20 mar. 1992, in vigore dal 1° ago. 1992 (RU 1992 1514
-1515; FF 1992 I 312).
-Nuovo testo giusta il n. 14 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen.
-2001 (RS 272).
-Abrogato dal n. 14 dell’all. alla L del 24 mar. 2000 sul foro (RS 272).
-Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1994 375
-376; FF 1993 I 609).
-
-5
-
-241
-
-Concorrenza sleale
-
 Art. 14
 
 Provvedimenti cautelari
 
-Gli articoli 28c a 28f del Codice civile svizzero17 si applicano per analogia ai provvedimenti cautelari.
+Gli articoli 28c a 28f del Codice civile svizzero19 si applicano per analogia ai provvedimenti cautelari.
 Art. 15
 
 Tutela dei segreti di fabbrica e di affari
 
 1 Nelle controversie di cui all’articolo 3 lettera f e nel caso dell’articolo 13a, devono
 
-essere tutelati i segreti di fabbrica e di affari delle parti.18
+essere tutelati i segreti di fabbrica e di affari delle parti.20
 2 I mezzi probatori atti a rivelare tali segreti possono essere resi accessibili alla con-
 
 troparte soltanto per quanto compatibile con la tutela del segreto.
@@ -374,10 +402,27 @@ Obbligo d’indicare i prezzi
 tivamente, salve le eccezioni previste dal Consiglio federale. Eccezioni sono in
 particolare ammissibili per motivi tecnici o di sicurezza. Lo stesso obbligo sussiste
 per le prestazioni di servizi designate dal Consiglio federale.
+
+18
+19
+20
+
+6
+
+Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994
+(RU 1994 375 376; FF 1993 I 609).
+RS 210
+Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994
+(RU 1994 375 376; FF 1993 I 609).
+
+Concorrenza sleale – LF
+
+241
+
 2 Il Consiglio federale disciplina l’indicazione dei prezzi e delle mance.
 3 Ai beni e servizi misurabili sono inoltre applicabili le disposizioni dell’articolo 11
-della legge federale del 9 giugno 197719 sulla metrologia.
 
+della legge federale del 9 giugno 197721 sulla metrologia.
 Art. 17
 
 Indicazione dei prezzi nella pubblicità
@@ -405,26 +450,9 @@ Art. 19
 
 Obbligo d’informare
 
-1 Gli
+1 Gli organi competenti dei Cantoni possono chiedere informazioni e esigere docu-
 
-organi competenti dei Cantoni possono chiedere informazioni e esigere
-documenti in quanto necessario per l’accertamento dei fatti.
-
-17
-18
-19
-
-6
-
-RS 210
-Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994
-(RU 1994 375 376; FF 1993 I 609).
-RS 941.20
-
-Concorrenza sleale – LF
-
-241
-
+menti in quanto necessario per l’accertamento dei fatti.
 2 Sottostanno all’obbligo d’informare:
 
 a.
@@ -434,8 +462,7 @@ fanno commercio o le acquistano;
 
 b.
 
-le persone e le ditte che offrono servizi, li forniscono, li procurano o ne
-fanno uso;
+le persone e le ditte che offrono servizi, li forniscono, li procurano o ne fanno uso;
 
 c.
 
@@ -443,11 +470,13 @@ le organizzazioni dell’economia;
 
 d.
 
-le organizzazioni d’importanza nazionale o regionale che per statuto si
-dedicano alla protezione dei consumatori.
+le organizzazioni d’importanza nazionale o regionale che per statuto si dedicano alla protezione dei consumatori.
 
-3 L’obbligo d’informare decade se la deposizione può essere rifiutata giusta
-l’articolo 42 della legge di procedura civile federale20.
+3 L’obbligo
+
+d’informare decade se la deposizione può essere rifiutata giusta
+l’articolo 42 della legge del 4 dicembre 194722 di procedura civile federale.
+
 4 Rimangono salve le disposizioni cantonali di procedura amministrativa e penale.
 
 Art. 20
@@ -457,26 +486,38 @@ Esecuzione
 1 L’esecuzione compete ai Cantoni, l’alta vigilanza alla Confederazione.
 2 Il Consiglio federale emana le disposizioni esecutive.
 
-Sezione 2: Liquidazioni e operazioni analoghe
-Art. 21 e 2221
+21
+22
 
-Capitolo 4: Disposizioni penali
-Art. 23
+RS 941.20
+RS 273
+
+7
+
+241
 
 Concorrenza sleale
 
-Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli
-articoli 3, 4, 5 o 6 è punito, a querela di parte, con la detenzione o con la multa fino
-a 100 000 franchi. Può sporgere querela chiunque è legittimato all’azione civile
-secondo gli articoli 9 e 10.
+Sezione 2: Liquidazioni e operazioni analoghe
+Art. 21 e 2223
+
+Capitolo 4: Disposizioni penali
+Art. 2324
+
+Concorrenza sleale
+
+1 Chiunque, intenzionalmente, si rende colpevole di concorrenza sleale ai sensi degli
+
+articoli 3, 4, 4a, 5 o 6 è punito, a querela di parte, con la detenzione o con la multa
+fino a 100 000 franchi.
+2 Può sporgere querela chiunque è legittimato all’azione civile secondo gli articoli 9
+
+e 10.
 Art. 24
 
 Violazione dell’obbligo d’indicare i prezzi al consumatore
 
 1 Chiunque, intenzionalmente,
-
-20
-21
 
 a.
 
@@ -491,19 +532,10 @@ c.
 
 indica prezzi in modo fallace (art. 18);
 
-RS 273
-Abrogati dal n. I della LF del 24 mar. 1995 (RU 1995 4086; FF 1994 III 403).
-
-7
-
-241
-
-Concorrenza sleale
-
 d.
 
-disattende l’obbligo di informare in materia d’indicazione dei prezzi (art.
-19);
+disattende l’obbligo di informare in materia d’indicazione dei prezzi
+(art. 19);
 
 e.
 
@@ -513,14 +545,34 @@ all’indicazione dei prezzi (art. 16 e 20),
 è punito con l’arresto o con la multa fino a 20 000 franchi.
 2 Se l’autore ha agito per negligenza, la pena è della multa.
 
-Art. 2522
+Art. 2525
 Art. 26
 
 Infrazioni commesse nell’azienda
 
 Alle infrazioni commesse nell’azienda da mandatari e simili si applicano gli articoli
-6 e 7 della legge federale sul diritto penale amministrativo23.
+6 e 7 della legge federale del 22 marzo 197426 sul diritto penale amministrativo.
+
+23
+24
+
+25
+26
+
+8
+
+Abrogati dal n. I della LF del 24 mar. 1995 (RU 1995 4086; FF 1994 III 403).
+Nuovo testo giusta il n. 1 dall'art. 2 del DF del 7 ott. 2005 che approva e traspone nel
+diritto svizzero la Conv. penale del Consiglio d’Europa sulla corruzione e il relativo Prot.
+aggiuntivo, in vigore dal 1° lug. 2006 (RU 2006 2371 2374; FF 2004 6189).
+Abrogato dal n. I della LF del 24 mar. 1995 (RU 1995 4086; FF 1994 III 403).
+RS 313.0
+
+Concorrenza sleale – LF
+
 Art. 27
+
+241
 
 Perseguimento penale
 
@@ -530,15 +582,14 @@ Perseguimento penale
 autorità cantonali comunicano al Ministero pubblico della Confederazione,
 all’attenzione del Dipartimento federale dell’economia pubblica, in copia integrale,
 immediatamente e gratuitamente tutte le sentenze, tutti i decreti penali e tutte le
-decisioni di non doversi procedere in materia di indicazione dei prezzi ai
-consumatori.24
+decisioni di non doversi procedere in materia di indicazione dei prezzi ai consumatori.27
 
 Capitolo 5: Disposizioni finali
 Art. 28
 
 Diritto previgente: abrogazione
 
-La legge federale del 30 settembre 194325 sulla concorrenza sleale è abrogata.
+La legge federale del 30 settembre 194328 sulla concorrenza sleale è abrogata.
 Art. 29
 
 Referendum ed entrata in vigore
@@ -546,19 +597,21 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 198826
+Data dell’entrata in vigore: 1° marzo 198829
 
-22
-23
-24
-25
-26
+27
+28
+29
 
-8
-
-Abrogato dal n. I della LF del 24 mar. 1995 (RU 1995 4086; FF 1994 III 403).
-RS 313.0
-Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 1995 (RU 1995
-4086 4087; FF 1994 III 403).
+Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° nov. 1995
+(RU 1995 4086 4087; FF 1994 III 403).
 [CS 2 935; RU 1962 1085 art. 2 , 1970 308, 1978 2057]
-DCF del 14 dic. 1987 (RU 1988 231)
+DCF del 14 dic. 1987 (RU 1988 231).
+
+9
+
+241
+
+10
+
+Concorrenza sleale
