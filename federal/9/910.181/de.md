@@ -4,15 +4,15 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20060101-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 910.181
 Verordnung des EVD
 über die biologische Landwirtschaft
-vom 22. September 1997 (Stand am 13. Dezember 2005)
+vom 22. September 1997 (Stand am 27. Juni 2006)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 11 Absatz 2, 13 Absatz 3bis, 18 Absatz 1 Buchstaben b–d, 23,
@@ -53,8 +53,8 @@ Fassung gemäss Ziff. I der V des EVD vom 26. Nov. 2003, in Kraft seit 1. Jan. 2
 Fassung gemäss Ziff. I der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4292).
 4
-Eingefügt durch Ziff. I der V des EVD, im Einvernehmen mit dem EDI, vom
-7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 228).
+Eingefügt durch Ziff. I der V des EVD, im Einvernehmen mit dem EDI,
+vom 7. Nov. 2001, in Kraft seit 1. Jan. 2002 (AS 2002 228).
 5
 Fassung gemäss Ziff. I der V des EVD vom 25. Nov. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 4292).
@@ -748,7 +748,7 @@ Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
 12
 
-Ursprünglich Art. 5
+Ursprünglich Art. 5.
 
 Biologische Landwirtschaft – V des EVD
 
@@ -942,9 +942,9 @@ Industriekalk aus der Zuckerproduktion (Ricokalk)*
 
 27
 
-Bereinigt gemäss Ziff. I der V des EVD vom 7. Dez. 1998 (AS 1999 292), I Abs. 1 der V
-des EVD vom 14. Dez. 2000 (AS 2001 252), Art. 9 der Düngerbuch-Verordnung des
-EVD vom 28. Febr. 2001(SR 916.171.1) und Ziff. I der V des EVD vom 13. März 2001
+Bereinigt gemäss Ziff. I der V des EVD vom 7. Dez. 1998 (AS 1999 292), I Abs. 1 der
+V des EVD vom 14. Dez. 2000 (AS 2001 252), Art. 9 der Düngerbuch-Verordnung des
+EVD vom 28. Febr. 2001 (SR 916.171.1) und Ziff. I der V des EVD vom 13. März 2001
 (AS 2001 1322).
 Die Bestimmungen der Stoffverordnung vom 9. Juni 1986 (SR 814.013), der DüngerVerordnung vom 10. Jan. 2001 (SR 916.171) und der Düngerbuch-Verordnung vom
 28. Febr. 2001 (SR 916.171.1) bleiben vorbehalten.
@@ -1009,9 +1009,9 @@ Guano*
 
 16
 
-910.181
-
 Biologische Landwirtschaft – V des EVD
+
+910.181
 
 Bezeichnung
 
@@ -1050,31 +1050,26 @@ Produkte und Nebenprodukte pflanzlichen Ursprungs wie z. B.:
 Schlempe und Schlempeextrakt
 Algen und Algenerzeugnisse*
 
-Rindenkompost
-
 Maximale Konzentration in mg/kg
 Trockensubstanz von Chrom (VI): 0**
 
 Schweizer Herkunft, keine Ammoniakschlempe
 Ausschliesslich und auf direktem Weg
 gewonnen durch:
-a.
+a. physikalische Behandlung, einschl.
+Trocknen, Gefrieren und Mahlen; oder
+b. Extraktion mit Wasser oder sauren
+und/oder alkalischen wässrigen
+Lösungen; oder
 
-physikalische Behandlung,
-einschl. Trocknen, Gefrieren und
-Mahlen; oder
-
-b.
-
-Extraktion mit Wasser oder
-sauren und/oder alkalischen
-wässrigen Lösungen; oder
+Rindenkompost
 
 c. Fermentation.
 Von Holz, das nicht chemisch behandelt
 wurde.
 Von Holz, das nicht chemisch behandelt
 wurde.
+
 17
 
 910.181
@@ -1150,7 +1145,8 @@ kompostierter Stallmist
 Flüssige tierische Exkremente
 Verwendung nach kontrollierter
 (Gülle, Jauche)
-Fermentation und/oder geeigneter Verdünnung.
+Fermentation und/oder geeigneter
+Verdünnung.
 Weitere Erzeugnisse landwirtschaft- Aus Biobetrieben.
 lichen Ursprungs (z.B. Stroh)
 Torf, Holz
@@ -1389,8 +1385,8 @@ werden.
 
 22
 
-[AS 2002 1201, 2004 1843 3039, 2005 1065]. Siehe heute die V vom 23. Nov. 2005
-(SR 817.022.31).
+[AS 2002 1201, 2004 1843 3039, 2005 1065. AS 2005 6191 Art. 7]. Siehe heute die V
+vom 23. Nov. 2005 (SR 817.022.31).
 
 910.181
 
@@ -1586,10 +1582,10 @@ Saflorblüten (Cartamus tinctoris)
 
 31
 
-[AS 1995 1491, 1996 1211, 1997 292 1145 1198 Art. 24, 1998 108, 1999 303 Ziff. I 8
-1848, 2002 573, 2003 4915 Ziff. II, 2004 457 3035 3065 Ziff. II 1, 2005 1057 1063 2695
-Ziff. II 15. AS 2005 5451 Anhang 2 Ziff. I 1]. Siehe heute die Lebensmittel- und
-Gebrauchsgegenständeverordnung vom 23. Nov. 2005 (SR 817.02).
+[AS 1995 1491, 1996 1211, 1997 292 1145 1198 Art. 24, 1998 108,
+1999 303 Ziff. I 8 1848, 2002 573, 2003 4915 Ziff. II, 2004 457 3035 3065 Ziff. II 1,
+2005 1057 1063 2695 Ziff. II 15. AS 2005 5451 Anhang 2 Ziff. I 1]. Siehe heute die
+Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005 (SR 817.02).
 Siehe heute die Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. Nov. 2005
 (SR 817.02).
 
@@ -1697,7 +1693,8 @@ Bereinigt gemäss Ziff. I der V des EVD vom 13. März 2001 (AS 2001 1322), Ziff.
 V des EVD, im Einvernehmen mit dem EDI, vom 7. Nov. 2001 (AS 2002 228), Ziff. II
 Abs. 2 der V des EVD vom 25. Nov. 2002 (AS 2002 4292), Ziff. I der V des EVD vom
 18. Juni 2003 (AS 2003 1854), Ziff. II Abs. 1 der V des EVD vom 26. Nov. 2003
-(AS 2003 5357) und vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4895).
+(AS 2003 5357), vom 10. Nov. 2004 (AS 2004 4895) und Ziff. I der V des EVD vom
+9. Juni 2006 (AS 2006 2491).
 
 27
 
@@ -1713,7 +1710,7 @@ Zertifizierungsstellen:
 Agriculture, Fisheries and Forestry)
 – Bio-dynamic Research Institute (BDRI)
 – Organic Food Chain Pty Ltd (OFC)
-– Organic Herb Growers of Australia Inc. (OHGA)
+– Organic Growers of Australia Inc. (OGA)
 – National Association of Sustainable Agriculture, Australia (NASAA)
 
 4.
@@ -1743,7 +1740,7 @@ Kontrollbescheinigungserteilende Stelle: Ministerio de Agricultura y Ganaderia
 
 5.
 
-Befristung der Aufnahme: Bis zum 30. Juni 2006.
+Befristung der Aufnahme: Bis zum 30. Juni 2011.
 
 EU-Mitgliedstaaten
 
@@ -1755,7 +1752,7 @@ Produkte:
 a. Nicht verarbeitete pflanzliche und tierische Agrarerzeugnisse sowie
 Nutztiere im Sinne von Artikel 1 Absatz 1 Buchstabe a der Bio-Verordnung, mit Ausnahme von Kaninchen und unverarbeiteten Erzeugnissen aus Kaninchen.
 b. Verarbeitete, für den menschlichen Verzehr bestimmte pflanzliche und
-tierische Argrarerzeugnisse im Sinne von Artikel 1 Absatz 1 Buchstabe b der Bio-Verordnung, mit Ausnahme von Erzeugnissen, deren
+tierische Agrarerzeugnisse im Sinne von Artikel 1 Absatz 1 Buchstabe b der Bio-Verordnung, mit Ausnahme von Erzeugnissen, deren
 aus ökologischem Landbau stammende Bestandteile Produkte aus
 Kaninchen enthalten, welche in der EU erzeugt wurden.
 
@@ -1878,7 +1875,7 @@ Kontrollbescheinigungserteilende Stelle:
 
 5.
 
-Befristung der Aufnahme: Bis zum 30. Juni 2006.
+Befristung der Aufnahme: Bis zum 30. Juni 2011.
 
 Biologische Landwirtschaft – V des EVD
 
