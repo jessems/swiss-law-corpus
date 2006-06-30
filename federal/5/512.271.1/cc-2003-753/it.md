@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/753"
 title: "Ordinanza del DDPS del 4 dicembre 2003 concernente i membri del servizio di volo militare (OMSVM)"
 short: "OMSVM"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/753/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-753-20050101-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/753/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-753-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente i membri del servizio di volo militare
 
 512.271.1
 
-del 4 dicembre 2003 (Stato 21 dicembre 2004)
+del 4 dicembre 2003 (Stato 4 luglio 2006)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e dello
 sport (DDPS),
@@ -89,9 +89,9 @@ Art. 4
 
 Allenamento individuale
 
-1 L’allenamento individuale è considerato servizio militare, ma non è computato
+1 L’allenamento individuale è considerato servizio militare, ma non è computato sul
 
-come servizio d’istruzione.
+totale obbligatorio di giorni di servizio d’istruzione.3
 2 I militari di milizia del servizio di volo militare effettuano l’allenamento a giorni.
 
 All’entrata in servizio e al licenziamento portano abiti civili. In singoli casi, può
@@ -102,18 +102,27 @@ Interruzione dell’allenamento
 
 1 L’allenamento può essere interrotto:
 
-a.3 dai piloti militari di milizia su aviogetti o elicotteri, per quattro settimane
-civili al massimo;
-b.4 dai piloti militari di milizia su velivoli ad elica, per otto settimane civili al
-massimo;
+a.
+
+dai piloti militari di milizia su aviogetti per sei settimane civili al massimo;
+
+b.
+
+dai piloti militari di milizia su elicotteri per quattro settimane civili al massimo;
+
 c.
 
-dagli operatori di bordo di milizia, per otto settimane civili al massimo;
+dai piloti militari di milizia su velivoli ad elica per otto settimane civili al
+massimo;
 
 d.
 
-dagli operatori di ricognitori telecomandati di milizia, per sei settimane civili
-al massimo.
+dagli operatori di bordo di milizia per otto settimane civili al massimo;
+
+e.
+
+dagli operatori di ricognitori telecomandati di milizia per sei settimane civili
+al massimo.4
 
 2 Le Forze aeree stabiliscono l’interruzione dell’allenamento mediante istruzioni.
 3 In casi particolari, esse possono autorizzare un’interruzione più lunga.
@@ -127,26 +136,26 @@ Esame d’idoneità medico-aeronautica
 
 1 La durata di validità del certificato medico d’idoneità è di:
 
+a.
+
 3
 4
 
 2
 
-a.
-
 12 mesi per i piloti militari e per gli esploratori paracadutisti fino al 40° anno
 d’età e di 6 mesi a partire dal 41° anno d’età;
 
-b.
-
-12 mesi per gli operatori di bordo, gli operatori FLIR di professione, i fotografi di bordo di professione e gli operatori di ricognitori telecomandati.
-
-Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5045).
-Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5045).
+Nuovo testo giusta il n. I dell’O del DDPS del 21 giu. 2006 (RU 2006 2667).
+Nuovo testo giusta il n. I dell’O del DDPS del 21 giu. 2006 (RU 2006 2667).
 
 Membri del servizio di volo militare
 
+b.
+
 512.271.1
+
+12 mesi per gli operatori di bordo, gli operatori FLIR di professione, i fotografi di bordo di professione e gli operatori di ricognitori telecomandati.
 
 2 In casi particolari, l’Istituto di medicina aeronautica (IMA) può stabilire una durata
 
@@ -216,12 +225,10 @@ Istruzione
 chi, senza giustificazione o con una giustificazione insufficiente, supera
 l’interruzione dell’allenamento ammessa viene ridotta l’indennità giusta l’allegato
 dell’OSVM. La riduzione ammonta a:
-a.
-
-un dodicesimo per i piloti di milizia tenuti a un allenamento obbligatorio di
-quattro settimane e a un sesto per quelli tenuti a un allenamento obbligatorio
-di otto settimane;
-
+a.5 un dodicesimo per i piloti di milizia tenuti a un allenamento obbligatorio di
+quattro settimane, un ottavo per quelli tenuti a un allenamento obbligatorio
+di sei settimane e un sesto per quelli tenuti a un allenamento obbligatorio di
+otto settimane;
 b.
 
 un sesto per gli operatori di bordo di milizia;
@@ -282,15 +289,18 @@ Indennità in caso di sospensione per altri motivi
 
 1 Ai militari di milizia del servizio di volo o di lancio con il paracadute sospesi dal
 
-servizio di volo o di lancio con il paracadute per altri motivi che non siano la malattia, l’infortunio, il congedo di maternità o il congedo per l’estero, viene sospeso
-provvisoriamente il pagamento dell’indennità.
+servizio di volo o di lancio con il paracadute per altri motivi che non siano la malat5
 
 4
+
+Nuovo testo giusta il n. I dell’O del DDPS del 21 giu. 2006 (RU 2006 2667).
 
 Membri del servizio di volo militare
 
 512.271.1
 
+tia, l’infortunio, il congedo di maternità o il congedo per l’estero, viene sospeso
+provvisoriamente il pagamento dell’indennità.
 2 L’indennità
 
 viene pagata retroattivamente se l’interessato è stato sospeso dal
@@ -340,21 +350,18 @@ Condizioni per l’assunzione
 
 essere assunto come pilota militare di professione a partire dall’inizio
 dell’istruzione di base chi:
-a.
-
-possiede una maturità federale o cantonale oppure ha concluso con successo
-una formazione scolastica equivalente o un tirocinio e possiede una maturità
-professionale;
-
-b.
-
-ha compiuto il servizio pratico come tenente;
 
 5
 
 512.271.1
 
 Istruzione
+
+a.6 è titolare di un diploma universitario o di una scuola universitaria professionale riconosciuta dallo Stato oppure adempie le condizioni d’ammissione al
+ciclo di studi di Bachelor of Science in aeronautica;
+b.
+
+ha compiuto il servizio pratico come tenente;
 
 c.
 
@@ -373,12 +380,12 @@ f.
 
 non supera l’età massima di 26 anni;
 
-g.
-
-ha concluso con successo l’istruzione aeronautica ai sensi dell’articolo 103a
-della legge federale del 21 dicembre 19485 sulla navigazione aerea oppure
-una formazione aeronautica privata;
-
+g.7 nel quadro dell’istruzione aeronautica di cui all’articolo 103a della legge
+federale del 21 dicembre 19488 sulla navigazione aerea (LNA) è stato
+dichiarato idoneo per l’istruzione a pilota militare di professione o ha superato un esame d’idoneità dopo aver concluso con successo una formazione
+aeronautica privata. Chi, nel quadro dell’istruzione aeronautica di cui
+all’articolo 103a LNA, è stato dichiarato non idoneo per l’istruzione a pilota
+militare di professione, non è ammesso all’esame d’idoneità;
 h.
 
 ha superato gli esami d’idoneità fisica, intellettuale e psichica dell’IMA;
@@ -393,42 +400,64 @@ k.
 ha superato l’esame d’idoneità aeronautica nella scuola per piloti delle Forze
 aeree.
 
-2 In casi eccezionali debitamente motivati e in caso di bisogno comprovato del
+2 ...9
 
-datore di lavoro, il capo dell’esercito può riconoscere altre qualifiche professionali ai
-sensi del capoverso 1 lettera a nonché altre condizioni militari.
-Art. 17
+Art. 1710
 
 Istruzione
 
-1 I piloti militari di professione sono istruiti nella scuola per piloti delle Forze aeree.
+1 I piloti militari di professione sono istruiti nell’ambito della scuola per piloti delle
 
-Essa dura quattro anni al massimo.
-2 L’istruzione dei piloti militari di professione comprende un’istruzione aeronautica
+Forze aeree. Questa dura al massimo cinque anni e mezzo.
+2 L’istruzione di base dei piloti militari di professione comprende:
 
-civile che porta all’ottenimento dell’Air Transport Pilot Licence (ATPL),
-un’istruzione aeronautica militare di base e un’istruzione aeronautica specialistica di
-pilota di elicottero o di aviogetto.
-3 Le Forze aeree stabiliscono i programmi d’istruzione.
+a.
 
+il ciclo di studi di Bachelor of Science in aeronautica;
+
+b.
+
+un’istruzione aeronautica civile che porta all’ottenimento dell’Air Transport
+Pilot Licence (ATPL);
+
+c.
+
+l’istruzione aeronautica militare di base e l’istruzione aeronautica specialistica di pilota di elicottero o di aviogetto.
+
+3 In casi giustificati, il capo dell’esercito può autorizzare eccezioni all’istruzione di
+
+base di cui al capoverso 2.
+4 Le Forze aeree stabiliscono i programmi di istruzione.
+6
+7
+8
+9
+10
+
+6
+
+Nuovo testo giusta il n. I dell’O del DDPS del 21 giu. 2006 (RU 2006 2667).
+Nuovo testo giusta il n. I dell’O del DDPS del 21 giu. 2006 (RU 2006 2667).
+RS 748.0
+Abrogato dal n. I dell’O del DDPS del 21 giu. 2006 (RU 2006 2667).
+Nuovo testo giusta il n. I dell’O del DDPS del 21 giu. 2006 (RU 2006 2667).
+
+512.271.1
+
+Membri del servizio di volo militare
+
+5 Conformemente all’articolo 4 capoverso 5 dell’ordinanza del 3 luglio 200111 sul
+
+personale federale, con i piloti militari di professione è conclusa una convenzione di
+rimborso relativa alle spese di istruzione. Tale convenzione di rimborso è subordinata all’approvazione del DDPS.
 Art. 18
 
 Nomina dei piloti militari di professione
 
 Il DDPS nomina i piloti militari di professione su proposta delle Forze aeree.
 
-5
-
-6
-
-RS 748.0
-
-512.271.1
-
-Membri del servizio di volo militare
-
 Sezione 2: Allenamento dei piloti di milizia
-Art. 196
+Art. 1912
 
 Classificazione e servizi della categoria A
 
@@ -439,51 +468,62 @@ Funzione
 
 A/1
 
-Comandanti e piloti delle squa- 8
-driglie di combattimento
-Comandanti e piloti d’elicottero Secondo il bisogno, ma al
-delle squadriglie di trasporto
-massimo 12 giorni
-aereo
-Comandanti della squadriglia
+Piloti delle squadriglie di
+8
+combattimento
+Piloti d’elicottero delle
 Secondo il bisogno, ma al
-di volo di puntamento, d’istru- massimo 12 giorni
-zione e di volo strumentale
+squadriglie di trasporto aereo
+massimo 12 giorni
 Piloti d’aeroplani delle
 Secondo il bisogno, ma al
 squadriglie di trasporto aereo
 massimo 12 giorni
+fino al compimento del 45° anno
+d'età
+Piloti che nella loro funzione
+Secondo il bisogno, ma al
+professionale pilotano aeromassimo 45 giorni
+mobili di Stato e che non sono
+incorporati in una squadriglia
+d’aviazione
 
 A/2
 A/3
+
 A/4
+
 *
 
-Giorni di allenamento individuale
+Giorni di allenamento
+individuale
 
-Numero minimo di
-ore di volo
+Numero minimo
+di ore di volo
 
 50
 50*
-50
 30
 
-Per i piloti di Super Puma sono computate le ore di simulatore. Le Forze aeree stabiliscono il numero di ore di simulatore computabili annualmente.
+50
 
-Art. 207
+Per i piloti di Super Puma sono computate le ore di simulatore. Le Forze aeree
+stabiliscono il numero di ore di simulatore computabili annualmente.
+
+Art. 2013
 
 Classificazione e servizi della categoria B
 
 La classificazione e i servizi annuali della categoria B sono disciplinati come segue:
 Sottocategoria
+B/114
 
-...
 B/2
-B/3
-B/4
 
-Art. 21
+11
+12
+13
+14
 
 Funzione
 
@@ -492,24 +532,60 @@ Giorni di allenamento individuale
 Numero minimo di
 ore di volo
 
+Piloti d’aeroplani delle
+squadriglie di trasporto aereo a
+partire da 46 anni
 Piloti della squadriglia
 di volo di puntamento e di volo
 strumentale
+
+Secondo il bisogno, ma al
+massimo 12 giorni
+
+20
+
+Secondo il bisogno, ma al
+massimo 12 giorni
+
+20
+
+RS 172.220.111.3
+Nuovo testo giusta il n. I dell’O del DDPS del 21 giu. 2006 (RU 2006 2667).
+Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5045).
+Nuovo testo giusta il n. I dell’O del DDPS del 21 giu. 2006 (RU 2006 2667).
+
+7
+
+512.271.1
+
+Istruzione
+
+Sottocategoria
+
+Funzione
+
+Giorni di allenamento individuale
+
+Numero minimo di
+ore di volo
+
+B/3
+
 Piloti della squadriglia
 d’istruzione
 Piloti di DO-27
 
 Secondo il bisogno, ma al
 massimo 12 giorni
-
-20
-
-Secondo il bisogno, ma al
-massimo 12 giorni
 Secondo il bisogno, ma al
 massimo 12 giorni
 
 20
+
+B/4
+
+Art. 21
+
 20
 
 Competenza
@@ -522,32 +598,15 @@ Ore di volo
 Se le esigenze militari e il livello dell’istruzione lo consentono o lo richiedono, le
 Forze aeree possono, mediante istruzioni, ridurre o aumentare del 25 per cento al
 massimo il numero delle ore di volo di cui agli articoli 19 e 20.
-6
-7
-
-Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5045).
-Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5045).
-
-7
-
-512.271.1
-
-Istruzione
 
 Sezione 3: Proscioglimento dei piloti militari di milizia
-Art. 238
-1 I piloti militari di milizia delle categorie A/1 e B/3 sono prosciolti dal servizio di
+Art. 2315
+1 I piloti militari di milizia delle categorie A/1, A/3 e B/3 sono prosciolti dal servizio
+di volo al più tardi alla fine dell’anno civile in cui compiono il 45° anno d’età.
+2 I piloti militari di milizia delle categorie A/2, B/1, B/2 e B/4 sono prosciolti dal
 
-volo al più tardi alla fine dell’anno civile in cui compiono il 42° anno d’età.
-2 I piloti militari di milizia delle categorie A/2 e A/4 sono prosciolti dal servizio di
-
-volo al più tardi alla fine dell’anno civile in cui compiono il 45° anno d’età.
-3 I piloti militari di milizia delle categorie A/3 e B/2 sono prosciolti dal servizio di
-
-volo al più tardi alla fine dell’anno civile in cui compiono il 48° anno d’età
-4 I piloti militari di milizia della categoria B/4 sono prosciolti dal servizio di volo al
-
-più tardi alla fine dell’anno civile in cui compiono il 50° anno d’età.
+servizio di volo al più tardi alla fine dell’anno civile in cui compiono il 50° anno
+d’età.
 
 Sezione 4: Impiego di piloti senza brevetto di pilota militare
 Art. 24
@@ -555,8 +614,20 @@ Art. 24
 
 aeromobili militari, le Forze aeree possono avvalersi eccezionalmente di piloti
 sprovvisti del brevetto di pilota militare. Sono esclusi gli impieghi su velivoli da
-combattimento.9
+combattimento.16
 2 Il DDPS disciplina lo statuto di detti piloti su proposta delle Forze aeree.
+
+15
+16
+
+8
+
+Nuovo testo giusta il n. I dell’O del DDPS del 21 giu. 2006 (RU 2006 2667).
+Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5045).
+
+Membri del servizio di volo militare
+
+512.271.1
 
 Capitolo 3:
 Operatori di bordo, operatori FLIR di professione e fotografi di bordo
@@ -567,11 +638,6 @@ Art. 25
 Ammissione
 
 1 Può essere ammesso all’istruzione di operatore di bordo di milizia chi:
-
-8
-9
-
-8
 
 a.
 
@@ -594,12 +660,6 @@ dell’inglese;
 e.
 
 ha superato con successo un esame tecnico d’idoneità;
-Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5045).
-Nuovo testo giusta il n. I dell’O del DDPS del 3 dic. 2004 (RU 2004 5045).
-
-Membri del servizio di volo militare
-
-512.271.1
 
 f.
 
@@ -642,6 +702,12 @@ Inizio del servizio di volo
 
 Gli operatori di bordo di milizia iniziano il loro servizio di volo (corso d’allenamento, allenamento individuale) dopo aver ottenuto il brevetto.
 
+9
+
+512.271.1
+
+Istruzione
+
 Sezione 2: Operatori di bordo di professione
 Art. 29
 
@@ -676,13 +742,7 @@ della durata massima di tre giorni.
 
 datore di lavoro, il capo dell’esercito può riconoscere altre condizioni ai sensi del
 capoverso 1 lettera a o b.
-
-9
-
-512.271.1
 Art. 30
-
-Istruzione
 
 Istruzione
 
@@ -705,6 +765,9 @@ Condizioni per l’assunzione
 
 essere assunto come operatore FLIR di professione a partire dall’inizio
 dell’istruzione di base chi:
+
+10
+
 a.
 
 dopo una scuola media inferiore o una scuola analoga ha concluso con successo un tirocinio o una scuola media superiore;
@@ -734,6 +797,10 @@ g.
 è stato dichiarato idoneo in occasione di un esame d’idoneità professionale
 della durata massima di tre giorni.
 
+Membri del servizio di volo militare
+
+512.271.1
+
 2 In casi eccezionali debitamente motivati e in caso di bisogno comprovato del
 datore di lavoro, il capo dell’esercito può riconoscere altre qualifiche professionali ai
 sensi del capoverso 1 lettera a nonché altre condizioni militari.
@@ -762,12 +829,6 @@ Condizioni per l’assunzione
 1 Può essere assunto come fotografo di bordo di professione a partire dall’inizio
 
 dell’istruzione di base chi:
-10
-
-Membri del servizio di volo militare
-
-512.271.1
-
 a.
 
 dopo una scuola media inferiore o una scuola analoga ha concluso con successo un tirocinio o una scuola media superiore;
@@ -817,12 +878,16 @@ un’istruzione tecnica di 103 giorni al massimo.
 
 2 Le Forze aeree stabiliscono i programmi d’istruzione.
 
+11
+
+512.271.1
+
+Istruzione
+
 Capitolo 4: Esploratori paracadutisti
 Sezione 1: Ammissione
 Art. 35
 1 Può essere ammesso all’istruzione di esploratore paracadutista di milizia chi:
-
-10
 
 a.
 
@@ -839,21 +904,12 @@ non supera l’età massima di 25 anni;
 d.
 
 ha concluso con successo l’istruzione aeronautica ai sensi dell’articolo 103a
-della legge federale del 21 dicembre 194810 sulla navigazione aerea o
-un’istruzione privata di paracadutismo e possiede un permesso valido
-dell’Aero-Club svizzero; e
+LNA17 sulla navigazione aerea o un’istruzione privata di paracadutismo e
+possiede un permesso valido dell’Aero-Club svizzero; e
 
 e.
 
 ha superato gli esami d’idoneità fisica, intellettuale e psichica dell’IMA.
-
-RS 748.0
-
-11
-
-512.271.1
-
-Istruzione
 
 2 Chi ha compiuto una scuola reclute diversa dalla scuola reclute per esploratori
 
@@ -886,13 +942,13 @@ C/1
 
 24
 
-C/2
-
-Art. 37
-
 Ufficiali e sottufficiali incorporati nella
 compagnia di esploratori paracadutisti
 Ufficiali incorporati in stati maggiori
+
+C/2
+
+Art. 37
 
 Competenza
 
@@ -905,7 +961,17 @@ Se le esigenze militari e il livello dell’istruzione lo consentono o lo richie
 Forze aeree possono, mediante istruzioni, ridurre del 50 per cento al massimo il
 numero di lanci di cui all’articolo 36 o aumentare del 25 per cento al massimo il
 numero di lanci e di giorni di allenamento individuale di cui all’articolo 6 OSVM.
+17
+
+12
+
+RS 748.0
+
+Membri del servizio di volo militare
+
 Art. 39
+
+512.271.1
 
 Allenamento
 
@@ -925,13 +991,6 @@ civile.
 2 Nell’allenamento militare i lanci avvengono da aeromobili militari e sotto la sorve-
 
 glianza di un ufficiale esploratore paracadutista; i lanci sono eseguiti con l’equipaggiamento militare di lancio.
-
-12
-
-Membri del servizio di volo militare
-
-512.271.1
-
 3 Nell’allenamento civile i lanci avvengono da aeromobili civili e sotto la sorve-
 
 glianza di un istruttore civile dell’Aero-Club svizzero; i lanci possono essere eseguiti
@@ -960,7 +1019,13 @@ Art. 43
 Definizione
 
 Sono considerati operatori di ricognitori telecomandati i piloti di ricognitori telecomandati e gli operatori del carico utile.
+
+13
+
+512.271.1
 Art. 44
+
+Istruzione
 
 Ammissione
 
@@ -999,11 +1064,6 @@ ha superato gli esami d’idoneità fisica, intellettuale e psichica dell’IMA;
 h.
 
 è stato dichiarato idoneo in occasione dell’esame d’idoneità.
-13
-
-512.271.1
-
-Istruzione
 
 2 Le Forze aeree decidono sull’ammissione alle rispettive istruzioni specialistiche.
 
@@ -1052,7 +1112,14 @@ Ore di volo
 Se le esigenze militari e il livello dell’istruzione lo consentono o lo richiedono, le
 Forze aeree possono, mediante istruzioni, ridurre del 30 per cento al massimo o
 aumentare del 25 per cento al massimo il numero delle ore di volo di cui all’articolo 45.
+
+14
+
+Membri del servizio di volo militare
+
 Art. 47
+
+512.271.1
 
 Inizio del servizio di volo con ricognitori telecomandati
 
@@ -1067,12 +1134,6 @@ sistemi di ricognitori telecomandati, le Forze aeree possono eccezionalmente avv
 ricognitori telecomandati.
 2 Il DDPS disciplina lo statuto di detti operatori di ricognitori telecomandati su
 proposta delle Forze aeree.
-
-14
-
-Membri del servizio di volo militare
-
-512.271.1
 
 Sezione 4: Operatori di ricognitori telecomandati di professione
 Art. 49
@@ -1121,68 +1182,66 @@ un’istruzione tecnica di 150 giorni al massimo.
 
 2 Le Forze aeree stabiliscono i programmi d’istruzione.
 
+15
+
+512.271.1
+
+Istruzione
+
 Capitolo 6: Disposizioni finali
 Art. 51
 
 Diritto previgente: abrogazione
 
 Le seguenti ordinanze sono abrogate:
-
-11
-12
-13
-14
-
 a.
 
-ordinanza del DDPS del 19 maggio 200311 concernente i piloti militari
+ordinanza del DDPS del 19 maggio 200318 concernente i piloti militari
 (OPIM);
 
 b.
 
-ordinanza del DDPS del 19 maggio 200312 concernente gli operatori di bordo, gli operatori FLIR di professione e i fotografi di bordo di professione
+ordinanza del DDPS del 19 maggio 200319 concernente gli operatori di bordo, gli operatori FLIR di professione e i fotografi di bordo di professione
 (OOFB);
 
 c.
 
-ordinanza del DDPS del 19 maggio 200313 concernente gli esploratori paracadutisti (OEP);
+ordinanza del DDPS del 19 maggio 200320 concernente gli esploratori paracadutisti (OEP);
 
 d.
 
-ordinanza del DDPS del 29 giugno 200014 sugli operatori di ricognitori telecomandati.
+ordinanza del DDPS del 29 giugno 200021 sugli operatori di ricognitori telecomandati.
 
-[RU 2003 1315]
-[RU 2003 1322]
-[RU 2003 1328]
-[RU 2000 1747]
-
-15
-
-512.271.1
 Art. 52
-
-Istruzione
 
 Disposizioni transitorie
 
 1 I candidati che nel 2003 hanno assolto corsi dell’istruzione aeronautica preparato-
 
 ria sono ammessi conformemente all’ordinanza dell’8 dicembre 1994 concernente i
-piloti militari nella versione del 25 febbraio 199815.
+piloti militari nella versione del 25 febbraio 199822.
 2 Fino alla fine del 2004, l’età massima per la categoria B/2 (art. 20) è di 50 anni.
 3 Fino all’adempimento dell’obbligo di prestare servizio militare, per gli appuntati e
 
-soldati incorporati nella compagnia di esploratori paracadutisti è applicabile il disciplinamento degli allenamenti stabilito dall’ordinanza del 19 maggio 200316 concernente gli esploratori paracadutisti (art. 4–11).
+soldati incorporati nella compagnia di esploratori paracadutisti è applicabile il disciplinamento degli allenamenti stabilito dall’ordinanza del 19 maggio 200323 concernente gli esploratori paracadutisti (art. 4–11).
 Art. 53
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-15
-16
+18
+19
+20
+21
+22
+23
 
 16
 
+[RU 2003 1315]
+[RU 2003 1322]
+[RU 2003 1328]
+[RU 2000 1747]
 [RU 1995 490, 1998 959. RU 2003 1315 art. 18]
 [RU 2003 1328]
