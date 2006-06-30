@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/112386/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/112393/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur la santé publique
 (LSP)
-du 29 mai 1985 (état: 01.07.2005)
+du 29 mai 1985 (état: 01.07.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -218,7 +218,7 @@ la protection de l'environnement D.
 Art. 12
 1
 
-Conseil de santé
+Conseil de santé 19
 
 Le Conseil de santé se compose de seize membres, à savoir:
 a.
@@ -282,8 +282,8 @@ un membre choisi en dehors des milieux de la santé publique.
 2
 
 Le Conseil d'Etat désigne, pour chaque législature, les membres mentionnés sous
-lettres d à n. Leur mandat ne peut excéder douze ans. Pour le choix des membres
-mentionnés sous lettres d à l, les milieux concernés sont consultés lors de la désignation et lors de la reconduction.
+lettres d) à n). Leur mandat ne peut excéder quinze ans. Pour le choix des membres
+mentionnés sous lettres d) à l), les milieux concernés sont consultés lors de la désignation et lors de la reconduction.
 
 3
 
@@ -373,14 +373,15 @@ ciales aux tâches de coordination des activités sanitaires et médico-sociales
 qu'aux tâches de prévention.
 Art. 13b
 
-Désignation et rétribution 1
+Désignation et rétribution 1, 19
 
 1
 
-Les membres des commissions sanitaires de zone sont désignés pour quatre ans
-par le département et le Département de la prévoyance sociale et des assurances
-sur proposition des partenaires de l'Etat au sens des dispositions sur la planification
-et le financement des établissements sanitaires d'intérêt public A, ainsi que des préfets qui consultent les municipalités.
+Les membres des commissions sanitaires de zone sont désignés pour cinq ans par
+le département et le Département de la prévoyance sociale et des assurances A sur
+proposition des partenaires de l'Etat au sens des dispositions sur la planification et
+le financement des établissements sanitaires d'intérêt public B, ainsi que des préfets
+qui consultent les municipalités.
 2
 
 Les membres des commissions sanitaires de zone sont rétribués par les organismes ou institutions qu'ils représentent.
@@ -404,7 +405,7 @@ un à trois préfets;
 quatre à six représentants des communes, soit deux par district;
 un représentant des caisses-maladie habitant la zone;
 un représentant du département et un représentant du Département de la
-prévoyance sociale et des assurances.
+prévoyance sociale et des assurances A.
 2
 Les commissions sanitaires de zone nomment leur président et leur secrétaire.
 Art. 13d
@@ -481,7 +482,7 @@ collaboration intercantonale et transfrontalière.
 Elle rend compte au département.
 Art. 14
 
-Médecins-délégués 17
+Médecins-délégués 17, 19
 
 1
 
@@ -490,9 +491,9 @@ autorités communales et des particuliers. Ils assistent les préfets dans les q
 sanitaires.
 2
 
-Ils sont désignés pour quatre ans par le chef du département à raison d'un médecin-délégué et d'un suppléant par district ou fraction de district. Leur mandat peut
-être reconduit jusqu'à l'âge de soixante-cinq ans. Ils ne sont pas collaborateurs de
-l'Etat au sens de la loi sur le personnel de l'Etat de Vaud A.
+Ils sont désignés pour cinq ans par le chef du département à raison d'un médecindélégué et d'un suppléant par district ou fraction de district. Leur mandat peut être
+reconduit jusqu'à l'âge de soixante-cinq ans. Ils ne sont pas collaborateurs de l'Etat
+au sens de la loi sur le personnel de l'Etat de Vaud.
 
 800.01
 
@@ -504,17 +505,15 @@ Les compétences et les obligations des médecins-délégués sont définies dan
 cahier des charges établi par le département.
 Art. 15
 
-Médecins-vétérinaires-délégués 17
+Médecins-vétérinaires-délégués 17, 19
 
 1
 Les médecins-vétérinaires-délégués et leurs suppléants représentent le département auprès des autorités communales et des particuliers. Ils assistent les préfets
 dans les questions d'ordre vétérinaire.
 2
 
-Ils sont désignés pour quatre ans par le chef du département à raison d'un médecin-vétérinaire-délégué par district ou fraction de district. Leur mandat peut être
-reconduit jusqu'à l'âge de soixante-cinq ans. Ils ne sont pas collaborateurs de l'Etat
-au sens de la loi sur le personnel de l'Etat de Vaud A.
-
+Ils sont désignés pour cinq ans par le chef du département à raison d'un médecinvétérinaire-délégué par district ou fraction de district. Leur mandat peut être reconduit jusqu'à l'âge de soixante-cinq ans. Ils ne sont pas collaborateurs de l'Etat au
+sens de la loi sur le personnel de l'Etat de Vaud A.
 3
 
 Les compétences et les obligations des médecins-vétérinaires-délégués sont définies dans un cahier des charges établi par le département.
