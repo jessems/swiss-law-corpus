@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "461.11"
 title: "Ausführungsreglement zur Bundesgesetzgebung über die Förderung von Turnen und Sport in den Schulen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21194/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/21196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4838"
 format: "pdf"
 ---
@@ -182,6 +182,7 @@ Education physique et sport dans les écoles – R
 Dans le cycle d’orientation et dans les écoles secondaires du degré
 supérieur, cet enseignement est dispensé par des maîtres titulaires d’un
 diplôme fédéral ou d’un diplôme reconnu par la Direction.
+
 Art. 14
 Cours de perfectionnement
 1
@@ -189,40 +190,9 @@ L’inspecteur cantonal prévoit régulièrement des cours de
 perfectionnement à l’intention des enseignants.
 2 Ces cours sont organisés, en principe, par l’Association fribourgeoise
 d’éducation physique et de sports.
-IV. Installations sportives et subventionnement
-Art. 15
-
-Installations
-a) communales
-1 Les communes mettent à disposition de leurs écoles les installations et le
-matériel nécessaire à l’éducation physique, selon une liste établie par
-l’inspecteur cantonal.
-2 En dehors des heures d’occupation par les écoles, les communes doivent
-autoriser les groupements sportifs à faire usage des installations dont la
-construction a été subventionnée.
-Art. 16
-b) cantonales
-L’Etat crée, développe et aménage les installations nécessaires aux écoles
-cantonales.
-Art. 17
-c) coordination
-1 La Direction coordonne la création, l’aménagement et l’utilisation des
-installations sportives scolaires cantonales et communales. Tout projet de
-construction et d’installation est soumis à son approbation.
-2 La Commission des constructions scolaires est l’organe d’examen et de
-préavis de toutes les demandes en la matière.
-Art. 18
-Subventions
-La construction et l’aménagement des installations mentionnées à l’article
-15 sont subventionnés selon les normes en vigueur pour les constructions
-scolaires.
-
-5
-
-Education physique et sport dans les écoles – R
-
-461.11
-
+IV. Disposition finale
+Art. 15 à 18
+…
 Art. 19
 Entrée en vigueur
 Le présent règlement, qui entre en vigueur dès sa publication 1), sera publié
@@ -230,4 +200,4 @@ dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en
 livrets.
 1) Publication dans la Feuille officielle du 8.11.1974.
 
-6
+5
