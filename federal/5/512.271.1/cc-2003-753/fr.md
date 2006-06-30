@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/753"
 title: "Ordonnance du DDPS du 4 décembre 2003 sur les membres du service de vol militaire(OMSVM)"
 short: "OMSVM"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/753/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-753-20050101-fr-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/753/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-753-20060701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les membres du service de vol militaire
 
 512.271.1
 
-du 4 décembre 2003 (Etat le 21 décembre 2004)
+du 4 décembre 2003 (Etat le 4 juillet 2006)
 
 Le Département fédéral de la défense, de la protection de la population et des sports
 (DDPS),
@@ -100,28 +100,38 @@ Entraînement individuel
 
 1 L’entraînement individuel est considéré comme service militaire mais ne compte
 
-pas comme service d’instruction.
+pas comme service d’instruction obligatoire.4
 2 Les membres de milice du service de vol militaire effectuent cet entraînement sous
 
-forme de jours isolés. A l’entrée en service et au licenciement, ils sont en tenue
-civile. Dans des cas particuliers, le port de l’uniforme peut être ordonné.
+forme de jours isolés. A l’entrée en service et au licenciement, ils sont en tenue civile. Dans des cas particuliers, le port de l’uniforme peut être ordonné.
 Art. 5
 
 Interruption de l’entraînement
 
 1 L’entraînement peut être interrompu:
 
-a.4 par les pilotes militaires de milice sur jet ou hélicoptère pendant quatre
-semaines civiles au plus;
-b.5 par les pilotes militaires de milice sur avion à hélice pendant huit semaines
+a.
+
+par les pilotes militaires de milice sur jet pendant six semaines civiles au
+plus;
+
+b.
+
+par les pilotes militaires de milice sur hélicoptère pendant quatre semaines
 civiles au plus;
+
 c.
 
-par les opérateurs de bord de milice pendant huit semaines civiles au plus;
+par les pilotes militaires de milice sur avion à hélice pendant huit semaines
+au plus;
 
 d.
 
-par les opérateurs de drone de milice pendant six semaines civiles au plus.
+par les opérateurs de bord de milice pendant huit semaines civiles au plus;
+
+e.
+
+par les opérateurs de drone de milice pendant six semaines civiles au plus.5
 
 2 Les Forces aériennes fixent la durée de l’interruption par une directive.
 3 Elles peuvent autoriser une interruption plus longue dans des cas particuliers.
@@ -131,8 +141,8 @@ par les opérateurs de drone de milice pendant six semaines civiles au plus.
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 3 déc. 2004 (RO 2004 5045).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 3 déc. 2004 (RO 2004 5045).
+Nouvelle teneur selon le ch. I de l'O du DDPS du 21 juin 2006 (RO 2006 2667).
+Nouvelle teneur selon le ch. I de l'O du DDPS du 21 juin 2006 (RO 2006 2667).
 
 Membres du service de vol militaire
 
@@ -168,10 +178,9 @@ Art. 7
 
 Compétence pour la suspension
 
-1 L’IMA ordonne la suspension provisoire pour des raisons médicales et dépose
+1 L’IMA ordonne la suspension provisoire pour des raisons médicales et dépose au-
 
-auprès des Forces aériennes la demande de suspension définitive pour des raisons
-médicales.
+près des Forces aériennes la demande de suspension définitive pour des raisons médicales.
 2 Les Forces aériennes déposent auprès du DDPS les demandes de suspension défi-
 
 nitive pour leurs membres de carrière et ordonnent la suspension dans tous les autres
@@ -222,15 +231,13 @@ Réduction de l’indemnité
 
 obligatoires ou des entraînements fixés pour sa catégorie doit rembourser la différence entre l’indemnité reçue et celle de la catégorie directement inférieure selon
 l’appendice de l’OSV. Les personnes figurant dans la catégorie C doivent rembourser la moitié de l’indemnité reçue.
-2 Lorsque, sans excuse ou pour des motifs insuffisants, une personne dépasse la
+2 Lorsque, sans excuse ou pour des motifs insuffisants, une personne dépasse la du-
 
-durée de l’interruption de l’entraînement autorisée, l’indemnité qu’elle reçoit selon
+rée de l’interruption de l’entraînement autorisée, l’indemnité qu’elle reçoit selon
 l’appendice à l’OSV est réduite. La réduction est:
-a.
-
-d’un douzième pour les pilotes de milice ayant un entraînement obligatoire
-de quatre semaines et d’un sixième pour ceux qui ont un entraînement obligatoire de huit semaines;
-
+a.6 d’un douzième pour les pilotes de milice ayant un entraînement obligatoire
+de quatre semaines, d’un huitième pour ceux qui ont un entraînement obligatoire de six semaines et d’un sixième pour ceux qui ont un entraînement
+obligatoire de huit semaines;
 b.
 
 d’un sixième pour les opérateurs de bord de milice;
@@ -261,21 +268,26 @@ maintenu en Suisse durant cette période.
 2 Le droit à l’indemnité commence une fois écoulé le mois au cours duquel la sus-
 
 pension a été ordonnée.
+
+6
+
+4
+
+Nouvelle teneur selon le ch. I de l'O du DDPS du 21 juin 2006 (RO 2006 2667).
+
+Membres du service de vol militaire
+
 Art. 12
-1 Les
+
+512.271.1
 
 Indemnité en cas d’accident ou de maladie à la suite d’engagements
+
+1 Les
 
 membres de milice du service de vol et de saut en parachute reçoivent
 l’indemnité pendant trois ans au plus lorsqu’ils sont suspendus du service de vol ou
 de saut en parachute pour une des raisons suivantes:
-
-4
-
-Membres du service de vol militaire
-
-512.271.1
-
 a.
 
 accident lors d’un vol militaire, d’un saut en parachute ou d’activités relevant directement d’un engagement avec vol militaire ou saut en parachute;
@@ -289,8 +301,7 @@ maladie consécutive à des vols militaires ou des sauts en parachute.
 pension a été ordonnée.
 3 La durée maximale du droit à l’indemnité se rapporte à la totalité de la durée du
 
-service. Si l’intéressé est suspendu plusieurs fois du service de vol ou de saut en
-parachute, les diverses périodes de suspension sont additionnées.
+service. Si l’intéressé est suspendu plusieurs fois du service de vol ou de saut en parachute, les diverses périodes de suspension sont additionnées.
 Art. 13
 
 Indemnité en cas de suspension pour d’autres raisons
@@ -330,17 +341,19 @@ Engagement sur des aéronefs civils ou étrangers
 en parachute d’effectuer des vols avec des aéronefs civils suisses ou des aéronefs
 étrangers. Elles peuvent également ordonner des sauts en parachute à partir de tels
 aéronefs.
+
+5
+
+512.271.1
+
+Instruction
+
 2 Ces vols et ces sauts en parachute, notamment les vols qui sont exécutés par des
 
 pilotes militaires de carrière pour l’Office fédéral de topographie ou d’autres services de la Confédération, sont considérés comme des vols et sauts militaires.
 3 Les Forces aériennes peuvent confier aux opérateurs de drone des missions avec
 
 des systèmes de drones étrangers. Ces missions sont considérées comme des engagements militaires.
-5
-
-512.271.1
-
-Instruction
 
 Chapitre 2
 Section 1
@@ -355,12 +368,8 @@ Conditions d’engagement
 1 Peut être engagée comme pilote militaire de carrière dès le début de l’instruction
 
 de base la personne qui:
-a.
-
-a obtenu une maturité fédérale ou cantonale ou a terminé avec succès une
-formation scolaire équivalente ou un apprentissage comprenant la maturité
-professionnelle;
-
+a.7 a obtenu un diplôme universitaire ou un diplôme d’une haute école spécialisée reconnue par la Confédération, ou qui remplit les conditions d’admission
+pour les études de Bachelor of Science (aéronautique);
 b.
 
 a effectué le service pratique en tant que lieutenant;
@@ -381,12 +390,12 @@ f.
 
 n’excède pas l’âge maximal de 26 ans;
 
-g.
-
-a suivi avec succès la formation aéronautique prévue par l’art. 103a de la loi
-fédérale du 21 décembre 1948 sur l’aviation6 ou une formation aéronautique
-privée;
-
+g.8 dans le cadre de la formation aéronautique selon l’art. 103a de la loi fédérale
+du 21 décembre 1948 sur l’aviation (LA)9, a été jugée apte à suivre
+l’instruction de pilote militaire de carrière ou a réussi un examen d’aptitude
+après avoir accompli avec succès une formation aéronautique privée. La personne qui a déjà été jugée inapte, dans le cadre de la formation aéronautique
+selon l’art. 103a LA, à suivre l’instruction de pilote militaire de carrière,
+n’est pas admise à l’examen d’aptitude;
 h.
 
 a subi avec succès l’examen d’aptitudes physiques, intellectuelles et psychiques de l’IMA;
@@ -401,32 +410,51 @@ k.
 a subi avec succès l’examen d’aptitudes aéronautiques à l’école de pilotes
 des Forces aériennes.
 
-2 Le chef de l’armée peut, dans des cas exceptionnels dûment justifiés et en fonction
-
-des besoins avérés de l’employeur, reconnaître d’autres qualifications professionnelles au sens de l’al. 1, let. A, ainsi que d’autres conditions sur le plan militaire.
-Art. 17
-
-Instruction
-
-1 Les pilotes militaires de carrière sont formés à l’école de pilotes des Forces aérien-
-
-nes. Sa durée est de quatre ans au plus.
-2 L’instruction de pilote militaire de carrière comprend une formation aéronautique
-
-civile conduisant à l’obtention de l’Air Transport Pilot Licence (ATPL), une instruction aéronautique militaire de base et une formation aéronautique spécialisée de
-pilote d’hélicoptère ou de jet.
-3 Les Forces aériennes fixent le programme d’instruction.
+2 ...10
+7
+8
+9
+10
 
 6
 
-6
-
+Nouvelle teneur selon le ch. I de l'O du DDPS du 21 juin 2006 (RO 2006 2667).
+Nouvelle teneur selon le ch. I de l'O du DDPS du 21 juin 2006 (RO 2006 2667).
 RS 748.0
+Abrogé par le ch. I de l'O du DDPS du 21 juin 2006 (RO 2006 2667).
 
 512.271.1
 
 Membres du service de vol militaire
 
+Art. 1711
+
+Instruction
+
+1 Les pilotes militaires de carrière sont formés dans le cadre de l’école de pilotes des
+
+Forces aériennes. Sa durée est de cinq ans et demi au plus.
+2 L’instruction de base de pilote militaire de carrière se compose:
+
+a.
+
+des études menant au diplôme de Bachelor of Science (aéronautique);
+
+b.
+
+d’une formation aéronautique civile conduisant à l’obtention de l’Air Transport Pilot Licence (ATPL);
+
+c.
+
+de l’instruction aéronautique militaire de base et de la formation aéronautique spécialisée de pilote d’hélicoptère ou de pilote de jet.
+
+3 Le chef de l’Armée peut, dans des cas dûment justifiés, autoriser des exceptions à
+
+l’instruction de base prévue à l’al. 2.
+4 Les Forces aériennes établissent les programmes d’instruction.
+5 Conformément à l’art. 4, al. 5, de l’ordonnance du 3 juillet 2001 sur le personnel
+
+de la Confédération12, une convention de remboursement relative aux frais d’instruction est conclue avec les pilotes militaires de carrière. La convention de remboursement doit être approuvée par le DDPS.
 Art. 18
 
 Nomination des pilotes militaires de carrière
@@ -437,7 +465,7 @@ Section 2
 
 Modalités de l’entraînement des pilotes de milice
 
-Art. 197
+Art. 1913
 
 Classification et services obligatoires de la catégorie A
 
@@ -447,29 +475,6 @@ Souscatégorie
 
 Fonction
 
-A/1
-
-Commandants et pilotes des
-8
-escadrilles de combat
-Commandants et pilotes
-selon les besoins,
-d’hélicoptère des escadrilles
-mais 12 jours au plus
-de transport aérien
-Commandants de l’escadrille
-selon les besoins,
-de vol de pointage, d’instrucmais 12 jours au plus
-tion et de vol aux instruments
-Pilotes d’avion à voilure fixe des selon les besoins,
-escadrilles de transport aérien
-mais 12 jours au plus
-
-A/2
-A/3
-A/4
-*
-
 Nombre de jours
 d’entraînement
 individuel
@@ -477,30 +482,44 @@ individuel
 Nombre minimum
 d’heures de vol
 
+A/1
+A/2
+
+Pilotes des escadrilles de combat
+Pilotes d’hélicoptère des
+escadrilles de transport aérien
+Pilotes d’avions à voilure fixe
+des escadrilles de transport aérien
+jusqu’à l’âge de 45 ans
+
+8
+selon les besoins,
+mais 12 jours au plus
+selon les besoins,
+mais 12 jours au plus
+
 50
 50*
-50
+
+A/3
+
+11
+12
+13
+
 30
 
-Les heures accomplies sur simulateur par les pilotes de Super Puma comptent comme
-heures de vol. Les Forces aériennes fixent le nombre d’heures sur simulateur pouvant être
-mises en compte par année.
-
-Art. 208
-
-Classification et services obligatoires de la catégorie B
-
-La classification et les services obligatoires annuels de la catégorie B se fondent sur
-la réglementation suivante:
-Souscatégorie
-
-…
-B/2
-B/3
-B/4
+Nouvelle teneur selon le ch. I de l'O du DDPS du 21 juin 2006 (RO 2006 2667).
+RS 172.220.111.3
+Nouvelle teneur selon le ch. I de l'O du DDPS du 21 juin 2006 (RO 2006 2667).
 
 7
-8
+
+512.271.1
+
+Instruction
+
+Souscatégorie
 
 Fonction
 
@@ -511,6 +530,43 @@ individuel
 Nombre minimum
 d’heures de vol
 
+A/4
+
+Pilotes qui volent professionnellement sur des aéronefs d’Etat et qui
+ne sont pas incorporés dans
+une escadrille d’aviation
+
+selon les besoins,
+mais 45 jours au plus
+
+50
+
+*
+
+Les heures accomplies sur simulateur par les pilotes de Super Puma comptent comme
+heures de vol. Les Forces aériennes déterminent le nombre d’heures sur simulateur pouvant être mises en compte par année.
+
+Art. 2014
+
+Classification et services obligatoires de la catégorie B
+
+La classification et les services obligatoires annuels de la catégorie B se fondent sur
+la réglementation suivante:
+Souscatégorie
+
+Fonction
+
+Nombre de jours
+d’entraînement
+individuel
+
+Nombre minimum
+d’heures de vol
+
+B/115
+
+Pilotes d’avions à voilure fixe
+des escadrilles de transport aérien à partir de 46 ans
 Pilotes de l’escadrille de vol de
 pointage et de vol aux instruments
 Pilotes de l’escadrille
@@ -524,21 +580,23 @@ mais 12 jours au plus
 
 selon les besoins,
 mais 12 jours au plus
+
+20
+
+selon les besoins,
+mais 12 jours au plus
 selon les besoins,
 mais 12 jours au plus
 
 20
-20
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 3 déc. 2004 (RO 2004 5045).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 3 déc. 2004 (RO 2004 5045).
+B/2
+B/3
+B/4
 
-7
-
-512.271.1
 Art. 21
 
-Instruction
+20
 
 Compétence
 
@@ -550,45 +608,41 @@ Heures de vol
 
 Si les besoins militaires et le niveau d’instruction le permettent ou l’exigent, les Forces aériennes peuvent, par directive, réduire ou augmenter de 25 % au plus le nombre d’heures de vol indiqué aux art. 19 et 20.
 
-Section 3
-
-Libération des pilotes militaires de milice
-
-Art. 239
-1 Les pilotes militaires de milice des catégories A/1 et B/3 quittent le service de vol
-
-au plus tard à la fin de l’année civile durant laquelle ils atteignent l’âge de 42 ans.
-2 Les pilotes militaires de milice des catégories A/2 et A/4 quittent le service de vol
-
-au plus tard à la fin de l’année civile durant laquelle ils atteignent l’âge de 45 ans.
-3 Les pilotes militaires de milice des catégories A/3 et B/2 quittent le service de vol
-
-au plus tard à la fin de l’année civile durant laquelle ils atteignent l’âge de 48 ans.
-4 Les pilotes militaires de milice des catégories B/4 quittent le service de vol au plus
-
-tard à la fin de l’année civile durant laquelle ils atteignent l’âge de 50 ans.
-
-Section 4
-Engagement de pilotes n’ayant pas de brevet de pilote militaire
-Art. 24
-1 Les Forces aériennes peuvent faire appel à des pilotes n’ayant pas le brevet de
-
-pilote militaire pour effectuer des vols du Service de transport aérien de la Confédération (STAC) ainsi que, à titre exceptionnel, pour instruire des pilotes militaires et
-pour effectuer des engagements sur des aéronefs militaires.10 Les engagements sur
-des avions de combat font exception.
-2 Le DDPS règle le statut de ces pilotes selon la demande des Forces aériennes.
-
-9
-10
+14
+15
 
 8
 
 Nouvelle teneur selon le ch. I de l’O du DDPS du 3 déc. 2004 (RO 2004 5045).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 3 déc. 2004 (RO 2004 5045).
+Nouvelle teneur selon le ch. I de l'O du DDPS du 21 juin 2006 (RO 2006 2667).
 
 Membres du service de vol militaire
 
+Section 3
+
 512.271.1
+
+Libération des pilotes militaires de milice
+
+Art. 2316
+1 Les pilotes militaires de milice des catégories A/1, A/3 et B/3 quittent le service de
+
+vol au plus tard à la fin de l’année civile durant laquelle ils atteignent l’âge de
+45 ans.
+2 Les pilotes militaires de milice des catégories A/2, B/1, B/2 et B/4 quittent le ser-
+
+vice de vol au plus tard à la fin de l’année civile durant laquelle ils atteignent l’âge
+de 50 ans.
+
+Section 4
+Engagement de pilotes n’ayant pas de brevet de pilote militaire
+Art. 24
+1 Les Forces aériennes peuvent faire appel à des pilotes n’ayant pas le brevet de pi-
+
+lote militaire pour effectuer des vols du Service de transport aérien de la Confédération (STAC) ainsi que, à titre exceptionnel, pour instruire des pilotes militaires et
+pour effectuer des engagements sur des aéronefs militaires.17 Les engagements sur
+des avions de combat font exception.
+2 Le DDPS règle le statut de ces pilotes selon la demande des Forces aériennes.
 
 Chapitre 3
 Opérateurs de bord, opérateurs FLIR de carrière et photographes
@@ -601,10 +655,12 @@ Admission
 
 1 Est admise à être instruite comme opérateur de bord de milice la personne qui:
 
+16
+17
+
 a.
 
-a terminé avec succès une école secondaire ou une école équivalente, un
-apprentissage ou une école moyenne;
+a terminé avec succès une école secondaire ou une école équivalente, un apprentissage ou une école moyenne;
 
 b.
 
@@ -625,6 +681,14 @@ a subi avec succès un examen technique d’aptitude;
 f.
 
 jouit d’une excellente réputation;
+Nouvelle teneur selon le ch. I de l'O du DDPS du 21 juin 2006 (RO 2006 2667).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 3 déc. 2004 (RO 2004 5045).
+
+9
+
+512.271.1
+
+Instruction
 
 g.
 
@@ -663,12 +727,6 @@ Début du service de vol
 Les opérateurs de bord de milice commencent leur service de vol (cours
 d’entraînement, entraînement individuel) après avoir été brevetés.
 
-9
-
-512.271.1
-
-Instruction
-
 Section 2
 
 Opérateurs de bord de carrière
@@ -706,7 +764,14 @@ de trois jours au plus.
 
 des besoins avérés de l’employeur, admettre d’autres conditions au sens de l’al. 1,
 let. a ou b.
+
+10
+
+Membres du service de vol militaire
+
 Art. 30
+
+512.271.1
 
 Instruction
 
@@ -729,9 +794,6 @@ Conditions d’engagement
 1 Peut être engagée comme opérateur FLIR de carrière dès le début de l’instruction
 
 de base la personne qui:
-
-10
-
 a.
 
 après avoir fréquenté une école secondaire ou une école équivalente a terminé avec succès un apprentissage ou une école moyenne;
@@ -761,10 +823,6 @@ g.
 a été déclarée apte après avoir subi un examen d’aptitudes professionnelles
 de trois jours au plus.
 
-Membres du service de vol militaire
-
-512.271.1
-
 2 Le chef de l’armée peut, dans des cas exceptionnels dûment justifiés et en fonction
 
 des besoins avérés de l’employeur, reconnaître d’autres qualifications professionnelles au sens de l’al. 1, let. A, ainsi que d’autres conditions sur le plan militaire.
@@ -784,6 +842,12 @@ b.
 une formation technique de 103 jours au plus.
 
 2 Les Forces aériennes fixent le programme d’instruction.
+
+11
+
+512.271.1
+
+Instruction
 
 Section 4
 
@@ -846,12 +910,6 @@ une formation technique de 103 jours au plus.
 
 2 Les Forces aériennes fixent le programme d’instruction.
 
-11
-
-512.271.1
-
-Instruction
-
 Chapitre 4
 Section 1
 
@@ -860,6 +918,8 @@ Admission
 
 Art. 35
 1 Est admise à être instruite comme éclaireur parachutiste de milice la personne qui:
+
+12
 
 a.
 
@@ -873,12 +933,15 @@ c.
 
 n’excède pas l’âge maximal de 25 ans;
 
+512.271.1
+
+Membres du service de vol militaire
+
 d.
 
-a suivi avec succès la formation aéronautique prévue par l’art. 103a de la loi
-fédérale du 21 décembre 1948 sur l’aviation11 ou une formation privée de
-parachutiste et est détentrice d’un permis valable de l’Aéro-Club de Suisse,
-et
+a suivi avec succès la formation aéronautique prévue par l’art. 103a LA18 ou
+une formation privée de parachutiste et est détentrice d’un permis valable de
+l’Aéro-Club de Suisse, et
 
 e.
 
@@ -935,17 +998,7 @@ Compétence
 
 Les Forces aériennes procèdent aux changements de classification pour le début de
 l’année.
-11
-
-12
-
-RS 748.0
-
-Membres du service de vol militaire
-
 Art. 38
-
-512.271.1
 
 Réduction et augmentation de la durée du service
 
@@ -953,7 +1006,17 @@ Si les besoins militaires et le niveau d’instruction le permettent ou l’exig
 50 % au plus le nombre de sauts prévu à l’art. 36 ou augmenter de 25 % au plus le
 nombre de sauts et le nombre de jours de l’entraînement individuel selon l’art. 6
 OSV.
+
+18
+
+RS 748.0
+
+13
+
+512.271.1
 Art. 39
+
+Instruction
 
 Entraînement
 
@@ -994,12 +1057,6 @@ Art. 42
 l’examen d’aptitudes de trois jours au plus peuvent être admis à l’instruction spéciale d’éclaireur parachutiste. Celle-ci dure six mois au plus.
 2 Les Forces aériennes fixent le programme d’instruction.
 
-13
-
-512.271.1
-
-Instruction
-
 Chapitre 5
 Section 1
 
@@ -1012,6 +1069,13 @@ Définition
 
 Sont considérés comme opérateurs de drone les pilotes de drone et les opérateurs de
 charge utile de drone.
+
+14
+
+512.271.1
+
+Membres du service de vol militaire
+
 Art. 44
 
 Admission
@@ -1094,21 +1158,21 @@ Opérateurs de drone dans les EM
 
 *
 
-14
-
 La moitié des heures de vol au maximum peut être accomplie sur le simulateur.
 
-Membres du service de vol militaire
-
 Art. 46
-
-512.271.1
 
 Heures de vol
 
 Si les besoins militaires et le niveau d’instruction le permettent ou l’exigent, les Forces aériennes peuvent, par directive, réduire de 30 % au plus ou augmenter de 25 %
 au plus le nombre d’heures de vol prévu à l’art. 46.
+
+15
+
+512.271.1
 Art. 47
+
+Instruction
 
 Début du service de vol de drone
 
@@ -1161,12 +1225,7 @@ de trois jours au plus.
 
 2 Les Forces aériennes statuent sur l’admission pour toute formation spécialisée.
 
-15
-
-512.271.1
 Art. 50
-
-Instruction
 
 Instruction
 
@@ -1183,6 +1242,10 @@ une formation technique de 150 jours au plus.
 
 2 Les Forces aériennes fixent le programme d’instruction.
 
+16
+
+Membres du service de vol militaire
+
 Chapitre 6
 
 Dispositions finales
@@ -1191,26 +1254,28 @@ Art. 51
 
 Abrogation du droit en vigueur
 
+512.271.1
+
 Les ordonnances suivantes sont abrogées:
 a.
 
 l’ordonnance du DDPS du 19 mai 2003 concernant les pilotes militaires
-(OpiM)12;
+(OpiM)19;
 
 b.
 
 l’ordonnance du DDPS du 19 mai 2003 concernant les opérateurs de bord,
 les opérateurs FLIR de carrière et les photographes de bord de carrière
-(OOP)13;
+(OOP)20;
 
 c.
 
-l’ordonnance du DDPS du 19 mai 2003 concernant les éclaireurs parachutistes (OEPa)14;
+l’ordonnance du DDPS du 19 mai 2003 concernant les éclaireurs parachutistes (OEPa)21;
 
 d.
 
 l’ordonnance du DDPS du 29 juin 2000 concernant les opérateurs de
-drone15.
+drone22.
 
 Art. 52
 
@@ -1219,27 +1284,26 @@ Dispositions transitoires
 1 Les candidats qui ont achevé en 2003 les cours de l’instruction aéronautique prépa-
 
 ratoire sont admis conformément à l’ordonnance du 8 décembre 1994 concernant les
-pilotes militaires dans sa version du 25 février 199816.
-2 L’âge de 50 ans constitue l’âge maximal de la catégorie B/2 (art.20), cela jusqu’à
+pilotes militaires dans sa version du 25 février 199823.
+2 L’âge de 50 ans constitue l’âge maximal de la catégorie B/2 (art. 20), cela jusqu’à
 
 la fin 2004.
 3 Les appointés et soldats incorporés dans la compagnie d’éclaireurs parachutistes
 
 restent soumis aux modalités d’entraînement de l’ordonnance du 19 mai 2003
-concernant les éclaireurs parachutistes17 (art. 4 à 11) jusqu’à la fin de leurs obligations militaires.
+concernant les éclaireurs parachutistes24 (art. 4 à 11) jusqu’à la fin de leurs obligations militaires.
 Art. 53
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
-12
-13
-14
-15
-16
-17
 
-16
+19
+20
+21
+22
+23
+24
 
 [RO 2003 1315]
 [RO 2003 1322]
@@ -1247,3 +1311,11 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 [RO 2000 1747]
 [RO 1995 490, 1998 959. RO 2003 1315 art. 18]
 [RO 2003 1328]
+
+17
+
+512.271.1
+
+18
+
+Instruction
