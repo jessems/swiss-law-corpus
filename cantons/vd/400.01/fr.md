@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "400.01"
 title: "LOI scolaire"
 lang: "fr"
-version: "2005-08-01"
-source: "https://www.lexfind.ch/tolv/110410/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/110412/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20638"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 scolaire
 (LS)
-du 12 juin 1984 (état: 01.08.2005)
+du 12 juin 1984 (état: 01.07.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -245,7 +245,7 @@ Le règlement A en fixe le contenu, l'usage et son devenir en fin de scolarité.
 
 Art. 9
 
-Conditions de promotion A, 14, 15, 22
+Conditions de promotion 14, 15, 22
 
 1
 
@@ -1276,11 +1276,12 @@ Art. 67
 
 L. scolaire
 
-c) Nomination
+c) Nomination 23
 
 1
 
-Les commissions scolaires communales, de groupement, d'établissement ou d'arrondissement sont nommées tous les quatre ans après le renouvellement des autorités communales.
+Les commissions scolaires communales, de groupement, d'établissement ou d'arrondissement sont nommées tous les cinq ans après le renouvellement des autorités
+communales.
 2
 
 L'autorité de nomination est la ou les municipalités.
