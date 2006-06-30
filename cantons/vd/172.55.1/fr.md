@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2006-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1fe5cbcf-c4d4-4fb2-960a-5853eb6a6a30/html"
+version: "2006-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/49fb806f-990d-4366-a0d9-7f22b7b7bba5/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -220,6 +220,8 @@ arrête
 | 31. | Attestation |  |  | Fr. 25.- | à | Fr. 50.- |
 | 32. | Examen des cas douteux de droit de cité (art. 47 de la loi sur le droit de cité vaudois ) |  |  | Fr. 105.- | à | Fr. 635.- |
 | 33. | Etablissement de déclaration relative aux données personnelles |  |  | Fr. 25.- | à | Fr. 50.- |
+| 34. | Décision statuant sur les plans d'aménagement du territoire et sur les autres documents de référence d'aménagement du territoire |  |  |  |  |  |
+|  | Notification des décisions communales statuant sur les oppositions dirigées contre les décisions du législatif communal selon les frais effectifs |  |  | Fr. 250.- | à | Fr. 1500.- |
 
 # Chapitre IV Département de la santé et de l'action sociale
 
@@ -296,19 +298,14 @@ arrête
 | 2. | Patentes et autorisations de prêteurs sur gages et de marchands d'occasions, de maîtres de ski |  | Fr. 40.- | à | Fr. 250.- |
 | 3. | Autorisation de loterie et tombola |  | Fr. 25.- | à | Fr. 500.- |
 | 4. | Approbation des plans de construction, de transformation ou d'agrandissement des entreprises |  | Fr. 50.- | à | Fr. 1700.- |
-| 5. | Autorisation provisoire ou définitive d'exploiter les entreprises |  | Fr. 50.- | à | Fr. 900.- |
-| 6. | Permis concernant la durée du travail (nombre global d'heures supplémentaires), valable pour trois mois au maximum |  |  |  |  |
-|  | - | de 1 à 200 heures |  |  | Fr. 20.- |
-|  | - | de 201 à 400 heures et ainsi de suite, avec augmentation de Fr. 7.- par tranche de 300, jusqu'à un maximum de Fr. 150.- |  |  | Fr. 30.- |
-| 7. | Permis de travail continu, de nuit, du dimanche, en équipes |  |  |  |  |
-|  | a) | 7 jours |  |  | Fr. 20.- |
-|  | b) | d'une durée maximale de 3 mois |  |  | Fr. 40.- |
-|  | c) | d'une durée maximale d'une année |  |  | Fr. 120.- |
-| 8. | Permis de déplacement des limites du travail de jour |  |  |  |  |
-|  | a) | 7 jours |  |  | Fr. 20.- |
-|  | b) | d'une durée maximale de 3 mois |  |  | Fr. 40.- |
-|  | c) | d'une durée maximale d'une année |  |  | Fr. 120.- |
-| 9. | Dispense de la tenue du livret de travail des chauffeurs (par chauffeur) |  |  |  | Fr. 20.- |
+| 5. | Autorisation provisoire ou définitive d'exploiter les entreprises |  | Fr. 150.- | à | Fr. 1200.- |
+| 6. | Permis d'utiliser et d'installer des récipients sous pression |  |  |  | Fr. 350.- |
+| 7. | Permis de travail continu, de nuit et du dimanche |  |  |  |  |
+|  | a) | 7 jours |  |  | Fr. 40.- |
+|  | b) | d'une durée maximale de 3 mois |  |  | Fr. 80.- |
+|  | c) | d'une durée maximale d'une année |  |  | Fr. 240.- |
+| 8. | ... |  |  |  |  |
+| 9. | Dispense de la tenue du registre de la durée du travail, de la conduite et du repos, dispense de la tenue du livret de travail des chauffeurs (par chauffeur) |  |  |  | Fr. 40.- |
 | 10. | Pour toute autre décision ou autorisation d'exception (loi sur le travail ) |  | Fr. 20.- | à | Fr. 200.- |
 | 11. | Première autorisation annuelle de main-d'oeuvre étrangère |  |  |  | Fr. 400.- |
 | 12. | Renouvellement d'une autorisation annuelle ou changement d'employeur |  |  |  | Fr. 100.- |
@@ -367,7 +364,7 @@ arrête
 | 1. | Autorisation d'utilisation à bien plaire du domaine public |  |  |  |  |
 |---|---|---|---|---|---|
 |  | a) | Etablissement du dossier | fixe de Fr. 160.- |  |  |
-|  | b) | Usage du domaine public, finance annuelle | Fr. 60.- | à | Fr. 30'000.- |
+|  | b) | Usage du domaine public, finance annuelle | Fr. 60.- | à | Fr. 30 000.- |
 | 2. | Transfert d'une autorisation à bien plaire |  | Fr. 60.- | à | Fr. 250.- |
 | 3. | Annulation d'une autorisation ou d'un permis non utilisé |  |  |  | Fr. 60.- |
 | 4. | Convention avec mention de précarité de construction |  |  |  | Fr. 200.- |
@@ -396,9 +393,9 @@ arrête
 | 16. | a) | examen des plans d'enquête, contrôle des installations existantes et nouvelles | (minimum Fr. 150.- maximum Fr. 1500.-) |  |  |
 |  | b) | octroi du permis pour la révision et l'adaptation des réservoirs et conduites |  |  | Fr. 2500.- |
 | 17. | Déplacements pour visions locales, inspections et contrôles |  | Fr. 120.- par heure et fraction d'heure |  |  |
-| 18. | Autorisation de morcellement du sol ou de modification de l'affectation du sol |  | Fr. 200.- | à | Fr. 1400.- |
-| 19. | Examen préalable de projet d'aménagements sur routes cantonales et sur routes communales pour des bénéficiaires privés |  | Fr. 160.- à Fr. 3'000.- (selon le temps consacré et la complexité du dossier) |  |  |
-| 20. | Mise à l'enquête publique des projets sur routes cantonales, hors traversée de localité, pour des bénéficiaires privés |  | Fr. 500.- à Fr. 20'000.- (selon le temps consacré et la complexité du dossier |  |  |
+| 18. | Autorisation de morcellement du sol |  | Fr. 200.- | à | Fr. 1400.- |
+| 19. | Examen préalable de projet d'aménagements sur routes cantonales et sur routes communales pour des bénéficiaires privés |  | Fr. 160.- à Fr. 3000.- (selon le temps consacré et la complexité du dossier) |  |  |
+| 20. | Mise à l'enquête publique des projets sur routes cantonales, hors traversée de localité, pour des bénéficiaires privés |  | Fr. 500.- à Fr. 20 000.- (selon le temps consacré et la complexité du dossier |  |  |
 
 # Chapitre VII Département des finances[^23]
 
@@ -471,6 +468,22 @@ Ces émoluments sont perçus par le Département des infrastructures.
 
 <sup>2</sup> Sont en outre réservés les différents émoluments prévus dans les lois et arrêtés spéciaux.
 
+###### Art. 11a[^28]
+
+<sup>1</sup>
+
+| Décisions de suspension de travaux, de remise en état et toutes autres décisions, prestations, expertises liées à une construction illicite hors de la zone à bâtir ainsi que les frais de gestion du dossier |  |  |  |
+|---|---|---|---|
+| Ces émoluments sont perçus par le Département des institutions et des relations extérieures | Fr. 500.- | à | Fr. 10 000.- |
+
+###### Art. 11b[^29]
+
+<sup>1</sup>
+
+| Examen des plans d'aménagement du territoire et autres documents de référence d'aménagement du territoire, y compris frais de gestion du dossier |  |  |  |
+|---|---|---|---|
+| Ces émoluments sont perçus par le Département des institutions et des relations extérieures | Fr. 250.- | à | Fr. 5000.- |
+
 ###### Art. 12
 
 <sup>1</sup>
@@ -486,7 +499,7 @@ Ces émoluments sont perçus par le Département des infrastructures.
 
 <sup>1</sup> Les départements peuvent exiger le dépôt préalable, par les intéressés, d'une somme équivalente aux émoluments, frais spéciaux et débours, qui peuvent être perçus en application du présent règlement.
 
-###### Art. 15[^28]
+###### Art. 15[^30]
 
 <sup>1</sup> Pour chaque perception faite en application du présent règlement, il sera apposé l'estampille sur les documents soumis à l'émolument ou il sera délivré une quittance dont le double restera attaché à la souche pour le contrôle.
 
@@ -512,7 +525,7 @@ Ces émoluments sont perçus par le Département des infrastructures.
 [^6]: Loi du 04.05.2004 sur la protection des mineurs (BLV 850.41)
 [^7]: Règlement du 02.02.2005 d'application de la loi du 04.05.2004 sur la protection des mineurs ( BLV 850.41.1)
 [^8]: Historique: Modif. 32 du 26.03.2014 (Modification ; entrée en vigueur au 01.04.2014)
-[^9]: Historique: Modif. 1 du 04.03.2002 (Abrogation Al. 1 B ch.15-18; entrée en vigueur au 04.03.2002) / Modif. 2 du 16.12.2002 (Abrogation Al. 1 B ch.20-23; entrée en vigueur au 01.01.2003) / Modif. 10 du 06.04.2005 (Modification Al. 1 B ch.25-28; entrée en vigueur au 01.05.2005; Introduction Al. 1 B ch. 29-33; entrée en vigueur au 01.05.2005) / Modif. 20 du 21.12.2005 (Introduction Al. 1 ch.34; entrée en vigueur au 01.02.2006; Introduction Art. 11a; entrée en vigueur au 01.02.2006; Introduction Art. 11b; entrée en vigueur au 01.02.2006) / Modif. 26 du 05.11.2008 (Introduction Al. 1 ch.35; entrée en vigueur au 01.01.2009) / Modif. 32 du 26.03.2014 (Introduction Al. 1 ch.36; entrée en vigueur au 01.04.2014) / Modif. 37 du 21.03.2018 (Abrogation Al. 1 ch.25-ch.33; entrée en vigueur au 01.01.2018) / Modif. 38 du 03.10.2018 (Modification Al. 1; entrée en vigueur au 01.11.2018) / Modif. 39 du 13.03.2019 (Modification Al. 1, b, 19, a; entrée en vigueur au 01.04.2019; Abrogation Al. 1, b, 19, b; entrée en vigueur au 01.04.2019) / Modif. 42 du 15.06.2022 (Abrogation Al. 1, b, 10,4,5,6,7,8,9; entrée en vigueur au 01.07.2022) / Modif. 45 du 19.03.2025 (Modification Al. 1; entrée en vigueur au 19.03.2025; Modification Al. 1, b, 36; entrée en vigueur au 19.03.2025; Introduction Al. 1, b, 36, a-c; entrée en vigueur au 19.03.2025; Modification Al. 1, b, 38; entrée en vigueur au 19.03.2025)
+[^9]: Historique: Modif. 1 du 04.03.2002 (Abrogation Al. 1 B ch.15-18; entrée en vigueur au 04.03.2002) / Modif. 2 du 16.12.2002 (Abrogation Al. 1 B ch.20-23; entrée en vigueur au 01.01.2003) / Modif. 10 du 06.04.2005 (Modification Al. 1 B ch.25-28; entrée en vigueur au 01.05.2005; Introduction Al. 1 B ch. 29-33; entrée en vigueur au 01.05.2005) / Modif. 20 du 21.12.2005 (Introduction Al. 1 ch.34; entrée en vigueur au 01.02.2006) / Modif. 26 du 05.11.2008 (Introduction Al. 1 ch.35; entrée en vigueur au 01.01.2009) / Modif. 32 du 26.03.2014 (Introduction Al. 1 ch.36; entrée en vigueur au 01.04.2014) / Modif. 37 du 21.03.2018 (Abrogation Al. 1 ch.25-ch.33; entrée en vigueur au 01.01.2018) / Modif. 38 du 03.10.2018 (Modification Al. 1; entrée en vigueur au 01.11.2018) / Modif. 39 du 13.03.2019 (Modification Al. 1, b, 19, a; entrée en vigueur au 01.04.2019; Abrogation Al. 1, b, 19, b; entrée en vigueur au 01.04.2019) / Modif. 42 du 15.06.2022 (Abrogation Al. 1, b, 10,4,5,6,7,8,9; entrée en vigueur au 01.07.2022) / Modif. 45 du 19.03.2025 (Modification Al. 1; entrée en vigueur au 19.03.2025; Modification Al. 1, b, 36; entrée en vigueur au 19.03.2025; Introduction Al. 1, b, 36, a-c; entrée en vigueur au 19.03.2025; Modification Al. 1, b, 38; entrée en vigueur au 19.03.2025)
 [^10]: Loi du 09.05.1983 sur le contrôle des habitants (BLV 142.01)
 [^11]: Loi du 14.12.1937 sur la presse (BLV 449.11)
 [^12]: Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
@@ -525,14 +538,16 @@ Ces émoluments sont perçus par le Département des infrastructures.
 [^19]: Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15)
 [^20]: Règlement du 06.05.1988 appliquant la loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15.1)
 [^21]: Loi du 11.12.1989 concernant l'aliénation d'appartements loués (BLV 840.13)
-[^22]: Historique: Modif. 12 du 10.08.2005 (Modification Al. 1 ch.14; entrée en vigueur au 01.09.2005) / Modif. 17 du 30.11.2005 (Modification Al. 1 ch.1,2,8,9,10; entrée en vigueur au 01.01.2006; Introduction Al. 1 ch.19,20; entrée en vigueur au 01.01.2006) / Modif. 20 du 21.12.2005 (Introduction Art. 3, Al. 1 ch.34; entrée en vigueur au 01.02.2006; Modification Al. 1 ch.18; entrée en vigueur au 01.02.2006; Introduction Art. 11a; entrée en vigueur au 01.02.2006; Introduction Art. 11b; entrée en vigueur au 01.02.2006) / Modif. 28 du 16.06.2010 (Abrogation Al. 1 ch.18; entrée en vigueur au 25.06.2010) / Modif. 30 du 16.03.2011 (Introduction Al. 1 ch.21; entrée en vigueur au 01.04.2011)
+[^22]: Historique: Modif. 12 du 10.08.2005 (Modification Al. 1 ch.14; entrée en vigueur au 01.09.2005) / Modif. 17 du 30.11.2005 (Modification Al. 1 ch.1,2,8,9,10; entrée en vigueur au 01.01.2006; Introduction Al. 1 ch.19,20; entrée en vigueur au 01.01.2006) / Modif. 20 du 21.12.2005 (Modification Al. 1 ch.18; entrée en vigueur au 01.02.2006) / Modif. 28 du 16.06.2010 (Abrogation Al. 1 ch.18; entrée en vigueur au 25.06.2010) / Modif. 30 du 16.03.2011 (Introduction Al. 1 ch.21; entrée en vigueur au 01.04.2011)
 [^23]: Historique: Modif. 35 du 18.05.2016 (Modification ; entrée en vigueur au 01.01.2017)
 [^24]: Historique: Modif. 3 du 05.02.2003 (Modification Art. 7; entrée en vigueur au 01.03.2003) / Modif. 7 du 23.06.2004 (Introduction Al. 1 ch.8; entrée en vigueur au 01.07.2004) / Modif. 11 du 22.06.2005 (Modification Al. 1 ch.8; entrée en vigueur au 01.07.2005) / Modif. 25 du 20.12.2006 (Modification Al. 1 a-h; entrée en vigueur au 01.03.2007; Introduction Al. 1 i; entrée en vigueur au 01.03.2007) / Modif. 26 du 05.11.2008 (Introduction Art. 3, Al. 1 ch.35; entrée en vigueur au 01.01.2009; Abrogation Al. 1 ch.8; entrée en vigueur au 01.01.2009) / Modif. 35 du 18.05.2016 (Modification Al. 1; entrée en vigueur au 01.01.2017; Introduction Art. 15, Al. 3; entrée en vigueur au 01.01.2017)
 [^25]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
 [^26]: Règlement du 22.10.1997 fixant la procédure de recours devant les autorités administratives inférieures ( BLV 172.53.1). Abrogé par arrêté du 24.03.2010 épurant la législation vaudoise à fin 2009
 [^27]: Historique: Modif. 15 du 09.11.2005 (Modification Al. 1, 4; entrée en vigueur au 01.12.2005; Abrogation Al. 2, 3; entrée en vigueur au 01.12.2005)
-[^28]: Historique: Modif. 35 du 18.05.2016 (Introduction Al. 3; entrée en vigueur au 01.01.2017)
-[^29]: Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
-[^30]: Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (RS 837.0)
-[^31]: Voir l'organigramme de l'Etat de Vaud
-[^32]: Loi du 18.12.1934 chargeant le Conseil d’Etat de fixer, par voie d’arrêtés, les émoluments à percevoir pour les actes ou décisions émanant du Conseil d’Etat ou de ses départements (BLV 172.55)
+[^28]: Historique: Modif. 20 du 21.12.2005 (Introduction Art. 11a; entrée en vigueur au 01.02.2006)
+[^29]: Historique: Modif. 20 du 21.12.2005 (Introduction Art. 11b; entrée en vigueur au 01.02.2006)
+[^30]: Historique: Modif. 35 du 18.05.2016 (Introduction Al. 3; entrée en vigueur au 01.01.2017)
+[^31]: Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
+[^32]: Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (RS 837.0)
+[^33]: Voir l'organigramme de l'Etat de Vaud
+[^34]: Loi du 18.12.1934 chargeant le Conseil d’Etat de fixer, par voie d’arrêtés, les émoluments à percevoir pour les actes ou décisions émanant du Conseil d’Etat ou de ses départements (BLV 172.55)
