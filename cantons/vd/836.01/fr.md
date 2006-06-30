@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "836.01"
 title: "LOI sur les allocations familiales"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/108534/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/108537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20447"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur les allocations familiales
 (LAlloc)
-du 30 novembre 1954 (état: 01.01.2005)
+du 30 novembre 1954 (état: 01.07.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -529,10 +529,10 @@ Chapitre V
 
 Administration
 
-Art. 15 5, 11
+Art. 15 5, 11, 15
 1
 La Caisse générale est administrée par un conseil de sept à neuf membres, avec
-trois suppléants, nommés pour quatre ans par le Conseil d'Etat, qui fixe leur rétribution, et rééligibles.
+trois suppléants, nommés pour cinq ans par le Conseil d'Etat, qui fixe leur rétribution, et rééligibles.
 
 836.01
 
@@ -608,7 +608,7 @@ Les frais d'administration, y compris la rétribution des membres du conseil d'a
 
 Sont cependant à la charge de l'Etat les frais résultant de l'exécution de tâches générales confiées par la présente loi soit à la Caisse elle-même (art. 4, al. 2), soit au
 conseil d'administration de cette caisse (art. 5, al. 1, art. 6, al. 2 et 3 et art. 8 et 14,
-al. 2, lettre c) A.
+al. 2, lettre c).
 
 Chapitre Vbis
 
