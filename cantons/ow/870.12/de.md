@@ -1,18 +1,18 @@
 ---
 jurisdiction: "OW"
 number: "870.12"
-title: "Verordnung über die Bevorschussung von Unterhaltsbeiträgen und Inkassohilfe"
+title: "Verordnung über das Inkasso und die Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/67476/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/67478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13154"
 format: "pdf"
 ---
 
 870.12
 Verordnung
-über die Bevorschussung von Unterhaltsbeiträgen
-und Inkassohilfe1
+über das Inkasso und die Bevorschussung von
+Unterhaltsbeiträgen1
 vom 10. November 19832
 
 Der Kantonsrat des Kantons Obwalden
@@ -36,18 +36,15 @@ Gegenstand
 
 Bevorschusst werden die seit Antragstellung auf Bevorschussung neu fällig
 gewordenen Unterhaltsbeiträge. Sie sind der Sozialbehörde abzutreten.
-
 2
 
 Vorschüsse werden nur aufgrund eines Rechtstitels gewährt, der den
 Unterhaltsbeitrag festlegt.
-
 3
 
 Rechtstitel im Sinne dieser Verordnung sind rechtskräftige Urteile und
 vorsorgliche Massnahmenentscheide schweizerischer Gerichte, die in
 Anwesenheit der Pflichtigen ergangen sind.
-
 4
 
 Rechtstitel anderer Art erfordern vorgängig einen Entscheid der
@@ -61,11 +58,10 @@ Genehmigung,
 b. Urteile, die in Abwesenheit des unterhaltspflichtigen Elternteils gefällt
 wurden,
 c. ausländische Urteile.
-
 5
-
 Die Bevorschussung ist keine wirtschaftliche Hilfe im Sinne der
 Sozialhilfegesetzgebung.
+
 Art. 3
 
 Ausschluss
@@ -77,7 +73,8 @@ c. das Kind sich dauernd im Ausland aufhält;
 d. die Eltern zusammenwohnen;
 e. die erforderlichen Auskünfte vorenthalten werden;
 
-V über Bevorschussung von Unterhaltsbeiträgen und Inkassohilfe
+Verordnung über das Inkasso und die Bevorschussung von
+Unterhaltsbeiträgen
 
 870.12
 
@@ -94,15 +91,18 @@ Umfang
 Die Höhe eines Vorschusses richtet sich nach der im massgeblichen
 Rechtstitel festgesetzten Summe. Sie darf jedoch den Betrag der höchsten
 einfachen Waisenrente der eidgenössischen Alters- und Hinterlassenenversicherung nicht übersteigen.
-
 2
 
 Ein Vorschuss wird ausgerichtet, soweit der Elternteil, der für das Kind
-sorgt, eine bestimmte Einkommensgrenze nicht erreicht; er darf jedoch nicht
-höher sein als der Unterschied zwischen dem anrechenbaren Einkommen
-und der Einkommensgrenze. Anrechenbares Einkommen und Einkommensgrenze richten sich nach den Bestimmungen über die Ergänzungsleistungen
-zur eidgenössischen Alters- und Hinterlassenen- und Invalidenversicherung.
-
+sorgt, den Lebensbedarf mit seinem Einkommen nicht zu decken vermag.
+Bei der Berechnung des Lebensbedarfs sind das anrechenbare Einkommen
+und die anrechenbaren Ausgaben eines beistandspflichtigen Stiefelternteils,
+eines eingetragenen Partners oder einer eingetragenen Partnerin bzw. eines
+Partners oder einer Partnerin in einer gefestigten Beziehung (Konkubinat,
+gleichgeschlechtliche Partnerschaft) zu berücksichtigen. Massgebend sind
+anrechenbare Einkommen und Ausgaben nach den Bestimmungen über die
+Ergänzungsleistungen zur eidgenössischen Alters-, Hinterlassenen- und
+Invalidenversicherung.5
 3
 
 Bei einer notwendigen Fremdplatzierung
@@ -121,8 +121,8 @@ Zuständigkeit
 
 1
 
-Die Pflicht zur Bevorschussung obliegt gemäss Art. 7 des Sozialhilfegesetzes der Einwohnergemeinde am Unterstützungswohnsitz des Kindes.
-
+Die Pflicht zur Bevorschussung obliegt der Einwohnergemeinde am
+zivilrechtlichen Wohnsitz des anspruchsberechtigten Kindes.6
 2
 
 Höhe und Dauer des Vorschusses werden von der Sozialbehörde
@@ -135,72 +135,76 @@ Rückforderung und Rückerstattung
 
 Bevorschusste Unterhaltsbeiträge werden beim pflichtigen Elternteil
 zurückgefordert.
-
 2
 
 Bezahlt der Schuldner bevorschusste Unterhaltsbeiträge an das Kind oder
 den berechtigten Elternteil, so sind die Vorschüsse zurückzuerstatten.
-
 3
 
 Vorbehalten bleibt die Pflicht zur Rückerstattung, wenn ein Vorschuss
 unrechtmässig bezogen wurde oder das Kind durch Beerben des pflichtigen
 Elternteils zu Vermögen kommt.
-
 4
-
 Der Rückerstattungsanspruch ist unverzinslich, wenn der Vorschuss
 rechtmässig bezogen wurde.
-Art. 6a5
 
-Inkassohilfe
+Art. 6a7
+
+Inkasso8
 
 1
 
-Erfüllt die verpflichtete Person die Unterhaltspflicht gegenüber Kindern
-oder dem Ehegatten nicht, so ist der berechtigten Person auf Gesuch hin bei
-der Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und
+Erfüllt die verpflichtete Person die Unterhaltspflicht gegenüber Kindern oder
+dem Ehegatten nicht, so ist der berechtigten Person auf Gesuch hin bei der
+Vollstreckung des Unterhaltsanspruchs in geeigneter Weise und
 unentgeltlich zu helfen.
 2
 
 Bei der unentgeltlichen Inkassohilfe werden insbesondere Kostenvorschüsse für Betreibungskosten geleistet.
-6
-
 3
 
-Die Pflicht zur Inkassohilfe obliegt gemäss Art. 7 des Sozialhilfegesetzes
-der Einwohnergemeinde am Wohnsitz der unterstützungsberechtigten
-Person.
+Die Pflicht zur Führung des Inkassos für das anspruchsberechtigte Kind
+und für anspruchsberechtigte Ehegatten obliegt der Einwohnergemeinde am
+zivilrechtlichen Wohnsitz des anspruchsberechtigten Ehegatten oder
+Kindes.9
+
+Verordnung über das Inkasso und die Bevorschussung von
+Unterhaltsbeiträgen
 Art. 7
+
+870.12
 
 Ergänzende Erlasse
 
 Im übrigen sind die Regelungen des Sozialhilfegesetzes und der
 Sozialhilfeverordnung sinngemäss anwendbar.
-
-V über Bevorschussung von Unterhaltsbeiträgen und Inkassohilfe
-
 Art. 8
-
-870.12
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.7
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.10
 
 1
 2
+
 3
 4
 5
 6
 7
+8
+9
+10
 
-Geändert durch Nachtrag vom 15. Oktober 1999
+Geändert durch Nachtrag vom 5. Mai 2006
 LB XVIII, 280; geändert durch Nachtrag vom 15. Oktober 1999, in Kraft seit 1. Januar
-2000 (LB XXV, 351)
+2000 (LB XXV, 351), und Nachtrag vom 5. Mai 2006, in Kraft seit 1. Juli 2006
+(ABl 2006, 682)
 SR 210
-LB XVIII, 259
+GDB 870.1
+Geändert durch Nachtrag vom 5. Mai 2006
+Geändert durch Nachtrag vom 5. Mai 2006
 Eingefügt durch Nachtrag vom 15. Oktober 1999
-LB XVIII, 259
+Geändert durch Nachtrag vom 5. Mai 2006
+Geändert durch Nachtrag vom 5. Mai 2006
 Vom Regierungsrat auf 1. Januar 1985 in Kraft gesetzt
