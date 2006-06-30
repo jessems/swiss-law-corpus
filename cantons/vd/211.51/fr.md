@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.51"
 title: "LOI d'application de la loi fédérale du 16 décembre 1983 sur l'acquisition d'immeubles par des personnes à l'étranger"
 lang: "fr"
-version: "1997-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1261b4d6-dcac-4e2d-af73-5fc452f1ab14/html"
+version: "2006-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2f13afdf-0113-43c7-b67e-bc44c3a108d7/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19663"
 format: "portal-html"
 ---
@@ -79,7 +79,7 @@ décrète
 
 <sup>1</sup> L'autorité de première instance est la Commission foncière, section II (art. 15, al. 1, litt. a, LFAIE)[^1] .
 
-<sup>2</sup> Elle se compose de cinq membres et de quatre suppléants nommés pour quatre ans par le Conseil d'Etat; elle s'adjoint un ou plusieurs secrétaires pour la rédaction de ses décisions. Ses décisions sont valablement prises si trois de ses membres ou suppléants au moins sont réunis.
+<sup>2</sup> Elle se compose de cinq membres et de quatre suppléants nommés pour cinq ans par le Conseil d'Etat; elle s'adjoint un ou plusieurs secrétaires pour la rédaction de ses décisions. Ses décisions sont valablement prises si trois de ses membres ou suppléants au moins sont réunis.
 
 <sup>3</sup> Le Conseil d'Etat en organise le secrétariat[^11] .
 
