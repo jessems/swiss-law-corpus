@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/213"
 title: "Ordinanza del 29 marzo 2000 relativa alla legge federale concernente l'imposta sul valore aggiunto (OLIVA)"
 short: "OLIVA"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20050101-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/213/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-213-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernente l’imposta sul valore aggiunto
 641.201
 
 (OLIVA)
-del 29 marzo 2000 (Stato 28 dicembre 2004)
+del 29 marzo 2000 (Stato 20 giugno 2006)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 2 settembre 19991 concernente l’imposta sul valore
@@ -66,6 +66,16 @@ RS 641.20
 
 Imposte
 
+Sezione 1a:2 Prestazioni di aircraft management e prestazioni analoghe
+(art. 14 cpv. 3 LIVA)
+
+Art. 1a
+È considerato luogo delle prestazioni di servizi di gestione e d’esercizio di aeromobili (aircraft management) e delle prestazioni analoghe concernenti segnatamente
+navi, vagoni ferroviari e contenitori, come pure di parti di prestazioni simili, quello
+nel quale il destinatario ha la sede della sua attività economica o uno stabilimento
+d’impresa per i quali vengono effettuate le prestazioni, oppure, in assenza di simile
+sede o stabilimento, il suo domicilio o il luogo dal quale svolge la sua attività.
+
 Sezione 2: Cure mediche escluse dall’imposta
 (art. 18 n. 3 LIVA)
 
@@ -96,6 +106,10 @@ volti ad appurare le pretese secondo il diritto delle assicurazioni sociali.
 
 3 Non sono considerati cure mediche segnatamente:
 
+2
+
+2
+
 a.
 
 gli esami, le consulenze e i trattamenti miranti unicamente a migliorare il
@@ -112,6 +126,12 @@ con un trattamento concreto della persona esaminata, fatto salvo il capoverso 2 
 c.
 
 la somministrazione di medicinali o di mezzi ausiliari medici, salvo che siano utilizzati dalla persona curante nell’ambito di una cura medica;
+
+Introdotta dal n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006 (RU 2006 2353).
+
+Ordinanza sull’IVA
+
+641.201
 
 d.
 
@@ -130,13 +150,6 @@ Condizione per il riconoscimento come prestatore di cure mediche
 1 Le cure mediche sono escluse dall’imposta soltanto se il prestatore possiede l’auto-
 
 rizzazione all’esercizio indipendente della professione, richiesta dal diritto cantonale, o è ammesso all’esercizio della cura medica secondo la legislazione cantonale.
-
-2
-
-Ordinanza sull’IVA
-
-641.201
-
 2 Sono considerate professioni mediche e sanitarie ai sensi di questa disposizione
 
 segnatamente quelle di:
@@ -190,11 +203,9 @@ logopedisti;
 
 m. dietisti;
 n.
-
-podologi.
-
 Art. 4
 
+podologi.
 Fatturazione
 
 1 Nella fattura vanno specificate tutte le singole prestazioni parziali eseguite, fatto
@@ -207,6 +218,23 @@ mente se le condizioni per una cura medica sono date o no.
 
 parziali imponibili vanno valutate nei limiti del potere d’apprezzamento.
 
+3
+
+641.201
+
+Imposte
+
+Sezione 2a:3
+Operazioni di assistenza, aiuto e sicurezza sociali nonché operazioni
+di assistenza all’infanzia e alla gioventù
+(art. 18 n. 8 e 9 LIVA)
+
+Art. 4a
+Le operazioni di cui all’articolo 18 numeri 8 e 9 della legge sono escluse
+dall’imposta anche se il prestatore non esegue le prestazioni direttamente alle persone sostenute o assistite, bensì incarica un’istituzione di assistenza, aiuto e sicurezza
+sociali o un’istituzione di assistenza all’infanzia e alla gioventù di eseguire tali
+prestazioni e di fatturarle.
+
 Sezione 3: Prestazioni culturali
 (art. 18 n. 14 e 16 LIVA)
 
@@ -214,19 +242,8 @@ Art. 5
 1 Sono considerate artisti esecutori ai sensi dell’articolo 18 numero 14 lettera b della
 
 legge le persone fisiche giusta l’articolo 33 capoverso 1 della legge federale del
-9 ottobre 19922 sul diritto d’autore e sui diritti di protezione affini, purché le loro
+9 ottobre 19924 sul diritto d’autore e sui diritti di protezione affini, purché le loro
 prestazioni di servizi culturali siano fornite direttamente al pubblico o da esso direttamente percepite.
-
-2
-
-RS 231.1
-
-3
-
-641.201
-
-Imposte
-
 2 Sono considerati autori ai sensi dell’articolo 18 numero 16 della legge gli autori di
 
 opere giusta l’articolo 2 della legge federale del 9 ottobre 1992 sul diritto d’autore e
@@ -241,6 +258,11 @@ Esenzione fiscale per i trasporti aerei internazionali
 
 1 Sono esenti dall’imposta:
 
+3
+4
+
+4
+
 a.
 
 i trasporti per via aerea di cui soltanto il luogo d’arrivo o di partenza si situa
@@ -250,6 +272,13 @@ b.
 
 i trasporti per via aerea attraverso il territorio svizzero da un aeroporto estero
 a un altro aeroporto estero.
+
+Introdotta dal n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006 (RU 2006 2353).
+RS 231.1
+
+Ordinanza sull’IVA
+
+641.201
 
 2I
 
@@ -283,12 +312,6 @@ sere maggiore rispetto all’imposta sul valore aggiunto non dovuta a causa dell
 segnatamente abbonamenti generali e a metà prezzo, utilizzati in tutto o in parte per
 trasporti esenti dall’imposta.
 
-4
-
-Ordinanza sull’IVA
-
-641.201
-
 Sezione 5: Contributi non facenti parte della controprestazione
 (art. 33 cpv. 6 lett. b e c LIVA)
 
@@ -317,6 +340,11 @@ c.
 
 nell’ambito dei contributi per la ricerca, chi versa i contributi non ha il
 diritto esclusivo sui risultati della ricerca.
+5
+
+641.201
+
+Imposte
 
 Sezione 6:
 Tasse cantonali a favore del fondo di approvvigionamento idrico,
@@ -343,13 +371,6 @@ sulle forniture di acqua.
 2 L’Amministrazione federale delle contribuzioni fissa per ogni fondo l’entità delle
 
 percentuali di deduzione applicabile alle singole aziende affiliate.
-
-5
-
-641.201
-
-Imposte
-
 3 Per i contributi versati da questi fondi è applicabile la disposizione sui sussidi di
 
 cui all’articolo 38 capoverso 8 della legge.
@@ -366,7 +387,7 @@ Bene usato
 in componenti e riutilizzabile nello stato attuale o dopo la sua riparazione.
 2 Non sono considerati beni usati i metalli preziosi designati nelle voci di tariffa
 
-doganale3 7106-7112 e le pietre preziose designate nelle voci di tariffa doganale
+doganale5 7106-7112 e le pietre preziose designate nelle voci di tariffa doganale
 7102-7105.
 Art. 11
 
@@ -374,18 +395,24 @@ Oggetti d’arte, pezzi da collezione e antichità
 
 1 Sono considerati oggetti d’arte:
 
-3
+a.
+
+5
 
 6
-
-a.
 
 i dipinti come dipinti a olio, acquarelli, pastelli e i disegni nonché i collage e
 le composizioni pittoriche decorative simili, eseguiti personalmente dall’artista; sono esclusi i piani e disegni di costruzioni, i disegni tecnici e gli altri
 progetti e disegni industriali, commerciali, topografici o simili, gli oggetti
+
+RS 632.10, Allegato
+
+Ordinanza sull’IVA
+
+641.201
+
 manufatti dipinti o decorati, le tele dipinte per scenari di teatro, sfondi di
 studi d’arte o per usi simili;
-
 b.
 
 le incisioni, stampe e litografie, ottenute direttamente, in bianco e nero o a
@@ -419,12 +446,6 @@ g.
 le fotografie eseguite dall’artista, tirate da lui stesso o sotto il suo controllo,
 firmate e numerate nei limiti di trenta esemplari, di qualsiasi formato e supporto.
 
-RS 632.10 Allegato
-
-Ordinanza sull’IVA
-
-641.201
-
 2 Sono considerati pezzi da collezione:
 
 a.
@@ -456,7 +477,13 @@ l’articolo 33 capoverso 2 della legge.
 
 quisto. Per i beni usati, gli oggetti d’arte, i pezzi da collezione o le antichità importati dal rivenditore, è applicabile quale prezzo d’acquisto il valore sul quale è stata
 riscossa l’imposta (art. 76 della legge) maggiorato dell’imposta sull’importazione.
+
+7
+
+641.201
 Art. 13
+
+Imposte
 
 Imposizione dei margini per i beni usati acquistati
 a un prezzo globale
@@ -493,11 +520,6 @@ il nome e l’indirizzo dell’acquirente;
 c.
 
 la data d’acquisto;
-7
-
-641.201
-
-Imposte
 
 d.
 
@@ -507,10 +529,15 @@ e.
 
 il prezzo d’acquisto.
 
-2 Se le indicazioni secondo il capoverso 1 non sono complete o se, in deroga all’ar-
+2 Se
 
-ticolo 37 capoverso 4 della legge, è stata indicata l’imposta su contratti, fatture,
-quietanze, note di credito e simili, va imposta la controprestazione totale.
+le indicazioni secondo il capoverso 1 non sono complete o se, in deroga
+all’articolo 37 capoverso 4 della legge, è stata indicata l’imposta su contratti, fatture,
+quietanze, note di credito e simili, va imposta la controprestazione totale. In caso
+d’indicazione dell’imposta e dell’imposizione dei margini, l’imposizione dei margini
+è però ammessa se emerge o il contribuente dimostra che, a causa di questa lacuna,
+la Confederazione non ha subito perdite d’imposta. 6
+
 Art. 15
 
 Contabilità
@@ -522,11 +549,34 @@ prezzo globale occorre tenere registrazioni separate per ogni lotto. L’Amminis
 2 Se oltre all’imposizione dei margini è applicata l’imposizione secondo le disposi-
 
 zioni generali, occorre tenere registrazioni separate.
+
+6
+
+8
+
+Nuovo testo giusta il n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006
+(RU 2006 2353).
+
+Ordinanza sull’IVA
+
+641.201
+
 3 I giustificativi e le registrazioni menzionati in questa sezione vanno conservati giu-
 
 sta l’articolo 58 capoverso 2 della legge. Se si tratta di beni acquistati a un prezzo
 globale, il termine di conservazione comincia a decorrere con la vendita dell’ultimo
 bene.
+
+Sezione 7a:7 Fatturazione
+(art. 37 LIVA)
+
+Art. 15a
+L’Amministrazione federale delle contribuzioni accetta anche fatture e documenti
+sostitutivi delle fatture secondo l’articolo 37 capoversi 1 e 3 della legge, che non
+adempiono pienamente le esigenze relative al nome e all’indirizzo del contribuente e
+al destinatario della fornitura o della prestazione di servizi secondo l’articolo 37
+capoverso 1 lettere a e b della legge, purché le indicazioni effettive permettano
+d’identificare chiaramente le persone interessate.
 
 Sezione 8: Archivio e documentazione automatizzati
 (art. 53 cpv. 2 LIVA)
@@ -539,7 +589,7 @@ Raccolta dei dati e forza probatoria
 
 informazioni che necessita per l’adempimento dei compiti legali, segnatamente per:
 
-8
+7
 
 a.
 
@@ -565,9 +615,13 @@ verificare l’esenzione fiscale di operazioni che soggiacciono per legge
 all’imposta o sono imponibili in virtù dell’opzione (dati e informazioni raccolti da libri contabili, giustificativi, segnatamente prove d’importazione e
 d’esportazione nonché del luogo di effettuazione della prestazione);
 
-Ordinanza sull’IVA
+Introdotta dal n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006 (RU 2006 2353).
+
+9
 
 641.201
+
+Imposte
 
 e.
 
@@ -600,12 +654,11 @@ forza probatoria dei documenti leggibili senza mezzi ausiliari.
 dati e informazioni in una forma particolare.
 5 L’elaborazione dei dati e delle informazioni è retto dalla legge federale del 19 giu-
 
-gno 19924 sulla protezione dei dati e dall’ordinanza del 14 giugno 19935 relativa alla
+gno 19928 sulla protezione dei dati e dall’ordinanza del 14 giugno 19939 relativa alla
 legge federale sulla protezione dei dati. Sono poziori le disposizioni deroganti della
 legge federale del 2 settembre 1999 concernente l’imposta sul valore aggiunto, della
-legge federale del 20 dicembre 19686 sulla procedura amministrativa e della legge
-federale del 22 marzo 19747 sul diritto penale amministrativo, in particolare riguardo
-alla raccolta dei dati.
+legge federale del 20 dicembre 196810 sulla procedura amministrativa e della legge
+federale del 22 marzo 197411 sul diritto penale amministrativo, in particolare riguardo alla raccolta dei dati.
 Art. 17
 
 Organizzazione e gestione
@@ -621,27 +674,27 @@ dell’adempimento dei compiti prescritti per legge, esclusivamente da collabora
 dell’Amministrazione federale delle contribuzioni o dal personale tecnico da essa
 controllato.
 
-4
-5
-6
-7
+8
+9
+10
+11
+
+10
 
 RS 235.1
 RS 235.11
 RS 172.021
 RS 313.0
 
-9
+Ordinanza sull’IVA
 
 641.201
 
-Imposte
-
 2 Per la garanzia della sicurezza dei dati sono applicabili l’ordinanza del 10 giugno
 
-19918 concernente la protezione delle applicazioni e dei sistemi informatici nell’Amministrazione generale, le istruzioni di sicurezza informatica dell’Ufficio
+199112 concernente la protezione delle applicazioni e dei sistemi informatici nell’Amministrazione generale, le istruzioni di sicurezza informatica dell’Ufficio
 federale dell’informatica e della telecomunicazione ad essa riferite e l’ordinanza del
-14 giugno 19939 relativa alla legge federale sulla protezione dei dati.
+14 giugno 199313 relativa alla legge federale sulla protezione dei dati.
 Art. 19
 
 Durata di conservazione, cancellazione e archiviazione dei dati
@@ -656,7 +709,7 @@ procedure, comprese la riscossione dell’imposta e l’esecuzione di sanzioni.
 3 In caso di cancellazione di dati e informazioni occorre rispettare l’obbligo di
 
 offerta dei documenti all’Archivio federale giusta l’articolo 6 della legge federale
-del 26 giugno 199810 sull’archiviazione.
+del 26 giugno 199814 sull’archiviazione.
 
 Sezione 9:
 Sgravio dall’imposta sul valore aggiunto di missioni diplomatiche,
@@ -690,22 +743,23 @@ persone di cittadinanza svizzera non hanno alcun diritto allo sgravio dall’imp
 memente agli articoli 22 e 23 (esenzione alla fonte) e, eccezionalmente, tramite
 restituzione conformemente all’articolo 24.
 
-8
-9
-10
+12
 
-10
+13
+14
 
-[RU 1991 1288, 1993 1962 art. 36 n. 2, 1999 n. II 1. RO 2000 1227 allegato n. I 2]. Vedi
-ora l’O del 23 feb. 2000 sull’informatica nell’amministrazione federale (RS 172.010.58).
+[RU 1991 1288, 1993 1962 art. 36 n. 2, 1999 n. II 1. RU 2000 1227 all. n. I 2].
+Vedi ora l’O del 26 set. 2003 concernente l’informatica e la telecomunicazione
+nell’Amministrazione federale (RS 172.010.58).
 RS 235.11
 RS 152.1
 
-Ordinanza sull’IVA
-
-Art. 21
+11
 
 641.201
+Art. 21
+
+Imposte
 
 Definizioni
 
@@ -785,11 +839,11 @@ Condizioni per l’esenzione fiscale
 ottenimento di beni e prestazioni di servizi, attestare sul modulo ufficiale che le prestazioni ottenute sono destinate all’uso ufficiale.
 2 La persona beneficiaria che intende rivendicare l’esenzione fiscale deve, per ogni
 
-acquisto di beni e prestazioni di servizi, farsi attestare dall’istituzione a cui appartiene, sul modulo ufficiale, di godere dello statuto che la legittima, in virtù dell’articolo 20 capoverso 1 lettera b, all’acquisto in franchigia d’imposta. La persona beneficiaria consegna al prestatore il modulo ufficiale personalmente firmato, e si legit11
+acquisto di beni e prestazioni di servizi, farsi attestare dall’istituzione a cui appartiene, sul modulo ufficiale, di godere dello statuto che la legittima, in virtù dell’articolo 20 capoverso 1 lettera b, all’acquisto in franchigia d’imposta. La persona beneficiaria consegna al prestatore il modulo ufficiale personalmente firmato, e si legit12
+
+Ordinanza sull’IVA
 
 641.201
-
-Imposte
 
 tima, per qualsiasi ottenimento di beni e prestazioni di servizi, con una carta di
 legittimazione rilasciata dall’autorità federale competente.
@@ -800,15 +854,15 @@ di servizi, riportate nella fattura o in un documento equivalente, ammonta compl
 
 gono per acquisti di carburante per i quali l’istituzione beneficiaria o la persona
 beneficiaria ha diritto all’esenzione dell’imposta sugli oli minerali in conformità
-degli articoli 26–28 dell’ordinanza del 20 novembre 199611 sull’imposizione degli
-oli minerali, degli articoli 30 e 31 dell’ordinanza del 23 agosto 198912 concernente i
+degli articoli 26–28 dell’ordinanza del 20 novembre 199615 sull’imposizione degli
+oli minerali, degli articoli 30 e 31 dell’ordinanza del 23 agosto 198916 concernente i
 privilegi doganali delle missioni diplomatiche a Berna e dei posti consolari in
-Svizzera, così come degli articoli 28 e 29 dell’ordinanza del 13 novembre 198513
+Svizzera, così come degli articoli 28 e 29 dell’ordinanza del 13 novembre 198517
 concernente i privilegi doganali delle organizzazioni internazionali, degli Stati nelle
 loro relazioni con tali organizzazioni e delle missioni speciali di Stati esteri. In
 questo caso il fornitore deve poter comprovare che l’Amministrazione federale delle
 dogane non ha riscosso l’imposta sugli oli minerali oppure che l’ha rimborsata al
-fornitore.14
+fornitore.18
 Art. 24
 
 Restituzione dell’imposta
@@ -818,7 +872,9 @@ Restituzione dell’imposta
 richiesta, restituire eccezionalmente ammontari d’imposta per i quali esiste il diritto
 all’esenzione fiscale; essa può a questo proposito, d’intesa con il Dipartimento
 federale degli affari esteri, prelevare una tassa di elaborazione.
-2 Per la restituzione dell’imposta è applicabile per analogia l’articolo 23 capoverso 3.
+2 Per la restituzione dell’imposta è applicabile per analogia l’articolo 23 capoverso
+
+3.
 3 Un’istituzione beneficiaria può presentare al massimo due richieste di restituzione
 
 dell’imposta per anno civile tramite modulo ufficiale dell’Amministrazione federale
@@ -832,23 +888,22 @@ unico.
 federale degli affari esteri, fissare un importo minimo di restituzione. Sugli importi
 restituiti non sono versati interessi rimuneratori.
 
-11
-12
-13
-14
-
-12
+15
+16
+17
+18
 
 RS 641.611
 RS 631.144.0
 RS 631.145.0
-Introdotto dal n. I dell'O del 10 dic. 2004 (RU 2004 5387).
+Introdotto dal n. I dell’O del 10 dic. 2004 (RU 2004 5387).
 
-Ordinanza sull’IVA
-
-Art. 25
+13
 
 641.201
+Art. 25
+
+Imposte
 
 Obbligo di conservare i documenti
 
@@ -871,11 +926,11 @@ vengono a cadere successivamente, l’istituzione o la persona beneficiaria è t
 caso di esenzione fiscale giusta l’articolo 22 capoverso 1 lettera a, a pagare al contribuente l’importo corrispondente all’imposta. Se non è ricuperabile, quest’importo
 è dovuto dal contribuente, in quanto egli sia colpevole. In caso di ottenimento di
 prestazioni di servizi da imprese con sede all’estero, le istituzioni e persone beneficiarie sono tenute a pagare successivamente l’imposta.
-2 Sono fatte salve le disposizioni delle Convenzioni di Vienna del 18 aprile 196115
+2 Sono fatte salve le disposizioni delle Convenzioni di Vienna del 18 aprile 196119
 
-sulle relazioni diplomatiche e del 24 aprile 196316 sulle relazioni consolari nonché
+sulle relazioni diplomatiche e del 24 aprile 196320 sulle relazioni consolari nonché
 degli accordi di sede.
-Art. 27a17
+Art. 27a21
 
 Opzione per l’imposizione di operazioni escluse dall’imposta
 
@@ -888,19 +943,19 @@ scopi amministrativi (segnatamente per uffici, sale di conferenza, depositi e pa
 diplomatica, di una missione permanente o di una sede consolare. Per il resto, è
 applicabile l’articolo 26 della legge.
 
-15
-16
-17
+19
+20
+21
+
+14
 
 RS 0.191.01
 RS 0.191.02
 Introdotto dal n. I dell’O del 19 nov. 2003, in vigore dal 1° gen. 2004 (RU 2003 4353).
 
-13
+Ordinanza sull’IVA
 
 641.201
-
-Imposte
 
 Sezione 10:
 Rimborso dell’imposta sul valore aggiunto a destinatari con domicilio
@@ -966,13 +1021,12 @@ imposte loro fatturate sul territorio svizzero per l’ottenimento di forniture 
 
 no 500 franchi per un anno civile.
 
-14
-
-Ordinanza sull’IVA
-
-Art. 30
+15
 
 641.201
+Art. 30
+
+Imposte
 
 Periodo di rimborso
 
@@ -986,7 +1040,9 @@ Procedura
 
 rale delle contribuzioni con i documenti richiesti conformemente all’articolo 37
 della legge.
-2 Il richiedente designa un rappresentante con domicilio o sede sociale nella Svizzera.
+2 Il richiedente designa un rappresentante con domicilio o sede sociale nella Sviz-
+
+zera.
 
 Sezione 11: Stampati e medicinali
 (art. 90 cpv. 2 lett. c LIVA)
@@ -1033,17 +1089,17 @@ Medicinali
 Sono considerati medicinali ai sensi dell’articolo 36 capoverso 1 lettera a numero 8
 della legge:
 
-15
+16
+
+Ordinanza sull’IVA
 
 641.201
 
-Imposte
-
-a.18 i medicamenti pronti per l’uso e le premiscele per foraggi medicinali a uso
+a.22 i medicamenti pronti per l’uso e le premiscele per foraggi medicinali a uso
 veterinario classificati nelle categorie di consegna A–D;
-abis.19 i medicamenti pronti per l’uso ai sensi dell’articolo 9 capoverso 2 lettere b
-e c della legge federale del 15 dicembre 200020 sugli agenti terapeutici;
-b.21 i medicamenti omeopatici e antroposofici pronti per l’uso per quanto conformi alla legislazione sugli agenti terapeutici;
+abis.23 i medicamenti pronti per l’uso ai sensi dell’articolo 9 capoverso 2 lettere b
+e c della legge federale del 15 dicembre 200024 sugli agenti terapeutici;
+b.25 i medicamenti omeopatici e antroposofici pronti per l’uso per quanto conformi alla legislazione sugli agenti terapeutici;
 c.
 
 le preparazioni magistrali di ricette della medicina classica o complementare
@@ -1058,7 +1114,7 @@ sull’animale;
 
 e.
 
-...22
+...26
 
 f.
 
@@ -1078,18 +1134,16 @@ Esenzione fiscale
 
 1 Sono esenti dall’imposta le operazioni e le importazioni di:
 
-18
-19
-20
-21
 22
 23
-
-16
+24
+25
+26
+27
 
 a.
 
-monete d’oro coniate dagli Stati designate nelle voci di tariffa doganale23
+monete d’oro coniate dagli Stati designate nelle voci di tariffa doganale27
 7118.9010 e 9705.0000;
 
 b.
@@ -1116,9 +1170,11 @@ Nuovo testo giusta il n. II 4 dell’O del 17 ott. 2001, in vigore dal 1° gen. 
 Abrogata dal n. II 4 dell’O del 17 ott. 2001 (RU 2001 3294).
 RS 632.10 Allegato
 
-Ordinanza sull’IVA
+17
 
 641.201
+
+Imposte
 
 2 È considerata lega d’oro ai sensi del capoverso 1 lettere c e d anche qualsiasi lega
 
@@ -1185,12 +1241,13 @@ ha infranto le prescrizioni fiscali.
 2 L’autorizzazione può essere subordinata alla prestazione di garanzie per le pre-
 
 sunte pretese.
-17
+18
 
-641.201
+Ordinanza sull’IVA
+
 Art. 40
 
-Imposte
+641.201
 
 Cessazione delle condizioni per l’autorizzazione
 
@@ -1251,18 +1308,18 @@ Riproduzione
 
 1 I contribuenti che trasmettono, ricevono e conservano per via elettronica o in
 
-maniera analoga dati e informazioni rilevanti per la deduzione dell’imposta precedente, la determinazione o la riscossione dell’imposta si assicurano che questi possano essere resi leggibili in ogni momento durante il termine legale di conser18
-
-Ordinanza sull’IVA
+maniera analoga dati e informazioni rilevanti per la deduzione dell’imposta precedente, la determinazione o la riscossione dell’imposta si assicurano che questi possano essere resi leggibili in ogni momento durante il termine legale di conser19
 
 641.201
+
+Imposte
 
 vazione. Il contribuente mette a disposizione i mezzi necessari in proposito. Consente su richiesta all’Amministrazione federale delle contribuzioni l’accesso ai dati
 conservati per via elettronica o in maniera analoga.
 2 Per i libri contabili, i documenti giustificativi e la corrispondenza commerciale,
 
 tenuti e conservati per via elettronica o in maniera analoga, sono applicabili per
-analogia le prescrizioni dell’articolo 957 del Codice delle obbligazioni (CO)24.
+analogia le prescrizioni dell’articolo 957 del Codice delle obbligazioni (CO)28.
 Art. 45
 
 Disposizioni d’esecuzione
@@ -1272,34 +1329,62 @@ natura tecnica, organizzativa e procedurale allo scopo di garantire in modo adeg
 la sicurezza e il controllo dei dati e delle informazioni trasmessi e conservati per via
 elettronica o in maniera analoga secondo le prescrizioni della presente sezione.
 
+Sezione 14a:29 Trattamento di lacune formali
+Art. 45a
+Non vi è alcuna ripresa fiscale sulla base di semplici lacune formali se emerge o il
+contribuente dimostra che la Confederazione non ha subito perdite d’imposta per
+l’inosservanza di una prescrizione di forma prevista dalla legge o dalla presente
+ordinanza in materia di allestimento dei gustificativi.
+
 Sezione 15: Disposizioni finali
 Art. 46
 
 Diritto previgente. Abrogazione
 
 Sono abrogate:
+
+28
+29
+30
+31
+32
+33
+
+20
+
 a.
 
-l’ordinanza del 26 giugno 199525 concernente lo sgravio dall’imposta sul
+l’ordinanza del 26 giugno 199530 concernente lo sgravio dall’imposta sul
 valore aggiunto di missioni diplomatiche, missioni permanenti, sedi consolari e organizzazioni internazionali nonché di determinate categorie di persone;
 
 b.
 
-l’ordinanza del 14 dicembre 199426 concernente il rimborso dell’imposta sul
+l’ordinanza del 14 dicembre 199431 concernente il rimborso dell’imposta sul
 valore aggiunto a destinatari aventi domicilio o sede sociale all’estero;
 
 c.
 
-l’ordinanza del 14 dicembre 199427 concernente la definizione dei beni
+l’ordinanza del 14 dicembre 199432 concernente la definizione dei beni
 imponibili all’aliquota ridotta;
 
 d.
 
-l’ordinanza del 14 dicembre 199428 concernente l’imposizione delle operazioni e dell’importazione di monete d’oro e d’oro fino;
+l’ordinanza del 14 dicembre 199433 concernente l’imposizione delle operazioni e dell’importazione di monete d’oro e d’oro fino;
+
+RS 220
+Introdotta dal n. I dell’O del 24 mag. 2006, in vigore dal 1° lug. 2006 (RU 2006 2353).
+[RU 1995 2888]
+[RU 1994 3162]
+[RU 1994 3164]
+[RU 1994 3166]
+
+Ordinanza sull’IVA
+
+641.201
+
+l’ordinanza del 14 dicembre 199434 concernente il trasferimento del pagamento dell’imposta.
 
 e.
-
-l’ordinanza del 14 dicembre 199429 concernente il trasferimento del pagamento dell’imposta.
 
 Art. 47
 
@@ -1308,26 +1393,6 @@ Disposizione transitoria
 Fino all’entrata in vigore delle disposizioni d’esecuzione sulla trasmissione e conservazione per via elettronica di dati e informazioni, emanate dal Dipartimento
 federale delle finanze, i contribuenti non sono legittimati a trasmettere, ricevere o
 conservare esclusivamente per via elettronica o in maniera analoga i documenti
-24
-25
-26
-27
-28
-29
-
-RS 220
-[RU 1995 2888]
-[RU 1994 3162]
-[RU 1994 3164]
-[RU 1994 3166]
-[RU 1994 3168]
-
-19
-
-641.201
-
-Imposte
-
 giustificativi rilevanti per la deduzione dell’imposta precedente, la determinazione o
 la riscossione dell’imposta.
 Art. 48
@@ -1336,4 +1401,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2001.
 
-20
+34
+
+[RU 1994 3168]
+
+21
+
+641.201
+
+22
+
+Imposte
