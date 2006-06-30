@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Verordnung vom 16. Januar 1991 über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsverordnung, AVV)"
 short: "AVV"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060401-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und den Personalverleih
 823.111
 
 (Arbeitsvermittlungsverordnung, AVV)
-vom 16. Januar 1991 (Stand am 28. März 2006)
+vom 16. Januar 1991 (Stand am 27. Juni 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 Absatz 1 des Bundesgesetzes vom 6. Oktober 19891
@@ -164,8 +164,9 @@ Schweiz aus:
 a.
 
 im Ausland wohnende Stellensuchende in einen Drittstaat vermittelt, sofern
-zumindest ein Teil der Vermittlungstätigkeit sich in der Schweiz abspielt oder die vertraglichen Beziehungen des Vermittlers zu Stellensuchenden oder
-Arbeitgebern schweizerischem Recht unterstellt sind;
+zumindest ein Teil der Vermittlungstätigkeit sich in der Schweiz abspielt
+oder die vertraglichen Beziehungen des Vermittlers zu Stellensuchenden
+oder Arbeitgebern schweizerischem Recht unterstellt sind;
 
 b.
 
@@ -209,7 +210,8 @@ in ihrer Entscheidungsfreiheit beeinträchtigen; oder
 
 b.
 
-infolge der Übernahme anderer Verpflichtungen in eine zusätzliche Abhängigkeit vom Vermittler bringen.
+infolge der Übernahme anderer Verpflichtungen in eine zusätzliche
+Abhängigkeit vom Vermittler bringen.
 
 2 Eine Bewilligungserteilung ist insbesondere ausgeschlossen gegenüber:
 
@@ -650,13 +652,6 @@ jährlichen Umsatz von mindestens 100 000 Franken erzielt.9
 als zehn Verleihverträge bezüglich des ununterbrochenen Einsatzes eines einzelnen
 oder einer Gruppe von Arbeitnehmern abschliesst.
 Art. 3010
-
-Verleih vom Ausland in die Schweiz
-(Art. 12 Abs. 2 AVG)
-
-Der Personalverleih vom Ausland in die Schweiz ist ausnahmsweise gestattet, wenn
-in der Schweiz von keinem inländischen Verleiher entsprechende Arbeitskräfte
-angeboten werden.
 Art. 31
 
 Zweigniederlassungen
@@ -680,12 +675,6 @@ Betriebliche Voraussetzungen
 (Art. 13 Abs. 1 Bst. c AVG)
 
 Eine Bewilligung wird nicht erteilt, wenn die Verleihtätigkeit mit weiteren Geschäften verbunden werden könnte, welche die Arbeitnehmer oder Einsatzbetriebe:
-
-9
-10
-
-10
-
 a.
 
 in ihrer Entscheidungsfreiheit beeinträchtigen; oder
@@ -694,16 +683,7 @@ b.
 
 infolge der Übernahme anderer Verpflichtungen in eine zusätzliche Abhängigkeit vom Verleiher bringen.
 
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-
-Arbeitsvermittlungsverordnung
-
 Art. 3311
-
-823.111
 
 Persönliche Voraussetzungen
 (Art. 13 Abs. 1 Bst. c AVG)
@@ -711,6 +691,23 @@ Persönliche Voraussetzungen
 Wer eine Berufslehre abgeschlossen oder eine gleichwertige Ausbildung absolviert
 hat und eine mehrjährige Berufstätigkeit nachweisen kann, verfügt über die nötigen
 fachlichen Fähigkeiten zur Leitung eines Verleihbetriebs, sofern er insbesondere:
+
+9
+10
+11
+
+10
+
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Aufgehoben durch Ziff. I der V vom 16. Juni 2006 (AS 2006 2487).
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+
+Arbeitsvermittlungsverordnung
+
+823.111
+
 a.
 
 eine anerkannte Vermittler- oder Verleiherausbildung besitzt; oder
@@ -760,18 +757,7 @@ lassungen davon entbinden, in ihrem Sitzkanton eine Kaution zu hinterlegen.
 4 Die Kaution für den Personalverleih ins Ausland ist bei der gleichen Stelle zu hin-
 
 terlegen wie diejenige für den Inlandverleih.
-
-11
-
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-
-11
-
-823.111
 Art. 37
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 Form der Kaution
 (Art. 14 Abs. 2 AVG)
@@ -794,7 +780,12 @@ d.
 
 als Bareinlage.
 
+11
+
+823.111
 Art. 38
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Freigabe der Kaution
 (Art. 14 Abs. 2 AVG)
@@ -831,21 +822,6 @@ Bewilligungsgesuch
 
 einzureichen.
 2 Das seco stellt den Kantonen Formulare für Bewilligungsgesuche zur Verfügung.
-
-12
-13
-
-12
-
-Eingefügt durch Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Eingefügt durch Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-
-Arbeitsvermittlungsverordnung
-
-823.111
-
 3 Die zuständige kantonale Behörde leitet Gesuche um Bewilligung des Personalver-
 
 leihs ins Ausland mit einer Stellungnahme an das seco weiter.
@@ -861,6 +837,20 @@ liegt, erfolgt durch den Hauptsitz.
 
 gesuchs des Hauptsitzes verschieden sind.
 3 Artikel 40 gilt sinngemäss.
+
+12
+13
+
+12
+
+Eingefügt durch Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Eingefügt durch Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+
+Arbeitsvermittlungsverordnung
+
+823.111
 
 4. Abschnitt: Erteilung, Entzug und Aufhebung der Bewilligung
 Art. 42
@@ -911,12 +901,6 @@ b.
 
 in der Entzugsverfügung anordnen, dass der Betrieb ein neues Bewilligungsgesuch erst nach Ablauf einer Wartefrist von höchstens zwei Jahren einreichen kann.
 
-13
-
-823.111
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
 2 Die zuständige kantonale Behörde teilt jede in Anwendung von Artikel 16 AVG
 
 verfügte Sanktion dem seco mit. Insbesondere meldet sie, welche Personen erwiesenermassen nicht in der Lage gewesen sind, für eine fachgerechte Verleihtätigkeit
@@ -938,6 +922,12 @@ seine Verleihtätigkeit eingestellt hat.
 2 Die Einstellung der Verleihtätigkeit kann angenommen werden, wenn der Betrieb
 
 während eines ganzen Kalenderjahres keine Arbeitnehmer verliehen hat.
+
+13
+
+823.111
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 5. Abschnitt: Pflichten des Verleihers
 Art. 46
@@ -973,9 +963,6 @@ Datenschutz
 1 Der Verleiher darf Daten über Arbeitssuchende und Arbeitnehmer grundsätzlich
 
 nur mit der Zustimmung der Betroffenen bearbeiten. Eine Zustimmung ist insbesondere erforderlich, wenn er:
-
-14
-
 a.
 
 Daten über Arbeitssuchende und Arbeitnehmer an andere Geschäftsniederlassungen oder an von seinem Betrieb unabhängige Geschäftspartner weitergibt;
@@ -984,11 +971,7 @@ b.
 
 Gutachten und Referenzen über Arbeitssuchende und über seine Arbeitnehmer einholt;
 
-Arbeitsvermittlungsverordnung
-
 c.
-
-823.111
 
 Daten über Arbeitssuchende und Arbeitnehmer über die Landesgrenzen hinaus weitergibt.
 
@@ -1013,6 +996,13 @@ zulassen.
 3 Der Verleiher darf Daten nach Beendigung der Geschäftsbeziehungen nur bearbei-
 
 ten, wenn der Betroffene dazu seine Zustimmung gibt. Vorbehalten bleiben Verpflichtungen aufgrund anderer Normen zur Aufbewahrung einzelner Daten.
+
+14
+
+Arbeitsvermittlungsverordnung
+
+823.111
+
 4 Die Zustimmung der Betroffenen hat schriftlich zu erfolgen und kann jederzeit
 
 widerrufen werden. Die betroffene Person ist auf dieses Recht aufmerksam zu
@@ -1037,8 +1027,6 @@ Lohn- und Arbeitszeitbestimmungen
 
 1 Lohnbestimmungen sind Regelungen über:
 
-14
-
 a.
 
 den Mindestlohn, dem allfällige Spesen nicht hinzuzurechnen sind; ist kein
@@ -1061,15 +1049,6 @@ e.
 
 die bezahlten Feier- und Ruhetage;
 
-Eingefügt durch Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-
-15
-
-823.111
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
 f.
 
 die Lohnfortzahlung bei unverschuldeter Verhinderung an der Arbeitsleistung nach Artikel 324a des Obligationenrechts15 (OR) wie infolge Krankheit, Unfall, Invalidität, Militär, Zivilschutz, Zivildienst, Schlechtwetter,
@@ -1081,6 +1060,9 @@ den Prämienanteil an die Krankentaggeldversicherung nach Artikel 324a
 Absatz 4 OR.
 
 2 Arbeitszeitbestimmungen sind Regelungen über:
+
+14
+15
 
 a.
 
@@ -1101,6 +1083,15 @@ die Ferien, Frei- und Feiertage;
 e.
 
 die Absenzen;
+Eingefügt durch Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+SR 220
+
+15
+
+823.111
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 f.
 
@@ -1146,23 +1137,6 @@ Flexibler Altersrücktritt
 1 Sieht ein allgemeinverbindlich erklärter Gesamtarbeitsvertrag eine Beitragspflicht
 
 für die Regelung des flexiblen Altersrücktritts vor, so entsteht die Beitragspflicht ab
-
-15
-16
-17
-
-16
-
-SR 220
-Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
-(AS 2006 965).
-
-Arbeitsvermittlungsverordnung
-
-823.111
-
 dem ersten Arbeitstag für die Zeit, in der ein Arbeitnehmer im Geltungsbereich des
 Gesamtarbeitsvertrages zum Einsatz kommt.
 2 Von der Beitragspflicht ausgenommen sind Arbeitnehmer:
@@ -1182,7 +1156,22 @@ deren Einsatzvertrag auf drei Monate befristet ist.
 3 Die Beiträge werden entsprechend der im Gesamtarbeitsvertrag vorgesehen Rege-
 
 lung einbezahlt und verwendet.
+
+16
+17
+
+16
+
+Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2006
+(AS 2006 965).
+
+Arbeitsvermittlungsverordnung
+
 Art. 48d18
+
+823.111
 
 Kontrollkosten und Konventionalstrafen; Kontrollen
 (Art. 20 Abs. 2 AVG)
@@ -1213,7 +1202,19 @@ rechenschaftspflichtig. Sie haben dem seco jährlich Bericht zu erstatten.
 2 Den von diesen Regelungen betroffenen Verbänden der Verleihbranche sind diese
 
 Berichte offen zu legen.
+Art. 49
 
+Kündigungsfristen
+(Art. 19 Abs. 4 AVG)
+
+Die Kündigungsfristen von Artikel 19 Absatz 4 AVG gelten nur für das Überlassen
+von Arbeitnehmern an Einsatzbetriebe in der Form der Temporärarbeit.
+Art. 50
+
+Verleihvertrag
+(Art. 22 AVG)
+
+Der schriftliche Verleihvertrag muss grundsätzlich vor der Arbeitsaufnahme vorliegen, es sei denn, die zeitliche Dringlichkeit der Arbeitsaufnahme lasse einen schriftlichen Vertragsschluss nicht mehr zu. In solchen Fällen ist der Vertrag zum nächstmöglichen Zeitpunkt schriftlich abzufassen.
 18
 19
 20
@@ -1227,21 +1228,8 @@ Eingefügt durch Anhang Ziff. 1 der V vom 9. Dez. 2005, in Kraft seit 1. April 2
 17
 
 823.111
-Art. 49
 
 Arbeitsmarkt und Arbeitsbeschaffung
-
-Kündigungsfristen
-(Art. 19 Abs. 4 AVG)
-
-Die Kündigungsfristen von Artikel 19 Absatz 4 AVG gelten nur für das Überlassen
-von Arbeitnehmern an Einsatzbetriebe in der Form der Temporärarbeit.
-Art. 50
-
-Verleihvertrag
-(Art. 22 AVG)
-
-Der schriftliche Verleihvertrag muss grundsätzlich vor der Arbeitsaufnahme vorliegen, es sei denn, die zeitliche Dringlichkeit der Arbeitsaufnahme lasse einen schriftlichen Vertragsschluss nicht mehr zu. In solchen Fällen ist der Vertrag zum nächstmöglichen Zeitpunkt schriftlich abzufassen.
 
 3. Kapitel: Die öffentliche Arbeitsvermittlung
 Art. 51
@@ -1285,18 +1273,6 @@ Betriebsschliessungen
 1 Der Arbeitgeber ist meldepflichtig, wenn die Entlassungen oder eine Betriebs-
 
 schliessung mindestens zehn Arbeitnehmer betreffen.
-
-21
-
-18
-
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-
-Arbeitsvermittlungsverordnung
-
-823.111
-
 2 Wo die Grösse oder die Strukturen des regionalen Arbeitsmarktes es verlangen,
 
 können die Kantone die Meldepflicht auf Entlassungen oder Betriebsschliessungen
@@ -1304,6 +1280,12 @@ ausdehnen, die mindestens sechs Arbeitnehmer betreffen.22
 3 Der meldepflichtige Arbeitgeber muss der zuständigen Amtsstelle folgende Anga-
 
 ben mitteilen:
+
+21
+22
+
+18
+
 a.
 
 Anzahl, Geschlecht und Herkunft (Schweiz oder Ausland) der betroffenen
@@ -1317,7 +1299,16 @@ c.
 
 bei Entlassungen den Arbeitsbereich der betroffenen Arbeitnehmer;
 
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+
+Arbeitsvermittlungsverordnung
+
 d.
+
+823.111
 
 den Zeitpunkt der Wirksamkeit der ausgesprochenen Kündigungen (im
 Berichtsmonat oder auf einen späteren Zeitpunkt).23
@@ -1353,27 +1344,6 @@ auch bei der dafür zuständigen Amtsstelle melden.25
 2 Die zuständige Amtsstelle entscheidet über die Vermittlungsfähigkeit in Zusam-
 
 menwirkung mit den andern Amtsstellen. Konflikte betreffend die Zuständigkeit der
-
-22
-23
-24
-25
-
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-
-19
-
-823.111
-
-Arbeitsmarkt und Arbeitsbeschaffung
-
 Arbeitsmarktbehörden oder der Organe der Invalidenversicherung werden den
 zuständigen Bundesämtern zum Entscheid unterbreitet.26
 3 Die kantonalen Amtsstellen, welche in der Arbeitsvermittlung tätig sind, organisieren ihre Zusammenarbeit im Einvernehmen mit den entsprechenden Bundesämtern.
@@ -1384,8 +1354,31 @@ Datenbekanntgabe
 (Art. 34a AVG)
 
 Die Arbeitsmarktbehörden dürfen Stellensuchenden von Arbeitgebern gemeldete
-offene Stellen auch ohne deren ausdrückliche Einwilligung bekanntgeben.
+offene Stellen auch ohne deren ausdrückliche Einwilligung bekannt geben.
+
+23
+24
+25
+26
+27
+
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
+(AS 1999 2711).
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+
+19
+
+823.111
 Art. 57a28
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Kosten der Bekanntgabe und Publikation von Daten
 (Art. 34a AVG)
@@ -1424,28 +1417,8 @@ ihre Rechte.
 gen, dass sie:
 a.
 
-26
-27
-28
-29
-30
-
-20
-
 ihr über die sie betreffenden Daten kostenlos, schriftlich und in allgemein
 verständlicher Form Auskunft geben;
-
-Fassung gemäss Ziff. I der V vom 20. Okt. 1999, in Kraft seit 1. Dez. 1999
-(AS 1999 2711).
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-SR 172.041.0
-Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2903).
-
-Arbeitsvermittlungsverordnung
 
 b.
 
@@ -1454,8 +1427,6 @@ unrichtige oder unvollständige Daten berichtigen oder ergänzen;
 c.
 
 nicht mehr benötigte Daten vernichten.
-
-823.111
 
 3 Kann weder die Richtigkeit noch die Unrichtigkeit von Daten bewiesen werden, so
 
@@ -1472,6 +1443,23 @@ Statistische Arbeitsmarktbeobachtung
 1 Die zuständigen kantonalen Behörden erheben die Angaben nach den Artikeln 18
 
 und 46 und erfassen die Angaben nach Artikel 53.
+
+28
+29
+30
+
+20
+
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+SR 172.041.0
+Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2903).
+
+Arbeitsvermittlungsverordnung
+
+823.111
+
 2 Die kantonalen Arbeitsämter leiten die Resultate an das seco weiter. Dieses stellt
 
 ein einheitliches Vorgehen sicher und publiziert die Resultate.
@@ -1509,26 +1497,19 @@ Aufsicht
 (Art. 31 und 40 AVG)
 
 Das seco beaufsichtigt den Vollzug dieser Verordnung.
-
-31
-32
-
-Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I
-der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
-Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006
-(AS 2006 5).
-
-21
-
-823.111
 Art. 63
-
-Arbeitsmarkt und Arbeitsbeschaffung
 
 Aufhebung bisherigen Rechts
 (Art. 42 AVG)
 
 Es werden aufgehoben:
+
+31
+32
+33
+34
+35
+
 a.
 
 die Verordnung I vom 21. Dezember 195133 zum Bundesgesetz über die
@@ -1543,19 +1524,23 @@ c.
 
 die Vollziehungsverordnung vom 10. Juli 188835 zum Bundesgesetz vom
 22. März 1888 betreffend den Geschäftsbetrieb von Auswanderungsagenturen.
+Eingefügt durch Ziff. I der V vom 20. Okt. 1999 (AS 1999 2711). Fassung gemäss Ziff. I
+der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2903).
+Aufgehoben durch Ziff. I der V vom 9. Dez. 2005, mit Wirkung seit 15. Jan. 2006
+(AS 2006 5).
+[AS 1951 1218 1370]
+[AS 1959 986]
+[BS 10 241]
 
+21
+
+823.111
 Art. 64
+
+Arbeitsmarkt und Arbeitsbeschaffung
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1991 in Kraft.
 
-33
-34
-35
-
 22
-
-[AS 1951 1218 1370]
-[AS 1959 986]
-[BS 10 241]
