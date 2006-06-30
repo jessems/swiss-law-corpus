@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Legge federale del 9 ottobre 1992 sulle derrate alimentari e gli oggetti d'uso (Legge sulle derrate alimentari, LDerr)"
 short: "LDerr"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060101-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle derrate alimentari e gli oggetti d’uso
 817.0
 
 (Legge sulle derrate alimentari, LDerr1)
-del 9 ottobre 1992 (Stato 13 dicembre 2005)
+del 9 ottobre 1992 (Stato 20 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 32ter, 64 e 69bis della Costituzione federale2;3
@@ -84,7 +84,7 @@ FF 1989 I 741
 
 817.0
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Derrate alimentari e oggetti d'uso
 
 3 Per le derrate alimentari importate sono applicabili le medesime disposizioni, pur-
 
@@ -225,7 +225,7 @@ mali la cui carne può essere utilizzata come derrata alimentare.
 817.0
 Art. 8
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Derrate alimentari e oggetti d'uso
 
 Derrate alimentari ammesse
 
@@ -270,8 +270,9 @@ Processi di fabbricazione
 
 Il Consiglio federale può limitare o vietare le sostanze e i processi seguenti qualora
 lo stato attuale della scienza non consenta di escludere che possano mettere in pericolo la salute:
-a.9 materie ausiliarie dell’agricoltura (art. 158 e 159 della legge sull’agricoltura
-del 29 aprile 199810), medicamenti veterinari e determinati processi di produzione agricola;
+a.9 materie ausiliarie dell’agricoltura (art. 158 e 159 della L sull’agricoltura del
+29 apr. 199810), medicamenti veterinari e determinati processi di produzione
+agricola;
 b.11 processi fisici, chimici, microbiologici o di ingegneria genetica per la fabbricazione o il trattamento di derrate alimentari o di oggetti d’uso; in tal ambito,
 tiene conto anche delle esigenze della legge del 21 marzo 200312 sull’ingegneria genetica.
 
@@ -366,7 +367,7 @@ Abrogato dal n. I della LF del 18 giu. 2004, con effetto dal 1° mar. 2005
 
 817.0
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Derrate alimentari e oggetti d'uso
 
 3 Il Consiglio federale può eccezionalmente sottoporre alle disposizioni concernenti i
 
@@ -418,15 +419,28 @@ non vengano per quanto possibile alterate da organismi nocivi e da parassiti.
 possono mettere in pericolo la salute dei consumatori devono adottare misure protettive particolari.
 3 Il Consiglio federale emana prescrizioni concernenti l’igiene nel contatto con le
 derrate alimentari.
+4 Se necessario per conseguire lo scopo della legge, il Consiglio federale può preve-
+
+dere mediante ordinanza requisiti formativi in materia di igiene per le persone che
+forniscono direttamente al consumatore cibi o bevande da consumare sul posto.14
+
+14
+
+6
+
+Introdotto dal n. II della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
+(RU 2006 2363 2366; FF 2005 409).
+
+Legge sulle derrate alimentari
 
 Art. 16
+
+817.0
 
 Macellazione
 
 1 Gli animali devono essere macellati soltanto nei macelli autorizzati.
 2 Il Consiglio federale disciplina:
-
-6
 
 a.
 
@@ -436,11 +450,7 @@ b.
 
 la macellazione degli animali malati, sospetti di esserlo o infortunati.
 
-Legge sulle derrate alimentari
-
 Art. 17
-
-817.0
 
 Macelli
 
@@ -456,7 +466,7 @@ vati dalla Confederazione, quelli inerenti agli altri macelli, dal Cantone.
 4 Chiunque esercita un macello deve essere titolare di un’autorizzazione rilasciata
 
 dal Cantone.
-Art. 17a14
+Art. 17a15
 
 Produzione, trasformazione e deposito di derrate alimentari
 di origine animale
@@ -488,11 +498,7 @@ Imitazione e confusione
 1 Le derrate alimentari non devono essere imitate a scopo di inganno o fabbricate,
 
 trattate, distribuite, contrassegnate o pubblicizzate in modo ingannevole.
-2 Le merci che non sono derrate alimentari non devono essere depositate, distribuite,
-
-contrassegnate o offerte in modo da poter essere confuse con derrate alimentari.
-
-14
+15
 
 Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2006
 (RU 2002 775 776, 2005 5449; FF 1999 5092).
@@ -501,7 +507,11 @@ Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° gen. 2006
 
 817.0
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Derrate alimentari e oggetti d'uso
+
+2 Le merci che non sono derrate alimentari non devono essere depositate, distribuite,
+
+contrassegnate o offerte in modo da poter essere confuse con derrate alimentari.
 
 Sezione 5: Indicazioni sulle derrate alimentari
 Art. 20
@@ -510,7 +520,7 @@ Obbligo di informare e designazione
 
 1 Chiunque distribuisce derrate alimentari informa, su domanda, l’acquirente sulla
 
-loro provenienza (Paese produttore), la loro denominazione specifica e la loro composizione (ingredienti) come anche sulle altre indicazioni prescritte nell’articolo 21.15
+loro provenienza (Paese produttore), la loro denominazione specifica e la loro composizione (ingredienti) come anche sulle altre indicazioni prescritte nell’articolo 21.16
 2 Chiunque distribuisce derrate alimentari preimballate deve apporre sull’imballag-
 
 gio informazioni concernenti la denominazione specifica e la composizione menzionandovi i componenti in ordine decrescente rispetto alla loro quantità.
@@ -549,8 +559,7 @@ oligo-elementi).
 
 per la particolarità del loro metodo di produzione devono soddisfare (segnatamente
 produzione integrata o biologica); può trattarsi del riconoscimento di criteri d’omologazione privati.
-
-15
+16
 
 8
 
@@ -592,7 +601,7 @@ rinunciare ad un’analisi.
 4 I detentori di animali o gli acquirenti di animali da macello informano l’ispettore o
 
 il controllore delle carni se l’animale ha avuto malattie o è stato trattato con medicamenti.
-5 Il Consiglio federale può disciplinare la documentazione del controllo autonomo.16
+5 Il Consiglio federale può disciplinare la documentazione del controllo autonomo.17
 
 Sezione 2: Esecuzione del controllo
 Art. 24
@@ -610,7 +619,7 @@ bollettini di fornitura, ricette e dispositivi di controllo.
 
 d’esercizio, ai fondi, alle aziende, ai locali ed ai veicoli.
 
-16
+17
 
 Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002
 (RU 2002 775 776; FF 1999 5092).
@@ -619,7 +628,7 @@ Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002
 
 817.0
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Derrate alimentari e oggetti d'uso
 
 Art. 25
 
@@ -678,7 +687,7 @@ c.
 
 eccezioni per la caccia.
 
-Art. 26a17
+Art. 26a18
 
 Controllo delle derrate alimentari di origine animale
 
@@ -693,7 +702,7 @@ Contestazioni
 
 sono adempiute. Essa può concernere:
 
-17
+18
 
 10
 
@@ -793,7 +802,7 @@ condizioni igieniche, gli organi di controllo ordinano la rimozione dei difetti.
 
 817.0
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Derrate alimentari e oggetti d'uso
 
 2 Possono vietare, definitivamente o temporaneamente, procedimenti di fabbrica-
 
@@ -890,7 +899,7 @@ toni.
 2 Essa coordina le misure esecutive dei Cantoni e la loro attività informativa, sem-
 
 preché sussista un interesse nazionale.
-3 A tale scopo, il Confederazione può:18
+3 A tale scopo, il Confederazione può:19
 
 a.
 
@@ -911,14 +920,14 @@ esecutive.
 tonali, onde unificare e armonizzare i metodi di analisi.
 5 Il Consiglio federale coordina l’esecuzione della presente legge, della legge del
 
-15 dicembre 200019 sugli agenti terapeutici, della legge sull’agricoltura del 29 aprile
-199820 e della legge del 1° luglio 196621 sulle epizoozie.22
+15 dicembre 200020 sugli agenti terapeutici, della legge sull’agricoltura del 29 aprile
+199821 e della legge del 1° luglio 196622 sulle epizoozie.23
 
-18
 19
 20
 21
 22
+23
 
 Nuovo testo giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° giu. 2002
 (RU 2002 775 776; FF 1999 5092).
@@ -933,7 +942,7 @@ in vigore dal 1° gen. 2002 (RS 812.21).
 817.0
 Art. 37
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Derrate alimentari e oggetti d'uso
 
 Disposizioni esecutive del Consiglio federale
 
@@ -941,7 +950,7 @@ Disposizioni esecutive del Consiglio federale
 2 Può
 
 delegare il compito di emanare le disposizioni di natura prevalentemente
-tecnica o amministrativa agli uffici federali competenti in materia.23
+tecnica o amministrativa agli uffici federali competenti in materia.24
 
 Art. 38
 
@@ -987,7 +996,7 @@ controllo.
 
 Coordina l’attività dei laboratori, degli ispettori e dei controllori delle derrate alimentari che gli sono subordinati.
 
-23
+24
 
 14
 
@@ -1054,7 +1063,7 @@ esente da emolumenti.
 
 817.0
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Derrate alimentari e oggetti d'uso
 
 2 Sono riscossi emolumenti per:
 
@@ -1075,7 +1084,7 @@ d.
 le prestazioni e i controlli speciali che non sono stati eseguiti d’ufficio e che
 hanno causato un onere eccedente la normale attività di controllo;
 
-e.24 le autorizzazioni.
+e.25 le autorizzazioni.
 3 Il Consiglio federale stabilisce gli emolumenti per i controlli effettuati dalle auto-
 
 rità federali e i limiti per gli emolumenti cantonali.
@@ -1111,7 +1120,7 @@ mettano in pericolo la salute;
 
 d.
 
-... 25
+...26
 
 e.
 
@@ -1122,8 +1131,8 @@ la salute.
 
 mestiere o a scopo di lucro.
 
-24
 25
+26
 
 16
 
@@ -1207,13 +1216,13 @@ m. contravviene alle prescrizioni concernenti il calcolo del peso di macellazion
 817.0
 Art. 49
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Derrate alimentari e oggetti d'uso
 
 Infrazioni commesse nell’azienda, falsità in documenti
 
 Nel settore disciplinato dal diritto sulle derrate alimentari, gli articoli 6, 7 e 15 della
-legge federale sul diritto penale amministrativo26 sono applicabili anche alle autorità
-cantonali.
+legge federale del 22 marzo 197427 sul diritto penale amministrativo sono applicabili
+anche alle autorità cantonali.
 Art. 50
 
 Procedimento penale
@@ -1227,10 +1236,12 @@ avviare un procedimento.
 fondate sulla presente legge, concernenti l’importazione, il transito e l’esportazione.
 3 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 2,
 
-come anche un’infrazione giusta la legge del 9 marzo 197827 sulla protezione degli
-animali, la legge sulle dogane28, la legge del 1° luglio 196629 sulle epizoozie, la legge federale del 20 giugno 198630 sulla caccia o quella del 14 dicembre 197331 sulla
-pesca, perseguibile dall’Amministrazione delle dogane, è applicata la pena incorsa
-per l’infrazione più grave; la pena può essere aumentata adeguatamente.
+come anche un’infrazione giusta la legge del 9 marzo 197828 sulla protezione degli
+animali, la legge del 1° ottobre 192529 sulle dogane, la legge del 1° luglio 196630
+sulle epizoozie, la legge federale del 20 giugno 198631 sulla caccia o quella del
+14 dicembre 197332 sulla pesca, perseguibile dall’Amministrazione delle dogane, è
+applicata la pena incorsa per l’infrazione più grave; la pena può essere aumentata
+adeguatamente.
 4 I Cantoni conferiscono agli organi esecutivi del controllo delle derrate alimentari la
 
 qualità di funzionari della polizia giudiziaria.
@@ -1253,13 +1264,12 @@ Procedura cantonale
 1 Nei limiti della presente legge, i Cantoni disciplinano la procedura d’opposizione e
 
 di ricorso secondo il diritto cantonale.
-
-26
 27
 28
 29
 30
 31
+32
 
 18
 
@@ -1283,8 +1293,7 @@ Art. 54
 Procedura federale
 
 In quanto la presente legge non disponga altrimenti, la procedura di opposizione e di
-ricorso è disciplinata secondo la legge federale sulla procedura amministrativa32 e
-quella sull’organizzazione giudiziaria33.
+ricorso è disciplinata secondo la legge federale del 20 dicembre 196833 sulla procedura amministrativa quella del 16 dicembre 194334 sull’organizzazione giudiziaria.
 Art. 55
 
 Termini
@@ -1313,8 +1322,8 @@ Responsabilità civile
 Gli enti collettivi rispondono del danno qualora, nell’esecuzione della presente
 legge, i loro organi hanno illecitamente:
 
-32
 33
+34
 
 a.
 
@@ -1341,7 +1350,7 @@ RS 173.110
 
 817.0
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Derrate alimentari e oggetti d'uso
 
 Capitolo 8: Disposizioni finali
 Art. 58
@@ -1351,43 +1360,43 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-la legge federale dell’8 dicembre 190534 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo;
+la legge federale dell’8 dicembre 190535 sul commercio delle derrate alimentari e degli oggetti d’uso e consumo;
 
 b.
 
-la legge federale del 24 giugno 191035 concernente il divieto dell’assenzio;
+la legge federale del 24 giugno 191036 concernente il divieto dell’assenzio;
 
 c.
 
-la legge federale del 7 marzo 191236 sul divieto del vino artificiale e del
+la legge federale del 7 marzo 191237 sul divieto del vino artificiale e del
 sidro artificiale.
 
 Art. 59
 
 Modificazioni del diritto vigente
 
-1. La legge federale del 9 marzo 197837 sulla protezione degli animali è
+1. La legge federale del 9 marzo 197838 sulla protezione degli animali è
 modificata come segue:
 Art. 32 cpv. 2 e 2bis
 ...
-2. La legge del 1° luglio 196638 sulle epizoozie è modificata come segue:
+2. La legge del 1° luglio 196639 sulle epizoozie è modificata come segue:
 Art. 10b
 ...
 Art. 52 cpv. 2 e 2bis
 ...
-3. La legge sull’agricoltura del 3 ottobre 195139 è modificata come segue:
+3. La legge sull’agricoltura del 3 ottobre 195140 è modificata come segue:
 Art. 39a
 ...
 Art. 47 cpv. 3
 ...
 Art. 70 cpv. 1
 ...
-34
 35
 36
 37
 38
 39
+40
 
 20
 
@@ -1416,7 +1425,7 @@ Art. 60
 Disposizione transitoria
 
 Il Consiglio federale può limitare la pubblicità a favore di bevande alcoliche e di
-tabacco destinata specialmente ai giovani, fintanto che siano introdotte nella presente legge disposizioni al riguardo. Sono fatte salve le restrizioni alla pubblicità stabilite dalla legge del 21 giugno 199140 sulla radiotelevisione.
+tabacco destinata specialmente ai giovani, fintanto che siano introdotte nella presente legge disposizioni al riguardo. Sono fatte salve le restrizioni alla pubblicità stabilite dalla legge del 21 giugno 199141 sulla radiotelevisione.
 Art. 61
 
 Referendum ed entrata in vigore
@@ -1424,10 +1433,10 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 199541
+Data dell’entrata in vigore: 1° luglio 199542
 
-40
 41
+42
 
 RS 784.40
 DCF del 1° mar. 1995 (RU 1995 1489).
@@ -1438,4 +1447,4 @@ DCF del 1° mar. 1995 (RU 1995 1489).
 
 22
 
-Polizia delle derrate alimentari e degli oggetti d'uso e consumo
+Derrate alimentari e oggetti d'uso
