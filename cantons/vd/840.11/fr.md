@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11"
 title: "LOI sur le logement"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/132524/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/132527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23610"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur le logement
 (LL)
-du 9 septembre 1975 (état: 01.04.2004)
+du 9 septembre 1975 (état: 01.07.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -77,7 +77,7 @@ Art. 5
 1
 
 Les autorités cantonales et communales peuvent prescrire aux propriétaires et gérants d'immeubles l'obligation de renseigner les offices du logement sur le nombre
-d'appartements vacants, l'état locatif des nouveaux immeubles, leurs caractéristiques, etc., dans les limites fixées d'entente avec l'OCL.
+d'appartements vacants, l'état locatif des nouveaux immeubles, leurs caractéristiques, etc., dans les limites fixées d'entente avec l'OCL A.
 
 2
 
@@ -133,17 +133,19 @@ présente loi.
 
 2
 
-L'OCL est rattaché au Département de l'agriculture, de l'industrie et du
-commerce A.
-Art. 9
+L'OCL A est rattaché au Département de l'agriculture, de l'industrie et du
+commerce B.
+Art. 9 2
 1
 
 Une «Commission cantonale consultative du logement», représentant les principaux milieux intéressés au problème du logement, collabore avec l'OCL à l'application de la présente loi.
 
 2
-La Commission est désignée par le Conseil d'Etat, pour quatre ans. Les dispositions d'exécution règlent son fonctionnement.
 
+La Commission est désignée par le Conseil d'Etat, pour cinq ans. Les dispositions
+d'exécution règlent son fonctionnement.
 Art. 10
+
 1
 
 Dans le cadre de son activité de coordination, l'Etat peut encourager des études
@@ -408,9 +410,9 @@ constitutif de ce droit.
 Dans tous les autres cas, le prix d'achat se calcule d'après le prix d'achat du terrain,
 sans intérêts, et la valeur de la construction au moment du transfert. La valeur de
 la construction ne peut toutefois excéder le coût net de l'immeuble et des travaux
-en plus-value autorisés par l'OCL, moins les amortissements de vétusté prévus par
-les dispositions légales, provisions, réserves et le report à nouveau du compte de
-pertes et profits.
+en plus-value autorisés par l'OCL A, moins les amortissements de vétusté prévus
+par les dispositions légales, provisions, réserves et le report à nouveau du compte
+de pertes et profits.
 Art. 22
 1
 
@@ -593,7 +595,7 @@ Art. 33
 1
 
 Les infractions à la présente loi, ainsi qu'à ses dispositions d'application générales
-ou spéciales, sont passibles d'une amende de 20 à 20 000 francs. La poursuite a lieu
+ou spéciales, sont passibles d'une amende de 20 à 20'000 francs. La poursuite a lieu
 conformément à la loi sur la répression des contraventions A.
 2
 
