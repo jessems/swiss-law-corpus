@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.51"
 title: "Décret sur la Caisse de pensions de la République et Canton du Jura"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/50011/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/50014/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9453"
 format: "pdf"
 ---
@@ -92,10 +92,12 @@ Le conseil peut en outre agréer la demande des communes, des
 établissements et des institutions de droit public ou visant un but d'intérêt
 public qui souhaiteraient affilier leur personnel à la Caisse; des conventions
 régleront ces affiliations.2)
+
 5
 
 Pour les assurés ayant moins de 22 ans révolus, seuls sont couverts les
 risques d'invalidité et de décès.7)
+
 B. Date
 d'affiliation
 
@@ -175,6 +177,7 @@ proche de l'âge prévu à l'alinéa 2.
 
 La pension de retraite est servie même si le pensionné exerce une activité
 lucrative après l'âge terme AVS (tel que défini à l'art. 21 LAVS).11)
+
 B. Années
 d'assurance
 1. En général
@@ -203,10 +206,12 @@ partie des années manquantes.
 Le coût du rachat découle d'un tarif actuariel édicté par le conseil, compte
 tenu de l'âge de l'assuré et du traitement assuré au jour de la décision de
 rachat; il est entièrement à charge de l'assuré.
+
 3
 
 La prestation de libre passage transférée à la Caisse est affectée
 intégralement au rachat d'années d'assurance.
+
 4
 
 Le solde éventuel est utilisé pour la constitution d'une police de libre
@@ -299,11 +304,13 @@ Les prestations sont payables au siège de la Caisse.
 La Caisse peut exiger la production de tout document attestant le droit à
 prestations; si le bénéficiaire ne se soumet pas à cette obligation, la Caisse
 est habilitée à suspendre, voire à supprimer le paiement des prestations.
+
 4
 
 Au vu des documents qui lui sont présentés, la Caisse peut exiger la
 restitution des prestations indûment touchées, augmentées de l'intérêt prévu à
 l'article 41a, alinéa 1.
+
 Renchérissement
 
 Art. 14a30) 1 Le conseil décide chaque année du principe et du taux de la
@@ -316,6 +323,7 @@ a) de la compensation du renchérissement allouée en faveur du personnel
 employé au service de l'Etat;
 b) de l'évolution du pouvoir d'achat des pensions;
 c) de la situation financière de la Caisse.
+
 C. Cumul des
 prestations
 
@@ -331,6 +339,7 @@ concurrence et toutes dans la même proportion.
 Si une institution d'assurance visée à l'alinéa 1 verse un capital, ce dernier
 est transformé, pour la détermination du cumul, en rentes calculées selon les
 bases techniques de la Caisse.
+
 3
 
 Dans le cas d'une retraite anticipée, les revenus provenant de
@@ -430,6 +439,7 @@ retraite anticipée, de l'assurance-vieillesse et survivants fédérale; ce
 supplément lui est dû jusqu'au jour où il peut recevoir une rente de
 l'assurance-invalidité fédérale ou de l'assurance-vieillesse et survivants
 fédérale.15)
+
 SECTION 2BIS : Pension de
 cantonale16)
 A. Droit à la
@@ -674,6 +684,7 @@ Le pensionné est tenu de rembourser à la Caisse le montant qui lui a été
 versé à titre d'avance, cela jusqu'à concurrence de la rente fédérale versée à
 titre rétroactif; si ce montant n'est pas remboursé, la Caisse peut le récupérer,
 par compensation, sur les autres pensions dues.
+
 SECTION 4 : Pension de veuve
 A. Droit à la
 pension
@@ -696,6 +707,7 @@ pourrait prétendre de l'AVS, proportionnellement aux années d'assurance.13)
 Si l'âge de l'épouse est de plus de quinze ans inférieur à celui de son mari,
 la pension de veuve est réduite de 0,2 % de son montant par mois entier qui
 excède quinze ans de différence d'âge.
+
 3
 
 Il peut être fait abstraction partiellement ou totalement de la réduction
@@ -774,9 +786,9 @@ SECTION 6 : Pension d'enfant
 A. Bénéficiaires
 
 Art. 33 A droit à une pension chacun des enfants de l'assuré(e) qui est :
-− au bénéfice de la pension d'invalidité;
-− au bénéfice de la retraite;
-− décédé(e).
+au bénéfice de la pension d'invalidité;
+au bénéfice de la retraite;
+décédé(e).
 
 B. Enfants
 
@@ -795,6 +807,7 @@ mais au plus tôt dès que le droit au traitement de l'assuré a pris fin.
 
 La pension est due jusqu'à la fin du mois au cours duquel l'enfant atteint
 l'âge de 18 ans.
+
 3
 
 Les enfants ont droit à la pension jusqu'à la fin de leurs études ou de leur
@@ -897,10 +910,12 @@ c) l'acquisition de participations à la propriété d'un tel logement.
 Le cas échéant, l'assuré devra s'acquitter des impôts et de la cotisation lui
 permettant de demeurer assuré aux conditions antérieures pour les risques
 d'invalidité et de décès.
+
 3
 
 Le versement anticipé entraîne une réduction des prestations d'assurance à
 due concurrence.
+
 G. Prêts
 hypothécaires
 
@@ -923,6 +938,7 @@ l'assuré.
 L'assuré peut également, jusqu'à trois ans avant la retraite, rembourser aux
 conditions du rachat des prestations tout ou partie des fonds mis à
 disposition.
+
 I. Ordre de
 priorités
 
@@ -948,8 +964,8 @@ jusqu'au jour où il est mis au bénéfice de la pension de retraite ou d'invali
 
 Le montant de la cotisation de l'assuré est égal à 9,1 %31) du traitement
 assuré, soit :
-− 7,5 %31) pour la cotisation de base;
-− 1,6 % pour la cotisation de risque.12)
+7,5 %31) pour la cotisation de base;
+1,6 % pour la cotisation de risque.12)
 2bis
 
 Les assurés ayant moins de 22 ans révolus ne versent que la cotisation de
@@ -974,9 +990,9 @@ rendement de la fortune de la Caisse au taux technique de 4,5 %.
 
 L'Etat et les institutions affiliées versent mensuellement à la
 
-− une cotisation de 12,9 %31) de la somme des traitements assurés de leur
+une cotisation de 12,9 %31) de la somme des traitements assurés de leur
 personnel affilié ayant plus de 22 ans révolus;
-− une cotisation de 2,4 % de la somme des traitements assurés de leur
+une cotisation de 2,4 % de la somme des traitements assurés de leur
 personnel affilié ayant moins de 22 ans révolus.
 
 2
@@ -1001,6 +1017,7 @@ passage des assurés (système mixte).
 La fortune sociale de la Caisse est égale au montant total figurant à l'actif du
 bilan sous déduction des passifs exigibles ainsi que des réserves et des
 provisions, excepté le fonds de garantie d'intérêts.
+
 Art. 41c27) 1 L'équilibre financier de la Caisse est jugé satisfaisant lorsque la
 fortune sociale de la Caisse est au moins égale à 90 % de la somme de la
 valeur actualisée des prestations en cours et des prestations de libre passage
@@ -1032,6 +1049,7 @@ de rachat, augmentées des intérêts. Le taux d'intérêts applicable est de 4 
 
 La prestation de libre passage ne peut être inférieure à l'avoir de vieillesse
 LPP acquis par l'assuré.
+
 4
 
 Les droits découlant des dispositions concernant l'encouragement à la
@@ -1143,13 +1161,14 @@ Les membres du conseil sont rééligibles trois fois.
 
 3
 
-Le mandat prend fin à l'âge de 70 ans révolus.
+…32)
 
 4
 
 Si un membre du conseil désigné par l'assemblée des délégués renonce à
 son mandat ou quitte le service de l'Etat durant la législature, il est procédé à
 une élection partielle.
+
 3. Délibérations
 
 Art. 50 1 Le conseil2) ne peut délibérer que si la majorité des membres sont
@@ -1272,6 +1291,7 @@ elle se réunit aussi à la demande du conseil ou d'un tiers des délégués.3)
 
 Elle ne peut valablement délibérer que si la majorité de ses membres sont
 présents.
+
 3
 
 Elle décide à la majorité des voix des membres présents; le président ne
@@ -1283,6 +1303,7 @@ Art. 552) 1 L'assemblée des délégués nomme ses six délégués au conseil.
 
 Elle prend connaissance des comptes et opérations de la Caisse, ainsi que
 du rapport de gestion rédigé par le conseil.
+
 3
 
 Elle se prononce sur les objets que lui soumet le conseil.
@@ -1406,6 +1427,7 @@ l'assurance des membres dont l'affiliation est intervenue avant le 1er janvier
 
 Toutefois, des réserves relatives à des affections antérieures à l'affiliation
 pourront être imposées à d'anciens déposants.
+
 E. Rachat
 
 Art. 62a3) 1 L'assuré qui n'a pas trente-cinq ans d'assurance à 62 ans a la
@@ -1417,6 +1439,7 @@ années manquantes.
 Le rachat ne peut excéder trois années d'assurances; il est calculé en
 fonction du traitement assuré au jour de décision et conformément au tarif
 actuariel édicté par le conseil.
+
 F. Retraite
 anticipée des
 enseignants
@@ -1495,6 +1518,7 @@ contribution de solidarité.
 
 Si le plein renchérissement est inférieur à la part affectée à la réduction de la
 contribution de solidarité, il n'y a pas d'allocation de renchérissement.
+
 3
 
 K. Rente pont
@@ -1525,6 +1549,7 @@ surplus, s'applique le Code de procédure administrative24).
 
 Préalablement à l'action, la contestation peut faire l'objet d'une opposition
 conformément aux dispositions du Code de procédure administrative.
+
 C. Abrogation
 
 Art. 65 Le décret du 6 décembre 1978 sur la Caisse de pensions de la
@@ -1549,92 +1574,66 @@ Le secrétaire : Jean-Claude Montavon
 1)
 
 RSJU 173.11
-er
-Nouvelle teneur selon le ch. I du décret du 24 avril 1986, en vigueur depuis le 1 juillet
+Nouvelle teneur selon le ch. I du décret du 24 avril 1986, en vigueur depuis le 1er juillet
 1986
 3)
-er
-Introduit(e) par le ch. I du décret du 24 avril 1986, en vigueur depuis le 1 juillet 1986
+Introduit(e) par le ch. I du décret du 24 avril 1986, en vigueur depuis le 1er juillet 1986
 4)
 RS 831.40
 5)
 Introduit(e) par le ch. I de l'ordonnance du 6 décembre 1994 portant modification provisoire
-er
-du décret sur la Caisse de pensions, en vigueur du 1 janvier 1995 au 31 décembre 1995,
-er
-prorogé(e) par l'arrêté du Gouvernement du 12 décembre 1995, en vigueur du 1 janvier
+du décret sur la Caisse de pensions, en vigueur du 1er janvier 1995 au 31 décembre 1995,
+prorogé(e) par l'arrêté du Gouvernement du 12 décembre 1995, en vigueur du 1er janvier
 1996 au 31 décembre 1996; introduit(e) définitivement par le ch. I du décret du 24 avril
-er
-1996, en vigueur depuis le 1 janvier 1997. Voir également la note ci-dessous.
+1996, en vigueur depuis le 1er janvier 1997. Voir également la note ci-dessous.
 6)
 RS 831.42
 7)
-er
-Introduit(e) par le ch. I du décret du 24 avril 1986, en vigueur depuis le 1 juillet 1986;
+Introduit(e) par le ch. I du décret du 24 avril 1986, en vigueur depuis le 1er juillet 1986;
 nouvelle teneur selon le ch. I de l'ordonnance du 6 décembre 1994 portant modification
-er
-provisoire du décret sur la Caisse de pensions, en vigueur du 1 janvier 1995 au 31
+provisoire du décret sur la Caisse de pensions, en vigueur du 1er janvier 1995 au 31
 décembre 1995, selon l'arrêté du Gouvernement du 12 décembre 1995 prorogeant ladite
-er
-ordonnance, en vigueur du 1 janvier 1996 au 31 décembre 1996 et selon le ch. I du
-er
-décret du 24 avril 1996, en vigueur depuis le 1 janvier 1997. Voir également la note cidessous.
+ordonnance, en vigueur du 1er janvier 1996 au 31 décembre 1996 et selon le ch. I du
+décret du 24 avril 1996, en vigueur depuis le 1er janvier 1997. Voir également la note cidessous.
 8)
-er
-Nouvelle teneur selon le ch. I du décret du 24 avril 1996, en vigueur depuis le 1 janvier
+Nouvelle teneur selon le ch. I du décret du 24 avril 1996, en vigueur depuis le 1er janvier
 1997
 9)
-er
-Introduit par le ch. I du décret du 24 avril 1986, en vigueur depuis le 1 juillet 1986;
-er
-nouvelle teneur selon le ch. I du décret du 17 novembre 1993, en vigueur depuis le 1
+Introduit par le ch. I du décret du 24 avril 1986, en vigueur depuis le 1er juillet 1986;
+nouvelle teneur selon le ch. I du décret du 17 novembre 1993, en vigueur depuis le 1er
 janvier 1994
 10)
-er
-Introduit par le ch. I du décret du 24 avril 1996, en vigueur depuis le 1 janvier 1997
+Introduit par le ch. I du décret du 24 avril 1996, en vigueur depuis le 1er janvier 1997
 11)
 Nouvelle teneur selon le ch. II de l'ordonnance du 19 décembre 2000 portant modification
-er
-provisoire du décret, en vigueur du 1 janvier 2001 au 31 décembre 2001
+provisoire du décret, en vigueur du 1er janvier 2001 au 31 décembre 2001
 12)
 Nouvelle teneur selon le ch. I de l'ordonnance du 6 décembre 1994 portant modification
-er
-provisoire du décret sur la Caisse de pensions, en vigueur du 1 janvier 1995 au 31
+provisoire du décret sur la Caisse de pensions, en vigueur du 1er janvier 1995 au 31
 décembre 1995, selon l'arrêté du Gouvernement du 12 décembre 1995 prorogeant ladite
-er
-ordonnance, en vigueur du 1 janvier 1996 au 31 décembre 1996 et selon le ch. I du
-er
-décret du 24 avril 1996, en vigueur depuis le 1 janvier 1997. Voir également la note cidessous.
+ordonnance, en vigueur du 1er janvier 1996 au 31 décembre 1996 et selon le ch. I du
+décret du 24 avril 1996, en vigueur depuis le 1er janvier 1997. Voir également la note cidessous.
 13)
-er
-Nouvelle teneur selon le ch. I du décret du 17 novembre 1993, en vigueur depuis le 1
+Nouvelle teneur selon le ch. I du décret du 17 novembre 1993, en vigueur depuis le 1er
 janvier 1994
 14)
 Introduit par le ch. II de l'ordonnance du 19 décembre 2000 portant modification provisoire
-er
-du décret, en vigueur du 1 janvier 2001 au 31 décembre 2001
+du décret, en vigueur du 1er janvier 2001 au 31 décembre 2001
 15)
 Nouvelle teneur selon le ch. I de l'ordonnance du 3 décembre 1996 portant modification
-er
-provisoire du décret sur la Caisse de pensions, en vigueur du 1 janvier 1997 au 31
-er
-décembre 1997 et selon le ch. I du décret du 19 novembre 1997, en vigueur depuis le 1
+provisoire du décret sur la Caisse de pensions, en vigueur du 1er janvier 1997 au 31
+décembre 1997 et selon le ch. I du décret du 19 novembre 1997, en vigueur depuis le 1er
 janvier 1998
 16)
-er
-Introduit(e) par le ch. I du décret du 17 novembre 1993, en vigueur depuis le 1 janvier
+Introduit(e) par le ch. I du décret du 17 novembre 1993, en vigueur depuis le 1er janvier
 1994
 17)
-er
-Introduit par le ch. I du décret du 17 novembre 1993, en vigueur depuis le 1 janvier 1994;
+Introduit par le ch. I du décret du 17 novembre 1993, en vigueur depuis le 1er janvier 1994;
 nouvelle teneur selon le ch. I de l'ordonnance du 6 décembre 1994 portant modification
-er
-provisoire du décret sur la Caisse de pensions, en vigueur du 1 janvier 1995 au 31
+provisoire du décret sur la Caisse de pensions, en vigueur du 1er janvier 1995 au 31
 décembre 1995, selon l'arrêté du Gouvernement du 12 décembre 1995 prorogeant ladite
-er
-ordonnance, en vigueur du 1 janvier 1996 au 31 décembre 1996 et selon le ch. I du
-er
-décret du 24 avril 1996, en vigueur depuis le 1 janvier 1997. Voir également la note cidessous.
+ordonnance, en vigueur du 1er janvier 1996 au 31 décembre 1996 et selon le ch. I du
+décret du 24 avril 1996, en vigueur depuis le 1er janvier 1997. Voir également la note cidessous.
 18)
 RS 210
 19)
@@ -1644,49 +1643,40 @@ RS 831.441.1
 21)
 RSJU 410.251.1
 22)
-er
-Introduit par le ch. I du décret du 22 décembre 1995, en vigueur depuis le 1 janvier 1996
+Introduit par le ch. I du décret du 22 décembre 1995, en vigueur depuis le 1er janvier 1996
 2)
 
 27
 
 173.51
-
 23)
 
 Introduit par le ch. I de l'ordonnance du 3 décembre 1996 portant modification provisoire
-er
-du décret sur la Caisse de pensions, en vigueur du 1 janvier 1997 au 31 décembre 1997;
+du décret sur la Caisse de pensions, en vigueur du 1er janvier 1997 au 31 décembre 1997;
 introduit définitivement par le ch. I du décret du 19 novembre 1997, en vigueur depuis le
-er
-1 janvier 1998
+1er janvier 1998
 24)
 RSJU 175.1
 25)
-er
-Nouvelle teneur selon le ch. l du décret du 21 décembre 2001, en vigueur depuis le 1
+Nouvelle teneur selon le ch. l du décret du 21 décembre 2001, en vigueur depuis le 1er
 janvier 2002
 26)
 RS 831.10
 27)
-er
-Introduit par le ch. l du décret du 20 mars 2002, en vigueur depuis le 1 juin 2002
+Introduit par le ch. l du décret du 20 mars 2002, en vigueur depuis le 1er juin 2002
 28)
-er
-Nouvelle teneur selon le ch. I du décret du 24 avril 1986, en vigueur depuis le 1 juillet
-er
-1986; nouvelle teneur selon le ch. l du décret du 20 mars 2002, en vigueur de puis le 1
+Nouvelle teneur selon le ch. I du décret du 24 avril 1986, en vigueur depuis le 1er juillet
+1986; nouvelle teneur selon le ch. l du décret du 20 mars 2002, en vigueur de puis le 1er
 juin 2002
 29)
-er
-Abrogé par le ch. l du décret du 19 décembre 2003, en vigueur depuis le 1 janvier 2004
+Abrogé par le ch. l du décret du 19 décembre 2003, en vigueur depuis le 1er janvier 2004
 30)
-er
-Introduit par le ch. l du décret du 19 décembre 2003, en vigueur depuis le 1 janvier 2004
+Introduit par le ch. l du décret du 19 décembre 2003, en vigueur depuis le 1er janvier 2004
 31)
 Nouveau taux selon le ch. l du décret du 19 décembre 2003, en vigueur depuis le
-er
-1 janvier 2004
+1er janvier 2004
+32)
+Abrogé par le ch. l du décret du 26 avril 2006, en vigueur depuis le 1er juillet 2006
 Note :
 Les dispositions des articles 3, lettre k, 4, alinéa 5, 10, 19, 20, alinéa 1, lettre b, 21c, 21g,
 alinéa 1, 39a à 39j (y compris le titre de la section 8), 40, alinéas 2 et 2 bis, 41, 42, 42a, 42b,
@@ -1696,14 +1686,11 @@ Canton du Jura. Cette ordonnance, basée sur la loi fédérale du 17 décembre 1
 passage dans la prévoyance professionnelle vieillesse survivants et invalidité (RS 831.42),
 sur la loi fédérale du 17 décembre 1993 sur l'encouragement à la propriété du logement au
 moyen de la prévoyance professionnelle (RO 1994 2372) et sur l'article 91 de la Constitution
-er
-cantonale est entrée en vigueur le 1 janvier 1995 et devait déployer ses effets jusqu'au 31
+cantonale est entrée en vigueur le 1er janvier 1995 et devait déployer ses effets jusqu'au 31
 décembre 1995; elle a été prorogée jusqu'au 31 décembre 1996 par l'arrêté du
-er
-Gouvernement du 12 décembre 1995. Le décret du 24 avril 1996, entré en vigueur le 1
+Gouvernement du 12 décembre 1995. Le décret du 24 avril 1996, entré en vigueur le 1er
 janvier 1997, reprend la plupart de ces modifications à quelques nuances près. Pour prendre
-er
-connaissance de la teneur exacte des dispositions en vigueur du 1 janvier 1995 au 31
+connaissance de la teneur exacte des dispositions en vigueur du 1er janvier 1995 au 31
 décembre 1996, il y a lieu de se référer au Journal officiel 1994 780.
 
 28
