@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.200"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/72517/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/72519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14351"
 format: "pdf"
 ---
@@ -57,6 +57,19 @@ Vorsorgliche Massnahmen
 
 Die Behörde kann zur Sicherung bedrohter rechtlicher Interessen vorsorgliche Massnahmen treffen. Bei Kollegialbehörden ist in dringlichen
 Fällen der Vorsitzende hiezu ermächtigt.
+Art. 4a 34)
+Zustellungsdomizil bei Masseneinspracheverfahren
+
+Sind an einem Verfahren mehrere Personen beteiligt, die eine gemeinsame Eingabe oder inhaltlich gleiche Eingaben eingereicht haben, kann die
+Verwaltungsbehörde sie verpflichten, ein gemeinsames Zustellungsdomizil oder einen gemeinsamen Vertreter zu bezeichnen. Kommen die
+Beteiligten dieser Aufforderung innert angemessener Frist nicht nach, so kann die Verwaltungsbehörde entweder ein Zustellungsdomizil
+bezeichnen oder einen Vertreter bestimmten.
+Art. 4b 34)
+Zustellungsdomizil bei Verfahrensbeteiligten im Ausland
+
+Verfahrensbeteiligte mit Sitz oder Wohnsitz im Ausland können verpflichtet werden, in der Schweiz einen Zustellungsbevollmächtigen zu
+bezeichnen. Kommen sie dieser Aufforderung nicht nach, so kann die Verwaltungsbehörde entweder Zustellungen durch amtliche
+Veröffentlichungen ersetzen oder auf die Eingabe nicht eintreten.
 Art. 5
 Untersuchung von Amtes wegen
 1 Die Verwaltungsbehörde untersucht den Sachverhalt von Amtes wegen durch Befragung der Beteiligten und von Auskunftspersonen, durch
@@ -66,18 +79,22 @@ Augenschein, Beizug von Sachverständigen, Urkunden und Amtsberichten oder auf a
 190 ff. und Art. 200 ff. der Zivilprozessordnung 3) durchführen können. 4)
 
 Art. 6
-
 Akteneinsicht
 
 Die Beteiligten haben Anspruch auf Einsicht in die Akten, soweit nicht wichtige öffentliche oder schutzwürdige private Interessen
 entgegenstehen.
 Art. 7
 Mitteilung der Erledigung
+1 Anordnungen, durch die eine Angelegenheit erledigt wird, sind schriftlich mitzuteilen:
 
-Anordnungen, durch die eine Angelegenheit erledigt wird, sind schriftlich mitzuteilen:
 a) dem Gesuchsteller, sofern zu seinem Gesuch nicht sofort mündlich Stellung genommen wurde;
 b) den weiteren am Verfahren Beteiligten;
 c) anderen Personen auf ihr Gesuch hin, wenn sie durch die materielle Erledigung einer Angelegenheit in ihren Rechten betroffen werden.
+2 Sind von den Anordnungen zahlreiche Personen oder Personen, die unbekannten Aufenthalts sind, betroffen, oder lassen sich die Betroffenen
+ohne unverhältnismässigen Aufwand nicht vollzählig bestimmen, oder kann die Anordnung nicht zugestellt werden, so kann sie amtlich
+veröffentlicht oder mit der Veröffentlichung darauf hingewiesen werden, dass sie während einer Frist bei einer Amtsstelle bezogen werden kann.
+34)
+
 Art. 8
 Rechtsmittelbelehrung
 1 Schriftliche Verfügungen sind, auch wenn die Behörde sie in Briefform kleidet, als solche zu bezeichnen, zu begründen und, wenn die
@@ -116,6 +133,7 @@ Betroffenen nicht belastet oder wenn er aus wichtigen öffentlichen Interessen g
 
 Widerruf Schaden, so hat er Anspruch auf billige Entschädigung, wenn ihm am Widerruf kein Verschulden trifft. Der Anspruch richtet sich
 gegen das Gemeinwesen, dessen Organ die widerrufene Verfügung getroffen hat.
+
 Art. 13
 Gebühren und Barauslagen
 1 Die Verwaltungsbehörden können für ihre Amtshandlungen Gebühren erheben und Ersatz der Barauslagen verlangen.
@@ -171,6 +189,8 @@ oder genau zu bezeichnen.
 2 Genügt die Rekursschrift diesen Erfordernissen nicht, so wird dem Rekurrenten eine kurze Frist zur Behebung des Mangels angesetzt unter der
 
 Androhung, dass sonst auf den Rekurs nicht eingetreten werde.
+3 Auf ein mit der Rekursschrift eingereichtes Gesuch hin kann die Frist zur Begründung angemessen verlängert werden. 34)
+
 Art. 22
 Beilage der Beweismittel
 
@@ -196,7 +216,6 @@ Rekursentscheid
 
 Der Rekursentscheid ist zu begründen und dem Rekurrenten, allfälligen weiteren am Rekursverfahren Beteiligten sowie der Vorinstanz
 schriftlich mitzuteilen.
-
 Art. 27
 Verfahrenskosten
 1 Die Rekursinstanz auferlegt die Verfahrenskosten, bestehend aus Staatsgebühr und Barauslagen, in der Regel der unterliegenden Partei;
@@ -244,6 +263,7 @@ Unmittelbarer Zwang
 
 zu, so kann sie zwangsweise vollstreckt werden durch:
 a) Schuldbetreibung nach den Vorschriften des Bundesrechts, wenn die Anordnung auf Geldzahlung oder Sicherheitsleistung gerichtet ist;
+
 b) Ersatzvornahme auf Kosten des Pflichtigen;
 c) unmittelbaren Zwang gegen den Pflichtigen oder an Sachen, die er besitzt. Hiefür kann polizeiliche Hilfe beansprucht werden.
 2 Die Ersatzvornahme und die Anwendung unmittelbaren Zwanges müssen vorher angedroht werden. Den Pflichtigen ist gleichzeitig eine
@@ -255,25 +275,23 @@ Strafen
 
 angedroht werden.
 
-B. Die Verwaltungsgerichtsbeschwerde
-Art. 34 5)
+B. Verwaltungsgerichtliche Zuständigkeiten 36)
+I.
+
+Das Obergericht als allgemeines Verwaltungsgericht 34)
+
+Art. 34 34)
 Allgemeine Beschwerdemöglichkeit
 
-Sofern kein anderes Bundesrechtsmittel als die staatsrechtliche Beschwerde oder die Verwaltungsgerichtsbeschwerde an das Bundesgericht
-offensteht, kann gegen letztinstanzliche Entscheide kantonaler Verwaltungsbehörden beim Obergericht als Verwaltungsgericht Beschwerde
-erhoben werden.
-Art. 34a 32)
-Verwaltungsentscheide der Rechtspflegebehörden
-1 Gegen Verwaltungsentscheide der dem Obergericht unterstellten Rechtspflegebehörden kann Verwaltungsgerichtsbeschwerde an das
+Gegen letztinstanzliche Entscheide kantonaler Verwaltungsbehörden kann beim Obergericht Verwaltungsgerichtsbeschwerde erhoben werden,
+soweit nicht besondere Rechtsmittel gemäss Art. 36a–c offen stehen.
+Art. 34a 35)
+Art. 35 36)
+Besondere Fälle
 
-Obergericht erhoben werden.
-2 Erstinstanzliche Verwaltungsentscheide des Obergerichtes können mit Verwaltungsgerichtsbeschwerde bei der Rechtspflegekommission für
-
-die Justizverwaltung angefochten werden. Diese besteht aus drei Mitgliedern und drei Ersatzmitgliedern, die vom Kantonsrat bei Bedarf für den
-Rest der Amtsdauer gewählt werden. Die Kommission wählt die Sekretärin oder den Sekretär und konstituiert sich im Übrigen selbst. Sie
-untersteht der Oberaufsicht des Kantonsrates.
-Art. 35
-Die bisherige Zuständigkeit des Obergerichts auf Gebieten des Verwaltungsrechts bleibt vorbehalten.
+Die Verwaltungsgerichtsbeschwerde kann auch gegen die Verwaltungsentscheide der dem Obergericht unterstellten Rechtspflegebehörden,
+gegen letztinstanzliche Entscheide anerkannter Kirchen und – soweit das Bundesrecht einen gerichtlichen Rechtsschutz auf kantonaler Ebene
+vorschreibt – gegen Entscheide des Kantonsrates erhoben werden.
 Art. 36
 Legitimation und Beschwerdegründe
 1 Wer in eigenen schutzwürdigen Interessen verletzt ist, kann mit der Verwaltungsgerichtsbeschwerde rügen:
@@ -282,58 +300,93 @@ a) jede Rechtsverletzung,
 b) Überschreitung oder Missbrauch des Ermessens,
 c) unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes.
 2 Wegen blosser Unangemessenheit der Verfügung kann Verwaltungsgerichtsbeschwerde nicht erhoben werden.
+3 Vorbehalten bleiben besondere Bestimmungen über Legitimation und Beschwerdegründe. 34)
 
-Art. 37 9)
+II.
+
+Das Obergericht als Verwaltungsgericht auf Spezialgebieten 34)
+
+Art. 36a 34)
+Kantonales Versicherungsgericht
+1 Das Obergericht ist kantonales Versicherungsgericht und behandelt in einem einfachen und raschen Verfahren Beschwerden und Klagen auf
+
+dem gesamten Gebiet des eidgenössischen und kantonalen Sozialversicherungsrechts sowie der Zusatzversicherungen zur sozialen
+Krankenversicherung.
+2 Dem kantonalen Versicherungsgericht angegliedert ist das Schiedsgericht in Sozialversicherungssachen. Dieses kann zunächst einen
+
+Vermittlungsversuch durchführen.
+3 Für das Verfahren vor dem kantonalen Versicherungsgericht und vor dem Schiedsgericht in Sozialversicherungssachen gelten – auch für den
+
+Bereich des kantonalen Sozialversicherungsrechts – die Vorschriften von Art. 56–61 ATSG in Verbindung mit den nachfolgenden Art. 38 ff.
+Art. 36b 34)
+Kantonale Steuerrekursbehörde
+1 Das Obergericht behandelt als kantonale Steuerrekursbehörde Rekurse und Beschwerden auf dem Gebiet der direkten Steuern von Bund und
+
+Kanton. Vorbehalten bleiben abweichende Vorschriften.
+2 Für die Verfahren vor dem Obergericht als Steuerrekursbehörde gelten unmittelbar oder sinngemäss für das kantonale Steuerrecht die Art. 161
+
+ff. StG und für das Bundessteuerrecht die Art. 140 ff. DBG, jeweils in Verbindung mit Art. 38 ff. VRG.
+Art. 36c 34)
+Weitere Zuständigkeiten
+
+Weitere Aufgaben des Obergerichts als Verwaltungsgericht auf Grund der Spezialgesetzgebung bleiben vorbehalten.
+
+III. Rechtspflegekommission für die Justizverwaltung 34)
+
+Art. 37 34)
+Zuständigkeit
+1 Erstinstanzliche Verwaltungsentscheide des Obergerichts können mit Verwaltungsgerichtsbeschwerde bei der Rechtspflegekommission für die
+
+Justizverwaltung angefochten werden. Diese besteht aus drei Mitgliedern und drei Ersatzmitgliedern, die vom Kantonsrat bei Bedarf für den
+Rest der Amtsdauer gewählt werden. Die Kommission wählt die Sekretärin oder den Sekretär und konstituiert sich im Übrigen selbst. Sie
+untersteht der Oberaufsicht des Kantonsrates.
+2 Die Rechtspflegekommission für die Justizverwaltung ist auch zuständig zur Behandlung anderer verwaltungsgerichtlicher Rechtsmittel gegen
+
+Anordnungen des Obergerichts.
 
 C. Das verwaltungsgerichtliche Verfahren
-Art. 38
+Art. 38 36)
 Geltungsbereich
-1 Die Bestimmungen des Abschnittes C gelten für das Verfahren vor Obergericht
+1 Die Bestimmungen des Abschnitts C gelten für das Verfahren vor dem Obergericht als allgemeinem Verwaltungsgericht (Art. 34–36) und als
 
-a) bei der Behandlung von Beschwerden, die gestützt auf Art. 34 erhoben werden, sowie von Beschwerden und Rekursen im
-Sozialversicherungsrecht und im kantonalen Steuerrecht;
-b) bei Streitigkeiten im Sinne der Art. 30bis Abs. 1 und 120 des Bundesgesetzes über die Kranken- und Unfallversicherung vom 13. Juni
-1911/13. März 1964 10) sowie bei Streitigkeiten im Sinne des Art. 56 des Bundesgesetzes über die Militärversicherung vom 20. September
-1949 11).
-2 Vorbehalten bleiben besondere Vorschriften des Bundesrechtes und des kantonalen Rechtes.30)
-Art. 39
-Beschwerdefrist
-1 Die Verwaltungsgerichtsbeschwerde ist dem Obergericht innert 20 Tagen nach Mitteilung des angefochtenen Entscheides schriftlich
+Verwaltungsgericht auf Spezialgebieten (Art. 36a–36c), vor dem Schiedsgericht in Sozialversicherungssachen (Art. 36a Abs. 2), vor der
+Rechtspflegekommission für die Justizverwaltung (Art. 37), im Normenkontrollverfahren (Art. 51–55 VRG) sowie im
+Kompetenzkonfliktsverfahren (Art. 55a).
+2 Vorbehalten bleiben besondere Vorschriften des Bundesrechts und des kantonalen Rechts.
 
-einzureichen.
-2 ...31)
+Art. 39 36)
+Rechtsmittelfrist
+1 Soweit nicht besondere Fristen des kantonalen Rechts oder des Bundesrechts bestehen, sind Rechtsmitteleingaben dem Obergericht innert 20
 
-Art. 40
-Beschwerdeschrift
-1 Die Beschwerdeschrift muss einen Antrag und seine Begründung enthalten. In Steuersachen sind die Steuerfaktoren, die nach Auffassung des
+Tagen nach Mitteilung des angefochtenen Entscheids schriftlich einzureichen.
+2 In gerichtlichen Verfahren auf dem Gebiet des kantonalen Steuerrechts gelten keine Gerichtsferien.
 
-Beschwerdeführers der Veranlagung zu Grunde zu legen sind, ziffernmässig zu bezeichnen.
-2 Genügt die Beschwerde diesen Anforderungen nicht, so setzt das Obergericht dem Beschwerdeführer eine angemessene Frist zur Verbesserung
+Art. 40 36)
+Rechtsmitteleingaben
+1 Rechtsmitteleingaben müssen einen Antrag und seine Begründung enthalten.
+2 Genügt eine Rechtsmitteleingabe diesen Anforderungen nicht, so setzt das Obergericht eine angemessene Frist zur Verbesserung an und
 
-an und verbindet damit die Androhung, dass sonst auf die Beschwerde nicht eingetreten werde.
-3 Auf ein mit der Beschwerde eingereichtes Gesuch hin kann die Frist zur Begründung der Beschwerde angemessen verlängert werden.
-4 Der angefochtene Entscheid ist beizulegen oder genau zu bezeichnen.
+verbindet damit die Androhung, dass sonst auf das Rechtsmittel nicht eingetreten werde.
+3 Auf ein mit der Rechtsmitteleingabe eingereichtes Gesuch hin kann die Frist zur Begründung angemessen verlängert werden.
+4 Der angefochtene Entscheid ist beizulegen.
 
 Art. 41
-Aufschiebende Wirkung
-1 Die Beschwerde hat aufschiebende Wirkung, wenn im angefochtenen Entscheid nicht aus besonderen Gründen etwas anderes bestimmt wurde.
-
-Das Obergericht und sein Präsident können eine gegenteilige Verfügung treffen.
+Aufschiebende Wirkung; vorsorgliche Massnahmenjavascript:MyDocumentNote()36)
+1 Rechtsmittel haben aufschiebende Wirkung, wenn im angefochtenen Entscheid nicht aus besonderen Gründen etwas anderes bestimmt wird.
+Das Obergericht kann eine gegenteilige Verfügung treffen. Es kann auch vorsorgliche Massnahmen anordnen. 36)
 2 ...31)
 
 Art. 42
 Schriftenwechsel
-
-1 Der Vorinstanz und den am Verfahren Beteiligten wird Frist zur schriftlichen Vernehmlassung angesetzt. Dieser sind sämtliche zugehörigen
-
-Akten beizufügen.
+1 Erscheint das Rechtsmittel nicht sofort als unbegründet, wird der Vorinstanz und den Verfahrensbeteiligten Frist zur schriftlichen
+Vernehmlassung angesetzt. Dieser sind sämtliche zugehörigen Akten beizufügen. 36)
 2 Das Obergericht kann einen weiteren Schriftenwechsel anordnen.
 
-Art. 43 5)
-Mündliche Verhandlung
+Art. 43 36)
+Verhandlungjavascript:MyDocumentNote()36)
 
-Das Obergericht oder sein Präsident können auf Antrag einer Partei oder von Amtes wegen eine mündliche Verhandlung anordnen. Diese kann
-neben der schriftlichen Vernehmlassung durchgeführt werden oder an ihre Stelle treten.
+Das Obergericht kann eine Verhandlung anordnen. Diese kann neben der schriftlichen Vernehmlassung durchgeführt werden oder an ihre Stelle
+treten.
 Art. 44
 Beweisverfahren
 1 Die zur Abklärung des Sachverhaltes erforderlichen Beweise werden von Amtes wegen erhoben. Die Durchführung des Beweisverfahrens
@@ -345,13 +398,14 @@ Art. 45
 Öffentlichkeit
 1 Die Verhandlungen vor Obergericht sind öffentlich, mit Ausnahme der Verhandlungen in Steuersachen.
 2 Das Obergericht kann die Öffentlichkeit aus wichtigen Gründen ausschliessen.
+
 3 Die Beratungen des Gerichts sind nicht öffentlich. Auch die Parteien können ihnen nicht beiwohnen.
 
-Art. 46
+Art. 46 36)
 Umfang der Überprüfungsbefugnis
 
-Das Obergericht kann den Entscheid zu Ungunsten des Beschwerdeführers ändern oder diesem mehr zusprechen, als er verlangt hat. Den
-Parteien ist vorher Gelegenheit zur Stellungnahme zu geben.
+Das Obergericht kann den Entscheid zu Ungunsten der Rechtsuchenden ändern oder diesem mehr zusprechen, als er verlangt hat. Den Parteien
+ist vorher Gelegenheit zur Stellungnahme zu geben.
 Art. 47 5)
 Mitteilung des Entscheides
 1 Der Entscheid des Obergerichts ist zu begründen und den am Verfahren Beteiligten schriftlich mitzuteilen. Vorher kann eine Eröffnung
@@ -365,30 +419,29 @@ Kosten und Parteientschädigung
 
 anzuwenden.
 2 Obsiegenden Behörden wird in der Regel keine Parteientschädigung zugesprochen.
-3 In Angelegenheiten der Sozialversicherung und der Militärversicherung ist das Verfahren für die Parteien grundsätzlich kostenlos. Bei
-leichtsinniger oder mutwilliger Prozessführung können der betreffenden Partei die Verfahrenskosten auferlegt werden. 5)
+3 In Angelegenheiten der Sozialversicherung mit Ausnahme des Verfahrens vor dem Schiedsgericht in Sozialversicherungssachen ist das
 
+Verfahren für die Parteien grundsätzlich kostenlos. Bei leichtsinniger oder mutwilliger Prozessführung können der betreffenden Partei die
+Verfahrenskosten auferlegt werden. 36)
 Art. 49
 Revision
-1 Gegen Entscheide des Obergerichts kann Revision verlangt werden.
-2 Richtet sich die Revision gegen einen Entscheid in Steuersachen, so kann sie nur während 6 Jahren seit der Mitteilung des Entscheides
-
-verlangt werden.
+1 Gegen Entscheide des Obergerichts kann Revision verlangt werden. 36)
+2 Soweit keine besonderen Vorschriften bestehen, sind die Vorschriften der Art. 372 ff. der Zivilprozessordnung sinngemäss anwendbar. 36)
 3 In Angelegenheiten der Sozialversicherung hat der Gesuchsteller das Revisionsgesuch innert dreier Monate, seitdem er vom Revisionsgrunde
 
 Kenntnis erlangt hat, beim Obergericht schriftlich einzureichen.
 Art. 50
 Ergänzende Vorschriften
+1 Soweit in diesem Abschnitt keine besonderen Bestimmungen für das Verfahren bestehen, sind die Vorschriften der Zivilprozessordnung 3)
 
-Soweit in diesem Abschnitt keine besonderen Bestimmungen für das Verfahren bestehen, sind die Vorschriften der Zivilprozessordnung 3)
 sinngemäss anwendbar.
+2 Im verwaltungsgerichtlichen Verfahren sind auch die Art. 4a, 4b, 6, 7 und 18 Abs. 2 dieses Gesetzes anwendbar. 34)
 
 D. Überprüfung von Erlassen durch das Obergericht
 Art. 51
 Grundsatz
 
 Vorschriften verwaltungsrechtlicher Natur in Erlassen des Kantons, mit Ausnahme der Gesetze, und in Erlassen der Gemeinden, öffentlichrechtlichen Körperschaften und Anstalten können beim Obergericht jederzeit wegen Verfassungs- und Gesetzwidrigkeit angefochten werden.
-
 Art. 52
 Legitimation
 1 Der Antrag kann von natürlichen oder juristischen Personen gestellt werden, die durch die Anwendung dieser Vorschriften in absehbarer Zeit
@@ -397,10 +450,10 @@ in ihren schutzwürdigen Interessen verletzt werden könnten.
 2 Ebenso sind die obersten Verwaltungsbehörden des Kantons, der Gemeinden und der öffentlich-rechtlichen Körperschaften und Anstalten
 
 antragsberechtigt.
-Art. 53
+Art. 53 36)
 Verfahren
 
-Für das Verfahren vor Obergericht gelten sinngemäss die Vorschriften über das verwaltungsgerichtliche Verfahren. Die Beratung ist öffentlich.
+Die Beratung ist öffentlich.
 Art. 54
 Urteil
 1 Das Obergericht hebt die angefochtenen Bestimmungen, die verfassungs- und die gesetzwidrig sind, auf.
@@ -408,6 +461,7 @@ Urteil
 
 Art. 55
 Wirkung
+
 1 Der Präsident des Obergerichts kann dem Antrag auf Überprüfung von Erlassen aufschiebende Wirkung geben. Dieser Beschluss ist
 
 angemessen zu veröffentlichen. Mit dem Datum der Veröffentlichung kann in keinem hängigen Verfahren, das die Anwendung der
@@ -455,7 +509,6 @@ Dekret des Grossen Rates des Kantons Schaffhausen betreffend die Organisation de
 Dekret des Grossen Rates des Kantons Schaffhausen über Investitionskredite und Betriebshilfe in der Landwirtschaft vom 26. August 1963
 24), § 9;
 Dekret des Grossen Rates des Kantons Schaffhausen betreffend die Viehverpfändung vom 18. Januar 1912 25), Art. 3 Abs. 2;
-
 Dekret des Grossen Rates des Kantons Schaffhausen über die Organisation und Verwaltung des Elektrizitätswerkes des Kantons
 Schaffhausen (EKS) vom 9. September 1940 26), § 5 Abs. 3;
 Dekret des Grossen Rates des Kantons Schaffhausen über die Durchführung der Grundbuchvermessung und die Einführung des
@@ -473,6 +526,7 @@ Inkrafttreten des Gesetzes
 Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft 29) und ist in die kantonale Gesetzessammlung aufzunehmen. Vorbehalten bleibt
 die Genehmigung von Art. 37 durch die Bundesversammlung und der Art. 38 bis 50 durch den Bundesrat.
 Art. 38-50 vom Bundesrat am 14. April 1972 genehmigt.
+
 Genehmigung von Art. 37 von der Bundesversammlung mit BB vom 11. Dezember 1973 abgelehnt.
 Fussnoten:
 Amtsblatt 1971, S. 2108; Rechtsbuch 1964, Nr. 381
@@ -490,10 +544,6 @@ Amtsblatt 1971, S. 2108; Rechtsbuch 1964, Nr. 381
 1987 (Amtsblatt 1986, S. 421).
 8) Eingefügt durch G vom 21. August 1995, in Kraft getreten am 1. Januar 1996
 (Amtsblatt 1995, S. 1675).
-9) Die Genehmigung dieser Bestimmung wurde durch BB vom 11. Dezember
-1973 abgelehnt.
-10) heute BG über die Krankenversicherung (SR 832.10).
-11) SR 833.1.
 12) SHR 160.100.
 13) Ersetzt durch das Organisationsgesetz vom 18. Februar 1985 (SHR 172.100).
 14) Ersetzt durch das Gemeindegesetz vom 17. August 1998 (SHR 120.100).
@@ -515,12 +565,15 @@ Amtsblatt 1971, S. 2108; Rechtsbuch 1964, Nr. 381
 27) SHR 211.440.
 28) SHR 173.521.
 29) Volksabstimmung vom 12. Dezember 1971, Amtsblatt 1971, S. 2108.
-30) Eingefügt durch G vom 20. März 2000, in Kraft getreten am 1. Januar 2001
-
-(Amtsblatt 2000, S. 1242, 2000, S. 1243).
 31) Aufgehoben durch G vom 20. März 2000, in Kraft getreten am 1. Januar 2001
 (Amtsblatt 2000, S. 1242, 2000, S. 1243).
 32) Eingefügt durch G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
 (Amtsblatt 2004, S. 715, S. 1263).
 33) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
 (Amtsblatt 2004, S. 707, S. 1263).
+34) Eingefügt durch G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 395, S. 848).
+35) Aufgehoben durch G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 395, S. 848).
+36) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 395, S. 848).
