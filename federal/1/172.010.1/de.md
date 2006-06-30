@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060601-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 25. April 2006)
+vom 25. November 1998 (Stand am 20. Juni 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43 und 47 des Regierungs- und
@@ -122,24 +122,32 @@ Mitberichtsverfahren
 1 Das Mitberichtsverfahren dient der Entscheidvorbereitung auf Stufe Bundesrat.
 
 Ziel des Verfahrens ist es, dass sich der Bundesrat in den Verhandlungen auf grundsätzliche Aspekte konzentrieren kann.
-2 Das federführende Departement reicht der Bundeskanzlei den definitiven Antrag
-
-rechtzeitig zur Durchführung des Mitberichtsverfahrens ein.
+1bis Das Mitberichtsverfahren beginnt mit der Unterzeichnung des Antrags durch das
+federführende Departement.4
+4
 
 2
+
+Eingefügt durch Anhang 2 Ziff. 1 der Öffentlichkeitsverordnung vom 24. Mai 2006,
+in Kraft seit 1. Juli 2006 (SR 152.31).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
-1a. Kapitel:4
+2 Das
+
+federführende Departement reicht der Bundeskanzlei den unterzeichneten
+Antrag rechtzeitig zur Durchführung des Mitberichtsverfahrens ein.5
+
+1a. Kapitel:6
 Informationsgesuche von Ratsmitgliedern und parlamentarischen
 Kommissionen
 Art. 5a
 1 Über Gesuche von Ratsmitgliedern und von parlamentarischen Kommissionen um
 
 Informationen nach den Artikeln 7 beziehungsweise 150 des Parlamentsgesetzes
-vom 13. Dezember 20025 entscheidet das zuständige Departement. Besteht zwischen
+vom 13. Dezember 20027 entscheidet das zuständige Departement. Besteht zwischen
 der Gesuchstellerin oder dem Gesuchsteller und dem zuständigen Departement
 Uneinigkeit über den Umfang der Informationsrechte, so entscheidet der Bundesrat.
 2 Der Bundesrat entscheidet in jedem Fall:
@@ -167,10 +175,10 @@ Bestand
 
 1 Die Bundesverwaltung besteht aus folgenden Verwaltungseinheiten:
 
-4
 5
 6
 7
+8
 
 a.
 
@@ -191,17 +199,11 @@ den Ämtern sowie deren weiteren Untergliederungen;
 e.
 
 den Behördenkommissionen (ohne die Rekurskommissionen nach den
-Art. 71a–71d des BG vom 20. Dezember 19686 über das Verwaltungsverfahren – VwVG bzw. nach der V vom 3. Febr. 19937 über Organisation und
-Verfahren eidgenössischer Rekurs- und Schiedskommissionen) sowie anderen administrativ zugewiesenen Einheiten;
-
-f.
-
-den selbstständigen Anstalten und Betrieben.
-
+Art. 71a–71d des BG vom 20. Dezember 19688 über das VerwaltungsverFassung gemäss Anhang 2 Ziff. 1 der Öffentlichkeitsverordnung vom 24. Mai 2006,
+in Kraft seit 1. Juli 2006 (SR 152.31).
 Eingefügt durch Ziff. I der V vom 19. Nov. 2003 (AS 2003 4117).
 SR 171.10
 SR 172.021
-SR 173.31
 
 3
 
@@ -209,16 +211,23 @@ SR 173.31
 
 Organisation der Bundesverwaltung
 
+fahren – VwVG bzw. nach der V vom 3. Febr. 19939 über Organisation und
+Verfahren eidgenössischer Rekurs- und Schiedskommissionen) sowie anderen administrativ zugewiesenen Einheiten;
+f.
+
+den selbstständigen Anstalten und Betrieben.
+
 2 Diesen Einheiten gleichgestellt sind Einheiten mit anderen Bezeichnungen, aber
 
 gleichen Funktionen.
 3 Die Verwaltungseinheiten nach Absatz 1 Buchstaben a–d bilden die zentrale Bun-
 
-desverwaltung, diejenigen nach Absatz 1 Buchstaben e und f die dezentrale Bundesverwaltung.8
+desverwaltung, diejenigen nach Absatz 1 Buchstaben e und f die dezentrale Bundesverwaltung.10
 4 Die
 
 Verwaltungseinheiten der zentralen Bundesverwaltung (ohne die weiteren
-Untergliederungen der Ämter) und die wichtigsten Einheiten der dezentralen Bundesverwaltung werden im Anhang aufgelistet.9
+Untergliederungen der Ämter) und die wichtigsten Einheiten der dezentralen Bundesverwaltung werden im Anhang aufgelistet.11
+
 Art. 7
 
 Die zentrale Bundesverwaltung
@@ -237,7 +246,7 @@ gegenüber dem Departement weisungsgebunden und sind ihm untergeordnet.
 zusammengefasst werden, wenn die Führbarkeit des Departements damit verbessert
 wird.
 
-3 ...10
+3 ...12
 
 Art. 8
 
@@ -255,25 +264,25 @@ Erfüllung ihrer Aufgaben sind sie weisungsungebunden.
 
 Rechtspersönlichkeit und eigene Organe und bilden einen eigenen Rechnungskreis.
 
-2. Abschnitt: ...
-Art. 9–1011
-
-8
 9
 10
 11
+12
 
 4
 
+SR 173.31
 Ursprünglich Abs. 4.
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
 Aufgehoben durch Art. 77 der Finanzhaushaltverordnung vom 5. April 2006 (SR 611.01).
-Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
+
+2. Abschnitt: ...
+Art. 9–1013
 
 3. Kapitel: Führung der Regierungs- und Verwaltungstätigkeit
 1. Abschnitt: Grundsätze
@@ -339,18 +348,22 @@ in der zentralen Bundesverwaltung
 1 Massgebend für die Zuordnung der Zuständigkeit zum Entscheid nach Artikel 47
 
 Absatz 1 RVOG ist die Bedeutung eines Geschäftes.
-2 Die Zuordnung erfolgt in der Regel an die Einheit, bei der die erforderliche politi-
+13
 
-sche und fachliche Kompetenz konzentriert ist. Die Zuordnung an Einheiten unterhalb der Amtsstufe erfolgt nur in begründeten Ausnahmefällen.
-3 Im Einzelfall wird ein Geschäft der vorgesetzten Einheit zum Entscheid oder zur
-
-Erteilung einer Weisung unterbreitet, wenn seine besondere Bedeutung oder Komplexität dies erfordert.
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
 
 5
 
 172.010.1
 
 Organisation der Bundesverwaltung
+
+2 Die Zuordnung erfolgt in der Regel an die Einheit, bei der die erforderliche politi-
+
+sche und fachliche Kompetenz konzentriert ist. Die Zuordnung an Einheiten unterhalb der Amtsstufe erfolgt nur in begründeten Ausnahmefällen.
+3 Im Einzelfall wird ein Geschäft der vorgesetzten Einheit zum Entscheid oder zur
+
+Erteilung einer Weisung unterbreitet, wenn seine besondere Bedeutung oder Komplexität dies erfordert.
 
 2. Abschnitt: Zusammenarbeit
 Art. 14
@@ -395,6 +408,12 @@ zieht weitere Personen oder Stellen bei.
 
 geschäften sowie bei der Bereinigung von Differenzen.
 
+6
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
+172.010.1
+
 3. Abschnitt: Planung und Controlling
 Art. 17
 
@@ -406,21 +425,13 @@ Planung
 
 a.
 
-6
-
 Gesamtplanungen, die alle Politikbereiche des Bundes umfassen; dazu gehören die Richtlinien der Regierungspolitik nach Artikel 18 und die Jahresziele
-des Bundesrates nach Artikel 19 als Sachplanungen sowie die Finanz-
+des Bundesrates nach Artikel 19 als Sachplanungen sowie die Finanzplanungen nach Finanzhaushaltsgesetz vom 6. Oktober 198914 und nach
+Finanzhaushaltsverordnung vom 11. Juni 199015;
 
-Regierungs- und Verwaltungsorganisationsverordnung
-
-172.010.1
-
-planungen nach Finanzhaushaltsgesetz vom 6. Oktober 198912 und nach
-Finanzhaushaltsverordnung vom 11. Juni 199013;
 b.
 
-Teilplanungen zu einzelnen Politikbereichen des Bundes oder zu Teilen
-davon;
+Teilplanungen zu einzelnen Politikbereichen des Bundes oder zu Teilen davon;
 
 c.
 
@@ -439,12 +450,42 @@ der Departemente verbindlich.
 Art. 18
 
 Richtlinien der Regierungspolitik
-(Art. 45bis GVG14)
+(Art. 45bis GVG16)
 
 1 Die Richtlinien der Regierungspolitik geben einen umfassenden politischen Orien-
 
 tierungsrahmen für die Regierungstätigkeit in einer Legislaturperiode.
 2 Sie ziehen Bilanz über die vergangene Legislaturperiode.
+
+14
+
+15
+
+16
+
+[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
+Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
+Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
+2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3. AS 2006 1275 Art. 64]. Siehe heute das
+Finanzhaushaltgesetz vom 7. Oktober 2005 (SR 611.0).
+[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
+1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
+2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute die Finanzhaushaltverordnung
+vom 5. April 2006 (SR 611.01).
+[AS 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 Ziff. II 1, 1978 688
+Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
+Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. 1, 1992 641 2344,
+1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868, 1997 753 Ziff. II 760 Art. 1
+2022 Anhang Ziff. 4, 1998 646 1418 2847 Anhang Ziff. 8, 1999 468, 2000 273 2093,
+2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119. AS 2003 3543 Anhang
+Ziff. I 3]. Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
+
+7
+
+172.010.1
+
+Organisation der Bundesverwaltung
+
 3 Sie legen die Ziele und Wirkungen sowie die prioritären Massnahmen fest und
 
 bezeichnen die Bereiche, wo das staatliche Leistungsangebot überprüft werden muss
@@ -458,41 +499,11 @@ Jahresziele des Bundesrates
 
 keit für das nächste Jahr, bestimmen Ziele und Massnahmen und bezeichnen die
 zuhanden der eidgenössischen Räte zu verabschiedenden Geschäfte.
-12
-
-13
-
-14
-
-[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
-Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
-Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3. AS 2006 1275 Art. 64]. Siehe heute das
-Finanzhaushaltgesetz vom 7. Oktober 2005 (SR 611.0).
-[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
-1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
-2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute die Finanzhaushaltverordnung
-vom 5. April 2006 (SR 611.01).
-[AS 1962 811, 1966 1375, 1970 1249, 1972 245 1514, 1974 1051 Ziff. II 1,
-1978 688 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
-1987 600 Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. 1,
-1992 641 2344, 1994 360 2147, 1995 4840, 1996 1725 Anhang Ziff. I 2868,
-1997 753 Ziff. II 760 Art. 1 2022 Anhang Ziff. 4, 1998 646 1418 2847 Anhang Ziff. 8,
-1999 468, 2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119.
-AS 2003 3543 Anhang Ziff. I 3]. Siehe heute das Parlamentsgesetz vom 13. Dez. 2002
-(SR 171.10).
-
-7
-
-172.010.1
-
-Organisation der Bundesverwaltung
-
 2 Die Jahresziele bilden eine Grundlage für die Geschäftsplanung des Bundesrates
 
 nach Artikel 2, für das Controlling nach Artikel 21, für die Aufsicht nach
 Abschnitt 5 sowie für die jährliche Geschäftsberichterstattung nach Artikel 45 des
-Geschäftsverkehrsgesetzes vom 23. März 196215 (GVG).
+Geschäftsverkehrsgesetzes vom 23. März 196217 (GVG).
 Art. 20
 
 Jahresziele der Departemente und der Bundeskanzlei
@@ -503,7 +514,7 @@ Jahresziele der Departemente und der Bundeskanzlei
 gen des Bundesrates ab und unterbreiten sie dem Bundesrat zur Kenntnisnahme.
 2 Sie erstatten im Rahmen der jährlichen Geschäftsberichterstattung des Bundesrates
 
-nach Artikel 45 GVG16 Bericht über ihre Tätigkeit.
+nach Artikel 45 GVG18 Bericht über ihre Tätigkeit.
 Art. 21
 
 Controlling
@@ -528,13 +539,9 @@ administrativen und technischen Massnahmen, die für eine ordnungsgemässe Bildu
 2 Das Bundesarchiv koordiniert und kontrolliert die Aktenführung und unterstützt
 
 die Verwaltungseinheiten.
-3 Das Bundesamt für Informatik koordiniert und unterstützt den Einsatz von Infor-
 
-matikmitteln für die Aktenführung, insbesondere auf dem Gebiet der Büroautomation.
-4 Im Übrigen gilt die Bundesgesetzgebung über die Archivierung.
-
-15
-16
+17
+18
 
 8
 
@@ -545,8 +552,13 @@ Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
 
+3 Das Bundesamt für Informatik koordiniert und unterstützt den Einsatz von Infor-
+
+matikmitteln für die Aktenführung, insbesondere auf dem Gebiet der Büroautomation.
+4 Im Übrigen gilt die Bundesgesetzgebung über die Archivierung.
+
 4. Abschnitt: Information und Kommunikation
-(Art. 10, 10a, 11, 34, 40 und 54 RVOG)17
+(Art. 10, 10a, 11, 34, 40 und 54 RVOG)19
 
 Art. 23
 1 Die Bundeskanzlei ist, in Zusammenarbeit mit den Departementen, zuständig für
@@ -585,7 +597,7 @@ und Personen gemäss Artikel 2 Absatz 4 RVOG wird in Gegenstand, Umfang und
 Grundsätzen durch die Spezialgesetzgebung geregelt und richtet sich nach dem
 jeweiligen Grad der Autonomie.
 
-17
+19
 
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 2827).
@@ -613,7 +625,7 @@ der periodischen Überprüfung besonderer Fachbereiche.
 2 Mit Kontrollen sind in der Regel besondere Stellen befasst, die von der kontrol-
 
 lierten Verwaltungseinheit unabhängig sind.
-Art. 2618
+Art. 2620
 
 Kontrolle durch den Bundesrat
 (Art. 8 Abs. 3 und 4, 25 Abs. 2 Bst. c und d, 32 Bst. e RVOG)
@@ -622,7 +634,7 @@ Der Bundesrat und die Bundespräsidentin oder der Bundespräsident werden bei de
 Ausübung der gesetzlichen Kontrollaufgaben von der Bundeskanzlei unterstützt. Für
 weitergehende departementsübergreifende Abklärungen können Projektorganisationen nach Artikel 56 RVOG oder eine externe Beratung nach Artikel 57 RVOG
 eingesetzt werden.
-Art. 2719
+Art. 2721
 
 Überprüfung von Bundesaufgaben
 (Art. 5 RVOG)
@@ -632,7 +644,7 @@ Art. 2719
 Organisation periodisch und systematisch auf ihre Notwendigkeit und auf Übereinstimmung mit den Grundsätzen von Artikel 11 und 12; sie veranlassen die entsprechenden Anpassungs- und Verzichtsmassnahmen.
 2 Die Generalsekretärenkonferenz wirkt koordinierend mit.
 
-6. Abschnitt:20 Administrativuntersuchung
+6. Abschnitt:22 Administrativuntersuchung
 Art. 27a
 
 Zweck
@@ -644,12 +656,12 @@ Artikeln 25 und 26, mit dem abgeklärt wird, ob ein Sachverhalt vorliegt, der im
 2 Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen. Die
 
 Disziplinaruntersuchung nach Artikel 98 der Bundespersonalverordnung vom 3. Juli
-200121 sowie strafrechtliche Verfahren bleiben vorbehalten.
+200123 sowie strafrechtliche Verfahren bleiben vorbehalten.
 
-18
-19
 20
 21
+22
+23
 
 10
 
@@ -712,7 +724,7 @@ werden. Eine solche Person handelt als Beauftragte der anordnenden Stelle.
 3 Die Untersuchungsorgane können im Rahmen ihres Auftrages Weisungen, aber
 
 keine Verfügungen erlassen.
-4 Die Bestimmungen über den Ausstand nach Artikel 10 VwVG22 gelten sinnge-
+4 Die Bestimmungen über den Ausstand nach Artikel 10 VwVG24 gelten sinnge-
 
 mäss.
 Art. 27e
@@ -723,7 +735,7 @@ Untersuchungsauftrag
 
 insbesondere umschrieben:
 
-22
+24
 
 a.
 
@@ -787,7 +799,7 @@ Durchführung
 1 Zur
 
 Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan der
-Beweismittel nach Artikel 12 VwVG23. In der Administrativuntersuchung findet
+Beweismittel nach Artikel 12 VwVG25. In der Administrativuntersuchung findet
 jedoch keine Zeugeneinvernahme statt.
 2 Die in die Administrativuntersuchung einbezogenen Behörden und Angestellten
 
@@ -820,7 +832,7 @@ ein Disziplinar- oder Strafverfahren selbst belasten würden.
 
 darauf hin, dass ihre Auskunftserteilung freiwillig erfolgt.
 
-23
+25
 
 12
 
@@ -835,7 +847,7 @@ Art. 27i
 Schutz von Personendaten
 
 Jede Dienststelle, die vom Untersuchungsorgan zur Bekanntgabe von Personendaten
-aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 199224 über den Datenschutz eingehalten
+aufgefordert wird, hat in eigener Kompetenz sicherzustellen, dass dabei die Bestimmungen des Bundesgesetzes vom 19. Juni 199226 über den Datenschutz eingehalten
 werden.
 Art. 27j
 
@@ -859,7 +871,7 @@ Stelle.
 
 leitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
 
-3a. Kapitel:25 Genehmigung kantonaler Erlasse
+3a. Kapitel:27 Genehmigung kantonaler Erlasse
 Art. 27k
 
 Einreichung
@@ -889,8 +901,8 @@ Departement weiter.
 
 bestimmt die Bundeskanzlei die Federführung und orientiert die mitinteressierten
 Departemente.
-24
-25
+26
+27
 
 SR 235.1
 Eingefügt durch Ziff. I der V vom 5. April 2006, in Kraft seit 1. Juni 2006
@@ -926,7 +938,7 @@ zwei Monaten nach Eingang der Stellungnahme des Kantons.
 Monaten mit einem Antrag auf Erteilung der Genehmigung mit Vorbehalt oder auf
 Verweigerung der Genehmigung.
 
-3b. Kapitel:26 Verträge der Kantone unter sich oder mit dem Ausland
+3b. Kapitel:28 Verträge der Kantone unter sich oder mit dem Ausland
 Art. 27o
 
 Information des Bundes
@@ -955,7 +967,7 @@ Vorprüfung von Verträgen der Kantone unter sich
 Die Kantone können Verträge unter sich bei der Bundeskanzlei zur Vorprüfung
 einreichen.
 
-26
+28
 
 14
 
@@ -1068,7 +1080,7 @@ c.
 
 die Delegation von Unterschriften;
 
-d.27 der Beizug von externen Beraterinnen und Beratern durch Gruppen und
+d.29 der Beizug von externen Beraterinnen und Beratern durch Gruppen und
 Ämter.
 2 Für departementsübergreifende Aufgaben können die zuständigen Departemente
 
@@ -1085,7 +1097,7 @@ Weisungen und Arbeitshilfen
 Bundeskanzlei sorgen mit Weisungen und Arbeitshilfen für den guten Gang der
 Verwaltung.
 
-27
+29
 
 16
 
@@ -1104,7 +1116,7 @@ die Vorbereitung von Bundesratsgeschäften;
 
 b.
 
-...28
+...30
 
 c.
 
@@ -1121,7 +1133,7 @@ die Grundsätze für eine stufengerechte Zuordnung von Zuständigkeiten;
 f.
 
 das Vorverfahren der Gesetzgebung, soweit es nicht in der Verordnung vom
-17. Juni 199129 über das Vernehmlassungsverfahren geregelt ist;
+17. Juni 199131 über das Vernehmlassungsverfahren geregelt ist;
 
 g.
 
@@ -1154,18 +1166,18 @@ m. die Koordination der Information und Kommunikation.
 
 2. Abschnitt:
 Bewilligungen zur Vornahme von Handlungen für einen fremden Staat
-und für internationale Gerichte30
+und für internationale Gerichte32
 Art. 31
 1 Die
 
 Departemente und die Bundeskanzlei entscheiden in ihrem Bereich über
-Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches31 zur Vornahme von
+Bewilligungen nach Artikel 271 Ziffer 1 des Strafgesetzbuches33 zur Vornahme von
 Handlungen für einen fremden Staat.
 
-28
-29
 30
 31
+32
+33
 
 Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 2827).
 [AS 1991 1632, 1996 1651 Art. 22. AS 2005 4103 Art. 22]. Siehe heute die
@@ -1181,23 +1193,23 @@ SR 311.0
 Organisation der Bundesverwaltung
 
 1bis Ermächtigungen nach Artikel 22 des Bundesbeschlusses vom 21. Dezember
-199532 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung
-von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.33
+199534 über die Zusammenarbeit mit den internationalen Gerichten zur Verfolgung
+von schwer wiegenden Verletzungen des humanitären Völkerrechts erteilt das Bundesamt für Justiz.35
 2 Fälle von politischer oder anderer grundsätzlicher Bedeutung sind dem Bundesrat
 
 zu unterbreiten.
 3 Die Entscheide sind der Bundesanwaltschaft und den mitinteressierten Departe-
 
-menten zuzustellen.34
+menten zuzustellen.36
 
 3. Abschnitt:...
-Art. 3235
+Art. 3237
 
 4. Abschnitt:
 Führen mit Leistungsauftrag und Globalbudget (FLAG)
 (Art. 44 RVOG)
 
-Art. 3336
+Art. 3338
 
 FLAG-Verwaltungseinheiten
 
@@ -1205,11 +1217,11 @@ FLAG-Verwaltungseinheiten
 
 bedingungen:
 
-32
-33
 34
 35
 36
+37
+38
 
 18
 
@@ -1250,7 +1262,7 @@ andern betroffenen Departemente entschieden.
 
 5. Abschnitt: Aufhebung bisherigen Rechts
 Art. 34
-Der Bundesratsbeschluss vom 7. Juli 197137 über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen
+Der Bundesratsbeschluss vom 7. Juli 197139 über die Ermächtigung der Departemente und der Bundeskanzlei zum selbstständigen Entscheid über die Bewilligungen
 nach Artikel 271 Ziffer 1 des Schweizerischen Strafgesetzbuches wird aufgehoben.
 
 6. Abschnitt: Inkrafttreten
@@ -1258,10 +1270,10 @@ Art. 35
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 1999 in Kraft.
 2 Die Artikel 26 und 27 treten gleichzeitig mit der Organisationsverordnung für die
 
-Bundeskanzlei vom 5. Mai 199938 in Kraft.
+Bundeskanzlei vom 5. Mai 199940 in Kraft.
 
-37
-38
+39
+40
 
 [AS 1971 1053]
 SR 172.210.10. Diese V trat am 1. Juni 1999 in Kraft.
@@ -1272,7 +1284,7 @@ SR 172.210.10. Diese V trat am 1. Juni 1999 in Kraft.
 
 Organisation der Bundesverwaltung
 
-Anhang39
+Anhang41
 (Art. 6 Abs. 3)
 
 Liste der Verwaltungseinheiten der Bundesverwaltung
@@ -1284,12 +1296,14 @@ Chanzlia federala
 1. Verwaltungseinheiten der zentralen Bundesverwaltung:
 Keine
 2. Verwaltungseinheiten der dezentralen Bundesverwaltung:
-Eidgenössischer Datenschutzbeauftragter
-Préposé fédéral à la protection des données
-Incaricato federale della protezione dei dati
-Incumbensà federal per la protecziun da datas
+Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter42
+Préposé fédéral à la protection des données et à la transparence
+Incaricato federale della protezione dei dati e della trasparenza
+Incumbensà federal per la protecziun da datas e per la transparenza
 
-39
+41
+
+42
 
 20
 
@@ -1311,6 +1325,9 @@ V vom 18. Aug. 2004 (AS 2004 4123), Anhang Ziff. 7 der V vom 3. Nov. 2004
 (AS 2004 4813), Ziff. II 1 der V vom 10. Dez. 2004 (AS 2004 5257), Anhang Ziff. 2 der
 V vom 27. April 2005 (AS 2005 2885), Ziff. II 1 der V vom 26. Okt. 2005
 (AS 2005 5441) und Ziff. III 1 der V vom 10. März 2006 (AS 2006 1089).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -1511,11 +1528,11 @@ Generalsekretariat
 Secrétariat général
 Segreteria generale
 Secretariat general
-Direktion für Sicherheitspolitik40
+Direktion für Sicherheitspolitik43
 Direction de la politique de sécurité
 Direzione della politica di sicurezza
 Direcziun da la politica da securezza
-Direktion für Strategischen Nachrichtendienst41
+Direktion für Strategischen Nachrichtendienst44
 Direction du Renseignement stratégique
 Direzione del Servizio informazioni strategico
 Direcziun dal servetsch d’infurmaziuns strategic
@@ -1540,8 +1557,8 @@ Instruction supérieure des cadres de l’armée
 Istruzione superiore dei quadri dell’esercito
 Instrucziun superiura dal cader da l’armada
 
-40
-41
+43
+44
 
 Stabsstelle
 Stabsstelle
