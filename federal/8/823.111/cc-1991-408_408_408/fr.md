@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordonnance du 16 janvier 1991 sur le service de l'emploi et la location de services (Ordonnance sur le service de l'emploi, OSE)"
 short: "OSE"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060401-fr-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service de l’emploi et la location de services
 823.111
 
 (Ordonnance sur le service de l’emploi, OSE)
-du 16 janvier 1991 (Etat le 28 mars 2006)
+du 16 janvier 1991 (Etat le 27 juin 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 1, de la loi fédérale du 6 octobre 1989 sur le service de l’emploi
@@ -204,11 +204,13 @@ Conditions auxquelles doit répondre l’entreprise
 ble d’être liée à d’autres affaires:
 a.
 
-qui entravent la liberté de décision des demandeurs d’emploi ou des employeurs ou
+qui entravent la liberté de décision des demandeurs d’emploi ou des
+employeurs ou
 
 b.
 
-qui accroissent, en leur imposant des obligations supplémentaires, leur dépendance à l’égard du placeur.
+qui accroissent, en leur imposant des obligations supplémentaires, leur
+dépendance à l’égard du placeur.
 
 2 Ne peuvent obtenir d’autorisation notamment:5
 
@@ -279,12 +281,12 @@ Demande d’autorisation
 1 La demande d’autorisation est présentée par écrit auprès de l’organe désigné par le
 
 canton.
-2 Le Secrétariat d’Etat à l’Economie8 (seco) met à disposition des cantons des for-
+2 Le Secrétariat d’Etat à l’Economie8 (SECO) met à disposition des cantons des for-
 
 mulaires de demande d’autorisation.
-3 L’autorité cantonale compétente transmet au seco, avec son préavis, les demandes
+3 L’autorité cantonale compétente transmet au SECO, avec son préavis, les deman-
 
-d’autorisation d’exercer une activité de placement intéressant l’étranger.
+des d’autorisation d’exercer une activité de placement intéressant l’étranger.
 Art. 12
 
 Obligation de déclarer les succursales
@@ -305,8 +307,9 @@ le dossier de sa propre demande d’autorisation.
 
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
-Nouvelle dénomination selon l’art. 22 al. 1 ch. 13 de l’O du 17 nov. 1999, en vigueur depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans tout
-le présent texte.
+Nouvelle dénomination selon l’art. 22 al. 1 ch. 13 de l’O du 17 nov. 1999, en vigueur
+depuis le 1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans
+tout le présent texte.
 
 Service de l'emploi – O
 
@@ -364,11 +367,10 @@ arrêter dans la décision de retrait que l’entreprise n’aura le droit de d�
 une nouvelle demande d’autorisation qu’après échéance d’un délai d’attente
 de deux ans au plus.
 
-2 L’autorité cantonale compétente annonce au seco toutes les sanctions prises en ap-
+2 L’autorité cantonale compétente annonce au SECO toutes les sanctions prises en
 
-plication de l’art. 5, LSE. Elle lui communique en particulier les noms des personnes
-dont il s’est avéré qu’elles n’étaient pas en mesure d’exercer correctement l’activité
-de placeur.
+application de l’art. 5, LSE. Elle lui communique en particulier les noms des personnes dont il s’est avéré qu’elles n’étaient pas en mesure d’exercer correctement
+l’activité de placeur.
 Art. 16
 
 Suppression de l’autorisation
@@ -412,8 +414,8 @@ Observation du marché du travail
 tonale compétente, au début de chaque année, le nombre de personnes placées durant
 l’année civile écoulée; il classe les placements selon le sexe et la nationalité (suisse,
 étrangère) de ces personnes.
-2 Le seco veille à ce que les modalités d’annonce soient uniformes.
-3 Le placeur soumis à autorisation peut être tenu de fournir au seco, dans le cadre
+2 Le SECO veille à ce que les modalités d’annonce soient uniformes.
+3 Le placeur soumis à autorisation peut être tenu de fournir au SECO, dans le cadre
 d’enquêtes partielles, d’autres données, sous une forme anonyme, relatives à la personne des demandeurs d’emploi et à leurs caractéristiques intéressant le marché du
 travail.
 
@@ -502,8 +504,9 @@ la totalité de l’indemnité fixée pour des prestations de services spéciale
 
 2 Dans des cas particuliers, le demandeur d’emploi peut s’engager, par un accord
 
-écrit, à payer plus de la moitié des dépenses et des frais effectifs du placeur. Le montant facturé à ce titre au demandeur d’emploi ne peut cependant dépasser celui de la
-commission de placement autorisée.
+écrit, à payer plus de la moitié des dépenses et des frais effectifs du placeur. Le
+montant facturé à ce titre au demandeur d’emploi ne peut cependant dépasser celui
+de la commission de placement autorisée.
 
 Section 5
 Prescriptions concernant le placement de personnes pour
@@ -568,7 +571,9 @@ Frais d’exploitation à prendre en compte
 compte à titre de frais d’exploitation.
 2 Lorsque le déficit d’exploitation dépasse 30 % des frais d’exploitation, la Confédé-
 
-ration peut exceptionnellement couvrir la totalité de ce déficit, si aucune autre solution n’est envisageable et que l’existence même de l’institution est de ce fait sérieusement menacée. On tiendra compte en l’occurrence de la force économique de l’organe qui assume la responsabilité financière de l’institution ayant droit à des contributions.
+ration peut exceptionnellement couvrir la totalité de ce déficit, si aucune autre solution n’est envisageable et que l’existence même de l’institution est de ce fait sérieusement menacée. On tiendra compte en l’occurrence de la force économique de
+l’organe qui assume la responsabilité financière de l’institution ayant droit à des
+contributions.
 
 Chapitre 2
 Section 1
@@ -594,7 +599,8 @@ travailleurs à titre principal (travail en régie) et la mise à disposition oc
 de travailleurs.
 2 Il y a travail temporaire lorsque le but et la durée du contrat de travail conclu entre
 
-le bailleur de services et le travailleur sont limités à une seule mission dans une entreprise locataire.
+le bailleur de services et le travailleur sont limités à une seule mission dans une
+entreprise locataire.
 9
 
 8
@@ -616,7 +622,8 @@ locataires et que
 
 b.
 
-la durée du contrat de travail est en principe indépendante des missions effectuées dans les entreprises locataires.
+la durée du contrat de travail est en principe indépendante des missions
+effectuées dans les entreprises locataires.
 
 4 Il y a mise à disposition occasionnelle de travailleurs:
 
@@ -627,11 +634,13 @@ consiste à placer le travailleur principalement sous les ordres de l’employeu
 
 b.
 
-que les services du travailleur ne sont loués qu’exceptionnellement à une entreprise locataire et
+que les services du travailleur ne sont loués qu’exceptionnellement à une
+entreprise locataire et
 
 c.
 
-que la durée du contrat de travail est indépendante d’éventuelles missions effectuées dans des entreprises locataires.
+que la durée du contrat de travail est indépendante d’éventuelles missions
+effectuées dans des entreprises locataires.
 
 Section 2
 Art. 28
@@ -641,7 +650,8 @@ Formes de location de services soumises à autorisation
 (art. 12, al. 1, LSE)
 
 La location de services n’est soumise à autorisation que sous la forme du travail
-temporaire et de la mise à disposition de travailleurs à titre principal (travail en régie).
+temporaire et de la mise à disposition de travailleurs à titre principal (travail en
+régie).
 Art. 29
 
 Définitions
@@ -664,16 +674,10 @@ Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1e
 9
 
 823.111
-Art. 3011
 
 Marché du travail et possibilités de travail
 
-Location de services de l’étranger vers la Suisse
-(art. 12, al. 2, LSE)
-
-La location en Suisse de services par un bailleur de services établi à l’étranger n’est
-autorisée que si aucun bailleur de services indigène n’est en mesure d’offrir de la
-main-d’oeuvre appropriée.
+Art. 3011
 Art. 31
 
 Succursales
@@ -702,11 +706,13 @@ Une autorisation ne sera pas accordée lorsque l’activité de location de serv
 susceptible d’être liée à d’autres affaires:
 a.
 
-qui entravent la liberté de décision des demandeurs d’emploi ou des employeurs ou
+qui entravent la liberté de décision des demandeurs d’emploi ou des
+employeurs ou
 
 b.
 
-qui accroissent, en leur imposant des obligations supplémentaires, leur dépendance à l’égard du bailleur de services.
+qui accroissent, en leur imposant des obligations supplémentaires, leur
+dépendance à l’égard du bailleur de services.
 
 Art. 3312
 
@@ -731,8 +737,7 @@ b.
 une expérience professionnelle de plusieurs années dans les domaines du
 placement, de la location de services, du conseil en personnel, en organisation ou en entreprise ou de la gestion du personnel.
 
-Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
-(RO 1999 2711).
+Abrogé par le ch. I de l'O du 16 juin 2006 (RO 2006 2487).
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
 
@@ -846,12 +851,12 @@ Demande d’autorisation
 1 La demande d’autorisation doit être déposée par écrit auprès de l’autorité désignée
 
 par le canton.
-2 Le seco met des formulaires de demandes d’autorisation à la disposition des can-
+2 Le SECO met des formulaires de demandes d’autorisation à la disposition des can-
 
 tons.
-3 L’autorité cantonale compétente transmet au seco, avec son préavis, les demandes
+3 L’autorité cantonale compétente transmet au SECO, avec son préavis, les deman-
 
-d’autorisation d’exercer une activité de location de services vers l’étranger.
+des d’autorisation d’exercer une activité de location de services vers l’étranger.
 Art. 41
 
 Obligation de déclarer les succursales
@@ -929,9 +934,10 @@ arrêter, dans la décision de retrait, que l’entreprise n’aura le droit de 
 une nouvelle demande d’autorisation qu’après échéance d’un délai d’attente
 de deux ans au plus.
 
-2 L’autorité cantonale compétente annonce au seco toutes les sanctions prises en ap-
+2 L’autorité cantonale compétente annonce au SECO toutes les sanctions prises en
 
-plication de l’art. 16, LSE. Elle lui communique en particulier les noms des personnes dont il s’est avéré qu’elles n’étaient pas en mesure d’exercer correctement la location de services.
+application de l’art. 16, LSE. Elle lui communique en particulier les noms des personnes dont il s’est avéré qu’elles n’étaient pas en mesure d’exercer correctement la
+location de services.
 Art. 45
 
 Suppression de l’autorisation
@@ -979,19 +985,18 @@ b.
 le nombre, le sexe et la nationalité (suisse, étrangère) des travailleurs dont il
 a loué les services.
 
-3 Le seco veille à ce que les modalités d’annonce soient uniformes.
-4 Le bailleur de services soumis à autorisation peut être tenu de fournir au seco, dans
-le cadre d’enquêtes partielles, d’autres données, sous une forme anonyme, relatives à
-la personne des travailleurs dont il a loué les services et à leurs caractéristiques intéressant le marché du travail.
+3 Le SECO veille à ce que les modalités d’annonce soient uniformes.
+4 Le bailleur de services soumis à autorisation peut être tenu de fournir au SECO,
 
+dans le cadre d’enquêtes partielles, d’autres données, sous une forme anonyme, relatives à la personne des travailleurs dont il a loué les services et à leurs caractéristiques intéressant le marché du travail.
 Art. 47
 
 Protection des données
 (art. 18, al. 3, LSE)
 
-1 Le bailleur de services n’est en principe autorisé à traiter les données sur les de-
+1 Le bailleur de services n’est en principe autorisé à traiter les données sur les
 
-mandeurs d’emploi et les travailleurs qu’avec l’assentiment des personnes concernées. Il doit notamment avoir obtenu leur assentiment pour:
+demandeurs d’emploi et les travailleurs qu’avec l’assentiment des personnes concernées. Il doit notamment avoir obtenu leur assentiment pour:
 a.
 
 transmettre ces données à d’autres agences ou à des partenaires commerciaux juridiquement indépendants de sa propre entreprise;
@@ -1015,7 +1020,8 @@ a.
 
 b.
 
-aux entreprises locataires intéressées, pour autant qu’elles puissent faire valoir un intérêt particulier;
+aux entreprises locataires intéressées, pour autant qu’elles puissent faire
+valoir un intérêt particulier;
 
 c.
 
@@ -1080,7 +1086,9 @@ les jours fériés et les jours de repos payés;
 f.
 
 le salaire en cas d’empêchement du travailleur sans faute de sa part selon
-l’art. 324a du code des obligations16 (CO), notamment pour cause de maladie, accident, invalidité, service militaire, service de la protection civile, mariage, naissance, décès, déménagement, soins à un membre de la famille malade;
+l’art. 324a du code des obligations16 (CO), notamment pour cause de maladie, accident, invalidité, service militaire, service de la protection civile,
+mariage, naissance, décès, déménagement, soins à un membre de la famille
+malade;
 
 g.
 
@@ -1197,11 +1205,11 @@ sont payés et affectés selon les règles fixées par la convention collective.
 
 16
 
-Introduit par le ch. 1 de l'annexe à l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 965).
-Introduit par le ch. 1 de l'annexe à l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 965).
-Introduit par le ch. 1 de l'annexe à l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 965).
 
 Service de l'emploi – O
@@ -1218,7 +1226,8 @@ En cas d’infraction grave, ils sont tenus d’en informer l’office cantonal 
 4 Le bailleur de services peut demander en tout temps à l’autorité cantonale chargée
 de la déclaration d’extension que le contrôle soit effectué par un organe de contrôle
 indépendant des parties contractantes. L’art. 6 de la loi fédérale du 28 septembre
-1956 permettant d’étendre le champ d’application de la convention collective de travail20 est applicable par analogie.
+1956 permettant d’étendre le champ d’application de la convention collective de
+travail20 est applicable par analogie.
 
 Art. 48e21
 
@@ -1227,10 +1236,11 @@ Obligation de rendre compte et de présenter un rapport
 
 1 Les organes paritaires sont tenus d’informer en tout temps l’autorité de surveil-
 
-lance, soit le seco, de la situation en matière de formation continue des travailleurs
-dont les services sont loués, d’application des régimes de retraite anticipée à ces travailleurs et des peines conventionnelles et frais de contrôle imposés aux bailleurs de
-services fautifs. Ils établissent chaque année un rapport à l’intention de l’autorité de
-surveillance.
+lance, soit le SECO, de la situation en matière de formation continue des travailleurs
+dont les services sont loués, d’application des régimes de retraite anticipée à ces
+travailleurs et des peines conventionnelles et frais de contrôle imposés aux bailleurs
+de services fautifs. Ils établissent chaque année un rapport à l’intention de l’autorité
+de surveillance.
 2 Les associations du secteur intérimaire concernées par ces règlements sont autori-
 
 sées à consulter ces rapports.
@@ -1253,7 +1263,7 @@ délais.
 21
 
 RS 221.215.311
-Introduit par le ch. 1 de l'annexe à l'O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
+Introduit par le ch. 1 de l’annexe à l’O du 9 déc. 2005, en vigueur depuis le 1er avril 2006
 (RO 2006 965).
 
 17
@@ -1274,12 +1284,11 @@ Enregistrement des demandeurs d’emploi et des emplois vacants
 1 Les autorités dont relève le marché du travail enregistrent selon des critères unifor-
 
 mes les demandeurs d’emploi qui se présentent et les emplois vacants annoncés.
-2 Le seco fixe ces critères d’entente avec les autorités cantonales compétentes.
-3 Les autorités dont relève le marché du travail rédigent les offres d’emploi de ma-
+2 Le SECO fixe ces critères d’entente avec les autorités cantonales compétentes.
+3 Les autorités dont relève le marché du travail rédigent les offres d’emploi de
 
-nière à ce que celles-ci s’adressent aux personnes des deux sexes. Des dérogations
-ne sont possibles que dans les cas où la loi le prévoit ou lorsque l’activité concernée
-ne peut être exercée que par une personne d’un sexe donné.
+manière à ce que celles-ci s’adressent aux personnes des deux sexes. Des dérogations ne sont possibles que dans les cas où la loi le prévoit ou lorsque l’activité
+concernée ne peut être exercée que par une personne d’un sexe donné.
 Art. 52
 
 Orientation des demandeurs d’emploi
@@ -1331,7 +1340,8 @@ la branche à laquelle appartient l’entreprise qui licencie des employés;
 
 d.
 
-le moment à partir duquel le congé prend effet (mois de référence ou date ultérieure).24
+le moment à partir duquel le congé prend effet (mois de référence ou date
+ultérieure).24
 
 Nouvelle teneur selon le ch. I de l’O du 20 oct. 1999, en vigueur depuis le 1er déc. 1999
 (RO 1999 2711).
@@ -1349,14 +1359,14 @@ Art. 54
 Formation
 (art. 31, al. 4, LSE)
 
-1 Les cours de formation et de perfectionnement subventionnés par le seco et orga-
+1 Les cours de formation et de perfectionnement subventionnés par le SECO et orga-
 
 nisés à l’intention du personnel des organes dont relève le marché du travail sont
 également ouverts, dans la mesure du possible, aux placeurs privés et aux bailleurs
 de services.
-2 Le seco peut financer tout ou partie de ces cours. Les frais de projet y relatifs sont
+2 Le SECO peut financer tout ou partie de ces cours. Les frais de projet y relatifs
 
-également imputables comme frais de cours.
+sont également imputables comme frais de cours.
 Art. 5525
 
 Collaboration des autorités dont relève le marché du travail avec les
@@ -1478,9 +1488,9 @@ Observation statistique du marché du travail
 autorités cantonales compétentes collectent les données mentionnées aux
 art. 18 et 46 et dressent la statistique prescrite à l’art. 53.
 
-2 Les offices du travail transmettent au seco les résultats obtenus. Celui-ci veille à ce
+2 Les offices du travail transmettent au SECO les résultats obtenus. Celui-ci veille à
 
-que cette opération se fasse selon un mode uniforme et publie les résultats.
+ce que cette opération se fasse selon un mode uniforme et publie les résultats.
 29
 30
 31
@@ -1510,7 +1520,7 @@ Art. 60
 Rapports des cantons sur le marché du travail
 (art. 36, al. 2, LSE)
 
-1 Les offices cantonaux du travail font rapport au seco:
+1 Les offices cantonaux du travail font rapport au SECO:
 
 a.
 
@@ -1520,7 +1530,7 @@ b.
 
 chaque année, sur le placement privé et la location de services.
 
-2 Le seco édicte des directives concernant la présentation de ces rapports.
+2 Le SECO édicte des directives concernant la présentation de ces rapports.
 
 Art. 6133
 
@@ -1531,7 +1541,7 @@ Dispositions finales
 Organe de contrôle
 (art. 31 et 40, LSE)
 
-Le seco surveille l’exécution de la présente ordonnance.
+Le SECO surveille l’exécution de la présente ordonnance.
 Art. 63
 
 Abrogation du droit en vigueur
