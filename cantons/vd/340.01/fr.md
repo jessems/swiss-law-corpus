@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "340.01"
 title: "LOI sur l'exécution des condamnations pénales et de la détention préventive"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/92069/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/92070/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18439"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur l'exécution des condamnations pénales et de la détention préventive
 (LEP)
-du 18 septembre 1973 (état: 01.04.2004)
+du 18 septembre 1973 (état: 01.07.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -85,7 +85,7 @@ Le présent titre règle l'exécution des jugements, ordonnances, prononcés et 
 2
 
 Les mesures d'exécutions sont prises sur l'ordre du Département dont relève le
-Service pénitentiaire (ci-après : le département) et contrôlées par lui .
+Service pénitentiaire (ci-après : le département) B et contrôlées par lui.
 Art. 6
 1
 
@@ -221,8 +221,8 @@ Art. 13
 1
 
 Le département décide des modalités d'exécution des arrêts conformément aux
-articles 37 bis et 39 du Code pénal et aux ordonnances du Conseil fédéral (art. 397
-bis, litt. a, e, et f CP A).
+articles 37 bis et 39 du Code pénal A et aux ordonnances du Conseil fédéral (art.
+397 bis, litt. a, e, et f CP).
 Art. 14
 1
 
@@ -638,7 +638,7 @@ application de la loi pénale vaudoise A peuvent donner lieu à libération cond
 
 L'article 38 du Code pénal B est applicable par analogie.
 
-Art. 38 7
+Art. 38 7, 9
 1
 
 La commission de libération comprend cinq membres et trois suppléants. Elle est
@@ -656,7 +656,7 @@ d'un avocat et d'un suppléant nommés par le Conseil d'Etat;
 e.
 d'un membre et d'un suppléant nommés par le Conseil d'Etat.
 2
-Les membres mentionnés aux lettres b), d) et e) ci-dessus ainsi que leurs suppléants sont nommés pour quatre ans. Ils sont rééligibles.
+Les membres mentionnés aux lettres b), d) et e) ci-dessus ainsi que leurs suppléants sont nommés pour cinq ans. Ils sont rééligibles.
 3
 
 La délégation de la commission de libération est composée d'un représentant du
@@ -878,12 +878,12 @@ pénal A.
 
 Chapitre VI
 
-Du patronage A
+Du patronage
 
 Art. 50
 1
 
-Le patronage (art. 47 CP A) ordonné par l'autorité judiciaire ou exécutive, ou par
+Le patronage A (art. 47 CP B) ordonné par l'autorité judiciaire ou exécutive, ou par
 l'autorité législative en cas de grâce, est confié à une ou plusieurs organisations officielles ou privées désignées par le Conseil d'Etat.
 2
 
@@ -2040,8 +2040,8 @@ l'enquête.
 Art. 123
 1
 
-Les personnes détenues préventivement sont au surplus soumises aux dispositions du Code de procédure pénale relativement à la correspondance, aux visites et
-aux colis A.
+Les personnes détenues préventivement sont au surplus soumises aux dispositions du Code de procédure pénale A relativement à la correspondance, aux visites
+et aux colis.
 2
 
 Les dispositions nécessaires à cet égard sont prises d'entente avec le département,
