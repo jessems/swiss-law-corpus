@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20060201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20060201-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 21 febbraio 2006)
+del 27 gennaio 2005 (Stato 20 giugno 2006)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -80,15 +80,15 @@ del latte
 
 (b )
 
-Latte scremato in polvere (MMP) 0,35%
+Latte scremato in polvere (MMP) 0,35 %
 Latte intero in polvere (VMP)
-26,0%
+26,0 %
 
 0,0035
 0,26
 
-34,2%
-25,0%
+34,2 %
+25,0 %
 
 0,342
 0,25
@@ -97,7 +97,7 @@ Burro (BUT)
 
 0,82
 
-1,0%
+1,0 %
 
 0,01
 
@@ -118,7 +118,7 @@ di materie
 grasse del
 latte
 
-82,0%
+82,0 %
 
 2. Per il calcolo delle aliquote dei contributi all’esportazione fanno stato le differenze di prezzo e gli aiuti interni qui appresso6:
 
@@ -189,7 +189,7 @@ BUT
 640,45
 
 Aggiornato dal n. I delle O del DFF del 9 mag. 2005 (RU 2005 2255), del 28 set. 2005
-(RU 2005 4685) e del 31 gen. 2006 (RU 2006 585).
+(RU 2005 4685), del 31 gen. 2006 (RU 2006 585) e del 7 giu 2006 (RU 2006 2345).
 RS 632 916.10, Allegato
 N. 1 dell’all. all’O del DFE del 7 dic. 1998 concernente l’importo degli aiuti per i latticini
 e le prescrizioni relative all’importazione di latte intero in polvere (RS 916.350.21).
@@ -383,8 +383,8 @@ Voce della tariffa doganale
 9110/9190
 ex
 9910/9990
-1101. 0029
-1102. 1029
+1101. 0049
+1102. 1049
 1103. 1199
 ex
 1919
@@ -411,6 +411,7 @@ ex
 6021
 6028
 9019
+9022
 ex
 
 4
@@ -426,13 +427,14 @@ verso altri Paesi
 82.95
 156.73
 43.23
-66.20b
-66.20b
-66.20b
-66.20b
-66.20b
-66.20b
+62.60b
+62.60b
+62.60b
+62.60b
+62.60b
+62.60b
 28.80
+0
 0
 0
 0
@@ -456,12 +458,12 @@ verso altri Paesi
 82.95a
 156.73
 43.23
-67.40
-66.20b
-66.20b
-66.20b
-66.20b
-66.20b
+65.30
+65.30
+65.30
+65.30
+65.30
+65.30
 28.80
 51.51c
 51.51c
@@ -481,6 +483,7 @@ verso altri Paesi
 53.55c
 11.00c
 51.51c
+30.00c
 
 632.111.723.1
 
@@ -492,7 +495,9 @@ Aliquota (fr./100 kg)
 Per le esportazioni verso
 gli Stati membri dell’UE
 
-9022
+Per le esportazioni
+verso altri Paesi
+
 9023
 9028
 9031
@@ -500,6 +505,23 @@ gli Stati membri dell’UE
 9033
 9034
 9038
+
+0
+0
+0
+0
+0
+0
+0
+
+18.89c
+18.89c
+53.55c
+35.31c
+19.31c
+11.00c
+11.00c
+
 1703. 1010
 1090
 9010
@@ -509,26 +531,7 @@ gli Stati membri dell’UE
 0
 0
 0
-0
-0
-0
-0
-0
-0
-0
-0
 
-Per le esportazioni
-verso altri Paesi
-
-30.00c
-18.89c
-18.89c
-53.55c
-35.31c
-19.31c
-11.00c
-11.00c
 53.55c
 10.50c
 53.55c
@@ -544,8 +547,8 @@ d
 Per la fabbricazione di prodotti della voce di tariffa 2103.9000 1.05
 L’aliquota del contributo all’esportazione corrisponde alla
 differenza di prezzo per la farina di frumento tenero giusta il
-Prot. n. 2 riguardante taluni prodotti agricoli trasformati
-dell’Acc. di libero scambio del 22 lug. 1972 tra la
+Protocollo n. 2 riguardante taluni prodotti agricoli trasformati
+dell’Accordo di libero scambio del 22 luglio 1972 tra la
 Confederazione Svizzera e la Comunità economica europea
 (RS 0.632.401.2).
 Per le merci importate a un’aliquota di dazio ridotta fa stato
