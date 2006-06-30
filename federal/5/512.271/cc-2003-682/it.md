@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/682"
 title: "Ordinanza del 19 novembre 2003 sul servizio di volo militare (OSVM)"
 short: "OSVM"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/682/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-682-20050101-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/682/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-682-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul servizio di volo militare
 512.271
 
 (OSVM)
-del 19 novembre 2003 (Stato 21 dicembre 2004)
+del 19 novembre 2003 (Stato 27 giugno 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 41 capoverso 3, 42 capoverso 2 lettera b, 54, 55 capoverso 3, 56
@@ -146,22 +146,26 @@ a.
 categoria A:
 
 1. piloti militari di milizia che pilotano velivoli da combattimento e che devono fornire un’elevata prestazione di volo,
-2. piloti d’elicottero di milizia;
-3.5 piloti militari di milizia che eseguono voli di trasporto;
+2. piloti d’elicottero di milizia,
+3.5 piloti militari di milizia che eseguono voli di trasporto,
+fino al compimento del 45° anno d’età,
+4.6piloti militari di milizia che nella loro funzione
+professionale pilotano aeromobili di Stato e non sono
+incorporati in una squadriglia d’aviazione;
 
-b.
+b.7 categoria B:
 
-categoria B:
-
-1.6 piloti militari di milizia che eseguono voli di puntamento
-oppure compiti speciali,
-2. operatori di bordo di milizia;
+1. piloti militari di milizia che eseguono voli di trasporto, a
+partire dal 46° anno d’età,
+2. piloti militari di milizia membri della squadriglia di volo di
+puntamento, della squadriglia d’istruzione o della squadriglia di volo strumentale o che eseguono compiti speciali,
+3. operatori di bordo di milizia;
 
 c.
 
-categoria C:
-
 esploratori paracadutisti di milizia.
+
+categoria C:
 
 2 Le Forze aeree decidono in ogni singolo caso sulla classificazione.
 
@@ -174,9 +178,13 @@ Servizi d’istruzione speciali
 servizio di volo militare sono chiamati a corsi d’allenamento.
 2 Inoltre, sono chiamati annualmente a un allenamento individuale come segue:
 
-a.
+a.8 1.
+2.
 
-i piloti militari di milizia, per 12 giorni al massimo;
+i piloti militari di milizia che nella loro funzione professionale pilotano
+aeromobili di Stato e non sono incorporati in una squadriglia
+d’aviazione: per 45 giorni al massimo,
+tutti gli altri piloti militari di milizia: per 12 giorni al massimo;
 
 b.
 
@@ -186,13 +194,40 @@ c.
 
 gli esploratori paracadutisti di milizia: per 12 giorni al massimo;
 
-d.
+d.9
 
-gli operatori di ricognitori telecomandati di milizia: per 12 giorni al massimo.
+1.
+2.
 
-3 I piloti militari di milizia compiono annualmente 33 giorni al massimo di servizio
+gli operatori di ricognitori telecomandati di milizia che nella loro funzione professionale pilotano aeromobili di Stato e non sono incorporati in
+una squadriglia di ricognitori telecomandati: per 45 giorni al massimo,
+tutti gli altri operatori di ricognitori telecomandati di milizia: per
+12 giorni al massimo.
 
-d’istruzione nel quadro dei servizi di perfezionamento della truppa.
+3 I piloti militari di milizia, gli esploratori paracadutisti di milizia e gli operatori di
+
+ricognitori telecomandati di milizia compiono annualmente 33 giorni al massimo di
+servizio d’istruzione nel quadro dei servizi di perfezionamento della truppa.10
+5
+6
+7
+8
+9
+10
+
+Introdotto dal n. I dell’O del 10 nov. 2004 (RU 2004 5043). Nuovo testo giusta il n. I
+dell'O del 16 giu. 2006 (RU 2006 2401).
+Introdotto dal n. I dell'O del 16 giu. 2006 (RU 2006 2401).
+Nuovo testo giusta il n. I dell'O del 16 giu. 2006 (RU 2006 2401).
+Nuovo testo giusta il n. I dell'O del 16 giu. 2006 (RU 2006 2401).
+Nuovo testo giusta il n. I dell'O del 16 giu. 2006 (RU 2006 2401).
+Nuovo testo giusta il n. I dell'O del 16 giu. 2006 (RU 2006 2401).
+
+3
+
+512.271
+
+Istruzione
 
 Sezione 4: Esame dell’idoneità
 Art. 7
@@ -205,19 +240,6 @@ aeronautica (IMA).
 
 dell’ammissione. In seguito, l’idoneità fisica è verificata periodicamente; essa è
 attestata dall’IMA mediante un certificato medico d’idoneità.
-
-5
-6
-
-Introdotto dal n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 5043).
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 5043).
-
-3
-
-512.271
-
-Istruzione
 
 Sezione 5:
 Sospensione dal servizio di volo militare e riammissione;
@@ -244,7 +266,7 @@ la loro funzione militare non è più necessaria;
 d.
 
 è loro accordato un congedo per l’estero secondo l’articolo 48 dell’ordinanza
-del 7 dicembre 19987 sui controlli militari, o non riescono ad allenarsi convenientemente durante un soggiorno all’estero di durata inferiore a sei mesi;
+del 7 dicembre 199811 sui controlli militari, o non riescono ad allenarsi convenientemente durante un soggiorno all’estero di durata inferiore a sei mesi;
 
 e.
 
@@ -266,6 +288,11 @@ ordinato il trasferimento nella categoria B.
 3 Chi beneficia di un congedo per l’estero può essere, a richiesta, esentato dalla
 
 sospensione se:
+
+11
+
+4
+
 a.
 
 esiste la necessità militare e
@@ -275,7 +302,14 @@ b.
 si impegna a compiere i servizi prescritti e si assume le spese di viaggio per
 il tratto dei percorsi all’estero.
 
+[RU 1999 941 2903 art. 121 n. 1, 2001 190. RU 2004 5299 art. 43]. Vedi ora l’O del
+10 dic. 2004 sui controlli militari (RS 511.22).
+
+Servizio di volo militare
+
 Art. 9
+
+512.271
 
 Competenza e riammissione
 
@@ -284,27 +318,10 @@ riammissione.
 Art. 10
 
 Proscioglimento dei piloti militari di professione e dei piloti
-da trasporto civili8
+da trasporto civili12
 
 1 I piloti militari di professione e i piloti da trasporto civili rimangono nel servizio di
-volo fino alla cessazione del rapporto di lavoro.9
-
-7
-8
-9
-
-4
-
-RS 511.22
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 5043).
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 5043).
-
-Servizio di volo militare
-
-512.271
-
+volo fino alla cessazione del rapporto di lavoro.13
 2 I piloti di velivoli da combattimento monoposto nonché i primi piloti di velivoli da
 combattimento biposto e velivoli scuola a reazione lasciano il servizio di volo con
 aviogetti a 55 anni.
@@ -312,16 +329,17 @@ aviogetti a 55 anni.
 
 segnatamente quando la funzione di comando del pilota e la prontezza d’impiego
 delle Forze aeree lo richiedono.
-Art. 11
+Art. 1114
 
 Proscioglimento dei piloti militari di milizia
 
-1 I piloti militari di milizia sono prosciolti dal servizio di volo il più tardi alla fine
+1 I piloti militari di milizia che nella loro funzione professionale pilotano aeromobili
 
-dell’anno civile in cui compiono il 50° anno d’età. In considerazione del particolare
-impegno richiesto dal servizio di volo o per il riorientamento della carriera, il DDPS
-può prevedere ulteriori limitazioni per le singole funzioni.
-2 I piloti collaudatori di armasuisse rimangono nel servizio di volo militare fino alla
+di Stato e non sono incorporati in una squadriglia d’aviazione rimangono nel servizio di volo militare fino alla cessazione del rapporto di lavoro.
+2 Tutti gli altri piloti militari di milizia sono prosciolti dal servizio di volo il più tardi
+alla fine dell’anno civile in cui compiono il 50° anno d’età. In considerazione del
+particolare impegno richiesto dal servizio di volo o per il riorientamento della carriera, il DDPS può prevedere ulteriori limitazioni per le singole funzioni.
+3 I piloti collaudatori di armasuisse rimangono nel servizio di volo militare fino alla
 
 cessazione del rapporto di lavoro.
 Art. 12
@@ -336,7 +354,23 @@ rapporto di lavoro.
 2 Gli operatori di bordo di milizia sono prosciolti dal servizio di volo il più tardi alla
 
 fine dell’anno civile in cui compiono il 50° anno d’età.
+
+12
+13
+14
+
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 5043).
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 5043).
+Nuovo testo giusta il n. I dell’O del 16 giu. 2006 (RU 2006 2401).
+
+5
+
+512.271
 Art. 13
+
+Istruzione
 
 Proscioglimento degli esploratori paracadutisti
 
@@ -353,35 +387,55 @@ Proscioglimento degli operatori di ricognitori telecomandati
 1 Gli operatori di ricognitori telecomandati di professione rimangono nel servizio di
 
 volo militare fino alla cessazione del rapporto di lavoro.
-2 Gli operatori di ricognitori telecomandati di milizia sono prosciolti dal servizio di
+2 Gli operatori di ricognitori telecomandati di milizia che nella loro funzione profes-
 
-volo il più tardi alla fine dell’anno civile in cui compiono il 50° anno d’età.
-Art. 15
+sionale pilotano aeromobili di Stato e non sono incorporati in una squadriglia di
+ricognitori telecomandati rimangono nel servizio di volo militare fino alla cessazione del rapporto di lavoro.15
+3 Tutti gli altri operatori di ricognitori telecomandati di milizia sono prosciolti dal
 
-Ulteriore impiego dopo la sospensione dal servizio di volo militare
-o dopo il proscioglimento
+servizio di volo militare il più tardi alla fine dell’anno civile in cui compiono il
+50° anno d’età.16
+Art. 1517
+
+Ulteriore impiego dopo la sospensione dal servizio di volo militare o
+dopo il proscioglimento
 
 1 Dopo la loro sospensione (art. 8) o il loro proscioglimento (art. 10–14), i membri
 
 del servizio di volo militare possono essere ulteriormente impiegati in funzioni che
-richiedono le conoscenze e le esperienze acquisite. Gli ufficiali subalterni che dopo
-5
+richiedono le conoscenze e le esperienze acquisite.
+2 Dopo
+
+il loro proscioglimento ordinario dal servizio di volo militare, possono
+prestare, fino al compimento del 50° anno d’età, 200 giorni al massimo in servizi
+d’istruzione delle formazioni. Per i capitani e gli ufficiali superiori l’obbligo di
+prestare servizio militare è retto dall’ordinanza del 19 novembre 200318 concernente
+l’obbligo di prestare servizio militare (OOPSM).
+
+3 Se membri del servizio di volo militare non sono più impiegati in una delle fun-
+
+zioni di cui al capoverso 1, il loro obbligo di prestare servizio militare è retto
+dall’OOPSM.
+
+15
+16
+17
+18
+
+6
+
+Nuovo testo giusta il n. I dell’O del 16 giu. 2006 (RU 2006 2401).
+Introdotto dal n. I dell’O del 16 giu. 2006 (RU 2006 2401).
+Nuovo testo giusta il n. I dell’O del 16 giu. 2006 (RU 2006 2401).
+RS 512.21
+
+Servizio di volo militare
 
 512.271
 
-Istruzione
-
-il proscioglimento ordinario dal servizio di squadriglia sono impiegati negli stati
-maggiori, possono prestare, fino al compimento del 50° anno d’età, 200 giorni al
-massimo in servizi d’istruzione delle formazioni. Per i capitani e gli ufficiali superiori l’obbligo di prestare servizio militare è retto dall’ordinanza del 19 novembre
-200310 concernente l’obbligo di prestare servizio militare (OOPSM).
-2 Se gli ufficiali subalterni non sono più impiegati in una delle funzioni di cui al
-
-capoverso 1, il loro obbligo di prestare servizio militare è retto dall’OOPSM.
-
 Sezione 6:
 Utilizzazione di aeromobili civili svizzeri e di aeromobili stranieri
-Art. 1611
+Art. 1619
 L’utilizzazione di aeromobili civili svizzeri e di aeromobili stranieri in relazione con
 il servizio di volo militare è disciplinata dal DDPS.
 
@@ -409,20 +463,6 @@ Art. 19
 
 rarsi contro gli infortuni di volo o di lancio con il paracadute per 50 000 franchi al
 minimo in caso di morte e per 250 000 franchi al minimo in caso d’invalidità. Se
-
-10
-11
-
-6
-
-RS 512.21
-Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
-(RU 2004 5043).
-
-Servizio di volo militare
-
-512.271
-
 non si assicurano presso l’assicurazione collettiva amministrata dalle Forze aeree,
 devono depositare la loro polizza d’assicurazione presso quest’ultime.
 2 Tutte le altre persone che pilotano aeromobili militari o volano come passeggeri
@@ -434,9 +474,21 @@ secondo la LPers.
 4 Per i militari di professione del servizio di volo o di lancio con il paracadute e per i
 
 piloti collaudatori di armasuisse, la conclusione dell’assicurazione è facoltativa.
+
+19
+
+Nuovo testo giusta il n. I dell’O del 10 nov. 2004, in vigore dal 1° gen. 2005
+(RU 2004 5043).
+
+7
+
+512.271
+
+Istruzione
+
 5 Chi ha diritto a un indennità secondo l’articolo 17 o a un’indennità speciale secon-
 
-do l’articolo 48 dell’ordinanza del 3 luglio 200112 sul personale federale, si assume i
+do l’articolo 48 dell’ordinanza del 3 luglio 200120 sul personale federale, si assume i
 premi d’assicurazione. Negli altri casi i premi d’assicurazione sono assunti dalla
 Confederazione.
 
@@ -450,24 +502,24 @@ Art. 21
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 9 maggio 200313 sul servizio di volo militare (OSVM) è abrogata.
+L’ordinanza del 9 maggio 200321 sul servizio di volo militare (OSVM) è abrogata.
 Art. 22
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
-12
-13
+20
+21
+
+8
 
 RS 172.220.111.3
 [RU 2003 1302]
 
-7
-
 512.271
 
-Istruzione
+Servizio di volo militare
 
 Allegato
 (art. 17)
@@ -475,9 +527,6 @@ Allegato
 Indennità di volo e di lancio con il paracadute
 L’indennità annuale per i militari di milizia del servizio di volo militare o di lancio
 con il paracadute (art. 5) è di:
-
-8
-
 a.
 
 nella categoria A:
@@ -495,3 +544,11 @@ c.
 nella categoria C:
 
 5 100 franchi.
+
+9
+
+512.271
+
+10
+
+Istruzione
