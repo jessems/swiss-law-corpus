@@ -4,8 +4,8 @@ sr: "173.111.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/46_46_46"
 title: "Reglement vom 14. Dezember 1978 für das Schweizerische Bundesgericht"
 lang: "de"
-version: "2004-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/20041125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-20041125-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/46_46_46/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-46_46_46-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ für das Schweizerische Bundesgericht
 
 173.111.1
 
-vom 14. Dezember 1978 (Stand am 1. Februar 2005)
+vom 14. Dezember 1978 (Stand am 20. Juni 2006)
 
 Das Bundesgericht,
 gestützt auf das Bundesrechtspflegegesetz vom 16. Dezember 19431 (OG),
@@ -71,7 +71,8 @@ Eidgenössische richterliche Behörden
 
 Bodenverbesserungen (wie namentlich Landumlegungen und Erschliessungen),
 Enteignungen,
-Wohnbau- und Wohneigentumsförderung, soweit raumplanerische Gesichtspunkte betroffen sind,
+Wohnbau- und Wohneigentumsförderung, soweit raumplanerische
+Gesichtspunkte betroffen sind,
 Fuss- und Wanderwege,
 Datenschutz;
 
@@ -106,7 +107,8 @@ der zweiten öffentlichrechtlichen Abteilung betroffen ist, wegen Verletzung:
 
 3.
 
-die staatsrechtlichen Beschwerden, die nicht einer anderen Abteilung des Gerichts zugewiesen sind, namentlich wegen Verletzung:
+die staatsrechtlichen Beschwerden, die nicht einer anderen Abteilung des
+Gerichts zugewiesen sind, namentlich wegen Verletzung:
 – der Rechtsgleichheit,
 – des Schutzes vor Willkür und der Wahrung von Treu und Glauben,
 – allgemeiner Verfahrensgarantien (wie Ansprüche auf Gleichbehandlung
@@ -156,7 +158,8 @@ aus ärztlicher Tätigkeit),
 Militärdienst, Zivilschutz),
 – Kriegsmaterial- und Waffenrecht,
 – Subventionen,
-– Steuern und andere Abgaben (Vorzugslasten, Anschlussbeiträge, Gebühren, usw.),
+– Steuern und andere Abgaben (Vorzugslasten, Anschlussbeiträge,
+Gebühren, usw.),
 – Strassenverkehr (ausgenommen Führerausweisentzüge sowie Beschränkungen gemäss Art. 3 des Strassenverkehrsgesetzes vom 19. Dez.
 195811 [SVG] aus Gründen des Umweltschutzes und der Raumplanung),
 – Schifffahrt,
@@ -236,25 +239,22 @@ freie Berufe;
 Arbeitnehmer im öffentlichen Dienstrecht;
 3.
 
-die verwaltungsrechtlichen Klagen (unter Vorbehalt der Zuständigkeit der
-ersten Zivilabteilung);
-
-4.13 die übrigen Verwaltungsgerichtsbeschwerden, die nicht einer anderen Abteilung des Bundesgerichts oder dem Eidgenössischen Versicherungsgericht
-zugewiesen sind.
-
 12
-13
 
 4
 
-Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
+die verwaltungsrechtlichen Klagen (unter Vorbehalt der Zuständigkeit der
+ersten Zivilabteilung);
+
 Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
 
 Reglement für das Bundesgericht
 
-5.
-
 173.111.1
+
+4.13 die übrigen Verwaltungsgerichtsbeschwerden, die nicht einer anderen Abteilung des Bundesgerichts oder dem Eidgenössischen Versicherungsgericht
+zugewiesen sind.
+5.
 
 ...14
 
@@ -285,15 +285,16 @@ Abs. 1 Bst. b und c OG),
 – wegen Verletzung bundesrechtlicher Vorschriften über die Abgrenzung
 der sachlichen oder örtlichen Zuständigkeit der Behörden (Art. 84
 Abs. 1 Bst. d OG),
-– auf dem Gebiet des Schiedsgerichtswesens mit Einschluss der Beschwerden nach Artikel 85 Buchstabe c OG;
+– auf dem Gebiet des Schiedsgerichtswesens mit Einschluss der
+Beschwerden nach Artikel 85 Buchstabe c OG;
 3.18 die direkten Prozesse gemäss Artikel 41 OG, die nicht der zweiten Zivilabteilung zugeteilt sind;
 
+13
 14
 15
 16
 17
 18
-19
 
 4.
 
@@ -304,17 +305,13 @@ Ziffer 1 vergleichbar sind;
 5.
 
 sowie die folgenden Streitigkeiten:
-– die Zivilstreitigkeiten aus Artikel 69 Absatz 1 Buchstabe a des Nationalbankgesetzes vom 23. Dezember 195319, welche Materien beschlagen,
-die durch das eidgenössische Zivilrecht geregelt sind,
 
+Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
 Aufgehoben durch Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
 Fassung gemäss V des BGer vom 24. Nov. 1992 (AS 1993 3165).
 Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
 SR 101
 Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
-[AS 1979 983, 1993 399, 1997 2252, 1998 2847 Anhang Ziff. 7, 2000 1144 Anhang
-Ziff. 4, 2004 297 Ziff. I 6. AS 2004 1985 Anhang Ziff. I 2]. Siehe heute: das BG vom
-3. Okt. 2003 (SR 951.11).
 
 5
 
@@ -324,9 +321,13 @@ Eidgenössische richterliche Behörden
 
 –
 
+die Zivilstreitigkeiten aus Artikel 69 Absatz 1 Buchstabe a des Nationalbankgesetzes vom 23. Dezember 195319, welche Materien beschlagen,
+die durch das eidgenössische Zivilrecht geregelt sind,
 die durch die Artikel 26 und 44 des Bundesgesetzes vom 25. September
 191720 über Verpfändung und Zwangsliquidation von Eisenbahn- und
 Schifffahrtsunternehmen dem Bundesgericht übertragenen Streitigkeiten, soweit sie die in Ziffer 1 genannten Rechtsgebiete betreffen.
+
+–
 
 Art. 521
 
@@ -359,30 +360,36 @@ Abs. 1 Bst. b und c OG),
 – wegen Verletzung bundesrechtlicher Vorschriften über die Abgrenzung
 der sachlichen oder örtlichen Zuständigkeit der Behörden (Art. 84
 Abs. 1 Bst. d OG),
-– auf dem Gebiet des Schiedsgerichtswesens mit Einschluss der Beschwerden nach Artikel 85 Buchstabe c OG,
-– auf dem Gebiet der Anerkennung und Vollstreckung ausländischer Entscheidungen (Art. 25 ff. des BG vom 18. Dez. 198724 über das Internationale Privatrecht);
-3.25 die direkten Prozesse gemäss Artikel 41 OG in den Rechtsgebieten gemäss
-Ziffer 1;
+– auf dem Gebiet des Schiedsgerichtswesens mit Einschluss der
+Beschwerden nach Artikel 85 Buchstabe c OG,
+
+19
+
 20
 21
 22
 23
-24
-25
 
 6
 
+[AS 1979 983, 1993 399, 1997 2252, 1998 2847 Anhang Ziff. 7, 2000 1144 Anhang
+Ziff. 4, 2004 297 Ziff. I 6. AS 2004 1985 Anhang Ziff. I 2]. Siehe heute: das BG vom
+3. Okt. 2003 (SR 951.11).
 SR 742.211
 Fassung gemäss V des BGer vom 24. Nov. 1992 (AS 1993 3165).
 Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
 SR 101
-SR 291
-Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
 
 Reglement für das Bundesgericht
 
+–
+
 173.111.1
 
+auf dem Gebiet der Anerkennung und Vollstreckung ausländischer Entscheidungen (Art. 25 ff. des BG vom 18. Dez. 198724 über das Internationale Privatrecht);
+
+3.25 die direkten Prozesse gemäss Artikel 41 OG in den Rechtsgebieten gemäss
+Ziffer 1;
 4.26 die Verwaltungsgerichtsbeschwerden:
 – auf dem Gebiet des Bürgerrechts,
 – auf dem Gebiet der Adoptionsvermittlung und der Aufnahme von Pflegekindern,
@@ -410,38 +417,43 @@ Sparkassen).
 –
 –
 
-Art. 6
+24
+25
+26
+27
+28
+29
 
 für die Verweigerung der Einberufung von Gläubigerversammlungen
 bei Anleihensobligationen, Genehmigung von Beschlüssen solcher
 Gläubigerversammlungen und Widerruf derselben,
-für die Verbindlicherklärung von Nachlassverträgen nach Artikel 3 Absatz 4 des Bundesgesetzes vom 4. Dezember 194729 über die Schuldbetreibung gegen die Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts.
+für die Verbindlicherklärung von Nachlassverträgen nach Artikel 3
+Absatz 4 des Bundesgesetzes vom 4. Dezember 194729 über die
+Schuldbetreibung gegen die Gemeinden und andere Körperschaften des
+kantonalen öffentlichen Rechts.
+
+SR 291
+Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
+Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
+SR 742.211
+[BS 10 396; AS 52 122, 1971 1176, 1996 2929 3494. AS 2004 3403]
+SR 282.11
+
+7
+
+173.111.1
+Art. 6
+
+Eidgenössische richterliche Behörden
+
 Schuldbetreibungs- und Konkurskammer
 
 1 Der Schuldbetreibungs- und Konkurskammer werden zugeteilt:
 
 1.
 
-26
-27
-28
-29
-30
-
 die Rekurse und Beschwerden nach Artikel 19 des Bundesgesetzes vom
 11. April 188930 über Schuldbetreibung- und Konkurs;
-
-Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
-SR 742.211
-[BS 10 396; AS 52 122, 1971 1176, 1996 2929 3494. AS 2004 3403]
-SR 282.11
-SR 281.1
-
-7
-
-173.111.1
-
-Eidgenössische richterliche Behörden
 
 2.
 
@@ -452,7 +464,8 @@ der Zuständigkeit der zweiten Zivilabteilung;32
 
 folgende durch das Bundesgesetz vom 25. September 191733 über Verpfändung und Zwangsliquidation von Eisenbahn- und Schifffahrtsunternehmungen dem Bundesgericht zugewiesenen Befugnisse:
 a. Eröffnung der Zwangsliquidation sowie Ernennung, Leitung und Beaufsichtigung des Masseverwalters;
-b. Gewährung einer Nachlassstundung sowie Ernennung, Leitung und Beaufsichtigung des Sachwalters;
+b. Gewährung einer Nachlassstundung sowie Ernennung, Leitung und
+Beaufsichtigung des Sachwalters;
 c. Ernennung, Leitung und Beaufsichtigung des Steigerungskommissärs
 nach Artikel 48;
 
@@ -470,8 +483,8 @@ Der Kassationshof beurteilt:
 1.37 die Nichtigkeitsbeschwerden gegen Entscheide kantonaler Straf- und Überweisungsbehörden (Art. 268 des BG vom 15. Juni 193438 über die Bundesstrafrechtspflege) sowie gegen Entscheide der Strafkammer des Bundesstrafgerichts (Art. 33 Abs. 3 lit. b SGG39);
 2.40 die mit einer hängigen Nichtigkeitsbeschwerde konnexen staatsrechtlichen
 Beschwerden wegen Verletzung der Artikel 8, 9, 29 und 32 BV41;
-3.
 
+30
 31
 32
 33
@@ -483,16 +496,10 @@ Beschwerden wegen Verletzung der Artikel 8, 9, 29 und 32 BV41;
 39
 40
 41
-42
-43
 
 8
 
-die Verwaltungsgerichtsbeschwerden betreffend:
-– den Strafvollzug (Strafen, sichernde und andere Massnahmen nach dem
-Strafgesetzbuch),
-– Führerausweisentzüge nach dem SVG42.43
-
+SR 281.1
 SR 282.11
 Satzende gemäss V des BGer vom 24. Nov. 1992 (AS 1993 3165).
 SR 742.211
@@ -504,14 +511,19 @@ SR 312.0
 SR 173.71
 Fassung gemäss Ziff. I der V des BGer vom 23. März 2004 (AS 2004 2343).
 SR 101
-SR 741.01
-Fassung des Lemma gemäss Ziff. I der V des BGer vom 27. Juni 2000 (AS 2000 2191).
 
 Reglement für das Bundesgericht
 
-Art. 8
+3.
 
 173.111.1
+
+die Verwaltungsgerichtsbeschwerden betreffend:
+– den Strafvollzug (Strafen, sichernde und andere Massnahmen nach dem
+Strafgesetzbuch),
+– Führerausweisentzüge nach dem SVG42.43
+
+Art. 8
 
 Zusammenarbeit der Abteilungen
 
@@ -523,13 +535,14 @@ Schwergewicht der Entscheidung liegt.
 
 des Geschäfts, seiner Konnexität mit andern Geschäften sowie zur Ausgleichung der
 Geschäftslast abgewichen werden.
-3 Die zuständigen Abteilungspräsidenten einigen sich in diesen Fällen über die Ge-
+3 Die
 
-schäftsverteilung. In Zweifelsfällen und bei Meinungsverschiedenheiten entscheidet
-der Bundesgerichtspräsident.
+zuständigen Abteilungspräsidenten einigen sich in diesen Fällen über die
+Geschäftsverteilung. In Zweifelsfällen und bei Meinungsverschiedenheiten entscheidet der Bundesgerichtspräsident.
+
 4 Das Gesamtgericht kann zur Ausgleichung der Geschäftslast vorübergehend auch
 
-ganze Gruppen von Geschäften abweichend von den Bestimmungen der Artikel 2-7
+ganze Gruppen von Geschäften abweichend von den Bestimmungen der Artikel 2–7
 zuteilen.
 
 Dritter Abschnitt: Gerichtsbetrieb44
@@ -559,26 +572,30 @@ gerichts.
 den vom Gesetz vorgesehenen Fällen mit, bearbeiten und anonymisieren soweit
 nötig die zur Veröffentlichung bestimmten oder an Dritte abzugebenden Urteile und
 nehmen weitere Aufgaben für die Abteilungen, die Kammern und das Gericht wahr.
-4 Die Gerichtsschreiber werden vom Gericht auf getreue Amtserfüllung vereidigt.
-5 Jedes Mitglied des Gerichts hat Anrecht auf einen persönlich zugeteilten Gerichts-
-
-schreiber.
-
+42
+43
 44
 45
 46
 
+SR 741.01
+Fassung des Lemma gemäss Ziff. I der V des BGer vom 27. Juni 2000 (AS 2000 2191).
 Fassung gemäss V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
 Aufgehoben durch V des BGer vom 24. Nov. 1992 (AS 1993 3165).
-Fassung gemäss Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001, in
-Kraft seit 1. Jan. 2002 (SR 172.220.114).
+Fassung gemäss Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001,
+in Kraft seit 1. Jan. 2002 (SR 172.220.114).
 
 9
 
 173.111.1
-Art. 11
 
 Eidgenössische richterliche Behörden
+
+4 Die Gerichtsschreiber werden vom Gericht auf getreue Amtserfüllung vereidigt.
+5 Jedes Mitglied des Gerichts hat Anrecht auf einen persönlich zugeteilten Gerichts-
+
+schreiber.
+Art. 11
 
 Vorbereitung der Sitzungen
 
@@ -629,10 +646,6 @@ Genehmigung der Urteilsentwürfe
 übrigen Mitgliedern der Abteilung, die bei der Urteilsfällung mitgewirkt haben, in
 Zirkulation gesetzt. Auf Verlangen eines Mitglieds oder des Urteilsredaktors wird
 über Abänderungsanträge von der Abteilung entschieden.
-2 In einfachen Fällen oder bei besonderer Dringlichkeit genügt die Genehmigung
-
-durch den Berichterstatter und den Vorsitzenden.
-
 47
 
 10
@@ -641,9 +654,12 @@ Aufgehoben durch V des BGer vom 24. Nov. 1992 (AS 1993 3165).
 
 Reglement für das Bundesgericht
 
-Art. 18
-
 173.111.1
+
+2 In einfachen Fällen oder bei besonderer Dringlichkeit genügt die Genehmigung
+
+durch den Berichterstatter und den Vorsitzenden.
+Art. 18
 
 Veröffentlichung
 
@@ -687,6 +703,13 @@ Abs. 1 OG);
 
 7.52 die Wahl der Verwaltungskommission und ihres Präsidenten, zweier Richter
 in die Rekurskommission sowie des Generalsekretärs und seines Stellvertreters;
+
+48
+49
+50
+51
+52
+
 8.
 
 die Genehmigung des Geschäftsberichts;
@@ -696,31 +719,26 @@ die Genehmigung des Geschäftsberichts;
 der Beschluss über besonders wichtige Vernehmlassungen und Verwaltungsgeschäfte, die jedes Mitglied persönlich berühren, sowie über Anträge
 an die Bundesversammlung (Art. 11 Abs. 1 Bst. b OG).
 
-2 Jedes Mitglied kann verlangen, dass ein anderes Verwaltungsgeschäft vom Ge-
-
-samtgericht behandelt werde.
-
-48
-49
-50
-51
-52
-
 Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991
 (AS 1991 378).
 Fassung gemäss V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
 Fassung gemäss V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
 Aufgehoben durch Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001
 (SR 172.220.114).
-Fassung gemäss Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001, in
-Kraft seit 1. Jan. 2002 (SR 172.220.114).
+Fassung gemäss Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001,
+in Kraft seit 1. Jan. 2002 (SR 172.220.114).
 
 11
 
 173.111.1
-Art. 2053
 
 Eidgenössische richterliche Behörden
+
+2 Jedes
+
+Mitglied kann verlangen, dass ein anderes Verwaltungsgeschäft vom
+Gesamtgericht behandelt werde.
+Art. 2053
 
 Beschlüsse
 
@@ -870,9 +888,11 @@ Art. 2663
 
 Bestellung
 
-1 Die Verwaltungskommission besteht aus drei ordentlichen Richtern, die vom Ge-
+1 Die
 
-samtgericht auf zwei Jahre gewählt und in der Regel zweimal wiedergewählt werden, wobei alle zwei Jahre ein neues Mitglied gewählt werden soll.
+Verwaltungskommission besteht aus drei ordentlichen Richtern, die vom
+Gesamtgericht auf zwei Jahre gewählt und in der Regel zweimal wiedergewählt werden, wobei alle zwei Jahre ein neues Mitglied gewählt werden soll.
+
 2 Den Vorsitz führt der vom Gesamtgericht gewählte Präsident, bei seiner Verhinde-
 
 rung das amtsälteste Mitglied. Der Generalsekretär wohnt den Sitzungen mit beratender Stimme bei.64
@@ -914,11 +934,11 @@ die Genehmigung von Voranschlag und Jahresrechnung sowie die entsprechenden Antr
 
 2.
 
-... 68
+...68
 
 3.69
 
-alle weiteren Verwaltungsgeschäfte, die nicht anderen Gremien, dem Genralsekretär oder anderen Beamten vorbehalten sind oder an sie delegiert werden.
+alle weiteren Verwaltungsgeschäfte, die nicht anderen Gremien, dem Generalsekretär oder anderen Beamten vorbehalten sind oder an sie delegiert werden.
 
 Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378)
 Fassung gemäss V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
@@ -952,22 +972,23 @@ die Überwachung der Verwaltung, der Dienstabteilungen und der Sicherheit;
 
 die Gebäude (Benützung, Bauten, Miete);
 
-3. 72 den Erlass von Weisungen und einheitlichen Regeln für die Anlage der Akten;
+3.72 den Erlass von Weisungen und einheitlichen Regeln für die Anlage der
+Akten;
 4.73 die Vorbereitung des Voranschlages und die Kontrolle des Finanzwesens;
 5.74 die Publikationen, die Öffentlichkeitsarbeit und gesellschaftliche Anlässe;
 6.75 die Durchführung der vom Gesamtgericht, von der Präsidentenkonferenz und
 von der Verwaltungskommission gefassten Beschlüsse;
-7. 76 die Personalentscheidungen gemäss der Personalverordnung des Bundesgerichts vom 27. August 200177;
-8. 78 die Festlegung der Gerichtsferien.
+7.76 die Personalentscheidungen gemäss der Personalverordnung des Bundesgerichts vom 27. August 200177;
+8.78 die Festlegung der Gerichtsferien.
 3 Die Verwaltungskommission regelt die Stellvertretung.
 
 Art. 30
 
 Unterschrift
 
-1 Der Generalsekretär führt die Unterschrift für das Gericht in allen Verwaltungsan-
+1 Der Generalsekretär führt die Unterschrift für das Gericht in allen Verwaltungs-
 
-gelegenheiten.79
+angelegenheiten.79
 2 Er zeichnet zu zweit:
 
 –
@@ -992,9 +1013,9 @@ Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 19
 Fassung gemäss V des BGer vom 8. Dez. 1992 (AS 1993 3165).
 Eingefügt durch Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001,
 in Kraft seit 1. Jan. 2002 (SR 172.220.114).
-Ursprünglich Ziff. 3
-Ursprünglich Ziff. 4
-Ursprünglich Ziff. 5
+Ursprünglich Ziff. 3.
+Ursprünglich Ziff. 4.
+Ursprünglich Ziff. 5.
 Eingefügt durch Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001,
 in Kraft seit 1. Jan. 2002 (SR 172.220.114).
 SR 172.220.114
@@ -1022,35 +1043,51 @@ welche die Aufgaben eines Gerichtsberichterstatters für in der
 Schweiz erscheinende oder niedergelassene Medien ausüben wollen, werden vom
 Generalsekretär auf Gesuch hin für eine bestimmte Dauer akkreditiert.
 
-2 Akkreditierte Journalisten haben Zugang zu den im Gericht für sie aufgelegten In-
+2 Akkreditierte Journalisten haben Zugang zu den im Gericht für sie aufgelegten
 
-formationen und erhalten auf Anfrage die für sie bestimmten Auskünfte über hängige
-Verfahren. Hauptberuflich auf dem Gebiete der Bundesrechtspflege tätigen Journalisten bietet das Gericht zusätzliche Dienstleistungen an.
+Informationen und erhalten auf Anfrage die für sie bestimmten Auskünfte über
+hängige Verfahren. Hauptberuflich auf dem Gebiete der Bundesrechtspflege tätigen
+Journalisten bietet das Gericht zusätzliche Dienstleistungen an.
 3 Die Akkreditierungsrichtlinien regeln die Einzelheiten.
 
-Neunter Abschnitt:81 Aufsicht
-Art. 32
-Aufgehoben
-Art. 33
-Die Abteilungspräsidenten sind verantwortlich für die Aufsicht über die Gerichtsschreiber und andere der Abteilung zugeteilten Mitarbeiter, soweit die Aufsicht nicht
-vom Generalsekretär und seinen leitenden Angestellten ausgeübt wird.
+Art. 31bis 81
 
-Zehnter Abschnitt:82 Rekurskommission83
-Art. 3484
+Öffentlichkeitsprinzip der Verwaltung
 
-Zusammensetzung
+1 Der für ein amtliches Verwaltungsdokument zuständige Dienst kann für dieses
 
-1 Die
+Dokument Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 200482
+gewähren. Mündliche Gesuche werden in der Regel mündlich, schriftliche Gesuche
+in der Regel schriftlich beantwortet.
+2 Soll
 
-Rekurskommission besteht aus drei ordentlichen Richtern. Der Bundesgerichtspräsident führt den Vorsitz. Zwei Richter werden vom Gesamtgericht gewählt.
+der Zugang beschränkt, aufgeschoben oder verweigert werden, wird das
+Gesuch unverzüglich dem Generalsekretariat übermittelt.
 
-2 Bei Beschwerden nach Artikel 81 Personalverordnung des Bundesgerichts vom
+3 Es wird kein Schlichtungsverfahren durchgeführt.
+4 Die Stellungnahme des Generalsekretariats zu schriftlichen Gesuchen ergeht in
 
-27. August 200185 setzt sich die Rekurskommission aus den drei Richtern sowie
-zwei vom Personal gewählten Vertretern zusammen.
+Form einer beschwerdefähigen Verfügung nach Artikel 5 des Bundesgesetzes vom
+20. Dezember 196883 über das Verwaltungsverfahren.
+5 Beschwerdeinstanz ist die Rekurskommission des Bundesgerichts. Ihr Entscheid ist
+
+endgültig.
+6 Berater und Anlaufstelle im Sinne von Artikel 20 der Öffentlichkeitsverordnung
+
+vom 24. Mai 200684 ist der Datenschutzbeauftragte des Bundesgerichts. Er ist auch
+für die Berichterstattung zuständig.
+7 Für
+
+die Gebührenerhebung gelten die Bestimmungen der Verordnung vom
+24. August 199485 über die Verwaltungsgebühren des Bundesgerichts. Soweit diese
+keine Bestimmung enthält, richten sich die Gebühren nach dem Gebührentarif im
+Anhang zur Öffentlichkeitsverordnung vom 24. Mai 2006.
+
+8 Im Übrigen wird die Verordnung des Bundesrates über das Öffentlichkeitsprinzip
+
+der Verwaltung sinngemäss angewendet.
 80
 81
-
 82
 83
 84
@@ -1060,59 +1097,51 @@ zwei vom Personal gewählten Vertretern zusammen.
 
 Fassung gemäss Ziff. I der V des BGer vom 14. Jan. 1994, in Kraft seit 1. März 1994
 (AS 1994 294).
-Eingefügt durch V des BGer vom 6. Sept. 1990 (AS 1991 378). Fassung gemäss Art. 88
-Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001, in Kraft seit 1. Jan. 2002
-(SR 172.220.114).
-Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
-Fassung gemäss Art. 17 Ziff. 1 der V des BGer zum Archivierungsgesetz vom 27. Sept.
-1999 (SR 152.21).
-Fassung gemäss Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001, in
-Kraft seit 1. Jan. 2002 (SR 172.220.114).
-SR 172.220.114
+Eingefügt durch Ziff. I der V des BGer vom 13. Febr. 2006, in Kraft seit 1. Juli 2006
+(AS 2006 2343).
+SR 152.3
+SR 172.021
+SR 152.31
+SR 173.118.2
 
 Reglement für das Bundesgericht
 
 173.111.1
 
+Neunter Abschnitt:86 Aufsicht
+Art. 32
+Aufgehoben
+Art. 33
+Die Abteilungspräsidenten sind verantwortlich für die Aufsicht über die Gerichtsschreiber und andere der Abteilung zugeteilten Mitarbeiter, soweit die Aufsicht nicht
+vom Generalsekretär und seinen leitenden Angestellten ausgeübt wird.
+
+Zehnter Abschnitt:87 Rekurskommission88
+Art. 3489
+
+Zusammensetzung
+
+1 Die
+
+Rekurskommission besteht aus drei ordentlichen Richtern. Der Bundesgerichtspräsident führt den Vorsitz. Zwei Richter werden vom Gesamtgericht
+gewählt.
+
+2 Bei Beschwerden nach Artikel 81 Personalverordnung des Bundesgerichts vom
+
+27. August 200190 setzt sich die Rekurskommission aus den drei Richtern sowie
+zwei vom Personal gewählten Vertretern zusammen.
 3 Die Rekurskommission instruiert und redigiert ihre Entscheidungen ohne Beizug
 
 eines Gerichtsschreibers.
-Art. 3586
+Art. 3591
 
 Zuständigkeit
 
 Die Rekurskommission beurteilt Streitigkeiten nach Artikel 16 der Verordnung des
-Bundesgerichts vom 27. September 199987 zum Archivierungsgesetz, nach Artikel 19 der Richtlinien vom 24. August 199488 betreffend die Gerichtsberichterstattung am Bundesgericht und nach Artikel 81 Personalverordnung des Bundesgerichts
-vom 27. August 200189.
-Art. 36
-
-Verfahren
-
-Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes
-vom 20. Dezember 196890 über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und
-Art. 44ff.).
-
-Schlussbestimmungen91
-Art. 3792
-
-Schlussbestimmung des Reglements vom 14. Dezember 1978
-
-1 Das Reglement vom 21. Oktober 194493 für das Schweizerische Bundesgericht
-
-wird aufgehoben.
-2 Dieses Reglement tritt am 1. Februar 1979 in Kraft.
-
-Art. 3894
-
-Schlussbestimmung der Änderung vom 6. September 199095
-
-1 Die Artikel 10 und 19–26 des Reglements vom 14. Dezember 197896 sowie das Re-
-
-glement vom 6. Juli 193297 für die Kanzlei des Schweizerischen Bundesgerichts
-werden aufgehoben.
-2 Diese Änderung tritt am 1. Januar 1991 in Kraft.
+Bundesgerichts vom 27. September 199992 zum Archivierungsgesetz, nach Artikel 19 der Richtlinien vom 24. August 199493 betreffend die Gerichtsberichterstattung am Bundesgericht und nach Artikel 81 Personalverordnung des Bundesgerichts
+vom 27. August 200194.
 
 86
+
 87
 88
 89
@@ -1121,15 +1150,66 @@ werden aufgehoben.
 92
 93
 94
-95
-96
-97
 
-Fassung gemäss Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001, in
-Kraft seit 1. Jan. 2002 (SR 172.220.114).
+Eingefügt durch V des BGer vom 6. Sept. 1990 (AS 1991 378). Fassung gemäss Art. 88
+Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001, in Kraft seit 1. Jan. 2002
+(SR 172.220.114).
+Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
+Fassung gemäss Art. 17 Ziff. 1 der V des BGer zum Archivierungsgesetz vom
+27. Sept. 1999 (SR 152.21).
+Fassung gemäss Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001,
+in Kraft seit 1. Jan. 2002 (SR 172.220.114).
+SR 172.220.114
+Fassung gemäss Art. 88 Ziff. 1 der Personalverordnung des BGer vom 27. Aug. 2001,
+in Kraft seit 1. Jan. 2002 (SR 172.220.114).
 SR 152.21
 SR 173.111.18
 SR 172.220.114
+
+17
+
+173.111.1
+Art. 36
+
+Eidgenössische richterliche Behörden
+
+Verfahren
+
+Das Beschwerdeverfahren richtet sich nach den Vorschriften des Bundesgesetzes
+vom 20. Dezember 196895 über das Verwaltungsverfahren (Art. 1 Abs. 2 Bst. b und
+Art. 44ff.).
+
+Schlussbestimmungen96
+Art. 3797
+
+Schlussbestimmung des Reglements vom 14. Dezember 1978
+
+1 Das Reglement vom 21. Oktober 194498 für das Schweizerische Bundesgericht
+
+wird aufgehoben.
+2 Dieses Reglement tritt am 1. Februar 1979 in Kraft.
+
+Art. 3899
+
+Schlussbestimmung der Änderung vom 6. September 1990100
+
+1 Die Artikel 10 und 19–26 des Reglements vom 14. Dezember 1978101 sowie das
+
+Reglement vom 6. Juli 1932102 für die Kanzlei des Schweizerischen Bundesgerichts
+werden aufgehoben.
+2 Diese Änderung tritt am 1. Januar 1991 in Kraft.
+
+95
+96
+97
+98
+99
+100
+101
+102
+
+18
+
 SR 172.021
 Ursprünglich vor Art. 26.
 Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 1991 378).
@@ -1138,11 +1218,3 @@ Eingefügt durch V des BGer vom 6. Sept. 1990, in Kraft seit 1. Jan. 1991 (AS 19
 AS 1991 378
 AS 1979 46
 In der AS nicht veröffentlicht.
-
-17
-
-173.111.1
-
-18
-
-Eidgenössische richterliche Behörden
