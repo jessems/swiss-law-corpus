@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "643.100"
 title: "Gesetz über die Erbschafts- und Schenkungssteuer"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/71578/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/71580/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14166"
 format: "pdf"
 ---
@@ -287,8 +287,10 @@ schriftlich Einsprache erheben. 3)
 
 Begründung der Einsprache angemessen verlängert werden.
 3 Das Rechtsmittel des Rekurses ist zulässig gegen Einspracheentscheide in Streitigkeiten über die Steuerpflicht, die Veranlagung und die Nachund Strafsteuern. Die Rekursfrist beträgt 30 Tage. 3)
-4 Einsprachen entscheidet die kantonale Steuerkommission, Rekurse das Obergericht.
-5 Das Veranlagungs- und Einspracheverfahren ist kostenfrei.
+4 Über Einsprachen entscheidet die kantonale Steuerkommission, über Rekurse das Obergericht (Art. 36b VRG). Bezüglich Gerichtsferien gilt
+Art. 39 Abs. 2 VRG. 17)
+5 Das Veranlagungs- und Einspracheverfahren ist kostenfrei. Bei schuldhafter Verletzung von Verfahrenspflichten können besondere
+Abklärungskosten den Verursachern überbunden werden. 17)
 
 V.
 
@@ -316,8 +318,8 @@ entrichten.
 3 Für die Schenkungssteuer haftet auch der Schenker, wenn die Steuer beim Beschenkten uneinbringlich ist. In diesen Fällen findet Art. 10 keine
 
 Anwendung.
-Art. 24 16)
 
+Art. 24 16)
 Art. 25
 Bezugsverjährung
 1 Veranlagte Steuern verjähren fünf Jahre nach Eintritt der Rechtskraft.
@@ -382,9 +384,9 @@ Fussnoten:
 Amtsblatt 1977, S. 1443; Rechtsbuch 1964, Nr. 41
 1) SHR 101.000.
 2) Aufgehoben durch G vom 20. Mai 1996, in Kraft getreten am 1. Januar 1997
+
 (Amtsblatt 1996, S. 1641).
 3) Fassung gemäss G vom 15. Dezember 1991, in Kraft getreten am 16.
-
 Dezember 1991 (Amtsblatt 1992, S. 24).
 4) SHR 643.112.
 5) SHR 641.100.
@@ -406,3 +408,5 @@ am 16. Dezember 1991 (Amtsblatt 1992, S. 24).
 2004 (Amtsblatt 2003, S. 1387; 2004 S. 33)
 16) Aufgehoben durch G vom 22. September 2003, in Kraft getreten am 1. Januar
 2004 (Amtsblatt 2003, S. 1387; 2004 S. 33)
+17) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 395, S. 848).
