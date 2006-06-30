@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "321.1"
 title: "Code de procédure pénale de la République et Canton du Jura"
 lang: "fr"
-version: "2003-04-01"
-source: "https://www.lexfind.ch/tolv/48561/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/48564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9166"
 format: "pdf"
 ---
@@ -1951,9 +1951,7 @@ l'instruction
 L'indisponibilité d'un mandataire ne constitue pas un motif de renvoi.
 
 Art. 114 1 Lorsque le juge estime l'instruction suffisamment complète, il en
-informe les parties dont la résidence est connue et leur indique s'il a l'intention
-de proposer la suspension, le classement ou le non-lieu ou encore le renvoi
-devant le tribunal de répression.
+informe les parties dont la résidence est connue.32)
 2
 
 Dans un délai fixé par le juge et commençant à courir dès cette
@@ -3373,8 +3371,8 @@ l'instruction
 
 Art. 215 Après exécution de la procédure prévue à l'article 114, le juge
 prononce la clôture de l'instruction s'il l'estime complète et il communique le
-dossier avec ses propositions au procureur général; il avertit les autres parties
-de cette décision.
+dossier avec un bref rapport final au procureur général; il avertit les autres
+parties de cette décision.32)
 CHAPITRE V : Le renvoi aux tribunaux de répression et le non-lieu
 SECTION 1 : Décisions prises par le procureur général et le juge
 d'instruction
@@ -3400,8 +3398,8 @@ Le procureur général adresse un rapport mensuel à la Chambre
 d'accusation sur les classements sans suite.
 3
 
-La Chambre d'accusation peut maintenir le classement ou prononcer le
-renvoi en jugement.
+La Chambre d'accusation peut maintenir le classement ou retourner le
+dossier au procureur général aux fins de renvoi.32)
 Classement
 d'une procédure
 impliquant un
@@ -3426,25 +3424,31 @@ nécessaire, les mesures de protection de l'enfant.
 Non-lieu
 
 Art. 218 1 Si le procureur général est d'avis qu'il n'y a pas d'indices suffisants
-de culpabilité, ou que les faits ne peuvent constituer une infraction, il retourne
-le dossier au juge d'instruction pour qu'il rende une ordonnance de non-lieu.
+de culpabilité, ou que les faits ne peuvent constituer une infraction, il rend une
+ordonnance de non-lieu.32)
 2
 
-Si le juge d'instruction adhère à la proposition, l'ordonnance déploie ses
-effets; dans le cas contraire, et si les deux magistrats ne peuvent s'entendre,
-le juge d'instruction saisit la Chambre d'accusation, qui tranche.
+Lorsque le procureur général envisage de rendre une ordonnance de nonlieu fondée sur l'irresponsabilité du prévenu et qu'une mesure peut être
+envisagée conformément aux articles 42 et suivants du Code pénal suisse4), il
+saisit le tribunal ordinairement compétent.32)
 3
 
-Lorsque l'arrêt de non-lieu est fondé sur l'irresponsabilité de l'inculpé, le juge
-d'instruction peut ordonner l'internement, le traitement ou l'hospitalisation de
-l'inculpé.
-Communication
-de l'ordonnance
+Communications
 
-Art. 219 1 Le juge d'instruction communique par écrit aux parties, de même
-qu'au plaignant et au dénonciateur condamnés à des frais ou à des
-indemnités, toutes les ordonnances de suspension, de non-lieu ou de renvoi.
+…33)
+
+Art. 21932) 1 Le juge d'instruction communique par écrit aux parties les
+ordonnances de suspension.
 2
+
+Le procureur général communique les ordonnances de renvoi.
+
+3
+
+Il communique aussi les ordonnances de non-lieu aux parties, de même
+qu'au plaignant et au dénonciateur condamnés à des frais ou à des
+indemnités.
+4
 
 Aux parties qui n'ont pas de domicile connu dans le Canton et dont la
 résidence actuelle est également inconnue, la communication d'une
@@ -3455,9 +3459,8 @@ une ordonnance
 de non-lieu
 
 Art. 220 1 La partie plaignante peut recourir à la Chambre d'accusation
-contre une ordonnance de non-lieu rendue par le juge d'instruction et le
-procureur général, lorsque l'acte instruit est puni d'une peine privative de
-liberté.
+contre une ordonnance de non-lieu lorsque l'acte instruit est puni d'une peine
+privative de liberté.32)
 2
 
 Le droit de recours appartient également au prévenu et aux tiers, lorsqu'ils
@@ -3486,12 +3489,12 @@ d'appel selon l'article 324.
 Procédure
 
 Art. 223 1 Dans tous les cas qui précèdent, le recours, fait par écrit et motivé
-succinctement, doit être remis au juge d'instruction dans les 10 jours qui
-suivent la communication de l'ordonnance; le juge en avise les autres parties
-dans la mesure où cela est nécessaire, en indiquant l'auteur du recours; dans
-le cas de l'article 220, il met le prévenu à même de se prononcer sur le
-recours dans un délai de 5 jours; il transmet ensuite sans retard le dossier à la
-Chambre d'accusation.
+succinctement, doit être remis au procureur général dans les 10 jours qui
+suivent la communication de l'ordonnance; le procureur général en avise les
+autres parties dans la mesure où cela est nécessaire, en indiquant l'auteur du
+recours; dans le cas de l'article 220, il met le prévenu à même de se
+prononcer sur le recours dans un délai de 5 jours; il transmet ensuite sans
+retard le dossier à la Chambre d'accusation.32)
 2
 
 Si l'ordonnance a été notifiée par voie publique, le délai de recours est de 30
@@ -3501,25 +3504,20 @@ jours dès la publication dans le Journal officiel.
 Les frais de la procédure de recours sont, en cas de rejet de ce dernier, mis
 à la charge du recourant, dans les autres cas à la charge de l'Etat ou joints au
 fond; l'article 302 s'applique par analogie.
-Renvoi au juge
-unique ou au
-Tribunal
-correctionnel
+Renvoi
 
-Art. 224 Lorsque le procureur général estime devoir poursuivre la procédure
-et que les circonstances font admettre que seule une peine de la compétence
-du juge unique ou du Tribunal correctionnel entrera en ligne de compte, il
-retourne le dossier au juge d'instruction avec ses réquisitions, en vue de
-rendre une ordonnance de renvoi en jugement; l'article 218, alinéa 2, est
-applicable par analogie.
+Art. 22432) 1 Lorsque le procureur général estime devoir poursuivre la
+procédure, il rend une ordonnance de renvoi en jugement et saisit le tribunal
+compétent.
+2
 
+Le procureur général peut rendre une ordonnance de condamnation
+conformément à l'article 100, alinéa 3.
 Affaires de la
 compétence de
 la Cour criminelle
 
-Art. 225 Dans les cas passibles de réclusion à vie ou de réclusion d'une
-durée minimale déterminée et sous réserve de l'article 243, le procureur
-général rédige ses réquisitions et saisit la Chambre d'accusation.
+Art. 22533)
 
 Pas de recours
 contre les
@@ -3535,8 +3533,8 @@ SECTION 2 : Procédure devant la Chambre d'accusation
 
 Compétence
 
-Art. 227 La Chambre d'accusation peut classer la procédure, rendre un arrêt
-de non-lieu ou de renvoi.
+Art. 227 La Chambre d'accusation peut classer la procédure ou rendre un
+arrêt de non-lieu.32)
 
 Non-lieu en cas
 d'irresponsabilité
@@ -3553,25 +3551,22 @@ ou l'hospitalisation de l'inculpé.
 Renvoi
 
 Art. 229 1 Si la Chambre d'accusation estime qu'il y a prévention suffisante,
-elle renvoie l'inculpé devant la juridiction compétente.
+elle retourne le dossier au procureur général aux fins de renvoi.32)
 2
 
-Lorsque l'arrêt de renvoi a été rendu par la Chambre d'accusation, la
-compétence à raison du lieu ou de la matière de la juridiction de jugement ne
-peut plus être contestée; l'article 243, alinéa 2, demeure réservé.
 Procédure
 devant la
 Chambre
 d'accusation
 
-Art. 230 1 Dans les cas des articles 218, alinéa 2, deuxième phrase, ou 147,
-alinéa 2, ou lorsqu'il y a recours selon les articles 149, alinéa 4, ou 223, le
-juge d'instruction transmet le dossier à la Chambre d'accusation; dans les
-affaires se rapportant aux articles 147, alinéa 2, et 149, alinéa 4, la Chambre
-d'accusation est tenue de statuer à bref délai.
+Art. 230 1 Dans le cas prévu à l'article 147, alinéa 2, ou lorsqu'il y a recours
+selon l'article 149, alinéa 4, le juge d'instruction transmet le dossier à la
+Chambre d'accusation.32)
 2
 
 Huis clos
+
+…33)
 
 Le président est tenu de faire statuer à bref délai.
 
@@ -3595,14 +3590,13 @@ Communication
 de l'arrêt aux
 parties
 
-Art. 233 1 L'arrêt motivé de la Chambre d'accusation, signé du président et
-du greffier, est transmis au juge d'instruction avec le dossier de l'enquête et
-les doubles nécessaires pour communication aux parties et au procureur
-général.
+Art. 233 1 La Chambre d'accusation notifie son arrêt motivé et signé par le
+président et le greffier aux parties, au procureur général et, le cas échéant, au
+juge d'instruction.32)
 2
 
-Cette communication a lieu par les soins du juge, conformément à l'article
-219.
+Elle retourne le dossier à l'autorité qui le lui a remis.32)
+
 3
 
 Les décisions prises en application des articles 147, alinéa 2, et 149, alinéa
@@ -3695,9 +3689,7 @@ raisons particulières, le jugement ne peut être différé.
 2
 
 Si l'action publique se prescrit pendant la suspension des poursuites, le juge
-d'instruction soumet à la Chambre d'accusation l'affaire qui est du ressort de
-la Cour criminelle et au procureur général, avec ses propositions, celle qui
-relève d'une autre juridiction.
+d'instruction soumet l'affaire au procureur général.32)
 Transmission au
 juge d'instruction
 
@@ -3717,15 +3709,15 @@ lieu et le temps de l'infraction, de même que la partie lésée;
 4. la juridiction devant laquelle le prévenu est traduit.
 2
 
-L'acte mentionne en outre si le prévenu doit être maintenu en état
-d'arrestation, relaxé ou encore écroué.
 Jonction ou
 disjonction
 d'affaires
 pénales
 
-Art. 242 Les autorités de renvoi joignent ou disjoignent les affaires connexes,
-selon qu'elles le jugent opportun.
+…33)
+
+Art. 242 L'autorité de renvoi joint ou disjoint les affaires connexes, selon
+qu'elle le juge opportun.32)
 
 61
 
@@ -3738,15 +3730,15 @@ compétence
 matérielle et
 dessaisissement
 
-Art. 243 1 Il est loisible aux autorités de renvoi de déférer la cause au tribunal
+Art. 243 1 Il est loisible à l'autorité de renvoi de déférer la cause au tribunal
 ayant la compétence matérielle la plus faible, si les circonstances font
 admettre que seule une peine de la compétence de ce tribunal entrera en
 ligne de compte; l'autorité de renvoi peut en même temps déterminer les faits
 atténuant la culpabilité ou la peine; s'il s'agit de crimes ou délits politiques ou
 d'atteintes à l'honneur commises par la voie de la presse et qui touchent à
-des intérêts publics, les autorités de renvoi ont également la faculté de
-renvoyer le cas au tribunal à compétence matérielle immédiatement
-supérieure si des raisons spéciales justifient pareille mesure.
+des intérêts publics, l'autorité de renvoi a également la faculté de renvoyer le
+cas au tribunal à compétence matérielle immédiatement supérieure si des
+raisons spéciales justifient pareille mesure.32)
 2
 
 Lorsque le Tribunal correctionnel ou le juge unique estime qu'il faut
@@ -3782,10 +3774,10 @@ procureur général.
 SECTION 4 : Le recours contre les ordonnances du juge d'instruction
 Droit de recours
 
-Art. 246 Outre le recours en matière de non-lieu, les parties peuvent recourir
-à la Chambre d'accusation contre les ordonnances rendues par le juge
-d'instruction dans les cas prévus par les articles 103, alinéa 3, 109, alinéa 3,
-111, 112, alinéas 1 et 3, 115, alinéa 1, 118, 120, 121, alinéa 3.
+Art. 246 Les parties peuvent recourir à la Chambre d'accusation contre les
+ordonnances rendues par le juge d'instruction dans les cas prévus par les
+articles 103, alinéa 3, 109, alinéa 3, 111, 112, alinéas 1 et 3, 115, alinéa 1,
+118, 120, 121, alinéa 3.32)
 
 62
 
@@ -4905,11 +4897,11 @@ président;
 mesures
 préalables
 
-Art. 308 1 Dès qu'il est en possession du dossier et de l'arrêt de renvoi, le
-président de la Cour criminelle met le procureur général, le défenseur, la
-partie plaignante et la partie civile en mesure de compulser le dossier et de
-requérir l'apport de preuves en leur impartissant à cet effet un délai qu'il peut
-prolonger si les circonstances le justifient.
+Art. 308 1 Dès qu'il est en possession du dossier et de l'ordonnance de
+renvoi, le président de la Cour criminelle met le procureur général, le
+défenseur, la partie plaignante et la partie civile en mesure de compulser le
+dossier et de requérir l'apport de preuves en leur impartissant à cet effet un
+délai qu'il peut prolonger si les circonstances le justifient.32)
 
 Ordonnance de
 preuves
@@ -6406,6 +6398,10 @@ Le secrétaire : Jean-Claude Montavon
 
 31)
 
+32)
+
+33)
+
 RSJU 101
 Nouvelle teneur selon le ch. IX de la loi du 13 septembre 2000 modifiant les actes
 législatifs liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
@@ -6452,6 +6448,10 @@ Nouvelle teneur selon l'article 23, alinéa 1, de la loi du 4 décembre 2002 sur
 et l'accès aux documents officiels (RSJU 170.801), en vigueur depuis le 1er mars 2003
 Nouvelle teneur selon le ch. l de la loi du 4 décembre 2002, en vigueur depuis le 1er avril
 2003
+Nouvelle teneur selon le ch. l de l'ordonnance du 16 mai 2006 portant modification
+provisoire du Code de procédure pénale, en vigueur depuis le 1er juillet 2006
+Abrogé par le ch. l de l'ordonnance du 16 mai 2006 portant modification provisoire du
+Code de procédure pénale, en vigueur depuis le 1er juillet 2006
 
 105
 
@@ -8739,18 +8739,18 @@ Comparution obligatoire ........................................................
 SECTION 8 : Clôture de l'instruction
 Clôture de l'instruction................................................................................................ 215
 CHAPITRE V : Le renvoi aux tribunaux de répression et le non-lieu
-SECTION 1 :Décisions prises par le procureur général et le juge d'instruction
+SECTION 1 : Décisions prises par le procureur général et le juge d'instruction
 Examen du dossier par le procureur général ............................................................. 216
 Classement ................................................................................................................ 217
 Classement d'une procédure impliquant un enfant victime d'infractions .................. 217a
 Non-lieu...................................................................................................................... 218
-Communication de l'ordonnance................................................................................ 219
+Communications ........................................................................................................ 219
 Recours :
 contre une ordonnance de non-lieu............................................................................ 220
 quant aux frais et indemnités infligés ......................................................................... 221
 contre une décision visant l'indemnité........................................................................ 222
 Procédure .................................................................................................................. 223
-Renvoi au juge unique ou au Tribunal correctionnel .................................................. 224
+Renvoi........................................................................................................................ 224
 Affaires de la compétence de la Cour criminelle ........................................................ 225
 Pas de recours contre les ordonnances de renvoi ..................................................... 226
 SECTION 2 : Procédure devant la Chambre d'accusation
