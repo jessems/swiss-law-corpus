@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "216.100"
 title: "Legge sul registro fondiario"
 lang: "it"
-version: "2004-11-12"
-source: "https://www.lexfind.ch/tolv/107055/it"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/107057/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20299"
 format: "pdf"
 ---
@@ -24,15 +24,17 @@ TITOLO I
 Organizzazione del registro fondiario
 
 Circondari di registro
+1Ogni distretto del Cantone costituisce un circondario del registro fondiario.
 Art. 1
-Ogni distretto del Cantone costituisce un circondario del registro fondiario.
+2
+Il Circolo del Ceresio è attribuito al circondario del registro fondiario del Distretto di Mendrisio. 1)
 Ufficio del registro fondiario
 1Ogni circondario ha un uﬃcio del registro fondiario, che costituisce un servizio dell’uﬃcio dei
 Art. 2
 registri.
 2
 Esso è diretto da un uﬃciale nominato dal Consiglio di Stato; a giudizio del Consiglio di Stato, un uﬃciale
-può essere chiamato a dirigere più uffici distrettuali.1)
+può essere chiamato a dirigere più uffici distrettuali.2)
 3Ulteriori disposizioni, segnatamente circa i requisiti di nomina, la supplenza del personale preposto nonché
 l’organizzazione dell’ufficio, sono stabilite dal regolamento di applicazione.
 Responsabilità
@@ -65,13 +67,13 @@ a) gli organi preposti all’introduzione del registro fondiario definitivo e de
 b)
 la procedura di introduzione del registro fondiario deﬁnitivo e del registro fondiario prodeﬁnitivo e di
 adeguamento della proprietà per piani originaria;
-c) le disposizioni attinenti alla tenuta a giorno del registro fondiario e alla rettiﬁca dei conﬁni giurisdizionali;
+c) le disposizioni attinenti alla tenuta a giorno del registro fondiario e alla rettifica dei confini giurisdizionali;
 d)
 le disposizioni che regolano i rapporti giuridici tra registro fondiario, raggruppamento terreni e
 misurazione ufficiale durante l’esecuzione del raggruppamento terreni e della misurazione ufficiale.
 TITOLO II
-Registro fondiario provvisorio
 
+Registro fondiario provvisorio
 CAPITOLO I
 Formazione
 Rapporti giuridici iscrivibili
@@ -120,7 +122,7 @@ Sanzioni
 3
 L’incaricato comunale od il geometra che dovesse venir meno alle prescrizioni del presente articolo, è
 passibile di una multa sino a fr. 1'000.--, da inﬂiggere dal Consiglio di Stato a norma della Legge di
-procedura per le contravvenzioni.2)
+procedura per le contravvenzioni.3)
 CAPITOLO III
 Registro dei pegni e dei pignoramenti immobiliari
 Iscrizioni nel registro
@@ -131,9 +133,10 @@ comprende un libro dei pegni e uno dei pignoramenti.
 2Il registro può essere tenuto in forma di fogli mobili.
 Vecchi registri
 Art. 15
-Il registro delle ipoteche preesistenti, all’entrata in vigore del CCS (1.1.1912), fa pure parte del
-registro fondiario provvisorio (articoli 22 e 23 Titolo finale CCS).
 
+Il registro delle ipoteche preesistenti, all’entrata in vigore del CCS (1.1.1912), fa pure parte del
+
+registro fondiario provvisorio (articoli 22 e 23 Titolo finale CCS).
 Cartelle ipotecarie e di rendita fondiaria
 Art. 16
 Per l’emissione di cartelle ipotecarie e di rendita fondiaria nominative, al portatore o intestate al
@@ -193,8 +196,8 @@ fondiario definitivo
 Art. 23
 Nei Comuni in possesso di una misurazione uﬃciale, si procede all’introduzione del registro
 fondiario definitivo, la quale ha luogo per Comune nell’ordine determinato dal Consiglio di Stato.
-Registro prodefinitivo
 
+Registro prodefinitivo
 1Il registro fondiario prodeﬁnitivo viene introdotto, in via eccezionale, utilizzando misurazioni
 Art. 24
 provvisorie riconosciute idonee dal Consiglio di Stato. Esso può estendersi anche alle zone soggette a
@@ -205,7 +208,6 @@ riguardi dei terzi in buona fede, ai sensi dell’articolo 46 del Titolo finale 
 Menzione
 3Tali eﬀetti giuridici non si estendono tuttavia alla delimitazione dei fondi. Di questa limitazione è fatta
 menzione nel registro fondiario.
-
 Intavolazione
 Art. 25
 Sono intavolati a norma del diritto federale (articolo 943 CCS) tutti i fondi rilevati con la
@@ -256,15 +258,14 @@ Il mancato riporto di un’iscrizione ipotecaria preesistente che fosse ancora a
 nel termine della grida non siano pervenute notiﬁche, non modiﬁca i rapporti di diritto civile tra creditore e
 debitore. Tuttavia, il proprietario del fondo gravato che non è personalmente debitore, è liberato da ogni
 responsabilità.
-Responsabilità dello Stato
 
+Responsabilità dello Stato
 1Lo Stato si rende garante nei confronti del creditore per ogni danno che dovesse risultare dal
 Art. 35
 mancato riporto del diritto di pegno.
 Il creditore può tuttavia avvalersi di questa garanzia soltanto se dimostra di avere, senza esito, tentato con
 tutti i mezzi legali di riscuotere il credito nei confronti del debitore.
 2Allo Stato spetta il diritto di rivalsa nei confronti del debitore.
-
 Bando
 Art. 36
 Per l’introduzione del registro fondiario deﬁnitivo o prodeﬁnitivo è pubblicato un bando per la
@@ -316,8 +317,8 @@ comunale ed al geometra competente per l’indicazione del blocco nell’estratt
 TITOLO VI
 Pubblicazione degli acquisti di proprietà fondiaria
 Pubblicazione dei dati del registro fondiario
-a) fattispecie
 
+a) fattispecie
 Art. 43
 Oltre agli acquisti per via successoria non vengono pubblicati:
 a) gli acquisti di fondi non costruiti con una superﬁcie inferiore a 100 mq. per i terreni in zona ediﬁcabile e
@@ -378,18 +379,18 @@ Art. 51
 La procedura è esente da tasse.
 TITOLO IX
 Spese, tasse, tariffe
-CAPITOLO I
 
+CAPITOLO I
 Spese d’introduzione, adeguamento e epurazione del registro fondiario definitivo
 o prodefinitivo e loro riparto
 Ripartizione
-1Le spese derivanti dalle operazioni previste dal titolo terzo - capitolo II - della presente legge,
+1
 Art. 52
-dedotto l’eventuale sussidio federale, sono ripartite fra lo Stato, i Comuni, i proprietari di fondi, di condotte e
-linee ferroviarie, nelle seguenti proporzioni:
-40 % a carico dello Stato
-40 % a carico del Comune
-20 % a carico dei proprietari
+Le spese derivanti dalle operazioni previste dal titolo terzo - capitolo II - della presente legge,
+dedotti eventuali sussidi, sono ripartite fra i Comuni e i proprietari di fondi, di condotte e linee ferroviarie,
+nelle seguenti proporzioni:
+60% a carico del Comune;
+40% a carico dei proprietari. 4)
 2Uguale riparto sarà applicato alle procedure di adeguamento del registro fondiario deﬁnitivo a seguito del
 nuovo riparto fondi o rinnovo della misurazione catastale.
 Art. 53
@@ -436,25 +437,35 @@ applicabili gli articoli 95 e seguenti della legge generale sul registro fondiar
 Entrata in vigore
 Art. 60
 La presente legge unitamente al suo allegato, ottenuta la necessaria approvazione dell’autorità
-3)
-federale e trascorsi i termini di referendum, viene pubblicata sul Bollettino uﬃciale delle leggi e degli atti
-esecutivi del Cantone Ticino ed entra immediatamente in vigore.4)
+federale5)e trascorsi i termini di referendum, viene pubblicata sul Bollettino uﬃciale delle leggi e degli atti
+esecutivi del Cantone Ticino ed entra immediatamente in vigore.6)
 
 Pubblicata nel BU 1998, 93.
 
 Note:
 1)
+Cpv. introdotto dalla L 27.9.2005; in vigore dal 1.7.2006 - BU 2005, 392.
+A partire dal 1° luglio 2006 tutte le iscrizioni riguardanti il Circolo del Ceresio sono eﬀettuate dall’uﬃcio dei
+registri del Distretto di Mendrisio - BU 2005, 393.
+2)
 
 Cpv. modificato dalla L 25.3.2002; in vigore dal 1.1.2003 - BU 2002, 128.
 
-2)
+3)
 
 Cpv. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 388.
 
-3)
+4)
+Cpv. modificato dalla L 27.9.2005; in vigore dal 1.1.2007 - BU 2005, 390.
+Per le procedure d’introduzione del registro fondiario ai sensi dell’articolo 52 iniziate entro il 31 dicembre
+2006 si applica il seguente riparto:
+40% a carico dello Stato
+40% a carico del Comune
+20% a carico dei proprietari - BU 2005, 390.
+5)
 
 Approvazione federale: 30 marzo 1998 - BU 1998, 102.
 
-4)
+6)
 
 Entrata in vigore: 7 aprile 1998 - BU 1998, 93.
