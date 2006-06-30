@@ -4,8 +4,8 @@ sr: "951.153"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/438"
 title: "Regolamento di organizzazione della Banca nazionale svizzera del 14 maggio 2004"
 lang: "it"
-version: "2004-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20040501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-438-20040501-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/438/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-438-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ della Banca nazionale svizzera
 
 951.153
 
-del 14 maggio 2004 (Stato 13 luglio 2004)
+del 14 maggio 2004 (Stato 27 giugno 2006)
 Approvato dal Consiglio federale il 23 giugno 2004
 
-Il Consiglio di banca della Banca nazionale svizzera,
+Il Consiglio di banca della Banca nazionale svizzera (Consiglio di banca),
 visto l’articolo 42 capoverso 2 lettera a della legge federale del 3 ottobre 20031
 sulla Banca nazionale (LBN),
 adotta il seguente regolamento:
@@ -47,6 +47,7 @@ Dipartimenti
 
 ambito di attività.
 2 Le unità organizzative dei Dipartimenti I e III sono in maggioranza alla sede di
+
 Zurigo e quelle del Dipartimento II in maggioranza alla sede di Berna.
 3 Ogni dipartimento è diretto da un membro della Direzione generale e il Dipartimento I dal presidente della Direzione generale.
 4 Ogni membro della Direzione generale ha un supplente. I membri della Direzione
@@ -69,15 +70,13 @@ Ambiti di attività
 1 L’ambito di attività del Dipartimento I comprende: gli affari internazionali, gli
 
 affari economici, gli affari giuridici e i servizi, il servizio del personale, la comunicazione.
-
 2 L’ambito di attività del Dipartimento II comprende: il numerario, le finanze e il
 
 controlling, la stabilità del sistema e la sorveglianza, la sicurezza.
-
 3 L’ambito di attività del Dipartimento III comprende: i mercati finanziari, la gestio-
 
-ne del portafoglio (asset management), la strategia di investimento e il controllo dei
-rischi (risk controlling), le attività bancarie, l’informatica.
+ne del portafoglio (asset management), la gestione dei rischi, le attività bancarie,
+l’informatica.2
 Art. 5
 
 Segreteria generale
@@ -102,31 +101,39 @@ Revisione interna
 dell’attività d’affari della BNS. Essa sottostà al presidente del Consiglio di banca.
 2 La revisione interna è aggregata amministrativamente al Dipartimento I.
 
-Art. 7
+Art. 73
 
-Succursali e rappresentanze
+Succursale e rappresentanze
 
 1 La BNS mantiene:
 
 a.
 
-succursali a Ginevra e Lugano;
+una succursale a Ginevra;
 
 b.
 
-rappresentanze a Basilea, Losanna, Lucerna e San Gallo.
+rappresentanze a Basilea, Losanna, Lucerna, Lugano e San Gallo.
 
-2 Le succursali della BNS provvedono all’approvvigionamento in numerario delle
+2 La
 
-rispettive regioni. Esse sottostanno al Dipartimento II.
+succursale della BNS provvede all’approvvigionamento in numerario della
+propria regione. Essa sottostà al Dipartimento II.
 
-3 Unitamente alle sedi e alle succursali, le rappresentanze della BNS osservano
+3 Unitamente alle sedi e alla succursale, le rappresentanze della BNS osservano
 
 l’andamento dell’economia nelle regioni rispettive e vi provvedono alla trasmissione
-delle informazioni. I pertinenti delegati alle relazioni economiche regionali delle
-sedi, delle succursali e delle rappresentanze sottostanno al Dipartimento I.
+delle informazioni. I competenti delegati alle relazioni economiche regionali sottostanno al Dipartimento I.
 
 2
+3
+
+2
+
+Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
+dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
+Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
+dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
 
 Banca nazionale svizzera. Regolamento di organizzazione
 
@@ -140,12 +147,12 @@ Costituzione
 1 La presidenza dell’Assemblea generale è esercitata dal presidente del Consiglio di
 
 banca o, in caso di impedimento, dal vicepresidente.
-
 2 L’Assemblea generale designa gli scrutatori con voto palese della maggioranza
 
 assoluta degli azionisti presenti. I membri del Consiglio di banca non possono essere
 designati come scrutatori.
 3 Il verbale dell’Assemblea generale è redatto dal segretario generale o, in caso di
+
 impedimento, da un supplente.
 4 È allestito un elenco delle presenze. Esso indica il numero degli azionisti presenti e
 
@@ -171,14 +178,12 @@ Quorum
 1 L’Assemblea generale è atta a deliberare se sono presenti almeno 30 azionisti che
 
 rappresentano insieme almeno 10 000 azioni.
-
 2 Se alla prima convocazione l’assemblea non raggiunge il quorum, deve essere
 
 convocata senza indugio una nuova Assemblea generale, che è atta a deliberare a
 prescindere dal numero di azionisti presenti e di azioni rappresentate. È fatto salvo il
 capoverso 3.
 3 Le proposte del Consiglio federale ai sensi dell’articolo 36 lettera f LBN (modifica
-
 della LBN o liquidazione della Banca nazionale) possono essere oggetto di decisione
 soltanto se almeno la metà di tutte le azioni è rappresentata.
 
@@ -193,33 +198,27 @@ BNS.
 2 Oltre ai compiti enumerati all’articolo 42 capoverso 2 LBN, al Consiglio di banca
 
 competono:
-
 a.
 
 l’approvazione di modifiche essenziali dell’organizzazione interna;
+
+b.
+
+l’adozione di regolamenti sul riconoscimento e la rappresentanza degli azionisti, sui consultori economici regionali, come pure sui rapporti di lavoro dei
+membri della Direzione generale e dei loro supplenti;
 3
 
 951.153
 
 Credito
 
-b.
-
-l’adozione di regolamenti sul riconoscimento e la rappresentanza degli azionisti, sui consultori economici regionali, come pure sui rapporti di lavoro dei
-membri della Direzione generale e dei loro supplenti;
-
-c.
-
-la valutazione del risk controlling e la sorveglianza della relativa attuazione;
-
+c.4 la valutazione della gestione dei rischi e la sorveglianza della relativa attuazione;
 d.
 
 la valutazione dei principi del processo di investimento e la sorveglianza della relativa osservanza;
 
-e.
-
-l’approvazione del processo di preventivazione, del preventivo globale annuo e dei rapporti di attingimento dal preventivo;
-
+e.5 l’approvazione del preventivo annuale della Banca, ritenuto che i nuovi progetti con costi unici di oltre 5 milioni di franchi rispettivamente costi ricorrenti di oltre 1 milione di franchi all’anno devono essere sottoposti con una
+richiesta separata, nonché il conteggio degli attingimenti dal preventivo;
 f.
 
 l’approvazione degli investimenti e delle spese amministrative unici non
@@ -252,15 +251,13 @@ direttoriale;
 
 l.
 
-le decisioni relative ai principi di politica del personale e l’approvazione
-delle condizioni generali di assunzione;
+le decisioni relative ai principi di politica del personale e l’approvazione delle condizioni generali di assunzione;
 
 m. lo scioglimento dei membri della Direzione generale e dei loro supplenti
 dall’obbligo del segreto di cui all’articolo 49 LBN;
 n.
 
-l’approvazione delle convenzioni in materia di distribuzione degli utili
-concluse con il Dipartimento federale delle finanze;
+l’approvazione delle convenzioni in materia di distribuzione degli utili concluse con il Dipartimento federale delle finanze;
 
 o.
 
@@ -276,32 +273,37 @@ Comitato di verifica
 1 Il Consiglio di banca istituisce un Comitato di verifica. Esso consta di almeno due
 
 membri del Consiglio di banca.
-
 2 Esso coadiuva il Consiglio di banca in materia di vigilanza sulla contabilità e di
 
 rendiconto finanziario, come pure di osservanza delle leggi e delle disposizioni di
 regolazione. Il Comitato valuta l’efficacia del sistema interno di controllo (SIC) e
-sorveglia l’attività della revisione interna ed esterna. I compiti del Comitato di
-verifica sono disciplinati da un apposito regolamento.
+4
+5
 
 4
 
+Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
+dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
+Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
+dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
+
 Banca nazionale svizzera. Regolamento di organizzazione
 
-Art. 12
-
 951.153
+
+sorveglia l’attività della revisione interna ed esterna. I compiti del Comitato di
+verifica sono disciplinati da un apposito regolamento.
+Art. 12
 
 Comitato dei rischi
 
 1 Il Consiglio di banca istituisce un Comitato dei rischi. Esso consta di almeno due
 
 membri del Consiglio di banca.
+2 Esso coadiuva il Consiglio di banca nella valutazione e sorveglianza della gestione
 
-2 Esso coadiuva il Consiglio di banca in materia di sorveglianza del management dei
-
-rischi e di processo di investimento. Il comitato dei rischi valuta il risk controlling. I
-compiti del Comitato dei rischi sono disciplinati da un apposito regolamento.
+dei rischi e del processo di investimento. I compiti del Comitato dei rischi sono
+disciplinati da un apposito regolamento.6
 Art. 13
 
 Comitato di rimunerazione
@@ -309,12 +311,11 @@ Comitato di rimunerazione
 1 Il Consiglio di banca istituisce un Comitato di rimunerazione. Esso consta di
 
 almeno tre membri del Consiglio di banca, fra i quali il suo presidente.
-
 2 Esso coadiuva il Consiglio di banca nella fissazione della politica salariale e di
 
 indennizzo della BNS e gli presenta proposte relativamente alla fissazione degli
 stipendi dei membri della Direzione generale e dei loro supplenti. A tale scopo esso
-si orienta sui principi dell’articolo 6a capoversi 1–6 della legge del 24 marzo 20002
+si orienta sui principi dell’articolo 6a capoversi 1–6 della legge del 24 marzo 20007
 sul personale federale. I compiti del Comitato di rimunerazione sono disciplinati da
 un apposito regolamento.
 Art. 14
@@ -332,16 +333,34 @@ Art. 15
 
 Diritto e obbligo di informazione
 
-1 La Direzione generale trasmette al Consiglio di banca le chiusure trimestrali a fine
+1 La Direzione generale trasmette al Consiglio di banca, unitamente ad un breve
 
-marzo, fine giugno e fine settembre, accompagnate da un breve commento, e a fine
-dicembre la chiusura annuale, unitamente al bilancio, al conto di risultato e all’allegato.
+commento, i risultati intermedi che sono pubblicati trimestralmente, come pure i
+valori di riferimento del risultato annuale.8
 2 Su richiesta del Consiglio di banca essa gli mette a disposizione tutti i documenti
 
 necessari all’adempimento del suo compito.
+
+6
+7
+8
+
+Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
+dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
+RS 172.220.1
+Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
+dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
+
+5
+
+951.153
+
+Credito
+
 3 Inoltre essa orienta regolarmente il Consiglio di banca sulla situazione economica,
 
-la politica monetaria, la stabilità del sistema finanziario e l’investimento degli attivi.
+sulla situazione sul fronte dei mercati finanziari, sulla politica monetaria, sulla
+stabilità del sistema finanziario e sull’investimento degli attivi.9
 Art. 16
 
 Sedute
@@ -351,31 +370,18 @@ Sedute
 essere convocato in seduta straordinaria dal presidente o su richiesta di almeno tre
 membri.
 2 È atto a deliberare se sono presenti almeno sei membri, compreso il presidente.
-
-2
-
-RS 172.220.1
-
-5
-
-951.153
-
-Credito
-
 3 Le decisioni sono prese alla maggioranza assoluta dei voti dei membri presenti; in
 
 caso di parità dei voti, quello del presidente conta doppio.
-
 4 I membri della Direzione generale partecipano di norma alle sedute del Consiglio
 
 di banca a titolo consultivo. Il Consiglio di banca può convocare specialisti alle
 deliberazioni.
-
 5 Nei casi urgenti le decisioni possono essere prese mediante conferenza telefonica o
+
 per via circolare. Tali decisioni sono prese alla maggioranza assoluta dei voti dei
 membri del Consiglio di banca. Esse devono essere iscritte nel verbale della seduta
 successiva.
-
 Art. 17
 
 Ordine del giorno e verbale
@@ -398,18 +404,25 @@ Compiti
 
 della BNS. Essa rappresenta la BNS nei confronti del pubblico e adempie l’obbligo
 di rendiconto di cui all’articolo 7 LBN.
-
 2 Oltre ai compiti enumerati all’articolo 46 capoverso 2 LBN, alla Direzione genera-
 
 le competono:
 
+9
+
 6
+
+Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
+dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
+
+Banca nazionale svizzera. Regolamento di organizzazione
+
+951.153
 
 a.
 
 l’esame preliminare degli affari sottoposti al Consiglio di banca, fatti salvi
-quelli che rientrano nell’ambito di competenza della Direzione generale
-allargata (art. 22 cpv. 2 lett. b–d);
+quelli che rientrano nell’ambito di competenza della Direzione generale allargata (art. 22 cpv. 2 lett. b–d);
 
 b.
 
@@ -436,10 +449,6 @@ g.
 
 l’emissione e il ritiro di tipi e di serie di banconote;
 
-Banca nazionale svizzera. Regolamento di organizzazione
-
-951.153
-
 h.
 
 la conclusione di convenzioni di prestazioni bancarie ai servizi della Confederazione;
@@ -458,17 +467,18 @@ Sedute
 presidente o il vicepresidente ne assumono la presidenza. Ogni membro può esigere
 la convocazione di sedute straordinarie.
 2 Gli affari che postulano una decisione devono essere oggetto di proposte scritte dei
+
 dipartimenti o della Segreteria generale prima della seduta.
 3 Il presidente del Consiglio di banca è autorizzato a partecipare a titolo consultivo
+
 alle sedute della Direzione generale; ne sono escluse le sedute alle quali sono elaborate e prese decisioni di politica monetaria.
 4 La Direzione generale è atta a deliberare se sono presenti almeno due suoi membri
 
 e il supplente del membro assente. Tutte le decisioni sono prese alla maggioranza
 dei voti.
-
 5 Nei casi urgenti le decisioni possono essere prese mediante conferenza telefonica o
-per via circolare. Tali decisioni devono essere iscritte nel verbale della seduta successiva.
 
+per via circolare. Tali decisioni devono essere iscritte nel verbale della seduta successiva.
 Art. 20
 
 Ordine del giorno e verbale
@@ -482,7 +492,14 @@ ulteriore, eccettuati i casi urgenti.
 da un supplente. Esso contiene il testo delle decisioni e, trattandosi di questioni
 importanti, anche la relativa motivazione.
 
+7
+
+951.153
+
+Credito
+
 3 Il verbale della Direzione generale è inviato anche al presidente del Consiglio di
+
 banca.
 
 Sezione 6: Direzione generale allargata
@@ -498,27 +515,25 @@ Compiti
 1 La Direzione generale allargata è responsabile della gestione operativa e aziendale
 
 della BNS.
-
-7
-
-951.153
-
-Credito
-
 2 Alla Direzione generale allargata competono i seguenti compiti:
 
 a.
 
 l’adozione di direttive interne;
 
-b.
+b.10
 
-l’adozione del piano pluriennale, compresa la pianificazione del personale;
+l’adozione dei progetti strategici e della pianificazione del personale;
 
-c.
+c.11 l’esame preliminare del preventivo annuale della Banca, ritenuto che i nuovi
+progetti con costi unici di oltre 5 milioni di franchi rispettivamente costi
+ricorrenti di oltre 1 milione di franchi all’anno devono essere sottoposti con
+una richiesta separata, nonché il conteggio degli attingimenti dal preventivo;
 
-l’esame preliminare del preventivo globale della banca e del conteggio degli
-attingimenti dal preventivo;
+10
+11
+
+8
 
 d.
 
@@ -550,6 +565,15 @@ i.
 
 lo scioglimento dei collaboratori dall’obbligo del segreto di cui all’articolo 49 LBN;
 
+Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
+dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
+Nuovo testo giusta il n. I della Dec. del Consiglio di banca del 31 mar. 2006, approvata
+dal CF il 16 giu. 2006 ed in vigore dal 1° lug. 2006 (RU 2006 2609).
+
+Banca nazionale svizzera. Regolamento di organizzazione
+
+951.153
+
 j.
 
 le decisioni relative a questioni organizzative di importanza interdipartimentale;
@@ -578,17 +602,11 @@ Sedute
 
 seduta della Direzione generale. Il presidente o il vicepresidente della Direzione
 generale ne assume la presidenza.
-
 2 Gli affari che postulano una decisione devono essere oggetto prima della seduta di
+
 proposte scritte dei dipartimenti o della Segreteria generale.
-
-8
-
-Banca nazionale svizzera. Regolamento di organizzazione
-
-951.153
-
 3 Il presidente del Consiglio di banca è autorizzato a partecipare a titolo consultivo
+
 alle sedute della Direzione generale allargata.
 4 La Direzione generale allargata è atta a deliberare se sono presenti almeno due
 
@@ -606,13 +624,17 @@ Ordine del giorno e verbale
 sione di proposte che non figurano all’ordine del giorno sia rinviata a una seduta
 ulteriore, eccettuati i casi urgenti.
 2 Il verbale delle sedute della Direzione generale allargata è redatto dal segretario
-
 generale o da un supplente. Esso contiene il testo delle decisioni e, trattandosi di
 questioni importanti, anche la relativa motivazione.
-3 Il
+3 Il verbale della Direzione generale allargata è inviato anche al presidente del
 
-verbale della Direzione generale allargata è inviato anche al presidente del
 Consiglio di banca.
+
+9
+
+951.153
+
+Credito
 
 Sezione 7: Altre disposizioni
 Art. 25
@@ -658,12 +680,7 @@ c.
 ai quali partecipa o è interessata una persona giuridica o una società della cui
 amministrazione o direzione fanno parte oppure sulla quale esercitano un influsso determinante come azionista o socio;
 
-9
-
-951.153
 d.
-
-Credito
 
 nei quali potrebbero essere prevenuti per altri motivi.
 
@@ -677,8 +694,8 @@ Disposizioni in merito alle dimissioni dal Consiglio di banca
 1 I membri del Consiglio di banca depongono il loro mandato al più tardi alla data
 
 dell’Assemblea generale ordinaria dell’anno in cui raggiungono i 70 anni di età.
-
 2 Se raggiungono prima di tale età la durata massima del mandato di 12 anni, essi lo
+
 depongono alla data dell’Assemblea generale ordinaria dell’anno in cui completano
 tale durata.
 3 Se ritengono che le condizioni legali della loro nomina non siano più adempiute, i
