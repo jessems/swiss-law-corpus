@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.11"
 title: "Gesetz über die kantonalen Schulen"
 lang: "de"
-version: "2005-02-26"
-source: "https://www.lexfind.ch/tolv/112719/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/112725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20879"
 format: "pdf"
 ---
@@ -32,10 +32,10 @@ d) Berufsvorbereitungsschule4)
 Für alle Belange, die in diesem Gesetz nicht geregelt sind, findet das
 Schulgesetz vom 27. September 19905) sinngemäss Anwendung.
 3
-Für die Berufsschulen gelten folgende Gesetze:
-a) Einführungsgesetz zum Bundesgesetz über die Berufsbildung6)
-b) Einführungsgesetz zum Bundesgesetz über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht7)
-c) …8)
+Für die Berufsfachschulen6) gelten folgende Gesetze:
+a) Einführungsgesetz zum Bundesgesetz über die Berufsbildung7)
+b) Einführungsgesetz zum Bundesgesetz über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht8)
+c) …9)
 GS 23, 727
 BGS 111.1
 3)
@@ -45,16 +45,18 @@ heute schulisches Brückenangebot
 5)
 BGS 412.11
 6)
-BGS 413.11
+Fassung gemäss Änderung vom 30. März 2006 (GS 28, 697); in Kraft am 1. Juli 2006.
 7)
-BGS 921.1
+BGS 413.11
 8)
+BGS 921.1
+9)
 Aufgehoben durch Spitalgesetz vom 29. Okt. 1998 (GS 26, 283).
 1)
 2)
 
 1
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.11
 § 21)
@@ -149,7 +151,7 @@ Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 481); in Kraft am 1. Aug. 19
 2)
 
 3
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.11
 §9
@@ -195,7 +197,7 @@ nicht verletzen und sollen nicht im Affekt vollzogen werden.
 
 4
 
-Fassung gemäss § 5 Bst. e) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+Fassung gemäss § 5 Bst. e DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 
 414.11
 3
@@ -228,7 +230,7 @@ Anstellung der Lehrer
 Der Unterricht wird von Hauptlehrern, Lehrbeauftragten und Stellvertretern erteilt.
 2
 Hauptlehrer und Lehrbeauftragte werden auf Antrag der Schulkommission von der Direktion für Bildung und Kultur2) beziehungsweise der Volkswirtschaftsdirektion angestellt.3) Die Anstellung von Stellvertretern ist Sache
-des Rektorates. Im übrigen gelten die Bestimmungen über die Anstellung der
+des Rektorates. Im Übrigen gelten die Bestimmungen über die Anstellung der
 Lehrer im Staatspersonalgesetz4).
 3
 Der Regierungsrat legt die Voraussetzungen für die Lehrtätigkeit und das
@@ -238,7 +240,7 @@ die besondere Funktionen ausüben.
 Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 481); in Kraft am 1. Aug. 1997. Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
 Fassung gemäss Änderung vom 22. Dez. 1998 (GS 26, 191).
 3)
-Fassung gemäss § 2 Abs. 1 Bst. b) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+Fassung gemäss § 2 Abs. 1 Bst. b DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 4)
 BGS 154.21
 1)
@@ -246,7 +248,7 @@ BGS 154.21
 2)
 
 5
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.11
 § 15
@@ -287,7 +289,7 @@ Ziel ist die Hochschulreife.
 
 6
 
-Fassung gemäss § 5 Bst. f) DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
+Fassung gemäss § 5 Bst. f DelV vom 23. Nov. 1999 (GS 26, 471); in Kraft am 1. Jan. 2000.
 Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 481); in Kraft am 1. Aug. 1997. Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
 
 414.11
@@ -322,8 +324,8 @@ Aufgabe
 1
 Die Handelsmittelschule vermittelt Kenntnisse des kaufmännischen Berufs und eine breite Allgemeinbildung.
 2
-Sie befähigt die Schüler, in Unternehmungen oder in der Verwaltung eine
-qualifizierte kaufmännische Tätigkeit auszuüben.
+Sie befähigt die Schüler, in Unternehmungen oder in der Verwaltung
+eine qualifizierte kaufmännische Tätigkeit auszuüben.
 3
 Sie schafft zudem die schulischen Grundlagen für den prüfungsfreien
 Eintritt in eine höhere Wirtschafts- und Verwaltungsschule bzw. Fachhochschule.
@@ -334,7 +336,7 @@ BGS 411.3
 Fassung gemäss Änderung vom 31. Okt. 1996 (GS 25, 481); in Kraft am 1. Aug. 1997. Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
 
 7
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.11
 § 211)
@@ -418,7 +420,7 @@ Die Schule schliesst an die dritte Sekundar- oder Realklasse an.
 Sie dauert zwei Semester.
 3
 Sie kann in Leistungsklassen geführt werden.
-Fassung gemäss Änderung vom 16. Dez. 2004 GS 28, 279); in Kraft am 26. Febr. 2005.
+Fassung gemäss Änderung vom 16. Dez. 2004 (GS 28, 279); in Kraft am 26. Febr. 2005.
 BGS 414.22
 3)
 Aufgehoben durch Änderung vom 16. Dez. 2004 (GS 28, 279).
@@ -429,7 +431,7 @@ Brückenangebot.
 2)
 
 9
-1. 8. 2005 - 29
+2. A. – 1. 1. 2007 – 0
 
 414.11
 § 301)
@@ -442,7 +444,7 @@ Schlussbestimmungen3)
 Strafbestimmungen
 1
 Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden,
-wird mit Haft oder Busse gemäss § 8 des Polizeistrafgesetzes4) bestraft:
+wird mit Busse gemäss § 8 des Polizeistrafgesetzes4) bestraft:
 a) wer ein Kind an der Erfüllung der Schulpflicht oder ausserhalb der Schulpflicht am regelmässigen Schulbesuch hindert;
 b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig nicht
 zum Schulbesuch oder zur Befolgung von Anordnungen der Schulbehörden anhält;
