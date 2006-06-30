@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.1"
 title: "Gesetz über die öffentlichen Gaststätten und den Tanz"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/27165/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/27167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5879"
 format: "pdf"
 ---
@@ -49,13 +49,17 @@ Etablissements publics et danse – L
 
 a) le service ou la vente au public, contre rémunération, de mets et de
 boissons à consommer sur place ;
+abis)l'exercice à titre professionnel de l'activité de traiteur ;
 b) l’hébergement d’hôtes en la forme commerciale ;
 c) la mise à disposition, contre rémunération, d’emplacements pour
 camper ;
 d) l’organisation de toute danse ouverte au public.
 Art. 3
+
 b) Activités non soumises à la loi
+
 1 Ne sont pas soumis à la présente loi :
+
 a) l’hébergement, la vente et le service de mets et de boissons par les
 hôpitaux, les homes pour personnes âgées et autres établissements
 analogues pour la couverture de leurs propres besoins ;
@@ -71,16 +75,17 @@ d) la vente, le service de mets et de boissons dans les réfectoires d’usine,
 les cantines de chantiers et autres locaux analogues, pour autant que
 l’accès à ces endroits soit réservé au personnel des entreprises
 concernées et que le commerce des boissons ne soit pas exploité dans
-un but lucratif.
+un but lucratif ;
+e) la vente de mets et de boissons à emporter.
 2 Sont en outre réservées les dispositions de la législation fédérale.
 CHAPITRE 2
 Organes d’application
 Art. 4
 Conseil d’Etat
-1 Le
-Conseil d’Etat exerce la haute surveillance
+Le Conseil d’Etat exerce la haute surveillance
 d’établissements publics et de danse.
 2 Il édicte les dispositions d’exécution de la présente loi.
+1
 
 en
 
@@ -99,7 +104,8 @@ Direction) veille à l’application de la présente loi et de ses dispositions
 d’exécution.
 2 Elle a notamment les attributions suivantes :
 a) elle octroie et retire les patentes, à l’exclusion des patentes K ;
-b) ...
+b) elle prononce la fermeture d’un établissement public en l’absence de
+patente ;
 c) ...
 d) ...
 e) elle fixe la taxe d’exploitation des patentes, à l’exclusion des patentes
@@ -128,12 +134,13 @@ b) autoriser et refuser l’inscription au cours professionnel ;
 c) délivrer les attestations relatives à la durée de l'exercice effectif, dans
 le canton, des activités relevant du champ d'application de la présente
 loi.
-3 Il exerce les tâches que le règlement d’exécution lui attribue.
 3
 
 Etablissements publics et danse – L
 
 952.1
+
+3 Il exerce les tâches que le règlement d’exécution lui attribue.
 
 Art. 7
 Police cantonale
@@ -169,8 +176,6 @@ Art. 12
 Commission des examens professionnels
 1 La Commission des examens professionnels des cafetiers-restaurateurs
 est composée de cinq membres, dont un représentant de la Direction et
-trois représentants désignés sur la proposition des milieux professionnels
-intéressés.
 
 4
 
@@ -178,8 +183,9 @@ Etablissements publics et danse – L
 
 952.1
 
+trois représentants désignés sur la proposition des milieux professionnels
+intéressés.
 2 Les membres sont nommés pour une période administrative de quatre
-
 ans.
 3 La présidence et le secrétariat sont assumés par la Direction.
 4 La Commission est chargée d’organiser les sessions d’examens et d’en
@@ -200,40 +206,47 @@ CHAPITRE PREMIER
 Principe et types de patente
 Art. 14
 En général
-Toute personne exerçant une activité énumérée à l’article 2 let. a, b ou c
-doit être au bénéfice de l’une des patentes suivantes :
+Toute personne exerçant une activité énumérée à l’article 2 let. a, abis, b ou
+c doit être au bénéfice de l’une des patentes suivantes :
 A Patente d’hôtellerie;
 B Patente d’établissement avec alcool ;
 C Patente d’établissement sans alcool ;
 D Patente de dancing ou de cabaret;
 E Patente complémentaire de bar d’hôtel ;
 F Patente de restaurant de nuit;
-G Patente d’établissement dépendant d’un commerce d’alimentation;
-
 5
 
 Etablissements publics et danse – L
 
+G
+H
+I
+K
+T
+
 952.1
 
-H Patente spéciale ;
-I Patente d’établissement parahôtelier ;
-K Patente de courte durée.
+Patente d’établissement dépendant d’un commerce d’alimentation;
+Patente spéciale ;
+Patente d’établissement parahôtelier ;
+Patente de courte durée ;
+Patente de traiteur.
+
 Art. 15
 Patente A
 1 La patente A donne le droit de loger des hôtes, de servir des mets et des
-boissons à consommer sur place ainsi que de les vendre à l’emporter.
+boissons à consommer sur place ainsi que de les vendre à emporter.
 2 ...
 Art. 16
 Patente B
 La patente B donne le droit de servir des boissons à consommer sur place
-ainsi que de les vendre à l’emporter. Pour les établissements avec
+ainsi que de les vendre à emporter. Pour les établissements avec
 restauration, elle donne en outre le droit de servir des mets à consommer
-sur place ainsi que de les vendre à l’emporter.
+sur place ainsi que de les vendre à emporter.
 Art. 17
 Patente C
 La patente C donne le droit de servir des mets et des boissons sans alcool à
-consommer sur place ainsi que de les vendre à l’emporter.
+consommer sur place ainsi que de les vendre à emporter.
 Art. 18
 Patente D
 La patente D de dancing ou de cabaret donne le droit de servir des mets et
@@ -251,8 +264,7 @@ sans qu’il ait le nombre minimal de lits.
 Art. 20
 Patente F
 1 La patente F de restaurant de nuit donne le droit de servir des mets et des
-boissons à consommer sur place ainsi que de les vendre à l’emporter.
-
+boissons à consommer sur place ainsi que de les vendre à emporter.
 6
 
 Etablissements publics et danse – L
@@ -264,19 +276,26 @@ Etablissements publics et danse – L
 le territoire du canton, quatre patentes de ce type peuvent être
 octroyées, dont une est réservée exclusivement et à des conditions
 particulières à l’exploitation d’un casino.
+
 Art. 21
+
 Patente G
-La patente G donne, dans un cadre restreint, le droit de servir pour la
+
+1 La patente G donne, dans un cadre restreint, le droit de servir pour la
+
 consommation sur place les mets et les boissons qu’un commerce
-permanent de denrées alimentaires vend principalement à l’emporter.
+permanent de denrées alimentaires vend principalement à emporter.
+2 Elle ne donne pas le droit d’exercer des activités ambulantes consistant à
+vendre des mets et des boissons à l’aide d’une installation non fixe ou
+temporaire.
 Art. 22
 Patente H
-1 La patente H donne le droit de servir, accessoirement à une activité
+patente H donne le droit de servir, accessoirement à une activité
 sportive, culturelle ou sociale non permanente ou saisonnière, des mets et
 des boissons à consommer sur place ainsi qu’exceptionnellement celui de
-les vendre à l’emporter.
+les vendre à emporter.
 2 Une patente H peut notamment être obtenue pour :
-a) les buvettes de cinémas ou de théâtres ;
+a) les buvettes de cinémas, de théâtres ou de salles de concert ;
 b) les buvettes des terrains et salles de sport ainsi que des piscines ;
 c) les buvettes des sociétés de remontées mécaniques et les chalets
 d’alpage ;
@@ -285,6 +304,8 @@ d’établissements analogues ;
 e) les colonies étrangères, dans la mesure où l’effectif de la communauté
 l’exige.
 3 Le règlement d’exécution fixe les autres conditions d’exploitation.
+1 La
+
 Art. 23
 Patente I
 1 La patente I donne le droit d’exploiter un établissement d’hébergement
@@ -293,18 +314,25 @@ caravanes, de pavillons ou logement rural permettant de loger plus de cinq
 personnes.
 2 Elle peut en outre donner le droit de servir des mets et des boissons à
 consommer sur place aux conditions fixées par le règlement d’exécution.
-Art. 24
-Patente K
-La patente K est délivrée pour une manifestation temporaire telle qu’un
-comptoir, une kermesse, un rassemblement, une fête sportive, populaire ou
-champêtre. Elle confère les droits et obligations définis dans les grandes
-lignes par le règlement d’exécution.
+
 7
 
 Etablissements publics et danse – L
 
 952.1
 
+Art. 24
+Patente K
+La patente K est délivrée pour une manifestation temporaire telle qu’un
+comptoir, une kermesse, un rassemblement, une fête sportive, populaire ou
+champêtre. Elle confère les droits et obligations définis dans les grandes
+lignes par le règlement d’exécution.
+Art. 24a Patente T
+La patente T donne le droit d'organiser des repas en faveur de tiers, au
+domicile de ces derniers ou dans d'autres lieux, en leur fournissant des
+prestations équivalant à celles d'un cafetier-restaurateur, consistant
+notamment en la préparation, la livraison et le service de mets et de
+boissons.
 CHAPITRE 2
 Conditions d’octroi et de retrait de la patente
 SECTION PREMIÈRE :
@@ -327,10 +355,16 @@ accordée à un gérant responsable.
 Art. 27
 Conditions personnelles
 1 La patente est accordée à la personne qui :
-a) est de nationalité suisse, ressortissante d'un Etat membre de l'Union
-européenne ou de l'Association européenne de libre-échange ou, pour
-les ressortissants d'autres Etats étrangers, titulaire d'un permis
-d'établissement ;
+a) est de nationalité suisse, ressortissante d’un Etat membre de l’Union
+européenne ou de l’Association européenne de libre-échange ou, pour
+8
+
+Etablissements publics et danse – L
+
+952.1
+
+les ressortissants d’autres Etats étrangers, titulaire d’une autorisation de
+séjour ;
 b) ...
 c) a l’exercice des droits civils ;
 d) ne fait pas l’objet d’un acte de défaut de biens ;
@@ -340,13 +374,6 @@ présente loi et aux prescriptions en matière de sécurité sociale, de droit
 du travail et de police des étrangers.
 2 La condition énumérée à l’alinéa 1 let. e doit également être remplie par
 le conjoint de l’exploitant et les autres personnes faisant ménage commun
-
-8
-
-Etablissements publics et danse – L
-
-952.1
-
 avec lui, dans la mesure où ils sont appelés à exercer des responsabilités
 dans l’exploitation de l’établissement.
 Art. 28
@@ -355,21 +382,31 @@ Art. 28
 Etablissement en construction ou en transformation
 
 Art. 29
+
 Nombre de patentes
+
 1 Une personne ne peut obtenir qu’une patente.
 2 Toutefois, elle peut en obtenir plusieurs si les établissements qu’elle
 exploite se situent dans le même immeuble ou forment une unité
 commerciale.
+
 Art. 30
 Durée des patentes
 1 La durée des patentes est de :
 a) cinq ans pour les patentes A, B, C, D, E, F et I ;
-b) un à trois ans pour les patentes G et H ;
+b) un à trois ans pour les patentes G, H et T ;
 c) un à vingt jours pour la patente K.
 2 La durée des patentes peut être réduite si des raisons particulières
 l’exigent.
 3 Les patentes sont renouvelées d’office, à l’exception de la patente K, aux
 conditions fixées par le règlement d’exécution.
+
+9
+
+Etablissements publics et danse – L
+
+952.1
+
 SECTION II :
 Connaissances professionnelles
 Art. 31
@@ -380,17 +417,13 @@ exploitant d’établissement public.
 2 Les personnes qui désirent obtenir une patente H ou I ne doivent être au
 bénéfice d’un tel certificat que dans les cas prévus par le règlement
 d’exécution.
+3 Les personnes qui désirent obtenir une patente G ou T doivent être au
+bénéfice d’un document attestant qu’elles ont suivi une formation dont le
+contenu est déterminé par le règlement d’exécution.
 Art. 32
 Cours et examens d'aptitude
 1 L'obtention du certificat de capacité est subordonnée à la réussite d'un
 examen destiné à vérifier que les candidats à l'exploitation d'un
-
-9
-
-Etablissements publics et danse – L
-
-952.1
-
 établissement possèdent les connaissances nécessaires au regard des buts
 poursuivis par la loi.
 2 Le candidat à l'examen doit avoir suivi le cours professionnel organisé
@@ -413,6 +446,13 @@ nécessaire, fixé par l’autorité, pour obtenir ce certificat.
 le titulaire de la patente cesse son activité d’exploitant.
 3 ...
 4 ...
+
+10
+
+Etablissements publics et danse – L
+
+952.1
+
 Art. 35
 Validité du certificat
 1 Le certificat de capacité n’est plus valable si son titulaire n’a pas exploité
@@ -428,25 +468,28 @@ Art. 36
 et d’hygiène prévues par la législation spéciale en matière de police des
 constructions, de police du feu et de police de santé. Les dispositions en
 matière de protection de l’environnement demeurent réservées.
-
-10
-
-Etablissements publics et danse – L
-
-952.1
-
-2
-
-Dans la mesure du possible, l’exploitant d’un établissement met à
+2 Dans la mesure du possible, l’exploitant d’un établissement met à
 disposition des tables pour fumeurs et pour non-fumeurs. Les tables pour
 non-fumeurs doivent être clairement désignées.
 3 Le règlement d’exécution fixe les conditions particulières que doit
 remplir en outre chaque exploitation selon le type de patente auquel elle est
 soumise.
+4 La terrasse d’un établissement public, aménagée sur le domaine public ou
+privé, est englobée dans l’examen de la demande de patente. Les
+dispositions de la législation sur le domaine public ainsi que celles de la
+législation sur l’aménagement du territoire et les constructions sont en
+outre réservées.
 SECTION IV :
 Clause du besoin
 Art. 37
 ...
+
+11
+
+Etablissements publics et danse – L
+
+952.1
+
 SECTION V :
 Retrait de la patente
 Art. 38
@@ -470,15 +513,7 @@ Art. 40
 Nouvelle demande de patente
 1 En cas de retrait de patente, un délai de trois à cinq ans est fixé durant
 lequel l’exploitant ne peut présenter une nouvelle demande de patente.
-
-11
-
-952.1
-
-Etablissements publics et danse – L
-
 2 Ce délai court dès le jour où la décision de retrait est devenue exécutoire.
-
 CHAPITRE 3
 Taxes et émoluments
 Art. 41
@@ -489,6 +524,13 @@ b) une taxe d’exploitation ;
 c) un émolument en cas de renouvellement.
 2 Le Conseil d’Etat fixe le tarif des émoluments perçus pour les décisions
 prises en application de la présente loi.
+
+12
+
+952.1
+
+Etablissements publics et danse – L
+
 Art. 42
 Taxe d’exploitation
 1 La taxe d’exploitation est fixée selon la nature, le chiffre d’affaires et la
@@ -502,7 +544,7 @@ Fr.
 
 Fr.
 
-a) patentes A, B, E, G, H, I
+a) patentes A, B, E, G, H, I, T
 100.–
 4000.–
 b) patentes C
@@ -524,13 +566,6 @@ personnel des établissements publics, pour autant que les cours de
 perfectionnements soient donnés;
 b) 40 % au Fonds d’équipement touristique;
 c) le solde à l’Etat.
-
-12
-
-Etablissements publics et danse – L
-
-952.1
-
 Art. 43
 Débiteur
 La taxe d’exploitation ainsi que les émoluments d’octroi et de
@@ -543,6 +578,12 @@ dont relèvent les impôts directs 1) en matière de perception des créances
 fiscales.
 1) Actuellement : Direction des finances.
 
+13
+
+Etablissements publics et danse – L
+
+952.1
+
 CHAPITRE 4
 Exploitation
 Art. 45
@@ -553,6 +594,9 @@ le public en erreur sur la catégorie à laquelle appartient l’établissement.
 approbation.
 3 Les prescriptions spéciales applicables aux raisons de commerce
 demeurent réservées.
+4 Une activité temporaire ou une manifestation ne peut en aucun cas
+prendre pour dénomination le nom d'une boisson alcoolisée distillée ou la
+marque d'une boisson alcoolisée.
 Art. 46
 
 Heures d’ouverture et de fermeture
@@ -569,21 +613,22 @@ peuvent être ouverts de 14 heures à 4 heures du matin.
 être ouverts de 11 heures à 6 heures du matin.
 7 Les établissement bénéficiant de la patente G ne peuvent être exploités
 qu’aux heures d’ouverture du commerce d’alimentation dont ils dépendent.
-
-13
-
-Etablissements publics et danse – L
-
-952.1
-
 8 Pour les patentes H, l’horaire est fixé par le règlement d’exécution.
-
 Art. 46a abis) Horaire exceptionnel
 1 A l’occasion de manifestations de caractère national, la Direction peut
 fixer un horaire d’ouverture exceptionnel des établissements publics, en
 tenant compte notamment des régions et des catégories d’établissements
 concernées.
-2 Dans le cadre des autorisations temporaires qu’elle accorde, le préfet
+
+14
+
+Etablissements publics et danse – L
+
+952.1
+
+2 Dans
+
+le cadre des autorisations temporaires qu’elle accorde, le préfet
 bénéficie de la même compétence pour les manifestations d’intérêt
 cantonal ou régional.
 Art. 47
@@ -608,26 +653,30 @@ de la prolongation et fixé par le règlement d’exécution.
 autorisations de prolongation exemptes d’émolument.
 Art. 49
 d) Ouverture nocturne
-1 Le préfet peut, sur requête, autoriser l’ouverture d’un établissement
+Le préfet peut, sur requête, autoriser l’ouverture d’un établissement
 public soumis à la patente A, B ou C jusqu’à 3 heures du matin le samedi
 et le dimanche aux conditions fixées par le règlement.
 2 Il consulte au préalable la Direction, la commune concernée ainsi que le
 Service de l’environnement.
-
-14
-
-Etablissements publics et danse – L
-
-952.1
+1
 
 Art. 49bis Utilisation des locaux
 Les locaux d’un établissement public ne peuvent être exploités que durant
 les heures d’ouverture autorisées.
 Art. 50
 Ordre et tranquillité publics
-1 L’exploitant est responsable du maintien de l’ordre dans son
+L’exploitant est responsable du maintien de l’ordre dans son
 établissement ; en cas de nécessité, il fait appel à la police.
+1
+
+15
+
+Etablissements publics et danse – L
+
+952.1
+
 2 Il prend toutes les mesures nécessaires pour que l’exploitation de son
+
 établissement n’incommode pas le voisinage.
 3 Si les circonstances l’exigent, des charges tendant à sauvegarder l’intérêt
 public doivent lui être imposées.
@@ -655,8 +704,15 @@ a) aux personnes manifestement prises de boisson ;
 b) aux jeunes gens de moins de 16 ans révolus ;
 c) aux jeunes gens de moins de 18 ans révolus, s’il s’agit de boissons
 distillées.
+Art. 53a
 
-15
+Interdiction des jeux et des concours
+liés à l’alcool
+La mise sur pied de concours et de jeux destinés à favoriser la
+consommation d’alcool est interdite, à l'exception des concours de
+dégustation.
+
+16
 
 Etablissements publics et danse – L
 
@@ -679,7 +735,8 @@ patente D ou E.
 manifestation est organisée dans un établissement public spécialement à
 l’intention d’adolescents, le préfet peut abaisser ou même supprimer les
 limites d’âge fixées aux alinéas 1 et 2 et, au besoin, assortir sa décision de
-conditions et de charges.
+conditions et de charges. A l’inverse, lors d’événements particuliers, il est
+habilité à élever cette limite.
 Art. 56
 Jeux
 1 Les jeux comprenant un gain sont interdits dans les établissements
@@ -692,13 +749,17 @@ hôtes.
 2 Les prescriptions fédérales destinées à protéger le public contre les
 nuisances sonores sont applicables.
 Art. 58
+
 Lumière laser
+
 1 L’utilisation de la lumière laser est soumise à l’autorisation préalable de
+
 la Direction.
 2 Les conditions particulières fixées par la législation fédérale et destinées
+
 à offrir au public des garanties suffisantes de protection sont applicables.
 
-16
+17
 
 Etablissements publics et danse – L
 
@@ -719,9 +780,12 @@ l’Union fribourgeoise du tourisme.
 TITRE III
 Danse
 Art. 61
+
 Champ d’application
+
 1 Les dispositions qui suivent s’appliquent à toute danse publique.
 2 La danse publique est celle qui est ouverte à un cercle non restreint de
+
 personnes.
 Art. 62
 Principe
@@ -731,7 +795,7 @@ association peuvent organiser la danse publique.
 d’octroi sont fixées par le règlement d’exécution.
 Art. 63
 Emplacements destinés à la danse
-1 Le permis de danse permet d’organiser la danse publique dans un
+Le permis de danse permet d’organiser la danse publique dans un
 établissement public, dans ses dépendances, dans d’autres locaux
 appropriés ou en plein air.
 2 Si la danse n’a pas lieu dans les locaux d’un établissement public, un
@@ -739,8 +803,9 @@ permis ne peut être accordé qu’à la condition que des installations
 sanitaires suffisantes soient à disposition.
 3 Le règlement d’exécution fixe les conditions d’hygiène et de sécurité que
 l’organisateur doit respecter.
+1
 
-17
+18
 
 Etablissements publics et danse – L
 
@@ -787,7 +852,7 @@ Niveau sonore
 1 L’organisateur d’une danse doit prendre les mesures propres à protéger
 l’ouïe des participants.
 
-18
+19
 
 Etablissements publics et danse – L
 
@@ -797,20 +862,26 @@ Etablissements publics et danse – L
 
 Les prescriptions fédérales destinées à protéger le public contre les
 nuisances sonores sont applicables.
-
 Art. 70
+
 Lumière laser
+
 1 L’utilisation de la lumière laser est soumise à l’autorisation préalable de
+
 la Direction.
 2 Les conditions particulières fixées par la législation fédérale et destinées
+
 à offrir au public des garanties suffisantes de protection sont applicables.
 TITRE IV
 Dispositions pénales, transitoires et finales
 CHAPITRE PREMIER
 Dispositions pénales
 Art. 71
+
 Sanctions pénales
+
 1 Est puni d’une amende jusqu’à 2000 francs, ou jusqu’à 5000 francs en
+
 cas de récidive dans les deux ans à compter du moment de l’infraction :
 a) l’exploitant ou l’organisateur qui exerce une activité énumérée à
 l’article 2 de la présente loi sans être au bénéfice de la patente ou du
@@ -829,7 +900,7 @@ d’une danse publique ;
 b) le mineur qui contrevient aux dispositions des articles 55 et 68 de la
 présente loi.
 
-19
+20
 
 Etablissements publics et danse – L
 
@@ -871,7 +942,7 @@ La loi du 21 novembre 1972 sur les établissements publics, la danse et le
 commerce des boissons est modifié comme suit :
 ...
 
-20
+21
 
 Etablissements publics et danse – L
 
@@ -883,4 +954,4 @@ Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fi
 date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er janvier 1993 (ACE 10.2.1992).
 
-21
+22
