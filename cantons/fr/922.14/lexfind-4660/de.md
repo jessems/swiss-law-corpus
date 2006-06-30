@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Reglement über die Ausübung der Jagd"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/20242/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/20243/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4660"
 format: "pdf"
 ---
@@ -86,18 +86,30 @@ von 7.30 Uhr bis 18.00 Uhr
 von 7.30 Uhr bis 18.00 Uhr
 – im Februar:
 von 7.00 Uhr bis 18.30 Uhr.
-2 ...
-3 ...
-
+2 Bei genügender Sicht ist die Schussabgabe auf die Wildschweine im
+Flachland innerhalb folgender Tageszeiten gestattet:
+– im September:
+von 6.30 Uhr bis 20.30 Uhr (Sommerzeit)
 2
 
 Ausübung der Jagd – R
 
+–
+–
+
 922.14
 
-4 Ausserhalb der in diesem Artikel aufgeführten Zeiten müssen die Waffen
+im Oktober:
 
+von 7.00 Uhr bis 20.00 Uhr (Sommerzeit)
+von 6.00 Uhr bis 19.00 Uhr (Winterzeit)
+in den übrigen Monaten: innerhalb der Tageszeiten nach Absatz 1
+dieses Artikels.
+
+3 ...
+4 Ausserhalb der in diesem Artikel aufgeführten Zeiten müssen die Waffen
 entladen sein.
+
 Art. 5
 c) Tragen von Waffen ausserhalb der Jagdsaison
 Es ist gestattet, sich mit ungeladener Waffe am Vortag der Jagderöffnung
@@ -128,12 +140,6 @@ Eigentümer habe seine Zustimmung erteilt;
 b) in den öffentlichen Häfen und auf den Seen in einer Entfernung von
 weniger als 200 m von Häfen und Schiffslandestegen, die eine
 öffentliche Verbindung gewährleisten.
-3 Die Jagd auf Wasservögel vom Ufer aus und auf gefrorenen Seen und
-Weihern ist verboten, sobald mehr als die Hälfte der Fläche gefroren ist.
-Art. 7
-b) Durchquerung von Gebieten, in denen die Jagd verboten ist
-Bei der Jagdausübung dürfen die Personen, die sich aktiv an der Jagd
-beteiligen, die in Artikel 6 Abs. 1 Bst. a, b und c dieses Reglements
 
 3
 
@@ -141,6 +147,13 @@ Ausübung der Jagd – R
 
 922.14
 
+3 Die Jagd auf Wasservögel vom Ufer aus und auf gefrorenen Seen und
+
+Weihern ist verboten, sobald mehr als die Hälfte der Fläche gefroren ist.
+Art. 7
+b) Durchquerung von Gebieten, in denen die Jagd verboten ist
+Bei der Jagdausübung dürfen die Personen, die sich aktiv an der Jagd
+beteiligen, die in Artikel 6 Abs. 1 Bst. a, b und c dieses Reglements
 aufgeführten Gebiete, in denen die Jagd verboten ist, nur durchqueren,
 wenn es keinen kürzeren Weg gibt, und unter folgenden Bedingungen:
 a) Die Personen dürfen die Strassen und Wege nicht verlassen.
@@ -158,10 +171,10 @@ Fangschuss zu geben.
 Art. 9
 Jagd im Gebirge und im Flachland
 1 Es ist verboten, am gleichen Tag im Gebirge und im Flachland zu jagen.
-2 Während der Jagdsaison im Gebirge muss jeder Jäger jedes Mal, wenn er
-sich im Jagdgebiet befindet und jagt, das Datum und die Buchstaben A (für
-das Jagen im Gebirge) oder B (für das Jagen im Flachland) in der dafür
-vorgesehenen Kolonne seines Kontrollheftes eintragen.
+2 Während der Jagdsaison auf die Gämse muss jeder Jäger jedes Mal, wenn
+er sich im Jagdgebiet befindet und jagt, das Datum und die Buchstaben A
+(für das Jagen im Gebirge) oder B (für das Jagen im Flachland) in der
+dafür vorgesehenen Kolonne seines Kontrollheftes eintragen.
 Art. 10
 Schussdistanz
 Die Schussdistanz beträgt höchstens:
@@ -173,6 +186,13 @@ Waffenproben
 Jagdwaffen dürfen nur auf den vom eidgenössischen Schiessoffizier
 anerkannten Schiessplätzen und unter Vorbehalt der Zustimmung der
 Verantwortlichen dieser Plätze und der Grundeigentümer erprobt werden.
+
+4
+
+Ausübung der Jagd – R
+
+922.14
+
 Art. 12
 
 Transportmittel (Art. 24 JaG)
@@ -181,12 +201,6 @@ a) Allgemeines
 aus dem Jagdgebiet, für die eigentliche Jagdausübung und für den
 Transport der erlegten Tiere ist ausserhalb der öffentlichen Verkehrswege
 verboten. Dieses Verbot gilt auch für die Eigentümer auf ihrem eigenen
-4
-
-Ausübung der Jagd – R
-
-922.14
-
 Land und für die von ihnen ermächtigten Dritten, sofern sie sich aktiv an
 der Jagd beteiligen oder erlegte Tiere transportieren.
 2 Die für den Transport von Jägern und erlegten Tieren verwendeten
@@ -220,24 +234,18 @@ erlegten Tieren ist verboten.
 Art. 16
 e) Luftseilbahnen
 Das Schiessen von einer Luftseilbahn aus ist verboten.
-Art. 17
-
-f) Wasserfahrzeuge
-
-1 Nur die Inhaber eines Patentes für die Jagd vom Boot aus dürfen ein
-
-Wasserfahrzeug (Boot, Floss oder anderes schwimmendes Gerät)
-verwenden, um zu jagen und zu schiessen.
-
 5
 
 Ausübung der Jagd – R
 
 922.14
 
-2 Es
-
-darf nur ein Wasserfahrzeug ohne Motor oder mit einem Motor,
+Art. 17
+f) Wasserfahrzeuge
+1 Nur die Inhaber eines Patentes für die Jagd vom Boot aus dürfen ein
+Wasserfahrzeug (Boot, Floss oder anderes schwimmendes Gerät)
+verwenden, um zu jagen und zu schiessen.
+2 Es darf nur ein Wasserfahrzeug ohne Motor oder mit einem Motor,
 dessen Leistung 6 kW oder 8 PS (8 PS DIN) nicht überschreitet, verwendet
 werden.
 3 Von einem Wasserfahrzeug aus dürfen nur Wasser- und Krähenvögel
@@ -260,7 +268,8 @@ f) die Verfolgung der Spur eines jagdbaren Tiers ausserhalb der
 Jagdzeiten;
 g) die Verwendung von künstlichen Mitteln zur Vertreibung oder
 Anlockung von Tieren, mit Ausnahme von Lockenten für die Jagd auf
-Wasservögel;
+Wasservögel und von Hütten-Nachtgreifvögeln (Lockvögel aus
+Kunststoff oder anderen Stoffen) für die Jagd auf die Rabenkrähen;
 h) die Verwendung von Knallkörpern oder die Abgabe von Schüssen zur
 Vertreibung der Tiere;
 i) das Ausgraben von Tieren, mit Ausnahme für die Nachsuche der
@@ -268,19 +277,19 @@ Hunde; das Ausgraben darf aber nur mit Zustimmung des
 Grundeigentümers oder des Bewirtschafters erfolgen.
 2 Die Verwendung jeglicher Kommunikationsmittel, insbesondere von
 Funkgeräten und Mobiltelefonen, ist zur Ausübung der Jagd verboten.
-3 Die Verwendung von künstlichen Lichtquellen, Nachtsichtgeräten,
-Tonwiedergabegeräten oder anderen elektronischen Hilfsmitteln mit dem
-Ziel, wild lebende Tiere in der Nacht aufzuspüren oder nach Wildspuren
-zu suchen, ist verboten.
-
 6
 
 Ausübung der Jagd – R
 
 922.14
 
-4 Die Bestimmungen über die verbotenen Hilfsmittel und die für die Jagd
+3
 
+Die Verwendung von künstlichen Lichtquellen, Nachtsichtgeräten,
+Tonwiedergabegeräten oder anderen elektronischen Hilfsmitteln mit dem
+Ziel, wild lebende Tiere in der Nacht aufzuspüren oder nach Wildspuren
+zu suchen, ist verboten.
+4 Die Bestimmungen über die verbotenen Hilfsmittel und die für die Jagd
 verbotenen Hilfsmittel der Bundesverordnung bleiben vorbehalten.
 Art. 19
 
@@ -313,6 +322,13 @@ Joules betragen.
 2 Unter Vorbehalt der Bestimmungen über den Fangschuss ist die
 Verwendung von Vollmantelgeschossen verboten, mit Ausnahme für den
 Abschuss des Murmeltiers.
+
+7
+
+Ausübung der Jagd – R
+
+922.14
+
 Art. 21
 bb) Schrotpatronen
 1 Schrotmunition darf nur für Waffen mit einem Kaliber von höchstens
@@ -320,15 +336,7 @@ bb) Schrotpatronen
 werden.
 2 Die Verwendung von Schrotkörnern mit mehr als 4,5 mm Durchmesser
 ist verboten.
-7
-
-Ausübung der Jagd – R
-
-922.14
-
-3
-
-Für die Jagd auf Wasservögel ist die Verwendung von Bleischrot
+3 Für die Jagd auf Wasservögel ist die Verwendung von Bleischrot
 verboten. Die Verwendung von vernickeltem Bleischrot ist jedoch
 gestattet.
 4 Für den Abschuss des Wildschweins, des Hirschs, der Gämse, des
@@ -364,15 +372,14 @@ Sicherheitsdispositiv versehen sein.
 verboten ist, muss jede in einem Fahrzeug transportierte Waffe entladen
 und in einem geschlossenen Futteral hinten im Wagen mitgeführt werden.
 Gemäss der Gesetzgebung des Bundes über die Waffen müssen Waffen
-und Munition gesondert gelagert werden; die Magazine dürfen keine
-Munition enthalten.
-
 8
 
 Ausübung der Jagd – R
 
 922.14
 
+und Munition gesondert gelagert werden; die Magazine dürfen keine
+Munition enthalten.
 Art. 25
 
 Jagdhunde (Art. 27 JaG)
@@ -409,17 +416,17 @@ erfüllt, kann während den 4 Wochen vor der Eröffnung der Herbstjagd,
 ausser an Dienstagen und Freitagen, Hunde jagen lassen.
 3 Es ist jedoch verboten, Hunde jagen zu lassen:
 a) an Orten, wo die Jagd verboten ist;
-b) im Gebirge, ausgenommen innerhalb von Gebäuden während der
-Winterjagd;
-c) ausserhalb der in den Absätzen 1 und 2 vorgesehenen Zeiten.
+
 9
 
 Ausübung der Jagd – R
 
 922.14
 
+b) im Gebirge, ausgenommen innerhalb von Gebäuden während der
+Winterjagd;
+c) ausserhalb der in den Absätzen 1 und 2 vorgesehenen Zeiten.
 4 Ein Jäger, dessen Hund ein Tier irgendeiner Art während der Zeit, in der
-
 es gejagt werden darf, verletzt oder tötet, muss die Artikel 34–42 dieses
 Reglements anwenden. Handelt es sich um ein Tier, dessen Abschuss
 zahlenmässig beschränkt ist, und hat der Jäger sein Kontingent
@@ -457,9 +464,6 @@ verwendet werden.
 2 Für die Jagd auf Wasservögel muss ein Hund verwendet werden, der für
 das Apportieren zu Land und zu Wasser abgerichtet ist, es sei denn, es
 wird von einem Boot aus gejagt.
-3 In den in diesem Artikel vorgesehenen Fällen können zwei Jäger
-denselben Hund verwenden, wenn sie nicht mehr als 100 m voneinander
-entfernt sind.
 
 10
 
@@ -467,18 +471,26 @@ Ausübung der Jagd – R
 
 922.14
 
+3
+
+In den in diesem Artikel vorgesehenen Fällen können zwei Jäger
+denselben Hund verwenden, wenn sie nicht mehr als 100 m voneinander
+entfernt sind.
 Art. 33
+
 i) Nachsuche der Hunde
+
 1 Jagdhunde, die Tieren in ein mit einem Jagdverbot belegtes Gebiet oder
-ins Gebirge nachfolgen, müssen gesucht werden.
+
+ins Gebirge nachfolgen, müssen unverzüglich eingefangen werden.
 2 Wer diese Hunde sucht, darf keine Waffe tragen.
 4. KAPITEL
 Pflichten
 Art. 34
 Nachsuche verletzter Tiere (Art. 29 JaG)
-1 Jedes verletzte Tier muss nachgesucht werden.
-2 Wurde das Schalenwild nicht tödlich getroffen, so muss der Jäger sofort
-nach dem Schuss seinen Standort, denjenigen des Tiers und die
+1 Jedes beschossene Tier muss nachgesucht werden.
+2 Liegt das beschossene Schalenwild nicht im Feuer, so muss der Jäger
+sofort nach dem Schuss seinen Standort, denjenigen des Tiers und die
 Fluchtrichtung des Tiers deutlich kennzeichnen. Der Jäger muss einen
 Führer eines Schweisshundes beiziehen.
 3 Kann das Schalenwild trotz Nachsuche mit einem Schweisshund nicht
@@ -520,26 +532,26 @@ versehen werden.
 den Vögeln am Hals so befestigt werden, dass sie nicht mehr geöffnet
 werden kann. Vorher sind bei den Kontrollmarken des Typs «Armband»
 die Marken des Erlegungsmonats und -tags abzuschneiden.
+3 Die Kontrollmarke muss bis zum Zeitpunkt des Zerwirkens am Tier
+befestigt bleiben.
 Art. 37
-
 Kontrollformulare (Art. 30 JaG)
-
 1 Der Jäger muss noch im Jagdgebiet und bevor er den Hirsch, die Gämse,
-
-das Reh oder das Wildschwein verschiebt, auf das Kontrollformular den
-Namen, den Vornamen und den Wohnort des Jägers, die Nummer der
-Kontrollmarke, das Datum, die Zeit und den Wildsektor, wo das Tier erlegt
-wurde, die Tierart (Geschlecht) und gegebenenfalls die Erlegungsart
-(Schrotschuss oder Kugelschuss) eintragen. Das Kontrollformular ist so
-auszufüllen, dass die Angaben nicht mehr gelöscht werden können.
+das Reh oder das Wildschwein verschiebt, auf das Kontrollformular
+eintragen: den Namen, den Vornamen und den Wohnort des Jägers, die
+Nummer der Kontrollmarke, das Datum, die Zeit und den Wildsektor, wo
+das Tier erlegt wurde, die Tierart (Geschlecht) und gegebenenfalls die
+Erlegungsart (Schrotschuss oder Kugelschuss) und ob das Tier irrtümlich
+erlegt wurde. Das Kontrollformular ist so auszufüllen, dass die Angaben
+nicht mehr gelöscht werden können.
 2 Das Ausfüllen der anderen Rubriken des Kontrollformulars ist freiwillig.
-3 Das Kontrollformular für die Gämse und das Reh muss dem
-Wildhüter-Fischereiaufseher des Wildsektors, in dem das Tier erlegt
-wurde, übergeben oder zugestellt werden. Das Formular muss innerhalb
-von 72 Stunden nach dem Abschuss übergeben oder auf der Post
-abgegeben werden. Die Bestimmungen dieses Absatzes sind nicht auf
-irrtümlich erlegte Tiere anwendbar, die gemäss den Bestimmungen von
-Artikel 41 dieses Reglements vorgewiesen werden müssen.
+3 Das Kontrollformular für die Gämse und das Reh muss dem WildhüterFischereiaufseher des Wildsektors, in dem das Tier erlegt wurde,
+übergeben oder zugestellt werden. Das Formular muss innerhalb von 72
+Stunden nach dem Abschuss im Gebirge und innerhalb von 48 Stunden
+nach dem Abschuss im Flachland übergeben oder auf der Post abgegeben
+werden. Die Bestimmungen dieses Absatzes sind nicht auf irrtümlich
+erlegte Tiere anwendbar, die gemäss den Bestimmungen von Artikel 41
+dieses Reglements vorgewiesen werden müssen.
 Art. 38
 Kontrollformular und Statistikheft (Art. 30 JaG)
 Der Jäger muss noch im Jagdgebiet und bevor er ein Tier irgendeiner Art
@@ -553,10 +565,6 @@ Abschuss für einen anderen Jäger (Art. 30 JaG)
 1 Der Abschuss von Tieren für einen anderen Jäger und die Übertragung
 
 der Kontrollmarken und -formulare sind verboten.
-2 Im Flachland ist der Abschuss von Rehen, Hirschen, Hasen und Fasanen
-für einen anderen Jäger sowie die Übertragung der entsprechenden
-Kontrollmarken und -formulare jedoch unter den folgenden Bedingungen
-gestattet:
 
 12
 
@@ -564,15 +572,18 @@ Ausübung der Jagd – R
 
 922.14
 
+2 Im Flachland ist der Abschuss von Rehen, Hirschen, Hasen und Fasanen
+
+für einen anderen Jäger sowie die Übertragung der entsprechenden
+Kontrollmarken und -formulare jedoch unter den folgenden Bedingungen
+gestattet:
 a) Kontrollmarken und -formulare dürfen nur unter Jägern übertragen
 werden, die zur Jagd auf diese Tiere befugt sind und sich im Jagdgebiet
 in der Nähe voneinander aufhalten.
 b) Die Übertragung der Kontrollmarken und -formulare muss unmittelbar
 nach der Schussabgabe, im Jagdgebiet und in Anwesenheit des
 Inhabers erfolgen.
-c) Überträgt ein Jäger eine Kontrollmarke einem anderen Jäger, so muss
-er den Namen des Jägers, der die Marke erhalten hat, und die Art der
-Marke in sein Kontrollheft eintragen.
+c) …
 Art. 40
 
 Vorweisung, Änderung, Verlust und Rückgabe der Unterlagen
@@ -605,15 +616,17 @@ Tag bis 20.30 Uhr einem Wildhüter-Fischereiaufseher vorgewiesen
 werden. Kann der Hirsch nicht sofort transportiert werden, so muss der
 Abschuss unverzüglich einem Wildhüter-Fischereiaufseher desjenigen
 Bezirks gemeldet werden, in dem das Tier erlegt wurde.
-2 Der Beamte der Wildhut, dem der Jäger ein Tier gemäss den Artikeln 37
-Abs. 3, 40 Abs. 1 oder 41 Abs. 1 vorweist, prüft das Tier, die
-Kontrollmarke, das Kontrollformular und das Kontrollheft. Er zieht
+
 13
 
 Ausübung der Jagd – R
 
 922.14
 
+2 Der Beamte der Wildhut, dem der Jäger ein Tier gemäss den Artikeln 37
+
+Abs. 3, 40 Abs. 1 oder 41 Abs. 1 vorweist, prüft das Tier, die
+Kontrollmarke, das Kontrollformular und das Kontrollheft. Er zieht
 gegebenenfalls die geschuldete Entschädigung ein. Er bewahrt das Original
 des Kontrollformulars auf, eine Kopie des Kontrollformulars wird dem
 Jäger übergeben.
@@ -651,16 +664,18 @@ d) Artikel 36 über die Kontrollmarken;
 e) Artikel 37 Abs. 1 und 3 über die Kontrollformulare;
 f) Artikel 38 über das Kontroll- und Statistikheft;
 g) Artikel 39 über den Abschuss für einen anderen Jäger.
-2 Ein versehentlich erlegtes Tier wird beschlagnahmt, ausser wenn
-folgende Bedingungen erfüllt sind:
+
 1 Erlegte
 
 14
 
-Ausübung der Jagd – R
-
 922.14
 
+Ausübung der Jagd – R
+2
+
+Ein versehentlich erlegtes Tier wird beschlagnahmt, ausser wenn
+folgende Bedingungen erfüllt sind:
 a) Der Jäger ist Inhaber eines Patentes, das ihn zum Abschuss dieser
 Tierart berechtigt.
 b) Der Jäger hat sein Kontingent nicht ausgeschöpft, sofern es sich um ein
@@ -687,12 +702,21 @@ Widerhandlungen gegen die Bestimmungen der Artikel 3–43 (mit
 Ausnahme von Artikel 40 Abs. 5) dieses Reglements gelten als
 Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG.
 Art. 48
+
 Vollzug, Inkrafttreten und Veröffentlichung
+
 1 Die Direktion der Institutionen und der Land- und Forstwirtschaft wird
+
 mit dem Vollzug dieses Reglements beauftragt.
 2 Dieses Reglement tritt am 1. August 2000 in Kraft.
 3 Es
-wird im Amtsblatt veröffentlicht und in die Amtliche
+wird im Amtsblatt veröffentlicht und
 Gesetzessammlung aufgenommen.
+
+in
+
+die
+
+Amtliche
 
 15
