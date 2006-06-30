@@ -1,195 +1,425 @@
 ---
 jurisdiction: "FR"
 number: "414.4"
-title: "Dekret über Beiträge an den Bau von Primarschulen und Kindergärten"
+title: "Gesetz über Beiträge an Schulbauten für den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/23044/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/23045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5240"
 format: "pdf"
 ---
 
 414.4
-Décret
-du 10 février 1976
+Loi
+du 11 octobre 2005
 
-relatif aux subventions pour la construction d’écoles
-primaires et enfantines
+relative aux subventions pour les constructions d’écoles
+enfantines, primaires et du cycle d’orientation
 
 Le Grand Conseil du canton de Fribourg
-Vu la loi du 17 mai 1884 sur l’instruction primaire ;
-Vu la loi financière du 15 novembre 1960 ;
-Vu l’arrêté du 27 octobre 1975 relatif à la classification des communes
-pour 1976 ;
-Vu le message du Conseil d’Etat du 23 décembre 1975 ;
+Vu les articles 92, 99, 100 et 101 de la loi du 23 mai 1985 sur l’école
+enfantine, l’école primaire et l’école du cycle d’orientation (loi scolaire) ;
+Vu la loi du 17 novembre 1999 sur les subventions (LSub) ;
+Vu le message du Conseil d’Etat du 7 juin 2005 ;
 Sur la proposition de cette autorité,
 
 Décrète :
+CHAPITRE PREMIER
+Dispositions générales
 Art. 1
-1 L’Etat participe financièrement, sous forme de subventions aux
-communes, à la construction et à la transformation d’écoles enfantines et
-d’écoles primaires.
-2 L’Etat peut subventionner, lorsque les circonstances le justifient, l’achat
-et la location de pavillons scolaires provisoires ou d’autres locaux destinés
-à l’enseignement.
-3 L’Etat ne subventionne pas l’achat du terrain, du mobilier et du matériel
-didactique, les aménagements extérieurs, la construction de locaux non
-destinés à l’école, les dépenses d’entretien des bâtiments, du mobilier et du
-matériel didactique ainsi que les taxes, les émoluments et les intérêts
-intercalaires.
-4 Pour les travaux de transformation, un montant de 10 000 francs par salle
-de classe ordinaire située dans le bâtiment qui fait l’objet des travaux est
-déduit du montant subventionnable au titre d’entretien courant des
-bâtiments scolaires, jusqu’à concurrence d’un montant total de 100 000
-francs. Ce montant est indexé annuellement au 1er janvier en référence à
-
+Objet et champ d’application
+1 La présente loi régit les subventions octroyées par l’Etat aux communes
+et aux associations de communes dans le domaine des constructions
+scolaires.
+2 Elle s’applique aux écoles enfantines, aux écoles primaires et aux écoles
+du cycle d’orientation.
+Art. 2
+Définition
+Sont réputés constructions scolaires au sens de la présente loi :
+a) les bâtiments abritant les écoles ;
+b) les salles de sport destinées principalement à un usage scolaire ;
+c) les pavillons provisoires ou d’autres locaux destinés à l’enseignement ;
+d) le mobilier et l’équipement didactique, exclusivement pour les écoles
+du cycle d’orientation.
 1
+
+Constructions scolaires, subventions – L
 
 414.4
 
-Construction d'écoles primaires et enfantines, subventions – D
+Art. 3
+Dépenses subventionnables
+1 Sont considérés comme dépenses subventionnables les frais résultant de :
+a) la réalisation d’infrastructures nouvelles ;
+b) l’agrandissement d’infrastructures existantes ;
+c) la transformation d’infrastructures existantes ;
+d) l’achat ou la location de pavillons provisoires ou d’autres locaux
+destinés à l’enseignement ;
+e) l’acquisition initiale du mobilier et des équipements didactiques des
+écoles du cycle d’orientation.
+2 Sont notamment exclus du subventionnement les frais résultant :
+a) de l’acquisition du terrain ;
+b) de la construction des locaux qui ne sont pas destinés à un usage
+scolaire ou de ceux qui sont subventionnés à d’autres titres ;
+c) des dépenses d’entretien des bâtiments et du remplacement du mobilier
+et de l’équipement didactique ;
+d) des taxes, des émoluments, des frais secondaires et des intérêts
+intercalaires.
+Art. 4
+Bénéficiaires des subventions cantonales
+Les communes et les associations de communes ont droit aux subventions
+cantonales pour les constructions et les transformations des écoles
+enfantines, primaires et du cycle d’orientation.
+CHAPITRE 2
+Organisation
+Art. 5
+Conseil d’Etat
+1 Dans les limites de la présente loi, le Conseil d’Etat définit la politique
+générale en matière de subventionnement des constructions scolaires.
+2 Il fixe les critères et la procédure détaillée d’attribution des subventions.
+3 Il prend les décisions qui sont placées dans sa compétence par la présente
+loi.
+Art. 6
+Direction compétente
+1 La Direction chargée des constructions scolaires 1) (ci-après : la
+Direction) est l’autorité d’application de la présente loi.
+2
 
-l’indice zurichois du coût de la construction établi au 1er octobre précédent
-(indice de référence: 166,3 pts au 1er octobre 1994).
-Art. 2
-1 Le barème pour l’octroi de la subvention aux constructions et aux
-transformations d’écoles primaires est fixé comme il suit :
-Classes des communes
-Population
+Constructions scolaires, subventions – L
 
-I
+414.4
 
-II
+2 Elle traite, en collaboration avec la Direction compétente en matière de
 
-III
+bâtiments et de mobilier de l’Etat 2), l’ensemble des questions techniques
+qui relèvent des constructions scolaires.
+3 Elle exerce les attributions qui ne sont pas confiées à un autre organe.
+1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
+2) Actuellement :
 
-IV
+Direction de l’aménagement, de l’environnement et des
 
-V
+constructions.
 
-VI
+Art. 7
+Commission des constructions scolaires
+1 Il est institué une Commission des constructions scolaires (ci-après : la
+Commission).
+2 La Commission est un organe consultatif rattaché administrativement à la
+Direction.
+3 Le Conseil d’Etat fixe la composition, l’organisation et le fonctionnement
+de la Commission, dont il nomme les membres et les personnes assurant la
+présidence et la vice-présidence.
+4 La Commission exerce les attributions suivantes :
+a) elle examine le programme des locaux et le choix du terrain lors de la
+demande préalable ;
+b) elle examine et préavise l’avant-projet et son devis estimatif ;
+c) elle examine et préavise le projet et le devis définitif à l’intention de la
+Direction ;
+d) elle examine et préavise la proposition relative à la part des travaux
+subventionnables ;
+e) elle peut être consultée par la Direction sur d’autres constructions
+relevant de l’Etat.
+5 La Commission peut formuler des propositions et des recommandations
+dans les domaines de ses compétences.
+CHAPITRE 3
+Conditions d’octroi des subventions
+Art. 8
 
-800 habitants
+Clause du besoin
+a) En général
+Seules peuvent être subventionnées les dépenses qui répondent à un besoin
+reconnu après l’analyse des données locales et régionales et qui sont
 
-6
+3
 
-9
+Constructions scolaires, subventions – L
 
-14
+414.4
 
-20
+réalisées en conformité avec les dispositions de la présente loi et de sa
+réglementation d’exécution. Le besoin est reconnu :
+a) pour les écoles enfantines et primaires, par la Direction ;
+b) pour les écoles du cycle d’orientation, par le Conseil d’Etat, sur le
+préavis de la Direction.
+Art. 9
+b) Construction de salles de sport
+Seules peuvent être subventionnées les salles de sport qui répondent à un
+besoin, selon le plan cantonal des salles de sport arrêté et actualisé par le
+Conseil d’Etat, et qui sont justifiées par la prévision d’un degré suffisant
+d’utilisation scolaire, fixé par le règlement d’exécution.
+Art. 10
 
-28
-
-36
-
-801–1750 habitants
-
-5
-
-8
-
-13
-
-18
-
-25
-
-33
-
-1751–3500 habitants
+Législations sur les marchés publics, la police des constructions
+et les communes
+L’octroi d’une subvention implique, pour le requérant, le respect de la
+législation sur les marchés publics, sur les forêts et la protection contre les
+catastrophes naturelles et sur l'énergie, des dispositions légales en matière
+de police des constructions et de la législation relative aux communes.
+CHAPITRE 4
+Calcul des subventions
+Art. 11
+Montant des subventions
+1 Les frais résultant de la réalisation d’infrastructures nouvelles ou de
+l’agrandissement d’infrastructures existantes sont subventionnés de
+manière forfaitaire. Toutefois, si les coûts effectifs selon le décompte final
+sont inférieurs au montant du forfait, la subvention est calculée sur la base
+des coûts effectifs.
+2 Les frais résultant de transformations sont subventionnés sur la base des
+coûts effectifs ; la subvention ne dépasse toutefois pas le montant du
+forfait.
+3 Le mobilier et l’équipement didactique sont subventionnés sur la base des
+coûts effectifs et des standards de qualité et de quantité définis par le
+règlement d’exécution.
+4 Les aménagements extérieurs, soit les cours de récréation, places sèches,
+piste d’athlétisme de 100 mètres, pour l’école du cycle d’orientation, sont
+subventionnés sur la base des coûts effectifs et des standards de qualité et
+de quantité définis par le règlement d’exécution.
 
 4
 
-7
+414.4
 
-11
+Constructions scolaires, subventions – L
 
-16
+5 A l’exception des subventions pour les locations, il n’est pas attribué de
 
-22
+subvention lorsque le montant de celle-ci est inférieur à 15 000 francs.
+6 Les forfaits peuvent être périodiquement adaptés à l’évolution des prix
+(indice du coût de la construction du Mittelland).
+Art. 12
+
+Taux de subventionnement
+a) Ecoles enfantines et primaires
+1 Le taux de subventionnement dépend de la capacité financière issue du
+calcul de la classification des communes. Le barème pour l’octroi de la
+subvention aux constructions et aux transformations d’écoles enfantines et
+primaires est fixé comme il suit :
+Indice de capacité financière
+
+Taux applicable en %
+
+< 60
+
+37
+
+> 60–65
+
+34
+
+> 65–70
 
 31
 
-plus de 3500 habitants
-
-3
-
-6
-
-9
-
-14
-
-20
+> 70–75
 
 28
 
-2 Toutefois, lorsque le montant pris en considération pour la subvention
-dépasse 2 millions de francs, le taux de la subvention est réduit de moitié
-pour la part dépassant 2 millions de francs.
-3 Si des constructions ou des transformations sont réalisées en commun par
-plusieurs communes, le taux déterminant pour le calcul de la subvention
-accordée à chaque commune est obtenu en multipliant le taux prévu à
-l’alinéa 1 par le nombre d’habitants de la commune concernée et en
-divisant la somme ainsi obtenue par le nombre total des habitants des
-communes intéressées.
-4 Pour les nouvelles constructions de caractère définitif ainsi que pour les
-pavillons définitifs ou de longue durée, le Conseil d’Etat applique un
-système de subventionnement forfaitaire.
+> 75–80
 
-Art. 2bis
-Lorsqu’il s’agit de la construction de salles de sport, le subventionnement
-est régi en outre par les dispositions suivantes :
-1. Bénéficient de la subvention les constructions que justifie la prévision
-d’un degré suffisant d’utilisation scolaire, défini par le Conseil d’Etat
-dans un règlement.
-2. Bénéficient également de la subvention les constructions qui, sans
-remplir la condition du chiffre premier, répondent à un besoin selon un
-plan cantonal des salles de sport.
+25
 
-2
+> 80–85
 
-Construction d'écoles primaires et enfantines, subventions – D
+22
+
+> 85–90
+
+19
+
+> 90–95
+
+16
+
+> 95–100
+
+13
+
+> 100–110
+
+10
+
+> 110–120
+
+9
+
+> 120–130
+
+8
+
+> 130–140
+
+7
+
+> 140–150
+
+6
+
+> 150–160
+
+5
+
+> 160–170
+
+4
+5
 
 414.4
 
-Ce plan est arrêté par le Conseil d’Etat, sur le préavis de la
-Commission des constructions scolaires et des préfets. Il est révisé
-périodiquement.
-3. Les constructions qui servent à plusieurs communes, conformément au
-plan cantonal des salles de sport, bénéficient d’une subvention
-supplémentaire de 6 %.
-4. Les subventions sont calculées sur un montant forfaitaire fixé par le
-Conseil d’Etat pour chaque type de salle, sur la base du coût moyen de
-construction.
-Art. 2ter
-...
-Art. 3
-1 La procédure et les conditions d’octroi de la subvention sont fixées par le
-Conseil d’Etat dans un règlement.
-2 Le Conseil d’Etat arrête, dans chaque cas, le montant de la subvention,
-sur la proposition de la Direction dont relèvent les constructions
-scolaires 1).
-3 La subvention est versée conformément aux dispositions de la loi
-financière du 15 novembre 1960 et selon les disponibilités budgétaires de
-l’Etat.
-1) Actuellement : Direction de l’instruction publique, de la culture et du sport.
+Constructions scolaires, subventions – L
 
-Art. 4
-La construction ou la transformation de bâtiments scolaires qui a déjà fait
-l’objet d’un arrêté de subventionnement au moment de l’entrée en vigueur
-du présent décret sera subventionnée conformément à cet arrêté.
-Art. 5
-Le décret du 22 mai 1957 relatif au subventionnement des constructions
-scolaires est abrogé.
-Art. 6
-Le Conseil d’Etat est chargé de l’exécution du présent décret.
+> 170–180
 
 3
 
-Construction d'écoles primaires et enfantines, subventions – D
+> 180–190
+
+2
+
+>190
+
+1
+
+2 Si des constructions ou des transformations sont réalisées ou financées en
+commun par plusieurs communes ou par une association de communes, le
+taux déterminant pour le calcul de la subvention accordée à chaque
+commune est obtenu en multipliant le taux prévu à l’alinéa 1 par le nombre
+d’habitants de la commune concernée et en divisant la somme ainsi
+obtenue par le nombre total des habitants des communes intéressées.
+3 Pour les travaux reconnus de transformation d’un bâtiment scolaire, une
+réduction de 10 % sur le total des frais est opérée au titre d’entretien
+courant.
+
+Art. 13
+b) Ecoles du cycle d’orientation
+Le taux de la subvention pour les écoles du cycle d’orientation est de 45 % du
+montant subventionnable.
+CHAPITRE 5
+Procédure
+Art. 14
+Demande préalable
+1 Toute commune ou association de communes qui envisage de procéder à
+des travaux hors de l’entretien courant doit déposer une demande préalable
+auprès de la Direction, au plus tard au stade de l’avant-projet.
+2 La Direction analyse cette demande en fonction des données et prévisions
+de la statistique scolaire et en tenant compte de critères d’ordre
+pédagogique, fonctionnel et économique.
+Art. 15
+Approbation du programme des locaux
+Le programme des locaux est soumis à l’approbation de la Direction, sur le
+préavis de la Commission.
+Art. 16
+Préavis sur le montant provisoire de subventionnement
+Le projet définitif ainsi que les devis sont examinés par la Direction, sur le
+préavis de la Commission. Dans les limites des crédits d’engagement
+
+6
+
+Constructions scolaires, subventions – L
 
 414.4
 
-4
+décidés par le Grand Conseil, le Conseil d’Etat approuve le projet et arrête
+le montant provisoire de subventionnement.
+Art. 17
+
+Autorité compétente de décision de construire, d’acquérir,
+de louer ou de transformer
+1 Pour les constructions des écoles enfantines et primaires, la décision de
+construire, d’acquérir, de louer ou de transformer est prise par la ou les
+communes concernées ou, le cas échéant, par l’association des communes
+intéressées.
+2 Lorsqu’il s’agit de constructions scolaires du cycle d’orientation, la
+décision de construire, d’acquérir, de louer ou de transformer est prise par
+le Conseil d’Etat, sur le préavis de la ou des communes concernées ou de
+l’association des communes intéressées et de la Commission.
+Art. 18
+Détermination du montant de la subvention
+Sur la base des factures présentées, la Direction préavise, à l’intention du
+Conseil d’Etat, le montant définitif de la subvention.
+Art. 19
+
+Octroi de la subvention
+a) Ecoles enfantines et primaires
+Pour les constructions des écoles enfantines et primaires, le Conseil d’Etat
+décide de l’octroi de la subvention, en tenant compte des éléments
+déterminés sur la base de la situation au moment de l’approbation du projet
+définitif.
+Art. 20
+b) Ecoles du cycle d’orientation
+La décision relative à la subvention concernant les constructions scolaires
+du cycle d’orientation est prise par le Conseil d'Etat, dans le cadre d’un
+crédit d’engagement octroyé par le Grand Conseil.
+Art. 21
+Paiement de la subvention
+Le paiement de la subvention a lieu selon les disponibilités budgétaires.
+Art. 22
+Acomptes
+1 En cours d’exécution des travaux, la Direction peut décider le versement
+d’acomptes proportionnels aux dépenses présumées, sur la présentation
+d’un décompte partiel.
+2 Le montant de l’acompte est proportionnel au rapport entre les dépenses
+subventionnables selon le décompte partiel et le total des dépenses
+subventionnables selon le devis approuvé.
+7
+
+Constructions scolaires, subventions – L
+
+414.4
+
+3 En aucun cas le montant total de ces acomptes ne peut excéder 80 % du
+
+montant, déterminé provisoirement, de la subvention.
+Art. 23
+Remboursement des subventions
+1 Quand une construction qui a donné lieu à une subvention vient à perdre
+son affectation scolaire, la commune ou l’association de communes est
+astreinte à un remboursement.
+2 La somme remboursable équivaut à la subvention versée réduite de 5 %
+par année complète d’utilisation de la construction et de 10 % par année
+complète d’utilisation des pavillons scolaires provisoires.
+Art. 24
+Voies de droit
+1 Les décisions rendues en application de la présente loi sont sujettes à
+recours, conformément au code de procédure et de juridiction
+administrative.
+2 Toutefois, la décision relative à l’approbation d’un projet définitif ou à
+l’octroi ou au refus d’une subvention peut faire l’objet d’une réclamation
+auprès de l’autorité qui a pris la décision.
+CHAPITRE 6
+Dispositions finales
+Art. 25
+Dispositions transitoires
+1 Les projets concernant des écoles enfantines et des écoles primaires qui,
+au moment de l’entrée en vigueur de la présente loi, ont déjà fait l’objet
+d’une approbation du programme des locaux par la Direction sont régis par
+l’ancien droit.
+2 Les projets concernant des écoles du cycle d’orientation qui, au moment
+de l’entrée en vigueur de la présente loi, ont déjà fait l’objet d’une décision
+du Conseil d’Etat autorisant la construction ou fixant la subvention sont
+régis selon l’ancien droit.
+Art. 26
+Modification
+La loi du 8 mai 2003 sur les écoles libres publiques (RSF 411.4.1) est
+modifiée comme il suit :
+…
+
+8
+
+Constructions scolaires, subventions – L
+
+414.4
+
+Art. 27
+Abrogations
+Sont abrogés :
+a) le décret du 10 février 1976 relatif aux subventions pour la
+construction d’écoles primaires et enfantines (RSF 414.4) ;
+b) la loi du 14 février 1951 sur l’enseignement secondaire [constructions
+scolaires] (RSF 414.5).
+Art. 28
+Entrée en vigueur
+Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
+1) Date d’entrée en vigueur : 1er juillet 2006 (ACE 29.11.2005).
+
+9

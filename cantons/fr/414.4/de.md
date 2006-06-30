@@ -1,195 +1,428 @@
 ---
 jurisdiction: "FR"
 number: "414.4"
-title: "Dekret über Beiträge an den Bau von Primarschulen und Kindergärten"
+title: "Gesetz über Beiträge an Schulbauten für den Kindergarten, die Primarschule und die Orientierungsschule"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/23044/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/23045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5240"
 format: "pdf"
 ---
 
 414.4
-Dekret
-vom 10. Februar 1976
+Gesetz
+vom 11. Oktober 2005
 
-über Beiträge an den Bau von Primarschulen und
-Kindergärten
+über Beiträge an Schulbauten für den Kindergarten, die
+Primarschule und die Orientierungsschule
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Gesetz vom 17. Mai 1884 über das Primarschulwesen;
-gestützt auf das Finanzgesetz vom 15. November 1960;
-gestützt auf den Beschluss vom 27. Oktober 1975 betreffend die
-Klassifizierung der Gemeinden für das Jahr 1976;
-gestützt auf die Botschaft des Staatsrates vom 23. Dezember 1975;
-auf Antrag dieser Behörde,
+gestützt auf die Artikel 92, 99, 100 und 101 des Gesetzes vom 23. Mai
+1985 über den Kindergarten, die Primarschule und die Orientierungsschule
+(Schulgesetz);
+gestützt auf das Subventionsgesetz vom 17. November 1999 (SubG);
+nach Einsicht in die Botschaft des Staatsrates vom 7. Juni 2005;
+Auf Antrag dieser Behörde,
 
 beschliesst:
+1. KAPITEL
+Allgemeine Bestimmungen
 Art. 1
-1 Der Staat gewährt den Gemeinden Beiträge an den Bau und den Umbau
-von Kindergärten und Primarschulen.
-2 Wenn es die Umstände rechtfertigen, kann der Staat Beiträge leisten an
-den Kauf und die Miete von provisorischen Schulpavillons oder anderen
-Unterrichtsräumen.
-3 Der Staat leistet keine Beiträge an den Grundstückerwerb, die
-Einrichtung und das didaktische Material, die Umgebungsarbeiten, den
-Bau von Räumen, die nicht für die Schule bestimmt sind, die Kosten für
-den Unterhalt der Gebäude, der Einrichtung und des didaktischen
-Materials sowie die Taxen, die Gebühren und die Bauzinsen.
-4 Für die Umbauarbeiten wird vom beitragsberechtigten Betrag je
-gewöhnliches Schulzimmer im umgebauten Gebäude bis insgesamt
-höchstens 100 000 Franken ein Betrag von 10 000 Franken als laufender
-Unterhalt der Schulhäuser abgezogen. Dieser Betrag wird jedes Jahr am
-1. Januar auf der Basis des Zürcher Baukostenindexes vom 1. Oktober des
-Vorjahres der Teuerung angepasst (Referenzindex am 1. Oktober 1994:
-166,3 Punkte).
+Gegenstand und Geltungsbereich
+1 Dieses Gesetz regelt die Beiträge, die der Staat den Gemeinden und
+Gemeindeverbänden an Schulbauten gewährt.
+2 Es ist anwendbar auf die Kindergärten, die Primarschulen und die
+Orientierungsschulen.
+Art. 2
+Begriff
+Im Sinne dieses Gesetzes sind Schulbauten:
+a) Gebäude, die Schulen beherbergen;
+b) Sporthallen, die in erster Linie schulischen Zwecken dienen;
+c) provisorische Schulpavillons oder andere Räume, die dem Unterricht
+dienen;
+d) das Mobiliar und die didaktische Ausrüstung der Orientierungsschulen.
 1
+
+Schulbauten, Beiträge – G
 
 414.4
 
-Bau von Primarschulen und Kindergärten, Beiträge – D
-
-Art. 2
-1 Die Skala für die Beitragsleistung an den Bau und Umbau von
-Primarschulhäusern ist folgende:
-Gemeindeklassen
-Bevölkerung
-
-I
-
-II
-
-III
-
-IV
-
-V
-
-VI
-
-800 Einwohner
-
-6
-
-9
-
-14
-
-20
-
-28
-
-36
-
-801–1750 Einwohner
-
-5
-
-8
-
-13
-
-18
-
-25
-
-33
-
-1751–3500 Einwohner
-
-4
-
-7
-
-11
-
-16
-
-22
-
-31
-
-mehr als 3500 Einwohner
-
-3
-
-6
-
-9
-
-14
-
-20
-
-28
-
-2 Übersteigt jedoch der beitragsberechtigte Betrag 2 Millionen Franken,
-
-wird der Beitrag an die Kosten, die 2 Millionen Franken übersteigen, um
-die Hälfte herabgesetzt.
-3 Werden Bauten oder Umbauten von mehreren Gemeinden zusammen
-verwirklicht, so wird der massgebende Satz für die Berechnung der jeder
-Gemeinde zu erteilenden Subvention bestimmt, indem man den in Absatz 1
-vorgesehenen Satz mit der Anzahl Einwohner der betreffenden Gemeinde
-multipliziert und die so erhaltene Summe durch die Gesamtzahl der
-Einwohner der interessierten Gemeinden teilt.
-4 Für die dauerhaften Neubauten sowie für die dauerhaften oder
-längerfristigen Pavillons wendet der Staatsrat ein Pauschalbeitrags-System
-an.
-Art. 2bis
-Beim Bau von Sporthallen sind für die Subventionierung ferner folgende
-Bestimmungen anwendbar:
-1. Es werden Bauten subventioniert, für die ein genügender schulischer
-Benutzungsgrad, der vom Staatsrat in einem Reglement festgelegt ist,
-voraussichtlich ist.
-2. Diese Planung wird vom Staatsrat, nach Einholen des Gutachtens der
-Kommission für Schulbauten und der Oberamtmänner, festgesetzt. Sie
-wird periodisch überholt.
-Diese Planung wird vom Staatsrat, nach Einholen des Gutachtens der
-Kommission für Schulbauten und der Oberamtmänner, festgesetzt. Sie
-wird periodisch überholt.
+Art. 3
+Beitragsberechtigte Ausgaben
+1 Beitragsberechtigt sind die Ausgaben für:
+a) den Bau neuer Infrastrukturen;
+b) die Erweiterung bestehender Infrastrukturen;
+c) den Umbau bestehender Infrastrukturen;
+d) den Kauf oder die Miete provisorischer Pavillons oder anderer Räume
+für den Unterricht;
+e) den Ersterwerb des Mobiliars und der Didaktikausrüstung bei den
+Orientierungsschulen.
+2 Keine Beiträge können geleistet werden an:
+a) den Grundstückerwerb;
+b) den Bau von Räumen, die nicht schulischen Zwecken dienen oder an
+die bereits in einem anderen Zusammenhang Beiträge geleistet werden;
+c) die Ausgaben für den Gebäudeunterhalt und den Ersatz des Mobiliars
+und der Didaktikausrüstung;
+d) die Gebühren, Nebenkosten und Bauzinsen.
+Art. 4
+Empfänger
+Die Gemeinden und Gemeindeverbände haben Anspruch auf einen
+Kantonsbeitrag an den Bau und den Umbau von Kindergarten-,
+Primarschul- und Orientierungsschulgebäuden.
+2. KAPITEL
+Organisation
+Art. 5
+Staatsrat
+1 In den Grenzen dieses Gesetzes legt der Staatsrat die allgemeine Politik
+im Bereich der Beitragsleistung an Schulbauten fest.
+2 Er legt die Kriterien und das detaillierte Verfahren für die Gewährung der
+Beiträge fest.
+3 Er trifft die Entscheide, für die er laut diesem Gesetz zuständig ist.
+Art. 6
+Zuständige Direktion
+Die für die Schulbauten zuständige Direktion 1) (die Direktion) ist
+Vollzugsbehörde dieses Gesetzes.
+1
 
 2
 
-Bau von Primarschulen und Kindergärten, Beiträge – D
+Schulbauten, Beiträge – G
 
 414.4
 
-3. Für Bauten, die gemäss der kantonalen Planung der Sporthallen
-mehreren Gemeinden zur Verfügung stehen, wird ein zusätzlicher
-Beitrag von 6 % gewährt.
-4. Grundlage für die Berechnung der Beiträge ist ein vom Staatsrat für
-jeden Sporthallentyp aufgrund der durchschnittlichen Baukosten
-festgelegter Pauschalbetrag.
-Art. 2ter
-...
-2 Der Beitrag an die Mietzinse wird jährlich ausbezahlt.
-3 Die Vorschriften für die Berechnung der Beiträge für Bauten sind
-sinngemäss auf die Berechnung der Beiträge für Mietzinse anwendbar.
-Art. 3
-1 Das Verfahren und die Beitragsbedingungen werden vom Staatsrat in
-einem Reglement festgesetzt.
-2 Der Staatsrat setzt, auf Antrag der für die Schulbauten zuständigen
-Direktion 1), die jeweiligen Beiträge fest.
-3 Die Auszahlung der Beiträge erfolgt gemäss den Bestimmungen des
-Finanzgesetzes vom 15. November 1960 und im Rahmen des
-Staatsvoranschlages.
-1) Heute: Direktion für Erziehung, Kultur und Sport.
+2 Sie behandelt in Zusammenarbeit mit der für die Bauten und das Mobiliar
 
-Art. 4
-Der Bau oder Umbau von Schulhäusern, der im Zeitpunkt der
-Inkraftsetzung
-dieses
-Dekretes
-bereits
-Gegenstand
-eines
-Beitragsbeschlusses war, wird gemäss dem gefassten Beschluss
-subventioniert.
-Art. 5
-Das Dekret vom 22. Mai 1957 betreffend die Beitragsleistung an
-Schulhausbauten ist aufgehoben.
-Art. 6
-Der Staatsrat ist mit dem Vollzug dieses Dekretes beauftragt.
+des Staates zuständigen Direktion 2) alle technischen Fragen, die mit den
+Schulbauten verbunden sind.
+3 Sie übt die Befugnisse aus, die nicht einem anderen Organ übertragen
+sind.
+1) Heute : Direktion für Erziehung, Kultur und Sport.
+2) Heute: Raumplanungs-, Umwelt- und Baudirektion.
+
+Art. 7
+Kommission für Schulbauten
+1 Es wird eine Kommission für Schulbauten (die Kommission) geschaffen.
+2 Die Kommission ist ein beratendes Organ, das der Direktion
+administrativ zugewiesen ist.
+3 Der Staatsrat legt die Zusammensetzung, die Organisation und die
+Arbeitsweise der Kommission fest und ernennt die Mitglieder, den
+Präsidenten und den Vizepräsidenten.
+4 Die Kommission übt die folgenden Befugnisse aus:
+a) Sie prüft beim Vorgesuch das Raumprogramm und die Wahl des
+Grundstücks.
+b) Sie prüft das Vorprojekt und den ungefähren Voranschlag und nimmt
+Stellung.
+c) Sie prüft das Projekt und den definitiven Voranschlag und nimmt
+zuhanden der Direktion Stellung.
+d) Sie prüft die beantragten beitragsberechtigten Arbeiten und nimmt
+Stellung dazu.
+e) Sie kann von der Direktion zu anderen Bauten des Staates beigezogen
+werden.
+5 Die Kommission kann in ihren Zuständigkeitsbereichen Vorschläge und
+Empfehlungen abgeben.
+3. KAPITEL
+Bedingungen der Beitragsgewährung
+Art. 8
+
+Bedürfnisklausel
+a) Im Allgemeinen
+Es können nur die Ausgaben subventioniert werden, die einem
+anerkannten Bedürfnis entsprechen, das aus einer Überprüfung der lokalen
+und regionalen Daten hervorgeht, und die mit den Bestimmungen dieses
+3
+
+Schulbauten, Beiträge – G
+
+414.4
+
+Gesetzes und dessen Ausführungsreglementierung übereinstimmen. Die
+Anerkennung des Bedürfnisses erfolgt
+a) bei Kindergärten und Primarschulen: durch die Direktion;
+b) bei Orientierungsschulen: durch den Staatsrat, auf Antrag der
+Direktion.
+Art. 9
+b) Bau von Sporthallen
+Es können nur Sporthallen subventioniert werden, die gemäss der
+kantonalen Planung der Sporthallen einem Bedürfnis entsprechen. Diese
+Planung wird vom Staatsrat beschlossen und angepasst. Weiter müssen sie
+durch einen zu erwartenden ausreichenden Grad an schulischer Nutzung
+gerechtfertigt sein. Dieser Nutzungsgrad wird im Ausführungsreglement
+festgelegt.
+Art. 10
+
+Gesetzgebung über das öffentliche Beschaffungswesen, die
+Baupolizei und die Gemeinden
+Wer einen Beitrag erhält, muss die Gesetzgebung über das öffentliche
+Beschaffungswesen, über den Wald und den Schutz vor Naturereignissen
+und über die Energie, die baupolizeilichen Bestimmungen und die
+Gesetzgebung über die Gemeinden einhalten.
+4. KAPITEL
+Beitragsberechnung
+Art. 11
+Beitragshöhe
+1 Die Kosten für die Realisierung neuer Infrastrukturen oder die
+Erweiterung bestehender Infrastrukturen werden pauschal subventioniert.
+Liegen die tatsächlichen Kosten jedoch unter dem Pauschalbetrag, so wird
+der Beitrag auf der Basis der tatsächlichen Kosten berechnet.
+2 Die Beiträge an Umbauten werden auf der Basis der tatsächlichen Kosten
+berechnet; sie dürfen jedoch den Pauschalbetrag nicht übersteigen.
+3 Das Mobiliar und die didaktische Ausrüstung werden auf der Basis der
+tatsächlichen Kosten und der Qualitäts- und Quantitätsstandards, die im
+Ausführungsreglement festgelegt werden, subventioniert.
+4 Umgebung, Pausenhöfe, Trockenplätze und 100-Meter-Laufbahnen der
+Orientierungsschulen werden auf der Basis der tatsächlichen Kosten und
+der Qualitäts- und Quantitätsstandards, die im Ausführungsreglement
+festgelegt werden, subventioniert.
+
+4
+
+414.4
+
+Schulbauten, Beiträge – G
+
+5 Mit Ausnahme der Beiträge an die Mietkosten werden keine Beiträge
+
+unter 15 000 Franken gewährt.
+6 Die Pauschalen können periodisch der Preisentwicklung angepasst
+werden (Baupreisindex Espace Mittelland).
+Art. 12
+
+Beitragssätze
+a) Kindergärten und Primarschulen
+1 Der Beitragssatz hängt von der Finanzkraft ab, die aus der Berechnung
+der Klassifikation der Gemeinden hervorgeht. Die Skala für die
+Gewährung von Beiträgen an Bauten und Umbauten von Kindergartenund Primarschulgebäuden wird wie folgt festgelegt:
+Finanzkraftindex
+
+Anwendbarer Satz in %
+
+< 60
+
+37
+
+> 60–65
+
+34
+
+> 65–70
+
+31
+
+> 70–75
+
+28
+
+> 75–80
+
+25
+
+> 80–85
+
+22
+
+> 85–90
+
+19
+
+> 90–95
+
+16
+
+> 95–100
+
+13
+
+> 100–110
+
+10
+
+> 110–120
+
+9
+
+> 120–130
+
+8
+
+> 130–140
+
+7
+
+> 140–150
+
+6
+
+> 150–160
+
+5
+
+> 160–170
+
+4
+5
+
+414.4
+
+Schulbauten, Beiträge – G
+
+> 170–180
 
 3
+
+> 180–190
+
+2
+
+> 190
+
+1
+
+2 Werden die Bauten oder Umbauten von mehreren Gemeinden oder einem
+Gemeindeverband realisiert oder finanziert, so wird der bestimmende Satz
+für die Berechnung des jeder Gemeinde gewährten Beitrags erreicht, indem
+der unter Absatz 1 vorgesehene Satz mit der Einwohnerzahl der
+betreffenden Gemeinde multipliziert und die erreichte Summe durch die
+Gesamteinwohnerzahl der betroffenen Gemeinden dividiert wird.
+3 Bei den anerkannten Umbauarbeiten werden auf den Gesamtkosten 10 %
+für den laufenden Unterhalt abgezogen.
+
+Art. 13
+b) Orientierungsschulgebäude
+Der Beitragssatz beträgt bei den Gebäuden der Orientierungsschule 45 % des
+beitragsberechtigten Betrags.
+5. KAPITEL
+Verfahren
+Art. 14
+Vorgesuch
+1 Gemeinden oder Gemeindeverbände, die Arbeiten ausserhalb des
+laufenden Unterhalts planen, müssen spätestens im Stadium des
+Vorprojekts bei der Direktion ein Vorgesuch einreichen.
+2 Die Direktion prüft das Gesuch aufgrund der Angaben und mit Rücksicht
+auf die Prognosen der Schülerstatistik sowie auf pädagogische,
+betriebliche und wirtschaftliche Kriterien.
+Art. 15
+Genehmigung des Raumprogramms
+Das Raumprogramm wird der Direktion auf Antrag der Kommission zur
+Genehmigung vorgelegt.
+Art. 16
+Stellungnahme zum provisorischen Beitragsbetrag
+Das definitive Projekt und die Kostenvoranschläge werden von der
+Direktion auf Antrag der Kommission geprüft. In den Grenzen der
+Verpflichtungskredite, die vom Grossen Rat beschlossen wurden, heisst
+
+6
+
+Schulbauten, Beiträge – G
+
+414.4
+
+der Staatsrat das Projekt gut und beschliesst den provisorischen
+Beitragsbetrag.
+Art. 17
+
+Zuständige Behörde für den Entscheid über den Bau, den Kauf,
+die Miete oder den Umbau
+1 Bei den Kindergarten- und Primarschulbauten liegt der Entscheid über
+den Bau, den Kauf, die Miete oder den Umbau bei der Gemeinde oder den
+betroffenen
+Gemeinden,
+gegebenenfalls
+beim
+betroffenen
+Gemeindeverband.
+2 Bei Orientierungsschulbauten liegt der Entscheid über den Bau, den
+Kauf, die Miete oder den Umbau beim Staatsrat auf Antrag der betroffenen
+Gemeinde oder Gemeinden oder des betroffenen Gemeindeverbands und
+der Kommission.
+Art. 18
+Festlegung des Betrags
+Anhand der vorgelegten Rechnungen nimmt die Direktion zuhanden des
+Staatsrates Stellung zum definitiven Betrag.
+Art. 19
+
+Beitragsgewährung
+a) Kindergärten und Primarschulen
+Bei den Kindergarten- und Primarschulbauten entscheidet der Staatsrat
+über die Beitragsgewährung. Dabei berücksichtigt er die Elemente, die
+aufgrund der Situation zum Zeitpunkt der Genehmigung des definitiven
+Projekts festgelegt wurden.
+Art. 20
+b) Orientierungsschulen
+Der Staatsrat entscheidet über die Gewährung von Beiträgen an Bauten der
+Orientierungsschule im Rahmen eines vom Grossen Rat bewilligten
+Verpflichtungskredits.
+Art. 21
+Zahlung des Beitrags
+Der Beitrag wird entsprechend den budgetären Möglichkeiten ausbezahlt.
+Art. 22
+Akontozahlungen
+1 Wird eine Teilabrechnung vorgelegt, so kann die Direktion während der
+Bauarbeiten Akontozahlungen leisten, die in einem Verhältnis zu den
+voraussichtlichen Ausgaben stehen.
+2 Der Betrag der Akontozahlung entspricht dem Verhältnis der
+beitragsberechtigten Ausgaben gemäss Teilabrechnung zum Total der
+beitragsberechtigten Ausgaben gemäss genehmigtem Voranschlag.
+7
+
+Schulbauten, Beiträge – G
+
+414.4
+
+3 Diese Akontozahlungen dürfen in keinem Fall insgesamt höher sein als
+
+80 % des provisorisch festgelegten Gesamtbeitrags.
+Art. 23
+Rückerstattung
+1 Wird ein Bau, an den ein Beitrag gezahlt wurde, nicht mehr für
+schulische Zwecke genutzt, so ist die Gemeinde oder der
+Gemeindeverband zur Rückerstattung des Beitrags verpflichtet.
+2 Der Rückerstattungsbetrag entspricht dem ausbezahlten Beitrag,
+abzüglich 5 % je vollständiges Nutzungsjahr bei einem Bau
+beziehungsweise 10 % je vollständiges Nutzungsjahr bei provisorischen
+Pavillons.
+Art. 24
+Rechtsmittel
+1 Die in Anwendung dieses Gesetzes getroffenen Entscheide können mit
+Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
+angefochten werden.
+2 Ein Entscheid über die Genehmigung eines definitiven Projekts oder über
+die Gewährung oder die Verweigerung einer Subvention kann jedoch mit
+Einsprache bei der Behörde, die den Entscheid getroffen hat, angefochten
+werden.
+6. KAPITEL
+Schlussbestimmungen
+Art. 25
+Übergangsbestimmungen
+Die Projekte für Kindergarten- und Primarschulbauten, deren
+Raumprogramm beim Inkrafttreten dieses Gesetzes bereits von der
+Direktion genehmigt wurde, werden nach bisherigem Recht behandelt.
+2 Die Projekte für Orientierungsschulbauten, die zum Zeitpunkt des
+Inkrafttretens dieses Gesetzes bereits vom Staatsrat bewilligt wurden oder
+für die bereits ein Beitrag festgelegt wurde, werden nach bisherigem Recht
+behandelt.
+1
+
+Art. 26
+Änderung bisherigen Rechts
+Das Gesetz vom 8. Mai 2003 über die Freien öffentlichen Schulen (SGF
+411.4.1) wird wie folgt geändert:
+…
+
+8
+
+Schulbauten, Beiträge – G
+
+414.4
+
+Art. 27
+Aufhebung bisherigen Rechts
+Aufgehoben werden:
+a) das Dekret vom 10. Februar 1976 über die Beiträge an Primarschulund Kindergartenbauten (SGF 414.4);
+b) das Gesetz vom 14. Februar 1951 über den Mittelschul- und
+Sekundarunterricht [Schulbauten] (SGF 414.5).
+Art. 28
+Inkrafttreten
+Der Staatsrat bestimmt das Inkrafttreten dieses Gesetzes. 1)
+1) Datum des Inkrafttretens: 1. Juli 2006 (StRB 29.11.2005).
+
+9
