@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/641"
 title: "Ordonnance du DETEC du 8 septembre 2004 sur les données figurant sur l'étiquette Energie des automobiles neuves (OEEA)"
 short: "OEEA"
 lang: "fr"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/641/20041001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-641-20041001-fr-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/641/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-641-20060701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des automobiles neuves
 730.011.1
 
 (OEEA)
-du 8 septembre 2004 (Etat le 5 octobre 2004)
+du 8 septembre 2004 (Etat le 27 juin 2006)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication,
@@ -25,11 +25,11 @@ vu les ch. 2.1.4 et 2.2.3 de l’appendice 3.6 de l’ordonnance du 7 décembre 
 sur l’énergie (OEne)1,
 arrête:
 Art. 1
-Le gaz carburant est constitué à raison de 10 pour cent de biocarburant.
-Art. 2
+Le gaz carburant est constitué à raison de 10 % de biocarburant.
+Art. 22
 Les émissions moyennes de CO2 de tous les modèles d’automobiles neuves offertes
-à la vente s’élèvent à 200 g/km.
-Art. 3
+à la vente s’élèvent à 204 g/km.
+Art. 33
 La catégorie d’efficacité énergétique doit être indiquée comme suit:
 Catégorie
 
@@ -43,17 +43,21 @@ E
 F
 G
 
-< 18.90
-> 18.90 à < 20.74
-> 20.74 à < 22.58
-> 22.58 à < 24.42
-> 24.42 à < 26.26
-> 26.26 à < 28.10
-> 28.10
+< 26.54
+> 26.54 à < 29.45
+> 29.45 à < 32.36
+> 32.36 à < 35.27
+> 35.27 à < 38.18
+> 38.18 à < 41.09
+> 41.09
 
 RO 2004 4269
 1
 RS 730.01
+2
+Nouvelle teneur selon le ch. I de l'O du DETEC du 12 juin 2006 (RO 2006 2435).
+3
+Nouvelle teneur selon le ch. I de l'O du DETEC du 12 juin 2006 (RO 2006 2435).
 
 1
 
@@ -66,36 +70,36 @@ Sont abrogées:
 1.
 
 L’ordonnance du 18 mai 1994 sur la procédure d’expertise énergétique des
-télécopieurs2;
+télécopieurs4;
 
 2.
 
 L’ordonnance du 29 août 1994 sur la procédure d’expertise énergétique des
-photocopieurs à procédé électrostatique pour papier normal3;
+photocopieurs à procédé électrostatique pour papier normal5;
 
 3.
 
 L’ordonnance du 29 août 1994 sur la procédure d’expertise énergétique des
-imprimantes4;
+imprimantes6;
 
 4.
 
 L’ordonnance du 29 août 1994 sur la procédure d’expertise énergétique des
-téléviseurs fonctionnant sur le réseau5;
+téléviseurs fonctionnant sur le réseau7;
 
 5.
 
 L’ordonnance du 29 août 1994 sur la procédure d’expertise énergétique des
-magnétoscopes domestiques6.
+magnétoscopes domestiques8.
 
 Art. 5
 La présente ordonnance entre en vigueur le 1er octobre 2004.
 
-2
-3
 4
 5
 6
+7
+8
 
 2
 

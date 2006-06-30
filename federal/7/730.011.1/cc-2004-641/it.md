@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/641"
 title: "Ordinanza del DATEC dell' 8 settembre 2004 concernente le indicazioni dell'etichetta Energia per le nuove automobili (OEEA)"
 short: "OEEA"
 lang: "it"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/641/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-641-20041001-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/641/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-641-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ per le nuove automobili
 730.011.1
 
 (OEEA)
-dell’8 settembre 2004 (Stato 5 ottobre 2004)
+dell’8 settembre 2004 (Stato 27 giugno 2006)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni,
@@ -27,10 +27,10 @@ ordina:
 Art. 1
 La quota di biocarburante contenuta nella miscela di gas naturale corrisponde al
 10 per cento.
-Art. 2
+Art. 22
 Le emissioni medie di CO2 di tutti i modelli di nuove automobili ammontano a
-200 g/km.
-Art. 3
+204 g/km.
+Art. 33
 La categoria di efficienza energetica deve essere indicata come segue:
 Categoria
 
@@ -44,63 +44,68 @@ E
 F
 G
 
-< 18.90
-> 18.90 fino < 20.74
-> 20.74 fino < 22.58
-> 22.58 fino < 24.42
-> 24.42 fino < 26.26
-> 26.26 fino < 28.10
-> 28.10
-
-Art. 4
-Le seguenti ordinanze sono abrogate:
-1.
-
-ordinanza del 18 maggio 19942 sulla procedura di omologazione energetica
-per apparecchi telefax;
+< 26.54
+> 26.54 fino < 29.45
+> 29.45 fino < 32.36
+> 32.36 fino < 35.27
+> 37.27 fino < 38.18
+> 38.18 fino < 41.09
+> 41.09
 
 RU 2004 4269
 1
 RS 730.01
 2
-[RU 1994 1179]
+Nuovo testo giusta il n. I dell'O del DATEC del 12 giu. 2006 (RU 2006 2435).
+3
+Nuovo testo giusta il n. I dell'O del DATEC del 12 giu. 2006 (RU 2006 2435).
 
 1
 
 730.011.1
+
+Energia
+
+Art. 4
+Le seguenti ordinanze sono abrogate:
+1.
+
+ordinanza del 18 maggio 19944 sulla procedura di omologazione energetica
+per apparecchi telefax;
+
 2.
 
-ordinanza del 29 agosto 19943 sulla procedura di omologazione energetica
+ordinanza del 29 agosto 19945 sulla procedura di omologazione energetica
 per le copiatrici con procedimento elettrostatico di riproduzione su carta
 normale;
 
 3.
 
-ordinanza del 29 agosto 19944 sulla procedura di omologazione energetica
+ordinanza del 29 agosto 19946 sulla procedura di omologazione energetica
 per le stampanti;
 
 4.
 
-ordinanza del 29 agosto 19945 sulla procedura di omologazione energetica
+ordinanza del 29 agosto 19947 sulla procedura di omologazione energetica
 per i televisori alimentati a rete;
 
 5.
 
-ordinanza del 29 agosto 19946 sulla procedura di omologazione energetica
+ordinanza del 29 agosto 19948 sulla procedura di omologazione energetica
 per i videoregistratori ad uso privato.
 
 Art. 5
 La presente ordinanza entra in vigore il 1° ottobre 2004.
 
-3
 4
 5
 6
+7
+8
 
 2
 
-Energia
-
+[RU 1994 1179]
 [RU 1994 2130]
 [RU 1994 2133]
 [RU 1994 2137]
