@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "215.400"
 title: "Legge cantonale di applicazione alla Legge federale sull’acquisto di fondi da parte di persone all’estero"
 lang: "it"
-version: "2004-11-12"
-source: "https://www.lexfind.ch/tolv/103812/it"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/103814/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19975"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ federale sull’acquisto di fondi da parte
 di persone all’estero (LAFE)
 (del 21 marzo 1988)
 IL GRAN CONSIGLIO
-DELLA REPUBBLICA E CANTONE DEL TICINO
+DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 23 giugno 1987 n. 3199 del Consiglio di Stato
 in applicazione degli art. 3 e 36 della Legge federale sull’acquisto di fondi da parte di persone all’estero del
 16 dicembre 19831) (LAFE),
@@ -92,6 +92,8 @@ VI. Autorità 1. Autorità distrettuale di prima istanza
 Art. 7
 ogni distretto, una commissione composta dell’Uﬃciale dei registri, presidente, di due membri e di due
 supplenti, tutti nominati dal Consiglio di Stato.
+1a
+La giurisdizione della commissione corrisponde a quella dell’ufficio del registro fondiario. 6)
 2La Commissione designa il vice presidente ed ha sede presso l’Uﬃcio dei registri. I supplenti sono
 convocati ad ogni seduta della commissione con voto puramente consultivo.
 2. Autorità legittimata a ricorrere
@@ -128,8 +130,8 @@ notificato il ricorso.
 2La domanda di ricusa dei membri dell’autorità di prima istanza è decisa dal presidente della commissione
 cantonale di ricorso. Quella dei membri delle altre autorità dal presidente del Tribunale di appello.
 3All’astensione si applica l’art. 32 cpv. 1 e 6 LPAmm. Le autorità che decidono sull’astensione sono quelle
-di cui al capoverso precedente.
 
+di cui al capoverso precedente.
 6. Vigilanza
 1Per la vigilanza sulle autorità previste dalla presente legge e per le misure disciplinari nei
 Art. 12
@@ -191,8 +193,8 @@ Le azioni di rimozione dello stato illecito (art. 27 LAFE) sono di competenza de
 Art. 22
 Tutte le autorità cantonali tengono un registro nel quale iscrivono in ordine cronologico, le istanze
 di approvazione, il nome delle parti, la natura del contratto, il valore (prezzo e valore di stima) dei terreni, la
-loro ubicazione ed estensione, come pure il corso e l’esito del procedimento. Ogni atto processuale deve
 
+loro ubicazione ed estensione, come pure il corso e l’esito del procedimento. Ogni atto processuale deve
 essere indicato con la data.
 VIII. Iscrizione a registro fondiario e registro di commercio
 1L’Uﬃciale registra immediatamente nel giornale del registro fondiario la richiesta di iscrizione
@@ -210,7 +212,7 @@ degli oneri imposti con autorizzazioni concernenti fondi siti nella loro giurisd
 fondato indizio di irregolarità essi informano l’autorità di prima istanza e le autorità legittimate a ricorrere
 (art. 27 cpv. 1 LAFE e 11 cpv. 5 OAFE).
 X. Perseguimento penale
-Art. 256) I reati previsti dagli art. 28, 29, 30 e 31 LAFE sono perseguiti, se trattasi:
+Art. 257) I reati previsti dagli art. 28, 29, 30 e 31 LAFE sono perseguiti, se trattasi:
 a) di contravvenzioni, giusta la Legge di procedura per le contravvenzioni;
 b) di delitti, giusta la procedura ordinaria.
 XI. Tasse
@@ -227,7 +229,7 @@ Art. 28
 16 dicembre 1983 sull’acquisto di fondi da parte di persone all’estero (LAFE) del 15 gennaio 1985 e il
 decreto esecutivo di proroga del 9 dicembre 1987.
 2Trascorsi i termini per l’esercizio del diritto di referendum e ottenuta l’approvazione del Consiglio federale,
-giusta l’art. 36 cpv. 3 LAFE, la presente legge entra in vigore 7)con la pubblicazione nel Bollettino uﬃciale
+giusta l’art. 36 cpv. 3 LAFE, la presente legge entra in vigore 8)con la pubblicazione nel Bollettino uﬃciale
 delle leggi e degli atti esecutivi.
 IL CONSIGLIO DI STATO, visto l’art. 28 cpv. 2 della legge che precede;
 o r d i n a :
@@ -260,8 +262,12 @@ Cpv. introdotto dalla L 23.4.1990; in vigore dal 7.2.1992 - BU 1992, 59.
 
 6)
 
-Art. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 388.
+Cpv. introdotto dalla L 27.9.2005; in vigore dal 1.7.2006 - BU 2005, 393.
 
 7)
+
+Art. modificato dal DL 20.9.2004; in vigore dal 12.11.2004 - BU 2004, 388.
+
+8)
 
 Entrata in vigore: 21 giugno 1988 - BU 1988, 177.
