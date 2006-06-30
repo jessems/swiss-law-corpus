@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060601-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 25 aprile 2006)
+del 25 novembre 1998 (Stato 20 giugno 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43 e 47 della legge del 21 marzo 19971 sull’organizzazione del
@@ -108,24 +108,34 @@ Procedura di corapporto
 
 federale. Deve permettergli di concentrare le deliberazioni sugli aspetti essenziali
 dell’affare.
-2 Il dipartimento responsabile presenta tempestivamente alla Cancelleria federale la
+1bis La procedura di corapporto ha inizio il giorno in cui il Dipartimento responsabile
+firma la proposta.2
+2 Il Dipartimento responsabile presenta tempestivamente alla Cancelleria federale la
 
-proposta definitiva per la procedura di corapporto.
+proposta firmata per la procedura di corapporto.3
 
 2
+3
+
+2
+
+Introdotto dal n. 1 dell’all. 2 all’O del 24 mag. 2006 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.31).
+Nuovo testo giusta il n. 1 dell’all. 2 all’O del 24 mag. 2006 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.31).
 
 Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
-Capitolo 1a:2
+Capitolo 1a:4
 Richieste di informazioni dei parlamentari e delle commissioni
 parlamentari
 Art. 5a
 1 Il dipartimento competente decide in merito alle richieste di informazioni presenta-
 
 te da parlamentari e da commissioni parlamentari secondo gli articoli 7 e 150 della
-legge del 13 dicembre 20023 sul Parlamento. Se tra il richiedente e il dipartimento
+legge del 13 dicembre 20025 sul Parlamento. Se tra il richiedente e il dipartimento
 competente non vi è unanimità di vedute circa l’estensione dei diritti d’informazione, decide il Consiglio federale.
 2 Il Consiglio federale decide in ogni caso:
 
@@ -153,10 +163,10 @@ Composizione
 
 1 L’Amministrazione federale si compone delle seguenti unità amministrative:
 
-2
-3
 4
 5
+6
+7
 
 a.
 
@@ -176,8 +186,8 @@ gli uffici, nonché le loro ulteriori suddivisioni;
 
 e.
 
-le commissioni di autorità (senza le commissioni di ricorso secondo gli articoli 71a a 71d della LF del 20 dic. 19684 sulla procedura amministrativa,
-PA, rispettivamente l’O del 3 feb. 19935 concernente l’organizzazione e la
+le commissioni di autorità (senza le commissioni di ricorso secondo gli articoli 71a a 71d della LF del 20 dic. 19686 sulla procedura amministrativa,
+PA, rispettivamente l’O del 3 feb. 19937 concernente l’organizzazione e la
 procedura delle commissioni federali di ricorso e d’arbitrato), nonché altre
 unità amministrativamente aggregate;
 
@@ -200,11 +210,11 @@ Organizzazione dell’Amministrazione federale
 funzioni.
 3 Le unità amministrative secondo il capoverso 1 lettere a-d costituiscono l’Ammi-
 
-nistrazione federale centrale; quelle secondo il capoverso 1 lettere e ed f, l’Amministrazione federale decentralizzata.6
+nistrazione federale centrale; quelle secondo il capoverso 1 lettere e ed f, l’Amministrazione federale decentralizzata.8
 4 Le unità amministrative dell’Amministrazione federale centrale (senza le suddivi-
 
 sioni interne degli uffici) e le unità più importanti dell’Amministrazione federale
-decentralizzata sono elencate nell’allegato.7
+decentralizzata sono elencate nell’allegato.9
 Art. 7
 
 L’Amministrazione federale centrale
@@ -217,7 +227,7 @@ dell’attività amministrativa. Dipendono dalle istruzioni del dipartimento e g
 subordinate.
 2 Gli uffici sono direttamente subordinati al dipartimento. Possono essere riuniti in
 gruppi, se la gestione del dipartimento ne può risultare agevolata.
-3 ...8
+3 ...10
 
 Art. 8
 
@@ -235,12 +245,12 @@ concerne la gestione delle risorse, all’Amministrazione federale centrale; non
 dica e propri organi e costituiscono un’entità contabile distinta.
 
 Sezione 2: ...
-Art. 9 e 109
+Art. 9 e 1011
 
-6
-7
 8
 9
+10
+11
 
 4
 
@@ -399,7 +409,7 @@ Organizzazione del Governo e dell’Amministrazione - O
 
 172.010.1
 
-rie previste dalla legge federale del 6 ottobre 198910 sulle finanze della Confederazione e dalla relativa ordinanza dell’11 giugno 199011;
+rie previste dalla legge federale del 6 ottobre 198912 sulle finanze della Confederazione e dalla relativa ordinanza dell’11 giugno 199013;
 b.
 
 pianificazioni specifiche relative a singoli ambiti della politica della Confederazione o a settori di questi ambiti;
@@ -421,7 +431,7 @@ siglio federale, rispettivamente dei Dipartimenti.
 Art. 18
 
 Linee direttive della politica di Governo
-(art. 45bis LRC12)
+(art. 45bis LRC14)
 
 1 Le linee direttive della politica di Governo danno un orientamento politico globale
 
@@ -445,10 +455,10 @@ e designano gli affari da licenziare a destinazione delle Camere federali.
 siglio federale secondo l’articolo 2, per la supervisione secondo l’articolo 21, per la
 vigilanza secondo la sezione 5, nonché per la presentazione del rapporto annuo di
 
-10
-11
-
 12
+13
+
+14
 
 RS 611.0
 [RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 n. I 42 3043, 1999 1167 all. n. 5,
@@ -458,9 +468,9 @@ Art. 76]. Vedi ora l’Ô del 5 apr. 2006 sulle finanze della Confederazione (SR
 1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
 1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
 1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4,
-1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1,
-2002 3371 all. n. 1, 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002
-sul Parlamento (RS 171.10).
+1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all.
+n. 1, 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002 sul Parlamento
+(RS 171.10).
 
 7
 
@@ -468,7 +478,7 @@ sul Parlamento (RS 171.10).
 
 Organizzazione dell’Amministrazione federale
 
-gestione secondo l’articolo 45 della legge del 23 marzo 196213 sui rapporti fra i
+gestione secondo l’articolo 45 della legge del 23 marzo 196215 sui rapporti fra i
 Consigli (LRC).
 Art. 20
 
@@ -480,7 +490,7 @@ Obiettivi annui dei dipartimenti e della Cancelleria federale
 pianificazioni del Consiglio federale e glieli sottopongono per conoscenza.
 2 Riferiscono sulla loro attività nel quadro della presentazione del rapporto annuo di
 
-gestione del Consiglio federale in virtù dell’articolo 45 LRC14.
+gestione del Consiglio federale in virtù dell’articolo 45 LRC16.
 Art. 21
 
 Supervisione
@@ -505,14 +515,14 @@ degli atti. Prendono i provvedimenti organizzativi, amministrativi e tecnici nec
 per una regolare costituzione e gestione degli atti.
 2 L’Archivio federale coordina e controlla la gestione degli atti e assiste le unità
 amministrative.
-3 L’Ufficio federale dell’informatica e della telecomunicazione15 coordina e sostiene
+3 L’Ufficio federale dell’informatica e della telecomunicazione17 coordina e sostiene
 l’impiego di mezzi informatici per la gestione degli atti, segnatamente nel campo
 della burotica.
 4 Per il resto si applica la legislazione federale sull’archiviazione.
 
-13
-14
 15
+16
+17
 
 8
 
@@ -525,7 +535,7 @@ Organizzazione del Governo e dell’Amministrazione - O
 172.010.1
 
 Sezione 4: Informazione e comunicazione
-(art. 10, 10a, 11, 34, 40 e 54 LOGA)16
+(art. 10, 10a, 11, 34, 40 e 54 LOGA)18
 
 Art. 23
 1 La Cancelleria federale è competente, in collaborazione con i dipartimenti, per
@@ -561,7 +571,7 @@ di cui negli articoli 11 e 12.
 zione e sulle persone conformemente all’articolo 2 capoverso 4 LOGA è disciplinata, quanto all’oggetto, all’estensione e ai principi, dalla legislazione speciale e
 rispetta il corrispondente grado di autonomia.
 
-16
+18
 
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
 (RU 2002 2827).
@@ -591,7 +601,7 @@ all’esame periodico di particolari settori.
 
 controlli sono affidati di massima a speciali servizi indipendenti dalle unità
 amministrative controllate.
-Art. 2617
+Art. 2619
 
 Controllo da parte del Consiglio federale
 (art. 8 cpv. 3 e 4, 25 cpv. 2 lett. c e d, 32 lett. e LOGA)
@@ -600,7 +610,7 @@ Nell’esercizio dei compiti legali di controllo, il Consiglio federale e il pre
 della Confederazione sono assistiti dalla Cancelleria federale. Per chiarire questioni
 interdipartimentali è possibile ricorrere a gruppi di lavoro giusta l’articolo 56 LOGA
 o a una consulenza esterna ai sensi dell’articolo 57 LOGA.
-Art. 2718
+Art. 2720
 
 Controllo dei compiti della Confederazione
 (art. 5 LOGA)
@@ -612,7 +622,7 @@ necessità e della conformità ai principi degli articoli 11 e 12; provvedono af
 vengano prese le corrispondenti misure di adeguamento e di rinuncia.
 2 La Conferenza dei Segretari generali assume un ruolo di coordinamento.
 
-Sezione 6:19 Inchiesta amministrativa
+Sezione 6:21 Inchiesta amministrativa
 Art. 27a
 
 Scopo
@@ -624,12 +634,12 @@ d’ufficio per salvaguardare l’interesse pubblico.
 2 L’inchiesta amministrativa non è diretta contro una persona determinata. Sono fatti
 
 salvi l’inchiesta disciplinare ai sensi dell’articolo 98 dell’ordinanza del 3 luglio
-200120 sul personale federale nonché i procedimenti penali.
+200122 sul personale federale nonché i procedimenti penali.
 
-17
-18
 19
 20
+21
+22
 
 10
 
@@ -691,7 +701,7 @@ Queste agiscono in veste di mandatari dell’autorità che ordina l’inchiesta.
 3 L’organo d’inchiesta può, nei limiti del suo mandato, emanare le necessarie istru-
 
 zioni ma non decisioni formali.
-4 Le disposizioni concernenti la ricusazione di cui all’articolo 10 PA21 sono applica-
+4 Le disposizioni concernenti la ricusazione di cui all’articolo 10 PA23 sono applica-
 
 bili per analogia.
 Art. 27e
@@ -702,7 +712,7 @@ Mandato d’inchiesta
 
 sono descritti segnatamente:
 
-21
+23
 
 a.
 
@@ -767,7 +777,7 @@ Esecuzione
 1 Per
 
 accertare i fatti, l’organo d’inchiesta si attiene ai mezzi di prova di cui
-all’articolo 12 PA22. Nell’ambito dell’inchiesta amministrativa non si procede però
+all’articolo 12 PA24. Nell’ambito dell’inchiesta amministrativa non si procede però
 all’audizione di testimoni.
 
 2 Le autorità e gli impiegati della Confederazione coinvolti nell’inchiesta ammini-
@@ -803,10 +813,10 @@ Protezione dei dati personali
 
 Ogni servizio amministrativo invitato dall’organo d’inchiesta a rendere noti dati
 personali è tenuto, nella propria sfera di competenza, a garantire l’osservanza delle
-disposizioni della legge federale del 19 giugno 199223 sulla protezione dei dati.
+disposizioni della legge federale del 19 giugno 199225 sulla protezione dei dati.
 
-22
-23
+24
+25
 
 12
 
@@ -837,7 +847,7 @@ amministrativa.
 
 altri procedimenti, segnatamente di diritto del personale.
 
-Capitolo 3a:24 Approvazione di atti legislativi dei Cantoni
+Capitolo 3a:26 Approvazione di atti legislativi dei Cantoni
 Art. 27k
 
 Presentazione
@@ -871,7 +881,7 @@ Approvazione in casi non controversi
 Se il caso non è controverso, il dipartimento dà la sua approvazione entro due mesi
 dall’inoltro e la comunica ai Cantoni e alla Cancelleria federale.
 
-24
+26
 
 Introdotto dal n. I dell’O del 5 apr. 2006, in vigore dal 1° giu. 2006 (RU 2006 1269).
 
@@ -898,7 +908,7 @@ risposta.
 
 due mesi, proponendogli di approvare l’atto con riserva o di rifiutare l’approvazione.
 
-Capitolo 3b:25 Trattati intercantonali o dei Cantoni con l’estero
+Capitolo 3b:27 Trattati intercantonali o dei Cantoni con l’estero
 Art. 27o
 
 Informazione nei confronti della Confederazione
@@ -940,7 +950,7 @@ visione.
 3 Ai trattati dei Cantoni con l’estero conclusi per il tramite della Confederazione si
 
 applicano per analogia i capoversi 1 e 2.
-25
+27
 
 14
 
@@ -1035,7 +1045,7 @@ c.
 
 la procura a firmare;
 
-d.26
+d.28
 
 il ricorso a consulenti esterni da parte di gruppi e uffici.
 
@@ -1055,9 +1065,9 @@ timenti o la Cancelleria federale provvedono con istruzioni e documenti ausiliar
 buon funzionamento dell’Amministrazione.
 2 Le istruzioni e i documenti ausiliari disciplinano segnatamente:
 
-26
-27
 28
+29
+30
 
 16
 
@@ -1067,7 +1077,7 @@ la preparazione degli affari del Consiglio federale;
 
 b.
 
-...27
+...29
 
 c.
 
@@ -1084,7 +1094,7 @@ i principi dell’attribuzione delle competenze al livello adeguato;
 f.
 
 la procedura legislativa preliminare, nella misura in cui non sia disciplinata
-nell’ordinanza del 17 giugno 199128 sulla procedura di consultazione;
+nell’ordinanza del 17 giugno 199130 sulla procedura di consultazione;
 
 g.
 
@@ -1125,32 +1135,32 @@ m. il coordinamento dell’informazione e della comunicazione.
 
 Sezione 2:
 Autorizzazione a compiere atti per conto di uno Stato estero e di
-tribunali internazionali29
+tribunali internazionali31
 Art. 31
 1 Nel loro ambito, i dipartimenti e la Cancelleria federale decidono in merito alle
 
-autorizzazioni secondo l’articolo 271 numero 1 del Codice penale30 a compiere atti
+autorizzazioni secondo l’articolo 271 numero 1 del Codice penale32 a compiere atti
 per conto di uno Stato estero.
 1bis L’Ufficio federale di giustizia è competente per accordare le autorizzazioni ai
-sensi dell’articolo 22 del Decreto federale del 21 dicembre 199531 concernente la
+sensi dell’articolo 22 del Decreto federale del 21 dicembre 199533 concernente la
 cooperazione con i tribunali internazionali incaricati del perseguimento penale delle
-violazioni gravi del diritto internazionale umanitario.32
+violazioni gravi del diritto internazionale umanitario.34
 2 Casi di importanza fondamentale, politica o di altro genere vanno sottoposti al
 
 Consiglio federale.
 3 Le decisioni sono comunicate al Ministero pubblico della Confederazione e ai
 
-dipartimenti cointeressati.33
+dipartimenti cointeressati.35
 
 Sezione 3: ...
-Art. 3234
+Art. 3236
 
-29
-30
 31
 32
 33
 34
+35
+36
 
 Nuovo testo giusta il n. 2 dell’all. all’O del 19 dic. 2003, in vigore dal 1° feb. 2004
 (RU 2004 433).
@@ -1172,7 +1182,7 @@ Sezione 4:
 Gestione con mandato di prestazioni e budget globale (GEMAP)
 (art. 44 LOGA)
 
-Art. 3335
+Art. 3337
 
 Unità amministrative GEMAP
 
@@ -1205,7 +1215,7 @@ dipartimenti interessati.
 
 Sezione 5: Diritto previgente: abrogazione
 Art. 34
-Il decreto del Consiglio federale del 7 luglio 197136 che dà facoltà ai Dipartimenti e
+Il decreto del Consiglio federale del 7 luglio 197138 che dà facoltà ai Dipartimenti e
 alla Cancelleria federale di accordare l’autorizzazione prevista dall’articolo 271
 numero 1 del Codice penale svizzero è abrogato.
 
@@ -1214,10 +1224,10 @@ Art. 35
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 1999.
 2 Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza del 5 maggio
 
-199937 sull’organizzazione della Cancelleria federale.
-35
-36
+199939 sull’organizzazione della Cancelleria federale.
 37
+38
+39
 
 18
 
@@ -1230,7 +1240,7 @@ RS 172.210.10, in vigore dal 1° giu. 1999.
 
 Organizzazione del Governo e dell’Amministrazione - O
 
-Allegato38
+Allegato40
 (art. 6 cpv. 3)
 
 Elenco delle unità amministrative dell’Amministrazione federale
@@ -1242,15 +1252,15 @@ Chancellerie fédérale:
 Chanzlia federala:
 1. Unità dell’Amministrazione federale centrale:
 Nessuna
-2. Unità dell’Amministrazione federale decentralizzata:39
+2. Unità dell’Amministrazione federale decentralizzata:41
 Incaricato federale della protezione dei dati e della trasparenza
 Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter
 Préposé fédéral à la protection des données et à la transparence
 Incumbensà federal per la protecziun da datas e per la transparernza
 
-38
+40
 
-39
+41
 
 Aggiornato giusta l’art. 17 cpv. 4 dell’O del 14 giu. 1999 (RS 172.216.1), il n. 2 dell’all.
 all’O del 06 dic. 1999 sull’organizzazione del DATEC (RS 172.217.1), il n. II 5 dell’all.
@@ -1271,8 +1281,9 @@ del 3 nov. 2004 (RU 2004 4813), dal n. II 1 dell’O del 10 dic. 2004 (RU 2004 5
 dal n. 2 dell’all. all’O del 27 apr. 2005 (RU 2005 2885), dal n. II 1 dell’O del 26 ott. 2005,
 in vigore dal 1° gen. 2006 (RU 2005 5441) e dal n. III 1 dell’O del 10 mar. 2006
 (RU 2006 1089).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Di detta modificazione è stato tenuto conto in tutto il presente testo.
 
 19
 
@@ -1475,11 +1486,11 @@ Segreteria generale
 Generalsekretariat
 Secrétariat général
 Secretariat general
-Direzione della politica di sicurezza40
+Direzione della politica di sicurezza42
 Direktion für Sicherheitspolitik
 Direction de la politique de sécurité
 Direcziun da la politica da securezza
-Direzione del Servizio informazioni strategico41
+Direzione del Servizio informazioni strategico43
 Direktion für Strategischen Nachrichtendienst
 Direction du Renseignement stratégique
 Direcziun dal servetsch d’infurmaziuns strategic
@@ -1504,8 +1515,8 @@ Höhere Kaderausbildung der Armee
 Instruction supérieure des cadres de l’armée
 Instrucziun superiura dal cader da l’armada
 
-40
-41
+42
+43
 
 24
 
