@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "705.41"
 title: "LOI sur la profession d'architecte"
 lang: "fr"
-version: "1998-04-07"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3167c46a-04d8-476c-b5e5-b99b8e33af3f/html"
+version: "2006-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a6f5751a-50f5-4f4a-a1a3-91ea4f34344a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22690"
 format: "portal-html"
 ---
@@ -97,7 +97,7 @@ décrète
 
 ###### Art. 18[^12]
 
-<sup>1</sup> Les membres de la Chambre et leurs suppléants sont nommés par le Conseil d'Etat pour une période de quatre ans sur la proposition du Département des travaux publics. Les associations d'architectes reconnues au sens de la loi sur l'organisation professionnelle seront représentées au sein de la Chambre. Les membres de la Chambre sont rééligibles, mais deux fois seulement.
+<sup>1</sup> Les membres de la Chambre et leurs suppléants sont nommés par le Conseil d'Etat pour une période de cinq ans sur la proposition du Département des travaux publics. Les associations d'architectes reconnues au sens de la loi sur l'organisation professionnelle seront représentées au sein de la Chambre. Les membres de la Chambre sont rééligibles, mais deux fois seulement.
 
 ###### Art. 19
 
