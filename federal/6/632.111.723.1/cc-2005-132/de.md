@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2006-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20060201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20060201-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 21. Februar 2006)
+vom 27. Januar 2005 (Stand am 20. Juni 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -178,6 +178,7 @@ BUT
 EU
 
 4
+
 5
 6
 7
@@ -185,7 +186,8 @@ EU
 2
 
 Bereinigt durch Ziff. I der V des EFD vom 9. Mai 2005 (AS 2005 2255), vom
-28. Sept. 2005 (AS 2005 4685) und 31. Jan. 2006 (AS 2006 585).
+28. Sept. 2005 (AS 2005 4685), vom 31. Jan. 2006 (AS 2006 585) und vom 7. Juni 2006
+(AS 2006 2345).
 SR 632.10 Anhang
 Ziff. 1 des Anhangs zur V des EVD vom 7. Dez. 1998 über die Höhe der Beihilfen für
 Milchprodukte und Vorschriften für die Einfuhr von Vollmilchpulver (SR 916.350.21).
@@ -378,8 +380,8 @@ Zolltarifnummer
 9110/9190
 ex
 9910/9990
-1101. 0029
-1102. 1029
+1101. 0049
+1102. 1049
 1103. 1199
 ex
 1919
@@ -424,12 +426,12 @@ nach anderen Ländern
 82.95
 156.73
 43.23
-66.20b
-66.20b
-66.20b
-66.20b
-66.20b
-66.20b
+62.60b
+62.60b
+62.60b
+62.60b
+62.60b
+62.60b
 28.80
 0
 0
@@ -457,17 +459,17 @@ nach anderen Ländern
 82.95a
 156.73
 43.23
-67.40
-66.20b
-66.20b
-66.20b
-66.20b
-66.20b
+65.30
+65.30
+65.30
+65.30
+65.30
+65.30
 28.80
 51.51c
 51.51c
 51.26c
-14.65c, d
+14.65c d
 18.89c
 0c
 15.40c
@@ -537,11 +539,12 @@ c
 
 d
 
-Zur Herstellung von Produkten der Tarifnummer 2103.9000 1.05
+Zur Herstellung von Produkten der Tarifnummer 2103.9000
+1.05
 Der Ausfuhrbeitragsansatz entspricht der Preisdifferenz für
-Weichweizenmehl gemäss Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse des Abk. vom
-22. Juli 1972 zwischen der Schweizerischen Eidgenossenschaft
-und der Europäischen Wirtschaftsgemeinschaft
+Weichweizenmehl gemäss Protokoll Nr. 2 über bestimmte
+landwirtschaftliche Verarbeitungserzeugnisse des Abkommens
+vom 22. Juli 1972 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Wirtschaftsgemeinschaft
 (SR 0.632.401.2).
 Für Waren, die zu einem reduzierten Zollansatz eingeführt
 worden sind, entspricht der Ausfuhrbeitragsansatz dem
