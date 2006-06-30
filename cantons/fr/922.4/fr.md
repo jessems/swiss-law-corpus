@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.4"
 title: "Konkordat über die Ausübung und die Beaufsichtigung der Jagd"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/24476/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/24480/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5484"
 format: "pdf"
 ---
@@ -23,15 +23,15 @@ des dispositions du présent concordat, par les prescriptions propres à
 chacun des cantons concordataires.
 2 Le présent concordat ne restreint pas le droit des cantons concordataires
 de conclure entre eux, avec d’autres cantons ou avec des Etats étrangers,
-des conventions concernant la chasse, dans la mesure où ces conventions
-ne sont pas contraires aux dispositions qui suivent.
+des conventions concernant la chasse, dans la mesure où ces conventions ne
+sont pas contraires aux dispositions qui suivent.
 3 Le concordat concernant la chasse sur le lac de Neuchâtel et le concordat
 concernant la chasse sur le lac de Morat sont toutefois réservés dans la
 mesure où ils dérogent au présent concordat.
 II. Examen de chasse
 Art. 2
-Toute personne qui a son domicile civil dans un canton concordataire et
-qui a subi avec succès l’examen de chasse dans l’un de ces cantons est
+Toute personne qui a son domicile civil dans un canton concordataire et qui
+a subi avec succès l’examen de chasse dans l’un de ces cantons est
 dispensée de cet examen dans les autres cantons.
 Art. 3
 Si une personne a son domicile civil dans un canton concordataire et si elle
@@ -39,8 +39,11 @@ y possède le droit de chasser sans avoir subi un examen, elle ne peut
 chasser dans un autre canton concordataire avant d’avoir passé avec succès
 un examen dans l’un de ces deux cantons.
 Art. 4
-1 Toute personne qui n’a jamais obtenu le droit de chasser doit subir
+1
+
+Toute personne qui n’a jamais obtenu le droit de chasser doit subir
 l’examen organisé à cet effet par le canton de son domicile civil.
+
 1
 
 Exercice et surveillance de la chasse – Concordat
@@ -54,13 +57,15 @@ l’autoriser à passer l’examen dans un autre canton concordataire, si ce
 canton est d’accord.
 Art. 5
 1 Toute personne qui, après avoir obtenu le droit de chasser dans l’un des
-cantons concordataires, se voit retirer ce droit jusqu’au moment où elle
-aura subi avec succès un examen, est tenue de passer cet examen dans le
-canton dont relève l’autorité qui a pris cette décision.
-2 Elle perd le droit de chasser dans tous les cantons concordataires
-jusqu’au moment où elle aura réussi son examen.
+
+cantons concordataires, se voit retirer ce droit jusqu’au moment où elle aura
+subi avec succès un examen, est tenue de passer cet examen dans le canton
+dont relève l’autorité qui a pris cette décision.
+2 Elle perd le droit de chasser dans tous les cantons concordataires jusqu’au
+moment où elle aura réussi son examen.
 Art. 6
 1 Si une personne assujettie au présent concordat ne réussit pas un examen,
+
 elle ne peut le subir une nouvelle fois que dans le canton où elle a échoué
 ou dans le canton de son domicile civil.
 2 L’article 5 est réservé.
@@ -73,9 +78,11 @@ III. Exercice de la chasse dans le temps
 Art. 8
 1 Les heures pendant lesquelles la chasse est autorisée sur le territoire des
 cantons concordataires sont les suivantes :
-de 5 h 30 à 18 h 30
+de 5 h 30
+à 18 h 30
 en septembre (heure d’hiver)
-de 6 h 30 à 19 h 30
+de 6 h 30
+à 19 h 30
 en septembre (heure d’été)
 de 6 h
 à 18 h
@@ -86,10 +93,15 @@ en octobre (heure d’été)
 de 7 h
 à 18 h
 en novembre
-de 7 h 30 à 17 h 30
+de 7 h 30
+à 17 h 30
 en décembre
-de 7 h 30 à 17 h 30
+de 7 h 30
+à 17 h 30
 en janvier
+de 7 h
+à 18 h
+en février.
 
 2
 
@@ -97,12 +109,16 @@ Exercice et surveillance de la chasse – Concordat
 
 922.4
 
-de 7 h
-à 18 h
-en février.
 2 Pour des besoins de la gestion de la faune, les cantons concordataires
+
 peuvent ajouter une demi-heure après les heures du soir susindiquées.
+
+2bis Pour la chasse du sanglier et du cerf, les cantons peuvent fixer l’heure de
+
+fermeture à 20 h 30 (heure d’été) au mois de septembre et à 20 h 00 (heure
+d’été) (19 h 00 heure d’hiver) au mois d’octobre.
 3 En dehors des heures mentionnées dans le présent article, les armes
+
 doivent être déchargées.
 IV. Police de la chasse
 Art. 9
@@ -112,7 +128,9 @@ organiser en commun des surveillances ou des travaux de gardiennage.
 d’un autre canton concordataire, conformément aux accords intervenus
 avec les agents de ce canton et en conservant ses armes.
 Art. 10
-1 En cas d’urgence, les agents de la police de la chasse d’un canton
+1
+
+En cas d’urgence, les agents de la police de la chasse d’un canton
 concordataire bénéficient du droit de suite. Ils sont autorisés à cet effet à :
 a) suivre un suspect ou un délinquant sur le territoire d’un autre canton
 concordataire et y procéder à toutes les mesures prescrites par la
@@ -130,6 +148,7 @@ territoire duquel ils ont agi.
 V. Dommages-intérêts
 Art. 11
 1 La valeur du gibier et des animaux protégés tués d’une manière illicite sur
+
 le territoire de l’un des cantons concordataires est la suivante :
 
 3
@@ -203,11 +222,12 @@ Exercice et surveillance de la chasse – Concordat
 2 Ils sont automatiquement adaptés à cet indice chaque année, au mois de
 
 mai.
+
 Art. 13
 La valeur du gibier et des animaux protégés, qui ont été tués d’une manière
-illicite et qui sont d’une espèce autre que les espèces mentionnées à
-l’article 11, est fixée dans chaque canton concordataire par le département
-de l’administration cantonale dont relève le service de la chasse 1).
+illicite et qui sont d’une espèce autre que les espèces mentionnées à l’article
+11, est fixée dans chaque canton concordataire par le département de
+l’administration cantonale dont relève le service de la chasse 1).
 1) Pour le canton de Fribourg : Direction des institutions, de l’agriculture et des
 
 forêts.
@@ -224,13 +244,15 @@ Art. 15
 surveillance de la chasse, du 24 avril 1968.
 Art. 16
 Le présent concordat peut être dénoncé par chaque canton pour la fin d’une
-année civile, moyennant un avis donné au moins douze mois à l’avance
-aux deux autres cantons.
+année civile, moyennant un avis donné au moins douze mois à l’avance aux
+deux autres cantons.
 
 Approbation
 Le concordat a été approuvé par le Conseil fédéral le 30.3.1979.
 La modification du 19.2.1998 a été ratifiée par le Grand Conseil le
 6.5.1998.
+La modification du 28.4.2006 a été ratifiée par le Grand Conseil le
+11.9.2007.
 
 5
 
