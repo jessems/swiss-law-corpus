@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "451.11"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/72451/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/72452/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14336"
 format: "pdf"
 ---
@@ -517,22 +517,13 @@ Art. 64.
 2 Die mitgeführten Gegenstände werden auf ihre Vollständigkeit geprüft.
 
 3. Polizeilicher Informationsaustausch 71
-Voraussetzungen
 Art. 64bis.72
-1 Ausserhalb eines Strafverfahrens dürfen Informationen mit anderen
-Polizeikorps ausgetauscht werden, wenn sie der Empfänger benötigt:
-a) zum Schutz wichtiger Polizeigüter, namentlich zur Gefahrenabwehr;
-b) um eine strafbare Handlung zu verhindern oder aufzuklären.
-2 Die Informationen dürfen in einer elektronischen Datensammlung bearbeitet
-werden.
-3
-Die Daten werden zwei Jahre nach der Speicherung gelöscht. Vorbehalten
-bleibt die Weiterverwendung in einem Strafverfahren.
 
 III. Schlussbestimmungen
 Dienstreglement
 Art. 65.
-1 Das Justiz- und Polizeidepartement erlässt durch Dienstreglement nähere
+1
+Das Justiz- und Polizeidepartement erlässt durch Dienstreglement nähere
 Vorschriften, insbesondere über:
 a) die Organisation der Dienstzweige;
 b) Uniform und Ausrüstung;
@@ -551,15 +542,15 @@ Bewilligungen für Sonntags- und Nachtfahrten erteilen.
 Ersatzfahrzeuge
 
 Art. 17bis (neu).
-1 Das Strassenverkehrs- und Schiffahrtsamt sowie die
+1
+Das Strassenverkehrs- und Schiffahrtsamt sowie die
 Kantonspolizei und die Stadtpolizei St.Gallen erteilen
 Bewilligungen für die Übertragung der Kontrollschilder auf ein
 Ersatzfahrzeug.
 Entfernung von Fahrzeugen
 
 Art. 17ter (neu).
-1
-Die Polizei kann vorschriftswidrig aufgestellte Fahrzeuge, die
+1 Die Polizei kann vorschriftswidrig aufgestellte Fahrzeuge, die
 den Verkehr erschweren oder gefährden, auf Kosten und Gefahr
 des Führers entfernen, wenn dieser nicht erreichbar ist oder sich
 weigert, das Fahrzeug wegzustellen.
@@ -577,7 +568,6 @@ Art. 68 und 69. 76
 
 Vollzugsbeginn
 Art. 70.
-
 1 Diese Verordnung wird ab 1. Januar 1981 angewendet.
 
 1 nGS 15-70; nGS 24-12; nGS 29-23; nGS 34-33. In Vollzug ab 1. Januar
@@ -585,6 +575,7 @@ Art. 70.
 Besoldungsordnung für das Staatspersonal vom 20. November 1984, nGS 1994 (sGS 143.21) [aufgehoben durch VStD, sGS 143.20]; Nachtrag vom
 2. Dezember 1986, nGS 21-139; II. Nachtrag vom 22. November 1988, nGS
 23-78; Abschnitt II des XIV. Nachtrags zur VV zur Dienst- und
+
 Besoldungsordnung für das Staatspersonal vom 6. Februar 1990, nGS 25-23
 (sGS 143.21) [aufgehoben durch VStD, sGS 143.20]; III. Nachtrag vom
 15. Januar 1991, nGS 26-12; IV. Nachtrag vom 1. Juli 1997, nGS 32-59; V.
@@ -592,7 +583,9 @@ Nachtrag vom 17. November 1998, nGS 33-107; Art. 4 der V über die
 Amtsnotariate vom 13. Juni 2000, nGS 35-43 (sGS 911.21); Art. 51 der
 Verordnung über die Gefängnisse und Vollzugsanstalten vom 13. Juni 2000,
 nGS 35-46 (sGS 962.14); VI. Nachtrag vom 14. November 2000, nGS 35-60;
-VII. Nachtrag vom 22. Februar 2005, nGS 40-24.
+VII. Nachtrag vom 22. Februar 2005, nGS 40-24;Art. 36 der Verordnung über
+das Informationssystem der Kantonspolizei vom 16. Mai 2006, nGS NE258
+(sGS 451.12).
 2 sGS 451.1.
 3 Art. 15 ff. PG, sGS 451.1.
 4 Fassung gemäss VII. Nachtrag.
@@ -647,7 +640,6 @@ Vollzugsanstalten.
 49 Art. 4 DG, sGS 161.3.
 50 Art. 12 ff. DG, sGS 161.3.
 51 Art. 12 ff. DG, sGS 161.3.
-
 52 Eingefügt durch V. Nachtrag.
 53 Art 26 Abs. 2 PG, sGS 451.1.
 54 Art. 27 PG, sGS 451.1; Überschrift beziehtsich auf Art. 52bis und 53.
@@ -656,6 +648,7 @@ Vollzugsanstalten.
 57 Art. 114 StP, sGS 962.1.
 58 Art. 40 ff. PG, sGS 451.1.
 59 Fassung gemäss VII. Nachtrag.
+
 60 Fassung gemäss VII. Nachtrag.
 61 Fassung gemäss VII. Nachtrag.
 62 Art. 146 f. StP, sGS 962.1.
@@ -669,7 +662,7 @@ Vollzugsanstalten.
 69 Fassung gemäss VII. Nachtrag.
 70 Art. 31 PG, sGS 451.1.
 71 Eingefügt durch V. Nachtrag.
-72 Eingefügt durch V. Nachtrag.
+72 Aufgehoben durch V über das Informationssystem der Kantonspolizei.
 73 sGS 711.1.
 74 nGS 12-40 (sGS 451.11).
 75 bGS 2, 368 (sGS 415.15).
