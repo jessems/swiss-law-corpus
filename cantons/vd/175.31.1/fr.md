@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "175.31.1"
 title: "RÈGLEMENT sur la comptabilité des communes"
 lang: "fr"
-version: "2006-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e67e0075-89fe-469b-bb1c-f490b03452d1/html"
+version: "2006-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1dcc658a-0ad1-4ebf-a2fa-0c26521cdeaf/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19683"
 format: "portal-html"
 ---
@@ -21,13 +21,13 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu l'article 93a de la loi du 28 février 1956 sur les communes[^1]
 
-vu le préavis du Département de l'intérieur et de la santé publique
+vu le préavis du Département de l'intérieur et de la santé publique[^2]
 
 arrête
 
 # Chapitre I Champ d'application
 
-###### Art. 1[^2]
+###### Art. 1[^3]
 
 <sup>1</sup> Les dispositions du présent règlement fixent les règles relatives à l'établissement du budget et du plan des dépenses d'investissements et à la tenue des comptes des communes, des fractions de communes, des confréries, des associations de communes, des fédérations de communes et des agglomérations.
 
@@ -49,7 +49,7 @@ arrête
 - d. un crédit budgétaire non utilisé est périmé à la fin de l'exercice;
 - e. les recettes et les dépenses ne peuvent être compensées.
 
-###### Art. 4 Plan comptable[^3]
+###### Art. 4 Plan comptable[^4]
 
 <sup>1</sup> Les communes appliquent le plan comptable qui fait partie intégrante du règlement.
 
@@ -61,7 +61,7 @@ arrête
 
 <sup>1</sup> La municipalité établit le budget de fonctionnement.
 
-###### Art. 6 Objet[^4]
+###### Art. 6 Objet[^5]
 
 <sup>1</sup> Le budget comprend les charges et les revenus courants, y compris les amortissements obligatoires.
 
@@ -87,7 +87,7 @@ arrête
 
 <sup>2</sup> Lorsqu'un crédit est épuisé, il ne peut être engagé de dépenses supplémentaires sans l'autorisation préalable du conseil général ou communal, sous réserve des dispositions de l'article 11.
 
-###### Art. 11[^5]
+###### Art. 11[^6]
 
 <sup>1</sup> La municipalité ne peut engager des dépenses imprévisibles et exceptionnelles que jusqu'à concurrence d'un montant et selon les modalités fixés par le conseil au début de la législature.
 
@@ -107,7 +107,7 @@ arrête
 - b. l'octroi de subventions uniques;
 - c. les prises de participation pour l'accomplissement de tâches publiques.
 
-###### Art. 14[^6]
+###### Art. 14[^7]
 
 <sup>1</sup> Tout investissement fait l'objet d'un préavis au conseil général ou communal indiquant son but, le montant du crédit, le mode de financement, la durée d'amortissement et les charges d'exploitation qu'il entraîne. L'article 4, chiffre 6 LC[^1] est réservé.
 
@@ -115,13 +115,13 @@ arrête
 
 <sup>1</sup> Un investissement de moins de cinquante mille francs peut, le cas échéant, être porté au budget de fonctionnement.
 
-###### Art. 16[^7]
+###### Art. 16[^8]
 
 <sup>1</sup> La municipalité veille à ce que les crédits d'investissements ne soient pas dépassés.
 
 <sup>2</sup> Lorsqu'un crédit est épuisé, toute dépense supplémentaire doit être portée à la connaissance du conseil général ou communal par voie de communication écrite. Elle est ensuite soumise à son approbation dans les meilleurs délais.
 
-###### Art. 17[^8]
+###### Art. 17[^9]
 
 <sup>1</sup> Les investissements obligatoirement amortissables portés à l'actif du bilan doivent être amortis dans les délais suivants:
 
@@ -154,7 +154,7 @@ arrête
 
 <sup>1</sup> La municipalité est responsable des comptes.
 
-###### Art. 22 Structure[^9]
+###### Art. 22 Structure[^10]
 
 <sup>1</sup> Les comptes communaux se composent:
 
@@ -163,6 +163,17 @@ arrête
 - c. du tableau des investissements;
 - d. d'une liste des engagements hors bilan;
 - e. des comptes de chaque entente intercommunale présentés conjointement aux comptes communaux.
+
+###### Art. 22a Réactualisation du plafond d'endettement[^11]
+
+<sup>1</sup> Toute demande de modification du plafond d'endettement d'une commune fait l'objet d'un examen approfondi de la situation financière de cette dernière par le Conseil d'Etat.
+
+<sup>2</sup> Dans son examen, celui-ci se fonde sur :
+
+- le budget et les comptes annuels de la commune concernée,
+- une planification financière.
+
+<sup>3</sup> La situation financière de la commune est analysée sur la base d'indicateurs et de ratios de gestion d'analyse financière validés par la Conférence des autorités cantonales de surveillance des finances communales.
 
 ###### Art. 23 Forme de comptabilité
 
@@ -230,7 +241,7 @@ arrête
 
 <sup>1</sup> Le tableau des investissements est établi au 31 décembre de chaque année.
 
-###### Art. 30 Débit[^10]
+###### Art. 30 Débit[^12]
 
 <sup>1</sup> Le tableau des investissements comprend, au débit, les dépenses pour l'achat, la création ou l'amélioration des biens du patrimoine administratif, comptabilisées à l'actif du bilan, soit:
 
@@ -278,21 +289,21 @@ arrête
 - h. l'inventaire des créanciers;
 - i. tous autres inventaires.
 
-###### Art. 34[^11]
+###### Art. 34[^13]
 
 <sup>1</sup> Le rapport de la municipalité sur la gestion et les comptes arrêtés au 31 décembre précédent, accompagnés, le cas échéant, du rapport-attestation du réviseur, sont remis au conseil général ou communal au plus tard le 31 mai de chaque année et renvoyés à l'examen d'une commission.
 
-###### Art. 35 Examen des comptes[^12]
+###### Art. 35 Examen des comptes[^14]
 
 <sup>1</sup> La commission de gestion procède à un examen approfondi des comptes. Cet examen peut être confié, le cas échéant, à la commission des finances.
 
-###### Art. 35a[^13]
+###### Art. 35a[^15]
 
 <sup>1</sup> Dans le cadre de leur mandat, ces commissions ont un droit d'investigation illimité.
 
 <sup>2</sup> La municipalité est tenue de leur fournir tous les documents et renseignements nécessaires.
 
-###### Art. 35b Révision des comptes[^14]
+###### Art. 35b Révision des comptes[^16]
 
 <sup>1</sup> Les comptes communaux doivent être contrôlés annuellement par un organe de révision dans toutes les communes, associations de communes, ententes intercommunales et autres regroupements de droit public, qui comptent plus de 300 habitants ou qui ont un compte de fonctionnement dépassant 1,5 million, ainsi que dans toutes les communes qui encaissent elles-mêmes leurs impôts.
 
@@ -300,23 +311,23 @@ arrête
 
 <sup>3</sup> Ces directives sont également appliquées par la commission de gestion ou des finances des communes qui ne sont pas soumises à un organe de révision.
 
-###### Art. 35c Qualification des réviseurs[^15]
+###### Art. 35c Qualification des réviseurs[^17]
 
 <sup>1</sup> La révision des comptes ne peut être exercée que par une personne au bénéfice d'un brevet fédéral de spécialiste en finance et comptabilité ou d'un titre jugé équivalent par le département.
 
 <sup>2</sup> Pour les communes dont le total du bilan dépasse CHF 50 mios et pour lesquelles le total du compte de fonctionnement est supérieur à CHF 25 mios pour une durée de 2 ans consécutifs, la révision des comptes des communes doit être effectuée par un réviseur particulièrement qualifié, les critères étant ceux mentionnés à l'article 1er de l'ordonnance fédérale sur les qualifications professionnelles des réviseurs particulièrement qualifiés.
 
-###### Art. 36 Rapport sur la gestion et les comptes[^16]
+###### Art. 36 Rapport sur la gestion et les comptes[^18]
 
 <sup>1</sup> Le rapport écrit et les observations éventuelles de la commission de gestion, voire de la commission des finances, les réponses de la municipalité et les documents visés à l'article 34 sont communiqués en copie à chaque conseiller dix jours au moins avant la délibération ou tenus pendant dix jours à la disposition des membres du conseil.
 
 <sup>2</sup> La municipalité a le droit d'être entendue sur la gestion et les comptes.
 
-###### Art. 37[^17]
+###### Art. 37[^19]
 
 <sup>1</sup> Le vote sur la gestion et les comptes intervient au plus tard le 30 juin de chaque année.
 
-###### Art. 38 Contrôle par le préfet[^18]
+###### Art. 38 Contrôle par le préfet[^20]
 
 <sup>1</sup> Les comptes de la commune et le rapport sur la gestion, adoptés par le conseil général ou communal, sont soumis à l'examen et au visa du préfet au plus tard le 15 juillet de chaque année, accompagnés, le cas échéant, du rapport de révision.
 
@@ -351,7 +362,7 @@ arrête
 
 <sup>4</sup> Les frais d'expertise sont à la charge de la commune.
 
-###### Art. 43 Boursier[^19]
+###### Art. 43 Boursier[^21]
 
 <sup>1</sup> Le boursier est la personne chargée par la municipalité de la tenue des comptes.
 
@@ -397,25 +408,26 @@ arrête
 
 ###### Art. 52
 
-<sup>1</sup> Le Département de l'intérieur et de la santé publique est chargé de l'exécution du présent règlement.
+<sup>1</sup> Le Département de l'intérieur et de la santé publique[^2] est chargé de l'exécution du présent règlement.
 
 [^1]: Loi du 28.02.1958 sur les communes (BLV 175.11)
-[^2]: Historique: Modif. 5 du 22.02.2006 (Modification Al. 1; entrée en vigueur au 01.03.2006) / Modif. 7 du 29.11.2023 (Introduction Al. 3; entrée en vigueur au 01.01.2024; Introduction Art. 17, Al. 2,3,4,5,5; entrée en vigueur au 01.01.2024; Introduction Annexes, Ann. 1; entrée en vigueur au 01.01.2024)
-[^3]: Historique: Modif. 5 du 22.02.2006 (Modification Al. 2; entrée en vigueur au 01.03.2006)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 5 du 22.02.2006 (Modification Al. 1; entrée en vigueur au 01.03.2006) / Modif. 7 du 29.11.2023 (Introduction Al. 3; entrée en vigueur au 01.01.2024; Introduction Art. 17, Al. 2,3,4,5,5; entrée en vigueur au 01.01.2024; Introduction Annexes, Ann. 1; entrée en vigueur au 01.01.2024)
 [^4]: Historique: Modif. 5 du 22.02.2006 (Modification Al. 2; entrée en vigueur au 01.03.2006)
-[^5]: Historique: Modif. 1 du 08.10.1982 (Modification Art. 11; entrée en vigueur au 08.10.1982)
-[^6]: Historique: Modif. 1 du 08.10.1982 (Modification Art. 14; entrée en vigueur au 08.10.1982)
-[^7]: Historique: Modif. 1 du 08.10.1982 (Modification Al. 2; entrée en vigueur au 08.10.1982)
-[^8]: Historique: Modif. 3 du 12.06.1987 (Modification Art. 17; entrée en vigueur au 12.06.1987) / Modif. 7 du 29.11.2023 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024; Abrogation Al. 1, a-b; entrée en vigueur au 01.01.2024; Introduction Al. 2,3,4,5,5; entrée en vigueur au 01.01.2024; Introduction Annexes, Ann. 1; entrée en vigueur au 01.01.2024)
-[^9]: Historique: Modif. 5 du 22.02.2006 (Modification Al. 1 e; entrée en vigueur au 01.03.2006)
-[^10]: Historique: Modif. 1 du 08.10.1982 (Modification Art. 30; entrée en vigueur au 08.10.1982)
-[^11]: Historique: Modif. 2 du 16.11.1984 (Modification Art. 34; entrée en vigueur au 16.11.1984) / Modif. 4 du 29.10.2003 (Modification Art. 34; entrée en vigueur au 01.01.2004)
-[^12]: Historique: Modif. 2 du 16.11.1984 (Modification Art. 35; entrée en vigueur au 16.11.1984)
-[^13]: Historique: Modif. 2 du 16.11.1984 (Introduction Art. 35a; entrée en vigueur au 16.11.1984)
-[^14]: Historique: Modif. 4 du 29.10.2003 (Introduction Art. 35b; entrée en vigueur au 01.01.2004)
-[^15]: Historique: Modif. 4 du 29.10.2003 (Introduction Art. 35c; entrée en vigueur au 01.01.2004)
-[^16]: Historique: Modif. 2 du 16.11.1984 (Modification Art. 36; entrée en vigueur au 16.11.1984)
-[^17]: Historique: Modif. 5 du 22.02.2006 (Modification Art. 37; entrée en vigueur au 01.03.2006)
-[^18]: Historique: Modif. 4 du 29.10.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004)
-[^19]: Historique: Modif. 5 du 22.02.2006 (Modification Art. 43; entrée en vigueur au 01.03.2006)
-[^20]: Voir l'organigramme de l'Etat de Vaud
+[^5]: Historique: Modif. 5 du 22.02.2006 (Modification Al. 2; entrée en vigueur au 01.03.2006)
+[^6]: Historique: Modif. 1 du 08.10.1982 (Modification Art. 11; entrée en vigueur au 08.10.1982)
+[^7]: Historique: Modif. 1 du 08.10.1982 (Modification Art. 14; entrée en vigueur au 08.10.1982)
+[^8]: Historique: Modif. 1 du 08.10.1982 (Modification Al. 2; entrée en vigueur au 08.10.1982)
+[^9]: Historique: Modif. 3 du 12.06.1987 (Modification Art. 17; entrée en vigueur au 12.06.1987) / Modif. 7 du 29.11.2023 (Introduction Art. 1, Al. 3; entrée en vigueur au 01.01.2024; Modification Al. 1; entrée en vigueur au 01.01.2024; Abrogation Al. 1, a-b; entrée en vigueur au 01.01.2024; Introduction Al. 2,3,4,5,5; entrée en vigueur au 01.01.2024; Introduction Annexes, Ann. 1; entrée en vigueur au 01.01.2024)
+[^10]: Historique: Modif. 5 du 22.02.2006 (Modification Al. 1 e; entrée en vigueur au 01.03.2006)
+[^11]: Historique: Modif. 6 du 07.06.2006 (Introduction Art. 22a; entrée en vigueur au 01.07.2006)
+[^12]: Historique: Modif. 1 du 08.10.1982 (Modification Art. 30; entrée en vigueur au 08.10.1982)
+[^13]: Historique: Modif. 2 du 16.11.1984 (Modification Art. 34; entrée en vigueur au 16.11.1984) / Modif. 4 du 29.10.2003 (Modification Art. 34; entrée en vigueur au 01.01.2004)
+[^14]: Historique: Modif. 2 du 16.11.1984 (Modification Art. 35; entrée en vigueur au 16.11.1984)
+[^15]: Historique: Modif. 2 du 16.11.1984 (Introduction Art. 35a; entrée en vigueur au 16.11.1984)
+[^16]: Historique: Modif. 4 du 29.10.2003 (Introduction Art. 35b; entrée en vigueur au 01.01.2004)
+[^17]: Historique: Modif. 4 du 29.10.2003 (Introduction Art. 35c; entrée en vigueur au 01.01.2004)
+[^18]: Historique: Modif. 2 du 16.11.1984 (Modification Art. 36; entrée en vigueur au 16.11.1984)
+[^19]: Historique: Modif. 5 du 22.02.2006 (Modification Art. 37; entrée en vigueur au 01.03.2006)
+[^20]: Historique: Modif. 4 du 29.10.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004)
+[^21]: Historique: Modif. 5 du 22.02.2006 (Modification Art. 43; entrée en vigueur au 01.03.2006)
