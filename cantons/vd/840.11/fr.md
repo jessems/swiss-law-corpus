@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11"
 title: "LOI sur le logement"
 lang: "fr"
-version: "2001-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1f405e7a-fae0-4a10-8d8a-69a631c08173/html"
+version: "2006-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b7d9d698-f815-42e4-b0ea-0cf17e162509/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23610"
 format: "portal-html"
 ---
@@ -85,7 +85,7 @@ décrète
 
 <sup>1</sup> Une «Commission cantonale consultative du logement», représentant les principaux milieux intéressés au problème du logement, collabore avec l'OCL à l'application de la présente loi.
 
-<sup>2</sup> La Commission est désignée par le Conseil d'Etat, pour quatre ans. Les dispositions d'exécution règlent son fonctionnement.
+<sup>2</sup> La Commission est désignée par le Conseil d'Etat, pour cinq ans. Les dispositions d'exécution règlent son fonctionnement.
 
 ###### Art. 10
 
