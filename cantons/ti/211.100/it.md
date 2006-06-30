@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "211.100"
 title: "Legge di applicazione e complemento del Codice civile svizzero"
 lang: "it"
-version: "2005-04-15"
-source: "https://www.lexfind.ch/tolv/103596/it"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/103599/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19958"
 format: "pdf"
 ---
@@ -288,14 +288,16 @@ CAPITOLO PRIMO
 Disposizioni generali
 A. Uffici dei registri
 I Organizzazione
-Art. 17
-Vi sarà in ogni distretto un uﬃcio dei registri incaricato della conservazione e direzione del
-registro fondiario, compresi i registri provvisori ed i precedenti registri delle ipoteche, del registro dei beni
-matrimoniali e del registro di commercio.
-Nei distretti minori questo uﬃcio potrà essere organizzato congiuntamente con l’uﬃcio delle esecuzioni e
-dei fallimenti.
-L’uﬃcio dei registri deve conservare le dichiarazioni di mantenere il regime dell’unione dei beni (art. 9 e Tit.
-fin. CCS) o di sottoporsi a quello della partecipazione dei beni (art. 10 b Tit. fin. CCS).93)
+1
+Art. 1793)
+L’uﬃcio del registro fondiario è incaricato della conservazione e direzione del registro
+fondiario, compresi i registri provvisori ed i precedenti registri delle ipoteche.
+2
+L’ufficio può essere organizzato congiuntamente con l’ufficio delle esecuzioni e dei fallimenti.
+3
+Il registro dei beni matrimoniali e le dichiarazioni di mantenere il regime dell’unione dei beni (art. 9 e Tit. ﬁn.
+CCS) o di sottoporsi a quello della partecipazione dei beni (art. 10 b Tit. ﬁn. CCS) sono conservati
+dall’ufficio del registro di commercio.
 II Registri speciali
 Art. 18
 L’uﬃciale delle esecuzioni e dei fallimenti tiene il registro delle riserve di proprietà sulle cose
@@ -309,10 +311,9 @@ Sono pure atti pubblici i contratti di vendita e di permuta di beni immobili ste
 norma della legge 20 aprile 1914, quando il loro valore non supera i fr. 1000.94)
 2 Istromento
 Art. 20
-
 La forma del pubblico istromento, quale è prevista dalla legge notarile vigente, è mantenuta
-
 generalmente come forma dell’atto pubblico.
+
 3 Brevetto
 a) Forma
 Art. 2195)
@@ -372,8 +373,8 @@ all’albo comunale, a norma di speciali regolamenti.
 CAPITOLO SECONDO
 Del diritto delle persone
 A. Godimento dei diritti civici
-
 Rinvio
+
 Art. 30
 pubblico.
 
@@ -436,9 +437,9 @@ l’indicazione di un termine entro il quale gli interessati possono rispondere.
 C. Persone giuridiche di diritto pubblico
 (Art. 59 CCS)
 I Enti comunitativi
-
 Art. 35
 I patriziati, i vicinati e le degagne, le parrocchie e le fondazioni ecclesiastiche hanno la
+
 personalità giuridica e l’esercizio dei diritti civili in conformità della relativa legislazione particolare.
 Le “bogge” per l’esercizio dell’alpeggiatura hanno la personalità giuridica in quanto i rispettivi regolamenti
 conferiscano loro un fine e degli organi particolari, e siano approvati dal Consiglio di Stato.
@@ -490,8 +491,8 @@ Art. 39125) L’organizzazione e la procedura in materia di tutele e curatele è
 2. Procedura
 Art. 39a126) L'autorità di vigilanza sulle tutele e curatele, uditi i genitori, il minorenne capace di
 discernimento, la persona o l'autorità che ha chiesto la misura e assunte le informazioni del caso, se
-
 ricorrono i motivi legali, pronuncia, con giudizio motivato, la privazione dell'autorità parentale; uguale
+
 competenza spetta alla delegazione tutoria nei casi previsti dall'art. 312 CCS.
 II. Misure provvisionali e spese
 Art. 39b127) 1L'autorità di vigilanza sulle tutele e curatele può adottare d'uﬃcio o a istanza di parte le misure
@@ -1867,9 +1868,8 @@ modifica: BU 1982, 111.
 Art. introdotto dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al 3.2.2000
 R provvisorio - BU 1999, 358).
 93)
-
-Cpv. introdotto dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
-
+Art. modiﬁcato dalla L 27.9.2005; in vigore dal 1.7.2006 - BU 2005, 392; precedente modiﬁca:
+BU 1988, 125.
 94)
 Cpv. modiﬁcato dalla L 23.2.1983; in vigore dal 1.6.1985 - BU 1985, 217; precedente modiﬁca:
 BU 1963, 3.
