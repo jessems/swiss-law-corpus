@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "de"
-version: "2002-07-15"
-source: "https://www.lexfind.ch/tolv/94897/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/94903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Ausführungsreglement
 zum Jagdgesetz
 vom 12. Dezember 1991
+______________________________________________________________
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 53 Ziffer 2 der Kantonsverfassung;
@@ -45,7 +46,7 @@ a) Kenntnis der wildlebenden Tiere;
 b) Studium der Umwelt und der Ökologie;
 c) Kenntnisse und Einsatz von Jagd- und Schweisshunden;
 d) Schiessen, Waffenkenntnis und Waffenhandhabung;
-e) höchstens zehn Stunden, für nützliche Arbeiten welche durch den Jagddienst von Fall zu Fall bestimmt werden.
+e) höchstens zehn Stunden, für nützliche Arbeiten, welche durch den Jagddienst von Fall zu Fall bestimmt werden.
 3
 Wer aus triftigen Gründen einen Ausbildungstag versäumt hat, kann diesen
 an einem vom Jagddienst organisierten zusätzlichen Ausbildungstag nachholen.
@@ -61,15 +62,16 @@ c) die Kenntnis der wildlebenden Säugetiere und Vögel;
 e) die Jagdhunde;
 f) die Jagdwaffen und Munition;
 g) die Wildkrankheiten.
-Art. 3
+Art. 33
 Anmeldung zur Ausbildung
 1
 Wer sich für die Ausbildung als Jäger anmeldet, muss bis zum 1. September
 das 16. Altersjahr vollendet haben. Zudem darf kein Grund zur Verweigerung
 des Jagdpatentes im Sinne von Artikel 13 des Jagdgesetzes vorliegen.
 2
-Die Anmeldung erfolgt beim Jagddienst. Ein Anmeldeformular kann beim
-Jagddienst oder bei einem Polizeiposten bezogen werden. Es sind zwei Passfotos, ein Auszug aus dem Strafregister, dessen Ausstellungsdatum nicht länger als drei Monate zurückliegt , und die Quittung der Einschreibegebühr beizulegen. Für Kandidaten unter 18 Jahren ist an Stelle des Strafregisterauszuges eine Identitätsbestätigung der Wohnsitzgemeinde erforderlich.
+Die Anmeldung erfolgt bei der Dienststelle. Ein Anmeldeformular kann bei
+der Dienststelle oder bei einem Wildhüter bezogen werden. Es sind zwei Passfotos, ein Auszug aus dem Strafregister, dessen Ausstellungsdatum nicht länger als drei Monate zurückliegt, beizulegen. Für Kandidaten unter 18 Jahren
+ist an Stelle des Strafregisterauszuges eine Identitätsbestätigung der Wohnsitzgemeinde erforderlich.
 3
 Die Anmeldeunterlagen müssen spätestens bis zum 1. September des laufenden Jahres hinterlegt werden.
 4
@@ -150,7 +152,7 @@ b) gegen die willkürliche Bewertung der Prüfungsarbeiten.
 
 2. Kapitel: Aufsicht über die Jagd und die wildlebenden Tiere
 Art. 9
-1. Berufswildhüter. a) Aus- und Weiterbildung
+Berufswildhüter a) Aus- und Weiterbildung
 1
 Der Berufswildhüter hat sich im Zeitpunkt der Anstellung mindestens über
 die gleichen Kenntnisse wie sie ein Jäger besitzt, auszuweisen. Er wird durch
@@ -160,42 +162,42 @@ den Präfekten vereidigt.
 -42
 
 Im Prinzip ist er verpflichtet, jährlich an den Fortbildungskursen teilzunehmen, welche vom Jagddienst oder anderen Institutionen organisiert werden.
-Art. 10
+Art. 103
 b) Organisation
 1
-Die vollamtliche Wildhut umfasst drei Kreise, ist dem Dienstchef unterstellt
-und wird von einem Kreis-Chef geleitet.
+Die vollamtliche Wildhut umfasst drei Kreise, welche vom Verantwortlichen
+für die jeweilige Sprachregion geleitet werden.
 2
-Die Arbeitsweise wird durch Dienstanordnungen geregelt.
+Die Arbeitsweise wird durch Dienstweisungen geregelt.
 Art. 11
 c) Wirkungsbereich
 Der Berufswildhüter (Art. 27, Ziffer 1, Buchstabe a KJSG) befasst sich mit
 allen Aufgaben, die sich aus der Jagd- und Fischereigesetzgebung ergeben.
-Art. 12
+Art. 123
 d) Arbeitszeit
 1
-Der Berufswildhüter hat die minimale Arbeitszeit laut Reglement der Staatsbeamten nachzuweisen. Die Arbeitszeit verteilt sich auf fünf oder sechs Wochentage und beinhaltet zum grossen Teil auch den Nachtdienst, je nach Weisungen des Kreis-Chefs.
+Der Berufswildhüter hat die minimale Arbeitszeit laut Reglement der Staatsbeamten nachzuweisen. Die Arbeitszeit verteilt sich auf fünf oder sechs Wochentage und beinhaltet zum grossen Teil auch den Nachtdienst.
 2
-Er erstellt zu Handen des Kreis-Chefs ein Wochenprogramm, das er bis spätestens am Sonntag für die folgende Woche abzugeben hat.
+Er erstellt zuhanden des Verantwortlichen ein Wochenprogramm, welches er
+bis spätestens am Sonntag für die folgende Woche abzugeben hat.
 3
-Wöchentlich hat er dem Kreis-Chef einen Bericht über seine tägliche Tätigkeit der vergangenen Woche abzugeben.
+Wöchentlich hat er dem Verantwortlichen einen Bericht über seine tägliche
+Tätigkeit der vergangenen Woche abzugeben.
 4
 Bei allen ihm zur Kenntnis gebrachten Straftaten, auch ausserhalb seiner
 Arbeitszeit, ist er verpflichtet, sofort zu intervenieren.
-Art. 13
+Art. 133
 e) Sonderdienst
 1
-Wenn es die Umstände erfordern, kann der Vorgesetzte seine Untergebenen
-zum Einsatz an bestimmten Orten und Tagen aufbieten.
+Wenn es die Umstände erfordern, kann der Verantwortliche seine Untergebenen zum Einsatz an bestimmten Orten und Tagen aufbieten.
 2
-Der Jagddienst oder der Kreis-Chef kann zu jeder Zeit seine Untergebenen
-für Sonderfälle aufbieten, sei es für einen raschen Eingriff, eine besondere
-oder gemeinsame Tätigkeit.
-Art. 14
+Der Verantwortliche kann zu jeder Zeit seine Untergebenen für Sonderfälle
+aufbieten, sei es für einen raschen Eingriff, eine besondere oder gemeinsame
+Tätigkeit.
+Art. 143
 f) Zusammenarbeit unter den Wildhütern
-Der Kreis-Chef pflegt einen steten Kontakt mit seinen Wildhütern und gewährleistet zudem eine regelmässige Beziehung zwischen letzteren und den
-übrigen für den Schutz von Wald, Natur und Umwelt verantwortlichen Organen.
-Art. 15
+Aufgehoben
+Art. 153
 g) Ausrüstung
 1
 Bei Dienstantritt wird der Berufswildhüter mit dem notwendigen Dienstmaterial ausgerüstet, für das er verantwortlich ist.
@@ -203,24 +205,22 @@ Bei Dienstantritt wird der Berufswildhüter mit dem notwendigen Dienstmaterial a
 Ersatz und Reparaturen des Materials werden auf Kosten des Staates ausgeführt, insofern kein grobes Verschulden der betreffenden Person vorliegt.
 3
 Ausserdem beteiligt sich der Staat an der persönlichen Ausrüstung (Kleider,
-Schuhe usw.) des Berufswildhüters mit einem jährlichen Pauschalbetrag von
-500 Franken.
-
-922.100
--54
-
+Schuhe usw.) des Berufswildhüters mit einem jährlichen Pauschalbetrag.
+4
 Der Wildhüter, der einen vom Jagddienst als nützlich anerkannten Hund
 besitzt, erhält die gleiche Minimalentschädigung wie ein Polizeiagent für seinen Diensthund. Zusätzlich ist er von der Bezahlung der Hundetaxe befreit.
 5
 Der Wildhüter gibt das Dienstmaterial bei Dienstaustritt oder Entlassung
-wieder ab.
-Art. 16
-2. Hilfswildhüter
+gemäss Weisung der Dienststelle wieder ab.
+
+922.100
+-5Art. 163
+Hilfswildhüter a) Organisation
 1
 Der Hilfswildhüter ist dem Berufswildhüter sowohl administrativ als auch
 territorial unterstellt. Dies betrifft alle Hilfswildhüter, die durch den Staatsrat
 ernannt, durch den Präfekt vereidigt werden und deren Ernennung jedes Jahr
-durch den Jagddienst mit einer Ausweiskarte bestätigt wird.
+durch den Jagddienst im Rahmen der Qualifikationen bestätigt wird.
 2
 Der Berufswildhüter erstellt jährlich über die ihm zugeteilten Hilfswildhüter
 einen Rapport.
@@ -253,25 +253,25 @@ Die anderen Wildschutzorgane:
 a) forschen von Amtes wegen nach Straftaten und verzeigen sie;
 b) üben auf Ersuchen des Jagddienstes und im Einverständnis ihres Vorgesetzten die anderen Aufgaben aus, die ihnen das Gesetz zuweist.
 
-922.100
--6-
-
 3. Kapitel: Jagdausübung
 Art. 21
 Jagdpatente
 Das Jagdpatent ist persönlich und unübertragbar. Es muss alle Angaben enthalten aus denen hervorgeht, dass der Inhaber wirklich die jagdberechtigte
 Person ist und bezeichnen, welche Art Patent diese gelöst hat.
-Art. 22
+
+922.100
+-6Art. 22
 Ständige Weiterbildung
 Der Patentinhaber erhält jährlich als Mittel zur Weiterbildung die Fachzeitschrift seines Verbandes. Der Abonnementspreis dieser Zeitung ist im Jagdpatentpreis inbegriffen.
-Art. 23
+Art. 233
 Kontrolle
 1
-Der Jäger hat sein Patent, das Kontrollbüchlein und anderes Jagdmaterial auf
+Der Jäger hat sein Patent, das Kontrollbüchlein und die Kontrollmarken auf
 sich zu tragen.
 2
 Auf Verlangen eines Wildschutzorgans ist der Jäger zu allen Angaben über
-das erlegte Wild verpflichtet.
+das erlegte Wild und das mitgeführte Jagdmaterial, inklusive Kontrollmarken,
+verpflichtet.
 Art. 24
 Haftpflichtversicherung
 1
@@ -288,7 +288,7 @@ Die Jagderöffnung wird durch den 5 Jahresbeschluss festgelegt und zwar für
 die gesamte Dauer und Gültigkeit des 5 Jahresbeschlusses.
 2
 Der Jagddienst kann auf Gesuch hin Ausnahmebewilligungen erteilen.
-Art. 26
+Art. 263
 Jagdwaffen
 1
 Für die Jagd mit der Kugelwaffe dürfen nur einschüssige Gewehre verwendet werden. Diese müssen einen gezogenen Lauf von mindestens 7 mm Kaliber aufweisen. Die Initialenergie (EO) muss mindestens 3500 Joule betragen.
@@ -298,20 +298,35 @@ werden.
 Das Kaliber der Schrotwaffen beträgt 12 bis 20. Diese ein- oder zweiläufigen
 Waffen dürfen nur zwei Patronen aufnehmen können.
 3
-Drillinge und gemischte Waffen sind für jegliche Jagd verboten.
+Kleinkalibrige einschüssige Kugelwaffen sowie gemischte Waffen desselben
+Kugelkalibers sind für die Fuchspassjagd gestattet.
 4
 Der Staatsrat kann vorschreiben, dass die Jagdwaffen durch eine von ihm
 bestimmte Instanz kontrolliert und markiert werden.
-Art. 271
-Technische Bestimmungen
+Art. 26bis3 Einschiessen von Jagdwaffen
 1
-Es ist verboten, den Hirsch, das Reh und die Gemse aus einer grösseren Entfernung als 300 m zu schiessen. Für Murmeltiere gilt als grösste Schussdistanz 150 m. Für Flinten beträgt die grösste Schussweite 40 m.
+Das Einschiessen von Jagdwaffen ist wie folgt geregelt:
+a) Erlaubt auf homologierten Schiessständen oder vom eidgenössischen
+Schiessoffizier genehmigten Schusslinien. Die Genehmigung von Schusslinien setzt das Einverständnis der Munizipalgemeinde sowie des Bodeneigentümers voraus.
+b) Verboten an allen anderen Orten.
+2
+Die Organisation eines Schiessens mit Jagdwaffen erfordert eine vom Orga-
 
 922.100
--72
-
-Ferner darf kein Schuss näher als 100 m von einer bewohnten Ansiedlung,
-einem Friedhof, einem Sportplatz oder einem anderen öffentlichen Erholungspark abgefeuert werden.
+-7nisator abgeschlossene Haftpflichtversicherung.
+3
+Die Organisation eines Schiessens mit Jagdwaffen setzt eine vorgängige
+Bewilligungserteilung durch die Dienststelle in Zusammenarbeit mit dem
+eidgenössischen Schiessoffizier voraus. Die Gesuche sind mit allen erforderlichen Unterlagen rechtzeitig bei der Dienststelle einzureichen.
+Art. 271,3 Technische Bestimmungen
+1
+Es ist verboten, den Hirsch, das Reh und die Gämse aus einer grösseren Entfernung als 250 Metern zu schiessen. Für Murmeltiere gilt als grösste Schussdistanz 150 Meter. Für Flinten beträgt die grösste Schussweite 40 Meter.
+Beim Schätzen der Schussdistanzen wird ein Schätzfehler von höchstens zehn
+Prozent toleriert.
+2
+Ferner darf kein Wild näher als 100 m von einer bewohnten Ansiedlung,
+einem Friedhof, einem Sportplatz oder einem anderen öffentlichen Erholungspark erlegt werden. Dieselbe Sicherheitsdistanz gilt für das Beziehen von
+Jagdposten.
 3
 Der Umstand, Inhaber mehrerer Patente zu sein, berechtigt bei der Jagd nicht
 zum gleichzeitigen Mitführen von zwei verschiedenen Waffen, einer Büchse
@@ -319,37 +334,42 @@ und einer Flinte.
 4
 Die Benützung des Zielfernrohres ist gestattet.
 5
-Das Mitführen und die Benützung jeglicher Art von Fernmeldeapparaten,
-insbesondere von Funkgeräten, ist für die Ausübung der Jagd untersagt. Das
-gleiche Verbot gilt auch für den Gebrauch von tragbaren Telefonapparaten.
-Die Jagdverwaltung erlässt die notwendigen Bestimmungen.
-Art. 28
-Hunde. a) Zugelassenen Rassen
+Das Mitführen und die Benutzung von Funkgeräten ist während der Jagd
+untersagt. Das Mitführen und Benutzen von Mobiltelefonen ist gestattet.
+6
+Optische Sichtgeräte wie Feldstecher, Fernrohre, Zielfernrohre und Distanzmesser sind gestattet. Geräte, welche es erlauben, Ziele zu beleuchten, Infrarotgeräte oder Restlichtverstärker sind in jeder Form zur Jagdausübung verboten. Verboten ist ebenfalls das Mitführen derartiger Geräte während der Jagd.
+7
+Das Erstellen oder Benutzen von Hochsitzen zu Jagdzwecken ist verboten.
+Art. 283
+Hunde a) zugelassene Rassen
 1
-Der Jäger darf bei Ausübung der verschiedenen Jagdarten einen Hund benützen und zwar:
+Der Jäger darf bei der Ausübung der verschiedenen Jagdarten einen Hund
+benützen und zwar:
 – für die Niederjagd alle Hundearten, die als Jagdhunde anerkannt sind;
 – für die Jagd auf Federwild einen Vorstehhund;
-– für die Jagd auf Haarraubwild einen Dackel oder Foxterrier;
-– für die Jagd auf Wasserwild, einen Hund, der apportiert.
+– für die Jagd auf Haarraubwild einen Dackel oder Terrier;
+– für die Jagd auf Wasserwild, einen Hund, der aus dem Wasser apportiert.
 2
-In Zweifelsfällen entscheidet der Jagddienst über die Zulassung einer Rasse.
-Art. 29
+In Zweifelsfällen entscheidet der Jagddienst über die Zulassung eines Jagdhundes.
+Art. 293
 b) Trainieren
 1
-Mit Ausnahme von Sonderfällen, die eine Bewilligung des Jagddienstes erfordern ist das Trainieren von Jagdhunden Inhabern des letztjährigen Jagdpatentes und Jungjägern, die ihr Examen bestanden haben, gestattet:
+Mit Ausnahme von Sonderfällen, die eine Bewilligung des Jagddienstes erfordern, ist das Trainieren von Jagdhunden Inhabern des letztjährigen Jagdpatentes und Jungjägern, die ihr Examen bestanden haben, gestattet:
 a) Vom 1. bis 31. August: Dienstag, Donnerstag, Samstag und Sonntag. Der
 Jäger muss seinen Hund begleiten und hat alles zu unternehmen diesen
 wieder nach Hause zurückzubringen. Jagen Hunde unbeaufsichtigt herum,
 ist der Jäger strafbar.
 b) Das ganze Jahr mit Ausnahme der Monate Februar, März, April, Mai und
-Juni: in den auf der Jagdkarte eingezeichneten Gebieten für das Trainieren
+
+922.100
+-8Juni: in den auf der Jagdkarte eingezeichneten Gebieten für das Trainieren
 von Jagdhunden.
 2
 Hat sich der Hund aus dem Trainingsgebiet entfernt, muss der Jäger dem
 Wildhüter oder der Polizei Meldung erstatten.
 3
-Das Trainieren von Jagdhunden in den Banngebieten und in den gemischten
-eidgenössischen Banngebieten ist verboten.
+Das Trainieren von Jagdhunden in Banngebieten sowie anderen Schutzzonen
+ist unter Vorbehalt anders lautender Bestimmungen im Beschluss oder Nachtrag verboten.
 Art. 30
 c) Impfung
 Die zur Jagd benutzten Hunde müssen gegen Tollwut geimpft sein. Die letzte
@@ -358,49 +378,45 @@ Impfscheine der Hunde auf Verlangen eines Wildschutzorgans jederzeit vorweisen k
 Art. 31
 d) Transport
 Der Transport von Hunden mittels Motorfahrzeugen untersteht der Tierschutzgesetzgebung.
-
-922.100
--8Art. 32
+Art. 323
 e) Schweisshunde
 1
-Schweisshunde, die eine Prüfung mit Erfolg bestanden haben (offizieller
-Ausweis des kant. Jägerverbandes), müssen während der Hochjagd an einer
-kurzen Leine geführt werden
+Schweisshunde, die eine Prüfung mit Erfolg bestanden haben, müssen während der Hochjagd an einer kurzen Leine geführt werden.
 2
 Das Schnallen des Hundes vom Schweissriemen darf nur in begründeten
-Fällen erfolgen und muss in jedem Fall dem Berufswildhüter oder der Polizei
+Fällen erfolgen und muss in jedem Fall vorgängig dem Berufswildhüter
 mitgeteilt werden.
 Art. 33
 Jagd an Sonn- und Feiertagen
 An Sonntagen und offiziellen Feiertagen ist die Jagd verboten.
-Art. 342
-Schontage
+Art. 342,3 Schontage
 1
-Während den ersten drei Wochen der Niederjagd ist die Jagd Dienstags und
-Samstags gestattet. Danach gilt der Montag, Mittwoch und Freitag als Schontag.
+Unter Vorbehalt gegenteiliger Bestimmungen im 5-Jahresbeschluss oder
+Nachtrag, gilt der Montag, Mittwoch und Freitag als Schontag.
 2
 Für die Jagd auf Raub- und Wasserwild gibt es keine Schontage.
-Art. 35
+Art. 353
 Jagd während der Nacht
 1
 Ausgenommen für die Raubwildjagd, ist die Jagd zur Nachtzeit verboten:
-– im September von 19.30 bis 5.30 Uhr/20.30 bis 6.30 Uhr (Sommerzeit);
-– vom 1. bis 15. Oktober von 19 bis 5.30 Uhr;
-– vom 16. bis 31. Oktober von 18.30 bis 6 Uhr;
-– vom 1. November bis 15. Februar von 18.15 bis 6.30 Uhr.
+– im September von 20 Uhr 30 bis 6 Uhr 30;
+– vom 1. bis 15. Oktober von 19 Uhr 30 bis 7 Uhr;
+– vom 16. bis 31. Oktober von 19 Uhr bis 7 Uhr 30;
+– vom 1. November bis 15. Februar von 17 Uhr bis 8 Uhr.
 2
 Das Departement kann die Ausübung gewisser Jagdarten während der Nacht
 erlauben.
-Art. 36
-Jagd bei Schnee
-Die Jagd bei Schnee ist verboten, solange die Spuren des Wildes darin verfolgt werden können. Diese Bestimmung findet keine Anwendung für die
-Jagd auf Gemsen, Hirsche, Rehe, Murmeltiere, Wildschweine und Wildkaninchen.
-Art. 37
+Art. 363
+Jagd bei Neuschnee
+Liegt nach Neuschneefall eine geschlossene Schneedecke von mehr als 15 cm
+vor, ist die Jagd verboten. Diese Bestimmung findet keine Anwendung für die
+Jagd auf Gämsen, Hirsche, Rehe, Murmeltiere, Wildschweine und Wildkaninchen.
+
+922.100
+-9Art. 373
 Jagd in den Kulturen
 1
-Die Jagd in den Weinbergen ist nach Schliessung der öffentlichen Kellereien, spätestens aber vom 1. November an gestattet. Diese Bestimmung gilt
-nicht für einzelne Weinberge inmitten anderer Kulturen, insofern die Weinlese
-stattgefunden hat.
+Die Jagd in den Weinbergen ist vom 1. November an gestattet. Diese Bestimmung gilt nicht für einzelne Weinberge inmitten anderer Kulturen, insofern die Weinlese stattgefunden hat.
 2
 In den Obstgärten und Kulturen ist die Jagd ab Ende der Ernte gestattet.
 Art. 38
@@ -408,15 +424,10 @@ Köder
 Das Auslegen von Futter oder anderen Locksubstanzen zum Anlocken, zur
 Lokalisierung oder Stabilisierung des Wildes ist verboten, ausgenommen für
 die Ausübung der Jagd auf Raubwild.
-Art. 39
+Art. 393
 Geschütztes Wild
-Zusätzlich zum Bundesgesetz ist das Muffelwild im Kanton Wallis geschützt.
-Als geschütztes Wild gelten auch führende Geissen, Gems- und Rehkitze und
-das Murmeltierkätzchen.
-
-922.100
--9Art. 402
-Abschuss von geschütztem oder nicht erlaubtem Wild
+Zusätzlich zum Bundesgesetz sind im Kanton Wallis das Muffelwild, führende Geissen, Gäms- und Rehkitze, das Murmeltierkätzchen und führende Bachen geschützt.
+Art. 402,3 Abschuss von geschütztem oder nicht erlaubtem Wild
 1
 Jeder Jäger der ein geschütztes oder nicht erlaubtes Wild erlegt hat, ist verpflichtet dies unverzüglich dem Wildhüter oder auf dem nächstgelegenen
 Kontrollposten zu melden und sofern erforderlich mit den nötigen Bracelets
@@ -428,94 +439,87 @@ Wild zu seinen Gunsten zu unterschlagen, es freiwillig an Ort und Stelle beläss
 3
 Beim irrtümlichen Abschuss eines geschützten oder nicht erlaubten Wildes
 und sofern eine korrekte Selbstanzeige erfolgt, gelten folgende Bestimmungen:
-a) Beim Abschuss einer melken Gämsgeiss, eines zweiten Jährlings oder einer anderen Gämse, welche mehr Bracelets als die noch vorhandenen benötigt: Pauschalbetrag von Fr. 250.—.
-b) Beim Abschuss einer melken Rehgeiss oder eines Rehkitzes während der
-zweiten Hochjagdwoche durch den Inhaber des Patentes A+B oder G: Pauschalbetrag von Fr. 250.—.
-c) Für den Abschuss einer zweiten Hirschkuh/Schmaltier während der Hochjagd: Pauschalbetrag von Fr. 500.—.
-d) Beim Abschuss einer melken oder führenden Bache: Pauschalbetrag von
-Fr. 250.—.
-e) In allen anderen Fällen wird für den Abschuss eines geschützten oder nicht
-erlaubten Wildes eine Busse ausgesprochen und der Jäger bezahlt zusätzlich für das erlegte Wild den vom Staat festgelegten Fleischwert.
-f) Der Abschuss eines zu langen Spiessers wird wie folgt sanktioniert: Busse:
-jeweils Fr. 100.— pro 5 cm Überlänge plus einen Pauschalbetrag von
-Fr. 750.— für den Wert des Tieres.
-g) Bei den mit Busse geahndeten Fällen wird die Trophäe beim Vorzeigen
-des Wildes direkt konfisziert.
-h) Der Jäger ist verpflichtet das von ihm erlegte Tier zu den vorgenannten
+a) bei einer melken Gämsgeiss: Pauschalbetrag von 250 Franken;
+b) bei einem zu schweren Bockjährling oder bei Irrtümern betreffend die erlaubte Gämskategorie bezahlt der Jäger einen Pauschalbetrag von 180
+Franken und die Trophäe wird konfisziert;
+c) bei einer melken Rehgeiss während der Hochjagd durch den Inhaber des
+Patentes A+B oder G: Pauschalbetrag von 200 Franken;
+d) bei einem Rehkitz während der Hochjagd durch den Inhaber des Patentes
+A+B oder G bezahlt der Jäger einen Pauschalbetrag von 180 Franken;
+e) bei einer zweiten Hirschkuh/Schmaltier während der Hochjagd: Pauschalbetrag von 500 Franken;
+f) bei einer melken oder führenden Bache: Pauschalbetrag von 250 Franken;
+g) in allen anderen Fällen wird für den Abschuss eines geschützten oder nicht
+erlaubten Wildes eine Busse ausgesprochen und der Jäger bezahlt zusätzlich für das erlegte Wild den vom Staatsrat festgesetzten Fleischwert;
+h) sofern bereits ein anderer männlicher Hirsch erlegt wurde, wird der Abschuss eines zu langen Spiessers wie folgt sanktioniert: Busse: jeweils 100
+Franken pro 5 cm Überlänge plus den vom Staatsrat festgesetzten Fleischwert des Tieres;
+i) bei den mit Busse geahndeten Fällen wird die Trophäe beim Vorzeigen des
+Wildes direkt konfisziert;
+
+922.100
+- 10 j) der Jäger ist verpflichtet das von ihm erlegte Tier zu den vorgenannten
 Bedingungen zu übernehmen.
 Art. 41
 Murmeltiere im Saastal
 Das Jagdpatent berechtigt den Jäger nicht, im Saastal die Jagd auf das Murmeltier auszuüben.
-Art. 42
+Art. 423
 Verletztes Wild
 Die Nachsuche eines verletzten Wildes in einem Banngebiet erfolgt ohne
-Waffe. Für den Fangschuss im Banngebiet ist die Anwesenheit eines Wildschutzorgans obligatorisch.
-Art. 43
+Waffe und nach vorangehender Meldung an den Wildhüter. Für den Fangschuss im Banngebiet ist die Anwesenheit eines Wildschutzorgans obligatorisch.
+Art. 433
 Meldepflichtiges Wild
-Alle Hirsche, Rehe und Wildschweine müssen noch am gleichen Tag dem
-zuständigen Wildhüter oder auf dem nächsten Polizeiposten vorgezeigt werden. Kann der Transport eines Hirsches nicht sofort erfolgen, muss der Abschuss unverzüglich denselben Organen gemeldet werden.
-
-922.100
-- 10 Art. 44
-
-Transport von Waffen und Wild
-
+Alle Hirsche, Rehe, Wildschweine und Gämsen müssen gemäss den im Beschluss oder Nachtrag enthaltenen Bestimmungen dem zuständigen Wildhüter
+oder auf dem nächsten Kontrollposten vorgezeigt werden.
+Art. 443
+Transport von Waffen
 1
-
 Einzig Inhaber eines Jagdpatentes und Personen im Besitze einer besonderen
 Bewilligung sind berechtigt, während der Dauer der Gültigkeit des Patentes
-oder der Bewilligung Jagdwaffen (nur an Jagdtagen) mitzuführen.
+oder der Bewilligung Jagdwaffen (nur an Jagdtagen) mitzuführen. Am Sonntag vor Eröffnung der Hochjagd sowie am zweiten Sonntag der Hochjagd darf
+der Jäger sich ab 12 Uhr mit der Waffe ins Jagdgebiet begeben.
 2
-Das erlegte Wild muss im Fell in die Dörfer oder zum Aufenthaltsort (Jagdhütten ausgeschlossen) des Jägers gebracht werden.
+Während der Niederjagd ist es gestattet, sich am Vorabend des Jagdtages ab
+18 Uhr in seine Jagdunterkunft zu begeben. Mit Motorfahrzeugen ist dies nur
+gestattet, wenn die benutzte Strasse für alle Jäger offen ist.
 3
-Unter Jagdhütte versteht man jede Hütte, die ausserhalb der Wohn- und
-Mayensässzonen, grundsätzlich für die Jagd gemietet oder angefertigt worden
-ist. Selbst in den Wohn- und Mayensässzonen gelten Zelte, Wohnwagen und
-andere Unterstände ausserhalb der offiziellen Campingplätze nicht als Aufenthaltsorte.
+Aufgehoben
 Art. 45
 Verkauf von Wildbret; Fleischschau
 1
 Alles Wildbret, welches an Metzger oder Dritte verkauft wird, untersteht der
-Fleischschau des Standortes. Diese Fleischschau ist obligatorisch für das
+Fleischschau des Standortes. Diese Fleischschau si t obligatorisch für das
 Wildbret vom Wildschwein, auch wenn es zu persönlichem Gebrauch verwendet wird (Trichinenträger).
 2
 Für alles durch Private, Wirte oder Geschäfte eingeführte Wildbret ist auf
 Verlangen der Jagdpolizei dessen Herkunft nachzuweisen.
-Art. 46
-
+Art. 463
 Kontrollbüchlein
-
 1
-
 Jeder Jäger ist verpflichtet der zuständigen Behörde eine Statistik über das
 erlegte Wild abzugeben. Zu diesem Zweck erhält er ein Kontrollbüchlein.
 2
-Sobald ein Jäger ein Stück Wild erlegt hat, ist er verpflichtet, sofort mit Kugelschreiber alle verlangten Angaben in sein Kontrollbüchlein einzutragen.
-Alle Schmierereien oder Radierungen, welche die Eintragungen unleserlich
-machen, sind untersagt.
+Sobald ein Jäger ein Stück Wild erlegt hat, ist er verpflichtet, sofort und vor
+dem Transport mit Kugelschreiber alle verlangten Angaben in sein Kontrollbüchlein einzutragen. Alle Schmierereien oder Radierungen, welche die Eintragungen unleserlich machen, sind untersagt .
 3
 Das Kontrollbüchlein gilt als Bestandteil des Patentes. Sein Verlust verpflichtet den Jäger, unverzüglich jegliche Jagd abzubrechen und bei der Ausgabestelle des Patentes gegen eine Gebühr ein Duplikat zu besorgen. Das neue
-Kontrollbüchlein muss nachgeführt werden.
+
+922.100
+- 11 Kontrollbüchlein muss nachgeführt werden.
 4
 Nach Abschluss der Jagd ist das betreffende Kontrollbüchlein vom Jäger
 unterschrieben innert zehn Tagen der Ausgabestelle des Patentes abzugeben.
 Nach erfolgloser Mahnung spricht die Verwaltungsbehörde eine Strafe aus.
 5
-Jeder Missbrauch des Kontrollbüchleins ist strafbar.
+Aufgehoben
 Art. 47
-1
-
 Streunende Katzen
-
+1
 Während der Jagdzeit ist es dem Inhaber eines Jagdpatentes gestattet, alle in
 einer Entfernung von mehr als 200 m von einer Wohnsiedlung herumirrenden
 Katzen abzuschiessen.
 2
 Ausserhalb der Jagdzeit darf ein solches Tier nur durch eine Person erlegt
 werden, die berechtigt ist, schadenstiftende Tiere abzuschiessen.
-
-922.100
-- 11 Art. 48
+Art. 48
 Beschlüsse und Nachträge
 Der Staatsrat beschliesst überdies in den periodischen Beschlüssen und ihren
 Nachträgen, sowie in den Spezialbeschlüssen die Bestimmungen über die
@@ -540,7 +544,8 @@ Art. 50
 Herabsetzung der Entschädigung
 1
 Der Herabsetzungsgrad der Entschädigung an den Geschädigten, der keine
-angemessene Vorbeugungsmassnahmen getroffen hat, hängt insbesondere ab:
+angemessenen Vorbeugungsmassnahmen getroffen hat, hängt insbesondere
+ab:
 a) von der Zweckmässigkeit der getroffenen Vorbeugungsmassnahmen zur
 Wahrscheinlichkeit des Schadens;
 b) von der unkorrekten Anwendung der Vorbeugungsmittel;
@@ -549,7 +554,9 @@ d) von der nach Kenntnis des Schadens getroffenen Massnahmen, um dessen
 Ausmass zu senken.
 2
 Die Herabsetzung beträgt im Prinzip mindestens 20 und höchstens 80 Prozent.
-Art. 51
+
+922.100
+- 12 Art. 51
 Aufhebung der Entschädigung
 1
 Wer durch grobes Verschulden nicht die angemessenen Vorbeugungsmassnahmen trifft, erhält keine Entschädigung.
@@ -565,9 +572,7 @@ Art. 52
 Vorsorgliche Beweisaufnahme
 1
 Ab Feststellung des Schadens hat der Geschädigte unverzüglich den Jagddienst zu orientieren, damit dieser alle nützlichen Feststellungen machen
-
-922.100
-- 12 kann, um den Verlust eines Beweismittels oder zu grosse Schwierigkeiten in
+kann, um den Verlust eines Beweismittels oder zu grosse Schwierigkeiten in
 der Beweisaufnahme zu vermeiden.
 2
 Der Jagddienst ist unter anderem zuständig, Auskunftspersonen einzuvernehmen, einen Augenschein durchzuführen oder durchführen zu lassen, oder
@@ -583,22 +588,23 @@ Ein jährlicher Minimalbetrag von 50 Franken pro Patent wird vom Patentpreis
 entnommen.
 
 5. Kapitel: Allgemeine Bestimmungen
-Art. 54
+Art. 543
 Sonderbewilligung
 1
 Der Staatsrat setzt in einem Beschluss die Tarife einer Sonderbewilligung
-für die Jagd auf Stein- und Gemswild fest. Der im Wallis wohnhafte Antragsteller zahlt für den Steinbock die Hälfte, für die Steingeiss und die Gemse
-einen Drittel des Tarifes.
+für die Jagd auf Stein- und Gämswild fest. Für den im Wallis wohnhaften
+Antragsteller gilt ein vom Staatsrat festgesetzter ermässigter Tarif.
 2
 Der Jagddienst ist berechtigt, den Abschusspreis der erlegten Tiere zu senken, wenn die Trophäen schlecht veranlagt oder beschädigt sind.
 3
-Der Staatsrat kann in Ausnahmefällen eine unentgeltliche Sonderbewilligung
-erteilen. Der Entscheid über die Vergabe von Trophäen aus Regulierungsoder Hegeabschüssen fällt in die Zuständigkeit des Departementes.
+Das Departement kann in Ausnahmefällen eine unentgeltliche Sonderbewilligung erteilen. Der Entscheid über die Vergabe von Trophäen aus Regulierungs- oder Hegeabschüssen fällt in die Zuständigkeit der Dienststelle.
 Art. 55
 Beschlagnahme der Gegenstände und Fahrzeuge
 Die Berufswildhüter richten sich nach den Bestimmungen der Strafprozessordnung um Gegenstände und Fahrzeuge zu beschlagnahmen, die zur Begehung einer Zuwiderhandlung gedient haben oder deren Produkt sind, sowie
 aller anderen Gegenstände, die als Beweisstücke gebraucht werden können.
-Art. 56
+
+922.100
+- 13 Art. 56
 Einziehung von verbotenen Waffen
 1
 Die Einziehung von verbotenen Waffen ist im Schweizerischen Strafgesetzbuch und im kantonalen Einführungsgesetz geregelt.
@@ -611,10 +617,8 @@ Art. 571
 Art von Zäunen
 Das Aufstellen von Stacheldraht ist nur während der effektiven Zeit des Viehauftriebs am entsprechenden Ort gestattet. Nach Ende des Weidganges muss
 der Stacheldraht entweder entfernt oder am Boden abgelegt werden. Die
-
-922.100
-- 13 Jagdverwaltung ist befugt, Zäune verschiedener Art, welche für das Wild gefährlich sind, zu verbieten beziehungsweise entfernen zu lassen.
-Art. 58
+Jagdverwaltung ist befugt, Zäune verschiedener Art, welche für das Wild gefährlich sind, zu verbieten beziehungsweise entfernen zu lassen.
+Art. 583
 Banngebiete
 1
 Der Perimeter der Banngebiete wird im 5-Jahresbschluss durch den Staatsrat
@@ -624,15 +628,34 @@ Beim Vorliegen triftiger Gründe kann der Staatsrat den Perimeter des einen
 oder anderen Banngebietes abändern.
 3
 Bei Nichtübereinstimmung zwischen dem Text des Banngebietsbeschlusses
-und der Jagdkarte, ist der Text massgebend.
+und dem Kartenauszug, ist der Text massgebend.
 4
 Bei der Festlegung der Perimeter sind zu berücksichtigen:
 a) die Ziele, die das Jagdgesetz durch die Banngebiete anstrebt;
 b) die Bestimmungen des kantonalen Richtplanes bezüglich der Sektoren, auf
 die sich die Banngebiete auswirken. Diese Sektoren werden durch das Departement für Raumplanung bestimmt.
 5
-Für die Schaffung oder Aufhebung eines Banngebietes sind die interessierten
-Kreise anzuhören.
+Für die Schaffung oder Aufhebung eines Banngebietes sind die in Artikel 8
+KJSG aufgeführten interessierten Kreise anzuhören.
+Art. 58bis3 Strafbestimmung
+1
+Zuwiderhandlungen gegen die Bestimmungen dieses Reglements oder aller
+anderen Beschlüsse samt Beilagen oder Nachträgen werden mit den im Bundesgesetz über Jagd- und Vogelschutz und den in den kantonalen Bestimmungen vorgesehnen Sanktionen geahndet.
+2
+Als schwerwiegende Verstösse im Sinne von Artikel 14 Absatz 1 Buchstabe
+g des KJSG gelten:
+a) das nicht sofortige Eintragen oder Markieren von erlegtem Wild;
+b) der Austausch von Markierungsbracelets;
+c) das Eintragen von nicht selbst erlegtem Wild;
+d) das Eintragen lassen von selbst erlegtem Wild durch andere Jäger;
+e) das Überschreiten der maximalen Schussdistanzen;
+f) das unerlaubte Benutzen eines Motorfahrzeugs im Wiederholungsfall;
+g) Drohungen oder tätliche Angriffe gegenüber anderen Jägern während der
+Jagdausübung;
+
+922.100
+- 14 h) der nicht den erforderlichen Sicherheitsanforderungen entsprechende Umgang mit Jagdwaffen während der Jagdausübung, insbesondere betreffend
+Kugelfang, Sichtbereich und Identifikation des Jagdobjekts.
 Art. 59
 Aufhebungen bisherigen Rechts
 Das vorliegende Reglement hebt alle gegenteiligen Bestimmungen auf, insbesondere:
@@ -649,16 +672,23 @@ Der Präsident des Staatsrates: Dr. Bernard Comby
 Der Staatskanzler: Henri v. Roten
 Publikation
 Titel und Änderungen
-AR zum Jagdgesetz vom 12. Dezember 1991 GS/VS 1991, 366
+AR zum Jagdgesetz vom 12. Dezember 1991
+GS/VS 1991, 366
 1
 Änderung vom 17. November 1999: n.W.: Art.
 4, 5, 25, 27, 57
 GS/VS 1999, 313
 2
-Änderung vom 13. Juni 2002: n.W.: Art. 34, 40 Abl. Nr. 25/2002
-a.: aufgehoben; n.: neu; n.W .: neuer Wortlaut
+Änderung vom 13. Juni 2002: n.W.: Art. 34, 40
+Abl. Nr. 25/2002
+3
+Änderung vom 14. Juni 2006: a.: Art. 14; n.: Art.
+26bis, 58bis; n.W.: Art. 3, 10-13, 15, 16, 23, 2629, 32, 34-37, 39, 40, 42-44, 46, 54, 58
+Abl. Nr. 26/2006
+a.: aufgehoben; n.: neu; n.W.: neuer Wortlaut
 
 In Kraft
 20.12.1991
 17.12.1999
 15.7.2002
+1.7.2006

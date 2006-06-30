@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "922.100"
 title: "Ausführungsreglement zum Jagdgesetz"
 lang: "fr"
-version: "2002-07-15"
-source: "https://www.lexfind.ch/tolv/94897/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/94903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18797"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Règlement d'exécution
 de la loi sur la chasse
 du 12 décembre 1991
-
+______________________________________________________________
 Le Conseil d'Etat du canton du Valais
 vu l'article 53, chiffre 2, de la Constitution cantonale;
 vu l'article 53 alinéa 2 de la loi sur la chasse du 30 janvier 1991;
@@ -63,18 +63,17 @@ d) la technique et la pratique de la chasse;
 e) les chiens de chasse;
 f) les armes et les munitions de chasse;
 g) les maladies du gibier.
-Art. 3
+Art. 33
 Inscription aux cours de formation
 1
 Celui qui requiert son inscription aux cours de formation doit être âgé d'au
 moins 16 ans révolus au 1er septembre et ne pas réaliser un motif de refus du
 permis au sens de l'article 13 de la loi.
 2
-Il s'inscrit auprès du service, au moyen d'un formulaire délivré soit par le
-service soit par un poste de gendarmerie. Il doit joindre au formulaire une
-quittance de la finance d'inscription, deux photographies format passeport
-ainsi qu'un extrait du casier judiciaire délivré dans les trois mois. Le candidat
-âgé de moins de 18 ans remplace l'extrait du casier judiciaire par une attestation d'identité de sa commune de domicile.
+Il s'inscrit auprès du Service, au moyen d'un formulaire délivré par le Service
+ou par un garde-chasse. Il doit joindre au formulaire deux photographies format passeport ainsi qu'un extrait du casier judiciaire délivré dans les trois mois
+qui précèdent. Le candidat âgé de moins de 18 ans remplace l'extrait du casier
+judiciaire par une attestation d'identité de sa commune de domicile.
 3
 Ces formalités doivent être accomplies au plus tard le 1er septembre de l'année en cours.
 4
@@ -110,10 +109,11 @@ L’examen théorique a lieu au printemps. L’épreuve de tir est organisée à
 raison de deux sessions par année, une en automne et une au printemps.
 2
 Le candidat est réputé inscrit à l'examen pour la session qui suit chaque période de formation, sauf avis contraire de sa part signifié au service 15 jours
+avant la session. Le service décide des exceptions pour de justes motifs.
 
 922.100
--3avant la session. Le service décide des exceptions pour de justes motifs.
-3
+-33
+
 Le candidat qui ne se présente pas à l'examen ou qui a subi un échec peut se
 réinscrire auprès du service, au plus tard dans les trente jours qui précèdent
 une nouvelle session et s'acquitter dans le même délai de la taxe prescrite.
@@ -123,7 +123,7 @@ Commission d'examen
 Une commission d'examen nommée par le Conseil d'Etat pour la période
 administrative, comprenant un groupe pour le Valais romand et un groupe
 pour le Haut-Valais, présidée par le chef du service ou par son remplaçant, a
-pour tâches:
+pour t âches:
 a) de fixer les conditions des épreuves de tir, des examens écrits et oraux, le
 nombre de questions à poser et le barème des points pour les différentes
 épreuves;
@@ -154,56 +154,57 @@ b) contre l'appréciation arbitraire des travaux d'examen.
 
 Chapitre 2: Surveillance de la chasse et de la faune sauvage
 Art. 9
-
-Gardiennage professionnel
-a) formation et perfectionnement
+Gardiennage professionnel a) formation et perfectionnement
 1
 Le surveillant de la faune doit posséder, au moment de son engagement, des
 connaissances au moins équivalentes à celles requises de la part du chasseur.
 Il est assermenté par le préfet.
 2
 En principe, il est tenu de suivre annuellement les cours de formation complémentaire organisés par le service ou par d'autres institutions.
-Art. 10
+Art. 103
 b) organisation
 1
-Placée sous la direction du chef du service, la surveillance professionnelle
+Placée sous la direction du chef du Service, la surveillance professionnelle
+comprend trois unités territoriales dirigées par un responsable, en fonction de
+la région linguistique.
 
 922.100
--4comprend trois unités territoriales dirigées par un chef d'arrondissement.
-2
+-42
+
 Des ordres de service règlent les modalités de fonctionnement.
+
 Art. 11
 c) domaine d'activité
 Le garde professionnel (art. 27 al. 1 litt. a LCChP) s'occupe de toutes les tâches découlant de la législation relative à la chasse et à la pêche.
-Art. 12
+Art. 123
 d) horaire de travail
 1
 Le garde professionnel est tenu de fournir la preuve du minimum de temps
 de travail déterminé par le règlement des fonctionnaires de l'Etat. Ce temps est
-réparti sur cinq ou six jours par semaine et comprend une proportion importante de travail de nuit selon les modalités fixées par le chef d'arrondissement.
+réparti sur cinq ou six jours par semaine et comprend une proportion importante de travail de nuit.
 2
-Il fournit à son chef d'arrondissement un programme hebdomadaire qui doit
-être remis au plus tard le dimanche pour la semaine suivante.
+Il fournit à son supérieur un programme hebdomadaire qui doit être remis au
+plus tard le dimanche pour la semaine suivante.
 3
-Il remet également chaque semaine à son chef d'arrondissement un rapport
-sur son activité journalière de la semaine écoulée, selon les modalités définies
-par le service.
+Il remet également chaque semaine à son supérieur un rapport sur son activité journalière de la semaine écoulée.
 4
 Même hors de son temps de travail il est tenu de donner suite à toute infraction portée à sa connaissance.
-Art. 13
+Art. 133
 e) service spécial
 1
-Si les circonstances l'exigent, le supérieur peut demander de ses subordonnés
-qu'ils fassent leur service à des endroits et jours déterminés.
+Selon les circonstances, le supérieur peut exiger de ses subordonnés qu'ils
+accomplissent leur service à des endroits et jours déterminés.
 2
-Le service ou le chef d'arrondissement peuvent faire appel en tout temps à
-leurs subordonnés dans des cas particuliers exigeant soit une intervention rapide soit une action spéciale ou collective.
-Art. 14
+Le supérieur peut faire appel en tout temps à ses subordonnés lorsqu’une
+situation particulière exige une intervention rapide ou une action spéciale ou
+collective.
+Art. 143
+Abrogé
+
 f) collaboration entre gardes
-Le chef d'arrondissement entretient des contacts constants avec ses gardes et
-assure également une relation régulière entre ces derniers avec les autres organes responsables de la protection de la forêt, de la nature et de l'environnement.
-Art. 15
-g) équipement
+
+Art. 153
+g) équipements
 1
 A son entrée en fonction, le garde professionnel reçoit un équipement de
 service dont il est responsable.
@@ -211,25 +212,24 @@ service dont il est responsable.
 Le remplacement et la réparation du matériel de service se font aux frais de
 l'Etat pour autant qu'il n'y a pas eu faute grave de la part de l'intéressé.
 3
-En outre, l'Etat contribue aux frais d'équipement personnel du garde professionnel (chaussures, vêtements, etc.) pour un montant forfaitaire de 500 francs
-par an.
+En outre, l'Etat contribue aux frais d'équipement personnel du garde professionnel (chaussures, vêtements, etc.) pour un montant annuel forfaitaire.
 4
 Le garde qui dispose d'un chien reconnu utile à sa fonction par le service
 reçoit l'indemnité minimale servie à un agent de la police cantonale pour un
 chien d'utilité. De plus, le détenteur d'un tel chien est exonéré de la taxe due
 pour la médaille.
 5
-Le surveillant est tenu de restituer l'équipement de service en cas de démission ou de renvoi.
-
-922.100
--5Art. 16
-
+Le surveillant est tenu de restituer l'équipement de service en cas de démission ou de renvoi, conformément aux instructions du Service.
+Art. 163
 Gardiennage auxiliaire
 a) organisation
 1
 Le gardiennage auxiliaire est rattaché au gardiennage professionnel aussi
-bien territorialement qu'administrativement. Il comprend tous les gardes auxiliaires nommés par le Conseil d'Etat, assermentés par le préfet et dont l'engagement est confirmé annuellement par le service au moyen d'une carte de légitimation.
-2
+bien territorialement qu'administrativement. Il comprend tous les gardes auxiliaires nommés par le Conseil d'Etat, assermentés par le préfet et dont l'engagement est confirmé annuellement par la remise des qualifications.
+
+922.100
+-52
+
 Le garde professionnel établit chaque année un rapport sur l'activité des gardes auxiliaires placés sous sa responsabilité.
 Art. 17
 b) domaine d'activité et compétences
@@ -265,20 +265,22 @@ Chapitre 3: Pratique de la chasse
 Art. 21
 Permis de chasse
 Le permis de chasse est personnel et incessible. Il doit contenir tous les éléments attestant que son porteur est bien la personne autorisée à chasser et préciser le genre de permis qu'elle a pris.
-
-922.100
--6Art. 22
+Art. 22
 Formation continue
 Le porteur du permis de chasse reçoit annuellement, à titre de formation
 continue, le journal de sa corporation. La taxe d'abonnement à ce journal est
 comprise dans le prix du permis de chasse.
-Art. 23
+Art. 233
 Contrôle
 1
-Tout chasseur doit être porteur de son permis ainsi que de son carnet de
-contrôle et autre matériel de chasse.
-2
-Sur réquisition du surveillant de la faune, il est tenu de fournir tous les renseignements relatifs au tir d'un animal qui le concerne.
+Tout chasseur doit être porteur de son permis, de son carnet de contrôle ainsi
+que des bracelets de marquage.
+
+922.100
+-62
+
+Sur réquisition du surveillant de la faune, il est tenu de fournir tous les renseignements relatifs au tir d'un animal ou à son matériel de chasse, bracelets
+de marquage inclus.
 Art. 24
 Assurance responsabilité civile
 1
@@ -295,7 +297,7 @@ La chasse s’ouvre aux dates fixées par l’arrêté quinquennal pour l’ense
 de la durée de validité dudit arrêté.
 2
 Le Service de la chasse est compétent pour statuer sur les demandes de dérogation en la matière.
-Art. 26
+Art. 263
 Armes autorisées
 1
 Pour la chasse à balle, il ne peut être utilisé que des armes à un seul coup, à
@@ -306,44 +308,61 @@ interdites.
 Le calibre des armes à grenaille doit être de 12 à 20. Ces fusils à un ou deux
 canons ne doivent pouvoir contenir que deux cartouches.
 3
-Le fusil mixte et le drilling sont interdits pour toute chasse.
+Les armes à balle de petit calibre à un seul coup ainsi que les fusils mixtes
+d’un calibre identique sont autorisés lors de la chasse au renard à l’affût (permis E).
 4
 Le Conseil d'Etat peut ordonner le contrôle et le poinçonnage des armes de
 chasse par un service qu'il désigne.
-Art. 271
-Prescriptions techniques
+Art. 26bis3 Tirs de réglage des armes de chasse
+1
+Les tirs de réglage des armes de chasse sont réglementés comme suit:
+a) Ils sont autorisés dans les stands de tir homologués ou dans les lignes de tir
+approuvées par l’officier fédéral de tir. L'approbation des lignes de tir suppose l'accord préalable des instances communales ainsi que du propriétaire
+de la parcelle.
+b) Ils sont interdits dans tous les autres lieux.
+2
+L’organisateur d’un tir avec des armes de chasse doit avoir contracté une
+assurance responsabilité civile.
+3
+L’organisation d’un tir avec des armes de chasse suppose l’octroi préalable
+d’une autorisation du Service ainsi que de l’officier fédéral de tir. Les demandes doivent être soumises à temps au Service accompagnées des documents
+nécessaires.
+
+922.100
+-7Art. 271,3 Prescriptions techniques
 1
 Il est interdit de tirer le cerf, le chevreuil et le chamois à une distance de plus
-de 300 mètres et la marmotte à une distance de plus de 150 mètres. La distance de 40 mètres est un maximum pour le tir à grenaille.
+de 250 mètres et la marmotte à une distance de plus de 150 mètres. La distance de 40 mètres est un maximum pour le tir à grenaille. Une erreur
+d’estimation des distances de tir d’au maximum dix pourcent est tolérée.
 2
-De plus, aucun coup de feu ne peut être lâché à moins de 100 mètres d'une
-habitation, d'un cimetière, d'un terrain de sport ou autre terrain d'agrément
-public.
+En outre, aucun gibier ne peut être abattu à moins de 100 mètres d’une habitation, d’un cimetière, d’un terrain de sport ou d’un autre terrain d’agrément
+public. Une distance identique de sécurité est à conserver pour l’utilisation
+d’un poste de chasse.
 3
 Le fait d'être en possession de plusieurs permis n'autorise pas à chasser en
 étant porteur de deux fusils différents, l'un à balle et l'autre à grenaille.
 4
 L'emploi du téléobjectif est autorisé.
 5
-La détention et l’utilisation de tout moyen de transmission, notamment radio,
-
-922.100
--7est interdite pour l’exercice de la chasse. La même règle est valable pour
-l’utilisation du téléphone portatif. Le service de la chasse établit les directives
-nécessaires à l’application.
-Art. 28
-
-Chiens
-a) races autorisées
+La détention et l'utilisation d’un poste de radio sont interdites lors de l'exercice de la chasse. En revanche, l’utilisation du téléphone portable est autorisée.
+6
+Les instruments d’optique tels que les jumelles, télescopes, lunettes de visée
+et télémètres sont autorisés. L’utilisation ou le transport d’appareils permettant
+d’éclairer la cible, tels que les systèmes infrarouges ou les amplificateurs de
+lumière sont interdits lors de l’exercice de la chasse.
+7
+La création ou l’utilisation de miradors à des fins de chasse est interdite.
+Art. 283
+Chiens a) races autorisées
 1
 Le chasseur peut faire usage de chiens d'espèces reconnues pour les différents types de permis, à savoir:
 – pour la chasse basse, toutes les espèces de chiens reconnus pour la chasse;
 – pour la chasse à la plume, les chiens d'arrêt;
-– pour la chasse au terrier, les teckels et les fox-terriers;
-– pour le gibier d'eau, un chien qui apporte.
+– pour la chasse au terrier, les teckels ou les terriers;
+– pour le gibier d'eau, un chien qui apporte depuis un plan d’eau.
 2
 En cas de doute sur la légitimité d'une race, le Service de la chasse tranche.
-Art. 29
+Art. 293
 b) essais
 1
 Sauf autorisation spéciale du service, le porteur du permis de chasse pour
@@ -357,8 +376,12 @@ dans les territoires d'essais de chiens portés sur la carte de chasse.
 Dès que le chien s'écarte du territoire autorisé, le chasseur doit en informer le
 garde-chasse local ou la police.
 3
-Les essais de chien sont interdits dans les districts francs y compris les districts francs fédéraux mixtes.
-Art. 30
+Les essais de chien sont interdits dans les districts francs ainsi que dans les
+autres zones de protection sous réserve d’autres dispositions prévues dans
+l’arrêté quinquennal ou dans un avenant.
+
+922.100
+-8Art. 30
 c) vaccination
 Le chien utilisé à la chasse doit être vacciné contre la rage. La vaccination ne
 sera pas antérieure à deux ans. Le chasseur doit pouvoir présenter en tout
@@ -366,51 +389,44 @@ temps le certificat de vaccination sur réquisition d'un surveillant de la chass
 Art. 31
 d) transport
 Le transport de chiens au moyen d'un véhicule à moteur est soumis aux dispositions de la législation sur la protection des animaux.
-Art. 32
+Art. 323
 e) chien de rouge
 1
-Le chien de rouge ayant subi avec succès un examen (certificat officiel de la
-fédération) et utilisé pour suivre à la piste le gibier blessé doit être tenu en
-laisse courte, durant la chasse haute, sauf pour la recherche d'un gibier blessé.
+Durant la chasse haute, le chien de rouge ayant subi avec succès un examen
+doit être tenu en laisse courte.
 2
-Le lâcher du chien, au-delà de la laisse longue, doit toutefois être motivé et
-annoncé dans chaque cas au garde professionnel ou à la police.
+Le lâcher du chien, au-delà de la laisse longue, doit être motivé et annoncé
+préalablement dans chaque cas au garde professionnel.
 Art. 33
 Chasse les dimanches et jours fériés
 Il est interdit de chasser les dimanches et les jours fériés officiels.
-
-922.100
--82
-
-Art. 34
-Jours de trêve
+Art. 342,3 Jours de trêve
 1
-Durant les trois premières semaines de la chasse basse, la chasse est autorisée les mardis et samedis. Ensuite les jours de trêve sont les lundis, mercredis
-et vendredis.
+Sous réserve de dispositions contraires dans l’arrêté quinquennal ou
+l’avenant, les lundi, mercredi et vendredi sont des jours de trêve.
 2
 Il n'y a pas de jours de trêve pour la chasse aux carnassiers et au gibier d'eau.
-Art. 35
+Art. 353
 Chasse de nuit
 1
 Hormis la chasse aux carnassiers, la chasse de nuit est interdite, soit:
-– en septembre: de 19 h 30 à 5 h 30; 20 h 30 à 6 h 30 (heure d'été);
-– du 1er au 15 octobre: de 19 heures à 5 h 30;
-– du 16 au 31 octobre: de 18 h 30 à 6 heures;
-– du 1er novembre au 15 février: de 18 h 15 h à 6 h 30.
+– en septembre: de 20 heures 30 à 6 heures 30;
+– du 1er au 15 octobre: de 19 heures 30 à 7 heures;
+– du 16 au 31 octobre: de 19 heures à 7 heures 30;
+– du 1er novembre au 15 février: de 17 heures à 8 heures.
 2
 Le département peut autoriser la pratique de certaines chasses pendant la
 nuit.
-Art. 36
+Art. 363
 Chasse par neige
-La chasse est interdite en cas de neige, partout où l'on peut suivre le gibier à la
-trace des pas. Cette disposition n'est pas applicable à la chasse au chamois, au
+La chasse est interdite en cas de nouvelle chute de neige de plus de 15 cm
+d’épaisseur. Cette disposition n'est pas applicable à la chasse au chamois, au
 cerf, au chevreuil, à la marmotte, au sanglier et au lapin de garenne.
-Art. 37
+Art. 373
 Chasse dans les cultures
 1
-La chasse dans les vignes est autorisée dès la fermeture officielle des caves;
-à défaut, dès le 1er novembre. Cette disposition ne s'applique pas, la récolte
-terminée, aux vignes isolées.
+La chasse dans les vignes est autorisée dès le 1er novembre. Cette disposition ne s'applique pas aux vignes isolées qui sont situées au milieu d’autres
+cultures, pour autant que la récolte du raisin soit terminée.
 2
 Dans les vergers et dans les cultures, la chasse est autorisée dès la fin des
 récoltes.
@@ -419,13 +435,14 @@ Appâts
 La pose de nourriture ou de toute substance destinée à attirer, localiser ou
 stabiliser le gibier est interdite à l'exception des appâts admis pour l'exercice
 de la chasse aux carnassiers.
-Art. 39
+
+922.100
+-9Art. 393
 Gibier protégé
-En plus des animaux protégés par la loi fédérale, le mouflon est protégé sur le
-territoire valaisan. En outre, la femelle allaitante et le faon du chamois et du
-chevreuil, ainsi que la marmotte de l'année, sont protégés.
-Art. 402
-Tir du gibier protégé ou non autorisé
+En plus des animaux protégés par la loi fédérale, sont protégés en Valais le
+mouflon, la chèvre et la chevrette allaitantes, le cabri de chamois et le faon de
+chevreuil, la marmotte de l'année, ainsi que la laie suitée.
+Art. 402,3 Tir du gibier protégé ou non autorisé
 1
 Tout chasseur qui abat une pièce de gibier protégé a l’obligation de
 l’annoncer dans le plus bref délai et de le remettre muni, au besoin, des bracelets de contrôle, au garde-chasse professionnel ou au poste de contrôle le plus
@@ -435,70 +452,70 @@ Il devra prendre toutes les mesures nécessaires à la conservation de ce gibier
 Le chasseur qui ne se conforme pas à ces dispositions, qui cherche à soustraire
 le gibier aux organes de contrôle, à le mutiler en vue de le rendre méconnaissable, à l'abandonner volontairement ou à l'utiliser à son profit, sera dénoncé.
 3
-En cas de tir accidentel d’un animal protégé ou non autorisé et annoncé
-correctement, les dispositions suivantes sont appliquées:
-
-922.100
--9a) Tir d’une chèvre allaitante, d’un deuxième éterle ou d’un autre chamois
-nécessitant un nombre de bracelets supérieur au disponible: taxe forfaitaire
-de Fr. 250.—.
-b) Tir d’une chevrette allaitante ou d’un faon de chevreuil au cours de la
-deuxième semaine de la chasse à balle par le porteur du permis A+B ou G:
-taxe forfaitaire de Fr. 250.—.
-c) Tir d’une deuxième biche ou bichette pendant la chasse haute: taxe forfaitaire de Fr. 500.—.
-d) Tir d’une laie allaitante ou d’une laie meneuse: taxe forfaitaire de
-Fr. 250.—.
-e) Dans tous les autres cas, le tir d’un animal protégé ou non autorisé est
-sanctionné par une amende et par le payement de la bête au prix officiel
-fixé par l’Etat pour la viande.
-f) Le tir d’un daguet non chétif est sanctionné comme suit: valeur de l’animal
-Fr. 750.—, amende: Fr. 100.— par tranche de 5 cm supérieurs à 25 cm.
-g) Dans les cas sanctionnés par une amende, le trophée est confisqué au moment de la présentation du gibier.
-h) Le chasseur est obligé de prendre en charge le gibier qu’il a abattu et
+En cas de tir accidentel d'un animal protégé ou non autorisé et annoncé correctement, les dispositions suivantes sont appliquées:
+a) tir d'une chèvre allaitante: taxe forfaitaire de 250 francs;
+b) tir d’un éterle mâle dépassant le poids autorisé ou lors d’une erreur sur la
+catégorie autorisée: taxe forfaitaire de 180 francs, le trophée sera confisqué;
+c) tir d'une chevrette allaitante, durant la chasse à balle, par le porteur du
+permis A+B ou G: taxe forfaitaire de 200 francs;
+d) tir d'un faon de chevreuil, durant la chasse à balle, par le porteur du permis
+A+B ou G: taxe forfaitaire de 180 francs;
+e) tir d'une deuxième biche ou bichette pendant la chasse haute: taxe forfaitaire de 500 francs;
+f) tir d'une laie allaitante ou d'une laie meneuse: taxe forfaitaire de 250
+francs;
+g) dans tous les autres cas, le tir d'un animal protégé ou non autorisé est sanctionné par une amende et par le paiement de la bête au tarif officiel fixé par
+l'Etat, bête vidée dans la peau;
+h) lorsqu’un cerf mâle a déjà été abattu, le tir d'un daguet non chétif est sanctionné comme suit: amende de 100 francs par tranche de 5 cm et paiement
+de la bête au tarif officiel fixé par le Conseil d’Etat, bête vidée dans la
+peau;
+i) dans les cas sanctionnés par une amende, le trophée est confisqué au moment de la présentation du gibier;
+j) le chasseur a l’obligation de prendre en charge le gibier qu'il a abattu et
 correspondant aux cas susmentionnés.
 Art. 41
 Marmottes dans la vallée de Saas
 Le permis de chasse ne donne pas le droit de chasser la marmotte dans la vallée de Saas.
-Art. 42
+Art. 423
 Gibier blessé
-La recherche du gibier blessé dans un district franc s'opère sans arme. S'il faut
-l'abattre, le concours d'un surveillant de la faune est obligatoire.
+La recherche du gibier blessé dans un district franc s'opère sans arme, après
+annonce au garde-chasse. S'il faut abattre le gibier, le concours d'un surveillant de la faune est obligatoire.
+
+922.100
+- 10 3
+
 Art. 43
 Gibier à présenter
-Le cerf, le chevreuil et le sanglier doivent être présentés le jour-même au
-garde-chasse du secteur ou au poste de gendarmerie le plus proche. Pour le
-cerf, si le transport ne peut pas s'effectuer sur-le-champ, le tir sera annoncé
-immédiatement aux mêmes organes.
-Art. 44
-Transport d'armes et de gibier
+Le cerf, le chamois, le chevreuil et le sanglier doivent être présentés conformément aux dispositions de l’arrêté ou de l’avenant.
+Art. 443
+Transport d'armes
 1
-Seul le chasseur muni d'un permis de chasse ou la personne au bénéfice
-d'une autorisation spéciale a le droit, pendant la durée du permis correspondant (seulement les jours de chasse), de transporter des armes pouvant
-servir à la chasse.
+Seul le chasseur muni d’un permis de chasse ou la personne au bénéfice
+d’une autorisation spéciale a le droit, pendant la durée du permis correspondant (seulement les jours de chasse), de transporter des armes pouvant
+servir à la chasse. Lors de la chasse haute (permis A), le chasseur peut se rendre à partir de 12 heures avec son arme dans le secteur de chasse le dimanche
+qui précède l'ouverture ainsi que le deuxième dimanche de chasse.
 2
-Le gibier abattu doit être transporté dans la peau jusque dans un village ou à
-la résidence du chasseur, à l'exclusion de la cabane de chasse.
+Lors de la chasse basse (permis B), le chasseur peut se rendre, la veille au
+soir à partir de 18 heures, dans son logement de chasse avec son arme. A cet
+effet, l’utilisation des véhicules à moteur est libre pour autant que la route soit
+ouverte à tous.
 3
-Est notamment une cabane de chasse toute bâtisse aménagée ou louée essentiellement pour la pratique de la chasse, en dehors des zones d'habitation et de
-mayens. Même dans ces zones, hors des campings officiels, les tentes, caravanes et autres abris ne sont pas considérés comme résidences.
+Abrogé
 Art. 45
 Vente de gibier, contrôle des viandes
 1
 Toute viande de gibier vendue à des bouchers ou à des tiers est soumise à
-l'inspection des viandes du lieu de stationnement. Cette inspection est obliga-
-
-922.100
-- 10 toire pour la viande de sanglier, même pour la consommation personnelle
+l'inspection des viandes du lieu de stationnement. Cette inspection est obligatoire pour la viande de sanglier, même pour la consommation personnelle
 (risque de trichines).
 2
 Les privés, restaurateurs et commerçants qui importent du gibier doivent, sur
 la demande de la police de la chasse, en établir la provenance.
-Art. 46
+Art. 463
 Carnet de contrôle
 1
 Tout chasseur a l'obligation de remettre à l'autorité compétente une statistique du gibier abattu. A cet effet, il lui est remis un carnet de contrôle.
 2
-Le chasseur qui abat une pièce de gibier doit l'inscrire immédiatement à l'encre dans son carnet de contrôle avec tous les détails demandés. Tout gribouillage ou gommage rendant l'inscription illisible est interdit.
+Le chasseur qui abat une pièce de gibier doit l'inscrire au moyen d’un stylo à
+bille dans son carnet de contrôle, avec tous les détails requis, immédiatement
+et avant le transport du gibier. Tout gribouillage ou gommage rendant l'inscription illisible est interdit.
 3
 Le carnet de contrôle fait partie intégrante du permis. Sa perte entraîne pour
 le chasseur l'obligation de cesser immédiatement toute chasse et de requérir
@@ -509,7 +526,7 @@ Le carnet signé par le chasseur doit être remis au poste d'émission du permis
 dans les dix jours qui suivent la fermeture de la chasse concernée. Sans réception de ce document après un rappel, l'autorité administrative prononce une
 sanction.
 5
-Tout usage abusif du carnet est sanctionné.
+Abrogé
 Art. 47
 Chats errants
 1
@@ -517,7 +534,9 @@ Pendant la période de chasse, le porteur du permis est autorisé à abattre un
 chat errant à plus de 200 mètres des habitations.
 2
 Hors de la période de chasse, un tel animal pourra être abattu par les personnes habilitées à tuer les animaux causant des dégâts.
-Art. 48
+
+922.100
+- 11 Art. 48
 Arrêté et avenants
 Le Conseil d'Etat fixe pour le surplus, dans l'arrêté périodique et ses avenants,
 ainsi que dans les arrêtés spéciaux, les dispositions régissant la pratique de la
@@ -539,9 +558,7 @@ Demeurent réservées les mesures préventives prévues par la loi.
 4
 Les mesures préventives dans les forêts contiennent notamment l'amélioration des biotopes définis en collaboration entre les propriétaires et les services
 concernés.
-
-922.100
-- 11 Art. 50
+Art. 50
 Réduction de l'indemnité
 1
 Le taux de réduction de l'indemnité allouée au lésé qui a omis de prendre les
@@ -573,11 +590,15 @@ Administration de la preuve à futur
 Dès la constatation du dommage, le lésé doit en informer sans délai le service pour permettre à celui-ci de procéder à toutes les constatations utiles en
 vue de prévenir la perte d'un moyen de preuve ou de trop grandes difficultés
 dans l'administration de la preuve.
-2
+
+922.100
+- 12 2
+
 Le service est notamment compétent pour requérir ou faire requérir des informations de personnes entendues à titre de renseignement, procéder ou faire
 procéder à une inspection des lieux ou aménager une expertise; les frais occasionnés sont supportés par l'Etat.
 3
-Demeure réservée la possibilité pour le lésé de requérir, à ses frais, l'administration de la preuve à futur par le juge civil.
+Demeure réservée la possibilité pour le lésé de requérir, à ses frais,
+l'administration de la preuve à futur par le juge civil.
 4
 Le Conseil d'Etat désigne périodiquement les experts chargés de la taxation
 sur requête du service. Pour des cas particuliers, cette désignation intervient
@@ -588,22 +609,18 @@ Une contribution annuelle minimale de 50 francs par permis est prélevée sur
 la taxe du permis de chasse.
 
 Chapitre 5: Dispositions diverses
-Art. 54
+Art. 543
 Autorisation particulière de chasser
 1
-Le Conseil d'Etat fixe, par arrêté, la taxe perçue pour la délivrance de l'auto-
-
-922.100
-- 12 risation particulière de chasser le bouquetin ou le chamois. Le requérant domicilié en Valais paie le demi-tarif pour le bouquetin mâle et le tiers du tarif
-pour l'étagne et le chamois.
+Le Conseil d'Etat fixe, par arrêté, la taxe perçue pour la délivrance de l'autorisation particulière de chasser le bouquetin ou le chamois. Un tarif réduit est
+fixé par le Conseil d’Etat pour le chasseur résidant en Valais.
 2
 Le service est compétent pour réduire le montant de la taxe pour tenir
 compte des malformations et autres tares du gibier abattu.
 3
 Une autorisation particulière de chasse gratuite peut être accordée par le
-Conseil d'Etat dans des cas particuliers. Le don de trophées provenant de tirs
-de régulation ou d'assainissement est de la compétence du Département de la
-justice, de la police et des affaires militaires.
+Département dans des cas particuliers. Le don de trophées provenant de tirs de
+régulation ou d'assainissement est de la compétence du Service.
 Art. 55
 Séquestre des objets et véhicules
 Les gardes professionnels se conforment aux dispositions du code de procédure pénale pour séquestrer les objets et véhicules ayant servi à commettre
@@ -622,7 +639,9 @@ Types de clôtures compatibles avec les animaux sauvages
 La pose de fil de fer barbelé n’est autorisée que durant la période effective de
 pâture du bétail dans le lieu considéré. Dès la fin de la pâture, ce fil doit être
 soit retiré soit posé sur le sol. Le service de la chasse est compétent pour interdire ou faire enlever d’autres types de clôture dangereux pour la faune sauvage.
-Art. 58
+
+922.100
+- 13 Art. 583
 Districts francs
 1
 Le périmètre des districts francs est fixé dans un arrêté quinquennal du
@@ -631,19 +650,36 @@ Conseil d'Etat, ainsi que dans une carte de chasse établie pour la même pério
 Le Conseil d'Etat peut chaque année, pour des raisons impérieuses, modifier
 le périmètre de l'un ou de l'autre des districts francs.
 3
-En cas de divergence entre la carte de chasse et l'arrêté sur les districts
-francs, ce dernier l'emporte.
+En cas de divergence entre l’extrait de la carte de chasse et le texte de l'arrêté
+sur les districts francs, ce dernier l'emporte.
 4
 La définition des périmètres doit tenir compte:
 a) des buts fixés par la loi aux districts francs;
 b) des dispositions du plan directeur cantonal régissant les secteurs sur lesquels les districts francs exercent une incidence. Ces secteurs sont définis
 par le Département de l'environnement et de l'aménagement du territoire.
 5
-Pour la création ou la suppression d'un district franc, le droit d'être entendu
-des milieux concernés doit être garanti.
-
-922.100
-- 13 Art. 59
+Pour la création ou la suppression d'un district franc, les milieux concernés,
+cités dans l’article 8 de la LCChP, doivent être consultés.
+Art. 58bis3 Sanctions
+1
+Les infractions aux dispositions du présent règlement, des arrêtés et de leurs
+annexes, ainsi que des avenants sont punies selon la loi fédérale sur la chasse
+et la protection des mammifères et oiseaux sauvages et selon les dispositions
+cantonales.
+2
+Doit être considérée comme infraction grave au sens de l’article 14 alinéa 1
+lettre g de la LCChP:
+a) toute inscription ou marquage non immédiat du gibier abattu;
+b) l’échange de bracelets de marquage;
+c) l’inscription d’un gibier abattu par un autre chasseur;
+d) le fait de faire inscrire son gibier par un autre chasseur;
+e) le non-respect des distances de tir;
+f) l’utilisation répétée, non autorisée, d’un véhicule à moteur;
+g) les menaces ou voies de fait à l’encontre d'autres chasseurs pendant la pratique de chasse;
+h) le non-respect des prescriptions de sécurité lors de l’utilisation d’une arme
+durant la pratique de la chasse, en particulier les tirs non fichant, le manque
+de visibilité et/ou l’identification sommaire de la cible.
+Art. 59
 Abrogations
 Le présent règlement abroge toutes les dispositions contraires, en particulier:
 – le règlement de service du 13 mars 1954 concernant la surveillance de la
@@ -652,27 +688,40 @@ chasse et de la pêche;
 causés par le gibier;
 – le règlement du 26 juin 1981 sur 1'examen de capacité pour chasseurs;
 – le règlement du 25 août 1982 concernant les gardes-chasse auxiliaires.
-Art. 60
+
+922.100
+- 14 Art. 60
 Entrée en vigueur
 Le présent règlement entre en vigueur dès sa publication au Bulletin officiel.
 Ainsi décidé en séance du Conseil d'Etat, à Sion, le 12 décembre 1991.
 Le président du Conseil d'Etat: Bernard Comby
 Le chancelier d'Etat: Henri v. Roten
 Intitulé et modifications
-
-Publication
-
-R de la loi sur la chasse du 12 décembre 1991 RO/VS 1991, 344
+R de la loi sur la chasse du 12 décembre 1991
 1
 modification du 17 novembre 1999: n.t.: art. 4,
 5, 25, 27, 57
-RO/VS 1999, 303
 2
-modification du 13 juin 2002: n.t.: art. 34, 40 BO No 25/2002
-a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
+modification du 13 juin 2002: n.t.: art. 34, 40
+3
+modification du 14 juin 2006: a.: art. 14; n.:
+art. 26bis, 58bis; n.t.: art. 3, 10-13, 15, 16, 23,
+26-29, 32, 34-37, 39, 40, 42-44, 46, 54, 58
+a.: abrogé; n.: nouveau; n.t.: nouvelle t eneur
+
+Publication
+RO/VS 1991, 344
 
 Entrée en
 vigueur
 20.12.1991
+
+RO/VS 1999, 303
+BO No 25/2002
+
 17.12.1999
 15.7.2002
+
+BO No 26/2006
+
+1.7.2006
