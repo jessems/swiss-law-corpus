@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20060101-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 13 dicembre 2005)
+del 22 settembre 1997 (Stato 27 giugno 2006)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 11 capoverso 2, 13 capoverso 3bis, 18 capoverso 1 lettere b–d, 23,
@@ -152,7 +152,9 @@ Conversione
 
 1 Le aziende apicole che si sono convertite alla produzione biologica possono carat-
 
-terizzare i propri prodotti come prodotti biologici al più presto un anno dopo la conversione. La commercializzazione con riferimento al metodo di produzione biologica non è consentita durante il periodo di conversione.
+terizzare i propri prodotti come prodotti biologici al più presto un anno dopo la
+conversione. La commercializzazione con riferimento al metodo di produzione
+biologica non è consentita durante il periodo di conversione.
 2 Durante il periodo di conversione la cera deve essere sostituita conformemente alle
 
 esigenze di cui all’articolo 16.
@@ -726,8 +728,8 @@ Art. 17
 Disposizione transitoria relativa alla modifica del 7 novembre 2001
 
 D’intesa con l’ente di certificazione, lo sciroppo di zucchero e il miele non prodotti
-biologicamente possono essere impiegati per la nutrizione artificiale, fino al 31 dicembre 2002, purché venga dimostrato che nessun alimento prodotto biologicamente
-era disponibile.
+biologicamente possono essere impiegati per la nutrizione artificiale, fino al 31
+dicembre 2002, purché venga dimostrato che nessun alimento prodotto biologicamente era disponibile.
 
 23
 
@@ -1031,8 +1033,6 @@ compostato.
 
 16
 
-910.181
-
 Agricoltura biologica – O del DFE
 
 Designazione
@@ -1070,6 +1070,9 @@ Alghe e prodotti a base di alghe*
 
 Segatura e trucioli di legno
 Cortecce compostate
+Cenere di legno
+
+910.181
 
 Descrizione; requisiti in materia di composizione;
 condizioni per l’uso
@@ -1085,37 +1088,29 @@ Di origine svizzera, escluse le
 borlande estratte con sali ammoniacali
 Ottenuti direttamente e unicamente
 mediante:
-a.
-
-trattamenti fisici, ivi compresa la
-disidratazione, il congelamento e
-la macinazione; o
-
-b.
-
-estrazione con acqua o con soluzioni acquose acide e/o basiche; o
-
+a. trattamenti fisici, ivi compresa la
+disidratazione, il congelamento e la
+macinazione; o
+b. estrazione con acqua o con soluzioni
+acquose acide e/o basiche; o
 c. fermentazione
+Legname non trattato chimicamente
 Legname non trattato chimicamente
 Legname non trattato chimicamente
 17
 
 910.181
 
-Agricoltura
-
 Designazione
+
+Agricoltura
 
 Descrizione; requisiti in materia di composizione;
 condizioni per l’uso
 
-Cenere di legno
 Estratti e preparati vegetali come
 infusi e tè
 Preparati bio-dinamici
-
-Legname non trattato chimicamente
-
 2.3 Oligoelementi
 Oligoelementi*
 2.4 Colture di microrganismi per il trattamento dei suoli
@@ -1165,6 +1160,7 @@ Deiezione di animali, composte,
 Indicazione obbligatoria delle specie
 inclusi la pollina e il letame
 animali.
+
 18
 
 910.181
@@ -1378,8 +1374,8 @@ numero 24 lettere a e d dell’ordinanza del 27 marzo 200229 sugli additivi
 (OAdd) che, secondo l’articolo 6 capoverso 4 lettera a OAdd, sono
 designati come sostanza aromatica naturale o come estratto di aromi.
 
-[RU 2002 1201, 2004 1843, 3039, 2005 1065. RU 2005 ... art. 7]. Vedi ora l’O del
-23 nov. 2005 (RS 817.021.31).
+[RU 2002 1201, 2004 1843, 3039, 2005 1065. RU 2005 6191 art. 7]. Vedi ora l’O del
+23 nov. 2005 (RS 817.022.31).
 
 21
 
@@ -1701,11 +1697,13 @@ Provenienza: i prodotti di cui al numero 1 lettera a e i componenti dei prodotti
 3.
 
 Enti di certificazione:
-– «Instituto Argentino para la Certificacion y Promocion de Productos
-Agropecuarios Organicos SRL» (Argencert);
-– «Organizacion Internacional Agropecuaria» (OIA);
-– Letis S.A.
-– Food Safety S.A
+– Australian Certified Organic (ACO)
+– Australian Quarantine and Inspection Service (AQIS) (Department of
+Agriculture, Fisheries and Forestry)
+– Bio-dynamic Research Institute (BDRI)
+– Organic Food Chain Pty Ltd (OFC)
+– Organic Growers of Australia Inc. (OGA)
+– National Association of Sustainable Agriculture, Australia (NASAA)
 
 4.
 
@@ -1716,32 +1714,32 @@ Ente che emette il certificato di controllo: come cifra 3.
 Data limite di ammissione: 30 giugno 2008.
 
 Australia
+1.
 
 32
-
-1.
 
 Prodotti: prodotti vegetali e derrate alimentari contenenti essenzialmente tali
 prodotti, conformemente all’articolo 1 dell’ordinanza sull’agricoltura biologica.
 
-2.
-
-Provenienza: i prodotti vegetali e, se sono stati ottenuti secondo i metodi di
-produzione biologica, i componenti delle derrate alimentari contenenti
-essenzialmente tali prodotti, devono provenire dall’Australia.
-
 Nuovo testo giusta il n. I cpv. 3 dell’O del DFE del 14 dic. 2000 (RU 2001 252).
-Aggiornato dal n. I dell’O del DFE del 13 marzo 2001 (RU 2001 1322), dal n. II dell’O
-del DFE d’intesa con il DFI del 7 nov. 2001 (RU 2002 228), dal n. II cpv. 2 dell’O del
-DFE del 25 nov. 2002 (RU 2002 4292), dal n. I dell’O del DFE del 18 giu. 2003
-(RU 2003 1854) e dai n. II cpv. 1 delle O del DFE del 26 nov. 2003 (RU 2003 5357) e del
-10 nov. 2004, in vigore dal 1° gen. 2005 (RU 2004 4895).
+Aggiornato dal n. I dell’O del DFE del 13 mar. 2001 (RU 2001 1322), dal n. II dell’O del
+DFE d’intesa con il DFI del 7 nov. 2001 (RU 2002 228), dal n. II cpv. 2 dell’O del DFE
+del 25 nov. 2002 (RU 2002 4292), dal n. I dell’O del DFE del 18 giu. 2003
+(RU 2003 1854), dai n. II cpv. 1 delle O del DFE del 26 nov. 2003 (RU 2003 5357),
+del 10 nov. 2004 (RU 2004 4895) e dal n. I dell'O del DFE del 9 giu. 2006
+(RU 2006 2491).
 
 27
 
 910.181
 
 Agricoltura
+
+2.
+
+Provenienza: i prodotti vegetali e, se sono stati ottenuti secondo i metodi di
+produzione biologica, i componenti delle derrate alimentari contenenti
+essenzialmente tali prodotti, devono provenire dall’Australia.
 
 3.
 
@@ -1783,7 +1781,7 @@ Ente che emette il certificato di controllo: Ministerio de Agricultura y Ganader
 
 5.
 
-Data limite di ammissione: 30 giugno 2006.
+Data limite di ammissione: 30 giugno 2011.
 
 Israele
 
@@ -1806,12 +1804,14 @@ stati prodotti in Israele o essere stati importati in Israele:
 a. dalla Svizzera; oppure
 b. da uno dei paesi terzi riconosciuti secondo il presente allegato.
 
+Agricoltura biologica – O del DFE
+
 3.
+
+910.181
 
 Ente di certificazione: Ministry of Agriculture and Rural Development, Plant
 Protection and Inspection Services (PPIS).
-
-Agricoltura biologica – O del DFE
 
 4.
 
@@ -1820,8 +1820,6 @@ Ente che emette il certificato di controllo: come cifra 3.
 5.
 
 Data limite di ammissione: 30 giugno 2008.
-
-910.181
 
 Nuova Zelanda
 1.
@@ -1861,7 +1859,7 @@ Enti emittenti il certificato di controllo:
 
 5.
 
-Data limite di ammissione: 30 giugno 2006.
+Data limite di ammissione: 30 giugno 2011.
 
 29
 

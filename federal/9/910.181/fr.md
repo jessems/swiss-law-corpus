@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20060101-fr-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20060701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 13 décembre 2005)
+du 22 septembre 1997 (Etat le 27 juin 2006)
 
 Le Département fédéral de l’économie1,
 vu les art. 11, al. 2, 13, al. 3bis, 18, al. 1, let. b à d, 23, 24a et 33a, al. 3, de
@@ -198,9 +198,8 @@ a.
 
 être tel que, dans un rayon de 3 km, les sources de nectar et de pollen soient
 constituées essentiellement de cultures produites selon le mode biologique
-et/ou d’une flore spontanée visée au chap. 2 de l’ordonnance sur
-l’agriculture biologique, ou encore de cultures non conformes à la présente
-ordonnance; l’entretien de ces dernières doit toutefois être assuré par des méthodes compatibles avec les exigences des prestations écologiques requises,
+et/ou d’une flore spontanée visée au chap. 2 de l’ordonnance sur l’agriculture biologique, ou encore de cultures non conformes à la présente ordonnance; l’entretien de ces dernières doit toutefois être assuré par des méthodes
+
 Nouvelle teneur selon le ch. I de l’O du DFE du 10 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4895).
 
@@ -210,8 +209,7 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 10 nov. 2004, en vigueur depui
 
 Agriculture
 
-c’est-à-dire ayant un impact minimal sur la qualité biologique des produits
-apicoles.
+compatibles avec les exigences des prestations écologiques requises, c’est-àdire ayant un impact minimal sur la qualité biologique des produits apicoles.
 b.
 
 être suffisamment éloigné de toute source de pollution non agricole pouvant
@@ -467,8 +465,7 @@ avoir vérifié tous les documents de contrôle pertinents ainsi que les documen
 b.
 
 avoir examiné des marchandises faisant partie de l’envoi concerné ou avoir
-reçu de l’exportateur une déclaration explicite selon laquelle l’envoi concerné a été produit et préparé conformément aux dispositions de
-l’ordonnance sur l’agriculture biologique ou du règlement (CEE) n° 2092/91
+reçu de l’exportateur une déclaration explicite selon laquelle l’envoi concerné a été produit et préparé conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement (CEE) no 2092/91 du
 
 Introduite par le ch. I de l’O du DFE du 25 nov. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 4292).
@@ -479,8 +476,8 @@ Introduite par le ch. I de l’O du DFE du 25 nov. 2002, en vigueur depuis le 1e
 
 Agriculture
 
-du Conseil du 24 juin 1991 sur l’agriculture biologique ainsi que la désignation pertinente des denrées alimentaires et produits agricoles19 (règlement
-CEE).
+Conseil du 24 juin 1991 sur l’agriculture biologique ainsi que la désignation
+pertinente des denrées alimentaires et produits agricoles19 (règlement CEE).
 3 L’autorité ou l’organisme confirme par la déclaration faite sous la rubrique 15 du
 
 certificat de contrôle que le produit concerné a été produit conformément aux dispositions de l’ordonnance sur l’agriculture biologique ou du règlement CEE.
@@ -540,6 +537,7 @@ anglais, et établi conformément à l’annexe 9, partie A, ou à l’annexe 1 
 2 Les modifications apportées après coup doivent être authentifiées par l’autorité ou
 
 l’organisme de certification ayant délivré le certificat.
+
 19
 20
 21
@@ -1061,8 +1059,6 @@ dans la présente liste, et le substrat doit
 être composté
 16
 
-910.181
-
 Agriculture biologique - O du DFE
 
 Dénomination
@@ -1098,6 +1094,8 @@ Algues et produits d’algues*
 
 Sciures et copeaux de bois
 Compost d’écorces
+
+910.181
 
 Description; exigences concernant la composition;
 règles d’utilisation
@@ -1163,7 +1161,8 @@ biologique;
 b. respecte les prescriptions de
 l’ordonnance sur l’agriculture biologique en matière d’affouragement;
 c. accorde à l’organe de certification un
-droit de contrôle sur sa production chevaline.
+droit de contrôle sur sa production
+chevaline.
 4.2 Pour autant que leur part ne dépasse pas 25 % du poids de tous les composants****, les substrats ci-dessous ne provenant pas d’exploitations biologiques, si les substrats équivalents provenant d’exploitations biologiques ne sont
 pas disponibles et si le besoin en est reconnu par l’organisme de certification
 Fumier
@@ -1275,8 +1274,8 @@ Acide malique
 Acide ascorbique
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du DFE du 25 nov. 2002 (RO 2002 4292).
-Mise à jour selon le ch. II al. 1 des O du DFE du 26 nov. 2003 (RO 2003 5357), du
-10 nov. 2004 (RO 2004 4895) et du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
+Mise à jour selon le ch. II al. 1 des O du DFE du 26 nov. 2003 (RO 2003 5357),
+du 10 nov. 2004 (RO 2004 4895) et du 9 nov. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5531).
 
 910.181
@@ -1390,8 +1389,8 @@ al. 4, let. a, OAdd.
 
 29
 
-[RO 2002 1201, 2004 1843, 3039, 2005 1065. RO 2005 ... art. 7]. Voir actuellement l’O
-du 23 nov. 2005 (RS 817.021.31).
+[RO 2002 1201, 2004 1843 3039, 2005 1065. RO 2005 6191 art. 7]. Voir actuellement
+l’O du 23 nov. 2005 (RS 817.022.31).
 
 21
 
@@ -1737,8 +1736,8 @@ Nouvelle teneur selon le ch. I al. 3 de l’O du DFE du 14 déc. 2000 (RO 2001 2
 Mise à jour selon le ch. I de l’O du DFE du 13 mars 2001 (RO 2001 1322), le ch. II
 de l’O du DFE du 7 nov. 2001 (RO 2002 228), le ch. II al. 2 de l’O du DFE du
 25 nov. 2002 (RO 2002 4292), le ch. I de l’O du DFE du 18 juin 2003 (RO 2003 1854),
-le ch. II al. 1 des O du DFE du 26 nov. 2003 (RO 2003 5357) et du 10 nov. 2004,
-en vigueur depuis le 1er janv. 2005 (RO 2004 4895).
+le ch. II al. 1 des O du DFE du 26 nov. 2003 (RO 2003 5357), du 10 nov. 2004,
+(RO 2004 4895) et le ch. I de l'O du DFE du 9 juin 2006 (RO 2006 2491).
 
 27
 
@@ -1754,7 +1753,7 @@ Organismes de certification:
 Agriculture, Fisheries and Forestry)
 – Bio-dynamic Research Institute (BDRI)
 – Organic Food Chain Pty Ltd (OFC)
-– Organic Herb Growers of Australia Inc. (OHGA)
+– Organic Growers of Australia Inc. (OGA)
 – National Association of Sustainable Agriculture, Australia (NASAA)
 
 4.
@@ -1786,7 +1785,7 @@ Ganaderia
 
 5.
 
-Admission valable jusqu’au 30 juin 2006.
+Admission valable jusqu’au 30 juin 2011.
 
 Etats membres de l’UE
 
@@ -1924,7 +1923,7 @@ Autorité délivrant le certificat de contrôle:
 
 5.
 
-Admission valable jusqu’au 30 juin 2006.
+Admission valable jusqu’au 30 juin 2011.
 
 910.181
 
@@ -2076,7 +2075,7 @@ la terre pour fouir ou d’autres produits équivalents.
 3.
 
 La part de composants produits d’une manière non biologique dans l’extrait
-sec peut être relevée dans les aliments pour porcs jusqu’à 35% pour autant
+sec peut être relevée dans les aliments pour porcs jusqu’à 35 % pour autant
 qu’il s’agisse de déchets de laiterie.
 
 4.
