@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "321.62"
 title: "Taxordnung der kantonalen Psychiatrischen Dienste und der Geriatrischen Klinik am Bürgerspital St.Gallen"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/74289/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/74290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14708"
 format: "pdf"
 ---
@@ -280,7 +280,7 @@ im Kanton St.Gallen
 Behörden und private
 Fürsorgeeinrichtungen
 101.1214 übrige
-424.Sozialversicherer (UV,
+411.Sozialversicherer (UV,
 IV, MV, SUVA)
 101.13 übrige Garanten und 475.Selbstzahler
 101.2
@@ -303,11 +303,11 @@ Fr.
 
 210.40
 
-424.-
+411.-
 
-424.-
+411.-
 
-424.-
+411.-
 
 488.-
 
@@ -318,14 +318,14 @@ Fr.
 101.1
 
 101.2115 übrige
-424.Sozialversicherer (UV,
+411.Sozialversicherer (UV,
 IV, MV, SUVA)
 
-424.-
+411.-
 
-424.-
+411.-
 
-424.-
+411.-
 
 101.22
 
@@ -422,7 +422,7 @@ Personen mit steuerlichem Wohnsitz im Kanton St.Gallen
 111.13
 111.2
 
-210.405.-
+210.416.-
 
 andere Garanten und Selbstzahler
 Personen mit steuerlichem Wohnsitz in einem anderen Kanton oder im
@@ -446,7 +446,7 @@ Personen aus den deutschen Bundesländern Baden-Württemberg und Bayern
 und dem österreichischen Bundesland Vorarlberg
 übrige Personen
 
-405.-
+416.-
 
 480.504.-
 
@@ -722,7 +722,8 @@ Sozialversicherung abzüglich 10 Prozent
 
 1 In Vollzug ab 1. Juli 2003. Geändert durch Nachtrag vom 6. Januar 2004, nGS
 39-13; II. Nachtrag vom 28. September 2004, nGS 39-112; III. Nachtrag vom
-22. Februar 2005, nGS 40-41; IV. Nachtrag vom 16. August 2005, nGS 40-71.
+22. Februar 2005, nGS 40-41; IV. Nachtrag vom 16. August 2005, nGS 40-71; V.
+Nachtrag vom 22. August 2006, nGS 41-72.
 2 sGS 311.1.
 3 SR 832.10.
 4 SR 832.20.
@@ -738,7 +739,7 @@ St.Pirminsberg und Wil, sGS 322.51.
 11 SR 831.10.
 12 SR 831.20.
 13 nGS 37-70 (sGS 321.61.
-14 Fassung gemäss IV. Nachtrag.
-15 Fassung gemäss IV. Nachtrag.
-16 Fassung gemäss IV. Nachtrag.
-17 Fassung gemäss IV. Nachtrag.
+14 Fassung gemäss V. Nachtrag.
+15 Fassung gemäss V. Nachtrag.
+16 Fassung gemäss V. Nachtrag.
+17 Fassung gemäss V. Nachtrag.
