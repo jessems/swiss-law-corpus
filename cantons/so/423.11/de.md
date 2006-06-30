@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "423.11"
 title: "Statut der Römisch-Katholischen Synode des Kantons Solothurn"
 lang: "de"
-version: "2003-04-01"
-source: "https://www.lexfind.ch/tolv/75492/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/75494/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15039"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Statut der Römisch-katholischen Synode
 des Kantons Solothurn
 Beschluss des Verbandes der römisch-katholischen Kirchgemeinden des
 1
-Kantons Solothurn vom 21. Mai 1950 )
+Kantons Solothurn vom 21. Mai 1950 ) (Stand 1. Juli 2006)
 
 § 1.
 Name
@@ -68,12 +68,19 @@ ________________
 1
 
 423.11
-§ 4.
+1
 
-Synodalversammlung
-a) Bestand und Einberufung
-Die Synodalversammlung besteht aus den Abgeordneten der Kirchgemeinden, dem Regionaldekan für den Kanton Solothurn, den vier solothurnischen Dekanen und je zwei weiteren Abgeordneten der vier Dekanate, zwei Personen als Vertretung der solothurnischen Pastoralkonferenz
-und den frei gewählten Mitgliedern des Synodalrates.
+§ 4.
+Bestand und Einberufung der Synodalversammlung )
+1
+Die Synodalversammlung besteht aus den Abgeordneten der Kirchgemeinden, zwei Personen als Vertretung der solothurnischen Pastoralkonfe2
+renz und den frei gewählten Mitgliedern des Synodalrates. )
+1bis
+Die Leitung der Bistumsregion "St. Verena", die vier solothurnischen
+Dekanate und je zwei weitere Abgeordnete der vier Dekanate haben das
+Recht, an der Synodalversammlung mit beratender Stimme Einsitz zu
+3
+nehmen. )
 2
 Kirchgemeinden mit weniger als 1500 Seelen ordnen einen, solche bis zu
 3000 Seelen zwei und die übrigen Kirchgemeinden drei Vertreter oder
@@ -82,38 +89,31 @@ der kantonalen Bevölkerungsstatistik. Der Synode gegenüber genügt die
 Bestimmung der Abgeordneten durch den Kirchgemeinderat.
 3
 Die Synodalversammlung tritt ordentlicherweise zweimal im Jahr zusammen, ausserordentlicherweise auf Beschluss des Synodalrates sowie
-wenn die Abgeordneten von 10 Kirchgemeinden es schriftlich, unter Bekanntgabe der zu behandelnden Traktanden und ihrer Anträge verlan1
+wenn die Abgeordneten von 10 Kirchgemeinden es schriftlich, unter Bekanntgabe der zu behandelnden Traktanden und ihrer Anträge verlan4
 gen. )
 4
 Jedem Teilnehmer und jeder Teilnehmerin steht eine Stimme zu. Der
 Präsident oder die Präsidentin der Synode führt den Vorsitz.
-1
+5
 
 § 5.
-b) Befugnisse
+Befugnisse der Synodalversammlung )
 1
 Die Synodalversammlung wählt:
-1. neun Mitglieder des Synodalrates; sie achtet auf eine angemessene
-2
-regionale Verteilung; )
+1. sieben Mitglieder des Synodalrates; sie achtet dabei auf eine angemes6
+sene regionale Verteilung; )
 2. den Präsidenten oder die Präsidentin der Synode sowie den Vizepräsidenten oder die Vizepräsidentin aus den nach Ziffer 1 gewählten Personen;
 3. die Rechnungsprüfungskommission.
 2
 Die Synodalversammlung hat folgende Befugnisse:
 1. sie erlässt Verordnungen und Reglemente zur Verwirklichung dieses
 Statutes, insbesondere eine Dienst- und Gehaltsordnung und eine Finanzhaushaltsverordnung;
-2. sie beschliesst den gesamten Voranschlag und die Rechnung der Synode; für den Synodalanteil am Finanzausgleich beschliesst sie Global3
-kredite in Prozent der verfügbaren Mittel; )
+2. sie beschliesst den gesamten Voranschlag und die Rechnung der Synode; für den Synodalanteil am Finanzausgleich beschliesst sie Globalkredite in Prozent der verfügbaren Mittel und genehmigt die Rech7
+nung; )
 3. sie setzt die Beiträge der Kirchgemeinden fest;
-4
+8
 4. sie genehmigt den Jahresbericht des Synodalrates; )
 5. sie führt die Aufsicht über die andern Organe der Synode;
-6. sie kann dieses Statut ändern; hierfür ist die Zustimmung von zwei
-Dritteln der anwesenden Mitglieder erforderlich.
-3
-Die Mitglieder der Synodalversammlung können parlamentarische Vorstösse (Motionen, Postulate, Interpellationen, Kleine Anfragen) zuhanden
-5
-des Synodalrates einreichen; hierfür gilt das Kantonsratsgesetz ) sinngemäss.
 ________________
 1
 
@@ -124,36 +124,57 @@ ________________
 )
 5
 )
+6
+)
+7
+)
+8
+)
 2
 3
 
 2
 
+§ 4 Sachüberschrift Fassung vom 25. März 2006.
+§ 4 Absatz 1 Fassung vom 25. März 2006.
+bis
+§ 4 Absatz 1 eingefügt am 25. März 2006.
 § 4 Absatz 3 Fassung vom 30. Januar 2003.
-§ 5 Absatz 1 Ziffer 1 Fassung vom 30. Januar 2003.
-§ 5 Absatz 2 Ziffer 2 Fassung vom 30. Januar 2003.
+§ 5 Sachüberschrift Fassung vom 25. März 2006.
+§ 5 Absatz 1 Ziffer 1 Fassung vom 25. März 2006.
+§ 5 Absatz 2 Ziffer 2 Fassung vom 25. März 2006.
 § 5 Absatz 2 Ziffer 4 Fassung vom 30. Januar 2003.
-Kantonsratsgesetz vom 24. September 1989; BGS 121.1, § 35 ff
 
 423.11
-§ 6.
-
-Synodalrat
-a) Bestand
-Der Synodalrat besteht aus 11 Mitgliedern, nämlich aus:
-1. den neun von der Synodalversammlung gewählten Personen;
-2. dem Regionaldekan;
+6. sie kann dieses Statut ändern; hierfür ist die Zustimmung von zwei
+Dritteln der anwesenden Mitglieder erforderlich;
+bis
 1
-3. einer Vertretung der vier solothurnischen Dekanate. )
+6 . sie nimmt von den Legislaturzielen des Synodalrates Kenntnis. )
+3
+Die Mitglieder der Synodalversammlung können parlamentarische Vorstösse (Motionen, Postulate, Interpellationen, Kleine Anfragen) zuhanden
+2
+des Synodalrates einreichen; hiefür gilt das Gemeindegesetz ) sinnge3
+mäss. )
+4
+
+§ 6.
+Bestand des Synodalrates )
+1
+5
+Der Synodalrat besteht aus sieben Mitgliedern. )
+1bis
+Die Leitung der Bistumsregion "St. Verena" hat das Recht, im Synodal6
+rat mit beratender Stimme Einsitz zu nehmen. )
 2
 Der Präsident oder die Präsidentin der Synode führt den Vorsitz.
-1
+7
 
 § 7.
-b) Befugnisse
+Befugnisse des Synodalrates )
 1
 Der Synodalrat wählt:
-2
+8
 1. ... )
 2. die Finanzkommission;
 3. die Delegationen der Synode in diözesanen, kantonalen und anderen
@@ -166,17 +187,67 @@ Der Synodalrat hat folgende Befugnisse:
 1. er berät die Geschäfte der Synodalversammlung vor, stellt dazu Antrag
 und vollzieht die Beschlüsse der Synodalversammlung;
 2. er verfügt über den Synodalanteil am Finanzausgleich nach den in der
-Finanzhaushaltsverordnung niedergelegten Grundsätzen und im Rah3
+Finanzhaushaltsverordnung niedergelegten Grundsätzen und im Rah9
 men der von der Synodalversammlung beschlossenen Globalkredite; )
+bis
+2 . er kann mit Leistungserbringern Leistungsvereinbarungen im Rahmen
+der von der Synodalversammlung bewilligten Globalkredite abschlie10
+ssen; )
 3. er verwaltet das Finanzvermögen der Synode im Rahmen der Finanzhaushaltsverordnung;
-4. er kann bei Uneinigkeit unter Kirchgemeinden und in Beschwerdeverfahren gegen Kirchgemeinden vermitteln.
+4. er kann bei Uneinigkeit unter Kirchgemeinden und in Beschwerdeverfahren gegen Kirchgemeinden vermitteln;
+________________
+1
+
+)
+)
+3
+)
+4
+)
+5
+)
+6
+)
+7
+)
+8
+)
+
+bis
+
+§ 5 Absatz 2 Ziffer 6 angefügt am 25. März 2006.
+BGS 131.1; § 43 ff.
+§ 5 Absatz 3 Fassung vom 25. März 2006.
+§ 6 Sachüberschrift Fassung vom 25. März 2006.
+§ 6 Absatz 1 Fassung vom 25. März 2006.
+bis
+§ 6 Absatz 1 eingefügt am 25. März 2006.
+§ 7 Sachüberschrift Fassung vom 25. März 2006.
+§ 7 Absatz 1 Ziffer 1 aufgehoben mit Regierungsratsbeschluss vom 20. Mai
+2003.
+9
+) § 7 Absatz 2 Ziffer 2 Fassung vom 30. Januar 2003.
+10
+bis
+) § 7 Absatz 2 Ziffer 2 eingefügt am 25. März 2006.
+2
+
+3
+
+423.11
+bis
+
+4 . er legt zu Beginn der Amtsperiode die Legislaturziele fest. Dabei hört
+der Synodalrat die Kirchgemeinden vorgängig und in geeigneter Weise
+1
+an. )
 2bis
-Der Synodalrat weist bestimmte Sachgebiete einzelnen seiner Mitglie4
+Der Synodalrat weist bestimmte Sachgebiete einzelnen seiner Mitglie2
 der zu (Ressortsystem). )
 3
 Der Synodalrat kann für besondere Aufgaben Kommissionen bestellen;
 Kommissionen haben keine eigene Entscheidbefugnis.
-5
+3
 
 § 8. ) Ressortsystem
 1
@@ -185,37 +256,7 @@ seiner Mitglieder zuweist.
 2
 Die Leiter oder Leiterinnen der Ressorts stellen dem Synodalrat Antrag
 und vertreten die Geschäfte des Ressorts auch vor der Synodalversammlung.
-
-________________
-1
-
-)
-)
-
-2
-
 3
-
-)
-)
-)
-
-4
-5
-
-§ 6 Absatz 1 Fassung vom 30. Januar 2003.
-§ 7 Absatz 1 Ziffer 1 aufgehoben mit Regierungsratsbeschluss vom 20. Mai
-2003.
-§ 7 Absatz 2 Ziffer 2 Fassung vom 30. Januar 2003.
-bis
-§ 6 Absatz 2 eingefügt am 30. Januar 2003.
-§ 8 Fassung vom 30. Januar 2003.
-
-3
-
-423.11
-3
-
 Der Synodalrat kann den Leitern oder Leiterinnen der Ressorts die Befugnis zur Verwendung bestimmter Kredite im Rahmen des Voranschlags
 übertragen.
 § 9.
@@ -226,35 +267,79 @@ hat beratende Stimme.
 2
 Die Finanzkommission nimmt Stellung zum Voranschlag; sie stellt dem
 Synodalrat dazu und zur Verteilung des Synodalanteils am Finanzausgleich
-1
+4
 Antrag. )
 3
-Der Synodalrat kann der Finanzkommission weitere Aufgaben übertra2
+Der Synodalrat kann der Finanzkommission weitere Aufgaben übertra5
 gen. )
 § 10. Rechnungsprüfungskommission
 Die Rechnungsprüfungskommission besteht aus 3 Mitgliedern, die nicht
-3
+6
 dem Synodalrat angehören. ... )
-4
+bis 7
 
-Vom Regierungsrat am 1. August 1950 genehmigt )
+§ 10 . ) Übergangsbestimmung zu § 5 Absatz 1 Ziffer 1
+Zu Beginn der Amtsperiode 2006-2010 wählt die Synodalversammlung
+neun Mitglieder. Die Reduktion der Anzahl Mitglieder des Synodalrates
+auf sieben Mitglieder hat bis spätestens auf die Rechnungssitzung der
+Synodalversammlung im Jahre 2008 zu erfolgen.
 
 ________________
 1
 
 )
 )
+3
 )
 4
+)
+5
+)
+6
+)
+7
 )
 2
-3
 
 4
 
+bis
+
+§ 7 Absatz 2 Ziffer 4 angefügt am 25. März 2006.
+bis
+§ 6 Absatz 2 eingefügt am 30. Januar 2003.
+§ 8 Fassung vom 30. Januar 2003.
 § 9 Absatz 2 Fassung vom 30. Januar 2003.
 § 9 Absatz 3 Fassung vom 30. Januar 2003.
 § 10 Satz 2 aufgehoben am 30. Januar 2003.
+bis
+§ 10 angefügt am 25. März 2006.
+
+423.11
+ter 1
+
+§ 10 . ) Übergangsbestimmung zu § 6 Absatz 1
+Zu Beginn der Amtsperiode 2006-2010 besteht der Synodalrat aus neun
+Mitgliedern. Die Reduktion der Anzahl Mitglieder des Synodalrates auf
+sieben Mitglieder hat bis spätestens auf die Rechnungssitzung der Synodalversammlung im Jahre 2008 zu erfolgen.
+2
+
+Vom Regierungsrat am 1. August 1950 genehmigt. )
+
+________________
+1
+
+)
+)
+
+2
+
+ter
+
+§ 10 angefügt am 25. März 2006.
 Genehmigung durch den Regierungsrat der Änderungen vom:
 - 15. März 1997 am 22. April 1997; Inkrafttreten am 2. Mai 1997.
-- 30. Mai 2003 am 30. Mai 2003; Inkrafttreten am 1. April 2003.
+- 30. Mai 2003 am 30. Mai 2003; Inkrafttreten am 1. April 2003;
+- 25. März 2006 am 26. Juni 2006; Inkrafttreten am 1. Juli 2006.
+
+5
