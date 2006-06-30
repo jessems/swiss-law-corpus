@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordinanza del 20 settembre 1999 sull'agevolazione doganale secondo l'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OAD"
 lang: "it"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060601-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’agevolazione doganale secondo l’impiego
 631.146.31
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 20 settembre 1999 (Stato 27 giugno 2006)
+del 20 settembre 1999 (Stato 18 luglio 2006)
 
 Il Dipartimento federale delle finanze,
 visto il decreto del Consiglio federale del 21 luglio 19421
@@ -161,11 +161,12 @@ del 30 nov. 2004 (RU 2004 4969), del 28 ott. 2004 (RU 2004 4563), del 20 gen. 20
 (RU 2005 501), del 28 gen. 2005 (RU 2005 727), del 28 feb. 2005 (RU 2005 1247),
 del 6 apr. 2005 (RU 2005 1827), del 29 apr. 2005 (RU 2005 2125), dal n. II dell’O del
 DFF del 21 giu. 2005 (RU 2005 2509), dai n. I delle O del DFF del 18 ago. 2005
-(RU 2005 4237), del 31 ago. 2005 (RU 2005 4567), del 28 set. 2005 (RU 2005 4729), del
-31 ott. 2005 (RU 2005 4955), del 30 nov. 2005 (RU 2005 5733) del 30 nov. 2005
+(RU 2005 4237), del 31 ago. 2005 (RU 2005 4567), del 28 set. 2005 (RU 2005 4729),
+del 31 ott. 2005 (RU 2005 4955), del 30 nov. 2005 (RU 2005 5733) del 30 nov. 2005
 (RU 2005 5731), del 30 dic. 2005 (RU 2006 75), del 16 gen. 2006 (RU 2006 217),
 del 16 mar. 2006 (RU 2006 1073), del 31 mar. 2006 (RU 2006 1257), del 19 apr. 2006
-(RU 2006 1431) e del 31 mag. 2006 (RU 2006 2405).
+(RU 2006 1431), del 31 mag. 2006 (RU 2006 2405), del 14 giu. 2006 (RU 2006 2407) e
+del 30 giu. 2006 (RU 2006 2859).
 RS 632.10, Allegato
 
 631.146.31
@@ -196,32 +197,31 @@ Siero di latte in polvere, demineralizzato
 0407.
 0407.
 
+0407.
 0408.
 0511.
 
 0601.
-0804.
 
 10 19
 00 10
 00 10
 
+00 10
 19 10
 91 10
 99 19
 
 Burro di capra
-Uova da incubare
+Uova di volatili, in guscio, fresche
 Uova di volatili, in guscio, fresche
 
+Uova da incubare
 Tuorli liquidi
 Merci di questa voce
 
 Cipolle di tulipani, allo stato di riposo
 10 10 vegetativo
-20 20
-
-Fichi, secchi
 
 Impiego
 
@@ -253,8 +253,8 @@ complemento per
 animali giovani
 per la fabbricazione di
 prodotti farmaceutici
-per la produzione di
-pulcini da ingrasso
+come uova di trasformazione destinate
+all’industria alimentare
 come uova di trasformazione destinate
 all’industria alimentare,
 per l’ottenimento di
@@ -262,6 +262,8 @@ tuorli liquidi destinati
 alla fabbricazione di
 prodotti della voce di
 tariffa 2103.9000
+per la produzione di
+pulcini da ingrasso
 per la fabbricazione di
 prodotti della voce di
 tariffa 2103.9000
@@ -278,34 +280,52 @@ e il pollame domestico)
 per la produzione di
 fiori da recidere
 mediante forzatura
-per la fabbricazione di
-surrogati del caffè
 
 50.—
 
 2.40
 
 20.––
-1.—
+35.—
 1.—
 
+1.—
 1.—
 —.10
 
 ––.10
-2.—
 
 3
 
 631.146.31
 
+Fondamenti per la riscossione del dazio
+
 Voce di tariffa
+
+Designazione della merce
+
+Impiego
+
+0804.
+
+Fichi, secchi
+
+per la fabbricazione di
+surrogati del caffè
+
+2.—
+
+per la fabbricazione di
+confettura
+per la fabbricazione di
+liquori
+
+3.—
 
 0805.
 
-Fondamenti per la riscossione del dazio
-
-Designazione della merce
+20 20
 
 Arance amare, non involte,
 10 00 alla rinfusa
@@ -360,19 +380,11 @@ all’impegno circa l’uso.
 
 4
 
-Impiego
-
-per la fabbricazione di
-confettura
-per la fabbricazione di
-liquori
-
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
-3.—
 2.—
 
 per la fabbricazione di
@@ -521,16 +533,16 @@ derrate alimentari,
 senza residui per il
 foraggiamento
 per la fabbricazione di
-derrate alimentari, con
-residui per il
+derrate alimentari,
+con residui per il
 foraggiamento
 per la fabbricazione di
-derrate alimentari, con
-residui per il
+derrate alimentari,
+con residui per il
 foraggiamento
 per la fabbricazione di
-derrate alimentari, con
-residui per il
+derrate alimentari,
+con residui per il
 foraggiamento
 
 2.—
@@ -563,12 +575,12 @@ Impiego
 Triticale
 
 per la fabbricazione di
-derrate alimentari, con
-residui per il
+derrate alimentari,
+con residui per il
 foraggiamento
 per la fabbricazione di
-derrate alimentari, con
-residui per il
+derrate alimentari,
+con residui per il
 foraggiamento
 per l’alimentazione
 umana, senza residui
@@ -780,8 +792,8 @@ per il foraggiamento
 10.—
 10.—
 
-10.00
-15.00
+10.—
+15.—
 
 —.60
 
@@ -889,7 +901,7 @@ per il foraggiamento
 40.—
 
 10.—
-16.80
+18.—
 
 10.—
 10.—
@@ -997,9 +1009,9 @@ peso lordo
 
 1.50
 10.—
-8.10
+7.60
 
-9.15
+8.65
 
 1.85
 
@@ -1837,7 +1849,8 @@ Sciroppo di glucosio
 utilizzato come sostanza
 nutritiva per i batteri
 nell’ambito della
-fabbricazione di prodotti farmaceutici
+fabbricazione di
+prodotti farmaceutici
 per la fabbricazione di
 corn flakes e prodotti
 simili
@@ -2010,15 +2023,8 @@ lavorazione
 (preparazione di
 condimenti
 per minestrone ecc.)
-per l’ulteriore
-lavorazione, diversi
-dalla fabbricazione di
-bevande alcoliche
-inviato direttamente
-all’alcosuisse, centro
-di profitti della Regia
-federale degli alcool,
-per scorte obbligatorie
+per la fabbricazione di
+gomme da masticare
 
 1.—
 
@@ -2040,6 +2046,11 @@ zuccheri o di altri dolcificanti
 
 2103.
 2103.
+2106.
+
+2106.
+
+2204.
 
 10 99
 
@@ -2055,22 +2066,23 @@ sino al 20 %
 Salsa di soia
 Salse
 
-2106.
-
 Idrolizzati di proteine ed autolizzati
 90 30 di lievito
 
-2204.
+90 74
+90 75
+90 76
+
+Preparazioni alimentari
 
 Vini per la lavorazione industriale,
 29 41 bianchi o rossi
 29 42
 
-2207.
-
-Alcole etilico non denaturato con titolo
-10 00 alcolometrico volumico di 80 % vol
-o più
+per l’ulteriore
+lavorazione, diversi
+dalla fabbricazione di
+bevande alcoliche
 
 Dazio di
 favore
@@ -2088,9 +2100,9 @@ peso lordo
 10.—
 20.—
 
-4.—
+–.10
 
-18.—
+4.—
 
 19
 
@@ -2101,6 +2113,12 @@ Voce di tariffa
 Fondamenti per la riscossione del dazio
 
 Designazione della merce
+
+2207.
+
+Alcole etilico non denaturato con titolo
+10 00 alcolometrico volumico di 80 % vol
+o più
 
 2207.
 
@@ -2162,9 +2180,16 @@ rettangolari inzuppate d’acqua
 
 Impiego
 
+inviato direttamente
+all’alcosuisse, centro
+di profitti della Regia
+federale degli alcool,
+per scorte obbligatorie
 per la denaturazione da
-parte dell’alcosuisse, centro di profitto della Regia
-federale degli alcool
+parte dell’alcosuisse,
+centro di profitto della
+Regia federale degli
+alcool
 all’alcosuisse, centro
 di profitti della Regia
 federale degli alcool,
@@ -2201,6 +2226,8 @@ Dazio di
 favore
 Fr. / 100 kg
 peso lordo
+
+18.—
 
 —.70
 
@@ -2524,12 +2551,9 @@ scope e spolverini
 per la fabbricazione di
 corde, cordoncini, nastri
 e cinghie
-
-30.—
-
 ricami industriali
 
-100.—
+30.—
 
 Monofili (fili di elastomero) di
 10 00 poliuretano, greggi, imbianchiti od
@@ -2541,7 +2565,6 @@ misti con altre fibre
 5404.
 Lamelle di polipropilene fibrillate
 90 00
-
 5407.
 
 Tessuti di filati di filamenti sintetici,
@@ -2565,6 +2588,7 @@ Tessuti di filati di filamenti sintetici,
 10.—
 
 –.50
+100.—
 
 23
 
