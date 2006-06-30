@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/19417/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/19418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4504"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ nötig sind, soweit das Gesetz diese Befugnisse nicht einer anderen Behörde
 erteilt.
 Art. 3
 
-Kontrolle der Mitgliedschaft (Art. 6 Abs. 1 KVG)
+Kontrolle der Mitgliedschaft (Art. 3, 6 und 6a KVG)
 a) Versicherungsbescheinigung
 Jede Person mit Wohnsitz im Kanton oder ihr gesetzlicher Vertreter muss
 innert einem Monat nach Wohnsitznahme oder Geburt der
@@ -59,13 +59,15 @@ Mitgliedschaft bei einem Versicherer gemäss Artikel 11 des
 Bundesgesetzes verantwortlich. Sie haftet für die Folgen einer NichtMitgliedschaft, ausser wenn dieser ein nach Artikel 92 Bst. a des
 Bundesgesetzes strafbares Verhalten zugrunde liegt.
 2 Die Gemeinde weist Personen, die der Versicherungspflicht nicht
-nachkommen, einem Versicherer zu; dieser Entscheid kann mit
-Beschwerde bei der für die Sozialversicherungen zuständigen Direktion 1)
-(die Direktion) angefochten werden. Der Entscheid der Gemeinde ist auf
+nachkommen, einem Versicherer zu. Der Entscheid der Gemeinde ist auf
 dem ganzen Kantonsgebiet rechtsgültig.
 3 Das Amt für Bevölkerung und Migration informiert die Gemeinden
 unverzüglich über die an Ausländer erteilten Aufenthalts- oder
 Niederlassungsbewilligungen.
+4 Das Gesuch um Befreiung von der Versicherungspflicht muss beim
+Gemeinderat eingereicht werden; dieser leitet es, gegebenenfalls mit seiner
+Stellungnahme, zum Entscheid an die für die Sozialversicherungen
+zuständige Direktion 1) (die Direktion) weiter.
 1) Heute: Direktion für Gesundheit und Soziales.
 
 Art. 5
@@ -73,22 +75,25 @@ Ausstandserklärung (Art. 44 Abs. 2 KVG)
 Lehnt ein Leistungserbringer es ab, Leistungen nach dem Bundesgesetz zu
 erbringen (Ausstand), so muss er dies der Direktion melden. Diese
 veranlasst die Veröffentlichung des Ausstandes im Amtsblatt.
+Art. 5a
+
+Ausserkantonale Behandlungen
+(Art. 41 Abs. 3 KVG)
+Die Direktion ist zuständig für die Festsetzung des Verfahrens und die
+Entscheide über die finanzielle Beteiligung des Kantons an den Kosten
+ausserkantonaler Behandlungen, die nach Artikel 41 Abs. 3 des
+Bundesgesetzes medizinisch begründet sind.
 Art. 6
 
-Nichtzahlung der Prämien
-a) Gesuch um Prämienverbilligung
-Bezahlt eine versicherte Person trotz Zahlungsaufforderung ihre Prämien
-nicht, weil ihre wirtschaftlich bescheidenen Verhältnisse sie an der
-Zahlung hindern, so leitet der Versicherer beim Organ nach Artikel 11
-dieses Gesetzes ein Gesuch um Prämienverbilligung ein.
+Zahlungsverzug der versicherten Person
+a) Verpflichtung des Versicherers
+Bei der Versendung der Mahnung an die versicherte Person teilt der
+Versicherer mit, dass die Gemeinde darüber unterrichtet wird. Jeden Monat
+schickt der Versicherer der Gemeinde die Liste der erfolgten Mahnungen.
 Art. 7
 b) Verpflichtung der Gemeinde
-1 Die Gemeinde bezahlt anstelle der versicherten Person die Prämien oder
-Kostenbeteiligungen, wenn die Verfahren zur Einziehung der Prämien und
-zur Prämienverbilligung abgeschlossen sind und ein Verlustschein auf
-Kosten des Versicherers vorgelegt wurde.
-2 Bestreitet die Gemeinde den Anspruch des Versicherers, so fällt sie einen
-Entscheid.
+1 Auf Vorlage eines Verlustscheins bezahlt die Gemeinde anstelle der
+versicherten Person die Prämien, Kostenbeteiligungen, Franchisen,
 
 2
 
@@ -96,6 +101,16 @@ Krankenversicherung – G
 
 842.1.1
 
+Verzugszinsen und Betreibungskosten, nach Abzug allfälliger
+Prämienverbilligungen, weiterer Erlöse und Anzahlungen.
+2 Bestreitet die Gemeinde den Anspruch des Versicherers, so fällt sie innert
+30 Tagen seit Vorlegung des Verlustscheins einen begründeten Entscheid.
+3 Die Gemeinde tritt bis zur Höhe der für die versicherte Person bezahlten
+Beträge in die Rechte des Versicherers ein. Zu diesem Zweck übergibt ihr
+der Versicherer das Original des Verlustscheins.
+4 Damit die weitere Pflege gewährleistet bleibt, informiert die Gemeinde
+die Pflegeleistungserbringer auf schriftliches und vom Patienten
+mitunterzeichnetes Gesuch hin über den Fortgang des Verfahrens.
 Art. 7a
 c) Verpflichtung des Sozialdienstes
 1 Für Versicherte, die Sozialhilfe beziehen, erfolgt die Zahlung der
@@ -108,11 +123,13 @@ Betreibungskosten im Rahmen der Sozialhilfegesetzgebung.
 2 Artikel 7 Abs. 2 und 3 und Artikel 8 dieses Gesetzes gelten sinngemäss.
 Art. 8
 d) Verjährung
-Die Verpflichtung der Gemeinde erlischt, wenn der Versicherer die
-Verfahren zur Einziehung der Prämien und zur Prämienverbilligung nicht
-innert vier Monaten seit Fälligkeit der Prämien oder Kostenbeteiligungen
-eingeleitet oder wenn er den Verlustschein nicht innert einem Jahr seit
-dessen Ausstellung vorgelegt hat.
+1 Die Verpflichtung der Gemeinde erlischt, wenn der Versicherer die
+Inkassoverfahren nicht innert 6 Monaten seit Fälligkeit der Prämien oder
+Kostenbeteiligungen eingeleitet und den Verlustschein nicht innert 90
+Tagen seit dessen Ausstellung vorgelegt hat.
+2 Die sechsmonatige Frist nach Absatz 1 kann aus wichtigen Gründen
+verlängert werden, wenn vor ihrem Ablauf ein schriftlich begründetes
+Gesuch an die Gemeinde gerichtet wird.
 Art. 8a
 
 e) Verwendung der Beiträge
@@ -125,11 +142,27 @@ beantragen.
 2 Die Direktion regelt das Vergütungsverfahren mit Verordnung.
 Art. 9
 Regelung der Streitfälle durch Vereinbarung
-Eine Gemeinde oder eine Organisation von Gemeinden einerseits und ein
-Versicherer oder eine Organisation von Versicherern andererseits können
-für den Vollzug der Artikel 6–8 eine Vereinbarung abschliessen. Der
-Staatsrat legt die Bedingungen fest. Die Vereinbarung regelt insbesondere
-die Fälle von offensichtlicher Zahlungsunfähigkeit.
+Eine Gemeinde oder ein Gemeindeverband einerseits und ein Versicherer
+oder ein Verband von Versicherern andererseits können für die
+Anwendung der Artikel 6–8 eine Vereinbarung abschliessen. Die
+3
+
+842.1.1
+
+Krankenversicherung – G
+
+Vereinbarung
+regelt
+Zahlungsunfähigkeit.
+
+namentlich
+
+die
+
+Fälle
+
+offenkundiger
+
 2. KAPITEL
 Prämienverbilligung
 Art. 10
@@ -139,15 +172,7 @@ bescheidenen Verhältnissen Prämienverbilligungen.
 2 Der jährliche Betrag der Prämienverbilligungen wird in den Voranschlag
 des Staates eingetragen. Er besteht aus dem Beitrag des Bundes (Art. 66
 KVG) und dem ergänzenden Beitrag des Kantons.
-
-3
-
-Krankenversicherung – G
-
-842.1.1
-
 3 Die Gemeinden erstatten dem Staat 55 % des Kantonsbeitrags und der
-
 Verwaltungskosten, die der kantonalen AHV-Ausgleichskasse entstehen.
 Der Anteil der Gemeinden wird zur einen Hälfte im Verhältnis ihrer
 zivilrechtlichen Bevölkerung und zur anderen Hälfte in umgekehrtem
@@ -172,6 +197,13 @@ b) Anspruchsberechtigte
 Als Versicherte in wirtschaftlich bescheidenen Verhältnissen gelten
 Personen, deren anrechenbares Einkommen die vom Staatsrat festgesetzten
 Grenzen nicht erreicht.
+
+4
+
+Krankenversicherung – G
+
+842.1.1
+
 Art. 13
 c) Ausnahme
 Keinen Anspruch auf Prämienverbilligung haben Personen, deren BruttoEinkommen oder -Vermögenswerte die vom Staatsrat festgesetzten Beträge
@@ -186,12 +218,6 @@ berücksichtigt werden.
 3 Die Personen, die in den Genuss einer Prämienverbilligung kommen,
 müssen eine erhebliche Veränderung ihrer Einkommensgrundlage
 unverzüglich der AHV-Kasse melden.
-4
-
-Krankenversicherung – G
-
-842.1.1
-
 Art. 15
 c) Höhe der Prämienverbilligung
 1 Die Prämienverbilligung wird in Prozenten einer von den Versicherern im
@@ -219,6 +245,12 @@ Beginn und Ende der Anspruchsberechtigung
 Monats, in dem die Voraussetzungen für die Prämienverbilligung zum
 ersten Mal erfüllt werden, frühestens jedoch ab dem ersten Tag des Jahres,
 in dem das Gesuch beim Gemeinderat eingereicht wird. Er erlischt am
+5
+
+Krankenversicherung – G
+
+842.1.1
+
 letzten Tag des Monats, in dem die Voraussetzungen für die
 Prämienverbilligung wegfallen.
 2 Der Staatsrat sorgt für die Information der Öffentlichkeit und ihre
@@ -233,13 +265,6 @@ Verwaltungskosten
 Die mit der Prämienverbilligung verbundenen Verwaltungskosten werden
 vom Staatsrat festgesetzt und in den Voranschlag der Direktion
 eingetragen.
-
-5
-
-Krankenversicherung – G
-
-842.1.1
-
 Art. 19
 Überprüfung
 Der Anspruch auf Prämienverbilligung wird in jeder Steuerperiode
@@ -260,13 +285,21 @@ Steuerverwaltung die zur Berechnung des massgeblichen Einkommens
 erforderlichen Daten über die Einkommens- und Vermögensverhältnisse
 der Gesuchsteller einholen. Dabei müssen die Vorschriften aus der
 Gesetzgebung über den Datenschutz eingehalten werden.
+
+6
+
+Krankenversicherung – G
+
+842.1.1
+
 3. KAPITEL
 Rechtsmittel
 Art. 22
 Versicherungsgericht
-Das Verwaltungsgericht ist für die Streitigkeiten nach Artikel 86 des
-Bundesgesetzes zuständig. Unter Vorbehalt der Bestimmungen des
-Bundesrechts richtet sich das Verfahren nach dem Gesetz über die
+Das Verwaltungsgericht ist für die Streitfälle nach Artikel 56 des
+Bundesgesetzes vom 6. Oktober 2000 über den Allgemeinen Teil des
+Sozialversicherungsrechts zuständig. Unter Vorbehalt der Bestimmungen
+des Bundesrechts richtet sich das Verfahren nach dem Gesetz über die
 Verwaltungsrechtspflege.
 Art. 23
 Schiedsgericht
@@ -280,12 +313,6 @@ Entscheide
 a) der AHV-Kasse
 1 Wer von einem Entscheid der AHV-Kasse betroffen ist, kann dagegen
 innert dreissig Tagen nach Mitteilung Einsprache erheben. Die Einsprache
-6
-
-Krankenversicherung – G
-
-842.1.1
-
 muss schriftlich erfolgen und eine kurze Begründung und die Begehren des
 Einsprechers enthalten.
 2
@@ -298,21 +325,35 @@ beim
 Verwaltungsgericht angefochten werden.
 Art. 25
 
-b) der Gemeinden
+b) der Gemeinden und der Sozialdienste
 
-1 Die Entscheide der Gemeinden nach Artikel 7 dieses Gesetzes können mit
+1 Die Entscheide der Gemeinden gemäss Artikel 4 Abs. 2 dieses Gesetzes
 
-Beschwerde beim Oberamtmann angefochten werden.
-2 Die Gemeinden können gegen den Entscheid des Oberamtmanns
-Beschwerde einlegen.
+können mit Beschwerde bei der Direktion angefochten werden.
+2 Die Entscheide der Gemeinden gemäss Artikel 7 Abs. 2 dieses Gesetzes
+können mit Beschwerde beim Oberamtmann angefochten werden.
+3 Die Entscheide der Sozialdienste gemäss Artikel 7 Abs. 2 dieses Gesetzes
+können nach dem Sozialhilfegesetz mit Einsprache angefochten werden.
+Art. 25a c) der Direktion
+Die Entscheide der Direktion gemäss den Artikeln 4 Abs. 4, 5a und 25
+Abs. 1 dieses Gesetzes können mit Beschwerde beim Verwaltungsgericht
+angefochten werden.
+
+7
+
+Krankenversicherung – G
+
+842.1.1
+
+Art. 25b Beschwerdebefugnis der Gemeinden
+Die Gemeinden können die Entscheide der Direktion nach Artikel 4 Abs. 4
+und die Entscheide des Oberamtmanns nach Artikel 25 Abs. 2 mit
+Beschwerde anfechten.
 4. KAPITEL
 Kantonales Schiedsgericht
 Art. 26
-
 Zusammensetzung
-
 1 Das kantonale Schiedsgericht besteht aus:
-
 a) dem Präsidenten, den das Verwaltungsgericht bei jeder Erneuerung der
 Gerichtsbehörden aus seiner Mitte bezeichnet;
 b) zwei Schiedsrichtern, von denen der eine die Versicherer, der andere
@@ -334,17 +375,18 @@ Verfahren
 angerufen.
 2 Das Verfahren richtet sich, unter Vorbehalt der nachfolgenden
 Bestimmungen, nach dem Gesetz über die Verwaltungsrechtspflege.
-7
-
-Krankenversicherung – G
-
-842.1.1
-
 Art. 29
 a) Schlichtungsbegehren
 1 Das Begehren samt den nötigen Schriftstücken ist in zwei Exemplaren bei
 der Gerichtsschreiberei des Verwaltungsgerichts einzureichen.
 2 Begehren und Antwort müssen enthalten:
+
+8
+
+Krankenversicherung – G
+
+842.1.1
+
 a) den Wortlauf des Begehrens;
 b) eine kurze Darstellung des Sachverhalts;
 c) die Beweismittel.
@@ -377,18 +419,18 @@ Art. 32
 d) Schlichtung
 Wurde kein Schlichtungsversuch unternommen, so lädt der Präsident beide
 Parteien zu einem Schlichtungsversuch vor.
-
-8
-
-Krankenversicherung – G
-
-842.1.1
-
 Art. 33
 e) Verhandlung
 1 Ist der Schlichtungsversuch gescheitert, so instruiert das Schiedsgericht
 das Begehren unverzüglich.
 2 Das Verfahren muss einfach und rasch sein.
+
+9
+
+Krankenversicherung – G
+
+842.1.1
+
 Art. 34
 f) Urteil
 1 Wird das Urteil nicht auf der Stelle gefällt, so muss es innerhalb von 30
@@ -421,11 +463,5 @@ Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er setzt das
 Datum des Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. Januar 1997 (StRB 19.3.1996).
-
-9
-
-Krankenversicherung – G
-
-842.1.1
 
 10
