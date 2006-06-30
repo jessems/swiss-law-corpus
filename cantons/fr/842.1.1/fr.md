@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.1.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/19417/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/19418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4504"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ mesure où ces attributions ne sont pas placées par la loi dans la
 compétence d’une autre autorité.
 Art. 3
 
-Contrôle de l’affiliation (art. 6 al. 1 LAMal)
+Contrôle d’affiliation (art. 3, 6 et 6a LAMal)
 a) Attestation d’assurance
 Toute personne domiciliée dans le canton, ou son représentant légal, doit
 produire une attestation d’assurance auprès du secrétariat communal dans
@@ -56,12 +56,15 @@ loi fédérale. Elle assume les conséquences d’une non-affiliation, sauf si
 celle-ci résulte d’un comportement punissable en vertu de l’article 92 let. a
 de la loi fédérale.
 2 La commune affilie d’office les personnes qui ne donnent pas suite à
-l’obligation de s’assurer, sous réserve de recours à la Direction en charge
-des assurances sociales 1) (ci-après : la Direction). La décision de la
-commune étend ses effets sur tout le territoire cantonal.
+l’obligation de s’assurer. La décision de la commune étend ses effets sur
+tout le territoire cantonal.
 3 Le Service de la population et des migrants informe sans délai les
 communes des autorisations de séjour ou d’établissement délivrées aux
 étrangers.
+4 La demande d’exception à l’obligation de s’assurer est déposée auprès du
+conseil communal qui la transmet, le cas échéant munie de son préavis, à la
+Direction chargée des assurances sociales 1) (ci-après : la Direction) pour
+décision.
 1) Actuellement : Direction de la santé et des affaires sociales.
 
 Art. 5
@@ -69,27 +72,23 @@ Déclaration de récusation (art. 44 al. 2 LAMal)
 Le fournisseur de prestations qui refuse de fournir des prestations
 conformément à la loi fédérale (récusation) doit l’annoncer à la Direction
 qui en ordonne la publication dans la Feuille officielle.
+Art. 5a
+Traitements hors canton (art. 41 al. 3 LAMal)
+La Direction est compétente pour fixer la procédure et rendre des décisions
+concernant la participation financière de l’Etat aux coûts des traitements
+hors canton médicalement justifiés au sens de l’article 41 al. 3 de la loi
+fédérale.
 Art. 6
 
-Non-paiement des primes
-a) Demande de réduction
-Si, malgré sommation, l’assuré ne paie pas ses primes à cause de sa
-situation économique modeste, l’assureur introduit une demande de
-réduction de primes auprès de l’organe désigné à l’article 11 de la présente
-loi.
+Demeure de l’assuré
+a) Obligation de l’assureur
+Lors de l’envoi de la sommation à l’assuré, l’assureur mentionne qu’une
+information à ce sujet est transmise à la commune. Chaque mois, l’assureur
+fait parvenir à la commune la liste des sommations.
 Art. 7
 b) Obligation de la commune
-1 La commune se substitue à l’assuré pour le paiement des primes ou des
-participations aux coûts lorsque les procédures d’encaissement et de
-réduction de primes ont été menées à terme et sur présentation, aux frais de
-l’assureur, d’un acte de défaut de biens.
-2 Si la commune conteste le bien-fondé de la prétention de l’assureur, elle
-rend une décision.
-Art. 7a
-c) Obligation du service social
-1 Pour les assurés au bénéfice de l’aide sociale, le paiement des primes, des
-participations aux coûts, franchises, intérêts moratoires et frais de
-poursuite est assumé conformément à la législation sur l’aide sociale.
+1 Sur présentation d’un acte de défaut de biens, la commune se substitue à
+l’assuré pour le paiement des primes, des participations aux coûts,
 
 2
 
@@ -97,16 +96,33 @@ Assurance-maladie – L
 
 842.1.1
 
+franchises, intérêts moratoires et frais de poursuite, sous déduction des
+éventuels subsides versés, autres produits et acomptes.
+2 Si la commune conteste le bien-fondé de la prétention de l’assureur, elle
+rend une décision motivée dans les trente jours dès la présentation de la
+demande.
+3 La commune est subrogée dans les droits de l’assureur jusqu’à
+concurrence des montants payés en faveur de l’assuré. A cet effet,
+l’assureur lui remet l’original de l’acte de défaut de biens.
+4 Pour assurer le maintien de la chaîne des soins, la commune informe, sur
+demande écrite et cosignée par le patient, les fournisseurs de prestations
+sur l'évolution de la procédure.
+Art. 7a
+c) Obligation du service social
+1 Pour les assurés au bénéfice de l’aide sociale, le paiement des primes, des
+participations aux coûts, franchises, intérêts moratoires et frais de
+poursuite est assumé conformément à la législation sur l’aide sociale.
 2 L’article 7 al. 2 et 3 et l’article 8 de la présente loi s’appliquent par
-
 analogie.
 Art. 8
 d) Prescription
-L’obligation de la commune est prescrite si l’assureur n’a pas introduit les
-procédures d’encaissement et de réduction de primes dans les quatre mois
-à compter de l’échéance des primes ou des participations et s’il n’a pas
-produit l’acte de défaut de biens dans l’année qui suit la date de son
-établissement.
+1 L’obligation de la commune est prescrite si l’assureur n’a pas introduit
+les procédures d’encaissements dans les six mois à compter de l’échéance
+des primes ou des participations et s’il n’a pas produit l’acte de défaut de
+biens dans les nonante jours dès son obtention.
+2 Le délai de six mois prévu à l’alinéa 1 peut être exceptionnellement
+prolongé pour justes motifs, sur demande écrite dûment motivée et
+adressée à la commune avant son expiration.
 Art. 8a
 e) Utilisation des subsides (art. 66 LAMal)
 1 Dans les limites autorisées par le droit fédéral, les créances
@@ -116,13 +132,19 @@ remboursement de ces montants auprès de la Caisse cantonale de
 compensation AVS.
 2 La Direction règle, par voie d’ordonnance, la procédure de
 remboursement.
+
+3
+
+Assurance-maladie – L
+
+842.1.1
+
 Art. 9
 Règlement conventionnel du contentieux
-Une commune ou une organisation de communes, d’une part, et un
-assureur ou une organisation d’assureurs, d’autre part, peuvent passer une
-convention pour l’application des articles 6 à 8, aux conditions fixées par
-le Conseil d’Etat. La convention règle notamment les cas d’insolvabilité
-notoire.
+Une commune ou une association de communes, d’une part, et un assureur
+ou une association d’assureurs, d’autre part, peuvent passer une convention
+pour l’application des articles 6 à 8. La convention règle notamment les cas
+d’insolvabilité notoire.
 CHAPITRE 2
 Réduction des primes
 Art. 10
@@ -136,12 +158,6 @@ complément cantonal.
 frais de gestion occasionnés à la Caisse de compensation AVS (ci-après :
 la Caisse AVS). La part des communes est calculée, pour la moitié, au
 prorata de leur population dite légale et, pour l’autre moitié, en proportion
-3
-
-Assurance-maladie – L
-
-842.1.1
-
 inverse de leur classification, le coefficient étant fourni par la population
 dite légale.
 Art. 11
@@ -161,16 +177,20 @@ b) Ayants droit
 Sont considérés comme assurés de condition économiquement modeste les
 personnes dont le revenu déterminant n’atteint pas les limites fixées par le
 Conseil d’Etat.
+
+4
+
+Assurance-maladie – L
+
+842.1.1
+
 Art. 13
 c) Exception
 N’ont pas droit à une réduction des primes les personnes dont le revenu
 brut ou les actifs bruts excèdent les montants fixés par le Conseil d’Etat.
 Art. 14
-
 d) Calcul des revenus
-
 1 Le calcul du revenu déterminant, du revenu brut et des actifs bruts est
-
 effectué sur la base des critères ressortant de la taxation de la dernière
 période fiscale ou du revenu soumis à l’impôt à la source.
 2 Le Conseil d’Etat fixe les éléments de revenu et de fortune qui sont pris
@@ -184,18 +204,11 @@ La réduction est calculée en pour-cent d’une moyenne des primes
 retenues par les assureurs et selon un échelonnement fixé par le Conseil
 d’Etat. La réduction ne peut pas dépasser 100 % de la prime nette due par
 l’assuré pour l’assurance de base.
-1
-
-4
-
-Assurance-maladie – L
-
-842.1.1
-
 2 Les bénéficiaires de prestations complémentaires à l’AVS et à l’AI ont
-
 droit à une réduction correspondant à la totalité de la prime nette due pour
 l’assurance de base.
+1
+
 Art. 16
 
 Décision et paiement
@@ -218,7 +231,15 @@ conditions d’octroi sont remplies pour la première fois, mais au plus tôt le
 premier jour de l’année du dépôt de la demande auprès du conseil
 communal. Il s’éteint le dernier jour du mois au cours duquel les
 conditions d’octroi cessent d’exister.
+
+5
+
+Assurance-maladie – L
+
+842.1.1
+
 2 Le Conseil d’Etat veille à l’information du public et à la coordination de
+
 celle-ci entre ses services et les communes.
 3 Le Service cantonal des contributions met à la disposition de la Caisse
 AVS, sur sa demande, la liste des contribuables qui ont potentiellement
@@ -238,12 +259,6 @@ Lorsque la réduction a été accordée sans droit, le montant correspondant à
 celle-ci doit être restitué par le bénéficiaire ou ses héritiers, sous réserve
 d’un remise. La prescription est de cinq ans à compter de la date du
 versement.
-5
-
-Assurance-maladie – L
-
-842.1.1
-
 Art. 21
 Renseignements
 1 Les communes et les services de l’administration cantonale fournissent
@@ -256,9 +271,17 @@ CHAPITRE 3
 Voies de droit
 Art. 22
 Tribunal des assurances
-Le Tribunal administratif connaît des litiges visés à l’article 86 de la loi
-fédérale. Sous réserve des dispositions du droit fédéral, la procédure est
+Le Tribunal administratif connaît des litiges visés à l'article 56 de la loi
+fédérale du 6 octobre 2000 sur la partie générale du droit des assurances
+sociales. Sous réserve des dispositions du droit fédéral, la procédure est
 régie par le code de procédure et de juridiction administrative
+
+6
+
+Assurance-maladie – L
+
+842.1.1
+
 Art. 23
 Tribunal arbitral
 Le tribunal arbitral connaît des litiges visés à l’article 89 de la loi fédérale
@@ -275,12 +298,24 @@ conclusions du réclamant.
 2 Les décisions sur réclamation sont sujettes à recours au Tribunal
 administratif.
 Art. 25
-b) des communes
-1 Les décisions des communes visées à l’article 7 de la présente loi sont
-sujettes à recours au préfet.
-2 Les communes ont qualité pour recourir contre la décision du préfet.
+b) des communes et des services d’aide sociale
+1 Les décisions prises par les communes en application de l’article 4 al. 2
+de la présente loi sont sujettes à recours à la Direction.
+2 Les décisions prises par les communes en application de l’article 7 al. 2
+de la présente loi sont sujettes à recours au préfet.
+3 Les décisions prises par les services sociaux en application de l’article 7
+al. 2 de la présente loi sont sujettes à réclamation, conformément à la loi
+sur l’aide sociale.
+Art. 25a c) de la Direction
+Les décisions prises par la Direction en application des articles 4 al. 4, 5a
+et 25 al. 1 de la présente loi sont sujettes à recours au Tribunal
+administratif.
+Art. 25b Qualité pour recourir des communes
+Les communes ont qualité pour recourir contre les décisions de la
+Direction visées à l’article 4 al. 4 et les décisions du préfet visées à l’article
+25 al. 2.
 
-6
+7
 
 Assurance-maladie – L
 
@@ -322,7 +357,7 @@ c) l’indication des moyens de preuve.
 par un organisme de conciliation prévu par une convention.
 1 La
 
-7
+8
 
 Assurance-maladie – L
 
@@ -375,7 +410,7 @@ Art. 35
 g) Défaut
 Lorsqu’une ou les deux parties font défaut, le tribunal instruit la cause.
 
-8
+9
 
 Assurance-maladie – L
 
@@ -402,4 +437,4 @@ Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fi
 date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er janvier 1997 (ACE 19.3.1996).
 
-9
+10
