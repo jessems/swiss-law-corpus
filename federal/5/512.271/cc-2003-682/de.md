@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/682"
 title: "Verordnung vom 19. November 2003 über den militärischen Flugdienst (Militärflugdienstverordnung, MFV)"
 short: "MFV"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/682/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-682-20050101-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/682/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-682-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 512.271
 
 (Militärflugdienstverordnung, MFV)
-vom 19. November 2003 (Stand am 21. Dezember 2004)
+vom 19. November 2003 (Stand am 27. Juni 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 41 Absatz 3, 42 Absatz 2 Buchstabe b, 54, 55 Absatz 3, 56
@@ -145,15 +145,18 @@ Kategorie A:
 1. Milizmilitärpiloten, die Kampfflugzeuge fliegen und
 eine hohe Flugleistung zu erbringen haben,
 2. Milizhelikopterpiloten,
-3.5 Milizmilitärpiloten, die Transportflüge durchführen;
+3.5 Milizmilitärpiloten, die Transportflüge durchführen,
+bis zur Vollendung des 45. Altersjahres,
+4.6 Milizmilitärpiloten, die in ihrer beruflichen Funktion
+Staatsluftfahrzeuge fliegen und nicht in einer Fliegerstaffel eingeteilt sind;
 
-b.
+b.7 Kategorie B:
 
-Kategorie B:
-
-1.6 Milizmilitärpiloten, die Zielflüge durchführen oder
+1. Milizmilitärpiloten, die Transportflüge durchführen,
+ab dem 46. Altersjahr,
+2. Milizmilitärpiloten, die der Zielflug-, Ausbildungsoder Instrumentenflugstaffel angehören oder
 Sonderaufgaben erfüllen,
-2. Milizbordoperateure;
+3. Milizbordoperateure;
 
 c.
 
@@ -172,9 +175,17 @@ Spezielle Ausbildungsdienste
 Förderung ihrer Einsatzfähigkeit zu Trainingskursen aufgeboten.
 2 Überdies werden jährlich zu einem individuellen Training wie folgt aufgeboten:
 
-a.
+a.8 1.
+2.
 
-Milizmilitärpiloten: für höchstens 12 Tage;
+5
+6
+7
+8
+
+Milizmilitärpiloten, die in ihrer beruflichen Funktion Staatsluftfahrzeuge fliegen und nicht in einer Fliegerstaffel eingeteilt sind: für höchstens
+45 Tage,
+alle übrigen Milizmilitärpiloten: für höchstens 12 Tage;
 
 b.
 
@@ -184,13 +195,29 @@ c.
 
 Milizfallschirmaufklärer: für höchstens 12 Tage;
 
-d.
+Eingefügt durch Ziff. I der V vom 10. Nov. 2004 (AS 2004 5043). Fassung gemäss Ziff. I
+der V vom 16. Juni 2006 (AS 2006 2401).
+Eingefügt durch Ziff. I der V vom 16. Juni 2006 (AS 2006 2401).
+Fassung gemäss Ziff. I der V vom 16. Juni 2006 (AS 2006 2401).
+Fassung gemäss Ziff. I der V vom 16. Juni 2006 (AS 2006 2401).
 
-Milizdrohnenoperateure: für höchstens 12 Tage.
+3
 
-3 Milizmilitärpiloten leisten jährlich höchstens 33 Tage Ausbildungsdienst im Rah-
+512.271
+d.9 1.
 
-men von Fortbildungsdiensten der Truppe.
+2.
+
+Ausbildung
+
+Milizdrohnenoperateure, die in ihrer beruflichen Funktion Staatsluftfahrzeuge fliegen und nicht in einer Drohnenstaffel eingeteilt sind: für
+höchstens 45 Tage,
+alle übrigen Milizdrohnenoperateure: für höchstens 12 Tage.
+
+3 Milizmilitärpiloten, Milizfallschirmaufklärer und Milizdrohnenoperateure leisten
+
+jährlich höchstens 33 Tage Ausbildungsdienst im Rahmen von Fortbildungsdiensten
+der Truppe.10
 
 4. Abschnitt: Eignungs- und Tauglichkeitsuntersuchung
 Art. 7
@@ -198,21 +225,6 @@ Art. 7
 
 leisten, die vom Fliegerärztlichen Institut (FAI) körperlich tauglich sowie geistig
 und charakterlich geeignet erklärt worden sind.
-
-5
-6
-
-Eingefügt durch Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5043).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5043).
-
-3
-
-512.271
-
-Ausbildung
-
 2 Die körperliche Tauglichkeit sowie die geistige und charakterliche Eignung wer-
 
 den erstmals bei der Zulassung abgeklärt. Die körperliche Tauglichkeit wird danach
@@ -229,6 +241,13 @@ Einstellung
 
 Angehörigen des militärischen Flugdienstes werden vorübergehend oder
 endgültig im militärischen Flugdienst eingestellt, wenn:
+
+9
+10
+11
+
+4
+
 a.
 
 sie medizinisch nicht mehr tauglich sind;
@@ -244,12 +263,20 @@ kein militärisches Bedürfnis nach ihrer Funktion mehr besteht;
 d.
 
 sie Auslandurlaub nach Artikel 48 der Verordnung über das militärische
-Kontrollwesen vom 7. Dezember 19987 erhalten haben oder sie bei Auslandaufenthalt von weniger als sechs Monaten das Training nicht aufrechterhalten können;
+Kontrollwesen vom 7. Dezember 199811 erhalten haben oder sie bei Auslandaufenthalt von weniger als sechs Monaten das Training nicht aufrechterhalten können;
 
 e.
 
 sie als Offizier nach Artikel 60 MG zu den nicht in Formationen eingeteilten
 Angehörigen der Armee zugewiesen werden; ausgenommen sind Berufsmilitärpiloten;
+Fassung gemäss Ziff. I der V vom 16. Juni 2006 (AS 2006 2401).
+Fassung gemäss Ziff. I der V vom 16. Juni 2006 (AS 2006 2401).
+[AS 1999 941, 2903 Art.121 Ziff. 1, 2001 190 Art. 121 Ziff. 1. AS 2004 5299 Art. 43].
+Siehe heute die V vom 10. Dez. 2004 über das militärische Kontrollwesen (SR 511.22).
+
+Militärflugdienstverordnung
+
+512.271
 
 f.
 
@@ -280,25 +307,14 @@ Zuständigkeit und Wiederzulassung
 
 Das VBS regelt die Zuständigkeit zur Einstellung im militärischen Flugdienst sowie
 die Wiederzulassung.
-
-7
-
-4
-
-SR 511.22
-
-Militärflugdienstverordnung
-
 Art. 10
 
-512.271
-
-Ausscheiden von Berufsmilitärpiloten und zivilen Transportpiloten8
+Ausscheiden von Berufsmilitärpiloten und zivilen Transportpiloten12
 
 1 Berufsmilitärpiloten
 
 und zivile Transportpiloten bleiben im Flugdienst bis zur
-Auflösung des Arbeitsverhältnisses.9
+Auflösung des Arbeitsverhältnisses.13
 
 2 Piloten von Einsitzerkampfflugzeugen sowie erste Piloten von Doppelsitzerkampf-
 
@@ -308,19 +324,38 @@ und Düsenschulflugzeugen scheiden mit 55 Jahren aus dem Jetflugdienst aus.
 VBS kann die Alterslimite in Ausnahmefällen aus militärischen Gründen
 heraufsetzen, insbesondere wenn die Führungsfunktion des betreffenden Piloten und
 die Einsatzbereitschaft der Luftwaffe dies erfordern.
-Art. 11
+Art. 1114
 
 Ausscheiden der Milizmilitärpiloten
 
-1 Milizmilitärpiloten scheiden spätestens auf Ende des Kalenderjahres, in dem sie
+1 Milizmilitärpiloten, die in ihrer beruflichen Funktion Staatsluftfahrzeuge fliegen
 
-das 50. Altersjahr vollenden, aus dem Flugdienst aus. Unter Berücksichtung der
-speziellen Belastung im Flugdienst oder zur Laufbahnsteuerung kann das VBS für
-die einzelnen Funktionen weitergehende Einschränkungen erlassen.
-2 Die Testpiloten und Testpilotinnen der armasuisse bleiben im militärischen Flug-
+und nicht in einer Fliegerstaffel eingeteilt sind, bleiben im militärischen Flugdienst
+bis zur Auflösung ihres Arbeitsverhältnisses.
+2 Alle übrigen Milizmilitärpiloten scheiden spätestens auf Ende des Kalenderjahres,
+
+in dem sie das 50. Altersjahr vollenden, aus dem Flugdienst aus. Unter Berücksichtung der speziellen Belastung im Flugdienst oder zur Laufbahnsteuerung kann das
+VBS für die einzelnen Funktionen weitergehende Einschränkungen erlassen.
+3 Die Testpiloten und Testpilotinnen der armasuisse bleiben im militärischen Flug-
 
 dienst bis zur Auflösung ihres Arbeitsverhältnisses.
+
+12
+13
+14
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5043).
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5043).
+Fassung gemäss Ziff. I der V vom 16. Juni 2006 (AS 2006 2401).
+
+5
+
+512.271
 Art. 12
+
+Ausbildung
 
 Ausscheiden der Bordoperateure, der Berufs-FLIR-Operateure und
 der Berufsbordfotografen
@@ -350,46 +385,55 @@ Ausscheiden der Drohnenoperateure
 1 Berufsdrohnenoperateure bleiben im militärischen Flugdienst bis zur Auflösung
 
 des Arbeitsverhältnisses.
-2 Milizdrohnenoperateure scheiden spätestens auf Ende des Kalenderjahres, in dem
+2 Milizdrohnenoperateure,
 
-sie das 50. Altersjahr vollenden, aus dem militärischen Flugdienst aus.
+die in ihrer beruflichen Funktion Staatsluftfahrzeuge
+fliegen und nicht in einer Drohnenstaffel eingeteilt sind, bleiben im militärischen
+Flugdienst bis zur Auflösung ihres Arbeitsverhältnisses.15
 
-8
-9
+3 Alle übrigen Milizdrohnenoperateure scheiden spätestens auf Ende des Kalender-
 
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5043).
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5043).
-
-5
-
-512.271
-
-Ausbildung
-
-Art. 15
+jahres, in dem sie das 50. Altersjahr vollenden, aus dem militärischen Flugdienst
+aus.16
+Art. 1517
 
 Weiterverwendung nach der Einstellung im militärischen Flugdienst
 oder nach dem Ausscheiden
 
-1 Die Angehörigen des militärischen Flugdienstes können nach ihrer Einstellung
+1 Angehörige des militärischen Flugdienstes können nach ihrer Einstellung (Art. 8)
 
-(Art. 8) oder nach ihrem Ausscheiden (Art. 10–14) in Funktionen weiterverwendet
-werden, zu deren Ausübung ihre Kenntnisse und Erfahrungen notwendig sind.
-Subalternoffiziere, die nach ihrem ordentlichen Ausscheiden aus dem Staffeldienst
-in Stäben eingesetzt werden, können bis zur Vollendung des 50. Altersjahres für
-höchstens 200 Tage in Ausbildungsdiensten der Formationen verwendet werden. Für
-Hauptleute und Stabsoffiziere richtet sich die Militärdienstpflicht nach der Verordnung vom 19. November 200310 über die Militärdienstpflicht (MDV).
-2 Werden
+oder nach ihrem Ausscheiden (Art. 10–14) in Funktionen weiterverwendet werden,
+zu deren Ausübung ihre Kenntnisse und Erfahrungen notwendig sind.
+2 Sie können nach ihrem ordentlichen Ausscheiden aus dem militärischen Flugdienst
 
-Subalternoffiziere nicht mehr in einer der Funktionen nach Absatz 1
-eingesetzt, so richtet sich ihre Militärdienstpflicht nach der MDV.
+bis zur Vollendung des 50. Altersjahres für höchstens 200 Tage in Ausbildungsdiensten der Formationen verwendet werden. Für Hauptleute und Stabsoffiziere
+richtet sich die Militärdienstpflicht nach der Verordnung vom 19. November 200318
+über die Militärdienstpflicht (MDV).
+3 Werden Angehörige des militärischen Flugdienstes nicht mehr in einer der Funk-
+
+tionen nach Absatz 1 eingesetzt, so richtet sich ihre Militärdienstpflicht nach der
+MDV.
+
+15
+16
+17
+18
+
+6
+
+Fassung gemäss Ziff. I der V vom 16. Juni 2006 (AS 2006 2401).
+Eingefügt durch Ziff. I der V vom 16. Juni 2006 (AS 2006 2401).
+Fassung gemäss Ziff. I der V vom 16. Juni 2006 (AS 2006 2401).
+SR 512.21
+
+Militärflugdienstverordnung
+
+512.271
 
 6. Abschnitt:
 Benützung von schweizerischen Zivilluftfahrzeugen und ausländischen
 Luftfahrzeugen
-Art. 1611
+Art. 1619
 Die Benützung von schweizerischen Zivilluftfahrzeugen und ausländischen Luftfahrzeugen im Zusammenhang mit dem militärischen Flugdienst wird vom VBS
 geregelt.
 
@@ -413,19 +457,6 @@ Entschädigung bei Einstellung und Herabsetzung
 Das VBS regelt die Entschädigung bei Einstellung im militärischen Flugdienst und
 die Herabsetzung der Entschädigung.
 
-10
-11
-
-6
-
-SR 512.21
-Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 5043).
-
-Militärflugdienstverordnung
-
-512.271
-
 8. Abschnitt: Versicherungspflicht
 Art. 19
 1 Die Milizangehörigen des Flug- und Fallschirmsprungdienstes müssen für Flug-
@@ -441,9 +472,20 @@ tungen nach BPG.
 4 Für die Berufsangehörigen des Flug- und Fallschirmsprungdienstes und die Test-
 
 piloten der armasuisse ist der Abschluss der Versicherung freiwillig.
+19
+
+Fassung gemäss Ziff. I der V vom 10. Nov. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 5043).
+
+7
+
+512.271
+
+Ausbildung
+
 5 Wer Anspruch auf eine Entschädigung nach Artikel 17 oder auf eine Sonderzulage
 
-nach Artikel 48 der Bundespersonalverordnung vom 3. Juli 200112 hat, muss die
+nach Artikel 48 der Bundespersonalverordnung vom 3. Juli 200120 hat, muss die
 Versicherungsprämien selber tragen. In den übrigen Fällen übernimmt der Bund die
 Versicherungsprämien.
 
@@ -457,7 +499,7 @@ Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 9. Mai 200313 über den militärischen Flugdienst (MFV) wird
+Die Verordnung vom 9. Mai 200321 über den militärischen Flugdienst (MFV) wird
 aufgehoben.
 Art. 22
 
@@ -465,26 +507,23 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-12
-13
+20
+21
+
+8
 
 SR 172.220.111.3
 [AS 2003 1302]
 
-7
-
 512.271
 
-Ausbildung
+Militärflugdienstverordnung
 
 Anhang
 (Art. 17)
 
 Flug- und Fallschirmsprungentschädigung
 Die Entschädigungen für die Milizangehörigen des militärischen Flug- und Fallschirmsprungdienstes (Art. 5) beträgt jährlich:
-
-8
-
 a.
 
 in der Kategorie A:
@@ -502,3 +541,11 @@ c.
 in der Kategorie C:
 
 5 100 Franken;
+
+9
+
+512.271
+
+10
+
+Ausbildung

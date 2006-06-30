@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/682"
 title: "Ordonnance du 19 novembre 2003 sur le service de vol militaire (OSV)"
 short: "OSV"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/682/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-682-20050101-fr-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/682/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-682-20060701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le service de vol militaire
 512.271
 
 (OSV)
-du 19 novembre 2003 (Etat le 21 décembre 2004)
+du 19 novembre 2003 (Etat le 27 juin 2006)
 
 Le Conseil fédéral suisse,
 vu les art. 41, al. 3, 42, al. 2, let. b, 54, 55, al. 3, 56, al. 3, 57, 58 et 150, al. 1, de la
@@ -62,10 +62,6 @@ c.
 
 les opérateurs de carrière des systèmes Forward-Looking Infrared (opérateurs FLIR de carrière);
 
-d.
-
-les photographes de bord de carrière;
-
 RO 2003 4711
 1
 RS 510.10
@@ -79,6 +75,10 @@ RS 510.30
 512.271
 
 Instruction
+
+d.
+
+les photographes de bord de carrière;
 
 e.
 
@@ -124,16 +124,6 @@ Remise du brevet et nomination
 Le DDPS réglemente la remise du brevet aux membres du service de vol militaire et
 la nomination des pilotes militaires de carrière.
 
-Section 3
-Art. 5
-
-Membres de la milice
-Classification
-
-1 Les membres de milice du service de vol et de saut en parachute sont classés dans
-
-les catégories suivantes:
-
 4
 
 2
@@ -145,29 +135,44 @@ Introduite par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv.
 
 Service de vol militaire
 
+Section 3
+
+Membres de la milice
+
+Art. 5
+
+Classification
+
+1 Les membres de milice du service de vol et de saut en parachute sont classés dans
+
+les catégories suivantes:
 a.
 
 catégorie A:
 
 1. pilotes militaires de milice qui pilotent des avions de
-combat et dont il est exigé de hautes performances de vol;
-2. pilotes d’hélicoptère de milice;
-3.5pilotes militaires de milice qui exécutent des vols de
-transport;
+combat et dont il est exigé de hautes performances de vol,
+2. pilotes d’hélicoptère de milice,
+3.5 pilotes militaires de milice qui exécutent des vols
+de transport jusqu’à l’âge de 45 ans,
+4.6 pilotes militaires de milice qui volent professionnellement dans des aéronefs d’Etat et qui ne sont pas
+incorporés dans une escadrille d’aviation;
 
-b.
+b.7 catégorie B:
 
-catégorie B:
-
-1.6pilotes militaires de milice qui exécutent des vols de
-pointage ou des tâches spéciales;
+1. pilotes militaires de milice qui exécutent des vols
+de transport dès l’âge de 46 ans,
+2. pilotes militaires de milice qui appartiennent à l’escadrille
+de vol de pointage, d’instruction ou aux instruments ou
+qui exécutent des tâches spéciales,
+3. opérateurs de bord de milice,
 2. opérateurs de bord de milice;
 
 c.
 
-catégorie C:
-
 éclaireurs parachutistes de milice.
+
+catégorie C:
 
 2 Au sujet de la classification, les Forces aériennes décident au cas par cas.
 
@@ -180,9 +185,18 @@ Services d’instruction spéciaux
 d’entraînement pour maintenir et améliorer leur aptitude à l’engagement.
 2 Sont en outre convoqués chaque année à un entraînement individuel:
 
-a.
+a.8 1.
+2.
 
-les pilotes militaires de milice: 12 jours au plus;
+5
+6
+7
+8
+
+les pilotes militaires de milice qui volent professionnellement dans des
+aéronefs d’Etat et qui ne sont pas incorporés dans une escadrille
+d’aviation: 45 jours au plus,
+tous les autres pilotes militaires de milice: 12 jours au plus;
 
 b.
 
@@ -192,13 +206,29 @@ c.
 
 les éclaireurs parachutistes de milice: 12 jours au plus;
 
-d.
+Introduit par le ch. I de l’O du 10 nov. 2004 (RO 2004 5043). Nouvelle teneur selon
+le ch. I de l'O du 16 juin 2006 (RO 2006 2401).
+Introduit par le ch. I de l'O du 16 juin 2006 (RO 2006 2401).
+Nouvelle teneur selon le ch. I de l'O du 16 juin 2006 (RO 2006 2401).
+Nouvelle teneur selon le ch. I de l'O du 16 juin 2006 (RO 2006 2401).
 
-les opérateurs de drone de milice: 12 jours au plus.
+3
 
-3 Les pilotes militaires de milice accomplissent chaque année 33 jours de service
+512.271
+d.9 1.
+2.
 
-d’instruction au plus lors des services de perfectionnement de la troupe.
+Instruction
+
+les opérateurs de drone de milice qui volent professionnellement dans
+des aéronefs d’Etat et qui ne sont pas incorporés dans une escadrille de
+drone: 45 jours au plus,
+tous les autres opérateurs de drone de milice: 12 jours au plus.
+
+3 Les pilotes militaires de milice, les éclaireurs parachutistes de milice et les opéra-
+
+teurs de drone de milice accomplissent chaque année 33 jours de service
+d’instruction au plus lors des services de perfectionnement de la troupe.10
 
 Section 4
 
@@ -214,20 +244,6 @@ le service de vol, de saut en parachute ou de vol de drone.
 fois lors de l’admission. Les aptitudes physiques sont contrôlées régulièrement par la
 suite et sont attestées par l’IMA dans un certificat médical d’aptitude.
 
-5
-6
-
-Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 5043).
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 5043).
-
-3
-
-512.271
-
-Instruction
-
 Section 5
 Suspension du service de vol militaire et réadmission; libération
 Art. 8
@@ -237,6 +253,13 @@ Suspension
 1 Les membres du service de vol militaire sont suspendus du service de vol, provi-
 
 soirement ou définitivement:
+
+9
+10
+11
+
+4
+
 a.
 
 lorsqu’ils ne sont plus aptes du point de vue médical;
@@ -253,14 +276,22 @@ lorsque leur fonction n’est plus nécessaire sur le plan militaire;
 d.
 
 lorsqu’ils ont reçu un congé pour l’étranger conformément à l’art. 48 de
-l’ordonnance du 7 décembre 1998 sur les contrôles militaires7 ou lorsque, en
-cas de séjour à l’étranger de moins de six mois, ils ne peuvent pas exécuter
-les entraînements exigés;
+l’ordonnance du 7 décembre 1998 sur les contrôles militaires11 ou lorsque,
+en cas de séjour à l’étranger de moins de six mois, ils ne peuvent pas exécuter les entraînements exigés;
 
 e.
 
 lorsqu’en qualité d’officier, ils sont désignés comme militaires non incorporés à des formations, conformément à l’art. 60 LAAM, à l’exception des
 pilotes militaires de carrière;
+
+Nouvelle teneur selon le ch. I de l'O du 16 juin 2006 (RO 2006 2401).
+Nouvelle teneur selon le ch. I de l'O du 16 juin 2006 (RO 2006 2401).
+[RO 1999 941 2903 art. 121 ch. 1, 2001 190 ch. I art. 121 ch. 1. RO 2004 5299 art. 43].
+Voir actuellement l'O du 10 déc. 2004 (RS 511.22).
+
+Service de vol militaire
+
+512.271
 
 f.
 
@@ -291,25 +322,14 @@ Compétence et réadmission
 
 Le DDPS réglemente les compétences de suspension du service de vol militaire et la
 réadmission.
-
-7
-
-4
-
-RS 511.22
-
-Service de vol militaire
-
 Art. 10
 
-512.271
-
 Libération du service de vol pour les pilotes militaires de carrière
-et les pilotes de transport civils8
+et les pilotes de transport civils12
 
 1 Les pilotes militaires de carrière et les pilotes de transport civils sont maintenus
 
-dans le service de vol jusqu’à la résiliation de leurs rapports de travail.9
+dans le service de vol jusqu’à la résiliation de leurs rapports de travail.13
 2 Les pilotes d’avions de combat monoplaces et les premiers pilotes d’avions de
 
 combat biplaces et d’avions-école à réaction quittent le service de vol (avions à
@@ -318,19 +338,38 @@ réaction) à 55 ans.
 limite d’âge, en particulier lorsque la fonction de commandement d’un pilote et la
 disponibilité pour l’engagement des Forces aériennes le requièrent.
 
-Art. 11
+Art. 1114
 
 Libération du service de vol pour les pilotes militaires de milice
 
-1 Les pilotes militaires de milice quittent le service de vol au plus tard à la fin de
+1 Les pilotes militaires de milice qui volent professionnellement dans des aéronefs
 
-l’année civile durant laquelle ils atteignent l’âge de 50 ans. Le DDPS peut abaisser
-cette limite pour les différentes fonctions au vu de la surcharge particulière au sein
-du service de vol ou pour réorienter leur carrière.
-2 Les pilotes d’essai d’armasuisse sont maintenus dans le service de vol militaire
+d’Etat et qui ne sont pas incorporés dans une escadrille d’aviation, sont maintenus
+dans le service de vol militaire jusqu’à la résiliation de leurs rapports de travail.
+2 Tous les autres pilotes militaires de milice quittent le service de vol au plus tard à
+
+la fin de l’année civile durant laquelle ils atteignent l’âge de 50 ans. Le DDPS peut
+abaisser cette limite pour les différentes fonctions au vu de la surcharge particulière
+au sein du service de vol ou pour réorienter leur carrière.
+3 Les pilotes d’essai d’armasuisse sont maintenus dans le service de vol militaire
 
 jusqu’à la résiliation de leurs rapports de travail.
+12
+13
+14
+
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5043).
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5043).
+Nouvelle teneur selon le ch. I de l'O du 16 juin 2006 (RO 2006 2401).
+
+5
+
+512.271
 Art. 12
+
+Instruction
 
 Libération du service de vol pour les opérateurs de bord,
 les opérateurs FLIR de carrière et les photographes de bord
@@ -355,49 +394,57 @@ la résiliation de leurs rapports de travail.
 2 Les éclaireurs parachutistes de milice quittent le service de saut en parachute au
 
 plus tard à la fin de l’année civile durant laquelle ils atteignent l’âge de 42 ans.
-
-8
-9
-
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 5043).
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 5043).
-
-5
-
-512.271
 Art. 14
-
-Instruction
 
 Libération du service de vol pour les opérateurs de drone
 
 1 Les opérateurs de drone de carrière sont maintenus dans le service de vol militaire
 
 jusqu’à la résiliation de leurs rapports de travail.
-2 Les opérateurs de drone de milice quittent le service de vol militaire au plus tard à
+2 Les opérateurs de drone de milice qui volent professionnellement dans des aéro-
 
-la fin de l’année civile durant laquelle ils atteignent l’âge de 50 ans.
-Art. 15
+nefs d’Etat et qui ne sont pas incorporés dans une escadrille de drones, sont maintenus dans le service de vol militaire jusqu’à la résiliation de leurs rapports de travail.15
+3 Tous les autres opérateurs de drone de milice quittent le service de vol militaire au
+
+plus tard à la fin de l’année civile durant laquelle ils atteignent l’âge de 50 ans.16
+Art. 1517
 
 Affectation après la suspension ou la libération du service
 de vol militaire
 
 1 Après leur suspension (art. 8) ou leur libération du service de vol (art. 10 à 14), les
+
 membres du service de vol militaire peuvent se voir attribuer des fonctions pour
-l’exercice desquelles leurs connaissances et leur expérience sont nécessaires. Les
-officiers subalternes qui sont engagés dans les états-majors après leur libération
-réglementaire du service d’escadrille peuvent, jusqu’à l’âge de 50 ans, accomplir
-200 jours au plus pour les services d’instruction des formations. Les obligations de
-service des capitaines et des officiers supérieurs sont fixées par l’ordonnance du
-19 novembre 2003 concernant les obligations militaires (OOMi)10.
-2 Si les officiers subalternes n’exercent plus l’une des fonctions visée à l’al. 1, leurs
-obligations de service sont réglées par l’OOMi.
+l’exercice desquelles leurs connaissances et leur expérience sont nécessaires.
+2 Ils peuvent, après leur libération réglementaire du service de vol militaire, jusqu’à
+
+l’âge de 50 ans, accomplir 200 jours au plus dans les services d’instruction des formations. Les obligations de service des capitaines et des officiers supérieurs sont
+fixées par l’ordonnance du 19 novembre 2003 concernant les obligations militaires
+(OOMi)18.
+
+15
+16
+17
+18
+
+6
+
+Nouvelle teneur selon le ch. I de l'O du 16 juin 2006 (RO 2006 2401).
+Introduit par le ch. I de l'O du 16 juin 2006 (RO 2006 2401).
+Nouvelle teneur selon le ch. I de l'O du 16 juin 2006 (RO 2006 2401).
+RS 512.21
+
+Service de vol militaire
+
+512.271
+
+3 Si les membres du service de vol militaire n’exercent plus l’une des fonctions
+
+visées à l’al. 1, leurs obligations de service sont réglées par l’OOMi.
 
 Section 6
 Utilisation d’aéronefs civils suisses et d’aéronefs étrangers
-Art. 1611
+Art. 1619
 Le DDPS réglemente l’utilisation d’aéronefs civils suisses et d’aéronefs étrangers
 lors du service de vol militaire.
 
@@ -416,20 +463,7 @@ service. Ils y ont droit à partir du mois où ils commencent leur service d’i
 2 Les pilotes d’essai d’armasuisse n’ont pas droit à l’indemnité.
 3 Les indemnités sont fixées dans l’appendice.
 
-10
-11
-
-6
-
-RS 512.21
-Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 5043).
-
-Service de vol militaire
-
 Art. 18
-
-512.271
 
 Indemnité en cas de suspension et sa réduction
 
@@ -453,12 +487,24 @@ passagers sont assurées par les Forces aériennes pour les mêmes montants.
 3 L’assurance est un complément aux prestations de l’assurance militaire ou à celles
 
 prévues par la LPers.
+
+19
+
+Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 5043).
+
+7
+
+512.271
+
+Instruction
+
 4 L’assurance est facultative pour les membres de carrière du service de vol et de
 
 saut en parachute et les pilotes d’essai d’armasuisse.
 5 Quiconque a droit à l’indemnité prévue à l’art. 17 ou à une allocation spéciale
 
-selon l’art. 48 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération12 doit payer lui-même les primes d’assurance. Dans les autres cas, la Confédération prend les primes d’assurance à sa charge.
+selon l’art. 48 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération20 doit payer lui-même les primes d’assurance. Dans les autres cas, la Confédération prend les primes d’assurance à sa charge.
 
 Section 9
 
@@ -473,24 +519,24 @@ Art. 21
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 9 mai 2003 sur le service de vol militaire (OSV)13 est abrogée.
+L’ordonnance du 9 mai 2003 sur le service de vol militaire (OSV)21 est abrogée.
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-12
-13
+20
+21
+
+8
 
 RS 172.220.111.3
 [RO 2003 1302]
 
-7
-
 512.271
 
-Instruction
+Service de vol militaire
 
 Appendice
 (art. 17)
@@ -498,9 +544,6 @@ Appendice
 Indemnités de vol et de saut en parachute
 L’indemnité versée aux membres de milice du service de vol et de saut en parachute
 militaire (art. 5) s’élève annuellement à:
-
-8
-
 a.
 
 pour la catégorie A:
@@ -518,3 +561,11 @@ c.
 pour la catégorie C:
 
 5 100 francs.
+
+9
+
+512.271
+
+10
+
+Instruction
