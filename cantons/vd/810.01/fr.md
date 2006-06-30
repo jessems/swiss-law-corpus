@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.01"
 title: "LOI sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/111445/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/111449/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20738"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ LOI
 sur la planification et le financement des établissements
 sanitaires d'intérêt public et des réseaux de soins
 (LPFES)
-du 5 décembre 1978 (état: 01.04.2004)
+du 5 décembre 1978 (état: 01.07.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -148,7 +148,7 @@ accepter, pour l'hébergement ou pour l'hospitalisation en division commune, tou
 se soumettre à la présente loi et aux règlements relevant de la planification cantonale et du financement, notamment à leurs exigences en matière de constitution de réseaux de soins, de restructuration de l'offre
 hospitalière et d'hébergement, et de qualité.
 recourir à un prestataire de services informatiques agréé par le Département de la santé et de l'action sociale (ci-après: le département) pour la
-gestion de son système d'information B.
+gestion de son système d'information.
 2
 La reconnaissance d'intérêt public fonde le droit de l'établissement à la contribution financière de l'Etat.
 3
@@ -405,13 +405,15 @@ La Commission cantonale de politique sanitaire (ci-après: «la Commission de po
 sur l'organisation du Conseil d'Etat A.
 Art. 11
 
-Procédure de nomination 6
+Procédure de nomination 6, 11
 
 1
-Les membres de la Commission de politique sanitaire sont nommés pour quatre
-ans par le Conseil d'Etat sur proposition du département qui consulte les partenaires de l'Etat pour la désignation de leurs représentants.
 
+Les membres de la Commission de politique sanitaire sont nommés pour cinq ans
+par le Conseil d'Etat sur proposition du département qui consulte les partenaires de
+l'Etat pour la désignation de leurs représentants.
 Art. 12
+
 1
 
 Composition 6
@@ -850,7 +852,7 @@ Le Conseil d'Etat peut prévoir des exceptions au régime qui précède pour les
 cantonaux.
 Art. 27
 
-Dépenses d'exploitation A, 4
+Dépenses d'exploitation 4
 
 1
 
@@ -862,7 +864,7 @@ L'Etat participe au financement des dépenses d'exploitation résultant de l'hos
 
 Art. 28
 
-Participation de l'Etat à une Convention A
+Participation de l'Etat à une Convention
 
 1
 
@@ -882,7 +884,7 @@ L. établissements sanitaires d'intérêt public
 le budget résultant de la convention est fixé, d'une part, sur la base des
 possibilités financières de l'Etat, des caisses-maladie, de la participation
 financière éventuelle des patients et, d'autre part, sur l'évaluation des besoins des établissements sanitaires d'intérêt public.
-Règles budgétaires A
+Règles budgétaires
 
 1
 
