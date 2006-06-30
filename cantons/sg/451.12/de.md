@@ -1,256 +1,386 @@
 ---
 jurisdiction: "SG"
 number: "451.12"
-title: "Verordnung über die elektronische Datenverarbeitung für kriminalpolizeiliche Register"
+title: "Verordnung über das Informationssystem der Kantonspolizei"
 lang: "de"
-version: "1996-03-01"
-source: "https://www.lexfind.ch/tolv/77214/de"
+version: "2006-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.12/versions/66/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15485"
-format: "pdf"
+format: "lexwork"
 ---
 
 451.12
 
-Verordnung
-über die elektronische Datenverarbeitung für kriminalpolizeiliche
-Register
-vom 17. März 1987 1
-Landammann und Regierungsrat des Kantons St.Gallen
-erlassen
-gestützt auf Art. 39 des Polizeigesetzes vom 10. April 1980 2
-als Verordnung:
+Verordnung<br>über das Informationssystem der Kantonspolizei
 
-I. Allgemeine Bestimmungen
-Geltungsbereich
-Art. 1.
-1 Diese Verordnung regelt die Verwendung der elektronischen
-Datenverarbeitung zur Führung kriminalpolizeilicher Register.
-Verwendung der elektronischen Datenverarbeitung
-Art. 2.
-1 Die Kantonspolizei verwendet die elektronische Datenverarbeitung für:
-a) die Sammlung personen- und tatbestandsbezogener Daten der
-Kriminalpolizei;
-b) den Zugriff auf die Daten des gesamtschweizerischen automatisierten
-Personen- und Sachfahndungssystems (RIPOL)3;
-c) das Register abgelegter Akten.
+vom 16.05.2006 (Stand 01.07.2006)
 
-II. Datensammlung der Kriminalpolizei
-Personenbezogene Daten
-a) im allgemeinen
-Art. 3.
-1 Die Datensammlung der Kriminalpolizei enthält folgende
-personenbezogene Daten:
-a) Grunddaten;
-b) erkennungsdienstliche Daten;
-c) Haftdaten;
-d) Fahndungsdaten;
-e) Anzeigedaten.
-b) Grunddaten
-Art. 4.
-1
-Grunddaten werden über Personen gespeichert, über die
-erkennungsdienstliche Daten, Haftdaten, Fahndungsdaten und Anzeigedaten
-vorliegen.
-2 Folgende Grunddaten können gespeichert werden:
-a) Namen und Vornamen;
-b) Geburtsdatum und Geburtsort;
-c) Heimatort oder Heimatland;
-d) Geschlecht;
-e) Wohnort;
-f) Namen und Vornamen der Eltern;
-g) Zivilstand sowie Namen und Vornamen des Ehegatten;
-h) Beruf;
-i) Verbindungen;
-k) Personenhinweise.
-c) erkennungsdienstliche Daten
-Art. 5.
-1 Erkennungsdienstliche Daten sind Angaben über erkennungsdienstliche
-Unterlagen 4.
-2 Folgende erkennungsdienstliche Daten können gespeichert werden:
-a) Abnahmestelle, Abnahmedatum und Abnahmegrund;
-b) Ausweisdaten;
-c) Fotodatum und Fotonummer;
-d) Signalement und besondere Merkmale;
+Die Regierung des Kantons St.Gallen
 
-e) Hinweise auf Fingerabdrücke, Schriftproben und Spurenvergleiche.
-3 Angaben über Personen, die ausschliesslich zur Feststellung ihrer Identität
+erlässt
 
-erkennungsdienstlich behandelt wurden, werden nicht gespeichert.5
+gestützt auf Art. 39 des Polizeigesetzes vom 10. April 1980[^1]
 
-d) Haftdaten
-Art. 6.
-1
-Haftdaten sind Angaben über Personen, die verhaftet oder vorläufig
-festgenommen wurden.
-2 Folgende Haftdaten können gespeichert werden:
-a) Eintrittsdaten;
-b) Haftorte und Haftgründe;
-c) Entlassungsdaten;
-d) zuständige Stelle;
-e) Transporte;
-f) administrative Hinweise.
-e) Fahndungsdaten
-Art. 7.
-1 Fahndungsdaten sind Angaben über Personen, die zur Fahndung
-ausgeschrieben sind.
-2 Folgende Fahndungsdaten können gespeichert werden:
-a) Fahndungsauftrag und Fahndungsgrund;
-b) Fahndungshinweise;
-c) Auftraggeber;
-d) Ausschreibungsdaten und Verfalldaten.
-f) Anzeigedaten
-Art. 8.
-1
-Anzeigedaten sind Angaben über den Inhalt von Strafanzeigen der Polizei 6.
-2
-Folgende Anzeigedaten können gespeichert werden:
-a) Art des Ereignisses;
-b) Örtlichkeit und Zeit;
-c) Namen des Geschädigten;
-d) Tatvorgehen.
-3
-Nicht gespeichert werden Angaben über Strafanzeigen:
-1. die ausschliesslich wegen Verletzung der Verkehrsregeln erfolgen;
-2. gegen Kinder im Sinn des Schweizerischen Strafgesetzbuches 7;
-3. im Verfahren vor den Gemeindebehörden.
-Tatbestandsbezogene Daten
-Art. 9.
-1
-Folgende tatbestandsbezogene Daten können gespeichert werden:
-a) Art des Ereignisses;
-b) Örtlichkeit und Zeit;
-c) Geschädigter;
-d) Finder;
-e) Tatvorgehen;
-f) Spuren;
-g) Deliktsgut und Fundgut;
-h) Hinweise auf die Täterschaft;
-i) Verbindungen zu artgleichen Ereignissen;
-k) Ausschreibungen.
+als Verordnung:[^2]
 
-III. Löschung von Daten
-Personenbezogene Daten
-a) erkennungsdienstliche Daten
-Art. 10.
-1
-Erkennungsdienstliche Daten werden fünfzehn Jahre nach der Beschaffung
-gelöscht.
-2
-Wenn zu diesem Zeitpunkt noch Haftdaten, Fahndungsdaten oder
-Anzeigedaten gespeichert sind, verlängert sich die Aufbewahrungsdauer bis
-zur Löschung dieser Daten.
-3 Vorbehalten bleibt die vorzeitige Löschung, wenn erkennungsdienstliche
-Unterlagen nach Art. 36 des Polizeigesetzes8 vernichtet werden.
-b) Haftdaten
-Art. 11.
-1
-Haftdaten werden zehn Jahre nach der Entlassung der betroffenen Person
-aus dem Gefängnis oder aus der Anstalt gelöscht.
+# (1.) I. Allgemeine Bestimmungen
 
-c) Fahndungsdaten
-Art. 12.
-1 Fahndungsdaten werden drei Monate nach dem Widerruf des
-Fahndungsauftrags, spätestens mit Eintritt der Verfolgungs- oder
-Vollstreckungsverjährung gelöscht.
-d) Anzeigedaten
-Art. 13.
-1
-Anzeigedaten werden gelöscht:
-a) fünf Jahre nach der Anzeige bei Jugendlichen im Sinn des
-Schweizerischen Strafgesetzbuches9;
-b) zwanzig Jahre nach der Anzeige bei Tötungsdelikten, bei schweren Raubund Sittlichkeitsdelikten sowie bei Brandstiftungen;
-c) zehn Jahre nach der Anzeige in den übrigen Fällen.
-2 Anzeigedaten werden unverzüglich gelöscht, wenn das Strafverfahren
-endgültig eingestellt10 oder die betroffene Person freigesprochen 11 wird.12
-3
-Die Untersuchungsorgane melden der Polizei die Tatsachen, welche die
-Löschung begründen.
-Tatbestandsbezogene Daten
-Art. 14.
-1
-Tatbestandsbezogene Daten werden mit Eintritt der Verfolgungsverjährung
-gelöscht.
-2 Daten über Deliktsgut und Fundgut können solange aufbewahrt werden, als
-ein polizeiliches Interesse daran besteht.
-Löschung auf Antrag
-Art. 15.
-1
-Personenbezogene Daten werden auf Antrag der betroffenen Person vor
-Ablauf der ordentlichen Löschungsfristen gelöscht, wenn keine zureichenden
-Gründe für die weitere Aufbewahrung bestehen.
+###### Art. 1 Geltungsbereich
 
-IV. Register abgelegter Akten
-Aktennachweis
-Art. 16.
-1 Abgelegte Akten können mit elektronischer Datenverarbeitung registriert
-werden.
-2
-Das Register dient ausschliesslich dem Aktennachweis.
+<sup>1</sup> Diese Verordnung regelt das Informationssystem zur Führung polizeilicher Register.
 
-V. Datensicherung
-Zugriff
-Art. 17.
-1 Zugriff auf die Daten haben Mitarbeiter der Kantonspolizei, die sie zur
-Erfüllung ihrer Aufgaben benötigen.
-Massnahmen
-Art. 18.
-1
-Das Polizeikommando sichert die Daten durch:
-a) Regelung der Zugriffs- und Eingabeberechtigung;
-b) Schutz der Räume, in denen sich Datenstationen befinden, gegen den
-Zutritt Unbefugter;
-c) technische Massnahmen zum Schutz der Daten gegen unbefugte
-Kenntnisnahme, Bearbeitung und Entwendung.
+###### Art. 2 Verwendung des Informationssystems
 
-VI. Auskunfts-, Berichtigungs- und Löschungsverfahren
-Zuständigkeit
-Art. 19.
-1
-Die Kantonspolizei 13 entscheidet über Auskunfts-, Berichtigungs- und
-Löschungsbegehren.
-Ausweis
-Art. 20.
-1
-Wer ein Auskunftsbegehren stellt, hat sich über seine Identität auszuweisen.
-Gegendarstellung
-Art. 21.
-1
-Die Kantonspolizei hat die Richtigkeit der Daten zu beweisen, wenn die
+<sup>1</sup> Die Kantonspolizei verwendet das Informationssystem für:
 
-betroffene Person die Unrichtigkeit behauptet.
-2
-Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten
-bewiesen werden, so ist auf Verlangen der betroffenen Person eine
-Gegendarstellung in die Datensammlung aufzunehmen.
+- a) die Sammlung der zur Erfüllung ihrer Aufgaben notwendigen Daten;
+- b) den Zugriff auf Daten der Applikationen von Gemeinden, des Kantons und des Bundes, soweit dafür eine Rechtsgrundlage besteht;
+- c) Verwaltung und Archivierung der Akten;
+- d) die Verarbeitung der Hotelmeldeschein-Daten.
 
-Gebühren
-Art. 22.
-1 Auskunft, Berichtigung und Löschung erfolgen kostenlos.
-2
-Eine Gebühr kann verlangt werden, wenn:
-a) das Berichtigungs- oder das Löschungsbegehren abgewiesen wird;
-b) die betroffene Person während der letzten zwölf Monate schon die gleiche
-Auskunft erhalten hat.
+# (2.) II. Datensammung der Kantonspolizei
 
-VII. Schlussbestimmung
-Vollzugsbeginn
-Art. 23.
-1
-Diese Verordnung wird ab 1. Mai 1987 angewendet.
+###### Art. 3 Daten a) im Allgemeinen
 
-1 In Vollzug ab 1. Mai 1987. Geändert durch Art. 34 DSV vom 24. Oktober
-1995, nGS 30-107 (sGS 142.11); Abschnitt II Ziff. 21 des VII. Nachtrags zur
-EDBO-MS vom 15. Januar 1996, nGS 31-31 (sGS 143.4).
-2 sGS 451.1.
-3 Vgl. eidgV über das automatisierte Fahndungssystem (RIPOLVerordnung) vom 19. Juni 1995, SR 172.213.61.
-4 Art. 33 ff. PG, sGS 451.1.
-5 Vgl. Art. 34 lit. c und e PG, sGS 451.1; eidg Asylverordnung über
-Verfahrensfragen (Asylverordnung 1) vom 11. August 1999, SR 142.311.
-6 Vgl. Art. 50 StP; sGS 962.1.
-7 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
-8 sGS 451.1.
-9 Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
-10 Art. 44 StP, sGS 962.1.
-11 Art. 124 Abs. 2 StP, sGS 962.1.
-12 Geändert durch DSV.
-13 Geändert durch VII. Nachtrag zur EDBO-MS.
+<sup>1</sup> Die Datensammlung der Kantonspolizei umfasst:
+
+- a) Grunddaten;
+- b) erkennungsdienstliche Daten;
+- c) Haftdaten;
+- d) Fahndungsdaten;
+- e) tatbestandsbezogene Daten;
+- f) Asservatsdaten;
+- g) Waffendaten;
+- h) Unfalldaten;
+- i) Journaldaten;
+- j) Daten abgelegter Akten.
+
+###### Art. 4 b) Grunddaten
+
+<sup>1</sup> Grunddaten werden über natürliche Personen gespeichert, über die erkennungsdienstliche Daten, Haftdaten, Fahndungsdaten, tatbestandsbezogene Daten, Waffendaten, Unfalldaten oder archivierte Akten vorliegen.
+
+<sup>2</sup> Es können gespeichert werden:
+
+- a) Namen und Vornamen;
+- b) Geburtsdatum und Geburtsort;
+- c) Heimatort und Heimatland;
+- d) Geschlecht;
+- e) Wohnort;
+- f) Namen und Vornamen der Eltern;
+- g) Zivilstand sowie Namen und Vornamen der Ehegattin oder des Ehegatten oder der eingetragenen Partnerin oder des eingetragenen Partners;
+- h) Beruf;
+- i) Beteiligungsart;
+- j) Personenhinweise;
+- k) Aufenthaltsstatus bei tatverdächtigen Personen ausländischer Staatsangehörigkeit.
+
+<sup>3</sup> Über juristische Personen können folgende Grunddaten gespeichert werden:
+
+- 1. Firma;
+- 2. Branche;
+- 3. Adresse;
+- 4. Beteiligungsart.
+
+###### Art. 5 c) erkennungsdienstliche Daten
+
+<sup>1</sup> Erkennungsdienstliche Daten sind Angaben über erkennungsdienstliche Unterlagen.[^3]
+
+<sup>2</sup> Es können gespeichert werden:
+
+- a) Abnahmestelle, Abnahmedatum und Abnahmegrund;
+- b) Ausweisdaten;
+- c) Audio- und Videodaten;
+- d) Signalement und besondere Merkmale;
+- e) Hinweise auf Fingerabdrücke, Schriftproben und Spurenvergleiche;
+- f) administrative Angaben im Zusammenhang mit einem DNA-Profil.[^4]
+
+###### Art. 6 d) Haftdaten
+
+<sup>1</sup> Haftdaten sind Angaben über Personen, die verhaftet oder vorläufig festgenommen wurden.
+
+<sup>2</sup> Es können gespeichert werden:
+
+- a) Eintrittsdaten;
+- b) Haftorte und Haftgründe;
+- c) Entlassungsdaten;
+- d) zuständige Stelle;
+- e) Transporte;
+- f) administrative Hinweise.
+
+###### Art. 7 e) Fahndungsdaten
+
+<sup>1</sup> Fahndungsdaten sind Angaben über Personen, die zur Fahndung ausgeschrieben sind.
+
+<sup>2</sup> Es können gespeichert werden:
+
+- a) Fahndungsauftrag und Fahndungsgrund;
+- b) Fahndungshinweise;
+- c) Auftraggeberin oder Auftraggeber;
+- d) Ausschreibungsdaten und Verfalldaten.
+
+###### Art. 8 f) tatbestandsbezogene Daten
+
+<sup>1</sup> Tatbestandsbezogene Daten sind Angaben über polizeirelevante Ereignisse.
+
+<sup>2</sup> Es können gespeichert werden:
+
+- a) Art des Ereignisses;
+- b) Örtlichkeit und Zeit;
+- c) Grunddaten der beteiligten Personen samt Art der Beteiligung;
+- d) Tatvorgehen und Tatmittel;
+- e) kriminaltechnische Daten;
+- f) Audio- und Videodaten;
+- g) Schädigungsgrad der verletzten Person;
+- h) Deliktsgut und Fundgut;
+- i) Hinweise auf tatverdächtige Personen sowie deren Art der Beteiligung;
+- j) Verbindungen zu artgleichen Ereignissen;
+- k) Ausschreibungen.
+
+<sup>3</sup> Angaben über Strafanzeigen, die ausschliesslich wegen Übertretung im Strassenverkehr erfolgen, und über gemeindepolizeiliche Ermittlungen werden nicht gespeichert. Angaben betreffend Übertretung wegen Fahrens in angetrunkenem Zustand werden gespeichert.
+
+###### Art. 9 g) Asservatsdaten
+
+<sup>1</sup> Als Asservatsdaten können Angaben über Sachen und Spuren sowie die dazugehörenden administrativen Hinweise gespeichert werden.
+
+###### Art. 10 h) Waffendaten
+
+<sup>1</sup> Waffendaten sind Angaben über waffentechnische Spezifikationen und Waffenbewilligungen.[^5]
+
+<sup>2</sup> Es können gespeichert werden:
+
+- a) waffentechnische Angaben;
+- b) Herkunft und Lieferantin oder Lieferant der Waffe;
+- c) Angaben zur Sicherstellung der Waffe;
+- d) Waffenerwerberin oder Waffenerwerber und Waffenbesitzerin oder Waffenbesitzer;
+- e) Inhaberin oder Inhaber der Waffenbewilligung;
+- f) administrative Hinweise.
+
+###### Art. 11 i) Unfalldaten
+
+<sup>1</sup> Unfalldaten sind Angaben über Unfälle im Strassenverkehr.
+
+<sup>2</sup> Es können gespeichert werden:
+
+- a) Angaben zum Unfall oder Ereignis;
+- b) Örtlichkeit und Zeit;
+- c) beteiligte Personen samt Art der Beteiligung;
+- d) Schädigungsgrad der verletzten Personen;
+- e) Fahrzeughalterin oder Fahrzeughalter und Fahrzeuglenkerin oder Fahrzeuglenker;
+- f) fahrzeugtechnische Angaben;
+- g) Spuren;
+- h) Audio- und Videodaten.
+
+###### Art. 12 j) Journaldaten
+
+<sup>1</sup> Im Journal werden Angaben über dienststellenbezogene Ereignisse und Anzeigen gespeichert.
+
+<sup>2</sup> Es können gespeichert werden:
+
+- a) Person, welche die Meldung oder Anzeige erstattet hat;
+- b) Art des Ereignisses;
+- c) Örtlichkeit und Zeit;
+- d) beteiligte Personen samt Art der Beteiligung;
+- e) Tatvorgehen;
+- f) Deliktsgut und Fundgut;
+- g) Hinweise auf Spuren;
+- h) beteiligte Fahrzeuge.
+
+###### Art. 13 k) abgelegte Akten
+
+<sup>1</sup> Abgelegte Akten können elektronisch registriert, verwaltet und ausgewertet werden.
+
+# (3.) III. Löschung von Daten
+
+###### Art. 14 Grunddaten
+
+<sup>1</sup> Grunddaten werden spätestens nach sechs Monaten gelöscht, nachdem keine Verbindung zu anderen Daten mehr vorliegt.
+
+###### Art. 15 Erkennungsdienstliche Daten
+
+<sup>1</sup> Erkennungsdienstliche Daten werden fünfzehn Jahre nach der Beschaffung gelöscht.
+
+<sup>2</sup> Wenn zu diesem Zeitpunkt noch Haftdaten, Fahndungsdaten oder tatbestandsbezogene Daten gespeichert sind, verlängert sich die Aufbewahrungsdauer bis zur Löschung dieser Daten.
+
+<sup>3</sup> Vorbehalten bleibt die vorzeitige Löschung, wenn:
+
+- a) erkennungsdienstliche Unterlagen nach Art. 36 des Polizeigesetzes vom 10. April 1980[^6] vernichtet werden;
+- b) es das Bundesrecht vorschreibt.[^7]
+
+<sup>4</sup> Angaben über Personen, die ausschliesslich zur Feststellung ihrer Identität erkennungsdienstlich behandelt wurden, werden nach der Identitätsfeststellung gelöscht.
+
+###### Art. 16 Haftdaten
+
+<sup>1</sup> Haftdaten werden zehn Jahre nach der Entlassung der betroffenen Person aus dem Gefängnis oder aus der Anstalt gelöscht.
+
+###### Art. 17 Fahndungsdaten
+
+<sup>1</sup> Fahndungsdaten werden innert drei Monaten nach dem Widerruf des Fahndungsauftrags, spätestens mit Eintritt der Verfolgungs- oder Vollstreckungsverjährung, gelöscht.
+
+###### Art. 18 Tatbestandsbezogene Daten a) geklärte Delikte
+
+<sup>1</sup> Tatbestandsbezogene Daten über geklärte Delikte werden spätestens nach Ablauf der Vollstreckungsverjährung gelöscht.
+
+<sup>2</sup> Tatbestandsbezogene Daten werden nach Eintritt der Rechtskraft gelöscht, wenn das Strafverfahren definitiv eingestellt oder die betroffene Person freigesprochen wird.
+
+<sup>3</sup> Die Untersuchungsorgane melden der Polizei die Tatsachen, welche die Löschung begründen, in der Regel durch Zustellung einer Kopie des Verfügungsdispositivs.
+
+###### Art. 19 b) ungeklärte Delikte
+
+<sup>1</sup> Tatbestandsbezogene Daten über ungeklärte Delikte werden mit Eintritt der Verfolgungsverjährung gelöscht.
+
+<sup>2</sup> Daten über Delikts- und Fundgut können solange aufbewahrt werden, als ein polizeiliches Interesse daran besteht.
+
+###### Art. 20 Asservatsdaten
+
+<sup>1</sup> Fallbezogene Asservatsdaten werden gelöscht, wenn:
+
+- a) die dazugehörenden Falldaten gelöscht werden;
+- b) es die untersuchende Stelle verfügt;
+- c) es das Bundesrecht[^8] vorschreibt.
+
+<sup>2</sup> Nicht fallbezogene Asservatsdaten werden zehn Jahre nach der Erhebung gelöscht, wenn nicht ein überwiegendes polizeiliches Interesse an einer weiteren Aufbewahrung besteht.
+
+###### Art. 21 Waffendaten
+
+<sup>1</sup> Waffendaten werden gelöscht, wenn kein polizeiliches Interesse mehr daran besteht.
+
+<sup>2</sup> Angaben über Waffenbewilligungen werden nach Ablauf der Gültigkeitsdauer der Bewilligung gelöscht.
+
+###### Art. 22 Unfalldaten
+
+<sup>1</sup> Daten über Strassenverkehrsunfälle mit Todesfolge werden spätestens fünfzehn Jahre nach dem Unfall gelöscht.
+
+<sup>2</sup> Andere Unfalldaten werden spätestens nach zehn Jahren gelöscht.
+
+###### Art. 23 Journaldaten
+
+<sup>1</sup> Journaldaten werden spätestens zehn Jahre nach der Erfassung gelöscht.
+
+###### Art. 24 Aktenverwaltung
+
+<sup>1</sup> Daten im Register der abgelegten Akten werden mit Ablauf der Aktenlauffrist nach Art. 28 dieses Erlasses gelöscht.
+
+###### Art. 25 Löschung vor Ablauf der Frist
+
+<sup>1</sup> Personendaten und Dokumente werden vor Ablauf der ordentlichen Löschungsfristen gelöscht, wenn keine überwiegenden Interessen für die weitere Aufbewahrung mehr bestehen.
+
+# (4.) IV. Archivierte Akten
+
+###### Art. 26 Allgemeines
+
+<sup>1</sup> Akten werden in Papierform oder elektronisch archiviert.
+
+###### Art. 27 Aktenvernichtung
+
+<sup>1</sup> Die Aktenvernichtung erfolgt nach Ablauf der jeweiligen Aktenlauffrist.
+
+###### Art. 28 Aktenlauffristen
+
+<sup>1</sup> Akten von ungeklärten Delikten werden spätestens nach Eintritt der Verfolgungsverjährung vernichtet, wenn kein überwiegendes Interesse an der weiteren Aufbewahrung besteht.
+
+<sup>2</sup> Andere tatbestandsbezogene Akten werden vernichtet, wenn für eine weitere Aufbewahrung kein polizeiliches Interesse mehr besteht.
+
+<sup>3</sup> Akten von geklärten Delikten werden spätestens nach Ablauf der Vollstreckungsverjährung vernichtet. Liegt kein Delikt vor oder wird keine tatverdächtige Person aufgeführt, beträgt die Aktenlauffrist:
+
+- a) bei Ereignissen mit Todesfolge 20 Jahre nach dem Ereignis;
+- b) bei Brand-, Freizeit-, Strassenverkehrs- und Arbeitsunfällen ohne Todesfolge 15 Jahre nach dem Ereignis;
+- c) in den übrigen Fällen zehn Jahre nach dem Ereignis.
+
+<sup>4</sup> Wird das Strafverfahren definitiv eingestellt oder die betroffene Person freigesprochen, werden die Akten nach Eingang der entsprechenden Meldung der Untersuchungsbehörde vernichtet.
+
+# (5.) V. Hotelkontrolle
+
+###### Art. 29 Hotelmeldescheine
+
+<sup>1</sup> Hotelmeldescheine[^9] enthalten Angaben über Beherbergerinnen oder Beherberger, die gewerbsmässig Übernachtungsmöglichkeiten anbieten, und von übernachtenden Gästen.
+
+<sup>2</sup> Es können gespeichert werden:
+
+- a) Namen und Vornamen;
+- b) Geburtsdatum und Staatsangehörigkeit;
+- c) Ausweisdaten;
+- d) Ankunfts- und Abreisedatum des Gastes;
+- e) Name der Beherbergerin oder des Beherbergers und Adresse.
+
+<sup>3</sup> Spätestens nach fünf Jahren werden die Hotelmeldedaten gelöscht und die Meldescheine vernichtet.
+
+<sup>4</sup> Das Register dient ausschliesslich der Fahndung nach Personen.
+
+# (6.) VI. Datensicherung
+
+###### Art. 30 Zugriff
+
+<sup>1</sup> Die Mitarbeitenden der Kantonspolizei und der Stadtpolizei St.Gallen haben auf diejenigen Daten Zugriff, die sie zur Erfüllung ihrer Aufgaben benötigen.
+
+###### Art. 31 Massnahmen
+
+<sup>1</sup> Das Polizeikommando und die zugriffsberechtigten Polizeistellen sichern die Daten durch:
+
+- a) Regelung der Zugriffs- und Eingabeberechtigung durch Festlegung der Mutationsberechtigungen, Protokollierung und Kontrolle von Zugriffen über Log-Files;
+- b) Schutz der Räume, in denen sich Datenbestände befinden, gegen den Zutritt Unbefugter;
+- c) technische Massnahmen zum Schutz der Daten gegen unbefugte Kenntnisnahme, Bearbeitung und Entwendung.
+
+# (7.) VII. Auskunfts-, Berichtigungs- und Löschungsverfahren
+
+###### Art. 32 Zuständigkeit
+
+<sup>1</sup> Die Kantonspolizei entscheidet über Auskunfts-, Berichtigungs- und Löschungsbegehren. Vorbehalten bleibt die Zuständigkeit der Organe der Strafrechtspflege nach dem Strafprozessgesetz vom 1. Juli 1999.[^10]
+
+<sup>2</sup> Sie kann auf Gesuch Einsicht in bei ihr vorhandene Akten gewähren, wenn das Strafverfahren im Ausland geführt wird.
+
+###### Art. 33 Ausweis
+
+<sup>1</sup> Wer ein Auskunftsbegehren stellt, weist sich über seine Identität aus.
+
+###### Art. 34 Gegendarstellung
+
+<sup>1</sup> Die Kantonspolizei hat die Richtigkeit der Daten zu beweisen, wenn die betroffene Person die Unrichtigkeit behauptet.
+
+<sup>2</sup> Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten bewiesen werden, ist auf Verlangen der betroffenen Person eine Gegendarstellung in die Datensammlung aufzunehmen.
+
+###### Art. 35 Gebühren
+
+<sup>1</sup> Auskunft, Berichtigung und Löschung erfolgen kostenlos.
+
+<sup>2</sup> Eine Gebühr kann verlangt werden, wenn:
+
+- a) die Behandlung eines Gesuchs einen erheblichen Verwaltungsaufwand erfordert;
+- b) die betroffene Person innert der letzten zwölf Monate die gleiche Auskunft erhalten hat.
+
+# (8.) VIII. Schlussbestimmungen
+
+###### Art. 36 [^11]
+
+###### Art. 37 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über die elektronische Datenverarbeitung für kriminalpolizeiliche Register vom 17. März 1987[^12] wird aufgehoben.
+
+###### Art. 38 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. Juli 2006 angewendet.
+
+nGS 41-55
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 41-55 | 16.05.2006 | 01.07.2006 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 16.05.2006 | 01.07.2006 | Erlass | Grunderlass | 41-55 |
+
+[^1]: sGS 451.1.
+[^2]: Im Amtsblatt veröffentlicht am 26. Juni 2006, ABl 2006, 1711 ff.; in Vollzug ab 1. Juli 2006.
+[^3]: Art. 33 ff. PG, sGS 451.1.
+[^4]: BG über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni 2003, SR 363.
+[^5]: BG über Waffen, Waffenzubehör und Munition vom 20. Juni 1997, SR 514.54, und eidgV über Waffen, Waffenzubehör und Munition vom 21. September 1998, SR 514.541.
+[^6]: sGS 451.1.
+[^7]: Art. 16 ff. des BG über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen vom 20. Juni 2003, SR 363.
+[^8]: Art. 16 ff. des BG über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen vom 20. Juni 2003, SR 363.
+[^9]: Art. 52<sup>bis</sup>PG, sGS 451.1.
+[^10]: sGS 962.1, Art. 67 und 174.
+[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^12]: nGS 22–28 (sGS 451.12).
