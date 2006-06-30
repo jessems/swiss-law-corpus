@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/505_505_505"
 title: "Convenzione del 9 maggio 1980 relativa ai trasporti internazionali per ferrovia (COTIF 1980) (con Protocollo e appendici)"
 short: "COTIF"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20050101-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,20 +16,20 @@ Traduzioni1
 
 Convenzione
 relativa ai trasporti internazionali per ferrovia
-(COTIF)
+(COTIF)2
 Conchiusa a Berna il 9 maggio 1980
-Approvata dall’Assemblea federale il 24 giugno 19832
+Approvata dall’Assemblea federale il 24 giugno 19833
 Istrumento di ratificazione depositato dalla Svizzera il 8 novembre 1983
 Entrata in vigore per la Svizzera il 1o maggio 1985
 
-(Stato 10 agosto 2004)
+(Stato 8 agosto 2006)
 
 Le parti contraenti
-riunite in applicazione dell’articolo 69, § 1 della Convenzione internazionale concernente il trasporto delle merci per ferrovia (CIM)3 e dell’articolo 64, § 1 della
+riunite in applicazione dell’articolo 69, § 1 della Convenzione internazionale concernente il trasporto delle merci per ferrovia (CIM)4 e dell’articolo 64, § 1 della
 Convenzione internazionale concernente il trasporto dei viaggiatori e dei bagagli per
-ferrovia (CIV) del 7 febbraio 19704 oltre che in applicazione dell’articolo 27 della
+ferrovia (CIV) del 7 febbraio 19705 oltre che in applicazione dell’articolo 27 della
 Convenzione Addizionale alla CIV relativa alla responsabilità della ferrovia per la
-morte e il ferimento di viaggiatori del 26 febbraio 19665.
+morte e il ferimento di viaggiatori del 26 febbraio 19666.
 –
 
 convinte dell’utilità di una organizzazione internazionale,
@@ -53,18 +53,19 @@ La sede dell’Organizzazione è fissata a Berna.
 § 2. L’Organizzazione è dotata di personalità giuridica. Ha segnatamente la capacità
 di contrarre, di acquistare e alienare beni immobili e beni mobili nonché di stare in
 giudizio.
-
 RU 1985 505; FF 1982 III 871
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
-RU 1985 504
+Qusta Conv. è modificata dal Prot. del 3 giu. 1999 (RS 0.742.403.12).
 3
-[RU 1975 189]
+RU 1985 504
 4
-[RU 1975 268]
+[RU 1975 189]
 5
+[RU 1975 268]
+6
 [RU 1972 2779, 1975 310 312]
 
 1
@@ -87,7 +88,7 @@ Scopo dell’Organizzazione
 internazionale diretto fra gli Stati membri, che impegnino le linee ferroviarie, nonché di facilitare l’esecuzione e lo sviluppo di tale regime.
 § 2. Il regime di diritto previsto al § 1 può ugualmente essere applicato ai trasporti
 internazionali diretti che impegnino, oltre che linee ferroviarie, vie di comunicazione
-terrestri, marittime e vie d’acqua interne.6
+terrestri, marittime e vie d’acqua interne.7
 Art. 3
 
 Regole uniformi CIV e CIM
@@ -105,23 +106,23 @@ alle «Regole uniformi concernenti il contratto di trasporto internazionale per
 ferrovia delle merci (CIM)», che costituiscono l’Appendice B alla Convenzione.
 
 § 2. Le linee previste nell’articolo 2, sulle quali si effettuano tali trasporti, sono
-iscritte in due liste: lista delle linee CIV e lista delle linee CIM.7
+iscritte in due liste: lista delle linee CIV e lista delle linee CIM.8
 § 3. Le imprese da cui dipendono le linee previste nell’articolo 2, § 2, iscritte su tali
 liste, hanno gli stessi diritti e obblighi che derivano alle ferrovie dalle Regole uniformi CIV e CIM, salvo le deroghe rese necessarie dalle condizioni di esercizio
-proprie di ciascun modo di trasporto e pubblicate con le stesse forme delle tariffe.8
+proprie di ciascun modo di trasporto e pubblicate con le stesse forme delle tariffe.9
 Tuttavia, le regole concernenti la responsabilità non possono formare oggetto di
 deroga.
 § 4. Le Regole uniformi CIV e CIM, compresi i relativi Allegati, sono parte integrante della Convenzione.
 
-6
 7
 8
+9
 
 2
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. I
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. I
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. I
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. I
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. I
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. I
 
 Trasporti internazionali – Conv.
 
@@ -133,7 +134,7 @@ Definizione della nozione «Convenzione»
 
 Nei testi che seguono, l’espressione «Convenzione» comprende la Convenzione
 propriamente detta, il Protocollo previsto all’articolo 1, § 2, alinea 2 e le Appendici
-A e B, unitamente ai loro Allegati previsti dall’articolo 3, §§ 1 e 4.9
+A e B, unitamente ai loro Allegati previsti dall’articolo 3, §§ 1 e 4.10
 
 Titolo II
 Struttura e funzionamento
@@ -205,9 +206,9 @@ decide sulle altre questioni iscritte all’ordine del giorno conformemente al
 su richiesta di un terzo degli Stati membri, nonché nei casi previsti agli articoli 19,
 § 2 e 23, § 2 e invia agli Stati membri il progetto di ordine del giorno, almeno tre
 mesi prima dell’apertura della sessione.
-9
+10
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. I
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. I
 
 3
 
@@ -235,9 +236,9 @@ Art. 7
 
 Comitato amministrativo
 
-§ 1. Il Comitato amministrativo si compone dei rappresentanti di undici Stati membri.10
+§ 1. Il Comitato amministrativo si compone dei rappresentanti di undici Stati membri.11
 La Confederazione svizzera dispone di un seggio permanente e assume la presidenza
-del Comitato.11 Gli altri Stati vengono nominati per un periodo di cinque anni. La
+del Comitato.12 Gli altri Stati vengono nominati per un periodo di cinque anni. La
 composizione del Comitato è determinata per ogni quinquennio, tenendo conto in
 particolare di una equa ripartizione geografica. Nessuno Stato membro può far parte
 del Comitato per più di due periodi consecutivi.
@@ -246,15 +247,15 @@ restante periodo.
 Ogni Stato membro facente parte del Comitato designa un delegato; esso può designare ugualmente un delegato supplente.
 § 2. Il Comitato
 
-10
 11
 12
+13
 
 4
 
 a)
 
-stabilisce il proprio regolamento interno;12
+stabilisce il proprio regolamento interno;13
 
 b)
 
@@ -265,9 +266,9 @@ c)
 stabilisce il regolamento concernente l’organizzazione, il funzionamento e lo
 statuto del personale dell’Ufficio centrale;
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. I
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. I
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. I
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. I
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. I
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. I
 
 Trasporti internazionali – Conv.
 
@@ -277,7 +278,7 @@ d)
 
 nomina, tenendo conto della competenza dei candidati e di una equa ripartizione geografica, il direttore generale, il vice direttore generale, i consiglieri
 e i consiglieri aggiunti dell’Ufficio centrale; quest’ultimo informa in tempo
-utile gli Stati membri di ogni vacanza relativa a tali posti; il Governo svizzero presenta delle candidature per i posti di direttore generale e vice direttore generale;13
+utile gli Stati membri di ogni vacanza relativa a tali posti; il Governo svizzero presenta delle candidature per i posti di direttore generale e vice direttore generale;14
 
 e)
 
@@ -331,11 +332,11 @@ Il direttore generale dell’Ufficio centrale o il suo rappresentante partecipa 
 § 2. La Commissione di revisione.
 a)
 
-13
+14
 
 decide, in conformità dell’articolo 19, § 3, sulle proposte tendenti a modificare la Convenzione;
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. I
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. I
 
 5
 
@@ -530,7 +531,7 @@ all’articolo 9, § 2, l) e m), tale remunerazione è fissata dal Comitato ammi
 su proposta dell’Ufficio centrale; nel caso previsto all’articolo 9, § 2, n), si può
 applicare l’articolo 15, § 2.
 § 7. La concordanza delle scritture e delle documentazioni contabili è verificata dal
-Governo svizzero, che presenta un rapporto al Comitato amministrativo.14
+Governo svizzero, che presenta un rapporto al Comitato amministrativo.15
 
 Titolo III
 Arbitrato
@@ -569,9 +570,9 @@ Compromesso. Cancelleria
 
 Le parti concludono un compromesso che specifica in particolare:
 
-14
+15
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. I
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. I
 
 9
 
@@ -777,15 +778,15 @@ carri privati (RIP), Allegato II;
 – Regolamento concernente il trasporto internazionale per ferrovia dei
 contenitori (RICo), Allegato III;
 – Regolamento concernente il trasporto internazionale per ferrovia dei
-colli espressi (RIEx), Allegato IV.15
+colli espressi (RIEx), Allegato IV.16
 
 § 4. La Commissione di esperti decide sulle proposte di modificazione relative alle
 disposizioni del Regolamento concernente il trasporto internazionale per ferrovia
 delle merci pericolose (RID), Allegato I alle Regole uniformi CIM.
 
-15
+16
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. I
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. I
 
 13
 
@@ -875,13 +876,13 @@ Entrata in vigore della Convenzione
 § 1. Allorché gli strumenti di ratifica, di accettazione, di approvazione o di adesione
 sono stati depositati da quindici Stati, il Governo depositario si mette in relazione
 con i Governi interessati allo scopo di convenire l’entrata in vigore della Convenzione.
-§ 2. L’entrata in vigore della Convenzione comporta l’abrogazione delle Convenzioni internazionali concernenti il trasporto per ferrovia delle merci (CIM)16 e dei
-viaggiatori e dei bagagli (CIV) del 7 febbraio 197017 nonché della Convenzione
-Addizionale alla CIV relativa alla responsabilità della ferrovia per la morte e il ferimento di viaggiatori del 26 febbraio 196618.
+§ 2. L’entrata in vigore della Convenzione comporta l’abrogazione delle Convenzioni internazionali concernenti il trasporto per ferrovia delle merci (CIM)17 e dei
+viaggiatori e dei bagagli (CIV) del 7 febbraio 197018 nonché della Convenzione
+Addizionale alla CIV relativa alla responsabilità della ferrovia per la morte e il ferimento di viaggiatori del 26 febbraio 196619.
 
-16
 17
 18
+19
 
 [RU 1975 189]
 [RU 1975 268]
@@ -1193,18 +1194,18 @@ dell’Organizzazione.
 
 Ferrovie
 
-Allegato A19
+Allegato A20
 
-19
+20
 
 22
 
-Vedi il testo di questo allegato nella RS 0.742.403.11 art. I.
+Vedi il testo di questo all. nella RS 0.742.403.11 art. I.
 
 Trasporti internazionali – Conv.
 
 0.742.403.1
-Appendice A20
+Appendice A21
 
 Regole uniformi
 concernenti il contratto di trasporto internazionale per ferrovia
@@ -1217,13 +1218,13 @@ Campo di applicazione
 
 § 1. Salvo le eccezioni previste agli articoli 2, 3, e 33, le Regole uniformi si applicano a tutti i trasporti di viaggiatori e bagagli che si effettuano con documenti di trasporto internazionali validi per un percorso che tocchi i territori di almeno due Stati
 e che comprenda esclusivamente linee iscritte nella lista prevista agli articoli 3 e 10
-della Convenzione.21
+della Convenzione.22
 Le Regole uniformi si applicano, ugualmente, per ciò che concerne la responsabilità
 della ferrovia in caso di morte e di ferimento di viaggiatori, agli agenti di scorta dei
 convogli effettuati conformemente alle Regole uniformi concernenti il contratto di
-trasporto internazionale delle merci per ferrovia (CIM).22
+trasporto internazionale delle merci per ferrovia (CIM).23
 § 2. Le tariffe internazionali determinano le relazioni per le quali sono rilasciati i
-documenti internazionali di trasporto.23
+documenti internazionali di trasporto.24
 § 3. Il termine «stazione» contenuto nelle Regole uniformi comprende: le stazioni
 ferroviarie, i porti per i servizi di navigazione e ogni altro impianto delle imprese di
 trasporto, aperti al pubblico per l’esecuzione del contratto di trasporto.
@@ -1246,16 +1247,16 @@ come internazionali questi trasporti.
 
 § 2. I trasporti fra stazioni di due Stati limitrofi e i trasporti tra stazioni di due Stati
 in transito per il territorio di un terzo Stato, se si effettuano su linee esercitate esclusivamente da una ferrovia di uno di questi tre Stati e se le leggi e i regolamenti di
-20
 21
 22
 23
+24
 
-Aggiornata giusta la dec. della Commissione di revisione del 21 dic. 1989, in vigore dal
+Aggiornata giusta la Dec. della Commissione di revisione del 21 dic. 1989, in vigore dal
 1° gen. 1991 (RU 1991 907).
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. II.
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. II.
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. II.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. II.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. II.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. II.
 
 23
 
@@ -1529,13 +1530,13 @@ Art. 14
 Occupazione dei posti
 
 § 1. L’occupazione, l’attribuzione e la prenotazione dei posti nei treni sono regolate
-secondo le prescrizioni della ferrovia che ha emesso il biglietto.24
+secondo le prescrizioni della ferrovia che ha emesso il biglietto.25
 
-24
+25
 
 28
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. II.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. II.
 
 Trasporti internazionali – Conv.
 
@@ -1621,7 +1622,7 @@ viaggio purché contenuti in bauli, cesti, valigie, sacchi da viaggio o altri im
 similari, come pure gli imballaggi stessi.
 § 2. Le tariffe internazionali possono ammettere a determinate condizioni, come
 bagaglio, animali ed oggetti non indicati nel § 1, segnatamente le autovetture al
-seguito del viaggiatore consegnate al trasporto con o senza rimorchio.25
+seguito del viaggiatore consegnate al trasporto con o senza rimorchio.26
 § 3. ...
 Art. 18
 
@@ -1629,7 +1630,7 @@ Oggetti esclusi
 
 Sono esclusi dal trasporto a bagaglio:
 
-25
+26
 
 30
 
@@ -1656,7 +1657,7 @@ e)
 le materie e gli oggetti pericolosi, in particolare le armi cariche, le materie e
 gli oggetti esplosivi o infiammabili, le materie comburenti, velenose, radioattive e corrosive nonché le sostanze ripugnanti o che possono causare infe-
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. II.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. II.
 
 Trasporti internazionali – Conv.
 
@@ -2161,7 +2162,7 @@ sarebbe dovuta in caso di perdita totale dei bagagli.
 39
 
 0.742.403.1
-Art. 4126
+Art. 4127
 
 Ferrovie
 
@@ -2187,7 +2188,7 @@ Per ciò che concerne gli oggetti lasciati sul veicolo, la ferrovia non è respo
 
 Capitolo III
 Disposizioni comuni relative alla responsabilità
-Art. 4227
+Art. 4228
 
 Indennità in caso di dolo o colpa grave
 
@@ -2197,7 +2198,7 @@ determinato.
 In caso di colpa grave, tuttavia, l’indennità per la perdita, l’avaria o il ritardo nella
 riconsegna dei bagagli è limitata al doppio dei massimali previsti negli articoli da 38
 a 41.
-Art. 4328
+Art. 4329
 
 Interessi sulle indennità
 
@@ -2205,15 +2206,15 @@ Interessi sulle indennità
 del cinque per cento l’anno, decorrenti dal giorno del reclamo previsto all’articolo
 49 o, in difetto di esso, dal giorno dell’atto di citazione.
 
-26
 27
 28
+29
 
 40
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. II.
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. II.
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. II.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. II.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. II.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. II.
 
 Trasporti internazionali – Conv.
 
@@ -2383,7 +2384,7 @@ di ferimento di viaggiatori
 caso di morte e di ferimento di viaggiatori si estingue se l’avente diritto non segnala
 l’incidente subito dal viaggiatore, entro tre mesi a decorrere dalla conoscenza del
 danno, ad una delle ferrovie alle quali può essere presentato un reclamo secondo
-l’articolo 49, § 1.29
+l’articolo 49, § 1.30
 Se l’avente diritto segnala verbalmente l’incidente alla ferrovia, quest’ultima deve
 rilasciargli un’attestazione di tale avviso verbale.
 § 2. Tuttavia l’azione non si estingue se:
@@ -2418,7 +2419,7 @@ ferrovia, derivante dal contratto di trasporto, in caso di perdita parziale, di 
 ritardo nella riconsegna.
 § 2. Tuttavia l’azione non si estingue:
 
-29
+30
 
 44
 
@@ -2439,7 +2440,7 @@ bagaglio, e
 2) fornisca la prova, inoltre, che il danno si è prodotto nell’intervallo tra
 l’accettazione al trasporto e la riconsegna;
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. II.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. II.
 
 Trasporti internazionali – Conv.
 
@@ -2481,7 +2482,7 @@ su di un danno causato da dolo;
 
 b)
 
-su di un caso di frode.30
+su di un caso di frode.31
 
 § 3. La prescrizione prevista al § 2 decorre per l’azione concernente:
 a)
@@ -2514,9 +2515,9 @@ dei termini.
 § 4. In caso di reclamo presentato alla ferrovia conformemente all’articolo 49 unitamente alla documentazione necessaria, la prescrizione è sospesa fino al giorno in
 cui la ferrovia respinge il reclamo per iscritto e restituisce la documentazione. In
 caso di parziale accettazione del reclamo, la prescrizione riprende il suo corso per la
-30
+31
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. II.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. II.
 
 45
 
@@ -2630,7 +2631,7 @@ alla Comunità Economica Europea.
 
 Ferrovie
 
-Appendice B31
+Appendice B32
 
 Regole uniformi
 concernenti il contratto di trasporto internazionale per ferrovia
@@ -2645,7 +2646,7 @@ Campo d’applicazione
 tutte le spedizioni di merci consegnate per il trasporto con una lettera di vettura
 diretta, valida per un percorso che tocchi i territori di almeno due Stati contraenti e
 che comprenda esclusivamente linee iscritte nella lista prevista agli articoli 3 e 10
-della Convenzione.32
+della Convenzione.33
 § 2. Nelle Regole uniformi, il termine «stazione» comprende: le stazioni ferroviarie,
 i porti dei servizi di navigazione e tutti gli altri impianti delle imprese di trasporto,
 aperti al pubblico per la esecuzione del contratto di trasporto.
@@ -2671,14 +2672,14 @@ due Stati in transito per il territorio di un terzo Stato, se si effettuano su l
 di traffico interno applicabile a detta ferrovia, quando il mittente, utilizzando la
 relativa lettera di vettura, lo rivendichi e se le leggi ed i regolamenti degli Stati interessati non vi si oppongano.
 
-31
 32
+33
 
 48
 
-Aggiornata giusta la dec. della Commissione di revisione del 21 dic. 1989, in vigore dal
+Aggiornata giusta la Dec. della Commissione di revisione del 21 dic. 1989, in vigore dal
 1° gen. 1991 (RU 1991 907).
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. III.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. III.
 
 Trasporti internazionali – Conv.
 
@@ -3255,7 +3256,7 @@ delle spese compilato in base alle indicazioni del bollettino di affrancazione �
 § 8. La stazione mittente deve specificare, nella lettera di vettura e nel duplicato, le
 spese riscosse in affrancato, a meno che le prescrizioni in vigore nella stazione
 suddetta non dispongano che tali spese devono essere specificate soltanto nel duplicato. Nel caso previsto al § 7, tali spese non devono essere specificate né nella lettera di vettura, né nel duplicato.
-Art. 1833
+Art. 1834
 
 Responsabilità per le indicazioni esposte nella lettera di vettura
 
@@ -3286,9 +3287,9 @@ ferrovia.
 parte del mittente.
 § 6. ...
 
-33
+34
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. III.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. III.
 
 59
 
@@ -4101,12 +4102,12 @@ Ferrovie
 dell’uno e dell’altro, sulla base del valore usuale delle merci della stessa natura e
 qualità, nel giorno e nel luogo in cui la merce è stata accettata al trasporto.
 § 2. L’indennità non può superare le 17 unità di conto per chilogrammo mancante di
-massa lorda, ad eccezione della riserva prevista all’articolo 45.34
+massa lorda, ad eccezione della riserva prevista all’articolo 45.35
 § 3. La ferrovia deve restituire inoltre, le tasse di porto, i diritti di dogana e le altre
 somme spese per il trasporto della merce perduta.
 § 4. Se il calcolo dell’indennità implica la conversione di somme espresse in unità
 monetarie straniere, tale conversione è compiuta in base al cambio del giorno e del
-luogo del pagamento dell’indennità.35
+luogo del pagamento dell’indennità.36
 Art. 41
 
 Responsabilità in caso di calo stradale
@@ -4140,8 +4141,8 @@ altro risarcimento, una indennità equivalente al deprezzamento della merce. L�
 all’articolo 40, la percentuale di deprezzamento constatata nel luogo di destinazione.
 § 2. L’indennità non può superare:
 
-34
 35
+36
 
 74
 
@@ -4155,8 +4156,8 @@ b)
 se soltanto una parte della spedizione è deprezzata a causa di avaria,
 l’importo che sarebbe dovuto in caso di perdita della parte deprezzata.
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. III.
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. III.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. III.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. III.
 
 Trasporti internazionali – Conv.
 
@@ -4173,7 +4174,7 @@ resa, la ferrovia deve liquidare un’indennità che non può superare il triplo
 di porto.
 § 2. In caso di perdita totale della merce, l’indennità prevista nel § 1 non può cumularsi con quella di cui all’articolo 40.
 § 3. In caso di perdita parziale della merce, l’indennità prevista al § 1 non può
-superare il triplo delle tasse di porto relative alla parte non perduta della spedizione.36
+superare il triplo delle tasse di porto relative alla parte non perduta della spedizione.37
 § 4. In caso di avaria della merce non derivante dal superamento del termine di resa,
 l’indennità prevista nel § 1 si cumula, se del caso, con quella di cui all’articolo 42.
 § 5. In nessun caso, il cumulo della indennità prevista nel § 1 con quelle degli articoli 40 e 42 può dar luogo alla liquidazione di una indennità superiore a quella che
@@ -4199,9 +4200,9 @@ base alle tariffe ordinarie, essa può limitare l’indennità dovuta all’aven
 caso di superamento del termine di resa, nella misura in cui una tale limitazione sia
 indicata nella tariffa.
 
-36
+37
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. III.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. III.
 
 75
 
@@ -4217,7 +4218,7 @@ Indennità in caso di interesse alla riconsegna
 
 In caso di dichiarazione di interesse alla riconsegna, può essere richiesto, oltre alle
 indennità previste negli articoli 40, 42, 43 e 45, il risarcimento del danno supplementare provato fino a concorrenza dell’importo del valore dichiarato.
-Art. 4737
+Art. 4738
 
 Interessi sulle indennità
 
@@ -4240,7 +4241,7 @@ resa siano sopravvenuti sul percorso marittimo, dal momento del carico della mer
 a bordo della nave fino a quello del suo scarico dalla nave stessa.
 Tali cause d’esonero sono le seguenti:
 
-37
+38
 
 76
 
@@ -4257,7 +4258,7 @@ un equipaggiamento ed un approvvigionamento convenienti o per adattare e
 mettere in buono stato tutte le parti della nave dove la merce è caricata, in
 modo da renderle atte a ricevere, trasportare e preservare la merce;
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. III.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. III.
 
 Trasporti internazionali – Conv.
 
@@ -4507,11 +4508,11 @@ fondata su di un caso di frode;
 e)
 
 fondata su uno dei contratti di trasporto anteriori alla rispedizione, nel caso
-previsto dell’articolo 38, § 1.38
+previsto dell’articolo 38, § 1.39
 
 § 2. La prescrizione decorre nel caso di azione:
 
-38
+39
 
 a)
 
@@ -4548,7 +4549,7 @@ e)
 relativa agli assegni previsti all’articolo 17: dal trentesimo giorno che segue
 la scadenza del termine di resa;
 
-Vedi anche le modificazioni di queste disposizioni nella RS 0.742.403.11 art. III.
+Vedi anche le modifiche di queste disp. nella RS 0.742.403.11 art. III.
 
 81
 
@@ -4774,19 +4775,20 @@ Regolamento concernente il trasporto internazionale
 per ferrovia delle merci pericolose (RID)
 Questo Allegato recepisce la versione che la Commissione di Esperti fissa, secondo
 l’articolo 69, § 4, della Convenzione internazionale concernente il trasporto delle
-merci per ferrovia (CIM) del 7 febbraio 197039, per il Regolamento internazionale
-concernente il trasporto delle merci pericolose per ferrovia (RID)40, Allegato I alla
+merci per ferrovia (CIM) del 7 febbraio 197040, per il Regolamento internazionale
+concernente il trasporto delle merci pericolose per ferrovia (RID)41, Allegato I alla
 CIM. La Commissione di Esperti ne adatta ugualmente il testo, dal punto di vista
 redazionale, a quello della Convenzione relativa ai trasporti internazionali per ferrovia del 9 maggio 1980.
 
-39
 40
+41
 
 86
 
 [RU 1975 189 245]
-Il RID non è pubblicato né nella RU né nella RS. Estratti dell’Allegato e delle sue modifiche possono essere ottenuti presso l’Ufficio federale delle costruzioni e della logistica,
-Distribuzione pubblicazioni, 3003 Berna (vedi RU 2000 1656, 2001 1609,
+Il RID non è pubblicato né nella RU né nella RS. Estratti dell’all. e delle sue modifiche
+possono essere ottenuti presso l’Ufficio federale delle costruzioni e della logistica
+(UFCL), Vendita di pubblicazioni federali, 3003 Berna (vedi RU 2000 1656, 2001 1609,
 2004 2967 3631).
 
 Trasporti internazionali – Conv.
@@ -4799,11 +4801,11 @@ Regolamento concernente il trasporto internazionale
 per ferrovia dei carri privati (RIP)
 Questo Allegato recepisce la versione che la Commissione di Esperti fissa, secondo
 l’articolo 69, § 4, della Convenzione internazionale concernente il trasporto delle
-merci per ferrovia (CIM) del 7 febbraio 197041, per il Regolamento internazionale
+merci per ferrovia (CIM) del 7 febbraio 197042, per il Regolamento internazionale
 concernente il trasporto dei carri privati (RIP), Allegato IV alla CIM. La Commissione di Esperti ne adatta ugualmente il testo, dal punto di vista redazionale, a quello
 della Convenzione relativa ai trasporti internazionali per ferrovia del 9 maggio 1980.
 
-41
+42
 
 [RU 1975 189 252]
 
@@ -4820,11 +4822,11 @@ Regolamento concernente il trasporto internazionale
 per ferrovia dei contenitori (RICo)
 Questo Allegato recepisce la versione che la Commissione di Esperti fissa, secondo
 l’articolo 69, § 4, della Convenzione internazionale concernente il trasporto delle
-merci per ferrovia (CIM) del 7 febbraio 197042 per il Regolamento internazionale
+merci per ferrovia (CIM) del 7 febbraio 197043 per il Regolamento internazionale
 concernente il trasporto dei contenitori (RICo), Allegato V alla CIM. La Commissione di Esperti ne adatta ugualmente il testo, dal punto di vista redazionale, a quello
 della Convenzione relativa ai trasporti internazionali per ferrovia del 9 maggio 1980.
 
-42
+43
 
 88
 
@@ -4874,15 +4876,15 @@ da altre autorità amministrative, uniti al documento di trasporto.
 
 § 4. I colli espressi devono essere trasportati con mezzi rapidi nei termini previsti
 nelle tariffe internazionali. I termini di resa devono, in ogni caso, essere minori dei
-termini applicati in virtù dell’articolo 27 delle Regole uniformi43.
+termini applicati in virtù dell’articolo 27 delle Regole uniformi44.
 § 5. Le tariffe internazionali possono anche prevedere delle deroghe alle Regole
 uniformi diverse da quelle sopra specificate. Non si può tuttavia derogare agli articoli da 35 a 38, da 40 a 42, 44 e da 47 a 58 delle Regole uniformi.
 § 6. Se le disposizioni che precedono e quelle delle tariffe internazionali non vi si
 oppongano, le Regole uniformi sono applicabili ai trasporti dei colli espressi.
 
-43
+44
 
-Nuovo testo del per. 2 giusta la dec. della Commissione di revisione del 31 mag. 1990,
+Nuovo testo del per. 2 giusta la Dec. della Commissione di revisione del 31 mag. 1990,
 in vigore dal 1° giu. 1991 (RU 1991 1592).
 
 89
@@ -4891,107 +4893,120 @@ in vigore dal 1° giu. 1991 (RU 1991 1592).
 
 Ferrovie
 
-Campo d’applicazione della Convenzione il 1° aprile 1993
+Campo d’applicazione della convenzione il 6 luglio 2004
 Stati partecipanti
 
-Ratificazione
+Ratifica
 Adesione (A)
 
 Albania*
+Algeria
 Austria*
 Belgio
-Bulgaria*
-Cecoslovacchia*
-Danimarca*
+Bosnia e Erzegovina
+Bulgaria
+Croazia
+Danimarca
 Finlandia*
 Francia
-Germania
-Gran Bretagna
+Germania*
 Grecia
 Iran*
 Iraq*
 Irlanda
 Italia
-Jugoslavia
+Lettonia*
 Libano
 Liechtenstein
+Lituania
 Lussemburgo
+Macedonia
 Marocco
 Monaco
 Norvegia
-Paesi Bassi*
-Polonia*
+Paesi Bassi
+Polonia
 Portogallo*
+Regno Unito
+Repubblica Ceca*
 Romania*
+Serbia
 Siria
+Slovacchia*
+Slovenia
 Spagna
 Svezia*
 Svizzera
 Tunisia
 Turchia
-Ungheria
 
 1° giugno
+28 novembre
 8 marzo
 2 giugno
+5 agosto
 15 luglio
-28 gennaio
+30 settembre
 18 giugno
 15 agosto
 3 settembre
 27 febbraio
-10 maggio
 23 settembre
 12 aprile
 8 novembre
 9 settembre
 1° marzo
-2 agosto
+23 febbraio
 1° dicembre
 30 gennaio
+22 settembre
 27 luglio
+27 febbraio
 2 giugno
 6 dicembre
 12 settembre
 15 gennaio
 7 gennaio
 7 luglio
+10 maggio
+13 dicembre
 14 giugno
+24 gennaio
 11 ottobre
+24 marzo
+15 dicembre
 15 gennaio
 25 marzo
 8 novembre
 2 luglio
 20 giugno
-14 gennaio
-
-*
 
 90
-
-Con le riserve e dichiarazione menzionate.
 
 Entrata in vigore
 
 1984 A
+1991
 1983
 1983
+1996 A
 1982
-1983
+1992 A
 1981
 1984
 1982
 1985
-1983
 1986
 1985
 1984
 1986
 1985
-1982
+2000 A
 1983
 1985
+1995 A
 1983
+1996 A
 1987
 1989 A
 1984
@@ -4999,20 +5014,25 @@ Entrata in vigore
 1985
 1986
 1983
+1993 A
+1983
+2001 A
 1985
+1994 A
+1992 A
 1982
 1985
 1983
 1984
 1985
-1982
 
 1° maggio
+1° marzo
 1° maggio
 1° maggio
+1° ottobre
 1° maggio
-1° maggio
-1° maggio
+1° dicembre
 1° maggio
 1° maggio
 1° maggio
@@ -5022,10 +5042,12 @@ Entrata in vigore
 1° maggio
 1° novembre
 1° maggio
+1° settembre
 1° maggio
 1° maggio
+1° novembre
 1° maggio
-1° maggio
+1° giugno
 1° agosto
 1° febbraio
 1° maggio
@@ -5033,20 +5055,25 @@ Entrata in vigore
 1° maggio
 1° novembre
 1° maggio
+1° febbraio
+1° maggio
+1° agosto
 1° giugno
+1° giugno
+1° febbraio
 1° maggio
 1° maggio
 1° maggio
 1° maggio
 1° ottobre
-1° maggio
 
 1985
+1992
 1985
 1985
+1996
 1985
-1985
-1985
+1992
 1985
 1985
 1985
@@ -5056,10 +5083,12 @@ Entrata in vigore
 1985
 1986
 1985
+2000
 1985
 1985
+1995
 1985
-1985
+1996
 1987
 1990
 1985
@@ -5067,76 +5096,59 @@ Entrata in vigore
 1985
 1986
 1985
+1994
+1985
+2001
 1986
+1994
+1993
 1985
 1985
 1985
 1985
 1985
-1985
-
-Trasporti internazionali – Conv.
 
 0.742.403.1
 
-Riserve e dichiarazioni
-Albania
-1. La Repubblica popolare socialista di Albania dichiara che, per sottoporre una
-controversia ad arbitrato, è necessario l’accordo di tutte le parti in causa in ciascun
-caso particolare.
-2. Le linee ferroviarie della Repubblica popolare socialista d’Albania sono aperte
-soltanto al traffico internazionale di merci.
-3. L’adesione della Repubblica popolare socialista d’Albania diverrà effettiva dopo
-il collegamento delle ferrovie albanesi alla rete ferroviaria internazionale.
-Austria
-La Repubblica d’Austria si riserva il diritto, conformemente all’articolo 3 paragrafo 1 dell’appendice A della convenzione, di non applicare le disposizioni sulla
-responsabilità della ferrovia in caso di morte e ferimento di viaggiatori, quando
-l’incidente è avvenuto sul suo territorio e il viaggiatore è cittadino austriaco o risiede
-abitualmente in Austria.
-Bulgaria
-Conformemente all’articolo 12 paragrafo 3 della convenzione, la Bulgaria dichiara
-che non si considera vincolata dall’articolo 12 paragrafo 1 della convenzione, secondo cui ogni controversia tra gli Stati partecipanti può essere sottoposta a un tribunale
-arbitrale.
-La Bulgaria si riserva il diritto, conformemente all’articolo 3 paragrafo 1 dell’appendice A della convenzione, di non applicare le disposizioni sulla responsabilità
-della ferrovia in caso di morte e ferimento di viaggiatori, quando l’incidente è avvenuto sul suo territorio e il viaggiatore è cittadino bulgaro o risiede abitualmente in
-Bulgaria.
-Cecoslovacchia
-Stessa riserva della Bulgaria.
-Danimarca
-Stessa riserva dell’Austria.
-Finlandia
-Stessa riserva dell’Austria.
-Iran
-Stessa riserva dell’Austria.
-Iraq
-Stessa riserva della Bulgaria.
+Trasporti internazionali – Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Ucraina*
+Ungheria
+
+11 settembre
+14 gennaio
+
+*
+
+a
+
+Entrata in vigore
+
+2003 A
+1982
+
+1° gennaio
+1° maggio
+
+2004
+1985
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
+essere consultati sul sito internet dell’Organizzazione intergovernativa per i trasporti
+internazionali per ferrovia (OTIF): www.otif.org oppure ottenuti presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Pubblicazione in seguito al ritiro totale delle riserve e dichiarazioni di questo Stato.
 
 91
 
 0.742.403.1
 
-Ferrovie
-
-Paesi Bassi
-La convenzione s’applica al Regno in Europa.
-Polonia
-La Repubblica popolare di Polonia dichiara, in virtù dell’articolo 12 paragrafo 3
-della convenzione, che non applicherà le disposizioni dei paragrafi 1 e 2 del detto
-articolo.
-La Repubblica popolare di Polonia dichiara, in virtù dell’articolo 3 paragrafo 1
-dell’appendice A della convenzione, che non applicherà l’insieme delle disposizioni
-relative alla responsabilità della ferrovia in caso di morte e di ferimento di viaggiatori, quando l’incidente si verificasse sul suo territorio e il viaggiatore fosse cittadino
-polacco o risiedesse abitualmente in Polonia.
-Portogallo
-1. Conformemente all’articolo 12 paragrafo 3 della COTIF, non è ammesso il
-ricorso all’arbitrato per dirimere i litigi derivanti dall’applicazione delle Regole uniformi CIV e delle Regole uniformi CIM, giusta il paragrafo 2 dello stesso articolo.
-2. Conformemente all’articolo 3 paragrafo 1 delle Regole uniformi CIV, l’insieme
-delle disposizioni sulla responsabilità della ferrovia nel caso di morte o di ferimento
-di viaggiatori non è applicabile per incidenti sopravvenuti sul territorio portoghese
-allorché le vittime siano cittadini portoghesi oppure stranieri residenti in Portogallo.
-Romania
-Stessa riserva della Bulgaria.
-Svezia
-Stessa riserva dell’Austria.
-
 92
+
+Ferrovie
