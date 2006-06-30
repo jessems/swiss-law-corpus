@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "831.100"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/72320/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/72321/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14314"
 format: "pdf"
 ---
@@ -167,15 +167,12 @@ III.
 
 Rechtsschutz
 
-Art. 13
+Art. 13 11)
 Rechtspflege
-1 Als Beschwerdebehörde für die erstinstanzliche Beurteilung von Beschwerden gegen Verfügungen der AHV-Ausgleichskassen und der IV-
+1 Kantonale Beschwerdeinstanz im Bereich der Alters- und Hinterlassenenversicherung sowie der Invalidenversicherung ist das Obergericht
 
-Stellen wird das Obergericht bezeichnet.
-2 Der Regierungsrat regelt nach Anhören des Obergerichtes das Beschwerdeverfahren in einer Verordnung, welche der Genehmigung des
-
-Bundes bedarf.
-3 Der Regierungsrat ernennt die Mitglieder des paritätischen Schiedsgerichtes gemäss Art. 26 Abs. 4 IVG und ordnet das Verfahren.
+(Art. 36a VRG).
+2 Streitigkeiten gemäss Art. 27bis IVG entscheidet das Schiedsgericht in Sozialversicherungssachen (Art. 36a Abs. 2 VRG).
 
 IV.
 
@@ -207,18 +204,19 @@ den Bund auf den 1. Januar 1995 in Kraft.
 2 Es ist im Amtsblatt zu veröffentlichen 9) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Vom Eidgenössischen Departement des Innern genehmigt am 6. Juni 1994.
-
 Fussnoten:
 Amtsblatt 1994, S. 489; Rechtsbuch 1964, Nr. 163
 1) SR 831.10.
 2) SR 831.20.
-
 3) SHR 180.100.
 4) SHR 180.110.
 5) SR 831.101.
+
 6) SHR 170.300.
 7) SHR 831.300.
 8) SHR 101.000.
 9) Amtsblatt 1994, S. 489 u. S. 914.
 10) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Juli 2005
 (Amtsblatt 2004, S. 1825, S. 1875).
+11) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 395, S. 848).
