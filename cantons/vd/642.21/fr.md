@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.21"
 title: "LOI sur l'estimation fiscale des immeubles"
 lang: "fr"
-version: "2001-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/907f33a1-00d1-4f0a-9315-2c2b95e14cd2/html"
+version: "2006-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9769b68b-fc2a-48c1-a2f3-67ced43444af/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21673"
 format: "portal-html"
 ---
@@ -92,7 +92,7 @@ décrète
 
 ###### Art. 10[^12]
 
-<sup>1</sup> Les membres et suppléants des commissions de district, de la commission des installations techniques, le ou les experts sont nommés pour une période de quatre ans.
+<sup>1</sup> Les membres et suppléants des commissions de district, de la commission des installations techniques, le ou les experts sont nommés pour une période de cinq ans.
 
 # Chapitre IV Notification
 
