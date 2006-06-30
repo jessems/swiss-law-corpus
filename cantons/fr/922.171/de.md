@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "922.171"
-title: "Verordnung über die Regulierung des Steinwildbestands im Jahr 2005"
+title: "Verordnung über die Regulierung des Steinwildbestands im Jahr 2006"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/18535/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/18538/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4333"
 format: "pdf"
 ---
 
 922.171
 Verordnung
-vom 14. Juni 2005
+vom 7. Juni 2006
 
-über die Regulierung des Steinwildbestands im Jahr 2005
+über die Regulierung des Steinwildbestands im Jahr 2006
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni l986 über die Jagd und den
@@ -31,30 +31,29 @@ auf Antrag der Direktion der Institutionen und der Land- und
 Forstwirtschaft,
 
 beschliesst:
-Art. l
-1 Vom 5. bis 10. September 2005 dürfen im eidgenössischen
-Jagdbanngebiet Dent-de-Lys und in seiner Umgebung 5 Stück Steinwild
-abgeschossen werden.
+Art. 1
+1 Vom 4. bis 9. September 2006 dürfen im eidgenössischen Jagdbanngebiet
+Dent-de-Lys und in seiner Umgebung 4 Stück Steinwild abgeschossen
+werden.
 2 Im Falle höherer Gewalt kann das Amt für Wald, Wild und Fischerei (das
 Amt) diese Frist verlängern.
 3 Es dürfen erlegt werden:
 – 3 nicht Milch tragende Geissen im Alter von 3½ Jahren und mehr;
-– 1 Bock im Alter von 3½ bis 5½ Jahren;
-– 1 Bock im Alter von 6½ Jahren und mehr.
+– 1 Bock im Alter von 3½ bis 5½ Jahren.
 
 1
 
-Regulierung des Steinwildbestands – V
+Regulierung des Steinwildbestands im Jahr 2006 – V
 
 922.171
 
 Art. 2
-1 Diese Regulierungsjagd steht nur Jägern offen, denen vor 2005
+1 Diese Regulierungsjagd steht nur Jägern offen, denen vor 2006
 mindestens dreimal ein Patent A erteilt worden ist.
 2 Die Jäger, die sich für diese Abschüsse interessieren, müssen ferner:
 a) im Kanton Freiburg wohnen;
 b) über die nötigen körperlichen Voraussetzungen verfügen;
-c) bis zum 1. Juli 2005 beim Amt ein schriftliches Gesuch mit der Angabe
+c) bis zum 1. Juli 2006 beim Amt ein schriftliches Gesuch mit der Angabe
 des Geschlechts und des Alters des gewünschten Tieres einreichen;
 d) sich gleichzeitig mit dem Gesuch verpflichten, bei der Durchführung
 des ihnen erlaubten Abschusses ständig mitzuwirken;
@@ -76,7 +75,7 @@ Art. 5
 1 Die Wildhüter organisieren die Regulierungsabschüsse. Sie vereinbaren
 
 mit den ausgelosten Jägern Ort und Zeit der Abschüsse.
-2 Der Transport von Waffen ist vom 4. September an gestattet, aber nur bis
+2 Der Transport von Waffen ist vom 3. September an gestattet, aber nur bis
 zu einer Alphütte. Im Jagdgebiet dürfen an diesem Tag keine Waffen
 mitgeführt werden.
 Art. 6
@@ -85,7 +84,7 @@ Art. 6
 an Ort und Stelle das spezielle Kontrollformular ausfüllen und das Tier in
 2
 
-Regulierung des Steinwildbestands – V
+Regulierung des Steinwildbestands im Jahr 2006 – V
 
 922.171
 
@@ -118,19 +117,19 @@ Art. 8
 1 Es wird eine Abschussgebühr erhoben.
 2 Sie beträgt:
 – 300 Franken für eine 3½-jährige oder ältere Steingeiss;
-– 400 Franken für einen 3½- bis 5½-jährigen Steinbock;
-– 800 Franken für einen 6½-jährigen oder älteren Steinbock.
+– 400 Franken für einen 3½- bis 5½-jährigen Steinbock.
 3 Diese Gebühr wird vom Amt nach dem Abschuss eingezogen.
 Art. 9
 Widerhandlungen gegen die Bestimmungen dieser Verordnung gelten als
 Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG.
+
 3
 
-Regulierung des Steinwildbestands – V
+Regulierung des Steinwildbestands im Jahr 2006 – V
 
 922.171
 
 Art. 10
-Diese Verordnung tritt am 1. Juli 2005 in Kraft.
+Diese Verordnung tritt am 1. Juli 2006 in Kraft.
 
 4
