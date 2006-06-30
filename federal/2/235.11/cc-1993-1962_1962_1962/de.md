@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962"
 title: "Verordnung vom 14. Juni 1993 zum Bundesgesetz über den Datenschutz (VDSG)"
 short: "VDSG"
 lang: "de"
-version: "2000-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20000401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20000401-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1962_1962_1962/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1962_1962_1962-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zum Bundesgesetz über den Datenschutz
 235.11
 
 (VDSG)
-vom 14. Juni 1993 (Stand am 16. Mai 2000)
+vom 14. Juni 1993 (Stand am 20. Juni 2006)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6, 7, 8, 11, 16, 24 und 36 des Bundesgesetzes
@@ -39,18 +39,17 @@ Form eines Ausdrucks oder einer Fotokopie.
 
 hin kann die betroffene Person ihre Daten auch an Ort und Stelle einsehen. Die
 Auskunft kann auch mündlich erteilt werden, wenn die betroffene Person eingewilligt hat und vom Inhaber identifiziert worden ist.
-4 Die
+4 Die Auskunft oder der begründete Entscheid über die Beschränkung des Aus-
 
-Auskunft oder der begründete Entscheid über die Beschränkung des Auskunftsrechts (Art. 9 und 10 DSG) wird innert 30 Tagen seit dem Eingang des Auskunftsbegehrens erteilt. Kann die Auskunft nicht innert 30 Tagen erteilt werden, so
+kunftsrechts (Art. 9 und 10 DSG) wird innert 30 Tagen seit dem Eingang des Auskunftsbegehrens erteilt. Kann die Auskunft nicht innert 30 Tagen erteilt werden, so
 muss der Inhaber der Datensammlung den Gesuchsteller hierüber benachrichtigen
 und ihm die Frist mitteilen, in der die Auskunft erfolgen wird.
-
 5 Werden eine oder mehrere Datensammlungen von mehreren Inhabern gemeinsam
 
 geführt, kann das Auskunftsrecht bei jedem Inhaber geltend gemacht werden, sofern
-nicht einer von ihnen für die Behandlung aller Auskunftsbegehren verantwortlich
-ist. Wenn der Inhaber der Datensammlung zur Auskunftserteilung nicht ermächtigt
-ist, leitet er das Begehren an den Zuständigen weiter.
+nicht einer von ihnen für die Behandlung aller Auskunftsbegehren verantwortlich ist.
+Wenn der Inhaber der Datensammlung zur Auskunftserteilung nicht ermächtigt ist,
+leitet er das Begehren an den Zuständigen weiter.
 6 Werden die verlangten Angaben von einem Dritten im Auftrag einer privaten Per-
 
 son bearbeitet, so leitet diese das Auskunftsbegehren an den Dritten zur Erledigung
@@ -69,7 +68,8 @@ Datenschutz
 7 Wird Auskunft über Daten von verstorbenen Personen verlangt, so ist sie zu ertei-
 
 len, wenn der Gesuchsteller ein Interesse an der Auskunft nachweist und keine überwiegenden Interessen von Angehörigen der verstorbenen Person oder von Dritten
-entgegenstehen. Nahe Verwandtschaft sowie Ehe mit der verstorbenen Person begründen ein Interesse.
+entgegenstehen. Nahe Verwandtschaft sowie Ehe mit der verstorbenen Person
+begründen ein Interesse.
 Art. 2
 
 Ausnahmen von der Kostenlosigkeit
@@ -79,7 +79,9 @@ Ausnahmen von der Kostenlosigkeit
 den, wenn:
 a.
 
-der antragsstellenden Person in den zwölf Monaten vor dem Gesuch die gewünschten Auskünfte bereits mitgeteilt wurden und kein schutzwürdiges Interesse an einer neuen Auskunftserteilung nachgewiesen werden kann. Ein
+der antragsstellenden Person in den zwölf Monaten vor dem Gesuch die
+gewünschten Auskünfte bereits mitgeteilt wurden und kein schutzwürdiges
+Interesse an einer neuen Auskunftserteilung nachgewiesen werden kann. Ein
 schutzwürdiges Interesse ist insbesondere gegeben, wenn die Personendaten
 ohne Mitteilung an die betroffene Person verändert wurden;
 
@@ -89,7 +91,8 @@ die Auskunftserteilung mit einem besonders grossen Arbeitsaufwand verbunden ist.
 
 2 Die Beteiligung beträgt maximal 300 Franken. Der Gesuchsteller ist über die Höhe
 
-der Beteiligung vor der Auskunftserteilung in Kenntnis zu setzen und kann sein Gesuch innert zehn Tagen zurückziehen.
+der Beteiligung vor der Auskunftserteilung in Kenntnis zu setzen und kann sein
+Gesuch innert zehn Tagen zurückziehen.
 
 2. Abschnitt: Anmeldung der Datensammlungen
 Art. 3
@@ -98,7 +101,7 @@ Anmeldung
 
 1 Datensammlungen (Art. 11 Abs. 3 DSG) sind beim eidgenössischen Datenschutz-
 
-beauftragten (Datenschutzbeauftragter) anzumelden, bevor die Datensammlung eröffnet wird. Die Anmeldung enthält folgende Angaben:
+und Öffentlichkeitsbeauftragten (Beauftragter)2 anzumelden, bevor die Datensammlung eröffnet wird. Die Anmeldung enthält folgende Angaben:
 a.
 
 Name und Adresse des Inhabers der Datensammlung;
@@ -128,25 +131,32 @@ g.
 Kategorien der an der Datensammlung Beteiligten, das heisst Dritte, die in
 die Datensammlung Daten eingeben und Änderungen an den Daten vornehmen dürfen.
 
-2 Jeder Inhaber einer Datensammlung aktualisiert diese Angaben laufend. Der Da-
+2 Jeder
 
-tenschutzbeauftragte erfasst periodisch die erfolgten Änderungen.
-Art. 4
+Inhaber einer Datensammlung aktualisiert diese Angaben laufend. Der
+Beauftragte erfasst periodisch die erfolgten Änderungen.
 
-Datensammlungen der Medien
-
-Datensammlungen sind nicht anzumelden, wenn:
 2
+
+2
+
+Ausdruck gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
+in Kraft seit 1. Juli 2006 (SR 152.31). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 235.11
 
 Verordnung
 
+Art. 4
+
+Datensammlungen der Medien
+
+Datensammlungen sind nicht anzumelden, wenn:
 a.
 
 sie vom Inhaber ausschliesslich für die Veröffentlichung im redaktionellen
 Teil eines periodisch erscheinenden Mediums verwendet werden und wenn
-ihre Daten Dritten nicht bekanntgegeben werden, ohne dass die betroffenen
+ihre Daten Dritten nicht bekannt gegeben werden, ohne dass die betroffenen
 Personen davon Kenntnis haben;
 
 b.
@@ -177,7 +187,7 @@ Anmeldeverfahren
 schriftlich an. Die Anmeldung enthält folgende Angaben:
 a.
 
-Name und Adresse der Person, welche die Personendaten bekanntgibt;
+Name und Adresse der Person, welche die Personendaten bekannt gibt;
 
 b.
 
@@ -189,7 +199,7 @@ Name und vollständige Bezeichnung der Datensammlung;
 
 d.
 
-Kategorien der bekanntgegebenen Personendaten;
+Kategorien der bekannt gegebenen Personendaten;
 
 e.
 
@@ -207,21 +217,14 @@ h.
 
 Datum der ersten Bekanntgabe.
 
-2 Erfolgt die Bekanntgabe der Daten regelmässig, muss die Anmeldung vor der er-
+2 Erfolgt die Bekanntgabe der Daten regelmässig, muss die Anmeldung vor der
 
-sten Bekanntgabe erfolgen. Nachträgliche Änderungen, insbesondere des Datenempfängers, der Kategorien der übermittelten Personendaten oder des Zwecks der
+ersten Bekanntgabe erfolgen. Nachträgliche Änderungen, insbesondere des Datenempfängers, der Kategorien der übermittelten Personendaten oder des Zwecks der
 Bekanntgabe, müssen ebenfalls angemeldet werden.
 3 Die Bekanntgabe derselben Datenkategorien für den gleichen Bearbeitungszweck
 
 im Rahmen einer Gruppe von Unternehmen oder an verschiedene Empfänger kann
 Gegenstand einer globalen Anmeldung bilden.
-Art. 7
-
-Ausnahme von der Meldepflicht
-
-1 Die Übermittlung von Datensammlungen für nicht personenbezogene Zwecke, ins-
-
-besondere in der Forschung, Planung und Statistik, ist nicht meldepflichtig, sofern
 
 3
 
@@ -229,15 +232,21 @@ besondere in der Forschung, Planung und Statistik, ist nicht meldepflichtig, sof
 
 Datenschutz
 
+Art. 7
+
+Ausnahme von der Meldepflicht
+
+1 Die Übermittlung von Datensammlungen für nicht personenbezogene Zwecke, ins-
+
+besondere in der Forschung, Planung und Statistik, ist nicht meldepflichtig, sofern
 die Form der Veröffentlichung der Resultate eine Identifizierung der betroffenen
 Personen nicht zulässt.
 2 Die Übermittlung von Datensammlungen in Staaten, die über eine gleichwertige
 
 Datenschutzgesetzgebung verfügen, ist nicht meldepflichtig, es sei denn, die Datensammlungen enthalten besonders schützenswerte Personendaten oder Persönlichkeitsprofile, oder eine Weiterleitung in ein Drittland ohne gleichwertige Gesetzgebung sei vorgesehen.
-3 Der Datenschutzbeauftragte erstellt eine Liste der Staaten, die über eine gleichwer-
+3 Der Beauftragte erstellt eine Liste der Staaten, die über eine gleichwertige Daten-
 
-tige Datenschutzgesetzgebung verfügen, und stellt sie denjenigen zur Verfügung, die
-Personendaten ins Ausland übermitteln.
+schutzgesetzgebung verfügen, und stellt sie denjenigen zur Verfügung, die Personendaten ins Ausland übermitteln.
 
 4. Abschnitt: Technische und organisatorische Massnahmen
 Art. 8
@@ -287,9 +296,16 @@ d.
 gegenwärtiger Stand der Technik.
 
 3 Diese Massnahmen sind periodisch zu überprüfen.
-4 Der Datenschutzbeauftragte kann in diesem Bereich Empfehlungen in Form von
+4 Der Beauftragte kann in diesem Bereich Empfehlungen in Form von Handbüchern
 
-Handbüchern erlassen.
+erlassen.
+
+4
+
+235.11
+
+Verordnung
+
 Art. 9
 
 Besondere Massnahmen
@@ -298,13 +314,6 @@ Besondere Massnahmen
 
 beitung von Personendaten die technischen und organisatorischen Massnahmen, die
 geeignet sind, namentlich folgenden Zielen gerecht zu werden:
-
-4
-
-235.11
-
-Verordnung
-
 a.
 
 Zugangskontrolle: unbefugten Personen ist der Zugang zu den Einrichtungen, in denen Personendaten bearbeitet werden, zu verwehren;
@@ -321,7 +330,7 @@ Transport von Datenträgern ist zu verhindern, dass die Daten unbefugt gelesen, 
 
 d.
 
-Bekanntgabekontrolle: Datenempfänger, denen Personendaten mittels Einrichtungen zur Datenübertragung bekanntgegeben werden, müssen identifiziert werden können;
+Bekanntgabekontrolle: Datenempfänger, denen Personendaten mittels Einrichtungen zur Datenübertragung bekannt gegeben werden, müssen identifiziert werden können;
 
 e.
 
@@ -340,8 +349,7 @@ Personendaten zu beschränken, die sie für die Erfüllung ihrer Aufgabe benöti
 h.
 
 Eingabekontrolle: in automatisierten Systemen muss nachträglich überprüft
-werden können, welche Personendaten zu welcher Zeit und von welcher
-Person eingegeben wurden.
+werden können, welche Personendaten zu welcher Zeit und von welcher Person eingegeben wurden.
 
 2 Die Datensammlungen sind so zu gestalten, dass die betroffenen Personen ihr Aus-
 
@@ -354,32 +362,32 @@ Protokollierung
 
 besonders schützenswerten Personendaten oder Persönlichkeitsprofilen, wenn die
 präventiven Massnahmen den Datenschutz nicht gewährleisten können. Eine Protokollierung hat insbesondere dann zu erfolgen, wenn sonst nicht nachträglich festgestellt werden kann, ob die Daten für diejenigen Zwecke bearbeitet wurden, für die
-sie erhoben oder bekanntgegeben wurden. Der Datenschutzbeauftragte kann die
-Protokollierung auch für andere Bearbeitungen empfehlen.
+sie erhoben oder bekannt gegeben wurden. Der Beauftragte kann die Protokollierung
+auch für andere Bearbeitungen empfehlen.
 2 Die Protokolle sind während eines Jahres revisionsgerecht festzuhalten. Sie sind
+
 ausschliesslich den Organen oder privaten Personen zugänglich, denen die Überwachung der Datenschutzvorschriften obliegt, und dürfen nur für diesen Zweck verwendet werden.
 
+5
+
+235.11
 Art. 11
+
+Datenschutz
 
 Bearbeitungsreglement
 
 Der Inhaber einer meldepflichtigen automatisierten Datensammlung (Art. 11 Abs. 3
 DSG) erstellt ein Bearbeitungsreglement, das insbesondere die interne Organisation
 sowie das Datenbearbeitungs- und Kontrollverfahren umschreibt und die Unterlagen
-
-5
-
-235.11
-
-Datenschutz
-
-über die Planung, die Realisierung und den Betrieb der Datensammlung und der Informatikmittel enthält.
+über die Planung, die Realisierung und den Betrieb der Datensammlung und der
+Informatikmittel enthält.
 Art. 12
 
 Bekanntgabe der Daten
 
 Der Inhaber der Datensammlung meldet dem Datenempfänger die Aktualität und die
-Zuverlässigkeit der von ihm bekanntgegebenen Personendaten, soweit diese Informationen nicht aus den Daten selbst oder aus den Umständen ersichtlich sind.
+Zuverlässigkeit der von ihm bekannt gegebenen Personendaten, soweit diese Informationen nicht aus den Daten selbst oder aus den Umständen ersichtlich sind.
 
 2. Kapitel: Bearbeiten von Personendaten durch Bundesorgane
 1. Abschnitt: Auskunftsrecht
@@ -393,16 +401,32 @@ Art. 14
 Auskunftsbegehren an die diplomatischen Vertretungen der Schweiz
 im Ausland
 
-1 Die diplomatischen und konsularischen Vertretungen der Schweiz im Ausland er-
+1 Die Vertretungen der Schweiz im Ausland sowie die Missionen bei den Europäi-
 
-teilen keine Auskunft. Ein an sie gerichtetes Auskunftsbegehren wird zur Beantwortung an die Direktion für Verwaltungsangelegenheiten und Aussendienst des eidgenössischen Departements für auswärtige Angelegenheiten weitergeleitet. Diese ist
-das verantwortliche Organ für alle Datensammlungen der Missionen der Schweiz im
-Ausland.
+schen Gemeinschaften und bei internationalen Organisationen übermitteln Auskunftsgesuche, die bei ihnen gestellt werden, der zuständigen Stelle im eidgenössischen Departement für auswärtige Angelegenheiten. Das Departement regelt die
+Zuständigkeiten.3
 2 Im übrigen gelten für die Auskunftsbegehren über die Militärkontrolle im Ausland
 
-die Bestimmungen der Verordnung vom 29. Oktober 19862 über das militärische
+die Bestimmungen der Verordnung vom 29. Oktober 19864 über das militärische
 Kontrollwesen.
-Art. 153
+Art. 155
+
+3
+4
+5
+
+6
+
+Fassung gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
+in Kraft seit 1. Juli 2006 (SR 152.31).
+[AS 1986 2353, 1991 112,1992 2394 Ziff. II 2489, 1997 2779]. Siehe heute die V vom
+10. Dez. 2004 über das militärische Kontrollwesen (SR 511.22).
+Aufgehoben gemäss Art. 26 Abs. 2 der Archivierungsverordnung vom 8. Sept. 1999
+(SR 152.11).
+
+235.11
+
+Verordnung
 
 2. Abschnitt: Anmeldung der Datensammlungen
 Art. 16
@@ -411,23 +435,11 @@ Ordentliche Anmeldung
 
 1 Die verantwortlichen Bundesorgane (Art. 16 DSG) melden alle von ihnen geführ-
 
-ten Datensammlungen vor deren Eröffnung beim Datenschutzbeauftragten an. Die
-Anmeldung enthält folgende Angaben:
+ten Datensammlungen vor deren Eröffnung beim Beauftragten an. Die Anmeldung
+enthält folgende Angaben:
 a.
-2
-3
-
-6
 
 Name und Adresse des verantwortlichen Bundesorgans;
-[AS 1986 2353, 1991 112,1992 2394 Ziff. II 2489, 1997 2779]. Siehe heute die V vom
-7. Dez. 1998 über das militärische Kontrollwesen (SR 511.22).
-Aufgehoben gemäss Art. 26 Abs.2 der Archivierungsverordnung vom 8. Sept. 1999
-(SR 152.11).
-
-235.11
-
-Verordnung
 
 b.
 
@@ -451,7 +463,8 @@ Kategorien der Empfänger der Daten;
 
 g.
 
-Kategorien der an der Datensammlung Beteiligten, das heisst Dritte, die Daten in eine Datensammlung eingeben und verändern dürfen;
+Kategorien der an der Datensammlung Beteiligten, das heisst Dritte, die
+Daten in eine Datensammlung eingeben und verändern dürfen;
 
 h.
 
@@ -464,9 +477,8 @@ Art. 17
 
 Vereinfachte Anmeldung und Veröffentlichung
 
-1 Folgende
+1 Folgende Datensammlungen bilden Gegenstand einer vereinfachten Anmeldung
 
-Datensammlungen bilden Gegenstand einer vereinfachten Anmeldung
 und Veröffentlichung, sofern die Bundesorgane sie ausschliesslich für verwaltungsinterne Zwecke verwenden:
 a.
 
@@ -504,6 +516,12 @@ h.
 
 Datensammlungen die beim Bundesarchiv hinterlegt sind.
 
+7
+
+235.11
+
+Datenschutz
+
 2 Die vereinfachte Anmeldung enthält folgende Angaben:
 
 a.
@@ -518,21 +536,14 @@ c.
 
 das Organ, bei dem das Auskunftsrecht geltend gemacht werden kann.
 
-3 Wenn ein Bundesorgan mehrere Datensammlungen verwaltet, die einer der in Ab-
+3 Wenn ein Bundesorgan mehrere Datensammlungen verwaltet, die einer der in
 
-satz 1 erwähnten Kategorien angehören, bilden diese Datensammlungen Gegenstand
-einer globalen Anmeldung.
-4 Der Datenschutzbeauftragte kann auf Ersuchen für andere Datensammlungen die
+Absatz 1 erwähnten Kategorien angehören, bilden diese Datensammlungen Gegenstand einer globalen Anmeldung.
+4 Der Beauftragte kann auf Ersuchen für andere Datensammlungen die vereinfachte
 
-vereinfachte Anmeldung zulassen, wenn diese die Persönlichkeit der betroffenen
-Personen nicht gefährden.
-7
-
-235.11
-
+Anmeldung zulassen, wenn diese die Persönlichkeit der betroffenen Personen nicht
+gefährden.
 Art. 18
-
-Datenschutz
 
 Ausnahmen von der Veröffentlichung
 
@@ -554,24 +565,29 @@ d.
 
 in Form von Jahrbüchern der Öffentlichkeit zugänglich sind.
 
-2 Artikel 7 Absätze 3 und 4 der Verordnung vom 14. Juni 19934
+2 Artikel 7 Absätze 3 und 4 der Verordnung vom 14. Juni 19936 über die Bearbei-
 
-über die Bearbeitung von Personendaten im präventiven Staatsschutz sind auf die Datensammlungen
+tung von Personendaten im präventiven Staatsschutz sind auf die Datensammlungen
 für die militärische Sicherheit sinngemäss anwendbar.
 
 3. Abschnitt: Bekanntgabe ins Ausland
 Art. 19
-1 Bundesorgane melden dem Datenschutzbeauftragten die Übermittlung von Daten-
+1 Bundesorgane melden dem Beauftragten die Übermittlung von Datensammlungen
 
-sammlungen und die regelmässige Bekanntgabe von Personendaten ins Ausland,
-wenn sie nicht ausdrücklich in einer gesetzlichen Bestimmung vorgesehen sind und
-die betroffenen Personen davon keine Kenntnis haben.
-2 Die schriftliche Anmeldung erfolgt vor der Bekanntgabe. Sie enthält folgende An-
+und die regelmässige Bekanntgabe von Personendaten ins Ausland, wenn sie nicht
+ausdrücklich in einer gesetzlichen Bestimmung vorgesehen sind und die betroffenen
+Personen davon keine Kenntnis haben.
+2 Die schriftliche Anmeldung erfolgt vor der Bekanntgabe. Sie enthält folgende
 
-gaben:
+Angaben:
+
+6
+
+8
+
 a.
 
-Name und Adresse des Organs, das die Personendaten bekanntgibt;
+Name und Adresse des Organs, das die Personendaten bekannt gibt;
 
 b.
 
@@ -583,7 +599,13 @@ Name und vollständige Bezeichnung der Datensammlung;
 
 d.
 
-Kategorien der bekanntgegebenen Personendaten;
+Kategorien der bekannt gegebenen Personendaten;
+
+[AS 1993 1979]
+
+235.11
+
+Verordnung
 
 e.
 
@@ -606,18 +628,8 @@ Datum der ersten Bekanntgabe.
 für den nämlichen Bearbeitungszweck kann Gegenstand einer globalen Anmeldung
 bilden.
 
-4
-
-8
-
-[AS 1993 1979]
-
-235.11
-
-Verordnung
-
 4. Abschnitt: Technische und organisatorische Massnahmen
-Art. 205
+Art. 207
 
 Grundsätze
 
@@ -625,16 +637,13 @@ Grundsätze
 
 lichen technischen und organisatorischen Massnahmen zum Schutz der Persönlichkeit und der Grundrechte der Personen, über die Daten bearbeitet werden. Bei der
 automatisierten Datenbearbeitung arbeiten die Bundesorgane mit dem Informatikstrategieorgan Bund (ISB) zusammen.
-2 Die verantwortlichen Bundesorgane melden dem Datenschutzbeauftragten unver-
+2 Die verantwortlichen Bundesorgane melden dem Beauftragten unverzüglich alle
 
-züglich alle Projekte zur automatisierten Bearbeitung von Personendaten, damit die
-Erfordernisse des Datenschutzes sogleich berücksichtigt werden. Die Meldung an
-den Datenschutzbeauftragten erfolgt über das ISB, wenn das Projekt auch bei diesem angemeldet werden muss.
-3 Der Datenschutzbeauftragte und das ISB arbeiten im Rahmen ihrer Aktivitäten be-
+Projekte zur automatisierten Bearbeitung von Personendaten, damit die Erfordernisse des Datenschutzes sogleich berücksichtigt werden. Die Meldung an den Datenschutzbeauftragten erfolgt über das ISB, wenn das Projekt auch bei diesem angemeldet werden muss.
+3 Der Beauftragte und das ISB arbeiten im Rahmen ihrer Aktivitäten betreffend die
 
-treffend die technischen Massnahmen zusammen. Der Datenschutzbeauftragte holt
-die Stellungnahme des ISB ein, bevor er solche Massnahmen empfiehlt.
-4 Im übrigen ist die Bundesinformatikverordnung vom 23. Februar 20006 anwend-
+technischen Massnahmen zusammen. Der Datenschutzbeauftragte holt die Stellungnahme des ISB ein, bevor er solche Massnahmen empfiehlt.
+4 Im übrigen ist die Bundesinformatikverordnung vom 23. Februar 20008 anwend-
 
 bar.
 Art. 21
@@ -644,6 +653,10 @@ Bearbeitungsreglement
 1 Die verantwortlichen Bundesorgane erstellen ein Bearbeitungsreglement für auto-
 
 matisierte Datensammlungen, die:
+
+7
+8
+
 a.
 
 besonders schützenswerte Daten oder Persönlichkeitsprofile beinhalten;
@@ -660,15 +673,23 @@ d.
 
 mit anderen Datensammlungen verknüpft sind.
 
+Fassung gemäss Anhang Ziff. II 7 der Bundesinformatikverordnung vom 23. Febr. 2000
+[AS 2000 1227].
+[AS 2000 1227. AS 2003 3687 Anhang Ziff I 1]. Siehe heute die V vom 26. Sept. 2003
+(SR 172.010.58).
+
+9
+
+235.11
+
+Datenschutz
+
 2 Das verantwortliche Bundesorgan legt seine interne Organisation in dem Bearbei-
 
 tungsreglement fest. Dieses umschreibt insbesondere die Datenbearbeitungs- und
 Kontrollverfahren und enthält alle Unterlagen über die Planung, Realisierung und
-den Betrieb der Datensammlung. Das Reglement enthält die für die Meldepflicht erforderlichen Angaben (Art. 16) sowie Angaben über:
-
-5
-6
-
+den Betrieb der Datensammlung. Das Reglement enthält die für die Meldepflicht
+erforderlichen Angaben (Art. 16) sowie Angaben über:
 a.
 
 das für den Datenschutz und die Datensicherheit der Daten verantwortliche
@@ -680,21 +701,11 @@ die Herkunft der Daten;
 
 c.
 
-die Zwecke, für welche die Daten regelmässig bekanntgegeben werden;
+die Zwecke, für welche die Daten regelmässig bekannt gegeben werden;
 
 d.
 
 die Kontrollverfahren und insbesondere die technischen und organisatorischen Massnahmen nach Artikel 20;
-
-Fassung gemäss Anhang Ziff. II 7 der Bundesinformatikverordnung vom 23. Febr. 2000,
-in Kraft seit 1. April 2000 (SR 172.010.58).
-SR 172.010.58
-
-9
-
-235.11
-
-Datenschutz
 
 e.
 
@@ -717,8 +728,9 @@ i.
 
 das Verfahren zur Ausübung des Auskunftsrechts.
 
-3 Das Reglement wird regelmässig aktualisiert. Es wird den zuständigen Kontrollorganen in einer für diese verständlichen Form zur Verfügung gestellt.
+3 Das Reglement wird regelmässig aktualisiert. Es wird den zuständigen Kontroll-
 
+organen in einer für diese verständlichen Form zur Verfügung gestellt.
 Art. 22
 
 Datenbearbeitung im Auftrag
@@ -728,8 +740,7 @@ Datenbearbeitung im Auftrag
 der Datenschutz gewährleistet ist.
 2 Das Bundesorgan, das Personendaten durch Dritte bearbeiten lässt, bleibt für den
 
-Datenschutz verantwortlich. Es sorgt dafür, dass die Daten auftragsgemäss bearbeitet
-werden, insbesondere was deren Verwendung und Bekanntgabe betrifft.
+Datenschutz verantwortlich. Es sorgt dafür, dass die Daten auftragsgemäss bearbeitet werden, insbesondere was deren Verwendung und Bekanntgabe betrifft.
 3 Untersteht der Dritte dem DSG nicht, vergewissert sich das verantwortliche Organ,
 
 dass andere gesetzliche Bestimmungen einen gleichwertigen Datenschutz gewährleisten, andernfalls stellt es diesen auf vertraglichem Wege sicher.
@@ -737,7 +748,11 @@ Art. 23
 
 Berater für den Datenschutz
 
-Die Bundeskanzlei und die Departemente bezeichnen jeweils mindestens einen Berater für den Datenschutz. Dieser Berater hat folgende Aufgaben:
+Die Bundeskanzlei und die Departemente bezeichnen jeweils mindestens einen
+Berater für den Datenschutz. Dieser Berater hat folgende Aufgaben:
+
+10
+
 a.
 
 Unterstützung der verantwortlichen Organe und Benützer;
@@ -749,6 +764,10 @@ Förderung der Information und der Ausbildung der Mitarbeiter;
 c.
 
 Mitwirkung beim Vollzug der Datenschutzvorschriften.
+
+235.11
+
+Verordnung
 
 5. Abschnitt: Besondere Bestimmungen
 Art. 24
@@ -762,13 +781,6 @@ sie von dem Bundesorgan, das die Personendaten erhebt, auf die Folgen der Auskun
 
 Bundesorgan, das die Personendaten systematisch mittels Fragebogen erhebt, auf die
 Freiwilligkeit der Auskunftserteilung hingewiesen werden.
-
-10
-
-235.11
-
-Verordnung
-
 Art. 25
 
 Persönliche Identifikationsnummer
@@ -794,29 +806,18 @@ Art. 26
 Bekanntgabe der Daten
 
 Das verantwortliche Bundesorgan meldet dem Datenempfänger die Aktualität und
-die Zuverlässigkeit der von ihm bekanntgegebenen Personendaten, soweit diese Informationen nicht aus den Daten selbst oder aus den Umständen ersichtlich sind.
-Art. 27 7
+die Zuverlässigkeit der von ihm bekannt gegebenen Personendaten, soweit diese
+Informationen nicht aus den Daten selbst oder aus den Umständen ersichtlich sind.
+Art. 279
 
 Angebot an das Bundesarchiv
 
-1
+1 Die Bundesorgane bieten nach dem Bundesgesetz vom 26. Juni 199810 über die
 
-Die Bundesorgane bieten nach dem Bundesgesetz vom 26. Juni 19988 über die Archivierung alle Personendaten, die sie nicht mehr ständig benötigen, dem Schweizerischen Bundesarchiv zur Übernahme an, soweit sie nicht selbst für deren Archivierung zuständig sind.
+Archivierung alle Personendaten, die sie nicht mehr ständig benötigen, dem Schweizerischen Bundesarchiv zur Übernahme an, soweit sie nicht selbst für deren Archivierung zuständig sind.
 
-2
-
-Die Bundesorgane vernichten die Personendaten, die vom Schweizerischen Bundesarchiv als nicht archivwürdig bezeichnet wurden, ausser wenn sie:
-
-7
-8
-
-a.
-
-anonymisiert sind;
-
-b.
-
-zu Beweis- oder Sicherungszwecken erhalten bleiben müssen.
+9
+10
 
 Fassung gemäss Art. 27 Ziff. 2 der Archivierungsverordnung vom 8. Sept. 1999
 (SR 152.11).
@@ -828,20 +829,34 @@ SR 152.1
 
 Datenschutz
 
+2 Die Bundesorgane vernichten die Personendaten, die vom Schweizerischen Bun-
+
+desarchiv als nicht archivwürdig bezeichnet wurden, ausser wenn sie:
+a.
+
+anonymisiert sind;
+
+b.
+
+zu Beweis- oder Sicherungszwecken erhalten bleiben müssen.
+
 3. Kapitel:
-Register der Datensammlungen, eidgenössischer Datenschutzbeauftragter und Eidgenössische Datenschutzkommission
+Register der Datensammlungen, Eidgenössischer Datenschutz- und
+Öffentlichkeitsbeauftragter und Eidgenössische Datenschutz- und
+Öffentlichkeitskommission11
 1. Abschnitt: Register und Registrierung von Datensammlungen
 Art. 28
 
 Register der Datensammlungen
 
-1 Das
+1 Das vom Beauftragten geführte Register enthält die Informationen nach den Arti-
 
-vom Datenschutzbeauftragten geführte Register enthält die Informationen
-nach den Artikeln 3, 16 und 17.
-2 Das Register ist öffentlich und kann beim Datenschutzbeauftragten kostenlos ein-
+keln 3, 16 und 17.
+2 Das
 
-gesehen werden.
+Register ist öffentlich und kann beim Beauftragten kostenlos eingesehen
+werden.
+
 3 Eine Liste der registrierten Datensammlungen wird periodisch im Bundesblatt ver-
 
 öffentlicht.
@@ -852,74 +867,95 @@ Registrierung von Datensammlungen
 1 Liegt eine vollständige und formgerechte Anmeldung vor, registriert der Daten-
 
 schutzbeauftragte die Datensammlung. Bevor die Datensammlung registriert wird,
-prüft der Datenschutzbeauftragte summarisch die Rechtmässigkeit der Datenbearbeitung.
+prüft der Beauftragte summarisch die Rechtmässigkeit der Datenbearbeitung.
 2 Wenn die zu registrierende Datensammlung die Vorschriften des Datenschutzes
 
-verletzt, empfiehlt der Datenschutzbeauftragte, die vorgesehene Datenbearbeitung
-zu ändern, einzustellen oder zu unterlassen. Er schiebt die Registrierung auf, bis die
-Rechtslage geklärt ist.
+verletzt, empfiehlt der Beauftragte, die vorgesehene Datenbearbeitung zu ändern,
+einzustellen oder zu unterlassen. Er schiebt die Registrierung auf, bis die Rechtslage
+geklärt ist.
 3 Wenn der Inhaber seine Datensammlung nicht oder nur unvollständig anmeldet,
-setzt ihm der Datenschutzbeauftragte eine Frist, um seinen Verpflichtungen nachzukommen. Nach Ablauf der Frist kann er gestützt auf die Angaben, die ihm zur Verfügung stehen, von Amtes wegen die Datensammlung registrieren oder die Einstellung der Bearbeitung empfehlen.
 
-2. Abschnitt: Eidgenössischer Datenschutzbeauftragter
-Art. 30
+setzt ihm der Beauftragte eine Frist, um seinen Verpflichtungen nachzukommen.
+Nach Ablauf der Frist kann er gestützt auf die Angaben, die ihm zur Verfügung
+stehen, von Amtes wegen die Datensammlung registrieren oder die Einstellung der
+Bearbeitung empfehlen.
 
-Sitz und Rechtsstellung
-
-1 Sitz und Sekretariat des Datenschutzbeauftragten befinden sich in Bern.
-2 Das Dienstverhältnis des Sekretariats des Datenschutzbeauftragten bestimmt sich
-nach dem Beamtengesetz9 sowie nach dessen Vollzugsbestimmungen.
-
-Art. 31
-
-Beziehungen zu anderen Behörden und privaten Personen
-
-1 Der Datenschutzbeauftragte verkehrt mit dem Bundesrat über den Vorsteher des
-
-Eidgenössischen Justiz- und Polizeidepartements. Dieser übermittelt dem Bundesrat
-
-9
+11
 
 12
 
-SR 172.221.10
+Ausdruck gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
+in Kraft seit 1. Juli 2006 (SR 152.31). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 235.11
 
 Verordnung
 
-alle Empfehlungen und Berichte des Datenschutzbeauftragten, selbst wenn er diesen
-nicht zustimmen kann.
-2 Der Datenschutzbeauftragte verkehrt direkt mit den anderen Verwaltungseinheiten,
+2. Abschnitt:
+Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter
+Art. 30
 
-mit dem Bundesgericht, dem Eidgenössischen Versicherungsgericht, den Schiedsund Rekurskommissionen, den ausländischen Datenschutzbehörden und mit allen
-anderen Behörden und privaten Personen, die der Datenschutzgesetzgebung des
-Bundes unterstehen.
+Sitz und Rechtsstellung
+
+1 Sitz und Sekretariat des Beauftragten befinden sich in Bern.
+2 Das Dienstverhältnis des Sekretariats des Beauftragten bestimmt sich nach dem
+
+Beamtengesetz12 sowie nach dessen Vollzugsbestimmungen.
+Art. 31
+
+Beziehungen zu anderen Behörden und privaten Personen
+
+1 Der Beauftragte verkehrt mit dem Bundesrat über den Vorsteher des Eidgenössi-
+
+schen Justiz- und Polizeidepartements. Dieser übermittelt dem Bundesrat alle Empfehlungen und Berichte des Datenschutzbeauftragten, selbst wenn er diesen nicht
+zustimmen kann.
+2 Der Beauftragte verkehrt direkt mit den anderen Verwaltungseinheiten, mit dem
+
+Bundesgericht, dem Eidgenössischen Versicherungsgericht, den Schieds- und
+Rekurskommissionen, den ausländischen Datenschutzbehörden und mit allen anderen Behörden und privaten Personen, die der Datenschutzgesetzgebung des Bundes
+oder der Gesetzgebung über das Öffentlichkeitsprinzip der Verwaltung unterstehen.13
 Art. 32
 
 Dokumentation
 
-1 Die Bundesämter legen dem Datenschutzbeauftragten alle Rechtssetzungsentwürfe
+1 Die Bundesämter legen dem Beauftragten alle Rechtssetzungsentwürfe vor, welche
 
-vor, welche die Bearbeitung von Personendaten und den Datenschutz betreffen. Die
-Departemente und die Bundeskanzlei teilen ihm ihre Entscheide in anonymisierter
-Form sowie ihre Richtlinien im Bereich des Datenschutzes mit.
-2 Der Datenschutzbeauftragte muss über eine für seine Tätigkeit ausreichende Do-
+die Bearbeitung von Personendaten, den Datenschutz sowie den Zugang zu amtlichen Dokumenten betreffen. Im Bereich des Datenschutzes teilen ihm die Departemente und die Bundeskanzlei ihre Entscheide in anonymisierter Form sowie ihre
+Richtlinien mit.14
+2 Der Beauftragte muss über eine für seine Tätigkeit ausreichende Dokumentation
 
-kumentation verfügen. Er betreibt ein unabhängiges Informationssystem für die Dokumentation, die Aktenregistratur und das Register der Datensammlungen.
-3 Die Eidgenössische Datenschutzkommission hat Zugriff auf die wissenschaftliche
+verfügen. Er betreibt ein unabhängiges Informationssystem für die Dokumentation,
+die Aktenregistratur und das Register der Datensammlungen.
+3 Die Eidgenössische Datenschutz- und Öffentlichkeitskommission hat Zugriff auf
 
-Dokumentation des Datenschutzbeauftragten.
+die wissenschaftliche Dokumentation des Beauftragten.
 Art. 33
 
 Gebühren
 
-1 Für die Gutachten (Art. 28 DSG) des Datenschutzbeauftragten wird eine Gebühr
+1 Für die Gutachten (Art. 28 DSG) des Beauftragten wird eine Gebühr erhoben. Die
 
-erhoben. Die Bestimmungen der Verordnung vom 30. Oktober 198510 über Gebühren für Dienstleistungen des Bundesamtes für Justiz sind anwendbar.
-2 Gegenüber
+Bestimmungen der Verordnung vom 30. Oktober 198515 über Gebühren für Dienstleistungen des Bundesamtes für Justiz sind anwendbar.
+12
+13
+14
+15
 
-Verwaltungseinheiten des Bundes, Behörden und der Kantone wird
+SR 172.221.10
+Fassung gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
+in Kraft seit 1. Juli 2006 (SR 152.31).
+Fassung gemäss Anhang 2 Ziff. 3 der Öffentlichkeitsverordnung vom 24. Mai 2006,
+in Kraft seit 1. Juli 2006 (SR 152.31).
+SR 172.041.14
+
+13
+
+235.11
+
+Datenschutz
+
+2 Gegenüber Verwaltungseinheiten des Bundes, Behörden und der Kantone wird
+
 keine Gebühr erhoben.
 Art. 34
 
@@ -927,10 +963,7 @@ Prüfung der Datenbearbeitung von Personendaten
 
 1 Für die Abklärung des Sachverhalts nach den Artikeln 27 und 29 DSG, insbeson-
 
-dere bei der Prüfung der Rechtmässigkeit der Datenbearbeitung, kann der Datenschutzbeauftragte vom Inhaber der Datensammlung insbesondere folgende Auskünfte verlangen:
-
-10
-
+dere bei der Prüfung der Rechtmässigkeit der Datenbearbeitung, kann der Beauftragte vom Inhaber der Datensammlung insbesondere folgende Auskünfte verlangen:
 a.
 
 technische und organisatorische Massnahmen (Art. 8–10, 20), die getroffen
@@ -952,14 +985,6 @@ e.
 
 die Art der Bekanntgabe der Daten;
 
-SR 172.041.14
-
-13
-
-235.11
-
-Datenschutz
-
 f.
 
 die Beschreibung der Datenfelder und die Organisationseinheiten, die darauf
@@ -969,83 +994,68 @@ g.
 
 Art und Umfang des Zugriffs der Benutzer auf die Daten der Datensammlung.
 
-2 Bei Bekanntgaben ins Ausland kann der Datenschutzbeauftragte zusätzliche Anga-
+2 Bei Bekanntgaben ins Ausland kann der Beauftragte zusätzliche Angaben verlangen, insbesondere über die Bearbeitungsmöglichkeiten des Datenempfängers oder
+über die zum Datenschutz getroffenen Massnahmen.
 
-ben verlangen, insbesondere über die Bearbeitungsmöglichkeiten des Datenempfängers oder über die zum Datenschutz getroffenen Massnahmen.
-
-3. Abschnitt: Eidgenössische Datenschutzkommission
+3. Abschnitt:
+Eidgenössische Datenschutz- und Öffentlichkeitskommission
 Art. 35
 1 Die Kommission kann verlangen, dass ihr Datenbearbeitungen vorgelegt werden.
-2 Sie gibt dem Datenschutzbeauftragten ihre Entscheide bekannt.
-3 Im übrigen ist die Verordnung vom 3. Februar 199311 über Organisation und Verfahren eidgenössischer Rekurs- und Schiedskommissionen anwendbar.
+2 Sie gibt dem Beauftragten ihre Entscheide bekannt.
+3 Im übrigen ist die Verordnung vom 3. Februar 199316 über Organisation und Ver-
+
+fahren eidgenössischer Rekurs- und Schiedskommissionen anwendbar.
+
+16
+
+14
+
+SR 173.31
+
+235.11
+
+Verordnung
 
 4. Kapitel: Schlussbestimmungen
 Art. 36
 
 Änderung des bisherigen Rechts
 
-1. - 2. ...12
-3. Die Verodnung vom 11. Dezember 198913 über die Dienststelle für Verwaltungskontrolle wird wie folgt geändert:
+1.–2. ...17
+3. Die Verordnung vom 11. Dezember 198918 über die Dienststelle für Verwaltungskontrolle wird wie folgt geändert:
 Art. 6 Abs. 2 erster Satz
 ...
-4. Die Verordnung vom 31. August 199214 über das provisorische Staatsschutz-Informations-System wird wie folgt geändert:
+4. Die Verordnung vom 31. August 199219 über das provisorische
+Staatsschutz-Informations-System wird wie folgt geändert:
 Ingress
 ...
 Art. 5 Sachüberschrift
 ...
-
-11
-12
-13
-14
-
-14
-
-SR 173.31
-Aufgehoben durch Anhang Ziff. II 7 der Bundesinformatikverordnung vom 23. Febr.
-2000, in Kraft seit 1. April 2000 (SR 172.010.58).
-[AS 1995 363]
-SR 172.213.60 . Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Verordnung
-
-235.11
-
 Art. 18
 Aufgehoben
 Art. 20 Abs. 1
 ...
 Art. 22
 Aufgehoben
-5. Die Verordnung vom 26. Oktober 198815 über die Eidgenössische Volkszählung
-1990 wird wie folgt geändert:
+5. Die Verordnung vom 26. Oktober 198820 über die Eidgenössische
+Volkszählung 1990 wird wie folgt geändert:
 Art. 28 Abs. 2 erster Satz und Abs. 4
 2 Erster Satz aufgehoben
 
-4...
-
+...
 Art. 29 Sachüberschrift
 ...
-6. Die Verordnung vom 27. Juni 199016 über das automatisierte Fahndungssystem
-wird wie folgt geändert:
-Ingress
-...
-7. Die Verordnung vom 1. Dezember 198617 über das Nationale Zentralbüro
-INTERPOL Schweiz wird wie folgt geändert:
-Ingress
-...
-Art. 14 Abs. 1
-...
-Art. 16 Abs. 1
-...
 
-15
-16
 17
+18
+19
+20
 
-SR 431.112.1 . Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 172.213.61. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 172.213.56 . Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Aufgehoben durch Anhang Ziff. II 7 der Bundesinformatikverordnung vom
+23. Febr. 2000 [AS 2000 1227].
+[AS 1995 363]
+[AS 1992 1659, 1996 3101, 1999 704 Ziff. II 7. AS 1999 3461 Art. 24]
+[AS 1988 1915. AS 1999 921 Art. 41]
 
 15
 
@@ -1053,9 +1063,22 @@ SR 172.213.56 . Die hiernach aufgeführten Änd. sind eingefügt in der genannte
 
 Datenschutz
 
+6. Die Verordnung vom 27. Juni 199021 über das automatisierte Fahndungssystem
+wird wie folgt geändert:
+Ingress
+...
+7. Die Verordnung vom 1. Dezember 198622 über das Nationale Zentralbüro
+INTERPOL Schweiz wird wie folgt geändert:
+Ingress
+...
+Art. 14 Abs. 1
+...
+Art. 16 Abs. 1
+...
 Art. 17 Abs. 2 zweiter Satzteil
 ...
-8. Die Verordnung vom 1. Dezember 198618 über den Erkennungsdienst der Bundesanwaltschaft wird wie folgt geändert:
+8. Die Verordnung vom 1. Dezember 198623 über den Erkennungsdienst
+der Bundesanwaltschaft wird wie folgt geändert:
 Ingress
 ...
 Art. 20 Abs. 2
@@ -1068,21 +1091,37 @@ Art. 37
 
 1 Die Datensammlungen, die bei Inkrafttreten des Datenschutzgesetzes und dieser
 
-Verordnung in Bearbeitung stehen, sind beim Datenschutzbeauftragten bis zum
-30. Juni 1994 anzumelden.
-2 Die technischen und organisatorischen Massnahmen (Artikel
+Verordnung in Bearbeitung stehen, sind beim Beauftragten bis zum 30. Juni 1994
+anzumelden.
+2 Die technischen und organisatorischen Massnahmen (Artikel 8–11, 20 und 21) sind
 
-8–11, 20 und 21)
-sind innerhalb von fünf Jahren nach Inkrafttreten der vorliegenden Verordnung für
-sämtliche automatisierten Bearbeitungen und Datensammlungen zu verwirklichen.
+innerhalb von fünf Jahren nach Inkrafttreten der vorliegenden Verordnung für sämtliche automatisierten Bearbeitungen und Datensammlungen zu verwirklichen.
+
+21
+22
+23
+
+16
+
+[AS 1990 1070 1591 Ziff. I 4, 1993 3293. AS 1995 3641 Art. 23 Abs. 1]
+SR 351.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+[AS 1986 2346, 1990 1591 Ziff. I 5 1879, 1992 1618 Anhang Ziff. 6, 1996 3099,
+1998 1562 2337 Anhang 3 Ziff. 3, 2000 1369 Art. 30 Ziff. 1 2949]
+
+235.11
+
+Verordnung
+
 Art. 38
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1993 in Kraft.
 
+17
+
+235.11
+
 18
 
-16
-
-SR 172.213.57 . Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Datenschutz
