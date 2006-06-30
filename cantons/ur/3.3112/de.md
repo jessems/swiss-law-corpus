@@ -1,769 +1,1357 @@
 ---
 jurisdiction: "UR"
 number: "3.3112"
-title: "VERORDNUNG über das öffentliche Beschaffungswesen"
+title: "Submissionsverordnung des Kantons Uri"
 lang: "de"
-version: "1997-04-01"
-source: "https://www.lexfind.ch/tolv/88416/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/88426/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17903"
 format: "pdf"
 ---
 
-3. 3112
-(Mai 1997)
-
-VERORDNUNG
-über das öffentliche Beschaffungswesen (Submissionsverordnung)
-(vom 11. Dezember 1996)
+3.3112
+Submissionsverordnung des Kantons Uri (SubV)
+(vom 15. Februar 20061; Stand am 1. Juli 2006)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 11 des Bundesgesetzes über den Binnenmarkt
-(BGBM)1), auf Artikel 3 und 13 der Interkantonalen Vereinbarung über das
-öffentliche Beschaffungswesen (IVöB)2) und auf Artikel 90 Absatz 2 der
-Kantonsverfassung (KV)3),
+gestützt auf Artikel 11 des Bundesgesetzes vom 6. Oktober 1995 über den
+Binnenmarkt (BGBM)2, auf Artikel 3 und 13 der Interkantonalen Vereinbarung vom 25. November 1994/15. März 2001 über das öffentliche Beschaffungswesen (IVöB)3 und auf Artikel 90 Absatz 2 der Kantonsverfassung
+(KV)4,
 beschliesst:
 1. Kapitel:
 
 ALLGEMEINE BESTIMMUNGEN
 
-1. Abschnitt: Zweck und Begriffe
-Artikel 1
-1 Diese Verordnung regelt die Vergabe öffentlicher Aufträge.
-2 Sie vollzieht das Bundesgesetz über den Binnenmarkt1) und die Interkantonale Vereinbarung über das öffentliche Beschaffungswesen2).
-3 Wo diese Verordnung Funktionen oder Personen bezeichnet, gilt sie für
-beide Geschlechter.
+1. Abschnitt:
 
-2. Abschnitt: Geltungsbereich
-Artikel 2
-Auftragsarten
-Diese Verordnung gilt für Bauaufträge, Lieferaufträge und Dienstleistungsaufträge. Die Anhänge I und II gelten als Bestandteil dieser Verordnung.
-Artikel 3
-Auftraggeber
-1 Dieser Verordnung unterstehen als Auftraggeber:
-a) der Kanton und seine öffentlich-rechtlichen Körperschaften und Anstalten. Die Urner Kantonalbank fällt nicht unter diese Verordnung;
-b) die Korporationen Uri und Ursern;
-1) SR 943.02
-2) SR 172.056.4
-3) RB 1.1101
+Zweck und Geltungsbereich
+
+Artikel 1
+
+Inhalt und Zweck
+
+1 Diese Verordnung regelt die Vergabe öffentlicher Aufträge. Sie vollzieht
+
+das Bundesgesetz über den Binnenmarkt im Bereich des öffentlichen
+Beschaffungswesens und die Interkantonale Vereinbarung über das öffentliche Beschaffungswesen.
+2 Die Verordnung bezweckt insbesondere:
+
+a) den wirksamen Wettbewerb unter den Anbietenden zu fördern;
+b) die Gleichbehandlung aller Anbietenden sowie eine unparteiische
+Vergabe zu gewährleisten;
+c) den wirtschaftlichen Einsatz öffentlicher Mittel zu fördern;
+d) die Transparenz und den Rechtsschutz bei Vergabeverfahren sicherzustellen.
+
+AB vom 24. Februar 2006
+SR 943.02
+RB 3.3111
+4
+RB 1.1101
+1
+2
+3
 
 1
 
-3. 3112
-(Mai 1997)
+3.3112
+Artikel 2
 
-c) die Gemeinden und Gemeindeverbände;
-d) andere Organisationen und Unternehmungen, an denen ein Auftraggeber nach Buchstabe a, b oder c mit beherrschendem Einfluss beteiligt ist.
-2 Dieser Verordnung ebenfalls unterstellt sind Bau-, Liefer- und Dienstleistungsaufträge,
-a) die von der öffentlichen Hand mit insgesamt mehr als 50 Prozent der Gesamtkosten unterstützt werden; und
-b) deren Gesamtwert der Aufträge die Schwellenwerte des WTO-Übereinkommens1) erreicht oder übersteigt.
-3 Der Kanton veröffentlicht periodisch ein Verzeichnis der öffentlichen und
-privaten Unternehmen, die als Auftraggeber nach Absatz 1 gelten. Dieses
-Verzeichnis hat nur hinweisenden Charakter.
+Geltungsbereich
+
+Diese Verordnung gilt für Vergaben innerhalb und ausserhalb des Staatsvertragsbereichs.
+2. Abschnitt:
+
+Grundsätze zum Auftrag
+
+Artikel 3
+
+Auftragsarten
+
+1 Im Staatsvertragsbereich findet diese Verordnung Anwendung auf die
+
+Bauaufträge, Dienstleistungen und Lieferungen, die in den Staatsverträgen
+und deren Anhängen aufgeführt sind.
+2 Ausserhalb des Staatsvertragsbereichs findet diese Verordnung zudem
+
+Anwendung auf alle übrigen Arten öffentlicher Beschaffungen.
 Artikel 4
 
-Anbieter
+Auftragswert
+a) im Allgemeinen
 
-1 Diese Verordnung ist anwendbar auf Angebote von Anbietern mit Nieder-
+1 Der Auftragswert bestimmt sich nach dem Gesamtwert des einzelnen
 
-lassung oder Sitz in der Schweiz.
-2 Anbieter aus Vertragsstaaten des WTO-Übereinkommens1) werden nach
+Auftrags.
 
-Massgabe des WTO-Übereinkommens gleich behandelt wie Anbieter aus
-der Schweiz. Eine weitergehende Gleichbehandlung gilt nur im Rahmen von
-Gegenrechtsvereinbarungen.
+2 Enthält ein Auftrag die Option auf Folgeaufträge, so ist der Gesamtwert
+
+massgebend.
+
+3 Bei der Berechnung des Auftragswerts wird jede Art der Vergütung, ohne
+
+Mehrwertsteuer, berücksichtigt.
+
+4 Ein Auftrag darf nicht in der Absicht aufgeteilt werden, die Anwendung der
+
+Vergabebestimmungen zu umgehen.
 Artikel 5
-Gegenrechtsvereinbarung
-Der Landrat kann Gegenrechtsvereinbarungen im Sinne von Artikel 4 abschliessen.
-Artikel 6
-Ausnahmen
-Aufträge müssen nicht nach den Bestimmungen dieser Verordnung vergeben werden, wenn:
-a) bei Anbietern mit Niederlassung oder Sitz in der Schweiz die Voraussetzungen nach Artikel 3 BGBM2) erfüllt sind. Das gilt, unter Beachtung des
-Grundsatzes der Verhältnismässigkeit, insbesondere zur Wahrung folgender überwiegender öffentlicher Interessen:
-1. Schutz von Leben und Gesundheit von Mensch, Tier und Pflanzen;
-2. Schutz der natürlichen Umwelt;
-3. Lauterkeit des Handelsverkehrs und des Konsumentenschutzes;
-4. sozialpolitische und energiepolitische Ziele;
-5. Gewährleistung eines hinreichenden Ausbildungsstandes für bewilligungspflichtige Berufstätigkeiten.
-1) SR 0.632.231.42
-2) SR 943.02
+
+im Besonderen
+
+1 Bei Bauaufträgen im Staatsvertragsbereich ist der Gesamtwert aller
+
+Bauaufträge massgebend, die der Realisierung des betroffenen Bauwerks
+dienen.
+2 Werden mehrere gleichartige Liefer- oder Dienstleistungsaufträge
+
+vergeben oder wird ein Liefer- oder Dienstleistungsauftrag in mehrere
+gleichartige Einzelaufträge (Lose) unterteilt, gilt als Auftragswert:
+a) entweder der tatsächliche Gesamtwert der während der letzten zwölf
+Monate vergebenen und wiederkehrenden Aufträge;
+b) oder der geschätzte Gesamtwert des Auftrags.
 
 2
 
-3. 3112
-(Mai 1997)
+3.3112
+3 Für Liefer- und Dienstleistungsaufträge in der Form von Leasing, Miete
 
-b) bei Anbietern aus einem WTO-Staat die Voraussetzungen nach Artikel 10
-IVöB1) erfüllt sind. Das gilt für Aufträge,
-1. an Behinderteninstitutionen, Wohltätigkeitseinrichtungen und Strafanstalten;
-2. die im Rahmen von Agrar- und Ernährungshilfsprogrammen erteilt
-werden;
-3. die aufgrund eines völkerrechtlichen Vertrages zwischen den Vertragsstaaten des WTO-Übereinkommens oder der Schweiz und anderen
-Staaten über ein gemeinsam zu verwirklichendes und zu tragendes
-Objekt vergeben werden;
-4. die aufgrund eines besonderen Verfahrens einer internationalen Organisation vergeben werden;
-5. für die Beschaffung von Waffen, Munition oder Kriegsmaterial und für
-die Erstellung von Bauten der Kampf- und Führungsinfrastruktur von
-Gesamtverteidigung und Armee;
-6. welche bei Anwendung der ordentlichen Vergabeordnung die Sittlichkeit, die öffentliche Ordnung, die öffentliche Sicherheit, den Schutz von
-Gesundheit und Leben von Mensch, Tier und Pflanzen oder Schutzrechte des geistigen Eigentums gefährden oder verletzen würden.
+oder Miet-Kauf sowie für Beschaffungen, die nicht ausdrücklich einen
+Gesamtpreis vorsehen, gilt als Auftragswert:
+a) bei Verträgen mit bestimmter Dauer: der geschätzte Gesamtwert;
+b) bei Verträgen mit unbestimmter Laufzeit: die monatliche Rate multipliziert mit 48.
+Artikel 6
+
+Vergabestelle
+a) im Allgemeinen
+
+1 Dieser Verordnung unterstehen als Vergabestelle:
+
+a) der Kanton und seine öffentlich-rechtlichen Körperschaften und
+Anstalten. Die Urner Kantonalbank fällt nicht unter diese Verordnung;
+b) die Korporationen Uri und Ursern;
+c) die Gemeinden und Gemeindeverbände;
+d) andere Organisationen und Unternehmungen, an denen eine Vergabestelle nach Buchstabe a, b oder c mit beherrschendem Einfluss beteiligt
+ist;
+e) andere Träger kantonaler oder kommunaler Aufgaben, mit Ausnahme
+derer kommerziellen oder industriellen Tätigkeiten;
+f) Behörden sowie öffentliche und private Unternehmen, die mit
+ausschliesslichen oder besonderen Rechten ausgestattet sind, jeweils in
+den Sektoren Wasser-, Energie- und Verkehrsversorgung sowie Telekommunikation. Sie unterstehen dieser Vereinbarung nur für Aufträge,
+die sie zur Durchführung ihrer Tätigkeit in diesen Bereichen vergeben.
+2 Dieser Verordnung ebenfalls unterstellt sind Vergabestellen für Aufträge,
+
+die von der öffentlichen Hand mit insgesamt mehr als 50 Prozent der
+Gesamtkosten unterstützt werden.
+
+3 Die zuständige Direktion5 veröffentlicht periodisch ein Verzeichnis der
+
+öffentlichen und privaten Unternehmen, die als Vergabestelle nach
+Absatz 1und 2 gelten. Dieses Verzeichnis hat nur hinweisenden Charakter.
+Artikel 7
+
+b) Ausnahmen
+
+1 Diese Verordnung findet keine Anwendung auf Aufträge an Behindertenin-
+
+stitutionen, Wohltätigkeitseinrichtungen und Strafanstalten sowie auf die
+Beschaffung von Waffen und Munition.
+
+2 Aufträge müssen nicht nach dieser Verordnung vergeben werden, wenn
+
+a) die öffentliche Ordnung oder Sicherheit gefährdet ist;
+5
+
+Baudirektion; siehe Organisationsreglement (RB 2.3322).
+
+3
+
+3.3112
+b) der Schutz von Leben und Gesundheit von Mensch, Tier oder Pflanzen
+es erfordert;
+c) Schutzrechte des geistigen Eigentums verletzt werden.
+3. Abschnitt:
+
+Grundsätze zum Angebot
+
+Artikel 8
+
+Arbeitsschutzbestimmungen und Arbeitsbedingungen
+
+1 Die Vergabestelle stellt vertraglich sicher, dass die Anbietenden:
+
+a) die massgeblichen Bestimmungen über den Arbeitsschutz und die
+Arbeitsbedingungen sowie die Gleichbehandlung von Frau und Mann
+einhalten;
+b) Dritte, denen sie Aufträge weiterleiten oder bei denen sie Personal
+einmieten, ebenfalls vertraglich verpflichten, die Arbeitsschutzbestimmungen und die Arbeitsbedingungen sowie die Gleichbehandlung von
+Frau und Mann einzuhalten.
+2 Als Arbeitsbedingungen gelten die Vorschriften der Gesamt- und der
+
+Normalarbeitsverträge;wo diese fehlen, gelten die orts- und berufsüblichen
+Vorschriften.
+Artikel 9
+
+Selbstdeklaration
+
+1 Die Vergabestelle kann von den Anbietenden die Erklärung (Selbstdekla-
+
+ration) verlangen, dass sie insbesondere:
+a) die massgeblichen Bestimmungen über den Arbeitsschutz und die
+Arbeitsbedingungen einhalten;
+b) Dritte, denen sie Aufträge weitergeben, ebenfalls vertraglich verpflichten,
+die massgeblichen Bestimmungen über den Arbeitsschutz und die
+Arbeitsbedingungen einzuhalten;
+c) sämtliche zur Zahlung fälligen Steuern und Sozialversicherungsbeiträge
+bezahlt haben;
+d) keine Absprachen oder andere wettbewerbsbeeinträchtigende Massnahmen getroffen haben;
+e) sich weder in einem Nachlass- oder Konkursverfahren befinden noch bei
+ihnen in den vergangenen zwölf Monaten eine Pfändung vollzogen
+worden ist.
+2 Auf Verlangen haben die Anbietenden die Richtigkeit der gemachten
+
+Angaben nachzuweisen und die Vergabestelle zur Nachprüfung zu bevollmächtigen.
+3 Die Vergabestelle kann von den Anbietenden, die sich in einem Nachlass-
+
+verfahren befinden oder gegen die Pfändungen im Sinne von Absatz 1
+4
+
+3.3112
+Buchstabe e vollzogen worden sind, vor der Zuschlagserteilung eine angemessene Sicherheit verlangen.
+Artikel 10
+
+Arbeitsgemeinschaft
+
+1 Die Arbeitsgemeinschaft muss insgesamt die Eignungskriterien der
+
+Ausschreibung erfüllen.
+
+2 Das gemeinsame Angebot muss mindestens die Zusammensetzung, die
+
+Beteiligungsquoten, die interne Arbeitsverteilung und die Vertretungsverhältnisse der Arbeitsgemeinschaft angeben.
+Artikel 11
+
+Subunternehmende
+
+1 Die Vergabestelle kann von den Anbietenden Auskunft verlangen, ob und
+
+welche Subunternehmerverträge abgeschlossen werden sollen. Bei grösseren Aufträgen muss sie diese Auskunft verlangen.
+2 Die Vergabestelle kann von den Anbietenden insbesondere folgende
+
+Angaben verlangen:
+a) Art und Umfang der Leistungen, die untervergeben werden sollen;
+b) Name und Sitz der an der Ausführung beteiligten Unternehmen;
+c) Nachweis der Eignung dieser Unternehmen.
+3 Die Vergabestelle stellt sicher, dass die Anbietenden nur Unternehmen
+als Subunternehmer oder Subunternehmerin beiziehen, die sich ihrerseits
+verpflichten, die massgeblichen Bestimmungen über den Arbeitsschutz und
+die Arbeitsbedingungen einzuhalten. Sie kann von den Subunternehmenden
+eine Selbstdeklaration nach Artikel 9 verlangen.
+4. Abschnitt:
+
+Anwendbares Recht
+
+Artikel 12
+
+Anwendbares Recht
+
+1 Vergaben unterstehen grundsätzlich dem Recht, das am Sitz der Vergabe-
+
+stelle gilt.
+
+2 Vergaben, an denen mehrere Vergabestellen beteiligt sind, unterstehen
+
+dem Recht am Sitz der hauptsächlichsten Vergabestelle.
+
+3 Vergaben durch eine gemeinsame Trägerschaft unterstehen dem Recht
+
+am Sitz der Trägerschaft.
+
+4 Lässt sich das anwendbare Recht nach den Absätzen 1 bis 3 nicht ermit-
+
+teln, gilt das Recht am Ort des Schwergewichts der Tätigkeit oder der
+Arbeitsausführung.
+
+5
+
+3.3112
+5 Abweichende Vereinbarungen bleiben vorbehalten. Solche sind in den
+
+Ausschreibungsunterlagen bekannt zu geben.
+
+6 Für interkantonale Vergaben des Kantons kann der Regierungsrat im
+
+Einzelfall oder durch einen interkantonalen Vertrag von dieser Bestimmung
+abweichen. In diesen Fällen hat er das anwendbare Recht rechtzeitig,
+spätestens in den Ausschreibungsunterlagen, bekannt zu geben.
+Artikel 13
+
+Gegenrecht
+
+1 Diese Verordnung ist anwendbar auf Angebote von Anbietenden mit Sitz
+
+oder Wohnsitz in der Schweiz.
+
+2 Anbietende aus Vertragsstaaten werden nach Massgabe des Staatsver-
+
+trags gleich behandelt wie solche aus der Schweiz. Eine weitergehende
+Gleichbehandlung gilt nur im Rahmen von Gegenrechtsvereinbarungen.
+3 Der Landrat kann Gegenrechtsvereinbarungen nach Absatz 2 absch-
+
+liessen.
+
 2. Kapitel:
 
 VERGABEVERFAHREN
 
-1. Abschnitt: Grundsätze
-Artikel 7
-1 Bei der Vergabe von Aufträgen werden folgende Grundsätze eingehalten:
+1. Abschnitt:
 
-a) Der Auftraggeber achtet in allen Phasen des Verfahrens darauf, dass die
-Anbieter gleich behandelt und nicht diskriminiert werden.
-b) Der Auftraggeber behandelt alle Angaben und Unterlagen des Anbieters
-vertraulich.
-c) Der Auftraggeber achtet auf die Gleichbehandlung von Mann und Frau2).
-d) Der Ausstand von Mitgliedern der Vergabebehörden richtet sich nach
-dem Gesetz über den Ausstand3).
-e) Der Auftraggeber berücksichtigt nur Anbieter, die die Grundsätze des lauteren Wettbewerbs beachten.
-2. Abschnitt: Verfahrensarten
-Artikel 8
-Arten
-Aufträge werden im offenen, selektiven oder freihändigen Verfahren vergeben.
-1) SR 172.056.4
-2) Art. 4 Abs. 2 BV, SR 101
-3) RB 2.2321
+Grundsätze
 
-3
+Artikel 14
 
-3. 3112
-(Mai 1997)
+Im Allgemeinen
 
-Artikel 9
-Offenes Verfahren
-Beim offenen Verfahren schreibt der Auftraggeber den geplanten Auftrag öffentlich aus. Alle Anbieter können ein Angebot einreichen.
-Artikel 10 Selektives Verfahren
-1 Beim selektiven Verfahren schreibt der Auftraggeber den geplanten Auftrag
-öffentlich aus. Alle Anbieter können einen Antrag auf Teilnahme am
-Verfahren einreichen.
-2 Gestützt auf den Teilnahmeantrag bestimmt der Auftraggeber, welche qualifizierte Anbieter ein Angebot unterbreiten können. Als qualifiziert gelten namentlich jene Anbieter, deren Eignung sich aus ihrem Eintrag in eine ständige Liste nach Artikel 24 ergibt. Die übrigen Anbieter können zur Teilnahme
-zugelassen werden, wenn sie ein nachträglich durchzuführendes Qualifikationsverfahren bestehen.
-3 Anbieter, die nicht zur Teilnahme zugelassen werden, können verlangen,
-dass ihnen der Entscheid mit einer anfechtbaren Verfügung eröffnet wird.
-4 Im Interesse einer effizienten Abwicklung der Beschaffung kann die Anzahl
-der zugelassenen Anbieter beschränkt werden. Die zuzulassenden Anbieter
-sind in gerechter und nicht diskriminierender Weise auszuwählen. Mindestens drei sind zuzulassen, wenn genügend geeignete Anbieter vorhanden
-sind.
-Artikel 11 Freihändiges Verfahren
-Beim freihändigen Verfahren vergibt der Auftraggeber den Auftrag ohne Ausschreibung direkt. In der Regel sollen dennoch drei Anbieter eingeladen
-werden, ein Angebot einzureichen.
-3. Abschnitt: Verfahrenswahl
-Artikel 12 Offenes oder selektives Verfahren
-Ein Auftrag wird im offenen oder selektiven Verfahren vergeben, wenn der
-Gesamtwert folgenden Betrag erreicht:
-a) zehn Prozent des WTO-Schwellenwertes bei Bauaufträgen;
-b) den WTO-Schwellenwert bei Lieferungen und Dienstleistungen.
-Artikel 13 Bagatellklausel
-Teile eines Bauauftrages, einer Lieferung oder einer Dienstleistung können
-freihändig vergeben werden, auch wenn der Wert des gesamten Bauauftrages bzw. der gesamten Lieferung oder Dienstleistung den Grenzwert für
-das offene oder selektive Verfahren erreicht, sofern
-a) die Teilaufträge zusammengerechnet 20 Prozent des Gesamtwertes nicht
-überschreiten; und
-4
-
-3. 3112
-(Mai 1997)
-
-b) der einzelne Teilauftrag nicht für sich allein den Grenzwert für das offene
-oder selektive Verfahren erreicht.
-Artikel 14 Freihändiges Verfahren
-Ein Auftrag kann im freihändigen Verfahren vergeben werden, wenn wichtige
-Gründe vorliegen, namentlich wenn:
-a) der Gesamtwert des Auftrags den Grenzwert für das offene oder selektive Verfahren nicht erreicht;
-b) im offenen oder selektiven Verfahren keine geeigneten Angebote eingehen oder kein Anbieter die Teilnahmekriterien erfüllt;
-c) im offenen oder selektiven Verfahren ausschliesslich Angebote eingereicht werden, die aufeinander abgestimmt sind oder die nicht den wesentlichen Anforderungen der Ausschreibung entsprechen;
-d) aufgrund der technischen oder künstlerischen Besonderheit des Auftrages oder aus Gründen des Schutzes geistigen Eigentums nur ein bestimmter Anbieter in Frage kommt;
-e) unvorhersehbare Ereignisse eintreten, welche die Beschaffung im offenen oder selektiven Verfahren aus zeitlichen Gründen nicht zulassen;
-f) zusätzliche Leistungen notwendig werden, um bereits erbrachte Leistungen zu ersetzen, zu ergänzen oder zu erweitern;
-g) Folgeaufträge zu einem Grundauftrag erteilt werden, der mit dem Hinweis vergeben wurde, dass für derartige Folgeaufträge das freihändige
-Vergabeverfahren angewendet werden kann;
-h) der Auftraggeber nur im freihändigen Verfahren sich eine Leistung beschaffen kann, die zeitlich befristet ist und erheblich unter den üblichen
-Preisen liegt.
+Bei der Vergabe von Aufträgen hält die Vergabestelle die folgenden Grundsätze ein. Sie
+a) achtet in allen Phasen des Verfahrens darauf, dass die Anbietenden
+gleich behandelt und nicht diskriminiert werden;
+b) behandelt alle Angaben und Unterlagen der Anbietenden vertraulich;
+c) achtet auf die Gleichbehandlung von Mann und Frau;
+d) berücksichtigt nur Anbietende, die die Grundsätze des lauteren Wettbewerbs beachten.
 Artikel 15
 
-Auftragswert
+Vorbefassung
 
-1 Der Auftragswert bestimmt sich nach dem Gesamtwert des Auftrags.
-2 Vergibt der Arbeitgeber für die Verwirklichung eines Bauwerks mehrere
+Personen und Unternehmen dürfen sich nicht als Anbietende am Verfahren
+beteiligen, wenn sie:
+a) die Ausschreibungsunterlagen erstellt haben;
+b) an der Vorbereitung des Vergabeverfahrens derart mitgewirkt haben,
+dass sie dadurch einen wesentlichen durch die Vergabestelle nicht
+ausgleichbaren Wissensvorsprung erlangt haben oder die Vergabe zu
+ihren Gunsten beeinflussen können.
+6
 
-Bauaufträge, oder enthält ein Auftrag die Option auf Folgeaufträgen, so ist
-deren Gesamtwert massgebend.
-3 Ein sachlich zusammenhängender Auftrag darf nicht in der Absicht aufgeteilt werden, die Anwendung der Vergabebestimmungen zu umgehen.
-4 Bei der Berechnung des Auftragswerts wird jede Art der Vergütung berücksichtigt. Die Mehrwertsteuer fällt ausser Betracht.
-4. Abschnitt: Bedingungen und Auflagen
-Artikel 16 Grundsatz
-Im Rahmen der Vergabegrundsätze kann der Auftraggeber die Arbeitsvergabe an Bedingungen und Auflagen knüpfen. Diese sind in den Ausschreibungsunterlagen bekanntzugeben und in die Verträge aufzunehmen.
-5
+3.3112
+Artikel 16
 
-3. 3112
-(Mai 1997)
+Ausstand
 
-Artikel 17 Subunternehmer
-1 Der Auftraggeber kann, bei grösseren Aufträgen muss er vom Anbieter
-verlangen, darüber Auskunft zu erteilen, ob und welche Subunternehmerverträge abgeschlossen werden sollen. Der Anbieter muss die Namen der
-beteiligten Unternehmer bekanntgeben.
-2 Der Auftraggeber stellt sicher, dass der Anbieter nur Unternehmer als Subunternehmer beizieht, die sich verpflichten, die Vergabegrundsätze nach
-Artikel 7 ihrerseits einzuhalten.
-5. Abschnitt: Ausschreibung
+Mitglieder der Vergabebehörde haben die Vorschriften des Gesetzes über
+den Ausstand6 zu beachten.
+2. Abschnitt:
+
+Verfahrensarten
+
+Artikel 17
+
+Arten
+
+1 Aufträge werden im offenen, im selektiven, im Einladungs- oder im freihän-
+
+digen Verfahren vergeben.
+
+2 Wer einen Planungs- oder Gesamtleistungswettbewerb veranstaltet, regelt
+
+im Rahmen der Grundsätze dieser Verordnung das Verfahren im Einzelfall.
+Die Vergabestelle kann dabei ganz oder teilweise auf einschlägige Bestimmungen von Fachverbänden verweisen, soweit solche Bestimmungen nicht
+gegen die Grundsätze dieser Verordnung verstossen.
 Artikel 18
 
-Grundsatz
+Offenes Verfahren
 
-1 Jeder geplante Auftrag, der im offenen oder selektiven Verfahren vergeben
-
-wird, ist im Amtsblatt des Kantons Uri auszuschreiben.
-2 Bei der freihändigen Vergabe erfolgt die Einladung, ein Angebot einzurei-
-
-chen, durch direkte Mitteilung.
+Beim offenen Verfahren schreibt die Vergabestelle den geplanten Auftrag
+öffentlich aus. Alle Anbietenden können ein Angebot einreichen.
 Artikel 19
+
+Selektives Verfahren
+
+1 Beim selektiven Verfahren schreibt die Vergabestelle den geplanten
+
+Auftrag öffentlich aus. Alle Anbietenden können einen Antrag auf Teilnahme
+am Verfahren einreichen.
+2 Gestützt auf den Antrag auf Teilnahme bestimmt die Vergabestelle,
+
+welche qualifizierten Anbietenden ein Angebot unterbreiten können. Als
+qualifiziert gelten namentlich jene Anbietenden, deren Eignung sich aus
+ihrem Eintrag in eine ständige Liste nach Artikel 39 ergibt. Die übrigen
+können zur Teilnahme zugelassen werden, wenn sie ein nachträglich durchzuführendes Qualifikationsverfahren bestehen.
+3 Anbietende, die nicht zur Teilnahme zugelassen werden, können
+
+verlangen, dass ihnen der Entscheid mit einer anfechtbaren Verfügung
+eröffnet wird.
+4 Im Interesse einer effizienten Abwicklung der Beschaffung kann die
+
+Anzahl der zuzulassenden Anbietenden beschränkt werden. Diese sind in
+gerechter und nicht diskriminierender Weise auszuwählen. Mindestens drei
+sind zuzulassen, wenn genügend geeignete Anbietende vorhanden sind.
+
+6
+
+RB 2.2321
+
+7
+
+3.3112
+Artikel 20
+
+Einladungsverfahren
+
+Beim Einladungsverfahren bestimmt die Vergabestelle, welche Anbietenden
+ohne öffentliche Ausschreibung direkt zur Angebotseinreichung eingeladen
+werden. Die Vergabestelle muss, wenn möglich, mindestens drei Angebote
+einholen.
+Artikel 21
+
+Freihändiges Verfahren
+
+1 Beim freihändigen Verfahren vergibt die Vergabestelle einen Auftrag
+
+direkt, also ohne Durchführung eines formellen Vergabeverfahrens, insbesondere ohne öffentliche Ausschreibung.
+2 Es ist zulässig, Konkurrenzofferten einzuholen.
+
+3. Abschnitt:
+
+Wahl des zutreffenden Verfahrens
+
+Artikel 22
+
+Schwellenwerte
+
+Die massgebliche Höhe der Schwellenwerte richtet sich nach der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen.
+Artikel 23
+
+Offenes, selektives oder Einladungsverfahren
+
+1 Aufträge im Staatsvertragsbereich werden wahlweise im offenen oder
+
+selektiven Verfahren vergeben.
+
+2 Aufträge ausserhalb des Staatsvertragsbereichs können überdies im
+
+Einladungsverfahren vergeben werden, wenn der Auftragswert den massgeblichen Schwellenwert nach Artikel 22 nicht übersteigt.
+Artikel 24
+
+Freihändiges Verfahren
+
+1 Ein Auftrag kann unabhängig vom Auftragswert direkt und ohne
+
+Ausschreibung vergeben werden, wenn eine der folgenden Voraussetzungen erfüllt ist:
+a) Es gehen im offenen, selektiven oder Einladungsverfahren keine Angebote ein oder keine oder keiner der Anbietenden erfüllt die Eignungskriterien oder die Teilnahmebedingungen.
+b) Es werden im offenen, selektiven oder Einladungsverfahren ausschliesslich Angebote eingereicht, die aufeinander abgestimmt sind oder die
+nicht den wesentlichen Anforderungen der Ausschreibung entsprechen.
+c) Aufgrund der technischen oder künstlerischen Besonderheiten des
+Auftrages oder aus Gründen des Schutzes des geistigen Eigentums
+8
+
+3.3112
+kommt nur eine Anbieterin oder ein Anbieter in Frage und es gibt keine
+angemessene Alternative.
+d) Die Einhaltung übergeordneter Grundsätze wie Geheimhaltung, Berufsgeheimnis oder Schutz der Persönlichkeit ist sonst nicht möglich.
+e) Aufgrund unvorhersehbarer Ereignisse wird die Beschaffung so dringlich, dass kein offenes, selektives oder Einladungsverfahren durchgeführt werden kann.
+f) Aufgrund unvorhersehbarer Ereignisse werden zur Ausführung, Ergänzung oder Abrundung eines zuvor im Wettbewerb vergebenen Auftrages
+zusätzliche Leistungen notwendig, deren Trennung vom ursprünglichen
+Auftrag aus technischen oder wirtschaftlichen Gründen für die Vergabestelle mit erheblichen Schwierigkeiten verbunden wäre.
+g) Leistungen zur Ersetzung, Ergänzung oder Erweiterung bereits
+erbrachter Leistungen müssen dem ursprünglichen Anbieter oder der
+ursprünglichen Anbieterin vergeben werden, weil einzig dadurch die
+Austauschbarkeit mit schon vorhandenem Material oder Dienstleistungen gewährleistet ist.
+h) Die Vergabestelle vergibt einen neuen gleichartigen Auftrag, der sich auf
+einen Grundauftrag bezieht, der im offenen, selektiven oder Einladungsverfahren vergeben wurde. Sie hat in der Ausschreibung oder in den
+Ausschreibungsunterlagen für das Grundobjekt darauf hingewiesen,
+dass für solche Aufträge das freihändige Vergabeverfahren angewendet
+werden kann.
+i) Die Vergabestelle beschafft Erstanfertigungen von Gütern (Prototypen)
+oder neuartige Dienstleistungen, die auf ihr Ersuchen im Rahmen eines
+Forschungs-, Versuchs-, Studien- oder Neuentwicklungsauftrages
+hergestellt oder entwickelt werden.
+k) Die Vergabestelle hat im Voraus die Absicht bekannt gegeben, den
+Vertrag mit der Gewinnerin oder dem Gewinner eines Planungs- oder
+Leistungswettbewerbes abzuschliessen.
+l) Die Vergabestelle beschafft Güter an Warenbörsen.
+m) Die Vergabestelle kann Güter im Rahmen einer günstigen, zeitlich befristeten Gelegenheit zu einem Preis beschaffen, der erheblich unter den
+üblichen Preisen liegt, insbesondere bei Liquidationsverkäufen.
+2 Ausserhalb des Staatsvertragsbereichs kann zudem ein Auftrag freihändig
+
+vergeben werden, wenn der Auftragswert den massgeblichen Schwellenwert nach Artikel 22 nicht übersteigt.
+
+9
+
+3.3112
+Artikel 25
+
+Berichterstattung
+
+Die Vergabestelle erstellt im Staatsvertragsbereich über jeden freihändig
+vergebenen Auftrag einen Bericht. Dieser enthält:
+a) den Namen der Vergabestelle;
+b) den Wert und die Art der getätigten Beschaffung;
+c) das Ursprungsland der Leistung;
+d) die Bestimmung, nach welcher der Auftrag freihändig vergeben wurde.
+Artikel 26
+
+Bagatellklausel
+
+Bauaufträge im Staatsvertragsbereich, die je einzeln den Wert von zwei
+Millionen Franken nicht erreichen und zusammengerechnet 20 Prozent des
+Wertes des gesamten Bauwerkes nicht überschreiten, müssen mindestens
+nach den Regeln vergeben werden, die für Vergaben ausserhalb des
+Staatsvertragsbereichs gelten.
+Artikel 27
+
+Bedingungen und Auflagen
+
+Im Rahmen der Vergabegrundsätze kann die Vergabestelle die Arbeitsvergabe an Bedingungen und Auflagen knüpfen. Diese sind in den Ausschreibungsunterlagen bekannt zu geben und in die Verträge aufzunehmen.
+4. Abschnitt:
+
+Ausschreibung
+
+Artikel 28
+
+Form
+
+1 Im offenen und im selektiven Verfahren erfolgt die Ausschreibung von
+
+Aufträgen mindestens im Amtsblatt des Kantons Uri.
+
+2 Im Einladungsverfahren und im freihändigen Verfahren erfolgt die Einla-
+
+dung zur Offertstellung durch direkte Mitteilung. Im freihändigen Verfahren
+kann dies formlos erfolgen.
+Artikel 29
+
+Angaben
+
+Die Ausschreibung enthält mindestens folgende Angaben:
+a) Name und Adresse der Vergabestelle;
+b) Verfahrensart;
+c) Gegenstand und Umfang des Auftrags, einschliesslich Optionen für
+zusätzliche Leistungen;
+d) Informationen über Varianten und Daueraufträge;
+e) Ausführungs- und Liefertermin;
+10
+
+3.3112
+f) Eignungskriterien und die zu erbringenden Nachweise;
+g) Bezugsstelle und Preis der Unterlagen;
+h) Adresse und Frist für die Einreichung des Antrags auf Teilnahme im
+selektiven Verfahren oder für die Einreichung des Angebots;
+i) Hinweis, ob der Auftrag dem Staatsvertragsbereich unterstellt ist;
+k) Einschränkung oder Ausschluss von Angeboten von Arbeits- oder
+Bietergemeinschaften;
+l) Zuschlagskriterien und deren Gewichtung;
+m) Hinweis, dass die Angebote und die Unterlagen in deutscher Sprache
+einzureichen sind;
+n) wirtschaftliche, ökologische, qualitative, gestalterische und technische
+Anforderungen sowie verlangte finanzielle Garantien und weitere
+Angaben;
+o) Hinweis auf eine allfällige Begehung und Angabe, ob diese für die Anbietenden obligatorisch ist.
+Artikel 30
 
 Sprache
 
 1 Die Ausschreibung erfolgt in deutscher Sprache.
-2 Für Ausschreibungen von Aufträgen, die den WTO-Schwellenwert errei-
+2 Für Ausschreibungen von Aufträgen im Staatsvertragsbereich ist zusätz-
 
-chen oder übersteigen, ist zusätzlich eine Zusammenfassung in französischer Sprache beizufügen. Die Zusammenfassung enthält folgende Angaben:
-a) die geforderte Leistung;
-b) die Frist, innert welcher das Angebot oder der Antrag auf Teilnahme am
-Verfahren einzureichen ist;
-c) die Adresse, wo die Ausschreibungsunterlagen verlangt werden können.
-Artikel 20
+lich eine Zusammenfassung in französischer Sprache beizufügen. Die
+Zusammenfassung enthält folgende Angaben:
+a) Name und Adresse der Vergabestelle;
+b) Gegenstand und Umfang des Auftrags;
+c) Frist für die Einreichung des Antrags auf Teilnahme im selektiven
+Verfahren oder für die Abgabe des Angebots;
+d) Adresse, wo die Ausschreibungsunterlagen verlangt werden können.
+Artikel 31
 
-Inhalt
+Ausschreibungsunterlagen
 
-1 Die Ausschreibung enthält mindestens folgende Angaben:
+Die Ausschreibungsunterlagen enthalten mindestens:
+a) Name und Adresse der Vergabestelle;
+b) Gegenstand und Umfang des Auftrags;
+c) Stelle, wo zusätzliche Auskünfte verlangt werden können;
+d) Sprache der Angebote und Unterlagen;
+e) Adresse und Frist für die Einreichung des Antrags auf Teilnahme im
+selektiven Verfahren oder für die Einreichung des Angebots;
+f) Dauer der Verbindlichkeit des Angebots;
+g) Eignungskriterien und zu erbringende Nachweise;
+11
 
-a) Name und Anschrift des Auftraggebers;
-b) Gegenstand, Art und Umfang des Auftrags;
-c) Verfahrensart;
-d) Eignungskriterien und die erforderlichen Nachweise;
-e) Zuschlagskriterien;
-f) Ausführungs- und Liefertermin;
-g) Hinweis, dass die Angebote und die Unterlagen in deutscher Sprache
-einzureichen sind;
-h) wirtschaftliche, ökologische, qualitative, gestalterische und technische Anforderungen sowie verlangte finanzielle Garantien und weitere Angaben;
-6
+3.3112
+h) besondere Bedingungen betreffend Varianten, Teilangebote und Bildung
+von Losen;
+i) Zuschlagskriterien und deren Gewichtung;
+k) Zahlungsbedingungen.
+Artikel 32
 
-3. 3112
-(Mai 1997)
+Technische Spezifikationen
 
-i) Hinweis auf eine allfällige Begehung und Angabe, ob diese für den
-Anbieter obligatorisch ist;
-k) Adresse, bei der die Ausschreibungsunterlagen bezogen werden können
-und was sie kosten;
-l) Ort und Zeitpunkt der Einreichung der Angebote;
-m) Hinweis, ob der Auftrag dem WTO-Übereinkommen unterstellt ist.
-2 Technische Spezifikationen dürfen nicht diskriminierend wirken. Insbesondere sind Anforderungen oder Hinweise auf bestimmte Handelsmarken,
-Patente, Typen und dergleichen unzulässig, es sei denn, nur so lasse sich
-der Auftrag verständlich beschreiben. Jedenfalls muss der Auftraggeber
-gleichwertige Produkte zulassen, kann aber verlangen, dass der Anbieter
-die Gleichwertigkeit nachweist.
-Artikel 21 Unterlagen
-Die Ausschreibungsunterlagen für das offene und das selektive Verfahren
-enthalten zusätzlich zu jenen nach Artikel 20 folgende Angaben:
-a) detaillierter Leistungsbeschrieb und technische Spezifikationen des
-Auftrags;
-b) die allgemeinen Geschäftsbedingungen oder die besonderen Bedingungen, die für den Auftrag gelten;
-c) Dauer der Verbindlichkeit des Angebotes;
-d) spezielle Hinweise, namentlich zu allfälligen Varianten, Teilangeboten
-und zur Bildung von Losen;
-e) Stelle, wo zusätzliche Auskünfte verlangt werden können;
-f) Ort und Zeitpunkt für die Öffnung der Angebote.
-Artikel 22
+1 Die Vergabestelle bezeichnet in den Ausschreibungsunterlagen die erfor-
+
+derlichen technischen Spezifikationen. Diese werden:
+a) eher in Bezug auf den Nutzen der Leistung als auf die Konstruktion
+umschrieben;
+b) auf der Grundlage von internationalen Normen und, wenn solche fehlen,
+von den in der Schweiz verwendeten technischen Normen definiert.
+2 Anforderungen oder Hinweise in Bezug auf besondere Handelsmarken
+
+oder Handelsnamen, Patente, Muster oder Typen sowie solche auf einen
+bestimmten Ursprung, einen bestimmten Produzenten oder eine bestimmte
+Produzentin sind nicht zulässig, es sei denn, der Beschaffungsbedarf könne
+sonst nicht hinreichend genau oder verständlich beschrieben werden; in
+diesem Fall müssen die Ausschreibungsunterlagen die Worte «oder gleichwertig» enthalten.
+3 Weicht eine Anbieterin oder ein Anbieter von diesen Normen ab, so hat sie
+
+oder er die Gleichwertigkeit dieser technischen Spezifikationen zu
+beweisen.
+
+4 Die Vergabestelle darf nicht auf eine den Wettbewerb ausschaltende Art
+
+und Weise von einem Unternehmen, das ein geschäftliches Interesse an
+der Beschaffung haben könnte, Hinweise einholen oder annehmen, die bei
+der Ausarbeitung der Spezifikationen für eine bestimmte Beschaffung
+verwendet werden können.
+Artikel 33
+
+Auskünfte
+
+1 Die Vergabestelle beantwortet innert kurzer Frist Anfragen zu den
+
+Ausschreibungsunterlagen, soweit die Zusatzinformation nicht unzulässige
+Vorteile im weiteren Verfahren gewährt.
+2 Wichtige Auskünfte an eine Anbieterin oder einen Anbieter müssen gleich-
+
+zeitig auch allen anderen mitgeteilt werden.
+Artikel 34
+
+Vertraulichkeit und Urheberrechte
+
+1 Eingereichte Unterlagen müssen, soweit Geschäfts- und Fabrikations-
+
+geheimnisse betroffen sind, vertraulich behandelt werden.
+12
+
+3.3112
+2 Diese Unterlagen dürfen ohne das Einverständnis der Anbietenden oder
+
+ohne gesetzliche Grundlage weder genutzt noch an Dritte weitergeleitet
+oder diesen bekannt gemacht werden.
+Artikel 35
 
 Fristen
+a) im Allgemeinen
 
-1 Der Auftraggeber setzt die Fristen für die Anträge auf Teilnahme oder für
+1 Bei der Bestimmung der Fristen werden Umstände wie Art und Komple-
 
-die Einreichung der Angebote so fest, dass alle Anbieter genügend Zeit haben, um die Unterlagen zu prüfen und den Antrag oder das Angebot auszuarbeiten. Er trägt dabei insbesondere der Komplexität des Auftrages und der
-Anzahl von Unteraufträgen Rechnung.
-2 Verlängert der Auftraggeber die Frist für einen Anbieter, so gilt die Fristverlängerung auch für alle andern. Die Verlängerung ist diesen gleichzeitig und
-rechtzeitig bekanntzugeben.
-3 Es gelten folgende Minimalfristen:
-a) im offenen Verfahren für die Einreichung des Angebots 40 Tage ab der
-Veröffentlichung;
-b) im selektiven Verfahren für die Einreichung des Antrags auf Teilnahme 25
-Tage ab der Veröffentlichung und zur Einreichung des Angebots 40 Tage
-ab der Einladung.
-7
+xität des Auftrages, das Ausmass von Unteraufträgen, die üblichen Ausarbeitungs- und Produktionszeiten sowie die Übermittlungs- oder Transportzeiten berücksichtigt, soweit es sich mit den angemessenen Bedürfnissen
+der Vergabestelle vereinbaren lässt.
+2 Die Verlängerung einer Frist gilt für alle Anbietenden. Sie ist diesen gleich-
 
-3. 3112
-(Mai 1997)
-4 Aus wichtigen Gründen kann der Auftraggeber diese Fristen verkürzen. Die
+zeitig und rechtzeitig bekannt zu geben.
+Artikel 36
 
-Frist soll jedoch in der Regel mindestens 24 Tage und keinesfalls weniger
-als zehn Tage betragen.
-5 Für Aufträge, die den WTO-Schwellenwert erreichen oder übersteigen,
-bleibt Artikel XI des WTO-Übereinkommens1) vorbehalten.
+b) im Staatsvertragsbereich
 
-6. Abschnitt: Eignung der Anbieter
-Artikel 23 Eignungskriterien
-1 Der Auftraggeber legt objektive und jederzeit überprüfbare Kriterien fest,
-anhand derer die Eignung der Anbieter überprüft werden kann.
-2 Er bestimmt die Nachweise, die die Anbieter hiefür erbringen müssen.
-Insbesondere kann er die Anbieter auffordern, sich über ihre finanzielle,
-wirtschaftliche, technische und organisatorische Leistungsfähigkeit auszuweisen.
-Artikel 24
+1 Die Fristen im Staatsvertragsbereich dürfen nicht kürzer sein als:
+
+a) 40 Tage seit der Ausschreibung im offenen Verfahren für die Einreichung eines Angebots;
+b) 25 Tage seit der Ausschreibung für einen Antrag auf Teilnahme im
+selektiven Verfahren. Die Frist für die Einreichung eines Angebots darf
+nicht kürzer als 40 Tage sein, gerechnet vom Zeitpunkt, zu dem die
+Einladung zur Angebotsabgabe ergeht.
+2 Diese Fristen können in folgenden Fällen verkürzt werden:
+
+a) wenn eine besondere Anzeige innerhalb von 40 Tagen bis längstens
+zwölf Monate im Voraus erfolgt ist, welche die Angaben der Ausschreibung und den Hinweis enthält, dass sich interessierte Anbietende bei der
+bezeichneten Stelle zu melden haben und zusätzliche Auskünfte
+verlangt werden können. In diesem Fall kann die Frist, unter der Voraussetzung, dass genügend Zeit zur Ausarbeitung eines Angebots bleibt,
+auf in der Regel 24 Tage verkürzt werden, in keinem Fall aber weniger
+als auf zehn Tage;
+b) wenn es sich um eine zweite oder weitere Ausschreibung von Aufträgen
+wiederkehrender Art handelt, bis auf 24 Tage;
+c) in dringlichen Fällen, welche eine Einhaltung der Fristen gemäss
+Absatz 1 unpraktikabel machen; aber nicht auf weniger als zehn Tage.
+Artikel 37
+
+c) ausserhalb des Staatsvertragsbereichs
+
+Die Fristen bei Ausschreibungen ausserhalb des Staatsvertragsbereichs
+sollen in der Regel nicht weniger als 20 Tage betragen.
+13
+
+3.3112
+5. Abschnitt:
+
+Eignung der Anbietenden
+
+Artikel 38
+
+Eignungskriterien
+
+1 Die Vergabestelle legt objektive Kriterien und die zu erbringenden Nach-
+
+weise zur Beurteilung der Eignung der Anbietenden fest.
+
+2 Die Eignungskriterien betreffen insbesondere die fachliche, finanzielle,
+
+wirtschaftliche, technische und organisatorische Leistungsfähigkeit der
+Anbietenden.
+Artikel 39
 
 Ständige Listen
 
-1 Der Auftraggeber kann ständige Listen über jene Anbieter führen, die die
+1 Die Vergabestelle kann ständige Listen über qualifizierte Anbietende
 
-Eignungskriterien erfüllen und die erforderlichen Nachweise erbracht haben.
-2 Der Auftraggeber, der ständige Listen führt, hat diese Tatsache jedes Jahr
+führen.
 
-im Amtsblatt des Kantons Uri mit folgenden Angaben bekanntzumachen:
-a) Art und Zweck der geführten ständigen Listen;
-b) Eignungskriterien und erforderliche Nachweise;
-c) Dauer der Gültigkeit und Verfahren zur Erneuerung der ständigen Listen.
-3 Sind die ständigen Listen höchstens drei Jahre gültig, so genügt die Veröffentlichung zu Beginn dieser Periode.
-4 Wird eine ständige Liste abgeschafft, teilt der Auftraggeber das den darin
-aufgeführten Anbietern mit.
-5 Wer als Auftraggeber ständige Listen führt, zieht hiefür eine paritätisch zusammengesetzte Kommission bei. Diese Kommission berät den Auftraggeber, wenn Anbieter in eine ständige Liste aufgenommen oder daraus ausgeschlossen werden sollen. Der Regierungsrat erlässt dazu im Einvernehmen mit der paritätischen Kommission nähere Vorschriften in einem Reglement.
-Artikel 25
+2 Die Vergabestellen, die ständige Listen über qualifizierte Anbietende
+
+führen, veröffentlichen jedes Jahr im Amtsblatt des Kantons Uri folgende
+Angaben:
+a) Aufzählung und Art der geführten Listen;
+b) Aufnahmebedingungen und Prüfungsmethoden;
+c) Dauer der Gültigkeit und Verfahren zur Erneuerung der Listen.
+3 Sind die Listen für eine Periode von höchstens drei Jahren gültig, so
+
+genügt eine Veröffentlichung zu Beginn dieser Periode.
+
+4 Ein Prüfungsverfahren muss jederzeit garantieren, dass die Eignung der
+
+Bewerbenden, die ein Gesuch um Aufnahme in die Liste stellen, überprüft
+werden kann.
+Artikel 40
 
 Aufnahme und Ausschluss
 
-1 Anbieter können jederzeit um ihre Aufnahme in eine oder mehrere der
+1 Anbietende können jederzeit um ihre Aufnahme in eine oder mehrere der
 
-ständigen Listen ersuchen. Der Auftraggeber prüft das Gesuch innert angemessener Frist.
-1) SR 0.632.231.42
+ständigen Listen ersuchen. Die Vergabestelle prüft das Gesuch innert angemessener Frist.
+2 Die Vergabestelle teilt den Gesuchstellenden die Aufnahme schriftlich mit.
 
-8
+Lehnt sie die Aufnahme ab, eröffnet sie das dem oder der betroffenen
+Anbietenden mit einer anfechtbaren Verfügung.
 
-3. 3112
-(Mai 1997)
-2 Der
+3 Die Vergabestelle kann Anbietende jederzeit aus einer ständigen Liste
 
-Auftraggeber teilt dem Gesuchsteller die Aufnahme schriftlich mit.
-Lehnt er die Aufnahme ab, eröffnet er das dem Anbieter mit einer anfechtbaren Verfügung.
-3 Der Auftraggeber kann einen Anbieter jederzeit aus der ständigen Liste
-streichen, wenn ein Ausschlussgrund nach Artikel 33 Buchstabe d bis k gegeben ist. Die Streichung aus der ständigen Liste ist dem betroffenen Anbieter mit einer anfechtbaren Verfügung zu eröffnen.
+streichen, wenn ein Ausschlussgrund nach Artikel 48 gegeben ist. Die Streichung aus einer ständigen Liste ist dem oder der betroffenen Anbietenden
+mit einer anfechtbaren Verfügung zu eröffnen.
 4 Die Aufnahme in eine ständige Liste verschafft keinen Anspruch darauf,
+
 ein Angebot einreichen zu dürfen oder einen Auftrag zu erhalten.
-Artikel 26
+14
+
+3.3112
+Artikel 41
 
 Gegenseitige Anerkennung
 
-1 Die Auftraggeber nach Artikel 3 anerkennen die ständigen Listen qualifi-
+Die Vergabestellen nach Artikel 6 anerkennen die ständigen Listen über
+qualifizierte Anbietende, die die Mitglieder der Interkantonalen Vereinbarung
+über das öffentliche Beschaffungswesen7 erstellt haben.
+6. Abschnitt:
 
-zierter Anbieter, die die übrigen Mitglieder der Interkantonalen Vereinbarung
-über das öffentliche Beschaffungswesen1) erstellt haben.
-7. Abschnitt: Angebote
-Artikel 27
+Angebote
 
-Einreichung
+Artikel 42
 
-1 Das Angebot muss in deutscher Sprache, schriftlich, vollständig und innert
+Einreichung des Angebots
 
-der gesetzten Frist bei der in der Ausschreibung bezeichneten Stelle eintreffen. Es kann persönlich überbracht oder per Post eingereicht werden. Anträge zur Teilnahme am selektiven Verfahren können auch durch Telex, Telegramm oder Fax übermittelt werden.
-2 Die Angebote sind in verschlossenem Umschlag einzureichen. Der Umschlag ist mit dem Hinweis auf die konkrete Ausschreibung zu versehen.
-3 Innert der Eingabefrist sind alle mit der Ausschreibung verlangten Unterlagen einzureichen.
-Artikel 28
+1 Das Angebot muss in deutscher Sprache und innerhalb der Frist schrift-
 
-Arbeitsgemeinschaft
+lich, durch direkte Übergabe oder per Post, vollständig und verschlossen mit
+dem Hinweis auf die konkrete Ausschreibung bei der in der Ausschreibung
+genannten Stelle eintreffen.
+2 Das Angebot kann auch elektronisch eingereicht werden, wenn
 
-1 Wird die Bildung von Arbeitsgemeinschaften in den Vergabebedingungen
+a) die Vergabestelle die elektronische Einreichung in der Ausschreibung
+zulässt;
+b) Gewähr für die Identität der Anbietenden sowie die Vertraulichkeit des
+Angebots besteht;
+c) die Unabänderlichkeit des Angebots gewährleistet ist.
+3 Das Angebot muss mit der rechtsgültigen oder beglaubigten Unterschrift
 
-nicht ausdrücklich ausgeschlossen oder eingeschränkt, können mehrere
-Anbieter ein gemeinsames Angebot einreichen. Alle beteiligten Anbieter
-müssen die Eignungskriterien der Ausschreibung erfüllen.
-2 Das gemeinsame Angebot muss mindestens die Zusammensetzung, die
-Beteiligungsquoten, die interne Arbeitsverteilung und die Vertretungsverhältnisse der Arbeitsgemeinschaft angeben.
-Artikel 29 Varianten und Teilangebote
-1 Den Anbietern steht es frei, zusätzlich zum verlangten Angebot solche für
-Varianten einzureichen. Der Auftraggeber kann diese Möglichkeit in der
-Ausschreibung beschränken oder ausschliessen.
-1) SR 172.056.4
+versehen sein.
 
-9
+4 Das Angebot darf nach Ablauf der Frist nicht mehr geändert werden.
 
-3. 3112
-(Mai 1997)
-2 Teilangebote sind nur zulässig, wenn sie in der Ausschreibung vorgesehen
+Artikel 43
 
-sind.
-3 Teilangebote sollen, soweit das sachlich vertretbar ist, ermöglicht werden.
+Einreichung des Antrags auf Teilnahme
 
-Artikel 30
+Der Antrag auf Teilnahme im selektiven Verfahren muss innerhalb der Frist
+schriftlich, durch direkte Übergabe, per Post, oder, soweit die Vergabestelle
+dies zulässt, per Fax oder elektronische Übermittlung erfolgen und vollständig bei der in der Ausschreibung genannten Stelle eintreffen.
+Artikel 44
 
-Vergütungsanspruch und geistiges Eigentum
+Arbeitsgemeinschaften
 
-1 Die Anbieter haben grundsätzlich keinen Anspruch auf Vergütung für die
+1 Wird die Bildung von Arbeitsgemeinschaften in der Ausschreibung oder in
 
-Ausarbeitung des Angebots. Ausnahmen können namentlich für planerische
-Vorleistungen gemacht werden. Der Auftraggeber muss diese Ausnahme in
-der Ausschreibung ankündigen.
+den Ausschreibungsunterlagen nicht ausdrücklich eingeschränkt oder
+ausgeschlossen, können mehrere Anbietende ein gemeinsames Angebot
+einreichen. Die Grundsätze nach Artikel 10 sind zu beachten.
+2 Das Angebot und die Selbstdeklaration sind von allen Mitgliedern der
+
+Arbeitsgemeinschaft zu unterzeichnen.
+
+7
+
+RB 3.3111
+
+15
+
+3.3112
+Artikel 45
+
+Varianten und Teilangebote
+
+1 Den Anbietenden steht es frei, zusätzlich zum verlangten Angebot solche
+
+für Varianten einzureichen. Die Vergabestelle kann diese Möglichkeit in der
+Ausschreibung einschränken oder ausschliessen.
+2 Teilangebote sind nur zulässig, wenn sie in der Ausschreibung vorge-
+
+sehen sind.
+Artikel 46
+
+Entschädigung und geistiges Eigentum
+
+1 Die Ausarbeitung des Antrags auf Teilnahme im selektiven Verfahren oder
+
+des Angebots erfolgt grundsätzlich ohne Vergütung. Ausnahmen können
+namentlich für planerische Vorleistungen gemacht werden. Die Vergabestelle muss solche Ausnahmen in der Ausschreibung ankündigen.
+
 2 Planerische Vorleistungen, die nach Absatz 1 entschädigt werden, gehen
-ins Eigentum des Auftraggebers über. Die übrigen Angebotsunterlagen verbleiben geistiges Eigentum des Anbieters und sind diesem nach Abschluss
-des Vergabeverfahrens auf Verlangen zurückzugeben.
 
-8. Abschnitt: Öffnung und Prüfung der Angebote
-Artikel 31
+ins Eigentum der Vergabestelle über. Die übrigen Angebotsunterlagen
+verbleiben geistiges Eigentum der Anbietenden und sind diesen nach
+Abschluss des Vergabeverfahrens auf Verlangen zurückzugeben.
+Artikel 47
 
 Öffnung der Angebote
 
-1 Im offenen oder selektiven Verfahren werden Angebote, die fristgerecht
+1 Die Angebote müssen, ausser im freihändigen Verfahren, bis zum
 
-eingereicht worden sind, nach folgenden Regeln geöffnet:
-a) Mindestens zwei Vertreter des Auftraggebers öffnen gemeinsam die fristgerecht eingereichten Angebote zu der in den Ausschreibungsunterlagen
-festgelegten Zeit und am angegebenen Ort.
-b) Sie erstellen über die Öffnung der Angebote ein Protokoll und halten darin mindestens fest:
-1. die Namen der anwesenden Personen;
-2. die Namen der Anbieter;
-3. das Datum ihrer Eingaben;
-4. den jeweiligen Gesamtpreis der Angebote;
-5. Angebotsvarianten.
-2 Die Anbieter und die Vertreter der Berufsverbände haben das Recht, bei
-der Öffnung der Angebote anwesend zu sein. Anbietern, die das wünschen,
-ist bis zum Abschluss des Vergabeverfahrens Einsicht in das Öffnungsprotokoll zu gewähren.
-3 Werden im freihändigen Verfahren zwei oder mehr Offerten eingeholt, hat
-jeder Anbieter das Recht, die Offertergebnisse einzusehen.
-Artikel 32
+Öffnungstermin verschlossen bleiben.
 
-Bereinigung und Prüfung der Angebote
+2 Die fristgerecht eingereichten Angebote werden durch mindestens zwei
 
-1 Der Auftraggeber bereinigt die Angebote in technischer und rechnerischer
+Vertreter der Vergabestelle geöffnet. Die Anbietenden sowie die Vertretungen der Berufsverbände haben das Recht, bei der Öffnung anwesend zu
+sein.
+3 Über die Öffnung der Angebote wird ein Protokoll erstellt. Darin sind
 
-Hinsicht, damit sie objektiv vergleichbar sind. Er kann unbeteiligte Dritte als
-Sachverständige einsetzen.
-2 Offensichtliche Fehler, wie Rechnungs- und Schreibfehler, werden berichtigt. Artikel 33 Absatz 1 bleibt vorbehalten.
-10
+mindestens die Namen der anwesenden Personen, die Namen der Anbietenden, die Eingangsdaten und die Preise der Angebote sowie allfälliger
+Angebotsvarianten oder Teilangebote festzuhalten.
+4 Allen Anbietenden wird spätestens nach dem Zuschlag auf Verlangen
 
-3. 3112
-(Mai 1997)
-3 Die so bereinigten Angebote werden in einer Vergleichstabelle dargestellt.
-4 Der
-
-Auftraggeber kann von den Anbietern mündliche oder schriftliche
-Erläuterungen und Auskünfte verlangen.
-Artikel 33
+Einsicht in dieses Protokoll gewährt.
+Artikel 48
 
 Ausschlussgründe
 
-1 Ein Angebot ist nicht zu berücksichtigen, wenn der Anbieter:
+1 Eine Anbieterin oder ein Anbieter wird von der Teilnahme ausgeschlossen,
 
-a) das Angebot verspätet, unvollständig oder unentschuldbar und wesentlich fehlerhaft eingereicht hat;
-b) die Bedingungen und Auflagen, die in der Ausschreibung und den Ausschreibungsunterlagen genannt sind, nicht oder nicht mehr erfüllt;
+wenn sie oder er:
+a) wesentliche Formerfordernisse verletzt hat, insbesondere durch Nichteinhaltung der Eingabefrist, fehlende Unterschrift, Unvollständigkeit des
+Angebots oder Änderung der Ausschreibungsunterlagen;
+
+16
+
+3.3112
+b) die Bedingungen und Auflagen, die in der Ausschreibung und den
+Ausschreibungsunterlagen genannt sind, nicht oder nicht mehr erfüllt;
 c) die in der Ausschreibung und in den Ausschreibungsunterlagen geforderten Eignungskriterien nicht oder nicht mehr erfüllt;
-d) in den vergangenen zwei Jahren dem Auftraggeber falsche Auskünfte erteilt hat;
-e) in den vergangenen zwei Jahren Steuern oder Sozialabgaben nicht bezahlt hat;
+d) der Vergabestelle falsche Auskünfte erteilt oder die Selbstdeklaration
+nicht wahrheitsgetreu ausgefüllt hat;
+e) Steuern oder Sozialabgaben nicht bezahlt hat;
 f) die Gleichbehandlung von Mann und Frau nicht gewährleistet;
-g) nicht gewährleistet, dass er bei der Produktion die Vorschriften über den
-Umweltschutz, wie sie am Ort der Ausführung gelten, einhält;
+g) nicht gewährleistet, dass sie oder er bei der Produktion die Vorschriften
+über den Umweltschutz, wie sie am Ort der Ausführung gelten, einhält;
 h) sich in einem Konkursverfahren befindet;
-i) sich in den vergangenen zwei Jahren gerichtlich festgestelltes berufliches
-Fehlverhalten zuschuldekommen liess;
-k) ein Angebot einreicht, das die Bestimmungen über den unlauteren Wettbewerb1) verletzt, insbesondere wenn der Anbieter
-1. Abreden getroffen hat, die den wirksamen Wettbewerb beseitigen
-oder erheblich beeinträchtigen;
-2. die Gesamtarbeitsverträge nicht einhält;
-3. einen Preis anbietet, der im Verhältnis zur ausgeschriebenen Leistung
-offensichtlich zu niedrig oder ungewöhnlich niedriger als andere Angebote (Unterangebot) ist. In diesem Fall wird das Angebot vom weiteren
-Verfahren ausgeschlossen, wenn der Anbieter nicht innert angemessener Frist durch Belege beweist, dass sein Angebot die Bestimmungen des unlauteren Wettbewerbs1) nicht verletzt;
-l) aus einem ausländischen WTO-Staat nicht gewährleistet, dass er die
-Arbeitsschutzbestimmungen und die Arbeitsbedingungen einhält. Massgeblich sind die entsprechenden Gesamtarbeitsverträge, Normalarbeitsverträge oder, wenn solche fehlen, die branchenüblichen Vorschriften, die
-am Ort der Arbeitsausführung gelten.
-2 Der Ausschluss eines Angebots ist dem ausgeschlossenen Anbieter mit
-einer anfechtbaren Verfügung zu eröffnen.
-1) UWG; SR 241
+i) sich in den vergangenen zwei Jahren gerichtlich festgestelltes berufliches Fehlverhalten zuschulde kommen liess;
+k) Abreden getroffen hat, die den wirksamen Wettbewerb beseitigen oder
+erheblich beeinträchtigen;
+l) den massgeblichen Bestimmungen über den Arbeitsschutz und Arbeitsbedingungen nicht nachkommt, namentlich wenn er oder sie die
+Gesamtarbeitsverträge nicht einhält;
+m) an der Vorbereitung des Vergabeverfahrens im Sinne von Artikel 15
+mitgewirkt hat;
+n) nicht gewährleistet, dass er oder sie die Arbeitsschutzbestimmungen
+und die Arbeitsbedingungen einhält. Massgeblich sind die entsprechenden Gesamtarbeitsverträge, Normalarbeitsverträge oder, wenn
+solche fehlen, die branchenüblichen Vorschriften, die am Ort der Arbeitsausführung gelten;
+o) ein Angebot einreicht, das einer Prüfung nach Artikel 52 nicht standhält.
+2 Der Ausschluss eines Angebots ist den ausgeschlossenen Anbietenden
 
-11
+mit einer anfechtbaren Verfügung zu eröffnen.
+Artikel 49
 
-3. 3112
-(Mai 1997)
+Prüfung der Angebote
 
-Artikel 34 Verbot von Abgebotsrunden
-Verhandlungen zwischen dem Auftraggeber und den Anbietern über Preise,
-Preisnachlässe und Änderungen des Leistungsinhaltes in diesem Zusammenhang sind unzulässig.
+1 Die Angebote werden nach einheitlichen Kriterien fachlich und rechnerisch
 
-9. Abschnitt: Zuschlag
-Artikel 35 Zuschlagskriterien
-1 Das wirtschaftlich günstigste Angebot erhält den Zuschlag. Es wird ermittelt, indem neben dem Preis insbesondere folgende Kriterien berücksichtigt
-werden: Termine, Qualität, Erfahrung, Wirtschaftlichkeit, Betriebskosten, Betriebsorganisation, Kunden- und Unterhaltsdienst, Zweckmässigkeit der
-Leistung, Ästhetik, Umweltverträglichkeit, technischer Wert, Qualitätssicherung, Nachbesserungsarbeiten, Kreativität und Infrastruktur.
-2 Der Zuschlag für weitgehend standardisierte Güter kann ausschliesslich
-nach dem Kriterium des niedrigsten Preises erfolgen.
-Artikel 36 Teilung des Auftrags
-Auftraggeber kann den Auftrag in Teilaufträge aufteilen oder den
-ganzen Auftrag mehreren Anbietern vergeben, wenn er diese Absicht und
-die Art der erwogenen Teilung in der Ausschreibung bekanntgegeben hat
-oder wenn die betroffenen Anbieter damit einverstanden sind.
-2 Die Anbieter sind nicht verpflichtet, einen Teilauftrag anzunehmen oder
-eine Zusammenarbeit einzugehen, wenn sie nur ein Gesamtangebot eingereicht haben.
-1 Der
+geprüft. Es können Dritte als Sachverständige beigezogen werden.
+2 Offensichtliche Rechnungs- und Schreibfehler werden berichtigt.
 
-Artikel 37 Haftung der Arbeitsgemeinschaft
-Wird der Auftrag einer Arbeitsgemeinschaft übertragen, so haftet jeder
-Unternehmer persönlich und solidarisch nach den Bestimmungen des
-Obligationenrechts1).
-Artikel 38 Bekanntmachung des Zuschlags
-1 Der Auftraggeber veröffentlicht den Zuschlag möglichst rasch, spätestens
-72 Tage nach dessen Erteilung im Amtsblatt des Kantons Uri mit folgenden
-Angaben:
-a) Art des angewendeten Verfahrens;
-b) Gegenstand und Umfang des Auftrags;
-1) SR 220
+3 Danach wird eine objektive Vergleichstabelle über die Angebote erstellt.
 
-12
+Artikel 50
 
-3. 3112
-(Mai 1997)
+Erläuterungen
 
-c) Name und Adresse des Auftraggebers;
+1 Die Vergabestelle kann von den Anbietenden Erläuterungen bezüglich
+
+ihrer Eignung und ihres Angebots verlangen.
+
+17
+
+3.3112
+2 Mündliche Erläuterungen werden von der Vergabestelle schriftlich festge-
+
+halten.
+
+Artikel 51
+
+Verbot von Abgebotsrunden
+
+1 Verhandlungen zwischen der Vergabestelle und den Anbietenden über
+
+Preise, Preisnachlässe und Änderungen des Leistungsinhalts in diesem
+Zusammenhang sind unzulässig.
+2 Im freihändigen Verfahren sind Verhandlungen zulässig.
+
+Artikel 52
+
+Ungewöhnlich niedrige Angebote
+
+Erhält die Vergabestelle ein Angebot, das ungewöhnlich niedriger ist als
+andere Angebote, kann sie bei den Anbietenden Erkundigungen einziehen,
+um sich zu vergewissern, dass diese die Teilnahmebedingungen einhalten
+und die Auftragsbedingungen erfüllen können.
+7. Abschnitt:
+
+Zuschlag des Auftrages
+
+Artikel 53
+
+Zuschlagskriterien
+
+1 Das wirtschaftlich günstigste Angebot erhält den Zuschlag. Als solches gilt
+
+das Angebot, das die in der Ausschreibung genannten Zuschlagskriterien
+am besten erfüllt.
+
+2 Neben dem Preis können insbesondere folgende Kriterien berücksichtigt
+
+werden: Qualität, Zweckmässigkeit, Termine, technischer Wert, Ästhetik,
+Betriebskosten, Nachhaltigkeit, Kreativität, Kundendienst, Infrastruktur und
+Umweltverträglichkeit. Bei wirtschaftlich annähernd gleich günstigen Angeboten kann die Vergabestelle berücksichtigen, ob und allenfalls wie viele
+Lehrstellen die Anbietenden im Verhältnis zu ihrer Betriebsgrösse zur Verfügung stellen.
+3 Der Zuschlag für weitgehend standardisierte Güter kann auch ausschliess-
+
+lich nach dem Kriterium des niedrigsten Preises erfolgen. Dies ist grundsätzlich auch dann anzunehmen, wenn die Vergabestelle den Anbietenden
+keine Zuschlagskriterien bekannt gegeben hat.
+Artikel 54
+
+Aufteilung des Auftrages
+
+1 Die Vergabestelle kann den Auftrag nur dann und insoweit aufteilen und
+
+an verschiedene Anbietende vergeben, wenn sie dies in der Ausschreibung
+oder den Ausschreibungsunterlagen bekannt gemacht hat oder wenn sie
+vor der Vergabe das Einverständnis der Anbieterin oder des Anbieters
+eingeholt hat, der oder die voraussichtlich den Zuschlag erhält.
+18
+
+3.3112
+2 Die Anbietenden sind nicht verpflichtet, einen Teilauftrag anzunehmen
+
+oder eine Zusammenarbeit einzugehen, wenn sie nur ein Gesamtangebot
+eingereicht haben.
+Artikel 55
+
+Bekanntmachung des Zuschlags
+
+1 Die Vergabestelle veröffentlicht Zuschläge im Staatsvertragsbereich
+
+spätestens 72 Tage, nachdem der Zuschlag erteilt worden ist, im Amtsblatt
+des Kantons Uri. Diese Bekanntmachung enthält folgende Angaben:
+a) Name und Adresse der Vergabestelle;
+b) angewandte Verfahrensart;
+c) Gegenstand und Umfang des Auftrages;
 d) Datum des Zuschlags;
-e) Name und Adresse des berücksichtigten Anbieters;
-f) Preis des berücksichtigten Angebots oder die tiefsten und höchsten
-Preise der in das Vergabeverfahren einbezogenen Angebote.
-2 Zuschläge, deren Gesamtwert den zutreffenden WTO-Schwellenwert nicht
-erreichen, müssen nicht veröffentlicht werden.
-3 In jedem Fall sind alle Anbieter über den Zuschlag schriftlich zu benachrichtigen. Dieser Mitteilung ist die Vergleichstabelle nach Artikel 32 Absatz 3
+e) Name und Adresse der berücksichtigten Anbieterin oder des berücksichtigten Anbieters;
+f) Preis des berücksichtigten Angebots.
+2 Zuschläge ausserhalb des Staatsvertragsbereichs müssen nicht veröffent-
+
+licht werden.
+
+3 In jedem Fall sind alle Anbietenden über den Zuschlag schriftlich zu
+
+benachrichtigen. Dieser Mitteilung ist die Vergleichstabelle nach Artikel 49
 beizulegen.
+Artikel 56
 
-Artikel 39
+Widerruf des Zuschlags
 
-Nicht berücksichtigte Angebote
+Der Zuschlag kann widerrufen werden, wenn nachträglich ein Ausschlussgrund bekannt wird.
+Artikel 57
 
-1 Auf Gesuch hin eröffnet der Auftraggeber dem Anbieter die wesentlichen
+Abbruch und Wiederholung des Verfahrens
 
-Gründe, die zur Nichtberücksichtigung seines Angebots führten. Diese Mitteilung ist als anfechtbare Verfügung zu gestalten.
-2 Der Auftraggeber darf nicht berücksichtigte Angebote, einschliesslich Teilangebote und Varianten, nur verwenden oder an Dritte weitergeben, wenn
-der Anbieter dem zustimmt.
+1 Die Vergabestelle kann das Verfahren aus wichtigen Gründen abbrechen,
 
-Artikel 40
-
-Abbruch, Wiederholung und
-Neuauflage des Verfahrens
-1 Der Auftraggeber kann das Verfahren aus wichtigen Gründen abbrechen,
 namentlich wenn das Projekt nicht verwirklicht wird.
-2 Er kann das Verfahren wiederholen oder neu durchführen, wenn wichtige
-Gründe vorliegen, namentlich wenn
+
+2 Sie kann das Verfahren wiederholen, wenn wichtige Gründe vorliegen,
+
+namentlich wenn
 a) kein Angebot die Kriterien und technischen Anforderungen erfüllt, die in
 der Ausschreibung oder den Ausschreibungsunterlagen aufgeführt sind;
 b) eine wesentliche Änderung des Projekts erforderlich wurde.
-3 Der Auftraggeber hat den Anbietern den Abbruch, die Wiederholung oder
-die Neuauflage des Verfahrens sofort schriftlich und begründet mit einer anfechtbaren Verfügung mitzuteilen.
+3 Abbruch oder Wiederholung des Verfahrens werden den Anbietenden mit
 
-Artikel 41
+Verfügung eröffnet sowie im offenen und im selektiven Verfahren nach den
+Vorschriften über die Ausschreibung veröffentlicht.
+
+19
+
+3.3112
+Artikel 58
+
+Nicht berücksichtigte Angebote
+
+1 Innert 10 Tagen seit der Benachrichtigung über den Zuschlag können
+
+nicht berücksichtigte Anbietende von der Vergabestelle eine anfechtbare
+Verfügung verlangen, die insbesondere folgende Angaben enthält:
+a) die angewandte Verfahrensart;
+b) den Namen der berücksichtigten Anbieterin oder des berücksichtigten
+Anbieters;
+c) den Preis des berücksichtigten Angebots;
+d) die wesentlichen Gründe für die Nichtberücksichtigung;
+e) die ausschlaggebenden Merkmale und Vorteile des berücksichtigten
+Angebots;
+f) eine Rechtsmittelbelehrung.
+2 Die Vergabestelle darf nicht berücksichtigte Angebote, einschliesslich Teil-
+
+angebote und Varianten, nur verwenden oder an Dritte weitergegeben,
+wenn die betroffenen Anbietenden dem zustimmen.
+Artikel 59
 
 Vertragsschluss
 
-1 Der Vertrag mit dem Anbieter darf nach dem Zuschlag und nach dem
+1 Der Vertrag mit dem oder der Anbietenden darf nach dem Zuschlag und
 
-Ablauf der Beschwerdefrist abgeschlossen werden, es sei denn, das Obergericht habe einer gegen den Zuschlag eingereichten Verwaltungsgerichtsbeschwerde die aufschiebende Wirkung erteilt.
-2 Ist ein Beschwerdeverfahren gegen den Zuschlag hängig, so teilt der
-Auftraggeber den Vertragsschluss umgehend dem Obergericht mit.
-13
+nach dem Ablauf der Beschwerdefrist abgeschlossen werden, es sei denn,
+das Obergericht habe einer gegen den Zuschlag eingereichten Verwaltungsgerichtsbeschwerde die aufschiebende Wirkung erteilt.
+2 Ist ein Beschwerdeverfahren gegen den Zuschlag ohne aufschiebende
 
-3. 3112
-(Mai 1997)
-
+Wirkung hängig, so teilt die Vergabestelle den Vertragsschluss umgehend
+dem Obergericht mit.
 3. Kapitel:
 
 RECHTSSCHUTZ
 
-1. Abschnitt: Geltungsbereich
-Artikel 42 Anfechtbare Verfügungen
-Als selbständig anfechtbare Verfügungen gelten:
-a) der Zuschlag oder der Abbruch des Vergabeverfahrens;
+1. Abschnitt:
+
+Geltungsbereich
+
+Artikel 60
+
+Anfechtbare Verfügungen
+
+Als selbstständig anfechtbare Verfügungen gelten:
+a) der Zuschlag, der Abbruch und die Wiederholung des Vergabeverfahrens;
 b) die Ausschreibung des Auftrags;
-c) der Entscheid über die Auswahl der Teilnehmer im selektiven Verfahren;
-d) der Ausschluss eines Anbieters vom Vergabeverfahren;
-e) die Abweisung oder Streichung eines Anbieters in einer ständigen Liste
-nach Artikel 25;
+c) der Entscheid über die zugelassenen Anbietenden im selektiven
+Verfahren;
+d) der Ausschluss eines oder einer Anbietenden vom Vergabeverfahren;
+
+20
+
+3.3112
+e) die Abweisung oder Streichung eines oder einer Anbietenden in einer
+ständigen Liste nach Artikel 39;
 f) weitere Beschränkungen des freien Marktzugangs gemäss Artikel 9
-BGBM1).
-2. Abschnitt: Verfahren
-Artikel 43 Anwendbares Recht
-Das Verfahren richtet sich nach den Bestimmungen der Verordnung über die
-Verwaltungsrechtspflege2), soweit diese Verordnung nichts anderes bestimmt.
-Artikel 44 Akteneinsichtsrecht, rechtliches Gehör
+BGBM.
+2. Abschnitt:
+
+Verfahren
+
+Artikel 61
+
+Anwendbares Recht
+
+Das Verfahren richtet sich nach den Bestimmungen der Verordnung über
+die Verwaltungsrechtspflege8, soweit das übergeordnete Recht, diese
+Verordnung und darauf gestützte Ausführungsvorschriften nichts anderes
+bestimmen.
+Artikel 62
+
+Akteneinsichtsrecht und rechtliches Gehör
+
 Das Recht auf Akteneinsicht und auf rechtliches Gehör besteht erst im
-Beschwerdeverfahren.
-Artikel 45 Schlichtungsverfahren
-1 Die paritätische Kommission nach Artikel 50 amtet als Schlichtungsstelle.
+Schlichtungs- beziehungsweise im Beschwerdeverfahren.
+Artikel 63
+
+Schlichtungsverfahren
+
+1 Die paritätische Kommission nach Artikel 72 amtet als Schlichtungsstelle.
+
 Sie versucht, zwischen den Parteien eine Einigung herbeizuführen.
 2 Das Schlichtungsverfahren ist für die Parteien zwingend.
-3 Die Schlichtungsstelle muss innert zehn Tagen seit der Eröffnung der beanstandeten Verfügung angerufen werden.
-4 Die Schlichtungsstelle hält das Ergebnis des Schlichtungsverfahrens in einem Protokoll fest und stellt dieses den Parteien zu.
-Artikel 46
+
+3 Die Schlichtungsstelle muss innert zehn Tagen seit der Eröffnung der
+
+beanstandeten Verfügung angerufen werden. Damit gilt das Beschwerdeverfahren als angehoben und das Geschäft als gerichtlich rechtshängig.
+4 Die Schlichtungsstelle hält das Ergebnis des Schlichtungsverfahrens in
+
+einem Protokoll fest und stellt dieses den Parteien zu.
+
+5 Wird die Schlichtungsstelle angerufen, informiert sie die Vergabestelle
+
+umgehend darüber.
+
+6 Der Regierungsrat erlässt dazu nähere Vorschriften in einem Reglement.
+
+Er kann dabei Sanktionen gegen Missachtungen der Verfahrensbestimmungen vorsehen.
+Artikel 64
 
 Verwaltungsgerichtsbeschwerde
 
 1 Kommt im Schlichtungsverfahren keine Einigung zustande, kann die bean-
 
-standete Verfügung innert zehn Tagen seit der Zustellung des Schlichtungs1) SR 943.02
-2) RB 2.2345
+standete Verfügung innert zehn Tagen seit der Zustellung des Schlichtungs-
 
-14
+8
 
-3. 3112
-(Nov. 1998)
+RB 2.2345
 
+21
+
+3.3112
 protokolls mit Verwaltungsgerichtsbeschwerde beim Obergericht angefochten werden.
-2 Das Obergericht informiert den Auftraggeber über den Eingang der Beschwerde.
-Artikel 47 Aufschiebende Wirkung
+2 Das Obergericht informiert die Vergabestelle umgehend über den Eingang
+
+der Beschwerde.
+Artikel 65
+
+Aufschiebende Wirkung
+
 1 Die Verwaltungsgerichtsbeschwerde hat keine aufschiebende Wirkung.
-2 Das Obergericht kann auf Gesuch hin oder von Amtes wegen die aufschiebende Wirkung erteilen, wenn die Beschwerde als ausreichend begründet erscheint und keine überwiegenden öffentlichen oder privaten
+2 Das Obergericht kann auf Gesuch hin oder von Amtes wegen die
+
+aufschiebende Wirkung erteilen, wenn die Beschwerde als ausreichend
+begründet erscheint und keine überwiegenden öffentlichen oder privaten
 Interessen entgegenstehen. Das Obergericht entscheidet über die aufschiebende Wirkung innert zehn Tagen seit der Einreichung der Beschwerde. Die
 Bestimmungen über die Gerichtsferien sind nicht anwendbar.
-3 Wird die aufschiebende Wirkung auf Gesuch des Beschwerdeführers angeordnet und kann sie zu einem bedeutenden Nachteil führen, kann das
-Obergericht den Beschwerdeführer verpflichten, Sicherheiten für die Verfahrenskosten und die mögliche Parteientschädigung zu leisten. Wird die
-Sicherheit nicht fristgerecht geleistet, entfällt die aufschiebende Wirkung der
-Beschwerde.
-Artikel 48 Beschwerdegründe
-Die Rüge der Unangemessenheit der Verfügung ist unzulässig.
-Artikel 49
+3 Wird die aufschiebende Wirkung auf Gesuch des Beschwerdeführers oder
+
+der Beschwerdeführerin angeordnet und kann sie zu einem bedeutenden
+Nachteil führen, kann das Obergericht den Beschwerdeführer oder die
+Beschwerdeführerin verpflichten, Sicherheiten für die Verfahrenskosten und
+die mögliche Parteientschädigung zu leisten. Wird die Sicherheit nicht fristgerecht geleistet, entfällt die aufschiebende Wirkung der Beschwerde.
+Artikel 66
+
+Beschwerdegründe
+
+1 Mit der Beschwerde können gerügt werden:
+
+a) Rechtsverletzungen, einschliesslich Überschreitung oder Missbrauch
+des Ermessens;
+b) unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhalts.
+2 Die Rüge der Unangemessenheit ist ausgeschlossen.
+
+Artikel 67
 
 Beschwerdeentscheid
 
 1 Ist der Vertrag noch nicht abgeschlossen, entscheidet das Obergericht in
 
 der Sache selbst oder es weist diese mit oder ohne verbindliche Weisungen
-an den Auftraggeber zurück.
+an die Vergabestelle zurück.
 2 Erweist sich die Beschwerde als begründet und ist der Vertrag mit dem
-Anbieter bereits abgeschlossen worden, stellt das Obergericht lediglich fest,
-dass die Verfügung rechtswidrig ist.
-3 Das Obergericht entscheidet endgültig.
 
+oder der Anbietenden bereits abgeschlossen, stellt das Obergericht lediglich
+fest, dass die Verfügung rechtswidrig ist.
+3 Das Obergericht entscheidet kantonal letztinstanzlich.
+
+22
+
+3.3112
+Artikel 68
+
+Schadenersatz
+
+1 Die Vergabestelle haftet für den Schaden, den sie durch eine Verfügung
+
+verursacht hat, deren Rechtswidrigkeit vom Obergericht festgestellt worden
+ist.
+2 Die Haftung nach Absatz 1 beschränkt sich auf Aufwendungen, die den
+
+Anbietenden im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
+
+3 Das Schadenersatzbegehren ist spätestens ein Jahr nach Feststellung der
+
+Rechtswidrigkeit einzureichen.
+
+4 Die Zuständigkeit und das Verfahren richten sich nach den Bestimmungen
+
+der Verordnung über die Verwaltungsrechtspflege9 zur verwaltungsrechtlichen Klage.
 4. Kapitel:
 
-ÜBERWACHUNG UND STATISTIK
+SANKTIONEN
 
-Artikel 50
+Artikel 69
 
-Überwachung
+Vergabestelle
 
-1 Der Regierungsrat wählt eine paritätische Kommission mit fünf Mitgliedern,
+1 Die Vergabestelle kann gegen Anbietende, die wahrheitswidrige Angaben
 
-die darüber wacht, dass Auftraggeber und Anbieter die Vergabebestimmungen vor und nach dem Zuschlag einhalten.
-2 Auftraggeber und Anbieter können vermutete Verletzungen von Vergabebestimmungen dieser Kommission anzeigen.
-15
+in der Selbstdeklaration gemacht und den Zuschlag erhalten haben,
+einschreiten, indem sie:
+a) den erteilten Auftrag entzieht und den Vertrag vorzeitig auflöst;
+b) eine in den Ausschreibungsunterlagen oder vertraglich vorgesehene
+Konventionalstrafe von bis zu 10 Prozent der bereinigten Angebotssumme auferlegt.
+2 Weitere rechtliche Schritte gegen die fehlbaren Anbietenden bleiben
 
-3. 3112
-(Nov. 1998)
-3 Die Kommission kann zu Kontrollzwecken von den Auftraggebern und den
+vorbehalten.
+Artikel 70
 
-Anbietern entsprechende Nachweise verlangen. Stellt sie Verstösse gegen
-die Vergabebestimmungen fest, teilt sie das den betroffenen Auftraggebern
-und Anbietern sowie weiteren Stellen mit, die für Sanktionen zuständig sind.
-4 Der Regierungsrat erlässt im Einvernehmen mit der paritätischen Kommission nähere Bestimmungen in einem Reglement.
-Artikel 51
+Subventionsbehörde
 
-Statistik
+Bei Vergaben durch subventionierte Vergabestellen kann die Subventionsbehörde Widerhandlungen gegen die Vergabebestimmungen ahnden,
+indem sie die zugesprochene Subvention ganz oder teilweise entzieht.
+Artikel 71
 
-1 Jeder Auftraggeber erstellt über die vergebenen Aufträge, die über den
+Verfahren
 
-WTO-Schwellenwerten liegen, jährlich eine Statistik. Er teilt sie der zuständigen Direktion1) mit; diese übergibt eine Kopie dem Bund.
-2 Die Statistiken enthalten folgende Angaben:
-a) den geschätzten Wert der vergebenen Aufträge über den Schwellenwerten gesamthaft und nach Auftraggeberkategorien;
-b) den geschätzten Wert der vergebenen Aufträge über den Schwellenwerten nach Auftraggeberkategorien und aufgeteilt nach Bau-, Lieferund Dienstleistungsaufträgen;
-c) den Gesamtwert der über den Schwellenwerten freihändig vergebenen
-Aufträge;
-d) den Gesamtwert der Aufträge, die erlaubterweise in Abweichung zum
-WTO-Übereinkommen vergeben wurden.
-3 Wenn möglich soll die Statistik angeben, von welchen Anbietern aus welchem Ursprungsland die Bau-, Liefer- und Dienstleistungen erbracht wurden.
+1 Die Sanktionen sind dem oder der Anbietenden beziehungsweise der
 
+Vergabestelle mit Verfügung zu eröffnen.
+
+2 Solche Verfügungen sind mit Verwaltungsgerichtsbeschwerde beim Ober-
+
+gericht anfechtbar.
+9
+
+RB 2.2345
+
+23
+
+3.3112
+3 Im Übrigen richtet sich das Verfahren nach der Verordnung über die
+
+Verwaltungsrechtspflege10.
 5. Kapitel:
+
+PARITÄTISCHE KOMMISSION
+
+Artikel 72
+
+Zusammensetzung und Wahl
+
+1 Die paritätische Kommission setzt sich zusammen aus dem Präsidium,
+
+fünf Mitgliedern und einem oder mehreren Ersatzmitgliedern. Bei der Wahl
+soll das Gemeinwesen mit zwei Personen vertreten sein.
+2 Der Regierungsrat wählt die paritätische Kommission.
+
+Artikel 73
+
+Aufgaben
+
+1 Die paritätische Kommission ist die Schlichtungsstelle nach Artikel 63.
+2 Zudem wacht sie darüber, dass die Vergabestellen und die Anbietenden
+
+die Vergabebestimmungen vor und nach dem Zuschlag einhalten. Zu
+diesem Zweck kann sie von diesen entsprechende Nachweise verlangen.
+Sie erfüllt weitere Aufgaben, die ihr diese Verordnung überträgt.
+3 Die paritätische Kommission kann Vergabestellen und Subventionsbe-
+
+hörden oder deren Aufsichtsbehörden Anzeige erstatten, wenn sie vermutete Verletzungen von Vergabebestimmungen feststellt.
+4 Der Regierungsrat erlässt nähere Bestimmungen in einem Reglement.
+
+6. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
 
-Artikel 52 Aufhebung bisherigen Rechts
-Die Verordnung vom 17. Februar 1960 über das Verfahren bei der Vergebung von Arbeiten und Lieferungen durch die öffentliche Hand2) wird aufgehoben.
-Artikel 53
-...3)
+Artikel 74
 
-Änderung bisherigen Rechts
+Statistik
 
-1) Baudirektion, vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322)
-2) RB 3.3112
-3) Die Änderung wurde in den entsprechenden Erlass eingefügt.
+1 Die Vergabestelle teilt ihre im Staatsvertragsbereich vergebenen Aufträge
 
-16
+der zuständigen Direktion11 mit.
 
-3. 3112
-(Mai 1997)
+2 Die Statistik enthält mindestens folgende Angaben:
 
-Artikel 54 Übergangsbestimmung
+a) Name und Adresse der Vergabestelle;
+b) Gegenstand und Umfang des Auftrags;
+c) Auftragsart;
+d) angewendete Verfahrensart;
+e) Name, Adresse und Herkunft des berücksichtigten Anbieters oder der
+berücksichtigten Anbieterin;
+10
+11
+
+RB 2.2345
+Baudirektion; siehe Organisationsreglement (RB 2.3322).
+
+24
+
+3.3112
+f) Preis des berücksichtigten Angebots;
+g) Datum des Zuschlages.
+3 Die zuständige Direktion12 erstellt jährlich eine Statistik und leitet diese
+
+dem Interkantonalen Organ13 zuhanden des Bundes weiter.
+Artikel 75
+
+Archivierung
+
+1 Soweit nicht weitergehende Bestimmungen bestehen, werden die Verga-
+
+beakten während dreier Jahre nach dem rechtsgültigen Abschluss des
+Verfahrens aufbewahrt.
+2 Zu den Vergabeakten gehören:
+
+a) die Ausschreibung;
+b) die Ausschreibungsunterlagen;
+c) das Offertöffnungsprotokoll;
+d) die Korrespondenz über das Vergabeverfahren;
+e) Verfügungen im Rahmen des Vergabeverfahrens;
+f) das berücksichtigte Angebot;
+g) Berichte über im Staatsvertragsbereich freihändig vergebene Aufträge
+gemäss Artikel 25.
+Artikel 76
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 11. Dezember 1996 über das öffentliche Beschaffungswesen14 wird aufgehoben.
+Artikel 77
+
+Übergangsbestimmung
+
 Diese Verordnung gilt für die Vergabe von Aufträgen, die nach ihrem Inkrafttreten ausgeschrieben oder vergeben wurden. Verfahrensschritte, die im
 Zeitpunkt des Inkrafttretens dieser Verordnung abgeschlossen sind, müssen
 nicht wiederholt werden.
-Artikel 55 Anpassung an die Interkantonale Vereinbarung
-Der Landrat wird ermächtigt,
-a) spätere Änderungen der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen1) zu ratifizieren;
-b) den Rücktritt von der Interkantonalen Vereinbarung zu erklären und die
-damit verbundenen Änderungen der Verordnung vorzunehmen.
-Artikel 56
+Artikel 78
 
 Inkrafttreten
 
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Sie tritt, unter dem Vorbehalt nach Absatz 3, am 1. April 1997 in Kraft.
-3 Die Bestimmungen über den Rechtsschutz (Art. 42 bis 49) und Artikel 53
-treten am 1. Juli 1998 in Kraft, soweit nicht das WTO-Übereinkommen2) oder
-die Interkantonale Vereinbarung über das öffentliche Beschaffungswesen1)
+1 Diese Verordnung unterliegt dem fakultativen Volksreferendum.
+2 Der Regierungsrat bestimmt, wann sie in Kraft tritt15.
 
-die sofortige Anwendung gebieten.
-Im Namen des Landrates
-Der Präsident: Anton Truttmann
+Baudirektion; siehe Organisationsreglement (RB 2.3322).
+Art. 4 IVöB (RB 3.3111)
+RB 3.3112
+15
+Vom Regierungsrat in Kraft gesetzt auf den 1. Juli 2006 (AB vom 7. Juli 2006).
+12
+13
+14
+
+25
+
+3.3112
+Im Namen des Landrats
+Der Präsident: Louis Ziegler
 Der Kanzleidirektor: Dr. Peter Huber
 
-Anhänge
-– Bauaufträge (Anhang I)
-– Dienstleistungsaufträge (Anhang II)
-
-1) SR 172.056.4
-2) SR 0.632.231.42
-
-17
-
-Anhang I
-(gem. Art. 2)
-Bauaufträge
-1. Vorbereitung des Baugeländes und der Baustellen
-2. Bauarbeiten für Hochbauten
-3. Bauarbeiten für Tiefbauten
-4. Montage und Bau von Fertigbauten
-5. Arbeiten spezialisierter Bauunternehmen
-6. Einrichtungsarbeiten von Installationen
-7. Ausbauarbeiten und Endfertigung von Bauten
-8. Miete oder Leasing von Bau- oder Abbruchausrüstungen, eingeschlossen Personalleistungen
-
-18
-
-Anhang II
-(gem. Art. 2)
-Dienstleistungsaufträge
-1. Instandhaltung (Wartung, Inspektion, Instandsetzung)
-2. Landverkehr, eingeschlossen Geldtransport und Kurierdienste, ohne
-Post- und Eisenbahnverkehr
-3. Fracht- und Personenbeförderung im Flugverkehr, ohne Postverkehr
-4. Postbeförderung im Landverkehr sowie Luftpostbeförderung (ohne
-Eisenbahnverkehr)
-5. Fernmeldewesen (ohne Fernsprechdienstleistungen, Telex, Mobiltelefondienst, Funkrufdienst und Satellitenkommunikation)
-6. Versicherungs- und Bankdienstleistungen mit Ausnahme von finanziellen Dienstleistungen im Zusammenhang mit Ausgabe, Verkauf, Ankauf
-oder Übertragung von Wertpapieren oder anderen Finanzinstrumenten
-sowie Dienstleistungen der Zentralbanken
-7. Informatik und verbundene Tätigkeiten
-8. Buchführung, -haltung, -prüfung
-9. Markt- und Meinungsforschung
-10. Unternehmensberatung und verbundene Tätigkeiten
-11. Architektur, Stadt- und Landschaftsplanung
-12. Technische Beratung und Planung, integrierte technische Leistungen,
-zugehörige wissenschaftliche und technische Beratung, technische Versuche und Analysen bei Bauvorhaben
-13. Studienauftrag (Vergabe identischer Aufträge an mehrere Anbieterinnen und Anbieter zwecks Erarbeitung von Lösungsvorschlägen)
-14. Technische Beratung und Planung, integrierte technische Leistungen,
-zugehörige wissenschaftliche und technische Beratung, technische
-Versuche und Analysen soweit nicht Bauvorhaben betreffend
-15. Werbung, Information und Public Relations
-16. Gebäudereinigung und Hausverwaltung
-17. Verlegen und Drucken
-18. Abfall- und Abwasserbeseitigung; sanitäre und ähnliche Dienstleistungen
-
-19
+26
