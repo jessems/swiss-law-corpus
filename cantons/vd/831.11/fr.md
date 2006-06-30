@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.11"
 title: "LOI sur l'organisation de la Caisse cantonale de compensation"
 lang: "fr"
-version: "2005-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/368d4f2f-8a8f-433f-9d8c-57ac818cca3c/html"
+version: "2006-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/085f2770-2184-4161-8e39-979607f076ef/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23147"
 format: "portal-html"
 ---
@@ -43,7 +43,7 @@ décrète
 
 ###### Art. 3 Conseil d'administration[^3] – a) composition
 
-<sup>1</sup> La Caisse est administrée par un conseil de neuf à onze membres, nommés par le Conseil d'Etat pour quatre ans et rééligibles, dont trois au moins sont choisis parmi les membres du conseil d'administration de la Caisse générale d'allocations familiales.
+<sup>1</sup> La Caisse est administrée par un conseil de neuf à onze membres, nommés par le Conseil d'Etat pour cinq ans et rééligibles, dont trois au moins sont choisis parmi les membres du conseil d'administration de la Caisse générale d'allocations familiales.
 
 <sup>2</sup> Le conseil d'administration désigne, en dehors de ses membres, la personne chargée de tenir le procès-verbal.
 
