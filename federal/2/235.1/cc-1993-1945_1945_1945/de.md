@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945"
 title: "Bundesgesetz vom 19. Juni 1992 über den Datenschutz (DSG)"
 short: "DSG"
 lang: "de"
-version: "2001-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945/20010101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1945_1945_1945-20010101-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1945_1945_1945/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1945_1945_1945-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz
 235.1
 
 (DSG)
-vom 19. Juni 1992 (Stand am 3. Oktober 2000)
+vom 19. Juni 1992 (Stand am 20. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 31bis Absatz 2, 64, 64bis und 85 Ziffer 1 der
-Bundesverfassung1,2
+gestützt auf die Artikel 31bis Absatz 2, 64, 64bis und 85 Ziffer 1
+der Bundesverfassung1,2
 nach Einsicht in die Botschaft des Bundesrates vom 23. März 19883,
 beschliesst:
 
@@ -50,7 +50,7 @@ Bundesorgane.
 a.
 
 Personendaten, die eine natürliche Person ausschliesslich zum persönlichen
-Gebrauch bearbeitet und nicht an Aussenstehende bekanntgibt;
+Gebrauch bearbeitet und nicht an Aussenstehende bekannt gibt;
 
 b.
 
@@ -61,6 +61,24 @@ c.
 
 hängige Zivilprozesse, Strafverfahren, Verfahren der internationalen Rechtshilfe sowie staats- und verwaltungsrechtliche Verfahren mit Ausnahme erstinstanzlicher Verwaltungsverfahren;
 
+AS 1993 1945
+1
+[BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 95, 122, 123 und 173
+Abs. 2 der BV vom 18. April 1999 (SR 101). Der Verweis wurde berichtigt von der
+Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes –
+AS 1974 1051).
+2
+Fassung gemäss Anhang Ziff. 13 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
+seit 1. Jan. 2001 (SR 272).
+3
+BBl 1988 II 413
+
+1
+
+235.1
+
+Datenschutz
+
 d.
 
 öffentliche Register des Privatrechtsverkehrs;
@@ -69,34 +87,23 @@ e.
 
 Personendaten, die das Internationale Komitee vom Roten Kreuz bearbeitet.
 
-AS 1993 1945
-1
-[BS 1 3]. Den genannten Bestimmungen entsprechen heute Art. 95, 122, 123 und 173
-Abs. 3 der BV vom 18. April 1999 (SR 101)
-2
-Fassung gemäss Anhang Ziff. 13 des Gerichtsstandsgesetzes vom 24. März 2000, in
-Kraft seit 1. Jan. 2001 (SR 272).
-3
-BBl 1988 II 413
-
-1
-
-235.1
-
 Art. 3
-
-Datenschutz
 
 Begriffe
 
 Die folgenden Ausdrücke bedeuten:
+
+2
+
 a.
 
-Personendaten (Daten): alle Angaben, die sich auf eine bestimmte oder bestimmbare Person beziehen;
+Personendaten (Daten): alle Angaben, die sich auf eine bestimmte oder
+bestimmbare Person beziehen;
 
 b.
 
-betroffene Personen: natürliche oder juristische Personen, über die Daten bearbeitet werden;
+betroffene Personen: natürliche oder juristische Personen, über die Daten
+bearbeitet werden;
 
 c.
 
@@ -109,7 +116,8 @@ Ansichten oder Tätigkeiten,
 
 d.
 
-Persönlichkeitsprofil: eine Zusammenstellung von Daten, die eine Beurteilung wesentlicher Aspekte der Persönlichkeit einer natürlichen Person erlaubt;
+Persönlichkeitsprofil: eine Zusammenstellung von Daten, die eine Beurteilung wesentlicher Aspekte der Persönlichkeit einer natürlichen Person
+erlaubt;
 
 e.
 
@@ -123,12 +131,13 @@ Bekanntgeben: das Zugänglichmachen von Personendaten wie das Einsichtgewähren,
 
 g.
 
-Datensammlung: jeder Bestand von Personendaten, der so aufgebaut ist,
-dass die Daten nach betroffenen Personen erschliessbar sind;
+Datensammlung: jeder Bestand von Personendaten, der so aufgebaut ist, dass
+die Daten nach betroffenen Personen erschliessbar sind;
 
 h.
 
-Bundesorgane: Behörden und Dienststellen des Bundes sowie Personen, soweit sie mit öffentlichen Aufgaben des Bundes betraut sind;
+Bundesorgane: Behörden und Dienststellen des Bundes sowie Personen,
+soweit sie mit öffentlichen Aufgaben des Bundes betraut sind;
 
 j.
 
@@ -143,20 +152,19 @@ formelles Gesetz:
 und von der Bundesversammlung genehmigte völkerrechtliche Verträge
 mit rechtsetzendem Inhalt.
 
+235.1
+
+Bundesgesetz
+
 2. Abschnitt: Allgemeine Datenschutzbestimmungen
 Art. 4
 
 Grundsätze
 
 1 Personendaten dürfen nur rechtmässig beschafft werden.
-2 Ihre Bearbeitung hat nach Treu und Glauben zu erfolgen und muss verhältnismässig sein.
+2 Ihre Bearbeitung hat nach Treu und Glauben zu erfolgen und muss verhältnismäs-
 
-2
-
-235.1
-
-Bundesgesetz
-
+sig sein.
 3 Personendaten dürfen nur zu dem Zweck bearbeitet werden, der bei der Beschaf-
 
 fung angegeben wurde, aus den Umständen ersichtlich oder gesetzlich vorgesehen
@@ -172,12 +180,14 @@ Art. 6
 
 Bekanntgabe ins Ausland
 
-1 Personendaten dürfen nicht ins Ausland bekanntgegeben werden, wenn dadurch die
+1 Personendaten dürfen nicht ins Ausland bekannt gegeben werden, wenn dadurch
 
-Persönlichkeit der betroffenen Personen schwerwiegend gefährdet würde, namentlich weil ein Datenschutz fehlt, der dem schweizerischen gleichwertig ist.
+die Persönlichkeit der betroffenen Personen schwerwiegend gefährdet würde,
+namentlich weil ein Datenschutz fehlt, der dem schweizerischen gleichwertig ist.
 2 Wer Datensammlungen ins Ausland übermitteln will, muss dies dem Eidgenössi-
 
-schen Datenschutzbeauftragten vorher melden, wenn:
+schen Datenschutz- und Öffentlichkeitsbeauftragten (Beauftragter)4 vorher melden,
+wenn:
 a.
 
 für die Bekanntgabe keine gesetzliche Pflicht besteht und
@@ -186,7 +196,7 @@ b.
 
 die betroffenen Personen davon keine Kenntnis haben.
 
-3 Der Bundesrat regelt die Meldungen im einzelnen. Er kann vereinfachte Meldun-
+3 Der Bundesrat regelt die Meldungen im Einzelnen. Er kann vereinfachte Meldun-
 
 gen oder Ausnahmen von der Meldepflicht vorsehen, wenn das Bearbeiten die Persönlichkeit der betroffenen Personen nicht gefährdet.
 Art. 7
@@ -206,6 +216,18 @@ Auskunftsrecht
 1 Jede Person kann vom Inhaber einer Datensammlung Auskunft darüber verlangen,
 
 ob Daten über sie bearbeitet werden.
+
+4
+
+Ausdruck gemäss Anhang Ziff. 4 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3). Diese Änd. ist im ganzen Erlass berücksichtigt.
+
+3
+
+235.1
+
+Datenschutz
+
 2 Der Inhaber der Datensammlung muss ihr mitteilen:
 
 a.
@@ -222,22 +244,16 @@ die Kategorien der bearbeiteten Personendaten, der an der Sammlung Beteiligten u
 Person durch einen von ihr bezeichneten Arzt mitteilen lassen.
 4 Lässt der Inhaber der Datensammlung Personendaten durch einen Dritten bearbei-
 
-ten, so bleibt er auskunftspflichtig. Der Dritte ist auskunftspflichtig, wenn er den Inhaber nicht bekanntgibt oder dieser keinen Wohnsitz in der Schweiz hat.
-
-3
-
-235.1
-
-Datenschutz
-
+ten, so bleibt er auskunftspflichtig. Der Dritte ist auskunftspflichtig, wenn er den
+Inhaber nicht bekannt gibt oder dieser keinen Wohnsitz in der Schweiz hat.
 5 Die Auskunft ist in der Regel schriftlich, in Form eines Ausdrucks oder einer Foto-
 
 kopie sowie kostenlos zu erteilen. Der Bundesrat regelt die Ausnahmen.
-6 Niemand kann im voraus auf das Auskunftsrecht verzichten.
+6 Niemand kann im Voraus auf das Auskunftsrecht verzichten.
 
 Art. 9
 
-Einschränkungen des Auskunftsrechts; im allgemeinen
+Einschränkungen des Auskunftsrechts; im Allgemeinen
 
 1 Der Inhaber der Datensammlung kann die Auskunft verweigern, einschränken oder
 
@@ -250,8 +266,9 @@ b.
 
 es wegen überwiegender Interessen eines Dritten erforderlich ist.
 
-2 Ein Bundesorgan kann zudem die Auskunft verweigern, einschränken oder aufschieben, soweit:
+2 Ein Bundesorgan kann zudem die Auskunft verweigern, einschränken oder auf-
 
+schieben, soweit:
 a.
 
 es wegen überwiegender öffentlicher Interessen, insbesondere der inneren
@@ -264,7 +281,7 @@ die Auskunft den Zweck einer Strafuntersuchung oder eines andern Untersuchungsve
 3 Private als Inhaber einer Datensammlung können zudem die Auskunft verweigern,
 
 einschränken oder aufschieben, soweit eigene überwiegende Interessen es erfordern
-und sie die Personendaten nicht an Dritte bekanntgeben.
+und sie die Personendaten nicht an Dritte bekannt geben.
 4 Der Inhaber der Datensammlung muss angeben, aus welchem Grund er die Aus-
 
 kunft verweigert, einschränkt oder aufschiebt.
@@ -276,6 +293,9 @@ Einschränkungen des Auskunftsrechts für Medienschaffende
 
 redaktionellen Teil eines periodisch erscheinenden Mediums verwendet wird, kann
 die Auskunft verweigern, einschränken oder aufschieben, soweit:
+
+4
+
 a.
 
 die Personendaten Aufschluss über die Informationsquellen geben;
@@ -288,6 +308,10 @@ c.
 
 die freie Meinungsbildung des Publikums gefährdet würde.
 
+235.1
+
+Bundesgesetz
+
 2 Medienschaffende können die Auskunft zudem verweigern, einschränken oder auf-
 
 schieben, wenn ihnen eine Datensammlung ausschliesslich als persönliches Arbeitsinstrument dient.
@@ -295,21 +319,15 @@ Art. 11
 
 Register der Datensammlungen
 
-1 Der Eidgenössische Datenschutzbeauftragte führt ein Register der Datensammlun-
+1 Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte führt ein Register
 
-gen. Jede Person kann das Register einsehen.
-2 Bundesorgane müssen sämtliche Datensammlungen beim Datenschutzbeauftragten
+der Datensammlungen. Jede Person kann das Register einsehen.
+2 Bundesorgane müssen sämtliche Datensammlungen beim Eidgenössischen Daten-
 
-zur Registrierung anmelden.
+schutz- und Öffentlichkeitsbeauftragten zur Registrierung anmelden.
 3 Private Personen, die regelmässig besonders schützenswerte Personendaten oder
 
-Persönlichkeitsprofile bearbeiten oder Personendaten an Dritte bekanntgeben, müssen Sammlungen anmelden, wenn:
-4
-
-235.1
-
-Bundesgesetz
-
+Persönlichkeitsprofile bearbeiten oder Personendaten an Dritte bekannt geben, müssen Sammlungen anmelden, wenn:
 a.
 
 für das Bearbeiten keine gesetzliche Pflicht besteht und
@@ -336,7 +354,8 @@ nen nicht widerrechtlich verletzen.
 
 a.
 
-Personendaten entgegen den Grundsätzen von Artikel 4, 5 Absatz 1, 6 Absatz 1 und 7 Absatz 1 bearbeiten;
+Personendaten entgegen den Grundsätzen von Artikel 4, 5 Absatz 1, 6
+Absatz 1 und 7 Absatz 1 bearbeiten;
 
 b.
 
@@ -345,7 +364,7 @@ Daten einer Person gegen deren ausdrücklichen Willen bearbeiten;
 c.
 
 besonders schützenswerte Personendaten oder Persönlichkeitsprofile Dritten
-bekanntgeben.
+bekannt geben.
 
 3 In der Regel liegt keine Persönlichkeitsverletzung vor, wenn die betroffene Person
 
@@ -358,9 +377,16 @@ Rechtfertigungsgründe
 1 Eine Verletzung der Persönlichkeit ist widerrechtlich, wenn sie nicht durch Ein-
 
 willigung des Verletzten, durch ein überwiegendes privates oder öffentliches Interesse oder durch Gesetz gerechtfertigt ist.
-2 Ein überwiegendes Interesse der bearbeitenden Person fällt insbesondere in Be-
+5
 
-tracht, wenn diese:
+235.1
+
+Datenschutz
+
+2 Ein
+
+überwiegendes Interesse der bearbeitenden Person fällt insbesondere in
+Betracht, wenn diese:
 a.
 
 in unmittelbarem Zusammenhang mit dem Abschluss oder der Abwicklung
@@ -369,22 +395,18 @@ eines Vertrags Personendaten über ihren Vertragspartner bearbeitet;
 b.
 
 mit einer anderen Person in wirtschaftlichem Wettbewerb steht oder treten
-will und zu diesem Zweck Personendaten bearbeitet, ohne diese Dritten bekanntzugeben;
+will und zu diesem Zweck Personendaten bearbeitet, ohne diese Dritten
+bekannt zu geben;
 
 c.
 
 zur Prüfung der Kreditwürdigkeit einer anderen Person weder besonders
 schützenswerte Personendaten noch Persönlichkeitsprofile bearbeitet und
-Dritten nur Daten bekanntgibt, die sie für den Abschluss oder die Abwicklung eines Vertrages mit der betroffenen Person benötigen;
+Dritten nur Daten bekannt gibt, die sie für den Abschluss oder die Abwicklung eines Vertrages mit der betroffenen Person benötigen;
 
 d.
 
 beruflich Personendaten ausschliesslich für die Veröffentlichung im redaktionellen Teil eines periodisch erscheinenden Mediums bearbeitet;
-5
-
-235.1
-
-Datenschutz
 
 e.
 
@@ -420,7 +442,7 @@ Rechtsansprüche und Verfahren
 
 1 Für Klagen und vorsorgliche Massnahmen zum Schutz der Persönlichkeit gelten
 
-die Artikel 28–28l des Zivilgesetzbuches4. Der Kläger kann insbesondere verlangen,
+die Artikel 28–28l des Zivilgesetzbuches5. Der Kläger kann insbesondere verlangen,
 dass die Personendaten berichtigt oder vernichtet werden oder dass ihre Bekanntgabe
 an Dritte gesperrt wird.
 2 Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten dargetan
@@ -429,9 +451,20 @@ werden, so kann der Kläger verlangen, dass bei den Daten ein entsprechender Ver
 3 Er kann verlangen, dass die Berichtigung, Vernichtung, Sperre, der Vermerk über
 
 die Bestreitung oder das Urteil Dritten mitgeteilt oder veröffentlicht wird.
-4 Über Klagen zur Durchsetzung des Auskunftsrechts entscheidet der Richter in ei-
 
-nem einfachen und raschen Verfahren.5
+5
+
+6
+
+SR 210
+
+235.1
+
+Bundesgesetz
+
+4 Über Klagen zur Durchsetzung des Auskunftsrechts entscheidet der Richter in
+
+einem einfachen und raschen Verfahren.6
 
 4. Abschnitt: Bearbeiten von Personendaten durch Bundesorgane
 Art. 16
@@ -445,20 +478,6 @@ Erfüllung seiner Aufgaben bearbeitet oder bearbeiten lässt.
 
 mit kantonalen Organen oder mit Privaten, so kann der Bundesrat die Verantwortung
 für den Datenschutz besonders regeln.
-
-4
-5
-
-6
-
-SR 210
-Fassung gemäss Anhang Ziff. 13 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
-seit 1. Jan. 2001 (SR 272).
-
-235.1
-
-Bundesgesetz
-
 Art. 17
 
 Rechtsgrundlagen
@@ -489,7 +508,8 @@ Beschaffen von Personendaten
 
 1 Bei systematischen Erhebungen, namentlich mit Fragebogen, gibt das Bundesorgan
 
-den Zweck und die Rechtsgrundlage des Bearbeitens, die Kategorien der an der Datensammlung Beteiligten und der Datenempfänger bekannt.
+den Zweck und die Rechtsgrundlage des Bearbeitens, die Kategorien der an der
+Datensammlung Beteiligten und der Datenempfänger bekannt.
 2 Das Beschaffen von besonders schützenswerten Personendaten sowie von Persön-
 
 lichkeitsprofilen muss für die betroffenen Personen erkennbar sein.
@@ -497,13 +517,23 @@ Art. 19
 
 Bekanntgabe von Personendaten
 
-1 Bundesorgane dürfen Personendaten bekanntgeben, wenn dafür Rechtsgrundlagen
+1 Bundesorgane dürfen Personendaten bekannt geben, wenn dafür Rechtsgrundlagen
 
 im Sinne von Artikel 17 bestehen oder wenn:
 a.
 
+6
+
 die Daten für den Empfänger im Einzelfall zur Erfüllung seiner gesetzlichen
 Aufgabe unentbehrlich sind;
+Fassung gemäss Anhang Ziff. 13 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft
+seit 1. Jan. 2001 (SR 272).
+
+7
+
+235.1
+
+Datenschutz
 
 b.
 
@@ -522,23 +552,40 @@ Rechtsansprüchen oder die Wahrnehmung anderer schutzwürdiger Interessen
 zu verwehren; der betroffenen Person ist vorher wenn möglich Gelegenheit
 zur Stellungnahme zu geben.
 
-2 Bundesorgane dürfen auf Anfrage Name, Vorname, Adresse und Geburtsdatum ei-
+1bis Bundesorgane dürfen im Rahmen der behördlichen Information der Öffentlichkeit von Amtes wegen oder gestützt auf das Öffentlichkeitsgesetz vom 17. Dezember
+20047 auch Personendaten bekannt geben, wenn:
 
-ner Person auch bekanntgeben, wenn die Voraussetzungen von Absatz 1 nicht erfüllt
-sind.
+a.
+
+die betreffenden Personendaten im Zusammenhang mit der Erfüllung öffentlicher Aufgaben stehen; und
+
+b.
+
+an deren Bekanntgabe ein überwiegendes öffentliches Interesse besteht.8
+
+2 Bundesorgane dürfen auf Anfrage Name, Vorname, Adresse und Geburtsdatum
+
+einer Person auch bekannt geben, wenn die Voraussetzungen von Absatz 1 nicht
+erfüllt sind.
 3 Bundesorgane dürfen Personendaten durch ein Abrufverfahren zugänglich machen,
 
 wenn dies ausdrücklich vorgesehen ist. Besonders schützenswerte Personendaten
-sowie Persönlichkeitsprofile dürfen nur durch ein Abrufverfahren zugänglich gemacht werden, wenn ein formelles Gesetz es ausdrücklich vorsieht.
+sowie Persönlichkeitsprofile dürfen nur durch ein Abrufverfahren zugänglich
+gemacht werden, wenn ein formelles Gesetz es ausdrücklich vorsieht.
+3bis Bundesorgane dürfen Personendaten mittels automatisierter Informations- und
+Kommunikationsdienste jedermann zugänglich machen, wenn eine Rechtsgrundlage
+die Veröffentlichung dieser Daten vorsieht oder wenn sie gestützt auf Absatz 1bis
+Informationen der Öffentlichkeit zugänglich machen. Besteht das öffentliche Interesse an der Zugänglichmachung nicht mehr, so sind die betreffenden Daten wieder aus
+dem automatisierten Informations- und Kommunikationsdienst zu entfernen.9
+4 Das Bundesorgan lehnt die Bekanntgabe ab, schränkt sie ein oder verbindet sie mit
+
+Auflagen, wenn:
 
 7
+8
+9
 
-235.1
-
-Datenschutz
-
-4 Das Bundesorgan lehnt die Bekanntgabe ab, schränkt sie ein oder verbindet sie mit
-Auflagen, wenn:
+8
 
 a.
 
@@ -548,13 +595,24 @@ b.
 
 gesetzliche Geheimhaltungspflichten oder besondere Datenschutzvorschriften es verlangen.
 
+SR 152.3
+Eingefügt durch Anhang Ziff. 4 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+Eingefügt durch Anhang Ziff. 4 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+
+235.1
+
+Bundesgesetz
+
 Art. 20
 
 Sperrung der Bekanntgabe
 
 1 Eine betroffene Person, die ein schutzwürdiges Interesse glaubhaft macht, kann
 
-vom verantwortlichen Bundesorgan verlangen, dass es die Bekanntgabe von bestimmten Personendaten sperrt.
+vom verantwortlichen Bundesorgan verlangen, dass es die Bekanntgabe von
+bestimmten Personendaten sperrt.
 2 Das Bundesorgan verweigert die Sperrung oder hebt sie auf, wenn:
 
 a.
@@ -564,6 +622,8 @@ eine Rechtspflicht zur Bekanntgabe besteht; oder
 b.
 
 die Erfüllung seiner Aufgabe sonst gefährdet wäre.
+
+3 Die Sperrung steht unter dem Vorbehalt von Artikel 19 Absatz 1bis.10
 
 Art. 21
 
@@ -588,7 +648,8 @@ Bearbeiten für Forschung, Planung und Statistik
 sondere für Forschung, Planung und Statistik bearbeiten, wenn:
 a.
 
-die Daten anonymisiert werden, sobald es der Zweck des Bearbeitens erlaubt;
+die Daten anonymisiert werden, sobald es der Zweck des Bearbeitens
+erlaubt;
 
 b.
 
@@ -608,7 +669,8 @@ Artikel 4 Absatz 3 über den Zweck des Bearbeitens
 
 b.
 
-Artikel 17 Absatz 2 über die Rechtsgrundlagen für die Bearbeitung von besonders schützenswerten Personendaten und Persönlichkeitsprofilen;
+Artikel 17 Absatz 2 über die Rechtsgrundlagen für die Bearbeitung von
+besonders schützenswerten Personendaten und Persönlichkeitsprofilen;
 
 c.
 
@@ -618,25 +680,30 @@ Art. 23
 
 Privatrechtliche Tätigkeit von Bundesorganen
 
-1 Handelt ein Bundesorgan privatrechtlich, so gelten die Bestimmungen für das Be-
+1 Handelt
 
-arbeiten von Personendaten durch private Personen.
-8
-
-235.1
-
-Bundesgesetz
+ein Bundesorgan privatrechtlich, so gelten die Bestimmungen für das
+Bearbeiten von Personendaten durch private Personen.
 
 2 Die Aufsicht richtet sich nach den Bestimmungen für Bundesorgane.
 
-Art. 246
+10
+
+Eingefügt durch Anhang Ziff. 4 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+
+9
+
+235.1
+
+Datenschutz
+
+Art. 2411
 Art. 25
 
 Ansprüche und Verfahren
 
-1 Wer ein schutzwürdiges Interesse hat, kann vom verantwortlichen
-
-Bundesorgan
+1 Wer ein schutzwürdiges Interesse hat, kann vom verantwortlichen Bundesorgan
 
 verlangen, dass es:
 a.
@@ -653,7 +720,8 @@ die Widerrechtlichkeit des Bearbeitens feststellt.
 
 2 Kann weder die Richtigkeit noch die Unrichtigkeit von Personendaten bewiesen
 
-werden, so muss das Bundesorgan bei den Daten einen entsprechenden Vermerk anbringen.
+werden, so muss das Bundesorgan bei den Daten einen entsprechenden Vermerk
+anbringen.
 3 Der Gesuchsteller kann insbesondere verlangen, dass das Bundesorgan:
 
 a.
@@ -662,59 +730,79 @@ Personendaten berichtigt, vernichtet oder die Bekanntgabe an Dritte sperrt;
 
 b.
 
-seinen Entscheid, namentlich die Berichtigung, Vernichtung, Sperre oder
-den Vermerk über die Bestreitung Dritten mitteilt oder veröffentlicht.
+seinen Entscheid, namentlich die Berichtigung, Vernichtung, Sperre oder den
+Vermerk über die Bestreitung Dritten mitteilt oder veröffentlicht.
 
-4 Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz7. Die Ausnahmen von Artikel 2 und 3 des Verwaltungsverfahrensgesetzes gelten nicht.
+4 Das Verfahren richtet sich nach dem Bundesgesetz vom 20. Dezember 196812 über
+das Verwaltungsverfahren (Verwaltungsverfahrensgesetz). Die Ausnahmen von
+Artikel 2 und 3 des Verwaltungsverfahrensgesetzes gelten nicht.
 5 Die Verfügungen des Bundesorgans können mit Beschwerde bei der Eidgenössi-
 
-schen Datenschutzkommission angefochten werden. Deren Entscheid unterliegt der
-Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+schen Datenschutz- und Öffentlichkeitskommission13 angefochten werden. Deren
+Entscheid unterliegt der Verwaltungsgerichtsbeschwerde an das Bundesgericht.
+Art. 25bis 14
 
-5. Abschnitt: Eidgenössischer Datenschutzbeauftragter
+Verfahren im Falle der Bekanntgabe von amtlichen
+Dokumenten, die Personendaten enthalten
+
+Solange ein Verfahren betreffend den Zugang zu amtlichen Dokumenten im Sinne
+des Öffentlichkeitsgesetzes vom 17. Dezember 200415, welche Personendaten enthalten, im Gange ist, kann die betroffene Person im Rahmen dieses Verfahrens die
+Rechte geltend machen, die ihr aufgrund von Artikel 25 des vorliegenden Gesetzes
+bezogen auf diejenigen Dokumente zustehen, die Gegenstand des Zugangsverfahrens
+sind.
+
+11
+12
+13
+14
+15
+
+10
+
+Aufgehoben durch Art. 31 des BG vom 21. März 1997 über Massnahmen zur Wahrung
+der inneren Sicherheit (SR 120).
+SR 172.021
+Ausdruck gemäss Anhang Ziff. 4 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3). Diese Änd. ist im ganzen Erlass berücksichtigt.
+Eingefügt durch Anhang Ziff. 4 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+SR 152.3
+
+235.1
+
+Bundesgesetz
+
+5. Abschnitt:
+Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter
 Art. 26
 
 Wahl und Stellung
 
-1 Der Eidgenössische Datenschutzbeauftragte wird vom Bundesrat gewählt.
-2 Er erfüllt seine Aufgaben unabhängig und ist dem Eidgenössischen Justiz- und Po-
+1 Der Beauftragte wird vom Bundesrat gewählt.16
+2 Er erfüllt seine Aufgaben unabhängig und ist dem Eidgenössischen Justiz- und
 
-lizeidepartement administrativ zugeordnet.8
+Polizeidepartement administrativ zugeordnet.17
 3 Er verfügt über ein ständiges Sekretariat.
 
 Art. 27
 
 Aufsicht über Bundesorgane
 
-1 Der Datenschutzbeauftragte überwacht die Einhaltung dieses Gesetzes und der üb-
+1 Der
 
-rigen Datenschutzvorschriften des Bundes durch die Bundesorgane. Der Bundesrat
-ist von dieser Aufsicht ausgenommen.
-6
-7
-8
+Beauftragte18 überwacht die Einhaltung dieses Gesetzes und der übrigen
+Datenschutzvorschriften des Bundes durch die Bundesorgane. Der Bundesrat ist von
+dieser Aufsicht ausgenommen.
 
-Aufgehoben durch Art. 31 des BG vom 21. März 1997 über Massnahmen zur Wahrung
-der inneren Sicherheit (SR 120).
-SR 172.021
-Heute der Bundeskanzlei.
+2 Der Beauftragte klärt von sich aus oder auf Meldung Dritter hin den Sachverhalt
 
-9
-
-235.1
-
-Datenschutz
-
-2 Der Datenschutzbeauftragte klärt von sich aus oder auf Meldung Dritter hin den
-
-Sachverhalt näher ab.
+näher ab.
 3 Bei der Abklärung kann er Akten herausverlangen, Auskünfte einholen und sich
 
 Datenbearbeitungen vorführen lassen. Die Bundesorgane müssen an der Feststellung
 des Sachverhaltes mitwirken. Das Zeugnisverweigerungsrecht nach Artikel 16 des
-Verwaltungsverfahrensgesetzes9 gilt sinngemäss.
+Verwaltungsverfahrensgesetzes19 gilt sinngemäss.
 4 Ergibt die Abklärung, dass Datenschutzvorschriften verletzt werden, so empfiehlt
-
 der Beauftragte dem verantwortlichen Bundesorgan, das Bearbeiten zu ändern oder
 zu unterlassen. Er orientiert das zuständige Departement oder die Bundeskanzlei
 über seine Empfehlung.
@@ -726,17 +814,35 @@ Art. 28
 
 Beratung Privater
 
-Der Datenschutzbeauftragte berät private Personen in Fragen des Datenschutzes.
+Der Beauftragte berät private Personen in Fragen des Datenschutzes.
 Art. 29
 
 Abklärungen und Empfehlungen im Privatrechtsbereich
 
-1 Der Datenschutzbeauftragte klärt von sich aus oder auf Meldung Dritter hin den
+1 Der Beauftragte klärt von sich aus oder auf Meldung Dritter hin den Sachverhalt
 
-Sachverhalt näher ab, wenn:
+näher ab, wenn:
 a.
 
-Bearbeitungsmethoden geeignet sind, die Persönlichkeit einer grösseren Anzahl von Personen zu verletzen (Systemfehler);
+16
+17
+18
+19
+
+Bearbeitungsmethoden geeignet sind, die Persönlichkeit einer grösseren
+Anzahl von Personen zu verletzen (Systemfehler);
+Fassung gemäss Anhang Ziff. 4 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+Heute: der Bundeskanzlei.
+Ausdruck gemäss Anhang Ziff. 4 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3). Diese Änd. ist im ganzen Erlass berücksichtigt.
+SR 172.021
+
+11
+
+235.1
+
+Datenschutz
 
 b.
 
@@ -748,43 +854,31 @@ Bekanntgaben ins Ausland gemeldet werden müssen (Art. 6).
 
 2 Er kann dabei Akten herausverlangen, Auskünfte einholen und sich Datenbearbei-
 
-tungen vorführen lassen. Das Zeugnisverweigerungsrecht nach Artikel 16 des Verwaltungsverfahrensgesetzes10 gilt sinngemäss.
-3 Der Datenschutzbeauftragte kann aufgrund seiner Abklärungen empfehlen, das Be-
+tungen vorführen lassen. Das Zeugnisverweigerungsrecht nach Artikel 16 des Verwaltungsverfahrensgesetzes20 gilt sinngemäss.
+3 Der Beauftragte kann aufgrund seiner Abklärungen empfehlen, das Bearbeiten zu
 
-arbeiten zu ändern oder zu unterlassen.
-4 Wird eine solche Empfehlung des Datenschutzbeauftragten nicht befolgt oder ab-
+ändern oder zu unterlassen.
+4 Wird eine solche Empfehlung des Beauftragten nicht befolgt oder abgelehnt, so
 
-gelehnt, so kann er die Angelegenheit der Eidgenössischen Datenschutzkommission
-zum Entscheid vorlegen.
+kann er die Angelegenheit der Eidgenössischen Datenschutz- und Öffentlichkeitskommission zum Entscheid vorlegen.
 Art. 30
 
 Information
 
-1 Der Datenschutzbeauftragte erstattet dem Bundesrat periodisch und nach Bedarf
+1 Der Beauftragte erstattet dem Bundesrat periodisch und nach Bedarf Bericht. Die
 
-Bericht. Die periodischen Berichte werden veröffentlicht.
+periodischen Berichte werden veröffentlicht.
 2 In Fällen von allgemeinem Interesse kann er die Öffentlichkeit über seine Feststel-
 
-lungen und Empfehlungen informieren. Personendaten, die dem Amtsgeheimnis un9
-10
-
-10
-
-SR 172.021
-SR 172.021
-
-235.1
-
-Bundesgesetz
-
-terstehen, darf er nur mit Zustimmung der zuständigen Behörde veröffentlichen.
-Verweigert diese die Zustimmung, so entscheidet der Präsident der Eidgenössischen
-Datenschutzkommission endgültig.
+lungen und Empfehlungen informieren. Personendaten, die dem Amtsgeheimnis
+unterstehen, darf er nur mit Zustimmung der zuständigen Behörde veröffentlichen.
+Verweigert diese die Zustimmung, so entscheidet der Präsident der Datenschutz- und
+Öffentlichkeitskommission endgültig.
 Art. 31
 
 Weitere Aufgaben
 
-1 Der Datenschutzbeauftragte hat insbesondere folgende weitere Aufgaben:
+1 Der Beauftragte hat insbesondere folgende weitere Aufgaben:21
 
 a.
 
@@ -804,68 +898,93 @@ d.
 Er begutachtet, inwieweit der Datenschutz im Ausland dem schweizerischen
 gleichwertig ist.
 
-2 Er kann
+e.22 Er nimmt die ihm durch das Öffentlichkeitsgesetz vom 17. Dezember 200423
+übertragenen Aufgaben wahr.
+2 Er kann Organe der Bundesverwaltung auch dann beraten, wenn dieses Gesetz
 
-Organe der Bundesverwaltung auch dann beraten, wenn dieses Gesetz
 nach Artikel 2 Absatz 2 Buchstaben c und d nicht anwendbar ist. Die Organe der
 Bundesverwaltung können ihm Einblick in ihre Geschäfte gewähren.
+
+20
+21
+22
+23
+
+12
+
+SR 172.021
+Fassung gemäss Anhang Ziff. 4 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+Eingefügt durch Anhang Ziff. 4 des Öffentlichkeitsgesetzes vom 17. Dez. 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+SR 152.3
+
+235.1
+
+Bundesgesetz
+
 Art. 32
 
 Aufgaben im Bereich der medizinischen Forschung
 
-1 Der Datenschutzbeauftragte berät die Sachverständigenkommission für das Berufs-
+1 Der Beauftragte berät die Sachverständigenkommission für das Berufsgeheimnis in
 
-geheimnis in der medizinischen Forschung (Art. 321bis StGB11 ).
+der medizinischen Forschung (Art. 321bis StGB24).
 2 Hat die Kommission die Offenbarung des Berufsgeheimnisses bewilligt, so über-
 
 wacht er die Einhaltung der damit verbundenen Auflagen. Er kann dazu Abklärungen nach Artikel 27 Absatz 3 vornehmen.
-3 Der Datenschutzbeauftragte kann Kommissionsentscheide mit Beschwerde bei der
+3 Der Beauftragte kann Kommissionsentscheide mit Beschwerde bei der Eidgenössi-
 
-Eidgenössischen Datenschutzkommission anfechten.
+schen Datenschutz- und Öffentlichkeitskommission anfechten.
 4 Er wirkt darauf hin, dass die Patienten über ihre Rechte informiert werden.
 
-6. Abschnitt: Eidgenössische Datenschutzkommission
+6. Abschnitt:
+Eidgenössische Datenschutz- und Öffentlichkeitskommission
 Art. 33
-1 Die Eidgenössische Datenschutzkommission ist eine Schieds- und Rekurskommis-
+1 Die Datenschutz- und Öffentlichkeitskommission ist eine Schieds- und Rekurs-
 
-sion im Sinne von Artikel 71a–c des Verwaltungsverfahrensgesetzes12. Sie entscheidet über:
-
-11
-12
-
+kommission im Sinne von Artikel 71a–c des Verwaltungsverfahrensgesetzes25. Sie
+entscheidet über:
 a.
 
-Empfehlungen des Datenschutzbeauftragten, die ihr vorgelegt werden
-(Art. 29 Abs. 4);
+Empfehlungen des Beauftragten, die ihr vorgelegt werden (Art. 29 Abs. 4);
 
 b.
 
 Beschwerden gegen Verfügungen von Bundesorganen in Datenschutzfragen,
 ausgenommen solche des Bundesrates;
 
+c.
+
+Beschwerden gegen Verfügungen der Kommission für das Berufsgeheimnis
+in der medizinischen Forschung (Art. 321bis StGB26);
+
+d.
+
+Beschwerden gegen letztinstanzliche kantonale Entscheide, die sich auf
+öffentlichrechtliche Vorschriften des Bundes über den Datenschutz stützen.
+
+2 Stellt der Beauftragte bei einer Sachverhaltsabklärung nach Artikel 27 Absatz 2
+
+oder nach Artikel 29 Absatz 1 fest, dass den betroffenen Personen ein nicht leicht
+wiedergutzumachender Nachteil droht, so kann er dem Präsidenten der Datenschutzund Öffentlichkeitskommission vorsorgliche Massnahmen beantragen. Das Verfahren richtet sich sinngemäss nach den Artikeln 79–84 des Bundesgesetzes vom
+4. Dezember 194727 über den Bundeszivilprozess.
+
+24
+25
+26
+27
+
 SR 311.0
 SR 172.021
+SR 311.0
+SR 273
 
-11
+13
 
 235.1
 
 Datenschutz
-
-c.
-
-Beschwerden gegen Verfügungen der Kommission für das Berufsgeheimnis
-in der medizinischen Forschung (Art. 321bis StGB13 );
-
-d.
-
-Beschwerden gegen letztinstanzliche kantonale Entscheide, die sich auf öffentlichrechtliche Vorschriften des Bundes über den Datenschutz stützen.
-
-2 Stellt der Datenschutzbeauftragte bei einer Sachverhaltsabklärung nach Artikel 27
-
-Absatz 2 oder nach Artikel 29 Absatz 1 fest, dass den betroffenen Personen ein nicht
-leicht wiedergutzumachender Nachteil droht, so kann er dem Präsidenten der Datenschutzkommission vorsorgliche Massnahmen beantragen. Das Verfahren richtet sich
-sinngemäss nach den Artikeln 79–84 des Bundesgesetzes über den Bundeszivilprozess14.
 
 7. Abschnitt: Strafbestimmungen
 Art. 34
@@ -885,8 +1004,8 @@ nach Artikel 6 nicht melden oder bei der Meldung falsche Angaben machen;
 
 b.
 
-dem Datenschutzbeauftragten bei der Abklärung eines Sachverhaltes
-(Art. 29) falsche Auskünfte erteilen oder die Mitwirkung verweigern.
+dem Beauftragten bei der Abklärung eines Sachverhaltes (Art. 29) falsche
+Auskünfte erteilen oder die Mitwirkung verweigern.
 
 Art. 35
 
@@ -894,28 +1013,16 @@ Verletzung der beruflichen Schweigepflicht
 
 1 Wer vorsätzlich geheime, besonders schützenswerte Personendaten oder Persön-
 
-lichkeitsprofile unbefugt bekanntgibt, von denen er bei der Ausübung seines Berufes, der die Kenntnis solcher Daten erfordert, erfahren hat, wird auf Antrag mit Haft
+lichkeitsprofile unbefugt bekannt gibt, von denen er bei der Ausübung seines Berufes, der die Kenntnis solcher Daten erfordert, erfahren hat, wird auf Antrag mit Haft
 oder mit Busse bestraft.
 2 Gleich wird bestraft, wer vorsätzlich geheime, besonders schützenswerte Personen-
 
-daten oder Persönlichkeitsprofile unbefugt bekanntgibt, von denen er bei der Tätigkeit für den Geheimhaltungspflichtigen oder während der Ausbildung bei diesem
+daten oder Persönlichkeitsprofile unbefugt bekannt gibt, von denen er bei der Tätigkeit für den Geheimhaltungspflichtigen oder während der Ausbildung bei diesem
 erfahren hat.
 3 Das unbefugte Bekanntgeben geheimer, besonders schützenswerter Personendaten
 
 oder Persönlichkeitsprofile ist auch nach Beendigung der Berufsausübung oder der
 Ausbildung strafbar.
-
-13
-14
-
-12
-
-SR 311.0
-SR 273
-
-235.1
-
-Bundesgesetz
 
 8. Abschnitt: Schlussbestimmungen
 Art. 36
@@ -923,11 +1030,15 @@ Art. 36
 Vollzug
 
 1 Der Bundesrat erlässt die Ausführungsbestimmungen.
-2 ...15
+2 ...28
 3 Er kann für die Auskunftserteilung durch diplomatische und konsularische Vertre-
 
 tungen der Schweiz im Ausland Abweichungen von den Artikeln 8 und 9 vorsehen.
 4 Er kann ferner bestimmen:
+
+28
+
+14
 
 a.
 
@@ -941,6 +1052,11 @@ Dritten bearbeiten lassen oder für Dritte bearbeiten darf;
 c.
 
 wie die Mittel zur Identifikation von Personen verwendet werden dürfen.
+Aufgehoben durch Art. 25 des Archivierungsgesetzes vom 26. Juni 1998 (SR 152.1).
+
+235.1
+
+Bundesgesetz
 
 5 Er kann völkerrechtliche Verträge über den Datenschutz abschliessen, wenn sie den
 
@@ -967,36 +1083,21 @@ Art. 38
 1 Die
 
 Inhaber von Datensammlungen müssen bestehende Datensammlungen, die
-nach Artikel 11 zu registrieren sind, spätestens ein Jahr nach Inkrafttreten dieses Gesetzes anmelden.
+nach Artikel 11 zu registrieren sind, spätestens ein Jahr nach Inkrafttreten dieses
+Gesetzes anmelden.
 
 2 Sie müssen innert einem Jahr nach Inkrafttreten dieses Gesetzes die notwendigen
 
 Vorkehren treffen, damit sie die Auskünfte nach Artikel 8 erteilen können.
-3
+3 Bundesorgane dürfen eine bestehende Datensammlung mit besonders schützens-
 
-Bundesorgane dürfen eine bestehende Datensammlung mit besonders schützenswerten Personendaten oder mit Persönlichkeitsprofilen noch bis am 31. Dezember
+werten Personendaten oder mit Persönlichkeitsprofilen noch bis am 31. Dezember
 2000 benützen, ohne dass die Voraussetzungen von Artikel 17 Absatz 2 erfüllt
-sind.16
+sind.29
+4 Im Asyl- und Ausländerbereich wird die Frist nach Absatz 3 bis zum Inkrafttreten
 
-15
-16
-
-Aufgehoben durch Art. 25 des Archivierungsgesetzes vom 26. Juni 1998 (SR 152.1).
-Fassung gemäss Ziff. I des BB vom 26. Juni 1998, in Kraft bis 31. Dez. 2000
-(AS 1998 1586; BBl 1998 1579 1583).
-
-13
-
-235.1
-
-Datenschutz
-
-4
-
-Im Asyl- und Ausländerbereich wird die Frist nach Absatz 3 bis zum Inkrafttreten
-des totalrevidierten Asylgesetzes sowie der Änderung des Bundesgesetzes vom 26.
-März 193117 über Aufenthalt und Niederlassung der Ausländer verlängert.18
-
+des totalrevidierten Asylgesetzes sowie der Änderung des Bundesgesetzes vom
+26. März 193130 über Aufenthalt und Niederlassung der Ausländer verlängert.31
 Art. 39
 
 Referendum und Inkrafttreten
@@ -1004,62 +1105,77 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 199319
+Datum des Inkrafttretens: 1. Juli 199332
 
-17
-18
-19
+29
+30
+31
+32
 
-14
-
+Fassung gemäss Ziff. I des BB vom 26. Juni 1998, in Kraft bis 31. Dez. 2000
+(AS 1998 1586; BBl 1998 1579 1583).
 SR 142.20
 Eingefügt durch Ziff. II des BB vom 20. Juni 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2372; BBl 1997 I 877). Die genannten Gesetze treten am 1. Okt. 1999 in Kraft.
 BRB vom 14. Juni 1993 (AS 1993 1958).
 
-Bundesgesetz
+15
 
 235.1
+
+Datenschutz
 
 Anhang
 
 Änderung von Bundesgesetzen
-1. Das Bundesrechtspflegegesetz20 wird wie folgt geändert:
-Art. 100 erster Satz21
+1. Das Bundesrechtspflegegesetz vom 16. Dezember 194333
+wird wie folgt geändert:
+Art. 100 erster Satz34
 ...
-2. Das Obligationenrecht22 wird wie folgt geändert:
+
+2. Das Obligationenrecht35 wird wie folgt geändert:
 Art. 328b
 ...
 Art. 362 Abs. 1
 ...
-3. Das Bundesgesetz vom 18. Dezember 198723 über das Internationale Privatrecht
-(IPRG) wird wie folgt geändert:
+
+3. Das Bundesgesetz vom 18. Dezember 198736 über das Internationale
+Privatrecht (IPRG) wird wie folgt geändert:
 Art. 130 Abs. 3
 ...
 Art. 139 Abs. 3
 ...
-4. Das Strafgesetzbuch24 wird wie folgt geändert:
+
+33
+34
+35
+36
+
+16
+
+SR 173.110
+Diese Änd. ist gegenstandslos.
+SR 220. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+SR 291. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+
+Bundesgesetz
+
+235.1
+
+4. Das Strafgesetzbuch37 wird wie folgt geändert:
 Art. 179novies
 ...
 Art. 321bis
 ...
 
-20
-21
-22
-23
-24
+37
 
-SR 173.110
-Diese Änderung ist gegenstandslos.
-SR 220. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 291. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 SR 311.0. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 
-15
+17
 
 235.1
 
-16
+18
 
 Datenschutz
