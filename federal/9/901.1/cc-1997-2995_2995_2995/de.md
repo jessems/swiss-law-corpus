@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995"
 title: "Bundesgesetz vom 21. März 1997 über Investitionshilfe für Berggebiete (IHG)"
 short: "IHG"
 lang: "de"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20040801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20040801-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 901.1
 
 (IHG)
-vom 21. März 1997 (Stand am 20. Juli 2004)
+vom 21. März 1997 (Stand am 20. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 22quater und 31bis Absatz 3 Buchstabe c der
@@ -40,7 +40,7 @@ die Ausnützung regionaler Potentiale fördern;
 
 c.
 
-zur Erhaltung der dezentralen Besiedelung und der sozio-kulturellen Eigenständigkeit und Vielfalt unseres Landes beitragen;
+zur Erhaltung der dezentralen Besiedelung und der soziokulturellen Eigenständigkeit und Vielfalt unseres Landes beitragen;
 
 d.
 
@@ -142,7 +142,7 @@ verbessern;
 
 b.
 
-die Region als Wohnort und Lebensraum qualitativ aufwerten und der Erhaltung oder Schaffung einer politischen und sozio-kulturellen Eigenständigkeit
+die Region als Wohnort und Lebensraum qualitativ aufwerten und der Erhaltung oder Schaffung einer politischen und soziokulturellen Eigenständigkeit
 und Vielfalt dienen;
 
 c.
@@ -308,7 +308,7 @@ eine Liste der Aufgaben, welche die Region vordringlich angehen will;
 c.
 
 die Gemeinden und Teilregionen, für die der Nachweis erbracht wird, dass
-die Erhaltung, die Erneuerung und der Ausbau der infrastrukturellen Grundversorgung ihre finanziellen Möglichkeiten übersteigt.
+die Erhaltung, die Erneuerung und der Ausbau der infrastrukturellen Grundversorgung ihre finanziellen Möglichkeiten übersteigen.
 
 3 Bei der Erstellung des Nachweises nach Absatz 2 Buchstabe c ist den Leistungen
 
@@ -437,8 +437,8 @@ Datum des Inkrafttretens: 1. Januar 19986
 5
 6
 
-[AS 1975 392, 1980 1798, 1985 387, 1992 288 Anhang Ziff. 43;
-SR 616.1 Anhang Ziff. 24]
+[AS 1975 392, 1980 1798, 1985 387, 1991 857 Anhang Ziff. 24, 1992 288 Anhang
+Ziff. 43]
 BRB vom 26. Nov. 1997; AS 1997 3001
 
 7
@@ -488,7 +488,8 @@ Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Linden, Mir
 
 Bereinigt gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 179), vom 9. Januar 2002
 (AS 2002 290), vom 29. Mai 2002 (AS 2002 2504), vom 18. Dez. 2002 (AS 2003 267)
-und Art. 1 der V vom 30. Juni 2004, in Kraft seit 1. Aug. 2004 (AS 2004 3439).
+und Art. 1 der V vom 30. Juni 2004 (AS 2004 3439) sowie vom 31. Mai 2006, in Kraft
+seit 1. Juli 2006 (AS 2006 2359).
 
 Investitionshilfe für Berggebiete - BG
 
@@ -501,9 +502,8 @@ Trachselwald
 Gemeinden: Affoltern im Emmental, Auswil, Dürrenroth, Eriswil, Gondiswil, Hasle bei Burgdorf, Heimiswil, Huttwil, Lützelflüh, Oeschenbach, Rohrbachgraben, Rüegsau, Sumiswald,
 Trachselwald, Walterswil (BE), Wynigen, Wyssachen.
 RegioHER
-Gemeinden: Alberswil, Altbüron, Altishofen, Buchs (LU), Buttisholz, Doppleschwand, Ebersecken, Egolzwil, Entlebuch, Escholzmatt, Ettiswil, Fischbach, Flühli, Gettnau, Grossdietwil,
-Grosswangen, Hasle (LU), Hergiswil bei Willisau, Kottwil, Luthern, Marbach (LU), Menznau,
-Nebikon, Ohmstal, Romoos, Ruswil, Schötz, Schüpfheim, Uffikon, Ufhusen, Wauwil, Werthenstein, Willisau Land, Willisau Stadt, Wolhusen, Zell (LU).
+Gemeinden: Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil, Entlebuch, Escholzmatt, Ettiswil, Fischbach, Flühli, Gettnau, Grossdietwil,
+Grosswangen, Hasle (LU), Hergiswil bei Willisau, Luthern, Marbach (LU), Menznau, Nebikon, Ohmstal, Romoos, Ruswil, Schötz, Schüpfheim, Ufhusen, Wauwil, Werthenstein, Willisau, Wolhusen, Zell (LU).
 Uri
 Gemeinden: Altdorf (UR), Andermatt, Attinghausen, Bauen, Bürglen (UR), Erstfeld, Flüelen,
 Göschenen, Gurtnellen, Hospental, Isenthal, Realp, Schattdorf, Seedorf (UR), Seelisberg, Silenen, Sisikon, Spiringen, Unterschächen, Wassen.
@@ -523,11 +523,10 @@ Matt, Mitlödi, Nidfurn, Rüti (GL), Schwanden (GL), Schwändi, Sool.
 Sense
 Gemeinden: Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot, Plaffeien, Plasselb, Rechthalten, Schmitten (FR), St. Antoni, St. Silvester, St. Ursen, Tafers, Tentlingen, Ueberstorf, Wünnewil-Flamatt, Zumholz.
 Gruyère
-Gemeinden: Bas-Intyamon, Botterens, Broc, Bulle, Cerniat (FR), Charmey, Châtel-surMontsalvens, Corbières, Crésuz, Echarlens, Grandvillard, Gruyères, Haut-Intyamon, Hauteville, Jaun, La Roche, La Tour-de-Trême, Le Pâquier (FR), Marsens, Morlon, Pont-en-Ogoz,
-Pont-la-Ville, Riaz, Sâles, Sorens, Vaulruz, Villarbeney, Villarvolard, Vuadens.
+Gemeinden: Bas-Intyamon, Botterens, Broc, Bulle, Cerniat (FR), Charmey, Châtel-surMontsalvens, Corbières, Crésuz, Echarlens, Grandvillard, Gruyères, Haut-Intyamon, Hauteville, Jaun, La Roche, Le Pâquier (FR), Marsens, Morlon, Pont-en-Ogoz, Pont-la-Ville, Riaz,
+Sâles, Sorens, Vaulruz, Villarvolard, Vuadens.
 Glâne-Veveyse
-Gemeinden: Attalens, Auboranges, Billens-Hennens, Bossonnens, Chapelle (Glâne), ChâtelSt-Denis, Ecublens (FR), Esmonts, Granges (Veveyse), Grangettes, La Verrerie, Le Châtelard,
-Le Flon, Lussy (FR), Massonnens, Mézières (FR), Montet (Glâne), Remaufens, Romont, Rue,
+Gemeinden: Attalens, Auboranges, Billens-Hennens, Bossonnens, Chapelle (Glâne), ChâtelSt-Denis, Ecublens (FR), Granges (Veveyse), Grangettes, La Folliaz, La Verrerie, Le Châtelard, Le Flon, Massonnens, Mézières (FR), Montet (Glâne), Remaufens, Romont, Rue, Saint-
 
 9
 
@@ -535,7 +534,7 @@ Le Flon, Lussy (FR), Massonnens, Mézières (FR), Montet (Glâne), Remaufens, Ro
 
 Wirtschaftliche Entwicklung
 
-Saint-Martin (FR), Semsales, Siviriez, Ursy, Villorsonnens, Vuarmarens, Vuisternens-devantRomont.
+Martin (FR), Semsales, Siviriez, Ursy, Villorsonnens, Vuarmarens, Vuisternens-devantRomont.
 Haute-Sarine
 Gemeinden: Arconciel, Ependes (FR), Farvagny, Ferpicloz, Le Glèbe, Le Mouret, Rossens
 (FR), Senèdes, Treyvaux, Vuisternens-en-Ogoz.
@@ -549,7 +548,7 @@ Appenzell I. Rh.
 Gemeinden: Appenzell, Gonten, Rüte, Schlatt-Haslen, Schwende.
 Toggenburg
 Gemeinden: Alt St. Johann, Brunnadern, Bütschwil, Ebnat-Kappel, Ganterschwil, Hemberg,
-Krinau, Krummenau, Lichtensteig, Mogelsberg, Mosnang, Nesslau, Oberhelfenschwil, Stein
+Krinau, Lichtensteig, Mogelsberg, Mosnang, Nesslau-Krummenau, Oberhelfenschwil, Stein
 (SG), St. Peterzell, Wattwil, Wildhaus.
 Sarganserland-Walensee
 Gemeinden: Amden, Bad Ragaz, Filzbach, Flums, Mels, Mollis, Mühlehorn, Obstalden, Pfäfers, Quarten, Sargans, Vilters-Wangs, Walenstadt, Weesen.
@@ -565,9 +564,8 @@ Mesocco, Rossa, Roveredo (GR), Selma, Soazza, Sta. Maria in Calanca, S. Vittore,
 regioViamala
 Gemeinden: Almens, Andeer, Ausserferrera, Avers, Casti-Wergenstein, Cazis, Clugin, Donat,
 Feldis/Veulden, Flerden, Fürstenau, Hinterrhein, Innerferrera, Lohn (GR), Masein, Mathon,
-Medels im Rheinwald, Mutten, Nufenen, Paspels, Pignia, Portein, Pratval, Präz, Rodels,
-Rongellen, Rothenbrunnen, Sarn, Scharans, Scheid, Sils im Domleschg, Splügen, Sufers,
-Tartar, Thusis, Trans, Tschappina, Tumegl/Tomils, Urmein, Zillis-Reischen.
+Mutten, Nufenen, Paspels, Pignia, Portein, Pratval, Präz, Rodels, Rongellen, Rothenbrunnen,
+Sarn, Scharans, Scheid, Sils im Domleschg, Splügen, Sufers, Tartar, Thusis, Trans, Tschappina, Tumegl/Tomils, Urmein, Zillis-Reischen.
 Prättigau
 Gemeinden: Conters im Prättigau, Fanas, Fideris, Furna, Grüsch, Jenaz, Klosters-Serneus,
 Küblis, Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Ascharina,
@@ -595,22 +593,19 @@ Unterengadin-Münstertal
 Gemeinden: Ardez, Ftan, Fuldera, Guarda, Lavin, Lü, Müstair, Ramosch, Samnaun, Scuol,
 Sent, Santa Maria Val Müstair, Susch, Tarasp, Tschierv, Tschlin, Valchava, Zernez.
 Locarnese e Vallemaggia
-Gemeinden: Ascona, Aurigeno, Avegno, Bignasco, Borgnone, Bosco/ Gurin, Brione sopra
-Minusio, Brione (Verzasca), Brissago, Broglio, Brontallo, Campo (Vallemaggia), Cavergno,
-Caviano, Cavigliano, Cerentino, Cevio, Coglio, Corippo, Cugnasco, Frasco, Fusio, Gerra
-(Gambarogno), Gerra (Verzasca), Giumaglio, Gordevio, Gordola, Gresso, Indemini, Intragna,
-Isorno, Lavertezzo, Linescio, Locarno, Lodano, Losone, Magadino, Maggia, Menzonio, Mergoscia, Minusio, Moghegno, Mosogno, Muralto, Onsernone, Orselina, Palagnedra, Peccia,
-Piazzogna, Prato-Sornico, Ronco sopra Ascona, S. Abbondio, S. Nazzaro, Someo, Sonogno,
-Tegna, Tenero-Contra, Vergeletto, Verscio, Vira (Gambarogno), Vogorno.
+Gemeinden: Ascona, Avegno, Bignasco, Borgnone, Bosco/Gurin, Brione sopra Minusio,
+Brione (Verzasca), Brissago, Campo (Vallemaggia), Cavergno, Caviano, Cavigliano, Cerentino, Cevio, Corippo, Cugnasco, Frasco, Gerra (Gambarogno), Gerra (Verzasca), Gordevio,
+Gordola, Gresso, Indemini, Intragna, Isorno, Lavertezzo, Lavizzara, Linescio, Locarno, Losone, Magadino, Maggia, Mergoscia, Minusio, Mosogno, Muralto, Onsernone, Orselina,
+Palagnedra, Piazzogna, Ronco sopra Ascona, S. Abbondio, S. Nazzaro, Sonogno, Tegna,
+Tenero-Contra, Vergeletto, Verscio, Vira (Gambarogno), Vogorno.
 Tre Valli
-Gemeinden: Airolo, Anzonico, Aquila, Bedretto, Biasca, Bodio, Calonico, Calpiogna, Campello, Campo (Blenio), Castro, Cavagnago, Chiggiogna, Chironico, Claro, Corzoneso, Cresciano,
-Dalpe, Dongio, Faido, Ghirone, Giornico, Gnosca, Iragna, Largario, Leontica, Lodrino, Lottigna, Ludiano, Mairengo, Malvaglia, Marolta, Moleno, Olivone, Osco, Osogna, Personico,
-Pollegio, Ponto Valentino, Prato (Leventina), Preonzo, Prugiasco, Quinto, Rossura, Semione,
-Sobrio, Torre.
+Gemeinden: Acquarossa, Airolo, Anzonico, Aquila, Bedretto, Biasca, Bodio, Calonico, Calpiogna, Campello, Campo (Blenio), Cavagnago, Chiggiogna, Chironico, Claro, Cresciano,
+Dalpe, Faido, Ghirone, Giornico, Gnosca, Iragna, Lodrino, Ludiano, Mairengo, Malvaglia,
+Moleno, Olivone, Osco, Osogna, Personico, Pollegio, Prato (Leventina), Preonzo, Quinto,
+Rossura, Semione, Sobrio, Torre.
 Malcantone
-Gemeinden: Agno, Aranno, Arosio, Astano, Bedigliora, Bioggio, Bosco Luganese, Breno,
-Cademario, Caslano, Cimo, Croglio, Curio, Fescoggia, Iseo, Magliaso, Miglieglia, Monteggio,
-Mugena, Neggio, Novaggio, Ponte Tresa, Pura, Sessa, Vernate, Vezio.
+Gemeinden: Agno, Alto Malcantone, Aranno, Astano, Bedigliora, Bioggio, Cademario, Caslano, Croglio, Curio, Iseo, Magliaso, Miglieglia, Monteggio, Neggio, Novaggio, Ponte Tresa,
+Pura, Sessa, Vernate.
 Valli di Lugano
 Gemeinden: Bedano, Bidogno, Bironico, Bogno, Camignolo, Capriasca, Certara, Cimadera,
 Corticiasca, Gravesano, Isone, Lugaggia, Medeglia, Mezzovico-Vira, Origlio, Ponte Capriasca,
@@ -622,7 +617,9 @@ Gemeinden: Agiez, Arnex-sur-Orbe, Ballaigues, Baulmes, Bofflens, Bonvillars, Bre
 Bullet, Chamblon, Champagne, Champvent, Chavornay, Cheseaux-Noréaz, Concise, Corcelles-près-Concise, Croy, Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Fontanezier,
 Giez, Grandevent, Grandson, Gressy, Juriens, La Praz, L’Abergement, Les Clées, Lignerolle,
 Mathod, Mauborget, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens (VD),
-Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey, SteCroix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe,
+Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey,
+Ste-Croix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe, Vaugondry, Vaulion, Villars-Burquin, Villars-sous-Champvent, Vugelles-La Mothe,
+Vuiteboeuf, Yverdon-les-Bains, Yvonand.
 
 11
 
@@ -630,13 +627,12 @@ Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Serg
 
 Wirtschaftliche Entwicklung
 
-Vaugondry, Vaulion, Villars-Burquin, Villars-sous-Champvent, Vugelles-La Mothe, Vuiteboeuf, Yverdon-les-Bains, Yvonand.
 Vallée de Joux
 Gemeinden: L’Abbaye, Le Chenit, Le Lieu.
 Goms
-Gemeinden: Ausserbinn, Bellwald, Binn, Blitzingen, Ernen, Fiesch, Fieschertal, Geschinen,
-Gluringen, Grafschaft, Grengiols, Lax, Martisberg, Mühlebach, Münster (VS), Niederwald,
-Obergesteln, Oberwald, Reckingen (VS), Steinhaus, Ulrichen.
+Gemeinden: Bellwald, Binn, Blitzingen, Ernen, Fiesch, Fieschertal, Grafschaft, Grengiols, Lax,
+Martisberg, Münster-Geschinen, Niederwald, Obergesteln, Oberwald, Reckingen-Gluringen,
+Ulrichen.
 Brig-Aletsch
 Gemeinden: Betten, Birgisch, Bister, Bitsch, Brig-Glis, Filet, Mörel, Mund, Naters, Ried-Brig,
 Riederalp, Simplon, Termen, Zwischbergen.
