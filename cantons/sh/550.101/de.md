@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "550.101"
 title: "Verordnung über den Brandschutz und die Feuerwehr"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/73750/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/73751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14599"
 format: "pdf"
 ---
@@ -586,9 +586,10 @@ Planungspflicht der Gemeinden
 1 Die Gemeinden oder die von ihnen betrauten Körperschaften erstellen generelle Wasserversorgungsprojekte über ihr Versorgungsgebiet. Diese
 
 müssen periodisch den geänderten Verhältnissen angepasst werden und dem Stand der Technik entsprechen.
-2 Die Gemeinden oder die von ihnen betrauten Körperschaften haben einen Löschwasser- und Hydrantenplan zu erstellen und den Feuerwehren
-
-und der Kantonalen Feuerpolizei unentgeltlich abzugeben. Die Pläne sind periodisch nachzuführen.
+2 Die Gemeinden reichen die generellen Wasserversorgungsprojekte (GWP) zusammen mit den Gesuchen für die Subventionierung für die
+Löschwasserversorgung bei der Kantonalen Feuerpolizei ein. In Notfällen kann auf die Einreichung des GWP verzichtet werden. 6)
+3 Die Gemeinden oder die von ihnen betrauten Körperschaften haben einen Löschwasser- und Hydrantenplan zu erstellen und den Feuerwehren
+und der Kantonalen Feuerpolizei unentgeltlich abzugeben. Die Pläne sind periodisch nachzuführen. 5)
 
 E.
 
@@ -646,6 +647,7 @@ Bemessung
 
 dazu notwendigen Installationskosten):
 a) technischer Brandschutz
+
 -
 
 zugelassene Brandmeldeanlagen mit automatischer Alarmübermittlung zur Einsatzzentrale der Polizei;
@@ -751,7 +753,6 @@ Beiträge an die Löschwasserversorgung
 
 § 53
 Berechtigung
-
 1 Der Kanton leistet Beiträge an die Kosten für die erstmalige Erstellung und Beschaffung von Anlagen und Einrichtungen, die eine für die
 
 Brandbekämpfung ausreichende zonengerechte Erschliessung mit Löschwasser unter genügendem Druck sicherstellen.
@@ -825,22 +826,23 @@ b) einen Übersichtsplan der gesamten Anlage;
 c) den Kostenvoranschlag;
 d) die Projektpläne sowie
 e) den Kreditbeschluss mit Angabe der Kostenträger.
-4 Die Kantonale Feuerpolizei prüft die Gesuche auf die Notwendigkeit, Zweckmässigkeit, Wirtschaftlichkeit und, ob die Anlagen den
+4 Die Kantonale Feuerpolizei prüft die Gesuche in Zusammenarbeit mit dem Kantonalen Tiefbauamt und dem Kantonalen Amt für
 
+Lebensmittelkontrolle und Umweltschutz (ALU) auf die Notwendigkeit, Zweckmässigkeit, Wirtschaftlichkeit und, ob die Anlagen den
 kantonalen und regionalen Planungen sowie den geltenden Vorschriften entsprechen. Vor der Zusicherung des Beitrages kann eine Analyse
 durch Experten in Bezug auf Machbarkeit und Kosten angeordnet werden. Vor der Zusicherung des Beitrages kann die Kantonale Feuerpolizei
-die nötigen Änderungen und Ergänzungen verlangen. Mit der Beitragszusicherung wird die voraussichtliche Höhe des Beitrages bekannt
-gegeben und die Ausführungsfrist festgesetzt.
+die nötigen Abklärungen und Ergänzungen verlangen. Mit der Beitragszusicherung wird die voraussichtliche Höhe des Beitrages bekannt
+gegeben und die Ausführungsfrist festgesetzt. 5)
 5 Wird das Projekt, für das Beiträge zugesichert worden sind, technisch geändert oder werden die Baukosten gegenüber dem Kostenvoranschlag
 
 überschritten, muss die Kantonale Feuerpolizei innert fünf Werktagen schriftlich informiert werden.
 § 55
+
 Abnahme, Abrechnung und Auszahlung
 1 Termine für Druckproben oder die Abnahme einer Anlage sind mit der Kantonalen Feuerpolizei abzusprechen.
 2 Die Abrechnung und Auszahlung des Beitrages wird nach Einreichung folgender Unterlagen vorgenommen:
 
 a) Abnahmeprotokolle;
-
 b) Ausführungspläne;
 c) Bauabrechnung mit Originalbelegen und Ausscheidung des Löschwasseranteils.
 
@@ -973,7 +975,6 @@ G.
 Übergangsbestimmung
 
 Die in dieser Verordnung definierten technischen und organisatorischen Anforderungen an die Feuerwehren und Wasserversorgungen sind bis
-
 31. Dezember 2006 umzusetzen.
 § 61
 Änderung bisherigen Rechts
@@ -1027,6 +1028,10 @@ Amtsblatt 2004, S. 1919
 3) Amtsblatt 2004, S. 1919.
 4) Fassung gemäss RRB vom 18. Oktober 2005, in Kraft getreten am 1. Januar
 2006 (Amtsblatt 2005, S. 1380).
+5) Fassung gemäss RRB vom 30. Mai 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 723).
+6) Eingefügt durch RRB vom 30. Mai 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 723).
 
 Anhang
 Gestützt auf Art. 7 BSG sowie auf den Beschluss des Interkantonalen Organes Technische Handelshemmnisse vom 10. Juni 2004 erklärt der
@@ -1044,7 +1049,6 @@ b) Brandschutzrichtlinien (inkl. Anhänge) der Vereinigung kantonaler Feuerversi
 4. Tragwerke, Ausgabe 2003;
 5. Schutzabstände, Brandabschnitte, Ausgabe 2003;
 6. Flucht- und Rettungswege, Ausgabe 2003;
-
 7. Kennzeichnung von Fluchtwegen, Sicherheitsbeleuchtung, Sicherheitsstromversorgung, Ausgabe 2003;
 8. Löscheinrichtungen, Ausgabe 2003;
 9. Sprinkleranlagen, Ausgabe 2003;
@@ -1103,6 +1107,7 @@ Für die Feuerwehren sind folgende Grundlagen verbindlich:
 
 a) Konzeption Feuerwehr 2000plus der Regierungskonferenz für die Koordination des Feuerwehrwesens / Ausgabe 12. Februar 1999
 b) Projekt "Feuerwehrkoordination Schweiz" der Regierungskonferenz für die Koordination des Feuerwehrwesens / Ausgabe 17. November
+
 2003
 c) Generelles Ausbildungskonzept der Regierungskonferenz für die Koordination des Feuerwehrwesens / Ausgabe 16. Februar 2001
 d) Richtlinien für die Organisation der Feuerwehren des Schweizerischen Feuerwehrverbandes / Ausgabe Januar 2003
