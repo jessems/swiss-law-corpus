@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "831.01"
 title: "LOI instituant l'office de l'assurance-invalidité pour le Canton de Vaud"
 lang: "fr"
-version: "2005-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/92de5d19-4600-476e-b791-54af51d5e853/html"
+version: "2006-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f12573a1-6f23-4a70-96cc-0c87ad114e0a/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18341"
 format: "portal-html"
 ---
@@ -51,7 +51,7 @@ décrète
 
 <sup>1</sup> L'office AI est placé sous la haute surveillance d'un conseil de sept à neuf membres (ci-après : le conseil), présidé par le chef du Département de la prévoyance sociale et des assurances ; la vice-présidence est assumée par un représentant de l'Etat. Le secrétariat du conseil est confié à l'office AI. Un membre au moins représente les associations de handicapés.
 
-<sup>2</sup> Les membres du conseil sont nommés pour quatre ans par le Conseil d'Etat et sont rééligibles. Avant de pourvoir à leur nomination, le Conseil d'Etat consulte les milieux concernés, en vue de leur représentation au sein du conseil, telle que définie par le règlement.
+<sup>2</sup> Les membres du conseil sont nommés pour cinq ans par le Conseil d'Etat et sont rééligibles. Avant de pourvoir à leur nomination, le Conseil d'Etat consulte les milieux concernés, en vue de leur représentation au sein du conseil, telle que définie par le règlement.
 
 ###### Art. 5 Direction
 
