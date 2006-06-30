@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.17"
 title: "Verordnung über die Wildschutzgebiete"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/18126/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/18128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4239"
 format: "pdf"
 ---
@@ -183,8 +183,8 @@ Die kantonalen Wildschutzgebiete im Flachland sind:
 11. Das Wildschutzgebiet Freiburg. Grenzen: Von Bürglen die Strasse
 nach La Schürra, Marly, Le Port; von da der Weg bis Chésalles; dann
 die Strasse über Hauterive und Grangeneuve bis zur Kantonsstrasse;
-diese Strasse bis zur Kreuzung der Strasse nach Moulin Neuf; diese
-Strasse über Moulin Neuf und Matran bis Avry-sur-Matran; die
+diese Strasse bis zur Kreuzung der Strasse nach Moulin-Neuf; diese
+Strasse über Moulin-Neuf und Matran bis Avry-sur-Matran; die
 4
 
 Wildschutzgebiete – V
@@ -192,17 +192,16 @@ Wildschutzgebiete – V
 922.17
 
 Kantonsstrasse bis Le Bugnon und die Strasse über Corminbœuf bis
-zur SBB-Eisenbahnlinie in Belfaux; diese Eisenbahnlinie bis auf die
-Höhe des Chemin de l’Orée-de-la-Faye; dieser Weg und dann der Weg
-im Wald La Faye bis zum östlichen Rand dieses Waldes; dann eine
-gerade Linie bis zur Eisenbahnbrücke über die Autobahn; diese
-Autobahn bis zum Schiffenensee; dann das Südufer dieses Sees bis zur
-Eisenbahnbrücke Grandfey; diese Brücke bis zum Nordufer des Sees;
-dieses Ufer bis zur Einmündung des Grabenholzbaches und dieser
-Bach bis zum Weiler Chastels; von da die Kantonsstrasse und dann der
-Weg über Vorder Bruch nach Üebewil bis zur Kantonsstrasse; diese
-Strasse über Bierhus, Tafers, Ameismühle, Tasberg und Römerswil bis
-Bürglen.
+Belfaux; die Strasse über Formangueires; dann die Route des Maçons
+bis zur Route des Chenevières; diese Strasse bis zum Kreisel der
+Portes-de-Fribourg; die Kantonsstrasse bis zur Brücke über die
+Autobahn; diese Autobahn bis zum Schiffenensee; dann das Südufer
+dieses Sees bis zur Eisenbahnbrücke Grandfey; diese Brücke bis zum
+Nordufer des Sees; dieses Ufer bis zur Einmündung des
+Grabenholzbaches und dieser Bach bis zum Weiler Chastels; von da
+die Kantonsstrasse und dann der Weg über Vorder Bruch nach Uebewil
+bis zur Kantonsstrasse; diese Strasse über Bierhus, Tafers,
+Ameismühle, Tasberg und Römerswil bis Bürglen.
 In diesem Wildschutzgebiet dürfen die Inhaber des Patentes E den
 Kormoran an den Ufern der Saane oberhalb der Einmündung der
 Aergera sowie an den Ufern der Glane oberhalb ihrer Einmündung in
@@ -221,13 +220,6 @@ Seedorf bis zur Brücke über die Sonnaz; dieser Bach bis zur Brücke
 des Weges Seedorf–Maison-Rouge; dieser Weg bis Maison-Rouge;
 von da die Kantonsstrasse bis zum Gasthaus in Prez-vers-Noréaz; dann
 der Weg über La Varna und La Goillette bis Noréaz.
-
-5
-
-Wildschutzgebiete – V
-
-922.17
-
 15. Das Wildschutzgebiet von Schwandholz. Grenzen: Die
 Kantonsstrasse vom Dorf St. Ursen über Engertswil bis zur Kreuzung
 der Strasse von Obertasberg, dann der Weg bis Hermisberg; dann die
@@ -239,6 +231,13 @@ und die Strasse über Entenmoos, Saga, Rotkrüz; dann der Weg und der
 Fussweg um das Rotmoos herum bis Herenschür.
 17. Das Wildschutzgebiet Fragnièremoos. Grenzen: Von Ried die
 Kantonsstrasse bis zur Abzweigung der Strasse nach Bäriswil; dieser
+
+5
+
+Wildschutzgebiete – V
+
+922.17
+
 Strasse entlang bis Gassacher; von da in gerader Linie zur Hohi Zelg,
 dann der Weg nach Ried.
 18. Das Wildschutzgebiet Düdinger Moos. Grenzen: Die Strasse vom
@@ -274,13 +273,6 @@ der
 Grenze
 des
 Landwirtschatsbetriebes Bouleyres entlang bis zur Strasse Broc–
-
-6
-
-Wildschutzgebiete – V
-
-922.17
-
 Morlon (Chéseau); diese Strasse über Morlon und dann die Strasse von
 Morlon bis Bulle und die Rue de la Condémine.
 22. Das Wildschutzgebiet Kleinbösingen (Auried). Grenzen: Die
@@ -297,12 +289,19 @@ Murtenseeufer von der Kantonsgrenze in Greng bis zum ersten Kanal
 im Chablaiswald (Seite Löwenberg), dieser Kanal bis zur
 Eisenbahnlinie und diese über Murten und Meyriez bis zur
 Kantonsgrenze bei Greng.
-24. Das Wildschutzgebiet Pré du Boeuf–Krümmi. Grenzen: Von der
-Eisenbahnlinie Kerzers–Ins ein ca. 650 m langer Abschnitt des Grossen
-Kanals; dann der senkrechte Weg bis zur Kantonsgrenze an der
-südöstlichen Ecke des Berner Staatswaldes; von da die Kantonsgrenze
-bis zur Eisenbahnlinie Kerzers–Ins und diese bis zur Brücke über den
-Grossen Kanal.
+6
+
+Wildschutzgebiete – V
+
+922.17
+
+24. Das Wildschutzgebiet Pré-du-Bœuf–Krümmi. Grenzen: Von der
+Eisenbahnlinie Kerzers–Ins, ein ca. 2300 m langer Abschnitt des
+Grossen Kanals (dieser Kanal und seine beiden Ufer sind im
+Wildschutzgebiet inbegriffen); dann der Weg senkrecht bis zur
+Kantonsgrenze an der südöstlichen Ecke des Berner Staatswaldes; von
+da die Kantonsstrasse bis zur Eisenbahnlinie Kerzers–Ins und diese bis
+zur Brücke über den Grossen Kanal.
 25. Das Wildschutzgebiet Perretengraben (Brand). Grenzen: Dieses
 Schutzgebiet wird durch Tafeln gekennzeichnet; dazu gehören die ca.
 800 m lange Strecke der Eisenbahnlinie Murten–Kerzers, die die
@@ -325,13 +324,6 @@ dieser Weg bis zur Eisenbahnlinie.
 Schilfbestandes (Seeseite) vom Camping-Caravaning Cheyres bis zur
 Einmündung des Coppetbaches in der Nähe der ersten Ferienhäuser in
 Font; diesem Bach entlang bis zur Kreuzung der geteerten Strasse und
-
-7
-
-Wildschutzgebiete – V
-
-922.17
-
 des Radfahrweges (Pkt. 432); von da der Radfahrweg bis zu den ersten
 Ferienhäusern in Cheyres; dann eine senkrechte gerade Linie bis zum
 Schilfbestand vor diesen Häusern; dann der Rand des Schilfbestandes
@@ -344,6 +336,12 @@ zum Fussweg zur Kirche Font; dieser Fussweg, dann der Waldrand bis
 zur Eisenbahnlinie und diese bis oberhalb der ARA; von da der
 Waldrand bis zum Ruz-des-Vua und zur geteerten Strasse; diese
 Strasse bis zu den letzten Ferienhäusern westlich des Strandes in
+7
+
+Wildschutzgebiete – V
+
+922.17
+
 Estavayer-le-Lac; von da das Seeufer bis zum Coppetbach in Font;
 dann die Grenze des oben beschriebenen Wildschutzgebietes bis zum
 Bahnübergang in Le Moulin (Cheyres); dann die Strasse bis zur
@@ -374,29 +372,42 @@ Autavauxbach und zum Fussweg in der Nähe von La Corbière; dann
 dieser Fussweg bis zu den Häusern in Saut-de-la-Pucelle.
 30. Das Wildschutzgebiet Grèves de La Motte. Grenzen: Das Seeufer
 und der Rand des Schilfbestandes (Seeseite) östlich der Hafenanlage in
+Delley bis zur Kantonsgrenze; diese Grenze auf einer Länge von ca.
+400 m bis zum Weg; dieser Weg und dann die Strasse bis zur Strasse
+zum Hafen; diese Strasse und dann ihre Abzweigung bis zur ARA;
+dann die östliche Grenze der Hafenanlage bis zum Seeufer.
+31. Das Wildschutzgebiet La Mosse-d’en-Bas. Grenzen: Von der
+Kreuzung der Kantonsstrasse in Le Crêt die Strasse über Bremudens
+und Sur-le-Gendre bis Montborget und zur Kantonsstrasse; diese
+Strasse bis zur Kreuzung in Le Crêt.
+
 8
 
 Wildschutzgebiete – V
 
 922.17
 
-Delley bis zur Kantonsgrenze; diese Grenze auf einer Länge von ca.
-400 m bis zum Weg; dieser Weg und dann die Strasse bis zur Strasse
-zum Hafen; diese Strasse und dann ihre Abzweigung bis zur ARA;
-dann die östliche Grenze der Hafenanlage bis zum Seeufer.
 Art. 6
 Vogelschutzgebiete
-Die Jagd auf jegliches Federwild ist im folgenden Vogelschutzgebiet
+Die Jagd auf jegliches Federwild ist in den folgenden Vogelschutzgebieten
 verboten:
-31. Das Vogelschutzgebiet Chablais–Praz–Guévaux. Grenzen: Das
+32. Das Vogelschutzgebiet Chablais–Praz–Guévaux. Grenzen: Das
 Murtensee-Ufer vom ersten Kanal im Chablaiswald (Seite Löwenberg)
 bis zur Kantonsgrenze in Guévaux; von da die Kantonsstrasse über
 Praz und Sugiez bis zur Eisenbahnlinie Kerzers–Murten; dieser entlang
 bis zur Abzweigung der Eisenbahnlinie Murten–Sugiez; dieser Linie
 entlang bis zum ersten Kanal im Chablaiswald.
+33. Das Vogelschutzgebiet Broc. Grenzen: Das Greyerzersee-Ufer von
+Bois-des-Crêts (dieser Wald ausgeschlossen) bis zur Brücke der
+Strasse Morlon–Broc über die Saane; diese Strasse bis zur Kreuzung
+der Strasse Broc–Broc-Fabrique, dann die Strasse bis zum
+Elektrizitätswerk; von da der untere Waldrand, dann der Fuss der
+Böschung bis zum See; dann das Seeufer bis zur Einmündung des
+Bachs unterhalb Botterens; von da in gerader Linie durch den See bis
+zum Bois-des-Crêts.
 Art. 7
 Teilschutzgebiete
-32. Das Teilschutzgebiet Cousimbert. Grenzen: Von der Kreuzung der
+34. Das Teilschutzgebiet Cousimbert. Grenzen: Von der Kreuzung der
 Craustrasse (Sur Martou, Pkt. 1118) die Forststrasse der Abteilung 9
 bis zu ihrem Ende; von da eine gerade Linie bis zur Lienne (Pkt. 1077);
 vom Bauernhof Lienne eine gerade Linie bis zum Gipfelkreuz des
@@ -407,7 +418,7 @@ Strasse bis Sur Martou (Pkt. 1118).
 In diesem Teilschutzgebiet ist jegliche Jagd vom 1. November bis zum
 Tag vor der Eröffnung der Herbstjagd verboten. Die Hundeproben sind
 ebenso verboten.
-33. Das Teilschutzgebiet Bounavaux. Grenzen: Von der Tafel des
+35. Das Teilschutzgebiet Bounavaux. Grenzen: Von der Tafel des
 Naturschutzgebietes oberhalb der Alphütte Coudré der Fussweg bis
 zum Zaun der Weide Bounavaux; dann eine gerade Linie bis zum
 Felsen oberhalb des Wasserfalls; von da die Kämme über den
@@ -417,15 +428,14 @@ dann eine gerade Linie bis zum Bounavalettepass; von da der Kamm
 bis zum Tsermongipfel; dann eine gerade Linie bis zum Punkt 1822;
 von diesem Punkt der Kamm bis zur Tafel des Naturschutzgebietes
 oberhalb der Alphütte Coudré.
-In diesem Teilschutzgebiet ist die Murmeltierjagd verboten.
-
 9
 
 Wildschutzgebiete – V
 
 922.17
 
-34. Das Teilschutzgebiet Torny-le-Grand–Chénens. Grenzen: Von
+In diesem Teilschutzgebiet ist die Murmeltierjagd verboten.
+36. Das Teilschutzgebiet Torny-le-Grand–Chénens. Grenzen: Von
 Lentigny die Strasse über Corserey, Torny-le-Grand, die
 Radiomessstation
 in
@@ -444,9 +454,8 @@ Topographische Karte
 Jagdkarte des Kantons Freiburg aufgeführt. Diese Karte wird vom Amt für
 Wald, Wild und Fischerei herausgegeben.
 2 Im Falle von Divergenzen ist der Text dieser Verordnung massgebend.
-3 Die topografische Jagdkarte ist zum Preis von 25 Franken auf den
-Oberämtern, bei den Finanzdiensten und beim Amt für Wald, Wild und
-Fischerei erhältlich.
+3 Die topographische Jagdkarte ist zum Preis von 25 Franken auf den
+Oberämtern und beim Amt für Wald, Wild und Fischerei erhältlich.
 Art. 9
 Übertretungen
 Widerhandlungen gegen die Bestimmungen dieser Verordnung gelten als
