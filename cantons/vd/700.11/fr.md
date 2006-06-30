@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "700.11"
 title: "LOI sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2004-12-01"
-source: "https://www.lexfind.ch/tolv/97642/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/97646/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19170"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur l'aménagement du territoire et les constructions
 (LATC)
-du 4 décembre 1985 (état: 01.12.2004)
+du 4 décembre 1985 (état: 01.07.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -237,7 +237,7 @@ Art. 15 2
 Art. 16
 
 Commission cantonale consultative d'urbanisme et
-d'architecture 2
+d'architecture 2, 13
 
 1
 
@@ -245,8 +245,8 @@ La Commission cantonale consultative d'urbanisme et d'architecture peut être re
 l'architecture, notamment en matière de développement des localités, de plan d'affectation ou de protection des sites.
 2
 
-Nommée pour quatre ans par le Conseil d'Etat, elle est composée de sept membres, dont un président et un vice-président, et de trois suppléants.
-
+Nommée pour cinq ans par le Conseil d'Etat, elle est composée de sept membres,
+dont un président et un vice-président, et de trois suppléants.
 3
 
 Elle peut siéger si cinq membres au moins sont présents.
@@ -436,8 +436,7 @@ Examen préalable des plans directeurs régionaux et communaux ainsi que des pla
 
 1
 
-Tout projet relatif à un plan directeur régional ou communal ou localisé est soumis par la ou les municipalités intéressées au département A avant la consultation
-publique.
+Tout projet relatif à un plan directeur régional ou communal ou localisé est soumis par la ou les municipalités intéressées au département avant la consultation publique.
 
 2
 
@@ -459,10 +458,9 @@ Aménagement du territoire et droit de la construction en général
 Adoption et approbation du plan directeur cantonal 8
 
 Art. 29
-1
 
-Le plan directeur cantonal adopté par le Grand Conseil est soumis à l'approbation
-du Conseil fédéral.
+Le plan directeur cantonal adopté par le Grand Conseil A est soumis à l'approbation du Conseil fédéral.
+1
 
 2
 
@@ -981,7 +979,7 @@ Les propriétaires sont tenus de contribuer aux frais d'équipement. Les article
 
 L. aménagement du territoire
 
-participation aux frais d'équipement ou des contributions de plus-value B sont réservées.
+participation aux frais d'équipement ou des contributions de plus-value sont réservées.
 2
 
 Les propriétaires assument en outre les frais d'équipement de leurs parcelles, jusqu'au point de raccordement avec les équipements publics.
@@ -1151,7 +1149,7 @@ zones définies aux articles 48, 50a, 51 et 52.
 3
 
 L'aire forestière est constituée par les terrains soumis au régime forestier, quelle
-que soit la zone à laquelle ces terrains appartien-nent. Son statut est défini par la
+que soit la zone à laquelle ces terrains appartiennent. Son statut est défini par la
 législation forestière A.
 
 Chapitre III
@@ -1638,7 +1636,7 @@ entendus par le département lors d'une séance de conciliation.
 Le département statue avec plein pouvoir d'examen, par une décision motivée, sur
 les oppositions dans un délai de huit mois dès la clôture de l'enquête publique en
 même temps qu'il se prononce sur le plan et le règlement. Il notifie ses décisions à
-chaque opposant par lettre recommandée
+chaque opposant par lettre recommandée.
 
 700.11
 
