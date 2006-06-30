@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Ordinanza del 7 dicembre 1998 concernente la determinazione delle aliquote di dazio e l'importazione di cereali, alimenti per animali, paglia, strame e merci la cui trasformazione produce residui che servono al foraggiamento (Ordinanza sull'importazione di cereali e di alimenti per animali)"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20060401-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ di cereali, alimenti per animali, paglia e merci la cui trasformazione
 produce residui che servono al foraggiamento
 (Ordinanza sull’importazione di cereali e di alimenti
 per animali)1
-del 7 dicembre 1998 (Stato 21 marzo 2006)
+del 7 dicembre 1998 (Stato 27 giugno 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 177 capoverso 1 della legge del 29 aprile 19982 sull’agricoltura;
@@ -45,24 +45,14 @@ per la quota dei residui che servono al foraggiamento prodotta durante la trasfo
 2 Con l’adeguamento delle aliquote di dazio giusta il capoverso 1, il Dipartimento
 
 federale delle finanze fissa le rispettive aliquote di dazio reversali.
-Art. 2
+3 Il Dipartimento federale dell’economia (DFE) può fissare valori di resa per i pro-
 
-Importazione di cereali grezzi per l’alimentazione umana
-
-1 La ripartizione del contingente doganale n. 28 (cereali grezzi per l’alimentazione
-
-umana) non è disciplinata.
-2 I gestori di mulini svizzeri di orzo, avena e granoturco possono importare cereali
-
-grezzi per l’alimentazione umana delle voci di tariffa4 1003.0061, 1004.0031 e
-1005.9021 all’aliquota di dazio del contingente se:
-a.
-
-importano merci a scopo alimentare a proprio rischio e pericolo;
-
-b.
-
-dispongono di adeguati impianti di trasformazione;
+dotti agricoli oleosi e i prodotti trasformati da cui derivano in base alla loro composizione.4
+4 Per i miscugli di foraggi delle voci di tariffa5 2309.9011, 2309.9081, 2309.9082 e
+2309.9089 il DFE può prevedere che le aliquote di dazio siano determinate in funzione delle ricette standard. Può prevedere che le aliquote di dazio calcolate in
+questo modo siano aumentate di un supplemento di 4 franchi al massimo per ogni
+100 kg di miscuglio di foraggio e di 8 franchi al massimo per ogni 100 kg di latte per
+i vitelli della voce di tariffa 2309.9081.6
 
 RU 1998 3211
 1
@@ -72,13 +62,41 @@ RS 910.1
 3
 RS 631.0
 4
-RS 632.10, Allegato
+Introdotto dal n. I dell'O del 9 giu. 2006 (RU 2006 2521).
+5
+RS 632.10 all.
+6
+Introdotto dal n. I dell'O del 9 giu. 2006 (RU 2006 2521).
 
 1
 
 916.112.211
 
 Agricoltura
+
+5
+
+Una volta fissato, un supplemento per miscugli di foraggi non può essere aumentato. Il supplemento per miscugli di foraggi può essere prelevato fino al 31 dicembre
+2011.7
+
+Art. 2
+
+Importazione di cereali grezzi per l’alimentazione umana
+
+1 La ripartizione del contingente doganale n. 28 (cereali grezzi per l’alimentazione
+
+umana) non è disciplinata.
+2 I gestori di mulini svizzeri di orzo, avena e granoturco possono importare cereali
+
+grezzi per l’alimentazione umana delle voci di tariffa 1003.0061, 1004.0031 e
+1005.9021 all’aliquota di dazio del contingente se:
+a.
+
+importano merci a scopo alimentare a proprio rischio e pericolo;
+
+b.
+
+dispongono di adeguati impianti di trasformazione;
 
 c.
 
@@ -89,9 +107,9 @@ d.
 garantiscono, con una resa abituale, la fabbricazione di prodotti idonei
 all’alimentazione umana;
 
-e.5 si impegnano a pagare posticipatamente la differenza di dazio nella misura in
+e.8 si impegnano a pagare posticipatamente la differenza di dazio nella misura in
 cui i valori di resa stabiliti non siano raggiunti;
-f.6
+f.9
 
 si impegnano a utilizzare per l’alimentazione umana almeno il 15 per cento
 dell’avena commestibile e dell’orzo commestibile nonché almeno il 45 per
@@ -100,25 +118,47 @@ cento del granoturco commestibile.
 3 L’Ufficio federale risolve mediante decisione in merito alla domanda di autorizza-
 
 zione.
-Art. 2a7
+Art. 2a10
 
 Contingente doganale di grano duro
 
 1 La ripartizione del contingente doganale n. 26 (grano duro) non è disciplinata.
 2 È autorizzato a importare grano duro all’aliquota del contingente doganale chi
-dispone di un permesso generale di importazione di réservesuisse secondo l’articolo 8 della legge dell’8 ottobre 19828 sull’approvvigionamento del Paese.9
+dispone di un permesso generale di importazione di réservesuisse secondo l’articolo 8 della legge dell’8 ottobre 198211 sull’approvvigionamento del Paese.12
 3 Il grano duro importato all’aliquota del contingente doganale deve servire a fabbri-
 
 care in media, nel corso di un trimestre civile, almeno il 64 per cento di prodotti
 della macinazione. I prodotti della macinazione devono essere utilizzati come semolino da cucina per l’alimentazione umana o come friscello per la fabbricazione di
 paste alimentari; il friscello deve essere utilizzato in media, nel corso di un trimestre
 civile, nella misura almeno del 96 per cento per la fabbricazione di paste alimentari.
+7
+8
+9
+10
+11
+12
+
+2
+
+Introdotto dal n. I dell'O del 9 giu. 2006 (RU 2006 2521).
+Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4060).
+Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4060).
+Introdotta dal n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001 (RU 2001 326).
+RS 531
+Nuovo testo giusta il n. 11 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RS 531.12).
+
+Importazione di cereali da semina e di alimenti
+
+916.112.211
+
 4 Gli importatori e tutti gli acquirenti sono autorizzati a fornire grano duro importato
 
 all’aliquota del contingente doganale solo alle persone che si sono impegnate nei
 confronti dell’Amministrazione federale delle dogane a rispettare i requisiti di cui al
 capoverso 3.
-Art. 2b10
+Art. 2b13
 
 Contingente doganale di cereali panificabili
 
@@ -128,30 +168,7 @@ n. 27) sono assegnate secondo l’ordine di accettazione delle dichiarazioni d�
 2 Ha diritto ad una quota di contingente doganale chi dispone di un permesso genera-
 
 le di importazione di réservesuisse secondo l’articolo 8 della legge dell’8 ottobre
-198211 sull’approvvigionamento del Paese.
-5
-6
-7
-8
-9
-10
-
-2
-
-Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4060).
-Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4060).
-Introdotta dal n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001 (RU 2001 326).
-RS 531
-Nuovo testo giusta il n. 11 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RS 531.12).
-Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 326). Nuovo testo giusta il n. I dell’O del
-23 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3531).
-
-Importazione di cereali da semina e di alimenti
-
-916.112.211
-
+198214 sull’approvvigionamento del Paese.
 3 L’Ufficio federale può liberare mediante ordinanza il contingente doganale in più
 parti scaglionate cronologicamente. Prima di procedere alla liberazione consulta le
 cerchie interessate.
@@ -188,33 +205,20 @@ Art. 4
 
 Pagamento posticipato dei dazi doganali
 
-1 Le merci specificate nell’allegato 1 dell’ordinanza del 7 dicembre 199812 concer-
+1 Le merci specificate nell’allegato 1 dell’ordinanza del 7 dicembre 199815 concer-
 
 nente l’importazione di prodotti agricoli, che all’atto dello sdoganamento sono
 dichiarate come non destinate all’alimentazione degli animali, possono essere utilizzate per il foraggiamento di questi ultimi, nella media di un anno civile, in ragione di
 10 kg al massimo per ogni 100 kg di merce lorda importata; sono esclusi i prodotti
-trasformati per i quali il Dipartimento federale dell’economia (DFE) ha fissato valori
-di resa. Se la quantità massima è superata, il dazio previsto deve essere pagato
-posticipatamente sulla differenza.
-1bis L’azienda di trasformazione che non rispetta le rese stabilite nell’articolo 2
-capoverso 2 lettera f nonché nell’articolo 2a capoverso 3 è tenuta al pagamento
-posticipato del dazio sulla differenza rispetto alla resa minima secondo l’aliquota di
-dazio fuori del contingente doganale applicabile nel momento in cui sorge
-l’obbligazione doganale. Se tale momento non può essere determinato, si prelevano
-le aliquote di dazio più elevate applicabili nel corso del relativo trimestre civile.13
-1ter L’azienda di trasformazione che, per motivi qualitativi, non raggiunge le rese
 
-stabilite nell’articolo 2a capoverso 3 è tenuta al pagamento posticipato del dazio
-sulla differenza rispetto alla resa minima secondo l’aliquota di dazio della voce di
-
-11
-12
 13
+14
+15
 
+Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 326). Nuovo testo giusta il n. I dell’O del
+23 giu. 2004, in vigore dal 1° gen. 2005 (RU 2004 3531).
 RS 531
 RS 916.01
-Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 326). Nuovo testo giusta il n. I dell’O del
-30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4060).
 
 3
 
@@ -222,9 +226,20 @@ Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 326). Nuovo testo giusta 
 
 Agricoltura
 
-tariffa 1101.005914 applicabile nel momento in cui sorge l’obbligazione doganale.
+trasformati per i quali il DFE ha fissato valori di resa. Se la quantità massima è superata, il dazio previsto deve essere pagato posticipatamente sulla differenza.
+1bis L’azienda di trasformazione che non rispetta le rese stabilite nell’articolo 2
+capoverso 2 lettera f nonché nell’articolo 2a capoverso 3 è tenuta al pagamento
+posticipato del dazio sulla differenza rispetto alla resa minima secondo l’aliquota di
+dazio fuori del contingente doganale applicabile nel momento in cui sorge
+l’obbligazione doganale. Se tale momento non può essere determinato, si prelevano
+le aliquote di dazio più elevate applicabili nel corso del relativo trimestre civile.16
+1ter L’azienda di trasformazione che, per motivi qualitativi, non raggiunge le rese
+
+stabilite nell’articolo 2a capoverso 3 è tenuta al pagamento posticipato del dazio
+sulla differenza rispetto alla resa minima secondo l’aliquota di dazio della voce di
+tariffa 1101.005917 applicabile nel momento in cui sorge l’obbligazione doganale.
 Se tale momento non può essere determinato, si prelevano le aliquote di dazio più
-elevate applicabili nel corso del relativo trimestre civile.15
+elevate applicabili nel corso del relativo trimestre civile.18
 2 L’Amministrazione federale delle dogane decide in merito al pagamento posticipato sulla base delle notifiche delle aziende di trasformazione o dei controlli che vi
 ha effettuato.
 
@@ -243,7 +258,7 @@ Esecuzione
 non siano incaricate della sua esecuzione.
 2 L’Amministrazione federale delle dogane esegue l’ordinanza del DFE del 7 di-
 
-cembre 199816 concernente le agevolazioni doganali applicabili agli alimenti per
+cembre 199819 concernente le agevolazioni doganali applicabili agli alimenti per
 animali e ai semi oleosi.
 Art. 7
 
@@ -252,7 +267,29 @@ Disposizione transitoria
 Per le merci sdoganate, immagazzinate in scorte obbligatorie prima del 1° luglio
 1995, devono essere versati al momento della riduzione i sovrapprezzi non pagati.
 L’importo corrisponde all’aliquota doganale in vigore al momento della riduzione.
-Art. 7a17
+
+16
+17
+
+18
+19
+
+4
+
+Introdotto dal n. I dell’O del 10 gen. 2001 (RU 2001 326). Nuovo testo giusta il n. I dell’O del
+30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 4060).
+Nuova tariffa giusta il n. 6 dell’all. all’O del 1° mar. 2006 concernente la modifica degli
+allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito della
+soppressione della denaturazione di cereali panificabili, in vigore dal 1° apr. 2006
+(RU 2006 867).
+Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001 (RU 2001 326).
+RS 916.112.231
+
+Importazione di cereali da semina e di alimenti
+
+Art. 7a20
+
+916.112.211
 
 Disposizione transitoria della modifica del 10 gennaio 2001
 
@@ -264,26 +301,17 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
-14
+20
 
-15
-16
-17
-
-4
-
-Nuova tariffa giusta il n. 6 dell’all. all’O del 1° mar. 2006 concernente la modifica degli
-allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell’ambito della
-soppressione della denaturazione di cereali panificabili, in vigore dal 1° apr. 2006
-(RU 2006 867).
-Introdotto dal n. I dell’O del 10 gen. 2001, in vigore dal 1o lug. 2001 (RU 2001 326).
-RS 916.112.231
 Introdotto dal n. I dell’O del 15 giu. 2001 (RU 2001 1658).
 
-Importazione di cereali da semina e di alimenti
+5
 
 916.112.211
-Allegato 18
+
+Agricoltura
+
+Allegato 21
 (art. 1 cpv. 1, art. 3 cpv. 1 e 2)
 
 Merci soggette
@@ -315,9 +343,9 @@ Voce di tariffa
 2091
 2092
 
-3111
-3112
-18
+21
+
+6
 
 Designazione della merce
 
@@ -357,9 +385,6 @@ Legumi da granella, secchi, sgranati, anche decorticati o spezzati:
 – fagioli (Vigna spp., Phaseolus spp.):
 – – fagioli delle specie Vigna mungo (L.) Hepper o Vigna radiata (L.)
 Wilczek:
-– – – in grani intieri, non lavorati:
-– – – – per l’alimentazione di animali
-– – – – per usi tecnici
 
 Aggiornato dal n. I dell’O del 26 mag. 1999 (RU 1999 1724), dal n. 15 dell’all. all’O del
 3 lug. 2001 (RU 2001 2091), dai n. 6 degli all. all’O del 22 dic. 2004 concernente la
@@ -370,12 +395,12 @@ allegati alla legge sulla tariffa delle dogane e di altri atti legislativi nell�
 soppressione della denaturazione di cereali panificabili, in vigore dal 1° apr. 2006
 (RU 2006 867).
 
-5
-
-916.112.211
+Importazione di cereali da semina e di alimenti
 
 Voce di tariffa
 
+3111
+3112
 3113
 3191
 3192
@@ -411,12 +436,13 @@ Voce di tariffa
 9091
 9092
 
-6
-
-Agricoltura
+916.112.211
 
 Designazione della merce
 
+– – – in grani intieri, non lavorati:
+– – – – per l’alimentazione di animali
+– – – – per usi tecnici
 – – – – per fabbricare la birra
 – – – altri:
 – – – – per l’alimentazione di animali
@@ -471,7 +497,9 @@ faba var. minor):
 – – – per l’alimentazione di animali
 – – – per fabbricare la birra
 
-Importazione di cereali da semina e di alimenti
+7
+
+916.112.211
 
 Voce di tariffa
 
@@ -505,9 +533,10 @@ Voce di tariffa
 1001.
 1011
 1021
-1060
 
-916.112.211
+8
+
+Agricoltura
 
 Designazione della merce
 
@@ -564,15 +593,12 @@ Frumento (grano) e frumento segalato:
 – frumento (grano) duro:
 – – da semina
 – – per fabbricare malto per birra o birra
-– – altro
-– – – per l’alimentazione di animali
 
-7
-
-916.112.211
+Importazione di cereali da semina e di alimenti
 
 Voce di tariffa
 
+1060
 1070
 9021
 9060
@@ -621,12 +647,12 @@ Voce di tariffa
 3010
 3020
 
-8
-
-Agricoltura
+916.112.211
 
 Designazione della merce
 
+– – altro
+– – – per l’alimentazione di animali
 – – – per usi tecnici
 – altri:
 – – per fabbricare malto per birra o birra
@@ -681,7 +707,9 @@ Riso:
 – – per fabbricare malto per birra o birra
 – – per l’alimentazione di animali
 
-Importazione di cereali da semina e di alimenti
+9
+
+916.112.211
 
 Voce di tariffa
 
@@ -718,10 +746,12 @@ Voce di tariffa
 1059
 2020
 3020
-
 9013
+9042
 
-916.112.211
+10
+
+Agricoltura
 
 Designazione della merce
 
@@ -776,14 +806,13 @@ Farine di cereali diversi dal frumento (grano) o dal frumento segalato
 – altre:
 – – di triticale:
 – – – per l’alimentazione di animali
+– – altre:
+– – – per l’alimentazione di animali
 
-9
-
-916.112.211
+Importazione di cereali da semina e di alimenti
 
 Voce di tariffa
 
-9042
 1103.
 
 1111
@@ -816,15 +845,13 @@ Voce di tariffa
 1922
 1991
 1993
+2210
+2230
 
-10
-
-Agricoltura
+916.112.211
 
 Designazione della merce
 
-– – altre:
-– – – per l’alimentazione di animali
 Semole, semolini e agglomerati in forma di pellets, di cereali:
 – semole e semolini:
 – – di frumento (grano):
@@ -877,13 +904,17 @@ schiacciati, in fiocchi o macinati:
 – – – di altri cereali:
 – – – – per fabbricare malto per birra o birra
 – – – – per l’alimentazione di animali
+– altri cereali lavorati (p. es., mondati, perlati, tagliati o spezzati):
+– – di avena:
+– – – per fabbricare malto per birra o birra
+– – – per l’alimentazione di animali
 
-Importazione di cereali da semina e di alimenti
+11
+
+916.112.211
 
 Voce di tariffa
 
-2210
-2230
 2310
 2320
 2911
@@ -913,15 +944,14 @@ Voce di tariffa
 1107.
 1011
 1091
+1094
 
-916.112.211
+12
+
+Agricoltura
 
 Designazione della merce
 
-– altri cereali lavorati (p. es., mondati, perlati, tagliati o spezzati):
-– – di avena:
-– – – per fabbricare malto per birra o birra
-– – – per l’alimentazione di animali
 – – di granoturco:
 – – – per fabbricare malto per birra o birra
 – – – per l’alimentazione di animali
@@ -973,14 +1003,13 @@ Malto, anche torrefatto:
 – – – per fabbricare la birra
 – – altro:
 – – – per fabbricare la birra
+– – altro:
+– – – per l’alimentazione di animali
 
-11
-
-916.112.211
+Importazione di cereali da semina e di alimenti
 
 Voce di tariffa
 
-1094
 2011
 2013
 2091
@@ -1016,14 +1045,10 @@ Voce di tariffa
 1023
 1024
 
-12
-
-Agricoltura
+916.112.211
 
 Designazione della merce
 
-– – altro:
-– – – per l’alimentazione di animali
 – torrefatto:
 – – non franto:
 – – – per fabbricare la birra
@@ -1079,7 +1104,9 @@ dell’olio
 – – – – tramite estrazione
 – – – – tramite pressatura
 
-Importazione di cereali da semina e di alimenti
+13
+
+916.112.211
 
 Voce di tariffa
 
@@ -1118,9 +1145,10 @@ Voce di tariffa
 1027
 1040
 1051
-1053
 
-916.112.211
+14
+
+Agricoltura
 
 Designazione della merce
 
@@ -1178,15 +1206,12 @@ dell’olio
 dell’olio
 – – – per la fabbricazione dell’olio:
 – – – – per l’alimentazione di animali
-– – – – per la fabbricazione di oli commestibili:
-– – – – – tramite estrazione
 
-13
-
-916.112.211
+Importazione di cereali da semina e di alimenti
 
 Voce di tariffa
 
+1053
 1054
 1056
 1057
@@ -1218,12 +1243,12 @@ Voce di tariffa
 1207.
 1010
 
-14
-
-Agricoltura
+916.112.211
 
 Designazione della merce
 
+– – – – per la fabbricazione di oli commestibili:
+– – – – – tramite estrazione
 – – – – – tramite pressatura
 – – – – altri:
 – – – – – tramite estrazione
@@ -1279,7 +1304,9 @@ Altri semi e frutti oleosi, anche frantumati:
 – – per l’alimentazione di animali, esclusi quelli per la fabbricazione
 dell’olio
 
-Importazione di cereali da semina e di alimenti
+15
+
+916.112.211
 
 Voce di tariffa
 
@@ -1313,9 +1340,10 @@ Voce di tariffa
 5026
 5027
 6010
-6021
 
-916.112.211
+16
+
+Agricoltura
 
 Designazione della merce
 
@@ -1374,15 +1402,12 @@ dell’olio
 – semi di cartamo:
 – – per l’alimentazione di animali, esclusi quelli per la fabbricazione
 dell’olio
-– – per la fabbricazione dell’olio:
-– – – per l’alimentazione di animali
 
-15
-
-916.112.211
+Importazione di cereali da semina e di alimenti
 
 Voce di tariffa
 
+6021
 6023
 6024
 6026
@@ -1427,14 +1452,13 @@ ex
 2912
 9911
 9912
-9991
 
-16
-
-Agricoltura
+916.112.211
 
 Designazione della merce
 
+– – per la fabbricazione dell’olio:
+– – – per l’alimentazione di animali
 – – – per la fabbricazione di oli commestibili:
 – – – – tramite estrazione
 – – – – tramite pressatura
@@ -1489,13 +1513,14 @@ Semi, frutti e spore da sementa:
 – – semi di tamarindo::
 – – – per l’alimentazione di animali
 – – – per usi tecnici
-– – altri:
-– – – per l’alimentazione di animali
 
-Importazione di cereali da semina e di alimenti
+17
+
+916.112.211
 
 Voce di tariffa
 
+9991
 1212.
 
 1091
@@ -1519,7 +1544,6 @@ Voce di tariffa
 
 0012
 0013
-
 0022
 0023
 1502.
@@ -1527,10 +1551,14 @@ Voce di tariffa
 0012
 0019
 
-916.112.211
+18
+
+Agricoltura
 
 Designazione della merce
 
+– – altri:
+– – – per l’alimentazione di animali
 Carrube, alghe, barbabietole da zucchero e canne da zucchero, fresche,
 refrigerate, congelate o essiccate, anche polverizzate; noccioli e mandorle di
 frutti e altri prodotti vegetali (comprese le radici di cicoria non torrefatte della
@@ -1583,9 +1611,7 @@ voce 1503:
 – – – greggi
 – – – altri
 
-17
-
-916.112.211
+Importazione di cereali da semina e di alimenti
 
 Voce di tariffa
 
@@ -1617,11 +1643,8 @@ Voce di tariffa
 9010
 1510.
 0010
-1511.
 
-18
-
-Agricoltura
+916.112.211
 
 Designazione della merce
 
@@ -1675,12 +1698,14 @@ Altri oli e loro frazioni, ottenuti esclusivamente dalle olive, anche raffinati,
 ma non modificati chimicamente e miscele di tali oli o frazioni con gli oli o le
 frazioni della voce 1509:
 – per l’alimentazione di animali
-Olio di palma e sue frazioni, anche raffinati, ma non modificati chimicamente:
 
-Importazione di cereali da semina e di alimenti
+19
+
+916.112.211
 
 Voce di tariffa
 
+1511.
 1010
 
 9011
@@ -1708,12 +1733,14 @@ Voce di tariffa
 1110
 1910
 9110
-9910
 
-916.112.211
+20
+
+Agricoltura
 
 Designazione della merce
 
+Olio di palma e sue frazioni, anche raffinati, ma non modificati chimicamente:
 – olio greggio:
 – – per l’alimentazione di animali
 – altri:
@@ -1768,15 +1795,12 @@ modificati chimicamente:
 – altri:
 – – oli greggi:
 – – – per l’alimentazione di animali
-– – altri:
-– – – per l’alimentazione di animali
 
-19
-
-916.112.211
+Importazione di cereali da semina e di alimenti
 
 Voce di tariffa
 
+9910
 1515.
 
 1110
@@ -1804,12 +1828,12 @@ Voce di tariffa
 0081
 0093
 
-20
-
-Agricoltura
+916.112.211
 
 Designazione della merce
 
+– – altri:
+– – – per l’alimentazione di animali
 Altri grassi e oli vegetali (compreso l’olio di ioioba) e loro frazioni,
 anche raffinati, ma non modificati chimicamente:
 – olio di lino e sue frazioni:
@@ -1865,7 +1889,9 @@ questo capitolo, non nominati né compresi altrove:
 – altri:
 – – per l’alimentazione di animali
 
-Importazione di cereali da semina e di alimenti
+21
+
+916.112.211
 
 Voce di tariffa
 
@@ -1896,9 +1922,11 @@ Voce di tariffa
 2021
 2103.
 
+22
+
 3011
 
-916.112.211
+Agricoltura
 
 Designazione della merce
 
@@ -1957,9 +1985,7 @@ vaccini della voce 3002):
 Preparazioni per salse e salse preparate; condimenti composti:
 – – farina di senape e senape preparata, per l’alimentazione di animali
 
-21
-
-916.112.211
+Importazione di cereali da semina e di alimenti
 
 Voce di tariffa
 
@@ -1990,9 +2016,7 @@ Voce di tariffa
 
 1010
 
-22
-
-Agricoltura
+916.112.211
 
 Designazione della merce
 
@@ -2050,7 +2074,9 @@ dell’estrazione di grassi o oli vegetali, diversi da quelli delle voci 2304 o
 – di cotone, per l’alimentazione di animali
 – – per l’alimentazione di animali
 
-Importazione di cereali da semina e di alimenti
+23
+
+916.112.211
 
 Voce di tariffa
 
@@ -2085,7 +2111,9 @@ Voce di tariffa
 2010
 3506.
 
-916.112.211
+24
+
+Agricoltura
 
 Designazione della merce
 
@@ -2142,9 +2170,7 @@ altri amidi e fecole modificati:
 Colle e altri adesivi preparati, non nominati né compresi altrove; in recipienti
 eccedenti 1 kg:
 
-23
-
-916.112.211
+Importazione di cereali da semina e di alimenti
 
 Voce di tariffa
 
@@ -2159,13 +2185,12 @@ Voce di tariffa
 
 3825.
 
-24
-
-Agricoltura
+916.112.211
 
 Designazione della merce
 
-Agenti di apprettatura o di finitura e altri prodotti e preparazioni (p. es., bozzime preparate e preparazioni per la mordenzatura), dei tipi utilizzati nelle
+Agenti di apprettatura o di finitura e altri prodotti e preparazioni (p. es.,
+bozzime preparate e preparazioni per la mordenzatura), dei tipi utilizzati nelle
 industrie tessili, della carta, del cuoio o in industrie simili, a base di sostanze
 amilacee, non nominati ne compresi altrove:
 – – per l’alimentazione di animali
@@ -2186,3 +2211,11 @@ Prodotti residuali delle industrie chimiche o delle industrie connesse, non
 nominati né compresi altrove; rifiuti urbani; fanghi di depurazione; altri
 rifiuti menzionati alla nota 6 del presente capitolo:
 – altri:
+
+25
+
+916.112.211
+
+26
+
+Agricoltura

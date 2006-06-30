@@ -4,8 +4,8 @@ sr: "916.112.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211"
 title: "Ordonnance du 7 décembre 1998 sur la fixation de droits de douane et sur l'importation de céréales, de matières fourragères, de paille et de marchandises dont les déchets de transformation servent à l'alimentation des animaux (Ordonnance sur l'importation de céréales et de matières fourragères)"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20060401-fr-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3211_3211_3211/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3211_3211_3211-20060701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de céréales, de matières fourragères, de paille
 et de marchandises dont les déchets de transformation
 servent à l’alimentation des animaux
 (Ordonnance sur l’importation de céréales et de matières fourragères)1
-du 7 décembre 1998 (Etat le 21 mars 2006)
+du 7 décembre 1998 (Etat le 27 juin 2006)
 
 Le Conseil fédéral suisse,
 vu l’art. 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)2,
@@ -46,16 +46,15 @@ des animaux.
 2 Simultanément à l’adaptation des droits de douane selon l’al. 1, le Département
 
 fédéral des finances fixe les droits de revers.
-Art. 2
+3 Le Département fédéral de l’économie (DFE) peut fixer des valeurs de rendement
 
-Importation de céréales secondaires destinées à l’alimentation
-de l’homme
+pour les produits agricoles oléagineux et les produits transformés qui en sont issus
+en fonction de leur composition.4
+4 Le DFE peut prévoir que les droits de douane perçus sur les aliments composés
 
-1 La répartition du contingent tarifaire no 28 (céréales secondaires pour l’alimentation de l’homme) n’est pas réglementée.
-2 Les moulins suisses à orge, à avoine et à maïs peuvent importer, pour l’alimen-
-
-tation de l’homme, les céréales secondaires figurant sous les numéros du tarif4
-1003.0061, 1004.0031 et 1005.9021 au taux du contingent, lorsqu’ils:
+pour animaux des numéros du tarif5 2309.9011, 2309.9081, 2309.9082 et 2309.9089
+seront fixés selon des recettes standard. Il peut prévoir qu’un supplément de 4 francs
+par 100 kg au plus en ce qui concerne les aliments composés pour animaux et de
 
 RO 1998 3211
 1
@@ -66,6 +65,8 @@ RS 910.1
 3
 RS 631.0
 4
+Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2521).
+5
 RS 632.10 annexe
 
 1
@@ -74,6 +75,26 @@ RS 632.10 annexe
 
 Agriculture
 
+8 francs par 100 kg au plus en ce qui concerne le lait pour les veaux du numéro du
+tarif 2309.9081 sera appliqué aux droits de douane ainsi calculés.6
+5
+
+Une fois fixé, un supplément pour aliments composés ne peut pas être augmenté.
+Le supplément pour aliments composés peut être prélevé jusqu’au 31 décembre
+2011.7
+
+Art. 2
+
+Importation de céréales secondaires destinées à l’alimentation
+de l’homme
+
+1 La répartition du contingent tarifaire no 28 (céréales secondaires pour l’alimen-
+
+tation de l’homme) n’est pas réglementée.
+2 Les moulins suisses à orge, à avoine et à maïs peuvent importer, pour l’alimen-
+
+tation de l’homme, les céréales secondaires figurant sous les numéros du tarif
+1003.0061, 1004.0031 et 1005.9021 au taux du contingent, lorsqu’ils:
 a.
 
 importent pour leur propre compte et à leurs risques et périls de la marchandise destinée à la mouture;
@@ -92,9 +113,9 @@ d.
 offrent la garantie qu’ils fabriquent, avec un rendement usuel, des produits
 convenant à l’alimentation de l’homme;
 
-e.5 s’engagent à payer ultérieurement la différence des droits de douane dans la
+e.8 s’engagent à payer ultérieurement la différence des droits de douane dans la
 mesure où les valeurs de rendement ne sont pas atteintes; et
-f.6
+f.9
 
 s’engagent à utiliser pour l’alimentation humaine au moins 15 % de l’avoine
 et de l’orge comestibles et au moins 45 % du maïs comestible.
@@ -102,15 +123,34 @@ et de l’orge comestibles et au moins 45 % du maïs comestible.
 3 L’office se prononce par voie de décision sur les requêtes concernant le droit
 
 d’importer.
-Art. 2a7
+
+6
+7
+8
+9
+
+2
+
+Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2521).
+Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2521).
+Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4060).
+Introduite par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4060).
+
+Importation de semences de céréales et de matières fourragères
+
+Art. 2a10
+
+916.112.211
 
 Contingent tarifaire de blé dur
 
 1 La répartition du contingent tarifaire no 26 (blé dur) n’est pas réglementée.
 2 Seules ont le droit d’importer du blé dur au taux du contingent, les personnes
 morales et physiques qui, selon l’art. 8 de la loi du 8 octobre 1982 sur
-l’approvisionnement du pays8, disposent d’un permis général d’importation délivré
-par la réservesuisse.9
+l’approvisionnement du pays11, disposent d’un permis général d’importation délivré
+par la réservesuisse.12
 3 Le blé dur importé au taux du contingent doit servir à fabriquer en moyenne, au
 
 cours d’un trimestre civil, au moins 64 % de produits de la mouture. Ces derniers
@@ -121,39 +161,16 @@ confection de pâtes alimentaires.
 4 Les importateurs et tous les preneurs ne sont autorisés à livrer du blé dur importé
 
 au taux du contingent qu’à des personnes qui se sont engagées envers l’Administration fédérale des douanes à respecter les exigences de l’al. 3.
-
-5
-6
-7
-8
-9
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4060).
-Introduite par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4060).
-Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
-(RO 2001 326).
-RS 531
-Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
-matière d’approvisionnement économique du pays (RS 531.12).
-
-Importation de semences de céréales et de matières fourragères
-
-Art. 2b10
-
-916.112.211
+Art. 2b13
 
 Contingent tarifaire de blé panifiable
 
-1 Les parts du contingent tarifaire de blé panifiable (contingent tarifaire n° 27) sont
+1 Les parts du contingent tarifaire de blé panifiable (contingent tarifaire no 27) sont
 
 attribuées dans l’ordre de réception des déclarations d’importation.
 2 A droit à une part de contingent tarifaire quiconque est titulaire d’un permis géné-
 
-ral d’importer délivré par réserve suisse, conformément à l’art. 8 de la loi du 8 octobre 1982 sur l’approvisionnement du pays11.
+ral d’importer délivré par réserve suisse, conformément à l’art. 8 de la loi du 8 octobre 1982 sur l’approvisionnement du pays14.
 3 L’office peut libérer par voie d’ordonnance le contingent tarifaire en plusieurs
 tranches, échelonnées dans le temps. Il consulte au préalable les milieux concernés.
 
@@ -164,6 +181,13 @@ Régime douanier préférentiel
 1 Les marchandises figurant dans l’annexe peuvent être importées en franchise si
 
 elles sont destinées à l’alimentation:
+
+10
+11
+12
+13
+14
+
 a.
 
 d’animaux détenus dans des jardins zoologiques ou des cirques;
@@ -176,7 +200,21 @@ c.
 
 d’animaux vivant en liberté (y compris les oiseaux);
 
+Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
+(RO 2001 326).
+RS 531
+Nouvelle teneur selon le ch. 11 de l’annexe à l’O du 2 juillet 2003 sur les préparatifs en
+matière d’approvisionnement économique du pays (RS 531.12).
+Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 326). Nouvelle teneur selon le
+ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 3531).
+RS 531
+
+3
+
+916.112.211
 d.
+
+Agriculture
 
 de poissons, de chiens, de chats; d’autres animaux détenus dans des appartements, des locaux annexes, des enclos, etc., non destinés à la production
 d’aliments. Font exception: les animaux des espèces chevaline, bovine, porcine, ovine et caprine, ainsi que les lapins et des volailles domestiques.
@@ -192,42 +230,25 @@ Paiement ultérieur de droits de douane
 
 1 Les marchandises figurant dans l’annexe 1 de l’ordonnance générale du 7 décem-
 
-bre 1998 sur l’importation de produits agricoles12 qui ne sont pas déclarées comme
+bre 1998 sur l’importation de produits agricoles15 qui ne sont pas déclarées comme
 étant destinées à l’alimentation des animaux lors du dédouanement peuvent être utilisées pour l’affouragement de ces derniers, en moyenne d’une année civile, à raison
 de 10 kg au maximum pour 100 kg brut de marchandise; sont exclus, les produits
-transformés pour lesquels le Département fédéral de l’économie (DFE) a fixé des
-valeurs de rendement. Si la quantité maximale est dépassée, les droits de douane
-prévus doivent être payés sur la différence.
+transformés pour lesquels le DFE a fixé des valeurs de rendement. Si la quantité
+maximale est dépassée, les droits de douane prévus doivent être payés sur la différence.
 1bis L’entreprise qui ne respecte pas les rendements prévus à l’art. 2, al. 2, let. f et à
 
 l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur le rendement minimal
 au taux hors contingent applicable au moment de la naissance de l’obligation de
 payer la somme due à titre de droits de douane. Si ce moment ne peut être déterminé,
-
-10
-11
-12
-
-Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 326). Nouvelle teneur selon le
-ch. I de l’O du 23 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 3531).
-RS 531
-RS 916.01
-
-3
-
-916.112.211
-
-Agriculture
-
 on prélève alors les droits de douane les plus élevés applicables au cours du trimestre
-civil concerné.13
+civil concerné.16
 1ter L’entreprise qui ne respecte pas, pour des raisons qualitatives, les rendements
 
 prévus à l’art. 2a, al. 3, est tenue de s’acquitter des droits de douane sur la différence
-par rapport au rendement minimal, numéro de tarif 1101.005914, au taux applicable
+par rapport au rendement minimal, numéro de tarif 1101.005917, au taux applicable
 au moment de la naissance de l’obligation de payer la somme due à titre de droits de
 douane. Si ce moment ne peut être déterminé, on prélève alors les droits de douane
-les plus élevés applicables au cours du trimestre civil concerné.15
+les plus élevés applicables au cours du trimestre civil concerné.18
 2 L’Administration fédérale des douanes décide du paiement ultérieur sur la base des
 
 avis des entreprises de transformation ou des contrôles qu’elle y a effectués.
@@ -237,7 +258,28 @@ Réserve pour paiement ultérieur
 
 Si une moins-value résulte de la transformation, on réduit alors le paiement ultérieur
 de droits de douane proportionnellement à la moins-value de l’aliment pour animaux.
+15
+16
+17
+
+18
+
+4
+
+RS 916.01
+Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 326). Nouvelle teneur selon
+le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4060).
+Nouveau numéro selon le ch. 6 de l’annexe à l’O du 1er mars 2006 modifiant les annexes
+de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression
+de la dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
+Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
+(RO 2001 326).
+
+Importation de semences de céréales et de matières fourragères
+
 Art. 6
+
+916.112.211
 
 Exécution
 
@@ -246,7 +288,7 @@ Exécution
 n’en dispose pas autrement.
 2 L’exécution de l’ordonnance du DFE du 7 décembre 1998 sur le régime douanier
 
-préférentiel accordé aux aliments pour animaux et aux oléagineux16 incombe à
+préférentiel accordé aux aliments pour animaux et aux oléagineux19 incombe à
 l’Administration fédérale des douanes.
 Art. 7
 
@@ -254,41 +296,23 @@ Disposition transitoire
 
 En ce qui concerne les marchandises dédouanées, entreposées comme réserves obligatoires avant le 1er juillet 1995, les suppléments de prix non acquittés doivent l’être
 au moment de la réduction. Le montant est calculé selon les droits de douane applicables à la date de la réduction.
-Art. 7a17
+Art. 7a20
 
 Disposition transitoire de la modification du 10 janvier 2001
 
 L’art. 2a, al. 2 et 3, ainsi que l’art. 4, al. 1bis et 1ter, sont aussi applicables au blé dur
 importé avant le 1er juillet 2001 et pas encore transformé.
-
-13
-14
-
-15
-16
-17
-
-4
-
-Introduit par le ch. I de l’O du 10 janv. 2001 (RO 2001 326). Nouvelle teneur selon
-le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 4060).
-Nouveau numéro selon le ch. 6 de l’annexe à l’O du 1er mars 2006 modifiant les annexes
-de la loi sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression
-de la dénaturation de blé panifiable, en vigueur depuis le 1er avril 2006 (RO 2006 867).
-Introduit par le ch. I de l’O du 10 janv. 2001, en vigueur depuis le 1er juillet 2001
-(RO 2001 326).
-RS 916.112.231
-Introduit par le ch. I de l’O du 15 juin 2001 (RO 2001 1658).
-
-Importation de semences de céréales et de matières fourragères
-
 Art. 8
-
-916.112.211
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1999.
+
+19
+20
+
+RS 916.112.231
+Introduit par le ch. I de l’O du 15 juin 2001 (RO 2001 1658).
 
 5
 
@@ -296,7 +320,7 @@ La présente ordonnance entre en vigueur le 1er janvier 1999.
 
 Agriculture
 
-Annexe18
+Annexe21
 (art. 1, al. 1, 3, al. 1 et 2)
 
 Produits relevant de l’ordonnance
@@ -341,7 +365,6 @@ Légumes à cosse, écossés, même décortiqués ou cassés:
 – – autres
 – – – pour l’alimentation des animaux
 – – – pour la fabrication de la bière
-– haricots (Vigna spp., Phaseolus spp.):
 
 0713.
 1011
@@ -355,7 +378,7 @@ Légumes à cosse, écossés, même décortiqués ou cassés:
 2091
 2092
 
-18
+21
 
 6
 
@@ -432,6 +455,7 @@ Numéro du tarif
 
 Désignation de la marchandise
 
+– haricots (Vigna spp., Phaseolus spp.):
 – – haricots des espèces Vigna mungo (L.) Hepper ou Vigna radiata (L.)
 Wilczek:
 – – – en grains entiers, non travaillés:
@@ -488,7 +512,6 @@ Minor):
 – – – pour l’alimentation des animaux
 – – – pour usages techniques
 – – – pour la fabrication de la bière
-– – autres:
 
 7
 
@@ -523,17 +546,15 @@ Numéro du tarif
 5092
 0901.
 
-9011
-
-1001.
-1011
-
 8
+
+9011
 
 Agriculture
 
 Désignation de la marchandise
 
+– – autres:
 – – – pour l’alimentation des animaux
 – – – pour la fabrication de la bière
 Racines de manioc, d’arrow-root ou de salep, topinambours, patates douces et
@@ -586,14 +607,13 @@ pépins:
 l’alimentation des animaux
 – – coques et pellicules de café:
 – – – pour l’alimentation des animaux
-Froment (blé) et méteil:
-– froment (blé) dur:
-– – à ensemencer
 
 Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
+1001.
+1011
 1021
 1060
 1070
@@ -640,13 +660,14 @@ Numéro du tarif
 1006.
 1010
 1020
-2010
-2020
 
 916.112.211
 
 Désignation de la marchandise
 
+Froment (blé) et méteil:
+– froment (blé) dur:
+– – à ensemencer
 – – pour la fabrication du malt à brasser ou de la bière
 – – autre:
 – – – pour l’alimentation des animaux
@@ -697,9 +718,6 @@ Riz:
 – riz en paille (riz paddy):
 – – pour la fabrication du malt à brasser ou de la bière
 – – pour l’alimentation des animaux
-– riz décortiqué (riz cargo ou riz brun):
-– – pour la fabrication du malt à brasser ou de la bière
-– – pour l’alimentation des animaux
 
 9
 
@@ -707,6 +725,8 @@ Riz:
 
 Numéro du tarif
 
+2010
+2020
 3010
 3020
 4010
@@ -742,7 +762,6 @@ Numéro du tarif
 1059
 2020
 3020
-9013
 
 10
 
@@ -750,6 +769,9 @@ Agriculture
 
 Désignation de la marchandise
 
+– riz décortiqué (riz cargo ou riz brun):
+– – pour la fabrication du malt à brasser ou de la bière
+– – pour l’alimentation des animaux
 – riz semi-blanchi ou blanchi, même poli ou glacé:
 – – pour la fabrication du malt à brasser ou de la bière
 – – pour l’alimentation des animaux
@@ -802,14 +824,12 @@ Farines de céréales autres que de froment (blé) ou de méteil:
 – – pour l’alimentation des animaux
 – farine de riz:
 – – pour l’alimentation des animaux
-– autres:
-– – de triticale:
-– – – pour l’alimentation des animaux
 
 Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
+9013
 9042
 1103.
 
@@ -841,13 +861,14 @@ Numéro du tarif
 1912
 1921
 1922
-1991
-1993
 
 916.112.211
 
 Désignation de la marchandise
 
+– autres:
+– – de triticale:
+– – – pour l’alimentation des animaux
 – – autres:
 – – – pour l’alimentation des animaux
 Gruaux, semoules et agglomérés sous forme de pellets, de céréales:
@@ -899,15 +920,15 @@ de céréales, entiers, aplatis, en flocons ou moulus:
 – – – d’orge:
 – – – – pour la fabrication du malt à brasser ou de la bière
 – – – – pour l’alimentation des animaux
-– – – d’autres céréales:
-– – – – pour la fabrication du malt à brasser ou de la bière
-– – – – pour l’alimentation des animaux
 
 11
 
 916.112.211
 
 Numéro du tarif
+
+1991
+1993
 
 2210
 2230
@@ -938,9 +959,6 @@ Numéro du tarif
 1010
 2010
 3010
-1107.
-1011
-1013
 
 12
 
@@ -948,6 +966,9 @@ Agriculture
 
 Désignation de la marchandise
 
+– – – d’autres céréales:
+– – – – pour la fabrication du malt à brasser ou de la bière
+– – – – pour l’alimentation des animaux
 – autres grains travaillés (mondés, perlés, tranchés ou concassés,
 par exemple):
 – – d’avoine:
@@ -999,16 +1020,14 @@ des racines ou tubercules du no 0714 et des produits du chapitre 8:
 – – pour l’alimentation des animaux
 – des produits du chapitre 8:
 – – pour l’alimentation des animaux
-Malt, même torréfié:
-– non torréfié:
-– – non concassé:
-– – – pour la fabrication de la bière
-– – – pour l’alimentation des animaux
 
 Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
+1107.
+1011
+1013
 1091
 1094
 2011
@@ -1040,14 +1059,15 @@ Numéro du tarif
 0027
 0091
 
-1202.
-1010
-1021
-
 916.112.211
 
 Désignation de la marchandise
 
+Malt, même torréfié:
+– non torréfié:
+– – non concassé:
+– – – pour la fabrication de la bière
+– – – pour l’alimentation des animaux
 – – autre:
 – – – pour la fabrication de la bière
 – – – autre:
@@ -1097,13 +1117,6 @@ d’huile
 – – – par pressage
 – autres:
 – – pour la fabrication de denrées alimentaires:
-Arachides non grillées ni autrement cuites, même décortiquées ou concassées:
-– en coques:
-– – pour l’alimentation des animaux, autres que celles pour la fabrication
-d’huile
-– – pour la fabrication d’huile:
-– – – pour l’alimentation des animaux
-– – – pour la fabrication d’huile comestible:
 
 13
 
@@ -1111,6 +1124,9 @@ d’huile
 
 Numéro du tarif
 
+1202.
+1010
+1021
 1023
 1024
 1026
@@ -1144,10 +1160,6 @@ Numéro du tarif
 1021
 1023
 1024
-1026
-1027
-1040
-1051
 
 14
 
@@ -1155,6 +1167,13 @@ Agriculture
 
 Désignation de la marchandise
 
+Arachides non grillées ni autrement cuites, même décortiquées ou concassées:
+– en coques:
+– – pour l’alimentation des animaux, autres que celles pour la fabrication
+d’huile
+– – pour la fabrication d’huile:
+– – – pour l’alimentation des animaux
+– – – pour la fabrication d’huile comestible:
 – – – – par extraction
 – – – – par pressage
 – – – autres:
@@ -1203,19 +1222,15 @@ d’huile
 – – – – pour la fabrication d’huile comestible:
 – – – – – par extraction
 – – – – – par pressage
-– – – – autres:
-– – – – – par extraction
-– – – – – par pressage
-– – graines de colza:
-– – – pour l’alimentation des animaux, autres que celles pour la fabrication
-d’huile
-– – – pour la fabrication d’huile:
-– – – – pour l’alimentation des animaux
 
 Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
+1026
+1027
+1040
+1051
 1053
 1054
 1056
@@ -1243,15 +1258,19 @@ Numéro du tarif
 0041
 0053
 0054
-0056
-0057
-1207.
-1010
 
 916.112.211
 
 Désignation de la marchandise
 
+– – – – autres:
+– – – – – par extraction
+– – – – – par pressage
+– – graines de colza:
+– – – pour l’alimentation des animaux, autres que celles pour la fabrication
+d’huile
+– – – pour la fabrication d’huile:
+– – – – pour l’alimentation des animaux
 – – – – pour la fabrication d’huile comestible:
 – – – – – par extraction
 – – – – – par pressage
@@ -1301,13 +1320,6 @@ d’huile
 – – – pour la fabrication d’huile comestible:
 – – – – par extraction
 – – – – par pressage
-– – – autres:
-– – – – par extraction
-– – – – par pressage
-Autres graines et fruits oléagineux, même concassés:
-– noix et amandes de palmiste:
-– – pour l’alimentation des animaux, autres que celles pour la fabrication
-d’huile
 
 15
 
@@ -1315,6 +1327,10 @@ d’huile
 
 Numéro du tarif
 
+0056
+0057
+1207.
+1010
 1021
 1023
 1024
@@ -1342,10 +1358,6 @@ Numéro du tarif
 5021
 5023
 5024
-5026
-5027
-6010
-6021
 
 16
 
@@ -1353,6 +1365,13 @@ Agriculture
 
 Désignation de la marchandise
 
+– – – autres:
+– – – – par extraction
+– – – – par pressage
+Autres graines et fruits oléagineux, même concassés:
+– noix et amandes de palmiste:
+– – pour l’alimentation des animaux, autres que celles pour la fabrication
+d’huile
 – – pour la fabrication d’huile:
 – – – pour l’alimentation des animaux
 – – – pour la fabrication d’huile comestible:
@@ -1402,19 +1421,15 @@ d’huile
 – – – pour la fabrication d’huile comestible:
 – – – – par extraction
 – – – – par pressage
-– – – autres:
-– – – – par extraction
-– – – – par pressage
-– graines de carthame:
-– – pour l’alimentation des animaux, autres que celles pour la fabrication
-d’huile
-– – pour la fabrication d’huile:
-– – – pour l’alimentation des animaux
 
 Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
+5026
+5027
+6010
+6021
 6023
 6024
 6026
@@ -1456,13 +1471,18 @@ ex
 1209.
 1010
 
-2911
-2912
-
 916.112.211
 
 Désignation de la marchandise
 
+– – – autres:
+– – – – par extraction
+– – – – par pressage
+– graines de carthame:
+– – pour l’alimentation des animaux, autres que celles pour la fabrication
+d’huile
+– – pour la fabrication d’huile:
+– – – pour l’alimentation des animaux
 – – – pour la fabrication d’huile comestible:
 – – – – par extraction
 – – – – par pressage
@@ -1511,20 +1531,15 @@ Farines de graines ou de fruits oléagineux, autres que la farine de moutarde:
 Graines, fruits et spores à ensemencer:
 – graines de betteraves à sucre:
 – – pour l’alimentation des animaux
-– graines fourragères, autres que les graines de betteraves:
-– – autres:
-– – – de vesces et de lupins:
-– – – – pour l’alimentation des animaux
-– – – – pour usages techniques
-– autres:
-– – autres:
-– – – graines de tamarins:
 
 17
 
 916.112.211
 
 Numéro du tarif
+
+2911
+2912
 
 9911
 9912
@@ -1552,10 +1567,6 @@ Numéro du tarif
 
 0012
 0013
-0022
-0023
-1502.
-0011
 
 18
 
@@ -1563,6 +1574,14 @@ Agriculture
 
 Désignation de la marchandise
 
+– graines fourragères, autres que les graines de betteraves:
+– – autres:
+– – – de vesces et de lupins:
+– – – – pour l’alimentation des animaux
+– – – – pour usages techniques
+– autres:
+– – autres:
+– – – graines de tamarins:
 – – – – pour l’alimentation des animaux
 – – – – pour usages techniques
 – – – autres:
@@ -1607,19 +1626,15 @@ celles des nos 0209 ou 1503:
 – – pour l’alimentation des animaux
 – – – brutes
 – – – autres
-– graisses de volailles:
-– – pour l’alimentation des animaux
-– – – brutes
-– – – autres
-Graisses des animaux des espèces bovine, ovine ou caprine, autres que celles
-du no 1503:
-– pour l’alimentation des animaux:
-– – non fondues ni autrement extraites
 
 Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
+0022
+0023
+1502.
+0011
 0012
 0019
 1503.
@@ -1645,15 +1660,19 @@ Numéro du tarif
 1010
 
 9011
-9091
-1509.
-1010
-9010
 
 916.112.211
 
 Désignation de la marchandise
 
+– graisses de volailles:
+– – pour l’alimentation des animaux
+– – – brutes
+– – – autres
+Graisses des animaux des espèces bovine, ovine ou caprine, autres que celles
+du no 1503:
+– pour l’alimentation des animaux:
+– – non fondues ni autrement extraites
 – – autres:
 – – – brutes
 – – – autres
@@ -1700,14 +1719,6 @@ modifiées:
 – – fractions ayant un point de fusion situé au-dessus de celui de l’huile
 d’arachide:
 – – – pour l’alimentation des animaux
-– – autres:
-– – – pour l’alimentation des animaux
-Huile d’olive et ses fractions, même raffinées, mais non chimiquement
-modifiées:
-– vierges:
-– – pour l’alimentation des animaux
-– autres:
-– – pour l’alimentation des animaux
 
 19
 
@@ -1715,6 +1726,10 @@ modifiées:
 
 Numéro du tarif
 
+9091
+1509.
+1010
+9010
 1510.
 0010
 1511.
@@ -1738,16 +1753,20 @@ Numéro du tarif
 1991
 2110
 
-2911
-2991
-1514.
-
 20
 
 Agriculture
 
 Désignation de la marchandise
 
+– – autres:
+– – – pour l’alimentation des animaux
+Huile d’olive et ses fractions, même raffinées, mais non chimiquement
+modifiées:
+– vierges:
+– – pour l’alimentation des animaux
+– autres:
+– – pour l’alimentation des animaux
 Autres huiles et leurs fractions, obtenues exclusivement à partir d’olives,
 même raffinées, mais non chimiquement modifiées et mélanges de ces huiles
 ou fractions avec des huiles ou fractions du no 1509:
@@ -1791,20 +1810,14 @@ coco (coprah):
 – huiles de palmiste ou de babassu et leurs fractions:
 – – huiles brutes:
 – – – pour l’alimentation des animaux
-– – autres:
-– – – fractions ayant un point de fusion situé au-dessus de celui des huiles
-de palmiste ou de babassu:
-– – – – pour l’alimentation des animaux
-– – – autres:
-– – – – pour l’alimentation des animaux
-Huiles de navette, de colza ou de moutarde et leurs fractions, même raffinées,
-mais non chimiquement modifiées:
-– huiles de navette ou de colza à faible teneur en acide érucique et leurs
-fractions
 
 Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
+
+2911
+2991
+1514.
 
 1110
 1910
@@ -1827,15 +1840,21 @@ Numéro du tarif
 
 1010
 2010
-1517.
-
-1010
-9010
 
 916.112.211
 
 Désignation de la marchandise
 
+– – autres:
+– – – fractions ayant un point de fusion situé au-dessus de celui des huiles
+de palmiste ou de babassu:
+– – – – pour l’alimentation des animaux
+– – – autres:
+– – – – pour l’alimentation des animaux
+Huiles de navette, de colza ou de moutarde et leurs fractions, même raffinées,
+mais non chimiquement modifiées:
+– huiles de navette ou de colza à faible teneur en acide érucique et leurs
+fractions
 – – huiles brutes:
 – – – pour l’alimentation des animaux
 – – autres:
@@ -1880,14 +1899,6 @@ raffinées, mais non autrement préparées:
 – – pour l’alimentation des animaux
 – graisses et huiles végétales et leurs fractions:
 – – pour l’alimentation des animaux
-Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles
-animales ou végétales ou de fractions de différentes graisses ou huiles du
-présent chapitre, autres que les graisses et huiles alimentaires et leurs fractions
-du no 1516:
-– margarine, à l’exclusion de la margarine liquide:
-– – pour l’alimentation des animaux
-– autres:
-– – pour l’alimentation des animaux
 
 21
 
@@ -1895,6 +1906,10 @@ du no 1516:
 
 Numéro du tarif
 
+1517.
+
+1010
+9010
 1518.
 
 0011
@@ -1914,7 +1929,6 @@ Numéro du tarif
 1703.
 9091
 1802.
-1905.
 
 22
 
@@ -1924,6 +1938,14 @@ Agriculture
 
 Désignation de la marchandise
 
+Margarine; mélanges ou préparations alimentaires de graisses ou d’huiles
+animales ou végétales ou de fractions de différentes graisses ou huiles du
+présent chapitre, autres que les graisses et huiles alimentaires et leurs fractions
+du no 1516:
+– margarine, à l’exclusion de la margarine liquide:
+– – pour l’alimentation des animaux
+– autres:
+– – pour l’alimentation des animaux
 Graisses et huiles animales ou végétales et leurs fractions, cuites, oxydées,
 déshydratées, sulfurées, soufflées, standolisées ou autrement modifiées
 chimiquement, à l’exclusion de celles du no 1516; mélanges ou préparations
@@ -1969,20 +1991,12 @@ Mélasse résultant de l’extraction ou du raffinage du sucre:
 – – – – pour l’alimentation des animaux
 Coques, pellicules (pelures) et autres déchets de cacao:
 – pour l’alimentation des animaux
-Produits de la boulangerie, de la pâtisserie ou de la biscuiterie, même
-additionnés de cacao; hosties, cachets vides des types utilisés pour
-médicaments, pains à cacheter, pâtes séchées de farine, d’amidon ou de fécule
-en feuilles et produits similaires:
-– autres:
-– – pains et autres produits de boulangerie ordinaire, sans addition de sucre
-ou d’autres édulcorants, de miel, d’oeufs, de matières grasses, de
-fromage ou de fruits:
-– – – non conditionnés pour la vente au détail:
-– – – – chapelure:
 
 Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
+
+1905.
 
 9021
 2102.
@@ -2005,18 +2019,21 @@ Numéro du tarif
 3020
 4020
 5010
-2303.
-
-1011
-1012
-1018
-2010
-3010
 
 916.112.211
 
 Désignation de la marchandise
 
+Produits de la boulangerie, de la pâtisserie ou de la biscuiterie, même
+additionnés de cacao; hosties, cachets vides des types utilisés pour
+médicaments, pains à cacheter, pâtes séchées de farine, d’amidon ou de fécule
+en feuilles et produits similaires:
+– autres:
+– – pains et autres produits de boulangerie ordinaire, sans addition de sucre
+ou d’autres édulcorants, de miel, d’oeufs, de matières grasses, de
+fromage ou de fruits:
+– – – non conditionnés pour la vente au détail:
+– – – – chapelure:
 – – – – – pour l’alimentation des animaux
 Levures (vivantes ou mortes); autres micro-organismes monocellulaires morts
 (à l’exclusion des vaccins du no 3002):
@@ -2057,21 +2074,6 @@ légumineuses:
 – – pour l’alimentation des animaux
 – de légumineuses:
 – – pour l’alimentation des animaux
-Résidus d’amidonnerie et résidus similaires, pulpes de betteraves, bagasses de
-cannes à sucre et autres déchets de sucrerie, drêches et déchets de brasserie ou
-de distillerie, même agglomérés sous forme de pellets:
-– résidus d’amidonnerie et résidus similaires:
-– – pour l’alimentation des animaux:
-– – – protéine de pommes de terre
-– – – autres:
-– – – – avec une teneur en protéine, calculée par rapport à la matière sèche,
-ne dépassant pas 30 % en poids
-– – – – – autres
-– pulpes de betteraves, bagasses de cannes à sucre et autres déchets de
-sucrerie:
-– – pour l’alimentation des animaux
-– drêches et déchets de brasserie ou de distillerie:
-– – pour l’alimentation des animaux
 
 23
 
@@ -2079,6 +2081,13 @@ sucrerie:
 
 Numéro du tarif
 
+2303.
+
+1011
+1012
+1018
+2010
+3010
 2304.
 0010
 2305.
@@ -2103,14 +2112,6 @@ Numéro du tarif
 0060
 9022
 9028
-2309.
-9011
-
-9041
-9028
-9081
-9082
-9089
 
 24
 
@@ -2118,6 +2119,21 @@ Agriculture
 
 Désignation de la marchandise
 
+Résidus d’amidonnerie et résidus similaires, pulpes de betteraves, bagasses de
+cannes à sucre et autres déchets de sucrerie, drêches et déchets de brasserie ou
+de distillerie, même agglomérés sous forme de pellets:
+– résidus d’amidonnerie et résidus similaires:
+– – pour l’alimentation des animaux:
+– – – protéine de pommes de terre
+– – – autres:
+– – – – avec une teneur en protéine, calculée par rapport à la matière sèche,
+ne dépassant pas 30 % en poids
+– – – – – autres
+– pulpes de betteraves, bagasses de cannes à sucre et autres déchets de
+sucrerie:
+– – pour l’alimentation des animaux
+– drêches et déchets de brasserie ou de distillerie:
+– – pour l’alimentation des animaux
 Tourteaux et autres résidus solides, même broyés ou agglomérés sous forme
 de pellets, de l’extraction de l’huile de soja:
 – pour l’alimentation des animaux
@@ -2157,26 +2173,19 @@ des animaux, non dénommés ni compris ailleurs:
 – – autres
 – – – – de plantes de maïs
 – – – – autres
-Préparations des types utilisés pour l’alimentation des animaux:
-– autres:
-– – aliments pour animaux, mélassés ou sucrés; biscuits:
-– – – pour animaux des espèces bovine, ovine, caprine, porcine et équine
-ainsi que pour les lapins et les volailles de basse-cour solubles de
-poissons ou de mammifères marins, non mélangés, même concentrés
-ou pulvérisés:
-– – – pour l’alimentation des animaux
-– – autres:
-– – – pour animaux des espèces bovine, ovine, caprine, porcine et équine
-ainsi que pour les lapins et les volailles de basse-cour
-– – – – contenant de la poudre de lait ou de lactosérum
-– – – – ne contenant pas de poudre de lait ou de lactosérum:
-– – – – – préparations de matières minérales, même additionnées d’oligoéléments, de vitamines ou de constituants médicinaux
-– – – – – autres
 
 Importation de semences de céréales et de matières fourragères
 
 Numéro du tarif
 
+2309.
+9011
+
+9041
+9028
+9081
+9082
+9089
 3505.
 
 1010
@@ -2193,6 +2202,21 @@ Numéro du tarif
 
 Désignation de la marchandise
 
+Préparations des types utilisés pour l’alimentation des animaux:
+– autres:
+– – aliments pour animaux, mélassés ou sucrés; biscuits:
+– – – pour animaux des espèces bovine, ovine, caprine, porcine et équine
+ainsi que pour les lapins et les volailles de basse-cour solubles de
+poissons ou de mammifères marins, non mélangés, même concentrés
+ou pulvérisés:
+– – – pour l’alimentation des animaux
+– – autres:
+– – – pour animaux des espèces bovine, ovine, caprine, porcine et équine
+ainsi que pour les lapins et les volailles de basse-cour
+– – – – contenant de la poudre de lait ou de lactosérum
+– – – – ne contenant pas de poudre de lait ou de lactosérum:
+– – – – – préparations de matières minérales, même additionnées d’oligoéléments, de vitamines ou de constituants médicinaux
+– – – – – autres
 Dextrine et autres amidons et fécules modifiés (les amidons et fécules
 prégélatinisés ou estérifiés, par exemple); colles à base d’amidons ou de
 fécules, de dextrine ou d’autres amidons ou fécules modifiés:
