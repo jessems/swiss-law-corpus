@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "750.1"
 title: "Gesetz über die öffentlichen Sachen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23433/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/23435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5327"
 format: "pdf"
 ---
@@ -235,6 +235,11 @@ b) Enquête – c) Opposition
 officielle.
 2 La demande d’autorisation fait l’objet d’une enquête restreinte ; les
 intéressés en sont avisés par lettre recommandée.
+2bis La demande d’autorisation d’usage accru du domaine public consistant
+en l’aménagement et l’exploitation durables d’une terrasse d’établissement
+public fait l’objet d’une enquête publique. Sous réserve de modifications
+ultérieures des conditions d’exploitation, l’autorisation est renouvelée
+annuellement, sans nouvelle procédure de mise à l’enquête.
 3 La demande, mise à l’enquête, reste déposée au secrétariat communal
 pendant dix jours.
 4 Durant ce délai, tout intéressé peut faire opposition par écrit audit
@@ -263,13 +268,13 @@ cc) En cas d’opposition
 1 L’autorité statue, en même temps, sur les oppositions et sur la demande.
 2 Elle peut suspendre la procédure jusqu’à droit connu sur les contestations
 de droit privé.
-3 ...
-
 6
 
 Domaine public – L
 
 750.1
+
+3 ...
 
 B. Droits et obligations du bénéficiaire
 Art. 27
@@ -304,11 +309,6 @@ d) Redevances et taxes
 1 L’acte de concession arrête la redevance due par le concessionnaire.
 2 Le bénéficiaire d’une autorisation paie une taxe d’utilisation fixée par le
 tarif. Cette taxe peut être périodique.
-Art. 32
-II. Contribution aux travaux de la corporation publique
-La corporation publique peut astreindre le bénéficiaire à participer, dans la
-mesure des avantages qu’il en retire, aux travaux de protection, de
-correction et d’entretien qu’elle exécute.
 
 7
 
@@ -316,6 +316,11 @@ Domaine public – L
 
 750.1
 
+Art. 32
+II. Contribution aux travaux de la corporation publique
+La corporation publique peut astreindre le bénéficiaire à participer, dans la
+mesure des avantages qu’il en retire, aux travaux de protection, de
+correction et d’entretien qu’elle exécute.
 Art. 33
 III. Responsabilité
 1 La responsabilité du bénéficiaire et de l’autorité compétente l’un envers
@@ -341,7 +346,6 @@ Art. 36
 1 Le renouvellement d’une concession est assimilé à l’octroi d’une
 nouvelle concession.
 2 L’autorisation peut être renouvelée à son expiration.
-
 Art. 37
 
 VI. Retrait et expropriation
@@ -349,13 +353,6 @@ VI. Retrait et expropriation
 a) de la concession
 La concession peut être retirée sans indemnité si le concessionnaire ne se
 conforme pas à la loi ou aux conditions d’octroi.
-Art. 38
-b) de l’autorisation
-L’autorisation peut être retirée en tout temps, sans indemnité, pour de
-justes motifs.
-Art. 39
-2. Expropriation
-L’expropriation de la concession est régie par la législation spéciale.
 
 8
 
@@ -363,6 +360,13 @@ Domaine public – L
 
 750.1
 
+Art. 38
+b) de l’autorisation
+L’autorisation peut être retirée en tout temps, sans indemnité, pour de
+justes motifs.
+Art. 39
+2. Expropriation
+L’expropriation de la concession est régie par la législation spéciale.
 C. Dispositions relatives aux eaux publiques
 Art. 40
 I. Priorité d’utilisation
@@ -396,6 +400,13 @@ propriétaire supérieur prend dans le cours d’eau.
 3 Le propriétaire du fonds ne peut faire aucun ouvrage qui change la
 direction du cours d’eau, pour étendre son irrigation au préjudice des fonds
 opposés ou inférieurs.
+
+9
+
+Domaine public – L
+
+750.1
+
 Art. 44
 bb) En cas de partage du fonds
 Lorsque le fonds irrigué est partagé, la parcelle qui cesse d’être riveraine
@@ -405,12 +416,6 @@ cc) En cas d’acquisition de nouveaux fonds
 Le propriétaire d’un fonds riverain ne peut étendre son droit d’irrigation au
 fonds contigu qu’il acquiert, à moins que le débit du cours d’eau ne
 permette de couvrir les besoins de tous les fonds riverains.
-9
-
-Domaine public – L
-
-750.1
-
 Art. 46
 
 3. Canal
@@ -443,6 +448,13 @@ Le propriétaire de l’installation inférieure n’est pas admis à réclamer 
 pour obtenir la force nécessaire, le propriétaire de l’installation supérieure
 suspend momentanément le cours de l’eau, en le retenant au moyen
 d’écluses, à moins qu’il n’excède le droit qui lui a été concédé.
+
+10
+
+Domaine public – L
+
+750.1
+
 Art. 51
 
 III. Eaux souterraines
@@ -453,13 +465,6 @@ litres/minute.
 2 Ce propriétaire doit annoncer le prélèvement à la Direction.
 3 La Direction peut, en tout temps, interdire ou restreindre le prélèvement,
 si les circonstances le justifient.
-
-10
-
-Domaine public – L
-
-750.1
-
 Art. 52
 
 2. Travaux de recherches
@@ -490,17 +495,16 @@ d’une redevance, d’une concession réglée par convention pour l’utilisati
 des forces hydrauliques du canton pour la production d’énergie.
 Art. 56
 ...
-Art. 57
-V. Prélèvement sans droit
-Le Conseil d’Etat interdit tout prélèvement effectué sans droit et prend les
-mesures appropriées.
-
 11
 
 Domaine public – L
 
 750.1
 
+Art. 57
+V. Prélèvement sans droit
+Le Conseil d’Etat interdit tout prélèvement effectué sans droit et prend les
+mesures appropriées.
 CHAPITRE V
 Voies de droit et dispositions pénales
 Art. 58
@@ -510,7 +514,7 @@ I. Voies de droit
 1 Les décisions prises en application de la présente loi sont sujettes à
 recours conformément au code de procédure et de juridiction
 administrative.
-2 …
+2…
 Art. 59
 2. Contestations
 1 Les contestations portant sur l’appartenance d’un bien au domaine public
@@ -531,13 +535,16 @@ nom collectif ou en commandite, la sanction s’applique aux personnes qui
 ont agi pour elles.
 4 Toutes autres dispositions tant fédérales que cantonales demeurent
 réservées.
-
 Art. 61
+
 2. Procédure
+
 1 La poursuite et le jugement des infractions ont lieu conformément au
+
 code de procédure pénale.
-2 L’obligation de réparer le dommage causé par l’infraction subsiste,
+L’obligation de réparer le dommage causé par l’infraction subsiste,
 nonobstant la condamnation.
+2
 
 12
 
