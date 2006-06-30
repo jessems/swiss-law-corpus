@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.01"
 title: "LOI sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins"
 lang: "fr"
-version: "2004-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4f7f1fa3-b1da-4b3f-9574-41fc1b26b910/html"
+version: "2006-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/37b08413-fb90-4956-b330-0811cadd6f5b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20738"
 format: "portal-html"
 ---
@@ -197,7 +197,7 @@ décrète
 
 ###### Art. 11 Procédure de nomination[^22]
 
-<sup>1</sup> Les membres de la Commission de politique sanitaire sont nommés pour quatre ans par le Conseil d'Etat sur proposition du département qui consulte les partenaires de l'Etat pour la désignation de leurs représentants.
+<sup>1</sup> Les membres de la Commission de politique sanitaire sont nommés pour cinq ans par le Conseil d'Etat sur proposition du département qui consulte les partenaires de l'Etat pour la désignation de leurs représentants.
 
 ###### Art. 12 Composition[^23]
 
