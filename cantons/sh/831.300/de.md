@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "831.300"
 title: "Gesetz über Ergänzungsleistungen zur AHV und IV"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/71665/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/71667/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14182"
 format: "pdf"
 ---
@@ -143,13 +143,10 @@ V.
 
 Rechtspflege
 
-Art. 19
-Rechtsmittel
-1 Gegen die Verfügungen der AHV-Ausgleichskasse kann innert 30 Tagen seit Zustellung beim Obergericht des Kantons Schaffhausen
+Art. 19 6)
+Rechtspflege
 
-schriftlich und begründet Beschwerde erhoben werden.
-2 Massgebend ist die Verordnung des Regierungsrates des Kantons Schaffhausen über das Beschwerdeverfahren vor der im AHVG
-vorgesehenen kantonalen Rekursbehörde vom 10. Januar 1962 2).
+Kantonale Beschwerdeinstanz im Bereich der Ergänzungsleistungen zu AHV und IV ist das Obergericht (Art. 36a VRG).
 
 VI.
 
@@ -170,9 +167,10 @@ Vom Eidgenössischen Departement des Innern genehmigt am 25. November 1998.
 Fussnoten:
 Amtsblatt 1998, S. 1715
 1) SHR 831.100.
-2) SHR 173.521.
 3) Amtsblatt 1998, S. 1715.
 4) Fassung gemäss G vom 15. Dezember 2003, in Kraft getreten am 1. Januar
 2004 (Amtsblatt 2003, S. 1804, 2004, S. 594).
 5) Aufgehoben durch G vom 20. Dezember 2004, in Kraft getreten am 1. April
 2005 (Amtsblatt 2004, S. 1917, 2005 S. 478).
+6) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 395, S. 848).
