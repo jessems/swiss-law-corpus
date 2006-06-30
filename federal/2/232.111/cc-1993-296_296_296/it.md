@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/296_296_296"
 title: "Ordinanza del 23 dicembre 1992 sulla protezione dei marchi e delle indicazioni di provenienza (OPM)"
 short: "OPM"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20050101-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/296_296_296/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-296_296_296-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione dei marchi
 232.111
 
 (OPM)
-del 23 dicembre 1992 (Stato 21 dicembre 2004)
+del 23 dicembre 1992 (Stato 20 giugno 2006)
 
 Il Consiglio federale svizzero,
 visti gli articoli 38 capoversi 2 e 3, 39 capoverso 5, 51 e 73 della legge federale
@@ -133,7 +133,7 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2
 (RU 2002 1119).
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002
 (RU 2002 1119).
-Nuovo testo giusta il n. I dell'O del 3 dic. 2004 (RU 2004 5019).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5019).
 [RU 1995 5174, 1997 773]. Vedi ora il Reg. del 28 apr. 1997 sulle tasse dell’Istituto
 federale della proprietà intellettuale (RS 232.148).
 
@@ -290,7 +290,7 @@ l’articolo 7 capoverso 2 LPM.
 Introdotta dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
 Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° lug. 2002
 (RU 2002 1119).
-Nuovo testo giusta il n. I dell'O del 3 dic. 2004 (RU 2004 5019).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5019).
 RS 0.232.112.7/.9
 Introdotto dal n. I dell’O del 22 gen. 1997, in vigore dal 1° mag. 1997 (RU 1997 865).
 RS 0.232.01/.04
@@ -812,11 +812,9 @@ Art. 38
 
 Informazioni su domande di registrazione
 
-1 Dietro
+1 L’Istituto dà informazioni a terzi sulle domande di registrazione, comprese le
 
-pagamento di un emolumento, l’Istituto dà informazioni a terzi sulle
-domande di registrazione pendenti.49
-
+domande ritirate o respinte. L’Istituto può percepire un emolumento.49
 2 Queste informazioni sono limitate alle indicazioni che successivamente sono pub-
 
 blicate in caso di registrazione del marchio.
@@ -870,8 +868,8 @@ f.
 
 i prodotti e i servizi per i quali il marchio è rivendicato, nell’ordine e con
 l’indicazione delle classi secondo la classificazione di Nizza51;
-
-Nuovo testo giusta il n. I dell’O del 3 dic. 204 (RU 2004 5019).
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 24 mag. 2006 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.31).
 Introdotto dal n. I dell’O del 22 gen. 1997 (RU 1997 865). Abrogato dal n. I dell’O del
 3 dic. 2004 (RU 2004 5019).
 RS 0.232.112.7/.9
