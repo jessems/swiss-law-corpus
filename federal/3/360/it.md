@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
 title: "Legge federale del 7 ottobre 1994 sugli Uffici centrali di polizia giudiziaria della Confederazione e i centri comuni di cooperazione di polizia e doganale con altri Stati (LUC)"
 short: "LUC"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20040401-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/875_875_875/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-875_875_875-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 360
 
 (LUC)1
-del 7 ottobre 1994 (Stato 22 luglio 2003)
+del 7 ottobre 1994 (Stato 20 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 64bis e 85 numero 7 della Costituzione federale2;3
@@ -263,7 +263,7 @@ Compiti
 autorità della Confederazione e dei Cantoni nonché di altri Stati nella prevenzione e
 nella lotta contro il traffico illegale di stupefacenti.
 2 Può essere incaricato di raccogliere le prove nell’ambito dei procedimenti d’assistenza giudiziaria conformemente alle disposizioni della legge federale del 15 giugno 193412 sulla procedura penale.
-3 ... 13
+3 ...13
 
 Art. 10
 
@@ -293,8 +293,9 @@ Nuovo testo giusta il n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuo
 procedurali della Confederazione nei settori della criminalità organizzata e della
 criminalità economica), in vigore dal 1° gen. 2002 (RU 2001 3071 3076; FF 1998 1095).
 RS 312.0
-Abrogato dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze procedurali della Confederazione nei settori della criminalità organizzata e della criminalità
-economica) (RU 2001 3071; FF 1998 1095).
+Abrogato dal n. II 2 del DF del 22 dic. 1999 (sull’istituzione di nuove competenze
+procedurali della Confederazione nei settori della criminalità organizzata e della
+criminalità economica) (RU 2001 3071; FF 1998 1095).
 RS 812.121
 
 Uffici centrali di polizia giudiziaria della Confederazione
@@ -372,17 +373,20 @@ Coordinamento e prestazioni di servizio della polizia
 
 puta dell’interessato, quest’ultimo dev’esserne informato successivamente, a condizione che interessi importanti connessi alla procedura penale non vi si oppongano o
 la comunicazione non comporti un volume eccessivo di lavoro.
-2 Ogni interessato può esigere dall’incaricato federale della protezione dei dati17 che
-egli verifichi se un ufficio centrale stia trattando, in maniera legale, dati a lui relativi.
-L’incaricato federale della protezione dei dati comunica al richiedente, con una
-risposta standard, che non è stato trattato illegalmente alcun dato a lui relativo oppure che, in caso di eventuali errori nel trattamento dei dati, ha inviato all’Ufficio
-centrale una raccomandazione affinché detti errori vengano corretti.
+2 Ogni interessato può esigere dall’incaricato federale della protezione dei dati e
+
+della trasparenza che egli verifichi se un ufficio centrale stia trattando, in maniera
+legale, dati a lui relativi. L’incaricato federale della protezione dei dati e della trasparenza comunica al richiedente, con una risposta standard, che non è stato trattato
+illegalmente alcun dato a lui relativo oppure che, in caso di eventuali errori nel
+trattamento dei dati, ha inviato all’Ufficio centrale una raccomandazione affinché
+detti errori vengano corretti.17
 3 Contro detta comunicazione non può essere utilizzato alcun rimedio giuridico.
 
 Tuttavia, l’interessato può esigere che la Commissione federale della protezione dei
-dati verifichi la comunicazione dell’incaricato federale della protezione dei dati o
-l’esecuzione della raccomandazione da lui inviata. La Commissione federale della
-protezione dei dati comunica all’interessato, con una risposta standard, che la verifica è avvenuta conformemente al senso della richiesta.
+dati e della trasparenza verifichi la comunicazione dell’incaricato federale della
+protezione dei dati e della trasparenza o l’esecuzione della raccomandazione da lui
+inviata. La Commissione federale della protezione dei dati e della trasparenza
+comunica all’interessato, con una risposta standard, che la verifica è avvenuta conformemente al senso della richiesta.18
 4 Le persone registrate che hanno inoltrato una domanda d’informazione ricevono le
 informazioni richieste non appena gli interessi del procedimento penale non esigono
 più il rispetto del segreto, al più tardi allo spirare dell’obbligo di conservare i documenti, conformemente alla legge sulla protezione dei dati, purché tale operazione
@@ -394,6 +398,12 @@ Art. 15
 Disposizioni d’esecuzione
 
 Il Consiglio federale disciplina mediante ordinanza:
+
+17
+18
+
+6
+
 a.
 
 le modalità del trattamento dei dati da parte degli uffici centrali nonché il
@@ -408,19 +418,32 @@ c.
 
 la durata dell’archiviazione dei dati, il controllo e le modalità della protezione dei dati.
 
+Nuovo testo giusta il n. 5 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.3).
+Nuovo testo giusta il n. 5 dell’all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.3).
+
+Uffici centrali di polizia giudiziaria della Confederazione
+
 Art. 16
+
+360
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 15 marzo 199518
-17
-18
+Data dell’entrata in vigore: 15 marzo 199519
 
-6
+19
 
-L’espressione «incaricato federale della protezione dei dati» designa il servizio ufficiale ai
-sensi degli articoli 26 segg. della LF del 19 giu. 1992 sulla protezione dei dati (RS 235.1).
 DCF del 22 feb. 1995 (RU 1995 880)
+
+7
+
+360
+
+8
+
+Coordinamento e prestazioni di servizio della polizia
