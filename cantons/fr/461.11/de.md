@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "461.11"
 title: "Ausführungsreglement zur Bundesgesetzgebung über die Förderung von Turnen und Sport in den Schulen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/21194/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/21196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4838"
 format: "pdf"
 ---
@@ -100,6 +100,7 @@ Turnen und Sport in den Schulen – R
 Der kantonale Inspektor nimmt an den Sitzungen der kantonalen
 Sportkommission und der kantonalen Kommission für Schulbauten als
 Mitglied teil.
+
 II. Obligatorischer Turnunterricht
 Art. 6
 Sporthalbtage oder Sporttage
@@ -199,39 +200,9 @@ Fortbildungskurse
 Fortbildungskurse vor.
 2 Diese Kurse werden grundsätzlich von der freiburgischen Vereinigung
 für Turn- und Sportunterricht organisiert.
-IV. Sportanlagen und Beitragsleistung
-Art. 15
-
-Sportanlagen
-a) Der Gemeinden
-1 Die Gemeinden stellen den Schulen die für den Turnunterricht
-notwendigen Einrichtungen und das Material zur Verfügung gemäss einer
-Liste, die vom kantonalen Inspektor erstellt wird.
-2 Ausserhalb der Benützung durch die Schulen müssen die Gemeinden den
-Sportverbänden die Erlaubnis erteilen, die Anlagen, deren Bau
-subventioniert wurde, zur Verfügung zu stellen.
-Art. 16
-b) Des Kantons
-Dem Staat obliegt die Schaffung, Entwicklung und Einrichtung der
-notwendigen Anlagen für die kantonalen Schulen.
-Art. 17
-c) Koordination
-1 Die Direktion koordiniert die Schaffung, Einrichtung und Benützung der
-Schulsportanlagen des Kantons und der Gemeinden. Jedes Bau- und
-Einrichtungsprojekt untersteht ihrer Genehmigung.
-2 Die Kommission für Schulbauten ist Prüfungs- und Begutachtungsorgan
-für alle diesbezüglichen Gesuche.
-
-5
-
-Turnen und Sport in den Schulen – R
-
-461.11
-
-Art. 18
-Kantonale Beitragsleistungen
-Der Bau und die Ausstattung der in Artikel 15 erwähnten Anlagen sind
-nach den für die Schulbauten geltenden Bestimmungen beitragsberechtigt.
+IV. Schlussbestimmung
+Art. 15–18
+…
 Art. 19
 Inkrafttreten
 Das vorliegende Reglement tritt bei seiner Veröffentlichung in Kraft. Es ist
@@ -239,4 +210,4 @@ im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
 aufzunehmen und im Sonderdruck herauszugeben. 1)
 1) Veröffentlichung im Amtsblatt vom 8.11.1974.
 
-6
+5
