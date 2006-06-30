@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "750.1"
 title: "Gesetz über die öffentlichen Sachen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/23433/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/23435/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5327"
 format: "pdf"
 ---
@@ -241,6 +241,11 @@ b) Öffentliche Auflage – c) Einsprache
 2 Das Bewilligungsgesuch unterliegt einer beschränkten Auflage; die
 Betroffenen werden davon durch eingeschriebenen Brief in Kenntnis
 gesetzt.
+2bis Das Gesuch um Bewilligung eines gesteigerten Gemeingebrauchs im
+Zusammenhang mit der Einrichtung und dem dauerhaften Betrieb einer
+Terrasse einer öffentlichen Gaststätte wird öffentlich aufgelegt. Die
+Bewilligung wird alljährlich ohne neues Auflageverfahren erneuert, sofern
+die Betriebsbedingungen nicht geändert werden.
 3 Das Gesuch liegt auf der Gemeindeverwaltung während 10 Tagen auf.
 4 Innert dieser Frist kann jeder Betroffene bei der betreffenden
 Gemeindeverwaltung schriftlich und begründet Einsprache erheben.
@@ -265,21 +270,18 @@ Art. 25
 bb) Gemeinschaftlicher Gebrauch
 Die Behörde kann den gemeinschaftlichen Gebrauch der öffentlichen
 Sachen vorschreiben.
-Art. 26
-cc) Im Falle von Einsprachen
-1 Die Behörde entscheidet gleichzeitig über Gesuch und Einsprache.
-
 6
 
 Öffentliche Sachen – G
 
 750.1
 
-2
-
-Sie kann das Verfahren einstellen, bis über geltend gemachte
+Art. 26
+cc) Im Falle von Einsprachen
+1 Die Behörde entscheidet gleichzeitig über Gesuch und Einsprache.
+2 Sie kann das Verfahren einstellen, bis über geltend gemachte
 privatrechtliche Ansprüche entschieden ist.
-3 …
+3…
 B. Rechte und Pflichten des Berechtigten
 Art. 27
 
@@ -313,8 +315,6 @@ Art. 31
 d) Gebühren und Abgaben
 1 Der Konzessionsakt legt die vom Konzessionsnehmer geschuldete
 Abgabe fest.
-2 Der Bewilligungsberechtigte schuldet eine Benützungsgebühr gemäss
-Tarif. Diese Gebühr kann periodisch sein.
 
 7
 
@@ -322,14 +322,21 @@ Tarif. Diese Gebühr kann periodisch sein.
 
 750.1
 
+2
+
+Der Bewilligungsberechtigte schuldet eine Benützungsgebühr gemäss
+Tarif. Diese Gebühr kann periodisch sein.
 Art. 32
 II. Beitragsleistung an öffentliche Arbeiten
 Das Gemeinwesen kann den Berechtigten anhalten, sich an den Arbeiten,
 die es zum Schutz, zur Verbesserung oder zum Unterhalt vornimmt, nach
 Massgabe des ihm daraus erwachsenden Vorteils zu beteiligen.
 Art. 33
+
 III. Verantwortlichkeit
+
 1 Die Verantwortlichkeit des Berechtigten und der zuständigen Behörde
+
 unter sich und gegenüber Dritten ist durch Bundesrecht geregelt.
 2 Der Berechtigte kann zu jeder Zeit angehalten werden, Sicherheiten zu
 leisten.
@@ -351,11 +358,20 @@ V. Dauer und Erneuerung
 werden.
 2 Die Dauer der Bewilligung ist unbestimmt; sie kann bei ihrer Erteilung
 festgelegt werden.
+
 Art. 36
 2. Erneuerung
-1 Die Erneuerung einer Konzession erfolgt in gleicher Weise wie die
+Die Erneuerung einer Konzession erfolgt in gleicher Weise wie die
 Erteilung einer neuen Konzession.
 2 Die Bewilligung kann bei ihrem Erlöschen erneuert werden.
+1
+
+8
+
+Öffentliche Sachen – G
+
+750.1
+
 Art. 37
 
 VI. Entzug und Enteignung
@@ -364,12 +380,6 @@ a) der Konzession
 Die Konzession kann ohne Entschädigung zurückgezogen werden, wenn
 sich der Konzessionsnehmer nicht an das Gesetz oder an die
 Erteilungsbedingungen hält.
-8
-
-Öffentliche Sachen – G
-
-750.1
-
 Art. 38
 b) der Bewilligung
 Die Bewilligung kann beim Vorliegen stichhaltiger Gründe zu jeder Zeit
@@ -402,6 +412,13 @@ dass er am Ausgang des Grundstückes das nicht benützte Wasser wieder
 seinem natürlichen Lauf zuführt.
 2 Dies kann er, sofern das Gewässer zur Wasserkraftnutzung geeignet ist,
 nur mittels einer Konzession tun.
+
+9
+
+Öffentliche Sachen – G
+
+750.1
+
 Art. 43
 
 b) Räumliche Ausdehnung
@@ -412,15 +429,7 @@ benachbarten Grundstücke.
 2 Die benachbarten Grundstücke sind nicht verpflichtet, die Wasser
 aufzunehmen, die der höher gelegene Eigentümer dem Gewässer
 entnimmt.
-
-9
-
-Öffentliche Sachen – G
-
-750.1
-
 3 Der Eigentümer des berechtigten Grundstückes darf keinerlei Einrichtung
-
 errichten, die die Richtung des Wasserlaufs ändert, um die Bewässerung
 auf die gegenüber- oder tieferliegenden Grundstücke auszudehnen.
 Art. 44
@@ -448,6 +457,13 @@ solidarisch.
 2 Der Berechtigte hat auf den Grundstücken der beiden Ufer ein
 Begehungsrecht, soweit es für den Unterhalt und die Reinigung sowie für
 die zeitweilige Ablage der Behältnisse und der Abfälle notwendig ist.
+
+10
+
+Öffentliche Sachen – G
+
+750.1
+
 Art. 48
 
 4. Beziehungen zwischen den Beteiligten
@@ -461,13 +477,6 @@ Art. 49
 b) Hydraulische Einrichtungen und Bewässerung
 Wer durch eine hydraulische Einrichtung an der Bewässerung seines
 anstossenden Grundstückes gehindert wird, kann nur dann Einsprache
-
-10
-
-Öffentliche Sachen – G
-
-750.1
-
 erheben, wenn der Eigentümer der Einrichtung weitergeht, als das Recht,
 das ihm kraft Konzession zusteht.
 Art. 50
@@ -495,6 +504,13 @@ a) Im Allgemeinen
 über Grundwasservorkommen auf fremden Grundstücken vorgenommen
 werden.
 2 Alle Ergebnisse dieser Forschungen sind der Direktion mitzuteilen.
+
+11
+
+Öffentliche Sachen – G
+
+750.1
+
 Art. 53
 b) Zutritt auf fremden Boden
 1 Die Einwilligung der Betroffenen (Eigentümer, Nutzniesser, Pächter,
@@ -508,13 +524,6 @@ Entschädigung durch den Enteignungsrichter festgesetzt.
 Art. 54
 3. Kontrolle
 Die Direktion kann jederzeit Inspektionen und Kontrollen vornehmen.
-
-11
-
-Öffentliche Sachen – G
-
-750.1
-
 Art. 55
 IV. Ausnützung der Wasserkraft
 1 Das Recht der Nutzung der Wasserkraft zur Erzeugung von Energie
@@ -537,7 +546,14 @@ I. Rechtsmittel
 1 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar.
-2 …
+2…
+
+12
+
+Öffentliche Sachen – G
+
+750.1
+
 Art. 59
 2. Streitigkeiten
 1 Streitigkeiten über die Zugehörigkeit zu den öffentlichen Sachen oder
@@ -561,16 +577,7 @@ dessen
 Ausführungsbestimmungen zuwider handelt, wird mit einer Busse von 10
 bis 10 000 Franken bestraft.
 2 Anstifter und Hehler sind ebenfalls strafbar.
-
-12
-
-Öffentliche Sachen – G
-
-750.1
-
-3 Wurde die Widerhandlung durch eine juristische Person, eine Kollektiv-
-
-oder Kommanditgesellschaft begangen, so wird die Busse über jene
+3 Wurde die Widerhandlung durch eine juristische Person, eine Kollektivoder Kommanditgesellschaft begangen, so wird die Busse über jene
 Personen verhängt, die in ihrem Namen gehandelt haben.
 4 Alle anderen Bestimmungen sowohl des Bundes- wie des kantonalen
 Rechtes bleiben vorbehalten.
@@ -593,6 +600,13 @@ Art. 63
 Die bestehenden Konzessionen, deren Dauer im Erteilungsakt nicht
 festgelegt wurde, erlöschen 80 Jahre nach ihrer Erteilung, frühestens aber
 am 31. Dezember 1986.
+
+13
+
+Öffentliche Sachen – G
+
+750.1
+
 Art. 64
 II. Bestehende Bewilligungen
 Dieses Gesetz ist auf die bestehenden Bewilligungen sofort ab Inkrafttreten
@@ -607,13 +621,6 @@ Art. 66
 Inkraftsetzung
 Der Staatsrat wird mit der Ausführung dieses Gesetzes beauftragt und
 bestimmt das Datum seines Inkrafttretens. 1)
-
-13
-
-Öffentliche Sachen – G
-
-750.1
-
 1) Datum des Inkrafttretens: 21. März 1972 (StRB 21.3.1972).
 
 14
