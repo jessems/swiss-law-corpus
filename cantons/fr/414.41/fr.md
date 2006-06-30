@@ -1,0 +1,540 @@
+---
+jurisdiction: "FR"
+number: "414.41"
+title: "Reglement über die Beiträge an Kindergarten-, Primar- und Orientierungsschulbauten"
+lang: "fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/29670/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/6216"
+format: "pdf"
+---
+
+414.41
+Règlement
+du 4 juillet 2006
+
+sur les subventions pour les constructions d’écoles
+enfantines, primaires et du cycle d’orientation
+
+Le Conseil d’Etat du canton de Fribourg
+Vu la loi du 11 octobre 2005 relative aux subventions pour les
+constructions d’écoles enfantines, primaires et du cycle d’orientation ;
+Sur la proposition de la Direction de l’instruction publique, de la culture et
+du sport,
+
+Arrête :
+CHAPITRE PREMIER
+Organes d’application
+1. Service des ressources
+Art. 1
+Principe
+Pour exécuter ses tâches en matière de subventionnement des constructions
+scolaires, la Direction de l’instruction publique, de la culture et du sport
+(ci-après : la Direction) dispose du Service des ressources (ci-après : le
+Service).
+Art. 2
+Attributions
+1 Le Service exerce les attributions suivantes :
+a) il coordonne et planifie l’ensemble des constructions destinées à
+l’enseignement préscolaire, primaire et du cycle d’orientation ;
+b) il examine les projets sous l’angle de la clause du besoin pédagogique
+et de leur nécessité du point de vue des effectifs scolaires ;
+c) il conseille les mandataires des communes ou des districts en matière
+de constructions scolaires ;
+1
+
+Constructions scolaires, subventions – R
+
+414.41
+
+d) il examine et prépare les dossiers de constructions à soumettre à la
+Commission des constructions scolaires ;
+e) il traite les dossiers de subventionnement en relation avec la Direction
+et les communes ou associations de communes ;
+f) il effectue toute autre tâche qui lui est attribuée par la Direction ;
+g) il exerce les autres attributions qui lui sont dévolues par le présent
+règlement.
+2 Le Service exerce ses attributions, sous l’angle technique, en
+collaboration avec le Service des bâtiments et, sous l’angle pédagogique,
+avec les autorités scolaires, les directions d’écoles et les services de
+l’enseignement.
+2. Commission des constructions scolaires
+Art. 3
+Composition
+1 La Commission des constructions scolaires (ci-après : la Commission) est
+composée de neuf membres, nommés par le Conseil d’Etat.
+2 Elle comprend :
+a) une personne représentant le Service des ressources, qui la préside ;
+b) une personne représentant les services de l’enseignement ;
+c) une personne représentant le Service du sport ;
+d) une personne représentant le Service des bâtiments ;
+e) une personne représentant le Service des communes ;
+f) une personne représentant le Service des constructions et de
+l’aménagement ;
+g) deux personnes représentant les professionnels de l’urbanisme et de
+l’architecture ;
+h) une personne représentant les communes.
+Art. 4
+Directives
+La Direction émet les directives de nature technique nécessaires à
+l’exécution du présent règlement.
+
+2
+
+Constructions scolaires, subventions – R
+
+414.41
+
+CHAPITRE II
+Procédure relative aux constructions scolaires et conditions d’octroi de
+subventions
+1. Procédure
+Art. 5
+Demande préalable
+Avant d’établir le programme de construction, de choisir le terrain ou de
+prendre toute autre mesure, le maître de l’ouvrage, qui se propose
+d’édifier, de transformer ou de démolir un bâtiment scolaire, a l’obligation
+de consulter le Service, qui lui transmet les informations nécessaires.
+Art. 6
+Elaboration du programme des locaux
+1 Le programme des locaux, dont le besoin est démontré, est élaboré par le
+maître de l’ouvrage à partir des données et prévisions de la statistique
+scolaire établie par la Direction, en tenant compte de critères d’ordre
+pédagogique, fonctionnel et économique.
+2 Le programme doit prévoir un taux optimal d’utilisation des locaux et des
+installations, qui est obtenu notamment par la création d’espaces
+polyvalents et une répartition judicieuse des heures de cours.
+Art. 7
+Approbation
+Le projet définitif est approuvé par la Direction, sur le préavis de la
+Commission. Cette approbation est transmise aux autorités appelées à
+statuer sur la demande de permis de construire.
+Art. 8
+Décompte final
+Pour les travaux qui sont subventionnés, le maître de l’ouvrage présente un
+décompte final, accompagné d’un plan d’étages et de coupes conforme à
+l’exécution. Pour les travaux qui ne sont pas subventionnés sur une base
+forfaitaire, le maître de l’ouvrage doit produire une copie des factures
+acquittées et une récapitulation.
+Art. 9
+Conformité des travaux
+1 Le Service veille à ce que l’exécution des travaux soit conforme aux
+exigences de la législation sur les constructions scolaires.
+2 Tout retard ou toute difficulté majeure dans l’exécution d’une
+construction ou d’une transformation doivent être signalés au Service.
+
+3
+
+Constructions scolaires, subventions – R
+
+414.41
+
+Art. 10
+Choix du terrain
+1 Lors du choix du terrain destiné à l’édification d’un bâtiment, il est
+notamment tenu compte :
+a) des prescriptions en matière de constructions et d’aménagement du
+territoire ;
+b) des règlements communaux ;
+c) des groupements scolaires éventuels ;
+d) du site, de l’environnement, de l’orientation et de la configuration des
+lieux ;
+e) de l’extension possible ;
+f) de l’organisation des transports scolaires nécessaires.
+2 Dans le choix du terrain, les distances à parcourir par les élèves et leur
+sécurité doivent en outre être prises en considération.
+Art. 11
+Choix des architectes
+1 Le choix des architectes se fait conformément à la législation sur les
+marchés publics.
+2 Pour les projets importants, le maître de l’ouvrage organise un concours
+d’architecture. Le règlement-programme est transmis pour préavis à la
+Commission, ainsi que le rapport du jury pour information.
+Art. 12
+Commission de bâtisse
+1 Le maître de l’ouvrage institue pour chaque construction ou
+transformation importante une commission de bâtisse représentative, dans
+la mesure du possible, des diverses autorités intéressées.
+2 Le Service peut être représenté au sein des commissions.
+2. Subventions
+Art. 13
+
+Salles de sport des écoles enfantines et primaires
+
+1 Pour la construction d’une salle de sport, les communes ont droit à une
+
+subvention si la salle est mise à la disposition de huit classes au moins, y
+compris les classes enfantines.
+2 Les communes coopèrent sur le plan intercommunal pour la construction
+de salles de sport.
+3 Elles ont droit aux subventions selon le type de salle correspondant au
+nombre de leurs habitants, conformément aux normes suivantes :
+4
+
+Constructions scolaires, subventions – R
+
+414.41
+
+a) une commune ou un ensemble de communes de 1000 à moins de 1500
+habitants : 15 × 26 × 6 ou 7 mètres ;
+b) une commune ou un ensemble de communes de 1500 à moins de 2000
+habitants : 16 × 28 × 7 mètres ;
+c) une commune ou un ensemble de communes de 2000 habitants et plus :
+27 × 30 × 7 mètres ou 22 × 44 × 7 à 9 mètres ou 26 × 46 × 8 à 9
+mètres.
+4 Lorsqu’une commune construit une salle de sport d’un type
+correspondant à un nombre supérieur d’habitants, elle n’a droit qu’à la
+subvention prévue pour le type de salle de sa catégorie. Dans le cas
+inverse, elle a droit à la subvention prévue pour le type de salle construite.
+5 Le Conseil d’Etat détermine de cas en cas le droit à une subvention pour
+la construction de salles de sport supplémentaires dans une commune ou
+un ensemble de communes.
+Art. 14
+Salles de sport des écoles du cycle d’orientation
+Le type de salle de sport donnant droit à une subvention est défini de cas
+en cas en fonction du nombre de classes de l’école du cycle d’orientation
+concernée.
+Art. 15
+Mobilier et équipements didactiques
+La Direction arrête sous forme de directives, qui sont approuvées par le
+Conseil d'Etat, la liste du mobilier et des équipements didactiques
+nécessaires et subventionnables pour les écoles du cycle d’orientation.
+Art. 16
+
+Forfait pour les constructions scolaires neuves de caractère
+définitif
+1 Le forfait applicable pour les salles de classe de tous les degrés est de
+2600 francs par mètre carré (indice du coût de la construction de l’Espace
+Mittelland d’avril 2005).
+2 Le forfait applicable pour les salles spéciales est le suivant :
+Fr./m2
+
+–
+–
+–
+–
+–
+
+salle de sciences (biologie, chimie et physique)
+locaux pour l’enseignement de l’économie familiale
+salle de dessin
+salle et atelier pour activités créatrices
+salle de musique et de chant
+
+3 700.–
+3 200.–
+2 600.–
+2 600.–
+3 200.–
+
+5
+
+Constructions scolaires, subventions – R
+
+414.41
+
+–
+–
+–
+–
+
+2 600.–
+4 200.–
+2 600.–
+2 600.–
+
+salle d’informatique
+salle commune d’accueil et aula
+bibliothèque
+locaux de service
+
+Art. 17
+
+Forfait pour un pavillon de caractère définitif ou de longue
+durée
+a) Définition
+Un pavillon de caractère définitif ou de longue durée doit répondre aux
+exigences suivantes :
+a) les matériaux de construction utilisés doivent avoir fait leurs preuves et
+être de nature à garantir une durée de vie de dix ans au minimum ;
+b) les installations thermiques, acoustiques et phoniques doivent
+correspondre aux exigences spécifiques en la matière ;
+c) l’équipement technique proposé (chauffage, sanitaires, électricité) doit
+être conforme aux exigences spécifiques en la matière ;
+d) le mode de fixation des éléments spécifiques à l’enseignement, tels
+tableau noir, porte-cartes, écran, tableaux d’affichage, doit être résolu
+de manière pleinement satisfaisante ;
+e) les surfaces des locaux doivent être conformes aux dispositions
+réglementaires.
+Art. 18
+b) Montant du forfait
+Le forfait applicable pour un pavillon de caractère définitif ou de longue
+durée est de 1900 francs par mètre carré de surface nette.
+Art. 19
+c) Revente des pavillons
+Si les pavillons dont l’achat a été subventionné sont revendus ou s’ils ne
+sont plus utilisés à des fins scolaires, le montant de la subvention devra
+être rétrocédé. Il sera toutefois déduit, par année d’utilisation, un montant
+correspondant au dixième de la subvention.
+Art. 20
+Forfait pour les salles de sport
+Pour les salles de sport, la subvention est calculée sur les montants
+forfaitaires suivants :
+Montant en francs
+
+Pour une salle de :
+
+6
+
+Constructions scolaires, subventions – R
+
+1 530 000.–
+
+15 × 26 × 6 ou 7 mètres
+
+1 880 000.–
+
+16 × 28 × 7 mètres
+
+2 100 000.–
+
+27 × 30 × 7 mètres
+
+2 470 000.–
+
+22 × 44 × 7 à 9 mètres
+ou 26 × 46 × 8 à 9 mètres
+
+414.41
+
+Art. 21
+
+Conditions pour le subventionnement de la location de locaux
+ou d’une salle de sport à des fins d’utilisation scolaire
+1 La location de locaux ou d’une salle de sport à des fins d’utilisation
+scolaire peut être subventionnée :
+a) lorsqu’une construction est prévue et que l’on doit faire face à une
+augmentation soudaine de l’effectif scolaire ;
+b) lorsque l’on doit faire face à une augmentation temporaire de l’effectif
+scolaire ;
+c) lorsqu’une salle de sport, prévue dans le plan cantonal des salles de
+sport, n’est pas encore réalisée.
+2 Les locaux ou la salle de sport loués doivent correspondre aux normes du
+présent règlement.
+Art. 22
+
+Calcul de la subvention de la location de locaux ou d’une salle
+de sport
+Le montant de la subvention pour la location de locaux ou d’une salle de
+sport à des fins d’utilisation scolaire est calculé sur la base du prix de
+location, charges non comprises, jusqu’à concurrence d’un montant
+maximal de 12 600 francs par salle de classe et par an et compte tenu de
+l’indice de la capacité financière de la commune requérante.
+Art. 23
+Adaptation des forfaits
+Les forfaits, calculés sur la base de l'indice du coût de construction de
+l’Espace Mittelland pour les immeubles administratifs d’avril 2005 (113,1
+pts), peuvent être adaptés périodiquement, à la condition que la variation
+de cet indice atteigne au moins 10 points.
+
+7
+
+Constructions scolaires, subventions – R
+
+414.41
+
+CHAPITRE III
+Programme des locaux subventionnés
+Art. 24
+Généralités
+1 Le maître d’œuvre doit planifier les locaux destinés à l’enseignement en
+tenant compte de l’évolution des effectifs, de l’organisation de
+l’enseignement, de l’implantation géographique et d’une distribution
+judicieuse des espaces dans les bâtiments.
+2 Les salles de classe, en particulier dans les écoles enfantines et primaires,
+doivent permettre des enseignements et des activités diversifiés,
+individuels ou en groupe.
+Art. 25
+
+Programme des locaux subventionnés
+a) Principe
+En cas de construction neuve, le maître d’œuvre doit respecter le
+programme des locaux avec les normes minimales prévues par le présent
+règlement. Des dérogations peuvent être admises pour des transformations.
+Art. 26
+b) Description
+1 Pour les écoles enfantines, la surface subventionnable d’une salle de
+classe est de 96 m2.
+2 Pour les écoles primaires, les surfaces subventionnables sont les
+suivantes :
+a) Salle de classe
+Surface d’une salle : 81 m2.
+Lorsqu’un bâtiment scolaire comprend plus de six salles de classe, la
+surface des salles de classe peut être modulée mais doit atteindre en
+moyenne au minimum la norme ci-dessus.
+b) Activités créatrices
+Salles pour activités créatrices par groupe de six classes dans un
+bâtiment scolaire ou par groupe de trois classes dans un cercle
+scolaire :
+– 2 salles d’activités créatrices de 60 m2 ;
+– 1 local de rangement par salle de 21 m2.
+c) Salles d’appui
+
+8
+
+Constructions scolaires, subventions – R
+
+414.41
+
+Deux salles destinées aux appuis pédagogiques et aux services
+auxiliaires de 21 m2 par groupe de six classes par bâtiment, mais au
+minimum une salle par bâtiment.
+d) Salle des maîtres
+Pour un bâtiment comprenant six classes primaires : une salle des
+maîtres de 30 m2.
+e) Economat (matériel scolaire)
+Par bâtiment scolaire : 12 m2 pour deux classes, plus 3 m2 par classe
+supplémentaire.
+f) Bibliothèque
+Dans un bâtiment scolaire comprenant au moins six classes, une
+bibliothèque à usage scolaire de 36 m2 peut être prévue. La surface
+peut être augmentée de 6 m2 par classe supplémentaire mais ne peut
+toutefois pas être supérieure à 120 m2.
+g) Salle commune d’accueil
+Les complexes scolaires primaires peuvent être dotés, selon les besoins
+et compte tenu des effectifs, de l’organisation du cercle scolaire et du
+contexte local, d’une salle commune d’accueil des élèves, pouvant
+servir également de réfectoire ou d’aula. Dans ce cas, la salle doit
+permettre d’accueillir la moitié de l’effectif, à raison de 1,2 m2 par
+personne.
+3 Pour les écoles du cycle d’orientation, les surfaces subventionnables sont
+les suivantes :
+a) Salle de classe
+Dans les cycles d’orientation, la moyenne des surfaces de classe doit
+être de 78 m2.
+b) Salles spéciales
+1. Sciences (biologie, chimie et physique) par groupe jusqu’à treize
+classes :
+– 1 salle de 90 m2 équipée d’un laboratoire ;
+– le local de rangement et de préparation de 36 m2 peut servir à 2
+salles. Pour les salles supplémentaires, une surface
+complémentaire de 18 m2 est suffisante.
+2. Dessin par série de vingt classes :
+– 1 salle de 90 m2 et 1 local de rangement de 36 m2.
+3. Economie familiale, 150 m2 par série de treize classes :
+
+9
+
+Constructions scolaires, subventions – R
+
+c)
+
+d)
+
+e)
+f)
+
+g)
+
+414.41
+
+– 1 cuisine ;
+– 1 local de cours ;
+– 1 économat.
+4. Musique et chant par série de trente classes :
+– 1 salle de 90 m2.
+5. Informatique par série de trente unités d’enseignement :
+– 2 salles de 90 m2.
+6. Salle d’activités créatrices par série de treize classes :
+– 1 salle de 60 m2 et 1 local de rangement de 21 m2.
+7. Atelier d’activités créatrices, 150 m2 par série de treize classes :
+– 1 salle ;
+– 1 local de rangement.
+Aula
+Les bâtiments destinés à l’enseignement peuvent être dotés d’une aula
+permettant d’accueillir la moitié de l’effectif total des élèves de
+l’établissement, à raison de 1,2 m2 par personne.
+Bibliothèque
+Les bâtiments du cycle d’orientation sont dotés d’une bibliothèque de
+90 m2 jusqu’à 500 élèves. Cette surface peut être augmentée de 10 m2
+par tranche de 100 élèves supplémentaires.
+Locaux de consultation pour l’orientation scolaire et professionnelle
+Les bâtiments du cycle d’orientation sont dotés d’un bureau de 20 m2.
+Centre d’information professionnelle
+Le centre d’information professionnelle doit disposer d’une surface de
+60 m2.
+Locaux de service
+Les complexes peuvent comprendre, selon les besoins et compte tenu
+des effectifs et du contexte régional, les locaux de service suivants :
+1. administration, direction, secrétariat, parloir ;
+2. réfectoire ;
+3. loge et atelier pour le concierge ;
+4. locaux de nettoyage ;
+5. infirmerie.
+
+10
+
+Constructions scolaires, subventions – R
+
+414.41
+
+Art. 27
+Salles de sport
+1 Les normes édictées par l’Ecole fédérale de sport de Macolin concernant
+les dimensions et les installations des salles de sport et autres installations
+sportives sont les dispositions de référence.
+2 Elles sont complétées par les directives cantonales.
+3 Lorsque les dimensions du complexe scolaire ou d’une école du degré
+secondaire supérieur exigent deux ou plusieurs salles de sport, il est
+souhaitable que soit construite une grande salle divisible en deux ou trois.
+Art. 28
+
+Aménagements extérieurs
+a) Zones
+1 Pour l’école du cycle d’orientation, les aménagements extérieurs sont
+conçus en plusieurs espaces distincts de par leur affectation :
+a) un espace de détente avec préau couvert ;
+b) un espace d’accès pour piétons ;
+c) un espace de circulation pour véhicules avec places de stationnement
+pour les automobiles ;
+d) un espace de terrains et d’installations de sport en plein air.
+2 Pour l’école primaire, les mêmes normes sont recommandées.
+Art. 29
+b) Installations de sport extérieures
+Pour les écoles du cycle d’orientation, les installations de sport extérieures
+comprennent si possible :
+a) un terrain de jeu engazonné, permettant aussi la pratique de
+l’athlétisme léger ;
+b) une place sèche ;
+c) une piste de course comprenant au minimum deux couloirs ;
+d) un emplacement de saut en longueur.
+CHAPITRE IV
+Dispositions finales
+Art. 30
+Modification
+Le règlement du 10 septembre 1974 d’application de la législation fédérale
+encourageant l’éducation physique et les sports dans les écoles (RSF
+461.11) est modifié comme il suit :
+11
+
+Constructions scolaires, subventions – R
+
+414.41
+
+…
+Art. 31
+Droit transitoire
+Les personnes nommées pour la période administrative 2004–2007 au sein
+de la Commission des constructions scolaires sont maintenues dans leur
+fonction au sein de la Commission jusqu’à la fin de la période
+administrative en cours.
+Art. 32
+Abrogation
+Le règlement du 10 novembre 1997 concernant les constructions destinées
+à l’enseignement primaire et secondaire (RSF 414.11) est abrogé.
+Art. 33
+Entrée en vigueur
+Le présent règlement entre en vigueur avec effet rétroactif au 1er juillet
+2006.
+
+12
