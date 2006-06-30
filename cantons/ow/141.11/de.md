@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.11"
 title: "Personalverordnung"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/68858/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/68860/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13452"
 format: "pdf"
 ---
@@ -24,9 +24,10 @@ Geltungsbereich
 
 1
 
-Diese Verordnung regelt in Ergänzung des Staatsverwaltungsgesetzes
-das öffentlich-rechtliche Dienstverhältnis der Angestellten der Staatsverwaltung.
+Diese Verordnung regelt in Ergänzung des Staatsverwaltungsgesetzes das
+öffentlich-rechtliche Dienstverhältnis der Angestellten der Staatsverwaltung.
 2
+
 Die Vorschriften dieser Verordnung gelten auch für das Personal des
 Kantonsspitals und die Leitung der kantonalen Ausgleichskasse, soweit die
 Gesetzgebung oder die Anstellungsverträge keine abweichenden
@@ -75,12 +76,12 @@ a. die Vorbereitung und der rechtsgleiche Vollzug der personalrechtlichen
 Erlasse,
 b. die Beurteilung allgemeiner und individueller Personalfragen,
 c. die Bearbeitung grundsätzlicher Fragen zur Führung und Organisation,
+d. die Aus-, Fort- und Weiterbildung,
 
 Personalverordnung
 
 141.11
 
-d. die Aus-, Fort- und Weiterbildung,
 e. die Förderung der beruflichen Chancengleichheit von Frau und Mann in
 der kantonalen Verwaltung.
 3
@@ -88,16 +89,19 @@ der kantonalen Verwaltung.
 Das Personalamt arbeitet mit den führungsverantwortlichen Linienstellen
 unmittelbar zusammen. Es kann zu allen Personal- und Organisationsentscheiden Stellung nehmen.
 4
-
 Die Vorgesetzten haben wichtige Personalentscheide, wie Anstellung,
 Umgestaltung des Dienstverhältnisses, Laufbahngestaltung oder Entlassung, frühzeitig mit dem Personalamt abzusprechen. Ist das Personalamt
-nicht einverstanden, so erstattet es einen Mitbericht an die Departementsvorsteherin oder den Departementsvorsteher, die in diesen Fällen entscheiden. Treffen sie Entscheide, welche die personalpolitischen Grundsätze des Regierungsrates verletzen, so informiert das Personalamt den
-Regierungsrat.
+nicht einverstanden, so erstattet es einen Mitbericht an die Departementsvorsteherin oder den Departementsvorsteher, die in diesen Fällen
+entscheiden. Treffen sie Entscheide, welche die personalpolitischen
+Grundsätze des Regierungsrates verletzen, so informiert das Personalamt
+den Regierungsrat.
+
 Art. 6
 
 Personalkommission
 
 1
+
 Die Personalkommission besteht aus fünf Mitgliedern. Das für das
 Personalwesen zuständige Mitglied des Regierungsrates führt den Vorsitz.
 Die Arbeitgeber- und die Arbeitnehmerseite ist mit je zwei Mitgliedern
@@ -105,18 +109,19 @@ vertreten, wovon je mit einer Frau und einem Mann. Beide Seiten
 bezeichnen je ein Ersatzmitglied. Der Personalleiter oder die Personalleiterin
 nimmt an den Sitzungen mit beratender Stimme teil.
 2
+
 Die Vertreterinnen und Vertreter der Arbeitgeberseite werden vom
 Regierungsrat, jene der Arbeitnehmerseite von den Personalverbänden
 bestimmt.
 3
-
 Die Personalkommission berät den Regierungsrat in grundsätzlichen
 Personalfragen. Sie erarbeitet zuhanden des Regierungsrates die Vorlagen
 zu allgemeinverbindlichen Personalerlassen und nimmt zu grundlegenden
 Entscheiden Stellung, die das Personal betreffen.
 4
-Die Personalkommission entscheidet erstinstanzlich über Beschwerden
-zur Stellenbewertung.
+
+Die Personalkommission entscheidet erstinstanzlich über Beschwerden zur
+Stellenbewertung.
 5
 
 Der Regierungsrat oder die Kommission kann die Erfüllung einzelner
@@ -132,27 +137,27 @@ Art. 7
 Stellenbildung
 
 1
+
 Der Regierungsrat entscheidet im Rahmen des Stellenplanes über die
 Bildung und Aufhebung von Stellen. Er kann diese Befugnis, insbesondere
 im Rahmen neuer Verwaltungsführung, ganz oder teilweise den
 Departementen oder Ämtern übertragen.
 2
-
 Ziele, Aufgaben und Befugnisse der Stellen werden durch die
 Gesetzgebung, Leistungsaufträge oder Arbeitsprogramme vorgegeben. Sie
 werden in der Regel je Stelle schriftlich festgehalten.
 3
+
 Bei der Bildung, Neugestaltung oder Wiederbesetzung von Stellen ist die
 Notwendigkeit der Aufgaben sowie die Zweckmässigkeit der Organisation zu
 prüfen.
-
 Art. 8
+1
 
 Stellenausschreibung
 
-1
-Die Stellen werden durch das Personalamt in der Regel öffentlich und
-zwar in weiblicher und männlicher Form ausgeschrieben.
+Die Stellen werden durch das Personalamt in der Regel öffentlich und zwar
+in weiblicher und männlicher Form ausgeschrieben.
 
 Personalverordnung
 
@@ -250,44 +255,47 @@ Die Vergütung für Bereitschaftsdienst wird vom Regierungsrat festgelegt.
 Erfolgt während des Bereitschaftsdienstes ein Arbeitseinsatz, so gilt diese
 Zeit als Arbeitszeit. Die Zeit für den Arbeitsweg zählt ebenfalls als
 Arbeitszeit.
-Art. 15
+Art. 154
 
 Überstunden
 
 1
 
-Werden Angestellte angewiesen, Überstunden zu leisten, so gelten diese
-mit dem Visum der Vorgesetzten als angeordnete Überstunden.
+Die Angestellten sind verpflichtet Überstunden zu leisten, wenn dies eine
+ausserordentliche Geschäftslast oder dringende Arbeiten erfordern und dies
+den Angestellten zugemutet werden kann.
 2
-
-Wird Ende Monat das bei gleitender Arbeitszeit zulässige ArbeitszeitGuthaben überschritten, so werden die Ursachen mit den Angestellten
-besprochen. Entstand der zusätzliche Arbeitsaufwand, weil wichtige und
-dringliche Dienstpflichten wahrgenommen werden mussten, so gelten diese
-zusätzlichen Arbeitsstunden nachträglich mit dem Visum der Vorgesetzten
-als anerkannte Überstunden.
+Überstunden sind Arbeitsstunden, welche über die vereinbarte Arbeitszeit
+hinaus geleistet werden, wenn die Zeitreserven der gleitenden Arbeitszeit
+ausgeschöpft sind.
 3
 
-Die direkten Vorgesetzten sorgen dafür, dass angeordnete Überstunden
-oder anerkannte Überstunden so bald als möglich durch Freizeit gleicher
-Dauer ausgeglichen werden.
+Überstunden werden nur anerkannt, wenn die Vorgesetzten sie
+ausdrücklich angeordnet oder akzeptiert haben. Die Anordnung von
+Überstunden ausserhalb des Leistungsauftrags bedarf der Zustimmung des
+Regierungsrats.
 4
-
-Konnten angeordnete Überstunden oder anerkannte Überstunden
-während des laufenden Jahres nicht durch Freizeit gleicher Dauer
-ausgeglichen werden, weil dadurch wichtige Dienstleistungen nicht mehr
-hätten angeboten werden können, und ist zudem anzunehmen, dass auch
-im folgenden Jahr keine verantwortbare Möglichkeit zur Kompensation
-besteht, so werden angeordnete Überstunden mit einem Zuschlag von
-25 Prozent und anerkannte Überstunden zum normalen Grundlohn pro
-Stunde entschädigt. Bei einer 42-Stundenwoche entspricht der Grundlohn
-pro Stunde dem 2’184sten Teil des Grundlohnes pro Jahr.
+Werden Überstunden angeordnet, so hat die betroffene Person dies bei der
+Einteilung ihrer Arbeitszeit so zu berücksichtigen, dass das monatlich
+höchstens zulässige Gleitzeitguthaben trotzdem nicht überschritten wird. Ist
+eine solche Kompensation nicht möglich, so ist dies der unmittelbar
+vorgesetzten Person zu melden.
 5
-Für die Auszahlung von Überstunden ist die Einwilligung der
-Departementsvorsteherin oder des Departementsvorstehers notwendig.
+
+Überstunden sind durch Freizeit von gleicher Dauer auszugleichen. Die
+Vorgesetzten schaffen in ihren Bereichen die entsprechenden Voraussetzungen. Der Ausgleich hat innert Jahresfrist zu erfolgen.
 6
 
-Leiterinnen und Leitern von Ämtern oder Abteilungen werden keine
-Überstunden-Entschädigungen ausgerichtet.
+Ist ein Ausgleich durch Freizeit nicht möglich, so werden anerkannte
+Überstunden mit 1/2184 des Jahreslohnes ohne Sozial- und andere Zulagen
+entschädigt:
+a. wenn sie innerhalb des Leistungsauftrags liegen oder
+b. wenn bei Überstunden ausserhalb des Leistungsauftrags die Zustimmung des Regierungsrats nach Absatz 3 vorliegt.
+7
+Leiterinnen und Leiter von Ämtern oder Abteilungen erhalten keine
+Entschädigung für Überstunden. Der Regierungsrat kann im Einzelfall
+Ausnahmen bewilligen.
+
 Art. 16
 
 Nebenbeschäftigung
@@ -377,8 +385,9 @@ Urlaub
 
 1
 
-Bei Urlaub werden Angestellte ohne Veränderung ihres Dienstverhältnisses für beschränkte Zeit ganz oder teilweise von der Pflicht zur
-Arbeitsleistung befreit.
+Bei Urlaub werden Angestellte ohne Veränderung ihres Dienstverhältnisses
+für beschränkte Zeit ganz oder teilweise von der Pflicht zur Arbeitsleistung
+befreit.
 2
 
 Unbezahlter oder bezahlter Urlaub kann bewilligt werden, wenn besondere
@@ -419,7 +428,13 @@ c. der Regierungsrat bei bezahltem Urlaub von mehr als zehn Arbeitstagen.
 Freiwillig bezahlter Urlaub kann mit der Auflage verbunden werden, das
 Dienstverhältnis bis zu drei Jahre fortzusetzen. Wird das Dienstverhältnis auf
 Gesuch hin oder aus eigenem Verschulden vorzeitig aufgelöst, so sind die
-freiwillig erbrachten Leistungen des Arbeitgebers anteilmässig zurückzuzahlen.
+freiwillig
+erbrachten
+Leistungen
+des
+Arbeitgebers
+anteilmässig
+zurückzuzahlen.
 
 VI. Lohn, Prämien und Zulagen
 Art. 21
@@ -620,10 +635,10 @@ Bei Neuanstellungen legt die für die Anstellung zuständige Stelle den Lohn
 in Zusammenarbeit mit dem Personalamt fest.
 2
 
-Bei der Lohnfindung sind insbesondere die persönlichen Fähigkeiten
-sowie die Aus- und Weiterbildung, die in bezug auf die zu erfüllenden
-Aufgaben wichtigen beruflichen und ausserberuflichen Erfahrungen, die
-interne Lohngerechtigkeit sowie der Arbeitsmarkt zu berücksichtigen.
+Bei der Lohnfindung sind insbesondere die persönlichen Fähigkeiten sowie
+die Aus- und Weiterbildung, die in bezug auf die zu erfüllenden Aufgaben
+wichtigen beruflichen und ausserberuflichen Erfahrungen, die interne
+Lohngerechtigkeit sowie der Arbeitsmarkt zu berücksichtigen.
 
 VII. Soziale Sicherheit
 Art. 33
@@ -631,7 +646,7 @@ Art. 33
 Sozialzulagen
 
 1
-Kinderzulagen werden aufgrund der gesetzlichen Grundlagen ausgerichtet4. Verwenden Angestellte die Kinderzulagen nicht für den Unterhalt
+Kinderzulagen werden aufgrund der gesetzlichen Grundlagen ausgerichtet5. Verwenden Angestellte die Kinderzulagen nicht für den Unterhalt
 des Kindes, so kann die für die Anstellung zuständige Stelle nach Absprache
 mit dem Personalamt die Zulage unmittelbar dem Kind, der Obhutsperson
 oder einer Behörde ausrichten.
@@ -648,11 +663,10 @@ kürzen.
 3
 
 Der Anspruch auf Sozialzulagen oder dessen Wegfall ist dem Personalamt
-mitzuteilen. Unberechtigterweise bezogene Sozialzulagen müssen
-zurückbezahlt werden.
+mitzuteilen. Unberechtigterweise bezogene Sozialzulagen müssen zurückbezahlt werden.
 
 Personalverordnung
-Art. 345
+Art. 346
 
 141.11
 
@@ -664,10 +678,11 @@ Die Angestellte hat vom Tag der Niederkunft an Anspruch auf einen
 Mutterschaftsurlaub von 16 Wochen.
 2
 
-Dauerte das Arbeitsverhältnis vor dem Antritt des Urlaubs mindestens
-zwei Jahre, so hat die Angestellte während des gesamten Mutterschaftsurlaubs Anspruch auf 100 Prozent des Grundlohns. Andernfalls besteht
-Anspruch auf die Mutterschaftsentschädigung gemäss dem Bundesgesetz
-über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz)6.
+Dauerte das Arbeitsverhältnis vor dem Antritt des Urlaubs mindestens zwei
+Jahre, so hat die Angestellte während des gesamten Mutterschaftsurlaubs
+Anspruch auf 100 Prozent des Grundlohns. Andernfalls besteht Anspruch
+auf die Mutterschaftsentschädigung gemäss dem Bundesgesetz über den
+Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz)7.
 3
 Die durch die Ausgleichskasse zu entrichtenden
 entschädigungen fallen an den Arbeitgeber.
@@ -686,7 +701,7 @@ Art. 35
 Unfallversicherung
 
 Angestellte sind gegen Betriebsunfall versichert. Beträgt das Arbeitspensum
-mehr als das vom Bundesgesetz über die Unfallversicherung7 pro Woche
+mehr als das vom Bundesgesetz über die Unfallversicherung8 pro Woche
 vorgeschriebene Minimalpensum für die Nichtbetriebsunfallversicherung, so
 sind sie zusätzlich gegen Nichtbetriebsunfall versichert. Die Prämie für die
 obligatorische Versicherung der Nichtbetriebsunfälle tragen die Angestellten.
@@ -749,19 +764,21 @@ Bei Arbeitsverhinderung wegen Dienstleistung bestehen folgende
 Ansprüche auf Lohnfortzahlung:
 a. 50 Prozent des Lohnes für Ledige sowie 80 Prozent des Lohnes für
 Verheiratete und für Ledige mit Unterhalts- oder Unterstützungspflichten
-während der Rekrutenschule als Angehörige der Armee8 oder während
-des ersten Einsatzes im zivilen Ersatzdienst9, sofern die
+während der Rekrutenschule als Angehörige der Armee9 oder während
+des ersten Einsatzes im zivilen Ersatzdienst10, sofern die
 zivildienstpflichtige Person die Rekrutenschule nicht besucht oder nicht
 bestanden hat;
 b. 100 Prozent des Lohnes in den ersten vier Wochen und anschliessend
 50 Prozent des Lohnes für Ledige sowie 80 Prozent des Lohnes für
 Verheiratete und für Ledige mit Unterhalts- oder Unterstützungspflichten
-während den übrigen obligatorischen Ausbildungsdiensten als
-Angehörige der Armee, während den obligatorischen Ausbildungsdiensten des Rotkreuzdienstes10, des Zivilschutzes11, der Feuerwehrkader und Spezialisten12 sowie während weiterer Einsätze im zivilen
-Ersatzdienst.
+während den übrigen obligatorischen Ausbildungsdiensten als Angehörige der Armee, während den obligatorischen Ausbildungsdiensten des
+Rotkreuzdienstes11, des Zivilschutzes12, der Feuerwehrkader und
+Spezialisten13 sowie während weiterer Einsätze im zivilen Ersatzdienst.
 2
-Bei allen übrigen Dienstleistungen, wie Friedensförderungs-, Assistenzoder Aktivdienste13, entscheidet der Regierungsrat über die Lohnfortzahlung.
+
+Bei allen übrigen Dienstleistungen, wie Friedensförderungs-, Assistenzoder Aktivdienste14, entscheidet der Regierungsrat über die Lohnfortzahlung.
 3
+
 Sind Angestellte pro Kalenderjahr während mehr als einem Monat wegen
 Dienstleistung an der Arbeitsleistung verhindert, so werden die Ferien für
 jeden weiteren vollen Monat um einen Zwölftel gekürzt.
@@ -784,11 +801,15 @@ Art. 41
 Beschützende Arbeitsplätze
 
 1
-
-Der Regierungsrat kann zusätzlich zu den bewilligten Stellen
-beschützende Arbeitsplätze für die berufliche Eingliederung und
-Wiedereingliederung anbieten. Massnahmen der beruflichen Eingliederung
-und Wiedereingliederung sind zeitlich befristet.
+Der Regierungsrat kann zusätzlich zu den bewilligten Stellen beschützende
+Arbeitsplätze für die berufliche Eingliederung und Wiedereingliederung
+anbieten.
+Massnahmen
+der
+beruflichen
+Eingliederung
+und
+Wiedereingliederung sind zeitlich befristet.
 2
 
 Beschützende Arbeitsplätze für die Beschäftigung erwerbsbehinderter
@@ -805,21 +826,21 @@ Ergänzendes Recht
 
 Soweit das kantonale Personalrecht einen bestimmten Fall nicht regelt, gilt
 das Schweizerische Obligationenrecht ergänzend.
-
-Personalverordnung
-
 Art. 43
-
-141.11
+1
 
 Übergangsbestimmungen zum Lohn
-
-1
 
 Beim Wechsel zum neuen Lohnsystem wird der bisherige Lohn der
 Angestellten als Berechnungsgrundlage für das neue Lohnsystem
 übernommen.
+
+Personalverordnung
+
+141.11
+
 2
+
 Liegt der bisherige Jahreslohn ausserhalb des Leistungslohnbandes, so
 muss dieser Lohn innerhalb von drei Jahren so angepasst werden, dass er
 als Grundlohn innerhalb des Leistungslohnbandes liegt.
@@ -836,7 +857,7 @@ Art. 44
 
 1
 
-Art. 9 der Zivilstandsverordnung vom 13. November 198714 wird wie folgt
+Art. 9 der Zivilstandsverordnung vom 13. November 198715 wird wie folgt
 geändert:
 Der Regierungsrat stellt einen Zivilstandsinspektor und einen oder mehrere
 Stellvertreter an.
@@ -844,7 +865,7 @@ Stellvertreter an.
 2
 
 Die Vollziehungsverordnung zum Bundesgesetz über Schuldbetreibung
-und Konkurs vom 26. Mai 191315 wird wie folgt geändert:
+und Konkurs vom 26. Mai 191316 wird wie folgt geändert:
 a. Art. 2 Abs. 1
 1
 Die Betreibungsbeamten und ihre Stellvertreter werden vom
@@ -854,56 +875,55 @@ b. Art. 3 Abs. 2
 Der Regierungsrat stellt die Konkursbeamten und ihre Stellvertreter an.
 3
 
-Art. 2 Abs. 1 der Versteigerungsverordnung vom 4. September 198716 wird
+Art. 2 Abs. 1 der Versteigerungsverordnung vom 4. September 198717 wird
 wie folgt geändert:
 1
 Der Regierungsrat stellt den Versteigerungsbeamten und dessen
 Stellvertreter, die für das ganze Kantonsgebiet zuständig sind, an.
 4
 
-Art. 6 Bst. a der Kulturverordnung vom 25. April 198517 wird wie folgt
+Art. 6 Bst. a der Kulturverordnung vom 25. April 198518 wird wie folgt
 geändert:
 Dem Regierungsrat obliegen:
 a. die Wahl der Kulturförderungskommission und ihres Präsidenten, der
 Kulturpflegekommission und ihres Präsidenten sowie die Anstellung der
 Fachberater für die Kulturpflege und des Mitarbeiters der
 Koordinationsstelle.
-
 5
-Art. 7 Abs. 2 der Vollziehungsverordnung zur eidgenössischen Militärorganisation (Militärverordnung) vom 11. Februar 193918 wird wie folgt
+Art. 7 Abs. 2 der Vollziehungsverordnung zur eidgenössischen Militärorganisation (Militärverordnung) vom 11. Februar 193919 wird wie folgt
 geändert:
 2
 Für jeden Sektionskreis stellt der Regierungsrat auf unverbindlichen
 Doppelvorschlag des Einwohnergemeinderates einen Sektionschef an.
 6
 
-Art. 3 Abs. 1 der Ausführungsbestimmungen zum Bundesgesetz über
-Mass und Gewicht vom 25. März 197519 wird wie folgt geändert:
+Art. 3 Abs. 1 der Ausführungsbestimmungen zum Bundesgesetz über Mass
+und Gewicht vom 25. März 197520 wird wie folgt geändert:
 1
 Der Regierungsrat stellt einen Eichmeister an, der die Aufgaben der
 kantonalen Eichstätte besorgt.
 7
 
 Art. 2 Abs. 1 der Ausführungsbestimmungen über den Kaminfegerdienst
-vom 10. Februar 197520 wird wie folgt geändert:
+vom 10. Februar 197521 wird wie folgt geändert:
 1
 Der Regierungsrat stellt für jeden Kreis einen verantwortlichen
 Kreiskaminfegermeister an.
-
-Personalverordnung
-
 Art. 45
-
-141.11
 
 Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-a. die Beamtenordnung vom 27. Oktober 197121;
+a. die Beamtenordnung vom 27. Oktober 197122;
 b. die Ausführungsbestimmungen über die Besoldungseinstufung des
-Staatspersonals vom 5. September 198922;
+Staatspersonals vom 5. September 198923;
+
+Personalverordnung
+
+141.11
+
 c. Art. 35a und 35b des Dienstreglements für das Polizeikorps vom 7. März
-198323.
+198324.
 Art. 46
 
 Ausführungsbestimmungen
@@ -929,12 +949,15 @@ Art. 47
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt. 24
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.25
 
 2
+
 Er kann das neue Lohnsystem sowie weitere Regelungen zu den
 Sozialversicherungen gestaffelt bis spätestens 1. Januar 1999 einführen.
 3
+
+Diese Verordnung unterliegt dem fakultativen Referendum.
 
 1
 
@@ -956,16 +979,22 @@ Sozialversicherungen gestaffelt bis spätestens 1. Januar 1999 einführen.
 17
 18
 19
-
-Diese Verordnung unterliegt dem fakultativen Referendum.
+20
+21
+22
+23
+24
+25
 
 LB XXV, 5; geändert durch den Nachtrag zur Spitalverordnung vom 26. Januar 2001,
 in Kraft seit 1. März 2001 (ABl 2001, 123), das Einführungsgesetz zum Bundesgesetz
 über die Alters- und Hinterlassenenversicherung vom 25. Januar 2002, in Kraft
-rückwirkend seit 1. Januar 2002 (ABl 2002, 102), und Nachtrag vom 21. April 2005, in
-Kraft seit 1. Juli 2005 (ABl 2005, 567)
+rückwirkend seit 1. Januar 2002 (ABl 2002, 102), Nachtrag vom 21. April 2005, in Kraft
+seit 1. Juli 2005 (ABl 2005, 567), und Nachtrag vom 5. Mai 2006, in Kraft seit 1. Juli
+2006 (ABl 2006, 683)
 GDB 130.1
 Fassung gemäss Art. 14 Abs. 1 EG zum BG über die Alters- und Hinterlassenenversicherung vom 25. Januar 2002
+Fassung gemäss Nachtrag vom 5. Mai 2006
 Gesetz über Familienzulagen für Arbeitnehmer (GDB 857.1)
 Fassung gemäss Nachtrag vom 21. April 2005
 SR 834.1
@@ -982,17 +1011,6 @@ LB XX, 63
 LB XIX, 176
 LB VII, 296
 LB XV, 181
-
-Personalverordnung
-
-20
-21
-22
-23
-24
-
-141.11
-
 LB XV, 141
 LB XII, 380, XIX, 75, XX, 227, XXI, 119, sowie XXII, 118 und 210
 LB XX, 331, und XXI, 224
