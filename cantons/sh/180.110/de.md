@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.110"
 title: "Dekret über die Besoldung der Richterinnen und Richter"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/71331/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/71333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14121"
 format: "pdf"
 ---
@@ -21,12 +21,12 @@ Obergericht und Kantonsgericht
 1 Die nachstehenden Richterfunktionen werden im Rahmen ihrer Pensen wie folgt besoldet, wobei sich die Angaben auf die jeweilig geltende
 
 Besoldungsordnung für das Staatspersonal beziehen:
-a) Obergericht
+a) Obergericht 4)
 1. Obergerichtspräsidentin oder -präsident
-100 % bis 105 % des Maximums des obersten Lohnbandes
-2. Obergerichtsvizepräsidentin oder -präsident
+100 bis 105 % des Maximums des obersten Lohnbandes
+2. Obergerichtsvizepräsidentin oder -präsident und Oberrichterinnen oder -richter, die einer Kammer vorsitzen
 95 % bis Maximum des obersten Lohnbandes
-3. Oberrichterinnen und -richter
+3. Oberrichterinnen oder -richter
 95 % bis Maximum des zweitobersten Lohnbandes
 b) Kantonsgericht
 1. Kantonsgerichtspräsidentin oder -präsident
@@ -89,3 +89,5 @@ Amtsblatt 2005, S. 1275
 2) Amtsblatt 2005, S. 1275.
 3) Fassung gemäss RRB vom 20. Dezember 2005, in Kraft getreten am 1. Januar
 2006 (Amtsblatt 2005, S. 1777).
+4) Fassung gemäss D vom 20. März 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 849).
