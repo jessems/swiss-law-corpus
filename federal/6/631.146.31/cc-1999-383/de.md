@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Verordnung vom 20. September 1999 über die Zollbegünstigung nach Verwendungszweck (Zollbegünstigungsverordnung, ZBV)"
 short: "ZBV"
 lang: "de"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060601-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Zollbegünstigung nach Verwendungszweck
 (Zollbegünstigungsverordnung, ZBV1)
-vom 20. September 1999 (Stand am 27. Juni 2006)
+vom 20. September 1999 (Stand am 18. Juli 2006)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf den Bundesratsbeschluss vom 21. Juli 19422 betreffend Ermächtigung
@@ -164,8 +164,9 @@ des EFD vom 18. Aug. 2005 (AS 2005 4237), vom 31. Aug. 2005 (AS 2005 4567), vom
 28. Sept. 2005 (AS 2005 4729), vom 31. Okt. 2005 (AS 2005 4955), vom 30. Nov. 2005
 (AS 2005 5733), vom 30. Nov. 2005 (AS 2005 5731), vom 30. Dez. 2005 (AS 2006 75),
 vom 16. Jan. 2006 (AS 2006 217), vom 16. März 2006 (AS 2006 1073), vom
-31. März 2006 (AS 2006 1257), vom 19. April 2006 (AS 2006 1431) sowie vom
-31. Mai 2006 (AS 2006 2405).
+31. März 2006 (AS 2006 1257), vom 19. April 2006 (AS 2006 1431), vom 31. Mai 2006
+(AS 2006 2405), vom 14. Juni 2006 (AS 2006 2407) sowie vom 30. Juni 2006 (AS 2006
+2859).
 SR 632.10 Anhang
 
 631.146.31
@@ -495,7 +496,6 @@ zur Herstellung von
 Stärke
 
 2.—
-–.10
 
 zu Grünschnittzwecken
 
@@ -531,6 +531,9 @@ Nahrungsmitteln mit
 Futtermittelanfall
 
 2.—
+
+–.10
+
 1.85
 —.50
 6.50
@@ -586,9 +589,11 @@ von Pellets, von Getreide
 11 19 – – Hartweizendunst
 zur Teigwarenfabrikation
 11 19 – – Hartweizengriess
-zu technischen Zwecken
+zu technischen
+Zwecken
 11 99 – – andere
-zu technischen Zwecken
+zu technischen
+Zwecken
 13 90 – – von Mais
 zur menschlichen
 Ernährung ohne
@@ -604,26 +609,30 @@ Triticale
 Ernährung ohne
 Futtermittelanfall
 19 19 – – – von Roggen, Mengkorn oder
-zu technischen ZweTriticale
-cken
+zu technischen
+Triticale
+Zwecken
 19 29 – – – von Hafer
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 19 29 – – – von Hafer
-zu technischen Zwecken
+zu technischen
+Zwecken
 19 39 – – – von Reis
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 19 39 – – – von Reis
-zu technischen Zwecken
+zu technischen
+Zwecken
 19 99 – – – von anderem Getreide
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 19 99 – – – von anderem Getreide
-zu technischen Zwecken
+zu technischen
+Zwecken
 
 Zollansatz
 Fr. je 100 kg
@@ -666,12 +675,15 @@ Triticale
 
 Verwendung
 
-zu technischen Zwecken
-zu technischen Zwecken
+zu technischen
+Zwecken
+zu technischen
+Zwecken
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
-zu technischen Zwecken
+zu technischen
+Zwecken
 
 Getreidekörner, anders bearbeitet (z. B.
 geschält, gequetscht, in Flocken, gerollt,
@@ -692,7 +704,8 @@ zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 19 99 – – – Flocken von anderem Getreide
-zu technischen Zwecken
+zu technischen
+Zwecken
 – anders bearbeitete Körner
 (z.B.geschält, gerollt, geschnitten
 oder geschrotet)
@@ -759,7 +772,8 @@ Cornflakes
 
 4.50
 
-zu technischen Zwecken
+zu technischen
+Zwecken
 
 1.—
 
@@ -793,8 +807,9 @@ Verwendung
 
 zur menschlichen
 Ernährung
-– – – Weizen, Roggen, Mengkorn oder zu technischen ZweTriticale, geschält oder gerollt
-cken
+– – – Weizen, Roggen, Mengkorn oder zu technischen
+Triticale, geschält oder gerollt
+Zwecken
 – – – von Hirse
 zur Herstellung von
 Nahrungsmitteln mit
@@ -816,7 +831,8 @@ zur menschlichen
 Ernährung ohne
 Futtermittelanfall
 – – – von anderem Getreide
-zu technischen Zwecken
+zu technischen
+Zwecken
 – Weizenkeime, ganz, gequetscht,
 zur menschlichen
 in Flocken oder gemahlen
@@ -827,8 +843,9 @@ zur Teilentfettung für
 die menschliche
 Ernährung
 – Getreidekeime, ganz, gequetscht,
-zu technischen Zwein Flocken oder gemahlen
-cken
+zu technischen
+in Flocken oder gemahlen
+Zwecken
 Malz, auch geröstet
 – nicht geröstet
 – – nicht geschrotet
@@ -847,7 +864,7 @@ Futtermittelanfall
 
 4.—
 10.—
-16.80
+18.––
 10.—
 10.—
 10.—
@@ -946,9 +963,12 @@ zur Herstellung von
 Dextrin und Glukose
 zu anderen technischen
 Zwecken
-zu technischen Zwecken
-zu technischen Zwecken
-zu technischen Zwecken
+zu technischen
+Zwecken
+zu technischen
+Zwecken
+zu technischen
+Zwecken
 zur Ölgewinnung und
 Herstellung von
 Produkten der
@@ -970,8 +990,8 @@ Viskose
 
 1.—
 
-8.10
-9.15
+7.60
+8.65
 1.85
 
 1.70
@@ -1811,13 +1831,14 @@ zur Raffinierung
 
 44.88
 
-zu technischen Zwecken
+zu technischen
+Zwecken
 
 7.—
 
-als Nährstoff für Bakterien bei der Herstellung
-pharmazeutischer
-Produkte
+als Nährstoff für
+Bakterien bei der
+Herstellung pharmazeutischer Produkte
 zur Herstellung von
 Cornflakes und
 dergleichen
@@ -1918,6 +1939,18 @@ Weiterverarbeitung
 
 10.––
 
+zur Herstellung von
+Produkten der
+Tarifnummer 2007
+zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
+zur Weiterverarbeitung
+zu Extrakten, Pulver
+und Flocken für die
+Lebensmittelindustrie
+zur Weiterverarbeitung
+
+–.10
+
 2008.
 
 2008.
@@ -1978,15 +2011,6 @@ Eiweisshydrolysate und Hefeautolysate
 
 zur Herstellung von
 Produkten der
-Tarifnummer 2007
-zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
-zur Weiterverarbeitung
-zu Extrakten, Pulver
-und Flocken für die
-Lebensmittelindustrie
-zur Weiterverarbeitung
-zur Herstellung von
-Produkten der
 Tarifnummer
 2103.9000
 zur Weiterverarbeitung
@@ -2000,7 +2024,7 @@ brutto
 15.—
 
 –.10
-–.10
+
 1.—
 
 1.—
@@ -2020,7 +2044,14 @@ Warenbezeichnung
 
 Verwendung
 
-2204.
+2106.
+
+Nahrungsmittelzubereitungen
+
+zur Herstellung
+von Kaugummi
+
+–.10
 
 Verarbeitungsweine, weisse oder rote
 
@@ -2032,11 +2063,14 @@ direkt an alcosuisse
 Profitcenter der Eidg.
 Alkoholverwaltung eingehend, für Pflichtlager
 zur Denaturierung
-durch alcosuisse, Profitcenter der Eidg. Alkoholverwaltung
+durch alcosuisse, Profitcenter der Eidg.
+Alkoholverwaltung
 direkt an alcosuisse
 Profitcenter der Eidg.
 Alkoholverwaltung eingehend, für Pflichtlager
-zu diätetischen Zwecken für die menschliche Ernährung
+zu diätetischen
+Zwecken für die
+menschliche Ernährung
 zur Verwendung als
 Brotbackhilfsmittel
 zur Verwendung als
@@ -2057,6 +2091,13 @@ zum Beschichten von
 Durchschreibepapier
 zur Weiterverarbeitung
 
+4.—
+
+2204.
+
+90 74
+90 75
+90 76
 29 41
 29 42
 
@@ -2114,18 +2155,15 @@ Zubereitungen auf der Basis von Kaolin
 90 98 (Slurry)
 3906.
 Acrylnitril-Methacrylat90 90 Pfropfcopolymer auf Butadien/Acrylnitril-Elastomer
-3920.
-Fasermasse aus Polyethylenfibrillen,
-10 00 in Form von rechteckigen, mit Wasser
-getränkten Platten
 
 9
+
+zur Herstellung von
+Verpackungsfolien
 
 Zollansatz
 Fr. je 100 kg
 brutto
-
-4.—
 
 18.—
 
@@ -2142,16 +2180,7 @@ frei
 1.—
 
 —.03
-
-zur Herstellung von
-Verpackungsfolien
-
 ––.10
-
-zur Herstellung von
-Faserzement
-
-3.80
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
@@ -2168,6 +2197,10 @@ Warenbezeichnung
 
 3920.
 
+Fasermasse aus Polyethylenfibrillen,
+10 00 in Form von rechteckigen, mit Wasser
+getränkten Platten
+3920.
 Andere Platten, Blätter und Folien aus
 10 00/ kompakten Kunststoffen, andere als aus
 71 90 Vulkanfiber, weder verstärkt,
@@ -2176,15 +2209,19 @@ Andere Platten, Blätter und Folien aus
 Unterlage
 
 4104.
+4105.
+4106.
 
 Nasse an- oder vorgegerbte Leder, mit
 11 00 mehr als 50 Gewichtsprozent Wasser
 19 00
 
-4105.
-4106.
-
 Verwendung
+
+zur Herstellung von
+Faserzement
+
+3.80
 
 zur Herstellung von
 fotografischen Filmen,
@@ -2196,12 +2233,24 @@ zum Bedrucken oder
 Beschriften
 zum Gerben
 
+10.—
+
+21 00
+31 00
+40 00
+91 00
 Sulfat-Holzzellstoff, anderer als solcher
 zum Auflösen
 
 zur Herstellung von
 Papier und Pappe oder
 Windeln und dgl.
+
+11 00
+19 00
+29 00
+21 00
+
 —.35
 
 4705.
@@ -2214,23 +2263,11 @@ Karton aus Zellulose, in Rollen,
 13 10 mit einem Quadratmetergewicht
 von mehr als 150 g
 
+4810.
+
 20
 
 —.30
-
-21 00
-31 00
-40 00
-91 00
-
-11 00
-19 00
-29 00
-21 00
-
-4810.
-
-10.—
 
 10 00
 
@@ -2406,7 +2443,6 @@ Einzelverkauf
 5402.
 Multifilament-Garne aus Polyester, im
 20 00 Titerbereich von 220 bis 5500 Dezitex
-
 5402.
 
 Cordura, texturierte Garne aus
@@ -2420,7 +2456,7 @@ Synthetische Filamentgarne (Elastomer49 00 fäden) aus Polyurethan, roh, gebleic
 texturiert, nicht in Aufmachung für den
 Einzelverkauf
 5404.
-Monofile (Elastomerfäden) aus Polyu10 00 rethan, roh, gebleicht oder weiss mattiert
+Monofile (Elastomerfäden) aus Polyuret10 00 han, roh, gebleicht oder weiss mattiert
 5404.
 Synthetische Monofile in Längen von
 10 00 höchstens 1,5 m, auch in Bündeln mit
@@ -2550,8 +2586,8 @@ Gewebe aus Filamentgarnen aus
 91 00
 92 00
 5408.
-Gewebe aus künstlichen Filamentgar21 00 nen, einschliesslich Gewebe aus Er31 00 zeugnissen der Nr. 5405, roh, gebleicht
-oder weiss mattiert
+Gewebe aus künstlichen Filamentgar21 00 nen, einschliesslich Gewebe aus Erzeug31 00 nissen der Nr. 5405, roh, gebleicht oder
+weiss mattiert
 5512.
 Gewebe aus synthetischen Kurzfasern,
 11 00 roh, gebleicht oder gefärbt
