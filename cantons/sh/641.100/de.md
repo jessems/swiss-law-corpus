@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "641.100"
 title: "Gesetz über die direkten Steuern"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/180960/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/180964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32115"
 format: "pdf"
 ---
@@ -605,8 +605,7 @@ für jede erwerbsunfähige oder beschränkt arbeitsfähige Person, die unterstü
 steuerpflichtige Person mindestens in der Höhe des Abzuges beiträgt,
 1'200 Fr.
 Der Abzug kann nicht beansprucht werden, wenn ein Abzug nach lit. b oder nach Art. 35 Abs. 1 lit. c gewährt wird;
-d)
-als Entlastungsabzug
+d) als Entlastungsabzug
 1. für Personen, die eine AHV-Rente beziehen oder die altershalber zum Bezug einer AHV-Rente berechtigt wären, zum Bezug einer IVRente Berechtigte sowie vorzeitig pensionierte Steuerpflichtige
 - 9'000 Fr. für in ungetrennter Ehe lebende Steuerpflichtige mit einem Reineinkommen bis 24'000 Fr.
 - 4'500 Fr. für Alleinstehende mit einem Reineinkommen bis 16'000 Fr.
@@ -616,8 +615,8 @@ Für je 800 Fr. Reineinkommen mehr beträgt der Abzug 200 Fr. weniger.
 - 2'250 Fr. für Alleinstehende mit einem Reineinkommen bis 16'000 Fr.
 Für je 800 Fr. Reineinkommen mehr beträgt der Abzug 100 Fr. weniger;
 e) 2) als Kinderbetreuungsabzug
-
 höchstens 9'000 Fr. für jedes Kind unter 15 Jahren, für das ein Abzug gemäss lit. b dieser Bestimmung beansprucht werden kann, soweit
+
 Kosten für die Betreuung durch Drittpersonen anfallen, wenn die gemeinsam steuerpflichtigen Eltern einer Erwerbstätigkeit nachgehen oder
 einer der beiden dauernd arbeitsunfähig ist oder der ledige, getrennt lebende, geschiedene oder verwitwete Steuerpflichtige einer
 Erwerbstätigkeit nachgeht oder dauernd arbeitsunfähig ist.
@@ -1303,9 +1302,21 @@ II. Steuerberechnung
 1. Kapitalgesellschaften und Genossenschaften
 Art. 75 2)
 Die Gewinnsteuer der Kapitalgesellschaften und Genossenschaften beträgt:
-6 % für die ersten 50'000 Fr.;
-9 % für die weiteren 50'000 Fr.;
-10 % für den Restbetrag.
+6%
+
+für die ersten
+
+50'000 Fr.;
+
+9%
+
+für die weiteren
+
+50'000 Fr.;
+
+10 %
+
+für den Restbetrag.
 
 2. Gesellschaften mit Beteiligungen
 Art. 76
@@ -1332,7 +1343,6 @@ des steuerbaren Reingewinns (Art. 65 ff.) keine Abschreibung vorgenommen wird, d
 4 Kapitalgewinne werden bei der Berechnung der Ermässigung nur berücksichtigt:
 
 a) soweit der Veräusserungserlös die Gestehungskosten übersteigt;
-
 b) sofern die veräusserte Beteiligung mindestens 20 % des Grund- oder Stammkapitals der anderen Gesellschaft ausmacht und als solche
 während mindestens eines Jahres im Besitze der Kapitalgesellschaft oder Genossenschaft war.
 5 Transaktionen, die im Konzern eine ungerechtfertigte Steuerersparnis bewirken, führen zu einer Berichtigung des steuerbaren Reingewinnes
@@ -2098,14 +2108,16 @@ Die Steuerbehörden können von Steuerpflichtigen mit Wohnsitz oder Sitz im Ausl
 wird.
 
 IV.
-Art. 137
 
 Fristen
 
+Art. 137
 1 Die vom Gesetz bestimmten Fristen können nicht erstreckt werden.
+
 2 Eine von einer Behörde angesetzte Frist wird erstreckt, wenn zureichende Gründe vorliegen und das Erstreckungsgesuch innert der Frist
 
 gestellt worden ist.
+3 Bezüglich Gerichtsferien gilt Art. 39 Abs. 2 VRG. 8)
 
 V. Verjährung
 Art. 138
@@ -2349,9 +2361,8 @@ Leistung Einsprache nach Art. 150 erheben.
 E. Rekursverfahren
 Art. 161
 Voraussetzungen für den Steuerrekurs
-1 Die steuerpflichtige Person kann gegen den Einspracheentscheid innert 30 Tagen nach Zustellung beim Obergericht schriftlich Rekurs
-
-erheben.
+1 Die steuerpflichtige Person kann gegen den Einspracheentscheid innert 30 Tagen nach Zustellung beim Obergericht schriftlich Rekurs erheben
+(Art. 36b VRG). 9)
 2 Sie muss im Rekurs ihre Begehren stellen, die sie begründenden Tatsachen und Beweismittel angeben sowie Beweisurkunden beilegen oder
 
 genau bezeichnen. Entspricht der Rekurs diesen Anforderungen nicht, so wird der steuerpflichtigen Person unter Androhung des Nichteintretens
@@ -2614,8 +2625,7 @@ erlassen unter Mitteilung an die betroffenen Behörden.
 Art. 188
 Beschwerde
 1 Gegen den Entscheid des Finanzdepartementes kann innert 20 Tagen nach erfolgter Mitteilung beim Obergericht des Kantons Schaffhausen
-
-schriftlich Verwaltungsgerichtsbeschwerde erhoben werden.
+schriftlich Verwaltungsgerichtsbeschwerde erhoben werden (Art. 34 ff. VRG). 9)
 2 Die Beschwerdeschrift muss einen Antrag und eine Begründung enthalten. Der angefochtene Entscheid und allfällige Beweismittel sind
 
 beizulegen oder genau zu bezeichnen.
@@ -3038,7 +3048,6 @@ V. Änderung vom 5. September 2005 7)
 Art. 232 7)
 Die Art. 21, 68 und 71 Abs. 1a in der Fassung gemäss Beschluss des Kantonsrates vom 5. September 2005 finden erstmals Anwendung auf
 Umstrukturierungstatbestände, die sich ab dem 1. Juli 2004 verwirklicht haben.
-
 Fussnoten:
 Amtsblatt 2000, S. 1243.
 1) Amtsblatt 2000, S. 1243.
@@ -3054,3 +3063,7 @@ Amtsblatt 2000, S. 1243.
 2006 (Amtsblatt 2005, S. 1157, S. 1710).
 7) Eingefügt durch G vom 5. September 2005, in Kraft getreten am 1. Januar
 2006 (Amtsblatt 2005, S. 1157, S. 1710).
+8) Eingefügt durch G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 395, S. 848).
+9) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 395, S. 848).
