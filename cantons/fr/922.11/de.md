@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Reglement über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "de"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/25294/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/25296/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
@@ -459,8 +459,9 @@ b) folgende Vögel: Fasan, Kolkrabe, Rabenkrähe, Elster, Eichelhäher und
 andere Singvögel, Türkentaube, verwilderte Haustaube, Stockente,
 Krickente, Tafelente, Reiherente, Haubentaucher, Blässhuhn,
 Kormoran;
-c) Hirsch- und Rehgeweihe und Gämskrickel.
-
+c) Hirsch- und Rehgeweihe und Gämskrickel; in den Wildschutzgebieten
+sind aber die Suche und das Sammeln der Hirschgeweihe vom 1.
+Januar bis 30. April verboten.
 10
 
 Jagd – R
@@ -723,9 +724,10 @@ der Artikel 31 Abs. 1 und 33 Abs. 2 JaG gelten:
 a) die Errichtung und der Unterhalt von Zäunen und das Anbringen von
 angemessenen Abwehrmitteln um Gemüsekulturen, Obstgärten,
 gartenbauliche Kulturen, Obst- und Zierbaumschulen, Küchengärten;
-b) die Errichtung und der Unterhalt von elektrischen Zäunen und die
-Errichtung von angemessenen Abwehrmitteln um Maisfelder in
-Regionen, wo Wildschweine leben;
+b) in Regionen, wo Wildschweine leben: die Errichtung und der Unterhalt
+von elektrischen Zäunen und die Errichtung von angemessenen
+Abwehrmitteln um Maisfelder, Kartoffelfelder und Felder, wo im
+Vorjahr Mais angebaut wurde;
 c) der Einzelschutz von Obst- und Zierbäumen;
 d) die Haltung von Geflügel und anderen Kleintieren in Einrichtungen,
 die für Haarraubwild unzugänglich sind oder mit angemessenen
@@ -750,7 +752,6 @@ des Waldes vor Wildschäden im Sinne von Artikel 31 Abs. 1 und 33 Abs.
 2 JaG gelten:
 a) die Errichtung und der Unterhalt von Zäunen und der mechanische
 oder chemische Einzelschutz von jungen Bäumen;
-
 16
 
 Jagd – R
@@ -770,9 +771,13 @@ ab) Beiträge (Art. 31 und 39 JaG)
 Artikel 39 Abs. 1 Bst. a, b, c und Abs. 2 Bst. a dieses Reglements
 ergreifen, können finanzielle Beiträge aus dem Fonds für das Wild
 bekommen.
-2 Diese Beiträge, die nicht mehr als die Hälfte der Materialkosten
-ausmachen dürfen, werden nur gewährt, wenn die Massnahmen
+2 Diese Beiträge werden nur gewährt, wenn die Massnahmen
 unentbehrlich, rationell und den örtlichen Bedingungen angepasst sind.
+2bis Die Beiträge bestehen aus:
+a) 10 bis 50 % der Kosten für das Schutzmaterial;
+b) pauschalen Beträgen für die Errichtung und den Unterhalt von
+elektrischen Zäunen nach Artikel 39 Abs. 1 Bst. b dieses Reglements;
+diese Beträge werden vom Amt je nach Länge der Zäune festgesetzt.
 3 Für Kulturen werden nur Beiträge geleistet, wenn die Produkte nicht
 vorwiegend für den Eigenverbrauch bestimmt sind.
 4 Die Beiträge können an Auflagen geknüpft werden, die den Anspruch auf
@@ -791,19 +796,20 @@ Tierseuchen verbreiten.
 werden. Die Tiere müssen eingefangen und an einem geeigneten Ort
 wieder ausgesetzt werden, sofern dies möglich ist und das angestrebte Ziel
 damit erreicht werden kann.
-4 Das Amt kann Tiere von in der Schweiz wild lebenden Arten, von Arten,
-die nicht ausgesetzt werden dürfen, und von nicht heimischen Arten
-erlegen oder einfangen, wenn sie aus Gehegen oder Käfigen entwichen
-sind und ihr Eigentümer sich nicht meldet. Der Erlös aus dem Verkauf
-dieser Tiere wird dem Fonds für das Wild überwiesen.
+
 17
 
 Jagd – R
 
 922.11
 
-5 Für die Durchführung dieser Massnahmen kann das Amt Jäger beiziehen.
+4 Das Amt kann Tiere von in der Schweiz wild lebenden Arten, von Arten,
 
+die nicht ausgesetzt werden dürfen, und von nicht heimischen Arten
+erlegen oder einfangen, wenn sie aus Gehegen oder Käfigen entwichen
+sind und ihr Eigentümer sich nicht meldet. Der Erlös aus dem Verkauf
+dieser Tiere wird dem Fonds für das Wild überwiesen.
+5 Für die Durchführung dieser Massnahmen kann das Amt Jäger beiziehen.
 Art. 42
 c) Selbsthilfemassnahmen (Art. 32 JaG)
 1 Die jagdbaren Tierarten, gegen die mit einer Bewilligung des Amts
@@ -838,15 +844,6 @@ Schätzung (Art. 33 und 34 JaG)
 1 Wer um eine Entschädigung ersucht, muss nachweisen, dass der Schaden
 durch wild lebende Tiere verursacht wurde.
 2 Die Schäden werden mittels eines Gutachtens geschätzt.
-3 Das Amt bezeichnet die mit der Schätzung der Schäden beauftragten
-Experten.
-Art. 44
-Entschädigung (Art. 33, 34 und 39 JaG)
-Die für den Schaden ausgerichtete Entschädigung
-grundsätzlich dem im Gutachten festgesetzten Betrag.
-1
-
-entspricht
 
 18
 
@@ -854,9 +851,16 @@ Jagd – R
 
 922.11
 
-2 Waldschäden
+3 Das
 
-können auch durch die Lieferung von jungen Bäumen
+Amt bezeichnet die mit der Schätzung der Schäden beauftragten
+Experten.
+
+Art. 44
+Entschädigung (Art. 33, 34 und 39 JaG)
+Die für den Schaden ausgerichtete Entschädigung entspricht
+grundsätzlich dem im Gutachten festgesetzten Betrag.
+2 Waldschäden können auch durch die Lieferung von jungen Bäumen
 behoben werden, sofern dies für die Verjüngung des betroffenen
 Waldbestandes unentbehrlich ist.
 3 Von Wildschweinen verursachte Schäden an Wiesen können auch an Ort
@@ -866,15 +870,15 @@ behoben werden.
 direkten Behebung des Schadens nach den Absätzen 2 und 3 Auflagen zur
 Schadensverhütung festsetzen, um neue Schäden auf denselben Parzellen
 zu vermeiden.
+1
+
 Art. 45
 
 Verweigerung oder Kürzung der Entschädigung
 (Art. 33 und 34 JaG)
 1 Die Schäden werden nicht entschädigt, wenn:
 a) der Schaden nicht mehr als 100 Franken beträgt;
-b) der durch den Schaden an Kulturen, Wiesen oder Sommerweiden
-verursachte Ertragsverlust unter 5 % liegt oder nur Mehrarbeit bei der
-Ernte verursacht;
+b) der Schaden nur Mehrarbeit bei der Ernte verursacht;
 c) es sich um Schäden an Kulturen in einer Entfernung von weniger als 5
 m von bestockten Flächen handelt;
 d) der Schaden durch Tiere verursacht wurde, gegen die Massnahmen im
@@ -891,16 +895,16 @@ h) die Schäden in Zuchteinrichtungen für Nutztiere einer in der Schweiz
 wild lebenden Art oder einer exotischen Art auftreten sowie die
 Schäden in Fischzuchtanlagen;
 i) die natürliche Verjüngung zur Erhaltung des Waldes ausreicht;
-j) die Pflanzungen im Wald nicht mit standortgerechten Arten
-vorgenommen wurden;
-k) die Gesuch stellende Person die Fristen nach Artikel 34 Abs. 1 des
-Gesetzes nicht einhält;
 19
 
 Jagd – R
 
 922.11
 
+j) die Pflanzungen im Wald nicht mit standortgerechten Arten
+vorgenommen wurden;
+k) die Gesuch stellende Person die Fristen nach Artikel 34 Abs. 1 des
+Gesetzes nicht einhält;
 l) die Gesuch stellende Person falsche Angaben macht oder die
 verlangten Auskünfte nicht erteilt.
 2 Wenn die Umstände es rechtfertigen, kann die Entschädigung für die
@@ -941,18 +945,17 @@ die
 Weiterbildung
 der
 Wildhüter-Fischereiaufseher wird durch Kurse gewährleistet, die vom Amt
-organisiert werden. Die Wildhüter-Fischereiaufseher können zur
-Teilnahme an Kursen verpflichtet werden, die von anderen Dienststellen,
-vom Bund, von anderen Kantonen, von Fachschulen oder von
-Organisationen des Privatrechts organisiert werden.
 20
 
 922.11
 
 Jagd – R
 
+organisiert werden. Die Wildhüter-Fischereiaufseher können zur
+Teilnahme an Kursen verpflichtet werden, die von anderen Dienststellen,
+vom Bund, von anderen Kantonen, von Fachschulen oder von
+Organisationen des Privatrechts organisiert werden.
 2 Das Amt sorgt für die Ausbildung der übrigen Beamten der Wildhut.
-
 Art. 49
 b) Jäger
 1 Die Grundausbildung der Jäger muss von den Jägervereinigungen
@@ -989,16 +992,18 @@ und Schaffung von günstigen Lebensräumen übernimmt der Fonds für das
 Wild die Massnahmen nach den Artikeln 7, 20 und 50 dieses Reglements,
 die Bekämpfung von Tierseuchen und die Fütterung unter
 ausserordentlichen Umständen.
-2 Die Privatperson, die Gruppe oder Körperschaft, die um einen
-finanziellen Beitrag an diese Massnahmen ersuchen möchte, muss
-insbesondere zuerst die gemäss anderen Gesetzesbestimmungen von Bund
-und Kanton gewährte Hilfe beantragen. Der Fonds für das Wild richtet nur
 21
 
 Jagd – R
 
 922.11
 
+2
+
+Die Privatperson, die Gruppe oder Körperschaft, die um einen
+finanziellen Beitrag an diese Massnahmen ersuchen möchte, muss
+insbesondere zuerst die gemäss anderen Gesetzesbestimmungen von Bund
+und Kanton gewährte Hilfe beantragen. Der Fonds für das Wild richtet nur
 Beiträge aus, wenn diese Hilfen nicht ausreichen oder wenn es keine
 Hilfen gibt.
 Art. 52
@@ -1027,6 +1032,13 @@ Art. 55
 Verwaltung (Art. 41 JaG)
 Die Jahresrechnung und die Jahresbilanz werden vom Finanzinspektorat
 geprüft und der Kommission unterbreitet.
+
+22
+
+922.11
+
+Jagd – R
+
 8. KAPITEL
 Schweisshunde
 Art. 56
@@ -1037,13 +1049,6 @@ Um von der kantonalen Hundesteuer nach Artikel 2 Abs. 1 des Gesetzes
 vom 11. November 1982 betreffend die Hundesteuer befreit zu werden,
 müssen die Halter von Schweisshunden einen vom Amt visierten Ausweis
 unterbreiten, der belegt, dass sie die entsprechenden von den anerkannten
-
-22
-
-922.11
-
-Jagd – R
-
 kynologischen und Jägervereinigungen organisierten Prüfungen bestanden
 haben.
 9. KAPITEL
@@ -1074,22 +1079,24 @@ Vollzug, Inkrafttreten und Veröffentlichung
 1 Die Direktion der Institutionen und der Land- und Forstwirtschaft wird
 
 mit dem Vollzug dieses Reglements beauftragt.
+23
+
+922.11
+
+Jagd – R
 2 Dieses Reglement tritt am 1. August 2000 in Kraft.
-3 Es
-wird im Amtsblatt veröffentlicht und
+3
+
+Es wird im Amtsblatt veröffentlicht
 Gesetzessammlung aufgenommen.
+
+und
 
 in
 
 die
 
 Amtliche
-
-23
-
-Jagd – R
-
-922.11
 
 Genehmigung
 Die Artikel 8 bis 15, 19 Abs. 3 Bst. c und d und 42 sind vom

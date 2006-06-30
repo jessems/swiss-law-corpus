@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.11"
 title: "Reglement über die Jagd sowie den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/25294/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/25296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5615"
 format: "pdf"
 ---
@@ -458,19 +458,22 @@ pie, le geai et les autres passereaux, la tourterelle turque, le pigeon
 domestique retourné à l’état sauvage, le canard colvert, la sarcelle
 d’hiver, les fuligules milouin et morillon, le grèbe huppé, la foulque
 macroule, le grand cormoran ;
-c) aux bois des cerfs et des chevreuils et aux cornes des chamois.
+c) aux bois des cerfs et des chevreuils et aux cornes des chamois ;
+toutefois, dans les zones protégées pour les animaux sauvages, la
+recherche et le ramassage des bois des cerfs sont interdits du 1er janvier
+au 30 avril.
+
+10
+
+Chasse – R
+
+922.11
+
 Art. 26
 e) Séquestre (art. 5 et 46 LCha)
 Les animaux tués, capturés, détenus, conservés ou naturalisés de manière
 illicite sont séquestrés par le Service. Il en va de même pour les parties
 d’animaux conservées ou naturalisées de manière illicite.
-
-10
-
-922.11
-
-Chasse – R
-
 Art. 27
 Naturalisation d’animaux (art. 16 LCha)
 1 Toute personne domiciliée dans le canton et désirant naturaliser des
@@ -502,17 +505,6 @@ a) les personnes qui ont été titulaires d’un permis de chasse fribourgeois
 antérieur à 1962 ;
 b) les personnes qui remplissent les conditions posées par l’article 19 al. 1
 let. c LCha.
-Art. 30
-
-b) Reconnaissance d’un autre examen
-
-1 Celui qui sollicite la reconnaissance d’un examen d’aptitude réussi dans
-
-un autre canton ou à l’étranger doit fournir au Service la preuve de cette
-réussite. Pour un examen d’aptitude étranger, la demande de
-reconnaissance doit être déposée au moins quatre mois avant l’ouverture
-de la chasse ; elle doit, au surplus, fournir les renseignements qui
-permettent au Service un échange de correspondance avec l’instance
 
 11
 
@@ -520,6 +512,14 @@ permettent au Service un échange de correspondance avec l’instance
 
 Chasse – R
 
+Art. 30
+b) Reconnaissance d’un autre examen
+1 Celui qui sollicite la reconnaissance d’un examen d’aptitude réussi dans
+un autre canton ou à l’étranger doit fournir au Service la preuve de cette
+réussite. Pour un examen d’aptitude étranger, la demande de
+reconnaissance doit être déposée au moins quatre mois avant l’ouverture
+de la chasse ; elle doit, au surplus, fournir les renseignements qui
+permettent au Service un échange de correspondance avec l’instance
 compétente du pays concerné. Les documents officiels du Service remis au
 requérant mentionnent expressément la possibilité d’un tel échange.
 2 La Direction décide de l’équivalence des examens d’aptitude organisés
@@ -557,16 +557,17 @@ vue de l’obtention d’un permis.
 5 Les caractéristiques du permis sont fixées par le Service. Le titulaire d’un
 permis de chasse doit être, sur les lieux de chasse, porteur d’une pièce
 d’identité officielle munie d’une photographie.
-6 La préfecture pourvoit aux opérations financières relatives aux permis.
-7 Le cinquantième permis de chasse générale est, sur demande adressée au
-Service au moins trois mois avant l’ouverture de la chasse, octroyé
-gratuitement ; la taxe prévue à l’article 40 let. b LCha est due.
 
 12
 
 922.11
 
 Chasse – R
+
+6 La préfecture pourvoit aux opérations financières relatives aux permis.
+7 Le cinquantième permis de chasse générale est, sur demande adressée au
+Service au moins trois mois avant l’ouverture de la chasse, octroyé
+gratuitement ; la taxe prévue à l’article 40 let. b LCha est due.
 
 Art. 33
 b) Personnes qui se préparent à passer l’examen
@@ -605,19 +606,17 @@ chasse qu’il souhaite exercer.
 animal peut être porté au compte du chasseur qui l’accompagne et si ce
 dernier met à sa disposition la marque et la formule de contrôle
 nécessaires.
-8 Ces autorisations peuvent aussi être délivrées comme autorisations sans
-port d’arme, donnant le droit de prendre une part active à la chasse mais
-sans porter d’arme.
-
 13
 
 Chasse – R
 
 922.11
 
-9
+8 Ces autorisations peuvent aussi être délivrées comme autorisations sans
 
-Ces autorisations sont soumises au paiement d’un émolument
+port d’arme, donnant le droit de prendre une part active à la chasse mais
+sans porter d’arme.
+9 Ces autorisations sont soumises au paiement d’un émolument
 administratif fixé par le Service.
 Art. 35
 Genres de permis (art. 21 LCha)
@@ -651,8 +650,6 @@ Montsalvens et de Schiffenen ;
 g) le permis pour la chasse spéciale du chamois, qui confère à son titulaire
 le droit de participer à des chasses spéciales ou supplémentaires du
 chamois ;
-h) le permis pour la chasse spéciale du bouquetin, qui confère à son
-titulaire le droit de participer aux tirs de régulation de cette espèce.
 
 14
 
@@ -660,8 +657,9 @@ titulaire le droit de participer aux tirs de régulation de cette espèce.
 
 Chasse – R
 
+h) le permis pour la chasse spéciale du bouquetin, qui confère à son
+titulaire le droit de participer aux tirs de régulation de cette espèce.
 3 Les permis de chasse spéciaux, hormis les permis F et G, ne sont délivrés
-
 qu’aux titulaires de permis généraux pour la saison en cours. Le Service
 peut accorder des dérogations aux chasseurs qui, pour raison de maladie,
 d’accident ou de service militaire, n’ont pu être titulaires d’un permis de
@@ -720,9 +718,10 @@ animaux sauvages, au sens des articles 31 al. 1 et 33 al. 2 LCha :
 a) la pose et l’entretien de clôtures et la pose de répulsifs adéquats autour
 des cultures maraîchères, des cultures fruitières, des cultures horticoles,
 des pépinières d’arbres fruitiers ou d’ornement, des jardins potagers ;
-b) la pose et l’entretien de clôtures électriques et la pose de répulsifs
-adéquats autour des champs de maïs, dans les régions où vivent des
-sangliers ;
+b) dans les régions où vivent des sangliers, la pose et l’entretien de
+clôtures électriques et la pose de répulsifs adéquats autour des champs
+de maïs, des champs de pommes de terre et des champs sur lesquels du
+maïs a été cultivé l’année précédente ;
 c) la pose de protections individuelles autour des arbres fruitiers ou
 d’ornement ;
 d) la garde de la volaille et des autres petits animaux dans des installations
@@ -744,16 +743,16 @@ ou chimique de jeunes arbres ;
 b) l’amélioration de l’habitat, par la création et l’entretien de peuplements
 accessoires pour l’abroutissement, de lisières naturelles étagées et de
 prairies en forêt ;
-c) les mesures destinées à empêcher le dérangement des animaux
-sauvages à l’intérieur et aux alentours des forêts.
+
 16
 
 922.11
 
 Chasse – R
-3
 
-L’exécution des mesures de prévention mentionnées dans le présent
+c) les mesures destinées à empêcher le dérangement des animaux
+sauvages à l’intérieur et aux alentours des forêts.
+3 L’exécution des mesures de prévention mentionnées dans le présent
 article est l’affaire des propriétaires et des autres ayants droit.
 Art. 40
 
@@ -764,9 +763,13 @@ ab) Contributions (art. 31 et 39 LCha)
 prévention mentionnées à l’article 39 al. 1 let. a à c et al. 2 let. a du présent
 règlement peuvent bénéficier de contributions financières à charge du
 fonds de la faune.
-2 Ces contributions, qui ne peuvent excéder la moitié du coût du matériel,
-ne sont accordées que s’il s’agit de mesures indispensables, rationnelles et
-adaptées aux conditions locales.
+2 Ces contributions ne sont accordées que s’il s’agit de mesures
+indispensables, rationnelles et adaptées aux conditions locales.
+2bis Les contributions sont :
+a) de 10 à 50 % des frais de matériel de protection ;
+b) des montants forfaitaires pour la pose et l’entretien des clôtures
+électriques mentionnées à l’article 39 al. 1 let. b du présent règlement ;
+ces montants sont fixés par le Service selon la longueur des clôtures.
 3 Pour les cultures, elles ne sont accordées que si les produits ne sont pas
 essentiellement destinés à la consommation personnelle.
 4 Ces contributions peuvent être assorties de conditions limitant le droit à
@@ -791,10 +794,6 @@ adéquats.
 4 Le Service peut abattre ou capturer des animaux qui appartiennent à des
 espèces vivant à l’état sauvage en Suisse, à des espèces dont le lâcher est
 interdit ou à des espèces exotiques, qui s’échappent d’installations de
-détention et dont les propriétaires ne se manifestent pas. Le produit de la
-vente de ces animaux est versé au fonds de la faune.
-5 Pour l’exécution de ces mesures, le Service peut faire appel à des
-chasseurs.
 
 17
 
@@ -802,6 +801,10 @@ Chasse – R
 
 922.11
 
+détention et dont les propriétaires ne se manifestent pas. Le produit de la
+vente de ces animaux est versé au fonds de la faune.
+5 Pour l’exécution de ces mesures, le Service peut faire appel à des
+chasseurs.
 Art. 42
 c) Mesures individuelles (art. 32 LCha)
 1 Les espèces d’animaux pouvant être chassées contre lesquelles des
@@ -835,18 +838,17 @@ Art. 44
 Indemnité (art. 33, 34 et 39 LCha)
 1 L’indemnité versée pour les dommages est égale, en principe, au montant
 fixé par l’expertise.
-2 Les dommages causés à la forêt peuvent aussi être réparés par la livraison
-de jeunes arbres, dans la mesure où cela est indispensable au
-rajeunissement du peuplement concerné.
-
 18
 
 922.11
 
 Chasse – R
 
-3 Les dommages causés aux prairies par les sangliers peuvent aussi être
+2 Les dommages causés à la forêt peuvent aussi être réparés par la livraison
 
+de jeunes arbres, dans la mesure où cela est indispensable au
+rajeunissement du peuplement concerné.
+3 Les dommages causés aux prairies par les sangliers peuvent aussi être
 réparés sur place par le Service ou par des personnes mandatées par celuici.
 4 Lors de l’octroi de l’indemnité ou lors de la réparation directe selon les
 alinéas 2 et 3, le Service peut fixer des conditions de prévention des
@@ -858,9 +860,7 @@ Refus ou réduction de l’indemnité (art. 33 et 34 LCha)
 1 Les dommages ne sont pas indemnisés :
 
 a) lorsque leur montant ne dépasse pas 100 francs ;
-b) lorsqu’ils entraînent une perte de rendement des cultures, prairies ou
-estivages inférieure à 5 % ou seulement un surcroît de travail pour la
-récolte ;
+b) lorsqu’ils entraînent seulement un surcroît de travail pour la récolte ;
 c) lorsqu’ils sont causés à des cultures situées à moins de 5 mètres de
 surfaces boisées ;
 d) lorsqu’ils sont causés par des animaux contre lesquels il est possible de
@@ -883,8 +883,6 @@ k) lorsque le requérant ne respecte pas les délais fixés par l’article 34 a
 LCha ;
 l) lorsque le requérant donne des indications inexactes ou ne fournit pas
 les renseignements demandés.
-2 Si les circonstances le justifient, l’indemnité pour les cas mentionnés à
-l’alinéa 1 let. d et e peut être seulement réduite.
 
 19
 
@@ -892,6 +890,9 @@ Chasse – R
 
 922.11
 
+2 Si les circonstances le justifient, l’indemnité pour les cas mentionnés à
+
+l’alinéa 1 let. d et e peut être seulement réduite.
 Art. 46
 Règlement (art. 4 LCha)
 La Direction peut édicter des règles de détail concernant la prévention et
@@ -900,7 +901,7 @@ CHAPITRE 6
 Information, formation, recherche
 Art. 47
 Contributions (art. 35, 36 et 37 LCha)
-1 L’Etat peut accorder des contributions aux communes, aux autres
+L’Etat peut accorder des contributions aux communes, aux autres
 corporations de droit public, aux organisations de droit privé ainsi qu’aux
 particuliers pour soutenir :
 a) l’organisation de cours de formation et de perfectionnement ;
@@ -917,6 +918,8 @@ projets et prend les décisions y relatives. Si nécessaire, il conclut des
 contrats avec les bénéficiaires et peut faire appel à d’autres services de
 l’Etat, aux associations de chasseurs et aux organisations de protection de
 la nature.
+1
+
 Art. 48
 
 Formation (art. 36 LCha)
@@ -928,7 +931,6 @@ services, par la Confédération, par d’autres cantons, par des écoles
 spécialisées ou par des organisations de droit privé.
 2 Le Service pourvoit à la formation des autres agents de la police de la
 faune.
-
 20
 
 Chasse – R
