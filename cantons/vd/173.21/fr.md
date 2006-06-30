@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.21"
 title: "LOI sur l'organisation du ministère public"
 lang: "fr"
-version: "2005-05-01"
-source: "https://www.lexfind.ch/tolv/122242/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/122246/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22060"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur l'organisation du ministère public
 (LOMP)
-du 30 novembre 1954 (état: 01.05.2005)
+du 30 novembre 1954 (état: 01.07.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -39,18 +39,18 @@ général et d'un secrétariat.
 
 Le nombre des substituts est fixé par arrêté.
 
-Art. 3
+Art. 3 4
 1
 
 Les officiers du ministère public, soit le procureur général et les substituts, sont
-nommés pour quatre ans par le Conseil d'Etat, après son élection; ils entrent en
-fonctions le 1er juillet suivant; ils sont rééligibles.
+nommés par le Conseil d'Etat pour une durée de cinq ans à compter du 1er janvier
+de l'année qui suit le renouvellement du Conseil d'Etat; ils sont rééligibles.
 2
 3
 
 Le procureur général donne un préavis sur la nomination des substituts.
 
-Si une vacance se produit au cours d'une période de quatre ans, le nouvel officier
+Si une vacance se produit au cours d'une période de cinq ans, le nouvel officier
 du ministère public est nommé pour la fin de cette période.
 
 173.21
@@ -211,7 +211,7 @@ Art. 18
 1
 
 Le Conseil d'Etat peut prononcer le rappel à l'ordre, le blâme, l'amende jusqu'à
-1 000 francs ou la destitution, sans préjudice de sanctions pénales ou civiles. Ces
+1'000 francs ou la destitution, sans préjudice de sanctions pénales ou civiles. Ces
 peines ne peuvent être cumulées.
 2
 
