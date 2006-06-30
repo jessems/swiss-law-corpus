@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.11"
 title: "Ausführungsreglement zum Gesetz über die öffentlichen Gaststätten und den Tanz"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26698/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/26699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5812"
 format: "pdf"
 ---
@@ -75,9 +75,12 @@ Art. 3c
 
 Betrieb, der einem Lebensmittelgeschäft angegliedert ist
 (Patent G)
-1 Der Betrieb, der einem Lebensmittelgeschäft angegliedert ist, darf im
-Prinzip nicht über mehr als zehn Sitzplätze verfügen.
+1 Der Betrieb, der einem Lebensmittelgeschäft angegliedert ist, darf nicht
+über mehr als zwölf Sitzplätze verfügen.
 2 Der Nebenbetrieb einer Terrasse ist verboten.
+3 Eine allfällige Bewilligung für nächtliche Öffnungszeiten darf von der
+Gemeindebehörde nur erteilt werden, wenn vorgängig eine Baubewilligung
+für eine Nutzungsänderung erteilt wurde.
 
 2
 
@@ -106,12 +109,13 @@ d) ein Auszug aus dem Grundbuch oder aus dem Kaufvertrag, der
 bescheinigt, dass der Gesuchsteller Eigentümer ist, oder die schriftliche
 Zustimmung des Eigentümers;
 e) ein den Gesuchsteller betreffender Strafregisterauszug;
-f) für
-ausländische
-Gesuchsteller:
+f) für Gesuchsteller aus Ländern, die weder der Europäischen Union noch
+der
+Europäischen
+Freihandelsassoziation
+angehören:
 eine
-Aufenthaltsoder
-Niederlassungsbewilligung;
+Aufenthaltsbewilligung;
 g) eine Bestätigung des Friedensgerichts, dass der Gesuchsteller nicht
 handlungsunfähig ist;
 h) ein Leumundszeugnis, ausgestellt von den Behörden der Gemeinden, in
@@ -126,7 +130,6 @@ weder an Tuberkulose noch an einer offensichtlichen psychischen
 Störung leidet;
 l) in den gesetzlich vorgeschriebenen Fällen ein Fähigkeitsausweis für
 Betriebsführer öffentlicher Gaststätten, ein gleichwertiges Dokument
-
 3
 
 Öffentliche Gaststätten und Tanz – R
@@ -185,10 +188,13 @@ einholen.
 
 Art. 10
 Fristen
-1 Das Patentgesuch für eine neue öffentliche Gaststätte oder für den Umbau
-eines bestehenden Betriebes ist vor dem Baugesuch einzureichen. Die
-Erteilung des Patents beeinflusst den Entscheid der mit der Anwendung
-des Raumplanungs- und Baugesetzes beauftragten Amtsstellen nicht.
+1 Bevor ein Patentgesuch für eine neue öffentliche Gaststätte oder für den
+Umbau eines bestehenden Betriebes gestellt werden kann, muss ein
+Baugesuch eingereicht werden. Um die Koordination der Verfahren zu
+gewährleisten, wird die Einhaltung der Bedingungen, die von den für die
+Anwendung des Raumplanungs- und Baugesetzes zuständigen Behörden
+aufgestellt werden, im Entscheid über die Patenterteilung ausdrücklich
+vorbehalten.
 2 Wird ein laufender Betrieb übernommen, so muss das Patentgesuch
 spätestens sechzig Tage vor der Betriebsaufnahme gestellt werden.
 3 Das Patentgesuch für eine zeitweilige Veranstaltung muss spätestens
@@ -346,15 +352,10 @@ beim Amt einschreiben und die in Artikel 4 Bst. e–k aufgezählten
 Unterlagen und Auskünfte beibringen.
 2 ...
 Art. 24
-
 Aufnahme
-
 1 Das Amt überprüft das Dossier jedes Kandidaten und entscheidet über
-
 seine Aufnahme.
-teilt dem Kandidaten seinen Entscheid mit und informiert GastroFreiburg.
-
-2 Es
+2 Es teilt dem Kandidaten seinen Entscheid mit und informiert GastroFreiburg.
 
 8
 
@@ -423,6 +424,10 @@ befreit worden sind.
 «Küche» und «Buchhaltung» eine Dispens.
 4 Das Amt bestimmt die Module, die von den Personen nach Artikel 22
 Abs. 3 besucht werden müssen.
+5 In den Fällen nach Artikel 31 Abs. 3 des Gesetzes müssen die Kandidaten
+einen Kurs zur Gesetzgebung über die öffentlichen Gaststätten und den
+Tanz sowie Kurse über die Hygiene, über die Lebensmittel und über die
+Sicherheit am Arbeitsplatz besuchen. Sie müssen keine Prüfungen ablegen.
 2. ABSCHNITT
 Prüfung
 Art. 30
@@ -441,13 +446,6 @@ Anmeldung
 1 Der Kandidat, der regelmässig am Kurs teilnimmt, wird von Amtes
 wegen zur Prüfung angemeldet.
 2 ...
-Art. 33
-Gebühren
-Die Prüfungsgebühr beträgt je nach Anzahl der Module 100 bis
-800 Franken.
-2 Das Amt setzt für jeden Kandidaten die Gebühren fest. Diese sind im
-Voraus zu entrichten und können nicht zurückgefordert werden.
-1
 
 10
 
@@ -455,6 +453,12 @@ Voraus zu entrichten und können nicht zurückgefordert werden.
 
 Öffentliche Gaststätten und Tanz – R
 
+Art. 33
+Gebühren
+1 Die Prüfungsgebühr beträgt je nach Anzahl der Module 100 bis
+800 Franken.
+2 Das Amt setzt für jeden Kandidaten die Gebühren fest. Diese sind im
+Voraus zu entrichten und können nicht zurückgefordert werden.
 Art. 34
 Aufgebot
 1 Die Prüfungskommission setzt das Prüfungsdatum fest und bietet die
@@ -493,14 +497,6 @@ e) Entspricht
 gerade
 noch
 den
-Mindestanforderungen,
-die
-ein
-Betriebsführer einer Gaststätte erfüllen
-muss
-f) Fehler und Lücken, entspricht den
-Mindestanforderungen nicht mehr
-g) Bedeutende Fehler und Lücken
 
 Bewertung
 
@@ -522,27 +518,32 @@ befriedigend
 
 4,5
 
-genügend
-
-4
-
-ungenügend
-schwach
-
-3,5
-3
 11
-
-Öffentliche Gaststätten und Tanz – R
 
 952.11
 
+Öffentliche Gaststätten und Tanz – R
+
+Mindestanforderungen,
+die
+ein
+Betriebsführer einer Gaststätte erfüllen genügend
+muss
+f) Fehler und Lücken, entspricht den
+Mindestanforderungen nicht mehr
+ungenügend
+g) Bedeutende Fehler und Lücken
+schwach
 sehr schwach
 h) Schwere Fehler, unvollständig beantwortet schlecht
 sehr schlecht
 i) Wertlos oder überhaupt keine Antworten
 unbrauchbar
 
+4
+
+3,5
+3
 2,5
 2
 1,5
@@ -558,12 +559,10 @@ Erwähnung der für jede Prüfung erhaltenen Note den Kandidaten mit.
 3 ...
 Art. 39
 Bestandene Prüfung
-Die Prüfung in einem Modul ist bestanden, wenn der Kandidat
+1 Die Prüfung in einem Modul ist bestanden, wenn der Kandidat
 mindestens die Note 4,0 erreicht.
 2 Der Fähigkeitsausweis wird ausgestellt, wenn die Prüfungen in
 sämtlichen Modulen bestanden sind.
-1
-
 Art. 40 und 41
 ...
 Art. 42
@@ -576,24 +575,23 @@ Art. 43
 
 Fristen
 
-Art. 44
-Fähigkeitsausweis
-der Kandidat eine Prüfung über sämtliche Module bestanden, so
-händigt die Sicherheits- und Justizdirektion ihm einen Fähigkeitsausweis
-aus.
-2 In den Fällen nach Artikel 22 und 22a erhält der Kandidat eine dem
-Fähigkeitsausweis im Sinne von Artikel 31 GTG gleichgestellte
-Bestätigung.
-1 Hat
-
 12
 
 Öffentliche Gaststätten und Tanz – R
 
 952.11
 
+Art. 44
+Fähigkeitsausweis
+1 Hat der Kandidat eine Prüfung über sämtliche Module bestanden, so
+händigt die Sicherheits- und Justizdirektion ihm einen Fähigkeitsausweis
+aus.
+2 In den Fällen nach Artikel 22 und 22a erhält der Kandidat eine dem
+Fähigkeitsausweis im Sinne von Artikel 31 GTG gleichgestellte
+Bestätigung.
+2bis In den Fällen nach Artikel 29 Abs. 5 erhält der Kandidat eine einfache
+Bestätigung.
 3 Die Fähigkeitsausweise und die Bestätigungen werden den Betroffenen
-
 kostenlos ausgehändigt.
 4. KAPITEL
 Räumlichkeiten (Art. 36 GTG)
@@ -617,6 +615,13 @@ Gesundheitspolizei
 Jede öffentliche Gaststätte und jede für eine zeitweilige Veranstaltung
 bestimmte Einrichtung muss der Gesetzgebung über die Lebensmittel
 entsprechen.
+
+13
+
+Öffentliche Gaststätten und Tanz – R
+
+952.11
+
 Art. 48
 Umweltschutz
 1 Die durch den Betrieb einer öffentlichen Gaststätte oder eine zeitweilige
@@ -631,12 +636,6 @@ Bezugsbewilligung
 Bevor eine neue Gaststätte oder eine umgebaute Gaststätte in Betrieb
 genommen wird, muss der Patentinhaber beim Oberamtmann oder bei der
 Gemeinde eine Bezugsbewilligung einholen.
-13
-
-Öffentliche Gaststätten und Tanz – R
-
-952.11
-
 5. KAPITEL
 Gültigkeit und Entzug eines Patentes (Art. 30, 38 und 39 GTG)
 Art. 50
@@ -645,8 +644,11 @@ Art. 50
 Verlängerung
 
 Art. 51
+
 Verfall und Erneuerung
+
 1 Die Gültigkeitsdauer der Patente für öffentliche Gaststätten verfällt am
+
 31. Dezember; der Artikel 30 Abs. 2 GTG bleibt vorbehalten.
 2 Bevor ein Patent verlängert wird, holt das Amt die Stellungnahme des
 Oberamtmanns, der Gemeinde, des Kantonalen Laboratoriums und, für
@@ -662,7 +664,15 @@ Entzug
 Betriebsführer in Übereinstimmung mit dem Gesetz über die
 Verwaltungsrechtspflege Gelegenheit zur Stellungnahme, bevor sie
 entscheidet.
+
+14
+
+952.11
+
+Öffentliche Gaststätten und Tanz – R
+
 2 In leichten Fällen wird anstelle des fakultativen Entzugs eine Verwarnung
+
 ausgesprochen.
 3 Wenn die Umstände es rechtfertigen, holt die zuständige Behörde die
 Stellungnahme des Oberamtmanns ein.
@@ -674,12 +684,6 @@ Art. 53
 Patenterteilung
 1 Für die Erteilung eines Patentes ist eine Gebühr nach folgendem Tarif zu
 entrichten:
-14
-
-952.11
-
-Öffentliche Gaststätten und Tanz – R
-
 Minimum
 
 Maximum
@@ -713,6 +717,13 @@ Namensänderung
 Wird der Name einer öffentlichen Gaststätte geändert, ohne dass der
 Betrieb unterbrochen wird, so erhebt die für die Genehmigung zuständige
 Behörde eine Gebühr von 100 Franken.
+
+15
+
+Öffentliche Gaststätten und Tanz – R
+
+952.11
+
 Art. 57
 Vorverlegung der Öffnungszeit und nächtliche Öffnungszeit
 Die Gebühr für die Bewilligung einer Vorverlegung der Öffnungszeit oder
@@ -728,21 +739,17 @@ mit besonderen Schwierigkeiten verbunden ist.
 GTG beträgt 15 Franken pro Formular.
 Art. 59
 Zutrittsalter
-Für die Herabsetzung oder die Aufhebung der Altersgrenzen für den Zutritt
-zu einer öffentlichen Gaststätte erhebt der Oberamtmann eine Gebühr von
-50 bis 200 Franken.
-
-15
-
-Öffentliche Gaststätten und Tanz – R
-
-952.11
-
+Für die Herabsetzung, die Aufhebung oder die Heraufsetzung der
+Altersgrenzen für den Zugang zu einer öffentlichen Gaststätte erhebt der
+Oberamtmann eine Gebühr von 50 bis 200 Franken.
 Art. 60
+
 Inkasso
+
 1 Das Amt wird mit dem Inkasso der Gebühren beauftragt.
 2 Für die in die Zuständigkeit des Oberamtmannes fallenden Entscheide
 werden die Gebühren vom Oberamt eingezogen.
+
 2. ABSCHNITT
 Betriebsabgaben
 Art. 61
@@ -760,17 +767,21 @@ ihm zur Verfügung stehenden Angaben fest.
 5 Die Abgabe wird jährlich erhoben.
 1 Das
 
+16
+
+Öffentliche Gaststätten und Tanz – R
+
+952.11
+
 Art. 62
 Wechsel des Patentinhabers
-Wird die Tätigkeit im Verlauf eines Jahres aufgegeben oder
+1 Wird die Tätigkeit im Verlauf eines Jahres aufgegeben oder
 unterbrochen, so wird die geschuldete Betriebsabgabe vom Amt
 verhältnismässig herabgesetzt.
 2 Das Amt setzt den Betrag der vom neuen Inhaber geschuldeten Abgabe
 gestützt auf die vorhandenen Informationen provisorisch fest.
 3 Nachdem der neue Inhaber das Formular mit der Angabe seines Umsatzes
 eingereicht hat, wird die Abgabe definitiv festgesetzt.
-1
-
 Art. 63
 Rechtsmittel
 Gegen Entscheide über die Festsetzung der Betriebsabgabe für eine
@@ -786,12 +797,6 @@ beim
 Verwaltungsgericht angefochten werden.
 
 1
-
-16
-
-Öffentliche Gaststätten und Tanz – R
-
-952.11
 
 Art. 64
 Gebührentabelle
@@ -825,8 +830,6 @@ bis 100 000
 100 001 – 400 000
 400 001 – 1 000 000
 1 000 001 – 1 500 000
-1 500 001 – 5 250 000
-über 5 250 000
 
 Abgabe
 Fr.
@@ -835,6 +838,20 @@ Fr.
 301 – 700
 701 – 1200
 1201 – 1600
+17
+
+Öffentliche Gaststätten und Tanz – R
+
+Bruttoumsatz
+Fr.
+
+1 500 001 – 5 250 000
+über 5 250 000
+
+952.11
+Abgabe
+Fr.
+
 1601 – 3000
 3000
 
@@ -856,13 +873,6 @@ Fr.
 5000
 
 d) Patent F
-
-17
-
-952.11
-
-Öffentliche Gaststätten und Tanz – R
-
 Bruttoumsatz
 Fr.
 
@@ -898,31 +908,32 @@ der Kontoabschluss über die eingezogenen Beträge vom Vorjahr.
 2 Zu Jahresbeginn unterbreitet Gastro-Freiburg dem Amt das Programm für
 die beabsichtigten Weiterbildungskurse, zusammen mit einer
 Kostenschätzung, zur Stellungnahme.
-3 Die Bezahlung der Kosten für die durchgeführten Kurse erfolgt
-spätestens am Ende des Jahres nach Vorlegung einer detaillierten
-Abrechnung.
-4 Die Kontrolle durch das Finanzinspektorat bleibt vorbehalten.
-7. KAPITEL
-Betriebsführung (Art. 22, 23, 31, 46-49bis, 57 und 60 GTG)
-Art. 66
-
-Vorverlegung der Öffnungszeit
-
-1 Die Bewilligung für die Vorverlegung der Öffnungszeit kann für einen
-
-Betrieb erteilt werden, der an einer bedeutenden Verkehrsachse oder in
-einer touristischen Region liegt, in der bereits am Morgen starker Verkehr
-herrscht.
-2 Der Oberamtmann holt die Stellungnahme der Gemeindebehörden ein.
-
 18
 
 Öffentliche Gaststätten und Tanz – R
 
 952.11
 
-3 Die Bewilligung wird für längstens ein Jahr erteilt; danach nimmt der
+3
 
+Die Bezahlung der Kosten für die durchgeführten Kurse erfolgt
+spätestens am Ende des Jahres nach Vorlegung einer detaillierten
+Abrechnung.
+4 Die Kontrolle durch das Finanzinspektorat bleibt vorbehalten.
+7. KAPITEL
+Betriebsführung (Art. 5, 22, 23, 31, 46–49bis, 53a, 57 und 60 GTG)
+Art. 65b Unerlaubter Betrieb
+Stellt der Oberamtmann fest, dass innerhalb seines Zuständigkeitsbereiches
+eine öffentliche Gaststätte ohne Bewilligung betrieben wird, so setzt er das
+Amt davon in Kenntnis.
+Art. 66
+Vorverlegung der Öffnungszeit
+1 Die Bewilligung für die Vorverlegung der Öffnungszeit kann für einen
+Betrieb erteilt werden, der an einer bedeutenden Verkehrsachse oder in
+einer touristischen Region liegt, in der bereits am Morgen starker Verkehr
+herrscht.
+2 Der Oberamtmann holt die Stellungnahme der Gemeindebehörden ein.
+3 Die Bewilligung wird für längstens ein Jahr erteilt; danach nimmt der
 Oberamtmann eine Überprüfung vor.
 Art. 67
 
@@ -944,7 +955,14 @@ Nächtliche Öffnung
 1 Der Oberamtmann kann einem Betrieb die nächtliche Öffnung
 bewilligen, wenn dies insbesondere aufgrund des Standorts, des
 Aufnahmevermögens und des Rufs des Betriebes gerechtfertigt ist.
+19
+
+Öffentliche Gaststätten und Tanz – R
+
+952.11
+
 2 Die Bewilligung wird für längstens ein Jahr erteilt; danach nimmt der
+
 Oberamtmann eine Überprüfung vor.
 3 Nötigenfalls
 versieht der Oberamtmann die Bewilligung mit
@@ -962,13 +980,6 @@ bis 23.00 Uhr geöffnet werden.
 3 Buvetten in Kinos, Theatern, Konzert- und Unterhaltungssälen dürfen
 ausnahmsweise nach 23.00 Uhr, spätestens jedoch bis eine Stunde nach
 Ende der Vorstellung betrieben werden.
-
-19
-
-Öffentliche Gaststätten und Tanz – R
-
-952.11
-
 Art. 70
 b) Verlängerungen
 1 Auf begründetes und dem Oberamt vorgelegtes Gesuch hin kann ein
@@ -992,16 +1003,20 @@ a) Im Allgemeinen
 Der Patentinhaber, der Lautsprecher- oder Tonverstärkeranlagen
 verwenden oder bestehende Anlagen ändern will, muss dies vor der
 Inbetriebnahme dem Amt melden.
+20
+
+Öffentliche Gaststätten und Tanz – R
+
+952.11
+
 Art. 73
 b) Ortsfeste Einrichtungen
-mit ortsfesten Einrichtungen ausgestatteten Betriebe müssen über
+1 Die mit ortsfesten Einrichtungen ausgestatteten Betriebe müssen über
 einen einfachen Apparat zur Überwachung des Lärmpegels verfügen.
 2 Der Betriebsführer ist für die Messung und die Regulierung des
 Lärmpegels verantwortlich.
 3 Die Kantonspolizei kann für die Kontrollen das Amt für Umwelt
 beiziehen.
-1 Die
-
 Art. 74
 c) Zeitweilige Einrichtungen
 Wird eine mobile Verstärkeranlage für eine kurze Zeit in einer öffentlichen
@@ -1012,12 +1027,6 @@ Art. 75
 ...
 
 d) Lautstärke
-
-20
-
-Öffentliche Gaststätten und Tanz – R
-
-952.11
 
 Art. 76
 
@@ -1041,6 +1050,13 @@ Tourismusverband mitgeteilt.
 4 Bei Kongressen, Versammlungen und Gruppenreisen müssen die Gäste
 die persönlichen Ankunftsscheine nicht ausfüllen. Der Verantwortliche
 übergibt dem Betriebsführer ein vollständiges Verzeichnis, in dem
+
+21
+
+Öffentliche Gaststätten und Tanz – R
+
+952.11
+
 mindestens Namen, Vornamen, Nationalität und Wohnsitz sowie das
 Ankunftsdatum der Teilnehmer angegeben sind.
 3. TITEL
@@ -1055,13 +1071,6 @@ Kategorie des Patentes oder, bei einem Verein, der Name und die
 Adresse der verantwortlichen Person;
 b) der genaue Standort der Veranstaltung und das Aufnahmevermögen;
 c) die Art des Tanzes, das Datum und die Dauer der Veranstaltung;
-
-21
-
-Öffentliche Gaststätten und Tanz – R
-
-952.11
-
 Art. 79
 Stellungnahmen
 1 Das Bewilligungsgesuch wird der Gemeindebehörde zur Stellungnahme
@@ -1084,6 +1093,13 @@ Art. 82
 b) Bewilligungsentzug
 Für jeden Entzug einer Tanzbewilligung erhebt der Oberamtmann eine
 Gebühr von 50 Franken.
+
+22
+
+Öffentliche Gaststätten und Tanz – R
+
+952.11
+
 Art. 83
 c) Zutrittsalter
 Für die Herabsetzung oder Aufhebung der Altersgrenzen für die Teilnahme
@@ -1095,24 +1111,13 @@ Die Gebühren im Bereich der Tanzbewilligungen werden vom Oberamt
 eingezogen.
 Art. 85
 e) Gebührenfreier Tanz
-Im traditionell katholischen Teil des Kantons ist die öffentliche
+1 Im traditionell katholischen Teil des Kantons ist die öffentliche
 Tanzveranstaltung gebührenfrei:
 a) an zwei Tagen an der Kilbi und an einem Tag an der Nachkilbi, deren
 Daten vom Oberamtmann gemäss dem jeder Region eigenen Brauch
 festgesetzt wird;
 b) am Silvestertag.
-
-1
-
-22
-
-Öffentliche Gaststätten und Tanz – R
-
-952.11
-
-2
-
-Im traditionell reformierten Teil des Kantons ist die öffentliche
+2 Im traditionell reformierten Teil des Kantons ist die öffentliche
 Tanzveranstaltung gebührenfrei:
 a) an zwei Tagen in der Fasnachtszeit oder beim Winzerfest, deren Datum
 vom Oberamtmann für jede Ortschaft festgesetzt wird;
@@ -1128,7 +1133,15 @@ Art. 86
 Praktikum
 1 Die Absolvierung eines Praktikums im Hinblick auf die Zulassung zum
 Fachkurs wird ab dem 1. Januar 1994 verlangt.
+
+23
+
+Öffentliche Gaststätten und Tanz – R
+
+952.11
+
 2 Wer während der letzten fünf Jahre vor dem Kurs die Verantwortung für
+
 einen Betrieb mit Patent H trug, für dessen Führung nach Artikel 31 Abs. 2
 GTG ein Fähigkeitsausweis verlangt wird, ist vom Praktikum befreit.
 Art. 87
@@ -1147,12 +1160,6 @@ Fähigkeitsausweis für Betriebsführer öffentlicher Gaststätten behält seine
 Gültigkeit.
 2 Der kantonale Fähigkeitsausweis für Inhaber von Tea-Rooms behält seine
 Gültigkeit für die Führung eines Betriebes, in dem nur Backwaren,
-23
-
-Öffentliche Gaststätten und Tanz – R
-
-952.11
-
 Feingebäck, Konfekt und Eiswaren sowie Getränke mit oder ohne Alkohol
 angeboten werden.
 2. KAPITEL
@@ -1170,6 +1177,13 @@ Das Ausführungsreglement vom 20. Mai 1974 zum Gesetz vom
 21. November 1972 über die öffentlichen Gaststätten, den Tanz und den
 Getränkehandel wird wie folgt geändert:
 ...
+
+24
+
+Öffentliche Gaststätten und Tanz – R
+
+952.11
+
 Art. 91
 
 b) Vollziehungsverordnung zum Gesetz über die
@@ -1189,4 +1203,4 @@ Inkrafttreten
 Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
-24
+25

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "952.11"
 title: "Ausführungsreglement zum Gesetz über die öffentlichen Gaststätten und den Tanz"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26698/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/26699/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5812"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ c) les établissements où sont servis des articles de boulangerie, de
 pâtisserie, de confiserie, de glacerie ainsi que des boissons tels que les
 tea-rooms ;
 d) les établissements dans lesquels la consommation de mets et de
-boissons est accessoire à la vente de ces produits à l’emporter tels que
+boissons est accessoire à la vente de ces produits à emporter tels que
 les snacks, les croissanteries et les crêperies, sous réserve des cas visés
 par l’article 3c.
 3 La patente détermine le type d’établissement et les droits qui lui sont
@@ -77,9 +77,13 @@ Art. 3c
 
 Etablissement dépendant d’un commerce d’alimentation
 (patente G)
-1 L’établissement dépendant d’un commerce d’alimentation ne doit en
-principe pas disposer de plus de dix places assises.
+1 L’établissement dépendant d’un commerce d’alimentation ne doit pas
+disposer de plus de douze places assises.
 2 L’exploitation accessoire d’une terrasse est interdite.
+3 L’autorisation d’ouverture nocturne concédée, le cas échéant, par
+l’autorité communale à l’exploitant du commerce doit être précédée de
+l’octroi d’un permis de construire pour changement d’affectation des
+locaux.
 
 2
 
@@ -107,8 +111,9 @@ c) la dénomination de l’établissement ;
 d) un extrait du registre foncier ou de l’acte notarié attestant que le
 requérant est propriétaire ou le consentement écrit de celui-ci ;
 e) un extrait du casier judiciaire du requérant ;
-f) une autorisation de séjour ou d’établissement, pour les requérants
-étrangers ;
+f) une autorisation de séjour pour les requérants étrangers ressortissant
+d’un Etat non membre de l’Union européenne ou de l’Association
+européenne de libre-échange ;
 g) une déclaration de la justice de paix attestant que le requérant n’est pas
 privé de l’exercice des droits civils ;
 h) un certificat de bonnes mœurs de l’autorité communale du ou des
@@ -121,8 +126,6 @@ k) un certificat médical confirmant l’absence d’une tuberculose et de
 troubles psychiques manifestes ;
 l) dans les cas où la loi l’exige, un certificat de capacité professionnelle,
 un document équivalent ou, le cas échéant, une attestation portant sur
-la nature et la durée de l’activité permettant la reconnaissance de
-l’expérience professionnelle acquise.
 
 3
 
@@ -130,8 +133,9 @@ Etablissements publics et danse – R
 
 952.11
 
+la nature et la durée de l’activité permettant la reconnaissance de
+l’expérience professionnelle acquise.
 2 Les requérants étrangers doivent fournir, en lieu et place des documents
-
 énumérés à l’alinéa 1 let. e, g, h, i et l, les documents jugés équivalents ou
 les attestations nécessaires, délivrés par l’autorité compétente du pays
 d’origine.
@@ -178,10 +182,11 @@ Etablissements publics et danse – R
 Art. 10
 Délais
 1 La demande de patente pour un nouvel établissement public ou pour la
-transformation d’un établissement existant doit précéder la demande du
-permis de construire. L’octroi de la patente ne préjuge pas la décision des
-organes chargés d’appliquer la loi sur l’aménagement du territoire et les
-constructions.
+transformation d’un établissement existant doit être précédée d’une
+demande de permis de construire. Afin que la coordination des procédures
+soit garantie, le respect des exigences formulées par les organes chargés
+d’appliquer la loi sur l’aménagement du territoire et les constructions
+demeure expressément réservé dans la décision d’octroi de patente.
 2 En cas de reprise d’un établissement en activité, la demande de patente
 doit être faite au plus tard soixante jours avant le début de l’exploitation.
 3 La demande de patente pour une manifestation temporaire doit être
@@ -290,7 +295,7 @@ l’octroi de la patente.
 3 D’autres dispenses peuvent être accordées par le Service en fonction des
 certificats ou des diplômes déjà obtenus antérieurement par le candidat.
 Art. 22a b) en fonction de pratiques antérieures
-Sont dispensées partiellement de suivre les cours, conformément à
+1 Sont dispensées partiellement de suivre les cours, conformément à
 l’article 29, les personnes qui ont déjà exercé une activité d’hôtellerie ou
 de restauration selon les modalités suivantes :
 a) activité pendant trois années consécutives à titre indépendant ou en
@@ -299,8 +304,6 @@ depuis plus de dix ans à la date du dépôt de la demande de patente ;
 b) activité pendant deux années consécutives à titre indépendant ou en
 qualité de dirigeant d’entreprise, lorsque le bénéficiaire prouve qu’il a
 reçu, pour l’activité en question, une formation préalable sanctionnée
-1
-
 7
 
 Etablissements publics et danse – R
@@ -404,6 +407,10 @@ la dispense.
 modules relatifs à la comptabilité et à la cuisine.
 4 Dans les cas visés à l’article 22 al. 3, le Service détermine les modules de
 cours à suivre.
+5 Dans les cas visés par l’article 31 al. 3 de la loi, le candidat est tenu de
+suivre un cours relatif à la législation sur les établissements publics et la
+danse, à l’hygiène et aux denrées alimentaires ainsi qu’à la sécurité au
+travail. Il est en revanche dispensé d’examen.
 SECTION II
 Examen
 Art. 30
@@ -428,7 +435,6 @@ Emolument
 2 Le Service fixe pour chaque candidat le montant de l’émolument qui est
 payable d’avance et reste acquis à l’Etat indépendamment du résultat de
 l’examen.
-
 10
 
 952.11
@@ -449,6 +455,7 @@ Experts
 
 Commission d’examens.
 2 Un expert est choisi par matière à l’intérieur de chaque module ; il aura
+
 en principe été préalablement chargé du cours.
 3 Les experts sont indemnisés conformément aux règles applicables aux
 membres des commissions de l’Etat.
@@ -559,6 +566,8 @@ capacité professionnelle.
 2 Dans les cas visés par les articles 22 et 22a, le candidat reçoit une
 attestation qui est assimilée au certificat de capacité professionnelle au
 sens de l’article 31 de la loi.
+2bis Dans les cas visés par l’article 29 al. 5, le candidat reçoit une simple
+attestation.
 3 Les certificats de capacité et les attestations sont délivrés sans frais aux
 intéressés.
 
@@ -706,13 +715,9 @@ en cas de difficultés particulières liées à l’examen de la demande.
 l’article 48 al. 2 de la loi est de 15 francs par formule.
 Art. 59
 Age d’admission
-En cas d’abaissement ou de suppression des limites d’âge pour accéder à
-un établissement public, le préfet perçoit un émolument de 50 à 200 francs.
-Art. 60
-
-Encaissement
-
-1 Le Service est chargé de l’encaissement des émoluments.
+En cas d’abaissement, de suppression ou d’élévation des limites d’âge pour
+accéder à un établissement public, le préfet perçoit un émolument de 50 à
+200 francs.
 
 15
 
@@ -720,8 +725,10 @@ Etablissements publics et danse – R
 
 952.11
 
+Art. 60
+Encaissement
+1 Le Service est chargé de l’encaissement des émoluments.
 2 Pour les décisions relevant de la compétence du préfet, les émoluments
-
 sont encaissés par la préfecture.
 SECTION II
 Taxes d’exploitation
@@ -756,16 +763,15 @@ Service.
 administratif.
 1 Les
 
-Art. 64
-Barème
-La taxe annuelle d’exploitation est fixée en fonction du barème suivant :
-
 16
 
 952.11
 
 Etablissements publics et danse – R
 
+Art. 64
+Barème
+La taxe annuelle d’exploitation est fixée en fonction du barème suivant :
 a) Patentes A, B, E, G, H et I
 Chiffre d’affaires brut
 Fr.
@@ -834,13 +840,9 @@ Fr.
 
 jusqu’à 400 000
 de 400 001 à 1 000 000
-de 1 000 001 à 1 500 000
-de 1 500 001 à 5 700 000
 
 1000
 de 1001 à 1750
-de 1751 à 2200
-de 2201 à 5000
 
 17
 
@@ -851,11 +853,15 @@ Etablissements publics et danse – R
 Chiffre d’affaires brut
 Fr.
 
+de 1 000 001 à 1 500 000
+de 1 500 001 à 5 700 000
 supérieur à 5 700 000
 
 Taxe
 Fr.
 
+de 1751 à 2200
+de 2201 à 5000
 5000
 
 Art. 65
@@ -877,25 +883,32 @@ s’effectue sur présentation d’un décompte détaillé au plus tard à la fi
 l’année.
 4 Un contrôle par l’Inspection des finances demeure réservé.
 CHAPITRE 7
-Exploitation (art. 22, 23, 31, 46 à 49bis, 57 et 60 LED)
+Exploitation (art. 5, 22, 23, 31, 46 à 49bis, 53a, 57 et 60 LED)
+Art. 65b Exploitation illicite
+Lorsque, dans les limites de ses attributions, le préfet constate qu’un
+établissement public est exploité sans autorisation, il est tenu d’en informer
+le Service.
 Art. 66
 Ouverture anticipée
 1 L’autorisation d’avancer l’heure d’ouverture peut être accordée en faveur
 d’un établissement situé sur un axe routier important ou dans une région
 touristique qui connaît dès le matin une circulation accrue.
-2 Le préfet requiert le préavis de l’autorité communale.
-3 L’autorisation est délivrée pour une période d’une année au plus, au
-terme de laquelle le préfet procède à son réexamen.
-Art. 67
-Prolongations
-1 Dans les cas visés par l’article 48 al. 2 de la loi, l’exploitant requiert
-auprès de la préfecture les formules de prolongations multiples
 18
 
 Etablissements publics et danse – R
 
 952.11
 
+2 Le préfet requiert le préavis de l’autorité communale.
+3
+
+L’autorisation est délivrée pour une période d’une année au plus, au
+terme de laquelle le préfet procède à son réexamen.
+
+Art. 67
+Prolongations
+1 Dans les cas visés par l’article 48 al. 2 de la loi, l’exploitant requiert
+auprès de la préfecture les formules de prolongations multiples
 correspondant à ses besoins et s’acquitte à l’avance du paiement des
 émoluments.
 2 Lorsqu’il décide de repousser l’heure de fermeture, l’exploitant remplit et
@@ -925,25 +938,24 @@ de fermeture ne peut en principe dépasser 23 heures.
 3 Exceptionnellement, les buvettes de cinémas, de théâtres, de salles de
 concerts et de spectacles peuvent être exploitées au-delà de 23 heures, mais
 au plus tard une heure après la fin de la représentation.
-Art. 70
-b) Prolongations
-requête motivée et présentée à la préfecture, l’établissement dont
-l’exploitant est au bénéfice d’une patente H peut être ouvert en dehors de
-l’horaire indiqué sur la patente.
-2 Dans ces circonstances, l’autorisation est délivrée par le préfet
-conformément à l’article 48 de la loi.
-1 Sur
 
-Art. 71
-c) Certificat de capacité
-Le titulaire d’une patente H doit être au bénéfice d’un certificat cantonal de
-capacité professionnelle pour exploitant d’établissement public lorsque
 19
 
 Etablissements publics et danse – R
 
 952.11
 
+Art. 70
+b) Prolongations
+1 Sur requête motivée et présentée à la préfecture, l’établissement dont
+l’exploitant est au bénéfice d’une patente H peut être ouvert en dehors de
+l’horaire indiqué sur la patente.
+2 Dans ces circonstances, l’autorisation est délivrée par le préfet
+conformément à l’article 48 de la loi.
+Art. 71
+c) Certificat de capacité
+Le titulaire d’une patente H doit être au bénéfice d’un certificat cantonal de
+capacité professionnelle pour exploitant d’établissement public lorsque
 l’établissement offre plus de vingt places assises à l’intérieur et que les
 prestations, proposées sous forme de mets cuisinés et de boissons, sont
 comparables à celles d’un café-restaurant.
@@ -975,6 +987,12 @@ Art. 75
 
 d) Intensité
 
+20
+
+Etablissements publics et danse – R
+
+952.11
+
 Art. 76
 
 Contrôle des hôtes
@@ -984,13 +1002,6 @@ enregistre selon un autre système admis par le Service les hôtes qu’il loge.
 2 Le registre est délivré sur demande par le Service.
 3 Il doit être conservé cinq ans dans l’établissement, même en cas de
 changement d’exploitant.
-
-20
-
-Etablissements publics et danse – R
-
-952.11
-
 Art. 77
 b) Bulletins d’arrivée
 1 L’hôte remplit correctement et lisiblement toutes les rubriques du
@@ -1019,7 +1030,15 @@ c) le type de danse, la date et la durée de la manifestation.
 Art. 79
 Procédure de préavis
 1 La demande de permis est soumise au préavis de l’autorité communale.
+
+21
+
+Etablissements publics et danse – R
+
+952.11
+
 2 Avant d’octroyer le permis, le préfet s’assure que, en fonction du lieu et
+
 de l’importance de la manifestation ainsi que selon le type de danse, toutes
 les mesures propres à respecter les règles en matière de police de la santé,
 d’installations sanitaires, de protection de l’environnement et de police du
@@ -1028,13 +1047,6 @@ Art. 80
 Niveau sonore
 Les règles énoncées aux articles 72 à 74 relatives au niveau sonore dans les
 établissements publics sont également applicables à la danse.
-
-21
-
-Etablissements publics et danse – R
-
-952.11
-
 Art. 81
 
 Emoluments
@@ -1065,9 +1077,6 @@ est exempte de tout émolument :
 a) deux jours à Carnaval ou à la Fête des vendanges, dont la date est fixée
 par le préfet en fonction de chaque localité ;
 b) le jour de la Saint-Sylvestre ;
-c) le jour du Nouvel-An.
-3 Le préfet peut adapter aux particularités locales les quatre occasions de
-danse exemptées d’émoluments.
 
 22
 
@@ -1075,6 +1084,9 @@ Etablissements publics et danse – R
 
 952.11
 
+c) le jour du Nouvel-An.
+3 Le préfet peut adapter aux particularités locales les quatre occasions de
+danse exemptées d’émoluments.
 TITRE IV
 Dispositions transitoires et finales
 CHAPITRE PREMIER
