@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1985/505_505_505"
 title: "Übereinkommen vom 9. Mai 1980 über den internationalen Eisenbahnverkehr (COTIF 1980) (mit Prot. und Anhängen)"
 short: "COTIF"
 lang: "de"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20050101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20050101-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/505_505_505/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-505_505_505-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,21 +16,21 @@ format: "pdf"
 
 Übereinkommen
 über den internationalen Eisenbahnverkehr
-(COTIF)
+(COTIF)2
 Abgeschlossen in Bern am 9. Mai 1980
-Von der Bundesversammlung genehmigt am 24. Juni 19832
+Von der Bundesversammlung genehmigt am 24. Juni 19833
 Schweizerische Ratifikationsurkunde hinterlegt am 8. November 1983
 In Kraft getreten für die Schweiz am 1. Mai 1985
 
-(Stand am 10. August 2004)
+(Stand am 8. August 2006)
 
 Die Vertragsparteien
 sind in Anwendung des Artikels 69 § 1 des Internationalen Übereinkommens über
-den Eisenbahnfrachtverkehr (CIM)3 und des Artikels 64 § 1 des Internationalen
+den Eisenbahnfrachtverkehr (CIM)4 und des Artikels 64 § 1 des Internationalen
 Übereinkommens über den Eisenbahn-Personen- und -Gepäckverkehr (CIV) vom
-7. Februar 19704 sowie in Anwendung des Artikels 27 des Zusatzübereinkommens
+7. Februar 19705 sowie in Anwendung des Artikels 27 des Zusatzübereinkommens
 zum CIV über die Haftung der Eisenbahn für Tötung und Verletzung von Reisenden
-vom 26. Februar 19665 zusammengetreten und haben,
+vom 26. Februar 19666 zusammengetreten und haben,
 –
 
 überzeugt von der Nützlichkeit einer internationalen Organisation und
@@ -46,23 +46,23 @@ Art. 1
 
 Zwischenstaatliche Organisation
 
-§ 1. Die Parteien dieses Übereinkommens bilden als Mitgliedstaaten die Zwischenstaatliche Organisation für den internationalen Eisenbahnverkehr (OTIF), im folgenden «Organisation» genannt.
+§ 1. Die Parteien dieses Übereinkommens bilden als Mitgliedstaaten die Zwischenstaatliche Organisation für den internationalen Eisenbahnverkehr (OTIF), im Folgenden «Organisation» genannt.
 Die Organisation hat ihren Sitz in Bern.
-§ 2. Die Organisation besitzt Rechtspersönlichkeit. Sie kann insbesondere Verträge
-schliessen, bewegliches und unbewegliches Vermögen erwerben und veräussern
-sowie klagen und verklagt werden.
 
 AS 1985 505; BBl 1982 III 911
 1
 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
 dieser Sammlung.
 2
-AS 1985 504
+Dieses Übereink. wurde durch das Prot. vom 3. Juni 1999 geändert
+(SR 0.742.403.12).
 3
-[AS 1975 189 245]
+AS 1985 504
 4
-[AS 1975 267]
+[AS 1975 189 245]
 5
+[AS 1975 267]
+6
 [AS 1972 2945, 1975 311 312]
 
 1
@@ -71,6 +71,9 @@ AS 1985 504
 
 Eisenbahnen
 
+§ 2. Die Organisation besitzt Rechtspersönlichkeit. Sie kann insbesondere Verträge
+schliessen, bewegliches und unbewegliches Vermögen erwerben und veräussern
+sowie klagen und verklagt werden.
 Die Organisation, die Mitglieder ihres Personals, die von ihr berufenen Sachverständigen und die Vertreter der Mitgliedstaaten geniessen die zur Wahrnehmung
 ihrer Aufgaben erforderlichen Vorrechte und Immunitäten, und zwar zu den Bedingungen, wie sie im Protokoll, das dem Übereinkommen beigefügt ist und einen
 Bestandteil des Übereinkommens bildet, festgelegt sind.
@@ -85,7 +88,7 @@ Zweck der Organisation
 die Beförderung von Personen, Gepäck und Gütern im durchgehenden internationalen Verkehr zwischen den Mitgliedstaaten auf Eisenbahnlinien aufzustellen sowie
 die Durchführung und die Fortentwicklung dieser Rechtsordnung zu erleichtern.
 § 2. Die in § 1 vorgesehene Rechtsordnung kann auch auf durchgehende internationale Beförderungen angewendet werden, die ausser auf Eisenbahnlinien auch auf
-Linien zu Land, zur See und auf Binnengewässern erfolgen.6
+Linien zu Land, zur See und auf Binnengewässern erfolgen.7
 Art. 3
 
 Einheitliche Rechtsvorschriften CIV und CIM
@@ -104,17 +107,15 @@ Eisenbahnbeförderung von Gütern (CIM)» (Anhang B zum Übereinkommen).
 
 § 2. Die in Artikel 2 genannten Linien, auf denen diese Beförderungen durchgeführt
 werden, sind in zwei Listen einzutragen: Liste der Linien CIV und Liste der Linien
-CIM.7
+CIM.8
 § 3. Die Unternehmen, welche die in Artikel 2 § 2 bezeichneten, in diese Listen eingetragenen Linien betreiben, haben dieselben Rechte und Pflichten, wie sie den
 Eisenbahnen durch die Einheitlichen Rechtsvorschriften CIV und CIM übertragen
-sind, vorbehaltlich der Abweichungen, die sich aus den besonderen Betriebsbedingungen jeder Beförderungsart ergeben und die wie Tarife veröffentlicht sind.8
+sind, vorbehaltlich der Abweichungen, die sich aus den besonderen Betriebsbedingungen jeder Beförderungsart ergeben und die wie Tarife veröffentlicht sind.9
 Diese Abweichungen dürfen sich jedoch nicht auf die Haftungsbestimmungen
 beziehen.
-§ 4. Die Einheitlichen Rechtsvorschriften CIV und CIM sind mit ihren Anlagen
-Bestandteil des Übereinkommens.
-6
 7
 8
+9
 
 2
 
@@ -124,9 +125,11 @@ Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. I.
 
 Internationaler Eisenbahnverkehr – Übereink.
 
-Art. 49
-
 0.742.403.1
+
+§ 4. Die Einheitlichen Rechtsvorschriften CIV und CIM sind mit ihren Anlagen
+Bestandteil des Übereinkommens.
+Art. 410
 
 Begriffsbestimmung «Übereinkommen»
 
@@ -167,6 +170,9 @@ Generalversammlung
 
 § 1. Die Generalversammlung besteht aus den Vertretern der Mitgliedstaaten.
 § 2. Die Generalversammlung
+
+10
+
 a)
 
 gibt sich eine Geschäftsordnung;
@@ -198,12 +204,6 @@ g)
 entscheidet über sonstige Fragen, die gemäss § 3 auf die Tagesordnung
 gesetzt sind.
 
-§ 3. Das Zentralamt beruft die Generalversammlung alle fünf Jahre oder auf Antrag
-eines Drittels der Mitgliedstaaten sowie in den Fällen ein, die in den Artikeln 19 § 2
-und 23 § 3 vorgesehen sind, und übermittelt den Mitgliedstaaten spätestens drei
-Monate vor der Eröffnung der Tagung den Entwurf der Tagesordnung.
-9
-
 Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. I.
 
 3
@@ -212,6 +212,10 @@ Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. I.
 
 Eisenbahnen
 
+§ 3. Das Zentralamt beruft die Generalversammlung alle fünf Jahre oder auf Antrag
+eines Drittels der Mitgliedstaaten sowie in den Fällen ein, die in den Artikeln 19 § 2
+und 23 § 3 vorgesehen sind, und übermittelt den Mitgliedstaaten spätestens drei
+Monate vor der Eröffnung der Tagung den Entwurf der Tagesordnung.
 § 4. Die Generalversammlung ist beschlussfähig, wenn die Mehrheit der Mitgliedstaaten vertreten ist. Ein Mitgliedstaat kann sich von einem anderen Mitgliedstaat
 vertreten lassen; ein Staat kann jedoch nicht mehr als zwei andere Staaten vertreten.
 § 5. Die Generalversammlung fasst ihre Beschlüsse mit der Mehrheit der bei der
@@ -230,9 +234,9 @@ Art. 7
 
 Verwaltungsausschuss
 
-§ 1. Der Verwaltungsausschuss besteht aus den Vertretern von elf Mitgliedstaaten.10
+§ 1. Der Verwaltungsausschuss besteht aus den Vertretern von elf Mitgliedstaaten.11
 Die Schweizerische Eidgenossenschaft verfügt über einen ständigen Sitz und führt
-den Vorsitz im Ausschuss.11 Die anderen Staaten werden für fünf Jahre ernannt. Die
+den Vorsitz im Ausschuss.12 Die anderen Staaten werden für fünf Jahre ernannt. Die
 Zusammensetzung des Ausschusses wird unter Berücksichtigung insbesondere einer
 angemessenen geographischen Verteilung für jede Amtszeit bestimmt. Ein Mitgliedstaat darf nicht mehr als zwei aufeinander folgende Amtszeiten dem Ausschuss
 angehören.
@@ -241,21 +245,15 @@ Rest der Amtszeit.
 Jeder Mitgliedstaat, der dem Ausschuss angehört, bezeichnet einen Delegierten; er
 kann auch einen stellvertretenden Delegierten bezeichnen.
 § 2. Der Ausschuss
-a)12 gibt sich eine Geschäftsordnung;
-
-10
+a)13 gibt sich eine Geschäftsordnung;
+b)
 11
 12
+13
 
 4
 
-b)
-
 schliesst das Sitzabkommen;
-
-c)
-
-stellt die Vorschriften über die Organisation, die Tätigkeit und die Rechtsstellung des Personals des Zentralamtes auf;
 
 Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. I.
 Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. I.
@@ -263,9 +261,13 @@ Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. I.
 
 Internationaler Eisenbahnverkehr – Übereink.
 
+c)
+
 0.742.403.1
 
-d)13 ernennt unter Berücksichtigung der Eignung der Bewerber und einer angemessenen geographischen Verteilung den Generaldirektor, den Vizegeneraldirektor, die Räte und die Ratsadjunkten des Zentralamtes; dieses setzt die
+stellt die Vorschriften über die Organisation, die Tätigkeit und die Rechtsstellung des Personals des Zentralamtes auf;
+
+d)14 ernennt unter Berücksichtigung der Eignung der Bewerber und einer angemessenen geographischen Verteilung den Generaldirektor, den Vizegeneraldirektor, die Räte und die Ratsadjunkten des Zentralamtes; dieses setzt die
 Mitgliedstaaten rechtzeitig in Kenntnis, wenn eine dieser Stellen frei wird;
 die schweizerische Regierung unterbreitet Bewerbungen für die Stellen des
 Generaldirektors und des Vizegeneraldirektors;
@@ -314,21 +316,23 @@ Ausschüsse
 Mitgliedstaaten.
 Der Generaldirektor des Zentralamtes oder sein Vertreter nimmt mit beratender
 Stimme an den Tagungen teil.
-§ 2. Der Revisionsausschuss
-a)
 
-13
-
-entscheidet gemäss Artikel 19 § 3 über Anträge auf Änderung des Übereinkommens;
+14
 
 Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. I.
 
 5
 
 0.742.403.1
-b)
 
 Eisenbahnen
+
+§ 2. Der Revisionsausschuss
+a)
+
+entscheidet gemäss Artikel 19 § 3 über Anträge auf Änderung des Übereinkommens;
+
+b)
 
 prüft gemäss Artikel 6 § 7 die Anträge, die der Generalversammlung vorgelegt werden.
 
@@ -367,17 +371,17 @@ in ihrem vollen Wortlaut übersetzt.
 Die Anträge und die Beschlüsse werden in ihrem vollen Wortlaut aufgenommen.
 Hinsichtlich der Beschlüsse ist der französische Wortlaut massgebend.
 Die Niederschriften werden den Mitgliedstaaten zugestellt.
-§ 10. Die Ausschüsse können zur Behandlung bestimmter Fragen Arbeitsgruppen
-einsetzen.
-§ 11. Die Ausschüsse können sich eine Geschäftsordnung geben.
 
 6
 
 Internationaler Eisenbahnverkehr – Übereink.
 
-Art. 9
-
 0.742.403.1
+
+§ 10. Die Ausschüsse können zur Behandlung bestimmter Fragen Arbeitsgruppen
+einsetzen.
+§ 11. Die Ausschüsse können sich eine Geschäftsordnung geben.
+Art. 9
 
 Zentralamt
 
@@ -445,16 +449,15 @@ n)
 bei der schiedsgerichtlichen Beilegung von Streitigkeiten gemäss Titel III
 mitzuwirken;
 
-o)
-
-die durch den internationalen Verkehr bedingten finanziellen Beziehungen
-zwischen Beförderungsunternehmen sowie die Einziehung unbezahlter Forderungen zu erleichtern.
-
 7
 
 0.742.403.1
+o)
 
 Eisenbahnen
+
+die durch den internationalen Verkehr bedingten finanziellen Beziehungen
+zwischen Beförderungsunternehmen sowie die Einziehung unbezahlter Forderungen zu erleichtern.
 
 § 3. Die Zeitschrift enthält die für die Anwendung des Übereinkommens notwendigen Mitteilungen sowie Abhandlungen, Gerichtsurteile und Informationen, die für
 die Auslegung, die Anwendung und die Entwicklung des Eisenbahnbeförderungsrechtes von Bedeutung sind; die Zeitschrift erscheint in den Arbeitssprachen.
@@ -492,7 +495,6 @@ Nach diesem Zeitpunkt sind die geschuldeten Beträge mit fünf Prozent jährlich
 verzinsen.
 Hat ein Mitgliedstaat zwei Jahre nach diesem Zeitpunkt seinen Beitrag nicht gezahlt,
 so ist sein Stimmrecht ausgesetzt, bis er seiner Zahlungspflicht nachgekommen ist.
-
 8
 
 Internationaler Eisenbahnverkehr – Übereink.
@@ -504,7 +506,8 @@ die Haltung dieses Staates als stillschweigende Kündigung des Übereinkommens
 anzusehen sei, wobei sie gegebenenfalls den Zeitpunkt festlegt, in dem die Kündigung wirksam wird.
 § 3. Im Falle der Kündigung gemäss § 2 und gemäss Artikel 25 sowie im Falle der
 Aussetzung des Stimmrechtes bleiben die fälligen Beiträge geschuldet.
-§ 4. Die nicht gezahlten Beträge sollen nach Möglichkeit aus Mitteln der Organisation gedeckt werden; sie können auf vier Geschäftsjahre verteilt werden. Ein verbleibender Fehlbetrag wird auf ein besonderes Konto zu Lasten der anderen Mitgliedstaaten gebucht, soweit sie während der Zeit der Nichtzahlung am Übereinkommen beteiligt waren; die Belastung erfolgt im Verhältnis der Länge ihrer eingetragenen Linien im Zeitpunkt der Eröffnung des besonderen Kontos.
+§ 4. Die nicht gezahlten Beträge sollen nach Möglichkeit aus Mitteln der Organisation gedeckt werden; sie können auf vier Geschäftsjahre verteilt werden. Ein verbleibender Fehlbetrag wird auf ein besonderes Konto zu Lasten der anderen
+Mitgliedstaaten gebucht, soweit sie während der Zeit der Nichtzahlung am Übereinkommen beteiligt waren; die Belastung erfolgt im Verhältnis der Länge ihrer eingetragenen Linien im Zeitpunkt der Eröffnung des besonderen Kontos.
 § 5. Ein Staat, der das Übereinkommen gekündigt hat, kann durch Beitritt wieder
 Mitgliedstaat werden, vorausgesetzt, dass er die von ihm geschuldeten Beträge
 gezahlt hat.
@@ -515,7 +518,7 @@ auf Vorschlag des Zentralamtes vom Verwaltungsausschuss festgesetzt; im Falle de
 Artikels 9 § 2 Buchstabe n) ist Artikel 15 § 2 anzuwenden.
 § 7. Die Übereinstimmung der Geschäftsbücher mit den Rechnungsbelegen wird
 von der schweizerischen Regierung geprüft, die dem Verwaltungsausschuss einen
-Bericht vorlegt.14
+Bericht vorlegt.15
 
 Titel III
 Schiedsgerichtsbarkeit
@@ -528,7 +531,7 @@ Immunitäten können auf Ersuchen einer der Parteien einem Schiedsgericht unterb
 und das schiedsgerichtliche Verfahren nach freiem Ermessen.
 § 2. Streitigkeiten
 
-14
+15
 
 a)
 
@@ -765,7 +768,7 @@ Einheitliche Rechtsvorschriften CIM:
 – Ordnung für die internationale Eisenbahnbeförderung von Containern
 (RICo), Anlage III;
 – Ordnung für die internationale Eisenbahnbeförderung von Expressgut
-(RIEx) Anlage IV.15
+(RIEx) Anlage IV.16
 
 § 4. Der Fachausschuss entscheidet über Anträge auf Änderung der Bestimmungen
 der Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID),
@@ -786,7 +789,7 @@ ihre Ratifikations-, Annahme- oder Genehmigungsurkunde noch nicht hinterlegt
 haben, ist mit dem Inkrafttreten der Beschlüsse ausgesetzt. Das Zentralamt teilt diese
 Aussetzung den Mitgliedstaaten mit; sie verliert ihre Wirkung nach Ablauf eines
 Monats, gerechnet von dem Tag, an dem das Zentralamt die Ratifizierung, die
-15
+16
 
 14
 
@@ -864,13 +867,13 @@ von fünfzehn Staaten hinterlegt sind, setzt sich die Depositarregierung mit den
 beteiligten Regierungen im Hinblick auf die Vereinbarung der Inkraftsetzung des
 Übereinkommens in Verbindung.
 § 2. Das Inkrafttreten des Übereinkommens zieht die Aufhebung der internationalen
-Übereinkommen über den Eisenbahnfrachtverkehr (CIM)16 und über den EisenbahnPersonen- und -Gepäckverkehr (CIV) vom 7. Februar 197017 sowie des Zusatzübereinkommens zum CIV über die Haftung der Eisenbahn für Tötung und Verletzung
-von Reisenden vom 26. Februar 196618 nach sich.
+Übereinkommen über den Eisenbahnfrachtverkehr (CIM)17 und über den EisenbahnPersonen- und -Gepäckverkehr (CIV) vom 7. Februar 197018 sowie des Zusatzübereinkommens zum CIV über die Haftung der Eisenbahn für Tötung und Verletzung
+von Reisenden vom 26. Februar 196619 nach sich.
 Art. 25
 
 Kündigung des Übereinkommens
 
-Will ein Mitgliedstaat das Übereinkommen kündigen, so teilt er dies der Depositarregierung mit. Die Kündigung wird am 31. Dezember des darauffolgenden Jahres
+Will ein Mitgliedstaat das Übereinkommen kündigen, so teilt er dies der Depositarregierung mit. Die Kündigung wird am 31. Dezember des darauf folgenden Jahres
 wirksam.
 Art. 26
 
@@ -880,9 +883,9 @@ Die Depositarregierung verständigt die zur achten ordentlichen Revisionskonfere
 der Übereinkommen CIM und CIV eingeladenen Staaten, die anderen Staaten, die
 dem Übereinkommen beigetreten sind, sowie das Zentralamt über
 
-16
 17
 18
+19
 
 16
 
@@ -1045,11 +1048,12 @@ Mitgliedstaates bei der Wahrnehmung ihrer Aufgaben folgende Vorrechte und
 Immunitäten:
 a)
 
-Immunität von der Gerichtsbarkeit hinsichtlich der von ihnen bei der Wahrnehmung ihrer Aufgaben und im Rahmen ihrer Zuständigkeit vorgenommenen Handlungen, einschliesslich ihrer mündlichen und schriftlichen Äusserungen, und zwar auch nach ihrem Ausscheiden aus dem Dienst der Organisation; diese Immunität gilt jedoch nicht im Falle von Schäden auf Grund
-eines Unfalles, der durch ein einem Mitglied des Personals der Organisation
-gehörendes oder von ihm geführtes Kraftfahrzeug oder sonstiges Fahrzeug
-verursacht wurde, oder im Fall eines Verstosses gegen die Vorschriften über
-den Verkehr, an dem das genannte Fahrzeug beteiligt ist;
+Immunität von der Gerichtsbarkeit hinsichtlich der von ihnen bei der
+Wahrnehmung ihrer Aufgaben und im Rahmen ihrer Zuständigkeit vorgenommenen Handlungen, einschliesslich ihrer mündlichen und schriftlichen
+Äusserungen, und zwar auch nach ihrem Ausscheiden aus dem Dienst der
+Organisation; diese Immunität gilt jedoch nicht im Falle von Schäden auf
+Grund eines Unfalles, der durch ein einem Mitglied des Personals der Organisation gehörendes oder von ihm geführtes Kraftfahrzeug oder sonstiges
+Fahrzeug verursacht wurde, oder im Fall eines Verstosses gegen die Vorschriften über den Verkehr, an dem das genannte Fahrzeug beteiligt ist;
 
 b)
 
@@ -1067,8 +1071,7 @@ Bezüge einer Besteuerung zugunsten der Organisation unterliegen; die Mitgliedst
 Bezüge bei der Festsetzung des auf Einkommen aus anderen Quellen zu
 erhebenden Steuerbetrages zu berücksichtigen; die Mitgliedstaaten sind
 nicht verpflichtet, diese Steuerbefreiung für Entschädigungen und Ruhegehälter sowie Hinterbliebenenrenten zu gewähren, welche die Organisation
-den ehemaligen Mitgliedern ihres Personals oder den nach ihnen
-Anspruchsberechtigten zahlt;
+den ehemaligen Mitgliedern ihres Personals oder den nach ihnen Anspruchsberechtigten zahlt;
 
 e)
 
@@ -1176,9 +1179,9 @@ oder diese Mitgliedstaaten sowie sonstige Vereinbarungen schliessen, um die wirk
 Internationaler Eisenbahnverkehr – Übereink.
 
 0.742.403.1
-Anlage A19
+Anlage A20
 
-19
+20
 
 Siehe die Fassung dieser Bestimmung in SR 0.742.403.11 Art. I.
 
@@ -1188,7 +1191,7 @@ Siehe die Fassung dieser Bestimmung in SR 0.742.403.11 Art. I.
 
 Eisenbahnen
 
-Anhang A20
+Anhang A21
 
 Einheitliche Rechtsvorschriften
 für den Vertrag über die internationale
@@ -1202,11 +1205,11 @@ Anwendungsbereich
 § 1. Vorbehaltlich der in den Artikeln 2, 3 und 33 vorgesehenen Ausnahmen finden
 die Einheitlichen Rechtsvorschriften Anwendung auf alle Beförderungen von Personen und Gepäck mit internationalen Beförderungsausweisen, die auf einem Wege
 gelten, der die Gebiete mindestens zweier Staaten berührt und ausschliesslich Linien
-umfasst, die in der Liste gemäss den Artikeln 3 und 10 des Übereinkommens eingetragen sind.21
+umfasst, die in der Liste gemäss den Artikeln 3 und 10 des Übereinkommens eingetragen sind.22
 Die Einheitlichen Rechtsvorschriften finden hinsichtlich der Haftung der Eisenbahn
 bei Tötung und Verletzung von Reisenden auch auf Begleiter von Sendungen
 Anwendung, die gemäss den Einheitlichen Rechtsvorschriften für den Vertrag über
-die internationale Eisenbahnbeförderung von Gütern (CIM) befördert werden.22
+die internationale Eisenbahnbeförderung von Gütern (CIM) befördert werden.23
 § 2. Die internationalen Tarife bestimmen die Verbindungen, für die internationale
 Beförderungsausweise ausgegeben werden.
 § 3. In den Einheitlichen Rechtsvorschriften umfasst der Ausdruck «Bahnhof» die
@@ -1230,9 +1233,9 @@ Beförderungen nicht als international anzusehen.
 
 § 2. Auf Beförderungen zwischen Bahnhöfen zweier Nachbarstaaten und auf Beförderungen zwischen Bahnhöfen zweier Staaten über das Gebiet eines dritten Staates
 finden, wenn die Linien, auf denen die Beförderung durchgeführt wird, ausschliesslich von einer Eisenbahn eines dieser drei Staaten betrieben werden, die für den
-20
 21
 22
+23
 
 24
 
@@ -1515,7 +1518,7 @@ Art. 14
 Benutzung der Plätze
 
 § 1. Für die Benutzung, Anweisung und Reservierung von Plätzen in den Zügen
-gelten die von der Eisenbahn anzuwendenden Vorschriften.23
+gelten die von der Eisenbahn anzuwendenden Vorschriften.24
 § 2. Unter den in den internationalen Tarifen enthaltenen Bedingungen kann der
 Reisende einen Platz in einer höheren Wagenklasse oder eine Zuggattung mit höherem Fahrpreis benutzen, als der Fahrausweis angibt, oder den Beförderungsweg
 ändern lassen.
@@ -1552,7 +1555,7 @@ lebende Tiere, soweit die Zusatzbestimmungen oder die Tarife keine Ausnahme vors
 Gegenstände, die entgegen § 1 und § 2 Buchstabe b) in Personenwagen mitgenommen worden sind, gleichwohl als Hand- oder Reisegepäck weiterbefördert werden
 können.
 
-23
+24
 
 30
 
@@ -1596,6 +1599,8 @@ Zugelassene Gegenstände
 § 1. Zur Beförderung als Reisegepäck sind für Reisezwecke bestimmte Gegenstände
 zugelassen, die in Reisekoffern, Körben, Handkoffern, Reisesäcken oder anderen
 Verpackungen dieser Art enthalten sind, ferner auch diese Verpackungen.
+§ 2. Die internationalen Tarife können unter bestimmten Bedingungen Tiere und
+Gegenstände, die in § 1 nicht genannt sind, insbesondere begleitete Kraftfahrzeuge,
 
 31
 
@@ -1603,10 +1608,8 @@ Verpackungen dieser Art enthalten sind, ferner auch diese Verpackungen.
 
 Eisenbahnen
 
-§ 2. Die internationalen Tarife können unter bestimmten Bedingungen Tiere und
-Gegenstände, die in § 1 nicht genannt sind, insbesondere begleitete Kraftfahrzeuge,
 die mit oder ohne Anhänger zur Beförderung übergeben werden, als Reisegepäck
-zulassen.24
+zulassen.25
 § 3. ...
 Art. 18
 
@@ -1654,8 +1657,10 @@ Das Reisegepäck kann in der vorbezeichneten Weise nur befördert werden, wenn d
 Erfüllung der zoll- oder sonstigen verwaltungsbehördlichen Vorschriften auf dem
 Aufgabebahnhof oder unterwegs dem nicht entgegensteht.
 § 3. Soweit die internationalen Tarife keine Ausnahme vorsehen, muss die Gepäckfracht bei der Aufgabe gezahlt werden.
-
-24
+§ 4. Die Tarife oder die Fahrpläne können die Beförderung von Reisegepäck in
+bestimmten Zügen oder Zuggattungen oder nach und von bestimmten Bahnhöfen
+ausschliessen oder beschränken.
+25
 
 32
 
@@ -1665,9 +1670,6 @@ Internationaler Eisenbahnverkehr – Übereink.
 
 0.742.403.1
 
-§ 4. Die Tarife oder die Fahrpläne können die Beförderung von Reisegepäck in
-bestimmten Zügen oder Zuggattungen oder nach und von bestimmten Bahnhöfen
-ausschliessen oder beschränken.
 § 5. Soweit die Abfertigung des Reisegepäcks nicht in diesem Artikel geregelt ist,
 erfolgt sie gemäss den für den Aufgabebahnhof geltenden Vorschriften.
 Art. 20
@@ -1730,15 +1732,15 @@ den Bestimmungsbahnhof und das Bestimmungsland.
 
 Nicht mehr zutreffende Kennzeichnungen müssen vom Reisenden unleserlich
 gemacht oder entfernt werden.
+Die Eisenbahn kann die Annahme von Gepäckstücken ohne die vorgeschriebene
+Kennzeichnung verweigern.
+
 33
 
 0.742.403.1
+Art. 22
 
 Eisenbahnen
-
-Die Eisenbahn kann die Annahme von Gepäckstücken ohne die vorgeschriebene
-Kennzeichnung verweigern.
-Art. 22
 
 Verantwortlichkeit des Reisenden. Nachprüfung. Zuschlag
 
@@ -1779,14 +1781,15 @@ unzureichendem Nachweis kann die Eisenbahn eine Sicherheitsleistung verlangen.
 § 5. Das Reisegepäck ist auf dem Bahnhof auszuliefern, nach dem es abgefertigt
 worden ist. Auf rechtzeitiges Verlangen des Inhabers des Gepäckscheines kann es
 jedoch, wenn die Umstände es gestatten und keine zoll- oder sonstigen verwaltungsbehördlichen Vorschriften dem entgegenstehen, gegen Rückgabe des Gepäckscheines und, wenn es die Tarife vorschreiben, gegen Vorzeigen des Fahrausweises auf
+dem Aufgabebahnhof zurückgegeben oder auf einem Unterwegsbahnhof ausgeliefert
+werden.
+
 34
 
 Internationaler Eisenbahnverkehr – Übereink.
 
 0.742.403.1
 
-dem Aufgabebahnhof zurückgegeben oder auf einem Unterwegsbahnhof ausgeliefert
-werden.
 § 6. Der Inhaber des Gepäckscheines, dem das Reisegepäck nicht gemäss § 3 ausgeliefert wird, kann verlangen, dass ihm auf dem Gepäckschein Tag und Stunde
 bescheinigt werden, zu denen er die Auslieferung verlangt hat.
 § 7. Auf Verlangen des Berechtigten ist die Eisenbahn verpflichtet, das Reisegepäck
@@ -1833,6 +1836,8 @@ ausschliessen oder an Bedingungen knüpfen.
 § 3. Jeder Anspruch auf Erstattung gemäss den vorstehenden Paragraphen und
 gemäss Artikel 10 § 1 Buchstabe d) ist verwirkt, wenn er bei der Eisenbahn nicht
 binnen einer Frist von sechs Monaten geltend gemacht worden ist. Die Frist beginnt
+bei Fahrausweisen mit dem auf den Ablauf ihrer Geltungsdauer folgenden Tag und
+bei Gepäckscheinen mit dem Tag ihrer Ausfertigung.
 
 35
 
@@ -1840,8 +1845,6 @@ binnen einer Frist von sechs Monaten geltend gemacht worden ist. Die Frist begin
 
 Eisenbahnen
 
-bei Fahrausweisen mit dem auf den Ablauf ihrer Geltungsdauer folgenden Tag und
-bei Gepäckscheinen mit dem Tag ihrer Ausfertigung.
 § 4. Ist ein Tarif unrichtig angewendet worden oder sind bei der Berechnung oder
 bei der Erhebung des Beförderungspreises und sonstiger Kosten Fehler vorgekommen, so muss der zuviel oder zuwenig gezahlte Betrag von der Eisenbahn nur erstattet oder ihr nachgezahlt werden, wenn er 2 Rechnungseinheiten je Fahrausweis oder
 Gepäckschein übersteigt.
@@ -1887,13 +1890,13 @@ wenn der Unfall auf das Verhalten eines Dritten zurückzuführen ist und die
 Eisenbahn dieses Verhalten trotz Anwendung der nach Lage des Falles
 gebotenen Sorgfalt nicht vermeiden und dessen Folgen nicht abwenden
 konnte; ist die Haftung der Eisenbahn danach nicht ausgeschlossen, so haftet
+sie unter den Beschränkungen der Einheitlichen Rechtsvorschriften voll,
+unbeschadet eines etwaigen Rückgriffsrechtes gegen den Dritten.
 
 Internationaler Eisenbahnverkehr – Übereink.
 
 0.742.403.1
 
-sie unter den Beschränkungen der Einheitlichen Rechtsvorschriften voll,
-unbeschadet eines etwaigen Rückgriffsrechtes gegen den Dritten.
 § 3. Eine etwaige Haftung der Eisenbahn in den in § 1 nicht vorgesehenen Fällen
 wird durch die Einheitlichen Rechtsvorschriften nicht berührt.
 § 4. Die haftbare Eisenbahn im Sinne dieses Kapitels ist diejenige Eisenbahn, die
@@ -1945,6 +1948,7 @@ und Verletzung
 
 § 1. Der in den Artikeln 27 § 2 und 28 Buchstabe b) vorgesehene Schadenersatz ist
 in Form eines Kapitalbetrages zu leisten. Ist jedoch nach Landesrecht die Zuerkennung einer Rente zulässig, so wird der Schadenersatz in dieser Form geleistet, wenn
+der verletzte Reisende oder die nach Artikel 27 § 2 Anspruchsberechtigten die Zahlung einer Rente verlangen.
 
 37
 
@@ -1952,7 +1956,6 @@ in Form eines Kapitalbetrages zu leisten. Ist jedoch nach Landesrecht die Zuerke
 
 Eisenbahnen
 
-der verletzte Reisende oder die nach Artikel 27 § 2 Anspruchsberechtigten die Zahlung einer Rente verlangen.
 § 2. Die Höhe des gemäss § 1 zu leistenden Schadenersatzes bestimmt das Landesrecht. Bei Anwendung der Einheitlichen Rechtsvorschriften gilt jedoch für jeden
 Reisenden eine Höchstgrenze von 70 000 Rechnungseinheiten für den Kapitalbetrag
 oder eine diesem Betrag entsprechende Jahresrente, sofern das Landesrecht eine
@@ -2143,7 +2146,7 @@ für den nicht verlorenen Teil geleistet.
 § 4. Bei einer Beschädigung des Reisegepäcks, die nicht Folge der verspäteten Auslieferung ist, wird die Entschädigung gemäss § 1 gegebenenfalls neben der des Artikels 39 geleistet.
 § 5. In keinem Fall darf die Entschädigung gemäss § 1 zuzüglich derjenigen der
 Artikel 38 und 39 insgesamt höher sein als die Entschädigung bei gänzlichem Verlust des Reisegepäcks.
-Art. 4125
+Art. 4126
 
 Begleitete Kraftfahrzeuge
 
@@ -2155,7 +2158,7 @@ nicht übersteigen darf.
 Umstand eine Verspätung und verzichtet der Berechtigte deshalb auf die Durchführung des Beförderungsvertrages, so wird ihm der Beförderungspreis für das Fahrzeug und die Reisenden erstattet. Weist er nach, dass aus dieser Verspätung ein
 Schaden entstanden ist, so kann er ausserdem eine Entschädigung verlangen, deren
 Betrag den Beförderungspreis für das Fahrzeug nicht übersteigen darf.
-25
+26
 
 Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. II.
 
@@ -2176,7 +2179,7 @@ bei der Beförderung von begleiteten Kraftfahrzeugen.
 
 Kapitel III
 Gemeinsame Bestimmungen über die Haftung
-Art. 4226
+Art. 4227
 
 Entschädigung bei Vorsatz oder grober Fahrlässigkeit
 
@@ -2184,7 +2187,7 @@ Ist der Schaden auf Vorsatz oder grobe Fahrlässigkeit der Eisenbahn zurückzuf�
 Rechtsvorschriften sowie die Bestimmungen des Landesrechtes, die den Schadenersatz auf einen festen Betrag begrenzen, keine Anwendung.
 Im Falle grober Fahrlässigkeit ist die Entschädigung für Verlust, Beschädigung oder
 verspätete Auslieferung des Reisegepäcks jedoch auf das Doppelte der in den Artikeln 38 bis 41 vorgesehenen Höchstbeträge begrenzt.
-Art. 4327
+Art. 4328
 
 Verzinsung der Entschädigung
 
@@ -2200,8 +2203,8 @@ Behandlung der Reklamation erforderlichen Belege nicht innerhalb einer ihm
 gestellten angemessenen Frist vor, so ist der Lauf der Zinsen vom Ablauf dieser Frist
 an bis zur Übergabe dieser Belege gehemmt.
 
-26
 27
+28
 
 42
 
@@ -2367,7 +2370,7 @@ und Verletzung von Reisenden
 § 1. Alle Ansprüche des Berechtigten auf Grund der Haftung der Eisenbahn bei
 Tötung und Verletzung von Reisenden sind erloschen, wenn er den Unfall des Reisenden nicht spätestens drei Monate, nachdem er vom Schaden Kenntnis erlangt hat,
 einer der Eisenbahnen anzeigt, bei denen die Reklamation gemäss Artikel 49 § 1
-eingereicht werden kann.28
+eingereicht werden kann.29
 Zeigt der Berechtigte der Eisenbahn den Unfall mündlich an, so hat diese ihm über
 die mündliche Anzeige eine Bestätigung auszustellen.
 § 2. Die Ansprüche erlöschen jedoch nicht, wenn
@@ -2399,7 +2402,7 @@ Erlöschen der Ansprüche aus dem Gepäckbeförderungsvertrag
 Beschädigung oder verspäteter Auslieferung erloschen.
 § 2. Die Ansprüche erlöschen jedoch nicht:
 
-28
+29
 
 46
 
@@ -2461,7 +2464,7 @@ wegen eines auf Vorsatz zurückzuführenden Schadens;
 
 b)
 
-im Fall eines Betruges.29
+im Fall eines Betruges.30
 
 § 3. Die Verjährung gemäss § 2 beginnt bei Ansprüchen
 a)
@@ -2494,7 +2497,7 @@ Der als Beginn der Verjährung bezeichnete Tag ist in keinem Fall in der Frist i
 § 4. Bei Einreichung einer Reklamation gemäss Artikel 49 mit den erforderlichen
 Belegen ist der Lauf der Verjährung bis zu dem Tage gehemmt, an dem die Eisenbahn die Reklamation durch schriftlichen Bescheid zurückweist und die Belege
 zurückgibt. Wird der Reklamation teilweise stattgegeben, so beginnt die Verjährung
-für den noch streitigen Teil der Reklamation wieder zu laufen. Wer sich auf die Ein29
+für den noch streitigen Teil der Reklamation wieder zu laufen. Wer sich auf die Ein30
 
 Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. II.
 
@@ -2607,7 +2610,7 @@ treffen haben.
 
 Eisenbahnen
 
-Anhang B30
+Anhang B31
 
 Einheitliche Rechtsvorschriften für den Vertrag
 über die internationale Eisenbahnbeförderung
@@ -2622,7 +2625,7 @@ Anwendungsbereich
 durchgehendem Frachtbrief zur Beförderung auf einem Wege aufgegeben werden,
 der die Gebiete mindestens zweier Mitgliedstaaten berührt und ausschliesslich
 Linien umfasst, die in der Liste gemäss den Artikeln 3 und 10 des Übereinkommens
-eingetragen sind.31
+eingetragen sind.32
 § 2. In den Einheitlichen Rechtsvorschriften umfasst der Ausdruck «Bahnhof» die
 Bahnhöfe der Eisenbahnen, die Häfen der Schifffahrtslinien und alle anderen für die
 Ausführung des Beförderungsvertrages geöffneten Stellen der Beförderungsunternehmen.
@@ -2652,8 +2655,8 @@ Beförderungspflicht
 
 § 1. Die Eisenbahn ist verpflichtet, alle als Wagenladung aufgegebenen Güter
 gemäss den Einheitlichen Rechtsvorschriften zu befördern, sofern
-30
 31
+32
 
 50
 
@@ -3091,9 +3094,6 @@ eines Tarifschnittpunktes von Nachbarländern) gezahlt werden.
 § 3. Die Eisenbahn darf das Gut ausser in den Fällen gemäss Artikel 3 §§ 4 und 5
 und Artikel 33 § 1 nur unter folgenden Bedingungen auf einem anderen als dem vom
 Absender vorgeschriebenen Weg befördern:
-
-58
-
 a)
 
 Die Erfüllung der zoll- und sonstigen verwaltungsbehördlichen Vorschriften
@@ -3105,12 +3105,15 @@ b)
 Kosten und Lieferfrist dürfen nicht grösser sein als bei Berechnung über den
 vom Absender vorgeschriebenen Weg.
 
+Buchstabe a) gilt nicht für Stückgut, wenn eine der an der Beförderung beteiligten
+Eisenbahnen auf Grund einer Wegevorschrift in ihrer Ladeorganisation für den
+
+58
+
 Internationaler Eisenbahnverkehr – Übereink.
 
 0.742.403.1
 
-Buchstabe a) gilt nicht für Stückgut, wenn eine der an der Beförderung beteiligten
-Eisenbahnen auf Grund einer Wegevorschrift in ihrer Ladeorganisation für den
 internationalen Stückgutverkehr den vom Absender vorgeschriebenen Beförderungsweg nicht einhalten kann.
 § 4. Kosten und Lieferfrist werden vorbehaltlich des § 3 über den vom Absender
 vorgeschriebenen Beförderungsweg oder andernfalls über den von der Eisenbahn
@@ -3158,6 +3161,8 @@ Mehrwertsteuer als eine besondere Kostengattung anzusehen ist);
 «Franko Fracht einschliesslich ... bis X» (namentliche Bezeichnung
 eines Tarifschnittpunktes von Nachbarländern), wenn er ausser der
 Fracht bis X noch weitere Kosten übernimmt, unter Ausschluss aller
+Kosten, die sich auf das Nachbarland oder auf die anschliessende
+Eisenbahn beziehen; Ziffer 2 gilt sinngemäss;
 
 59
 
@@ -3165,8 +3170,6 @@ Fracht bis X noch weitere Kosten übernimmt, unter Ausschluss aller
 
 Eisenbahnen
 
-Kosten, die sich auf das Nachbarland oder auf die anschliessende
-Eisenbahn beziehen; Ziffer 2 gilt sinngemäss;
 b)
 
 «Franko aller Kosten», wenn er alle Kosten übernimmt (Fracht, Nebengebühren, Zölle und sonstige Kosten);
@@ -3201,14 +3204,7 @@ entsprechende aufgeschlüsselte Kostenrechnung auszuhändigen.
 § 8. Der Versandbahnhof muss im Frachtbrief und im Frachtbriefdoppel die als
 Frankatur erhobenen Kosten einzeln vermerken, soweit nicht die für den Versandbahnhof geltenden Vorschriften bestimmen, dass diese Kosten nur im Frachtbriefdoppel zu vermerken sind. In dem im § 7 erwähnten Fall sind diese Kosten weder im
 Frachtbrief noch im Frachtbriefdoppel zu vermerken.
-
-60
-
-Internationaler Eisenbahnverkehr – Übereink.
-
 Art. 16
-
-0.742.403.1
 
 Interesse an der Lieferung
 
@@ -3216,6 +3212,13 @@ Interesse an der Lieferung
 Betrag des Interesses muss im Frachtbrief in Ziffern angegeben und in der Währung
 des Versandlandes, in einer anderen durch die Tarife festgesetzten Währung oder in
 der Rechnungseinheit ausgedrückt werden.
+
+60
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
+
 § 2. Die Gebühr für die Angabe des Interesses an der Lieferung wird für die ganz in
 Betracht kommende Strecke gemäss den Tarifen der Versandbahn berechnet.
 Art. 17
@@ -3239,7 +3242,7 @@ des Frachtvertrages gemäss Artikel 30 § 1 aufgehoben oder herabgesetzt wird.
 § 5. Barvorschüsse sind nur in Anwendung der für den Versandbahnhof geltenden
 Vorschriften zugelassen.
 § 6. Der Betrag der Nachnahme und der Betrag des Barvorschusses muss im Frachtbrief in Ziffern angegeben werden.
-Art. 1832
+Art. 1833
 
 Haftung für die Angaben im Frachtbrief
 
@@ -3254,7 +3257,11 @@ Zustand, Verpackung und Kennzeichnung des Gutes
 § 1. Nimmt die Eisenbahn ein Gut zur Beförderung an, das offensichtlich Spuren
 von Beschädigungen aufweist, so kann sie verlangen, dass der Zustand des Gutes im
 Frachtbrief angegeben wird.
-32
+§ 2. Der Absender hat das Gut, soweit dessen Natur eine Verpackung erfordern, so
+zu verpacken, dass es gegen gänzlichen oder teilweisen Verlust und gegen Beschädigung während der Beförderung geschützt ist und weder Personen verletzen noch
+Betriebsmittel oder andere Güter beschädigen kann.
+
+33
 
 Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
 
@@ -3264,9 +3271,6 @@ Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
 
 Eisenbahnen
 
-§ 2. Der Absender hat das Gut, soweit dessen Natur eine Verpackung erfordern, so
-zu verpacken, dass es gegen gänzlichen oder teilweisen Verlust und gegen Beschädigung während der Beförderung geschützt ist und weder Personen verletzen noch
-Betriebsmittel oder andere Güter beschädigen kann.
 Im Übrigen muss die Verpackung den für den Versandbahnhof geltenden Vorschriften entsprechen.
 § 3. Hat der Absender § 2 nicht eingehalten, so kann die Eisenbahn die Annahme
 des Gutes verweigern oder verlangen, dass der Absender im Frachtbrief das Fehlen
@@ -3300,18 +3304,18 @@ Rechtsvorschriften etwas anderes bestimmen, nach den internationalen Tarifen.
 Bestehen keine solchen Tarife oder enthalten sie keine Bestimmungen darüber, so
 sind die für den Versandbahnhof geltenden Vorschriften für die ganze Strecke
 massgebend.
+§ 5. Das Verschliessen der Wagen richtet sich nach den für den Versandbahnhof
+geltenden Vorschriften.
+Der Absender hat im Frachtbrief die Anzahl und die Bezeichnung der Verschlüsse
+anzugeben, die er am Wagen anbringt.
 
 62
 
 Internationaler Eisenbahnverkehr – Übereink.
 
-0.742.403.1
-
-§ 5. Das Verschliessen der Wagen richtet sich nach den für den Versandbahnhof
-geltenden Vorschriften.
-Der Absender hat im Frachtbrief die Anzahl und die Bezeichnung der Verschlüsse
-anzugeben, die er am Wagen anbringt.
 Art. 21
+
+0.742.403.1
 
 Nachprüfung
 
@@ -3352,12 +3356,7 @@ der Unterschied nicht mehr als zwei Prozent der durch den Versandbahnhof
 festgestellten Masse oder andernfalls der vom Absender angegebenen Masse
 beträgt.
 
-63
-
-0.742.403.1
 Art. 23
-
-Eisenbahnen
 
 Überschreitung der Lastgrenze
 
@@ -3365,6 +3364,13 @@ Eisenbahnen
 einem Wagen eine Überschreitung der Lastgrenze festgestellt, so kann die Überlast
 aus dem Wagen entfernt werden, selbst wenn kein Frachtzuschlag zu erheben ist.
 Gegebenenfalls ist der Absender, im Falle der Abänderung des Frachtvertrages
+
+63
+
+0.742.403.1
+
+Eisenbahnen
+
 gemäss Artikel 31 der Empfänger, unverzüglich zu ersuchen, wegen der Überlast
 eine Anweisung zu erteilen.
 § 2. Unbeschadet der Zahlung der Frachtzuschläge gemäss Artikel 24 wird die
@@ -3397,14 +3403,7 @@ Lastgrenze überschreitenden Masse, wenn der Wagen vom Absender beladen wurde.
 § 3. Die Höhe der Frachtzuschläge und der Grund für ihre Erhebung sind im Frachtbrief zu vermerken.
 § 4. Die Zusatzbestimmungen präzisieren die Fälle, in denen kein Frachtzuschlag
 erhoben werden kann.
-
-64
-
-Internationaler Eisenbahnverkehr – Übereink.
-
 Art. 25
-
-0.742.403.1
 
 Papiere für die Erfüllung verwaltungsbehördlicher Vorschriften.
 Zollverschluss
@@ -3413,6 +3412,13 @@ Zollverschluss
 der zoll- und sonstigen verwaltungsbehördlichen Vorschriften vor der Ablieferung
 des Gutes erforderlich sind. Diese Papiere dürfen nur Güter betreffen, die im selben
 Frachtbrief aufgeführt sind, soweit nicht die zoll- oder sonstigen verwaltungsbehördlichen Vorschriften oder die Tarife etwas anderes bestimmen.
+
+64
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
+
 Sind jedoch solche Papiere dem Frachtbrief nicht beigegeben oder sind sie vom
 Empfänger beizubringen, so hat der Absender im Frachtbrief den Bahnhof, das
 Zollamt oder eine andere amtliche Stelle anzugeben, wo diese Papiere der Eisenbahn
@@ -3448,12 +3454,6 @@ a)
 dass er selbst oder sein Beauftragter dieser Behandlung beiwohnt, um alle
 Auskünfte zu geben und sachdienliche Erklärungen vorzubringen;
 
-65
-
-0.742.403.1
-
-Eisenbahnen
-
 b)
 
 dass er selbst oder sein Beauftragter die Behandlung betreibt, soweit die
@@ -3466,6 +3466,12 @@ dass, sofern er selbst oder sein Beauftragter der Behandlung beiwohnt oder
 sie betreibt, er den Zoll und andere Kosten zahlt, soweit die Gesetze und
 Vorschriften des Staates, in dem diese Behandlung vorgenommen wird, die
 Zahlung durch ihn zulassen.
+
+65
+
+0.742.403.1
+
+Eisenbahnen
 
 Weder der Absender noch der verfügungsberechtigte Empfänger, noch ihr Beauftragter dürfen das Gut in Besitz nehmen.
 § 4. Hat der Absender für die Erfüllung der zoll- oder sonstigen verwaltungsbehördlichen Vorschriften einen Bahnhof bezeichnet, auf dem dies wegen der geltenden Vorschriften nicht möglich ist, oder hat er dafür ein anderes Verfahren vorgeschrieben, das nicht ausführbar ist, so handelt die Eisenbahn so, wie es ihr für den
@@ -3491,13 +3497,6 @@ Abmachungen aufgenommen werden, die von den §§ 3 bis 9 abweichen dürfen.
 Die Lieferfristen dürfen in keinem Falle länger sein, als sie sich aus den folgenden
 Paragraphen ergeben.
 § 2. Soweit keine Lieferfristen gemäss § 1 festgesetzt sind, betragen die Höchstlieferfristen vorbehaltlich der folgenden Paragraphen:
-
-66
-
-0.742.403.1
-
-Internationaler Eisenbahnverkehr – Übereink.
-
 a)
 
 b)
@@ -3517,6 +3516,12 @@ Beförderungsfrist je angefangene 200 km
 24 Stunden
 
 Alle Entfernungen beziehen sich auf Tarifkilometer.
+66
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
+
 § 3. Die Abfertigungsfrist ist ohne Rücksicht auf die Zahl der beteiligten Eisenbahnen nur einmal zu rechnen. Die Beförderungsfrist ist nach der Gesamtentfernung
 zwischen dem Versand- und dem Bestimmungsbahnhof zu berechnen.
 § 4. Die Eisenbahn darf Zuschlagsfristen von bestimmter Dauer für folgende Fälle
@@ -3569,12 +3574,7 @@ e)
 Umladen oder Zurechtladen infolge mangelhafter Verladung durch den
 Absender;
 
-67
-
-0.742.403.1
 f)
-
-Eisenbahnen
 
 jede Verkehrsunterbrechung, durch die der Beginn oder die Fortsetzung der
 Beförderung zeitweilig verhindert wird.
@@ -3584,7 +3584,14 @@ können gegebenenfalls in anderer Weise bewiesen werden.
 § 8. Die Lieferfrist ruht an Sonntagen und gesetzlichen Feiertagen. Sie ruht an
 Samstagen, wenn in einem Staat die geltenden Vorschriften dies an diesen Tagen für
 ihren Eisenbahnbinnengüterverkehr vorsehen.
-§ 9. Würde die Lieferfrist nach Schluss der Dienststunden des Bestimmungsbahnhofes ablaufen, so endet sie erst zwei Stunden nach dem darauffolgenden Dienstbeginn.
+
+67
+
+0.742.403.1
+
+Eisenbahnen
+
+§ 9. Würde die Lieferfrist nach Schluss der Dienststunden des Bestimmungsbahnhofes ablaufen, so endet sie erst zwei Stunden nach dem darauf folgenden Dienstbeginn.
 ...
 § 10. Die Lieferfrist ist gewahrt, wenn vor ihrem Ablauf
 a)
@@ -3630,6 +3637,11 @@ ist, ihm das Gut anderswo als auf dem Bestimmungsbahnhof zuzustellen, sei es auf
 einem Anschlussgleis, an seinem Wohnsitz oder in einer Güternebenstelle der
 Eisenbahn. Wenn die Eisenbahn das Gut auf einem Anschlussgleis, am Wohnsitz
 des Empfängers oder in einer Güternebenstelle zustellt oder zustellen lässt, gilt das
+Gut mit dieser Zustellung als abgeliefert. Vorbehaltlich abweichender Abmachung
+zwischen der Eisenbahn und dem Anschlussgleisbenutzer fallen die von der Eisenbahn auf Rechnung und unter Leitung dieses Benutzers vorgenommenen Verrichtungen nicht unter den Beförderungsvertrag.
+§ 4. Nach Ankunft des Gutes auf dem Bestimmungsbahnhof kann der Empfänger
+von der Eisenbahn die Übergabe des Frachtbriefes und die Ablieferung des Gutes
+verlangen.
 
 68
 
@@ -3637,11 +3649,6 @@ Internationaler Eisenbahnverkehr – Übereink.
 
 0.742.403.1
 
-Gut mit dieser Zustellung als abgeliefert. Vorbehaltlich abweichender Abmachung
-zwischen der Eisenbahn und dem Anschlussgleisbenutzer fallen die von der Eisenbahn auf Rechnung und unter Leitung dieses Benutzers vorgenommenen Verrichtungen nicht unter den Beförderungsvertrag.
-§ 4. Nach Ankunft des Gutes auf dem Bestimmungsbahnhof kann der Empfänger
-von der Eisenbahn die Übergabe des Frachtbriefes und die Ablieferung des Gutes
-verlangen.
 Ist der Verlust des Gutes festgestellt oder ist das Gut innerhalb der in Artikel 39 § 1
 vorgesehenen Frist nicht angekommen, so kann der Empfänger seine Rechte aus
 dem Frachtvertrag im eigenen Namen gegen die Eisenbahn geltend machen.
@@ -3668,12 +3675,6 @@ Legt der Berechtigte der Eisenbahn die zur abschliessenden Behandlung der Reklam
 Frist vor, so ist der Lauf der Zinsen vom Ablauf dieser Frist an bis zur Übergabe
 dieser Belege gehemmt.
 
-69
-
-0.742.403.1
-
-Eisenbahnen
-
 Titel III
 Abänderung des Frachtvertrages
 Art. 30
@@ -3698,8 +3699,12 @@ d)
 
 die Ablieferung des Gutes an eine andere Person als den im Frachtbrief
 angegebenen Empfänger;
+69
 
+0.742.403.1
 e)
+
+Eisenbahnen
 
 die Ablieferung des Gutes auf einem anderen als dem im Frachtbrief angegebenen Bestimmungsbahnhof;
 
@@ -3735,9 +3740,6 @@ Schaden, wenn der Absender ihm das Doppel übergeben hat. Sie hat aber in keinem
 Fall einen höheren Schadenersatz zu leisten als bei Verlust des Gutes.
 § 4. Das Recht des Absenders zur Abänderung des Frachtvertrages erlischt, auch
 wenn er das Frachtbriefdoppel besitzt, in den Fällen, in denen der Empfänger
-
-70
-
 a)
 
 den Frachtbrief eingelöst;
@@ -3750,11 +3752,7 @@ c)
 
 seine Rechte gemäss Artikel 28 § 4 geltend gemacht hat oder
 
-Internationaler Eisenbahnverkehr – Übereink.
-
 d)
-
-0.742.403.1
 
 gemäss Artikel 31 verfügungsberechtigt ist, sobald die Sendung in das Zollgebiet des Bestimmungslandes gelangt ist.
 
@@ -3768,7 +3766,13 @@ Abänderung durch den Empfänger
 Kosten nicht übernommen und auch nicht den Vermerk «Empfänger nicht verfügungsberechtigt» im Frachtbrief angebracht, so kann der Empfänger den Frachtvertrag durch nachträgliche Verfügung abändern, indem er vorschreibt:
 a)
 
+70
+
 das Anhalten des Gutes unterwegs;
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
 
 b)
 
@@ -3816,13 +3820,7 @@ gemäss § 1 Buchstabe c) eine Person bezeichnet hat und sie den Frachtbrief
 eingelöst, das Gut angenommen oder ihre Rechte gemäss Artikel 28 § 4 geltend gemacht hat.
 
 § 4. Hat der Empfänger vorgeschrieben, dass das Gut einer anderen Person abzuliefern ist, so ist sie nicht berechtigt, den Frachtvertrag abzuändern.
-
-71
-
-0.742.403.1
 Art. 32
-
-Eisenbahnen
 
 Ausführung der nachträglichen Verfügungen
 
@@ -3846,9 +3844,15 @@ d)
 
 bei Änderung des Bestimmungsbahnhofes der Wert des Gutes nach dem
 Ermessen der Eisenbahn nicht alle Kosten deckt, mit denen das Gut bis zum
+
+71
+
+0.742.403.1
+
+Eisenbahnen
+
 neuen Bestimmungsbahnhof belastet wird, es sei denn, diese Kosten werden
 sofort gezahlt oder ihre Zahlung gesichert.
-
 Derjenige, der verfügt hat, ist so bald wie möglich von den Hindernissen zu verständigen, die der Ausführung seiner Verfügung entgegenstehen.
 Konnte die Eisenbahn diese Hindernisse nicht voraussehen, so trägt derjenige, der
 verfügt hat, alle Folgen, die sich daraus ergeben, dass die Eisenbahn seine Verfügung auszuführen begonnen hat.
@@ -3871,13 +3875,6 @@ Massnahmen gemäss Artikel 3 § 4 ist sie nicht verpflichtet, eine Anweisung ein
 eintreten sollte, Anweisungen erteilen.
 Ist die Eisenbahn der Ansicht, dass diese nicht ausgeführt werden können, so ersucht
 sie um neue Anweisungen.
-
-72
-
-Internationaler Eisenbahnverkehr – Übereink.
-
-0.742.403.1
-
 § 4. Ändern die Anweisungen des Absenders die Bezeichnung des Empfängers oder
 des Bestimmungsbahnhofes oder werden sie dem Bahnhof erteilt, auf dem sich das
 Gut befindet, so muss der Absender die Anweisungen in das Frachtbriefdoppel eintragen und es der Eisenbahn vorlegen.
@@ -3888,6 +3885,12 @@ Fall einen höheren Schadenersatz zu leisten als bei Verlust des Gutes.
 § 6. Erteilt der Absender auf die Benachrichtigung von einem Beförderungshindernis hin innerhalb angemessener Frist keine ausführbaren Anweisungen, so verfährt
 die Eisenbahn gemäss den Vorschriften über Ablieferungshindernisse, die an dem
 Ort gelten, an dem das Gut angehalten worden ist.
+72
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
+
 Ist das Gut verkauft worden, so ist der Erlös nach Abzug der Kosten, die das Gut
 belasten, zur Verfügung des Absenders zu halten. Ist der Erlös geringer als diese
 Kosten, so hat der Absender den Unterschied zu zahlen.
@@ -3916,16 +3919,16 @@ obliegt, gemäss den am Ort der Ablieferung geltenden Vorschriften.
 Ist das Gut verkauft worden, so ist der Erlös nach Abzug der Kosten, die das Gut
 belasten, zur Verfügung des Absenders zu halten. Ist der Erlös geringer als diese
 Kosten, so hat der Absender den Unterschied zu zahlen.
+§ 6. Tritt das Ablieferungshindernis ein, nachdem der Empfänger den Frachtvertrag
+gemäss Artikel 31 abgeändert hat, so hat die Eisenbahn diesen Empfänger zu
+benachrichtigen. Die §§ 1, 2 und 6 gelten sinngemäss.
+§ 7. Für die gemäss Artikel 34 ausgeführten Beförderungen gilt Artikel 32.
+
 73
 
 0.742.403.1
 
 Eisenbahnen
-
-§ 6. Tritt das Ablieferungshindernis ein, nachdem der Empfänger den Frachtvertrag
-gemäss Artikel 31 abgeändert hat, so hat die Eisenbahn diesen Empfänger zu
-benachrichtigen. Die §§ 1, 2 und 6 gelten sinngemäss.
-§ 7. Für die gemäss Artikel 34 ausgeführten Beförderungen gilt Artikel 32.
 
 Titel IV
 Haftung
@@ -3969,10 +3972,6 @@ Verladen der Güter durch den Absender oder Ausladen durch den Empfänger gemäs
 aufgenommenen Abmachung zwischen dem Absender und der Eisenbahn
 oder einer Abmachung zwischen dem Empfänger und der Eisenbahn;
 
-Internationaler Eisenbahnverkehr – Übereink.
-
-0.742.403.1
-
 d)
 
 mangelhafte Verladung, sofern die Verladung vom Absender gemäss den
@@ -3983,6 +3982,10 @@ e)
 
 Erfüllung der zoll- oder sonstigen verwaltungsbehördlichen Vorschriften
 durch den Absender, den Empfänger oder einen Beauftragten;
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
 
 f)
 
@@ -4031,17 +4034,16 @@ Neuaufgabe angekommen ist.
 § 2. Diese Vermutung gilt auch dann, wenn der der Neuaufgabe vorangehende
 Frachtvertrag den Einheitlichen Rechtsvorschriften nicht unterstellt war, sofern sie
 bei direkter Aufgabe vom ursprünglichen Versandbahnhof bis zum letzten Bestimmungsbahnhof anzuwenden gewesen wären.
-75
-
-0.742.403.1
-
-Eisenbahnen
-
 Diese Vermutung gilt ferner, wenn der der Neuaufgabe vorangehende Frachtvertrag
 einem anderen, vergleichbaren internationalen Übereinkommen über die durchgehende internationale Eisenbahnbeförderung unterstellt war und dieses eine gleiche
 Rechtsvermutung zugunsten von Sendungen enthält, die gemäss den Einheitlichen
 Rechtsvorschriften aufgegeben wurden.
+75
+
+0.742.403.1
 Art. 39
+
+Eisenbahnen
 
 Vermutung für den Verlust des Gutes
 
@@ -4068,12 +4070,20 @@ weiteren Schadenersatz eine Entschädigung zu zahlen, die nach dem Börsenpreis,
 andernfalls nach dem Marktpreis, und mangels beider nach dem gemeinen Wert von
 Gütern gleicher Art und Beschaffenheit an dem Tag und an dem Ort, an dem das Gut
 zur Beförderung angenommen worden ist, berechnet wird.
-§ 2. Die Entschädigung darf vorbehaltlich der in Artikel 45 vorgesehenen Begrenzung 17 Rechnungseinheiten je fehlendes Kilogramm Bruttomasse nicht übersteigen.33
+§ 2. Die Entschädigung darf vorbehaltlich der in Artikel 45 vorgesehenen Begrenzung 17 Rechnungseinheiten je fehlendes Kilogramm Bruttomasse nicht übersteigen.34
 § 3. Die Eisenbahn hat ausserdem Fracht, Zölle und sonstige aus Anlass der Beförderung des verlorenen Gutes gezahlte Beträge zu erstatten.
 § 4. Müssen bei der Berechnung der Entschädigung in ausländischer Währung ausgedrückte Beträge umgerechnet werden, so sind sie nach dem Kurs am Tag und am
-Ort der Zahlung der Entschädigung umzurechnen.34
-33
+Ort der Zahlung der Entschädigung umzurechnen.35
+Art. 41
+
+Haftung bei Schwund
+
+§ 1. Bei Gütern, die infolge ihrer natürlichen Beschaffenheit durch die Beförderung
+in der Regel einem Schwund ausgesetzt sind, haftet die Eisenbahn ohne Rücksicht
+auf die Länge der durchfahrenen Strecke nur für den Teil des Schwundes, der die
+folgenden Prozentsätze überschreitet: a) zwei Prozent der Masse für die flüssigen
 34
+35
 
 76
 
@@ -4082,16 +4092,8 @@ Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
 
 Internationaler Eisenbahnverkehr – Übereink.
 
-Art. 41
-
 0.742.403.1
 
-Haftung bei Schwund
-
-§ 1. Bei Gütern, die infolge ihrer natürlichen Beschaffenheit durch die Beförderung
-in der Regel einem Schwund ausgesetzt sind, haftet die Eisenbahn ohne Rücksicht
-auf die Länge der durchfahrenen Strecke nur für den Teil des Schwundes, der die
-folgenden Prozentsätze überschreitet: a) zwei Prozent der Masse für die flüssigen
 oder in feuchtem Zustand aufgegebenen Güter; b) ein Prozent der Masse für die
 trockenen Güter.
 § 2. Auf die Einschränkung der Haftung gemäss § 1 kann sich die Eisenbahn nicht
@@ -4130,11 +4132,15 @@ Entschädigung bei Überschreitung der Lieferfrist
 
 § 1. Ist durch die Überschreitung der Lieferfrist ein Schaden, einschliesslich einer
 Beschädigung, entstanden, so hat die Eisenbahn eine Entschädigung zu zahlen, die
-das Dreifache der Fracht nicht übersteigen darf.35
+das Dreifache der Fracht nicht übersteigen darf.36
 § 2. Bei gänzlichem Verlust des Gutes wird die Entschädigung gemäss § 1 nicht
 neben der des Artikels 40 geleistet.
+§ 3. Bei teilweisem Verlust des Gutes darf die Entschädigung gemäss §1 das Dreifache der auf den nicht verlorenen Teil der Sendung entfallenden Fracht nicht übersteigen.
+§ 4. Bei einer Beschädigung des Gutes, die nicht Folge der Lieferfristüberschreitung
+ist, wird die Entschädigung gemäss § 1 gegebenenfalls neben der des Artikels 42
+geleistet.
 
-35
+36
 
 Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
 
@@ -4144,10 +4150,6 @@ Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
 
 Eisenbahnen
 
-§ 3. Bei teilweisem Verlust des Gutes darf die Entschädigung gemäss §1 das Dreifache der auf den nicht verlorenen Teil der Sendung entfallenden Fracht nicht übersteigen.
-§ 4. Bei einer Beschädigung des Gutes, die nicht Folge der Lieferfristüberschreitung
-ist, wird die Entschädigung gemäss § 1 gegebenenfalls neben der des Artikels 42
-geleistet.
 § 5. In keinem Fall darf die Entschädigung gemäss § 1 zuzüglich derjenigen der
 Artikel 40 und 42 insgesamt höher sein als die Entschädigung bei gänzlichem Verlust des Gutes.
 § 6. Ist gemäss Artikel 27 § 1 die Lieferfrist auf Grund von Beförderungsplänen
@@ -4156,7 +4158,7 @@ Sind in diesem Falle die Lieferfristen gemäss Artikel 27 § 2 überschritten, s
 der Berechtigte entweder die im vorstehenden § 1 vorgesehene oder die in den
 angewandten internationalen Tarifen oder besonderen Abmachungen festgesetzte
 Entschädigung verlangen.
-Art. 4436
+Art. 4437
 
 Entschädigung bei Vorsatz oder grober Fahrlässigkeit
 
@@ -4184,23 +4186,25 @@ Entschädigung bei Angabe des Interesses an der Lieferung
 Bei Angabe des Interesses an der Lieferung kann ausser den in den Artikeln 40, 42,
 43 und 45 vorgesehenen Entschädigungen der Ersatz des weiteren nachgewiesenen
 Schadens bis zur Höhe des angegebenen Betrages beansprucht werden.
-36
-
-78
-
-Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
-
-Internationaler Eisenbahnverkehr – Übereink.
-
-Art. 4737
-
-0.742.403.1
+Art. 4738
 
 Verzinsung der Entschädigung
 
 § 1. Der Berechtigte kann auf die Entschädigung Zinsen in Höhe von fünf Prozent
 jährlich beanspruchen, und zwar vom Tage der Reklamation gemäss Artikel 53 oder,
 wenn keine Reklamation vorangegangen ist, vom Tage der Klageerhebung an.
+37
+38
+
+78
+
+Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
+Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
+
 § 2. Die Zinsen können nur beansprucht werden, wenn die Entschädigung 4 Rechnungseinheiten je Frachtbrief.
 § 3. Legt der Berechtigte der Eisenbahn die zur abschliessenden Behandlung der
 Reklamation erforderlichen Belege nicht innerhalb einer ihm gestellten angemessenen Frist vor, so ist der Lauf der Zinsen vom Ablauf dieser Frist an bis zur Übergabe
@@ -4216,9 +4220,6 @@ Verlust, die Beschädigung oder die Überschreitung der Lieferfrist auf der Sees
 vom Beginn des Einladens der Güter in das Schiff bis zu ihrer Ausladung aus dem
 Schiff entstanden ist.
 Diese Gründe für die Befreiung von der Haftung sind die folgenden:
-
-37
-
 a)
 
 Handlungen, Nachlässigkeit oder Unterlassungen des Kapitäns, der Schiffsbesatzung, des Lotsen oder der im Dienste des Frachtführers stehenden Personen bei der Führung oder beim Betrieb des Schiffes;
@@ -4251,7 +4252,10 @@ Verladung des Gutes auf Deck, sofern der Absender seine Einwilligung dazu
 im Frachtbrief gegeben hat und sofern das Gut nicht in Eisenbahnwagen
 befördert wird.
 
-Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
+Die vorstehenden Gründe für die Befreiung von der Haftung haben weder eine Aufhebung noch eine Einschränkung der allgemeinen Verpflichtungen des Frachtführers
+zur Folge, insbesondere nicht seiner Verpflichtung, die gehörige Sorgfalt anzuwenden, um das Schiff seetüchtig zu machen oder um es gehörig zu bemannen, einzurichten oder zu verproviantieren oder um alle Teile des Schiffes, in denen Güter
+verladen werden, für deren Aufnahme, Beförderung und Erhaltung einzurichten und
+instand zu setzen.
 
 79
 
@@ -4259,10 +4263,6 @@ Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
 
 Eisenbahnen
 
-Die vorstehenden Gründe für die Befreiung von der Haftung haben weder eine Aufhebung noch eine Einschränkung der allgemeinen Verpflichtungen des Frachtführers
-zur Folge, insbesondere nicht seiner Verpflichtung, die gehörige Sorgfalt anzuwenden, um das Schiff seetüchtig zu machen oder um es gehörig zu bemannen, einzurichten oder zu verproviantieren oder um alle Teile des Schiffes, in denen Güter
-verladen werden, für deren Aufnahme, Beförderung und Erhaltung einzurichten und
-instand zu setzen.
 Der Frachtführer ist jedoch auch in den genannten Fällen haftbar, wenn der Berechtigte beweist, dass der Verlust, die Beschädigung oder die Überschreitung der Lieferfrist auf einem Verschulden des Frachtführers, des Kapitäns, der Schiffsbesatzung, des Lotsen oder der im Dienste des Frachtführers stehenden Personen beruht,
 das nicht unter Buchstabe a) erwähnt ist.
 § 2. Wird eine Seestrecke durch mehrere Unternehmen bedient, die in der Liste
@@ -4290,14 +4290,7 @@ Die Eisenbahn haftet für ihre Bediensteten und für andere Personen, derer sie 
 bei der Ausführung der Beförderung bedient.
 Wenn jedoch diese Bediensteten und anderen Personen auf Verlangen eines Beteiligten Frachtbriefe ausstellen, Übersetzungen anfertigen oder sonstige der Eisenbahn nicht obliegende Verrichtungen besorgen, gelten sie als Beauftragte dessen, für
 den sie tätig sind.
-
-80
-
-Internationaler Eisenbahnverkehr – Übereink.
-
 Art. 51
-
-0.742.403.1
 
 Sonstige Ansprüche
 
@@ -4306,6 +4299,12 @@ kann gegen die Eisenbahn ein Anspruch auf Schadenersatz, auf welchem Rechtsgrund
 Beschränkungen geltend gemacht werden.
 Das gleiche gilt für Ansprüche gegen die Bediensteten und anderen Personen, für
 welche die Eisenbahn gemäss Artikel 50 haftet.
+
+80
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
 
 Titel V
 Geltendmachung von Ansprüchen
@@ -4337,13 +4336,6 @@ wenn dieser ihm übergeben worden ist.
 § 4. Der Frachtbrief, das Frachtbriefdoppel und die sonstigen Belege, die der
 Berechtigte der Reklamation beigeben will, sind im Original oder in Abschrift, auf
 Verlangen der Eisenbahn in gehörig beglaubigter Form, vorzulegen.
-
-81
-
-0.742.403.1
-
-Eisenbahnen
-
 Bei der abschliessenden Regelung der Reklamation kann die Eisenbahn die Vorlage
 des Frachtbriefes, des Frachtbriefdoppels oder der Bescheinigung über die Nachnahme im Original verlangen, um darauf die abschliessende Regelung zu vermerken.
 Art. 54
@@ -4353,6 +4345,13 @@ Eisenbahn berechtigte Personen
 
 § 1. Zur gerichtlichen Geltendmachung von Ansprüchen auf Erstattung von Beträgen, die auf Grund des Frachtvertrages gezahlt worden sind, ist nur berechtigt, wer
 die Zahlung geleistet hat.
+
+81
+
+0.742.403.1
+
+Eisenbahnen
+
 § 2. Zur gerichtlichen Geltendmachung von Ansprüchen aus Nachnahmen gemäss
 Artikel 17 ist nur der Absender berechtigt.
 § 3. Zur gerichtlichen Geltendmachung sonstiger Ansprüche aus dem Frachtvertrag
@@ -4388,13 +4387,6 @@ werden können
 § 1. Ansprüche auf Erstattung von Beträgen, die auf Grund des Frachtvertrages
 gezahlt worden sind, können gegen die Eisenbahn gerichtlich geltend gemacht werden, die den Betrag erhoben hat, oder gegen die Eisenbahn, zu deren Gunsten der
 Betrag erhoben worden ist.
-
-82
-
-Internationaler Eisenbahnverkehr – Übereink.
-
-0.742.403.1
-
 § 2. Ansprüche aus Nachnahmen gemäss Artikel 17 können nur gegen die Versandbahn gerichtlich geltend gemacht werden.
 § 3. Sonstige Ansprüche aus dem Frachtvertrag können gegen die Versandbahn, die
 Empfangsbahn oder diejenige Eisenbahn geltend gemacht werden, auf deren Linien
@@ -4402,6 +4394,13 @@ die den Anspruch begründende Tatsache eingetreten ist.
 Gegen die Empfangsbahn können diese Ansprüche auch dann gerichtlich geltend
 gemacht werden, wenn sie weder das Gut noch den Frachtbrief erhalten hat.
 § 4. Hat der Kläger die Wahl unter mehreren Eisenbahnen, so erlischt sein Wahlrecht, sobald die Klage gegen eine dieser Eisenbahnen eingereicht ist.
+
+82
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
+
 § 5. Im Wege der Widerklage oder der Einrede können Ansprüche auch gegen eine
 andere als die in den §§ 1, 2 und 3 genannten Eisenbahnen geltend gemacht werden,
 wenn sich die Klage auf denselben Frachtvertrag gründet.
@@ -4440,12 +4439,6 @@ Gutes durch den Berechtigten festgestellt worden ist, wenn er
 Schadens und spätestens sieben Tage nach der Annahme des Gutes verlangt und
 2. ausserdem beweist, dass der Schaden in der Zeit zwischen der Annahme zur Beförderung und der Ablieferung entstanden ist;
 
-83
-
-0.742.403.1
-
-Eisenbahnen
-
 c)
 
 bei Überschreitung der Lieferfrist, wenn der Berechtigte binnen 60 Tagen
@@ -4464,6 +4457,13 @@ Art. 58
 Verjährung der Ansprüche
 
 § 1. Ansprüche aus dem Frachtvertrag verjähren in einem Jahr.
+
+83
+
+0.742.403.1
+
+Eisenbahnen
+
 Die Verjährungsfrist beträgt jedoch zwei Jahre bei Ansprüchen
 a)
 
@@ -4485,11 +4485,11 @@ im Fall eines Betruges;
 e)
 
 aus einem der der Neuaufgabe vorangehenden Frachtverträge in dem in
-Artikel 38 § 1 vorgesehenen Falle.38
+Artikel 38 § 1 vorgesehenen Falle.39
 
 § 2. Die Verjährung beginnt bei Ansprüchen
 
-38
+39
 
 84
 
@@ -4515,12 +4515,6 @@ die Zahlung ihm obliegt,
 Tage, an dem die Eisenbahn dem Absender die in Artikel 15 § 7 vorgesehene Kostenrechnung übergibt; wird diese nicht übergeben, so
 beginnt die Frist für die Geltendmachung der Ansprüche der Eisenbahn
 mit dem dreissigsten Tage nach Ablauf der Lieferfrist;
-
-Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
-
-Internationaler Eisenbahnverkehr – Übereink.
-
-0.742.403.1
 
 d)
 
@@ -4548,6 +4542,12 @@ h)
 in allen anderen Fällen mit dem Tage, an dem das Recht geltend gemacht
 werden kann.
 
+Siehe die Änderung dieser Bestimmung in SR 0.742.403.11 Art. III.
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
+
 Der als Beginn der Verjährung bezeichnete Tag ist in keinem Fall in der Frist inbegriffen.
 § 3. Bei Einreichen einer Reklamation gemäss Artikel 53 mit den erforderlichen
 Belegen ist der Lauf der Verjährung bis zu dem Tage gehemmt, an dem die Eisenbahn die Reklamation durch schriftlichen Bescheid zurückweist und die Belege
@@ -4572,12 +4572,6 @@ Die Art und Weise der Zahlung wird durch Vereinbarungen zwischen den Eisenbahnen
 erhoben hat, obwohl sie der Absender gemäss Artikel 15 übernommen hatte.
 § 3. Liefert die Empfangsbahn das Gut ab, ohne die Kosten oder sonstige auf dem
 Frachtvertrag beruhende Forderungen einzuziehen, so haftet sie für diese Beträge.
-85
-
-0.742.403.1
-
-Eisenbahnen
-
 § 4. Hat das Zentralamt auf Verlangen einer der Gläubigereisenbahnen festgestellt,
 dass eine Eisenbahn nicht zahlt, so haben alle anderen Eisenbahnen, die an der
 Beförderung beteiligt gewesen sind, den Ausfall im Verhältnis ihrer Frachtanteile zu
@@ -4590,6 +4584,12 @@ Rückgriff bei Verlust oder Beschädigung
 § 1. Hat eine Eisenbahn gemäss den Einheitlichen Rechtsvorschriften eine Entschädigung für gänzlichen oder teilweisen Verlust oder für Beschädigung geleistet,
 so steht ihr ein Rückgriffsrecht gegen die Eisenbahnen, die an der Beförderung
 beteiligt gewesen sind, gemäss den folgenden Bestimmungen zu:
+85
+
+0.742.403.1
+
+Eisenbahnen
+
 a)
 
 die Eisenbahn, die den Schaden verursacht hat, haftet ausschliesslich dafür;
@@ -4615,9 +4615,6 @@ Rückgriff bei Überschreitung der Lieferfrist
 Entschädigung unter diese Eisenbahnen im Verhältnis der Dauer der auf ihren
 Linien entstandenen Verspätung aufzuteilen.
 § 2. Die in Artikel 27 festgesetzten Lieferfristen werden wie folgt aufgeteilt:
-
-86
-
 a)
 
 wenn zwei Eisenbahnen an der Beförderung beteiligt gewesen sind, wird
@@ -4630,14 +4627,7 @@ wenn drei oder mehr Eisenbahnen an der Beförderung beteiligt gewesen
 sind, wird
 1. die Abfertigungsfrist zu gleichen Teilen unter die Versandbahn und die
 Empfangsbahn aufgeteilt,
-
-Internationaler Eisenbahnverkehr – Übereink.
-
-2.
-
-0.742.403.1
-
-die Beförderungsfrist unter alle Eisenbahnen aufgeteilt:
+2. die Beförderungsfrist unter alle Eisenbahnen aufgeteilt:
 – ein Drittel zu gleichen Teilen,
 – zwei Drittel im Verhältnis der Tarifkilometer.
 
@@ -4652,6 +4642,13 @@ Rückgriffsverfahren
 
 § 1. Eine Eisenbahn, gegen die gemäss Artikel 60 oder 61 Rückgriff genommen
 wird, kann die Rechtmässigkeit der durch die rückgriffnehmende Eisenbahn geleisteten Zahlung nicht bestreiten, wenn die Entschädigung gerichtlich festgesetzt
+
+86
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
+
 worden ist, nachdem der erstgenannten Eisenbahn durch gehörige Streitverkündung
 die Möglichkeit gegeben war, dem Rechtsstreit beizutreten. Das Gericht der Hauptsache bestimmt die Fristen für die Streitverkündung und für den Beitritt.
 § 2. Die rückgriffnehmende Eisenbahn hat sämtliche Eisenbahnen, mit denen sie
@@ -4678,12 +4675,6 @@ Die Eisenbahnen können durch Vereinbarungen von den Bestimmungen dieses
 Titels über den gegenseitigen Rückgriff, mit Ausnahme derjenigen des Artikels 62
 § 5, abweichen.
 
-87
-
-0.742.403.1
-
-Eisenbahnen
-
 Titel VII
 Ausnahmebestimmungen
 Art. 65
@@ -4709,10 +4700,13 @@ jedem Fall vom Absender übernommen werden müssen;
 c)
 
 Sendungen nach oder aus dem sich in Schwierigkeiten befindenden Staat
-weder mit Nachnahme noch mit Barvorschüssen belastet werden dürfen,
-oder dass diese nur bis zu bestimmten Beträgen zugelassen sind;
+weder mit Nachnahme noch mit Barvorschüssen belastet werden dürfen, oder dass diese nur bis zu bestimmten Beträgen zugelassen sind;
+87
 
+0.742.403.1
 d)
+
+Eisenbahnen
 
 der Absender den Frachtvertrag hinsichtlich des Bestimmungslandes, der
 Zahlung der Kosten und der Nachnahme nicht abändern darf.
@@ -4736,14 +4730,7 @@ sind.
 betroffen.
 § 5. Ungeachtet der Bestimmungen dieses Artikels kann jeder Staat einseitige
 Massnahmen gemäss Artikel 3 § 4 Buchstabe b) ergreifen.
-
-88
-
-Internationaler Eisenbahnverkehr – Übereink.
-
 Art. 66
-
-0.742.403.1
 
 Abweichungen
 
@@ -4753,11 +4740,11 @@ in Anwendung besonderer Verträge, wie etwa die Verträge über die Europäische
 Gemeinschaft für Kohle und Stahl und die Europäische Wirtschaftsgemeinschaft, zu
 treffen haben.
 
-89
+88
 
 0.742.403.1
 
-Eisenbahnen
+Internationaler Eisenbahnverkehr – Übereink.
 
 Anlage I
 (Artikel 4 und 5)
@@ -4766,25 +4753,25 @@ Ordnung für die internationale Eisenbahnbeförderung
 gefährlicher Güter (RID)
 Diese Anlage erhält die Fassung, die der Fachmännische Ausschuss gemäss Artikel
 69 § 4 des Internationalen Übereinkommens über den Eisenbahnfrachtverkehr
-(CIM) vom 7. Februar 197039 für die Internationale Ordnung für die Beförderung
-gefährlicher Güter mit der Eisenbahn (RID)40, Anlage I zur CIM, beschliesst. Der
+(CIM) vom 7. Februar 197040 für die Internationale Ordnung für die Beförderung
+gefährlicher Güter mit der Eisenbahn (RID)41, Anlage I zur CIM, beschliesst. Der
 Fachmännische Ausschuss beschliesst auch die erforderlichen redaktionellen Anpassungen an das Übereinkommen über den internationalen Eisenbahnverkehr vom
 9. Mai 1980.
 
-39
 40
-
-90
+41
 
 [AS 1975 189 245]
 Das RID wird weder in der AS noch in der SR veröffentlicht. Separatdrucke mit
 Einschluss der genannten Änderungen können beim Bundesamt für Bauten und Logistik,
-Vertrieb Publikationen, 3003 Bern, bezogen werden (siehe AS 2000 1656, 2001 1609,
-2004 2967 3631).
+Verkauf Bundespublikationen, 3003 Bern, bezogen werden (siehe AS 2000 1656,
+2001 1609, 2004 2967 3631).
+
+89
 
 0.742.403.1
 
-Internationaler Eisenbahnverkehr – Übereink.
+Eisenbahnen
 
 Anlage II
 (Artikel 8 § 1)
@@ -4793,18 +4780,18 @@ Ordnung für die internationale Eisenbahnbeförderung
 von Privatwagen (RIP)
 Diese Anlage erhält die Fassung, die der Fachmännische Ausschuss gemäss Artikel
 69 § 4 des Internationalen Übereinkommens über den Eisenbahnfrachtverkehr
-(CIM) vom 7. Februar 197041 für die Internationale Ordnung für die Beförderung
+(CIM) vom 7. Februar 197042 für die Internationale Ordnung für die Beförderung
 von Privatwagen (RIP), Anlage IV zur CIM, beschliesst. Der Fachmännische Ausschuss beschliesst auch die erforderlichen redaktionellen Anpassungen an das Übereinkommen über den internationalen Eisenbahnverkehr vom 9. Mai 1980.
 
-41
+42
+
+90
 
 [AS 1975 189 252]
 
-91
-
 0.742.403.1
 
-Eisenbahnen
+Internationaler Eisenbahnverkehr – Übereink.
 
 Anlage III
 (Artikel 8 § 2)
@@ -4813,21 +4800,21 @@ Ordnung für die internationale Eisenbahnbeförderung
 von Containern (RICo)
 Diese Anlage erhält die Fassung, die der Fachmännische Ausschuss gemäss Artikel
 69 § 4 des Internationalen Übereinkommens über den Eisenbahnfrachtverkehr
-(CIM) vom 7. Februar 197042 für die Internationale Ordnung für die Beförderung
+(CIM) vom 7. Februar 197043 für die Internationale Ordnung für die Beförderung
 von Behältern (Containern) (RICo), Anlage V zur CIM, beschliesst. Der Fachmännische Ausschuss beschliesst auch die erforderlichen redaktionellen Anpassungen an
 das Übereinkommen über den internationalen Eisenbahnverkehr vom 9. Mai 1980.
 
-42
-
-92
+43
 
 [AS 1975 189 259]
 
+91
+
 0.742.403.1
 
-Internationaler Eisenbahnverkehr – Übereink.
+Eisenbahnen
 
-Anlage IV43
+Anlage IV44
 (Artikel 8 § 3)
 
 Ordnung für die internationale Eisenbahnbeförderung
@@ -4872,10 +4859,18 @@ stets kürzer sein als die Lieferfristen gemäss Artikel 27 der Einheitlichen Re
 Abweichungen von den Einheitlichen Rechtsvorschriften vorsehen. Es darf jedoch
 von den Artikeln 35 bis 38, 40 bis 42, 44 und 47 bis 58 der Einheitlichen Rechtsvorschriften nicht abgewichen werden.
 
-43
+44
+
+92
 
 Bereinigt gemäss Beschluss des Revisionsausschuss vom 31. Mai 1990, in Kraft seit
 1. Juni 1991 (AS 1991 1592).
+
+Internationaler Eisenbahnverkehr – Übereink.
+
+0.742.403.1
+
+§ 6. Wenn die vorstehenden Bestimmungen oder die Bestimmungen der internationalen Tarife dem nicht entgegenstehen, finden Expressgut die Einheitlichen Rechtsvorschriften Anwendung.
 
 93
 
@@ -4883,127 +4878,161 @@ Bereinigt gemäss Beschluss des Revisionsausschuss vom 31. Mai 1990, in Kraft se
 
 Eisenbahnen
 
-§ 6. Wenn die vorstehenden Bestimmungen oder die Bestimmungen der internationalen Tarife dem nicht entgegenstehen, finden Expressgut die Einheitlichen Rechtsvorschriften Anwendung.
-
-Geltungsbereich des Übereinkommens am 1. April 1993
+Geltungsbereich des Übereinkommens am 6. Juli 2004
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
-Inkrafttreten
-
 Albanien*
+Algerien
 Belgien
-Bulgarien*
-Dänemark*
-Deutschland
+Bosnien und Herzegowina
+Bulgarien
+Dänemark
+Deutschland*
 Finnland*
 Frankreich
 Griechenland
-Grossbritannien
 Irak*
 Iran*
 Irland
 Italien
-Jugoslawien
+Kroatien
+Lettland*
 Libanon
 Liechtenstein
+Litauen
 Luxemburg
 Marokko
+Mazedonien
 Monaco
-Niederlande*
+Niederlande
 Norwegen
 Österreich*
-Polen*
+Polen
 Portugal*
 Rumänien*
 Schweden*
 Schweiz
+Serbien
+Slowakei*
+Slowenien
 Spanien
 Syrien
-Tschechoslowakei*
+Tschechische Republik*
 Tunesien
 Türkei
-Ungarn
+Ukraine*
 
 1. Juni
-1984 B
+28. November
 2. Juni
-1983
+5. August
 15. Juli
-1982
 18. Juni
-1981
 27. Februar
-1985
 15. August
-1984
-3. September 1982
-23. September 1986
-10. Mai
-1983
-8. November 1984
+3. September
+23. September
+8. November
 12. April
-1985
-9. September 1986
+9. September
 1. März
-1985
-2. August
-1982
-1. Dezember 1983
+30. September
+23. Februar
+1. Dezember
 30. Januar
-1985
+22. September
 27. Juli
-1983
 2. Juni
-1987
-6. Dezember 1989 B
+27. Februar
+6. Dezember
 15. Januar
-1982
-12. September 1984
+12. September
 8. März
-1983
 7. Januar
-1985
 7. Juli
-1986
 14. Juni
-1983
 25. März
-1985
-8. November 1983
+8. November
+24. Januar
+24. März
+15. Dezember
 15. Januar
-1982
 11. Oktober
-1985
-28. Januar
-1983
+13. Dezember
 2. Juli
-1984
 20. Juni
-1985
-14. Januar
+11. September
+
+94
+
+In-Kraft-Treten
+
+1984 B
+1991
+1983
+1996 B
 1982
+1981
+1985
+1984
+1982
+1986
+1984
+1985
+1986
+1985
+1992 B
+2000 B
+1983
+1985
+1995 B
+1983
+1987
+1996 B
+1989 B
+1982
+1984
+1983
+1985
+1986
+1983
+1985
+1983
+2001 B
+1994 B
+1992 B
+1982
+1985
+1993 B
+1984
+1985
+2003 B
 
 1. Mai
+1. März
 1. Mai
+1. Oktober
 1. Mai
 1. Mai
 1. Mai
 1. Mai
 1. Mai
 1. November
-1. Mai
 1. Mai
 1. Oktober
 1. November
 1. Mai
+1. Dezember
+1. September
 1. Mai
 1. Mai
-1. Mai
+1. November
 1. Mai
 1. August
+1. Juni
 1. Februar
 1. Mai
 1. Mai
@@ -5013,21 +5042,20 @@ Ungarn
 1. Mai
 1. Mai
 1. Mai
+1. August
+1. Juni
+1. Februar
 1. Mai
 1. Juni
-1. Mai
+1. Februar
 1. Mai
 1. Oktober
-1. Mai
-
-*
-
-94
-
-Vorbehalte und Erklärungen siehe hiernach.
+1. Januar
 
 1985
+1992
 1985
+1996
 1985
 1985
 1985
@@ -5036,14 +5064,16 @@ Vorbehalte und Erklärungen siehe hiernach.
 1986
 1985
 1985
-1985
 1986
 1985
+1992
+2000
 1985
 1985
-1985
+1995
 1985
 1987
+1996
 1990
 1985
 1985
@@ -5053,77 +5083,54 @@ Vorbehalte und Erklärungen siehe hiernach.
 1985
 1985
 1985
+2001
+1994
+1993
 1985
 1986
+1994
 1985
 1985
-1985
-1985
-
-Internationaler Eisenbahnverkehr – Übereink.
+2004
 
 0.742.403.1
 
-Vorbehalte und Erklärungen
-Albanien
-1. Die Sozialistische Volksrepublik Albanien erklärt, dass in jedem Einzelfall die
-Zustimmung aller am Streitfall beteiligten Parteien notwendig ist, um eine Streitigkeit dem Schiedsgericht zu unterbreiten.
-2. Die Eisenbahnlinien der Sozialistischen Volksrepublik Albanien sind nur für die
-internationale Beförderung von Gütern offen.
-3. Der Beitritt der Sozialistischen Volksrepublik Albanien vollzieht sich mit dem
-Anschluss der albanischen Eisenbahnen an das internationale Eisenbahnnetz.
-Bulgarien
-In Übereinstimmung mit Artikel 12 Absatz 3 des Übereinkommens wird die Volksrepublik Bulgarien die Bestimmungen von Artikel 12 Absatz 1 nicht anwenden.
-In Übereinstimmung mit Artikel 3 Absatz 1 des Anhangs A des Übereinkommens
-behält sich die Volksrepublik Bulgarien das Recht vor, sämtliche Bestimmungen
-über die Haftung der Eisenbahn bei Tötung oder Verletzung von Reisenden nicht
-anzuwenden, wenn sich der Unfall auf ihrem Gebiet ereignet hat und der Reisende
-bulgarischer Staatsangehöriger ist oder in der Volksrepublik Bulgarien seinen
-gewöhnlichen Aufenthalt hat.
-Dänemark
-Gemäss den Bestimmungen von Artikel 3 des Anhangs A des Übereinkommens
-behält sich Dänemark das Recht vor, das Übereinkommen nicht anzuwenden, wenn
-sich der Unfall auf seinem Gebiet ereignet hat und der Reisende dänischer Staatsangehöriger ist oder in Dänemark seinen gewöhnlichen Aufenthalt hat.
-Finnland
-Gleicher Vorbehalt wie Dänemark.
-Irak
-Gleiche Vorbehalte wie Bulgarien.
-Iran
-Gleicher Vorbehalt wie Dänemark.
-Niederlande
-Das Übereinkommen gilt für das Königreich in Europa.
-Österreich
-Gleicher Vorbehalt wie Dänemark.
+Internationaler Eisenbahnverkehr – Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Ungarn
+Vereinigtes Königreich
+
+14. Januar
+10. Mai
+
+*
+
+In-Kraft-Treten
+
+1982
+1983
+
+1. Mai
+1. Mai
+
+1985
+1985
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Zwischenstaatlichen Organisation
+für den Internationalen Eisenbahnverkehr: www.otif.org eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 95
 
 0.742.403.1
 
-Eisenbahnen
-
-Polen
-Gemäss Artikel 12 Absatz 3 des Übereinkommens erklärt die Volksrepublik Polen,
-dass sie die in den Absätzen 1 und 2 enthaltenen Bestimmungen nicht anwenden
-wird.
-Gemäss Artikel 3 Absatz 1 des Anhangs A des Übereinkommens erklärt die Volksrepublik Polen, dass sie sämtliche Bestimmungen über die Haftung der Eisenbahn
-bei Tötung und Verletzung von Reisenden nicht anwenden wird, wenn sich der
-Unfall auf ihrem Gebiet ereignet hat und der Reisende polnischer Staatsangehöriger
-ist oder in Polen seinen gewöhnlichen Aufenthalt hat.
-Portugal
-1. In Übereinstimmung mit Artikel 12 Absatz 3 des Übereinkommens wird es nicht
-zulässig sein, Streitigkeiten, die aus der Anwendung der Einheitlichen Rechtsvorschriften CIV und der Einheitlichen Rechtsvorschriften CIM hervorgehen, nach
-Absatz 2 desselben Artikels, einem Schiedsgericht zu unterbreiten.
-2. In Übereinstimmung mit Artikel 3 Absatz 1 der Einheitlichen Rechtsvorschriften
-CIV wird die Gesamtheit der Bestimmungen dieser Rechtsvorschriften über die
-Verantwortlichkeit der Eisenbahn bei Tötung oder Verletzung von Reisenden auf
-Unfällen, die sich auf portugiesischem Gebiet ereignen, nicht anwendbar sein, wenn
-die geschädigten Personen portugiesische Staatsangehörige oder Ausländer sind, die
-ihren gewöhnlichen Aufenthalt in Portugal haben.
-Rumänien
-Gleiche Vorbehalte wie Bulgarien.
-Schweden
-Gleicher Vorbehalt wie Dänemark.
-Tschechoslowakei
-Gleiche Vorbehalte wie Bulgarien.
-
 96
+
+Eisenbahnen
