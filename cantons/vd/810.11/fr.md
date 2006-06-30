@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.11"
 title: "LOI sur les Hospices cantonaux"
 lang: "fr"
-version: "2000-12-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/70a1c786-3b46-43c3-a4ef-ab4f284d914a/html"
+version: "2006-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c4872c62-b965-46d7-b034-803382b09c35/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20061"
 format: "portal-html"
 ---
@@ -123,11 +123,11 @@ décrète
 
 ###### Art. 13b Plan stratégique de développement[^17]
 
-<sup>1</sup> Le Conseil d'Etat approuve le plan stratégique de développement des Hospices cantonaux, que ces derniers lui soumettent en association avec l'Université de Lausanne et sa Faculté de médecine. Ce plan vaut pour quatre ans. Il est actualisé chaque année.
+<sup>1</sup> Le Conseil d'Etat approuve le plan stratégique de développement des Hospices cantonaux, que ces derniers lui soumettent en association avec l'Université de Lausanne et sa Faculté de médecine. Ce plan vaut pour cinq ans. Il est actualisé chaque année.
 
 <sup>2</sup> Le plan stratégique de développement contient les principales intentions de développement dans le domaine des soins, des services, de la recherche, de l'enseignement et de l'administration et leurs conséquences en matière de qualité et de coût, tant d'investissement que d'exploitation.
 
-<sup>3</sup> Le Conseil d'Etat soumet au Grand Conseil, tous les quatre ans, un rapport sur le plan stratégique de développement.
+<sup>3</sup> Le Conseil d'Etat soumet au Grand Conseil, tous les cinq ans, un rapport sur le plan stratégique de développement.
 
 ###### Art. 13c Présentation au Grand Conseil[^18]
 
