@@ -3,114 +3,100 @@ jurisdiction: "OW"
 number: "661.2"
 title: "Gesetz über den Bürgschaftsfonds Obwalden"
 lang: "de"
-version: "2002-07-01"
-source: "https://www.lexfind.ch/tolv/69107/de"
+version: "2006-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/661.2/versions/569/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13506"
-format: "pdf"
+format: "lexwork"
 ---
 
 661.2
-Gesetz
-über den Bürgschaftsfonds Obwalden
-vom 24. Mai 20021
+
+Gesetz<br>über den Bürgschaftsfonds Obwalden
+
+vom 24.05.2002 (Stand 01.07.2006)
 
 Der Kantonsrat des Kantons Obwalden,
-gestützt auf Artikel 35 und 60 der Kantonsverfassung vom 19. Mai 19682,
+
+gestützt auf Artikel 35 und 60 der Kantonsverfassung vom 19. Mai 1968[^1],
+
 beschliesst:
-Art. 1
 
-Rechtsform
+###### Art. 1 Rechtsform
 
-Der Bürgschaftsfonds Obwalden (nachstehend Fonds genannt) ist eine
-selbstständige öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit
-mit Sitz in Sarnen.
-Art. 2
+<sup>1</sup> Der Bürgschaftsfonds Obwalden (nachstehend Fonds genannt) ist eine selbstständige öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit mit Sitz in Sarnen.
 
-Zweck
+###### Art. 2 Zweck
 
-Der Fonds bezweckt, für Unternehmen sowie Einwohner und Einwohnerinnen im Kanton auf zeitlich beschränkte Dauer die Bürgschaft für
-Darlehen, Kredite und Garantien zu übernehmen.
-Art. 3
+<sup>1</sup> Der Fonds bezweckt, für Unternehmen sowie Einwohner und Einwohnerinnen im Kanton auf zeitlich beschränkte Dauer die Bürgschaft für Darlehen, Kredite und Garantien zu übernehmen.
 
-Organisation
+###### Art. 3 Organisation
 
-Organe des Fonds sind der Bankrat (Verwaltungsbehörde), die Direktion
-(Geschäftsleitung) sowie die kantonsrätliche Rechnungsprüfungskommission (Kontrollstelle) der Obwaldner Kantonalbank.
-Art. 4
+<sup>1</sup> Organe des Fonds sind der Bankrat (Verwaltungsbehörde), die Direktion (Geschäftsleitung) sowie die externe Revisionsstelle (Kontrollstelle) der Obwaldner Kantonalbank. \*
 
-Reglement
+###### Art. 4 Reglement
 
-Der Bankrat regelt Art, Verwendung, Begrenzung und Sicherung der
-Bürgschaften sowie Geschäftsführung und Geschäftsbedingungen durch
-Reglement.
-Art. 5
+<sup>1</sup> Der Bankrat regelt Art, Verwendung, Begrenzung und Sicherung der Bürgschaften sowie Geschäftsführung und Geschäftsbedingungen durch Reglement.
 
-Bürgschaftsgläubiger
+###### Art. 5 Bürgschaftsgläubiger
 
-Der Fonds kann sich durch Bürgschaften nur gegenüber der Obwaldner
-Kantonalbank verpflichten.
-Art. 6
+<sup>1</sup> Der Fonds kann sich durch Bürgschaften nur gegenüber der Obwaldner Kantonalbank verpflichten.
 
-Grundkapital
+###### Art. 6 Grundkapital
 
-1
+<sup>1</sup> Für die Verbindlichkeiten des Fonds haften das Grundkapital und die Reserven.
 
-Für die Verbindlichkeiten des Fonds haften das Grundkapital und die
-Reserven.
+<sup>2</sup> Das Grundkapital beträgt höchstens Fr. 1 500 000.– und setzt sich aus Stammeinlagen und allfälligen Garantieverpflichtungen zusammen. Es wird von der Obwaldner Kantonalbank beschafft.
 
-2
+<sup>3</sup> Mindestens ein Fünftel des Grundkapitals soll aus Stammeinlagen bestehen.
 
-Das Grundkapital beträgt höchstens Fr. 1 500 000.– und setzt sich aus
-Stammeinlagen und allfälligen Garantieverpflichtungen zusammen. Es wird
-von der Obwaldner Kantonalbank beschafft.
+###### Art. 7 Verwendung des Ergebnisses
 
-3
+<sup>1</sup> Die Einnahmen des Fonds werden verwendet:
 
-Mindestens ein Fünftel des Grundkapitals soll aus Stammeinlagen
-bestehen.
-Art. 7
+- a. zur Deckung der Betriebsauslagen und allfälliger Bürgschaftsverluste;
+- b. zur Bezahlung allfälliger Rückversicherungsprämien;
+- c. zur Äufnung eines Reservefonds.
 
-Verwendung des Ergebnisses
+###### Art. 8 Liquidation
 
-Die Einnahmen des Fonds werden verwendet:
-a. zur Deckung der Betriebsauslagen und allfälliger Bürgschaftsverluste;
-b. zur Bezahlung allfälliger Rückversicherungsprämien;
-c. zur Äufnung eines Reservefonds.
+<sup>1</sup> Wird der Fonds aufgelöst oder seine Tätigkeit eingestellt, so fällt sein Liquidationsvermögen an die Obwaldner Kantonalbank zurück.
 
-Gesetz über den Bürgschaftsfonds Obwalden
+###### Art. 9 Aufhebung bisherigen Rechts
 
-Art. 8
+<sup>1</sup> Es werden aufgehoben:
 
-661.2
+- a. das Gesetz über die Schaffung eines kantonalen Bürgschaftsfonds vom 10. Mai 1953[^2];
+- b. der Kantonsratsbeschluss über die Bürgschaftsgrenze bei landwirtschaftlichen Liegenschaften sowie über die Erhöhung des Grundkapitals des kantonalen Bürgschaftsfonds vom 25. März 1988[^3].
 
-Liquidation
+###### Art. 10 Inkrafttreten
 
-Wird der Fonds aufgelöst oder seine Tätigkeit eingestellt, so fällt sein
-Liquidationsvermögen an die Obwaldner Kantonalbank zurück.
-Art. 9
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^4] Es unterliegt dem fakultativen Referendum.
 
-Aufhebung bisherigen Rechts
+**Informationen zum Erlass**
 
-Es werden aufgehoben:
-a. das Gesetz über die Schaffung eines kantonalen Bürgschaftsfonds vom
-10. Mai 19533;
-b. der Kantonsratsbeschluss über die Bürgschaftsgrenze bei landwirtschaftlichen Liegenschaften sowie über die Erhöhung des Grundkapitals
-des kantonalen Bürgschaftsfonds vom 25. März 19884.
-Art. 10
+Ursprüngliche Fundstelle: OGS 2002, 14
 
-Inkrafttreten
+geändert durch
 
-Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.5 Es unterliegt
-dem fakultativen Referendum.
+- das Gesetz über die Obwaldner Kantonalbank (Kantonalbankgesetz) vom 27. Januar 2006, in Kraft seit 1. Juli 2006 (OGS 2006, 95 und 47)
 
-1
-2
-3
-4
-5
+OGS 2002, 14
 
-ABl 2002, 653 und 869
-GDB 101
-LB IX, 150
-LB XX, 183
-Vom Regierungsrat auf 1. Juli 2002 in Kraft gesetzt
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.05.2002 | 01.07.2002 | Erlass | Erstfassung | OGS 2002, 14 |
+| 27.01.2006 | 01.07.2006 | Art. 3 Abs. 1 | geändert | OGS 2006, 95 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.05.2002 | 01.07.2002 | Erstfassung | OGS 2002, 14 |
+| Art. 3 Abs. 1 | 27.01.2006 | 01.07.2006 | geändert | OGS 2006, 95 |
+
+[^1]: GDB 101.0
+[^2]: OGS 1958, 54
+[^3]: OGS 1989, 63
+[^4]: Vom Regierungsrat auf 1. Juli 2002 in Kraft gesetzt
