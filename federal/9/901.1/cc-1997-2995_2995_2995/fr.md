@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995"
 title: "Loi fédérale du 21 mars 1997 sur l'aide aux investissements dans les régions de montagne (LIM)"
 short: "LIM"
 lang: "fr"
-version: "2004-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20040801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20040801-fr-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2995_2995_2995/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2995_2995_2995-20060701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ dans les régions de montagne
 901.1
 
 (LIM)
-du 21 mars 1997 (Etat le 20 juillet 2004)
+du 21 mars 1997 (Etat le 20 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 22quater et 31bis, al. 3, let. c, de la constitution1;
+vu les art. 22quater et 31bis, al. 3, let. c, de la constitution1,
 vu le message du Conseil fédéral du 28 février 19962,
 arrête:
 
@@ -306,8 +306,7 @@ Programme d’action pluriannuel
 
 1 L’organisme de développement régional établit, sur la base du programme régional
 
-de développement, un programme d’action pluriannuel qu’il met à jour chaque
-année.
+de développement, un programme d’action pluriannuel qu’il met à jour chaque année.
 2 Le programme d’action pluriannuel:
 
 a.
@@ -509,8 +508,9 @@ Freimettigen, Grosshöchstetten, Häutligen, Herbligen, Konolfingen, Linden, Mir
 8
 
 Mise à jour selon le ch. I des O du 13 déc. 1999 (RO 2000 179), du 9 janv. 2002
-(RO 2002 290), du 29 mai 2002 (RO 2002 2504), du 18 déc. 2002 (RO 2003 267) et
-l’art. 1 de l’O du 30 juin 2004, en vigueur depuis le 1er août 2004 (RO 2004 3439).
+(RO 2002 290), du 29 mai 2002 (RO 2002 2504), du 18 déc. 2002 (RO 2003 267),
+l’art. 1 des O du 30 juin 2004 (RO 2004 3439) et du 31 mai 2006, en vigueur depuis
+le 1er juillet 2006 (RO 2006 2359).
 
 Aide aux investissements dans les régions de montagne - LF
 
@@ -523,13 +523,13 @@ Trachselwald
 Communes: Affoltern im Emmental, Auswil, Dürrenroth, Eriswil, Gondiswil, Hasle bei Burgdorf, Heimiswil, Huttwil, Lützelflüh, Oeschenbach, Rohrbachgraben, Rüegsau, Sumiswald,
 Trachselwald, Walterswil (BE), Wynigen, Wyssachen.
 RegioHER
-Communes: Alberswil, Altbüron, Altishofen, Buchs (LU), Buttisholz, Doppleschwand, Ebersecken, Egolzwil, Entlebuch, Escholzmatt, Ettiswil, Fischbach, Flühli, Gettnau, Grossdietwil,
-Grosswangen, Hasle (LU), Hergiswil bei Willisau, Kottwil, Luthern, Marbach LU), Menznau,
-Nebikon, Ohmstal, Romoos, Ruswil, Schötz, Schüpfheim, Uffikon, Ufhusen, Wauwil, Werthenstein, Willisau Land, Willisau Stadt, Wolhusen, Zell (LU).
+Communes: Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil, Entlebuch, Escholzmatt, Ettiswil, Fischbach, Flühli, Gettnau, Grossdietwil,
+Grosswangen, Hasle (LU), Hergiswil bei Willisau, Luthern, Marbach LU), Menznau, Nebikon,
+Ohmstal, Romoos, Ruswil, Schötz, Schüpfheim, Ufhusen, Wauwil, Werthenstein, Willisau,
+Wolhusen, Zell (LU).
 Uri
 Communes: Altdorf (UR), Andermatt, Attinghausen, Bauen, Bürglen (UR), Erstfeld, Flüelen,
-Göschenen, Gurtnellen, Hospental, Isenthal, Realp, Schattdorf, Seedorf (UR), Seelisberg,
-Silenen, Sisikon, Spiringen, Unterschächen, Wassen.
+Göschenen, Gurtnellen, Hospental, Isenthal, Realp, Schattdorf, Seedorf (UR), Seelisberg, Silenen, Sisikon, Spiringen, Unterschächen, Wassen.
 Einsiedeln
 Communes: Alpthal, Einsiedeln, Innerthal, Oberiberg, Rothenthurm, Unteriberg, Vorderthal.
 Rigi-Mythen
@@ -544,14 +544,11 @@ Glarner Hinterland-Sernftal
 Communes: Betschwanden, Braunwald, Elm, Engi, Haslen, Leuggelbach, Linthal, Luchsingen,
 Matt, Mitlödi, Nidfurn, Rüti (GL), Schwanden (GL), Schwändi, Sool.
 Sense
-Communes: Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot,
-Plaffeien, Plasselb, Rechthalten, Schmitten (FR), St. Antoni, St. Silvester, St. Ursen, Tafers,
-Tentlingen, Ueberstorf, Wünnewil-Flamatt, Zumholz.
+Communes: Alterswil, Bösingen, Brünisried, Düdingen, Giffers, Heitenried, Oberschrot, Plaffeien, Plasselb, Rechthalten, Schmitten (FR), St. Antoni, St. Silvester, St. Ursen, Tafers, Tentlingen, Ueberstorf, Wünnewil-Flamatt, Zumholz.
 Gruyère
-Communes: Bas-Intyamon, Botterens, Broc, Bulle, Cerniat (FR), Charmey, Châtel-surMontsalvens, Corbières, Crésuz, Echarlens, Grandvillard, Gruyères, Hauteville, HautIntyamon, Jaun, La Roche, La Tour-de-Trême, Le Pâquier (FR), Marsens, Morlon, Pont-enOgoz, Pont-la-Ville, Riaz, Sâles, Sorens, Vaulruz, Villarbeney, Villarvolard, Vuadens.
-Glâne-Veveyse
-Communes: Attalens, Auboranges, Billens-Hennens, Bossonnens, Chapelle (Glâne), ChâtelSt-Denis, Ecublens (FR), Esmonts, Granges (Veveyse), Grangettes, La Verrerie, Le Châtelard,
-Le Flon, Lussy (FR), Massonnens, Mézières (FR), Montet (Glâne), Remaufens, Romont, Rue,
+Communes: Bas-Intyamon, Botterens, Broc, Bulle, Cerniat (FR), Charmey, Châtel-sur-Montsalvens, Corbières, Crésuz, Echarlens, Grandvillard, Gruyères, Hauteville, Haut-Intyamon,
+Jaun, La Roche, Le Pâquier (FR), Marsens, Morlon, Pont-en-Ogoz, Pont-la-Ville, Riaz, Sâles,
+Sorens, Vaulruz, Villarvolard, Vuadens.
 
 9
 
@@ -559,7 +556,8 @@ Le Flon, Lussy (FR), Massonnens, Mézières (FR), Montet (Glâne), Remaufens, Ro
 
 Développement économique
 
-Saint-Martin (FR), Semsales, Siviriez, Ursy, Villorsonnens, Vuarmarens, Vuisternens-devantRomont.
+Glâne-Veveyse
+Communes: Attalens, Auboranges, Billens-Hennens, Bossonnens, Chapelle (Glâne), ChâtelSt-Denis, Ecublens (FR), Granges (Veveyse), Grangettes, La Folliaz, La Verrerie, Le Châtelard, Le Flon, Massonnens, Mézières (FR), Montet (Glâne), Remaufens, Romont, Rue, SaintMartin (FR), Semsales, Siviriez, Ursy, Villorsonnens, Vuarmarens, Vuisternens-devantRomont.
 Haute-Sarine
 Communes: Arconciel, Ependes (FR), Farvagny, Ferpicloz, Le Glèbe, Le Mouret, Rossens
 (FR), Senèdes, Treyvaux, Vuisternens-en-Ogoz.
@@ -573,7 +571,7 @@ Appenzell I.Rh.
 Communes: Appenzell, Gonten, Rüte, Schlatt-Haslen, Schwende.
 Toggenburg
 Communes: Alt St. Johann, Brunnadern, Bütschwil, Ebnat-Kappel, Ganterschwil, Hemberg,
-Krinau, Krummenau, Lichtensteig, Mogelsberg, Mosnang, Nesslau, Oberhelfenschwil, Stein
+Krinau, Lichtensteig, Mogelsberg, Mosnang, Nesslau-Krummenau, Oberhelfenschwil, Stein
 (SG), St. Peterzell, Wattwil, Wildhaus.
 Sarganserland-Walensee
 Communes: Amden, Bad Ragaz, Filzbach, Flums, Mels, Mollis, Mühlehorn, Obstalden, Pfäfers, Quarten, Sargans, Vilters-Wangs, Walenstadt, Weesen.
@@ -589,16 +587,11 @@ Mesocco, Rossa, Roveredo (GR), Selma, Soazza, Sta.Maria in Calanca, S. Vittore, 
 RegioViamala
 Communes: Almens, Andeer, Ausserferrera, Avers, Casti-Wergenstein, Cazis, Clugin, Donat,
 Feldis/Veulden, Flerden, Fürstenau, Hinterrhein, Innerferrera, Lohn (GR), Masein, Mathon,
-Medels im Rheinwald, Mutten, Nufenen, Paspels, Pignia, Portein, Pratval, Präz, Rodels,
-Rongellen, Rothenbrunnen, Sarn, Scharans, Scheid, Sils im Domleschg, Splügen, Sufers,
-Tartar, Thusis, Trans, Tschappina, Tumegl/Tomils, Urmein, Zillis-Reischen.
+Mutten, Nufenen, Paspels, Pignia, Portein, Pratval, Präz, Rodels, Rongellen, Rothenbrunnen,
+Sarn, Scharans, Scheid, Sils im Domleschg, Splügen, Sufers, Tartar, Thusis, Trans, Tschappina, Tumegl/Tomils, Urmein, Zillis-Reischen.
 Prättigau
 Communes: Conters im Prättigau, Fanas, Fideris, Furna, Grüsch, Jenaz, Klosters-Serneus,
-Küblis, Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Ascharina,
-Valzeina.
-Schanfigg
-Communes: Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist,
-Praden, St. Peter, Tschiertschen.
+Küblis, Luzein, Saas, Schiers, Seewis im Prättigau, St. Antönien, St. Antönien Ascharina, Valzeina.
 
 10
 
@@ -606,6 +599,8 @@ Aide aux investissements dans les régions de montagne - LF
 
 901.1
 
+Schanfigg
+Communes: Arosa, Calfreisen, Castiel, Langwies, Lüen, Maladers, Molinis, Pagig, Peist, Praden, St. Peter, Tschiertschen.
 Mittelbünden
 Communes: Alvaneu, Alvaschein, Bergün/Bravuogn, Bivio, Brienz/Brinzauls, Churwalden,
 Cunter, Filisur, Lantsch/Lenz, Malix, Marmorera, Mon, Mulegns, Parpan, Riom-Parsonz,
@@ -619,22 +614,20 @@ Unterengadin-Münstertal
 Communes: Ardez, Ftan, Fuldera, Guarda, Lavin, Lü, Müstair, Ramosch, Samnaun, Scuol,
 Sent, Santa Maria Val Müstair, Susch, Tarasp, Tschierv, Tschlin, Valchava, Zernez.
 Locarnese e Vallemaggia
-Communes: Ascona, Aurigeno, Avegno, Bignasco, Borgnone, Bosco/Gurin, Brione sopra
-Minusio, Brione (Verzasca), Brissago, Broglio, Brontallo, Campo (Vallemaggia), Cavergno,
-Caviano, Cavigliano, Cerentino, Cevio, Coglio, Corippo, Cugnasco, Frasco, Fusio, Gerra
-(Gambarogno), Gerra (Verzasca), Giumaglio, Gordevio, Gordola, Gresso, Indemini, Intragna,
-Isorno, Lavertezzo, Linescio, Locarno, Lodano, Losone, Magadino, Maggia, Menzonio, Mergoscia, Minusio, Moghegno, Mosogno, Muralto, Onsernone, Orselina, Palagnedra, Peccia,
-Piazzogna, Prato-Sornico, Ronco sopra Ascona, S. Abbondio, S. Nazzaro, Someo, Sonogno,
-Tegna, Tenero-Contra, Vergeletto, Verscio, Vira (Gambarogno), Vogorno.
+Communes: Ascona, Avegno, Bignasco, Borgnone, Bosco/Gurin, Brione sopra Minusio,
+Brione (Verzasca), Brissago, Campo (Vallemaggia), Cavergno, Caviano, Cavigliano, Cerentino, Cevio, Corippo, Cugnasco, Frasco, Gerra (Gambarogno), Gerra (Verzasca), Gordevio,
+Gordola, Gresso, Indemini, Intragna, Isorno, Lavertezzo, Lavizzara, Linescio, Locarno,
+Losone, Magadino, Maggia, Mergoscia, Minusio, Mosogno, Muralto, Onsernone, Orselina,
+Palagnedra, Piazzogna, Ronco sopra Ascona, S. Abbondio, S. Nazzaro, Sonogno, Tegna,
+Tenero-Contra, Vergeletto, Verscio, Vira (Gambarogno), Vogorno.
 Tre Valli
-Communes: Airolo, Anzonico, Aquila, Bedretto, Biasca, Bodio, Calonico, Calpiogna, Campello, Campo (Blenio), Castro, Cavagnago, Chiggiogna, Chironico, Claro, Corzoneso, Cresciano,
-Dalpe, Dongio, Faido, Ghirone, Giornico, Gnosca, Iragna, Largario, Leontica, Lodrino, Lottigna, Ludiano, Mairengo, Malvaglia, Marolta, Moleno, Olivone, Osco, Osogna, Personico,
-Pollegio, Ponto Valentino, Prato (Leventina), Preonzo, Prugiasco, Quinto, Rossura, Semione,
-Sobrio, Torre.
+Communes: Acquarossa, Airolo, Anzonico, Aquila, Bedretto, Biasca, Bodio, Calonico, Calpiogna, Campello, Campo (Blenio), Cavagnago, Chiggiogna, Chironico, Claro, Cresciano, Dalpe,
+Faido, Ghirone, Giornico, Gnosca, Iragna, Lodrino, Ludiano, Mairengo, Malvaglia, Moleno,
+Olivone, Osco, Osogna, Personico, Pollegio, Prato (Leventina), Preonzo, Quinto, Rossura,
+Semione, Sobrio, Torre.
 Malcantone
-Communes: Agno, Aranno, Arosio, Astano, Bedigliora, Bioggio, Bosco Luganese, Breno,
-Cademario, Caslano, Cimo, Croglio, Curio, Fescoggia, Iseo, Magliaso, Miglieglia, Monteggio,
-Mugena, Neggio, Novaggio, Ponte Tresa, Pura, Sessa, Vernate, Vezio.
+Communes: Agno, Alto Malcantone, Aranno, Astano, Bedigliora, Bioggio, Cademario, Caslano, Croglio, Curio, Iseo, Magliaso, Miglieglia, Monteggio, Neggio, Novaggio, Ponte Tresa,
+Pura, Sessa, Vernate.
 Valli di Lugano
 Communes: Bedano, Bidogno, Bironico, Bogno, Camignolo, Capriasca, Certara, Cimadera,
 Corticiasca, Gravesano, Isone, Lugaggia, Medeglia, Mezzovico-Vira, Origlio, Ponte Capriasca,
@@ -646,8 +639,6 @@ Communes: Agiez, Arnex-sur-Orbe, Ballaigues, Baulmes, Bofflens, Bonvillars, Bret
 Bullet, Chamblon, Champagne, Champvent, Chavornay, Cheseaux-Noréaz, Concise, Corcelles-près-Concise, Croy, Essert-sous-Champvent, Fiez, Fontaines-sur-Grandson, Fontanezier,
 Giez, Grandevent, Grandson, Gressy, Juriens, La Praz, L’Abergement, Les Clées, Lignerolle,
 Mathod, Mauborget, Montagny-près-Yverdon, Montcherand, Mutrux, Novalles, Onnens (VD),
-Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey,
-Ste-Croix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Val-
 
 11
 
@@ -655,14 +646,15 @@ Ste-Croix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances
 
 Développement économique
 
-lorbe, Vaugondry, Vaulion, Villars-Burquin, Villars-sous-Champvent, Vugelles-La Mothe,
+Orbe, Orges, Pomy, Premier, Provence, Rances, Romainmôtier-Envy, Romairon, Sergey,
+Ste-Croix, Suscévaz, Treycovagnes, Valeyres-sous-Montagny, Valeyres-sous-Rances, Vallorbe, Vaugondry, Vaulion, Villars-Burquin, Villars-sous-Champvent, Vugelles-La Mothe,
 Vuitebœuf, Yverdon-les-Bains, Yvonand.
 Vallée de Joux
 Communes: L’Abbaye, Le Chenit, Le Lieu.
 Goms
-Communes: Ausserbinn, Bellwald, Binn, Blitzingen, Ernen, Fiesch, Fieschertal, Geschinen,
-Gluringen, Grafschaft, Grengiols, Lax , Martisberg, Mühlebach, Münster (VS), Niederwald,
-Obergesteln, Oberwald, Reckingen (VS), Steinhaus, Ulrichen.
+Communes: Bellwald, Binn, Blitzingen, Ernen, Fiesch, Fieschertal, Grafschaft, Grengiols, Lax,
+Martisberg, Münster-Geschinen, Niederwald, Obergesteln, Oberwald, Reckingen-Gluringen,
+Ulrichen.
 Brig-Aletsch
 Communes: Betten, Birgisch, Bister, Bitsch, Brig-Glis, Filet, Mörel, Mund, Naters, Ried-Brig,
 Riederalp, Simplon, Termen, Zwischbergen.
@@ -691,9 +683,8 @@ Lavey-Morcles, Leysin, Massongex, Mex (VS), Monthey, Noville, Ollon, Ormont-Dess
 Ormont-Dessus, Port-Valais, Rennaz, Roche (VD), St-Gingolph, St-Maurice, Troistorrents,
 Val-d’Illiez, Vérossaz, Villeneuve, Vionnaz, Vouvry, Yvorne.
 Centre-Jura
-Communes: Brot-Plamboz, Cormoret, Courtelary, La Brévine, La Chaux-de-Fonds, La Chauxdu-Milieu, La Ferrière, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Brenets, Les Planchettes, Les Ponts-de-Martel, Mont-Tramelan, Renan (BE), Sonvilier, St-Imier, Tramelan, Villeret.
-Val-de-Travers
-Communes: Boveresse, Buttes, Couvet, Fleurier, La Côte-aux-Fées, Les Bayards, Les Verrières, Môtiers (NE), Noiraigue, St-Sulpice (NE), Travers.
+Communes: Brot-Plamboz, Cormoret, Courtelary, La Brévine, La Chaux-de-Fonds, La Chauxdu-Milieu, La Ferrière, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Brenets, Les Planchettes, Les Ponts-de-Martel, Mont-Tramelan, Renan (BE), Sonvilier, St-Imier, Tramelan,
+Villeret.
 
 12
 
@@ -701,6 +692,8 @@ Aide aux investissements dans les régions de montagne - LF
 
 901.1
 
+Val-de-Travers
+Communes: Boveresse, Buttes, Couvet, Fleurier, La Côte-aux-Fées, Les Bayards, Les Verrières, Môtiers (NE), Noiraigue, St-Sulpice (NE), Travers.
 Val-de-Ruz
 Communes: Boudevilliers, Brot-Dessous, Cernier, Chézard-St-Martin, Coffrane, Dombresson,
 Enges, Engollon, Fenin-Vilars-Saules, Fontainemelon, Fontaines (NE), Le Pâquier (NE), Les
