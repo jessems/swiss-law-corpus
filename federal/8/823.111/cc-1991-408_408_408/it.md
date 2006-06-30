@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/408_408_408"
 title: "Ordinanza del 16 gennaio 1991 sul collocamento e il personale a prestito (Ordinanza sul collocamento, OC)"
 short: "OC"
 lang: "it"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060401-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/408_408_408/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-408_408_408-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul collocamento e il personale a prestito
 823.111
 
 (Ordinanza sul collocamento; OC)
-del 16 gennaio 1991 (Stato 28 marzo 2006)
+del 16 gennaio 1991 (Stato 27 giugno 2006)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 1 della legge federale del 6 ottobre 19891
@@ -669,12 +669,6 @@ Mercato del lavoro e occasioni di lavoro
 nello spazio di dodici mesi, più di dieci contratti di prestito riguardanti l’impiego
 ininterrotto di un unico lavoratore o di un gruppo di lavoratori.
 Art. 3010
-
-Fornitura di personale a prestito dall’estero in Svizzera
-(art. 12 cpv. 2 LC)
-
-La fornitura di personale a prestito dall’estero in Svizzera è permessa eccezionalmente se in Svizzera nessun prestatore indigeno è in grado di offrire manodopera
-adeguata.
 Art. 31
 
 Succursali
@@ -723,15 +717,6 @@ competenze professionali necessarie per dirigere un’impresa per la fornitura d
 
 10
 
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-
-Collocamento e personale a prestito – O
-
-823.111
-
 a.
 
 una formazione riconosciuta di collocatore o prestatore; o
@@ -743,7 +728,15 @@ fornitura di personale a prestito, della consulenza in materia di personale,
 organizzazione o conduzione aziendale oppure nel campo della gestione del
 personale.
 
+Abrogato dal n. I dell’O del 16 giu. 2006 (RU 2006 2487).
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+
+Collocamento e personale a prestito – O
+
 Art. 34
+
+823.111
 
 Condizioni per il rilascio di un’autorizzazione per fornire personale
 a prestito all’estero
@@ -798,12 +791,6 @@ b.
 di assicurazione cauzionale, a condizione che la fornitura delle prestazioni
 assicurative non dipenda dal versamento dei premi;
 
-11
-
-823.111
-
-Mercato del lavoro e occasioni di lavoro
-
 c.
 
 di obbligazioni di cassa, i cui redditi spettano al depositario.
@@ -819,6 +806,13 @@ Liberazione della cauzione
 
 La cauzione è liberata al più presto un anno dopo la revoca o la soppressione
 dell’autorizzazione. Se a questo momento lavoratori forniti a prestito hanno ancora
+
+11
+
+823.111
+
+Mercato del lavoro e occasioni di lavoro
+
 crediti salariali da far valere nei confronti del prestatore, una parte equivalente della
 cauzione è bloccata fino al momento in cui questi crediti sono liquidati o estinti.
 Art. 39
@@ -864,6 +858,10 @@ Obbligo di annunciare le succursali
 1 Spetta alla sede principale annunciare l’apertura di una succursale con sede nello
 
 stesso Cantone.
+2 La sede principale fornisce unicamente i dati e i documenti che differiscono da
+
+quelli presentati nella propria domanda d’autorizzazione.
+3 L’articolo 40 è applicabile per analogia.
 
 12
 13
@@ -876,11 +874,6 @@ Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1
 Collocamento e personale a prestito – O
 
 823.111
-
-2 La sede principale fornisce unicamente i dati e i documenti che differiscono da
-
-quelli presentati nella propria domanda d’autorizzazione.
-3 L’articolo 40 è applicabile per analogia.
 
 Sezione 4: Rilascio, revoca e soppressione dell’autorizzazione
 Art. 42
@@ -937,13 +930,7 @@ due anni al massimo.
 cazione dell’articolo 16 LC. Essa gli comunica in particolare i nomi delle persone
 che hanno dimostrato di non essere in grado di esercitare adeguatamente la fornitura
 di personale a prestito.
-
-13
-
-823.111
 Art. 45
-
-Mercato del lavoro e occasioni di lavoro
 
 Soppressione dell’autorizzazione
 
@@ -960,6 +947,12 @@ ha sospeso l’attività di fornitura di personale a prestito.
 2 Si può presumere che l’attività sia stata sospesa se l’impresa non ha più fornito per-
 
 sonale a prestito durante un intero anno civile.
+
+13
+
+823.111
+
+Mercato del lavoro e occasioni di lavoro
 
 Sezione 5: Diritti e obblighi del prestatore
 Art. 46
@@ -1010,9 +1003,6 @@ trasmettere questi dati oltre le frontiere del Paese.
 
 bito della sua attività di fornitura di personale a prestito, dati sulle persone in cerca
 d’impiego e sui lavoratori:
-
-14
-
 a.
 
 a impiegati della propria succursale;
@@ -1022,11 +1012,7 @@ b.
 alle imprese acquisitrici interessate, purché possano far valere un interesse
 particolare;
 
-Collocamento e personale a prestito – O
-
 c.
-
-823.111
 
 a una più vasta cerchia di potenziali clienti, purché i dati non permettano di
 identificare la persona in cerca d’impiego o il lavoratore.
@@ -1038,7 +1024,14 @@ relative alla conservazione di singoli dati.
 4 Gli interessati devono dare il loro consenso per scritto e possono revocarlo in qual-
 
 siasi momento. La persona interessata deve essere informata di questo diritto.
+
+14
+
+Collocamento e personale a prestito – O
+
 Art. 48
+
+823.111
 
 Forma e contenuto del contratto di lavoro
 (art. 19 cpv. 1 LC)
@@ -1106,14 +1099,6 @@ la settimana di cinque giorni;
 c.
 
 le ore straordinarie, il lavoro a turni, il lavoro notturno e domenicale;
-Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
-RS 220
-
-15
-
-823.111
-
-Mercato del lavoro e occasioni di lavoro
 
 d.
 
@@ -1131,7 +1116,15 @@ g.
 
 i tempi di spostamento e di attesa.
 
+Introdotto dal n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999 (RU 1999 2711).
+RS 220
+
+15
+
+823.111
 Art. 48b16
+
+Mercato del lavoro e occasioni di lavoro
 
 Contributi alle spese di perfezionamento e d’esecuzione
 (art. 20 cpv. 1 secondo periodo LC)
@@ -1188,6 +1181,13 @@ Spese di controllo e pene convenzionali; controlli
 1 Le pene convenzionali inflitte e le spese di controllo addossate ai prestatori sono
 
 versate e impiegate secondo quanto stabilito dal contratto collettivo.
+2 Durante i controlli, gli organi paritetici riservano al prestatore lo stesso trattamento
+
+applicato agli altri datori di lavoro del settore. I controlli sono annunciati al prestatore entro un termine adeguato.
+3 L’organo paritetico preposto ai controlli o i servizi di controllo da esso designati
+
+sono soggetti all’obbligo del segreto secondo l’articolo 34 LC. Se accertano infrazioni che non siano di lieve entità, devono darne comunicazione all’ufficio cantonale
+del lavoro.
 
 16
 17
@@ -1195,20 +1195,14 @@ versate e impiegate secondo quanto stabilito dal contratto collettivo.
 
 16
 
-Introdotto dal n.1 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-Introdotto dal n.1 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-Introdotto dal n.1 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
 
 Collocamento e personale a prestito – O
 
 823.111
 
-2 Durante i controlli, gli organi paritetici riservano al prestatore lo stesso trattamento
-applicato agli altri datori di lavoro del settore. I controlli sono annunciati al prestatore entro un termine adeguato.
-3 L’organo paritetico preposto ai controlli o i servizi di controllo da esso designati
-
-sono soggetti all’obbligo del segreto secondo l’articolo 34 LC. Se accertano infrazioni che non siano di lieve entità, devono darne comunicazione all’ufficio cantonale
-del lavoro.
 4 Il prestatore può chiedere in qualsiasi momento all’autorità cantonale responsabile
 
 della dichiarazione di obbligatorietà generale che il controllo sia effettuato da un
@@ -1243,18 +1237,6 @@ Contratto di fornitura di personale a prestito
 Il contratto di lavoro deve essere generalmente concluso prima dell’entrata in funzione, a meno che l’urgenza della situazione non permetta più di concludere un contratto scritto. In simili casi il contratto dovrà essere redatto per iscritto nel più breve
 tempo possibile.
 
-19
-20
-
-RS 221.215.311
-Introdotto dal n.1 dell'all. all'O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
-
-17
-
-823.111
-
-Mercato del lavoro e occasioni di lavoro
-
 Capitolo 3: Servizio pubblico di collocamento
 Art. 51
 
@@ -1269,7 +1251,18 @@ persone in cerca d’impiego che si presentano e i posti vacanti annunciati.
 
 modo che siano aperti a candidati di ambo i sessi. Sono possibili deroghe unicamente nei casi in cui la legge lo preveda o se l’attività in questione può essere svolta
 solo da una persona di un determinato sesso.
+19
+20
+
+RS 221.215.311
+Introdotto dal n.1 dell’all. all’O del 9 dic. 2005, in vigore dal 1° apr. 2006 (RU 2006 965).
+
+17
+
+823.111
 Art. 52
+
+Mercato del lavoro e occasioni di lavoro
 
 Consulenza delle persone in cerca d’impiego
 (art. 24 LC)
@@ -1299,13 +1292,6 @@ di annunciare i licenziamenti o le chiusure d’impresa.22
 3 Il datore di lavoro sottoposto a tale obbligo deve comunicare al servizio pubblico
 
 competente le seguenti indicazioni:
-
-21
-22
-23
-
-18
-
 a.
 
 il numero, il sesso e l’origine (svizzera o estera) dei lavoratori interessati;
@@ -1323,6 +1309,24 @@ d.
 il momento a partire dal quale entra in vigore la disdetta (mese di riferimento
 o data ulteriore).23
 
+Art. 54
+
+Formazione
+(art. 31 capoverso 4 LC)
+
+1 I corsi di formazione e di perfezionamento sovvenzionati dal Seco e destinati al
+personale delle autorità preposte al mercato del lavoro, nei limiti del possibile, sono
+aperti anche ai collocatori privati e ai prestatori.
+2 Il Seco può finanziare in parte o interamente questi corsi. Le spese per i progetti
+
+sono pure computabili come spese di corso.
+
+21
+22
+23
+
+18
+
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
 (RU 1999 2711).
 Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
@@ -1332,21 +1336,9 @@ Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 199
 
 Collocamento e personale a prestito – O
 
-Art. 54
+Art. 5524
 
 823.111
-
-Formazione
-(art. 31 capoverso 4 LC)
-
-1 I corsi di formazione e di perfezionamento sovvenzionati dal Seco e destinati al
-
-personale delle autorità preposte al mercato del lavoro, nei limiti del possibile, sono
-aperti anche ai collocatori privati e ai prestatori.
-2 Il Seco può finanziare in parte o interamente questi corsi. Le spese per i progetti
-
-sono pure computabili come spese di corso.
-Art. 5524
 
 Collaborazione con i collocatori privati
 (art. 35a cpv. 2 LC)
@@ -1377,27 +1369,7 @@ Comunicazione di dati
 
 Le autorità preposte al mercato del lavoro possono comunicare alle persone in cerca
 di lavoro i posti vacanti annunciati dai datori di lavoro anche senza l’espresso consenso di questi ultimi.
-
-24
-25
-26
-27
-
-Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2903).
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
-(RU 1999 2711).
-Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2903).
-
-19
-
-823.111
 Art. 57a28
-
-Mercato del lavoro e occasioni di lavoro
 
 Spese di comunicazione e di pubblicazione dei dati
 (art. 34a LC)
@@ -1410,6 +1382,30 @@ amministrativa.
 2 Per le pubblicazioni di cui all’articolo 34a capoverso 3 LC, è riscosso un emolu-
 
 mento a copertura delle spese.
+24
+25
+26
+27
+28
+29
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2903).
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+Nuovo testo giusta il n. I dell’O del 20 ott. 1999, in vigore dal 1° dic. 1999
+(RU 1999 2711).
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2903).
+Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
+RS 172.041.0
+
+19
+
+823.111
+
+Mercato del lavoro e occasioni di lavoro
+
 3 L’emolumento può essere ridotto o condonato in caso di indigenza dell’assogget-
 
 tato o per altri gravi motivi.
@@ -1466,23 +1462,7 @@ allestiscono la statistica prevista nell’articolo 53.
 2 Gli uffici del lavoro trasmettono i risultati delle loro rilevazioni al Seco, il quale si
 
 assicura che tale operazione avvenga in modo uniforme e pubblica i risultati.
-
-28
-29
-30
-
-20
-
-Introdotto dal n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
-RS 172.041.0
-Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2903).
-
-Collocamento e personale a prestito – O
-
 Art. 59a31
-
-823.111
 
 Elenco delle imprese private di collocamento e di fornitura
 di personale a prestito autorizzate
@@ -1490,7 +1470,22 @@ di personale a prestito autorizzate
 
 Ad eccezione dei dati di cui all’articolo 35b capoverso 2 LC, l’elenco può essere
 reso accessibile al pubblico su Internet o in forma stampata.
+
+30
+31
+
+20
+
+Nuovo testo giusta il n. I dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001
+(RU 2000 2903).
+Introdotto dal n. I dell’O del 20 ott. 1999 (RU 1999 2711). Nuovo testo giusta il n. I
+dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
+
+Collocamento e personale a prestito – O
+
 Art. 60
+
+823.111
 
 Rapporto dei Cantoni sul mercato del lavoro
 (art. 36 cpv. 2 LC)
@@ -1540,14 +1535,12 @@ Art. 64
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1991.
-31
+
 32
 33
 34
 35
 
-Introdotto dal n. I dell’O del 20 ott. 1999 (RU 1999 2711). Nuovo testo giusta il n. I
-dell’O del 22 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2903).
 Abrogato dal n. I dell’O del 9 dic. 2005, con effetto dal 15 gen. 2006 (RU 2006 5).
 [RU 1951 1257]
 [RU 1959 1013]
