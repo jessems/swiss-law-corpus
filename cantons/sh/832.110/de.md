@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.110"
 title: "Dekret über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/71621/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/71622/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14173"
 format: "pdf"
 ---
@@ -271,8 +271,8 @@ Rechtsmittel
 
 begründet Einsprache erhoben werden.
 2 Gegen Einspracheentscheide der AHV-Ausgleichskasse kann innert 30 Tagen seit der Mitteilung beim Obergericht schriftlich und begründet
+Beschwerde erhoben werden (Art. 36a VRG). 10)
 
-Beschwerde erhoben werden.
 § 25
 Strafbestimmungen
 
@@ -311,3 +311,5 @@ Amtsblatt 1996, S. 797
 2005 (Amtsblatt 2004, S. 1877).
 9) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004
 (Amtsblatt 2004, S. 707, S. 1263).
+10) Fassung gemäss D vom 20. März 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 849).
