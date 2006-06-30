@@ -1,0 +1,225 @@
+---
+jurisdiction: "GR"
+number: "310.200"
+title: "Anwaltsverordnung"
+lang: "it"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/48552/it"
+lexfind: "https://www.lexfind.ch/fe/de/tol/9164"
+format: "pdf"
+---
+
+310.200 Ordinanza sugli avvocati
+emanata dal Governo il 20 giugno 2006
+visto l'art. 19 della legge sugli avvocati 1
+I.
+
+Esame
+
+Art.
+
+1
+
+Pubblicazione
+
+1 Di regola la Commissione di vigilanza organizza gli esami di avvocatura due volte all'anno. L'esame viene annunciato
+
+dalla Commissione di vigilanza nel Foglio ufficiale cantonale.
+2 La domanda di ammissione all'esame di avvocatura deve essere inoltrata alla Commissione di vigilanza entro il termine
+
+annunciato, allegando le comprove richieste.
+Art.
+
+2
+
+Svolgimento
+
+1 Viene prima sostenuto l'esame scritto. Esso dura dieci ore. La Commissione di vigilanza rende noti i mezzi ausiliari
+
+ammessi.
+2 L'esame orale dura almeno un'ora e mezza. Non sono ammessi mezzi ausiliari.
+
+Art.
+
+3
+
+Valutazione
+
+1 L'esame viene valutato con voti da 1 a 6. Il voto 6 rappresenta la valutazione più alta, il voto 1 la valutazione più bassa.
+
+Il voto 4 è sufficiente.
+2 Viene ammesso all'esame orale soltanto chi ha ottenuto almeno il voto 3,5 nell'esame scritto.
+3 Per la valutazione globale finale i voti medi dell'esame scritto e di quello orale hanno lo stesso peso. Se la media tra i
+
+due esami è almeno 4, l'esame di avvocatura è superato.
+4 Se l'esame globale non è stato superato, esso deve essere ripetuto integralmente.
+
+Art.
+
+4
+
+Rilascio del certificato di capacità
+
+1 La Commissione di vigilanza rilascia il certificato di capacità sotto forma di diploma e di carta di legittimazione.
+2 La Commissione di vigilanza tiene un registro sui certificati di capacità rilasciati in seguito al superamento dell'esame
+
+cantonale.
+II.
+Art.
+
+Pubblicazioni
+5
+
+Certificato di capacità
+
+Il rilascio del certificato di capacità viene pubblicato nel Foglio ufficiale cantonale.
+Art.
+
+6
+
+Registro degli avvocati ed elenco pubblico
+
+1 L'iscrizione nel registro cantonale degli avvocati e nell'elenco pubblico, nonché la relativa cancellazione vengono
+
+pubblicate nel Foglio ufficiale cantonale.
+2 Il registro cantonale degli avvocati viene pubblicato nell'Annuario cantonale.
+
+III.
+Art.
+
+Misure disciplinari
+7
+
+Registro delle misure disciplinari
+
+1 La Commissione di vigilanza tiene un registro delle misure disciplinari.
+2 Le autorità giudiziarie e amministrative notificano alla Commissione di vigilanza le misure disciplinari proncunciate sulla
+
+base delle competenze in materia di polizia procedurale o delle udienze.
+IV.
+Art.
+
+Indennità e tasse
+8
+
+Indennità della Commissione di vigilanza
+
+1 I membri della Commissione di vigilanza ricevono una diaria di 300 franchi. Se l'intervento, compreso il tempo di
+
+trasferta, dura meno di quattro ore, viene versata soltanto metà della diaria.
+2 Per il resto si applicano per analogia le disposizioni dell'ordinanza per i dipendenti in servizio parziale del Cantone dei
+
+Grigioni 2 .
+Art.
+
+9
+
+Tasse
+
+1 Vengono riscosse le tasse seguenti:
+
+a)
+
+per l'esame secondo l'articolo 9 della legge sugli
+avvocati
+
+fr. 800.–
+
+b)
+
+per l'esame attitudinale secondo l'articolo 31 LLCA 3
+
+fr. 800.–
+
+c)
+
+per il colloquio secondo l'articolo 32 LLCA
+
+fr. 600.–
+
+d)
+
+per la compilazione del certificato di capacità
+
+fr. 30.–
+
+e)
+
+per la pubblicazione del rilascio del certificato di
+capacità
+
+fr. 30.–
+
+f)
+
+per l'iscrizione nel registro o nell'elenco pubblico
+
+fr. 30.–
+
+g)
+
+per la cancellazione dal registro o dall'elenco pubblico
+
+fr. 30.–
+
+h)
+
+per mutazioni nel registro o nell'elenco pubblico
+
+fr. 20.–
+
+i)
+
+per la pubblicazione dell'iscrizione nel registro o
+dell'iscrizione nell'elenco pubblico
+
+fr. 30.–
+
+k)
+
+per il certificato di praticantato
+
+fr. 40.–
+
+l)
+
+per un'attestazione disciplinare
+
+fr. 20.–
+
+2 Se secondo l'articolo 3 capoverso 2 dell'ordinanza sugli avvocati un candidato non è ammesso all'esame orale,
+
+vengono rimborsati 250 franchi.
+V.
+
+Disposizione finale
+
+Art.
+
+10
+
+Entrata in vigore, abrogazione del diritto previgente
+
+1 La presente ordinanza è posta in vigore 4 dal Governo.
+2 A questa data viene abrogata l'ordinanza sulle tasse per l'avvocatura del 24 settembre 1991 5 .
+
+Note finali
+1
+
+CSC 310.100
+
+2
+
+CSC 170.420
+
+3
+
+RS 935.61
+
+4
+
+Posta in vigore il 1° lug. 2006 con DG del 20 giu. 2006.
+
+5
+
+AGS 1991, 2532
