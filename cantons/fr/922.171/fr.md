@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "922.171"
-title: "Verordnung über die Regulierung des Steinwildbestands im Jahr 2005"
+title: "Verordnung über die Regulierung des Steinwildbestands im Jahr 2006"
 lang: "fr"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/18535/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/18538/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4333"
 format: "pdf"
 ---
 
 922.171
 Ordonnance
-du 14 juin 2005
+du 7 juin 2006
 
-concernant la régulation du cheptel des bouquetins en 2005
+concernant la régulation du cheptel des bouquetins en 2006
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des
@@ -30,28 +30,26 @@ forêts,
 
 Arrête :
 Art. 1
-1 Du 5 au 10 septembre 2005, cinq bouquetins pourront être abattus dans le
-district franc fédéral de la Dent-de-Lys et à ses abords.
+1 Du 4 au 9 septembre 2006, quatre bouquetins pourront être abattus dans
+le district franc fédéral de la Dent-de-Lys et à ses abords.
 2 En cas de nécessité due à une force majeure, le Service des forêts et de la
 faune (ci-après : le Service) peut prolonger cette durée.
 3 Pourront être abattus :
 – trois femelles sans lait âgées de 3½ ans et plus,
-– un mâle âgé de 3½ ans à 5½ ans,
-– un mâle âgé de 6½ ans et plus.
+– un mâle âgé de 3½ ans à 5½ ans.
 Art. 2
 1 Cette chasse de régulation n’est ouverte qu’aux chasseurs qui, avant
-2005, ont été titulaires du permis A au moins trois fois.
+2006, ont été titulaires du permis A au moins trois fois.
+2 Outre cette condition, les chasseurs intéressés par ces tirs doivent :
 1
 
-Régulation du cheptel des bouquetins – O
+Régulation du cheptel des bouquetins en 2006 – O
 
 922.171
 
-2 Outre cette condition, les chasseurs intéressés par ces tirs doivent :
-
 a) être domiciliés dans le canton de Fribourg ;
 b) posséder les aptitudes physiques nécessaires ;
-c) déposer auprès du Service, jusqu’au 1er juillet 2005, une demande
+c) déposer auprès du Service, jusqu’au 1er juillet 2006, une demande
 écrite précisant le sexe et l’âge de la bête souhaitée ;
 d) s’engager, par leur demande, à participer de façon suivie à la
 réalisation du tir qui leur aura été autorisé ;
@@ -72,25 +70,28 @@ Art. 5
 1 Les gardes-faune organisent la manière de pratiquer ces tirs de
 régulation. Ils fixent, avec les chasseurs désignés par le sort, les lieux de tir
 et les jours de tir.
-2 Le transport des armes est autorisé dès le 4 septembre, mais seulement
+2 Le transport des armes est autorisé dès le 3 septembre, mais seulement
 jusqu’à un chalet. Ce jour-là, il est interdit d’être sur le terrain de chasse
 avec des armes.
 Art. 6
 1 Le chasseur décide et porte seul la responsabilité de ses coups de feu.
-2 Immédiatement après qu’un bouquetin a été abattu, le chasseur doit
+2
+
+Immédiatement après qu’un bouquetin a été abattu, le chasseur doit
 remplir la formule de contrôle spéciale et inscrire l’animal dans son carnet
 de statistique. Le chasseur doit présenter le bouquetin et la formule de
 contrôle au garde-faune de la région, au plus tard au moment du retour au
+domicile. Le garde-faune a le droit de prélever des échantillons d’organes
+pour analyse.
 
 2
 
-Régulation du cheptel des bouquetins – O
+Régulation du cheptel des bouquetins en 2006 – O
 
 922.171
 
-domicile. Le garde-faune a le droit de prélever des échantillons d’organes
-pour analyse.
 3 Tout bouquetin tiré au mépris du plan de tir est confisqué et vendu au
+
 profit du fonds de la faune.
 4 Tout bouquetin abattu mais non récupéré est considéré comme acquis et
 n’est pas remplacé.
@@ -115,20 +116,18 @@ Art. 8
 1 Une taxe de tir est perçue pour cette chasse.
 2 Elle s’élève à :
 – 300 francs, pour un bouquetin femelle âgé de 3½ ans et plus,
-– 400 francs, pour un bouquetin mâle âgé de 3½ ans à 5½ ans,
-– 800 francs, pour un bouquetin mâle âgé de 6½ ans et plus.
+– 400 francs, pour un bouquetin mâle âgé de 3½ ans à 5½ ans.
 3 Cette taxe est facturée par le Service après l’exécution du tir.
 Art. 9
 Les infractions aux dispositions de la présente ordonnance constituent des
 contraventions au sens de l’article 54 al. 1 let. b et al. 3 LCha.
+Art. 10
+Cette ordonnance entre en vigueur le 1er juillet 2006.
 
 3
 
-Régulation du cheptel des bouquetins – O
+Régulation du cheptel des bouquetins en 2006 – O
 
 922.171
-
-Art. 10
-Cette ordonnance entre en vigueur le 1er juillet 2005.
 
 4
