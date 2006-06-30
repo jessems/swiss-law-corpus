@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.400"
 title: "Verordnung betreffend verschiedene Einrichtungen für die Jugend"
 lang: "fr"
-version: "2003-06-01"
-source: "https://www.lexfind.ch/tolv/95791/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/95796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18933"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ format: "pdf"
 Ordonnance
 sur différentes structures en faveur de la jeunesse
 du 9 mai 2001
+______________________________________________________________
 
 Le Conseil d’Etat du canton du Valais
 vu les art. 5, 11, 25, 31, 33, 34, 36, 41, 43, 45, 47 et 52 de la loi en faveur de
@@ -117,12 +118,9 @@ fonction.
 Des directives internes règlent le perfectionnement et la formation continue
 au sein du Service.
 
-Chapitre 2:
-
-Critères d’utilisation du montant alloué au soutien
+Chapitre 2: Critères d’utilisation du montant alloué au soutien
 des organisations s’occupant de la jeunesse (art. 11
 LJe)
-
 Art. 8
 Bénéficiaires
 Le Département peut allouer aux organisations de jeunesse ou s’occupant de
@@ -729,7 +727,7 @@ formulaire de demande d’autorisation.
 2
 La structure doit notamment respecter les prescriptions en matière de police
 des constructions, du feu, d’hygiène, des denrées alimentaires.
-Art. 59
+Art. 592
 Autorisation d’exploiter
 1
 L’autorisation d’exploiter ce type de structures d’accueil est délivrée par le
@@ -740,30 +738,23 @@ L’autorisation fixe en outre le nombre maximum d’enfants pouvant être accue
 850.400
 - 15 3
 
-La durée de validité de l’autorisation est d’une année.
+La durée de validité de l’autorisation est de quatre ans.
 
-Art. 60
+Art. 602
 Renouvellement de l’autorisation
 1
 La commune est compétente pour le renouvellement de l’autorisation
-d’exploitation au terme de l’année.
+d’exploitation.
 2
 Si les prescriptions de base sont respectées, la commune renouvellera
-l’autorisation pour une année.
+l’autorisation pour quatre ans.
 3
 Elle est chargée de veiller à ce que les prescriptions prévues dans
 l’autorisation de base soient respectées.
 4
-Le propriétaire lui fera parvenir chaque année par le biais d’un formulaire
-édité par le Département un rapport indiquant:
-a) le nombre d’enfants ainsi que le nombre de personnes adultes accompagnantes;
-b) les dates des périodes de séjours des enfants sur la commune;
-c) les éventuels changements intervenus par rapport au contenu de
-l’autorisation de base.
+La commune informe le département sur les structures qui ne répondent plus
+aux conditions prévues dans l’autorisation de base.
 5
-Elle transmettra ce rapport annuel au Département qui pourra effectuer des
-contrôles ponctuels.
-6
 Elle peut percevoir un émolument de 50 à 300 francs pour le renouvellement
 de l’autorisation et pour le contrôle annuel.
 
@@ -780,52 +771,51 @@ Le moniteur est une personne chargée de l’encadrement des enfants. Il doit
 plus que le plus âgé des participants.
 3
 L’aide-moniteur doit être âgé de 16 ans révolus au moment du camp et devrait avoir au moins deux ans de plus que le plus âgé des participants.
-Art. 62
+Art. 622
 Nombre
 1
-Le nombre minimum d’accompagnants doit être d’un moniteur pour cinq
-enfants en âge de scolarité obligatoire (responsable du camp, moniteur, aidesmoniteur, infirmier, cuisinier, intervenant pour des activités spécifiques).
+Les responsables de l’organisation de séjours en colonies ou camps de vacances ont l’obligation de veiller à ce que les mineurs accueillis bénéficient
+d’un encadrement et de soins adéquats en relation à leurs besoins, en tenant
+compte de leur âge et de leur capacité de discernement.
 2
-Sur l’ensemble des postes nécessaires, 2/3 des postes doivent être couverts
-par des moniteurs, 1/3 pouvant être couvert par des aide-moniteurs.
+Le nombre minimum d’accompagnants recommandés est d’un moniteur pour
+huit enfants en âge de scolarité obligatoire (responsable du camp, moniteur,
+aide-moniteur, infirmier, cuisinier, intervenant pour des activités spécifiques).
 3
+Sur l’ensemble des postes nécessaires, il est recommandé que 2/3 des postes
+soient couverts par des moniteurs et 1/3 couverts par des aide-moniteurs.
+4
 L’effectif des accompagnants doit être suffisant par rapport au nombre de
 participants si ceux-ci ne sont plus en âge de scolarité obligatoire.
 Art. 63
 Rôle du responsable
 Le responsable doit notamment:
 a) garantir le bon déroulement du séjour en accord avec le projet pédagogique;
+b) coordonner l’ensemble des activités et des tâches de l’équipe d’animation;
+c) garantir l’intégrité, la dignité et la sécurité des participants en toutes circonstances;
 
 850.400
-- 16 b) coordonner l’ensemble des activités et des tâches de l’équipe d’animation;
-c) garantir l’intégrité, la dignité et la sécurité des participants en toutes circonstances;
-d) veiller à ce qu’un membre de l’équipe soit chargé d’assurer les premiers
+- 16 d) veiller à ce qu’un membre de l’équipe soit chargé d’assurer les premiers
 soins en cas de maladie bénigne ou d’accident de faible gravité.
-Art. 64
+Art. 642
 Formation
 1
-Les personnes responsables de l’encadrement des enfants, ainsi que les aides-moniteurs, doivent être au bénéfice d’une formation spécifique de base
-dispensée par un organisme reconnu par le canton.
+Il est recommandé que les personnes responsables de l’encadrement des enfants, ainsi que les aide-moniteurs, soient au bénéfice d’une formation spécifique de base dispensée par un organisme reconnu par le canton.
 2
-Par formation, il faut entendre toute participation à un processus pédagogique interactif favorisant le développement de connaissances et de compétences dans les domaines de l’animation, de la pédagogie, de l’accompagnement
-éducatif et de la dynamique de groupe.
-3
-Sont notamment exemptés de la formation de base les:
+Sont notamment reconnus comme personnes formées les:
 a) étudiants en psychologie, sciences de l’éducation, pédagogie ou assimilés;
-b) étudiants des écoles d’études sociales;
-c) personnes ayant participé à une formation de base dans un organisme reconnu ou au bénéfice d’une formation ou d’une expérience jugée équivalente par le Département.
-4
+b) étudiants des hautes écoles spécialisées du domaine social et des hautes
+écoles pédagogiques;
+c) enseignants ayant suivi leur formation à la Haute école pédagogique ou à
+l’Ecole normale.
+3
 Le canton peut encourager par des mesures concrètes l’organisation de cours
 de formation de base ou de perfectionnement.
-Art. 65
-Dérogations
-Les organisations ayant une activité régulière et structurée et qui prennent en
-charge les enfants tout au long de l’année peuvent bénéficier de dérogations
-pour ce qui regarde le nombre de personnes responsables de l’encadrement et
-les différences d’âge. Une demande motivée doit être adressée au Service.
+Art. 652
+Abrogé
 
 Section 3: Aménagement technique et sécurité
-Art. 66
+Art. 662
 
 Locaux servant au repos dans les colonies et les maisons de
 vacances
@@ -839,14 +829,12 @@ Pour les périodes estivales, si les camps durent moins d’une semaine, le volu
 4
 Ces volumes ne comprennent pas les couloirs et les sanitaires.
 5
-La surface des fenêtres doit représenter le 10 pour cent de celle de la chambre.
+Ces locaux doivent bénéficier d’un éclairage naturel suffisant.
 6
 Il est fait interdiction de loger des enfants dans les sous-sols et les combles si
 ceux-ci ne sont pas ventilés naturellement, d’un accès aisé et ne jouissent pas
 de lumière naturelle.
-
-850.400
-- 17 Art. 67
+Art. 67
 Installations sanitaires
 Les installations sanitaires doivent répondre aux normes minimales suivantes:
 a) un lavabo ou un robinet installé sur un bassin pour quatre enfants;
@@ -859,7 +847,9 @@ L’établissement doit disposer d’un réfectoire et/ou de locaux communs tels
 qu’une salle de jeux ou de bricolage.
 2
 Ces locaux doivent jouir d’un bon éclairage naturel.
-Art. 69
+
+850.400
+- 17 Art. 69
 Installations techniques
 1
 L’établissement doit être desservi par l’électricité et le téléphone et alimenté
@@ -897,9 +887,7 @@ Des dérogations concernant des prescriptions techniques et de sécurité peuven
 montagne ainsi qu’en haute montagne, lorsque ces lieux ne sont pas desservis
 par l’électricité et l’eau courante, ce d’entente avec les services techniques
 concernés.
-
-850.400
-- 18 Art. 72
+Art. 72
 Réserve
 Sont réservées les dispositions cantonales et communales de la construction et
 celles relatives à l’évacuation des eaux usées.
@@ -911,12 +899,15 @@ Le Département contribue à l’élaboration d’une charte de qualité en coll
 dans un délai de deux ans dès la mise en vigueur de la présente ordonnance.
 2
 Cette charte vise à garantir la sécurité physique et psychologique des participants et la prise en compte de leurs besoins.
-3
+
+850.400
+- 18 3
+
 Les organisations répondant aux critères de cette charte peuvent obtenir une
 certification délivrée par le Département sur préavis de la commission pour la
 promotion et la protection de la jeunesse.
 
-Chapitre 8: Homes et internats ne dispensant pas de prestations
+Chapitre 8: Homes et internats ne dis pensant pas de prestations
 d’éducation spécialisée (art. 40 et ss LJe)
 Art. 74
 Par internats et homes d’enfants, il faut entendre tout établissement (internats
@@ -948,10 +939,7 @@ Autorisation d’exploiter
 1
 L’autorisation d’exploiter ce type de structures d’accueil est délivrée par le
 Service.
-
-850.400
-- 19 2
-
+2
 L’autorisation fixe en outre le nombre maximum de pensionnaires et peut
 être délivrée à titre d’essai (autorisation provisoire), limitée dans le temps ou
 assortie de conditions.
@@ -965,7 +953,10 @@ Nombre
 Le nombre minimum de personnes en charge de l’encadrement doit être d’un
 adulte pour sept enfants en âge de scolarité obligatoire.
 2
-L’effectif du personnel d’encadrement doit être en nombre suffisant par rapport au nombre de pensionnaires dans les établissements accueillant des enfants ayant terminé leur scolarité obligatoire.
+L’effectif du personnel d’encadrement doit être en nombre suffisant par rap-
+
+850.400
+- 19 port au nombre de pensionnaires dans les établissements accueillant des enfants ayant terminé leur scolarité obligatoire.
 Art. 78
 Compétences exigées
 1
@@ -1002,12 +993,8 @@ Réfectoires, salles à manger, salles de loisirs
 L’établissement devra disposer d’un réfectoire (minimum 1,5 m2 par enfant)
 et/ou de locaux communs tels qu’une salle pour les loisirs (minimum 2 m2 par
 enfant).
-
-850.400
-- 20 2
-
+2
 Ces locaux devront jouir d’un bon éclairage naturel.
-
 Art. 82
 Prescriptions de sécurité
 1
@@ -1020,7 +1007,10 @@ dérogations sur ce point).
 3
 Les voies d’accès aux escaliers principaux doivent déboucher directement
 sur l’extérieur et avoir une largeur minimale de 1,20 mètre.
-4
+
+850.400
+- 20 4
+
 Les sorties de secours sont dotées d’un dispositif anti-panique et clairement
 indiquées selon les instructions du service compétent.
 5
@@ -1058,9 +1048,7 @@ Section 1: Institutions d’éducation spécialisée
 Art. 85
 Définition
 Par institution d’éducation spécialisée, il faut entendre tout établissement
-
-850.400
-- 21 s’occupant d’enfants dont le développement ou le comportement social est
+s’occupant d’enfants dont le développement ou le comportement social est
 gravement perturbé ou en danger de l’être, notamment:
 a) les établissements (maisons d’enfants, homes, foyers) accueillant des enfants qui effectuent leur scolarité ou leur formation professionnelle à
 l’extérieur de l’institution;
@@ -1071,7 +1059,9 @@ qui proposent une période de mise au travail à l’intérieur de l’instituti
 d) les établissements spéciaux pour enfants, tels que:
 - les maisons de thérapie et les maisons de rééducation (au sens de l’art.
 93ter du CPS);
-- les maisons d’éducation au travail (art. 93bis et 100bis du CPS);
+
+850.400
+- 21 - les maisons d’éducation au travail (art. 93bis et 100bis du CPS);
 - les centres de transition ou d’accueil d’urgence;
 - les centres de détention pour enfants;
 - les centres pour toxicomanes.
@@ -1106,9 +1096,7 @@ c) l’institution dépend d’une personne morale;
 d) l’organigramme du personnel éducatif, des maîtres socioprofessionnels,
 des enseignants spécialisés et des autres spécialistes s’occupant des enfants
 a été approuvé.
-
-850.400
-- 22 Art. 88
+Art. 88
 Retrait de l'autorisation
 L’autorisation peut en tout temps être retirée si l’institution ne remplit plus les
 conditions d’autorisation, selon la procédure prévue à l’art. 20 de
@@ -1121,7 +1109,10 @@ Art. 89
 1
 Tout placement effectué dans un des établissements mentionnés à l’article 85
 doit être préalablement autorisé par écrit par le Service.
-2
+
+850.400
+- 22 2
+
 L’autorisation doit mentionner les nom et prénom du mineur, la filiation, le
 domicile légal, le nom et l’adresse de l’institution, la date du début du placement ainsi que sa durée probable, le ou les personnes/instances responsables
 du paiement des factures.
@@ -1150,15 +1141,12 @@ l’Office fédéral de la justice
 1
 Lorsqu’un enfant est placé dans une institution d’éducation spécialisée hors
 canton reconnue par l’Office fédéral de la justice, les frais de placement correspondant à une participation aux frais d’hébergement ainsi qu’au budget
-personnel sont supportés en premier lieu par l’enfant ou ses parents, subsidiairement par les corporations responsables selon les dispositions cantonales
+personnel sont supportés en premier lieu par l’enfant ou ses parents, subsidiairement par les corporations responsables selon les disposit ions cantonales
 réglant l’intégration et l’aide sociale
 2
 Le montant à la charge de l’enfant ou de ses parents, ainsi que le budget personnel sont fixés par une décision du Conseil d’Etat publiée dans le Bulletin
 officiel.
-
-850.400
-- 23 3
-
+3
 Le solde est pris en charge pour un tiers par le Service et pour deux tiers par
 l’ensemble des communes du canton au prorata de leur population.
 
@@ -1170,7 +1158,9 @@ commune de domicile.
 2
 Les frais de prise en charge extérieure ainsi que le budget personnel sont
 supportés en premier lieu par l’enfant ou ses parents, subsidiairement par les
-corporations responsables selon les dispositions cantonales réglant l’intégration et l’aide sociale.
+
+850.400
+- 23 corporations responsables selon les dispositions cantonales réglant l’intégration et l’aide sociale.
 3
 Le montant à la charge de l’enfant ou de ses parents, ainsi que le budget personnel sont fixés par une décision du Conseil d’Etat publiée dans le Bulletin
 officiel.
@@ -1180,7 +1170,7 @@ d’exploitation et de construction des institutions
 d’éducation spécialisée (art. 47 LJe)
 Art. 93
 
-Contribution aux frais d’exploitation des institutions d’éducation
+Contribution aux frais d’exp loitation des institutions d’éducation
 spécialisée reconnues
 1
 L’Etat participe aux frais d’exploitation par une subvention pouvant atteindre
@@ -1197,7 +1187,9 @@ Art. 94
 Conditions pour l’octroi d’un subventionnement aux frais
 d’exploitation
 1
-Les institutions d’éducation spécialisée ayant droit à une subvention d'exploitation doivent présenter leur budget au Service, ce qui fait office de demande.
+Les institut ions d’éducation spécialisée ayant droit à une subvention
+d'exploitation doivent présenter leur budget au Service, ce qui fait office de
+demande.
 2
 Des acomptes peuvent être accordés sur la base du budget approuvé par le
 Département.
@@ -1205,10 +1197,7 @@ Département.
 Les établissements ayant bénéficié d'une subvention d'exploitation doivent
 présenter en fin de chaque exercice les comptes, le rapport annuel et le rapport
 de l'organe de contrôle.
-
-850.400
-- 24 4
-
+4
 Tout versement de subvention est suspendu jusqu'à l'approbation de ces documents par le Département.
 Art. 95
 
@@ -1220,7 +1209,9 @@ Le montant est arrêté dans chaque cas par le Conseil d’Etat.
 3
 La subvention est destinée à couvrir une partie des frais d’acquisition du
 terrain, des bâtiments, de la construction, de l’agrandissement et de la rénovation des bâtiments ainsi que des installations et de l’équipement.
-Art. 96
+
+850.400
+- 24 Art. 96
 
 Conditions pour l’octroi d’un subventionnement aux frais
 d’investissement
@@ -1259,10 +1250,7 @@ Plan comptable et contrôle administratif
 1
 Les institutions subventionnées présentent leur comptabilité selon un plan
 comptable agréé par le Département.
-
-850.400
-- 25 2
-
+2
 Le Département a en tout temps un droit de regard dans l'exploitation, les
 livres, les justificatifs et les dossiers des institutions bénéficiaires.
 
@@ -1274,7 +1262,10 @@ menacé, troublé ou handicapé des prestations pédago-thérapeutiques à domic
 2
 Elle comprend également le conseil et le soutien aux parents, ainsi qu’aux
 personnes chargées de l’éducation de cet enfant.
-3
+
+850.400
+- 25 3
+
 Son but principal est de rendre possible et/ou de faciliter l’intégration de
 l’enfant dans les structures scolaires.
 
@@ -1310,9 +1301,7 @@ mois.
 2
 Pour tenir compte des besoins particuliers et des ressources disponibles, les
 prescriptions énumérées ci-dessus peuvent être modifiées.
-
-850.400
-- 26 Art. 103 Dossiers
+Art. 103 Dossiers
 1
 Il est tenu un dossier pour chacune des situations prises en charge.
 2
@@ -1329,7 +1318,9 @@ profession.
 Art. 105 Obligation de signaler
 1
 Lorsqu’un collaborateur a connaissance d’une situation de mise en danger du
-développement d’un enfant, à laquelle il ne peut remédier par son action, il a
+
+850.400
+- 26 développement d’un enfant, à laquelle il ne peut remédier par son action, il a
 l’obligation d’aviser son supérieur afin de mettre l’enfant hors de danger.
 2
 Lorsqu’un collaborateur a connaissance d’une infraction se poursuivant
@@ -1360,11 +1351,8 @@ Chapitre 11: Dispositions transitoires
 Art. 108 Rôle des communes (art. 32 LJe)
 1
 L’obligation pour les communes de prendre les mesures utiles afin que
-l’offre privée ou publique réponde aux besoins de places d’accueil extra-
-
-850.400
-- 27 familial pour les enfants de la naissance jusqu’à la fin de la scolarité primaire
-entre en vigueur au 1er janvier 2002.
+l’offre privée ou publique réponde aux besoins de places d’accueil extrafamilial pour les enfants de la naissance jusqu’à la fin de la scolarité primaire entre
+en vigueur au 1er janvier 2002.
 2
 Les directives du département de l’éducation, de la culture et du sport, pour
 le placement d’enfants en structures d’accueil et en milieu familial à la journée du 1er octobre 1998 demeurent applicables jusqu’au 1er janvier 2002.
@@ -1378,7 +1366,9 @@ primaire entre en vigueur de manière rétroactive au 1er janvier 2001, pour
 autant que les conditions suivantes soient remplies:
 a) les structures remplissent les critères définis par les directives cantonales et
 sont au bénéfice d’une autorisation;
-b) ces structures correspondent à un besoin démontré et approuvé par la planification communale ou régionale;
+
+850.400
+- 27 b) ces structures correspondent à un besoin démontré et approuvé par la planification communale ou régionale;
 c) un contrat de prestations ou une convention a été passé entre le Service et
 la structure d’accueil.
 Art. 110 Colonies et camps de vacances (art. 56 à 58 LJe)
@@ -1409,9 +1399,7 @@ b) lettre a de l’article 29 et l’article 31 de la loi sur l’enseignement s
 du 25 juin 1986;
 c) lettre a de l’article 27, l’alinéa 1 de l’article 28, l’article 29 du règlement
 d’exécution de la loi sur l’enseignement spécialisé du 25 février 1987.
-
-850.400
-- 28 Art. 114 Exécution
+Art. 114 Exécution
 L’exécution de la présente ordonnance est confiée au Département.
 Art. 115 Publication et entrée en vigueur
 La présente ordonnance sera publiée au Bulletin officiel et entre en vigueur en
@@ -1419,7 +1407,9 @@ même temps que la loi.
 Ainsi adopté en Conseil d’Etat à Sion, le 9 mai 2001.
 Le président du Conseil d’Etat: Wilhelm Schnyder
 Le chancelier d’Etat: Henri v. Roten
-Intitulé et modifications
+
+850.400
+- 28 Intitulé et modifications
 
 Publication
 
@@ -1428,10 +1418,15 @@ la jeunesse du 9 mai 2001
 RO/VS 2001, 123
 1
 modification du 4 juin 2003: n.t.: art. 42
-BO No 25/2003
+RO/VS 2003, 142
+2
+modification du 28. Juni 2006: a.: art. 65; n.t.:
+art. 59, 60, 62, 64, 66
+BO No 28/2006
 a.: abrogé; n.: nouveau; n.t.: nouvelle teneur
 
 Entrée en
 vigueur
 1.6.2001
 1.6.2003
+1.7.2006
