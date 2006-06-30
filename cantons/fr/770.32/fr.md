@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.32"
 title: "Beschluss betreffend die obligatorische Kontrolle gewisser Heizungs- und Warmwasseraufbereitungsanlagen"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/20221/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/20225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4655"
 format: "pdf"
 ---
@@ -31,27 +31,35 @@ Arrête :
 Art. 1
 Champ d’application
 Le présent arrêté s’applique à toutes les installations de chauffage ou de
-préparation d’eau chaude, alimentées à l’huile de chauffage « extralégère » ou au gaz, dont la puissance calorifique ne dépasse pas 1 MW.
+préparation d’eau chaude, alimentées à l’huile de chauffage « extra-légère »
+ou au gaz, dont la puissance calorifique ne dépasse pas 1 MW.
 Art. 2
+
 Contrôle obligatoire
+
 Tout propriétaire d’une installation au sens de l’article premier a
 l’obligation de la faire contrôler périodiquement par une personne
 autorisée.
 Art. 3
+
 Périodicité du contrôle
-1 Le premier contrôle d’une installation s’effectue dans les douze mois
+
+1
+
+Le premier contrôle d’une installation s’effectue dans les douze mois
 après la mise en service.
 2 Les contrôles subséquents ont lieu tous les deux ans.
+Art. 4
 
+Objet du contrôle
+
+Le contrôle des installations porte sur :
 1
 
 Contrôle obligatoire d'installations de chauffage – A
 
 770.32
 
-Art. 4
-Objet du contrôle
-Le contrôle des installations porte sur :
 a) les émissions ;
 b) les pertes par les effluents gazeux.
 Art. 5
@@ -67,8 +75,12 @@ installations.
 l’environnement (ci-après : le Service). Celui-ci tient un registre des
 contrôleurs autorisés et vérifie la qualité de leur travail.
 Art. 7
+
 Autorisation
-1 Peuvent seuls obtenir l’autorisation prévue à l’article 6 alinéa 1 les
+
+1
+
+Peuvent seuls obtenir l’autorisation prévue à l’article 6 alinéa 1 les
 ramoneurs titulaires d’une attestation de capacité délivrée par une
 association de maîtres ramoneurs.
 2 Le candidat adresse sa demande au Service en y joignant les attestations
@@ -79,100 +91,114 @@ retirer l’autorisation. Dans une telle situation, l’association des maîtres
 ramoneurs garantit, en accord avec le Service, l’exécution des contrôles
 dans le(s) cantonnement(s) touché(s) par la décision du retrait.
 Art. 8
+
 Modalités des contrôles
-1 Les contrôleurs autorisés sont seuls responsables de l’exactitude des
+
+1
+
+Les contrôleurs autorisés sont seuls responsables de l’exactitude des
 mesures qu’ils effectuent.
 2 Ils sont habilités à procéder en tout temps au contrôle d’une installation.
 3 Le contrôleur autorisé, qui constate que le fonctionnement d’une
 installation n’est pas conforme aux prescriptions du présent arrêté, en avise
 immédiatement le propriétaire. Il adresse une copie du rapport au Service.
+4 Il impartit un délai pour faire remédier aux défauts constatés selon les
+directives du Service. Ce délai peut être prolongé par le Service selon la
+nature des travaux à entreprendre.
 
 2
 
 Contrôle obligatoire d'installations de chauffage – A
 
+Art. 8a
+
 770.32
 
-4 Il impartit un délai pour faire remédier aux défauts constatés selon les
-
-directives du Service. Ce délai peut être prolongé par le Service selon la
-nature des travaux à entreprendre.
-Art. 8a
 Appareillage
-1 Seuls les appareils de mesure qui permettent automatiquement le calcul
-du rendement et qui sont agréés par l’Office fédéral de métrologie (OFM)
-sont autorisés pour la mesure des paramètres de combustion.
+
+1 Seuls les appareils de mesure qui permettent automatiquement le calcul du
+
+rendement et qui sont agréés par l’Office fédéral de métrologie (OFM) sont
+autorisés pour la mesure des paramètres de combustion.
 2 Ces appareils doivent être contrôlés une fois par année par un laboratoire
 habilité par l’OFM concernant les appareils mesureurs pour chauffages.
 Art. 9
+
 Frais de contrôle
+
 1 Les contrôles sont aux frais du propriétaire sur la base du tarif annexé au
+
 présent arrêté (voir annexe II).
 2 Les montants indiqués dans ledit tarif sont adaptés tous les deux ans à
-l’évolution de l’indice des prix à la consommation pour autant que cet
-indice ait subi une modification d’au moins 5 % (indice de référence :
-novembre 1991) ; ils sont arrondis au franc supérieur.
+l’évolution de l’indice des prix à la consommation, à la condition que cet
+indice ait subi une modification d’au moins 5 % (indice de référence : mai
+2006) ; ils sont arrondis au franc supérieur.
 3 Les montants ne comprennent pas la taxe sur la valeur ajoutée (TVA) qui
 est prélevée en sus.
 Art. 10
+
 Obligation de remédier aux défauts
-1 Le propriétaire a l’obligation de remédier, à ses frais, aux défauts
+
+1
+
+Le propriétaire a l’obligation de remédier, à ses frais, aux défauts
 constatés.
 2 Dans les cas de défaut important de l’installation ou de négligence grave
 de la part du propriétaire, ou lorsque celui-ci ne fait pas exécuter les
-travaux qui lui ont été prescrits, le Service peut, après vaine sommation,
-les faire exécuter par une maison spécialisée de son choix, aux frais du
+travaux qui lui ont été prescrits, le Service peut, après vaine sommation, les
+faire exécuter par une maison spécialisée de son choix, aux frais du
 propriétaire défaillant. La mise hors service de l’installation peut, au
 besoin, être exigée.
 3 Les sanctions selon l’article 12 sont réservées.
 Art. 11
+
 Voie de droit
+
 1 Le propriétaire peut, dans un délai de trente jours, interjeter auprès du
+
 Service une opposition motivée et écrite contre les décisions du contrôleur
 autorisé. En cas de rejet de l’opposition, le Service impartit un délai pour
 l’exécution des travaux nécessaires à la mise en état de l’installation.
+2 Pour le surplus, les décisions prises en application du présent arrêté sont
+sujettes à recours conformément au code de procédure et de juridiction
+administrative.
+3 ...
+4 ...
 
 3
 
 Contrôle obligatoire d'installations de chauffage – A
 
+Art. 12
+
 770.32
 
-2 Pour le surplus, les décisions prises en application du présent arrêté sont
-
-sujettes à recours conformément au code de procédure et de juridiction
-administrative.
-3 ...
-4 ...
-Art. 12
 Sanctions
+
 Tout contrevenant aux dispositions du présent arrêté est passible des
 sanctions prévues aux articles 22 de la loi du 11 mai 1984 sur l’énergie, 60
 et 61 de la loi du 7 octobre 1983 sur la protection de l’environnement.
 Art. 13
+
 Entrée en vigueur
+
 1 Cet arrêté entre en vigueur le 1er avril 1986.
 2 Il est publié, ainsi que ses annexes, dans la Feuille officielle, inséré dans
+
 le Bulletin des lois et imprimé en livrets.
 
 Annexe I
 ...
 
 Annexe II
-Le contrôle obligatoire est facturé selon le tarif de base de 45 francs.
+Le contrôle obligatoire est facturé selon le tarif de base de 57 francs.
 Selon les spécificités de l’installation, le prix du contrôle obligatoire est
 majoré de :
-– 10 francs, par allure supplémentaire à mesurer ;
-– 20 francs, pour une installation à deux combustibles contrôlables.
+– 20 francs par allure supplémentaire à mesurer ;
+– 40 francs pour une installation à deux combustibles contrôlables.
 
 Approbation
 Les articles 8 al. 3 et 4, 9 et 10 ont été approuvés par le Conseil fédéral le
 18.6.1986.
 
 4
-
-Contrôle obligatoire d'installations de chauffage – A
-
-770.32
-
-5
