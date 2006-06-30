@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.611"
 title: "Verordnung über die Gebühren des Lufthygieneamtes beider Basel"
 lang: "de"
-version: "2004-09-01"
-source: "https://www.lexfind.ch/tolv/12563/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/12564/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3121"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ GS 29.677, SGS 175
 Fassung vom 24. August 2004 (GS 35.214), in Kraft seit 1. September 2004.
 Fassung vom 24. August 2004 (GS 35.214), in Kraft seit 1. September 2004.
 
-73 - 1.9.2004
+79 - 1.9.2007
 
 144.611
 
@@ -113,13 +113,15 @@ GS 29.389
 144.611
 
 3
-
 Anhang 1: Gebührentarif für bestimmte Tätigkeiten
+
 1. Erlass von Verfügungen2
 1.1 3 Die Gebühr für den Erlass einer Verfügung beträgt 400 Fr.
 1.2 Bei ausserordentlich hohem Aufwand für die erforderlichen Abklärungen wird
 die Gebühr entsprechend dem Aufwand angemessen erhöht.
 2.
+
+3.
 
 Gebühren für Messungen an Tankstellen
 Grundsätzlich werden die Gebühren der laufenden Teuerung angepasst.
@@ -135,49 +137,22 @@ c. Beitrag an die Qualitätssicherung des LHA
 d. Beitrag an den AGVS (Umsetzung der periodischen Kontrol85 Fr.
 le)
 
-3. Kontrollen in Textilreinigungen
-3.1 Grundsätzlich werden die Gebühren der laufenden Teuerung angepasst.
-Eine Anpassung kann jeweils bei einer Änderung der Teuerung um mehr als
-5% seit der letzten Anpassung erfolgen. (Basis Index-Stand: Mai 1993 =
-100 %; Index-Stand im November 1999: 105,2 %).
-Die Gebühren richten sich nach der Offerte des Vereins Kontrollstelle Textilreinigung Schweiz (VKTS) vom 18.9.1999. Die Gebühren für Messungen bei
-Textilreinigungen betragen (bezogen auf den Index-Stand 1.11.1999):
-Erstbegehung
+3.2. Anlagen, welche keine halogenierten Stoffe, sondern alternative Lösungsmittel einsetzen:
+Erstbegehung:
 a. Grundgebühr für die Messung einer Maschine
-500 Fr.
+480 Fr.
 b. Für jede weitere Maschine
 30 Fr.
-c. Für eine Kontaktwasseranalyse durch ein anerkanntes Labor
-120 Fr.
-Periodische Kontrolle
+Periodische Kontrolle:
 a. Grundgebühr für die Messung einer Maschine
-450 Fr.
+420 Fr.
 b. Für jede weitere Maschine
 30 Fr.
-c. Für eine Kontaktwasseranalyse durch ein anerkanntes Labor
-120 Fr.
-1
-2
-3
-
-Fassung vom 4. Januar 2000 (GS 33.1029), rückwirkend in Kraft seit 1. Januar 2000.
-Fassung vom 24. August 2004 (GS 35.214), in Kraft seit 1. September 2004.
-Fassung vom 24. August 2004 (GS 35.214), in Kraft seit 1. September 2004.
-
-73 - 1.9.2004
-
-144.611
-
-4
-3.2 Die Gebühren für die Kurzkontrolle (Nachkontrolle) betragen:
+Nachkontrolle:
 a. Grundgebühr für die Messung einer Maschine
+270 Fr.
 b. Für jede weitere Maschine
-c. Für eine Kontaktwasseranalyse durch ein anerkanntes Labor
-
-250 Fr.
 30 Fr.
-120 Fr.
-
 4.
 
 Kontrolle von Öl- und Gasfeuerungsanlagen mit einer Feuerungswärmeleistung von mehr als 1 MW.
@@ -200,6 +175,46 @@ c. Für jede weitere Last
 150 Fr.
 d. Die Gebühren für dieselbetriebene Verbrennungsmotoren und 1700 Fr.
 eine Last betragen
+
+4
+
+Kontrollen in Textilreinigungen
+Die Gebühren richten sich nach der Offerte des Vereins Kontrollstelle
+Textilreinigungen Schweiz (VKTS) vom 5.02.2007. Die Gebühren für
+Messungen bei Textilreinigungen betragen:
+3.1. Anlagen, welche halogenierte Stoffe als Lösungsmittel einsetzen:
+Erstbegehung:
+a. Grundgebühr für die Messung einer Maschine
+550 Fr.
+b. Für jede weitere Maschine
+30 Fr.
+Periodische Kontrolle:
+a. Grundgebühr für die Messung einer Maschine
+500 Fr.
+b. Für jede weitere Maschine
+30 Fr.
+Nachkontrolle:
+a. Grundgebühr für die Messung einer Maschine
+290 Fr.
+b. Für jede weitere Maschine
+30 Fr.
+
+1
+2
+3
+4
+
+144.611
+
+4
+
+Fassung vom 4. Januar 2000 (GS 33.1029), rückwirkend in Kraft seit 1. Januar 2000.
+Fassung vom 24. August 2004 (GS 35.214), in Kraft seit 1. September 2004.
+Fassung vom 24. August 2004 (GS 35.214), in Kraft seit 1. September 2004.
+Fassung vom 26. Juni 2007 (GS 36.149), in Kraft seit 1. Juli 2006.
+
+79 - 1.9.2007
+
 Im Preis ist die Bestimmung des Feststoff- und NH3 -Gehaltes enthalten.
 
 e. Für jede weitere Last
@@ -208,14 +223,21 @@ e. Für jede weitere Last
 
 6.1
 7. Bekanntgabe von Daten
-7.1 2 Für schriftliche Auskünfte und die Übergabe von Daten wird der effektive
+7.12 Für schriftliche Auskünfte und die Übergabe von Daten wird der effektive
 Aufwand in Rechnung gestellt, mindestens jedoch 50 Fr.
-7.2 Keine Kosten werden erhoben für mündliche Auskünfte und die Abgabe von
-vorhandenen Unterlagen im Rahmen des allgemeinen Informationsauftrages
-(gemäss Artikel 6 USG).
 
 1
 2
 
 Aufgehoben am 24. August 2004 (GS 35.214), mit Wirkung ab 1. September 2004.
 Fassung vom 24. August 2004 (GS 35.214), in Kraft seit 1. September 2004.
+
+5
+
+144.611
+
+7.2 Keine Kosten werden erhoben für mündliche Auskünfte und die Abgabe von
+vorhandenen Unterlagen im Rahmen des allgemeinen Informationsauftrages
+(gemäss Artikel 6 USG).
+
+79 - 1.9.2007
