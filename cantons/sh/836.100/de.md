@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "836.100"
 title: "Gesetz über Familien- und Sozialzulagen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/72024/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/72025/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14259"
 format: "pdf"
 ---
@@ -469,13 +469,13 @@ Kassenhaftung;
 Schweigepflicht.
 
 Art. 36
-Rechtsmittel
+Rechtspflegejavascript:MyDocumentNote()4)
 1 Gegen Verfügungen der Familienausgleichskassen aufgrund dieses Gesetzes kann innert 30 Tagen seit der Zustellung bei der verfügenden
 
 Stelle schriftlich und begründet Einsprache erhoben werden.
-2 Gegen Einspracheentscheide der Familienausgleichskassen kann innert 30 Tagen seit der Zustellung beim Obergericht des Kantons
+2 Gegen Einspracheentscheide der Familienausgleichskassen kann innert 30 Tagen seit der Zustellung beim Obergericht schriftlich und
+begründet Beschwerde erhoben werden (Art. 36a VRG). 4)
 
-Schaffhausen schriftlich und begründet Beschwerde erhoben werden.
 Art. 37
 Strafbestimmungen
 
@@ -514,7 +514,6 @@ die Beiträge, die der Kanton aufgrund der obligatorischen Arbeitslosenversicher
 die Beiträge an die Familienzulagen für Selbständigerwerbende und Nichterwerbstätige gemäss Art. 26 Abs. 1 lit. b und Abs. 2 lit. b
 des Familien- und Sozialzulagengesetzes;
 e) die Beiträge an die Erwerbsersatzleistungen gemäss Art. 33 Abs. 1 und Abs. 2 des Familien- und Sozialzulagengesetzes.
-
 Art. 18 Abs. 1
 Kosten, die der Sozialfonds gemäss Art. 16 trägt, werden zur Hälfte von den Arbeitgeberinnen und Arbeitgebern, zu einem Viertel von den
 Arbeitnehmerinnen und Arbeitnehmern und zu je einem Achtel vom Kanton und von den Gemeinden getragen.
@@ -542,3 +541,5 @@ Amtsblatt 1999, S. 1413
 2) Amtsblatt 1999, S. 1413.
 3) Fassung gemäss GRB vom 25. November 2002, in Kraft getreten am 1.
 Januar 2003 (Amtsblatt 2002, S. 1820).
+4) Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli 2006
+(Amtsblatt 2006, S. 395, S. 848).
