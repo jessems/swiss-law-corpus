@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/59"
 title: "Verordnung des EDI vom 20. Dezember 2002 über die Filmförderung (FiFV)"
 short: "FiFV"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20060101-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 443.113
 
 (FiFV)
-vom 20. Dezember 2002 (Stand am 27. Dezember 2005)
+vom 20. Dezember 2002 (Stand am 4. Juli 2006)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 8, 11 Absatz 1 und 12 Absatz 3 des Filmgesetzes
@@ -41,6 +41,8 @@ a.
 das Drehbuchschreiben, die Projektentwicklung, die Herstellung und die
 Verbreitung von Schweizer Filmen und Gemeinschaftsproduktionen;
 
+abis.2 die Verwertung von Schweizer Filmen und Gemeinschaftsproduktionen,
+insbesondere für die Promotion- und den Verleih;
 b.
 
 die Förderung der Angebotsvielfalt in den Kinos;
@@ -55,7 +57,7 @@ die Förderung der Aus- und Weiterbildung in Filmberufen;
 
 e.
 
-die Auszeichnung von Schweizer Filmen.
+...3
 
 Art. 3
 
@@ -65,13 +67,14 @@ Anforderungen an die gesuchstellenden Personen
 
 Filmschaffende sein und für die Tätigkeit, für die sie Finanzhilfe beantragen, über
 eine entsprechende Ausbildung und über Berufserfahrung verfügen.
-2 Beantragen die gesuchstellenden Personen Finanzhilfen für das Drehbuchschrei-
-
-ben, die Projektentwicklung und die Herstellung von Schweizer Filmen und Gemeinschaftsproduktionen, so müssen sie ihre Unabhängigkeit belegen.
 
 AS 2003 305
 1
 SR 443.1
+2
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+3
+Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 
 1
 
@@ -79,6 +82,9 @@ SR 443.1
 
 Filmwesen
 
+2 Beantragen die gesuchstellenden Personen Finanzhilfen für das Drehbuchschrei-
+
+ben, die Projektentwicklung und die Herstellung von Schweizer Filmen und Gemeinschaftsproduktionen, so müssen sie ihre Unabhängigkeit belegen.
 3 Als unabhängig gelten Firmen, die:
 
 a.
@@ -105,7 +111,7 @@ Selektive Filmförderung
 
 1 Die selektive Filmförderung unterstützt Projekte, die ein vielfältiges Angebot an
 
-Schweizer Filmen und Gemeinschaftsproduktionen, eine hochstehende professionelle Aus- und Weiterbildung und eine lebendige Filmkultur erwarten lassen.
+Schweizer Filmen und Gemeinschaftsproduktionen, eine hoch stehende professionelle Aus- und Weiterbildung und eine lebendige Filmkultur erwarten lassen.
 2 Kriterien für die Gewährung von Finanzhilfen der selektiven Filmförderung sind:
 
 a.
@@ -144,20 +150,19 @@ trägt zur Angebotsvielfalt und zur Stärkung unabhängiger, professioneller Pro
 2 Die Finanzhilfe der erfolgsabhängigen Filmförderung wird auf Grund der in den
 
 Kinos erzielten Eintritte berechnet.
-Art. 6
+Art. 64
 
-MEDIA-Ersatzmassnahmen
+Archivierung
 
-1 MEDIA-Ersatzmassnahmen sind Förderungsmassnahmen, welche die kulturellen
+Wer einen Beitrag der selektiven Filmförderung für die Herstellung eines Schweizer
+Films oder einer Gemeinschaftsproduktion erhalten hat, muss eine neue Kopie bei
+der Stiftung Schweizerisches Filmarchiv hinterlegen.
 
-und wirtschaftlichen Nachteile bestmöglich ausgleichen sollen, die dem europäischen Film dadurch entstehen, dass die Schweizer Gesuchsteller und Gesuchstellerinnen an den MEDIA-Programmen der Europäischen Union nicht teilnehmen
-können.
-2 Sie lehnen sich bezüglich Förderungsbereiche, -ziele und -massnahmen soweit
-
-möglich an die entsprechenden Programme der Europäischen Union an.
-3 Sie werden aus einem Sonderkredit finanziert.
+4
 
 2
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 
 443.113
 
@@ -180,20 +185,21 @@ Finanzhilfe der selektiven Filmförderung beträgt in der Regel höchstens
 fünfzig Prozent der anrechenbaren Aufwendungen.
 Art. 8
 
-Reinvestitionsvorschriften
+Gemeinschaftsproduktionen5
 
-1 Schweizer Filme und Gemeinschaftsproduktionen haben sich, unter Einbezug der
+1 Gemeinschaftsproduktionen
 
-Postproduktion, über einen Anteil an schweizerischen künstlerischen und technischen Mitwirkenden auszuweisen, der dem schweizerischen Finanzierungsanteil
-entspricht.
+müssen, unter Einbezug der Postproduktion, einen
+Anteil an schweizerischen künstlerischen und technischen Mitarbeitern und Mitarbeiterinnen aufweisen, der dem schweizerischen Finanzierungsanteil entspricht. Als
+schweizerischer Finanzierungsanteil gilt der Anteil des Schweizer Produzenten oder
+der Schweizer Produzentin.6
+
 2 Die Mindestanteile für eine Anerkennung als Schweizer Film oder als Gemein-
 
 schaftsproduktion ergeben sich aus den internationalen Koproduktionsabkommen.
 Wo ein solches Abkommen fehlt, hat der Schweizer Anteil wenigstens fünfzig
 Prozent zu betragen.
-3 Die Finanzhilfe ist, von begründeten Ausnahmen abgesehen, in der Schweiz zu
-
-investieren. Vorbehalten bleiben anders lautende Abmachungen in den internationalen Koproduktionsabkommen.
+3 ...7
 
 2. Kapitel: Kriterien für die Förderung von Filmen
 Art. 9
@@ -205,10 +211,31 @@ Art. 10
 
 Förderung der Projektentwicklung
 
-Zur Förderung der Projektentwicklung kann ein Beitrag an die für das entsprechende
-Genre bis zur Herstellungsreife notwendigen Kosten der Vorbereitungsarbeiten
-geleistet werden.
+1 Zur Förderung der Projektentwicklung kann ein Beitrag an die für das entspre-
+
+chende Genre bis zur Herstellungsreife notwendigen Kosten der Vorbereitungsarbeiten geleistet werden.
+2 Die
+
+Projektentwicklung für lange Spielfilme wird nur gefördert, wenn eine
+Absichtserklärung des Bundesamtes für einen Herstellungsbeitrag an das betreffende
+Filmprojekt vorliegt (Art. 26).8
+
+5
+6
+7
+8
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+3
+
+443.113
 Art. 11
+
+Filmwesen
 
 Förderung der Filmherstellung
 
@@ -217,13 +244,11 @@ Förderung der Filmherstellung
 Genre notwendigen Kosten des Drehbuchschreibens, der Projektentwicklung, der
 Produktion und der Postproduktion bis und mit Standardkopie in den vorgesehenen
 Originalsprachen sowie der Kopie für die Hinterlegung in der Stiftung Schweizerisches Filmarchiv geleistet werden.
+1bis Aufwendungen für technische und künstlerische Mitarbeiter und Mitarbeiterinnen sind beitragsberechtigt, soweit sie den zwischen den Verbänden vereinbarten
+Richtlinien entsprechen oder branchenüblich sind.9
+1ter Bei der Herstellung von langen Filmen ist mindestens ein Ausbildungsplatz für
 
-3
-
-443.113
-
-Filmwesen
-
+einen oder eine Stagiaire anzubieten; werden mehr als 500 000 Franken Förderungsbeitrag zugesichert, so sind zwei Ausbildungsplätze anzubieten.10
 2 Sind
 
 das Drehbuchschreiben nach Artikel 9 und die Projektentwicklung nach
@@ -236,6 +261,22 @@ Gewährung einer Finanzhilfe ergangen ist. Eine Nichtbeachtung dieser Vorschrift
 hat die Verwirkung des Förderungsbeitrages zur Folge. Das Bundesamt kann in
 begründeten Fällen Ausnahmen gewähren, wenn ein entsprechendes schriftliches
 Gesuch rechtzeitig vor Drehbeginn gestellt worden ist.
+4 Für Dokumentarfilme braucht es keine vorzeitige Drehbewilligung nach Absatz 3,
+
+wenn die Dreharbeiten erforderlich sind, um:
+a.
+
+einmalige, unwiederbringliche Ereignisse festzuhalten, die wichtiger
+Bestandteil des Projektes sind;
+
+b.
+
+Aussagen von wichtigen Protagonisten oder Protagonistinnen zu erhalten,
+die später nicht mehr eingeholt werden können.11
+
+5 In Fällen nach Absatz 4 ist das Gesuch um einen Herstellungsbeitrag innerhalb
+
+von sechs Monaten nach Beginn der vorzeitigen Dreharbeiten einzureichen; der vorzeitige Drehbeginn ist in den Gesuchsunterlagen offen zu legen. Für die Hauptdreharbeiten gilt Absatz 3 sinngemäss.12
 Art. 12
 
 Förderung von Kinofilmen
@@ -246,6 +287,22 @@ konzipiert sind und für die eine angemessene Schutzfrist für diese Erstauswert
 im Kino besteht.
 2 Kinofilme unter 60 Minuten Länge gelten als Kurzfilme.
 3 Werden Kinofilme mit Fernsehanstalten koproduziert, ist sicher zu stellen, dass:
+9
+10
+11
+12
+
+4
+
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
 
 a.
 
@@ -254,8 +311,7 @@ kann;
 
 b.
 
-der Film von den koproduzierenden Fernsehanstalten attraktiv programmiert
-und präsentiert wird;
+...13
 
 c.
 
@@ -285,45 +341,41 @@ c.
 
 die Rechte und Beteiligungen, die den gesuchstellenden Personen verbleiben, eine aktive Auswertung ausserhalb der Nutzung durch die koproduzierenden Fernsehanstalten ermöglichen.
 
-Art. 14
+Art. 1414
 
 Förderung von Nachwuchsfilmen
 
-Als Nachwuchsfilme können die drei ersten langen Filme von Regisseurinnen und
-Regisseuren gefördert werden.
-
-4
-
-443.113
-
-Filmförderung
-
-Art. 15
-
-Förderung von Abschlussfilmen
-
-1 Als Abschlussfilme können Filme gefördert werden, welche Absolventinnen und
-
-Absolventen zum Abschluss des Ausbildungsganges von fachlich anerkannten
-ausländischen Filmschulen als Diplomarbeit schaffen.
-2 Die Absolventinnen und Absolventen müssen berechtigt sein, ihre Filme selber zu
-
-verwerten oder verwerten zu lassen, und sollen an den Erlösen angemessen beteiligt
-sein.
-3 Abschlussfilme in Schweizer Schulen werden im Rahmen der Leistungsvereinba-
-
-rungen gefördert, die mit den Schulen abgeschlossen werden.
-Art. 16
+Als Nachwuchsfilme gelten die zwei ersten langen Filme eines Regisseurs oder einer
+Regisseurin.
+Art. 1515
+Art. 1616
 
 Förderung von Verleih und Vertrieb von Filmen
 
-1 Zur Förderung des Verleihs von Filmen kann ein Beitrag an die Kosten der Her-
+1 Zur Förderung des Verleihs von Filmen kann ein Beitrag an die Kosten der Werbe-
 
-stellung von Kopien, Synchronisation, Untertitelung und sämtlicher Werbe- und
-Promotionsmassnahmen für die Kinoauswertung eines Films geleistet werden.
-2 Zur Förderung des Vertriebs kann ein Beitrag an die Kosten der Herstellung von
+und Promotionsmassnahmen sowie sonstiger Massnahmen für die Kinoauswertung
+eines Films geleistet werden.
+2 Zur Förderung des Vertriebs kann ein Beitrag an die Kosten der Werbe- und Pro-
 
-Kopien, Synchronisation, Untertitelung und sämtlicher Werbe- und Promotionsmassnahmen für die Auswertung eines Films ausserhalb des Kinos geleistet werden.
+motionsmassnahmen sowie sonstiger Massnahmen für die Auswertung eines Films
+ausserhalb des Kinos geleistet werden.
+
+13
+14
+15
+16
+
+Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+5
+
+443.113
+
+Filmwesen
 
 3. Kapitel: Gesuchsverfahren
 1. Abschnitt: Gesuch und formelle Prüfung
@@ -346,10 +398,8 @@ Sprache
 
 nisch einzureichen. Gesuche in Rätoromanisch sind so frühzeitig einzureichen, dass
 die Übersetzung vor der entsprechenden Begutachtungssitzung erfolgen kann.
-2 Wird ein Gesuch um MEDIA-Ersatzmassnahmen gestellt und erfolgt die Begut-
+2 ...17
 
-achtung durch ausländische Experten oder Expertinnen, so kann das Bundesamt eine
-Zusammenfassung in französischer oder englischer Sprache verlangen.
 Art. 19
 
 Eingabetermin und Fristen
@@ -358,13 +408,6 @@ Eingabetermin und Fristen
 
 einzureichen.
 2 Das Bundesamt legt, wo nötig, die Eingabetermine jährlich fest.
-
-5
-
-443.113
-
-Filmwesen
-
 3 Die Frist ist gewahrt, wenn das Gesuch mit Beilagen am Eingabetermin beim
 
 Bundesamt eingereicht oder zu dessen Handen der schweizerischen Post oder einer
@@ -387,73 +430,64 @@ sind;
 
 b.
 
-die gesuchstellende Person die formellen Voraussetzungen für eine Förderung erfüllt.
+die gesuchstellende Person die formellen Voraussetzungen für eine Förderung erfüllt;
 
+c.18 die gesuchstellende Person ihren Verpflichtungen aus früheren Verfahren
+nach den Artikeln 33–35 nachgekommen ist.
 3 Das Bundesamt kann zusätzliche Auskünfte oder Belege verlangen.
+
+17
+18
+
+6
+
+Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
+
 4 Stellt das Bundesamt grössere Mängel fest oder sind die Voraussetzungen nach
 
 Absatz 2 nicht erfüllt, so kann es das Gesuch ohne Eintreten auf die Sache an die
 gesuchstellende Person zurückweisen. Die gesuchstellende Person kann eine formelle Nicht-Eintretensverfügung verlangen.
 
 2. Abschnitt: Begutachtung
-Art. 21
+Art. 2119
 
-Grundsatz
+Fachkommissionen, Beizug von Experten und Expertinnen
 
-1 Wo ständige Fachkommissionen bestehen, lässt das Bundesamt die Förderungsge-
+1 Für die Begutachtung von Gesuchen um Finanzhilfen besteht eine ständige Fach-
 
-suche begutachten.
-2 Ausser von Fachkommissionen werden die Gesuche begutachtet von:
-
+kommission. Sie ist unterteilt in folgende Ausschüsse:
 a.
 
-im Zusammenhang mit den MEDIA-Ersatzmassnahmen: von vom Bundesamt bezeichneten und von andern Instanzen gewählten Fachkommissionen;
+«Spielfilm» für die Gesuche um einen selektiven Förderungsbeitrag an das
+Drehbuchschreiben und an die Herstellung eines langen Spielfilms, wobei
+die Drehbücher in der Regel einem Lektor oder einer Lektorin für ein vorgängiges schriftliches Gutachten (Art. 23 Abs. 3) vorgelegt werden;
 
 b.
 
-wenn es dem Bundesamt an Sachkenntnis mangelt: von einer vom Bundesamt als Experten oder Expertin beauftragten Person.
-
-3 In den andern Fällen nimmt das Bundesamt die materielle Prüfung der Gesuche in
-
-der Regel selber vor.
-4 Bei der erfolgsabhängigen Förderung findet eine Begutachtung der Gesuche um
-
-Bezug der Gutschriften nur in Zweifelsfällen statt.
-
-6
-
-443.113
-
-Filmförderung
-
-Art. 22
-
-Ständige Fachkommissionen der Filmförderung
-
-Die ständigen Fachkommissionen der Filmförderung sind:
-a.
-
-der Begutachtungsausschuss mit seinen Unterausschüssen für die Gesuche
-des Drehbuchschreibens, der Projektentwicklung und der Herstellung von
-Filmen;
-
-b.
-
-die Fachkommission Erfolgsabhängige Filmförderung für die fachliche Begleitung der erfolgsabhängigen Filmförderung;
+«Dokumentarfilm» für die Gesuche um einen selektiven Förderungsbeitrag
+an die Projektentwicklung und an die Herstellung eines langen Kino- oder
+Fernseh-Dokumentarfilms;
 
 c.
 
-die Fachkommission Förderung der Filmkultur für die Begutachtung der Gesuche um Finanzhilfen nach Artikel 5 des FiG;
+«Auswertung und Vielfalt» für die fachliche Begleitung der Massnahmen
+zur Förderung der Auswertung in Kinos und ausserhalb der Kinos nach
+Artikel 16 sowie für die Förderungsmassnahmen nach Artikel 4 FiG.
 
-d.
+2 Gesuche um einen selektiven Förderungsbeitrag an die Projektentwicklung oder an
 
-die Fachkommission Aus- und Weiterbildung für die Begutachtung der Gesuche um Finanzhilfen nach Artikel 6 des FiG;
+die Herstellung, die Kurzfilme oder Fernseh-Spielfilme betreffen, werden einem
+Experten oder einer Expertin zur schriftlichen Begutachtung vorgelegt.
+3 In den übrigen Bereichen nimmt das Bundesamt die materielle Prüfung der Gesu-
 
-e.
-
-die Fachkommission zur Nomination von Schweizer Filmen für den Schweizer Filmpreis sowie die Jury für den Schweizer Filmpreis nach Artikel 7 des
-FiG.
-
+che selber vor. Fehlt es ihm im Einzelfall an der nötigen Sachkenntnis, so beauftragt
+es einen Experten oder eine Expertin mit der Begutachtung des Gesuchs.
+Art. 2220
 Art. 23
 
 Arbeitsweise
@@ -467,14 +501,25 @@ zu und organisiert wenn nötig eine Visionierung.
 3 Die Kommissionen können die gesuchstellenden Personen zur Auskunftserteilung
 
 einladen. Sie können in Absprache mit dem Bundesamt zusätzlich schriftliche Gutachten einholen.
+
+19
+20
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+7
+
+443.113
+
+Filmwesen
+
 4 Die Kommissionen geben nach Beratung und Abstimmung eine Empfehlung an
 
 das Bundesamt. Neben der Zustimmung oder Ablehnung können die Kommissionen
 vorschlagen, dass ein Gesuch zurückgestellt wird, damit das Projekt überarbeitet
 werden kann. Die Kommissionen können für die Überarbeitung Finanzhilfen beantragen.
-5 Im Protokoll werden die Anträge, die Abstimmungsergebnisse und, mit Ausnahme
-
-der Beratungen für den Schweizer Filmpreis, die wesentlichen Pro- und Kontraargumente festgehalten.
+5 Die Sitzungen werden protokolliert.21
 6 Die Kommissionsmitglieder bewahren über den Gang der Beratungen Stillschwei-
 
 gen.
@@ -489,16 +534,9 @@ so tritt sie oder er für die Dauer der gesamten Sitzung in den Ausstand.
 
 der Begutachtung nur von geringfügigem Interesse, so tritt sie oder er nur für die
 Dauer der Beratung über das betreffende Projekt in Ausstand.
-
-7
-
-443.113
-
-Filmwesen
-
 3 Als befangen im Sinne vom Artikel 10 des Verwaltungsverfahrensgesetzes vom
 
-20. Dezember 19682 (VwVG), gelten Expertinnen und Experten, die:
+20. Dezember 196822 (VwVG), gelten Expertinnen und Experten, die:
 a.
 
 von einem zu treffenden Entscheid persönlich unmittelbar betroffen sind;
@@ -517,9 +555,9 @@ Art. 25
 
 Entscheid auf Grund der Begutachtung
 
-1 Das Bundesamt folgt in der Regel dem Antrag der begutachtenden Kommissionen.
+1 Das Bundesamt folgt in der Regel dem Antrag der begutachtenden Kommissionen
 
-Eine abweichende Entscheidung hat es zu begründen.
+oder der als Experte oder Expertin beauftragten Person. Eine abweichende Entscheidung hat es zu begründen.23
 2 Haben sich die tatsächlichen Verhältnisse bei einem gutgeheissenen Gesuch nach-
 
 träglich verändert, so entscheidet das Bundesamt in der Regel ohne nochmalige
@@ -532,9 +570,23 @@ Absichtserklärung
 
 gibt das Bundesamt eine Absichtserklärung ab, welche die Bedingungen nennt und
 deren Gültigkeit befristet ist.
+21
+22
+23
+
+8
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+SR 172.021
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
+
 2 Das Bundesamt teilt den gesuchstellenden Personen gleichzeitig den Antrag der
 
-Kommission mit. Der Mitteilung liegt ein Protokollauszug bei.
+Kommission mit. ...24
 3 Das Bundesamt legt die Höhe des Förderungsbeitrages definitiv fest, wenn die
 
 gesuchstellende Person den Nachweis erbringt, dass die Bedingungen erfüllt sind.
@@ -556,18 +608,7 @@ Gutheissung des Gesuchs
 
 Ein befürwortender Entscheid ergeht in Form einer formellen Verfügung. Ist die
 Gutheissung des Gesuches an keine Bedingungen und Auflagen gebunden, so wird
-2
-
-8
-
-SR 172.021
-
-443.113
-
-Filmförderung
-
-gemäss Artikel 35 Absatz 3 VwVG3 auf die Begründung und Rechtsmittelbelehrung
-verzichtet.
+gemäss Artikel 35 Absatz 3 VwVG25 auf die Begründung und Rechtsmittelbelehrung verzichtet.
 Art. 28
 
 Ablehnung oder teilweise Gutheissung des Gesuches
@@ -578,17 +619,33 @@ die gesuchstellende Person innert dreissig Tagen seit Erhalt der Mitteilung den
 Erlass einer begründeten, beschwerdefähigen Verfügung verlangen.
 2 Das Bundesamt teilt den gesuchstellenden Personen mit der Ablehnung oder der
 
-teilweisen Gutheissung den Antrag der Kommission mit. Der Mitteilung liegt ein
-Protokollauszug bei.
+teilweisen Gutheissung den Antrag und die Begründung der Kommission beziehungsweise der als Experte oder Expertin beauftragten Person mit.26
 3 Ist ein Gesuch abgelehnt worden, so kann es ein zweites Mal eingereicht werden,
 
-wenn das Projekt, namentlich in den beanstandeten Punkten, grundlegend überarbeitet worden ist.
+wenn das Projekt, namentlich in den beanstandeten Punkten, grundlegend überarbeitet worden ist. Das Gesuch ist innerhalb von 12 Monaten nach der Mitteilung
+einzureichen.27
 
 4. Abschnitt: Leistungsvereinbarungen
 Art. 29
 1 Die Leistungsvereinbarungen nach Artikel 10 des FiG enthalten die Zielsetzungen
 
 der geförderten Organisationen, ihre Tätigkeiten, ihre Zusammenarbeit mit andern
+24
+25
+26
+27
+
+Satz aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+SR 172.021
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+9
+
+443.113
+
+Filmwesen
+
 Organisationen, die Mittel, den Förderungsbeitrag unter Vorbehalt der Budgetkompetenz der eidgenössischen Räte, die Pflicht der Berichterstattung, die Evaluationskriterien und die Pflicht zur Rechnungsablage.
 2 Sie werden in der Regel für drei Jahre abgeschlossen.
 
@@ -607,20 +664,10 @@ Ratenweise Auszahlung
 1 Das Bundesamt kann den zugesicherten Förderungsbeitrag in Raten entsprechend
 
 dem Fortschritt des geförderten Projekts auszahlen.
-2 Scheint eine Sicherstellung der Rechnungsablage geboten, so können zehn Prozent
+2 Zur
 
-des zugesagten Beitrages oder höchstens 50 000 Franken bis zur Erfüllung der
-Pflicht zur Rechnungsablage zurückbehalten werden.
-
-3
-
-SR 172.021
-
-9
-
-443.113
-
-Filmwesen
+Sicherstellung der Rechnungsablage werden zehn Prozent des zugesagten
+Beitrages oder höchstens 50 000 Franken zurückbehalten.28
 
 3 Die Raten und die Voraussetzungen für ihre Auszahlung sind in der Verfügung
 
@@ -646,12 +693,28 @@ empfänger oder der Finanzhilfeempfängerin nach Abschluss des geförderten Proj
 3 Unterbleibt die Berichterstattung trotz schriftlicher Mahnung, so kann die Verfü-
 
 gung widerrufen und die Finanzhilfe ganz oder teilweise zurückgefordert werden.
+
+28
+
+10
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
+
 Art. 34
 
-Hinweis auf die Förderung
+Hinweis auf die Förderung und Belegexemplar29
 
-Der Finanzhilfeempfänger und die Finanzhilfeempfängerin haben deutlich sichtbar
+1 Der Finanzhilfeempfänger und die Finanzhilfeempfängerin haben deutlich sichtbar
+
 auf die Finanzhilfe des Bundesamtes hinzuweisen. Das Bundesamt regelt die Einzelheiten.
+2 Der Finanzhilfeempfänger oder die Finanzhilfeempfängerin übergibt dem Bundes-
+
+amt zusammen mit der Abrechnung nach Artikel 35 ein Belegexemplar des
+geförderten Films auf DVD oder Video.30
 Art. 35
 
 Rechnungsablage
@@ -664,16 +727,11 @@ einzureichen.
 
 ten fest, so kann es die vollständige Revision der Abrechnung veranlassen. Erweist
 sich die Abrechnung als falsch, so hat der Finanzhilfeempfänger oder die Finanzhilfeempfängerin die Kosten für die Revision zu übernehmen.
+2bis Übersteigt der Förderungsbeitrag 100 000 Franken, so ist eine von einer unabhängigen Treuhandfirma geprüfte Abrechnung einzureichen.31
 3 Wird die Abrechnung trotz Mahnung nicht oder nur unvollständig geliefert, so
 
 kann die Verfügung widerrufen und die Finanzhilfe ganz oder teilweise zurückgefordert werden.
 4 Für Auszeichnungen und Ähnliches entfällt die Abrechnungspflicht.
-
-10
-
-443.113
-
-Filmförderung
 
 5. Kapitel: Erfolgsabhängige Filmförderung
 1. Abschnitt: Förderungsberechtigte Filme und Personen
@@ -684,6 +742,11 @@ Förderungsberechtigte Filme
 1 Zur erfolgsabhängigen Filmförderung sind folgende Schweizer Filme und Gemein-
 
 schaftsproduktionen zugelassen:
+
+29
+30
+31
+
 a.
 
 Filme von mindestens 60 Minuten Abspieldauer;
@@ -699,7 +762,16 @@ c.
 Programme von mindestens 60 Minuten Abspieldauer, die sich aus mehreren
 Filmen zusammensetzen und als Programmeinheit verliehen werden;
 
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+11
+
+443.113
 d.
+
+Filmwesen
 
 Programme von mindestens 60 Minuten Abspieldauer, die sich aus einem
 Schweizer Kurzfilm und einem oder mehreren ausländischen Kurzfilmen
@@ -709,6 +781,19 @@ zusammensetzen und als Programmeinheit verliehen werden.
 
 innerhalb der entsprechenden Sprachregion unverändert verliehen und vorgeführt
 werden.
+Art. 36a32
+
+Filmanmeldung
+
+1 Die Verleihunternehmen melden dem Bundesamt die förderungsberechtigten Filme
+
+nach Artikel 36 bis zum Ende des Kalenderjahres, in dem der Filmstart erfolgte.
+2 Die Produzenten und die Produzentinnen melden dem Bundesamt die förderungs-
+
+berechtigten Filme sowie eine allfällige Festivalteilnahme (Art. 41 Abs. 3) bis zum
+Ende des Kalenderjahres, in dem der Filmstart erfolgte;
+3 Spätere Anmeldungen werden nicht berücksichtigt.
+
 Art. 37
 
 Förderungsberechtigte Personen
@@ -740,20 +825,33 @@ das registrierte Vorführunternehmen.
 Festivals und Freiluftkinos. Unter Vorführunternehmen der öffentlichen Hand fallen
 auch solche in Privatrechtsform.
 
-2. Abschnitt: Anmeldung
+...33
 Art. 38
-1 Wer berechtigt ist, Beiträge der erfolgsabhängigen Filmförderung zu beantragen,
 
-hat sich beim Bundesamt anzumelden. Das Bundesamt stellt die nötigen Formulare
-zur Verfügung.
-2 Die Anmeldungen müssen bis Ende des Kalenderjahres, während dem die Erst-
+Anmeldung der Förderungsberechtigten34
 
-auswertung des Films stattfindet, erfolgen. Spätere Anmeldungen bleiben unberücksichtigt.
-11
+1 Die nach Artikel 37 Absatz 1 berechtigten Personen melden sich beim Bundesamt
+
+bis zum Ende des Kalenderjahres, in dem der Filmstart erfolgte. Spätere Anmeldungen werden nicht berücksichtigt.35
+2 ...36
+
+32
+33
+34
+35
+36
+
+12
+
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 
 443.113
 
-Filmwesen
+Filmförderung
 
 3 Das Bundesamt eröffnet für jede angemeldete berechtigte Person ein individuelles
 
@@ -765,8 +863,8 @@ schriften nötigen Angaben zu liefern.
 
 ellen Konten gut.
 
-3. Abschnitt:
-Referenzeintritte und Berechnung der Förderungsbeiträge
+2. Abschnitt:
+Referenzeintritte und Berechnung der Förderungsbeiträge37
 Art. 39
 
 Referenzeintritte
@@ -776,10 +874,9 @@ Referenzeintritte
 mungen auf Grund aller dem Vorführunternehmen für einen Film bezahlten Eintritte.
 2 Massgebend als Referenzeintritte sind die vom Vorführunternehmen gegenüber der
 
-Verleiherin oder dem Verleiher abgerechneten Wocheneintritte pro Leinwand.
-Werden pro Eintritt durchschnittlich weniger als acht Franken abgerechnet, so sind
-zur Berechnung der Referenzeintritte die für die Eintritte abgerechneten Einnahmen
-durch acht zu teilen.
+Verleiherin oder dem Verleiher brutto abgerechneten Wocheneintritte pro Leinwand.38 Werden pro Eintritt durchschnittlich weniger als acht Franken abgerechnet,
+so sind zur Berechnung der Referenzeintritte die für die Eintritte abgerechneten
+Einnahmen durch acht zu teilen.
 3 Vereinbart das Vorführunternehmen mit dem Verleiher oder der Verleiherin für die
 
 Abgeltung des Vorführrechts eine Pauschale, so ist für die Berechnung der Referenzeintritte die abgerechnete Pauschale durch fünf zu teilen.
@@ -802,25 +899,32 @@ Begrenzung der Referenzeintritte
 1 Pro Film werden insgesamt höchstens 100 000 Referenzeintritte oder 70 000 Refe-
 
 renzeintritte pro Sprachregion angerechnet.
+
+37
+38
+
+Ursprünglich Abschn. 3. Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006
+(AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+13
+
+443.113
+
+Filmwesen
+
 2 Werden diese Höchstzahlen überschritten, so wird der dem Vorführunternehmen
 
 zustehende Förderungsbeitrag anteilsmässig auf alle Vorführunternehmen verteilt,
 die den entsprechenden Film gezeigt haben.
-
-12
-
-443.113
-
-Filmförderung
-
 Art. 41
 
 Mindestzahl der Referenzeintritte
 
 1 Erreicht ein Spielfilm während der nach Artikel 39 Absatz 5 zu berücksichtigenden
 
-Spielzeit nicht mindestens 5000 Referenzeintritte und ein Dokumentarfilm nicht
-mindestens 2500 Referenzeintritte, so werden keine Beiträge gutgeschrieben.
+Spielzeit nicht mindestens 10 000 Referenzeintritte und ein Dokumentarfilm nicht
+mindestens 5000 Referenzeintritte, so werden keine Beiträge gutgeschrieben.39
 2 Keine Mindestzahl der Eintritte muss nachgewiesen werden:
 
 a.
@@ -831,6 +935,11 @@ b.
 
 für Gutschriften an Vorführunternehmen.
 
+3 Nimmt ein Schweizer Film oder eine Gemeinschaftsproduktion unter Schweizer
+
+Regie und mit verantwortlicher Schweizer Produktion an einem offiziellen Wettbewerb eines wichtigen ausländischen Festivals teil, so werden dem Film bei seinem
+Kinostart in der Schweiz 5000 Referenzeintritte gutgeschrieben. Das Bundesamt
+veröffentlicht eine Liste der zugelassenen Festivals und Sektionen.40
 Art. 42
 
 Berechnung der Förderungsbeiträge
@@ -840,28 +949,44 @@ Berechnung der Förderungsbeiträge
 den Koeffizienten zu gewichten:
 a.
 
-mit 1,00, wenn der Regisseur oder die Regisseurin die schweizerische Nationalität hat und es sich um einen Schweizer Film oder eine Gemeinschaftsproduktion handelt, bei welcher der delegierte Produzent oder die delegierte
-Produzentin die schweizerische Nationalität oder Wohnsitz in der Schweiz
-hat;
+mit 1,00, wenn der Regisseur oder die Regisseurin die schweizerische
+Nationalität hat und es sich um einen Schweizer Film oder eine Gemeinschaftsproduktion handelt, bei welcher der verantwortliche Produzent oder
+die verantwortliche Produzentin die schweizerische Nationalität oder Wohnsitz in der Schweiz hat;
 
 b.
 
-mit 0,75, wenn der Regisseur oder die Regisseurin die schweizerische Nationalität hat und es sich um eine mehrheitlich ausländische Gemeinschaftsproduktion mit einem ausländischen delegierten Produzenten oder einer ausländischen delegierten Produzentin handelt;
+mit 0,75, wenn der Regisseur oder die Regisseurin die schweizerische
+Nationalität hat und es sich um eine mehrheitlich ausländische Gemeinschaftsproduktion mit einem ausländischen verantwortlichen Produzenten
+oder einer ausländischen verantwortlichen Produzentin handelt;
 
 c.
 
-mit 0,50, wenn der Regisseur oder die Regisseurin Ausländer oder Ausländerin ist und es sich um eine mehrheitlich ausländische Gemeinschaftsproduktion handelt.
+mit 0,50, wenn der Regisseur oder die Regisseurin Ausländer oder Ausländerin ist und es sich um eine mehrheitlich ausländische Gemeinschaftsproduktion handelt.41
 
 2 Handelt es sich um einen Dokumentarfilm oder um ein Dokumentarfilmprogramm
 
 mit einer Abspieldauer von mindestens 60 Minuten, so sind die Koeffizienten gemäss Absatz 1 Buchstaben a und b mit 1,5 zu multiplizieren.
-3 Ausser bei Kurzfilmen gilt der höhere Koeffizient ebenfalls bezüglich der Eintritte,
+3 ...42
 
-die ein Film in einer anderen Sprachregion als der Sprachregion der Originalfassung
-(Landessprachen) erzielt hat.
-4 Der höhere Koeffizient nach den Absätzen 2 und 3 gilt nur bis zu 15 000 Referenz-
+39
+40
+41
+42
 
-eintritten pro Sprachregion.
+14
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Aufgehoben durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
+
+4 Der höhere Koeffizient nach Absatz 2 gilt nur bis zu 15 000 Referenzeintritten pro
+
+Sprachregion.43
 5 Der Förderungsbeitrag für Kurzfilme im Sinne von Artikel 36 Absatz 2 Buchsta-
 
 be b beträgt ein Zehntel der Referenzeintritte des Hauptfilms.
@@ -874,13 +999,7 @@ Förderungsbeitrag für Programme nach Artikel 36 Absatz 2 Buchstabe d
 bezieht sich auf den Schweizer Anteil an der Programmeinheit und berechnet sich
 im Verhältnis von dessen Länge zur Gesamtlänge der Programmeinheit.
 
-13
-
-443.113
-
-Filmwesen
-
-4. Abschnitt: Förderungsbeiträge und ihre Verwendung
+3. Abschnitt: Förderungsbeiträge44
 Art. 43
 
 Aufteilung der Förderungsbeiträge
@@ -901,10 +1020,7 @@ c.
 
 für die Produktion 3 Franken;
 
-d.
-
-für den Verleih 2.20 Franken;
-
+d.45 für den Verleih 2 Franken;
 e.
 
 für das Vorführunternehmen 3.50 Franken.
@@ -916,49 +1032,139 @@ ben a–c berechtigt, so wird der Förderungsbeitrag auf Grund des von ihnen ver
 
 kann, die zur Verfügung stehenden Förderungsmittel, so werden die Gutschriften
 verhältnismässig gekürzt.
+4 Beiträge unter 500 Franken pro Jahr und berechtigter Person werden nicht gut-
+
+geschrieben.46
 Art. 44
 
 Höchstbeiträge
 
-Die Gutschriften können für jedes Vorführunternehmen pro Film und Kinoregion
-höchstens 15 000 Franken betragen. Vorführunternehmen, die miteinander wirtschaftlich verbunden sind, werden als ein Unternehmen behandelt.
-Art. 45
+Die Höchstgutschrift pro Film, Vorführunternehmen und Kinoregion beträgt 7500
+Franken.47 Vorführunternehmen, die miteinander wirtschaftlich verbunden sind,
+werden als ein Unternehmen behandelt.
+43
+44
+45
+46
+47
 
-Verwendung
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Ursprünglich Abschn. 4. Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006
+(AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 
-1 Die gutgeschriebenen Beiträge sind für das Drehbuchschreiben, die Projektent-
+15
 
-wicklung, die Herstellung oder den Verleih von neuen Schweizer Filmen und Gemeinschaftsproduktionen zu verwenden. Die pro Person 50 000 Franken übersteigenden Gutschriften von Drehbuch und Regie werden an einen Produzenten oder
-eine Produzentin nach Wahl der Drehbuchautoren oder -autorinnen oder der Regie
-ausbezahlt. Die Produzentin oder der Produzent ist für die bestimmungsgemässe
-Verwendung verantwortlich.
-2 Die Gutschriften können auf den Zeitpunkt abgerufen werden, an dem die entspre-
+443.113
 
-chenden Aufwendungen getätigt oder zur Zahlung fällig werden.
-3 Die Gültigkeit der Gutschriften ist auf zwei Jahre seit Ausstellung beschränkt.
-4 Die Gutschriften für Vorführunternehmen sind nicht an Reinvestitionsvorschriften
+Filmwesen
 
-gebunden.
+4. Abschnitt: Verwendung der Gutschriften48
+Art. 4549
+
+Allgemeines
+
+1 Die
+
+Gutschriften sind für das Drehbuchschreiben, die Projektentwicklung, die
+Herstellung oder den Verleih und die Promotion von neuen Schweizer Filmen oder
+neuen Gemeinschaftsproduktionen zu verwenden.
+
+2 Die pro Person 50 000 Franken übersteigenden Gutschriften für Drehbuch und
+
+Regie werden an eine Produktionsfirma nach Wahl der berechtigten Person ausbezahlt. Die Produktionsfirma ist für die bestimmungsgemässe Verwendung verantwortlich.
+3 Dem Gesuch sind die Verträge über die Verwendung der Gutschriften beizulegen.
+4 Regie und Drehbuch dürfen ihre Gutschriften nur für Beteiligungen verwenden,
+
+wenn ihr Honorar gedeckt ist.
+Art. 45a50
+
+Drehbuchgutschriften
+
+Gutschriften können für das Schreiben eines neuen Drehbuches verwendet werden.
+Der Anteil der Gutschriften an der Honorarsumme ist in den Verträgen getrennt
+auszuweisen.
+Art. 45b51
+
+Regiegutschriften
+
+Gutschriften können für die zukünftige Regietätigkeit verwendet werden. Der Anteil
+der Gutschriften an der Honorarsumme ist in den Verträgen getrennt auszuweisen.
+Art. 45c52
+
+Projektentwicklung und Herstellung
+
+1 Gutschriften können unter Vorbehalt von Absatz 2 für die Projektentwicklung oder
+
+die Herstellung von Schweizer Filmen oder von Gemeinschaftsproduktionen verwendet werden.
+2 Gutschriften,
+
+die aus Gemeinschaftsproduktionen mit Minderheitsbeteiligung
+stammen, können nicht in Gemeinschaftsproduktionen mit Minderheitsbeteiligung
+reinvestiert werden.
+
+3 Gutschriften können für die Postproduktion verwendet werden.
+
+Art. 45d53
+
+Verleih und Promotion
+
+1 Gutschriften können für den Verleih und die Promotion von Schweizer Filmen und
+
+Gemeinschaftsproduktionen verwendet werden. Massgebend für die Auszahlung
+48
+49
+50
+51
+52
+53
+
+16
+
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
+
+sind die Belege für die Vorkosten und Filmkopien. Für Minimumgarantien können
+bis zu 75 % der Garantiesumme abgerufen werden.
+2 Gutschriften können für den Verleih von Filmen verwendet werden, die aus Mit-
+
+gliedstaaten des Europarates stammen, wenn das Herstellungsbudget weniger als
+10 Millionen Franken beträgt und keine andere Förderung in Anspruch genommen
+werden kann. Der Verleiher oder die Verleiherin muss ein begründetes Gesuch
+stellen und darf nicht mehr als 25 % seiner Jahresgutschrift für den Verleih solcher
+Filme verwenden.
+Art. 45e54
+
+Kinoauswertung
+
+Die Gutschriften für Vorführunternehmen werden direkt ausbezahlt.
 Art. 46
 
 Verwendung zu Gunsten Dritter
 
 Die berechtigten Personen können die ihnen zustehende Gutschrift an eine andere
 berechtigte Person derselben Kategorie abtreten, welche den Beitrag gemäss dieser
-14
-
-443.113
-
-Filmförderung
-
 Verordnung abrufen kann und zu verwenden hat. Der Abtretungsvertrag ist dem
 Bundesamt vorzulegen.
 
-5. Abschnitt: Bezug der Gutschriften
+5. Abschnitt: Bezug der Gutschriften und Verfall55
 Art. 47
+
+Bezug56
+
 1 Wer eine Gutschrift beziehen will, hat ein Gesuch an das Bundesamt zu richten.
 
-Die Bestimmungen des 3. Kapitels sind anwendbar.
+Die Bestimmungen des 3. und 4. Kapitels sind anwendbar.57
 2 Gutschriften können weder abgetreten noch verpfändet werden, bevor das Gesuch
 
 um Freigabe gutgeheissen worden ist.
@@ -967,10 +1173,42 @@ um Freigabe gutgeheissen worden ist.
 Vorführunternehmen werden die Förderungsbeiträge innert sechzig Tagen
 nach erfolgter Gutschrift ausbezahlt.
 
-4 Im Übrigen gelten die Bestimmungen des 4. Kapitels.
+4 Bei Nichterfüllung von Reinvestitions- und Abrechnungspflichten können vorhan-
+
+dene Gutschriften bis zur Erfüllung zurückbehalten werden. Gutschriften können zur
+Sicherung von Projektauflagen auch tranchenweise ausbezahlt werden.58
+Art. 47a59
+
+Verfall
+
+1 Die Gültigkeit der Gutschriften ist auf zwei Jahre ab der Mitteilung beschränkt.
+2 Die Frist gilt als eingehalten, wenn das Gesuch um Bezug der Gutschriften vor
+
+Ablauf der Verfallsfrist eintrifft. Artikel 19 Absatz 3 gilt sinngemäss.
+54
+55
+56
+57
+58
+59
+
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+17
+
+443.113
+
+Filmwesen
 
 6. Kapitel:
 Selektive und erfolgsabhängige Förderung von Arthouse Verleihfirmen
+und Vorführunternehmen60
+1. Abschnitt: Verleih61
 Art. 48
 
 Arthouse Verleihfirmen
@@ -978,7 +1216,7 @@ Arthouse Verleihfirmen
 Gefördert werden können registrierte Verleihfirmen:
 a.
 
-die kontinuierlich wertvolle Arthouse Filme mit anerkannt qualitativ hochwertigen professionellen Auswertungskonzepten verleihen; und
+die kontinuierlich wertvolle Arthouse Filme mit anerkannt qualitativ hochwertigen professionellen Auswertungskonzepten verleihen und
 
 b.
 
@@ -993,15 +1231,18 @@ a.
 
 die spätestens am Tage des Kinostarts beim Bundesamt angemeldet werden;
 
-b.
+b.62
 
-deren Herstellungskosten weniger als 8 Millionen Franken betragen; und
+deren Herstellungskosten weniger als 10 Millionen Franken betragen und
 
-c.
+c.63 deren Verleih nicht bereits durch das MEDIA-Programm (selektiv oder
+automatisch) gefördert wird.
+Art. 49a64
 
-deren Verleih nicht bereits durch MEDIA-Ersatzmassnahmen gefördert
-wird.
+Anmeldung
 
+Die Verleihfirmen, die Förderung beantragen, müssen sich zu Beginn jedes neuen
+Kalenderjahres beim Bundesamt anmelden.
 Art. 50
 
 Berechnung des Förderungsbeitrags
@@ -1010,19 +1251,33 @@ Berechnung des Förderungsbeitrags
 
 ten Kinoeintritten. Die erzielten Eintritte werden unter Angabe der bespielten Leinwände und der Spieldaten vierteljährlich gemeldet. Die Eintritte werden bis zum
 Ende des übernächsten Jahres nach dem Start des Films gezählt.
+2 Ein Film muss mindestens 2000 Eintritte erzielen und kann bis zur Höchstgrenze
 
-15
-
-443.113
-
-Filmwesen
-
-2 Ein Film muss mindestens 1000 Eintritte erzielen und kann bis zur Höchstgrenze
-
-von 30 000 Eintritten Förderungsbeiträge erhalten.
+von 30 000 Eintritten Förderungsbeiträge erhalten.65
 3 Pro Kinoeintritt werden im Rahmen der zur Verfügung stehenden Mittel mindes-
 
 tens 80 Rappen ausbezahlt.
+
+60
+61
+62
+63
+64
+65
+
+18
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
+
 4 Handelt es sich um einen Dokumentarfilm, einen Kinderfilm oder einen Film aus
 
 den Ländern Afrikas, Asiens oder Lateinamerikas, so werden die zur Ermittlung des
@@ -1037,10 +1292,71 @@ Auszahlung und Verwendung
 Förderungsbeitrag darf höchstens die Hälfte des ausgewiesenen, von der
 Verleihfirma getragenen Aufwandes betragen.
 
-3 Er ist für die Werbung und für Kopien zu verwenden.
+3 Er ist für die gesamte Promotionstätigkeit zu verwenden.66
 4 Die Verleihfirma hat ihre Jahresrechnung und eine vollständige Abrechnung über
 
 die erzielten Eintritte vorzulegen und einen Bericht über die Verwendung der ausbezahlten Förderbeträge zu erstatten.
+
+2. Abschnitt:67 Kinoförderung
+Art. 51a
+
+Vorführunternehmen
+
+Gefördert werden können Kinosäle von registrierten Vorführunternehmen, die:
+a.
+
+ein vielfältiges und kontinuierlich erneuertes Filmangebot programmieren;
+und
+
+b.
+
+von den MEDIA-Programmen ausgeschlossen sind.
+
+Art. 51b
+
+Anmeldung
+
+Die Vorführunternehmen, die Förderung beantragen, müssen ihre Kinosäle zu
+Beginn jedes neuen Kalenderjahres beim Bundesamt anmelden.
+Art. 51c
+
+Berechnung des Förderungsbeitrags
+
+1 Der Förderungsbeitrag berechnet sich auf Grund:
+
+a.
+
+der Anzahl der bezahlten Eintritte und der Vorführungen;
+
+b.
+
+des Anteils an Filmen aus verschiedenen Herkunftsländern; und
+
+c.
+
+der Kinoregion, in der sich der Kinosaal befindet.
+
+2 Das Bundesamt legt die Höchstbeträge, die anrechenbaren Herkunftsländer sowie
+
+die anwendbaren Koeffizienten jährlich fest.
+
+66
+67
+
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+Eingefügt durch Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+19
+
+443.113
+Art. 51d
+
+Filmwesen
+
+Ausrichtung der Förderungsbeiträge
+
+1 Die Förderungsbeiträge werden vom Bundesamt pro Kalenderjahr ausgerichtet.
+2 Es kann für die Berechnung der Beiträge Dritte beiziehen.
 
 7. Kapitel: Schlussbestimmungen
 Art. 52
@@ -1054,843 +1370,843 @@ Aufhebung bisherigen Rechts
 
 1 Das Reglement des Eidgenössischen Departements des Innern vom 13. Dezember
 
-19964 zur selektiven Filmförderung wird aufgehoben.
+199668 zur selektiven Filmförderung wird aufgehoben.
 2 Das Reglement des Eidgenössischen Departements des Innern vom 13. Dezember
 
-19965 zur Durchführung der erfolgsabhängigen Filmförderung wird unter Vorbehalt
-von Artikel 54 dieser Verordnung aufgehoben.
-Art. 54
+199669 zur Durchführung der erfolgsabhängigen Filmförderung wird unter Vorbehalt von Artikel 54 dieser Verordnung aufgehoben.
+Art. 5470
 
-Übergangsbestimmungen
+Übergangsbestimmungen zur Änderung vom 22. Juni 2006
 
-1 Die Gutschriften und Förderungsbeiträge für Referenzeintritte vom 1. Januar 2002
+1 Die Gutschriften für Referenzeintritte vom 1. Januar bis 31. Dezember 2006 wer-
 
-bis 31. Dezember 2002 werden nach den Regeln des Reglements des Eidgenössischen Departements des Innern vom 13. Dezember 19966 zur Durchführung der
-erfolgsabhängigen Filmförderung berechnet und ausbezahlt.
-2 Gutschriften für das Drehbuch gemäss Artikel 43 Absatz 1 Buchstabe a werden nur
+den nach dem bis 30. Juni 2006 geltenden Recht berechnet.
+2 Bei Gesuchen um Förderung nach den Artikeln 48–51 für das Kalenderjahr 2006
 
-für Filme berechnet, die nach dem 1. Januar 2003 in die Erstauswertung gelangt
-sind.
-4
-5
-6
+gilt die Mindestgrenze nach Artikel 50 Absatz 2 in der bis 30. Juni 2006 gültigen
+Fassung; für europäische Filme, deren Kinostart nach dem 1. Januar 2006 erfolgt ist,
+gilt das neue Recht (Art. 48–51 dieser Verordnung).
+3 Gesuche um Startförderung für Filme, deren Start vor dem 1. Juli 2006 erfolgt ist,
 
-16
+werden nach den bis 30. Juni 2006 gültigen Regeln der Filmförderungskonzepte
+2003 bis 2005, Ziffer 3.2 Buchstaben e und f beurteilt.
+4 Auf Gesuche um Promotionsförderung gemäss Ziffer 3.1.2 Buchstabe e der Film-
+
+förderungskonzepte 2006 bis 2010 für Filme, deren Kinostart nach dem 1. März
+2006 erfolgt ist, ist diese Ziffer anwendbar.
+5 Auf Gesuche um Finanzhilfen für Stages, die bis 31. Dezember 2006 abgeschlos-
+
+sen sind, findet Ziffer 5.2 Buchstaben b und f der bis 30. Juni 2006 geltenden Filmförderungskonzepte weiterhin Anwendung.
+
+68
+69
+70
+
+20
 
 [AS 1997 1598]
 [AS 1997 1598, 1999 1628, 2002 2766]
-[AS 1997 1598, 1999 1628, 2002 2766]
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 
 443.113
 
 Filmförderung
 
-3 Beiträge, die den Vorführunternehmen bis zum 31. Dezember 2001 gutgeschrieben
-
-worden sind, unterliegen den Reinvestitionsvorschriften nach dem Reglement des
-Eidgenössischen Departements des Innern vom 13. Dezember 1996 zur Durchführung der erfolgsabhängigen Filmförderung.
-4 Die Jury für Filmprämien bleibt für die Beurteilung von Gesuchen, die vor dem
-
-31. Dezember 2002 eingereicht worden sind, bestehen.
 Art. 55
 
 Inkrafttreten
 
 1 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
-2 Der Anhang gilt bis zum 31. Dezember 2005.
-3 Die Geltungsdauer des Anhangs wird bis zum 30. Juni 2006 verlängert.7
+2 Der Anhang gilt bis zum 31. Dezember 2010.71
+3 Die Geltungsdauer des Anhangs wird bis zum 30. Juni 2006 verlängert.72
 
-7
+71
+72
 
+Fassung gemäss Ziff. I der V des EDI vom 22. Juni 2006 (AS 2006 2643).
 Eingefügt durch Ziff. I der V des EDI vom 8. Dez. 2005 (AS 2005 5725).
 
-17
+21
 
 443.113
 
 Filmwesen
 
-Anhang
+Anhang73
 (Art. 2)
 
-Filmförderungskonzepte 2003 bis 2005
+Filmförderungskonzepte 2006 bis 2010
 1
+
+73
+
+22
 
 Allgemeines
 a.
 
-Die Förderungskonzepte 2003 bis 2005 bestimmen für die einzelnen Förderungsbereiche die Stossrichtung der angestrebten Filmkulturpolitik. Sie gehen vom Finanzrahmen aus, der sich aus dem Budget 2003 und den Finanzplänen für die Jahre 2004 und 2005 ergibt.
+Die Förderungskonzepte 2006 bis 2010 bestimmen die Stossrichtung der
+Filmpolitik für die einzelnen Filmförderungsbereiche. Die Förderungskonzepte gehen vom Finanzrahmen aus, der sich aus dem Budget 2006 und den
+Finanzplänen 2007 ff. ergibt.
 
 b.
 
-Die Förderungsziele umschreiben die gewünschte Wirkung der Filmkulturpolitik. Als Förderungsinstrumente werden Förderungsmassnahmen bezeichnet, die für den jeweiligen Förderungsbereich zur Verfügung stehen. Die
-massgeblichen Förderungskriterien dienen als Handlungsanweisung an die
-Fachkommissionen und an das Bundesamt für die Begutachtung der Förderungsgesuche.
+Die Förderungskonzepte umschreiben die Ziele und die gewünschte Wirkung der schweizerischen Filmpolitik, die verfügbaren Instrumente und
+Massnahmen sowie die Förderungskriterien für die verschiedenen Förderungsbereiche. Die Konzepte dienen als Orientierung und Handlungsanweisung für die Begutachtung der Förderungsgesuche.
 
 c.
 
-Das Bundesamt erstattet jährlich einen kurzen Bericht über den Stand der
-Umsetzung der Förderungskonzepte. Die Schlussevaluation erfolgt zusätzlich durch externe Fachleute.
+In Anbetracht dessen, dass die Schweiz Vollmitglied der europäischen
+MEDIA-Programme ist, verzichtet das Bundesamt für Kultur (Bundesamt)
+auf gewisse, durch die Programme abgedeckte Förderungsmassnahmen auf
+europäischer Ebene. Die verschiedenen Förderungsmassnahmen der Programme sind in diesem Anhang nicht erwähnt. MEDIA Desk Schweiz
+informiert die an den Programmen interessierten Personen im Namen des
+Bundesamtes und der Europäischen Union. Der Bund führt seine Beteiligung am Filmförderungsprogramm des Europarates, Eurimages, weiter.
+
+d.
+
+Das Bundesamt erstattet periodisch einen kurzen Bericht über den Stand der
+Umsetzung der Förderungskonzepte. Die Schlussevaluation erfolgt zusätzlich durch externe Fachleute. Um eine dauernde öffentliche Dokumentation
+sicherzustellen, lässt das Bundesamt insbesondere eine Datenbank mit
+genauen Informationen über die schweizerische Filmproduktion führen.
+
+e.
+
+Das Bundesamt ist bestrebt, seine Politik mit anderen öffentlichen Filmförderungsstellen zu koordinieren.
+
+Fassung gemäss Ziff. II der V des EDI vom 22. Juni 2006 (AS 2006 2643).
+
+443.113
+
+Filmförderung
 
 2
 2.1
 2.1.1
 
-18
-
-Förderung des Schweizerischen Filmschaffens
-(Art. 3 FiG)
-Förderungsziele
-Ziele in Bezug auf die Herstellung von Schweizer Filmen
-und Gemeinschaftsproduktionen
+Förderung des schweizerischen Filmschaffens
+in den Bereichen Projektentwicklung und Herstellung
+von Filmen
+Förderung des Drehbuchschreibens sowie der
+Vorbereitung und Entwicklung von Projekten
+Ziele
 
 a.
 
-Die Schweizer Filme und Gemeinschaftsproduktionen sollen einen wesentlichen Beitrag zur Qualität und Vielfalt des Filmangebots leisten.
+Die Förderungsziele sind die folgenden:
+1. Im Bereich der Kinospielfilme soll das Schreiben von qualitativ hoch
+stehenden Drehbüchern gefördert werden,
+2. im Bereich der Kinodokumentarfilme soll die Vorbereitung von qualitativ hoch stehenden Projekten gefördert werden,
+3. im Bereich der Kinotrickfilme soll die Vorbereitung von qualitativ hoch
+stehenden Projekten gefördert werden,
+4. im Bereich der Herstellung von Fernsehfilmen soll eine Projektentwicklung sichergestellt werden, die eine Qualitätsverbesserung ermöglicht;
 
 b.
 
-Die Schweizer Filme und Gemeinschaftsproduktionen sollen im Kino wachsenden Erfolg haben. In den nächsten drei Jahren sollen sie gesamtschweizerisch einen regelmässigen Durchschnitt an Zuschauern und Zuschauerinnen
-von 500 000 erreichen. Die Zuschauerzahlen sollen in allen Sprachregionen
-zunehmen.
-
-c.
-
-Es ist anzustreben, dass Schweizer Filme bis zu einem Budget von 2,5 Mio.
-Franken in der Schweiz finanziert werden können.
-
-d.
-
-Gemeinschaftsproduktionen mit ausländischer Regie sollen gefördert werden, damit sie Gemeinschaftsproduktionen mit inländischer Regie ermöglichen, die einen eigenständigen Beitrag zum schweizerischen Filmschaffen
-darstellen.
-
-443.113
-
-Filmförderung
-
-e.
-
-Die geförderten Gemeinschaftsproduktionen sollen dem schweizerischen
-Anteil entsprechend schweizerische künstlerische oder technische Mitarbeiter und Mitarbeiterinnen beschäftigen und Investitionen in filmtechnische
-Betriebe der Schweiz auslösen. Der Anteil der Schweizer und Schweizerinnen in den leitenden künstlerischen und technischen Funktionen ist zu verstärken.
-
-f.
-
-Die geförderten Gemeinschaftsproduktionen mit ausländischer Regie sollen
-in der Regel wenigstens in den Kinos der Schlüssel- und Mittelstädte der
-Sprachregionen gezeigt werden.
-
-g.
-
-Die geförderten Gemeinschaftsproduktionen mit Schweizer Regie sollen in
-der Regel zu 60 % in der Schweiz finanziert werden können.
-
-h.
-
-Im Zeitraum 2003 bis 2005 sollen jährlich wenigstens zwei lange Schweizer
-Filme oder Gemeinschaftsproduktionen mit Schweizer Regie im Wettbewerb eines wichtigen ausländischen A-Festivals (Berlin, Cannes, Venedig,
-San Sebastian, Montreal) gezeigt werden, wobei für Dokumentarfilme zusätzlich die Wettbewerbssektionen von genrespezifischen Festivals (Amsterdam, Leipzig, Marseille) in Betracht gezogen werden.
-
-i.
-
-Die geförderten Fernsehfilme sollen den Nachwuchs einbeziehen und das
-unabhängige Filmschaffen und Filmgewerbe stützen.
-
-k.
-
-Die geförderten Schweizer Kurzfilme des beruflichen Nachwuchses sollen
-im Kino oder Fernsehen gezeigt werden.
-
-l.
-
-Der künstlerische und technische Nachwuchs soll Gelegenheit erhalten, sein
-Talent kontinuierlich zu entwickeln.
-
-m. Es sollen Schweizer Trickfilme ermöglicht werden, die in Bezug auf den Inhalt und dessen Umsetzung überzeugen.
-n.
-
-Die Arbeitsbedingungen der Schweizer Filmschaffenden sollen verbessert
-und die Professionalität des schweizerischen Filmschaffens gestärkt werden.
+Der Nachwuchsförderung soll besondere Bedeutung zukommen.
 
 2.1.2
 
-Ziele in Bezug auf die Förderung von Drehbüchern
+Förderungsinstrumente und massgebliche Kriterien
+für Kinospielfilme
 
 a.
 
-Durch die Arbeit von professionellen Drehbuchautoren und Drehbuchautorinnen sowie von Autorenregisseuren und Autorenregisseurinnen sollen
-Drehbücher entstehen, die den Qualitätsansprüchen des europäischen Markts
-entsprechen.
+Der Bund fördert das Drehbuchschreiben von Schweizer Autoren oder Autorinnen und die Projektentwicklung für lange Kinospielfilme durch die
+erfolgsabhängige und durch die selektive Filmförderung.
 
 b.
 
-Der Beruf des Drehbuchautors soll eine solidere wirtschaftliche Grundlage
-erhalten.
+Bei der selektiven Filmförderung für das Drehbuchschreiben ist insbesondere auf folgende Kriterien zu achten:
+1. künstlerische Qualität des Projekts;
+2. Kinopotenzial in Bezug auf die Originalität des Themas, auf die Figuren, auf die dramaturgische Struktur und auf den universellen Bezug
+der Geschichte.
+
+c.
+
+Bei der Förderung der Herstellung unterstützt der Bund die Projektentwicklung für lange Spielfilme unter Schweizer Regie und mit verantwortlicher
+Schweizer Produktion durch die selektive Filmförderung. Das Bundesamt
+kann bis zu 15 % des in Aussicht gestellten Herstellungsbeitrags als nicht
+rückzahlbaren Förderungsbeitrag für die Projektentwicklung zusprechen.
 
 2.1.3
 
-Ziel in Bezug auf die Förderung der Projektentwicklung
-für Kinofilme
+Förderungsinstrumente und massgebliche Kriterien
+für Dokumentarfilme
 
-Die Förderung setzt sich zum Ziel, der Produktion eine Projektentwicklung zu
-ermöglichen, die zu den Erfolgschancen des Filmprojekts wesentlich beiträgt.
-19
+a.
+
+Der Bund fördert die Projektentwicklung für lange Dokumentarfilme unter
+Schweizer Regie und mit verantwortlicher Schweizer Produktion durch die
+erfolgsabhängige und durch die selektive Filmförderung.
+23
 
 443.113
 
 Filmwesen
+
+b.
+
+Bei der selektiven Filmförderung für die Projektentwicklung von Kinodokumentarfilmen ist insbesondere auf folgende Kriterien zu achten:
+1. künstlerische Qualität des Projekts;
+2. Kinopotenzial in Bezug auf die persönliche und originelle Behandlung
+des Themas, auf die Protagonisten und Protagonistinnen und auf die
+dramaturgische Struktur.
+
+2.1.4
+
+Förderungsinstrumente und massgebliche Kriterien
+für Trickfilme
+
+a.
+
+Der Bund fördert die Projektentwicklung für Trickfilme unter Schweizer
+Regie und mit verantwortlicher Schweizer Produktion durch die erfolgsabhängige und durch die selektive Filmförderung.
+
+b.
+
+Bei der selektiven Filmförderung für die Projektentwicklung von Kinotrickfilmen ist insbesondere auf folgende Kriterien zu achten:
+1. künstlerische Qualität des Projekts;
+2. Kinopotenzial in Bezug auf die Originalität des Themas, auf die Figuren, auf die dramaturgische Struktur und auf den universellen Bezug
+der Geschichte.
+
+2.1.5
+
+Förderungsinstrumente und massgebliche Kriterien
+für Fernsehfilme
+
+Der Bund fördert das Drehbuchschreiben und die Projektentwicklung für Fernsehfilme von Schweizer Autoren oder Autorinnen durch die erfolgsabhängige Filmförderung.
 
 2.2
 2.2.1
 
-Förderungsinstrumente und massgebliche Kriterien
-Drehbuchschreiben für Kinofilme
+24
+
+Förderung der Herstellung von Kinofilmen
+Ziele
 
 a.
 
-Der Bund unterstützt das Drehbuchschreiben eines Schweizer Autors oder
-einer Schweizer Autorin für Kinofilme durch die erfolgsabhängige Förderung von Schweizer Filmen und Gemeinschaftsproduktionen in den Kinos.
+Die Förderungsziele sind die folgenden:
+1. Die Herstellung von Schweizer Filmen, die wesentlich zur Qualität,
+Vielfalt und Popularität des Schweizer Films beitragen, soll gefördert
+werden.
+2. Die Herstellung von Schweizer Filmen, die eine kohärente Strategie
+entwickeln, um ihr Zielpublikum zu erreichen und die Präsenz und die
+Popularität des Schweizer Films in der Schweiz und im Ausland zu
+erhöhen, soll gefördert werden.
 
 b.
 
-Der Bund unterstützt das Drehbuchschreiben eines Schweizer Autors oder
-einer Schweizer Autorin für lange Kinofilme durch Finanzhilfen nach Qualitätskriterien auf der Grundlage eines vorgelegten Treatments.
+Der Nachwuchsförderung soll besondere Bedeutung zukommen.
 
-c.
+443.113
 
-Die Kriterien der erfolgsabhängigen Förderung des Drehbuchschreibens sind
-in der Departementsverordnung über die Filmförderung (FiFV) geregelt.
-
-d.
-
-Bei den Finanzhilfen nach Qualitätskriterien wird zum Erreichen der Förderungsziele insbesondere darauf geachtet, dass die Förderungsmittel in die
-Drehbucharbeit einfliessen. Der Drehbuchautor oder die Drehbuchautorin
-hat sich über Berufserfahrung im Film oder im Schreiben auszuweisen. Wird
-das Gesuch durch eine Produktion gemacht, müssen der Autorenvertrag und
-die Verträge allfälliger Mitarbeiter und Mitarbeiterinnen am Drehbuch vorgelegt werden. Wird das Gesuch durch einen Autor oder eine Autorin gemacht, müssen auch die Verträge von Personen, die am Drehbuch mitgearbeitet haben, vorgelegt werden.
-
-e.
-
-Für die Förderung durch die MEDIA-Ersatzmassnahmen sind die Kriterien
-der Ausschreibungen der MEDIA-Programme zu beachten. Das Bundesamt
-lässt die Gesuche durch einen Experten oder eine Expertin der Europäischen
-Union begutachten.
+Filmförderung
 
 2.2.2
 
-20
-
-Projektentwicklung für Kinofilme
+Förderungsinstrumente und massgebliche Kriterien
 
 a.
 
-Der Bund unterstützt die Projektentwicklung für Kinofilme durch die erfolgsabhängige Förderung von Schweizer Filmen und Gemeinschaftsproduktionen in den Kinos.
+Der Bund fördert die Herstellung von langen Kinofilmen durch die erfolgsabhängige und durch die selektive Filmförderung.
 
 b.
 
-Der Bund unterstützt die Projektentwicklung für lange Dokumentarfilme mit
-Schweizer Regie und verantwortlicher Schweizer Produktion durch Finanzhilfen nach Qualitätskriterien.
-
-c.
-
-Der Bund unterstützt die Projektentwicklung für lange Kinospielfilme mit
-Schweizer Regie und verantwortlicher Schweizer Produktion durch Finanzhilfen nach Qualitätskriterien im Rahmen der Herstellungsförderung.
-
-d.
-
-Die Kriterien der erfolgsabhängigen Förderung der Projektentwicklung für
-Kinofilme sind in der Departementsverordnung über die Filmförderung
-(FiFV) geregelt.
-
-e.
-
-Der Bund unterstützt die Projektentwicklung für lange Kinofilme eines
-Schweizer Autors oder einer Schweizer Autorin durch Finanzhilfen nach
-Qualitätskriterien für das Drehbuchschreiben im Sinne der MEDIA-Ersatzmassnahmen auf der Grundlage eines vorgelegten Treatments. Im Verteil-
-
-443.113
-
-Filmförderung
-
-plan (Art. 7 Abs. 1 FiFV) wird dafür ein besonderer Betrag ausgeschieden.
-Tritt die Schweiz den MEDIA-Programmen bei, so werden die MEDIAErsatzmassnahmen durch die Finanzhilfen der MEDIA-Programme abgelöst.
-f.
-
-Ist für Kinospielfilme mit Schweizer Regie und mit verantwortlicher
-Schweizer Produktion ein Herstellungsbeitrag nach Qualitätskriterien in
-Aussicht gestellt worden, so kann das Bundesamt 10 bis 15 Prozent des in
-Aussicht gestellten Herstellungsbeitrages als nicht rückzahlbaren Förderungsbetrag für die Projektentwicklung zusprechen. Wird der Film realisiert,
-ist der Förderungsbetrag an den Herstellungsbeitrag anzurechnen. Zum Erreichen der Förderungsziele wird insbesondere darauf geachtet, dass die
-Förderungsmittel in effektive Entwicklungskosten fliessen. Produktionshonorar und Handlungsunkosten werden in der Höhe von insgesamt höchstens 15 % des Entwicklungsbudgets gefördert.
-
-g.
-
-Die Projektentwicklung für lange Dokumentarfilme kann auf Grund eines
-separaten Gesuches gefördert werden, welches das Filmprojekt, die Projektentwicklungsmassnahmen, den nötigen Aufwand und die Finanzierung zu
-beschreiben hat.
-
-2.2.3
-
-Drehbuchschreiben und Projektentwicklung
-für Fernsehfilme
-
-a.
-
-Der Bund unterstützt das Drehbuchschreiben und die Projektentwicklung für
-Fernsehfilme eines Schweizer Autors oder einer Schweizer Autorin durch
-die Möglichkeit der Verwendung von Gutschriften aus der erfolgsabhängigen Förderung von Schweizer Filmen und Gemeinschaftsproduktionen im
-Kino.
-
-b.
-
-Die Kriterien der erfolgsabhängigen Förderung des Drehbuchschreibens und
-der Projektentwicklung von Schweizer Fernsehfilmen sind in der Departementsverordnung über die Filmförderung (FiFV) geregelt.
-
-2.2.4
-
-Herstellung von Kinofilmen
-
-a.
-
-Der Bund unterstützt die Herstellung von Kinofilmen durch die erfolgsabhängige Förderung von Schweizer Filmen und Gemeinschaftsproduktionen in den Kinos.
-
-b.
-
-Der Bund unterstützt die Herstellung von langen Kinofilmen durch Finanzhilfen nach Qualitätskriterien. Im Verteilplan (Art. 7 Abs. 1 FiFV) wird dafür ein besonderer Betrag ausgeschieden.
-
-c.
-
-Der Bund unterstützt die Herstellung von Kinofilmen des Nachwuchses nach
-Qualitätskriterien. Im Verteilplan (Art. 7 Abs. 1 FiFV) wird dafür ein besonderer Betrag ausgeschieden.
-
-21
-
-443.113
-d.
-
-Die Kriterien der erfolgsabhängigen Förderung der Herstellung von Kinofilmen sind in der Departementsverordnung über die Filmförderung (FiFV)
-geregelt.
-
-e.
-
-Das Ziel, die schweizerischen Mittel für die Herstellung von Filmen anzuheben, bedingt im Rahmen einer Erhöhung des Filmkredits eine schrittweise
-Erhöhung der Höchstbeiträge auf 1,25 Mio. Franken pro Film (Art. 7 Abs. 2
-FiFV) sowie eine strengere Auswahl nach Qualitätskriterien.
-
-f.
-
-Bei den Finanzhilfen nach Qualitätskriterien wird zum Erreichen der Förderungsziele insbesondere darauf geachtet, dass in sich schlüssige und überzeugende Filmprojekte gemäss den erklärten Absichten und der beabsichtigten Durchführung gefördert werden. Die Auswertungschancen des Filmes im
-Kino sind zu beurteilen und zu den Herstellungskosten in Bezug zu setzen.
-
-g.
-
-Der Bund kann insgesamt bis zu zwei kurze Kinofilme eines Nachwuchsregisseurs oder einer Nachwuchsregisseurin fördern. Diese Beschränkung
-gilt nicht für Trickfilme.
-
-h.
-
-Hat der Bund einen langen Film eines Nachwuchsregisseurs oder einer
-Nachwuchsregisseurin gefördert, so beteiligt er sich in der Regel im Rahmen
-der ihm zur Verfügung stehenden Mittel am zweiten und dritten langen
-Film, sofern dessen übrige Finanzierung gesichert ist.
-
-i.
-
-Die Förderung von langen Filmen des Nachwuchses hat gegenüber der Förderung von Kurzfilmen Priorität. Diese Regel gilt nicht für Trickfilme.
-
-k.
-
-Bei den geförderten langen Filmen wird darauf geachtet, dass die zwischen
-den Verbänden vereinbarten Richtlinien für technische und künstlerische
-Mitarbeiter und Mitarbeiterinnen eingehalten werden.
-
-2.2.5
-
-22
-
-Filmwesen
-
-Herstellung von Fernsehfilmen
-
-a.
-
-Der Bund unterstützt die Herstellung von Fernsehfilmen durch die Möglichkeit der Verwendung von Gutschriften aus der erfolgsabhängigen Förderung
-von Schweizer Filmen und Gemeinschaftsproduktionen im Kino.
-
-b.
-
-Der Bund unterstützt die Herstellung von langen Fernsehfilmen durch Finanzhilfen nach Qualitätskriterien. Im Verteilplan (Art. 7 Abs. 1 FiFV) wird
-für die Herstellung von Fernsehfilmen ein besonderer Betrag ausgeschieden.
-
-c.
-
-Der Bund unterstützt insgesamt die Herstellung von bis zu zwei kurzen
-Fernsehfilmen des Nachwuchses durch Finanzhilfen nach Qualitätskriterien.
-
-d.
-
-Die Kriterien der erfolgsabhängigen Förderung für die Herstellung von
-Schweizer Fernsehfilmen sind in der Departementsverordnung über die
-Filmförderung (FiFV) geregelt.
-
-e.
-
-Bei den Finanzhilfen nach Qualitätskriterien wird zum Erreichen der Förderungsziele darauf geachtet, dass die Regie und die wesentlichen künstlerischen und technischen Mitwirkenden unabhängig tätig sind und die filmtechnischen Arbeiten durch vom Fernsehveranstalter unabhängige Betriebe
-
-Filmförderung
-
-443.113
-
-geleistet werden. Fernsehfilme, die einen wesentlichen Beitrag zur Nachwuchsförderung leisten, werden prioritär gefördert.
-f.
-
-Ferner wird darauf geachtet, dass die zwischen den Verbänden vereinbarten
-Richtlinien für technische und künstlerische Mitarbeiter und Mitarbeiterinnen eingehalten werden.
-
-2.2.6
-
-Projektentwicklung und Herstellung von Trickfilmen
-
-a.
-
-Der Bund unterstützt die Projektentwicklung für Trickfilme und deren Herstellung durch die erfolgsabhängige Förderung von Schweizer Filmen und
-Gemeinschaftsproduktionen in den Kinos.
-
-b.
-
-Der Bund unterstützt die Projektentwicklung für Trickfilme und deren Herstellung durch Finanzhilfen nach Qualitätskriterien.
-
-c.
-
-Der Bund unterstützt die Projektentwicklung für Trickfilme eines Schweizer
-Autors oder einer Schweizer Autorin durch Finanzhilfen nach Qualitätskriterien für die Projektentwicklung im Sinne der MEDIA-Ersatzmassnahmen auf der Grundlage eines vorgelegten Treatments. Im Verteilplan
-(Art. 7 Abs. 1 FiFV) wird dafür ein besonderer Betrag ausgeschieden. Tritt
-die Schweiz den MEDIA-Programmen bei, so werden die MEDIA-Ersatzmassnahmen durch die Finanzhilfen der MEDIA-Programme abgelöst.
-
-d.
-
-Die Kriterien der erfolgsabhängigen Förderung der Projektentwicklung für
-Trickfilme und deren Herstellung sind in der Departementsverordnung über
-die Filmförderung (FiFV) geregelt.
-
-e.
-
-Bei den Finanzhilfen nach Qualitätskriterien wird zum Erreichen der Förderungsziele insbesondere darauf geachtet, dass die Projekte auch inhaltlich
-und dramaturgisch überzeugen. Die Projektentwicklung wird analog zu derjenigen der langen Dokumentarfilme für das Kino gefördert.
-
-2.2.7
+Bei der selektiven Filmförderung für die Herstellung von Kinofilmen ist insbesondere auf folgende Kriterien zu achten:
+1. Kinopotenzial des Drehbuchs oder der Drehvorlage;
+2. künstlerische und technische Qualität und Kohärenz des Produktionsdossiers in Bezug auf das eingereichte Projekt;
+3. Beitrag zur Angebotsvielfalt in den Schweizer Kinos;
+4. Budget und Finanzierungsplan;
+5. Qualität und Kohärenz der Promotionsstrategie entsprechend dem Zielpublikum in der Schweiz und gegebenenfalls im Ausland.
+
+2.3
+2.3.1
 
 Förderung der Herstellung von
-Gemeinschaftsproduktionen mit ausländischer Regie
+Gemeinschaftsproduktionen mit Minderheitsbeteiligung
+zwischen der Schweiz und dem Ausland
+Ziele
+
+Die Förderungsziele sind die folgende:
+1.
+
+Der qualitativ hoch stehende Austausch auf dem Gebiet des Films zwischen
+der Schweiz und dem Ausland soll verstärkt werden.
+
+2.
+
+Die Erfahrungen sowie das künstlerische und technische Know-how der in
+der schweizerischen Filmbranche Beschäftigten sollen erweitert werden.
+
+3.
+
+Gemeinschaftsproduktionen, welche die nationale Produktion anregen, sollen gefördert werden.
+
+2.3.2
+
+Förderungsinstrumente und massgebliche Kriterien
 
 a.
 
-Der Bund unterstützt die Herstellung von Gemeinschaftsproduktionen mit
-ausländischer Regie durch die erfolgsabhängige Förderung von Schweizer
-Filmen und Gemeinschaftsproduktionen in den Kinos.
+Der Bund fördert die Herstellung von Gemeinschaftsproduktionen mit
+Minderheitsbeteiligung durch die erfolgsabhängige Filmförderung nach
+Artikel 45c Absatz 2 FiFV und durch die selektive Filmförderung.
 
 b.
 
-Der Bund unterstützt die Herstellung von Gemeinschaftsproduktionen mit
-ausländischer Regie durch Finanzhilfen nach Qualitätskriterien. Im Verteilplan (Art. 7 Abs. 1 FiFV) wird dafür ein besonderer Betrag ausgeschieden.
+Bei der selektiven Filmförderung für die Herstellung von Gemeinschaftsproduktionen mit Minderheitsbeteiligung zwischen der Schweiz und dem
+Ausland ist insbesondere auf folgende Kriterien zu achten:
+1. Kinopotenzial des Drehbuchs oder der Drehvorlage;
+2. künstlerische und technische Qualität und Kohärenz des Produktionsdossiers in Bezug auf das eingereichte Projekt;
+3. Budget und Finanzierungsplan;
+4. Chancen der Kinoauswertung in der Schweiz;
 
-c.
-
-Die Kriterien der erfolgsabhängigen Förderung der Herstellung von Gemeinschaftsproduktionen mit ausländischer Regie sind in der Departementsverordnung über die Filmförderung (FiFV) geregelt.
-
-d.
-
-Bei den Finanzhilfen nach Qualitätskriterien wird zum Erreichen der Förderungsziele insbesondere darauf geachtet, dass die Herstellung einer Gemein23
+25
 
 443.113
+5.
+
+2.4
+2.4.1
 
 Filmwesen
 
-schaftsproduktion mit Schweizer Regie begünstigt wird und der zu fördernde
-Film das Potential hat, in den Kinos der Schlüssel- und Mittelstädte seiner
-Sprachregion gezeigt zu werden.
+Ermöglichung von Gemeinschaftsproduktionen unter Schweizer Regie
+(Gleichgewicht zwischen Gemeinschaftsproduktionen mit Minderheitsund mit Mehrheitsbeteiligung über einen Zeitraum von vier Jahren).
+
+Förderung der Herstellung von Fernsehfilmen
+Ziele
+
+Die Förderungsziele sind die folgenden:
+1.
+
+Die Herstellung von Schweizer Filmen, die wesentlich zur Qualität und zur
+Vielfalt des Fernsehangebots beitragen, soll begünstigt werden.
+
+2.
+
+Die Erfahrungen sowie das künstlerische und technische Know-how der in
+der schweizerischen Filmbranche Beschäftigten sollen erweitert werden.
+
+3.
+
+Die Popularität des schweizerischen audiovisuellen Sektors soll beim Publikum in der Schweiz und im Ausland gefördert werden.
+
+2.4.2
+
+Förderungsinstrumente und massgebliche Kriterien
+
+a.
+
+Der Bund fördert die Herstellung von Fernsehfilmen durch die erfolgsabhängige und durch die selektive Filmförderung.
+
+b.
+
+Bei der selektiven Filmförderung zur Herstellung von Fernsehfilmen ist insbesondere auf folgende Kriterien zu achten:
+1. Potenzial des Drehbuchs oder der Drehvorlage;
+2. Künstlerische und technische Qualität und Kohärenz des Produktionsdossiers in Bezug auf das eingereichte Projekt;
+3. Unabhängigkeit des Regisseurs oder der Regisseurin und der wichtigsten künstlerischen und technischen Mitarbeiter und Mitarbeiterinnen
+gegenüber einer Fernsehanstalt sowie Ausführung der technischen
+Arbeiten durch Unternehmen, die nicht von einer Fernsehanstalt abhängig sind;
+4. Qualität und Kohärenz der Programmierung des Films in Bezug auf das
+Zielpublikum.
+
+2.5
+2.5.1
+
+Förderung der Herstellung von Kurzfilmen
+Ziel
+
+Die Herstellung von Kurzfilmen, die wesentlich zur Qualität, Originalität und Vielfalt des Angebots und zur Popularität des Genres beitragen, soll gefördert werden.
+
+26
+
+443.113
+
+Filmförderung
+
+2.5.2
+
+Förderungsinstrumente und massgebliche Kriterien
+
+a.
+
+Der Bund fördert die Herstellung von Kurzfilmen, die für eine Kinoauswertung vorgesehen sind, durch die erfolgsabhängige und durch die selektive
+Filmförderung.
+
+b.
+
+Bei der selektiven Filmförderung für die Herstellung von Kurzfilmen ist insbesondere auf folgende Kriterien zu achten:
+1. Kinopotenzial des Drehbuchs;
+2. künstlerische und technische Qualität, Originalität und Kohärenz des
+Produktionsdossiers in Bezug auf das eingereichte Projekt;
+3. Entwicklung der spezifischen Qualitäten des Kurzfilms in Unterscheidung zum mittleren und langen Film;
+4. Budget und Finanzierungsplan;
+5. Qualität und Kohärenz der Promotionsstrategie in Bezug auf das Zielpublikum in der Schweiz und im Ausland.
 
 3
 3.1
 3.1.1
 
-Förderung der Vielfalt und Qualität des Filmangebots
-(Art. 4 FiG)
-Förderungsziele
-Ziele in Bezug auf den Verleih und die Vorführung
-von Schweizer Filmen und Gemeinschaftsproduktionen
+Förderung des schweizerischen Filmschaffens im
+Bereich der Filmauswertung
+Filmauswertung in der Schweiz
+Ziele
 
-a.
+Die Förderungsziele sind die folgenden:
+1.
 
-Schweizer Filme und Gemeinschaftsproduktionen sollen in allen Kinoregionen ihrer Sprachregion und in den Schlüssel- und Mittelstädten der anderen
-Sprachregionen gezeigt werden.
+Der Verleih von Schweizer Filmen soll gefördert werden.
 
-b.
+2.
 
-Schweizer Filme und Gemeinschaftsproduktionen mit einem Budget ab
-2 Mio. Franken sollen die Auswertung sprachregional starten können und in
-den Schlüsselstädten eine minimale Auswertung von drei Wochen erreichen.
+Die Kinoauswertung von Schweizer Filmen und von Gemeinschaftsproduktionen unter Schweizer Regie soll gefördert werden.
 
-c.
+3.
 
-Schweizer Dokumentarfilme und Gemeinschaftsproduktionen sollen in den
-jeweiligen Sprachregionen des Landes eine echte Auswertungschance erhalten.
+Strategien, welche den Verleih von Schweizer Filmen und von Gemeinschaftsproduktionen unter Schweizer Regie in mehr als einer Sprachregion
+zum Ziel haben, sollen besonders unterstützt werden.
+
+4.
+
+Die Entwicklung von Promotionsstrategien soll in der Produktionsphase
+gefördert werden.
+
+5.
+
+Die Promotion von Schweizer Filmen und von Gemeinschaftsproduktionen
+unter Schweizer Regie, die ein nationales Potenzial haben, soll gefördert
+werden.
 
 3.1.2
 
-Ziel in Bezug auf den Verleih und die Vorführung
-von europäischen Spielfilmen
-
-Die Förderung setzt sich zum Ziel, dass die in der Schweiz verliehenen europäischen
-Spielfilme in allen Schlüssel- und Mittelstädten der Sprachregionen gezeigt werden.
-
-3.1.3
-
-Ziele in Bezug auf den Verleih von ausländischen
-Arthouse Filmen
-
-a.
-
-Die geförderten Arthouse Filme sollen in den Kinos der Schlüsselstädte gezeigt werden.
-
-b.
-
-80 % der geförderten Arthouse Filme sollen in den Kinos aller Kantonshauptstädte gezeigt werden.
-
-c.
-
-Der professionelle Verleih und die Vorführung von Arthouse Filmen, die
-von ihrer Herkunft, ihrem Genre etc. besonders zur Vielfalt und Qualität beitragen, sollen in allen Kinoregionen auch bei beschränkten Publikumserwartungen möglich bleiben.
-
-d.
-
-Verleihfirmen, die sich speziell für Arthouse Filme engagieren, sollen die
-Chance haben, sich im Markt zu behaupten.
-
-24
-
-Filmförderung
-
-3.2
-
-443.113
-
 Förderungsinstrumente und massgebliche Kriterien
 
 a.
 
-Der Bund unterstützt den Verleih und die Vorführung von Schweizer Filmen
-und Gemeinschaftsproduktionen durch die erfolgsabhängige Förderung von
-Schweizer Filmen und Gemeinschaftsproduktionen in den Kinos. Filme mit
-Schweizer Regie können zusätzlich eine Förderung nach Ziffer 3.2 Buchstaben e und f der Förderungskonzepte erhalten.
+Der Bund fördert den Verleih, die Promotion und die Kinoauswertung von
+Schweizer Filmen und von Gemeinschaftsproduktionen durch die erfolgsabhängige Filmförderung.
 
 b.
 
-Der Bund unterstützt den Verleih und die Vorführung von europäischen Kinofilmen durch Finanzhilfen im Sinne der MEDIA-Ersatzmassnahmen. Im
-Verteilplan (Art. 7 Abs. 1 FiFV) wird dafür ein besonderer Betrag ausgeschieden.
-
-c.
-
-Der Bund unterstützt den professionellen Verleih von Arthouse Filmen
-durch eine gemischt selektiv-erfolgsabhängige Förderung. Im Verteilplan
-(Art. 7 Abs. 1 FiFV) wird dafür ein besonderer Betrag ausgeschieden.
-
-d.
-
-Die Kriterien der erfolgsabhängigen Förderung des Verleihs und der Vorführung von Schweizer Filmen und Gemeinschaftsproduktionen sind, mit Ausnahme der Förderungsmassnahmen nach den Buchstaben e und f, in der Departementsverordnung über die Filmförderung (FiFV) geregelt.
-
-e.
-
-Schweizer Spielfilme und Gemeinschaftsproduktionen mit Schweizer Regie
-und verantwortlicher Schweizer Produktion, die sich darüber ausweisen,
-dass sie in der Erstauswertung mindestens in 42 Kinovorführungen gezeigt
-worden sind, erhalten eine Verleihförderung aufgrund der Anzahl der beim
-Start eingesetzten Kopien. Das Bundesamt legt jährlich die minimale und die
-maximale Kopienanzahl sowie den Förderungsbetrag pro Kopie fest.
-
-f.
-
-Schweizer Dokumentarfilme und Gemeinschaftsproduktionen mit Schweizer
-Regie und verantwortlicher Schweizer Produktion, die sich darüber ausweisen, dass sie in der Erstauswertung mindestens in 28 Vorführungen gezeigt
-worden sind, erhalten eine Verleihförderung aufgrund der Anzahl der beim
-Start eingesetzten Kopien. Das Bundesamt legt jährlich die minimale und die
-maximale Kopienanzahl sowie den Förderungsbeitrag pro Kopie fest.
-
-g.
-
-Die Kriterien der selektiv-erfolgsabhängigen Förderung von Arthouse Verleihfirmen sind in der Departementsverordnung über die Filmförderung
-(FiFV) geregelt.
-
-h.
-
-Die Kriterien der Verleihförderung der MEDIA-Ersatzmassnahmen folgen
-sinngemäss den entsprechenden Ausschreibungen der MEDIA-Programme.
-Die Förderungsbeiträge sind nicht rückzahlbar. Das Bundesamt legt jährlich
-die Höchstbeiträge fest.
-
-25
-
-443.113
-
-Filmwesen
-
-4
-4.1
-4.1.1
-
-Förderung der Filmkultur (Art. 5 FiG)
-Förderungsziele
-Ziele in Bezug auf Organisationen der Filmpromotion
-
-a.
-
-Die verschiedenen schweizerischen Promotionsorganisationen für die
-Verbreitung des Schweizer Films sollen per 1. Januar 2004 in eine gemeinsame Organisation übergeführt werden.
-
-b.
-
-Der gemeinsamen Organisation sollen im Rahmen der zur Verfügung stehenden Finanzen die notwendigen Mittel für eine erfolgreiche professionelle
-Verbreitung und Promotion des Schweizer Films im In- und Ausland, namentlich an den Filmfestivals und –märkten, zur Verfügung gestellt werden.
-
-c.
-
-Im Rahmen der gemeinsamen Organisation soll angestrebt werden, die
-Werkdaten neu entstehender Filme systematisch zu erfassen, zu aktualisieren
-und in geeigneter Form online zur Verfügung zu stellen.
-
-4.1.2
-
-Ziel in Bezug auf Filmfestivals
-
-Filmfestivals von nationaler filmkultureller Bedeutung, die wesentlich zur Verbreitung und Promotion der Vielfalt und Qualität des Filmangebots beitragen, sollen
-professionelle Strukturen ermöglicht werden, die ihnen erlauben, ihren Erfolg zu
-sichern und zu entwickeln.
-
-4.1.3
-
-Ziel in Bezug auf Filmzyklen
-
-Der «Lanterne Magique» soll eine professionelle Struktur ermöglicht werden, die ihr
-erlaubt, ihren Erfolg zu sichern und zu entwickeln, so dass Kindern der Zugang zur
-Filmkultur erleichtert wird.
-
-4.1.4
-
-Ziel in Bezug auf Filmzeitschriften
-
-Filmzeitschriften, die für das Publikum vertieft über das aktuelle Filmschaffen,
-insbesondere den Schweizer Film oder die Filmbranche berichten, sollen professionelle Strukturen ermöglicht werden, die ihnen erlauben, ihren Erfolg zu sichern und
-zu entwickeln.
-
-4.1.5
-a.
-
-26
-
-Ziele in Bezug auf die Archivierung und Restaurierung
-von Filmen
-Die Stiftung Schweizerisches Filmarchiv soll die Rückstände in der Erfassung, Archivierung und Restaurierung ihrer alten Bestände abbauen und die
-ihr neu zukommenden Filmbestände zeitgerecht bewältigen können.
-
-Filmförderung
-
-443.113
-
-b.
-
-Von allen geförderten Schweizer Filmen und Gemeinschaftsproduktionen
-sollen neue Kopien bei der Stiftung Schweizerisches Filmarchiv hinterlegt
-werden.
-
-c.
-
-Das Schweizerische Filmarchiv soll über die notwendigen Mittel verfügen,
-die ihm ermöglichen, seine Bestände der Forschung verstärkt zugänglich zu
-machen.
-
-4.1.6
-
-Ziele in Bezug auf die internationale Zusammenarbeit
-auf dem Gebiet des Films
-
-a.
-
-Der Schweizer Film und die schweizerische Filmkultur sollen im Ausland
-besser bekannt werden.
-
-b.
-
-Gemeinschaftsproduktionen sollen erleichtert und der Produktionsstandort
-Schweiz attraktiver werden.
-
-c.
-
-Der Erfahrungsaustausch der Berufsleute der schweizerischen Filmbranche
-mit dem Ausland ist zu erleichtern.
-
-4.2
-
-Förderungsinstrumente und massgebliche Kriterien
-
-a.
-
-Der Bund unterstützt die Filmkultur mit Finanzhilfen nach Qualitätskriterien. In der Regel werden mit den zu fördernden Organisationen Leistungsvereinbarungen auf drei Jahre abgeschlossen (Art. 10 FiG). Im Verteilplan
-(Art. 7 Abs. 1 FiFV) wird dafür ein besonderer Betrag ausgeschieden. Im
-Rahmen der im Verteilplan ausgeschiedenen Rubrik Sonderfälle kann der
-Bund besondere und einmalige filmkulturelle Aktionen fördern.
-
-b.
-
-Der Bund führt seine Beteiligung am Filmförderungsprogramm des Europarates, Eurimages, weiter.
-
-c.
-
-Bei den Finanzhilfen nach Qualitätskriterien wird zum Erreichen der Förderungsziele insbesondere darauf geachtet, dass für den Abschluss von Leistungsvereinbarungen (Art. 10 FiG) die zu fördernden Organisationen:
-– die Ausgangslage vollständig und richtig analysieren,
-– sich für den Zeitraum der Gültigkeit der Leistungsvereinbarung klare
-Ziele setzen,
-– die Zusammenarbeit und Abgrenzung mit den andern Organisationen
-der Filmkultur regeln, und
-– sich über einen geordneten Finanzhaushalt ausweisen.
-
-d.
-
-Die Zusicherung der Förderungsbeträge geschieht unter Vorbehalt der Budgetkompetenz der eidgenössischen Räte.
-
-e.
-
-Schweizer Filme und Gemeinschaftsproduktionen mit Schweizer Regie, die
-an eine Wettbewerbssektion eines wichtigen ausländischen Festivals eingeladen sind, können einen Beitrag an eine notwendige Untertitelung resp. die
-Promotionsaufwendungen für die Teilnahme von höchstens 50 % der Kosten
+Der Bund fördert den Verleih und die Promotion von langen Schweizer
+Filmen und von Gemeinschaftsproduktionen unter Schweizer Regie durch
 27
 
 443.113
 
 Filmwesen
 
-erhalten. Das Bundesamt legt jährlich die anerkannten Festivals und die
-Höchstbeiträge fest.
-
-5
-5.1
-5.1.1
-
-Förderung der Aus- und Weiterbildung (Art. 6 FiG)
-Förderungsziele
-Ziele in Bezug auf die Ausbildung
-
-a.
-
-Eine Ausbildung in filmgestalterischen und filmtechnischen Berufen von
-hoher fachlicher Qualität soll auf europäischem Niveau ermöglicht werden.
-
-b.
-
-Den Absolventen und Absolventinnen der geförderten Schulen soll die Realisierung eines Diplomfilmes ermöglicht werden.
-
+eine Startförderung. Das Bundesamt legt die Beträge degressiv fest entsprechend den Abrechnungen, die von den Gesuchstellern und Gesuchstellerinnen am Ende der Kinoauswertung vorgewiesen werden.
 c.
 
-Der Nachwuchs in filmtechnischen Berufen sowie die Absolventen und Absolventinnen der Filmschulen sollen praktische Arbeitserfahrung in der
-Filmproduktion sammeln können.
+Bei der Starthilfe für den Verleih von langen Schweizer Filmen und von
+Gemeinschaftsproduktionen unter Schweizer Regie ist insbesondere auf folgende Kriterien zu achten:
+1. Zahl der Kinovorführungen und der Kinoeintritte;
+2. Zahl der Kopien und anderen Bildträger beim Filmstart, insbesondere
+nach Sprachregion;
+3. genügende Kinoauswertung innerhalb einer Sprachregion; und
+4. kein Zugang zu den europäischen MEDIA-Programmen.
 
 d.
 
-Die Zusammenarbeit zwischen den Ausbildungseinrichtungen und der Stiftung FOCAL soll unterstützt werden.
+Der Bund fördert in der Produktionsphase die Entwicklung von Promotionsstrategien für Schweizer Filme durch die selektive Filmförderung. Er
+schliesst zu diesem Zweck eine Leistungsvereinbarung mit einer fachkundigen Institution ab und beteiligt sich an den entstandenen Beratungskosten.
+Die Auswahl der Projekte erfolgt auf Grund folgender Kriterien:
+1. Charakteristik des Produktionsunternehmens;
+2. Charakteristik der Produktion;
+3. Charakteristik des Films.
 
-5.1.2
-a.
+e.
 
-Eine praxisorientierte Weiterbildung der Berufsleute der Filmbranche von
-hoher fachlicher Qualität auf europäischem Niveau soll ermöglicht werden.
+Der Bund fördert die Promotion von Schweizer Filmen und von Gemeinschaftsproduktionen unter Schweizer Regie durch eine selektive Deckung
+der Promotionsrisiken. Die Gesuche müssen mindestens fünf Wochen vor
+dem Filmstart eingereicht werden. Bei der selektiven Promotionsförderung
+von Schweizer Filmen ist insbesondere auf folgende Kriterien zu achten:
+1. Kinopotenzial in der gesamten Schweiz;
+2. Kohärenz der Auswertungs- und Promotionsstrategie sowie Risiko bei
+der Kinoauswertung;
+3. Kohärenz des Gesuchs in Bezug auf die Art und die Risikoübernahme
+der Verleihfirma;
+4. degressive Deckung entsprechend den realisierten Eintritten.
 
-b.
+f.
 
-Die Zusammenarbeit zwischen der Stiftung FOCAL und den andern Institutionen der Aus- und Weiterbildung in der Audiovision soll unterstützt werden.
+Der Bund kann ausnahmsweise die Kinopromotion von ursprünglich für das
+Fernsehen vorgesehenen Filmen fördern, wenn sie ein ausgewiesenes Kinopotenzial haben. Der Filmstart im Kino muss vor der Ausstrahlung im Fernsehen erfolgen. Bei der Förderung der Kinopromotion von ursprünglich für
+das Fernsehen vorgesehenen Filmen ist auf die in Buchstabe e erwähnten
+Kriterien besonders zu achten.
 
-5.2
+3.2
+3.2.1
 
+Filmauswertung im Ausland
+Ziel
+
+Initiativen von Schweizer Filmschaffenden, die den Erfolg des Schweizer Films im
+Ausland stärken können, sollen gefördert werden.
 28
-
-Ziele in Bezug auf die Weiterbildung
-
-Förderungsinstrumente und massgebliche Kriterien
-
-a.
-
-Der Bund unterstützt die Aus- und Weiterbildung mit Finanzhilfen nach
-Qualitätskriterien. In der Regel werden mit den zu fördernden Organisationen Leistungsvereinbarungen auf drei Jahre abgeschlossen (Art. 10 FiG).
-
-b.
-
-Der Bund unterstützt die praxisorientierte Ausbildung von Berufsleuten der
-Filmbranche durch Finanzhilfen nach Qualitätskriterien an Stagiaires. Im
-Verteilplan (Art. 7 Abs. 1 FiFV) wird dafür ein besonderer Betrag ausgeschieden.
-
-c.
-
-Der Bund unterstützt die berufliche Weiterbildung der Berufsleute der Filmbranche durch Finanzhilfen im Sinne der MEDIA-Ersatzmassnahmen. Im
-Verteilplan (Art. 7 Abs. 1 FiFV) wird dafür ein besonderer Betrag ausgeschieden.
-
-d.
-
-Bei den Finanzhilfen nach Qualitätskriterien wird zum Erreichen der Förderungsziele insbesondere darauf geachtet, dass für den Abschluss von Leistungsvereinbarungen die zu fördernden Organisationen:
 
 443.113
 
 Filmförderung
 
-–
-–
-–
-–
-
-die Ausgangslage vollständig und richtig analysieren,
-sich für den Zeitraum der Gültigkeit der Leistungsvereinbarung klare
-Ziele setzen,
-die Zusammenarbeit und Abgrenzung mit den andern Organisationen
-der Aus- und Weiterbildung der Filmberufe regeln, und
-sich über einen geordneten Finanzhaushalt ausweisen.
-
-e.
-
-Die Zusicherung der Förderungsbeträge geschieht unter Vorbehalt der Budgetkompetenz der eidgenössischen Räte.
-
-f.
-
-Bei der Unterstützung von Stagiaires wird darauf geachtet, dass Personen
-unterstützt werden, die ein klares Berufsziel im Bereich Film haben und bereits erste Erfahrungen im Bereich Film vorweisen können. Es werden nur
-Stagiaires unterstützt, die während der ganzen Dauer des Stages von einer
-fachlich ausgewiesenen Person betreut werden.
-
-6
-6.1
-
-Auszeichnungen (Art. 7 FiG)
-Ziel
-
-Die breite Öffentlichkeit soll auf die Leistungen des schweizerischen Filmschaffens
-aufmerksam gemacht werden.
-
-6.2
+3.2.2
 
 Förderungsinstrumente und massgebliche Kriterien
 
 a.
 
-Der Bund beteiligt sich unter Verantwortung des Bundesamts für Kultur an
-einem Schweizer Filmpreis (Finanzhilfe nach Qualitätskriterien), der vom
-Bund und der SRG SSR idée suisse gemeinsam finanziert wird. Im Verteilplan (Art. 7 Abs. 1 FiFV) wird dafür ein besonderer Betrag ausgeschieden.
-Die Durchführung der Verleihung des Schweizerischen Filmpreises erfolgt
-durch die Stiftung Schweizerisches Filmzentrum, die für die Auslagen besonders entschädigt wird.
+Der Bund fördert die Promotion von Schweizer Filmen im Ausland, indem
+er zusammen mit fachkundigen Institutionen die nötigen Mittel zur Verfügung stellt. Er schliesst zu diesem Zweck eine Leistungsvereinbarung ab und
+vereinbart eine Promotionsstrategie, insbesondere für Festivals und Filmmärkte; diese Strategie muss jedes Jahr neu überprüft werden.
 
 b.
 
-Der Preis wird jährlich ausgeschrieben. Die Ausschreibung enthält insbesondere die Preiskategorien, die Kriterien, die Angabe der Förderungsbeiträge für die nominierten Filme sowie die Preissummen.
+Beim Abschluss von Leistungsvereinbarungen mit den Institutionen, die im
+Bereich der Promotion von Schweizer Filmen im Ausland tätig sind, ist insbesondere auf folgende Kriterien zu achten:
+1. Know-how der Institution im Bereich der ausländischen Festivals, insbesondere in Europa;
+2. Know-how der Institution im Bereich der ausländischen Märkte, insbesondere in Europa;
+3. Know-how der Institution im Bereich des Filmverleihs im Ausland,
+insbesondere in Europa.
+
+c.
+
+Bei der Erarbeitung einer Strategie für die internationale Promotion ist insbesondere auf folgende Kriterien zu achten:
+1. die Erfolgschancen der Filme auf den ausländischen Zielmärkten;
+2. die Qualität der Strategie des Filmproduzenten oder der Filmproduzentin für die Kinoauswertung im Ausland.
+
+d.
+
+Der Bund beteiligt sich an Programmen und Massnahmen zur Förderung des
+Austauschs mit dem Ausland, insbesondere im Bereich von Gemeinschaftsproduktionen.
+
+e.
+
+Bei der Förderung des Austauschs mit dem Ausland ist insbesondere auf die
+Möglichkeiten der Schweizer Filmschaffenden im Hinblick auf künftige
+Gemeinschaftsproduktionen zu achten.
+
+3.3
+3.3.1
+
+Auszeichnungen und Sensibilisierung
+Ziele
+
+Die Förderungsziele sind die folgenden:
+
+74
+
+1.
+
+Nach der Verordnung des EDI vom 30. September 200474 über den Schweizer Filmpreis sollen die besten Schweizer Filme und Filmschaffenden des
+Vorjahrs gewählt und ausgezeichnet werden; bei den Trickfilmen wird in der
+Regel alle zwei Jahre ein Preis verliehen.
+
+2.
+
+Das Publikum soll für das Schweizer Filmschaffen sensibilisiert werden.
+
+SR 443.116
 
 29
 
 443.113
 
+Filmwesen
+
+3.3.2
+
+Förderungsinstrumente und massgebliche Kriterien
+
+a.
+
+Der Bund organisiert alljährlich mit Unterstützung anderer Institutionen und
+Partner den Schweizer Filmpreis.
+
+b.
+
+Die Kriterien in Bezug auf die Organisation des Schweizer Filmpreises sind
+in der Verordnung über den Schweizer Filmpreis geregelt.
+
+c.
+
+Der Bund kann andere Massnahmen zur Sensibilisierung des Publikums für
+das Schweizer Filmschaffen fördern.
+
+d.
+
+Bei der Sensibilisierung des Publikums für das Schweizer Filmschaffen ist
+insbesondere auf folgende Kriterien zu achten:
+1. Auswirkung der Massnahme auf die Filmschaffenden;
+2. Auswirkung der Massnahme auf das Publikum und die Medien.
+
+4
+4.1
+
+Förderung der Vielfalt und der Qualität des Filmangebots
+Ziele
+
+Die Förderungsziele sind die folgenden:
+1.
+
+In der Schweiz verliehene Arthouse Filme aus verschiedensten Herkunftsländern sollen möglichst breit in allen Sprachregionen der Schweiz gezeigt
+werden.
+
+2.
+
+Der Verleih und die Kinoauswertung von ausländischen Arthouse Filmen,
+die wesentlich zur Vielfalt und zur Qualität des Filmangebots beitragen, sollen besonders gefördert werden.
+
+4.2
+
 30
 
+Förderungsinstrumente und massgebliche Kriterien
+
+a.
+
+Der Bund fördert den Verleih von Arthouse-Filmen aus verschiedensten
+Herkunftsländern, die keinen Zugang zu den europäischen MEDIA-Programmen haben.
+
+b.
+
+Bei der Förderung des Verleihs von Arthouse-Filmen aus verschiedensten
+Herkunftsländern nach Kapitel 6 FiFV ist insbesondere auf folgende Kriterien zu achten:
+1. Produktionsbudget der verliehenen Filme;
+2. Qualität und Kontinuität der Politik der Verleihfirmen im Bereich ausländischer Arthouse-Filme.
+
+c.
+
+Der Bund unterstützt die Kinoauswertung von Arthouse-Filmen aus verschiedensten Herkunftsländern, die keinen Zugang zu den europäischen
+MEDIA-Programmen haben.
+
+d.
+
+Bei der Förderung der Kinoauswertung von Arthouse-Filmen aus verschiedensten Herkunftsländern nach Kapitel 6 FiFV ist insbesondere auf folgende
+Kriterien zu achten:
+
+443.113
+
+Filmförderung
+
+1.
+2.
+
+5
+5.1
+5.1.1
+
+Grösse, Standort und Programmumfang der Vorführunternehmen;
+Programmqualität der Vorführunternehmen;
+
+Förderung der Filmkultur
+Förderung der Festivals
+Ziel
+
+Filmfestivals von nationaler filmkultureller Bedeutung, die ihre eigene Identität
+entwickeln, sollen sich professionelle Strukturen geben können, die es ihnen erlauben, ihre kulturpolitische Ausrichtung zu festigen und zu entwickeln.
+
+5.1.2
+
+Förderungsinstrumente und massgebliche Kriterien
+
+a.
+
+Der Bund fördert die Filmfestivals in der Regel durch Leistungsvereinbarungen (Art. 10 FiG).
+
+b.
+
+Beim Abschluss von Leistungsvereinbarungen mit den Filmfestivals ist auf
+deren kulturpolitische Qualität zu achten, insbesondere auf folgende Kriterien:
+1. Qualität und Kohärenz der Programmgestaltung;
+2. Qualität der Organisation;
+3. Kontinuität des Festivals;
+4. Einzigartigkeit der Veranstaltung innerhalb der Landschaft der schweizerischen Filmfestivals;
+5. Präsenz und Ausstrahlung des Festivals in der Schweiz und gegebenenfalls im Ausland;
+6. nach Möglichkeit Beitrag zur Promotion des Schweizer Films.
+
+5.2
+5.2.1
+
+Förderung von Einzelanlässen
+Ziel
+
+Einzelanlässe, die zur Sensibilisierung des Schweizer Publikums für die schweizerische Filmkultur beitragen, sollen gefördert werden.
+
+5.2.2
+
+Förderungsinstrumente und massgebliche Kriterien
+
+a.
+
+Der Bund kann einzelne, einmalige Filmanlässe in der Schweiz unterstützen
+und aus eigener Initiative Anlässe durchführen.
+
+b.
+
+Bei der Förderung von Einzelanlässen im Bereich der Filmkultur ist insbesondere auf folgende Kriterien zu achten:
+
+31
+
+443.113
+1.
+2.
+3.
+
+5.3
+5.3.1
+
 Filmwesen
+
+Qualität des Anlasses;
+Originalität der Anlasses;
+Ausstrahlung des Anlasses auf das Publikum.
+
+Promotion der Filmkultur in der Gesellschaft
+Ziele
+
+Die Förderungsziele sind die folgenden:
+1.
+
+Bemühungen, Kinder mit dem Film und seinen Ausdrucksformen vertraut zu
+machen, sollen unterstützt werden.
+
+2.
+
+Bemühungen, Jugendlichen den Zugang zur Filmkultur zu ermöglichen, sollen unterstützt werden.
+
+5.3.2
+
+Förderungsinstrumente und massgebliche Kriterien
+
+a.
+
+Der Bund fördert Fachstellen und Projekte zur Promotion der Filmkultur in
+der Gesellschaft. In der Regel werden mit den geförderten Organisationen
+Leistungsvereinbarungen abgeschlossen (Art. 10 FiG).
+
+b.
+
+Beim Abschluss von Leistungsvereinbarungen mit Fachstellen für die Promotion der Filmkultur in der Gesellschaft ist insbesondere auf folgende Kriterien zu achten:
+1. Projekte zur Sensibilisierung von Kindern und Jugendlichen für das
+Medium Film, die hohen Ansprüchen genügen, an das Alter angepasst
+sind und auf einem medienpädagogischen Konzept beruhen;
+2. landesweite oder mindestens auf eine ganze Sprachregion bezogene
+Tätigkeit;
+3. Kontinuität und Professionalität.
+
+5.4
+5.4.1
+
+Filmzeitschriften
+Ziel
+
+Filmzeitschriften, die vertieft und kritisch über das aktuelle – vor allem schweizerische – Filmschaffen berichten, sollen sich professionelle Strukturen geben können,
+die es ihnen erlauben, ihre verlegerischen Grundsätze zu festigen und zu entwickeln.
+
+5.4.2
+
+Förderungsinstrumente und massgebliche Kriterien
+
+a.
+
+Der Bund fördert die Filmzeitschriften. In der Regel werden mit den
+geförderten Organisationen Leistungsvereinbarungen abgeschlossen (Art. 10
+FiG).
+
+32
+
+443.113
+
+Filmförderung
+
+b.
+
+5.5
+5.5.1
+
+Beim Abschluss von Leistungsvereinbarungen mit Filmzeitschriften ist insbesondere auf folgende Kriterien besonders zu achten:
+1. vertiefte, analytische und kritische Berichterstattung über das aktuelle –
+insbesondere schweizerische – Filmgeschehen und Filmschaffen oder
+über die Filmbranche;
+2. Unabhängigkeit der Redaktion;
+3. Kontinuität und Professionalität;
+4. landesweite oder auf eine ganze Sprachregion bezogene Verbreitung.
+
+Archivierung
+Ziel
+
+Eine kohärente und dauerhafte Archivierungs- und Restaurierungspolitik soll gefördert werden.
+
+5.5.2
+
+Förderungsinstrumente und massgebliche Kriterien
+
+a.
+
+Der Bund schliesst mit der Stiftung Schweizerisches Filmarchiv eine Leistungsvereinbarung ab (Art. 10 FiG).
+
+b.
+
+Beim Abschluss der Leistungsvereinbarung mit dem Schweizerischen Filmarchiv ist insbesondere auf folgende Kriterien zu achten:
+1. prioritäres Ziel: die Qualität der Konservierungspolitik sowie die Restaurierung und Erschliessung der schweizerischen Filmbestände;
+2. sekundäres Ziel, im Rahmen der Mittel der Stiftung: Konservierung,
+Restaurierung und Erschliessung des weltweiten filmischen Erbes von
+herausragender kultureller, historischer und gesellschaftlicher Bedeutung;
+3. Erleichterung des öffentlichen Zugangs zu den Filmbeständen;
+4. Erleichterung des Zugangs der Forschung zu den Filmbeständen.
+
+6
+6.1
+
+Förderung der Aus- und Weiterbildung
+Ziele
+
+Die Förderungsziele sind die folgenden:
+1.
+
+Den künstlerischen und technischen Filmberufen sollen eine qualitativ hoch
+stehende und kohärente Ausbildung einschliesslich Stages sowie eine berufliche Weiterbildung ermöglicht werden.
+
+2.
+
+Die Förderung der Aus- und Weiterbildung soll auf die Bedürfnisse der
+Filmbranche ausgerichtet werden und die technische und wirtschaftliche
+Entwicklung auf nationaler und internationaler Ebene berücksichtigen.
+
+33
+
+443.113
+
+6.2
+
+Filmwesen
+
+Förderungsinstrumente und massgebliche Kriterien
+
+a.
+
+Der Bund fördert die Aus- und Weiterbildung. Mit den Aus- und Weiterbildungsinstitutionen werden Leistungsvereinbarungen abgeschlossen.
+
+b.
+
+Beim Abschluss von Leistungsvereinbarungen mit den Aus- und Weiterbildungsinstitutionen ist insbesondere auf folgende Kriterien zu achten:
+1. Qualität des Aus- und Weiterbildungsangebots und seine Bedeutung für
+die Branche;
+2. Berücksichtigung der Bedürfnisse der Filmbranche durch die Institutionen;
+3. Qualität der Diplomfilme.
+
+c.75 Die Finanzhilfen für die Stagiaires werden im Rahmen der Herstellungsförderung ausgerichtet. Die Stages müssen in kohärenter Weise zur Ausoder Weiterbildung der Stagiaires beitragen.
+d.
+
+75
+
+34
+
+Der Bund fördert die qualitativ hochstehende Aus- und Weiterbildung für
+die in der Filmbranche Beschäftigten im Rahmen der europäischen MEDIAProgramme.
+
+Ziff. 6.2 Bst. c tritt am 1. Jan. 2007 in Kraft ( AS 2006 2643 Ziff. III Abs. 2).
