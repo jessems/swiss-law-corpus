@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.114"
 title: "Ausführungsbestimmungen über die Spesenentschädigungen und Zulagen im Staatsdienst"
 lang: "de"
-version: "2004-11-01"
-source: "https://www.lexfind.ch/tolv/65378/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/65379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12655"
 format: "pdf"
 ---
@@ -55,9 +55,7 @@ Grundsätze
 Mit den Entschädigungen für Reise, Verpflegung und Unterkunft werden
 die bei der Erfüllung von Dienstverpflichtungen notwendigerweise
 entstehenden Kosten ersetzt.
-
 2
-
 Dienstreisen sind auf das Notwendige zu
 kostensparend und umweltbewusst auszuführen.
 
@@ -66,12 +64,12 @@ beschränken
 sowie
 
 3
-
 Erweist sich die Abrechnung gemäss den folgenden Bestimmungen in
 einzelnen Fällen als ausgesprochen unzweckmässig, so können
 Pauschalentschädigungen vereinbart werden. Der Departementsvorsteher
 oder die Departementsvorsteherin entscheidet nach Rücksprache mit dem
 Personalamt.
+
 Art. 35
 
 Entschädigungspauschale für Regierungsmitglieder
@@ -129,7 +127,6 @@ Abonnementen voraussichtlich günstiger, so sind Abonnemente zu
 verwenden. In diesen Fällen werden die Kosten für die Abonnemente und
 bei Halbpreisabonnementen ergänzend die dadurch verminderten
 Fahrkosten vergütet.
-
 2
 
 Dem oberen und mittleren Kader und Angestellten ab Funktionsstufe 7
@@ -144,17 +141,14 @@ Kilometerentschädigung bei Privatfahrzeugen
 1
 
 Pro Kilometer werden entschädigt:
-55 Rappen für Personenwagen,
-30 Rappen für Motorräder.
-
+65 Rappen für Personenwagen,
+35 Rappen für Motorräder.7
 2
 
 Bei dauernd ausserordentlicher Abnutzung des Privatfahrzeugs im
 Dienstverkehr kann der Departementsvorsteher oder die Departementsvorsteherin nach Rücksprache mit dem Personalamt um fünf Rappen höhere
 Kilometeransätze bewilligen.
-
 3
-
 Damit sind alle Ansprüche aus der Benützung der Privatfahrzeuge
 abgegolten, mit Ausnahme von Parkgebühren sowie von Schäden, die der
 Kanton durch eine Dienstfahrten-Kaskoversicherung abdeckt. Ein allfälliger
@@ -177,7 +171,7 @@ Rucksackverpflegung
 14.–
 Verpflegung bei Nachtdienst, sofern dieser länger als vier Stunden
 dauert, sowie Morgenessen
-14.–7
+14.–8
 2
 
 Bei besonderen Anlässen können auch die Aufwendungen für Gäste über
@@ -203,7 +197,6 @@ Zulagen für Nacht- und Sonntagsdienst
 Nacht- und Sonntagsdienst wird je Stunde mit einer Zulage von Fr. 5.–
 entschädigt. Die Zulage für Nacht- und Sonntagsdienst kann nicht kumuliert
 werden. Die gesetzlichen Feiertage gelten als Sonntage.
-
 2
 
 Für die Kantonspolizei gelten folgende berufsbedingte Bestimmungen:
@@ -216,8 +209,7 @@ Einsatz nach Arbeitsplan
 Einsatz aus dem Bereitschaftsdienst
 8.–
 Einsatz nach unvorhersehbarem Aufgebot
-11.–8
-
+11.–9
 Art. 10
 
 Zulagen für Bereitschaftsdienst
@@ -227,12 +219,11 @@ Zulagen für Bereitschaftsdienst
 Anspruch auf Zulagen für Bereitschaftsdienst hat, wer auf Anordnung der
 Vorgesetzten zu den von ihnen bezeichneten Zeiten und Vorgaben
 Bereitschaftsdienst leistet.
-
 2
 
 Bereitschaftsdienst wird an Samstagen, Sonntagen sowie Feiertagen je
 Stunde mit Fr. 6.– und an den übrigen Tagen je Stunde mit Fr. 4.–
-entschädigt.9
+entschädigt.10
 3
 
 Anstelle der Stundenentschädigung werden folgende Pauschalen ausgerichtet:
@@ -263,8 +254,7 @@ Elektropikettdienst
 4
 
 Der gleichzeitige Bezug einer Bereitschaftsdienst- sowie einer Sonntagsoder Nachtdienstzulage ist nicht zulässig ausser die Entschädigung der
-Bereitschaftsdienstzulage wird in Form einer Pauschale ausgerichtet.10
-
+Bereitschaftsdienstzulage wird in Form einer Pauschale ausgerichtet.11
 Art. 11
 
 Abgeltungen
@@ -291,7 +281,7 @@ Angestellten erfolgt durch den Strasseninspektor
 7 000.–/Jahr
 
 c. Alpine Einsatzgruppe und andere Sondergruppen
-im Spezialeinsatz der Kantonspolizei11
+im Spezialeinsatz der Kantonspolizei12
 
 50.–/Einsatztag
 
@@ -333,10 +323,10 @@ Aufhebung bisherigen Rechts
 
 Mit dem Inkrafttreten dieser Ausführungsbestimmungen werden aufgehoben:
 a. die Ausführungsbestimmungen über die Spesenentschädigungen an die
-kantonalen Beamten und Angestellten vom 29. Oktober 199112;
-b. die Ausführungsbestimmungen über das Arbeitsverhältnis des Strassenunterhaltspersonals vom 22. Februar 199413;
+kantonalen Beamten und Angestellten vom 29. Oktober 199113;
+b. die Ausführungsbestimmungen über das Arbeitsverhältnis des Strassenunterhaltspersonals vom 22. Februar 199414;
 c. der Regierungsratsbeschluss über die Zulagenregelung für die
-Polizeibeamten vom 27. Dezember 197314.
+Polizeibeamten vom 27. Dezember 197315.
 Art. 13
 
 Inkrafttreten
@@ -359,15 +349,18 @@ ab 1. Juli 1999 in Kraft.
 12
 13
 14
+15
 
-ABl 2000, 384; geändert durch Nachtrag vom 9. Dezember 2003, in Kraft seit
-1. Januar 2004 (ABl 2003, 1489), und Nachtrag vom 19. Oktober 2004, in Kraft seit
-1. November 2004 (ABl 2004, 1266)
+ABl 2000, 384; geändert durch Nachtrag vom 9. Dezember 2003, in Kraft seit 1. Januar
+2004 (ABl 2003, 1489), Nachtrag vom 19. Oktober 2004, in Kraft seit 1. November
+2004 (ABl 2004, 1266), und Nachtrag vom 11. Juli 2006, in Kraft rückwirkend seit
+1. Juli 2006 (ABl 2006, 1016)
 GDB 130.4
 GDB 141.11
 GDB 130.4
 Fassung gemäss Nachtrag vom 19. Oktober 2004
 GDB 130.4
+Fassung von Abs. 1 gemäss Nachtrag vom 11. Juli 2006
 Geändert durch Nachtrag vom 9. Dezember 2003
 Abs. 2 eingefügt durch Nachtrag vom 9. Dezember 2003
 Geändert durch Nachtrag vom 9. Dezember 2003
