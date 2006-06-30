@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/22656/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/22657/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "pdf"
 ---
@@ -213,26 +213,23 @@ gewährt, in welchem das Kind das 15. Altersjahr zurückgelegt hat, aber
 nur bis zum Abschluss des Studiums oder der Lehre und längstens bis zum
 Ende des Monats, in welchem es das 25. Altersjahr zurückgelegt hat.
 Art. 18
+
 c) Die Geburts- oder Aufnahmezulage
-Die Geburts- oder Aufnahmezulage ist eine einmalige Leistung, die im
+
+1 Die Geburts- oder Aufnahmezulage ist eine einmalige Leistung, die im
+
 ersten Falle für jedes nach mindestens 6 Monaten Schwangerschaft
 geborene Kind ausgerichtet wird, im zweiten Falle für jedes minderjährige,
 im Hinblick auf eine Adoption im Sinne des Schweizerischen
 Zivilgesetzbuches (ZGB) aufgenommene Kind.
-Art. 19 1)
-
-d) Höhe der Zulagen
-
+2 Die Geburtszulage wird für Kinder ausgerichtet, die in der Schweiz
+geboren und in einem Schweizer Geburtenregister eingetragen sind.
+Art. 19 1) d) Höhe der Zulagen
 1 Die monatliche Kinderzulage beträgt mindestens:
-
-–
-–
-
-220 Franken für jedes der beiden ersten Kinder;
-240 Franken für das dritte und jedes weitere Kind.
+– 220 Franken für jedes der beiden ersten Kinder;
+– 240 Franken für das dritte und jedes weitere Kind.
 2 Die monatliche Ausbildungszulage beträgt mindestens:
 – 280 Franken für jedes der beiden ersten Kinder;
-– 300 Franken für das dritte und jedes weitere Kind.
 
 5
 
@@ -240,12 +237,15 @@ Familienzulagen – G
 
 836.1
 
-3
+–
 
+300 Franken für das dritte und jedes weitere Kind.
 Die Geburts- und Aufnahmezulage ist auf mindestens 1500 Franken
 festgesetzt.
 4 Der Staatsrat kann die in diesem Gesetz festgelegten Beträge im
 Einvernehmen mit den interessierten Kreisen erhöhen.
+3
+
 1) Die in diesem Artikel festgelegten Beträge sind vom Staatsrat nach Absatz 4
 
 im Beschluss SGF 836.14 erhöht worden.
@@ -273,6 +273,7 @@ Arbeitgeber dem Gesetz unterstellt ist.
 Anspruchsberechtigten dauert der Anspruch auf die Familienzulagen
 höchstens noch 12 Monate an, sofern keine Kinderrenten der AHV/IV oder
 gleichartige Leistungen nach anderen Gesetzen ausgerichtet werden.
+
 Art. 22
 b) Nichterwerbstätige Personen in bescheidenen Verhältnissen
 1 Anspruch auf Familienzulagen haben alle nichterwerbstätigen Personen,
@@ -282,14 +283,15 @@ erreichen und sofern sie keine Kinderrenten der AHV/IV oder gleichartige
 Leistungen nach anderen Gesetzen beziehen.
 2 Der Anspruch auf Familienzulagen entsteht am ersten Tag des Monats, in
 welchem die Bedingungen für nichterwerbstätige Personen in
-bescheidenen Verhältnissen erfüllt sind. Er erlischt am letzten Tag des
-Monats, in welchem sie nicht mehr gegeben sind.
+
 6
 
 Familienzulagen – G
 
 836.1
 
+bescheidenen Verhältnissen erfüllt sind. Er erlischt am letzten Tag des
+Monats, in welchem sie nicht mehr gegeben sind.
 III. Finanzierung
 Art. 23
 
@@ -329,22 +331,18 @@ der
 kantonalen
 Ausgleichskasse für Familienzulagen.
 Art. 27
-
 b) Zuständigkeiten
-
 1 Die Hauptaufgabe der Durchführungsorgane besteht in der Erhebung der
-
 Arbeitgeberbeiträge und Auszahlung der Familienzulagen.
-2 Sie können Arbeitgeber mit dieser Auszahlung beauftragen, solange diese
-
-die Bestimmungen des vorliegenden Gesetzes beachten.
-
 7
 
 Familienzulagen – G
 
 836.1
 
+2 Sie können Arbeitgeber mit dieser Auszahlung beauftragen, solange diese
+
+die Bestimmungen des vorliegenden Gesetzes beachten.
 Art. 28
 c) Ausgleich zwischen den Kassen
 1 Um die Lasten, die sich aus der Ausrichtung von Familienzulagen
@@ -382,9 +380,6 @@ Auflösungsdatum festsetzt.
 werden oder haben die Organe einer Ausgleichskasse wiederholt schwere
 Pflichtverletzungen begangen, so wird ihr die Anerkennung entzogen; die
 Kasse wird durch den Staatsrat aufgelöst.
-3 Der Saldo wird in jedem Fall einem von der kantonalen Ausgleichskasse
-für Familienzulagen verwalteten Fonds zugunsten des Kostenausgleichs
-zwischen den Kassen zugewiesen. Vorbehalten bleibt die Zuweisung
 1
 
 8
@@ -393,17 +388,23 @@ Familienzulagen – G
 
 836.1
 
+3 Der Saldo wird in jedem Fall einem von der kantonalen Ausgleichskasse
+
+für Familienzulagen verwalteten Fonds zugunsten des Kostenausgleichs
+zwischen den Kassen zugewiesen. Vorbehalten bleibt die Zuweisung
 dieses Saldos an eine Kasse wegen Fusion mit der anderen Kasse oder
 wegen Übernahme der anderen Kasse.
 Art. 32
 Kontrolle und Revision
-1 Die anerkannten Kassen stellen der für Sozialhilfe zuständigen
+Die anerkannten Kassen stellen der für Sozialhilfe zuständigen
 Direktion 1) (die Direktion) den jährlichen Geschäftsbericht, die
 Jahresrechnung und den Revisorenbericht zu.
 2 Die anerkannten Kassen müssen jedes Jahr von einem neutralen
 Revisionsorgan kontrolliert werden.
 3 Die Direktion kann den Revisorenorganen alle ihr notwendig
 erscheinenden Instruktionen erteilen.
+1
+
 1) Heute: Direktion für Gesundheit und Soziales.
 
 Art. 33
@@ -428,9 +429,6 @@ Art. 35
 f) Zentralregister
 1 Die Kantonale Sozialversicherungsanstalt ist für die Erfassungskontrolle
 aller Arbeitgeber verantwortlich, die diesem Gesetz unterstellt sind.
-2 Die anerkannten beruflichen und zwischenberuflichen Kassen stellen ihr
-ein Mitgliederverzeichnis zu und melden regelmässig die eingetretenen
-Änderungen.
 
 9
 
@@ -438,12 +436,22 @@ Familienzulagen – G
 
 836.1
 
+2 Die anerkannten beruflichen und zwischenberuflichen Kassen stellen ihr
+
+ein Mitgliederverzeichnis zu und melden regelmässig die eingetretenen
+Änderungen.
 Art. 36
+
 g) Freizügigkeit
+
 1 Die Freizügigkeit zwischen den Kassen ist unter Vorbehalt von Artikel
+
 34 gewährleistet.
-2 Das Ausführungsreglement bestimmt die Frist und die Einzelheiten,
+Das Ausführungsreglement bestimmt die Frist und die Einzelheiten,
 welche beim Übertritt von einer Kasse in eine andere zu beachten sind.
+
+2
+
 Art. 37
 h) Steuerfreiheit
 1 Die anerkannten beruflichen und zwischenberuflichen Ausgleichskassen
@@ -472,20 +480,20 @@ Verwaltungsgericht zulässig.
 2 Jeder Streitfall, der die Anwendung dieses Gesetzes betrifft und nicht
 Gegenstand einer Verfügung bilden kann, kann auf dem Klageweg direkt
 vor das Verwaltungsgericht gebracht werden.
-Art. 40
-2. Rechtsmittelbefugnis
-1 Wer durch eine Verfügung oder einen Streitfall betroffen ist und ein
-schützenswertes Interesse daran hat, dass sie aufgehoben, geändert oder
-darüber entschieden wird, ist befugt, eine Beschwerde oder Klage
-einzureichen.
+
 10
 
 Familienzulagen – G
 
 836.1
 
+Art. 40
+2. Rechtsmittelbefugnis
+1 Wer durch eine Verfügung oder einen Streitfall betroffen ist und ein
+schützenswertes Interesse daran hat, dass sie aufgehoben, geändert oder
+darüber entschieden wird, ist befugt, eine Beschwerde oder Klage
+einzureichen.
 2 Das gleiche Recht haben unter denselben Bedingungen die in Artikel 9
-
 Absatz 2 genannten Personen.
 Art. 41
 …
@@ -518,7 +526,14 @@ die sinngemäss anwendbar sind.
 2 Vorbehalten bleiben Sonderregelungen oder Vereinbarungen über
 Kompetenzkonflikte, die der Staatsrat ermächtigt ist zu erlassen oder mit
 anderen Kantonen abzuschliessen.
+
+11
+
+Familienzulagen – G
+
 Art. 45
+
+836.1
 
 2. Übergangsrecht
 a) Beitrittsaufschub
@@ -528,13 +543,6 @@ Art. 46
 b) Hängige Streitfälle
 Das bisherige Recht bleibt für Streitfälle anwendbar, die beim Inkrafttreten
 dieses Gesetzes hängig sind.
-
-11
-
-Familienzulagen – G
-
-836.1
-
 Art. 47
 c) Wohlerworbene Rechte
 Berufliche oder zwischenberufliche Ausgleichskassen, die beim

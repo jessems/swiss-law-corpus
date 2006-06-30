@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "836.1"
 title: "Gesetz über die Familienzulagen"
 lang: "fr"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/22656/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/22657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5166"
 format: "pdf"
 ---
@@ -206,10 +206,12 @@ mais au plus tard jusqu’à la fin du mois au cours duquel il a atteint l’âg
 25 ans révolus.
 Art. 18
 c) L’allocation de naissance ou d’accueil
-L’allocation de naissance ou d’accueil est une prestation unique versée,
+1 L’allocation de naissance ou d’accueil est une prestation unique versée,
 dans le premier cas, pour tout enfant né au minimum après six mois de
 grossesse, dans le second, pour tout enfant mineur placé en vue d’adoption
 au sens du code civil suisse (CCS).
+2 L’allocation de naissance est versée pour les enfants nés en Suisse et
+inscrits dans un registre suisse des naissances.
 Art. 19 1) d) Montants
 1 L’allocation mensuelle pour enfant est fixée au minimum à :
 – 220 francs pour chacun des deux premiers enfants ;
@@ -380,6 +382,7 @@ Dans tous les cas, le solde est versé à un fonds géré par la Caisse
 cantonale de compensation pour allocations familiales pour servir les frais
 éventuels de surcompensation, sous réserve d’une reprise de ce solde par
 une autre caisse lorsqu’il y a fusion ou absorption.
+
 Art. 32
 Contrôle et révision
 1 Chaque année, les caisses reconnues fournissent à la Direction en charge
@@ -471,6 +474,7 @@ Allocations familiales – L
 
 Le même droit appartient aux mêmes conditions aux personnes
 mentionnées à l’article 9 al. 2.
+
 Art. 41
 ...
 
