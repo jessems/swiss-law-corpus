@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)"
 short: "LMG"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060101-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 817.0
 
 (Lebensmittelgesetz, LMG)
-vom 9. Oktober 1992 (Stand am 13. Dezember 2005)
+vom 9. Oktober 1992 (Stand am 20. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 32ter, 64 und 69bis der Bundesverfassung1,2
@@ -79,7 +79,7 @@ BBl 1989 I 893
 
 817.0
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3 Für importierte Nahrungsmittel gelten die gleichen Bestimmungen, soweit nicht
 Verpflichtungen aus internationalen Abkommen entgegenstehen.
@@ -138,7 +138,8 @@ eine der folgenden Produktekategorien fallen:6
 
 Fassung gemäss Ziff. I des BG vom 18. Juni 2004, in Kraft seit 1. März 2005
 (AS 2005 971 972; BBl 2004 1455 1465).
-Fassung gemäss Anhang Ziff. 3 des BG vom 6. Okt. 1995 über die technischen Handelshemmnisse, in Kraft seit 1. Juli 1996 (SR 946.51).
+Fassung gemäss Anhang Ziff. 3 des BG vom 6. Okt. 1995 über die technischen
+Handelshemmnisse, in Kraft seit 1. Juli 1996 (SR 946.51).
 Fassung gemäss Anhang Ziff. II 5 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
 1. Jan. 2002 (SR 812.21).
 
@@ -222,7 +223,7 @@ bei Trinkwasser: Zusammensetzung, mikrobiologischer Zustand und Aufbereitung.
 
 817.0
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3 Der Bundesrat kann andere Ausgangsprodukte zulassen. Er bestimmt die Tierarten,
 
@@ -370,7 +371,7 @@ Aufgehoben durch Ziff. I des BG vom 18. Juni 2004, mit Wirkung seit 1. März 200
 
 817.0
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 3 Besonders beliebte und nur in kleinen Mengen genossene Nahrungsmittel können
 
@@ -401,7 +402,7 @@ sauber und geordnet gelagert werden;
 
 b.
 
-so gelagert, transportiert oder abgegeben werden, dass sie nicht von gesundheitsgefährdenden Stoffen oder sonstwie nachteilig beeinflusst werden können;
+so gelagert, transportiert oder abgegeben werden, dass sie nicht von gesundheitsgefährdenden Stoffen oder sonst wie nachteilig beeinflusst werden können;
 
 c.
 
@@ -424,14 +425,28 @@ Schutzmassnahmen einhalten.
 3 Der Bundesrat erlässt Vorschriften über den hygienischen Umgang mit Lebensmit-
 
 teln.
+4 Wenn es zur Erreichung des Gesetzeszwecks erforderlich ist, kann der Bundesrat
+
+durch Verordnung für Personen, die Speisen oder Getränke zum Konsum an Ort und
+Stelle abgeben, Ausbildungsanforderungen aus dem Bereich der Hygiene vorsehen.13
+
+13
+
+6
+
+Eingefügt durch Ziff. II des BG vom 16. Dez. 2005, in Kraft seit 1. Juli 2006
+(AS 2006 2363 2366; BBl 2005 465).
+
+Lebensmittelgesetz
+
 Art. 16
+
+817.0
 
 Schlachtung
 
 1 Tiere dürfen nur in bewilligten Schlachtanlagen geschlachtet werden.
 2 Der Bundesrat regelt:
-
-6
 
 a.
 
@@ -441,11 +456,7 @@ b.
 
 die Schlachtung kranker, krankheitsverdächtiger und verunfallter Tiere.
 
-Lebensmittelgesetz
-
 Art. 17
-
-817.0
 
 Schlachtanlagen
 
@@ -460,7 +471,7 @@ Einrichtungen je nach Art und Umfang der Schlachtungen.
 vom Bund, die Pläne für die Errichtung oder Veränderung der übrigen Schlachtanlagen vom Kanton genehmigt werden.
 4 Wer eine Schlachtanlage betreibt, braucht eine Betriebsbewilligung des Kantons.
 
-Art. 17a13
+Art. 17a14
 
 Herstellung, Verarbeitung und Lagerung von Lebensmitteln
 tierischer Herkunft
@@ -491,12 +502,7 @@ Nachahmung und Verwechslung
 1 Lebensmittel dürfen nicht zur Täuschung nachgeahmt oder in täuschender Weise
 
 hergestellt, behandelt, abgegeben, gekennzeichnet oder angepriesen werden.
-2 Waren, die keine Lebensmittel sind, dürfen nicht so gelagert, abgegeben, gekenn-
-
-zeichnet oder angepriesen werden, dass sie mit Lebensmitteln verwechselt werden
-können.
-
-13
+14
 
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2006
 (AS 2002 775, 2005 5449; BBl 1999 6128).
@@ -505,7 +511,12 @@ Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2006
 
 817.0
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände
+
+2 Waren, die keine Lebensmittel sind, dürfen nicht so gelagert, abgegeben, gekenn-
+
+zeichnet oder angepriesen werden, dass sie mit Lebensmitteln verwechselt werden
+können.
 
 5. Abschnitt: Angaben über Lebensmittel
 Art. 20
@@ -515,7 +526,7 @@ Auskunftspflicht und Bezeichnung
 1 Wer Lebensmittel abgibt, informiert Abnehmer auf Verlangen über ihre Herkunft
 
 (Produktionsland), ihre Sachbezeichnung und Zusammensetzung (Zutaten) sowie
-über die weiteren nach Artikel 21 vorgeschriebenen Angaben.14
+über die weiteren nach Artikel 21 vorgeschriebenen Angaben.15
 2 Wer vorverpackte Lebensmittel abgibt, informiert auf der Packung über die Sach-
 
 bezeichnung und Zusammensetzung in mengenmässig absteigender Reihenfolge.
@@ -553,7 +564,7 @@ werden (Vitamine, Spuren- und Mengenelemente).
 müssen, wenn sie mit dem Hinweis auf die spezifischen Anbauarten (insbesondere
 integrierter, biologischer Anbau) angepriesen werden; es kann sich um die Anerkennung privatrechtlicher Zulassungskriterien handeln.
 
-14
+15
 
 8
 
@@ -598,7 +609,7 @@ Untersuchung abgesehen werden kann.
 
 oder -kontrolleur, wenn beim Tier Gesundheitsstörungen aufgetreten sind oder wenn
 es mit Arzneimitteln behandelt worden ist.
-5 Der Bundesrat kann die Dokumentation der Selbstkontrolle regeln.15
+5 Der Bundesrat kann die Dokumentation der Selbstkontrolle regeln.16
 
 2. Abschnitt: Durchführung der Kontrolle
 Art. 24
@@ -618,7 +629,7 @@ Rezepturen und Kontrollunterlagen Einblick nehmen.
 
 stücke, Betriebe, Räume und Fahrzeuge betreten.
 
-15
+16
 
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
 (AS 2002 775 776; BBl 1999 6128).
@@ -627,7 +638,7 @@ Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
 
 817.0
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 Art. 25
 
@@ -690,7 +701,7 @@ c.
 
 Ausnahmen für die Jagd.
 
-Art. 26a16
+Art. 26a17
 
 Kontrolle von Lebensmitteln tierischer Herkunft
 
@@ -703,7 +714,7 @@ Beanstandungen
 1 Mit der Beanstandung stellen die Kontrollorgane fest, dass gesetzliche Anforde-
 
 rungen nicht erfüllt sind. Sie kann sich erstrecken auf:
-16
+17
 
 10
 
@@ -793,7 +804,7 @@ oder an die zuständige kantonale Lebensmittelkontrolle für weitere Abklärunge
 817.0
 Art. 29
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 Andere Beanstandungen
 
@@ -889,7 +900,7 @@ Vollzug in der Armee
 
 In ortsfesten Anlagen, die von der Armee benützt werden, vollzieht der Bund die
 Lebensmittelkontrolle soweit möglich durch die kantonalen Vollzugsorgane. Im
-übrigen sorgt die Armee selbst dafür, dass die Anforderungen dieses Gesetzes eingehalten werden. Der Bundesrat regelt das Verfahren und die Zuständigkeit.
+Übrigen sorgt die Armee selbst dafür, dass die Anforderungen dieses Gesetzes eingehalten werden. Der Bundesrat regelt das Verfahren und die Zuständigkeit.
 Art. 36
 
 Aufsicht und Koordination
@@ -898,7 +909,7 @@ Aufsicht und Koordination
 2 Er koordiniert die Vollzugsmassnahmen der Kantone und ihre Informationstätig-
 
 keit, soweit ein gesamtschweizerisches Interesse besteht.
-3 Er kann zu diesem Zweck:17
+3 Er kann zu diesem Zweck:18
 
 a.
 
@@ -920,35 +931,35 @@ Untersuchungsmethoden Ringversuche mit den kantonalen Laboratorien durch.
 
 5 Der Bundesrat koordiniert den Vollzug dieses Gesetzes, des Heilmittelgesetzes
 
-vom 15. Dezember 200018, des Landwirtschaftsgesetzes vom 29. April 199819 und
-des Tierseuchengesetzes vom 1. Juli 196620.21
-17
+vom 15. Dezember 200019, des Landwirtschaftsgesetzes vom 29. April 199820 und
+des Tierseuchengesetzes vom 1. Juli 196621.22
 18
 19
 20
 21
+22
 
 Fassung gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Juni 2002
 (AS 2002 775 776; BBl 1999 6128).
 SR 812.21
 SR 910.1
 SR 916.40
-Eingefügt durch Anhang Ziff. II 5 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
-1. Jan. 2002 (SR 812.21).
+Eingefügt durch Anhang Ziff. II 5 des Heilmittelgesetzes vom 15. Dez. 2000,
+in Kraft seit 1. Jan. 2002 (SR 812.21).
 
 13
 
 817.0
 Art. 37
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 Ausführungsvorschriften des Bundesrates
 
 1 Der Bundesrat erlässt die Ausführungsvorschriften.
 2 Er kann den Erlass von Vorschriften vorwiegend technischer oder administrativer
 
-Natur auf die in der Sache zuständigen Bundesämter übertragen.22
+Natur auf die in der Sache zuständigen Bundesämter übertragen.23
 Art. 38
 
 Internationale Zusammenarbeit
@@ -999,7 +1010,7 @@ Lebensmittelkontrolleure.
 rungen erfüllt, leitet die Kontrolle im Bereich der Tierhaltung und der Schlachtung.
 Er koordiniert die Tätigkeit der ihm unterstellten Fleischinspektoren und Fleisch-
 
-22
+23
 
 14
 
@@ -1067,7 +1078,7 @@ renfrei.
 
 817.0
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 2 Gebühren werden erhoben für:
 
@@ -1089,7 +1100,7 @@ besondere Dienstleistungen und Kontrollen, die nicht von Amtes wegen
 durchgeführt worden sind und einen Aufwand verursacht haben, der über die
 übliche Kontrolltätigkeit hinausgeht;
 
-e.23 Bewilligungen, ausgenommen Bewilligungen nach Artikel 17a.
+e.24 Bewilligungen, ausgenommen Bewilligungen nach Artikel 17a.
 3 Der Bundesrat setzt die Gebühren für die Kontrolle durch Bundesbehörden fest
 
 und bestimmt den Rahmen für die kantonalen Gebühren.
@@ -1106,8 +1117,8 @@ Vergehen
 
 1 Mit Gefängnis oder Busse wird bestraft, wer vorsätzlich:
 
-23
 24
+25
 
 16
 
@@ -1130,7 +1141,7 @@ erwartenden Gebrauch die Gesundheit gefährden;
 
 d.
 
-...24
+...25
 
 e.
 
@@ -1222,11 +1233,11 @@ werden.
 817.0
 Art. 49
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 Widerhandlungen in Geschäftsbetrieben, Urkundenfälschung
 
-Die Artikel 6, 7 und 15 des Verwaltungsstrafrechtsgesetzes vom 22. März 197425
+Die Artikel 6, 7 und 15 des Verwaltungsstrafrechtsgesetzes vom 22. März 197426
 gelten im Bereich des Lebensmittelrechts auch für die kantonalen Behörden.
 Art. 50
 
@@ -1241,9 +1252,9 @@ Gesetz gestützten Vorschriften über die Einfuhr, Durchfuhr und Ausfuhr.
 3 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die
 
 Zollverwaltung zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom
-9. März 197826, das Zollgesetz vom 1. Oktober 192527, das Tierseuchengesetz vom
-1. Juli 196628, das Jagdgesetz vom 20. Juni 198629 oder das Bundesgesetz vom
-14. Dezember 197330 über die Fischerei dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
+9. März 197827, das Zollgesetz vom 1. Oktober 192528, das Tierseuchengesetz vom
+1. Juli 196629, das Jagdgesetz vom 20. Juni 198630 oder das Bundesgesetz vom
+14. Dezember 197331 über die Fischerei dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
 4 Die Kantone verleihen den Vollzugsorganen der Lebensmittelkontrolle die Eigen-
 
 schaft von Beamten der gerichtlichen Polizei.
@@ -1271,12 +1282,12 @@ Recht im Rahmen dieses Gesetzes.
 setzen eine Beschwerdeinstanz ein, die Verfügungen, einschliesslich des
 Ermessens ihrer Vollzugsorgane, nach diesem Gesetz überprüfen kann.
 
-25
 26
 27
 28
 29
 30
+31
 
 18
 
@@ -1297,7 +1308,7 @@ Art. 54
 Bundesrechtspflege
 
 Sofern dieses Gesetz keine abweichenden Bestimmungen enthält, richtet sich das
-Einsprache- und Beschwerdeverfahren nach den Bundesgesetzen über das Verwaltungsverfahren vom 20. Dezember 196831 und über die Organisation der Bundesrechtspflege vom 16. Dezember 194332.
+Einsprache- und Beschwerdeverfahren nach den Bundesgesetzen über das Verwaltungsverfahren vom 20. Dezember 196832 und über die Organisation der Bundesrechtspflege vom 16. Dezember 194333.
 Art. 55
 
 Fristen
@@ -1327,8 +1338,8 @@ Haftung
 Die Körperschaft haftet für den Schaden, wenn ihre Behörde beim Vollzug dieses
 Gesetzes widerrechtlich:
 
-31
 32
+33
 
 a.
 
@@ -1356,7 +1367,7 @@ SR 173.110
 
 817.0
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände
 
 8. Kapitel: Schlussbestimmungen
 Art. 58
@@ -1366,31 +1377,31 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-das Bundesgesetz vom 8. Dezember 190533 betreffend den Verkehr mit
+das Bundesgesetz vom 8. Dezember 190534 betreffend den Verkehr mit
 Lebensmitteln und Gebrauchsgegenständen;
 
 b.
 
-das Bundesgesetz vom 24. Juni 191034 betreffend das Absinthverbot;
+das Bundesgesetz vom 24. Juni 191035 betreffend das Absinthverbot;
 
 c.
 
-das Bundesgesetz vom 7. März 191235 betreffend das Verbot von Kunstwein
+das Bundesgesetz vom 7. März 191236 betreffend das Verbot von Kunstwein
 und Kunstmost.
 
 Art. 59
 
 Änderung bisherigen Rechts
 
-1. Das Tierschutzgesetz vom 9. März 197836 wird wie folgt geändert:
+1. Das Tierschutzgesetz vom 9. März 197837 wird wie folgt geändert:
 Art. 32 Abs. 2 und 2bis
 ...
-2. Das Tierseuchengesetz vom 1. Juli 196637 wird wie folgt geändert:
+2. Das Tierseuchengesetz vom 1. Juli 196638 wird wie folgt geändert:
 Art. 10b
 ...
 Art. 52 Abs. 2 und 2bis
 ...
-3. Das Landwirtschaftsgesetz vom 3. Oktober 195138 wird wie folgt geändert:
+3. Das Landwirtschaftsgesetz vom 3. Oktober 195139 wird wie folgt geändert:
 Art. 39a
 ...
 Art. 47 Abs. 3
@@ -1398,20 +1409,20 @@ Art. 47 Abs. 3
 Art. 70 Abs. 1
 ...
 
-33
 34
 35
 36
 37
 38
+39
 
 20
 
 [BS 4 459; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404]
 [BS 4 658]
 [BS 4 682]
-SR 455. Text eingefügt im genannten Gesetz.
-SR 916.40. Text eingefügt im genannten Gesetz.
+SR 455. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+SR 916.40. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
 [AS 1953 1073, 1962 1144 Art. 14, 1967 722, 1968 92, 1971 1465 Schl- und Ueb X. Tit.
 Art. 6 Ziff. 7, 1974 763, 1977 2249 Ziff. I 921 942 931, 1979 2058, 1982 1676 Anhang
 Ziff. 6, 1988 640, 1989 504 Art. 33 Bst. c, 1991 362 Ziff. II 51 857 Anhang Ziff. 25 2611,
@@ -1434,7 +1445,7 @@ Art. 60
 Bis zum Erlass besonderer Bestimmungen über Werbebeschränkungen in diesem
 Gesetz kann der Bundesrat die Werbung für alkoholische Getränke und für Tabak,
 welche sich speziell an die Jugend richtet, einschränken. Vorbehalten bleiben die
-Werbebeschränkungen nach dem Bundesgesetz vom 21. Juni 199139 über Radio und
+Werbebeschränkungen nach dem Bundesgesetz vom 21. Juni 199140 über Radio und
 Fernsehen.
 Art. 61
 
@@ -1443,10 +1454,10 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 199540
+Datum des Inkrafttretens: 1. Juli 199541
 
-39
 40
+41
 
 SR 784.40
 BRB vom 1. März 1995 (AS 1995 1487)
@@ -1457,4 +1468,4 @@ BRB vom 1. März 1995 (AS 1995 1487)
 
 22
 
-Lebensmittelpolizei und Gebrauchsgegenstände
+Lebensmittel und Gebrauchsgegenstände

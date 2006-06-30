@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAI)"
 short: "LDAl"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060101-fr-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20060701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires et les objets usuels
 817.0
 
 (Loi sur les denrées alimentaires, LDAl)1
-du 9 octobre 1992 (Etat le 13 décembre 2005)
+du 9 octobre 1992 (Etat le 20 juin 2006)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 32ter, 64 et 69bis de la constitution2,3
@@ -87,7 +87,7 @@ FF 1989 I 849
 
 817.0
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 3 Pour autant qu’elles ne vont pas à l’encontre d’engagements contractés en vertu de
 
@@ -240,7 +240,7 @@ animales dont la viande peut être utilisée comme denrée alimentaire.
 817.0
 Art. 8
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 Denrées alimentaires admises
 
@@ -390,7 +390,7 @@ Abrogé par le ch. I de la LF du 18 juin 2004, avec effet au 1er mars 2005
 
 817.0
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 3 Le Conseil fédéral peut exceptionnellement soumettre aux dispositions concernant
 
@@ -449,14 +449,28 @@ prendre des mesures de protection particulières.
 3 Le Conseil fédéral édicte des prescriptions relatives à l’hygiène à observer lors de
 
 la manutention des denrées alimentaires.
+4 Le Conseil fédéral peut, si nécessaire, prévoir que les personnes qui distribuent des
+
+mets et des boissons destinés à être consommés sur place doivent suivre des cours de
+formation dans le domaine de l’hygiène.15
+
+15
+
+6
+
+Introduit par le ch. II de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
+(RO 2006 2363 2366; FF 2005 421).
+
+Loi sur les denrées alimentaires
+
 Art. 16
+
+817.0
 
 Abattage
 
 1 Les animaux ne doivent être abattus que dans des abattoirs autorisés.
 2 Le Conseil fédéral règle:
-
-6
 
 a.
 
@@ -466,11 +480,7 @@ b.
 
 l’abattage des animaux malades, suspects de l’être ou victimes d’accidents.
 
-Loi sur les denrées alimentaires
-
 Art. 17
-
-817.0
 
 Abattoirs
 
@@ -486,7 +496,7 @@ approuvés par la Confédération, ceux des autres abattoirs par le canton.
 4 Quiconque exploite un abattoir doit être en possession d’une autorisation délivrée
 
 par le canton.
-Art. 17a15
+Art. 17a16
 
 Fabrication, transformation et entreposage de denrées alimentaires
 d’origine animale
@@ -521,11 +531,7 @@ Imitation et confusion
 1 Les denrées alimentaires ne doivent pas être imitées à des fins de tromperie, ni
 
 fabriquées, traitées, distribuées, désignées ou prônées de manière à induire en erreur.
-2 Les marchandises qui ne sont pas des denrées alimentaires ne doivent pas être
-
-entreposées, distribuées, désignées ou présentées de manière à pouvoir être confondues avec des denrées alimentaires.
-
-15
+16
 
 Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2006
 (RO 2002 775, 2005 5449; FF 1999 5440).
@@ -534,7 +540,11 @@ Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er janv. 2
 
 817.0
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
+
+2 Les marchandises qui ne sont pas des denrées alimentaires ne doivent pas être
+
+entreposées, distribuées, désignées ou présentées de manière à pouvoir être confondues avec des denrées alimentaires.
 
 Section 5
 
@@ -546,7 +556,7 @@ Obligation de renseigner et désignation
 
 1 Quiconque distribue des denrées alimentaires renseigne, sur demande, l’acquéreur
 
-sur leur provenance (pays de production), leur dénomination spécifique et leur composition (ingrédients) ainsi que sur les indications prescrites à l’art. 21.16
+sur leur provenance (pays de production), leur dénomination spécifique et leur composition (ingrédients) ainsi que sur les indications prescrites à l’art. 21.17
 2 Quiconque distribue des denrées alimentaires préemballées doit indiquer sur l’em-
 
 ballage des informations concernant la dénomination spécifique et la composition
@@ -587,8 +597,7 @@ ajoutées des substances considérées comme vitales ou physiologiquement utiles
 
 alimentaires déclarées comme provenant de modes de culture spécifique (production
 intégrée, biologique, notamment); il peut s’agir de la reconnaissance d’une homologation de droit privé.
-
-16
+17
 
 8
 
@@ -622,14 +631,14 @@ parties du Manuel des denrées alimentaires, notamment les méthodes de référe
 qui y sont fixées.
 Art. 23
 
-Autocontrôle17
+Autocontrôle18
 
 1 Quiconque fabrique, traite, distribue, importe ou exporte des denrées alimentaires,
 
 des additifs et des objets usuels, doit veiller, dans le cadre de ses activités, à ce que
 les marchandises soient conformes aux exigences légales. Il est tenu de les analyser
 ou de les faire analyser, selon les règles de la bonne pratique de fabrication.
-2 Le contrôle officiel ne libère pas de l’autocontrôle.18
+2 Le contrôle officiel ne libère pas de l’autocontrôle.19
 3 Le Conseil fédéral règle les conditions auxquelles on peut renoncer à l’analyse
 dans un cas précis.
 4 Les détenteurs d’animaux ou les acquéreurs d’animaux de boucherie informent
@@ -639,7 +648,7 @@ traité avec des médicaments.
 5 Le
 
 Conseil fédéral peut définir la documentation à fournir en relation avec
-l’autocontrôle.19
+l’autocontrôle.20
 
 Section 2
 
@@ -654,10 +663,9 @@ Inspection et prélèvement d’échantillons
 usuels, les locaux, les installations, les véhicules, les procédés de fabrication, les
 animaux, les plantes, les minéraux et les terrains utilisés à des fins agricoles, ainsi
 que les conditions d’hygiène; le contrôle se fait en règle générale par sondage.
-
-17
 18
 19
+20
 
 Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 2002
 (RO 2002 775 776; FF 1999 5440).
@@ -670,7 +678,7 @@ Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 20
 
 817.0
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 2 Les organes de contrôle peuvent prélever des échantillons et consulter au besoin les
 
@@ -741,7 +749,7 @@ des exceptions pour la chasse.
 
 Loi sur les denrées alimentaires
 
-Art. 26a20
+Art. 26a21
 
 817.0
 
@@ -809,7 +817,7 @@ Marchandises contestées
 
 1 Les organes de contrôle décident si les marchandises contestées:
 
-20
+21
 
 a.
 
@@ -831,7 +839,7 @@ Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er juin 20
 
 817.0
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 2 Les organes de contrôle peuvent obliger les intéressés à élucider les causes des
 
@@ -959,9 +967,9 @@ té dans le domaine de l’information, lorsqu’il existe un intérêt national
 
 817.0
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
-3 A cet effet elle peut:21
+3 A cet effet elle peut:22
 
 a.
 
@@ -982,7 +990,7 @@ d’exécution.
 res cantonaux aux fins d’uniformiser et d’harmoniser les méthodes d’analyse.
 5 Le Conseil fédéral coordonne l’exécution de la présente loi, de la loi du 15 décem-
 
-bre 2000 sur les produits thérapeutiques22, de la loi du 29 avril 1998 sur l’agriculture23 et de la loi du 1er juillet 1966 sur les épizooties24.25
+bre 2000 sur les produits thérapeutiques23, de la loi du 29 avril 1998 sur l’agriculture24 et de la loi du 1er juillet 1966 sur les épizooties25.26
 Art. 37
 
 Dispositions d’exécution du Conseil fédéral
@@ -990,7 +998,7 @@ Dispositions d’exécution du Conseil fédéral
 1 Le Conseil fédéral arrête les dispositions d’exécution.
 2 Il peut déléguer aux offices fédéraux concernés la compétence d’édicter des dispo-
 
-sitions de nature principalement technique ou administrative.26
+sitions de nature principalement technique ou administrative.27
 Art. 38
 
 Collaboration internationale
@@ -1009,12 +1017,12 @@ butions que lui donne la présente loi.
 
 naux et internationaux.
 
-21
 22
 23
 24
 25
 26
+27
 
 14
 
@@ -1092,7 +1100,7 @@ de garder le secret.
 
 817.0
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 Art. 43
 
@@ -1145,7 +1153,7 @@ d.
 des prestations et des contrôles spéciaux, non effectués d’office et ayant
 occasionné plus de travail que les contrôles habituels;
 
-e.27 les autorisations, excepté celles qui sont délivrées au titre de l’art. 17a.
+e.28 les autorisations, excepté celles qui sont délivrées au titre de l’art. 17a.
 3 Le Conseil fédéral fixe les émoluments perçus pour les contrôles effectués par les
 
 autorités de la Confédération et le cadre tarifaire des émoluments cantonaux.
@@ -1157,7 +1165,7 @@ Pesage des animaux abattus
 Art. 46
 Le Conseil fédéral règle le mode de pesage des animaux abattus.
 
-27
+28
 
 16
 
@@ -1200,7 +1208,7 @@ présumé, ils mettent la santé en danger;
 
 d.
 
-... 28
+... 29
 
 e.
 
@@ -1221,7 +1229,7 @@ Contraventions
 
 tionnellement ou par négligence:
 
-28
+29
 
 a.
 
@@ -1255,7 +1263,7 @@ des procédés de fabrication, ainsi que des animaux, des plantes, des minéAbro
 
 817.0
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 raux ou des terrains utilisés pour la fabrication de denrées alimentaires,
 empêché ou entravé ce contrôle;
@@ -1293,7 +1301,7 @@ Art. 49
 
 Infractions commises dans une entreprise, faux dans les titres
 
-Les art. 6, 7 et 15 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif29
+Les art. 6, 7 et 15 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif30
 s’appliquent également, dans le domaine régi par le droit sur les denrées alimentaires, aux autorités cantonales.
 Art. 50
 
@@ -1307,18 +1315,18 @@ surveillance dévolue à la Confédération peut obliger les autorités cantonal
 fondées sur la présente loi, relatives à l’importation, au transit et à l’exportation.
 3 Si un acte constitue à la fois une infraction selon l’al. 2, ainsi qu’une infraction à la
 
-loi fédérale du 9 mars 1978 sur la protection des animaux30, à la loi fédérale du
-1er octobre 1925 sur les douanes31, à la loi du 1er juillet 1966 sur les épizooties32, à la
-loi du 20 juin 1986 sur la chasse33 ou à la loi du 14 décembre 1973 sur la pêche34,
+loi fédérale du 9 mars 1978 sur la protection des animaux31, à la loi fédérale du
+1er octobre 1925 sur les douanes32, à la loi du 1er juillet 1966 sur les épizooties33, à la
+loi du 20 juin 1986 sur la chasse34 ou à la loi du 14 décembre 1973 sur la pêche35,
 poursuivie par l’Administration des douanes, la peine encourue pour l’infraction la
 plus grave sera appliquée; cette peine pourra être augmentée de façon appropriée.
 
-29
 30
 31
 32
 33
 34
+35
 
 18
 
@@ -1368,7 +1376,7 @@ Art. 54
 Procédure fédérale
 
 Sauf disposition contraire de la présente loi, la procédure d’opposition et de recours
-est régie par les lois fédérales du 20 décembre 1968 sur la procédure administrative35 et d’organisation judiciaire du 16 décembre 194336.
+est régie par les lois fédérales du 20 décembre 1968 sur la procédure administrative36 et d’organisation judiciaire du 16 décembre 194337.
 Art. 55
 
 Délais
@@ -1390,8 +1398,8 @@ sition ou à un recours.
 2 Si l’effet suspensif est accordé à une opposition ou à un recours, l’autorité de déci-
 
 sion ou de recours peut prendre des mesures provisionnelles.
-35
 36
+37
 
 RS 172.021
 RS 173.110
@@ -1400,7 +1408,7 @@ RS 173.110
 
 817.0
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
 
 Art. 57
 
@@ -1437,35 +1445,35 @@ Sont abrogées:
 a.
 
 la loi du 8 décembre 1905 sur le commerce des denrées alimentaires et de
-divers objets usuels37;
+divers objets usuels38;
 
 b.
 
-la loi fédérale du 24 juin 1910 sur l’interdiction de l’absinthe38;
+la loi fédérale du 24 juin 1910 sur l’interdiction de l’absinthe39;
 
 c.
 
-la loi fédérale du 7 mars 1912 prohibant le vin artificiel et le cidre artificiel39.
+la loi fédérale du 7 mars 1912 prohibant le vin artificiel et le cidre artificiel40.
 
 Art. 59
 
 Modification du droit en vigueur
 
-1. La loi du 9 mars 1978 sur la protection des animaux40 est modifiée
+1. La loi du 9 mars 1978 sur la protection des animaux41 est modifiée
 comme il suit:
 Art. 32, al. 2 et 2bis
 ...
-2. La loi du 1er juillet 1966 sur les épizooties41 est modifiée comme il suit:
+2. La loi du 1er juillet 1966 sur les épizooties42 est modifiée comme il suit:
 Art. 10b
 ...
 Art. 52, al. 2 et 2bis
 ...
 
-37
 38
 39
 40
 41
+42
 
 20
 
@@ -1479,7 +1487,7 @@ Loi sur les denrées alimentaires
 
 817.0
 
-3. La loi du 3 octobre 1951 sur l’agriculture42 est modifiée comme il suit:
+3. La loi du 3 octobre 1951 sur l’agriculture43 est modifiée comme il suit:
 Art. 39a
 ...
 Art. 47, al. 3
@@ -1496,7 +1504,7 @@ Disposition transitoire
 
 Le Conseil fédéral peut restreindre la publicité en faveur des boissons alcooliques et
 du tabac destinée spécialement aux jeunes, jusqu’à ce que des dispositions particulières soient introduites dans la présente loi. Les restrictions à la réclame fixées par
-la loi fédérale du 21 juin 1991 sur la radio et la télévision43 sont réservées.
+la loi fédérale du 21 juin 1991 sur la radio et la télévision44 sont réservées.
 Art. 61
 
 Référendum et entrée en vigueur
@@ -1504,12 +1512,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 199544
-
-42
+Date de l’entrée en vigueur: 1er juillet 199545
 
 43
+
 44
+45
 
 [RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1971 1461 disp. fin. trans. tit. X,
 art. 6 ch. 7, 1974 763, 1975 1088, 1977 2249 ch. I 921 931 942, 1979 2060,
@@ -1527,4 +1535,4 @@ ACF du 1er mars 1995 (RO 1995 1489)
 
 22
 
-Police des denrées alimentaires et de divers objets usuels
+Denrées alimentaires et divers objets usuels
