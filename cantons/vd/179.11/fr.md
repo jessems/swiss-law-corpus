@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "179.11"
 title: "LOI sur la profession d'agent d'affaires breveté"
 lang: "fr"
-version: "2002-06-01"
-source: "https://www.lexfind.ch/tolv/111840/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/111844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20780"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur la profession d'agent d'affaires breveté
 (LPAg)
-du 20 mai 1957 (état: 01.04.2004)
+du 20 mai 1957 (état: 01.07.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -30,7 +30,6 @@ Art. 1
 L'agent d'affaires breveté représente professionnellement les parties devant les
 autorités judiciaires et les autorités de poursuites et de faillites, dans la mesure prévue dans la présente loi.
 Art. 2 2
-
 1
 
 L'agent d'affaires breveté:
@@ -59,19 +58,20 @@ L. profession d'agent d'affaires breveté
 
 Art. 3 2
 1
-
 En matière pénale, l'agent d'affaires breveté est autorisé, moyennant procuration
 spéciale, à déposer plainte pénale et à procéder pour le plaignant devant le juge informateur, en cas d'infractions relatives à la faillite et à la poursuite pour dettes (art.
-163 à 170 et 323 à 325 CPS) A.
-
+163 à 170 et 323 à 325 CPS A).
 2
 
 Il est en outre autorisé, moyennant procuration spéciale, à prendre connaissance
 des enquêtes pénales sur mandat d'une partie, soit lors de l'avis de prochaine clôture de l'enquête, soit lors de la notification de la décision prise par le juge.
 Art. 3a 2
+
 1
+
 La procuration conférée à un agent d'affaires breveté doit être littérale; elle est
 dispensée de toute légalisation.
+
 2
 
 A l'exception des cas où une procuration spéciale est requise, la procuration peut
@@ -98,7 +98,6 @@ Art. 7
 
 Le Tribunal cantonal établit les principes applicables en matière d'honoraires dus
 à titre de dépens et en arrête le tarif A.
-
 2
 
 Dans les autres cas, les honoraires de l'agent d'affaires breveté sont fixés par analogie avec le tarif en tenant compte notamment de l'usage, de l'importance et de la
@@ -116,14 +115,16 @@ et débours, ainsi que la liste de ses encaissements. Si le client le demande, l
 contiendra le détail des opérations et la liste des débours, mais le montant des honoraires pourra y figurer globalement.
 
 2
+
 Le détail des opérations, avec la liste des débours et encaissements, est porté au
 grand livre, au chapitre du client.
-
 Art. 9 1
+
 1
 
 L'agent d'affaires breveté peut et, si le client le demande, doit soumettre sa note à
 la modération du juge dont relève le litige.
+
 2
 
 Si la note a trait à une affaire qui n'a pas fait l'objet d'un litige devant une autorité
@@ -160,7 +161,6 @@ Art. 12
 L'agent d'affaires breveté ne peut exercer sa profession s'il n'a obtenu du Tribunal
 cantonal l'autorisation de pratiquer.
 Art. 13
-
 1
 
 Il est interdit à toute personne non pourvue d'une autorisation de pratiquer d'offrir
@@ -295,6 +295,7 @@ Art. 21
 
 Le candidat qui a subi avec succès les examens et désire exercer la profession présente une requête au Tribunal cantonal pour obtenir l'autorisation de pratiquer.
 Art. 22 2, 3
+
 1
 
 Pour être autorisé à pratiquer, il faut:
@@ -334,6 +335,7 @@ jouir d'une bonne réputation.
 Le Tribunal cantonal peut refuser l'autorisation de pratiquer aux candidats qui
 n'offrent pas des garanties suffisantes de probité ou de moralité.
 Art. 23
+
 1
 
 Le candidat indique la localité dans laquelle il s'établira.
@@ -362,6 +364,7 @@ promets».
 Art. 25
 
 1
+
 L'autorisation de pratiquer accordée à un agent d'affaires breveté est publiée dans
 la «Feuille des avis officiels» par les soins du Tribunal cantonal.
 
@@ -462,6 +465,7 @@ le compte et sous la responsabilité de son patron.
 Il ne peut toutefois comparaître seul devant les autorités judiciaires qu'après avoir
 travaillé pendant un an au moins comme employé agréé.
 Art. 38 2, 3
+
 1
 
 Pour être agréé, l'employé doit:
@@ -559,6 +563,7 @@ Art. 45
 
 La garantie vaut durant tout le temps pendant lequel l'agent d'affaires breveté
 exerce sa profession et deux ans après le terme de son activité.
+
 2
 
 Les personnes lésées qui prétendent au bénéfice de la garantie doivent s'annoncer
@@ -598,10 +603,11 @@ A ce titre, ils ne peuvent être obligés de révéler ce qu'un client leur a co
 s'ils sont déliés par lui du secret.
 Art. 49
 1
+
 Les agents d'affaires brevetés ne peuvent pas faire de la publicité, directement ou
 par personnes interposées, sous réserve des avis que l'usage autorise en cas d'établissement, de changement de domicile, d'association ou de retour après une absence prolongée.
-
 Art. 50
+
 1
 
 Les agents d'affaires brevetés sont tenus, pendant le cours des affaires dont ils
@@ -655,15 +661,14 @@ Chapitre VI
 
 De la Chambre des agents d'affaires brevetés
 
-Art. 54
+Art. 54 4
 1
 
 La Chambre des agents d'affaires brevetés est composée d'un juge du Tribunal
 cantonal, président, d'un avocat choisi parmi les membres de l'Ordre des avocats
 vaudois et de trois agents d'affaires brevetés, tous désignés par le Tribunal cantonal
-pour une période de quatre ans. Le Tribunal cantonal désigne aussi pour la même
-période comme suppléants, un juge cantonal, un avocat faisant partie de l'Ordre
-des avocats vaudois et deux agents d'affaires brevetés.
+pour une période de cinq ans. Le Tribunal cantonal désigne aussi pour la même période comme suppléants, un juge cantonal, un avocat faisant partie de l'Ordre des
+avocats vaudois et deux agents d'affaires brevetés.
 2
 
 Les membres de la Chambre et leurs suppléants sont rééligibles.
@@ -691,7 +696,6 @@ parties intéressées sont de nature à compromettre leur impartialité.
 
 La demande de récusation est adressée au président de la Chambre, qui statue et
 désigne, le cas échéant, un suppléant.
-
 3
 
 La demande de récusation du président est adressée au Tribunal cantonal.
@@ -712,16 +716,17 @@ Art. 58
 Les présidents des tribunaux d'arrondissement A procèdent chaque année à une
 inspection des bureaux des agents d'affaires brevetés établis dans leur ressort. Cette inspection porte sur l'activité professionnelle de l'agent d'affaires breveté, à l'exclusion du contrôle financier.
 Art. 59
+
 1
 
 Les présidents des tribunaux d'arrondissement A adressent au Tribunal cantonal
 un rapport détaillé sur la manière dont l'agent d'affaires breveté exerce sa profession et sur les manquements ou infractions qu'ils auraient pu constater.
-Art. 60
+Art. 60 4
 1
 
 La Chambre des agents d'affaires brevetés procède à des inspections périodiques
 de tous les bureaux, portant notamment sur l'ensemble de la situation financière de
-l'agent d'affaire breveté. Tout bureau est inspecté au cours d'une période de quatre
+l'agent d'affaire breveté. Tout bureau est inspecté au cours d'une période de cinq
 ans.
 2
 
@@ -753,11 +758,11 @@ Art. 63
 Dans les cas graves, le Tribunal cantonal peut suspendre provisoirement l'agent
 d'affaires breveté. Les dispositions des articles 34, premier alinéa, et 36 sont applicables.
 Art. 64
+
 1
 
 Les peines disciplinaires applicables aux agents d'affaires brevetés en cas d'infraction à la loi, de violation de leurs devoirs professionnels ou de la promesse
 qu'ils ont prêtée sont:
-
 le blâme;
 l'amende jusqu'à mille francs;
 la suspension pour deux ans au maximum;
@@ -814,7 +819,6 @@ Art. 68
 La Chambre des agents d'affaires brevetés procède à une enquête contradictoire.
 Elle informe l'agent d'affaires breveté des griefs articulés contre lui, avec un délai
 pour se déterminer par écrit. Cette détermination est communiquée à la partie adverse.
-
 2
 
 Les parties ont le droit de consulter toutes les pièces du dossier. Elles sont admises à entreprendre des preuves, à présenter leur cause par écrit, puis oralement, et
@@ -842,6 +846,7 @@ Celui-ci peut, d'office ou sur réquisition, ordonner un complément d'enquête.
 
 Les dispositions de l'article 68 sont applicables à la procédure devant le Tribunal
 cantonal.
+
 4
 
 Le Tribunal cantonal peut prononcer une des peines prévues à l'article 64.
@@ -884,13 +889,12 @@ de recours dans les dix jours, par mémoire, au Tribunal cantonal.
 Art. 72
 
 1
-
 Sous réserve de la disposition qui précède, les décisions de la Chambre et celles
 du Tribunal cantonal sont sans recours. Elles sont prises à la majorité des voix, sont
 rendues par écrit et communiquées à l'agent d'affaires breveté dans toute leur teneur, aux autres parties dans la mesure où elles les concernent personnellement. La
 communication a lieu sous pli recommandé. La Chambre reçoit une copie complète des décisions du Tribunal cantonal.
-Art. 73
 
+Art. 73
 1
 
 Les décisions de la Chambre et celles du Tribunal cantonal peuvent, en tout
