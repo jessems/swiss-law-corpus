@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/383"
 title: "Ordonnance du 20 septembre 1999 sur l'allégement douanier selon l'emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OAD"
 lang: "fr"
-version: "2006-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060601-fr-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/383/20060701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-383-20060701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’allégement douanier selon l’emploi
 631.146.31
 
 (Ordonnance sur les allégements douaniers, OADou1)
-du 20 septembre 1999 (Etat le 27 juin 2006)
+du 20 septembre 1999 (Etat le 18 juillet 2006)
 
 Le Département fédéral des finances,
 vu l’arrêté du Conseil fédéral du 21 juillet 1942
@@ -162,15 +162,16 @@ Nouvelle teneur selon le ch. I de l’O du DFF du 22 déc. 2003 (RO 2004 81). Mi
 selon le ch. I des O du DFF du 14 janv. 2004 (RO 2004 453), du 31 mars 2004
 (RO 2004 1841), du 30 avril 2004 (RO 2004 2351), du 28 mai 2004 (RO 2004 2965),
 du 30 juin 2004 (RO 2004 3381), du 30 août 2004 (RO 2004 4127), du 30 sept. 2004
-(RO 2004 4349), du 28 oct. 2004 (RO 2004 4563), du 30 nov. 2004 (RO 2004 4969), du
-20 janv. 2005 (RO 2005 501), du 28 janv. 2005 (RO 2005 727), du 28 fév. 2005
-(RO 2005 1247), du 6 avril 2005 (RO 2005 1827), du 29 avril 2005 (RO 2005 2125), le
-ch. II de l’O du DFF du 21 juin 2005 (RO 2005 2509), le ch. I des O du DFF du
+(RO 2004 4349), du 28 oct. 2004 (RO 2004 4563), du 30 nov. 2004 (RO 2004 4969),
+du 20 janv. 2005 (RO 2005 501), du 28 janv. 2005 (RO 2005 727), du 28 fév. 2005
+(RO 2005 1247), du 6 avril 2005 (RO 2005 1827), du 29 avril 2005 (RO 2005 2125),
+le ch. II de l’O du DFF du 21 juin 2005 (RO 2005 2509), le ch. I des O du DFF du
 18 août 2005 (RO 2005 4237), du 31 août 2005 (RO 2005 4567), du 28 sept. 2005
-(RO 2005 4729), du 31 oct. 2005 (RO 2005 4955), du 30 nov. 2005 (RO 2005 5733), du
-30 nov. 2005 (RO 2005 5731), du 30 déc. 2005 (RO 2006 75), du 16 janv. 2006
+(RO 2005 4729), du 31 oct. 2005 (RO 2005 4955), du 30 nov. 2005 (RO 2005 5733),
+du 30 nov. 2005 (RO 2005 5731), du 30 déc. 2005 (RO 2006 75), du 16 janv. 2006
 (RO 2006 217), du 16 mars 2006 (RO 2006 1073), du 31 mars 2006 (RO 2006 1257),
-du 19 avril 2006 (RO 2006 1431) et du 31 mai 2006 (RO 2006 2405).
+du 19 avril 2006 (RO 2006 1431), du 31 mai 2006 (RO 2006 2405), du 14 juin 2006
+(RO 2006 2407) et du 30 juin 2006 (RO 2006 2859).
 RS 632.10 annexe
 
 631.146.31
@@ -558,9 +559,10 @@ denrées alimentaires
 avec résidus pour
 l’affouragement
 
+exempt
+
 –.10
 
-exempt
 2.—
 1.85
 —.50
@@ -791,9 +793,6 @@ corn flakes
 10.—
 
 pour usages techniques
-
-1.—
-
 pour l’alimentation
 humaine
 
@@ -808,7 +807,7 @@ humaine
 
 10.—
 4.50
-
+1.—
 110.—
 
 7
@@ -827,7 +826,7 @@ perlés
 29 22 – – – de millet
 
 29 22 – – – de millet
-29 32 Autres grains travaillés d'orge
+29 32 – – – d’orge
 
 29 32 – – – d’orge
 29 99 – – – d’autres céréales
@@ -909,7 +908,7 @@ avec résidus pour
 l’affouragement
 
 10.—
-16.80
+18.—
 
 10.—
 10.—
@@ -923,7 +922,7 @@ l’affouragement
 
 1.50
 10.—
-8.10
+7.60
 
 631.146.31
 
@@ -947,7 +946,7 @@ pour la fabrication
 d’extraits de malt pour
 denrées alimentaires
 
-9.15
+8.65
 
 pour la fabrication de
 dextrine et de glucose
@@ -1020,7 +1019,8 @@ Linters de coton, blanchis et dégraissés
 
 Saindoux, fondus ou pressés
 
-auxiliaire pour la production de jambon
+auxiliaire pour la
+production de jambon
 1501.
 Graisses de porc (y compris le saindoux) pour usages techniques
 00 18 et graisses de volailles
@@ -1207,7 +1207,6 @@ plus petits ou dans des formes déterminées pour la vente au détail ne suffit 
 1507/
 Graisses et huiles végétales
 1515
-
 1507.
 
 1508.
@@ -1295,11 +1294,11 @@ alimentaire
 
 No du tarif
 
+1509.
+
 Bases de la perception des droits
 
 Désignation de la marchandise
-
-1509.
 
 Huile d’olive et ses fractions, même
 10 91 raffinées, mais non chimiquement
@@ -1328,29 +1327,7 @@ au-dessus de celui de l’huile de palme
 
 1511.
 
-Fractions de l’huile de palme, non
-90 18 chimiquement modifiées, ayant un point
-90 19 de fusion situé au-dessus de celui de
-l’huile de palme, raffinées
-Remarque:
-L’allégement douanier n’est octroyé que
-si les fractions subissent un procédé de
-fabrication du fait de leur mélange avec
-d’autres matières de base et substances.
-Une simple refonte dans des récipients
-plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
-1511.
-Huile de palme et ses fractions,
-90 98 même raffinées, mais non chimiquement
-modifiées
-
-12
-
 Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
 
 pour usages techniques
 
@@ -1377,7 +1354,21 @@ alimentaire
 
 142.70
 
-pour raffinage subséquent et puis fabrication
+Fractions de l’huile de palme, non
+90 18 chimiquement modifiées, ayant un point
+90 19 de fusion situé au-dessus de celui de
+l’huile de palme, raffinées
+Remarque:
+L’allégement douanier n’est octroyé que
+si les fractions subissent un procédé de
+fabrication du fait de leur mélange avec
+d’autres matières de base et substances.
+Une simple refonte dans des récipients
+plus petits ou dans des formes déterminées pour la vente au détail ne suffit pas.
+1511.
+Huile de palme et ses fractions,
+pour raffinage subsé90 98 même raffinées, mais non chimiquement quent et puis fabrication
+modifiées
 de graisses et huiles
 alimentaires
 (Par raffinage subséquent, on entend une ou
@@ -1385,9 +1376,15 @@ plusieurs des étapes
 suivantes du raffinage:
 désacidification, décoloration, désodorisation)
 
-139.70
+12
+
+Taux du droit
+Fr. par 100 kg
+brut
 
 148.—
+
+139.70
 
 631.146.31
 
@@ -1510,8 +1507,8 @@ plusieurs des étapes
 suivantes du raffinage:
 désacidification, décoloration, désodorisation)
 Fractions des huiles de palmiste ou de
-pour raffinage subsébabassu, même raffinées, non chimique- quent puis fabrication
-ment modifiées, ayant un point de fusion de graisses et huiles
+pour raffinage subsébabassu, même raffinées, non chimique- quent puis fabrication de
+ment modifiées, ayant un point de fusion graisses et huiles
 situé au-dessus de celui des huiles de
 alimentaires
 palmiste ou de babassu
@@ -1893,7 +1890,7 @@ Emploi
 
 pour la mise en œuvre
 industrielle
-pour la mise en oeuvre
+pour la mise en œuvre
 industrielle
 pour la mise en œuvre et
 conditionnement dans
@@ -1909,9 +1906,9 @@ pour la fabrication de
 soupes et de sauces
 prêtes à la cuisson ou à
 la consommation
-pour la mise en oeuvre
+pour la mise en œuvre
 industrielle
-pour la mise en oeuvre
+pour la mise en œuvre
 industrielle
 
 Taux du droit
@@ -1982,44 +1979,14 @@ Suspensions de levures «Metiozim»
 
 2103.
 2103.
-2106.
-
-2204.
-
-2207.
-
-2207.
-
-2208.
-
-2302.
-2302.
-
-18
 
 Levures fermentées en cave, d’une
 10 99 teneur en substances sèches
 n’excédant pas 20 %
 
 10 00
-90 00
-90 30
-
-29 41
-29 42
-10 00
-
-10 00
-
-90 10
-
-30 10
-30 10
 
 Sauce de soja
-Sauces
-
-Emploi
 
 pour la fabrication de
 produits du numéro de
@@ -2036,41 +2003,67 @@ pour la mise en œuvre
 pour la fabrication de
 produits du numéro de
 tarif 2103.9000
+2106.
 Hydrolysats de protéines et autolysats de pour la mise en œuvre
-levure
+90 30 levure
 (préparation de
 condiments pour
 potages, etc.)
+2106.
+Préparations alimentaires
+Pour la fabrication de
+90 74
+gommes à mâcher
+90 75
+90 76
+2204.
 Vins industriels, blancs et rouges
 pour la mise en œuvre,
+29 41
 autre que pour la
+29 42
 fabrication de boissons
 contenant de l’alcool
+2207.
 Alcool éthylique non dénaturé d’un titre acheminement direct
-alcoométrique volumique de 80 % vol
+10 00 alcoométrique volumique de 80 % vol
 à alcosuisse, centre de
 ou plus
 profits de la Régie fédérale des alcools, pour
 réserves obligatoires
+2207.
 Alcool éthylique, non dénaturé, d’un
 pour la dénaturation par
-titre alcoométrique volumique de
+10 00 titre alcoométrique volumique de
 alcosuisse, centre de
 80 % vol ou plus
 profits de la Régie
 fédérale des alcools
+2208.
 Alcool éthylique non dénaturé d’un titre acheminement direct
-alcoométrique volumique de moins de
+90 10 alcoométrique volumique de moins de
 à alcosuisse, centre de
 80 % vol
 profits de la Régie fédérale des alcools, pour
 réserves obligatoires
+2302.
 Sons de froment
 pour usages diététiques
+30 10
 pour l’alimentation
 humaine
+2302.
 Sons de malt de froment, aromatisés
 adjuvant de panification
+30 10
+
+18
+
+90 00
+
+Sauces
+
+Emploi
 
 Taux du droit
 Fr. par 100 kg
@@ -2084,6 +2077,8 @@ brut
 10.—
 10.—
 20.—
+
+–.10
 
 4.—
 
@@ -2162,9 +2157,8 @@ Taux du droit
 Fr. par 100 kg
 brut
 
-auxiliaire technique
-pour les aliments pour
-animaux des espèces
+auxiliaire technique pour
+les aliments pour animaux des espèces
 bovine, ovine, caprine,
 porcine et équine ainsi
 que pour les lapins et les
@@ -2516,14 +2510,16 @@ Tissus de fils de filaments artificiels, y
 31 00 produits du no 5405, écrus, blanchis ou
 matés en blanc
 5512.
-Tissus de fibres synthétiques disconti11 00 nues, écrus, blanchis ou teints
+Tissus de fibres synthétiques
+11 00 discontinues, écrus, blanchis ou teints
 19 10
 21 00
 29 10
 91 00
 99 10
-Tissus de fibres synthétiques discontinues, écrus, blanchis ou teints, d’un
-poids par m2
+Tissus de fibres synthétiques
+discontinues, écrus, blanchis ou teints,
+d’un poids par m2
 
 22
 
