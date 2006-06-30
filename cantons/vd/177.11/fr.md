@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "177.11"
 title: "LOI sur la profession d'avocat"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/121937/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/121941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22025"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 LOI
 sur la profession d'avocat
 (LPAv)
-du 24 septembre 2002 (état: 01.04.2004)
+du 24 septembre 2002 (état: 01.07.2006)
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
@@ -151,7 +151,7 @@ CHAMBRE DES AVOCATS
 
 Art. 9
 
-Autorité de surveillance
+Autorité de surveillance 1
 
 1
 
@@ -165,7 +165,7 @@ inscrits au registre cantonal et qui ont au moins dix ans de pratique dans le ca
 3
 
 Les membres sont nommés par le Tribunal cantonal sur préavis de l'Ordre des
-avocats pour une période de quatre ans. Ils sont rééligibles.
+avocats pour une période de cinq ans. Ils sont rééligibles.
 4
 
 Le Tribunal cantonal nomme un suppléant pour chaque membre.
@@ -498,13 +498,13 @@ Conditions
 1
 
 Tout avocat titulaire d'un brevet d'avocat qui veut requérir son inscription au registre cantonal des avocats doit satisfaire aux conditions des articles 7 et 8 de la loi
-fédérale.
+fédérale A.
 
 2
 
 Le Tribunal cantonal, sur préavis du Département des institutions et des relations
 extérieures, dresse la liste des organisations reconnues d'utilité publique (art. 8, al.
-2 de la loi fédérale) A.
+2 de la loi fédérale).
 Art. 32
 
 1
