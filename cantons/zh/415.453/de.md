@@ -1,227 +1,211 @@
 ---
 jurisdiction: "ZH"
 number: "415.453"
-title: "Promotionsordnung der Philosophischen Fakultät I (philosophisch-philologisch-historische Richtung) der Universität Zürich"
+title: "Promotionsverordnung der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2001-10-01"
-source: "https://www.lexfind.ch/tolv/122333/de"
+version: "2006-07-01"
+source: "https://zh.odat.ch/cc/415.453-054.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22071"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Promotionsordnung der Philosophischen Fakultät I
+Promotionsordnung der Philosophischen Fakultät der Universität Zürich
 
-415.453
+(vom 29. Mai 2006)[^1]
 
-Promotionsordnung
-der Philosophischen Fakultät I
-(philosophisch-philologisch-historische Richtung)
-der Universität Zürich
-(vom 22. Mai 1973)1
-§ 1. Gemäss § 139 des Gesetzes über das gesamte Unterrichtswesen des Kantons Zürich vom 23. Dezember 1859 steht der Philosophischen Fakultät I das Recht zu, die Würde eines Doktors der
-Philosophie zu verleihen.
-§ 2. Die Philosophische Fakultät I verleiht die Doktorwürde:
-1. Nach vorangegangener Bewerbung auf Grund einer wissenschaftlichen Abhandlung und einer Prüfung;
-2. Ohne vorangegangene Bewerbung von sich aus und unentgeltlich
-auf Grund hervorragender Verdienste um Wissenschaft, Kunst
-oder Erziehung (Ehrenpromotion).
+Der Universitätsrat beschliesst:
 
-A. Promotion infolge Bewerbung
-I. Vorbedingungen
-§ 3. Voraussetzung für eine Promotion infolge Bewerbung ist das
-Vorliegen einer druckfertigen Dissertation, die einen Beitrag zur
-wissenschaftlichen Forschung darstellt. Sie muss mit einem Abriss des
-Lebens- und Studienganges des Kandidaten versehen sein.
-Der Gegenstand der Dissertation kann jedem der beim Lizenziat,
-bzw. nach einem Zusatzstudium4, geprüften fakultätseigenen Fächer
-entnommen sein.
-Die Dissertation wird in der Regel durch ein Mitglied der Fakultät
-als Referenten begutachtet. Der Dekan ist befugt, auch ein Mitglied
-einer anderen Fakultät oder einen Privatdozenten mit der Begutachtung zu betrauen. Der Referent kann nach Absprache mit dem Kandidaten einen Korreferenten beiziehen, wobei dem Dekan ein Mitspracherecht zusteht.9
+###### § 1
 
-1
+Gemäss § 34 Abs. 4 Ziff. 5 des Gesetzes über die Universität Zürich vom 15. März 1998[^2] steht der Philosophischen Fakultät das Recht zu, die Würde einer Doktorin oder eines Doktors der Philosophie zu verleihen.
 
-415.453
+###### § 2
 
-Promotionsordnung der Philosophischen Fakultät I
+Die Philosophische Fakultät verleiht die Doktorwürde:
 
-§ 4. Während des Examenssemesters muss der Bewerber an der
-Universität Zürich immatrikuliert sein.2 Die Anmeldung zum Examen
-hat persönlich auf dem Dekanat der Fakultät zu erfolgen. Der Bewerber hat dabei vorzulegen:
-1. Das Zeugnis über die an der Philosophischen Fakultät I der Universität Zürich bestandene Lizenziatsprüfung bzw. die Bescheinigung der bestandenen Zusatzprüfung. Die Promotion kann in der
-Regel frühestens ein Jahr nach der Lizenziats- bzw. Zusatzprüfung
-erfolgen. Bei hervorragenden Leistungen kann ausnahmsweise
-eine Verkürzung dieser Frist zugestanden werden. Hierfür ist die
-Zustimmung von zwei Dritteln der anwesenden Fakultätsmitglieder erforderlich. Für die Promotion in einem Zusatzfach kann die
-Karenzfrist von einem Jahr nach der Zusatzprüfung verkürzt werden, wenn auf Grund der fachinternen Studienbestimmungen
-mehr als vier Semester für das Studium erforderlich waren.6 Ob
-und in welchem Masse an anderen Universitäten abgelegte Prüfungen an Stelle eines Zürcher Lizenziats angerechnet werden, entscheidet die Fakultät auf Gesuch hin in jedem einzelnen Fall. Sie
-setzt auch das Ausmass allfälliger Ergänzungsprüfungen fest. Der
-Bewerber hat sich mindestens für zwei Semester (einschliesslich
-des Examenssemesters) an der Universität Zürich zu immatrikulieren4;
-. . .5
-2. Die Bestätigung der Annahme der Dissertation und des Lebenslaufes durch den Referenten;
-3. Die schriftliche Erklärung, dass die Dissertation von ihm selbst
-ohne unerlaubte Beihilfe verfasst worden ist;
-4. . . .3
-5. . . .10
+- 1. nach vorangegangener Bewerbung auf Grund einer wissenschaftlichen Abhandlung (Dissertation) und einem Kolloquium;
+- 2. ohne vorangegangene Bewerbung von sich aus auf Grund hervorragender Verdienste um Wissenschaft, Kunst oder Bildung (Ehrenpromotion).
 
-II. Prüfung
-§ 5. Die Prüfung besteht aus einem halbstündigen Kolloquium
-aus dem Gebiet der Dissertation, das vom Referenten unter Mitteilung
-an das Dekanat anberaumt und abgenommen wird.
+# 1. Teil: Promotion infolge Bewerbung
 
-2
+## 1. Abschnitt: Vorbedingungen
 
-Promotionsordnung der Philosophischen Fakultät I
+###### § 3
 
-415.453
+<sup>1</sup> Voraussetzung für eine Promotion infolge Bewerbung ist das Vorliegen einer druckfertigen Dissertation, die einen Beitrag zur wissenschaftlichen Forschung darstellt.
 
-§ 6.9 Der Referent der Dissertation und – gegebenenfalls – der
-Korreferent verfassen vor der Abnahme des Kolloquiums je ein Gutachten, das eine Bewertung der Arbeit enthält. Beide einigen sich auf
-eine Laudatio, die im Gutachten des Referenten erscheinen soll. Bei
-Nichteinigung entscheidet die Fakultät, wobei sie auch ein Drittgutachten verlangen kann.
-§ 7.9 Für das Kolloquium ist ein Beisitzer zu bestimmen. Als Beisitzer wird nach Absprache zwischen dem Referenten und dem Kandidaten entweder der Korreferent oder ein Dozent bzw. ein promovierterAssistent aus dem gleichen oder einem möglichst benachbarten
-Fachgebiet beigezogen. Bei Nichteinigung entscheidet der Dekan. Der
-Beisitzer erhält vor dem Kolloquium Einsicht in das Gutachten und
-nimmt als Vertreter der Fakultät mit beratender Stimme am Kolloquium teil.
-§ 8. Das Ergebnis des Kolloquiums wird dem Gutachten über die
-Dissertation angefügt.
-§ 9.9 Auf Grund der Beurteilung der Dissertation und des Kolloquiums stellt der Referent der Fakultät den Antrag über das Prüfungsergebnis. Beurteilt ein Viertel der anwesenden Fakultätsmitglieder das
-Prüfungsergebnis negativ, so ist die Prüfung nicht bestanden.
-§ 10. Unmittelbar nach der Abstimmung teilt der Dekan dem
-Kandidaten das Ergebnis der Prüfung und das der Dissertation erteilte
-Prädikat mit. Hat der Bewerber die Prüfung bestanden, so wird ihm
-ein vorläufiger Ausweis ausgehändigt, der das Bestehen der Prüfung
-attestiert und das Prädikat für die Dissertation enthält, sowie gleichzeitig ein Vordruck für das Titelblatt der Dissertation.
-Der vorläufige Ausweis berechtigt nicht zur Führung des Doktortitels.
-§ 11. Hat der Bewerber die Prüfung nicht bestanden, so kann er
-sie nicht früher als drei Monate und in der Regel nicht später als ein
-Jahr nach dem ersten Examen wiederholen.
-§ 12. Die Prüfung kann höchstens einmal wiederholt werden.
+<sup>2</sup> Der Gegenstand der Dissertation kann jedem der beim Lizenziat bzw. nach einem Zusatzstudium geprüften fakultätseigenen Fächer entnommen sein. Über Ausnahmen entscheidet die Fakultät in jedem einzelnen Fall.
 
-3
+###### § 4
 
-415.453
+Die Anmeldung zur Promotion hat persönlich auf dem Dekanat der Fakultät zu erfolgen. Die Bewerberin oder der Bewerber hat dabei vorzulegen:
 
-Promotionsordnung der Philosophischen Fakultät I
+- 1. das Zeugnis über die an der Philosophischen Fakultät der Universität Zürich bestandene Lizenziatsprüfung gegebenenfalls mit dem Zeugnis der Zusatzprüfung gemäss § 3 Abs. 2 und gegebenenfalls mit einer Bestätigung über die Anerkennung fremder Studienleistungen gemäss § 5;
+- 2. die Bestätigung der Annahme der Dissertation durch beide Referentinnen oder Referenten;
+- 3. die schriftliche Erklärung, dass die Dissertation von ihr oder ihm selbst ohne unerlaubte Beihilfe verfasst worden ist;
+- 4. den Nachweis, dass sie oder er während der ganzen Doktorandenzeit, mindestens aber zwei Semester, immatrikuliert war;
+- 5. den Immatrikulationsausweis für das Semester der Anmeldung;
+- 6. die schriftliche Erklärung, dass die Dissertation noch an keiner anderen Fakultät eingereicht wurde;
+- 7. einen Lebenslauf.
 
-III. Dissertation
-§ 13. Nach bestandener Prüfung hat der Bewerber seine Abhandlung innerhalb zweier Jahre drucken zu lassen und der Zentralbibliothek 150 Exemplare abzuliefern (Ausnahme vgl. § 14 Abs. 2). Das
-Titelblatt ist nach Vorschrift auszuführen. Der Lebenslauf ist der
-Arbeit beizudrucken. Titelblatt und Lebenslauf sowie bei Teildrucken
-gemäss §14 Abs. l auch das Inhaltsverzeichnis der vollständigen Arbeit
-sind dem Dekanat vor dem Druck in je zwei Probeabzügen vorzulegen. Der endgültige Druck darf erst nach Genehmigung des Titelblattes durch das Dekanat erfolgen.7
-Abhandlungen, die als Sonderabzüge von Zeitschriften herauskommen, sollen als solche gekennzeichnet werden.
-Die Abhandlung ist in derjenigen Sprache zu drucken, in der sie
-zur Begutachtung vorgelegen hat.
-Der Referent hat sich zu überzeugen, ob allfällig verlangte formelle oder inhaltliche Änderungen angebracht sind. Ist dies nicht der
-Fall, so kann ein Neudruck gefordert werden.
-§ 14. Bei einer Abhandlung grösseren Umfanges kann ausnahmsweise die Fakultät den Druck eines in sich abgeschlossenen Teils oder
-einer vom Dissertationsreferenten genehmigten Zusammenfassung
-gestatten. Solche Teildrucke müssen mindestens 48 Druckseiten umfassen. Sie sollen den Lebenslauf, die Bibliographie und das Inhaltsverzeichnis der vollständigen Arbeit sowie eine Angabe über deren
-Aufbewahrungsort enthalten. Das bereinigte Original der vollständigen Arbeit ist in drei maschinenschriftlichen Exemplaren, zusammen
-mit den 150 Teildrucken, an die Zentralbibliothek abzuliefern. Eines
-davon erhält die Kanzlei der Universität für das Universitätsarchiv, ein
-weiteres die Schweizerische Landesbibliothek, das dritte verbleibt in
-den Beständen der Zentralbibliothek.7
-Erscheint die Dissertation in einer Schriftenreihe oder in einer
-wissenschaftlichen Zeitschrift oder im öffentlichen Buchhandel, so
-sind 30 Exemplare der Zentralbibliothek abzuliefern. Der Bewerber
-ist dann verpflichtet, die Publikation durch folgenden Vermerk als
-Abdruck der von der Philosophischen Fakultät I der Universität
-Zürich angenommenen Dissertation zu bezeichnen: «Die vorliegende
-Arbeit wurde von der Philosophischen Fakultät I der Universität
-Zürich im … semester 19.. auf Antrag von … als Dissertation angenommen.» Dieser Vermerk ist dem Dekanat vor dem Druck in je zwei
-Probeabzügen zur Genehmigung vorzulegen.7
+###### § 5
 
-4
+<sup>1</sup> Ob und in welchem Masse an anderen Universitäten abgelegte Prüfungen an Stelle eines Zürcher Lizenziats angerechnet werden, entscheidet die Fakultät auf Gesuch hin in jedem einzelnen Fall. Sie setzt auch das Ausmass allfälliger Ergänzungsprüfungen fest. Die Ergänzungsprüfung muss vor dem Kolloquium abgelegt werden.
 
-Promotionsordnung der Philosophischen Fakultät I
+<sup>2</sup> Die Bewerberin oder der Bewerber hat sich mindestens für zwei Semester (einschliesslich des Prüfungssemesters) an der Universität Zürich zu immatrikulieren.
 
-415.453
+###### § 6
 
-§ 15. Wenn nach Ablauf von zwei Jahren die Ablieferung der
-Druckexemplare nicht vorschriftsgemäss stattgefunden hat oder die
-Fakultät nicht auf schriftliches Ansuchen des Bewerbers eine Verlängerung der Frist bewilligt hat, so wird das ganze Examen hinfällig.
-§ 16. Von den eingereichten Exemplaren erhält jeder Referent
-zwei, der Rektor, jedes Mitglied des Erziehungsrats und der Hochschulkommission, das Archiv der Fakultät und des Senates sowie die
-betreffende Seminarbibliothek je eines. Mitglieder der Fakultät erhalten ein Exemplar auf Bestellung.
+<sup>1</sup> Die Promotion kann in der Regel frühestens ein Jahr nach der Lizenziats- bzw. Zusatzprüfung erfolgen.
 
-IV. Zeugnis und Diplom
-§ 17. Sobald die Exemplare vollzählig abgeliefert sind, macht der
-Dekan die Promotion im Schulblatt des Kantons Zürich bekannt; sie
-wird datiert vom Tage der Ablieferung der Pflichtexemplare.
-§ 18.7 Dem Kandidaten wird ein Zeugnis ausgehändigt, welches
-das Datum der Prüfung und den Titel der Dissertation enthält.
-§ 19. Das Zeugnis ist datiert vom Tage der Ablieferung der
-Pflichtexemplare. Es wird vom Rektor und vom Dekan der Fakultät
-unterzeichnet. Der Bewerber ist erst vom Zeitpunkt des Empfanges
-des Zeugnisses an berechtigt, den Doktortitel zu führen.
-§ 20. Auf ausdrücklichen Wunsch wird auf Kosten des Kandidaten ein in lateinischer oder deutscher Sprache abgefasstes Diplom
-ausgestellt.
+<sup>2</sup> Bei hervorragenden Leistungen kann ausnahmsweise eine Verkürzung dieser Frist zugestanden werden. Hierfür ist die Zustimmung von zwei Dritteln der anwesenden Fakultätsmitglieder erforderlich.
 
-V.10
-§ 21.10
+<sup>3</sup> Für die Promotion in einem Zusatzfach kann die Karenzfrist von einem Jahr nach der Zusatzprüfung verkürzt werden, wenn auf Grund der fachinternen Studienbestimmungen mehr als vier Semester für das Studium erforderlich waren.
 
-B. Promotion ohne vorangegangene Bewerbung (Ehrenpromotion)
-§ 22. Der Antrag auf Ehrenpromotion muss von einem Mitglied
-der Fakultät schriftlich beim Dekan gestellt und begründet werden.
+## 2. Abschnitt: Gutachten zur Dissertation
 
-5
+###### § 7
 
-415.453
+<sup>1</sup> Die Dissertation wird durch mindestens zwei Referentinnen oder Referenten begutachtet.
 
-Promotionsordnung der Philosophischen Fakultät I
+<sup>2</sup> Als Referentinnen oder Referenten können sowohl Professorinnen oder Professoren als auch Privatdozentinnen oder Privatdozenten beigezogen werden, wobei zumindest eine Referentin oder ein Referent der Fakultät angehören muss.
 
-§ 23. Der Dekan setzt die stimmberechtigten Mitglieder der Fakultät von dem Antrag in Kenntnis und lädt sie zu einer Sitzung ein, in
-der über die Promotion entschieden werden soll. Für diese Sitzung ist
-die Anwesenheit von mindestens zwei Dritteln der stimmberechtigten
-und zur Zeit der Abstimmung nicht beurlaubten Fakultätsmitglieder
-erforderlich. Die Entscheidung über den Antrag findet durch geheime
-Abstimmung statt. Die Promotion erfolgt, wenn wenigstens drei Viertel der anwesenden Mitglieder der Fakultät dem Antrag zustimmen
-und nicht mehr als ein Zehntel ihrer stimmberechtigten Mitglieder den
-Antrag ablehnen.8
-§ 24. Die Promotion wird im Schulblatt bekannt gemacht. Die
-Kosten des Diploms fallen zu Lasten der Staatskasse.
+<sup>3</sup> Die Dekanin oder der Dekan ist befugt, ein Mitglied einer anderen Fakultät oder eine Privatdozentin oder einen Privatdozenten mit der Begutachtung zu betrauen. Auch kann die Dekanin oder der Dekan eine Professorin oder einen Professor oder eine Privatdozentin oder einen Privatdozenten einer auswärtigen Universität zur Begutachtung beiziehen.
 
-Schluss- und Übergangsbestimmungen
-§ 25. Diese Promotionsordnung ersetzt diejenige vom 4. Februar
-1969 samt den seitherigen Änderungen. Sie tritt auf das Sommersemester 1974 in Kraft.
-Studenten, die ihr Studium an der Philosophischen Fakultät I der
-Universität Zürich zwischen dem l. April 1969 und diesem Zeitpunkt
-begonnen haben, können die Doktorprüfung noch nach der Promotionsordnung vom 4. Februar 1969 ablegen.
-Studenten, die ihr Studium an der Philosophischen Fakultät I der
-Universität Zürich vor dem l. April 1969 begonnen haben, können die
-Doktorprüfung ausserdem noch nach der Promotionsordnung vom
-24. Januar 1956 ohne obligatorische Lizenziatsprüfung ablegen. In
-diesem Falle werden im mündlichen und im schriftlichen Teil der
-Doktorprüfung die gleichen Anforderungen gestellt wie in den entsprechenden Teilen des Lizenziatsexamens.
+###### § 8
 
-1
+<sup>1</sup> Die Referentinnen und Referenten geben ihr Urteil über die Doktorarbeit in Form je eines schriftlichen Gutachtens ab.
 
-OS 56, 689. Vom Erziehungsrat erlassen.
-Fassung gemäss Beschluss des Erziehungsrates vom 21. Dezember 1973.
-3 Aufgehoben durch Beschluss des Erziehungsrates vom 23. April 1974.
-4 Fassung gemäss Beschluss des Erziehungsrates vom 24. Januar 1978.
-2
+<sup>2</sup> Sie einigen sich auf eine Würdigung (Laudatio) der Doktorarbeit, die in den Gutachten erscheinen soll.
 
-6
+<sup>3</sup> Kleinere inhaltliche oder formale Korrekturen werden den Doktorierenden mitgeteilt. Sie müssen vor der Drucklegung angebracht werden.
 
-Promotionsordnung der Philosophischen Fakultät I
+<sup>4</sup> Bei Uneinigkeit unter den Referentinnen oder Referenten entscheidet die Dekanin oder der Dekan.
 
-415.453
+<sup>5</sup> Die Mitglieder der Fakultät können die Gutachten vor der Beschlussfassung im Dekanat einsehen.
 
-5
+## 3. Abschnitt: Kolloquium
 
-Aufgehoben (in Absatz 2 enthalten) durch Beschluss des Erziehungsrates
-vom 24. Januar 1978.
-6 Fassung gemäss Beschluss des Erziehungsrates vom 13. April 1982.
-7 Fassung gemäss Beschluss des Erziehungsrates vom 4. Oktober 1983.
-8 Fassung gemäss Beschluss des Erziehungsrates vom 9. Februar 1988.
-9 Fassung gemäss Beschluss des Erziehungsrates vom 22. November 1994.
-In Kraft ab SS 1995.
-10 Aufgehoben durch URB vom 30. April 2001 (OS 56, 711). In Kraft seit
-Wintersemester 2001/2002.
+###### § 9
 
-7
+Die mündliche Prüfung besteht aus einem Kolloquium aus dem Gebiet der Dissertation, das von den Referentinnen oder den Referenten unter Mitteilung an das Dekanat anberaumt und durchgeführt wird. Die Dauer des Kolloquiums beträgt mindestens 30, höchstens 60 Minuten.
+
+###### § 10
+
+<sup>1</sup> Für das Kolloquium ist eine Beisitzerin oder ein Beisitzer zu bestimmen. Diese oder dieser führt das Protokoll.
+
+<sup>2</sup> Als Beisitzerin oder Beisitzer wird nach Absprache zwischen den Referentinnen oder Referenten und der Kandidatin oder dem Kandidaten entweder eine Dozentin oder ein Dozent bzw. eine promovierte Assistentin oder ein promovierter Assistent aus dem gleichen oder einem möglichst benachbarten Fachgebiet beigezogen.
+
+###### § 11
+
+<sup>1</sup> Die Referentinnen und Referenten bewerten das Kolloquium gemeinsam. Bei Uneinigkeit entscheidet die Dekanin oder der Dekan.
+
+<sup>2</sup> Das Ergebnis des Kolloquiums wird den Gutachten über die Dissertation angefügt.
+
+###### § 12
+
+<sup>1</sup> Hat die Bewerberin oder der Bewerber das Kolloquium nicht bestanden, so kann sie oder er dieses nicht früher als drei Monate und in der Regel nicht später als ein Jahr nach dem ersten Versuch wiederholen.
+
+<sup>2</sup> Das Kolloquium kann höchstens einmal wiederholt werden. Bei erneutem Nichtbestehen ist das Prüfungsverfahren endgültig gescheitert.
+
+## 4. Abschnitt: Promotion
+
+###### § 13
+
+Nach dem Kolloquium wird in einer abschliessenden Würdigung, die das Kolloquium einbezieht, ein Prädikat vergeben, das auf dem Doktordiplom erscheint. Dabei sind die folgenden lateinischen Prädikate zu verwenden: rite, cum laude, magna cum laude, insigni cum laude, summa cum laude, wobei rite die niedrigste, summa cum laude die höchste Wertung ist.
+
+###### § 14
+
+<sup>1</sup> Auf Grund der Beurteilung der Dissertation und des Kolloquiums stellen die Referentinnen oder die Referenten der Fakultät Antrag auf Anerkennung des Prüfungsergebnisses.
+
+<sup>2</sup> Beurteilt ein Viertel der anwesenden Fakultätsmitglieder das Prüfungsergebnis negativ, so ist die Prüfung nicht bestanden.
+
+###### § 15
+
+<sup>1</sup> Unmittelbar nach der Abstimmung teilt die Dekanin oder der Dekan der Kandidatin oder dem Kandidaten das Ergebnis der Prüfung mit.
+
+<sup>2</sup> Die Doktorierenden haben das Akteneinsichtsrecht.
+
+###### § 16
+
+<sup>1</sup> Hat die Bewerberin oder der Bewerber die Prüfung bestanden, so wird ihr oder ihm ein vorläufiger Ausweis ausgehändigt, der das Bestehen der Prüfung attestiert und das Prädikat enthält.
+
+<sup>2</sup> Der vorläufige Ausweis berechtigt nicht zur Führung des Doktortitels.
+
+## 5. Abschnitt: Publikation
+
+###### § 17
+
+<sup>1</sup> Nach bestandener Prüfung hat die Bewerberin oder der Bewerber die Abhandlung innerhalb dreier Jahre in gedruckter oder elektronischer Form zu veröffentlichen.
+
+<sup>2</sup> Bei einer Abhandlung grösseren Umfanges kann die Fakultät ausnahmsweise den Druck eines in sich abgeschlossenen Teils oder einer von den Referentinnen oder Referenten genehmigten Zusammenfassung gestatten.
+
+<sup>3</sup> Die Abhandlung ist in derjenigen Sprache zu drucken, in der sie zur Begutachtung vorgelegen hat.
+
+###### § 18
+
+Wenn nach Ablauf von drei Jahren die Ablieferung der Dissertation in gedruckter oder elektronischer Form nicht vorschriftsgemäss stattgefunden oder die Fakultät nicht auf schriftliches Ansuchen der Bewerberin oder des Bewerbers eine Verlängerung der Frist bewilligt hat, so wird das ganze Promotionsverfahren hinfällig.
+
+###### § 19
+
+<sup>1</sup> Das Titelblatt ist nach Vorschrift auszuführen.
+
+<sup>2</sup> Abhandlungen, die als Sonderabzüge von Zeitschriften herauskommen, sollen als solche gekennzeichnet werden.
+
+###### § 20
+
+<sup>1</sup> Der endgültige Druck darf erst nach Genehmigung des Titelblattes durch das Dekanat erfolgen.
+
+<sup>2</sup> Die Referentinnen oder Referenten haben zu überprüfen, ob allfällig verlangte formelle oder inhaltliche Änderungen angebracht sind. Ist dies nicht der Fall, so kann ein Neudruck gefordert werden.
+
+###### § 21
+
+Die Fakultät erlässt ein Reglement, das die Zahl der Pflichtexemplare, die elektronische und die Internetpublikation sowie die Modalitäten der Veröffentlichung und der Ablieferung regelt.
+
+## 6. Abschnitt: Diplom
+
+###### § 22
+
+Sobald die Exemplare vollzählig abgeliefert sind, macht die Dekanin oder der Dekan die Promotion im Schulblatt des Kantons Zürich bekannt. Sie wird datiert vom Tage der Genehmigung der Publikation durch das Dekanat.
+
+###### § 23
+
+Der Kandidatin oder dem Kandidaten wird ein Diplom ausgehändigt, welches den Titel der Dissertation, das Datum der Anerkennung des Prüfungsergebnisses und das Prädikat enthält.
+
+###### § 24
+
+<sup>1</sup> Das Diplom ist datiert vom Tage der Genehmigung der Publikation durch das Dekanat. Es wird von der Rektorin oder vom Rektor und von der Dekanin oder vom Dekan der Fakultät unterzeichnet.
+
+<sup>2</sup> Die Bewerberin oder der Bewerber ist erst vom Zeitpunkt des Empfanges des Diploms an berechtigt, den Doktortitel zu führen.
+
+###### § 25
+
+Auf ausdrücklichen Wunsch der Kandidatin oder des Kandidaten wird ein in lateinischer Sprache abgefasstes Diplom ausgestellt.
+
+# 2. Teil: Promotion ohne vorangegangene Bewerbung (Ehrenpromotion)
+
+###### § 26
+
+Der Antrag auf Ehrenpromotion muss von einem Mitglied der Fakultät schriftlich bei der Dekanin oder beim Dekan gestellt und begründet werden.
+
+###### § 27
+
+<sup>1</sup> Die Dekanin oder der Dekan setzt die stimmberechtigten Mitglieder der Fakultät vom Antrag in Kenntnis und lädt sie zu einer Sitzung ein, in der über die Promotion entschieden werden soll.
+
+<sup>2</sup> Für diese Sitzung ist die Anwesenheit von mindestens zwei Dritteln der stimmberechtigten und zur Zeit der Abstimmung nicht beurlaubten Fakultätsmitglieder erforderlich.
+
+<sup>3</sup> Die Entscheidung über den Antrag findet durch geheime Abstimmung statt. Die Promotion erfolgt, wenn wenigstens drei Viertel der anwesenden Mitglieder der Fakultät dem Antrag zustimmen und nicht mehr als ein Zehntel ihrer stimmberechtigten Mitglieder den Antrag ablehnen.
+
+###### § 28
+
+Die Promotion ist in geeigneter Weise zu veröffentlichen.
+
+# 3. Teil: Schluss- und Übergangsbestimmungen
+
+###### § 29
+
+Diese Promotionsordnung ersetzt diejenige vom 22. Mai 1973. Sie tritt auf den 1. Juli 2006 in Kraft.
+
+[^1]: OS 61, 184.
+[^2]: LS 415.11.
