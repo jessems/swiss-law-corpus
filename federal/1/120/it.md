@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
 title: "Legge federale del 21 marzo 1997 sulle misure per la salvaguardia della sicurezza interna (LMSI)"
 short: "LMSI"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20040401-it-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20060701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20060701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della sicurezza interna
 120
 
 (LMSI)
-del 21 marzo 1997 (Stato 22 luglio 2003)
+del 21 marzo 1997 (Stato 20 giugno 2006)
 
 L’Assemblea federale della Confederazione Svizzera,
 vista la competenza della Confederazione relativa alla salvaguardia della sicurezza
@@ -505,7 +505,7 @@ la comunicazione è indispensabile alla salvaguardia di interessi considerevoli 
 4 La comunicazione all’estero non può avvenire se la persona interessata dovesse, in
 
 ragione della trasmissione dei dati, essere esposta al pericolo di una doppia punizione o a pregiudizi gravi per la salute, la vita, o la libertà ai sensi della Convenzione
-europea dei diritti dell’uomo5.
+europea dei diritti dell’uomo del 4 novembre 19505.
 5 Se i dati personali sono richiesti nel quadro di una procedura, si applicano le dispo-
 
 sizioni determinanti in materia di assistenza giudiziaria.
@@ -520,43 +520,50 @@ Art. 18
 
 Diritto d’essere informati
 
-1 Chiunque può chiedere all’Incaricato federale della protezione dei dati di verificare
+1 Chiunque può chiedere all’Incaricato federale della protezione dei dati e della
 
-se nel sistema d’informazione dell’Ufficio federale vengono trattati, in conformità
-con la legge, dati che lo concernono. L’Incaricato federale della protezione dei dati
-comunica al richiedente, con una risposta standard, che in modo non conforme alla
-legge non è stato trattato alcun dato che lo concerne o che, nel caso di eventuali
-errori nel trattamento dei dati, ha indirizzato all’Ufficio federale una raccomandazione volta a correggerli.
+trasparenza di verificare se nel sistema d’informazione dell’Ufficio federale vengono
+trattati, in conformità con la legge, dati che lo concernono. L’Incaricato federale
+della protezione dei dati e della trasparenza comunica al richiedente, con una risposta standard, che in modo non conforme alla legge non è stato trattato alcun dato che
+lo concerne o che, nel caso di eventuali errori nel trattamento dei dati, ha indirizzato
+all’Ufficio federale una raccomandazione volta a correggerli.6
 2 Contro detta comunicazione non sono ammessi rimedi giuridici. La persona inte-
 
-ressata può chiedere che la Commissione federale della protezione dei dati esamini
-la comunicazione dell’Incaricato federale della protezione dei dati o l’esecuzione
-della raccomandazione da lui emanata. La Commissione federale della protezione
-dei dati comunica alla persona interessata, con una risposta standard, che l’esame ha
-avuto luogo conformemente al senso della richiesta.
-3 L’Incaricato federale della protezione dei dati, eccezionalmente e secondo i dispo-
+ressata può chiedere che la Commissione federale della protezione dei dati e della
+trasparenza esamini la comunicazione dell’Incaricato federale della protezione dei
+dati e della trasparenza o l’esecuzione della raccomandazione da lui emanata. La
+Commissione federale della protezione dei dati e della trasparenza comunica alla
+persona interessata, con una risposta standard, che l’esame ha avuto luogo conformemente al senso della richiesta.7
+3 L’Incaricato federale della protezione dei dati e della trasparenza, eccezionalmente
 
-sti della legge federale del 19 giugno 19926 sulla protezione dei dati, può informare
-il richiedente in modo adeguato, se ciò non pregiudica la sicurezza interna o esterna
-e se altrimenti il richiedente dovesse subire un danno rilevante e irreparabile.
-4 I Cantoni trasmettono all’Incaricato federale della protezione dei dati le richieste
+e secondo i disposti della legge federale del 19 giugno 19928 sulla protezione dei
+dati, può informare il richiedente in modo adeguato, se ciò non pregiudica la sicu-
 
-relative a documenti della Confederazione.
-5 Dopo la richiesta di informazioni, l’Ufficio federale esamina, indipendentemente
-
-dalle scadenze fissate a tale scopo, se le informazioni esistenti siano ancora necessarie. Tutti i dati del sistema d’informazione non più necessari sono cancellati.
 5
 6
+7
+8
 
 8
 
 RS 0.101
+Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.3).
+Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.3).
 RS 235.1
 
 Misure per la salvaguardia della sicurezza interna
 
 120
 
+rezza interna o esterna e se altrimenti il richiedente dovesse subire un danno rilevante e irreparabile.9
+4 I Cantoni trasmettono all’Incaricato federale della protezione dei dati e della tra-
+
+sparenza le richieste relative a documenti della Confederazione.10
+5 Dopo la richiesta di informazioni, l’Ufficio federale esamina, indipendentemente
+
+dalle scadenze fissate a tale scopo, se le informazioni esistenti siano ancora necessarie. Tutti i dati del sistema d’informazione non più necessari sono cancellati.
 5 Le persone registrate che hanno presentato una richiesta d’informazioni saranno
 
 informate non appena gli interessi connessi al mantenimento della sicurezza interna
@@ -602,6 +609,21 @@ delle persone interessate.
 
 che cooperano direttamente a compiti della Confederazione secondo la presente
 legge. Essi possono richiedere la collaborazione dell’Ufficio federale.
+
+9
+10
+
+Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.3).
+Nuovo testo giusta il n. 1 dell'all. alla LF del 17 dic. 2004 sulla trasparenza, in vigore dal
+1° lug. 2006 (RS 152.3).
+
+9
+
+120
+
+Sicurezza della Confederazione
+
 3 Il controllo di sicurezza è effettuato prima dell’elezione alla carica o funzione o
 
 dell’attribuzione del mandato. La persona sottoposta al controllo deve essere consenziente. In casi speciali il Consiglio federale può prevedere la ripetizione periodica
@@ -612,13 +634,6 @@ delle funzioni dell’esercito per i quali è necessario il controllo di sicurez
 Dipartimenti e il cancelliere della Confederazione possono in casi eccezionali fare
 controllare le persone il cui ufficio o la cui funzione non figurano ancora nella lista,
 ma che rispondono alle esigenze secondo il capoverso 1.
-
-9
-
-120
-
-Sicurezza della Confederazione
-
 Art. 20
 
 Contenuto del controllo di sicurezza
@@ -668,18 +683,9 @@ e della valutazione del rischio per la sicurezza. La persona controllata può, e
 dieci giorni, consultare i documenti del controllo e chiedere la rettificazione dei dati
 errati nonché, se si tratta di documenti della Confederazione, esigere la distruzione
 dei dati superati o l’apposizione di una nota di contestazione. Alla limitazione
-dell’informazione si applica l’articolo 9 della legge sulla protezione dei dati7.
-3 Se la dichiarazione di sicurezza non viene rilasciata o è vincolata a riserve, la per-
+dell’informazione si applica l’articolo 9 della legge sulla protezione dei dati11.
 
-sona interessata può ricorrere a un’istanza ricorsuale indipendente dall’amministrazione.
-4 Il servizio specializzato sottopone per scritto la valutazione del rischio per la sicu-
-
-rezza all’autorità competente in merito alla nomina o al conferimento della funzione.
-L’autorità non è vincolata dalla valutazione fornita dal servizio specializzato. Il
-Consiglio federale disciplina le competenze in merito ai controlli giusta l’articolo 19
-capoverso 1 lettera d.
-
-7
+11
 
 10
 
@@ -689,6 +695,15 @@ Misure per la salvaguardia della sicurezza interna
 
 120
 
+3 Se la dichiarazione di sicurezza non viene rilasciata o è vincolata a riserve, la per-
+
+sona interessata può ricorrere a un’istanza ricorsuale indipendente dall’amministrazione.
+4 Il servizio specializzato sottopone per scritto la valutazione del rischio per la sicu-
+
+rezza all’autorità competente in merito alla nomina o al conferimento della funzione.
+L’autorità non è vincolata dalla valutazione fornita dal servizio specializzato. Il
+Consiglio federale disciplina le competenze in merito ai controlli giusta l’articolo 19
+capoverso 1 lettera d.
 5 Il Consiglio federale disciplina i dettagli del controllo di sicurezza, segnatamente i
 
 diritti di consultazione delle persone interessate e dell’autorità di nomina nonché la
@@ -730,10 +745,22 @@ gli edifici e le manifestazioni per la cui protezione vengono impiegati altri
 servizi.
 
 2 Per tutti gli edifici in cui sono sistemate autorità federali, l’immediata polizia
-(art. 14 della legge federale del 26 marzo 19348 sulle garanzie politiche e di polizia
-in favore della Confederazione) è esercitata dai capi dei Dipartimenti, gruppi, uffici
-o altre autorità federali che vi sono sistemati. Essi prendono le misure di protezione
-adeguate, d’intesa con l’Ufficio federale.
+(art. 14 della LF del 26 mar. 193412 sulle garanzie politiche e di polizia in favore
+della Confederazione) è esercitata dai capi dei Dipartimenti, gruppi, uffici o altre
+autorità federali che vi sono sistemati. Essi prendono le misure di protezione adeguate, d’intesa con l’Ufficio federale.
+
+12
+
+[CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I
+414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1]. Vedi la LF del 13 dic. 2002 sul
+Parlamento (RS 171.10).
+
+11
+
+120
+
+Sicurezza della Confederazione
+
 3I
 
 Cantoni assicurano la protezione degli altri beni della Confederazione nella
@@ -748,17 +775,6 @@ o altre autorità federali che sono sistemati negli edifici interessati.
 
 secondo l’articolo 5 capoverso 1 lettera b, coordina le misure importanti e sostiene
 l’Ufficio federale nei suoi compiti.
-
-8
-
-RS 170.21
-
-11
-
-120
-
-Sicurezza della Confederazione
-
 Art. 24
 
 Esecuzione degli obblighi risultanti dal diritto
@@ -774,7 +790,7 @@ Art. 25
 Controllo parlamentare
 
 Il controllo parlamentare è assicurato dalla Delegazione delle Commissioni della
-gestione conformemente alla legge sui rapporti fra i Consigli9.
+gestione conformemente alla legge del 23 marzo 196213 sui rapporti fra i Consigli.
 Art. 26
 
 Controllo amministrativo
@@ -790,7 +806,20 @@ l’approvazione.
 3 Il Consiglio federale fissa le esigenze minime del controllo nei Cantoni. L’esecu-
 
 zione dei controlli spetta ai Cantoni.
+
+13
+
+12
+
+[CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273 all. n. I
+414 , 2003 2133 all. n.3. RU 2003 3543 all. n. I 1]. Vedi la LF del 13 dic. 2002 sul
+Parlamento (RS 171.10).
+
+Misure per la salvaguardia della sicurezza interna
+
 Art. 27
+
+120
 
 Rapporti
 
@@ -810,17 +839,6 @@ Prestazioni finanziarie ai Cantoni
 
 sensi della sezione 3. Il Consiglio federale fissa l’indennità forfettaria sulla base del
 numero di persone che svolgono essenzialmente compiti federali.
-
-9
-
-12
-
-RS 171.11
-
-Misure per la salvaguardia della sicurezza interna
-
-120
-
 2 La Confederazione accorda una equa indennità ai Cantoni che devono in ampia
 
 misura adempiere compiti di protezione ai sensi della sezione 5 o in caso di avvenimenti straordinari.
@@ -844,10 +862,21 @@ Art. 31
 
 Modifica del diritto vigente
 
-La legge federale del 19 giugno 199210 sulla protezione dei dati è modificata come
-segue:
+La legge federale del 19 giugno 199214 sulla protezione dei dati è modificata
+come segue:
 Art. 24
 Abrogato
+
+14
+
+RS 235.1
+
+13
+
+120
+
+Sicurezza della Confederazione
+
 Art. 32
 
 Referendum ed entrata in vigore
@@ -855,20 +884,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:11
+Data dell’entrata in vigore:15
 Sezione 4: 1o gennaio 1999
 Rimanenti disposizioni: 1o luglio 1998
 
-10
-11
-
-RS 235.1
-DCF del 15 giu. 1998 (RU 1998 1558)
-
-13
-
-120
+15
 
 14
 
-Sicurezza della Confederazione
+DCF del 15 giu. 1998 (RU 1998 1558)

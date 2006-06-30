@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
 title: "Bundesgesetz vom 21. März 1997 über Massnahmen zur Wahrung der inneren Sicherheit (BWIS)"
 short: "BWIS"
 lang: "de"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20040401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20040401-de-pdf-a.pdf"
+version: "2006-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20060701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1546_1546_1546-20060701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der inneren Sicherheit
 120
 
 (BWIS)
-vom 21. März 1997 (Stand am 22. Juli 2003)
+vom 21. März 1997 (Stand am 20. Juni 2006)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Zuständigkeit des Bundes zur Wahrung der inneren und äusseren
@@ -96,13 +96,10 @@ begründete Verdacht besteht, dass eine Organisation oder ihr angehörende Perso
 die Ausübung der politischen Rechte oder der Grundrechte als Vorwand nehmen,
 um terroristische, nachrichtendienstliche oder gewalttätig extremistische Tätigkeiten
 vorzubereiten oder durchzuführen.
-2 Werden
+2 Werden Informationen aufgrund von Absatz 1 beschafft und hat sich bei der beo-
 
-Informationen aufgrund von Absatz 1 beschafft und hat sich bei der
-beobachteten Tätigkeit der Verdacht auf strafbares Verhalten nicht bestätigt, so
-dürfen die Informationen nicht personenbezogen erschlossen werden. Bild- und
-Tonaufnahmen müssen spätestens nach 30 Tagen vernichtet werden.
-
+bachteten Tätigkeit der Verdacht auf strafbares Verhalten nicht bestätigt, so dürfen
+die Informationen nicht personenbezogen erschlossen werden. Bild- und Tonaufnahmen müssen spätestens nach 30 Tagen vernichtet werden.
 3 Das Stimm-, das Petitions- und das Statistikgeheimnis bleiben gewahrt.
 4 Die Sicherheitsorgane dürfen ferner im Hinblick auf Massnahmen zum Schutz von
 
@@ -132,8 +129,7 @@ a.
 
 2
 
-periodisch die Bedrohungslage beurteilt, die Informationsrechte und
--pflichten festlegt und die Aufträge gegebenenfalls anpasst;
+periodisch die Bedrohungslage beurteilt, die Informationsrechte und -pflichten festlegt und die Aufträge gegebenenfalls anpasst;
 
 Massnahmen zur Wahrung der inneren Sicherheit
 
@@ -386,8 +382,7 @@ mit einem elektronischen Informationssystem. Dieses steht nur den mit Aufgaben
 nach diesem Gesetz betrauten Personen des Bundesamtes, den anderen Polizei- und
 Strafverfolgungsbehörden des Bundes sowie den Sicherheitsorganen der Kantone
 über ein Abrufverfahren zur Verfügung. Der Bundesrat legt die Voraussetzungen für
-den Anschluss der kantonalen Sicherheitsorgane im einzelnen fest. Das Departement
-regelt die Zugriffsrechte.
+den Anschluss der kantonalen Sicherheitsorgane im Einzelnen fest. Das Departement regelt die Zugriffsrechte.
 4 Die
 
 Daten, die ausserhalb eines gerichtspolizeilichen Ermittlungsverfahrens
@@ -405,28 +400,26 @@ die Qualität und Relevanz der Daten bieten.
 Abschluss des Strafverfahrens darf das Bundesamt im Einzelfall, unter
 gleichzeitiger Benachrichtigung der zuständigen Strafbehörde, folgende Daten aus
 gerichtspolizeilichen Verfahren im Informationssystem personenbezogen weiterbearbeiten:
+a.
 
 6
-
-a.
 
 Daten über beschuldigte Personen, wenn Anhaltspunkte bestehen, dass sie
 über Gefährdungen der inneren und der äusseren Sicherheit Aufschluss
 geben können;
 
-b.
-
-Daten über nichtbeschuldigte Personen, wenn gesicherte Anhaltspunkte
-bestehen, dass sie mit Angehörigen einer terroristischen, Gewalt anwenden-
-
 Massnahmen zur Wahrung der inneren Sicherheit
 
 120
 
-den extremistischen oder nachrichtendienstlichen Organisation oder mit
+b.
+
+Daten über nichtbeschuldigte Personen, wenn gesicherte Anhaltspunkte
+bestehen, dass sie mit Angehörigen einer terroristischen, Gewalt anwendenden extremistischen oder nachrichtendienstlichen Organisation oder mit
 einer kriminellen Organisation im Sinne von Artikel 260ter Strafgesetzbuch3
 in Kontakt stehen, unabhängig davon, ob ihnen diese Zugehörigkeit bekannt
 ist. Für Daten aus amtlichen Überwachungen des Post- und Fernmeldeverkehrs oder aus dem Einsatz technischer Überwachungsgeräte geht Artikel 66 Absatz 1ter der Bundesstrafrechtspflege4 vor;
+
 c.
 
 Daten, die für betroffene Personen erkennbar erhoben worden sind.
@@ -459,6 +452,9 @@ Erkenntnisse andern Behörden zur Strafverfolgung oder zur Bekämpfung des organ
 gestellt.
 2 Eine Bekanntgabe von Personendaten an Privatpersonen ist nur zulässig, wenn:
 
+3
+4
+
 a.
 
 die Bekanntgabe zweifelsfrei im Interesse der betroffenen Person liegt und
@@ -472,15 +468,6 @@ c.
 
 die Bekanntgabe notwendig ist, um ein Auskunftsgesuch zu begründen.
 
-3 Das Bundesamt kann im Einzelfall Personendaten an Sicherheitsorgane von Staa-
-
-ten weitergeben, mit denen die Schweiz diplomatische Beziehungen pflegt, wenn ein
-Gesetz oder eine genehmigte zwischenstaatliche Vereinbarung es vorsieht oder
-wenn:
-
-3
-4
-
 SR 311.0
 SR 312.0
 
@@ -490,9 +477,14 @@ SR 312.0
 
 Sicherheit der Eidgenossenschaft
 
+3 Das Bundesamt kann im Einzelfall Personendaten an Sicherheitsorgane von Staaten weitergeben, mit denen die Schweiz diplomatische Beziehungen pflegt, wenn ein
+Gesetz oder eine genehmigte zwischenstaatliche Vereinbarung es vorsieht oder
+wenn:
+
 a.
 
-die Information benötigt wird, um ein auch in der Schweiz strafbares Vebrechen oder Vergehen zu verhindern oder aufzuklären;
+die Information benötigt wird, um ein auch in der Schweiz strafbares
+Verbrechen oder Vergehen zu verhindern oder aufzuklären;
 
 b.
 
@@ -512,7 +504,8 @@ Empfängerstaates unerlässlich ist.
 4 Die Weitergabe ins Ausland muss unterbleiben, wenn die betroffene Person durch
 
 die Datenübermittlung der Gefahr einer Doppelbestrafung oder ernsthafter Nachteile
-für Leib, Leben oder Freiheit im Sinne der Europäischen Menschenrechtskonvention5 ausgesetzt werden könnte.
+für Leib, Leben oder Freiheit im Sinne der Europäischen Menschenrechtskonvention
+vom 4. November 19505 ausgesetzt werden könnte.
 5 Werden die Personendaten in einem Verfahren benötigt, so gelten die massgeben-
 
 den Bestimmungen über die Rechtshilfe.
@@ -527,43 +520,41 @@ Art. 18
 
 Auskunftsrecht
 
-1 Jede Person kann beim Eidgenössischen Datenschutzbeauftragten verlangen, dass
+1 Jede Person kann beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauf-
 
-er prüfe, ob im Informationssystem des Bundesamtes rechtmässig Daten über sie
-bearbeitet werden. Der Datenschutzbeauftragte teilt der gesuchstellenden Person in
-einer stets gleichlautenden Antwort mit, dass in bezug auf sie entweder keine Daten
-unrechtmässig bearbeitet würden oder dass er bei Vorhandensein allfälliger Fehler in
-der Datenbearbeitung eine Empfehlung zu deren Behebung an das Bundesamt
-gerichtet habe.
+tragten verlangen, dass er prüfe, ob im Informationssystem des Bundesamtes rechtmässig Daten über sie bearbeitet werden. Der Datenschutz- und Öffentlichkeitsbeauftragte teilt der gesuchstellenden Person in einer stets gleichlautenden Antwort
+mit, dass in Bezug auf sie entweder keine Daten unrechtmässig bearbeitet würden
+oder dass er bei Vorhandensein allfälliger Fehler in der Datenbearbeitung eine
+Empfehlung zu deren Behebung an das Bundesamt gerichtet habe.6
 2 Ein Rechtsmittel gegen diese Mitteilung ist ausgeschlossen. Die betroffene Person
 
-kann von der Eidgenössischen Datenschutzkommission verlangen, dass diese die
-Mitteilung des Eidgenössischen Datenschutzbeauftragten oder den Vollzug der von
-ihm abgegebenen Empfehlung überprüfe. Die Datenschutzkommission teilt ihr in
-einer stets gleichlautenden Antwort mit, dass die Prüfung im begehrten Sinne durchgeführt wurde.
-3 Der
-
-Eidgenössische Datenschutzbeauftragte kann ausnahmsweise nach den
-Bestimmungen des Bundesgesetzes vom 19. Juni 19926 über den Datenschutz
-(DSG) der gesuchstellenden Person in angemessener Weise Auskunft erteilen, wenn
-damit keine Gefährdung der inneren oder der äusseren Sicherheit verbunden ist und
-wenn der gesuchstellenden Person sonst ein erheblicher, nicht wiedergutzumachender Schaden erwächst.
-
+kann von der Eidgenössischen Datenschutz- und Öffentlichkeitskommission verlangen, dass diese die Mitteilung des Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten oder den Vollzug der von ihm abgegebenen Empfehlung überprüfe. Die Datenschutz- und Öffentlichkeitskommission teilt ihr in einer stets gleichlautenden Antwort mit, dass die Prüfung im begehrten Sinne durchgeführt wurde.7
 5
 6
+7
 
 8
 
 SR 0.101
-SR 235.1
+Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
 
 Massnahmen zur Wahrung der inneren Sicherheit
 
 120
 
+3 Der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte kann ausnahms-
+
+weise nach den Bestimmungen des Bundesgesetzes vom 19. Juni 19928 über den
+Datenschutz (DSG) der gesuchstellenden Person in angemessener Weise Auskunft
+erteilen, wenn damit keine Gefährdung der inneren oder der äusseren Sicherheit
+verbunden ist und wenn der gesuchstellenden Person sonst ein erheblicher, nicht
+wiedergutzumachender Schaden erwächst.9
 4 Die Kantone überweisen Gesuche, die sich auf Akten des Bundes beziehen, an den
 
-Eidgenössischen Datenschutzbeauftragten.
+Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten.10
 5 Im Anschluss an das Auskunftsgesuch überprüft das Bundesamt unabhängig von
 
 den festgelegten Laufzeiten, ob die vorhandenen Daten noch benötigt werden. Alle
@@ -583,9 +574,14 @@ Personenkreis
 
 Angehörige der Armee und Dritte, die an klassifizierten Projekten im Bereich der
 inneren oder der äusseren Sicherheit mitwirken, wenn sie bei ihrer Tätigkeit:
+
+8
+9
+10
+
 a.
 
-regelmässigen und weitreichenden Einblick in die Regierungstätigkeit oder
+regelmässigen und weit reichenden Einblick in die Regierungstätigkeit oder
 in wichtige sicherheitspolitische Geschäfte haben und darauf Einfluss nehmen können;
 
 b.
@@ -607,6 +603,18 @@ regelmässig Zugang zu besonders schützenswerten Personendaten haben,
 deren Offenbarung die Persönlichkeitsrechte der Betroffenen schwerwiegend
 beeinträchtigen könnte.
 
+SR 235.1
+Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+Fassung gemäss Anhang Ziff. 1 des Öffentlichkeitsgesetzes vom 17. Dezember 2004,
+in Kraft seit 1. Juli 2006 (SR 152.3).
+
+9
+
+120
+
+Sicherheit der Eidgenossenschaft
+
 2 Die Kantone können für ihre Bediensteten, die unmittelbar bei Aufgaben des Bun-
 
 des nach diesem Gesetz mitwirken, ebenfalls eine Sicherheitsprüfung durchführen.
@@ -619,15 +627,7 @@ Wiederholung vorsehen.
 4 Der Bundesrat erlässt eine Liste der Ämter in der Bundesverwaltung und der
 
 Funktionen der Armee, für die eine Sicherheitsprüfung durchgeführt werden muss.
-Die Departementsvorsteher und der Bundeskanzler können in Ausnahmefällen Per-
-
-9
-
-120
-
-Sicherheit der Eidgenossenschaft
-
-sonen prüfen lassen, deren Amt oder Funktion noch nicht in der Liste aufgenommen
+Die Departementsvorsteher und der Bundeskanzler können in Ausnahmefällen Personen prüfen lassen, deren Amt oder Funktion noch nicht in der Liste aufgenommen
 ist, jedoch die Voraussetzungen nach Absatz 1 erfüllt.
 Art. 20
 
@@ -682,8 +682,16 @@ Zusammenarbeit mit dem Bundesamt durchführt.
 
 Beurteilung des Sicherheitsrisikos mit. Diese kann innert zehn Tagen Einsicht in die
 Prüfungsunterlagen nehmen und die Berichtigung falscher Daten verlangen sowie
-bei Akten des Bundes die Entfernung überholter Daten verlangen oder einen Bestreitungsvermerk anbringen lassen. Für die Einschränkung der Auskunft gilt Artikel 9
-DSG7.
+bei Akten des Bundes die Entfernung überholter Daten verlangen oder einen Bestrei-
+
+10
+
+Massnahmen zur Wahrung der inneren Sicherheit
+
+120
+
+tungsvermerk anbringen lassen. Für die Einschränkung der Auskunft gilt Artikel 9
+DSG11.
 3 Wird die Sicherheitserklärung nicht erteilt oder mit Vorbehalten versehen, so kann
 
 die betroffene Person Beschwerde bei einer verwaltungsunabhängigen Beschwerdeinstanz führen.
@@ -692,16 +700,6 @@ die betroffene Person Beschwerde bei einer verwaltungsunabhängigen Beschwerdein
 Behörde, die für die Wahl oder die Übertragung der Funktion zuständig ist. Die
 Behörde ist an die Beurteilung der Fachstelle nicht gebunden. Der Bundesrat regelt
 die Zuständigkeiten bei den Sicherheitsprüfungen nach Artikel 19 Absatz 1 Buchstabe d.
-7
-
-10
-
-SR 235.1
-
-Massnahmen zur Wahrung der inneren Sicherheit
-
-120
-
 5 Der Bundesrat regelt die Einzelheiten der Sicherheitsprüfung, insbesondere die
 
 Einsichtsrechte der Betroffenen und der ernennenden Behörde, sowie Aufbewahrung, weitere Verwendung und Löschung der Daten. Er ernennt die Beschwerdeinstanz und regelt deren Verfahren.
@@ -741,8 +739,22 @@ die Gebäude und Anlässe, bei denen andere Schutzdienste eingesetzt werden.
 
 2 Für alle Gebäude, in denen Bundesbehörden untergebracht sind, wird das Haus-
 
-recht (Art. 14 des BG vom 26. März 19348 über die politischen und polizeilichen
-Garantien zugunsten der Eidgenossenschaft, GarG) von den Vorstehern der untergebrachten Departemente, Gruppen, Ämter oder andern Bundesbehörden ausgeübt.
+recht (Art. 14 des BG vom 26. März 193412 über die politischen und polizeilichen
+Garantien zugunsten der Eidgenossenschaft, GarG) von den Vorstehern der unter11
+12
+
+SR 235.1
+[BS 1 152; AS 1962 773 Art. 60 Abs. 2, 1977 2249 Ziff. I 121, 1987 226, 2000 273
+Anhang Ziff. 1 414, 2003 2133 Anhang Ziff. 3. AS 2003 3543 Anhang Ziff. I 1].
+Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
+
+11
+
+120
+
+Sicherheit der Eidgenossenschaft
+
+gebrachten Departemente, Gruppen, Ämter oder andern Bundesbehörden ausgeübt.
 Sie treffen die geeigneten Schutzmassnahmen in Absprache mit dem Bundesamt.
 3 Die Kantone gewährleisten den Schutz des übrigen Eigentums des Bundes nach
 
@@ -755,17 +767,6 @@ die baulichen und technischen Schutzmassnahmen fest.
 
 Artikel 5 Absatz 1 Buchstabe b entwirft, wichtige Massnahmen koordiniert und das
 Bundesamt bei seinen Aufgaben unterstützt.
-
-8
-
-SR 170.21
-
-11
-
-120
-
-Sicherheit der Eidgenossenschaft
-
 Art. 24
 
 Erfüllung der völkerrechtlichen Schutzpflichten
@@ -783,7 +784,7 @@ Art. 25
 Parlamentarische Kontrolle
 
 Die parlamentarische Kontrolle wird von der Geschäftsprüfungsdelegation nach
-Massgabe des Geschäftsverkehrsgesetzes9 wahrgenommen.
+Massgabe des Geschäftsverkehrsgesetzes vom 23. März 196213 wahrgenommen.
 Art. 26
 
 Verwaltungskontrolle
@@ -802,7 +803,18 @@ vollzogen werden.
 3 Der Bundesrat legt die Mindestanforderungen an die Kontrolle in den Kantonen
 
 fest. Die Durchführung der Kontrollen ist Sache der Kantone.
+
+13
+
+12
+
+SR 171.11. Siehe heute das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
+
+Massnahmen zur Wahrung der inneren Sicherheit
+
 Art. 27
+
+120
 
 Berichterstattung
 
@@ -826,17 +838,6 @@ Finanzielle Leistungen an die Kantone
 
 erbrachten Leistungen ab. Der Bundesrat legt die Abgeltung aufgrund der Zahl der
 überwiegend für die Bundesaufgaben tätigen Personen pauschal fest.
-
-9
-
-12
-
-SR 171.11
-
-Massnahmen zur Wahrung der inneren Sicherheit
-
-120
-
 2 Der Bund leistet an Kantone, die in grossem Ausmass Schutzaufgaben nach dem
 
 fünften Abschnitt erfüllen müssen, sowie bei ausserordentlichen Ereignissen eine
@@ -861,9 +862,21 @@ Art. 31
 
 Änderung bisherigen Rechts
 
-Das Bundesgesetz vom 19. Juni 199210 über den Datenschutz wird wie folgt geändert:
+Das Bundesgesetz vom 19. Juni 199214 über den Datenschutz
+wird wie folgt geändert:
 Art. 24
 Aufgehoben
+
+14
+
+SR 235.1
+
+13
+
+120
+
+Sicherheit der Eidgenossenschaft
+
 Art. 32
 
 Referendum und Inkrafttreten
@@ -871,20 +884,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:11
+Datum des Inkrafttretens:15
 4. Abschnitt: 1. Januar 1999
 alle übrigen Bestimmungen: 1. Juli 1998
 
-10
-11
-
-SR 235.1
-BRB vom 15. Juni 1998 (AS 1998 1558)
-
-13
-
-120
+15
 
 14
 
-Sicherheit der Eidgenossenschaft
+BRB vom 15. Juni 1998 (AS 1998 1558)
