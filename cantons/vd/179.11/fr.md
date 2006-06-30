@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "179.11"
 title: "LOI sur la profession d'agent d'affaires breveté"
 lang: "fr"
-version: "2002-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b6417f14-5e4d-4790-bf78-8d39c8557a4e/html"
+version: "2006-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e5d994de-e12b-4ec3-834d-a833a1639f93/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20780"
 format: "portal-html"
 ---
@@ -365,7 +365,7 @@ décrète
 
 ###### Art. 54[^49]
 
-<sup>1</sup> La Chambre des agents d'affaires brevetés est composée d'un juge du Tribunal cantonal, président, d'un avocat choisi parmi les membres de l'Ordre des avocats vaudois et de trois agents d'affaires brevetés, tous désignés par le Tribunal cantonal pour une période de quatre ans. Le Tribunal cantonal désigne aussi pour la même période comme suppléants, un juge cantonal, un avocat faisant partie de l'Ordre des avocats vaudois et deux agents d'affaires brevetés.
+<sup>1</sup> La Chambre des agents d'affaires brevetés est composée d'un juge du Tribunal cantonal, président, d'un avocat choisi parmi les membres de l'Ordre des avocats vaudois et de trois agents d'affaires brevetés, tous désignés par le Tribunal cantonal pour une période de cinq ans. Le Tribunal cantonal désigne aussi pour la même période comme suppléants, un juge cantonal, un avocat faisant partie de l'Ordre des avocats vaudois et deux agents d'affaires brevetés.
 
 <sup>2</sup> Les membres de la Chambre et leurs suppléants sont rééligibles.
 
@@ -399,7 +399,7 @@ décrète
 
 ###### Art. 60[^54]
 
-<sup>1</sup> La Chambre des agents d'affaires brevetés procède à des inspections périodiques de tous les bureaux, portant notamment sur l'ensemble de la situation financière de l'agent d'affaire breveté. Tout bureau est inspecté au cours d'une période de quatre ans.
+<sup>1</sup> La Chambre des agents d'affaires brevetés procède à des inspections périodiques de tous les bureaux, portant notamment sur l'ensemble de la situation financière de l'agent d'affaire breveté. Tout bureau est inspecté au cours d'une période de cinq ans.
 
 <sup>2</sup> Elle procède en outre à toute inspection extraordinaire que les circonstances peuvent exiger. Les frais de ces inspections extraordinaires peuvent être mis à la charge de l'agent d'affaires breveté qui les a provoqués.
 
