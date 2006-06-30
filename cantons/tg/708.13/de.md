@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "708.13"
 title: "Verordnung des Regierungsrates über die Beiträge an den Brandschutz und die Feuerwehren"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/88836/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/88842/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17965"
 format: "pdf"
 ---
@@ -29,8 +29,10 @@ Beiträge befindet das Departement für Justiz und Sicherheit.
 Zuständigkeit
 
 § 3
-1 Die Gebäudeversicherung trägt die Kosten für die kantonalen Feuerschutzbeiträge und das Feuerschutzamt.
-2 Ihr stehen folgende Einnahmen zu:
+1
+Die Gebäudeversicherung trägt die Kosten für die kantonalen Feuerschutzbeiträge und das Feuerschutzamt.
+2
+Ihr stehen folgende Einnahmen zu:
 1. Beiträge der Sachversicherer;
 2. Beiträge des Bundes für Schadenwehren;
 3. sonstige zweckgebundene Zuwendungen.
@@ -39,24 +41,21 @@ Finanzierung
 
 II. Beiträge
 § 4
-1 Beitragsgesuche sind vor Auftragserteilung dem Feuerschutzamt einzureichen.
-2 Ohne Zusicherung besteht kein Anspruch auf Beiträge.
-§ 5
-Beiträge können zugesichert werden, wenn Anlagen, Einrichtungen oder
-Geräte dem bedarfsgerechten Feuerschutz von Personen und Gebäuden
-dienen und in technischer Hinsicht den Vorschriften und den Richtlinien
-des Feuerschutzamtes entsprechen.
+1
+Beitragsgesuche sind vor Auftragserteilung dem Feuerschutzamt einzureichen.
+2
+Ohne Zusicherung besteht kein Anspruch auf Beiträge.
 
-1/2003
+2/2006
 
 Gesuch,
 Zusicherung
 
-Beitragsvoraussetzungen
-
 1
 
 708.13
+
+Beitragsvoraussetzungen
 
 Beitragsberechtigung
 
@@ -69,55 +68,64 @@ Verfall
 Auflagen,
 Kontrolle
 
-Beiträge an den Brandschutz und die Feuerwehren – RRV
+2
 
+Beiträge an den Brandschutz und die Feuerwehren - RRV
+
+§ 5
+Beiträge können zugesichert werden, wenn Anlagen, Einrichtungen oder
+Geräte dem bedarfsgerechten Feuerschutz von Personen und Gebäuden
+dienen und in technischer Hinsicht den Vorschriften und den Richtlinien
+des Feuerschutzamtes entsprechen.
 § 6
-1 Beitragsberechtigt sind die reinen Nettokosten unter Berücksichtigung
+Beitragsberechtigt sind die reinen Nettokosten unter Berücksichtigung
 insbesondere von Verkaufserlösen und Beiträgen Dritter.
-2 Nicht beitragsberechtigt sind:
+2
+Nicht beitragsberechtigt sind:
 1. vorgeschriebene Brandschutzanlagen und -einrichtungen;
 2. Landkäufe und Umgebungsarbeiten;
 3. Anschaffungen gebrauchter Gegenstände, soweit sie nicht neuwertig
 oder vom Feuerschutzamt bereits subventioniert worden sind;
 4. Anschaffungen, die auch anderen Zwecken dienen.
+1
+
 § 7
 Die Beiträge haben in einem angemessenen Verhältnis zur Verbesserung
 des Schutzwertes zu stehen.
 § 8
-1 Die Beitragsauszahlung erfolgt nach Vorlage der Originalrechnungen
+1
+Die Beitragsauszahlung erfolgt nach Vorlage der Originalrechnungen
 und nach Abnahme durch das Feuerschutzamt.
-2 Bei zugesicherten Beiträgen von über 1 Million Franken sind Teilzahlungen möglich.
+2
+Bei zugesicherten Beiträgen von über 1 Million Franken sind Teilzahlungen möglich.
 § 9
 Zusicherungen verfallen in der Regel nach Ablauf von zwei Jahren.
 § 10
-1 Mit der Annahme des Beitrags verpflichtet sich der Empfänger oder die
+1
+Mit der Annahme des Beitrags verpflichtet sich der Empfänger oder die
 Empfängerin, Anlagen, Einrichtungen und Geräte einwandfrei zu unterhalten und dauernd betriebsbereit zu halten.
-2 Das Feuerschutzamt kann Bauten oder Anschaffungen jederzeit kontrollieren.
+2
+Das Feuerschutzamt kann Bauten oder Anschaffungen jederzeit kontrollieren.
 
-Rückforderung
+2/2006
+
+Beiträge an den Brandschutz und die Feuerwehren - RRV
 
 § 11
-Beiträge können zurückgefordert werden, insbesondere wenn die Bedingungen der §§ 5 und 6 nicht mehr erfüllt sind oder umgangen wurden
-oder wenn eine Veräusserung vor Ablauf der Amortisationszeit erfolgt.
-
-Ersatzbeschaffung
-
+Beiträge können zurückgefordert werden, insbesondere wenn die Bedingungen der §§ 5 und 6 nicht mehr erfüllt sind oder umgangen wurden oder
+wenn eine Veräusserung vor Ablauf der Amortisationszeit erfolgt.
 § 12
 Bei Ersatzbeschaffungen vor Ablauf der Amortisationszeit können die
 Beiträge anteilsmässig gekürzt werden.
-
-2
-
-1/2003
-
-Beiträge an den Brandschutz und die Feuerwehren – RRV
-
 § 13
-1 Das Departement kann für Einzelprojekte von kantonaler oder regionaler
+1
+Das Departement kann für Einzelprojekte von kantonaler oder regionaler
 Bedeutung Zuschläge zu den Beitragssätzen bis höchstens zur Hälfte des
 Beschaffungswertes gewähren.
-2 Zuschläge zu den Beitragssätzen für die gezielte Förderung von Beschaffungsprogrammen sind zu befristen.
-3 Bestehen kantonale oder regionale Projekte, können Beiträge an Einzelprojekte verweigert werden.
+2
+Zuschläge zu den Beitragssätzen für die gezielte Förderung von Beschaffungsprogrammen sind zu befristen.
+3
+Bestehen kantonale oder regionale Projekte, können Beiträge an Einzelprojekte verweigert werden.
 § 14
 An Schutzanlagen von Gebäuden werden folgende Beiträge ausgerichtet:
 1. für Brandmauern, Blitzschutzanlagen landwirtschaftlicher
@@ -130,31 +138,22 @@ Gebäude, Überspannungsschutz im NiederspannungsFreileitungsnetz
 gebäudegefährdenden Brand eingesetzt wurden
 50 %.
 § 15
-1 An Löschwasserversorgungen und Reservoire werden folgende Beiträge
+An Löschwasserversorgungen und Reservoire werden folgende Beiträge
 ausgerichtet:
 1. für Überflurhydranten, automatische LöschreserveAuslösung, Leitungen, die mehrheitlich dem Brandschutz
 dienen, Ersatz von Unterflurhydranten, Pumpwerke von
 Gemeinschaftsanlagen, gedeckte Wasserbehälter,
 Feuerweiher und ausgebaute Stauvorrichtungen
 30 %;
-2. für Leitungen, die zur Hälfte dem Brandschutz dienen,
-Reservoire und Fernsteuerungen, übrige Pumpwerke
-20 %;
-3. für mehrheitlich der Brauchwasserversorgung dienende
-Leitungen, mindestens 15 Minutenliter fördernde
-Quellwasserfassungen
-10 %;
-2 Keine Beiträge werden geleistet für Unterflurhydranten, Wasseraufbereitungen, Wasseruntersuchungen, Wassermesser, Hausanschlüsse und
-Einkaufssummen.
-§ 16
-1 Der Beitrag an den baulichen Aufwand für Feuerwehrdepots der
-Gemeinde beträgt 20 %.
-2 Ist das Feuerwehrdepot Bestandteil eines grösseren Gebäudes, ist der
-Feuerwehranteil beitragsberechtigt.
+1
 
-1/2003
+2/2006
 
 708.13
+
+Rückforderung
+
+Ersatzbeschaffung
 
 Besondere Fälle
 
@@ -163,18 +162,26 @@ Brandschutz
 
 Löschwasserversorgung
 
-Bauten
-
 3
 
 708.13
 
-Beiträge an den Brandschutz und die Feuerwehren – RRV
+Beiträge an den Brandschutz und die Feuerwehren - RRV
 
-Das Departement kann einen Höchstpreis je subventionsberechtigten
-Kubikmeter festlegen.
+2.
 
-3
+für Leitungen, die zur Hälfte dem Brandschutz dienen,
+Reservoire und Fernsteuerungen, übrige Pumpwerke
+20 %;
+3. für mehrheitlich der Brauchwasserversorgung dienende
+Leitungen, mindestens 15 Minutenliter fördernde
+Quellwasserfassungen
+10 %.
+2
+Keine Beiträge werden geleistet für Unterflurhydranten, Wasseraufbereitungen, Wasseruntersuchungen, Wassermesser, Hausanschlüsse und
+Einkaufssummen.
+
+Bauten
 
 Alarmeinrichtungen
 
@@ -182,23 +189,43 @@ Ausbildung
 
 Versicherung
 
-Feuerwehrmaterial
+4
 
+§ 16
+1
+Der Beitrag an den baulichen Aufwand für Feuerwehrdepots der
+Gemeinde beträgt 20 %.
+2
+Ist das Feuerwehrdepot Bestandteil eines grösseren Gebäudes, ist der
+Feuerwehranteil beitragsberechtigt.
+3
+Das Departement kann einen Höchstpreis je subventionsberechtigten
+Kubikmeter festlegen.
 § 17
-1 Die Gebäudeversicherung trägt die Kosten der Investitionen für die
+1
+Die Gebäudeversicherung trägt die Kosten der Investitionen für die
 kantonale Alarmstelle von Feuerwehr und Polizei. Freie Kapazitäten
 können auch anderen Amtsstellen zur Verfügung gestellt werden.
-2 Die Gemeinden tragen die Kosten für Mutationen und wiederkehrende
+2
+Die Gemeinden tragen die Kosten für Mutationen und wiederkehrende
 Gebühren.
-3 Die Kantonspolizei bedient die Anlage.
+3
+Die Kantonspolizei bedient die Anlage.
 § 18
-1 Das Feuerschutzamt übernimmt für die vom Departement genehmigten
+1
+Das Feuerschutzamt übernimmt für die vom Departement genehmigten
 Feuerwehrkurse die Kosten von Schulung, Verwaltung, Versicherung und
 Mittagessen der Kursteilnehmer und Kursteilnehmerinnen.
-2 Die Gemeinde oder der Betrieb übernimmt die Ausrichtung von Taggeldern und Reisespesen an Kursteilnehmer und Kursteilnehmerinnen.
+2
+Die Gemeinde oder der Betrieb übernimmt die Ausrichtung von Taggeldern und Reisespesen an Kursteilnehmer und Kursteilnehmerinnen.
 § 19
 Das Feuerschutzamt übernimmt die Hälfte der Versicherungsprämien für
 die Hilfskasse des Schweizerischen Feuerwehrverbandes.
+
+2/2006
+
+Beiträge an den Brandschutz und die Feuerwehren - RRV
+
 § 20
 1)1 An die Investitionskosten für Fahrzeuge, Motorspritzen, Zapfwellenpumpen, mobile Funk- und Alarmeinrichtungen, Atemschutzgeräte und an
 die Beschaffung von Brandschutzausrüstungen oder Einzelgeräten über
@@ -207,31 +234,24 @@ Fr. 5000.– werden auf Gesuch hin folgende Beiträge gewährt:
 30 %;
 2. für den Stützpunkteinsatz
 50 %.
-2 Das Departement kann Höchstwerte für die subventionsberechtigten
+2
+Das Departement kann Höchstwerte für die subventionsberechtigten
 Beschaffungskosten festlegen.
-1)3 Für das übrige Feuerwehrmaterial erhalten die Gemeinden eine Pauschale. Diese besteht:
+2)3 Für das übrige Feuerwehrmaterial erhalten die Feuerwehren eine
+Pauschale. Diese besteht:
 1. für Feuerwehren, die mit Löschfahrzeug und Atemschutz ausgerüstet
 sind, aus einem Grundbeitrag von Fr. 5000.– und jeweils 0,5 Rappen
-pro Fr. 1000.– versicherten Kapitals im Einsatzgebiet der Gemeinde
-oder des Stützpunkts,
-
-1) Fassung gemäss RRV vom 10. Dezember 2002.
-
-4
-
-1/2003
-
-Beiträge an den Brandschutz und die Feuerwehren – RRV
-
-2.
-
-708.13
-
-für die übrigen Feuerwehren aus einem Grundbeitrag von Fr. 1000.–
-und 0,5 Rappen pro Fr. 1000.– versicherten Kapitals im Einsatzgebiet der Gemeinde.
-
+pro Fr. 1000.– versicherten Kapitals der Gemeinde,
+2. für die übrigen Feuerwehren aus einem Grundbeitrag von Fr. 1000.–
+und 0,5 Rappen pro Fr. 1000.– versicherten Kapitals der Gemeinde,
+3. für Stützpunktfeuerwehren aus einer Pauschale, die sich gemäss der
+Formel im Anhang zu dieser Verordnung errechnet. Die Formel
+berücksichtigt die absolute Grösse der Stützpunktgemeinde und deren
+relative Grösse zum betreuten Gebiet. Die Verhältnisgewichtung A
+beträgt 0,1, die Niveaukonstante N beträgt 6,9. Der Besitzstand per
+1. Juli 2005 ist gewährleistet.
 § 21
-1 Die Stützpunkte erhalten für die Aufwendungen im Zusammenhang mit
+Die Stützpunkte erhalten für die Aufwendungen im Zusammenhang mit
 ihren regionalen Aufgaben eine Funktionspauschale.
 1)2 Die Funktionspauschalen betragen:
 1. für die Feuerwehrstützpunkte Amriswil, Arbon,
@@ -243,74 +263,108 @@ Romanshorn, Steckborn
 Fr.07000.–;
 3. für den Chemiestützpunkt Weinfelden
 Fr.07000.–.
+1
+
 § 22
-1 Investitionen
-für die kantonalen Ölwehrstützpunkte Kreuzlingen,
+Investitionen für die kantonalen Ölwehrstützpunkte Kreuzlingen,
 Romanshorn und Steckborn sowie den kantonalen Chemie- und Strahlenwehrstützpunkt Weinfelden werden durch den Kanton zu 90 % finanziert.
-2 Die Subventionen für die Ölwehr werden vollumfänglich vom Kanton,
-jene für die Chemie- und Strahlenwehr je hälftig von Kanton und
-Gebäudeversicherung finanziert.
-§ 23
-Kosten für Einsätze im Zusammenhang mit versicherten Gefahren gemäss
-den §§ 19 und 20 des Gesetzes über die Gebäudeversicherung 2) trägt die
-Gemeinde.
-§ 24
-1 Kosten für Einsätze bei anderen Schadenfällen, insbesondere Auto-, Ölund Chemieunfällen oder Wald- und Schilfbränden trägt der Kanton,
-soweit der Verursacher nicht belangt werden kann.
-2 Kosten für Einsätze und Inspektionen der Stützpunktfeuerwehr ausserhalb des Gemeindegebietes trägt die Gebäudeversicherung.
+1
+
+708.13
+
+Feuerwehrmaterial
 
 Stützpunktpauschalen
 
 Öl- und
 Chemiewehr
 
-Einsatzkosten
-
-Ausnahmen,
-Entschädigung
-
 1) Fassung gemäss RRV vom 10. Dezember 2002.
-2) 956.1
+2) Fassung gemäss RRV vom 9. Mai 2006, in Kraft gesetzt auf den 1. Juli 2006.
 
-1/2003
+2/2006
 
 5
 
 708.13
 
-Beiträge an den Brandschutz und die Feuerwehren – RRV
+Beiträge an den Brandschutz und die Feuerwehren - RRV
 
+Die Subventionen für die Ölwehr werden vollumfänglich vom Kanton,
+jene für die Chemie- und Strahlenwehr je hälftig von Kanton und
+Gebäudeversicherung finanziert.
+2
+
+Einsatzkosten
+
+Ausnahmen,
+Entschädigung
+
+§ 23
+Kosten für Einsätze im Zusammenhang mit versicherten Gefahren gemäss
+den §§ 19 und 20 des Gesetzes über die Gebäudeversicherung 1) trägt die
+Gemeinde.
+§ 24
+1
+Kosten für Einsätze bei anderen Schadenfällen, insbesondere Auto-, Ölund Chemieunfällen oder Wald- und Schilfbränden trägt der Kanton,
+soweit der Verursacher nicht belangt werden kann.
+2
+Kosten für Einsätze und Inspektionen der Stützpunktfeuerwehr ausserhalb des Gemeindegebietes trägt die Gebäudeversicherung.
+3
 Die Entschädigungsansätze betragen:
 1. für den Sold der eingesetzten Personen
+100 %;
 2. für den Pulver- und Schaumverbrauch
+100 %;
 3. je Stunde Laufzeit auf dem Schadenplatz:
 Tank- oder Universallöschfahrzeug, Autodrehleiter
 und Rüstwagen
-4. je Stunde Laufzeit einer Motorspritze
-5. je Feuerwehrfahrzeug pro Fahrkilometer
-3
-
-100 %;
-100 %;
-
 Fr. 80.–;
+4. je Stunde Laufzeit einer Motorspritze
 Fr. 40.–;
+5. je Feuerwehrfahrzeug pro Fahrkilometer
 Fr. 03.–.
 
 III. Schlussbestimmungen
-
 Aufhebung
 bisherigen
 Rechtes
 
-Inkrafttreten
-
-6
-
 § 25
 Die Verordnung des Regierungsrates über Feuerschutzbeiträge vom
 8. November 1977 wird aufgehoben.
+
+Inkrafttreten
+
 § 26
 Diese Verordnung tritt auf den 1. Januar 1997 in Kraft.
 
-1/2003
+1) 956.1
+
+6
+
+2/2006
+
+708.13
+
+Beiträge an den Brandschutz und die Feuerwehren - RRV
+
+Anhang
+
+1)
+
+Formel zu § 20 Absatz 3 Ziffer 3
+Die Jahrespauschale für Stützpunktfeuerwehren gemäss § 20 Absatz 3
+Ziffer 3 errechnet sich nach folgender Formel:
+Pauschale in Franken = N x 10 000 x K A x V
+K: Versicherungskapital der Stützpunktgemeinde (in Milliarden Franken
+auf 6 Stellen)
+V: Verhältnis des Versicherungskapitals der betreuten Stützpunktgemeinden zum Versicherungskapital des gesamten Stützpunktgebietes
+A: Gewichtung A= 0,1
+N: Niveaukonstante N = 6,9
+
+1) Fassung gemäss RRV vom 9. Mai 2006, in Kraft gesetzt auf den 1. Juli 2006.
+
+2/2006
+
+7
