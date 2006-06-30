@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "411.2"
 title: "Kantonsratsbeschluss betreffend Beitritt zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "1995-01-01"
-source: "https://www.lexfind.ch/tolv/111328/de"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/111332/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20722"
 format: "pdf"
 ---
@@ -25,22 +25,23 @@ Der Kanton Zug erklärt den Beitritt zur Interkantonalen Vereinbarung
 §2
 Mit dem Inkrafttreten der Vereinbarung wird das Schulgesetz vom
 27. September 19903) wie folgt geändert:
-§ 45 Abs. 2, 1. Satz
-2
-Der Erziehungsrat erteilt die Lehrbewilligung für Lehrer an den gemeindlichen Schulen, wenn der Bewerber im Besitze eines von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren oder eines von ihm
-anerkannten Diplomes ist. Sind …
 §3
 Dieser Beschluss tritt unter Vorbehalt des Referendums gemäss § 34 der
 Kantonsverfassung auf den 1. Januar 1995 in Kraft.
+
 GS 25, 93
 BGS 111.1
 3)
-GS 23, 693 (BGS 412.11)
+Die Änderung ist im Schulgesetz publiziert.
 1)
 2)
 
 1
-1. 8. 1995 - 1
+2. A. – 1. 1. 2007 – 0
+
+411.2
+
+2
 
 411.2
 Schweizerische Konferenz der kantonalen Erziehungsdirektoren
@@ -79,7 +80,7 @@ f) der Ausbildungen zu Berufen des Gesundheitswesens;
 g) der Ausbildungen für das Fachpersonal der Bibliotheken und der Dokumentation;
 h) der Erwachsenenbildung.
 3
-1. 1. 1995 - 0
+2. A. – 1. 1. 2007 – 0
 
 411.2
 Art. 3
@@ -91,7 +92,7 @@ sind, sind gemeinsame Lösungen anzustreben.
 Die Zusammenarbeit mit dem Bund erfolgt insbesondere in den folgenden Bereichen:
 a) Anerkennung der Maturität (allgemeine Hochschulreife);
 b) Anerkennung der Fachhochschulreife;
-c) Anerkennung der Lehrdiplome für Berufsschulen;
+c) Anerkennung der Lehrdiplome für Berufsfachschulen;1)
 d) Mitsprache und Mitwirkung der Kantone in internationalen Angelegenheiten.
 Art. 4
 Anerkennungsbehörde
@@ -121,16 +122,19 @@ Anerkennungsreglemente legen für einzelne Ausbildungsabschlüsse
 oder für Gruppen verwandter Ausbildungsabschlüsse insbesondere fest:
 a) die Voraussetzungen der Anerkennung (Art. 7);
 b) das Anerkennungsverfahren;
-c) die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse.
+1)
+
 4
 
+Fassung gemäss Änderung vom 30. März 2006 (GS 28, 697); in Kraft am 1. Juli 2006.
+
 411.2
+c) die Voraussetzungen für die Anerkennung ausländischer Ausbildungsabschlüsse.
 2
 Die Anerkennungsbehörde erlässt nach Anhören der unmittelbar beteiligten Berufsorganisationen und Berufsverbände das Anerkennungsreglement. Im Fall einer Delegation des Vollzugs gemäss Art. 5 Abs. 3 obliegt ihr
 die Genehmigung des Anerkennungsreglements.
 3
 Das Anerkennungsreglement, bzw. dessen Genehmigung, bedarf der Zustimmung von zwei Dritteln der stimmberechtigten Mitglieder der zuständigen Anerkennungsbehörde.
-
 Art. 7
 Anerkennungsvoraussetzungen
 1
@@ -161,14 +165,15 @@ Die Vereinbarungskantone lassen Inhaber und Inhaberinnen eines anerkannten Ausbi
 weiterführenden Schulen zu wie entsprechend diplomierte Angehörige des
 eigenen Kantons. Vorbehalten bleiben die Aufnahmekapazität der Schulen
 und angemessene finanzielle Abgeltungen.
+5
+2. A. – 1. 1. 2007 – 0
+
+411.2
 4
 Inhaber und Inhaberinnen eines anerkannten Ausbildungsabschlusses
 sind berechtigt, einen entsprechenden geschützten Titel zu tragen, sofern das
 Anerkennungsreglement dies ausdrücklich vorsieht.
-5
-1. 1. 1995 - 0
 
-411.2
 Art. 9
 Dokumentation, Publikation
 1
@@ -176,6 +181,7 @@ Die Erziehungsdirektorenkonferenz führt eine Dokumentation über die
 anerkannten Ausbildungsabschlüsse.
 2
 Die Vereinbarungskantone verpflichten sich, die Anerkennungsreglemente in den amtlichen Publikationsorganen zu veröffentlichen.
+
 Art. 10
 Rechtsschutz
 1
@@ -186,16 +192,21 @@ von den betroffenen Privaten gemäss Art. 84 Abs. 1 lit. a und b des Bundesgeset
 den Kantonen entscheidet auf staatsrechtliche Klagen hin das Bundesgericht
 gemäss Art. 83 lit. b des Bundesgesetzes über die Bundesrechtspflege vom
 16. Dezember 1943.
+
 Art. 11
 Strafbestimmung
 Wer einen im Sinne von Art. 8 Abs. 4 geschützten Titel führt, ohne über
 einen anerkannten Ausbildungsabschluss zu verfügen, oder wer einen Titel
 verwendet, der den Eindruck erweckt, er habe einen anerkannten Ausbildungsabschluss erworben, wird mit Haft oder Busse bestraft. Fahrlässigkeit
 ist strafbar. Die Strafverfolgung obliegt den Kantonen.
+
 Art. 12
 Kostentragung
 Die Kosten, die sich aus dieser Vereinbarung ergeben, werden von den
 Vereinbarungskantonen nach Massgabe der Einwohnerzahl getragen.
+6
+
+411.2
 Art. 13
 Beitritt / Kündigung
 1
@@ -203,9 +214,6 @@ Der Beitritt zu dieser Vereinbarung wird dem Vorstand der Schweizerischen Konfer
 Dieser teilt die Beitrittserklärung dem Bundesrat mit.
 2
 Die Vereinbarung kann je auf Ende eines Kalenderjahres, unter Beachtung einer Frist von drei Jahren, gekündigt werden.
-6
-
-411.2
 Art. 14
 Inkrafttreten
 Der Vorstand der Erziehungsdirektorenkonferenz setzt die Vereinbarung
@@ -218,4 +226,4 @@ der Schweizerischen Konferenz der kantonalen Fürsorgedirektorenkonferenz
 beschlossen
 
 7
-1. 1. 1995 - 0
+2. A. – 1. 1. 2007 – 0
