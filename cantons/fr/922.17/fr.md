@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.17"
 title: "Verordnung über die Wildschutzgebiete"
 lang: "fr"
-version: "2004-07-01"
-source: "https://www.lexfind.ch/tolv/18126/fr"
+version: "2006-07-01"
+source: "https://www.lexfind.ch/tolv/18128/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4239"
 format: "pdf"
 ---
@@ -179,23 +179,22 @@ Chésalles ; puis la route par Hauterive et Grangeneuve jusqu’à la route
 cantonale ; cette route jusqu’au carrefour de la route du Moulin-Neuf ;
 cette route par Moulin-Neuf et Matran jusqu’à Avry-sur-Matran ;
 ensuite, la route cantonale jusqu’au Bugnon et la route par
-Corminbœuf jusqu’à la voie ferrée CFF à Belfaux ; cette voie ferrée
-jusqu’à la hauteur du chemin de l’Orée-de-la-Faye ; ce chemin puis le
-chemin dans le bois de la Faye jusqu’à la lisière est de cette forêt ;
+Corminbœuf jusqu’à Belfaux ; de là, la route par Formangueires ; puis
+la route des Maçons jusqu’à la route des Chenevières ; cette route
+jusqu’au rond-point des Portes-de-Fribourg ; de là, la route cantonale
 4
 
 Zones protégées pour les animaux sauvages – O
 
 922.17
 
-puis, en ligne droite, jusqu’au pont de la voie ferrée sur l’autoroute ;
-cette dernière jusqu’au lac de Schiffenen ; puis la rive sud de ce lac
-jusqu’au viaduc de Grandfey ; ce viaduc jusqu’à la rive nord du lac,
-cette rive jusqu’à l’embouchure du ruisseau du Grabenholz et ce
-ruisseau jusqu’au hameau de Chastels ; de là, la route cantonale ; puis
-le chemin par Vorder Bruch et Uebewil jusqu’à la route cantonale ;
-cette route par Bierhus, Tafers, Ameismühle, Tasberg et Römerswil
-jusqu’à Bourguillon.
+jusqu’au pont sur l’autoroute ; cette dernière jusqu’au lac de
+Schiffenen ; puis la rive sud de ce lac jusqu’au viaduc de Grandfey ; ce
+viaduc jusqu’à la rive nord du lac, cette rive jusqu’à l’embouchure du
+ruisseau du Grabenholz et ce ruisseau jusqu’au hameau de Chastels ; de
+là, la route cantonale ; puis le chemin par Vorder Bruch et Uebewil
+jusqu’à la route cantonale ; cette route par Bierhus, Tafers,
+Ameismühle, Tasberg et Römerswil jusqu’à Bourguillon.
 Dans cette réserve, les titulaires du permis E peuvent chasser le
 cormoran sur les rives de la Sarine en amont de l’embouchure de la
 Gérine, de même que sur les rives de la Glâne en amont de son
@@ -227,13 +226,13 @@ jusqu’à Gassacher ; de là, une ligne droite jusqu’à Hohi Zelg ; puis le
 chemin jusqu’à Ried.
 18. La réserve des marais de Düdingen. Limites : depuis le hameau
 d’Ottisberg, la route par Waldegg, le pont sur l’autoroute ; puis le
+chemin le long de Chiemiwald jusqu’à la route Räsch–Düdingen ; cette
 5
 
 Zones protégées pour les animaux sauvages – O
 
 922.17
 
-chemin le long de Chiemiwald jusqu’à la route Räsch–Düdingen ; cette
 route jusqu’au pont sur la voie ferrée ; puis la route par Untere Zelg et
 le pont jusqu’à Ottisberg.
 19. La réserve du Höllbach. Limites : depuis le Parbock, la route par le
@@ -269,10 +268,11 @@ depuis la limite cantonale à Greng jusqu’au premier canal transversal
 du Chablais (côté Löwenberg) ; ce canal jusqu’à la voie ferrée et cette
 dernière par Morat et Meyriez jusqu’à la limite cantonale à Greng.
 24. La réserve de Pré-du-Bœuf–Krümmi. Limites : depuis la voie ferrée
-Kerzers–Ins, un tronçon d’environ 2300 mètres du Grand-Canal ; puis
-le chemin perpendiculaire jusqu’à la limite cantonale à l’angle sud-est
-de la forêt cantonale bernoise ; de là, la limite cantonale jusqu’à la voie
-ferrée Kerzers–Ins et celle-ci jusqu’au pont sur le Grand-Canal.
+Kerzers–Ins, un tronçon d’environ 2300 mètres du Grand-Canal (ce
+canal et ses deux rives sont compris dans la réserve) ; puis le chemin
+perpendiculaire jusqu’à la limite cantonale à l’angle sud-est de la forêt
+cantonale bernoise ; de là, la limite cantonale jusqu’à la voie ferrée
+Kerzers–Ins et celle-ci jusqu’au pont sur le Grand-Canal.
 
 6
 
@@ -348,28 +348,41 @@ jusqu’à la limite cantonale ; cette limite sur une longueur d’environ
 400 mètres jusqu’au chemin ; ce chemin, puis la route jusqu’à la route
 du Port ; cette route, puis son embranchement jusqu’à la STEP ; puis la
 limite est des installations portuaires jusqu’au bord du lac.
+31. La réserve de La Mosse-d’en-Bas. Limites : depuis le carrefour de la
+route cantonale au Crêt, la route par Bremudens et Sur-le-Gendre
+jusqu’à Montborget et à la route cantonale ; cette route jusqu’au
+carrefour du Crêt.
 Art. 6
 Réserves ornithologiques
-La chasse de tout gibier à plume est interdite dans la réserve
-ornithologique suivante :
-31. La réserve ornithologique du Chablais–Praz–Guévaux. Limites : la
+La chasse de tout gibier à plume est interdite dans les réserves
+ornithologiques suivantes :
+32. La réserve ornithologique du Chablais–Praz–Guévaux. Limites : la
 rive du lac de Morat depuis le premier canal transversal de la forêt du
 Chablais (côté Löwenberg) jusqu’à la limite cantonale à Guévaux ; de
 là, la route cantonale par Praz et Sugiez jusqu’à la voie ferrée Kerzers–
 Morat ; cette dernière jusqu’à l’embranchement de la voie ferrée
 Morat–Sugiez ; cette dernière jusqu’au premier canal transversal du
 Chablais.
-Art. 7
-Réserves partielles
-32. La réserve partielle du Cousimbert. Limites : depuis le carrefour de
-la route du Crau (Sur Martou, pt 1118), la route forestière de la
-division 9 jusqu’à son extrémité ; de là, une ligne droite jusqu’à la
+
 8
 
 Zones protégées pour les animaux sauvages – O
 
 922.17
 
+33. La réserve ornithologique de Broc. Limites : la rive du lac de la
+Gruyère depuis le Bois-des-Crêts (cette forêt exclue) jusqu’au pont de
+la route Morlon–Broc sur la Sarine ; cette route jusqu’au carrefour de
+la route Broc–Broc-Fabrique, puis la route jusqu’à l’usine électrique ;
+de là, la lisière inférieure de la forêt puis le bas du talus jusqu’au bord
+du lac ; ensuite, la rive du lac jusqu’à l’embouchure du ruisseau en
+dessous de Botterens ; de là, une ligne droite à travers le lac jusqu’au
+Bois-des-Crêts.
+Art. 7
+Réserves partielles
+34. La réserve partielle du Cousimbert. Limites : depuis le carrefour de
+la route du Crau (Sur Martou, pt 1118), la route forestière de la
+division 9 jusqu’à son extrémité ; de là, une ligne droite jusqu’à la
 Lienne (pt 1077) ; de la ferme de la Lienne, une ligne droite jusqu’à la
 croix du sommet du Cousimbert ; de là, l’arête jusqu’au chalet de la
 Brunisholzena ; puis une ligne droite jusqu’au chalet de Rigeli ; de là,
@@ -378,7 +391,7 @@ la route asphaltée jusqu’à Sur Martou (pt 1118).
 Dans cette réserve partielle, toute chasse est interdite du 1er novembre à
 la veille du jour de l’ouverture de la chasse d’automne. Les essais de
 chiens y sont également interdits.
-33. La réserve partielle de Bounavaux. Limites : depuis le panneau de la
+35. La réserve partielle de Bounavaux. Limites : depuis le panneau de la
 réserve naturelle situé en amont du chalet de Coudré, le sentier jusqu’à
 la barrière du pâturage de Bounavaux ; puis une ligne droite jusqu’au
 rocher situé en dessus de la cascade ; de là, les arêtes passant par le
@@ -389,7 +402,7 @@ Bounavalette ; de là, l’arête jusqu’au sommet de Tsermon ; puis une
 ligne droite jusqu’au point 1822 ; de ce point, l’arête jusqu’au panneau
 de la réserve naturelle situé en amont du chalet de Coudré.
 Dans cette réserve partielle, la chasse des marmottes est interdite.
-34. La réserve partielle de Torny-le-Grand–Chénens. Limites : depuis
+36. La réserve partielle de Torny-le-Grand–Chénens. Limites : depuis
 Lentigny, la route par Corserey, Torny-le-Grand, la station de mesures
 radio à Châtonnaye, Villarimboud, jusqu’au passage sous voie de
 Macconnens ; de là, la voie ferrée jusqu’à la gare de Chénens et, de là,
@@ -397,6 +410,12 @@ la route jusqu’à Lentigny.
 Dans cette réserve partielle, seule la chasse du chevreuil est autorisée,
 de même que la chasse du sanglier et du renard durant la chasse du
 chevreuil seulement. Les essais de chiens y sont interdits.
+9
+
+Zones protégées pour les animaux sauvages – O
+
+922.17
+
 Art. 8
 Carte topographique
 1 Les zones protégées mentionnées dans la présente ordonnance figurent
@@ -404,15 +423,7 @@ sur la carte de chasse du canton de Fribourg éditée par le Service des forêts
 et de la faune.
 2 En cas de divergence, le texte de la présente ordonnance fait foi.
 3 La carte topographique de chasse est vendue au prix de 25 francs auprès
-des préfectures ou des Services financiers et du Service des forêts et de la
-faune.
-
-9
-
-Zones protégées pour les animaux sauvages – O
-
-922.17
-
+des préfectures et du Service des forêts et de la faune.
 Art. 9
 Contraventions
 Les infractions aux dispositions de la présente ordonnance constituent des
