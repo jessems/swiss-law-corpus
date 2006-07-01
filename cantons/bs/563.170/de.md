@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "563.170"
 title: "Gebührenverordnung zum Gastgewerbegesetz"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/17215/de"
+version: "2006-07-02"
+source: "https://www.lexfind.ch/tolv/17217/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3964"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ SG 563.100.
 SG 153.800.
 
 1
-1. 10. 2005 71
+1. 10. 2006 74
 
 563.170
 
@@ -54,33 +54,46 @@ Dienstleistungsgewerbe
 
 ii. gebühren
 1. Beherbergungsbetriebe
-§ 3. Bei Neueröffnung eines Beherbergungsbetriebs erhebt die Bewilligungsbehörde von den Bewilligungsinhaberinnen oder -inhabern
-eine Gebühr, die sich nach der Anzahl der Betten bemisst. Pro Bett
-werden je nach Kategorie Fr. 20.–, Fr. 30.–, Fr. 40.–, Fr. 50.– bzw. Fr. 60.–
-berechnet. Die Gebühr beträgt mindestens Fr. 250.–.
+§ 3.3) Bei Neueröffnung eines Beherbergungsbetriebs erhebt die Bewilligungsbehörde von den Bewilligungsinhaberinnen oder -inhabern
+eine Gebühr von CHF 500.
 2
+Für die bloss gelegentliche Beherbergung während zeitlich begrenzter Veranstaltungen beträgt die Gebühr pro Anlass CHF 150.
+3
 Für aufwendige oder besondere Abklärungen können zusätzliche
 Gebühren nach Zeitaufwand berechnet werden
-3
+4
 Die Erhebung der Gebühr für einen Restaurationsbetrieb bleibt vorbehalten.
 2. Restaurationsbetriebe, Vereins- und Klubwirtschaften sowie Quartiertreffpunkte
-§ 4. Bei Neueröffnung eines Betriebs erhebt die Bewilligungsbehörde von den Bewilligungsinhaberinnen oder -inhabern eine Gebühr,
-die sich nach der Restaurationsfläche bemisst. Die Gebühr beträgt
-mindestens Fr. 500.–.
+§ 4.4) Bei Neueröffnung eines Betriebs erhebt die Bewilligungehörde
+von den Bewilligunginhaberinnen oder -inhabern eine Gebühr von
+CHF 500.
 2
 Für aufwendige oder besondere Abklärungen können zusätzliche
 Gebühren nach Zeitaufwand berechnet werden.
 3. Gelegenheits- und Festwirtschaften
-§ 5. Die Bewilligungsbehörde erhebt pro Tag eine Gebühr von
-Fr. 150.–.
+§ 5.5) Die Bewilligungbehörde erhebt pro Anlass eine Gebühr von
+CHF 150.
 2
 Bei Anlässen und Veranstaltungen für einen gemeinnützigen oder
 wohltätigen Zweck kann die Bewilligungsbehörde die Gebühr angemessen reduzieren oder auf deren Erhebung verzichten.
 4. Änderung bestehender Bewilligungen
-§ 6. Bei jeder Änderung einer bestehenden Bewilligung, die sich auf
-die Führung eines Betriebs, auf den Betrieb selbst, dessen Charakter,
-dessen Grösse und dessen Öffnungszeiten bezieht, fällt eine Gebühr
-nach § 3 bzw. § 4 an.
+§ 6.6)
+5. Restaurationsfläche
+§ 7.7)
+
+3)
+
+§ 3: Abs. 1 in der Fassung des RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006);
+Abs. 2 eingefügt durch denselben RRB; dadurch wurden die bisherigen Abs. 2
+und 3 zu Abs. 3 und 4.
+4)
+§ 4 Abs. 1 in der Fassung des RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006).
+5)
+§ 5 Abs. 1 in der Fassung des RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006).
+6)
+§§ 6 und 7 aufgehoben durch RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006).
+7)
+§ 7: Siehe Fussnote 6.
 
 2
 
@@ -88,73 +101,55 @@ Gastgewerbe: GebührenV
 
 563.170
 
-5. Restaurationsfläche
-§ 7. Als Restaurationsfläche gilt die Grundfläche, welche den Gästen
-zum Konsum von Speisen und Getränken zur Verfügung steht.
-Es gelangt folgende Skala zur Anwendung:
-
-2
-
-Fläche
-
-Gebühr Fr.
-2
-
-bis 100 m
-500.–
-bis 150 m2
-750.–
-bis 200 m2
-1000.–
-bis 250 m2
-1500.–
-bis 300 m2
-2000.–
-bis 350 m2
-2500.–
-3000.–
-bis 400 m2
-bis 450 m2
-3500.–
-bis 500 m2
-4000.–
-bis 550 m2
-4500.–
-bis 600 m2
-5000.–
-bis 650 m2 und mehr 5500.–
 6. Weitere Gebühren
-§ 8. Für weitere Verwaltungsmassnahmen werden von der zuständigen Verwaltungseinheit im Bereich Dienste folgende Gebühren erhoben:
-– Abweisung eines Gesuchs . . . . . . . . . . . . . Fr. 100.– bis Fr. 2500.–
-– Rückzug oder Rückweisung eines Gesuchs Fr. 50.– bis Fr. 150.–
-– Bearbeitung eines Wiedererwägungsgesuchs . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 500.– bis Fr. 2000.–
-– Verfügungen über die Anerkennung anderer Fähigkeitsausweise und über die Zulassung zu ergänzenden Prüfungen gemäss
-§ 19 Abs. 2 des Gesetzes . . . . . . . . . . . . . . . Fr. 150.– bis Fr. 500.–
-– Umschreibung einer Bewilligung . . . . . . . Fr. 50.– bis Fr. 1000.–
-– Verwarnungen . . . . . . . . . . . . . . . . . . . . . . . Fr. 300.– bis Fr. 1000.–
-– Entzug der Bewilligung . . . . . . . . . . . . . . . Fr. 400.– bis Fr. 1000.–
-– Androhung der Betriebsschliessung . . . . . Fr. 400.– bis Fr. 1000.–
-– Schliessung des Betriebs . . . . . . . . . . . . . . . Fr. 400.– bis Fr. 1000.–
-– Kontrollen gemäss § 38 des Gesetzes . . . . Fr. 300.– bis Fr. 1000.–
-– sonstige Verfügungen . . . . . . . . . . . . . . . . . Fr. 150.– bis Fr. 1000.–
+§ 8.8) Von der zuständigen Verwaltungseinheit im Bereich Dienste
+werden weitere Gebühren erhoben für:
+– Änderung der Bewilligungsinhaberin
+oder des Bewilligungsinhabers . . . . . . . . CHF 500
+– Änderung der Betriebsinhaberin oder
+des Betriebsinhabers . . . . . . . . . . . . . . . . CHF 500
+– Änderung der Grösse des Betriebs . . . . . CHF 500
+– Änderung des Charakters des Betriebs . CHF 500
+– Änderung der Öffnungszeiten . . . . . . . . CHF 500
+– Änderung des Namens . . . . . . . . . . . . . . . CHF 500
+– Abweisung eines Gesuchs . . . . . . . . . . . . CHF 150 bis CHF 2'500
+– Rückzug oder Rückweisung eines
+Gesuchs . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 100 bis CHF 500
+– Bearbeitung eines Wiedererwägungsgesuchs . . . . . . . . . . . . . . . . . . . . . . . . . . . CHF 500 bis CHF 2'000
+– Verfügung über die Anerkennung anderer Fähigkeitsausweis und über die Zulassung zu ergänzenden Prüfungen gemäss § 19 Abs. 2 des Gesetzes . . . . . . . . . CHF 150 bis CHF 500
+– Verwarnungen . . . . . . . . . . . . . . . . . . . . . CHF 300 bis CHF 1'000
+– Entzug der Bewilligung . . . . . . . . . . . . . . CHF 400 bis CHF 1'000
+– Androhung der Betriebsschliessung . . . CHF 400 bis CHF 1'000
+– Schliessung des Betriebs . . . . . . . . . . . . . CHF 400 bis CHF 1'000
+– Kontrollen gemäss § 38 des Gesetzes . . . CHF 300 bis CHF 1'000
+– sonstige Verfügungen . . . . . . . . . . . . . . . . CHF 150 bis CHF 1'000
+7. Allgemeine Verwaltungsgebühren
+§ 9.9) Es werden folgende Kanzleigebühren erhoben:
+– Für Erstellen von Fotokopien, pro Kopie . . . . . . . . . . . . . Fr. 2.–
+– Effektive Auslagen von Porti, Telefonen, Fax usw.
+– Für Vorladungen, die wegen Versäumnissen zu erlassen
+sind . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.–
+2
+Für die Insertionskosten der Publikation gemäss § 26 des Gesetzes im
+Kantonsblatt werden die effektiven Kosten verrechnet.
+3
+Bezüglich Verzugszins und Mahngebühren gelten die Bestimmungen
+in § 14 b der Verordnung zum Verwaltungsgebührengesetz.
+
+8)
+9)
+
+§ 8 in der Fassung des RRB vom 27. 6. 2006 (wirksam seit 2. 7. 2006).
+§ 9 Abs. 1 Alinea 4 aufgehoben durch RRB vom 27. 6. 2006 (wirksam seit 2. 7.
+2006); Abs. 3 beigefügt durch denselben RRB.
 
 3
-1. 10. 2005 71
+1. 10. 2006 74
 
 563.170
 
 Dienstleistungsgewerbe
 
-7. Allgemeine Verwaltungsgebühren
-§ 9. Es werden folgende Kanzleigebühren erhoben:
-– Für Erstellen von Fotokopien, pro Kopie . . . . . . . . . . . . . Fr. 2.–
-– Effektive Auslagen von Porti, Telefonen, Fax usw.
-– Für Vorladungen, die wegen Versäumnissen zu erlassen
-sind . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.–
-– Mahngebühren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fr. 30.–
-2
-Für die Insertionskosten der Publikation gemäss § 26 des Gesetzes im
-Kantonsblatt werden die effektiven Kosten verrechnet.
 8. Mitwirkungspflicht
 § 10. Neben dem allgemeinen Gebot zur Mitwirkung sind die
 Gesuchstellerinnen und Gesuchsteller insbesondere verpflichtet, der
