@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "853.100"
 title: "Legge di applicazione della Legge federale sull’assicurazione malattie"
 lang: "it"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/117921/it"
+version: "2006-07-04"
+source: "https://www.lexfind.ch/tolv/117925/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21434"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ di applicazione della Legge federale
 sull’assicurazione malattie (LCAMal)
 (del 26 giugno 1997)
 IL GRAN CONSIGLIO
-DELLA REPUBBLICA E CANTONE DEL TICINO
+DELLA REPUBBLICA E CANTONE TICINO
 -
 
 richiamata la Legge federale sull’assicurazione malattie del 18 marzo 1994 (LAMal) e le relative
@@ -170,7 +170,8 @@ del lavoratore non assicurato di cui all’art. 16 cpv. 2 lett. a) e b).
 dipendente, delle spese medico-sanitarie per il periodo in cui quest’ultimo non risulta iscritto presso un
 assicuratore riconosciuto.
 3Ogni pretesa di cui al cpv. 2 è soggetta a perenzione dopo cinque anni.
-F. Compito dell’Ufficio federale dell’assicurazione militare
+F. Compito dell’Ufficio federale
+dell’assicurazione militare
 Art. 18
 L’Uﬃcio federale dell’assicurazione militare segnala immediatamente in forma scritta all’istanza
 designata dal Consiglio di Stato e secondo le modalità fatte definire dal Consiglio di Stato:
@@ -186,16 +187,17 @@ Iscrizione ad un assicuratore
 Art. 19
 all’assicurazione obbligatoria delle cure medico-sanitarie che riﬁutano di aderire ad un assicuratore
 riconosciuto e autorizzato all’esercizio ai sensi della LAMal e della relativa Ordinanza (OAMal).
-2L’iscrizione è ordinata retroattivamente per un periodo massimo di cinque anni a decorrere dal momento
-dell’intimazione.
-3Il regolamento definisce i criteri di ripartizione tra gli assicuratori.
+2 1)
+…
+3
+Il regolamento può definire i criteri di ripartizione tra gli assicuratori. 2)
 TITOLO III
 Esazioni e pagamenti
 
 A. Premi e partecipazioni irrecuperabili
 1Il Consiglio designa l’autorità di assistenza sociale per il pagamento dei crediti irrecuperabili
 Art. 20
-relativi alle prestazioni obbligatorie previste dalla legislazione federale.1)
+relativi alle prestazioni obbligatorie previste dalla legislazione federale.3)
 2Il cpv. 1 si applica solo alle persone soggette all’obbligo d’assicurazione.
 3Prima di procedere al pagamento dei crediti irrecuperabili, l’istanza competente applica il sussidio per la
 riduzione dei premi.
@@ -258,7 +260,7 @@ SEZIONE I
 Procedura
 Istanza di sussidio
 1
-Art. 282)
+Art. 284)
 Riservato l’art. 40, il sussidio è corrisposto tramite presentazione di un’istanza scritta.
 2
 Per gli assicurati tassati in via ordinaria, l’istanza è presentata entro la ﬁne dell’anno che precede l’anno di
@@ -297,11 +299,12 @@ nullo o reddito lordo annuo inferiore a fr. 6000.-- in base ai dati ﬁscali app
 della famiglia da cui dipendono per il loro sostentamento.
 2È dato diritto al sussidio se il reddito di riferimento non supera fr. 50’000.--.
 3Il regolamento determina i criteri di applicazione del sussidio e disciplina i casi particolari.
-E. Premio riconosciuto per i sussidi
-1Al ﬁne del calcolo del sussidio, il Consiglio di Stato determina per ogni assicuratore il premio
+E. Premio riconosciuto5)
+1
 Art. 33
-riconosciuto per gli assicurati adulti, per gli assicurati in formazione di età compresa tra 18 e 25 anni e per
-gli assicurati fino all’età di 18 anni.
+Al ﬁne del calcolo della riduzione di premio, il Consiglio di Stato determina per ogni assicuratore
+il premio riconosciuto per gli assicurati adulti di età superiore a 25 anni, per gli assicurati di età compresa tra
+18 e 25 anni e per gli assicurati fino all’età di 18 anni.6)
 2Il premio riconosciuto è deﬁnito a partire dai premi dell’assicurazione obbligatoria delle cure medicosanitarie nella situazione di franchigia ordinaria, approvati dal Consiglio federale per ogni singolo
 assicuratore e per il relativo anno di competenza giusta l’art. 61 cpv. 4 LAMal.
 3Il premio riconosciuto considera un’equa proporzione tra il premio assicurativo obbligatorio delle cure
@@ -330,7 +333,8 @@ b) per i membri adulti della famiglia fino ad un reddito determinante di fr. 20'
 c) per il primo figlio di famiglie sussidiate fino ad un reddito determinante di fr. 20'000.--: fr. 300.--;
 d) fino ad un reddito di riferimento di fr. 30'000.--: fr. 620.--.
 2Sono riservati gli art. 40 a 43.
-II. Calcolo del contributo oltre la partecipazione minima
+II. Calcolo del contributo
+oltre la partecipazione minima
 1Oltre i limiti di cui all’art. 35, la quota minima a carico dell’assicurato sussidiato viene
 Art. 36
 determinata a partire dai seguenti parametri:
@@ -360,25 +364,34 @@ CAPITOLO III
 Importi di sussidio
 SEZIONE I
 Norme generali
-A. Calcolo del sussidio
+A. Calcolo7)
 1Il sussidio è pari alla differenza tra la quota media cantonale ponderata, o il premio riconosciuto
 Art. 38
 dell’assicuratore se è inferiore, e la quota minima a carico dell’assicurato.
 2Non vengono corrisposti sussidi di importo annuo inferiore a:
 fr. 200.-- per assicurati adulti;
 fr. 100.-- per il primo figlio.
+3
+Per i giovani adulti in formazione di età compresa tra 18 e 25 anni, la riduzione di premio non può essere
+inferiore al 50% del premio riconosciuto ai sensi di legge, o al 50% della quota media cantonale ponderata
+per questa categoria di assicurati se il premio riconosciuto supera la medesima.8)
 B. Procedura
-1Il sussidio è dedotto dal premio del singolo assicurato al quale è stato concesso.
-Art. 39
-2L’assicuratore non può compensare eventuali crediti scoperti con la trattenuta del sussidio a favore
-dell’assicurato.
+1
+Art. 399)
+Di regola l’importo di riduzione del premio è versato all’assicuratore malattie. In casi particolari
+può tuttavia essere versato direttamente all’assicurato.
+2
+L’importo di riduzione è dedotto dal premio del singolo assicurato al quale è stato concesso.
+3
+L’assicuratore non può compensare eventuali crediti scoperti con la trattenuta della riduzione di premio a
+favore dell’assicurato.
 SEZIONE II
+
 Assicurati beneficiari di prestazioni complementari AVS/AI
 A. Istanza di sussidio
 Art. 40
 I beneﬁciari di prestazioni complementari AVS/AI sono esentati dal presentare l’istanza di
 sussidio.
-
 B. Premio lordo
 1Il premio lordo dell’assicurazione obbligatoria delle cure medico-sanitarie degli assicurati
 Art. 41
@@ -387,7 +400,8 @@ beneficiari di prestazioni complementari AVS/AI è corrisposto direttamente dal 
 ﬁnanziato in parte dai sussidi nell’assicurazione sociale contro le malattie e in parte attraverso l’Ordinanza
 relativa all’aumento dei limiti di reddito a seguito dell’introduzione di una riduzione di premi nella LAMal, del
 13 settembre 1995.
-C. Parte a carico del sussidio nell’assicurazione malattie
+C. Parte a carico del sussidio
+nell’assicurazione malattie
 1L’ammontare dell’importo globale di cui all’art. 41 cpv. 2 a carico dell’assicurazione sociale
 Art. 42
 contro le malattie è determinato, di regola, in base all’importo di sussidio destinato ad assicurati con il
@@ -409,8 +423,8 @@ A. Famiglie sussidiate
 Art. 44
 delle cure medico-sanitarie per il secondo figlio e per quelli successivi.
 2È riservato l’art. 48.
-B. Famiglie non sussidiate con RD ﬁno a fr. 5000.-- oltre il
-limite per il sussidio
+B. Famiglie non sussidiate con RD
+fino a fr. 5000.-- oltre il limite per il sussidio
 1Le famiglie non sussidiate con un reddito determinante ﬁno a fr. 5000.-- oltre il limite che dà
 Art. 45
 diritto al sussidio, sono esonerate dal pagamento del premio dell’assicurazione obbligatoria delle cure
@@ -427,18 +441,23 @@ Art. 47
 Il Consiglio di Stato fa impartire agli assicuratori le disposizioni relative:
 a) all’esonero dei figli;
 b) alla presentazione delle statistiche relative all’esonero dei figli.
-SEZIONE II
-Riconoscimento del sussidio per l’esonero dei figli
-Ammontare del sussidio
-1Il Cantone versa agli assicuratori presso i quali sono iscritti i ﬁgli esonerati dal pagamento dei
-Art. 48
-premi in base alla presente legge, per ogni ﬁglio esonerato, l’equivalente del premio applicato giusta l’art.
-61 cpv. 3 LAMal, tuttavia solo ﬁno all’ammontare massimo della quota media cantonale ponderata per
-assicurati il cui premio è inferiore a quello degli adulti.
-2L’assicuratore riscuote la differenza presso gli assicurati interessati.
+Sezione II
+Ammontare della riduzione di premio per figli 10)
+Importi
+Art. 4811)
+
+1
+
+Per i primi ﬁgli di cui all’art. 45, i primi e i secondi ﬁgli di cui all’art. 46, l’ammontare della
+
+riduzione di premio corrisponde al 50% del premio riconosciuto ai sensi della presente legge, tuttavia ﬁno a
+un massimo del 50% della quota media cantonale ponderata per minorenni.
+2
+Per il secondo e successivi ﬁgli di cui agli art. 44 e 45, e per il terzo e successivi ﬁgli di cui all’art. 46,
+l’importo di riduzione di premio equivale alla quota media cantonale ponderata per minorenni, o al premio
+riconosciuto all’assicuratore se è inferiore.
 CAPITOLO V
 Adeguamento delle basi di calcolo
-
 Basi di calcolo
 Art. 49
 Ritenuti i limiti ﬁssati dalla presente legge, il Consiglio di Stato determina ogni anno le basi di
@@ -469,7 +488,7 @@ Comuni e dal Cantone.
 ottiene dividendo l’onere complessivo, relativamente all’anno di computo, per il numero degli abitanti
 residenti nel Cantone al 31 dicembre e moltiplicando il quoziente per il numero degli abitanti del Comune.
 II. In particolare
-Art. 513)
+Art. 5112)
 La partecipazione annua del singolo Comune agli oneri derivanti dall’applicazione della
 presente legge, della legge sul servizio medico nelle regioni di montagna, della legge concernente le
 prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, del decreto legislativo
@@ -492,18 +511,18 @@ dall’anno in cui tale diritto si verifica.
 2Costituisce eccezione l’applicazione del sussidio retroattivo nell’ambito delle procedure di revisione delle
 prestazioni complementari AVS/AI.
 B. Domanda di sussidio
+
 1Il sussidio retroattivo è oggetto di richiesta scritta da parte dell’assicurato all’istanza designata
 Art. 54
 dal Consiglio di Stato.
 2Tale richiesta deve specificare le motivazioni del ritardo.
 3È riservato l’art. 53 cpv. 2, dove il sussidio viene applicato d’ufficio.
+
 C. Decisioni in merito alla domanda di sussidio
 1Il Consiglio di Stato fa decidere nel merito delle domande di sussidio retroattivo.
 Art. 55
-
 2Le stesse sono accolte solo se suffragate da motivazioni particolari e fondate.
 3La negligenza nell’inoltro dell’istanza di sussidio nei termini stabiliti dal regolamento non è considerata
-
 motivo valido per il riconoscimento del sussidio nella forma retroattiva.
 D. Diritto previgente
 1I sussidi retroattivi rispetto all’entrata in vigore della presente legge sono calcolati secondo il
@@ -523,13 +542,16 @@ Il sussidio per le persone iscritte in forme particolari di assicurazione deﬁn
 della presente legge non può oltrepassare l’importo del premio effettivo a loro carico.
 SEZIONE III
 Restituzione di sussidi e condono
-A. Restituzione dei sussidi indebitamente percepiti e condono
-1I sussidi indebitamente percepiti devono essere restituiti dal beneﬁciario all’assicuratore presso
-Art. 59
-il quale egli è affiliato.
-2Per ciò che concerne la restituzione di tali sussidi o il condono dell’obbligo di restituirli, sono applicabili per
-analogia le prescrizioni relative alla legge federale sull’assicurazione per la vecchiaia e i superstiti, del 20
-dicembre 1946.
+A. Restituzione dei sussidi indebitamente
+percepiti e condono
+1
+Art. 5913)
+Le riduzioni di premio indebitamente percepite devono essere restituite dal beneﬁciario
+all’assicuratore presso il quale egli è aﬃliato, oppure all’Amministrazione cantonale nel caso di pagamenti
+diretti all’assicurato giusta l’art. 39 cpv. 1 seconda frase, o nei casi di perdita della PC AVS/AI.
+2
+Per la restituzione o il condono dell’obbligo di restituzione, è applicabile per analogia la Legge sulla parte
+generale del diritto delle assicurazioni sociali (LPGA), del 6 ottobre 2000.
 B. Domanda di condono
 Art. 60
 La domanda di condono dell’obbligo di restituzione di sussidi indebitamente percepiti è rivolta
@@ -545,26 +567,25 @@ Art. 62
 2Il conteggio di cui al cpv. 1 si riferisce ad un anno civile.
 TITOLO V
 Pianificazione
-A. Scopo e oggetto4)
-Art. 635)
+A. Scopo e oggetto14)
+Art. 6315)
 La pianiﬁcazione, ai sensi della legislazione federale in materia di assicurazione malattia,
 deﬁnisce il fabbisogno della popolazione nel settore sociosanitario e delle cure e promuove un utilizzo
 razionale e parsimonioso delle risorse.
-B. Elaborazione6)
-Art. 647)
+
+B. Elaborazione16)
+Art. 6417)
 Il Consiglio di Stato elabora la pianiﬁcazione in collaborazione con la Commissione della
 pianiﬁcazione sanitaria, nella quale sono rappresentati tutti gli ambienti interessati, consultando le
 Conferenze regionali della sanità, nelle quali sono rappresentati tutti gli ambienti interessati di ogni regione.
-C. Competenze
-del Gran Consiglio8)
-Art. 659)
+C. Competenze del Gran Consiglio 18)
+Art. 6519)
 Il Consiglio di Stato trasmette con un messaggio la pianiﬁcazione al Gran Consiglio, il quale
-
 sulla base di un rapporto commissionale la approva o la respinge o la modiﬁca sentito il parere scritto del
 Consiglio di Stato e della Commissione della gestione e delle finanze.
-D. Revisione10)
+D. Revisione20)
 1
-Art. 6611)
+Art. 6621)
 La revisione della pianiﬁcazione avviene secondo la periodicità richiesta dalla legislazione
 federale applicando la medesima procedura prevista per l’adozione.
 2
@@ -612,17 +633,25 @@ stipulano convenzioni concernenti le norme intese a garantire la qualità delle 
 2Le norme di cui al cpv. 1 possono essere incluse nelle convenzioni tariffali.
 3Se stipulate in modo separato, le convenzioni relative alla garanzia di qualità concernenti il Cantone Ticino
 sono approvate dal Consiglio di Stato.
+
 L’atto di approvazione è pubblicato nel Bollettino ufficiale.
 TITOLO VII
 Disposizioni varie
 A. Ricoveri ospedalieri fuori Cantone
-1Il Consiglio di Stato designa l’istanza deputata a veriﬁcare se sono adempiuti i requisiti per
-Art. 72
-l’assunzione da parte del Cantone dei costi di cui all’art. 41 cpv. 3 LAMal in caso di ricovero ospedaliero
-
-fuori Cantone.
-2Tale istanza rilascia inoltre le garanzie finanziarie giusta l’art. 41 cpv. 3 LAMal ai sensi dei disposti vigenti.
-3Il regolamento definisce i criteri che disciplinano la materia di cui ai cpv. 1 e cpv. 2.
+1
+Art. 7222)
+Il Consiglio di Stato:
+a) stipula con gli ospedali situati fuori Cantone le convenzioni relative alla determinazione della tariﬀa a
+carico del Cantone Ticino in virtù dell’art. 41 cpv. 3 LAMal;
+b)
+designa l’istanza deputata a veriﬁcare se sono adempiuti i requisiti per l’assunzione da parte del
+Cantone dei costi di cui all’art. 41 cpv. 3 LAMal in caso di ricovero ospedaliero o di trattamento
+ambulatoriale fuori Cantone.
+2
+L’istanza di cui al cpv. 1 lett. b) rilascia inoltre le garanzie ﬁnanziarie giusta l’art. 41 cpv. 3 LAMal ai sensi
+dei disposti vigenti.
+3
+Il regolamento definisce i criteri che disciplinano la materia di cui ai cpv. 1 e 2.
 B. Profarmacia
 Art. 73
 Per la dispensazione e la vendita al pubblico dei medicamenti fanno stato i disposti della Legge
@@ -646,13 +675,17 @@ Tribunale cantonale delle assicurazioni.
 2È applicabile per analogia la Legge di procedura per le cause davanti al Tribunale cantonale delle
 assicurazioni.
 C. Altre contestazioni
-Art. 7612) 1Contro le decisioni emesse in virtù della presente legge, è data facoltà di reclamo all’organo
-amministrativo che le ha emesse entro 30 giorni dalla notificazione.
-2Contro le decisioni su reclamo di cui al cpv. 1, è data facoltà di ricorso al Tribunale cantonale delle
+1
+Art. 7623)
+Contro le decisioni emesse in virtù della presente legge, è data facoltà di reclamo all’organo
+amministrativo che le ha emesse entro 30 giorni dalla notiﬁcazione. È applicabile la Legge di procedura per
+le cause amministrative.
+2
+Contro le decisioni su reclamo di cui al cpv. 1, è data facoltà di ricorso al Tribunale cantonale delle
 assicurazioni entro 30 giorni dalla notificazione.
-3Contro le decisioni concernenti la garanzia dell’assunzione dei costi per le ospedalizzazioni fuori Cantone
+3
+Contro le decisioni concernenti la garanzia dell’assunzione dei costi per le ospedalizzazioni fuori Cantone
 non è dato reclamo e vi è facoltà di ricorso diretta al Tribunale cantonale delle assicurazioni.
-4È applicabile la Legge di procedura per le cause amministrative.
 CAPITOLO II
 Tribunale arbitrale
 Definizione, composizione e norme di procedura
@@ -662,9 +695,12 @@ giurisdizione su tutto il Cantone.
 2Il Tribunale arbitrale si compone di un presidente neutrale e, in numero uguale, di una rappresentanza di
 ciascuno degli assicuratori e dei fornitori di prestazioni.
 3L’organizzazione e la procedura del Tribunale arbitrale sono regolate dal Consiglio di Stato.
-4Le convenzioni tariﬀali o relative al controllo della qualità delle prestazioni possono prevedere una
+4
+Le convenzioni tariﬀali o relative al controllo della qualità delle prestazioni possono prevedere una
 Commissione cantonale paritetica per una procedura di conciliazione.
-In questo caso il Tribunale arbitrale può essere adito solo dopo aver esperito una procedura conciliativa.
+In questo caso il Tribunale arbitrale può essere adito solo dopo aver esperito una procedura conciliativa,
+entro 30 giorni dalla notifica della risoluzione della Commissione paritetica.24)
+
 CAPITOLO III
 Sentenze dei Tribunali
 Trasmissione
@@ -675,7 +711,6 @@ legge, sono trasmesse al Consiglio di Stato nel rispetto dell’art. 84 LAMal.
 TITOLO IX
 Disposizioni penali
 A. Contravvenzioni
-
 1Può essere punito con una multa da fr. 50.-- a fr. 500.-- chiunque:
 Art. 79
 a) si sottrae in tutto o in parte all’obbligo di assicurarsi, così che nei suoi confronti deve essere emesso un
@@ -686,7 +721,6 @@ lett. b), c) LAMal.
 3Sono riservati i disposti del Codice penale qualora la contravvenzione sia legata a un crimine o a un delitto
 passibili di una pena più grave.
 4La complicità e l’istigazione a commettere una contravvenzione sono parimenti punibili.
-
 B. Prescrizione
 Art. 80
 Riservato il cpv. 3, le contravvenzioni di cui all’art. 85 si prescrivono nel termine di cinque anni
@@ -725,55 +759,104 @@ b) il Decreto legislativo concernente le vie di diritto in caso di ospedalizzazi
 C. Entrata in vigore
 Art. 86
 Trascorsi i termini per l’esercizio del referendum, la presente legge, unitamente al suo allegato di
+
 modiﬁca di altre leggi, è pubblicata nel Bollettino uﬃciale delle leggi e degli atti esecutivi del Cantone Ticino
 ed entra in vigore con effetto retroattivo al 1° gennaio 1996.
 
 Pubblicato nel BU 1997, 379.
+
 Note:
 1)
 
-Cpv. modificato dalla L 1.12.1998; in vigore dal 12.2.1999 - BU 1999, 41.
+Cpv. abrogato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
 
 2)
 
-Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 51.
+Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
 
 3)
 
-Art. modificato dalla L 24.6.2002; in vigore dal 1.1.2003 - BU 2002, 420.
+Cpv. modificato dalla L 1.12.1998; in vigore dal 12.2.1999 - BU 1999, 41.
 
 4)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. modificato dalla L 14.12.2004; in vigore dal 1.1.2005 - BU 2005, 51.
 
 5)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Nota marginale modificata dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
 
 6)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
 
 7)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Nota marginale modificata dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
 
 8)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Cpv. introdotto dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
 
 9)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
 
 10)
 
-Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Titolo modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
 
 11)
 
-Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+Art. modificato dalla L 10.5.2006; in vigore dal 1.1.2007 - BU 2006, 203.
 
 12)
 
-Art. modificato dalla L 1.12.1998; in vigore dal 12.2.1999 - BU 1999, 41.
+Art. modificato dalla L 24.6.2002; in vigore dal 1.1.2003 - BU 2002, 420.
+
+13)
+
+Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+
+14)
+
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+15)
+
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+16)
+
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+17)
+
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+18)
+
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+19)
+
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+20)
+
+Nota marginale modificata dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+21)
+
+Art. modificato dalla L 5.6.2001; in vigore dal 1.7.2001 - BU 2001, 264.
+
+22)
+
+Art. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
+
+23)
+Art. modiﬁcato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203; precedente modiﬁca:
+BU 1999, 41.
+24)
+
+Cpv. modificato dalla L 10.5.2006; in vigore dal 4.7.2006 - BU 2006, 203.
