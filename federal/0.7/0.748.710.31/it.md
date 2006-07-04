@@ -4,8 +4,8 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protocollo del 24 febbraio 1988 per la repressione degli atti illeciti di violenza negli aeroporti adibiti all'aviazione civile internazionale, complementare alla Convenzione per la repressione di atti illeciti contro la sicurezza dell'aviazione civile, fatta a Montreal il 23 settembre 1971"
 lang: "it"
-version: "2005-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20050909/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20050909-it-pdf-a.pdf"
+version: "2006-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20060705/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20060705-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approvato dall’Assemblea federale il 18 giugno 19902
 Ratificato dalla Svizzera con strumento depositato il 9 ottobre 1990
 Entrato in vigore per la Svizzera l’8 novembre 1990
 
-(Stato 15 novembre 2005)
+(Stato 25 luglio 2006)
 
 Gli Stati parti al presente protocollo,
 considerando che gli atti illeciti di violenza che pongono a repentaglio o sono di
@@ -54,7 +54,7 @@ presente Raccolta.
 2
 RU 1990 1934
 3
-RS 0.748.710.3. Le modificazioni menzionate all'art. II sono state inserite nella Conv.
+RS 0.748.710.3. Le modifiche menzionate all’art. II sono state inserite nella Conv.
 menzionata.
 4
 RS 0.748.710.3
@@ -172,7 +172,7 @@ autentici redatti in lingua francese, inglese, spagnola e russa.
 Repressione di atti illeciti contro la sicurezza
 dell’aviazione civile – Prot.
 
-Campo d’applicazione il 9 settembre 2005
+Campo d'applicazione il 5 luglio 200610
 Stati partecipanti
 
 Ratifica
@@ -182,6 +182,7 @@ successione (S)
 
 Albania
 Algeria
+Andorra*
 Arabia Saudita
 Argentina
 Armenia
@@ -217,12 +218,10 @@ Corea (Sud)
 Costa Rica
 Croazia
 Cuba
-Danimarca
-Isole Faeröer
-Dominica
 
 29 aprile
 6 ottobre
+22 maggio
 21 febbraio
 12 febbraio
 10 settembre
@@ -258,14 +257,14 @@ Dominica
 22 aprile
 12 giugno
 31 ottobre
-23 novembre
-27 settembre
-26 luglio
+
+10
 
 Entrata in vigore
 
 2002 A
 1995 A
+2006 A
 1989
 1992
 2002 A
@@ -301,12 +300,10 @@ Entrata in vigore
 2003
 1993 S
 2001 A
-1989
-1994
-2005 A
 
 29 maggio
 5 novembre
+21 giugno
 6 agosto
 13 marzo
 10 ottobre
@@ -342,12 +339,10 @@ Entrata in vigore
 22 maggio
 8 ottobre
 30 novembre
-23 dicembre
-1° ottobre
-25 agosto
 
 2002
 1995
+2006
 1989
 1992
 2002
@@ -381,9 +376,10 @@ Entrata in vigore
 2003
 1991
 2001
-1989
-1994
-2005
+
+Una versione del campo d’applicazione aggiornata è pubblicata sul sito internet del DFAE
+(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+
 5
 
 0.748.710.31
@@ -397,6 +393,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Danimarca
+Isole Faeröer
+Dominica
 Ecuador
 Egitto
 El Salvador
@@ -438,10 +437,10 @@ Kirghizistan
 Kuwait
 Laos
 Lettonia
-Libano
-Liberia
-Libia
 
+23 novembre
+27 settembre
+26 luglio
 4 marzo
 25 luglio
 8 aprile
@@ -483,14 +482,14 @@ Libia
 8 marzo
 7 ottobre
 13 aprile
-27 maggio
-10 marzo
-26 luglio
 
 6
 
 Entrata in vigore
 
+1989
+1994
+2005 A
 2004 A
 2000
 1998
@@ -532,10 +531,10 @@ Entrata in vigore
 1989
 2002 A
 1997 A
-1996
-2003
-1996 A
 
+23 dicembre
+1° ottobre
+25 agosto
 3 aprile
 24 agosto
 8 maggio
@@ -577,10 +576,10 @@ Entrata in vigore
 6 agosto
 6 novembre
 13 maggio
-26 giugno
-9 aprile
-25 agosto
 
+1989
+1994
+2005
 2004
 2000
 1998
@@ -622,9 +621,6 @@ Entrata in vigore
 1989
 2002
 1997
-1996
-2003
-1996
 
 0.748.710.31
 
@@ -638,6 +634,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Libano
+Liberia
+Libia
 Liechtenstein
 Lituania
 Lussemburgo
@@ -656,6 +655,7 @@ Monaco
 Mongolia
 Mozambico
 Myanmar
+Namibia
 Nauru
 Nicaragua
 Nigeria
@@ -663,6 +663,7 @@ Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi*
+Aruba
 Pakistan
 Palau
 Panama
@@ -671,17 +672,15 @@ Paraguay
 Perù
 Polonia
 Portogallo
+Qatar
 Regno Unito*
 Isola di Man
 Repubblica Ceca
 Repubblica Centroafricana
-Romania
-Ruanda
-Russia
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
 
+27 maggio
+10 marzo
+26 luglio
 26 febbraio
 4 dicembre
 14 novembre
@@ -700,6 +699,7 @@ Samoa
 22 settembre
 16 gennaio
 20 maggio
+4 novembre
 19 agosto
 23 aprile
 25 marzo
@@ -707,6 +707,7 @@ Samoa
 2 agosto
 27 novembre
 11 luglio
+12 dicembre
 26 settembre
 12 ottobre
 10 aprile
@@ -715,19 +716,17 @@ Samoa
 7 giugno
 12 agosto
 18 dicembre
+17 giugno
 15 novembre
 14 febbraio
 25 marzo
 1° luglio
-3 settembre
-16 maggio
-31 marzo
-11 giugno
-29 novembre
-9 luglio
 
 Entrata in vigore
 
+1996
+2003
+1996 A
 2001 A
 1996 A
 2003
@@ -747,12 +746,14 @@ Entrata in vigore
 2003 A
 1996 A
 2005 A
+2005 A
 2002 A
 2003 A
 1990
 1999
 1992 A
 1995
+2005
 2000
 1995 A
 1996 A
@@ -761,17 +762,15 @@ Entrata in vigore
 1989
 2004
 2001
+2003 A
 1990
 1997
 1993 S
 1991 A
-1998
-2002
-1989
-1990 A
-1991
-1998 A
 
+26 giugno
+9 aprile
+25 agosto
 28 marzo
 3 gennaio
 14 dicembre
@@ -790,6 +789,7 @@ Entrata in vigore
 22 ottobre
 15 febbraio
 21 giugno
+4 dicembre
 18 settembre
 23 maggio
 24 aprile
@@ -797,6 +797,7 @@ Entrata in vigore
 1° settembre
 27 dicembre
 10 agosto
+12 dicembre
 26 ottobre
 11 novembre
 10 maggio
@@ -805,17 +806,15 @@ Entrata in vigore
 6 agosto
 11 settembre
 17 gennaio
+17 luglio
 15 dicembre
 14 febbraio
 1° gennaio
 31 luglio
-3 ottobre
-15 giugno
-6 agosto
-11 luglio
-29 dicembre
-8 agosto
 
+1996
+2003
+1996
 2001
 1997
 2003
@@ -835,12 +834,14 @@ Entrata in vigore
 2003
 1996
 2005
+2005
 2002
 2003
 1990
 1999
 1992
 1995
+2005
 2000
 1995
 1996
@@ -849,16 +850,11 @@ Entrata in vigore
 1989
 2004
 2002
+2003
 1990
 1997
 1993
 1991
-1998
-2002
-1989
-1990
-1991
-1998
 7
 
 0.748.710.31
@@ -872,9 +868,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Romania
+Ruanda
+Russia
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
 Seicelle
 Senegal
-Serbia e Montenegro
+Serbia
 Singapore
 Siria
 Slovacchia
@@ -887,6 +889,7 @@ Sudan
 Suriname
 Svezia
 Svizzera
+São Tomé e Príncipe
 Tagikistan
 Tanzania
 Thailandia
@@ -901,8 +904,15 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
+Vanuatu
 Vietnam
 
+3 settembre
+16 maggio
+31 marzo
+11 giugno
+29 novembre
+9 luglio
 21 maggio
 24 marzo
 6 settembre
@@ -918,6 +928,7 @@ Vietnam
 27 marzo
 26 luglio
 9 ottobre
+8 maggio
 29 febbraio
 9 marzo
 14 maggio
@@ -932,10 +943,17 @@ Vietnam
 7 settembre
 3 dicembre
 7 febbraio
+9 novembre
 25 agosto
 
 Entrata in vigore
 
+1998
+2002
+1989
+1990 A
+1991
+1998 A
 2004 A
 2003
 2001 S
@@ -951,6 +969,7 @@ Entrata in vigore
 2003 A
 1990
 1990
+2006 A
 1996 A
 2004
 1996 A
@@ -965,8 +984,15 @@ Entrata in vigore
 1988
 1998 A
 1994 A
+2005 A
 1999 A
 
+3 ottobre
+15 giugno
+6 agosto
+11 luglio
+29 dicembre
+8 agosto
 20 giugno
 24 marzo
 27 aprile
@@ -982,6 +1008,7 @@ Entrata in vigore
 26 aprile
 25 agosto
 8 novembre
+7 giugno
 30 giugno
 8 aprile
 13 giugno
@@ -996,8 +1023,15 @@ Entrata in vigore
 6 agosto
 2 gennaio
 9 marzo
+9 dicembre
 24 settembre
 
+1998
+2002
+1989
+1990
+1991
+1998
 2004
 2003
 1992
@@ -1013,6 +1047,7 @@ Entrata in vigore
 2003
 1990
 1990
+2006
 1996
 2004
 1996
@@ -1027,12 +1062,12 @@ Entrata in vigore
 1989
 1999
 1994
+2005
 1999
 
 * Riserve e dichiarazioni.
-
-Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, in lingua inglese, possono
-essere consultati all’indirizzo Internet del Governo degli Stati Uniti: www.state.gov o ottenuti
-presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi si possono
+consultare sul sito internet dell’Organizzazione dell’aviazione civile internazionale:
+http://www.icao.int/cgi/goto_leb_fr.pl?icao/fr/leb/treaty_f.htm od ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 8
