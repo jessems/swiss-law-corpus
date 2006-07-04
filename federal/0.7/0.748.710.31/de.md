@@ -4,8 +4,8 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protokoll vom 24. Februar 1988 zur Bekämpfung widerrechtlicher gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, in Ergänzung des am 23. September 1971 in Montreal beschlossenen Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt"
 lang: "de"
-version: "2005-09-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20050909/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20050909-de-pdf-a.pdf"
+version: "2006-07-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20060705/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20060705-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19902
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Oktober 1990
 In Kraft getreten für die Schweiz am 8. November 1990
 
-(Stand am 15. November 2005)
+(Stand am 25. Juli 2006)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass widerrechtliche gewalttätige Handlungen, welche die Sicherheit von Personen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, gefährden oder zu gefährden geeignet sind oder eine Gefahr für den sicheren Betrieb
@@ -155,7 +155,7 @@ Sicherheit der Zivilluftfahrt – Prot.
 
 0.748.710.31
 
-Geltungsbereich am 9. September 2005
+Geltungsbereich am 5. Juli 20069
 Vertragsstaaten
 
 Ratifikation
@@ -168,6 +168,7 @@ In-Kraft-Treten
 Ägypten
 Albanien
 Algerien
+Andorra*
 Äquatorialguinea
 Argentinien
 Armenien
@@ -202,10 +203,6 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
-Fidschi
-Finnland
-Frankreich*
-Gabun
 
 25. Juli
 2000
@@ -213,6 +210,8 @@ Gabun
 2002 B
 6. Oktober
 1995 B
+22. Mai
+2006 B
 14. Januar
 2004 B
 12. Februar
@@ -273,24 +272,19 @@ Gabun
 8. April
 1998
 22. Dezember 1993 B
-21. September 1992 B
-3. April
-1998
-6. September 1989
-13. August
-2003
 
 24. August
 2000
 29. Mai
 2002
 5. November 1995
+21. Juni
+2006
 13. Februar
 2004
 13. März
 1992
-10. Oktober
-2002
+10. Oktober 2002
 22. April
 2000
 14. Januar
@@ -300,8 +294,7 @@ Gabun
 1996
 27. Juli
 2005
-12. Oktober
-2002
+12. Oktober 2002
 6. August
 1989
 20. Mai
@@ -334,8 +327,7 @@ Gabun
 14. Mai
 2005
 23. Dezember 1989
-1. Oktober
-1994
+1. Oktober 1994
 25. Mai
 1994
 25. August
@@ -348,13 +340,12 @@ Gabun
 1998
 21. Januar
 1994
-21. Oktober
-1992
-3. Mai
-1998
-6. Oktober
-1989
-12. September 2003
+
+9
+
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+
 5
 
 0.748.710.31
@@ -370,6 +361,10 @@ Nachfolgeerklärung
 
 In-Kraft-Treten
 
+Fidschi
+Finnland
+Frankreich*
+Gabun
 Gambia
 Georgien
 Ghana
@@ -394,6 +389,7 @@ Kamerun
 Kanada
 Kap Verde
 Kasachstan
+Katar
 Kenia
 Kirgisistan
 Kolumbien
@@ -409,12 +405,13 @@ Liberia
 Libyen
 Liechtenstein
 Litauen
-Luxemburg
-Madagaskar
-Malediven
-Mali
-Malta
 
+21. September 1992 B
+3. April
+1998
+6. September 1989
+13. August
+2003
 16. Juni
 2000 B
 15. Februar
@@ -460,6 +457,8 @@ Malta
 12. September 2002 B
 18. Mai
 1995 B
+17. Juni
+2003 B
 5. Oktober
 1995
 28. Februar
@@ -489,16 +488,12 @@ Malta
 26. Februar
 2001 B
 4. Dezember 1996 B
-14. November 2003
-30. März
-1998
-22. März
-1999 B
-31. Oktober
-1990 B
-14. Juni
-1991 B
 
+21. Oktober 1992
+3. Mai
+1998
+6. Oktober 1989
+12. September 2003
 16. Juli
 2000
 17. März
@@ -510,8 +505,7 @@ Malta
 25. Mai
 1991
 10. November 1994
-31. Oktober
-1998
+31. Oktober 1998
 19. Juli
 2002
 19. Februar
@@ -533,16 +527,16 @@ Malta
 17. September 2005
 24. Mai
 1998
-18. Oktober
-1992
+18. Oktober 1992
 8. Dezember 1996
 12. April
 2003
 1. September 1993
-12. Oktober
-2002
+12. Oktober 2002
 17. Juni
 1995
+17. Juli
+2003
 4. November 1995
 29. März
 2000
@@ -552,8 +546,7 @@ Malta
 1995
 27. Juli
 1990
-8. Oktober
-1991
+8. Oktober 1991
 30. November 2001
 6. August
 1989
@@ -570,14 +563,6 @@ Malta
 2001
 3. Januar
 1997
-14. Dezember 2003
-29. April
-1998
-21. April
-1999
-30. November 1990
-14. Juli
-1991
 
 6
 
@@ -595,6 +580,11 @@ Nachfolgeerklärung
 
 In-Kraft-Treten
 
+Luxemburg
+Madagaskar
+Malediven
+Mali
+Malta
 Marokko
 Marshallinseln
 Mauretanien
@@ -607,10 +597,12 @@ Monaco
 Mongolei
 Mosambik
 Myanmar
+Namibia
 Nauru
 Neuseeland
 Nicaragua
 Niederlande*
+Aruba
 Nigeria
 Norwegen
 Oman
@@ -630,15 +622,17 @@ Russland
 St. Lucia
 St. Vincent und die Grenadinen
 Samoa
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
-Serbien und Montenegro
-Seychellen
-Singapur
-Slowakei
+São Tomé und Príncipe
 
+14. November 2003
+30. März
+1998
+22. März
+1999 B
+31. Oktober
+1990 B
+14. Juni
+1991 B
 15. Februar
 2002
 30. Mai
@@ -661,6 +655,7 @@ Slowakei
 2003 B
 20. Mai
 1996 B
+4. November 2005 B
 19. August
 2005 B
 2. August
@@ -669,6 +664,7 @@ Slowakei
 2002 B
 11. Juli
 1995
+12. Dezember 2005
 25. März
 2003 B
 29. Mai
@@ -700,21 +696,17 @@ Slowakei
 29. November 1991
 9. Juli
 1998 B
-21. Februar
-1989
-26. Juli
-1990
-9. Oktober
-1990
-24. März
-2003
-6. September 2001 N
-21. Mai
-2004 B
-22. November 1996 B
-20. März
-1995 N
+8. Mai
+2006 B
 
+14. Dezember 2003
+29. April
+1998
+21. April
+1999
+30. November 1990
+14. Juli
+1991
 17. März
 2002
 6. August
@@ -730,18 +722,19 @@ Slowakei
 1997
 21. Januar
 1994
-22. Oktober
-1999
+22. Oktober 1999
 15. Februar
 2003
 21. Juni
 1996
+4. Dezember 2005
 18. September 2005
 1. September 1999
 23. Mai
 2002
 10. August
 1995
+12. Dezember 2005
 24. April
 2003
 28. Juni
@@ -749,8 +742,7 @@ Slowakei
 27. Dezember 1992
 27. Januar
 1990
-26. Oktober
-2000
+26. Oktober 2000
 11. November 1995
 10. Mai
 1996
@@ -767,8 +759,7 @@ Slowakei
 2002
 15. Juni
 2002
-3. Oktober
-1998
+3. Oktober 1998
 6. August
 1989
 11. Juli
@@ -776,20 +767,8 @@ Slowakei
 29. Dezember 1991
 8. August
 1998
-6. August
-1989
-25. August
-1990
-8. November 1990
-24. März
-2003
-27. April
-1992
-20. Juni
-2004
-22. Dezember 1996
-1. Januar
-1993
+7. Juni
+2006
 7
 
 0.748.710.31
@@ -805,6 +784,14 @@ Nachfolgeerklärung
 
 In-Kraft-Treten
 
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Singapur
+Slowakei
 Slowenien
 Spanien
 Sri Lanka
@@ -827,14 +814,28 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
+Vanuatu
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich*
 Insel Man
 Vietnam
 Zentralafrikanische Republik
-Zypern
 
+21. Februar
+1989
+26. Juli
+1990
+9. Oktober
+1990
+24. März
+2003
+6. September 2001 N
+21. Mai
+2004 B
+22. November 1996 B
+20. März
+1995 N
 27. Mai
 1992 N
 8. Mai
@@ -875,6 +876,7 @@ Zypern
 3. Dezember 1998 B
 7. Februar
 1994 B
+9. November 2005 B
 9. März
 1989
 19. Oktober
@@ -886,17 +888,28 @@ Zypern
 1999 B
 1. Juli
 1991 B
-23. April
-2002 B
 
+6. August
+1989
+25. August
+1990
+8. November 1990
+24. März
+2003
+27. April
+1992
+20. Juni
+2004
+22. Dezember 1996
+1. Januar
+1993
 25. Juni
 1991
 7. Juni
 1991
 13. März
 1997
-21. Oktober
-1998
+21. Oktober 1998
 14. Juni
 2000
 26. April
@@ -933,6 +946,7 @@ Zypern
 1999
 9. März
 1994
+9. Dezember 2005
 6. August
 1989
 18. November 1994
@@ -942,15 +956,46 @@ Zypern
 24. September 1999
 31. Juli
 1991
-23. Mai
-2002
-
-*
 
 8
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Regierung der Vereinigten Staaten von Amerika:
-www.state.gov eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
+0.748.710.31
+
+Bekämpfung widerrechtlicher Handlungen gegen die
+Sicherheit der Zivilluftfahrt – Prot.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Zypern
+
+23. April
+
+*
+
+In-Kraft-Treten
+
+2002 B
+
+23. Mai
+
+2002
+
+Vorbehalte und Erklärungen
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internet-Seite der
+Internationalen Zivilluftfahrtsorganisation:
+http://www.icao.int/cgi/goto_leb_fr.pl?icao/fr/leb/treaty_f.htm eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+9
+
+0.748.710.31
+
+10
+
+Luftfahrt
