@@ -1,58 +1,52 @@
 ---
 jurisdiction: "NE"
 number: "821.123.004"
-title: "Arrêté approuvant le contrat sur la valeur du point TARMED"
+title: "Arrêté approuvant le contrat sur la valeur du point TARMED applicable aux hôpitaux publics, à l’INAP et aux cliniques privées"
 lang: "fr"
-version: "2004-08-30"
-source: "https://www.lexfind.ch/tolv/61863/fr"
+version: "2006-07-05"
+source: "https://www.lexfind.ch/tolv/61865/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11691"
 format: "pdf"
 ---
 
 821.123.004
-30
-août
-2004
+5
+juillet
+2006
 
 Arrêté
 approuvant le contrat sur la valeur du point TARMED
+applicable aux hôpitaux publics, à l’INAP et aux cliniques
+privées
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
-vu la convention-cadre TARMED entre SantéSuisse et Les Hôpitaux H+
-(H+), du 13 mai 2002, et approuvée par le Conseil fédéral le 29 septembre
-2002;
-malgré l'avis défavorable, du 17 mars 2004, du surveillant des prix;
-sur la proposition de la conseillère d'Etat, cheffe du Département de la
-justice, de la santé et de la sécurité,
+vu la convention-cadre TARMED entre santésuisse et Les Hôpitaux H+ (H+),
+du 13 mai 2002, et approuvée par le Conseil fédéral le 29 septembre 2002;
+vu la lettre du surveillant des prix, du 30 mai 2006, aux termes de laquelle il
+déclare renoncer à formuler une recommandation;
+sur la proposition du conseiller d'Etat, chef du Département de la santé et des
+affaires sociales,
 arrête:
 
-Article premier Le contrat sur la valeur du point TARMED signé le
-9 février 2004 entre SantéSuisse, d'une part, et l'Association neuchâteloise
-des établissements pour malades (ANEM), la Clinique La Tour S.A. et la
-Clinique Montbrillant S.A., d'autre part, valable dès le 1er janvier 2004, est
-approuvé.
-Art. 2 Les arguments justifiant de s'écarter de la recommandation du
-surveillant des prix, conformément à l'article 14, alinéa 2, de la loi fédérale
-sur la surveillance des prix (LSPr)2), sont disponibles auprès du service
-cantonal de la santé publique.
-Art. 3
-
-1
-
-Le présent arrêté entre immédiatement en vigueur.
-
+Article premier Le contrat sur la valeur du point TARMED, signé le 23
+décembre 2005 entre santésuisse, d'une part, et les hôpitaux publics
+représentés par l'Association neuchâteloise des établissements pour malades
+(ANEM), l’Institut neuchâtelois d’anatomie pathologique (INAP) ainsi que la
+Clinique La Tour SA et la Clinique Montbrillant SA, d'autre part, valable dès le
+1er janvier 2006, est approuvé.
+Art. 2 1Le présent arrêté, qui annule et remplace l’arrêté approuvant le contrat
+sur la valeur du point TARMED, du 30 août 20042), entre immédiatement en
+vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-o
-
-FO 2004 N 68
+FO 2006 No 51
 1)
 RS 832.10
 2)
-RS 942.20
+FO 2004 N° 68
 
 1
