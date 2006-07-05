@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 25.01"
 title: "Règlement d'application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2002-03-01"
-source: "https://www.lexfind.ch/tolv/170664/fr"
+version: "2006-07-06"
+source: "https://www.lexfind.ch/tolv/170666/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
@@ -12,6 +12,7 @@ format: "pdf"
 Règlement d'application de la loi sur le ramonage
 et les contrôles spécifiques des émanations de
 fumée
+(RRam)
 
 L 5 25.01
 
@@ -20,28 +21,27 @@ du 24 mars 1982
 (Entrée en vigueur : 3 avril 1982)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983; (3)
-vu l'ordonnance sur la protection de l'air, du 16 décembre 1985 (état le 1 er janvier 1992);(6)
-vu la loi sur le ramonage et les contrôles spécifiques des émanations de fumée, du 17 décembre 1981, (3)
+vu la loi fédérale sur la protection de l'environnement, du 7 octobre 1983; (12)
+vu l'ordonnance sur la protection de l'air, du 16 décembre 1985; (12)
+vu la loi sur le ramonage et les contrôles spécifiques des émanations de fumée, du 17 décembre 1981, (12)
 arrête :
 
 Chapitre I Autorités compétentes
 Art. 1 (11) Département
-1 Le département des constructions et des technologies de l'information (ci-après département) est chargé de l'application du présent règlement.
+1 Le département des constructions et des technologies de l'information (ci‑après : département) est chargé de l'application du présent règlement.
 2 Il dispose du concours de la sécurité civile et d'une commission consultative.
 3 Il peut déléguer certains travaux à d'autres départements.
 Art. 2 Commission consultative
-1 La commission consultative est composée de :
-a) le directeur de la sécurité civile; (11)
-b) le chef du service cantonal de la protection de l'air; (11)
-c) l'ingénieur conseil de la Ville de Genève;
-d) le chef du service de l'énergie de la Ville de Genève; (6)
-e) le président de l'Association des maîtres ramoneurs du canton de Genève;
-f) le président de la commission technique de l'Association des maîtres ramoneurs du canton de Genève;
-g) le président du syndicat des ouvriers ramoneurs;
-h) un membre de la commission technique de l'Association professionnelle des gérants et courtiers en immeubles;
-i) le président du rassemblement en faveur d'une politique sociale du logement;
-j) un représentant d'associations de techniciens en chauffage et en climatisation. (3)
+1 Sont membres de la commission consultative :
+a) le directeur de la sécurité civile;
+b) le directeur du service cantonal de protection de l'air;
+c) le chef du service de l'énergie de la Ville de Genève;
+d) le président de l'Association des maîtres ramoneurs du canton de Genève;
+e) le président de la commission technique de l'Association des maîtres ramoneurs du canton de Genève;
+f) le président du syndicat des ouvriers ramoneurs;
+g) un membre de la commission technique de l'Association professionnelle des gérants et courtiers en immeubles;
+h) le président du rassemblement en faveur d'une politique sociale du logement;
+i) un représentant d'associations de techniciens en chauffage et en climatisation. (12)
 2 La présidence de la commission est assurée de droit par le directeur de la sécurité civile. (11)
 3 La commission est convoquée par son président lorsque les circonstances le justifient, mais au moins une fois par année.
 4 La commission rend ses préavis à la majorité des membres présents. Le président départage en cas d'égalité des voix.
@@ -71,8 +71,9 @@ Art. 7 Ramonage par arrondissement
 2 Le département peut déroger à l'alinéa 1, dans des cas spéciaux et à la demande du propriétaire, du locataire ou du maître ramoneur officiel, en autorisant un maître ramoneur officiel
 à exécuter des travaux dans un autre arrondissement que le sien.
 3 Le maître ramoneur officiel de l'arrondissement concerné doit être informé de la dérogation accordée par le département.
-Art. 8 Tableau
-Le tableau des arrondissements est affiché au département, dans les mairies et dans les postes de police du canton.
+Art. 8 (12) Nombre d'arrondissements
+1 Le territoire est divisé en 7 arrondissements de ramonage.
+2 La carte des arrondissements peut être consultée auprès du département.
 Art. 9 Retrait
 1 Le département peut retirer, en tout temps, la concession accordée au maître ramoneur officiel qui a contrevenu de façon grave ou répétée aux devoirs de sa fonction.
 2 Le retrait de la concession peut être accompagné d'une amende. Il ne donne droit à aucune indemnité.
@@ -92,8 +93,8 @@ h) inscrire au fur et à mesure, dans un carnet à souche, les travaux effectué
 i) donner les renseignements nécessaires relatifs à leur profession et tenir à la disposition des intéressés la loi sur le ramonage et les contrôles spécifiques des émanations de
 fumées, du 17 décembre 1981, et le présent règlement;
 j) engager exclusivement des ouvriers ramoneurs au bénéfice d'un certificat de fin d'apprentissage (certificat fédéral de capacité ou équivalent), sous réserve de dérogations
-accordées par le département en cas de pénurie de main-d'oeuvre;
 
+accordées par le département en cas de pénurie de main-d'oeuvre;
 k) tenir son personnel au courant de toutes les dispositions légales fédérales et cantonales ainsi que des directives intéressant l'exécution du travail;
 l) participer, ainsi que son personnel, aux cours d'instruction organisés par le département qui en assume les charges;
 m) faire appliquer et faire respecter dans son entreprise les conditions d'hygiène et de sécurité du travail que la profession impose.
@@ -130,101 +131,58 @@ d) les installations spéciales.
 
 Section 2 Classification des installations de chauffage
 § 1 Installations ménagères de production de chaleur
-Art. 17 Définition
-1 Les installations ménagères de production de chaleur sont destinées au chauffage des locaux et à la production d'eau chaude sanitaire.
-2 Cette catégorie concerne les équipements dont la puissance calorifique nominale est limitée à 100 kW par chaudière. (3)
-Art. 18 Fréquence minimale
-La fréquence minimale pour ces installations est la suivante :
+Art. 17(12) Définition
+Les installations ménagères de production de chaleur sont destinées au chauffage des locaux, à la production d'eau chaude sanitaire et à la cuisson à l'exception des cuisinières à gaz.
+Art. 18(12) Fréquence minimale
+La fréquence minimale de ramonage des installations ménagères de production de chaleur est la suivante :
 Fréquences
 annuelles
 minimales
 de ramonage
-a) à combustible solide uniquement
-Fonctionnant durant :
-1°
-
-toute l'année
-
-4
-
-2°
-
-la période de chauffage
-
-3 (3)
-
-b) à combustible liquide uniquement
-1°
-
-Fonctionnant durant :
-a) toute l'année
+a) Installations à combustible solide uniquement
+1° Installations de chauffage à tirage naturel
 
 2
 
-b) la période de chauffage
-2°
+2° Installations de chauffage avec régulation des gaz de combustion
 
-Calorifères à mazout pour la période de chauffage
+2
 
-1 (5)
+b) Installations à combustible liquide uniquement
+1° Installations avec brûleur à air pulsé dont la puissance calorifique est inférieure ou égale à 70 kW
+
 1
 
-Le ramonage des calorifères à mazout comprend le nettoyage du pot de combustion et du filtre de la cuve à niveau constant. (3)
-c) à combustible gazeux uniquement
-Chaudières équipées d'un brûleur à air pulsé tous les 2 ans (3)
-d) à combustibles solides, liquides et gazeux
+2° Installations avec brûleur à air pulsé dont la puissance calorifique est supérieure à 70 kW
+
+2
+
+3° Installations avec brûleur à évaporation d'huile (calorifères à mazout)
+
+2
+
+Le ramonage des calorifères à mazout comprend le nettoyage du pot de combustion et du filtre de la cuve à niveau constant.
+c) Installations à combustible gazeux uniquement
+1° Installations avec brûleur à air pulsé dont la puissance calorifique est inférieure ou égale à 70 kW
+
+tous les 2 ans
+
+2° Installations avec brûleur à air pulsé dont la puissance calorifique est supérieure à 70 kW
+
+1
+
+d) Installations à combustibles solides, liquides et gazeux
 Le ramonage d'une chaudière mixte est effectué à la fréquence correspondant au genre de combustible employé.
 
-§ 2 Centrales thermiques pour les besoins ménagers
-Art. 19 Définition
-1 Les centrales thermiques pour les besoins ménagers sont destinées au chauffage des locaux, à la production d'eau chaude sanitaire et à la ventilation.
-2 Cette catégorie concerne les équipements dont la puissance calorifique nominale est supérieure à 100 kW par chaudière. (3)
-Art. 20 Fréquence minimale
-La fréquence minimale pour ces installations est la suivante :
-Fréquences
-annuelles
-minimales
+§ 2(12)
+[Art. 19, 20] (12)
 
-de ramonage
+§ 3 Installations professionnelles de production de chaleur(12)
+Art. 21(12) Définition
+Les installations professionnelles de production de chaleur sont destinées à l'exécution d'opérations de nature artisanale, cette chaleur pouvant être utilisée directement ou transportée
+à l'aide de fluides caloporteurs (eau chaude - eau surchauffée - vapeur d'eau - fluide organique - air, notamment).
 
-a) à combustible solide uniquement
-Fonctionnant durant :
-1°
-
-toute l'année
-
-4
-
-2°
-
-la période de chauffage
-
-3 (3)
-
-b) à combustible liquide uniquement
-Fonctionnant durant :
-1°
-
-toute l'année
-
-3
-
-2°
-
-la période de chauffage
-
-2 (3)
-
-c) à combustible gazeux uniquement
-Chaudières équipées d'un brûleur à air pulsé tous les 2 ans (3)
-d) à combustibles solides, liquides et gazeux
-Le ramonage d'une chaudière mixte est effectué à la fréquence correspondant au genre de combustible employé.
-
-§ 3 Installations artisanales de production de chaleur
-Art. 21 Définition
-Les installations artisanales de production de chaleur sont destinées à l'exécution d'opérations de nature artisanale, cette chaleur pouvant être utilisée directement ou transportée à
-l'aide de fluides caloporteurs (eau chaude - eau surchauffée - vapeur d'eau - fluide organique - air, notamment).
-Art. 22 Fréquence
+Art. 22(12) Fréquence
 1 La fréquence minimale pour ces installations est la suivante :
 Fréquences
 annuelles
@@ -232,66 +190,62 @@ minimales
 de ramonage
 a)
 
-fumoir de charcuterie
+Fumoir de charcuterie
 
 b)
 
-four de boulangerie
+Four de boulangerie
 
-1 (3)
+2
 
 1° à combustible solide
 
-4
+2
 
 2° à combustible liquide
 
 2
 
-3° à combustible gazeux
+3° à combustible gazeux tous les 2 ans
 c)
 
-four de pizzeria
+Four de pizzeria
 
 d)
 
-fourneau potager d'hôtel
+Fourneau potager d'hôtel
 
-tous les 2 ans (3)
-6 (3)
+4
 
 1° à combustible solide
 
-4
+2
 
 2° à combustible liquide
 
 2
 
-3° à combustible gazeux
-
-tous les 2 ans (3)
-
+3° à combustible gazeux tous les 2 ans
 e)
 
-potager de cuisine
+Potager de cuisine
 
-2 (3)
+2
 
 f)
 
-four de peinture
+Four de peinture
 
-1 (3)
+1
 
-2 Les équipements non prévus à l'alinéa 1 sont considérés comme des installations spéciales.
+2 Les équipements non prévus à l'alinéa 1 sont des installations spéciales au sens du présent règlement.
 
 § 4 Centrales thermiques industrielles
 Art. 23 Définition
 1 Les centrales thermiques industrielles (centrales chaleur uniquement, centrales de chauffage à distance, centrales combinées force/chaleur, notamment) sont destinées à la
 production de la chaleur nécessaire à l'exécution de processus de nature industrielle, la chaleur produite étant transportée à l'aide de fluides caloporteurs (eau chaude - eau
 surchauffée - vapeur d'eau - fluide organique - air, notamment).
-2 Cette catégorie concerne les équipements dont la puissance calorifique nominale est supérieure à 900 kW par chaudière. (3)
+2 Cette catégorie concerne les équipements dont la puissance calorifique est supérieure à 1 MW par chaudière. (12)
 Art. 24 Fréquence
 1 Quels que soient les combustibles utilisés, la fréquence, les limites de ramonage, les contrôles spécifiques et les tarifs sont fixés d'un commun accord entre l'exploitant, le
 département et le maître ramoneur officiel.
@@ -316,39 +270,32 @@ Art. 26 Fréquence
 § 6 Conduits d'évacuation
 Art. 27 Définition
 Les conduits d'évacuation sont les cheminées, les traînasses et les tuyaux de fumée.
-Art. 28 Fréquence
-1 Pour les catégories figurant aux § 1, 2 et 3, ces conduits doivent être ramonés aux mêmes fréquences que ces installations.
-
+Art. 28(12) Fréquence
+1 Pour les catégories d'installations figurant aux § 1, 3, 4, 5, les conduits d'évacuation doivent être ramonés aux mêmes fréquences que ces installations.
 2 Pour les autres cas énumérés ci-dessous, la fréquence minimale est la suivante :
 Fréquences
 annuelles
 minimales
 de ramonage
-a)
+a) Cheminée de salon
 
-cheminée de salon
+1
 
-1 (3)
+b) Cheminée collective
 
-b)
+2
 
-cheminée collective
+c) Cheminée ménagère
 
-3 (3)
+1
 
-c)
+d) Conduit d'évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux
 
-cheminée ménagère
-
-2 (3)
-
-d)
-
-conduit d'évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux
-
-tous les 2 ans (contrôles visuel et du tirage) (11)
+tous les 2 ans
+(contrôles visuel et du tirage)
 
 Section 3 Brûlage de cheminée
+
 Art. 29 Brûlage de cheminée
 1 Aucun brûlage de cheminée bistrée ne peut avoir lieu sans l'autorisation écrite du département.
 Autorisation
@@ -371,174 +318,157 @@ Les contrôles spécifiques sont effectués par tout maître ramoneur officiel o
 ou par un organisme reconnu par lui.
 Art. 30B(10) Fréquence
 Les contrôles sont effectués une fois tous les 2 ans. En cas de modification notable des émissions d'une installation, le délai peut être modifié en ce qui la concerne.
-Art. 30C(3) Types d'installations
-1 Les installations de puissance calorifique nominale inférieures ou égales à 900 kW sont systématiquement contrôlées par les entreprises de ramonage.
-2 Le contrôle des autres installations dépend du département.
+Art. 30C(12) Types d'installations
+1 Les installations de puissance calorifique inférieure ou égale à 1 MW sont systématiquement contrôlées par les entreprises de ramonage.
+2 Le contrôle des autres installations est de la responsabilité des organes désignés par le règlement sur la protection de l'air, du 19 juin 2002.
 
 Section 2(3) Valeurs limites d'émissions - Exigences
-Art. 30D(6) Valeurs limites d'émissions pour l'huile « extra-légère » et le gaz
+Art. 30D(12) Valeurs limites d'émissions pour l'huile « extra-légère » et le
+gaz
 Les valeurs limites d'émissions admises pour les installations fonctionnant à l'huile « extra-légère » et au gaz sont fixées dans l'annexe 3 de l'ordonnance sur la protection de l'air, du 16
-décembre 1985 (état le 1er janvier 1992).
+décembre 1985.
 
 Section 3(3) Méthodes de mesures
-Art. 31(10) Méthodes de mesures
-Les contrôles spécifiques sont effectués selon les recommandations pour le contrôle des effluents des installations de chauffage à huile « extra-légère » et à gaz édictées par l'office
-fédéral de l'environnement, des forêts et du paysage, du 15 août 1996.
+Art. 31(12) Méthodes de mesures
+Les contrôles spécifiques sont effectués selon les recommandations fédérales applicables en la matière.
 [Art. 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54] (6)
 
 Section 4 Dispositions communes
 Art. 55(3) Remise en état de l'installation
-1 Si l'une des exigences définies au chiffre 4, points 411, 412, 413 et 414 et au chiffre 6, points 61, 62, 631 et 632 de l'annexe 3 de l'ordonnance sur la protection de l'air n'est pas
-remplie, le maître ramoneur ordonne la remise en état de l'installation qui est effectuée par une entreprise spécialisée, reconnue par le département et dont les employés ont subi avec
-succès un cours de formation agréé par celui-ci; il fixe un délai raisonnable pour l'exécution des travaux.(8)
+1 Si l'une des exigences définies au chiffre 4, points 411, 412, 413 et 414 et au chiffre 6, points 61, 62 et 63 de l'annexe 3 de l'ordonnance sur la protection de l'air n'est pas remplie, le
+maître ramoneur ordonne la remise en état de l'installation qui est effectuée par une entreprise spécialisée, reconnue par le département et dont les employés ont subi avec succès un
+cours de formation agréé par celui-ci; il fixe un délai raisonnable pour l'exécution des travaux.(12)
 2 Un nouveau contrôle ayant valeur de « déclaration des émissions » est ensuite effectué par l'entreprise spécialisée ou par le maître ramoneur. (8)
 3 Le résultat de ce contrôle est inscrit sur un formulaire ad hoc et remis à la sécurité civile pour quittance. (11)
 4 Si l'installation ne peut être remise en état, un délai d'assainissement est alors fixé par le département conformément aux articles 8 et 10 de l'ordonnance fédérale sur la protection de
 l'air.(6)
 Art. 56(5) Contrôle des appareils
-1 Les appareils destinés aux contrôles spécifiques doivent être contrôlés une fois par année par un laboratoire agréé par l'office fédéral de la métrologie.
+1 Les appareils destinés aux contrôles spécifiques doivent être contrôlés une fois par année par un laboratoire agréé par l'office fédéral de métrologie et d'accréditation. (12)
 2 Une copie du procès-verbal du laboratoire est remise par l'entreprise intéressée à la sécurité civile avant le 30 septembre de chaque année. (11)
 3 Les frais sont à la charge des maîtres ramoneurs et entreprises spécialisées.
 Art. 57(5)
 
 Chapitre VI Tarifs
-Art. 58(11) Tarifs
+Art. 58(12) Tarifs
 Le maître ramoneur officiel exécute les travaux prévus par le présent règlement aux tarifs fixés ci-après. Les tarifs sont énoncés taxe à la valeur ajoutée (TVA) non incluse.
-1°
-
-Cheminée pour installations ménagères de production de chaleur (puissance thermique jusqu'à 100 kW par chaudière) et installations
-artisanales
-
-la pièce
-
-14,70 F
+1° Cheminée pour installations ménagères de production de chaleur d'une puissance calorifique jusqu'à 70 kW par chaudière et installations professionnelles
 
 cheminée seule
 
-la pièce
+1.1°
+
+la
+pièce
+
+14,70 F
+
+la
+pièce
 
 26,25 F
 
-1.1° Conduit d'évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux installation < 100 kW
-Contrôles visuel et du tirage
+conduit d'évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux, installation d'une puissance calorifique jusqu'à 70 kW
+contrôles visuel et du tirage
 un seul conduit
-conduit supplémentaire
-2°
 
 28 F
+
+par conduit supplémentaire
+
 15 F
 
-cheminée pour centrales thermiques pour les besoins ménagers
-(immeuble)
-
-minimum
+2° Cheminée pour installations ménagères de production de chaleur d'une puissance calorifique supérieure à 70 kW par chaudière
 
 supplément par étage
+2.1°
 
-2,10 F
-
-2.1° Conduit d'évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux
-installation > 100kW
-Contrôles visuel et du tirage
-un seul conduit
-un conduit supplémentaire
-3°
+la
+pièce
 
 16,80 F
+2,10 F
+
+conduit d'évacuation des gaz de combustion pour brûleur atmosphérique à combustible gazeux, installation d'une puissance calorifique supérieure à
+70 kW
+contrôles visuel et du tirage
+un seul conduit
 
 42 F
+
+par conduit supplémentaire
+
 28 F
 
-cheminée collective
+3° Cheminée collective
 
-minimum
+29,40 F
 
 supplément par étage
 
-29,40 F
 2,10 F
 
-4° cheminée de salon
+Les sous-sols et les combles comptent pour un étage à partir de 3 m de longueur de cheminée
+4° Cheminée de salon
 4.1°
 
-villas équipées d'une installation jusqu'à 100 kW
-ramonage effectué avec celui de l'installation de chauffage
-
-24,15 F
-
-ramonage effectué seul
 4.2°
 
-32 F
+cheminée de salon sans récupérateur de chaleur, ramonage effectué avec celui de l'installation de chauffage
 
-immeubles
-ramonage effectué avec celui de l'installation
-
-24,15 F
+35 F
 
 ramonage effectué seul
-4.3°
-5°
 
-32 F
+52 F
 
 cheminée de salon avec récupérateur de chaleur
 
 tarif à l'heure
 
-cheminée pour centrales thermiques industrielles
+5° Cheminée pour centrales thermiques industrielles
 
 de gré à gré
 art. 24 du règlement
 
-6°
-
-cheminée pour installations spéciales
+6° Cheminée pour installations spéciales
 
 de gré à gré
 art. 26 du règlement
 
-Les sous-sols et les combles comptent pour un étage à partir de 3 m de longueur de cheminée
-7°
+7° Traînasse
 
-traînasse
+supplément pour travail effectué en pénétrant dans la traînasse par mètre
 
-le mètre
+8° Tuyau démontable de tous appareils de chauffage
+
+9° Tuyau fixe avec porte de ramonage
+
+le
+mètre
 
 3,15 F
 
-ou fraction de mètre
-
-le mètre
+le
+mètre
 
 6,30 F
 
-8°
-
-tuyau démontable de tous appareils de chauffage
-
-le mètre
+le
+mètre
 
 3,15 F
 
-9°
-
-tuyau fixe avec porte de ramonage
-
-le mètre
+le
+mètre
 
 3,15 F
 
-Supplément pour travail effectué en pénétrant dans la traînasse par mètre
-
-Les fractions de mètre de tuyaux ainsi que 2 coudes comptent pour 1 mètre
-10°
-
-récupérateur de suie, suivant la grandeur
+Les fractions de mètre de traînasse ou de tuyaux ainsi que 2 coudes comptent pour 1 mètre (chiffres 7 à 9)
+10° Récupérateur de suie, suivant la grandeur
 
 tarif à l'heure
 
-Installations artisanales de production de chaleur
+Installations professionnelles de production de chaleur
 11° Fumoir de charcuterie
 
 tarif à l'heure
@@ -563,19 +493,21 @@ tarif à l'heure
 
 tarif à l'heure
 
-17° Calorifère à combustible solide tarif à l'heure
+17° Calorifère à combustible solide
+
+tarif à l'heure
 
 Chauffages centraux et services d'eaux chaudes
 18° Appareil de chauffage à foyer non surpressé
 L'unité de tarif est un nombre obtenu en multipliant la surface de chauffe par un facteur correctif variable en fonction de la durée et de la difficulté du travail. Pour chaque type de
 chaudière, cette unité est déterminée et le tableau en est publié par la Société suisse des maîtres ramoneurs, dans un fascicule périodique. Lorsqu'un appareil ne peut être tarifé
 selon le présent règlement, ni selon les publications de la Société suisse des maîtres ramoneurs, on calcule :
-1° si la surface de chauffe est connue, 1 unité de tarif par m 2 ,
-2° si la surface de chauffe est inconnue, 1 unité de tarif pour 12 kW, quel que soit le combustible utilisé,
-3° si la puissance de l'installation est également inconnue, un devis préalable doit être établi.
+18.1° si la surface de chauffe est connue, 1 unité de tarif par m 2 ,
+18.2° si la surface de chauffe est inconnue, 1 unité de tarif pour 12 kW, quel que soit le combustible utilisé,
+18.3° si la puissance de l'installation est également inconnue, un devis préalable doit être établi.
 Les fractions d'unité sont comptées comme unité complète.
 19° Appareils de chauffage à foyer surpressé
-de 100 kW à 250 kW
+jusqu'à 250 kW
 
 1 unité = 12 kW
 
@@ -588,9 +520,9 @@ plus de 600 kW
 1 unité = 27 kW
 
 Les fractions d'unité sont comptées comme unité complète.
-20°
+20° a)
 
-a) chaudières surpressées, jusqu'à 3 unités, prix global unique
+chaudières surpressées, jusqu'à 3 unités, prix global unique
 
 38,85 F
 
@@ -618,144 +550,94 @@ plus de 70 unités, supplément par unité
 
 3,15 F
 
-21°
-
-Le tarif ci-avant est majoré de 40% en cas de pénétration dans la chaudière.
-
-22°
-
-Les turbulateurs de la chaudière, par mètre ou fraction de mètre
+21° Le tarif ci-avant est majoré de 40% en cas de pénétration dans la chaudière.
+22° Les turbulateurs de la chaudière, par mètre ou fraction de mètre
 
 1,05 F
 
-22.1°
-
-Chicane de carneau par mètre ou fraction de mètre jusqu'à 100 kW
+22.1° chicane de carneau par mètre ou fraction de mètre jusqu'à 70 kW
 
 1,05 F
 
-22.2°
-
-Chicane de carneau par mètre ou fraction de mètre dès 101 kW
-
-22.3°
-
-Foyer sec jusqu'à 100 kW
-
-la pièce
+22.2° chicane de carneau par mètre ou fraction de mètre au-dessus de 70 kW
 
 3,15 F
 
-22.4°
+22.3° foyer sec jusqu'à 70 kW
 
-Foyer sec dès 101 kW
+la
+pièce
 
-la pièce
+3,15 F
+
+22.4° foyer sec au-dessus de 70 kW
+
+23° Les briques réfractaires
+
+la
+pièce
 
 13,65 F
 
-la pièce
+la
+pièce
 
 1,05 F
 
 tarif de base
 
-52,50 F
+55 F
 
-3,15 F
+24° Contrôle spécifique des émanations de fumée des installations jusqu'à 70 kW
+24.1° 1 re installation
+24.2° par installation suivante (dans le même local et pour le même utilisateur)
 
-23°
+33 F
 
-Les briques réfractaires
+24.3° par allure supplémentaire à mesurer, majoration
 
-24°
+17 F
 
-Contrôle spécifique des émanations de fumée des installations jusqu'à 70 kW
-24.1°
+24.4° pour une installation fonctionnant à deux combustibles mesurables, majoration
 
-1 re installation
+27 F
 
-24.2°
+Contrôle spécifique des émanations de fumée des installations de plus de 70 kW
+24.5° 1 re installation
 
-Par installation suivante (dans le même local et pour le même utilisateur)
+60 F
 
-31,50 F
+24.6° par installation suivante (dans le même local et pour le même utilisateur)
 
-24.3°
+39 F
 
-Par allure supplémentaire à mesurer, majoration
+24.7° par allure supplémentaire à mesurer, majoration
 
-15,75 F
+17 F
 
-24.4°
+24.8° pour une installation fonctionnant à deux combustibles mesurables, majoration
 
-Pour une installation fonctionnant à deux combustibles mesurables, majoration
+27 F
 
-26,25 F
-
-Contrôle spécifique des émanations de fumée des installations de plus de 71 kW
-24.5°
-
-1 re installation
-
-57,75 F
-
-24.6°
-
-Par installation suivante (dans le même local et pour le même utilisateur)
-
-36,75 F
-
-24.7°
-
-Par allure supplémentaire à mesurer, majoration
-
-15,75 F
-
-24.8°
-
-Pour une installation fonctionnant à deux combustibles mesurables, majoration
-
-26,25 F
-
-Appareil de chauffage à gaz atmosphérique
-24.9°
-
-Plusieurs appareils de chauffage en parallèle,
-le 1 er appareil
-
-52,50 F
-
-puis 50 % du tarif de base pour les autres appareils
 Autres contrôles
-24.10°
-
-Contrôle de l'indice de suie d'un brûleur à évaporation atmosphérique sans ventilateur
+24.9° contrôle de l'indice de suie d'un brûleur à évaporation atmosphérique sans ventilateur
 
 26,25 F
 
-24.11°
-
-Contrôle spécifique des émanations de fumée des installations de plus de 900 kW
+24.10° contrôle spécifique des émanations de fumée des installations de plus de 1 MW
 
 en régie
 
 Divers
-25°
+25° Inspection des installations neuves
 
-Inspection des installations neuves
+90 F / heure
 
-65,60 F
-
-26°
-
-Contrôle de la nécessité de ramoner une chaudière ou une cheminée
+26° Contrôle de la nécessité de ramoner une chaudière ou une cheminée
 
 13,65 F
 
-27°
-
-Travail à l'heure pour travaux non tarifés, l'heure
+27° Travail à l'heure pour travaux non tarifés, l'heure
 
 70 F
 
@@ -777,12 +659,18 @@ supplément
 
 100%
 
-28° Indemnité de déplacement
+28° Indemnités de déplacement
 En dehors des jours de ramonage réglementaires, il est perçu, en sus du tarif, une indemnité de déplacement de :
-a) dans les communes de Genève, Carouge, Chêne-Bougeries, Chêne-Bourg, Lancy, Meyrin, Onex, Plan-les-Ouates, Thônex et Vernier : 21 F par intervention;
-b) dans les autres communes :
-21 F par intervention et 1,60 F par kilomètre. Les kilomètres sont comptés à partir de la limite territoriale extérieure des communes mentionnées sous lettre a. Le retour
+a)
+
+dans les communes de Genève, Carouge, Chêne-Bougeries, Chêne-Bourg, Lancy, Meyrin, Onex, Plan-les-Ouates, Thônex et Vernier : 21 F par intervention;
+
+b)
+
+dans les autres communes :
+21 F par intervention et 1,60 par kilomètre. Les kilomètres sont comptés à partir de la limite territoriale extérieure des communes mentionnées sous lettre a. Le retour
 n'intervient pas dans le calcul.
+
 Art. 58A(7) Tarifs
 Le département peut adapter les tarifs en fonction de l'indice genevois des prix à la consommation, dès que celui-ci a subi une variation de 5 points, dès le 1 er janvier de l'année
 suivante.
@@ -799,7 +687,7 @@ Intitulé
 
 L 5 25.01
 
-R d'application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée
+R d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée
 
 Date d'adoption
 
@@ -836,16 +724,19 @@ Entrée en vigueur
 09.06.1997
 08.12.1997
 20.02.2002
+28.06.2006
 
 19.06.1997
 18.12.1997
 01.03.2002
+06.07.2006
 
 Modifications :
 1. n. : 13A; n.t. : 58/d 24°
 2. n. : 58A; n.t. : 58/4°, 58/d 20°
 3. Restructuration en sous-sections et sections du chap. V;
-n. : 2°-3°cons., 2/1j, 22/1f, 30A-30E, 33/4, ( d. : 51/551/6) 51/5;
+n. : 2°-3°cons., 2/1j, 22/1f, 30A-30E, 33/4, ( d. : 51/5
+51/6) 51/5;
 n.t. : 1°cons., 2/1b, 17/2, 18/a-c, 19/2, 20/a-c, 22/1a-e, 23/2, 28/2a-d, 30, 31-32, 48, 50, 51/3-4, 54-56;
 a. : 42
 4. n.t. : dénomination du département (1/1)
@@ -860,3 +751,5 @@ a. : 30E, 32-54
 9. n.t. : 58 paragraphe 1
 10. n.t. : 30B, 31
 11. n.t. : 1, 2/1a-b, 2/2, 2/6, 28/2d, 55/3, 56/2, 58
+12. n.t. : 1°-3°cons., 2/1, 8, 17, 18, paragraphe 3 de la section 2 du chap. IV, 21, 22, 23/2, 28, 30C, 30D, 31, 55/1, 56/1, 58,
+a. : paragraphe 2 de la section 2 du chap. IV, 19, 20
