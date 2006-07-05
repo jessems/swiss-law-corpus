@@ -1,16 +1,16 @@
 ---
 jurisdiction: "GE"
 number: "J 2 10.02"
-title: "Règlement d'application de l'ordonnance du Conseil fédéral limitant le nombre des étrangers"
+title: "Règlement d'application de l'ordonnance limitant le nombre des étrangers"
 lang: "fr"
-version: "2004-06-03"
-source: "https://www.lexfind.ch/tolv/174744/fr"
+version: "2006-07-06"
+source: "https://www.lexfind.ch/tolv/174745/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31355"
 format: "pdf"
 ---
 
-Règlement d'application de l'ordonnance du
-Conseil fédéral limitant le nombre des étrangers
+Règlement d'application de l'ordonnance limitant
+le nombre des étrangers
 
 J 2 10.02
 
@@ -19,37 +19,39 @@ du 26 mai 2004
 (Entrée en vigueur : 3 juin 2004)
 
 Le CONSEIL D'ETAT de la République et canton de Genève,
-vu l'accord du 21 juin 1999 entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes (ALCP RS 0.142.112.681);
-vu l'accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l'Association européenne de libre-échange (AELE);
-vu la loi fédérale sur le séjour et l'établissement des étrangers, du 26 mars 1931 (LSEE - RS 142.20);
-vu la loi fédérale sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement, du 8 octobre 1999 (loi sur
-les travailleurs détachés - RS 823.20);
-vu le règlement d'exécution de la loi fédérale sur le séjour et l'établissement des étrangers, du 1 er mars 1949 (RSEE - 142.201);
-vu l'ordonnance du Conseil fédéral limitant le nombre des étrangers, du 6 octobre 1986 (OLE - RS 823.21);
+vu l'accord entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes, du 21 juin 1999; (2)
+vu le protocole à l'accord entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes,
+concernant la participation, en tant que parties contractantes, de la République tchèque, de la République d'Estonie, de la République de Chypre, de la République de Lettonie, de la
+République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la République de Slovénie et de la République slovaque, à la suite de
+leur adhésion à l'Union européenne, du 26 octobre 2004 (ci-après : protocole du 26 octobre 2004);(2)
+vu l'accord amendant la Convention du 4 janvier 1960 instituant l'Association européenne de libre-échange, du 21 juin 2001; (2)
+vu la loi fédérale sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement, du 8 octobre 1999 (ciaprès : loi sur les travailleurs détachés), et son ordonnance d'application, du 21 mai 2003;(2)
+vu la loi fédérale sur le séjour et l'établissement des étrangers, du 26 mars 1931, et son règlement d'exécution, du 1 er mars 1949; (2)
 vu l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, la Communauté
-européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002 (OLCP - RS 142.203);
-vu la loi cantonale genevoise sur le service de l'emploi et la location de services, du 18 septembre 1992 (J 2 05) et son règlement d'exécution;
-vu la loi cantonale genevoise sur l'inspection et les relations du travail, du 12 mars 2004 (LIRT - J 1 05);
-vu la loi cantonale genevoise en faveur du développement de l'économie et de l'emploi, du 20 janvier 2000 (I 1 36);
+européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002;(2)
+vu l'ordonnance du Conseil fédéral limitant le nombre des étrangers, du 6 octobre 1986; (2)
+vu la loi d'application de la loi fédérale sur le séjour et l'établissement des étrangers, du 16 juin 1988; (2)
+vu la loi sur l'inspection et les relations du travail, du 12 mars 2004; (2)
+vu la loi sur le service de l'emploi et la location de services, du 18 septembre 1992; (2)
+vu la loi en faveur du développement de l'économie et de l'emploi, du 20 janvier 2000; (2)
 vu le règlement d'application de l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre
-part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 26 mai 2004 (J 2 09.02),
-arrête :
+part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 28 juin 2006,(2)
+arrête:
 
 Chapitre I Dispositions générales
-Art. 1 But
-Le présent règlement régit l'application de l'ordonnance du Conseil fédéral limitant le nombre des étrangers du 6 octobre 1986, modifiée à la suite de l'entrée en vigueur de l'Accord sur
-la libre circulation des personnes (ci-après : l'ordonnance).
+Art. 1 (2) But
+Le présent règlement régit l'application de l'ordonnance du Conseil fédéral limitant le nombre des étrangers, du 6 octobre 1986 (ci-après : l'ordonnance).
 Art. 2 Champ d'application et définition
 1 Le présent règlement est applicable aux demandes d'autorisation de travail déposées en faveur de personnes qui ne peuvent être mises au bénéfice des dispositions :
 a) de l'accord du 21 juin 1999 entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes,
-ou
+amendé par le protocole du 26 octobre 2004, ou(2)
 b) de l'accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l'Association européenne de libre-échange.
 2 Par « Etats parties à un accord sur la libre circulation », on entend les Etats qui ont conclu l'un des accords visés à l'alinéa 1.
 
 Chapitre II Autorités compétentes et commission tripartite
 Art. 3 Autorités compétentes
-1 Le département de la solidarité et de l'emploi (ci-après : le département) est chargé, conjointement avec le département des institutions, de l'application de l'ordonnance.
-2 Le département des institutions, soit l'office cantonal de la population, reçoit les demandes d'autorisation de séjour pour prise d'emploi portant le nom du travailleur concerné et
+1 Le département de la solidarité et de l'emploi (1) (ci-après : le département) est chargé, conjointement avec le département des institutions, (1) de l'application de l'ordonnance.
+2 Le département des institutions, (1) soit l'office cantonal de la population, reçoit les demandes d'autorisation de séjour pour prise d'emploi portant le nom du travailleur concerné et
 requiert le préavis du département, soit l'office de la main-d'œuvre étrangère (ci-après : l'office) dans les cas prévus par la loi.
 3 Le département prend l'avis du conseil de surveillance du marché de l'emploi, institué par la loi cantonale sur le service de l'emploi et la location de services, du 18 septembre 1992,
 pour toutes les questions relatives à l'application du présent règlement.
@@ -57,7 +59,7 @@ pour toutes les questions relatives à l'application du présent règlement.
 l'économie.
 5 L'office décide si l'activité d'un étranger est réputée lucrative au sens de l'article 6 de l'ordonnance.
 6 L'office cantonal de la population détermine si les travailleurs demandés peuvent être admis sans imputation sur les nombres maximums cantonaux.
-Art. 4 Commission tripartite
+Art. 4 Commission tripartite pour l'économie(2)
 1 Le Conseil d'Etat nomme une commission tripartite chargée de préaviser les demandes d'autorisation de travail.
 2 Cette commission comprend :
 a) le directeur de l'office ou son suppléant;
@@ -88,13 +90,13 @@ Art. 9 Dépôt de la demande
 Les demandes de permis G au sens de l'article 23, de l'ordonnance, doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
 Art. 10 Préavis de la commission tripartite
 1 Sont soumises à l'appréciation de la commission tripartite prévue à l'article 4, les demandes concernant :
+
 a) les travailleurs frontaliers prenant un emploi pour la première fois;
 b) les travailleurs frontaliers reprenant un emploi après une interruption supérieure à 3 mois lorsqu'ils ne totalisent pas 10 ans d'activité, respectivement 6 mois au-delà de 10 ans
 d'activité;
 c) les travailleurs frontaliers changeant de place lorsqu'ils sont occupés à Genève depuis moins de 2 ans;
 d) les travailleurs frontaliers changeant de profession.
 2 Lors de l'octroi d'autorisations pour frontaliers, l'office de la main-d'œuvre étrangère veille à ce que le nombre de ceux-ci se situe dans une proportion appropriée par rapport à l'effectif
-
 total du personnel de l'entreprise, conformément à l'article 24, alinéa 1, de l'ordonnance.
 
 Section 2 Autres autorisations
@@ -106,46 +108,23 @@ c) les travailleurs étrangers changeant de profession et visés aux articles 7,
 d) les travailleurs étrangers visés à l'article 3, alinéa 1, de l'ordonnance pour ce qui a trait uniquement au respect des conditions de travail et de rémunération.
 
 Chapitre V Prestations de services
-Section 1 Prestations de services inférieures à 90 jours ou à trois mois consécutifs
-Art. 12 Travailleurs détachés par des entreprises établies dans un Etat partie à un accord sur la libre circulation
-1 Les prestations de services exécutées par des travailleurs détachés par des entreprises établies dans un Etat partie à un accord sur la libre circulation et dont la durée est inférieure à
-90 jours par année civile ou trois mois consécutifs sont régies par les dispositions de la loi fédérale sur les travailleurs détachés et son ordonnance, ainsi que par la loi cantonale sur
-l'inspection et les relations du travail.
-2 Parmi les travailleurs détachés, les ressortissants d'Etats non parties à un accord sur la libre circulation, qui ne sont pas intégrés depuis douze mois au moins dans le marché régulier
-d'un Etat partie à un accord sur la libre circulation, sont soumis à autorisation conformément aux dispositions de l'ordonnance.
-Art. 13 Travailleurs détachés par des entreprises établies dans un Etat non-partie à un accord sur la libre circulation
-1 Les prestations de services exécutées par des travailleurs détachés par des entreprises établies dans un Etat non-partie à un accord sur la libre circulation, dont la durée est inférieure
-à 90 jours par année civile ou à trois mois consécutifs, sont soumises à autorisation et régies par les dispositions de l'ordonnance.
-2 Les demandes d'autorisations doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
-3 L'office de la main-d'œuvre étrangère préavise la délivrance de l'autorisation conformément aux dispositions de l'ordonnance.
-Art. 14 Indépendants ressortissants et établis dans un Etat partie à un accord sur la libre circulation
-Les prestations de services exécutées par des indépendants ressortissants et établis dans un Etat partie à un accord sur la libre circulation et dont la durée est inférieure à 90 jours par
-année civile ou trois mois consécutifs, sont régies selon les dispositions de :
-a) l'accord du 21 juin 1999 entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes;
-b) l'accord du 21 juin 2001 amendant la Convention du 4 janvier 1960 instituant l'Association européenne de libre-échange;
-c) l'ordonnance sur l'introduction de la libre circulation des personnes ainsi que celles de son règlement cantonal d'application.
-Art. 15 Indépendants ressortissants ou établis dans un Etat non partie à un accord sur la libre circulation
-1 Les prestations de services exécutées par des indépendants ressortissants ou établis dans un Etat non-partie à un accord sur la libre circulation et dont la durée est inférieure à 90
-jours par année civile ou trois mois consécutifs sont soumises à autorisation et régies par les dispositions de l'ordonnance.
-2 Les demandes d'autorisations doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
-3 L'office de la main-d'œuvre étrangère préavise la délivrance de l'autorisation conformément aux dispositions de l'ordonnance.
-Art. 16 Prestations de services soumises à autorisation et non à l'obligation d'annonce (location de services et services financiers)
-1 Les prestations de services, dont la durée est inférieure à 90 jours par année civile ou trois mois consécutifs mais qui relèvent de la location de services et des services financiers,
-sont soumises à autorisation et régies par les dispositions de l'ordonnance.
+Art. 12(2) Travailleurs détachés et indépendants d'un Etat non partie à un accord sur la libre circulation
+1 Toute prestation de service, quelle qu'en soit la durée, exécutée par un travailleur détaché par une entreprise établie dans un Etat qui n'est pas partie à un accord sur la libre
+circulation ou par un indépendant ressortissant d'un Etat qui n'est pas partie à un accord sur la libre circulation, est soumise à autorisation et régie par les dispositions de l'ordonnance.
 2 Les demandes d'autorisation doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
-3 L'office de la main-d'œuvre étrangère préavise la délivrance des autorisations conformément aux dispositions de l'ordonnance.
-
-Section 2 Prestations de services supérieures à 90 jours ou à trois mois consécutifs
-Art. 17 Travailleurs détachés
-1 Toute prestation de services exécutée par un travailleur détaché, dont la durée est supérieure à 90 jours par année civile ou à trois mois consécutifs, est soumise à autorisation et
-régie par les dispositions de l'ordonnance.
-2 Les demandes d'autorisations doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
-3 L'office de la main-d'œuvre étrangère préavise la délivrance des autorisations conformément aux dispositions de l'ordonnance.
-Art. 18 Prestataires de services indépendants
-1 Toute prestation de services exécutée par un indépendant, dont la durée est supérieure à 90 jours par année civile ou trois mois consécutifs, est soumise à autorisation et régie selon
-les dispositions de l'ordonnance.
-2 Les demandes d'autorisation doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
-3 L'office de la main-d'œuvre étrangère préavise la délivrance des autorisations conformément aux dispositions de l'ordonnance.
+3 L'office de la main-d'œuvre étrangère rend un préavis conformément aux dispositions de l'ordonnance.
+Art. 13(2) Autres prestations
+1 Toute prestation de services exécutée par un travailleur détaché par une entreprise établie dans un Etat partie à un accord sur la libre circulation et dont la durée est supérieure à 90
+jours par année civile ou à 3 mois consécutifs est soumise à autorisation et régie par les dispositions de l'ordonnance.
+2 Lorsqu'un travailleur détaché non ressortissant d'un Etat partie à un accord sur la libre circulation n'est pas intégré depuis douze mois au moins dans le marché régulier d'un Etat
+partie à un accord sur la libre circulation, il est soumis à autorisation conformément aux dispositions de l'ordonnance, quelle que soit la durée de la prestation de services.
+3 Toute prestation de services exécutée par un indépendant ressortissant d'un Etat partie à un accord sur la libre circulation et dont la durée est supérieure à 90 jours par année civile
+ou à 3 mois consécutifs est soumise à autorisation et régie par les dispositions de l'ordonnance.
+4 Toute prestation de services, quelle qu'en soit la durée, qui relève de la location de services et des services financiers est soumise à autorisation et régie par les dispositions de
+l'ordonnance.
+5 Les demandes d'autorisation doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel.
+6 L'office de la main-d'œuvre étrangère rend un préavis conformément aux dispositions de l'ordonnance.
+[Art. 14, 15, 16, 17, 18] (2)
 
 Chapitre VI Procédure
 Art. 19 Prise d'emploi
@@ -170,23 +149,37 @@ Une taxe administrative est perçue auprès des employeurs pour chaque demande i
 Art. 24 Barème
 1 Le montant de la taxe est fixé selon la nature de l'autorisation de travail sollicitée.
 2 L'examen par l'office des demandes d'autorisation de travail est facturé selon le barème suivant :
-a) demandes de courte durée selon les articles 13 lettre c et 20 alinéa 4 de l'ordonnance
-30 F
+a) demandes de courte durée (articles 13, lettre c, et 20, alinéa 4, de l'ordonnance)
+
+50 F(2)
+
 b) demandes d'autorisation pour frontaliers, séjour de courte durée ainsi que pour les autorisations ne donnant pas lieu à une prise d'unité sur les contingents
+
 150 F
+
 c) demandes d'autorisation de séjour à l'année et autres demandes nécessitant un examen analogue
+
 250 F
 
 d) demandes de changement de place ou de profession soumises à contrôle pour les ressortissants étrangers résidents et les frontaliers
+
 50 F
+
+e) décision constatant le non-respect des prescriptions du droit des étrangers (avertissement)
+
+250 F (2)
+
+f) décision de non-entrée en matière en cas de violation du droit des étrangers
+
+500 F (2)
+
 Art. 25 Perception
 Les décisions de l'office sont facturées par l'office dès réception du dossier de l'office cantonal de la population.
 
 Chapitre VIII Recours
-Art. 26 Recours contre les décisions de l'office
-1 Les décisions de l'office peuvent faire de l'objet d'un recours au Conseil d'Etat dans le délai de 30 jours dès la notification de la décision.
-2 Lorsque le recours de droit administratif au Tribunal fédéral est ouvert contre la décision de l'office, l'article 3, alinéa 3, de la loi cantonale d'application de la loi fédérale sur le séjour
-et l'établissement des étrangers, du 16 juin 1988 est applicable.
+Art. 26(2) Recours contre les décisions de l'office
+Les décisions de l'office peuvent faire l'objet d'un recours dans un délai de 30 jours dès la notification de la décision, conformément à la loi d'application de la loi sur le séjour et
+l'établissement des étrangers, du 16 juin 1988.
 Art. 27 Recours contre les décisions de l'office cantonal de la population
 Reste réservé le recours contre les décisions de l'office cantonal de la population fondées sur d'autres motifs, conformément à la loi d'application de la loi fédérale sur le séjour et
 l'établissement des étrangers, du 16 juin 1988.
@@ -211,12 +204,24 @@ Intitulé
 
 J 2 10.02
 
-R d'application de l'ordonnance du Conseil fédéral limitant le nombre des étrangers
-
-Modification : néant
+R d'application de l'ordonnance limitant le nombre des étrangers
 
 Date d'adoption
-26.05.2004
 
 Entrée en vigueur
+
+26.05.2004
+
 03.06.2004
+
+28.02.2006
+28.06.2006
+
+28.02.2006
+06.07.2006
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (3)
+2. n. : 24/2e-f;
+n.t. : préambule, 1, 2/1a, 4 (note), 12, 13, 24/2a, 26;
+a. : sections 1-2 du chap. V, 14-18
