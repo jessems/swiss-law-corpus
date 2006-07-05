@@ -4,8 +4,8 @@ sr: "0.831.109.268.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/11"
 title: "Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern. In der Fassung von Anhang II zum Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit (mit Anhängen)"
 lang: "de"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/11/20060401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-11-20060401-de-pdf-a.pdf"
+version: "2006-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/11/20060706/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-11-20060706-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ In der Fassung von Anhang II zum Abkommen zwischen
 der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits
 und der schweizerischen Eidgenossenschaft andererseits
 über die Freizügigkeit2
-(Stand am 1. April 2006)
+(Stand am 6. Juli 2006)
 
 Titel I
 
@@ -625,6 +625,9 @@ für länger als zwölf Monate erteilt werden.
 
 2. Eine Person, die gewöhnlich im Gebiet von zwei oder mehr Mitgliedstaaten
 abhängig beschäftigt ist, unterliegt den wie folgt bestimmten Rechtsvorschriften:
+
+12
+
 a)
 
 Eine Person, die als Mitglied des fahrenden oder fliegenden Personals eines
@@ -651,14 +654,12 @@ ii) den Rechtsvorschriften des Mitgliedstaats, in dessen Gebiet das Unternehmen 
 oder Wohnsitz hat, sofern sie nicht im Gebiet eines der Mitgliedstaaten
 wohnt, in denen sie ihre Tätigkeit ausübt.
 
-3. Eine Person, die im Gebiet eines Mitgliedstaats abhängig in einem Unternehmen
-beschäftigt ist, das seinen Sitz im Gebiet eines anderen Mitgliedstaats hat und durch
-12
-
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 0.831.109.268.1
 
+3. Eine Person, die im Gebiet eines Mitgliedstaats abhängig in einem Unternehmen
+beschäftigt ist, das seinen Sitz im Gebiet eines anderen Mitgliedstaats hat und durch
 dessen Betrieb die gemeinsame Grenze dieser beiden Staaten verläuft, unterliegt den
 Rechtsvorschriften des Mitgliedstaats, in dessen Gebiet das Unternehmen seinen
 Sitz hat.
@@ -695,18 +696,18 @@ des Mitgliedstaats, in dessen Gebiet das Unternehmen seinen Sitz hat.
 4. Besteht nach den Rechtsvorschriften, die nach den Absätzen 2 oder 3 für eine
 Person gelten müssten, für diese Person auch nicht die Möglichkeit einer freiwilligen Mitgliedschaft in einem Altersversicherungssystem, so gelten für den Betreffenden die Rechtsvorschriften des anderen Mitgliedstaats, die unabhängig von den
 vorgenannten Bestimmungen für ihn gelten würden, oder, falls dann die Rechtsvorschriften zweier oder mehrerer Mitgliedstaaten für ihn gelten würden, die Rechtsvorschriften, die diese Mitgliedstaaten oder ihre zuständigen Behörden in gegenseitigem Einvernehmen bestimmen.
+
+13
+
+0.831.109.268.1
 Art. 14b
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Sonderregelung für Seeleute
 
 Vom Grundsatz des Artikels 13 Absatz 2 Buchstabe c) gelten folgende Ausnahmen
 und Besonderheiten:
-13
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 1. Eine Person, die von einem Unternehmen, dem sie gewöhnlich angehört, entweder im Gebiet eines Mitgliedstaats oder an Bord eines Schiffes, das unter der Flagge
 eines Mitgliedstaats fährt, abhängig beschäftigt wird und von diesem Unternehmen
 zur Ausführung einer Arbeit für dessen Rechnung auf ein Schiff entsandt wird, das
@@ -749,16 +750,17 @@ b)
 
 in den in Anhang VII aufgeführten Fällen den Rechtsvorschriften des Mitgliedstaats, in dessen Gebiet sie eine abhängige Beschäftigung ausübt, wobei
 diese Rechtsvorschriften nach Artikel 14 Nummer 2 oder Nummer 3 bestimmt werden, falls sie eine solche Beschäftigung im Gebiet von zwei oder
-mehr Mitgliedstaaten ausübt, und – den Rechtsvorschriften des Mitgliedstaats, in dessen Gebiet sie eine selbstständige Tätigkeit ausübt, wobei diese
-Rechtsvorschriften nach Artikel 14a Nummern 2, 3 oder 4 bestimmt werden,
-falls sie eine solche Tätigkeit im Gebiet von zwei oder mehr Mitgliedstaaten
-ausübt.
+mehr Mitgliedstaaten ausübt, und – den Rechtsvorschriften des Mitglied-
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
-Art. 14d
-
 0.831.109.268.1
+
+staats, in dessen Gebiet sie eine selbstständige Tätigkeit ausübt, wobei diese
+Rechtsvorschriften nach Artikel 14a Nummern 2, 3 oder 4 bestimmt werden,
+falls sie eine solche Tätigkeit im Gebiet von zwei oder mehr Mitgliedstaaten
+ausübt.
+Art. 14d
 
 Verschiedene Bestimmungen
 
@@ -798,19 +800,19 @@ versichert sind
 In zwei oder mehr Mitgliedstaaten tätige Beamte und ihnen gleichgestellte Personen,
 die in mindestens einem dieser Mitgliedstaaten im Rahmen eines Sondersystems für
 Beamte versichert sind, unterliegen den Rechtsvorschriften jedes dieser Mitgliedstaaten.
+
+15
+
+0.831.109.268.1
 Art. 15
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Freiwillige Versicherung und freiwillige Weiterversicherung
 
 (1) Artikel 13 bis 14d gelten nicht für die freiwillige Versicherung und die freiwillige Weiterversicherung, es sei denn, es gibt in einem Mitgliedstaat für einen der in
 Artikel 4 genannten Zweige nur ein System freiwilliger Versicherung.
 (2) Führt die Anwendung der Rechtsvorschriften von zwei oder mehr Mitgliedstaaten zu
-15
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 –
 
 einem Zusammentreffen einer Pflichtversicherung und einer freiwilligen
@@ -842,7 +844,14 @@ Kalenderjahres neu ausgeübt werden und hat keine rückwirkende Kraft.
 (3) Die Hilfskräfte der Europäischen Gemeinschaften haben die Wahl zwischen der
 Anwendung der Rechtsvorschriften des Mitgliedstaats, in dessen Gebiet sie beschäftigt sind, des Mitgliedstaats, in dem sie zuletzt versichert waren, oder des Mitgliedstaats, dessen Staatsangehörigkeit sie besitzen; ausgenommen hiervon sind die
 Vorschriften über Familienbeihilfen, deren Gewährung in den Beschäftigungsbedingungen für diese Hilfskräfte geregelt ist. Dieses Wahlrecht kann nur einmal ausgeübt werden und wird mit dem Tage des Dienstantritts wirksam.
+
+16
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
 Art. 17
+
+0.831.109.268.1
 
 Ausnahmen von den Artikeln 13 bis 16
 
@@ -853,13 +862,7 @@ Art. 17a
 
 Besondere Vorschriften für Rentner, denen Renten nach den Rechtsvorschriften eines oder mehrerer Mitgliedstaaten geschuldet werden
 
-Wohnt ein Rentner, dem eine Rente nach den Rechtsvorschriften eines Mitgliedstaats oder Renten nach den Rechtsvorschriften von mehreren Mitgliedstaaten ge16
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
-schuldet werden, im Gebiet eines anderen Mitgliedstaats, so kann er auf Antrag von
+Wohnt ein Rentner, dem eine Rente nach den Rechtsvorschriften eines Mitgliedstaats oder Renten nach den Rechtsvorschriften von mehreren Mitgliedstaaten geschuldet werden, im Gebiet eines anderen Mitgliedstaats, so kann er auf Antrag von
 der Anwendung der Rechtsvorschriften dieses letzteren Staates freigestellt werden,
 sofern er diesen Rechtsvorschriften nicht auf Grund der Ausübung einer Erwerbstätigkeit unterliegt.
 
@@ -894,6 +897,12 @@ Wohnort in einem anderen Mitgliedstaat als dem zuständigen Staat –
 Allgemeine Regelung
 
 (1) Ein Arbeitnehmer oder Selbstständiger, der im Gebiet eines anderen Mitgliedstaats als des zuständigen Staates wohnt und die nach den Rechtsvorschriften des
+17
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 zuständigen Staates für den Leistungsanspruch erforderlichen Voraussetzungen,
 gegebenenfalls unter Berücksichtigung des Artikels 18, erfüllt, erhält in dem Staat,
 in dem er wohnt,
@@ -907,15 +916,9 @@ b)
 
 Geldleistungen vom zuständigen Träger nach den für diesen Träger geltenden Rechtsvorschriften. Im Einvernehmen zwischen dem zuständigen Träger
 und dem Träger des Wohnorts können die Leistungen jedoch vom Träger
-
-17
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 des Wohnorts nach den Rechtsvorschriften des zuständigen Staates für
 Rechnung des zuständigen Trägers gewährt werden.
+
 (2) Absatz 1 gilt entsprechend für Familienangehörige, die im Gebiet eines anderen
 als des zuständigen Staates wohnen, sofern sie nicht auf Grund der Rechtsvorschriften des Staates, in dessen Gebiet sie wohnen, Anspruch auf diese Leistungen
 haben.
@@ -946,6 +949,13 @@ Fall der Krankheit oder Mutterschaft schon vor seinem dortigen Aufenthalt Leistu
 (2) Absatz 1 gilt für die in Artikel 19 Absatz 2 bezeichneten Familienangehörigen
 entsprechend. Wohnen diese jedoch im Gebiet eines anderen als des Mitgliedstaats,
 in dem der Arbeitnehmer oder Selbstständige wohnt, so gewährt der Träger des
+
+18
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
 Aufenthaltsortes die Sachleistungen für Rechnung des Trägers des Wohnorts der
 betreffenden Personen.
 (3) Die Absätze 1 und 2 gelten nicht für Grenzgänger und ihre Familienangehörigen.
@@ -954,14 +964,7 @@ Artikel 19 bezeichneten Familienangehörigen erhalten nach einem Wohnortwechsel
 in das Gebiet des zuständigen Staates Leistungen nach den Rechtsvorschriften dieses
 Staates, selbst wenn sie für den gleichen Fall der Krankheit oder Mutterschaft schon
 vor dem Wohnortwechsel Leistungen erhalten haben.
-
-18
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
 Art. 22
-
-0.831.109.268.1
 
 Aufenthalt ausserhalb des zuständigen Staates – Rückkehr oder
 Wohnortwechsel in einen anderen Mitgliedstaat während eines
@@ -972,10 +975,8 @@ begeben
 (1) Ein Arbeitnehmer oder Selbstständiger, der die nach den Rechtsvorschriften des
 zuständigen Staates für den Leistungsanspruch erforderlichen Voraussetzungen,
 gegebenenfalls unter Berücksichtigung des Artikels 18, erfüllt und
-a)
-
-dessen Zustand während eines Aufenthalts im Gebiet eines anderen Mitgliedstaats unverzüglich Leistungen erfordert oder
-
+a)3 bei dessen Zustand sich Sachleistungen während eines Aufenthalts im
+Gebiet eines anderen Mitgliedstaats unter Berücksichtigung der Art der Leistungen und der voraussichtlichen Aufenthaltsdauer als medizinisch notwendig erweisen
 b)
 
 der, nachdem er zu Lasten des zuständigen Trägers leistungsberechtigt geworden ist, von diesem Träger die Genehmigung erhalten hat, in das Gebiet
@@ -996,8 +997,22 @@ ii) Geldleistungen vom zuständigen Träger nach den für diesen Träger geltend
 diese Leistungen jedoch vom Träger des Aufenthalts- oder Wohnorts
 nach den Rechtsvorschriften des zuständigen Staates für Rechnung des
 zuständigen Trägers gewährt werden.
-(2) Die nach Absatz 1 Buchstabe b) erforderliche Genehmigung darf nur verweigert
-werden, wenn die Rückkehr oder der Wohnortwechsel des Arbeitnehmers oder
+3
+
+Fassung gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+
+19
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+(1a)4 Die Verwaltungskommission erstellt eine Liste der Sachleistungen, für die aus
+praktischen Gründen eine vorherige Vereinbarung zwischen der betreffenden Person
+und dem die medizinische Leistung erbringenden Träger erforderlich ist, damit sie
+während eines Aufenthalts in einem anderen Mitgliedstaat erbracht werden können.
+(2) Die nach Absatz 1 Buchstabe b) erforderliche Genehmigung darf nur verweigert werden, wenn die Rückkehr oder der Wohnortwechsel des Arbeitnehmers oder
 Selbstständigen dessen Gesundheitszustand gefährden oder die Durchführung der
 ärztlichen Behandlung in Frage stellen würde.
 Die nach Absatz 1 Buchstabe c) erforderliche Genehmigung darf nicht verweigert
@@ -1006,15 +1021,8 @@ Rechtsvorschriften des Mitgliedstaats vorgesehen sind, in dessen Gebiet der Betr
 des voraussichtlichen Verlaufs der Krankheit diese Behandlung nicht in einem
 Zeitraum erhalten kann, der für diese Behandlungen in dem Staat, in dem er seinen
 Wohnsitz hat, normalerweise erforderlich ist.
-(3) Die Absätze 1 und 2 finden entsprechend auf die Familienangehörigen eines
-Arbeitnehmers oder Selbstständigen Anwendung.
-
-19
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
+(3) Die Absätze 1, 1a und 2 finden entsprechend auf die Familienangehörigen von
+Arbeitnehmern oder Selbstständigen Anwendung.5
 Für die Anwendung von Absatz 1 Buchstabe a) Ziffer i) und Buchstabe c) Ziffer i)
 auf die in Artikel 19 Absatz 2 bezeichneten Familienangehörigen, die im Gebiet
 eines anderen als des Mitgliedstaats wohnen, in dem der Arbeitnehmer oder Selbstständige wohnt, gilt jedoch folgendes:
@@ -1034,23 +1042,33 @@ Träger des Mitgliedstaats, in dessen Gebiet die Familienangehörigen wohnen, er
 (4) Der Leistungsanspruch der Familienangehörigen eines Arbeitnehmers oder
 Selbstständigen wird nicht dadurch beeinträchtigt, dass der Arbeitnehmer oder
 Selbstständige selbst einen Leistungsanspruch nach Absatz 1 hat.
-Art. 22a
+Art. 22a6
 
 Sonderregelung für bestimmte Personengruppen
 
-Abweichend von Artikel 2 dieser Verordnung gilt Artikel 22 Absatz 1 Buchstaben a)
-und c) auch für Personen, die Staatsangehörige eines Mitgliedstaats und nach den
-Rechtsvorschriften eines Mitgliedstaats versichert sind, und für die bei ihnen wohnenden Familienangehörigen.
-Art. 22b
+Abweichend von Artikel 2 gilt Artikel 22 Absatz 1 Buchstaben a) und c) sowie
+Absatz 1a auch für Personen, die Staatsangehörige eines Mitgliedstaats sind und die
 
-Erwerbstätigkeit in einem anderen als dem zuständigen Mitgliedstaat
-– Aufenthalt im Erwerbstätigkeitsstaat
+4
+5
+6
 
-Für die in Artikel 13 Absatz 2 Buchstabe d), Artikel 14, Artikel 14a, Artikel 14b,
-Artikel 14c Buchstabe a) und Artikel 17 genannten Arbeitnehmer oder Selbstständigen sowie für die sie begleitenden Familienangehörigen gilt Artikel 22 Absatz 1
-Buchstabe a) für jeden Leistungen erfordernden Zustand bei Aufenthalt im Gebiet
-des Mitgliedstaats, in dem die Betreffenden ihre Erwerbstätigkeit ausüben oder
-dessen Flagge das Schiff führt, auf dem die Betreffenden erwerbstätig sind.
+20
+
+Eingefügt gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+Fassung gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+Fassung gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
+nach den Rechtsvorschriften eines Mitgliedstaats versichert sind, und für die bei
+ihnen wohnenden Familienangehörigen.
+Art. 22b7
 Art. 22c
 
 Studien in einem Mitgliedstaat ausserhalb des zuständigen Staates
@@ -1063,13 +1081,6 @@ Berechnung der Geldleistungen
 
 (1) Der zuständige Träger eines Mitgliedstaats, nach dessen Rechtsvorschriften bei
 der Berechnung von Geldleistungen ein Durchschnittsarbeitsentgelt oder -einkommen oder ein Durchschnittsbeitrag zu Grunde zu legen ist, ermittelt das Durchschnittsarbeitsentgelt oder -einkommen oder den Durchschnittsbeitrag ausschliesslich auf Grund der Arbeitsentgelte oder -einkommen, die für die nach den
-
-20
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 Rechtsvorschriften dieses Mitgliedstaats zurückgelegten Zeiten festgestellt worden
 sind.
 (2) Der zuständige Träger eines Mitgliedstaats, nach dessen Rechtsvorschriften bei
@@ -1095,21 +1106,10 @@ beim zweiten Träger Mitglied ist.
 (2) Die Verwaltungskommission legt die Liste der Leistungen fest, auf die Absatz 1
 anzuwenden ist.
 
-Abschnitt 3 Arbeitslose und deren Familienangehörige
-Art. 25
-(1) Ein arbeitsloser Arbeitnehmer oder Selbstständiger, auf den Artikel 69 Absatz 1
-oder Artikel 71 Absatz 1 Buchstabe b) Ziffer i) Satz 2 Anwendung findet und der die
-nach den Rechtsvorschriften des zuständigen Staates erforderlichen Voraussetzungen für den Anspruch auf Sach- und Geldleistungen, gegebenenfalls unter Berücksichtigung des Artikels 18, erfüllt, erhält während des in Artikel 69 Absatz 1 Buchstabe c) vorgesehenen Zeitraums:
-a)
+7
 
-Sachleistungen für Rechnungen des zuständigen Trägers vom Träger des
-Mitgliedstaats, in dem er eine Beschäftigung sucht, nach den für diesen Träger geltenden Rechtsvorschriften, als ob er bei diesem versichert wäre;
-
-b)
-
-Geldleistungen vom zuständigen Träger nach den für diesen Träger geltenden Rechtsvorschriften. Im Einvernehmen zwischen dem zuständigen Träger
-und dem Träger des Mitgliedstaats, in dem der Arbeitslose eine Beschäftigung sucht, können diese Leistungen jedoch von diesem Träger nach den
-Rechtsvorschriften des zuständigen Staates für Rechnung des zuständigen
+Aufgehoben durch Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, mit Wirkung für die Schweiz seit 6. Juli 2006 (AS 2008 4273).
 
 21
 
@@ -1117,8 +1117,29 @@ Rechtsvorschriften des zuständigen Staates für Rechnung des zuständigen
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Trägers gewährt werden. Leistungen bei Arbeitslosigkeit nach Artikel 69
-Absatz 1 werden während des Bezugs der Geldleistungen nicht gewährt.
+Abschnitt 3 Arbeitslose und deren Familienangehörige
+Art. 25
+(1)8 Ein arbeitsloser Arbeitnehmer oder Selbstständiger, auf den Artikel 69 Absatz 1 oder Artikel 71 Absatz 1 Buchstabe b) Ziffer ii) Satz 2 Anwendung findet und
+der die nach den Rechtsvorschriften des zuständigen Staates erforderlichen Voraussetzungen für den Anspruch auf Sach- und Geldleistungen, gegebenenfalls unter
+Berücksichtigung des Artikels 18, erfüllt, erhält während des in Artikel 69 Absatz 1
+Buchstabe c) vorgesehenen Zeitraums:
+a)
+
+Sachleistungen, die sich während des Aufenthalts im Gebiet des Mitgliedstaats, in dem er eine Beschäftigung sucht, unter Berücksichtigung der Art
+der Leistungen und der voraussichtlichen Aufenthaltsdauer für ihn als medizinisch notwendig erweisen. Diese Sachleistungen werden für Rechnung des
+zuständigen Trägers vom Träger des Mitgliedstaats der Arbeitssuche nach
+den für diesen Träger geltenden Rechtsvorschriften erbracht, als ob die Person bei diesem Träger versichert wäre;
+
+b)
+
+Geldleistungen vom zuständigen Träger nach den für diesen Träger geltenden Rechtsvorschriften. Im Einvernehmen zwischen dem zuständigen Träger
+und dem Träger des Mitgliedstaats, in dem der Arbeitslose eine Beschäftigung sucht, können diese Leistungen jedoch vom letztgenannten Träger
+nach den Rechtsvorschriften des zuständigen Staates für Rechnung des
+zuständigen Trägers gewährt werden. Leistungen bei Arbeitslosigkeit nach
+Artikel 69 Absatz 1 werden während des Bezugs der Geldleistungen nicht
+gewährt.
+
+(1a)9 Artikel 22 Absatz 1a findet entsprechende Anwendung.
 (2) Ein vollarbeitsloser Arbeitnehmer, auf den Artikel 71 Absatz 1 Buchstabe a)
 Ziffer ii) oder Buchstabe b) Ziffer ii) Satz 1 Anwendung findet, erhält Sach- und
 Geldleistungen, gegebenenfalls unter Berücksichtigung des Artikels 18, nach den
@@ -1131,11 +1152,24 @@ Leistungen in jenem Mitgliedstaat, in dessen Gebiet sie wohnen oder sich aufhalt
 Diese Leistungen werden wie folgt gewährt:
 i)
 
+8
+9
+
+22
+
 Sachleistungen vom Träger des Wohn- oder Aufenthaltsorts nach den für ihn
 geltenden Rechtsvorschriften für Rechnung des zuständigen Trägers des
 Mitgliedstaats, zu dessen Lasten die Leistungen bei Arbeitslosigkeit gehen;
+Fassung gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+Eingefügt gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 ii)
+
+0.831.109.268.1
 
 Geldleistungen von dem zuständigen Träger des Mitgliedstaats, zu dessen
 Lasten die Leistungen bei Arbeitslosigkeit gehen, nach den für ihn geltenden
@@ -1166,12 +1200,6 @@ des zuletzt zuständigen Mitgliedstaats während der Bearbeitung eines Rentenant
 erlischt, erhalten diese Leistungen nach den Rechtsvorschriften des Mitgliedstaats,
 in dessen Gebiet die betreffenden Personen wohnen; Voraussetzung hierfür ist
 jedoch, dass gegebenenfalls unter Berücksichtigung des Wohnlandes oder nach den
-22
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 Rechtsvorschriften eines anderen Mitgliedstaats ein Anspruch auf Leistungen besteht oder bestünde, wenn sie im Gebiet dieses anderen Staates wohnten.
 (2) Ergibt sich der Anspruch des Rentenantragstellers auf Sachleistungen aus den
 Rechtsvorschriften eines Mitgliedstaats, nach denen er während der Bearbeitung
@@ -1182,6 +1210,12 @@ er die fälligen Beiträge nicht mehr entrichtet hat.
 den die Beiträge gemäss Absatz 2 entrichtet worden sind; sind keine Beiträge nach
 Absatz 2 zu zahlen, so erstattet der Träger, der die Sachleistungen nach der Rentenfeststellung gemäss Artikel 28 zu tragen hat, dem Träger des Wohnortes die Kosten
 der gewährten Leistungen.
+
+23
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Abschnitt 5 Rentenberechtigte und deren Familienangehörige
 Art. 27
@@ -1216,15 +1250,8 @@ wohnte. Diese Leistungen werden wie folgt gewährt:
 a)
 
 Die Sachleistungen gewährt der Träger des Wohnorts für Rechnung des in
-Absatz 2 bezeichneten Trägers, als ob der Rentner nach den Rechtsvorschrif-
+Absatz 2 bezeichneten Trägers, als ob der Rentner nach den Rechtsvorschriften des Staates, in dessen Gebiet er wohnt, zum Bezug einer Rente berechtigt wäre und Anspruch auf Sachleistungen hätte;
 
-23
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-ten des Staates, in dessen Gebiet er wohnt, zum Bezug einer Rente berechtigt wäre und Anspruch auf Sachleistungen hätte;
 b)
 
 die Geldleistungen gewährt gegebenenfalls der gemäss Absatz 2 bestimmte
@@ -1232,6 +1259,9 @@ zuständige Träger nach den für ihn geltenden Rechtsvorschriften. Im Einverneh
 können diese Leistungen jedoch auch von diesem Träger nach den Rechtsvorschriften des zuständigen Staates für die Rechnung des zuständigen Trägers gewährt werden.
 
 (2) In den in Absatz 1 genannten Fällen wird der Träger, zu dessen Lasten die Sachleistungen gehen, wie folgt bestimmt:
+
+24
+
 a)
 
 Hat der Rentner Anspruch auf diese Sachleistungen auf Grund der Rechtsvorschriften nur eines Mitgliedstaats, so übernimmt der zuständige Träger
@@ -1239,12 +1269,17 @@ dieses Staates die Kosten;
 
 b)
 
-hat der Rentner nach den Rechtsvorschriften von zwei oder mehr Mitgliedstaaten Anspruch auf diese Leistungen, so werden die Kosten von dem zuständigen Träger des Mitgliedstaats übernommen, dessen Rechtsvorschriften
+hat der Rentner nach den Rechtsvorschriften von zwei oder mehr Mitgliedstaaten Anspruch auf diese Leistungen, so werden die Kosten von dem zu-
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
+ständigen Träger des Mitgliedstaats übernommen, dessen Rechtsvorschriften
 die längste Zeit für ihn gegolten haben; sofern die Anwendung dieser Vorschrift dazu führt, dass die Kosten der Leistungen von mehreren Trägern zu
 übernehmen wären, gehen die Kosten zu Lasten des Trägers, für den die
 Rechtsvorschriften gelten, die für den Rentenberechtigten zuletzt gegolten
 haben.
-
 Art. 28a
 
 Rentenanspruch auf Grund der Rechtsvorschriften eines oder
@@ -1269,12 +1304,6 @@ dem der Rentner wohnt
 (1) Familienangehörige eines zum Bezug einer Rente nach den Rechtsvorschriften
 eines Mitgliedstaats oder von Renten nach den Rechtsvorschriften von zwei oder
 mehr Mitgliedstaaten berechtigten Rentners, die im Gebiet eines anderen Mitgliedstaats als der Rentner wohnen, erhalten Leistungen, als ob der Rentner im Gebiet des
-24
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 gleichen Staates wohnte, sofern er Anspruch auf die genannten Leistungen nach den
 Rechtsvorschriften eines Mitgliedstaats hat. Die Leistungen werden gemäss den
 nachstehenden Bedingungen gewährt:
@@ -1289,6 +1318,12 @@ b)
 die Geldleistungen gewährt gegebenenfalls der gemäss Artikel 27 oder Artikel 28 Absatz 2 bestimmte zuständige Träger nach den für ihn geltenden
 Rechtsvorschriften. Im Einvernehmen zwischen dem zuständigen Träger
 und dem Träger des Wohnorts der Familienangehörigen können diese Leistungen jedoch auch von diesem Träger nach den Rechtsvorschriften des zuständigen Staates für die Rechnung des zuständigen Trägers gewährt werden.
+
+25
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 (2) Die in Absatz 1 bezeichneten Familienangehörigen, die ihren Wohnort in dem
 Gebiet des Mitgliedstaats nehmen, in dem der Rentner wohnt, erhalten
@@ -1310,37 +1345,49 @@ Art. 30
 Sachleistungen von erheblicher Bedeutung
 
 Artikel 24 gilt entsprechend für Rentenberechtigte.
-Art. 31
+Art. 3110
 
-Aufenthalt des Rentners und/oder der Familienangehörigen in einem
-anderen Staat als dem, in dem sie wohnen
+Aufenthalt von Rentnern und/oder ihren Familienangehörigen in
+einem anderen Mitgliedstaat als dem, in dem sie wohnen
 
-Ein Rentner, der nach den Rechtsvorschriften eines Mitgliedstaats zum Bezug einer
-Rente oder nach den Rechtsvorschriften von zwei oder mehr Mitgliedstaaten zum
-Bezug von Renten berechtigt ist und nach den Rechtsvorschriften eines dieser
+(1) Ein Rentner, der nach den Rechtsvorschriften eines Mitgliedstaats zum Bezug
+einer Rente oder nach den Rechtsvorschriften von zwei oder mehr Mitgliedstaaten
+zum Bezug von Renten berechtigt ist und nach den Rechtsvorschriften eines dieser
 Staaten Anspruch auf Leistungen hat, sowie seine Familienangehörigen erhalten
 während eines Aufenthalts im Gebiet eines anderen als des Mitgliedstaats, in dem
 sie wohnen,
 a)
 
-Sachleistungen vom Träger des Aufenthaltsorts nach den für ihn geltenden
-Rechtsvorschriften zu Lasten des Trägers des Wohnorts des Rentners oder
-der Familienangehörigen;
+Sachleistungen, die sich während des Aufenthalts im Gebiet eines anderen
+Mitgliedstaats als des Wohnstaats unter Berücksichtigung der Art der Leistungen und der voraussichtlichen Aufenthaltsdauer als medizinisch notwendig erweisen. Diese Sachleistungen werden vom Träger des Aufenthaltsorts
+nach den für diesen Träger geltenden Rechtsvorschriften für Rechnung des
+Trägers des Wohnorts des Rentners oder seiner Familienangehörigen
+erbracht;
 
 b)
 
 Geldleistungen, gegebenenfalls von dem gemäss Artikel 27 oder 28 Absatz 2
-bestimmten zuständigen Träger nach den für ihn geltenden Rechtsvorschrif25
+bestimmten zuständigen Träger nach den für diesen Träger geltenden
+Rechtsvorschriften. Im Einvernehmen zwischen dem zuständigen Träger
+und dem Träger des Aufenthaltsorts können diese Leistungen jedoch vom
+letztgenannten Träger nach den Rechtsvorschriften des zuständigen Staates
+für Rechnung des zuständigen Trägers gewährt werden.
 
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-ten. Im Einvernehmen mit dem zuständigen Träger und dem Träger des Aufenthaltsorts können diese Leistungen jedoch auch von diesem Träger nach
-den Rechtsvorschriften des zuständigen Staates für Rechnung des zuständigen Trägers gewährt werden.
+(2) Artikel 22 Absatz 1a findet entsprechende Anwendung.
 Art. 32
 ...
+10
+
+26
+
+Fassung gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
 Art. 33
+
+0.831.109.268.1
 
 Beiträge der Rentenberechtigten
 
@@ -1369,31 +1416,28 @@ Familienangehörige von Arbeitnehmern oder Selbstständigen.
 
 Abschnitt 5a Personen, die ein Studium oder eine Berufsausbildung
 absolvieren, und deren Familienangehörige
-Art. 34a
+Art. 34a11
 
-Besondere Bestimmungen für Studierende und
-deren Familienangehörige
+Besondere Bestimmungen für Studierende
+und deren Familienangehörige
 
-Für Studierende und deren Familienangehörige gelten Artikel 18, Artikel 19, Artikel 22 Absatz 1 Buchstaben a) und c), Artikel 22 Absatz 2 Unterabsatz 2, Artikel 22
-Absatz 3, Artikel 23 und Artikel 24 sowie die Abschnitte 6 und 7 entsprechend.
+Für Studierende und deren Familienangehörige gelten Artikel 18, Artikel 19, Artikel 22 Absatz 1 Buchstaben a) und c) sowie Absatz 1a, Artikel 22 Absatz 2 Unterabsatz 2 und Absatz 3, Artikel 23 und Artikel 24 sowie die Abschnitte 6 und 7
+entsprechend.
+Art. 34b12
 
-26
+11
+12
 
-Anwendung der Systeme der sozialen Sicherheit. V EWG
+Fassung gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+Aufgehoben durch Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, mit Wirkung für die Schweiz seit 6. Juli 2006 (AS 2008 4273).
 
-Art. 34b
+27
 
 0.831.109.268.1
 
-Gemeinsame Bestimmungen
-
-Eine von Artikel 22 Absätze 1 und 3 und von Artikel 34a erfasste Person, die sich in
-einem anderen als dem zuständigen Mitgliedstaat aufhält, um dort ein Studium oder
-eine Berufsausbildung mit dem Ziel einer von den Behörden der Mitgliedstaaten
-amtlich anerkannten Qualifizierung zu absolvieren, sowie ihre sie für die Dauer des
-Aufenthalts begleitenden Familienangehörigen sind in jeder Lage, die während des
-Aufenthalts im Gebiet des Mitgliedstaats, in dem diese Person ihr Studium oder ihre
-Ausbildung absolviert, Leistungen erforderlich werden lässt, nach Artikel 22 Absatz 1 Buchstabe a) anspruchsberechtigt.
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Abschnitt 6 Verschiedene Vorschriften
 Art. 35
@@ -1428,16 +1472,16 @@ in einem Sondersystem für Selbstständige vorgesehenen Sachleistungen hat,
 die ebenfalls weniger günstig sind als die Sachleistungen, die die Arbeitnehmer erhalten.
 
 (3) Rechtsvorschriften eines Mitgliedstaats, nach denen die Gewährung einer Leistung von Voraussetzungen hinsichtlich des Ursprungs einer Erkrankung abhängig
-27
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 ist, gelten nicht für Personen, die unter diese Verordnung fallen, und zwar ohne
 Rücksicht darauf, in welchem Mitgliedstaat sie wohnen.
 (4) Der Träger eines Mitgliedstaats, nach dessen Rechtsvorschriften eine Höchstdauer für die Gewährung der Leistungen vorgesehen ist, kann gegebenenfalls die
 Zeit berücksichtigen, für die Leistungen für denselben Fall von Krankheit oder Mutterschaft bereits von dem Träger eines anderen Mitgliedstaats gewährt worden sind.
+
+28
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
 
 Abschnitt 7 Erstattung zwischen Trägern
 Art. 36
@@ -1468,14 +1512,7 @@ findet keine Anwendung auf Kinderzuschüsse zu Renten, die nach Kapitel 8 zu
 gewähren sind.
 (2) In Anhang IV Teil A sind für jeden in Betracht kommenden Mitgliedstaat die
 geltenden Rechtsvorschriften der in Absatz 1 bezeichneten Art angegeben.
-
-28
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
 Art. 38
-
-0.831.109.268.1
 
 Anrechnung der Versicherungs- oder Wohnzeiten, die nach den
 Rechtsvorschriften zurückgelegt worden sind, die für den Arbeitnehmer oder Selbstständigen im Hinblick auf den Erwerb,
@@ -1485,6 +1522,12 @@ die Aufrechterhaltung oder das Wiederaufleben des Leistungsanspruchs galten
 das kein Sondersystem im Sinne der Absätze 2 oder 3 ist, davon abhängig, dass
 Versicherungs- oder Wohnzeiten zurückgelegt worden sind, berücksichtigt der
 zuständige Träger dieses Mitgliedstaats, soweit erforderlich, die nach den Rechtsvorschriften jedes anderen Mitgliedstaats zurückgelegten Versicherungs- oder
+29
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 Wohnzeiten; dabei ist unwesentlich, ob diese in einem allgemeinen oder in einem
 Sondersystem, in einem System für Arbeitnehmer oder in einem System für Selbstständige zurückgelegt worden sind. Zu diesem Zweck berücksichtigt er diese Zeiten
 so, als handelte es sich um nach den von ihm anzuwendenden Rechtsvorschriften
@@ -1510,13 +1553,7 @@ Erfüllt der Betreffende auch unter Berücksichtigung der in diesem Absatz genan
 Zeiten nicht die Anspruchsvoraussetzungen für diese Leistungen, so werden diese
 Zeiten für die Gewährung von Leistungen des allgemeinen Systems oder, falls es ein
 solches nicht gibt, des Systems für Arbeiter beziehungsweise für Angestellte berücksichtigt, sofern der Betreffende dem einen oder anderen dieser Systeme angeschlossen war.
-
-29
-
-0.831.109.268.1
 Art. 39
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Feststellung der Leistungen
 
@@ -1526,6 +1563,13 @@ stellt nach diesen Rechtsvorschriften fest, ob die betreffende Person die Voraus
 Artikel 38 - erfüllt.
 (2) Personen, welche die Voraussetzungen nach Absatz 1 erfüllen, erhalten die
 Leistungen ausschliesslich von dem genannten Träger nach den von ihm anzuwendenden Rechtsvorschriften.
+
+30
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
 (3) Personen, welche keinen Leistungsanspruch nach Absatz 1 haben, erhalten die
 Leistungen, auf die sie nach den Rechtsvorschriften eines anderen Mitgliedstaats –
 gegebenenfalls unter Berücksichtigung von Artikel 38 – noch Anspruch haben.
@@ -1551,12 +1595,6 @@ entsprechend den Modalitäten, die in den für ihn geltenden Rechtsvorschriften
 vorgesehen sind, die im Land der letzten Beschäftigung bezogenen Löhne und
 Gehälter heran.
 
-30
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 Abschnitt 2 Arbeitnehmer oder Selbstständige, für die ausschliesslich
 Rechtsvorschriften galten, nach denen die Höhe der
 Leistungen bei Invalidität von der Dauer der
@@ -1569,7 +1607,15 @@ Allgemeine Vorschriften
 
 (1) Ein Arbeitnehmer oder Selbstständiger, für den nacheinander oder abwechselnd
 die Rechtsvorschriften von zwei oder mehr Mitgliedstaaten galten, erhält, sofern die
-Rechtsvorschriften mindestens eines dieser Staaten nicht von der Artikel 37 Absatz 1 bezeichneten Art sind, Leistungen in entsprechender Anwendung von Kapitel 3 unter Berücksichtigung von Absatz 4.
+Rechtsvorschriften mindestens eines dieser Staaten nicht von der Artikel 37 Ab-
+
+31
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+satz 1 bezeichneten Art sind, Leistungen in entsprechender Anwendung von Kapitel 3 unter Berücksichtigung von Absatz 4.
 (2) Ein Arbeitnehmer oder Selbstständiger, der im Anschluss an eine Arbeitsunfähigkeit invalide wird, während für ihn eine der in Anhang IV Teil A erwähnten
 Rechtsvorschriften gilt, erhält die Leistungen gemäss Artikel 37 Absatz 1 unter
 folgenden Voraussetzungen:
@@ -1601,22 +1647,24 @@ Lohn erhalten hat,
 ii) wegen der auf diese Arbeitsunfähigkeit folgenden Invalidität nach den
 Rechtsvorschriften des zweiten Mitgliedstaats Leistungen im Sinne des
 vorliegenden Kapitels 2 und des Kapitels 3 erhalten hat,
-
-31
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 so berücksichtigt, als ob es sich um einen Zeitraum handelte, in dem er nach
 den Rechtsvorschriften des ersten Mitgliedstaats Geldleistungen bei Krankheit erhalten hat oder nach diesen Rechtsvorschriften arbeitsunfähig war.
 b)
+
+32
 
 Der Anspruch auf Leistungen bei Invalidität entsteht nach den Rechtsvorschriften des ersten Mitgliedstaats entweder bei Ablauf des in diesen Rechtsvorschriften geforderten voraufgehenden Zeitraums des Bezugs von Geldleistungen bei Krankheit oder der Lohnfortzahlung oder bei Ablauf des in
 diesen Rechtsvorschriften geforderten vorausgehenden Zeitraums der Arbeitsunfähigkeit, frühestens jedoch
 i) zum Zeitpunkt der Begründung des Anspruchs auf Leistungen gemäss
 Buchstabe a) Ziffer ii) nach den Rechtsvorschriften des zweiten Mitgliedstaats oder
-ii) am Tag nach dem letzten Tag, an dem der Betreffende nach den
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+ii)
+
+0.831.109.268.1
+
+am Tag nach dem letzten Tag, an dem der Betreffende nach den
 Rechtsvorschriften des zweiten Mitgliedstaats Anspruch auf Geldleistungen bei Krankheit hat.
 
 (4) Eine vom Träger eines Mitgliedstaats getroffene Entscheidung über die Invalidität eines Antragstellers ist auch für die Träger jedes anderen in Betracht kommenden Mitgliedstaats verbindlich, sofern die in den Rechtsvorschriften dieser Staaten
@@ -1627,9 +1675,6 @@ Abschnitt 3 Verschlimmerung des Invaliditätszustands
 Art. 41
 (1) Bei Verschlimmerung des Invaliditätszustands eines Arbeitnehmers oder Selbstständigen, der nach den Rechtsvorschriften nur eines Mitgliedstaats Leistungen bei
 Invalidität erhält, gilt Folgendes:
-
-32
-
 a)
 
 Der zuständige Träger dieses Staats ist verpflichtet, die Leistungen nach den
@@ -1650,14 +1695,7 @@ Leistungen niedriger als der Betrag, den der Versicherte zu Lasten des vorher zu
 d)
 
 Ist in dem unter Buchstabe b) genannten Fall der für die ursprüngliche Arbeitsunfähigkeit zuständige Träger ein niederländischer Träger und
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
-i)
-
-ist das Leiden, das zu der Verschlimmerung geführt hat, dasselbe wie
+i) ist das Leiden, das zu der Verschlimmerung geführt hat, dasselbe wie
 dasjenige, das die Gewährung von Leistungen gemäss den niederländischen Rechtsvorschriften begründet hat,
 ii) ist dieses Leiden eine Berufskrankheit im Sinne der Rechtsvorschriften
 des Mitgliedstaats, die für den Versicherten zuletzt galten, und begründet es einen Anspruch auf Zahlung der in Artikel 60 Absatz 1 Buchstabe b) genannten Zulage,
@@ -1665,6 +1703,12 @@ iii) handelt es sich bei den Rechtsvorschriften, die für den Versicherten seit
 Beginn des Leistungsbezugs galten, um Rechtsvorschriften gemäss Anhang IV Teil A,
 so erbringt der niederländische Träger weiterhin die ursprüngliche Leistung
 nach der Verschlimmerung; die Leistung auf Grund der Rechtsvorschriften
+33
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 des letzten Mitgliedstaats, die für den Versicherten galten, wird um den Betrag der niederländischen Leistung gekürzt.
 e)
 
@@ -1689,13 +1733,7 @@ Unterbrechung leistungspflichtig waren.
 (2) Die Leistungen werden gemäss den in Artikel 37 Absatz 1 beziehungsweise
 Artikel 40 Absatz 1 oder Absatz 2 genannten Vorschriften gewährt, wenn der Zustand des Betreffenden, dem die Leistungen entzogen worden waren, erneut die
 Gewährung von Leistungen rechtfertigt.
-
-33
-
-0.831.109.268.1
 Art. 43
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Umwandlung von Leistungen bei Invalidität in Leistungen bei Alter
 – Neuberechnung der nach Artikel 39 festgestellten Leistungen
@@ -1709,6 +1747,12 @@ gemäss Artikel 49 Ansprüche auf Leistungen bei Alter geltend machen kann, bis 
 dem Zeitpunkt, an dem für diesen Träger Absatz 1 Anwendung findet, die Leistungen weiter, auf die nach den von diesem Träger anzuwendenden Rechtsvorschriften
 Anspruch besteht; andernfalls werden die Leistungen gewährt, solange der Betreffende die Voraussetzungen für ihren Bezug erfüllt.
 (3) Wurden Leistungen bei Invalidität nach den Rechtsvorschriften eines Mitgliedstaats gemäss Artikel 39 festgestellt und in Leistungen bei Alter umgewandelt und
+34
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
 erfüllt der Betreffende noch nicht die für den Leistungsanspruch nach den Rechtsvorschriften von einem oder mehr der übrigen Mitgliedstaaten geltenden Voraussetzungen, so gewähren ihm dieser Mitgliedstaat oder diese Mitgliedstaaten vom Tag
 der Umwandlung an die gemäss den Bestimmungen des Kapitels 3 festgestellten
 Leistungen bei Invalidität bis zu dem Zeitpunkt, an dem der Betreffende die für den
@@ -1729,12 +1773,6 @@ Artikel 37, Artikel 38 Absatz 1, Artikel 39 sowie die Abschnitte 2, 3 und 4 ents
 Auszahlung, die Aufrechterhaltung oder das Wiederaufleben des Leistungsanspruchs im Rahmen eines Sondersystems für Beamte davon abhängig, dass alle
 Versicherungszeiten in einem oder mehreren Sondersystemen für Beamte in dem
 betreffenden Mitgliedstaat zurückgelegt worden oder durch die Rechtsvorschriften
-34
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 dieses Mitgliedstaats solchen Zeiten gleichgestellt sind, so werden nur Zeiten berücksichtigt, die nach den Rechtsvorschriften dieses Mitgliedstaats anerkannt werden können. Erfüllt der Betreffende auch unter Berücksichtigung solcher Zeiten
 nicht die Voraussetzungen für den Bezug dieser Leistungen, so werden diese Zeiten
 für die Gewährung von Leistungen im allgemeinen System oder, falls es ein solches
@@ -1744,6 +1782,12 @@ Grundlage des bzw. der in einem Bezugszeitraum zuletzt erzielten Einkommens
 bzw. Einkommen berechnet, so berücksichtigt der zuständige Träger dieses Mitgliedstaats als Berechnungsgrundlage unter entsprechender Anpassung nur die
 Einkommen, die in dem Zeitraum bzw. den Zeiträumen bezogen wurden, während
 dessen bzw. deren die betreffende Person diesen Rechtsvorschriften unterlag.
+
+35
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Kapitel 3
 
@@ -1776,13 +1820,7 @@ das kein Sondersystem im Sinne des Absatzes 2 oder 3 ist, davon abhängig, dass
 Versicherungs- oder Wohnzeiten zurückgelegt worden sind, berücksichtigt der
 zuständige Träger dieses Mitgliedstaats, soweit erforderlich, die nach den Rechtsvorschriften jedes anderen Mitgliedstaats zurückgelegten Versicherungs- oder
 Wohnzeiten; dabei ist unwesentlich, ob diese in einem allgemeinen oder in einem
-Sondersystem, in einem System für Arbeitnehmer oder in einem System für Selbst35
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-ständige zurückgelegt worden sind. Zu diesem Zweck berücksichtigt er diese Zeiten,
+Sondersystem, in einem System für Arbeitnehmer oder in einem System für Selbstständige zurückgelegt worden sind. Zu diesem Zweck berücksichtigt er diese Zeiten,
 als ob es sich um nach den von ihm anzuwendenden Rechtsvorschriften zurückgelegte Zeiten handelte.
 (2) Ist nach den Rechtsvorschriften eines Mitgliedstaats die Gewährung bestimmter
 Leistungen davon abhängig, dass Versicherungszeiten ausschliesslich in einem
@@ -1793,7 +1831,15 @@ gibt, in dem gleichen Beruf oder gegebenenfalls in der gleichen Beschäftigung
 zurückgelegt worden sind. Erfüllt der Versicherte auch unter Berücksichtigung
 solcher Zeiten nicht die Anspruchsvoraussetzungen für diese Leistungen, so werden
 diese Zeiten für die Gewährung der Leistungen des allgemeinen Systems, oder, falls
-es ein solches nicht gibt, des Systems für Arbeiter bzw. für Angestellte berücksichtigt, sofern die betreffende Person dem einen oder anderen dieser Systeme angeschlossen war.
+es ein solches nicht gibt, des Systems für Arbeiter bzw. für Angestellte berücksich-
+
+36
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
+tigt, sofern die betreffende Person dem einen oder anderen dieser Systeme angeschlossen war.
 (3) Ist nach den Rechtsvorschriften eines Mitgliedstaats die Gewährung bestimmter
 Leistungen davon abhängig, dass Versicherungszeiten ausschliesslich in einem
 Beruf zurückgelegt worden sind, für den ein Sondersystem für Selbstständige gilt, so
@@ -1816,12 +1862,6 @@ Betreffende zum Zeitpunkt des Versicherungsfalls versichert ist, so gilt diese V
 Bestimmungen versichert ist.
 (6) Zeiten der Vollarbeitslosigkeit, während deren der Arbeitnehmer Leistungen
 nach Artikel 71 Absatz 1 Buchstabe a) Ziffer ii) oder Buchstabe b) Ziffer ii) erster
-36
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 Satz bezieht, werden vom zuständigen Träger des Mitgliedstaats, in dessen Gebiet
 der Arbeitnehmer wohnt, gemäss den von diesem Träger anzuwendenden Rechtsvorschriften berücksichtigt, als ob er während seiner letzten Beschäftigung diesen
 Rechtsvorschriften unterlegen hätte.
@@ -1831,7 +1871,13 @@ ist er befugt, diese Abzüge nach seinen Rechtsvorschriften vorzunehmen.
 Können im Aufenthaltsland des Betreffenden zurückgelegte Zeiten der Vollarbeitslosigkeit nur berücksichtigt werden, wenn dort selbst Beitragszeiten zurückgelegt
 worden sind, gilt diese Voraussetzung als erfüllt, wenn Beitragszeiten in einem
 anderen Mitgliedstaat zurückgelegt wurden.
+
+37
+
+0.831.109.268.1
 Art. 46
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Feststellung der Leistungen
 
@@ -1860,15 +1906,10 @@ a)
 
 Der zuständige Träger berechnet den theoretischen Betrag der Leistung, auf
 die die betreffende Person Anspruch hätte, wenn alle nach den für den Arbeitnehmer oder Selbstständigen geltenden Rechtsvorschriften der Mitgliedstaaten zurückgelegten Versicherungs- und/oder Wohnzeiten nur in dem betreffenden Staat und nach den für diesen Träger zum Zeitpunkt der Feststellung der Leistung geltenden Rechtsvorschriften zurückgelegt worden wären.
-37
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 Ist nach diesen Rechtsvorschriften der Betrag der Leistung von der Dauer
 der zurückgelegten Zeiten unabhängig, so gilt dieser Betrag als theoretischer
 Betrag.
+
 b)
 
 Der zuständige Träger ermittelt sodann den tatsächlich geschuldeten Betrag
@@ -1877,7 +1918,13 @@ nach dem Verhältnis zwischen den nach seinen Rechtsvorschriften vor Eintritt de
 
 (3) Die betreffende Person hat gegen den zuständigen Träger jedes beteiligten
 Mitgliedstaats Anspruch auf den höchsten nach den Absätzen 1 und 2 errechneten
-Betrag, wobei gegebenenfalls alle Kürzungs-, Ruhens- oder Entziehungsbestimmungen der Rechtsvorschriften, auf Grund deren diese Leistung geschuldet
+Betrag, wobei gegebenenfalls alle Kürzungs-, Ruhens- oder Entziehungs38
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
+bestimmungen der Rechtsvorschriften, auf Grund deren diese Leistung geschuldet
 wird, zur Anwendung kommen.
 Ist dies der Fall, erstreckt sich der vorzunehmende Vergleich auf die nach Anwendung dieser Bestimmungen ermittelten Beträge.
 (4) Ist die Summe der Leistungsbeträge, die von den zuständigen Trägern von zwei
@@ -1901,15 +1948,9 @@ oder einer Leistung unterschiedlicher Art oder mit sonstigen Einkünften gelten
 folgende Vorschriften:
 a)
 
-38
-
 Die nach den Rechtsvorschriften eines anderen Mitgliedstaats erworbenen
 Leistungen oder die in einem anderen Mitgliedstaat erzielten Einkünfte werden nur berücksichtigt, wenn die Rechtsvorschriften des ersten Mitgliedstaats die Berücksichtigung solcher im Ausland erworbenen Leistungen oder
 dort erzielter Einkünfte vorsehen.
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
 
 b)
 
@@ -1924,10 +1965,15 @@ erworbenen Leistungen, die auf der Grundlage einer freiwilligen Versicherung ode
 d) Sind Kürzungs-, Ruhens- bzw. Entziehungsbestimmungen nach den
 
 Rechtsvorschriften eines einzigen Mitgliedstaats anwendbar, weil der Versicherte auf Grund der Rechtsvorschriften anderer Mitgliedstaaten geschuldete Leistungen gleicher oder unterschiedlicher Art oder andere im Hoheitsgebiet anderer Mitgliedstaaten erzielte Einkünfte bezieht, so kann die nach
+39
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 den Rechtsvorschriften des ersten Mitgliedstaats geschuldete Leistung nur
 um den Betrag der nach den Rechtsvorschriften der anderen Mitgliedstaaten
 geschuldeten Leistungen oder der im Hoheitsgebiet der anderen Mitgliedstaaten erzielten Einkünfte gekürzt werden.
-
 Art. 46b
 
 Besondere Vorschriften für das Zusammentreffen von Leistungen
@@ -1957,12 +2003,7 @@ wurde, oder
 ii) mit einer Leistung der in Buchstabe a) genannten Art.
 Die unter den Buchstaben a) und b) genannten Leistungen und die Abkommen sind in Anhang IV Teil D aufgeführt.
 
-39
-
-0.831.109.268.1
 Art. 46c
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Besondere Vorschriften für das Zusammentreffen einer oder
 mehrerer Leistungen nach Artikel 46a Absatz 1 mit einer oder
@@ -1973,7 +2014,13 @@ Einkünften, wenn zwei oder mehr Mitgliedstaaten beteiligt sind
 mehr Leistungen nach Artikel 46 Absatz 1 Buchstabe a) Ziffer i), so werden Beträge, die bei strenger Anwendung der in den Rechtsvorschriften der betreffenden
 Mitgliedstaaten vorgesehenen Kürzungs-, Ruhens- oder Entziehungsbestimmungen
 nicht ausgezahlt werden, durch die Zahl der zu kürzenden, zum Ruhen zu bringenden oder zu entziehenden Leistungen geteilt.
-(2) Handelt es sich um eine nach Artikel 46 Absatz 2 berechnete Leistung, so werden die Leistung oder die Leistungen unterschiedlicher Art der anderen Mitgliedstaaten oder die sonstigen Einkünfte und alle in den Rechtsvorschriften des
+(2) Handelt es sich um eine nach Artikel 46 Absatz 2 berechnete Leistung, so werden die Leistung oder die Leistungen unterschiedlicher Art der anderen Mit40
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
+gliedstaaten oder die sonstigen Einkünfte und alle in den Rechtsvorschriften des
 Mitgliedstaats für die Anwendung der Kürzungs-, Ruhens- oder Entziehungsbestimmungen vorgesehenen Bezugsgrösse nach dem Verhältnis zwischen den unter
 Artikel 46 Absatz 2 Buchstabe b) fallenden und bei der Berechnung dieser Leistung
 zu Grunde gelegten Versicherungs- und/oder Wohnzeiten berücksichtigt.
@@ -2002,14 +2049,7 @@ diesem Mitgliedstaat keine Anwendung.
 Rechtsvorschriften von einem oder mehreren Mitgliedstaaten der Anspruch auf eine
 Leistung bei Bezug einer nach den Rechtsvorschriften eines anderen Mitgliedstaats
 geschuldeten Leistung unterschiedlicher Art oder sonstiger Einkünfte nicht begründet werden kann, sinngemäss.
-
-40
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
 Art. 47
-
-0.831.109.268.1
 
 Ergänzende Vorschriften für die Berechnung der Leistungen
 
@@ -2023,6 +2063,13 @@ Höchstdauer, so berücksichtigt der zuständige Träger dieses Staates diese
 Höchstdauer anstelle der Gesamtdauer dieser Zeiten. Diese Berechnungsmethode kann den betreffenden Versicherungsträger nicht zur Gewährung einer
 Leistung verpflichten, deren Betrag die volle nach seinen Rechtsvorschriften
 vorgesehene Leistung übersteigt. Diese Bestimmung gilt nicht für Leistungen, deren Höhe sich nicht nach der Versicherungsdauer richtet.
+41
+
+0.831.109.268.1
+
+42
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 b)
 
@@ -2053,11 +2100,6 @@ Rechtsvorschriften anderer Mitgliedstaaten zurückgelegten Versicherungsoder Woh
 der durchschnittlichen Pauschalarbeitsentgelte, -arbeitseinkommen oder
 -beträge für Versicherungszeiten, die nach den von dem genannten Träger
 angewendeten Rechtsvorschriften zurückgelegt wurden.
-41
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 f)
 
@@ -2068,9 +2110,14 @@ die nach den Rechtsvorschriften anderer Mitgliedstaaten zurückgelegten
 Versicherungs- oder Wohnzeiten die nach den Buchstaben d) oder e) ermittelten Entgelte, Einkommen oder Beträge beziehungsweise den Durchschnitt
 dieser Entgelte, Einkommen oder Beträge; wird bei der Berechnung der
 Leistungen für sämtliche nach den Rechtsvorschriften des ersten Staates zurückgelegten Versicherungszeiten ein Pauschalarbeitsentgelt, -arbeitseinkommen oder -betrag zu Grunde gelegt, so berücksichtigt der zuständige
-Träger dieses Staates für die nach den Rechtsvorschriften anderer Mitgliedstaaten zurückgelegten Versicherungszeiten ein fiktives Entgelt bzw. Arbeitseinkommen, das diesem Pauschalentgelt, -arbeitseinkommen oder
--betrag entspricht.
+Träger dieses Staates für die nach den Rechtsvorschriften anderer Mitgliedstaaten zurückgelegten Versicherungszeiten ein fiktives Entgelt bzw. Ar-
 
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
+beitseinkommen, das diesem Pauschalentgelt, -arbeitseinkommen oder
+-betrag entspricht.
 g)
 
 Der zuständige Träger eines Mitgliedstaats, nach dessen Rechtsvorschriften
@@ -2090,14 +2137,7 @@ Rechtsvorschriften bei der Berechnung der Leistungen Löhne und Gehälter berüc
 berücksichtigt werden können, für die Leistungen gemäss Artikel 71 Absatz 1 Buchstabe a) Ziffer ii) bzw. Buchstabe b) Ziffer ii) erster Satz in Anspruch genommen
 wurden, gemäss den von ihm anzuwendenden Rechtsvorschriften die Rente unter
 Zugrundelegung des Ecklohns fest, den er zur Berechnung dieser Leistungen herangezogen hat.
-
-42
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
 Art. 48
-
-0.831.109.268.1
 
 Versicherungs- oder Wohnzeiten von weniger als einem Jahr
 
@@ -2105,8 +2145,7 @@ Versicherungs- oder Wohnzeiten von weniger als einem Jahr
 verpflichtet, Leistungen aus Zeiten zu gewähren, die nach den von ihm angewendeten Rechtsvorschriften zurückgelegt wurden und im Zeitpunkt des Versicherungsfalls zu berücksichtigen sind, wenn:
 –
 
-die Dauer dieser Zeiten weniger als ein Jahr beträgt
-und
+die Dauer dieser Zeiten weniger als ein Jahr beträgt und
 
 –
 
@@ -2119,6 +2158,12 @@ Buchstabens b) – berücksichtigt.
 Staaten von der Leistungspflicht, so werden die Leistungen ausschliesslich nach den
 Rechtsvorschriften des letzten dieser Staaten gewährt, dessen Voraussetzungen
 erfüllt sind; dabei gelten alle zurückgelegten und gemäss Artikel 45 Absätze 1 bis 4
+43
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 angerechneten Versicherungs- und Wohnzeiten als nach den Rechtsvorschriften
 dieses Staates zurückgelegt.
 Art. 49
@@ -2147,13 +2192,7 @@ Wohnzeiten berücksichtigt werden müssen, die nach den Rechtsvorschriften zurü
 sind, so bleiben diese Zeiten bei der Anwendung des Artikels 46 Absatz
 2 unberücksichtigt, es sei denn, die Berücksichtigung der genannten
 Zeiten ermöglicht die Festsetzung eines höheren Betrags der Leistung.
-ii) Erfüllt der Betreffende die Voraussetzungen nur nach den Rechtsvorschriften eines einzigen Mitgliedstaats, ohne dass die Versicherungsoder Wohnzeiten berücksichtigt werden müssen, die nach den Rechts43
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-vorschriften zurückgelegt wurden, deren Voraussetzungen nicht erfüllt
+ii) Erfüllt der Betreffende die Voraussetzungen nur nach den Rechtsvorschriften eines einzigen Mitgliedstaats, ohne dass die Versicherungsoder Wohnzeiten berücksichtigt werden müssen, die nach den Rechtsvorschriften zurückgelegt wurden, deren Voraussetzungen nicht erfüllt
 sind, so wird der Betrag der geschuldeten Leistung gemäss Artikel 46
 Absatz 1 Buchstabe a) Ziffer i) ausschliesslich nach den Rechtsvorschriften, deren Voraussetzungen erfüllt sind, und unter alleiniger Berücksichtigung der nach diesen Rechtsvorschriften zurückgelegten Zeiten berechnet, es sei denn, die Berücksichtigung der Zeiten, die nach
 den Rechtsvorschriften zurückgelegt wurden, deren Voraussetzungen
@@ -2167,6 +2206,12 @@ Mitgliedstaaten gewährte Leistungen werden, sobald die Voraussetzungen der
 Rechtsvorschriften eines oder mehrerer anderer beteiligter Mitgliedstaaten, die für
 den Versicherten galten, erfüllt sind, nach Artikel 46 von Amts wegen gegebenenfalls unter Berücksichtigung des Artikels 45 und gegebenenfalls unter erneuter
 Berücksichtigung von Absatz 1 neu berechnet. Dieser Absatz gilt entsprechend,
+44
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
 wenn eine Person die bislang nach Artikel 44 Absatz 2 zweiter Satz aufgeschobene
 Feststellung der nach den Rechtsvorschriften eines oder mehrerer Mitgliedstaaten
 erworbenen Ansprüche auf Leistungen bei Alter beantragt.
@@ -2192,12 +2237,6 @@ Anpassung und Neuberechnung der Leistungen
 
 (1) Der Prozentsatz oder Betrag, um den bei einem Anstieg der Lebenshaltungskosten, bei Änderung des Lohnniveaus oder aus anderen Anpassungsgründen die
 Leistungen in den betreffenden Mitgliedstaaten geändert werden, gilt unmittelbar für
-44
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 die nach Artikel 46 festgestellten Leistungen, ohne dass eine Neuberechnung nach
 Artikel 46 vorzunehmen ist.
 (2) Bei Änderungen des Feststellungsverfahrens oder der Berechnungsmethode für
@@ -2214,6 +2253,12 @@ Versicherungszeiten in einem oder mehreren Sondersystemen für Beamte in dem
 betreffenden Mitgliedstaat zurückgelegt wurden oder durch die Rechtsvorschriften
 dieses Mitgliedstaats solchen Zeiten gleichgestellt sind, so werden nur Zeiten berücksichtigt, die nach den Rechtsvorschriften dieses Mitgliedstaats anerkannt werden können. Erfüllt der Betreffende auch unter Berücksichtigung solcher Zeiten
 nicht die Voraussetzungen für den Bezug dieser Leistungen, so werden diese Zeiten
+45
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 für die Gewährung von Leistungen im allgemeinen System oder, falls es ein solches
 nicht gibt, im System für Arbeiter bzw. für Angestellte berücksichtigt.
 (3) Werden nach den Rechtsvorschriften eines Mitgliedstaats die Leistungen auf der
@@ -2245,12 +2290,8 @@ Geldleistungen vom zuständigen Träger nach den für diesen Träger geltenden R
 und dem Träger des Wohnorts können diese Leistungen jedoch vom Träger
 des Wohnorts nach den Rechtsvorschriften des zuständigen Staates für
 Rechnung des zuständigen Trägers gewährt werden.
-45
 
-0.831.109.268.1
 Art. 53
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Grenzgänger – Sonderregelung
 
@@ -2267,7 +2308,14 @@ Gebiet des zuständigen Staates aufhält, erhält Leistungen nach den Rechtsvors
 einem Wohnortwechsel in das Gebiet des zuständigen Staates Leistungen nach den
 Rechtsvorschriften dieses Staates, selbst wenn er schon vor dem Wohnortwechsel
 Leistungen erhalten hat.
+
+46
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
 Art. 55
+
+0.831.109.268.1
 
 Aufenthalt ausserhalb des zuständigen Staates – Rückkehr oder
 Wohnortwechsel in einen anderen Mitgliedstaat nach einem Arbeitsunfall oder nach Auftreten einer Berufskrankheit – Notwendigkeit,
@@ -2291,9 +2339,6 @@ der vom zuständigen Träger die Genehmigung erhalten hat, sich in das Gebiet ei
 angemessene Behandlung zu erhalten,
 
 hat Anspruch auf:
-
-46
-
 i)
 
 Sachleistungen für Rechnung des zuständigen Trägers vom Träger des Aufenthalts- oder Wohnorts nach den für diesen Träger geltenden Rechtsvorschriften, als ob er bei diesem versichert wäre; die Dauer der Leistungsgewährung richtet sich jedoch nach den Rechtsvorschriften des zuständigen
@@ -2303,13 +2348,8 @@ ii)
 
 Geldleistungen vom zuständigen Träger nach den für diesen Träger geltenden Rechtsvorschriften. Im Einvernehmen zwischen dem zuständigen Träger
 und dem Träger des Aufenthalts- oder Wohnorts können diese Leistungen
-jedoch vom Träger des Aufenthalts- oder Wohnorts nach den Rechtsvor-
+jedoch vom Träger des Aufenthalts- oder Wohnorts nach den Rechtsvorschriften des zuständigen Staates für Rechnung des zuständigen Trägers gewährt werden.
 
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
-schriften des zuständigen Staates für Rechnung des zuständigen Trägers gewährt werden.
 (2) Die nach Absatz 1 Buchstabe b) erforderliche Genehmigung darf nur verweigert
 werden, wenn die Rückkehr oder der Wohnortwechsel des Arbeitnehmers oder
 Selbstständigen dessen Gesundheitszustand gefährden oder die Durchführung der
@@ -2322,7 +2362,13 @@ Wegeunfälle
 
 Ein Wegeunfall, der sich im Gebiet eines anderen Mitgliedstaats als des zuständigen
 Staates ereignet hat, gilt als im Gebiet des zuständigen Staates eingetreten.
+
+47
+
+0.831.109.268.1
 Art. 57
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Leistungen bei Berufskrankheiten in Fällen, in denen der Betreffende in mehreren Mitgliedstaaten dem gleichen Risiko ausgesetzt
 gewesen ist
@@ -2346,13 +2392,6 @@ eine solche Krankheit zu verursachen, eine bestimmte Zeit lang ausgeübt wurde,
 berücksichtigt der zuständige Träger dieses Staates, soweit erforderlich, die Zeiten,
 in denen eine solche Tätigkeit nach den Rechtsvorschriften anderer Mitgliedstaaten
 ausgeübt worden ist, als ob sie nach den Rechtsvorschriften des ersten Staates ausgeübt worden wäre.
-
-47
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 (5) Bei sklerogener Pneumokoniose werden die Aufwendungen für Geldleistungen,
 einschliesslich Renten, von den zuständigen Trägern der Mitgliedstaaten, in deren
 Gebiet die betreffende Person eine Tätigkeit ausgeübt hat, die geeignet ist, diese
@@ -2366,7 +2405,13 @@ Art. 58
 Berechnung der Geldleistungen
 
 (1) Der zuständige Träger eines Mitgliedstaats, nach dessen Rechtsvorschriften bei
-der Berechnung von Geldleistungen ein Durchschnittsarbeitsentgelt oder -einkommen zu Grunde zu legen ist, ermittelt das Durchschnittsarbeitsentgelt oder
+der Berechnung von Geldleistungen ein Durchschnittsarbeitsentgelt oder -ein48
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
+kommen zu Grunde zu legen ist, ermittelt das Durchschnittsarbeitsentgelt oder
 -einkommen ausschliesslich auf Grund der Arbeitsentgelte oder -einkommen, die für
 die nach den Rechtsvorschriften dieses Mitgliedstaats zurückgelegten Zeiten festgestellt worden sind.
 (2) Der zuständige Träger eines Mitgliedstaats, nach dessen Rechtsvorschriften bei
@@ -2394,11 +2439,6 @@ Genehmigung ist bei Grenzgängern nicht erforderlich.
 vorgesehen ist, trägt nach den für ihn geltenden Rechtsvorschriften auch die Kosten
 der Überführung bis zur Begräbnisstätte im Gebiet eines anderen Mitgliedstaats, in
 dem der Verunglückte zum Zeitpunkt des Unfalls gewohnt hat.
-48
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
 
 Abschnitt 2 Verschlimmerung einer Berufskrankheit, für die ein
 Leistungsanspruch besteht
@@ -2410,6 +2450,11 @@ a)
 Der zuständige Träger ist verpflichtet, die Leistungen nach den für ihn geltenden Rechtsvorschriften zu gewähren und dabei die Verschlimmerung der
 Krankheit zu berücksichtigen, wenn der Betreffende seit Beginn der Leistungsgewährung keine Berufstätigkeit nach den Rechtsvorschriften eines anderen Mitgliedstaats ausgeübt hat, die geeignet war, eine solche Krankheit
 zu verursachen oder zu verschlimmern;
+49
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 b)
 
@@ -2437,15 +2482,13 @@ die in den Rechtsvorschriften eines Mitgliedstaats vorgesehenen Bestimmungen üb
 gegen den Empfänger von Leistungen anwenden, die von den Trägern zweier Mitgliedstaaten gemäss Buchstabe b) festgestellt wurden.
 
 (2) Bei Verschlimmerung einer Berufskrankheit, auf die Artikel 57 Absatz 5 angewandt worden ist, gilt Folgendes:
+
+50
+
 a)
 
-Der zuständige Träger, der die Leistungen auf Grund des Artikels 57 Absatz 1 gewährt hat, ist verpflichtet, die Leistungen nach den für ihn gelten49
+Der zuständige Träger, der die Leistungen auf Grund des Artikels 57 Absatz 1 gewährt hat, ist verpflichtet, die Leistungen nach den für ihn geltenden Rechtsvorschriften zu gewähren und dabei die Verschlimmerung zu berücksichtigen;
 
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-den Rechtsvorschriften zu gewähren und dabei die Verschlimmerung zu berücksichtigen;
 b)
 
 die Geldleistungen, einschliesslich der Renten, werden anteilig von den Trägern getragen, die gemäss Artikel 57 Absatz 5 an den bisherigen Leistungen
@@ -2454,6 +2497,10 @@ eines Mitgliedstaats, nach denen er bereits eine gleichartige Tätigkeit ausgeü
 verursachen oder zu verschlimmern, so übernimmt der zuständige Träger
 dieses Staates den Unterschiedsbetrag zwischen den unter Berücksichtigung
 der Verschlimmerung geschuldeten und den vor der Verschlimmerung geschuldeten Leistungen.
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
 
 Abschnitt 3 Sonstige Vorschriften
 Art. 61
@@ -2482,13 +2529,6 @@ hat.
 der Erwerbsminderung, der Begründung des Leistungsanspruchs oder der Festsetzung des Leistungsbetrags früher eingetretene oder festgestellte Arbeitsunfälle oder
 Berufskrankheiten zu berücksichtigen sind, berücksichtigt auch die früher nach den
 Rechtsvorschriften eines anderen Mitgliedstaats eingetretenen oder festgestellten
-
-50
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 Arbeitsunfälle oder Berufskrankheiten, als ob sie unter den für ihn geltenden
 Rechtsvorschriften eingetreten oder festgestellt worden wären.
 (6) Der zuständige Träger eines Mitgliedstaats, in dessen Rechtsvorschriften ausdrücklich oder stillschweigend vorgesehen ist, dass bei der Bemessung des Grades
@@ -2504,9 +2544,14 @@ oder festgestellten Arbeitsunfälle oder Berufskrankheiten kein Leistungsanspruc
 
 2.
 
-für die später eingetretenen oder festgestellten Arbeitsunfälle oder Berufskrankheiten ungeachtet der Bestimmungen von Absatz 5 kein Leistungsanspruch gemäss den Rechtsvorschriften des anderen Mitgliedstaats, nach
-denen der Arbeitsunfall oder die Berufskrankheit eingetreten ist oder festgestellt wurde, besteht.
+für die später eingetretenen oder festgestellten Arbeitsunfälle oder Berufskrankheiten ungeachtet der Bestimmungen von Absatz 5 kein Leistungs51
 
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
+anspruch gemäss den Rechtsvorschriften des anderen Mitgliedstaats, nach
+denen der Arbeitsunfall oder die Berufskrankheit eingetreten ist oder festgestellt wurde, besteht.
 Art. 62
 
 Regelung bei mehreren Versicherungssystemen im Wohn- oder
@@ -2526,18 +2571,18 @@ Art. 63
 (1) Der zuständige Träger hat die Aufwendungen für die Sachleistungen zu erstatten, die auf Grund des Artikels 52 und des Artikels 55 Absatz 1 für seine Rechnung
 gewährt worden sind.
 (2) Erstattungen nach Absatz 1 werden nach Massgabe der in Artikel 98 vorgesehenen Durchführungsverordnung gegen Nachweis der tatsächlichen Aufwendungen festgestellt und vorgenommen.
-51
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 (3) Zwei oder mehr Mitgliedstaaten oder die zuständigen Behörden dieser Staaten
 können andere Erstattungsverfahren vereinbaren oder auf jegliche Erstattung zwischen den unter ihre Zuständigkeit fallenden Trägern verzichten.
 
 Abschnitt 5 Studierende
 Art. 63a
 Die Abschnitte 1 bis 4 gelten für Studierende entsprechend.
+
+52
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
 
 Kapitel 5
 
@@ -2574,15 +2619,7 @@ Stirbt ein Rentner, der zum Bezug von Rente nach den Rechtsvorschriften eines od
 mehrerer Mitgliedstaaten berechtigt ist und der im Gebiet eines anderen als des
 Mitgliedstaats wohnte, in dem der Träger seinen Sitz hat, zu dessen Lasten die
 diesem Rentner auf Grund des Artikels 28 gewährten Sachleistungen gingen, so
-wird das Sterbegeld von diesem Träger nach den für ihn geltenden Rechtsvor-
-
-52
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
-schriften und zu seinen Lasten gewährt, als hätte der Rentner zum Zeitpunkt seines
+wird das Sterbegeld von diesem Träger nach den für ihn geltenden Rechtsvorschriften und zu seinen Lasten gewährt, als hätte der Rentner zum Zeitpunkt seines
 Todes im Gebiet des Mitgliedstaats gewohnt, in dem dieser Träger seinen Sitz hat.
 Absatz 1 gilt für die Familienangehörigen eines Rentners entsprechend.
 Art. 66a
@@ -2590,6 +2627,12 @@ Art. 66a
 Studierende
 
 Die Artikel 64 bis 66 gelten für Studierende und deren Familienangehörige entsprechend.
+
+53
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Kapitel 6
 Arbeitslosigkeit
@@ -2629,13 +2672,7 @@ werden.
 (4) Ist die Dauer der Leistungsgewährung von der Dauer von Versicherungs- oder
 Beschäftigungszeiten abhängig, so findet Absatz 1 oder Absatz 2 entsprechend
 Anwendung.
-
-53
-
-0.831.109.268.1
 Art. 68
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Berechnung der Leistungen
 
@@ -2648,6 +2685,13 @@ der Grundlage des Entgelts berechnet, das am Wohnort oder Aufenthaltsort des
 Arbeitslosen für eine Beschäftigung üblich ist, die der Beschäftigung, die er zuletzt
 im Gebiet eines anderen Mitgliedstaats ausgeübt hat, gleichwertig oder vergleichbar
 ist.
+
+54
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
 (2) Der zuständige Träger eines Mitgliedstaats, nach dessen Rechtsvorschriften sich
 die Höhe der Leistungen nach der Zahl der Familienangehörigen richtet, berücksichtigt auch die Familienangehörigen, die im Gebiet eines anderen Mitgliedstaats
 wohnen, als ob sie im Gebiet des zuständigen Staates wohnten. Dies gilt jedoch
@@ -2665,9 +2709,6 @@ Leistungsanspruchs
 erfüllt und sich in einen oder mehrere andere Mitgliedstaaten begibt, um dort eine
 Beschäftigung zu suchen, behält den Anspruch auf diese Leistungen unter folgenden
 Voraussetzungen und innerhalb der folgenden Grenzen:
-
-54
-
 a)
 
 Der Arbeitslose muss vor seiner Abreise während mindestens vier Wochen
@@ -2684,18 +2725,19 @@ oder dem zuständigen Träger verlängert werden;
 
 c)
 
-der Leistungsanspruch wird während höchstens drei Monaten von dem Zeitpunkt an aufrechterhalten, von dem ab der Arbeitslose der Arbeitsverwal-
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
-tung des Staates, den er verlassen hat, nicht mehr zur Verfügung stand; dabei
+der Leistungsanspruch wird während höchstens drei Monaten von dem Zeitpunkt an aufrechterhalten, von dem ab der Arbeitslose der Arbeitsverwaltung des Staates, den er verlassen hat, nicht mehr zur Verfügung stand; dabei
 darf die Gesamtdauer der Leistungsgewährung den Zeitraum nicht überschreiten, für den nach den Rechtsvorschriften dieses Staates Anspruch auf
 Leistungen besteht. Bei einem Saisonarbeiter ist die Dauer der Leistungsgewährung ausserdem durch den Ablauf der Saison begrenzt, für die er
 eingestellt worden ist.
+
 (2) Der Arbeitslose hat weiterhin Anspruch auf Leistungen nach den Rechtsvorschriften des zuständigen Staates, wenn er vor Ablauf des Zeitraums, in dem er nach
 Absatz 1 Buchstabe c) Anspruch auf Leistungen hat, in den zuständigen Staat zurückkehrt; er verliert jedoch jeden Anspruch auf Leistungen nach den Rechtsvorschriften des zuständigen Staates, wenn er nicht vor Ablauf dieses Zeitraums dorthin
+55
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 zurückkehrt. In Ausnahmefällen kann die zuständige Arbeitsverwaltung oder der
 zuständige Träger diese Frist verlängern.
 (3) Absatz 1 kann zwischen zwei Beschäftigungszeiten nur einmal in Anspruch
@@ -2727,22 +2769,13 @@ Art. 71
 (1) Für die Gewährung der Leistungen an einen arbeitslosen Arbeitnehmer, der
 während seiner letzten Beschäftigung im Gebiet eines anderen Mitgliedstaats als des
 zuständigen Staates wohnte, gilt Folgendes:
-55
-
-0.831.109.268.1
 a)
 
 i)
 
 ii)
 
-b)
-
-i)
-
-ii)
-
-Alters-, Hinterlassenen- und Invalidenversicherung
+56
 
 Grenzgänger erhalten bei Kurzarbeit oder sonstigem vorübergehendem
 Arbeitsausfall in dem Unternehmen, das sie beschäftigt, Leistungen
@@ -2753,6 +2786,17 @@ Rechtsvorschriften des Mitgliedstaats, in dessen Gebiet sie wohnen, als
 ob während der letzten Beschäftigung die Rechtsvorschriften dieses
 Mitgliedstaats für sie gegolten hätten; diese Leistungen gewährt der
 Träger des Wohnorts zu seinen Lasten;
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+b)
+
+i)
+
+ii)
+
+0.831.109.268.1
+
 Arbeitnehmer, die nicht Grenzgänger sind und weiterhin ihrem Arbeitgeber oder der Arbeitsverwaltung des zuständigen Staates zur Verfügung stehen, erhalten bei Kurzarbeit, sonstigem vorübergehendem Arbeitsausfall oder Vollarbeitslosigkeit Leistungen nach den
 Rechtsvorschriften dieses Staates, als ob sie in diesem Staat wohnten;
 diese Leistungen gewährt der zuständige Träger;
@@ -2772,13 +2816,13 @@ Art. 71a
 (1) Die Abschnitte 1 und 2 gelten für Personen, die von einem Arbeitslosensondersystem für Beamte erfasst sind, entsprechend.
 (2) Abschnitt 3 gilt nicht für die von einem Arbeitslosensondersystem für Beamte
 erfassten Personen. Arbeitslose, die von einem Arbeitslosensondersystem für Beamte erfasst sind, die teil- oder vollarbeitslos sind und während ihrer letzten Beschäftigung in dem Gebiet eines anderen Mitgliedstaats als dem zuständigen Staat wohnten, erhalten Leistungen nach den Rechtsvorschriften des zuständigen Staates, als
-56
+wohnten sie im Gebiet des zuständigen Staates; diese Leistungen werden vom zuständigen Träger erbracht und gehen zu seinen Lasten.
 
-Anwendung der Systeme der sozialen Sicherheit. V EWG
+57
 
 0.831.109.268.1
 
-wohnten sie im Gebiet des zuständigen Staates; diese Leistungen werden vom zuständigen Träger erbracht und gehen zu seinen Lasten.
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Kapitel 7
 
@@ -2826,12 +2870,14 @@ vorbehaltlich der Bestimmungen in Anhang VI, für seine Familienangehörigen, di
 im Gebiet eines anderen Mitgliedstaats wohnen, Anspruch auf Familienleistungen
 nach den Rechtsvorschriften des ersten Staates, als ob diese Familienangehörigen im
 Gebiet dieses Staates wohnten.
-57
 
-0.831.109.268.1
+58
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
 Art. 75
 
-Alters-, Hinterlassenen- und Invalidenversicherung
+0.831.109.268.1
 
 Gewährung der Leistungen
 
@@ -2874,11 +2920,11 @@ Studierende
 
 Artikel 72 gilt für Studierende entsprechend.
 
-58
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
+59
 
 0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Kapitel 8
 
@@ -2923,6 +2969,9 @@ Waisen
 zusätzliche oder besondere Beihilfen für Waisen.
 (2) Die Leistungen für Waisen werden ohne Rücksicht darauf, in welchem Mitgliedstaat die Waisen oder die natürliche oder juristische Person, die ihren Unterhalt
 bestreitet, wohnen, wie folgt gewährt:
+
+60
+
 a)
 
 Für Waisen eines verstorbenen Arbeitnehmers oder Selbstständigen, für den
@@ -2935,13 +2984,12 @@ für Waisen eines verstorbenen Arbeitnehmers oder Selbstständigen, für den
 die Rechtsvorschriften mehrerer Mitgliedstaaten gegolten haben:
 i) nach den Rechtsvorschriften des Staates, in dessen Gebiet die Waisen
 wohnen, wenn Anspruch auf eine der in Absatz 1 genannten Leistungen
-59
 
-0.831.109.268.1
+Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 ii)
 
-Alters-, Hinterlassenen- und Invalidenversicherung
+0.831.109.268.1
 
 – gegebenenfalls unter Berücksichtigung von Artikel 79 Absatz 1
 Buchstabe a) – nach den Rechtsvorschriften dieses Staates besteht, oder
@@ -2982,11 +3030,11 @@ werden nach diesen Rechtsvorschriften die Leistungen auf der Grundlage
 des Rentenbetrags berechnet oder hängen sie von der Dauer der Versicherungszeiten ab, so werden sie unter Zugrundelegung des nach Artikel 46 Absatz 2 ermittelten theoretischen Betrages berechnet.
 
 (2) Führt die Anwendung von Artikel 77 Absatz 2 Buchstabe b) Ziffer ii) und Artikel 78 Absatz 2 Buchstabe b) Ziffer ii) dazu, dass infolge gleich langer Zeiten mehrere Mitgliedstaaten zuständig sind, so werden die Leistungen nach Artikel 77, 78
-60
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
+61
 
 0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 oder 78a nach den Rechtsvorschriften des Mitgliedstaats gewährt, denen der Rentenberechtigte oder der Verstorbene zuletzt unterstanden hat.
 (3) Der Anspruch auf Leistungen allein auf Grund der innerstaatlichen Rechtsvorschriften nach Absatz 2 und auf Grund der Artikel 77, 78 und 78a ruht, wenn für die
@@ -3023,11 +3071,11 @@ Stimme an den Sitzungen der Verwaltungskommission teil.
 Arbeitsamt nach Massgabe der zu diesem Zweck zwischen der Europäischen Gemeinschaft und der Internationalen Arbeitsorganisation geschlossenen Vereinbarungen unterstützt.
 (3) Die Satzung der Verwaltungskommission wird von ihren Mitgliedern im gegenseitigen Einvernehmen aufgestellt.
 
-61
+62
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Entscheidungen über die in Artikel 81 Buchstabe a) bezeichneten Auslegungsfragen
 können nur einstimmig getroffen werden. Die getroffenen Entscheidungen werden
@@ -3038,9 +3086,6 @@ Art. 81
 Aufgaben der Verwaltungskommission
 
 Die Verwaltungskommission hat folgende Aufgaben:
-
-62
-
 a)
 
 Sie behandelt alle Verwaltungs- und Auslegungsfragen, die sich aus dieser
@@ -3081,9 +3126,11 @@ g)
 
 sie unterbreitet der Kommission der Europäischen Gemeinschaften Vorschläge für die Ausarbeitung künftiger Verordnungen sowie für die Änderung der vorliegenden Verordnung und der künftigen Verordnungen.
 
-Anwendung der Systeme der sozialen Sicherheit. V EWG
+63
 
 0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Titel V
 
@@ -3095,7 +3142,7 @@ Art. 82
 Einsetzung, Zusammensetzung und Arbeitsweise
 
 (1) Es wird ein beratender Ausschuss für die soziale Sicherheit der Wanderarbeitnehmer – im Folgenden «Beratender Ausschuss» genannt – eingesetzt, der aus
-150 Mitgliedern besteht und sich wie folgt zusammensetzt:3
+150 Mitgliedern besteht und sich wie folgt zusammensetzt:13
 a)
 
 zwei Regierungsvertreter jedes Mitgliedstaats, von denen mindestens einer
@@ -3129,16 +3176,17 @@ der Internationalen Arbeitsorganisation geschlossenen Vereinbarungen.
 (7) Die Stellungnahmen und Vorschläge des Beratenden Ausschusses sind mit
 Gründen zu versehen. Sie werden mit der absoluten Mehrheit der abgegebenen
 gültigen Stimmen beschlossen.
-3
+13
 
-Fassung gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz seit 1. April
-2006 (AS 2008 4219).
+64
 
-63
+Zahl gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkom-men
+auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz am 1. April 2006 (AS
+2008 4219).
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Der Beratende Ausschuss gibt sich mit der Mehrheit seiner Mitglieder eine Geschäftsordnung, die vom Rat nach Stellungnahme der Kommission genehmigt wird.
 (8) Die Sekretariatsgeschäfte des Beratenden Ausschusses werden von den Dienststellen der Kommission wahrgenommen.
@@ -3190,11 +3238,11 @@ sie in einer Amtssprache eines anderen Mitgliedstaats abgefasst sind. Gegebenenf
 Artikel 98 bezeichneten Durchführungsverordnung von den Behörden oder
 Trägern eines Mitgliedstaats den Behörden oder Trägern eines anderen Mitgliedstaats übermittelt, so gilt für diese Datenübermittlung die Datenschutzregelung des übermittelnden Staates.
 
-64
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
+65
 
 0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Für jede Weiterleitung sowie für Speicherung, Veränderung und Löschung
 durch den Empfängerstaat gilt das Datenschutzrecht des Empfängerstaats.
@@ -3204,6 +3252,29 @@ Die Verwendung der personenbezogenen Daten zu anderen Zwecken als denen der sozi
 Person oder in Übereinstimmung mit den übrigen im innerstaatlichen Recht
 festgelegten Garantien erfolgen.
 
+Art. 84a14
+
+Beziehungen zwischen Trägern und Personen im Geltungsbereich
+dieser Verordnung
+
+(1) Die Träger und Personen im Geltungsbereich dieser Verordnung sind zur gegenseitigen Information und Zusammenarbeit verpflichtet, um die ordnungsgemässe
+Anwendung dieser Verordnung zu gewährleisten.
+Die Träger beantworten gemäss dem Grundsatz der guten Verwaltungspraxis alle
+Anfragen binnen einer angemessenen Frist und übermitteln den betroffenen Personen in diesem Zusammenhang alle erforderlichen Angaben, damit diese die ihnen
+durch diese Verordnung eingeräumten Rechte ausüben können.
+Die betroffenen Personen müssen die Träger des zuständigen Staates sowie des
+Wohnstaats so bald wie möglich über jede Änderung ihrer persönlichen oder familiären Situation unterrichten, die sich auf ihre Leistungsansprüche nach dieser Verordnung auswirkt.
+(2) Die Verletzung der Informationspflicht gemäss Absatz 1 Unterabsatz 3 kann
+angemessene Massnahmen nach dem nationalen Recht nach sich ziehen. Diese
+Massnahmen müssen jedoch denjenigen entsprechen, die für vergleichbare Tatbestände der nationalen Rechtsordnung gelten, und dürfen die Ausübung der den
+Antragstellern durch diese Verordnung eingeräumten Rechte nicht praktisch unmöglich machen oder übermässig erschweren.
+(3) Werden durch Schwierigkeiten bei der Auslegung oder Anwendung dieser
+Verordnung die Rechte einer Person im Geltungsbereich dieser Verordnung in Frage
+gestellt, so setzt sich der Träger des zuständigen Staates bzw. des Wohnstaats der
+betreffenden Person mit dem Träger des anderen betroffenen Mitgliedstaats oder den
+Trägern der anderen betroffenen Mitgliedstaaten in Verbindung. Wird binnen einer
+angemessenen Frist keine Lösung gefunden, so können die betreffenden Behörden
+die Verwaltungskommission befassen.
 Art. 85
 
 Steuerbefreiung und Steuerermässigung – Befreiung von der
@@ -3213,6 +3284,18 @@ Legalisierung
 Ermässigung von Steuern, Stempel-, Gerichts- oder Eintragungsgebühren für
 Schriftstücke oder Urkunden, die gemäss diesen Rechtsvorschriften einzureichen
 sind, findet auch auf die entsprechenden Schriftstücke und Urkunden Anwendung,
+
+14
+
+66
+
+Eingefügt gemäss Beschluss Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom
+6. Juli 2006, in Kraft getreten für die Schweiz am 6. Juli 2006 (AS 2008 4273).
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
 die gemäss den Rechtsvorschriften eines anderen Mitgliedstaats oder gemäss dieser
 Verordnung einzureichen sind.
 (2) Urkunden, Dokumente und Schriftstücke jeglicher Art, die im Rahmen der
@@ -3241,12 +3324,6 @@ eines Mitgliedstaats innerhalb einer bestimmten Frist bei einer Behörde, einem
 Träger oder einem Gericht dieses Staates einzureichen sind, können innerhalb der
 gleichen Frist bei einer entsprechenden Behörde, einem entsprechenden Träger oder
 einem entsprechenden Gericht eines anderen Mitgliedstaats eingereicht werden. In
-65
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 diesem Fall übermitteln die in Anspruch genommenen Behörden, Träger oder Gerichte diese Anträge, Erklärungen oder Rechtsbehelfe entweder unmittelbar oder
 durch Einschaltung der zuständigen Behörden der beteiligten Mitgliedstaaten unverzüglich der zuständigen Behörde, dem zuständigen Träger oder dem zuständigen
 Gericht des ersten Staates. Der Tag, an dem diese Anträge, Erklärungen oder
@@ -3258,6 +3335,12 @@ diesem Staat einen Antrag auf Familienleistungen gestellt, obwohl dieser Staat n
 vorrangig zuständig ist, so gilt der Zeitpunkt dieser ersten Antragstellung als Zeitpunkt der Antragstellung bei der zuständigen Behörde, dem zuständigen Träger oder
 dem zuständigen Gericht, sofern ein neuer Antrag im vorrangig zuständigen Staat
 durch die nach den Rechtsvorschriften dieses Staates berechtigte Person gestellt
+67
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 wird. Dieser zweite Antrag muss innerhalb einer Frist von höchstens einem Jahr
 nach der Mitteilung über die Ablehnung des ersten Antrags oder die im ersten Mitgliedstaat eingestellte Zahlung der Leistungen gestellt werden.
 Art. 87
@@ -3286,13 +3369,6 @@ Art. 89
 Besonderheiten bei der Anwendung bestimmter Rechtsvorschriften
 
 Die Besonderheiten bei der Anwendung der Rechtsvorschriften bestimmter Mitgliedstaaten sind im Anhang VI aufgeführt.
-
-66
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 Art. 90
 ...
 Art. 91
@@ -3309,6 +3385,13 @@ Einziehung von Beiträgen
 
 (1) Beiträge, die einem Träger eines Mitgliedstaats geschuldet werden, können im
 Gebiet eines anderen Mitgliedstaats nach dem Verwaltungsverfahren und mit den
+
+68
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
 Sicherungen und Vorrechten eingezogen werden, die für die Einziehung der dem
 entsprechenden Träger des zweiten Staates geschuldeten Beiträge gelten.
 (2) Die Einzelheiten der Durchführung von Absatz 1 werden, soweit erforderlich, in
@@ -3340,13 +3423,6 @@ verpflichteten Trägers gegenüber einem Arbeitgeber oder den von diesem beschä
 Staaten gemäss Artikel 36 Absatz 3 und/oder Artikel 63 Absatz 3 eine Vereinbarung
 über den Verzicht auf Erstattung zwischen Trägern, für die sie zuständig sind, geschlossen, werden Ansprüche gegenüber einem für den Schaden haftenden Dritten
 wie folgt geregelt:
-
-67
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 a)
 
 Gewährt der Träger des Aufenthalts- oder Wohnmitgliedstaats einer Person
@@ -3363,6 +3439,12 @@ ii) dieser Träger als leistungspflichtiger Träger.
 c)
 
 Für Leistungen, die nicht unter die in diesem Absatz genannte Verzichtsvereinbarung fallen, gelten die Absätze 1 und 2.
+
+69
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Titel VII
 
@@ -3394,12 +3476,6 @@ auch für die sonstigen in Artikel 78 genannten Leistungen.
 dem 1. Oktober 1972 oder nach Beginn der Anwendung dieser Verordnung im
 Gebiet des betreffenden Mitgliedstaats gestellt, so werden die Ansprüche auf Grund
 dieser Verordnung mit Wirkung von diesem Zeitpunkt an erworben, ohne dass der
-68
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 betreffenden Person Ausschlussfristen oder Verjährungsvorschriften eines Mitgliedstaats entgegengehalten werden können. Entsprechendes gilt im Hinblick auf die
 Anwendung dieser Verordnung in den Gebieten, die am 3. Oktober 1990 Teil des
 Gebiets der Bundesrepublik Deutschland geworden sind, sofern der Antrag nach
@@ -3413,6 +3489,12 @@ eines Mitgliedstaats – vom Tag der Antragstellung an erworben. Entsprechendes 
 im Hinblick auf die Anwendung dieser Verordnung in den Gebieten, die am 3.
 Oktober 1990 Teil des Gebiets der Bundesrepublik Deutschland geworden sind,
 wenn
+70
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
 der Antrag nach Absatz 4 oder Absatz 5 erst nach Ablauf von zwei Jahren nach dem
 1. Juni 1992 gestellt wird.
 (8) Im Fall der sklerogenen Pneumokoniose gilt Artikel 57 Absatz 5 für Geldleistungen bei Berufskrankheiten, wenn die Aufwendungen hierfür vor dem 1. Oktober
@@ -3437,12 +3519,6 @@ Art. 95
 1982 oder vor dem Beginn ihrer Anwendung im Gebiet des betreffenden Mitgliedstaats oder in einem Teil davon.
 (2) Für die Feststellung des Anspruchs auf Leistungen nach dieser Verordnung
 werden sämtliche Versicherungszeiten sowie gegebenenfalls auch alle Beschäftigungszeiten, Zeiten selbstständiger Tätigkeit und Wohnzeiten berücksichtigt, die
-69
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 nach den Rechtsvorschriften eines Mitgliedstaats vor dem 1. Juli 1982 oder vor dem
 Beginn der Anwendung dieser Verordnung im Gebiet des betreffenden Mitgliedstaats oder in einem Teil davon zurückgelegt worden sind.
 (3) Vorbehaltlich des Absatzes 1 wird ein Leistungsanspruch nach dieser Verordnung auch für Ereignisse begründet, die vor dem 1. Juli 1982 oder vor dem
@@ -3453,6 +3529,12 @@ betreffenden Person ab dem 1. Juli 1982 oder ab dem Beginn der Anwendung dieser
 Verordnung im Gebiet des betreffenden Mitgliedstaats oder in einem Teil davon
 festgestellt oder wieder gewährt, es sei denn, dass früher festgestellte Ansprüche
 durch Kapitalabfindung abgegolten worden sind.
+71
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 (5) Die Ansprüche von Personen, deren Rente vor dem 1. Juli 1982 oder vor dem
 Beginn der Anwendung dieser Verordnung im Gebiet des betreffenden Mitgliedstaats oder in einem Teil davon festgestellt worden ist, können auf ihren Antrag
 unter Berücksichtigung der Bestimmungen dieser Verordnung neu festgestellt werden. Dies gilt auch für die sonstigen in Artikel 78 genannten Leistungen.
@@ -3476,19 +3558,9 @@ zwei Jahren nach dem 1. Juni 1992 gestellt wird.
 Art. 95a
 
 Übergangsbestimmungen für die Durchführung der Verordnung
-(EWG) Nr. 1248/924
+(EWG) Nr. 1248/9215
 
 (1) Die Verordnung (EWG) Nr. 1248/92 begründet keinen Anspruch für den Zeitraum vor dem 1. Juni 1992.
-4
-
-70
-
-Im Rahmen des Freizügigkeitsabkommens findet Artikel 95a keine Anwendung.
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 (2) Für die Feststellung des Anspruchs auf Leistungen nach der Verordnung (EWG)
 Nr. 1248/92 werden sämtliche Versicherungs- oder Wohnzeiten berücksichtigt, die
 nach den Rechtsvorschriften eines Mitgliedstaats vor dem 1. Juni 1992 zurückgelegt
@@ -3500,7 +3572,19 @@ worden ist, können auf Antrag nach Massgabe der Verordnung (EWG) Nr. 1248/92
 neu festgestellt werden.
 (5) Wird der Antrag nach Absatz 4 innerhalb von zwei Jahren nach dem 1. Juni
 1992 gestellt, so werden die Ansprüche auf Grund der Verordnung (EWG)
-Nr. 1248/92 mit Wirkung von diesem Zeitpunkt an erworben, ohne dass den betreffenden Personen Ausschlussfristen oder Verjährungsfristen eines Mitgliedstaats
+Nr. 1248/92 mit Wirkung von diesem Zeitpunkt an erworben, ohne dass den betref-
+
+15
+
+72
+
+Im Rahmen des Freizügigkeitsabkommens findet Artikel 95a keine Anwendung.
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
+fenden Personen Ausschlussfristen oder Verjährungsfristen eines Mitgliedstaats
 entgegengehalten werden können.
 (6) Wird der Antrag nach Absatz 4 erst nach Ablauf von zwei Jahren nach dem
 1. Juni 1992 gestellt, so werden nicht ausgeschlossene oder nicht verjährte Ansprüche vorbehaltlich etwaiger günstigerer Rechtsvorschriften eines Mitgliedstaats vom
@@ -3508,7 +3592,7 @@ Tag der Antragstellung an erworben.
 Art. 95b
 
 Übergangsbestimmungen zur Anwendung der Verordnung (EWG)
-Nr. 1247/925
+Nr. 1247/9216
 
 (1) Die Verordnung (EWG) Nr. 1247/92 begründet keinen Anspruch für eine Zeit
 vor dem 1. Juni 1992.
@@ -3528,17 +3612,6 @@ Verordnung (EWG) Nr. 1247/92 neu festgestellt werden.
 (6) Wird der Antrag nach Absatz 4 oder Absatz 5 innerhalb von zwei Jahren nach
 dem 1. Juni 1992 gestellt, so werden die Ansprüche auf Grund der Verordnung
 (EWG) Nr. 1247/92 mit Wirkung von diesem Zeitpunkt an erworben, ohne dass der
-
-5
-
-Im Rahmen des Freizügigkeitsabkommens findet Artikel 95b keine Anwendung.
-
-71
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 betreffenden Person Ausschlussfristen oder Verjährungsfristen eines Mitgliedstaats
 entgegengehalten werden könnten.
 (7) Wird der Antrag nach Absatz 4 oder Absatz 5 erst nach Ablauf von zwei Jahren
@@ -3551,6 +3624,16 @@ Trägern der Mitgliedstaaten nach Titel III der Verordnung (EWG) Nr. 1408/71
 gewährt wurden und für die Artikel 10 der letztgenannten Verordnung gilt.
 (9) Die Anwendung des Artikels 1 der Verordnung (EWG) Nr. 1247/92 darf nicht
 zur Ablehnung eines Antrags auf Gewährung einer beitragsunabhängigen Sonderleistung ergänzend zu einer Rente führen, den eine Person stellt, die vor dem
+16
+
+Im Rahmen des Freizügigkeitsabkommens findet Artikel 95b keine Anwendung.
+
+73
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 1. Juni 1992 die Voraussetzungen für die Gewährung der genannten Leistungen
 erfüllte, selbst wenn die betreffende Person ihren Wohnsitz im Gebiet eines anderen
 als des zuständigen Mitgliedstaats hat, unter dem Vorbehalt, dass der Antrag auf
@@ -3581,12 +3664,6 @@ Nr. 1606/98
 
 (1) Die Verordnung (EG) Nr. 1606/98 begründet keine Ansprüche für den Zeitraum
 vor dem 25. Oktober 1998.
-72
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 (2) Für die Feststellung der Ansprüche auf Leistungen nach der Verordnung (EG)
 Nr. 1606/98 werden sämtliche Versicherungszeiten sowie gegebenenfalls auch alle
 Beschäftigungszeiten, Zeiten einer selbstständigen Tätigkeit und Wohnzeiten berücksichtigt, die nach den Rechtsvorschriften eines Mitgliedstaats vor dem
@@ -3599,6 +3676,12 @@ einer Person nicht festgestellt worden sind oder geruht haben, werden auf Antrag
 betreffenden Person ab dem 25. Oktober 1998 festgestellt oder wieder gewährt, es
 sei denn, dass früher festgestellte Ansprüche durch Kapitalabfindung abgegolten
 worden sind.
+74
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
 (5) Die Ansprüche von Personen, deren Rente vor dem 25. Oktober 1998 festgestellt worden ist, können auf deren Antrag unter Berücksichtigung der Bestimmungen dieser Verordnung neu festgestellt werden. Dies gilt auch für andere Leistungen nach den Artikeln 78, 79 (im Rahmen der Anwendung auf Artikel 78) und
 79a.
 (6) Wird der Antrag nach Absatz 4 oder Absatz 5 innerhalb von zwei Jahren ab dem
@@ -3621,19 +3704,19 @@ worden sind.
 einer Person nicht festgestellt worden sind oder geruht haben, werden auf Antrag der
 betreffenden Person ab dem 1. Mai 1999 festgestellt oder wieder gewährt, es sei
 denn, dass früher festgestellte Ansprüche durch Kapitalabfindung abgegolten worden sind.
-73
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 (5) Wird der Antrag nach Absatz 4 innerhalb von zwei Jahren nach dem 1. Mai
 1999 gestellt, so werden die Ansprüche, die sich für die Studierenden, ihre Familienangehörigen und Hinterbliebenen aus dieser Verordnung ergeben, mit Wirkung
 von diesem Zeitpunkt an erworben, ohne dass der betreffenden Person Ausschlussoder Verjährungsfristen eines Mitgliedstaats entgegengehalten werden können.
 (6) Wird der Antrag nach Absatz 4 erst nach Ablauf von zwei Jahren nach dem
 1. Mai 1999 gestellt, so werden nicht ausgeschlossene oder nicht verjährte Ansprüche – vorbehaltlich etwaiger günstigerer Rechtsvorschriften eines Mitgliedstaats –
 vom Tage der Antragstellung an erworben.
+
+75
+
+0.831.109.268.1
 Art. 95e
+
+Alters-, Hinterlassenen- und Invalidenversicherung
 
 Übergangsbestimmungen für die Durchführung der Verordnung
 (EG) Nr. 1399/1999
@@ -3664,14 +3747,7 @@ der an diesen Vereinbarungen beteiligten Mitgliedstaaten dagegen Einspruch erheb
 Dieser wird nur dann wirksam, wenn die zuständige Behörde dieses Mitgliedstaats
 ihn der zuständigen Behörde des oder der übrigen beteiligten Mitgliedstaaten vor
 dem 1. Oktober 1983 mitteilt. Eine Abschrift dieser Mitteilung wird der Verwaltungskommission zugeleitet.
-
-74
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
 Art. 97
-
-0.831.109.268.1
 
 Notifizierungen in Bezug auf bestimmte Vorschriften
 
@@ -3682,19 +3758,26 @@ Notifizierungen gemäss Artikel 1 Buchstabe j) auch der Zeitpunkt anzugeben, von
 dem an diese Verordnung für die in den Erklärungen der Mitgliedstaaten genannten
 Systeme gilt.
 (2) Notifizierungen nach Absatz 1 werden im Amtsblatt der Europäischen Gemeinschaften veröffentlicht.
+
+76
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
 Art. 98
+
+0.831.109.268.1
 
 Durchführungsverordnung
 
 Die Durchführung dieser Verordnung wird in einer weiteren Verordnung geregelt.
 
-75
+77
 
 0.831.109.268.1
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Anhang I6
+Anhang I17
 
 Persönlicher Geltungsbereich der Verordnung
 I. Arbeitnehmer und/oder Selbstständige (Artikel 1 Buchstabe a)
@@ -3722,9 +3805,9 @@ D. Deutschland
 Ist ein deutscher Träger der zuständige Träger für die Gewährung der Familienleistungen gemäss Titel III Kapitel 7 der Verordnung, so gilt im Sinne des Artikels 1
 Buchstabe a) Ziffer ii) der Verordnung
 
-6
+17
 
-76
+78
 
 a)
 
@@ -3739,7 +3822,7 @@ b)
 als Selbstständiger, wer eine Tätigkeit als Selbstständiger ausübt und in einer
 Versicherung der Selbstständigerwerbstätigen für den Fall des Alters versicherungs- oder beitragspflichtig ist oder in der gesetzlichen Rentenversicherung versicherungspflichtig ist.
 
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz seit 1. April
+Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz am 1. April
 2006 (AS 2008 4219).
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
@@ -3780,7 +3863,7 @@ gilt, wer gemäss den Abschnitten 9, 21 und 49 des konsolidierten Gesetzes von 1
 1993 über die soziale Sicherheit und die Sozialhilfe (Social Welfare [Consolidation]
 Act 1993) pflichtversichert und freiwillig versichert ist.
 
-77
+79
 
 0.831.109.268.1
 
@@ -3811,12 +3894,12 @@ S. Polen
 Gegenstandslos.
 T. Portugal
 Gegenstandslos.
-U. Slowenigen
+U. Slowenien
 Gegenstandslos.
 V. Slowakei
 Gegenstandslos.
 
-78
+80
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -3836,7 +3919,7 @@ person) im Sinne der Rechtsvorschriften von Gibraltar geschuldet werden.
 Schweiz
 Wenn ein schweizerischer Träger zuständiger Träger für die Gewährung von Leistungen im Falle von Krankheit und Mutterschaft nach Titel III Kapitel 1 der Verordnung ist:
 Als Arbeitnehmer im Sinne des Artikels 1 Buchstabe a) Ziffer ii) der Verordnung
-gilt jede Person, die im Sinne des Bundesgesetzes über die Alters- und Hinterlassenenversicherung7 Arbeitnehmer ist.
+gilt jede Person, die im Sinne des Bundesgesetzes über die Alters- und Hinterlassenenversicherung18 Arbeitnehmer ist.
 Als Selbstständiger im Sinne des Artikels 1 Buchstabe a) Ziffer ii) der Verordnung
 gilt jede Person, die im Sinne des Bundesgesetzes über die Alters- und Hinterlassenenversicherung eine selbstständige Erwerbstätigkeit ausübt.
 
@@ -3850,11 +3933,11 @@ Verordnung bezeichnet der Ausdruck ‹Familienangehöriger› den Ehegatten und/
 ein unterhaltsberechtigtes Kind im Sinne des Gesetzes über die staatliche Sozialhilfe
 Nr. 117/1995 Sb.
 
-7
+18
 
 SR 831.10
 
-79
+81
 
 0.831.109.268.1
 
@@ -3893,7 +3976,7 @@ Gegenstandslos.
 K. Zypern
 Gegenstandslos.
 
-80
+82
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -3921,7 +4004,7 @@ S. Polen
 Gegenstandslos.
 T. Portugal
 Gegenstandslos.
-U. Slowenigen
+U. Slowenien
 Gegenstandslos.
 V. Slowakei
 Für die Feststellung des Anspruchs auf Sachleistungen nach Titel III Kapitel 1 der
@@ -3933,7 +4016,7 @@ Für die Feststellung des Anspruchs auf Sachleistungen nach Titel III Kapitel 1 
 Verordnung bezeichnet der Ausdruck «Familienangehöriger» den Ehegatten oder
 ein Kind im Sinne des Gesetzes über die Krankenversicherung.
 
-81
+83
 
 0.831.109.268.1
 
@@ -3985,12 +4068,12 @@ Schweiz
 Für die Feststellung des Anspruchs auf Sachleistungen nach Titel III Kapitel 1 der
 Verordnung gilt als «Familienangehöriger» der Ehegatte sowie Kinder unter
 18 Jahren und Kinder unter 25 Jahren, die eine Schule besuchen, ein Studium betreiben oder eine Lehre absolvieren.
-82
+84
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 0.831.109.268.1
-Anhang II8
+Anhang II19
 (Art. 1 Bst. j und u)
 
 I. Sondersysteme für Selbstständige, die nach Artikel 1 Buchstabe j)
@@ -4018,12 +4101,12 @@ hat, anstatt sich beim Sondersystem der sozialen Sicherheit für Selbstständige
 das allgemeine Gesetz über die soziale Sicherheit und das Gesetz vom 6. Dezember
 1941 nicht gelten.
 
-8
+19
 
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz seit 1. April
+Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz am 1. April
 2006 (AS 2008 4219).
 
-83
+85
 
 0.831.109.268.1
 
@@ -4068,7 +4151,7 @@ Gegenstandslos.
 P. Malta
 Gegenstandslos.
 
-84
+86
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -4109,7 +4192,7 @@ Die Adoptionsprämie.
 
 B. Tschechische Republik
 Geburtsbeihilfe.
-85
+87
 
 0.831.109.268.1
 
@@ -4158,7 +4241,7 @@ Mutterschaftszulage.
 P. Malta
 Keine.
 
-86
+88
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -4195,7 +4278,7 @@ Keine.
 B. Tschechische Republik
 Keine.
 
-87
+89
 
 0.831.109.268.1
 
@@ -4238,7 +4321,7 @@ Keine.
 P. Malta
 Keine.
 
-88
+90
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -4265,13 +4348,13 @@ Keine.
 Schweiz
 Gegenstandslos.
 
-89
+91
 
 0.831.109.268.1
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Anhang IIa9
+Anhang IIa20
 
 Beitragsunabhängige Sonderleistungen
 (Artikel 10a der Verordnung)
@@ -4313,9 +4396,9 @@ a) Beihilfe für behinderte Erwachsene (Gesetz vom 27. Januar 1999 über Soziall
 b) Staatliche Arbeitslosenhilfe (Gesetz vom 1. Oktober 2000 über den Sozialschutz Arbeitsloser).
 F. Griechenland
 
-9
+20
 
-90
+92
 
 a)
 
@@ -4330,7 +4413,7 @@ c)
 Kindergeld für nicht erwerbstätige Mütter, deren Ehemänner inhaftiert sind
 (Gesetz 1483/84, Artikel 23 Absatz 2).
 
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz seit 1. April
+Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz am 1. April
 2006 (AS 2008 4219).
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
@@ -4413,7 +4496,7 @@ c)
 (Social Welfare [Consolidation] Act von 1993, Teil III, Kapitel 6, geändert
 durch Teil V des Social Welfare Act von 1997).
 
-91
+93
 
 0.831.109.268.1
 
@@ -4504,7 +4587,7 @@ Sozialbeihilfe (Gesetz Nr. 335 vom 8. August 1995).
 
 K. Zypern
 
-92
+94
 
 a)
 
@@ -4584,7 +4667,7 @@ Ausgleichszulage (Bundesgesetz vom 9. September 1995 über die Allgemeine Sozial
 Erwerbstätigen – GSVG und Bundesgesetz vom 11. Oktober 1978 über die
 Sozialversicherung der in der Land- und Forstwirtschaft selbstständig Erwerbstätigen – BSVG).
 
-93
+95
 
 0.831.109.268.1
 b)
@@ -4595,7 +4678,7 @@ Pflegegeld nach dem Bundespflegegeldgesetz mit Ausnahme von Pflegegeld, das von 
 in denen die Behinderung durch einen Arbeitsunfall oder eine Berufskrankheit verursacht wurde.
 
 S. Polen
-Sozialrente (Gesetz vom 29. November 1990 über Sozialhilfe».
+Sozialrente (Gesetz vom 29. November 1990 über Sozialhilfe.
 T. Portugal
 a)
 
@@ -4643,7 +4726,7 @@ V. Slowakei
 Anpassung von Renten als einziger Einkommensquelle (Gesetz Nr. 100/1998 Z.b.).
 W. Finnland
 
-94
+96
 
 a)
 
@@ -4737,7 +4820,7 @@ Einkommensbezogene Arbeitslosenunterstützung (Jobseekers Act 1995 vom
 sowie Jobseekers [Northern Ireland] Order 1995 vom 18. Oktober 1995,
 Artikel 3 Absatz 2 Buchstabe d) Ziffer ii) und Artikel 5).
 
-95
+97
 
 0.831.109.268.1
 
@@ -4747,16 +4830,16 @@ Schweiz
 a)
 
 Ergänzungsleistungen (Bundesgesetz über die Ergänzungsleistungen vom
-19. März 196510) und gleichartige in den kantonalen Rechtsvorschriften vorgesehene Leistungen.
+19. März 196521) und gleichartige in den kantonalen Rechtsvorschriften vorgesehene Leistungen.
 
 a1) Hilflosenentschädigung (Bundesgesetz über die Invalidenversicherung vom
-19. Juni 195911 sowie Bundesgesetz über die Alters-, und Hinterlassenenversicherung vom 20. Dezember 1946 in geänderter Fassung vom 8. Oktober
+19. Juni 195922 sowie Bundesgesetz über die Alters-, und Hinterlassenenversicherung vom 20. Dezember 1946 in geänderter Fassung vom 8. Oktober
 1999).
 
-10
-11
+21
+22
 
-96
+98
 
 b)
 
@@ -4772,7 +4855,7 @@ SR 831.20
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 0.831.109.268.1
-Anhang III12
+Anhang III23
 
 Bestimmungen aus Abkommen über soziale Sicherheit,
 die ungeachtet des Artikels 6 der Verordnung weiterhin
@@ -4795,7 +4878,7 @@ Gegenstandslos.
 Gegenstandslos.
 3. Belgien – Deutschland
 
-12
+23
 
 a)
 
@@ -4808,10 +4891,10 @@ Dritte Zusatzvereinbarung vom 7. Dezember 1957 zum Allgemeinen Abkommen vom glei
 10. November 1960 (Zahlung von Renten für die Zeit vor dem Inkrafttreten
 des Abkommens).
 
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz seit 1. April
+Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz am 1. April
 2006 (AS 2008 4219).
 
-97
+99
 
 0.831.109.268.1
 
@@ -4856,7 +4939,7 @@ Gegenstandslos.
 15. Belgien – Malta
 Gegenstandslos.
 
-98
+100
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -4890,6 +4973,30 @@ Gegenstandslos.
 Gegenstandslos.
 24. Belgien – Vereinigtes Königreich
 Keine.
+Belgien – Schweiz
+
+24
+
+a)
+
+Artikel 3 Absatz 1 des Abkommens vom 24. September 197524 über soziale
+Sicherheit in Bezug auf die Zahlung von Geldleistungen an Personen, die in
+einem Drittstaat wohnen.
+
+b)
+
+Nummer 4 des Schlussprotokolls zu oben genanntem Abkommen in Bezug
+auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat
+wohnen.
+
+SR 0.831.109.172.1
+
+101
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 25. Tschechische Republik – Dänemark
 Gegenstandslos.
 26. Tschechische Republik – Deutschland
@@ -4898,12 +5005,6 @@ Gegenstandslos.
 Gegenstandslos.
 28. Tschechische Republik – Griechenland
 Keine.
-99
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
 29. Tschechische Republik – Spanien
 Keine.
 30. Tschechische Republik – Frankreich
@@ -4926,6 +5027,12 @@ Keine.
 Gegenstandslos.
 39. Tschechische Republik – Niederlande
 Gegenstandslos.
+102
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
 40. Tschechische Republik – Österreich
 Artikel 32 Absatz 3 des Abkommens vom 20. Juli 1999 über soziale Sicherheit.
 41. Tschechische Republik – Polen
@@ -4934,12 +5041,6 @@ Keine.
 Gegenstandslos.
 43. Tschechische Republik – Slowenien
 Keine.
-100
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 44. Tschechische Republik – Slowakei
 Artikel 20 des Abkommens vom 29. Oktober 1992 über soziale Sicherheit.
 45. Tschechische Republik – Finnland
@@ -4948,19 +5049,6 @@ Gegenstandslos.
 Gegenstandslos.
 47. Tschechische Republik – Vereinigtes Königreich
 Keine.
-Belgien – Schweiz
-a)
-
-Artikel 3 Absatz 1 des Abkommens vom 24. September 197513 über soziale
-Sicherheit in Bezug auf die Zahlung von Geldleistungen an Personen, die in
-einem Drittstaat wohnen.
-
-b)
-
-Nummer 4 des Schlussprotokolls zu oben genanntem Abkommen in Bezug
-auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat
-wohnen.
-
 48. Dänemark – Deutschland
 a)
 
@@ -4980,12 +5068,7 @@ Gegenstandslos.
 Keine.
 53. Dänemark – Irland
 Gegenstandslos.
-
-13
-
-SR 0.831.109.172.1
-
-101
+103
 
 0.831.109.268.1
 
@@ -4997,7 +5080,7 @@ Gegenstandslos.
 Gegenstandslos.
 56. Dänemark – Lettland
 Gegenstandslos.
-57. Dänemark – Littauen
+57. Dänemark – Litauen
 Gegenstandslos.
 58. Dänemark – Luxemburg
 Gegenstandslos.
@@ -5027,7 +5110,7 @@ Keine.
 Gegenstandslos.
 67. Dänemark – Finnland
 Artikel 10 des Nordischen Abkommens vom 15. Juni 1992 über soziale Sicherheit.
-102
+104
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -5038,7 +5121,7 @@ Artikel 10 des Nordischen Abkommens vom 15. Juni 1992 über soziale Sicherheit.
 69. Dänemark – Vereinigtes Königreich
 Keine.
 Dänemark – Schweiz
-Artikel 6 des Abkommens vom 5. Januar 198314 über soziale Sicherheit, geändert
+Artikel 6 des Abkommens vom 5. Januar 198325 über soziale Sicherheit, geändert
 durch die Zusatzabkommen Nr. 1 vom 18. September 1985 und Nr. 2 vom 11. April
 1996 in Bezug auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
 70. Deutschland – Estland
@@ -5062,7 +5145,7 @@ Artikel 4 Absatz 1 und Artikel 45 Absatz 2 des Abkommens über soziale Sicherhei
 vom 4. Dezember 1973.
 73. Deutschland – Frankreich
 
-14
+25
 
 a)
 
@@ -5087,7 +5170,7 @@ Abschnitte I und III der Zweiten Ergänzungsvereinbarung vom 18. Juni
 
 SR 0.831.109.314.1
 
-103
+105
 
 0.831.109.268.1
 
@@ -5143,7 +5226,7 @@ b)
 Artikel 2 und 3 der Vierten Zusatzvereinbarung vom 21. Dezember 1956
 zum Abkommen vom 29. März 1951 (Regelung der Ansprüche, die von niederländischen Arbeitskräften zwischen dem 13. Mai 1940 und dem 1. September 1945 in der deutschen Sozialversicherung erworben worden sind).
 
-104
+106
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -5206,7 +5289,7 @@ a) Abkommen vom 9. Oktober 1975 über Renten- und Unfallversicherung, unter den 
 über soziale Sicherheit festgelegten Bedingungen
 b) Artikel 11 Absatz 3, 19 Absatz 4, 27 Absatz 5 und 28 Absatz 2 des Abkommens vom 8. Dezember 1990 über soziale Sicherheit.
 
-105
+107
 
 0.831.109.268.1
 
@@ -5253,7 +5336,7 @@ Artikel 2 Absatz 5 und Artikel 5 Absätze 2 bis 6 des Abkommens über Arbeitslos
 Deutschland – Schweiz
 a)
 
-Betreffend das Abkommen vom 25. Februar 196415 über soziale Sicherheit,
+Betreffend das Abkommen vom 25. Februar 196426 über soziale Sicherheit,
 geändert durch die Zusatzabkommen Nr. 1 vom 9. September 1975 und
 Nr. 2 vom 2. März 1989,
 i) Artikel 4 Absatz 2 in Bezug auf die Zahlung von Geldleistungen an
@@ -5263,13 +5346,13 @@ iii) Nummer 9 e Absatz 1 Buchstabe b Sätze 1, 2 und 4 des Schlussprotokolls.
 
 b)
 
-Betreffend das Abkommen vom 20. Oktober 198216 über Arbeitslosenversicherung, geändert durch das Zusatzabkommen vom 22. Dezember 1992,
+Betreffend das Abkommen vom 20. Oktober 198227 über Arbeitslosenversicherung, geändert durch das Zusatzabkommen vom 22. Dezember 1992,
 i) Artikel 7 Absatz 1;
 
-15
-16
+26
+27
 
-106
+108
 
 SR 0.831.109.136.1
 SR 0.837.913.6
@@ -5311,7 +5394,7 @@ Gegenstandslos.
 103. Estland – Österreich
 Gegenstandslos.
 
-107
+109
 
 0.831.109.268.1
 
@@ -5347,7 +5430,7 @@ Gegenstandslos.
 117. Griechenland – Litauen
 Gegenstandslos.
 
-108
+110
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -5389,14 +5472,14 @@ Sicherheit, geändert durch das Zusatzabkommen vom 14. September 1984.
 129. Griechenland – Vereinigtes Königreich
 Gegenstandslos.
 
-109
+111
 
 0.831.109.268.1
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
 Griechenland – Schweiz
-Artikel 4 des Abkommens vom 1. Juni 197317 über soziale Sicherheit in Bezug auf
+Artikel 4 des Abkommens vom 1. Juni 197328 über soziale Sicherheit in Bezug auf
 die Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
 130. Spanien – Frankreich
 Keine.
@@ -5431,9 +5514,9 @@ Artikel 23 Absatz 2 des Abkommens über die soziale Sicherheit vom 5. Februar
 140. Spanien – Österreich
 a)
 
-17
+28
 
-110
+112
 
 Artikel 4 des Abkommens vom 6. November 1981 über soziale Sicherheit in
 Bezug auf Personen, die in einem Drittstaat wohnen.
@@ -5466,7 +5549,7 @@ Keine.
 Spanien – Schweiz
 a)
 
-Artikel 2 des Abkommens vom 13. Oktober 196918 über soziale Sicherheit,
+Artikel 2 des Abkommens vom 13. Oktober 196929 über soziale Sicherheit,
 geändert durch das Zusatzabkommen vom 11. Juni 1982, in Bezug auf die
 Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
 
@@ -5478,7 +5561,7 @@ Nummer 17 des Schlussprotokolls zu oben genanntem Abkommen; die gemäss dieser B
 Gegenstandslos.
 149. Frankreich – Italien
 
-18
+29
 
 a)
 
@@ -5490,7 +5573,7 @@ Briefwechsel vom 3. März 1956 (Leistungen bei Krankheit für Saisonarbeiter in 
 
 SR 0.831.109.332.2
 
-111
+113
 
 0.831.109.268.1
 
@@ -5524,7 +5607,7 @@ Keine.
 162. Frankreich – Finnland
 Keine.
 
-112
+114
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -5536,7 +5619,7 @@ Keine.
 Notenaustausch vom 27. und 30. Juli 1970 über die Lage in Bezug auf die soziale
 Sicherheit der Lehrkräfte des Vereinigten Königreichs, die im Rahmen des Kulturabkommens vom 2. März 1948 vorübergehend in Frankreich tätig sind.
 Frankreich – Schweiz
-Artikel 3 Absatz 1 des Abkommens vom 3. Juli 197519 über soziale Sicherheit in
+Artikel 3 Absatz 1 des Abkommens vom 3. Juli 197530 über soziale Sicherheit in
 Bezug auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat
 wohnen.
 165. Irland – Italien
@@ -5560,11 +5643,11 @@ Artikel 4 des Abkommens vom 30. September 1988 über soziale Sicherheit in Bezug
 auf Personen, die in einem Drittstaat wohnen.
 174. Irland – Polen
 Gegenstandslos.
-19
+30
 
 SR 0.831.109.349.1
 
-113
+115
 
 0.831.109.268.1
 
@@ -5600,7 +5683,7 @@ Artikel 21 Absatz 2 des Allgemeinen Abkommens vom 28. Oktober 1952.
 188. Italien – Österreich
 a)
 
-114
+116
 
 Artikel 5 Absatz 3 und Artikel 9 Absatz 2 des Abkommens vom 21. Januar
 1981 über soziale Sicherheit.
@@ -5632,7 +5715,7 @@ Keine.
 Italien – Schweiz
 a)
 
-Artikel 3 zweiter Satz des Abkommens vom 14. Dezember 196220 über soziale Sicherheit, geändert durch das Zusatzabkommen vom 18. Dezember
+Artikel 3 zweiter Satz des Abkommens vom 14. Dezember 196231 über soziale Sicherheit, geändert durch das Zusatzabkommen vom 18. Dezember
 1963, die Zusatzvereinbarung Nr. 1 vom 4. Juli 1969, das Zusatzprotokoll
 vom 25. Februar 1974 und die Zusatzvereinbarung Nr. 2 vom 2. April 1980,
 in Bezug auf die Zahlung von Geldleistungen an Personen, die in einem
@@ -5646,11 +5729,11 @@ Artikel 9 Absatz 1 des oben genannten Abkommens.
 Gegenstandslos.
 197. Zypern – Litauen
 Gegenstandslos.
-20
+31
 
 SR 0.831.109.454.2
 
-115
+117
 
 0.831.109.268.1
 
@@ -5686,7 +5769,7 @@ Keine.
 Gegenstandslos.
 212. Lettland – Ungarn
 Gegenstandslos.
-116
+118
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -5722,7 +5805,7 @@ Gegenstandslos.
 Gegenstandslos.
 227. Litauen – Österreich
 Gegenstandslos.
-117
+119
 
 0.831.109.268.1
 
@@ -5769,7 +5852,7 @@ auf Personen, die in einem Drittstaat wohnen.
 Keine.
 240. Luxemburg – Portugal
 Artikel 3 Absatz 2 des Abkommens vom 12. Februar 1965.
-118
+120
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -5794,7 +5877,7 @@ Artikel 30 des oben genannten Abkommens.
 245. Luxemburg – Vereinigtes Königreich
 Keine.
 Luxemburg – Schweiz
-Artikel 4 Absatz 2 des Abkommens vom 3. Juni 196721 über soziale Sicherheit,
+Artikel 4 Absatz 2 des Abkommens vom 3. Juni 196732 über soziale Sicherheit,
 geändert durch das Zusatzabkommen vom 26. März 1976.
 246. Ungarn – Malta
 Gegenstandslos.
@@ -5810,11 +5893,11 @@ Gegenstandslos.
 251. Ungarn – Slowenien
 Artikel 31 des Abkommens vom 7. Oktober 1957 über soziale Sicherheit.
 
-21
+32
 
 SR 0.831.109.518.2
 
-119
+121
 
 0.831.109.268.1
 
@@ -5849,7 +5932,7 @@ Keine.
 265. Niederlande – Österreich
 a)
 
-120
+122
 
 Artikel 3 des Abkommens vom 7. März 1974 über soziale Sicherheit, geändert durch das Zusatzabkommen vom 5. November 1980 in Bezug auf Personen, die in einem Drittstaat wohnen.
 
@@ -5878,7 +5961,7 @@ Sicherheit in Bezug auf Personen, die in einem Drittstaat wohnen.
 272. Niederlande – Vereinigtes Königreich
 Keine.
 Niederlande – Schweiz
-Artikel 4 zweiter Satz des Abkommens vom 27. Mai 197022 über soziale Sicherheit.
+Artikel 4 zweiter Satz des Abkommens vom 27. Mai 197033 über soziale Sicherheit.
 273. Österreich – Polen
 Artikel 33 Absatz 3 des Abkommens vom 7. September 1998 über soziale Sicherheit.
 274. Österreich – Portugal
@@ -5888,11 +5971,11 @@ Artikel 37 des Abkommens vom 10. März 1997 über soziale Sicherheit.
 276. Österreich – Slowakei
 Gegenstandslos.
 
-22
+33
 
 SR 0.831.109.636.2
 
-121
+123
 
 0.831.109.268.1
 
@@ -5923,7 +6006,7 @@ Protokoll über Sachleistungen zu oben genanntem Abkommen, mit Ausnahme des Arti
 nach Titel III Kapitel 1 der Verordnung geltend machen können.
 
 Österreich – Schweiz
-Artikel 4 des Abkommens vom 15. November 196723 über soziale Sicherheit, geändert durch die Zusatzabkommen Nr. 1 vom 17. Mai 1973, Nr. 2 vom 30. November
+Artikel 4 des Abkommens vom 15. November 196734 über soziale Sicherheit, geändert durch die Zusatzabkommen Nr. 1 vom 17. Mai 1973, Nr. 2 vom 30. November
 1977, Nr. 3 vom 14. Dezember 1987 und Nr. 4 vom 11. Dezember 1996, in Bezug
 auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
 280. Polen – Portugal
@@ -5938,9 +6021,9 @@ Gegenstandslos.
 Keine.
 285. Polen – Vereinigtes Königreich
 Keine.
-23
+34
 
-122
+124
 
 SR 0.831.109.163.1
 
@@ -5971,7 +6054,7 @@ Abkommens über soziale Sicherheit vom 15. November 1978 in der Fassung
 des Briefwechsels vom 28. September 1987.
 
 Portugal – Schweiz
-Artikel 3 zweiter Satz des Abkommens vom 11. September 197524 über soziale
+Artikel 3 zweiter Satz des Abkommens vom 11. September 197535 über soziale
 Sicherheit, geändert durch das Zusatzabkommen vom 11. Mai 1994, in Bezug auf
 die Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
 291. Slowenien – Slowakei
@@ -5985,11 +6068,11 @@ Keine.
 295. Slowakei – Finnland
 Gegenstandslos.
 
-24
+35
 
 SR 0.831.109.654.1
 
-123
+125
 
 0.831.109.268.1
 
@@ -6004,11 +6087,11 @@ Artikel 10 des Nordischen Abkommens vom 15. Juni 1992 über soziale Sicherheit.
 299. Finnland – Vereinigtes Königreich
 Keine.
 Finnland – Schweiz
-Artikel 5 Absatz 2 des Abkommens vom 28. Juni 198525 über soziale Sicherheit.
+Artikel 5 Absatz 2 des Abkommens vom 28. Juni 198536 über soziale Sicherheit.
 300. Schweden – Vereinigtes Königreich
 Artikel 4 Absatz 3 des Abkommens vom 29. Juni 1987 über soziale Sicherheit.
 Schweden – Schweiz
-Artikel 5 Absatz 2 des Abkommens vom 20. Oktober 197826 über soziale Sicherheit.
+Artikel 5 Absatz 2 des Abkommens vom 20. Oktober 197837 über soziale Sicherheit.
 Tschechische Republik – Schweiz
 Keine.
 Estland – Schweiz
@@ -6023,10 +6106,10 @@ Ungarn – Schweiz
 Keine.
 Malta – Schweiz
 Gegenstandslos.
-25
-26
+36
+37
 
-124
+126
 
 SR 0.831.109.345.1
 SR 0.831.109.714.1
@@ -6042,7 +6125,7 @@ Keine.
 Slowakei – Schweiz
 Keine.
 Vereinigtes Königreich – Schweiz
-Artikel 3 Absätze 1 und 2 des Abkommens vom 21. Februar 196827 über soziale
+Artikel 3 Absätze 1 und 2 des Abkommens vom 21. Februar 196838 über soziale
 Sicherheit in Bezug auf die Zahlung von Geldleistungen an Personen, die in einem
 Drittstaat wohnen.
 
@@ -6063,7 +6146,7 @@ Keine.
 Keine.
 7. Belgien – Frankreich
 
-27
+38
 
 a)
 
@@ -6076,7 +6159,7 @@ des Allgemeinen Abkommens vom 17. Januar 1948).
 
 SR 0.831.109.367.1
 
-125
+127
 
 0.831.109.268.1
 
@@ -6117,7 +6200,7 @@ Artikel 1 und 5 der Vereinbarung vom 13. Januar 1965 (Soziale Sicherheit der
 Angestellten von Belgisch-Kongo und Ruanda-Urundi) in der Fassung des durch
 den Briefwechsel vom 18. Juni 1982 geschlossenen Abkommens.
 
-126
+128
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -6160,7 +6243,7 @@ Keine.
 31. Tschechische Republik – Irland
 Gegenstandslos.
 
-127
+129
 
 0.831.109.268.1
 
@@ -6196,7 +6279,7 @@ Keine.
 Gegenstandslos.
 46. Tschechische Republik – Schweden
 Gegenstandslos.
-128
+130
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -6237,7 +6320,7 @@ Gegenstandslos.
 Gegenstandslos.
 60. Dänemark – Malta
 Gegenstandslos.
-129
+131
 
 0.831.109.268.1
 
@@ -6269,19 +6352,19 @@ Keine.
 Keine.
 69. Dänemark – Vereinigtes Königreich
 Keine.
-70. Dänemark – Estland
-Gegenstandslos.
 Dänemark – Schweiz
 Artikel 6 des Abkommens vom 5. Januar 1983 über soziale Sicherheit, geändert
 durch die Zusatzabkommen Nr. 1 vom 18. September 1985 und Nr. 2 vom 11. April
 1996, in Bezug auf die Zahlung von Geldleistungen an Personen, die in einem
 Drittstaat wohnen.
+70. Deutschland – Estland
+Gegenstandslos.
 71. Deutschland – Griechenland
 Protokoll vom 7. Oktober 1991 in Verbindung mit der Vereinbarung zwischen der
 Regierung der Deutschen Demokratischen Republik und der Griechischen Republik
 über die Regelung von Rentenfragen vom 6. Juli 1984.
 
-130
+132
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -6341,7 +6424,7 @@ Artikel 4, 5, 6 und 7 des Vertrages vom 11. Juli 1959 (Ausgleichsvertrag).
 Nummer 16 des Schlussprotokolls zum Abkommen vom 2. Mai 1998 über soziale
 Sicherheit.
 
-131
+133
 
 0.831.109.268.1
 
@@ -6399,7 +6482,7 @@ der vom zuständigen Träger anzurechnende Betrag den Betrag nicht übersteigen,
 84. Deutschland – Polen
 Keine.
 
-132
+134
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -6457,7 +6540,7 @@ Gegenstandslos.
 92. Estland – Spanien
 Gegenstandslos.
 
-133
+135
 
 0.831.109.268.1
 93. Estland – Frankreich
@@ -6492,7 +6575,7 @@ Gegenstandslos.
 Gegenstandslos.
 108. Estland – Finnland
 Keine.
-134
+136
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
@@ -6532,7 +6615,7 @@ a)
 Artikel 4 des Abkommens vom 14. Dezember 1979 über soziale Sicherheit,
 geändert durch das Zusatzabkommen vom 21. Mai 1986 in Bezug auf Personen, die in einem Drittstaat wohnen.
 
-135
+137
 
 0.831.109.268.1
 b)
@@ -6571,7 +6654,7 @@ Gegenstandslos.
 134. Spanien – Lettland
 Gegenstandslos.
 
-136
+138
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -6619,7 +6702,7 @@ Artikel 5 Absatz 2 des Abkommens vom 19. Dezember 1985 über soziale Sicherheit.
 146. Spanien – Schweden
 Artikel 5 Absatz 2 und Artikel 16 des Abkommens vom 4. Februar 1983 über soziale Sicherheit.
 
-137
+139
 
 0.831.109.268.1
 
@@ -6660,7 +6743,7 @@ Keine.
 Keine.
 158. Frankreich – Polen
 Keine.
-138
+140
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -6697,7 +6780,7 @@ Gegenstandslos.
 170. Irland – Ungarn
 Gegenstandslos.
 
-139
+141
 
 0.831.109.268.1
 
@@ -6733,7 +6816,7 @@ Gegenstandslos.
 184. Italien – Luxemburg
 Keine.
 
-140
+142
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -6777,7 +6860,7 @@ a)
 
 Artikel 3 zweiter Satz des Abkommens vom 14. Dezember 1962 über soziale Sicherheit, geändert durch das Zusatzabkommen vom 18. Dezember 1963,
 die Zusatzvereinbarung Nr. 1 vom 4. Juli 1969, das Zusatzprotokoll vom
-141
+143
 
 0.831.109.268.1
 
@@ -6816,7 +6899,7 @@ Gegenstandslos.
 208. Zypern – Schweden
 Gegenstandslos.
 
-142
+144
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -6852,7 +6935,7 @@ Keine.
 Gegenstandslos.
 223. Litauen – Luxemburg
 Gegenstandslos.
-143
+145
 
 0.831.109.268.1
 
@@ -6887,7 +6970,7 @@ Gegenstandslos.
 237. Luxemburg – Niederlande
 Keine.
 
-144
+146
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -6933,7 +7016,7 @@ Gegenstandslos.
 Keine.
 248. Ungarn – Österreich
 Artikel 36 Absatz 3 des Abkommens vom 31. März 1999 über soziale Sicherheit.
-145
+147
 
 0.831.109.268.1
 
@@ -6969,7 +7052,7 @@ Gegenstandslos.
 Gegenstandslos.
 263. Malta – Schweden
 Gegenstandslos.
-146
+148
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -7010,7 +7093,7 @@ Artikel 33 Absatz 3 des Abkommens vom 7. September 1998 über soziale Sicherheit
 Keine.
 275. Österreich – Slowenien
 Artikel 37 des Abkommens vom 10. März 1997 über soziale Sicherheit
-147
+149
 
 0.831.109.268.1
 
@@ -7057,7 +7140,7 @@ Gegenstandslos.
 284. Polen – Schweden
 Keine.
 
-148
+150
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -7093,7 +7176,7 @@ Gegenstandslos.
 Gegenstandslos.
 297. Slowakei – Vereinigtes Königreich
 Keine.
-149
+151
 
 0.831.109.268.1
 
@@ -7109,10 +7192,6 @@ Artikel 5 Absatz 2 des Abkommens vom 28. Juni 1985 über soziale Sicherheit.
 Artikel 4 Absatz 3 des Abkommens vom 29. Juni 1987 über soziale Sicherheit.
 Schweden – Schweiz
 Artikel 5 Absatz 2 des Abkommens vom 20. Oktober 1978 über soziale Sicherheit.
-Vereinigtes Königreich – Schweiz
-Artikel 3 Absätze 1 und 2 des Abkommens vom 21. Februar 1968 über soziale
-Sicherheit in Bezug auf die Zahlung von Geldleistungen an Personen, die in einem
-Drittstaat wohnen.
 Tschechische Republik–Schweiz
 Keine.
 Estland–Schweiz
@@ -7129,25 +7208,28 @@ Malta–Schweiz
 Gegenstandslos.
 Polen–Schweiz
 Gegenstandslos.
-
-150
+Slowenien–Schweiz
+Keine.
+Slowakei–Schweiz
+Keine.
+152
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 0.831.109.268.1
 
-Slowenien–Schweiz
-Keine.
-Slowakei–Schweiz
-Keine.
+Vereinigtes Königreich – Schweiz
+Artikel 3 Absätze 1 und 2 des Abkommens vom 21. Februar 1968 über soziale
+Sicherheit in Bezug auf die Zahlung von Geldleistungen an Personen, die in einem
+Drittstaat wohnen.
 
-151
+153
 
 0.831.109.268.1
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Anhang IV28
+Anhang IV39
 (Art. 37 Abs. 2, 38 Abs. 3, 45 Abs. 3, 46 Abs. 1 Bst. b und Art. 46b Abs. 2)
 
 A. Rechtsvorschriften im Sinne von Artikel 37 Absatz 1 der
@@ -7191,11 +7273,11 @@ Invaliditätsrenten nach Massgabe des Streitkräftegesetzes, des
 Polizeigesetzes, des Staatsanwaltschaftsgesetzes, des Gesetzes über die Stellung der Richter, des Gesetzes über die Gehälter, Renten und sonstigen sozialen Absicherungen der Mitglieder des Riigikogu (estnisches Parlament)
 und des Gesetzes über die offiziellen Leistungen für den Präsidenten der Republik.
 
-28
+39
 
-152
+154
 
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz seit 1. April
+Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz am 1. April
 2006 (AS 2008 4219).
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
@@ -7239,7 +7321,7 @@ Keine.
 P. Malta
 Keine.
 
-153
+155
 
 0.831.109.268.1
 
@@ -7292,7 +7374,7 @@ Sicherheit in Nordirland (Social Security Pensions [Northern Ireland] Order
 Schweiz
 Gegenstandslos.
 
-154
+156
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -7352,7 +7434,7 @@ Anwälte und Rechtsbeistände (avvocati e procuratori)
 –
 
 Diplomkaufleute (dottori commercialisti)
-155
+157
 
 0.831.109.268.1
 
@@ -7401,7 +7483,7 @@ Keine.
 W. Finnland
 Keine.
 
-156
+158
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -7437,7 +7519,7 @@ Alle Anträge auf Alters- oder Hinterbliebenenrenten nach den Zusatzrentensystem
 für Arbeitnehmer, ausgenommen Anträge auf Altersruhegeld oder auf Hinterbliebenenrente aus dem Zusatzrentensystem für das Flugpersonal der Zivilluftfahrt.
 I. Irland
 Alle Anträge auf Ruhestandsrenten, (beitragsbedingte) Altersrenten und (beitragsbedingte) Witwenrenten.
-157
+159
 
 0.831.109.268.1
 
@@ -7475,7 +7557,7 @@ Keine.
 V. Slowakei
 Keine.
 
-158
+160
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -7525,7 +7607,7 @@ Der volle Satz der dänischen Volksaltersrente, auf die Personen nach zehnjähri
 c)
 
 Die estnische nationale Rente gemäss dem Gesetz über die staatliche Rentenversicherung, Altersrenten gemäss dem Gesetz über die staatliche Rechnungsprüfung, dem Polizeigesetz und dem Staatsanwaltschaftsgesetz,
-159
+161
 
 0.831.109.268.1
 
@@ -7605,7 +7687,7 @@ h)
 Die finnischen Erwerbsrenten, bei denen nach der finnischen Gesetzgebung
 auf zukünftige Zeiträume abgestellt wird;
 
-160
+162
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -7628,7 +7710,7 @@ b)
 Das Abkommen zwischen der Bundesrepublik Deutschland und Finnland
 vom 28. April 1997 über soziale Sicherheit.
 
-161
+163
 
 1. Allgemeines System:
 – III. Gruppe (Pflegefälle)
@@ -7645,7 +7727,7 @@ vom 28. April 1997 über soziale Sicherheit.
 
 Frankreich
 
-162
+164
 
 Systeme, die von den Trägern der Mitgliedstaaten
 angewandt werden, welche die Entscheidung zur
@@ -7702,7 +7784,7 @@ Alters-, Hinterlassenen- und Invalidenversicherung
 
 Luxemburg
 
-163
+165
 
 1. Allgemeines System:
 – Invalidität Arbeiter
@@ -7775,7 +7857,7 @@ Invalidität validität
 zwei Drittel
 zwei Drittel
 
-164
+166
 
 System der Seeleute
 
@@ -7892,7 +7974,7 @@ Frankreich
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-165
+167
 
 II. Gruppe
 
@@ -8070,7 +8152,7 @@ Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 Frankreich
 
-166
+168
 
 1. Allgemeines System
 2. Knappschaftliches System
@@ -8147,7 +8229,7 @@ Alters-, Hinterlassenen- und Invalidenversicherung
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 0.831.109.268.1
-Anhang VI29
+Anhang VI40
 
 Besondere Bestimmungen über die Anwendung
 der Rechtsvorschriften bestimmter Mitgliedstaaten
@@ -8180,13 +8262,13 @@ Zeiten berücksichtigt, in denen der Arbeitnehmer oder der Selbstständige arbei
 5. Von Selbstständigen nach den belgischen Rechtsvorschriften vor Inkrafttreten der
 Rechtsvorschriften über Arbeitsunfähigkeit der Selbstständigen zurückgelegte
 Altersversicherungszeiten werden bei der Anwendung des Artikels 46 Absatz 2 der
+40
 
-29
+Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten (AS 2008 4219) sowie gemäss Beschluss
+Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom 6. Juli 2006, in Kraft getreten
+für die Schweiz am 6. Juli 2006 (AS 2008 4273).
 
-Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz seit 1. April
-2006 (AS 2008 4219).
-
-167
+169
 
 0.831.109.268.1
 
@@ -8224,7 +8306,7 @@ eines anderen Mitgliedstaats gegen das gleiche Risiko versichert sind.
 Leistung wie folgt festgestellt:
 a)
 
-168
+170
 
 entsprechend den Bestimmungen des Gesetzes vom 9. August 1963 über die
 Schaffung und Gestaltung eines obligatorischen Kranken- und Invalidenversicherungssystems, wenn die betreffende Person bei Eintritt der Arbeitsunfähigkeit nach den Rechtsvorschriften eines anderen Mitgliedstaats gegen
@@ -8278,7 +8360,7 @@ Selbstständigen, der weder Grenzgänger noch Saisonarbeiter ist, vor dem
 Dänemark zurückgelegte Wohnzeiten, sofern der hinterbliebene Ehegatte
 während dieser Zeit mit dem Arbeitnehmer oder Selbstständigen ohne Aufhebung der häuslichen Gemeinschaft oder tatsächliches Getrenntleben we-
 
-169
+171
 
 0.831.109.268.1
 
@@ -8335,7 +8417,7 @@ Tagegelds geeignet ist) ein durchschnittliches Arbeitseinkommen in Höhe
 des Einkommens gehabt hat, das bei der Berechnung des Tagegelds für die
 nach den dänischen Rechtsvorschriften während der Bezugszeiträume zurückgelegten Zeiten zu Grunde gelegt wird.
 
-170
+172
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -8386,7 +8468,7 @@ Für die Anrechnung deutscher Ersatzzeiten gelten ausschliesslich die deutschen 
 über soziale Sicherheit für einzelne Träger der Krankenversicherung aussergewöhnliche Belastungen, so können diese ganz oder teilweise ausgeglichen werden. Über
 den Ausgleich entscheidet die Deutsche Verbindungsstelle Krankenversicherung–
 Ausland (Bonn) im Einvernehmen mit den Spitzenverbänden der Krankenversicherung. Die zur Durchführung des Ausgleichs erforderlichen Mittel werden durch
-171
+173
 
 0.831.109.268.1
 
@@ -8434,7 +8516,7 @@ Beitragspflicht nach § 27 des Gesetzes über die Alterssicherung der Landwirte
 (GAL) notwendige Versicherungsdauer angerechnet, sofern der Betreffende
 a)
 
-172
+174
 
 die Erklärung zur Begründung der Beitragspflicht innerhalb der vorgeschriebenen Fristen abgibt und
 
@@ -8478,7 +8560,7 @@ die an diese mit Pflichtbeiträgen belegten Zeiten anschliessen.
 §§ 53 ff. Fünftes Buch Sozialgesetzbuch (SGB V) im Rahmen der Sachleistungsaushilfe berücksichtigt der Träger des Wohnorts Versicherungs-, Beschäftigungsoder Wohnzeiten nach den Rechtsvorschriften eines anderen Mitgliedstaats, als
 handle es sich um Zeiten, die nach den für diesen Träger geltenden Rechtsvorschriften zurückgelegt worden sind.
 
-173
+175
 
 0.831.109.268.1
 
@@ -8518,7 +8600,7 @@ Rahmen der Unfallfürsorge für Beamte und gleichgestellte Personen haben.
 E. Estland
 Keine.
 
-174
+176
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -8561,7 +8643,7 @@ wegen Krankheit und/oder Mutterschaft im Fall unverzüglichen Erfordernisses
 während eines Aufenthalts im Gebiet eines anderen Mitgliedstaats oder dann, wenn
 sie sich im Interesse einer ihrem Gesundheitszustand angemessenen Behandlung
 dorthin begeben, soweit sie die vorherige Genehmigung des griechischen zuständigen Trägers dazu erhalten haben, gemäss Artikel 22 Absatz 1 Buchstaben a) und c)
-und Absatz 3 und gemäss Artikel 31 Buchstabe a) der Verordnung ebenso in An175
+und Absatz 3 und gemäss Artikel 31 Buchstabe a) der Verordnung ebenso in An177
 
 0.831.109.268.1
 
@@ -8596,7 +8678,7 @@ internationalen Organisationen nicht weiterhin im spanischen System der sozialen
 Sicherheit pflichtversichert sind.
 3. a)
 
-176
+178
 
 In allen Systemen der spanischen Sozialversicherung ausser in dem System
 für Beamte der öffentlichen Verwaltung, der Streitkräfte und der Justizbehörden gelten Arbeitnehmer oder Selbstständige, die nach den spanischen Rechtsvorschriften nicht mehr versichert sind, bei Eintritt des Versicherungsfalls für die Durchführung der Bestimmungen von Titel III Kapitel
@@ -8649,7 +8731,7 @@ so wird dieser Person von ihrer Krankenversicherung nahegelegt, den entsprechend
 wünscht, Ansprüche auf Sachleistungen, die sie nach dem nationalen Recht
 ihres Wohnortmitgliedstaats erheben kann, geltend zu machen. Gegebenenfalls kann dabei auf Artikel 17a der Verordnung Bezug genommen werden.
 
-8. Ungeachtet der Nummer 7 gilt Artikel 27 hinsichtlich Sachleistungen als anwendbar auf Personen, die sowohl auf ein Ruhegehalt nach einem der Sondersys177
+8. Ungeachtet der Nummer 7 gilt Artikel 27 hinsichtlich Sachleistungen als anwendbar auf Personen, die sowohl auf ein Ruhegehalt nach einem der Sondersys179
 
 0.831.109.268.1
 
@@ -8702,7 +8784,7 @@ auf Anwendung dieses Gesetzes nachweisen, dass er mindestens zehn Jahre
 ununterbrochen oder mit Unterbrechungen entweder in Frankreich gewohnt
 hat oder während der genannten Dauer nach den französischen Rechtsvorschriften pflicht- oder freiwillig weiterversichert war.
 
-178
+180
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -8754,7 +8836,7 @@ Voraussetzung gilt jedoch in dem in Artikel 48 Absatz 1 genannten Fall als erfü
 Rechtsvorschriften im Sinne von Titel III Kapitel 3 der Verordnung sind sowohl auf
 das oder die Grundrentensystem(e) als auch auf das oder die Zusatzrentensystem(e)
 anzuwenden, dem (denen) der Betroffene angeschlossen war.
-179
+181
 
 0.831.109.268.1
 
@@ -8799,7 +8881,7 @@ männlicher bzw. weiblicher Arbeitnehmer angerechnet.
 Zeiten berücksichtigt, in denen der Arbeitnehmer oder Selbstständige arbeitsunfähig
 im Sinne der irischen Rechtsvorschriften war.
 7. Bei Anwendung des Artikels 44 Absatz 2 ist ein Arbeitnehmer, der nicht tatsächlich aus dem Erwerbsleben ausgeschieden ist, in den Fällen, in denen dies
-180
+182
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -8845,7 +8927,7 @@ M. Litauen
 Keine.
 N. Luxemburg
 1. Abweichend von Artikel 94 Absatz 2 der Verordnung werden Versicherungszeiten oder gleichgestellte Zeiten, die ein Arbeitnehmer oder Selbstständiger vor
-181
+183
 
 0.831.109.268.1
 
@@ -8884,7 +8966,7 @@ sie ihr Studium absolvieren, entbunden.
 O. Ungarn
 Keine.
 
-182
+184
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -8926,7 +9008,7 @@ haben, sind nicht nach dem Allgemeinen Gesetz über Besondere Krankheitskosten (
 
 2. Anwendung der niederländischen Rechtsvorschriften über die allgemeine Altersversorgung (AOW)
 
-183
+185
 
 0.831.109.268.1
 a)
@@ -8983,7 +9065,7 @@ e)
 Die Buchstaben a), b), c) und d) gelten nur, wenn der Berechtigte nach dem
 vollendeten 59. Lebensjahr sechs Jahre im Hoheitsgebiet eines oder mehrerer Mitgliedstaaten gewohnt hat und solange er im Hoheitsgebiet eines dieser Mitgliedstaaten wohnt.
 
-184
+186
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -9029,7 +9111,7 @@ Die Buchstaben a), b), c), d) und f) gelten nicht für die Zeiten, die mit Zeite
 zusammenfallen, die bei der Berechnung der Rentenansprüche nach den Altersversicherungsrechtsvorschriften eines anderen Mitgliedstaats als den
 Niederlanden berücksichtigt werden können, und auch nicht für die Zeiten,
 in denen die betreffende Person eine Altersrente nach solchen Rechtsvorschriften bezogen hat.
-185
+187
 
 0.831.109.268.1
 i)
@@ -9076,7 +9158,7 @@ Rechtsvorschriften zurückgelegt wurden.
 4. Anwendung der niederländischen Gesetze über die Arbeitsunfähigkeitsversicherung
 a)
 
-186
+188
 
 Arbeitnehmer oder Selbstständige, die nicht länger nach dem Gesetz vom
 18. Februar 1966 über die Versicherung für den Fall der Arbeitsunfähigkeit
@@ -9144,7 +9226,7 @@ Artikel 40 Absatz 1 der Verordnung berücksichtigen die niederländischen
 Träger nicht die Zulage, die dem Anspruchsberechtigten gegebenenfalls
 nach dem Zulagengesetz gewährt wird. Der Anspruch auf diese Zulage und
 deren Höhe werden ausschliesslich nach den Bestimmungen des Zulagengesetzes berechnet.
-187
+189
 
 0.831.109.268.1
 
@@ -9187,7 +9269,7 @@ knappschaftlichen Leistungszuschlag erhöht.
 Bezug auf Personen, die aus politischen oder religiösen Gründen oder aus Gründen
 der Abstammung in ihren sozialversicherungsrechtlichen Verhältnissen einen Nachteil erlitten haben.
 
-188
+190
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -9225,7 +9307,7 @@ den finnischen Rechtsvorschriften für die Berufsrente den Zeitraum zwischen dem
 Eintritt des Versicherungsfalls und dem Rentenalter (künftiger Zeitraum) nicht mehr
 ein, so werden die unter den Rechtsvorschriften eines anderen Mitgliedstaates zurückgelegten Versicherungszeiten für die Forderung des künftigen Zeitraums so
 berücksichtigt, als handle es sich um in Finnland zurückgelegte Versicherungszeiten.
-189
+191
 
 0.831.109.268.1
 
@@ -9269,7 +9351,7 @@ Versicherungs- oder Wohnsystem eines anderen Mitgliedstaates abgesichert ist, di
 Versicherungs- und Einkommensvoraussetzungen der schwedischen Rechtsvorschriften erfüllt.
 4. Kinderbetreuungszeiten gelten unter bestimmten, in den schwedischen Rechtsvorschriften festgelegten Bedingungen als Versicherungszeiten für die Zwecke einer
 Zusatzrentenversicherung auch dann, wenn das Kind und die betreffende Person
-190
+192
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -9321,7 +9403,7 @@ geltend gemacht wird, deren Ehe auf andere Weise als durch den Tod
 des Ehegatten beendet wurde, oder
 ii) von einem früheren Ehegatten, wenn ein Anspruch von einer Witwe
 geltend gemacht wird, die unmittelbar vor Erreichen der Altersgrenze
-191
+193
 
 0.831.109.268.1
 
@@ -9369,7 +9451,7 @@ entsteht.
 Arbeitnehmer Opfer eines Unfalls, nachdem er das Gebiet eines Mitgliedstaats
 verlassen hat, um sich im Laufe seiner Beschäftigung in das Gebiet eines anderen
 
-192
+194
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -9417,7 +9499,7 @@ a)
 Für Zeiten vom 6. April 1975 bis 5. April 1987:
 i) Für jede Versicherungs-, Beschäftigungs- oder Wohnwoche als Arbeitnehmer wird die betreffende Person so angesehen, als habe sie als
 
-193
+195
 
 0.831.109.268.1
 
@@ -9470,7 +9552,7 @@ Rechtsvorschriften des Vereinigten Königreichs erreicht worden ist, durch die f
 dieses Steuerjahr festgesetzte Entgeltuntergrenze geteilt. Das Ergebnis wird als
 ganze Zahl ausgedrückt; Stellen hinter dem Komma bleiben unberücksichtigt. Die so
 errechnete Zahl gilt als Anzahl der nach den Rechtsvorschriften des Vereinigten
-194
+196
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -9516,7 +9598,7 @@ a)
 Es wird davon ausgegangen, dass sie während des gesamten Zeitraums,
 während dessen sie eine Tätigkeit als Arbeitnehmer oder Selbstständige ausgeübt haben und den Rechtsvorschriften des Vereinigten Königreichs unter-
 
-195
+197
 
 0.831.109.268.1
 
@@ -9571,7 +9653,7 @@ Rechtsvorschriften eines anderen Mitgliedstaats unterstellt wird, steht folgende
 Regelung nicht entgegen:
 a)
 
-196
+198
 
 Die Bestimmungen für Arbeitnehmer oder Selbstständige in Titel III Kapitel
 1 und Kapitel 2 Abschnitt 1 sowie in Artikel 40 Absatz 2 der Verordnung
@@ -9594,8 +9676,8 @@ für dasselbe Familienmitglied allein aufgrund der Rechtsvorschriften Irlands od
 nach Artikel 73, 74, 77, 78 oder 78a der Verordnung bis zur Höhe dieser Leistungen
 Anspruch auf Familienleistungen besteht.
 Schweiz
-1. Artikel 2 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung30
-sowie Artikel 1 des Bundesgesetzes über die Invalidenversicherung31, die die freiwillige Versicherung in diesen Versicherungszweigen für schweizerische Staatsangehörige regeln, die in einem Staat wohnen, für den dieses Abkommen nicht gilt,
+1. Artikel 2 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung41
+sowie Artikel 1 des Bundesgesetzes über die Invalidenversicherung42, die die freiwillige Versicherung in diesen Versicherungszweigen für schweizerische Staatsangehörige regeln, die in einem Staat wohnen, für den dieses Abkommen nicht gilt,
 sind anwendbar auf ausserhalb der Schweiz wohnende Staatsangehörige der anderen
 Staaten, für die dieses Abkommen gilt, sowie auf Flüchtlinge und Staatenlose, die
 im Gebiet dieser Staaten wohnen, wenn diese Personen spätestens ein Jahr nach dem
@@ -9611,8 +9693,8 @@ von sechs Monaten nach Beendigung des Versicherungsverhältnisses stellt.
 Befreiungen
 a)
 
-30
-31
+41
+42
 
 Den Rechtsvorschriften über die Versicherungspflicht in der schweizerischen Krankenversicherung unterliegen die nachstehend genannten Personen, die nicht in der Schweiz wohnen:
 i) die Personen, die nach Titel II der Verordnung den schweizerischen
@@ -9623,7 +9705,7 @@ die Schweiz der zuständige Staat ist;
 SR 831.10
 SR 831.20
 
-197
+199
 
 0.831.109.268.1
 
@@ -9643,7 +9725,8 @@ b)
 
 Die unter Buchstabe a) genannten Personen können auf Antrag von der Versicherungspflicht befreit werden, wenn und solange sie in einem der folgenden Staaten wohnen und nachweisen, dass sie dort für den Krankheitsfall
 abgesichert sind: Deutschland, Österreich, Frankreich, Italien und – was die
-unter Buchstabe a) Ziffern iv) und v) genannten Personen angeht – Finnland.
+unter Buchstabe a) Ziffern iv) und v) genannten Personen angeht – Finnland
+und – in den unter Buchstabe a Ziffer ii genannten Fällen – Portugal.43
 Dieser Antrag
 aa) ist innerhalb von drei Monaten nach Entstehung der Versicherungspflicht in der Schweiz zu stellen; wird in begründeten Fällen der Antrag
 nach diesem Zeitraum gestellt, so wird die Befreiung vom Beginn der
@@ -9656,17 +9739,24 @@ gilt, so werden die Kosten für Sachleistungen bei Nichtberufsunfällen zwischen
 schweizerischen Träger der Versicherung gegen Berufs- und Nichtberufsunfälle und
 dem zuständigen Kranken-versicherungsträger je zur Hälfte geteilt, wenn ein Anspruch auf Sachleistungen gegenüber beiden Trägern besteht. Wäre bei einem Arbeitsunfall, einem Unfall von oder zu der Arbeitsstätte oder bei einer Berufskrankheit auch ein Träger der Krankenversicherung des Wohnstaates leistungspflichtig, so
 trägt der schweizerische Träger der Versicherung gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten diese Kosten dennoch allein.
-3b. Für Personen, die in der Schweiz arbeiten, aber nicht dort wohnen und die aufgrund von Ziffer 3 Buchstabe b) der gesetzlichen Krankenversicherung ihres Wohnstaates angehören, gelten während eines Aufenthalts in der Schweiz die Bestimmungen von Artikel 22 Absatz 1a für jeden Leistungen erfordernden Zustand.
-4. Für die Personen, die in Deutschland, Ungarn, Österreich, Belgien oder den
-Niederlanden wohnen, jedoch in der Schweiz für Krankenpflege versichert sind, gilt
-198
+3b. Für Personen, die in der Schweiz arbeiten, aber nicht dort wohnen und die aufgrund von Ziffer 3 Buchstabe b) der gesetzlichen Krankenversicherung ihres Wohn-
+
+43
+
+200
+
+Gilt ab dem 1. Juni 2004
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 0.831.109.268.1
 
-bei einem Aufenthalt in der Schweiz Artikel 20 erster und zweiter Satz der Verordnung sinngemäss. In diesem Fall übernimmt der schweizerische Versicherer den
-Gesamtbetrag der in Rechnung gestellten Kosten.
+staates angehören, gelten während eines Aufenthalts in der Schweiz die Bestimmungen von Artikel 22 Absatz 1a für jeden Leistungen erfordernden Zustand.
+4. Für die Personen, die in Deutschland, Ungarn, Österreich, Belgien, Frankreich
+oder den Niederlanden wohnen, jedoch in der Schweiz für Krankenpflege versichert
+sind, gilt bei einem Aufenthalt in der Schweiz Artikel 20 erster und zweiter Satz der
+Verordnung sinngemäss. In diesem Fall übernimmt der schweizerische Versicherer
+den Gesamtbetrag der in Rechnung gestellten Kosten.
 5. Für die Anwendung der Artikel 22, 22a, 22b, 22c, 25 und 31 der Verordnung
 übernimmt der schweizerische Versicherer den Gesamtbetrag der in Rechnung
 gestellten Kosten.
@@ -9690,13 +9780,13 @@ musste, gilt als in dieser Versicherung versichert für den Erwerb des Anspruchs
 Eingliederungsmassnahmen und während der Durchführung dieser Massnahmen,
 sofern er keine anderweitige Erwerbstätigkeit ausserhalb der Schweiz aufnimmt.
 
-199
+201
 
 0.831.109.268.1
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Anhang VII32
+Anhang VII44
 
 Fälle, in denen eine Person gleichzeitig den Rechtsvorschriften
 zweier Mitgliedstaaten unterliegt
@@ -9732,11 +9822,11 @@ Zypern.
 12. Ausübung einer selbstständigen Tätigkeit in Malta und einer abhängigen
 Beschäftigung in einem anderen Mitgliedstaat.
 
-32
+44
 
-200
+202
 
-Fassung gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsakommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz seit 1. April
+Fassung gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsakommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz am 1. April
 2006 (AS 2008 4219).
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
@@ -9754,13 +9844,13 @@ Beschäftigung in einem anderen Mitgliedstaat.
 Beschäftigung in einem anderen Mitgliedstaat durch eine Person mit Wohnsitz in
 Schweden.
 
-201
+203
 
 0.831.109.268.1
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Anhang VIII33
+Anhang VIII45
 
 Systeme, die lediglich Familienbeihilfen oder zusätzliche oder
 besondere Beihilfen für Waisen vorsehen
@@ -9794,12 +9884,13 @@ Keine.
 H. Frankreich
 Sämtliche anderen grundlegenden Systeme der sozialen Sicherheit als das der Bergarbeiter, mit Ausnahme der Sonderregelungen für Arbeitnehmer (Beamte, Arbeiter
 
-33
+45
 
-202
+204
 
-Fassung gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsakommen auf die neuen EG-Mitgliedstaaten, in Kraft getreten für die Schweiz seit 1. April
-2006 (AS 2008 4219).
+Bereinigt gemäss Prot. vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsakommen auf die neuen EG-Mitgliedstaaten (AS 2008 4219) und gemäss Beschluss
+Nr. 1/2006 des Gemischten Ausschusses Schweiz-EU vom 6. Juli 2006), in Kraft getreten
+für die Schweiz am 6. Juli 2006 (AS 2008 4273).
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -9834,7 +9925,7 @@ Keine.
 U. Slowenien
 Keine.
 
-203
+205
 
 0.831.109.268.1
 
@@ -9846,7 +9937,7 @@ W. Finnland
 Keine.
 X. Schweden
 Keine.
-X. Vereinigtes Königreich
+Y. Vereinigtes Königreich
 1. Großbritannien und Nordirland
 Bestimmungen im Rahmen des Social Security Contributions and Benefits Act 1992
 sowie des Social Security Contributions and Benefits (Northern Ireland) Act 1992
@@ -9857,8 +9948,10 @@ Bestimmungen im Rahmen des Social Security (Open Long-Term Benefits Scheme)
 Ordinance 1997 sowie des Social Security (Closed Long-Term Benefits Scheme)
 Ordinance 1996 über an Rentner gezahlte Zulagen für unterhaltsberechtigte Kinder
 sowie die Vormundsbeihilfe.
+Schweiz
+Keine.
 
-204
+206
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
@@ -9915,9 +10008,9 @@ und eine selbstständige Tätigkeit ausüben
 Verschiedene Bestimmungen
 Sonderregelung für im Rahmen eines Sondersystems für
 Beamte versicherte Personen, die gleichzeitig im Gebiet
-eines anderen Mitgliedstaats oder mehrerer
-anderer Mitgliedstaaten eine abhängige Beschäftigung
-und/oder eine selbstständige Tätigkeit ausüben
+eines anderen Mitgliedstaats oder mehrerer anderer
+Mitgliedstaaten eine abhängige Beschäftigung und/oder
+eine selbstständige Tätigkeit ausüben
 
 Art. 13
 Art. 14
@@ -9928,7 +10021,7 @@ Art. 14c
 Art. 14d
 
 Art. 14e
-205
+207
 
 0.831.109.268.1
 
@@ -9939,10 +10032,8 @@ tätige Beamte, die in einem dieser Staaten im Rahmen
 eines Sondersystems versichert sind
 Freiwillige Versicherung und freiwillige
 Weiterversicherung
-Sonderregelung für das Geschäftspersonal der
-diplomatischen Vertretungen und der konsularischen
-Dienststellen sowie für die Hilfskräfte der
-Europäischen Gemeinschaften
+Sonderregelung für das Geschäftspersonal der diplomatischen Vertretungen und der konsularischen Dienststellen
+sowie für die Hilfskräfte der Europäischen Gemeinschaften
 Ausnahmen von den Artikeln 13 bis 16
 Besondere Vorschriften für Rentner, denen Renten nach
 den Rechtsvorschriften eines oder mehrerer
@@ -9973,20 +10064,17 @@ Grenzgänger und deren Familienangehörige –
 Sonderregelungen
 Aufenthalt im zuständigen Staat oder Wohnortwechsel in
 den zuständigen Staat
-Aufenthalt ausserhalb des zuständigen Staates –
-Rückkehr oder Wohnortwechsel in einen anderen
-Mitgliedstaat während eines Krankheits- oder
-Mutterschaftsfalles – Notwendigkeit, sich zwecks
-angemessener Behandlung in einen anderen
-Mitgliedstaat zu begeben
+Aufenthalt ausserhalb des zuständigen Staates – Rückkehr oder Wohnortwechsel in einen anderen Mitgliedstaat
+während eines Krankheits- oder Mutterschaftsfalles –
+Notwendigkeit, sich zwecks angemessener Behandlung in
+einen anderen Mitgliedstaat zu begeben
 Sonderregelung für bestimmte Personengruppen
-Erwerbstätigkeit in einem anderen als dem
-zuständigen Mitgliedstaat – Aufenthalt im
-Erwerbstätigkeitsstaat
-Studien in einem Mitgliedstaat ausserhalb des
-zuständigen Staates Aufenthalt im Staat, in dem das
-Studium betrieben wird
-206
+(aufgehoben)
+(aufgehoben)
+Berechnung der Geldleistungen
+Sachleistungen von erheblicher Bedeutung
+
+208
 
 Art. 19
 Art. 20
@@ -9994,22 +10082,17 @@ Art. 21
 
 Art. 22
 Art. 22a
-
 Art. 22b
-
 Art. 22c
+Art. 23
+Art. 24
 
 Anwendung der Systeme der sozialen Sicherheit. V EWG
 
 0.831.109.268.1
 
-Berechnung der Geldleistungen
-Sachleistungen von erheblicher Bedeutung
-
-Art. 23
-Art. 24
-
 Abschnitt 3 Arbeitslose und deren Familienangehörige
+(ohne Subtitel)
 Beiträge zu Lasten vollarbeitsloser Arbeitnehmer
 
 Art. 25
@@ -10022,21 +10105,19 @@ Leistungsanspruchs gegen den zuletzt zuständigen Träger
 Art. 26
 
 Abschnitt 5 Rentenberechtigte und deren Familienangehörige
-Rentenanspruch auf Grund der Rechtsvorschriften
-mehrerer Mitgliedstaaten, falls ein Anspruch auf
-Leistungen im Wohnland besteht
-Rentenanspruch auf Grund der Rechtsvorschriften
-eines einzigen oder mehrerer Staaten, falls ein
-Anspruch auf Leistungen im Wohnland nicht besteht
-Rentenanspruch auf Grund der Rechtsvorschriften
-eines oder mehrerer Mitgliedstaaten mit Ausnahme des
-Wohnlandes, falls ein Anspruch auf Sachleistungen im
-Wohnland besteht
+Rentenanspruch auf Grund der Rechtsvorschriften mehrerer Mitgliedstaaten, falls ein Anspruch auf Leistungen
+im Wohnland besteht
+Rentenanspruch auf Grund der Rechtsvorschriften eines
+einzigen oder mehrerer Staaten, falls ein Anspruch auf
+Leistungen im Wohnland nicht besteht
+Rentenanspruch auf Grund der Rechtsvorschriften eines
+oder mehrerer Mitgliedstaaten mit Ausnahme des Wohnlandes, falls ein Anspruch auf Sachleistungen im Wohnland besteht
 Familienangehörige eines Rentners, die in einem anderen
 Staat als der betreffende Rentner wohnen – Wohnortwechsel in den Staat, in dem der Rentner wohnt
 Sachleistungen von erheblicher Bedeutung
-Aufenthalt des Rentners und/oder der Familienangehörigen in einem anderen Staat als dem, in dem sie wohnen
-...
+Aufenthalt von Rentner und/oder ihren Familienangehörigen in einem anderen Mitgliedsstaat als dem, in dem sie
+wohnen
+(aufgehoben)
 Beiträge der Rentenberechtigten
 Allgemeine Vorschriften
 
@@ -10048,6 +10129,7 @@ Art. 28a
 
 Art. 29
 Art. 30
+
 Art. 31
 Art. 32
 Art. 33
@@ -10058,16 +10140,10 @@ oder eine Berufsausbildung absolvieren, und deren
 Familienangehörige
 Besondere Bestimmungen für Studierende und deren
 Familienangehörige
-Gemeinsame Bestimmungen
+(aufgehoben)
 
 Art. 34a
 Art. 34b
-
-207
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
 
 Abschnitt 6 Verschiedene Vorschriften
 Regelung bei mehreren Systemen im Aufenthalts- oder
@@ -10076,7 +10152,15 @@ Höchstdauer für die Gewährung der Leistungen
 
 Art. 35
 
+209
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 Abschnitt 7 Erstattung zwischen Trägern
+(ohne Subtitel)
+
 Art. 36
 
 Kapitel 2 Invalidität
@@ -10088,8 +10172,7 @@ Allgemeine Vorschriften
 Anrechnung der Versicherungs- oder Wohnzeiten, die
 nach den Rechtsvorschriften zurückgelegt worden sind,
 die für den Arbeitnehmer oder Selbstständigen im Hinblick auf den Erwerb, die Aufrechterhaltung oder das
-Wiederaufleben des Leistungsanspruchs
-galten
+Wiederaufleben des Leistungsanspruchs galten
 Feststellung der Leistungen
 
 Art. 37
@@ -10108,6 +10191,8 @@ Allgemeine Vorschriften
 Art. 40
 
 Abschnitt 3 Verschlimmerung des Invaliditätszustands
+(ohne Subtitel)
+
 Art. 41
 
 Abschnitt 4 Wiedergewährung ruhender oder
@@ -10115,57 +10200,55 @@ entzogener Leistungen - Umwandlung von Leistungen bei
 Invalidität in Leistungen bei Alter - Neuberechnung von
 gemäss Artikel 39 festgestellten Leistungen
 Bestimmung des leistungspflichtigen Trägers im Falle der
-Wiederaufnahme der Leistungsgewährung bei
-Invalidität
-
-208
+Wiederaufnahme der Leistungsgewährung bei Invalidität
+Umwandlung von Leistungen bei Invalidität in Leistungen bei Alter – Neuberechnung der nach Artikel 39 festgestellten Leistungen
 
 Art. 42
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
-Umwandlung von Leistungen bei Invalidität in
-Leistungen bei Alter – Neuberechnung der nach
-Artikel 39 festgestellten Leistungen
 
 Art. 43
 
 Abschnitt 5 Von einem Sondersystem für Beamte
 erfasste Personen
+(ohne Subtitel)
+
+210
+
 Art. 43a
 
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
 Kapitel 3 Alter und Tod (Renten)
-Allgemeine Vorschriften für die Feststellung der
-Leistungen, wenn für den Arbeitnehmer oder Selbstständigen die Rechtsvorschriften von zwei oder mehr Mitgliedstaaten galten
-Berücksichtigung der Versicherungs- oder
-Wohnzeiten, die nach Rechtsvorschriften zurückgelegt
-worden sind, die für den Arbeitnehmer oder
-Selbstständigen im Hinblick auf den Erwerb, die
-Aufrechterhaltung oder das Wiederaufleben des
-Leistungsanspruchs galten
+Allgemeine Vorschriften für die Feststellung der Leistungen, wenn für den Arbeitnehmer oder Selbstständigen die
+Rechtsvorschriften von zwei oder mehr Mitgliedstaaten
+galten
+Berücksichtigung der Versicherungs- oder Wohnzeiten,
+die nach Rechtsvorschriften zurückgelegt worden sind, die
+für den Arbeitnehmer oder Selbstständigen im Hinblick
+auf den Erwerb, die Aufrechterhaltung oder das Wiederaufleben des Leistungsanspruchs galten
 Feststellung der Leistungen
-Allgemeine Vorschriften über die nach den Rechtsvorschriften der Mitgliedstaaten auf Leistungen bei
-Invalidität, Alter oder Tod anzuwendenden Kürzungs-,
-Ruhens- oder Entziehungsbestimmungen
-Besondere Vorschriften für das Zusammentreffen
-von Leistungen gleicher Art, die nach den
-Rechtsvorschriften von zwei oder mehr
-Mitgliedstaaten geschuldet werden
-Besondere Vorschriften für das Zusammentreffen
-einer oder mehrerer Leistungen nach Artikel 46a
-Absatz 1 mit einer oder mehreren Leistungen
-unterschiedlicher Art oder mit sonstigen Einkünften, wenn
-zwei oder mehr Mitgliedstaaten beteiligt sind
+Allgemeine Vorschriften über die nach den Rechtsvorschriften der Mitgliedstaaten auf Leistungen bei Invalidität, Alter oder Tod anzuwendenden Kürzungs-, Ruhensoder Entziehungsbestimmungen
+Besondere Vorschriften für das Zusammentreffen von
+Leistungen gleicher Art, die nach den Rechtsvorschriften
+von zwei oder mehr Mitgliedstaaten geschuldet werden
+Besondere Vorschriften für das Zusammentreffen einer
+oder mehrerer Leistungen nach Artikel 46a Absatz 1 mit
+einer oder mehreren Leistungen unterschiedlicher Art oder
+mit sonstigen Einkünften, wenn zwei oder mehr Mitgliedstaaten beteiligt sind
 Ergänzende Vorschriften für die Berechnung der
 Leistungen
 Versicherungs- oder Wohnzeiten von weniger
 als einem Jahr
 Berechnung der Leistungen, wenn der Betreffende nicht
 gleichzeitig die Voraussetzungen nach sämtlichen Rechtsvorschriften erfüllt, nach denen Versicherungs- oder
-Wohnzeiten zurückgelegt wurden, oder wenn er ausdrücklich beantragt hat, die Feststellung der
-Leistungen bei Alter aufzuschieben
+Wohnzeiten zurückgelegt wurden, oder wenn er ausdrücklich beantragt hat, die Feststellung der Leistungen bei Alter aufzuschieben
+Gewährung einer Zulage, wenn die Summe der nach den
+Rechtsvorschriften der einzelnen Mitgliedstaaten geschuldeten Leistungen nicht den Mindestbetrag erreicht, der in
+den Rechtsvorschriften des Mitgliedstaats vorgesehen ist,
+in dessen Gebiet der Empfänger wohnt
+Anpassung und Neuberechnung der Leistungen
+Von einem Sondersystem für Beamte erfasste Personen
 
 Art. 44
 
@@ -10182,40 +10265,29 @@ Art. 48
 
 Art. 49
 
-209
+Art. 50
+Art. 51
+Art. 51a
+
+211
 
 0.831.109.268.1
 
 Alters-, Hinterlassenen- und Invalidenversicherung
 
-Gewährung einer Zulage, wenn die Summe der nach den
-Rechtsvorschriften der einzelnen Mitgliedstaaten
-geschuldeten Leistungen nicht den Mindestbetrag
-erreicht, der in den Rechtsvorschriften des
-Mitgliedstaats vorgesehen ist, in dessen Gebiet der Empfänger wohnt
-Anpassung und Neuberechnung der Leistungen
-Von einem Sondersystem für Beamte erfasste Personen
-
-Art. 50
-Art. 51
-Art. 51a
-
 Kapitel 4 Arbeitsunfälle und Berufskrankheiten
 Abschnitt 1 Leistungsanspruch
-Wohnort in einem anderen Mitgliedstaat als dem
-zuständigen Staat – Allgemeine Regelung
+Wohnort in einem anderen Mitgliedstaat als dem zuständigen Staat – Allgemeine Regelung
 Grenzgänger – Sonderregelung
 Aufenthalt im zuständigen Staat oder Wohnortwechsel in
 den zuständigen Staat
-Aufenthalt ausserhalb des zuständigen Staates –
-Rückkehr oder Wohnortwechsel in einen anderen
-Mitgliedstaat nach einem Arbeitsunfall oder nach
-Auftreten einer Berufskrankheit – Notwendigkeit, sich
-zwecks angemessener Behandlung in einen anderen Mitgliedstaat zu begeben
+Aufenthalt ausserhalb des zuständigen Staates – Rückkehr
+oder Wohnortwechsel in einen anderen Mitgliedstaat nach
+einem Arbeitsunfall oder nach Auftreten einer Berufskrankheit – Notwendigkeit, sich zwecks angemessener
+Behandlung in einen anderen Mitgliedstaat zu begeben
 Wegeunfälle
 Leistungen bei Berufskrankheiten in Fällen, in denen der
-Betreffende in mehreren Mitgliedstaaten dem
-gleichen Risiko ausgesetzt gewesen ist
+Betreffende in mehreren Mitgliedstaaten dem gleichen Risiko ausgesetzt gewesen ist
 Berechnung der Geldleistungen
 Kosten für den Transport des Verunglückten
 
@@ -10232,11 +10304,12 @@ Art. 59
 
 Abschnitt 2 Verschlimmerung einer Berufskrankheit, für
 die ein Leistungsanspruch besteht
+(ohne Subtitel)
+
 Art. 60
 
 Abschnitt 3 Sonstige Vorschriften
-Regeln zur Berücksichtigung von Besonderheiten
-bestimmter Rechtsvorschriften
+Regeln zur Berücksichtigung von Besonderheiten bestimmter Rechtsvorschriften
 Regelung bei mehreren Versicherungssystemen im Wohnoder Aufenthaltsland – Höchstdauer für die Gewährung
 der Leistungen
 
@@ -10245,32 +10318,38 @@ Art. 61
 Art. 62
 
 Abschnitt 4 Erstattungen zwischen Trägern
+(ohne Subtitel)
+
 Art. 63
 
-210
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
 Abschnitt 5 Studierende
+(ohne Subtitel)
+
 Art. 63a
 
 Kapitel 5 Sterbegeld
 Zusammenrechnung der Versicherungs- oder
 Wohnzeiten
-Anspruch auf Sterbegeld, wenn der Tod in einem
-anderen Mitgliedstaat als dem zuständigen Staat
-eintritt oder wenn der Berechtigte in einem anderen Mitgliedstaat als dem zuständigen Staat wohnt
-Gewährung von Leistungen beim Tode eines Rentners,
-wenn dieser nicht in dem Mitgliedstaat wohnte,
-in dem der Träger seinen Sitz hat, zu dessen Lasten die
-gewährten Sachleistungen gingen
-Studierende
+Anspruch auf Sterbegeld, wenn der Tod in einem anderen
+Mitgliedstaat als dem zuständigen Staat eintritt oder wenn
+der Berechtigte in einem anderen Mitgliedstaat als dem
+zuständigen Staat wohnt
+
+212
 
 Art. 64
 
 Art. 65
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+0.831.109.268.1
+
+Gewährung von Leistungen beim Tode eines Rentners,
+wenn dieser nicht in dem Mitgliedstaat wohnte, in dem der
+Träger seinen Sitz hat, zu dessen Lasten die gewährten
+Sachleistungen gingen
+Studierende
 
 Art. 66
 Art. 66a
@@ -10296,63 +10375,59 @@ Art. 70
 Abschnitt 3 Arbeitslose, die während ihrer letzten
 Beschäftigung in einem anderen Mitgliedstaat als dem
 zuständigen Staat wohnten
+(ohne Subtitel)
+
 Art. 71
 
 Abschnitt 4 Von einem Sondersystem für Beamte
 erfasste Personen
+(ohne Subtitel)
+
 Art. 71a
 
 Kapitel 7 Familienleistungen
-Zusammenrechnung der Versicherungs- oder
-Beschäftigungszeiten oder Zeiten einer selbstständigen
-Tätigkeit
+Zusammenrechnung der Versicherungs- oder Beschäftigungszeiten oder Zeiten einer selbstständigen Tätigkeit
 Vollarbeitslose Arbeitnehmer
+Arbeitnehmer oder Selbstständige, deren Familienangehörige in einem anderen Mitgliedstaat als dem zuständigen
+Staat wohnen
+Arbeitslose, deren Familienangehörige in einem anderen
+Mitgliedstaat als dem zuständigen Staat wohnen
+Gewährung der Leistungen
+Prioritätsregeln für den Fall der Kumulierung von Ansprüchen auf Familienleistungen gemäss den Rechtsvorschriften des zuständigen Staates und den Rechtsvorschriften
+des Staates, in dem die Familienangehörigen wohnen
+Studierende
 
 Art. 72
 Art. 72a
 
-211
-
-0.831.109.268.1
-
-Alters-, Hinterlassenen- und Invalidenversicherung
-
-Arbeitnehmer oder Selbstständige, deren Familienangehörige in einem anderen Mitgliedstaat als dem
-zuständigen Staat wohnen
-Arbeitslose, deren Familienangehörige in einem
-anderen Mitgliedstaat als dem zuständigen Staat
-wohnen
-Gewährung der Leistungen
-Prioritätsregeln für den Fall der Kumulierung von
-Ansprüchen auf Familienleistungen gemäss den Rechtsvorschriften des zuständigen Staates und den Rechtsvorschriften des Staates, in dem die
-Familienangehörigen wohnen
-Studierende
-
 Art. 73
-
 Art. 74
 Art. 75
 
 Art. 76
 Art. 76a
 
+213
+
+0.831.109.268.1
+
+Alters-, Hinterlassenen- und Invalidenversicherung
+
 Kapitel 8 Leistungen für unterhaltsberechtigte
 Kinder von Rentnern und für Waisen
 Unterhaltsberechtigte Kinder von Rentnern
 Waisen
-Gemeinsame Vorschriften für die Leistungen für
-unterhaltsberechtigte Kinder von Rentenberechtigten und
-für Waisen
-Vorschriften über Leistungen an Waisen, die
-gegenüber einem Sondersystem für Beamte
-anspruchsberechtigt sind
+(ohne Subtitel)
+Gemeinsame Vorschriften für die Leistungen für unterhaltsberechtigte Kinder von Rentenberechtigten und für
+Waisen
+Vorschriften über Leistungen an Waisen, die gegenüber
+einem Sondersystem für Beamte anspruchsberechtigt sind
 
 Art. 77
 Art. 78
 Art. 78a
 
 Art. 79
-
 Art. 79a
 
 Titel IV Verwaltungskommission für die soziale
@@ -10373,29 +10448,25 @@ Art. 83
 
 Titel VI Verschiedene Vorschriften
 Zusammenarbeit der zuständigen Behörden
+Beziehungen zwischen Trägern und Personen im Geltungsbereich dieser Verordnung
 Steuerbefreiung und Steuerermässigung – Befreiung von
 der Legalisierung
-
-212
-
-Art. 84
-Art. 85
-
-Anwendung der Systeme der sozialen Sicherheit. V EWG
-
-0.831.109.268.1
-
-Anträge, Erklärungen oder Rechtsbehelfe, die bei
-einer Behörde, einem Träger oder einem Gericht eines anderen Mitgliedstaats als des zuständigen Staates
-eingereicht werden
+Anträge, Erklärungen oder Rechtsbehelfe, die bei einer
+Behörde, einem Träger oder einem Gericht eines anderen
+Mitgliedstaats als des zuständigen Staates eingereicht
+werden
 Ärztliche Gutachten
-Überweisung der auf Grund dieser Verordnung
-geschuldeten Beträge in einen anderen Mitgliedstaat
+Überweisung der auf Grund dieser Verordnung geschuldeten Beträge in einen anderen Mitgliedstaat
 Besonderheiten bei der Anwendung bestimmter Rechtsvorschriften
+(aufgehoben)
 Beiträge der Arbeitgeber oder Unternehmen, deren Wohnsitz beziehungsweise Sitz nicht im zuständigen Staat liegt
 Einziehung von Beiträgen
-Ansprüche des verpflichteten Trägers gegen haftende
-Dritte
+
+214
+
+Art. 84
+Art. 84a
+Art. 85
 
 Art. 86
 Art. 87
@@ -10404,6 +10475,14 @@ Art. 89
 Art. 90
 Art. 91
 Art. 92
+
+Anwendung der Systeme der sozialen Sicherheit. V EWG
+
+Ansprüche des verpflichteten Trägers gegen haftende
+Dritte
+
+0.831.109.268.1
+
 Art. 93
 
 Titel VII Übergangs- und Schlussvorschriften
@@ -10433,10 +10512,12 @@ Art. 96
 Art. 97
 Art. 98
 
-213
+(Es folgen die Anhänge I– VIII).
+
+215
 
 0.831.109.268.1
 
-214
+216
 
 Alters-, Hinterlassenen- und Invalidenversicherung
