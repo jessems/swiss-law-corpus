@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-maladie (LAMal)"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/176751/fr"
+version: "2006-07-06"
+source: "https://www.lexfind.ch/tolv/176752/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -24,8 +24,9 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Département compétent
-1 Le département de la solidarité et de l'emploi (ci-après : le département), soit pour lui le service de l'assurance-maladie (ci-après : le service) est chargé de l'exécution de la loi.
-2 Sont réservées les compétences attribuées au Conseil d'Etat en vertu de l'article 3 de la loi.
+1 Le département de la solidarité et de l'emploi (10) (ci-après : le département), soit pour lui le service de l'assurance-maladie (ci-après : le service) est chargé de l'exécution de la loi.
+2 Le département de l'économie et de la santé, soit pour lui la direction générale de la santé, est compétent pour la délivrance de la garantie de paiement pour les traitements extracantonaux au sens de l'article 41, alinéa 3, de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994.(12)
+3 Sont réservées les compétences attribuées au Conseil d'Etat en vertu de l'article 3 de la loi. (12)
 Art. 2 Champ d'application
 Le présent règlement détermine :
 a) les compétences du service;
@@ -54,9 +55,9 @@ La constatation, par le service, de l'insolvabilité notoire d'un assuré est fa
 Chapitre III Subsides
 Art. 10(6) Assurés présumés n'étant pas de condition économique modeste
 1 Est considérée comme importante au sens de l'article 20, alinéa 2, de la loi, la fortune brute qui excède 250 000 F, telle que retenue par l'administration fiscale cantonale sur la base
-de la loi sur l'imposition des personnes physiques - Impôt sur la fortune (LIPP III), du 22 septembre 2000.
+de la loi sur l'imposition des personnes physiques – Impôt sur la fortune (LIPP III), du 22 septembre 2000.
 2 Est considéré comme important au sens de l'article 20, alinéa 2, de la loi, le revenu annuel brut qui dépasse 150 000 F, tel que retenu par l'administration fiscale cantonale sur la base
-de la loi sur l'imposition des personnes physiques - Impôt sur le revenu (revenu imposable) (LIPP-IV), du 22 septembre 2000.
+de la loi sur l'imposition des personnes physiques – Impôt sur le revenu (revenu imposable) (LIPP-IV), du 22 septembre 2000.
 3 Les personnes visées par l'article 20, alinéa 2, de la loi peuvent, en application de l'article 23, alinéa 5, de la loi, obtenir un subside lorsque leur revenu brut actuel, après une
 déduction forfaitaire de 20%, augmenté du quinzième de leur fortune brute, ne dépasse pas les montants figurant à l'article 10B du présent règlement.(8)
 4 Le droit aux subsides des assurés visés par l'article 20, alinéa 3, de la loi, se détermine, en application de l'article 23, alinéa 5, de la loi, de la manière suivante :
@@ -101,26 +102,25 @@ couple, sans charge légale
 3 Pour les assurés du groupe C, ces limites sont majorées de 7 000 F par charge légale.
 Art. 11 Montant des subsides
 1 Le montant des subsides est de :
--
+–
 
 Groupe A
 
 80 F par mois
 
--
+–
 
 Groupe B
 
 60 F par mois
 
--
+–
 
 Groupe C
 
 30 F par mois
 
 2 Pour chaque enfant à charge, à l'exclusion des assurés visés par l'article 10, alinéa 4, lettre a, du présent règlement, le subside couvre la prime mensuelle, mais s'élève au maximum
-
 à 100 F par mois. (8)
 3 Le versement du subside cesse le jour du départ du canton de l'assuré bénéficiaire.
 Art. 11A(7) Attribution des subsides
@@ -148,19 +148,19 @@ a) le décompte annuel définitif établi doit être présenté sur fichier info
 b) les subsides dont le remboursement est requis par l'assureur doivent correspondre à ceux effectivement octroyés par le service aux ayants droit.
 
 Chapitre IV(7) Voies de droit et assistance juridique gratuite
-Art. 15(7) Procédure d'opposition
-1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel au service.
-2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, le service consigne l'opposition dans un procès-verbal signé par l'opposant
-ou son représentant légal.
-3 Si l'opposition ne satisfait pas aux exigences de l'article 35, alinéa 2, de la loi, ou si elle n'est pas signée, le service impartit un délai convenable pour réparer le vice, avec
+Art. 15(12) Procédure d'opposition
+1 L'opposition peut être formée par écrit ou par oral, lors d'un entretien personnel auprès de l'organe d'exécution qui a rendu la décision (ci-après : l'organe d'exécution).
+2 L'opposition écrite doit être signée par l'opposant ou par son représentant légal. En cas d'opposition orale, l'organe d'exécution consigne l'opposition dans un procès-verbal signé par
+l'opposant ou son représentant légal.
+3 Si l'opposition ne satisfait pas aux exigences de l'article 35, alinéa 2, de la loi, ou si elle n'est pas signée, l'organe d'exécution impartit un délai convenable pour réparer le vice, avec
 l'avertissement qu'à défaut, l'opposition ne sera pas recevable.
 Art. 16(7) Effet suspensif
 1 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11, alinéa 1, de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11 septembre
 2002.
-2 Le service peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
-Art. 17(7) Décision sur opposition
-1 Le service n'est pas lié par les conclusions de l'opposant. Il peut modifier la décision à l'avantage ou au détriment de l'opposant.
-2 Si le service envisage de modifier la décision au détriment de l'opposant, il donne à celui-ci l'occasion de retirer son opposition.
+2 L'organe d'exécution peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai. (12)
+Art. 17(12) Décision sur opposition
+1 L'organe d'exécution n'est pas lié par les conclusions de l'opposant. Il peut modifier la décision à l'avantage ou au détriment de l'opposant.
+2 Si l'organe d'exécution envisage de modifier la décision au détriment de l'opposant, il donne à celui-ci l'occasion de retirer son opposition.
 Art. 18(7) Assistance juridique gratuite
 1 L'assistance juridique gratuite mentionnée à l'article 38, alinéa 1, de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG
 et les PC, appliquées par analogie.
@@ -170,11 +170,16 @@ b) la complexité de l'affaire l'exige;
 c) l'intéressé est dans le besoin.
 3 Le refus de l'assistance juridique gratuite fait l'objet d'une décision susceptible d'être attaquée par la voie du recours auprès du Tribunal cantonal des assurances sociales.
 
-Chapitre V(7) Dispositions finales
+Chapitre V(7) Dispositions finales et transitoires(11)
 Art. 19(7) Clause abrogatoire
 Le règlement transitoire d'application de la loi fédérale sur l'assurance-maladie, du 22 novembre 1995, est abrogé.
 Art. 20(7) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1998.
+Art. 21(11) Disposition transitoire relative aux subsides destinés aux bénéficiaires de prestations de l'Hospice général
+Modification du 21 juin 2006
+1 Du 1 er juillet au 31 décembre 2006, le revenu déterminant le droit aux subsides des bénéficiaires de prestations de l'Hospice général est celui qui ouvre le droit aux prestations de
+l'Hospice général.
+2 Du 1 er juillet au 31 décembre 2006, les bénéficiaires de l'Hospice général touchent le subside du groupe A prévu par l'article 11, alinéa 1.
 
 RSG
 
@@ -192,41 +197,65 @@ Entrée en vigueur
 
 01.01.1998
 
+10A) 10; n.t. : 10A
+
 10.10.2001
 23.10.2002
 26.03.2003
 19.11.2003
-07.04.2004
-26.05.2004
 
 01.01.2002
 01.01.2003
 03.04.2003
 01.01.2004
+
+14-15) 12-13
+
+07.04.2004
+
 15.04.2004
+
+26.05.2004
+
 01.07.2004
 
 20.09.2004
-23.02.2005
 
 01.10.2004
-01.01.2005
 
+23.02.2005
 05.12.2005
+28.02.2006
+21.06.2006
+28.06.2006
 
+01.01.2005
 01.01.2006
+28.02.2006
+01.07.2006
+06.07.2006
 
 Modifications :
 1. n.t. : 11/2
 2. n.t. : 11/2
 3. n.t. : 7/2
-4. n. : (d. : 1010A) 10; n.t. : 10A
-5. n. : (d. : 12-1314-15) 12-13
-6. n. : (d. : 10-10A10A-10B) 10,
-(d. : 14-1515-16) 14;
+4. n. : (d. : 10
+5. n. : (d. : 12-13
+6. n. : (d. : 10-10A
+(d. : 14-15
 n.t. : 10A
-7. n. : 11A, ( d. : chap. IVchap. V) chap. IV, (d. : 15, 1619, 20) 15-16, 17-18
-8. n. : 10/3-4;
-n.t. : 7, 11/2, 11A/1;
-a. : 11A/3
+
+10A-10B) 10,
+15-16) 14;
+
+7. n. : 11A, ( d. : chap. IV
+chap. V) chap. IV, (d. : 15, 16
+8. n. : 10/3-4; n.t. : 7, 11/2, 11A/1; a. : 11A/3
 9. n.t. : 10B
+10. n.t. : rectification selon 7C/1, B 2 05 (1)
+11. n. : 21; n.t. : chap. V
+12. n. : (d.: 1/2
+
+1/3) 1/2; n.t. : 15, 16/2, 17
+
+19, 20) 15-16, 17-18
