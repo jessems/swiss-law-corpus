@@ -4,8 +4,8 @@ sr: "0.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/150_150_150"
 title: "Convention européenne du 26 novembre 1987 pour la prévention de la torture et des peines ou traitements inhumains ou dégradants (avec annexe)"
 lang: "fr"
-version: "2002-09-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20020920/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20020920-fr-pdf-a.pdf"
+version: "2006-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/150_150_150/20060706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-150_150_150-20060706-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 5 octobre 19881
 Instrument de ratification déposé par la Suisse le 7 octobre 1988
 Entrée en vigueur pour la Suisse le 1er février 1989
 
-(Etat le 25 février 2003)
+(Etat le 25 juillet 2006)
 
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
 vu les dispositions de la Convention de sauvegarde des Droits de l’Homme et des
@@ -76,12 +76,40 @@ l’Europe à la majorité absolue des voix, sur une liste de noms dressée par 
 de l’Assemblée Consultative du Conseil de l’Europe; la délégation nationale à
 l’Assemblée Consultative de chaque Partie présente trois candidats dont deux au
 moins sont de sa nationalité.
+En cas d’élection d’un membre du Comité au titre d’un Etat non membre du Conseil
+de l’Europe, le Bureau de l’Assemblée Consultative invite le parlement de l’Etat
+concerné à présenter trois candidats, dont deux au moins seront de sa nationalité.
+L’élection par le Comité des Ministres aura lieu après consultation de la Partie concernée.3
 2. La même procédure est suivie pour pourvoir les sièges devenus vacants.
-3. Les membres du Comité sont élus pour une durée de quatre ans. Ils ne sont rééligibles qu’une fois. Toutefois, en ce qui concerne les membres désignés à la première
+3. Les membres du Comité sont élus pour une durée de quatre ans. Ils sont rééligibles deux fois.4 Toutefois, en ce qui concerne les membres désignés à la première
 élection, les fonctions de trois membres prendront fin à l’issue d’une période de
 deux ans. Les membres dont les fonctions prendront fin au terme de la période initiale de deux ans sont désignés par tirage au sort effectué par le Secrétaire Général
 du Conseil de l’Europe immédiatement après qu’il aura été procédé à la première
 élection.
+
+3
+4
+
+2
+
+Al. introduit par l’art. 1 du prot. no 1 du 4 nov. 1993, en vigueur depuis le 1er mars 2002
+(RO 2003 2581).
+Nouvelle teneur de la phrase selon l’art. 1 ch. 1 du prot. no 2 du 4 nov. 1993, en vigueur
+depuis le 1er mars 2002 (RO 2003 2584).
+
+Prévention de la torture et des peines ou traitements inhumains ou dégradants
+
+0.106
+
+4. Afin d’assurer dans la mesure du possible le renouvellement d’une moitié du
+Comité tous les deux ans, le Comité des Ministres peut, avant de procéder à toute
+élection ultérieure, décider qu’un ou plusieurs mandats de membres à élire auront
+une durée autre que quatre ans sans que cette durée toutefois puisse excéder six ans
+ou être inférieure à deux ans.5
+5. Dans le cas où il y a lieu de conférer plusieurs mandats et lorsque le Comité des
+Ministres fait application du paragraphe précédent, la répartition des mandats
+s’opère suivant un tirage au sort effectué par le Secrétaire Général du Conseil de
+l’Europe, immédiatement après l’élection.6
 Art. 6
 1. Le Comité siège à huis clos. Le quorum est constitué par la majorité de ses membres. Les décisions du Comité sont prises à la majorité des membres présents, sous
 réserve des dispositions de l’art. 10, par. 2.
@@ -89,31 +117,37 @@ réserve des dispositions de l’art. 10, par. 2.
 3. Le Secrétariat du Comité est assuré par le Secrétaire Général du Conseil de
 l’Europe.
 
-2
-
-Prévention de la torture et des peines ou traitements inhumains ou dégradants
-
-0.106
-
 Chapitre III
 Art. 7
 1. Le Comité organise la visite des lieux visés à l’art. 2. Outre des visites périodiques, le Comité peut organiser toute autre visite lui paraissant exigée par les circonstances.
-2. Les visites sont effectuées en règle générale par au moins deux membres du Comité. Ce dernier peut, s’il l’estime nécessaire, être assisté par des experts et des
-interprètes.
+2. Les visites sont effectuées en règle générale par au moins deux membres du Comité. Ce dernier peut, s’il l’estime nécessaire, être assisté par des experts et des interprètes.
 Art. 8
 1. Le Comité notifie au gouvernement de la Partie concernée son intention
-d’effectuer une visite. A la suite d’une telle notification, le Comité est habilité à
-visiter, à tout moment, les lieux visés à l’art. 2.
+d’effectuer une visite. A la suite d’une telle notification, le Comité est habilité à visiter, à tout moment, les lieux visés à l’art. 2.
 2. Une Partie doit fournir au Comité les facilités suivantes pour l’accomplissement
 de sa tâche:
+
+5
+6
+
 a.
 
 l’accès à son territoire et le droit de s’y déplacer sans restrictions;
 
 b.
 
-tous renseignements sur les lieux où se trouvent des personnes privées de
-liberté;
+tous renseignements sur les lieux où se trouvent des personnes privées de liberté;
+
+Introduit par l’art. 1 ch. 2 du prot. no 1 du 4 nov. 1993, en vigueur depuis le
+1er mars 2002 (RO 2003 2584).
+Introduit par l’art. 1 ch. 2 du prot. no 1 du 4 nov. 1993, en vigueur depuis le
+1er mars 2002 (RO 2003 2584).
+
+3
+
+0.106
+
+Droits de l’homme et libertés fondamentales
 
 c.
 
@@ -124,8 +158,7 @@ d.
 
 toute autre information dont dispose la Partie et qui est nécessaire au Comité
 pour l’accomplissement de sa tâche. En recherchant cette information, le
-Comité tient compte des règles de droit et de déontologie applicables au
-niveau national.
+Comité tient compte des règles de droit et de déontologie applicables au niveau national.
 
 3. Le Comité peut s’entretenir sans témoin avec les personnes privées de liberté.
 4. Le Comité peut entrer en contact librement avec toute personne dont il pense
@@ -137,15 +170,8 @@ Art. 9
 concernée peuvent faire connaître au Comité leurs objections à la visite au moment
 envisagé par le Comité ou au lieu déterminé que ce Comité a l’intention de visiter.
 De telles objections ne peuvent être faites que pour des motifs de défense nationale
-ou de sûreté publique ou en raison de troubles graves dans les lieux où des personnes sont privées de liberté, de l’état de santé d’une personne ou d’un interrogatoire
-urgent, dans une enquête en cours, en relation avec une infraction pénale grave.
-
-3
-
-0.106
-
-Droits de l’homme et libertés fondamentales
-
+ou de sûreté publique ou en raison de troubles graves dans les lieux où des personnes
+sont privées de liberté, de l’état de santé d’une personne ou d’un interrogatoire urgent, dans une enquête en cours, en relation avec une infraction pénale grave.
 2. Suite à de telles objections, le Comité et la Partie se consultent immédiatement
 afin de clarifier la situation et pour parvenir à un accord sur des dispositions permettant au Comité d’exercer ses fonctions aussi rapidement que possible. Ces dispositions peuvent comprendre le transfert dans un autre endroit de toute personne que
 le Comité a l’intention de visiter. En attendant que la visite puisse avoir lieu, la Partie fournit au Comité des informations sur toute personne concernée.
@@ -155,28 +181,8 @@ l’occasion de celle-ci en tenant compte de toutes observations éventuellement
 les recommandations qu’il juge nécessaires. Le Comité peut entrer en consultation
 avec la Parité en vue de suggérer, s’il y a lieu, des améliorations dans la protection
 des personnes privées de liberté.
-2. Si la Partie ne coopère pas ou refuse d’améliorer la situation à la lumière des
-recommandations du Comité, celui-ci peut décider, à la majorité des deux tiers de
-ses membres, après que la Partie aura eu la possibilité de s’expliquer, de faire une
-déclaration publique à ce sujet.
-Art. 11
-1. Les informations recueillies par le Comité à l’occasion d’une visite, son rapport
-et ses consultations avec la Partie concernée sont confidentiels.
-2. Le Comité publie son rapport ainsi que tout commentaire de la Partie concernée,
-lorsque celle-ci le demande.
-3. Toutefois, aucune donnée à caractère personnel ne doit être rendue publique sans
-le consentement explicite de la personne concernée.
-Art. 12
-Chaque année, le Comité soumet au Comité des Ministres, en tenant compte des
-règles de confidentialité prévues à l’art. 11, un rapport général sur ses activités, qui
-est transmis à l’Assemblée Consultative et rendu public.
-Art. 13
-Les membres du Comité, les experts et les autres personnes qui l’assistent sont soumis, durant leur mandat et après son expiration, à l’obligation de garder secrets les
-faits ou informations dont ils ont connaissance dans l’accomplissement de leurs
-fonctions.
-Art. 14
-1. Les noms des personnes qui assistent le Comité sont indiqués dans la notification
-faite en vertu de l’art. 8, par. 1.
+2. Si la Partie ne coopère pas ou refuse d’améliorer la situation à la lumière des recommandations du Comité, celui-ci peut décider, à la majorité des deux tiers de ses
+membres, après que la Partie aura eu la possibilité de s’expliquer, de faire une déclaration publique à ce sujet.
 
 4
 
@@ -184,6 +190,24 @@ Prévention de la torture et des peines ou traitements inhumains ou dégradants
 
 0.106
 
+Art. 11
+1. Les informations recueillies par le Comité à l’occasion d’une visite, son rapport
+et ses consultations avec la Partie concernée sont confidentiels.
+2. Le Comité publie son rapport ainsi que tout commentaire de la Partie concernée,
+lorsque celle-ci le demande.
+3. Toutefois, aucune donnée à caractère personnel ne doit être rendue publique sans
+le consentement explicite de la personne concernée.
+Art. 127
+Chaque année, le Comité soumet au Comité des Ministres, en tenant compte des règles de confidentialité prévues à l’art. 11, un rapport général sur ses activités, qui est
+transmis à l’Assemblée Consultative, ainsi qu’à tout Etat non membre du Conseil de
+l’Europe partie à la Convention, et rendu public.
+Art. 13
+Les membres du Comité, les experts et les autres personnes qui l’assistent sont soumis, durant leur mandat et après son expiration, à l’obligation de garder secrets les
+faits ou informations dont ils ont connaissance dans l’accomplissement de leurs
+fonctions.
+Art. 14
+1. Les noms des personnes qui assistent le Comité sont indiqués dans la notification
+faite en vertu de l’art. 8, par. 1.
 2. Les experts agissent sur les instructions et sous la responsabilité du Comité. Ils
 doivent posséder une compétence et une expérience propres aux matières relevant de
 la présente Convention et sont liés par les mêmes obligations d’indépendance,
@@ -195,32 +219,13 @@ de sa juridiction.
 Chapitre IV
 Art. 15
 Chaque Partie communique au Comité le nom et l’adresse de l’autorité compétente
-pour recevoir les notifications adressées à son gouvernement et ceux de tout agent
-de liaison qu’elle peut avoir désigné.
-Art. 16
-Le Comité, ses membres et les experts mentionnés à l’art. 7, par. 2, jouissent des
-privilèges et immunités prévus par l’annexe à la présente Convention.
-Art. 17
-1. La présente Convention ne porte pas atteinte aux dispositions de droit interne ou
-des accords internationaux qui assurent une plus grand protection aux personnes
-privées de liberté.
-2. Aucune disposition de la présente Convention ne peut être interprétée comme
-une limite ou une dérogation aux compétences des organes de la Convention européenne des Droits de l’Homme3 ou aux obligations assumées par les Parties en vertu
-de cette Convention.
-3. Le Comité ne visitera pas les lieux que des représentants ou délégués de puissances protectrices ou du Comité international de la Croix-Rouge visitent effectivement
-et régulièrement en vertu des Conventions de Genève du 12 août 19494 et de leurs
-Protocoles additionnels du 8 juin 19775.
+pour recevoir les notifications adressées à son gouvernement et ceux de tout agent de
+liaison qu’elle peut avoir désigné.
 
-Chapitre V
-Art. 18
-La présente Convention est ouverte à la signature des Etats membres du Conseil de
-l’Europe. Elle sera soumise à ratification, acceptation ou approbation. Les instru3
-4
-5
+7
 
-RS 0.101
-RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
-RS 0.518.521, 0.518.522
+Nouvelle teneur selon l’art. 2 du prot. no 1 du 4 nov. 1993, en vigueur depuis le
+1er mars 2002 (RO 2003 2581).
 
 5
 
@@ -228,18 +233,55 @@ RS 0.518.521, 0.518.522
 
 Droits de l’homme et libertés fondamentales
 
-ments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
+Art. 16
+Le Comité, ses membres et les experts mentionnés à l’art. 7, par. 2, jouissent des
+privilèges et immunités prévus par l’annexe à la présente Convention.
+Art. 17
+1. La présente Convention ne porte pas atteinte aux dispositions de droit interne ou
+des accords internationaux qui assurent une plus grande protection aux personnes
+privées de liberté.
+2. Aucune disposition de la présente Convention ne peut être interprétée comme une
+limite ou une dérogation aux compétences des organes de la Convention européenne
+des Droits de l’Homme8 ou aux obligations assumées par les Parties en vertu de
+cette Convention.
+3. Le Comité ne visitera pas les lieux que des représentants ou délégués de puissances protectrices ou du Comité international de la Croix-Rouge visitent effectivement
+et régulièrement en vertu des Conventions de Genève du 12 août 19499 et de leurs
+Protocoles additionnels du 8 juin 197710.
+
+Chapitre V
+Art. 18
+1. La présente Convention est ouverte à la signature des Etats membres du Conseil
+de l’Europe. Elle sera soumise à ratification, acceptation ou approbation. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
+2. Le Comité des Ministres du Conseil de l’Europe peut inviter tout Etat non membre du Conseil de l’Europe à adhérer à la Convention.11
 Art. 19
 1. La présente Convention entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de trois mois après la date à laquelle sept Etats membres
 du Conseil de l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions de l’art. 18.
-2. Pour tout Etat membre qui exprimera ultérieurement son consentement à être lié
-par la Convention, celle-ci entrera en vigueur le premier jour du mois qui suit
-l’expiration d’une période de trois mois après la date du dépôt de l’instrument de
-ratification, d’acceptation ou d’approbation.
+
+8
+9
+10
+11
+
+6
+
+RS 0.101
+RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
+RS 0.518.521, 0.518.522
+Introduit par l’art. 3 du prot. no 1 du 4 nov. 1993, en vigueur depuis le
+1er mars 2002 (RO 2003 2581).
+
+Prévention de la torture et des peines ou traitements inhumains ou dégradants
+
+0.106
+
+2. Pour tout Etat ...12 qui exprimera ultérieurement son consentement à être lié par la
+Convention, celle-ci entrera en vigueur le premier jour du mois qui suit l’expiration
+d’une période de trois mois après la date du dépôt de l’instrument de ratification,
+d’acceptation d’approbation ou d’adhésion13.
 Art. 20
-1. Tout Etat peut, au moment de la signature ou a moment du dépôt de son instrument de ratification, d’acceptation ou d’approbation, désigner le ou les territoires
-auxquels s’appliquera la présente Convention.
+1. Tout Etat peut, au moment de la signature ou a moment du dépôt de son instrument de ratification, d’acceptation d’approbation ou d’adhésion14, désigner le ou les
+territoires auxquels s’appliquera la présente Convention.
 2. Tout Etat peut, à tout autre moment par la suite, par une déclaration adressée au
 Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans la déclaration. La Convention entrera en
 vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une
@@ -257,21 +299,33 @@ une notification au Secrétaire Général du Conseil de l’Europe.
 période de douze mois après la date de réception de la notification par le Secrétaire
 Général.
 
-6
+12
+13
+14
 
-Prévention de la torture et des peines ou traitements inhumains ou dégradants
+Mot supprimé par l’art. 4 du prot. no 1 du 4 nov. 1993 (RO 2003 2581).
+Nouveaux mots selon l’art. 4 du prot. no 1 du 4 nov. 1993, en vigueur depuis le
+1er mars 2002 (RO 2003 2581).
+Nouveaux mots selon l’art. 5 du prot. no 1 du 4 nov. 1993, en vigueur depuis le
+1er mars 2002 (RO 2003 2581).
+
+7
 
 0.106
 
+Droits de l’homme et libertés fondamentales
+
 Art. 23
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres ainsi qu’à
+tout Etat non membre du Conseil de l’Europe partie à la Convention:15
 a.
 
 toute signature;
 
 b.
 
-le dépôt de tout instrument de ratification, d’acceptation ou d’approbation;
+le dépôt de tout instrument de ratification, d’acceptation d’approbation ou
+d’adhésion16;
 
 c.
 
@@ -284,16 +338,24 @@ tout autre acte, notification ou communication ayant trait à la présente Conve
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
 Convention.
-Fait à Strasbourg, le 26 novembre 1987, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera
-copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
+Fait à Strasbourg, le 26 novembre 1987, en français et en anglais, les deux textes
+faisant également foi, en un seul exemplaire qui sera déposé dans les archives du
+Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe.
 (Suivent les signatures)
 
-7
+15
+16
+
+8
+
+Nouvelle teneur selon l’art. 6 ch. 1 du prot. no 1 du 4 nov. 1993, en vigueur depuis le
+1er mars 2002 (RO 2003 2581).
+Nouveaux mots selon l’art. 6 ch. 2 du prot. no 1 du 4 nov. 1993, en vigueur depuis le
+1er mars 2002 (RO 2003 2581).
+
+Prévention de la torture et des peines ou traitements inhumains ou dégradants
 
 0.106
-
-Droits de l’homme et libertés fondamentales
-
 Annexe
 (art. 16)
 
@@ -305,8 +367,7 @@ qu’au cours des voyages accomplis dans l’exercice de leurs fonctions, des pr
 et immunités suivants:
 a.
 
-immunités d’arrestation ou de détention et de saisie de leurs bagages personnels et, en ce qui concerne les actes accomplis par eux en leur qualité
-officielle, y compris leurs paroles et écrits, immunités de toute juridiction;
+immunités d’arrestation ou de détention et de saisie de leurs bagages personnels et, en ce qui concerne les actes accomplis par eux en leur qualité officielle, y compris leurs paroles et écrits, immunités de toute juridiction;
 
 b.
 
@@ -325,8 +386,8 @@ hauts-fonctionnaires se rendant à l’étranger an mission officielle temporair
 
 b.
 
-par les gouvernements des autres Parties, les mêmes facilités que celles
-reconnues aux représentants de gouvernements étrangers en mission officielle temporaire.
+par les gouvernements des autres Parties, les mêmes facilités que celles reconnues aux représentants de gouvernements étrangers en mission officielle
+temporaire.
 
 4. Les documents et papiers du Comité sont inviolables, pour autant qu’ils concernent l’activité du Comité.
 La correspondance officielle et autres communications officielles du Comité ne peuvent être retenues ou censurées.
@@ -342,25 +403,28 @@ non seulement le droit, mais le devoir de lever l’immunité d’un de ses memb
 tous les cas où, à son avis, l’immunité empêcherait que justice ne soit faite et où
 l’immunité peut être levée sans nuire au but pour lequel elle est accordée.
 
-8
-
-Prévention de la torture et des peines ou traitements inhumains ou dégradants
+9
 
 0.106
 
-Champ d’application de la convention le 20 septembre 2002
+Droits de l’homme et libertés fondamentales
+
+Champ d'application le 6 juillet 200617
 Etats parties
 
 Ratification
+Signature sans
+réserve de ratification
+(Si)
 
-Allemagne
 Albanie
+Allemagne
 Andorre
-Arménie
+Arméniea
 Autriche
-Azerbaïdjan*
+Azerbaïdjana *
 Belgique
-Bosnie et Herzégovine
+Bosnie et Herzégovinea
 Bulgarie
 Chypre
 Croatie
@@ -382,6 +446,7 @@ Luxembourg
 Macédoine
 Malte
 Moldova
+Monacoa
 Norvège
 Pays-Bas
 Antilles néerlandaises
@@ -390,240 +455,261 @@ Pologne
 Portugal
 République tchèque
 Roumanie
-Royaume-Uni
-Gibraltar
-Guernesey
-Jersey, Ile de Man
-Russie
-Saint-Marin
-Slovaquie
 
-21 février
 2 octobre
-6 janvier
+13 décembre
+13 juillet
 18 juin
-6 janvier
+30 avril
 15 avril
-23 juillet
+12 septembre
 12 juillet
-3 mai
-3 avril
-11 octobre
-2 mai
-2 mai
+27 octobre
+10 septembre
+4 novembre
+26 avril
+8 juin
 6 novembre
-20 décembre
-9 janvier
+4 novembre
+14 août
 20 juin
 2 août
 4 novembre
-14 mars
-19 juin
-29 décembre
+10 avril
+29 juin
+8 mars
 10 février
-12 septembre
+5 mai
 26 novembre
-6 septembre
+20 juillet
 6 juin
-7 mars
+4 novembre
 2 octobre
-21 avril
-12 octobre
-12 octobre
-12 octobre
-10 octobre
-29 mars
+30 novembre
+4 novembre
+23 février
+23 février
+23 février
+24 mars
+3 février
 7 septembre
 4 octobre
-24 juin
-5 septembre
-8 novembre
-24 juin
-5 mai
-31 janvier
-11 mai
+
+17
+
+10
 
 Entrée en vigueur
 
-1990
 1996
-1997
-2002
-1989
-2002
-1991
-2002
-1994
-1989
-1997
-1989
-1989
 1996
-1990
-1989
 2000
-1991
-1993
-1968
-1990
-1988
-1998
-1991
-1998
-1988
+2002
+1996
+2002
+1996
+2002
 1997
-1988
 1997
-1989
-1988
-1988
-1988
+2000
 1994
-1990
 1995
-1994
-1988
-1988
-1994
-1988
-1998
-1990
-1994
-
-1er juin
-1er février
-1er mai
-1er octobre
-1er mai
-1er août
-1er novembre
-1er novembre
-1er septembre
-1er août
-1er février
-1er septembre
-1er septembre
-1er mars
-1er avril
-1er mai
-1er octobre
-1er décembre
-1er mars
-1er février
-1er octobre
-1er avril
-1er juin
-1er janvier
-1er mars
-1er février
-1er octobre
-1er février
-1er février
-1er août
-1er février
-1er février
-1er février
-1er février
-1er juillet
-1er janvier
-1er février
-1er février
-1er février
-1er mars
-1er février
-1er septembre
-1er mai
-1er septembre
-
-1990
-1997
-1997
-2002
-1989
-2002
-1991
-2002
-1994
-1989
-1998
-1989
-1989
-1997
-1991
-1989
+1996
+1993 Si
+1996
 2000
 1991
-1994
-1989
-1990
-1989
-1998
-1992
+1993 Si
+1996 Si
+1995
 1999
-1989
+1998
+1995
+1998
+1995
 1997
-1989
-1998
-1989
-1989
-1989
-1989
+1993 Si
+1997
+2005
+1993 Si
 1995
-1990
-1996
 1995
-1989
-1989
 1995
-1989
-1998
-1990
+1995
+2000
+1995
 1994
-9
 
-0.106
+1er mars
+2002
+2002
+1er mars
+1er mars
+2002
+1er octobre 2002
+2002
+1er mars
+1er août
+2002
+1er mars
+2002
+1er novembre 2002
+1er mars
+2002
+1er mars
+2002
+2002
+1er mars
+1er mars
+2002
+1er mars
+2002
+2002
+1er mars
+1er mars
+2002
+1er mars
+2002
+1er mars
+2002
+1er décembre 1991
+1er mars
+2002
+2002
+1er mars
+1er mars
+2002
+1er mars
+2002
+1er mars
+2002
+1er mars
+2002
+1er mars
+2002
+1er mars
+2002
+1er mars
+2002
+1er mars
+2002
+1er mars
+2002
+1er mars
+2006
+1er mars
+2002
+1er mars
+2002
+1er mars
+2002
+1er mars
+2002
+2002
+1er mars
+1er mars
+2002
+1er mars
+2002
+1er mars
+2002
 
-Droits de l’homme et libertés fondamentales
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html)
+
+Prévention de la torture et des peines ou traitements inhumains ou dégradants
 
 Etats parties
 
 Ratification
+Signature sans
+réserve de ratification
+(Si)
 
+Royaume-Uni
+Gibraltar
+Guernesey
+Ile de Man
+Jersey
+Russie
+Saint-Marin
+Serbiea
+Slovaquie
 Slovénie
 Suède
 Suisse
 Turquie
 Ukraine
 
-2 février
-21 juin
-7 octobre
-26 février
+11 avril
+11 avril
+11 avril
+11 avril
+11 avril
 5 mai
+5 décembre
+3 mars
+11 mai
+16 février
+7 mars
+9 mars
+17 septembre
+7 novembre
 
 *
+a
+
+0.106
 
 Entrée en vigueur
 
+1996
+1996
+1996
+1996
+1996
+1998
+1996
+2004
 1994
-1988
-1988
-1988
+1995
+1994 Si
+1994 Si
 1997
+2001
 
-1er juin
-1er février
-1er février
-1er février
-1er septembre
+1er mars
+1er mars
+1er mars
+1er mars
+1er mars
+1er mars
+1er mars
+1er juillet
+1er mars
+1er mars
+1er mars
+1er mars
+1er mars
+1er mars
 
-1994
-1989
-1989
-1989
-1997
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2004
+2002
+2002
+2002
+2002
+2002
+2002
 
-Déclaration, voir ci-après.
+Déclarations, voir ci-après.
+La ratification vaut pour la convention telle qu’amendée par les protocoles 1 et 2.
 
 Déclarations
 Azerbaïdjan
@@ -643,4 +729,10 @@ Immunités ne pourrait être interprété comme excluant tout contrôle de polic
 douane sur le bagages des membres du Comité, pourvu que le contrôle soit fait dans
 le respect des règles de confidentialité prévues à l’art. 11 de la convention.
 
-10
+11
+
+0.106
+
+12
+
+Droits de l’homme et libertés fondamentales
