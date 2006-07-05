@@ -4,8 +4,8 @@ sr: "0.831.109.268.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/540"
 title: "Règlement (CEE) n<sup>o</sup> 574/72 du Conseil, du 21 mars 1972, fixant les modalités d'application du règlement (CEE) n<sup>o</sup> 1408/71 relatif à l'application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l'intérieur de la Communauté. Adapté selon l'annexe II à l'accord sur la libre circulation des personnes entre la Communauté européenne et ses Etats membres d'une part, et la Suisse d'autre part (avec annexes)"
 lang: "fr"
-version: "2006-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/540/20060401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-540-20060401-fr-pdf-a.pdf"
+version: "2006-07-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/540/20060706/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-540-20060706-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -305,7 +305,8 @@ dans le cas des prestations dues, soit en vertu de la seule législation nationa
 membre, soit en application de ces articles, est suspendu; dans ce cas,
 l’intéressé bénéficie des prestations ou allocations familiales de l’Etat
 membre sur le territoire duquel résident les enfants, à la charge de cet
-Etat membre, ainsi que, le cas échéant, des prestations autres que les allocations familiales visées par les art. 77 ou 78 du règlement, à la charge de l’Etat compétent au sens de ces articles.
+Etat membre, ainsi que, le cas échéant, des prestations autres que les allocations familiales visées par les art. 77 ou 78 du règlement, à la
+charge de l’Etat compétent au sens de ces articles.
 
 2. Si un travailleur salarié soumis à la législation d’un Etat membre a droit aux
 prestations familiales en vertu de périodes d’assurance ou d’emploi accomplies
@@ -335,17 +336,16 @@ a)
 
 les prestations familiales auxquelles l’intéressé peut prétendre du chef de son
 assujettissement à la législation de chacun de ces Etats correspondent au
-nombre des prestations journalières dues en application de la législation
-considérée. Si ces législations ne prévoient pas de prestations journalières,
-les prestations familiales sont octroyées au prorata de la durée pendant la-
+nombre des prestations journalières dues en application de la législation considérée. Si ces législations ne prévoient pas de prestations journalières, les
+prestations familiales sont octroyées au prorata de la durée pendant laquelle
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-quelle l’intéressé a été soumis à la législation de chacun des Etats membres,
-par rapport à la période fixée par la législation en cause;
+l’intéressé a été soumis à la législation de chacun des Etats membres, par
+rapport à la période fixée par la législation en cause;
 b)
 
 lorsque les prestations familiales ont été servies par une institution pendant
@@ -506,7 +506,8 @@ Si, conformément aux dispositions de l’art. 14, par. 3, ou de l’art. 14bis,
 par. 3, du règlement, la personne qui est occupée sur le territoire d’un Etat
 membre par une entreprise qui a son siège sur le territoire d’un autre Etat
 membre et qui est traversée par la frontière commune de ces Etats, ou qui
-exerce une activité non salariée dans une telle entreprise est soumise à la législation de l’Etat membre sur le territoire duquel cette entreprise a son siège, l’institution désignée par l’autorité compétente de cet Etat membre lui
+exerce une activité non salariée dans une telle entreprise est soumise à la législation de l’Etat membre sur le territoire duquel cette entreprise a son
+siège, l’institution désignée par l’autorité compétente de cet Etat membre lui
 remet un certificat attestant qu’elle est soumise à sa législation et en transmet une copie à l’institution désignée par l’autorité compétente de tout autre
 Etat membre:
 i) sur le territoire duquel ladite personne est occupée ou exerce son activité non salariée,
@@ -664,12 +665,10 @@ occupé au lieu où le gouvernement allemand a son siège. L’autorité compét
 désigne l’institution compétente en matière d’assurance maladie.
 
 Titre IV
-Chapitre 1
 
 Application des dispositions du règlement particulières
 aux différentes catégories de prestations
-Règles générales relatives à la totalisation des périodes
-
+Chapitre 1er Règles générales relatives à la totalisation des périodes
 Art. 15
 1. Dans les cas visés à l’art. 18, par. 1, à l’art. 38, à l’art. 45, par. 1 à 3, à l’art. 64, et
 à l’art. 67, par. 1 et 2, du règlement, la totalisation des périodes s’effectue conformément aux règles suivantes:
@@ -690,9 +689,8 @@ saire d’y faire appel pour compléter les périodes d’assurance ou de résid
 accomplies sous la législation du premier Etat membre, en vue de
 l’acquisition, du maintien ou du recouvrement du droit aux prestations, à
 condition que ces périodes d’assurance ou de résidence ne se superposent
-pas. S’il s’agit de prestations d’invalidité, de vieillesse ou de décès (pensions) à liquider par les institutions de deux ou plusieurs Etats membres
-conformément aux dispositions de l’art. 46, par. 2, du règlement, chacune
-des institutions en cause procède séparément à cette totalisation, en tenant
+pas. S’il s’agit de prestations d’invalidité, de vieillesse ou de décès (pensions) à liquider par les institutions de deux ou plusieurs Etats membres conformément aux dispositions de l’art. 46, par. 2, du règlement, chacune des
+institutions en cause procède séparément à cette totalisation, en tenant
 compte de l’ensemble des périodes d’assurance ou de résidence accomplies
 par le travailleur salarié ou non salarié sous les législations de tous les Etats
 membres auxquelles il a été soumis, sans préjudice, le cas échéant, des dispositions de l’art. 45, par. 2, et 3, et de l’art. 47, par. 1, point a), du règlement. Toutefois, dans les cas visés à l’art. 14quater, point b), et à l’art. 14septies
@@ -706,7 +704,8 @@ période d’assurance accomplie au titre d’une assurance volontaire ou facult
 
 c)
 
-lorsqu’une période d’assurance ou de résidence autre qu’une période assimilée accomplie sous la législation d’un Etat membre coïncide avec une période assimilée en vertu de la législation d’un autre Etat membre, seule la période autre qu’une période assimilée est prise en compte;
+lorsqu’une période d’assurance ou de résidence autre qu’une période assimilée accomplie sous la législation d’un Etat membre coïncide avec une période assimilée en vertu de la législation d’un autre Etat membre, seule la
+période autre qu’une période assimilée est prise en compte;
 
 d)
 
@@ -1004,10 +1003,9 @@ dans un autre Etat membre pour s’y faire soigner
 
 1. Pour bénéficier des prestations en nature en vertu de l’art. 22, par. 1, point b) i),
 du règlement, le travailleur salarié ou non salarié est tenu de présenter à l’institution
-du lieu de résidence une attestation certifiant qu’il est autorisé à conserver le bénéfice desdites prestations. Cette attestation, qui est délivrée par l’institution compétente, indique notamment, le cas échéant, la durée maximale pendant laquelle les prestations en nature peuvent encore être servies, selon les dispositions de la législation
-de l’Etat compétent. L’attestation peut être délivrée après le départ et à la demande
-de l’intéressé, lorsqu’elle n’a pu être établie antérieurement pour des raisons de force
-majeure.
+du lieu de résidence une attestation certifiant qu’il est autorisé à conserver le bénéfice desdites prestations. Cette attestation, qui est délivrée par l’institution compétente, indique notamment, le cas échéant, la durée maximale pendant laquelle les
+prestations en nature peuvent encore être servies, selon les dispositions de la législation de l’Etat compétent. L’attestation peut être délivrée après le départ et à la demande de l’intéressé, lorsqu’elle n’a pu être établie antérieurement pour des raisons
+de force majeure.
 2.6 L’art. 17, par. 9, du règlement d’application est applicable par analogie.
 3. Les dispositions des par. 1 et 2 sont applicables par analogie pour le service des
 prestations en nature, dans le cas visé à l’art. 22, par. 1, point c) i), du règlement.
@@ -1102,10 +1100,10 @@ certifiant le droit aux prestations en vertu de l’art. 25, par. 1, point a), d
 a, dans chaque cas individuel concerné, le même effet qu’un document national
 prouvant les droits des personnes assurées auprès de l’institution du lieu où le chômeur s’est rendu.
 1bis.9 Pour bénéficier, pour lui-même et pour les membres de sa famille, des prestations en espèces en vertu de l’art. 25, par. 1, point b), du règlement, le chômeur
-présente à l’institution d’assurance du lieu où il s’est rendu, une attestation à demander avant son départ à l’institution d’assurance compétente. Si le chômeur ne présente pas cette attestation, l’institution du lieu où il s’est rendu s’adresse à l’institution
-compétente pour l’obtenir. Cette attestation doit certifier l’existence du droit aux
-prestations en question, aux conditions énoncées à l’art. 69, par. 1, point a), du
-règlement, indiquer la durée de ce droit compte tenu des dispositions de l’art. 69,
+présente à l’institution d’assurance du lieu où il s’est rendu, une attestation à demander avant son départ à l’institution d’assurance compétente. Si le chômeur ne présente pas cette attestation, l’institution du lieu où il s’est rendu s’adresse à
+l’institution compétente pour l’obtenir. Cette attestation doit certifier l’existence du
+droit aux prestations en question, aux conditions énoncées à l’art. 69, par. 1, point a),
+du règlement, indiquer la durée de ce droit compte tenu des dispositions de l’art. 69,
 par. 1, point c), du règlement et, en cas d’incapacité de travail ou d’hospitalisation,
 préciser le montant des prestations en espèces à servir, le cas échéant, au titre de
 l’assurance maladie, pendant la durée précitée.
@@ -1139,7 +1137,8 @@ délivré par le médecin traitant. Il est également tenu d’indiquer jusqu’
 a bénéficié de prestations au titre de l’assurance chômage ainsi que son adresse dans
 le pays où il se trouve.
 5. L’institution d’assurance maladie du lieu où le chômeur s’est rendu notifie dans
-les trois jours à l’institution compétente d’assurance maladie et à l’institution compétente d’assurance chômage, ainsi qu’à l’institution où le chômeur est inscrit comme demandeur d’emploi, le début et la fin de l’incapacité de travail.
+les trois jours à l’institution compétente d’assurance maladie et à l’institution compétente d’assurance chômage, ainsi qu’à l’institution où le chômeur est inscrit
+comme demandeur d’emploi, le début et la fin de l’incapacité de travail.
 6. Dans les cas définis à l’art. 25, par. 4, du règlement, l’institution d’assurance
 maladie du lieu où le chômeur s’est rendu informe l’institution compétente
 d’assurance maladie et l’institution compétente d’assurance chômage qu’elle estime
@@ -1647,7 +1646,8 @@ Art. 44
 Institution habilitée à prendre la décision relative à l’état d’invalidité
 
 1. L’institution d’instruction est seule habilitée à prendre la décision visée à
-l’art. 40, par. 4, du règlement, au sujet de l’état d’invalidité du requérant, sous réserve des dispositions des par. 2 et 3. Elle prend cette décision dès qu’elle est en mesure de déterminer si les conditions d’ouverture du droit fixées par la législation
+l’art. 40, par. 4, du règlement, au sujet de l’état d’invalidité du requérant, sous réserve des dispositions des par. 2 et 3. Elle prend cette décision dès qu’elle est en
+mesure de déterminer si les conditions d’ouverture du droit fixées par la législation
 qu’elle applique sont remplies, compte tenu, le cas échéant, des dispositions de
 l’art. 45 du règlement. Elle notifie sans délai cette décision aux autres institutions en
 cause.
@@ -1712,10 +1712,8 @@ Pour le calcul du montant théorique ainsi que du montant effectif de la prestat
 conformément à l’art. 46, par. 2, points a) et b), du règlement, les règles prévues à
 l’art. 15, par. 1, points b) c) et d), du règlement d’application sont applicables.
 Le montant effectivement dû, calculé en vertu de l’art. 46, par. 2, du règlement, est
-majoré du montant qui correspond aux périodes d’assurance volontaire ou facultative continuée, qui n’ont pas été prises en compte en vertu de l’art. 15, par. 1, point b),
-du règlement d’application. Cette majoration est calculée selon les dispositions de la
-législation de l’Etat membre sous laquelle les périodes d’assurance volontaire ou
-facultative continuée ont été accomplies.
+majoré du montant qui correspond aux périodes d’assurance volontaire ou facultative continuée, qui n’ont pas été prises en compte en vertu de l’art. 15, par. 1,
+point b), du règlement d’application. Cette majoration est calculée selon les dispositions de la législation de l’Etat membre sous laquelle les périodes d’assurance volontaire ou facultative continuée ont été accomplies.
 La comparaison visée à l’art. 46, par. 3, du règlement est à effectuer compte tenu de
 ladite majoration.
 
@@ -2121,16 +2119,15 @@ dans un autre Etat membre pour s’y faire soigner
 
 1. Pour bénéficier des prestations en nature en vertu de l’art. 55, par. 1, point b) i),
 du règlement, le travailleur salarié ou non salarié est tenu de présenter à l’institution
-du lieu de résidence une attestation certifiant qu’il est autorisé à conserver le bénéfice desdites prestations. Cette attestation, qui est délivrée par l’institution compéten41
+du lieu de résidence une attestation certifiant qu’il est autorisé à conserver le bénéfice desdites prestations. Cette attestation, qui est délivrée par l’institution compé41
 
 0.831.109.268.11
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-te, indique notamment, le cas échéant, la durée maximale pendant laquelle les prestations en nature peuvent encore être servies, selon les dispositions de la législation
-de l’Etat compétent. L’attestation peut être délivrée après le départ et à la demande
-de l’intéressé lorsqu’elle n’a pu être établie antérieurement pour des raisons de force
-majeure.
+tente, indique notamment, le cas échéant, la durée maximale pendant laquelle les
+prestations en nature peuvent encore être servies, selon les dispositions de la législation de l’Etat compétent. L’attestation peut être délivrée après le départ et à la demande de l’intéressé lorsqu’elle n’a pu être établie antérieurement pour des raisons
+de force majeure.
 2. Les dispositions de l’art. 60, par. 5, 6 et 9, du règlement d’application sont applicables par analogie.
 3. Les dispositions des par. 1 et 2 sont applicables par analogie pour le service des
 prestations en nature, dans le cas visé à l’art. 55, par. 1, point c) i), du règlement.
@@ -2618,8 +2615,7 @@ s’est rendu;
 
 d)
 
-la période maximale pendant laquelle le droit aux prestations peut être
-conservé conformément à l’art. 69, par. 1, point c), du règlement;
+la période maximale pendant laquelle le droit aux prestations peut être conservé conformément à l’art. 69, par. 1, point c), du règlement;
 51
 
 0.831.109.268.11
@@ -2837,7 +2833,8 @@ toutes les références appropriées, tirées des données disponibles. La commi
 administrative apprécie les bases servant au calcul des forfaits et en arrête le montant.
 4. Des tarifs supérieurs à ceux qui sont applicables aux prestations en nature servies
 aux travailleurs salariés ou non salariés soumis à la législation appliquée par
-l’institution ayant servi les prestations visées au par. 1 ne peuvent être pris en compte pour le remboursement.
+l’institution ayant servi les prestations visées au par. 1 ne peuvent être pris en
+compte pour le remboursement.
 5. Les dispositions des par. 1 et 2 sont applicables par analogie au remboursement
 des prestations en espèces versées conformément aux dispositions de l’art. 18,
 par. 8, deuxième phrase du règlement d’application.
@@ -3269,10 +3266,8 @@ Art. 113
 Recouvrement des prestations en nature servies indûment
 aux travailleurs salariés des transports internationaux
 
-1. Si le droit aux prestations en nature n’est pas reconnu par l’institution compétente, les prestations en nature qui ont été servies à un travailleur salarié des transports
-internationaux par l’institution du lieu de séjour en vertu de la présomption établie à
-l’art. 20, par. 1, ou à l’art. 62, par. 1, du règlement d’application sont remboursées
-par l’institution compétente.
+1. Si le droit aux prestations en nature n’est pas reconnu par l’institution compétente, les prestations en nature qui ont été servies à un travailleur salarié des transports internationaux par l’institution du lieu de séjour en vertu de la présomption
+établie à l’art. 20, par. 1, ou à l’art. 62, par. 1, du règlement d’application sont remboursées par l’institution compétente.
 2. Les dépenses encourues par l’institution du lieu de séjour pour tout travailleur
 salarié des transports internationaux ayant bénéficié de prestations en nature sur
 présentation de l’attestation visée à l’art. 20, par. 1, ou à l’art. 62, par. 1, du règlement d’application, alors qu’il ne s’est pas adressé au préalable à l’institution du lieu
@@ -3326,10 +3321,7 @@ applicables pour autant qu’ils soient mentionnés à l’annexe 5 du règlemen
 Assurance-vieillesse et survivants, assurance-invalidité
 
 Titre VIbis
-
-Dispositions relatives au traitement électronique
-de l’information
-
+Dispositions relatives au traitement électronique de l’information
 Art. 117
 
 Traitement de l’information
@@ -3572,38 +3564,19 @@ A. Belgique:
 Minister van Landbouw en de Kleine en Middelgrote Ondernemingen, Brussel
 3. Ministre des pensions, Bruxelles
 4. Ministre de la fonction publique, Bruxelles
-B. République Tchèque:
-1. Ministerstvo práce a sociálních věcí (ministère du travail et des affaires sociales),
-Praha.
-2. Ministerstvo zdravotnictví (ministère de la santé), Praha.
-3. Ministerstvo obrany (ministère de la défense), Praha.
-4. Ministerstvo vnitra (ministère de l’intérieur), Praha.
-5. Ministerstvo spravedlnosti (ministère de la justice), Praha.
-6. Ministerstvo financí (ministère des finances), Praha
-C. Danemark:
+B. Danemark:
 1. Socialministeren, København
 2. Beskæftigelsesministeriet (ministère de l’emploi), København
 3. Indenrigs- og Sundhedsministeriet (ministère de l’intérieur et de la santé), København
 4. Finansministeren, København
-D. Allemagne:
+C. Allemagne:
 Bundesministerium für Gesundheit und Soziale Sicherung (ministère fédéral de la
 santé et de la sécurité sociale), Bonn
-E. Estonie:
-Sotsiaalministeerium (ministère des affaires sociales), Tallinn
-
-13
-
-Mise à jour selon le prot. du 26 oct. 2004 relatif à l’extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE (RO 2009 621) et la
-D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur pour la Suisse
-depuis le 6 juillet 2006 (RO 2008 4273).
-
-71
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
+D. Espagne:
+Ministro de Trabajo y Asuntos Sociales, Madrid
+E. France:
+1. Ministre des affaires sociales et de la solidarité nationale, Paris
+2. Ministre de l’agriculture, Paris
 F. Grèce:
 1. Ministre du travail et de la sécurité sociale, Athènes
 2. Ministre de la santé et de la prévoyance, Athènes
@@ -3611,32 +3584,51 @@ F. Grèce:
 4. Ministre de la défense nationale, Athènes
 5. Ministre de l’éducation nationale et des cultes, Athènes
 6. Ministre des affaires économiques, Athènes
-G. Espagne:
-Ministro de Trabajo y Asuntos Sociales, Madrid
-H. France:
-1. Ministre des affaires sociales et de la solidarité nationale, Paris
-2. Ministre de l’agriculture, Paris
-I. Irlande:
+13
+
+Mise à jour selon la D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur
+pour la Suisse depuis le 6 juillet 2006 (RO 2008 4273).
+
+71
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+G. Irlande:
 1. Minister for Social and Family Affairs (ministre des affaires sociales et de la
 famille), Dublin
 2. Minister for Health and Children (ministre de la santé et de l’enfance), Dublin
-J. Italie:
+H. Italie:
 1. Ministero del Lavoro e delle Politiche Sociali, Roma (ministère du travail et des
 politiques sociales, Rome)
 2. Ministero della Salute, Roma (ministère de la santé, Rome)
 3. Ministero della Giustizia, Roma (ministère de la justice, Rome)
 4. Ministero dell’Economia e delle Finanze, Roma (ministère de l’économie et des
 finances, Rome)
-K. Chypre:
-1. ΥπουργόςΕργασίας και Κοινωνικών Ασφαλίσεων (ministre du travail et des
-assurances sociales), Λευκωσία.
-2. ΥπουργόςΥγείας (ministre de la santé), Λευκωσία.
-L. Lettonie:
-Labklājības ministrija (ministre de l’aide sociale), Rīga.
-M. Lituanie:
-1. Socialinės apsaugos ir darbo ministras (ministre de la sécurité sociale et du travail), Vilnius.
-2. Sveikatos apsaugos ministras (ministre de la santé), Vilnius
-
+I. Luxembourg:
+1. Ministre du travail et de la sécurité sociale, Luxembourg
+2. Ministre de la famille, Luxembourg
+3. Ministère de la fonction publique et de la réforme administrative, Luxembourg
+J. Pays-Bas:
+1. Minister van Sociale Zaken en Werkgelegenheid, Den Haag
+2. Minister van Volksgezondheid, Welzijn en Sport, Rijswijk
+K. Autriche:
+1. Bundesminister für soziale Sicherheit und Generationen, Wien
+2. Bundesminister für Wirtschaft und Arbeit, Wien
+3. En ce qui concerne les régimes spéciaux des fonctionnaires: Bundesminister für
+öffentliche Leistung und Sport, Wien, ou le gouvernement du Land concerné
+L. Portugal:
+1. Ministro do Trabalho e da Solidariedade, Lisboa
+2. Ministro da Saúde, Lisboa
+3. Secretário Regional dos Assuntos Sociais da Região Autónoma da Madeira,
+Funchal
+4. Secretário Regional dos Assuntos Sociais da Região Autónoma dos Açores,
+Angra do Heroísmo
+5. Ministro das Finanças, Lisboa
+6. Ministro da Reforma do Estado e da Administração Pública, Lisboa
+M. Finlande:
+Sosiaali-ja terveysministeriö – Social-och hälsovärdsministeriet, Helsinki
 72
 
 Modalités d'application des régimes de sécurité sociale
@@ -3644,61 +3636,9 @@ aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-N. Luxembourg:
-1. Ministre du travail et de la sécurité sociale, Luxembourg
-2. Ministre de la famille, Luxembourg
-3. Ministère de la fonction publique et de la réforme administrative, Luxembourg
-O. Hongrie:
-1. Egészségügyi, Szociális és Családügyi Minisztérium (ministre de la santé, des
-affaires sociales et de la famille), Budapest.
-2. Foglalkoztatáspolitikai és Munkaügyi Minisztérium (ministre de l’emploi et du
-travail), Budapest.
-3. Pénzügyminisztérium (ministre des finances), Budapest.
-P. Malte:
-1. Ministru ghall-Politika Socjali (ministre de la politique sociale), Valetta.
-2. Ministru tas-Saħħa (ministre de la santé), Valetta
-Q. Pays-Bas:
-1. Minister van Sociale Zaken en Werkgelegenheid, Den Haag
-2. Minister van Volksgezondheid, Welzijn en Sport, Rijswijk
-R. Autriche:
-1. Bundesminister für soziale Sicherheit und Generationen, Wien
-2. Bundesminister für Wirtschaft und Arbeit, Wien
-3. En ce qui concerne les régimes spéciaux des fonctionnaires: Bundesminister für
-öffentliche Leistung und Sport, Wien, ou le gouvernement du Land concerné
-S. Pologne:
-1. Minister Gospodarki, Pracy i Polityki Spolecznej (ministre de l’économie, du
-travail et de la politique sociale), Warszawa.
-2. Minister Zdrowia (ministre de la santé), Warszawa
-T. Portugal:
-1. Ministro do Trabalho e da Solidariedade, Lisboa
-2. Ministro da Saúde, Lisboa
-3. Secretário Regional dos Assuntos Sociais da Região Autónoma da Madeira,
-Funchal
-4. Secretário Regional dos Assuntos Sociais da Região Autónoma dos Açores,
-Angra do Heroísmo
-
-73
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-5. Ministro das Finanças, Lisboa
-6. Ministro da Reforma do Estado e da Administração Pública, Lisboa
-U. Slovénie:
-1. Ministrstvo za delo, družino in socialne zadeve (ministère du travail, de la famille
-et des affaires sociales), Ljubljana.
-2. Ministrstvo za zdravje (ministère de la santé), Ljubljana.
-V. Slovaquie:
-1. Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky (ministère du
-travail, des affaires sociales et de la famille de la République slovaque), Bratislava.
-2. Ministerstvo zdravotníctva Slovenskej republiky (ministère de la santé de la
-République slovaque), Bratislava
-W. Finlande:
-Sosiaali-ja terveysministeriö – Social-och hälsovärdsministeriet, Helsinki
-X. Suède:
+N. Suède:
 Regeringen (Socialdepartementet), Stockholm
-Y. Royaume-Uni:
+O. Royaume-Uni:
 1. Secretary of State for Work and Pensions (ministre du travail et des pensions),
 London
 1bis. Secretary of State for Health, London
@@ -3714,12 +3654,11 @@ Suisse
 1. Office fédéral des assurances sociales, Berne
 2. Secrétariat d’Etat à l’économie, Direction du travail, Berne
 
-74
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
+73
 
 0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Annexe 214
 
@@ -3744,9 +3683,6 @@ d’assurance maladie-invalidité, Bruxelles, pour le compte des organismes
 assureurs ou de la Caisse de secours et de prévoyance en faveur des marins
 
 2. Invalidité:
-
-14
-
 a)
 
 invalidité générale (ouvriers, employés et ouvriers mineurs) et invalidité des
@@ -3775,21 +3711,22 @@ invalidité des personnes soumises à un régime spécial de fonctionnaires:
 Administration des pensions du ministère des finances ou le service qui gère
 le régime spécial de pension
 
-Mise à jour selon le prot. du 26 oct. 2004 relatif à l’extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE (RO 2009 621) et la
-D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur pour la Suisse
-depuis le 6 juillet 2006 (RO 2008 4273).
-
-75
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 3. Vieillesse et décès (pensions):
 a)
 
+14
+
+74
+
 régime général (ouvriers, employés, ouvriers mineurs et marins): Office national des pensions, Bruxelles
+
+Mise à jour selon la D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur
+pour la Suisse depuis le 6 juillet 2006 (RO 2008 4273).
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
 
 b)
 
@@ -3811,9 +3748,6 @@ régime spécial de fonctionnaires: Administration des pensions du ministère
 des finances ou le service qui gère le régime spécial de pension
 
 4. Accidents du travail:
-
-76
-
 a)
 
 jusqu’à l’expiration du délai de révision prévu par la loi du 10 avril 1971
@@ -3858,11 +3792,6 @@ g)
 
 régime des militaires et des gendarmes: Administration des pensions du ministère des finances
 
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 5. Maladies professionnelles:
 a)
 
@@ -3872,6 +3801,11 @@ b)
 
 régime des anciens employés du Congo belge et du Ruanda-Urundi: Office
 de sécurité sociale d’outre-mer, Bruxelles
+75
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 c)
 
@@ -3920,15 +3854,17 @@ d)
 pour les titulaires d’une pension d’un régime spécial de fonctionnaires: Administration des pensions du ministère des finances ou le service qui gère le
 régime spécial de pension
 
-77
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 7. Chômage
 i) en règle générale: Office national de l’emploi, Bruxelles
 ii) pour les marins: Pool des marins de la marine marchande, Anvers
+
+76
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
 8. Prestations familiales
 a)
 
@@ -3945,89 +3881,7 @@ c)
 régime des anciens employés du Congo belge et du Ruanda-Urundi: Office
 de sécurité sociale d’outre-mer, Bruxelles
 
-B. République Tchèque
-1. Maladie et maternité:
-a)
-
-Prestations en nature: l’institution d’assurance maladie à laquelle la personne
-est affiliée;
-
-b)
-
-Prestations en espèces:
-i) en général: Česká správa sociálního zabezpečení l’administration tchèque de la sécurité sociale) Praha et ses unités régionales,
-ii) pour le personnel des forces armées:
-– militaires de carrière: Service de sécurité sociale du ministère de la
-défense,
-– personnel de la police: Service de sécurité sociale du ministère de
-l’intérieur,
-– personnel pénitentiaire: Service de sécurité sociale du ministère de
-la justice,
-– personnel de l’administration des douanes: Service de sécurité
-sociale du ministère des finances.
-
-2. Invalidité, vieillesse et décès (pensions):
-
-78
-
-a)
-
-en général: Česká správa sociálního zabezpečení (l’administration tchèque
-de la sécurité sociale), Praha;
-
-b)
-
-pour le personnel des forces armées:
-– militaires de carrière: Service de sécurité sociale du ministère de la
-défense,
-– personnel de la police: Service de sécurité sociale du ministère de
-l’intérieur,
-– personnel pénitentiaire: Service de sécurité sociale du ministère de la
-justice,
-– personnel de l’administration des douanes: Service de sécurité sociale
-du ministère des finances.
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-3. Accidents du travail et maladies professionnelles:
-a)
-
-prestations en nature: l’institution d’assurance maladie à laquelle la personne
-est affiliée;
-
-b)
-
-prestations en espèces:
-i) en général:
-– indemnisation des accidents du travail et des maladies professionnelles:
-l’employeur ou l’assureur agissant en son nom:
-Česká pojišťovna a.s. (la Compagnie tchèque d’assurance, s.a.);
-Kooperativa pojišťovna, a.s. (la Compagnie d’assurance Kooperativa, s.a.),
-– pensions: Česká správa sociálního zabezpečení (l’administration
-tchèque de la sécurité sociale), Praha,
-– prestations à court terme: Česká správa sociálního zabezpečení
-(l’administration tchèque de la sécurité sociale), Praha et ses unités
-régionales,
-ii) pour le personnel des forces armées:
-– militaires de carrière: Service de sécurité sociale du ministère de la
-défense, Praha,
-– personnel de la police: Service de sécurité sociale du ministère de
-l’intérieur, Praha,
-– personnel pénitentiaire: Service de sécurité sociale du ministère de
-la justice, Praha,
-– personnel de l’administration des douanes: Service de sécurité
-sociale du ministère des finances, Praha.
-
-4. Allocations de décès autorités municipales désignées du lieu de résidence (séjour)
-de l’intéressé
-5. Allocations de chômage agence de l’emploi du lieu de résidence (séjour) de
-l’intéressé
-6. Prestations familiales autorités municipales désignées du lieu de résidence
-(séjour) de l’intéressé
-C. Danemark
+B. Danemark
 1. Maladie et maternité
 a)
 
@@ -4036,21 +3890,12 @@ i) En règle générale:
 Amtskommune (administration de l’arrondissement) compétente. A
 København: Borgerrepræsentationen (conseil municipal). A Frederiksberg: Kommunalbestyrelsen (administration communale). Traitements
 hospitaliers à København et à Frederiksberg: Hovedstadens Sygehusfællesskab (Association des établissements hospitaliers de la capitale).
-
-79
-
-0.831.109.268.11
-ii)
-
-b)
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-Aux demandeurs et titulaires de pensions et aux membres de leur famille ayant leur résidence dans un autre État membre, voir les dispositions
-du titre III, chap. 1, sections 4 et 5, du règlement, ainsi que les art. 28 à
-30 du règlement d’application:
+ii) Aux demandeurs et titulaires de pensions et aux membres de leur famille ayant leur résidence dans un autre État membre, voir les dispositions du titre III, chap. 1, sections 4 et 5, du règlement, ainsi que les art.
+28 à 30 du règlement d’application:
 Den Sociale Sikringsstyrelse (administration de la sécurité sociale),
 København.
+
+b)
 
 Prestations en espèces
 Administration de la commune dans laquelle réside le bénéficiaire
@@ -4083,6 +3928,11 @@ les travailleurs salariés (loven om Arbejdsmarkedets tillægspension): Arbejdsm
 c)
 
 pensions octroyées en vertu de la législation relative aux fonctionnaires: Finansministeriet, Økonomistyrelsen, København
+77
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 4. Accidents du travail et maladies professionnelles
 a)
@@ -4111,14 +3961,7 @@ København
 Arbejdsdirektoratet (Direction du travail), København
 7. Prestations familiales (allocations familiales)
 Administration de la commune dans laquelle réside le bénéficiaire
-80
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-D. Allemagne
+C. Allemagne
 La compétence des institutions allemandes est régie par les dispositions de la législation allemande, à moins qu’il n’en soit disposé autrement ci-après
 1. Assurance maladie
 Pour l’application de l’art. 13, par. 2, point e), du règlement:
@@ -4147,6 +3990,13 @@ du règlement: La caisse de maladie du lieu de résidence choisie par l’intér
 c’est une caisse locale de maladie qui est compétente, l’intéressé est affilié à l’AOK
 Rheinland, Regionaldirektion Bonn
 2. Assurance pensions des ouvriers, des employés et des travailleurs des mines
+78
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
 Pour l’admission à l’assurance volontaire, de même que pour statuer sur les demandes de prestations et l’octroi des prestations en vertu des dispositions du règlement:
 a)
 
@@ -4160,19 +4010,7 @@ i) si la dernière cotisation a été versée à l’assurance pension des ouvri
 – si l’intéressé réside aux Pays-Bas ou, étant ressortissant néerlandais, réside sur le territoire d’un Etat non membre: Landesversicherungsanstalt Westfalen, Münster
 – si l’intéressé réside en Belgique ou en Espagne ou, étant ressortissant belge ou espagnol, réside sur le territoire d’un Etat
 non membre: Landesversicherungsanstalt Rheinprovinz, Düsseldorf
-81
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-–
-
-ii)
-
-82
-
-si l’intéressé réside en Italie ou, étant ressortissant italien, réside sur le territoire d’un Etat non membre: Landesversicherungsanstalt Schwaben, Augsburg
+– si l’intéressé réside en Italie ou, étant ressortissant italien, réside sur le territoire d’un Etat non membre: Landesversicherungsanstalt Schwaben, Augsburg
 – si l’intéressé réside en France ou au Luxembourg ou, étant
 ressortissant français ou luxembourgeois, réside sur le territoire d’un Etat non membre: Landesversicherungsanstalt
 Rheinland-Pfalz, Speyer
@@ -4186,7 +4024,15 @@ Freie und Hansestadt Hamburg, Hamburg
 Landesversicherungsanstalt Baden-Württemberg (Office régional d’assurance du Bade-Wurtemberg), Karlsruhe
 – si l’intéressé réside au Portugal ou, étant ressortissant portugais, réside sur le territoire d’un Etat non membre: Landesversicherungsanstalt Unterfranken, Würzburg
 – si l’intéressé réside en Autriche ou, étant ressortissant autrichien, réside sur le territoire d’un Etat non membre: Landesversicherungsanstalt Oberbayern, München
+
+79
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 –
+
 si l’intéressé réside en Suisse ou, étant ressortissant
 suisse, réside sur le territoire d’un Etat non membre:
 Landesversicherungsanstalt Baden-Württemberg (Office régional d’assurance du Bade-Wurtemberg),
@@ -4198,18 +4044,11 @@ luxembourgeois, il réside sur le territoire d’un pays tiers:
 Landesversicherungsanstalt für das Saarland, Saarbrücken
 – à la Bahnversicherungsanstalt, Francfort-sur-le-Main: Bahnversicherungsantalt, Francfort-sur-le-Main
 – à la Seekasse (Rentenversicherung der Arbeiter oder der Angestellten, Hambourg, pour au moins soixante mois: Seekasse, Hambourg
-si la dernière cotisation a été versée à l’assurance pension des employés:
+ii) si la dernière cotisation a été versée à l’assurance pension des employés:
 – si aucune cotisation n’a été versée à la Seekasse, Hamburg,
 ou en dernier lieu à la Bundesbahnversicherungsanstalt,
 Frankfurt am Main: Bundesversicherungsanstalt für Angestellte, Berlin
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 –
-
 si une cotisation a été versée à la Seekasse (Rentenversicherung der Arbeiter oder der Angestellten), Hamburg: Seekasse,
 Hamburg
 –
@@ -4220,6 +4059,8 @@ des mines:
 Bundesknappschaft (Caisse fédérale d’assurance des mineurs),
 Bochum
 b)
+
+80
 
 pour les personnes qui ont été assurées ou considérées comme telles en vertu
 de la législation allemande et de la législation d’un ou de plusieurs autres
@@ -4233,7 +4074,14 @@ Etat membre a été versée à une institution néerlandaise
 d’assurance pension: Landesversicherungsanstalt Westfalen,
 Münster
 – si la dernière cotisation en vertu de la législation d’un autre
-Etat membre a été versée à une institution belge ou espagnole d’assurance pension: Landesversicherungsanstalt
+Etat membre a été versée à une institution belge ou espa-
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
+gnole d’assurance pension: Landesversicherungsanstalt
 Rheinprovinz, Düsseldorf
 – si la dernière cotisation en vertu de la législation d’un autre
 Etat membre a été versée à une institution italienne d’assurance pension: Landesversicherungsanstalt Schwaben, Augsburg
@@ -4246,13 +4094,6 @@ Etat membre a été versée à une institution danoise, finlandaise ou suédoise
 Etat membre a été versée à une institution d’assurance pension irlandaise ou du Royaume-Uni: Landesversicherungsanstalt Freie und Hansestadt, Hamburg
 – si la dernière cotisation en vertu de la législation d’un autre
 Etat membre a été versée à une institution d’assurance pension hellénique:
-
-83
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 Landesversicherungsanstalt Baden-Württemberg (Office régional d’assurance du Bade-Wurtemberg), Karlsruhe
 – si la dernière cotisation en vertu de la législation d’un autre
 Etat membre a été versée à une institution portugaise
@@ -4269,7 +4110,18 @@ Fédérale d’Allemagne en Sarre, ou étant ressortissant allemand,
 réside sur le territoire d’un Etat non membre, et si la dernière cotisation en vertu de la législation allemande a été versée à une institution d’assurance pension en Sarre, si la dernière cotisation versée
 en vertu de la législation d’un autre Etat membre l’a été à une institution d’assurance pension française, italienne ou luxembourgeoise: Landesversicherungsanstalt für das Saarland, Saarbrücken
 Si cependant la dernière cotisation en vertu de la législation allemande a été versée:
-– à la Seekasse, Hamburg, ou si des cotisations au titre d’un
+
+81
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+–
+
+c)
+
+à la Seekasse, Hamburg, ou si des cotisations au titre d’un
 emploi dans la marine allemande ou d’un autre pays ont été
 versées pour au moins soixante mois: Seekasse, Hamburg
 – à la Bahnversicherungsanstalt, Frankfurt am Main: Bahnversicherungsanstalt, Frankfurt am Main
@@ -4285,16 +4137,6 @@ iii) si une cotisation a été versée à l’assurance pension des travailleurs
 des mines:
 Bundesknappschaft (Caisse fédérale d’assurance des mineurs),
 Bochum
-
-84
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-c)
-
-0.831.109.268.11
-
 en cas de changement du pays de résidence après la liquidation de la
 prestation dans les cas cités au point a) i) et au point b) i), l’institution
 compétente change en conséquence
@@ -4304,25 +4146,346 @@ Alterskassen, Kassel
 4. Assurance complémentaire des travailleurs de la sidérurgie: Landesversicherungsanstalt für das Saarland, Saarbrücken
 5. Assurance accidents (accidents du travail et maladies professionnelles): institution chargée de l’assurance accidents dans le cas dont il s’agit
 6. Prestations de chômage et prestations familiales: Bundesanstalt für Arbeit, Nürnberg
-E. Estonie
-1. Maladie et maternité: Eesti Haigekassa (fonds estonien d’assurance maladie),
-Tallinn.
-2. Pensions d’invalidité, de vieillesse et de survie: Sotsiaalkindlustusamet (office
-d’assurance sociale),Tallinn.
-3. Accidents du travail et maladies professionnelles:
+D. Espagne
+1. Tous les régimes, à l’exception du régime des travailleurs de la mer et des régimes des fonctionnaires, des forces armées et de l’administration judiciaire:
 a)
 
-indemnisation payée en application du Code civil: employeurs
+pour toutes les éventualités, à l’exception du chômage: Direcciones provinciales del Instituto Nacional de la Seguridad Social
 
 b)
 
-pensions: Sotsiaalkindlustusamet (office d’assurance sociale), Tallinn.
+pour le chômage: Direcciones Provinciales del Instituto Nacional de Empleo
 
-4. Allocations de décès: Sotsiaalkindlustusamet (office d’assurance sociale), Tallinn.
-5. Chômage: Tööturuamet (office du marché du travail), Tallinn.
-6. Prestations familiales: Sotsiaalkindlustusamet (office d’assurance sociale), Tallinn.
-7. Questions liées au paiement des cotisations de sécurité sociale (taxes sociales):
-Maksuamet (administration fiscale), Tallinn
+2. Régime des travailleurs de la mer: Instituto Social de la Marina, Madrid
+
+82
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
+3. Pour les pensions de vieillesse et d’invalidité dans leur modalité non contributive:
+Instituto Nacional de Servicios Sociales, Madrid
+4. Régime spécial des fonctionnaires
+a)
+
+pour les pensions de vieillesse, de décès (y compris les pensions d’orphelins)
+et d’invalidité: Dirección General de Costes de Personal y Pensiones Públicas – Ministerio de Economía y Hacienda
+
+b)
+
+pour la liquidation des prestations complémentaires pour grands invalides et
+pour enfants handicapés à charge: Mutualidad General de Funcionarios Civiles del Estado, Madrid
+
+5. Régime spécial des forces armées
+a)
+
+Pour les pensions de vieillesse, de décès (y compris les pensions
+d’orphelins) et d’invalidité: Dirección General de Personal, Ministerio de
+Defensa, Madrid
+
+b)
+
+Pour la reconnaissance de la pension d’incapacité de service, de la prestation
+pour grands invalides et de la prestation pour enfants handicapés à charge:
+Instituto Social de las Fuerzas Armadas, Madrid
+
+c)
+
+Pour les prestations familiales: Delegaciones Provinciales del Ministerio de
+Defensa
+
+6. Régime spécial de l’administration judiciaire
+a)
+
+Pour les pensions de vieillesse, de décès (y compris d’orphelin) et
+d’invalidité: Dirección General de Costes de Personal y Pensiones Públicas
+– Ministerio de Economía y Hacienda
+
+b)
+
+Pour la reconnaissance des principales prestations d’invalidité et des prestations pour enfant handicapé à charge: La Mutualidad General Judicial, Madrid
+
+E. France
+1. Pour l’application de l’art. 93 par. 1 et des art. 94 et 95 du règlement d’application:
+A. Travailleurs salariés
+a)
+
+régime général: Caisse nationale de l’assurance maladie, Paris
+
+b)
+
+régime agricole: Caisse centrale de secours mutuels agricoles, Paris
+
+c)
+
+régime minier: Caisse autonome nationale de sécurité sociale dans les mines,
+Paris
+
+d)
+
+régime des marins: Etablissement national des invalides de la marine, Paris
+
+B. Travailleurs non salariés
+a)
+
+régime non agricole: Caisse nationale d’assurance maladie et maternité des
+travailleurs non salariés des professions non agricoles, Saint-Denis
+83
+
+0.831.109.268.11
+b)
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+régime agricole:
+Caisse centrale de secours mutuels agricoles, Paris
+Caisse centrale des mutuelles agricoles
+Fédération française des sociétés d’assurances (Ramex et Gamex)
+Fédération nationale de la mutualité française
+
+2. Pour l’application de l’art. 96 du règlement d’application:
+a)
+
+régime général: Caisse nationale de l’assurance maladie, Paris
+
+b)
+
+régime agricole: Caisse de mutualité sociale agricole
+
+c)
+
+régime minier: Caisse autonome nationale de sécurité sociale dans les mines,
+Paris
+
+d)
+
+régime des marins: Etablissement national des invalides de la marine, Paris
+
+3. Les autres institutions compétentes sont celles définies dans le cadre de la législation française, à savoir:
+I. Métropole
+A. Travailleurs salariés
+a)
+
+84
+
+Régime général:
+i) maladie, maternité, décès (allocation): Caisse primaire d’assurance maladie
+ii) invalidité:
+aa) en règle générale, sauf pour Paris et la région parisienne: Caisse
+primaire d’assurance maladie
+pour Paris et la région parisienne: Caisse régionale d’assurance
+maladie, Paris
+bb) régime particulier prévu par les art. L 365 à L 382 du code de la
+sécurité sociale: Caisse régionale d’assurance maladie, Strasbourg
+iii) vieillesse:
+aa) en règle générale, sauf pour Paris et la région parisienne: Caisse
+régionale d’assurance maladie (branche «vieillesse») pour Paris et
+la région parisienne: Caisse nationale d’assurance vieillesse des
+travailleurs salariés, Paris
+bb) régime particulier prévu par les art. L 365 à L 382 du code de la
+sécurité sociale: Caisse régionale d’assurance vieillesse, Strasbourg, ou Caisse régionale d’assurance maladie, Strasbourg
+iv) accidents du travail:
+aa) incapacité temporaire: Caisse primaire d’assurance maladie
+bb) incapacité permanente:
+– rentes:
+– accidents survenus après le 31 décembre 1946: Caisse primaire d’assurance maladie
+– accidents survenus avant le 1er janvier 1947: employeur ou
+assureur substitué
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
+–
+–
+
+majorations de rentes:
+accidents survenus après le 31 décembre 1946: Caisse primaire d’assurance maladie
+– accidents survenus avant le 1er janvier 1947: Caisse des dépôts et consignations
+v) prestations familiales: Caisse d’allocations familiales
+vi) chômage:
+– pour l’inscription comme demandeur d’emploi: agence locale de
+l’emploi du lieu de résidence de l’intéressé
+– pour la délivrance des formulaires E 301, E 302, E 303: Groupement des Assedic de la région parisienne (Garp), 90 rue Baudin,
+92537 Levallois-Perret
+b)
+
+régime agricole:
+i) maladie, maternité, décès (capital décès), prestations familiales: Caisse
+de mutualité sociale agricole
+ii) assurance invalidité, vieillesse et prestations au conjoint survivant:
+Caisse centrale de secours mutuels agricoles, Paris
+iii) accidents du travail:
+aa) en règle générale: employeur ou assureur substitué, pour les accidents survenus avant le 1er juillet 1973
+Caisse de mutualité sociale agricole, pour les accidents survenus
+après le 30 juin 1973
+bb) pour les majorations de rentes: Caisse des dépôts et consignations,
+Arcueil (94), pour les accidents survenus avant le 1er juillet 1973
+Caisse de mutualité sociale agricole, pour les accidents survenus
+après le 30 juin 1973
+iv) chômage:
+– pour l’inscription comme demandeur d’emploi: agence locale de
+l’emploi du lieu de résidence de l’intéressé
+– pour la délivrance des formulaires E 301, E 302, E 303: Groupement des Assedic de la région parisienne (Garp), 90 rue Baudin,
+92537 Levallois-Perret
+
+c)
+
+régime minier:
+i) maladie, maternité, décès (allocation): Société de secours minière
+ii) invalidité, vieillesse, décès (pensions): Caisse autonome nationale de
+sécurité sociale dans les mines, Paris
+iii) accidents du travail:
+aa) incapacité temporaire: Société de secours minière
+bb) incapacité permanente:
+– rentes:
+– accidents survenus après le 31 décembre 1946: Union régionale des sociétés de secours minières
+– accidents survenus avant le 1er janvier 1947: employeur ou
+assureur substitué
+85
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+–
+–
+
+majorations de rentes:
+accidents survenus après le 31 décembre 1946: Union régionale des sociétés de secours minières
+– accidents survenus avant le 1er janvier 1947: Caisse de dépôts
+et consignations
+iv) prestations familiales: Union régionale des sociétés de secours minières
+v) chômage:
+– pour l’inscription comme demandeur d’emploi: agence locale de
+l’emploi du lieu de résidence de l’intéressé
+– pour la délivrance des formulaires E 301, E 302, E 303: Agence
+nationale pour l’emploi (service spécialisé pour la sécurité sociale
+des travailleurs migrants), 9, rue Sextius Michel, 75015 Paris
+d)
+
+régime des marins:
+i) maladie, maternité, invalidité, accidents du travail, décès (allocation) et
+pensions de survivants d’un invalide ou d’un accidenté du travail: section «Caisse générale de prévoyance des marins» du quartier des affaires maritimes
+ii) vieillesse, décès (pensions): section «Caisse de retraite des marins» du
+quartier des affaires maritimes
+iii) prestations familiales: Caisse nationale d’allocations familiales des marins du commerce ou Caisse nationale d’allocations familiales de la pêche maritime, selon le cas
+iv) chômage:
+– pour l’inscription comme demandeur d’emploi: agence locale de
+l’emploi du lieu de résidence ou du port habituel d’embarquement,
+ou bureau central de la main-d’œuvre maritime
+– pour la délivrance des formulaires E 301, E 302, E 303: Groupement des Assédic de la région parisienne (Garp), 90 rue Baudin,
+92537 Levallois-Perret
+
+e)
+
+régime spécial des fonctionnaires:
+(invalidité, vieillesse, accidents et maladies professionnelles)
+i) fonctionnaires de l’Etat: Service des pensions du ministère chargé du
+budget
+ii) fonctionnaires des collectivités territoriales ou relevant de la fonction
+publique hospitalière: Caisse des dépôts et consignations, Bordeaux
+centre
+
+B. Travailleurs non salariés
+a)
+
+86
+
+Régime non agricole:
+i) maladie, maternité: Caisse mutuelle régionale
+ii) vieillesse:
+aa) régime des artisans: Caisse nationale de l’organisation autonome
+d’assurance vieillesse des travailleurs non salariés des professions
+artisanales (Cancava)
+Caisse de base professionnelle ou interprofessionnelle
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
+bb) régime des industriels et commerçants: Caisse nationale de
+l’organisation autonome d’assurance vieillesse des travailleurs non
+salariés des professions industrielles et commerciales (Organic)
+Caisse de base professionnelle ou interprofessionnelle
+cc) régime des professions libérales: Caisse nationale d’assurance
+vieillesse des professions libérales (CNAVPL), sections professionnelles
+dd) régime des avocats: Caisse nationale des barreaux français
+(CNBF)
+b)
+
+régime agricole:
+i) maladie, maternité, invalidité: organisme assureur habilité auprès duquel le travailleur non salarié agricole est affilié
+ii) vieillesse et prestations au conjoint survivant: Caisse de mutualité sociale agricole
+iii) accidents de la vie privée, accidents du travail et maladies professionnelles: organisme agréé auprès duquel le travailleur non salarié agricole est
+affilié
+pour les départements de la Moselle, du Bas-Rhin, du Haut-Rhin: Caisse
+d’assurance accidents agricoles
+
+II. Départements d’outre-mer
+A. Travailleurs salariés
+(Tous les régimes, à l’exception du régime des marins, et tous les risques, à
+l’exception des prestations familiales):
+i)
+
+en règle générale: Caisse générale de sécurité sociale
+
+ii)
+
+pour les majorations de rente afférentes à des accidents du travail survenus
+dans les départements d’outre-mer avant le 1er janvier 1952: direction départementale de l’enregistrement
+
+iii) pour le régime spécial des fonctionnaires (invalidité, vieillesse, accidents et
+maladies professionnelles):
+aa) fonctionnaires de l’Etat: Service des pensions du ministère chargé du
+budget
+bb) fonctionnaires des collectivités territoriales ou relevant de la fonction
+publique hospitalière: Caisse des dépôts et consignations, Bordeaux
+centre
+B. Travailleurs non salariés
+i)
+
+maladie, maternité: Caisse mutuelle régionale
+
+ii)
+
+vieillesse:
+– régime des artisans: Caisse nationale de l’organisation autonome
+d’assurance vieillesse des travailleurs non salariés des professions artisanales (Cancava)
+87
+
+0.831.109.268.11
+–
+–
+–
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+régime des industriels et commerçants: Caisse interprofessionnelle
+d’assurance vieillesse des industriels et commerçants d’Algérie et
+d’outre-mer (Cavicorg)
+régime des professions libérales: Caisse nationale d’assurance vieillesse
+des professions libérales (CNAVPL), sections professionnelles
+régime des avocats: Caisse nationale des barreaux français (CNBF)
+
+C. Prestations familiales: Caisse d’allocations familiales
+D. Régime des marins
+i)
+
+tous les risques, à l’exception de la vieillesse et des prestations familiales:
+section «Caisse générale de prévoyance des marins» du quartier des affaires
+maritimes
+
+ii)
+
+vieillesse: section «Caisse de retraite des marins» du quartier des affaires
+maritimes
+
+iii) prestations familiales: Caisse d’allocations familiales
 F. Grèce
 1. Maladie et maternité
 a)
@@ -4341,24 +4504,20 @@ d)
 
 régime spécial pour les agents des services publics:
 i) fonctionnaires: Ministère de la santé et de la protection sociale, Athènes
-85
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-ii)
-
-agents des collectivités locales: Caisse de santé pour les employés des
+ii) agents des collectivités locales: Caisse de santé pour les employés des
 municipalités et des communautés, TYDKY, Athènes
 iii) militaires en service actif: Ministère de la défense nationale, Athènes
 iv) militaires en service actif dans la Garde portuaire: Ministère de la marine marchande, Le Pirée
+
 e)
 
 régime spécial pour les étudiants des instituts supérieurs et technologiques:
 Les instituts supérieurs et technologiques (AEI et TEI), au cas par cas
 
 2. Invalidité, vieillesse et décès (pensions)
+
+88
+
 a)
 
 en règle générale: IKA (Institut d’assurances sociales) ou l’organisme assureur auquel le travailleur est ou était affilié, Athènes
@@ -4374,6 +4533,11 @@ régime agricole: Institut national d’assurances agricoles, Athènes
 d)
 
 fonctionnaires pensionnés: Comptabilité générale, Athènes
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
 
 3. Accidents du travail et maladies professionnelles
 a)
@@ -4425,9 +4589,6 @@ fonctionnaires et personnel assimilé: Comptabilité générale, Athènes ou
 l’organisme d’assurance auquel le travailleur est ou a été affilié
 
 6. Chômage
-
-86
-
 a)
 
 en règle générale: Office de l’emploi de la main-d’œuvre, Athènes
@@ -4439,342 +4600,10 @@ régime des marins: Maison des marins, Le Pirée
 c)
 
 régime des travailleurs de la presse régi par: Caisse d’assurance des travailleurs de la presse, Athènes
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 Caisse de pension du personnel de la presse d’Athènes et de Thessalonique,
 Athènes
-G. Espagne
-1. Tous les régimes, à l’exception du régime des travailleurs de la mer et des régimes des fonctionnaires, des forces armées et de l’administration judiciaire:
-a)
 
-pour toutes les éventualités, à l’exception du chômage: Direcciones provinciales del Instituto Nacional de la Seguridad Social
-
-b)
-
-pour le chômage: Direcciones Provinciales del Instituto Nacional de Empleo
-
-2. Régime des travailleurs de la mer: Instituto Social de la Marina, Madrid
-3. Pour les pensions de vieillesse et d’invalidité dans leur modalité non contributive:
-Instituto Nacional de Servicios Sociales, Madrid
-4. Régime spécial des fonctionnaires
-a)
-
-pour les pensions de vieillesse, de décès (y compris les pensions d’orphelins)
-et d’invalidité: Dirección General de Costes de Personal y Pensiones Públicas – Ministerio de Economía y Hacienda
-
-b)
-
-pour la liquidation des prestations complémentaires pour grands invalides et
-pour enfants handicapés à charge: Mutualidad General de Funcionarios Civiles del Estado, Madrid
-
-5. Régime spécial des forces armées
-a)
-
-Pour les pensions de vieillesse, de décès (y compris les pensions
-d’orphelins) et d’invalidité: Dirección General de Personal, Ministerio de
-Defensa, Madrid
-
-b)
-
-Pour la reconnaissance de la pension d’incapacité de service, de la prestation
-pour grands invalides et de la prestation pour enfants handicapés à charge:
-Instituto Social de las Fuerzas Armadas, Madrid
-
-c)
-
-Pour les prestations familiales: Delegaciones Provinciales del Ministerio de
-Defensa
-
-6. Régime spécial de l’administration judiciaire
-a)
-
-Pour les pensions de vieillesse, de décès (y compris d’orphelin) et
-d’invalidité: Dirección General de Costes de Personal y Pensiones Públicas
-– Ministerio de Economía y Hacienda
-
-b)
-
-Pour la reconnaissance des principales prestations d’invalidité et des prestations pour enfant handicapé à charge: La Mutualidad General Judicial, Madrid
-
-87
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-H. France
-1. Pour l’application de l’art. 93 par. 1 et des art. 94 et 95 du règlement d’application:
-A. Travailleurs salariés
-a)
-
-régime général: Caisse nationale de l’assurance maladie, Paris
-
-b)
-
-régime agricole: Caisse centrale de secours mutuels agricoles, Paris
-
-c)
-
-régime minier: Caisse autonome nationale de sécurité sociale dans les mines,
-Paris
-
-d)
-
-régime des marins: Etablissement national des invalides de la marine, Paris
-
-B. Travailleurs non salariés
-a)
-
-régime non agricole: Caisse nationale d’assurance maladie et maternité des
-travailleurs non salariés des professions non agricoles, Saint-Denis
-
-b)
-
-régime agricole:
-Caisse centrale de secours mutuels agricoles, Paris
-Caisse centrale des mutuelles agricoles
-Fédération française des sociétés d’assurances (Ramex et Gamex)
-Fédération nationale de la mutualité française
-
-2. Pour l’application de l’art. 96 du règlement d’application:
-a)
-
-régime général: Caisse nationale de l’assurance maladie, Paris
-
-b)
-
-régime agricole: Caisse de mutualité sociale agricole
-
-c)
-
-régime minier: Caisse autonome nationale de sécurité sociale dans les mines,
-Paris
-
-d)
-
-régime des marins: Etablissement national des invalides de la marine, Paris
-
-3. Les autres institutions compétentes sont celles définies dans le cadre de la législation française, à savoir:
-I. Métropole
-A. Travailleurs salariés
-a)
-
-88
-
-Régime général:
-i) maladie, maternité, décès (allocation): Caisse primaire d’assurance maladie
-ii) invalidité:
-aa) en règle générale, sauf pour Paris et la région parisienne: Caisse
-primaire d’assurance maladie
-pour Paris et la région parisienne: Caisse régionale d’assurance
-maladie, Paris
-bb) régime particulier prévu par les art. L 365 à L 382 du code de la
-sécurité sociale: Caisse régionale d’assurance maladie, Strasbourg
-iii) vieillesse:
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-aa) en règle générale, sauf pour Paris et la région parisienne: Caisse
-régionale d’assurance maladie (branche «vieillesse») pour Paris et
-la région parisienne: Caisse nationale d’assurance vieillesse des
-travailleurs salariés, Paris
-bb) régime particulier prévu par les art. L 365 à L 382 du code de la
-sécurité sociale: Caisse régionale d’assurance vieillesse, Strasbourg, ou Caisse régionale d’assurance maladie, Strasbourg
-iv) accidents du travail:
-aa) incapacité temporaire: Caisse primaire d’assurance maladie
-bb) incapacité permanente:
-– rentes:
-– accidents survenus après le 31 décembre 1946: Caisse primaire d’assurance maladie
-– accidents survenus avant le 1er janvier 1947: employeur ou
-assureur substitué
-– majorations de rentes:
-– accidents survenus après le 31 décembre 1946: Caisse primaire d’assurance maladie
-– accidents survenus avant le 1er janvier 1947: Caisse des dépôts et consignations
-v) prestations familiales: Caisse d’allocations familiales
-vi) chômage:
-– pour l’inscription comme demandeur d’emploi: agence locale de
-l’emploi du lieu de résidence de l’intéressé
-– pour la délivrance des formulaires E 301, E 302, E 303: Groupement des Assedic de la région parisienne (Garp), 90 rue Baudin,
-92537 Levallois-Perret
-b)
-
-régime agricole:
-i) maladie, maternité, décès (capital décès), prestations familiales: Caisse
-de mutualité sociale agricole
-ii) assurance invalidité, vieillesse et prestations au conjoint survivant:
-Caisse centrale de secours mutuels agricoles, Paris
-iii) accidents du travail:
-aa) en règle générale: employeur ou assureur substitué, pour les accidents survenus avant le 1er juillet 1973
-Caisse de mutualité sociale agricole, pour les accidents survenus
-après le 30 juin 1973
-bb) pour les majorations de rentes: Caisse des dépôts et consignations,
-Arcueil (94), pour les accidents survenus avant le 1er juillet 1973
-Caisse de mutualité sociale agricole, pour les accidents survenus
-après le 30 juin 1973
-iv) chômage:
-– pour l’inscription comme demandeur d’emploi: agence locale de
-l’emploi du lieu de résidence de l’intéressé
-
-89
-
-0.831.109.268.11
-–
-
-90
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-pour la délivrance des formulaires E 301, E 302, E 303: Groupement des Assedic de la région parisienne (Garp), 90 rue Baudin,
-92537 Levallois-Perret
-
-c)
-
-régime minier:
-i) maladie, maternité, décès (allocation): Société de secours minière
-ii) invalidité, vieillesse, décès (pensions): Caisse autonome nationale de
-sécurité sociale dans les mines, Paris
-iii) accidents du travail:
-aa) incapacité temporaire: Société de secours minière
-bb) incapacité permanente:
-– rentes:
-– accidents survenus après le 31 décembre 1946: Union régionale des sociétés de secours minières
-– accidents survenus avant le 1er janvier 1947: employeur ou
-assureur substitué
-– majorations de rentes:
-– accidents survenus après le 31 décembre 1946: Union régionale des sociétés de secours minières
-– accidents survenus avant le 1er janvier 1947: Caisse de dépôts
-et consignations
-iv) prestations familiales: Union régionale des sociétés de secours minières
-v) chômage:
-– pour l’inscription comme demandeur d’emploi: agence locale de
-l’emploi du lieu de résidence de l’intéressé
-– pour la délivrance des formulaires E 301, E 302, E 303: Agence
-nationale pour l’emploi (service spécialisé pour la sécurité sociale
-des travailleurs migrants), 9, rue Sextius Michel, 75015 Paris
-
-d)
-
-régime des marins:
-i) maladie, maternité, invalidité, accidents du travail, décès (allocation) et
-pensions de survivants d’un invalide ou d’un accidenté du travail: section «Caisse générale de prévoyance des marins» du quartier des affaires maritimes
-ii) vieillesse, décès (pensions): section «Caisse de retraite des marins» du
-quartier des affaires maritimes
-iii) prestations familiales: Caisse nationale d’allocations familiales des marins du commerce ou Caisse nationale d’allocations familiales de la pêche maritime, selon le cas
-iv) chômage:
-– pour l’inscription comme demandeur d’emploi: agence locale de
-l’emploi du lieu de résidence ou du port habituel d’embarquement,
-ou bureau central de la main-d’œuvre maritime
-– pour la délivrance des formulaires E 301, E 302, E 303: Groupement des Assédic de la région parisienne (Garp), 90 rue Baudin,
-92537 Levallois-Perret
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-e)
-
-0.831.109.268.11
-
-régime spécial des fonctionnaires:
-(invalidité, vieillesse, accidents et maladies professionnelles)
-i) fonctionnaires de l’Etat: Service des pensions du ministère chargé du
-budget
-ii) fonctionnaires des collectivités territoriales ou relevant de la fonction
-publique hospitalière: Caisse des dépôts et consignations, Bordeaux
-centre
-
-B. Travailleurs non salariés
-a)
-
-Régime non agricole:
-i) maladie, maternité: Caisse mutuelle régionale
-ii) vieillesse:
-aa) régime des artisans: Caisse nationale de l’organisation autonome
-d’assurance vieillesse des travailleurs non salariés des professions
-artisanales (Cancava)
-Caisse de base professionnelle ou interprofessionnelle
-bb) régime des industriels et commerçants: Caisse nationale de
-l’organisation autonome d’assurance vieillesse des travailleurs non
-salariés des professions industrielles et commerciales (Organic)
-Caisse de base professionnelle ou interprofessionnelle
-cc) régime des professions libérales: Caisse nationale d’assurance
-vieillesse des professions libérales (CNAVPL), sections professionnelles
-dd) régime des avocats: Caisse nationale des barreaux français
-(CNBF)
-
-b)
-
-régime agricole:
-i) maladie, maternité, invalidité: organisme assureur habilité auprès duquel le travailleur non salarié agricole est affilié
-ii) vieillesse et prestations au conjoint survivant: Caisse de mutualité sociale agricole
-iii) accidents de la vie privée, accidents du travail et maladies professionnelles: organisme agréé auprès duquel le travailleur non salarié agricole est
-affilié
-pour les départements de la Moselle, du Bas-Rhin, du Haut-Rhin: Caisse
-d’assurance accidents agricoles
-
-II. Départements d’outre-mer
-A. Travailleurs salariés
-(Tous les régimes, à l’exception du régime des marins, et tous les risques, à
-l’exception des prestations familiales):
-i)
-
-en règle générale: Caisse générale de sécurité sociale
-
-91
-
-0.831.109.268.11
-ii)
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-pour les majorations de rente afférentes à des accidents du travail survenus
-dans les départements d’outre-mer avant le 1er janvier 1952: direction départementale de l’enregistrement
-
-iii) pour le régime spécial des fonctionnaires (invalidité, vieillesse, accidents et
-maladies professionnelles):
-aa) fonctionnaires de l’Etat: Service des pensions du ministère chargé du
-budget
-bb) fonctionnaires des collectivités territoriales ou relevant de la fonction
-publique hospitalière: Caisse des dépôts et consignations, Bordeaux
-centre
-B. Travailleurs non salariés
-i)
-
-maladie, maternité: Caisse mutuelle régionale
-
-ii)
-
-vieillesse:
-– régime des artisans: Caisse nationale de l’organisation autonome
-d’assurance vieillesse des travailleurs non salariés des professions artisanales (Cancava)
-– régime des industriels et commerçants: Caisse interprofessionnelle
-d’assurance vieillesse des industriels et commerçants d’Algérie et
-d’outre-mer (Cavicorg)
-– régime des professions libérales: Caisse nationale d’assurance vieillesse
-des professions libérales (CNAVPL), sections professionnelles
-– régime des avocats: Caisse nationale des barreaux français (CNBF)
-
-C. Prestations familiales: Caisse d’allocations familiales
-D. Régime des marins
-i)
-
-tous les risques, à l’exception de la vieillesse et des prestations familiales:
-section «Caisse générale de prévoyance des marins» du quartier des affaires
-maritimes
-
-ii)
-
-vieillesse: section «Caisse de retraite des marins» du quartier des affaires
-maritimes
-
-iii) prestations familiales: Caisse d’allocations familiales
-I. Irlande
+G. Irlande
 1. Prestations en nature
 The Eastern Regional Health Authority, Dublin 20
 The Midland Health Board, Tullamore, Co. Offaly
@@ -4784,12 +4613,12 @@ The North Western Health Board, Manorhamilton, Co. Leitrim
 The South Eastern Health Board, Kilkenny
 The Southern Health Board, Cork
 The Western Health Board, Galway
-92
 
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
+89
 
 0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 2. Prestations en espèces
 a)
@@ -4822,7 +4651,7 @@ Autres prestations en espèces:
 Department of Social and Family Affairs (ministère des affaires sociales et
 de la famille)
 
-J. Italie
+H. Italie
 1. Maladie (y compris la tuberculose) et maternité
 A. Travailleurs salariés
 a)
@@ -4853,11 +4682,12 @@ previdenza del settore marittimo)
 
 B. Travailleurs non salariés
 Prestations en nature: Unità sanitaria locale auprès de laquelle l’intéressé est inscrit
-93
+90
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 2. Accidents du travail et maladies professionnelles
 A. Travailleurs salariés
@@ -4903,9 +4733,6 @@ prestations en espèces: Istituto nazionale per l’assicurazione contro gli inf
 
 3. Invalidité, vieillesse et survivants (pensions)
 A. Travailleurs salariés
-
-94
-
 a)
 
 en règle générale: Istituto nazionale della previdenza sociale, sièges provinciaux
@@ -4924,11 +4751,11 @@ d)
 
 pour les journalistes: Istituto nazionale di previdenza per i giornalisti italiani
 «G. Amendola», Roma
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
+91
 
 0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 B. Travailleurs non salariés
 a)
@@ -4946,8 +4773,8 @@ pour les vétérinaires: Ente nazionale di previdenza ed assistenza veterinari
 d)
 
 pour les infirmiers, les auxiliaires de santé et les surveillant(e)s d’enfants:
-Cassa Nazionale di Previdenza ed Assistenza a favore degli infermieri professionali, assistenti sanitari, vigilatrici d’infanzia (IPASVI) [Caisse nationale de prévoyance et d’assistance des infirmiers professionnels, auxiliaires de
-santé et surveillant(e)s d’enfants]
+Cassa Nazionale di Previdenza ed Assistenza a favore degli infermieri professionali, assistenti sanitari, vigilatrici d’infanzia (IPASVI) [Caisse nationale de prévoyance et d’assistance des infirmiers professionnels, auxiliaires
+de santé et surveillant(e)s d’enfants]
 
 e)
 
@@ -4994,6 +4821,9 @@ transport et des agences et médiateurs maritimes)
 
 m) pour les biologistes:
 Ente Nazionale di previdenza ed assistenza a favore dei biologi (Office national de prévoyance et d’assistance des biologistes)
+
+92
+
 n)
 
 pour les agronomes et les experts agricoles:
@@ -5005,11 +4835,11 @@ o)
 pour les agents et représentants de commerce:
 Ente nazionale di assistenza per gli agenti e rappresentanti di commercio
 (Office national d’assistance des agents et représentants de commerce)
-95
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 p)
 
@@ -5048,60 +4878,7 @@ pour les journalistes: Istituto nazionale di previdenza per i giornalisti italia
 
 7. Pensioni per i funzionari pubblici: INPDAP (Istituto nazionale di previdenza per i
 dipendenti delle amministrazioni pubbliche), Roma
-K. Chypre
-1. Prestations en nature: Υπουργείο Υγείας (ministère de la santé), Λευκωσία.
-2. Prestations en espèces: Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο
-Εργασίαςκαι Κοινωνικών Ασφα λίσεων (département de l’assurance sociale, ministère du travail et de l’assurance sociale), Λευκωσία.
-L. Lettonie
-La compétence des institutions est régie par les dispositions de la législation lettonne, sauf indication contraire ci-après.
-1. Pour tous les risques, à l’exception des prestations en espèces pour soins de santé:
-Valsts sociālās apdrošināšanas aģentūra (office national d’assurance sociale), Rīga.
-
-96
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-2. Prestations en espèces pour soins de santé: Valsts obligātās veselības apdrošināšanas aģentūra (office national d’assurance maladie obligatoire), Rīga.
-M. Lituanie
-1. Maladie et maternité:
-a)
-
-maladie:
-i) prestations en nature: Valstybinė ligonių kasa (fonds national
-d’assurance maladie), Vilnius,
-ii) prestations en espèces: Valstybinio socialinio draudimo fondo valdyba
-(Fonds national d’assurance sociale);
-
-b)
-
-Maternité:
-i) prestations en nature: Valstybinė ligonių kasa (fonds national
-d’assurance maladie), Vilnius,
-ii) prestations en espèces: Valstybinio socialinio draudimo fondo valdyba
-(fonds national d’assurance sociale), Vilnius.
-
-2. Invalidité: Valstybinio socialinio draudimo fondo valdyba (fonds national
-d’assurance sociale), Vilnius.
-3. Vieillesse, décès (pensions): Valstybinio socialinio draudimo fondo valdyba
-(fonds national d’assurance sociale), Vilnius.
-4. Accidents du travail, maladies professionnelles:
-a)
-
-prestations en nature: Valstybinė ligonių kasa (fonds national d’assurance
-maladie), Vilnius;
-
-b)
-
-prestations en espèces: Valstybinio socialinio draudimo fondo valdyba
-(fonds national d’assurance sociale), Vilnius.
-
-5. Allocation de décès: Savivaldybių socialinės paramos skyriai (services municipaux d’assistance sociale).
-6. Chômage: Respublikinė darbo birža (bourse nationale du travail), Vilnius.
-7. Prestations familiales: Savivaldybių socialinės paramos skyriai (services municipaux d’assistance sociale)
-N. Luxembourg
+I. Luxembourg
 1. Maladie et maternité
 a)
 
@@ -5113,13 +4890,6 @@ b)
 prestations en espèces: Caisse de maladie compétente
 
 2. Invalidité, vieillesse et décès (pensions)
-
-97
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 a)
 
 pour les ouvriers: Etablissement d’assurance contre la vieillesse et
@@ -5129,6 +4899,12 @@ b)
 
 pour les employés et les travailleurs intellectuels indépendants: Caisse de
 pension des employés privés, Luxembourg
+
+93
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 c)
 
@@ -5158,83 +4934,7 @@ d’assurance contre les accidents, section industrielle, Luxembourg
 5. Prestations familiales: Caisse nationale des prestations familiales, Luxembourg
 6. Allocation de décès
 Pour l’application de l’art. 66 du règlement: Union des caisses de maladie, Luxembourg
-O. Hongrie
-1. Maladie et maternité:
-prestations en nature et en espèces: Országos Egészségbiztosítási Pénztár (fonds
-national d’assurance maladie), Budapest.
-2. Invalidité:
-a)
-
-prestations en nature: Országos Egészségbiztosítási Pénztár (fonds national
-d’assurance maladie), Budapest;
-
-b)
-
-prestations en espèces: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale), Budapest.
-
-3. Vieillesse, décès (pensions):
-
-98
-
-a)
-
-pension de vieillesse – pilier de l’assurance sociale: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale), Budapest;
-
-b)
-
-pension de vieillesse – pilier privé: Pénzügyi Szervezetek Állami Felügyelete (autorité de contrôle financier de l’État), Budapest;
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-c)
-
-pensions de survie: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale), Budapest;
-
-d)
-
-allocation de vieillesse non contributive: Illetékes helyi önkormányzat (instance locale compétente).
-
-4. Accidents du travail, maladies professionnelles:
-a)
-
-prestations en nature: Országos Egészségbiztosítási Pénztár (fonds national
-d’assurance maladie), Budapest;
-
-b)
-
-prestations en espèces – accidents du travail: Országos Egészségbiztosítási
-Pénztár (fonds national d’assurance maladie), Budapest;
-
-c)
-
-autres prestations en espèces: Országos Nyugdíjbiztosítási Főigazgatóság
-(administration centrale de l’assurance pension nationale), Budapest.
-
-5. Chômage prestations en espèces: Foglalkoztatási Hivatal (office de l’emploi),
-Budapest.
-6. Prestations familiales:
-prestations en espèces:
-–
-
-Családi pótlék kifizetőhely, ha ilyen kifizetőhely létezik a munkáltatónál
-(bureau liquidateur des allocations familiales, si un tel bureau existe chez
-l’employeur);
-
-–
-
-Államháztartási Hivatal (bureau des finances publiques);
-
-–
-
-Országos Egészségbiztosítási Pénztár (fonds national d’assurance maladie).
-
-P. Malte
-1. Prestations en espèces: Dipartiment tas-Sigurta’ Socjali (département de la sécurité sociale), Valetta.
-2. Prestations en nature: Diviżjoni tas-Saħħa (division de la santé), Valetta.»;
-Q. Pays-Bas
+J. Pays-Bas
 1. Maladie et maternité
 a)
 
@@ -5246,30 +4946,29 @@ Prestations en espèces:
 Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Institut de gestion des assurances pour les travailleurs salariés, Amsterdam)
 
 2. Invalidité
+
+94
+
 a)
 
 quand l’intéressé a également un droit à prestations en vertu de la seule législation néerlandaise en dehors de l’application du règlement:
-
-99
-
-0.831.109.268.11
-i)
-ii)
+i) pour les salariés:
+Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Institut de
+gestion des assurances pour les travailleurs salariés, Amsterdam)
+ii) pour les travailleurs indépendants:
+Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Institut de
+gestion des assurances pour les travailleurs salariés, Amsterdam)
 
 b)
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-pour les salariés:
-Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Institut de
-gestion des assurances pour les travailleurs salariés, Amsterdam)
-pour les travailleurs indépendants:
-Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Institut de
-gestion des assurances pour les travailleurs salariés, Amsterdam)
 
 dans les autres cas:
 pour les travailleurs salariés et non salariés:
 Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Institut de gestion des assurances pour les travailleurs salariés, Amsterdam)
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
 
 3. Vieillesse et décès (pensions)
 a)
@@ -5311,14 +5010,7 @@ lorsque la prestation est accordée à partir d’une date postérieure au 30 ju
 1967:
 Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Institut de gestion des assurances pour les travailleurs salariés, Amsterdam)
 
-100
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-R. Autriche
+K. Autriche
 La compétence des institutions autrichiennes est régie par les dispositions de la
 législation autrichienne, nonobstant les dispositions ci-dessous:
 1. Assurance maladie
@@ -5330,10 +5022,18 @@ est déterminée comme suit:
 – Gebietskrankenkasse compétente pour le dernier emploi occupé en Autriche, ou
 – Gebietskrankenkasse compétente pour le dernier lieu de résidence en
 Autriche, ou
-– si l’intéressé n’a jamais exercé d’emploi pour lequel une Gebietskrankenkasse est compétente ou n’a jamais résidé en Autriche: la Wiener
-Gebietskrankenkasse, Wien
+
+95
+
+0.831.109.268.11
+–
 
 b)
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+si l’intéressé n’a jamais exercé d’emploi pour lequel une Gebietskrankenkasse est compétente ou n’a jamais résidé en Autriche: la Wiener
+Gebietskrankenkasse, Wien
 
 pour l’application de la section 5 du chap. 1 du titre III du règlement en liaison avec l’art. 95 du règlement d’application relatif au remboursement des
 dépenses occasionnées par le versement de prestations à des personnes titulaires d’une pension ou d’une rente au titre de l’ASVG (loi générale sur les
@@ -5349,8 +5049,9 @@ pour déterminer l’institution responsable du paiement d’une prestation sero
 b)
 
 pour l’application de l’art. 45 par. 6 du règlement, si aucune période de
-contribution n’a été accomplie sous la législation autrichienne, et pour la prise en compte des périodes de service militaire et civil ainsi que des périodes
-d’éducation des enfants si aucune période d’assurance sous la législation autrichienne ne précède ou ne suit: Pensionsversicherungsanstalt der Angestellten, Wien
+contribution n’a été accomplie sous la législation autrichienne, et pour la
+prise en compte des périodes de service militaire et civil ainsi que des périodes d’éducation des enfants si aucune période d’assurance sous la législation
+autrichienne ne précède ou ne suit: Pensionsversicherungsanstalt der Angestellten, Wien
 
 3. Assurance chômage
 a)
@@ -5362,11 +5063,6 @@ b)
 
 pour la délivrance des formulaires no E 301, E 302 et E 303: Regionale Geschäftsstelle des Arbeitsmarktservice compétent pour le lieu d’emploi de
 l’intéressé
-101
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 4. Prestations familiales
 a)
@@ -5378,252 +5074,19 @@ b)
 Karenzgeld (allocation de congé parental): Gebietskrankenkasse compétente
 pour le lieu de résidence ou de séjour de l’intéressé
 
-S. Pologne
-1. Maladie et maternité:
-a)
-
-prestations en nature: kasa chorych (la caisse d’assurance maladie à laquelle
-la personne est affiliée);
-
-b)
-
-prestations en espèces:
-i) les employeurs responsables du paiement des prestations,
-ii) les antennes de Zakład Ubezpieczeń Społecznych (office d’assurance
-sociale – ZUS) ayant compétence territoriale au siège de l’employeur
-de la personne assurée ou de la personne non salariée durant la période
-d’assurance, et les antennes de Zakład Ubezpieczeń Społecznych
-(office d’assurance sociale – ZUS) ayant compétence territoriale au lieu
-de résidence ou de séjour de la personne assurée après l’expiration de
-l’assurance,
-iii) les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur agricole – KRUS) ayant
-compétence territoriale au lieu d’assurance de l’agriculteur.
-
-2. Invalidité, vieillesse et décès (pensions):
-a)
-
-pour les travailleurs salariés et non salariés, à l’exception des agriculteurs
-non salariés: les services de Zakład Ubezpieczeń Społecznych (institut
-d’assurance sociale – ZUS) désignés pour la coopération avec les instances
-compétentes des différents États membres;
-
-b)
-
-pour les agriculteurs non salariés: les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur
-agricole – KRUS) désignés pour la coopération avec les instances compétentes des différents États membres;
-
-c)
-
-pour les militaires de carrière, à l’exception de ceux qui sont entrés en service après le 1er janvier 1999: les services spécialisés du ministère de la
-défense nationale;
-
-d)
-
-pour le personnel de la police, des brigades nationales de pompiers, des services de surveillance des frontières, le personnel de l’Agence de sécurité
-interne, des services de renseignement et des services de sécurité du gouvernement, à l’exception des personnes entrées en service après le 1er janvier
-1999: les services spécialisés du ministère de l’intérieur et de l’administration;
-
-e)
-
-pour le personnel pénitentiaire, à l’exception des personnes entrées en service le 1er janvier 1999 ou après cette date: les services spécialisés du ministère de la justice;
-
-102
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-f)
-
-0.831.109.268.11
-
-pour les juges et les magistrats: les services spécialisés du ministère de la
-justice.
-
-3. Accidents du travail et maladies professionnelles:
-a)
-
-prestations en nature: kasa chorych (la caisse d’assurance maladie à laquelle
-la personne est affiliée);
-
-b)
-
-prestations en espèces:
-i) en cas de maladie:
-– les employeurs responsables du paiement des prestations,
-– les antennes de Zakład Ubezpieczeń Społecznych (office d’assurance sociale – ZUS) ayant compétence territoriale au siège de
-l’employeur de la personne assurée ou de la personne non salariée
-durant la période d’assurance, et les antennes de Zakład Ubezpieczeń Społecznych (office d’assurance sociale – ZUS) ayant compétence territoriale au lieu de résidence ou de séjour de la personne
-assurée après l’expiration de l’assurance,
-– les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur agricole –
-KRUS) ayant compétence territoriale au lieu d’assurance de
-l’agriculteur,
-ii) invalidité ou décès du salarié principal:
-– pour les travailleurs salariés et non salariés (à l’exception des agriculteurs non salariés) et pour les diplômés sans emploi en formation ou en internat: les services organisationnels de Zakład Ubezpieczeń Społecznych (institut d’assurance sociale – ZUS) désignés
-pour la coopération avec les instances compétentes des différents
-États membres,
-– pour les agriculteurs non salariés: les succursales régionales de
-Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance
-sociale dans le secteur agricole – KRUS) désignés pour la coopération avec les instances compétentes des différents États membres;
-– pour les militaires de carrière, à l’exception de ceux qui sont entrés
-en service après le 1er janvier 1999: les services spécialisés du
-ministère de la défense nationale,
-– pour le personnel de la police, des brigades nationales de pompiers, des services de surveillance des frontières, personnel de
-l’Agence de sécurité interne et des services de renseignement, des
-services de sécurité du gouvernement, à l’exception des personnes
-entrées en service après le 1er janvier 1999: les services spécialisés
-du ministère de l’intérieur et de l’administration,
-– pour le personnel pénitentiaire, à l’exception des personnes entrées
-en service après le 1er janvier 1999: les services spécialisés du
-ministère de la justice,
-– pour les juges et les magistrats: les services spécialisés du ministère de la justice.
-
-103
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-4. Allocations funéraires:
-a)
-
-pour les travailleurs salariés (à l’exception des agriculteurs non salariés) et
-pour les sans-emploi bénéficiaires d’une allocation de chômage: les services
-de Zakład Ubezpieczeń Społecznych (institut d’assurance sociale – ZUS)
-ayant compétence territoriale au lieu de résidence;
-
-b)
-
-pour les agriculteurs non salariés: les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur
-agricole – KRUS) ayant compétence territoriale au lieu d’assurance de
-l’agriculteur;
-
-c)
-
-pour les militaires de carrière, à l’exception de ceux qui sont entrés en service après le 1er janvier 1999: les services spécialisés du ministère de la
-défense nationale;
-
-d)
-
-pour le personnel de la police, des brigades nationales de pompiers, des services de surveillance des frontières, de l’Agence de sécurité interne et des
-services de renseignements et des services de sécurité de l’état et des services de sécurité du gouvernement, à l’exception des personnes entrées en service après le 1er janvier 1999: les services spécialisés du ministère de
-l’intérieur et de l’administration;
-
-e)
-
-pour le personnel pénitentiaire, à l’exception des personnes entrées en service après le 1er janvier 1999: les services spécialisés du ministère de la justice;
-
-f)
-
-pour les juges et les magistrats: les services spécialisés du ministère de la
-justice;
-
-g)
-
-pour les retraités:
-– les services de Zakład Ubezpieczeń Społecznych (institut d’assurance
-sociale – ZUS) désignés pour la coopération avec les instances compétentes des différents États membres,
-– les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur agricole – KRUS) désignés pour la coopération avec les instances compétentes des différents
-États membres,
-– les services spécialisés du ministère de la défense nationale (anciens
-militaires de carrière, à l’exclusion de ceux qui sont entrés en service
-après le 1er janvier 1999,
-– les services spécialisés du ministère de l’intérieur et de l’administration
-(ancien personnel de la police, des brigades nationales de pompiers, des
-services de surveillance des frontières, des services de protection de
-l’État, de l’Agence de sécurité interne et des services de renseignements
-et des services de sécurité du gouvernement, à l’exception des personnes entrées en service après le 1er janvier 1999),
-– les services spécialisés du ministère de la justice (ancien personnel
-pénitentiaire, à l’exception des personnes entrées en service après le
-1er janvier 1999),
-
-104
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-–
-h)
-
-0.831.109.268.11
-
-les services spécialisés du ministère de la justice (anciens juges et
-magistrats);
-
-pour les personnes bénéficiaires de prestations et allocations de préretraite:
-wojewódzkie urzędy pracy (bureaux de l’emploi de la voïvodie) ayant compétence territoriale au lieu de résidence ou de séjour.
-
-5. Chômage:
-a)
-
-prestations en nature: kasa chorych (la caisse d’assurance maladie à laquelle
-la personne est affiliée);
-
-b)
-
-prestations en espèces: wojewódzkie urzędy pracy (bureaux de l’emploi de
-la voïvodie) ayant compétence territoriale au lieu de résidence ou de séjour.
-
-6. Prestations familiales:
-a)
-
-pour les travailleurs salariés et non salariés (à l’exception des agriculteurs
-non salariés):
-– les employeurs responsables du paiement des prestations,
-– les antennes de Zakład Ubezpieczeń Społecznych (office d’assurance
-sociale – ZUS) ayant compétence territoriale au siège de l’employeur
-de la personne assurée ou de la personne non salariée;
-
-b)
-
-pour les agriculteurs non salariés: les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur
-agricole – KRUS) ayant compétence territoriale au lieu d’assurance de
-l’agriculteur;
-
-c)
-
-pour les retraités:
-– les services de Zakład Ubezpieczeń Społecznych (institut d’assurance
-sociale – ZUS) désignés pour la coopération avec les instances compétentes des différents États membres,
-– les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur agricole – KRUS) désignées pour la coopération avec les instances compétentes des différents
-États membres,
-– les services spécialisés du ministère de la défense nationale (anciens
-militaires de carrière, à l’exclusion de ceux qui sont entrés en service
-après le 1er janvier 1999,
-– les services spécialisés du ministère de l’intérieur et de l’administration
-(ancien personnel de la police, des brigades nationales de pompiers, des
-services de surveillance des frontières, des services de protection de
-l’État, de l’Agence de sécurité interne et des services de renseignements
-et des services de sécurité du gouvernement, à l’exception des personnes entrées en service après le 1er janvier 1999),
-– les services spécialisés du ministère de la justice (ancien personnel
-pénitentiaire, à l’exception des personnes entrées en service le 1er janvier 1999 ou après cette date),
-105
-
-0.831.109.268.11
-–
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-les services spécialisés du ministère de la justice (anciens juges et
-magistrats);
-
-d)
-
-pour les personnes sans emploi: wojewódzkie urzędy pracy (bureaux de
-l’emploi de la voïvodie) ayant compétence territoriale au lieu de résidence
-ou de séjour;
-
-e)
-
-pour les autres catégories de personnes:
-– ośrodki pomocy spolecznej (centres d’assistance sociale) dans la commune de résidence,
-– powiatowe centra pomocy rodzinie (centres régionaux d’assistance
-familiale) ayant compétence territoriale au lieu de résidence
-
-T. Portugal
+L. Portugal
 A. en général:
 I. Continent:
 1. Maladie, maternité et prestations familiales: Instituto de Solidariedade e Segurança Social: Centro Distrital de Solidariedade e Segurança Social auquel l’intéressé est
 affilié
+
+96
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
 2. Invalidité, vieillesse et décès: Instituto de Solidariedade e Segurança Social:
 Centro Nacional de Pensões, Lisboa, et Centro Distrital de Solidariedade e Segurança Social auquel l’intéressé est affilié
 3. Accidents du travail et maladies professionnelles: Centro Nacional de Protecção
@@ -5649,17 +5112,10 @@ II. Région autonome de Madère
 Madeira, Funchal
 2. a)
 
-106
-
 Invalidité, vieillesse et décès: Centro de Segurança Social da Madeira,
 Funchal
 
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
 b)
-
-0.831.109.268.11
 
 Invalidité, vieillesse et décès du régime spécial de sécurité sociale des travailleurs agricoles: Centro de Segurança Social da Madeira, Funchal
 
@@ -5680,6 +5136,13 @@ paiement): Centro de Segurança Social da Madeira, Funchal
 
 5. Prestations du régime de sécurité sociale non contributif: Centro de Segurança
 Social da Madeira, Funchal
+
+97
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 III. Région autonome des Açores
 1. Maladie, maternité et prestations familiales: Instituto de Gestão de Regimes de
 Segurança Social: Centro de Prestações Pecuniárias auquel l’intéressé est affilié
@@ -5711,13 +5174,6 @@ paiement): Centro de Prestações Pecuniárias auquel l’intéressé est affili
 5. Prestations du régime de sécurité sociale non contributif: Instituto de Gestão de
 Regimes de Segurança Social: Centro de Prestações Pecuniárias du lieu de résidence
 de l’intéressé
-
-107
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 B. concernant le régime des fonctionnaires
 1. Maladie et maternité:
 –
@@ -5737,6 +5193,14 @@ ou
 Caixa Geral de Aposentações para titulares de pensão (pour les titulaires de pension), Lisbonne
 3. Invalidité et vieillesse: Caixa Geral de Aposentações, Lisbonne
 4. Décès:
+
+98
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
 –
 
 pension de survivant: Caixa Geral de Aposentações, Lisbonne
@@ -5755,284 +5219,7 @@ ou service qui, au sein de chaque organisme, exerce les fonctions de gestion et
 d’administration des ressources humaines
 ou
 Caixa Geral de Aposentações, Lisbonne
-U. Slovénie
-1. Prestations en espèces:
-a)
-
-maladie et décès: Zavod za zdravstveno zavarovanje Slovenije (institut slovène d’assurance maladie);
-
-b)
-
-vieillesse, invalidité et décès: Zavod za pokojninsko in invalidsko zavarovanje Slovenije (institut slovène d’assurance pension et invalidité);
-
-c)
-
-chômage: Zavod Republike Slovenije za zaposlovanje (office slovène de
-l’emploi);
-
-d)
-
-prestations familiales et de maternité: Ministrstvo za delo, družino in
-socialne zadeve (ministre du travail, de la famille et des affaires sociales).
-
-108
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-2. Prestations en nature
-Maladie et maternité: Zavod za zdravstveno zavarovanje Slovenije (institut
-slovène d’assurance maladie).
-V. Slovaquie
-1. Maladie et maternité:
-A. Prestations en espèces:
-a)
-
-en général: Sociálna poist’ovňa (bureau d’assurance sociale), Bratislava;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-
-c)
-
-pour les militaires de carrière des troupes du ministère de l’intérieur de la
-République slovaque: Rozpočtové organizácie vojsk ministerstva vnútra v
-rámci Ministerstva vnútra Slovenskej republiky (organisations budgétaire
-des troupes du ministère de l’intérieur dans le cadre du ministère de
-l’intérieur de la République slovaque);
-
-d)
-
-pour le personnel de la police: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky (organisations budgétaires et contributives de la police dans le cadre du ministère de
-l’intérieur de la République slovaque);
-
-e)
-
-pour le personnel de la police des chemins de fer: Generálne riaditeľstvo
-Železničnej polície (direction générale de la police des chemins de fer), Bratislava;
-
-f)
-
-pour le personnel du service slovaque de renseignement: Slovenská informačná služba (service slovaque de renseignement), Bratislava;
-
-g)
-
-pour les membres de la police des tribunaux et le personnel pénitentiaire:
-Generálne riaditeľstvo Zboru väzenskej a justičnej stráže (direction générale
-de la police des tribunaux et du personnel pénitentiaire), Bratislava;
-
-h)
-
-pour le personnel des douanes: Colné riaditeľstvo Slovenskej republiky
-(direction de la douane de la République slovaque), Bratislava.
-
-B. Prestations en nature: institutions d’assurance maladie.
-2. Invalidité:
-a)
-
-en général: Sociálna poist’ovňa (bureau d’assurance sociale), Bratislava;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-
-c)
-
-pour le personnel de la police et pour les militaires de carrière des troupes du
-ministère de l’intérieur de la République slovaque: Ministerstvo vnútra Slovenskej republiky (ministère de l’intérieur de la République slovaque), Bratislava;
-109
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-d)
-
-pour le personnel de la police des chemins de fer: Generálne riaditeľstvo
-Železničnej polície (direction générale de la police des chemins de fer), Bratislava;
-
-e)
-
-pour le personnel du service slovaque de renseignement: Slovenská informačná služba (service slovaque de renseignement), Bratislava;
-
-f)
-
-pour les membres de la police des tribunaux et le personnel pénitentiaire:
-Generálne riaditeľstvo Zboru väzenskej a justičnej stráže (direction générale
-de la police des tribunaux et du personnel pénitentiaire), Bratislava;
-
-g)
-
-pour le personnel des douanes: Colné riaditeľstvo Slovenskej republiky
-(direction des douanes de la République slovaque), Bratislava.
-
-3. Allocations de vieillesse:
-a)
-
-en général: Sociálna poist’ovňa (bureau d’assurance sociale), Bratislava;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-
-c)
-
-pour le personnel de la police et pour les militaires de carrière des troupes du
-ministère de l’intérieur de la République slovaque: Ministerstvo vnútra Slovenskej republiky (ministère de l’intérieur de la République slovaque), Bratislava;
-
-d)
-
-pour le personnel de la police des chemins de fer: Generálne riaditeľstvo
-Železničnej polície (direction générale de la police des chemins de fer), Bratislava;
-
-e)
-
-pour le personnel du service slovaque de renseignement: Slovenská informačná služba (service slovaque de renseignement), Bratislava;
-
-f)
-
-pour les membres de la police des tribunaux et le personnel pénitentiaire:
-Generálne riaditeľstvo Zboru väzenskej a justičnej stráže (direction générale
-de la police des tribunaux et du personnel pénitentiaire), Bratislava;
-
-g)
-
-pour le personnel des douanes: Colné riaditeľstvo Slovenskej republiky
-(direction des douanes de la République slovaque), Bratislava.
-
-4. Allocations de survie:
-a)
-
-en général: Sociálna poist’ovňa (bureau d’assurance sociale), Bratislava;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-
-c)
-
-pour les militaires de carrière des troupes du ministère de l’intérieur de la
-République slovaque: Rozpočtové organizácie vojsk ministerstva vnútra v
-rámci Ministerstva vnútra Slovenskej republiky (organisations budgétaire
-des troupes du ministère de l’intérieur dans le cadre du ministère de
-l’intérieur de la République slovaque);
-
-110
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-d)
-
-pour le personnel de la police des chemins de fer: Generálne riaditeľstvo
-Železničnej polície (direction générale de la police des chemins de fer), Bratislava;
-
-e)
-
-pour le personnel du service slovaque de renseignement: Slovenská informačná služba (service slovaque de renseignement), Bratislava;
-
-f)
-
-pour les membres de la police des tribunaux et le personnel pénitentiaire:
-Generálne riaditeľstvo Zboru väzenskej a justičnej stráže (direction générale
-de la police des tribunaux et du personnel pénitentiaire), Bratislava;
-
-g)
-
-pour le personnel des douanes: Colné riaditeľstvo Slovenskej republiky
-(direction des douanes de la République slovaque), Bratislava.
-
-5. Accidents du travail et maladies professionnelles:
-A. Prestations es espèces:
-a)
-
-en général: Sociálna poisťovňa (bureau d’assurance sociale), Bratislava;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-
-c)
-
-pour les militaires de carrière des troupes du ministère de l’intérieur de la
-République slovaque: Rozpočtové organizácie vojsk ministerstva vnútra v
-rámci Ministerstva vnútra Slovenskej republiky (organisations budgétaire
-des troupes du ministère de l’intérieur dans le cadre du ministère de
-l’intérieur de la République slovaque);
-
-d)
-
-pour le personnel de la police: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky (organisations budgétaires et contributives de la police dans le cadre du ministère de
-l’intérieur de la République slovaque);
-
-e)
-
-pour le personnel de la police des chemins de fer: Generálne riaditeľstvo
-Železničnej polície (direction générale de la police des chemins de fer), Bratislava;
-
-f)
-
-pour le personnel du service slovaque de renseignement: Slovenská informačná služba (service slovaque de renseignement), Bratislava;
-
-g)
-
-pour les membres de la police des tribunaux et le personnel pénitentiaire:
-Generálne riaditeľstvo Zboru väzenskej a justičnej stráže (direction générale
-de la police des tribunaux et du personnel pénitentiaire), Bratislava.
-
-B. Prestations en nature: institutions d’assurance maladie.
-6. Décès:
-a)
-
-allocation de décès en général: bureaux régionaux;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-111
-
-0.831.109.268.11
-c)
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-pour le personnel de la police et les militaires de carrière des troupes du
-ministère de l’intérieur de la République slovaque: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej
-republiky (organisations budgétaires et contributives dans le cadre du ministère de l’intérieur de la République slovaque).
-
-7. Chômage: Národný úrad práce (office national de l’emploi), Bratislava.
-8. Prestations familiales:
-a)
-
-pour les salariés: les employeurs;
-
-b)
-
-pour les personnes non salariées et retraitées: Sociálna poisťovňa (bureau
-d’assurance sociale), Bratislava;
-
-c)
-
-pour les autres personnes: les succursales régionales
-
-W. Finlande
+M. Finlande
 1. Maladie et maternité
 a)
 
@@ -6065,15 +5252,13 @@ et servant les pensions
 3. Accidents du travail, maladies professionnelles: l’institution d’assurance responsable de l’assurance accidents de la personne concernée
 4. Allocations de décès: l’institution chargée de verser les prestations en cas
 d’assurance accidents
-
-112
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
+5. Chômage
+99
 
 0.831.109.268.11
 
-5. Chômage
+Assurance-vieillesse et survivants, assurance-invalidité
+
 a)
 
 Régime de base: Kansaneläkelaitos/Folkpensionsanstalten, Helsinki et Ahvenanmaan maakunnan työvoimatoimikunta/Arbetskraftskommissionen i
@@ -6085,7 +5270,7 @@ Régime complémentaire: caisse de chômage compétente
 
 6. Prestations familiales: Kansaneläkelaitos/Folkpensionsanstalten, Helsinki
 7. Prestations spéciales à caractère non contributif: Kansaneläkelaitos / Folkpensionsanstalten, Helsinki
-X. Suède
+N. Suède
 1. Pour toutes les éventualités à l’exception des prestations de chômage
 a)
 
@@ -6109,7 +5294,7 @@ intéressés, à l’exception des marins, ne résident pas en Suède:
 – Stockholms läns allmänna försäkringskassa utlandsavdelningen
 
 2. Pour les prestations de chômage: Arbetsmarknadsstyrelsen
-Y. Royaume-Uni
+O. Royaume-Uni
 1. Prestations en nature
 –
 
@@ -6135,19 +5320,20 @@ Irlande du Nord: Department for Social Development (ministère du développement
 Gibraltar: Principal Secretary, Social Affairs (premier secrétaire aux affaires
 sociales), Gibraltar
 
-113
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 3. Prestations familiales
 –
 
+100
+
 Grande-Bretagne:
 Inland Revenue (administration fiscale), Child Benefit Office (bureau des allocations familiales), Newcastle upon Tyne
-Inland Revenue (administration fiscale), Tax Credit Office (bureau des crédits d’impôt), Preston
 
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
+Inland Revenue (administration fiscale), Tax Credit Office (bureau des crédits d’impôt), Preston
 –
 
 Irlande du Nord:
@@ -6200,19 +5386,17 @@ b)
 Travailleurs non salariés: Assureur contre les accidents auprès duquel
 l’intéressé est volontairement assuré
 
-114
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 5. Chômage
 a)
 
 En cas de chômage complet: Caisse d’assurance-chômage choisie par le travailleur
 
+101
+
+0.831.109.268.11
 b)
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 En cas de chômage partiel: Caisse d’assurance-chômage choisie par l’employeur
 
@@ -6231,11 +5415,12 @@ Régimes cantonaux:
 i) Travailleurs salariés: Caisse de compensation familiale à laquelle est affilié l’employeur, ou l’employeur
 ii) Travailleurs non salariés: L’institution désignée par le canton.
 
-115
+102
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Annexe 315
 
@@ -6271,6 +5456,8 @@ Bruxelles, conjointement avec les organismes assureurs
 pour l’application de l’art. 105 du règlement d’application: Institut national
 d’assurance maladie-invalidité, Bruxelles
 
+15
+
 b)
 
 invalidité spéciale des ouvriers mineurs: Fonds national de retraite des ouvriers mineurs, Bruxelles
@@ -6283,25 +5470,19 @@ d)
 
 invalidité des personnes assujetties au régime de la sécurité sociale d’outremer: Office de sécurité sociale d’outre-mer, Bruxelles
 
-15
-
-116
-
-Mise à jour selon le prot. du 26 oct. 2004 relatif à l’extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE (RO 2009 621) et la
-D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur pour la Suisse
-depuis le 6 juillet 2006 (RO 2008 4273).
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 e)
 
 invalidité des anciens employés du Congo belge et du Ruanda-Urundi: Office de sécurité sociale d’outre-mer, Bruxelles
 
+Mise à jour selon la D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur
+pour la Suisse depuis le 6 juillet 2006 (RO 2008 4273).
+
+103
+
+0.831.109.268.11
 f)
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 invalidité des personnes soumises à un régime spécial de fonctionnaire: Administration des pensions du ministère des finances ou le service qui gère le
 régime spécial de pension
@@ -6364,15 +5545,17 @@ b)
 
 travailleurs non salariés: Institut national d’assurances sociales pour travailleurs indépendants, Bruxelles
 
-117
-
-0.831.109.268.11
 c)
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 anciens employés du Congo belge et du Ruanda-Urundi: Office de sécurité
 sociale d’outre-mer, Bruxelles
+
+104
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
 
 II. Institutions du lieu de séjour
 1. Maladie, maternité: Institut national d’assurance maladie-invalidité, Bruxelles,
@@ -6383,35 +5566,7 @@ par l’intermédiaire des organismes assureurs
 Office de sécurité sociale d’outre-mer, Bruxelles
 3. Maladies professionnelles: Fonds des maladies professionnelles, Bruxelles
 Office de sécurité sociale d’outre-mer, Bruxelles
-B. République Tchèque
-1. Prestations en nature: la société d’assurance maladie (au choix).
-2. Prestations en espèces:
-a)
-
-maladie et maternité: Česká správa sociálního zabezpečení (administration
-tchèque de la sécurité sociale) Praha et ses unités régionales;
-
-b)
-
-invalidité, vieillesse et décès (pensions): Česká správa sociálního zabezpečení (administration tchèque de la sécurité sociale) Praha et ses unités
-régionales;
-
-c)
-
-accidents du travail et maladies professionnelles: Česká správa sociálního
-zabezpečení (administration tchèque de la sécurité sociale) Praha et ses unités régionales;
-
-d)
-
-chômage: office de l’emploi du lieu de résidence (séjour) de la personne
-concernée;
-
-e)
-
-prestations familiales et autres: autorités municipales désignées du lieu de
-résidence (séjour) de la personne concernée
-
-C. Danemark
+B. Danemark
 I. Institutions du lieu de résidence
 a)
 
@@ -6428,17 +5583,7 @@ c)
 
 Vieillesse et décès (pensions)
 i) pensions octroyées en vertu de la législation relative aux pensions sociales: Den Sociale Sikringsstyrelse, København
-
-118
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-ii)
-
-0.831.109.268.11
-
-pensions octroyées en vertu de la loi sur les pensions complémentaires
+ii) pensions octroyées en vertu de la loi sur les pensions complémentaires
 pour les travailleurs salariés (loven om Arbejdsmarkedetstillægspension): Arbejdsmarkedets Tillægspension, Hillerød
 
 d)
@@ -6462,8 +5607,17 @@ Maladie et maternité
 i) pour l’application des art. 19bis, 20, 21 et 31 du règlement d’application:
 Amtskommune (administration de l’arrondissement) compétente. À
 København: Borgerrepræsentationen (conseil municipal). À Frederiksberg: Kommunalbestyrelsen (administration communale). Traitements
+
+105
+
+0.831.109.268.11
+
+ii)
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 hospitaliers à København et à Frederiksberg: Hovedstadens Sygehusfællesskab (Association des établissements hospitaliers de la capitale)
-ii) pour l’application de l’art. 24 du règlement d’application:
+pour l’application de l’art. 24 du règlement d’application:
 Administration de la commune dans laquelle réside le bénéficiaire
 
 b)
@@ -6480,22 +5634,17 @@ i) pour l’application du titre IV, chap. 6, à l’exclusion de l’art. 83, d
 ii) pour l’application de l’art. 83 du règlement d’application: Bureau local
 de placement
 
-D. Allemagne
+C. Allemagne
 1. Assurance maladie
 Dans tous les cas: La caisse de maladie du lieu de résidence ou de séjour choisie par
 l’intéressé
-
-119
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 2. Assurance contre les accidents
 Dans tous les cas: La Hauptverband der gewerblichen Berufsgenossenschaften,
 St. Augustin
 3. Assurance pension
 a)
+
+106
 
 Assurance pension des ouvriers
 i) relations avec la Belgique et l’Espagne: Landesversicherungsanstalt
@@ -6512,13 +5661,18 @@ Freie und Hansestadt Hamburg, Hamburg
 viii) relations avec la Grèce:
 Landesversicherungsanstalt Baden-Württemberg (Office régional
 d’assurance du Bade-Wurtemberg), Karlsruhe
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
 ix) relations avec le Portugal: Landesversicherungsanstalt Unterfranken,
 Würzburg
 x) relations avec l’Autriche: Landesversicherungsanstalt Oberbayern,
 München
 Relations avec la Suisse: Landesversicherungsanstalt Baden-Württemberg
 (Office régional d’assurance du Bade-Wurtemberg), Karlsruhe
-
 b)
 
 Assurance pension des employés: Bundesversicherungsanstalt für Angestellte, Berlin
@@ -6531,22 +5685,7 @@ Assurance pension des travailleurs des mines: Bundesknappschaft, Bochum
 Alterskassen, Kassel
 5. Prestations de chômage et prestations familiales: Office de l’emploi compétent
 pour le lieu de résidence ou de séjour de l’intéressé
-E. Estonie
-1. Maladie et maternité: Eesti Haigekassa (fonds estonien d’assurance maladie);
-2. Pensions d’invalidité, de vieillesse et de survie, allocations de décès et prestations
-familiales: Sotsiaalkindlustusamet (office d’assurance sociale);
-120
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-3. Chômage: l’agence locale de l’emploi
-F. Grèce
-1. Chômage, allocations familiales: Office de l’emploi de la main-d’œuvre, Athènes
-2. Autres prestations: IKA (Institut d’assurances sociales), Athènes
-G. Espagne
+D. Espagne
 1. Prestations en nature
 a)
 
@@ -6572,7 +5711,7 @@ c)
 chômage, sauf pour les travailleurs de la mer: Direcciones Provinciales del
 Instituto Nacional de Empleo
 
-H. France
+E. France
 1. Métropole
 A. Travailleurs salariés
 1. Risques autres que le chômage et les prestations familiales:
@@ -6586,6 +5725,11 @@ b)
 pour l’application conjointe de l’art. 19, par. 1 et 2, et de l’art. 35, par. 1, du
 règlement, en ce qui concerne les prestations en nature de l’assurance maladie, maternité, invalidité, décès (allocations) du régime minier: Société de
 secours minière du lieu de résidence de l’intéressé
+107
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 c)
 
@@ -6598,14 +5742,9 @@ maladie, Paris
 bb) régime particulier prévu par les art. L 365 à L 382 du code de la
 sécurité sociale: Caisse régionale d’assurance maladie, Strasbourg
 ii) régime agricole: Caisse de mutualité sociale agricole
-121
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 iii) régime minier: Caisse autonome nationale de sécurité sociale dans les
 mines, Paris
+
 d)
 
 pour l’application de l’art. 36 du règlement d’application en ce qui concerne
@@ -6645,9 +5784,16 @@ mairie du lieu de résidence des membres de la famille
 
 b)
 
+108
+
 pour l’application de l’art. 83, par. 1 et 2, et de l’art. 97 du règlement
 d’application: Association pour l’emploi dans l’industrie et le commerce
 (ASSEDIC) du lieu de résidence de l’intéressé
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
 
 c)
 
@@ -6660,13 +5806,6 @@ d’œuvre du lieu d’emploi de l’intéressé
 d)
 
 pour l’application de l’art. 89 du règlement d’application: direction départementale du travail et de la main d’œuvre
-
-122
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
 
 B. Travailleurs non salariés
 1. Maladie et maternité: Caisse primaire d’assurance maladie du lieu de résidence
@@ -6717,6 +5856,12 @@ D. Prestations familiales: Caisse d’allocations familiales du lieu de résiden
 l’intéressé
 II. Départements d’outre-mer
 A. Travailleurs salariés
+109
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 Risques autres que les prestations familiales:
 en règle générale: Caisse générale de sécurité sociale
 B. Travailleurs non salariés
@@ -6725,12 +5870,7 @@ a)
 maladie et maternité: Caisse générale de sécurité sociale du lieu de résidence
 ou de séjour
 
-123
-
-0.831.109.268.11
 b)
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 vieillesse:
 – régime des artisans: Caisse nationale de l’organisation autonome
@@ -6754,7 +5894,10 @@ des affaires maritimes
 
 D. Prestations familiales: Caisse d’allocations familiales du lieu de résidence de
 l’intéressé
-I. Irlande
+F. Grèce
+1. Chômage, allocations familiales: Office de l’emploi de la main-d’œuvre, Athènes
+2. Autres prestations: IKA (Institut d’assurances sociales), Athènes
+G. Irlande
 1. Prestations en nature:
 The Eastern Regional Health Authority, Dublin 20
 The Midland Health Board, Tullamore, Co. Offaly
@@ -6767,9 +5910,14 @@ The Western Health Board, Galway
 2. Prestations en espèces
 a)
 
+110
+
 Prestations de chômage:
 Department of Social and Family Affairs
 (ministère des affaires sociales et de la famille)
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
 
 b)
 
@@ -6789,20 +5937,15 @@ Prestations d’invalidité et allocations de maternité:
 Department of Social and Family Affairs
 (ministère des affaires sociales et de la famille)
 
-124
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
 e)
-
-0.831.109.268.11
 
 Autres prestations en espèces:
 Department of Social and Family Affairs
 (ministère des affaires sociales et de la famille)
 
-J. Italie
+0.831.109.268.11
+
+H. Italie
 1. Maladie (y compris la tuberculose) et maternité
 A. Travailleurs salariés
 a)
@@ -6840,6 +5983,11 @@ B. Travailleurs non salariés (uniquement pour les radiologues)
 a)
 
 prestations en nature: Unità sanitaria locale
+111
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 b)
 
@@ -6850,12 +5998,6 @@ sul lavoro, sièges provinciaux
 c)
 
 prestations en espèces: Istituto nazionale per l’assicurazione contro gli infortuni sul lavoro, sièges provinciaux
-
-125
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 3. Invalidité, vieillesse et survivants (pensions)
 A. Travailleurs salariés
@@ -6933,16 +6075,15 @@ pour les agents en douane: Fondo di previdenza a favore degli spedizionieri
 doganali
 
 4. Allocations de décès: Istituto nazionale della previdenza sociale, sièges provinciaux
-Istituto nazionale per l’assicurazione contro gli infortuni sul lavoro, sièges provinciaux
-Cassa marittima (Caisse maritime compétente selon le territoire)
-
-126
+112
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
+Istituto nazionale per l’assicurazione contro gli infortuni sul lavoro, sièges provinciaux
+Cassa marittima (Caisse maritime compétente selon le territoire)
 5. Chômage (travailleurs salariés)
 a)
 
@@ -6963,58 +6104,7 @@ b)
 pour les journalistes: Istituto nazionale di previdenza per i giornalisti italiani
 «G. Amendola», Roma
 
-K. Chypre
-1. Prestations en nature: Υπουργείο Υγείας, (ministère de la santé), Λευκωσία.
-2. Prestations en espèces: Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο
-Εργασίαςκαι Κοινωνικών Ασφα- λίσεων (département de l’assurance sociale, ministère du travail et de la sécurité sociale), Λευκωσία.
-L. Lettonie
-1. Pour tous les risques, à l’exception des prestations en nature pour soins de santé:
-Valsts sociālās apdrošināšanas aģentūra (office national d’assurance sociale), Rīga.
-2. Prestations en nature pour soins de santé: Valsts obligātās veselības apdrošināšanas aģentūra (office national d’assurance maladie obligatoire), Rīga.
-M. Lituanie
-1. Maladie et maternité:
-a)
-
-maladie:
-i) prestations en nature: Teritorinės ligonių kasos (caisses départementales
-d’assurance maladie),
-ii) prestations en espèces: Valstybinio socialinio draudimo fondo valdyba
-(Fonds national d’assurance sociale);
-
-b)
-
-maternité:
-i) prestations en nature: Teritorinės ligonių kasos (caisses départementales
-d’assurance maladie),
-ii) prestations es espèces: Valstybinio socialinio draudimo fondo valdyba
-(fonds national d’assurance sociale), Vilnius.
-
-2. Invalidité: Valstybinio socialinio draudimo fondo valdyba (fonds national
-d’assurance sociale), Vilnius.
-
-127
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-3. Vieillesses, décès (pensions): Valstybinio socialinio draudimo fondo valdyba
-(fonds national d’assurance sociale), Vilnius.
-4. Accidents du travail et maladies professionnelles:
-a)
-
-prestations en nature: Teritorinės ligonių kasos (caisses départementales
-d’assurance maladie);
-
-b)
-
-prestations en espèces: Valstybinio socialinio draudimo fondo valdyba
-(fonds national d’assurance sociale), Vilnius.
-
-5. Allocation de décès: Savivaldybių socialinės paramos skyriai (services municipaux d’assistance sociale).
-6. Chômage: Respublikinė darbo birža (bourse nationale du travail), Vilnius.
-7. Prestations familiales: Savivaldybių socialinės paramos skyriai (services municipaux d’assistance sociale)
-N. Luxembourg
+I. Luxembourg
 1. Maladie et maternité
 a)
 
@@ -7053,178 +6143,26 @@ pour les régimes spéciaux du secteur public: Autorité compétente en matière
 de pensions
 
 3. Accidents du travail et maladies professionnelles
-a)
 
-128
+113
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+a)
 
 pour les travailleurs salariés et non salariés exerçant une activité professionnelle agricole ou forestière: Association d’assurance contre les accidents,
 section agricole et forestière, Luxembourg
 
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
 b)
-
-0.831.109.268.11
 
 dans tous les autres cas d’assurance obligatoire ou facultative: Association
 d’assurance contre les accidents, section industrielle, Luxembourg
 
 4. Chômage: Administration de l’emploi, Luxembourg
 5. Prestations familiales: Caisse nationale des prestations familiales, Luxembourg
-O. Hongrie
-I. Institutions uu lieu de résidence
-1. Maladie et maternité:
-Prestations en nature et prestations en espèces: Országos Egészségbiztosítási Pénztár
-megyei pénztára (bureau de comté du fonds national d’assurance maladie).
-2. Invalidité:
-a)
-
-prestations en nature: Országos Egészségbiztosítási Pénztár megyei pénztára
-(bureau de comté du fonds national d’assurance maladie);
-
-b)
-
-prestations en espèces: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale).
-
-3. Vieillesse, décès (pensions):
-a)
-
-pension de vieillesse – pilier de l’assurance sociale: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale);
-
-b)
-
-pension de vieillesse – pilier privé: Pénzügyi Szervezetek Állami Felügyelete (autorité de contrôle financier de l’État), Budapest;
-
-c)
-
-pensions de survie: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale);
-
-d)
-
-allocation de vieillesse non contributive: Illetékes helyi önkormányzat (instance locale compétente).
-
-4. Accidents du travail et maladies professionnelles:
-a)
-
-prestations en nature: Országos Egészségbiztosítási Pénztár megyei pénztára
-(bureau régional du fonds national d’assurance maladie);
-
-b)
-
-prestations en espèces – accidents du travail: Országos Egészségbiztosítási
-Pénztár (fonds national d’assurance maladie), Budapest;
-
-c)
-
-autres prestations en espèces: Országos Nyugdíjbiztosítási Főigazgatóság
-(administration centrale de l’assurance pension nationale).
-
-5. Chômage:
-Prestations en espèces: Foglalkoztatási Hivatal megyei munkaügyi központja (bureau de comté de l’office de l’emploi).
-6. Prestations familiales:
-129
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-Prestations en espèces:
-–
-
-Családi pótlék kifizetőhely, ha ilyen kifizetőhely létezik a munkáltatónál
-(bureau liquidateur des allocations familiales, si un tel bureau existe chez
-l’employeur);
-
-–
-
-Területi Államháztartás–i Hivatal (bureau régional des finances publiques);
-
-–
-
-Országos Egészségbiztosítási Pénztár (fonds national d’assurance maladie),
-Budapest.
-
-II. Institutions du lieu de séjour
-1. Maladie et maternité:
-Prestations en nature et prestations en espèces: Országos Egészségbiztosítási Pénztár
-megyei pénztára (bureau de comté du fonds national d’assurance maladie).
-2. Invalidité:
-a)
-
-prestations en nature: Országos Egészségbiztosítási Pénztár megyei pénztára
-(bureau de comté du fonds national d’assurance maladie);
-
-b)
-
-prestations en espèces: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale).
-
-3. Vieillesse, décès (pensions):
-a)
-
-pension de vieillesse – pilier de l’assurance sociale: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale);
-
-b)
-
-pension de vieillesse – pilier privé: Pénzügyi Szervezetek Állami Felügyelete (autorité de contrôle financier de l’État), Budapest;
-
-c)
-
-pensions de survie: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale);
-
-d)
-
-allocation de vieillesse non contributive: Illetékes helyi önkormányzat (instance locale compétente).
-
-4. Accidents du travail et maladies professionnelles:
-a)
-
-prestations en nature: Országos Egészségbiztosítási Pénztár megyei pénztára
-(bureau de comté du fonds national d’assurance maladie);
-
-b)
-
-prestations en espèces – maintien de la rémunération en cas d’accident ou de
-maladie: Országos Egészségbiztosítási Pénztár (fonds national d’assurance
-maladie), Budapest;
-
-c)
-
-autres prestations en espèces: Országos Nyugdíjbiztosítási Főigazgatóság
-(administration centrale de l’assurance pension nationale).
-
-5. Chômage:
-Prestations en espèces: Foglalkoztatási Hivatal megyei munkaügyi központja
-(bureau de comté du fonds national d’assurance maladie).
-
-130
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-6. Prestations familiales:
-Prestations en espèces:
-–
-
-Családi pótlék kifizetőhely, ha ilyen kifizetőhely létezik a munkáltatónál
-(bureau liquidateur des allocations familiales, si un tel bureau existe chez
-l’employeur);
-
-–
-
-Területi Államháztartási Hivatal (bureau régional des finances publiques);
-
-–
-
-Országos Egészségbiztosítási Pénztár (fonds national d’assurance maladie),
-Budapest.
-
-P. Malte
-1. Prestations en espèces: Dipartiment tas-Sigurta’ Socjali (département de la sécurité sociale), Valetta.
-2. Prestations en nature: Diviżjoni tas-Saħħa (division de la santé), Valetta
-Q. Pays-Bas
+J. Pays-Bas
 1. Maladie, maternité, accidents du travail et maladies professionnelles
 a)
 
@@ -7259,12 +6197,7 @@ b)
 
 relations avec la Belgique: Bureau voor Belgische Zaken, Breda
 
-131
-
-0.831.109.268.11
 c)
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 relations avec la République Fédérale d’Allemagne: Bureau voor Duitse Zaken, Nijmegen
 
@@ -7272,10 +6205,17 @@ relations avec la République Fédérale d’Allemagne: Bureau voor Duitse Zaken
 Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Institut de gestion des
 assurances pour les travailleurs salariés, Amsterdam)
 5. Allocations familiales
+114
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
 Pour l’application de l’art. 73 et de l’art. 74 du règlement: Districtskantoor van de
 Sociale Verzekeringsbank dans le ressort duquel les membres de la famille ont leur
 résidence
-R. Autriche
+K. Autriche
 1. Assurance maladie
 a)
 
@@ -7310,14 +6250,7 @@ b)
 
 Dans tous les autres cas, sous réserve de l’application de l’art. 53 du règlement d’application: Pensionsversicherungsanstalt der Angestellten, Wien
 
-132
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
 c)
-
-0.831.109.268.11
 
 Pour l’application de l’art. 53 du règlement d’application: Hauptverband der
 österreichischen Sozialversicherungsträger, Wien
@@ -7328,6 +6261,12 @@ a)
 Prestations en nature:
 i) Gebietskrankenkasse compétente pour le lieu de résidence ou de séjour
 de l’intéressé, sauf dispositions contraires dans les paragraphes suivants
+115
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 ii) en cas de traitement dans un établissement hospitalier relevant d’un
 Landesfonds, Landesfonds compétent pour le lieu de résidence ou de séjour de l’intéressé
 iii) en cas de traitement dans un autre établissement hospitalier couvert par
@@ -7335,7 +6274,6 @@ l’accord, en vigueur au 31 décembre 2000, conclu entre la Hauptverband
 der österreichischen Sozialversicherungsträger et la Wirtschaftskammer
 Österreich, fonds institué pour ces établissements hospitaliers
 iv) Allgemeine Unfallversicherungsanstalt, Wien, qui peut allouer des prestations dans tous les cas
-
 b)
 
 Prestations en espèces
@@ -7356,256 +6294,12 @@ b)
 Karenzgeld (allocation de congé parental): Gebietskrankenkasse compétente
 pour le lieu de résidence ou de séjour de l’intéressé
 
-S. Pologne
-1. Maladie et maternité:
-a)
-
-prestations en nature: kasa chorych (la caisse d’assurance maladie à laquelle
-la personne est affiliée ou inscrite);
-
-b)
-
-prestations en espèces:
-i) pour les travailleurs salariés et non salariés à l’exception des agriculteurs non salariés: les antennes de Zakład Ubezpieczeń Społecznych
-
-133
-
-0.831.109.268.11
-
-ii)
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-(office d’assurance sociale – ZUS) ayant compétence territoriale au lieu
-de résidence ou de séjour,
-pour les agriculteurs non salariés: les succursales régionales de Kasa
-Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale
-dans le secteur agricole – KRUS) ayant compétence territoriale au lieu
-de résidence ou de séjour.
-
-2. Invalidité, vieillesse et décès (pensions):
-a)
-
-pour les travailleurs salariés et non salariés à l’exception des agriculteurs
-non salariés: les services de Zakład Ubezpieczeń Społecznych (institut
-d’assurance sociale – ZUS) désignés pour la coopération avec les instances
-compétentes des différents États membres;
-
-b)
-
-pour les agriculteurs non salariés: les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur
-agricole – KRUS) désignés pour la coopération avec les instances compétentes des différents États membres;
-
-c)
-
-pour les militaires de carrière, à l’exception de ceux qui sont entrés en service après le 1er janvier 1999: les services spécialisés du ministère de la
-défense nationale;
-
-d)
-
-pour le personnel de la police, des brigades nationales de pompiers, des services de surveillance des frontières, de l’Agence de sécurité interne et des
-services de renseignements et des services de sécurité du gouvernement, à
-l’exception des personnes entrées en service après le 1er janvier 1999: les
-services spécialisés du ministère de l’intérieur et de l’administration;
-
-e)
-
-pour le personnel pénitentiaire, à l’exception des personnes entrées en service après le 1er janvier 1999: les services spécialisés du ministère de la justice;
-
-f)
-
-pour les juges et les magistrats: les services spécialisés du ministère de la
-justice.
-
-3. Accidents du travail et maladies professionnelles:
-a)
-
-prestations en nature: kasa chorych (la caisse d’assurance maladie à laquelle
-la personne est affiliée ou inscrite);
-
-b)
-
-prestations en espèces:
-i) en cas de maladie:
-– les antennes de Zakład Ubezpieczeń Społecznych (office
-d’assurance sociale – ZUS) ayant compétence territoriale au lieu
-de résidence ou de séjour,
-– les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur agricole –
-KRUS) ayant compétence territoriale au lieu de résidence ou de
-séjour;
-
-134
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-ii)
-
-0.831.109.268.11
-
-invalidité ou décès du salarié principal
-– pour les travailleurs salariés et non salariés (à l’exception des agriculteurs non salariés) et pour les diplômés sans emploi en formation ou en internat: les services de Zakład Ubezpieczeń Społecznych (institut d’assurance sociale – ZUS) désignés pour la
-coopération avec les instances compétentes des différents États
-membres,
-– pour les agriculteurs non salariés: les succursales régionales de
-Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance
-sociale dans le secteur agricole – KRUS) désignées pour la coopération avec les instances compétentes des différents États membres,
-– pour les militaires de carrière, à l’exception de ceux qui entrés en
-service après le 1er janvier 1999: les services spécialisés du ministère de la défense nationale,
-– pour le personnel de la police, des brigades nationales de pompiers, des services de surveillance des frontières, de l’Agence de
-sécurité interne et des services de renseignements et des services
-de sécurité du gouvernement, à l’exception des personnes entrées
-en service après le 1er janvier 1999: les services spécialisés du
-ministère de l’intérieur et de l’administration,
-– pour le personnel pénitentiaire, à l’exception des personnes entrées
-en service après le 1er janvier 1999: les services spécialisés du
-ministère de la justice,
-– pour les juges et les magistrats: les services spécialisés du ministère de la justice.
-
-4. Allocations funéraires:
-a)
-
-pour les travailleurs salariés et non salariés (à l’exception des agriculteurs
-non salariés) et pour les sans-emploi bénéficiaires d’une allocation de chômage: les services de Zakład Ubezpieczeń Społecznych (institut d’assurance
-sociale – ZUS) ayant compétence territoriale au lieu de résidence;
-
-b)
-
-pour les agriculteurs non salariés: les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur
-agricole – KRUS) ayant compétence territoriale au lieu d’assurance de
-l’agriculteur;
-
-c)
-
-pour les militaires de carrière, à l’exception de ceux qui entrés en service
-après le 1er janvier 1999: les services spécialisés du ministère de la défense
-nationale;
-
-d)
-
-pour le personnel de la police, des brigades nationales de pompiers, des services de surveillance des frontières, de l’Agence de sécurité interne et des
-services de renseignements et des services de sécurité du gouvernement, à
-l’exception des personnes entrées en service après le 1er janvier 1999: les
-services spécialisés du ministère de l’intérieur et de l’administration;
-
-135
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-e)
-
-pour le personnel pénitentiaire, à l’exception des personnes entrées en service après le 1er janvier 1999: les services spécialisés du ministère de la justice;
-
-f)
-
-pour les juges et les magistrats: les services spécialisés du ministère de la
-justice;
-
-g)
-
-pour les retraités:
-– les services de Zakład Ubezpieczeń Społecznych (institut d’assurance
-sociale – ZUS) désignés pour la coopération avec les instances compétentes des différents États membres,
-– les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur agricole – KRUS) désignées pour la coopération avec les instances compétentes des différents
-États membres,
-– les services spécialisés du ministère de la défense nationale (les anciens
-militaires de carrière, à l’exclusion de ceux qui entrés en service après
-le 1er janvier 1999),
-– les services spécialisés du ministère de l’intérieur et de l’administration
-(l’ancien personnel de la police, des brigades nationales de pompiers,
-des services de surveillance des frontières, des services de protection de
-l’État, de l’Agence de sécurité interne et des services de renseignements
-et des services de sécurité du gouvernement, à l’exception des personnes entrées en service après le 1er janvier 1999),
-– les services spécialisés du ministère de la justice (l’ancien personnel
-pénitentiaire, à l’exception des personnes entrées en service après le
-1er janvier 1999),
-– les services spécialisés du ministère de la justice (les anciens juges et
-magistrats);
-
-h)
-
-pour les personnes bénéficiaires de prestations et allocations de préretraite:
-wojewódzkie urzędy pracy (bureaux de l’emploi de la voïvodie) ayant compétence territoriale au lieu de résidence ou de séjour.
-
-5. Chômage:
-a)
-
-prestations en nature: kasa chorych (la caisse d’assurance maladie à laquelle
-la personne est affiliée ou inscrite);
-
-b)
-
-prestations en espèces: wojewódzkie urzędy pracy (bureaux de l’emploi de
-la voïvodie) ayant compétence territoriale au lieu de résidence ou de séjour.
-
-6. Prestations familiales:
-a)
-
-136
-
-pour les travailleurs salariés et non salariés (à l’exception des agriculteurs
-non salariés): les antennes de Zakład Ubezpieczeń Społecznych (office
-d’assurance sociale – ZUS) ayant compétence territoriale au lieu de résidence ou de séjour;
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-b)
-
-pour les agriculteurs non salariés: les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur
-agricole – KRUS) ayant compétence territoriale au lieu de résidence ou de
-séjour;
-
-c)
-
-pour les retraités:
-– les services de Zakład Ubezpieczeń Społecznych (institut d’assurance
-sociale – ZUS) désignés pour la coopération avec les instances compétentes des différents États membres,
-– les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur agricole – KRUS) désignées pour la coopération avec les instances compétentes des différents
-États membres,
-– les services spécialisés du ministère de la défense nationale (les anciens
-militaires de carrière, à l’exclusion de ceux qui entrés en service après
-le 1er janvier 1999),
-– les services spécialisés du ministère de l’intérieur et de l’administration
-(personnel retraité de la police, des brigades nationales de pompiers,
-des services de surveillance des frontières, des services de protection de
-l’État, de l’Agence de sécurité interne et des services de renseignements
-et des services de sécurité du gouvernement, à l’exception des personnes entrées en service après le 1er janvier 1999),
-– les services spécialisés du ministère de la justice (l’ancien personnel
-pénitentiaire, à l’exception des personnes entrées en service après le
-1er janvier 1999),
-– les services spécialisés du ministère de la justice (les anciens juges et
-magistrats);
-
-d)
-
-pour les chômeurs: wojewódzkie urzędy pracy (bureaux de l’emploi de la
-voïvodie) ayant compétence territoriale au lieu de résidence ou de séjour;
-
-e)
-
-pour les autres catégories de personnes:
-– ośrodki pomocy społecznej (centres d’assistance sociale) dans la commune de résidence,
-– powiatowe centra pomocy rodzinie (centres régionaux d’assistance
-familiale) ayant compétence territoriale au lieu de résidence;»;
-
-T. Portugal
+L. Portugal
 I. Continent
 1. Maladie, maternité et prestations familiales (en ce qui concerne les prestations en
 nature de maladie et maternité, voir aussi l’annexe 10): Instituto de Solidariedade e
 Segurança Social: Centro Distrital de Solidariedade e Segurança Social du lieu de
 résidence ou de séjour de l’intéressé
-
-137
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 2. Invalidité, vieillesse et décès: Instituto de Solidariedade e Segurança Social:
 Centro Nacional de Pensões, Lisboa, et Centro Distrital de Solidariedade e Segurança Social du lieu de résidence ou de séjour de l’intéressé
 3. Accidents du travail et maladies professionnelles: Centro Nacional de Protecção
@@ -7613,11 +6307,18 @@ contra os Riscos Profissionais
 4. Prestations de chômage:
 a)
 
+116
+
 réception de la requête et vérification de la situation relative à l’emploi
 (p. ex. confirmation des périodes d’emploi, classification du chômage,
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
 contrôle de la situation): Centro de Emprego du lieu de résidence de
 l’intéressé
-
 b)
 
 octroi et paiement des allocations de chômage (p. ex. vérification des conditions d’ouverture du droit aux allocations, détermination du montant et durée, contrôle de la situation pour la manutention, suspension ou cessation du
@@ -7656,13 +6357,6 @@ paiement): Centro de Segurança Social da Madeira, Funchal
 
 5. Prestations du régime de sécurité sociale non contributif: Centro de Segurança
 Social da Madeira, Funchal
-138
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 III. Région autonome des Açores
 1. Maladie, maternité et prestations familiales (en ce qui concerne les prestations en
 nature de maladie et maternité, voir aussi l’annexe 10): Instituto de Gestão dos
@@ -7672,8 +6366,12 @@ ou de séjour de l’intéressé
 
 invalidité, vieillesse et décès: Instituto de Gestão dos Regimes de Segurança
 Social: Centro Coordenador de Prestações Diferidas, Angra do Heroísmo
+117
 
+0.831.109.268.11
 b)
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 invalidité, vieillesse et décès du régime spécial de sécurité sociale des travailleurs agricoles: Instituto de Gestão dos Regimes de Segurança Social:
 Centro Coordenador de Prestações Diferidas, Angra do Heroísmo
@@ -7697,291 +6395,7 @@ l’intéressé
 5. Prestations du régime de sécurité sociale non contributif: Instituto de Gestão dos
 Regimes de Segurança Social: Centro de Prestações Pecuniárias du lieu de résidence
 de l’intéressé
-U. Slovénie
-1. Prestations en espèces:
-a)
-
-maladie et décès: Območna enota Zavoda za zdravsteno zavarovanje Slovenije (bureau régional de l’institut slovène d’assurance maladie);
-
-b)
-
-vieillesse, invalidité et décès: Zavod za pokojninsko in invalidsko zavarovanje Slovenije (institut slovène d’assurance pension et invalidité), Ljubljana;
-
-c)
-
-chômage: Območna enota Zavoda Republike Slovenije za zaposlovanje (bureau régional de l’office slovène de l’emploi);
-
-d)
-
-prestations familiales et de maternité: Center za socialno delo – centralna
-enota Bežigrad (Centre des affaires sociales, Unité centrale Bežigrad).
-
-139
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-2. Prestations en nature:
-maladie et maternité: Območna enota Zavoda za zdravsteno zavarovanje
-Slovenije (bureau régional de l’institut slovène d’assurance maladie).
-V. Slovaquie
-1. Maladie et maternité:
-A. Prestations en espèces:
-a)
-
-en général: Sociálna poisťovňa (office des assurances sociales), Bratislava;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-
-c)
-
-pour les militaires de carrière des troupes du ministère de l’intérieur de la
-République slovaque: Rozpočtové organizácie vojsk ministerstva vnútra v
-rámci Ministerstva vnútra Slovenskej republiky (organisations budgétaire
-des troupes du ministère de l’intérieur dans le cadre du ministère de
-l’intérieur de la République slovaque);
-
-d)
-
-pour le personnel de la police: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky (organisations budgétaires et contributives de la police dans le cadre du ministère de
-l’intérieur de la République slovaque);
-
-e)
-
-pour le personnel de la police des chemins de fer: Generálne riaditeľstvo
-Železničnej polície (direction générale de la police des chemins de fer), Bratislava;
-
-f)
-
-pour le personnel du service slovaque de renseignement: Slovenská informačná služba (service slovaque de renseignement), Bratislava;
-
-g)
-
-pour les membres de la police des tribunaux et le personnel pénitentiaire:
-Generálne riaditeľstvo Zboru väzenskej a justičnej stráže (direction générale
-de la police des tribunaux et du personnel pénitentiaire), Bratislava;
-
-h)
-
-pour le personnel des douanes: Colné riaditeľstvo Slovenskej republiky
-(direction de la douane de la République slovaque), Bratislava.
-
-B. Prestations en nature: institutions d’assurance maladie.
-2. Invalidité:
-a)
-
-en général: Sociálna poist’ovňa (bureau d’assurance sociale), Bratislava;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-
-c)
-
-pour le personnel de la police et pour les militaires de carrière des troupes du
-ministère de l’intérieur de la République slovaque: Ministerstvo vnútra Slovenskej republiky (ministère de l’intérieur de la République slovaque), Bratislava;
-
-140
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-d)
-
-pour le personnel de la police des chemins de fer: Generálne riaditeľstvo
-Železničnej polície (direction générale de la police des chemins de fer), Bratislava;
-
-e)
-
-pour le personnel du service slovaque de renseignement: Slovenská informačná služba (service slovaque de renseignement), Bratislava;
-
-f)
-
-pour les membres de la police des tribunaux et le personnel pénitentiaire:
-Generálne riaditeľstvo Zboru väzenskej a justičnej stráže (direction générale
-de la police des tribunaux et du personnel pénitentiaire), Bratislava;
-
-g)
-
-pour le personnel des douanes: Colné riaditeľstvo Slovenskej republiky
-(direction des douanes de la République slovaque), Bratislava.
-
-3. Allocations de vieillesse:
-a)
-
-en général: Sociálna poist’ovňa (bureau d’assurance sociale), Bratislava;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-
-c)
-
-pour le personnel de la police et pour les militaires de carrière des troupes du
-ministère de l’intérieur de la République slovaque: Ministerstvo vnútra Slovenskej republiky (ministère de l’intérieur de la République slovaque), Bratislava;
-
-d)
-
-pour le personnel de la police des chemins de fer: Generálne riaditeľstvo
-Železničnej polície (direction générale de la police des chemins de fer), Bratislava;
-
-e)
-
-pour le personnel du service slovaque de renseignement: Slovenská informačná služba (service slovaque de renseignement), Bratislava;
-
-f)
-
-pour les membres de la police des tribunaux et le personnel pénitentiaire:
-Generálne riaditeľstvo Zboru väzenskej a justičnej stráže (direction générale
-de la police des tribunaux et du personnel pénitentiaire), Bratislava;
-
-g)
-
-pour le personnel des douanes: Colné riaditeľstvo Slovenskej republiky
-(direction des douanes de la République slovaque), Bratislava.
-
-4. Allocations de survie:
-a)
-
-en général: Sociálna poist’ovňa (bureau d’assurance sociale), Bratislava;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-
-c)
-
-pour les militaires de carrière des troupes du ministère de l’intérieur de la
-République slovaque: Rozpočtové organizácie vojsk ministerstva vnútra v
-rámci Ministerstva vnútra Slovenskej republiky (organisations budgétaires
-des troupes du ministère de l’intérieur dans le cadre du ministère de
-l’intérieur de la République slovaque);
-
-141
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-d)
-
-pour le personnel de la police des chemins de fer: Generálne riaditeľstvo
-Železničnej polície (direction générale de la police des chemins de fer), Bratislava;
-
-e)
-
-pour le personnel du service slovaque de renseignement: Slovenská informačná služba (service slovaque de renseignement), Bratislava;
-
-f)
-
-pour les membres de la police des tribunaux et le personnel pénitentiaire:
-Generálne riaditeľstvo Zboru väzenskej a justičnej stráže (direction générale
-de la police des tribunaux et du personnel pénitentiaire), Bratislava;
-
-g)
-
-pour le personnel des douanes: Colné riaditeľstvo Slovenskej republiky
-(direction des douanes de la République slovaque), Bratislava.
-
-5. Accidents du travail et maladies professionnelles:
-A. Prestations en espèces:
-a)
-
-en général: Sociálna poist’ovňa (bureau d’assurance sociale), Bratislava;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-
-c)
-
-pour les militaires de carrière des troupes du ministère de l’intérieur de la
-République slovaque: Rozpočtové organizácie vojsk ministerstva vnútra v
-rámci Ministerstva vnútra Slovenskej republiky (organisations budgétaire
-des troupes du ministère de l’intérieur dans le cadre du ministère de l’intérieur de la République slovaque);
-
-d)
-
-pour le personnel de la police: Rozpočtové a príspevkové organizácie Policajného zboru v rámci Ministerstva vnútra Slovenskej republiky (organisations budgétaires et contributives de la police dans le cadre du ministère de
-l’intérieur de la République slovaque);
-
-e)
-
-pour le personnel de la police des chemins de fer: Generálne riaditeľstvo
-Železničnej polície (direction générale de la police des chemins de fer), Bratislava;
-
-f)
-
-pour le personnel du service slovaque de renseignement: Slovenská informačná služba (service slovaque de renseignement), Bratislava;
-
-g)
-
-pour les membres de la police des tribunaux et le personnel pénitentiaire:
-Generálne riaditeľstvo Zboru väzenskej a justičnej stráže (direction générale
-de la police des tribunaux et du personnel pénitentiaire), Bratislava;
-
-h)
-
-pour le personnel des douanes: Colné riaditeľstvo Slovenskej republiky
-(direction des douanes de la République slovaque), Bratislava.
-
-6. Allocations de décès:
-a)
-
-allocations funéraires en général: bureaux régionaux;
-
-b)
-
-pour les militaires de carrière de l’armée de la République slovaque et les
-troupes des chemins de fer: Vojenský úrad sociálneho zabezpečenia (office
-de sécurité sociale de l’armée), Bratislava;
-
-142
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-c)
-
-0.831.109.268.11
-
-pour le personnel de la police et les militaires de carrière des troupes du ministère de l’intérieur de la République slovaque: Rozpočtové a príspevkové
-organizácie v rámci Ministerstva vnútra Slovenskej republiky (organisations
-budgétaires et contributives dans le cadre du ministère de l’intérieur de la
-République slovaque).
-
-7. Chômage: Národný úrad práce – okresné úrady práce (office national de l’emploi
-– offices régionaux de l’emploi).
-8. Prestations familiales:
-a)
-
-pour les salariés: les employeurs;
-
-b)
-
-pour les personnes non salariées et retraitées: Sociálna poisťovňa (bureau
-d’assurance sociale), Bratislava;
-
-c)
-
-pour les autres personnes: les succursales régionales
-
-W. Finlande
+M. Finlande
 1. Maladie et maternité
 a)
 
@@ -8018,19 +6432,20 @@ i) dans le cas de l’art. 69: Kansaneläkelaitos/Folkpensionsanstalten
 ii) dans les autres cas: caisse de chômage compétente auprès de laquelle la
 personne concernée est assurée
 
-5. Prestations familiales: Kansaneläkelaitos/Folkpensionsanstalten
-X. Suède
-1. Pour toutes les éventualités, à l’exception des prestations de chômage: Bureau
-d’assurances sociales du lieu de résidence ou de séjour
-143
+118
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-Assurance-vieillesse et survivants, assurance-invalidité
-
+5. Prestations familiales: Kansaneläkelaitos/Folkpensionsanstalten
+N. Suède
+1. Pour toutes les éventualités, à l’exception des prestations de chômage: Bureau
+d’assurances sociales du lieu de résidence ou de séjour
 2. Pour les prestations de chômage: Office de l’emploi de la province du lieu de
 résidence ou de séjour
-Y. Royaume-Uni
+O. Royaume-Uni
 1. Prestations en nature
 –
 
@@ -8080,17 +6495,15 @@ Inland Revenue (administration fiscale), Child Benefit Office (NI) (bureau
 des allocations familiales) (Irlande du Nord), Windsor House, 9-15 Bedford
 Street, Belfast, BT2 7UW
 
+119
+
+0.831.109.268.11
 –
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Gibraltar: Department of Social Services (ministère des services sociaux),
 23 Mackintosh Square, Gibraltar.
-
-144
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
 
 Suisse
 1. Maladie et maternité
@@ -8128,11 +6541,12 @@ En cas de chômage partiel: Caisse de chômage choisie par l’employeur
 6. Prestations familiales
 L’institution désignée par le canton de résidence ou de séjour
 
-145
+120
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Annexe 416
 
@@ -8185,8 +6599,6 @@ a)
 
 16
 
-146
-
 Pour l’application des art. 41 à 43 et 45 à 50 du règlement d’application:
 i) pour les ouvriers, employés, ouvriers mineurs et marins: Office national
 des pensions, Bruxelles
@@ -8196,17 +6608,15 @@ iii) pour les personnes assujetties au régime de la sécurité sociale d’outr
 iv) pour les anciens employés du Congo belge et du Ruanda-Urundi: Office
 de sécurité sociale d’outre-mer, Bruxelles
 
-Mise à jour selon le prot. du 26 oct. 2004 relatif à l’extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE (RO 2009 621) et la
-D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur pour la Suisse
-depuis le 6 juillet 2006 (RO 2008 4273).
+Mise à jour selon la D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur
+pour la Suisse depuis le 6 juillet 2006 (RO 2008 4273).
 
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-b)
+121
 
 0.831.109.268.11
+b)
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 pour l’application de l’art. 45 (institution de paiement), de l’art. 53, par. 1,
 de l’art. 110 et de l’art. 111, par. 1 et 2, du règlement d’application:
@@ -8271,44 +6681,7 @@ c)
 pour les anciens employés du Congo belge et du Ruanda-Urundi: Office de
 sécurité sociale d’outre-mer, Bruxelles
 
-B. République Tchèque
-1. Prestations en nature: Centrum mezistátních úhrad (Centre des remboursements
-internationaux), Praha.
-
-147
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-2. Prestations en espèces:
-a)
-
-maladie et maternité: Česká správa sociálního zabezpečení (administration
-tchèque de la sécurité sociale), Praha;
-
-b)
-
-invalidité, vieillesse, décès (pensions): Česká správa sociálního zabezpečení
-(administration tchèque de la sécurité sociale), Praha;
-
-c)
-
-accidents du travail et maladies professionnelles, indemnités payées par
-l’employeur: Ministerstvo práce a sociálních věcí (ministère du travail et des
-affaires sociales), Praha;
-
-d)
-
-chômage: Ministerstvo práce a sociálních věcí- Správa služeb zaměstnanosti
-(ministère du travail et des affaires sociales – administration des services de
-l’emploi), Praha;
-
-e)
-
-prestations familiales et autres: Ministerstvo práce a sociálních věcí (ministère du travail et des affaires sociales), Praha
-
-C. Danemark
+B. Danemark
 1. a)
 
 Prestations en nature de maladie, de grossesse et de naissance:
@@ -8319,6 +6692,13 @@ b)
 
 Prestations en espèces de maladie, de grossesse et de naissance: Den sociale
 Sikringsstyrelse, København
+
+122
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
 
 2. Pensions et prestations octroyées en vertu de la législation relative aux pensions
 sociales: Den sociale Sikringsstyrelse, København
@@ -8334,15 +6714,7 @@ salariés [loven om Arbejdsmarkedets Tillægspension (ATP)]:
 Den Sociale Sikringsstyrelse (administration de la sécurité sociale), København
 8. Prestations de chômage:
 Arbejdsdirektoratet (Direction du travail), København
-
-148
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-D. Allemagne
+C. Allemagne
 1. Assurance contre la maladie: Deutsche Verbindungsstelle Krankenversicherung –
 Ausland, Bonn
 2. Assurance contre les accidents: Hauptverband der gewerblichen Berufsgenossenschaften, St. Augustin
@@ -8365,6 +6737,13 @@ Speyer, ou dans le cadre de la compétence prévue à l’annexe 2, Landesversic
 iv) relations avec la Grèce:
 Landesversicherungsanstalt Baden-Württemberg (Office régional
 d’assurance du Bade-Wurtemberg), Karlsruhe
+
+123
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 v) relations avec l’Italie: Landesversicherungsanstalt Schwaben, Augsburg
 vi) relations avec le Luxembourg: Landesversicherungsanstalt RheinlandPfalz, Speyer
 vii) relations avec les Pays-Bas: Landesversicherungsanstalt Westfalen,
@@ -8377,33 +6756,16 @@ x) relations avec l’Autriche: Landesversicherungsanstalt Oberbayern,
 München
 Relations avec la Suisse: Landesversicherungsanstalt Baden-Württemberg
 (Office régional d’assurance du Bade-Wurtemberg), Karlsruhe
-
 4. Assurance pension des employés: Bundesversicherungsanstalt für Angestellte,
 Berlin
 5. Assurance pension des travailleurs des mines: Bundesknappschaft, Bochum
 5bis. Assurance pension des fonctionnaires: Bundesversicherungsanstalt für Angestellte, Berlin
-149
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 6. Assurance vieillesse des agriculteurs: Gesamtverband der landwirtschaftlichen
 Alterskassen, Kassel
 7. Assurance complémentaire des travailleurs de la sidérurgie: Landesversicherungsanstalt Saarland, Abteilung Hüttenkknappschaftliche Pensionsversicherung, Saarbrücken
 8. Prestations de chômage et prestations familiales: Hauptstelle der Bundesanstalt
 für Arbeit, Nürnberg
-E. Estonie
-1. Maladie et maternité: Eesti Haigekassa (fonds estonien d’assurance maladie).
-2. Pensions d’invalidité, de vieillesse et de survie, allocations de décès et prestations
-familiales: Sotsiaalkindlustusamet (office d’assurance sociale).
-3. Chômage: Tööturuamet (office du marché du travail)
-F. Grèce
-1. En règle générale: IKA (Institut d’assurances sociales), Athènes
-2. Chômage, allocations familiales: Office de l’emploi de la main-d’œuvre, Athènes
-3. Pour les marins: Caisse de retraite des marins, Le Pirée
-4. Pour les fonctionnaires pensionnés: Comptabilité générale, Athènes
-G. Espagne
+D. Espagne
 1. Pour tous les régimes faisant partie du système de la sécurité sociale, à
 l’exception du régime des travailleurs de la mer et des régimes des fonctionnaires
 des forces armées et de l’administration judiciaire et pour toutes les éventualités, à
@@ -8415,19 +6777,20 @@ Instituto Nacional de Empleo, Madrid
 4. Pour les pensions de vieillesse et d’invalidité dans leur modalité non contributive:
 Instituto Nacional de Servicios Sociales, Madrid
 5. Régime spécial des fonctionnaires:
-a)
 
-150
-
-Pour les pensions de vieillesse, de décès (y compris les pensions
-d’orphelins) et d’invalidité: Dirección General de Costes de Personal y Pensiones Públicas – Ministerio de Economía y Hacienda
+124
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
-b)
-
 0.831.109.268.11
+
+a)
+
+Pour les pensions de vieillesse, de décès (y compris les pensions
+d’orphelins) et d’invalidité: Dirección General de Costes de Personal y Pensiones Públicas – Ministerio de Economía y Hacienda
+
+b)
 
 Pour la reconnaissance des prestations complémentaires pour grands invalides et pour enfants handicapés à charge: Mutualidad General de Funcionarios Civiles del Estado, Madrid
 
@@ -8460,13 +6823,25 @@ b)
 
 Pour la reconnaissance des principales prestations d’invalidité et des prestations pour enfant handicapé à charge: La Mutualidad General Judicial, Madrid
 
-H. France
+E. France
 1. En règle générale: Centre de sécurité sociale des travailleurs migrants, Paris
 2. Pour le régime minier [invalidité, vieillesse et décès (pensions)]: Caisse autonome nationale de sécurité sociale dans les mines, Paris
-I. Irlande
+F. Grèce
+1. En règle générale: IKA (Institut d’assurances sociales), Athènes
+2. Chômage, allocations familiales: Office de l’emploi de la main-d’œuvre, Athènes
+3. Pour les marins: Caisse de retraite des marins, Le Pirée
+4. Pour les fonctionnaires pensionnés: Comptabilité générale, Athènes
+G. Irlande
 1. Prestations en nature:
 Department of Health and Children (ministère de la santé et de l’enfance)
 2. Prestations en espèces:
+
+125
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 a)
 
 Vieillesse et décès (pensions):
@@ -8485,18 +6860,13 @@ Prestations d’invalidité et allocations de maternité:
 Department of Social and Family Affairs
 (ministère des affaires sociales et de la famille)
 
-151
-
-0.831.109.268.11
 d)
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Autres prestations en espèces:
 Department of Social and Family Affairs
 (ministère des affaires sociales et de la famille)
 
-J. Italie
+H. Italie
 1. Maladie (y compris la tuberculose) et maternité
 A. Salariés
 a)
@@ -8538,47 +6908,18 @@ prestations en espèces: Istituto nazionale per l’assicurazione contro gli inf
 
 3. Invalidité, vieillesse et survivants, chômage et allocations familiales: Istituto
 nazionale della previdenza sociale, direzione generale, Roma
-3bis. Invalidité, vieillesse, survivants, régimes spéciaux pour les fonctionnaires des
-administrations publiques et le personnel assimilé: Istituto Nazionale di Previdenza
-per i Dipendenti delle Amministrazioni Pubbliche (INPDAP), Roma
-K. Chypre
-1. Prestations en nature: Υπουργείο Υγείας – ΙατρικέςΥ πηρεσίες (ministère de la
-santé – services médicaux), Λευκωσία.
-2. Prestations en espèces: Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο
-Εργασίαςκαι Κοινωνικών Ασφα-λίσεων (département des assurances sociales,
-ministère du travail et de la sécurité sociale), Λευκωσία.
-152
+
+126
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-L. Lettonie
-1. Pour tous les risques, à l’exception des prestations en nature pour soins de santé:
-Valsts sociālās apdrošināšanas aģentūra (office national d’assurance sociale), Rīga.
-2. Prestations en nature pour soins de santé: Valsts obligātās veselības apdrošināšanas aģentūra (office national d’assurance maladie obligatoire), Rīga.
-M. Lituanie
-1. Maladie et maternité:
-a)
-
-prestations en nature: Valstybinė ligonių kasa (fonds national d’assurance
-sociale), Vilnius;
-
-b)
-
-prestations en espèces: Valstybinio socialinio draudimo fondo valdyba
-(fonds national d’assurance sociale), Vilnius.
-
-2. Invalidité, vieillesse, décès (pensions): Valstybinio socialinio draudimo fondo
-valdyba (fonds national d’assurance sociale), Vilnius.
-3. Accidents du travail et maladies professionnelles: Valstybinio socialinio draudimo fondo valdyba (fonds national d’assurance sociale), Vilnius.
-4. Allocation de décès: Socialinės apsaugos ir darbo ministerija (ministère de la
-sécurité sociale et du travail), Vilnius.
-5. Chômage: Respublikinė darbo birža (bourse nationale du travail), Vilnius.
-6. Prestations familiales: Socialinės apsaugos ir darbo ministerija (ministère de la
-sécurité sociale et du travail), Vilnius
-N. Luxembourg
+3bis. Invalidité, vieillesse, survivants, régimes spéciaux pour les fonctionnaires des
+administrations publiques et le personnel assimilé: Istituto Nazionale di Previdenza
+per i Dipendenti delle Amministrazioni Pubbliche (INPDAP), Roma
+I. Luxembourg
 I. Pour l’octroi des prestations
 1. Maladie et maternité: Union des caisses de maladie, Luxembourg
 2. Invalidité, vieillesse, décès (pensions)
@@ -8603,11 +6944,6 @@ e)
 
 pour les régimes spéciaux du secteur public: Autorité compétente en matière
 de pension
-153
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 3. Accidents du travail et maladies professionnelles:
 a)
@@ -8634,72 +6970,15 @@ dans les autres cas: selon la branche d’assurance débitrice de la prestation,
 les institutions visées aux points 1 ou 3
 
 II. Dans les autres cas: Inspection générale de la sécurité sociale, Luxembourg
-O. Hongrie
-1. Maladie et maternité:
-Prestations en nature et prestations en espèces: Országos Egészségbiztosítási
-Pénztár (fonds national d’assurance maladie), Budapest.
-2. Invalidité:
-a)
-
-prestations en nature: Országos Egészségbiztosítási Pénztár, (fonds national
-d’assurance maladie), Budapest;
-
-b)
-
-prestations en espèces: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale), Budapest.
-
-3. Vieillesse, décès (pensions):
-a)
-
-pension de vieillesse – pilier de l’assurance sociale: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale), Budapest;
-
-b)
-
-pension de vieillesse – pilier privé: Pénzügyi Szervezetek Állami Felügyelete (autorité de contrôle financier de l’État), Budapest;
-
-c)
-
-pensions de survie: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale), Budapest.
-
-4. Accidents du travail et maladies professionnelles:
-a)
-
-154
-
-prestations en nature: Országos Egészségbiztosítási Pénztár (fonds national
-d’assurance maladie), Budapest;
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
+J. Pays-Bas
+1. Maladie, maternité, invalidité, accidents du travail, maladies professionnelles et
+chômage
+127
 
 0.831.109.268.11
 
-b)
+Assurance-vieillesse et survivants, assurance-invalidité
 
-prestations en espèces – maintien de la rémunération en cas d’accident ou de
-maladie: Országos Egészségbiztosítási Pénztár (fonds national d’assurance
-maladie), Budapest;
-
-c)
-
-autres prestations en espèces: Országos Nyugdíjbiztosítási Főigazgatóság
-(administration centrale de l’assurance pension nationale), Budapest.
-
-5. Chômage:
-Prestations en espèces: Foglalkoztatási Hivatal (office de l’emploi), Budapest.
-6. Prestations familiales:
-Prestations en espèces: Államháztartási Hivatal (bureau des finances publiques),
-Budapest;
-–
-
-allocation de maternité et allocation parentale: Országos Egészségbiztosítási
-Pénztár (fonds national d’assurance maladie), Budapest.
-
-P. Malte
-Dipartiment tas-Sigurta’ Socjali (département de la sécurité sociale), Valletta.»;
-Q. Pays-Bas
-1. Maladie, maternité, invalidité, accidents du travail, maladies professionnelles et
-chômage
 a)
 
 prestations en nature: College voor zorgverzekeringen, Amstelveen
@@ -8722,7 +7001,7 @@ c)
 
 relations avec la République Fédérale d’Allemagne: Bureau voor Duitse Zaken, Nijmegen
 
-R. Autriche
+K. Autriche
 1. Assurance maladie, accidents et pension: Hauptverband der österreichischen
 Sozialversicherungsträger, Wien
 2. Assurance chômage: Landesgeschäftsstelle Wien des Arbeitsmarktservice, Wien
@@ -8732,112 +7011,33 @@ a)
 Prestations familiales, à l’exception du Karenzgeld (allocation parentale
 d’éducation): Bundesministerium für Soziale Sicherheit und Generationen,
 Wien
-155
 
-0.831.109.268.11
 b)
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Karenzgeld (allocation parentale d’éducation): Bundesministerium für Wirtschaft und Arbeit, Wien
 
-S. Pologne
-1. Prestations en nature:
-–
-
-Ministerstwo Zdrowia, Biuro Rozliczeń Międzynarodowych (ministère de la
-santé – bureau des règlements internationaux), Warszawa.
-
-2. Prestations en espèces:
-a)
-
-maladie, maternité, invalidité, vieillesse, décès, accidents du travail et maladies professionnelles:
-– Zakład Ubezpieczeń Społecznych – Centrala (institution d’assurance
-sociale – ZUS, siège principal), Warszawa,
-– Kasa Rolniczego Ubezpieczenia Społecznego – Centrala (caisse
-d’assurance sociale dans le secteur agricole – KRUS, siège principal),
-Warszawa;
-
-b)
-
-chômage: Ministerstwo Gospodarki, Pracy i Polityki Spolecznej (ministère
-de l’économie, du travail et de la politique sociale – MGPiPS), Warszawa;
-
-c)
-
-prestations familiales et autres prestations non contributives: Ministerstwo
-Gospodarki, Pracy i Polityki Spolecznej (ministère de l’économie, du travail
-et de la politique sociale – MGPiPS), Warszawa
-
-T. Portugal
+L. Portugal
 En relation avec toutes les législations, régimes et branches de sécurité sociale, visés
 dans l’art. 4 du règlement: Departamento de Relações Internacionais de Segurança
 Social, Lisboa
-U. Slovénie
-1. Maladie et maternité: Zavod za zdravsteno zavarovanje Slovenije (institut slovène d’assurance maladie), Ljubljana.
-2. vieillesse, invalidité et décès: Zavod za pokojninsko in invalidsko zavarovanje
-Slovenije (institut slovène d’assurance pension et invalidité), Ljubljana.
-3. chômage: Zavod Republike Slovenije za zaposlovanje (office slovène de
-l’emploi), Ljubljana.
-4. prestations familiales et de maternité: Ministrstvo za delo, družino in socialne
-zadeve (ministère du travail, de la famille et des affaires sociales), Ljubljana.
-5. allocations de décès: Zavod za zdravstveno zavarovanje Slovenije (institut slovène d’assurance maladie), Ljubljana.
+M. Finlande
+1. Assurance maladie et maternité, pensions nationales, allocations familiales,
+allocations de chômage et pensions des salariés: Kansaneläkelaitos / Folkpensionsanstalten, Helsinki
+2. …
+3. Accidents du travail, maladies professionnelles: Tapaturmavakuutuslaitosten
+Liitto/Olycksfallsförsäkringsanstalternas Förbund, Helsinki
+N. Suède
+1. Pour toutes les éventualités, à l’exception des prestations de chômage: Riksförsäkringsverket
+2. Pour les prestations de chômage: Arbetsmarknadsstyrelsen
 
-156
+128
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-V. Slovaquie
-1. Prestations en espèces:
-a)
-
-maladie et maternité: Sociálna poist’ovňa (bureau d’assurance sociale), Bratislava;
-
-b)
-
-invalidité: Sociálna poisťovňa (bureau d’assurance sociale), Bratislava;
-
-c)
-
-vieillesse: Sociálna poisťovňa (bureau d’assurance sociale), Bratislava;
-
-d)
-
-prestations de survie: Sociálna poisťovňa (bureau d’assurance sociale), Bratislava;
-
-e)
-
-accidents du travail et maladies professionnelles: Sociálna poisťovňa (bureau
-d’assurance sociale), Bratislava;
-
-f)
-
-allocations de décès: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky (ministère du travail, des affaires sociales et de la famille de la
-République slovaque), Bratislava;
-
-g)
-
-chômage: Národný úrad práce (office national du travail), Bratislava;
-
-h)
-
-prestations familiales: Ministerstvo práce, sociálnych vecí a rodiny Slovenskej republiky (ministère du travail, des affaires sociales et de la famille de la
-République slovaque), Bratislava.
-
-2. Prestations en nature: Všeobecná zdravotná poisťovňa (société générale d’assurance maladie), Bratislava
-W. Finlande
-1. Assurance maladie et maternité, pensions nationales, allocations familiales,
-allocations de chômage et pensions des salariés: Kansaneläkelaitos / Folkpensionsanstalten, Helsinki
-2. …
-3. Accidents du travail, maladies professionnelles: Tapaturmavakuutuslaitosten
-Liitto/Olycksfallsförsäkringsanstalternas Förbund, Helsinki
-X. Suède
-1. Pour toutes les éventualités, à l’exception des prestations de chômage: Riksförsäkringsverket
-2. Pour les prestations de chômage: Arbetsmarknadsstyrelsen
-Y. Royaume-Uni
+O. Royaume-Uni
 Grande-Bretagne:
 a)
 
@@ -8845,12 +7045,8 @@ Cotisations et prestations en nature pour travailleurs détachés:
 Inland Revenue (administration fiscale), Centre for Non Residents (centre
 pour les non-résidents), Benton Park View, Newcastle upon Tyne, NE98
 1ZZ
-157
 
-0.831.109.268.11
 b)
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 Toutes les autres questions:
 Department for Work and Pensions (ministère du travail et des pensions),
@@ -8896,19 +7092,25 @@ b)
 
 Prévoyance professionnelle: Fonds de garantie
 
+129
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 4. Accidents du travail et maladies professionnelles: Caisse nationale suisse
 d’assurance en cas d’accidents, Lucerne
 5. Chômage: Secrétariat d’État à l’économie, Direction du travail, Berne
 6. Prestations familiales: Office fédéral des assurances sociales, Berne
 
-158
+130
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-Annexe 517
+Annexe 5
 
 Dispositions d’application de conventions bilatérales maintenues
 en vigueur
@@ -8923,17 +7125,12 @@ conventions ne soient maintenues en vigueur par inscription à l’annexe II du 
 II. La clause de dénonciation prévue dans une convention dont certaines dispositions
 sont inscrites dans la présente annexe, est maintenue en ce qui concerne lesdites
 dispositions.
-1. Belgique–République Tchèque
-Pas de convention
-2. Belgique–Danemark
+1. Belgique–Danemark
 L’arrangement du 23 novembre 1978 concernant la renonciation réciproque au
 remboursement en vertu de l’art. 36, par. 3, (prestations en nature en cas de maladie
 et de maternité) du règlement et de l’art. 105, par. 2, (frais de contrôle administratif
 et médical) du règlement d’application
-3. Belgique–Allemagne
-
-17
-
+2. Belgique–Allemagne
 a)
 
 L’arrangement administratif no 2 du 20 juillet 1965 relatif à l’application du
@@ -8952,16 +7149,6 @@ c)
 L’accord du 6 octobre 1964 relatif au remboursement des prestations en nature servies aux pensionnés anciens travailleurs frontaliers en application de
 l’art. 14, par. 3, du règlement no 36/63/CEE et de l’art. 73, par. 4, du règlement no 4 du Conseil de la Communauté économique européenne
 
-Mise à jour selon le prot. du 26 oct. 2004 relatif à l’extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE, en vigueur depuis le
-1er avril 2006 (RO 2009 621).
-
-159
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 d)
 
 L’accord du 29 janvier 1969 sur le recouvrement des cotisations de sécurité
@@ -8972,13 +7159,15 @@ e)
 L’accord du 4 décembre 1975 sur la renonciation au remboursement du
 montant des prestations servies à des chômeurs
 
-4. Belgique–Estonie
-Pas de convention
-5. Belgique–Grèce
+3. Belgique–Espagne
 Néant
-6. Belgique–Espagne
-Néant
-7. Belgique–France
+131
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+4. Belgique–France
 a)
 
 L’arrangement du 22 décembre 1951 concernant l’application de l’art. 23 de
@@ -8995,8 +7184,7 @@ c)
 
 L’accord du 8 juillet 1964 relatif au remboursement des prestations en nature
 servies aux pensionnés anciens frontaliers, en application de l’art. 14, par. 3,
-du règlement no 36/63/CEE et de l’art. 73, par. 4, du règlement no 4 du
-Conseil de la Communauté économique européenne
+du règlement no 36/63/CEE et de l’art. 73, par. 4, du règlement no 4 du Conseil de la Communauté économique européenne
 
 d)
 
@@ -9028,20 +7216,23 @@ L’échange de lettres du 21 novembre 1994 et du 8 février 1995 concernant
 les modalités d’apurement des créances réciproques au titre des art. 93, 94,
 95 et 96 du règlement d’application
 
-160
+5. Belgique–Grèce
+Néant
+6. Belgique–Irlande
+L’échange de lettres du 19 mai 1981 et du 28 juillet 1981 concernant l’art. 36, par. 3,
+et l’art. 70, par. 3, du règlement (renonciation réciproque au remboursement des
+coûts des prestations en nature et des indemnités de chômage en vertu des dispositions des chap. 1 et 6 du titre III du règlement) et l’art. 105, par. 2, du règlement
+d’application (renonciation réciproque au remboursement des frais de contrôle
+administratif et médical)
+
+132
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-8. Belgique–Irlande
-L’échange de lettres du 19 mai 1981 et du 28 juillet 1981 concernant l’art. 36, par. 3,
-et l’art. 70, par. 3, du règlement (renonciation réciproque au remboursement des
-coûts des prestations en nature et des indemnités de chômage en vertu des dispositions des chap. 1 et 6 du titre III du règlement) et l’art. 105, par. 2, du règlement
-d’application (renonciation réciproque au remboursement des frais de contrôle
-administratif et médical)
-9. Belgique–Italie
+7. Belgique–Italie
 a)
 
 Les art. 7, 8, 9, 10, 12, 13, 14, 15,17,18,19, l’art. 24, al. 2 et 3, et l’art. 28,
@@ -9068,13 +7259,7 @@ L’échange de lettres des 10 décembre 1991 et 10 février 1992 concernant le
 remboursement des créances réciproques au titre de l’art. 93 du règlement
 d’application
 
-10. Belgique–Chypre
-Pas de convention.
-11. Belgique–Lettonie
-Pas de convention.
-12. Belgique–Lituanie
-Pas de convention
-13. Belgique–Luxembourg
+8. Belgique–Luxembourg
 a)
 
 …
@@ -9091,16 +7276,9 @@ sociale
 d)
 
 L’accord du 1er août 1975 au sujet de la renonciation au remboursement prévue à l’art. 36, par. 3, du règlement (CEE) no 1408/71 du Conseil, du 14 juin
-1971, des dépenses pour prestations en nature de l’assurance maladie-
-
-161
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-maternité servies aux membres de la famille d’un travailleur qui ne résident
+1971, des dépenses pour prestations en nature de l’assurance maladiematernité servies aux membres de la famille d’un travailleur qui ne résident
 pas dans le même pays que ce dernier
+
 e)
 
 L’accord du 16 avril 1976 au sujet de la renonciation au remboursement des
@@ -9111,15 +7289,10 @@ f)
 
 …
 
-14. Belgique–Hongrie
-Pas de convention.
-15. Belgique–Malte
-Pas de convention
-16. Belgique–Pays-Bas
+9. Belgique–Pays-Bas
 a)
 
-L’accord du 21 mars 1968 relatif à la perception et au recouvrement des cotisations de sécurité sociale, ainsi que l’arrangement administratif du
-25 novembre 1970, pris en exécution dudit accord
+L’accord du 21 mars 1968 relatif à la perception et au recouvrement des cotisations de sécurité sociale, ainsi que l’arrangement administratif du 25 novembre 1970, pris en exécution dudit accord
 
 b)
 
@@ -9129,33 +7302,25 @@ c)
 
 L’accord du 12 août 1982 sur l’assurance maladie, maternité et invalidité
 
-17. Belgique–Autriche
+10. Belgique–Autriche
 Néant
-18. Belgique–Pologne
+133
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+11. Belgique–Portugal
 Néant
-19. Belgique–Portugal
-Néant
-20. Belgique–Slovénie
-Néant.
-21. Belgique–Slovaquie
-Pas de convention
-22. Belgique–Finlande
+12. Belgique–Finlande
 L’échange de lettres des 18 août et 15 septembre 1994 concernant l’art. 36, par. 3, et
 l’art. 63, par. 3, du règlement (CEE) no 1408/71 (remboursement ou renonciation au
 remboursement des dépenses pour prestations en nature) et l’art. 105, par. 2, du
 règlement (CEE) no 574/72 (renonciation au remboursement des frais de contrôle
 administratif et médical)
-
-162
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-23. Belgique–Suède
+13. Belgique–Suède
 Sans objet
-24. Belgique–Royaume-Uni
+14. Belgique–Royaume-Uni
 a)
 
 L’échange de lettres du 4 mai et du 14 juin 1976 concernant l’art. 105, par.
@@ -9169,59 +7334,7 @@ par. 3, du règlement (arrangement relatif au remboursement ou à la renonciatio
 application du titre III, chap. 1, du règlement), modifié par l’échange de lettres du 4 mai et du 23 juillet 1982 [accord relatif au remboursement des dépenses pour prestations servies en application de l’art. 22, par. 1, point a), du
 règlement]
 
-25. République Tchèque–Danemark
-Pas de convention.
-26. République Tchèque–Allemagne
-Pas de convention.
-27. République Tchèque–Estonie
-Pas de convention.
-28. République Tchèque–Grèce
-Néant.
-29. République Tchèque–Espagne
-Néant.
-30. République Tchèque–France
-Néant.
-31. République Tchèque–Irlande
-Pas de convention.
-32. République Tchèque–Italie
-Pas de convention.
-33. République Tchèque–Chypre
-Néant.
-34. République Tchèque–Lettonie
-Pas de convention.
-163
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-35. République Tchèque–Lituanie
-Néant.
-36. République Tchèque–Luxembourg
-Néant.
-37. République Tchèque–Hongrie
-Néant.
-38. République Tchèque–Malte
-Pas de convention.
-39. République Tchèque–Pays-Bas
-Pas de convention.
-40. République Tchèque–Autriche
-Néant.
-41. République Tchèque–Pologne
-Néant.
-42. République Tchèque–Portugal
-Pas de convention.
-43. République Tchèque–Slovénie
-Néant.
-44. République Tchèque–Slovaquie
-Néant.
-45. République Tchèque–Finlande
-Pas de convention.
-46. République Tchèque–Suède
-Pas de convention.
-47. République Tchèque–Royaume-Uni
-Néant
-48. Danemark–Allemagne
+15. Danemark–Allemagne
 a)
 
 Les art. 8 à 14 de l’arrangement du 4 juin 1954 relatif à l’application de la
@@ -9230,55 +7343,42 @@ convention du 14 août 1953
 b)
 
 L’accord du 27 avril 1979 concernant:
+i. la renonciation partielle réciproque au remboursement prévue à
+l’art. 36, par. 3, et à l’art. 63, par. 3, du règlement, ainsi que la renonciation réciproque au remboursement prévue à l’art. 70, par. 3, du règlement et à l’art. 105, par. 2, du règlement d’application (renonciation
+partielle au remboursement des prestations en nature de l’assurance maladie, maternité, accidents du travail et maladies professionnelles, et renonciation au remboursement des dépenses pour prestations de chômage et frais de contrôle administratif et médical)
+ii. l’art. 93, par. 6, du règlement d’application (modalités d’évaluation des
+montants à rembourser pour les prestations en nature de l’assurance maladie-maternité)
 
-164
+16. Danemark–Espagne
+Accord du 1er juillet 1990 concernant la renonciation partielle au remboursement
+prévu à l’art. 36, par. 3, et à l’art. 63, par. 3, du règlement ainsi que la renonciation
+réciproque au remboursement prévue à l’art. 105, par. 2, du règlement d’application
+134
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
-i.
-
-ii.
-
 0.831.109.268.11
 
-la renonciation partielle réciproque au remboursement prévue à
-l’art. 36, par. 3, et à l’art. 63, par. 3, du règlement, ainsi que la renonciation réciproque au remboursement prévue à l’art. 70, par. 3, du règlement et à l’art. 105, par. 2, du règlement d’application (renonciation
-partielle au remboursement des prestations en nature de l’assurance maladie, maternité, accidents du travail et maladies professionnelles, et renonciation au remboursement des dépenses pour prestations de chômage et frais de contrôle administratif et médical)
-l’art. 93, par. 6, du règlement d’application (modalités d’évaluation des
-montants à rembourser pour les prestations en nature de l’assurance maladie-maternité)
-
-49. Danemark–Estonie
-Pas de convention
-50. Danemark–Grèce
-Accord du 8 mai 1986 concernant la renonciation partielle au remboursement prévue
-à l’art. 36, par. 3, et à l’art. 63, par. 3, du règlement ainsi que la renonciation réciproque au remboursement prévue à l’art. 105, par. 2, du règlement d’application
 (renonciation partielle au remboursement des dépenses pour les prestations en nature
 servies en cas de maladie, maternité, accidents du travail ou maladies professionnelles et renonciation au remboursement des frais de contrôle administratif et médical)
-51. Danemark–Espagne
-Accord du 1er juillet 1990 concernant la renonciation partielle au remboursement
-prévu à l’art. 36, par. 3, et à l’art. 63, par. 3, du règlement ainsi que la renonciation
-réciproque au remboursement prévue à l’art. 105, par. 2, du règlement d’application
-(renonciation partielle au remboursement des dépenses pour les prestations en nature
-servies en cas de maladie, maternité, accidents du travail ou maladies professionnelles et renonciation au remboursement des frais de contrôle administratif et médical)
-52. Danemark–France
+17. Danemark–France
 L’arrangement du 29 juin 1979 et l’arrangement additionnel du 2 juin 1993 concernant la renonciation partielle au remboursement au titre de l’art. 36, par. 3, et de
 l’art. 63, par. 3, du règlement et la renonciation réciproque au remboursement au
 titre de l’art. 105, par. 2, du règlement d’application (renonciation partielle au remboursement des dépenses pour les prestations en nature servies en cas de maladie, de
 maternité, d’accident du travail et de maladie professionnelle et renonciation au
 remboursement des dépenses pour frais de contrôle administratif et médical)
-53. Danemark–Irlande
+18. Danemark–Grèce
+Accord du 8 mai 1986 concernant la renonciation partielle au remboursement prévue
+à l’art. 36, par. 3, et à l’art. 63, par. 3, du règlement ainsi que la renonciation réciproque au remboursement prévue à l’art. 105, par. 2, du règlement d’application
+(renonciation partielle au remboursement des dépenses pour les prestations en nature
+servies en cas de maladie, maternité, accidents du travail ou maladies professionnelles et renonciation au remboursement des frais de contrôle administratif et médical)
+19. Danemark–Irlande
 L’échange de lettres des 22 décembre 1980 et 11 février 1981 concernant la renonciation réciproque au remboursement des prestations en nature de l’assurance maladie, maternité, accidents du travail et maladies professionnelles et des prestations de
 chômage ainsi que des frais de contrôle administratif et médical (art. 36, par. 3,
-165
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 art. 63, par. 3, et art. 70, par. 3, du règlement et art. 105, par. 2, du règlement
 d’application)
-54. Danemark–Italie
+20. Danemark–Italie
 a)
 
 b)
@@ -9293,22 +7393,18 @@ en nature de l’assurance maladie, maternité, accidents du travail et maladies
 professionnelles) et à l’art. 105 du règlement (CEE) no 574/72 (frais de
 contrôle administratif et médical)
 
-55. Danemark–Chypre
-Pas de convention.
-56. Danemark–Lettonie
-Pas de convention.
-57. Danemark–Lituanie
-Pas de convention
-58. Danemark–Luxembourg
+21. Danemark–Luxembourg
 L’accord du 19 juin 1978 concernant la renonciation réciproque au remboursement
 prévue à l’art. 36, par. 3, à l’art. 63, par. 3, et à l’art. 70, par. 3, du règlement ainsi
 qu’à l’art. 105, par. 2, du règlement d’application (dépenses pour prestations en
+135
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 nature en cas de maladie, maternité, accidents du travail et maladies professionnelles, dépenses pour prestations de chômage et frais de contrôle administratif et médical)
-59. Danemark–Hongrie
-Pas de convention.
-60. Danemark–Malte
-Pas de convention
-61. Danemark–Pays-Bas
+22. Danemark–Pays-Bas
 a)
 
 L’échange de lettres des 30 mars et 25 avril 1979 concernant l’art. 36, par. 3,
@@ -9318,54 +7414,41 @@ b)
 
 L’échange de lettres des 30 mars et 25 avril 1979 concernant l’art. 70, par. 3,
 du règlement et l’art. 105, par. 2, du règlement d’application (renonciation
+au remboursement des dépenses pour prestations servies en application de
+l’art. 69 du règlement et des frais de contrôle administratif et médical)
 
-166
+23. Danemark–Autriche
+Accord du 13 février 1995 concernant le remboursement des dépenses dans le domaine de la sécurité sociale
+24. Danemark–Portugal
+L’accord du 17 avril 1998 concernant la renonciation partielle au remboursement
+des dépenses conformément aux art. 36 et 63 du règlement (CEE) no 1408/71 (prestations en nature de l’assurance maladie, maternité, accidents du travail et maladies
+professionnelles) et à l’art. 105 du règlement (CEE) no 574/72 (frais de contrôle
+administratif et médical)
+25. Danemark–Finlande
+Art. 23 de la convention nordique de sécurité sociale du 15 juin 1992: accord de
+renonciation réciproque au remboursement en vertu des art. 36, par. 3, 63, par. 3, et
+70, par. 3, du règlement (dépenses pour prestations en nature en cas de maladie et de
+maternité, d’accidents du travail et de maladies professionnelles et prestations de
+chômage) ainsi que de l’art. 105, par. 2, du règlement d’application (frais de contrôle
+administratif et médical)
+26. Danemark–Suède
+Art. 23 de la convention nordique de sécurité sociale du 15 juin 1992: accord de
+renonciation réciproque au remboursement en vertu des art. 36, par. 3, 63, par. 3, et
+70, par. 3, du règlement (dépenses pour prestations en nature en cas de maladie et de
+maternité, d’accidents du travail et de maladies professionnelles et prestations de
+chômage) ainsi que de l’art. 105, par. 2, du règlement d’application (frais de contrôle
+administratif et médical)
+27. Danemark–Royaume-Uni
+1. L’échange de lettres du 30 mars et du 19 avril 1977 tel que modifié par l’échange
+de lettres du 8 novembre 1989 et du 10 janvier 1990, concernant l’art. 36, par. 3,
+l’art. 63, par. 3, et l’art. 70, par. 3, du règlement et l’art. 105, par. 2, du règlement
+d’application (renonciation au remboursement de:
+136
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
-
-au remboursement des dépenses pour prestations servies en application de
-l’art. 69 du règlement et des frais de contrôle administratif et médical)
-62. Danemark–Autriche
-Accord du 13 février 1995 concernant le remboursement des dépenses dans le domaine de la sécurité sociale
-63. Danemark–Pologne
-Pas de convention
-64. Danemark–Portugal
-L’accord du 17 avril 1998 concernant la renonciation partielle au remboursement
-des dépenses conformément aux art. 36 et 63 du règlement (CEE) no 1408/71 (prestations en nature de l’assurance maladie, maternité, accidents du travail et maladies
-professionnelles) et à l’art. 105 du règlement (CEE) no 574/72 (frais de contrôle
-administratif et médical)
-65. Danemark–Slovénie
-Néant.
-66. Danemark–Slovaquie
-Pas de convention
-67. Danemark–Finlande
-Art. 23 de la convention nordique de sécurité sociale du 15 juin 1992: accord de
-renonciation réciproque au remboursement en vertu des art. 36, par. 3, 63, par. 3, et
-70, par. 3, du règlement (dépenses pour prestations en nature en cas de maladie et de
-maternité, d’accidents du travail et de maladies professionnelles et prestations de
-chômage) ainsi que de l’art. 105, par. 2, du règlement d’application (frais de contrôle
-administratif et médical)
-68. Danemark–Suède
-Art. 23 de la convention nordique de sécurité sociale du 15 juin 1992: accord de
-renonciation réciproque au remboursement en vertu des art. 36, par. 3, 63, par. 3, et
-70, par. 3, du règlement (dépenses pour prestations en nature en cas de maladie et de
-maternité, d’accidents du travail et de maladies professionnelles et prestations de
-chômage) ainsi que de l’art. 105, par. 2, du règlement d’application (frais de contrôle
-administratif et médical)
-69. Danemark–Royaume-Uni
-1. L’échange de lettres du 30 mars et du 19 avril 1977 tel que modifié par l’échange
-de lettres du 8 novembre 1989 et du 10 janvier 1990, concernant l’art. 36, par. 3,
-l’art. 63, par. 3, et l’art. 70, par. 3, du règlement et l’art. 105, par. 2, du règlement
-d’application (renonciation au remboursement de:
-
-167
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 a)
 
@@ -9384,26 +7467,9 @@ d’application)
 2. L’échange de lettres des 5 mars et 10 septembre 1984 concernant la nonapplication aux travailleurs non salariés des accords relatifs à la renonciation au
 remboursement des prestations de chômage servies en application de l’art. 69 du
 règlement dans les relations avec Gibraltar
-70. Allemagne–Estonie
-Pas de convention
-71. Allemagne–Grèce
-a)
-
-Les art. 1 et 3 à 6 de l’arrangement administratif du 19 octobre 1962 et le
-deuxième arrangement administratif du 23 octobre 1972 concernant la
-convention sur l’assurance contre le chômage du 31 mai 1961
-
-b)
-
-L’accord du 11 mai 1981 concernant le remboursement des allocations familiales
-
-c)
-
-L’accord du 11 mars 1982 relatif au remboursement des dépenses pour prestations en nature en cas de maladie
-
-72 Allemagne–Espagne
+28. Allemagne–Espagne
 Sans objet
-73. Allemagne–France
+29. Allemagne–France
 a)
 
 Les art. 2 à 4 et 22 à 28 de l’arrangement administratif no 2 du 31 janvier
@@ -9435,19 +7501,32 @@ L’accord du 26 mai 1981 concernant la mise en œuvre de l’art. 105, par. 2,
 du règlement d’application (renonciation au remboursement des frais de
 contrôle administratif et médical)
 
-168
+30. Allemagne–Grèce
+a)
 
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
+Les art. 1 et 3 à 6 de l’arrangement administratif du 19 octobre 1962 et le
+deuxième arrangement administratif du 23 octobre 1972 concernant la convention sur l’assurance contre le chômage du 31 mai 1961
+
+b)
+
+L’accord du 11 mai 1981 concernant le remboursement des allocations familiales
+
+c)
+
+L’accord du 11 mars 1982 relatif au remboursement des dépenses pour prestations en nature en cas de maladie
+
+137
 
 0.831.109.268.11
 
-74. Allemagne–Irlande
+Assurance-vieillesse et survivants, assurance-invalidité
+
+31. Allemagne–Irlande
 L’accord du 20 mars 1981 concernant l’art. 36, par. 3, l’art. 63, par. 3, et l’art. 70,
 par. 3, du règlement (renonciation réciproque au remboursement du coût des prestations en nature en cas de maladie, maternité, accidents du travail et maladies professionnelles, et des prestations de chômage) et l’art. 105, par. 2, du règlement
 d’application (renonciation réciproque au remboursement des frais de contrôle
 administratif et médical)
-75. Allemagne–Italie
+32. Allemagne–Italie
 a)
 
 L’art. 14, l’art. 17, par. 1, les art. 18 et 42, l’art. 45, par. 1, et l’art. 46 de
@@ -9470,13 +7549,7 @@ d)
 
 Accord du 3 avril 2000 concernant la perception et le recouvrement de cotisations de sécurité sociale
 
-76. Allemagne–Chypre
-Pas de convention.
-77. Allemagne–Lettonie
-Pas de convention.
-78. Allemagne–Lituanie
-Pas de convention
-79. Allemagne–Luxembourg
+33. Allemagne–Luxembourg
 a)
 
 Les art. 1 et 2 de l’accord du 27 juin 1963 relatif à l’application de l’art. 73,
@@ -9494,11 +7567,6 @@ c)
 L’accord du 14 octobre 1975 concernant la renonciation au remboursement
 des frais de contrôle administratif et médical pris en application de l’art. 105,
 par. 2, du règlement d’application
-169
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 d)
 
@@ -9510,14 +7578,17 @@ e)
 L’accord du 25 janvier 1990 relatif à l’application de l’art. 20 et de l’art. 22
 par. 1, points b) et c), du règlement
 
-80. Allemagne–Hongrie
-Néant.
-81. Allemagne–Malte
-Pas de convention
-82. Allemagne–Pays-Bas
+34. Allemagne–Pays-Bas
 a)
 
+138
+
 L’art. 9, l’art. 10, par. 2 à 5, les art. 17, 18, 19 et 21 de l’arrangement administratif no 1 du 18 juin 1954 concernant la convention du 29 mars 1951 (assurance maladie et paiement des pensions et rentes)
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
 
 b)
 
@@ -9557,48 +7628,18 @@ h)
 L’accord du 15 février 1982 relatif à l’application de l’art. 20 du règlement
 aux membres de la famille des travailleurs frontaliers
 
-83. Allemagne–Autriche
+35. Allemagne–Autriche
 a) Section II point 1 et section III de l’arrangement du 2 août 1979 sur
 l’application de la Convention d’assurance chômage du 19 juillet 1978
 b) Arrangement du 21 avril 1999 relatif au remboursement des dépenses en matière de sécurité sociale
-
-170
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-84. Allemagne–Pologne
-a)
-
-L’accord du 11 janvier 1977 sur l’application de la Convention du 9 octobre
-1975 relatif aux pensions de vieillesse et à l’indemnisation des accidents du
-travail.
-
-b)
-
-L’art. 5 de l’accord du 19 décembre 1995 sur l’application de la convention
-du 8 décembre 1990 relative à la sécurité sociale en ce qui concerne les
-paiements effectués par les organismes de liaison.
-
-c)
-
-L’art. 26 de l’accord du 24 octobre 1996 sur la renonciation au remboursement des coûts de visites médicales, d’observation et des frais de déplacement des médecins et des personnes assurées aux fins des prestations en
-espèces en cas de maladie et de maternité
-
-85 Allemagne–Portugal
+36. Allemagne–Portugal
 L’accord du 10 février 1998 relatif au remboursement des dépenses pour prestations
 en nature de l’assurance maladie
-86. Allemagne–Slovénie
-Néant.
-87. Allemagne–Slovaquie
-Pas de convention
-88. Allemagne–Finlande
+37. Allemagne–Finlande
 Néant
-89. Allemagne–Suède
+38. Allemagne–Suède
 Néant
-90. Allemagne–Royaume-Uni
+39. Allemagne–Royaume-Uni
 a)
 
 Les art. 8, 9, 25 à 27 et 29 à 32 de l’arrangement du 10 décembre 1964 relatif à l’application de la convention du 20 avril 1960
@@ -9608,173 +7649,60 @@ b)
 L’accord du 29 avril 1977 concernant la renonciation au remboursement des
 dépenses pour prestations en nature en cas de maladie, maternité, accident
 du travail et maladie professionnelle, des dépenses pour prestations de chômage et des frais de contrôle administratif et médical
+139
 
+0.831.109.268.11
 c)
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 L’échange de lettres des 18 juillet et 28 septembre 1983 concernant la nonapplication aux travailleurs non salariés des accords relatifs à la renonciation
 au remboursement des prestations de chômage servies en application de
 l’art. 69 du règlement dans les relations avec Gibraltar
 
-91. Estonie–Grèce
-Pas de convention.
-
-171
-
-0.831.109.268.11
-92. Estonie–Espagne
-Pas de convention.
-93. Estonie–France
-Pas de convention.
-94. Estonie–Irlande
-Pas de convention.
-95. Estonie–Italie
-Pas de convention.
-96. Estonie–Chypre
-Pas de convention.
-97. Estonie–Lettonie
-Néant.
-98. Estonie–Lituanie
-Néant.
-99. Estonie–Luxembourg
-Pas de convention.
-100. Estonie–Hongrie
-Pas de convention.
-101. Estonie–Malte
-Pas de convention.
-102. Estonie–Pays-Bas
-Pas de convention.
-103. Estonie–Autriche
-Pas de convention.
-104. Estonie–Pologne
-Pas de convention.
-105. Estonie–Portugal
-Pas de convention.
-106. Estonie–Slovénie
-Pas de convention.
-172
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-107. Estonie–Slovaquie
-Pas de convention.
-108. Estonie–Finlande
-Néant.
-109. Estonie–Suède
-Néant.
-110. Estonie–Royaume-Uni
-Pas de convention
-111. Grèce–Espagne
-Sans objet
-112. Grèce–France
-Néant.
-113. Grèce–Irlande
-Sans objet
-114. Grèce–Italie
-Sans objet
-115. Grèce–Chypre
-Néant.
-116. Grèce–Lettonie
-Pas de convention.
-117. Grèce–Lituanie
-Pas de convention
-118. Grèce–Luxembourg
-Sans objet
-119. Grèce–Hongrie
-Pas de convention.
-120. Grèce–Malte
-Pas de convention
-
-173
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-121. Grèce–Pays-Bas
-L’échange de lettres du 8 septembre 1992 et du 30 juin 1993 concernant les méthodes de remboursement entre institutions
-122. Grèce–Autriche
-L’accord concernant la renonciation au remboursement des frais de contrôle administratif et médical visée à l’art. 105, par. 2, du règlement d’application sous forme
-d’un document écrit daté du 29 avril 1999
-123. Grèce–Pologne
+40. Espagne–France
 Néant
-124. Grèce–Portugal
+41. Espagne–Grèce
 Sans objet
-125. Grèce–Slovénie
-Pas de convention.
-126. Grèce–Slovaquie
-Néant
-127. Grèce–Finlande
-Néant
-128. Grèce–Suède
-Néant
-129. Grèce–Royaume-Uni
+42. Espagne–Irlande
 Sans objet
-130. Espagne–France
-Néant
-131. Espagne–Irlande
-Sans objet
-132. Espagne–Italie
+43. Espagne–Italie
 Accord relatif à une nouvelle procédure pour l’amélioration et la simplification du
 remboursement des frais de santé, du 21 novembre 1997 portant sur l’art. 36, par. 3,
 du règlement (remboursement des prestations de maladie et maternité en nature) et
 les art. 93, 94, 95, 100 et l’art. 102, par. 5, du règlement d’application (modalités de
 remboursement des prestations de l’assurance maladie-maternité et créances arriérées)
+44. Espagne–Luxembourg
+Néant
+45. Espagne–Pays-Bas
+L’accord du 21 février 2000 entre les Pays-Bas et l’Espagne facilitant la renonciation réciproque des créances concernant les prestations d’assurance maladie et
+maternité dans l’application des dispositions des règlements (CEE) no 1408/71 et
+(CEE) no 574/72
+46. Espagne–Autriche
+Néant
+47. Espagne–Portugal
+Les art. 42, 43 et 44 de l’arrangement administratif du 22 mai 1970
+48. Espagne–Finlande
+Néant
+49. Espagne–Suède
+Néant
 
-174
+140
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-133. Espagne–Chypre
-Pas de convention.
-134. Espagne–Lettonie
-Pas de convention.
-135. Espagne–Lituanie
-Pas de convention
-136. Espagne–Luxembourg
-Néant
-137. Espagne–Hongrie
-Pas de convention.
-138. Espagne–Malte
-Pas de convention
-139. Espagne–Pays-Bas
-L’accord du 21 février 2000 entre les Pays-Bas et l’Espagne facilitant la renonciation réciproque des créances concernant les prestations d’assurance maladie et
-maternité dans l’application des dispositions des règlements (CEE) no 1408/71 et
-(CEE) no 574/72
-140. Espagne–Autriche
-Néant
-141. Espagne–Pologne
-Néant
-142. Espagne–Portugal
-Les art. 42, 43 et 44 de l’arrangement administratif du 22 mai 1970
-143. Espagne–Slovénie
-Pas de convention.
-144. Espagne–Slovaquie
-Pas de convention
-145. Espagne–Finlande
-Néant
-146. Espagne–Suède
-Néant
-175
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-147. Espagne–Royaume-Uni
+50. Espagne–Royaume-Uni
 L’accord du 18 juin 1998 concernant le remboursement des dépenses pour les prestations en nature servies conformément aux dispositions des règlements (CEE)
 no 1408/71 et (CEE) no 574/72
-148. France–Irlande
+51. France–Grèce
+Néant
+52. France–Irlande
 L’échange de lettres des 30 juillet et 26 septembre 1980 concernant la renonciation
 réciproque au remboursement des prestations de chômage (art. 70, par. 3, du règlement)
-149. France–Italie
+53. France–Italie
 a)
 
 Les art. 2 à 4 de l’arrangement administratif du 12 avril 1950 relatif à
@@ -9803,13 +7731,7 @@ L’accord du 28 juin 2000 concernant la renonciation au remboursement des
 dépenses visée à l’art. 105, par. 1, du règlement (CEE) no 574/72 pour les
 frais de contrôle administratif et médical visés à l’art. 51 du règlement susmentionné
 
-150. France–Chypre
-Pas de convention.
-151. France–Lettonie
-Pas de convention.
-152. France–Lituanie
-Pas de convention
-153. France–Luxembourg
+54. France–Luxembourg
 a)
 
 L’accord du 24 février 1962 conclu en application de l’art. 51 du règlement
@@ -9820,22 +7742,20 @@ b)
 
 L’accord du 2 juillet 1976 au sujet de la renonciation au remboursement
 prévue à l’art. 36, par. 3, du règlement (CEE) no 1408/71 du Conseil, du
-
-176
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 14 juin 1971, des dépenses pour prestations en nature de l’assurance maladie-maternité servies aux membres de la famille d’un travailleur qui ne résident pas dans le même pays que ce dernier
+
 c)
 
 L’accord du 2 juillet 1976 au sujet de la renonciation au remboursement
 prévue à l’art. 36, par. 3, du règlement (CEE) no 1408/71 du Conseil, du
+141
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 14 juin 1971, des dépenses pour prestations en nature de l’assurance maladie-maternité servies aux anciens travailleurs frontaliers, aux membres de
 leur famille ou à leurs survivants
-
 d)
 
 L’accord du 2 juillet 1976 au sujet de la renonciation au remboursement des
@@ -9846,11 +7766,7 @@ e)
 L’échange de lettres des 17 juillet et 20 septembre 1995 concernant les modalités d’apurement des créances réciproques au titre des art. 93, 95 et 96 du
 règlement d’application
 
-154. France–Hongrie
-Pas de convention.
-155. France–Malte
-Pas de convention
-156. France–Pays-Bas
+55. France–Pays-Bas
 a)
 
 L’accord du 28 avril 1997 concernant la renonciation au remboursement des
@@ -9870,30 +7786,14 @@ de liquidation des créances réciproques en ce qui concerne les prestations de
 maladie conformément aux dispositions des règlements (CEE) no 1408/71 et
 (CEE) no 574/72
 
-157. France–Autriche
+56. France–Autriche
 Néant
-158. France–Pologne
-Néant
-159. France–Portugal
+57. France–Portugal
 L’accord du 28 avril 1999 concernant les règles détaillées spéciales régissant la
 gestion et la liquidation des créances réciproques relatives aux traitements médicaux
-177
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 conformément aux dispositions des règlements (CEE) no 1408/71 et (CEE)
 no 574/72
-160. France–Slovénie
-Néant.
-161. France–Slovaquie
-Néant
-162. France–Finlande
-Sans objet
-163. France–Suède
-Néant
-164. France–Royaume-Uni
+58. France–Royaume-Uni
 a)
 
 L’échange de lettres du 25 mars et du 28 avril 1997 concernant l’art. 105,
@@ -9906,29 +7806,50 @@ L’accord du 8 décembre 1998 concernant les méthodes spécifiques de fixation
 conformément aux dispositions des règlements (CEE) no 1408/71 et (CEE)
 no 574/72
 
-165. Irlande–Italie
+58bis. France–Finlande
 Sans objet
-166. Irlande–Chypre
-Pas de convention.
-167. Irlande–Lettonie
-Pas de convention.
-168. Irlande–Lituanie
-Pas de convention
-169. Irlande–Luxembourg
-L’échange de lettres du 26 septembre 1975 et du 5 août 1976 concernant l’art. 36,
-par. 3, et l’art. 63, par. 3, du règlement et l’art. 105, par. 2, du règlement d’application (renonciation au remboursement des prestations en nature servies en application du titre III chap. 1 ou 4 du règlement, ainsi que des frais de contrôle administratif et médical visés par l’art. 105 du règlement d’application)
-170. Irlande–Hongrie
-Pas de convention.
-178
+
+142
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-171. Irlande–Malte
-Pas de convention
-172. Irlande–Pays-Bas
+58ter. France–Suède
+Néant
+59. Grèce–Irlande
+Sans objet
+60. Grèce–Italie
+Sans objet
+61. Grèce–Luxembourg
+Sans objet
+62. Grèce–Pays-Bas
+L’échange de lettres du 8 septembre 1992 et du 30 juin 1993 concernant les méthodes de remboursement entre institutions
+63. Grèce–Autriche
+L’accord concernant la renonciation au remboursement des frais de contrôle administratif et médical visée à l’art. 105, par. 2, du règlement d’application sous forme
+d’un document écrit daté du 29 avril 1999
+64. Grèce–Portugal
+Sans objet
+65. Grèce–Finlande
+Néant
+66. Grèce–Suède
+Néant
+67. Grèce–Royaume-Uni
+Sans objet
+68. Irlande–Italie
+Sans objet
+69. Irlande–Luxembourg
+L’échange de lettres du 26 septembre 1975 et du 5 août 1976 concernant l’art. 36,
+par. 3, et l’art. 63, par. 3, du règlement et l’art. 105, par. 2, du règlement d’application (renonciation au remboursement des prestations en nature servies en application du titre III chap. 1 ou 4 du règlement, ainsi que des frais de contrôle administratif et médical visés par l’art. 105 du règlement d’application)
+
+143
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+70. Irlande–Pays-Bas
 a)
 
 L’échange de lettres du 28 juillet et du 10 octobre 1978 concernant l’art. 36,
@@ -9943,47 +7864,25 @@ par. 3, du règlement (renonciation au remboursement des prestations servies
 en application de l’art. 69 du règlement) et l’art. 105, par. 2, du règlement
 d’application (renonciation au remboursement des frais de contrôle administratif et médical visés à l’art. 105 du règlement d’application)
 
-173. Irlande–Autriche
+71. Irlande–Autriche
 Arrangement du 25 avril 2000 relatif au remboursement des dépenses en matière de
 sécurité sociale
-174. Irlande–Pologne
-Pas de convention
-175. Irlande–Portugal
+72. Irlande–Portugal
 Sans objet
-176. Irlande–Slovénie
-Pas de convention.
-177. Irlande–Slovaquie
-Pas de convention
-178. Irlande–Finlande
+73. Irlande–Finlande
 Sans objet
-179. Irlande–Suède
+74. Irlande–Suède
 L’accord du 8 novembre 2000 relatif à la renonciation au remboursement des dépenses pour prestations en nature en cas de maladie, maternité, accidents du travail et
 maladies professionnelles, ainsi que des frais de contrôle administratif et médical
-180. Irlande–Royaume-Uni
+75. Irlande–Royaume-Uni
 L’échange de lettres du 9 juillet 1975 concernant l’art. 36, par. 3, et l’art. 63, par. 3,
 du règlement (arrangement relatif au remboursement ou à la renonciation au remboursement des dépenses pour prestations en nature servies en application du titre III
 chap. 1 ou 4 du règlement) et l’art. 105, par. 2, du règlement d’application (renonciation au remboursement des frais de contrôle administratif et médical)
-179
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-181. Italie–Chypre
-Pas de convention.
-182. Italie–Lettonie
-Pas de convention.
-183. Italie–Lituanie
-Pas de convention
-184. Italie–Luxembourg
+76. Italie–Luxembourg
 L’art. 4, par. 5 et 6, de l’arrangement administratif du 19 janvier 1955 relatif aux
 modalités d’application de la convention générale sur la sécurité sociale (assurance
 maladie des travailleurs agricoles)
-185. Italie–Hongrie
-Pas de convention.
-186. Italie–Malte
-Pas de convention
-187. Italie–Pays-Bas
+77. Italie–Pays-Bas
 a)
 
 L’art. 9, al. 3, et l’art. 11, al. 3, de l’arrangement administratif du 11 février
@@ -9995,141 +7894,33 @@ b)
 L’accord du 27 juin 1963 concernant l’application de l’art. 75, par. 3, du règlement no 4 (remboursement des prestations en nature servies aux titulaires
 de pensions et de rentes et aux membres de leur famille)
 
-c)
-
-L’accord du 24 décembre 1996 / 27 février 1997 concernant l’art. 36, par. 3,
-et l’art. 63, par. 3, du règlement
-
-188. Italie–Autriche
-Néant
-189. Italie–Pologne
-Pas de convention
-190. Italie–Portugal
-Sans objet
-191. Italie–Slovénie
-Néant.
-192. Italie–Slovaquie
-Pas de convention
-180
+144
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
+c)
+
 0.831.109.268.11
 
-193. Italie–Finlande
-Sans objet
-194. Italie–Suède
+L’accord du 24 décembre 1996 / 27 février 1997 concernant l’art. 36, par. 3,
+et l’art. 63, par. 3, du règlement
+
+78. Italie–Autriche
 Néant
-195. Italie–Royaume-Uni
+79. Italie–Portugal
+Sans objet
+80. Italie–Finlande
+Sans objet
+81. Italie–Suède
+Néant
+82. Italie–Royaume-Uni
 L’échange de lettres du 1er et du 16 février 1995 concernant l’art. 36, par. 3, et
 l’art. 63, par. 3, du règlement (remboursement ou renonciation au remboursement
 des dépenses pour prestations en nature) et l’art. 105, par. 2, du règlement
 d’application (renonciation au remboursement des frais de contrôle administratif et
 médical)
-196. Chypre–Lettonie
-Pas de convention.
-197. Chypre–Lituanie
-Pas de convention.
-198. Chypre–Luxembourg
-Sans objet.
-199. Chypre–Hongrie
-Pas de convention.
-200. Chypre–Malte
-Pas de convention.
-201. Chypre–Pays-Bas
-Pas de convention.
-202. Chypre–Autriche
-Néant.
-203. Chypre–Pologne
-Pas de convention.
-204. Chypre–Portugal
-Pas de convention.
-205. Chypre–Slovénie
-Pas de convention.
-
-181
-
-0.831.109.268.11
-206. Chypre–Slovaquie
-Néant.
-207. Chypre–Finlande
-Pas de convention.
-208. Chypre–Suède
-Pas de convention.
-209. Chypre–Royaume-Uni
-Néant
-210. Lettonie–Lituanie
-Néant.
-211. Lettonie–Luxembourg
-Pas de convention.
-212. Lettonie–Hongrie
-Pas de convention.
-213. Lettonie–Malte
-Pas de convention.
-214. Lettonie–Pays-Bas
-Pas de convention.
-215. Lettonie–Autriche
-Pas de convention.
-216. Lettonie–Pologne
-Pas de convention.
-217. Lettonie–Portugal
-Pas de convention.
-218. Lettonie–Slovénie
-Pas de convention.
-219. Lettonie–Slovaquie
-Pas de convention.
-220. Lettonie–Finlande
-Néant.
-182
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-221. Lettonie–Suède
-Néant.
-222. Lettonie–Royaume-Uni
-Pas de convention
-223. Lituanie–Luxembourg
-Pas de convention.
-224. Lituanie–Hongrie
-Pas de convention.
-225. Lituanie–Malte
-Pas de convention.
-226. Lituanie–Pays-Bas
-Pas de convention.
-227. Lituanie–Autriche
-Pas de convention.
-228. Lituanie–Pologne
-Pas de convention.
-229. Lituanie–Portugal
-Pas de convention.
-230. Lituanie–Slovénie
-Pas de convention.
-231. Lituanie–Slovaquie
-Pas de convention.
-232. Lituanie–Finlande
-Néant.
-233. Lituanie–Suède
-Néant.
-234. Lituanie–Royaume-Uni
-Pas de convention
-
-183
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-235. Luxembourg–Hongrie
-Pas de convention.
-236. Luxembourg–Malte
-Pas de convention
-237. Luxembourg–Pays-Bas
+83. Luxembourg–Pays-Bas
 a)
 
 L’accord du 1er novembre 1976 concernant la renonciation au remboursement des frais de contrôle administratif et médical, pris en application de
@@ -10147,32 +7938,25 @@ c)
 L’accord du 20 décembre 1978 concernant la perception et le recouvrement
 des cotisations de sécurité sociale
 
-238. Luxembourg–Autriche
+84. Luxembourg–Autriche
 Accord du 22 juin 1995 sur le remboursement des dépenses dans le domaine de la
 sécurité sociale
-239. Luxembourg–Pologne
+85. Luxembourg–Portugal
 Néant
-240. Luxembourg–Portugal
-Néant
-241. Luxembourg–Slovénie
-Néant.
-242. Luxembourg–Slovaquie
-Pas de convention
-243. Luxembourg–Finlande
+86. Luxembourg–Finlande
 Dispositions en matière de remboursement, du 24 février 1994, prises en vertu de
 l’art. 36, par. 3, et de l’art. 63, par. 3, du règlement
-244. Luxembourg–Suède
-Arrangement du 27 novembre 1996 sur le remboursement des dépenses en matière
-de sécurité sociale
 
-184
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
+145
 
 0.831.109.268.11
 
-245. Luxembourg–Royaume-Uni
+Assurance-vieillesse et survivants, assurance-invalidité
+
+87. Luxembourg–Suède
+Arrangement du 27 novembre 1996 sur le remboursement des dépenses en matière
+de sécurité sociale
+88. Luxembourg–Royaume-Uni
 a)
 
 L’échange de lettres du 28 novembre 1975 et du 18 décembre 1975 concernant l’art. 70, par. 3, du règlement (renonciation au remboursement des prestations servies en application de l’art. 63 du règlement)
@@ -10181,7 +7965,7 @@ b)
 
 L’échange de lettres du 18 décembre 1975 et du 20 janvier 1976 concernant
 l’art. 36, par. 3, et l’art. 63, par. 3, du règlement et l’art. 105, par. 2, du règlement d’application (renonciation au remboursement des prestations en
-nature servies en vertu des chapitres 1 ou 4 du titre III du règlement ainsi
+nature servies en vertu des chapitres 1er ou 4 du titre III du règlement ainsi
 que des frais de contrôle administratif et médical visés à l’art. 105 du règlement d’application)
 
 c)
@@ -10189,56 +7973,10 @@ c)
 L’échange de lettres des 18 juillet et 27 octobre 1983 concernant la nonapplication de l’accord mentionné au point a), aux travailleurs non salariés
 qui se déplacent entre le Luxembourg et Gibraltar
 
-246. Hongrie–Malte
-Pas de convention.
-247. Hongrie–Pays-Bas
-Néant.
-248. Hongrie–Autriche
-Néant.
-249. Hongrie–Pologne
-Néant.
-250. Hongrie–Portugal
-Pas de convention.
-251. Hongrie–Slovénie
-Néant.
-252. Hongrie–Slovaquie
-Néant.
-253. Hongrie–Finlande
-Néant.
-254. Hongrie–Suède
-Néant.
-255. Hongrie–Royaume-Uni
-Néant
-185
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-256. Malte–Pays-Bas
-Pas de convention.
-257. Malte–Autriche
-Pas de convention.
-258. Malte–Pologne
-Pas de convention.
-259. Malte–Portugal
-Pas de convention.
-260. Malte–Slovénie
-Pas de convention.
-261. Malte–Slovaquie
-Pas de convention.
-262. Malte–Finlande
-Pas de convention.
-263. Malte–Suède
-Pas de convention.
-264. Malte–Royaume-Uni
-Néant
-265. Pays-Bas–Autriche
+89. Pays-Bas–Autriche
 Accord du 17 novembre 1993 concernant le remboursement des coûts de sécurité
 sociale
-266. Pays-Bas–Pologne
-Pas de convention
-267. Pays-Bas–Portugal
+90. Pays-Bas–Portugal
 a)
 
 Les art. 33 et 34 de l’arrangement administratif du 9 mai 1980
@@ -10248,24 +7986,13 @@ b)
 L’accord du 11 décembre 1987 concernant le remboursement des prestations
 en nature en cas de maladie et de maternité
 
-268. Pays-Bas–Slovénie
-Néant.
-269. Pays-Bas–Slovaquie
-Néant
-186
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-270. Pays-Bas–Finlande
+91. Pays-Bas–Finlande
 Dispositions en matière de remboursement, du 26 janvier 1994, prises en vertu de
 l’art. 36, par. 3, et de l’art. 63, par. 3, du règlement
-271. Pays-Bas–Suède
+92. Pays-Bas–Suède
 L’accord du 28 juin 2000 relatif au remboursement des coûts des prestations en
 nature dans le cadre du titre III, chap. 1, du règlement
-272. Pays-Bas–Royaume-Uni
+93. Pays-Bas–Royaume-Uni
 a)
 
 L’art. 3 2e phrase de l’arrangement administratif du 12 juin 1956 pour
@@ -10277,21 +8004,23 @@ L’échange de lettres du 25 avril et du 26 mai 1986 concernant l’art. 36,
 par. 3, du règlement (remboursement ou renoncement au remboursement des
 dépenses pour prestations en nature), comme modifié
 
-273. Autriche–Pologne
-Néant
-274. Autriche–Portugal
+146
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
+94. Autriche–Portugal
 Arrangement du 16 décembre 1998 relatif au remboursement des dépenses pour les
 prestations en nature
-275. Autriche–Slovénie
-Néant.
-276. Autriche–Slovaquie
-277. Autriche–Finlande
+95. Autriche–Finlande
 Accord du 23 juin 1994 sur le remboursement des dépenses dans le domaine de la
 sécurité sociale
-278. Autriche–Suède
+96. Autriche–Suède
 Arrangement du 22 décembre 1993 sur le remboursement des coûts dans le domaine
 de la sécurité sociale
-279. Autriche–Royaume-Uni
+97. Autriche–Royaume-Uni
 a)
 
 Art. 18, par. 1 et 2, de l’arrangement du 10 novembre 1980 pour l’application de la convention de sécurité sociale du 22 juillet 1980 modifié par les
@@ -10304,91 +8033,55 @@ b)
 Art. 18 par. 1 dudit arrangement en ce qui concerne les personnes qui ont
 droit au traitement prévu au chap. 1 du titre III du règlement, étant entendu
 que pour les ressortissants autrichiens résidant sur le territoire autrichien et
-187
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 les ressortissants du Royaume-Uni résidant sur le territoire du Royaume-Uni
 (à l’exception de Gibraltar), le passeport remplace le formulaire E 111 pour
 toutes les prestations couvertes par ce formulaire
+
 c)
 
 Accord du 30 novembre 1994 concernant le remboursement des dépenses
 pour les prestations de la sécurité sociale
 
-280. Pologne–Portugal
-Pas de convention.
-281. Pologne–Slovénie
-Néant.
-282. Pologne–Slovaquie
-Néant.
-283. Pologne–Finlande
-Pas de convention.
-284. Pologne–Suède
-Néant.
-285. Pologne–Royaume-Uni
-Néant
-286. Portugal–Slovénie
-Pas de convention.
-287. Portugal–Slovaquie
-Pas de convention
-288. Portugal–Finlande
+98. Portugal–Finlande
 Sans objet
-289. Portugal–Suède
+99. Portugal–Suède
 Néant
-290. Portugal–Royaume-Uni
+100. Portugal–Royaume-Uni
 Les art. 3 et 4 de l’annexe à l’arrangement administratif du 31 décembre 1981 pour
 l’application du protocole relatif au traitement médical du 15 novembre 1978
-291. Slovénie–Slovaquie
-Néant.
-
-188
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-292. Slovénie–Finlande
-Pas de convention.
-293. Slovénie–Suède
-Néant.
-294. Slovénie–Royaume-Uni
-Néant
-295. Slovaquie–Finlande
-Pas de convention.
-296. Slovaquie–Suède
-Pas de convention.
-297. Slovaquie–Royaume-Uni
-Néant
-298. Finlande–Suède
+101. Finlande–Suède
 Art. 23 de la convention nordique de sécurité sociale du 15 juin 1992: accord de
 renonciation réciproque au remboursement en vertu des art. 36, par. 3, 63, par. 3, et
 70, par. 3, du règlement (dépenses pour prestations en nature en cas de maladie et de
 maternité, d’accidents du travail et de maladies professionnelles et prestations de
 chômage) ainsi que de l’art. 105, par. 2, du règlement d’application (frais de contrôle
 administratif et médical)
-299. Finlande–Royaume-Uni
+147
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+102. Finlande–Royaume-Uni
 L’échange de lettres des 1 et 20 juin 1995 concernant l’art. 36, par. 3, et l’art. 63,
 par. 3, du règlement (CEE) no 1408/71 (remboursement ou renonciation au remboursement des dépenses pour prestations en nature) et l’art. 105, par. 2, du règlement
 (CEE) no 574/72 (renonciation au remboursement des frais de contrôle administratif
 et médical)
-300. Suède–Royaume-Uni
+103. Suède–Royaume-Uni
 L’arrangement du 15 avril 1997 concernant l’art. 36, par. 3, et l’art. 63, par. 3, du
 règlement (remboursement ou renonciation au remboursement des frais de prestations en nature) et l’art. 105, par. 2, du règlement d’application (renonciation au
 remboursement des frais de contrôle administratif et médical)
 Suisse
 Néant
 
-189
+148
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-Assurance-vieillesse et survivants, assurance-invalidité
-
-Annexe 618
+Annexe 617
 
 Procédure de paiement des prestations
 (art. 4, par. 6, art. 53, par. 1, et art. 122 du règlement d’application)
@@ -10398,11 +8091,9 @@ l’intermédiaire des organismes de liaison. Les paiements courants et divers s
 effectués selon les procédures indiquées dans la présente annexe.
 A. Belgique
 Paiement direct
-B. République Tchèque
+B. Danemark
 Paiement direct
-C. Danemark
-Paiement direct
-D. Allemagne
+C. Allemagne
 1. Assurance pension des ouvriers (invalidité, vieillesse et décès):
 a)
 
@@ -10431,52 +8122,44 @@ des dispositions mentionnées à l’annexe 5)
 
 3. Assurance pension des agriculteurs: paiement direct
 4. Assurance accidents:
-
-18
-
-190
-
-Mise à jour selon le prot. du 26 oct. 2004 relatif à l’extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE (RO 2009 621) et la
-D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur pour la Suisse
-depuis le 6 juillet 2006 (RO 2008 4273).
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 a)
+
+17
 
 relations avec l’Italie, les Pays-Bas et le Portugal: paiement par
 l’intermédiaire des organismes de liaison de l’Etat compétent et de l’Etat de
 résidence (application conjointe des art. 53 à 58 du règlement d’application
 et des dispositions figurant à l’annexe 5)
 
+Mise à jour selon la D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur
+pour la Suisse depuis le 6 juillet 2006 (RO 2008 4273).
+
+149
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 b)
 
-relations avec la Belgique, la Grèce, l’Espagne, la France et l’Autriche:
-paiement par l’intermédiaire de l’organisme de liaison de l’Etat compétent
+relations avec la Belgique, la Grèce, l’Espagne, la France et l’Autriche: paiement par l’intermédiaire de l’organisme de liaison de l’Etat compétent
 
 c)
 
 relations avec le Danemark, la Finlande, l’Irlande, le Luxembourg, le
 Royaume-Uni et la Suède: paiement direct, sauf autres dispositions
 
-E. Estonie
-1. En général: paiement direct.
-2. Relations avec la Lettonie et la Lituanie: paiement par l’intermédiaire des organismes de liaison
-F. Grèce
+D. Espagne
 Paiement direct
-G. Espagne
-Paiement direct
-H. France
+E. France
 1. Tous les régimes, excepté celui des marins: paiement direct
 2. Régime des marins: paiement par le comptable assignataire dans l’Etat membre
 où réside le bénéficiaire
-I. Irlande
+F. Grèce
 Paiement direct
-J. Italie
+G. Irlande
+Paiement direct
+H. Italie
 a)
 
 Salariés:
@@ -10493,378 +8176,114 @@ b)
 
 Non-salariés: paiement direct
 
-191
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-K. Chypre
-Paiement direct.
-L. Lettonie
-1. Paiement direct.
-2. Relations avec la République d’Estonie et la République de Lituanie: paiement
-par l’intermédiaire des organismes de liaison.
-M. Lituanie
-1. Relations avec la Belgique, la République Tchèque, le Danemark, l’Allemagne,
-la Grèce, l’Espagne, la France, l’Irlande, l’Italie, Chypre, le Luxembourg, la Hongrie, Malte, les Pays-Bas, l’Autriche, la Pologne, le Portugal, la Slovénie, la Slovaquie, la Finlande, la Suède et le Royaume-Uni: paiement direct;
-2. Relations avec l’Estonie et la Lettonie: paiement par l’intermédiaire des organismes de liaison (application conjointe des art. 53 à 58 du règlement d’application)
-N. Luxembourg
+I. Luxembourg
 Paiement direct
-O. Hongrie
-Paiement direct.
-P. Malte
-Paiement direct
-Q. Pays-Bas
+J. Pays-Bas
 1. Relations avec la Belgique, le Danemark, l’Espagne, la France, la Grèce,
 l’Irlande, l’Italie, le Luxembourg, le Portugal et le Royaume-Uni: paiement direct
 2. Relations avec la République Fédérale d’Allemagne: paiement par l’intermédiaire
 des organismes de liaison (application des dispositions mentionnées à l’annexe 5)
-R. Autriche
+K. Autriche
 Paiement direct
-S. Pologne
-1. Principe général: paiement direct des prestations;
-2. Relations avec l’Allemagne sur la base des accords conclus: paiement par les
-organismes du lieu de résidence du bénéficiaire (application conjointe des art. 53
-à 58 et de l’art. 77 du règlement d’application et des dispositions mentionnées à
-l’annexe 5)
-
-192
+150
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-T. Portugal
+L. Portugal
 Paiement direct
-U. Slovénie
-Paiement direct.
-V. Slovaquie
+M. Finlande
 Paiement direct
-W. Finlande
+N. Suède
 Paiement direct
-X. Suède
-Paiement direct
-Y. Royaume-Uni
+O. Royaume-Uni
 Paiement direct
 Suisse
 Paiement direct
 
-193
+151
 
 0.831.109.268.11
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Annexe 719
+Annexe 7
 
 Banques
 (art. 4, par. 7, art. 55, par. 3, et art. 122 du règlement d’application)
 A. Belgique: Néant
-B. République Tchèque
-Česká národní banka (la banque nationale tchèque), Praha
-C. Danemark
-Danmarks Nationalbank (Banque nationale du Danemark), København
-D. Allemagne
-Deutsche Bundesbank (Banque fédérale d’Allemagne), Frankfurt am Main
-E. Estonie
-Hansapank (banque Hansa), Tallinn
-F. Grèce
-Banque de Grèce, Athènes
-G. Espagne
-Banco Santander, Madrid
-H. France
-Banque de France, Paris
-I. Irlande
-Central Bank of Ireland (Banque centrale d’Irlande), Dublin
-J. Italie
-Banca Nazionale del Lavoro (Banque nationale du travail), Roma
-K. Chypre
-Κεντρική Τράπεζα τηςΚύπρου (banque centrale de Chypre), Λευκωσία.
-L. Lettonie
-Néant.
-
-19
-
-194
-
-Mise à jour selon le prot. du 26 oct. 2004 relatif à l’extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE, en vigueur depuis le
-1er avril 2006 (RO 2009 621).
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-M. Lituanie
-Hansa–LTB (Hansa–LTB), Vilnius
-N. Luxembourg
-Caisse d’épargne, Luxembourg
-O. Hongrie
-Néant.
-P. Malte
-Bank Centrali ta’ Malte (la banque centrale de Malte), Valletta
-Q. Pays-Bas: Néant
-R. Autriche
-Österreichische Nationalbank (Banque nationale d’Autriche), Wien
-S. Pologne
-Narodowy Bank Polski (la banque nationale de Pologne), Warszawa
-T. Portugal
-Banco de Portugal (Banque du Portugal), Lisboa
-U. Slovénie
-Banka Slovenije (Banque de Slovénie), Ljubljana.
-V. Slovaquie
-Národná banka Slovenska (la banque nationale de Slovaquie), Bratislava
-W. Finlande
-Leonia Pankki Oyj, Helsinki/Leonia bank Abp, Helsingfors
-X. Suède: Néant
-Y. Royaume-Uni:
+B. Danemark: Danmarks Nationalbank (Banque nationale du Danemark), København
+C. République fédérale d’Allemagne: Deutsche Bundesbank (Banque fédérale
+d’Allemagne), Frankfurt am Main
+D. Espagne: Banco Santander, Madrid
+E. France: Banque de France, Paris
+F. Grèce: Banque de Grèce, Athènes
+G. Irlande: Central Bank of Ireland (Banque centrale d’Irlande), Dublin
+H. Italie: Banca Nazionale del Lavoro (Banque nationale du travail), Roma
+I. Luxembourg: Caisse d’épargne, Luxembourg
+J. Pays-Bas: Néant
+K. Autriche: Österreichische Nationalbank (Banque nationale d’Autriche), Wien
+L. Portugal: Banco de Portugal (Banque du Portugal), Lisboa
+M. Finlande: Leonia Pankki Oyj, Helsinki/Leonia bank Abp, Helsingfors
+N. Suède: Néant
+O. Royaume-Uni:
 Grande-Bretagne: Bank of England, (Banque d’Angleterre), London
 Irlande du Nord: Northern Bank Limited (Banque du Nord ltd), Belfast
 Gibraltar: Barclays Bank (Banque Barclays), Gibraltar
-Suisse
-UBS S.A., Genève
+Suisse: UBS S.A., Genève
 
-195
+152
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-Assurance-vieillesse et survivants, assurance-invalidité
-
-Annexe 820
+Annexe 8
 
 Octroi des prestations familiales
-(Art. 4, par. 8, art. 10bis, point d), et art. 122 du règlement d’application)
-L’art. 10bis, point d), du règlement d’application est applicable aux:
+(art. 4, par. 8, art. 10bis, point d) et art. 122 du règlement d’application)
+L’art. 10bis point d) du règlement d’application est applicable:
 A. Travailleurs salariés et non salariés
 a)
 
-20
-
-196
-
 avec une période de référence d’une durée d’un mois civil dans les relations:
-– entre la Belgique et la République Tchèque,
-– entre la Belgique et l’Allemagne,
-– entre la Belgique et la Grèce,
-– entre la Belgique et l’Espagne,
-– entre la Belgique et la France,
-– entre la Belgique et l’Irlande,
-– entre la Belgique et la Lituanie,
-– entre la Belgique et le Luxembourg,
-– entre la Belgique et l’Autriche,
-– entre la Belgique et la Pologne,
-– entre la Belgique et le Portugal,
-– entre la Belgique et la Slovaquie,
-– entre la Belgique et la Finlande,
-– entre la Belgique et la Suède,
-– entre la Belgique et le Royaume-Uni,
-– entre la République Tchèque et le Danemark,
-– entre la République Tchèque et l’Allemagne,
-– entre la République Tchèque et la Grèce,
-– entre la République Tchèque et l’Espagne,
-– entre la République Tchèque et la France,
-– entre la République Tchèque et l’Irlande,
-– entre la République Tchèque et la Lettonie,
-– entre la République Tchèque et la Lituanie,
-– entre la République Tchèque et le Luxembourg,
-– entre la République Tchèque et la Hongrie,
-– entre la République Tchèque et Malte,
-– entre la République Tchèque et les Pays-Bas,
-– entre la République Tchèque et l’Autriche,
-
-Nouvelle teneur selon le prot. du 26 oct. 2004 relatif à l’extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE, en vigueur depuis le
-1er avril 2006 (RO 2009 621).
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+– entre la Belgique et l’Allemagne
+– entre la Belgique et l’Espagne
+– entre la Belgique et la France
+– entre la Belgique et la Grèce
+– entre la Belgique et l’Irlande
+– entre la Belgique et le Luxembourg
+– entre la Belgique et l’Autriche
+– entre la Belgique et le Portugal
+– entre la Belgique et la Finlande
+– entre la Belgique et la Suède
+– entre la Belgique et le Royaume-Uni
+– entre l’Allemagne et l’Espagne
+– entre l’Allemagne et la France
+– entre l’Allemagne et la Grèce
+– entre l’Allemagne et l’Irlande
+– entre l’Allemagne et le Luxembourg
+– entre l’Allemagne et l’Autriche
+– entre l’Allemagne et le Portugal
+– entre l’Allemagne et la Finlande
+– entre l’Allemagne et la Suède
+– entre l’Allemagne et le Royaume-Uni
+– entre l’Espagne et l’Autriche
+– entre l’Espagne et la Finlande
+– entre l’Espagne et la Suède
+– entre la France et le Luxembourg
+– entre la France et l’Autriche
+– entre la France et la Finlande
+– entre la France et la Suède
+– entre l’Irlande et l’Autriche
+– entre l’Irlande et la Suède
+– entre le Luxembourg et l’Autriche
+153
 
 0.831.109.268.11
-
-entre la République Tchèque et la Pologne,
-entre la République Tchèque et le Portugal,
-entre la République Tchèque et la Slovénie,
-entre la République Tchèque et la Slovaquie,
-entre la République Tchèque et la Finlande,
-entre la République Tchèque et la Suède,
-entre la République Tchèque et le Royaume-Uni,
-entre le Danemark et la Lituanie,
-entre le Danemark et la Pologne,
-entre le Danemark et la Slovaquie,
-entre l’Allemagne et la Grèce,
-entre l’Allemagne et l’Espagne,
-entre l’Allemagne et la France,
-entre l’Allemagne et l’Irlande,
-entre l’Allemagne et la Lituanie,
-entre l’Allemagne et le Luxembourg,
-entre l’Allemagne et l’Autriche,
-entre l’Allemagne et la Pologne,
-entre l’Allemagne et le Portugal,
-entre l’Allemagne et la Slovaquie,
-entre l’Allemagne et la Finlande,
-entre l’Allemagne et la Suède,
-entre l’Allemagne et le Royaume-Uni,
-entre la Grèce et la Lituanie,
-entre la Grèce et la Pologne,
-entre la Grèce et la Slovaquie,
-entre l’Espagne et la Lituanie,
-entre l’Espagne et l’Autriche,
-entre l’Espagne et la Pologne,
-entre l’Espagne et la Slovénie,
-entre l’Espagne et la Slovaquie,
-entre l’Espagne et la Finlande,
-entre l’Espagne et la Suède,
-entre la France et la Lituanie,
-entre la France et le Luxembourg,
-entre la France et l’Autriche,
-entre la France et la Pologne,
-entre la France et le Portugal,
-entre la France et la Slovénie,
-197
-
-0.831.109.268.11
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-198
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-entre la France et la Slovaquie,
-entre la France et la Finlande,
-entre la France et la Suède,
-entre l’Irlande et la Lituanie,
-entre l’Irlande et l’Autriche,
-entre l’Irlande et la Pologne,
-entre l’Irlande et la Portugal,
-entre l’Irlande et la Slovaquie,
-entre l’Irlande et la Suède,
-entre la Lettonie et la Lituanie,
-entre la Lettonie et le Luxembourg,
-entre la Lettonie et la Hongrie,
-entre la Lettonie et la Pologne,
-entre la Lettonie et la Slovénie,
-entre la Lettonie et la Slovaquie,
-entre la Lettonie et la Finlande,
-entre la Lituanie et le Luxembourg,
-entre la Lituanie et la Hongrie,
-entre la Lituanie et les Pays-Bas,
-entre la Lituanie et l’Autriche,
-entre la Lituanie et le Portugal,
-entre la Lituanie et la Slovénie,
-entre la Lituanie et la Slovaquie,
-entre la Lituanie et la Finlande,
-entre la Lituanie et la Suède,
-entre la Lituanie et le Royaume-Uni,
-entre le Luxembourg et l’Autriche,
-entre le Luxembourg et la Pologne,
-entre le Luxembourg et le Portugal,
-entre le Luxembourg et la Slovénie
-entre le Luxembourg et la Slovaquie,
-entre le Luxembourg et la Finlande,
-entre le Luxembourg et la Suède,
-entre la Hongrie et la Pologne,
-entre la Hongrie et la Slovénie,
-entre la Hongrie et la Slovaquie,
-entre Malte et la Slovaquie,
-entre les Pays-Bas et l’Autriche,
-entre les Pays-Bas et la Pologne,
-entre les Pays-Bas et la Slovaquie,
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -10885,70 +8304,53 @@ aux travailleurs salariés - Règlement (CEE) no 574/72
 –
 b)
 
-0.831.109.268.11
+Assurance-vieillesse et survivants, assurance-invalidité
 
-entre les Pays-Bas et la Finlande,
-entre les Pays-Bas et la Suède,
-entre l’Autriche et la Pologne,
-entre l’Autriche et le Portugal,
-entre l’Autriche et la Slovénie,
-entre l’Autriche et la Slovaquie,
-entre l’Autriche et la Finlande,
-entre l’Autriche et la Suède,
-entre l’Autriche et le Royaume-Uni,
-entre la Pologne et le Portugal,
-entre la Pologne et la Slovénie,
-entre la Pologne et la Slovaquie,
-entre la Pologne et la Finlande,
-entre la Pologne et la Suède,
-entre la Pologne et le Royaume-Uni,
-entre le Portugal et la Slovénie,
-entre le Portugal et la Slovaquie,
-entre le Portugal et la Finlande,
-entre le Portugal et la Suède,
-entre le Portugal et le Royaume-Uni,
-entre la Slovénie et la Slovaquie,
-entre la Slovénie et la Finlande,
-entre la Slovénie et le Royaume-Uni,
-entre la Slovaquie et la Finlande,
-entre la Slovaquie et la Suède,
-entre la Slovaquie et le Royaume-Uni,
-entre la Finlande et la Suède,
-entre la Finlande et le Royaume-Uni,
-entre la Suède et le Royaume-Uni;
+entre le Luxembourg et la Finlande
+entre le Luxembourg et la Suède
+entre les Pays-Bas et l’Autriche
+entre les Pays-Bas et la Finlande
+entre les Pays-Bas et la Suède
+entre l’Autriche et le Portugal
+entre l’Autriche et la Finlande
+entre l’Autriche et la Suède
+entre l’Autriche et le Royaume-Uni
+entre le Portugal et la France
+entre le Portugal et l’Irlande
+entre le Portugal et le Luxembourg
+entre le Portugal et la Finlande
+entre le Portugal et la Suède
+entre le Portugal et le Royaume-Uni
+entre la Finlande et la Suède
+entre la Finlande et le Royaume-Uni
+entre la Suède et le Royaume-Uni
 
 avec une période de référence d’une durée d’un trimestre civil dans les relations:
-– entre le Danemark et l’Allemagne,
-– entre les Pays-Bas et l’Allemagne, le Danemark, la France, le Luxembourg et le Portugal.
-
-199
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
+– entre le Danemark et l’Allemagne
+– entre les Pays-Bas et l’Allemagne, le Danemark, la France, le Luxembourg et le Portugal
 
 B. Travailleurs non salariés
 Avec une période de référence d’une durée d’un trimestre civil dans les relations:
 –
 
-entre la Belgique et les Pays-Bas.
+entre la Belgique et les Pays-Bas
 
-C. Travailleurs salariés
-Avec une période de référence d’une durée d’un mois civil dans les relations:
+C. Travailleur salariés
+Avec une période de référence d’un durée d’un mois civil dans les relations:
 –
 Suisse
 Néant
 
-200
+154
 
-entre la Belgique et les Pays-Bas.
+entre la Belgique et les Pays-Bas
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-Annexe 921
+Annexe 918
 
 Calcul des coûts moyens annuels des prestations en nature
 (art. 4, par. 9, art. 94, par. 3, point a) et art. 95, par. 3, point a), du règlement
@@ -10957,67 +8359,42 @@ A. Belgique
 Le coût moyen annuel des prestations en nature est calculé en prenant en considération le régime général de la sécurité sociale.
 Toutefois, pour l’application des art. 94 et 95 du règlement d’application aux cas
 auxquels s’applique l’art. 35, par. 2, du règlement, le coût moyen annuel des prestations en nature est calculé en prenant en considération le régime d’assurance obligatoire des soins de santé pour travailleurs indépendants.
-B. République Tchèque
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations servies par le régime général d’assurance maladie
-C. Danemark
+B. Danemark
 Le coût moyen annuel des prestations en nature est calculé en prenant en considération les régimes institués par la loi sur le service public de santé, la loi sur le service
 hospitalier et, pour ce qui est du coût des prestations de réadaptation, la loi sur
 l’assistance sociale.
-D. Allemagne
+C. Allemagne
 Le coût moyen annuel des prestations en nature est calculé en prenant en considération le régime général.
-E. Estonie
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les services médicaux financés par le fonds estonien d’assurance maladie
+D. Espagne
+Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations servies par le système national de santé de l’Espagne.
+E. France
+Le coût moyen annuel des prestations en nature est calculé en prenant en considération le régime général de la sécurité sociale.
 F. Grèce
 Le coût moyen annuel des prestations en nature est calculé en prenant en considération le régime général de la sécurité sociale géré par l’IKA (Institut d’assurances
 sociales).
-G. Espagne
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations servies par le système national de santé de l’Espagne.
-21
+G. Irlande
+Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations en nature (services de santé) octroyées par les Services de san-
 
-Mise à jour selon le prot. du 26 oct. 2004 relatif à l’extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE (RO 2009 621) et la
-D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur pour la Suisse
-depuis le 6 juillet 2006 (RO 2008 4273).
+18
 
-201
+Mise à jour selon la D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur
+pour la Suisse depuis le 6 juillet 2006 (RO 2008 4273).
+
+155
 
 0.831.109.268.11
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-H. France
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération le régime général de la sécurité sociale.
-I. Irlande
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations en nature (services de santé) octroyées par les Services de santé/l’Autorité (Health Boards/Authority) mentionnés à l’annexe 2, conformément aux
+té/l’Autorité (Health Boards/Authority) mentionnés à l’annexe 2, conformément aux
 dispositions des «Health Acts» (lois sur la santé) 1947-1970.
-J. Italie
+H. Italie
 Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations octroyées par le Service national de la santé en Italie.
-K. Chypre
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations servies par les services de santé de l’État à Chypre.
-L. Lettonie
-Le coût moyen annuel des prestations est calculé en prenant en considération les
-prestations en nature (services de santé) administrées par l’office national
-d’assurance maladie obligatoire.
-M. Lituanie
-Le calcul du coût moyen annuel des prestations en nature est basé sur les dispositions de la loi relative à l’assurance maladie
-N. Luxembourg
+I. Luxembourg
 Le coût moyen annuel des prestations en nature est calculé en prenant en considération l’ensemble des caisses de maladie et l’union des caisses de maladie.
-O. Hongrie
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération le régime général d’assurance maladie et les dépenses de soins de santé pour les
-prestations servies conformément aux dispositions de la loi relative à la santé.
-P. Malte
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations servies dans le cadre du régime national des soins de santé
-Q. Pays-Bas
+J. Pays-Bas
 Le coût moyen annuel des prestations en nature est calculé en prenant en considération le régime général de la sécurité sociale.
 Cependant, il est appliqué un abattement en vue de tenir compte des effets:
-
-202
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 1.
 
 de l’assurance invalidité (arbeidsongeschiktheidsverzekering, WAO)
@@ -11027,7 +8404,7 @@ de l’assurance invalidité (arbeidsongeschiktheidsverzekering, WAO)
 de l’assurance pour frais spéciaux de maladie (verzekering tegen bijzondere
 ziektekosten, AWBZ).
 
-R. Autriche
+K. Autriche
 Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations servies par les institutions suivantes:
 1.
 
@@ -11047,41 +8424,35 @@ autrichienne)
 
 Fonds zur Mitfinanzierung der In-vitro-Fertilisation (fonds pour le cofinancement de la fécondation in vitro), Wien.
 
-S. Pologne
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations servies dans le cadre du régime général d’assurance maladie
-T. Portugal
+L. Portugal
 Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations servies par les services officiels de santé.
-U. Slovénie
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération le programme général des soins de santé.
-V. Slovaquie
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations servies pour les soins de santé dans le cadre du régime
-d’assurance maladie
-W. Finlande
+M. Finlande
 Le coût moyen annuel des prestations en nature est calculé en prenant en considération les régimes du service public de santé et du service hospitalier ainsi que les
 remboursements des services d’assurance maladie et de réhabilitation fournis par le
 Kansaneläkelaitos/Folkpensionsanstalten (institut d’assurances sociales), Helsinki.
-X. Suède
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations servies par le régime national d’assurances sociales.
-203
 
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-Y. Royaume-Uni
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations octroyées par le Service national de la santé au Royaume-Uni.
-Suisse
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations octroyées par les assureurs conformément aux dispositions de la
-législation fédérale sur l’assurance-maladie.
-
-204
+156
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-Annexe 1022
+N. Suède
+Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations servies par le régime national d’assurances sociales.
+O. Royaume-Uni
+Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations octroyées par le Service national de la santé au Royaume-Uni.
+Suisse
+Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations octroyées par les assureurs conformément aux dispositions de la
+législation fédérale sur l’assurance-maladie.
+
+157
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+Annexe 1019
 
 Institutions et organismes désignés par les autorités compétentes
 (art. 4, par. 10, du règlement d’application)
@@ -11112,9 +8483,6 @@ indépendants, Bruxelles
 3ter. Pour l’application des art. 14sexies et 14septies du règlement et de l’art. 12ter du
 règlement d’application: Ministère des affaires sociales
 4. Pour l’application de l’art. 17 du règlement et
-
-22
-
 –
 
 de l’art. 11, par. 1, point b), du règlement d’application: Ministère des affaires sociales, de la santé publique et de l’environnement; administration de la
@@ -11125,18 +8493,19 @@ sécurité sociale, service des relations internationales, Bruxelles
 de l’art. 11bis, par. 1, point b), du règlement d’application: Ministère des
 classes moyennes et de l’agriculture, administration du statut social des indépendants, Bruxelles
 
-Mise à jour selon le prot. du 26 oct. 2004 relatif à l’extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE (RO 2009 621) et la
-D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur pour la Suisse
-depuis le 6 juillet 2006 (RO 2008 4273).
+4bis. Pour l’application de l’art. 17 du règlement lorsqu’un régime spécial de fonctionnaire est concerné: Ministère des affaires sociales conjointement avec l’institution compétente pour le régime spécial de fonctionnaire concerné
+19
 
-205
+158
+
+Mise à jour selon la D no 1/2006 du Comité mixte Suisse-UE du 6 juillet 2006, en vigueur
+pour la Suisse depuis le 6 juillet 2006 (RO 2008 4273).
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-Assurance-vieillesse et survivants, assurance-invalidité
-
-4bis. Pour l’application de l’art. 17 du règlement lorsqu’un régime spécial de fonctionnaire est concerné: Ministère des affaires sociales conjointement avec l’institution compétente pour le régime spécial de fonctionnaire concerné
 5. Pour l’application de l’art. 80, par. 2, de l’art. 81, de l’art. 82, par. 2, de l’art. 85,
 par. 2, et de l’art. 88 du règlement d’application:
 a)
@@ -11168,32 +8537,7 @@ i) en règle générale: Office national de l’emploi, Bruxelles
 ii) pour les marins: Pool des marins de la marine marchande, Anvers
 
 7. Pour l’application de l’art. 113, par. 2, du règlement d’application: Institut national d’assurance maladie-invalidité, Bruxelles
-B. République Tchèque
-1. Pour l’application de l’art. 14, par. 1, point b), et de l’art. 17 du règlement, et de
-l’art. 10, point b), de l’art. 11, par. 1, de l’art. 11bis, par. 1, de l’art. 12, point a), de
-l’art. 13, par. 2 et 3, de l’art. 14, par. 1, 2 et 3, de l’art. 80, par. 2, de l’art. 81 et de
-l’art. 85, par. 2, du règlement d’application: Česká správa sociálního zabezpečení
-(administration tchèque de la sécurité sociale), Praha;
-2. Pour l’application de l’art. 38, par. 1, de l’art. 70, par. 1, de l’art. 82, par. 2 et de
-l’art. 86, par. 2, du règlement d’application: Autorité municipale (instance administrative) selon le lieu de résidence des membres de la famille;
-3. Pour l’application de l’art. 102, par. 2, du règlement d’application (en liaison
-avec le remboursement des dépenses pour prestations en nature conformément aux
-art. 36 et 63 du règlement): Centrum mezistátních úhrad (centre des remboursements
-internationaux), Praha;
-
-206
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-4. Pour l’application de l’art. 102, par. 2, du règlement d’application (en liaison
-avec le remboursement des allocations de chômage conformément à l’art. 70 du
-règlement): Ministerstvo práce a sociálních věcí – Správa služeb zaměstnanosti
-(ministère du travail et des affaires sociales – administration des services de
-l’emploi), Praha
-C. Danemark
+B. Danemark
 1. Pour l’application de l’art. 11, par. 1, de l’art. 11bis, par. 1, de l’art. 12bis, de l’art.
 13, par. 2 et 3, et de l’art. 14, par. 1, 2 et 3, du règlement d’application:
 Den Sociale Sikringsstyrelse (Direction de la sécurité sociale), København
@@ -11207,6 +8551,13 @@ d’application: Den Sociale Sikringsstyrelse (direction de la sécurité social
 règlement d’application:
 Administration de la commune dans laquelle réside le bénéficiaire
 5. Pour l’application de l’art. 80, par. 2, de l’art. 81 et de l’art. 84, par. 2, du règlement d’application:
+
+159
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 La caisse d’assurance chômage à laquelle l’intéressé a été affilié en dernier lieu.
 Arbejdsdirektoratet (Direction du travail), København, si l’intéressé n’a pas été
 affilié à une caisse d’assurance chômage
@@ -11232,11 +8583,6 @@ København
 b)
 
 prestations en espèces en vertu du titre III, chap. 1, du règlement et prestations en vertu du titre III, chap. 2, 3, 7 et 8, du règlement: Den Sociale Sikringsstyrelse (direction de la sécurité sociale), København
-207
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
 
 c)
 
@@ -11249,7 +8595,7 @@ d)
 prestations en vertu du titre III, chap. 6, du règlement:
 Arbejdsdirektoratet (Direction du travail), København
 
-D. Allemagne
+C. Allemagne
 1. Pour l’application de l’art. 6, par. 1, du règlement d’application:
 a)
 
@@ -11273,9 +8619,16 @@ fédéral d’assurance des employés), Berlin
 2. Pour l’application:
 a)
 
+160
+
 de l’art. 14, par. 1, point a), et de l’art. 14ter, par. 1, du règlement et, en cas
 d’accords conclus en application de l’art. 17 du règlement, en liaison avec
 l’art. 11 du règlement d’application
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
 
 b)
 
@@ -11298,14 +8651,6 @@ l’art. 14ter, par. 1, [en liaison avec l’art. 14, par. 1, point b)], de l’
 liaison avec l’art. 14bis, par. 1, point b)], et de l’art. 17 du règlement: Deutsche
 Verbindungsstelle Krankenversicherung-Ausland (Centre allemand de liaison
 d’assurance maladie – étranger), Bonn
-
-208
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 4. Pour l’application de l’art. 13, par. 2, 3 et 4, et de l’art. 14 du règlement
 d’application: La caisse de maladie du secteur de Bonn choisie par l’intéressé
 5. Pour l’application de l’art. 80, par. 2, de l’art. 81 et de l’art. 82, par. 2, du règlement d’application: Arbeitsamt (Office du travail) dans le ressort duquel se trouve le
@@ -11332,6 +8677,11 @@ a)
 
 de l’art. 36 du règlement et de l’art. 102, par. 2, du règlement d’application:
 Deutsche Verbindungsstelle Krankenversicherung-Ausland (Centre allemand de liaison d’assurance maladie – étranger), Bonn
+161
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 b)
 
@@ -11359,161 +8709,11 @@ remboursements de prestations en nature servies indûment à des travailleurs
 sur présentation de l’attestation prévue à l’art. 62, par. 2, du règlement
 d’application: Hauptverband der gewerblichen Berufsgenossenschaften (Fédération des associations professionnelles de l’industrie), St. Augustin
 
-209
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 10. Pour l’application de l’art. 14quinquies, par. 3, du règlement: institution à laquelle
 sont versées les cotisations de l’assurance pension, ou, si la demande est présentée
 avec ou après la demande de pension, l’institution chargée de l’instruction de cette
 demande de pension
-E. Estonie
-1. Pour l’application de l’art. 14quater et de l’art. 14quinquies, par. 3, du règlement et de
-l’art. 6, par. 1, de l’art. 10ter, de l’art. 11, par. 1, de l’art. 11bis, par. 1, de l’art. 12bis,
-de l’art. 13, par. 2 et 3, de l’art. 14, par. 1, 2 et 3, de l’art. 38, par. 1, de l’art. 70, par.
-1, de l’art. 82, par. 2, et de l’art. 86, par. 2, du règlement d’application: Sotsiaalkindlustusamet (office d’assurance sociale), Tallinn.
-2. Pour l’application de l’art. 17 du règlement, de l’art. 8 et de l’art. 113, par. 2, du
-règlement d’application: Eesti Haigekassa (fonds estonien d’assurance maladie),
-Tallinn.
-3. Pour l’application de l’art. 102, par. 2, du règlement d’application:
-a)
-
-maladie, maternité, accidents du travail et maladies professionnelles: Eesti
-Haigekassa (fonds estonien d’assurance maladie), Tallinn;
-
-b)
-
-chômage: Eesti Töötukassa (fonds estonien d’assurance chômage), Tallinn.
-
-4. Pour l’application de l’art. 109 du règlement d’application: Maksuamet (administration fiscale), Tallinn
-F. Grèce
-1. Pour l’application de l’art. 6, par. 1, du règlement d’application: Institut
-d’assurances sociales (IKA), Athènes
-2. Pour l’application:
-a)
-
-de l’art. 14, par. 1, de l’art. 14ter, par. 1, et des accords fondés sur l’art. 17 du
-règlement, en combinaison avec l’art. 11 du règlement d’application
-
-b)
-
-de l’art. 14, par. 2, point b), et des accords fondés sur l’art. 17 du règlement,
-en combinaison avec l’art. 12bis du règlement d’application:
-i) en général: Institut d’assurances sociales (IKA), Athènes
-ii) pour les marins: Caisse de retraite des marins (NAT), Le Pirée
-
-3. Pour l’application:
-a)
-
-de l’art. 14bis, par. 1, de l’art. 14ter, par. 2, et des accords fondés sur l’art. 17
-du règlement, en combinaison avec l’art. 11bis du règlement d’application
-
-b)
-
-de l’art. 14bis, par. 2, de l’art. 14quater et des accords fondés sur l’art. 17 du
-règlement, en combinaison avec l’art. 12bis du règlement d’application
-
-c)
-
-de l’art. 13, par. 2 et 3, et l’art. 14, par. 1 et 2, du règlement d’application:
-i) pour les salariés: Institut d’assurances sociales (IKA), Athènes
-
-210
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-ii)
-
-pour les travailleurs indépendants: établissement auquel le travailleur
-est assuré, en particulier:
-– pour les propriétaires de moyens de transport d’utilisation publique: Caisse de retraite des automobilistes (TSA), Athènes
-– pour les membres des professions libérales et les artisans: Caisse
-des arts et métiers de Grèce (TEBE), Athènes
-– pour les commerçants: Caisse d’assurance des commerçants
-(TAE), Athènes
-– pour les agents touristiques et maritimes: Caisse d’assurance des
-travailleurs des agences maritimes (TANPY), Le Pirée
-– pour les avoués, avocats et notaires: Caisse des juristes, Athènes
-– pour les médecins, dentistes, vétérinaires et pharmaciens: Caisse
-de retraite et d’assurance du personnel de santé (TSAY), Athènes
-– pour les ingénieurs et architectes: Caisse de retraite des ingénieurs
-et entrepreneurs de travaux publics (TSMEDE), Athènes
-– pour les journalistes des quotidiens d’Athènes et de Salonique:
-Caisse de retraite des employés des quotidiens d’Athènes Salonique (TSPEATH), Athènes
-– pour les journalistes des quotidiens régionaux de la presse périodique: Caisse d’assurance des propriétaires, rédacteurs et employés
-de presse (TAISYT), Athènes
-– pour les hôteliers: Caisse de prévoyance des hôteliers, Athènes
-– pour les vendeurs de journaux: Caisse de retraite des vendeurs de
-journaux, Athènes-Salonique
-iii) pour les marins: Caisse de retraite des marins (NAT), Le Pirée
-4. Pour l’application de l’art. 14quater, par. 3, du règlement:
-a)
-
-en général: Institut d’assurances sociales (IKA), Athènes
-
-b)
-
-pour les marins: Caisse de retraite des marins (NAT), Le Pirée
-
-5. Pour l’application de l’art. 80, par. 2, de l’art. 82, par. 2, et de l’art. 85, par. 2, du
-règlement d’application: Organisme pour l’emploi de la main-d’œuvre (OAED),
-Glyfada
-6. Pour l’application de l’art. 81 du règlement d’application: Institut d’assurances
-sociales (IKA), Athènes
-7. Pour l’application de l’art. 102, par. 2, du règlement d’application:
-a)
-
-pour les allocations familiales et les indemnités de chômage: Organisme
-pour l’emploi de la main-d’œuvre (OAED), Glyfada
-
-b)
-
-pour les prestations aux marins: Maison du marin, Le Pirée
-
-c)
-
-autres prestations:
-i) salariés, non salariés et agents des collectivités locales: Institut
-d’assurances sociales (IKA), Athènes
-ii) fonctionnaires: Ministère de la santé et de la protection sociale, Athènes
-211
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-iii) militaires en service actif: Ministère de la défense nationale, Athènes
-iv) militaires en service actif dans la Garde portuaire: Ministère de la marine marchande, le Pirée
-v) pour les étudiants de l’AEI et du TEI: Ministère de l’éducation nationale et des cultes, Athènes
-8. Pour l’application de l’art. 110 du règlement d’application:
-a)
-
-pour les allocations familiales et les indemnités de chômage: Organisme
-pour l’emploi de la main-d’œuvre (OAED), Glyfada
-
-b)
-
-pour les prestations aux marins: Caisse de retraite des marins (NAT), Athènes
-
-c)
-
-pour les autres prestations: Institut d’assurances sociales (IKA), Athènes
-
-9. Pour l’application de l’art. 113, par. 2, du règlement d’application:
-a)
-
-pour les prestations aux marins: Caisse de retraite des marins (NAT), Le Pirée
-
-b)
-
-pour les autres prestations: (Institut d’assurances sociales (IKA), Athènes
-
-G. Espagne
+D. Espagne
 1. Pour l’application de l’art. 17 du règlement à des cas individuels et celle du par. 1
 de l’art. 6 (sauf la convention spéciale avec l’Institut social de la marine concernant
 les travailleurs de la mer), du par. 1 de l’art. 11, des art. 11bis et 12bis, des par. 2 et 3
@@ -11524,24 +8724,22 @@ la mer et les indemnités de chômage), de l’art. 110 et de l’art. 113, par.
 sécurité sociale), Madrid
 3. Pour l’application de l’art. 38, par. 1, de l’art. 70, par. 1, de l’art. 85, par. 2, et de
 l’art. 86, par. 2, du règlement d’application, sauf en ce qui concerne les travailleurs
-de la mer, et, pour l’application des deux derniers articles cités, sauf en ce qui
-concerne les affiliés du régime spécial des forces armées: Direcciones Provinciales
-del Instituto Nacional de la Seguridad Social (Directions provinciales de l’Institut
-national de la sécurité sociale)
+de la mer, et, pour l’application des deux derniers articles cités, sauf en ce qui concerne les affiliés du régime spécial des forces armées: Direcciones Provinciales del
+Instituto Nacional de la Seguridad Social (Directions provinciales de l’Institut national de la sécurité sociale)
 4. Pour l’application de l’art. 6, par. 1, (convention spéciale pour les travailleurs de
 la mer), de l’art. 38, par. 1, (en ce qui concerne les travailleurs de la mer), de
 l’art. 70, par. 1, de l’art. 80, par. 2, de l’art. 81, de l’art. 82, par. 2, de l’art. 85, par. 2,
 de l’art. 86, par. 2, et de l’art. 102, par. 2, (sauf les indemnités de chômage) du
-règlement d’application: Direcciones provinciales del Instituto Social de la Marina
-(Directions provinciales de l’Institut social de la marine)
 
-212
+162
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
+règlement d’application: Direcciones provinciales del Instituto Social de la Marina
+(Directions provinciales de l’Institut social de la marine)
 5. Pour l’application de l’art. 102, par. 2, s’agissant d’indemnités de chômage:
 Instituto Nacional de Empleo (Institut national de l’emploi), Madrid
 6. Pour l’application de l’art. 80, par. 2, de l’art. 81 et de l’art. 82, par. 2, du règlement d’application en ce qui concerne les indemnités de chômage, sauf en ce qui
@@ -11562,7 +8760,7 @@ d’assurances sociales des forces armées), Madrid
 10. Régime spécial des fonctionnaires de l’administration de la justice
 Pour l’application des art. 14sexies, 14septies et 17 du règlement et de l’art. 12ter du
 règlement d’application: Mutualidad General Judicial (mutualité générale judiciaire), Madrid
-H. France
+E. France
 1. Pour l’application de l’art. 6, par. 1, du règlement d’application: Direction régionale de la sécurité sociale
 2. Pour l’application de l’art. 11, par. 1, point a), et de l’art. 12bis du règlement
 d’application:
@@ -11579,14 +8777,15 @@ b)
 
 Départements d’outre-mer
 i) en règle générale: Caisse générale de sécurité sociale
-ii) pour les marins: Section «Caisse de retraite des marins» du quartier des
-affaires maritimes
-
-213
+163
 
 0.831.109.268.11
+ii)
 
 Assurance-vieillesse et survivants, assurance-invalidité
+
+pour les marins: Section «Caisse de retraite des marins» du quartier des
+affaires maritimes
 
 3. Pour l’application de l’art. 11bis, par. 1 et de l’art. 12bis du règlement
 d’application: Caisses mutuelles régionales
@@ -11638,18 +8837,143 @@ du lieu d’emploi de l’intéressé
 du règlement d’application:
 Centre de sécurité sociale des travailleurs migrants, Paris
 Association pour l’emploi dans l’industrie et le commerce (Assédic)
-9. Pour l’application de l’art. 113, par. 2, du règlement d’application: Centre de
-sécurité sociale des travailleurs migrants, Paris
-214
+164
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-I. Irlande
+9. Pour l’application de l’art. 113, par. 2, du règlement d’application: Centre de
+sécurité sociale des travailleurs migrants, Paris
+F. Grèce
+1. Pour l’application de l’art. 6, par. 1, du règlement d’application: Institut
+d’assurances sociales (IKA), Athènes
+2. Pour l’application:
+a)
+
+de l’art. 14, par. 1, de l’art. 14ter, par. 1, et des accords fondés sur l’art. 17 du
+règlement, en combinaison avec l’art. 11 du règlement d’application
+
+b)
+
+de l’art. 14, par. 2, point b), et des accords fondés sur l’art. 17 du règlement,
+en combinaison avec l’art. 12bis du règlement d’application:
+i) en général: Institut d’assurances sociales (IKA), Athènes
+ii) pour les marins: Caisse de retraite des marins (NAT), Le Pirée
+
+3. Pour l’application:
+a)
+
+de l’art. 14bis, par. 1, de l’art. 14ter, par. 2, et des accords fondés sur l’art. 17
+du règlement, en combinaison avec l’art. 11bis du règlement d’application
+
+b)
+
+de l’art. 14bis, par. 2, de l’art. 14quater et des accords fondés sur l’art. 17 du
+règlement, en combinaison avec l’art. 12bis du règlement d’application
+
+c)
+
+de l’art. 13, par. 2 et 3, et l’art. 14, par. 1 et 2, du règlement d’application:
+i) pour les salariés: Institut d’assurances sociales (IKA), Athènes
+ii) pour les travailleurs indépendants: établissement auquel le travailleur
+est assuré, en particulier:
+– pour les propriétaires de moyens de transport d’utilisation publique: Caisse de retraite des automobilistes (TSA), Athènes
+– pour les membres des professions libérales et les artisans: Caisse
+des arts et métiers de Grèce (TEBE), Athènes
+– pour les commerçants: Caisse d’assurance des commerçants
+(TAE), Athènes
+– pour les agents touristiques et maritimes: Caisse d’assurance des
+travailleurs des agences maritimes (TANPY), Le Pirée
+– pour les avoués, avocats et notaires: Caisse des juristes, Athènes
+– pour les médecins, dentistes, vétérinaires et pharmaciens: Caisse
+de retraite et d’assurance du personnel de santé (TSAY), Athènes
+– pour les ingénieurs et architectes: Caisse de retraite des ingénieurs
+et entrepreneurs de travaux publics (TSMEDE), Athènes
+– pour les journalistes des quotidiens d’Athènes et de Salonique:
+Caisse de retraite des employés des quotidiens d’Athènes Salonique (TSPEATH), Athènes
+– pour les journalistes des quotidiens régionaux de la presse périodique: Caisse d’assurance des propriétaires, rédacteurs et employés
+de presse (TAISYT), Athènes
+– pour les hôteliers: Caisse de prévoyance des hôteliers, Athènes
+165
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+–
+
+pour les vendeurs de journaux: Caisse de retraite des vendeurs de
+journaux, Athènes-Salonique
+iii) pour les marins: Caisse de retraite des marins (NAT), Le Pirée
+4. Pour l’application de l’art. 14quater, par. 3, du règlement:
+a)
+
+en général: Institut d’assurances sociales (IKA), Athènes
+
+b)
+
+pour les marins: Caisse de retraite des marins (NAT), Le Pirée
+
+5. Pour l’application de l’art. 80, par. 2, de l’art. 82, par. 2, et de l’art. 85, par. 2, du
+règlement d’application: Organisme pour l’emploi de la main-d’œuvre (OAED),
+Glyfada
+6. Pour l’application de l’art. 81 du règlement d’application: Institut d’assurances
+sociales (IKA), Athènes
+7. Pour l’application de l’art. 102, par. 2, du règlement d’application:
+a)
+
+pour les allocations familiales et les indemnités de chômage: Organisme
+pour l’emploi de la main-d’œuvre (OAED), Glyfada
+
+b)
+
+pour les prestations aux marins: Maison du marin, Le Pirée
+
+c)
+
+autres prestations:
+i) salariés, non salariés et agents des collectivités locales: Institut
+d’assurances sociales (IKA), Athènes
+ii) fonctionnaires: Ministère de la santé et de la protection sociale, Athènes
+iii) militaires en service actif: Ministère de la défense nationale, Athènes
+iv) militaires en service actif dans la Garde portuaire: Ministère de la marine marchande, le Pirée
+v) pour les étudiants de l’AEI et du TEI: Ministère de l’éducation nationale et des cultes, Athènes
+
+8. Pour l’application de l’art. 110 du règlement d’application:
+a)
+
+pour les allocations familiales et les indemnités de chômage: Organisme
+pour l’emploi de la main-d’œuvre (OAED), Glyfada
+
+b)
+
+pour les prestations aux marins: Caisse de retraite des marins (NAT), Athènes
+
+c)
+
+pour les autres prestations: Institut d’assurances sociales (IKA), Athènes
+
+9. Pour l’application de l’art. 113, par. 2, du règlement d’application:
+a)
+
+pour les prestations aux marins: Caisse de retraite des marins (NAT), Le Pirée
+
+b)
+
+pour les autres prestations: (Institut d’assurances sociales (IKA), Athènes
+
+G. Irlande
 1. Pour l’application de l’art. 14quater et de l’art. 17 du règlement, ainsi que de l’art.
 6, par. 1, de l’art. 11, par. 1, de l’art. 11bis, par. 1, de l’art. 12bis, de l’art. 13, par. 2 et
+166
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
 3, de l’art. 14, par. 1, 2 et 3, de l’art. 38, par. 1, de l’art. 70, par. 1, de l’art. 85, par. 2,
 de l’art. 86, par. 2, et de l’art. 91, par. 2, du règlement d’application:
 Department of Social and Family Affairs (ministère des affaires sociales et de la
@@ -11688,7 +9012,7 @@ South Eastern Health Board, Kilkenny
 Southern Health Board, Cork
 Western Health Board, Galway
 
-J. Italie
+H. Italie
 1. Pour l’application de l’art. 6, par. 1, du règlement d’application: Ministero del
 lavoro e della previdenza sociale (Ministère du travail et de la prévoyance sociale),
 Roma
@@ -11696,13 +9020,6 @@ Roma
 et 3, du règlement d’application: Istituto nazionale della previdenza sociale (Institut
 national de la prévoyance sociale), sièges provinciaux
 3. Pour l’application des art. 11bis et 12bis du règlement d’application:
-
-215
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 –
 
 pour les médecins: Ente nazionale di previdenza ed assistenza medici (Office national de prévoyance et d’assistance des médecins)
@@ -11711,6 +9028,11 @@ pour les médecins: Ente nazionale di previdenza ed assistenza medici (Office na
 
 pour les pharmaciens: Ente nazionale di previdenza ed assistenza farmacisti
 (Office national de prévoyance et d’assistance des pharmaciens)
+167
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 –
 
@@ -11761,7 +9083,8 @@ doganali (Fonds de prévoyance des agents en douane)
 4. Pour l’application de l’art. 38, par. 1, du règlement d’application: Istituto nazionale della previdenza sociale (Institut national de la prévoyance sociale), sièges
 provinciaux
 5. Pour l’application de l’art. 80, par. 2, de l’art. 81, de l’art. 82, par. 2, de l’art. 85,
-par. 2, de l’art. 88 et de l’art. 91, par. 2, du règlement d’application: Istituto nazionale della previdenza sociale (Institut national de la prévoyance sociale), sièges provinciaux
+par. 2, de l’art. 88 et de l’art. 91, par. 2, du règlement d’application: Istituto nazionale della previdenza sociale (Institut national de la prévoyance sociale), sièges
+provinciaux
 6. Pour l’application de l’art. 102, par. 2, du règlement d’application:
 a)
 
@@ -11773,21 +9096,18 @@ b)
 remboursements en vertu de l’art. 63 du règlement:
 i) prestations en nature: Ministero della sanità (Ministère de la santé),
 Roma
+ii) prothèses et grands appareillages: Istituto nazionale per l’assicurazione
+contro gli infortuni sul lavoro (Institut national d’assurance contre les
+accidents du travail), Roma
 
-216
+168
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
-ii)
-
 c)
 
 0.831.109.268.11
-
-prothèses et grands appareillages: Istituto nazionale per l’assicurazione
-contro gli infortuni sul lavoro (Institut national d’assurance contre les
-accidents du travail), Roma
 
 remboursements en vertu de l’art. 70 du règlement: Istituto nazionale della
 previdenza sociale (Institut national de la prévoyance sociale), Roma
@@ -11807,105 +9127,9 @@ ii) prothèses et grands appareillages: Istituto nazionale per l’assicurazione
 contro gli infortuni sul lavoro (Institut national d’assurance contre les
 accidents du travail), Roma
 
-K. Chypre
-1. Pour l’application de l’art. 14quater, de l’art. 14quinquies, par. 3, et de l’art. 17
-du règlement, de l’art. 6, par. 1, de l’art. 10 ter, de l’art. 11, par. 1, de l’art. 11bis,
-par. 1, de l’art. 12bis, de l’art. 13, par. 2 et 3, de l’art. 14, par. 1, 2 et 3, de l’art. 38,
-par. 1, de l’art. 70, par. 1, de l’art. 80, par. 2, de l’art. 81, de l’art. 82, par. 2, de
-l’art. 85, par. 2, de l’art. 86, par. 2, de l’art. 91, par. 2 et de l’art. 109 du règlement d’application: Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο Εργασίαςκαι
-Κοινωνικών Ασφαλίσεων (département de l’assurance sociale, ministère du travail
-et de l’assurance sociale), Λευκωσία.
-2. Pour l’application de l’art. 8, de l’art. 102, par. 2, et de l’art. 110 du règlement
-d’application (pour les prestations en espèces): Τμήμα Κοινωνικών Ασφαλίσεων,
-Υπουργείο Εργασίαςκαι Κοινωνικών Ασφαλίσεων (Department of Social Insurance,
-Ministry of Labour and Social Insurance), Λευκωσία.
-3. Pour l’application de l’art. 8, de l’art. 102, par. 2, de l’art. 110 et de l’art. 113,
-par. 2, du règlement d’application (pour les prestations en nature) et des art. 36 et 63
-du règlement: Υπουργείο Υγείας (ministère de la santé), Λευκωσία.
-L. Lettonie
-Pour l’application:
-a)
-
-de l’art. 14, par. 1, de l’art. 14bis, par. 1 et 4, de l’art. 14ter, par. 1, de
-l’art. 14quinquies, par. 3 et de l’art. 17 du règlement: Valsts sociālās apdrošināšanas aģentūra (office national d’assurance sociale), Rīga;
-
-b)
-
-de l’art. 10ter, de l’art. 11, par. 1, de l’art. 11bis, par. 1, de l’art. 13, par. 2
-et 3, de l’art. 14, par. 1, 2 et 3, de l’art. 82, par. 2 et de l’art. 109 du
-règlement: Valsts sociālās apdrošināšanas aģentūra (office national d’assurance sociale), Rīga;
-217
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-c)
-
-de l’art. 102, par. 2, du règlement d’application (en liaison avec les art. 36
-et 63 du règlement): Valsts obligātās veselības apdrošināšanas aģentūra
-(office national d’assurance maladie obligatoire), Rīga;
-
-d)
-
-de l’art. 70, par. 2, du règlement: Valsts sociālās apdrošināšanas aģentūra
-(office national d’assurance sociale), Rīga.
-
-M. Lituanie
-1. Pour l’application de l’art. 14, par. 1, point b), de l’art. 14bis, par. 1, point b), de
-l’art. 14ter, par. 1 et 2, de l’art. 14quinquies, par. 3 et de l’art. 17 du règlement, et de
-l’art. 6, par. 1, de l’art. 10ter, de l’art. 11, par. 1, des art. 11ter et 12ter, de l’art. 13,
-par. 2 et 3, de l’art. 14, par. 1 et 2, de l’art. 85, par. 2 et de l’art. 91, par. 2, du règlement d’application: Valstybinio socialinio draudimo fondo valdyba (office national
-d’assurance sociale), Vilnius.
-2. Pour l’application de l’art. 38, par. 1, de l’art. 70, par. 1, et de l’art. 86, par. 2, du
-règlement d’application: Seniūnijos pagal asmens gyvenamąją vietą (services municipaux selon la résidence de la personne concernée).
-3. Pour l’application de l’art. 80, par. 2, et de l’art. 82, par. 2, du règlement
-d’application: Respublikinė darbo birža (bourse nationale du travail), Vilnius.
-4. Pour l’application de l’art. 102, par. 2, du règlement d’application:
-a)
-
-remboursements conformément aux art. 36 et 63 du règlement: Valstybinė
-ligonių kasa (fonds national d’assurance maladie), Vilnius;
-
-b)
-
-remboursements conformément à l’art. 70, par. 2: Respublikinė darbo birža
-(bourse nationale du travail), Vilnius.
-
-5. Pour l’application de l’art. 110 du règlement d’application:
-a)
-
-prestations en nature en vertu des chap. 1 et 4 du titre III du règlement: Valstybinė ligonių kasa (fonds national d’assurance maladie), Vilnius;
-
-b)
-
-prestations en espèces en vertu des chap. 1 à 4 et du chap. 8 du titre III du
-règlement: Valstybinio socialinio draudimo fondo valdyba (fonds national
-d’assurance sociale), Vilnius;
-
-c)
-
-prestations en espèces en vertu du chap. 6 du titre III du règlement: Respublikinė darbo birža (bourse nationale du travail), Vilnius;
-
-d)
-
-prestations en espèces en vertu des chap. 5 et 7 du titre III du règlement:
-Savivaldybių socialinės paramos skyriai (services municipaux d’assistance
-sociale).
-
-6. Pour l’application de l’art. 113, par. 2, du règlement d’application: Valstybinė
-ligonių kasa (fonds national d’assurance maladie), Vilnius
-N. Luxembourg
+I. Luxembourg
 1. Pour l’application de l’art. 14quinquies, par. 3, du règlement: institution compétente
 suivant la nature de l’activité professionnelle exercée
-
-218
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 2. Pour l’application de l’art. 6, par. 1, du règlement d’application: régime compétent suivant la nature de la dernière activité salariée ou non salariée exercée au
 grand-duché
 3. Pour l’application de l’art. 11, par. 1, de l’art. 11bis, de l’art. 13, par. 2 et 3, et de
@@ -11925,10 +9149,16 @@ de pension des employés privés, Luxembourg
 iii) pour les travailleurs non salariés exerçant une activité artisanale, commerciale ou industrielle: Caisse de pension des artisans, des commerçants et industriels, Luxembourg
 iv) pour les travailleurs non salariés exerçant une activité professionnelle
 agricole: Caisse de pension agricole, Luxembourg
-v) pour les régimes spéciaux du secteur public: Autorité compétente en
-matière de pension
+169
 
+0.831.109.268.11
+v)
 b)
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
+pour les régimes spéciaux du secteur public: Autorité compétente en
+matière de pension
 
 Prestations familiales: Caisse nationale des prestations familiales, Luxembourg
 
@@ -11956,131 +9186,13 @@ b)
 accidents du travail: Association d’assurance contre les accidents, section
 industrielle, Luxembourg
 
-219
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-O. Hongrie
-1. Pour l’application de l’art. 14quater, de l’art. 14quinquies, par. 3, et de l’art. 17 du
-règlement: Országos Egészségbiztosítási Pénztár (fonds national d’assurance maladie), Budapest.
-2. Pour l’application de l’art. 6, par. 1, du règlement d’application:
-a)
-
-maladie, maternité, accidents du travail: Országos Egészségbiztosítási Pénztár (fonds national d’assurance maladie), Budapest;
-
-b)
-
-vieillese, invalidité: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale), Budapest;
-
-c)
-
-chômage: Foglalkoztatási Hivatal (office de l’emploi), Budapest;
-
-d)
-
-fonds d’assurance pension privée, fonds d’assurance pension volontaire:
-Pénzügyi Szervezetek Állami Felügyelete (autorité de contrôle financier de
-l’État), Budapest.
-
-3. Pour l’application des art. 8 et 10ter, de l’art. 11, par. 1, de l’art. 11bis, par. 1, de
-l’art. 12bis, de l’art. 13, par. 3 et 4, de l’art. 14, par. 1, 2 et 3, du règlement
-d’application: Országos Egészségbiztosítási Pénztár (fonds national d’assurance
-maladie), Budapest.
-4. Pour l’application de l’art. 38, par. 1, du règlement d’application: Országos
-Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension
-nationale), Budapest.
-5. Pour l’application de l’art. 70 par. 1, du règlement d’application:
-a)
-
-maintien de la rémunération en cas d’accident et annuité d’accident: Országos Egészségbiztosítási Pénztár (fonds national d’assurance maladie), Budapest;
-
-b)
-
-autres prestations: Országos Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension nationale), Budapest.
-
-6. Pour l’application de l’art. 80, par. 2, de l’art. 81 et de l’art. 82, par. 2, du règlement d’application: Foglalkoztatási Hivatal (office de l’emploi), Budapest.
-7. Pour l’application de l’art. 85, par. 2, et de l’art. 86, par. 2, du règlement
-d’application:
-a)
-
-allocation de maternité et allocation parentale: Országos Egészségbiztosítási
-Pénztár (fonds national d’assurance maladie), Budapest;
-
-b)
-
-autres prestations familiales: Államháztartási Hivatal (bureau des finances
-publiques), Budapest.
-
-8. Pour l’application de l’art. 91, par. 2, du règlement d’application: Országos
-Nyugdíjbiztosítási Főigazgatóság (administration centrale de l’assurance pension
-nationale), Budapest.
-
-220
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-9. Pour l’application de l’art. 102, par. 2, du règlement d’application:
-a)
-
-maladie, maternité, accidents du travail: Országos Egészségbiztosítási Pénztár (fonds national d’assurance maladie), Budapest;
-
-b)
-
-chômage: Foglalkoztatási Hivatal (office de l’emploi), Budapest.
-
-10. Pour l’application de l’art. 109 du règlement d’application: Országos Egészségbiztosítási Pénztár (fonds national d’assurance maladie), Budapest.
-11. Pour l’application de l’art. 110 du règlement d’application:
-a)
-
-maladie, maternité, accidents du travail: Országos Egészségbiztosítási Pénztár (fonds national d’assurance maladie), Budapest;
-
-b)
-
-vieillesse, invalidité: Országos Nyugdíjbiztosítási Főigazgatóság, (administration centrale de l’assurance pension nationale), Budapest;
-
-c)
-
-allocations de chômage: Foglalkoztatási Hivatal (office de l’emploi), Budapest;
-
-d)
-
-prestations familiales: Államháztartási Hivatal (bureau des finances publiques), Budapest;
-– en cas d’allocation de maternité et d’allocation parentale: Országos
-Egészségbiztosítási Pénztár (fonds national d’assurance maladie),
-Budapest.
-
-12. Pour l’application de l’art. 113, par. 2, du règlement d’application: Országos
-Egészségbiztosítási Pénztár (fonds national d’assurance maladie), Budapest.
-P. Malte
-Pour l’application de l’art. 14quater, de l’art. 14quinquies, par. 3, et de l’art. 17 du
-règlement, et de l’art. 6, par. 1, de l’art. 8, par. 1 et 2, de l’art. 10ter, de l’art. 11,
-par. 1, de l’art. 11bis, par. 1, de l’art. 12, point a), de l’art. 13, par. 2 et 3, de l’art. 14,
-par. 1, 2 et 3, de l’art. 38, par. 1, de l’art. 70, par. 1, de l’art. 80, par. 2, de l’art. 81,
-de l’art. 82, par. 2, de l’art. 85, par. 2, de l’art. 86, par. 2, de l’art. 89, par. 2, de
-l’art. 91, par. 2, de l’art. 102, par. 2, des art. 109 et 110 du règlement d’application:
-Dipartiment tas-Sigurta’ Socjali (département de la sécurité sociale), Valletta;
-Pour l’application de l’art. 8, par. 3, et de l’art. 113, par. 2, du règlement
-d’application: Diviżjoni tas-Saħħa (division de la santé), Valletta
-Q. Pays-Bas
+J. Pays-Bas
 1. Pour l’application de l’art. 17 du règlement, de l’art. 6, par. 1, de l’art. 10ter, de
 l’art. 11, par. 1 et 2, de l’art. 11bis, par. 1 et 2, de l’art. 12bis, de l’art. 13, par. 2 et 3,
 et de l’art. 14, par. 1 et 2, du règlement d’application: Sociale Verzekeringsbank
 (Banque d’assurances sociales), Amstelveen
 2. Pour l’application de l’art. 14, par. 3, du règlement d’application pour les agents
-auxiliaires des Communautés européennes qui ne résident pas aux Pays-Bas (uni-
-
-221
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-quement pour les prestations en nature): la caisse d’assurance maladie à laquelle la
+auxiliaires des Communautés européennes qui ne résident pas aux Pays-Bas (uniquement pour les prestations en nature): la caisse d’assurance maladie à laquelle la
 personne concernée est affiliée
 3. Pour l’application de l’art. 82, par. 2, du règlement d’application:
 Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Institut de gestion des
@@ -12095,12 +9207,20 @@ b)
 remboursements visés à l’art. 70 du règlement:
 Uitvoeringsinstituut Werknemersverzekeringen, Amsterdam (Institut de gestion des assurances pour les travailleurs salariés, Amsterdam)
 
-R. Autriche
+K. Autriche
 1. Pour l’application de l’art. 14, par. 1, point b), de l’art. 14bis, par. 1, point b), et de
 l’art. 17 du règlement: Bundesminister für soziale Sicherheit und Generationen
 (Ministre fédéral de la sécurité sociale et des questions propres aux différentes
 générations), en accord avec l’employeur de droit public compétent en ce qui
 concerne les régimes spéciaux des fonctionnaires
+
+170
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
 2. Pour l’application des art. 11, 11bis, 12bis, 13 et 14 du règlement d’application:
 a)
 
@@ -12122,14 +9242,6 @@ séjour du travailleur ou pour le dernier lieu d’emploi
 d’application en relation avec le Karenzgeld (allocation de congé parental): Gebietskrankenkasse (caisse régionale d’assurance maladie) compétente pour le dernier lieu
 de résidence ou de séjour de l’intéressé
 7. Pour l’application:
-
-222
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 a)
 
 de l’art. 102, par. 2, du règlement d’application en relation avec les art. 36 et
@@ -12153,259 +9265,14 @@ institution compétente ou,
 der österreichischen Sozialversicherungsträger (fédération des institutions autrichiennes d’assurances sociales), Wien, pour autant que le remboursement des dépenses occasionnées par le service des prestations en nature soit couvert par les
 contributions à l’assurance maladie perçues par ladite fédération auprès des titulaires
 de pensions ou de rentes
-S. Pologne
-1. Pour l’application de l’art. 14, par. 1, point a), et de l’art. 17 du règlement, en
-liaison avec l’art. 11 du règlement d’application, de l’art. 14, par. 2 et 3, du règlement en liaison avec l’art. 12bis du règlement d’application, de l’art. 14bis, par. 1,
-point a), et de l’art. 17 du règlement, en liaison avec l’art. 11bis du règlement
-d’application, de l’art. 14bis, par. 2, 3 et 4, du règlement en liaison avec l’art. 12bis du
-règlement d’application, de l’art. 14ter, par. 1 et 2, en liaison avec l’art. 14, par. 1,
-point a), du règlement, de l’art. 14quater du règlement en liaison avec l’art. 12bis du
-règlement d’application, et de l’art. 14quinquies, par. 3, du règlement: les antennes de
-Zakład Ubezpieczeń Społecznych (office d’assurance sociale – ZUS) ayant compétence territoriale au siège de l’employeur de la personne assurée (ou de la personne
-non salariée).
-2. Pour l’application de l’art. 14, par. 1, point b), et de l’art. 17 du règlement, en
-liaison avec l’art. 11 du règlement d’application, de l’art. 14bis, par. 1, point b), et de
-l’art. 17 du règlement, en liaison avec l’art. 11bis du règlement d’application, de
-l’art. 14ter, par. 1 et 2, en liaison avec l’art. 14, par. 1, point b), et l’art. 17 du
-règlement: Zakład Ubezpieczeń Społecznych – Centrala (organisme d’assurance
-sociale – ZUS – sièges principaux), Warszawa.
-3. Pour l’application de l’art. 6, par. 1, de l’art. 10ter, de l’art. 13, par. 2 et 3, des
-art. 14 et 109 du règlement d’application:
-a)
 
-prestations de soins de santé: kasa chorych (la caisse d’assurance maladie à
-laquelle la personne est affiliée);
-
-b)
-
-autres prestations:
-
-223
-
-0.831.109.268.11
-i)
-
-ii)
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-pour les travailleurs salariés et non salariés à l’exception des agriculteurs non salariés: les antennes de Zakład Ubezpieczeń Społecznych
-(office d’assurance sociale – ZUS) ayant compétence territoriale au siège de l’employeur de la personne assurée (ou de la personne non
-salariée),
-pour les agriculteurs non salariés: les succursales régionales de Kasa
-Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale
-dans le secteur agricole – KRUS) ayant compétence territoriale au lieu
-d’assurance de l’agriculteur.
-
-4. Pour l’application de l’art. 8 du règlement d’application:
-a)
-
-prestations de soins de santé: kasa chorych (la caisse d’assurance maladie à
-laquelle la personne est affiliée);
-
-b)
-
-autres prestations:
-– les antennes de Zakład Ubezpieczeń Społecznych (office d’assurance
-sociale – ZUS) ayant compétence territoriale au siège de l’employeur
-de la personne assurée (ou de la personne non salariée) durant la
-période d’assurance, en ce qui concerne les personnes salariées et non
-salariées à l’exception des agriculteurs non salariés,
-– les antennes de Zakład Ubezpieczeń Społecznych (office d’assurance
-sociale – ZUS) ayant compétence territoriale au lieu de résidence ou de
-séjour, en ce qui concerne les personnes salariées et non salariées, à
-l’exception des agriculteurs non salariés, pour la période suivant
-l’expiration de l’assurance,
-– les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur agricole – KRUS) ayant
-compétence territoriale au lieu d’assurance de l’agriculteur non salarié.
-
-5. Pour l’application de l’art. 38, par. 1, du règlement d’application:
-a)
-
-pour les travailleurs salariés et non salariés, à l’exception des agriculteurs
-non salariés: les unités organisationnelles de Zakład Ubezpieczeń Społecznych (institut d’assurance sociale – ZUS) désignées pour la coopération avec
-les instances compétentes des différents États membres;
-
-b)
-
-pour les agriculteurs non salariés: les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur
-agricole – KRUS) désignées pour la coopération avec les instances compétentes des différents États membres;
-
-c)
-
-pour les militaires de carrière: les services spécialisés du ministère de la
-défense nationale;
-
-d)
-
-pour le personnel de la police, des brigades nationales de pompiers, des services de surveillance des frontières, de l’Agence de sécurité interne et des
-services de renseignements et des services de sécurité du gouvernement: les
-services spécialisés du ministère de l’intérieur et de l’administration;
-
-224
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-e)
-
-pour le personnel pénitentiaire: les services spécialisés du ministère de la
-justice;
-
-f)
-
-pour les juges et les magistrats: les services spécialisés du ministère de la
-justice.
-
-6. Pour l’application de l’art. 70, par. 1, du règlement d’application:
-a)
-
-prestations à long terme:
-i) pour les travailleurs salariés et non salariés, à l’exception des agriculteurs non salariés: les unités organisationnelles de Zakład Ubezpieczeń Społecznych (institut d’assurance sociale – ZUS) désignées pour la
-coopération avec les instances compétentes des différents États membres,
-ii) pour les agriculteurs non salariés: les succursales régionales de Kasa
-Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale
-dans le secteur agricole – KRUS) désignées pour la coopération avec
-les instances compétentes des différents États membres,
-iii) pour les militaires de carrière: les services spécialisés du ministère de la
-défense nationale,
-iv) pour le personnel de la police, des brigades nationales de pompiers, des
-services de surveillance des frontières, de l’Agence de sécurité interne
-et des services de renseignements et des services de sécurité du gouvernement: les services spécialisés du ministère de l’intérieur et de
-l’administration,
-v) pour le personnel pénitentiaire: les services spécialisés du ministère de
-la justice,
-vi) pour les juges et les magistrats: les services spécialisés du ministère de
-la justice;
-
-b)
-
-prestations à court terme:
-i) pour les travailleurs salariés et non salariés, à l’exception des agriculteurs non salariés: les antennes de Zakład Ubezpieczeń Społecznych
-(office d’assurance sociale – ZUS) ayant compétence territoriale au lieu
-de résidence ou de séjour des membres de la famille de la personne assurée,
-ii) pour les agriculteurs non salariés: les succursales régionales de Kasa
-Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale
-dans le secteur agricole – KRUS) ayant compétence territoriale au lieu
-de résidence ou de séjour des membres de la famille de l’agriculteur.
-
-7. Pour l’application de l’art. 80, par. 2, de l’art. 81, de l’art. 82, par. 2, de l’art. 83,
-par. 1, et de l’art. 84, par. 2, du règlement d’application: wojewódzkie urzędy pracy
-(bureaux de l’emploi de la voïvodie) ayant compétence territoriale au lieu de résidence ou de séjour.
-
-225
+171
 
 0.831.109.268.11
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-8. Pour l’application de l’art. 85, par. 2, du règlement d’application:
-a)
-
-pour les travailleurs salariés et non salariés, à l’exception des agriculteurs
-non salariés: les antennes de Zakład Ubezpieczeń Społecznych (office
-d’assurance sociale – ZUS) ayant compétence territoriale au siège de
-l’employeur de la personne assurée (ou de la personne non salariée);
-
-b)
-
-pour les agriculteurs non salariés: les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur
-agricole – KRUS) ayant compétence territoriale au lieu d’assurance de
-l’agriculteur;
-
-c)
-
-pour les chômeurs: wojewódzkie urzędy pracy (bureaux de l’emploi de la
-voïvodie) ayant compétence territoriale au lieu de résidence ou de séjour.
-
-9. Pour l’application de l’art. 86, par. 2, du règlement d’application:
-a)
-
-pour les travailleurs salariés et non salariés, à l’exception des agriculteurs
-non salariés: les antennes de Zakład Ubezpieczeń Społecznych (office
-d’assurance sociale – ZUS) ayant compétence territoriale au lieu de résidence ou de séjour des membres de la famille de la personne assurée;
-
-b)
-
-pour les agriculteurs non salariés: les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur
-agricole – KRUS) ayant compétence territoriale au lieu de résidence ou de
-séjour des membres de la famille de l’agriculteur;
-
-c)
-
-pour les militaires de carrière: les services spécialisés du ministère de la
-défense nationale;
-
-d)
-
-pour le personnel de la police, des brigades nationales de pompiers, des services de surveillance des frontières, de l’Agence de sécurité interne et des
-services de renseignements et des services de sécurité du gouvernement: les
-services spécialisés du ministère de l’intérieur et de l’administration;
-
-e)
-
-pour le personnel pénitentiaire: les services spécialisés du ministère de la
-justice;
-
-f)
-
-pour les juges et les magistrats: les services spécialisés du ministère de la
-justice.
-
-10. Pour l’application de l’art. 91, par. 2, du règlement d’application:
-a)
-
-pour les travailleurs salariés et non salariés, à l’exception des agriculteurs
-non salariés: les services de Zakład Ubezpieczeń Społecznych (institut
-d’assurance sociale – ZUS) désignés pour la coopération avec les instances
-compétentes des différents États membres;
-
-b)
-
-pour les agriculteurs non salariés: les succursales régionales de Kasa Rolniczego Ubezpieczenia Społecznego (fonds d’assurance sociale dans le secteur
-agricole – KRUS) désignées pour la coopération avec les instances compétentes des différents États membres;
-
-226
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-c)
-
-pour les militaires de carrière, à l’exception de ceux qui entrés en service
-après le 1er janvier 1999: les services spécialisés du ministère de la défense
-nationale;
-
-d)
-
-pour le personnel de la police, des brigades nationales de pompiers, des services de surveillance des frontières, de l’Agence de sécurité interne et des
-services de renseignements et des services de sécurité du gouvernement, à
-l’exception des personnes qui sont entrées en service après le 1er janvier
-1999: les services spécialisés du ministère de l’intérieur et de l’administration;
-
-e)
-
-pour le personnel pénitentiaire, à l’exception des personnes qui sont entrées
-en service le 1er janvier 1999 ou après cette date: les services spécialisés du
-ministère de la justice;
-
-f)
-
-pour les anciens juges et magistrats: les services spécialisés du ministère de
-la justice.
-
-11. Pour l’application de l’art. 102, par. 2, du règlement d’application, en liaison
-avec les art. 36 et 63 du règlement: Ministerstwo Zdrowia – Biuro Rozliczeń
-Międzynarodowych (ministère de la santé – bureau des règlements internationaux),
-Warszawa.
-12. Pour l’application de l’art. 102, par. 2, du règlement d’application, en liaison
-avec l’art. 70 du règlement: Ministerstwo Gospodarki, Pracy i Polityki Spolecznej
-(ministère de l’économie, du travail et de la politique sociale MGPiPS), Warszawa
-T. Portugal
+L. Portugal
 A. en général:
 I. Continent
 1. Pour l’application de l’art. 17 du règlement: Departamento de Relações Internacionais de Segurança Social (Département des relations internationales de sécurité
@@ -12419,13 +9286,6 @@ solidarité et de sécurité sociale) d’affiliation du travailleur détaché
 sécurité sociale) du lieu de résidence ou d’affiliation du travailleur, selon le cas
 4. Pour l’application de l’art. 13, par. 2 et 3, du règlement d’application: Departamento de Relações Internacionais de Segurança Social (Département des relations
 internationales de sécurité sociale), Lisboa
-
-227
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 5. Pour l’application de l’art. 14, par. 1 et 2, du règlement d’application: Departamento de Relações Internacionais de Segurança Social (Département des relations
 internationales de sécurité sociale), Lisboa
 6. Pour l’application de l’art. 14, par. 3, du règlement d’application: Instituto de
@@ -12445,6 +9305,14 @@ de l’art. 21, par. 1, de l’art. 22, de l’art. 31, par. 1, 1re phrase et de
 par. 2, al. 1 du règlement d’application (à titre d’institution du lieu de résidence ou
 d’institution du lieu de séjour, selon le cas): Administração Regional de Saúde
 (Administration régionale de santé) du lieu de résidence ou de séjour de l’intéressé
+
+172
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
 10. Pour l’application de l’art. 80, par. 2, de l’art. 81 et de l’art. 85, par. 2, du règlement d’application: Instituto de Solidariedade e Segurança Social: Centro Distrital de Solidariedade e Segurança Social (Institut de solidarité et de sécurité sociale:
 centre de district de solidarité et de sécurité sociale) où l’intéressé a été affilié antérieurement en dernier lieu
 11. Pour l’application de l’art. 102, par. 2, du règlement d’application: Departamento de Relações Internacionais de Segurança Social (Département des relations internationales et conventions de sécurité sociale), Lisboa
@@ -12458,13 +9326,6 @@ solidarité et de sécurité sociale) où l’intéressé a été affilié anté
 lieu
 3. Pour l’application de l’art. 12bis du règlement d’application: Centro de Segurança
 Social da Madeira (centre de sécurité sociale de Madère), Funchal
-228
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 4. Pour l’application de l’art. 13, par. 2 et 3, du règlement d’application: Departamento de Relações Internacionais de Segurança Social (Département des relations
 internationales de sécurité sociale), Lisboa
 5. Pour l’application de l’art. 14, par. 1 et 2, du règlement d’application: Departamento de Relações Internacionais de Segurança Social (Département des relations
@@ -12482,6 +9343,12 @@ de l’art. 21, par. 1, de l’art. 22, de l’art. 31, par. 1, 1re phrase et de
 par. 2, al. 1, du règlement d’application (à titre d’institution du lieu de résidence ou
 d’institution du lieu de séjour, selon le cas): Centro Regional de Saúde (centre
 régional de santé), Funchal
+173
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 10. Pour l’application de l’art. 80, par. 2, de l’art. 81 et de l’art. 85, par. 2, du règlement d’application: Centro de Segurança Social da Madeira (centre de sécurité
 sociale de Madère), Funchal
 11. Pour l’application de l’art. 102, par. 2, du règlement d’application: Departamento de Relações Internacionais de Segurança Social (Département des relations internationales de sécurité sociale), Lisboa
@@ -12496,13 +9363,6 @@ espèces) d’affiliation du travailleur détaché
 de Regimes de Segurança Social: Centro de Prestações Pecuniárias (institut de
 gestion des régimes de sécurité sociale: centre de prestations en espèces) du lieu de
 résidence ou d’affiliation du travailleur, selon le cas
-
-229
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
 4. Pour l’application de l’art. 13, par. 2 et 3, du règlement d’application: Departamento de Relações Internacionais de Segurança Social (Département des relations
 internationales de sécurité sociale), Lisboa
 5. Pour l’application de l’art. 14, par. 1 et 2, du règlement d’application: Departamento de Relações Internacionais de Segurança Social (Département des relations
@@ -12521,6 +9381,13 @@ l’art. 82, par. 2, et de l’art. 86, par. 2, du règlement d’application: a
 9. Pour l’application de l’art. 17, par. 6 et 7, de l’art. 18, par. 3, 4 et 6, de l’art. 20,
 de l’art. 21, par. 1, de l’art. 22, de l’art. 31, par. 1, 1re phrase et de l’art. 34, par. 1, et
 par. 2, al. 1, du règlement d’application (à titre d’institution du lieu de résidence ou
+174
+
+Modalités d'application des régimes de sécurité sociale
+aux travailleurs salariés - Règlement (CEE) no 574/72
+
+0.831.109.268.11
+
 d’institution du lieu de séjour, selon le cas): Centro de Saúde (Centre de santé) du
 lieu de résidence ou de séjour de l’intéressé
 10. Pour l’application de l’art. 80, par. 2, de l’art. 81 et de l’art. 85, par. 2, du règlement d’application: Instituto de Gestão de Regimes de Segurança Social: Centro
@@ -12534,14 +9401,6 @@ de sécurité sociale), Lisbonne
 secrétariat général ou équivalent ou le service qui exerce les fonctions de gestion et
 d’administration des ressources humaines dans l’organisme de rattachement du
 fonctionnaire détaché
-
-230
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
 3. Pour l’application de l’art. 12bis du règlement d’application: secrétariat général ou
 équivalent ou le service qui exerce les fonctions de gestion et d’administration des
 ressources humaines dans l’organisme de rattachement du fonctionnaire détaché
@@ -12558,6 +9417,12 @@ protection sociale des fonctionnaires et agents de l’administration publique),
 l’art. 86, par. 2, du règlement d’application: autorité administrative du lieu de résidence des membres de la famille
 8. Pour l’application de l’art. 17, par. 6 et 7, de l’art. 18, par. 3 et 6, de l’art. 20, de
 l’art. 21, par. 1, de l’art. 22, de l’art. 31, par. 1, 1re phrase, et de l’art. 34, par. 1 et
+175
+
+0.831.109.268.11
+
+Assurance-vieillesse et survivants, assurance-invalidité
+
 par. 2, al. 1, du règlement d’application (à titre d’institution du lieu de résidence ou
 d’institution du lieu de séjour, selon le cas): Administração Regional de Saúde
 (administration régionale de la santé) du lieu de résidence ou de séjour de l’intéressé
@@ -12565,146 +9430,7 @@ d’institution du lieu de séjour, selon le cas): Administração Regional de S
 général ou équivalent ou service qui exerce les fonctions de gestion et d’administration des ressources humaines dans le dernier organisme auquel l’intéressé a été
 rattaché
 10. Pour l’application de l’art. 102, par. 2, du règlement d’application: Departamento de Relações Internacionais de Segurança Social (Département des relations internationales en matière de sécurité sociale), Lisbonne
-U. Slovénie
-1. Pour l’application de l’art. 14, par. 1, point b), de l’art. 14bis, par. 1, point b), et de
-l’art. 17 du règlement: Ministrstvo za delo, družino in socialne zadeve (ministère du
-travail, de la famille et des affaires sociales).
-2. Pour l’application de l’art. 10ter du règlement d’application: Zavod za zdravstveno zavarovanje Slovenije (institut slovène d’assurance maladie).
-
-231
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-3. Pour l’application des art. 11, 11bis, 12bis, 12ter, 13 et 14 du règlement
-d’application: Zavod za zdravstveno zavarovanje Slovenije (institut slovène
-d’assurance maladie).
-4. Pour l’application de l’art. 38, par. 1, du règlement d’application: Ministrstvo za
-delo, družino in socialne zadeve (ministère du travail, de la famille et des affaires
-sociales).
-5. Pour l’application de l’art. 70, par. 1, du règlement d’application: Ministrstvo za
-delo, družino in socialne zadeve (ministère du travail, de la famille et des affaires
-sociales).
-6. Pour l’application de l’art. 80, par. 1, de l’art. 81 et de l’art. 82, par. 2, du règlement d’application: Zavod Republike Slovenije za zaposlovanje (office slovène de
-l’emploi).
-7. Pour l’application de l’art. 85, par. 2, et de l’art. 86, par. 2, du règlement
-d’application: Ministrstvo za delo, družino in socialne zadeve (ministère du travail,
-de la famille et des affaires sociales).
-8. Pour l’application de l’art. 91, par. 2, du règlement d’application: Ministrstvo za
-delo, družino in socialne zadeve (ministère du travail, de la famille et des affaires
-sociales).
-9. Pour l’application de l’art. 102, par. 2, du règlement d’application, en liaison
-avec les art. 36 et 63 du règlement: Zavod za zdravstveno zavarovanje Slovenije
-(institut slovène d’assurance maladie).
-10. Pour l’application de l’art. 102, par. 2, du règlement d’application, en liaison
-avec l’art. 70 du règlement: Zavod Republike Slovenije za zaposlovanje (office
-slovène de l’emploi).
-11. Pour l’application de l’art. 110 du règlement d’application: les institutions
-compétentes.
-V. Slovaquie
-1. Pour l’application de l’art. 17 du règlement: Ministerstvo práce sociálnych vecí a
-rodiny Slovenskej republiky (ministère du travail, des affaires sociales et de la
-famille de la République slovaque), Bratislava.
-2. Pour l’application de l’art. 6, par. 1, du règlement d’application: Sociálna poisťovňa (bureau d’assurance sociale), Bratislava.
-3. Pour l’application de l’art. 8 du règlement d’application:
-a)
-
-prestations en espèces: Sociálna poisťovňa (bureau d’assurance sociale),
-Bratislava;
-
-b)
-
-prestations en nature: l’institution d’assurance maladie compétente.
-
-232
-
-Modalités d'application des régimes de sécurité sociale
-aux travailleurs salariés - Règlement (CEE) no 574/72
-
-0.831.109.268.11
-
-4. Pour l’application de l’art. 10ter du règlement d’application:
-a)
-
-prestations pour maladie, maternité, invalidité, vieillesse, accidents du travail et maladies professionnelles: Sociálna poisťovňa (bureau d’assurance
-sociale), Bratislava;
-
-b)
-
-prestations familiales: l’institution compétente versant les prestations familiales;
-
-c)
-
-allocations de chômage: Národný úrad práce – okresné úrady práce (office
-national de l’emploi – offices régionaux de l’emploi);
-
-d)
-
-prestations en nature: l’institution d’assurance maladie compétente.
-
-5. Pour l’application de l’art. 11, par. 1, du règlement d’application: Sociálna poisťovňa (bureau d’assurance sociale), Bratislava.
-6. Pour l’application de l’art. 11bis, par. 1, de l’art. 12bis, de l’art. 13, par. 3, de
-l’art. 14, par. 1, 2 et 3, du règlement d’application: Sociálna poisťovňa (bureau
-d’assurance sociale), Bratislava; pour les prestations en nature: l’institution
-d’assurance maladie compétente.
-7. Pour l’application de l’art. 38, par. 1, et de l’art. 70, par. 1, du règlement
-d’application: Sociálna poisťovňa (bureau d’assurance sociale), Bratislava.
-8. Pour l’application de l’art. 80, par. 2, de l’art. 81 et de l’art. 82, par. 2, du règlement d’application: Národný úrad práce (office national du travail), Bratislava.
-9. Pour l’application de l’art. 85, par. 2, du règlement d’application: Sociálna poisťovňa (bureau d’assurance sociale), Bratislava.
-10. Pour l’application de l’art. 86, par. 2, du règlement d’application: le service
-municipal du lieu de résidence des membres de la famille qui est compétent en
-matière d’état civil.
-11. Pour l’application de l’art. 91, par. 2, du règlement d’application (en liaison
-avec le versement de prestations conformément aux art. 77 et 78 du règlement):
-a)
-
-pour les salariés: employeurs;
-
-b)
-
-pour les non-salariés et les personnes retraitées: Sociálna poisťovňa (bureau
-d’assurance sociale), Bratislava;
-
-c)
-
-pour les autres personnes: bureaux régionaux.
-
-12. Pour l’application de l’art. 102, par. 2, du règlement d’application:
-a)
-
-en liaison avec les remboursements au titre des art. 36 et 63 du règlement:
-Všeobecná zdravotná poisťovňa (société d’assurance maladie générale), Bratislava;
-
-b)
-
-en liaison avec le remboursement au titre de l’art. 70 du règlement: Národný
-úrad práce (office national du travail), Bratislava.
-
-233
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-13. Pour l’application des art. 109 et 110 du règlement d’application:
-a)
-
-prestations pour maladie, maternité, invalidité, vieillesse, accidents du travail et maladies professionnelles: Sociálna poisťovňa (bureau d’assurance
-sociale), Bratislava;
-
-b)
-
-prestations en nature: l’institution d’assurance maladie compétente;
-
-c)
-
-allocations de chômage: Národný úrad práce – okresné úrady práce (office
-national de l’emploi – offices régionaux de l’emploi).
-
-14. Pour l’application de l’art. 113 du règlement d’application: l’institution
-d’assurance maladie compétente
-W. Finlande
+M. Finlande
 1. Pour l’application de l’art. 14, par. 1, sous b, de l’art. 14bis, par. 1, sous b), du
 règlement et de l’art. 11, par. 1, de l’art. 11bis, par. 1, de l’art. 12bis, de l’art. 13,
 par. 2 et 3, et de l’art. 14, par. 1 et 2, du règlement d’application: Eläketurvakeskus/Pensionsskyddscentralen (institut central d’assurance pension), Helsinki
@@ -12721,18 +9447,19 @@ versées au titre d’un régime complémentaire
 Kansaneläkelaitos/Folkpensionsanstalten (institution d’assurances sociales), Helsinki, dans le cas où les allocations de chômage sont versées au titre du régime de base
 8. Pour l’application des art. 102 et 113 du règlement d’application:
 Kansaneläkelaitos/Folkpensionsanstalten (institution d’assurances sociales), Helsinki
-Tapaturmavakuutuslaitosten
-Liitto/Olycksfallsförsäkringsanstalternas
-Förbund
-(fédération des institutions d’assurance accidents), Helsinki, en cas d’assurance
-accidents
-234
+
+176
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
+Tapaturmavakuutuslaitosten
+Liitto/Olycksfallsförsäkringsanstalternas
+Förbund
+(fédération des institutions d’assurance accidents), Helsinki, en cas d’assurance
+accidents
 9. Pour l’application de l’art. 110 du règlement d’application:
 a)
 
@@ -12748,7 +9475,7 @@ c)
 
 autres cas: Kansaneläkelaitos/Folkpensionsanstalten (institution d’assurances sociales), Helsinki
 
-X. Suède
+N. Suède
 1. Pour l’application de l’art. 14, par. 1, de l’art. 14bis, par. 1, de l’art. 14ter, par. 1 et
 2 du règlement ainsi que de l’art. 11, par. 1, sous a) et de l’art. 11bis, par. 1, du
 règlement d’application: bureau d’assurances sociales auprès duquel l’intéressé est
@@ -12776,18 +9503,17 @@ a)
 
 Riksförsäkringsverket (conseil national d’assurances sociales)
 
+177
+
+0.831.109.268.11
 b)
+
+Assurance-vieillesse et survivants, assurance-invalidité
 
 Arbetsmarknadsstyrelsen (conseil national du marché du travail) pour les
 prestations de chômage
 
-235
-
-0.831.109.268.11
-
-Assurance-vieillesse et survivants, assurance-invalidité
-
-Y. Royaume-Uni
+O. Royaume-Uni
 1. Pour l’application de l’art. 14quater, de l’art. 14quinquies, par. 3, et de l’art. 17 du
 règlement ainsi que de l’art. 6, par. 1, de l’art. 11, par. 1, de l’art. 11bis, par. 1, de
 l’art. 12bis, de l’art. 13, par. 2 et 3, de l’art. 14, par. 1, 2 et 3, de l’art. 80, par. 2, de
@@ -12825,8 +9551,7 @@ d’impôt), Dorchester House, Great Victoria Street, Belfast, BT2 7WF
 Inland Revenue (administration fiscale), Child Benefit Office (NI) (bureau des
 allocations familiales) (Irlande du Nord), Windsor House, 9-15 Bedford Street,
 Belfast, BT2 7UW
-
-236
+178
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
@@ -12887,84 +9612,58 @@ b)
 en relation avec l’art. 62, par. 1, du règlement d’application: Caisse nationale
 suisse d’assurance en cas d’accidents, Lucerne
 
-237
+179
 
 0.831.109.268.11
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Annexe 1123
+Annexe 11
 
 Régimes visés à l’art. 35, par. 2, du règlement
 (art. 4, par. 11, du règlement d’application)
 A. Belgique
 Régime étendant l’assurance soins de santé (prestations en nature) aux travailleurs
 indépendants
-B. République Tchèque
+B. Danemark
 Néant
-C. Danemark
+C. Allemagne
 Néant
-D. Allemagne
+D. Espagne
 Néant
-E. Estonie
+E. France
 Néant
 F. Grèce
 …
-G. Espagne
+G. Irlande
 Néant
-H. France
+H. Italie
 Néant
-I. Irlande
+I. Luxembourg
 Néant
-J. Italie
+J. Pays-Bas
 Néant
-K. Chypre
-Néant.
-L. Lettonie
-Néant.
-23
-
-238
-
-Mise à jour selon le prot. du 26 oct. 2004 relatif à l’extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE, en vigueur depuis le
-1er avril 2006 (RO 2009 621).
+K. Autriche
+Néant
+L. Portugal
+Néant
+M. Finlande
+Néant
+180
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-M. Lituanie
+N. Suède
 Néant
-N. Luxembourg
-Néant
-O. Hongrie
-Néant.
-P. Malte
-Néant
-Q. Pays-Bas
-Néant
-R. Autriche
-Néant
-S. Pologne
-Néant
-T. Portugal
-Néant
-U. Slovénie
-Néant.
-V. Slovaquie
-Néant
-W. Finlande
-Néant
-X. Suède
-Néant
-Y. Royaume-Uni
+O. Royaume-Uni
 Néant
 Suisse
 Néant
 
-239
+181
 
 0.831.109.268.11
 
@@ -12984,8 +9683,8 @@ Art. 2
 Art. 3
 Art. 4
 
-Titre II
-Application des dispositions générales du règlement
+Titre II Application des dispositions générales
+du règlement
 Substitution du règlement d’application aux arrangements
 relatifs à l’application des conventions
 Admission à l’assurance volontaire ou facultative
@@ -13012,7 +9711,7 @@ salarié est soumis successivement à la législation de
 plusieurs Etats membres au cours d’une même période ou
 partie de période
 
-240
+182
 
 Art. 5
 Art. 6
@@ -13034,9 +9733,8 @@ aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-Titre III
-Application des dispositions du règlement relatives à la
-détermination de la législation applicable
+Titre III Application des dispositions du règlement
+relatives à la détermination de la législation applicable
 Formalités prévues en application de l’art. 13, par. 2,
 point f), du règlement
 Formalités en cas de détachement d’un travailleur salarié
@@ -13075,29 +9773,29 @@ Art. 12ter
 Art. 13
 Art. 14
 
-Titre IV
-Application des dispositions du règlement particulières
-aux différentes catégories de prestations
-Chapitre 1
-Règles générales relatives à la totalisation des périodes
+Titre IV Application des dispositions du règlement
+particulières aux différentes catégories de prestations
+Chapitre 1er Règles générales relatives à la totalisation
+des périodes
 Art. 15
 
 Chapitre 2 Maladie et maternité
 Attestation des périodes d’assurance
 Prestations en nature en cas de résidence dans un Etat
 membre autre que l’Etat compétent
+Prestations en espèces en cas de résidence dans un Etat
+membre autre que l’Etat compétent
 
 Art. 16
 Art. 17
+Art. 18
 
-241
+183
 
 0.831.109.268.11
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Prestations en espèces en cas de résidence dans un Etat
-membre autre que l’Etat compétent
 Dispositions particulières aux travailleurs frontaliers et
 aux membres de leur famille
 Prestations en nature en cas de séjour dans l’Etat
@@ -13138,10 +9836,11 @@ pension ou de rente
 Prestations en nature aux titulaires de pensions ou de
 rentes et aux membres de leur famille en cas de séjour
 dans un Etat membre autre que celui où ils résident
+Institutions auxquelles peuvent s’adresser les travailleurs
+des mines et des établissements assimilés et les membres
 
-242
+184
 
-Art. 18
 Art. 19
 
 Art. 19bis
@@ -13170,8 +9869,6 @@ aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-Institutions auxquelles peuvent s’adresser les travailleurs
-des mines et des établissements assimilés et les membres
 de leur famille en cas de séjour ou de résidence dans un
 Etat membre autre que l’Etat compétent
 Régimes particuliers applicables à certains travailleurs non
@@ -13217,6 +9914,8 @@ Versement de prestations à titre provisionnel et avances
 sur prestations
 Montants dus pour des périodes d’assurance volontaire ou
 facultative continuée qui ne doivent pas être prises en
+compte en vertu de l’art. 15, par. 1, point b), du règlement
+d’application
 
 Art. 35
 
@@ -13233,14 +9932,13 @@ Art. 43
 Art. 44
 Art. 45
 
-243
+Art. 46
+185
 
 0.831.109.268.11
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-compte en vertu de l’art. 15, par. 1, point b), du règlement
-d’application
 Calcul des montants dus correspondant aux périodes
 d’assurance volontaire ou facultative continuée
 Communication des décisions des institutions au requérant
@@ -13260,7 +9958,6 @@ Récupération des frais afférents au paiement des
 prestations
 Notification des transferts de résidence du bénéficiaire
 
-Art. 46
 Art. 47
 Art. 48
 Art. 49
@@ -13275,8 +9972,8 @@ Art. 57
 Art. 58
 Art. 59
 
-Chapitre 4
-Accidents du travail et maladies professionnelles
+Chapitre 4 Accidents du travail et maladies
+professionnelles
 Prestations en nature en cas de résidence dans un Etat
 membre autre que l’Etat compétent
 Prestations en espèces autres que les rentes en cas de
@@ -13293,8 +9990,10 @@ séjour dans un Etat membre autre que l’Etat compétent
 Déclarations, enquêtes et échanges d’informations entre
 institutions, relatifs à un accident du travail ou à une
 maladie professionnelle survenus dans un Etat membre autre que l’Etat compétent
+Contestation du caractère professionnel de l’accident ou
+de la maladie
 
-244
+186
 
 Art. 60
 Art. 61
@@ -13304,14 +10003,13 @@ Art. 63
 Art. 64
 
 Art. 65
+Art. 66
 
 Modalités d'application des régimes de sécurité sociale
 aux travailleurs salariés - Règlement (CEE) no 574/72
 
 0.831.109.268.11
 
-Contestation du caractère professionnel de l’accident ou
-de la maladie
 Procédure en cas d’exposition au risque de maladie
 professionnelle dans plusieurs Etats membres
 Echange d’informations entre institutions en cas de
@@ -13333,7 +10031,6 @@ Prise en compte de la période pendant laquelle des
 prestations ont déjà été servies par l’institution d’un autre
 Etat membre
 
-Art. 66
 Art. 67
 
 Art. 68
@@ -13375,13 +10072,14 @@ Art. 83
 
 Art. 84
 
-245
+Chapitre 7 Prestations familiales
+
+187
 
 0.831.109.268.11
 
 Assurance-vieillesse et survivants, assurance-invalidité
 
-Chapitre 7 Prestations familiales
 Attestation des périodes d’emploi ou d’activité non
 salariée
 Abrogé
@@ -13426,7 +10124,8 @@ Situation des créances
 Attributions de la commission des comptes – Modalités de
 remboursement
 Réunion des données statistiques et comptables
-246
+
+188
 
 Art. 93
 
@@ -13489,9 +10188,8 @@ Art. 114
 Art. 115
 Art. 116
 
-Titre VIbis
-Dispositions relatives au traitement électronique
-de l’information
+Titre VIbis Dispositions relatives au traitement
+électronique de l’information
 Traitement de l’information
 Services télématiques
 Fonctionnement des services télématiques
@@ -13516,7 +10214,8 @@ Art. 118
 Art. 119
 
 Art. 119bis
-247
+
+189
 
 0.831.109.268.11
 
@@ -13528,7 +10227,7 @@ Accords complémentaires d’application
 Dispositions particulières concernant la modification des
 annexes
 
-248
+190
 
 Art. 120
 Art. 121
