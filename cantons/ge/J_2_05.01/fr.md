@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 05.01"
 title: "Règlement d'exécution de la loi sur le service de l'emploi et la location de services"
 lang: "fr"
-version: "2005-04-02"
-source: "https://www.lexfind.ch/tolv/177356/fr"
+version: "2006-07-06"
+source: "https://www.lexfind.ch/tolv/177357/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31594"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ arrête :
 Chapitre I Dispositions générales
 Art. 1 Autorité cantonale compétente
 1 L'office cantonal de l'emploi (ci-après : l'office) est l'autorité cantonale compétente au sens de la législation fédérale et cantonale.
-2 L'office est rattaché au département de la solidarité et de l'emploi (ci-après : le département). (4)
+2 L'office est rattaché au département de la solidarité et de l'emploi (12) (ci-après : le département). (4)
 
 Chapitre II Placement privé et location de services
 Section 1 Procédure d'autorisation
@@ -147,9 +147,9 @@ par le département. Elles peuvent également adopter leur propre règlement de 
 soumis à l'approbation du conseil.
 3 Toutes les commissions et sous-commissions sont présidées par un représentant du département.
 4 Les membres et les suppléants du conseil, des commissions et sous-commissions sont nommés pour 4 ans par le Conseil d'Etat.
-Art. 23(9) Main-d'oeuvre étrangère
-Les compétences et la composition du conseil de surveillance du marché de l'emploi chargé de donner des préavis en matière de main-d'œuvre étrangère sont précisées dans le
-règlement d'application de l'ordonnance du Conseil fédéral limitant le nombre des étrangers, du 26 mai 2004.
+Art. 23(13) Main-d'oeuvre étrangère
+Les compétences et la composition de la commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, chargée de donner des préavis en matière
+de main-d'oeuvre étrangère, sont précisées dans le règlement d'application de l'ordonnance du Conseil fédéral limitant le nombre des étrangers, du 26 mai 2004.
 Art. 23A(5) Commission du bâtiment
 1 Il est constitué une commission du bâtiment, chargée notamment :
 a) de coordonner les actions des commissions paritaires et des services de l'Etat en matière de travail au noir dans la branche du bâtiment;
@@ -312,12 +312,16 @@ Entrée en vigueur
 26.05.2004
 23.02.2005
 23.03.2005
+28.02.2006
+28.06.2006
 
 14.02.2002
 01.06.2002
 03.06.2004
 03.03.2005
 02.04.2005
+28.02.2006
+06.07.2006
 
 Modifications et commentaire :
 a. l'annulation de l'art. 8 de la loi J 2 05,
@@ -336,3 +340,5 @@ n.t. : 2/2, 6, 7/2, 11-20, 31
 9. n.t. : 23
 10. n. : 23B; n.t. : 22
 11. n.t. : 40
+12. n.t. : rectification selon 7C/1, B 2 05 (1)
+13. n.t. : 23
